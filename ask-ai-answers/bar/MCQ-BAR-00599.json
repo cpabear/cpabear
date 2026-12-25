@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00599.mcq-steps.v1",
+      "id": "MCQ-BAR-00599.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the acquisition date.** Grizzly obtains control on June 30, Year 1, when the deal closes. That is the measurement date.\n2. **Value the shares on that date.** 40,000 × $30 = $1,200,000.\n3. **Add the cash.** $500,000 + $1,200,000 = $1,700,000.\n4. **Set aside what is not consideration.** The $60,000 of legal fees is expensed. The $32 average and the $34 announcement price are not used.\n\nThe answer is $1,700,000.\n\nOn the exam, a stem with several share prices and dates is testing the acquisition date. Find the date control passes and use only that day's price.",
+      "text": "1. **Acquisition date.** Grizzly obtains control at the closing on June 30, Year 1. That date is the measurement date for every fair value in the deal.\n2. **Shares issued.** Use the price on that day: 40,000 × $30 = $1,200,000.\n3. **Consideration transferred.** Add the cash: $500,000 + $1,200,000 = **$1,700,000**.\n4. **The other two prices.** The $32 average only set how many shares to issue. The $34 was the price on March 1, before Grizzly controlled anything. Neither measures what it gave up on June 30.\n5. **Legal fees.** The $60,000 goes to lawyers, not to Panda's owners, so it is expensed and is not part of the price.\n\nThe most common slip is to value the shares on the announcement date, which gives $1,860,000. Another is to add the legal fees, which gives $1,760,000.",
       "followups": [
         "How is the $1,200,000 split between common stock and APIC?",
         "What if the share price rose to $36 at closing?",
-        "Would the cash also be measured at closing?"
+        "Would costs to issue the shares be expensed too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00599.mcq-explain-choices": 1,
     "MCQ-BAR-00599.mcq-concept": 3,
-    "MCQ-BAR-00599.mcq-steps": 1
+    "MCQ-BAR-00599.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01341.mcq-steps.v1",
+      "id": "MCQ-BAR-01341.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the 2-unit average.** 320 ÷ 2 = 160 hours.\n2. **Find the learning rate.** 160 ÷ 200 = 80%.\n3. **Apply the next doubling.** Average for 4 units = 160 × 0.80 = 128 hours.\n4. **Convert to a total.** 4 × 128 = 512 hours.\n5. **Set aside the costs.** The $45 wage rate and $3,000 of materials do not affect hours.\n\nCub should expect the first 4 units to take 512 hours. On the exam, build a small table of cumulative units, average hours, and total hours, doubling one row at a time.",
+      "text": "1. **Average for 2 units.** This model tracks the average time of all units made so far: 320 ÷ 2 = 160 hours.\n2. **Learning rate.** Output doubled from 1 unit to 2, and the average fell from 200 hours to 160: 160 ÷ 200 = 80%.\n3. **Average for 4 units.** Going from 2 units to 4 is one more doubling, so the average falls to 80% again: 160 × 0.80 = 128 hours.\n4. **Total hours.** Turn the average back into a total: 4 × 128 = **512 hours**.\n5. **Cost data.** The $45 wage rate and the $3,000 of materials stay out, because the question asks for hours.\n\nThe most common slip is to find the learning rate from the second unit's own time, 320 - 200 = 120 hours. That looks like a 60% curve and gives 288 hours. Another is to keep the 160-hour average for all 4 units, which gives 640 hours.",
       "followups": [
         "What would labor for units 3 and 4 cost?",
         "How many hours would the first 8 units take?",
         "What if the first 2 units had taken 360 hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01341.mcq-explain-choices": 3,
     "MCQ-BAR-01341.mcq-concept": 3,
-    "MCQ-BAR-01341.mcq-steps": 1
+    "MCQ-BAR-01341.mcq-steps": 2
   }
 }

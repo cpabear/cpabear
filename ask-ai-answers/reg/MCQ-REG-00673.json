@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00673.mcq-steps.v1",
+      "id": "MCQ-REG-00673.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Office supplies.** Ordinary and necessary: $3,000.\n2. **Airfare and hotel.** Business travel away from home; transportation and lodging are fully deductible: $2,000.\n3. **Travel meals.** 50% deductible: 50% × $400 = $200.\n4. **Home office.** Used regularly and exclusively as her principal place of business: $1,500.\n5. **Health insurance.** Not a Schedule C expense; it is an adjustment to income: $0 here.\n6. **Total.** $3,000 + $2,000 + $200 + $1,500 = $6,700.\n\nOn the exam, watch where a deduction goes, not just whether it is allowed. A deduction on Schedule C also lowers self-employment tax; an adjustment to income does not.",
+      "text": "1. **Office supplies.** They are an ordinary and necessary cost of running the business, so all of it counts: $3,000.\n2. **Airfare and hotel.** The trade show takes Jamie away from home on business, and transportation and lodging on such a trip are deductible in full: $2,000.\n3. **Travel meals.** Meals on a business trip are only 50% deductible: 50% × $400 = $200.\n4. **Home office.** It qualifies because she uses the space regularly and exclusively as her principal place of business: $1,500.\n5. **Health insurance.** The $6,000 stays off Schedule C. An owner deducts her own premiums as an adjustment to income on Schedule 1, which lowers AGI but not net profit or self-employment tax.\n6. **Schedule C total.** $3,000 + $2,000 + $200 + $1,500 = **$6,700**.\n\nThe most tempting slip is to add the health insurance because it is deductible somewhere on the return, which gives $12,700. Disallowing the travel meals altogether gives $6,500.",
       "followups": [
         "What if Jamie's meals had been with a client?",
-        "What if Jamie paid $1,000 of employee wages too?",
+        "Does the home office deduction have an income limit?",
         "Where does half of Jamie's self-employment tax go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00673.mcq-explain-choices": 1,
     "MCQ-REG-00673.mcq-concept": 1,
-    "MCQ-REG-00673.mcq-steps": 1
+    "MCQ-REG-00673.mcq-steps": 2
   }
 }

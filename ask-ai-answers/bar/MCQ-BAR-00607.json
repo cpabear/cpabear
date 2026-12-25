@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00607.mcq-steps.v1",
+      "id": "MCQ-BAR-00607.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List what goes to the sellers.** Cash of $400,000 and a 3-year note.\n2. **Measure the note at fair value.** $460,000, not the $500,000 face amount.\n3. **Add them.** $400,000 + $460,000 = $860,000.\n4. **Route the costs elsewhere.** The $35,000 of legal fees is expensed. The $15,000 of issue costs reduces the note's carrying amount.\n\nThe answer is $860,000.\n\nOn the exam, ask of each amount in the stem whether it goes to the former owners. Only what does, at fair value, is consideration.",
+      "text": "1. **What counts.** The consideration transferred is the acquisition-date fair value of what Panda gives the sellers. Here that is cash and a note.\n2. **Cash.** $400,000.\n3. **Note.** Use its $460,000 fair value. The $500,000 face amount is what Panda will pay in three years, not what the promise is worth on October 1.\n4. **Consideration transferred.** $400,000 + $460,000 = **$860,000**.\n5. **Legal fees.** The $35,000 goes to lawyers, not to the sellers, so it is expensed.\n6. **Note issue costs.** The $15,000 is a cost of borrowing. It reduces the note's carrying amount, to $460,000 - $15,000 = $445,000.\n\nThe most common slip is to use the note's face amount, which gives $900,000. Another is to add the legal fees, which gives $895,000. For each amount, ask whether the sellers receive it.",
       "followups": [
-        "What carrying amount does the note start with?",
-        "What if the note's fair value equaled its face?",
-        "Would the $35,000 change goodwill?"
+        "Would the $35,000 of legal fees change goodwill?",
+        "What if Panda had issued shares instead of a note?",
+        "How would an earn-out change the consideration?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00607.mcq-explain-choices": 1,
     "MCQ-BAR-00607.mcq-concept": 3,
-    "MCQ-BAR-00607.mcq-steps": 1
+    "MCQ-BAR-00607.mcq-steps": 2
   }
 }

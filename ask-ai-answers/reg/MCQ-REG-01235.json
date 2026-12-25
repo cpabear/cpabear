@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01235.mcq-steps.v1",
+      "id": "MCQ-REG-01235.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find net profit.** $210,000 - $120,000 = $90,000. Do not subtract the $30,000 of withdrawals.\n2. **Leave out nonbusiness income.** The $4,000 of savings interest is not self-employment income.\n3. **Apply 92.35%.** $90,000 × 92.35% = $83,115.\n4. **Check the wage base.** $83,115 is below $184,500, so the full 12.4% applies.\n5. **Apply 15.3%.** $83,115 × 15.3% = $12,717.\n6. **Note the deduction.** Half, $6,358, is an adjustment to income.\n\nTheo's SE tax is $12,717. On the exam, build net profit from business receipts and expenses only, then apply 92.35% before the rates.",
+      "text": "1. **Net profit.** Self-employment (SE) tax starts from Schedule C: $210,000 - $120,000 = $90,000. The employees' wages are already in the expenses.\n2. **Withdrawals.** The $30,000 stays out. Theo is not his own employee, so cash he takes from the business is neither a wage nor an expense.\n3. **Savings interest.** The $4,000 is investment income, not earnings from the repair business, so SE tax does not reach it.\n4. **Net earnings from self-employment.** The 92.35% factor stands in for an employer's deduction for its half of payroll taxes: $90,000 × 92.35% = $83,115.\n5. **SE tax.** Net earnings are below the $184,500 wage base and Theo has no wages, so the full 15.3% applies: $83,115 × 15.3% = **$12,717**.\n\nThe most common slip is to apply 15.3% to the full $90,000, which gives $13,770. Treating the withdrawals as Theo's salary gives $8,478.",
       "followups": [
         "What if net profit were $250,000 instead?",
-        "Where does Theo compute his SE tax?",
-        "Do the employees' wages reduce Theo's SE tax?"
+        "Where does Theo deduct half of this tax?",
+        "How would an S corporation change Theo's payroll taxes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01235.mcq-explain-choices": 3,
     "MCQ-REG-01235.mcq-concept": 3,
-    "MCQ-REG-01235.mcq-steps": 1
+    "MCQ-REG-01235.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01236.mcq-steps.v1",
+      "id": "MCQ-REG-01236.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with net profit.** $60,000.\n2. **Subtract the business-related adjustments.** $60,000 - $4,239 (half of SE tax) - $5,761 (SEP) = $50,000 of QBI.\n3. **Leave out nonbusiness income.** The $20,000 of wages and $2,000 of interest are not QBI.\n4. **Take 20% of QBI.** 20% × $50,000 = $10,000.\n5. **Compute the taxable income limit.** 20% × ($150,000 - $0 of net capital gain) = $30,000.\n6. **Take the lesser.** $10,000.\n\nIris's QBI deduction is $10,000. On the exam, reduce net profit by every business-related adjustment before taking 20%, then check the taxable income limit.",
+      "text": "1. **Starting point.** Qualified business income (QBI) begins with Schedule C net profit, $60,000.\n2. **Business deductions taken elsewhere.** Half of SE tax and the SEP contribution exist only because of the business, so they reduce QBI even though they are adjustments to income: $60,000 - $4,239 - $5,761 = $50,000.\n3. **Income that is not QBI.** The $20,000 of wages was earned as someone else's employee, and the $2,000 of interest comes from personal savings. Neither goes in.\n4. **20% of QBI.** 20% × $50,000 = $10,000.\n5. **Taxable income limit.** There is no net capital gain to remove: 20% × $150,000 = $30,000.\n6. **Lesser amount.** Taxable income is below the threshold for the SSTB and W-2 wage limits, so nothing else applies, and Iris deducts **$10,000**.\n\nThe most common slip is to take 20% of net profit, which gives $12,000. Adding her wages to QBI gives $14,000.",
       "followups": [
         "What if they had a $40,000 net capital gain?",
-        "Would a larger SEP contribution lower the deduction?",
+        "What if Iris also deducted self-employed health insurance?",
         "Is the QBI deduction an adjustment to income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01236.mcq-explain-choices": 3,
     "MCQ-REG-01236.mcq-concept": 3,
-    "MCQ-REG-01236.mcq-steps": 1
+    "MCQ-REG-01236.mcq-steps": 2
   }
 }

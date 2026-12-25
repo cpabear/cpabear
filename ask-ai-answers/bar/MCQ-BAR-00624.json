@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00624.mcq-steps.v1",
+      "id": "MCQ-BAR-00624.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the accounting.** The set is not a business, so this is an asset acquisition.\n2. **Compute the total cost.** $1,000,000 + $20,000 = $1,020,000.\n3. **Add the fair values.** $300,000 + $900,000 = $1,200,000.\n4. **Find the project's share.** $900,000 / $1,200,000 = 75%.\n5. **Allocate cost to the project.** 75% × $1,020,000 = $765,000.\n6. **Apply the IPR&D rule.** No alternative future use, so the $765,000 is expensed. The equipment's $255,000 is capitalized.\n\nThe answer is $765,000.\n\nOn the exam, in an asset acquisition allocate first, then decide what to expense. The expense is the project's share of cost, never its fair value.",
+      "text": "1. **Type of deal.** The set has no employees or substantive processes, so it is not a business. This is an asset acquisition, in which the total cost is spread over the assets and no goodwill arises.\n2. **Total cost.** Transaction costs are part of the cost of the assets: $1,000,000 + $20,000 = $1,020,000.\n3. **Project's share.** Cost is allocated by relative fair value. The assets are worth $300,000 + $900,000 = $1,200,000 together, so the project takes $900,000 ÷ $1,200,000 = 75%.\n4. **Cost of the project.** 75% × $1,020,000 = $765,000. The equipment takes the other $255,000 and is capitalized.\n5. **Expense.** In an asset acquisition, in-process research and development with no alternative future use is expensed at once: **$765,000**.\n\nThe most common slip is to expense the project at its $900,000 fair value, although Polar paid less than fair value for the set. Another is to apply the business combination rules, which expense only the $20,000 of legal costs.",
       "followups": [
         "What journal entry records this purchase?",
-        "What if the legal costs were $80,000?",
+        "What if the project had an alternative future use?",
         "Would contingent consideration change the cost here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00624.mcq-explain-choices": 1,
     "MCQ-BAR-00624.mcq-concept": 3,
-    "MCQ-BAR-00624.mcq-steps": 1
+    "MCQ-BAR-00624.mcq-steps": 2
   }
 }

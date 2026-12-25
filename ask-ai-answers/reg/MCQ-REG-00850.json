@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00850.mcq-steps.v1",
+      "id": "MCQ-REG-00850.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick out the investment income.** Interest and dividends of $300,000 and net capital gains of $100,000: $300,000 + $100,000 = $400,000.\n2. **Subtract the expenses of producing it.** $400,000 - $40,000 = $360,000 of net investment income.\n3. **Leave out the rest.** The $500,000 of contributions are gifts, not investment income. The $250,000 of grants are charitable distributions, not investment expenses.\n4. **Apply the §4940 rate.** 1.39% × $360,000 = $5,004.\n\nThe answer is $5,004.\n\nOn the exam, a table that mixes gifts, grants, and investment items is testing whether you can find the investment items. Mark them before you compute anything.",
+      "text": "1. **Investment income.** The tax reaches what the foundation earns on its investments, gains included: $300,000 + $100,000 = $400,000.\n2. **Investment expenses.** The tax is on net income, so the cost of earning it comes off: $400,000 - $40,000 = $360,000.\n3. **Contributions.** The $500,000 stays out, because gifts from the Bear family are not a return on investments.\n4. **Grants.** The $250,000 is how the foundation carries out its charitable purpose. It is not a cost of earning investment income, so it does not reduce the base.\n5. **Tax.** The §4940 rate for private foundations is 1.39%, not the 21% corporate rate: 1.39% × $360,000 = **$5,004**.\n\nThe most common slip is to tax gross investment income and forget the expenses, which gives $5,560. Counting the contributions as income gives $11,954.",
       "followups": [
-        "What if investment expenses were $60,000 instead?",
-        "Would $400,000 of grants change the tax?",
+        "How much must the foundation distribute each year?",
+        "What other excise taxes apply to private foundations?",
         "How does the 1.39% rate compare with the college endowment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00850.mcq-explain-choices": 1,
     "MCQ-REG-00850.mcq-concept": 3,
-    "MCQ-REG-00850.mcq-steps": 1
+    "MCQ-REG-00850.mcq-steps": 2
   }
 }

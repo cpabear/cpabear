@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01338.mcq-steps.v1",
+      "id": "MCQ-BAR-01338.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the per-unit amounts.** Price = $500,000 ÷ 10,000 = $50. Variable cost = $300,000 ÷ 10,000 = $30.\n2. **Restate sales for actual units.** 12,000 × $50 = $600,000.\n3. **Restate variable costs.** 12,000 × $30 = $360,000.\n4. **Keep fixed costs at budget.** $120,000.\n5. **Compute operating income.** $600,000 - $360,000 - $120,000 = $120,000.\n\nThe flexible budget shows operating income of $120,000. On the exam, flex only what varies: multiply per-unit amounts by actual units and carry fixed costs over unchanged. The actual $105,000 is not needed to build the flexible budget.",
+      "text": "1. **Budgeted price.** A flexible budget keeps the budgeted amounts per unit and changes only the volume. Work backward from the static budget: $500,000 ÷ 10,000 = $50 a unit.\n2. **Budgeted variable cost.** $300,000 ÷ 10,000 = $30 a unit.\n3. **Sales at actual volume.** 12,000 × $50 = $600,000.\n4. **Variable costs at actual volume.** 12,000 × $30 = $360,000.\n5. **Fixed costs.** They do not change with volume, so they stay at $120,000.\n6. **Operating income.** $600,000 - $360,000 - $120,000 = **$120,000**. The actual $105,000 stays out, because it is what this budget will be compared with.\n\nThe most common slip is to raise every line by 20%, fixed costs included, which gives $96,000. Another is to restate sales and leave variable costs at $300,000, which gives $180,000.",
       "followups": [
         "What is Panda's flexible budget variance for operating income?",
         "What if Panda had sold only 9,000 units?",
-        "How would a $10,000 fixed cost overrun show up?"
+        "Why does the static budget make May look good?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01338.mcq-explain-choices": 3,
     "MCQ-BAR-01338.mcq-concept": 3,
-    "MCQ-BAR-01338.mcq-steps": 1
+    "MCQ-BAR-01338.mcq-steps": 2
   }
 }

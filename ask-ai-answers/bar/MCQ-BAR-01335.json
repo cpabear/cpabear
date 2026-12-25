@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01335.mcq-steps.v1",
+      "id": "MCQ-BAR-01335.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the driver.** Selling expenses follow units sold, from the sales budget: 15,000 units, not the 16,500 to be produced.\n2. **Compute sales revenue.** 15,000 × $60 = $900,000.\n3. **Compute commissions.** $900,000 × 5% = $45,000.\n4. **Compute shipping.** 15,000 × $2 = $30,000.\n5. **Add fixed expenses.** Fixed selling and administrative expenses are $40,000, including the $8,000 of depreciation, which stays in an expense budget.\n6. **Total.** $45,000 + $30,000 + $40,000 = $115,000.\n\nCub should budget $115,000. On the exam, check whether the question asks for an expense or a cash payment: only the cash budget drops depreciation.",
+      "text": "1. **Units that matter.** Commissions and shipping arise when goods are sold, so this budget is built on the 15,000 units sold. The 16,500 units produced drive the materials, labor, and overhead budgets instead.\n2. **Commissions.** 5% of sales revenue: 15,000 × $60 × 5% = $45,000.\n3. **Shipping.** 15,000 × $2 = $30,000.\n4. **Fixed expenses.** Use the full $40,000. The $8,000 of depreciation uses no cash, but it is still an expense, and this is an expense budget.\n5. **Total.** $45,000 + $30,000 + $40,000 = **$115,000**.\n\nThe most common slip is to base commissions and shipping on production, which gives $122,500. Another is to take out the depreciation, which gives $107,000. That is the cash Cub will pay, the figure for the cash budget.",
       "followups": [
-        "What would the cash payments for these expenses be?",
         "What if commissions were paid the month after the sale?",
-        "How would a flexible budget treat these expenses?"
+        "How would a flexible budget treat these expenses?",
+        "Where does the cost of the 1,500 extra units go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01335.mcq-explain-choices": 3,
     "MCQ-BAR-01335.mcq-concept": 3,
-    "MCQ-BAR-01335.mcq-steps": 1
+    "MCQ-BAR-01335.mcq-steps": 2
   }
 }

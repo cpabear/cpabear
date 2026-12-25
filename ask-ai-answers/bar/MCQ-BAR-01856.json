@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01856.mcq-steps.v1",
+      "id": "MCQ-BAR-01856.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the original encumbrance.** 400 × $150 = $60,000.\n2. **Reverse the part received at its estimate.** 250 × $150 = $37,500, not the $38,750 invoice.\n3. **Find the encumbrance still open.** $60,000 - $37,500 = $22,500, which is also 150 × $150.\n4. **Cancel the rest.** Reversing the $22,500 encumbrance, with no expenditure, frees $22,500 of the appropriation.\n\nThe cancellation increases the available appropriation by $22,500. On the exam, price every open part of an order at its original estimate, never at the invoice price of what has already arrived.",
+      "text": "1. **Original encumbrance.** The order set aside its full estimated cost: 400 × $150 = $60,000.\n2. **Chairs received in June.** Their encumbrance is reversed at the estimate, because that is the amount recorded: 250 × $150 = $37,500. The $38,750 invoice is the expenditure, a separate entry.\n3. **Encumbrance still open.** $60,000 - $37,500 = $22,500, which is also 150 chairs × $150.\n4. **Cancellation in August.** The city reverses the open encumbrance. No chairs will come, so no expenditure takes its place, and the available appropriation rises by **$22,500**.\n\nThe most common slip is to reverse the June encumbrance at the invoice amount: $60,000 - $38,750 = $21,250. Another is to price the canceled chairs at the $155 paid for each chair that came: 150 × $155 = $23,250. An open order always stays at its original estimate.",
       "followups": [
         "What were the June entries for the 250 chairs?",
         "What if the 250 chairs had cost $36,000?",
-        "Would the cancellation change Year 2 expenditures?"
+        "What if the 150 chairs were still on order at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01856.mcq-explain-choices": 3,
     "MCQ-BAR-01856.mcq-concept": 3,
-    "MCQ-BAR-01856.mcq-steps": 1
+    "MCQ-BAR-01856.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01322.mcq-steps.v2",
+      "id": "MCQ-REG-01322.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Identify the political expenditures.** Advertisements and mailings supporting candidates: $50,000 + $30,000 = $80,000. Lobbying for a bill is not included.\n2. **Compute net investment income.** Interest, dividends, and net capital gains, less the expenses of producing them: $30,000 + $25,000 + $10,000 - $5,000 = $60,000. Dues are not investment income.\n3. **Take the lesser.** The lesser of $80,000 and $60,000 is $60,000.\n4. **Apply the 21% rate.** 21% × $60,000 = $12,600.\n\nThe union's §527(f) tax is $12,600. On the exam, compute both amounts before choosing, and strike lobbying and dues before you add anything.",
+      "text": "1. **Political expenditures.** The advertisements and mailings support candidates: $50,000 + $30,000 = $80,000.\n2. **Lobbying.** The $40,000 was spent on a bill, not on an election, so it is not a political expenditure.\n3. **Net investment income.** Take interest, dividends, and gains, less the cost of earning them: $30,000 + $25,000 + $10,000 - $5,000 = $60,000.\n4. **Dues.** The $2,400,000 comes from members, not from investments, so it stays out.\n5. **Taxable amount.** Section 527(f) taxes the lesser of the two totals. Its aim is to keep untaxed investment income from paying for campaigns, so it never reaches more than that income: $60,000.\n6. **Tax.** 21% × $60,000 = **$12,600**. The union keeps its exemption, because politics is not its primary activity.\n\nThe most common slip is to tax the political spending itself, which gives $16,800. Leaving the capital gains out of investment income gives $10,500.",
       "followups": [
-        "What if net investment income exceeded the political spending?",
+        "What if net investment income were $90,000?",
         "Would a §501(c)(6) business league compute it the same way?",
-        "Would the answer change if lobbying were $100,000?"
+        "What if a §501(c)(3) charity ran these advertisements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01322.mcq-explain-choices": 4,
     "MCQ-REG-01322.mcq-concept": 4,
-    "MCQ-REG-01322.mcq-steps": 2
+    "MCQ-REG-01322.mcq-steps": 3
   }
 }

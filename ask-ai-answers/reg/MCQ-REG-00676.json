@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00676.mcq-steps.v1",
+      "id": "MCQ-REG-00676.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Client meals.** 50%: 50% × $3,000 = $1,500.\n2. **Travel meals.** 50%: 50% × $1,200 = $600.\n3. **Holiday party for all employees.** 100%: $2,500.\n4. **Basketball tickets.** Entertainment: $0.\n5. **On-premises lunches for Bear Co.'s convenience.** Not deductible starting in 2026: $0.\n6. **Total.** $1,500 + $600 + $2,500 = $4,600.\n\nOn the exam, sort each item into 100%, 50%, or 0% before you multiply. The year matters: on-premises meals for the employer's convenience moved to 0% in 2026.",
+      "text": "1. **Client meals.** Jamie was present, the purpose was business, and the meals were not lavish, so half is deductible: 50% × $3,000 = $1,500.\n2. **Travel meals.** Meals on a business trip away from home get the same 50%: 50% × $1,200 = $600.\n3. **Holiday party.** A party for all employees is an exception to the 50% limit, so the full $2,500 counts.\n4. **Basketball tickets.** They are entertainment, not meals, and entertainment is not deductible even with a clear business purpose: $0.\n5. **On-premises lunches.** Starting in 2026, meals an employer provides on its premises for its own convenience are not deductible at all: $0.\n6. **Total.** $1,500 + $600 + $2,500 = **$4,600**.\n\nThe year is the trap here. Through 2025, half of the on-premises lunches would have counted, and using that old rule gives $5,100. Treating the basketball tickets as client meals gives $5,000.",
       "followups": [
-        "What if Jamie took clients to a concert instead?",
-        "What would a 2025 question have allowed for the lunches?",
-        "What if the client meals were lavish?"
+        "What if the client meals were lavish?",
+        "Are the on-premises lunches taxable to the employees?",
+        "What if nobody from Bear Co. attended the client meals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00676.mcq-explain-choices": 1,
     "MCQ-REG-00676.mcq-concept": 1,
-    "MCQ-REG-00676.mcq-steps": 1
+    "MCQ-REG-00676.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00124.mcq-steps.v1",
+      "id": "MCQ-BAR-00124.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sales.** 32,000 × $45 = $1,440,000.\n2. **Variable cost per unit.** $18 manufacturing + $3 selling = $21.\n3. **Contribution margin.** $1,440,000 - (32,000 × $21) = $1,440,000 - $672,000 = $768,000.\n4. **Fixed overhead per unit.** $240,000 ÷ 40,000 units produced = $6.\n5. **Absorption cost per unit.** $18 + $6 = $24.\n6. **Gross margin.** $1,440,000 - (32,000 × $24) = $1,440,000 - $768,000 = $672,000.\n\nThe answer is $768,000; $672,000.\n\nOn the exam, keep the order of a \"respectively\" question straight: contribution margin first, then gross margin. And leave the $90,000 of fixed selling and administrative cost out of both margins.",
+      "text": "1. **Contribution margin per unit.** Variable costing deducts every variable cost, selling as well as manufacturing: $45 - $18 - $3 = $24.\n2. **Contribution margin.** 32,000 units sold × $24 = $768,000.\n3. **Fixed overhead per unit.** Absorption costing makes fixed overhead a product cost, spread over the units produced, not the units sold: $240,000 ÷ 40,000 = $6.\n4. **Gross margin per unit.** Gross margin deducts only the cost of making the product: $45 - $18 - $6 = $21. The $3 selling cost comes off later.\n5. **Gross margin.** 32,000 × $21 = $672,000.\n6. **Order.** The question asks for contribution margin first: **$768,000; $672,000**. The $90,000 of fixed selling and administrative cost is deducted after both margins.\n\nBoth common slips misplace the $3 selling cost. Leaving it out of contribution margin gives $864,000. Putting it in cost of goods sold gives a gross margin of $576,000.",
       "followups": [
         "What is operating income under absorption costing?",
         "What is operating income under variable costing?",
         "Why does the income gap equal 8,000 units × $6?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00124.mcq-explain-choices": 1,
     "MCQ-BAR-00124.mcq-concept": 1,
-    "MCQ-BAR-00124.mcq-steps": 1
+    "MCQ-BAR-00124.mcq-steps": 2
   }
 }

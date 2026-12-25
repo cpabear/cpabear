@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01547.mcq-steps.v1",
+      "id": "MCQ-BAR-01547.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find precombination service completed.** 2 years.\n2. **Find the total service period.** 2 years before plus 3 years after = 5 years.\n3. **Pick the denominator.** The greater of the 5-year total and the 4-year original period: 5 years.\n4. **Compute the consideration portion.** $500,000 (Panda's award) × 2/5 = $200,000.\n5. **Compute the compensation portion.** $550,000 (Bear's award) - $200,000 = $350,000, recognized over the 3 remaining years.\n\n$200,000 goes in the consideration transferred. On the exam, always start from the acquiree's award value, and compare the total and original service periods before you divide.",
+      "text": "1. **Purpose of the split.** Part of the replacement award pays for work already done for Panda, which is part of the price. The rest pays for future work for Bear, which is compensation.\n2. **Service before the combination.** 2 years.\n3. **Total service period.** Bear's options need 3 more years: 2 + 3 = 5 years.\n4. **Denominator.** Use the greater of the total service period (5 years) and the original vesting period (4 years), so 5.\n5. **Amount in the consideration.** Apply the fraction to the value of Panda's own options: $500,000 × 2/5 = **$200,000**.\n6. **Compensation cost.** $550,000 - $200,000 = $350,000, recognized over the next 3 years.\n\nThe most common slip is to divide by the original 4 years, which gives $250,000. Another is to apply 2/5 to Bear's $550,000 award, which gives $220,000. The extra $50,000 of value was never earned at Panda.",
       "followups": [
         "How much compensation cost does Bear recognize in Year 1?",
         "What if the replacement vested after only 1 more year?",
         "Does this $200,000 increase goodwill?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01547.mcq-explain-choices": 1,
     "MCQ-BAR-01547.mcq-concept": 3,
-    "MCQ-BAR-01547.mcq-steps": 1
+    "MCQ-BAR-01547.mcq-steps": 2
   }
 }

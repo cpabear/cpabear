@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01853.mcq-steps.v1",
+      "id": "MCQ-BAR-01853.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find police's final appropriation.** $4,000,000 + $120,000 = $4,120,000.\n2. **Find parks' final appropriation.** $900,000 - $120,000 = $780,000.\n3. **Compare police.** Spent $4,090,000 against $4,120,000: $30,000 under, so no overexpenditure.\n4. **Compare parks.** Spent $800,000 against $780,000: $20,000 over.\n5. **Apply the legal level of control.** Control is at the department level, so police's unused $30,000 cannot offset the parks overrun.\n\nThe overexpenditure is $20,000. On the exam, update each department's appropriation for every transfer first, then compare spending at the legal level of control the question names.",
+      "text": "1. **Police's final appropriation.** A transfer between appropriations raises one department's limit and lowers the other's. Police received it: $4,000,000 + $120,000 = $4,120,000.\n2. **Parks' final appropriation.** $900,000 - $120,000 = $780,000.\n3. **Police's spending.** $4,090,000 is within its limit, with $4,120,000 - $4,090,000 = $30,000 unused.\n4. **Parks' spending.** $800,000 is over its limit: $800,000 - $780,000 = $20,000.\n5. **Level of control.** The law limits each department on its own, so police's unused $30,000 cannot cover the parks overrun. The overexpenditure is **$20,000**.\n\nThe most common slip is to compare totals. Spending of $4,890,000 is under the $4,900,000 appropriated in all, which suggests $0. Another is to use the original appropriations, which makes police look $90,000 over and parks look fine.",
       "followups": [
         "What if the board had moved $150,000 instead?",
         "How does the transfer affect Budgetary Fund Balance?",
-        "What is the available appropriation for police at year-end?"
+        "What if the legal level of control were the fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01853.mcq-explain-choices": 3,
     "MCQ-BAR-01853.mcq-concept": 3,
-    "MCQ-BAR-01853.mcq-steps": 1
+    "MCQ-BAR-01853.mcq-steps": 2
   }
 }

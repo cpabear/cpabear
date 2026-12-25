@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01336.mcq-steps.v1",
+      "id": "MCQ-BAR-01336.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find May's purchases.** 50% of June's sales: 50% × $260,000 = $130,000.\n2. **Find June's purchases.** 50% of July's sales: 50% × $300,000 = $150,000.\n3. **Pay the current month's share.** 30% of June's purchases: 30% × $150,000 = $45,000.\n4. **Pay the prior month's share.** 70% of May's purchases: 70% × $130,000 = $91,000.\n5. **Add them.** $45,000 + $91,000 = $136,000.\n\nKodiak should budget $136,000 of payments for merchandise in June. On the exam, write out each month's purchases first, then apply the payment pattern, and ignore the collection terms, which affect receipts.",
+      "text": "1. **May's purchases.** Kodiak buys in each month for the next month's sales, so May's purchases depend on June: 50% × $260,000 = $130,000.\n2. **June's purchases.** They depend on July: 50% × $300,000 = $150,000.\n3. **June's bill paid in June.** 30% is paid in the month of purchase: 30% × $150,000 = $45,000.\n4. **May's bill paid in June.** The other 70% is paid a month later: 70% × $130,000 = $91,000.\n5. **Payments in June.** $45,000 + $91,000 = **$136,000**.\n6. **Collections.** The 60% stays out, because it decides what Kodiak receives from customers, not what it pays suppliers.\n\nThe most common slip is to base each month's purchases on that month's own sales, which gives $123,000. Another is to swap the 30% and the 70%, which gives $144,000.",
       "followups": [
         "What balance of accounts payable remains at June 30?",
         "What if Kodiak paid 50% in the month of purchase?",
-        "What if purchases were 60% of next month's sales?"
+        "What does Kodiak pay for merchandise in May?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01336.mcq-explain-choices": 3,
     "MCQ-BAR-01336.mcq-concept": 3,
-    "MCQ-BAR-01336.mcq-steps": 1
+    "MCQ-BAR-01336.mcq-steps": 2
   }
 }

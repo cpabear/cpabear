@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00866.mcq-steps.v1",
+      "id": "MCQ-REG-00866.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List each purchase.** Office furniture $30,000; computers $10,000; merchandise for resale $5,000.\n2. **Remove anything already taxed.** The computer seller collected State K sales tax, so the $10,000 drops out.\n3. **Remove anything bought for resale.** The $5,000 of merchandise is exempt; it will be taxed when Polar sells it.\n4. **Tax what is left.** Only the $30,000 of office furniture remains: 6% × $30,000 = $1,800.\n\nThe answer is $1,800.\n\nOn the exam, a seller's lack of nexus does not end the tax; it only moves the duty from the seller to the buyer.",
+      "text": "1. **Rule.** A buyer owes use tax, at the sales tax rate, on taxable goods it uses in its state when the seller did not collect that state's sales tax. Test each purchase against it.\n2. **Office furniture.** Polar uses it in State K, and the seller charged nothing, so $30,000 is taxable. The seller's lack of nexus means only that State K cannot make the seller collect.\n3. **Computers.** The seller already collected State K's tax. A use tax would tax the same $10,000 twice, so it stays out.\n4. **Merchandise.** Goods bought for resale are exempt. State K gets its tax when Polar sells them at retail, so the $5,000 stays out too.\n5. **Use tax.** 6% × $30,000 = **$1,800**.\n\nThe most tempting slip is to think that a seller with no nexus means no tax, which gives $0. Taxing the merchandise as well gives $2,100.",
       "followups": [
         "What if the merchandise were for Polar's own use?",
-        "What if Polar also bought $8,000 of supplies tax-free?",
-        "What if State K's rate were 7%?"
+        "When can State K make a remote seller collect tax?",
+        "Does P.L. 86-272 protect sellers from collecting sales tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00866.mcq-explain-choices": 3,
     "MCQ-REG-00866.mcq-concept": 3,
-    "MCQ-REG-00866.mcq-steps": 1
+    "MCQ-REG-00866.mcq-steps": 2
   }
 }

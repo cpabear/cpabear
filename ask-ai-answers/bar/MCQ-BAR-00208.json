@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00208.mcq-steps.v1",
+      "id": "MCQ-BAR-00208.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick the right benchmark.** The loan is priced off SOFR, so test interest against SOFR, not inflation.\n2. **Use the expected rate, not today's.** SOFR is expected to average 4.5% in Year 2.\n3. **Add the spread.** 4.5% + 2% = 6.5%.\n4. **Compute interest.** 6.5% × $8,000,000 = $520,000.\n5. **Compare with the projection.** $520,000 - $420,000 = $100,000 understated.\n\nThe answer is $520,000.\n\nOn the exam, a variable-rate loan's projected interest uses the benchmark rate expected over the period plus the loan's spread. Today's rate is a distractor unless the question says rates will stay where they are.",
+      "text": "1. **Benchmark.** The loan's rate follows SOFR, so test its interest against SOFR. The 3% inflation forecast is for testing projected cost increases, and it stays out.\n2. **Expected SOFR.** The projection covers Year 2, so use the 4.5% average expected for that year, not today's 5.0%.\n3. **Loan rate.** The lender charges a spread on top of the benchmark: 4.5% + 2% = 6.5%.\n4. **Interest expense.** The balance stays the same all year: 6.5% × $8,000,000 = **$520,000**.\n5. **Comparison.** The projection shows $520,000 - $420,000 = $100,000 too little, so its pretax income is too high by the same amount.\n\nThe most common slip is to use today's SOFR. That makes the loan rate 7.0% and gives $560,000. Another is to forget the 2% spread, which gives $360,000.",
       "followups": [
         "How should the analyst fix the $100,000 difference?",
         "What if the spread were 3% instead?",
         "Would the prime rate work for this test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00208.mcq-explain-choices": 1,
     "MCQ-BAR-00208.mcq-concept": 3,
-    "MCQ-BAR-00208.mcq-steps": 1
+    "MCQ-BAR-00208.mcq-steps": 2
   }
 }

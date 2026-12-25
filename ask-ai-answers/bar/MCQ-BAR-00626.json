@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00626.mcq-steps.v1",
+      "id": "MCQ-BAR-00626.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Value the shares on the acquisition date.** 50,000 × $24 = $1,200,000.\n2. **Credit par to common stock.** 50,000 × $1 = $50,000.\n3. **Credit the rest to APIC.** $1,200,000 - $50,000 = $1,150,000.\n4. **Deduct the issuance costs from APIC.** $1,150,000 - $30,000 = $1,120,000.\n5. **Expense the deal fees.** The $45,000 of legal and advisory fees does not affect APIC.\n\nThe answer is $1,120,000.\n\nOn the exam, sort deal costs by what they pay for: issuing shares reduces APIC, issuing debt reduces the debt's carrying amount, and everything else is expensed.",
+      "text": "1. **Fair value of the shares.** Measure them on August 1, when Grizzly obtains control: 50,000 × $24 = $1,200,000. The $26 announcement price is not used.\n2. **Common stock.** Only par goes here: 50,000 × $1 = $50,000.\n3. **Additional paid-in capital (APIC) before costs.** The rest of the fair value: $1,200,000 - $50,000 = $1,150,000.\n4. **Issuance costs.** Registering and issuing shares is a cost of raising equity, so it reduces the amount raised: $1,150,000 - $30,000 = **$1,120,000**.\n5. **Legal and advisory fees.** The $45,000 pays for doing the deal, not for issuing shares, so it is expensed and does not touch APIC.\n\nThe most common slip is to expense the $30,000 along with the legal fees, which leaves APIC at $1,150,000. Another is to forget that par goes to common stock, which gives $1,170,000.",
       "followups": [
         "What is the total credit to equity, net of costs?",
-        "What if Grizzly paid $60,000 to register the shares?",
-        "How much expense does Grizzly record on August 1?"
+        "What amount is the consideration transferred?",
+        "How are costs to issue debt treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00626.mcq-explain-choices": 1,
     "MCQ-BAR-00626.mcq-concept": 1,
-    "MCQ-BAR-00626.mcq-steps": 1
+    "MCQ-BAR-00626.mcq-steps": 2
   }
 }

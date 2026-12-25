@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01237.mcq-steps.v1",
+      "id": "MCQ-REG-01237.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check at-risk.** The loss clears it.\n2. **Check passive.** Owen materially participates, so the loss is not passive.\n3. **Find the net business loss.** $290,000, with no other business income to net against it. Wages do not count.\n4. **Compare with the threshold.** $290,000 - $256,000 = $34,000 of excess business loss.\n5. **Split the loss.** Owen deducts $256,000 in 2026; the $34,000 becomes an NOL carryforward.\n\nOwen deducts $256,000. On the exam, run the limits in order and remember that wages never count as business income for the excess business loss limit.",
+      "text": "1. **At-risk limit.** A Schedule C loss must pass three limits before it offsets other income. The question says that Owen's loss clears this one.\n2. **Passive activity rules.** Owen materially participates in the guide service, so the loss is not passive and may offset wages.\n3. **Net business loss.** The third limit compares business deductions with business income only. Wages earned as an employee do not count as business income, so the $400,000 stays out and the net loss is the full $290,000.\n4. **Excess business loss.** The part above the threshold is disallowed for 2026: $290,000 - $256,000 = $34,000. It becomes a net operating loss (NOL) carryforward, so it is postponed, not lost.\n5. **Deductible loss.** $290,000 - $34,000 = **$256,000**.\n\nThe most common slip is to deduct all $290,000 because the wages are large enough to absorb it. Another is to report the excess, $34,000, which is the part Owen may not deduct.",
       "followups": [
-        "Does the loss reduce Owen's self-employment tax?",
+        "What if Owen did not materially participate?",
         "Is the excess business loss limit still temporary?",
-        "What happens to the $34,000 after 2026?"
+        "How can Owen use the $34,000 after 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01237.mcq-explain-choices": 3,
     "MCQ-REG-01237.mcq-concept": 3,
-    "MCQ-REG-01237.mcq-steps": 1
+    "MCQ-REG-01237.mcq-steps": 2
   }
 }

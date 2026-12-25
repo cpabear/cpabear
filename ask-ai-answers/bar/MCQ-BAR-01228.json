@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01228.mcq-steps.v1",
+      "id": "MCQ-BAR-01228.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Use the final appropriation.** $2,400,000 + $100,000 amendment = $2,500,000.\n2. **Total the expenditures.** Goods received are recorded at the invoices, $690,000. Add the costs that were not encumbered, $1,300,000: $690,000 + $1,300,000 = $1,990,000.\n3. **Find the outstanding encumbrances.** Orders issued at estimate less the estimate for goods received: $900,000 - $700,000 = $200,000.\n4. **Compute what is available.** $2,500,000 - $1,990,000 - $200,000 = $310,000.\n\nThe answer is $310,000.\n\nOn the exam, keep two numbers apart for goods received: the estimate comes off encumbrances, and the invoice goes into expenditures.",
+      "text": "1. **Final appropriation.** The council's amendment changed the legal limit, so use the amended amount, $2,500,000, not the original $2,400,000.\n2. **Expenditures.** Goods received count at their invoices, because that is what the city actually owes. Add the costs that were never encumbered: $690,000 + $1,300,000 = $1,990,000.\n3. **Outstanding encumbrances.** When goods arrive, their encumbrance is reversed at the estimate it was recorded at: $900,000 - $700,000 = $200,000 still on order. These orders are not expenditures, but the money is already promised, so it is not available.\n4. **Available appropriation.** $2,500,000 - $1,990,000 - $200,000 = **$310,000**.\n\nThe most common slip is to use one amount for the goods received in both places. Counting them as spending at the $700,000 estimate gives $300,000. Another is to ignore the open orders, which gives $510,000.",
       "followups": [
         "What if $50,000 of the open orders were canceled?",
         "How are the open orders reported in fund balance?",
-        "Would $310,000 carry over to Year 3?"
+        "Would the $310,000 carry over to Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01228.mcq-explain-choices": 1,
     "MCQ-BAR-01228.mcq-concept": 3,
-    "MCQ-BAR-01228.mcq-steps": 1
+    "MCQ-BAR-01228.mcq-steps": 2
   }
 }

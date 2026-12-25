@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00207.mcq-steps.v1",
+      "id": "MCQ-BAR-00207.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Project current assets.** 30% × $6,000,000 = $1,800,000.\n2. **Project the spontaneous liabilities.** 12% × $6,000,000 = $720,000.\n3. **Add the note at its planned amount.** $480,000: current, because it is due within a year, but not tied to sales.\n4. **Total current liabilities.** $720,000 + $480,000 = $1,200,000.\n5. **Compute the current ratio.** $1,800,000 ÷ $1,200,000 = 1.50.\n6. **Leave out the long-term debt.** It is not a current liability.\n\nThe answer is 1.50.\n\nOn the exam, sort every liability twice: is it current, and does it grow with sales? A short-term bank note is current but not spontaneous.",
+      "text": "1. **Current assets.** They move with sales, so apply their usual percentage to projected sales: 30% × $6,000,000 = $1,800,000.\n2. **Payables and accruals.** These are spontaneous liabilities, which grow on their own as activity rises: 12% × $6,000,000 = $720,000.\n3. **Note payable.** It is due within a year, so it is current. Its size is a financing decision, though, and Bear plans to keep it at $480,000 whatever sales do.\n4. **Current liabilities.** $720,000 + $480,000 = $1,200,000. The $2,000,000 of long-term debt stays out.\n5. **Current ratio.** $1,800,000 ÷ $1,200,000 = **1.50**.\n\nThe most common slip is to grow the note with sales, to $576,000, which gives 1.39. Another is to drop the note because it does not grow with sales, which gives 2.50. Ask two separate questions of each liability: is it current, and does it move with sales?",
       "followups": [
         "What if payables ran at 15% of sales?",
-        "Would a covenant minimum of 1.5 be met?",
+        "What was Bear's current ratio in Year 1?",
         "How would new long-term borrowing change the ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00207.mcq-explain-choices": 1,
     "MCQ-BAR-00207.mcq-concept": 3,
-    "MCQ-BAR-00207.mcq-steps": 1
+    "MCQ-BAR-00207.mcq-steps": 2
   }
 }

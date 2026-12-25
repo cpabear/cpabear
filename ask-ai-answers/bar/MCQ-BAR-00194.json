@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00194.mcq-steps.v1",
+      "id": "MCQ-BAR-00194.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Project Year 2 sales.** $4,000,000 × 1.20 = $4,800,000.\n2. **Find the average quarter.** $4,800,000 ÷ 4 = $1,200,000.\n3. **Apply the third-quarter index.** $1,200,000 × 1.25 = $1,500,000.\n4. **Check the direction.** The index is above 1.00, so the third quarter should come out above the average quarter, and $1,500,000 does.\n\nThe answer is $1,500,000.\n\nOn the exam, multiply by the index to forecast a season and divide by it to strip a season out of actual results. If the forecast for a busy quarter comes out below average, the division went the wrong way.",
+      "text": "1. **Year 2 sales.** Growth applies to the whole year, so project the year before splitting it: $4,000,000 × 1.20 = $4,800,000.\n2. **Average quarter.** A seasonal index compares each quarter with an average one: $4,800,000 ÷ 4 = $1,200,000.\n3. **Third quarter.** An index of 1.25 means the quarter runs 25% above average, so multiply: $1,200,000 × 1.25 = **$1,500,000**.\n4. **Check.** The four indexes add up to 4.00, so the four forecasts add back to the year: $900,000 + $1,020,000 + $1,500,000 + $1,380,000 = $4,800,000.\n\nThe most common slip is to apply the index to Year 1's average quarter of $1,000,000, which leaves out the growth and gives $1,250,000. Another is to divide by the index, which gives $960,000. That puts a busy quarter below the average, a sign that the step went the wrong way.",
       "followups": [
         "What if growth were 10% instead of 20%?",
-        "Why multiply by the index rather than divide?",
-        "Which quarter would have the lowest forecast?"
+        "How would I remove the season from actual results?",
+        "What would $1,000,000 of first-quarter sales suggest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00194.mcq-explain-choices": 1,
     "MCQ-BAR-00194.mcq-concept": 1,
-    "MCQ-BAR-00194.mcq-steps": 1
+    "MCQ-BAR-00194.mcq-steps": 2
   }
 }

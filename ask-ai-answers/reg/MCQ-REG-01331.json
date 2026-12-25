@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01331.mcq-steps.v1",
+      "id": "MCQ-REG-01331.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm combined reporting applies.** The subsidiaries are commonly owned and form a unitary business, and State M requires combined reporting.\n2. **Use combined income.** $2,400,000, after eliminating intercompany sales.\n3. **Build the group's sales factor without intercompany sales.** Leave out the $8,000,000 Bear Manufacturing sold to Bear Retail. Outside sales are $3,000,000 + $9,000,000 = $12,000,000.\n4. **Compute State M's factor.** $3,000,000 ÷ $12,000,000 = 25%.\n5. **Apportion.** 25% × $2,400,000 = $600,000.\n\nThe group's income apportioned to State M is $600,000. On the exam, eliminate intercompany sales from the factors as well as from income, and set each member's separate income aside.",
+      "text": "1. **Reporting method.** The two subsidiaries have one owner, and one sells everything the other makes, so they are a unitary business. State M requires combined reporting, which treats the group as one company.\n2. **Income to apportion.** Use the combined $2,400,000. Bear Manufacturing's separate $400,000 stays out, because it depends on the prices one member charges the other.\n3. **Sales everywhere.** One company cannot sell to itself, so leave the $8,000,000 of intercompany sales out of the factor too: $3,000,000 + $9,000,000 = $12,000,000.\n4. **Sales factor.** $3,000,000 ÷ $12,000,000 = 25%.\n5. **State M's share.** 25% × $2,400,000 = **$600,000**.\n\nThe most common slip is to eliminate the intercompany sales from income but leave them in the denominator. The factor becomes $3,000,000 ÷ $20,000,000 = 15%, which gives $360,000. Using Bear Manufacturing's separate income gives $400,000, the answer under separate entity reporting.",
       "followups": [
-        "What would State M tax under separate entity reporting?",
-        "What would the factor be with intercompany sales included?",
+        "Why does State N's lack of income tax matter?",
+        "What makes related corporations a unitary business?",
         "How would an equally weighted formula change the computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01331.mcq-explain-choices": 1,
     "MCQ-REG-01331.mcq-concept": 3,
-    "MCQ-REG-01331.mcq-steps": 1
+    "MCQ-REG-01331.mcq-steps": 2
   }
 }

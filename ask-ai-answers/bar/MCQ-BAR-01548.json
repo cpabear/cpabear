@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01548.mcq-steps.v1",
+      "id": "MCQ-BAR-01548.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the consideration.** $1,500,000 in cash, with no NCI and no previously held interest.\n2. **Use fair values, not carrying amounts.** Identifiable assets $1,600,000; liabilities $400,000.\n3. **Drop Polar's recorded goodwill.** It is not an identifiable asset, so the $150,000 stays out.\n4. **Compute identifiable net assets.** $1,600,000 - $400,000 = $1,200,000.\n5. **Compute goodwill.** $1,500,000 - $1,200,000 = $300,000.\n\nGoodwill is $300,000. On the exam, cross out any goodwill on the acquiree's balance sheet before you total its net assets.",
+      "text": "1. **Consideration.** $1,500,000 in cash. Bear buys every share at once, so there is no noncontrolling interest and no previously held interest to add.\n2. **Identifiable net assets.** Use fair values, not carrying amounts: $1,600,000 - $400,000 = $1,200,000.\n3. **Polar's old goodwill.** The $150,000 stays out. Goodwill is not an identifiable asset, because it cannot be separated from the business. Whatever is left of its value is part of what Bear now pays for the company as a whole.\n4. **New goodwill.** $1,500,000 - $1,200,000 = **$300,000**. It takes the place of the goodwill on Polar's books.\n\nThe most common slip is to count Polar's old goodwill among the net assets, which gives $150,000. Adding it to the new goodwill instead gives $450,000. Another is to use carrying amounts, which make the net assets $1,000,000 and goodwill $500,000.",
       "followups": [
-        "What if Polar's assets were worth only $1,400,000?",
         "How would a private company report this goodwill later?",
-        "Would an unrecorded customer list change the answer?"
+        "Would an unrecorded customer list change the answer?",
+        "What if Bear had bought only 80% of the shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01548.mcq-explain-choices": 3,
     "MCQ-BAR-01548.mcq-concept": 3,
-    "MCQ-BAR-01548.mcq-steps": 1
+    "MCQ-BAR-01548.mcq-steps": 2
   }
 }

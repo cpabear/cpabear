@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01230.mcq-steps.v1",
+      "id": "MCQ-BAR-01230.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the final appropriation.** $600,000.\n2. **Total the expenditures.** Costs not encumbered, $380,000, plus the equipment received at its actual invoice, $52,000: $380,000 + $52,000 = $432,000.\n3. **Find outstanding encumbrances.** $90,000 encumbered, less $50,000 reversed for the equipment received, less $40,000 reversed on cancellation: $90,000 - $50,000 - $40,000 = $0.\n4. **Compute what is available.** $600,000 - $432,000 - $0 = $168,000.\n\nThe answer is $168,000.\n\nOn the exam, once an order is fully received or canceled, forget its estimate. Only the actual invoices count against the appropriation.",
+      "text": "1. **Expenditures.** The equipment counts at its $52,000 invoice, because that is what the city owes. Add the costs that were never encumbered: $380,000 + $52,000 = $432,000.\n2. **Encumbrance for the equipment received.** It is reversed at the $50,000 estimate: $90,000 - $50,000 = $40,000 still on order.\n3. **Cancellation.** No more goods will come, so the last $40,000 is reversed with no expenditure in its place. Nothing is left outstanding.\n4. **Available appropriation.** Subtract expenditures and outstanding encumbrances from the final appropriation: $600,000 - $432,000 - $0 = **$168,000**.\n\nThe most common slip is to leave the canceled $40,000 encumbered, which gives $128,000. Another is to count the equipment at its $50,000 estimate, which gives $170,000. The $2,000 above the estimate uses up that much more of the appropriation.",
       "followups": [
         "How would a second, open $30,000 order change the answer?",
         "What if the invoice had been $47,000?",
-        "How is the parks department's spending compared with its budget?"
+        "What entry records the cancellation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01230.mcq-explain-choices": 1,
     "MCQ-BAR-01230.mcq-concept": 3,
-    "MCQ-BAR-01230.mcq-steps": 1
+    "MCQ-BAR-01230.mcq-steps": 2
   }
 }

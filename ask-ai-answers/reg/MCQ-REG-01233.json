@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01233.mcq-steps.v1",
+      "id": "MCQ-REG-01233.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test the exemption.** Average gross receipts: ($36 million + $34 million + $29 million) ÷ 3 = $33 million. That exceeds $32 million, so §163(j) applies.\n2. **Add back the interest.** $100,000 + $400,000 = $500,000.\n3. **Add back depreciation.** $500,000 + $300,000 = $800,000 of ATI.\n4. **Apply 30%.** 30% × $800,000 = $240,000.\n5. **Add business interest income.** There is none, so the limit stays $240,000.\n6. **Compare with the expense.** $400,000 exceeds $240,000, so Derek deducts $240,000 and carries $160,000 forward.\n\nOn the exam, test the exemption with the three-year average before computing anything.",
+      "text": "1. **Average gross receipts.** The small business exemption looks at the three prior years together: ($36 million + $34 million + $29 million) ÷ 3 = $33 million.\n2. **Exemption.** The average is above the $32 million threshold, so the business interest limit applies.\n3. **Adjusted taxable income (ATI).** The limit measures income before interest expense and, for tax years beginning after 2024, before depreciation too. Add both back: $100,000 + $400,000 + $300,000 = $800,000.\n4. **Limit.** It is business interest income, which is zero here, plus 30% of ATI: 30% × $800,000 = $240,000.\n5. **Deduction.** The $400,000 of interest is more than the limit, so Derek deducts **$240,000**. The other $160,000 carries forward indefinitely.\n\nThe most tempting slip is to test only 2025, when receipts were $29 million. That makes the business look exempt and gives $400,000. Leaving depreciation out of the add-back gives $150,000.",
       "followups": [
         "What if 2023 receipts had been $30 million?",
         "What if Grizzly Freight had $50,000 of interest income?",
         "What is the gross receipts threshold for 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01233.mcq-explain-choices": 3,
     "MCQ-REG-01233.mcq-concept": 3,
-    "MCQ-REG-01233.mcq-steps": 1
+    "MCQ-REG-01233.mcq-steps": 2
   }
 }

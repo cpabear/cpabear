@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00690.mcq-steps.v1",
+      "id": "MCQ-REG-00690.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute QBI.** Net profit less the deductible half of SE tax: $100,000 - $7,065 = $92,935.\n2. **Take 20% of QBI.** 20% × $92,935 = $18,587.\n3. **Compute the taxable income limit.** Remove the net capital gain first: $80,000 - $30,000 = $50,000. Then 20% × $50,000 = $10,000.\n4. **Take the lesser.** $10,000 is less than $18,587.\n5. **Answer.** $10,000.\n\nOn the exam, net capital gain belongs in exactly one place: it is subtracted from taxable income for the limit. It never touches QBI.",
+      "text": "1. **QBI.** Qualified business income is net profit less the deductions that belong to the business but appear elsewhere on the return. Here that is half of the SE tax: $100,000 - $7,065 = $92,935.\n2. **20% of QBI.** This is the most the deduction could be: 20% × $92,935 = $18,587.\n3. **Taxable income limit.** The deduction also cannot exceed 20% of taxable income after net capital gain is removed. The gain comes out because it already has its own lower rates: 20% × ($80,000 - $30,000) = $10,000.\n4. **Lesser amount.** $10,000 is below $18,587, so Ana deducts **$10,000**.\n5. **Other limits.** The SSTB and W-2 wage limits stay out, because her taxable income is below the threshold where they begin.\n\nThe capital gain causes both common slips. Leaving it in taxable income gives $16,000. Subtracting it from QBI gives $12,587, although it was never part of QBI.",
       "followups": [
         "What if Ana's net capital gain were $10,000?",
         "What if Ana had made a $5,000 SEP contribution?",
-        "Why doesn't the capital gain reduce QBI?"
+        "Does the QBI deduction reduce Ana's self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00690.mcq-explain-choices": 1,
     "MCQ-REG-00690.mcq-concept": 1,
-    "MCQ-REG-00690.mcq-steps": 1
+    "MCQ-REG-00690.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01230.mcq-steps.v1",
+      "id": "MCQ-REG-01230.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the business percentage.** 250 ÷ 2,500 = 10%.\n2. **Interest and taxes first.** 10% × ($15,000 + $5,000) = $2,000.\n3. **Operating expenses next.** 10% × ($3,000 + $1,200) = $420.\n4. **Depreciation last.** The office portion's depreciation is $900.\n5. **Check the income limit.** Gross income is far above expenses, so nothing is cut.\n6. **Add them up.** $2,000 + $420 + $900 = $3,320.\n\nSarah deducts $3,320. On the exam, work the regular method in its order (interest and taxes, operating expenses, depreciation) so that you can apply the income limit if it binds.",
+      "text": "1. **Business percentage.** The regular method deducts the office's share of the home's actual costs: 250 ÷ 2,500 = 10%.\n2. **Mortgage interest and taxes.** They come first in the method's set order: 10% × ($15,000 + $5,000) = $2,000. The other 90% may go on Schedule A if Sarah itemizes.\n3. **Operating expenses.** Utilities and insurance come next: 10% × ($3,000 + $1,200) = $420.\n4. **Depreciation.** It comes last. The $900 is already for the office portion alone, so do not take 10% of it again.\n5. **Income limit.** The limit can cut operating expenses and depreciation, but Polar Co.'s gross income is far above its expenses, so it cuts nothing.\n6. **Total.** $2,000 + $420 + $900 = **$3,320**.\n\nThe most common slip is to leave all the interest and taxes for Schedule A, as the simplified method does, which gives $1,320. Forgetting the depreciation gives $2,420.",
       "followups": [
         "What if Polar Co. had little income this year?",
-        "What would the simplified method allow here?",
+        "What if the office were 400 square feet?",
         "Does the home office deduction reduce self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01230.mcq-explain-choices": 3,
     "MCQ-REG-01230.mcq-concept": 3,
-    "MCQ-REG-01230.mcq-steps": 1
+    "MCQ-REG-01230.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00617.mcq-steps.v1",
+      "id": "MCQ-BAR-00617.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Remeasure the old interest.** $230,000 fair value - $170,000 carrying amount = $60,000 gain in earnings.\n2. **Measure the NCI at fair value.** $230,000, not 20% of the net assets and not Bear's per-share price.\n3. **Add the three pieces.** $720,000 + $230,000 + $230,000 = $1,180,000.\n4. **Subtract the identifiable net assets.** $1,180,000 - $1,000,000 = $180,000.\n\nThe answer is $180,000.\n\nOn the exam, check that the ownership pieces add to 100% (60% + 20% + 20%). If they do, each piece should be at fair value.",
+      "text": "1. **Previously held interest.** Gaining control is treated as if Bear sold its old 20% and bought it back, so that interest enters at its $230,000 fair value. The increase of $230,000 - $170,000 = $60,000 is a gain in earnings, not goodwill.\n2. **Noncontrolling interest.** U.S. GAAP measures the outsiders' 20% at its own fair value, $230,000.\n3. **Value of the whole company.** The three pieces cover 100% of Cub (60%, 20%, and 20%): $720,000 + $230,000 + $230,000 = $1,180,000.\n4. **Goodwill.** Subtract the identifiable net assets: $1,180,000 - $1,000,000 = **$180,000**.\n\nThe most common slip is to use the old interest's $170,000 carrying amount, which gives $120,000 and misses the gain. Another is to value the outsiders' shares at the price Bear paid, $240,000 for 20%, which gives $190,000. Bear's price includes a premium for control.",
       "followups": [
-        "How much of the goodwill belongs to the NCI?",
+        "How much of the goodwill belongs to the noncontrolling interest?",
         "What if the net assets were worth $1,200,000?",
-        "Is the $60,000 gain part of goodwill?"
+        "What if the old interest were worth only $150,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00617.mcq-explain-choices": 1,
     "MCQ-BAR-00617.mcq-concept": 3,
-    "MCQ-BAR-00617.mcq-steps": 1
+    "MCQ-BAR-00617.mcq-steps": 2
   }
 }

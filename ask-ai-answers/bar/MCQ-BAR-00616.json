@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00616.mcq-steps.v1",
+      "id": "MCQ-BAR-00616.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the NCI's fair value.** 25,000 shares × $14 = $350,000. Do not use Polar's $16.\n2. **Find the NCI's share of the identifiable net assets.** 25% × $1,240,000 = $310,000.\n3. **Compute the NCI's goodwill.** $350,000 - $310,000 = $40,000.\n4. **Check against the total.** Total goodwill: ($1,200,000 + $350,000) - $1,240,000 = $310,000. Polar's portion: $1,200,000 - 75% × $1,240,000 = $270,000. $270,000 + $40,000 = $310,000.\n\nThe answer is $40,000.\n\nOn the exam, do not split goodwill by ownership percentage. Compute each party's portion from its own fair value.",
+      "text": "1. **Fair value of the noncontrolling interest.** Use the market price of the shares Polar did not buy: 25,000 × $14 = $350,000.\n2. **Its share of the net assets.** Outsiders hold 25,000 of the 100,000 shares: 25% × $1,240,000 = $310,000.\n3. **Its goodwill.** U.S. GAAP measures the interest at fair value, so any excess over its share of the net assets is goodwill: $350,000 - $310,000 = **$40,000**.\n4. **Polar's goodwill.** $1,200,000 - 75% × $1,240,000 = $270,000.\n5. **Check.** Total goodwill is $1,200,000 + $350,000 - $1,240,000 = $310,000, and $270,000 + $40,000 = $310,000.\n\nThe most common slip is to split total goodwill by ownership: 25% × $310,000 = $77,500. That fails because Polar paid $16 a share, which includes a premium for control. Valuing the other shares at $16 as well gives $90,000.",
       "followups": [
-        "What if the NCI's fair value were $310,000?",
+        "What if the noncontrolling interest's fair value were $310,000?",
         "What if Kodiak's net assets were worth $1,600,000?",
-        "How would a previously held interest change this?"
+        "Where does the noncontrolling interest go on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00616.mcq-explain-choices": 1,
     "MCQ-BAR-00616.mcq-concept": 3,
-    "MCQ-BAR-00616.mcq-steps": 1
+    "MCQ-BAR-00616.mcq-steps": 2
   }
 }

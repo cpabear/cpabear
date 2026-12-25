@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01305.mcq-steps.v1",
+      "id": "MCQ-BAR-01305.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Rate for each operation.** Divide each operation's conversion cost by the pairs that went through it: Cutting $72,000 ÷ 12,000 = $6; Stitching $144,000 ÷ 12,000 = $12; Finishing $48,000 ÷ 4,000 = $12.\n2. **Operations Work Order 8 uses.** Leather boots go through all three: $6 + $12 + $12 = $30 a pair.\n3. **Conversion cost.** 300 pairs × $30 = $9,000.\n4. **Add the order's own materials.** $13,500 + $9,000 = $22,500.\n5. **Per pair, if asked.** $22,500 ÷ 300 = $75.\n\nWork Order 8 costs $22,500. On the exam, use each operation's own unit count for its rate, and charge a batch only for the operations it passes through.",
+      "text": "1. **Cutting and Stitching rates.** Conversion cost is averaged over the pairs that went through each operation: $72,000 ÷ 12,000 = $6 in Cutting and $144,000 ÷ 12,000 = $12 in Stitching.\n2. **Finishing rate.** Only 4,000 pairs were finished, so only they share its cost: $48,000 ÷ 4,000 = $12.\n3. **Conversion cost of the order.** Leather boots go through all three operations: 300 × ($6 + $12 + $12) = 300 × $30 = $9,000.\n4. **Materials.** Operation costing traces materials to each work order, so use the $13,500 for Work Order 8. The $180,000 for all of March's orders stays out.\n5. **Total cost.** $13,500 + $9,000 = **$22,500**.\n\nThe most common slip is to spread Finishing over all 12,000 pairs, $4 each, which gives $20,100. Leaving Finishing out altogether gives $18,900, the conversion cost of shoes that skip it.",
       "followups": [
-        "What conversion cost does a pair that skips Finishing carry?",
-        "Why is the $180,000 of total materials not used?",
-        "How would process costing price these boots?"
+        "What does one pair in Work Order 8 cost?",
+        "How would process costing price these boots?",
+        "Why not cost each work order as a separate job?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01305.mcq-explain-choices": 3,
     "MCQ-BAR-01305.mcq-concept": 3,
-    "MCQ-BAR-01305.mcq-steps": 1
+    "MCQ-BAR-01305.mcq-steps": 2
   }
 }

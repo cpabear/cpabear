@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00121.mcq-steps.v1",
+      "id": "MCQ-BAR-00121.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Trace Batch 42's materials.** $12,000 for 300 tents: $12,000 ÷ 300 = $40 a tent.\n2. **List the operations it went through.** Cutting and Sewing only, not Seam Sealing.\n3. **Add their conversion costs.** $8 + $20 = $28 a tent.\n4. **Add materials and conversion.** $40 + $28 = $68.00 a tent.\n5. **Check in total.** $12,000 + (300 × $28) = $12,000 + $8,400 = $20,400, and $20,400 ÷ 300 = $68.00.\n\nThe answer is $68.00.\n\nLeave out the $5 selling cost; it is a period cost. On the exam, read which operations each batch passes through before adding conversion costs, and never pool the batches' materials.",
+      "text": "1. **Materials.** Batches differ in their materials, so operation costing traces them to each batch. Batch 42 used its own $12,000: $12,000 ÷ 300 = $40 a tent. Batch 41's $9,000 stays out.\n2. **Operations.** A batch is charged only for the operations it goes through. Batch 42 went through Cutting and Sewing, so Seam Sealing's $6 stays out.\n3. **Conversion cost.** Every tent that passes through an operation carries the same amount for it: $8 + $20 = $28.\n4. **Selling cost.** The $5 is a period cost, expensed when the tents are sold, so it is never part of a tent's cost.\n5. **Cost of one tent.** $40 + $28 = **$68.00**.\n\nThe most common slip is to charge Batch 42 for all three operations, which gives $74.00. Another is to average the materials of both batches, $21,000 ÷ 500 = $42 a tent, which gives $70.00.",
       "followups": [
-        "What would Batch 42 cost if it were seam sealed?",
-        "What is the total cost of Batch 41?",
-        "How would process costing value these tents?"
+        "What is the cost of one tent in Batch 41?",
+        "How would process costing value these tents?",
+        "Why not use job order costing for these batches?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00121.mcq-explain-choices": 1,
     "MCQ-BAR-00121.mcq-concept": 3,
-    "MCQ-BAR-00121.mcq-steps": 1
+    "MCQ-BAR-00121.mcq-steps": 2
   }
 }

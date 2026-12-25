@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01229.mcq-steps.v1",
+      "id": "MCQ-REG-01229.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the miles.** Business: 9,000 (office to client sites). Commuting: 4,000. Personal: 2,000.\n2. **Drop the nonbusiness miles.** Commuting between home and a regular workplace is personal, so only the 9,000 business miles count.\n3. **Apply the rate.** 9,000 × $0.725 = $6,525.\n4. **Ignore the actual operating costs.** The $2,400 of gas and $1,500 of insurance are covered by the rate, so nothing is added.\n\nJamie deducts $6,525. On the exam, sort the miles first, then remember that the standard mileage rate replaces gas, insurance, repairs, and depreciation.",
+      "text": "1. **Business miles.** Driving between the office and client sites is part of the work, so these 9,000 miles count.\n2. **Commuting miles.** The 4,000 miles between home and the office stay out. Travel between home and a regular workplace is a personal expense, and Jamie has no home office that might make home a place of business.\n3. **Personal miles.** The 2,000 miles of errands have nothing to do with Bear Co.\n4. **Deduction.** 9,000 × $0.725 = **$6,525**.\n5. **Gas and insurance.** The $2,400 and $1,500 add nothing. The standard rate stands in for the car's operating costs, including gas, insurance, repairs, and depreciation. An owner uses the rate or the actual costs, not both.\n\nThe most common slip is to count the commute as business driving: 13,000 × $0.725 = $9,425. Another is to add the business share of gas and insurance, 60% × $3,900 = $2,340, which gives $8,865.",
       "followups": [
-        "What business-use percentage would actual costs use here?",
-        "Does a trip from the office to a client count?",
+        "Can Jamie deduct actual car costs instead?",
+        "What records must Jamie keep for her car?",
         "Which travel costs are fully deductible on a business trip?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01229.mcq-explain-choices": 3,
     "MCQ-REG-01229.mcq-concept": 1,
-    "MCQ-REG-01229.mcq-steps": 1
+    "MCQ-REG-01229.mcq-steps": 2
   }
 }

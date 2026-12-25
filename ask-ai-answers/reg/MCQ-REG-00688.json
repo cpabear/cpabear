@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00688.mcq-steps.v1",
+      "id": "MCQ-REG-00688.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Home office.** Simplified method, 250 square feet, under the 300 cap: 250 × $5 = $1,250.\n2. **Client meals.** 50% × $2,000 = $1,000.\n3. **Basketball tickets.** Entertainment: $0.\n4. **Gift baskets.** Limited to $25 for each of the 12 clients: 12 × $25 = $300.\n5. **Professional association dues.** Fully deductible: $400.\n6. **Country club dues.** Specifically disallowed: $0.\n7. **Total.** $1,250 + $1,000 + $300 + $400 = $2,950.\n\nOn the exam, put each item into one of three bins before adding: fully deductible, limited (50% or $25), or never deductible. Then apply the limit only to the middle bin.",
+      "text": "1. **Home office.** The simplified method allows $5 a square foot, up to 300 square feet. The office is under that cap: 250 × $5 = $1,250. With income far above expenses, the income limit cuts nothing.\n2. **Client meals.** Marcus was present, so half is deductible: 50% × $2,000 = $1,000.\n3. **Gift baskets.** Each $50 basket is over the $25 a year allowed for one recipient, so only $25 a client counts: 12 × $25 = $300.\n4. **Professional dues.** Dues to an association in his field are an ordinary business expense: $400.\n5. **What stays out.** The basketball tickets are entertainment, and country club dues are specifically disallowed. Meeting clients changes neither result.\n6. **Total.** $1,250 + $1,000 + $300 + $400 = **$2,950**.\n\nThe usual slip is to treat items that look alike the same way. Dropping the professional dues along with the club dues gives $2,550, and dropping the meals along with the tickets gives $1,950.",
       "followups": [
         "What if Marcus was not at the client meals?",
         "What if Marcus gave each client two gift baskets?",
         "What if the office doubled as a guest bedroom?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00688.mcq-explain-choices": 1,
     "MCQ-REG-00688.mcq-concept": 3,
-    "MCQ-REG-00688.mcq-steps": 1
+    "MCQ-REG-00688.mcq-steps": 2
   }
 }

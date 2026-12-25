@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01333.mcq-steps.v1",
+      "id": "MCQ-REG-01333.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Tax the gain at the corporate level.** 21% × $5,000,000 = $1,050,000.\n2. **Find the cash left to distribute.** $5,000,000 - $1,050,000 = $3,950,000.\n3. **Tax the dividends to the investors.** 20% × $3,950,000 = $790,000.\n4. **Add the two layers.** $1,050,000 + $790,000 = $1,840,000.\n5. **Compare with a partnership, as a check.** 20% × $5,000,000 = $1,000,000, taxed once. The C corporation costs $840,000 more.\n\nThe total tax as a C corporation is $1,840,000. On the exam, when a C corporation distributes its earnings, compute the dividend on the after-tax amount, never on the pre-tax income.",
+      "text": "1. **Corporate tax.** A C corporation is a taxpayer of its own and pays 21% on its gain: 21% × $5,000,000 = $1,050,000. The four-year holding period does not lower that rate.\n2. **Cash left to distribute.** The tax is paid first: $5,000,000 - $1,050,000 = $3,950,000.\n3. **Investors' tax.** The distribution is a qualified dividend, so the same earnings are taxed again: 20% × $3,950,000 = $790,000.\n4. **Total.** $1,050,000 + $790,000 = **$1,840,000**.\n5. **Comparison.** A limited partnership pays no income tax, so the gain would be taxed once, to the investors: 20% × $5,000,000 = $1,000,000. The second layer costs $840,000.\n\nThe most common slip is to tax the investors on the full $5,000,000, although the corporation has only $3,950,000 to pay out. That gives $2,050,000. Stopping at the corporate tax gives $1,050,000.",
       "followups": [
         "What if the corporation kept the cash instead?",
         "Would the answer change if the stock were QSBS?",
         "How would the gain be reported if the fund were an LLC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01333.mcq-explain-choices": 3,
     "MCQ-REG-01333.mcq-concept": 3,
-    "MCQ-REG-01333.mcq-steps": 1
+    "MCQ-REG-01333.mcq-steps": 2
   }
 }

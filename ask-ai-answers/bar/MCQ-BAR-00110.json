@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00110.mcq-steps.v1",
+      "id": "MCQ-BAR-00110.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute each activity rate.** Setups: $240,000 ÷ 400 = $600. Material handling: $90,000 ÷ 1,500 = $60. Machining: $360,000 ÷ 18,000 = $20.\n2. **Apply the rates to Deluxe's drivers.** 60 × $600 = $36,000; 150 × $60 = $9,000; 1,200 × $20 = $24,000.\n3. **Total the overhead.** $36,000 + $9,000 + $24,000 = $69,000.\n4. **Convert to a per-stove amount.** $69,000 ÷ 1,000 stoves = $69.\n5. **Add the direct costs.** $40 + $25 + $69 = $134.\n\nThe answer is $134.00.\n\nOn the exam, finish the job: a question that asks for a product's cost wants the direct materials and direct labor too, not just the overhead per unit.",
+      "text": "1. **Activity rates.** Each pool gets its own rate, because the two stoves use the activities in different proportions. Setups: $240,000 ÷ 400 = $600. Moves: $90,000 ÷ 1,500 = $60. Machine hours: $360,000 ÷ 18,000 = $20.\n2. **Deluxe's share of each pool.** 60 × $600 = $36,000 for setups, 150 × $60 = $9,000 for moves, and 1,200 × $20 = $24,000 for machining.\n3. **Deluxe's overhead.** $36,000 + $9,000 + $24,000 = $69,000.\n4. **Overhead per stove.** Divide by the 1,000 Deluxe stoves, not all 20,000: $69,000 ÷ 1,000 = $69.\n5. **Product cost.** Add the direct materials and direct labor: $40 + $25 + $69 = **$134.00**.\n\nThe most common slip is to stop at the overhead, $69.00. Another is to keep the plantwide rate, which gives $111.00. It undercosts Deluxe, which needs 15% of the setups but only about 7% of the machine hours.",
       "followups": [
-        "What would Deluxe cost under the plantwide rate?",
+        "What happens to the Standard stove's cost under ABC?",
         "What if Deluxe needed only 30 setups?",
-        "What share of machining does Deluxe use?"
+        "When is ABC not worth its extra cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00110.mcq-explain-choices": 1,
     "MCQ-BAR-00110.mcq-concept": 3,
-    "MCQ-BAR-00110.mcq-steps": 1
+    "MCQ-BAR-00110.mcq-steps": 2
   }
 }

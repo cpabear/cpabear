@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01327.mcq-steps.v1",
+      "id": "MCQ-REG-01327.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Assign payroll by where employees work.** The plant employees work in State A, wherever they live: $600,000 + $400,000 = $1,000,000.\n2. **Compute the payroll factor.** $1,000,000 ÷ $2,000,000 = 50%.\n3. **Average the three factors.** (20% + 50% + 20%) ÷ 3 = 30%.\n4. **Apportion business income.** 30% × $3,000,000 = $900,000.\n5. **Allocate nonbusiness income.** The $150,000 of interest goes to the commercial domicile, State B, so State A adds nothing.\n\nPolar's State A taxable income is $900,000. On the exam, ignore where employees live and where payroll is processed; ask only where the work is done.",
+      "text": "1. **State A payroll.** Compensation belongs to the state where employees work. Everyone at the plant works in State A, wherever they live: $600,000 + $400,000 = $1,000,000. Paying them from State B does not move it.\n2. **Payroll factor.** Pay everywhere adds the headquarters staff: $1,000,000 + $1,000,000 = $2,000,000. The factor is $1,000,000 ÷ $2,000,000 = 50%.\n3. **Apportionment percentage.** The three factors have equal weights: (20% + 50% + 20%) ÷ 3 = 30%.\n4. **Business income.** 30% × $3,000,000 = $900,000.\n5. **Nonbusiness interest.** The formula does not divide the $150,000. All of it goes to the commercial domicile, State B, so State A's taxable income stays at **$900,000**.\n\nThe most common slip is to count only the employees who live in State A, which makes the payroll factor 30% and the answer $700,000. Apportioning the interest too gives $945,000.",
       "followups": [
         "What would State A tax under a single sales factor?",
         "What if Polar were commercially domiciled in State A?",
         "Would fees paid to contractors change the payroll factor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01327.mcq-explain-choices": 1,
     "MCQ-REG-01327.mcq-concept": 3,
-    "MCQ-REG-01327.mcq-steps": 1
+    "MCQ-REG-01327.mcq-steps": 2
   }
 }

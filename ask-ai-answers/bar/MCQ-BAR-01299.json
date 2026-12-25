@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01299.mcq-steps.v1",
+      "id": "MCQ-BAR-01299.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the change in each driver.** Orders: 360 - 120 = 240 fewer. Deliveries: one per order, so also 240 fewer. Service calls: no change.\n2. **Price the savings.** Orders: 240 × $60 = $14,400. Deliveries: 240 × $150 = $36,000.\n3. **Add them.** $14,400 + $36,000 = $50,400.\n4. **Confirm with the full computation.** Now: $180,000 - ($21,600 + $54,000 + $4,500) = $99,900. Proposed: $180,000 - ($7,200 + $18,000 + $4,500) = $150,300. Increase: $150,300 - $99,900 = $50,400.\n\nCustomer profit rises by $50,400. On the exam, when a question asks for a change, price only the drivers that change, then confirm with the before and after totals if time allows.",
+      "text": "1. **Orders saved.** Eastway would place 360 - 120 = 240 fewer orders, and each costs Polar $60 to process: 240 × $60 = $14,400.\n2. **Deliveries saved.** Each order is delivered separately, so 240 fewer orders also mean 240 fewer deliveries: 240 × $150 = $36,000.\n3. **What does not change.** Eastway buys the same goods, so the $180,000 gross margin stays, and so do its 90 service calls. Amounts that are the same before and after cannot affect an increase.\n4. **Increase in customer profit.** $14,400 + $36,000 = **$50,400**.\n5. **Check.** Profit now is $180,000 - $21,600 - $54,000 - $4,500 = $99,900. Under the new policy it is $180,000 - $7,200 - $18,000 - $4,500 = $150,300. The difference is $50,400.\n\nThe most common slip is to count only one saving: $36,000 for the deliveries or $14,400 for the orders. Another is to report the new customer profit, $150,300, when the question asks for the increase.",
       "followups": [
-        "What is Eastway's customer profit before the change?",
         "What if service calls also fell by two thirds?",
-        "How would a fee per delivery affect customer profit?"
+        "How would a fee per delivery affect customer profit?",
+        "Would Polar's actual costs fall by the full amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01299.mcq-explain-choices": 1,
     "MCQ-BAR-01299.mcq-concept": 3,
-    "MCQ-BAR-01299.mcq-steps": 1
+    "MCQ-BAR-01299.mcq-steps": 2
   }
 }

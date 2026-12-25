@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00681.mcq-steps.v1",
+      "id": "MCQ-REG-00681.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Office rent.** Ordinary and necessary: $24,000.\n2. **Employer's payroll taxes.** A business tax on employees' wages: $3,000.\n3. **Late-filing penalty to the state.** A penalty paid to a government: $0.\n4. **Country club dues.** Specifically disallowed: $0.\n5. **Estimated federal income tax.** Specifically disallowed: $0.\n6. **Total.** $24,000 + $3,000 = $27,000.\n\nOn the exam, check each item against the list of expenses that are never deductible before you ask whether it has a business purpose. A business reason does not rescue anything on that list.",
+      "text": "1. **Office rent.** It is an ordinary and necessary cost of running Bear Co.: $24,000.\n2. **Employer's payroll taxes.** This share is Bear Co.'s own cost of having employees, so it is a business expense like the wages themselves: $3,000.\n3. **Late-filing penalty.** Penalties paid to a government are never deductible, because a deduction would make the punishment cheaper: $0.\n4. **Country club dues.** The tax law disallows dues to country and social clubs by name, even when the club is used to entertain clients: $0.\n5. **Estimated income tax.** Federal income tax is Jamie's own tax on the profit, not a cost of earning it, and it is specifically disallowed: $0.\n6. **Total.** $24,000 + $3,000 = **$27,000**.\n\nAll five payments have some link to the business, and that is the trap: a business reason does not rescue an item on the never-deductible list. Adding the penalty gives $28,500, and adding the club dues gives $31,000.",
       "followups": [
-        "What if Jamie paid a parking ticket on a sales call?",
         "Are Jamie's own lunches at the office deductible?",
-        "What if Jamie paid lobbying costs for her industry?"
+        "What if Jamie paid lobbying costs for her industry?",
+        "Can Jamie deduct dues to a professional association?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00681.mcq-explain-choices": 1,
     "MCQ-REG-00681.mcq-concept": 3,
-    "MCQ-REG-00681.mcq-steps": 1
+    "MCQ-REG-00681.mcq-steps": 2
   }
 }

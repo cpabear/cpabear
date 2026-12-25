@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00631.mcq-steps.v1",
+      "id": "MCQ-BAR-00631.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the framework.** A jointly controlled new venture is not a business combination; ASC 805-60 gives it a new basis of accounting.\n2. **Measure total net assets.** The fair value of 100% of the equity: $8,000,000.\n3. **Measure the identifiable net assets.** At fair value: $7,400,000.\n4. **Compare.** $8,000,000 - $7,400,000 = $600,000. The equity is worth more, so the excess is goodwill.\n5. **Ignore the old basis.** The venturers' $5,000,000 is not used.\n\nThe answer is $600,000.\n\nOn the exam, if the comparison comes out the other way, the excess goes to additional paid-in capital, never to a gain.",
+      "text": "1. **Accounting that applies.** The venturers share control, so neither one obtains it alone and this is not a business combination. ASC 805-60 has a newly formed joint venture start with a new basis of accounting.\n2. **Total net assets.** They are measured at the fair value of 100% of the venture's equity: $8,000,000.\n3. **Identifiable net assets.** They are measured at fair value too: $7,400,000.\n4. **Goodwill.** The equity is worth more than the identifiable net assets, and the excess is goodwill: $8,000,000 - $7,400,000 = **$600,000**.\n5. **Venturers' carrying amounts.** The $5,000,000 stays out, because the new basis replaces it.\n\nThe most common slip is to compare the equity with the old carrying amounts, which gives $3,000,000 and counts the step-up of the net assets as goodwill. Another is to carry the venturers' basis over, which leaves no goodwill, $0.",
       "followups": [
         "What if the equity were worth $7,000,000?",
         "Where does the $2,400,000 step-up appear?",
         "Would one venturer's control change the accounting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00631.mcq-explain-choices": 1,
     "MCQ-BAR-00631.mcq-concept": 3,
-    "MCQ-BAR-00631.mcq-steps": 1
+    "MCQ-BAR-00631.mcq-steps": 2
   }
 }

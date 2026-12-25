@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00618.mcq-steps.v1",
+      "id": "MCQ-BAR-00618.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each earn-out.** Cash payment: liability. Fixed 5,000 shares, classified in equity: equity.\n2. **Remeasure only the liability.** $85,000 - $60,000 = $25,000 increase.\n3. **Record the increase in earnings.** A larger liability is a loss: $25,000.\n4. **Leave the equity earn-out alone.** The $15,000 rise in its fair value is not recognized.\n5. **Leave goodwill alone.** The changes come from events after the acquisition date.\n\nThe answer is $25,000.\n\nOn the exam, a rising liability earn-out is a loss and a falling one is a gain. Equity earn-outs are not remeasured.",
+      "text": "1. **Classification.** What Bear would hand over decides the accounting. An obligation to pay cash is a liability, and the obligation to issue a fixed 5,000 shares is classified in equity.\n2. **Cash earn-out.** A liability is remeasured to fair value at each reporting date: $85,000 - $60,000 = $25,000. Bear now expects to owe more, so it recognizes a loss of **$25,000** in earnings.\n3. **Share earn-out.** Equity is not remeasured, so the $55,000 - $40,000 = $15,000 increase is not recorded anywhere.\n4. **Goodwill.** It stays the same. The increases come from Cub's growth after the acquisition date, not from new information about that date.\n\nThe most common slip is to remeasure both earn-outs, which gives $40,000. Another is to add the changes to goodwill, which leaves no loss at all, $0.",
       "followups": [
-        "What was the total consideration for the two earn-outs?",
+        "How much did the two earn-outs add to the consideration?",
         "What if the increase reflected facts at the acquisition date?",
         "What happens in Year 2 if Cub misses the target?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00618.mcq-explain-choices": 1,
     "MCQ-BAR-00618.mcq-concept": 1,
-    "MCQ-BAR-00618.mcq-steps": 1
+    "MCQ-BAR-00618.mcq-steps": 2
   }
 }

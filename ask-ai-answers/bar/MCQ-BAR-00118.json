@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00118.mcq-steps.v1",
+      "id": "MCQ-BAR-00118.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the normal-capacity rate.** $400,000 ÷ 50,000 = $8 a unit.\n2. **Allocate to production.** 40,000 × $8 = $320,000 is absorbed by the units made.\n3. **Find the unallocated overhead.** $400,000 - $320,000 = $80,000, expensed in Year 2.\n4. **Split the absorbed overhead.** Units sold: 36,000 × $8 = $288,000 to cost of goods sold. Ending inventory: 4,000 × $8 = $32,000 stays on the balance sheet.\n5. **Total the Year 2 expense.** $288,000 + $80,000 = $368,000.\n\nThe answer is $368,000.\n\nCheck: $368,000 + $32,000 = $400,000. On the exam, the words \"abnormally low\" signal the normal-capacity rate; never divide by the reduced production.",
+      "text": "1. **Overhead rate.** Production was abnormally low, so U.S. GAAP keeps the rate at normal capacity. A higher rate would put the cost of an idle plant into inventory: $400,000 ÷ 50,000 = $8 a unit.\n2. **Overhead allocated.** The units made carry 40,000 × $8 = $320,000.\n3. **Unallocated overhead.** The rest is expensed in Year 2, however many units are sold: $400,000 - $320,000 = $80,000.\n4. **Overhead in units sold.** 36,000 × $8 = $288,000 goes to cost of goods sold.\n5. **Year 2 expense.** $288,000 + $80,000 = **$368,000**.\n6. **Check.** The 4,000 units in ending inventory hold 4,000 × $8 = $32,000, and $368,000 + $32,000 = $400,000. The $12 variable cost plays no part.\n\nThe most common slip is to divide by actual production: $400,000 ÷ 40,000 = $10, and 36,000 × $10 = $360,000. Forgetting the unallocated part gives $288,000.",
       "followups": [
-        "How much fixed overhead stays in ending inventory?",
         "What would the expense be if production were normal?",
-        "How does Kodiak's strike example in the chapter compare?"
+        "What if production had been abnormally high instead?",
+        "How would variable costing treat the $400,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00118.mcq-explain-choices": 1,
     "MCQ-BAR-00118.mcq-concept": 3,
-    "MCQ-BAR-00118.mcq-steps": 1
+    "MCQ-BAR-00118.mcq-steps": 2
   }
 }

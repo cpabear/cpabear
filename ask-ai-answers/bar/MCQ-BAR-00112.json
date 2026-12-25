@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00112.mcq-steps.v1",
+      "id": "MCQ-BAR-00112.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the activity rates.** Orders: $30,000 ÷ 600 = $50. Deliveries: $42,000 ÷ 350 = $120.\n2. **Charge Summit for its orders.** 500 × $50 = $25,000.\n3. **Charge Summit for its deliveries.** 250 × $120 = $30,000.\n4. **Total Summit's activity costs.** $25,000 + $30,000 = $55,000.\n5. **Subtract from gross margin.** $90,000 - $55,000 = $35,000.\n\nThe answer is $35,000.\n\nLeave out the $60,000 of office rent: no customer causes it. On the exam, check the driver totals against the customers: 100 + 500 = 600 orders and 100 + 250 = 350 deliveries, so the two retailers use all of each pool.",
+      "text": "1. **Order rate.** Each customer should bear the activity it causes, so find what one order costs: $30,000 ÷ 600 = $50.\n2. **Delivery rate.** $42,000 ÷ 350 = $120.\n3. **Summit's orders.** 500 × $50 = $25,000.\n4. **Summit's deliveries.** 250 × $120 = $30,000.\n5. **Customer profit.** Start with the gross margin on Summit's purchases and subtract the costs it caused: $90,000 - $25,000 - $30,000 = **$35,000**.\n6. **Office rent.** The $60,000 stays out, because neither retailer causes it.\n\nThe most common slip is to split the $72,000 of customer costs in proportion to sales. Each retailer then bears $36,000 and seems to earn $54,000, which hides the cost of Summit's many small orders. Charging Summit for its orders but not its deliveries gives $65,000.",
       "followups": [
         "What is Trailhead's customer profit?",
         "What if Summit cut its deliveries to 150?",
-        "How would a sales-based split change Summit's profit?"
+        "Should Moon Bear drop Summit as a customer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00112.mcq-explain-choices": 1,
     "MCQ-BAR-00112.mcq-concept": 3,
-    "MCQ-BAR-00112.mcq-steps": 1
+    "MCQ-BAR-00112.mcq-steps": 2
   }
 }

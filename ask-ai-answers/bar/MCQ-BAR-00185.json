@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00185.mcq-steps.v1",
+      "id": "MCQ-BAR-00185.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the units to produce.** 20,000 to sell + 4,500 desired ending - 3,000 on hand = 21,500 units.\n2. **Find the labor hours.** 21,500 × 0.5 = 10,750 hours.\n3. **Price the hours at the wage rate.** 10,750 × $24 = $258,000.\n4. **Set the overhead rate aside.** The $6 per labor hour goes in the manufacturing overhead budget (10,750 × $6 = $64,500), not the labor budget.\n\nThe answer is $258,000.\n\nOn the exam, any budget for materials, labor, or overhead starts from units produced. Compute production first, even when the question asks only for a cost.",
+      "text": "1. **Units to produce.** Labor goes into the units Cub makes, not the units it sells, so find production first. It must cover sales and the ending inventory Cub wants, less what is already on hand: 20,000 + 4,500 - 3,000 = 21,500 units.\n2. **Labor hours.** Each unit takes half an hour: 21,500 × 0.5 = 10,750 hours.\n3. **Labor cost.** Price the hours at the wage rate: 10,750 × $24 = **$258,000**.\n4. **Overhead rate.** The $6 is applied on the same hours, but it belongs in the manufacturing overhead budget: 10,750 × $6 = $64,500. It is not a cost of labor.\n\nThe most common slip is to budget labor for the 20,000 units sold, which gives $240,000. Another is to add the desired ending inventory and forget the 3,000 units on hand. That makes production 24,500 units and the labor cost $294,000.",
       "followups": [
-        "What if each unit took 0.6 direct labor hour?",
-        "What if Cub wanted 2,000 units at quarter end?",
-        "How would a learning curve change this labor budget?"
+        "What if Cub wanted only 2,000 units at quarter end?",
+        "How would a learning curve change this labor budget?",
+        "Which other budgets start from the production budget?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00185.mcq-explain-choices": 1,
     "MCQ-BAR-00185.mcq-concept": 3,
-    "MCQ-BAR-00185.mcq-steps": 1
+    "MCQ-BAR-00185.mcq-steps": 2
   }
 }

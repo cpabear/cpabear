@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01234.mcq-steps.v1",
+      "id": "MCQ-REG-01234.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List each payment.** Wages $40,000, liability insurance $3,000, life insurance $2,000, PAC contribution $1,000, parking tickets $200.\n2. **Keep the business costs.** Reasonable wages and liability insurance: $40,000 + $3,000 = $43,000.\n3. **Strike the personal expense.** Life insurance on Jamie, payable to her spouse: $0.\n4. **Strike the specifically disallowed item.** The political contribution: $0.\n5. **Strike the fines.** Parking tickets paid to a government: $0.\n\nJamie deducts $43,000. On the exam, check each item against the never-deductible list before adding anything, because those items often look like business costs.",
+      "text": "1. **Wages.** Employees' pay is deductible when it is reasonable for the work, as the question says it is: $40,000.\n2. **Liability insurance.** This policy protects Bear Co. against claims from its work, so it is an ordinary business cost: $3,000.\n3. **Life insurance.** This policy covers Jamie's life and pays her spouse. It protects her family, not the business, so the premiums are a personal expense: $0.\n4. **Political contribution.** Political contributions are specifically disallowed, even when the committee's work would help the business: $0.\n5. **Parking tickets.** Fines paid to a government are not deductible on public policy grounds. It does not matter that Jamie was visiting clients: $0.\n6. **Total.** $40,000 + $3,000 = **$43,000**.\n\nThe most common slip is to treat both insurance premiums alike, which gives $45,000. Ask whom each policy protects. Counting the parking tickets as a travel cost gives $43,200.",
       "followups": [
         "Are the wages deductible if they are unreasonably high?",
         "Is commuting to Bear Co.'s office deductible?",
         "Can Jamie deduct country club dues used for client meetings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01234.mcq-explain-choices": 3,
     "MCQ-REG-01234.mcq-concept": 1,
-    "MCQ-REG-01234.mcq-steps": 1
+    "MCQ-REG-01234.mcq-steps": 2
   }
 }

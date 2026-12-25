@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01343.mcq-steps.v1",
+      "id": "MCQ-BAR-01343.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute cost of goods sold.** The gross margin is 40%, so cost of goods sold is 60% of sales: $6,000,000 × 60% = $3,600,000.\n2. **Compute purchases.** Cost of goods sold + ending inventory - beginning inventory: $3,600,000 + $700,000 - $500,000 = $3,800,000.\n3. **Apply the payables turnover.** $3,800,000 ÷ 8 = $475,000.\n4. **Set aside the receivables turnover.** It projects receivables, not payables.\n\nKodiak should project accounts payable of $475,000. On the exam, match each balance to its driver: receivables to credit sales, inventory to cost of goods sold, and payables to purchases.",
+      "text": "1. **Cost of goods sold.** Payables come from buying goods at cost, so move from selling prices to cost. With a 40% gross margin, cost is 60% of sales: $6,000,000 × 60% = $3,600,000.\n2. **Purchases.** Kodiak must replace what it sells and also build inventory: $3,600,000 + $700,000 - $500,000 = $3,800,000.\n3. **Accounts payable.** A turnover of 8 means that a year's purchases are 8 times the balance: $3,800,000 ÷ 8 = **$475,000**.\n4. **Receivables turnover.** The 10 times stays out. It projects receivables from credit sales.\n\nThe most common slip is to divide cost of goods sold by the turnover and ignore the inventory build, which gives $450,000. Another is to divide sales, which gives $750,000. Match each balance to the flow behind it: receivables to credit sales, inventory to cost of goods sold, and payables to purchases.",
       "followups": [
         "What would receivables be at December 31, Year 2?",
         "What if inventory were planned to fall to $400,000?",
         "How would a 50% gross margin change purchases?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01343.mcq-explain-choices": 3,
     "MCQ-BAR-01343.mcq-concept": 3,
-    "MCQ-BAR-01343.mcq-steps": 1
+    "MCQ-BAR-01343.mcq-steps": 2
   }
 }

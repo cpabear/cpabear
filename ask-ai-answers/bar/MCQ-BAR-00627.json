@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00627.mcq-steps.v1",
+      "id": "MCQ-BAR-00627.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Remeasure the old interest.** $200,000 - $150,000 = $50,000 gain, a separate gain.\n2. **Add up what stands against Panda's net assets.** $540,000 cash + $200,000 old interest at fair value = $740,000. There is no NCI.\n3. **Compare with the identifiable net assets.** $800,000 - $740,000 = $60,000.\n4. **Confirm the reassessment.** Bear has reassessed and confirmed the $800,000, so the $60,000 is a bargain purchase gain.\n\nThe answer is $60,000.\n\nOn the exam, a step acquisition with a bargain can produce two gains on the same day. Read which one the question asks for.",
+      "text": "1. **Previously held interest.** Bear already owned 25%. When it gains control, it remeasures that interest to its $200,000 fair value and recognizes a separate gain of $200,000 - $150,000 = $50,000.\n2. **What the net assets are compared with.** Add the old interest, at fair value, to the cash: $540,000 + $200,000 = $740,000. Bear now owns 100%, so there is no noncontrolling interest to add.\n3. **Bargain purchase gain.** The net assets are worth more: $800,000 - $740,000 = **$60,000**. Bear has already reassessed its measurements, so the excess goes to earnings.\n4. **Two gains.** Earnings include $50,000 + $60,000 = $110,000 in all, but the question asks only for the bargain purchase.\n\nThe most common slip is to use the old interest's $150,000 carrying amount, which also happens to give $110,000. Another is to compare the net assets with the cash alone, which gives $260,000.",
       "followups": [
         "What would goodwill be if Bear paid $700,000?",
         "What if the old 25% had a fair value of $120,000?",
         "Why must Bear reassess before recording the gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00627.mcq-explain-choices": 1,
     "MCQ-BAR-00627.mcq-concept": 1,
-    "MCQ-BAR-00627.mcq-steps": 1
+    "MCQ-BAR-00627.mcq-steps": 2
   }
 }

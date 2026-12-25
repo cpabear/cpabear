@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01318.mcq-steps.v2",
+      "id": "MCQ-REG-01318.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Drop pay that does not count.** The cardiologist is a licensed physician paid for medical services, so her $2,000,000 is excluded.\n2. **Find each remaining employee's excess over $1,000,000.** Chief executive officer: $1,600,000 - $1,000,000 = $600,000. General counsel: $1,250,000 - $1,000,000 = $250,000. Chief operating officer: $950,000, so no excess.\n3. **Add the excess amounts.** $600,000 + $250,000 = $850,000.\n4. **Apply the 21% rate.** 21% × $850,000 = $178,500.\n\nGrizzly's tax is $178,500. On the exam, remove pay for medical services first, then apply the $1,000,000 threshold employee by employee.",
+      "text": "1. **Covered employees.** Starting in 2026, every employee of an exempt organization is covered, so look at all four.\n2. **Chief of cardiology.** Pay to a licensed medical professional for medical services does not count. All $2,000,000 comes out, although it is the largest amount.\n3. **Chief executive officer.** The tax reaches only pay above $1,000,000: $1,600,000 - $1,000,000 = $600,000.\n4. **General counsel.** $1,250,000 - $1,000,000 = $250,000.\n5. **Chief operating officer.** $950,000 is under the threshold, so there is no excess. The unused $50,000 does not offset anyone else's.\n6. **Tax.** 21% × ($600,000 + $250,000) = 21% × $850,000 = **$178,500**. Grizzly owes it, not the employees.\n\nThe most common slip is to include the cardiologist's excess of $1,000,000, which gives $388,500. Taxing all the pay of the two executives, not only the part above the threshold, gives $598,500.",
       "followups": [
-        "What if the general counsel earned exactly $1,000,000?",
+        "What if the cardiologist were also paid to manage the hospital?",
         "Would the pre-2026 rules change Grizzly's tax?",
         "Does a veterinarian's pay get the same exclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01318.mcq-explain-choices": 4,
     "MCQ-REG-01318.mcq-concept": 2,
-    "MCQ-REG-01318.mcq-steps": 2
+    "MCQ-REG-01318.mcq-steps": 3
   }
 }

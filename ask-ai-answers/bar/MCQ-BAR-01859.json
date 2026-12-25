@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01859.mcq-steps.v1",
+      "id": "MCQ-BAR-01859.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Net the actual inflows and outflows.** $7,400,000 + $200,000 - $7,550,000 - $150,000 = -$100,000.\n2. **Close them to unassigned fund balance.** $900,000 - $100,000 = $800,000, which is also total fund balance.\n3. **Move the open orders.** The $70,000 is payable from ordinary resources, so it goes from unassigned to assigned: $800,000 - $70,000 = $730,000.\n4. **Ignore the budget.** The $90,000 planned surplus is closed by reversing the budget and never reaches reported fund balance.\n\nUnassigned fund balance is $730,000. On the exam, close the actual accounts first, then reclassify for open orders, and leave every budgetary amount out.",
+      "text": "1. **Actual inflows.** A transfer in is not revenue, but it is closed to fund balance too: $7,400,000 + $200,000 = $7,600,000.\n2. **Actual outflows.** The same goes for the transfer out: $7,550,000 + $150,000 = $7,700,000.\n3. **Close to unassigned.** Outflows are larger by $7,700,000 - $7,600,000 = $100,000, so fund balance falls to $900,000 - $100,000 = $800,000.\n4. **Open purchase orders.** The city will honor them from ordinary resources, so it reports $70,000 as assigned: $800,000 - $70,000 = **$730,000** unassigned. Total fund balance stays at $800,000.\n5. **Planned surplus.** The $90,000 stays out. It is a budgetary amount, removed when the budget entry is reversed.\n\nThe most common slip is to stop at total fund balance, $800,000, and forget the open orders. Another is to close only revenues and expenditures, without the two transfers, which gives $680,000.",
       "followups": [
-        "What is assigned fund balance at December 31, Year 2?",
         "What if there had been no transfer out?",
-        "How would an order paid from a restricted grant be reported?"
+        "What if the orders were payable from a restricted grant?",
+        "What happens to the open orders in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01859.mcq-explain-choices": 1,
     "MCQ-BAR-01859.mcq-concept": 3,
-    "MCQ-BAR-01859.mcq-steps": 1
+    "MCQ-BAR-01859.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00615.mcq-steps.v1",
+      "id": "MCQ-BAR-00615.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the first measurement.** $900,000 of identifiable net assets.\n2. **Add the missed asset.** The registered trademark: $900,000 + $30,000 = $930,000.\n3. **Subtract the missed liability.** The warranty obligation: $930,000 - $40,000 = $890,000.\n4. **Compare with the price.** $890,000 - $800,000 = $90,000.\n5. **Leave out the legal fees.** The $20,000 is expensed.\n\nThe answer is $90,000, recognized in earnings on May 1, Year 1.\n\nOn the exam, when a bargain purchase stem describes a reassessment, every item it turns up changes the gain: missed assets raise it, and missed liabilities lower it.",
+      "text": "1. **Reassessment.** Net assets of $900,000 for an $800,000 price is rare enough to suggest a mistake. Panda must look again for missed items before it recognizes any gain.\n2. **Trademark.** It arises from legal rights, so it is an identifiable asset even though Kodiak never recorded it: $900,000 + $30,000 = $930,000.\n3. **Warranty obligation.** Panda takes on this liability whether or not Kodiak recorded it: $930,000 - $40,000 = $890,000.\n4. **Gain on bargain purchase.** The excess that remains after the reassessment goes to earnings: $890,000 - $800,000 = **$90,000**.\n5. **Legal fees.** The $20,000 is expensed separately and does not reduce the gain.\n\nThe most common slip is to use the first measurement and ignore what the reassessment found, which gives $100,000. Another is to record the missed liability but not the missed asset, which gives $60,000.",
       "followups": [
         "What if the warranty obligation were $120,000?",
-        "Is the trademark recognized even if Kodiak developed it?",
-        "Why are the legal fees kept out of the gain?"
+        "Would a noncontrolling interest change the gain?",
+        "What happens to the gain under pushdown accounting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00615.mcq-explain-choices": 1,
     "MCQ-BAR-00615.mcq-concept": 3,
-    "MCQ-BAR-00615.mcq-steps": 1
+    "MCQ-BAR-00615.mcq-steps": 2
   }
 }
