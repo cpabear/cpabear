@@ -33,7 +33,7 @@ list numbers
 - @s5 Enrich ;; Add rainy days from the weather service
 ```
 
-In the last two videos, everything depended on the sales forecast. So where does that come from? It starts with data, and data has to be made ready. The exam has a name for each step. [s1] You collect it. [s2] You clean it, so nothing's in there twice, and the mistakes are fixed. [s3] You scrub it. That means you test it against rules. Can a store sell a negative number of umbrellas? If the file says it did, somebody should look into it. [s4] You structure it, so that everything's in the same format. [s5] And you can enrich it, which means that you add something from outside. For Cub, that's the number of rainy days each month.
+In the last two videos, everything depended on the sales forecast. So where does that come from? It starts with data, and data has to be made ready. Each step has a name. [s1] You collect it. [s2] You clean it, so nothing's in there twice, and the mistakes are fixed. [s3] You scrub it. That means you test it against rules. Can a store sell a negative number of umbrellas? If the file says it did, somebody should look into it. [s4] You structure it, so that everything's in the same format. [s5] And you can enrich it, which means that you add something from outside. For Cub, that's the number of rainy days each month.
 
 ## Is it all there, and is it right? (checks)
 
@@ -156,7 +156,7 @@ table Cub's two models | Rain | Rain and posts
 note @g3 Use the simple one ;; It isn't proof that posts never work
 ```
 
-That's your turn. Somebody at Cub adds a second driver, the number of posts it made online each month. [t1] R square was 0.899, [t1b] and now it's 0.903, so it went up. [t2] There's also a line called adjusted R square. It was 0.889, [t2b] and now it's 0.882. [t3] The p-value for rain [t3b] is the same. [t4] For the posts, it's 0.559. Should Cub use the new model? [stop] Stop the video here, and think about it. [pause 8] [go] It shouldn't. [g1] The p-value for the posts is way over 0.05, so there's no sign that they predict anything. [g2] And adjusted R square went down. It charges you for every driver, so it only goes up if the new one is worth it. When you compare models, that's the one to look at. [g3] So Cub should stay with the simple one. That doesn't prove that posts never sell an umbrella. This data just doesn't show it.
+Now it's your turn. Somebody at Cub adds a second driver, the number of posts it made online each month. [t1] R square was 0.899, [t1b] and now it's 0.903, so it went up. [t2] There's also a line called adjusted R square. It was 0.889, [t2b] and now it's 0.882. [t3] The p-value for rain [t3b] is the same. [t4] For the posts, it's 0.559. Should Cub use the new model? [stop] Stop the video here, and think about it. [pause 8] [go] It shouldn't. [g1] The p-value for the posts is way over 0.05, so there's no sign that they predict anything. [g2] And adjusted R square went down. It charges you for every driver, so it only goes up if the new one is worth it. When you compare models, that's the one to look at. [g3] So Cub should stay with the simple one. That doesn't prove that posts never sell an umbrella. This data just doesn't show it.
 
 ## When you don't have a driver (simple)
 
@@ -164,11 +164,11 @@ That's your turn. Somebody at Cub adds a second driver, the number of posts it m
 # You can also use only the past
 table Cub's last three months | 450, 600, 570
 - @m Moving average | @m2 540
-- @x Exponential smoothing, at 0.3 | @x2 549
-eq @x3 0.3 × 570 + 0.7 × 540 | @x4 **= 549**
+- @x Exponential smoothing, at 0.3 | @x2 521
+eq @x3 0.3 × 570 sold + 0.7 × 500 forecast | @x4 **= 521**
 ```
 
-What if you don't have something like rain to go by? Then you can use the past by itself. [m] A moving average takes the last few months, say three, and averages them. [m2] That's 540. It's easy, but if sales are climbing, it's always a little behind. [x] Exponential smoothing gives you a weight to choose. Say it's 0.3. [x3] So the new forecast is 30% of what really happened, 570, and 70% of the last forecast, 540. [x2] [x4] 549. With a bigger weight, it reacts faster.
+What if you don't have something like rain to go by? Then you can use the past by itself. [m] A moving average takes the last few months, say three, and averages them. [m2] That's 540. It's easy, but if sales are climbing, it's always a little behind. [x] Exponential smoothing gives you a weight to choose. Say it's 0.3. And say that Cub had forecast 500 for last month, and it sold 570. [x3] So the new forecast is 30% of what really happened, and 70% of the last forecast. [x2] [x4] That's 521. With a bigger weight, it reacts faster.
 
 ## What does this output support? (question)
 

@@ -11,11 +11,11 @@ question: MCQ-BAR-01480
 ```screen
 # Same programmer, same price
 [left 50]
-doc Invoice ;; March 10
+doc Invoice ;; March 31
 - @a Comparing ways to build it | 
 - @a 100 hours | $12,000
 [right]
-doc Invoice ;; June 10
+doc Invoice ;; June 30
 - @b Building it | 
 - @b 100 hours | $12,000
 [full]

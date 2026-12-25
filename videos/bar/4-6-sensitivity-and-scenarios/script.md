@@ -33,7 +33,7 @@ table tight The plan | In dollars
 - (total) @g Net present value | $99,000
 ```
 
-Here's the plan. [a] 2,500 passengers a year, and each one brings in $70 after the fuel. [c] The pilot and the hangar are $50,000 a year. [d] So the plane makes $125,000 a year, for five years. [e] Money that comes later is worth less, so you bring it back to today, at 8%. That's $499,000. [f] The plane costs $400,000. [g] What's left is the net present value, $99,000. We'll do that calculation step by step in the next unit. For now, all you need is this: above zero, you buy the plane. Below zero, you don't.
+Here's the plan. [a] 2,500 passengers a year, and each one brings in $70 after the fuel. [c] The pilot and the hangar are $50,000 a year. [d] So the plane makes $125,000 a year, for five years. [e] Money that comes later is worth less, so you bring it back to today, at a discount rate of 8%. That's $499,000. [f] The plane costs $400,000. [g] What's left is the net present value, or NPV, $99,000. We'll do that calculation step by step in the next unit. For now, all you need is this: above zero, you buy the plane. Below zero, you don't.
 
 ## One guess at a time (ten)
 
@@ -88,7 +88,7 @@ table  | Worst | Base | Best
 - (total) @d Net present value | -$140,000 | $99,000 | $257,000
 ```
 
-There's something that a tornado can't show you. It moves one number and holds the rest still. But in a bad year, does only one thing go wrong? [a] If people stop traveling, fewer of them show up, [b] and Grizzly has to cut its prices to fill the seats. So you tell a story, and you change everything that belongs in it. That's a scenario. [c] The hangar has a contract, so it stays the same in all three. [d] And now you can see the whole range. In the worst case, it loses $140,000. In the best, it makes $257,000. So on the exam, one thing at a time is sensitivity analysis. Several together, with a story behind them, is scenario analysis.
+There's something that a tornado can't show you. It moves one number and holds the rest still. But in a bad year, does only one thing go wrong? [a] If people stop traveling, fewer of them show up, [b] and Grizzly has to cut its prices to fill the seats. So you tell a story, and you change everything that belongs in it. That's a scenario. [c] The pilot and the hangar cost the same however many people fly, so they're the same in all three. [d] And now you can see the whole range. In the worst case, it loses $140,000. In the best, it makes $257,000. So on the exam, one thing at a time is sensitivity analysis. Several together, with a story behind them, is scenario analysis.
 
 ## Weigh them by the odds (ev)
 

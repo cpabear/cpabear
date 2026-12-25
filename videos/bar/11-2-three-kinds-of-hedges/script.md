@@ -85,10 +85,12 @@ table Net income, Year 1
 - @l Loss on the signed order | (40,000)
 - (total) @z Effect | $0
 [right]
-note @it The order is adjusted, too ;; That is how you spot this hedge
+list plain
+- @com A signed order ;; At a fixed price in euros
+- @it The order is adjusted, too ;; That is how you spot this hedge
 ```
 
-So what does the memo say? Say that Grizzly already has a signed order from a customer in France, at a fixed price in euros. That's a firm commitment. The euro fell, so that order is worth $40,000 less in dollars. What Grizzly is protecting is the value of something that it already has. That's a fair value hedge. [g] The gain on the forward goes to earnings, the same as before. [l] But now the loss on the order goes there with it, in the same year and on the same line. [z] And they cancel. [it] Notice what else changed. Grizzly normally wouldn't put a loss on a signed order on its books at all. In a fair value hedge, the thing that you're protecting gets adjusted, and that's how you spot one.
+So what does the memo say? [com] Say that Grizzly already has a signed order from a customer in France, at a fixed price in euros. That's a firm commitment. The euro fell, so that order is worth $40,000 less in dollars. What Grizzly is protecting is the value of something that it already has. That's a fair value hedge. [g] The gain on the forward goes to earnings, the same as before. [l] But now the loss on the order goes there with it, in the same year and on the same line. [z] And they cancel. [it] Notice what else changed. Grizzly normally wouldn't put a loss on a signed order on its books at all. In a fair value hedge, the thing that you're protecting gets adjusted, and that's how you spot one.
 
 ## Reason 2: sales it expects (cash)
 
@@ -155,17 +157,17 @@ Now you name them. Each of these derivatives has a gain. [q1] The first one prot
 svg h=660
 <text x="620" y="34" font-weight="500">Net income</text><text x="1180" y="34" font-weight="500">OCI</text>
 <path d="M0 66H1680" stroke="var(--text)" stroke-width="3" />
-<text data-at="r1" x="0" y="150">No hedge</text>
-<bar x="620" y="106" width="250" height="52" class="green" data-at="r1+0.6" />
+<text data-at="r1" x="0" y="130">No hedge</text>
+<bar x="620" y="90" width="250" height="52" class="green" data-at="r1+0.6" />
 <path class="gr" d="M0 214H1680" />
-<text data-at="r2" x="0" y="298">Fair value</text>
-<bar x="620" y="254" width="250" height="52" class="green" data-at="r2+0.6" /><bar x="900" y="254" width="220" height="52" class="gray" data-at="r2b" /><text data-at="r2b" x="900" y="340" class="ax">The loss</text>
+<text data-at="r2" x="0" y="278">Fair value</text>
+<bar x="620" y="238" width="250" height="52" class="green" data-at="r2+0.6" /><bar x="900" y="238" width="220" height="52" class="gray" data-at="r2b" /><text data-at="r2b" x="900" y="336" class="ax">The loss</text>
 <path class="gr" d="M0 362H1680" />
-<text data-at="r3" x="0" y="446">Cash flow</text>
-<bar x="1180" y="402" width="250" height="52" class="green" data-at="r3+0.6" /><text data-at="r3+0.6" x="1180" y="488" class="ax">First</text><bar x="620" y="402" width="250" height="52" class="hatch" data-at="r3b" /><text data-at="r3b" x="620" y="488" class="ax">Later</text>
+<text data-at="r3" x="0" y="426">Cash flow</text>
+<bar x="1180" y="386" width="250" height="52" class="green" data-at="r3+0.6" /><text data-at="r3+0.6" x="1180" y="484" class="ax">First</text><bar x="620" y="386" width="250" height="52" class="hatch" data-at="r3b" /><text data-at="r3b" x="620" y="484" class="ax">Later</text>
 <path class="gr" d="M0 510H1680" />
-<text data-at="r4" x="0" y="594">Net investment</text>
-<bar x="1180" y="550" width="250" height="52" class="green" data-at="r4+0.6" /><text data-at="r4b" x="1180" y="636" class="ax">With the translation</text>
+<text data-at="r4" x="0" y="574">Net investment</text>
+<bar x="1180" y="534" width="250" height="52" class="green" data-at="r4+0.6" /><text data-at="r4b" x="1180" y="632" class="ax">With the translation</text>
 ```
 
 So here's Grizzly's $40,000, in all four places. [r1] With no hedge, it's in net income. [r2] In a fair value hedge, it's in net income, too, [r2b] but the loss on the hedged item is right beside it. [r3] In a cash flow hedge, it goes to OCI, [r3b] and it moves to net income later, when the thing that you're protecting gets there. [r4] And in a net investment hedge, it goes to OCI, [r4b] with the translation adjustment, until the investment is sold.

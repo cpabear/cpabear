@@ -37,7 +37,7 @@ list plain
 - @not Notional amount ;; 100,000 pounds
 ```
 
-Start with the forward. On October 1, Kodiak and its bank agree on a price for March: 100,000 pounds of copper, at $4.00 a pound. Nobody pays anything. So what's that contract worth? [zero] On the first day, nothing. $4.00 is what anybody would have agreed to. [now] But by December 31, copper for March is at $4.30. Kodiak gets to pay 30 cents less than everybody else, on 100,000 pounds. So now the contract is worth about $30,000. [line] And if copper had dropped to $3.70, it'd be the other way around, and Kodiak would owe about that much. [under] The price that it follows is called the underlying. [not] The quantity is called the notional amount. Multiply the two, and you know what's at stake. That's where the word comes from. The value is derived from something else.
+Start with the forward. On October 1, Kodiak and its bank agree on a price for March: 100,000 pounds of copper, at $4.00 a pound. Nobody pays anything. So what's that contract worth? [zero] On the first day, nothing. $4.00 is what anybody would have agreed to. [now] But by December 31, copper for March is at $4.30. Kodiak gets to pay 30 cents less than everybody else, on 100,000 pounds. So now the contract is worth about $30,000. [line] And if copper had dropped to $3.70, it'd be the other way around, and Kodiak would owe about that much. [under] The price that it follows is called the underlying. [not] The quantity is called the notional amount. The value is derived from something else, and that's where the word comes from.
 
 ## The three tests (tests)
 
@@ -163,9 +163,10 @@ table The extra payment follows | Take it out?
 - @c1 The price of gold | Yes
 - @c2 Market interest rates | @c2n No, closely related
 - @c3 Kodiak's own sales | @c3n No, excluded
+- @c4 Kodiak's own EBITDA | @c4n No, excluded since 2027
 ```
 
-Now change one line of that loan. [c1] With gold, the extra payment comes out. [c2] What if it followed market interest rates? [c2n] That's closely related to a loan, so it usually stays in. [c3] And what if it followed Kodiak's own sales? [c3n] Then it stays in, too, for a different reason. A contract on one party's own sales is excluded, so it wouldn't be a derivative, even on its own. Starting with the 2027 exam, that list is longer. A payment tied to a company's own EBITDA, or to its next regulatory approval, is out, as long as the contract doesn't trade on an exchange. But a market price, like gold, never gets that pass.
+Now change one line of that loan. [c1] With gold, the extra payment comes out. [c2] What if it followed market interest rates? [c2n] That's closely related to a loan, so it usually stays in. [c3] And what if it followed Kodiak's own sales? [c3n] Then it stays in, too, for a different reason. A contract on one party's own sales is excluded, so it wouldn't be a derivative, even on its own. Starting with the 2027 exam, that list is longer. [c4] A payment tied to a company's own EBITDA, say, or to a regulatory approval, [c4n] is excluded now, too, as long as the contract doesn't trade on an exchange. But a market price, like gold, never gets that pass.
 
 ## How to check any contract (recap)
 

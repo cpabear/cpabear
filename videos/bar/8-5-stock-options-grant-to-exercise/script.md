@@ -75,7 +75,7 @@ svg h=490
 <g data-at="back"><rect x="426" y="322" width="398" height="98" fill="#ffffff" /></g><bar x="430" y="326" width="390" height="90" class="hatch" data-at="back" /><g data-at="back"><text x="625.0" y="468" text-anchor="middle">Take back $2,000</text></g>
 <column x="840" y="56" width="390" height="250" class="green" data-at="y2" /><g data-at="y2"><text x="1035.0" y="196.0" text-anchor="middle">$18,000</text></g>
 <column x="1250" y="56" width="390" height="250" class="gray" data-at="y3" /><g data-at="y3"><text x="1445.0" y="196.0" text-anchor="middle">$18,000</text></g>
-<g data-at="sum"><text x="860" y="368">10,800 × $5 <tspan font-weight="500">= $54,000</tspan></text></g>
+<g data-at="sum"><text x="1640" y="468" text-anchor="end">10,800 × $5 <tspan font-weight="500">= $54,000</tspan></text></g>
 eq @e1 $18,000 for Year 2 | @e2 - $2,000 from Year 1 | @e3 **= $16,000**
 ```
 

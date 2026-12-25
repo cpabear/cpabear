@@ -91,7 +91,7 @@ table October | Working | Cost
 note @tr Labor goes with the blankets it makes ;; @tr2 At 1,000 blankets, you'd be $1,000 short
 ```
 
-Then you put dollars on it. [a] Wool costs $8 a pound, so the order is for $28,800. [b] Labor is easier. You can't keep hours on a shelf, so there's no ending stock to plan for. It's half an hour a blanket, at $20 an hour. [tr] But which blankets? It's the 1,100 that Koala makes, not the 1,000 that it sells. [tr2] Use 1,000, and you're $1,000 short on payroll. The only budgets that go by the units sold are the ones at the ends: [s] sales revenue, at $150 a blanket, and selling costs like commissions. Overhead goes with production, and it's split into its variable part and its fixed part. That way, somebody can make a flexible budget out of it later.
+Then you put dollars on it. [a] Wool costs $8 a pound, so the order is for $28,800. [b] Labor is easier. You can't keep hours on a shelf, so there's no ending stock to plan for. It's half an hour a blanket, at $20 an hour. [tr] But which blankets? It's the 1,100 that Koala makes, not the 1,000 that it sells. [tr2] Use 1,000, and you're $1,000 short on payroll. Only two things here go by the units sold: [s] sales revenue, at $150 a blanket, and selling costs like commissions. Overhead goes with production, and it's split into its variable part and its fixed part. That way, somebody can make a flexible budget out of it later.
 
 ## What if November changes? (ripple)
 

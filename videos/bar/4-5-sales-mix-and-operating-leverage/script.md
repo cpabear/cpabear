@@ -109,7 +109,7 @@ svg h=580
 <g data-at="x" data-fx="fade"><circle cx="810" cy="273" r="13" fill="var(--text)" stroke="#ffffff" stroke-width="4" /><text x="790" y="223" text-anchor="end">Both make $36,000</text></g>
 ```
 
-So that was the mix. Here's the other way that breakeven moves. Somebody offers Kodiak a machine that does part of the assembly. It'd save $60 of labor on every bike, but the fixed costs would go from $108,000 to $180,000. Let's go back to the planned mix. [l] With people, each bike brings in $120, and this is the profit. [m] With the machine, each one brings in $180. It starts out lower, because there's more to cover, but it climbs faster. [be] So it breaks even later, at 1,000 bikes instead of 900. [x] And somewhere, the lines have to cross. That's the indifference point. To the left of it, people make more money. To the right, the machine does.
+So that was the mix. Here's the other way that breakeven moves. Somebody offers Kodiak a machine that does part of the assembly. It'd save $60 of labor on every bike, but the fixed costs would go from $108,000 to $180,000. Let's go back to the planned mix. [l] With people, each bike brings in $120, and this is the profit. [m] With the machine, each one brings in $180. It starts out lower, because there's more to cover, but it climbs faster. [be] So it breaks even later, at 1,000 bikes instead of 900. [x] And somewhere, the lines have to cross. That's the indifference point. To the left of it, Kodiak makes more with people. To the right, it makes more with the machine.
 
 ## Where do they cross? (cross)
 
@@ -149,7 +149,7 @@ recap
 - @r4 Operating leverage | @r4b Contribution margin ÷ profit
 ```
 
-Here's what to keep. [r1] With more than one product, [r1b] weight each margin by its share of the mix. [r2] If you use bundles, [r2b] unpack them at the end. [r3] When two plans have different fixed costs, [r3b] divide the difference by the difference in margins. [r4] And operating leverage [r4b] is the contribution margin over the profit, or 1 over the margin of safety.
+Here's what to keep. [r1] With more than one product, [r1b] weight each margin by its share of the mix. [r2] If you use bundles, [r2b] unpack them at the end. [r3] When two plans have different fixed costs, [r3b] divide the difference by the difference in margins. [r4] And operating leverage [r4b] is the contribution margin over the profit, or 1 over the margin of safety percentage.
 
 ## Sales fall short at Polar (question)
 
