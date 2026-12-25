@@ -1,0 +1,557 @@
+1
+00:00:00,600 --> 00:00:01,702
+Kodiak Corp.
+
+2
+00:00:01,702 --> 00:00:05,022
+buys a machine for $100,000.
+
+3
+00:00:05,022 --> 00:00:09,782
+In the first year, its books
+show $20,000 of depreciation.
+
+4
+00:00:09,782 --> 00:00:12,262
+But the tax law is more generous.
+
+5
+00:00:12,262 --> 00:00:16,182
+It lets Kodiak deduct $40,000, right away.
+
+6
+00:00:16,182 --> 00:00:22,342
+So Kodiak pays $4,200 less in tax
+than you'd expect from its books.
+
+7
+00:00:22,342 --> 00:00:25,622
+Nobody sends a bill for that $4,200.
+
+8
+00:00:25,622 --> 00:00:27,142
+It has no due date.
+
+9
+00:00:27,142 --> 00:00:31,169
+And still, Kodiak has to
+report it as a liability.
+
+10
+00:00:31,169 --> 00:00:35,595
+In this video, we'll follow this
+one machine for five years.
+
+11
+00:00:35,595 --> 00:00:39,909
+You'll see where that liability comes
+from, how to work out its balance,
+
+12
+00:00:39,909 --> 00:00:42,083
+and when it finally gets paid.
+
+13
+00:00:42,783 --> 00:00:46,919
+From the first day on, this
+machine has two values.
+
+14
+00:00:46,919 --> 00:00:49,639
+The dark line is its value in the books.
+
+15
+00:00:49,639 --> 00:00:54,119
+It loses $20,000 a year,
+until there's nothing left.
+
+16
+00:00:54,119 --> 00:00:57,266
+The green line is its
+value for the tax return.
+
+17
+00:00:57,266 --> 00:01:01,119
+It drops faster, because the
+big deductions come first.
+
+18
+00:01:01,119 --> 00:01:03,719
+Each of these is called a basis.
+
+19
+00:01:03,719 --> 00:01:06,959
+Think of it as the cost
+that's still left to deduct.
+
+20
+00:01:06,959 --> 00:01:10,119
+The gap between them is
+the temporary difference.
+
+21
+00:01:10,119 --> 00:01:15,319
+It's $20,000 at the end of Year
+1, and it grows to $30,000.
+
+22
+00:01:15,319 --> 00:01:20,599
+In Year 3, both sides take the same
+amount, so the gap stays where it is.
+
+23
+00:01:20,599 --> 00:01:22,706
+Then it starts to close.
+
+24
+00:01:22,706 --> 00:01:25,799
+And by the end, both lines are at zero.
+
+25
+00:01:25,799 --> 00:01:27,538
+That's what makes it temporary.
+
+26
+00:01:28,238 --> 00:01:29,718
+Let's put a number on it.
+
+27
+00:01:29,718 --> 00:01:32,638
+The cost is the same on both sides.
+
+28
+00:01:32,638 --> 00:01:35,118
+Take off the first year's depreciation.
+
+29
+00:01:35,118 --> 00:01:41,158
+The books have $80,000 left, and
+the tax return only has $60,000.
+
+30
+00:01:41,158 --> 00:01:43,998
+The difference is $20,000.
+
+31
+00:01:43,998 --> 00:01:49,918
+Multiply it by the tax rate,
+21%, and you have $4,200.
+
+32
+00:01:49,918 --> 00:01:54,478
+So the books record another
+$4,200 of tax expense,
+
+33
+00:01:54,478 --> 00:01:56,798
+and a deferred tax liability.
+
+34
+00:01:57,038 --> 00:01:58,878
+Why is it a liability?
+
+35
+00:01:58,878 --> 00:02:02,637
+Because Kodiak has already used
+up some of the deductions that it
+
+36
+00:02:02,637 --> 00:02:03,998
+would've had later.
+
+37
+00:02:03,998 --> 00:02:08,558
+Sooner or later, its tax return will
+show more income than its books do.
+
+38
+00:02:08,558 --> 00:02:12,401
+And the tax on that is
+coming, bill or no bill.
+
+39
+00:02:13,101 --> 00:02:15,901
+Now do the same thing every year.
+
+40
+00:02:15,901 --> 00:02:20,061
+Find both values, take the
+gap, and multiply by the rate.
+
+41
+00:02:20,061 --> 00:02:23,181
+That gives you the balance,
+for the balance sheet.
+
+42
+00:02:23,181 --> 00:02:26,301
+In Year 1, it's $4,200.
+
+43
+00:02:26,301 --> 00:02:29,821
+It started at zero, so all of that is new.
+
+44
+00:02:29,821 --> 00:02:36,141
+In Year 2, the gap is $30,000,
+and the liability is $6,300.
+
+45
+00:02:36,141 --> 00:02:39,261
+But $4,200 was already there.
+
+46
+00:02:39,261 --> 00:02:42,661
+So this year adds only $2,100.
+
+47
+00:02:42,661 --> 00:02:47,501
+That change is what goes in the income
+statement, as deferred tax expense.
+
+48
+00:02:47,501 --> 00:02:49,928
+In Year 3, nothing changes.
+
+49
+00:02:49,928 --> 00:02:51,581
+No deferred tax at all.
+
+50
+00:02:51,581 --> 00:02:57,421
+In Year 4, the gap gets smaller, and
+the liability comes down by $2,100.
+
+51
+00:02:57,421 --> 00:02:59,848
+That's a deferred tax benefit.
+
+52
+00:02:59,848 --> 00:03:02,621
+And in Year 5, the rest of it goes away.
+
+53
+00:03:02,621 --> 00:03:07,728
+So always work in that order: the
+balance first, and then the change.
+
+54
+00:03:08,428 --> 00:03:10,965
+So when does Kodiak pay?
+
+55
+00:03:10,965 --> 00:03:17,445
+It put off $4,200 in Year 1,
+and $2,100 more in Year 2.
+
+56
+00:03:17,445 --> 00:03:19,285
+Now look at Year 4.
+
+57
+00:03:19,285 --> 00:03:23,005
+The books still have
+$20,000 of depreciation,
+
+58
+00:03:23,005 --> 00:03:26,605
+but the tax return is down to $10,000.
+
+59
+00:03:26,605 --> 00:03:31,285
+So Kodiak is taxed on $10,000
+more than its books show,
+
+60
+00:03:31,285 --> 00:03:34,245
+and that costs $2,100.
+
+61
+00:03:34,245 --> 00:03:39,965
+The tax goes out, and the liability
+comes down by the same $2,100.
+
+62
+00:03:39,965 --> 00:03:44,432
+In Year 5, the last
+$4,200 goes the same way.
+
+63
+00:03:44,432 --> 00:03:48,405
+In the end, the extra
+deduction saved no tax at all.
+
+64
+00:03:48,405 --> 00:03:50,499
+Kodiak just paid it later.
+
+65
+00:03:51,199 --> 00:03:52,959
+Now turn it around.
+
+66
+00:03:52,959 --> 00:03:55,463
+Suppose that Kodiak sells on credit,
+
+67
+00:03:55,463 --> 00:03:58,639
+and it expects some customers not to pay.
+
+68
+00:03:58,799 --> 00:04:04,879
+In Year 1, it records $40,000 of
+credit loss expense, and an allowance.
+
+69
+00:04:05,119 --> 00:04:09,361
+The tax return waits until Kodiak
+writes off a specific account,
+
+70
+00:04:09,361 --> 00:04:13,199
+so there's a $40,000
+deduction still to come.
+
+71
+00:04:13,359 --> 00:04:19,679
+At 21%, that's worth $8,400,
+and it's a deferred tax asset.
+
+72
+00:04:19,839 --> 00:04:26,559
+In Year 2, Kodiak adds another
+$30,000, and it writes off $20,000.
+
+73
+00:04:26,559 --> 00:04:28,399
+Now watch the trap.
+
+74
+00:04:28,399 --> 00:04:31,839
+The asset isn't based
+on this year's expense.
+
+75
+00:04:31,839 --> 00:04:38,879
+It's based on what's left in the
+allowance, $50,000, so it's $10,500.
+
+76
+00:04:38,879 --> 00:04:44,221
+And the change, $2,100, is this
+year's deferred tax benefit.
+
+77
+00:04:44,921 --> 00:04:47,447
+The same idea works for inventory.
+
+78
+00:04:47,607 --> 00:04:51,367
+Say that Kodiak's cost $100,000.
+
+79
+00:04:51,367 --> 00:04:56,247
+Some of it is obsolete, so the
+books take off a $10,000 reserve.
+
+80
+00:04:56,407 --> 00:05:00,647
+The tax return doesn't, until
+the goods are sold or scrapped.
+
+81
+00:05:00,647 --> 00:05:05,149
+And there are some costs, like
+warehousing, that the books expensed,
+
+82
+00:05:05,149 --> 00:05:07,607
+but the tax law adds to inventory.
+
+83
+00:05:07,607 --> 00:05:10,247
+That's another $5,000.
+
+84
+00:05:10,247 --> 00:05:16,807
+So the books have $90,000, and
+the tax return has $105,000.
+
+85
+00:05:16,807 --> 00:05:18,327
+Which way does that go?
+
+86
+00:05:18,807 --> 00:05:22,232
+With the machine, the books
+had more left to deduct,
+
+87
+00:05:22,232 --> 00:05:24,247
+and that was a liability.
+
+88
+00:05:24,247 --> 00:05:26,614
+Here, the tax return has more left,
+
+89
+00:05:26,614 --> 00:05:30,007
+so Kodiak will deduct more
+when it sells the goods.
+
+90
+00:05:30,007 --> 00:05:37,778
+It's an asset: $15,000
+times 21%, or $3,150.
+
+91
+00:05:38,478 --> 00:05:39,991
+Here are the steps.
+
+92
+00:05:40,231 --> 00:05:44,391
+Find what's left at year-end,
+in the books and for tax.
+
+93
+00:05:44,391 --> 00:05:47,511
+Take the whole gap, not
+just this year's part,
+
+94
+00:05:47,511 --> 00:05:50,071
+and multiply by the enacted rate.
+
+95
+00:05:50,071 --> 00:05:52,871
+That's the balance, and it
+goes on the balance sheet.
+
+96
+00:05:53,031 --> 00:05:55,511
+Then compare it with last year's.
+
+97
+00:05:55,511 --> 00:05:59,498
+The change is your deferred
+tax expense, or your benefit.
+
+98
+00:06:00,198 --> 00:06:02,438
+Now you try one from the book.
+
+99
+00:06:02,438 --> 00:06:04,142
+Grizzly buys equipment,
+
+100
+00:06:04,142 --> 00:06:08,438
+and you need its deferred tax
+liability after two years.
+
+101
+00:06:08,438 --> 00:06:12,998
+Look closely at which depreciation
+is bigger in the second year.
+
+102
+00:06:13,158 --> 00:06:15,697
+Stop the video here, and work it out.
+
+103
+00:06:24,397 --> 00:06:26,877
+Go straight to the end of Year 2.
+
+104
+00:06:26,877 --> 00:06:30,077
+The equipment cost $400,000.
+
+105
+00:06:30,077 --> 00:06:35,517
+The books take $50,000 a
+year, so that's $100,000.
+
+106
+00:06:35,517 --> 00:06:41,517
+The tax return has taken
+$120,000, and then $40,000.
+
+107
+00:06:41,517 --> 00:06:44,717
+That's $160,000.
+
+108
+00:06:44,717 --> 00:06:51,757
+So there's $300,000 left in the
+books, and $240,000 left for tax.
+
+109
+00:06:51,757 --> 00:06:58,557
+The gap is $60,000, and
+21% of it is $12,600.
+
+110
+00:06:59,117 --> 00:07:00,717
+Now the wrong ones.
+
+111
+00:07:00,717 --> 00:07:05,437
+$2,100 is how much the
+liability changed in Year 2.
+
+112
+00:07:05,437 --> 00:07:08,077
+The question wants the balance.
+
+113
+00:07:08,077 --> 00:07:12,397
+$14,700 was the balance a year earlier.
+
+114
+00:07:12,397 --> 00:07:18,957
+And $16,800 adds the second year's
+$10,000, instead of subtracting it.
+
+115
+00:07:18,957 --> 00:07:20,957
+And the fair value in the question?
+
+116
+00:07:20,957 --> 00:07:22,188
+You never needed it.
+
+117
+00:07:22,888 --> 00:07:25,752
+So that liability does get paid.
+
+118
+00:07:25,752 --> 00:07:29,432
+It just arrives as a higher
+tax bill, a few years later.
+
+119
+00:07:29,432 --> 00:07:32,373
+The full chapter is free on cpabear.com,
+
+120
+00:07:32,373 --> 00:07:35,712
+along with practice
+questions and simulations.
+
+121
+00:07:35,712 --> 00:07:38,839
+In the next video, we'll
+put everything together,
+
+122
+00:07:38,839 --> 00:07:41,716
+and go from book income
+to the one entry that
+
+123
+00:07:41,716 --> 00:07:43,672
+records a year's income taxes.
+
+124
+00:07:43,672 --> 00:07:44,675
+See you there.
