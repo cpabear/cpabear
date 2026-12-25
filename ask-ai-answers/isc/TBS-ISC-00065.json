@@ -3,45 +3,45 @@
   "hash": "a10e1dc8008b",
   "answers": [
     {
-      "id": "TBS-ISC-00065.tbs-concept.v1",
+      "id": "TBS-ISC-00065.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Outside connections and poorly managed assets each open a specific route for an attack. Name the route first, then pick the response that closes it.\n\n- **Vendor access.** A vendor with broad rights can be a way in.\n- **Partner integrations.** A connected system that is compromised can send bad data or commands.\n- **Supply chain.** Harmful code can arrive inside a trusted product or update.\n- **Cloud.** The contract splits duties, and a duty nobody takes on is a gap.\n- **People and devices.** Impersonators redirect payments, and default passwords are widely known.\n\nFor Varrick, the response should act on that exact exposure, not just add general protection.\n\nSee [Determining the Threats to an Organization](/isc/security/threats-and-attacks#determining-the-threats-to-an-organization).",
+      "text": "A threat comes in by a particular route, so name the route first and then choose the response that shuts it. Two threats can involve the same vendor or the same kind of machine and still need different answers.\n\n- **Vendor access.** The vendor is allowed into your network. An attacker who takes over the vendor uses that access, so the danger grows with the rights the vendor holds. The answer is to grant fewer rights and protect the sign-in.\n- **Partner integrations.** The partner's system sends messages that yours trusts. If that system is compromised, the messages can be false or harmful. The answer is to verify each message and limit what it can do.\n- **Supply chain.** Nobody enters your network. Harmful code arrives inside a product or an update that you install yourself, so the answer is to check where it came from and that it has not been changed.\n- **Cloud assets.** The contract splits the security work between provider and customer. The exposure may be a wrong setting, or a task that each side thinks the other is doing.\n- **Connected devices.** Many ship with a published password and cannot protect themselves, so much of their protection has to sit around them.\n- **People.** An impostor needs no flaw in the technology, only someone who believes the story. A fixed procedure works better than judgment under pressure.\n\nFor Varrick, use the board's main risks and the way the company does business to decide which threats are real. Then ask of each response whether it acts on this exposure or only on security in general. See [Determining the Threats to an Organization](/isc/security/threats-and-attacks#determining-the-threats-to-an-organization).",
       "followups": [
-        "How does a supply chain attack differ from vendor access?",
-        "What is business email compromise?",
-        "Who patches servers under infrastructure as a service?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00065.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Ironvale (B2, C2).** From Connections and Assets, its agent has administrator rights on all 300 computers, and its console needs only a password. Choose a compromised vendor as a way in, then cut its rights and require MFA.\n2. **Controllers (B3, C3).** They still use the password printed in the manual. Choose default credentials, then change the passwords and move the controllers to a separate network.\n3. **Email (B4, C4).** The Forwarded Email comes from ardwickpumps-co.com, but the customer's real domain is ardwickpump.com. It also asks for a refund to a new bank account and discourages calls. Choose business email compromise, then call the customer at a number already on file.\n4. **Rateway (B5, C5).** It was hacked, and its API account can change orders and customers. Choose a compromised partner system, then limit the account to shipment status and authenticate each call.\n5. **Design servers (B6, C6).** Varrick is responsible for the operating systems but assumed Altamira patched them. Choose the shared responsibility gap, and make Varrick's IT team patch them. Altamira's SOC 2 report does not patch Varrick's servers.\n6. **Firmware (B7, C7).** Updates arrive by emailed link and are installed without checking signatures. Choose software supply chain compromise, then download only from the vendor's site and verify the digital signature.",
-      "followups": [
-        "Why isn't annual training the best response to the email?",
-        "Why separate plant controllers from office computers?",
-        "Why isn't the server problem misconfigured storage?"
+        "Why do threats differ from one industry to another?",
+        "How do attackers use artificial intelligence?",
+        "What is an insider threat?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00065.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Connections and Assets.** Five rows of the response table come from here. For each, note who has access, how they sign in, what the account or password allows, and who is responsible for upkeep. For firmware, look at how updates arrive and whether they are checked.\n\n**Forwarded Email.** This is for the Dana Brockley row. Compare the sender's domain with the customer record, and weigh what the message asks, how urgent it is, and what it discourages. Decide what the earlier duplicate payment does and does not prove.\n\n**Company Profile.** It shows what the board most wants protected and that there is no customer portal or ordering site. That helps you judge the portal choices. The sales figure changes no answer.",
+      "id": "TBS-ISC-00065.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Ironvale, threat (B2).** Connections and Assets says Ironvale's agent runs on all 300 computers with full administrator rights, and a password alone protects its console. Whoever takes over the console is inside Varrick: **A compromised vendor used as a way into Varrick's network**. It is not a supply chain compromise, because the danger is Ironvale's access and not harmful code in a product.\n2. **Ironvale, response (C2).** **Cut the vendor's rights to what its contract needs and require MFA on its console.** This makes a break-in less likely and limits how far it could spread.\n3. **Controllers, threat (B3).** They still use the administrator password printed in Nettleton's manual, which anyone can look up: **Default credentials on connected plant devices**.\n4. **Controllers, response (C3).** They also share a network with the office computers: **Change the default passwords and move the controllers to a separate plant network**.\n5. **Dana Brockley's email, threat (B4).** The Forwarded Email comes from ardwickpumps-co.com, but the customer record shows ardwickpump.com. It wants money sent to a new account today, and no phone call: **Business email compromise**. The duplicate payment is real, but that only makes the story convincing.\n6. **Dana Brockley's email, response (C4).** **Call the customer at a number already on file before acting on new payment details.** The real Ardwick would expose the fraud at once. Yearly training helps people notice such emails, but it does not stop this wire.\n7. **Rateway, threat (B5).** Its system feeds the cloud ERP through an API, its account can also create and change orders and customer records, and it was hacked in March: **A compromised partner system sending bad data or commands**.\n8. **Rateway, response (C5).** Rateway only needs to send shipment updates: **Limit the partner's API account to posting shipment status and authenticate each call**.\n9. **Design file servers, threat (B6).** Altamira's contract makes the customer responsible for the operating systems, but Varrick's staff thought Altamira patched them. Nobody did: **A shared responsibility gap in the cloud**. It is not misconfigured storage, since nothing was open to the public.\n10. **Design file servers, response (C6).** **Make Varrick's IT team responsible for patching the virtual servers' operating system.** Altamira's SOC 2 report cannot help, because this patching is not Altamira's job.\n11. **Machining centers, threat (B7).** Firmware arrives through an emailed link and is installed unchecked, so a harmful file could pass as a real update: **A software supply chain compromise**. Feldspar has no access to the network, so vendor access is not the route.\n12. **Machining centers, response (C7).** **Install updates only from the vendor's own site after verifying the digital signature.** The signature shows that the file came from Feldspar and was not changed.",
       "followups": [
-        "How can a company assess vendor access risk?",
-        "What makes connected plant devices risky?",
-        "How do digital signatures protect software updates?"
+        "What if Nettleton never releases updates for the controllers?",
+        "Should Varrick check whether Rateway has already changed any orders?",
+        "Could a deepfake voice defeat the call to the customer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00065.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Connections and Assets.** Five of the six rows come from here. For each item, find the route an attacker would take, then look for the detail that leaves it open.\n\n- **Ironvale Managed IT.** Look at what its agent can do, on how many computers, and how its technicians sign in.\n- **Furnace and pour controllers.** Look at the password they use and at what else is on the same network.\n- **Rateway Freight integration.** Compare what the partner has to send with what its account can do. The news reports matter too.\n- **Design file servers.** Read what the contract says and what the staff believed, side by side.\n- **Machining center software.** Follow an update from the sender to the machine, and ask who checks it on the way.\n- **The number of machines or servers.** It shows the scale and changes no answer.\n\n**Forwarded Email.** This is for the row on Dana Brockley's email.\n\n- **The sender's address.** Compare it, letter by letter, with the domain in the customer record.\n- **The request.** Note what is to be paid, where, how fast, and what the reader is told not to do.\n- **The clerk's comment.** Ask whether knowing the sender proves who wrote this message.\n- **The overpayment.** Varrick's own records confirm it. Decide what that proves and what it does not.\n- **The amount.** It changes no answer.\n\n**Company Profile.** This helps you judge which choices could apply to Varrick at all.\n\n- **How customers order.** Some of the choices suppose a system that you should look for here.\n- **The board's main risks.** Match each item with the risk it feeds. This helps when two threats both seem possible.\n- **Products and annual sales.** They are background and change no answer.",
+      "followups": [
+        "What risks do connected devices bring to a company?",
+        "How can a company check the software it buys?",
+        "Where should I look for threats to cloud applications?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00065.tbs-concept": 1,
-    "TBS-ISC-00065.tbs-steps": 2,
-    "TBS-ISC-00065.tbs-exhibits": 1
+    "TBS-ISC-00065.tbs-concept": 2,
+    "TBS-ISC-00065.tbs-steps": 3,
+    "TBS-ISC-00065.tbs-exhibits": 2
   }
 }

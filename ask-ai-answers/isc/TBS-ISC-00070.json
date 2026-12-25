@@ -3,45 +3,45 @@
   "hash": "285c5dba7f34",
   "answers": [
     {
-      "id": "TBS-ISC-00070.tbs-concept.v2",
+      "id": "TBS-ISC-00070.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A service auditor's opinion depends on what kind of problem was found, how far it spreads, and which opinion it touches.\n\n- **Misstatement or failure.** A material one confined to part of the report gives a qualified opinion. A pervasive one gives an adverse opinion.\n- **Missing evidence.** This is a scope limitation: qualified for possible effects, or a disclaimer if pervasive.\n- **Three opinions.** The description, the design, and the operating effectiveness are judged separately.\n- **Deviations.** A deviation does not modify the opinion if the control objective was still achieved.\n\nEllingham's matters are each judged alone.\n\nSee [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
+      "text": "Three questions decide a service auditor's opinion: what kind of problem is it, how far does it spread, and which part of the opinion does it touch? The size of the headline does not matter. A frightening event and a dull one go through the same three questions.\n\n- **What kind of problem?** Sometimes the evidence shows that something is wrong: the description is misstated, or controls failed. Sometimes the evidence cannot be obtained, which is a scope limitation. The first kind is reported for its effects, because they are known. The second is reported for its possible effects, because nobody can tell.\n- **How far does it spread?** A material problem confined to one part, such as one control objective, gives a qualified opinion. A material and pervasive problem gives an adverse opinion if the evidence shows failure, or a disclaimer if the evidence is missing.\n- **Which part?** The opinion covers the fair presentation of the description, the suitability of the design, and, in a Type 2 report, the operating effectiveness. A problem in one does not automatically modify the others.\n- **Deviations.** A failed item in a test does not modify the opinion by itself. The question is whether the control objective was still achieved. The deviation is reported with the test results either way.\n- **Emphasis of matter.** This paragraph points to something the description already presents properly. It cannot stand in for a modification.\n\nA modified opinion comes with an explanation of its reasons. Management's own statements about its remedies are kept apart from the service auditor's findings.\n\nFor Ellingham, take each matter alone. Ask what evidence exists, which control objectives depend on it, and whether other controls still achieved the objective. See [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
       "followups": [
-        "What makes a matter pervasive?",
-        "When is an emphasis-of-matter paragraph allowed?",
-        "Where are deviations reported?"
+        "What is an other-matter paragraph?",
+        "Who may use a SOC 1 report?",
+        "Can management revise its assertion to avoid a modified opinion?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00070.tbs-steps.v2",
+      "id": "TBS-ISC-00070.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **M-1 (first and second tables, B2).** Approvals were skipped on 5 of 40 disbursements, so CO3 failed. The failure is confined to that one objective, so choose Qualified: except for the effects, on operating effectiveness.\n2. **M-2 (both tables, B3).** The description claims a control that never existed. It is confined to one control, so choose Qualified: except for the effects, on the description.\n3. **M-3 (first table, B4).** Failed access and change controls are material and pervasive. That gives an adverse opinion.\n4. **M-4 (first table, B5; second table, B4).** Destroyed approvals mean no evidence, but only for CO2. Qualify operating effectiveness for the possible effects.\n5. **M-5 (first table, B6).** One isolated error left CO1 achieved, so the opinion is unmodified.\n6. **M-6 (first table, B7).** Records for most objectives are gone, so the limitation is pervasive. Choose Disclaimer of opinion.\n7. **Explaining M-1 (third table, B2).** A modified opinion needs a paragraph immediately before it describing the reason.\n8. **Second approver (B3).** It started October 19, after the period, and is management's statement. Put it in Section V, which the opinion does not cover.\n9. **M-6 report (B4).** State that no opinion is expressed, and identify any deficiencies found. Do not describe the procedures performed, because that could overshadow the disclaimer.",
+      "text": "1. **M-1, escrow approvals (first table, B2; second table, B2).** Of 40 disbursements, 5 were paid without approval, and no other control addresses CO3, so the objective was not achieved. The other objectives were, so the problem is material but confined: **Qualified: except for the effects of the matter**. The control was sound and accurately described but was skipped, so the part modified is **the operating effectiveness of the controls**.\n2. **M-2, remittance reconciliation (first table, B3; second table, B3).** The description claims a control that never existed, and management will not remove it. That is a known misstatement confined to one control: **Qualified: except for the effects of the matter**. CO4 was achieved through other sound controls, so design and operation are untouched. The part modified is **the fair presentation of the description**.\n3. **M-3, access and change controls (first table, B4).** The evidence exists, and it shows failure. The Matters Under Evaluation exhibit says every other objective depends on the programmed controls and nothing makes up for the failures. Material and pervasive means **Adverse**. A disclaimer would say the auditor could not tell.\n4. **M-4, destroyed approvals (first table, B5; second table, B4).** Nobody can show whether the March to June adjustments were approved. That is missing evidence, not proof of failure, and it is confined to CO2: **Qualified: except for the possible effects of the matter**. What could not be tested is whether the control operated, so the part modified is **the operating effectiveness of the controls**.\n5. **M-5, wrong interest rate (first table, B6).** One loan of 40 was wrong, the cause was isolated, and CO1 was achieved. The opinion is **Unmodified**, and the deviation is reported in Section IV. An emphasis paragraph is not a softer way to report a deviation.\n6. **M-6, ransomware (first table, B7).** Evidence is gone for most of the control objectives, so the possible effects are pervasive: **Disclaimer of opinion**.\n7. **Explaining M-1 (third table, B2).** Choose **a paragraph immediately before the opinion**. Section IV still lists the 5 deviations, but the reader of a modified opinion must find its reason beside it.\n8. **The second approver (third table, B3).** It is management's statement, and it began on October 19, after the period ended on September 30. It goes in **Section V, as other information**. Putting it in Section III would claim that the control operated during the period.\n9. **The report on M-6 (third table, B4).** It contains **a statement that no opinion is expressed**, without the procedures performed, but with any deficiencies found. Listing the procedures could suggest assurance that the report does not give.",
       "followups": [
-        "Why isn't M-2 an operating effectiveness problem?",
-        "Why isn't M-3 a disclaimer of opinion?",
-        "What can Section V contain?"
+        "What if management corrected the description in M-2?",
+        "What if another control had achieved CO3?",
+        "What would make M-4 a disclaimer?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00070.tbs-exhibits.v1",
+      "id": "TBS-ISC-00070.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Summary.** Note the examination period, which matters for when Ellingham added its second approver. Use the control objectives to see what each matter touches. The loan count, balances, and customer count change no answer.\n\n**Matters Under Evaluation.** Each row of the first two tables, and M-1 and M-6 in the third, rest on these. For each, decide whether evidence shows a failure or is missing, how far the effects spread, and whether the description, design, or operation is affected. Judge each matter alone.\n\n**Draft Report Outline.** Use it to decide where Ellingham's extra information would go. Note which sections come from the service auditor and which from Ellingham.",
+      "text": "**Engagement Summary.** This sets the frame for every matter.\n\n- **The type of report and the period.** A Type 2 report has a separate opinion on operating effectiveness. The end date matters for the question about the second approver.\n- **The control objectives.** Use the reference numbers to see how many objectives each matter touches.\n- **The loan count, the balances, and the 40 customers.** These change no answer.\n\n**Matters Under Evaluation.** This decides the first two tables and two questions in the third. Treat each row as the only matter in the examination, and read it for four facts.\n\n- **Evidence.** Did the auditor see what happened, or is the record gone? This separates one family of opinions from the other.\n- **Spread.** Look for the words that say whether the matter stays within one objective or reaches the rest.\n- **Other controls.** A sentence about other controls tells you whether the objective was still achieved.\n- **Which part.** For the second table, ask whether the description is untrue, whether the control would have failed even if performed perfectly, or whether it is the performance that is in doubt.\n\nMateriality is given at the top, so you need not judge it. The sample counts tell you what was found, but no percentage has to be computed. In M-6, the cause of the loss matters less than what the auditor can still obtain.\n\n**Draft Report Outline.** This is for the third table.\n\n- Note who is responsible for each section: the firm or Ellingham.\n- Sort each piece of information by whose statement it is, and by whether the opinion is meant to cover it.\n- For the modification, ask where a reader of the opinion would need to find its reason.\n- For the second approver, compare the date it started with the period in the Engagement Summary.",
       "followups": [
-        "What are the parts of a SOC 1 report?",
-        "What is a scope limitation?",
-        "What does a Type 2 opinion cover?"
+        "What are the sections of a SOC 1 report?",
+        "What does a control objective do in a SOC 1 report?",
+        "What does the service auditor's report say about inherent limitations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00070.tbs-concept": 2,
-    "TBS-ISC-00070.tbs-steps": 2,
-    "TBS-ISC-00070.tbs-exhibits": 1
+    "TBS-ISC-00070.tbs-concept": 3,
+    "TBS-ISC-00070.tbs-steps": 3,
+    "TBS-ISC-00070.tbs-exhibits": 2
   }
 }

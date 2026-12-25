@@ -3,45 +3,45 @@
   "hash": "42e0c414e441",
   "answers": [
     {
-      "id": "TBS-ISC-00057.tbs-concept.v2",
+      "id": "TBS-ISC-00057.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A penetration test is an authorized attempt to exploit weaknesses, classified by what testers know and where they start.\n\n- **Knowledge.** Black-box testers get no information, gray-box testers get some, and white-box testers get designs and code.\n- **Position.** External tests attack from the internet. Internal tests start inside the network.\n- **Scanning.** A vulnerability scan lists known weaknesses without exploiting them.\n- **Rules of engagement.** They set written authorization, scope, timing, allowed methods, data handling, and when to stop. A company can authorize testing of its own systems only. Another company's systems need that company's permission.\n\nHere, check the draft against the policy, the CISO's decisions, and the planned activities. See [Using Vulnerability Scans and Penetration Tests](/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests).",
+      "text": "A penetration test is an authorized attack: skilled testers try to break in the way a real attacker would. Two facts describe each test, and a written set of rules keeps it lawful and safe.\n\n**What the testers know.**\n\n- **Black-box.** Nothing beyond what is public. It simulates an outsider starting from scratch.\n- **Gray-box.** Some information, such as a user account or a network diagram. It simulates an attacker who already has a foothold.\n- **White-box.** Full information, including designs and source code. It gives the most thorough review.\n\n**Where they start.** An external test attacks from the internet. An internal test starts inside the network. Position and knowledge are separate questions, so any pairing is possible.\n\nA **vulnerability scan** is a different thing. It is an automated and frequent check that lists known weaknesses without exploiting them. A credentialed scan is one that signs in to the systems it checks. Each kind of testing finds things the other misses, so neither replaces the other.\n\n**The rules of engagement** settle these points before testing starts:\n\n- **Authorization.** It must be in writing and come first. Permission is what separates a tester from an attacker. A company can authorize testing only of what it controls. Systems run by someone else need that party's permission, within its limits.\n- **Scope, timing, and methods.** They say what may be tested, when, and how, and state the exclusions plainly.\n- **Data and stopping.** They say how testers may prove access, and which events mean stop and call.\n- **Testers.** They must be qualified and independent of the people who build and run the systems.\n\nFor Ardmore, compare each marked passage with the policy and with the CISO's decisions, limit by limit. See [Using Vulnerability Scans and Penetration Tests](/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests).",
       "followups": [
-        "When would a company choose a black-box test?",
-        "Why must authorization be written?",
-        "What makes a vulnerability scan credentialed?"
+        "What should a CPA ask about a penetration test report?",
+        "What evidence shows that a scan finding was fixed?",
+        "Which trust services criteria point to security testing?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00057.tbs-steps.v2",
+      "id": "TBS-ISC-00057.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Portal test and clinic laptop (response table, B2, B3).** A standard account from the internet is gray-box, external. No account or diagram, starting inside, is black-box, internal.\n2. **Source code test and weekly scan (B4, B5).** Full information from inside is white-box, internal. Listing weaknesses without exploiting them is a vulnerability scan.\n3. **\"This test is authorized in writing\".** Keep the original text. Policy 9.2 requires the CISO, the chief information security officer, to authorize testing in writing before it begins.\n4. **\", together with the card payment page\".** Paylinx has not authorized testing, so delete it.\n5. **\"Testers may run denial-of-service attacks\".** Nimbara's testing policy prohibits these attacks, so choose the version that excludes them.\n6. **\"Testing may take place at any time\".** The CISO limited production testing to protect appointments. Choose Monday through Thursday, 9:00 p.m. to 5:00 a.m.\n7. **\"Testers may send phishing emails\".** The CISO wants it stated that all social engineering is out of scope. Choose that wording.\n8. **\"Testers may download copies\".** The CISO does not allow patient records to be copied off Ardmore's systems, even if the copies are encrypted or later deleted. Choose no copying, with record counts and masked screenshots as proof.\n9. **\"All findings, including critical ones\".** Choose the version where testers stop and call the on-call security lead at once for a critical vulnerability, earlier compromise, or disruption. Other findings go in the final report.\n10. **\"Because this test covers\".** Policy 9.4 keeps weekly scans running, so delete it.\n11. **\"The test will be performed\".** Keep the original text. Policy 9.1 bars anyone who builds or operates the systems, and Cobalt Ridge's certified testers do neither.",
+      "text": "1. **Activity A (response table, B2).** One standard patient account is some information, and the attack comes from the internet: **Gray-box test, external**.\n2. **Activity B (B3).** The testers have no account and no diagram, but they plug in inside the Denver clinic: **Black-box test, internal**.\n3. **Activity C (B4).** Source code, architecture documents, and an administrator account are full information, used from a workstation on the internal network: **White-box test, internal**.\n4. **Activity D (B5).** The tool lists weaknesses each week and exploits none of them: **Vulnerability scan, not a penetration test**.\n5. **\"This test is authorized in writing\".** Policy 9.2 requires the CISO's written authorization before testing begins, and the CISO's email promises it. Keep the original text. A contract does not replace it.\n6. **\", together with the card payment page\".** The email says Paylinx has not authorized testing of its servers. Notifying Paylinx is not the same as having its permission, and Nimbara's shared infrastructure is off limits too. Delete the text.\n7. **\"Testers may run denial-of-service attacks\".** Nimbara's testing policy prohibits them, with or without notice. Choose the version that excludes them and says why.\n8. **\"Testing may take place at any time\".** Choose 9:00 p.m. to 5:00 a.m. Eastern time, **Monday through Thursday**, April 6 to April 16. The other version has the right hours but adds the weekend.\n9. **\"Testers may send phishing emails\".** The CISO wants the rules to say plainly that social engineering is out. Choose the version that excludes it. Deleting the sentence would leave the rules silent.\n10. **\"Testers may download copies\".** Choose the version with no copying, where record counts and masked screenshots prove access. Encrypted copies would still take patient data off Ardmore's systems.\n11. **\"All findings, including critical ones\".** A critical hole or an intruder cannot wait for a report due 15 business days after testing ends. Choose the version where testers **stop and call the on-call security lead at once**. An email at the end of the night, with testing still going on, is not what the CISO asked for.\n12. **\"Because this test covers the same systems\".** Policy 9.4 keeps weekly credentialed scans running whether or not a penetration test is under way. Every version cuts them back, so delete the text.\n13. **\"The test will be performed by Cobalt Ridge's\".** Policy 9.1 requires an independent, qualified firm and bars anyone who builds or operates the systems. Keep the original text. Ardmore's own engineers would be testing their own work.",
       "followups": [
-        "Why can't network engineers test their own systems?",
-        "What does a gray-box test simulate?",
-        "Why stop testing when there are signs of a break-in?"
+        "What if Paylinx gave its written permission?",
+        "When would activity A be a black-box test instead?",
+        "What should Ardmore do once a critical finding is fixed?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00057.tbs-exhibits.v1",
+      "id": "TBS-ISC-00057.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Security Testing Policy.** Check the authorization passage against 9.2, the testers passage against 9.1, and the vulnerability scan sentence against 9.4. The deadlines for fixing findings in 9.3 change no answer.\n\n**Email from CISO.** Check the scope, denial-of-service, timing, method, patient data, findings, and testers passages against the matching point here. Read each limit closely, including days, hours, and what triggers a stop.\n\n**Planned Testing Activities.** This is for the response table, one row for each activity. For each, note what the testers are given, such as an account or source code. Note where they connect from, and whether they try to exploit what they find.",
+      "text": "**Security Testing Policy.** This holds the standing rules, which no draft can override. Match each section to a passage.\n\n- **9.1.** Compare who may test, and who may not, with the passage on testers.\n- **9.2.** Check who authorizes, in what form, and when. All three matter for the authorization passage.\n- **9.3.** This is about fixing and retesting findings after the test. It changes no answer.\n- **9.4.** Read its last few words closely before you judge the sentence about vulnerability scans.\n\n**Email from CISO.** This holds the decisions for this year's test. Most of its bullets go with one marked passage each, so read them side by side.\n\n- **Scope, Nimbara, and Paylinx.** For each system, ask who owns it and what that owner has agreed to. A right to test one part is not a right to test all of it.\n- **Timing.** Collect every limit: the hours, the days of the week, and the dates. A choice may get two of the three right.\n- **People.** Note what the CISO wants excluded and how the rules should handle it.\n- **Patient data.** Note what testers may keep as proof.\n- **Stopping.** List the events that count, whom to tell, and how fast.\n- **Testers.** One sentence answers a suggestion the IT manager made earlier.\n\n**Planned Testing Activities.** This is for the response table only. Read each activity three times.\n\n- **What are the testers given?** List any account, diagram, document, or code.\n- **Where do they start?** Look for the place they connect from, not the system they aim at.\n- **Do they try to exploit what they find?** That decides whether the activity is a penetration test at all.",
       "followups": [
-        "What belongs in rules of engagement?",
-        "Who can authorize testing of a cloud system?",
-        "What is the difference between internal and external tests?"
+        "What makes a testing firm independent?",
+        "How often are penetration tests usually performed?",
+        "What does a vulnerability scan report show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00057.tbs-concept": 2,
-    "TBS-ISC-00057.tbs-steps": 2,
-    "TBS-ISC-00057.tbs-exhibits": 1
+    "TBS-ISC-00057.tbs-concept": 3,
+    "TBS-ISC-00057.tbs-steps": 3,
+    "TBS-ISC-00057.tbs-exhibits": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "bb269e512df6",
   "answers": [
     {
-      "id": "TBS-ISC-00024.tbs-concept.v1",
+      "id": "TBS-ISC-00024.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Each connection or cloud asset creates a particular way in, and the best control closes that specific weakness.\n\n- **Customer accounts.** Passwords reused from breached sites invite credential stuffing.\n- **Vendors.** A vendor with broad network access can carry its own compromise into yours. Give it only what it needs.\n- **APIs.** A fixed, shared key with wide permissions is a weak link.\n- **Cloud.** Under shared responsibility, the customer must configure its own storage and protect its administrator account.\n\nMarlow's five observations each show one of these weaknesses, so match the threat to the evidence rather than to the most serious-sounding attack. See [Determining the Threats to an Organization](/isc/security/threats-and-attacks#determining-the-threats-to-an-organization).",
+      "text": "Every connection to an outside party is a path in, and every cloud asset is only as safe as the way its owner set it up. To find the threat, ask what an attacker could do with the exact weakness you see. To find the control, ask what would close it.\n\n- **Customer portals.** Portals face web attacks, floods of traffic, and **credential stuffing**, which means trying stolen passwords in bulk. They leave different traces, such as strange input, an outage, or many sign-ins.\n- **Vendors with access.** An attacker who takes over a vendor can go wherever the vendor can. The vendor should reach only what its job needs, which is called least privilege.\n- **Partner integrations.** Two systems that talk to each other must prove who they are, and each should be able to do only what the arrangement calls for.\n- **Software updates.** Harmful code can travel inside a trusted product, so its source has to be checked.\n- **Cloud assets.** Under the shared responsibility model, the provider secures the service, and the customer secures what it puts there and how it sets it up. The provider's SOC report covers only the provider's side.\n\nA control fits when it would have changed the outcome described. A strong control aimed at some other threat does not count.\n\nFor Marlow, work from the evidence in each observation and not from the worst attack you can imagine. Each item has a purpose, so compare what it needs with what it allows. See [Determining the Threats to an Organization](/isc/security/threats-and-attacks#determining-the-threats-to-an-organization).",
       "followups": [
-        "What is credential stuffing?",
-        "What is the shared responsibility model?",
-        "How should a company manage vendor network access?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00024.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Ordering portal (B2, C2).** O-1 shows stolen email and password pairs from another retailer being tried in bulk. That is Credential stuffing. Choose Multi-factor authentication for customer accounts, so a reused password alone fails.\n2. **Coldfront (B3, C3).** Its account reaches the whole network, and it had ransomware last year. The threat is A compromised vendor used as a path into the network. Restrict the VPN account to a segment holding only the HVAC controllers.\n3. **Tidewater (B4, C4).** A fixed, shared key that can read customer records makes it an Insecure application programming interface (API). Use strong authentication between the two systems, with access limited to the functions the partner needs.\n4. **Cloud storage (B5, C5).** The \"public read\" setting lets anyone who has a file's address download customer invoices. Marlow chose that setting, so this is Misconfigured cloud storage. No one is alerted when a setting changes, so choose Automated configuration monitoring that alerts when any storage is publicly readable.\n5. **Administrator account (B6, C6).** A shared password guards everything, so the threat is Hijacking of the cloud administrator account. Choose Multi-factor authentication and an individual named account for each administrator.",
-      "followups": [
-        "Why is O-1 not a denial of service attack?",
-        "Why doesn't the provider's SOC 2 report fix the storage?",
-        "Why give each administrator a named account?"
+        "What risk comes from sharing a cloud with other customers?",
+        "What are the main threats to mobile devices?",
+        "What should a vendor risk assessment cover?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00024.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Connection and Cloud Asset Inventory.** Use it for what each item does and needs. Note Coldfront's monitoring job, Tidewater's status updates, what the cloud storage holds, and who the portal serves. The scanners and the payroll provider have no row in the response table.\n\n**Field Notes.** Each observation, O-1 to O-5, drives one row. For each, ask what an attacker could use: how sign-ins look, what a connection can reach, how a key is handled, who can read files, and how an account is protected. Then pick the control aimed at that exact weakness.",
+      "id": "TBS-ISC-00024.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **O-1, threat (B2).** The Field Notes show 2.3 million sign-in attempts, each with a different email and password pair, and the pairs match a list from a breach at another retailer. Trying stolen pairs in bulk is **Credential stuffing**. The heavy traffic may suggest a DDoS attack, but the portal stayed available. It is not SQL injection either, since nothing was put into a field except sign-in details.\n2. **O-1, control (C2).** About 1,900 attempts worked because customers had reused their passwords. With **Multi-factor authentication for customer accounts**, the password alone no longer opens the account. Rules that block injected commands would let a correct password through.\n3. **O-2, threat (B3).** Coldfront looks after HVAC controllers, but its VPN account can reach the ERP servers, and it was hit by ransomware last year. Whoever breaks into Coldfront could go on into Marlow: **A compromised vendor used as a path into the network**.\n4. **O-2, control (C3).** **Restricting the contractor's VPN account to a segment holding only the HVAC controllers** gives Coldfront what its job needs and nothing more.\n5. **O-3, threat (B4).** The API trusts any request with a fixed key that has not changed since Year 1 and is also used in the test environment. It also lets a shipment partner read customer records. The interface itself is the weak point: **Insecure application programming interface (API)**. The vendor path does not fit, because Tidewater connects only through this interface.\n6. **O-3, control (C4).** Both faults need fixing, the key and the reach: **Strong authentication between the two systems, with access limited to the functions the partner needs**.\n7. **O-4, threat (B5).** The storage is set to \"public read\", and it has held customer invoices since August. Marlow chose that setting, so this is **Misconfigured cloud storage**. The provider's isolation between customers did not fail.\n8. **O-4, control (C5).** No one is alerted when a setting changes, so the mistake went unseen: **Automated configuration monitoring that alerts when any storage is publicly readable**. The provider's SOC 2 report would not show it, because the setting is Marlow's responsibility.\n9. **O-5, threat (B6).** One account can change or delete everything, and only a password shared by three people protects it. Whoever gets the password controls the whole environment: **Hijacking of the cloud administrator account**.\n10. **O-5, control (C6).** **Multi-factor authentication and an individual named account for each administrator** makes a stolen password insufficient and ends the sharing. It also ties each action to one person. The choice for customer accounts does not cover administrators.",
       "followups": [
-        "What makes an application programming interface insecure?",
-        "What is least privilege?",
-        "Why monitor cloud configurations automatically?"
+        "Would account lockout have stopped the attempts on the portal?",
+        "What should Marlow do for the 1,900 customers affected?",
+        "How would a compromise at Tidewater differ from a stolen key?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00024.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Connection and Cloud Asset Inventory.** This tells you what each item is for. Use it to work out how much access or exposure the item really needs, then compare that with what the consultant found.\n\n- **Customer ordering portal.** Note how customers sign in and what they can do afterward.\n- **Coldfront Mechanical.** Note which equipment it looks after and how its technicians connect.\n- **Tidewater Freight.** Note what its system is supposed to send, and in which direction.\n- **Cloud storage.** Note what it holds now and when that changed.\n- **Cloud subscription.** Note how much depends on the one account.\n- **Warehouse handheld scanners and payroll provider.** Neither has a row in the response table, so they change no answer. They do show what a sound arrangement looks like.\n\n**Field Notes.** Each observation gives the evidence for one row. Read it twice, once for the threat and once for the control.\n\n- **O-1.** Look at the pattern of the sign-ins, where the pairs came from, and whether the portal kept running. Each of those facts helps you rule something in or out.\n- **O-2.** Compare what the account can reach with what the inventory says the contractor does.\n- **O-3.** Look at how the system knows who is calling, and at everything a caller is allowed to do.\n- **O-4.** Ask who chose the setting, who can use it, and who would notice a change.\n- **O-5.** Ask what someone would need to take over the account, and whether you could tell afterward who had used it.\n- **For the control.** Look for the choice that would have changed the facts in that observation. Some of the choices are good practice but act on a different weakness.",
+      "followups": [
+        "What does a web application firewall do?",
+        "What is password spraying?",
+        "Which threats matter most for on-premises applications?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00024.tbs-concept": 1,
-    "TBS-ISC-00024.tbs-steps": 2,
-    "TBS-ISC-00024.tbs-exhibits": 1
+    "TBS-ISC-00024.tbs-concept": 2,
+    "TBS-ISC-00024.tbs-steps": 3,
+    "TBS-ISC-00024.tbs-exhibits": 2
   }
 }

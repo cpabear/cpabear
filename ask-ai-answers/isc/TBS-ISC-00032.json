@@ -3,45 +3,45 @@
   "hash": "82a27999e2c8",
   "answers": [
     {
-      "id": "TBS-ISC-00032.tbs-concept.v2",
+      "id": "TBS-ISC-00032.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A walkthrough follows one instance of a procedure to understand a control, confirm it is implemented, and spot design problems. It cannot show that the control worked all year.\n\n- **Design deficiency.** The control would not meet the criterion even if performed exactly as described. A control that misses part of the population is one example.\n- **Operating deviation.** A suitably designed control was not performed as described.\n- **Operating effectiveness.** A Type 2 report needs tests of a sample from across the period. Inquiry alone is never enough.\n- **Population.** To test whether a control responds to every event, start from an independent record of the events.\n\nEach underlined passage in this memo draws a conclusion to check against these ideas. See [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).",
+      "text": "A walkthrough follows one instance of a procedure from start to finish. It shows how a control works and whether it has been put in place, and it can expose a flaw in the design. It cannot show that the control worked all year, because one instance says nothing about the others.\n\n- **Design deficiency.** Imagine the control performed perfectly, every time. If the criterion would still not be met, the design is at fault. A control that never reaches part of the people it should cover is the usual case.\n- **Operating deviation.** The design would meet the criterion, but someone skipped a step, did it late, or did it out of order. A later correction does not erase what happened.\n- **Operating effectiveness.** A Type 2 report needs tests of items selected from the whole period. A walkthrough helps to plan those tests and does not replace them.\n- **Inquiry.** What a manager says is a starting point. Alone, it never proves that a control operated.\n- **Where to start a trace.** To learn whether a control responds to every event, start from an independent record of the events and follow each one forward. A list of completed actions contains only the actions that happened.\n- **Matching the criterion.** CC6.2 is about who gets credentials and when they are removed. CC6.3 is about what a user's access allows, CC6.4 about physical access, CC6.6 about threats from outside, and CC6.8 about malicious software.\n\nFor Ridgeview, compare the order and timing of events with each control's wording. Ask what sets LA-2 off and who never sets it off. Then check whether the memo concludes more than a walkthrough can support. See [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).",
       "followups": [
         "What are the steps of a walkthrough?",
-        "Why is inquiry alone never enough evidence?",
-        "What does CC6.2 cover?"
+        "Why might practice differ from written policy?",
+        "Which procedures are common choices for a walkthrough?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00032.tbs-steps.v1",
+      "id": "TBS-ISC-00032.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"The purpose of the walkthroughs\".** Keep the original text. A walkthrough confirms understanding and implementation, while effectiveness across the period takes further testing.\n2. **\"Because LA-1 requires two approvals\".** Choose the revision that says LA-1 is suitably designed but did not operate as described. The Walkthrough Notes show accounts created before the manager approved, so the control was not followed, and this affects the planned tests.\n3. **\"We will evaluate this matter against CC6.2\".** Keep the original text. CC6.2 covers authorizing users before credentials are issued.\n4. **\"Because the accounts were disabled within 24 hours\".** Choose the revision that supports implementation and calls for a sample from across the period. One instance cannot show a full year of operation.\n5. **\"The identity system's log of disabled accounts\".** Choose selecting terminations from HR's records and tracing them forward. A departure nobody processed never appears in the log.\n6. **\"We consider this an isolated operating deviation\".** Choose the design deficiency related to CC6.2. LA-2 acts only on HR records, and contractors are never entered there, so it misses them even when it works.\n7. **\"The IT manager also told us\".** Delete the text. A statement from the IT manager cannot replace testing or justify limiting it.\n8. **\"No exceptions were noted\".** Keep the original text. All 418 laptops showed the agent, and the alert was resolved within two business days, which supports implementation.",
+      "text": "1. **\"The purpose of the walkthroughs\".** Confirming the auditor's understanding and whether a control is implemented is exactly what a walkthrough does. Keep the original text. Both alternatives claim evidence of operation throughout the period, which one instance cannot give.\n2. **\"Because LA-1 requires two approvals\".** Under LA-1, an approved request and a completed background check come before the account. Followed as written, that would meet the criterion, so the design is sound. The Walkthrough Notes show that Ortiz's accounts were created on August 4 and approved on August 6. Choose the version saying that a suitably designed control **did not operate as described**. Neither the late approval nor the finished background check cures an account issued without authorization.\n3. **\"We will evaluate this matter against CC6.2\".** The Description of Controls maps LA-1 to CC6.2, which covers authorizing users before credentials are issued. Keep the original text. CC6.3 would ask what Ortiz's access allows, which is not the issue.\n4. **\"Because the accounts were disabled within 24 hours\".** From August 18 at 16:40 to August 19 at 10:12 is 17 hours 32 minutes, so this instance met the limit. It supports implementation only. Choose the version that adds a test of **a sample of terminations from across the period**. Saying that one instance shows nothing goes too far the other way.\n5. **\"The identity system's log of disabled accounts\".** The log lists removals that happened. A termination nobody acted on is not in it, so it could never be selected. Choose the version that starts from **HR's records** and traces each termination forward to the identity system.\n6. **\"We consider this an isolated operating deviation\".** LA-2 starts when HR records a termination, and contractors are never entered in the HR system. It would miss all 35 of them even on its best day. Choose the version that calls this **a design deficiency related to CC6.2**. The fact that nobody used Patel's account was luck, not a control.\n7. **\"The IT manager also told us\".** This sentence uses one person's word to cut back the testing. Inquiry alone is never enough, and the walkthrough already contradicts the claim, since Patel's account stayed active. Both alternatives rest on the same statement, so delete the text.\n8. **\"No exceptions were noted\".** The agent was active on all 418 laptops, and alert 5521 of August 28 was resolved on August 29, inside 2 business days. \"Appears to be implemented\" claims no more than that. Keep the original text. Testing across the period is still to come, and the criterion is CC6.8, as the description says.",
       "followups": [
-        "Why can't Patel's unused account excuse the exception?",
-        "How would the auditor test LA-2 across Year 2?",
-        "Why does fixing the account not remove the finding?"
+        "How could Ridgeview fix the gap for contractors?",
+        "How would I look for accounts that should not exist?",
+        "What if the background check had finished after August 4?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00032.tbs-exhibits.v1",
+      "id": "TBS-ISC-00032.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Description of Controls (Excerpt).** This says what each control is supposed to do and which criterion it serves. Check the passages on LA-1, LA-2 and EP-1 against it, especially what sets each control off, its time limit and whom it reaches. LA-3 was not walked through, so you can skip it.\n\n**Walkthrough Notes.** These are the facts for the memo. For LA-1, compare the order of the dates. For LA-2, check the times for Chen, and how contractors' departures reach the service desk, for the Patel passage. The first LA-2 row shows where the sample came from. For EP-1, compare the results with the description.\n\n**Email from IT Manager.** Use this for the passage about what the IT manager said. Decide how much weight such a statement can carry.",
+      "text": "**Description of Controls (Excerpt).** This says what each control is supposed to do, so it is the standard for the facts in the notes.\n\n- **LA-1.** List the steps in the order they must happen.\n- **LA-2.** Find the event that sets it off, the system where that event is recorded, and the time limit. Then ask who works at Ridgeview without passing through that system.\n- **EP-1.** Note which devices it covers and how quickly an alert must be resolved.\n- **The criterion column.** Compare it with the criteria named in the draft.\n- **LA-3.** Nobody walked it through, and it changes no answer.\n\n**Walkthrough Notes.** These are the facts behind most of the passages.\n\n- **The LA-1 row.** Put its three dates in order and compare them with the steps in the description. Decide whether the administrator's reason changes anything.\n- **The first LA-2 row.** Work out the time between the two entries for Chen. Also note which record the auditor started from, because one passage is about choosing items for later tests.\n- **The second LA-2 row.** Ask how the end of a contractor's engagement would reach the identity team. Decide whether Patel's case is a lapse in the control or something the control was never built to catch.\n- **The EP-1 row.** Compare the coverage and the resolution date with the description.\n\n**Email from IT Manager.** This is for the passage about what the manager said. It mixes one fact, the account that was disabled, with an opinion and a suggestion about the auditor's work. Decide how much each part is worth as evidence, and who decides how much testing is done.",
       "followups": [
         "What makes a control suitably designed?",
-        "How much can an auditor rely on inquiry?",
-        "Where should a sample of terminations come from?"
+        "What should be documented when practice differs from policy?",
+        "What can a walkthrough reveal about design?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00032.tbs-concept": 2,
-    "TBS-ISC-00032.tbs-steps": 1,
-    "TBS-ISC-00032.tbs-exhibits": 1
+    "TBS-ISC-00032.tbs-concept": 3,
+    "TBS-ISC-00032.tbs-steps": 2,
+    "TBS-ISC-00032.tbs-exhibits": 2
   }
 }
