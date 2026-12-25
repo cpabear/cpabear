@@ -115,14 +115,14 @@ What is written, checked by somebody other than its writer, and looked at on its
 
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
-| 10.1 | What a loss carryover is worth, and when to use it |  |  |  |
-| 10.2 | Simulation: a service team in another state |  |  |  |
-| 10.3 | A corporation's estimated tax in an uneven year |  |  |  |
-| 10.4 | Buying back shares: sale or dividend |  |  |  |
-| 10.5 | The built-in gains tax |  |  |  |
-| 10.6 | Old earnings in an S corporation: two orders for one distribution |  |  |  |
-| 10.7 | Contributed land: three ways its old gain comes back |  |  |  |
-| 10.8 | Four ways to pay a partner |  |  |  |
+| 10.1 | What a loss carryover is worth, and when to use it | Yes | Yes | Yes |
+| 10.2 | Simulation: a service team in another state | Yes | Yes | Yes |
+| 10.3 | A corporation's estimated tax in an uneven year | Yes | Yes | Yes |
+| 10.4 | Buying back shares: sale or dividend | Yes | Yes | Yes |
+| 10.5 | The built-in gains tax | Yes | Yes | Yes |
+| 10.6 | Old earnings in an S corporation: two orders for one distribution | Yes | Yes | Yes |
+| 10.7 | Contributed land: three ways its old gain comes back | Yes | Yes | Yes |
+| 10.8 | Four ways to pay a partner | Yes | Yes | Yes |
 
 ## 11. Exchanges and conversions
 
@@ -192,3 +192,10 @@ Points in the chapters that look wrong, shorter questions that test the same poi
 - **Chapter:** `docs/tcp/property-transactions/nontaxable-disposition-of-assets.md`, lines 282 and 333, give the three-property rule and the 200% rule for naming replacement property, but leave out the 95% rule: a list that breaks both still works if the taxpayer receives at least 95% of the value of everything on it. The practice question's answer does not change. 11.2 follows the chapter.
 - **11.2** opens with Starker v. United States (1979), from the opinion. It says that 10 of the 12 parcels qualified. It leaves out that for nine of them, the government was bound by a case it had lost to Starker's son.
 - **11.4** adds a question to the chapter's two, "Did it go into a corporation they control?", because one of its four files needs it. It says that the question comes from 5.1, and links to that chapter too.
+- **Chapter:** `docs/tcp/entity-tax-planning/tax-planning-for-partnerships.md`, line 234, says of a minimum guaranteed amount that "the distributive share part is neither", which reads as if a partner's share were not qualified business income. It generally is. The sentence means that the share is not self-employment income to a limited partner.
+- **10.4** opens with United States v. Davis (1970), from the opinion.
+- **10.4, 10.5, and 10.8** use a few rules that are not in the unit's chapters, each checked against the law: when a family transfer in the last ten years spoils the waiver (10.4), that a gain counts as built-in unless the company shows otherwise (10.5), and that a fee to a partner is not qualified business income, and is not deductible until a cash-method partner reports it (10.8).
+- **10.7 and 10.8** use a new partnership, Cedar Partners, which is not on the names list.
+- **10.2** has no picture to make. It uses a screenshot of its simulation.
+- **10.5, 10.7, and 10.8** each have a board or two with small text (36px).
+- **Kit:** a drawing's cue cannot have both an offset and `!`, `!` on a chart's item hides the shape but not its label, and two `span` bars that overlap in time run into each other in a `timeline`. All were worked around.
