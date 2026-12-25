@@ -9,15 +9,16 @@ strip: Net income | Noncash expenses | Gains and losses | Operating accounts
 ## A company that made money and ran out of cash (hook)
 
 ```screen
-# W. T. Grant, before it failed in 1975
+# W. T. Grant, a chain of stores
 cards
-- @profit green :trending-up: Net income ;; Fairly steady into 1973
-- @cash red :trending-down: Cash from operations ;; Negative in all but two years
+- @price green :trending-up: 1973: investors are happy ;; The stock sells for nearly 20 times earnings
+- @cash red :trending-down: 1973: cash is not ;; Operations are using more cash than they bring in
+- @fail gray :store: 1975 ;; Bankrupt
 --- @gap
 eq @gap Net income | is not cash
 ```
 
-W. T. Grant was one of the largest retailers in the United States. [profit] Into 1973, its net income looked fairly steady. [cash] But for most of the ten years before it failed, its day-to-day operations used more cash than they brought in. It went bankrupt in 1975. [gap] Net income isn't cash, and there's a statement that shows you the difference. [title] In this video, you'll learn to build the part of it that matters most: cash from operations, by the indirect method.
+W. T. Grant was a chain of stores, and in 1973 it looked like a healthy one. [price] Investors were paying nearly 20 times earnings for its stock. [cash] But all the way through that year, its operations were using more cash than they brought in. [fail] In 1975, it went bankrupt. [gap] Net income isn't cash, and there's a statement that shows you the difference. [title] In this video, you'll learn to build the part of it that matters most: cash from operations, by the indirect method.
 
 ## Why net income and cash differ (why)
 
@@ -37,8 +38,8 @@ Net income is an accrual number. It counts sales you haven't collected yet, and 
 ```screen
 strip 1
 strip done 1 @ni $180,000
-# Bear Co. earned $180,000. How much cash came in from operations?
-table left Bear Co., Year 1 |
+# How much cash came in from operations?
+table left
 - @ni Net income | 180,000
 - @l1 Depreciation expense | 45,000
 - Amortization of patent | 5,000
@@ -63,18 +64,18 @@ strip done 2 @sum +$50,000
 journal Depreciation for the year
 - @entry Dr Depreciation expense | 45,000
 - Cr Accumulated depreciation | 45,000
-note @nocash orange Where is cash? ;; Nowhere in this entry.
+small @nocash [o:Cash is nowhere in this entry.]
 [right]
 bridge h=430 max=250 $ lines=2
 - @entry (start) Net income | 180
 - @dep Depreciation | +45
 - @amort Patent amortization | +5
 small @units In thousands of dollars
---- @trap
-note red Depreciation is not a source of cash ;; It is added back only because it was subtracted to reach net income, and no cash was used.
+[full]
+note @trap red Depreciation is not a source of cash ;; It is added back only because ==@only it was subtracted== to reach net income.
 ```
 
-Start with depreciation. [entry] Here's the entry. Debit depreciation expense, credit accumulated depreciation. [nocash] Look for cash. It isn't there. The expense brought net income down, but nobody wrote a check. So we put it back. [dep] Add $45,000 for depreciation. [amort] The patent works the same way, so add $5,000 of amortization. [units] The chart is in thousands. [sum] That's $50,000 so far. [trap] Now, one thing the exam likes to test. Depreciation is not a source of cash. A company can't raise money by depreciating faster. We add it back only because it was subtracted in the first place.
+Start with depreciation. [entry] Here's the entry. Debit depreciation expense, credit accumulated depreciation. [nocash] Look for cash. It isn't there. The expense brought net income down, but nobody wrote a check. So we put it back. [dep] Add $45,000 for depreciation. [amort] The patent works the same way, so add $5,000 of amortization. [units] The chart is in thousands. [sum] That's $50,000 so far. [trap] Now, one thing the exam likes to test. Depreciation is not a source of cash. A company can't raise money by depreciating faster. [only] We add it back only because it was subtracted in the first place.
 
 ## Gains and losses (gains)
 
@@ -104,15 +105,13 @@ Next, gains and losses. [start0] We're at $230,000. Bear Co. has a $12,000 gain 
 ```screen
 strip 4
 # When receivables go up, cash is stuck
-[left 52]
-stack max=100 Bear's sales on account, for the year ;; An example: $100,000
+stack max=100 An example: $100,000 of sales on account
 - @sales blue 75 $75,000 ;; Collected
-- @stuck orange 25 $25,000 ;; Not yet
-[right]
+- @stuck orange 25 $25,000 ;; Still owed
 list
 - @inni All $100,000 is in **net income**
 - @only Only $75,000 came in as **cash**
-- @sub So subtract the ==@subhl $25,000 increase==
+- @sub So subtract the ==@subhl $25,000 increase== in receivables
 --- @rule
 # Two rules cover every operating account
 table left Account | <Goes up | <Goes down
@@ -123,11 +122,11 @@ note @short blue The short version ;; Assets move against cash. Liabilities move
 strip done 4 @five5 +$4,000
 # Bear Co.'s five accounts
 table left Account | Change | Effect on cash
-- @a1 Accounts receivable | Up 25,000 | @b1 [r:(25,000)]
-- @a2 Inventory | Down 15,000 | @b2 [g:15,000]
-- @a3 Accounts payable | Up 10,000 | @b3 [g:10,000]
-- @a4 Wages payable | Down 3,000 | @b4 [r:(3,000)]
-- @a5 Deferred tax liability | Up 7,000 | @b5 [g:7,000]
+- @a1 Accounts receivable | Up 25,000 | @b1! [r:(25,000)]
+- @a2 Inventory | Down 15,000 | @b2! [g:15,000]
+- @a3 Accounts payable | Up 10,000 | @b3! [g:10,000]
+- @a4 Wages payable | Down 3,000 | @b4! [r:(3,000)]
+- @a5 Deferred tax liability | Up 7,000 | @b5! [g:7,000]
 - (total) @five5 Total | | 4,000
 ```
 
@@ -210,7 +209,7 @@ Now you try one. This question is from the book. Grizzly Inc. earned $400,000, a
 ```screen
 # Grizzly: $430,000
 [left 52]
-table left Grizzly Inc. |
+table left
 - @s0 Net income | $400,000
 - @s1 Depreciation | 70,000
 - @s2 Gain on sale of equipment | [r:(25,000)]

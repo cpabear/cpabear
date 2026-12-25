@@ -1,6 +1,13 @@
 /* The motion every video shares. build.mjs writes each part's time (data-t) and
-   its way in (data-fx), so this file only turns them into one timeline. */
+   its way in (data-fx), so this file only turns them into one timeline.
+
+   A board never waits half empty: what comes later on it shows from the start,
+   faded, and comes up to full strength at its time. Highlights, marks, and what
+   the script keeps back (data-hide) stay out of sight until then. */
 (() => {
+  if (window.MEASURING) return; // build.mjs sizes the boards with everything in its final place
+  const FAINT = 0.22;
+  const SECRET = ".hl, mark > i, .struck > i, .mk, .fill, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .title, .title *";
   const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
   const enter = {
     rise: (el, t, d) => tl.fromTo(el, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: d || 0.55 }, t),
@@ -16,7 +23,43 @@
     ink: (el, t) => tl.to(el, { color: "#1c1e21", duration: 0.3 }, t),
     set: (el, t) => { gsap.set(el, { opacity: 0 }); tl.set(el, { opacity: 1 }, t); },
   };
-  for (const el of document.querySelectorAll("[data-t]")) enter[el.dataset.fx || "rise"](el, Number(el.dataset.t), Number(el.dataset.d) || 0);
+  // One eases up from faint as the other eases down to it, so a part inside a
+  // part that wakes keeps the same strength throughout.
+  const wake = (u) => (FAINT ** (1 - u) - FAINT) / (1 - FAINT);
+  const rest = (u) => (FAINT ** u - 1) / (FAINT - 1);
+  for (const board of document.querySelectorAll(".board")) {
+    gsap.set(board, { visibility: "hidden" });
+    tl.set(board, { visibility: "visible" }, Number(board.dataset.startAt));
+  }
+  const faint = new Map(); // each part that waits, and when it wakes
+  const parts = [...document.querySelectorAll("[data-t]")];
+  for (const el of parts) {
+    const t = Number(el.dataset.t), d = Number(el.dataset.d) || 0, fx = el.dataset.fx || "rise";
+    const board = el.closest(".board");
+    const start = board ? Number(board.dataset.startAt) + 0.35 : 0;
+    const solid = el.parentElement.closest("[data-solid]"); // grows over a faint copy of itself
+    if (!board || t < start + 1.1 || "hide" in el.dataset || solid || el.matches(SECRET)) { enter[fx](el, t, d); continue; }
+    let above = el.parentElement.closest("[data-t]");
+    while (above && !faint.has(above)) above = above.parentElement.closest("[data-t]");
+    if (!above && (fx === "draw" || el.matches(".colbar, .brbar, .axis, .tl .span"))) {
+      const copy = el.cloneNode(true);
+      for (const part of [copy, ...copy.querySelectorAll("*")]) for (const name of ["data-t", "data-fx", "data-d", "id"]) part.removeAttribute(name);
+      if (fx === "draw") copy.style.strokeDasharray = "none";
+      copy.setAttribute("aria-hidden", "true");
+      el.before(copy);
+      tl.fromTo(copy, { opacity: 0 }, { opacity: FAINT, duration: 0.5, ease: "none" }, start);
+      tl.set(copy, { opacity: 0 }, t + (d || (fx === "draw" ? 1.6 : 0.6)) + 0.05);
+      el.dataset.solid = "";
+      enter[fx](el, t, d);
+      continue;
+    }
+    faint.set(el, t);
+    if (above && faint.get(above) >= t - 0.01) continue; // it wakes with the part it is in
+    if (above) {
+      tl.fromTo(el, { opacity: 1 }, { opacity: FAINT, duration: 0.45, ease: rest }, faint.get(above));
+    } else tl.fromTo(el, { opacity: 0 }, { opacity: FAINT, duration: 0.5, ease: "none" }, start);
+    tl.fromTo(el, { opacity: FAINT }, { opacity: 1, duration: 0.45, ease: wake, immediateRender: false }, Math.max(t, above ? faint.get(above) + 0.45 : t));
+  }
   for (const el of document.querySelectorAll("[data-out]")) tl.to(el, { opacity: 0, duration: Number(el.dataset.outd) || 0.26, ease: "power1.in" }, Number(el.dataset.out));
   window.__timelines = window.__timelines || {};
   window.__timelines.main = tl;

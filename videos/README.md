@@ -1,72 +1,154 @@
 # Videos
 
-The video series that teaches the textbook, section by section, starting with FAR. Each video has a folder, named by its number in the series and its topic, with everything needed to make it again:
+The video series that teaches the textbook, section by section, starting with FAR. [far/list.json](far/list.json) lists the series in order: each video's number, title, folder, type, length, chapter, the practice question it stops for, and what its pictures should show.
 
 | File | What it is |
 |---|---|
-| `script.md` | The narration, and what is on screen at each moment |
-| `index.html` | The scenes, as a [HyperFrames](https://hyperframes.heygen.com/) composition |
-| `video.css` | How they look, in the colors and typefaces of [DESIGN.md](../DESIGN.md) |
-| `video.js` | How they move, timed to the narration |
-| `captions.srt`, `captions.vtt` | Captions, to upload beside the video |
-| `assets/` | Fonts (and their license) and pictures, and the narration once it is made |
-
-The narration and the finished video are too large to commit, so git ignores them.
+| `far/<video>/script.md` | The whole video: its narration, and what is on screen at each moment |
+| `far/<video>/captions.srt` | Its captions, to upload beside it |
+| `narrate.py` | Voices a script, times it, and writes the captions |
+| `build.mjs` | Lays the screens out to the narration's times, checks them, and writes a [HyperFrames](https://hyperframes.heygen.com/) composition |
+| `render.mjs` | Renders the composition to an MP4 |
+| `kit/` | What every video shares: its look (`kit.css`, in the colors and typefaces of [DESIGN.md](../DESIGN.md)), its motion (`kit.js`), fonts, and pictures |
+| `build/` | The narration, the composition, and the MP4. They are too large to commit, so git ignores them |
 
 ## Making a video
 
-Once, on a new machine (Python 3.10 or later, Node.js 22, and FFmpeg):
+Once, on a new machine (Python 3.10 or later, Node.js 22 with the repository's packages, Playwright, and FFmpeg):
 
 ```bash
 python -m venv .venv && .venv/bin/pip install -r videos/requirements.txt
 ```
 
 ```bash
-mkdir -p ~/.cache/cpabear-videos && cd ~/.cache/cpabear-videos && curl -L -o kokoro-timed.onnx https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX-timestamped/resolve/main/onnx/model.onnx && curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+mkdir -p ~/.cache/cpabear-videos && cd ~/.cache/cpabear-videos && curl -L -o kokoro-timed.onnx https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX-timestamped/resolve/main/onnx/model.onnx && curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin && curl -L -o gsap.min.js https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js
 ```
 
-Then, after each change to the script:
+After each change to the narration:
 
 ```bash
-.venv/bin/python videos/narrate.py videos/far/10-1-five-steps-of-revenue
+.venv/bin/python videos/narrate.py videos/far/2-7-the-indirect-method
 ```
 
-This voices the script on your own machine, with the open Kokoro voice, and writes the timing into `index.html` and the captions. It keeps each sentence it has voiced, so a second run takes seconds. `VOICE=am_michael` and `SPEED=0.95` before the command change the voice and its pace.
-
-Check it, watch it in the browser, and render it:
+This voices the script on your own machine, with the open Kokoro voice, and then builds the video. It keeps each sentence it has voiced, so a new video takes about two minutes and a second run takes seconds. After a change to the screens alone, build it again without the voice:
 
 ```bash
-npx hyperframes@0.10.70 check videos/far/10-1-five-steps-of-revenue
+node videos/build.mjs videos/far/2-7-the-indirect-method --sheet
 ```
+
+`--sheet` saves contact sheets, pictures of every screen once it is full, in `videos/build/<video>/`. Look at them after every change. With `--early` they also show each screen two seconds after it starts. Then render it:
 
 ```bash
-npx hyperframes@0.10.70 preview videos/far/10-1-five-steps-of-revenue
+node videos/render.mjs 2-7-the-indirect-method
 ```
 
-```bash
-npx hyperframes@0.10.70 render videos/far/10-1-five-steps-of-revenue -o videos/far/10-1-five-steps-of-revenue/five-steps.mp4
-```
-
-HyperFrames sends usage statistics unless `HYPERFRAMES_NO_TELEMETRY=1` is set.
-
-## The script
-
-A scene is a `##` heading that ends with the scene's ID in parentheses, a list of what is on screen, and the narration. In the narration, a word in square brackets is a cue. It is not spoken: it marks the moment when the item of that name in the list appears. `[pause 8]` is eight seconds of silence, and the countdown starts from it.
-
-Write numbers as figures (`$1,800`, `90%`, `October 1`). `narrate.py` turns them into words for the voice and leaves them as figures in the captions. `SPOKEN` in that file holds the names that the voice would otherwise get wrong.
-
-`narrate.py` fails when an item in the list has no cue in the narration, or when a scene has no `<section>` in `index.html`. In `video.js`, `at("step4", "share", 1.2)` is 1.2 seconds after the cue `share` in the scene `step4`, so changing the words moves the pictures with them. After a change to a sentence, check the offsets in its scene.
-
-## A person's voice
-
-To use a recording in place of the Kokoro voice, read `script.md` aloud, one scene at a time, and save it as `assets/narration.wav`. The cue times in `index.html` (`window.CUES`, in seconds), each scene's `data-start` and `data-duration`, and the captions then have to be set from the recording. `narrate.py` does not do that yet.
+`npx hyperframes@0.10.70 preview videos/build/<video>` plays a video in the browser, and its `render` command gives the same pictures, more slowly. HyperFrames sends usage statistics unless `HYPERFRAMES_NO_TELEMETRY=1` is set.
 
 ## What makes a good one
 
-- One idea a video, and one contract, company, or case that carries it from start to finish.
-- Open with the question the viewer can't answer yet, and answer it by the end.
-- Show a thing as it is said, not before, and keep the words on screen few. Never read a slide aloud.
-- Give each idea one color and keep it: here the phone is blue, the service is yellow, and the contract asset is orange.
-- Stop for one of the book's own questions, word for word, then say what each wrong answer missed.
-- Set text at 28px or more, so it reads on a phone, and keep the bottom 100px for captions.
-- The rules must match the chapter. When a chapter changes, check its video.
+- **One idea a video,** and one company or contract that carries it from start to finish, with round numbers.
+- **Open with a question the viewer cannot answer yet,** in the first 20 seconds, and answer it by the end.
+- **Say it the way a good teacher would,** out loud, to one person. Short sentences, contractions, plain words before the technical ones. Never read a slide aloud: the screen shows the numbers and the names, and the voice says why.
+- **Show the numbers move.** Nearly every screen has a picture of the idea: a timeline, a bar that splits, a bridge, a T account, a schedule that fills in, a document with the clue marked. A list of sentences is the last choice.
+- **Never leave the screen mostly empty.** What is coming is shown faded from the start and wakes up as the voice reaches it. Highlights, marks, and answers the viewer should work out first stay hidden until then.
+- **Something changes every 10 seconds or so,** at the word it belongs to.
+- **Give each idea one color and keep it** for the whole video.
+- **Stop for one of the book's own questions,** word for word. Then work it out, and say in a few words what each wrong answer missed.
+- **The rules must match the chapter,** and so do its names for things. Work out every number yourself, and check it adds up. When a chapter changes, check its video.
+- **Point out what the exam likes to do** with the topic: the trap, the fact that does not matter, the word that changes the answer.
+
+The shape of most videos, 6 to 9 minutes in all (about 150 words a minute, so 900 to 1,350 words):
+
+1. `hook`: the question, then `[title]` for the title card
+2. Four to seven teaching scenes, 30 to 75 seconds each
+3. `recap`: the whole thing on one screen
+4. `question`, then `answer`
+5. `outro`
+
+## The script
+
+`script.md` opens with the video's details, then has a `##` heading for each scene, ending with the scene's ID in parentheses. A scene has a `screen` block and the narration.
+
+````md
+---
+number: 8.4
+title: Bonds 2: the effective interest method
+subtitle: Interest expense, line by line
+bear: chart
+---
+
+## The entry (entry)
+
+```screen
+# The entry for the first six months
+journal June 30, Year 1
+- @dr Dr Interest expense | 23,070
+- @cr1 Cr Discount on bonds payable | 3,070
+- @cr2 Cr Cash | 20,000
+```
+
+Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit the discount for $3,070, [cr2] and credit cash for $20,000.
+````
+
+- **Details.** `number` is the video's number in `list.json`. `bear` is the picture on the title card (`bear-<name>.webp` in `static/img`; use one that fits the topic). `strip: Contract | Obligations | Price` names steps that stay along the top. `question:` and `links:` (the line under cpabear.com at the end) replace what the list and the chapter give.
+- **Cues.** A word in square brackets, such as `[dr]`, is not spoken. It marks the moment that `@dr` on the screen happens. Put it just before the words it belongs to. Use a name once in a scene. `start`, `end`, and `pause` are taken.
+- **Numbers.** Write them as figures: `$1,800`, `$2.5 million`, `90%`, `October 1`, `1/3`. The voice reads them out, and the captions keep the figures. Where it would read something wrong, write `{as written|as spoken}`, such as `{Topic 842|Topic eight forty-two}`. Names it gets wrong everywhere go in `SPOKEN` in `narrate.py`.
+- **Characters.** The rules in [AGENTS.md](../AGENTS.md) hold: no dashes other than hyphens, no arrows, no curly quotes, and three periods in place of the ellipsis character. `×`, `÷`, and `=` are fine on screen, but write them as words in the narration.
+
+### Scenes with a job
+
+| ID | What it needs |
+|---|---|
+| `hook` | The question, then `[title]`, where the title card takes over for the last sentence of the scene |
+| `question` | No `screen` block: the question comes from the chapter. Say what it is about in a sentence or two, without reading it aloud, then `[stop]` with "Stop the video here, and work it out." and `[pause 8]` |
+| `answer` | The working on the left, and `answers` on the right |
+| `outro` | No `screen` block. `[links]` where the site is named, `[next]` where the next video is, `[date]` at the last words |
+
+### The screen
+
+A board is a heading and some blocks, sized to fill the screen. Most scenes have one or two.
+
+- `# Heading` says the point of the board in a few words, on one line.
+- `--- @cue` clears the board and starts another at that cue.
+- `[left 55]` and `[right]` set columns (the number is the left one's share), and `[full]` ends them.
+- `@cue` at the start of a block, an item, or a table cell says when it wakes up. Until then it is faded. `@cue+1.2` is 1.2 seconds later. `@cue!` keeps it hidden until then: use it where a faded preview would give away an answer the viewer is working on. An item with no cue follows the one before it.
+- `;;` starts smaller text under the main text, `|` separates cells, and ` // ` breaks a line.
+- In any text: `**bold**`, `==highlight==`, `==@cue highlight==`, `~~struck out~~`, `[g:green]`, `[r:red]`, `[o:orange]`, `[bl:blue]`, `[q:gray]`, and `:icon-name:` for a [lucide](https://lucide.dev/icons/) icon.
+- Colors for a block or an item: `blue`, `lemon`, `green`, `red`, `orange`, `gray`, `dark`, `white`.
+
+| Block | What it draws |
+|---|---|
+| `big`, `text`, `small`, `cap` | A line of text: very large, normal, small, or a caption over something |
+| `eq $800 ÷ $2,000 \| @c **= 40%**` | A computation in large figures, a part at a time |
+| `note orange Heading ;; text` | A remark with a colored bar. `orange` for traps, `red` for mistakes, `gray` for the rest. One a board at most |
+| `list` | `- item`. `list ticks`, `list numbers`, `list plain`, and `tight`. `(v)`, `(x)`, or `(!)` in front of an item gives it a mark, `(v@cue)` at a cue |
+| `cards` | Two to four boxes side by side: `- @a blue :landmark: Bank ;; Lends $500,000`. `join=+` puts a sign between them |
+| `buckets` | Groups with items under them: `- @a green Operating`, then `  - @b Wages paid` indented two spaces |
+| `table left Item \| Year 1 \| Year 2` | A table. The first cell heads the first column. `left` aligns text columns left; leave it out for amounts. Rows: `- @a Cost \| $400 \| @b $300`. Flags: `(total)`, `(double)`, `(label)`, `(quiet)`, `(hl)` or `(hl@cue)` to light a row, `(good)`, `(bad)` |
+| `statement Polar Co. ;; Balance sheet \| Year 2 \| Year 1` | A financial statement, with the same rows. `>` indents a line |
+| `journal June 30, Year 1` | A journal entry: `- @a Dr Cash \| 500`, `- @b Cr Notes payable \| 500` |
+| `tacct Allowance` | A T account: `- @a left Write-offs \| 300`, `- @b right (total) Ending balance \| 900` |
+| `doc Bank statement ;; December 31` | A document: `- @a Balance \| $9,400`, with `(hl@cue)` to mark the line that matters |
+| `stack max=2000 Label` | A bar in parts: `- @a blue 800 $800 ;; Phone`. The number sets its length. `(hatch)` for what is missing. Two stacks with the same `max` compare |
+| `columns h=480 $ stacked` | Column chart: `- (legend) blue Cash`, then `- @a Year 1 \| 400 \| 200` |
+| `bridge h=460 $` | A running total: `- @a (start) Net income \| 500`, `- @b Depreciation \| +80`, `- @c (total) Cash \| 580`. It fails if it does not add up |
+| `chart h=600 x=0..24 y=0..1800:600 $ xt="0 Day one, 24 Month 24"` | A line chart: `- @a line green 0,720 24,1800 at=4,1500 ;; Revenue`. Also `area`, `dot`, `hline`, and `vline`. `at` places the label, `right=40` gives up the margin for labels at the right |
+| `timeline 0..12` | `- @a 3 March 31 ;; Paid $500` puts an event at 3, `3 ^` above the line. `- @b span lemon 3..9 Service` is a bar over it. Set `w=` on an event for its width |
+| `blocks 24 ;; Month 1 \| Month 24` | Equal boxes that fill: `- @a lemon 3` |
+| `flow` | Questions in order: `- @a Is it probable? ;; note \| No > Disclose it`, and last `- @b (end) green Record it` |
+| `tree` | `- @a Investments`, with branches indented two spaces a level |
+| `recap` | Numbered lines with results: `- @a Expense \| @a Carrying value × market rate` |
+| `answers` | The question's choices, one line each in any order: `- @a $82,125 ;; why it is right or what it missed`. A long choice can end in `...` |
+| `shot file.png` | A picture from the video's folder, with `- @a box 100,200,300,80` or `fill` to point at part of it (pixels of the picture) |
+| `strip 2`, `strip done 2 @cue $1,800` | Moves along the steps at the top, and writes the result of one under its name |
+| `svg h=600` | Anything else, drawn by hand, with `data-at="cue+0.5"` on its parts |
+
+[2.7](far/2-7-the-indirect-method/script.md), [8.4](far/8-4-the-effective-interest-method/script.md), and [10.1](far/10-1-five-steps-of-revenue/script.md) are good ones to start from.
+
+### What the build checks
+
+Lines that start with `problem:` have to be fixed: a cue with no match in the narration or on screen, a line it cannot read, text that is too small, cut off, or overlapping, a heading on two lines, a board that has too much or stays mostly empty, a question's choice with no answer line, parts that do not add up. Lines that start with `note:` are advice, such as a stretch where nothing changes for 13 seconds. It cannot check what the video says, or whether a screen is clear. Read the contact sheets for that.
+
+## A person's voice
+
+To use a recording in place of the Kokoro voice, read the narration aloud, one scene at a time, and save it as `videos/build/<video>/narration.wav`. The cue times in `timing.json` beside it (in seconds) and the captions then have to be set from the recording. `narrate.py` does not do that yet.

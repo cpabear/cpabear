@@ -1,0 +1,567 @@
+1
+00:00:00,665 --> 00:00:02,644
+Grizzly Inc. issues some bonds.
+
+2
+00:00:02,644 --> 00:00:06,949
+It receives $461,391.
+
+3
+00:00:06,949 --> 00:00:10,932
+Every six months, it pays
+the bondholders $20,000.
+
+4
+00:00:10,932 --> 00:00:15,118
+And at the end of five years,
+it pays back $500,000.
+
+5
+00:00:15,118 --> 00:00:18,831
+So how much interest expense does
+it record for the first six months?
+
+6
+00:00:18,831 --> 00:00:22,559
+The easy answer is
+$20,000, the cash it paid.
+
+7
+00:00:22,559 --> 00:00:23,588
+That's wrong.
+
+8
+00:00:23,588 --> 00:00:26,995
+The right answer is $23,070.
+
+9
+00:00:26,995 --> 00:00:30,062
+In this video, you'll learn
+where that number comes from,
+
+10
+00:00:30,062 --> 00:00:32,337
+and how to carry it down a whole schedule,
+
+11
+00:00:32,337 --> 00:00:34,958
+which is the way the exam likes to ask it.
+
+12
+00:00:35,727 --> 00:00:39,457
+A bond has two interest rates,
+and each one has its own job.
+
+13
+00:00:39,457 --> 00:00:42,014
+The stated rate is printed on the bond.
+
+14
+00:00:42,014 --> 00:00:43,664
+Here, it's 8%.
+
+15
+00:00:43,664 --> 00:00:46,806
+It goes with the face value,
+and it gives you the cash.
+
+16
+00:00:46,806 --> 00:00:52,497
+$500,000, times 8%, for
+half a year, is $20,000.
+
+17
+00:00:52,497 --> 00:00:56,777
+The market rate is what investors wanted
+on the day the bonds were issued.
+
+18
+00:00:56,777 --> 00:00:58,449
+Here, it's 10%.
+
+19
+00:00:58,449 --> 00:01:01,899
+It goes with the carrying value,
+and it gives you the expense.
+
+20
+00:01:01,899 --> 00:01:10,721
+$461,391, times 10%, for
+half a year, is $23,070.
+
+21
+00:01:10,721 --> 00:01:14,926
+These bonds pay twice a year,
+so each rate gets cut in half:
+
+22
+00:01:14,926 --> 00:01:18,084
+4% for the cash, and 5% for the expense.
+
+23
+00:01:18,862 --> 00:01:21,010
+Why isn't the expense just the cash?
+
+24
+00:01:21,010 --> 00:01:26,163
+Investors could earn 10% somewhere
+else, and this bond only pays 8%.
+
+25
+00:01:26,163 --> 00:01:27,667
+So they paid less for it.
+
+26
+00:01:27,667 --> 00:01:35,578
+Grizzly received $461,391, but it
+will have to pay back $500,000.
+
+27
+00:01:35,578 --> 00:01:39,968
+The difference, $38,609, is the discount.
+
+28
+00:01:39,968 --> 00:01:44,186
+Think of it as extra interest that
+Grizzly pays all at once, at the end.
+
+29
+00:01:44,186 --> 00:01:48,751
+Over five years, the ten
+coupons add up to $200,000.
+
+30
+00:01:48,751 --> 00:01:54,550
+Add the discount, and the
+total interest is $238,609.
+
+31
+00:01:54,550 --> 00:01:58,759
+The effective interest method spreads
+that total over the ten periods,
+
+32
+00:01:58,759 --> 00:02:03,546
+so that each period's expense is the
+same percentage of what Grizzly owes.
+
+33
+00:02:04,317 --> 00:02:06,820
+Every period takes the same four steps.
+
+34
+00:02:06,820 --> 00:02:08,469
+Step one, the expense.
+
+35
+00:02:08,469 --> 00:02:11,673
+Carrying value, times the
+market rate for the period.
+
+36
+00:02:11,673 --> 00:02:14,248
+That's $23,070.
+
+37
+00:02:14,248 --> 00:02:15,678
+Step two, the cash.
+
+38
+00:02:15,678 --> 00:02:18,812
+Face value, times the
+stated rate for the period.
+
+39
+00:02:18,812 --> 00:02:22,064
+That's $20,000, and it never changes.
+
+40
+00:02:22,064 --> 00:02:23,653
+Step three, the difference.
+
+41
+00:02:23,653 --> 00:02:27,723
+$3,070 of the expense wasn't paid in cash.
+
+42
+00:02:27,723 --> 00:02:29,995
+That's this period's
+piece of the discount.
+
+43
+00:02:29,995 --> 00:02:33,100
+And step four, add that
+piece to the carrying value.
+
+44
+00:02:33,100 --> 00:02:38,658
+Grizzly now owes $464,461 on its books.
+
+45
+00:02:38,658 --> 00:02:40,677
+That's where the next period starts.
+
+46
+00:02:41,466 --> 00:02:42,745
+Here's the entry.
+
+47
+00:02:42,745 --> 00:02:47,081
+Debit interest expense
+for the full $23,070.
+
+48
+00:02:47,081 --> 00:02:52,775
+Credit the discount for $3,070,
+and credit cash for $20,000.
+
+49
+00:02:52,775 --> 00:02:54,853
+Now look at the balance sheet accounts.
+
+50
+00:02:54,853 --> 00:02:59,937
+Bonds payable stays at the $500,000
+face value the whole time.
+
+51
+00:02:59,937 --> 00:03:05,001
+The discount started with a
+debit balance of $38,609,
+
+52
+00:03:05,001 --> 00:03:11,841
+and the entry took $3,070 out
+of it, which leaves $35,539.
+
+53
+00:03:11,841 --> 00:03:22,598
+$500,000, minus $35,539, is
+the $464,461 we just found.
+
+54
+00:03:23,409 --> 00:03:24,650
+Now let it run.
+
+55
+00:03:24,650 --> 00:03:26,087
+That's the first line.
+
+56
+00:03:26,087 --> 00:03:31,510
+For period two, begin with $464,461.
+
+57
+00:03:31,510 --> 00:03:35,795
+Times 5% is $23,223.
+
+58
+00:03:35,795 --> 00:03:42,496
+The cash is still $20,000, so
+$3,223 of discount goes away,
+
+59
+00:03:42,496 --> 00:03:47,977
+and the carrying value climbs to $467,684.
+
+60
+00:03:47,977 --> 00:03:49,207
+Period three.
+
+61
+00:03:49,207 --> 00:04:01,429
+$23,384 of expense, the same cash,
+$3,384 of amortization, and $471,068.
+
+62
+00:04:01,429 --> 00:04:02,588
+See the pattern?
+
+63
+00:04:02,588 --> 00:04:04,154
+The cash never moves.
+
+64
+00:04:04,154 --> 00:04:06,644
+Everything else creeps
+up a little each period,
+
+65
+00:04:06,644 --> 00:04:09,441
+because Grizzly owes a
+little more each period.
+
+66
+00:04:09,441 --> 00:04:13,437
+By period ten, the carrying
+value reaches $500,000,
+
+67
+00:04:13,437 --> 00:04:16,681
+exactly what Grizzly has to pay back.
+
+68
+00:04:17,437 --> 00:04:22,183
+Whichever way a bond is issued, its
+carrying value ends at the face value.
+
+69
+00:04:22,183 --> 00:04:25,349
+A discount bond starts
+below face and climbs.
+
+70
+00:04:25,349 --> 00:04:28,538
+A premium bond starts
+above face and comes down.
+
+71
+00:04:28,538 --> 00:04:32,127
+This one pays 10% in a
+market that only wants 8%,
+
+72
+00:04:32,127 --> 00:04:34,704
+so investors pay extra for it.
+
+73
+00:04:34,704 --> 00:04:39,291
+So for a discount, the carrying value
+rises, and for a premium, it falls.
+
+74
+00:04:39,291 --> 00:04:42,115
+Interest expense follows
+the carrying value.
+
+75
+00:04:42,115 --> 00:04:44,638
+Up for a discount, down for a premium.
+
+76
+00:04:44,638 --> 00:04:47,630
+With a discount, the expense
+is more than the cash.
+
+77
+00:04:47,630 --> 00:04:50,640
+With a premium, the cash
+is more than the expense.
+
+78
+00:04:50,640 --> 00:04:52,973
+And here's the one that surprises people.
+
+79
+00:04:52,973 --> 00:04:57,225
+The amount amortized gets bigger
+every period in both cases.
+
+80
+00:04:57,225 --> 00:04:58,974
+The four steps are the same.
+
+81
+00:04:58,974 --> 00:05:01,462
+For a premium, you
+subtract the amortization
+
+82
+00:05:01,462 --> 00:05:03,743
+in step four instead of adding it.
+
+83
+00:05:04,499 --> 00:05:06,702
+You may also see the straight-line method.
+
+84
+00:05:06,702 --> 00:05:12,433
+Take the $38,609 discount,
+and divide it by ten periods.
+
+85
+00:05:12,433 --> 00:05:15,343
+That's $3,861.
+
+86
+00:05:15,343 --> 00:05:21,074
+Add the cash, and the expense
+is $23,861 every period.
+
+87
+00:05:21,074 --> 00:05:23,577
+It's simple, but it isn't
+what GAAP asks for.
+
+88
+00:05:23,577 --> 00:05:27,502
+A company can use it only when the
+result isn't materially different from
+
+89
+00:05:27,502 --> 00:05:29,510
+the effective interest method.
+
+90
+00:05:29,510 --> 00:05:32,082
+So it isn't a free
+choice, and on the exam,
+
+91
+00:05:32,082 --> 00:05:35,867
+use effective interest unless the
+question tells you otherwise.
+
+92
+00:05:36,664 --> 00:05:38,307
+Here it is on one screen.
+
+93
+00:05:38,307 --> 00:05:41,700
+Expense is the carrying
+value times the market rate.
+
+94
+00:05:41,700 --> 00:05:44,781
+Cash is the face value
+times the stated rate.
+
+95
+00:05:44,781 --> 00:05:46,888
+Amortization is the difference.
+
+96
+00:05:46,888 --> 00:05:49,711
+And the new carrying value
+takes that difference in:
+
+97
+00:05:49,711 --> 00:05:52,868
+add it for a discount,
+subtract it for a premium.
+
+98
+00:05:52,868 --> 00:05:56,336
+If interest is paid twice a
+year, use half of each rate.
+
+99
+00:05:57,130 --> 00:05:58,902
+Now you try one from the book.
+
+100
+00:05:58,902 --> 00:06:05,048
+Polar Co. issues $1,000,000 of 8%
+bonds at a price that yields 10%.
+
+101
+00:06:05,048 --> 00:06:07,590
+This time, interest is paid once a year.
+
+102
+00:06:07,590 --> 00:06:09,536
+Read the last sentence carefully.
+
+103
+00:06:09,536 --> 00:06:11,257
+It asks about Year 2.
+
+104
+00:06:11,257 --> 00:06:13,452
+Stop the video here, and work it out.
+
+105
+00:06:22,210 --> 00:06:24,202
+You can't jump straight to Year 2.
+
+106
+00:06:24,202 --> 00:06:26,423
+You have to get through Year 1 first.
+
+107
+00:06:26,423 --> 00:06:30,579
+Start with $924,184.
+
+108
+00:06:30,579 --> 00:06:35,474
+Times 10% is $92,418 of expense.
+
+109
+00:06:35,474 --> 00:06:39,564
+The cash is 8% of the face value, $80,000.
+
+110
+00:06:39,564 --> 00:06:43,363
+So $12,418 is amortized,
+
+111
+00:06:43,363 --> 00:06:49,286
+and the carrying value at the
+end of Year 1 is $936,602.
+
+112
+00:06:49,286 --> 00:06:51,005
+That's where Year 2 begins.
+
+113
+00:06:51,005 --> 00:06:55,310
+Times 10% is $93,660.
+
+114
+00:06:55,310 --> 00:06:56,870
+Now the wrong answers.
+
+115
+00:06:56,870 --> 00:07:02,322
+$95,026 uses the carrying
+value at the end of Year 2.
+
+116
+00:07:02,322 --> 00:07:06,463
+Interest builds on what was owed
+during the year, so use the beginning.
+
+117
+00:07:06,463 --> 00:07:10,470
+$95,163 is straight-line.
+
+118
+00:07:10,470 --> 00:07:14,675
+And $100,000 puts the market
+rate on the face value.
+
+119
+00:07:14,675 --> 00:07:17,861
+The market rate always goes
+with the carrying value.
+
+120
+00:07:18,634 --> 00:07:20,681
+That's the effective interest method.
+
+121
+00:07:20,681 --> 00:07:23,441
+The full chapter is free on cpabear.com,
+
+122
+00:07:23,441 --> 00:07:26,604
+along with practice
+questions and a simulation
+
+123
+00:07:26,604 --> 00:07:29,220
+with a whole schedule to fill in.
+
+124
+00:07:29,220 --> 00:07:31,868
+In the next video, bonds
+get a little messier:
+
+125
+00:07:31,868 --> 00:07:36,473
+sold between interest dates, sold with
+warrants, and converted into stock.
+
+126
+00:07:36,473 --> 00:07:37,477
+See you there.

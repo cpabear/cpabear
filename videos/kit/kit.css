@@ -14,14 +14,15 @@
 body { background: #ffffff; }
 #root {
   position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #ffffff; color: var(--text);
-  font-family: "Inter", sans-serif; font-size: 40px; line-height: 1.3; letter-spacing: -0.012em; font-variant-numeric: tabular-nums;
+  font-family: "Inter", sans-serif; font-size: 40px; line-height: 1.3; letter-spacing: -0.012em;
 }
 b, h1, h2, h3, th { font-weight: 600; }
 em, i { font-style: normal; }
 .clip, .board { position: absolute; inset: 0; }
 .head { position: absolute; left: 80px; right: 80px; top: 62px; font-size: 60px; font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; }
 .body { position: absolute; left: 80px; right: 80px; top: 176px; bottom: 100px; display: flex; flex-direction: column; gap: 1.1em; font-size: calc(40px * var(--k, 1)); }
-.headless .body { top: 80px; justify-content: center; }
+.headless .body { top: 80px; }
+.body > :first-child { margin-top: auto; } .body > :last-child { margin-bottom: auto; } /* centered in the room left, and never cut off at the top */
 .striped .head { top: 172px; }
 .striped .body { top: 276px; }
 .striped.headless .body { top: 180px; }
@@ -66,7 +67,7 @@ mark > span { position: relative; }
 
 /* Statements and notes */
 .big { font-size: 1.9em; font-weight: 600; letter-spacing: -0.03em; line-height: 1.28; text-wrap: balance; }
-.headless .big { text-align: center; }
+.headless .big { text-align: center; } .headless .row .big { text-align: left; }
 .big .sub { display: block; margin-top: 0.5em; font-size: 0.6em; font-weight: 400; letter-spacing: -0.01em; }
 .text { font-size: 1em; line-height: 1.4; }
 .eq { font-size: 1.75em; letter-spacing: -0.035em; line-height: 1.2; }
@@ -107,28 +108,33 @@ mark > span { position: relative; }
 .blabels { display: flex; justify-content: space-between; margin-top: 0.2em; }
 
 /* Tables, journals, T-accounts, statements */
-table { border-collapse: collapse; width: 100%; }
-table.fit { width: auto; }
+/* Borders sit on the cells: a collapsed table paints them itself, so they would not fade with their row. */
+table { border-collapse: separate; border-spacing: 0; width: 100%; }
+table.fit { width: auto; margin: 0 auto; } table.fit th + th, table.fit td + td { padding-left: 2em; }
+table.tight th, table.tight td { padding-top: 0.22em; padding-bottom: 0.22em; }
 th, td { padding: 0.36em 0.5em; text-align: right; vertical-align: top; letter-spacing: -0.015em; }
 th { font-size: max(28px, 0.78em); line-height: 1.2; vertical-align: bottom; }
 th:first-child, td:first-child { padding-left: 0.2em; text-align: left; } th:last-child, td:last-child { padding-right: 0.2em; }
 .left th, .left td, th.l, td.l { text-align: left; }
-thead tr { border-bottom: 2px solid var(--text); }
-tbody tr { position: relative; border-bottom: 2px solid var(--line); }
-tbody tr.last { border-bottom: 0; }
-tr.total { border-top: 2px solid var(--text); } tr.total td, tr.double td { font-weight: 600; }
-tr.double { border-top: 2px solid var(--text); border-bottom: 6px double var(--text); }
+td:not(:first-child), .te > span:last-child, svg.line .ax { font-variant-numeric: tabular-nums; } td.l { font-variant-numeric: normal; }
+.te > span:last-child { white-space: nowrap; }
+thead th { border-bottom: 2px solid var(--text); }
+tbody tr { position: relative; }
+tbody td { border-bottom: 2px solid var(--line); } tbody tr.last td { border-bottom: 0; }
+tr.total td, tr.double td { font-weight: 600; border-top: 2px solid var(--text); } tr.double td, tbody tr.double.last td { border-bottom: 6px double var(--text); }
+tr:has(+ tr.total) td, tr:has(+ tr.double) td { border-bottom: 0; }
 tr.label td { font-weight: 600; } tr.quiet td { color: var(--quiet); }
 tr .hl { position: absolute; inset: 0; z-index: -1; transform-origin: left center; }
 td .sub { display: block; }
 .cap { margin-bottom: 0.25em; font-size: 1.05em; font-weight: 600; letter-spacing: -0.02em; }
 .cap .sub { display: inline; margin-left: 0.5em; font-weight: 400; }
+.row { width: 100%; }
 .jr td:first-child { font-weight: 500; } .jr tr.cr td:first-child { padding-left: 1.6em; } .jr th { width: 4.6em; } .jr th:first-child { width: auto; }
 .jr thead th { font-weight: 400; } .jr thead th:first-child { font-size: 1.08em; font-weight: 600; letter-spacing: -0.02em; }
-.jr tbody tr { border-color: var(--text); } .jr tbody tr.last { border-bottom: 2px solid var(--text); }
+.jr tbody td, .jr tbody tr.last td { border-bottom: 2px solid var(--text); }
 .st { max-width: 1300px; margin: 0 auto; } .st .cap { text-align: center; line-height: 1.25; } .st .cap .sub { display: block; margin: 0; color: var(--quiet); }
-.st tbody tr { border: 0; } .st td { padding-top: 0.2em; padding-bottom: 0.2em; }
-.st td + td > span { display: inline-block; min-width: 4.4em; } .st tr.total, .st tr.double { border: 0; } .st tr.total td + td > span:not(:empty) { border-top: 2px solid var(--text); } .st tr.double td + td > span:not(:empty) { border-top: 2px solid var(--text); border-bottom: 6px double var(--text); }
+.st tbody td, .st tbody tr.last td { border: 0; padding-top: 0.2em; padding-bottom: 0.2em; }
+.st td + td > span { display: inline-block; min-width: 4.4em; } .st tr.total td + td > span:not(:empty) { border-top: 2px solid var(--text); } .st tr.double td + td > span:not(:empty) { border-top: 2px solid var(--text); border-bottom: 6px double var(--text); }
 .ta { display: grid; grid-template-columns: 1fr 1fr; align-content: start; }
 .ta .cap { grid-column: 1 / 3; margin: 0; padding-bottom: 0.3em; text-align: center; border-bottom: 4px solid var(--text); }
 .ta .side { padding: 0.35em 0.7em 0.35em 0.2em; } .ta .side + .side { padding: 0.35em 0.2em 0.35em 0.7em; border-left: 4px solid var(--text); }
@@ -149,6 +155,7 @@ td .sub { display: block; }
 /* Charts */
 .stk .bar { position: relative; display: flex; gap: 3px; height: 3.1em; }
 .stk .seg { display: flex; flex-direction: column; justify-content: center; padding: 0 0.6em; border-radius: 0.25em; transform-origin: left center; min-width: 0; white-space: nowrap; }
+.stk .seg b, .stk .seg .sub { display: block; }
 .stk .seg b { font-size: 1.12em; line-height: 1.15; letter-spacing: -0.03em; } .stk .seg .sub { font-size: max(28px, 0.74em); line-height: 1.2; }
 .stk .seg.hatch { background: repeating-linear-gradient(45deg, #ffffff 0 9px, #bfc4cb 9px 14px); }
 .plot { position: relative; }
@@ -192,7 +199,7 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 32px;
 .qlabel { position: absolute; left: 80px; top: 52px; display: flex; align-items: baseline; gap: 26px; } .qlabel b { font-size: 36px; color: #008940; } .qlabel span { font-size: 28px; color: var(--quiet); }
 .qgrid { position: absolute; left: 80px; right: 80px; top: 116px; bottom: 96px; display: grid; gap: 80px; font-size: calc(32px * var(--k, 1)); line-height: 1.4; letter-spacing: -0.01em; }
 .stem p + p, .stem table + p { margin-top: 0.7em; } .stem table { width: auto; min-width: 70%; margin: 0.7em 0; } .stem th, .stem td { padding: 0.18em 0.5em; font-size: 1em; } .stem ul { padding-left: 1.1em; margin: 0.5em 0; }
-.stem tbody tr { border-color: var(--text); } .stem .c { text-align: center; } .stem .l { text-align: left; }
+.stem tbody td { border-color: var(--text); } .stem .c { text-align: center; } .stem .l { text-align: left; }
 .choices { display: flex; flex-direction: column; gap: 0.75em; } .choices > div { display: flex; gap: 0.6em; align-items: flex-start; } .choices i { flex: none; width: 1.1em; height: 1.1em; margin-top: 0.13em; border: 4px solid #8d949e; border-radius: 50%; }
 .choices.short { font-size: 1.45em; gap: 0.6em; }
 .qright { position: relative; }

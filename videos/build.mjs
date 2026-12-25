@@ -49,11 +49,15 @@ const seconds = (cue, offset = 0) => {
   used.add(`${scene.id}.${cue}`);
   return time + Number(offset);
 };
-const CUE = /^@([a-z]\w*)([+-][\d.]+)?\s*/i;
+const CUE = /^@([a-z]\w*)([+-][\d.]+)?(!)?\s*/i;
+const kept = new Set(); // the times of cues marked with !, whose parts do not show before them
 /** Takes a leading @cue off a text. */
 const takeCue = (text) => {
   const m = CUE.exec(text);
-  return m ? [seconds(m[1], m[2]), text.slice(m[0].length)] : [null, text];
+  if (!m) return [null, text];
+  const time = seconds(m[1], m[2]);
+  if (m[3]) kept.add(time.toFixed(3));
+  return [time, text.slice(m[0].length)];
 };
 const COLORS = "blue|lemon|green|red|orange|gray|dark|white";
 /** Takes a cue, flags such as (total) or (hl@cue), and a color off an item. */
@@ -62,11 +66,12 @@ const take = (text) => {
   const flags = {};
   for (let m; (m = /^\((\w+|[?!])(?:@(\w+)([+-][\d.]+)?)?\)\s*/.exec(rest)); rest = rest.slice(m[0].length))
     flags[m[1]] = m[2] ? seconds(m[2], m[3]) : true;
+  if (time === null) [time, rest] = takeCue(rest);
   const m = new RegExp(`^(${COLORS})(?: |$)`).exec(rest);
   if (m) rest = rest.slice(m[0].length);
   return { time, flags, color: m?.[1], rest: rest.trim() };
 };
-const fx = (time, effect = "rise", duration) => ` data-t="${time.toFixed(3)}"${effect === "rise" ? "" : ` data-fx="${effect}"`}${duration ? ` data-d="${duration}"` : ""}`;
+const fx = (time, effect = "rise", duration) => ` data-t="${time.toFixed(3)}"${effect === "rise" ? "" : ` data-fx="${effect}"`}${duration ? ` data-d="${duration}"` : ""}${kept.has(time.toFixed(3)) ? " data-hide" : ""}`;
 const icons = join(REPO, "node_modules/lucide-react/dist/esm/icons");
 const icon = (id) => {
   const path = join(icons, `${id}.mjs`);
@@ -121,12 +126,16 @@ const WARN = '<path d="M12 5v8M12 18.5h.01" />';
 const symbol = (kind, attributes = "") => `<svg class="mk${kind === "x" ? " x" : kind === "!" ? " w" : ""}" viewBox="0 0 24 24"${attributes}>${kind === "x" ? CROSS : kind === "!" ? WARN : TICK}</svg>`;
 
 const table = (args, items, start, kind) => {
-  const variant = /^(left|fit)\b/.exec(args)?.[1];
-  if (variant) args = args.slice(variant.length).trim();
-  const [caption, heads] = args.includes("|") ? [args.slice(0, args.indexOf("|")).trim(), args.slice(args.indexOf("|") + 1)] : [args, ""];
-  const head = heads && `<thead><tr${fx(start, "fade")}>${["", ...cells(heads)].slice(heads.startsWith("!") ? 1 : 0).map((c) => `<th${c.startsWith("<") ? ' class="l"' : ""}>${inline(c.replace(/^[!<]/, ""))}</th>`).join("")}</tr></thead>`;
+  const variants = [];
+  for (let m; (m = /^(left|fit|tight)\b\s*/.exec(args)); args = args.slice(m[0].length)) variants.push(m[1]);
+  if (items.length > 8 && !variants.includes("tight")) variants.push("tight");
+  // A statement's first part is its heading; a table's is the heading of its first column.
+  let caption = "";
+  let heads = args.includes("|") ? args : "";
+  if (kind === "st") [caption, heads] = args.includes("|") ? [args.slice(0, args.indexOf("|")).trim(), args.slice(args.indexOf("|"))] : [args, ""];
+  const head = heads && `<thead><tr${fx(start, "fade")}>${cells(heads).map((c) => `<th${c.startsWith("<") ? ' class="l"' : ""}>${inline(c.replace(/^</, ""))}</th>`).join("")}</tr></thead>`;
   const times = step(items, start + (heads ? 0.25 : 0));
-  const columns = Math.max(...items.map((i) => cells(i.rest).length), heads ? cells(heads).length + (heads.startsWith("!") ? 0 : 1) : 0);
+  const columns = Math.max(...items.map((i) => cells(i.rest).length), heads ? cells(heads).length : 0);
   const rows = items.map((item, n) => {
     const own = cells(item.rest);
     const f = item.flags;
@@ -147,7 +156,7 @@ const table = (args, items, start, kind) => {
     return `<tr class="${names.join(" ")}"${fx(times[n], kind === "st" ? "fade" : "left")}>${body}</tr>`;
   });
   const top = caption && `<div class="cap"${fx(start)}>${pair(caption, { bold: false })}</div>`;
-  return `<div class="${kind ?? "tb0"}">${top}<table class="${variant ?? ""}">${head}<tbody>${rows.join("")}</tbody></table></div>`;
+  return `<div class="${kind ?? "tb0"}">${top}<table class="${variants.join(" ")}">${head}<tbody>${rows.join("")}</tbody></table></div>`;
 };
 
 const scaleOf = (text) => {
@@ -162,6 +171,7 @@ const FILLS = { blue: "#c2e2ff", green: "#b4efbf", red: "#ffd2cc", orange: "#ffe
 const BLOCKS = {
   big: (args, items, t) => `<div class="big"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
   text: (args, items, t) => `<div class="text"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
+  cap: (args, items, t) => `<div class="cap"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
   small: (args, items, t) => `<div class="sub"${fx(t)}>${inline(args, t)}</div>`,
   eq: (args, items, t) => {
     const parts = cells(args).map((part) => takeCue(part));
@@ -585,7 +595,8 @@ const board = (lines, start, end, last) => {
   }
   flush();
   const [ht, title] = head ? takeCue(head.args) : [null, ""];
-  const striped = strips && stripHTML.length && scene.id !== "hook";
+  const asks = scenes.findIndex((s) => s.id === "question");
+  const striped = strips && stripHTML.length && scene.id !== "hook" && (asks < 0 || scenes.indexOf(scene) < asks);
   boardCount++;
   return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : ` data-out="${(end - 0.28).toFixed(3)}"`}>${head ? `<div class="head"${fx(ht ?? begin)}>${inline(title)}</div>` : ""}<div class="body">${html}</div></div>`;
 };
@@ -678,6 +689,7 @@ ${sectionsHTML.join("\n")}
 copyFileSync(join(HERE, "kit/kit.css"), join(out, "kit.css"));
 copyFileSync(join(HERE, "kit/kit.js"), join(out, "kit.js"));
 if (/[\u2014\u2013\u2192\u2190\u2026\u2212\u2018\u2019\u201c\u201d\u2022\u00a0]/.test(source)) fail("script.md has a character that AGENTS.md rules out");
+for (const m of html.matchAll(/>([^<>]*@[a-z]\w*[^<>]*)</gi)) fail(`a cue was not read here: "${m[1].trim()}"`);
 const page = join(out, "index.html");
 writeFileSync(page, html);
 
@@ -686,22 +698,22 @@ const { chromium } = createRequire("/")("playwright");
 const browser = await chromium.launch();
 const tab = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
 tab.on("pageerror", (error) => fail(`script error: ${error.message}`));
-await tab.goto(`file://${page}`);
-await tab.evaluate(() => document.fonts.ready);
-const sizes = await tab.evaluate(() => {
-  gsap.globalTimeline.clear(); // measure everything in its final place
-  document.querySelectorAll("[data-t]").forEach((el) => gsap.set(el, { clearProps: "all" }));
+const ruler = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
+await ruler.addInitScript(() => (window.MEASURING = true));
+await ruler.goto(`file://${page}`);
+await ruler.evaluate(() => document.fonts.ready);
+const sizes = await ruler.evaluate(() => {
   const result = {};
   for (const box of document.querySelectorAll(".board")) {
     const body = box.querySelector(".body, .qgrid");
     if (!body) continue;
     const asked = body.classList.contains("qgrid");
     const fits = () => {
-      if (body.scrollHeight > body.clientHeight + 1) return false;
+      if (!asked && body.scrollHeight > body.clientHeight + 1) return false;
       const edge = body.getBoundingClientRect();
       if (asked) {
         const stop = body.querySelector(".stop").getBoundingClientRect(), choices = body.querySelector(".choices").getBoundingClientRect(), stem = body.querySelector(".stem");
-        if (choices.bottom > stop.top - 24 || stem.scrollWidth > stem.clientWidth + 1) return false;
+        return choices.bottom < stop.top - 24 && stem.scrollWidth < stem.clientWidth + 2 && stem.lastElementChild.getBoundingClientRect().bottom < edge.bottom + 2;
       }
       for (const el of body.querySelectorAll("*")) {
         const r = el.getBoundingClientRect();
@@ -710,16 +722,34 @@ const sizes = await tab.evaluate(() => {
       }
       return true;
     };
-    const top = asked ? 1.12 : 1.3, bottom = asked ? 0.88 : 0.8;
+    const top = asked ? 1.3 : 1.36, bottom = asked ? 0.88 : 0.76;
     let k = top;
     for (; k >= bottom; k -= 0.02) { body.style.setProperty("--k", k.toFixed(2)); if (fits()) break; }
-    result[box.id] = [Number(k.toFixed(2)), k >= bottom, box.closest("section").id];
+    const head = box.querySelector(".head");
+    const wraps = head && head.getBoundingClientRect().height > 90;
+    let used = 0;
+    if (!asked) for (const el of body.children) used += el.getBoundingClientRect().height + 30;
+    const why = [];
+    if (k < bottom) { // say what does not fit
+      const edge = body.getBoundingClientRect();
+      if (body.scrollHeight > body.clientHeight + 1) why.push(`${body.scrollHeight - body.clientHeight}px too tall`);
+      for (const el of body.querySelectorAll("*")) {
+        const r = el.getBoundingClientRect();
+        if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".col, .card, .seg, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
+      }
+    }
+    result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; ")];
   }
   return result;
 });
 let final = html;
-for (const [id, [k, ok, where]] of Object.entries(sizes)) {
-  if (!ok) fail(`${where} (${id}): too much for one screen even at the smallest size; split it or cut it`);
+const startOf = Object.fromEntries([...html.matchAll(/id="(b\d+)" data-start-at="([\d.]+)" data-end-at="([\d.]+)"/g)].map((m) => [m[1], [Number(m[2]), Number(m[3])]]));
+for (const [id, [k, ok, scene0, wraps, share, why]] of Object.entries(sizes)) {
+  const where = `${scene0} (${startOf[id].map((t) => t.toFixed(0)).join("-")} s)`;
+  if (!ok) fail(`${where}: too much for one screen even at the smallest size; split it or cut it (${why})`);
+  if (ok && k < 0.86 && share < 1 && id !== `b${boardCount}`) console.log(`note: ${where}: small text (${Math.round(40 * k)}px); fewer words or a second board would read better`);
+  if (wraps) fail(`${where}: the heading runs onto a second line; shorten it`);
+  if (share < 0.42 && startOf[id][1] - startOf[id][0] > 9) fail(`${where}: a mostly empty screen for ${(startOf[id][1] - startOf[id][0]).toFixed(0)} seconds; add to it, or put it on the board before or after`);
   final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1" style="--k:${k}"`)));
 }
 writeFileSync(page, final);
@@ -755,10 +785,29 @@ for (const b of boards) {
       const w = Math.min(a.r[2], b.r[2]) - Math.max(a.r[0], b.r[0]), h = Math.min(a.r[3], b.r[3]) - Math.max(a.r[1], b.r[1]);
       if (w > 4 && h > Math.min(a.size, b.size) * 0.42) notes.add(`"${a.text}" and "${b.text}" overlap`);
     }
+    // A chart's label may not sit across one of its lines.
+    for (const svg of document.getElementById(id)?.querySelectorAll("svg.line") ?? []) {
+      const lines = [...svg.querySelectorAll("path[fill=none], path[stroke-dasharray]")].filter((l) => !l.matches(".gr, [aria-hidden]") && !l.closest(".icon"));
+      for (const text of svg.querySelectorAll("text:not(.ax)")) {
+        if (text.closest("[aria-hidden]")) continue;
+        const r = text.getBoundingClientRect();
+        for (const line of lines) {
+          const m = line.getScreenCTM(), length = line.getTotalLength();
+          for (let d = 0; d <= length; d += 6) {
+            const q = line.getPointAtLength(d).matrixTransform(m);
+            if (q.x > r.left && q.x < r.right && q.y > r.top + 6 && q.y < r.bottom - 6) { notes.add(`the chart label "${text.textContent.slice(0, 40)}" sits across a line; move it with at=x,y`); break; }
+          }
+        }
+      }
+    }
     return [...notes];
-  }, b.id);
+  }, b.id ?? "");
   for (const note of found) fail(`${b.scene} at ${time.toFixed(1)} s: ${note}`);
   if (sheet) shots.push([`${b.scene} ${b.start.toFixed(0)}-${b.end.toFixed(0)} s`, await tab.screenshot({ type: "jpeg", quality: 70 })]);
+  if (sheet && process.argv.includes("--early") && b.end - b.start > 6) {
+    await show(b.start + 2.2);
+    shots.push([`${b.scene} at ${(b.start + 2.2).toFixed(0)} s, early`, await tab.screenshot({ type: "jpeg", quality: 70 })]);
+  }
 }
 // A long stretch in which nothing changes loses the viewer.
 const times = [...final.matchAll(/data-t="([\d.]+)"/g)].map((m) => Number(m[1])).filter((t) => t >= 0).sort((a, b) => a - b);

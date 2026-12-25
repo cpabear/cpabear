@@ -6,9 +6,6 @@ Reads script.md in the video's folder, voices it, writes captions.srt beside it,
 and runs build.mjs, which lays out the screens to the narration's times. The
 narration and the composition go to videos/build/, which git ignores.
 
-A folder with its own index.html (10-1-five-steps-of-revenue, the first video)
-keeps its narration in assets/ and gets its times written into index.html.
-
 See videos/README.md for the script's format and for the setup.
 """
 
@@ -140,7 +137,11 @@ def read_script(path: Path) -> list[dict]:
                 parts.append(("pause", float(name[1])) if name[0] == "pause" else ("cue", name[0]))
             else:
                 parts.append(("text", token))
-        cues = {value for kind, value in parts if kind == "cue"}
+        named = [value for kind, value in parts if kind == "cue"]
+        cues = set(named)
+        for name in cues:
+            if name in ("start", "end", "pause", "pauseLength") or named.count(name) > 1:
+                raise SystemExit(f"{scene_id}: call the cue [{name}] something else; that name is taken")
         for item in listed:
             for name in re.split(r", | to ", item):
                 if name.strip() not in cues:
@@ -244,10 +245,9 @@ def two_lines(text: str) -> str:
     return text[:middle] + "\n" + text[middle + 1 :]
 
 
-def stamp(seconds: float, comma: bool) -> str:
+def stamp(seconds: float) -> str:
     ms = round(seconds * 1000)
-    text = f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02}.{ms % 1000:03}"
-    return text.replace(".", ",") if comma else text
+    return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
 
 
 def save(audio, path: Path):
@@ -263,8 +263,7 @@ def save(audio, path: Path):
 def main(folder: Path):
     folder = folder.resolve()
     scenes = read_script(folder / "script.md")
-    own_page = (folder / "index.html").exists()
-    out = folder / "assets" if own_page else Path(__file__).parent / "build" / folder.name
+    out = Path(__file__).parent / "build" / folder.name
     out.mkdir(parents=True, exist_ok=True)
     MODELS.mkdir(parents=True, exist_ok=True)
     turn = open(MODELS / "voice.lock", "w")  # the voice uses every core, so take turns
@@ -317,39 +316,18 @@ def main(folder: Path):
     timing = {name: (edges[i], round(edges[i + 1] - edges[i], 3)) for i, (name, _, _) in enumerate(spans)}
 
     payload = {n: {"start": timing[n][0], "end": round(sum(timing[n]), 3), **cues[n]} for n in timing}
-    if not own_page:
-        (out / "timing.json").write_text(json.dumps({"total": total, "scenes": payload}, indent=1))
-    else:
-        page = folder / "index.html"
-        html = page.read_text()
-        for name, (start, length) in timing.items():
-            html, found = re.subn(
-                rf'(<section id="{name}"[^>]*?data-start=")[^"]*(" data-duration=")[^"]*"',
-                rf"\g<1>{start}\g<2>{length}\"".replace('\\"', '"'),
-                html,
-            )
-            if found != 1:
-                raise SystemExit(f'index.html has {found} <section id="{name}"> with data-start and data-duration')
-        html = re.sub(r'(data-composition-id="main"[^>]*?data-duration=")[^"]*"', rf'\g<1>{total}"', html)
-        html = re.sub(r'(<audio[^>]*?data-duration=")[^"]*"', rf'\g<1>{total}"', html)
-        payload = json.dumps({n: {k: v for k, v in c.items() if k != "pauseLength"} for n, c in payload.items()}, indent=1)
-        html = re.sub(r'(<script id="cues"[^>]*>).*?(</script>)', lambda m: f"{m[1]}\nwindow.CUES = {payload};\n{m[2]}", html, flags=re.S)
-        page.write_text(html)
+    (out / "timing.json").write_text(json.dumps({"total": total, "scenes": payload}, indent=1))
 
     # A caption stays up until the next one if that comes soon.
     for i, (start, end, text) in enumerate(captions):
         following = captions[i + 1][0] if i + 1 < len(captions) else end + 1
         captions[i] = (start, following if following - end < 0.5 else end + 0.4, text)
-    srt = [f"{i}\n{stamp(a, True)} --> {stamp(b, True)}\n{two_lines(t)}\n" for i, (a, b, t) in enumerate(captions, 1)]
-    vtt = ["WEBVTT\n"] + [f"{stamp(a, False)} --> {stamp(b, False)}\n{two_lines(t)}\n" for a, b, t in captions]
+    srt = [f"{i}\n{stamp(a)} --> {stamp(b)}\n{two_lines(t)}\n" for i, (a, b, t) in enumerate(captions, 1)]
     (folder / "captions.srt").write_text("\n".join(srt))
-    if own_page:
-        (folder / "captions.vtt").write_text("\n".join(vtt))
 
     print(" ".join(f"{name} {start:.0f}s" for name, (start, _) in timing.items()))
     print(f"total {total / 60:.2f} min, {len(captions)} captions")
-    if not own_page:
-        raise SystemExit(subprocess.run(["node", str(Path(__file__).with_name("build.mjs")), str(folder), "--sheet"]).returncode)
+    raise SystemExit(subprocess.run(["node", str(Path(__file__).with_name("build.mjs")), str(folder), "--sheet"]).returncode)
 
 
 if __name__ == "__main__":
