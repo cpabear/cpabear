@@ -15,6 +15,7 @@
     fade: (el, t, d) => tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: d || 0.45, ease: "none" }, t),
     pop: (el, t, d) => tl.fromTo(el, { opacity: 0, scale: 0.75 }, { opacity: 1, scale: 1, duration: d || 0.5, ease: "back.out(1.6)" }, t),
     grow: (el, t, d) => tl.fromTo(el, { scaleX: 0 }, { scaleX: 1, duration: d || 0.55, ease: "power2.inOut" }, t),
+    sweep: (el, t, d) => tl.fromTo(el, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: d || 0.7, ease: "power2.inOut" }, t),
     up: (el, t, d) => tl.fromTo(el, { scaleY: 0 }, { scaleY: 1, duration: d || 0.6, ease: "power2.out" }, t),
     drop: (el, t, d) => tl.fromTo(el, { opacity: 0, y: -46 }, { opacity: 1, y: 0, duration: d || 0.55 }, t),
     // pathLength is 1000: GSAP rounds small offsets, so 1 would jump rather than draw.
@@ -41,7 +42,7 @@
     if (!board || t < start + 1.1 || "hide" in el.dataset || solid || el.matches(SECRET)) { enter[fx](el, t, d); continue; }
     let above = el.parentElement.closest("[data-t]");
     while (above && !faint.has(above)) above = above.parentElement.closest("[data-t]");
-    if (!above && (fx === "draw" || el.matches(".colbar, .brbar, .axis, .tl .span"))) {
+    if (!above && (fx === "draw" || el.matches(".lines, .colbar, .brbar, .axis, .tl .span"))) {
       const copy = el.cloneNode(true);
       for (const part of [copy, ...copy.querySelectorAll("*")]) for (const name of ["data-t", "data-fx", "data-d", "id"]) part.removeAttribute(name);
       if (fx === "draw") copy.style.strokeDasharray = "none";

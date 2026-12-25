@@ -172,6 +172,7 @@ const scaleOf = (text) => {
 };
 const EM = 36, LINE = 44; // the size of the labels on a drawing, and their line height
 const GAP = 26; // between an axis and its labels
+const THIN = 6, APART = 18, TALL = 76; // the fine lines of a bar: how wide, how far from one to the next, and how tall
 /** About how wide a text is, for the room that a drawing leaves it. */
 const wideOf = (text) => text.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~/g, "").length * EM * 0.54;
 /** How many lines a text takes in a width. */
@@ -284,12 +285,33 @@ const BLOCKS = {
   stack: (args, items, t, width) => {
     // stack max=2000 Standalone prices: $2,000, then: - @a blue 800 $800 ;; Phone
     const [o, label] = options(args);
-    const parts = items.map((item) => ({ ...item, value: Number(/^[\d.]+/.exec(item.rest)?.[0] ?? 0), body: item.rest.replace(/^[\d.]+\s*/, "") }));
+    // A dashed line at a value: - (mark) @line 90000 90% line
+    const marks = items.filter((item) => item.flags.mark);
+    const parts = items.filter((item) => !item.flags.mark).map((item) => ({ ...item, value: Number(/^[\d.]+/.exec(item.rest)?.[0] ?? 0), body: item.rest.replace(/^[\d.]+\s*/, "") }));
     const sum = parts.reduce((s, p) => s + p.value, 0);
     const max = Number(o.max ?? sum);
     if (sum > max * 1.001) fail(`${scene.id}: a stack's parts add up to ${sum}, over its max of ${max}`);
     const times = step(parts, t + 0.3, 0.3);
-    return `<div class="stk">${label ? `<div class="cap"${fx(t)}>${pair(label, { bold: false })}</div>` : ""}<div class="bar">${parts.map((p, n) => `<div class="seg ${p.flags.hatch ? "hatch" : `c-${p.color ?? "gray"}`}" style="width:${px((p.value / max) * width - 3)}"${fx(times[n], "grow")}>${p.body ? `<div${fx(times[n] + 0.35, "fade")}>${pair(p.body)}</div>` : ""}</div>`).join("")}</div></div>`;
+    // A bar is a row of fine lines. Each part takes its share of them, and one line is left out between two parts.
+    const all = Math.round((width - THIN) / APART) + 1;
+    const x = (n) => Math.round((n * (width - THIN)) / (all - 1));
+    let reached = 0, end = 0;
+    const lines = [], labels = [];
+    parts.forEach((p, n) => {
+      reached += p.value;
+      const from = end;
+      end = Math.min(Math.max(Math.round((reached / max) * all), from + 1), all);
+      const last = parts[n + 1] && end - from > 2 ? end - 1 : end;
+      const path = Array.from({ length: Math.max(last - from, 1) }, (_, i) => `M${x(from + i) - x(from) + THIN / 2} 0V${TALL}`).join("");
+      lines.push(`<svg class="lines ${p.flags.hatch ? "hatch" : (p.color ?? "gray")}" style="left:${px(x(from))}" width="${x(Math.max(last - 1, from)) - x(from) + THIN}" height="${TALL}"${fx(times[n], "sweep")}><path d="${path}" /></svg>`);
+      const over = x(from) + Math.max(...p.body.split(/;;|\/\//).map(wideOf)) > width; // a label with no room to its right ends where the bar does
+      if (p.body) labels.push(`<div class="${over ? "at-end" : ""}" style="margin-left:${px(over ? 0 : x(from))}"${fx(times[n] + 0.35, "fade")}>${pair(p.body)}</div>`);
+    });
+    for (const mark of marks) {
+      const [, value, words] = /^([\d.]+)\s*(.*)$/.exec(mark.rest);
+      lines.push(`<div class="at" style="left:${px((value / max) * width)}"${fx(mark.time ?? t + 0.5, "fade")}><b>${inline(words)}</b></div>`);
+    }
+    return `<div class="stk">${label ? `<div class="cap"${fx(t)}>${pair(label, { bold: false })}</div>` : ""}<div class="bar" style="width:${px(width)}">${lines.join("")}</div>${labels.length ? `<div class="under">${labels.join("")}</div>` : ""}</div>`;
   },
   columns: (args, items, t, width) => {
     // columns h=460 $ stacked, then a legend line and: - @a Year 1 | 400 | 200
@@ -628,7 +650,7 @@ const sectionsHTML = [];
 rmSync(join(out, "kit"), { recursive: true, force: true });
 mkdirSync(join(out, "kit"), { recursive: true });
 cpSync(join(HERE, "kit"), join(out, "kit"), { recursive: true });
-const gsap = join(process.env.KOKORO_DIR ?? join(process.env.HOME, ".cache/cpabear-videos"), "gsap.min.js");
+const gsap = join(process.env.HOME, ".cache/cpabear-videos/gsap.min.js");
 copyFileSync(gsap, join(out, "kit/gsap.min.js"));
 
 for (const own of scenes) {
@@ -727,6 +749,7 @@ await ruler.goto(`file://${page}`);
 await ruler.evaluate(() => document.fonts.ready);
 const sizes = await ruler.evaluate(() => {
   const result = {};
+  const crowds = (el) => el.nextElementSibling && el.getBoundingClientRect().right > el.nextElementSibling.getBoundingClientRect().left - 20; // a bar's label runs into the next
   for (const box of document.querySelectorAll(".board")) {
     const body = box.querySelector(".body, .qgrid");
     if (!body) continue;
@@ -741,7 +764,8 @@ const sizes = await ruler.evaluate(() => {
       for (const el of body.querySelectorAll("*:not(.hl)")) {
         const r = el.getBoundingClientRect();
         if (r.width && (r.right > edge.right + 3 || r.left < edge.left - 14 || r.bottom > edge.bottom + 2)) return false;
-        if (el.matches(".col, .card, .seg, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2) return false;
+        if (el.matches(".under > div") && crowds(el)) return false;
+        if (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2) return false;
       }
       return true;
     };
@@ -759,7 +783,7 @@ const sizes = await ruler.evaluate(() => {
       if (body.scrollHeight > body.clientHeight + 1) why.push(`${body.scrollHeight - body.clientHeight}px too tall`);
       for (const el of body.querySelectorAll("*:not(.hl)")) {
         const r = el.getBoundingClientRect();
-        if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".col, .card, .seg, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
+        if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".under > div") && crowds(el)) || (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }
     }
     result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; ")];

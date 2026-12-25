@@ -73,12 +73,12 @@ mark > span { position: relative; }
 .outro .date { position: absolute; left: 120px; top: 996px; font-size: 28px; color: var(--quiet); }
 
 /* Statements and notes */
-.big { font-size: calc(60em / 44); font-weight: 600; letter-spacing: -0.022em; line-height: 1.25; text-wrap: balance; }
-.headless .big { text-align: center; } .headless .row .big { text-align: left; }
-.big .sub { display: block; margin-top: 0.5em; font-size: calc(44em / 60); letter-spacing: -0.0085em; }
-.eq { font-size: calc(60em / 44); letter-spacing: -0.022em; line-height: 1.25; }
+.big { font-weight: 600; line-height: 1.25; text-wrap: balance; } /* the size of the other text; alone on a board, it is the title */
+.headless .big { font-size: calc(60em / 44); letter-spacing: -0.022em; text-align: center; } .headless .row .big { text-align: left; }
+.big .sub { display: block; margin-top: 0.4em; } .headless .big .sub { font-size: calc(44em / 60); letter-spacing: -0.0085em; }
+.eq { line-height: 1.25; }
 .eq > span { display: inline-block; margin-right: 0.28em; }
-.eq .sub { display: block; font-size: calc(44em / 60); letter-spacing: -0.0085em; }
+.eq .sub { display: block; }
 .headless .eq { text-align: center; }
 .note b { display: block; }
 
@@ -99,7 +99,7 @@ mark > span { position: relative; }
 .card .top > .icon { display: block; width: 2.2em; height: 2.2em; margin-bottom: 0.5em; stroke-width: 1.4; }
 .card b, .card .sub { display: block; }
 .headless .card, .joined .card { text-align: center; } .headless .card .icon, .joined .card .icon { margin-left: auto; margin-right: auto; }
-.joint { flex: none; align-self: center; font-size: calc(60em / 44); line-height: 1; }
+.joint { flex: none; align-self: center; line-height: 1; }
 .joined { gap: 1.2em; }
 .buckets { display: grid; gap: 3em; align-items: start; }
 .bucket { display: flex; flex-direction: column; gap: 0.8em; }
@@ -152,10 +152,12 @@ td .sub { display: block; }
 .doc .dl { position: relative; display: flex; justify-content: space-between; gap: 1em; padding: 0.25em 0; } .doc .dl .hl { position: absolute; inset: 0 -0.35em; z-index: -1; background: var(--tint); border-radius: 0.2em; transform-origin: left center; } .doc .dl.total { border-top: 2px solid var(--text); font-weight: 600; } .doc .dl.label { font-weight: 600; }
 
 /* Charts */
-.stk .bar { position: relative; display: flex; gap: 4px; height: 3.5em; }
-.stk .seg { display: flex; flex-direction: column; justify-content: center; padding: 0 0.6em; border-radius: 0.25em; transform-origin: left center; min-width: 0; white-space: nowrap; line-height: 1.25; }
-.stk .seg b, .stk .seg .sub { display: block; } .stk .seg .sub { color: inherit; }
-.stk .seg.hatch { background: repeating-linear-gradient(45deg, #ffffff 0 9px, #d5d9de 9px 14px); }
+.stk .bar { position: relative; height: 76px; margin-top: 0.45em; } .stk .bar:first-child { margin-top: 0; }
+.lines { position: absolute; top: 0; overflow: visible; } .lines path { stroke: #a7adb5; stroke-width: 6; fill: none; } .lines.green path { stroke: var(--green); } .lines.dark path { stroke: var(--text); }
+.lines.hatch path { stroke: #c3c8ce; stroke-dasharray: 7 7.5; } /* what is missing */
+.stk .at { position: absolute; top: -14px; bottom: -14px; border-left: 5px dashed var(--text); } .stk .at b { position: absolute; bottom: 100%; margin-bottom: 0.15em; left: 0; transform: translateX(-50%); white-space: nowrap; line-height: 1.25; }
+.stk .under { display: grid; margin-top: 0.4em; line-height: 1.25; white-space: nowrap; } .stk .under > div { grid-area: 1 / 1; justify-self: start; } .stk .under > .at-end { justify-self: end; text-align: right; }
+.stk .under b, .stk .under .sub { display: block; }
 .plot { position: relative; }
 .plot > * { position: absolute; }
 .plot .base { left: 0; right: 0; height: 3px; background: var(--text); }
@@ -207,4 +209,4 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .shot { position: relative; align-self: center; border-radius: 10px; overflow: hidden; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); } .shot img { display: block; width: 100%; } .shot .bx { position: absolute; border: 6px solid var(--green); border-radius: 10px; } .shot .bx.fillbx { border: 0; background: rgb(0 171 79 / 18%); }
 .art { align-self: center; display: block; }
 .eq .q { margin-left: 1.2em; }
-.plot, .legend, .tl, svg.line, .stk .seg, .blocks + *, .wire span, .down span, .label { font-size: calc(36px * max(var(--k, 1), 0.89)); }
+.plot, .legend, .tl, svg.line, .stk .under, .stk .at, .blocks + *, .wire span, .down span, .label { font-size: calc(36px * max(var(--k, 1), 0.89)); }

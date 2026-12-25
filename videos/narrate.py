@@ -6,34 +6,41 @@ Reads script.md in the video's folder, voices it, writes captions.srt beside it,
 and runs build.mjs, which lays out the screens to the narration's times. The
 narration and the composition go to videos/build/, which git ignores.
 
-With --draft, a sentence that has not been voiced yet is timed by its length and
-left silent, so the screens can be worked out in seconds before the voice runs.
+With --draft, a scene that has not been voiced yet is timed by its length and
+left silent, so the screens can be worked out before the voice, which costs
+credits, is asked for it.
 
-See videos/README.md for the script's format and for the setup.
+The voice is ElevenLabs's, and needs an API key in ELEVENLABS_API_KEY. See videos/README.md for the script's format and for the setup.
 """
 
-import fcntl
+import base64
 import hashlib
 import json
 import os
 import re
 import subprocess
 import sys
+import time
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
 import soundfile as sf
-from kokoro_onnx import Kokoro
 from num2words import num2words
 
-RATE = 24000
+RATE = 48000
 FRAME = 1 / 30
-MODELS = Path(os.environ.get("KOKORO_DIR", Path.home() / ".cache/cpabear-videos"))
-VOICE = os.environ.get("VOICE", "af_heart")
-SPEED = float(os.environ.get("SPEED", "1.0"))
+KEPT = Path(os.environ.get("VOICE_CACHE", Path.home() / ".cache/cpabear-videos/voiced"))  # so only changed scenes are voiced again
+VOICE = "DODLEQrClDo8wCz460ld"  # "Lauren", from ElevenLabs's voice library
+MODEL = "eleven_v4_turbo"
+SETTINGS = {"stability": 0.5, "similarity_boost": 0.75}
+FORMAT = "mp3_44100_192"
+AT_ONCE = 4  # requests at a time; the Creator plan allows 5
+PACE = 0.07  # seconds a character, for a draft: what this voice takes, with its pauses
 
 LEAD_IN = 0.6  # silence before the first word
-SENTENCE_GAP = 0.32  # between sentences
 SCENE_GAP = 1.1  # between scenes
 TAIL = 3.0  # after the last word
 LOUDNESS = -16  # LUFS
@@ -42,14 +49,13 @@ CAPTION_LENGTH = 74  # characters in one caption, over two lines
 # What the voice should say for names and short forms it would get wrong.
 SPOKEN = {
     "cpabear.com": "CPA bear dot com", "Co.'s": "Company's", "Co.": "Company", "Inc.'s": "Ink's", "Inc.": "Ink", "U.S.": "U S", "vs.": "versus",
-    "GAAP": "gap", "FASB": "fazbee", "GASB": "gazbee", "GAGAS": "gay gas", "FAR": "far", "CECL": "seesul", "FIFO": "fye-foe", "LIFO": "lye-foe",
-    "OPEB": "oh-peb", "EBITDA": "ee-bit-dah", "COGS": "cogs", "FICA": "fye-ka", "COSO": "coh-so",
-    "APIC": "eigh pick", "PP&E": "P P and E", "MD&A": "M D and eigh", "R&D": "R and D", "10-K": "ten K", "10-Q": "ten Q", "8-K": "eight K",
+    "GAAP": "gap", "FASB": "fazbee", "GASB": "gazbee", "GAGAS": "gay gas", "FAR": "far", "CECL": "Cecil", "OPEB": "oh-peb", "APIC": "A pick",
+    "PP&E": "P P and E", "MD&A": "M D and A", "R&D": "R and D", "10-K": "ten K", "10-Q": "ten Q", "8-K": "eight K",
 }
-# Short forms that are read a letter at a time. "eigh" is what the voice needs for A.
-LETTERS = (
-    "ABO|ACFR|AFS|AICPA|ALS|AOCI|ARO|ASC|ASU|AVCO|CEO|CFO|CIP|CPA|DTA|DTL|EPS|FOB|FV|HTM|IFRS|IPO|IRS|LCM|LCNRV|LLC|LLP|MCQ|NAV|NCI|NFP|NOL|NRV|OCI|"
-    "PBO|PCAOB|PV|ROA|ROE|ROI|ROU|RSI|SEC|TBS|TCJA|VIE|WIP"
+# Short forms it reads well by itself, as a word (FIFO) or a letter at a time (AOCI).
+KNOWN = set(
+    "ABO ACFR AFS AICPA ALS AOCI ARO ASC ASU AVCO CEO CFO CIP COGS COSO CPA DTA DTL EBITDA EPS FICA FIFO FOB FV HTM IFRS IPO IRS LCM LCNRV LIFO LLC LLP MCQ NAV "
+    "NCI NFP NOL NRV OCI PBO PCAOB PV ROA ROE ROI ROU RSI SEC TBS TCJA US VIE WIP".split()
 )
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 # After a dollar amount and one of these, "a $500 gain" is "a five hundred dollar gain".
@@ -61,7 +67,7 @@ THINGS = (
 )
 
 
-# The initials of a name, such as the W. T. in W. T. Grant, which end no sentence and are read without a stop.
+# The initials of a name, such as the W. T. in W. T. Grant, which end no sentence.
 INITIALS = re.compile(r"(?<![\w.])(?:[A-Z]\. ?){2,}(?=[A-Z][a-z])")
 
 
@@ -94,7 +100,7 @@ def dollars(m) -> str:
     whole, cents, scale = m[1], m[2], m[3]
     if scale:
         return f"{words(whole + ('.' + cents if cents else ''))} {scale} dollars"
-    if cents:
+    if cents and int(cents):  # $6.00 is six dollars
         value, small = int(whole.replace(",", "")), int(cents.ljust(2, "0"))
         tail = f"{num2words(small)} cent{'' if small == 1 else 's'}"
         return tail if not value else f"{words(whole)} dollar{'' if value == 1 else 's'} and {tail}"
@@ -109,11 +115,9 @@ def written(text: str) -> str:
 def say(text: str) -> str:
     """The narration as the voice should read it."""
     text = re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", text)
-    text = INITIALS.sub(lambda m: " ".join("eigh" if c == "A" else c for c in re.findall("[A-Z]", m[0])) + " ", text)
     text = re.sub(r"\b(ASC|ASU) (\d{3})(?:-(\d+))?", codification, text)
     for short in sorted(SPOKEN, key=len, reverse=True):
         text = re.sub(rf"(?<![\w.]){re.escape(short)}(?!\w)", SPOKEN[short], text)
-    text = re.sub(rf"\b({LETTERS})(?=s?\b)", lambda m: " ".join("eigh" if c == "A" else c for c in m[1]), text)
     number = r"(\d[\d,]*\d|\d)"
     text = re.sub(rf"\${number}(?:\.(\d+))?(?: (million|billion|trillion))?(?=[ -](?:{THINGS})\b)", lambda m: re.sub(r"dollars$", "dollar", dollars(m)), text)
     text = re.sub(rf"\${number}(?:\.(\d+))?(?: (million|billion|trillion))?", dollars, text)
@@ -126,7 +130,7 @@ def say(text: str) -> str:
 
 def unsure(text: str) -> list[str]:
     """Short forms in capitals that nothing above says how to read."""
-    return [w for w in dict.fromkeys(re.findall(r"(?<![\w&-])[A-Z][A-Z&]+(?:-[A-Z\d]+)?(?![\w&])", re.sub(r"\{[^}]*\}", "", text))) if w not in SPOKEN and not re.fullmatch(LETTERS, w) and w != "US"]
+    return [w for w in dict.fromkeys(re.findall(r"(?<![\w&-])[A-Z][A-Z&]+(?:-[A-Z\d]+)?(?![\w&])", re.sub(r"\{[^}]*\}", "", text))) if w not in SPOKEN and w not in KNOWN]
 
 
 def read_script(path: Path) -> list[dict]:
@@ -191,53 +195,84 @@ def sentences(parts):
         yield "speech", group
 
 
+def passages(parts):
+    """A scene's narration as lists of sentences, broken only at its pauses. Each
+    is voiced in one go, so the voice carries its tone from sentence to sentence."""
+    run = []
+    for kind, group in sentences(parts):
+        if kind == "pause":
+            if run:
+                yield "speech", run
+            yield "pause", group
+            run = []
+        else:
+            run.append(group)
+    if run:
+        yield "speech", run
+
+
 class Voice:
     def __init__(self, draft: bool):
-        self.guessed = 0
-        self.kokoro = None
-        if draft:
-            return
-        self.kokoro = Kokoro(str(MODELS / "kokoro-timed.onnx"), str(MODELS / "voices-v1.0.bin"))
-        # The model reports how long each sound lasts, under a name that
-        # kokoro-onnx does not look for.
-        self.kokoro.has_timings = True
+        self.draft, self.guessed, self.credits = draft, 0, 0
+
+    def file(self, text: str) -> Path:
+        key = hashlib.sha256(json.dumps([VOICE, MODEL, SETTINGS, FORMAT, text]).encode()).hexdigest()[:24]
+        return KEPT / f"{key}.npz"
+
+    def ask(self, text: str):
+        """Voices a passage, and keeps the audio and when each character starts and ends."""
+        body = {"text": text, "model_id": MODEL, "voice_settings": SETTINGS, "seed": 1, "apply_text_normalization": "off"}
+        url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}/with-timestamps?output_format={FORMAT}"
+        headers = {"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"}
+        for tries in range(5):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, json.dumps(body).encode(), headers), timeout=180) as answer:
+                    self.credits += int(answer.headers.get("character-cost") or 0)
+                    voiced = json.load(answer)
+                break
+            except urllib.error.HTTPError as error:
+                if error.code not in (429, 500, 502, 503, 504) or tries == 4:
+                    raise SystemExit(f"ElevenLabs refused ({error.code}): {error.read().decode()[:300]}")
+            except (urllib.error.URLError, TimeoutError) as error:
+                if tries == 4:
+                    raise SystemExit(f"ElevenLabs did not answer: {error}")
+            time.sleep(3 * 2**tries)
+        times = voiced["alignment"]
+        if "".join(times["characters"]) != text:
+            raise SystemExit(f"the voice timed other words than it was given: {text[:80]}")
+        decode = ["ffmpeg", "-v", "error", "-i", "-", "-ar", str(RATE), "-ac", "1", "-f", "f32le", "-"]
+        audio = np.frombuffer(subprocess.run(decode, input=base64.b64decode(voiced["audio_base64"]), capture_output=True, check=True).stdout, np.float32)
+        KEPT.mkdir(parents=True, exist_ok=True)
+        part = self.file(text).with_suffix(f".{os.getpid()}.npz")
+        np.savez(part, audio=audio, starts=times["character_start_times_seconds"], ends=times["character_end_times_seconds"])
+        part.replace(self.file(text))
+
+    def prepare(self, wanted: list[list[str]]):
+        """Voices every passage that is not kept from before, a few at a time."""
+        missing = [text for text in dict.fromkeys(" ".join(map(say, texts)) for texts in wanted) if not self.file(text).exists()]
+        if missing and not self.draft:
+            with ThreadPoolExecutor(AT_ONCE) as pool:
+                list(pool.map(self.ask, missing))
 
     def speak(self, texts: list[str]):
-        """One sentence, in pieces. Returns the audio, trimmed of silence, and
-        when each piece starts."""
+        """One passage, in pieces. Returns the audio, trimmed of silence, and when
+        each piece starts and ends."""
         spoken = [say(text) for text in texts]
-        key = hashlib.sha256(json.dumps([VOICE, SPEED, spoken]).encode()).hexdigest()[:24]
-        kept = MODELS / "sentences" / f"{key}.npz"  # so only changed sentences are voiced again
-        if kept.exists():
-            saved = np.load(kept)
-            return saved["clip"], saved["starts"].tolist()
-        if not self.kokoro:
+        edges = np.cumsum([0] + [len(text) + 1 for text in spoken])
+        kept = self.file(" ".join(spoken))
+        if not kept.exists():
             self.guessed += 1
-            seconds = lambda pieces: 0.0555 * len(" ".join(pieces))
-            return np.zeros(int(seconds(spoken) * RATE), dtype=np.float32), [seconds(spoken[:n]) if n else 0.0 for n in range(len(spoken))]
-        phonemes = [self.kokoro.tokenizer.phonemize(text, "en-us").strip() for text in spoken]
-        joined = " ".join(phonemes)
-        style = self.kokoro.get_voice_style(VOICE)
-        tokens = self.kokoro.tokenizer.tokenize(joined)
-        known = self.kokoro.tokenizer.known(joined)
-        audio, frames = self.kokoro._infer(tokens, self.kokoro._style_for(style, len(tokens)), SPEED)
-        audio = np.asarray(audio).ravel()
-        edges = np.concatenate([[0], np.cumsum(frames)]) / np.sum(frames) * len(audio) / RATE
-        assert len(edges) == len(known) + 3, (len(edges), len(known), joined)  # a pad on each side
+            return np.zeros(int(edges[-1] * PACE * RATE), dtype=np.float32), (edges[:-1] * PACE).tolist(), (edges[1:] * PACE).tolist()
+        saved = np.load(kept)
+        audio = saved["audio"]
         loud = np.flatnonzero(np.abs(audio) > 0.01)
-        first, last = max(loud[0] / RATE - 0.03, 0), min(loud[-1] / RATE + 0.06, len(audio) / RATE)
-        starts, position = [], 0
-        for piece in phonemes:
-            index = len(self.kokoro.tokenizer.known(joined[:position]))
-            starts.append(max(edges[index + 1] - first, 0))
-            position += len(piece) + 1
+        first, last = max(loud[0] / RATE - 0.04, 0), min(loud[-1] / RATE + 0.08, len(audio) / RATE)
         clip = audio[int(first * RATE) : int(last * RATE)].copy()
-        ramp = int(0.008 * RATE)
+        ramp = int(0.01 * RATE)
         clip[:ramp] *= np.linspace(0, 1, ramp)
         clip[-ramp:] *= np.linspace(1, 0, ramp)
-        kept.parent.mkdir(parents=True, exist_ok=True)
-        np.savez(kept, clip=clip.astype(np.float32), starts=np.array(starts))
-        return clip, starts
+        within = lambda t: float(np.clip(t - first, 0, last - first))
+        return clip, [within(saved["starts"][e]) for e in edges[:-1]], [within(saved["ends"][e - 2]) for e in edges[1:]]
 
 
 def captions_for(texts, starts, start, end):
@@ -292,11 +327,8 @@ def main(folder: Path, draft: bool):
     scenes = read_script(folder / "script.md")
     out = Path(__file__).parent / "build" / folder.name
     out.mkdir(parents=True, exist_ok=True)
-    MODELS.mkdir(parents=True, exist_ok=True)
-    turn = open(MODELS / "voice.lock", "w")  # the voice uses every core, so take turns
-    if not draft:
-        fcntl.flock(turn, fcntl.LOCK_EX)
     voice = Voice(draft)
+    voice.prepare([[value for group in run for kind, value in group if kind == "text"] for scene in scenes for kind, run in passages(scene["parts"]) if kind == "speech"])
     track, now, captions, cues, spans = [], 0.0, [], {}, []
 
     def silence(seconds):
@@ -307,31 +339,33 @@ def main(folder: Path, draft: bool):
     silence(LEAD_IN)
     for scene in scenes:
         begin, cues[scene["id"]] = now, {}
-        for kind, group in sentences(scene["parts"]):
+        for kind, run in passages(scene["parts"]):
             if kind == "pause":
                 cues[scene["id"]]["pause"] = round(now, 3)
-                cues[scene["id"]]["pauseLength"] = group
-                silence(group)
+                cues[scene["id"]]["pauseLength"] = run
+                silence(run)
                 continue
-            texts, waiting = [], []
-            for part, value in group:
-                if part == "cue":
-                    waiting.append((value, len(texts)))
-                else:
-                    texts.append(value)
-            clip, starts = voice.speak(texts)
+            texts, waiting, lines = [], [], []  # lines: where each sentence's pieces are
+            for group in run:
+                begins = len(texts)
+                for part, value in group:
+                    if part == "cue":
+                        waiting.append((value, len(texts)))
+                    else:
+                        texts.append(value)
+                if len(texts) > begins:
+                    lines.append((begins, len(texts)))
+            clip, starts, ends = voice.speak(texts)
             for name, index in waiting:
-                cues[scene["id"]][name] = round(now + starts[index], 3)
-            track.append(clip.astype(np.float32))
-            end = now + len(clip) / RATE
-            captions += captions_for(texts, starts, now, end)
-            now = end
-            silence(SENTENCE_GAP)
+                cues[scene["id"]][name] = round(now + (starts + [len(clip) / RATE])[index], 3)
+            for a, b in lines:
+                captions += captions_for(texts[a:b], [t - starts[a] for t in starts[a:b]], now + starts[a], now + ends[b - 1])
+            track.append(clip)
+            now += len(clip) / RATE
         spans.append([scene["id"], begin, now])
-        silence(SCENE_GAP - SENTENCE_GAP)
+        silence(SCENE_GAP)
     silence(TAIL - SCENE_GAP)
 
-    fcntl.flock(turn, fcntl.LOCK_UN)
     audio = np.concatenate(track)
     if not voice.guessed:
         save(audio, out / "narration.wav")
@@ -355,7 +389,7 @@ def main(folder: Path, draft: bool):
     (folder / "captions.srt").write_text("\n".join(srt))
 
     print(" ".join(f"{name} {start:.0f}s" for name, (start, _) in timing.items()))
-    print(f"total {total / 60:.2f} min, {len(captions)} captions" + (f" (a draft: {voice.guessed} sentences not voiced yet)" if voice.guessed else ""))
+    print(f"total {total / 60:.2f} min, {len(captions)} captions" + (f" (a draft: {voice.guessed} passages not voiced yet)" if voice.guessed else "") + (f", {voice.credits} credits" if voice.credits else ""))
     strange = unsure(" ".join(value for scene in scenes for kind, value in scene["parts"] if kind == "text"))
     if strange:
         print(f"note: the voice may misread {', '.join(strange)}; write it as {{{strange[0]}|how it sounds}}, or add it to narrate.py")

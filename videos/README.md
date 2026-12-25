@@ -21,10 +21,12 @@ python -m venv .venv && .venv/bin/pip install -r videos/requirements.txt
 ```
 
 ```bash
-mkdir -p ~/.cache/cpabear-videos && cd ~/.cache/cpabear-videos && curl -L -o kokoro-timed.onnx https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX-timestamped/resolve/main/onnx/model.onnx && curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin && curl -L -o gsap.min.js https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js
+mkdir -p ~/.cache/cpabear-videos && curl -L -o ~/.cache/cpabear-videos/gsap.min.js https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js
 ```
 
-While you write, build a draft. It guesses how long each sentence takes instead of voicing it, so it needs a few seconds:
+The voice is [ElevenLabs](https://elevenlabs.io/)'s Eleven v4 Turbo, with the voice Lauren from its voice library (`VOICE` and `MODEL` in `narrate.py`). It needs an API key in the `ELEVENLABS_API_KEY` environment variable, on the Creator plan or higher. Never write the key in a file here. Drafts need no key.
+
+While you write, build a draft. It guesses how long each sentence takes instead of voicing it, so it needs a few seconds and costs nothing:
 
 ```bash
 .venv/bin/python videos/narrate.py videos/far/2-7-the-indirect-method --draft
@@ -36,7 +38,7 @@ Once the script and its screens are done, voice it. Leave out `--draft`:
 .venv/bin/python videos/narrate.py videos/far/2-7-the-indirect-method
 ```
 
-This runs on your own machine, with the open Kokoro voice, and then builds the video. It keeps each sentence it has voiced, so a new video takes about two minutes and a second run takes seconds. After a change to the screens alone, build it again without the voice:
+This voices each scene, then builds the video. A video takes about half a minute and 1,500 credits. It keeps the scenes it has voiced (in `~/.cache/cpabear-videos/voiced`), so a second run pays only for scenes whose words have changed: finish the words first. Then listen to it all once, since no check hears a word read wrong. After a change to the screens alone, build it again without the voice:
 
 ```bash
 node videos/build.mjs videos/far/2-7-the-indirect-method --sheet
@@ -64,7 +66,7 @@ node videos/render.mjs 2-7-the-indirect-method
 - **The rules must match the chapter,** and so do its names for things. Work out every number yourself, and check it adds up. When a chapter changes, check its video.
 - **Point out what the exam likes to do** with the topic: the trap, the fact that does not matter, the word that changes the answer.
 
-The shape of most videos, 6 to 9 minutes in all (about 150 words a minute, so 900 to 1,350 words):
+The shape of most videos, 7 to 10 minutes in all (about 130 words a minute, so 900 to 1,300 words):
 
 1. `hook`: the question, then `[title]` for the title card
 2. Four to seven teaching scenes, 30 to 75 seconds each
@@ -97,8 +99,8 @@ journal June 30, Year 1
 Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit the discount for $3,070, [cr2] and credit cash for $20,000.
 ````
 
-- **Details.** `number` is the video's number in `list.json`. `bear` is the picture on the title card (`bear-<name>.webp` in `static/img`; use one that fits the topic). `strip: Contract | Obligations | Price` names steps that stay along the top. `question:` and `links:` (the line under cpabear.com at the end) replace what the list and the chapter give.
-- **Cues.** A word in square brackets, such as `[dr]`, is not spoken. It marks the moment that `@dr` on the screen happens. Put it just before the words it belongs to. Use a name once in a scene. `start`, `end`, and `pause` are taken.
+- **Details.** `number` is the video's number in `list.json`. `bear` is the picture on the title card (`bear-<name>.webp` in `static/img`; use one that fits the topic). `strip: Contract | Obligations | Price` names steps that stay along the top. ` // ` in `title` says where the title card breaks it. `question:` and `links:` (the line under cpabear.com at the end) replace what the list and the chapter give.
+- **Cues.** A word in square brackets, such as `[dr]`, is not spoken. It marks the moment that `@dr` on the screen happens. Put it just before the words it belongs to. Use a name once in a scene. `start`, `end`, and `pause` are taken. `[pause 1.5]` is a silence, in any scene, such as to let the viewer answer first.
 - **Numbers.** Write them as figures: `$1,800`, `$2.5 million`, `90%`, `October 1`, `1/3`. The voice reads them out, and the captions keep the figures. Where it would read something wrong, write `{as written|as spoken}`, such as `{Topic 842|Topic eight forty-two}`. Names it gets wrong everywhere go in `SPOKEN` in `narrate.py`.
 - **Characters.** The rules in [AGENTS.md](../AGENTS.md) hold: no dashes other than hyphens, no arrows, no curly quotes, and three periods in place of the ellipsis character. `×`, `÷`, and `=` are fine on screen, but write them as words in the narration.
 
@@ -136,11 +138,11 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `journal June 30, Year 1` | A journal entry: `- @a Dr Cash \| 500`, `- @b Cr Notes payable \| 500` |
 | `tacct Allowance` | A T account: `- @a left Write-offs \| 300`, `- @b right (total) Ending balance \| 900` |
 | `doc Bank statement ;; December 31` | A paper document, for when the lesson is what a document says: `- @a Balance \| $9,400`, with `(hl@cue)` to mark the line that matters |
-| `stack max=2000 Label` | A bar in parts: `- @a gray 800 $800 ;; Phone`. The number sets its length. `(hatch)` for what is missing. Two stacks with the same `max` compare |
+| `stack max=2000 Label` | A bar in parts, drawn as a row of fine lines with each part's label under it: `- @a gray 800 $800 ;; Phone`. The number sets its length. `(hatch)` for what is missing. `- (mark) @line 1800 90% line` stands a dashed line at a value. Two stacks with the same `max` compare |
 | `columns h=480 $ stacked` | Column chart: `- (legend) green Cash`, then `- @a Year 1 \| 400 \| 200` |
 | `bridge h=460 $` | A running total: `- @a (start) Net income \| 500`, `- @b Depreciation \| +80`, `- @c (total) Cash \| 580`. It fails if it does not add up |
 | `chart h=600 x=0..24 y=0..1800:600 $ xt="0 Day one, 24 Month 24"` | A line chart: `- @a line green 0,720 24,1800 at=4,1500 ;; Revenue`. Also `area`, `dot`, `hline`, and `vline`. Without `at`, a label goes at the end of its line; `at` puts it anywhere clear of the lines |
-| `timeline 0..12` | `- @a 3 March 31 ;; Paid $500` puts an event at 3, `3 ^` above the line. `- @b span green 3..9 Service` is a bar over it. Events take a few words each, and `w=300` sets how wide one is |
+| `timeline 0..12` | `- @a 3 March 31 ;; Paid $500` puts an event at 3, `3 ^` above the line. `- @b span green 3..9 Service` is a bar over it. Events take a few words each, and `w=300`, after the position, sets how wide one is |
 | `blocks 24 ;; Month 1 \| Month 24` | Equal boxes that fill: `- @a green 3` |
 | `flow` | Questions in order: `- @a Is it probable? ;; note \| No > Disclose it`, and a third part names the way on when it is not Yes or No. Last, `- @b (end) Record it` |
 | `tree` | `- @a Investments`, with branches indented two spaces a level |
@@ -148,7 +150,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `answers` | The question's choices, one line each in any order: `- @a $82,125 ;; why it is right or what it missed`. A long choice can end in `...` |
 | `shot file.png` | A picture from the video's folder, with `- @a box 100,200,300,80` or `fill` to point at part of it (pixels of the picture) |
 | `strip 2`, `strip done 2 @cue $1,800` | Moves along the steps at the top, and writes the result of one under its name |
-| `svg h=600` | Anything else, drawn by hand, with `data-at="cue+0.5"` on its parts |
+| `svg h=600` | Anything else, drawn by hand, with `data-at="cue+0.5"` on its parts. Name colors by the kit's variables (`var(--tint)`, `var(--green)`, `var(--text)`, `var(--quiet)`), never by value |
 
 [2.7](far/2-7-the-indirect-method/script.md), [8.4](far/8-4-the-effective-interest-method/script.md), and [10.1](far/10-1-five-steps-of-revenue/script.md) are good ones to start from.
 
@@ -158,4 +160,4 @@ Lines that start with `problem:` have to be fixed: a cue with no match in the na
 
 ## A person's voice
 
-To use a recording in place of the Kokoro voice, read the narration aloud, one scene at a time, and save it as `videos/build/<video>/narration.wav`. The cue times in `timing.json` beside it (in seconds) and the captions then have to be set from the recording. `narrate.py` does not do that yet.
+To use a recording in place of the ElevenLabs voice, read the narration aloud, one scene at a time, and save it as `videos/build/<video>/narration.wav`. The cue times in `timing.json` beside it (in seconds) and the captions then have to be set from the recording. `narrate.py` does not do that yet.
