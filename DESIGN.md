@@ -44,7 +44,7 @@ Light mode is the page on white; dark mode is the page on `#1b1b1d`. Outside the
 | Body text | `#1c1e21` | `#f0f0f0` | Infima's default in light mode; `--ifm-color-content` in dark mode |
 | Links (green) | `#008940` | `#30c162` | `--ifm-color-primary` |
 | Links on a tinted fill | `#007b3a` | `#30c162` | `--cpab-link-on-fill` |
-| Hairline (1px: the Ask AI panel's edge, the slid-out sidebar, the home page's popups) | `#ebedf0` | `#2c2d30` | `--cpab-hairline` |
+| Hairline (1px: the slid-out sidebar, the home page's popups) | `#ebedf0` | `#2c2d30` | `--cpab-hairline` |
 | Highlight (lemon) | `#fef925` | `#f1eb00` | `--cpab-highlight` |
 | Text on a highlight | `#1c1e21` | `#1c1e21` | `--cpab-highlight-text` |
 
@@ -87,7 +87,7 @@ In a multiple-choice question, the fills tint the right and wrong choice rows; t
 
 Text in the link, right, and wrong hues has to be deep in light mode to keep 4.5:1, so it looks duller there than in dark mode. Shapes that carry those hues (underlines, beams, check marks, badges, rails, borders on hover) need only 3:1, so they take brighter accents, close to their dark-mode look. Text and icons on green backgrounds take `--cpab-on-green`, white in both modes; so does an x on the wrong accent, with `--cpab-on-red`. Text on the wrong accent takes `--cpab-on-accent`, a near black in both modes, since white there falls short of 4.5:1. In dark mode the accents are the text colors.
 
-The home page and the book's components use them: the underline under a chapter link (in light mode; dark mode keeps half the link color, since the full accent there is as bright as the text), the active tab's underline, a practice question's label and end lines, its hovered ring, its picked mark, and its explanation bars, the reader settings slider and switches, Ask AI's send button, title icon, and spotlight beams, and the borders of the Mermaid and code block buttons on hover. Text in these hues and focus rings keep the deeper text colors, with one exception on purpose: the current section tab on the practice, flashcards, and blueprint pages (FAR, AUD, ...) is in the link accent, the same green as the line under it, which marks it too.
+The home page and the book's components use them: the underline under a chapter link (in light mode; dark mode keeps half the link color, since the full accent there is as bright as the text), the active tab's underline, a practice question's label and end lines, its hovered ring, its picked mark, and its explanation bars, the reader settings slider and switches, Ask AI's send button, and the borders of the Mermaid and code block buttons on hover. Text in these hues and focus rings keep the deeper text colors, with one exception on purpose: the current section tab on the practice, flashcards, and blueprint pages (FAR, AUD, ...) is in the link accent, the same green as the line under it, which marks it too.
 
 | Role | Light | Dark | Variable |
 |---|---|---|---|
@@ -162,7 +162,19 @@ In dark mode a lemon that dark turns olive, so `meadow` uses a green leaning to 
 
 #### Exam view
 
-The exam view of a practice set or session (`src/components/Exam`) copies the CPA exam's screen, so it stays outside the Glacier palette and looks the same in both color modes. Its colors are the `--exam-*` variables at the top of `exam.css`, and the spreadsheet's others are written out in `spreadsheet/ui/spreadsheet.css`.
+The exam view of a practice set or session (`src/components/Exam`) is light in both color modes and has two looks.
+
+The book's look, the default, takes the palette's light values and a few grays of its own, at the top of `book.css`, so that the question's card stands out from the page:
+
+| Color | Value | Used for |
+|---|---|---|
+| Ink | `#1f2937` | The current question number, Try again and Accept, and the bar's text and icons |
+| Quiet gray | `#6b7280` | "of 40" and the letters and numbers around a response table |
+| Page | `#f1f3f4` | Behind the question card |
+| Hairline | `#e3e6e8` | Under the bar, and over the card and its foot on phones |
+| Lemon | `#fef925` | The number and bookmark of a question with a reminder (the palette's highlight) |
+
+The CPA exam's look copies that exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`. The calculator's keys keep them in both looks, and so does the spreadsheet, whose others are written out in `spreadsheet/ui/spreadsheet.css`.
 
 | Color | Value | Used for |
 |---|---|---|
@@ -172,7 +184,7 @@ The exam view of a practice set or session (`src/components/Exam`) copies the CP
 | Red | `#b94a48` | A wrong response in a simulation's answers |
 | Page | `#ececec` | Behind the question card |
 
-What follows an answer to a multiple-choice question is the exception. The exam has nothing like it, so it looks as it does in the chapters, in the palette's right and wrong colors and Inter, and always with their light values: `custom.css` sets the light palette on `.exam-frame` as well as `:root`. `exam.css` writes out the grays and the tints for code that `src/components/MultipleChoice/styles.module.css` does.
+What follows an answer to a multiple-choice question is the exception. The exam has nothing like it, so it looks as it does in the chapters, in the palette's right and wrong colors and Inter, and always with their light values: `custom.css` sets the light palette on `.exam-screen` as well as `:root`. `exam.css` writes out the grays and the tints for code that `src/components/MultipleChoice/styles.module.css` does.
 
 ### Contrast rules
 
@@ -213,7 +225,7 @@ A few rules of use go with the numbers:
 - `src/pages/brand/index.tsx`: the main colors in both modes, which the brand guidelines (`/brand`) show side by side and copy. Its stylesheet repeats the page and text colors for the light and dark panels, and the link accent for the clear space lines.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
-The other way around, `custom.css` repeats four of the exam view's colors, in the bands it paints before that screen has loaded, and the practice pages' small picture of the exam view (`src/components/Practice/thumbnails.tsx`) repeats several.
+The other way around, `custom.css` repeats the page and hairline colors of the exam view's two looks, and the teal and orange of the CPA exam's, in the bands it paints before that screen has loaded, and the practice pages' small pictures of the exam view (`src/components/Practice/thumbnails.tsx`) repeat several.
 
 ## Logo and wordmark
 
@@ -302,6 +314,6 @@ The full-color bears are generated images: on the home page, the hero's two rows
 | [Inter](https://rsms.me/inter/) | Headings and interface text on the website |
 | [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs and search excerpts |
 | [Archivo](https://fonts.google.com/specimen/Archivo) | The wordmark, at the normal width, and in Archivo Expanded, the six exam sections' codes (FAR, AUD, REG, BAR, ISC, and TCP), wherever they stand on their own. Nothing else |
-| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: its controls, and its spreadsheet's cells |
+| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: the calculator, the spreadsheet and its cells, and the controls of the CPA exam's look |
 
-Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. The exam view follows the CPA exam's screen instead. All of the typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.
+Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. The exam view in the CPA exam's look follows that screen instead. All of the typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.

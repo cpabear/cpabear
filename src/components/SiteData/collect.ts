@@ -196,7 +196,11 @@ function noteSettings(): void {
     askSide: chosenAskSide(),
     askWidth: savedAskWidth(),
     textSize: Math.round(scale * 100),
-    colorMode: root.getAttribute("data-theme") === "dark" ? "dark" : "light",
+    // The exam view is light for everyone (Exam/useLightMode.ts).
+    colorMode:
+      (root.getAttribute("data-reader-theme") ?? root.getAttribute("data-theme")) === "dark"
+        ? "dark"
+        : "light",
     windowWidth: Math.round(window.innerWidth / 100) * 100,
   };
   const now = JSON.stringify(data);

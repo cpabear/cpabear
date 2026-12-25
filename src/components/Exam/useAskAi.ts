@@ -4,7 +4,7 @@ import { isCalculationChoices } from "@site/src/components/AskAI/presets";
 import type { ReaderWork } from "@site/src/components/AskAI/protocol";
 import { setAskScreen } from "@site/src/components/AskAI/screen";
 import { type QuestionAttachment, onLeaveToSignIn } from "@site/src/components/AskAI/store";
-import { keepWork, takeWork } from "@site/src/components/Practice/keptWork";
+import { keepWork, useKeptWork } from "@site/src/components/Practice/keptWork";
 import { textOf } from "@site/src/components/Practice/textbook";
 import type { SessionState } from "./session";
 import type { Exam, Question } from "./types";
@@ -18,8 +18,8 @@ interface KeptTest {
 const PIECE = "exam";
 
 /** The test the reader left to sign in to Ask AI, once they are back on it. */
-export function takeTest(exam: Exam): KeptTest | null {
-  const kept = takeWork<KeptTest>(PIECE);
+export function useKeptTest(exam: Exam): KeptTest | null {
+  const kept = useKeptWork<KeptTest>(PIECE);
   return kept && exam.items[kept.session.itemIndex] ? kept : null;
 }
 

@@ -18,8 +18,8 @@ import { getAskState, onLeaveToSignIn } from "@site/src/components/AskAI/store";
 import { durationOf } from "@site/src/components/Exam/types";
 import { examSection } from "@site/src/components/sections";
 import { indexes } from "./data";
-import { useExamScreen } from "./examScreen";
-import { keepWork, takeWork } from "./keptWork";
+import { useExamScreen, useSwitchView } from "./examScreen";
+import { keepWork, useKeptWork } from "./keptWork";
 import { useQuestionStore } from "./questionStore";
 import { usePracticeRecord } from "./record";
 import {
@@ -32,7 +32,7 @@ import {
   type SessionItem,
 } from "./session";
 import SessionBook from "./SessionBook";
-import { setPracticeView, showExam, usePracticeView } from "./settings";
+import { showExam, usePracticeView } from "./settings";
 import styles from "./pages.module.css";
 
 /** The exam's screen loads with the first test the reader opens in it. */
@@ -124,8 +124,9 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
 
   /** The question the page goes to: the one its address names, or coming back
    *  from the exam view, or from signing in to Ask AI. */
+  const keptPlace = useKeptWork<string>("place");
   const [target, setTarget] = useState(
-    () => takeWork<string>("place") ?? readPlace(window.location.hash.slice(1)),
+    () => keptPlace ?? readPlace(window.location.hash.slice(1)),
   );
   const place = useRef(target);
   const record = usePracticeRecord(session.url, total, () => place.current);
@@ -146,6 +147,7 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
     hasTest: exam !== null,
     showQuestion: setTarget,
   });
+  const switchView = useSwitchView();
   const { onQuestionChange: remember } = screen;
   const onQuestionChange = useCallback(
     (id: string) => {
@@ -205,7 +207,7 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
                 startAt={place.current ?? undefined}
                 onQuestionChange={onQuestionChange}
                 onResult={record}
-                onSwitchView={() => setPracticeView("book")}
+                onSwitchView={() => switchView("book")}
                 onClose={() => history.push(examSection(sessionExam(session)).practice)}
               />
             </Suspense>,

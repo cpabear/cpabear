@@ -101,6 +101,7 @@
 .viewAbout {
   color: var(--pick-quiet);
   font-size: 0.8125rem;
+  text-wrap: balance;
 }
 
 /* The study view's picture, in the book's colors. */
@@ -311,6 +312,7 @@
   margin: 1.5rem 0 0;
   color: var(--pick-quiet);
   font-size: 0.8125rem;
+  line-height: 1.6;
 }
 
 /* A session in the study view: one column as wide as a chapter's text. */

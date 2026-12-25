@@ -33,6 +33,12 @@ export function setAskScreen(next: AskScreen | null): void {
   window.dispatchEvent(new Event("ask-ai-view"));
 }
 
+/** Calls back whenever the screen changes. */
+export function onAskScreen(listener: () => void): () => void {
+  listeners.add(listener);
+  return () => listeners.delete(listener);
+}
+
 export function getAskScreen(): AskScreen | null {
   return screen;
 }
@@ -40,10 +46,7 @@ export function getAskScreen(): AskScreen | null {
 /** Which kind of screen is up, or null on a page of the book. */
 export function useAskScreenKind(): AskScreen["kind"] | null {
   return useSyncExternalStore(
-    (listener) => {
-      listeners.add(listener);
-      return () => listeners.delete(listener);
-    },
+    onAskScreen,
     () => screen?.kind ?? null,
     () => null,
   );

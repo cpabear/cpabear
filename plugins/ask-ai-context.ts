@@ -9,7 +9,6 @@ import type {
 } from "../src/components/AskAI/protocol";
 import { questionShard } from "../src/components/AskAI/protocol";
 import { FLASHCARD_PRESETS, PRESETS, SIMULATION_PRESETS } from "../src/components/AskAI/presets";
-import { outlineOf } from "../src/components/AskAI/reading";
 import { cardChapter } from "../src/components/Flashcards/address";
 import {
   parseSavedId,
@@ -38,10 +37,6 @@ import {
 // - ask-ai-context/pages/<uid>.json: the chapter's title, exam section, part,
 //   and every section's own text (from its heading to the next heading of any
 //   level), with its level, parent, and the hash refs.json gives it.
-// - ask-ai-context/outlines/<uid>.json: the chapter's outline, each section's
-//   level, parent, and the length of its text, without the text. The
-//   spotlight (src/components/AskAI/spotlight.ts) reads it in the browser to
-//   show which sections fit in what Ask AI sends (reading.ts).
 // - ask-ai-context/meta.json: the book version the files belong to.
 // - ask-ai-context/questions/<kind>-<exam>-<hundred>.json: every question by
 //   ID, with its text, a hundred IDs to a file. A multiple-choice question is split into its stem,
@@ -283,7 +278,6 @@ export function questionText(
 export function writeAskAiContext(outDir: string, context: AskAiContext): void {
   const dir = path.join(outDir, ASK_AI_DIR);
   mkdirSync(path.join(dir, "pages"), { recursive: true });
-  mkdirSync(path.join(dir, "outlines"), { recursive: true });
   mkdirSync(path.join(dir, "questions"), { recursive: true });
 
   const paths: Record<string, string> = { ...context.aliases };
@@ -292,10 +286,6 @@ export function writeAskAiContext(outDir: string, context: AskAiContext): void {
     writeFileSync(
       path.join(dir, "pages", `${page.uid}.json`),
       JSON.stringify(page),
-    );
-    writeFileSync(
-      path.join(dir, "outlines", `${page.uid}.json`),
-      JSON.stringify(outlineOf(page)),
     );
   }
   writeFileSync(path.join(dir, "paths.json"), JSON.stringify(paths));

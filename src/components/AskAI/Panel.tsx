@@ -250,7 +250,7 @@ function Resizer(): React.JSX.Element {
     return () => window.removeEventListener("resize", measure);
   }, []);
 
-  // The spotlight's bar and the folded sidebar follow the panel's edge.
+  // The folded sidebar follows the panel's edge.
   const changed = () => {
     window.dispatchEvent(new Event("ask-ai-view"));
     measure();
@@ -627,8 +627,7 @@ function nameOf({ kind, label }: QuestionAttachment): string {
 }
 
 /** The presets for a question: multiple-choice questions, simulations, and
- *  flashcards have them. A flashcard's depend on whether the reader has turned
- *  it over. */
+ *  flashcards have them. */
 function presetsOf(question: QuestionAttachment | null): AnyPreset[] {
   switch (question?.kind) {
     case "multiple-choice":
@@ -636,10 +635,7 @@ function presetsOf(question: QuestionAttachment | null): AnyPreset[] {
     case "simulation":
       return SIMULATION_PRESETS;
     case "flashcard":
-      return flashcardPresets({
-        turned: workOn(question.id).answerShown ?? false,
-        calculation: question.calculation ?? false,
-      });
+      return flashcardPresets(question.calculation ?? false);
     default:
       return [];
   }
@@ -820,7 +816,7 @@ type Reading = {
   id: string | null;
   label: string;
   /** On a flashcard, whether it is turned over, so that the panel follows it:
-   *  its presets depend on it. */
+   *  what it says over the suggested questions depends on it. */
   turned?: boolean;
 };
 
@@ -897,7 +893,7 @@ function Conversation({
   const presets =
     target && state.quotes.length === 0 ? presetsOf(target).slice(0, FIRST_PRESETS) : [];
 
-  // A card's come with its answer, once the reader turns it over.
+  // On a card that is face up, a line says that their answers give it away.
   const faceUp = target?.kind === "flashcard" && !workOn(target.id).answerShown;
 
   // The view stays at the end until the reader scrolls up, and returns to it
@@ -906,6 +902,7 @@ function Conversation({
   // such as the suggested questions under a finished answer, and that gap
   // is not the reader's doing.
   const lastTop = useRef(0);
+  const shown = useRef(state.chat);
   const onScroll = () => {
     const el = scrollRef.current;
     if (!el) return;
@@ -937,11 +934,15 @@ function Conversation({
   // view at the bottom only if the reader has not scrolled up to read.
   const last = state.messages[count - 1];
   useLayoutEffect(() => {
+    // Another question's chat, which has nothing to do with where the reader
+    // was in the last one.
+    if (shown.current !== state.chat && scrollRef.current) scrollRef.current.scrollTop = 0;
+    shown.current = state.chat;
     stick.current = count > 0;
-  }, [count]);
+  }, [count, state.chat]);
   useLayoutEffect(() => {
     if (stick.current) toEnd();
-  }, [toEnd, count, last?.role === "assistant" ? last.text : null, state.notice]);
+  }, [toEnd, count, state.chat, last?.role === "assistant" ? last.text : null, state.notice]);
   // Anything else that makes the conversation taller while the reader is at
   // its end keeps the end in view too: the buttons under a finished answer,
   // the suggested questions after it, and math or a table that lays out late.
@@ -963,12 +964,7 @@ function Conversation({
         {count === 0 ? (
           <div className={styles.intro}>
             <p className={styles.lead}>
-              {faceUp ? (
-                <>
-                  Turn the card over for questions to ask about it
-                  {guest ? "." : ", or type your own."}
-                </>
-              ) : !guest && screen ? (
+              {!guest && screen ? (
                 <>
                   Ask about the {screen === "exam" ? "question" : "card"} on your
                   screen, or anything else in the book.
@@ -999,6 +995,9 @@ function Conversation({
                   questions without an account.
                 </>
               )}
+              {faceUp ? (
+                <> Answers to the questions below give away the back of the card.</>
+              ) : null}
             </p>
             {target ? (
               <Suggestions

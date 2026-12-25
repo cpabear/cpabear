@@ -43,6 +43,8 @@ export function ItemPager({ items, itemIndex, isAttempted, hasReminder, onGoTo }
           const classes = ["exam-pager__link"];
           if (current) classes.push("exam-pager__link--current");
           if (attempted) classes.push("exam-pager__link--attempted");
+          // The book's look lights the number up instead of showing the flag.
+          if (reminder) classes.push("exam-pager__link--flagged");
           return (
             <li key={id} className="exam-pager__item">
               <button

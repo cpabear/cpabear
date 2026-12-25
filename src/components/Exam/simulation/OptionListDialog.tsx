@@ -69,8 +69,12 @@ export function OptionListDialog({
       <div className="exam-optionlist__titlebar" {...drag}>
         <span id={`${name}-title`}>Select an option below</span>
       </div>
-      <fieldset className="exam-optionlist__options">
-        <legend className="exam-sr-only">Options</legend>
+      {/* Not a fieldset, which browsers do not scroll when the options are taller than the screen. */}
+      <div
+        role="radiogroup"
+        aria-labelledby={`${name}-title`}
+        className="exam-optionlist__options"
+      >
         {options.map((option, i) => (
           <label key={i} className="exam-optionlist__option">
             <input
@@ -82,7 +86,7 @@ export function OptionListDialog({
             <span>{option}</span>
           </label>
         ))}
-      </fieldset>
+      </div>
       <ControlActions
         size="large"
         canReset={saved !== undefined}

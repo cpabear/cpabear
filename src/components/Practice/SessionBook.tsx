@@ -8,7 +8,7 @@ import { examSection } from "@site/src/components/sections";
 import type { SessionQuestion } from "./questionStore";
 import { sessionExam, type PracticeChapter, type Session, type SessionItem } from "./session";
 import Simulation from "./Simulation";
-import ViewSwitch from "./ViewSwitch";
+import { StudyViewSwitch } from "./ViewSwitch";
 import styles from "./pages.module.css";
 
 /** Questions added to the page at a time, as the reader nears its end. */
@@ -116,7 +116,7 @@ export default function SessionBook({
     <article>
       <div className="theme-doc-markdown markdown">
         <h1>{withCodes(session.title)}</h1>
-        <ViewSwitch testOpened={testOpened} />
+        <StudyViewSwitch testOpened={testOpened} />
         <p>
           {kinds.join(" and ")}
           {random ? ", in random order" : null}.{" "}

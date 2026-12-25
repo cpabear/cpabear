@@ -193,12 +193,13 @@
   font-size: 0.9rem;
 }
 
-/* One section per setting, divided by a hairline */
+/* One section per setting, divided by a hairline here, though not in the exam
+   view's settings */
 .section {
   padding: 0.75rem 0;
 }
 
-.section + .section {
+.list > .section + .section {
   border-top: 1px solid var(--ifm-color-emphasis-200);
 }
 

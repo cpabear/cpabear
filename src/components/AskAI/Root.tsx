@@ -7,6 +7,7 @@ import { noteAskOpened } from "@site/src/components/SiteData/collect";
 import Launcher from "./Launcher";
 import CornerToggle from "./Toggle";
 import { watchQuestions } from "./page";
+import { useIsExam } from "./screen";
 import { applySavedAskSide, fixAskSide } from "./side";
 import { applySavedAskWidth } from "./width";
 import {
@@ -21,8 +22,6 @@ import {
 // and the chat) loads the first time the reader opens it.
 
 const Panel = lazy(() => import("./Panel"));
-// What Ask AI reads, shown on the chapter while the panel is open.
-const Spotlight = lazy(() => import("./Spotlight"));
 
 /** Pages that stand alone, with no Ask AI: sign-in and its siblings. */
 const AUTH_PAGES = ["/sign-in", "/sign-up", "/forgot-password", "/reset-password"];
@@ -63,9 +62,10 @@ export default function AskAIRoot(): React.JSX.Element | null {
     return () => window.removeEventListener(ASK_AI_FLAG.event, onChange);
   }, []);
 
-  // The flashcards have their Ask AI button at the right, and the panel opens
-  // there.
-  useEffect(() => fixAskSide(onFlashcards), [onFlashcards]);
+  // The exam view and the flashcards have their Ask AI button at the right,
+  // and the panel opens there.
+  const fixedSide = useIsExam() || onFlashcards;
+  useEffect(() => fixAskSide(fixedSide), [fixedSide]);
 
   // Moving from chapter to chapter keeps the panel open and the chat going,
   // since the chat is often about where the reader goes next (an answer's
@@ -107,7 +107,6 @@ export default function AskAIRoot(): React.JSX.Element | null {
       {loaded ? (
         <Suspense fallback={null}>
           <Panel />
-          <Spotlight />
         </Suspense>
       ) : null}
     </>

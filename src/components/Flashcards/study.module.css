@@ -19,7 +19,10 @@
   --fc-small: calc(1rem * var(--cpab-text-scale));
   --fc-quiet: var(--ifm-color-emphasis-700);
   --fc-wash: color-mix(in srgb, var(--ifm-font-color-base) 5%, transparent);
-  --fc-corner: color-mix(in srgb, var(--ifm-font-color-base) 4%, transparent);
+  /* The sheet under a card that the mouse is over. */
+  --fc-sheet: var(--ifm-background-color);
+  --fc-sheet-edge: color-mix(in srgb, var(--ifm-font-color-base) 4.5%, transparent);
+  --fc-sheet-shadow: 0 8px 28px rgb(0 0 0 / 0.04);
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   width: 100%;
@@ -29,6 +32,8 @@
 
 :global([data-theme="dark"]) .page {
   --fc-quiet: var(--ifm-color-gray-600);
+  --fc-sheet: color-mix(in srgb, #fff 2.5%, var(--ifm-background-color));
+  --fc-sheet-shadow: 0 10px 30px rgb(0 0 0 / 0.26);
 }
 
 .page[data-sidebar] {
@@ -319,9 +324,8 @@
 }
 
 /* The card turns like a sheet of paper, always the same way (--turns counts
-   the times). Lifted, it has begun to: its right edge comes up toward the
-   reader, and a very soft shade in the two corners there gives the sheet
-   away. */
+   the times). Lifted, it has begun to: a sheet with a faint edge and shadow
+   shows under the text, and its right edge comes up toward the reader. */
 /* The column keeps the card's width, so wide content, such as a journal entry
    on a phone, wraps or scrolls inside the card rather than widening it. */
 .flipper {
@@ -363,10 +367,9 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  border-radius: 0.5rem;
-  background:
-    radial-gradient(circle at top right, var(--fc-corner), transparent 7.5rem),
-    radial-gradient(circle at bottom right, var(--fc-corner), transparent 7.5rem);
+  border-radius: 0.75rem;
+  background: var(--fc-sheet);
+  box-shadow: 0 0 0 1px var(--fc-sheet-edge), var(--fc-sheet-shadow);
   content: "";
   opacity: 0;
   transition: opacity 350ms;

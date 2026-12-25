@@ -22,11 +22,27 @@ export interface Viewport {
   height: number;
 }
 
-/** The simulation column ends here. */
-export const PANE_WIDTH = 997;
-/** The header ribbon and the toolbar end here. */
-export const WORKSPACE_TOP = 115;
-/** From there to under the exhibits bar, when its links take two rows. */
+/** The task's place in the exam's room, which depends on the look. */
+export interface Pane {
+  /** Its column ends here. */
+  right: number;
+  /** The workspace beside it starts here. */
+  top: number;
+  /** Kept between tiled windows. */
+  gap: number;
+  /** Kept clear under a window that lies over the task. */
+  foot: number;
+}
+
+/** Kept clear under a window beside the task, as under the task itself. */
+const BOTTOM_MARGIN = 10;
+
+/** In the CPA exam's look, under the header ribbon and the toolbar. */
+export const EXAM_PANE: Pane = { right: 997, top: 115, gap: 0, foot: BOTTOM_MARGIN };
+/** In the book's look, whose bar is outside the exam's room, and whose card has
+ *  Previous, Next, and Start over at its foot (book.css). */
+export const BOOK_PANE: Pane = { right: 1004, top: 12, gap: 8, foot: 66 };
+/** From the workspace's top to under the exhibits bar, when its links take two rows. */
 const EXHIBITS_BAR = 197;
 
 const GAP = 8;
@@ -34,24 +50,30 @@ const EDGE = 7;
 const WINDOW_WIDTH = 820;
 /** A window with no set height grows with its contents to this and no further. */
 export const WINDOW_MAX_HEIGHT = 700;
-/** Kept clear under a window, as under the task itself. */
-export const BOTTOM_MARGIN = 10;
 const CASCADE_STEP = 35;
 export const MIN_WINDOW_WIDTH = 300;
 export const MIN_WINDOW_HEIGHT = 150;
+
+/** The width a window has beside the task, or null where that is too little. */
+function besideWidth(viewport: Viewport, pane: Pane): number | null {
+  const width = viewport.width - (pane.right + GAP) - EDGE;
+  return width >= MIN_WINDOW_WIDTH * 1.5 ? width : null;
+}
+
+/** The room kept clear under the exhibits' windows. */
+export const bottomMargin = (viewport: Viewport, pane = EXAM_PANE): number =>
+  besideWidth(viewport, pane) === null ? pane.foot : BOTTOM_MARGIN;
 
 /**
  * The part of the screen exhibits open in and tile into: what lies beside the
  * task. On a screen with too little there, it is the lower right of the screen
  * instead, a window wide: over the task, but under the links to the exhibits.
  */
-export function workspace(viewport: Viewport): Box {
-  const left = PANE_WIDTH + GAP;
-  const width = viewport.width - left - EDGE;
-  const beside = width >= MIN_WINDOW_WIDTH * 1.5;
-  const top = beside ? WORKSPACE_TOP : WORKSPACE_TOP + EXHIBITS_BAR;
-  const height = Math.max(viewport.height - top - BOTTOM_MARGIN, MIN_WINDOW_HEIGHT);
-  if (beside) return { left, top, width, height };
+export function workspace(viewport: Viewport, pane = EXAM_PANE): Box {
+  const width = besideWidth(viewport, pane);
+  const top = width === null ? pane.top + EXHIBITS_BAR : pane.top;
+  const height = Math.max(viewport.height - top - bottomMargin(viewport, pane), MIN_WINDOW_HEIGHT);
+  if (width !== null) return { left: pane.right + GAP, top, width, height };
   const over = Math.max(Math.min(WINDOW_WIDTH, viewport.width - GAP - EDGE), MIN_WINDOW_WIDTH);
   return { left: Math.max(viewport.width - EDGE - over, GAP), top, width: over, height };
 }
@@ -61,8 +83,8 @@ export function workspace(viewport: Viewport): Box {
  * of the one before, starting again from the corner when the screen runs out.
  * A window is no wider than the workspace, so the first never hides the task.
  */
-export function cascadeRect(index: number, viewport: Viewport): Rect {
-  const area = workspace(viewport);
+export function cascadeRect(index: number, viewport: Viewport, pane = EXAM_PANE): Rect {
+  const area = workspace(viewport, pane);
   const width = Math.min(WINDOW_WIDTH, area.width);
   const room = Math.max(
     1,
@@ -87,19 +109,20 @@ export function cascadeRect(index: number, viewport: Viewport): Rect {
  * window under it stretches down to the bottom. Three windows are two side by
  * side with the first of them over the third, and the second at full height.
  */
-export function tileRects(count: number, viewport: Viewport): Box[] {
+export function tileRects(count: number, viewport: Viewport, pane = EXAM_PANE): Box[] {
   if (count <= 0) return [];
-  const area = workspace(viewport);
+  const area = workspace(viewport, pane);
   const columns = Math.ceil(Math.sqrt(count));
   const rows = Math.ceil(count / columns);
-  const width = area.width / columns;
-  const height = Math.round(area.height / rows);
+  const { gap } = pane;
+  const width = (area.width - gap * (columns - 1)) / columns;
+  const height = Math.round((area.height - gap * (rows - 1)) / rows);
   return Array.from({ length: count }, (_, i) => {
     const row = Math.floor(i / columns);
-    const top = area.top + row * height;
+    const top = area.top + row * (height + gap);
     const below = i + columns < count;
     return {
-      left: area.left + (i % columns) * width,
+      left: area.left + (i % columns) * (width + gap),
       top,
       width,
       height: below || row === rows - 1 ? height : area.top + area.height - top,
