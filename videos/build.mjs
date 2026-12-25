@@ -484,7 +484,8 @@ const BLOCKS = {
     const spans = items.filter((i) => /^span\b/.test(i.rest));
     const rows = Math.max(0, ...spans.map((s) => Number(options(s.rest)[0].row ?? 1)));
     const bar = 76;
-    const axis = lines.up + rows * (bar + 10) + 26;
+    const clear = 32; // from a label above the axis to the bands, or to the axis
+    const axis = lines.up + rows * (bar + 10) + (lines.up ? clear : 16) + 10;
     const times = step(items, t + 0.5, 0.25);
     let html = `<div class="axis" style="top:${axis}px"${fx(t, "grow", 0.8)}></div>`;
     items.forEach((item, n) => {
@@ -506,7 +507,7 @@ const BLOCKS = {
       const left = Math.min(Math.max(x - w / 2, 0), width - w);
       const align = left === 0 && x < w / 2 - 20 ? "left" : left === width - w && x > left + w / 2 + 20 ? "right" : "center";
       html += `<div class="tick" style="left:${px(x - 2.5)};top:${axis - 13}px;height:31px"${fx(times[n], "fade")}></div>`;
-      html += `<div class="ev" style="left:${px(left)};width:${w}px;text-align:${align};${m[2] ? `bottom:${lines.down + 41 + rows * (bar + 10) + 16}px` : `top:${axis + 38}px`}"${fx(times[n])}>${pair(body, { time: times[n] })}</div>`;
+      html += `<div class="ev" style="left:${px(left)};width:${w}px;text-align:${align};${m[2] ? `bottom:${lines.down + 41 + rows * (bar + 10) + clear}px` : `top:${axis + 38}px`}"${fx(times[n])}>${pair(body, { time: times[n] })}</div>`;
     });
     return `<div class="tl" style="height:${axis + 41 + lines.down}px;width:${px(width)}">${html}</div>`;
   },

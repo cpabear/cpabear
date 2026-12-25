@@ -117,7 +117,7 @@ Back to our certificate, and the covenant that Bear broke. In this agreement, th
 # The waiver has to last more than a year
 timeline 0..18 w=330
 - 0 December 31, Year 1 ;; Balance sheet date
-- @issue 3 ^ March 31 ;; Statements issued
+- @issue 3 ^ Issued March 31
 - 12 December 31, Year 2 ;; One year later
 - @short span gray row=1 0..10 Until October 31: too short
 - @long span green row=2 0..18 Until June 30, Year 3: long enough
