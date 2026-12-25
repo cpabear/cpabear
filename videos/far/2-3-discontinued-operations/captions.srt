@@ -1,0 +1,695 @@
+1
+00:00:00,600 --> 00:00:03,769
+Koala Inc. sells tea in grocery stores.
+
+2
+00:00:03,769 --> 00:00:07,929
+In Year 1, it earned $240,000.
+
+3
+00:00:07,929 --> 00:00:12,409
+In Year 2, it earned $195,000.
+
+4
+00:00:12,409 --> 00:00:14,969
+So is the business getting worse?
+
+5
+00:00:14,969 --> 00:00:16,889
+The tea is selling fine.
+
+6
+00:00:16,889 --> 00:00:21,609
+But Koala also has a chain of
+cafes, and they lose money.
+
+7
+00:00:21,609 --> 00:00:24,249
+In October, it put them up for sale.
+
+8
+00:00:24,249 --> 00:00:27,379
+If you want to know what
+Koala will earn next year,
+
+9
+00:00:27,379 --> 00:00:30,729
+you need to see the tea
+business without the cafes.
+
+10
+00:00:30,729 --> 00:00:34,162
+In this video, we'll split
+Koala's income statement in two,
+
+11
+00:00:34,162 --> 00:00:37,709
+and by the end, you'll be
+able to answer that question.
+
+12
+00:00:38,409 --> 00:00:40,510
+You can't call something a discontinued
+
+13
+00:00:40,510 --> 00:00:42,727
+operation just because it's losing money.
+
+14
+00:00:42,727 --> 00:00:44,775
+Three questions decide it.
+
+15
+00:00:44,775 --> 00:00:47,131
+First, is it a component?
+
+16
+00:00:47,131 --> 00:00:51,660
+That means you can clearly tell its
+operations and its cash flows apart
+
+17
+00:00:51,660 --> 00:00:53,541
+from the rest of the company.
+
+18
+00:00:53,541 --> 00:00:58,775
+Second, is getting rid of it a
+strategic shift, with a major effect?
+
+19
+00:00:58,775 --> 00:01:02,455
+Think of a whole line of
+business, or a whole region.
+
+20
+00:01:02,455 --> 00:01:06,112
+And third, by the end of
+the year, has it been sold,
+
+21
+00:01:06,112 --> 00:01:09,175
+or does it meet the
+tests for held for sale?
+
+22
+00:01:09,175 --> 00:01:13,348
+There are six of those, and they're
+in the unit on fixed assets.
+
+23
+00:01:13,348 --> 00:01:16,455
+Three yeses, and it gets
+reported separately.
+
+24
+00:01:16,455 --> 00:01:17,735
+So try a few.
+
+25
+00:01:17,735 --> 00:01:21,095
+Koala closes 3 of its 60 cafes.
+
+26
+00:01:21,095 --> 00:01:23,175
+That happens all the time.
+
+27
+00:01:23,175 --> 00:01:24,775
+No strategic shift.
+
+28
+00:01:24,775 --> 00:01:27,015
+It sells its head office building.
+
+29
+00:01:27,015 --> 00:01:29,975
+A building is an asset, not a business.
+
+30
+00:01:29,975 --> 00:01:32,455
+It sells every cafe it has.
+
+31
+00:01:32,455 --> 00:01:37,403
+That's a whole line of
+business, so the answer is yes.
+
+32
+00:01:38,103 --> 00:01:42,311
+The third question has a trap
+in it, so look at the dates.
+
+33
+00:01:42,311 --> 00:01:46,951
+Koala's cafes met the
+held-for-sale tests on October 1.
+
+34
+00:01:46,951 --> 00:01:48,445
+That's before year-end,
+
+35
+00:01:48,445 --> 00:01:52,243
+so they're discontinued operations
+in the Year 2 statements,
+
+36
+00:01:52,243 --> 00:01:54,951
+even though they haven't been sold yet.
+
+37
+00:01:54,951 --> 00:01:57,751
+Those statements come out on March 15.
+
+38
+00:01:58,071 --> 00:02:02,391
+Now, what if the cafes had
+met the tests on February 10?
+
+39
+00:02:02,391 --> 00:02:06,391
+That's after year-end, but before
+the statements are issued.
+
+40
+00:02:06,391 --> 00:02:09,591
+Then for Year 2, nothing gets split off.
+
+41
+00:02:09,591 --> 00:02:12,227
+The cafes stay in continuing operations,
+
+42
+00:02:12,227 --> 00:02:15,271
+and a note describes
+the plan to sell them.
+
+43
+00:02:15,271 --> 00:02:19,069
+What counts is how things stood
+on the last day of the year.
+
+44
+00:02:19,769 --> 00:02:22,760
+The discontinued part has two pieces.
+
+45
+00:02:22,760 --> 00:02:27,393
+The first is what the cafes
+earned or lost during the year,
+
+46
+00:02:27,393 --> 00:02:29,800
+and three costs need care.
+
+47
+00:02:29,960 --> 00:02:31,960
+One is depreciation.
+
+48
+00:02:31,960 --> 00:02:35,080
+It stops on the day the
+cafes are held for sale.
+
+49
+00:02:35,080 --> 00:02:40,467
+They normally have $48,000 a year,
+but Koala records only nine months,
+
+50
+00:02:40,467 --> 00:02:42,680
+January through September.
+
+51
+00:02:42,680 --> 00:02:45,080
+That's $36,000.
+
+52
+00:02:45,080 --> 00:02:48,440
+The interest on what the
+cafes owe keeps going.
+
+53
+00:02:48,600 --> 00:02:50,440
+Now put the pieces together.
+
+54
+00:02:50,440 --> 00:02:56,920
+The cafes brought in $500,000,
+and spent $510,000 to run.
+
+55
+00:02:56,920 --> 00:03:01,160
+Nine months of depreciation, $36,000.
+
+56
+00:03:01,160 --> 00:03:02,920
+Second, interest.
+
+57
+00:03:02,920 --> 00:03:06,246
+This loan has to be paid back
+when the cafes are sold,
+
+58
+00:03:06,246 --> 00:03:08,360
+so its interest goes with them.
+
+59
+00:03:08,360 --> 00:03:11,480
+The same is true of a loan
+that the buyer will take over.
+
+60
+00:03:11,480 --> 00:03:14,280
+That's a loss of $60,000.
+
+61
+00:03:14,280 --> 00:03:16,840
+And third, head office costs.
+
+62
+00:03:16,840 --> 00:03:21,240
+Koala has always charged the
+cafes $25,000 for those.
+
+63
+00:03:21,240 --> 00:03:22,280
+Leave it out.
+
+64
+00:03:22,280 --> 00:03:25,559
+Selling the cafes won't make
+the head office any cheaper,
+
+65
+00:03:25,559 --> 00:03:27,767
+so that cost stays with the tea.
+
+66
+00:03:28,467 --> 00:03:31,222
+The second piece is the write-down.
+
+67
+00:03:31,222 --> 00:03:36,066
+Something that's held for sale is
+carried at the lower of two numbers:
+
+68
+00:03:36,066 --> 00:03:40,422
+its carrying amount, or its
+fair value less costs to sell.
+
+69
+00:03:40,582 --> 00:03:44,622
+Koala's cafes are carried at $700,000.
+
+70
+00:03:44,622 --> 00:03:48,902
+A buyer would probably pay $640,000.
+
+71
+00:03:48,902 --> 00:03:53,102
+But it'll cost Koala about
+$20,000 to sell them.
+
+72
+00:03:53,102 --> 00:03:59,942
+So Koala can expect to keep
+$620,000, not $640,000.
+
+73
+00:03:59,942 --> 00:04:03,742
+The rest is a loss, $80,000.
+
+74
+00:04:03,742 --> 00:04:06,278
+Forgetting the costs to sell is one of the
+
+75
+00:04:06,278 --> 00:04:08,422
+most common mistakes on this topic.
+
+76
+00:04:08,422 --> 00:04:09,862
+Here's the entry.
+
+77
+00:04:09,862 --> 00:04:13,822
+Debit an impairment loss,
+in discontinued operations,
+
+78
+00:04:13,822 --> 00:04:16,822
+and credit the net assets of the cafes.
+
+79
+00:04:16,822 --> 00:04:18,919
+If the cafes had already been sold,
+
+80
+00:04:18,919 --> 00:04:22,290
+the gain or loss on the
+sale would take this place.
+
+81
+00:04:22,990 --> 00:04:24,510
+Now the tax.
+
+82
+00:04:24,750 --> 00:04:30,990
+Everything in this section is reported
+net of tax, at Koala's 25% rate.
+
+83
+00:04:30,990 --> 00:04:36,830
+The $60,000 operating loss
+saves Koala $15,000 of tax,
+
+84
+00:04:36,830 --> 00:04:40,870
+so it costs $45,000 after tax.
+
+85
+00:04:40,870 --> 00:04:47,550
+The $80,000 write-down saves
+$20,000, and that leaves $60,000.
+
+86
+00:04:47,550 --> 00:04:54,510
+Together, that's $140,000
+before tax, and $105,000 after.
+
+87
+00:04:54,990 --> 00:04:56,510
+Why bother?
+
+88
+00:04:56,510 --> 00:05:00,880
+Because if the tax savings from the
+cafes were mixed in with the regular
+
+89
+00:05:00,880 --> 00:05:03,634
+tax line, the tea business
+would look like it
+
+90
+00:05:03,634 --> 00:05:05,870
+pays less tax than it really does.
+
+91
+00:05:05,870 --> 00:05:09,767
+Keeping each piece with its own
+tax keeps the two halves clean.
+
+92
+00:05:10,467 --> 00:05:12,547
+So here's the bottom of the statement.
+
+93
+00:05:12,547 --> 00:05:19,347
+The tea earned $400,000 before
+tax, and $300,000 after.
+
+94
+00:05:19,507 --> 00:05:22,387
+That's income from continuing operations.
+
+95
+00:05:22,627 --> 00:05:26,387
+Below it, in a section of
+its own, come the cafes.
+
+96
+00:05:26,387 --> 00:05:30,707
+The operating loss, and the
+write-down, each net of tax.
+
+97
+00:05:30,707 --> 00:05:34,867
+And net income is $195,000.
+
+98
+00:05:35,347 --> 00:05:37,667
+Now look at the Year 1 column.
+
+99
+00:05:37,667 --> 00:05:39,911
+The cafes weren't for sale back then,
+
+100
+00:05:39,911 --> 00:05:42,627
+but their results were
+moved down here, too.
+
+101
+00:05:42,787 --> 00:05:46,867
+Every year on the page gets the same
+split, so you can compare them.
+
+102
+00:05:47,027 --> 00:05:49,827
+And that answers the
+question we started with.
+
+103
+00:05:49,827 --> 00:05:56,547
+The part that Koala is keeping
+went from $270,000 to $300,000.
+
+104
+00:05:56,547 --> 00:05:59,907
+Net income fell, but
+the tea business grew.
+
+105
+00:06:00,067 --> 00:06:04,067
+The whole drop came from cafes
+that Koala is getting rid of.
+
+106
+00:06:04,067 --> 00:06:06,015
+That's what this section is for.
+
+107
+00:06:06,715 --> 00:06:09,348
+One more thing can happen before the sale.
+
+108
+00:06:09,508 --> 00:06:12,741
+Say that Koala still
+has the cafes in March,
+
+109
+00:06:12,741 --> 00:06:16,548
+and their fair value less
+costs to sell has gone up,
+
+110
+00:06:16,548 --> 00:06:21,508
+from $620,000 to $730,000.
+
+111
+00:06:21,508 --> 00:06:24,628
+That's $110,000 better.
+
+112
+00:06:24,788 --> 00:06:28,308
+An asset you're keeping
+never gets written back up.
+
+113
+00:06:28,308 --> 00:06:32,457
+But these are held for sale,
+so Koala does record a gain,
+
+114
+00:06:32,457 --> 00:06:34,788
+in discontinued operations.
+
+115
+00:06:34,948 --> 00:06:36,628
+There's just one limit.
+
+116
+00:06:36,628 --> 00:06:39,348
+It can only take back what it wrote off.
+
+117
+00:06:39,508 --> 00:06:46,924
+So the cafes go back to $700,000, and
+no higher, and the gain is $80,000.
+
+118
+00:06:47,624 --> 00:06:49,620
+Here it is on one screen.
+
+119
+00:06:49,620 --> 00:06:52,414
+To qualify, it has to be a component,
+
+120
+00:06:52,414 --> 00:06:56,740
+and selling it has to be a
+strategic shift, all by year-end.
+
+121
+00:06:56,740 --> 00:06:58,020
+Take the year's results,
+
+122
+00:06:58,020 --> 00:07:01,380
+and stop depreciation on
+the day it's held for sale.
+
+123
+00:07:01,380 --> 00:07:03,780
+Head office costs stay behind.
+
+124
+00:07:03,780 --> 00:07:07,300
+Write it down to fair
+value less costs to sell.
+
+125
+00:07:07,300 --> 00:07:12,100
+Then present both pieces below
+continuing operations, net of tax.
+
+126
+00:07:12,100 --> 00:07:14,633
+And split the earlier years the same way.
+
+127
+00:07:15,333 --> 00:07:16,920
+Now you try one.
+
+128
+00:07:16,920 --> 00:07:18,840
+This question is from the book.
+
+129
+00:07:19,080 --> 00:07:22,200
+Bear Co. is selling its
+restaurant division.
+
+130
+00:07:22,200 --> 00:07:26,375
+You have an operating loss, a
+carrying amount, a fair value,
+
+131
+00:07:26,375 --> 00:07:28,280
+and the costs to sell.
+
+132
+00:07:28,440 --> 00:07:32,920
+What's the loss from discontinued
+operations, net of tax?
+
+133
+00:07:32,920 --> 00:07:35,880
+There's one number in
+there that you don't need.
+
+134
+00:07:35,880 --> 00:07:38,215
+Stop the video here, and work it out.
+
+135
+00:07:46,915 --> 00:07:48,747
+Start with the write-down.
+
+136
+00:07:48,747 --> 00:07:53,307
+Fair value is $1,350,000.
+
+137
+00:07:53,307 --> 00:07:59,987
+Take off $50,000 of costs to
+sell, and that's $1,300,000.
+
+138
+00:07:59,987 --> 00:08:07,827
+The division is carried at $1,500,000,
+so the impairment loss is $200,000.
+
+139
+00:08:07,827 --> 00:08:11,587
+Add the operating loss of $160,000.
+
+140
+00:08:11,587 --> 00:08:15,414
+That's $360,000 before tax.
+
+141
+00:08:15,414 --> 00:08:19,947
+The tax benefit is 25% of that, $90,000.
+
+142
+00:08:19,947 --> 00:08:24,987
+And the loss, net of tax, is $270,000.
+
+143
+00:08:24,987 --> 00:08:26,907
+Now the wrong answers.
+
+144
+00:08:26,907 --> 00:08:31,907
+$120,000 is only the
+operating loss, after tax.
+
+145
+00:08:31,907 --> 00:08:33,787
+It forgets the write-down.
+
+146
+00:08:33,787 --> 00:08:38,352
+$232,500 writes the division
+down to fair value,
+
+147
+00:08:38,352 --> 00:08:41,267
+and forgets the costs to sell.
+
+148
+00:08:41,267 --> 00:08:46,107
+$360,000 is the right
+loss, but before tax.
+
+149
+00:08:46,107 --> 00:08:49,147
+And the $900,000 of continuing income?
+
+150
+00:08:49,147 --> 00:08:50,325
+You didn't need it.
+
+151
+00:08:51,025 --> 00:08:53,185
+That's discontinued operations.
+
+152
+00:08:53,185 --> 00:08:56,176
+The full chapter is free on cpabear.com,
+
+153
+00:08:56,176 --> 00:09:00,865
+along with practice questions
+and a simulation on this topic.
+
+154
+00:09:00,865 --> 00:09:05,150
+In the next video, we'll look at
+gains and losses that skip the income
+
+155
+00:09:05,150 --> 00:09:08,225
+statement altogether,
+at least for a while.
+
+156
+00:09:08,225 --> 00:09:09,329
+See you there.

@@ -134,7 +134,7 @@ const table = (args, items, start, kind) => {
   if (items.length > 8 && !variants.includes("tight")) variants.push("tight");
   // A statement's first part is its heading; a table's is the heading of its first column.
   let caption = "";
-  let heads = args.includes("|") ? args : "";
+  let heads = args.trim(); // one with no | heads the first column alone
   if (kind === "st") [caption, heads] = args.includes("|") ? [args.slice(0, args.indexOf("|")).trim(), args.slice(args.indexOf("|"))] : [args, ""];
   // A column of amounts lines up on the right, and any other on the left.
   const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?([%x)]|[FU])?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
@@ -142,9 +142,9 @@ const table = (args, items, start, kind) => {
     const own = items.map((i) => (cells(i.rest)[c] ?? "").trim()).filter(Boolean);
     return c > 0 && (kind === "st" || (own.length > 0 && own.filter(amount).length * 2 >= own.length));
   });
-  const head = heads && `<thead><tr${fx(start, "fade")}>${cells(heads).map((c, i) => `<th${c.startsWith("<") || !onRight[i] ? ' class="l"' : ""}>${inline(c.replace(/^</, ""))}</th>`).join("")}</tr></thead>`;
-  const times = step(items, start + (heads ? 0.25 : 0));
   const columns = Math.max(...items.map((i) => cells(i.rest).length), heads ? cells(heads).length : 0);
+  const head = heads && `<thead><tr${fx(start, "fade")}>${Array.from({ length: columns }, (_, c) => cells(heads)[c] ?? "").map((c, i) => `<th${c.startsWith("<") || !onRight[i] ? ' class="l"' : ""}>${inline(c.replace(/^</, ""))}</th>`).join("")}</tr></thead>`;
+  const times = step(items, start + (heads ? 0.25 : 0));
   const rows = items.map((item, n) => {
     const own = cells(item.rest);
     const f = item.flags;
@@ -516,9 +516,9 @@ const BLOCKS = {
       const [ts, answer] = takeCue(side ?? "");
       const m = /^(.+?)\s*>\s*(.*)$/.exec(answer);
       const result = m && take(m[2]);
-      const when = ts ?? times[n] + 0.9;
+      const when = ts ?? result?.time ?? times[n] + 0.9;
       const down = item.flags.down === undefined ? times[n + 1] : item.flags.down;
-      return `<div class="gate"><div class="qbox"${fx(times[n])}>${pair(question, { bold: false })}</div>${m ? `<div class="wire"${fx(when, "fade")}><span>${escape(m[1])}</span></div><div class="out"${fx(when + 0.15, "left")}>${pair(result.rest, { bold: false })}</div>` : ""}</div>${last ? "" : `<div class="down"${fx(typeof down === "number" ? down - 0.1 : when, "fade")}><span>${onward ?? (m ? (/^yes/i.test(m[1]) ? "No" : "Yes") : "")}</span></div>`}`;
+      return `<div class="gate"><div class="qbox"${fx(times[n])}>${pair(question, { bold: false })}</div>${m ? `<div class="wire"${fx(when, "fade")}><span>${escape(m[1])}</span></div><div class="out"${fx(result.time ?? when + 0.15, "left")}>${pair(result.rest, { bold: false })}</div>` : ""}</div>${last ? "" : `<div class="down"${fx(typeof down === "number" ? down - 0.1 : when, "fade")}><span>${onward ?? (m ? (/^yes/i.test(m[1]) ? "No" : "Yes") : "")}</span></div>`}`;
     }).join("")}</div>`;
   },
   tree: (args, items, t) => {

@@ -41,7 +41,7 @@ shot exam-view.png
 list numbers
 - @exh Exhibits ;; Each opens beside the task
 - @task The task ;; Three parts, so scroll down
-- @cells Answer cells
+- @cells Answer cells ;; Yours to fill in
 [full]
 small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
 --- @close
