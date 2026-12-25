@@ -3,16 +3,16 @@
   "hash": "2e5bca0b4fd2",
   "answers": [
     {
-      "id": "TBS-ISC-00056.tbs-concept.v1",
+      "id": "TBS-ISC-00056.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "Segregation of duties keeps one person from both committing and hiding an error or fraud. A conflict exists when one user's roles, alone or together, hold both functions of a rule.\n\n- **Where it arises.** It can come from combining two roles, or from one role designed with both functions.\n- **Access rights.** Someone who maintains user access can grant themselves more, so pairing that with transactions is risky.\n- **Compensating control.** When a conflict must stay, the control needs to address the same risk, be performed by someone independent, and be precise and frequent enough.\n\nHere, list each user's functions first, then test each promised control against those three points. See [Least Privilege, Zero Trust, Allowlisting, and Need to Know](/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know).",
       "followups": [
-        "What makes a control compensating?",
+        "Which duties should always be kept separate?",
         "Why start reviews from a system report?",
         "How does role-based access control work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00056.tbs-steps.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00056.tbs-exhibits.v1",
+      "id": "TBS-ISC-00056.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Segregation of Duties Rule Set.** Each rule pairs two functions, and both tables rest on these pairs. Note that C6 covers many business functions, and that display access conflicts with nothing.\n\n**Role Catalog and User Assignments.** Translate each user's roles into functions before matching rules. Check whether one role alone holds both functions; that matters for the second table. The notes explain why roles were added, which does not change what access they give.\n\n**Email from Controller.** Use this for the third table. For each control, ask who performs it, where their information comes from, how often and how precisely it works, and which risk it addresses.",
+      "text": "**Segregation of Duties Rule Set.** Each rule pairs two functions, and the first two tables rest on these pairs. The risk column helps with the third table. Note that C6 covers many business functions, and that display access conflicts with nothing.\n\n**Role Catalog and User Assignments.** Translate each user's roles into functions before matching rules. Check whether one role alone holds both functions; that matters for the second table. The notes explain why roles were added, which does not change what access they give.\n\n**Email from Controller.** Use this for the third table. For each control, ask who performs it, where their information comes from, how often and how precisely it works, and which risk it addresses.",
       "followups": [
         "What is a segregation of duties conflict?",
         "Why is an emergency ID risky?",
         "Who should perform a compensating control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00056.tbs-concept": 1,
+    "TBS-ISC-00056.tbs-concept": 2,
     "TBS-ISC-00056.tbs-steps": 1,
-    "TBS-ISC-00056.tbs-exhibits": 1
+    "TBS-ISC-00056.tbs-exhibits": 2
   }
 }

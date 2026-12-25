@@ -3,16 +3,16 @@
   "hash": "592483e221b2",
   "answers": [
     {
-      "id": "TBS-ISC-00014.tbs-concept.v1",
+      "id": "TBS-ISC-00014.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A combined data set can be relied on only after it reconciles to independent totals from each source and its records are matched correctly.\n\n- **Completeness.** An inner join silently drops records with no match, and an early extract misses later activity.\n- **Matching.** A crosswalk links one vendor's codes across systems. A wrong row moves money to the wrong vendor, so test it against a reliable key such as a Tax ID.\n- **Integration challenges.** Sources may differ in format, record the same thing twice, hold missing or stale values, be captured at different times, or define a code differently.\n\nHere, Calloway and Ashgrove payments must be checked before the director picks suppliers over $2 million. See [Data Integration](/isc/data-management/#data-integration).",
       "followups": [
         "Why reconcile to the check registers?",
-        "How can an inner join lose records?",
-        "What is a vendor crosswalk?"
+        "Which join would show payments with no crosswalk row?",
+        "Which integration method carries the highest risk of error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00014.tbs-steps.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00014.tbs-exhibits.v1",
+      "id": "TBS-ISC-00014.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Email from Procurement Director.** It gives the purpose: one total for each supplier across both companies, compared with the $2 million threshold. You can skip the meeting dates and the rebate rate.\n\n**Extract Control Summary.** Use it for the first table. Compare the combined total with the check registers. Note how the join was done, when each extract was taken, and what was paid afterward and to whom.\n\n**Payments by Vendor.** Take the Pinecrest and Juniper amounts from here. Compare vendor names and Tax IDs across the two systems.\n\n**Crosswalk and Profiling Notes.** Check each crosswalk row against the Tax IDs, and check whether every listed Ashgrove code has a row. Notes 1 to 5 are the differences to classify in the second table.",
+      "text": "**Email from Procurement Director.** It gives the purpose: one total for each supplier across both companies, compared with the $2 million threshold. You can skip the meeting dates and the rebate rate.\n\n**Extract Control Summary.** Use it for the first table. Compare the combined total with the check registers. Note how the join was done, when each extract was taken, and what was paid afterward and to whom.\n\n**Payments by Vendor.** Take the Pinecrest and Juniper amounts from here, and the payments to any Ashgrove vendor that has no row in the crosswalk. Compare vendor names and Tax IDs across the two systems.\n\n**Crosswalk and Profiling Notes.** Check each crosswalk row against the Tax IDs, and check whether every listed Ashgrove code has a row. Notes 1 to 5 are the differences to classify in the second table.",
       "followups": [
         "What makes an integrated data set complete?",
         "Why are Tax IDs useful for matching vendors?",
         "What are common data integration challenges?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00014.tbs-concept": 1,
+    "TBS-ISC-00014.tbs-concept": 2,
     "TBS-ISC-00014.tbs-steps": 1,
-    "TBS-ISC-00014.tbs-exhibits": 1
+    "TBS-ISC-00014.tbs-exhibits": 2
   }
 }

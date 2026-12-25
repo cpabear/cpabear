@@ -3,28 +3,28 @@
   "hash": "c059a384ec80",
   "answers": [
     {
-      "id": "TBS-ISC-00058.tbs-concept.v1",
+      "id": "TBS-ISC-00058.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Which key you use depends on the goal: keeping data secret, proving who sent it, or showing it did not change.\n\n- **Secrecy.** Encrypt with the recipient's public key, so only the recipient's private key decrypts it.\n- **Signature.** Encrypt a hash with the sender's private key. The sender's public key verifies it.\n- **Hashing.** A one-way function with no key. It shows integrity, not secrecy.\n- **Trust and key care.** A certificate authority binds a public key to its owner. Protect keys, separate duties, and replace or revoke exposed ones.\n\nHere, ask who must be able to read or verify each item. See [Public Key Infrastructure (PKI)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#public-key-infrastructure-pki).",
+      "text": "Which key you use depends on the goal: keeping data secret, proving who sent it, or showing it did not change.\n\n- **Secrecy.** Encrypt with the recipient's public key, so only the recipient's private key decrypts it.\n- **Signature.** Encrypt a hash with the sender's private key. The sender's public key verifies it.\n- **Hashing.** A one-way function with no key. It shows integrity, not secrecy.\n- **Certificates.** A certificate authority signs a certificate that binds a public key to its owner. If the private key is exposed, the certificate must be revoked.\n- **Key care.** Store a key apart from the data it protects, and do not let one person control both. Replace a key as soon as it may be compromised, and use a current algorithm.\n\nHere, ask who must be able to read or verify each item. See [Public Key Infrastructure (PKI)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#public-key-infrastructure-pki).",
       "followups": [
         "What is the difference between symmetric and asymmetric encryption?",
         "How does a digital signature show who sent a file?",
-        "When should a certificate be revoked?"
+        "What is a certificate revocation list?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00058.tbs-steps.v1",
+      "id": "TBS-ISC-00058.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Signing and protecting the AES key (first table, B2, B3).** Corrigan signs the hash with its private key. It encrypts the AES key with First Harbor's public key, so only First Harbor can recover it.\n2. **First Harbor's checks (B4, B5).** It recovers the AES key with its own private key. It verifies Corrigan's signature with Corrigan's public key.\n3. **Acknowledgment and ledger (B6, B7).** The reply uses Corrigan's public key, since Corrigan is the recipient. The ledger comparison uses only a hash function, with no key.\n4. **Observations 1 and 2 (second table, B2, B3).** The tape key travels with the tapes. Reyes controls both the database servers and their keys.\n5. **Observations 3 and 4 (B4, B5).** A copied key should be replaced at once, not in February, Year 3. The HSM key with two-officer backup is sound practice.\n6. **Observation 5 (B6).** DES is obsolete, so that is the weakness.\n7. **Trusting the public key (third table, B2).** A trusted certificate authority's signed certificate ties the key to Corrigan.\n8. **Exposed website key (B3).** The old certificate remains usable until August 31. Trellis must revoke it, and Corrigan needs a new certificate for the new key pair.",
+      "text": "1. **Signing and protecting the AES key (first table, B2, B3).** Corrigan signs the hash with its private key. It encrypts the AES key with First Harbor's public key, so only First Harbor can recover it.\n2. **First Harbor's checks (B4, B5).** It recovers the AES key with its own private key. It verifies Corrigan's signature with Corrigan's public key.\n3. **Acknowledgment and ledger (B6, B7).** The reply uses Corrigan's public key, since Corrigan is the recipient. The ledger comparison uses only a hash function, with no key.\n4. **Observations 1 and 2 (second table, B2, B3).** The tape key is kept with the tapes, so a thief would get both. Reyes controls both the database servers and their keys, so encryption does not protect the data from that administrator. Choose those two weaknesses.\n5. **Observations 3 and 4 (B4, B5).** A copied key should be replaced at once, not in February, Year 3. The HSM key with two-officer backup is sound practice.\n6. **Observation 5 (B6).** DES is obsolete, so that is the weakness.\n7. **Trusting the public key (third table, B2).** A trusted certificate authority's signed certificate ties the key to Corrigan.\n8. **Exposed website key (B3).** The old certificate remains usable until August 31. Trellis must revoke it, and Corrigan needs a new certificate for the new key pair.",
       "followups": [
         "Why not encrypt the whole file with a public key?",
-        "Why should keys be stored apart from the data?",
+        "Why does a backup under two officers' control matter?",
         "What is a hardware security module?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00058.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00058.tbs-concept": 1,
-    "TBS-ISC-00058.tbs-steps": 1,
+    "TBS-ISC-00058.tbs-concept": 2,
+    "TBS-ISC-00058.tbs-steps": 2,
     "TBS-ISC-00058.tbs-exhibits": 1
   }
 }

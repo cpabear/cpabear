@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00024.tbs-steps.v1",
+      "id": "TBS-ISC-00024.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Ordering portal (B2, C2).** O-1 shows stolen email and password pairs from another retailer being tried in bulk. That is Credential stuffing. Choose Multi-factor authentication for customer accounts, so a reused password alone fails.\n2. **Coldfront (B3, C3).** Its account reaches the whole network, and it had ransomware last year. The threat is A compromised vendor used as a path into the network. Restrict the VPN account to a segment holding only the HVAC controllers.\n3. **Tidewater (B4, C4).** A fixed, shared key that can read customer records makes it an Insecure application programming interface (API). Use strong authentication between the two systems, with access limited to the functions the partner needs.\n4. **Cloud storage (B5, C5).** \"Public read\" is a Misconfigured cloud storage problem. Choose Automated configuration monitoring that alerts when any storage is publicly readable.\n5. **Administrator account (B6, C6).** A shared password guards everything, so the threat is Hijacking of the cloud administrator account. Choose Multi-factor authentication and an individual named account for each administrator.",
+      "text": "1. **Ordering portal (B2, C2).** O-1 shows stolen email and password pairs from another retailer being tried in bulk. That is Credential stuffing. Choose Multi-factor authentication for customer accounts, so a reused password alone fails.\n2. **Coldfront (B3, C3).** Its account reaches the whole network, and it had ransomware last year. The threat is A compromised vendor used as a path into the network. Restrict the VPN account to a segment holding only the HVAC controllers.\n3. **Tidewater (B4, C4).** A fixed, shared key that can read customer records makes it an Insecure application programming interface (API). Use strong authentication between the two systems, with access limited to the functions the partner needs.\n4. **Cloud storage (B5, C5).** The \"public read\" setting lets anyone who has a file's address download customer invoices. Marlow chose that setting, so this is Misconfigured cloud storage. No one is alerted when a setting changes, so choose Automated configuration monitoring that alerts when any storage is publicly readable.\n5. **Administrator account (B6, C6).** A shared password guards everything, so the threat is Hijacking of the cloud administrator account. Choose Multi-factor authentication and an individual named account for each administrator.",
       "followups": [
         "Why is O-1 not a denial of service attack?",
         "Why doesn't the provider's SOC 2 report fix the storage?",
         "Why give each administrator a named account?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00024.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-ISC-00024.tbs-concept": 1,
-    "TBS-ISC-00024.tbs-steps": 1,
+    "TBS-ISC-00024.tbs-steps": 2,
     "TBS-ISC-00024.tbs-exhibits": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "abcf37ce8ae4",
   "answers": [
     {
-      "id": "TBS-ISC-00047.tbs-concept.v1",
+      "id": "TBS-ISC-00047.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Classify each finding by asking whether the control, as designed, could meet the criterion and whether it operated.\n\n- **Design deficiency.** The control could not meet the criterion even if performed perfectly, for example because it misses part of the population. It qualifies both the design and operating opinions.\n- **Operating deviation.** A suitable control was not performed. It is reported in the results, and it modifies the opinion only if the criterion is not met.\n- **Carved-out vendor.** Its failures are not your deviations.\n- **Designed exceptions.** Items handled as the control provides are no exception.\n\nThistledown's commitments set what each control must cover. See [Design and Operation](/isc/soc-engagements/evaluating-soc-2-controls#design-and-operation).",
+      "text": "Classify each finding by asking whether the control, as designed, could meet the criterion and whether it operated.\n\n- **Design deficiency.** The control could not meet the criterion even if performed perfectly, for example because it misses part of the population. When it is material but confined to one criterion, it qualifies both the design and operating opinions.\n- **Operating deviation.** A suitable control was not performed. It is reported in the results, and it modifies the opinion only if the criterion is not met.\n- **Carved-out vendor.** Its failures are not deviations in the service organization's own controls.\n- **Designed exceptions.** Items handled as the control provides are no exception.\n\nThistledown's commitments set what each control must cover. See [Design and Operation](/isc/soc-engagements/evaluating-soc-2-controls#design-and-operation).",
       "followups": [
         "When is an opinion qualified rather than adverse?",
-        "Can one deviation leave the opinion unmodified?",
+        "Can another control make up for a failed one?",
         "What is a systematic deviation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00047.tbs-steps.v1",
+      "id": "TBS-ISC-00047.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "Each finding comes from the Summary of Findings, and the commitments come from the Engagement Summary.\n\n1. **F1 (B2, C2).** A sound approval control was skipped once, so it is an Operating deviation. It was isolated, and 15 more items were clean: Exception in the results; opinion unmodified.\n2. **F2 (B3, C3).** The blocking setting was switched off for weeks, an Operating deviation with a systematic cause. All 71 changes lacked approval and nothing else reviews them: Exception in the results; opinion on operating effectiveness qualified.\n3. **F3 (B4, C4).** Both paths work as described, but contractors use only a password, against the multifactor commitment. That is a Design deficiency: Opinions on design and on operating effectiveness qualified.\n4. **F4 (B5, C5).** Coldharbor is carved out, so this is Not a control of Thistledown. Thistledown's own review of the report worked: No exception in the results; opinion unmodified.\n5. **F5 (B6, C6).** The team inspected signed, timely hold notices, which the control allows for. So Neither: the control operated as designed, and No exception in the results; opinion unmodified.",
+      "text": "Each finding comes from the Summary of Findings, and the commitments come from the Engagement Summary.\n\n1. **F1 (B2, C2).** A sound approval control was skipped once, so it is an Operating deviation. It was isolated, and 15 more items were clean: Exception in the results; opinion unmodified.\n2. **F2 (B3, C3).** The blocking setting was switched off for weeks, an Operating deviation with a systematic cause. All 71 changes lacked approval and nothing else reviews them: Exception in the results; opinion on operating effectiveness qualified.\n3. **F3 (B4, C4).** Both paths work as described, but contractors use only a password, against the multifactor commitment. That is a Design deficiency. A control that could not meet the criterion cannot have operated effectively to meet it: Opinions on design and on operating effectiveness qualified.\n4. **F4 (B5, C5).** Coldharbor is carved out, so this is Not a control of Thistledown. Thistledown's own review of the report worked: No exception in the results; opinion unmodified.\n5. **F5 (B6, C6).** The team inspected signed, timely hold notices, which the control allows for. So Neither: the control operated as designed, and No exception in the results; opinion unmodified.",
       "followups": [
-        "Why is F3 not an operating deviation?",
+        "What would turn the F3 opinions adverse?",
         "Why is a carved-out failure not reported?",
         "Why does F2 not affect the design opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00047.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00047.tbs-concept": 1,
-    "TBS-ISC-00047.tbs-steps": 1,
+    "TBS-ISC-00047.tbs-concept": 2,
+    "TBS-ISC-00047.tbs-steps": 2,
     "TBS-ISC-00047.tbs-exhibits": 1
   }
 }

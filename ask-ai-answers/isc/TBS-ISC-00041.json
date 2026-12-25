@@ -3,16 +3,16 @@
   "hash": "2353a15e143d",
   "answers": [
     {
-      "id": "TBS-ISC-00041.tbs-concept.v1",
+      "id": "TBS-ISC-00041.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Each control in a SOC 2 examination is matched to the trust services criterion it most directly addresses. The common criteria (the CC series) apply in every SOC 2 examination. Other criteria apply only when their category is in scope.\n\n- **Availability.** Backup, recovery infrastructure, and testing of recovery plans.\n- **Confidentiality.** Protecting and disposing of information designated as confidential.\n- **Processing integrity.** Processing that is complete, valid, accurate, timely, and authorized.\n- **Privacy.** How personal information about individuals is collected, used, retained, disclosed, and disposed of.\n\nFor Quaystone, match each control to what it mainly does, then decide which category each new customer request concerns. See [How the Criteria Are Organized](/isc/soc-engagements/planning-and-performing-soc-engagements#how-the-criteria-are-organized).",
+      "text": "Each control in a SOC 2 examination is matched to the trust services criterion it most directly addresses. The common criteria (the CC series) apply in every SOC 2 examination. Other criteria apply only when their category is in scope.\n\n- **Common criteria.** These cover the areas every system needs, including governance, communication, access, change management, and vendor risk.\n- **Availability.** The system can be used as committed. The criteria include backups, recovery infrastructure, and testing of recovery plans.\n- **Confidentiality.** Protecting and disposing of information designated as confidential.\n- **Processing integrity.** Processing that is complete, valid, accurate, timely, and authorized.\n- **Privacy.** How personal information about individuals is collected, used, retained, disclosed, and disposed of.\n\nFor Quaystone, match each control to what it mainly does, then decide which category each new customer request concerns. See [How the Criteria Are Organized](/isc/soc-engagements/planning-and-performing-soc-engagements#how-the-criteria-are-organized).",
       "followups": [
         "Which trust services category is always included?",
         "How do confidentiality and privacy differ?",
-        "What does processing integrity cover?"
+        "Can one control address more than one criterion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00041.tbs-steps.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00041.tbs-exhibits.v1",
+      "id": "TBS-ISC-00041.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Scope Memo.** Note which categories are in scope and which are left out. The commitments show what Quaystone promises on availability, access, encryption, and deletion. Halden Ridge Cloud's role as a carved-out subservice organization helps with the vendor control. You can skip the customer count and the 86 controls.\n\n**Trust Services Criteria Excerpt.** Every choice in the first table comes from here. Read neighboring criteria together, such as CC6.6 and CC6.7, or A1.2 and A1.3, and pick by what the control mainly does. The PI1 and privacy rows matter for the second table.\n\n**Email from Chief Revenue Officer.** This drives the second table only. For each request, decide whether the concern is how processing works, or how information about individuals is handled. Note what kind of information each group names.",
+      "text": "**Engagement Scope Memo.** Note which categories are in scope and which are left out. The commitments show what Quaystone promises on availability, access, encryption, and deletion. Halden Ridge Cloud's role as a carved-out subservice organization helps with the vendor control. You can skip the customer count and the 86 controls.\n\n**Trust Services Criteria Excerpt.** Every choice in the first table comes from here. Read neighboring criteria together, such as CC6.6 and CC6.7, or A1.2 and A1.3, and pick by what the control mainly does. For the second table, compare what each category's criteria protect.\n\n**Email from Chief Revenue Officer.** This drives the second table only. For each request, note what kind of information the group names and what it wants assurance about. Decide whether the concern is access, uptime, the processing itself, secrecy, or the handling of information about individuals.",
       "followups": [
         "What makes information personal rather than confidential?",
         "When do the availability criteria apply?",
         "Who chooses the categories in a SOC 2 examination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00041.tbs-concept": 1,
+    "TBS-ISC-00041.tbs-concept": 2,
     "TBS-ISC-00041.tbs-steps": 1,
-    "TBS-ISC-00041.tbs-exhibits": 1
+    "TBS-ISC-00041.tbs-exhibits": 2
   }
 }

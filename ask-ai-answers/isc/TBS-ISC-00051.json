@@ -3,28 +3,28 @@
   "hash": "25a3f1c31404",
   "answers": [
     {
-      "id": "TBS-ISC-00051.tbs-concept.v1",
+      "id": "TBS-ISC-00051.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A query returns exactly what its joins and conditions say, so test it against how the tables are keyed and where values are missing.\n\n- **Keys.** A primary key identifies each row. A foreign key points to another table's primary key.\n- **Relationships.** One record linking to several is one-to-many. Many on both sides needs a junction table.\n- **Joins.** An inner join keeps only matching rows. A left join also keeps unmatched rows from the first table, with NULLs for the other.\n- **NULL.** A missing value matches nothing, so test for it with IS NULL.\n- **Groups.** WHERE filters rows before grouping. HAVING filters the groups.\n\nHere, run each query row by row against the small extract. See [Left Joins and Finding Unmatched Records](/isc/data-management/sql-joins-and-query-review#left-joins-and-finding-unmatched-records).",
       "followups": [
         "How does a candidate key differ from a primary key?",
         "What does a junction table do?",
-        "When should I use HAVING instead of WHERE?"
+        "Why can a join return more rows than either table?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00051.tbs-steps.v1",
+      "id": "TBS-ISC-00051.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **PurchaseOrders.PONumber and VendorID (first table, B2, B3).** The analyst's email says every order has its own PONumber, so it is the primary key (B2). VendorID must exist in Vendors, so it is a foreign key (B3).\n2. **VendorInvoiceNo and VendorCommodities.VendorID (B4, B5).** Vendors number their own invoices, and 3307 appears twice, so B4 is not a key. The VendorID and CommodityCode pair identifies each row, and VendorID must be in Vendors. B5 is part of a composite primary key, and a foreign key.\n3. **Relationships (second table, B2, B3).** One order can have several invoices, but an invoice bills one order at most: one-to-many. Vendors and commodities can each have several of the other: many-to-many.\n4. **Inner join count (third table, C2).** Invoice 5106 has no PO number, and 5107 cites missing order 81050. The other 8 invoices match.\n5. **Open and Approved total (C3).** Keep only Open or Approved invoices of at least $10,000, then add their amounts: $14,000 + $12,500 + $11,600 + $10,000 = $48,100.\n6. **Vendors over $20,000 (C4).** Vendor 2010 totals $28,000 and vendor 2030 totals $26,500. No other vendor passes, so 2 rows return.\n7. **Distinct PO numbers (C5).** Count 81001 through 81006 and 81050 once each, ignoring the NULL: 7.\n8. **No order on file (fourth table, B2).** Query C's left join keeps unmatched invoices, including the one with a NULL PONumber.\n9. **Shared bank accounts (B3).** Query B groups vendors by account and keeps accounts with more than one.\n10. **Overbilled orders (B4).** Query G adds each order's invoices before comparing the total with POAmount.",
+      "text": "1. **PurchaseOrders.PONumber and VendorID (first table, B2, B3).** The analyst's email says every order has its own PONumber, so it is the primary key (B2). VendorID must exist in Vendors, so it is a foreign key (B3).\n2. **VendorInvoiceNo and VendorCommodities.VendorID (B4, B5).** Vendors number their own invoices, and 3307 appears twice, so B4 is not a key. The VendorID and CommodityCode pair identifies each row, and VendorID must be in Vendors. B5 is part of a composite primary key, and a foreign key.\n3. **Relationships (second table, B2, B3).** One order can have several invoices, but an invoice bills one order at most: one-to-many. Vendors and commodities can each have several of the other: many-to-many.\n4. **Inner join count (third table, C2).** Invoice 5106 has no PO number, and 5107 cites missing order 81050. The other 8 invoices match.\n5. **Open and Approved total (C3).** Keep only Open or Approved invoices of at least $10,000, then add their amounts: $14,000 + $12,500 + $11,600 + $10,000 = $48,100.\n6. **Vendors over $20,000 (C4).** Add each vendor's invoices. Vendor 2010 totals $10,000 + $8,000 + $10,000 = $28,000, and vendor 2030 totals $14,000 + $12,500 = $26,500. No other vendor passes $20,000, so 2 rows return.\n7. **Distinct PO numbers (C5).** Count 81001 through 81006 and 81050 once each, ignoring the NULL: 7.\n8. **No order on file (fourth table, B2).** Query C's left join keeps unmatched invoices, including the one with a NULL PONumber.\n9. **Shared bank accounts (B3).** Query B groups vendors by account and keeps accounts with more than one.\n10. **Overbilled orders (B4).** Query G adds each order's invoices before comparing the total with POAmount.",
       "followups": [
         "Why does NOT IN miss a NULL PONumber?",
         "Why does Query D miss an order billed in parts?",
         "Why can Query F never return a row?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00051.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00051.tbs-concept": 1,
-    "TBS-ISC-00051.tbs-steps": 1,
+    "TBS-ISC-00051.tbs-concept": 2,
+    "TBS-ISC-00051.tbs-steps": 2,
     "TBS-ISC-00051.tbs-exhibits": 1
   }
 }

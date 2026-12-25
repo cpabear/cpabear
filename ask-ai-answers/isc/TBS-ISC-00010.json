@@ -3,16 +3,16 @@
   "hash": "ac6ee1bf2b97",
   "answers": [
     {
-      "id": "TBS-ISC-00010.tbs-concept.v1",
+      "id": "TBS-ISC-00010.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A walkthrough follows one transaction or change through a process. It shows whether controls are in place as documented, but not much more.\n\n- **What it supports.** Whether each step happened for that item, judged by evidence rather than inquiry alone.\n- **What it cannot show.** That controls operated all year. That takes a sample of changes across the period.\n- **Who could, not who did.** Access listings show who is able to deploy, whatever happened this time.\n- **Bypassed changes.** Trace from the production deployment log back to tickets, because a ticket list omits unticketed changes.\n\nHere, keep only claims that the CHG-3318 evidence and the access listing can support. See [Walking Through the Change Management Process](/isc/information-systems/change-management#walking-through-the-change-management-process).",
       "followups": [
         "How does a walkthrough differ from a test of controls?",
         "Why is inquiry alone not enough evidence?",
-        "How can auditors find unauthorized changes?"
+        "Who should be able to deploy changes to production?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00010.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00010.tbs-concept": 1,
+    "TBS-ISC-00010.tbs-concept": 2,
     "TBS-ISC-00010.tbs-steps": 1,
     "TBS-ISC-00010.tbs-exhibits": 1
   }

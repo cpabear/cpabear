@@ -3,16 +3,16 @@
   "hash": "e9c7b7c14322",
   "answers": [
     {
-      "id": "TBS-ISC-00015.tbs-concept.v1",
+      "id": "TBS-ISC-00015.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Reading a process model means checking where each activity gets its data, who performs it, and where its output goes.\n\n- **Controls.** A credit should match evidence that goods came back. A working approval or sequence check can stay as it is.\n- **Duties.** One person should not both record and handle cash.\n- **Waste.** Look for data keyed twice, documents nobody uses, and arrows that loop back for rework.\n- **Capacity.** The slowest step, the bottleneck, limits the whole process.\n- **Cycle time efficiency.** This is touch time, the hands-on work, divided by total elapsed time.\n\nFerncliff's model and metrics show each of these for customer returns. See [Reading a Model for Improvements](/isc/data-management/business-process-models#reading-a-model-for-improvements).",
+      "text": "Reading a process model means checking where each activity gets its data, who performs it, and where its output goes.\n\n- **Controls.** A credit should match evidence that goods came back. A working approval or sequence check can stay as it is.\n- **Duties.** One person should not both handle customers' payments and post entries to their accounts.\n- **Waste.** Look for data keyed twice, documents nobody uses, and arrows that loop back for rework.\n- **Capacity.** The bottleneck, the step that can support the fewest items a day, limits the whole process. A step that only some items reach can support more items than it handles itself.\n- **Cycle time efficiency.** This is touch time, the hands-on work, divided by total elapsed time.\n\nFerncliff's model and metrics show each of these for customer returns. See [Reading a Model for Improvements](/isc/data-management/business-process-models#reading-a-model-for-improvements).",
       "followups": [
         "What is a rework loop?",
         "How do you find a bottleneck?",
         "Why separate recording from custody of cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00015.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00015.tbs-concept": 1,
+    "TBS-ISC-00015.tbs-concept": 2,
     "TBS-ISC-00015.tbs-steps": 1,
     "TBS-ISC-00015.tbs-exhibits": 1
   }

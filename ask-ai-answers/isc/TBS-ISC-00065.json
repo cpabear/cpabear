@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00065.tbs-steps.v1",
+      "id": "TBS-ISC-00065.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Ironvale (B2, C2).** From Connections and Assets, its agent has administrator rights on all 300 computers, and its console needs only a password. Choose a compromised vendor as a way in, then cut its rights and require MFA.\n2. **Controllers (B3, C3).** They still use the password printed in the manual. Choose default credentials, then change the passwords and move the controllers to a separate network.\n3. **Email (B4, C4).** The Forwarded Email comes from a look-alike domain, asks for a new account, and discourages calls. Choose business email compromise, then call the customer at a number already on file.\n4. **Rateway (B5, C5).** It was hacked, and its API account can change orders and customers. Choose a compromised partner system, then limit the account to shipment status and authenticate each call.\n5. **Design servers (B6, C6).** Varrick is responsible for the operating systems but assumed Altamira patched them. Choose the shared responsibility gap, and make Varrick's IT team patch them. Altamira's SOC 2 report does not patch Varrick's servers.\n6. **Firmware (B7, C7).** Updates arrive by emailed link and are installed without checking signatures. Choose software supply chain compromise, then download only from the vendor's site and verify the digital signature.",
+      "text": "1. **Ironvale (B2, C2).** From Connections and Assets, its agent has administrator rights on all 300 computers, and its console needs only a password. Choose a compromised vendor as a way in, then cut its rights and require MFA.\n2. **Controllers (B3, C3).** They still use the password printed in the manual. Choose default credentials, then change the passwords and move the controllers to a separate network.\n3. **Email (B4, C4).** The Forwarded Email comes from ardwickpumps-co.com, but the customer's real domain is ardwickpump.com. It also asks for a refund to a new bank account and discourages calls. Choose business email compromise, then call the customer at a number already on file.\n4. **Rateway (B5, C5).** It was hacked, and its API account can change orders and customers. Choose a compromised partner system, then limit the account to shipment status and authenticate each call.\n5. **Design servers (B6, C6).** Varrick is responsible for the operating systems but assumed Altamira patched them. Choose the shared responsibility gap, and make Varrick's IT team patch them. Altamira's SOC 2 report does not patch Varrick's servers.\n6. **Firmware (B7, C7).** Updates arrive by emailed link and are installed without checking signatures. Choose software supply chain compromise, then download only from the vendor's site and verify the digital signature.",
       "followups": [
         "Why isn't annual training the best response to the email?",
         "Why separate plant controllers from office computers?",
         "Why isn't the server problem misconfigured storage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00065.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-ISC-00065.tbs-concept": 1,
-    "TBS-ISC-00065.tbs-steps": 1,
+    "TBS-ISC-00065.tbs-steps": 2,
     "TBS-ISC-00065.tbs-exhibits": 1
   }
 }

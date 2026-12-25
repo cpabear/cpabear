@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00029.tbs-steps.v1",
+      "id": "TBS-ISC-00029.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"on the internal network, beside\".** A public server needs separation. Choose \"in a perimeter network (DMZ), separated by firewalls from the internet and from the internal network\".\n2. **\"the stateful inspection firewall\".** It does not read request contents. Choose the web application firewall, which blocks SQL injection.\n3. **\"Users in the office are inside\".** Zero trust rejects trust based on location. Choose the sentence that authenticates and authorizes every request by identity and device health.\n4. **\"Because the firm is adopting\".** Zero trust relies on segmentation, so choose Delete the text.\n5. **\"on a network segment of their own\".** The draft already isolates the devices that cannot be patched, so keep the original text.\n6. **\"a separate network with its own\".** Visitors have no route inside, so keep the original text.\n7. **\"An intrusion detection system\".** Only a prevention system blocks automatically. Choose An intrusion prevention system.\n8. **\"allows any traffic not denied\".** The firm wants default deny. Choose \"denies any traffic not allowed by an earlier rule\".\n9. **\"run anti-malware software\".** A list of known bad programs misses new ones. Choose running only IT-approved programs and blocking the rest.",
+      "text": "1. **\"on the internal network, beside\".** The partners want a break-in at the web server to leave no direct path to the escrow database. Choose \"in a perimeter network (DMZ), separated by firewalls from the internet and from the internal network\".\n2. **\"the stateful inspection firewall\".** It does not read request contents. Choose the web application firewall, which blocks SQL injection.\n3. **\"Users in the office are inside\".** Zero trust rejects trust based on location. Choose the sentence that authenticates and authorizes every request by identity and device health.\n4. **\"Because the firm is adopting\".** Zero trust relies on segmentation, so choose Delete the text.\n5. **\"on a network segment of their own\".** The draft already isolates the devices that cannot be patched, so keep the original text.\n6. **\"a separate network with its own\".** Visitors have no route inside, so keep the original text.\n7. **\"An intrusion detection system\".** Only a prevention system blocks automatically. Choose An intrusion prevention system.\n8. **\"allows any traffic not denied\".** The partners want the firewall to let through only what they have decided to allow, which is called default deny. Choose \"denies any traffic not allowed by an earlier rule\".\n9. **\"run anti-malware software\".** A list of known bad programs misses new ones. Choose running only IT-approved programs and blocking the rest.",
       "followups": [
-        "Why can't a stateful firewall stop SQL injection?",
+        "Why not put the portal on the guest network?",
         "Why keep segmentation under zero trust?",
         "Why are MAC filters weak protection?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00029.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-ISC-00029.tbs-concept": 1,
-    "TBS-ISC-00029.tbs-steps": 1,
+    "TBS-ISC-00029.tbs-steps": 2,
     "TBS-ISC-00029.tbs-exhibits": 1
   }
 }

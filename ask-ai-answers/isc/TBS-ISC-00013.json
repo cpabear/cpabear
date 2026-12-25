@@ -3,16 +3,16 @@
   "hash": "088046bfac25",
   "answers": [
     {
-      "id": "TBS-ISC-00013.tbs-concept.v1",
+      "id": "TBS-ISC-00013.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Each kind of data storage, table design, and control fits a particular job in handling data.\n\n- **Storage.** An operational database records transactions as they happen. A data warehouse holds cleaned, integrated history. A data mart is a subset for one function. A data lake keeps raw data in its native format.\n- **Schema.** A star joins the fact table to single dimension tables. A snowflake splits dimensions into sub-tables, which repeats less data but needs more joins.\n- **Grain.** A summary table can be rolled up to coarser levels, never broken down below its own rows.\n- **Life cycle.** Controls differ as data is created, stored, used, archived, and disposed of.\n\nHere, you match Corvane's plan, schema, and records notes to these ideas. See [Data Storage Types](/isc/data-management/#data-storage-types).",
+      "text": "Each kind of data storage, table design, and control fits a particular job in handling data.\n\n- **Storage.** An operational database records transactions as they happen. A data warehouse holds cleaned, integrated history. A data mart is a subset for one function. A data lake keeps raw data in its native format.\n- **Schema.** A star joins the fact table to single dimension tables. A snowflake splits dimensions into sub-tables, which repeats less data but needs more joins.\n- **Grain.** A summary table can be rolled up to coarser levels, never broken down below its own rows.\n- **Life cycle.** Data is checked as it is created or collected, then stored and used. Archival keeps data that is out of active use but still required. Disposition destroys it once its retention period ends.\n\nHere, you match Corvane's plan, schema, and records notes to these ideas. See [Data Storage Types](/isc/data-management/#data-storage-types).",
       "followups": [
-        "How does a data lake differ from a warehouse?",
+        "When does a data lake apply structure to its data?",
         "What does the grain of a table mean?",
         "How is archiving different from a backup?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00013.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00013.tbs-concept": 1,
+    "TBS-ISC-00013.tbs-concept": 2,
     "TBS-ISC-00013.tbs-steps": 1,
     "TBS-ISC-00013.tbs-exhibits": 1
   }

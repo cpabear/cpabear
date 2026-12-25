@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00064.tbs-steps.v1",
+      "id": "TBS-ISC-00064.tbs-steps.v2",
       "preset": "tbs-steps",
       "text": "1. **D-1 and D-6 (first table, B2, B7).** D-1 had a ticket, independent approval, and passed all stages. D-6 restored stopped disbursements, had phone approval, and the owner approved it the next business day. Choose No exception for both.\n2. **D-2 (B3).** R. Dyal wrote and approved the pull request, so no independent engineer reviewed it. Choose merged without that approval.\n3. **D-3 (B4).** The security scan failed, but an override deployed the build. Choose deployed although a required stage failed.\n4. **D-4 (B5).** Files were copied to production with no pull request or ticket. Choose reached production outside the pipeline.\n5. **D-5 (B6).** S. Novak committed pipeline configuration directly to the main branch. A ticket does not replace a reviewed pull request, so choose the pipeline configuration result.\n6. **D-7 (B8).** A banner neither restores loan processing nor closes an exploited vulnerability. Choose handled as an emergency although it did not qualify.\n7. **P-1 and P-4 (second table, B2, B5).** The chief credit officer approved each ticket before the change. Choose No exception.\n8. **P-2 (B3).** The change on November 12 preceded approval on November 16. Choose changed before approval.\n9. **P-3 (B4).** The vendor account raised the limit with no ticket. Detection later does not authorize it, so choose no approved ticket.\n10. **Population (third table, B2).** Trace the production change log and admin console log back to tickets. Starting from tickets would miss changes that never had one.\n11. **Prevention (B3).** Choose removing developers' standing administrator access, which stops direct copying. Log reviews only detect it, and tickets or scans can be skipped.",
       "followups": [
-        "Why start from production logs rather than tickets?",
+        "What does tracing tickets forward to production test?",
         "How should emergency access to production be granted?",
         "Why can't a repository administrator approve their own change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00064.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-ISC-00064.tbs-concept": 1,
-    "TBS-ISC-00064.tbs-steps": 1,
+    "TBS-ISC-00064.tbs-steps": 2,
     "TBS-ISC-00064.tbs-exhibits": 1
   }
 }

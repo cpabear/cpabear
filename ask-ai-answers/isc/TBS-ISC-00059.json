@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00059.tbs-steps.v1",
+      "id": "TBS-ISC-00059.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Detection (first table, B2, B3).** INC-340 ran from September 3 at 6:00 a.m. to September 5 at 10:00 a.m., which is 52 hours. The quarter's mean is (18.5 + 1 + 0.5 + 52) ÷ 4 = 18.00 hours.\n2. **Response (B4).** Response runs from the ticket opening to acknowledgment. Average the four incidents' minutes from the Incident Log: (18 + 26 + 90 + 20) ÷ 4 = 38.50.\n3. **Containment (B5).** Containment runs from the ticket opening until it is confirmed, not until closure. The average in hours is (3.75 + 3.75 + 23 + 10.5) ÷ 4 = 10.25.\n4. **Targets (second table, B2, B3, B4, B5).** INC-301 and INC-322 met both. INC-317 missed only response, at 26 minutes against 15. INC-340 missed only containment, at 10.5 hours against 8.\n5. **Critical call and image (third table, B2, B3).** The call came 24 minutes after acknowledgment, so it was met. No image was made before the rebuild, so it was not done.\n6. **INC-322 call (B4).** Section 6.1 requires a call only for critical and high incidents. INC-322 is medium, so a call was not required.\n7. **Tenant notices (B5).** Only 1,190 of 1,214 tenants got one, so it was done for only some.\n8. **Insurer report (B6).** The 72 hours ended September 8 at 10:00 a.m. The 3:00 p.m. report was late.",
+      "text": "1. **Detection (first table, B2, B3).** Count from the earliest malicious activity to the ticket. INC-340 ran from September 3 at 6:00 a.m. to September 5 at 10:00 a.m., which is 52 hours. INC-301 took 18.5 hours, INC-317 took 1, and INC-322 took 0.5. The quarter's mean is (18.5 + 1 + 0.5 + 52) ÷ 4 = 18.00 hours.\n2. **Response (B4).** Response runs from the ticket opening to acknowledgment: 18 minutes for INC-301, 26 for INC-317, 90 for INC-322, and 20 for INC-340. The mean is (18 + 26 + 90 + 20) ÷ 4 = 38.50.\n3. **Containment (B5).** Containment runs from the ticket opening until it is confirmed, not until closure. In the same order, that took 3.75, 3.75, 23, and 10.5 hours. The mean is (3.75 + 3.75 + 23 + 10.5) ÷ 4 = 10.25.\n4. **Targets (second table, B2, B3, B4, B5).** INC-301 met both high targets, 30 minutes and 8 hours. INC-322 met both medium targets, 4 hours and 3 business days. INC-317 missed only response, at 26 minutes against 15. INC-340 missed only containment, at 10.5 hours against 8.\n5. **Critical call and image (third table, B2, B3).** The call came 24 minutes after acknowledgment, so it was met. No image was made before the rebuild, so it was not done.\n6. **INC-322 call (B4).** Section 6.1 requires a call only for critical and high incidents. INC-322 is medium, so the requirement does not cover it, and a call was not required.\n7. **Tenant notices (B5).** Only 1,190 of 1,214 tenants got one, so it was done for only some.\n8. **Insurer report (B6).** The 72 hours ran from the ticket and ended September 8 at 10:00 a.m. The 3:00 p.m. report was late.",
       "followups": [
-        "When does the insurer's 72-hour clock start?",
+        "Why might a plan measure response from the ticket?",
         "Why image a server before rebuilding it?",
         "What happens in a lessons-learned meeting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00059.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-ISC-00059.tbs-concept": 1,
-    "TBS-ISC-00059.tbs-steps": 1,
+    "TBS-ISC-00059.tbs-steps": 2,
     "TBS-ISC-00059.tbs-exhibits": 1
   }
 }

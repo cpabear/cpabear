@@ -3,16 +3,16 @@
   "hash": "2d69d4b17709",
   "answers": [
     {
-      "id": "TBS-ISC-00055.tbs-concept.v1",
+      "id": "TBS-ISC-00055.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A firewall applies the first rule that matches a packet, so both the rules and their order decide what gets through.\n\n- **Order.** A rule placed after a broader rule that matches the same traffic never takes effect.\n- **Default deny.** The last rule should block everything not permitted above it.\n- **Least privilege.** Name specific sources, destinations, and services, and open only what is needed.\n- **Administration.** Route remote administration through a controlled jump host.\n- **Cleartext and logging.** Avoid protocols that send passwords unencrypted, and log matching traffic.\n\nHere, test each rule against the standard, then trace each packet from the top down. See [Firewall Types](/isc/security/mitigation#firewall-types).",
       "followups": [
-        "What is default deny?",
-        "Why does rule order matter in a firewall?",
+        "What does a hit count tell an auditor?",
+        "Why do companies put public servers in a DMZ?",
         "What is a jump host?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00055.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00055.tbs-concept": 1,
+    "TBS-ISC-00055.tbs-concept": 2,
     "TBS-ISC-00055.tbs-steps": 1,
     "TBS-ISC-00055.tbs-exhibits": 1
   }

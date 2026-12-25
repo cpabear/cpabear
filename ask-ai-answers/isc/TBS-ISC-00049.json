@@ -3,16 +3,16 @@
   "hash": "2efbb27b49e2",
   "answers": [
     {
-      "id": "TBS-ISC-00049.tbs-concept.v1",
+      "id": "TBS-ISC-00049.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A system description is judged against the description criteria, not on how good it sounds. It must be accurate, must not overstate controls, and must not omit what users need.\n\n- **Commitments and boundaries.** State the principal commitments, and include every component used to deliver the service.\n- **Incidents and changes.** Disclose significant failures and, in a Type 2, significant changes with dates and before and after.\n- **Controls.** Describe only controls actually implemented, plus the complementary user entity controls.\n- **Carved-out vendors.** Disclose their services, assumed controls, and the monitoring of them.\n\nTest each passage in Larkmoor's draft against the engagement team's notes. See [The SOC 2® Description Criteria, One by One](/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one).",
+      "text": "A system description is judged against the description criteria, not on how good it sounds. It must be accurate, must not overstate controls, and must not omit what users need.\n\n- **Commitments and boundaries.** State the principal commitments, and include every component used to deliver the service.\n- **Incidents and changes.** Disclose incidents that caused a significant failure to meet the commitments. In a Type 2, also give the date of each significant change and how the system worked before and after it.\n- **Controls.** Describe only controls actually implemented. Also list the complementary user entity controls, which are those the design assumes customers perform.\n- **Carved-out vendors.** Disclose their services, assumed controls, and the monitoring of them.\n\nTest each passage in Larkmoor's draft against the engagement team's notes. See [The SOC 2® Description Criteria, One by One](/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one).",
       "followups": [
-        "What makes a system incident reportable?",
+        "How much detail should an incident disclosure give?",
         "Why can't a description include marketing claims?",
         "What is inside a system's boundaries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00049.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00049.tbs-concept": 1,
+    "TBS-ISC-00049.tbs-concept": 2,
     "TBS-ISC-00049.tbs-steps": 1,
     "TBS-ISC-00049.tbs-exhibits": 1
   }

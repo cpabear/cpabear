@@ -3,28 +3,28 @@
   "hash": "42e0c414e441",
   "answers": [
     {
-      "id": "TBS-ISC-00057.tbs-concept.v1",
+      "id": "TBS-ISC-00057.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A penetration test is an authorized attempt to exploit weaknesses, classified by what testers know and where they start.\n\n- **Knowledge.** Black-box testers get no information, gray-box testers get some, and white-box testers get designs and code.\n- **Position.** External tests attack from the internet. Internal tests start inside the network.\n- **Scanning.** A vulnerability scan lists known weaknesses without exploiting them.\n- **Rules of engagement.** They set written authorization, scope, timing, allowed methods, data handling, and when to stop. No one can authorize testing another company's systems for it.\n\nHere, check the draft against the policy, the CISO's decisions, and the planned activities. See [Using Vulnerability Scans and Penetration Tests](/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests).",
+      "text": "A penetration test is an authorized attempt to exploit weaknesses, classified by what testers know and where they start.\n\n- **Knowledge.** Black-box testers get no information, gray-box testers get some, and white-box testers get designs and code.\n- **Position.** External tests attack from the internet. Internal tests start inside the network.\n- **Scanning.** A vulnerability scan lists known weaknesses without exploiting them.\n- **Rules of engagement.** They set written authorization, scope, timing, allowed methods, data handling, and when to stop. A company can authorize testing of its own systems only. Another company's systems need that company's permission.\n\nHere, check the draft against the policy, the CISO's decisions, and the planned activities. See [Using Vulnerability Scans and Penetration Tests](/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests).",
       "followups": [
-        "How does a penetration test differ from a vulnerability scan?",
+        "When would a company choose a black-box test?",
         "Why must authorization be written?",
         "What makes a vulnerability scan credentialed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00057.tbs-steps.v1",
+      "id": "TBS-ISC-00057.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Portal test and clinic laptop (response table, B2, B3).** A standard account from the internet is gray-box, external. No account or diagram, starting inside, is black-box, internal.\n2. **Source code test and weekly scan (B4, B5).** Full information from inside is white-box, internal. Listing weaknesses without exploiting them is a vulnerability scan.\n3. **\"This test is authorized in writing\".** Keep the original text. Policy 9.2 requires the CISO, the chief information security officer, to authorize testing in writing before it begins.\n4. **\", together with the card payment page\".** Paylinx has not authorized testing, so delete it.\n5. **\"Testers may run denial-of-service attacks\".** Nimbara's testing policy prohibits these attacks, so choose the version that excludes them.\n6. **\"Testing may take place at any time\".** The CISO limited production testing to protect appointments. Choose Monday through Thursday, 9:00 p.m. to 5:00 a.m.\n7. **\"Testers may send phishing emails\".** The CISO wants it stated that all social engineering is out of scope. Choose that wording.\n8. **\"Testers may download copies\".** Choose no copying, with record counts and masked screenshots as proof.\n9. **\"All findings, including critical ones\".** Choose the version where testers stop and call the on-call security lead at once for a critical vulnerability, earlier compromise, or disruption. Other findings go in the final report.\n10. **\"Because this test covers\".** Policy 9.4 keeps weekly scans running, so delete it.\n11. **\"The test will be performed\".** Keep the original text. Policy 9.1 bars anyone who builds or operates the systems, and Cobalt Ridge's certified testers do neither.",
+      "text": "1. **Portal test and clinic laptop (response table, B2, B3).** A standard account from the internet is gray-box, external. No account or diagram, starting inside, is black-box, internal.\n2. **Source code test and weekly scan (B4, B5).** Full information from inside is white-box, internal. Listing weaknesses without exploiting them is a vulnerability scan.\n3. **\"This test is authorized in writing\".** Keep the original text. Policy 9.2 requires the CISO, the chief information security officer, to authorize testing in writing before it begins.\n4. **\", together with the card payment page\".** Paylinx has not authorized testing, so delete it.\n5. **\"Testers may run denial-of-service attacks\".** Nimbara's testing policy prohibits these attacks, so choose the version that excludes them.\n6. **\"Testing may take place at any time\".** The CISO limited production testing to protect appointments. Choose Monday through Thursday, 9:00 p.m. to 5:00 a.m.\n7. **\"Testers may send phishing emails\".** The CISO wants it stated that all social engineering is out of scope. Choose that wording.\n8. **\"Testers may download copies\".** The CISO does not allow patient records to be copied off Ardmore's systems, even if the copies are encrypted or later deleted. Choose no copying, with record counts and masked screenshots as proof.\n9. **\"All findings, including critical ones\".** Choose the version where testers stop and call the on-call security lead at once for a critical vulnerability, earlier compromise, or disruption. Other findings go in the final report.\n10. **\"Because this test covers\".** Policy 9.4 keeps weekly scans running, so delete it.\n11. **\"The test will be performed\".** Keep the original text. Policy 9.1 bars anyone who builds or operates the systems, and Cobalt Ridge's certified testers do neither.",
       "followups": [
         "Why can't network engineers test their own systems?",
         "What does a gray-box test simulate?",
         "Why stop testing when there are signs of a break-in?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00057.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00057.tbs-concept": 1,
-    "TBS-ISC-00057.tbs-steps": 1,
+    "TBS-ISC-00057.tbs-concept": 2,
+    "TBS-ISC-00057.tbs-steps": 2,
     "TBS-ISC-00057.tbs-exhibits": 1
   }
 }

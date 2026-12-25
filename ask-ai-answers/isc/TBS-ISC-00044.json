@@ -3,28 +3,28 @@
   "hash": "251b9009d54e",
   "answers": [
     {
-      "id": "TBS-ISC-00044.tbs-concept.v1",
+      "id": "TBS-ISC-00044.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A SOC 1 description must show which controls the control objectives depend on, including those Pellmore does not perform itself.\n\n- **Service organization controls.** Pellmore's own, including automated ones. They are described and tested.\n- **Complementary user entity controls (CUECs).** Controls the design assumes customers perform, when an objective cannot be met without them.\n- **Complementary subservice organization controls.** Controls assumed of a carved-out vendor, such as a hosting company.\n\nThe last two are listed but not tested. A customer's ordinary business duty that no objective depends on is not a CUEC. For Pellmore, ask who performs each statement and whether an objective needs it. See [Complementary User Entity Controls (CUECs)](/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs).",
+      "text": "A SOC 1 description must show which controls the control objectives depend on, including those Pellmore does not perform itself.\n\n- **Service organization controls.** Pellmore's own, including automated ones. They are described and tested.\n- **Complementary user entity controls (CUECs).** Controls the design assumes customers perform, when an objective cannot be met without them.\n- **Complementary subservice organization controls.** Controls assumed of a carved-out vendor, such as a hosting company.\n\nThe last two are listed but not tested, and the opinion is conditioned on their being performed. A customer's ordinary business duty that no objective depends on is not a CUEC. For Pellmore, ask who performs each statement and whether an objective needs it. See [Complementary User Entity Controls (CUECs)](/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs).",
       "followups": [
-        "How do CUECs affect the service auditor's opinion?",
-        "Is every customer obligation a CUEC?",
+        "What does it mean to condition an opinion on CUECs?",
+        "How should a customer use the list of CUECs?",
         "What happens if a customer skips a CUEC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00044.tbs-steps.v1",
+      "id": "TBS-ISC-00044.tbs-steps.v2",
       "preset": "tbs-steps",
       "text": "The statements are checked against the System Overview. Ashwick's facts are in the Email from a User Auditor, and the proposal is in the Note from Pellmore's CFO.\n\n1. **Invoice approval (B2 in the first table).** The authorization objective depends on it and Pellmore does not check it, so it is a complementary user entity control.\n2. **Vendor rejection (B3).** Pellmore's platform does this, so it is a Pellmore control, tested.\n3. **Call-back (B4).** Pellmore's specialist confirms bank changes, so it is also a Pellmore control, tested.\n4. **Naming release employees (B5).** Restricted access depends on the customer doing this: complementary user entity control.\n5. **Data center access (B6).** Westvane is carved out, so this is a complementary subservice organization control.\n6. **Register comparison (B7).** The complete and accurate payment objective depends on this customer review: complementary user entity control.\n7. **Service fee (B8).** No objective depends on paying it, so it is not a control needed to achieve the objectives.\n8. **Report treatment (B2 in the second table).** The report says CUECs were not evaluated, objectives depend on users applying them, and the opinion is conditioned on them.\n9. **Ashwick (B3).** A skipped CUEC is not Pellmore's deviation. The payment processing objective may not be achieved for Ashwick, and its auditor considers that gap.\n10. **CFO's proposal (B4).** Disagree. The authorization objective cannot be achieved without approval, so removing the statement misstates the description.",
       "followups": [
-        "Do CUECs modify the opinion?",
+        "Is an opinion conditioned on CUECs a qualified opinion?",
         "Who tests a complementary user entity control?",
-        "Why doesn't the contract make the statement unnecessary?"
+        "Would a contract term replace listing a CUEC in the description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00044.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00044.tbs-concept": 1,
-    "TBS-ISC-00044.tbs-steps": 1,
+    "TBS-ISC-00044.tbs-concept": 2,
+    "TBS-ISC-00044.tbs-steps": 2,
     "TBS-ISC-00044.tbs-exhibits": 1
   }
 }

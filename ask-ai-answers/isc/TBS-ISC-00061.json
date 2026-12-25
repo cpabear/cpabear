@@ -3,28 +3,28 @@
   "hash": "c1d25cd86587",
   "answers": [
     {
-      "id": "TBS-ISC-00061.tbs-concept.v1",
+      "id": "TBS-ISC-00061.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A walkthrough compares the process as documented with the process as it runs, then sorts each difference by what it means for control.\n\n- **Documentation update.** The process changed for a good reason and the risk is still covered.\n- **Process inefficiency.** A step adds cost but prevents and detects nothing.\n- **Control gap.** The design fails, so the control would miss the problem even if performed perfectly.\n- **Deviation.** A well-designed control was not performed as designed.\n- **No difference.** The process matches its documentation.\n\nBrackenfield's narrative, ERP settings, and walkthrough notes must be read together, because a setting can differ from what the narrative says. The better control for a risk is the one that compares exactly what could go wrong.\n\nSee [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
       "followups": [
-        "How does a control gap differ from a deviation?",
-        "What makes a process step an inefficiency?",
+        "What should an auditor do after finding a deviation?",
+        "How is a control gap fixed?",
         "Can one difference be both a gap and a deviation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00061.tbs-steps.v1",
+      "id": "TBS-ISC-00061.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **W-1 (first table, B2).** The ERP workflow log in the Walkthrough Notes shows approval before the $41,800 PO was sent. That is what step 1 requires, so choose No difference.\n2. **W-2 (B3).** EDI is a channel the narrative omits. It came through a change the CFO tested and approved, with the same checks applied. No control was lost, so choose Documentation update.\n3. **W-3 (B4).** The price was ($32.10 - $30.00) ÷ $30.00 = 7% above the PO. The narrative allows 2%, but the ERP has been set at 10% since go-live. The documented control was never in place, so choose Control gap.\n4. **W-4 (B5).** The duplicate check needs an exact match, so INV-58817 and 58817 both passed. It worked as configured but cannot catch this, so choose Control gap.\n5. **W-5 (B6).** No one reviews the printout, and the report can be run at any time. It adds cost and no control, so choose Process inefficiency.\n6. **W-6 (B7).** The treasurer's comparison is well designed but was skipped on October 13 and 27. Choose Deviation.\n7. **Overpriced invoice (second table, B2).** Only the match compares invoice price with PO price. Choose the 2% unit price tolerance, with approved and tested changes.\n8. **Reformatted duplicate (B3).** Choose the duplicate check that strips prefixes, spaces, and leading zeros, so the two numbers match.\n9. **Altered payment file (B4).** Choose the treasurer's agreement of the batch's record count and total to the approved proposal. It catches added or dropped payments before release.\n10. **Missing ledger postings (B5).** Choose the monthly subledger reconciliation to the control account, which shows invoices that reached only one ledger.\n11. **Next step on W-6 (third table, B2).** One walkthrough shows a failure happened, not how often. Choose to select payment runs from across Year 2 and inspect each batch report.",
+      "text": "1. **W-1 (first table, B2).** The ERP workflow log in the Walkthrough Notes shows approval before the $41,800 PO was sent. That is what step 1 requires, so choose No difference.\n2. **W-2 (B3).** EDI is a channel the narrative omits. It came through a tested change that the CFO approved, with the same checks applied. No control was lost, so choose Documentation update.\n3. **W-3 (B4).** The price was ($32.10 - $30.00) ÷ $30.00 = 7% above the PO. The narrative allows 2%, but the ERP has been set at 10% since go-live. The documented control was never in place, so choose Control gap.\n4. **W-4 (B5).** The duplicate check needs an exact match, so INV-58817 and 58817 both passed. It worked as configured but cannot catch this, so choose Control gap.\n5. **W-5 (B6).** No one reviews the printout, and the report can be run at any time. It adds cost and no control, so choose Process inefficiency.\n6. **W-6 (B7).** The treasurer's comparison is well designed but was skipped on October 13 and 27. Choose Deviation.\n7. **Overpriced invoice (second table, B2).** Only the match compares invoice price with PO price. Choose the 2% unit price tolerance, with approved and tested changes.\n8. **Reformatted duplicate (B3).** Choose the duplicate check that strips prefixes, spaces, and leading zeros, so the two numbers match.\n9. **Altered payment file (B4).** Choose the treasurer's agreement of the batch's record count and total to the approved proposal. It catches added or dropped payments before release.\n10. **Missing ledger postings (B5).** Choose the monthly subledger reconciliation to the control account, which shows invoices that reached only one ledger.\n11. **Next step on W-6 (third table, B2).** One walkthrough shows a failure happened, not how often. Choose to select payment runs from across Year 2 and inspect each batch report.",
       "followups": [
         "Why can't the subledger reconciliation compensate for W-6?",
-        "Why is EDI not a control gap?",
+        "Who should be able to change the price tolerance?",
         "Why not use a check number sequence check?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00061.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00061.tbs-concept": 1,
-    "TBS-ISC-00061.tbs-steps": 1,
+    "TBS-ISC-00061.tbs-concept": 2,
+    "TBS-ISC-00061.tbs-steps": 2,
     "TBS-ISC-00061.tbs-exhibits": 1
   }
 }
