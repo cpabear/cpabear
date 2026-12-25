@@ -585,7 +585,7 @@ export const simulations: TbsQuestion[] = [
           cell("JE 2266: Dr Inventory; Cr Cost of goods sold, $46,815"),
           jeEvaluation(
             "Select for testing: posted by a user who does not normally post entries",
-            "The CFO has posting rights but has never used them, and his bonus depends on operating income, which this entry raises. Entries by people who do not normally make entries are selected.",
+            "The CFO has posting rights but has never used them, and the CFO's bonus depends on operating income, which this entry raises. Entries by people who do not normally make entries are selected.",
           ),
         ],
         [
