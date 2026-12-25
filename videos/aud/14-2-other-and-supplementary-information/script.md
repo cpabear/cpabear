@@ -27,7 +27,7 @@ This is the annual report of Grizzly Industries. [a] On page 3, the CEO writes t
 stack max=60 The annual report, page by page
 - @p1 gray 30 30 pages ;; Letter, highlights, discussion
 - @p2 green 18 18 pages ;; Statements and notes
-- @p3 gray 12 12 pages ;; Sales and costs by division
+- @p3 gray 12 12 pages ;; Results by division
 text @who But a reader sees ==@who+0.8 one book==, with our name in it.
 ```
 
