@@ -31,7 +31,7 @@ svg h=560
 <arrow x="0" y="430" width="1680" class="green" data-at="came" text="The entry was made from the schedule" />
 ```
 
-[sch] The controller at Panda Industries hands you a schedule. Panda rents 40 stores, and an {AI|A I} tool read all of the leases and put the whole thing together in four minutes. It's neat, and it adds up. The lease liability is $9 million. [led] You check the general ledger, and there it is, $9 million. It agrees to the dollar. That feels like evidence, doesn't it? But then you ask where the number in the ledger came from. [came] And somebody made that entry from this schedule. So of course they agree. All you've done is check the schedule against itself. [title] In this video, we'll run four checks on this schedule, and one of them will change the audit.
+[sch] The controller at Panda Industries hands you a schedule. Panda rents 40 stores, and the controller says that an {AI|A I} tool read the leases and put the whole thing together in four minutes. It's neat, and it adds up. The lease liability is $9 million. [led] You check the general ledger, and there it is, $9 million. It agrees to the dollar. That feels like evidence, doesn't it? But then you ask where the number in the ledger came from. [came] And somebody made that entry from this schedule. So of course they agree. All you've done is check the schedule against itself. [title] In this video, we'll run four checks on this schedule, and one of them will change the audit.
 
 ## Four questions (four)
 
@@ -54,7 +54,7 @@ It doesn't matter if a report comes from a person, a system, or an {AI|A I} tool
 ```screen
 # Count what went in, and look for what never did
 strip 1
-strip done 1 @ok Yes
+strip done 1 @ok All 40 leases
 svg h=500
 <rect x="6" y="6" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
 <path d="M20 34H68M20 54H68M20 74H50" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
@@ -151,7 +151,7 @@ Start with the count. [all] Panda has 40 signed leases on file. How many of them
 ```screen
 # Go back to the signed lease
 strip 2
-strip done 2 @ok Yes
+strip done 2 @ok 10 out of 10
 [left 50]
 doc Signed lease ;; Store 14
 - @r1 Rent | $100,000 a year
@@ -164,14 +164,14 @@ doc Panda's schedule ;; Store 14
 - @o2 Option to renew | 5 more years
 ```
 
-Next, did the tool read them right? It can misread a number. It can even come up with one that isn't in the contract at all, and it'll look just as neat as the others. So you pick a sample, and you go back to the signed leases. Look at the things that drive the liability. [r1] The rent [r2] agrees. [t1] The first term [t2] agrees. [o1] And the option to renew [o2] agrees, too. Then you take those terms, and you work out the liability yourself. [ok] You check 10 leases, and all 10 are right. So far, this is a good schedule. A lot of people would stop here.
+Next, did the tool read them right? It can misread a number. It can even come up with one that isn't in the contract at all, and it'll look just as neat as the others. So you pick a sample, and you go back to the signed leases. Look at the things that drive the liability. [r1] The rent [r2] agrees. [t1] The first term [t2] agrees. [o1] And the option to renew [o2] agrees, too. Then you take those terms, and the number of years that Panda counted, and you work out the liability yourself. [ok] You check 10 leases, and all 10 are right. So far, this is a good schedule. A lot of people would stop here.
 
 ## Is this what the tool made? (authentic)
 
 ```screen
 # Compare it with what the tool really produced
 strip 3
-strip done 3 @ok Changed by hand
+strip done 3 @ok 12 changed by hand
 svg h=550
 <rect x="0" y="0" width="740" height="524" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <g style="font-family:'Source Serif 4',serif">
@@ -225,10 +225,10 @@ svg h=570
 <path data-at="lim" data-fx="fade" data-hide="1" d="M0 145H900" stroke="var(--green)" stroke-width="5" />
 <g><text x="210" y="516" text-anchor="middle">Panda's schedule</text><text x="210" y="562" text-anchor="middle" font-weight="500">$9.0 million</text></g>
 <g data-at="opt" data-fx="fade"><text x="690" y="516" text-anchor="middle">Options put back</text><text x="690" y="562" text-anchor="middle" font-weight="500">$12.8 million</text></g>
-<g data-at="lim"><text x="950" y="137">The bank's limit on debt</text><text x="950" y="183" font-weight="500">$10 million</text></g>
+<g data-at="lim"><text x="950" y="137">The bank's limit on leases</text><text x="950" y="183" font-weight="500">$10 million</text></g>
 ```
 
-Are changes like this always wrong? No. If Panda really plans to leave store 7, then 5 years is right. So don't look at one change. Look at all 12, and ask which way they lean. Every one of them takes out the option to renew. Not one goes the other way. [opt] If you put those options back, the liability isn't $9 million. It's about $12.8 million. [lim] And Panda's bank says that its debt can't go over $10 million. So the {CFO|C F O} could change the schedule, and had a good reason to want to. That's what you're looking for, an opportunity and an incentive. [ok] That doesn't prove that anybody did anything wrong. But you can't rely on this schedule the way it is. You take those 12 leases, one at a time, and you ask what shows that Panda is leaving.
+Are changes like this always wrong? No. If Panda really plans to leave store 7, then 5 years is right. So don't look at one change. Look at all 12, and ask which way they lean. Every one of them takes out the option to renew. Not one goes the other way. [opt] If you put those options back, the liability isn't $9 million. It's about $12.8 million. [lim] And Panda's bank says that its lease liability can't go over $10 million. So the {CFO|C F O} could change the schedule, and had a good reason to want to. That's what you're looking for, an opportunity and an incentive. [ok] That doesn't prove that anybody did anything wrong. But you can't rely on this schedule the way it is. You take those 12 leases, one at a time, and you ask what shows that Panda is leaving.
 
 ## Now try a filter (query)
 
@@ -250,7 +250,7 @@ table The filter | What it leaves out
 note @fix Read the filter, test its edges, and run it yourself
 ```
 
-You won't always have an {AI|A I} tool. Most reports come from a query, and somebody wrote the filter. So here's one for you. You asked for everything that customers owe at the end of Year 2, and Panda ran this. [c1] It pulls each customer and its balance [c2] from the receivables. [c3] It takes invoices from after January 1, Year 2, [c4] and customers that are marked active. What's missing? [stop] Stop the video here, and work it out. [pause 8] [done] Two things. [a1] The date leaves out January 1. But the bigger problem is everything before it. [b1] If a bill from Year 1 still hasn't been paid, it's not on your list. [a2] And the word active [b2] leaves out any customer that Panda has marked as something else, like one that's in a dispute. Those are the balances that you worry about most, and they're the ones that disappeared. What's left looks great. [fix] So whenever you get a report, ask to see the filter, check what happens at the edges, and run it yourself.
+It won't always be an {AI|A I} tool. Most reports come from a query, and somebody wrote the filter. So here's one for you. You asked for everything that customers owe at the end of Year 2, and Panda ran this. [c1] It pulls each customer and its balance [c2] from the receivables. [c3] It takes invoices from after January 1, Year 2, [c4] and customers that are marked active. What's missing? [stop] Stop the video here, and work it out. [pause 8] [done] Two things. [a1] The date leaves out January 1. But the bigger problem is everything before it. [b1] If a bill from Year 1 still hasn't been paid, it's not on your list. [a2] And the word active [b2] leaves out any customer that Panda has marked as something else, like one that's in a dispute. Those are the balances that you worry about most, and they're the ones that disappeared. What's left looks great. [fix] So whenever you get a report, ask to see the filter, check what happens at the edges, and run it yourself.
 
 ## Before you answer (recap)
 

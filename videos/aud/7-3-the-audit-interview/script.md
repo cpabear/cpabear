@@ -121,7 +121,7 @@ stack max=500 December sales to Cub and Sloth
 - @s2 gray 350 $350,000 ;; Could still come back
 ```
 
-So what have you got? A sales manager's word. And inquiry alone is rarely enough evidence. It doesn't matter how honest they sounded. But it told you where to look, and that's worth a lot. So you go and look. First, you read the contract with Cub. [d1] Here's the order, [d2] here's the price, [d3] and there it is. Cub has 90 days to return whatever it doesn't sell. Then you check what came back after year-end. In December, Grizzly recorded $500,000 of sales to those two customers. [s1] By the end of January, $150,000 of it was back in Grizzly's warehouse. [s2] And the rest of it could still come back. So now you have a real question. Did Grizzly record this revenue too early? And it's not based on a chat over coffee anymore. You have a contract, and you have the returns.
+So what have you got? A sales manager's word. And inquiry alone is rarely enough evidence. It doesn't matter how honest they sounded. But it told you where to look, and that's worth a lot. So you go and look. First, you read both contracts. This one is Cub's. [d1] Here's the order, [d2] here's the price, [d3] and there it is. Cub has 90 days to return whatever it doesn't sell. Sloth's contract says the same. Then you check what came back after year-end. In December, Grizzly recorded $500,000 of sales to those two customers. [s1] By the end of January, $150,000 of it was back in Grizzly's warehouse. [s2] And the rest of it could still come back. So now you have a real question. Did Grizzly record this revenue too early? And it's not based on a chat over coffee anymore. You have the contracts, and you have the returns.
 
 ## Now think about Monday (monday)
 

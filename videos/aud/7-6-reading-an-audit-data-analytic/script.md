@@ -70,7 +70,7 @@ svg h=660
 <g data-at="ex" data-fx="fade"><text x="1150" y="330" font-weight="500">100 units, $12,000</text><text x="1150" y="376" class="ax">$120 for each one</text></g>
 ```
 
-Before you look at the odd ones, ask why the others line up. Polar sells one thing, a cooler, for $120. Along the bottom is how many were shipped, and that comes from the warehouse. Up the side is how much was recorded, and that comes from accounting. [ex] So if the warehouse shipped 100 of them, accounting should have $12,000. [ln] Every sale should be somewhere on this line. That's your expectation. And it's a good test, because the two numbers come from two different places. If you don't know what you expect to see, a chart is only a picture.
+Before you look at the odd ones, ask why the others line up. Polar sells one thing, a cooler, for $120. Along the bottom is how many were shipped, and that comes from the warehouse. Up the side is how much was recorded, and that comes from accounting. [ex] So if the warehouse shipped 100 of them, accounting should have about $12,000. [ln] Every sale should be close to this line, give or take a small discount or a delivery charge. That's your expectation. And it's a good test, because the two numbers come from two different places. If you don't know what you expect to see, a chart is only a picture.
 
 ## Pick the right chart (five)
 
@@ -237,7 +237,7 @@ svg h=660
 <g data-at="fk" data-fx="fade"><text x="1150" y="330" font-weight="500">A sale that never happened</text><text x="1150" y="376" class="ax">200 units, $24,000</text></g>
 ```
 
-Now, what if all 60 dots were on the line? Would you be done? It's tempting to say yes. But say that somebody made up a sale. They wrote up 200 units, at the normal price, and they faked the shipping record to go with it. Where does that dot go? [fk] It goes right on the line, with all of the honest ones. This chart looks for the wrong price, and there's nothing wrong with this one's price. So when a test finds nothing, ask if it could have found the thing that you're worried about. And ask if the data was any good. No exceptions doesn't mean no misstatements.
+Now, what if all 60 dots were on the line? Would you be done? It's tempting to say yes. But say that somebody made up a sale. They wrote up 200 units, at the normal price, and they faked the shipping record to go with it. Where does that dot go? [fk] It goes right on the line, with all of the honest ones. This chart looks for amounts that don't fit what was shipped, and this one fits perfectly. So when a test finds nothing, ask if it could have found the thing that you're worried about. And ask if the data was any good. No exceptions doesn't mean no misstatements.
 
 ## Four kinds of questions (kinds)
 

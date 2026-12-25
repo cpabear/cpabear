@@ -30,7 +30,7 @@ table Level | The price comes from | Risk
 note @std Private company or public? ;; @std2 AU-C 540, or AS 2501, with the same three approaches
 ```
 
-You may remember the fair value hierarchy from FAR. For an auditor, it's a map of where to spend your time. [l1] Level 1 [l1a] is a quoted price in an active market. [l1b] There's hardly any judgment in it, so the risk is low. [l2] Level 2 [l2a] uses other things that you can observe, like trades of similar bonds. [l3] And level 3 [l3a] comes from a model, with inputs that nobody outside can see. [l3b] That's where the judgment is, so that's where the risk is. [l2b] Level 2 is in between. [std] If Polar's a private company, you follow {AU-C|A U C} 540, and if it's public, it's the PCAOB's AS 2501. [std2] For this, they point you to the same approaches.
+You may remember the fair value hierarchy from FAR. For an auditor, it's a map of where to spend your time. [l1] Level 1 [l1a] is a quoted price in an active market. [l1b] There's hardly any judgment in it, so the risk is low. [l2] Level 2 [l2a] uses other things that you can observe, like trades of similar bonds. [l3] And level 3 [l3a] comes from a model, with inputs that you can't look up anywhere. [l3b] That's where the judgment is, so that's where the risk is. [l2b] Level 2 is in between. [std] If Polar's a private company, you follow {AU-C|A U C} 540, and if it's public, it's the PCAOB's AS 2501. [std2] For this, they point you to the same approaches.
 
 ## The easy one (easy)
 
@@ -100,7 +100,7 @@ columns h=440 $
 note @bias Which way does each choice push the value? ;; If it is always up, that is a sign of bias
 ```
 
-So you look at similar companies, and they're closer to 12.5%. That doesn't sound like much. But watch what it does. [c2] At Polar's 10%, the stake is worth $2,000,000. [c3] At 12.5%, it's worth $1,600,000. That's $400,000 gone, and the cash didn't change at all. [c1] And if somebody used 8%, it'd be $2,500,000. That's why level 3 needs so much attention. A small change that sounds reasonable can move the value by more than all of the shares and bonds could be off. [bias] So look at all of management's choices together. If every one of them happens to push the value up, that's a sign of bias.
+So you look at similar companies, and they're closer to 12.5%. That doesn't sound like much. But watch what it does. [c2] At Polar's 10%, the stake is worth $2,000,000. [c3] At 12.5%, it's worth $1,600,000. That's $400,000 gone, and the cash didn't change at all. [c1] And if somebody used 8%, it'd be $2,500,000. That's why level 3 needs so much attention. A small change that sounds reasonable just moved the value by almost as much as all of the listed shares are worth. [bias] So look at all of management's choices together. If every one of them happens to push the value up, that's a sign of bias.
 
 ## What happened after year-end? (after)
 
@@ -116,7 +116,7 @@ note @g1 The sale helps you ;; It shows what buyers would pay
 note @g2 The fall does not count ;; Though it may need a disclosure
 ```
 
-There are three ways to test an estimate like this. You can test how Polar did it. You can work out your own number. We've done some of both. And the third way is to wait, and see what happens. [d1] The price that you're testing is for December 31. [d2] In January, a company a lot like Fern gets sold, and the price fits with a rate of about 12.5%. [g1] That's great evidence, because it shows what buyers were willing to pay at about that time. [d3] Then in February, the whole market falls. Does that make the December number wrong? [g2] No. Nobody knew that in December. You're judging the value on that date, not guessing where it goes next. If the fall is big enough, Polar may have to disclose it.
+There are three ways to test an estimate like this. You can test how Polar did it. You can work out your own number. We've done some of both. And the third way is to wait, and see what happens. [d1] The price that you're testing is for December 31. [d2] In January, a company a lot like Fern gets sold, and the price fits with a rate of about 12.5%. [g1] That's great evidence, because it shows what buyers were willing to pay at about that time. So Polar's $2,000,000 looks about $400,000 too high, and you'd ask Polar to correct it. [d3] Then in February, the whole market falls. Does that make the December number wrong? [g2] No. Nobody knew that in December. You're judging the value on that date, not guessing where it goes next. If the fall is big enough, Polar may have to disclose it.
 
 ## Would you take it? (try)
 

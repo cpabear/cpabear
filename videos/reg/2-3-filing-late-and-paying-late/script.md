@@ -88,8 +88,7 @@ Filing late is the fast one. It's 5% a month, so ten times as fast. Now, Theo di
 
 ```screen
 # The first five months are the expensive ones
-cap The penalty, as a percent of the unpaid tax
-chart h=410 x=0..12 y=0..30:10 % xt="0 April 15, 5 5 months, 12 12 months"
+chart h=440 x=0..12 y=0..30:10 % xt="0 April 15, 5 5 months, 12 12 months"
 - @theo line green 0,0 5,25 12,28.5 at=6.6,22.7 ;; Files nothing
 - @nora line gray 0,0 12,6 at=8,8 ;; Files on time
 - @five vline gray 5

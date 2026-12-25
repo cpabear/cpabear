@@ -29,7 +29,7 @@ bridge h=440 $
 - @b1 (start) Before the sale | -250,000
 - @b2 The gain | +450,000
 - @b3 (total) Reported profit | 200,000
-note @bank Cub's bank wants to see a profit ;; So somebody at Cub needed this sale.
+note @bank Cub's bank wants to see a profit ;; So somebody at Cub may have needed this sale.
 ```
 
 First, look at what that sale did. [b1] Without it, Cub lost $250,000 this year. [b2] Add the gain, [b3] and it made $200,000. One deal did that, and it had nothing to do with showing movies. [bank] Cub also has a bank loan, and the bank wants to see a profit. None of that proves anything. Companies sell old equipment all the time. But when one deal matters this much, we want to know why it happened.
@@ -55,7 +55,7 @@ svg h=580
 <text data-at="d5" x="960" y="514">Nobody else approved it</text>
 ```
 
-So we get the agreement, and we read it. For each line, we ask if two strangers would've done it this way. [c1] It's dated December 29. [d1] That's two days before the year ended. [c2] The price is $600,000. [d2] We call a dealer, who'd give us about $200,000. [c3] And look at the payment. [d3] Juniper doesn't have to pay for 18 months, and there's no interest. So Cub hasn't been paid anything yet. [c4] We look up Juniper, [d4] and it was less than two months old when it bought them. It doesn't have a website, or any employees that we can find. [c5] And Rosa Vega signed for Cub. She's the CEO, [d5] and we can't find anyone else who approved it. A deal like this is called a significant unusual transaction. It might be fine. But we need to understand what it's for.
+So we get the agreement, and we read it. For each line, we ask if two strangers would've done it this way. [c1] It's dated December 29. [d1] That's two days before the year ended. [c2] The price is $600,000. [d2] We call a dealer, who'd give us about $200,000. [c3] And look at the payment. [d3] Juniper doesn't have to pay for 18 months, and there's no interest. So Cub hasn't been paid anything yet. [c4] We look up Juniper, [d4] and it was less than two months old when it bought the projectors. It doesn't have a website, or any employees that we can find. [c5] And Rosa Vega signed for Cub. She's the CEO, [d5] and we can't find anyone else who approved it. A deal like this is called a significant unusual transaction. It might be fine. But we need to understand what it's for.
 
 ## Same street, same number (match)
 
@@ -146,7 +146,7 @@ doc Note 9 ;; Related party transactions
 note @prove Can Cub prove it? ;; If not, and the line stays, our opinion is qualified or adverse.
 ```
 
-So what does Cub have to tell people? [n1] It has to say how the buyer is related to Cub, [n2] what the deal was, [n3] how much it was for, [n4] and how much is still owed. And Cub wants to add one more line. [n5] It says that Juniper got the same terms as anyone would. That's called an arm's-length claim. [prove] Cub can only say it if it can back it up. We have a dealer who'd pay $200,000. [cut] So it has to come out. If Cub won't take it out, that's a departure from GAAP, and our opinion is qualified or adverse. And a good note doesn't fix a bad number. If Juniper only has $4,000, and it can't pay, then that $600,000 receivable is too high, whatever the note says.
+So what does Cub have to tell people? [n1] It has to say how the buyer is related to Cub, [n2] what the deal was, [n3] how much it was for, [n4] and how much is still owed. And Cub wants to add one more line. [n5] It says that Juniper got the same terms as anyone would. That's called an arm's-length claim. [prove] Cub can only say it if it can back it up. We have a dealer who'd pay $200,000. [cut] So it has to come out. If Cub won't take it out, that's a departure from GAAP, and our opinion is qualified or adverse. And a good note doesn't fix a bad number. Juniper has $4,000. If it can't pay the rest, that $600,000 receivable is too high, whatever the note says.
 
 ## Before you answer (recap)
 

@@ -164,8 +164,8 @@ Here's one from the book. It's a summary for Bear Co., with three errors that ma
 
 ```screen
 # Together, they make income $345,000 too high
-[left 44]
-stack max=360000
+[left 54]
+stack max=345000
 - @b1 gray 140000 $140,000 ;; Inventory
 - @b2 gray 95000 $95,000 ;; Wages
 - @b3 green 110000 $110,000 ;; Projected
@@ -183,4 +183,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time somebody says that an error is too small, ask what it's sitting next to. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll do a whole simulation, where one small number would put a company in breach of its loan. [date] See you there.
+So the next time somebody says that an error is too small, ask what it's sitting next to. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll do a whole simulation, where a few small errors are hiding a broken loan covenant. [date] See you there.

@@ -101,8 +101,9 @@ cards
 - @i1 :file-text: Inspect ;; The signature on a real one
 - @i2 :binoculars: Observe ;; Watch somebody do it
 - @i3 :repeat: Reperform ;; Do it again yourself
-note @no Never enough alone ;; An answer to a question
-note @jd Proves only the design ;; A job description
+list
+- (x@no) @no Only asking ;; Never enough by itself
+- (x@jd) @jd A job description ;; Proves only the design
 ```
 
 The other three all have good designs. So we go to the second question. Is anybody using them? You should ask, [no] but asking is never enough by itself. You need to see one. [i1] If the control leaves something behind, like a signature, you can inspect it. [i2] If it doesn't, you can stand there and watch. [i3] Or you can do it again yourself, and see if you get the same thing. [jd] And a job description won't do it, because that only proves that somebody wrote the control down. One real one, from this year, is enough to show that it's being used.
@@ -124,14 +125,14 @@ It's November, so let's go and look. [c1] We ask for the report on unbilled ship
 ```screen
 # Two bad designs, one not in use, and two that pass
 table The control | Good design? | In use?
-- @m1 Credit check | @m1a ==@m1a No== | @m1b Yes
-- @m2 Credits to customers | @m2a ==@m2a No== | @m2b Yes
+- @m1 Credit check | @bad ==@bad No== | @use Yes
+- @m2 Credits to customers | @bad ==@bad No== | @use Yes
 - @m3 Unbilled shipments | @m3a Yes | @m3b ==@m3b No==
-- @m4 Reconciliation | @m4a Yes | Yes
-- @m5 Manual entries | @m5a Yes | Yes
+- @m4 Reconciliation | @both Yes | Yes
+- @m5 Manual entries | @both Yes | Yes
 ```
 
-So here's the whole thing. [m1] The credit check. [m1a] Bad design, [m1b] and in use. [m2] The credits. [m2a] Bad design, [m2b] and in use. [m3] The unbilled report. [m3a] Good design, [m3b] and not in use. [m4] The reconciliation, [m4a] and yes to both. [m5] The manual entries, [m5a] and yes to both. Does it matter which kind of no it is? It does to Bear. A bad design means that somebody has to change the rule. If it's just not in use, somebody has to go and do it.
+So here's the whole thing. [m1] The credit check [m2] and the credits [use] are both in use every day, [bad] and neither design can do the job. [m3] The unbilled report [m3a] has a good design, [m3b] and nobody's using it. [m4] The reconciliation [m5] and the manual entries [both] get two yeses each. Does it matter which kind of no it is? It does to Bear. A bad design means that somebody has to change the rule. If it's just not in use, somebody has to go and do it.
 
 ## What the auditor does next (next)
 

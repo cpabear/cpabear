@@ -118,7 +118,7 @@ Before you size a sample, check that you need one. [q1] Do you plan to rely on t
 
 ```screen
 # Find the sample size for each plan
-[left 40]
+[left 42]
 table Company | Tolerate | Expect
 - @p1 Honey | 6% | 1%
 - @p2 Sloth | 8% | 2%

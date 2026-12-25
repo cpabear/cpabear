@@ -49,9 +49,9 @@ So here's how to sort the pages that aren't in the statements. [f1] First, does 
 
 ```screen
 # Other information: read it, and compare
-svg h=430
-<g style="font-family:'Source Serif 4',serif;font-size:32px"><rect x="0" y="0" width="1680" height="410" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<path d="M840 0V410" stroke="var(--line)" stroke-width="3" />
+svg h=440
+<g style="font-family:'Source Serif 4',serif;font-size:32px"><rect x="0" y="0" width="1680" height="424" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<path d="M840 0V424" stroke="var(--line)" stroke-width="3" />
 <rect data-at="r1+0.4" data-fx="sweep" x="51.5" y="117.4" width="327.9" height="14.7" fill="var(--marker)" />
 <rect data-at="r2+0.4" data-fx="sweep" x="51.5" y="227.4" width="333.8" height="14.7" fill="var(--marker)" />
 <rect data-at="r1+1" data-fx="sweep" x="891.5" y="167.4" width="95.5" height="14.7" fill="var(--marker)" />

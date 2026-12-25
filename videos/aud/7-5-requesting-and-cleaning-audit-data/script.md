@@ -20,7 +20,7 @@ table Check | What the computer said
 - @f4 707 | Paid to a stranger
 ```
 
-You're looking for fake employees at Koala Inc. So you get the payroll file, and you run a simple test. Was everybody who got a paycheck on the staff that day? It takes about a second, and the computer flags four checks. [f1] Somebody was paid before they were hired. [f2] Somebody was paid twice. [f3] One check went to nobody at all. [f4] And one went to a person who isn't on the staff list. In a payroll of seven checks! Do you go straight to the controller? Please don't. Three of these four are the file's fault, and you'd look pretty silly. [title] In this video, we'll ask for the data the right way, clean it up, and find the one that's real.
+You're looking for fake employees at Koala Inc. So you get the payroll file, and you run two simple tests. Was everybody who got a paycheck on the staff that day? And did anybody get more than one? It takes about a second, and the computer flags four checks. [f1] Somebody was paid before they were hired. [f2] Somebody was paid twice. [f3] One check went to nobody at all. [f4] And one went to a person who isn't on the staff list. In a payroll of seven checks! Do you go straight to the controller? Please don't. Three of these four are the file's fault, and you'd look pretty silly. [title] In this video, we'll ask for the data the right way, clean it up, and find the one that's real.
 
 ## Ask for exactly what you need (ask)
 
@@ -89,7 +89,7 @@ svg h=560
 <text data-at="pk" data-fx="fade" x="1020" y="546" class="ax">One for each person</text>
 ```
 
-Why two tables? Because a database tries to keep each fact in one place. [pay] The paychecks table has one row for each check. [emp] The employees table has one row for each person. A row is called a record, and a column is called a field. Now look at check 703. It doesn't say whose it is. It only says 213. [key] So you go to the other table, and find 213, and that's Kit, who was hired on October 1. [pk] In the employees table, that number is the primary key. Every person has one, and no two are the same. [fk] In the paychecks table, the same number is a foreign key, because it points to a different table. When you match them up like that, it's called a join. And our whole test is one join. Take every paycheck, and look for the person.
+Why two tables? Because a database tries to keep each fact in one place. [pay] The paychecks table has one row for each check. [emp] The employees table has one row for each person. A row is called a record, and a column is called a field. Now look at check 703. It doesn't say whose it is. It only says 213. [key] So you go to the other table, and find 213, and that's Kit, who was hired on October 1. [pk] In the employees table, that number is the primary key. Every person has one, and no two are the same. [fk] In the paychecks table, the same number is a foreign key, because it points to a different table. When you match them up like that, it's called a join. And our first test is just one join. Take every paycheck, and look for the person.
 
 ## Count before you run (count)
 
@@ -145,7 +145,7 @@ svg h=680
 <g data-at="d"><text x="1060" y="448" font-weight="500">1 row too many</text><text x="1060" y="494" class="ax">$2,600 too much</text></g>
 ```
 
-But not yet. Before you run anything, count. [f] The file that you got has 8 rows, and they add up to $23,000. [s] Koala's system says that there were 7 checks, for $20,400. [d] So you've got one row too many, and $2,600 too much. Is there a row for $2,600? [twice] There are two of them, and they're both check 704. The system only knows about one. So nobody was paid twice. Somebody copied a row when they made the file. That's one flag gone, and you didn't even need the test.
+But not yet. Before you run anything, count. [f] The file that you got has 8 rows, and they add up to $23,000. [s] Koala's system says that there were 7 checks, for $20,400. [d] So you've got one row too many, and $2,600 too much. Is there a row for $2,600? [twice] There are two of them, and they're both check 704. The system only knows about one. So nobody was paid twice. Somebody copied a row when they made the file. That's one flag gone, and all you did was count.
 
 ## Clean it, and write it down (clean)
 
@@ -197,7 +197,7 @@ svg h=680
 </g>
 <g data-at="m2"><text x="1060" y="328" font-weight="500">This is December 5</text><text x="1060" y="374" class="ax">Sydney writes the day first</text></g>
 <g data-at="m1"><text x="1060" y="444" font-weight="500">A copy</text><text x="1060" y="490" class="ax">The same check number</text></g>
-<g data-at="m3"><text x="1060" y="560" font-weight="500">Employee 216</text><text x="1060" y="606" class="ax">Looked up in Koala's system</text></g>
+<g data-at="up" data-fx="fade" data-hide="1"><text x="1060" y="560" font-weight="500">Employee 216</text><text x="1060" y="606" class="ax">Looked up in Koala's system</text></g>
 --- @after
 # The clean file has to agree with the system
 svg h=694
@@ -244,7 +244,7 @@ svg h=694
 <g data-at="tie"><text x="1060" y="578" font-weight="500">It agrees</text><text x="1060" y="624" class="ax">With Koala's system</text></g>
 ```
 
-Now you can clean it. [m1] The second row for 704 goes. [m2] Next, look at the date on 703. Every other check says 12/05, and this one says 05/12. It was paid out of the office in Sydney, and they write the day first. So it isn't May 12. It's December 5, and Kit was hired in October. That's the second flag gone. [m3] And check 706 has no employee number. What would you do with it? The easy thing is to delete the row. But then you'd have 6 checks and $17,700, and there'd be a real paycheck that nobody ever looked at. And don't guess, either. Look it up. Koala's system says that it's employee 216. For each of these, write down what you changed, and why. [after] And when you're done, count again. [tie] 7 checks, and $20,400. It agrees with the system. If it doesn't, then your cleaning broke something.
+Now you can clean it. [m1] The second row for 704 goes. [m2] Next, look at the date on 703. Every other check says 12/05, and this one says 05/12. It was paid out of the office in Sydney, and they write the day first. So it isn't May 12. It's December 5, and Kit was hired in October. That's the second flag gone. [m3] And check 706 has no employee number. What would you do with it? The easy thing is to delete the row. But then you'd have 6 checks and $17,700, and there'd be a real paycheck that nobody ever looked at. And don't guess, either. Look it up. [up] Koala's system says that it's employee 216. For each of these, write down what you changed, and why. [after] And when you're done, count again. [tie] 7 checks, and $20,400. It agrees with the system. If it doesn't, then your cleaning broke something.
 
 ## Now run it (run)
 
@@ -257,7 +257,7 @@ table Check | What the computer said | What it was
 - (hl@w4) @r4 707 | Paid to a stranger | @w4 Find out
 ```
 
-So now run the test. [r1] 703 was [w1] a date. [r2] 704 was [w2] a copied row. [r3] 706 was [w3] a blank. [r4] And 707 is still there. It's a check for $3,500, and it went to employee 219. There's no employee 219. [w4] So is it a fake employee? You don't know that yet. Maybe somebody started on Monday, and they haven't been set up. Now you go and ask, and you look at who approved it, and which bank account the money went to. But look at what you've got. One good question, and not four bad ones.
+So now run the tests again. [r1] 703 was [w1] a date. [r2] 704 was [w2] a copied row. [r3] 706 was [w3] a blank. [r4] And 707 is still there. It's a check for $3,500, and it went to employee 219. There's no employee 219. [w4] So is it a fake employee? You don't know that yet. Maybe somebody started on Monday, and they haven't been set up. Now you go and ask, and you look at who approved it, and which bank account the money went to. But look at what you've got. One good question, and not four bad ones.
 
 ## A new file (hash)
 
@@ -278,7 +278,7 @@ table tight Check 702 | File | System
 note @name A sum like this is called a hash total ;; It means nothing, except that it has to match
 ```
 
-One more. Say that Koala sends you a new file, and the totals come with it. [h1] The number of checks agrees. [h2] The dollars agree. [h3] And then somebody has added up all of the employee numbers, which sounds like a strange thing to do. The file says 1,507, and the system says 1,500. What happened? [stop] Stop the video here, and work it out. [pause 8] [done] One of the employee numbers has changed. You go through them one by one, and it's check 702. [c1] The amount is right. [c2] But in the system, it goes to employee 212, and in your file, it goes to 219. [c3] The count can't see that, and the dollars can't see it, either. [name] That's why people add up numbers that you'd never add up. It's called a hash total. The answer doesn't mean anything. It just has to be the same on both sides.
+One more. Say that Koala sends you a new file, and the totals come with it. [h1] The number of checks agrees. [h2] The dollars agree. [h3] And then somebody has added up all of the employee numbers, which sounds like a strange thing to do. The file says 1,507, and the system says 1,500. What happened? [stop] Stop the video here, and work it out. [pause 8] [done] One of the employee numbers has changed. You go through them one by one, and it's check 702. [c1] The amount is right. [c2] But in the system, it goes to employee 212, and in your file, it goes to 219. [c3] The count can't see that, and the dollars can't see it, either. [name] That's why people add up numbers that you'd never add up. It's a hash total, the same check that a client runs on a batch of invoices. The answer doesn't mean anything. It just has to be the same on both sides.
 
 ## Before you answer (recap)
 
@@ -296,7 +296,7 @@ So here's the order. [r1] Ask for exactly what you need, and for the totals. [r2
 
 ## One from the book (question)
 
-Here's one from the chapter. Grizzly wants to match its invoices with purchase orders and receiving reports, all of them, by computer. The files have come in. What do you have to do before you run the match? Notice the word before. [stop] Stop the video here, and work it out. [pause 8]
+Here's one from the book. You're going to match Grizzly's purchase invoices with its orders and its receiving reports, all of them, by computer. The files have come in. What do you have to do before you run the match? Notice the word before. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
@@ -306,7 +306,7 @@ Here's one from the chapter. Grizzly wants to match its invoices with purchase o
 table tight In order |
 - @k1 First | Agree the files
 - @k2 Then | Run the match
-- @k3 Last | Check exceptions
+- @k3 Last | Test the results
 [right]
 answers
 - @ok Reconciling each extract to its source system's totals and record counts

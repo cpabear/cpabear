@@ -33,7 +33,7 @@ table  | Kodiak | You
 note @must If inventory is material, you attend ;; @unless Unless it is impracticable, and "it costs too much" does not count
 ```
 
-First, whose job is it? It's Kodiak's count. You don't take the inventory. You watch them take it. [r1] Before the count, [r1a] they write the instructions, [r1b] and you read them. [r2] During the count, [r2a] they count everything, [r2b] and you watch, and test some of it. [r3] And afterward, [r3a] they finish the list, [r3b] and you tie your tests to it. [must] If the inventory is material, the standards say that you attend. That's true for a public company, and for a private one. [unless] The only way out is if it's impracticable. Maybe it's somewhere that isn't safe. But if it's just far away, or expensive, or it's on New Year's Eve, you still go.
+First, whose job is it? It's Kodiak's count. You don't take the inventory. You watch them take it. [r1] Before the count, [r1a] they write the instructions, [r1b] and you read them. [r2] During the count, [r2a] they count everything, [r2b] and you watch, and test some of it. [r3] And afterward, [r3a] they finish the list, [r3b] and you tie your tests to it. [must] If the inventory is material, the standards say that you attend. That's true for a public company, and for a private one. [unless] The only way out is if it's impracticable. Maybe it's somewhere that isn't safe, and even then, you need some other evidence. But if it's just far away, or expensive, or it's on New Year's Eve, you still go.
 
 ## Read the plan first (before)
 
@@ -108,7 +108,7 @@ list
 - @f3 Compare it with the perpetual records
 ```
 
-The count's over, and everybody goes home. But a list can change after you leave, so there's more to do. Start with the tags. [t1] 462 were used, [t2] three were voided, [t3] and 35 never came out of the box. [t4] That's 500, and that's how many they handed out. So nobody added a tag, and nobody lost one. [f1] Then take your own test counts, and find them on the final list. If you counted 48 tents, it'd better say 48. [f2] Multiply some of the quantities by the prices, and check that the list adds up. [f3] And if Kodiak keeps perpetual records, compare them with the count, and look into any big differences.
+The count's over, and everybody goes home. But a list can change after you leave, so there's more to do. Start with the tags. [t1] 462 were used, [t2] three were voided, [t3] and 35 came back unused. [t4] That's 500, and that's how many they handed out. So nobody added a tag, and nobody lost one. [f1] Then take your own test counts, and find them on the final list. If you counted 48 tents, it'd better say 48. [f2] Multiply some of the quantities by the prices, and check that the list adds up. [f3] And if Kodiak keeps perpetual records, compare them with the count, and look into any big differences.
 
 ## What if they counted early? (rollforward)
 

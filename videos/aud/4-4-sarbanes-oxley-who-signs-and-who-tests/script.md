@@ -163,7 +163,7 @@ Here's one from the book. The board of a public company did a favor for its CFO,
 ```screen
 # A loan to an executive is out, at any rate
 [left 47]
-table Kodiak's facts | Does it matter?
+table Kodiak's facts | Matters?
 - @a It is an issuer | Yes
 - (hl@b2) @b A loan to the CFO | Yes
 - @c A fair interest rate | No

@@ -136,7 +136,7 @@ svg h=430
 <g data-at="bill" data-fx="fade"><circle cx="1300" cy="220" r="13" fill="var(--text)" /><text x="1300" y="282" text-anchor="middle">This bill: $22</text></g>
 ```
 
-These days, a computer usually does the matching. It checks every bill, and it never gets tired. But somebody has to tell it how close is close enough. We agreed to $20. [bill] The bill says $22. [t10] Say that the setting allows a price to be off by 10%. Then $22 goes right through. [t2] If it's set at 2%, anything over $20.40 stops, and somebody looks at it. It's the same control, and one of them would've lost you the money. So an auditor asks two things. What's the setting? And who can change it? If the general IT controls are good, you can test an automated match once. If they aren't, once doesn't tell you much.
+These days, a computer usually does the matching. It checks every bill, and it never gets tired. But somebody has to tell it how close is close enough. We agreed to $20. [bill] The bill says $22. [t10] Say that the setting allows a price to be off by 10%. Then $22 goes right through. [t2] If it's set at 2%, anything over $20.40 stops, and somebody looks at it. It's the same control, and one of them would've let the wrong price through. So an auditor asks two things. What's the setting? And who can change it? If the general IT controls are good, you can test an automated match once. If they aren't, once doesn't tell you much.
 
 ## Which control would you test? (key)
 

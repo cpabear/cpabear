@@ -150,9 +150,9 @@ And sometimes, the number isn't enough. Let's say that Grizzly has a terrible ye
 # Set materiality for three clients
 [left 70]
 table tight The client | What we know | Use
-- @c1 Steady shop | Income of $900,000 in 6 months | 5%
-- @c2 Food bank | Expenses of $6,000,000 | 1%
-- @c3 Small bank | Assets of $800,000,000 | 0.5%
+- @c1 Steady shop | 6-month income: $900,000 | 5%
+- @c2 Food bank | Expenses: $6,000,000 | 1%
+- @c3 Small bank | Assets: $800,000,000 | 0.5%
 [right]
 countdown Three numbers
 --- @done

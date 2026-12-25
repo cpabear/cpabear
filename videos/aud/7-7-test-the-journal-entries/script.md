@@ -85,10 +85,10 @@ tacct Sales revenue, from the file
 table tight Sales |
 - @t1 Trial balance | $9,464,000
 - @t2 From the file | 9,079,000
-- (total) @t3 Missing | $385,000
+- (total) @t3 Difference | $385,000
 ```
 
-Part 1. Before you test any entries, you need to know that you've got all of them. If somebody wanted to hide an entry, the easiest way would be to leave it out of the file. So you do a roll-forward. Take the balance at the beginning, add what's in the file, and see if you get to the balance at the end. Sales are a credit account, so credits add, and debits subtract. [b0] It starts the year at zero. [b1] Add the credits, $9,212,400. [b2] Take off the debits, $133,400. [b3] That gets you to $9,079,000. [t1] But the trial balance says $9,464,000. [t2] [t3] So $385,000 of sales is in the ledger, and it's not in your file.
+Part 1. Before you test any entries, you need to know that you've got all of them. If somebody wanted to hide an entry, the easiest way would be to leave it out of the file. So you do a roll-forward. Take the balance at the beginning, add what's in the file, and see if you get to the balance at the end. Sales are a credit account, so credits add, and debits subtract. [b0] It starts the year at zero. [b1] Add the credits, $9,212,400. [b2] Take off the debits, $133,400. [b3] That gets you to $9,079,000. [t1] But the trial balance says $9,464,000. [t2] [t3] So the ledger has $385,000 more in sales than your file does.
 
 ## The same thing with a liability (accrued)
 
@@ -106,7 +106,7 @@ tacct Accrued liabilities, from the file
 table tight The liability |
 - @t1 Trial balance | $354,000
 - @t2 From the file | 340,000
-- (total) @t3 Missing | $14,000
+- (total) @t3 Difference | $14,000
 ```
 
 Next is accrued liabilities. It's a credit account, too, but this one doesn't start at zero. [b0] It starts at $286,500. [b1] Add the credits. [b2] Take off the debits. [b3] You get $340,000. [t1] The trial balance says $354,000, [t2] [t3] so it's off by $14,000. Here's the mistake to look out for. The exhibit does cash first, and cash is a debit account. If you do this one the same way, and add the debits, you'll get a difference of $121,000, and it doesn't mean anything. So before you add anything up, ask which side the account is on.

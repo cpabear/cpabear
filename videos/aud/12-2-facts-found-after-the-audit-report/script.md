@@ -52,7 +52,7 @@ flow
 - @fin (end) A subsequently discovered fact: we have to respond
 ```
 
-Does every phone call count? No. There are two tests. [q1] First, did it exist on the date of our report? Let's say that the controller calls because a warehouse burned down yesterday. That's bad news, but it wasn't true on March 5. There was nothing for us to miss. [a1] We have no duty to act on it. [q2] Second, if we'd known about it then, might it have changed our report? [a2] A $300 mistake wouldn't have. Now try the made-up customer. It was just as made up on March 5, and $300,000 is material to Bear. So it passes both tests. [fin] That's called a subsequently discovered fact, and we have to respond to it. Bear isn't a public company, so these are the AICPA's rules. The PCAOB's work the same way.
+Does every phone call count? No. There are two tests. [q1] First, did it exist on the date of our report? Let's say that the controller calls because a warehouse burned down yesterday. That's bad news, but it wasn't true on March 5. There was nothing for us to miss. [a1] We have no duty to act on it. [q2] Second, if we'd known about it then, might it have changed our report? [a2] A $300 mistake wouldn't have. Now try the made-up customer. It was made up on March 5, too, and $300,000 is material to Bear. So it passes both tests. [fin] That's called a subsequently discovered fact, and we have to respond to it. Bear isn't a public company, so these are the AICPA's rules. The PCAOB's work the same way.
 
 ## Before the report goes out (before)
 

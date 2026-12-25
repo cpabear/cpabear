@@ -99,17 +99,17 @@ Here's how. [y1] In Year 1, a company earns $150,000. That's a good year. So it 
 # Every one of these is inside our range
 svg h=540
 <g data-at="lean" data-hide="1" data-fx="fade"><path d="M640 21H684" stroke="var(--green)" stroke-width="8" /><text class="sm" x="700" y="32">The end that helps income</text></g>
-<g data-at="al"><text x="0" y="146" font-weight="500">Allowance</text><text class="ax" x="616" y="146" text-anchor="end">$200,000</text><text class="ax" x="1424" y="146">$260,000</text><path d="M640 134H1400" stroke="var(--line)" stroke-width="26" /><text x="640" y="100" font-weight="500">$200,000</text></g>
-<path data-at="lean+0.0" data-hide="1" d="M640 110V158" stroke="var(--green)" stroke-width="8" />
+<g data-at="al"><text x="0" y="146" font-weight="500">Allowance</text><text class="ax" x="616" y="146" text-anchor="end">$200,000</text><text class="ax" x="1424" y="146">$260,000</text><path d="M640 134H1400" stroke="var(--line)" stroke-width="26" /><text x="640" y="94" font-weight="500">$200,000</text></g>
+<path data-at="lean+0.0" data-hide="1" d="M640 116V152" stroke="var(--green)" stroke-width="8" />
 <circle data-at="al" cx="640" cy="134" r="13" fill="var(--text)" />
-<g data-at="wa"><text x="0" y="268" font-weight="500">Warranty reserve</text><text class="ax" x="616" y="268" text-anchor="end">$300,000</text><text class="ax" x="1424" y="268">$380,000</text><path d="M640 256H1400" stroke="var(--line)" stroke-width="26" /><text x="735" y="222" text-anchor="middle" font-weight="500">$310,000</text></g>
-<path data-at="lean+0.2" data-hide="1" d="M640 232V280" stroke="var(--green)" stroke-width="8" />
+<g data-at="wa"><text x="0" y="268" font-weight="500">Warranty reserve</text><text class="ax" x="616" y="268" text-anchor="end">$300,000</text><text class="ax" x="1424" y="268">$380,000</text><path d="M640 256H1400" stroke="var(--line)" stroke-width="26" /><text x="735" y="216" text-anchor="middle" font-weight="500">$310,000</text></g>
+<path data-at="lean+0.2" data-hide="1" d="M640 238V274" stroke="var(--green)" stroke-width="8" />
 <circle data-at="wa" cx="735" cy="256" r="13" fill="var(--text)" />
-<g data-at="ob"><text x="0" y="390" font-weight="500">Inventory reserve</text><text class="ax" x="616" y="390" text-anchor="end">$140,000</text><text class="ax" x="1424" y="390">$200,000</text><path d="M640 378H1400" stroke="var(--line)" stroke-width="26" /><text x="703" y="344" text-anchor="middle" font-weight="500">$145,000</text></g>
-<path data-at="lean+0.4" data-hide="1" d="M640 354V402" stroke="var(--green)" stroke-width="8" />
+<g data-at="ob"><text x="0" y="390" font-weight="500">Inventory reserve</text><text class="ax" x="616" y="390" text-anchor="end">$140,000</text><text class="ax" x="1424" y="390">$200,000</text><path d="M640 378H1400" stroke="var(--line)" stroke-width="26" /><text x="703" y="338" text-anchor="middle" font-weight="500">$145,000</text></g>
+<path data-at="lean+0.4" data-hide="1" d="M640 360V396" stroke="var(--green)" stroke-width="8" />
 <circle data-at="ob" cx="703" cy="378" r="13" fill="var(--text)" />
-<g data-at="in"><text x="0" y="512" font-weight="500">Investment</text><text class="ax" x="616" y="512" text-anchor="end">$700,000</text><text class="ax" x="1424" y="512">$800,000</text><path d="M640 500H1400" stroke="var(--line)" stroke-width="26" /><text x="1324" y="466" text-anchor="middle" font-weight="500">$790,000</text></g>
-<path data-at="lean+0.6" data-hide="1" d="M1400 476V524" stroke="var(--green)" stroke-width="8" />
+<g data-at="in"><text x="0" y="512" font-weight="500">Investment</text><text class="ax" x="616" y="512" text-anchor="end">$700,000</text><text class="ax" x="1424" y="512">$800,000</text><path d="M640 500H1400" stroke="var(--line)" stroke-width="26" /><text x="1324" y="460" text-anchor="middle" font-weight="500">$790,000</text></g>
+<path data-at="lean+0.6" data-hide="1" d="M1400 482V518" stroke="var(--green)" stroke-width="8" />
 <circle data-at="in" cx="1324" cy="500" r="13" fill="var(--text)" />
 ```
 
