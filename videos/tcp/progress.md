@@ -137,14 +137,14 @@ What is written, checked by somebody other than its writer, and looked at on its
 
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
-| 12.1 | Section 1231 and the five-year lookback |  |  |  |
+| 12.1 | Section 1231 and the five-year lookback | Yes | Yes | Yes |
 | 12.2 | Depreciation recapture: one asset, two prices | Yes | Yes | Yes |
 | 12.3 | Simulation: review a draft Form 4797 | Yes | Yes | Yes |
-| 12.4 | Installment sales: how much gain in each year |  |  |  |
-| 12.5 | Small business stock that fails, or soars |  |  |  |
-| 12.6 | Review a year of sales: the trade-in nobody entered |  |  |  |
-| 12.7 | Related or not: the shares you own without owning them |  |  |  |
-| 12.8 | Loans inside a family, and the interest nobody paid |  |  |  |
+| 12.4 | Installment sales: how much gain in each year | Yes | Yes | Yes |
+| 12.5 | Small business stock that fails, or soars | Yes | Yes | Yes |
+| 12.6 | Review a year of sales: the trade-in nobody entered | Yes | Yes | Yes |
+| 12.7 | Related or not: the shares you own without owning them | Yes | Yes | Yes |
+| 12.8 | Loans inside a family, and the interest nobody paid | Yes | Yes | Yes |
 
 ## For the owner
 
@@ -199,3 +199,10 @@ Points in the chapters that look wrong, shorter questions that test the same poi
 - **10.2** has no picture to make. It uses a screenshot of its simulation.
 - **10.5, 10.7, and 10.8** each have a board or two with small text (36px).
 - **Kit:** a drawing's cue cannot have both an offset and `!`, `!` on a chart's item hides the shape but not its label, and two `span` bars that overlap in time run into each other in a `timeline`. All were worked around.
+- **12.4:** the field's price, basis, and mortgage are exactly half of those in MCQ-TCP-00706, a question the video does not show, so both work out to 75%. Change the field if you want that question to be fresh.
+- **12.6** looks at who bought the trailer in the second pass, with the amounts. The chapter does it in the third, with the kind of gain. The result is the same.
+- **12.7** opens with McWilliams v. Commissioner (1947), and **12.8** with Dickman v. Commissioner (1984), each from the opinion. 12.8 is the last video of the series, so its ending has no Next line.
+- **12.7** has a scene on a partner's shares, which count for a loss but not for a gain under Section 1239. Three of the chapter's questions test it. It is the scene to cut if the video has to be shorter.
+- **12.8** says that the whole gift on a five-year loan counts on the first day, and gives no figure for it, since that takes a present value.
+- **12.8** uses the $19,000 gift exclusion, the amount for 2026.
+- **Kit:** it cannot draw a dashed loop between two people, or lines from several people to one company. 12.7 and 12.8 draw them as svgs.
