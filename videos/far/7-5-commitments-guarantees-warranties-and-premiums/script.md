@@ -94,7 +94,7 @@ buckets
 - @sv It does something extra
   - @sv1 A **service-type** warranty
   - @sv2 Sold on its own, or adds a service
-  - @sv3 Defer the **revenue** over the coverage
+  - @sv3 Earn the **revenue** over the coverage
 --- @t
 strip done 3 @bal2 $10,000 liability
 # Two years in the warranty account

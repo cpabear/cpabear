@@ -1,0 +1,557 @@
+1
+00:00:00,600 --> 00:00:04,472
+A customer owes Bear Co. $3,000.
+
+2
+00:00:04,472 --> 00:00:07,352
+In November, the customer
+goes out of business,
+
+3
+00:00:07,352 --> 00:00:09,672
+and Bear writes off the account.
+
+4
+00:00:09,912 --> 00:00:13,112
+So how much does that take off net income?
+
+5
+00:00:13,112 --> 00:00:16,072
+And how much does it take
+off net receivables?
+
+6
+00:00:16,232 --> 00:00:18,276
+Say your answers before I do.
+
+7
+00:00:19,376 --> 00:00:21,696
+Nothing, both times.
+
+8
+00:00:21,696 --> 00:00:24,837
+Bear already took the
+loss, months earlier,
+
+9
+00:00:24,837 --> 00:00:28,416
+before it had any idea
+which customer would fail.
+
+10
+00:00:28,416 --> 00:00:31,170
+In this video, you'll
+learn how it does that,
+
+11
+00:00:31,170 --> 00:00:34,923
+with one account called the
+allowance for credit losses.
+
+12
+00:00:35,623 --> 00:00:36,888
+Start with the timing.
+
+13
+00:00:36,888 --> 00:00:41,448
+Bear sells on credit in Year
+1, and records the revenue.
+
+14
+00:00:41,448 --> 00:00:44,568
+The customer fails in November of Year 2.
+
+15
+00:00:44,728 --> 00:00:48,488
+Bear could wait for the failure,
+and record the loss then.
+
+16
+00:00:48,488 --> 00:00:51,288
+That's called the direct write-off method.
+
+17
+00:00:51,288 --> 00:00:54,740
+But it puts the loss in the
+wrong year, and until then,
+
+18
+00:00:54,740 --> 00:00:58,088
+the receivables look like
+they'll all be collected.
+
+19
+00:00:58,088 --> 00:01:01,528
+So when the amounts are
+material, it isn't allowed.
+
+20
+00:01:01,688 --> 00:01:04,215
+Instead, Bear estimates its losses,
+
+21
+00:01:04,215 --> 00:01:07,688
+and records them in the
+same year as the revenue.
+
+22
+00:01:07,688 --> 00:01:12,408
+The rule is called CECL, for
+current expected credit losses.
+
+23
+00:01:12,408 --> 00:01:15,008
+It covers the whole life
+of the receivables,
+
+24
+00:01:15,008 --> 00:01:17,768
+and it starts on the day
+that Bear records them.
+
+25
+00:01:17,768 --> 00:01:20,008
+Nothing has to go wrong first.
+
+26
+00:01:20,008 --> 00:01:22,328
+And the estimate looks ahead.
+
+27
+00:01:22,328 --> 00:01:26,385
+It starts with past losses, then
+adjusts for conditions today,
+
+28
+00:01:26,385 --> 00:01:29,490
+and for what Bear can reasonably forecast.
+
+29
+00:01:30,190 --> 00:01:32,030
+How do you make the estimate?
+
+30
+00:01:32,190 --> 00:01:35,950
+One way is to sort the
+receivables by how late they are.
+
+31
+00:01:35,950 --> 00:01:38,350
+It's called an aging schedule.
+
+32
+00:01:38,350 --> 00:01:42,630
+Bear is owed $150,000 that isn't due yet.
+
+33
+00:01:42,630 --> 00:01:47,070
+It expects to lose 1% of that, or $1,500.
+
+34
+00:01:47,070 --> 00:01:53,030
+The later a customer is, the worse
+the odds, so the rate goes up, to 5%,
+
+35
+00:01:53,030 --> 00:01:55,950
+then 20%, then 40%.
+
+36
+00:01:55,950 --> 00:02:02,150
+Bear is owed $200,000 in all, and
+it expects to lose $8,000 of it.
+
+37
+00:02:02,150 --> 00:02:05,630
+Now, this is the most
+important thing in the video.
+
+38
+00:02:05,630 --> 00:02:08,630
+That $8,000 is a balance.
+
+39
+00:02:08,630 --> 00:02:11,990
+It's what the allowance has
+to be at the end of the year.
+
+40
+00:02:11,990 --> 00:02:15,256
+It isn't the expense, at least not yet.
+
+41
+00:02:15,956 --> 00:02:18,516
+The exam has a few variations.
+
+42
+00:02:18,516 --> 00:02:22,908
+A question may give you one
+rate, such as 4% of receivables,
+
+43
+00:02:22,908 --> 00:02:25,476
+in place of a whole schedule.
+
+44
+00:02:25,476 --> 00:02:26,802
+It works the same way,
+
+45
+00:02:26,802 --> 00:02:30,316
+and it gives you the balance
+that the allowance needs.
+
+46
+00:02:30,436 --> 00:02:33,147
+Next, a customer that
+has filed for bankruptcy
+
+47
+00:02:33,147 --> 00:02:35,556
+doesn't belong with the others anymore.
+
+48
+00:02:35,556 --> 00:02:39,556
+Take it out of the schedule, and
+estimate its loss on its own.
+
+49
+00:02:39,556 --> 00:02:43,716
+And for receivables like these,
+a company can skip the forecast.
+
+50
+00:02:43,716 --> 00:02:45,636
+It's a practical expedient.
+
+51
+00:02:45,636 --> 00:02:48,020
+The company assumes that the conditions on
+
+52
+00:02:48,020 --> 00:02:49,956
+the balance sheet date will last.
+
+53
+00:02:49,956 --> 00:02:54,045
+But it still has to adjust its
+past losses for those conditions.
+
+54
+00:02:54,745 --> 00:02:57,785
+Now, back to that customer in November.
+
+55
+00:02:57,785 --> 00:03:02,105
+The entry debits the allowance,
+and credits accounts receivable.
+
+56
+00:03:02,105 --> 00:03:06,025
+There's no expense in it, because
+Bear already recorded one.
+
+57
+00:03:06,025 --> 00:03:09,105
+Receivables go down by $3,000,
+
+58
+00:03:09,105 --> 00:03:12,345
+and so does the allowance that
+was subtracted from them.
+
+59
+00:03:12,345 --> 00:03:14,865
+So net receivables don't move.
+
+60
+00:03:14,865 --> 00:03:18,505
+The allowance was put
+there for exactly this.
+
+61
+00:03:18,505 --> 00:03:21,145
+What if a customer pays after all?
+
+62
+00:03:21,145 --> 00:03:25,625
+Say that $500 comes in from
+someone Bear wrote off earlier.
+
+63
+00:03:25,625 --> 00:03:27,905
+Take it in two steps.
+
+64
+00:03:27,905 --> 00:03:29,705
+First, undo the write-off.
+
+65
+00:03:29,705 --> 00:03:34,425
+Put the $500 back in receivables,
+and back in the allowance.
+
+66
+00:03:34,425 --> 00:03:38,105
+Then record the cash, and the
+receivable is gone again.
+
+67
+00:03:38,105 --> 00:03:39,785
+There's no gain here.
+
+68
+00:03:39,785 --> 00:03:42,836
+All that a recovery does
+is raise the allowance.
+
+69
+00:03:43,536 --> 00:03:46,176
+So where does the expense come from?
+
+70
+00:03:46,336 --> 00:03:48,816
+Look at the allowance for the whole year.
+
+71
+00:03:48,816 --> 00:03:52,496
+It opened at $6,000, a credit balance.
+
+72
+00:03:52,496 --> 00:03:58,576
+Write-offs used up $5,500,
+and a recovery put $500 back.
+
+73
+00:03:58,576 --> 00:04:01,296
+That leaves just $1,000.
+
+74
+00:04:01,296 --> 00:04:05,976
+But the aging schedule says
+that it has to end at $8,000.
+
+75
+00:04:05,976 --> 00:04:08,020
+So Bear needs $7,000 more,
+
+76
+00:04:08,020 --> 00:04:11,936
+and that's the credit loss
+expense for the year.
+
+77
+00:04:11,936 --> 00:04:15,696
+Debit credit loss expense,
+and credit the allowance.
+
+78
+00:04:15,696 --> 00:04:20,754
+On the balance sheet, the $200,000
+of receivables shows up with the
+
+79
+00:04:20,754 --> 00:04:26,576
+$8,000 allowance subtracted,
+and the net is $192,000.
+
+80
+00:04:26,576 --> 00:04:28,896
+That's what Bear expects to collect.
+
+81
+00:04:28,896 --> 00:04:31,296
+And this account works backward, too.
+
+82
+00:04:31,296 --> 00:04:35,427
+If the exam gives you the expense,
+you can solve for the write-offs.
+
+83
+00:04:36,127 --> 00:04:37,559
+Here's the trap.
+
+84
+00:04:37,719 --> 00:04:41,879
+Bear had a $1,000 credit
+left before the adjustment,
+
+85
+00:04:41,879 --> 00:04:46,719
+so it needed $7,000 more to reach $8,000.
+
+86
+00:04:46,719 --> 00:04:51,079
+But what if it had written off
+$2,000 more during the year?
+
+87
+00:04:51,079 --> 00:04:56,023
+Then the account would start from a
+debit balance of $1,000, below zero,
+
+88
+00:04:56,023 --> 00:04:59,959
+because the write-offs were
+larger than the allowance.
+
+89
+00:04:59,959 --> 00:05:02,052
+How much is the expense now?
+
+90
+00:05:03,152 --> 00:05:05,139
+It's $9,000.
+
+91
+00:05:05,139 --> 00:05:11,339
+It takes $1,000 to get back to
+zero, and then another $8,000.
+
+92
+00:05:11,339 --> 00:05:15,456
+So before you subtract, check
+which side the balance is on.
+
+93
+00:05:16,156 --> 00:05:17,824
+Here it is on one screen.
+
+94
+00:05:17,824 --> 00:05:23,024
+An aging schedule, or a single
+rate, gives you the ending balance.
+
+95
+00:05:23,024 --> 00:05:26,704
+A write-off takes away from the allowance.
+
+96
+00:05:26,704 --> 00:05:29,024
+A recovery adds to it.
+
+97
+00:05:29,024 --> 00:05:31,264
+Neither one touches income.
+
+98
+00:05:31,264 --> 00:05:34,704
+And the adjustment at the end
+of the year is the expense.
+
+99
+00:05:34,704 --> 00:05:37,201
+It's whatever it takes
+to go from the balance
+
+100
+00:05:37,201 --> 00:05:39,392
+you have to the balance you need.
+
+101
+00:05:40,092 --> 00:05:42,003
+Now you try one from the book.
+
+102
+00:05:42,003 --> 00:05:46,783
+It has everything we just used:
+a beginning balance, write-offs,
+
+103
+00:05:46,783 --> 00:05:49,603
+a recovery, and an aging schedule.
+
+104
+00:05:49,603 --> 00:05:51,443
+Draw the account first.
+
+105
+00:05:51,443 --> 00:05:53,858
+Stop the video here, and work it out.
+
+106
+00:06:02,558 --> 00:06:04,385
+Put it all in the account.
+
+107
+00:06:04,385 --> 00:06:07,065
+It opens at $20,000.
+
+108
+00:06:07,065 --> 00:06:13,425
+Write-offs take out $26,000,
+and recoveries put back $4,000.
+
+109
+00:06:13,425 --> 00:06:17,985
+Add those up, and you have
+a debit balance of $2,000.
+
+110
+00:06:17,985 --> 00:06:22,905
+The aging schedule says that
+it has to end at $25,000.
+
+111
+00:06:22,905 --> 00:06:26,585
+So the expense is $27,000.
+
+112
+00:06:26,585 --> 00:06:32,385
+That's $2,000 to get back
+to zero, and then $25,000.
+
+113
+00:06:32,385 --> 00:06:34,145
+Now the wrong answers.
+
+114
+00:06:34,385 --> 00:06:38,312
+$22,000 is just the write-offs
+less the recoveries,
+
+115
+00:06:38,312 --> 00:06:41,185
+as if there were no allowance at all.
+
+116
+00:06:41,185 --> 00:06:45,745
+$25,000 mistakes the ending
+balance for the expense.
+
+117
+00:06:45,905 --> 00:06:51,327
+And $31,000 forgets that the
+recoveries went back into the account.
+
+118
+00:06:52,027 --> 00:06:54,387
+That's the allowance for credit losses.
+
+119
+00:06:54,387 --> 00:06:57,171
+The full chapter is free on cpabear.com,
+
+120
+00:06:57,171 --> 00:07:01,993
+along with practice questions and a
+simulation with an aging schedule,
+
+121
+00:07:01,993 --> 00:07:04,107
+write-offs, and a recovery.
+
+122
+00:07:04,107 --> 00:07:06,805
+In the next video, a
+customer signs a note,
+
+123
+00:07:06,805 --> 00:07:09,867
+and Bear takes it to the
+bank before it's due.
+
+124
+00:07:09,867 --> 00:07:10,963
+See you there.

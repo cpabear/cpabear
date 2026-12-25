@@ -179,4 +179,4 @@ Take the first suit. [lik] It's probable, and there's a range, [est] with no bes
 
 ## Where to go next (outro)
 
-So with a loss, ask how likely, and then ask how much. With a gain, wait. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at promises: the ones you never record, and the ones you record even when you'll probably never pay. [date] See you there.
+So with a loss, ask how likely, and then ask how much. With a gain, wait. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at promises: the ones you usually don't record, and the ones you record even when you'll probably never pay. [date] See you there.
