@@ -758,9 +758,13 @@ let strip = "";
 if (strips && stripHTML.length) {
   const from = Math.min(...stripHTML.map((s) => s.time));
   const until = CUES.scenes.question?.start ?? lastScene.start;
+  const starts = strips.map((_, i) => (stripHTML.find((s) => s.step === i + 1 && !s.done) ?? stripHTML.find((s) => s.step === i + 1))?.time);
+  // From one circle to the next runs the website's wave, which gives way to a straight black line as the next step begins.
+  const pitch = 1720 / strips.length, run = pitch - 40, halves = 2 * Math.round(run / 36.8), half = run / halves;
+  const wave = `<svg width="${run.toFixed(1)}" height="24"><path d="M0 12q${(half / 2).toFixed(2)}-15.6 ${half.toFixed(3)} 0${`t${half.toFixed(3)} 0`.repeat(halves - 1)}" /></svg>`;
   strip = `<div class="strip" style="grid-template-columns:repeat(${strips.length},1fr)"${fx(from - 0.3)} data-out="${(until - 0.28).toFixed(3)}">${strips.map((label, i) => {
-    const now = stripHTML.find((s) => s.step === i + 1 && !s.done), done = stripHTML.find((s) => s.step === i + 1 && s.done);
-    return `<div><div class="bar">${now ? `<i class="now"${fx(now.time, "grow")}></i>` : ""}${done ? `<i class="done"${fx(done.time, "grow")}></i>` : ""}</div><b${now || done ? fx((now ?? done).time, "ink") : ""}>${i + 1} ${inline(label)}</b>${done?.text ? `<span${fx(done.time + 0.15)}>${inline(done.text)}</span>` : ""}</div>`;
+    const done = stripHTML.find((s) => s.step === i + 1 && s.done), begins = starts[i], next = starts[i + 1], reached = i ? 0.45 : 0;
+    return `<div><div class="way">${i < strips.length - 1 ? wave : ""}${next ? `<i${fx(next, "grow")}></i>` : ""}<em>${i + 1}</em>${begins ? `<em class="on"${fx(begins + reached, "fade")}>${i + 1}</em>` : ""}</div><b${begins ? fx(begins + reached, "ink") : ""}>${inline(label)}</b>${done?.text ? `<span${fx(done.time + 0.15)}>${inline(done.text)}</span>` : ""}</div>`;
   }).join("")}</div>`;
 }
 const footerFrom = first.end, footerTo = lastScene.start;
@@ -881,12 +885,12 @@ for (const b of boards) {
     }
     const notes = new Set();
     for (const a of seen) {
-      if (a.size < 27.5) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
+      if (a.size < 27.5 && !a.n.parentElement.closest(".strip em")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
       if (a.r[0] < 40 || a.r[2] > 1885 || a.r[1] < 20 || a.r[3] > 1062) notes.add(`text runs off the screen: "${a.text}"`);
     }
     for (let i = 0; i < seen.length; i++) for (let j = i + 1; j < seen.length; j++) {
       const a = seen[i], b = seen[j];
-      if (a.n === b.n || a.n.parentElement.closest(".stop") || b.n.parentElement.closest(".stop .n")) continue;
+      if (a.n === b.n || a.n.parentElement.closest(".stop, .strip em") || b.n.parentElement.closest(".stop .n")) continue;
       const w = Math.min(a.r[2], b.r[2]) - Math.max(a.r[0], b.r[0]), h = Math.min(a.r[3], b.r[3]) - Math.max(a.r[1], b.r[1]);
       if (w > 4 && h > Math.min(a.size, b.size) * 0.42) notes.add(`"${a.text}" and "${b.text}" overlap`);
     }

@@ -33,7 +33,7 @@ em, i { font-style: normal; }
 .headless .body { top: 120px; }
 /* The room that is left goes a third above and two thirds below, and nothing is ever cut off at the top. */
 .body::before { content: ""; flex: 1 0 0; margin-bottom: -1.5em; } .body::after { content: ""; flex: 2 0 0; margin-top: -1.5em; } .headless .body::after { flex-grow: 1; }
-.striped .head { top: 196px; }
+.striped .head { top: 210px; }
 .striped .body { top: 312px; }
 .striped.headless .body { top: 212px; }
 .row { display: flex; gap: 120px; align-items: flex-start; width: 100%; }
@@ -52,11 +52,14 @@ mark > span { position: relative; }
 .struck > i { position: absolute; left: -0.12em; right: -0.12em; top: 52%; height: 0.1em; border-radius: 1em; background: var(--quiet); transform-origin: left center; }
 
 /* The strip of steps, the footer, the title card, and the outro */
-.strip { position: absolute; left: 120px; top: 48px; width: 1680px; display: grid; gap: 40px; font-size: 28px; line-height: 36px; }
-.strip .bar { position: relative; height: 4px; border-radius: 2px; background: var(--track); overflow: hidden; }
-.strip .bar i { position: absolute; inset: 0; border-radius: 2px; transform-origin: left center; }
-.strip .now { background: var(--text); } .strip .done { background: var(--text); }
-.strip b { display: block; margin-top: 14px; color: var(--quiet); }
+.strip { position: absolute; left: 120px; top: 28px; width: 1680px; display: grid; gap: 40px; font-size: 28px; line-height: 36px; }
+.strip .way { position: relative; height: 40px; }
+.strip svg, .strip i { position: absolute; left: 40px; top: 8px; height: 24px; overflow: visible; }
+.strip path { fill: none; stroke: #bcc2c9; stroke-width: 3.6; stroke-linecap: round; }
+.strip i { right: -40px; background: linear-gradient(var(--text), var(--text)) center / 100% 4px no-repeat, #fff; transform-origin: left center; } /* covers the wave as it grows */
+.strip em { position: absolute; left: 0; top: 0; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-size: 22px; font-style: normal; font-weight: 600; letter-spacing: 0; line-height: 1; background: var(--track); color: #9aa1aa; }
+.strip em.on { background: var(--text); color: #fff; }
+.strip b { display: block; margin-top: 20px; color: var(--quiet); }
 .strip span { display: block; color: var(--quiet); }
 .footer { position: absolute; left: 120px; right: 120px; top: 990px; height: 48px; display: flex; align-items: center; justify-content: space-between; font-size: 28px; color: var(--quiet); }
 .footer img { height: 48px; }
