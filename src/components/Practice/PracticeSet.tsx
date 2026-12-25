@@ -15,10 +15,10 @@ import { useDoc } from "@docusaurus/plugin-content-docs/client";
 import type { TOCItem } from "@docusaurus/mdx-loader";
 import { examSection } from "@site/src/components/sections";
 import { layoutTables } from "@site/src/clientModules/tableLayout";
-import { useExamScreen } from "./examScreen";
+import { useExamScreen, useSwitchView } from "./examScreen";
 import { questionAt, readExam } from "./questions";
 import { usePracticeRecord } from "./record";
-import { setPracticeView, useTextbookQuestions } from "./settings";
+import { useTextbookQuestions } from "./settings";
 import {
   PageReader,
   headingOf,
@@ -107,6 +107,7 @@ export default function PracticeSet({ children, loadChapter }: PracticeSetProps)
     hasTest: test !== null,
     showQuestion: (id) => document.getElementById(id)?.scrollIntoView(),
   });
+  const switchView = useSwitchView();
   const questionOf = useCallback((id: string) => test?.questions.get(id) ?? null, [test]);
 
   const total = test?.questions.size;
@@ -152,7 +153,7 @@ export default function PracticeSet({ children, loadChapter }: PracticeSetProps)
                 startAt={questionAt(content, hash)}
                 onQuestionChange={onQuestionChange}
                 onResult={record}
-                onSwitchView={() => setPracticeView("book")}
+                onSwitchView={() => switchView("book")}
                 onClose={leave}
               />
             </Suspense>,

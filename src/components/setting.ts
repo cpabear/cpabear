@@ -46,6 +46,7 @@ export function createSetting<T extends string>(
       }
       listeners.forEach((listener) => listener());
     },
+    get: read,
     /** The choice. The static page shows the default. */
     use: (): T => useSyncExternalStore(subscribe, read, () => byDefault),
   };

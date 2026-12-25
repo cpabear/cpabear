@@ -158,7 +158,11 @@ export default function ExamShell(props: ExamShellProps) {
     kept?.secondsLeft ?? exam.durationSeconds,
     visible && !answered,
   );
-  useEffect(() => onQuestionChange(item.id), [item.id, onQuestionChange]);
+  // Coming back from the study view counts too, where the reader may have gone
+  // on to another question.
+  useEffect(() => {
+    if (visible) onQuestionChange(item.id);
+  }, [item.id, visible, onQuestionChange]);
 
   useAskAi({ exam, visible, session, question, questionOf, secondsLeft: remaining });
 

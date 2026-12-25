@@ -18,7 +18,7 @@ import { getAskState, onLeaveToSignIn } from "@site/src/components/AskAI/store";
 import { durationOf } from "@site/src/components/Exam/types";
 import { examSection } from "@site/src/components/sections";
 import { indexes } from "./data";
-import { useExamScreen } from "./examScreen";
+import { useExamScreen, useSwitchView } from "./examScreen";
 import { keepWork, takeWork } from "./keptWork";
 import { useQuestionStore } from "./questionStore";
 import { usePracticeRecord } from "./record";
@@ -32,7 +32,7 @@ import {
   type SessionItem,
 } from "./session";
 import SessionBook from "./SessionBook";
-import { setPracticeView, showExam, usePracticeView } from "./settings";
+import { showExam, usePracticeView } from "./settings";
 import styles from "./pages.module.css";
 
 /** The exam's screen loads with the first test the reader opens in it. */
@@ -146,6 +146,7 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
     hasTest: exam !== null,
     showQuestion: setTarget,
   });
+  const switchView = useSwitchView();
   const { onQuestionChange: remember } = screen;
   const onQuestionChange = useCallback(
     (id: string) => {
@@ -205,7 +206,7 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
                 startAt={place.current ?? undefined}
                 onQuestionChange={onQuestionChange}
                 onResult={record}
-                onSwitchView={() => setPracticeView("book")}
+                onSwitchView={() => switchView("book")}
                 onClose={() => history.push(examSection(sessionExam(session)).practice)}
               />
             </Suspense>,

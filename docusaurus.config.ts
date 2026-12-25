@@ -214,7 +214,8 @@ const config: Config = {
         "if(localStorage.getItem('cpabear-ask-ai')==='off'){" +
         "document.documentElement.setAttribute('data-ask-ai','off');}" +
         "if(document.documentElement.classList.contains('plugin-id-practice')&&" +
-        "localStorage.getItem('cpabear-practice-view')!=='book'){" +
+        "(((history.state||{}).state||{}).practiceView||" +
+        "localStorage.getItem('cpabear-practice-view'))!=='book'){" +
         "document.documentElement.setAttribute('data-practice-view','exam');}" +
         "}catch(e){}})();",
     },

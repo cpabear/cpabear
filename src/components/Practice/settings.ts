@@ -27,7 +27,8 @@ import {
 // While the exam view is on, <html> carries data-practice-view="exam", and
 // custom.css hides the site under it. A script in docusaurus.config.ts sets it
 // before the page paints, so the page does not flash first: keep the key and
-// the value in sync with it.
+// the value in sync with it, and with where a step in the browser's history
+// keeps its view (examScreen.ts).
 
 export type PracticeView = "exam" | "book";
 
@@ -43,6 +44,7 @@ const typed = createSetting<string>("cpabear-practice-count", "", (saved) =>
   readCount(saved) === null ? null : saved,
 );
 
+export const getPracticeView = view.get;
 export const usePracticeView = view.use;
 export const setPracticeView = view.set;
 
