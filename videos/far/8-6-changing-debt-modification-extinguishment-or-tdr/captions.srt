@@ -1,0 +1,691 @@
+1
+00:00:00,600 --> 00:00:04,320
+Polar Co. owes its bank $1 million at 10%,
+
+2
+00:00:04,320 --> 00:00:07,375
+and the bank agrees to take less.
+
+3
+00:00:07,375 --> 00:00:08,735
+That's good news.
+
+4
+00:00:08,735 --> 00:00:10,815
+But is it a gain?
+
+5
+00:00:10,815 --> 00:00:15,295
+If the bank cuts the rate
+to 7%, the gain is zero.
+
+6
+00:00:15,295 --> 00:00:21,935
+If it cuts the rate to
+6%, the gain is $66,243.
+
+7
+00:00:21,935 --> 00:00:26,175
+And if Polar is in trouble, and
+the bank also cuts the principal,
+
+8
+00:00:26,175 --> 00:00:31,775
+it could be $140,000, worked out
+in a completely different way.
+
+9
+00:00:32,015 --> 00:00:34,175
+So what makes the difference?
+
+10
+00:00:34,335 --> 00:00:38,870
+In this video, you'll learn two
+questions that sort any change in debt,
+
+11
+00:00:38,870 --> 00:00:41,285
+and what to do with each answer.
+
+12
+00:00:41,985 --> 00:00:43,244
+Here's the map.
+
+13
+00:00:43,244 --> 00:00:45,884
+The first question is about Polar.
+
+14
+00:00:45,884 --> 00:00:47,712
+Is it in financial difficulty,
+
+15
+00:00:47,712 --> 00:00:51,884
+and did the bank give it something
+that it wouldn't normally give?
+
+16
+00:00:51,884 --> 00:00:57,324
+If so, that's a troubled debt
+restructuring, and it has its own rules.
+
+17
+00:00:57,324 --> 00:01:00,044
+If not, ask the second question.
+
+18
+00:01:00,044 --> 00:01:04,764
+Are the new payments worth much less
+than the old ones, or much more?
+
+19
+00:01:04,764 --> 00:01:06,844
+The line is 10%.
+
+20
+00:01:06,844 --> 00:01:10,204
+At 10% or more, it's an extinguishment.
+
+21
+00:01:10,204 --> 00:01:14,924
+Polar treats the old debt as paid
+off, and puts new debt in its place.
+
+22
+00:01:14,924 --> 00:01:18,044
+Under 10%, it's only a modification.
+
+23
+00:01:18,044 --> 00:01:20,764
+It's the same debt, with
+a new interest rate.
+
+24
+00:01:20,924 --> 00:01:25,550
+Get the order right, because each path
+measures the gain in its own way.
+
+25
+00:01:26,250 --> 00:01:27,902
+Take the first question.
+
+26
+00:01:27,902 --> 00:01:30,862
+It has two parts, and you need both.
+
+27
+00:01:30,862 --> 00:01:32,590
+Say that Polar is healthy,
+
+28
+00:01:32,590 --> 00:01:36,062
+and its bank lowers the rate
+to keep a good customer.
+
+29
+00:01:36,062 --> 00:01:40,302
+No trouble, so it isn't a
+troubled debt restructuring.
+
+30
+00:01:40,302 --> 00:01:42,889
+Now say that Polar is in default.
+
+31
+00:01:42,889 --> 00:01:46,382
+The bank gives it more
+time, but at a higher rate.
+
+32
+00:01:46,382 --> 00:01:49,822
+That's trouble, but nobody
+gave anything away.
+
+33
+00:01:49,822 --> 00:01:53,662
+Now Polar is in default, and
+the bank lowers its rate.
+
+34
+00:01:53,662 --> 00:01:55,342
+That has both parts.
+
+35
+00:01:55,342 --> 00:01:57,502
+So look for two clues.
+
+36
+00:01:57,502 --> 00:02:00,492
+One is trouble: a default, a bankruptcy,
+
+37
+00:02:00,492 --> 00:02:03,742
+or nobody else who'll
+lend at a normal rate.
+
+38
+00:02:03,742 --> 00:02:05,277
+The other is a concession,
+
+39
+00:02:05,277 --> 00:02:09,430
+which means that the new effective
+rate is lower than the old one.
+
+40
+00:02:10,130 --> 00:02:15,170
+Now say that Polar is healthy, so
+it goes to the second question.
+
+41
+00:02:15,170 --> 00:02:17,570
+The note has four years left.
+
+42
+00:02:17,570 --> 00:02:19,905
+At its original rate of 10%,
+
+43
+00:02:19,905 --> 00:02:23,890
+the payments that remain
+are worth $1 million.
+
+44
+00:02:23,890 --> 00:02:31,730
+If the bank cuts the rate to 7%, the
+new payments are worth $904,904.
+
+45
+00:02:31,730 --> 00:02:38,050
+That's 9.5% less, and it's under
+the line, so it's a modification.
+
+46
+00:02:38,050 --> 00:02:45,250
+If the bank cuts the rate to
+6%, they're worth $873,205.
+
+47
+00:02:45,250 --> 00:02:47,810
+That's 12.7% less.
+
+48
+00:02:47,810 --> 00:02:51,250
+It's over the line, so
+it's an extinguishment.
+
+49
+00:02:51,250 --> 00:02:53,650
+The rate is the part to watch.
+
+50
+00:02:53,650 --> 00:02:56,828
+You discount the new
+payments at the old 10%,
+
+51
+00:02:56,828 --> 00:02:59,250
+and not at today's market rate.
+
+52
+00:02:59,250 --> 00:03:02,371
+The test asks how much
+the payments changed,
+
+53
+00:03:02,371 --> 00:03:05,059
+so the rate has to stay the same.
+
+54
+00:03:05,759 --> 00:03:07,919
+So what happens next?
+
+55
+00:03:07,919 --> 00:03:11,199
+Start with the modification, at 7%.
+
+56
+00:03:11,199 --> 00:03:15,119
+The old note stays right
+where it is, at $1 million.
+
+57
+00:03:15,119 --> 00:03:16,319
+There's no gain.
+
+58
+00:03:16,319 --> 00:03:20,854
+Polar will just pay less interest
+from now on, so it uses a new,
+
+59
+00:03:20,854 --> 00:03:22,719
+lower effective rate.
+
+60
+00:03:22,719 --> 00:03:24,799
+Here, that's 7%.
+
+61
+00:03:25,039 --> 00:03:28,239
+Now the extinguishment, at 6%.
+
+62
+00:03:28,239 --> 00:03:30,399
+The old note comes off the books.
+
+63
+00:03:30,399 --> 00:03:32,902
+The new one goes on at its fair value,
+
+64
+00:03:32,902 --> 00:03:36,159
+and this is where today's
+market rate comes in.
+
+65
+00:03:36,159 --> 00:03:43,239
+If that's 8%, the new
+note is worth $933,757.
+
+66
+00:03:43,239 --> 00:03:55,159
+Polar takes off $1 million, puts on
+$933,757, and has a gain of $66,243.
+
+67
+00:03:55,159 --> 00:03:58,159
+After that, interest runs at 8%.
+
+68
+00:03:58,399 --> 00:04:01,199
+The exam also likes to add some fees.
+
+69
+00:04:01,199 --> 00:04:05,639
+A fee that Polar pays the bank is
+spread over the loan in a modification,
+
+70
+00:04:05,639 --> 00:04:09,039
+and it's part of the gain or
+loss in an extinguishment.
+
+71
+00:04:09,039 --> 00:04:12,639
+A fee to anyone else, like a
+lawyer, goes the other way.
+
+72
+00:04:12,639 --> 00:04:14,759
+It's an expense in a modification,
+
+73
+00:04:14,759 --> 00:04:18,348
+and a cost of issuing the new
+debt in an extinguishment.
+
+74
+00:04:19,048 --> 00:04:23,688
+Now go back to the first question,
+and say that Polar is in trouble.
+
+75
+00:04:23,688 --> 00:04:28,948
+It hasn't paid this year's interest,
+so it owes the $1 million note,
+
+76
+00:04:28,948 --> 00:04:32,408
+plus $100,000 of accrued interest.
+
+77
+00:04:32,408 --> 00:04:35,928
+That's $1,100,000.
+
+78
+00:04:35,928 --> 00:04:38,248
+The bank forgives the interest.
+
+79
+00:04:38,248 --> 00:04:41,448
+It cuts the principal to $800,000,
+
+80
+00:04:41,448 --> 00:04:45,968
+and it lowers the rate to
+5% for the last four years.
+
+81
+00:04:45,968 --> 00:04:51,288
+That's $40,000 a year, or $160,000 in all.
+
+82
+00:04:51,288 --> 00:04:54,728
+In a troubled debt restructuring,
+you just add those up.
+
+83
+00:04:54,728 --> 00:04:56,568
+You don't discount them.
+
+84
+00:04:56,568 --> 00:05:00,168
+Polar will pay $960,000.
+
+85
+00:05:00,168 --> 00:05:05,608
+That's $140,000 less than it
+owes, so that's the gain.
+
+86
+00:05:05,608 --> 00:05:10,301
+The 10% test uses present
+values, but this one doesn't.
+
+87
+00:05:10,301 --> 00:05:13,768
+After a gain like this, there's
+no more interest expense,
+
+88
+00:05:13,768 --> 00:05:17,715
+because every payment is already
+counted in the new balance.
+
+89
+00:05:17,715 --> 00:05:20,648
+And if the payments had added
+up to more than the debt,
+
+90
+00:05:20,648 --> 00:05:24,721
+there would be no gain at all,
+only a new effective rate.
+
+91
+00:05:25,421 --> 00:05:28,423
+The bank might take
+something other than cash.
+
+92
+00:05:28,423 --> 00:05:32,663
+Say that it takes some land, and
+calls the whole debt settled.
+
+93
+00:05:32,663 --> 00:05:40,583
+The land is on Polar's books at $750,000,
+but its fair value is $900,000.
+
+94
+00:05:40,583 --> 00:05:44,503
+That gives you two gains, and
+the exam wants them apart.
+
+95
+00:05:44,503 --> 00:05:47,543
+First, bring the land up to fair value.
+
+96
+00:05:47,543 --> 00:05:52,743
+That's a $150,000 gain on the
+land, as if Polar had sold it.
+
+97
+00:05:52,743 --> 00:05:58,743
+Then compare that $900,000
+with the $1,100,000 debt.
+
+98
+00:05:58,743 --> 00:06:02,743
+The other $200,000 is the
+gain on restructuring.
+
+99
+00:06:02,743 --> 00:06:06,983
+If Polar gives the bank stock,
+use the fair value of the shares.
+
+100
+00:06:06,983 --> 00:06:10,505
+And if the bank takes some land
+and changes the terms, too,
+
+101
+00:06:10,505 --> 00:06:13,264
+take the land's fair
+value off the debt first,
+
+102
+00:06:13,264 --> 00:06:15,367
+and then add up the payments.
+
+103
+00:06:16,067 --> 00:06:19,504
+One more way to end a debt: buy it back.
+
+104
+00:06:19,664 --> 00:06:20,944
+This one is short.
+
+105
+00:06:21,264 --> 00:06:27,584
+Say that Polar has $500,000 of bonds,
+and pays 102 to get them back.
+
+106
+00:06:27,824 --> 00:06:33,504
+They're on the books at $490,000, after
+the discount and the issue costs.
+
+107
+00:06:33,744 --> 00:06:37,104
+Polar pays $510,000.
+
+108
+00:06:37,104 --> 00:06:39,265
+So it has a $20,000 loss,
+
+109
+00:06:39,265 --> 00:06:43,824
+and that goes in income
+from continuing operations.
+
+110
+00:06:43,824 --> 00:06:47,584
+The debt is gone, because
+Polar paid the holders.
+
+111
+00:06:47,584 --> 00:06:51,104
+It'd also be gone if Polar
+were legally released.
+
+112
+00:06:51,104 --> 00:06:55,202
+But putting money in a trust to
+pay the bonds later doesn't count,
+
+113
+00:06:55,202 --> 00:06:57,384
+even if the money can't be touched.
+
+114
+00:06:57,384 --> 00:07:01,365
+Polar still owes them, so
+they stay on the books.
+
+115
+00:07:02,065 --> 00:07:03,942
+Here it is on one screen.
+
+116
+00:07:03,942 --> 00:07:07,422
+If Polar is in trouble,
+and the terms change,
+
+117
+00:07:07,422 --> 00:07:11,502
+compare the debt with the total
+payments, not discounted.
+
+118
+00:07:11,502 --> 00:07:14,382
+If the payments are less, there's a gain.
+
+119
+00:07:14,382 --> 00:07:18,222
+If it gives up land or
+stock, use the fair value.
+
+120
+00:07:18,382 --> 00:07:23,022
+If it isn't in trouble, compare
+present values at the original rate.
+
+121
+00:07:23,262 --> 00:07:27,102
+Under 10%, it's a
+modification, with no gain.
+
+122
+00:07:27,262 --> 00:07:30,422
+At 10% or more, it's an extinguishment,
+
+123
+00:07:30,422 --> 00:07:34,696
+and the gain is the old debt minus
+the fair value of the new one.
+
+124
+00:07:35,396 --> 00:07:37,624
+Now you try one from the book.
+
+125
+00:07:37,624 --> 00:07:39,774
+Grizzly's lender lowers its rate,
+
+126
+00:07:39,774 --> 00:07:43,784
+and the question gives you two
+values for the new payments.
+
+127
+00:07:43,784 --> 00:07:48,024
+Ask the two questions in order, and
+you'll know which value to use.
+
+128
+00:07:48,024 --> 00:07:50,564
+Stop the video here, and work it out.
+
+129
+00:07:59,264 --> 00:08:02,784
+First, is Grizzly in financial difficulty?
+
+130
+00:08:02,784 --> 00:08:05,115
+The question says that it isn't,
+
+131
+00:08:05,115 --> 00:08:08,304
+so this isn't a troubled
+debt restructuring.
+
+132
+00:08:08,304 --> 00:08:10,384
+Now the 10% test.
+
+133
+00:08:10,384 --> 00:08:14,510
+The note was issued at par,
+so at the original 9%,
+
+134
+00:08:14,510 --> 00:08:17,664
+the old payments are worth $1 million.
+
+135
+00:08:17,664 --> 00:08:23,224
+At the same 9%, the new
+ones are worth $919,000.
+
+136
+00:08:23,224 --> 00:08:26,064
+They differ by $81,000.
+
+137
+00:08:26,064 --> 00:08:29,984
+That's 8.1%, and it's under the line.
+
+138
+00:08:29,984 --> 00:08:34,144
+So this is a modification,
+and the gain is zero.
+
+139
+00:08:34,144 --> 00:08:35,984
+Now the wrong answers.
+
+140
+00:08:35,984 --> 00:08:39,143
+$17,000 uses the fair value of the note,
+
+141
+00:08:39,143 --> 00:08:42,304
+which only matters in an extinguishment.
+
+142
+00:08:42,304 --> 00:08:45,424
+$81,000 is the difference in the test.
+
+143
+00:08:45,424 --> 00:08:49,304
+It tells you which path to
+take, and it isn't a gain.
+
+144
+00:08:49,304 --> 00:08:53,836
+And $100,000 is the interest
+that Grizzly will save,
+
+145
+00:08:53,836 --> 00:08:56,224
+2.5% a year for four years.
+
+146
+00:08:56,224 --> 00:09:00,175
+It shows up as lower interest
+expense, one year at a time.
+
+147
+00:09:00,875 --> 00:09:03,195
+That's how to sort out a change in debt.
+
+148
+00:09:03,195 --> 00:09:05,921
+The full chapter is free on cpabear.com,
+
+149
+00:09:05,921 --> 00:09:10,839
+along with practice questions and a
+simulation that puts several of these
+
+150
+00:09:10,839 --> 00:09:12,475
+changes side by side.
+
+151
+00:09:12,475 --> 00:09:16,395
+In the next video, we'll look at
+the promises that come with a loan,
+
+152
+00:09:16,395 --> 00:09:20,795
+and what happens when a company
+breaks one without missing a payment.
+
+153
+00:09:20,795 --> 00:09:21,841
+See you there.

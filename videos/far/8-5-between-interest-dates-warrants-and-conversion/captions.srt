@@ -1,0 +1,577 @@
+1
+00:00:00,600 --> 00:00:01,516
+Kodiak Corp.
+
+2
+00:00:01,516 --> 00:00:06,636
+issues a thousand bonds, and it sells
+every one of them at its face value.
+
+3
+00:00:06,636 --> 00:00:09,676
+That's exactly $1 million.
+
+4
+00:00:09,676 --> 00:00:13,956
+But the buyers send a
+check for $1,010,000.
+
+5
+00:00:13,956 --> 00:00:17,036
+So what's the extra $10,000 for?
+
+6
+00:00:17,036 --> 00:00:18,476
+Is it a premium?
+
+7
+00:00:18,476 --> 00:00:19,196
+No.
+
+8
+00:00:19,196 --> 00:00:22,156
+The bonds sold at face,
+so there isn't one.
+
+9
+00:00:22,156 --> 00:00:25,676
+In fact, Kodiak will have
+to give that money back.
+
+10
+00:00:25,916 --> 00:00:30,250
+In this video, you'll work through
+three deals where bonds come with
+
+11
+00:00:30,250 --> 00:00:34,144
+something extra: interest that's
+already built up, a warrant,
+
+12
+00:00:34,144 --> 00:00:36,616
+and the right to turn into stock.
+
+13
+00:00:37,316 --> 00:00:38,589
+Start with that check.
+
+14
+00:00:38,589 --> 00:00:43,405
+These are 6% bonds, and they
+pay interest twice a year,
+
+15
+00:00:43,405 --> 00:00:45,949
+on January 1 and July 1.
+
+16
+00:00:45,949 --> 00:00:49,389
+But Kodiak doesn't sell
+them until March 1.
+
+17
+00:00:49,549 --> 00:00:54,829
+On July 1, it'll pay six full months
+of interest to whoever holds a bond.
+
+18
+00:00:54,829 --> 00:00:56,829
+It doesn't check when they bought it.
+
+19
+00:00:56,829 --> 00:01:02,029
+So two of those months, January and
+February, came before the sale.
+
+20
+00:01:02,029 --> 00:01:03,869
+The buyers haven't earned them.
+
+21
+00:01:03,869 --> 00:01:07,389
+They've only earned the four
+months from March through June.
+
+22
+00:01:07,629 --> 00:01:09,229
+The fix is simple.
+
+23
+00:01:09,229 --> 00:01:13,249
+The buyers pay for the first two
+months up front, and on July 1,
+
+24
+00:01:13,249 --> 00:01:14,909
+they get it all back.
+
+25
+00:01:14,909 --> 00:01:20,989
+$1 million, times 6%,
+times 2/12, is $10,000.
+
+26
+00:01:20,989 --> 00:01:25,336
+That's called accrued interest, and
+it's the reason for the bigger check.
+
+27
+00:01:26,036 --> 00:01:27,212
+Here's March 1.
+
+28
+00:01:27,212 --> 00:01:30,092
+Debit cash for the whole check.
+
+29
+00:01:30,092 --> 00:01:33,452
+Credit bonds payable for $1 million.
+
+30
+00:01:33,452 --> 00:01:38,172
+The $10,000 isn't income, and
+it isn't part of the price.
+
+31
+00:01:38,172 --> 00:01:42,412
+Kodiak owes it to the buyers,
+so credit interest payable.
+
+32
+00:01:42,652 --> 00:01:47,932
+Four months later, Kodiak pays
+six months of interest, $30,000.
+
+33
+00:01:47,932 --> 00:01:51,932
+The first $10,000 clears
+what it's owed since March.
+
+34
+00:01:51,932 --> 00:01:54,476
+The other $20,000 is interest expense,
+
+35
+00:01:54,476 --> 00:01:58,172
+for the four months that
+Kodiak really had the money.
+
+36
+00:01:58,172 --> 00:02:00,172
+And the cash goes out.
+
+37
+00:02:00,332 --> 00:02:02,172
+Then comes year-end.
+
+38
+00:02:02,172 --> 00:02:05,292
+The next payment isn't until January 1.
+
+39
+00:02:05,292 --> 00:02:10,252
+Kodiak already has $20,000 of
+expense, from March through June.
+
+40
+00:02:10,252 --> 00:02:13,319
+But July through December
+has built up, too,
+
+41
+00:02:13,319 --> 00:02:18,092
+so it accrues another $30,000,
+even though nothing is paid yet.
+
+42
+00:02:18,092 --> 00:02:23,132
+Add the two together, and Year 1
+has $50,000 of interest expense.
+
+43
+00:02:23,132 --> 00:02:26,068
+That's ten months, and not a full year.
+
+44
+00:02:26,768 --> 00:02:28,679
+Now the second deal.
+
+45
+00:02:28,679 --> 00:02:32,759
+Say that Kodiak sells
+the same bonds at 104.
+
+46
+00:02:32,759 --> 00:02:38,679
+That means 104% of face, or $1,040,000.
+
+47
+00:02:38,679 --> 00:02:41,136
+But each bond comes with a warrant,
+
+48
+00:02:41,136 --> 00:02:44,519
+the right to buy Kodiak's
+stock at a fixed price.
+
+49
+00:02:44,519 --> 00:02:47,826
+So one check has to cover two things.
+
+50
+00:02:47,826 --> 00:02:51,079
+Without the warrants, the
+bonds would sell at 98.
+
+51
+00:02:51,079 --> 00:02:53,879
+That's $980,000.
+
+52
+00:02:53,879 --> 00:02:58,359
+The warrants sell for
+$20 each, or $20,000.
+
+53
+00:02:58,359 --> 00:03:01,559
+Together, that's $1 million of value.
+
+54
+00:03:01,559 --> 00:03:05,879
+The bonds are 98% of it,
+and the warrants are 2%.
+
+55
+00:03:05,879 --> 00:03:09,799
+Now split the $1,040,000 the same way.
+
+56
+00:03:09,799 --> 00:03:17,159
+The bonds get $1,019,200, and
+the warrants get $20,800.
+
+57
+00:03:17,159 --> 00:03:19,796
+Don't just give the warrants their $20,000
+
+58
+00:03:19,796 --> 00:03:21,799
+and leave the rest to the bonds.
+
+59
+00:03:21,799 --> 00:03:24,279
+They share the price in proportion.
+
+60
+00:03:24,279 --> 00:03:28,999
+In the entry, cash comes in, and
+bonds payable goes on at face.
+
+61
+00:03:28,999 --> 00:03:34,306
+The bonds got $19,200 more
+than that, so it's a premium.
+
+62
+00:03:34,306 --> 00:03:38,519
+And the warrants go to additional
+paid-in capital, because they're equity.
+
+63
+00:03:38,519 --> 00:03:42,039
+But that split only works if
+the warrants are detachable,
+
+64
+00:03:42,039 --> 00:03:44,759
+which means holders can
+sell them on their own.
+
+65
+00:03:44,759 --> 00:03:47,799
+If they have to give up the
+bond to use the warrant,
+
+66
+00:03:47,799 --> 00:03:51,754
+there's really just one security,
+and the whole price is debt.
+
+67
+00:03:52,454 --> 00:03:55,223
+The third deal is a convertible bond.
+
+68
+00:03:55,223 --> 00:03:57,383
+The holder can trade it for stock.
+
+69
+00:03:57,383 --> 00:04:01,223
+That's worth something, too, so
+do you split the price again?
+
+70
+00:04:01,383 --> 00:04:02,743
+Usually not.
+
+71
+00:04:02,743 --> 00:04:05,263
+The right to convert can't leave the bond,
+
+72
+00:04:05,263 --> 00:04:08,023
+so the whole price is normally debt.
+
+73
+00:04:08,023 --> 00:04:10,983
+The work comes later,
+when the holders convert.
+
+74
+00:04:11,463 --> 00:04:16,063
+Say that Kodiak's bonds are
+on the books at $980,000,
+
+75
+00:04:16,063 --> 00:04:20,023
+and each one turns into
+20 shares, with a $1 par.
+
+76
+00:04:20,183 --> 00:04:25,863
+Take off the bonds, $1 million, and
+the $20,000 discount that's left.
+
+77
+00:04:25,863 --> 00:04:31,943
+A thousand bonds make 20,000 shares,
+so common stock gets $20,000.
+
+78
+00:04:31,943 --> 00:04:37,943
+And additional paid-in capital
+gets whatever's left, $960,000.
+
+79
+00:04:37,943 --> 00:04:40,743
+Did you need to know what
+the stock is selling for?
+
+80
+00:04:40,743 --> 00:04:41,463
+No.
+
+81
+00:04:41,463 --> 00:04:43,623
+And there's no gain or loss.
+
+82
+00:04:43,623 --> 00:04:47,447
+The debt just moves over to equity,
+at the amount on the books.
+
+83
+00:04:48,147 --> 00:04:50,067
+There's one exception.
+
+84
+00:04:50,067 --> 00:04:53,715
+Sometimes a company wants
+its holders to convert now,
+
+85
+00:04:53,715 --> 00:04:56,267
+so it sweetens the deal for a while.
+
+86
+00:04:56,267 --> 00:04:59,107
+That's called an induced conversion.
+
+87
+00:04:59,107 --> 00:05:01,707
+The bonds promised 20 shares each.
+
+88
+00:05:01,707 --> 00:05:05,747
+Kodiak offers 25, and everyone accepts.
+
+89
+00:05:05,747 --> 00:05:08,707
+The first 20 shares work just like before.
+
+90
+00:05:08,707 --> 00:05:12,136
+But the extra five were
+never part of the deal,
+
+91
+00:05:12,136 --> 00:05:14,867
+so what they're worth is an expense.
+
+92
+00:05:14,867 --> 00:05:16,867
+Which price do you use?
+
+93
+00:05:16,867 --> 00:05:20,947
+When Kodiak made the offer,
+the stock was at $55.
+
+94
+00:05:20,947 --> 00:05:24,307
+When the holders accepted, it was $60.
+
+95
+00:05:24,307 --> 00:05:26,627
+Use the day they accept.
+
+96
+00:05:26,627 --> 00:05:31,507
+So 1,000 bonds, times five
+extra shares, times $60,
+
+97
+00:05:31,507 --> 00:05:35,267
+is $300,000 of induced conversion expense.
+
+98
+00:05:35,267 --> 00:05:39,335
+It covers only the sweetener,
+and not all 25 shares.
+
+99
+00:05:40,035 --> 00:05:42,012
+Here it is on one screen.
+
+100
+00:05:42,012 --> 00:05:45,394
+Interest that built up before
+the sale is a payable,
+
+101
+00:05:45,394 --> 00:05:47,852
+because it goes back to the buyers.
+
+102
+00:05:48,012 --> 00:05:52,092
+With detachable warrants,
+split the price by fair value.
+
+103
+00:05:52,092 --> 00:05:55,532
+If the warrants can't be
+detached, it's all debt.
+
+104
+00:05:55,772 --> 00:05:59,923
+When a bond converts, move its
+carrying amount to equity,
+
+105
+00:05:59,923 --> 00:06:01,692
+with no gain or loss.
+
+106
+00:06:01,692 --> 00:06:06,611
+And if the company had to sweeten
+the deal, the extra is an expense.
+
+107
+00:06:07,311 --> 00:06:09,707
+Now you try one from the book.
+
+108
+00:06:09,707 --> 00:06:14,195
+Polar sells its bonds on April
+1, at a premium this time,
+
+109
+00:06:14,195 --> 00:06:17,067
+and in between two interest dates.
+
+110
+00:06:17,067 --> 00:06:18,827
+How much cash comes in?
+
+111
+00:06:18,987 --> 00:06:21,447
+Stop the video here, and work it out.
+
+112
+00:06:30,147 --> 00:06:32,705
+The buyers pay for two things.
+
+113
+00:06:32,705 --> 00:06:34,425
+First, the bonds.
+
+114
+00:06:34,425 --> 00:06:44,425
+500 bonds is $500,000 of face value,
+and at 103, the price is $515,000.
+
+115
+00:06:44,425 --> 00:06:47,305
+Second, the interest that has built up.
+
+116
+00:06:47,305 --> 00:06:52,345
+The bonds are dated January 1,
+and Polar sells them on April 1.
+
+117
+00:06:52,345 --> 00:06:57,745
+That's three months, at
+6% a year, or $7,500.
+
+118
+00:06:57,745 --> 00:07:02,985
+So Polar receives $522,500.
+
+119
+00:07:02,985 --> 00:07:04,665
+Now the wrong answers.
+
+120
+00:07:04,825 --> 00:07:09,465
+$507,500 forgets the premium.
+
+121
+00:07:09,465 --> 00:07:14,545
+$515,000 is the price alone,
+without the interest.
+
+122
+00:07:14,545 --> 00:07:20,945
+And $530,000 adds six months of
+interest, the whole July 1 payment.
+
+123
+00:07:20,945 --> 00:07:24,749
+The buyers only pay for the
+three months before they bought.
+
+124
+00:07:25,449 --> 00:07:29,028
+That's three ways for a bond
+to come with something extra.
+
+125
+00:07:29,028 --> 00:07:34,308
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+126
+00:07:34,308 --> 00:07:37,583
+In the next video, the debt
+is already on the books,
+
+127
+00:07:37,583 --> 00:07:40,788
+and the borrower and the
+lender change the deal.
+
+128
+00:07:40,788 --> 00:07:41,892
+See you there.
