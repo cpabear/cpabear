@@ -59,14 +59,14 @@ What is written, checked by somebody other than its writer, and looked at on its
 
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
-| 5.1 | Property for stock: Section 351 with boot and debt |  |  |  |
-| 5.2 | The 80% test, and stock for services |  |  |  |
-| 5.3 | Earnings and profits, starting from taxable income |  |  |  |
+| 5.1 | Property for stock: Section 351 with boot and debt | Yes | Yes | Yes |
+| 5.2 | The 80% test, and stock for services | Yes | Yes | Yes |
+| 5.3 | Earnings and profits, starting from taxable income | Yes | Yes | Yes |
 | 5.4 | Dividend, return of capital, or gain | Yes | Yes | Yes |
-| 5.5 | Property to a shareholder, and the dividend nobody declared |  |  |  |
-| 5.6 | Loans between a company and its owner |  |  |  |
-| 5.7 | Closing a C corporation: one gain, taxed twice |  |  |  |
-| 5.8 | A net operating loss after the company is sold |  |  |  |
+| 5.5 | Property to a shareholder, and the dividend nobody declared | Yes | Yes | Yes |
+| 5.6 | Loans between a company and its owner | Yes | Yes | Yes |
+| 5.7 | Closing a C corporation: one gain, taxed twice | Yes | Yes | Yes |
+| 5.8 | A net operating loss after the company is sold | Yes | Yes | Yes |
 
 ## 6. Groups and borders
 
@@ -164,3 +164,7 @@ Points in the chapters that look wrong, shorter questions that test the same poi
 - **4.1, chapter:** `docs/tcp/gift-taxation/gift-taxation.md:25` says a return is due whenever gifts to one donee pass the annual exclusion, and excepts only a citizen spouse. A gift that goes entirely to a charity, in a year with no other gift to report, also needs no Form 709 (Section 6019(3)). No video rests on it.
 - **4.7** leaves out the transfer-for-value rule for life insurance. It is in the chapter, but not in the sections that `list.json` gives this video.
 - **4.1 and 4.7** use *Crummey* and *Connelly*. The writer and the checker each opened the opinions, and the figures on screen are the courts' own.
+- **5.8, chapter:** `docs/tcp/entity-tax-planning/tax-planning-for-c-corporations.md:48` and `:55` say that the annual limit times 21% is the most tax the old losses can save in a year. Limit that goes unused carries forward (`c-corporations.md:81` says so), so a later year can save more. The video says "in a normal year" and shows a year with room left over.
+- **5.6** opens with *Generes* (1972). Its figures come from the opinion.
+- **5.8** brings the savings back to today at 8%. The rate is an assumption, and the board says so.
+- **5.3:** the answer board has the smallest text of the unit (36px), because the question has seven steps.
