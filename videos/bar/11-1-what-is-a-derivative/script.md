@@ -27,10 +27,10 @@ Here's what's in the contracts drawer at Kodiak Corp. [a] There's a forward with
 ```screen
 # The forward's value follows the price of copper
 [left 64]
-chart h=560 x=3.7..4.3 y=-30000..30000:15000 $ xt="3.7 $3.70, 4 $4.00, 4.3 $4.30 a pound" right=60
+chart h=560 x=3.7..4.3 y=-30000..30000:15000 $ xt="3.7 $3.70, 4 $4.00, 4.3 $4.30 a pound" right=240
 - @line line green 3.7,-30000 4.3,30000
 - @zero dot dark 4,0 at=4.02,-9000 ;; October 1
-- @now dot dark 4.3,30000 at=3.98,22000 ;; December 31
+- @now dot dark 4.3,30000 at=4.332,30400 ;; December 31
 [right]
 list plain
 - @under Underlying ;; The price of copper

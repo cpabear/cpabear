@@ -25,12 +25,13 @@ Ten years ago, two counties each built the same roads. They paid the same price,
 
 ```screen
 # Two ways to count the same road
-chart h=600 x=0..40 y=0..75:15 $ xt="0 New, 10 Year 10, 20 Year 20, 30 Year 30, 40 Year 40"
+chart h=540 x=0..40 y=0..75:15 $ xt="0 New, 10 Year 10, 20 Year 20, 30 Year 30, 40 Year 40"
 - @d line gray 0,60 40,0 at=24,34 ;; Depreciated
 - @m line green 0,60 40,60 at=24,68 ;; Modified approach
+small @only Only for roads, bridges, and other assets that work together as a system
 ```
 
-Normally, a road is like any other asset. [d] Kodiak County thinks that its roads will last 40 years, so it takes off $1.5 million a year, and the number slides down to zero. But think about a real road. If a crew fixes it every summer, it might be just as good in 40 years as it is today. So have you really used it up? [m] That's the idea behind the modified approach. The county keeps the roads at cost, with no depreciation at all. Instead, whatever it spends to keep them up goes straight to expense. It's a choice, and it's only for things like roads and bridges that work together as a system. You can't do it for a truck, or for city hall.
+Normally, a road is like any other asset. [d] Kodiak County thinks that its roads will last 40 years, so it takes off $1.5 million a year, and the number slides down to zero. But think about a real road. If a crew fixes it every summer, it might be just as good in 40 years as it is today. So have you really used it up? [m] That's the idea behind the modified approach. The county keeps the roads at cost, with no depreciation at all. Instead, whatever it spends to keep them up goes straight to expense. [only] It's a choice, and it's only for things like roads and bridges that work together as a system. You can't do it for a truck, or for city hall.
 
 ## The score has to stay above the line (score)
 
@@ -39,7 +40,7 @@ Normally, a road is like any other asset. [d] Kodiak County thinks that its road
 svg h=580
 <g data-at="line" data-fx="fade"><path d="M0 196H1640" stroke="var(--text)" stroke-width="3" /><text x="1640" y="240" class="sm" text-anchor="end" font-weight="500">The promise: 70</text></g>
 <path d="M4 66L230 157" fill="none" stroke="var(--green)" stroke-width="6" data-at="wear" data-fx="draw" pathLength="1000" style="stroke-dasharray:1000" />
-<path d="M230 157L238 79L464 157L472 79L698 144L706 66L932 144L940 66L1166 157L1174 79L1400 170L1408 79L1634 157" fill="none" stroke="var(--green)" stroke-width="6" data-at="fix" data-fx="draw" pathLength="1000" style="stroke-dasharray:1000" />
+<path d="M230 157L238 79L464 157L472 79L698 144L706 66L932 144L940 66L1166 157L1174 79L1400 157L1408 79L1634 170" fill="none" stroke="var(--green)" stroke-width="6" data-at="fix" data-fx="draw" pathLength="1000" style="stroke-dasharray:1000" />
 <g data-at="fix" data-fx="up"><column x="72" y="280" width="90" height="120" class="gray" /><column x="306" y="280" width="90" height="120" class="gray" /><column x="540" y="280" width="90" height="120" class="gray" /><column x="774" y="280" width="90" height="120" class="gray" /><column x="1008" y="280" width="90" height="120" class="gray" /><column x="1242" y="280" width="90" height="120" class="gray" /><column x="1476" y="280" width="90" height="120" class="gray" /></g>
 <rect x="0" y="400" width="1640" height="64" fill="var(--road)" /><rect x="40" y="429" width="56" height="6" fill="#ffffff" /><rect x="150" y="429" width="56" height="6" fill="#ffffff" /><rect x="260" y="429" width="56" height="6" fill="#ffffff" /><rect x="370" y="429" width="56" height="6" fill="#ffffff" /><rect x="480" y="429" width="56" height="6" fill="#ffffff" /><rect x="590" y="429" width="56" height="6" fill="#ffffff" /><rect x="700" y="429" width="56" height="6" fill="#ffffff" /><rect x="810" y="429" width="56" height="6" fill="#ffffff" /><rect x="920" y="429" width="56" height="6" fill="#ffffff" /><rect x="1030" y="429" width="56" height="6" fill="#ffffff" /><rect x="1140" y="429" width="56" height="6" fill="#ffffff" /><rect x="1250" y="429" width="56" height="6" fill="#ffffff" /><rect x="1360" y="429" width="56" height="6" fill="#ffffff" /><rect x="1470" y="429" width="56" height="6" fill="#ffffff" /><rect x="1580" y="429" width="56" height="6" fill="#ffffff" />
 <text x="117" y="510" class="ax" text-anchor="middle">Year 1</text><text x="351" y="510" class="ax" text-anchor="middle">Year 2</text><text x="585" y="510" class="ax" text-anchor="middle">Year 3</text><text x="819" y="510" class="ax" text-anchor="middle">Year 4</text><text x="1053" y="510" class="ax" text-anchor="middle">Year 5</text><text x="1287" y="510" class="ax" text-anchor="middle">Year 6</text><text x="1521" y="510" class="ax" text-anchor="middle">Year 7</text>
@@ -90,7 +91,7 @@ table Sun Bear County, in millions | Cost | Used up | Net
 - (total) @n6 Net capital assets | $118 | ($13) | $105
 ```
 
-The exam might ask you for a total called net capital assets. It's everything that the county owns or leases, less what's been used up. [n1] The roads go in at cost, because they aren't depreciated. [n2] Land isn't either, [n3] and neither is anything that's still being built. [n4] For the buildings, take off the depreciation. [n5] For the leased equipment, take off the amortization. [n6] That's $105 million. And remember, you'll only see it in the government-wide statements. The General Fund doesn't report roads at all.
+The exam might ask you for a total called net capital assets. It's everything that the county owns or leases, less what's been used up. [n1] The roads go in at cost, because they aren't depreciated. [n2] Land isn't either, [n3] and neither is anything that's still being built. [n4] For the buildings, take off the depreciation. [n5] For the leased equipment, take off the amortization. [n6] That's $105 million. And remember, that's in the government-wide statements. The General Fund doesn't report roads at all.
 
 ## Where the proof goes (rsi)
 

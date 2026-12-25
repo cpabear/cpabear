@@ -54,7 +54,7 @@ journal The bond sale, in the fund
 - @e4 Cr Other financing sources: premium | 40,000
 ```
 
-On July 1, Polar Point sells $2 million of 4% bonds. Investors like them, so they pay $40,000 extra, and the bank that sells them keeps $30,000 for its work. [b1] The city records a debt for the $2 million. The fund can't, because it doesn't report long-term debt. It got money to spend, though, so it calls that an other financing source. [b2] The $40,000 is another one. In the city's books, it's a premium, and it's added to the debt. [b3] The $30,000 is an expense for the city, and an expenditure for the fund. And that's true even though the bank kept it, and Polar Point never wrote a check. [disc] If the bonds had sold for less than face value, the discount would have a line of its own, too. The fund calls it an other financing use. [ent] So here's the fund's entry. [e1] The cash is only $2,010,000. [e2] The issue costs are on their own line, [e3] the bonds go in at face value, [e4] and the premium has a line, too. Nothing gets netted.
+On July 1, Polar Point sells $2 million of 10-year, 4% bonds. Investors like them, so they pay $40,000 extra, and the bank that sells them keeps $30,000 for its work. [b1] The city records a debt for the $2 million. The fund can't, because it doesn't report long-term debt. It got money to spend, though, so it calls that an other financing source. [b2] The $40,000 is another one. In the city's books, it's a premium, and it's added to the debt. [b3] The $30,000 is an expense for the city, and an expenditure for the fund. And that's true even though the bank kept it, and Polar Point never wrote a check. [disc] If the bonds had sold for less than face value, the discount would have a line of its own, too. The fund calls it an other financing use. [ent] So here's the fund's entry. [e1] The cash is only $2,010,000. [e2] The issue costs are on their own line, [e3] the bonds go in at face value, [e4] and the premium has a line, too. Nothing gets netted.
 
 ## The building (building)
 
@@ -86,7 +86,7 @@ journal December 31, in the city's books
 - @i3 Cr Interest payable | 40,000
 ```
 
-Now the interest. [t1] The bonds pay twice a year, and each payment is $40,000. [t3] The first one is due on January 1. [t2] At December 31, six months have gone by, so the city has to record them. [i3] It owes $40,000. [i2] It also uses up a little of the premium. That's $40,000 over 20 payments, so $2,000 each. [i1] And the expense is what's left, $38,000. What does the fund do on December 31? Nothing. The payment isn't due, so it waits a day. If Polar Point had already set the money aside, it could choose to record it in December, since it's due within a month. But it doesn't have to. [t4] Next July, Polar Point also pays back $200,000 of the bonds. The fund calls that an expenditure. The city doesn't have any expense for it. It just owes less.
+Now the interest. [t1] The bonds pay twice a year, and for now, each payment is $40,000. [t3] The first one is due on January 1. [t2] At December 31, six months have gone by, so the city has to record them. [i3] It owes $40,000. [i2] It also uses up a little of the premium. That's $40,000 over 20 payments, so $2,000 each. [i1] And the expense is what's left, $38,000. What does the fund do on December 31? Nothing. The payment isn't due, so it waits a day. If Polar Point had already set the money aside, it could choose to record it in December, since it's due within a month. [t4] Next July, Polar Point also pays back $200,000 of the bonds. The fund calls that an expenditure. The city doesn't have any expense for it. It just owes less.
 
 ## The vacation nobody took (vacation)
 
@@ -188,7 +188,7 @@ answers
 - @ok $6,000,000; $50,000
 ```
 
-You need the source and the expenditure. [a1] The source is the face value, all $6 million. [a2] The bonds sold at 98, so there's a discount of $120,000. That's an other financing use, and it stays on its own line. [a3] The issue costs are an expenditure of $50,000. [a4] Then check it against the cash, and it comes to $5,830,000. [ok] So the answer is $6 million, and $50,000. [x1] The first choice just records the cash. [x2] $5,880,000 takes the discount off the bonds. [x3] And $6 million with zero forgets the issue costs, because the underwriter kept them. That doesn't make them disappear.
+You need the source and the expenditure. [a1] The source is the face value, all $6 million. [a2] The bonds sold at 98, so there's a discount of $120,000. That's an other financing use, and it stays on its own line. [a3] The issue costs are an expenditure of $50,000. [a4] Then check it against the cash, and it comes to $5,830,000. [ok] So the answer is $6 million, and $50,000. [x1] $5,830,000 just records the cash. [x2] $5,880,000 takes the discount off the bonds. [x3] And $6 million with zero forgets the issue costs, because the underwriter kept them. That doesn't make them disappear.
 
 ## Where to go next (outro)
 

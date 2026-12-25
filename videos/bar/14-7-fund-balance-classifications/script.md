@@ -19,7 +19,7 @@ doc Grizzly Falls General Fund ;; Balance sheet, December 31
 text @q How much is really free?
 ```
 
-The local paper in Grizzly Falls has a big story on the front page. [a] It says that the city is sitting on $5 million, and it should give the money back to the taxpayers. The number is right. It's on the balance sheet, and it's called fund balance. But the city couldn't give all of that back, even if it wanted to. Some of it belongs to a grant, and some of it isn't even cash. [q] So how much is really free? [title] In this video, you'll learn to sort a fund balance into five layers, and find the part that nobody has a claim on.
+The local paper in Grizzly Falls has a big story on the front page. It says that the city is sitting on $5 million, and it should give the money back to the taxpayers. The number is right. [a] It's on the balance sheet, and it's called fund balance. But the city couldn't give all of that back, even if it wanted to. Some of it belongs to a grant, and some of it isn't even cash. [q] So how much is really free? [title] In this video, you'll learn to sort a fund balance into five layers, and find the part that nobody has a claim on.
 
 ## Who could change the plan? (layers)
 
@@ -27,16 +27,16 @@ The local paper in Grizzly Falls has a big story on the front page. [a] It says 
 # Five layers, from one balance
 svg h=612
 <text x="0" y="34" class="sm" font-weight="500">Grizzly Falls General Fund: $5,000,000</text><text x="920" y="34" class="sm" font-weight="500">Who could change it?</text>
-<g data-at="r" data-fx="fade"><rect x="0" y="60" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="60" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="126" font-weight="500">Restricted</text><text x="828" y="126" text-anchor="end">$900,000</text><text x="920" y="126">An outsider, or the law</text></g>
-<g data-at="c" data-fx="fade"><rect x="0" y="170" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="170" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="236" font-weight="500">Committed</text><text x="828" y="236" text-anchor="end">$1,200,000</text><text x="920" y="236">The council, with another vote</text></g>
-<g data-at="s" data-fx="fade"><rect x="0" y="280" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="280" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="346" font-weight="500">Assigned</text><text x="828" y="346" text-anchor="end">$400,000</text><text x="920" y="346">Whoever made the plan</text></g>
-<g data-at="u" data-fx="fade"><rect x="0" y="390" width="860" height="104" style="fill:var(--tint)" /><rect x="0" y="390" width="860" height="5" style="fill:var(--green)" /><text x="32" y="456" font-weight="500">Unassigned</text><text x="828" y="456" text-anchor="end">$2,400,000</text><text x="920" y="456">Nobody has to</text></g>
-<g data-at="n" data-fx="fade"><rect x="0" y="500" width="860" height="104" style="fill:var(--line)" /><rect x="0" y="500" width="860" height="5" style="fill:var(--text)" /><text x="32" y="566" font-weight="500">Nonspendable</text><text x="828" y="566" text-anchor="end">$100,000</text><text x="920" y="566">It isn't money you can spend</text></g>
+<g data-at="n" data-fx="fade"><rect x="0" y="60" width="860" height="104" style="fill:var(--line)" /><rect x="0" y="60" width="860" height="5" style="fill:var(--text)" /><text x="32" y="126" font-weight="500">Nonspendable</text><text x="828" y="126" text-anchor="end">$100,000</text><text x="920" y="126">It isn't money you can spend</text></g>
+<g data-at="r" data-fx="fade"><rect x="0" y="170" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="170" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="236" font-weight="500">Restricted</text><text x="828" y="236" text-anchor="end">$900,000</text><text x="920" y="236">An outsider, or the law</text></g>
+<g data-at="c" data-fx="fade"><rect x="0" y="280" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="280" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="346" font-weight="500">Committed</text><text x="828" y="346" text-anchor="end">$1,200,000</text><text x="920" y="346">The council, with another vote</text></g>
+<g data-at="s" data-fx="fade"><rect x="0" y="390" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="390" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="456" font-weight="500">Assigned</text><text x="828" y="456" text-anchor="end">$400,000</text><text x="920" y="456">Whoever made the plan</text></g>
+<g data-at="u" data-fx="fade"><rect x="0" y="500" width="860" height="104" style="fill:var(--tint)" /><rect x="0" y="500" width="860" height="5" style="fill:var(--green)" /><text x="32" y="566" font-weight="500">Unassigned</text><text x="828" y="566" text-anchor="end">$2,400,000</text><text x="920" y="566">Nobody has to</text></g>
 ```
 
-Here's that $5 million, sorted. For each layer, ask who could change the plan. [r] At the top, there's $900,000 from the state for bus shelters. The city can't change that. The state would have to. That's restricted. [c] Next, the council passed an ordinance to set aside $1.2 million for a new pool. The council could undo it, but it would take another vote. That's committed. [s] The next $400,000 is somebody's plan. The finance director wants new software, and there are a few orders still open. That's assigned. [u] Then there's what's left, $2.4 million, with no plan at all. That's unassigned. [n] And at the bottom, there's $100,000 of supplies and prepaid insurance. That's nonspendable. It's worth something, but you can't pay anybody with it.
+Here's that $5 million, sorted. [n] At the top, there's $100,000 of supplies and prepaid insurance. It's worth something, but you can't pay anybody with it. That's nonspendable. For the rest, ask who could change the plan. [r] There's $900,000 from the state for bus shelters. The city can't change that. The state would have to. That's restricted. [c] Next, the council passed an ordinance to set aside $1.2 million for a new pool. The council could undo it, but it would take another vote. That's committed. [s] The next $400,000 is somebody's plan. The finance director wants new software, and there are a few orders still open. That's assigned. [u] And at the bottom, there's what's left, $2.4 million, with no plan at all. That's unassigned.
 
-## The top and the bottom (outside)
+## The top two layers (outside)
 
 ```screen
 # The city can't change these by itself
@@ -44,7 +44,7 @@ buckets
 - @a Restricted
   - @a1 A lender or a donor
   - @a2 Another government's law
-  - @a3 The city's own constitution
+  - @a3 A constitution
   - @a4 The law that created the tax
 - @b Nonspendable
   - @b1 Supplies and prepaid items
@@ -52,7 +52,7 @@ buckets
   - @b3 Money that has to stay whole
 ```
 
-Let's look closer at the two layers that the city can't change by itself. [a] Money is restricted when somebody with real power over the city says so. [a1] It could be a lender or a donor. [a2] It could be the state. [a3] It could be the government's own constitution. [a4] Or it could be the law that created a tax in the first place, if that law says what the tax is for. [b] Nonspendable is about what the thing is. [b1] You can't spend a box of paper. [b2] You can't spend a loan that won't be paid back for years. [b3] And if somebody gives the city $1 million and says that only the earnings can be used, then the $1 million has to stay where it is.
+Let's look closer at the top two, because the city can't change either one by itself. [a] Money is restricted when somebody with real power over the city says so. [a1] It could be a lender or a donor. [a2] It could be the state. [a3] It could be written into a constitution. [a4] Or it could be the law that created a tax in the first place, if that law says what the tax is for. [b] Nonspendable is about what the thing is. [b1] You can't spend a box of paper. [b2] You can't spend a loan that won't be paid back for years. [b3] And if somebody gives the city $1 million and says that only the earnings can be used, then the $1 million has to stay where it is.
 
 ## A vote, or just a plan? (inside)
 
@@ -61,7 +61,7 @@ Let's look closer at the two layers that the city can't change by itself. [a] Mo
 table | Committed | Assigned
 - @c1 Who decides | The top body | It, or someone it picks
 - @c2 How | Ordinance or resolution | No formal vote needed
-- @c3 By when | Before ==year-end== | It's a plan, not a vote
+- @c3 By when | Before ==year-end== | No vote to take
 - @c4 Examples | A new pool | Open orders, next year's gap
 ```
 

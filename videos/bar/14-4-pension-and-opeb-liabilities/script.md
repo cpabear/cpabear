@@ -48,9 +48,10 @@ svg h=530
 <g data-at="n" data-fx="fade"><text x="1090" y="48" font-weight="500">$15 million</text><text x="1090" y="90" class="ax">still to come</text></g>
 <path d="M0 470H1500" stroke="var(--text)" stroke-width="3" />
 <text x="0" y="518" class="sm">The pension promise</text><text x="760" y="518" class="sm">How it's covered</text>
+small @fund In the governmental funds: only what's due right now
 ```
 
-Kodiak Cove's pension promise is $60 million. [a] That's the tall bar. But the city hasn't been waiting around. Every year, it's been putting money into a trust, and the trust has been investing it. [b] Today, the trust has $45 million in it. That money can only go to retirees, so that part of the promise is covered. [n] What's left is $15 million, and that's what the city reports. It's called the net pension liability. If the trust ever had more than the promise, the city would report an asset. In the governmental funds, you won't see any of this. A fund only shows what's due right now, like a payment to the trust that was due in December.
+Kodiak Cove's pension promise is $60 million. [a] That's the tall bar. But the city hasn't been waiting around. Every year, it's been putting money into a trust, and the trust has been investing it. [b] Today, the trust has $45 million in it. That money can only go to retirees, so that part of the promise is covered. [n] What's left is $15 million, and that's what the city reports. It's called the net pension liability. If the trust ever had more than the promise, the city would report an asset. [fund] In the governmental funds, you won't see any of this. A fund only shows what's due right now, like a payment to the trust that was due in December.
 
 ## Does the money really belong to them? (test)
 
@@ -63,7 +64,7 @@ list numbers
 note @aside $4 million in a savings account ;; @aside2 It fails the first one, so it ==doesn't count==
 ```
 
-Now, not every pile of money counts. To take it off, the money has to be in a trust that passes three tests. [t1] First, once the city pays in, it can't take the money back. [t2] Second, the money can only be used to pay those benefits. [t3] And third, nobody else's creditors can get at it, even if the city goes broke. Kodiak Cove's pension trust passes all three. But what about the health care? The city does have $4 million in a savings account, and the account is even called retiree health. [aside] But the council could vote tomorrow to spend that money on a swimming pool. [aside2] So it doesn't reduce the liability at all. It's just the city's cash.
+Now, not every pile of money counts. To take it off, the money has to be in a trust that passes three tests. [t1] First, once the city pays in, it can't take the money back. [t2] Second, the money can only be used to pay those benefits. [t3] And third, nobody's creditors can get at it, even if the city goes broke. Kodiak Cove's pension trust passes all three. But what about the health care? The city does have $4 million in a savings account, and the account is even called retiree health. [aside] But the council could vote tomorrow to spend that money on a swimming pool. [aside2] So it doesn't reduce the liability at all. It's just the city's cash.
 
 ## With no trust, nothing comes off (without)
 
@@ -71,14 +72,15 @@ Now, not every pile of money counts. To take it off, the money has to be in a tr
 # There's nothing to subtract
 svg h=530
 <column x="0" y="128" width="300" height="342" class="gray" data-at="a" /><column x="0" y="14" width="300" height="110" class="green" data-at="a" />
-<g data-at="a" data-fx="fade"><text x="330" y="48" font-weight="500">$15 million</text><text x="330" y="90" class="ax">net liability</text><text x="330" y="188" font-weight="500">$45 million</text><text x="330" y="230" class="ax">in the trust</text></g>
+<g data-at="a" data-fx="fade"><text x="330" y="48" font-weight="500">$15 million</text><text x="330" y="188" font-weight="500">$45 million</text><text x="330" y="230" class="ax">in the trust</text></g><g data-at="net" data-fx="fade"><text x="330" y="90" class="ax">net liability</text></g>
 <column x="760" y="287.6" width="300" height="182.4" class="green" data-at="b" />
-<g data-at="b" data-fx="fade"><text x="1090" y="321.6" font-weight="500">$24 million</text><text x="1090" y="363.6" class="ax">total liability</text></g>
+<g data-at="b" data-fx="fade"><text x="1090" y="321.6" font-weight="500">$24 million</text></g><g data-at="tot" data-fx="fade"><text x="1090" y="363.6" class="ax">total liability</text></g>
 <path d="M0 470H1500" stroke="var(--text)" stroke-width="3" />
 <text x="0" y="518" class="sm">Pensions</text><text x="760" y="518" class="sm">Retiree health care</text>
+small @pay Paying the bills as they come in: pay-as-you-go
 ```
 
-So here are the two promises again. [a] For pensions, the trust covers $45 million, and the city reports 15. [b] For health care, there's no trust, so there's nothing to take off. The city reports all $24 million. And the name changes, too. With a trust, it's the net OPEB liability. Without one, it's the total OPEB liability. On the exam, that one word tells you which case you're in. Lots of governments are in the second one. They just pay the health care bills as they come in, and that's often called pay-as-you-go.
+So here are the two promises again. [a] For pensions, the trust covers $45 million, and the city reports 15. [b] For health care, there's no trust, so there's nothing to take off. The city reports all $24 million. And the name changes, too. With a trust, [net] it's the net OPEB liability. Without one, [tot] it's the total OPEB liability. On the exam, that one word tells you which case you're in. Lots of governments are in the second one. [pay] They just pay the health care bills as they come in, and that's often called pay-as-you-go.
 
 ## The trust changes the discount rate, too (rate)
 
@@ -117,9 +119,10 @@ bridge h=430 $ In millions
 - @z3 Lower rate | +2
 - @z4 Bills paid | -1
 - @z5 (total) End | 27
+small @now Expense this year: work and interest. Expense over several years: the lower rate
 ```
 
-Let's go through one year. [y0] The pension starts with $15 million to go. [y1] People work another year, so the promise grows. [y2] It's also a year closer to being paid, and that adds interest. [y3] The city pays $5 million into the trust, and the investments earn 3. Those two bring the net down. [y5] Now look at the $6 million paid to retirees. The promise is smaller, but the trust is smaller, too. So the net doesn't move at all. [y6] The year ends at $14 million. [hc] The health care side has no trust. [z0] It starts at 24. [z1] Work adds 1, [z2] and interest adds 1. [z3] Bond rates went down this year, and that alone adds 2. [z4] Then the city pays $1 million of retirees' bills. With no trust, that payment brings the liability down. [z5] So it ends at 27. And that $1 million isn't an expense. The city already counted it, back when people earned it.
+Let's go through one year. [y0] The pension starts with $15 million to go. [y1] People work another year, so the promise grows. [y2] It's also a year closer to being paid, and that adds interest. [y3] The city pays $5 million into the trust, and the investments earn 3. Those two bring the net down. [y5] Now look at the $6 million paid to retirees. The promise is smaller, but the trust is smaller, too. So the net doesn't move at all. [y6] The year ends at $14 million. [hc] The health care side has no trust. [z0] It starts at 24. [z1] Work adds 1, [z2] and interest adds 1. [z3] Bond rates went down this year, and that alone adds 2. [z4] Then the city pays $1 million of retirees' bills. With no trust, that payment brings the liability down. [z5] So it ends at 27. And that $1 million isn't an expense. The city already counted it, back when people earned it. [now] What does count this year is the work and the interest. The lower rate raised the debt right away, but it turns into expense a little at a time, over several years.
 
 ## What the reader gets to see (schedules)
 
