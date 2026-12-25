@@ -16,4 +16,4 @@ One row for each unit of [the plan](plan.md). "Written" means that the script bu
 | 9. Defenses, and how to test them | 10 | All | All |
 | 10. Confidentiality, privacy, and incident response | 9 | All | All |
 | 11. Planning a SOC engagement | 9 | All | All |
-| 12. Testing and reporting in a SOC engagement | 9 |  |  |
+| 12. Testing and reporting in a SOC engagement | 9 | All | All |
