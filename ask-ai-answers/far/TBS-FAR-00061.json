@@ -3,45 +3,45 @@
   "hash": "785fa622c6dd",
   "answers": [
     {
-      "id": "TBS-FAR-00061.tbs-concept.v1",
+      "id": "TBS-FAR-00061.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The indirect method starts with net income and removes everything that separates it from operating cash flow. Cash that belongs to investing or financing goes in those sections.\n\n- **Noncash items.** Add back expenses that used no cash, such as depreciation and discount amortization.\n- **Gains and losses.** Subtract a gain and add a loss, because the whole sale proceeds are an investing flow.\n- **Working capital.** Add a decrease in an operating asset or an increase in an operating liability, and do the reverse otherwise.\n- **Noncash exchanges.** Buying an asset with a note or stock is disclosed, not shown as a cash flow.\n\nOllerton's draft needs each line tested for both its section and its sign. See [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
+      "text": "The operating section turns net income into operating cash, so every line in it answers one question: why did this item make net income differ from cash? Knowing the reason gives you the sign. A sign that comes from a memorized list is easy to reverse, and one wrong sign puts the total off by twice the amount.\n\n- **Noncash expenses.** They lowered net income but used no cash, so they are added. Depreciation is one. Amortizing a bond discount is another, because it makes interest expense larger than the interest paid.\n- **Gains and losses.** The cash from selling an asset is an investing inflow, at the full amount received. Take a gain out of net income and add a loss back, or the same cash is counted twice.\n- **Operating assets and liabilities.** Cash is tied up when an operating asset grows and released when it shrinks. A growing operating liability, such as an advance from a customer, means that cash came in before the revenue, or stayed in before the expense was paid.\n- **What does not belong.** Cash raised from owners and lenders, and most of what is paid back to them, is financing. Interest is the exception, because it is an expense in net income.\n- **Deals without cash.** Some purchases are paid for with a promise or with stock. They have no place in the statement itself, but readers must be told about them. Cash paid later on the promise does belong in it.\n\nFor Ollerton, test each line of the draft for its section, its sign, and whether anything is missing. The change in cash on the balance sheets tells you when you have found everything. See [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
       "followups": [
-        "Why is depreciation added back to net income?",
-        "How are dividends paid classified?",
-        "How does the direct method differ from the indirect method?"
+        "How is cash paid for interest computed?",
+        "Are cash equivalents and restricted cash part of the total?",
+        "Does the direct method give the same operating total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00061.tbs-steps.v2",
+      "id": "TBS-FAR-00061.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Gain (C2).** The income statement's $22,000 gain is in net income, but all the sale cash is investing. Subtract it: -22,000.\n2. **Discount amortization (C3).** The $4,000 raised interest expense without using cash, so add back 4,000.\n3. **Inventory (C4).** Inventory fell from $745,000 to $702,000, so add the 43,000 decrease.\n4. **Customer deposits (C5).** The liability rose from $15,000 to $27,000, which is cash collected before revenue. Add 12,000.\n5. **Dividends payable (C6).** Dividends go to owners, so this change belongs in financing. Enter 0 in the operating section.\n6. **Operating total (C7).** Each correction is the right amount less the draft's: gain -$44,000, discount $8,000, inventory $86,000, deposits $12,000 and dividends -$10,000. The total is $561,500 + $52,000 = $613,500.\n7. **Sale proceeds (second table, B2).** Selling equipment is an investing event, so the $64,000 of cash is Investing activities.\n8. **Note-financed machine (second table, B3).** No cash changed hands, so it is Disclosed as a noncash investing and financing activity.\n9. **Note principal (second table, B4).** Repaying money borrowed from the seller is Financing activities.\n10. **Land for stock (second table, B5).** No cash moved, so disclose it as a noncash investing and financing activity.\n11. **Interest paid (second table, B6).** U.S. GAAP puts interest paid in Operating activities, although the debt itself is financing.\n12. **Investing total (third table, B2).** Proceeds less the cash paid for forklifts and racking: $64,000 - $310,000 = -246,000.\n13. **Financing total (third table, B3).** Dividends paid are the $120,000 declared less the $10,000 rise in dividends payable, or $110,000. With the bank repayment, Kentmore principal and treasury stock, the outflows are $100,000 + $18,000 + $110,000 + $45,000 = $273,000, so enter -273,000.",
+      "text": "1. **Gain on sale (first table, C2).** The gain is in net income, and all $64,000 of proceeds is an investing inflow. Subtract the gain: **-$22,000**. The draft added it.\n2. **Discount amortization (C3).** Note 4 says that $4,000 of interest expense is amortization. It used no cash, so add **$4,000**. Subtracting is the rule for a premium.\n3. **Inventory (C4).** It fell from $745,000 to $702,000, so some of the goods sold were paid for in earlier years. Add **$43,000**. The draft used the sign for an increase.\n4. **Customer deposits (C5).** They rose from $15,000 to $27,000. Ollerton collected this cash before it could record revenue, so add **$12,000**. The draft left the line out.\n5. **Dividends payable (C6).** Dividends are a financing item and never touched net income. Enter **0**.\n6. **Operating total (C7).** Change the draft by the difference on each line. The gain moves by -$44,000, the discount by $8,000, inventory by $86,000, deposits by $12,000, and dividends by -$10,000, for $52,000 in all. $561,500 + $52,000 = **$613,500**.\n7. **Shelving equipment (second table, B2).** Cash from selling equipment belongs in **Investing activities**, at the $64,000 received. The draft used the $42,000 carrying amount.\n8. **Packaging machine and land (B3 and B5).** One was bought with a note and the other with stock. No cash moved for either: **Disclosed as a noncash investing and financing activity**.\n9. **Kentmore principal (B4).** Paying down a note to the seller repays borrowing: **Financing activities**.\n10. **Interest paid (B6).** Under U.S. GAAP it is in **Operating activities**, whatever the debt was for.\n11. **Investing total (third table, B2).** Only cash counts: $64,000 - $310,000 = **-$246,000**. The draft's $400,000 purchase includes the $90,000 note.\n12. **Financing total (third table, B3).** Dividends payable rose $10,000, so dividends paid were $120,000 - $10,000 = $110,000. Add the bank repayment, the Kentmore principal, and the treasury stock: $100,000 + $18,000 + $110,000 + $45,000 = $273,000. Enter **-$273,000**.\n13. **Check.** $613,500 - $246,000 - $273,000 = $94,500, and cash rose from $317,500 to $412,000, also $94,500.",
       "followups": [
-        "What if the equipment had been sold at a loss?",
-        "How would a premium on bonds affect operating cash flow?",
-        "How can I check that the statement reconciles?"
+        "What if the shelving had been sold at a loss?",
+        "How much interest did Ollerton pay in Year 2?",
+        "How would the direct method treat customer deposits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00061.tbs-exhibits.v1",
+      "id": "TBS-FAR-00061.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Comparative Balance Sheets.** Use the year-to-year changes in inventory, customer deposits and dividends payable for the operating lines. Compare the cash balances to check your finished totals.\n\n**Income Statement and Ledger Notes.** Note 2 gives the cost, accumulated depreciation and cash for the shelving sale. Note 3 separates the cash equipment purchase from the Kentmore note. Notes 4 and 7 explain the discount and deposit lines. Note 6 covers the land, and note 8 the financing outflows. You can skip the line of credit in note 9, since nothing was drawn.\n\n**Draft Statement of Cash Flows.** Column B of the first table repeats some of its operating amounts. Check each line's sign and section against the other two exhibits rather than trusting it. The investing and financing lines show where to look for your totals.",
+      "text": "**Comparative Balance Sheets.** This gives the changes and the final check.\n\n- **Inventory, customer deposits, and dividends payable.** Three rows of the first table depend on these. Note which way each moved. Then ask whether each balance has to do with operations or with owners.\n- **Discount on bonds payable.** Its change should match the amortization in the ledger notes.\n- **Cash.** The change over the year is what your three totals must add up to. If they do not, something is still wrong or missing.\n\n**Income Statement and Ledger Notes.** These are the facts behind each line.\n\n- **Note 2.** It has the cost, the accumulated depreciation, and the cash for the shelving. Decide which amount belongs in which section.\n- **Note 3.** It covers three things: a cash purchase, a machine bought with a note, and a payment on that note. Keep them apart.\n- **Note 4.** Ask whether the amortization made interest expense larger or smaller than the cash paid.\n- **Note 6.** Decide whether cash moved. The December appraisal changes no answer.\n- **Note 7.** It tells you when the deposits become revenue, compared with when the cash came in.\n- **Note 8.** It has three financing items. For dividends, the amount declared needs one more step.\n- **Notes 1, 5, and 9.** Depreciation and deferred taxes agree with the draft, so you need no correction for them. Nothing has been drawn on the line of credit.\n\n**Draft Statement of Cash Flows.** This is what you are testing, so do not take an amount from it without checking.\n\n- **Operating lines.** Check the sign and the section of each against the other two exhibits. Look for a balance sheet change that has no line.\n- **Investing and financing lines.** Trace each amount to a ledger note, and look for a payment that is missing.\n- **The preparer's note.** It confirms that the draft contains errors and does not say where.",
       "followups": [
-        "What makes an activity investing rather than financing?",
-        "When is a transaction disclosed as noncash?",
-        "Where do interest and dividends go under U.S. GAAP?"
+        "How are income taxes paid computed?",
+        "Is an unpaid equipment invoice an operating liability?",
+        "How are operating lease payments classified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00061.tbs-concept": 1,
-    "TBS-FAR-00061.tbs-steps": 2,
-    "TBS-FAR-00061.tbs-exhibits": 1
+    "TBS-FAR-00061.tbs-concept": 2,
+    "TBS-FAR-00061.tbs-steps": 3,
+    "TBS-FAR-00061.tbs-exhibits": 2
   }
 }

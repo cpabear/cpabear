@@ -3,45 +3,45 @@
   "hash": "4223b754a9f9",
   "answers": [
     {
-      "id": "TBS-FAR-00001.tbs-concept.v2",
+      "id": "TBS-FAR-00001.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The indirect method starts with net income and removes whatever keeps it from equaling operating cash flow.\n\n- **Noncash items.** Add back expenses that used no cash, such as depreciation. Subtract income that brought in none.\n- **Gains and losses.** Remove them, because the whole sale proceeds are an investing cash flow.\n- **Operating accounts.** Subtract increases in operating assets and add decreases. Do the reverse for operating liabilities.\n- **Not operating.** Changes in balances tied to investing or financing are left out.\n\nCobalt Ridge's email tells you which parts of net income and of the balance changes are not operating cash. Interest and income taxes paid are also disclosed separately.\n\nSee [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
+      "text": "Net income and cash from operations measure the same year in two ways. Net income includes revenue not yet collected, expenses that never used cash, and gains on deals that were not operations. The indirect method starts with net income and removes each difference until only operating cash is left.\n\n- **Noncash expenses.** Depreciation, amortization, and deferred tax expense lowered net income without using cash, so add them back.\n- **Noncash income.** Under the equity method, the investor's share of the investee's earnings raises net income, but cash arrives only as dividends. Subtract the share and add the dividends that are a return on the investment.\n- **Bond premium or discount.** Amortization makes interest expense differ from interest paid. A premium makes the expense smaller than the payment, and a discount makes it larger.\n- **Gains and losses.** Take them out, because the full proceeds of the sale are an investing inflow.\n- **Operating balances.** A rise in an operating asset ties up cash, so subtract it. A rise in an operating liability saves cash, so add it. Falls work the other way. Balances that come from investing or financing do not belong here, even when the ledger mixes them with operating ones.\n\nCash paid for interest and for income taxes must also be disclosed, because the indirect method hides both inside net income.\n\nFor Cobalt Ridge, test each balance in the first table for what gave rise to it before you use its change. The controller's email says what is inside several of them. See [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
       "followups": [
-        "How are dividends from an equity method investee classified?",
-        "How does the direct method differ from the indirect method?",
-        "Which noncash activities must be disclosed?"
+        "How does the direct method present operating cash flows?",
+        "When is an investee's distribution an investing inflow?",
+        "Is moving cash into a restricted account a cash flow?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00001.tbs-steps.v1",
+      "id": "TBS-FAR-00001.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Depreciation and amortization (B3).** The Email from Controller shows $96,000 of depreciation and $12,000 of patent amortization. Neither used cash, so add both back: $96,000 + $12,000 = $108,000.\n2. **Gain on sale (B4).** The whole sale proceeds are an investing inflow. Subtract the $14,000 gain from net income so the cash is not counted twice: -14,000.\n3. **Lark (B5).** Net income includes Cobalt Ridge's share of Lark's earnings, 30% × $120,000 = $36,000. The cash dividends received were only 30% × $50,000 = $15,000, an operating inflow under the cumulative earnings approach. The net adjustment is $15,000 - $36,000 = -21,000.\n4. **Bond premium (B6).** Amortizing the premium made interest expense $6,000 smaller than the cash paid. Subtract that noncash reduction: -6,000.\n5. **Receivables and inventory (B7, B8).** The Comparative Balance Sheets show receivables up $44,000, which is sales not yet collected, so B7 is -44,000. Inventory fell $29,000, so that part of cost of goods sold used no cash this year: B8 is 29,000.\n6. **Accounts payable (B9).** The $40,000 owed for the machine is an investing item, so remove it from the year-end payables: $236,000 - $40,000 = $196,000. Operating payables fell by $2,000 from $198,000, so enter -2,000.\n7. **Taxes (B10, B11).** Income taxes payable rose by $6,000 of tax not yet paid, so B10 is 6,000. The $9,000 of deferred tax expense used no cash, so B11 is 9,000.\n8. **Dividends payable (B12).** Dividends are a financing activity and never reduced net income. The change in the dividend balance therefore needs no operating adjustment: 0.\n9. **Interest paid (second table, B2).** Start with interest expense of $42,000. Add the $6,000 of premium amortization that made the expense smaller than the cash paid: $42,000 + $6,000 = $48,000.\n10. **Income taxes paid (second table, B3).** Start with income tax expense of $94,000. Take out the $9,000 deferred part and the $6,000 not yet paid: $94,000 - $9,000 - $6,000 = $79,000.",
+      "text": "1. **Depreciation and amortization (B3).** The controller's email gives both. Neither used cash, so add them back: $96,000 + $12,000 = **$108,000**.\n2. **Gain on sale (B4).** The $56,000 of proceeds is an investing inflow and already contains the gain: $56,000 - ($120,000 - $78,000) = $14,000. Leaving the gain in net income would count that cash twice. Enter **-$14,000**.\n3. **Lark (B5).** Net income includes 30% × $120,000 = $36,000 of Lark's earnings, but cash was only 30% × $50,000 = $15,000 of dividends. The email says that distributions have never exceeded earnings, so the dividends are an operating inflow. The net adjustment is $15,000 - $36,000 = **-$21,000**.\n4. **Bond premium (B6).** Amortization made interest expense $6,000 smaller than the interest paid, so net income leaves out $6,000 of cash that was spent. Enter **-$6,000**. Adding it back is the rule for a discount.\n5. **Receivables (B7).** They rose from $274,000 to $318,000, so $44,000 of sales is uncollected: **-$44,000**.\n6. **Inventory (B8).** It fell from $431,000 to $402,000. Part of cost of goods sold was goods bought in earlier years: **$29,000**.\n7. **Accounts payable (B9).** The email says that $40,000 of the year-end balance is owed for a machine, which is an investing item. Operating payables are $236,000 - $40,000 = $196,000, down from $198,000: **-$2,000**. Using the whole $38,000 rise would overstate operating cash by $40,000.\n8. **Taxes (B10 and B11).** Income taxes payable rose from $15,000 to $21,000, tax not yet paid: **$6,000**. The deferred tax liability rose from $48,000 to $57,000, expense that used no cash: **$9,000**.\n9. **Dividends payable (B12).** Dividends are a distribution to owners, not an expense, and paying them is a financing activity. Enter **0**.\n10. **Interest paid (second table, B2).** Add the premium amortization back to the expense: $42,000 + $6,000 = **$48,000**. Interest was paid on December 31, so nothing was owed at either year-end. It agrees with the coupon, $800,000 × 6%.\n11. **Income taxes paid (second table, B3).** From the total expense, take out the deferred part and the part still owed: $94,000 - $9,000 - $6,000 = **$79,000**.",
       "followups": [
-        "How are dividends paid computed for the financing section?",
-        "Where is the machine payment in January reported?",
-        "What if Lark's dividends were a return of investment?"
+        "Where will the January payment for the machine appear?",
+        "What if the bonds had been issued at a discount?",
+        "What if Lark's distributions had exceeded its cumulative earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00001.tbs-exhibits.v1",
+      "id": "TBS-FAR-00001.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Income Statement.** Net income is the starting point of the first table. For the gain and the Lark earnings, decide how much operating cash each produced. Interest expense and income tax expense are where the second table's two amounts begin.\n\n**Comparative Balance Sheets.** Use the changes in receivables, inventory, payables, taxes, dividends payable, and the bond premium. For each, decide whether it is an operating item.\n\n**Email from Controller.** This explains what sits inside the statements. Use the depreciation and amortization, the equipment sale, the Lark ownership and dividends, the premium amortization, and the tax split. Check how the December machine affects accounts payable. You can skip the land appraisal.",
+      "text": "**Income Statement.** This is where the first table starts, and both amounts in the second.\n\n- **Net income.** It is given in the first table.\n- **Gain on sale and equity in earnings of Lark.** Both are in net income. For each, ask how much cash it brought in and in which section that cash belongs.\n- **Interest expense and income tax expense.** Each is the starting point for a cash amount to disclose. Find the parts that used no cash.\n- **Sales and cost of goods sold.** You need no adjustment to these lines themselves, only the changes in the balances that go with them.\n\n**Comparative Balance Sheets.** Compare Year 2 with Year 1 for each balance in the first table.\n\n- **Receivables, inventory, and taxes.** Work out the direction of each change first, then decide what it did to cash.\n- **Accounts payable.** Do not use the change until you have read the email.\n- **Dividends payable.** Ask whether the payment behind it is an operating activity.\n- **The investment in Lark and the premium.** Their changes are a check on two of your answers.\n- **Prepaid insurance, land, bonds, and stock.** They did not change, and no row asks about them.\n\n**Email from Controller.** This explains what the statements hide.\n\n- **Depreciation, amortization, and the tax split.** They give noncash amounts directly.\n- **The equipment sale.** Use it to check the gain.\n- **The two machines.** Find which one was still unpaid at year-end and where the amount owed was recorded.\n- **Lark.** You need the percentage owned, the earnings, the dividends, and the approach to classifying distributions.\n- **The bonds.** The payment dates tell you whether any interest was owed at year-end.\n- **The land appraisal.** It changes no answer.",
       "followups": [
-        "What is the cumulative earnings approach?",
-        "How do payables for equipment affect the cash flow statement?",
-        "How are income taxes paid computed?"
+        "How are income taxes paid broken down in the notes?",
+        "How does capitalized interest affect cash paid for interest?",
+        "Which noncash transactions must be disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00001.tbs-concept": 2,
-    "TBS-FAR-00001.tbs-steps": 1,
-    "TBS-FAR-00001.tbs-exhibits": 1
+    "TBS-FAR-00001.tbs-concept": 3,
+    "TBS-FAR-00001.tbs-steps": 2,
+    "TBS-FAR-00001.tbs-exhibits": 2
   }
 }
