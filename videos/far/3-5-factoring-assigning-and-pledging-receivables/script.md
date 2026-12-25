@@ -152,7 +152,7 @@ Now you try one from the book. There's nothing to compute. Take each choice, and
 [left 42]
 list ticks
 - @c1 Isolated from Bear? ;; Yes, the question says so
-- @c2 Free to pledge or resell?
+- @c2 Free to pledge or resell? ;; Nothing says that it is not
 - (x@c3+0.5) @c3 Has Bear let go? ;; Not if it has to buy them back
 [right]
 answers

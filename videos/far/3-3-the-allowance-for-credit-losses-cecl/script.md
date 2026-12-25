@@ -22,14 +22,14 @@ A customer owes Bear Co. $3,000. In November, the customer goes out of business,
 
 ```screen
 # Which year should bear the loss?
-timeline 0..18
-- @sale 2 Sale in Year 1 ;; Revenue: $3,000
-- @fail 14 Failure in Year 2 ;; The customer cannot pay
-- @y1 span row=1 gray 0..12 Year 1
-- @y2 span row=1 gray 12..18 Year 2
+timeline 0..24
+- @sale 10 Sale in Year 1 ;; Revenue: $3,000
+- @fail 22 November, Year 2 ;; The customer fails
+- @sale span row=1 gray 0..12 Year 1
+- @fail span row=1 gray 12..24 Year 2
 table
-- @direct Wait for the failure: **direct write-off** | The wrong year
-- @allow Estimate at the sale: **allowance** | The same year as the revenue
+- @direct Wait for the failure: **direct write-off** | @y2 The wrong year
+- @allow Estimate at the sale: **allowance** | @y1 The same year as the revenue
 --- @cecl
 # CECL: expected losses, from the first day
 cards
@@ -38,7 +38,7 @@ cards
 - @look :binoculars: Looking ahead ;; Past losses, adjusted for today and for a reasonable forecast
 ```
 
-Start with the timing. [sale] Bear sells on credit in Year 1, and records the revenue. [fail] The customer fails in Year 2. [direct] Bear could wait for the failure, and record the loss then. That's called the direct write-off method. But it puts the loss in the wrong year, [y1] and until then, the receivables look like they'll all be collected. So when the amounts are material, it isn't allowed. [allow] Instead, Bear estimates its losses, and records them [y2] in the same year as the revenue. [cecl] The rule is called CECL, for current expected credit losses. [life] It covers the whole life of the receivables, [day] and it starts on the day that Bear records them. Nothing has to go wrong first. [look] And the estimate looks ahead. It starts with past losses, then adjusts for conditions today, and for what Bear can reasonably forecast.
+Start with the timing. [sale] Bear sells on credit in Year 1, and records the revenue. [fail] The customer fails in November of Year 2. [direct] Bear could wait for the failure, and record the loss then. That's called the direct write-off method. But it puts the loss [y2] in the wrong year, and until then, the receivables look like they'll all be collected. So when the amounts are material, it isn't allowed. [allow] Instead, Bear estimates its losses, and records them [y1] in the same year as the revenue. [cecl] The rule is called CECL, for current expected credit losses. [life] It covers the whole life of the receivables, [day] and it starts on the day that Bear records them. Nothing has to go wrong first. [look] And the estimate looks ahead. It starts with past losses, then adjusts for conditions today, and for what Bear can reasonably forecast.
 
 ## Estimate the balance (aging)
 

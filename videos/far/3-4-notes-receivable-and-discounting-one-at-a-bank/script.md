@@ -41,7 +41,7 @@ journal The sale
 - @j3 Cr Discount on notes receivable | 2,100
 ```
 
-Start with what a note is worth on the day you get it. [fair] If it pays a fair rate of interest, that's easy. [fair2] Record it at its face amount, and accrue the interest as time goes by. [none] But some notes pay no interest, or a rate that's far too low. Nobody really lends money for free. The interest is just hiding in the price. [none2] So record that note at its present value, using the market rate. [deal] Say that Kodiak sells some equipment for a $12,100 note, due in two years, with no interest. The market rate is 10%. [sale] The present value is $10,000, so that's the sale. [loan] The other $2,100 is interest for waiting. [j1] Debit the note at its face amount, [j2] credit revenue for $10,000, [j3] and put the rest in an account called discount on notes receivable.
+Start with what a note is worth on the day you get it. [fair] If it pays a fair rate of interest, that's easy. [fair2] Record it at its face amount, and accrue the interest as time goes by. [none] But some notes pay no interest, or a rate that's far too low. Nobody really lends money for free. The interest is just hiding in the price. [none2] So record that note at its present value, using the market rate. [deal] Say that Kodiak sells a machine from its inventory for a $12,100 note, due in two years, with no interest. The market rate is 10%. [sale] The present value is $10,000, so that's the sale. [loan] The other $2,100 is interest for waiting. [j1] Debit the note at its face amount, [j2] credit revenue for $10,000, [j3] and put the rest in an account called discount on notes receivable.
 
 ## The interest comes out over time (interest)
 
@@ -63,7 +63,7 @@ cards
 - @year :calendar: Due within a year of the sale ;; The seller may skip the discounting
 ```
 
-Then the discount turns into interest income. [c1] The note starts at $10,000. [i1] In the first year, it earns 10% of that, or $1,000, and it grows to $11,000. [i2] In the second year, it earns 10% of $11,000, so $1,100. [c3] And now the note is at $12,100, just as the customer pays it. That's the effective interest method. On the balance sheet, any discount that's left is subtracted from the face amount. [two] There are two shortcuts. [price] If the equipment has a regular cash price, you don't need present value at all. The cash price is the revenue, and anything above it is interest. [year] And if the customer will pay within a year of the sale, the seller is allowed to skip the discounting.
+Then the discount turns into interest income. [c1] The note starts at $10,000. [i1] In the first year, it earns 10% of that, or $1,000, and it grows to $11,000. [i2] In the second year, it earns 10% of $11,000, so $1,100. [c3] And now the note is at $12,100, just as the customer pays it. That's the effective interest method. On the balance sheet, any discount that's left is subtracted from the face amount. [two] There are two shortcuts. [price] If the machine has a regular cash price, you don't need present value at all. The cash price is the revenue, and anything above it is interest. [year] And if the customer will pay within a year of the sale, the seller is allowed to skip the discounting.
 
 ## Selling the note to a bank (bank)
 

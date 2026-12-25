@@ -99,7 +99,7 @@ table | Donor restrictions?
 - @s3 Cash the board sets aside for a new van | @a3! **Without**
 ```
 
-There are two classes, [net] and one word decides between them: donor. [wi] Net assets with donor restrictions come in two kinds. [pt] The donor can say how to use the money, or when. [pe] Or the donor can make it perpetual, as in an endowment. The shelter keeps the gift itself, and spends only the return. [wo] Everything else is without donor restrictions. [un] Most of it is just undesignated. [bd] But the board can set some aside for a purpose, and that's called board-designated. It stays in this class, because the board can change its mind at any time. A donor's restriction isn't up to the board. [sort] Try three. [s1] A donor gives $10,000 for next year's vet care. [pause 1.5] [a1] With donor restrictions. [s2] Another donor gives $50,000, and the shelter has to keep it and invest it forever. [a2] That's with, too. [s3] And the board votes to set aside $20,000 for a new van. [pause 1.5] [a3] Without. The exam loves that one. It doesn't matter how formal the vote was. The board isn't a donor.
+There are two classes, [net] and one word decides between them: donor. [wi] Net assets with donor restrictions come in two kinds. [pt] The donor can say how to use the money, or when. [pe] Or the donor can make it perpetual, as in an endowment. The shelter keeps the gift itself, and spends only the return. [wo] Everything else is without donor restrictions. [un] Most of it is just undesignated. [bd] But the board can set some aside for a purpose, and that's called board-designated. It stays in this class, because the board can change its mind at any time. A donor's restriction isn't up to the board. [sort] Try three what-ifs. [s1] A donor gives $10,000 for next year's vet care. [pause 1.5] [a1] With donor restrictions. [s2] Another donor gives $50,000, and the shelter has to keep it and invest it forever. [a2] That's with, too. [s3] And the board votes to set aside $20,000 for a new van. [pause 1.5] [a3] Without. The exam loves that one. It doesn't matter how formal the vote was. The board isn't a donor.
 
 ## The notes answer the payroll question (liquidity)
 
@@ -114,7 +114,7 @@ list plain
 - @l2 **The words:** how it manages its cash to pay its bills
 ```
 
-Remember payroll? The balance sheet alone doesn't quite answer that. So every not-for-profit has a note about its liquidity. [c1] The shelter starts with its $90,000 of cash, [c2] takes out the $65,000 for the cat wing, [c3] and shows that $25,000 is available for its general spending over the next year. [l1] Those are the numbers. [l2] In the same note, it explains in words how it manages its cash to pay its bills.
+Remember payroll? The statement of financial position doesn't quite answer that by itself. So every not-for-profit has a note about its liquidity. [c1] The shelter starts with its $90,000 of cash, [c2] takes out the $65,000 for the cat wing, [c3] and shows that $25,000 is available for its general spending over the next year. [l1] Those are the numbers. [l2] In the same note, it explains in words how it manages its cash to pay its bills.
 
 ## The bottom line has a new name (activities)
 

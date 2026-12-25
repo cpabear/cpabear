@@ -12,10 +12,11 @@ links: The free FAR textbook, practice questions, simulations, and flashcards
 # The FAR exam has 57 questions
 stack max=57 What is on it
 - @fifty gray 50 50 ;; Multiple-choice questions
-- @seven green 7 7
+- @seven green 7 7 ;; Simulations
 stack @worth max=100 What it is worth
-- @worth gray 50 50%
-- @half! green 50 50% ;; The 7 simulations
+- @half! gray 50
+- @half! green 50
+text @half! The seven simulations are **half of your score**.
 ```
 
 The FAR exam has 57 questions. [fifty] 50 of them are multiple choice. [seven] The other seven are something else, called simulations. [worth] So how much of your score do you think those seven are worth? [pause 1.5] [half] Half. If you only practice multiple choice, you're getting ready for half of the exam. [title] In this video, you'll see what's on the FAR exam, how it's scored, and how to use this series to get ready for it.
@@ -43,15 +44,15 @@ First, where does FAR fit? [cpa] To pass the CPA exam, you pass four sections. [
 
 ```screen
 # The questions come in five groups
-svg h=420
+svg h=400
 <g data-at="t1"><g style="fill:var(--line)"><rect x="20" y="20" width="46" height="46" rx="6" /><rect x="76" y="20" width="46" height="46" rx="6" /><rect x="132" y="20" width="46" height="46" rx="6" /><rect x="188" y="20" width="46" height="46" rx="6" /><rect x="244" y="20" width="46" height="46" rx="6" /><rect x="20" y="76" width="46" height="46" rx="6" /><rect x="76" y="76" width="46" height="46" rx="6" /><rect x="132" y="76" width="46" height="46" rx="6" /><rect x="188" y="76" width="46" height="46" rx="6" /><rect x="244" y="76" width="46" height="46" rx="6" /><rect x="20" y="132" width="46" height="46" rx="6" /><rect x="76" y="132" width="46" height="46" rx="6" /><rect x="132" y="132" width="46" height="46" rx="6" /><rect x="188" y="132" width="46" height="46" rx="6" /><rect x="244" y="132" width="46" height="46" rx="6" /><rect x="20" y="188" width="46" height="46" rx="6" /><rect x="76" y="188" width="46" height="46" rx="6" /><rect x="132" y="188" width="46" height="46" rx="6" /><rect x="188" y="188" width="46" height="46" rx="6" /><rect x="244" y="188" width="46" height="46" rx="6" /><rect x="20" y="244" width="46" height="46" rx="6" /><rect x="76" y="244" width="46" height="46" rx="6" /><rect x="132" y="244" width="46" height="46" rx="6" /><rect x="188" y="244" width="46" height="46" rx="6" /><rect x="244" y="244" width="46" height="46" rx="6" /></g><text x="155" y="352" text-anchor="middle" font-weight="600">Testlet 1</text><text class="ax" x="155" y="398" text-anchor="middle">25 questions</text></g>
 <g data-at="t1"><g style="fill:var(--line)"><rect x="420" y="20" width="46" height="46" rx="6" /><rect x="476" y="20" width="46" height="46" rx="6" /><rect x="532" y="20" width="46" height="46" rx="6" /><rect x="588" y="20" width="46" height="46" rx="6" /><rect x="644" y="20" width="46" height="46" rx="6" /><rect x="420" y="76" width="46" height="46" rx="6" /><rect x="476" y="76" width="46" height="46" rx="6" /><rect x="532" y="76" width="46" height="46" rx="6" /><rect x="588" y="76" width="46" height="46" rx="6" /><rect x="644" y="76" width="46" height="46" rx="6" /><rect x="420" y="132" width="46" height="46" rx="6" /><rect x="476" y="132" width="46" height="46" rx="6" /><rect x="532" y="132" width="46" height="46" rx="6" /><rect x="588" y="132" width="46" height="46" rx="6" /><rect x="644" y="132" width="46" height="46" rx="6" /><rect x="420" y="188" width="46" height="46" rx="6" /><rect x="476" y="188" width="46" height="46" rx="6" /><rect x="532" y="188" width="46" height="46" rx="6" /><rect x="588" y="188" width="46" height="46" rx="6" /><rect x="644" y="188" width="46" height="46" rx="6" /><rect x="420" y="244" width="46" height="46" rx="6" /><rect x="476" y="244" width="46" height="46" rx="6" /><rect x="532" y="244" width="46" height="46" rx="6" /><rect x="588" y="244" width="46" height="46" rx="6" /><rect x="644" y="244" width="46" height="46" rx="6" /></g><text x="555" y="352" text-anchor="middle" font-weight="600">Testlet 2</text><text class="ax" x="555" y="398" text-anchor="middle">25 questions</text></g>
 <g data-at="t2"><g style="fill:var(--line)"><rect x="909" y="196" width="74" height="100" rx="8" /><rect x="997" y="196" width="74" height="100" rx="8" /></g><text x="990" y="352" text-anchor="middle" font-weight="600">Testlet 3</text><text class="ax" x="990" y="398" text-anchor="middle">2 simulations</text></g>
 <g data-at="t2"><g style="fill:var(--line)"><rect x="1145" y="196" width="74" height="100" rx="8" /><rect x="1233" y="196" width="74" height="100" rx="8" /><rect x="1321" y="196" width="74" height="100" rx="8" /></g><text x="1270" y="352" text-anchor="middle" font-weight="600">Testlet 4</text><text class="ax" x="1270" y="398" text-anchor="middle">3 simulations</text></g>
 <g data-at="t2"><g style="fill:var(--line)"><rect x="1469" y="196" width="74" height="100" rx="8" /><rect x="1557" y="196" width="74" height="100" rx="8" /></g><text x="1550" y="352" text-anchor="middle" font-weight="600">Testlet 5</text><text class="ax" x="1550" y="398" text-anchor="middle">2 simulations</text></g>
 stack max=100 Your score
-- @mcq gray 50 50%
-- @tbs gray 50 50%
+- @mcq gray 50 50% ;; Testlets 1 and 2
+- @tbs gray 50 50% ;; Testlets 3 to 5
 --- @time
 # The simulations take more of your time
 stack max=240 Four hours: 240 minutes
@@ -61,10 +62,9 @@ stack max=240 Four hours: 240 minutes
 table fit Our practice clock | Each one
 - @m75 A multiple-choice question | 90 seconds
 - @m126 A simulation | 18 minutes
-small @ours The exam sets only the four hours. How you spend them is up to you.
 ```
 
-You get four hours, and the questions come in five groups, called testlets. [t1] The first two testlets are multiple choice, 25 questions in each. [t2] The last three are simulations: two, then three, then two. [mcq] Multiple choice is half of your score, [tbs] and the simulations are the other half. [time] Now look at the time. [m75] At 90 seconds for each multiple-choice question, the first half takes 75 minutes. [m126] At 18 minutes for each simulation, the second half takes a little over two hours. [left] That leaves 39 minutes to spare. [ours] Those paces are the ones on our own practice clock. The exam only gives you the four hours, and how you spend them is up to you. Just don't let the first half eat into the second.
+You get four hours, and the questions come in five groups, called testlets. [t1] The first two testlets are multiple choice, 25 questions in each. [t2] The last three are simulations: two, then three, then two. [mcq] Multiple choice is half of your score, [tbs] and the simulations are the other half. [time] Now look at the time. [m75] At 90 seconds for each multiple-choice question, the first half takes 75 minutes. [m126] At 18 minutes for each simulation, the second half takes a little over two hours. [left] That leaves 39 minutes to spare. Those paces are the ones on our own practice clock. The exam only gives you the four hours, and how you spend them is up to you. Just don't let the first half eat into the second.
 
 ## What a simulation is (sims)
 

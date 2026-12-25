@@ -45,7 +45,7 @@ journal The entry
 - @cr Cr Cub, capital | 60,000
 ```
 
-This is Den Partners. Grizzly has $180,000 of capital, and Panda has $120,000. They share profits {60:40|sixty-forty}. Cub paid the $90,000 to Panda, for half of Panda's share. That money went into Panda's own pocket, and the partnership never saw it. [half] So all that happens on the books is that half of Panda's capital, $60,000, moves over to Cub. [dr] Debit Panda, [cr] and credit Cub. Total capital was $300,000, and it's still $300,000. The price could've been $90,000, or $10,000, or a million. It wouldn't change a thing. That's the first question to ask when someone joins: who got the money?
+This is Den Partners. Grizzly has $180,000 of capital, and Panda has $120,000. They share profits {60:40|sixty-forty}. Cub paid the $90,000 to Panda, for half of Panda's share. That money went into Panda's own pocket, and the partnership never saw it. [half] So all that happens on the books is that half of Panda's capital, $60,000, moves over to Cub. [dr] Debit Panda, [cr] and credit Cub. Total capital is still $300,000, and it would be the same at any price. That's the first question to ask when someone joins: who got the money?
 
 ## Paying more than the share (more)
 
@@ -74,7 +74,7 @@ columns h=430 stacked bare
 - @e1 Cub // $80,000 | 80,000 | 0
 ```
 
-Now start over. This time, Cub puts $100,000 into the partnership itself, for a 20% share. [tot] Add Cub's $100,000 to the $300,000 that was there, and total capital is $400,000. [twenty] Cub's 20% of that is $80,000. [put] But Cub paid $100,000, [extra] so that's $20,000 more than Cub gets. Where does it go? Under the bonus method, it's a bonus to the old partners. They built the business, and Cub is paying extra to get in. [entry] Debit cash for $100,000. [e1] Credit Cub for the $80,000. [e2] And the bonus goes to Grizzly and Panda, in their profit-and-loss ratio. That's 60% and 40%, so $12,000 and $8,000. Always use that ratio, and not their capital balances.
+Now, say that Cub puts $100,000 into the partnership itself, for a 20% share. [tot] Add Cub's $100,000 to the $300,000 that was there, and total capital is $400,000. [twenty] Cub's 20% of that is $80,000. [put] But Cub paid $100,000, [extra] so that's $20,000 more than Cub gets. Under the bonus method, it's a bonus to the old partners. They built the business, and Cub is paying extra to get in. [entry] Debit cash for $100,000. [e1] Credit Cub for the $80,000. [e2] And the bonus goes to Grizzly and Panda, in their profit-and-loss ratio. That's 60% and 40%, so $12,000 and $8,000. Always use that ratio, and not their capital balances.
 
 ## Paying less than the share (less)
 
@@ -96,7 +96,7 @@ columns h=310 stacked bare
 - @d3 Cub // $90,000 | 60,000 | 30,000
 ```
 
-It can go the other way, too. Say that Cub has a skill the partnership really needs, so the others let Cub in for $60,000, and give Cub a 25% share. [t] Total capital is $300,000 plus $60,000, and 25% of that [t2] is $90,000. Cub paid only $60,000, so this time, the $30,000 bonus goes to Cub, and it comes from the old partners. [d1] Debit cash for $60,000. [d2] Take 60% of the bonus from Grizzly, and 40% from Panda. [d3] And credit Cub for the full $90,000. So the steps never change. Find the new total, take the new partner's percentage, and compare it with what the new partner paid.
+It can go the other way, too. Say that Cub has a skill the partnership really needs, so the others let Cub in for $60,000, and give Cub a 25% share. [t] Total capital is $300,000 plus $60,000, and 25% of that [t2] is $90,000. Cub paid only $60,000, so this time, the $30,000 bonus goes to Cub, and it comes from the old partners. [d1] Debit cash for $60,000. [d2] Take 60% of the bonus from Grizzly, and 40% from Panda. [d3] And credit Cub for the full $90,000. The steps never change. Find the new total, take the new partner's percentage, and compare it with what the new partner paid.
 
 ## The goodwill method (goodwill)
 
@@ -116,7 +116,7 @@ table Capital after Cub pays $100,000 for 20% | Bonus | Goodwill
 note @low If Cub paid less than the share is worth ;; Start from the old partners' side: $300,000 ÷ 75% = $400,000.
 ```
 
-There's a second method. Go back to Cub paying $100,000 for 20%. [i] If 20% is worth $100,000, [i2] then the whole partnership must be worth $500,000. [rec] But the books only show $400,000. [gw] The missing $100,000 is goodwill, and it belongs to the old partners, because they built it. [cmp] So compare the two. [g] The goodwill goes 60% to Grizzly, [p] and 40% to Panda. [c] And now Cub's capital is just what Cub paid. [tt] The bonus method only moves capital around, while the goodwill method adds an asset. [low] And if Cub pays less than the share is worth, turn it around. For $60,000 and 25%, the old partners' $300,000 is the other 75%, so the whole thing is worth $400,000. Cub's 25% is $100,000, and the $40,000 that Cub didn't pay is goodwill. A lot of accountants prefer the bonus method, but on the exam, use the one that the question names.
+There's a second method. Go back to Cub paying $100,000 for 20%. [i] If 20% is worth $100,000, [i2] then the whole partnership must be worth $500,000. [rec] But the books only show $400,000. [gw] The missing $100,000 is goodwill, and it belongs to the old partners, because they built it. [cmp] Compare the two. [g] The goodwill goes 60% to Grizzly, [p] and 40% to Panda. [c] And now Cub's capital is just what Cub paid. [tt] The bonus method only moves capital around, while the goodwill method adds an asset. [low] And if Cub pays less than the share is worth, start from the old partners' side. If Cub gets 25%, their $300,000 is the other 75%, so the whole thing is worth $400,000. On the exam, use the method that the question names.
 
 ## Update the old values first (revalue)
 
@@ -131,7 +131,7 @@ stack max=50 Who gets the gain?
 - @pa gray 20 $20,000 ;; Panda, 40%
 ```
 
-One more thing before anyone joins. Look for assets that are worth more than the books say. [fv] Say that the building is worth $270,000, [bk] and it's on the books at $220,000. [gain] That $50,000 gain happened before Cub got there, so Cub shouldn't get any of it. Write the building up first, [gr] and give the gain to Grizzly [pa] and Panda, in their profit-and-loss ratio. Then bring Cub in, using the new balances.
+Before anyone joins, look for assets that are worth more than the books say. [fv] Say that the building is worth $270,000, [bk] and it's on the books at $220,000. [gain] That $50,000 gain happened before Cub got there, so Cub shouldn't get any of it. Write the building up first, [gr] and give the gain to Grizzly [pa] and Panda, in their profit-and-loss ratio. Then bring Cub in, using the new balances.
 
 ## When a partner leaves (leave)
 
@@ -160,7 +160,7 @@ eq @gm $16,000 ÷ 20% | @gm2 **= $80,000 of goodwill**
 note @under If Cub takes less than $50,000 ;; Under the bonus method, the difference is a bonus to Grizzly and Panda.
 ```
 
-A few years later, there are three partners, who share profits {50:30:20|fifty, thirty, twenty}. Now Cub wants to leave. Cub's capital is $50,000, but the partnership agrees to pay $66,000. [w1] Cub's $50,000 comes out, all of it. The other $16,000 is a bonus to Cub, so it comes from the partners who stay. How do they split it? Cub's 20% is gone, so use what's left, 50 to 30. That's the same as 5 to 3. [w2] Grizzly gives up five-eighths, or $10,000, [w3] and Panda gives up three-eighths, or $6,000. [gm] Under the goodwill method, the extra $16,000 is Cub's 20% of goodwill that isn't on the books yet. [gm2] Divide, and that's $80,000. [share] Cub gets $16,000 of it, [rest] and the others get their shares, too. Then Cub is paid $66,000. [under] And if Cub is willing to take less than $50,000, the bonus goes the other way, to the partners who stay.
+A few years later, there are three partners, who share profits {50:30:20|fifty, thirty, twenty}. Now Cub wants to leave. Cub's capital is $50,000, but the partnership agrees to pay $66,000. [w1] Cub's $50,000 comes out, all of it. The other $16,000 is a bonus to Cub, so it comes from the partners who stay. Without Cub's 20%, their ratio is 50 to 30, and that's the same as 5 to 3. [w2] Grizzly gives up five-eighths, or $10,000, [w3] and Panda gives up three-eighths, or $6,000. [gm] Under the goodwill method, the extra $16,000 is Cub's 20% of goodwill that isn't on the books yet. [gm2] Divide, and that's $80,000. [share] Cub gets $16,000 of it, [rest] and the others get their shares, too. Then Cub is paid $66,000. [under] And if Cub is willing to take less than $50,000, the bonus goes the other way, to the partners who stay.
 
 ## Shutting it down (close)
 
@@ -186,7 +186,7 @@ table Partner | Capital | Loss | Cash
 note @trap The last step does not use 50:30:20 ;; The cash follows the capital balances.
 ```
 
-Now say that Cub stays, and all three decide to shut the partnership down. That's called a liquidation, and it has four steps, always in the same order. [s1] Sell the assets. [s2] Share the gain or loss, in the profit-and-loss ratio. [s3] Pay the creditors. [s4] And last, pay the partners. [a1] Den Partners has $20,000 of cash, [a2] $460,000 of other assets, [a3] and $100,000 of debts. [a4] That leaves $380,000 of capital. [sold] Say that the assets sell for only $260,000. [r1] Here's where the capital accounts start. [l1] The $200,000 loss is split {50:30:20|fifty, thirty, twenty}. Now count the cash. $20,000, plus $260,000, minus $100,000 for the creditors, is $180,000. [c1] And that's what the capital balances add up to, so each partner gets exactly what's left in that partner's account. [trap] Here's the exam's favorite mistake. It's tempting to split the last $180,000 {50:30:20|fifty, thirty, twenty}, too. Don't. The ratio was for the loss. Once that's done, the cash follows the capital balances.
+Now say that Cub stays, and all three decide to shut the partnership down. That's a liquidation, and it has four steps, always in the same order. [s1] Sell the assets. [s2] Share the gain or loss, in the profit-and-loss ratio. [s3] Pay the creditors. [s4] And last, pay the partners. [a1] Den Partners has $20,000 of cash, [a2] $460,000 of other assets, [a3] and $100,000 of debts. [a4] That leaves $380,000 of capital. [sold] Say that the assets sell for only $260,000. [r1] Here's where the capital accounts start. [l1] The $200,000 loss is split {50:30:20|fifty, thirty, twenty}. Now count the cash. $20,000, plus $260,000, minus $100,000 for the creditors, is $180,000. [c1] And that's what the capital balances add up to, so each partner gets exactly what's left in that partner's account. [trap] The exam's favorite mistake is to split the last $180,000 {50:30:20|fifty, thirty, twenty}, too. But that ratio was only for the loss. The cash follows the capital balances.
 
 ## When an account goes below zero (below)
 
@@ -223,7 +223,7 @@ table Partner | Capital left | Cub's $8,000 | Cash
 note @yes If Cub can pay ;; Cub puts in $8,000. Grizzly gets $55,000, and Panda gets $43,000.
 ```
 
-What if the sale goes really badly? Say that the assets bring in only $170,000, so the loss is $290,000. [loss] Grizzly's account drops to $55,000, and Panda's to $43,000. But Cub's share of the loss is $58,000, and Cub had only $50,000. [neg] So Cub's account goes below zero, by $8,000. That's a capital deficiency, and it means that Cub owes the partnership money. [ask] The next question is whether Cub can pay it. [no] If Cub can't, the others have to cover it, and you've seen this ratio before. It's 5 to 3. [b1] Grizzly takes $5,000 of it, [b2] and Panda takes $3,000. [b3] The partnership has $90,000 left after it pays its creditors, so Grizzly gets $50,000, and Panda gets $40,000. [yes] And if Cub does pay, there's $8,000 more, and nobody has to cover anything.
+What if the sale goes really badly? Say that the assets bring in only $170,000, so the loss is $290,000. [loss] Grizzly's account drops to $55,000, and Panda's to $43,000. But Cub's share of the loss is $58,000, and Cub had only $50,000. [neg] So Cub's account goes below zero, by $8,000. That's a capital deficiency, and it means that Cub owes the partnership money. [ask] Can Cub pay it? [no] If not, the others have to cover it, 5 to 3 again. [b1] Grizzly takes $5,000 of it, [b2] and Panda takes $3,000. [b3] The partnership has $90,000 left after it pays its creditors, so Grizzly gets $50,000, and Panda gets $40,000. [yes] And if Cub does pay, nobody has to cover anything.
 
 ## Rise and fall (recap)
 
@@ -262,8 +262,8 @@ answers
 - @w3 $95,000 ;; The wrong direction
 ```
 
-Start with the total. [m1] Bear and Polar have $150,000, and Grizzly adds $50,000, so that's $200,000. [m2] Grizzly's 30% is $60,000, [m3] but Grizzly put in only $50,000. [m4] So Grizzly gets a $10,000 bonus, and it comes from Bear and Polar. They share profits and losses equally, so each one gives up $5,000. [m5] Bear had $90,000, minus $5,000, [ok] and that leaves $85,000. Now the wrong answers. [w1] $84,000 splits the bonus by their capital balances, 60% and 40%. Use the profit ratio, which is equal here. [w2] $90,000 leaves Bear alone, as if there weren't any bonus. [w3] And $95,000 gives the bonus to Bear. That would be right if Grizzly had paid more than the share is worth.
+Start with the total. [m1] Bear and Polar have $150,000, and Grizzly adds $50,000, so that's $200,000. [m2] Grizzly's 30% is $60,000, [m3] but Grizzly put in only $50,000. [m4] So Grizzly gets a $10,000 bonus, and it comes from Bear and Polar. They share profits and losses equally, so each one gives up $5,000. [m5] Bear had $90,000, minus $5,000, [ok] and that leaves $85,000. Now the wrong answers. [w1] $84,000 splits the bonus by their capital balances, instead of the profit ratio. [w2] $90,000 leaves Bear alone, as if there weren't any bonus. [w3] And $95,000 sends the bonus the wrong way.
 
 ## Where to go next (outro)
 
-That's a partnership, from its first partner to its last dollar. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you divide the income, pay out one partner, and bring in another. [next] In the next video, we'll start on revenue, and the five steps that take every contract to the income statement. [date] See you there.
+That's a partnership, from its first partner to its last dollar. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where one partner leaves and another one joins. [next] In the next video, we'll start on revenue, and the five steps that take every contract to the income statement. [date] See you there.

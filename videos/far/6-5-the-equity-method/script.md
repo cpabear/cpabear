@@ -70,7 +70,7 @@ stack @bd max=150000 What the excess is for
 - @gw dark 90000 $90,000 ;; Goodwill: the rest
 ```
 
-Now for the part that separates an easy question from a hard one. Why did Panda pay $600,000? Sloth's net assets are $1,500,000 on its own books, [bk] and 30% of that is only $450,000. [ov] So Panda paid $150,000 more than book value. [bd] Some of that is for Sloth's building, which is worth $200,000 more than the books say. [bd2] Panda bought 30% of that, so $60,000 of the price is for the building. [gw] And the last $90,000 is goodwill. None of this gets an account of its own. It all sits inside the one investment account.
+Now for the part that separates an easy question from a hard one. Why did Panda pay $600,000? [bk] Sloth's net assets are $1,500,000 on its own books, and 30% of that is only $450,000. [ov] So Panda paid $150,000 more than book value. [bd] Some of that is for Sloth's building, which is worth $200,000 more than the books say. [bd2] Panda bought 30% of that, so $60,000 of the price is for the building. [gw] And the last $90,000 is goodwill. None of this gets an account of its own. It all sits inside the one investment account.
 
 ## The extra cost wears out (wear)
 

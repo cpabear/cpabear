@@ -48,8 +48,8 @@ table
 - @m Market rate, or yield | 7%
 - @p (total) Price | $95,900
 stack max=34100 What Grizzly earns over five years
-- @c gray 30000 $30,000 ;; Cash interest, $6,000 a year
-- @d green 4100 $4,100 ;; Discount
+- @c gray 30000 Cash interest, $30,000
+- @d green 4100 Discount, $4,100
 ```
 
 So how does it get from one number to the other? Look at the terms. [f] The face amount is $100,000. [s] The bond pays 6% a year. [m] But the market wants 7% on a bond like this. Nobody pays full price for 6% when 7% is on offer, [p] so the bond sells for less, $95,900. [c] Over five years, Grizzly collects $30,000 of cash interest. [d] And at maturity, it gets back $4,100 more than it paid. That's the discount, and it's interest too. The cash comes at the end, but Grizzly earns it over all five years.

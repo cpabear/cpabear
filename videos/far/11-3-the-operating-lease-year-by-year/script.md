@@ -40,16 +40,16 @@ The income statement is the easy part. An operating lease has a single lease cos
 
 ```screen
 # The asset takes whatever is left
-stack max=20000 What Panda pays in Year 1: $20,000
+stack @loan max=20000 What Panda pays in Year 1: $20,000
 - @i1 gray 5055 $5,055 ;; Interest
 - @p1 gray 14945 $14,945 ;; Comes off the liability
-stack max=20000 What Panda expenses in Year 1: $20,000
+stack @exp max=20000 What Panda expenses in Year 1: $20,000
 - @i2 gray 5055 $5,055 ;; Interest
 - @p2 green 14945 $14,945 ;; Amortization of the asset
-eq @plug $20,000 lease cost - $5,055 interest | @plug **= $14,945, a plug**
+eq @plug $20,000 lease cost | @less - $5,055 interest | @less **= $14,945, a plug**
 ```
 
-Behind the scenes, the liability works like any loan. [i1] In Year 1, 6% of $84,247 is $5,055 of interest. [p1] Panda pays $20,000, so the other $14,945 comes off what it owes. Now look at the expense. It has to be $20,000, because the cost is flat. [i2] The interest already uses up $5,055 of it. [p2] So the amortization of the asset is whatever is left. It has nothing to do with how the truck wears out. [plug] It's a plug: the lease cost, minus the interest. And that's where the interest went. It's inside the $20,000, and the income statement never shows it by itself.
+[loan] Behind the scenes, the liability works like any loan. [i1] In Year 1, 6% of $84,247 is $5,055 of interest. [p1] Panda pays $20,000, so the other $14,945 comes off what it owes. [exp] Now look at the expense. It has to be $20,000, because the cost is flat. [i2] The interest already uses up $5,055 of it. [p2] So the amortization of the asset is whatever is left. It has nothing to do with how the truck wears out. [plug] It's a plug: the lease cost, [less] minus the interest. And that's where the interest went. It's inside the $20,000, and the income statement never shows it by itself.
 
 ## All five years (years)
 
@@ -129,9 +129,10 @@ chart h=600 x=0..5 y=0..80000:20000 $ xt="0 Start, 5 Year 5"
 note @acc Cost is ahead of cash ;; Accrued rent: subtract it
 note @pre Cash is ahead of cost ;; Prepaid rent: add it
 note @close By the last payment ;; The gap is gone
+text @adj Adjust for commissions // and incentives, too
 ```
 
-That gives you a shortcut for any year. The asset is the liability, with one adjustment. To get the direction right, ask who's ahead. [l] Here, the cost is ahead of the cash, [a] so the asset sits below the liability. [acc] That's accrued rent, and you subtract it. [pre] Now flip it around. If the rent starts high and comes down, Panda has paid more than it has expensed. That's prepaid rent, and you add it. [close] Either way, the cash and the cost add up to the same $100,000, so the gap closes by the last payment. If there was a commission or an incentive, adjust for whatever hasn't been amortized yet.
+That gives you a shortcut for any year. The asset is the liability, with one adjustment. To get the direction right, ask who's ahead. [l] Here, the cost is ahead of the cash, [a] so the asset sits below the liability. [acc] That's accrued rent, and you subtract it. [pre] Now flip it around. If the rent starts high and comes down, Panda has paid more than it has expensed. That's prepaid rent, and you add it. [close] Either way, the cash and the cost add up to the same $100,000, so the gap closes by the last payment. [adj] If there was a commission or an incentive, adjust for whatever hasn't been amortized yet.
 
 ## When the truck is impaired (impair)
 

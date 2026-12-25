@@ -178,15 +178,14 @@ Try to say the side before I do. [q1] Wages payable. [pause 1.5] [a1] That's mon
 ```screen
 # Equity moves for two reasons: owners and income
 eq @as $30,000 | @li - $12,000 | @ch = **$18,000**
-bridge h=360 $ min=0
+bridge h=440 $ min=0
 - @st (start) Stock issued | 5,000
 - @dv Dividends | -4,000
-- @ni! Net income | +17,000
+- @ni Net income | +17,000
 - @ch (total) Change in equity | 18,000
-eq @eq1 $18,000 | @eq2 - $5,000 | @eq3 + $4,000 | @eq4! = **$17,000** net income
 ```
 
-Now let's use the picture to solve a problem. In its second year, [as] Grizzly's assets go up by $30,000, [li] and its liabilities go up by $12,000. What was its net income? Start with the equation. Equity went up by the difference, [ch] $18,000. But that isn't net income yet, because owners change equity too. [st] This year they bought $5,000 of new stock. That made equity bigger, and Grizzly didn't earn it. [dv] And they took out $4,000 of dividends. That made equity smaller, and it wasn't an expense. [ni] Net income is whatever explains the rest. [eq1] So take the $18,000, [eq2] subtract what the owners put in, [eq3] add back what they took out, [eq4] and net income was $17,000. If Grizzly had bought back some of its own stock, that would be money going out to owners too. You'd add it back, just like the dividends.
+Now let's use the picture to solve a problem. In its second year, [as] Grizzly's assets go up by $30,000, [li] and its liabilities go up by $12,000. What was its net income? Start with the equation. Equity went up by the difference, [ch] $18,000. But that isn't net income yet, because owners change equity too. [st] This year they bought $5,000 of new stock. That made equity bigger, and Grizzly didn't earn it. [dv] And they took out $4,000 of dividends. That made equity smaller, and it wasn't an expense. Net income is whatever explains the rest. So take the $18,000, subtract what the owners put in, add back what they took out, [ni] and net income was $17,000. If Grizzly had bought back some of its own stock, that would be money going out to owners too. You'd add it back, just like the dividends.
 
 ## The whole picture (recap)
 

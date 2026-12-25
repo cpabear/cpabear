@@ -15,9 +15,10 @@ stack max=100000 What Panda will pay for truck 7
 stack max=100000 What Panda records on the first day
 - @rec gray 84247 $84,247 ;; Lease liability
 - @gap (hatch) 15753 $15,753
+text @early Paid at the start of each year instead: **$69,302**
 ```
 
-Panda Industries leases truck 7 from Kodiak for five years. [pay] It'll pay $20,000 at the end of each year, which comes to $100,000. [rec] But on the first day, it records a liability of only $84,247. [gap] So where did the other $15,753 go? And here's something stranger. If Panda pays the same rent at the start of each year, the liability gets smaller, and the asset gets bigger. [title] In this video, you'll learn how to measure both sides of a lease: which payments count, what they're worth today, and what gets added to the asset.
+Panda Industries leases truck 7 from Kodiak for five years. [pay] It'll pay $20,000 at the end of each year, which comes to $100,000. [rec] But on the first day, it records a liability of only $84,247. [gap] So where did the other $15,753 go? And here's something stranger. [early] If Panda pays the same rent at the start of each year, the liability gets smaller, and the asset gets bigger. [title] In this video, you'll learn how to measure both sides of a lease: which payments count, what they're worth today, and what gets added to the asset.
 
 ## The missing part is interest (why)
 
@@ -54,9 +55,10 @@ timeline 0..8 pad=170
 table Option | Its years count if Panda is
 - @ren2 To renew | Reasonably certain to **renew**
 - @quit To leave early | Reasonably certain to **stay**
+text @term Truck 7: no plan to renew, so the term is 5 years
 ```
 
-Start with the years. [five] Panda can't get out of the first five, so those count. [ren] But suppose that it could renew for two more. Do you discount five payments, or seven? [ren2] The extra years count only if Panda is reasonably certain to renew. A maybe isn't enough. [quit] An option to leave early is the mirror image. The years after it count if Panda is reasonably certain that it won't use the option. For truck 7, Panda has no plans to renew, so the term is five years.
+Start with the years. [five] Panda can't get out of the first five, so those count. [ren] But suppose that it could renew for two more. Do you discount five payments, or seven? [ren2] The extra years count only if Panda is reasonably certain to renew. A maybe isn't enough. [quit] An option to leave early is the mirror image. The years after it count if Panda is reasonably certain that it won't use the option. [term] For truck 7, Panda has no plans to renew, so the term is five years.
 
 ## In or out? (sort)
 
@@ -93,13 +95,13 @@ One promise needs a closer look, because the exam loves it. [g] Panda guarantees
 stack @both max=25000 One payment of $25,000 a year
 - @truck green 20000 $20,000 ;; The truck
 - @fix gray 5000 $5,000 ;; Repairs
-table tight | On its own | Share
+table @split tight | On its own | Share
 - @t1 The truck | $24,000 | @t1b 80%
 - @t2 Repairs | 6,000 | @t2b 20%
 text @elect Or choose not to split it, for a whole class of assets
 ```
 
-Sometimes one payment buys two things. [both] Suppose Kodiak charged $25,000 a year, and also took care of the repairs. The truck is a lease, but the repairs are a service. So split the payment by what each one would cost on its own. [t1] The truck would be $24,000, [t2] and the repairs, $6,000. [t1b] The truck is 80% of that total, [truck] so $20,000 of the payment is rent. [t2b] The other 20%, [fix] $5,000, is an expense as Kodiak does the work. [elect] Panda can choose to skip the split, and treat all of it as rent. That's easier, but it makes the liability bigger.
+Sometimes one payment buys two things. [both] Suppose Kodiak charged $25,000 a year, and also took care of the repairs. The truck is a lease, but the repairs are a service. [split] So split the payment by what each one would cost on its own. [t1] The truck would be $24,000, [t2] and the repairs, $6,000. [t1b] The truck is 80% of that total, [truck] so $20,000 of the payment is rent. [t2b] The other 20%, [fix] $5,000, is an expense as Kodiak does the work. [elect] Panda can choose to skip the split, and treat all of it as rent. That's easier, but it makes the liability bigger.
 
 ## Which rate (rate)
 

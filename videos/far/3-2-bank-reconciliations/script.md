@@ -88,7 +88,7 @@ table tight The books |
 - @sum (double) Adjusted balance | @sum! $50,000
 ```
 
-Now the other side. [open] Start with the $48,630 on the books, and read the bank statement for anything new. [note] The bank collected a $3,000 note for Panda. Add it. [int] It paid $100 of interest. Add that, too. [nsf] A customer's check for $1,500 came back for insufficient funds, or {NSF|N S F}. Panda counted that money when the check came in, so take it out. [fee] And subtract the $50 service charge. [err] There's one more thing, and it isn't on the statement as a charge or a credit. It's a mistake that Panda made itself. We'll work that out next. [err2] It takes off $180, [sum] and the books land on $50,000, the same as the bank.
+Now the other side. [open] Start with the $48,630 on the books, and read the bank statement for anything new. [note] The bank collected a $3,000 note for Panda. Add it. [int] It paid $100 of interest. Add that, too. [nsf] A customer's check for $1,500 came back for insufficient funds, or {NSF|N S F}. Panda counted that money when the check came in, so take it out. [fee] And subtract the $50 service charge. [err] There's one more thing, and this one doesn't come from the bank. It's a mistake that Panda made itself. We'll work that out next. [err2] It takes off $180, [sum] and the books land on $50,000, the same as the bank.
 
 ## Which way does the error go? (error)
 

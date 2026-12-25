@@ -121,17 +121,17 @@ Step three is just a check. A company can't capitalize more interest than it act
 # It stops when the warehouse is ready
 timeline 0..12
 - @go 0 January 1 ;; Work starts
-- @ready 9 September 30 ;; Ready to use
+- @ready 10 October 31 ;; Ready to use
 - @strike 6.5 ^ July ;; A two-week strike
 - @move 11 ^ December 1 ;; Kodiak moves in
-- @cap span green 0..9 Capitalize
-- @exp span gray 9..12 Expense
+- @cap span green 0..10 Capitalize
+- @exp span gray 10..12 Expense
 list tight
 - @three It starts once there is **spending**, **work**, and **interest**, all three
 - @stop It stops if the company **itself** puts the project on hold
 ```
 
-One more thing decides the answer: the dates. Capitalizing starts [three] when three things are all true. The company has spent money, the work is under way, and interest is adding up. [go] For Kodiak, that's January 1. [ready] And it ends when the asset is ready to use. Say that the warehouse was finished on September 30, [move] but Kodiak didn't move in until December 1. Which date counts? September 30. [cap] The interest up to that day goes into the warehouse, [exp] and after that, it's an expense, even though the building is empty. [strike] What about a two-week strike in July? It doesn't matter. Short breaks, and delays that come from outside, don't stop the clock. [stop] But if the company itself decides to put the project on hold, the clock stops until the work starts again.
+One more thing decides the answer: the dates. Capitalizing starts [three] when three things are all true. The company has spent money, the work is under way, and interest is adding up. [go] For Kodiak, that's January 1. [ready] And it ends when the asset is ready to use. Say that the warehouse was finished on October 31, [move] but Kodiak didn't move in until December 1. Which date counts? October 31. [cap] The interest up to that day goes into the warehouse, [exp] and after that, it's an expense, even though the building is empty. [strike] What about a two-week strike in July? It doesn't matter. Short breaks, and delays that come from outside, don't stop the clock. [stop] But if the company itself decides to put the project on hold, the clock stops until the work starts again.
 
 ## Two traps (traps)
 

@@ -100,7 +100,7 @@ table December 31 | First case | Second case
 - @f4 Building held for sale | $395,000 | @t3 $410,000
 ```
 
-Now it's December 31, and the building still hasn't sold. [line] Look at its path so far. It came down slowly while Sloth was using it, dropped by $35,000 on June 30, and then stayed flat. [up] Say that the fair value, less costs to sell, is now $395,000. When an asset is held for sale, you do write it back up. [up2] But what if it had gone all the way to $420,000? [cap] Then there's a limit. You can only take back the losses that you recorded while it was held for sale. So the building never goes above $410,000, which is where it was on the day you classified it. [gains] Here's how that looks in numbers. [f1] Both times, start from $375,000. [f2] In the first case, it went up by $20,000, [f3] so that's the gain, [f4] and the building is back to $395,000. [t1] In the second case, it went up by $45,000. [t2] But Sloth only wrote off $35,000, so the gain stops there, [t3] and the building stops at $410,000.
+Now it's December 31, and the building still hasn't sold. [line] Look at its path so far. It came down slowly while Sloth was using it, dropped by $35,000 on June 30, and then stayed flat. [up] Say that the fair value, less costs to sell, is now $395,000. When an asset is held for sale, you do write it back up. [up2] But what if it had gone all the way to $420,000? [cap] Then there's a limit. You can only take back the losses that you recorded while it was held for sale. So the building never goes above $410,000, which is where it was on the day you classified it. [gains] Here's how that looks in numbers. [f1] Both times, start from $375,000. [f2] In the first case, it went up by $20,000, [f3] so that's the gain, [f4] and the building goes up to $395,000. [t1] In the second case, it went up by $45,000. [t2] But Sloth only wrote off $35,000, so the gain stops there, [t3] and the building stops at $410,000.
 
 ## If Sloth changes its mind (mind)
 
@@ -115,7 +115,7 @@ eq @m5 The lower one: **$390,000**
 text @m6 Up $15,000, in ==@m7 income from continuing operations==
 ```
 
-One more twist. In December, Sloth changes its mind, and decides to keep the building. Now what? Go back and ask where the building would have been if it had never been for sale. [m1] It was at $410,000, [m2] and it would have had six more months of depreciation, $20,000. [m3] So that's $390,000. [m4] Compare that with the fair value on the day of the decision, $430,000. [m5] And take the lower one, $390,000. [m6] The books say $375,000, so that's an increase of $15,000, [m7] and it goes in income from continuing operations. You can't skip depreciation just by putting up a for sale sign.
+One more twist. Say that the building is still on the books at $375,000 when Sloth changes its mind, and decides to keep it. Now what? Go back and ask where the building would have been if it had never been for sale. [m1] It was at $410,000, [m2] and it would have had six more months of depreciation, $20,000. [m3] So that's $390,000. [m4] Compare that with the fair value on the day of the decision, $430,000. [m5] And take the lower one, $390,000. [m6] The books say $375,000, so that's an increase of $15,000, [m7] and it goes in income from continuing operations. You can't skip depreciation just by putting up a for sale sign.
 
 ## The day it's gone (gone)
 

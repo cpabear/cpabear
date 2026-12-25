@@ -1,6 +1,6 @@
 ---
 number: 10.7
-title: Principal or agent, consignment, // bill-and-hold, and repurchase
+title: Principal or agent, // consignment, bill-and-hold, // and repurchase
 subtitle: Do not ask where the goods are. Ask who controls them
 bear: scale
 links: Revenue Recognition: the chapter, practice questions, and simulations

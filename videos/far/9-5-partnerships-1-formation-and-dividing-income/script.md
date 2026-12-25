@@ -35,7 +35,7 @@ buckets
 note @tax No income tax expense ;; The partners report the income on their own tax returns.
 ```
 
-A corporation doesn't track what each stockholder owns. [corp] It has common stock, APIC, and retained earnings, for all of them together. [part] A partnership is different. It has one capital account for each partner, [gc] and everything that belongs to Grizzly goes in Grizzly's account. [pc] The same for Panda. What they put in and what they earn makes it go up. What they take out makes it go down. [tax] There's one more difference. A partnership doesn't pay federal income tax. The income passes through to the partners, and they report it on their own returns. So on a partnership's income statement, you won't see any income tax expense.
+A corporation doesn't track what each stockholder owns. [corp] It has common stock, APIC, and retained earnings, for all of them together. [part] A partnership is different. It has one capital account for each partner, [gc] and everything that belongs to Grizzly goes in Grizzly's account. [pc] The same for Panda. What they put in and what they earn makes it go up. What they take out makes it go down. [tax] There's one more difference. A partnership doesn't pay federal income tax. The income passes through to the partners, and they report it on their own returns. So a partnership has no income tax expense.
 
 ## Putting a building in (formation)
 
@@ -154,7 +154,7 @@ eq @f $120,000 × 0.20 ÷ 1.20 | @f2 **= $20,000**
 note @wrong Not $24,000 ;; That is 20% of net income before the bonus.
 ```
 
-An agreement can add a twist or two. Here's the first. The interest might be on average capital, instead of the beginning balance. [a] Say that Grizzly has $200,000 in the partnership until July 1, [b] and then puts in another $40,000. [w] That's $200,000 for half of the year, and $240,000 for the other half. [w2] Weight each one by its months, and the average is $220,000. [x] At 10%, [x2] Grizzly's interest is $22,000. [bon] The second twist is a bonus for the partner who runs things. Say it's 20% of net income after the bonus, and net income is $120,000. [wrong] You can't just take 20% of $120,000. That's $24,000, and it's measured before the bonus. [f] Instead, multiply by 0.20, and divide by 1.20. [f2] That's $20,000. [rest] And you can check it. After the bonus, there's $100,000 left, [b20] and 20% of that is $20,000.
+An agreement can add a twist or two. Here's the first. The interest might be on average capital, instead of the beginning balance. [a] Say that Grizzly has $200,000 in the partnership until July 1, [b] and then puts in another $40,000. [w] That's $200,000 for half of the year, and $240,000 for the other half. [w2] Weight each one by its months, and the average is $220,000. [x] At 10%, [x2] Grizzly's interest is $22,000. [bon] The second twist is a bonus for the partner who runs things. Say it's 20% of net income after the bonus, and net income is $120,000. [wrong] 20% of $120,000 is $24,000, but that's measured before the bonus. [f] Instead, multiply by 0.20, and divide by 1.20. [f2] That's $20,000. [rest] And you can check it. After the bonus, there's $100,000 left, [b20] and 20% of that is $20,000.
 
 ## Taking money out (drawings)
 

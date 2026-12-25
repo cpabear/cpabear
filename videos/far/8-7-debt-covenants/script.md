@@ -109,7 +109,7 @@ stack @after max=1800 Bear's liabilities, after
 eq @r1 Current ratio: $900,000 ÷ $1,700,000 | @r2 **= 0.53**
 ```
 
-Back to our certificate, and the covenant that Bear broke. In this agreement, that gives the bank the right to demand its money. So the loan can't stay where it is. [before] Before, Bear had $500,000 of current liabilities, and $1,300,000 that was noncurrent. The loan was in that second part. [after] Now all $1,200,000 of it is current. Not only next year's payment, but the entire loan. Bear owes the same total. It's just due a lot sooner, if the bank asks. [r1] And look at the current ratio. $900,000, divided by $1,700,000, [r2] is 0.53. A minute ago, it was 1.8. That's why this matters so much to anyone who reads Bear's balance sheet.
+Back to our certificate, and the covenant that Bear broke. In this agreement, that gives the bank the right to demand its money. So the loan can't stay where it is. [before] Before, Bear had $500,000 of current liabilities, and $1,300,000 that was noncurrent. The loan was in that second part. [after] Now all $1,200,000 of it is current. Not just a part of it, but the entire loan. Bear owes the same total. It's just due a lot sooner, if the bank asks. [r1] And look at the current ratio. $900,000, divided by $1,700,000, [r2] is 0.53. A minute ago, it was 1.8. That's why this matters so much to anyone who reads Bear's balance sheet.
 
 ## Two ways to stay noncurrent (waiver)
 
@@ -117,16 +117,16 @@ Back to our certificate, and the covenant that Bear broke. In this agreement, th
 # The waiver has to last more than a year
 timeline 0..18 w=330
 - 0 December 31, Year 1 ;; Balance sheet date
-- @issue 2.5 ^ March 15 ;; Statements issued
+- @issue 3 ^ March 31 ;; Statements issued
 - 12 December 31, Year 2 ;; One year later
-- @short span gray row=1 0..11 Until December 1: too short
-- @long span green row=2 0..15 Until April 1, Year 3: long enough
+- @short span gray row=1 0..10 Until October 31: too short
+- @long span green row=2 0..18 Until June 30, Year 3: long enough
 list
 - @sign Signed **before** the statements are issued
 - @grace Or a grace period, if a cure within it is **probable**
 ```
 
-There are two ways to keep the loan noncurrent. The first is a waiver, where the bank agrees not to demand its money. But it has to pass two tests. [issue] First, the date it's signed. Bear issues its statements on March 15, [sign] so it needs the waiver before then. A waiver signed in April is too late. Second, how long it lasts. It has to cover more than one year from the balance sheet date. [short] A waiver until December 1 of Year 2 is only eleven months, so the loan is still current. [long] A waiver until April 1 of Year 3 is fifteen months, and that works. [grace] The second way is a grace period in the agreement, which gives Bear time to fix the problem. That works only if it's probable that Bear will fix it in time. Hoping isn't enough.
+There are two ways to keep the loan noncurrent. The first is a waiver, where the bank agrees not to demand its money. But it has to pass two tests. [issue] First, the date it's signed. Bear issues its statements on March 31, [sign] so it needs the waiver before then. A waiver signed in April is too late. Second, how long it lasts. It has to cover more than one year from the balance sheet date. [short] A waiver until October 31 of Year 2 is only ten months, so the loan is still current. [long] A waiver until June 30 of Year 3 is eighteen months, and that works. [grace] The second way is a grace period in the agreement, which gives Bear time to fix the problem. That works only if it's probable that Bear will fix it in time. Hoping isn't enough.
 
 ## The whole thing on one screen (recap)
 

@@ -125,11 +125,9 @@ strip done 4 @out $510,000
 stack max=25 A good spot on the shelf: $25,000
 - @shelf green 25 $25,000 ;; Nothing distinct in return, so it cuts the price
 stack max=25 Ads, made by the chain: $15,000
-- @ads gray 10 $10,000 ;; What the ads are worth
-- @over green 5 $5,000 ;; Cuts the price
-list tight
-- @exp Advertising expense: $10,000
-- @cut Off the transaction price: $30,000
+- @ads gray 10 $10,000 ;; @exp Advertising expense
+- @over green 5 $5,000 ;; Cuts the price too
+text @cut Off the transaction price: **$30,000**
 ```
 
 Last, some money goes the wrong way, from Panda back to its customer. When you see that, start by treating it as a discount. [shelf] $25,000 is for a good spot on the shelf. Panda doesn't get a distinct good or service for that, so all of it comes off the price. [ads] The other $15,000 is for ads. The chain has a studio, and it makes them for Panda. That's a real service, and it's worth $10,000. [exp] So $10,000 is an advertising expense, just as it would be from anyone else. [over] The extra $5,000 isn't for ads. It's a discount with another name on it. [cut] Altogether, $30,000 comes off the price. [out] And that's how you get to $510,000.
@@ -138,18 +136,16 @@ Last, some money goes the wrong way, from Panda back to its customer. When you s
 
 ```screen
 # Did Panda choose it, or can the customer not pay?
-stack max=500 A new customer, with a stated price of $500,000
-- @keep gray 400 $400,000 ;; What Panda expects to accept
-- @conc green 100 $100,000 ;; Concession
-stack @later max=500 A year later, the customer is in trouble
+stack max=500 The price is $500,000, but Panda chooses to accept less
+- @keep gray 400 $400,000 ;; @p1 Revenue
+- @conc green 100 $100,000 ;; Price concession
+stack @later max=500 A year later, the customer cannot pay it all
 - @coll gray 300 $300,000 ;; What Panda expects to collect
 - @loss dark 100 $100,000 ;; Credit loss
-buckets
-- @p1 Price concession ;; Panda's choice: less revenue
-- @p2 Credit loss ;; The customer cannot pay: an expense
+text @p2 The credit loss is **an expense**, and revenue stays at $400,000
 ```
 
-One more thing can shrink a price, and it may not be in the contract at all. Say that Panda is trying to break into a new region. The contract says $500,000, [keep] but Panda expects to accept $400,000, just to get in the door. [conc] That $100,000 is an implicit price concession. [p1] It's Panda's own choice, so it comes out of the price, and revenue is $400,000. When you test whether collection is probable, back in step one, you use the $400,000 too. [later] Then things change. The customer runs into trouble, [coll] and Panda expects to collect only $300,000. [loss] Panda didn't choose that. The customer just can't pay. [p2] So it's a credit loss, which is an expense, and revenue stays at $400,000. On the exam, ask whose decision it was.
+One more thing can shrink a price, and it may not be in the contract at all. Say that Panda is trying to break into a new region. The contract says $500,000, [keep] but Panda expects to accept $400,000, just to get in the door. [conc] That $100,000 is an implicit price concession. It's Panda's own choice, so it comes out of the price, [p1] and revenue is $400,000. When you test whether collection is probable, back in step one, you use the $400,000 too. [later] Then things change. The customer runs into trouble, [coll] and Panda expects to collect only $300,000. [loss] Panda didn't choose that. The customer just can't pay. [p2] So it's a credit loss, which is an expense, and revenue stays at $400,000. On the exam, ask whose decision it was.
 
 ## The whole thing on one screen (recap)
 

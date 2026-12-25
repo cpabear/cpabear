@@ -13,8 +13,8 @@ links: Intangible Assets: the chapter, practice questions, and a simulation
 stack max=160000 On Bear Co.'s balance sheet
 - @b green 160000 $160,000
 stack max=160000 On Cub Co.'s balance sheet
-- @c green 10000
-- @gone (hatch) 150000 $10,000, and the rest is gone
+- @c green 10000 $10,000
+- @gone (hatch) 150000
 big @why Cub invented its patent. Bear bought one.
 ```
 
@@ -130,13 +130,13 @@ stack max=500000 Bear buys a whole business for $500,000
 - @gw green 100000 $100,000 ;; Goodwill
 [left 50]
 cap @pub Like the trademark
-list
+list tight
 - @pub No amortization
 - @pub2 Tested at least once a year
 - @pub3 Never written back up
 [right]
 cap @priv Private companies
-list
+list tight
 - @priv They can choose to amortize
 - @priv2 Straight-line, 10 years or less
 ```
