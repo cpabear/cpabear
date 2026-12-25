@@ -3,45 +3,45 @@
   "hash": "d1643ac68b4f",
   "answers": [
     {
-      "id": "TBS-TCP-00046.tbs-concept.v1",
+      "id": "TBS-TCP-00046.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The installment method spreads gain over the years payments arrive, but depreciation recapture is all taxed in the year of sale.\n\n- **Recapture.** Report it at once, then add it to basis so it is not taxed again.\n- **Gross profit percentage.** Gross profit divided by contract price. Each principal payment is multiplied by it.\n- **Mortgage assumed.** It lowers the contract price. Only its excess over basis plus selling expenses counts as a payment, and it is added back to the contract price.\n- **Interest.** It is taxed separately and is not part of the price.\n\nHere the crane has recapture and the land has a mortgage above basis. See [Installment Sale with a Mortgage](/tcp/property-transactions/gains-and-losses-on-asset-disposition#installment-sale-with-a-mortgage).",
+      "text": "The installment method taxes a gain as the money comes in. A seller who is paid over several years would otherwise owe tax on the whole gain before having the cash to pay it. Each principal payment is treated as part gain and part return of cost, in the same proportion every year.\n\n- **The proportion.** The gross profit percentage is gross profit divided by contract price. Gross profit is the selling price less adjusted basis and selling expenses. Multiply every principal payment by the percentage.\n- **Recapture does not wait.** Depreciation recapture is ordinary income in the year of sale, even if little cash has arrived. The deductions were taken in full, so their reversal is not spread out. Add the recapture to basis before finding the percentage, or it would be taxed twice.\n- **A mortgage the buyer takes over.** The seller never collects that part of the price, so it comes out of the contract price. The exception is debt above the seller's basis plus selling expenses. The seller has already had that money, tax-free, so the excess is added back to the contract price and counted as a payment in the year of sale.\n- **Character.** Gain keeps the character of the property sold in every year it is reported. Interest on the note is separate, and it is ordinary income.\n- **When it applies.** The method is automatic for a gain with a payment due after the year of sale, unless the seller elects out.\n\nFor Ines, each sale brings in one complication. The crane has been depreciated, and the land carries a mortgage. Work out what counts as gain for the first, and what counts as a payment for the second, before you multiply. See [Installment Sale with a Mortgage](/tcp/property-transactions/gains-and-losses-on-asset-disposition#installment-sale-with-a-mortgage).",
       "followups": [
-        "Why can't recapture be deferred?",
-        "What does electing out change?",
-        "When is the installment method unavailable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00046.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Crane recapture (first table, B2).** The gain is $500,000 - $20,000 - $120,000 = $360,000. Recapture is limited to the $300,000 depreciation, so report $300,000 in 2026.\n2. **Percentage (B3).** Add the recapture to basis so that it is not taxed twice. Basis, commission, and recapture total $120,000 + $20,000 + $300,000 = $440,000. Gross profit is $500,000 - $440,000 = $60,000, and $60,000 ÷ $500,000 = 12.00%.\n3. **2026 and 2027 gain (B4, B5).** Each $100,000 payment brings $100,000 × 12% = $12,000 of gain. In 2026, add the recapture: $300,000 + $12,000 = $312,000. In 2027, report only the $12,000.\n4. **2027 character (second table, B2).** All recapture was taxed in 2026, so choose §1231 gain.\n5. **Land contract price (third table, B2).** Basis plus closing costs is $150,000 + $10,000 = $160,000, so the mortgage exceeds it by $40,000. Start with the price, subtract the mortgage, and add back that excess: $600,000 - $200,000 + $40,000 = $440,000.\n6. **Land 2026 gain (B3).** Gross profit is $600,000 - $160,000 = $440,000. That equals the contract price, so the percentage is 100%. Cash of $80,000 plus the $40,000 excess gives $120,000.\n7. **Land 2027 gain (B4).** The percentage is 100%, so all of the $80,000 principal payment received in 2027 is gain.\n8. **Payments received (fourth table, B2).** Choose the cash plus the $40,000 excess over basis plus selling expenses.",
-      "followups": [
-        "Can the gross profit percentage ever exceed 100%?",
-        "How is interest on the notes taxed?",
-        "What if the mortgage were below basis?"
+        "When does electing out of the installment method pay?",
+        "What happens if the seller sells the buyer's note?",
+        "Which sales cannot use the installment method?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00046.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Equipment Sale Agreement Summary.** Use the price, the cash and note amounts, the installment dates, and the commission for the first two tables. The interest rate tells you no interest needs to be imputed. The buyer is unrelated, and the crane was used in her rental business.\n\n**Fixed Asset Ledger Extract.** The depreciation allowed and adjusted basis drive the recapture and gross profit percentage rows for the crane.\n\n**Land Closing Statement Summary.** Use the price, mortgage, note schedule, cash, and closing costs for the last two tables, with the $150,000 basis in the text below. Decide how the mortgage affects contract price and payments. The same text says when she borrowed against the land.",
+      "id": "TBS-TCP-00046.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Recapture on the crane (first table, B2).** The agreement gives the price and commission, and the ledger the basis: $500,000 - $20,000 - $120,000 = $360,000 of gain. Recapture is the lesser of that and the $300,000 of depreciation: **$300,000**. All of it is reported in 2026, although only $100,000 of cash arrived.\n2. **Gross profit percentage (B3).** Add the recapture to basis, so the amounts to subtract are $120,000 + $20,000 + $300,000 = $440,000. Gross profit is $500,000 - $440,000 = $60,000. No mortgage is involved, so the contract price is the full $500,000: $60,000 ÷ $500,000 × 100 = **12.00**. Using the whole $360,000 gain gives 72%, which taxes the recapture again.\n3. **Total gain in 2026 (B4).** The payment at closing brings $100,000 × 12% = $12,000. With the recapture, $300,000 + $12,000 = **$312,000**.\n4. **Gain in 2027 (B5).** One principal payment is due: $100,000 × 12% = **$12,000**. The 6% interest is taxed separately, as interest.\n5. **Character in 2027 (second table, B2).** The crane was used in the rental business for several years, and all of the recapture was reported in 2026. What remains is **§1231 gain**.\n6. **Contract price for the land (third table, B2).** From the closing statement, basis plus closing costs is $150,000 + $10,000 = $160,000. The mortgage exceeds it by $200,000 - $160,000 = $40,000. So the contract price is $600,000 - $200,000 + $40,000 = **$440,000**.\n7. **Payments received in 2026 (fourth table, B2).** Choose the $80,000 of cash plus the $40,000 excess over basis **plus selling expenses**. The $50,000 choice leaves out the $10,000 of closing costs. The $200,000 choice counts the whole mortgage, though the buyer will pay that to the lender.\n8. **Gain on the land in 2026 (third table, B3).** Gross profit is $600,000 - $160,000 = $440,000, the same as the contract price, so the percentage is $440,000 ÷ $440,000 × 100 = 100%. Every dollar counted as a payment is gain: $80,000 + $40,000 = **$120,000**.\n9. **Gain on the land in 2027 (B4).** The principal due is $80,000, and 100% of it is gain: **$80,000**. As a check, $120,000 + 4 × $80,000 = $440,000, the whole gross profit.",
       "followups": [
-        "What is a contract price?",
-        "Which amounts count as payments in an installment sale?",
-        "How does depreciation affect an installment sale?"
+        "What if the land's mortgage had been only $100,000?",
+        "What if the buyer resold the land within two years?",
+        "What if the crane had been sold for $400,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00046.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Equipment Sale Agreement Summary.** This is for the first two tables. It gives the price of the crane and the timing of the payments.\n\n- **Price.** Separate the cash at closing from the note, then find how much principal falls in 2026 and how much in 2027.\n- **Interest.** The 6% is above the applicable federal rate, so no part of the price has to be treated as interest. Keep interest out of the payments you multiply.\n- **Commission.** Decide where a selling expense goes in the gross profit.\n- **Parties and property.** The buyer is not related, so the installment method is available. The crane's use in the rental business, for several years, bears on the character question.\n\n**Fixed Asset Ledger Extract.** This is what makes the crane more than a simple installment sale.\n\n- **Depreciation allowed.** Compare it with the total gain, and decide what part of the gain it reaches and when that part is taxed.\n- **Adjusted basis.** Use it for the gain, and then again for the percentage, after one adjustment. The original cost is needed only if the gain is more than the depreciation.\n\n**Land Closing Statement Summary.** This is for the last two tables.\n\n- **Existing mortgage.** Compare it with the $150,000 basis in the paragraph below the table, and decide whether the seller's costs belong in that comparison. The result affects the contract price and the first year's payments.\n- **Note.** Find the principal due on December 1, 2027. No principal on the note is due in 2026.\n- **Cash at closing.** The statement gives it before Ines's costs, and it is the first amount to count as a payment.\n- **When and why the money was borrowed.** The 2019 date, long before a sale was planned, means that the mortgage is treated as ordinary debt rather than as cash taken out for the sale. The land was an investment, so nothing was depreciated.",
+      "followups": [
+        "How is unrecaptured §1250 gain spread over installments?",
+        "Why does the selling price differ from the contract price?",
+        "How are installment payments received by an heir taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00046.tbs-concept": 1,
-    "TBS-TCP-00046.tbs-steps": 2,
-    "TBS-TCP-00046.tbs-exhibits": 1
+    "TBS-TCP-00046.tbs-concept": 2,
+    "TBS-TCP-00046.tbs-steps": 3,
+    "TBS-TCP-00046.tbs-exhibits": 2
   }
 }

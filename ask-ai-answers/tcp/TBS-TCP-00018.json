@@ -3,45 +3,45 @@
   "hash": "9888b286b393",
   "answers": [
     {
-      "id": "TBS-TCP-00018.tbs-concept.v2",
+      "id": "TBS-TCP-00018.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A below-market loan is treated as if the lender transferred the forgone interest to the borrower, who then paid it back as interest.\n\n- **Direction.** From corporation to shareholder, the deemed transfer is a distribution, a dividend to the extent of E&P. From shareholder to corporation, it is a capital contribution.\n- **Rate.** A demand loan uses the short-term applicable federal rate (AFR).\n- **Small compensation loans.** No interest is imputed while an employer's loans to an employee total $10,000 or less, unless tax avoidance is a principal purpose.\n- **Market-rate loans.** No interest is imputed, and debt treatment turns on the loan's terms.\n\nHere, classify each loan by who lent, the rate charged, and the amount. See [Loans Between a Corporation and Its Shareholders](/tcp/entity-tax-compliance/c-corporations#loans-between-a-corporation-and-its-shareholders).",
+      "text": "When a loan between a corporation and an owner or employee charges less than the applicable federal rate (AFR), the tax law does not accept that the money was free. It supposes that two payments took place: the lender handed the borrower the forgone interest, and the borrower handed it back as interest. Without this rule, an owner could use the corporation's cash for years and never report a dividend.\n\n- **The first payment follows the relationship.** From a corporation to a shareholder, it is a distribution, which is a dividend to the extent of earnings and profits (E&P). From an employer to an employee, it is compensation. From a shareholder to the corporation, it is a contribution to capital.\n- **The second payment is interest.** The lender reports it as income. The borrower deducts it only if the normal rules allow, and those look at what the borrowed money was used for.\n- **The two need not cancel.** A business deducts compensation but never a dividend, so the payer's result depends on which one it is treated as making.\n- **The rate.** A demand loan has no fixed term, so its forgone interest is figured year by year at the short-term AFR, for the time it was outstanding. A term loan takes the rate that matches its length.\n- **Small loans.** No interest is imputed while the loans between the two parties total $10,000 or less, unless tax avoidance is a principal purpose.\n- **Real debt.** A market-rate loan is outside these rules. A shareholder's advance must still look like debt: a written note, a fixed maturity, a reasonable rate, payments made on time, and a debt-to-equity ratio that is not excessive.\n\nFor Corbin, sort each loan by who lent, the rate, the amount, and the starting date, then look at how the borrower used the money. See [Loans Between a Corporation and Its Shareholders](/tcp/entity-tax-compliance/c-corporations#loans-between-a-corporation-and-its-shareholders).",
       "followups": [
-        "Why is a dividend not deductible?",
-        "How is the deemed interest's deductibility decided?",
-        "What makes shareholder debt look like equity?"
+        "What if the borrower is both a shareholder and an employee?",
+        "How are repayments taxed if a shareholder loan is really equity?",
+        "What can a shareholder deduct when a loan goes bad?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00018.tbs-steps.v1",
+      "id": "TBS-TCP-00018.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"at the long-term AFR\".** Choose the short-term AFR version, because L-1 is a demand loan. Forgone interest is $400,000 × 4% = $16,000.\n2. **\"Corbin is treated as paying\".** Keep it. The forgone interest is a dividend to Rosalind, who pays it back as interest.\n3. **\"Corbin deducts the deemed\".** Replace it. Dividends are not deductible, so Corbin's taxable income rises by the deemed interest.\n4. **\"Rosalind reports the deemed\".** Replace it. The sailboat makes the interest nondeductible personal interest, so her income rises by the dividend.\n5. **\"Corbin should also file\".** Delete it, because this is a dividend, not a gift.\n6. **\"Because L-2 does not\".** Keep it, with no interest imputed, because the $8,000 compensation loan is within the $10,000 exception and tax avoidance was not a purpose.\n7. **\"Martin is treated as receiving\".** Choose the $4,000 contribution to capital. The loan ran half a year: $200,000 × 4% × 6/12 = $4,000. Corbin deducts it as interest.\n8. **\"Because Martin owns\".** Replace it with the debt version. A written note, maturity, market rate, timely payments, and 1.2 to 1 ratio point to debt.\n9. **Corbin's net increase (B2).** L-1 adds $16,000, L-3 deducts $4,000, and L-2 has no effect: $16,000 - $4,000 = $12,000.\n10. **Martin's basis (B3).** Martin's $4,000 of forgone interest is a contribution to capital, so it raises stock basis by $4,000.",
+      "text": "1. **\"at the long-term AFR\".** Choose the short-term version. The Schedule of Loans says that L-1 is payable on demand, so its interest is figured each year at the short-term rate: $400,000 × 4% = **$16,000**. The long-term rate is for term loans of more than nine years. The net investment income limit is for gift loans between individuals of $100,000 or less.\n2. **\"Corbin is treated as paying Rosalind a dividend\".** Keep the original text. Corbin lent to a shareholder, so the forgone interest is a distribution, and ample E&P makes it a dividend. Rosalind does not work for Corbin, so it cannot be compensation.\n3. **\"Corbin deducts the deemed dividend\".** Choose the version in which taxable income rises by the deemed interest. Dividends are never deductible, so nothing offsets the $16,000 of interest income. The two would cancel only if the deemed payment were deductible, as an employee's pay is.\n4. **\"Rosalind reports the deemed dividend and deducts\".** Choose the version that calls the interest nondeductible personal interest. Interest takes its character from what the money bought, here a sailboat for personal use. The dividend stays in income, so adjusted gross income rises by $16,000.\n5. **\"Corbin should also file Form 709\".** Delete it. The forgone interest is a dividend, not a gift, so every version of this sentence is wrong.\n6. **\"Because L-2 does not exceed $10,000\".** Keep the original text. Tobias is an employee whose only loan from Corbin is $8,000, and the facts say that no loan had a principal purpose of avoiding tax. Both conditions of the exception are met.\n7. **\"Martin is treated as receiving a deemed dividend\".** Choose the $4,000 contribution to capital. Martin is the lender here, so the first payment runs from shareholder to corporation. L-3 began on July 1, so count half a year: $200,000 × 4% × 6 ÷ 12 = **$4,000**. The $8,000 is a full year. Corbin used the money for delivery vans, so it deducts the interest.\n8. **\"Because Martin owns 40%\".** Choose the version that respects L-4 as debt. Ownership alone does not turn a loan into equity. The note, the fixed due date, the market rate, the payments on time, and the 1.2 to 1 ratio all point to debt, so Corbin deducts the interest it pays.\n9. **Net increase in Corbin's taxable income (B2).** L-1 adds $16,000 of interest income, L-2 adds nothing, and L-3 gives a $4,000 deduction: $16,000 - $4,000 = **$12,000**. The deemed contribution on L-3 is not income to Corbin.\n10. **Increase in Martin's stock basis (B3).** The forgone interest that Martin is treated as contributing adds to basis: **$4,000**. Martin also reports $4,000 of interest income, but that does not change the basis.",
       "followups": [
-        "What if Tobias's loan exceeded $10,000?",
-        "What if Rosalind had bought investments instead?",
-        "Why isn't L-3's deemed contribution income?"
+        "What if Tobias had owed Corbin more than $10,000?",
+        "What if Corbin had no E&P in 2026?",
+        "What if Corbin had stopped making payments on L-4?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00018.tbs-exhibits.v1",
+      "id": "TBS-TCP-00018.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Schedule of Loans.** Check each loan passage against who lent to whom, the amount, start date, rate, and repayment terms. Note what the borrowed money bought, which matters for interest deductibility. For L-4, look at the note, maturity, rate, and payment history.\n\n**Company and Shareholder Facts.** Use ownership and employment to classify each deemed payment. E&P affects L-1, and the debt-to-equity ratio matters for L-4. Tobias's other loans and the tax avoidance statement matter for L-2.\n\n**Applicable Federal Rates.** Choose the rate that matches each loan's term, and allow for the months outstanding in 2026. The amounts at the end build on the same loan calculations.",
+      "text": "**Schedule of Loans.** Each passage of the memo is about one of these four loans, so work across a row before you judge what the memo says about it.\n\n- **Lender and borrower.** The direction of the loan decides what the forgone interest stands for, and which side might have income or a deduction.\n- **Terms.** Whether a loan is due on demand or on a fixed date matters for the federal rate. The starting date tells you how much of 2026 to count. For L-4, compare its 6% with the federal rates, then weigh the note, the due date, and the payment record.\n- **Amount.** You need it for the interest, and to test each loan against the exception for small ones.\n- **Use of the money.** This does not affect whether interest is imputed. It bears on whether the borrower may deduct it.\n\n**Company and Shareholder Facts.** This tells you what each person is to Corbin and supplies the conditions that the rules depend on.\n\n- **Stock and jobs.** For Rosalind, Martin, and Tobias, note who owns stock and who works for the company. That classifies each deemed payment.\n- **E&P.** It matters wherever the memo calls a payment a dividend.\n- **Tobias's other loans and the tax avoidance statement.** Check both against the conditions of the small-loan exception.\n- **Debt-to-equity ratio.** It is evidence on whether L-4 is debt or equity.\n- **Section 163(j).** The sentence lets you skip that limit. That Rosalind and Martin are unrelated changes no answer.\n\n**Applicable Federal Rates.** This gives the three rates the memo could have used.\n\n- **The rates.** Pick by the kind of loan, and check the memo's choice for L-1 before you use its amount.\n- **\"Ignore compounding\".** Simple interest is enough: amount times rate times the part of the year.\n- **The two amounts at the end of the task.** They come from the same interest figures, so settle the memo first.",
       "followups": [
-        "What is a below-market loan?",
-        "Which federal rate applies to a demand loan?",
-        "How does the lender's role change the treatment?"
+        "Why does the AFR depend on a loan's length?",
+        "What does it mean for a corporation to be thinly capitalized?",
+        "What terms would an outside lender expect?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00018.tbs-concept": 2,
-    "TBS-TCP-00018.tbs-steps": 1,
-    "TBS-TCP-00018.tbs-exhibits": 1
+    "TBS-TCP-00018.tbs-concept": 3,
+    "TBS-TCP-00018.tbs-steps": 2,
+    "TBS-TCP-00018.tbs-exhibits": 2
   }
 }

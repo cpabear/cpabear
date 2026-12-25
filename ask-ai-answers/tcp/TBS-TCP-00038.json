@@ -3,45 +3,45 @@
   "hash": "feba37eae51e",
   "answers": [
     {
-      "id": "TBS-TCP-00038.tbs-concept.v2",
+      "id": "TBS-TCP-00038.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "An LLC can become an S corporation just by filing an election, but the tax law then treats it as incorporating.\n\n- **Election.** Form 2553 is timely if filed during the preceding year, or within 2 months and 15 days after the year begins. Every shareholder must consent. A timely form also elects corporate status.\n- **Deemed formation.** The partnership is treated as contributing assets and debts for stock, then distributing the stock. It is tax-free if debts do not exceed the assets' basis.\n- **Eligibility.** There may be only one class of stock, but voting rights may differ. Shareholders must be individuals other than nonresident aliens, estates, or certain trusts and exempt organizations. A partnership cannot be one.\n- **Built-in gains tax.** It reaches only appreciation tied to C corporation history.\n\nJuniper Ridge's memo is checked against each of these. See [Converting Between Entities](/tcp/entity-tax-planning/formation-and-liquidation#converting-between-entities).",
+      "text": "An LLC that is taxed as a partnership can become an S corporation by filing a form, with no new company and no deeds. The tax law treats it as a real incorporation all the same, so two sets of rules apply: those for making and keeping an S election, and those for moving a business into a corporation.\n\n- **Making the election.** Form 2553 counts if it is filed during the preceding year or no later than 2 months and 15 days after the year begins. Everyone who is a shareholder must consent. For an LLC, a timely Form 2553 is also treated as its choice to be taxed as a corporation.\n- **The deemed incorporation.** The partnership is treated as contributing its assets and liabilities to a new corporation for stock, then distributing the stock to its partners. It is generally tax-free, but there is gain to the extent liabilities exceed the basis of the assets.\n- **Basis afterward.** A partner's basis includes a share of the business's debt. A shareholder's stock basis never includes corporate debt, so that part has to come off.\n- **Built-in gains tax.** It keeps a former C corporation from escaping corporate tax on old appreciation. Ask whether the business has a C corporation history.\n- **Keeping the election.** There may be only one class of stock, judged by rights to distributions and liquidation proceeds. Shareholders must be individuals (not nonresident aliens), estates, or certain trusts and exempt organizations, and no more than 100.\n- **Pay and tax year.** Owners who work in the business are employees and need a reasonable salary. The tax year is the calendar year unless the corporation qualifies for another.\n\nFor Juniper Ridge, test each sentence of the memo against one of these rules and the fact it depends on. See [Converting Between Entities](/tcp/entity-tax-planning/formation-and-liquidation#converting-between-entities).",
       "followups": [
-        "What if the debts exceeded the assets' basis?",
-        "What events can end an S election?",
-        "What is reasonable compensation?"
+        "What happens to distributions after an S election ends?",
+        "What if a C corporation made this election instead?",
+        "How long before a lost S election can be made again?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00038.tbs-steps.v2",
+      "id": "TBS-TCP-00038.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"The LLC must file Form 2553\".** The form may be filed during the preceding year or within 2 months and 15 days after the year begins. So filing at any time in 2026, or by March 15, 2027, is timely.\n2. **\"Because Juniper Ridge is an LLC\".** Delete it. A timely Form 2553 also makes the choice to be taxed as a corporation.\n3. **\"As the holder of\".** Every shareholder must consent, so both members sign.\n4. **\"The change will be treated\".** It is a contribution for stock, then a distribution of the stock. The Projected Balance Sheet shows $180,000 of debt below $360,000 of basis, so there is no gain.\n5. **\"Tomas's basis in his stock\".** The corporation takes over the debt. Subtract Tomas's $108,000 share from the $216,000 outside basis, leaving $108,000.\n6. **\"Because the equipment is worth\".** The company was never a C corporation, so no built-in gains tax applies.\n7. **\"Because you both work\".** Keep it. Both work full time, so the corporation must pay each a reasonable salary, with payroll taxes, before distributions.\n8. **\"Tomas's plan to give\".** The Email from Tomas Herrera gives equal economic rights. Voting differences alone do not create a second class.\n9. **\"Ava's planned sale\".** A partnership cannot hold S corporation stock, so the election ends on the sale date.\n10. **\"Juniper Ridge must keep\".** Keep it. The calendar year is a permitted year.",
+      "text": "1. **\"The LLC must file Form 2553\".** Choose March 15, 2027, or at any time during 2026. The window is the whole preceding year plus 2 months and 15 days of the new year, so December 31 is not the last day. The LLC's own return dates play no part.\n2. **\"Because Juniper Ridge is an LLC\".** Delete it. A timely Form 2553 from an LLC is also treated as its election to be taxed as a corporation, so no Form 8832 is needed, before or after.\n3. **\"As the holder of more than 50%\".** Choose the version in which both members sign. Every shareholder must consent, and no majority can do it for the others.\n4. **\"The change will be treated as a sale\".** Choose the version with a contribution for stock and a distribution of that stock. The LLC controls the new corporation, so §351 applies. The Projected Balance Sheet shows liabilities of $180,000 against an asset basis of $360,000, so there is no excess to tax. The $130,000 of appreciation in the equipment is not taxed now.\n5. **\"Tomas's basis in his stock\".** Choose **$108,000**. The corporation takes over the debts, which relieves Tomas of a $108,000 share: $216,000 - $108,000 = $108,000. The $216,000 in the memo still counts debt, which stock basis never does. The $186,000 and $294,000 choices use fair market value, but a tax-free transfer keeps the old basis.\n6. **\"Because the equipment is worth\".** Choose the version in which the tax will not apply. The built-in gains tax reaches appreciation from C corporation years. The Client Background says that Juniper Ridge has always filed as a partnership, so it goes straight to S status.\n7. **\"Because you both work full time\".** Keep the original text. Working shareholders are employees and need a reasonable salary before distributions. Guaranteed payments belong to partnerships.\n8. **\"Tomas's plan to give\".** Choose the version in which it would not create a second class. The email says that the children's shares have the same rights to distributions and liquidation proceeds, and a difference in voting alone is ignored. The children are U.S. citizens, so they may be shareholders, and they need not have signed the election.\n9. **\"Ava's planned sale\".** Choose the version that ends the election on the day of the sale. A partnership may not hold S corporation stock, whoever its partners are. The end does not reach back to January 1: the company is an S corporation until the sale and a C corporation from that day.\n10. **\"Juniper Ridge must keep\".** Keep the original text. The calendar year is the normal year for an S corporation, and another needs a business purpose or a special election.",
       "followups": [
-        "What if Form 2553 is filed after March 15?",
-        "Why does the debt reduce Tomas's stock basis?",
-        "Why don't Larkspur's individual partners help?"
+        "What if the LLC's liabilities exceeded the basis of its assets?",
+        "What if Juniper Ridge files Form 2553 in April 2027?",
+        "Could Ava sell the shares to Larkspur's partners directly?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00038.tbs-exhibits.v1",
+      "id": "TBS-TCP-00038.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Client Background.** Check the passages on filing, consent, and salary against the members, their work, and the LLC's filing history. The filing history also matters for the built-in gains tax passage.\n\n**Projected Balance Sheet.** Use the tax basis of the assets, the liabilities, and Tomas's capital for the tax effect passages. The line below the table gives Tomas's outside basis.\n\n**Email from Tomas Herrera.** Test the gift plan against the stock class rules, and the Larkspur sale against who may own shares. The ages, citizenship, and share rights given there matter, and so does who Larkspur's partners are and how much Ava plans to sell.",
+      "text": "**Client Background.** This is for the passages on making the election, and for the two about how the business will be run.\n\n- **Filing history.** It says which forms the LLC has filed and how it has been taxed since 2019. Use it for the Form 8832 passage and for the built-in gains tax.\n- **Members.** Count them, and note that both are U.S. citizens. Then ask who must agree to the election.\n- **Full-time work.** Use it for the salary passage.\n- **What the members want.** The starting date of January 1, 2027, fixes the filing window. That they want no new company tells you to look at how a change made only by election is treated.\n- **Calendar year.** Use it for the last passage. The accrual method changes no answer.\n\n**Projected Balance Sheet.** This is for the passages under \"Tax effect of the change\".\n\n- **Two columns.** Decide which one, tax basis or fair market value, each passage should use. The memo's $130,000 is the difference between them for the equipment.\n- **Liabilities.** Compare them with the tax basis of the assets, not with their value. The last line of the Client Background says that they arose in the ordinary course of business, which rules out a tax avoidance problem.\n- **The paragraph about outside basis.** It splits Tomas's basis into capital and a share of liabilities. Ask what becomes of each part once a corporation owes the debts.\n\n**Email from Tomas Herrera.** This is for the two passages about new shareholders.\n\n- **The children's shares.** Look at what rights they carry and what they lack, then at the children's ages and citizenship.\n- **Larkspur Capital.** Decide whether to test the buyer itself or the people behind it. The date of the sale matters if the sale would end the election. The size of the sale is not what decides it.",
       "followups": [
-        "How is an S election made?",
-        "What happens when a partnership incorporates?",
-        "What rules limit S corporation shareholders?"
+        "Which trusts can hold S corporation stock?",
+        "What does an LLC's default tax classification depend on?",
+        "How does an S corporation's income reach its shareholders?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00038.tbs-concept": 2,
-    "TBS-TCP-00038.tbs-steps": 2,
-    "TBS-TCP-00038.tbs-exhibits": 1
+    "TBS-TCP-00038.tbs-concept": 3,
+    "TBS-TCP-00038.tbs-steps": 3,
+    "TBS-TCP-00038.tbs-exhibits": 2
   }
 }

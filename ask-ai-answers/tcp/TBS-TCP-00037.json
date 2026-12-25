@@ -3,45 +3,45 @@
   "hash": "e5c4e6a9ef84",
   "answers": [
     {
-      "id": "TBS-TCP-00037.tbs-concept.v1",
+      "id": "TBS-TCP-00037.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The entity's tax classification decides who deducts losses, who pays tax, and which payroll taxes apply.\n\n- **Partnership.** Losses pass through, and a partner's basis includes a share of partnership debt. Income can bear self-employment tax.\n- **S corporation.** Losses pass through only up to stock basis and loans the shareholder makes directly. FICA applies to salaries, not to other income.\n- **C corporation.** Losses stay in the corporation. Profit is taxed there, then again as dividends.\n\nFor Brightwater, the loan guarantees shape the 2026 loss, and payroll taxes shape the 2028 comparison. See [The Annual Tax Comparison](/tcp/entity-tax-planning/formation-and-liquidation#the-annual-tax-comparison).",
+      "text": "The same business can be taxed in three ways, and the choice settles three things: who uses a loss, how many times a profit is taxed, and how much of the owners' earnings bears payroll tax. No form wins on all three, so the comparison has to be worked with the client's own numbers.\n\n- **Losses.** A C corporation's loss stays inside it and waits for the corporation's own later income. In a partnership or S corporation the loss passes through, but each owner may deduct it only up to basis.\n- **What counts as basis.** A partner's basis includes a share of what the partnership owes, because partners stand behind its debts. A shareholder's does not. It is limited to the stock, plus money the shareholder personally lends to the corporation.\n- **Profit.** A C corporation pays 21%, and its owners pay again when the rest comes out as dividends. A pass-through's income is taxed once, to the owners.\n- **Qualified business income (QBI) deduction.** Owners of a pass-through may deduct 20% of its business income. Salaries and C corporation dividends do not qualify, so paying a salary shrinks the income that does.\n- **Payroll taxes.** A partner who works in the business pays self-employment tax on the whole share of ordinary income. A shareholder who works for a corporation bears FICA only on salary, which must be reasonable for the work.\n\nFor Brightwater, 2026 turns on what each owner has put in, lent, or guaranteed. For 2028, trace the $360,000 through each form, and do not stop at income tax before you name the cheapest. See [The Annual Tax Comparison](/tcp/entity-tax-planning/formation-and-liquidation#the-annual-tax-comparison).",
       "followups": [
-        "Why does a guarantee help partners but not shareholders?",
-        "Which income qualifies for the business income deduction?",
-        "How does self-employment tax differ from FICA?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00037.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Partnership loss (B2).** From the Business Plan Summary, each share is 50% × $260,000 = $130,000. Basis is $50,000 cash plus $200,000 guaranteed debt, so all of it is deductible.\n2. **S corporation loss (B3).** A guarantee adds no basis, so only the $50,000 of stock basis is deductible.\n3. **C corporation (B4).** A C corporation's loss stays inside the corporation, so each owner deducts 0.\n4. **C corporation total (second table, B2).** The Projection for a Profitable Year gives salaries of $160,000. Corporate taxable income is $360,000 - $160,000 = $200,000, and the tax is 21% × $200,000 = $42,000. The rest, $200,000 - $42,000 = $158,000, is paid as dividends. Dividend tax is 18.8% × $158,000 = $29,704, and salary tax is 32% × $160,000 = $51,200. Together that is $122,904.\n5. **S corporation total (B3).** The $200,000 pass-through less its 20% deduction is $160,000. Add the salaries and tax at 32%: 32% × $320,000 = $102,400.\n6. **Partnership income tax (B4).** All $360,000 is qualified business income. After the 20% deduction, $288,000 remains, and 32% of it is $92,160.\n7. **Self-employment tax (B5).** Both owners work full time in the business, so their shares are self-employment income. Each partner's share is $180,000, so each pays $180,000 × 92.35% × 15.3% = $25,433. Both together pay $50,866.\n8. **Loss question (third table, B2).** Choose that a guarantee gives no basis and only a shareholder's direct loans do.\n9. **Lowest total (B3).** Add payroll taxes to income taxes. FICA on $160,000 of salaries is $24,480, giving $126,880 for the S corporation and $147,384 for the C corporation. The partnership totals $143,026. Choose the S corporation.",
-      "followups": [
-        "What happens to the suspended S corporation loss?",
-        "Why is the partnership's income tax the lowest?",
-        "Why don't salaries count as qualified business income?"
+        "When does a C corporation come out ahead?",
+        "What if the S corporation paid its owners no salary?",
+        "How do owners' state taxes affect the choice of entity?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00037.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Business Plan Summary.** Use it for the 2026 loss: each owner's share, cash put in, guarantees, and who lends. The full-time work matters for payroll and passive treatment. The equipment loan is the debt to test for basis. The tax classification choice is what you compare.\n\n**Projection for a Profitable Year.** It drives the 2028 totals. Take salaries only for the corporations, then the tax rates, the business income deduction, FICA, and the self-employment formula. The simplifications below the table say what to leave out, including the employer share of FICA when figuring income tax. The dividend rate and distribution assumption matter only for the C corporation.",
+      "id": "TBS-TCP-00037.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Partnership loss (first table, B2).** The Business Plan Summary gives a loss of $260,000 and equal owners, so each share is 50% × $260,000 = $130,000. Each owner's basis is $50,000 of cash plus the $200,000 of partnership debt that owner guaranteed, or $250,000. All **$130,000** is deductible.\n2. **S corporation loss (B3).** The share is the same $130,000, but it is limited to stock basis plus loans the shareholder makes to the corporation. There are no such loans, and a guarantee of the bank's loan adds nothing until the shareholder pays on it. Each owner deducts **$50,000**, and $80,000 is suspended.\n3. **C corporation loss (B4).** The loss stays in the corporation as a net operating loss, so each owner deducts **0**.\n4. **C corporation, 2028 (second table, B2).** The Projection for a Profitable Year gives two salaries of $80,000, or $160,000. Taxable income is $360,000 - $160,000 = $200,000, and corporate tax is 21% × $200,000 = $42,000. The other $158,000 is paid as dividends, taxed at 18.8% × $158,000 = $29,704. Tax on the salaries is 32% × $160,000 = $51,200. The total is $42,000 + $29,704 + $51,200 = **$122,904**.\n5. **S corporation, 2028 (B3).** The $200,000 left after salaries passes through, and the QBI deduction is 20% × $200,000 = $40,000. Tax is 32% × ($160,000 + $160,000) = **$102,400**. Taking the 20% on all $360,000 would wrongly count the salaries as business income.\n6. **Partnership income tax (B4).** There are no guaranteed payments, so all $360,000 is business income. The deduction is 20% × $360,000 = $72,000, and the tax is 32% × $288,000 = **$92,160**.\n7. **Self-employment tax (B5).** Both owners work full time, so their whole shares count: $180,000 × 92.35% × 15.3% = $25,433.19 each, or **$50,866** for both. Round only at the end.\n8. **Why shareholders deduct less (third table, B2).** Choose the answer about the guarantee. Both owners materially participate, so the losses are not passive, and an S corporation may take bonus depreciation like any other business.\n9. **Lowest total for 2028 (B3).** Add payroll taxes. FICA for either corporation is 15.3% × $160,000 = $24,480. The S corporation costs $102,400 + $24,480 = $126,880, the C corporation $122,904 + $24,480 = $147,384, and the partnership $92,160 + $50,866 = $143,026. Choose the **S corporation**. The partnership has the lowest income tax, but self-employment tax on every dollar more than uses that up.",
       "followups": [
-        "How are losses limited in each entity type?",
-        "What is the qualified business income deduction?",
-        "Who pays self-employment tax?"
+        "When can the owners use the suspended $80,000?",
+        "What if the C corporation kept its profit instead of distributing it?",
+        "What if the owners had lent the $400,000 themselves?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00037.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Business Plan Summary.** This is for the first table and the question about deducting the loss.\n\n- **Owners.** The equal split gives each owner's share of the loss. The cash each contributes is the start of basis under any form that passes losses through.\n- **Financing.** Ask three things about the bank loan: who the borrower is, who has guaranteed it, and whether either owner has lent money directly. Then test what each fact does to basis in a partnership and in an S corporation.\n- **Form.** It confirms that all three classifications are open, so no answer turns on eligibility. Being an LLC under state law changes no answer either.\n- **First year.** Use the $260,000 loss. No pay to the owners means that there is nothing to subtract from it first. Bonus depreciation is only the reason for the loss.\n- **Full-time work.** Use it for the passive loss choice and for payroll tax on a partner's income.\n\n**Projection for a Profitable Year.** This supplies every rate and amount for 2028. Take one form at a time and pick out only the rows that apply to it.\n\n- **Pay to owners.** It is different in a corporation and a partnership. That changes the business income, the QBI deduction, and the base for payroll tax.\n- **Distributions and the dividend rate.** These matter for the C corporation alone. Find what is left to distribute after corporate tax.\n- **QBI deduction.** Apply it to income from the business, and decide whether salaries or dividends are part of that.\n- **FICA and self-employment tax.** Each has its own rate and base. The task asks for one of them in a cell of its own, but you need both for the last question.\n- **The notes below the table.** They tell you what to leave out: the employer's FICA in figuring income tax, the deduction for half of self-employment tax, and state taxes. Every amount is under the Social Security wage base, so one payroll rate is enough.",
+      "followups": [
+        "When does the QBI deduction phase out or shrink?",
+        "What makes a salary reasonable?",
+        "What changes once pay is above the Social Security wage base?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00037.tbs-concept": 1,
-    "TBS-TCP-00037.tbs-steps": 2,
-    "TBS-TCP-00037.tbs-exhibits": 1
+    "TBS-TCP-00037.tbs-concept": 2,
+    "TBS-TCP-00037.tbs-steps": 3,
+    "TBS-TCP-00037.tbs-exhibits": 2
   }
 }
