@@ -66,10 +66,7 @@ export type FlashcardChapter = {
   cards: number;
 };
 export type FlashcardPart = { label: string; chapters: FlashcardChapter[] };
-/** A card as the page that picks chapters shows it: text with nothing in it but
- *  bold. */
-export type SampleCard = { chapter: string; front: string; back: string };
-export type FlashcardSection = { id: string; parts: FlashcardPart[]; sample: SampleCard | null };
+export type FlashcardSection = { id: string; parts: FlashcardPart[] };
 /** Every chapter with cards, by exam section and part, in the book's order. */
 export type FlashcardCatalog = FlashcardSection[];
 
@@ -113,17 +110,6 @@ type LoadedVersion = { docs: Doc[]; sidebars: Record<string, SidebarItem[]> };
 type DocsContent = { loadedVersions: LoadedVersion[] };
 
 const SECTIONS = ["far", "aud", "reg", "bar", "isc", "tcp"];
-/** The card each exam section shows on /flashcards, by its key: short on both
- *  sides, and with no Markdown but bold. */
-const SAMPLES: Record<string, string> = {
-  far: "far-financial-ratio-analysis.quick-ratio",
-  aud: "aud-risk-assessment-procedures.inherent-risk-definition",
-  reg: "reg-c-corporation.form-1120-due-date",
-  bar: "bar-budgeting-forecasting-and-projection.rolling-budget",
-  isc: "isc-it-infrastructure.shadow-it",
-  tcp: "tcp-s-corporations.negative-aaa",
-};
-const NOT_PLAIN = /[$|`[\]\n\\]/;
 const HEADING = /^(#{2,6})\s+(.+?)\s*\{\/\*\s*#([A-Za-z0-9-]+)\s*\*\/\}\s*$/;
 const FENCE = /^\s*(```|~~~)/;
 const CARD_HEADING = /^##\s+(\S+)\s*$/;
@@ -399,7 +385,6 @@ export default function flashcards(context: LoadContext): Plugin {
       for (const exam of SECTIONS) {
         const parts: FlashcardPart[] = [];
         const outlines: SectionOutline = {};
-        let sample: SampleCard | null = null;
         for (const item of version.sidebars[`${exam}Sidebar`] ?? []) {
           if (item.type !== "category") continue;
           const chapters: FlashcardChapter[] = [];
@@ -409,17 +394,10 @@ export default function flashcards(context: LoadContext): Plugin {
             chapters.push(found.chapter);
             outlines[found.chapter.uid] = found.outline;
             files.push([`chapters/${found.chapter.uid}.json`, found.cards]);
-            for (const [cardId, { front, back }] of Object.entries(found.cards)) {
-              if (cardKey(found.chapter.uid, cardId) !== SAMPLES[exam]) continue;
-              sample = { chapter: found.chapter.title, front, back };
-            }
           }
           if (chapters.length > 0) parts.push({ label: item.label as string, chapters });
         }
-        if (!sample || NOT_PLAIN.test(sample.front + sample.back)) {
-          errors.push(`the sample card "${SAMPLES[exam]}" is missing or not plain text (SAMPLES in plugins/flashcards.ts)`);
-        }
-        catalog.push({ id: exam, parts, sample });
+        catalog.push({ id: exam, parts });
         files.push([`outlines/${exam}.json`, outlines]);
       }
       files.push(["catalog.json", catalog]);

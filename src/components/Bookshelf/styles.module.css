@@ -96,7 +96,7 @@
 /* More room under the bear, which gives way when a name takes three lines, so
    that the bear moves down from it. */
 .front::after {
-  flex: 0 1 0.6em;
+  flex: 0 1 0.87em;
   content: "";
 }
 
@@ -137,13 +137,13 @@
 .code {
   margin-left: -0.03em;
   font-size: 1.74em;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 /* Short of the cover's right edge, so a name takes two lines. */
 .name {
   max-width: 67cqw;
-  margin: 0.55em 0 1.3em;
+  margin: 0.2em 0 1.3em;
   font-size: max(0.78em, 0.75rem);
   line-height: 1.3;
 }

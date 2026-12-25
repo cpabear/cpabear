@@ -1,4 +1,4 @@
-/* /flashcards: six small stacks of cards (sample.module.css), one for each
+/* /flashcards: six small stacks of cards (cards.module.css), one for each
    section, three to a row, two, then one. */
 
 .page {
@@ -40,12 +40,6 @@
 }
 
 .decks li {
-  margin: 0;
-}
-
-.decks li > div {
-  width: 100%;
-  height: 100%;
   margin: 0;
 }
 

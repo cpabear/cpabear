@@ -43,7 +43,7 @@
   line-height: 1.6;
 }
 
-/* The exam section's bear, from the home page. */
+/* The exam section's bear, from the page's own set. */
 .bear {
   flex: none;
   width: 7rem;
@@ -401,6 +401,7 @@
 }
 
 .start {
+  position: relative;
   min-width: 7rem;
   margin-left: 0.25rem;
   background: var(--cpab-link-accent);
@@ -424,23 +425,13 @@
   }
 }
 
-/* What a page shows in place of the bear goes under its title. */
-@media (max-width: 720px) {
-  .header[data-stacked] {
-    flex-direction: column;
-    gap: 0.25rem;
-    align-items: stretch;
-    margin-bottom: 1.75rem;
-  }
-}
-
 @media (max-width: 640px) {
   .bear {
     width: 5rem;
     height: 5rem;
   }
 
-  .header:not([data-stacked]) {
+  .header {
     gap: 1rem;
     align-items: flex-start;
     margin-bottom: 1.25rem;
@@ -502,5 +493,9 @@
   .go svg {
     transition: none;
     animation: none;
+  }
+
+  .beam {
+    display: none;
   }
 }

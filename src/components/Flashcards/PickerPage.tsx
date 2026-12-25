@@ -1,15 +1,15 @@
 import React, { useEffect, useMemo, useState } from "react";
-import clsx from "clsx";
 import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
 import useIsBrowser from "@docusaurus/useIsBrowser";
 import { useHistory, useLocation } from "@docusaurus/router";
-import { Shuffle } from "lucide-react";
+import { Layers, Shuffle } from "lucide-react";
 import type { FlashcardCatalog } from "@site/plugins/flashcards";
 import ChapterPicker, {
   Dock,
   PageHead,
   SectionTabs,
+  StartButton,
   pickerStyles as styles,
 } from "@site/src/components/ChapterPicker";
 import {
@@ -21,13 +21,12 @@ import {
 } from "@site/src/components/ChapterPicker/picks";
 import { examSection } from "@site/src/components/sections";
 import { newSeed } from "@site/src/components/shuffle";
-import SampleCard, { Hand } from "./SampleCard";
+import { Hand } from "./SectionCard";
 import { countCards, pickerUrl, studyUrl } from "./session";
 
 /**
  * /flashcards/<section>: what to study, from the index of the book
- * (src/components/ChapterPicker), with a card to turn over beside the title, so
- * it does not look like the practice pages, which share the index. The page's
+ * (src/components/ChapterPicker), which the practice pages share. The page's
  * address holds the chapters ticked, from one section or several, so they are
  * still there when the reader comes back.
  */
@@ -67,14 +66,11 @@ export default function PickerPage({
     >
       <main className={styles.page} data-pagefind-ignore="all">
         <PageHead
+          bears="flashcards"
           section={section.id}
           title={`${code} flashcards`}
           lead="The key ideas of every chapter, all free: a term or a short question on the front and its answer on the back. Study the whole section, a few chapters, or just one."
-        >
-          {section.sample ? (
-            <SampleCard key={section.id} section={section.id} card={section.sample} />
-          ) : null}
-        </PageHead>
+        />
         <SectionTabs
           current={section.id}
           picks={picks}
@@ -101,12 +97,12 @@ export default function PickerPage({
           onClear={() => history.replace(pickerUrl(section.id, ""))}
         >
           <Link to={studyUrl(deck, seed)} className={styles.button}>
-            <Shuffle size={15} aria-hidden />
+            <Shuffle size={16} aria-hidden />
             Shuffle
           </Link>
-          <Link to={studyUrl(deck, null)} className={clsx(styles.button, styles.start)}>
+          <StartButton to={chapters.length > 0 ? studyUrl(deck, null) : null} icon={Layers}>
             Study
-          </Link>
+          </StartButton>
         </Dock>
       </main>
     </Layout>

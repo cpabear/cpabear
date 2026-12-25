@@ -2,7 +2,8 @@ import React, { useEffect, useRef, type ReactNode } from "react";
 import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import useBaseUrl from "@docusaurus/useBaseUrl";
-import { ArrowRight, Check, Minus } from "lucide-react";
+import { ArrowRight, Check, Minus, X, type LucideIcon } from "lucide-react";
+import { BorderBeam } from "@site/src/components/magicui/border-beam";
 import SectionCode, { withCodes } from "@site/src/components/SectionCode";
 import { EXAM_SECTIONS, examSection } from "@site/src/components/sections";
 import { chaptersOf, number, type Chapter, type Pick, type Section } from "./picks";
@@ -15,29 +16,27 @@ import styles from "./styles.module.css";
 
 export { styles as pickerStyles };
 
-/** The page's title, beside the exam section's bear, or what the page shows in
- *  its place. */
+/** The page's title, beside the exam section's bear. */
 export function PageHead({
+  bears,
   section,
   title,
   lead,
-  children,
 }: {
+  /** The set of bears the page shows, a folder in static/img. */
+  bears: "practice" | "flashcards";
   section: string;
   title: string;
   lead?: ReactNode;
-  children?: ReactNode;
 }): React.JSX.Element {
-  const bear = useBaseUrl(`/img/home/sections/bear-${section}.webp`);
+  const bear = useBaseUrl(`/img/${bears}/bear-${section}.webp`);
   return (
-    <header className={styles.header} data-stacked={children ? "" : undefined}>
+    <header className={styles.header}>
       <div>
         <h1 className={styles.title}>{withCodes(title)}</h1>
         {lead ? <p className={styles.lead}>{lead}</p> : null}
       </div>
-      {children ?? (
-        <img key={section} className={styles.bear} src={bear} alt="" width={112} height={112} />
-      )}
+      <img key={section} className={styles.bear} src={bear} alt="" width={112} height={112} />
     </header>
   );
 }
@@ -218,9 +217,47 @@ export function Dock({
         ) : null}
       </p>
       <button type="button" className={clsx(styles.button, styles.clear)} onClick={onClear}>
+        <X size={16} aria-hidden />
         Clear
       </button>
       {children}
     </div>
+  );
+}
+
+/** The dock's main button, filled, with a light that moves around its edge. */
+export function StartButton({
+  to,
+  icon: Icon,
+  children,
+}: {
+  /** What it opens, or null while there is nothing to start. */
+  to: string | null;
+  icon: LucideIcon;
+  children: ReactNode;
+}): React.JSX.Element {
+  const className = clsx(styles.button, styles.start);
+  const label = (
+    <>
+      <Icon size={16} aria-hidden />
+      {children}
+    </>
+  );
+  return to === null ? (
+    <span className={className} aria-disabled="true">
+      {label}
+    </span>
+  ) : (
+    <Link to={to} className={className}>
+      {label}
+      <BorderBeam
+        className={styles.beam}
+        size={64}
+        duration={5}
+        borderWidth={2}
+        colorFrom="transparent"
+        colorTo="var(--cpab-highlight)"
+      />
+    </Link>
   );
 }
