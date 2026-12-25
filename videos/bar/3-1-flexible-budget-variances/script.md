@@ -168,7 +168,7 @@ table Sun Bear | Flexible | Actual
 - (total) @d Income | $100,000 | @d2 $62,000
 [right]
 answers
-- @x1 $18,000 unfavorable ;; Starts from the static budget
+- @x1 $18,000 unfavorable ;; Uses the static budget
 - @x2 $20,000 favorable ;; The sales volume variance
 - @x3 $33,000 unfavorable ;; Leaves out the fixed costs
 - @ok $38,000 unfavorable

@@ -94,7 +94,7 @@ tacct Warranty liability
 - @l left Paid | 12,000
 - @e right (total) Left | 18,000
 [right]
-table 2026 | Deducted
+table This year | Deducted
 - @k1 On the books | $30,000
 - @k2 On the return | 12,000
 - (total) @k3 Still to come | $18,000
@@ -102,7 +102,7 @@ table 2026 | Deducted
 text @dta So the books record a **deferred tax asset**
 ```
 
-A temporary difference can also go the other way. Grizzly sells its products with a warranty. [r] It expects $30,000 of repairs on this year's sales, [k1] so the books take the whole expense now. But the return waits until the money is paid. [l] Grizzly paid for $12,000 of repairs, [k2] so that's all it can deduct. [e] The other $18,000 is still sitting in the account. [k3] The return will take it later, so it's temporary. But this year, taxable income is higher than the books. Grizzly pays the tax first, and gets the benefit later. [dta] That's a deferred tax asset. Bad debts work the same way. The books estimate them, and the return waits until an account is written off.
+A temporary difference can also go the other way. Say that Grizzly sold its products with a warranty. [r] It expects $30,000 of repairs on this year's sales, [k1] so the books take the whole expense now. But the return waits until the money is paid. [l] Grizzly paid for $12,000 of repairs, [k2] so that's all it can deduct. [e] The other $18,000 is still sitting in the account. [k3] The return will take it later, so it's temporary. But this year, taxable income is higher than the books. Grizzly pays the tax first, and gets the benefit later. [dta] That's a deferred tax asset. Bad debts work the same way. The books estimate them, and the return waits until an account is written off.
 
 ## Sort four more (try)
 
@@ -118,7 +118,7 @@ list numbers
 countdown
 ```
 
-Here are four more for Grizzly. [a] Money that it spent on lobbying. [b] Lunches with its customers. [c] Life insurance that it collected when an officer died. [d] And rent from a tenant, who paid a year early. For each one, ask if both sides will ever count it. [stop] Stop the video here, and work it out. [pause 8]
+Here are four more that Grizzly could have. [a] Money that it spent on lobbying. [b] Lunches with its customers. [c] Life insurance that it collected when an officer died. [d] And rent from a tenant, who paid a year early. For each one, ask if both sides will ever count it. [stop] Stop the video here, and work it out. [pause 8]
 
 ## Which kind, and which way (ways)
 

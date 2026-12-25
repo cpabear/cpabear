@@ -34,7 +34,7 @@ list tight
 text @yes If the answer is yes, ==@yes it is income==
 ```
 
-Start with a real case. In the 1940s, a company called Glenshaw Glass sued a firm that made glass machinery, for fraud, and for breaking the antitrust laws. [paid] They settled for about $800,000. [pun] Glenshaw left about $325,000 of that off its tax return. That part was punitive damages, so it was a windfall, and nobody had earned it. In 1955, the case got to the Supreme Court. And the Court asked three things, more or less. [t1] Is the company richer? [t2] Has that really happened? [t3] And can it use the money however it likes? [yes] If so, it's income. It doesn't have to be pay, and it doesn't have to be profit. So if something makes you richer, it's taxed, unless you can point to a rule that lets it out.
+Start with a real case. In the 1940s, a company called Glenshaw Glass sued a firm that made glass machinery, for fraud, and for breaking the antitrust laws. [paid] They settled for about $800,000. [pun] Glenshaw left about $325,000 of that off its tax return. That part was punitive damages, and Glenshaw said that a windfall like that isn't income. In 1955, the case got to the Supreme Court. And the Court asked three things, more or less. [t1] Is the company richer? [t2] Has that really happened? [t3] And can it use the money however it likes? [yes] It was yes each time, so it was income. It doesn't have to be pay, and it doesn't have to be profit. So if something makes you richer, it's taxed, unless you can point to a rule that lets it out.
 
 ## Split the check (split)
 
@@ -48,7 +48,7 @@ table @c If she sued over something else | Taxed?
 - @d Back pay, or lost profits | @d1 Yes
 ```
 
-So is there a rule for Nora? There's one for part of it. [all] [inj] Money for a physical injury isn't taxed. It makes up for what she lost. So the $180,000 is out. [pun] The punitive part doesn't make up for anything. It's there to punish somebody else. So it's always taxed, even when the case is about an injury. Now change the case. [c] Say her old boss had harassed her, and she got money for the distress. That's real, but nobody hurt her body. [c1] So it's taxed. [d] [d1] And if a lawsuit gets you your back pay, or your lost profits, that's taxed, because the pay would've been, too. So don't ask what kind of lawsuit it is. Ask what each part of the money is for.
+So is there a rule for Nora? There's one for part of it. [all] [inj] Money for a physical injury isn't taxed. It makes up for what she lost, and that includes any pay that she missed while her leg healed. So the $180,000 is out. [pun] The punitive part doesn't make up for anything. It's there to punish somebody else. So it's always taxed, even when the case is about an injury. Now change the case. [c] Say her old boss had harassed her, and she got money for the distress. That's real, but nobody hurt her body. [c1] So it's taxed. [d] [d1] And if nobody's hurt, and a lawsuit gets you your back pay, or your lost profits, that's taxed, because the pay would've been, too. So don't ask what kind of lawsuit it is. Ask what each part of the money is for.
 
 ## The rest of her year (gifts)
 
@@ -65,7 +65,7 @@ buckets
   - @i3 A bicycle she won, worth $1,500
 ```
 
-And people were kind to Nora that year. [out] [o1] Her grandmother gave her $20,000. A gift is out, and so is an inheritance. [in] [i1] But she put it in the bank, and it earned $400. The gift is out, and what it earns is in. [o2] Her father had died, and his life insurance paid her $100,000. That's out, too. If they'd paid it to her over a few years, with interest, she'd owe tax on the interest. [i2] At work, she got a gift card for $100. It came with a bow on it, but a gift from your employer is pay. Cash, and cards that work like cash, are always in. [o3] The ham was out, because it's small, and it's not worth keeping track of. [i3] And she won a new bicycle in a raffle. A prize is in, at what it's worth, so that's $1,500.
+And people were kind to Nora that year. [out] [o1] Her grandmother gave her $20,000. A gift is out, and so is an inheritance. [in] [i1] But she put it in the bank, and it earned $400. The gift is out, and what it earns is in. [o2] Her father had died, and his life insurance paid her $100,000. That's out, too. If they'd paid it to her over a few years, with interest, she'd owe tax on the interest. [i2] At work, she got a gift card for $100. It came with a bow on it, but a gift from your employer is pay. Cash, and cards that work like cash, are always in. [o3] The ham was out, because it's small, and it's not worth keeping track of. [i3] And she won a new bicycle in a contest. A prize is in, at what it's worth, so that's $1,500.
 
 ## A debt that goes away (debt)
 
@@ -87,9 +87,9 @@ table The canceled debt | Out?
 - @a Canceled in bankruptcy | @a1 All of it
 - @b She owes more than she owns | @b1 Up to that difference
 - @c Student loan, after death or total disability | @c1 Yes
-- @d Student loan, for most other reasons | @d1 Not since 2025
+- @d Student loan, for most other reasons | @d1 Not after 2025
 - @e A home mortgage | @e1 Only if arranged before 2026
-text @cost It is not free. It can cut her losses, or the ==@cut basis== of what she owns
+text @cost It is not free: she gives up past losses, or ==@cut basis== in what she owns
 ```
 
 [a] The first is bankruptcy. If a bankruptcy court wipes out the debt, [a1] none of it is income. [b] The second is when she's insolvent, which means that she owes more than she owns. [b1] Then it's out, but only up to the difference. [c] A student loan is out if it's canceled because the person died, or became totally and permanently disabled. [c1] That one's permanent. [d] [d1] But the wider break, for most other student loans, ended after 2025. [e] And so did the one for the mortgage on your own home, [e1] unless it was all agreed in writing before 2026. Those two dates are new, so expect to see them. [cost] And none of this is completely free. If the debt's out, she has to give something up, like some of her past losses, [cut] or the basis of what she owns.

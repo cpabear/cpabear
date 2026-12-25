@@ -105,7 +105,7 @@ You don't need a chart for this. It takes two steps. [j1] July had 900 hours, [j
 [left 44]
 image freezer-door 4:3 ;; A worker in an ice cream plant finds a freezer door propped open by a crate, with fog and frost spilling out over the floor
 [right]
-table January and | July | September
+table January paired with | July | September
 - @hh Hours | 900 | 700
 - @bb Bill | $3,700 | $4,300
 - @rate Rate per hour | $3 | $6

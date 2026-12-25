@@ -6,20 +6,20 @@ bear: pie
 question: MCQ-BAR-00272
 ---
 
-## Borrow at 8%, earn 9% (hook)
+## Borrow at 8%, earn 8.5% (hook)
 
 ```screen
-# Borrow at 8%, earn 9%: good idea?
+# Borrow at 8%, earn 8.5%: good idea?
 [left 50]
 image greenhouse 4:3 ;; A company owner standing in an empty field with rolled-up plans under one arm, picturing a large new greenhouse where a few stakes and string mark the ground
 [right]
 table Grizzly's new greenhouse | Rate
-- @earn What it should earn | 9%
-- @bank What new bonds cost | 8%
-- @q (total) Left over | @q2! 1%?
+- @earn What it should earn | 8.5%
+- @bank What lenders want | 8.0%
+- (total) @q Left over | @q2! 0.5%?
 ```
 
-Grizzly Inc. grows vegetables, and it wants to build a new greenhouse. [earn] The greenhouse should earn 9% a year, after taxes. [bank] If Grizzly sells bonds to pay for it, lenders want 8%. So that's an easy yes, isn't it? Earn 9, pay 8, [q] and [q2] keep the difference. But it's a no. Grizzly would be worse off with that greenhouse than without it. [title] In this video, we'll find out what Grizzly's money really costs, and you'll see who else has to be paid.
+Grizzly Inc. grows vegetables, and it wants to build a new greenhouse. [earn] The greenhouse should earn 8.5% a year, after taxes. [bank] If Grizzly sells bonds to pay for it, lenders want 8%. So that's an easy yes, isn't it? Earn 8.5, pay 8, [q] and [q2] keep the difference. But it's a no. Grizzly would be worse off with that greenhouse than without it. [title] In this video, we'll find out what Grizzly's money really costs, and you'll see who else has to be paid.
 
 ## Whose money is it? (stack)
 
@@ -27,22 +27,22 @@ Grizzly Inc. grows vegetables, and it wants to build a new greenhouse. [earn] Th
 # Three groups paid for the company
 stack max=10 Grizzly Inc., at market value: $10,000,000
 - @d gray 4 $4,000,000 ;; Bonds
-- @p gray 1 $1,000,000 ;; Preferred
-- @c gray 5 $5,000,000 ;; Common stock
+- @p gray 2 $2,000,000 ;; Preferred stock
+- @c gray 4 $4,000,000 ;; Common stock
 [left 50]
-note @ask Each group wants a return ;; And each wants a different one
+note @ask Each group wants a return ;; @safe The later it gets paid, the more it wants
 [right]
-note @wacc The average is the target ;; A new project has to beat it
+note @wacc The average is the target ;; @beat A new project has to beat it
 ```
 
-In FAR, you found the interest on one bond. Here, the question is bigger. What does all of a company's money cost? Let's see where Grizzly got its money. [d] $4 million of it came from people who own its bonds. [p] Another million came from preferred stockholders. [c] And $5 million belongs to the common stockholders. [ask] They all want something for it, and they don't all want the same thing. A bondholder gets paid first, so that's the safest seat. The common stockholders get whatever's left, so they want the most. [wacc] The average of the three, weighted by size, is called the weighted average cost of capital, or {WACC|whack}. If a project can't beat it, somebody doesn't get what they came for. So let's price them, one group at a time.
+In FAR, you found the interest on one bond. Here, the question is bigger. What does all of a company's money cost? Let's see where Grizzly got its money. [d] $4 million of it came from people who own its bonds. [p] $2 million came from preferred stockholders. [c] And $4 million belongs to the common stockholders. [ask] They all want something for it, and they don't all want the same thing. [safe] A bondholder gets paid first, so that's the safest seat. The common stockholders get whatever's left, so they want the most. [wacc] The average of the three, weighted by size, is called the weighted average cost of capital, or {WACC|whack}. [beat] If a project can't beat it, somebody doesn't get what they came for. So let's price them, one group at a time.
 
 ## Bonds: the tax helps (debt)
 
 ```screen
 # Bonds cost 6%, because interest is deductible
 table Grizzly's bonds | Rate
-- @old Printed on them years ago | ~~@oldx 10%~~
+- @old ~~@oldx Printed on them years ago~~ | ~~@oldx 10%~~
 - @now What lenders want today | 8%
 stack @cut max=8 What lenders want: 8%
 - @net green 6 6% ;; Cost to Grizzly
@@ -95,51 +95,48 @@ The other way uses dividends. You'll know it's this one when the question gives 
 ## Blend them (blend)
 
 ```screen
-# The average comes to 9.2%
-svg h=560
+# The average comes to 8.8%
+svg h=600
 <g data-at="b1" data-fx="fade"><rect x="100" y="290" width="397" height="180" fill="var(--track)" /><rect x="100" y="290" width="397" height="5" fill="var(--quiet)" /></g>
-<g data-at="b2" data-fx="fade"><rect x="500" y="230" width="97" height="240" fill="var(--track)" /><rect x="500" y="230" width="97" height="5" fill="var(--quiet)" /></g>
-<g data-at="b3" data-fx="fade"><rect x="600" y="110" width="500" height="360" fill="var(--track)" /><rect x="600" y="110" width="500" height="5" fill="var(--quiet)" /></g>
+<g data-at="b2" data-fx="fade"><rect x="500" y="230" width="197" height="240" fill="var(--track)" /><rect x="500" y="230" width="197" height="5" fill="var(--quiet)" /></g>
+<g data-at="b3" data-fx="fade"><rect x="700" y="110" width="400" height="360" fill="var(--track)" /><rect x="700" y="110" width="400" height="5" fill="var(--quiet)" /></g>
 <path d="M86 472H1114" stroke="var(--text)" stroke-width="3" />
-<path data-at="avg" data-fx="draw" d="M100 194H1100" stroke="var(--green)" stroke-width="6" pathLength="1000" stroke-dasharray="1000" />
-<text data-at="b1" data-fx="fade" x="298" y="268" text-anchor="middle">6%</text>
-<text data-at="b2" data-fx="fade" x="548" y="168" text-anchor="middle">8%</text>
-<text data-at="b3" data-fx="fade" x="850" y="86" text-anchor="middle">12%</text>
-<g data-at="b1" data-fx="fade"><text x="298" y="526" text-anchor="middle">Bonds, 40%</text></g>
-<g data-at="b2" data-fx="fade"><text x="548" y="526" text-anchor="middle" class="ax">10%</text></g>
-<g data-at="b3" data-fx="fade"><text x="850" y="526" text-anchor="middle">Common, 50%</text></g>
-<g data-at="avg+0.8" data-fx="fade"><text x="1150" y="190" font-weight="500">9.2%</text><text x="1150" y="236" class="ax">The weighted average</text></g>
+<path data-at="avg" data-fx="draw" d="M100 206H1100" stroke="var(--green)" stroke-width="6" pathLength="1000" stroke-dasharray="1000" />
+<g data-at="b1" data-fx="fade"><text x="298" y="384" text-anchor="middle">6%</text><text x="298" y="526" text-anchor="middle">Bonds</text><text x="298" y="572" text-anchor="middle" class="ax">40% of the money</text></g>
+<g data-at="b2" data-fx="fade"><text x="598" y="384" text-anchor="middle">8%</text><text x="598" y="526" text-anchor="middle">Preferred</text><text x="598" y="572" text-anchor="middle" class="ax">20%</text></g>
+<g data-at="b3" data-fx="fade"><text x="900" y="384" text-anchor="middle">12%</text><text x="900" y="526" text-anchor="middle">Common</text><text x="900" y="572" text-anchor="middle" class="ax">40%</text></g>
+<g data-at="avg+0.8" data-fx="fade"><text x="1150" y="202" font-weight="500">8.8%</text><text x="1150" y="248" class="ax">The weighted average</text></g>
 --- @tab
-# 9% is not enough
+# 8.5% is not enough
 table Grizzly's capital | Weight | Cost | Weight × cost
 - @t1 Bonds | 40% | 6% | 2.4%
-- @t2 Preferred stock | 10% | 8% | 0.8%
-- @t3 Common stock | 50% | 12% | 6.0%
-- (total) @t4 Weighted average cost of capital | 100% | | 9.2%
+- @t2 Preferred stock | 20% | 8% | 1.6%
+- @t3 Common stock | 40% | 12% | 4.8%
+- (total) @t4 Weighted average cost of capital | 100% | | 8.8%
 [left 50]
-note @no The greenhouse earns 9% ;; So Grizzly should not build it
+note @no The greenhouse earns 8.5% ;; @noo Grizzly should not build it
 [right]
-note @risk For projects like its own business ;; More risk needs a higher rate
+note @risk Only for projects like its own ;; More risk needs a higher rate
 ```
 
-Now we can blend them. The width of each block is how much of the money came from that group, and the height is what it costs. [b1] Bonds are 40% of the money, at 6%. [b2] The thin one in the middle is preferred stock, 10% of the money, at 8. [b3] And common stock is half of it, at 12. [avg] Level all of that out, and you get 9.2%. [tab] Here's the same thing in numbers. Multiply each weight by its cost. [t1] The bonds add 2.4%, [t2] the preferred adds 0.8, [t3] and the common stock adds 6. [t4] So {WACC|whack} is 9.2%. [no] And now you know why the greenhouse is a no. It earns 9%. That's more than enough for the bank, and not enough for everybody. [risk] One caution, though. This rate is for projects that are about as risky as the rest of Grizzly. If it wanted to open a casino, 9.2% would be too low.
+Now we can blend them. The width of each block is how much of the money came from that group, and the height is what it costs. [b1] Bonds are 40% of the money, at 6%. [b2] Preferred stock is 20%, at 8. [b3] And common stock is the other 40%, at 12. [avg] Level all of that out, and you get 8.8%. [tab] Here's the same thing in numbers. Multiply each weight by its cost. [t1] The bonds add 2.4%, [t2] the preferred adds 1.6, [t3] and the common stock adds 4.8. [t4] So {WACC|whack} is 8.8%. [no] And now you know why the greenhouse is a no. It earns 8.5%. [noo] That's enough for the lenders, and not enough for everybody. [risk] One caution, though. This rate is for projects that are about as risky as the rest of Grizzly. If it wanted to open an amusement park, 8.8% would be too low.
 
 ## Which weights? (book)
 
 ```screen
 # Book values would have said yes
-stack max=100 Market value: 9.2%
+stack max=100 At market value, the average is 8.8%
 - @m gray 40 40% ;; Bonds
-- @m gray 10 10%
-- @m gray 50 50% ;; Common stock
-stack max=100 Book value: 7.8%
-- @k gray 58.3 58% ;; Bonds
-- @k gray 16.7 17%
-- @k gray 25 25% ;; Common stock
-note @use Use market values ;; Unless the question tells you to use book values
+- @m gray 20 20% ;; Preferred
+- @m gray 40 40% ;; Common
+stack max=100 At book value, the average is 8.3%
+- @k gray 45 45% ;; Bonds
+- @k gray 25 25% ;; Preferred
+- @k2 green 30 30% ;; Common
+note @use Use market values ;; @unl Unless the question tells you to use book values
 ```
 
-There's one more place to slip. [m] We used market values. What if somebody takes the weights from the balance sheet instead? [k] There, Grizzly's common stock is only $1.5 million out of $6 million, because the books remember what the owners put in years ago. So the most expensive money shrinks to 25%, and the average drops to 7.8%. At 7.8%, the greenhouse looks great. Grizzly would build it, and it would lose value. [use] So use market values, because that's the money that people have at stake today. The one exception is when a question tells you to use book values.
+There's one more place to slip. [m] We used market values. What if somebody takes the weights from the balance sheet instead? [k] There, the common stock is [k2] a smaller share, because the books remember what the owners put in years ago, and not what their stock is worth now. So the most expensive money counts for less, and the average drops to 8.3%. At 8.3%, the greenhouse looks fine. Grizzly would build it, and it would lose value. [use] So use market values, because that's the money that people have at stake today. [unl] The one exception is when a question tells you to use book values.
 
 ## You blend one (try)
 

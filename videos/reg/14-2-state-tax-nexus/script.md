@@ -16,7 +16,7 @@ table Wrigley, in Wisconsin |
 - @w1 Land or buildings there | None
 - @w2 Where orders were approved | Chicago
 - (hl@w3+0.5) @w3 Old gum on the shelf | Replaced
-text @w4 1992: the Court says that Wisconsin can tax it
+text @w4 1992: Wisconsin can tax its income
 ```
 
 In the 1970s, Wrigley, the gum company, had salespeople in Wisconsin. They went from store to store, and asked for orders. [w1] The company didn't own or lease any land or buildings there. [w2] The orders went to Chicago to be approved, and the gum was shipped from outside the state. [w3] But while they were in a store, the salespeople did one more thing. If the gum on the shelf was stale, they replaced it, for free. Wisconsin wanted to tax the company's income, [w4] and in 1992, the Supreme Court said that it could. The gum was one of the reasons. [title] In this video, you'll see why a pack of old gum could do that, and how to tell when a state can tax a business from somewhere else.

@@ -3,6 +3,7 @@ number: 11.5
 title: The dividends-received // deduction
 subtitle: Three rates, one limit, and the loss that turns the limit off
 bear: pie
+links: C Corporation: the chapter, its practice questions, and a simulation
 ---
 
 ## $100 that shrinks on the way up (hook)
@@ -133,7 +134,7 @@ timeline 0..90 pad=90
 text @need It needs **more than 45 days** in that window
 ```
 
-Some dividends don't qualify at all. The idea is to stop a second tax, so somebody has to have paid the first one. [n1] A real estate investment trust gets to deduct the dividends that it pays, so it hasn't. [n2] A corporation that's exempt from tax never paid any. [n3] And a mutual fund that owns bonds is only passing on interest. A fund that owns stocks can qualify, for the part that came from good dividends. [hold] There's a waiting rule, too. Kodiak can't buy a stock just before the dividend, collect it, and sell the next week. [x] Find the ex-dividend date. If you buy on that date, or later, you don't get the dividend. [w] Now take the 91 days around it. [need] Kodiak needs more than 45 of those days. [h] If it holds the stock for two weeks, the whole dividend is taxed.
+Some dividends don't qualify at all. The idea is to stop a second tax, so somebody has to have paid the first one. [n1] A real estate investment trust gets to deduct the dividends that it pays, so it hasn't. [n2] A corporation that's exempt from tax never paid any. [n3] And a mutual fund that owns bonds is only passing on interest. A fund that owns stocks can qualify, for the part that came from good dividends. [hold] There's a waiting rule, too. Kodiak can't buy a stock just before the dividend, collect it, sell the next week, and still take the deduction. [x] Find the ex-dividend date. If you buy on that date, or later, you don't get the dividend. [w] Now take the 91 days around it. [need] Kodiak needs more than 45 of those days. [h] If it holds the stock for two weeks, the whole dividend is taxed.
 
 ## In this order (recap)
 
@@ -142,7 +143,7 @@ Some dividends don't qualify at all. The idea is to stop a second tax, so somebo
 recap
 - @r1 Does the dividend qualify? | @r1b Domestic, taxed once, held long enough
 - @r2 Find the rate | @r2b 50%, 65%, or 100%
-- @r3 Take the full deduction | @r3b Is there a loss?
+- @r3 Try the full deduction | @r3b Is there a loss?
 - @r4 If there is a loss | @r4b Keep the full deduction
 - @r5 If there is not | @r5b Take the smaller one
 ```

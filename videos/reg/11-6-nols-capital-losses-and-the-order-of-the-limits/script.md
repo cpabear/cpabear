@@ -2,7 +2,8 @@
 number: 11.6
 title: NOLs, capital losses, // and the order of the limits
 subtitle: One return, four steps, and the old loss used twice
-bear: lantern
+bear: hourglass
+links: C Corporation: the chapter, its practice questions, and a simulation
 strip: Income | Gift | Dividends | Old loss
 ---
 
@@ -19,7 +20,7 @@ table Kodiak's losses |
 text @c! Only ==@c+0.5 the old one==
 ```
 
-Kodiak Inc. has two losses. [a] This year, in 2026, it lost $25,000 on some stock. [b] And it still has $140,000 left from a bad year in 2024. Only one of them is going to lower its taxable income this year. Would you guess the new one? [c] It's the old one. The new one doesn't count for anything yet. [title] In this video, you'll see where each kind of loss can go. Then we'll put them on one return, with a gift and some dividends, and take every limit in the right order.
+Kodiak Inc. has two losses. [a] This year, in 2026, it came out $25,000 behind on its stocks. [b] And it still has $140,000 left from a bad year in 2024. Only one of them is going to lower its taxable income this year. Would you guess the new one? [c] It's the old one. The new one doesn't count for anything yet. [title] In this video, you'll see where each kind of loss can go. Then we'll put them on one return, with a gift and some dividends, and take every limit in the right order.
 
 ## The loss on stock (stock)
 
@@ -33,7 +34,7 @@ timeline 2023..2031 pad=110
 - @t0 2026 2026 ;; The loss
 - @t2 2031 2031 ;; The last year
 - @bk span gray 2023..2026 Back 3 years
-- @fw span green 2026..2031 Then forward 5 years
+- @fw span gray 2026..2031 Then forward 5 years
 ```
 
 Start with the stock. [l] Kodiak had $35,000 of losses on stock this year, [u] and $10,000 of gains. A corporation can use a capital loss only against capital gains. So $10,000 of it is used up, [n] and the other $25,000 can't touch the income from the business. An individual would get to deduct $3,000. A corporation gets nothing. [t0] So where does it go? [bk] First, it goes back three years, [t1] to the oldest one, against any capital gains there. Kodiak can't choose to skip that. [fw] Then it goes forward for five years, [t2] until it runs out. And wherever it goes, it's always a short-term loss.
@@ -46,8 +47,8 @@ stack @y max=300000 Income in 2025: $200,000
 - @y1 green 160000 $160,000 ;; Erased
 - @y2 gray 40000 $40,000 ;; Still taxed
 stack @x max=300000 The loss from 2024: $300,000
-- @x1 gray 160000 $160,000 ;; Used in 2025
-- @x2 green 140000 $140,000 ;; Left for 2026
+- @x1 green 160000 $160,000 ;; Used in 2025
+- @x2 gray 140000 $140,000 ;; Left for 2026
 --- @old
 # The year of the loss sets the rule
 table A loss from | Before 2018 | After 2017

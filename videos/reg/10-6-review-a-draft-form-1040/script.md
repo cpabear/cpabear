@@ -166,7 +166,7 @@ This one is the best part of the simulation. Ferelith sold 400 shares of her emp
 
 ```screen
 strip 4
-# Part 2 starts with adjusted gross income
+# Part 2: the adjustments, and then AGI
 table tight | Draft | Corrected
 - @w Wages | 91,500 | @w+0.2! 84,300
 - @i Taxable interest | 1,470 | @i+0.2! 1,780
@@ -196,7 +196,7 @@ strip 5
 stack max=11900 State and local taxes she paid in 2026
 - @s1 gray 4900 $4,900 ;; Withheld, box 17
 - @s2 gray 1200 $1,200 ;; April
-- @s3 green 5800 $5,800 ;; Real estate tax
+- @s3 gray 5800 $5,800 ;; Real estate tax
 table | Draft | Corrected
 - @s The limit | 10,000 | @lim! 40,400
 - (hl@sta+0.6) @st Her deduction | 10,000 | @sta! 11,900
@@ -212,7 +212,7 @@ eq @fl $2,300 - 0.5% of $90,400 | **= $1,848 to charity**
 small @med Medical bills of $1,900 are under 7.5% of AGI, or $6,780
 ```
 
-Now you can do the deductions. [s] For state and local taxes, the draft stopped at $10,000. That's an old limit. [lim] The tax guide in the notes says that it's $40,400 for 2026. So add up what she paid. [s1] There's $4,900 from box 17 of the W-2. [s2] There's $1,200 that she sent the state in April. It was for 2025, but she paid it in 2026, so it counts now. [s3] And there's $5,800 of real estate tax. [st] [sta] That's $11,900. [sched] [m] The mortgage interest [m2] is fine. [c] And here's why AGI had to come first. For gifts to charity, only the part over 0.5% of AGI counts. [fl] On $90,400, that's $452, [c2] so she gets $1,848. If you use the draft AGI, you get the wrong answer. [med] What about her medical bills? She'd need more than 7.5% of AGI, and that's $6,780. She has $1,900, so leave them out. [t] The total [t2] is $23,168. That's more than the standard deduction of $16,100, so she itemizes.
+Now you can do the deductions. [s] For state and local taxes, the draft stopped at $10,000. That's an old limit. [lim] The tax guide in the notes says that it's $40,400 for 2026, and it only shrinks at a much higher income than hers. So add up what she paid. [s1] There's $4,900 from box 17 of the W-2. [s2] There's $1,200 that she sent the state in April. It was for 2025, but she paid it in 2026, so it counts now. [s3] And there's $5,800 of real estate tax. [st] [sta] That's $11,900. [sched] [m] The mortgage interest [m2] is fine. [c] And here's why AGI had to come first. For gifts to charity, only the part over 0.5% of AGI counts. [fl] On $90,400, that's $452, [c2] so she gets $1,848. If you use the draft AGI, you get the wrong answer. [med] What about her medical bills? She'd need more than 7.5% of AGI, and that's $6,780. She has $1,900, so leave them out. [t] The total [t2] is $23,168. That's more than the standard deduction of $16,100, so she itemizes.
 
 ## The last line (taxable)
 
@@ -225,7 +225,7 @@ columns h=370 $
 eq @e 15, Taxable income: $90,400 - $23,168 | **= $67,232**
 ```
 
-One more line. [e] Take $23,168 from $90,400, and her taxable income is $67,232. [d] The draft said $81,440. [c] So Ferelith was about to pay tax on $14,208 that she didn't have to. And notice which way the mistakes went. Four lines of income were wrong, and one of them was too low. Two deductions were wrong, one each way. You wouldn't find that by looking at the total and asking if it feels high.
+One more line. [e] Take $23,168 from $90,400, and her taxable income is $67,232. [d] The draft said $81,440. [c] So Ferelith was about to pay tax on $14,208 that she didn't have to. And notice which way the mistakes went. Four lines of income were wrong, and one of them was too low. Two itemized deductions were wrong, one each way. You wouldn't find that by looking at the total and asking if it feels high.
 
 ## What to look for next time (recap)
 
@@ -233,7 +233,7 @@ One more line. [e] Take $23,168 from $90,400, and her taxable income is $67,232.
 # Each form has its own trap
 recap
 - @r1 Form W-2 | @r1b Use box 1, and add nothing
-- @r2 Form 1099-INT | @r2b Box 1, with no penalty
+- @r2 Form 1099-INT | @r2b All of box 1, not the net
 - @r3 Form 1099-DIV | @r3b Box 3 lowers the basis
 - @r4 Form 1099-B | @r4b The broker may not know the basis
 - @r5 Schedule A | @r5b Fix AGI first, then the floors

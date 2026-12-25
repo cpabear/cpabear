@@ -3,6 +3,7 @@ number: 11.8
 title: The corporation's tax, // credits, and payments
 subtitle: From one flat rate to the check in April
 bear: calculator
+links: C Corporation: the chapter, its practice questions, and a simulation
 ---
 
 ## Same tax, same payments, one penalty (hook)
@@ -72,7 +73,7 @@ Next, the research credit. Most corporations use a shortcut that needs only four
 ## How much of the credit fits (limit)
 
 ```screen
-# Business credits cannot erase the whole tax
+# Business credits have a limit, too
 table Grizzly | Amount
 - @a Tax after the foreign credit | $189,000
 - @b 25% of the part over $25,000 | (41,000)

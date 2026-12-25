@@ -57,10 +57,10 @@ table A public company | Covered
 - @w1 The CEO and the CFO | Yes
 - @w2 The three other highest-paid officers | Yes
 - @w3 Anyone covered in a year after 2016 | Yes, for good
-- @w4 The next five highest-paid employees | After 2026
+- @w4 The next five highest-paid employees ;; Expected on the exam from July 1, 2027 | After 2026
 ```
 
-[a] Polar's CEO got $1.5 million. A public company can deduct only the first million that it pays to certain people. [b] So a million comes off, [c] and the other $500,000 never does. Not this year, and not later. [who] So who are these people? [w1] The chief executive and the chief financial officer, [w2] and the three other officers who are paid the most. [w3] And once you're on the list, you never get off it. If Polar's old CEO retires and still gets paid, that pay has the same ceiling. [w4] For years after 2026, five more people join the list, the next highest-paid employees. The rule is only for public companies. But at any company, pay has to be reasonable for the work. If an owner takes a huge salary, the part that's too high is treated as a dividend, and a corporation can't deduct a dividend.
+[a] Polar's CEO got $1.5 million. A public company can deduct only the first million that it pays to certain people. [b] So a million comes off, [c] and the other $500,000 never does. Not this year, and not later. [who] So who are these people? [w1] The chief executive and the chief financial officer, [w2] and the three other officers who are paid the most. [w3] And once you're on the list, you never get off it. If Polar's old CEO retires and still gets paid, that pay has the same ceiling. [w4] For tax years that start after 2026, the ceiling also covers the next five highest-paid employees. That's new, so don't expect the exam to ask about it before July 1, 2027. The whole rule is only for public companies. But at any company, pay has to be reasonable for the work. If an owner takes a huge salary, the part that's too high is treated as a dividend, and a corporation can't deduct a dividend.
 
 ## When a bonus counts (bonus)
 
@@ -71,7 +71,7 @@ timeline 0..140 pad=150
 - @m 94 March 15 ;; The last day to pay
 - @sp span green 20..94 Deducted for 2026
 - @late span gray 94..140 Deducted for 2027
-text @own If a cash-method owner of ==@own+3 more than half== the stock gets it, wait until they report it
+text @own If a cash-method owner of **more than half** the stock gets it, wait until they report it
 ```
 
 There's a question of when, too. [y] Say that Polar's books show a bonus on December 31, but the money goes out later. Polar can still deduct it for 2026, [sp] if it pays within two and a half months. [m] For a calendar year, that's March 15. [late] If it pays any later than that, the deduction waits for the year when it pays. [own] And if the bonus is for somebody who owns more than half of the stock, and uses the cash method, March 15 doesn't help. The corporation waits until that person has the income.
@@ -84,7 +84,7 @@ There's a question of when, too. [y] Say that Polar's books show a bonus on Dece
 tacct Allowance
 - @o right Start | 60,000
 - @x right Expense | 80,000
-- (hl@only) @w left Losses | 50,000
+- (hl@only) @w left Write-offs | 50,000
 - @e right (total) End | 90,000
 [right]
 table Bad debts | Amount
@@ -155,14 +155,14 @@ countdown
 --- @go
 # The old interest gets in line, too
 table Polar, 2027 | Amount
-- @g1 Interest to deduct, old and new | $720,000
 - @g2 Interest it earned | $20,000
 - @g3 30% of $2,100,000 | 630,000
 - (total) @g4 The limit | $650,000
+- @g1 Interest to deduct, old and new | $720,000
 - @g5 Carried to 2028 | $70,000
 ```
 
-Now you do the next year. [a] In 2027, Polar pays $620,000 of interest. [b] It has the $100,000 from last year. [c] This time, it also earned $20,000 of interest, [d] and its income for the limit is $2.1 million. How much can it deduct, and how much carries over? [stop] Stop the video here, and work it out. [pause 8] [go] First, put the old interest and the new interest together. [g1] That's $720,000. Now the limit. [g2] Start with the interest that it earned, $20,000. [g3] Then add 30% of its income, $630,000. [g4] So it can deduct $650,000. [g5] And $70,000 waits for 2028. If you left out the old $100,000, that's the mistake the exam is hoping for.
+Now you do the next year. [a] In 2027, Polar pays $620,000 of interest. [b] It has the $100,000 from last year. [c] This time, it also earned $20,000 of interest, [d] and its income for the limit is $2.1 million. How much can it deduct, and how much carries over? [stop] Stop the video here, and work it out. [pause 8] [go] Find the limit first. [g2] Start with the interest that it earned, $20,000. [g3] Then add 30% of its income, $630,000. [g4] So there's room for $650,000. Now put the old interest and the new interest together. [g1] That's $720,000. Polar deducts $650,000 of it, [g5] and the other $70,000 waits for 2028. If you left out the old $100,000, that's the mistake the exam is hoping for.
 
 ## On one screen (recap)
 

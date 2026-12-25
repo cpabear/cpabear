@@ -58,13 +58,13 @@ table @s
 ```screen
 # Most of what happens next is not taxed
 table What happens | Is it taxed?
-- @a Each coin goes up to $500 | @a1 No
+- @a Each coin goes up to $400 | @a1 No
 - @b She moves them to a wallet of her own | @b1 No
 - @c She buys more coins with dollars | @c1 No
 - (hl@d1) @d She gets a reward: 1 coin, worth $400 | @d1 Income: $400
 ```
 
-Then the coins go up. [a] By the next year, each one is worth $500. [a1] She hasn't sold anything, so there's nothing to tax. [b] She moves them from the exchange to a wallet of her own. [b1] They're still hers, so that's nothing, either. [c] If she'd bought some more with dollars, [c1] that wouldn't be taxed. It would just give her a basis in the new ones. [d] But in January of 2026, she gets a reward. She'd set her coins aside to help run the network, which is called staking, and it pays her one coin, worth $400. [d1] That's income, on the day that she can use it. And because she's taxed on $400, that coin has a basis of $400.
+Then the coins go up. [a] By the end of the year, each one is worth $400. [a1] She hasn't sold anything, so there's nothing to tax. [b] She moves them from the exchange to a wallet of her own. [b1] They're still hers, so that's nothing, either. [c] If she'd bought some more with dollars, [c1] that wouldn't be taxed. It would just give her a basis in the new ones. [d] But in January of 2026, she gets a reward. She'd set her coins aside to help run the network, which is called staking, and it pays her one coin, worth $400. [d1] That's income, on the day that she can use it. And because she's taxed on $400, that coin has a basis of $400.
 
 ## A swap is a sale (swap)
 
@@ -105,7 +105,7 @@ svg h=440
 <g data-at="a2"><text x="210" y="408" text-anchor="middle">Basis: $300 each</text></g>
 <g data-at="b2"><text x="630" y="408" text-anchor="middle">Basis: $400</text></g>
 <g data-at="c2"><text x="1050" y="408" text-anchor="middle">Token: $2,000</text></g>
-<g data-at="d2"><text x="1470" y="408" text-anchor="middle">Nothing left</text></g>
+<g data-at="d2"><text x="1470" y="408" text-anchor="middle">First 10: gone</text></g>
 ```
 
 So look at it from the start. [a] She earned the coins. That was income, [a2] and it gave her a basis. [b] She got a reward. That was income, [b2] and it gave her a basis. [c] She swapped some, and that was a gain. [c2] The token got a basis of its own. [d] And she spent the rest, which was a gain. [d2] So those are gone. Four times she was taxed, and she never saw a dollar.
