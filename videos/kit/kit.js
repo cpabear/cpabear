@@ -1,12 +1,16 @@
 /* The motion every video shares. build.mjs writes each part's time (data-t) and
    its way in (data-fx), so this file only turns them into one timeline.
 
-   A board never waits half empty: what comes later on it shows from the start,
-   faded, and comes up to full strength at its time. Highlights, marks, and what
-   the script keeps back (data-hide) stay out of sight until then. */
+   A board never keeps the viewer waiting: what comes later on it can be read from
+   the start, in one plain gray, and turns black (or its own color) at its time.
+   Highlights, marks, and what the script keeps back (data-hide) stay out of
+   sight until then. */
 (() => {
   if (window.MEASURING) return; // build.mjs sizes the boards with everything in its final place
-  const FAINT = 0.22;
+  const FAINT = 0.62; // black text at this strength is #737476, 4.7:1 on white
+  const SHAPE = 0.45; // a bar that is still to grow, over which the full one then shows
+  const CIRCLE = 0.22; // where a mark will go
+  const GRAY = "rgb(96, 103, 112)", INK = "#1c1e21";
   const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .title, .title *";
   const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
   const enter = {
@@ -36,7 +40,7 @@
         tl.set(glow, { opacity: 0 }, at + 2.8);
       }
     },
-    ink: (el, t) => tl.to(el, { color: "#1c1e21", duration: 0.3 }, t),
+    ink: (el, t) => tl.to(el, { color: INK, duration: 0.3 }, t),
     set: (el, t) => { gsap.set(el, { opacity: 0 }); tl.set(el, { opacity: 1 }, t); },
   };
   // One eases up from faint as the other eases down to it, so a part inside a
@@ -63,7 +67,7 @@
       if (fx === "draw") copy.style.strokeDasharray = "none";
       copy.setAttribute("aria-hidden", "true");
       el.before(copy);
-      tl.fromTo(copy, { opacity: 0 }, { opacity: FAINT, duration: 0.5, ease: "none" }, start);
+      tl.fromTo(copy, { opacity: 0 }, { opacity: fx === "flow" ? FAINT : SHAPE, duration: 0.5, ease: "none" }, start);
       if (fx === "flow") tl.to(copy, { opacity: 0, duration: d, ease: "power1.in" }, t);
       else tl.set(copy, { opacity: 0 }, t + (d || (fx === "draw" ? 1.6 : 0.6)) + 0.05);
       el.dataset.solid = "";
@@ -80,8 +84,8 @@
   // Until its mark comes, a line shows a faint circle where the mark will go. It is plain, so it does not say which mark.
   for (const spot of document.querySelectorAll(".spot > i")) {
     const above = spot.closest("[data-t]"), when = Number(spot.nextElementSibling.dataset.t);
-    if (faint.has(above)) tl.fromTo(spot, { opacity: 1 }, { opacity: FAINT, duration: 0.45, ease: rest }, faint.get(above));
-    else gsap.set(spot, { opacity: FAINT });
+    if (faint.has(above)) tl.fromTo(spot, { opacity: CIRCLE / FAINT }, { opacity: CIRCLE, duration: 0.45, ease: rest }, faint.get(above));
+    else gsap.set(spot, { opacity: CIRCLE });
     tl.set(spot, { opacity: 0 }, when + 0.5);
   }
   // The answer choices sit together until an explanation comes, and those below move down to let it in.
@@ -98,11 +102,22 @@
       });
     });
   }
+  // Gray text would be too weak while it waits, so until its time it is as dark as the rest of what waits.
+  const wakes = (el) => { let t = -1; for (let e = el.closest("[data-t]"); e; e = e.parentElement.closest("[data-t]")) if (faint.has(e)) t = Math.max(t, faint.get(e)); return t; };
+  const gray = (el) => getComputedStyle(el).color === GRAY;
+  const waiting = [...document.querySelectorAll(".board *")].filter((el) => (el.matches("text, tspan") ? getComputedStyle(el).fill === GRAY : !el.closest("svg") && gray(el) && (faint.has(el) || !gray(el.parentElement))) && wakes(el) >= 0);
   // Gray text on a highlight is hard to read, so it darkens as the highlight comes.
+  const inked = new Map();
   for (const el of document.querySelectorAll(".lit[data-t], mark > i[data-t]")) {
     const lit = el.matches("mark > i") ? [el.nextElementSibling] : [el, ...el.querySelectorAll("span")];
-    for (const part of lit) if (getComputedStyle(part).color === "rgb(96, 103, 112)") enter.ink(part, Number(el.dataset.t) + 0.1);
+    for (const part of lit) if (gray(part)) inked.set(part, Number(el.dataset.t) + 0.1);
   }
+  for (const el of waiting) {
+    const key = el.matches("text, tspan") ? "fill" : "color", t = wakes(el);
+    if (inked.has(el) && inked.get(el) < t + 0.6) { inked.delete(el); gsap.set(el, { color: INK }); }
+    else tl.fromTo(el, { [key]: INK }, { [key]: "#606770", duration: 0.45, ease: "none" }, t);
+  }
+  for (const [el, t] of inked) enter.ink(el, t);
   for (const el of document.querySelectorAll("[data-out]")) tl.to(el, { opacity: 0, duration: Number(el.dataset.outd) || 0.26, ease: "power1.in" }, Number(el.dataset.out));
   window.__timelines = window.__timelines || {};
   window.__timelines.main = tl;

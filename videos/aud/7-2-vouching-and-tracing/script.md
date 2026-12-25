@@ -134,12 +134,12 @@ So let's put names on this. [st] When you vouch, you pick from the records. When
 ```screen
 # One sale leaves a trail
 svg h=536
-<path d="M150 268H1530" stroke="var(--text)" stroke-width="4" />
-<g data-at="c1"><icon name="shopping-cart" x="150" y="166" size="52" /><circle cx="150" cy="268" r="8" fill="var(--text)" /><text x="150" y="340" text-anchor="middle">Customer's order</text></g>
-<g data-at="c2"><icon name="truck" x="495" y="166" size="52" /><circle cx="495" cy="268" r="8" fill="var(--text)" /><text x="495" y="340" text-anchor="middle">Shipping document</text></g>
-<g data-at="c3"><icon name="receipt-text" x="840" y="166" size="52" /><circle cx="840" cy="268" r="8" fill="var(--text)" /><text x="840" y="340" text-anchor="middle">Sales invoice</text></g>
-<g data-at="c4"><icon name="notebook-pen" x="1185" y="166" size="52" /><circle cx="1185" cy="268" r="8" fill="var(--text)" /><text x="1185" y="340" text-anchor="middle">Sales journal</text></g>
-<g data-at="c5"><icon name="book-text" x="1530" y="166" size="52" /><circle cx="1530" cy="268" r="8" fill="var(--text)" /><text x="1530" y="340" text-anchor="middle">General ledger</text></g>
+<trail y="268" stops="c1 150, c2 495, c3 840, c4 1185, c5 1530" />
+<g data-at="c1"><icon name="shopping-cart" x="150" y="166" size="52" /><text x="150" y="340" text-anchor="middle">Customer's order</text></g>
+<g data-at="c2"><icon name="truck" x="495" y="166" size="52" /><text x="495" y="340" text-anchor="middle">Shipping document</text></g>
+<g data-at="c3"><icon name="receipt-text" x="840" y="166" size="52" /><text x="840" y="340" text-anchor="middle">Sales invoice</text></g>
+<g data-at="c4"><icon name="notebook-pen" x="1185" y="166" size="52" /><text x="1185" y="340" text-anchor="middle">Sales journal</text></g>
+<g data-at="c5"><icon name="book-text" x="1530" y="166" size="52" /><text x="1530" y="340" text-anchor="middle">General ledger</text></g>
 <arrow x="150" y="20" width="1418" class="green" data-at="fwd" text="Tracing goes forward: was it recorded?" />
 <arrow x="112" y="432" width="1418" class="gray" way="back" data-at="back" text="Vouching goes back: is it real?" />
 ```

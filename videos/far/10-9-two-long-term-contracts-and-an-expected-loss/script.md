@@ -150,11 +150,11 @@ table
 # Dunholme: Year 2 has to get to the whole loss
 eq @pr $5,000,000 | @ct - $5,200,000 | @tot = ==@all a $200,000 loss==
 svg h=330 w=1640
-<line x1="80" y1="200" x2="1560" y2="200" stroke="var(--text)" stroke-width="3" />
-<g stroke="var(--text)" stroke-width="3"><path d="M160 186V214M620 186V214M1080 186V214M1540 186V214" /></g>
+<line x1="80" y1="200" x2="1560" y2="200" stroke="var(--ahead)" stroke-width="4" />
+<g stroke="var(--ahead)" stroke-width="4"><path d="M160 186V214M620 186V214M1080 186V214M1540 186V214" /></g>
 <g font-size="36" fill="var(--quiet)" text-anchor="middle"><text x="620" y="262">-100,000</text><text x="1080" y="262">0</text></g>
-<g data-at="was" data-fx="fade"><circle cx="1540" cy="200" r="13" fill="var(--text)" /><text x="1560" y="262" text-anchor="end" font-size="36" font-weight="600" fill="var(--text)">100,000</text><text x="1560" y="310" text-anchor="end" font-size="36" fill="var(--quiet)">After Year 1</text></g>
-<g data-at="whole" data-fx="fade"><circle cx="160" cy="200" r="13" fill="var(--text)" /><text x="80" y="262" font-size="36" font-weight="600" fill="var(--text)">-200,000</text><text x="80" y="310" font-size="36" fill="var(--quiet)">The whole loss, now</text></g>
+<circle data-at="was" data-fx="fade" data-hide="1" cx="1540" cy="200" r="10" fill="var(--text)" /><g data-at="was" data-fx="fade"><text x="1560" y="262" text-anchor="end" font-size="36" font-weight="600" fill="var(--text)">100,000</text><text x="1560" y="310" text-anchor="end" font-size="36" fill="var(--quiet)">After Year 1</text></g>
+<circle data-at="whole" data-fx="fade" data-hide="1" cx="160" cy="200" r="10" fill="var(--text)" /><g data-at="whole" data-fx="fade"><text x="80" y="262" font-size="36" font-weight="600" fill="var(--text)">-200,000</text><text x="80" y="310" font-size="36" fill="var(--quiet)">The whole loss, now</text></g>
 <g data-at="move" data-fx="fade"><path d="M1540 170C1400 60 300 60 172 164" fill="none" stroke="var(--green)" stroke-width="6" /><path d="M196 132L168 168L212 170" fill="none" stroke="var(--green)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><text data-at="lossv" x="850" y="60" text-anchor="middle" font-size="44" font-weight="600" fill="var(--text)">Year 2: a $300,000 loss</text></g>
 ```
 

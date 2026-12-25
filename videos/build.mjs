@@ -508,7 +508,18 @@ const BLOCKS = {
     const clear = 32; // from a label above the axis to the bands, or to the axis
     const axis = lines.up + rows * (bar + 10) + (lines.up ? clear : 16) + 10;
     const times = step(items, t + 0.5, 0.25);
-    let html = `<div class="axis" style="top:${axis}px"${fx(t, "grow", 0.8)}></div>`;
+    // The line is light gray, and black reaches each event as the voice does.
+    let html = `<div class="axis ahead" style="top:${axis}px"${fx(t, "fade")}></div>`;
+    const stops = items.map((item, n) => ({ x: at(Number(/^-?[\d.]+/.exec(item.rest)?.[0] ?? NaN)), t: times[n] })).filter((s) => Number.isFinite(s.x)).sort((a, b) => a.t - b.t || a.x - b.x);
+    const last = Math.max(...stops.map((s) => s.x));
+    let reach = 0;
+    if (!stops.length) html += `<div class="axis" style="top:${axis}px"${fx(t, "grow", 0.8)}></div>`;
+    for (const s of stops) {
+      const to = s.x === last ? width : s.x + 2;
+      if (to <= reach) continue;
+      html += `<div class="axis" data-hide="1" style="top:${axis}px;left:${px(reach)};right:auto;width:${px(to - reach)}"${fx(Math.max(t, s.t - 0.25), "grow", 0.55)}></div>`;
+      reach = to;
+    }
     items.forEach((item, n) => {
       if (spans.includes(item)) {
         const [oo, body] = options(item.rest.replace(/^span\s*/, ""));
@@ -530,7 +541,8 @@ const BLOCKS = {
       if (half < w / 2 && Math.max(...body.split(/\s*;;\s*/).map(wideOf)) / 2 + 6 <= half) w = 2 * half;
       const left = Math.min(Math.max(x - w / 2, 0), width - w);
       const align = left === 0 && x < w / 2 - 20 ? "left" : left === width - w && x > left + w / 2 + 20 ? "right" : "center";
-      html += `<div class="tick" style="left:${px(x - 2.5)};top:${axis - 13}px;height:31px"${fx(times[n], "fade")}></div>`;
+      const tick = `style="left:${px(x - 2.5)};top:${axis - 13}px;height:31px"`;
+      html += `<div class="tick ahead" ${tick}${fx(t, "fade")}></div><div class="tick" data-hide="1" ${tick}${fx(times[n] + 0.1, "fade", 0.3)}></div>`;
       html += `<div class="ev" style="left:${px(left)};width:${w}px;text-align:${align};${m[2] ? `bottom:${lines.down + 41 + rows * (bar + 10) + clear}px` : `top:${axis + 38}px`}"${fx(times[n])}>${pair(body, { time: times[n] })}</div>`;
     });
     return `<div class="tl" style="height:${axis + 41 + lines.down}px;width:${px(width)}">${html}</div>`;
@@ -601,8 +613,18 @@ const BLOCKS = {
       return `<g class="lines ${color}"${cues}><path d="${Array.from({ length: n }, (_, i) => `M${at(i)} ${y}v${tall}`).join("")}" /></g>`;
     });
     // <icon name="truck" x="495" y="168" size="52" />, a lucide icon with its middle at x and its top at y.
+    // <trail y="268" stops="c1 150, c2 495, c3 840" />, a light gray line with a dot at each stop, along which black
+    // reaches each dot at its cue.
     let arrows = 0;
-    const withArrows = drawn.replace(/<icon\b([^>]*?)\/>/g, (_, attrs) => {
+    const withArrows = drawn.replace(/<trail\b([^>]*?)\/>/g, (_, attrs) => {
+      const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
+      const stops = (a.stops ?? "").split(/\s*,\s*/).map((s) => /^(\w+)([+-][\d.]+)?\s+(-?[\d.]+)$/.exec(s)).map((m) => m && { cue: m[1], off: Number(m[2] ?? 0), x: Number(m[3]) });
+      if (!Number.isFinite(+a.y) || stops.length < 2 || !stops.every(Boolean)) return fail(`${scene.id}: a trail needs y, and stops such as "c1 150, c2 495"`), "";
+      const when = (s, later) => { const n = +(s.off + later).toFixed(2); return `data-at="${s.cue}${n < 0 ? "" : "+"}${n}"`; }, dot = (s) => `cx="${s.x}" cy="${a.y}" r="8"`;
+      return `<path d="M${stops[0].x} ${a.y}H${stops.at(-1).x}" stroke="var(--ahead)" stroke-width="4" />${stops.map((s) => `<circle ${dot(s)} fill="var(--ahead)" />`).join("")}`
+        + stops.slice(1).map((s, n) => `<path d="M${stops[n].x} ${a.y}H${s.x}" stroke="var(--text)" stroke-width="4" pathLength="1000" stroke-dasharray="1000" ${when(s, -0.25)} data-fx="draw" data-d="0.55" data-hide="1" />`).join("")
+        + stops.map((s, n) => `<circle ${dot(s)} fill="var(--text)" ${when(s, n ? 0.2 : 0)} data-fx="fade" data-d="0.25" data-hide="1" />`).join("");
+    }).replace(/<icon\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]])), size = +(a.size ?? 52);
       if (![+a.x, +a.y, size].every(Number.isFinite) || !a.name) return fail(`${scene.id}: an icon needs name, x, and y`), "";
       return icon(a.name).replace("<svg ", `<svg x="${+a.x - size / 2}" y="${a.y}" width="${size}" height="${size}"${a["data-at"] ? ` data-at="${a["data-at"]}"` : ""} `);

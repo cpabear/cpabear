@@ -185,10 +185,10 @@ list
 # Reasonable assurance is high, but it is not a guarantee
 svg h=300
 <path class="gr" d="M0 0" />
-<g data-at="scale+0.4" data-fx="fade"><rect x="0" y="130" width="1680" height="4" rx="2" fill="var(--text)" /><rect x="0" y="116" width="4" height="32" rx="2" fill="var(--text)" /><rect x="1676" y="116" width="4" height="32" rx="2" fill="var(--text)" />
+<g data-at="scale+0.4" data-fx="fade"><rect x="0" y="130" width="1680" height="4" rx="2" fill="var(--ahead)" /><rect x="0" y="116" width="4" height="32" rx="2" fill="var(--ahead)" /><rect x="1676" y="116" width="4" height="32" rx="2" fill="var(--ahead)" />
 <text x="0" y="200" font-weight="600">None</text></g>
-<g data-at="high"><circle cx="1380" cy="132" r="17" fill="var(--green)" /><text x="1380" y="80" text-anchor="middle" font-weight="600">An audit</text><text x="1380" y="200" text-anchor="middle" font-weight="600">Reasonable</text></g>
-<g data-at="rev"><circle cx="760" cy="132" r="13" fill="var(--quiet)" /><text x="760" y="80" text-anchor="middle" font-weight="600">A review</text><text x="760" y="200" text-anchor="middle" font-weight="600">Limited</text></g>
+<circle data-at="high" data-fx="fade" data-hide="1" cx="1380" cy="132" r="10" fill="var(--green)" /><g data-at="high"><text x="1380" y="80" text-anchor="middle" font-weight="600">An audit</text><text x="1380" y="200" text-anchor="middle" font-weight="600">Reasonable</text></g>
+<circle data-at="rev" data-fx="fade" data-hide="1" cx="760" cy="132" r="10" fill="var(--quiet)" /><g data-at="rev"><text x="760" y="80" text-anchor="middle" font-weight="600">A review</text><text x="760" y="200" text-anchor="middle" font-weight="600">Limited</text></g>
 <text data-at="abs" x="1680" y="200" text-anchor="end" font-weight="600">Absolute</text>
 note @fraud Fraud is harder to find than a mistake ;; Somebody is hiding it.
 ```

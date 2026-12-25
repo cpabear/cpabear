@@ -16,7 +16,7 @@
 @font-face { font-family: "Source Serif 4"; src: url("kit/source-serif-4.woff2") format("woff2"); font-weight: 200 900; font-display: block; }
 
 :root {
-  --text: #1c1e21; --quiet: #606770; --line: #dadde1; --track: #ebedf0;
+  --text: #1c1e21; --quiet: #606770; --line: #dadde1; --ahead: #cdd2d7; --track: #ebedf0;
 --green: #00ab4f; --green-text: #007f38; --tint: #d3ffd9; --marker: #b4f7c1;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -187,6 +187,7 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .tl > * { position: absolute; }
 .tl .axis { left: 0; right: 0; height: 4px; border-radius: 2px; background: var(--text); transform-origin: left center; }
 .tl .tick { width: 4px; border-radius: 2px; background: var(--text); }
+.tl .ahead { background: var(--ahead); } /* the stretch, and the ticks, that the voice has not reached */
 .tl .ev { line-height: 1.25; } .tl .ev b, .tl .ev .sub { display: block; }
 .tl .span { display: grid; place-items: center start; box-sizing: border-box; transform-origin: left center; font-weight: 600; white-space: nowrap; }
 
