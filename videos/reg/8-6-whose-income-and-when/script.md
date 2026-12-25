@@ -42,9 +42,10 @@ Somebody tried this about a hundred years ago. [a] In 1901, a man named Earl sig
 [left 42]
 svg h=470 w=560
 <g transform="translate(-100 -130)">
-<g data-at="t"><path d="M288 560 C300 500 298 440 304 370 L336 370 C342 440 340 500 352 560" fill="none" style="stroke:var(--text);stroke-width:4" /><path d="M190 370 a62 62 0 0 1 -6 -118 a78 78 0 0 1 96 -78 a74 74 0 0 1 104 14 a66 66 0 0 1 72 92 a60 60 0 0 1 -28 90 q-60 26 -118 4 q-64 22 -120 -4 z" style="fill:var(--tint);stroke:var(--text);stroke-width:4" /><path d="M120 562 H640" fill="none" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="f" data-fx="fade"><circle cx="238" cy="262" r="17" style="fill:var(--green)" /><circle cx="316" cy="226" r="17" style="fill:var(--green)" /><circle cx="386" cy="288" r="17" style="fill:var(--green)" /><circle cx="296" cy="322" r="17" style="fill:var(--green)" /></g>
-<g data-at="k" data-fx="fade"><path d="M452 330 C520 350 556 420 564 510" fill="none" style="stroke:var(--quiet);stroke-width:4;stroke-dasharray:4 12;stroke-linecap:round" /><circle cx="566" cy="542" r="17" style="fill:var(--green)" /></g>
+<g data-at="t"><path d="M288 562 C300 500 298 440 304 360 L336 360 C342 440 340 500 352 562 Z M190 370 a62 62 0 0 1 -6 -118 a78 78 0 0 1 96 -78 a74 74 0 0 1 104 14 a66 66 0 0 1 72 92 a60 60 0 0 1 -28 90 q-60 26 -118 4 q-64 22 -120 -4 z" style="fill:var(--building)" /><path d="M120 562 H560" fill="none" style="stroke:var(--text);stroke-width:4" /></g>
+<g data-at="f" data-fx="fade"><icon name="apple" x="228" y="246" size="48" class="green" /><icon name="apple" x="316" y="200" size="48" class="green" /><icon name="apple" x="392" y="262" size="48" class="green" /><icon name="apple" x="304" y="296" size="48" class="green" /></g>
+<g transform="translate(430 0) rotate(90)"><road y="0" from="396" to="486" data-at="k" /></g>
+<icon name="apple" x="430" y="508" size="48" class="green" data-at="k" />
 </g>
 [right]
 table

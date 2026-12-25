@@ -65,7 +65,7 @@ table | Committed | Assigned
 - @c4 Examples | A new pool | Open orders, next year's gap
 ```
 
-The two in the middle are easy to mix up, because the city chose both of them. [c1] For committed, look for the highest body that the city has, like the council. For assigned, it can be the council, or anybody that the council has given the job to. [c2] Committed takes a formal vote, like an ordinance. Assigned only takes a plan. [c3] And the vote has to happen before the year ends. They can work out the exact amount later. [c4] Two things usually go in assigned. One is ordinary money that's set aside for open orders. The other is money that next year's budget is already counting on to cover a gap. But there's a limit. You can't assign so much that unassigned drops below zero.
+The next two are easy to mix up, because the city chose both of them. [c1] For committed, look for the highest body that the city has, like the council. For assigned, it can be the council, or anybody that the council has given the job to. [c2] Committed takes a formal vote, like an ordinance. Assigned only takes a plan. [c3] And the vote has to happen before the year ends. They can work out the exact amount later. [c4] Two things usually go in assigned. One is ordinary money that's set aside for open orders. The other is money that next year's budget is already counting on to cover a gap. But there's a limit. You can't assign so much that unassigned drops below zero.
 
 ## The rainy day money (rainy)
 
