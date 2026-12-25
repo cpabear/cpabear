@@ -44,7 +44,7 @@ Light mode is the page on white; dark mode is the page on `#1b1b1d`. Outside the
 | Body text | `#1c1e21` | `#f0f0f0` | Infima's default in light mode; `--ifm-color-content` in dark mode |
 | Links (green) | `#008940` | `#30c162` | `--ifm-color-primary` |
 | Links on a tinted fill | `#007b3a` | `#30c162` | `--cpab-link-on-fill` |
-| Hairline (1px: the Ask AI panel's edge, the slid-out sidebar, the home page's popups) | `#ebedf0` | `#2c2d30` | `--cpab-hairline` |
+| Hairline (1px: the Ask AI panel's edge beside the exam, the slid-out sidebar, the home page's popups) | `#ebedf0` | `#2c2d30` | `--cpab-hairline` |
 | Highlight (lemon) | `#fef925` | `#f1eb00` | `--cpab-highlight` |
 | Text on a highlight | `#1c1e21` | `#1c1e21` | `--cpab-highlight-text` |
 
@@ -87,7 +87,7 @@ In a multiple-choice question, the fills tint the right and wrong choice rows; t
 
 Text in the link, right, and wrong hues has to be deep in light mode to keep 4.5:1, so it looks duller there than in dark mode. Shapes that carry those hues (underlines, beams, check marks, badges, rails, borders on hover) need only 3:1, so they take brighter accents, close to their dark-mode look. Text and icons on green backgrounds take `--cpab-on-green`, white in both modes; so does an x on the wrong accent, with `--cpab-on-red`. Text on the wrong accent takes `--cpab-on-accent`, a near black in both modes, since white there falls short of 4.5:1. In dark mode the accents are the text colors.
 
-The home page and the book's components use them: the underline under a chapter link (in light mode; dark mode keeps half the link color, since the full accent there is as bright as the text), the active tab's underline, a practice question's label and end lines, its hovered ring, its picked mark, and its explanation bars, the reader settings slider and switches, Ask AI's send button, title icon, and spotlight beams, and the borders of the Mermaid and code block buttons on hover. Text in these hues and focus rings keep the deeper text colors, with one exception on purpose: the current section tab on the practice, flashcards, and blueprint pages (FAR, AUD, ...) is in the link accent, the same green as the line under it, which marks it too.
+The home page and the book's components use them: the underline under a chapter link (in light mode; dark mode keeps half the link color, since the full accent there is as bright as the text), the active tab's underline, a practice question's label and end lines, its hovered ring, its picked mark, and its explanation bars, the reader settings slider and switches, Ask AI's send button, and the borders of the Mermaid and code block buttons on hover. Text in these hues and focus rings keep the deeper text colors, with one exception on purpose: the current section tab on the practice, flashcards, and blueprint pages (FAR, AUD, ...) is in the link accent, the same green as the line under it, which marks it too.
 
 | Role | Light | Dark | Variable |
 |---|---|---|---|

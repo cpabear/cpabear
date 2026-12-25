@@ -1,12 +1,8 @@
 import type { AskAiPage } from "./protocol";
 
-// Which of a chapter's sections Ask AI reads with a message, shared by the
-// chat API (buildTurn in worker/turn.ts), which sends their text, and the
-// spotlight (spotlight.ts), which shows the reader what goes. Both work from
-// a chapter's outline: each section's level, parent, and the length of its
-// own text, as plugins/ask-ai-context.ts writes it. The spotlight reads the
-// outline from ask-ai-context/outlines/<uid>.json, so it can tell which
-// sections fit in the budget without loading the book's text.
+// Which of a chapter's sections Ask AI reads with a message (buildTurn in
+// worker/turn.ts). It works from a chapter's outline: each section's level,
+// parent, and the length of its own text.
 
 /** About 10,000 tokens: a long section is sent from the reader's own
  *  subsection instead of its whole `##` section. */

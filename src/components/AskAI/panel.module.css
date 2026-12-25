@@ -1,8 +1,7 @@
 /* The Ask AI panel: the same page as the book, not a card. It sits on the
-   page background, with the spotlight's bar along its inner edge on desktop
-   (Spotlight.tsx) in place of a border, and Inter throughout, with the
-   reader's messages and the answers at 16px. Fills are kept for
-   the few things a reader acts on (the message box, the reader's own
+   page background with no line between the two, and Inter throughout, with
+   the reader's messages and the answers at 16px. Fills are kept for the few
+   things a reader acts on (the message box, the reader's own
    messages, and chips), and are soft grays with no borders. Answer text
    follows the reader's text size. */
 
@@ -22,7 +21,6 @@
   top: var(--ask-ai-top, var(--ifm-navbar-height));
   right: 0;
   bottom: 0;
-  /* Under the spotlight's bar. */
   z-index: calc(var(--ifm-z-index-fixed) - 2);
   width: var(--ask-ai-width);
   background: var(--cpab-page-background);
@@ -38,7 +36,7 @@
 }
 
 /* Beside the exam, which is light in both modes, the panel keeps the reader's
-   mode, and its edge is a plain hairline, since there is no spotlight. */
+   mode, and only here has a line along its edge. */
 .aside[data-exam] {
   color-scheme: light;
 }
@@ -63,8 +61,8 @@
 }
 
 /* The handle along the panel's inner edge that drags it wider or narrower
-   (width.ts). It straddles the spotlight's bar, and shows on hover as a
-   soft gray line around the bar, darker while it is dragged. */
+   (width.ts). It straddles the edge, and shows on hover as a soft gray
+   line, darker while it is dragged. */
 .resizer {
   position: absolute;
   top: 0;

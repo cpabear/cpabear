@@ -154,7 +154,7 @@ export type SectionText = {
  * The text to send for a reader reading under heading `id`: its whole `##`
  * section when that is not too long, otherwise the reader's own subsection,
  * cut short if even that is too long (sectionSpan in
- * src/components/AskAI/reading.ts, which the spotlight shares).
+ * src/components/AskAI/reading.ts).
  */
 export function sectionText(page: AskAiPage, id: string): SectionText | null {
   const span = sectionSpan(pageOutline(page).sections, id);

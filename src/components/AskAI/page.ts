@@ -20,7 +20,7 @@ import type { QuestionAttachment } from "./store";
 
 const HEADINGS = "article .markdown :is(h2, h3, h4)[id]";
 
-export function headings(): HTMLElement[] {
+function headings(): HTMLElement[] {
   return Array.from(document.querySelectorAll<HTMLElement>(HEADINGS));
 }
 
@@ -41,14 +41,17 @@ export function readingLine(): number {
   return Math.max(top + 80, pageBottom() * 0.3);
 }
 
-/** The section the reader is reading: the last heading above the reading
- *  line, or null in a chapter's opening. */
+/** The section the reader is reading: the one across the middle of the
+ *  window, so a section that fills more than half of it always counts, or null
+ *  in a chapter's opening. */
 export function currentSection(): string | null {
   if (getAskScreen()) return null;
-  const line = readingLine();
+  const { from, to } = band();
+  const middle = (from + to) / 2;
   let current: string | null = null;
   for (const heading of headings()) {
-    if (heading.getBoundingClientRect().top > line) break;
+    if (heading.getClientRects().length === 0) continue;
+    if (heading.getBoundingClientRect().top > middle) break;
     current = heading.id;
   }
   return current;
@@ -189,7 +192,7 @@ export type View = ReaderView & {
  *    still on screen;
  * 2. else the question that fills the most of the screen, when it crosses
  *    the reading line or fills at least 40% of the screen;
- * 3. else the section at the reading line.
+ * 3. else the section across the middle of the screen.
  *
  * `workOn` gives what the reader has done with a question. Null outside a
  * chapter. In the exam view and the flashcards, it is the question or card on

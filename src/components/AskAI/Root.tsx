@@ -21,8 +21,6 @@ import {
 // and the chat) loads the first time the reader opens it.
 
 const Panel = lazy(() => import("./Panel"));
-// What Ask AI reads, shown on the chapter while the panel is open.
-const Spotlight = lazy(() => import("./Spotlight"));
 
 /** Pages that stand alone, with no Ask AI: sign-in and its siblings. */
 const AUTH_PAGES = ["/sign-in", "/sign-up", "/forgot-password", "/reset-password"];
@@ -107,7 +105,6 @@ export default function AskAIRoot(): React.JSX.Element | null {
       {loaded ? (
         <Suspense fallback={null}>
           <Panel />
-          <Spotlight />
         </Suspense>
       ) : null}
     </>

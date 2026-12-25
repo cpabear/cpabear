@@ -419,8 +419,7 @@ export async function buildTurn(
       add(`intro:${page.uid}`, page.hash, introBlock(page));
     }
     // Other sections that fill much of the screen, within a budget
-    // (screenSections in src/components/AskAI/reading.ts, which the
-    // spotlight shares).
+    // (screenSections in src/components/AskAI/reading.ts).
     const others = screenSections(
       pageOutline(page),
       view?.sections ?? [],

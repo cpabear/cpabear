@@ -250,7 +250,7 @@ function Resizer(): React.JSX.Element {
     return () => window.removeEventListener("resize", measure);
   }, []);
 
-  // The spotlight's bar and the folded sidebar follow the panel's edge.
+  // The folded sidebar follows the panel's edge.
   const changed = () => {
     window.dispatchEvent(new Event("ask-ai-view"));
     measure();

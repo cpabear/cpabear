@@ -32,7 +32,7 @@ function apply(): void {
   if (getAskSide() === "left") root.setAttribute("data-ask-ai-side", "left");
   else root.removeAttribute("data-ask-ai-side");
   for (const listener of [...listeners]) listener();
-  // The spotlight's bar follows the panel's edge.
+  // What follows the panel's edge moves with it.
   window.dispatchEvent(new Event("ask-ai-view"));
 }
 
