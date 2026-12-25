@@ -242,6 +242,8 @@ cpabear/
 ├── LICENSE                   # MIT License, for the source code
 ├── LICENSE-CONTENT           # CC BY-NC 4.0, for the book's content
 ├── tsconfig.json             # TypeScript configuration
+├── videos/                   # The video series: each video's script, HyperFrames composition, and captions, and the script that voices them (see its README)
+│   └── far/                  # A folder for each video, by its number in the series (10-1-five-steps-of-revenue)
 ├── vitest.config.mts         # Vitest configuration: the tests beside the code in src/ and in simulations/ (*.test.ts)
 ├── worker/                   # The Worker for /api/*: sign-in, the Ask AI chat, feedback, roles and plans, email, accounts, history, admin, site data
 ├── wrangler.jsonc            # Cloudflare Workers config (production domain, previews, D1, Ask AI settings)

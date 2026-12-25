@@ -12,6 +12,12 @@
 .ask-ai-batches
 content/illustration-styles/.batch.json
 content/illustration-styles/requests.jsonl
+# The videos' narration and renders (see videos/README.md)
+/.venv
+/videos/**/assets/*.wav
+/videos/**/*.mp4
+/videos/**/renders
+/videos/**/.hyperframes
 
 # Compiled JavaScript copies of the TypeScript sources. Webpack resolves .js
 # before .tsx, so a stray copy silently overrides the real component.

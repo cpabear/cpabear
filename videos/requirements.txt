@@ -1,0 +1,4 @@
+kokoro-onnx==0.6.1
+num2words==0.5.14
+numpy
+soundfile==0.14.0
