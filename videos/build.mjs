@@ -850,7 +850,10 @@ const board = (lines, start, end, last) => {
     const wl = Math.round((1680 - 120) * (leftShare / 100)), wr = 1680 - 120 - wl;
     // Two sections of the same kind get a thin line between them. A drawing or a document marks its own edge.
     const alike = row.left.list[0]?.kind === row.right.list[0]?.kind && ["cap", "big", "text", "note", "list", "eq", "table", "journal", "statement"].includes(row.left.list[0]?.kind);
-    parts.push(["row", `<div class="row${alike ? " alike" : ""}"><div class="col" style="width:${wl}px">${drawn(row.left.list, wl)}</div><div class="col" style="width:${wr}px">${drawn(row.right.list, wr)}</div></div>`]);
+    // The line belongs to the second section, so it comes with it when all of that section is hidden until its cue.
+    const [first, second] = [drawn(row.left.list, wl), drawn(row.right.list, wr)], waits = [...second.matchAll(/<div[^>]*? data-t="([\d.]+)"[^>]*>/g)];
+    const awaited = alike && waits.length && waits.every(([tag]) => tag.includes(" data-hide")) ? fx(Math.min(...waits.map((m) => Number(m[1]))), "fade") : "";
+    parts.push(["row", `<div class="row${alike ? " alike" : ""}"><div class="col" style="width:${wl}px">${first}</div><div class="col" style="width:${wr}px"${awaited}>${second}</div></div>`]);
     row = null;
   };
   for (const b of blocks) {
