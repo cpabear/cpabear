@@ -78,11 +78,17 @@ stack max=12000000 Worth to Polar
 stack max=12000000 The price
 - @s3 gray 10000000 $10,000,000
 - @s4 dark 1500000 $1,500,000 ;; Premium
-table If the synergies are worth | $2,000,000 | $1,000,000
-- (total) @g1 Polar's gain | @g1a $500,000 | @g2 ($500,000)
+--- @g1
+# Half the synergies turns a gain into a loss
+table  | As planned | Half of the plan
+- @g1 Worth by itself | $10,000,000 | $10,000,000
+- @g1+0.3 Synergies | 2,000,000 | @g2 1,000,000
+- @g1+0.6 Price | (11,500,000) | (11,500,000)
+- (total) @g1a Polar's gain | $500,000 | @g2+0.8 ($500,000)
+note @g3 Synergies are often too high ;; Compare a careful guess with the premium
 ```
 
-Now back to the $1,500,000. [s1] Sun Bear's worth $10,000,000 by itself. But Polar isn't going to run it by itself. It can close one of the two warehouses, and buy skis for both stores at a better price. [s2] Those savings are worth $2,000,000 today. They're called synergies. So to Polar, this company's worth $12,000,000. [s3] The price is 10, [s4] plus a premium of 1.5. [g1] It pays 11.5 for something that's worth 12, and [g1a] it's $500,000 ahead. That's how you can pay too much and still win. But here's the danger. Synergies are a guess, and people who want to do a deal guess high. [g2] If they turn out to be half of that, Polar just lost $500,000. So never ask, are there synergies? Ask if they're bigger than the premium.
+Now back to the $1,500,000. [s1] Sun Bear's worth $10,000,000 by itself. But Polar isn't going to run it by itself. It can close one of the two warehouses, and buy skis for both stores at a better price. [s2] Those savings are worth $2,000,000 today. They're called synergies. So to Polar, this company's worth $12,000,000. [s3] The price is 10, [s4] plus a premium of 1.5. [g1] It pays 11.5 for something that's worth 12, and [g1a] it's $500,000 ahead. That's how you can pay too much and still win. But here's the danger. Synergies are a guess, and people who want to do a deal guess high. [g2] If they turn out to be half of that, Polar just lost $500,000. [g3] So never ask, are there synergies? There always are, on paper. Ask if a careful guess is bigger than the premium.
 
 ## Now somebody wants to buy (try)
 
@@ -103,10 +109,10 @@ stack max=6000000 Keep it: 6 × $800,000
 stack max=6000000 Sell it
 - @w2 gray 4800000 $4,800,000
 - @w2+0.4 green 700000 $700,000 ;; Better off
-note @w3 The $6,000,000 on the books ;; That is what Polar paid. It does not change what the division is worth.
+note @w3 The $6,000,000 on the books ;; An old cost. It does not change what the division is worth.
 ```
 
-Your turn, and this time, Polar's the seller. It has a division that rents skis. [f1] Its EBITDA is $800,000, [f2] and businesses like it sell for about 6 times that. [f3] On Polar's books, it's $6,000,000. [f4] Kodiak Partners offers $5,500,000. Say that there's no debt, and forget about taxes. Should Polar sell it, or keep it? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] If Polar keeps it, it has something that's worth $4,800,000. [w2] If it sells, it has $5,500,000. So sell. It's $700,000 better off. [w3] Did the $6,000,000 bother you? Polar would have to show a loss of $500,000 on the sale. But that money's already spent. A loss on the books doesn't mean that it's a bad deal.
+Your turn, and this time, Polar's the seller. It has a division that rents skis. [f1] Its EBITDA is $800,000, [f2] and businesses like it sell for about 6 times that. [f3] On Polar's books, it's $6,000,000. [f4] Kodiak Partners offers $5,500,000. Say that there's no debt, and forget about taxes. Should Polar sell it, or keep it? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] If Polar keeps it, it has something that's worth $4,800,000. [w2] If it sells, it has $5,500,000. So sell. It's $700,000 better off. [w3] Did the $6,000,000 bother you? Polar would have to show a loss of $500,000 on the sale. But that's an old cost, and the money's already spent. A loss on the books doesn't mean that it's a bad deal.
 
 ## Two deals, side by side (compare)
 
@@ -115,11 +121,12 @@ Your turn, and this time, Polar's the seller. It has a division that rents skis.
 table  | Buy Sun Bear | Sell the rentals
 - @c1 Cash today | <Pay $11,500,000 | <Get $5,500,000
 - @c2 Better off by | <$500,000 | <$700,000
-- @c3 It depends on | <Synergies that may not come | <An offer that is on the table
-- @c4 What could go wrong | <Paying too much, a hard merger | <Lost revenue, unhappy employees
+- @c3 It depends on | <Synergies | <The offer
+- @c4 The risk | <Paying too much | <Losing revenue
+note @c5 Other reasons to sell ;; It does not fit, it is struggling, or a regulator requires it
 ```
 
-So which one should Polar do? [c1] One takes a lot of cash, and the other one brings some in. [c2] The numbers are close. [c3] But the first one depends on savings that haven't happened yet, and the second one's just an offer that Polar can take. [c4] And they go wrong in different ways. When you buy, you can pay too much, or the two companies never really fit together. When you sell, you give up the revenue, and good people may leave. Price isn't the only reason to sell, either. Maybe the division doesn't fit the plan anymore, maybe it's not doing well, or maybe a regulator says that it has to go. And Polar could do both, and use the cash from the rentals to help pay for Sun Bear.
+So which one should Polar do? [c1] One takes a lot of cash, and the other one brings some in. [c2] The numbers are close. [c3] But the first one depends on savings that haven't happened yet, and the second one's just an offer that Polar can take. [c4] And they go wrong in different ways. When you buy, you can pay too much, or the two companies never really fit together. When you sell, you give up the revenue, and good people may leave. [c5] Price isn't the only reason to sell, either. Maybe the division doesn't fit the plan anymore, maybe it's not doing well, or maybe a regulator says that it has to go. And Polar could do both, and use the cash from the rentals to help pay for Sun Bear.
 
 ## In four steps (recap)
 

@@ -26,7 +26,7 @@ Grizzly Inc. owns Black Bear Books, a chain of bookshops in London. On the first
 ## Three years of waiting (fill)
 
 ```screen
-# Every year, a little more goes into AOCI
+# Each year's change goes into AOCI
 [left 50]
 table tight £1,000,000 on | Rate | Dollars
 - @r0 The first day | 1.40 | 1,400,000
@@ -69,15 +69,15 @@ table
 note @sense Grizzly paid $1,400,000, and sold for $1,500,000 ;; It really made $100,000
 --- @j1
 # The sale empties the account
-[left 56]
-journal January 1, Year 4
+[left 50]
+journal The sale
 - @j1 Dr Cash | 1,500,000
 - @j2 Cr Net assets | 1,300,000
 - @j3 Cr AOCI | 100,000
-- @j4 Cr Gain on sale | 100,000
+- @j4 Cr Gain | 100,000
 [right]
 tacct AOCI
-- @j1 left Waiting | 100,000
+- @j1 left Loss | 100,000
 - @j3 right Sale | 100,000
 - @j3+0.8 left (total) Balance | 0
 ```

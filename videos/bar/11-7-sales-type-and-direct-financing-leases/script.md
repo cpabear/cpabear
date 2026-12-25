@@ -98,27 +98,22 @@ Now Koala. The rack is gone here, too, so it leaves inventory. But this time, Gr
 
 ```screen
 # A smaller balance, and the same cash
-[left 50]
-table Koala
-- @n Net investment | $87,500
-- @c Cash each year | $50,000
-- @e Left at the end | $16,000
-[right]
-big @r! 20% ;; the rate that ties them together
+table Koala's lease | Cash | Worth at 10% | Worth at 20%
+- @c Year 1, the rent | $50,000 | @t1 $45,455 | @r $41,667
+- @e Year 2, the rent and the rack | 66,000 | @t1 54,545 | @r 45,833
+- (total) (hl@r+1.5) @s Together | $116,000 | @t1 $100,000 | @r $87,500
 ```
 
-So where does the profit go? Think about it. [n] Grizzly has $87,500 in this lease, not $100,000. [c] But the cash hasn't changed. It's still $50,000 a year, [e] and $16,000 of rack at the end. If you put in less, and you get back the same, then you're earning a higher rate. You need the rate that turns $87,500 into that cash. On the exam, they'd give it to you. [r] Here, it comes out to an even 20%. So the profit is hiding in the rate.
+So where does the profit go? The cash hasn't changed. [c] It's still $50,000 in Year 1, [e] and in Year 2, another $50,000, and a rack that's good for $16,000. [s] [t1] At 10%, all of that is worth $100,000 today. But on Koala's lease, Grizzly has only $87,500 on the books. If you put in less, and you get back the same, you're earning a higher rate. So you need the rate that makes this cash worth $87,500. On the exam, you'd expect to be given that. [r] Here, it's an even 20%. So the profit is hiding in the rate.
 
 ## Your turn: Koala's two years (try)
 
 ```screen
 # Now do Koala's two years
-[left 68]
 table Koala | Interest, 20% | Payment | Net investment
 - @s January 1, Year 1 | | | $87,500
-- @y1 Year 1 | ? | $50,000 | ?
-- @y2 Year 2 | ? | 50,000 | ?
-[right]
+- @y1 Year 1 | | $50,000 |
+- @y2 Year 2 | | 50,000 |
 countdown
 --- @done
 # The balance ends in the same place
@@ -135,17 +130,27 @@ You do this one. [s] Start with $87,500, and use 20%. [y1] What's the interest i
 
 ```screen
 # The same $28,500, at different times
-columns h=430 $ max=22500 stacked
-- (legend) green Profit
-- (legend) gray Interest, at 10%
-- @d1 Panda, day one | 12500 | 0
-- @p1 Panda, Year 1 | 0 | 10000
-- @p2 Panda, Year 2 | 0 | 6000
-- @k1 Koala, Year 1 | 7500 | 10000
-- @k2 Koala, Year 2 | 5000 | 6000
+svg h=600
+<rect x="0" y="4" width="30" height="30" fill="var(--tint)" /><rect x="0" y="4" width="30" height="5" fill="var(--green)" /><text x="46" y="32">Profit</text><rect x="210" y="4" width="30" height="30" fill="var(--track)" /><rect x="210" y="4" width="30" height="5" fill="var(--quiet)" /><text x="256" y="32">Interest, at 10%</text>
+<column x="0" y="199" width="200" height="221" class="green" data-at="d1" /><text data-at="d1" x="100" y="325" text-anchor="middle" font-weight="500">$12,500</text>
+<text x="100" y="476" text-anchor="middle" class="ax">Day one</text>
+<column x="240" y="243" width="200" height="177" class="gray" data-at="p1" /><text data-at="p1" x="340" y="347" text-anchor="middle">$10,000</text>
+<text x="340" y="476" text-anchor="middle" class="ax">Year 1</text>
+<column x="480" y="314" width="200" height="106" class="gray" data-at="p2" /><text data-at="p2" x="580" y="383" text-anchor="middle">$6,000</text>
+<text x="580" y="476" text-anchor="middle" class="ax">Year 2</text>
+<text data-at="d2" x="1100" y="400" text-anchor="middle">$0</text>
+<text x="1100" y="476" text-anchor="middle" class="ax">Day one</text>
+<column x="1240" y="243" width="200" height="177" class="gray" data-at="k1" /><text data-at="k1" x="1340" y="347" text-anchor="middle">$10,000</text>
+<column x="1240" y="110" width="200" height="133" class="green" data-at="k1p" /><text data-at="k1p" x="1340" y="192" text-anchor="middle" font-weight="500">$7,500</text>
+<text x="1340" y="476" text-anchor="middle" class="ax">Year 1</text>
+<column x="1480" y="314" width="200" height="106" class="gray" data-at="k2" /><text data-at="k2" x="1580" y="383" text-anchor="middle">$6,000</text>
+<column x="1480" y="225" width="200" height="89" class="green" data-at="k2" /><text data-at="k2" x="1580" y="285" text-anchor="middle" font-weight="500">$5,000</text>
+<text x="1580" y="476" text-anchor="middle" class="ax">Year 2</text>
+<path d="M0 421H680M1000 421H1680" stroke="var(--text)" stroke-width="3" />
+<text x="340" y="546" text-anchor="middle" font-weight="500">Panda</text><text x="1340" y="546" text-anchor="middle" font-weight="500">Koala</text>
 ```
 
-Here are the two leases, side by side. [d1] With Panda, the whole profit is there on day one. [p1] [p2] After that, there's only interest, $10,000 and then $6,000. [k1] With Koala, there's nothing on day one. But look at Year 1. Its interest is $17,500. $10,000 of that is what the lease would've earned anyway, and $7,500 is profit coming in. [k2] In Year 2, it's $5,000 more. And $7,500 plus $5,000 is our $12,500. It was never lost. It was just late. And on the income statement, all of Koala's is called interest income.
+Here are the two leases, side by side. [d1] With Panda, the whole profit is there on day one. [p1] [p2] After that, there's only interest, $10,000 and then $6,000. [d2] With Koala, there's nothing on day one. But look at Year 1. Its interest is $17,500. [k1] $10,000 of that is what the lease would've earned anyway, [k1p] and $7,500 is profit coming in. [k2] In Year 2, it's $5,000 more. And $7,500 plus $5,000 is our $12,500. It was never lost. It was just late. And on the income statement, all of Koala's is called interest income.
 
 ## Three details (details)
 
@@ -167,7 +172,7 @@ recap
 - @k1 The asset | @k1b Off the books, in both
 - @k2 Sales-type | @k2b Profit on day one, then interest
 - @k3 Direct financing | @k3b Profit deferred, so a higher rate
-- @k4 Each year | @k4b Interest first, then the balance goes down
+- @k4 Each year | @k4b Interest first, then the balance
 - @k5 At the end | @k5b The balance is the residual
 ```
 

@@ -2,7 +2,7 @@
 number: 10.1
 title: The company you control // without owning it
 subtitle: Look past the votes, to the power and the losses
-bear: camera
+bear: questions
 question: MCQ-BAR-00636
 links: Consolidated Financial Statements: the chapter, practice questions, and a simulation
 ---
@@ -83,7 +83,7 @@ table A VIE is missing one of these | What goes wrong
 - @t4 Votes that match the money | It works for someone with few votes
 ```
 
-So what makes something a VIE? In a normal company, the owners put in real money, they're in charge, and they win or lose with the business. A VIE is missing part of that, and one missing part is enough. [t1] There might not be enough equity at risk, so it can't run without more support from somebody. [t2] Or the owners, as a group, can't direct the activities that matter most. [t3] Or they don't take the losses, or don't get the gains. If their return is capped, say, the gains go to someone else. [t4] Or the votes don't match the money, and nearly everything the company does is for an investor who has very few votes. [den] For Den, it's the first one. Let's measure it.
+So what makes something a VIE? In a normal company, the owners put in real money, they're in charge, and they win or lose with the business. A VIE is missing part of that, and one missing part is enough. [t1] There might not be enough equity at risk, so it can't run without more support from somebody. [t2] Or the owners, as a group, can't direct the activities that matter most. [t3] Or they don't take the losses, or don't get the gains. If their return is capped, say, the gains go to someone else. [t4] Or the votes don't match the money, and nearly everything the company does is for an investor who has very few votes. [den] Den has trouble with more than one of these, but the first is the one that comes with a number, so let's measure it.
 
 ## Is it enough? (risk)
 
