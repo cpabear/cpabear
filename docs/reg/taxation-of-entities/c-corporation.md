@@ -686,7 +686,21 @@ Two things a founder often brings to a new corporation, a debt and personal work
 - **Debt greater than basis.** When a corporation takes over a shareholder's debt, the relief is generally not boot. But if the debt assumed exceeds the total basis of the property the shareholder transfers, the excess is gain under **Section 357(c)**. Debt assumed also lowers the shareholder's stock basis, which cannot go below zero, and any gain the shareholder recognizes raises both the stock basis and the corporation's basis in the property.
 - **Stock for services.** Services are not property, so Section 351 does not cover them. A person who receives stock for services has **ordinary income** equal to the stock's fair market value and takes that value as basis. Unless that person also transfers property, those shares do not count toward the 80% control test.
 
-> **Example:** Taylor, Morgan, and Casey form Cub Supply. Taylor transfers land worth \$95,000, with a basis of \$30,000 and a \$45,000 mortgage that Cub Supply assumes, for 50 shares. Morgan transfers \$40,000 of cash for 40 shares. Casey receives the other 10 shares, worth \$10,000, for legal work. Taylor and Morgan, who transferred property, own 90%, so Section 351 applies. Taylor still recognizes a gain of \$45,000 - \$30,000 = \$15,000. Her stock basis is \$30,000 - \$45,000 + \$15,000 = \$0, and Cub Supply's basis in the land is \$30,000 + \$15,000 = \$45,000. Casey has \$10,000 of ordinary income and a \$10,000 stock basis.
+> **Example:** Taylor, Morgan, and Casey form Cub Supply, which also takes over the mortgage on Taylor's land.
+>
+> | Shareholder | Contributes | Shares |
+> |---|---|---:|
+> | Taylor | Land: value \$95,000, basis \$30,000, mortgage \$45,000 | 50 |
+> | Morgan | Cash of \$40,000 | 40 |
+> | Casey | Legal work worth \$10,000 | 10 |
+>
+> Taylor and Morgan transferred property, and together they own 90% of the shares, so Section 351 applies.
+>
+> - **Taylor's gain:** \$45,000 - \$30,000 = **\$15,000**, because the debt is greater than the basis
+> - **Taylor's stock basis:** \$30,000 - \$45,000 + \$15,000 = **\$0**
+> - **Cub Supply's basis in the land:** \$30,000 + \$15,000 = **\$45,000**
+> - **Morgan:** no gain, and a stock basis of **\$40,000**
+> - **Casey:** ordinary income of **\$10,000**, and a stock basis of **\$10,000**
 
 TCP tests these exchanges in more depth, including boot, the holding period, and debt assumed for a tax-avoidance purpose: see [Contributions of Property](../../tcp/entity-tax-compliance/c-corporations.md#contributions-of-property-351).
 
