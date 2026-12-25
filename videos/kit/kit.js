@@ -60,6 +60,11 @@
     } else tl.fromTo(el, { opacity: 0 }, { opacity: FAINT, duration: 0.5, ease: "none" }, start);
     tl.fromTo(el, { opacity: FAINT }, { opacity: 1, duration: 0.45, ease: wake, immediateRender: false }, Math.max(t, above ? faint.get(above) + 0.45 : t));
   }
+  // Gray text on a highlight is hard to read, so it darkens as the highlight comes.
+  for (const el of document.querySelectorAll(".hl[data-t], mark > i[data-t]")) {
+    const lit = el.matches("mark > i") ? [el.nextElementSibling] : [...el.closest("tr, .te, .dl").querySelectorAll("td, th, span, .sub, .q")];
+    for (const part of lit) if (getComputedStyle(part).color === "rgb(96, 103, 112)") enter.ink(part, Number(el.dataset.t) + 0.1);
+  }
   for (const el of document.querySelectorAll("[data-out]")) tl.to(el, { opacity: 0, duration: Number(el.dataset.outd) || 0.26, ease: "power1.in" }, Number(el.dataset.out));
   window.__timelines = window.__timelines || {};
   window.__timelines.main = tl;
