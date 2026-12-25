@@ -1053,6 +1053,7 @@ for (const b of boards) {
       if (a.size < 27.5 && !a.n.parentElement.closest(".strip em, .bx b, sup")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
       if (a.r[0] < 40 || a.r[2] > 1885 || a.r[1] < 20 || a.r[3] > 1062) notes.add(`text runs off the screen: "${a.text}"`);
     }
+    for (const el of document.querySelectorAll(".picture.empty")) if (visible(el) > 0.5 && el.scrollHeight > el.clientHeight + 1) notes.add(`the words of the image placeholder "${el.querySelector(".q").textContent}" do not fit in it`);
     for (let i = 0; i < seen.length; i++) for (let j = i + 1; j < seen.length; j++) {
       const a = seen[i], b = seen[j];
       if (a.n === b.n || a.n.parentElement.closest(".stop, .strip em") || b.n.parentElement.closest(".stop .n")) continue;
