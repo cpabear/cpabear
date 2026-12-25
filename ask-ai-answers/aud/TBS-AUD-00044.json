@@ -3,45 +3,45 @@
   "hash": "bf0e24d301a6",
   "answers": [
     {
-      "id": "TBS-AUD-00044.tbs-concept.v2",
+      "id": "TBS-AUD-00044.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A review gives limited assurance, so its report states a conclusion, not an audit opinion. The accountant mainly inquires of management and applies analytical procedures.\n\n- **Wording.** The conclusion says the accountant is not aware of any material modifications needed to follow the reporting framework.\n- **Scope.** The report says a review is substantially less in scope than an audit. It gives no assurance on internal control.\n- **Independence.** A review requires it.\n- **Date.** The report is dated no earlier than the day the accountant has sufficient appropriate review evidence.\n\nBecause this draft came from an audit template, watch for audit words such as \"opinion\" and \"reasonable assurance\". See [The Review Report](/aud/attestation-and-review-engagements/accounting-and-review-services#the-review-report).",
+      "text": "A review gives limited assurance, so its report may claim that much and no more. In an audit, the accountant tests, confirms, and observes until the evidence supports an opinion. In a review, the accountant mostly asks management questions and compares amounts with expectations. That can show that something looks wrong, but it cannot support a statement that everything is fairly presented. The wording of the report follows from the work behind it.\n\n- **Title.** It includes the word \"independent\" and names the service performed.\n- **Scope.** The report describes what a review relies on, inquiry and analytical procedures. It says that a review is substantially less in scope than an audit and that no opinion is expressed.\n- **Conclusion.** It is given in negative form: whether the accountant is aware of material modifications the statements need. An audit report says more than that, and a compilation report gives no assurance at all.\n- **Internal control.** The accountant does not obtain an understanding of it in a review, so the work gives no basis for saying anything about it.\n- **Independence.** A review requires it, and the report states the requirement. Disclosing a lack of independence is a solution only in a compilation.\n- **Supplementary information.** What the report says depends on whether the review procedures were applied to it.\n- **Date.** The report is dated no earlier than the day the accountant had sufficient review evidence, and the representation letter carries the same date.\n\nThis draft began as an audit template. For each marked passage, ask whether it describes work the firm did and whether it claims the level of assurance a review gives. See [The Review Report](/aud/attestation-and-review-engagements/accounting-and-review-services#the-review-report).",
       "followups": [
-        "How does a review differ from a compilation?",
-        "Which procedures does a review usually include?",
-        "Can a nonindependent accountant perform a review?"
+        "What must a compilation report include?",
+        "When is a review conclusion qualified or adverse?",
+        "Who signs the representation letter in a review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00044.tbs-steps.v1",
+      "id": "TBS-AUD-00044.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Title (\"Independent Auditor's Report\").** The firm did a review, so use \"Independent Accountant's Review Report\".\n2. **\"evaluating the Company's internal control.\"** Say the review mainly applies analytical procedures and inquires of management. Controls and confirmations are audit work.\n3. **\"substantially less in scope.\"** Keep it. A review expresses no opinion, so the report says so.\n4. **\"reasonable assurance.\"** Say the procedures obtain limited assurance about whether material modifications are needed under U.S. GAAP. Reasonable assurance is the audit level.\n5. **\"required to be independent.\"** Keep it, because a review requires independence and the firm is independent.\n6. **\"In our opinion.\"** Replace it with the conclusion that the firm is not aware of any material modifications needed.\n7. **\"material weaknesses.\"** Delete this sentence, because a review gives no assurance on internal control.\n8. **Supplementary information.** The firm applied review procedures to the schedule. Say so, give the same limited assurance, and say it was not audited.\n9. **Report date.** Use March 18, Year 3, when the evidence was obtained and the representation letter was signed. March 25 is only when the bank receives it.",
+      "text": "1. **\"Independent Auditor's Report.\"** Item 1 of the engagement summary says the firm performed a review under the SSARSs. The title is **Independent Accountant's Review Report**. \"Auditor's\" claims an audit nobody performed, and a compilation is a different service.\n2. **\"A review includes primarily evaluating...\"** Item 3 says the firm made inquiries and performed analytical procedures. It did not test controls or confirm balances. Choose **A review includes primarily applying analytical procedures to management's financial data and making inquiries of company management.** Reading for obvious misstatement describes a compilation.\n3. **\"A review is substantially less in scope...\"** Keep it: **[Original text]**. AR-C 90 requires both statements, the smaller scope and the absence of an opinion. The other versions express a \"limited\" or \"qualified\" opinion, but a review has no opinion of any kind.\n4. **\"obtain reasonable assurance...\"** Reasonable assurance is the audit level. Choose the version that begins **perform procedures to obtain limited assurance as a basis for reporting** and goes on to material modifications. The other version promises statements free from all misstatements, which no engagement can promise.\n5. **\"We are required to be independent...\"** Keep it: **[Original text]**. The report states this requirement, and item 2 says the firm meets it.\n6. **\"In our opinion...\"** Item 4 says nothing came to the firm's attention. Choose **Based on our review, we are not aware of any material modifications that should be made** to the statements. \"Present fairly\" is an audit opinion. Denying any form of assurance is compilation wording, and it would give the bank less than the review it asked for.\n7. **\"Nothing came to our attention... internal control...\"** Choose **[Delete Text]**. The sentence sounds like a review conclusion, which makes it tempting, but the firm did no work on controls. The other two versions make claims about controls too.\n8. **\"The supplementary information has been subjected to the auditing procedures...\"** Item 5 says the firm applied its review procedures to the schedule. Choose the version that says so, gives the same **not aware of any material modifications** conclusion, and says the schedule was not audited. The \"not audited or reviewed\" version is for a schedule the procedures did not cover.\n9. **\"March 25, Year 3.\"** Item 6 says the firm obtained sufficient evidence on **March 18, Year 3**, and the representation letter has that date. March 25 is when Pemberton sends the statements. November 4 is when the engagement letter was signed, before the year had even ended.",
       "followups": [
-        "Why is a review conclusion called negative assurance?",
-        "What if supplementary information was not reviewed?",
-        "When is the representation letter dated?"
+        "What if management had refused to sign the representation letter?",
+        "What if the firm had found a material GAAP departure?",
+        "What if the notes disclosed substantial doubt about going concern?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00044.tbs-exhibits.v1",
+      "id": "TBS-AUD-00044.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Summary.** Item 1 gives the framework and the statements covered. Item 2 is for the independence sentence. Item 3 shows what the firm did and did not do, for the procedures and assurance wording. Item 4 is for the conclusion, and item 5 for the supplementary information paragraph. Item 6 is for the report date, so separate when the evidence was obtained from when the statements go out. The bank requirement in item 1 and the revenue and showroom in item 7 change no answer.",
+      "text": "**Engagement Summary.** This is the record of what the firm did, so hold each marked passage up against it.\n\n- **Item 1.** The service named here controls the title and the level of assurance the report may claim. The item also gives the framework that the conclusion has to name. The bank's requirement explains why Pemberton wants the report, but it changes no wording.\n- **Item 2.** This is for the independence sentence. Compare what the standards require for this service with the facts about the firm.\n- **Item 3.** It holds two lists: what the firm did and what it did not do. Check the sentences on procedures, on assurance, and on internal control against both. The $40,000 cutoff for investigating fluctuations changes no answer.\n- **Item 4.** This is the result that the conclusion reports. Decide how strongly this kind of work lets the firm state it.\n- **Item 5.** This is for the Supplementary Information section. What was done to the schedule decides which wording fits.\n- **Item 6.** This is for the report date. Ask what a report date is supposed to tell the reader, and then choose between the dates in the summary. The engagement letter date in item 1 is one of the choices too.\n- **Item 7.** The revenue and the new showroom change no answer.",
       "followups": [
-        "What assurance does a review provide?",
-        "What belongs in a review report?",
-        "How is supplementary information reported in a review?"
+        "What does \"negative assurance\" mean?",
+        "What questions does the accountant ask in a review?",
+        "Which procedures does an audit include that a review does not?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00044.tbs-concept": 2,
-    "TBS-AUD-00044.tbs-steps": 1,
-    "TBS-AUD-00044.tbs-exhibits": 1
+    "TBS-AUD-00044.tbs-concept": 3,
+    "TBS-AUD-00044.tbs-steps": 2,
+    "TBS-AUD-00044.tbs-exhibits": 2
   }
 }

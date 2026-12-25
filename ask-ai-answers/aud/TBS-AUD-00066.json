@@ -3,45 +3,45 @@
   "hash": "3d164e7f4506",
   "answers": [
     {
-      "id": "TBS-AUD-00066.tbs-concept.v1",
+      "id": "TBS-AUD-00066.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A data analytic is only as good as its data. The auditor must get the whole population from the right source, check it is complete, and clean it without changing what it means.\n\n- **Request.** Use system data with documented query parameters, all records, the fields to join on, and text for identifiers.\n- **Completeness.** Agree the file to system control totals, and reconcile it to the ledger.\n- **Preparation.** Convert formats and remove non-records, documenting each step.\n- **Preservation.** Keep real records and meaningful blanks.\n\nYelverton's test for fictitious or former employees depends on every payment being present. See [Requesting Data](/aud/audit-evidence-and-procedures/audit-data-analytics#requesting-data).",
+      "text": "An analytic tests only the data it is given. If a payment never reaches the file, or a format error stops two records from matching, the result looks clean or wrong for reasons that have nothing to do with the client's payroll. Most of the work is therefore done before the analytic runs.\n\n- **Ask for the right data.** Take it from the system of record, not from someone with a reason to change it, and know which query produced it. Ask for the whole population. Any filter that sounds efficient may remove the very items the test is looking for.\n- **Ask for the right fields.** Work backward from the tests. Two tables can be joined only through a field that identifies each record uniquely, and names do not do that.\n- **Protect identifiers.** An ID or an account number is a label, even when it is made of digits. Stored as a number, it loses its leading zeros.\n- **Prove completeness twice.** Agreeing the file to the system's own totals shows that the extract dropped nothing. Reconciling it to the general ledger shows whether anything was paid outside the system. Wages expense includes accruals, so adjust for them to get to cash paid.\n- **Clean without changing the facts.** Fix formats, remove what is not a record, and document each step. Keep every real record, even an odd one. Before you fill in a blank, ask what the blank says.\n- **Make changes in your own copy.** Asking the client to edit the data gives up control over the evidence.\n\nFor Yelverton, keep in mind the three things the plan compares: IDs, dates, and bank accounts. See [Transforming Data](/aud/audit-evidence-and-procedures/audit-data-analytics#transforming-data).",
       "followups": [
-        "Why must the data be reconciled to the ledger?",
-        "What is a data dictionary?",
-        "How do analytics support tests of details?"
+        "What is the difference between a primary and a foreign key?",
+        "What are the five steps of an audit data analytic?",
+        "Which measurement scale does an employee ID belong to?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00066.tbs-steps.v2",
+      "id": "TBS-AUD-00066.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "In the request:\n\n1. **Source (B2).** Use an extract by IT from the payroll system, with parameters documented; a manager's spreadsheet can be altered.\n2. **Records (B3).** Take every Year 2 payment, including off-cycle runs, voids and reversals. Filtering could drop the suspicious ones.\n3. **Fields (B4).** Join the payroll register and HR master by employee ID, with status dates and bank accounts, because each flag in the plan compares a payment with the employee's HR record.\n4. **Format (B5).** Ask for delimited text with ID and bank account as text, since a number format drops leading zeros. A data dictionary explains each field.\n5. **Completeness (B6).** Get the system's own record count and gross pay total, using the same parameters. They show whether the extract dropped or added records.\n\nFor the amounts:\n\n6. **Records (B2).** The Extraction Log shows 41,318 lines, and each of the 26 pay runs adds one header line. The difference, 41,292, is the number of payment records.\n7. **Gross pay paid (B3).** Start with wages expense, remove the Year 2 ending accrual not yet paid, and add the Year 1 accrual paid in Year 2: $30,869,500 - $1,011,400 + $948,200 = $30,806,300.\n8. **Difference (B4).** Compare the implied pay with the file's gross pay: $30,806,300 - $30,746,300 = $60,000.\n\nFor the profile notes:\n\n9. **Headers (B2).** Header lines are not payments. Remove the rows, document it, and agree the rest to the control totals.\n10. **IDs, dates, spaces (B3, B4, B7).** Convert or reformat so values match across files, and document each step. Otherwise joins and comparisons fail.\n11. **Negative pay (B5).** Keep the records and flag them; they are real and in the control totals.\n12. **Blank termination dates (B6).** Leave these as they are, because a blank shows the employee was still employed at year end.\n13. **Manual checks (B8).** Obtain the missing payments and add them to the population, since they carry higher risk.",
+      "text": "1. **Source (first table, B2).** Choose **An extract run by Yelverton's IT staff from the payroll system, with the query parameters documented**. The payroll manager's spreadsheet comes from the person best placed to hide a fictitious employee. Tax filings show only totals, and scanned registers cannot be analyzed as they are.\n2. **Records (B3).** Choose **Every payment record with a pay date in Year 2, including off-cycle runs, voided payments and reversals**. Active employees only would drop the former employees the plan looks for, and a $2,500 floor would drop small payments. Choosing by pay period would miss the January 9 run, which paid for work done in Year 1.\n3. **Fields (B4).** Each flag in the Analytic Plan compares a payment with an HR record. Choose **Payroll register and the HR employee master, joined by employee ID, with status dates and bank accounts**.\n4. **Format (B5).** Choose **Delimited text file, with employee ID and bank account defined as text fields, plus a data dictionary**. A number format drops leading zeros.\n5. **Completeness (B6).** Choose **The payroll system's own record count and gross pay total, run with the same query parameters**. The manager's representation is not independent, and a list of users says nothing about missing records.\n6. **Record count (second table, B2).** The Extraction Log shows 41,318 lines, with one header line for each of the 26 pay runs: 41,318 - 26 = **41,292**. The control report has the same count.\n7. **Gross pay paid (B3).** Take off the Year 2 accrual, which was paid in Year 3, and add the Year 1 accrual, which was paid in Year 2: $30,869,500 - $1,011,400 + $948,200 = **$30,806,300**.\n8. **Difference (B4).** $30,806,300 - $30,746,300 = **$60,000**. The file agrees with the payroll system, so this amount was charged to wages outside it.\n9. **Header lines (third table, B2).** They are not payments: **Remove the rows, document the step, and agree the remaining records to the control totals**.\n10. **IDs, dates, and bank accounts (third table, B3, B4, and B7).** Lost zeros, two date formats, and trailing spaces would each spoil a comparison that the plan relies on. For all three, choose **Convert or reformat the field so the values match across the files, and document the step**.\n11. **Negative gross pay (third table, B5).** Reversals are real records and are part of the control totals: **Keep the records and flag them for the analytic, rather than deleting them**.\n12. **Blank termination dates (third table, B6).** A blank means still employed. **Leave the values as they are; the blanks carry meaning that the analytic needs**.\n13. **Manual checks (third table, B8).** These explain the $60,000, and they bypassed the payroll system: **Obtain the missing payments from Yelverton and add them to the population before running the analytic**. Size does not matter, because the test looks for single improper payments.",
       "followups": [
-        "Why not ask payroll to fix the file?",
-        "Why can't a small difference be ignored?",
-        "What does the shared bank account test find?"
+        "What should the team do with each flagged payment?",
+        "What if the analytic flags nothing?",
+        "What does a join between payroll and HR records show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00066.tbs-exhibits.v1",
+      "id": "TBS-AUD-00066.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Analytic Plan.** This says what the data must support. Use its tests to choose the source, records, fields, and format, and to judge how each profile note could affect a test.\n\n**Extraction Log.** Use the line count and pay runs for the record count. Use wages expense, the two accruals, and the file's gross pay for the other amounts. The control report helps judge completeness. The note under the table explains how the accruals relate to expense.\n\n**Data Profile Notes.** Each note is one row of the third table, plus the header lines from the Extraction Log. For each, ask whether it is a format problem, a real record, meaningful, or missing data.",
+      "text": "**Analytic Plan.** This is the measure for every choice in the first and third tables, because the data must support these tests.\n\n- **The flags.** Note what each one compares: an ID, a date, or a bank account. That tells you which tables and fields the request needs, and which format problems would spoil a match.\n- **The objective.** It names fictitious and former employees. Check each choice of source and records for whether it could leave such people out.\n- **The last bullet.** It says when the team may rely on the data, which bears on how to treat a reconciling difference.\n\n**Extraction Log.** This supplies the three amounts in the second table and the header lines in the third.\n\n- **Lines and pay runs.** Read how IT built the file before you turn lines into payment records.\n- **The control report.** Use it to check your count and the file's gross pay.\n- **Wages expense and the two accruals.** The note under the table gives the formula for expense. Rearrange it to get gross pay paid, and take care over which accrual was paid in which year.\n- **The production date.** It changes no answer.\n\n**Data Profile Notes.** Each note is one row of the third table. Sort it first, and the choice follows.\n\n- **Is the same fact written in different ways?** Look at how each file stores the field in notes 1, 2, and 5.\n- **Is it a real record that looks odd?** Ask what note 3 says about the negative amounts, and whether the control totals include them.\n- **Does an empty field tell you something?** Read what the 1,604 blanks in note 4 stand for.\n- **Is something missing altogether?** Tie note 6 to the difference you computed, and ask what these payments have in common.",
       "followups": [
-        "How do accruals change wages expense?",
-        "What should control totals match?",
-        "Why do data formats matter when joining files?"
+        "What should a data extraction request include?",
+        "What can go wrong when data are loaded into software?",
+        "How do structured and unstructured data differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00066.tbs-concept": 1,
-    "TBS-AUD-00066.tbs-steps": 2,
-    "TBS-AUD-00066.tbs-exhibits": 1
+    "TBS-AUD-00066.tbs-concept": 2,
+    "TBS-AUD-00066.tbs-steps": 3,
+    "TBS-AUD-00066.tbs-exhibits": 2
   }
 }

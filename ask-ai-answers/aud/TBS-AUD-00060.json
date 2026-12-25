@@ -3,45 +3,45 @@
   "hash": "15326a2b4940",
   "answers": [
     {
-      "id": "TBS-AUD-00060.tbs-concept.v2",
+      "id": "TBS-AUD-00060.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "In an agreed-upon procedures engagement, the accountant performs set procedures and reports the findings, with no opinion or conclusion.\n\n- **Report.** The title includes \"independent\". The report names the responsible party and says that the work followed the attestation standards.\n- **Findings.** They state factual results in full, unless an agreed threshold applies, which the report describes.\n- **Independence.** The accountant must be independent of the responsible party.\n- **Restricted use.** An alert is optional under SSAE 19.\n\nHere, the bank engaged the firm, but Maplecrest prepared the documents. See [Agreed-Upon Procedures Engagements](/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements).",
+      "text": "An agreed-upon procedures engagement gives users facts, not assurance. The engaging party decides which procedures serve its purpose, the practitioner performs exactly those, and the report says what each one showed. Users draw their own conclusions. Any sentence that judges, reassures, or advises therefore does not belong in the report.\n\n- **Three roles.** The engaging party asks for the work and acknowledges that the procedures suit its purpose. The responsible party answers for the documents being tested. The practitioner answers only for doing the procedures and reporting the results. The report keeps the three apart.\n- **Findings.** Each one states what was done and what it showed. \"Fairly stated\" is the language of an opinion, \"nothing came to our attention\" is the language of a review, and \"reasonable\" is too vague to be a fact.\n- **Complete reporting.** Every finding is reported, because materiality is not a filter here. The exception is a limit that the engaging party agreed to. The report then has to describe it, so readers know that something was left out.\n- **Independence.** It is still required, but in a modified form. What matters is independence from the party responsible for the documents.\n- **Restricted use.** A restriction is not automatic. The practitioner adds an alert when it decides that one is needed.\n- **Title and standards.** The title includes the word \"independent\", and the report names the standards that govern this service, not those for an audit or a review of financial statements.\n\nFor each passage, work out who engaged the firm, who prepared the documents, what the parties agreed about reporting, and what each procedure asked for. See [Agreed-Upon Procedures Engagements](/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements).",
       "followups": [
-        "How does an agreed-upon procedures report differ from a review?",
-        "Who must acknowledge that the procedures are appropriate?",
-        "When may use of a report be restricted?"
+        "Can procedures be changed after the engagement starts?",
+        "Must the responsible party give a written assertion?",
+        "What makes a procedure too vague to agree to?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00060.tbs-steps.v1",
+      "id": "TBS-AUD-00060.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Title.** Use \"Independent Accountant's Report\", since an agreed-upon procedures report's title must include the word \"independent\".\n2. **Responsibility.** Say Maplecrest is responsible for the schedule and certificate, because it prepared them. The bank only engaged the firm.\n3. **Schedule finding.** Keep the original text. The schedule footed and agreed with account 1200, so the factual finding is no exceptions.\n4. **Account differences.** List the $640 and $2,150 differences, and state that $250 or less went unreported as the bank agreed.\n5. **Ratio.** Say the recomputed 1.31 agreed with the certificate, which is what the procedure asked. An opinion on compliance would give assurance.\n6. **Standards.** Name the AICPA attestation standards, which govern this work.\n7. **No examination or review.** Keep the original text, because the report must disclaim any opinion or conclusion.\n8. **Independence.** Name Maplecrest Senior Living Inc., the responsible party. The independence requirement does not extend to the bank, which engaged the firm.\n9. **Restriction.** Keep the original text, which says the report is intended solely for the bank and Maplecrest. The engagement letter provides for this alert, though the standard does not require it.\n10. **Recommendation.** Delete the text, because users draw their own conclusions from findings.",
+      "text": "1. **\"Report on Agreed-Upon Procedures.\"** The title must include the word \"independent\", so choose **Independent Accountant's Report**. A review report title would promise limited assurance.\n2. **\"Northgate Community Bank is responsible...\"** The engagement letter says Maplecrest prepared both documents and is responsible for them. The bank only engaged the firm. Choose **Maplecrest Senior Living Inc. is responsible for the schedule and the certificate.**\n3. **\"We found no exceptions...\"** Keep it: **[Original text]**. The Summary of Results says the schedule foots to $1,286,400 and agrees with account 1200, so this is a plain fact. The other versions state an opinion or a review conclusion.\n4. **\"We found that the resident balances were fairly stated...\"** This is an opinion. The workpaper shows four differences: $120, $640, $180, and $2,150. The engagement letter says that differences of $250 or less will not be reported and that the report will describe the threshold. That leaves account 1147 ($640) and account 1302 ($2,150). Choose the version that lists these two and adds **As agreed with Northgate Community Bank, differences of $250 or less were not reported.** Without that sentence, readers would think there were only two.\n5. **\"We recomputed the ratio as 1.31, which exceeds...\"** The recomputation is $3,144,000 ÷ $2,400,000 = 1.31, the same as in the certificate. The procedure asked for nothing more, so choose **We recomputed the ratio as 1.31, which agreed with the ratio stated in the certificate.** Whether 1.31 satisfies the 1.25 covenant is for the bank to decide.\n6. **\"auditing standards generally accepted...\"** Agreed-upon procedures fall under AT-C 215, so choose **attestation standards established by the AICPA.** The SSARSs cover preparations, compilations, and reviews of financial statements.\n7. **\"We were not engaged to and did not conduct an examination or review...\"** Keep it: **[Original text]**. The report must say this and must state that no opinion or conclusion is expressed.\n8. **\"Northgate Community Bank\"** (the independence sentence). The firm must be independent of the responsible party, so choose **Maplecrest Senior Living Inc.** Naming both goes further than the rule, which does not extend to the engaging party.\n9. **\"This report is intended solely...\"** Keep it: **[Original text]**. The engagement letter says that the report will carry this alert. The version that says AT-C 215 requires a restriction is wrong, because the alert is the practitioner's choice.\n10. **\"Based on the findings above, we recommend...\"** Choose **[Delete Text]**. The credit decision belongs to the bank. The other two versions also draw a conclusion about the renewal.",
       "followups": [
-        "Why can't the accountant give negative assurance?",
-        "What if the threshold had not been agreed?",
-        "Who is the engaging party here?"
+        "What if the bank had not agreed to a threshold?",
+        "Could the firm have examined the covenant compliance instead?",
+        "What if the bank never acknowledged the procedures were appropriate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00060.tbs-exhibits.v1",
+      "id": "TBS-AUD-00060.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Letter (Excerpt).** Check the passages about responsibility for the documents and restricted use against it. The title, standards, and independence passages rest on the attestation standards, using the parties named here. Note who engaged the firm, who prepared the documents, the reporting threshold, and the planned alert. The threshold also matters for the account finding.\n\n**Summary of Results.** Check the three findings against these results. Compare each difference with the threshold, and the recomputed ratio with what the procedure asked. The facts under the table include the acknowledgment and independence. The credit committee date and resident count change no passage.",
+      "text": "**Engagement Letter (Excerpt).** This settles who the parties are and what they agreed.\n\n- **The opening paragraph.** Note who engaged the firm and who prepared the documents. You need these two roles for the passage on responsibility and again for the one on independence.\n- **The three procedures.** Read what each one asks the firm to do. A finding should answer that and nothing more, so compare each finding in the draft with the wording of its procedure.\n- **The reporting threshold.** This is for the finding on the 30 resident accounts. Note both halves of the sentence: what will be left out, and what the report will say about it.\n- **The alert.** Compare the reason given here for restricting the report with the reasons in the choices.\n- **The size of the line of credit.** The $14,000,000 changes no answer.\n\n**Summary of Results.** This supplies the facts for the three findings.\n\n- **Procedure 1.** Check whether the totals agree, and then whether the draft reports that as a fact or as a judgment.\n- **Procedure 2.** Sort the differences by the threshold in the engagement letter.\n- **Procedure 3.** Set the recomputed ratio beside the ratio in the certificate. Ask whether comparing it with the loan agreement's minimum was part of the procedure.\n- **The notes under the table.** The signed acknowledgment supports a paragraph that is not marked. The committee's meeting date, the three communities, and the 412 residents change no answer.\n\nThe title and the standards passage rest on the attestation standards rather than on either exhibit.",
       "followups": [
-        "What must an agreed-upon procedures report contain?",
-        "How should a finding be worded?",
-        "Why does the responsible party matter for independence?"
+        "Who decides whether agreed-upon procedures are enough?",
+        "What does a review report say that this one cannot?",
+        "Does every agreed-upon procedures report restrict its use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00060.tbs-concept": 2,
-    "TBS-AUD-00060.tbs-steps": 1,
-    "TBS-AUD-00060.tbs-exhibits": 1
+    "TBS-AUD-00060.tbs-concept": 3,
+    "TBS-AUD-00060.tbs-steps": 2,
+    "TBS-AUD-00060.tbs-exhibits": 2
   }
 }

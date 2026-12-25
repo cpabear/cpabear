@@ -3,45 +3,45 @@
   "hash": "03b43ff46ed3",
   "answers": [
     {
-      "id": "TBS-AUD-00021.tbs-concept.v2",
+      "id": "TBS-AUD-00021.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "For payables, the main risk is usually that liabilities are missing, so the auditor looks outside the recorded balances.\n\n- **Completeness.** A test that starts from the listing cannot find what was left off it. Start from later payments, or confirm with vendors, including those with zero balances.\n- **Existence.** Vouch recorded payables back to purchase orders, receiving reports, and invoices.\n- **Cutoff.** The liability belongs to the period when ownership of the goods passed or the services were received, not when they were invoiced or paid.\n- **Debit balances.** What a vendor owes the company is an asset, not a reduction of what other vendors are owed.\n\nFor Cobblestone, first decide whether each risk is that something is missing, fictitious, misdated, or misstated. See [The Search for Unrecorded Liabilities](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities).",
+      "text": "A company that wants to look healthier leaves bills out, so the main worry with payables is what the records do not show. The auditor first names the possible error, then picks a starting point from which it could be found.\n\n- **Something is missing.** A sample drawn from the payables listing holds only what was recorded. The auditor starts outside it, with later payments, receiving records, or the vendors themselves.\n- **Something is not real.** The auditor starts from the recorded amount and looks for proof that goods were ordered and arrived. Evidence that a suspected person could control is worth little.\n- **Something is in the wrong year.** The auditor compares when goods arrived with when the purchase was recorded.\n- **An amount is wrong.** The item belongs in the records, so the question is how much. Later bills often give the answer to an estimate.\n- **When a liability exists.** Services create one as they are performed. Goods create one when ownership passes: at shipment under FOB shipping point, and on delivery under FOB destination. The dates of the invoice and the payment do not decide it.\n- **Vendors that owe the company.** A debit balance is a claim on that vendor, so it is an asset. It cannot be offset against what the company owes to others.\n\nFor Cobblestone, put each risk into one of the first four groups. Then, for each payment, find when the service was performed or the goods became Cobblestone's, and what the books already show. See [The Search for Unrecorded Liabilities](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities).",
       "followups": [
-        "Why confirm vendors with zero balances?",
-        "How do payables confirmations differ from receivable confirmations?",
-        "What is the difference between vouching and tracing?"
+        "What is the three-way match?",
+        "How long should the search for unrecorded liabilities run?",
+        "When does a purchase commitment create a loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00021.tbs-steps.v2",
+      "id": "TBS-AUD-00021.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Missing suppliers (B2, C2).** Selecting from the listing cannot find a payable left off it, and Cobblestone discards vendor statements. Send blank confirmation requests to vendors chosen from the vendor master file, including zero balances. This tests Completeness.\n2. **Early Year 3 arrivals (B3, C3).** Purchases are recorded at invoice approval, not receipt. Compare receiving reports dated around December 31 with the period in which each purchase was recorded. This tests Cutoff.\n3. **Lakeshore balance (B4, C4).** Vouch recorded payables to purchase orders, receiving reports, and vendor invoices, to see that goods were ordered and received. A confirmation could go to a post office box the clerk controls. This tests Existence.\n4. **Accrual estimates (B5, C5).** The accruals are recorded, but their amounts are estimates, and later invoices show the actual cost. Recalculate the accruals from invoices received after year end and the days of service before year end. This tests Accuracy, valuation and allocation.\n5. **Calloway & Pruitt (entry 1).** The legal work was done in Year 2, so Cobblestone owed for it at year end, even with a January invoice. Debit Professional fees expense and credit Accounts payable for $26,500.\n6. **Kesterline ovens (entry 2).** Shipped FOB destination, the ovens belonged to Kesterline until they arrived on January 6, Year 3. Cobblestone correctly recorded nothing in Year 2: No entry required.\n7. **Debit balances (entry 3).** Larchmont's agreed refund of a duplicate payment is a receivable. Ostrander's advance for undelivered shelving is a prepayment, not inventory. Netting them understated payables:\n\n```journal\nDr. Other receivables[a] 11,200\nDr. Prepaid expenses[a] 6,300\nCr. Accounts payable[l] 17,500\n```",
+      "text": "1. **Missing suppliers (B2 and C2).** The planning notes say that Hartwell and Brisco show no balance and that vendor statements are discarded. A payable that was left out cannot be found from the listing, so choose **Send blank confirmation requests to vendors selected from the vendor master file, including vendors with no year-end balance**. The blank form makes the vendor state the amount. The assertion is **Completeness**. Writing to the vendors with the largest balances would miss these two.\n2. **Early January arrivals (B3 and C3).** Purchases are recorded when the invoice is approved, not when goods arrive. Choose **Compare receiving reports dated shortly before and after December 31 with the period in which each purchase was recorded**. The purchases are real and only the year is in doubt, so the assertion is **Cutoff**.\n3. **Lakeshore (B4 and C4).** Start from the recorded $48,000 and look for proof that goods arrived: **Vouch recorded payables to purchase orders, receiving reports and vendor invoices**. The assertion is **Existence**. A confirmation would go to a post office box, and the clerk who added the vendor could be the one to answer it.\n4. **Freight and utilities (B5 and C5).** The controller estimates them from the prior month's invoices. Choose **Recalculate the accruals from invoices received after year end and the days of service before year end**. The accruals are recorded and the amount is in doubt, so the assertion is **Accuracy, valuation and allocation**.\n5. **Calloway & Pruitt (entry 1).** The lawyers worked from November 12 to December 19, Year 2, so Cobblestone owed the fee at year-end. The January invoice and payment do not change that:\n\n```journal\nDr. Professional fees expense[x] 26,500\nCr. Accounts payable[l] 26,500\n```\n\n6. **Kesterline (entry 2).** The ovens were shipped FOB destination and arrived on January 6, Year 3. At year-end they still belonged to Kesterline, and Cobblestone owed nothing. It recorded the purchase in Year 3 correctly: **No Entry Required**.\n7. **Debit balances (entry 3).** Larchmont agreed to refund the second payment, so its $11,200 is a receivable. Ostrander was paid in advance for shelving not yet delivered, so its $6,300 is a prepayment, not inventory. Netting them hid $11,200 + $6,300 = $17,500 of what Cobblestone owes its other vendors:\n\n```journal\nDr. Other receivables[a] 11,200\nDr. Prepaid expenses[a] 6,300\nCr. Accounts payable[l] 17,500\n```\n\nAccounts payable then rises to $1,482,500 + $17,500 = $1,500,000 before the legal fee, the total owed to vendors with credit balances.",
       "followups": [
-        "Why can't vouching find unrecorded liabilities?",
-        "How would FOB shipping point change the oven entry?",
-        "Why can't debit balances be netted against payables?"
+        "What if the ovens had shipped FOB shipping point?",
+        "Which control should have stopped Larchmont's second payment?",
+        "What could data analytics show about Lakeshore?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00021.tbs-exhibits.v1",
+      "id": "TBS-AUD-00021.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Payables Planning Notes.** Each of the four risks comes from one row. For missing payables, note the suppliers with no balance and what happens to vendor statements. Note when purchases are recorded, for the early January arrivals. For Lakeshore, note who added it, its address, and who can approve its invoices. For accruals, note how the estimate is made. You can skip the CFO's bonus and the inventory count when picking procedures.\n\n**Search for Unrecorded Liabilities.** Use the Calloway and Kesterline rows for entries 1 and 2. For each, compare when the service was performed, or when ownership passed, with December 31. The last column shows what Cobblestone already recorded.\n\n**Accounts Payable Listing Summary.** This is for entry 3. Read the cause of each debit balance to decide which kind of asset it is.",
+      "text": "**Payables Planning Notes.** Each of the four risks comes from one row of this table. For each row, decide what kind of error it could cause, then where a test for that error has to start.\n\n- **Suppliers.** Note which vendors have no balance and what happens to the statements that vendors send.\n- **Vendor master file.** Compare the number of vendors paid with the number on the listing. For Lakeshore, note who added it, what else that person can do, and where its mail goes.\n- **Receiving.** Compare the event that triggers recording with the event that should.\n- **Accruals.** Note how the estimate is made, and what better information will exist by the time of the audit.\n- **Management and Inventory.** The bonus gives the CFO a reason to report higher income, and inventory is audited separately. Neither changes an answer.\n\n**Search for Unrecorded Liabilities.** This is for the first two entries.\n\n- **What the invoice covers.** For Calloway, find when the work was done. For Kesterline, use the shipping terms and the dates to decide who owned the ovens on December 31.\n- **How Cobblestone recorded it.** Compare this column with what should have been recorded in Year 2.\n- **The date paid.** It tells you why the item came up in the search, not which year it belongs to.\n- **Thornbury and Ridgeway.** No entry is asked for on these two. They are useful for practice with the same comparison.\n\n**Accounts Payable Listing Summary.** This is for the third entry. Read the cause of each debit balance and ask what Cobblestone will receive from that vendor, money or goods. Then look at how the general ledger total was reached, and what the two balances did to it.",
       "followups": [
-        "What is a search for unrecorded liabilities?",
-        "How does FOB destination affect cutoff?",
-        "When is a vendor master file useful to auditors?"
+        "Why are vendor statements weaker evidence than confirmations?",
+        "Who should be able to add a new vendor?",
+        "How do payables and receivables confirmations differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00021.tbs-concept": 2,
-    "TBS-AUD-00021.tbs-steps": 2,
-    "TBS-AUD-00021.tbs-exhibits": 1
+    "TBS-AUD-00021.tbs-concept": 3,
+    "TBS-AUD-00021.tbs-steps": 3,
+    "TBS-AUD-00021.tbs-exhibits": 2
   }
 }
