@@ -1427,7 +1427,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Appropriation as a jar: an order sets money aside, the invoice takes it, and the rest stays free",
-    "question": "MCQ-BAR-01222",
+    "question": "MCQ-BAR-01229",
     "simulation": "TBS-BAR-00043",
     "chapter": "Budgetary Accounting and Encumbrances",
     "sources": [
@@ -1483,8 +1483,26 @@
   },
   {
     "number": "14.4",
+    "title": "What the city owes its retirees, with a trust and without one",
+    "folder": "14-4-pension-and-opeb-liabilities",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Two promises as tall bars, one with a trust's assets taken off it and one with nothing to take off",
+    "question": "MCQ-BAR-01013",
+    "chapter": "General and Proprietary Long-Term Liabilities",
+    "sources": [
+      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition",
+      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#measurement",
+      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#changes-in-the-net-pension-liability",
+      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#opeb-liabilities-gasb-75",
+      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#example-opeb-plan-not-administered-through-a-trust",
+      "/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75"
+    ]
+  },
+  {
+    "number": "14.5",
     "title": "Roads that are never depreciated",
-    "folder": "14-4-infrastructure-and-the-modified-approach",
+    "folder": "14-5-infrastructure-and-the-modified-approach",
     "type": "lesson",
     "minutes": 8,
     "visual": "Road with its condition score each year, held above a line by the money spent to keep it up",
@@ -1499,9 +1517,9 @@
     ]
   },
   {
-    "number": "14.5",
+    "number": "14.6",
     "title": "Money between funds: loaned, charged, given, or repaid",
-    "folder": "14-5-interfund-activity",
+    "folder": "14-6-interfund-activity",
     "type": "lesson",
     "minutes": 9,
     "visual": "Four funds with money moving between each pair, then the moves that cancel fading away",
@@ -1515,9 +1533,9 @@
     ]
   },
   {
-    "number": "14.6",
+    "number": "14.7",
     "title": "Fund balance in five layers",
-    "folder": "14-6-fund-balance-classifications",
+    "folder": "14-7-fund-balance-classifications",
     "type": "lesson",
     "minutes": 9,
     "visual": "Fund balance as five layers, with a payment drawn from the top one it may use",
@@ -1532,9 +1550,9 @@
     ]
   },
   {
-    "number": "14.7",
+    "number": "14.8",
     "title": "Net position in three parts",
-    "folder": "14-7-net-position-components",
+    "folder": "14-8-net-position-components",
     "type": "worked problem",
     "minutes": 9,
     "visual": "One bar in three parts that shift as the city borrows, builds, and is given a grant",

@@ -134,15 +134,15 @@ So let's put names on this. [st] When you vouch, you pick from the records. When
 ```screen
 # One sale leaves a trail
 svg h=400
-<defs><linearGradient id="tracing"><stop offset="0" stop-color="#b4f3c2" /><stop offset="1" stop-color="#b4f3c2" stop-opacity="0.42" /></linearGradient><linearGradient id="vouching" x1="1" x2="0"><stop offset="0" stop-color="#d3d8dd" /><stop offset="1" stop-color="#d3d8dd" stop-opacity="0.42" /></linearGradient></defs>
+<defs><linearGradient id="tracing"><stop offset="0" stop-color="#b4f3c2" stop-opacity="0.3" /><stop offset="1" stop-color="#b4f3c2" /></linearGradient><linearGradient id="vouching" x1="1" x2="0"><stop offset="0" stop-color="#d3d8dd" stop-opacity="0.3" /><stop offset="1" stop-color="#d3d8dd" /></linearGradient></defs>
 <path d="M150 176H1530" stroke="var(--text)" stroke-width="4" />
 <g data-at="c1"><circle cx="150" cy="176" r="8" fill="var(--text)" /><text x="150" y="234" text-anchor="middle">Customer's order</text></g>
 <g data-at="c2"><circle cx="495" cy="176" r="8" fill="var(--text)" /><text x="495" y="234" text-anchor="middle">Shipping document</text></g>
 <g data-at="c3"><circle cx="840" cy="176" r="8" fill="var(--text)" /><text x="840" y="234" text-anchor="middle">Sales invoice</text></g>
 <g data-at="c4"><circle cx="1185" cy="176" r="8" fill="var(--text)" /><text x="1185" y="234" text-anchor="middle">Sales journal</text></g>
 <g data-at="c5"><circle cx="1530" cy="176" r="8" fill="var(--text)" /><text x="1530" y="234" text-anchor="middle">General ledger</text></g>
-<g data-at="fwd" data-fx="fade"><path d="M150 26H1530L1568 67L1530 108H150Z" fill="url(#tracing)" /><text x="178" y="82" font-weight="600">Tracing goes forward: was it recorded?</text></g>
-<g data-at="back" data-fx="fade"><path d="M1530 294H150L112 335L150 376H1530Z" fill="url(#vouching)" /><text x="1502" y="350" text-anchor="end" font-weight="600">Vouching goes back: is it real?</text></g>
+<g data-at="fwd" data-fx="fade"><path d="M150 26H1530L1568 67L1530 108H150Z" fill="url(#tracing)" /><path d="M1530 26L1568 67L1530 108H1524.5L1562.5 67L1524.5 26Z" fill="var(--green)" /><text x="178" y="82" font-weight="600">Tracing goes forward: was it recorded?</text></g>
+<g data-at="back" data-fx="fade"><path d="M1530 294H150L112 335L150 376H1530Z" fill="url(#vouching)" /><path d="M150 294L112 335L150 376H155.5L117.5 335L155.5 294Z" fill="var(--text)" /><text x="1502" y="350" text-anchor="end" font-weight="600">Vouching goes back: is it real?</text></g>
 ```
 
 Here's another way to see it. Every sale leaves a trail. [c1] First there's the customer's order. [c2] The warehouse ships the goods. [c3] Somebody sends an invoice. [c4] It goes in the sales journal, [c5] and then in the general ledger. [fwd] Tracing goes forward, the same way that the sale did, from the paper to the records. [back] Vouching goes back, from the records to the paper. So in a question, find the two documents, and work out which one came first. If the auditor picked the earlier one, it's tracing. If they picked the later one, it's vouching.
