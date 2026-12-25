@@ -13,11 +13,11 @@ What is written, checked by somebody other than its writer, and looked at on its
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
 | 1.1 | ISO or NQSO: two paths to the same shares | Yes | Yes | Yes |
-| 1.2 | Restricted stock and the 83(b) bet |  |  |  |
-| 1.3 | AMT: what is added back, and the credit that comes back |  |  |  |
-| 1.4 | The kiddie tax: whose rate applies |  |  |  |
-| 1.5 | Working abroad: what is excluded and what is still taxed |  |  |  |
-| 1.6 | What an FSA, an HSA, and a 401(k) really save |  |  |  |
+| 1.2 | Restricted stock and the 83(b) bet | Yes | Yes | Yes |
+| 1.3 | AMT: what is added back, and the credit that comes back | Yes | Yes | Yes |
+| 1.4 | The kiddie tax: whose rate applies | Yes | Yes | Yes |
+| 1.5 | Working abroad: what is excluded and what is still taxed | Yes | Yes | Yes |
+| 1.6 | What an FSA, an HSA, and a 401(k) really save | Yes | Yes | Yes |
 
 ## 2. Year-end planning for individuals
 
@@ -151,3 +151,7 @@ What is written, checked by somebody other than its writer, and looked at on its
 Points in the chapters that look wrong, shorter questions that test the same point, and things the kit could not do. Nothing here has been changed.
 
 - **0.1** shows the AICPA's 2027 target dates for scores and the July 12 to August 12 window, from the TCP introduction. They will date the video.
+- **1.6, chapter:** MCQ-TCP-00096 (`docs/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement.md:363`) gives Sasha an HSA and a "health FSA" in the same year. A general-purpose health FSA rules out HSA contributions, so the stem should say "limited-purpose health FSA". The video says so in a sentence.
+- **1.5, question:** MCQ-TCP-00022 is long to read on a screen, as the plan notes. No shorter question in the chapter or its practice set tests the same point.
+- **1.3** has no picture placeholder, since a drawn return opens it, and **1.5** has none, since a drawing does.
+- **Kit:** `%` on a chart's axis makes the board's text smaller, so 1.6's chart has plain numbers there. The `xt` labels of a chart split at commas, so they cannot hold one.
