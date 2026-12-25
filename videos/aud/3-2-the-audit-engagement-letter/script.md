@@ -26,7 +26,7 @@ It's May, and the phone rings. It's the CEO of Bear Co. You finished its audit t
 # The letter comes before the work
 timeline 0..12 pad=170
 - @sent 0 w=300 September 15 ;; We send it
-- @back 1.4 ^ w=320 September 22 ;; The CEO signs
+- @back 0.5 ^ w=320 September 22 ;; The CEO signs
 - @work 3.6 w=320 November 3 ;; Fieldwork starts
 - @count 7.4 w=300 December 31 ;; Year-end
 - @rep 12 w=300 March 6 ;; The report
@@ -62,7 +62,7 @@ doc The responsibilities of the auditor
 note @call So was the CEO right? ;; No. She signed this sentence, too.
 ```
 
-The second one is the auditor's responsibilities. [gaas] We'll follow GAAS, and use our judgment, and stay skeptical. We'll study internal control, but only to plan our tests, and not to give an opinion on it. [risk] And the third one is the sentence that you need when the phone rings. It's called the inherent limitations. [un] There's an unavoidable risk that we'll miss something, even something material, [pro] and even when we do everything right. Why? Because people who steal also hide it, and they help each other lie. [call] So was the CEO right? If the audit was done properly, no. A $60,000 theft can slip past a good audit, and she agreed to that in September. This is why the letter can never say, "We will detect any fraud."
+The second one is the auditor's responsibilities. [gaas] We'll follow GAAS, and use our judgment, and stay skeptical. We'll study internal control, but only to plan our tests, and not to give an opinion on it. [risk] And the third one is the sentence that you need when the phone rings. It's called the inherent limitations. [un] There's an unavoidable risk that we'll miss something, even something material, [pro] and even when we do everything right. Why? Because people who steal also hide it, and sometimes they help each other lie. [call] So was the CEO right? If the audit was done properly, no. A $60,000 theft can slip past a good audit, and she agreed to that in September. This is why the letter can never say, "We will detect any fraud."
 
 ## What management does (mgmt)
 
@@ -203,4 +203,4 @@ Hold each one up against the six. [f] The fee and the billing [x1] are in nearly
 
 ## Where to go next (outro)
 
-So when a client says, "We paid you to catch that," you know where to look. [links] The chapter is free on cpabear.com, along with a full sample letter and practice questions. [next] In the next video, we'll open a simulation, and fix a draft of this same letter that nobody should sign. [date] See you there.
+So when a client says, "We paid you to catch that," you know where to look. [links] The chapter is free on cpabear.com, along with a full sample letter and practice questions. [next] In the next video, we'll open a simulation, and fix a draft of a letter like this one that nobody should sign. [date] See you there.

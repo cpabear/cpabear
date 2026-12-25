@@ -62,11 +62,11 @@ svg h=580
 <text x="1040" y="262">Kermode Hardware</text><text x="1640" y="262" text-anchor="end">45,000</text>
 <text x="1040" y="346">Black Bear Paint</text><text x="1640" y="346" text-anchor="end">17,000</text>
 </g>
-<path data-at="m1" data-fx="fade" d="M704 165H976M956 151L976 165L956 179" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" />
-<g data-at="p2+0.5" data-fx="fade"><path d="M704 249H916" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><circle cx="952" cy="249" r="24" fill="var(--quiet)" /><path d="M943 240L961 258M961 240L943 258" stroke="#ffffff" stroke-width="5" stroke-linecap="round" /></g>
-<g data-at="p3+0.5" data-fx="fade"><path d="M704 333H916" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><circle cx="952" cy="333" r="24" fill="var(--quiet)" /><path d="M943 324L961 342M961 324L943 342" stroke="#ffffff" stroke-width="5" stroke-linecap="round" /></g>
-<g data-at="p4+0.5" data-fx="fade"><path d="M704 417H916" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><circle cx="952" cy="417" r="24" fill="var(--quiet)" /><path d="M943 408L961 426M961 408L943 426" stroke="#ffffff" stroke-width="5" stroke-linecap="round" /></g>
-<g data-at="p5+0.5" data-fx="fade"><path d="M704 501H916" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><circle cx="952" cy="501" r="24" fill="var(--quiet)" /><path d="M943 492L961 510M961 492L943 510" stroke="#ffffff" stroke-width="5" stroke-linecap="round" /></g>
+<path data-at="m1" data-hide="1" data-fx="fade" d="M704 165H976M956 151L976 165L956 179" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" />
+<g data-at="p2+0.5" data-hide="1" data-fx="fade"><path d="M704 249H916" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><circle cx="952" cy="249" r="24" fill="var(--quiet)" /><path d="M943 240L961 258M961 240L943 258" stroke="#ffffff" stroke-width="5" stroke-linecap="round" /></g>
+<g data-at="p3+0.5" data-hide="1" data-fx="fade"><path d="M704 333H916" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><circle cx="952" cy="333" r="24" fill="var(--quiet)" /><path d="M943 324L961 342M961 324L943 342" stroke="#ffffff" stroke-width="5" stroke-linecap="round" /></g>
+<g data-at="p4+0.5" data-hide="1" data-fx="fade"><path d="M704 417H916" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><circle cx="952" cy="417" r="24" fill="var(--quiet)" /><path d="M943 408L961 426M961 408L943 426" stroke="#ffffff" stroke-width="5" stroke-linecap="round" /></g>
+<g data-at="p5+0.5" data-hide="1" data-fx="fade"><path d="M704 501H916" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><circle cx="952" cy="501" r="24" fill="var(--quiet)" /><path d="M943 492L961 510M961 492L943 510" stroke="#ffffff" stroke-width="5" stroke-linecap="round" /></g>
 ```
 
 So we go to January. Sooner or later, a company has to pay its bills, and here are the ones that Koala paid. Was each one on the December list? [p1] Cub Lumber, $58,000. [m1] There it is, so that one's fine. [p2] Sloth Security. Not there. [p3] Moon Bear Fabrics isn't there, either. [p4] Neither is Kodiak Freight, [p5] and neither is Panda Machines. So are all four of them missing? [pause 1.5] We can't tell yet. There's nothing wrong with paying a bill in January. It depends on what the bill was for.
@@ -98,7 +98,7 @@ So we pull the invoice and the receiving report for each one. [s1] Sloth had gua
 ## The date on the invoice (date)
 
 ```screen
-# The date that counts is the day it came in
+# What counts is when the guards worked
 timeline 0..10
 - @work span green 0..5 Guards at work
 - @ye 5 December 31
@@ -109,7 +109,7 @@ journal December 31
 - @cr Cr Accounts payable | 36,000
 ```
 
-Now, look at the invoice from Sloth. [inv] It's dated January 5. So somebody at Koala is going to tell you that it's a January bill. It sounds right, doesn't it? [work] But the guards worked in December. [ye] By year-end, Koala already owed them. The invoice came later, [paid] and so did the payment, and neither one changes that. The exam likes to put that date in front of you. Look past it, and find the day that the goods or the services came in. [dr] So we propose an entry, as of December 31. The expense goes up, [cr] and so does what Koala owes.
+Now, look at the invoice from Sloth. [inv] It's dated January 5. So somebody at Koala is going to tell you that it's a January bill. It sounds right, doesn't it? [work] But the guards worked in December. [ye] By year-end, Koala already owed them. The invoice came later, [paid] and so did the payment, and neither one changes that. The exam likes to put that date in front of you. Look past it, and find the day that the goods became Koala's, or that the work was done. [dr] So we propose an entry, as of December 31. The expense goes up, [cr] and so does what Koala owes.
 
 ## What if nobody has paid it yet? (places)
 
@@ -131,7 +131,7 @@ timeline 0..10
 ## The vendor's side of it (statement)
 
 ```screen
-# Neither balance is right
+# Kermode says $75,000, and Koala says $45,000
 [left 50]
 doc Kermode Hardware ;; Statement, December 31
 - @i1 Invoice, December 5 | $18,000
@@ -143,8 +143,8 @@ table tight What Koala really owed |
 - @j1 A check is in the mail | $0
 - @j2 It is on the list | 45,000
 - @j3 It was never recorded | [g:12,000]
-- (total) @owe Correct balance | $57,000
-note @weak One weak spot ;; The statement goes to Koala, not to us
+- (total) @owe! Correct balance | $57,000
+note @weak One weak spot ;; It goes to Koala, not to us
 ```
 
 Here's one of those statements, from Kermode Hardware. [due] It says that Koala owes $75,000. Koala's list says $45,000. So who's right? [pause 1] Take it a line at a time. [i1] The first invoice is for $18,000. Koala mailed a check for it on December 30, and Kermode didn't record it until January. [j1] That's only timing, so there's nothing to fix. [i2] The second one [j2] is the $45,000 on Koala's list. [i3] And the third one is $12,000, for goods that shipped on December 27, FOB shipping point. [j3] Koala never recorded it. [owe] So Koala owed $57,000, and neither number was right. That's good evidence, but there's a weak spot. [weak] The statement gets mailed to Koala, not to us. Somebody could change it, or just not show it to you.
@@ -200,12 +200,12 @@ So let's add it up. [b1] The list said $120,000. [b2] January's payments gave us
 # Start where the bill left a trace
 recap
 - @r1 Look at payments after year-end | Were they on the list?
-- @r2 Find when it came in | Not when it was billed or paid
+- @r2 Find when it was owed | Not when it was billed or paid
 - @r3 Go through vendor statements | Which side is right?
 - @r4 Confirm the regular vendors | Even with a zero balance
 ```
 
-[r1] Start with what the company paid after year-end. [r2] For each payment, find the day that the goods or the services came in. [r3] When a vendor's statement doesn't agree, go through it line by line. [r4] And when you confirm, write to the vendors that the company uses all the time, whatever the balance is.
+[r1] Start with what the company paid after year-end. [r2] For each payment, find the day that the goods became the company's, or that the work was done. [r3] When a vendor's statement doesn't agree, go through it line by line. [r4] And when you confirm, write to the vendors that the company uses all the time, whatever the balance is.
 
 ## One from the book (question)
 

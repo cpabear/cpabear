@@ -69,10 +69,10 @@ svg h=330
 <g data-at="col"><icon name="building" x="840" y="60" size="92" /><text x="840" y="216" text-anchor="middle" font-weight="500">Sloth</text><text x="840" y="264" text-anchor="middle" class="ax">Collects it for a fee</text></g>
 <arrow data-at="kod" x="1010" y="106" width="300" class="green" text="Passes it on" />
 <g data-at="kod"><icon name="bell" x="1500" y="60" size="92" /><text x="1500" y="216" text-anchor="middle" font-weight="500">Kodiak Alarms</text><text x="1500" y="264" text-anchor="middle" class="ax">Owns the $40,000</text></g>
-text @trap They exist, but ==@trap2 not for Sloth==
+text @trap They are real, but ==@trap2 not Sloth's==
 ```
 
-Next, look at the line that says "billed for Kodiak." [cus] We write to those customers, and they're real. They say that they owe $40,000. So we're done, right? No. We read the contract. [col] Sloth only sends out the bills, and collects the money, [kod] and then it passes all of it on to another company, Kodiak Alarms. It keeps a small fee. So this is the rented truck. [trap] It's real, it's right there in the driveway, [trap2] and it isn't yours. And look at what our first test told us. The customers said, yes, we owe this. That's true. It just didn't answer the second question.
+Next, look at the line that says "billed for Kodiak." [cus] We write to those customers, and they're real. They say that they owe $40,000. So we're done, right? No. We read the contract. [col] Sloth only sends out the bills, and collects the money, [kod] and then it passes the money on to another company, Kodiak Alarms, and gets a small fee for the work. So this is the rented truck. [trap] It's real, it's right there in the driveway, [trap2] and it isn't yours. And look at what our first test told us. The customers said, yes, we owe this. That's true. It just didn't answer the second question.
 
 ## What isn't on the list (complete)
 
@@ -81,7 +81,7 @@ strip 3
 # Completeness: what did Sloth leave out?
 timeline 0..10 pad=170
 - @job 1.5 December 18 ;; Alarm put in
-- @ye 5 December 31 ;; Year-end
+- @ye 5.6 December 31 ;; Year-end
 - @bill 8.5 January 9 ;; Bill sent
 - @sp span green 1.5..8.5 Owed $25,000, and not on the list
 note @nolist Do not start from the list ;; @from Start from the job sheets
@@ -98,7 +98,7 @@ stack max=80000 Honey Entertainment owes $80,000
 - @get green 25000 $25,000 ;; What Sloth can expect
 - (hatch) @lose 55000 $55,000 ;; What it will not get
 [left 50]
-note @look What we do ;; See how late they are, and who has paid since
+note @look What we do ;; See who is late, and who has paid
 [right]
 note @out At the right amount ;; What Sloth expects to collect
 ```
@@ -119,7 +119,7 @@ bridge h=400 $
 - @b5 (total) Really | 300,000
 ```
 
-Let's put it all together. [b0] Sloth said $400,000. [b1] Take out the motel that was never there. [b2] Take out Kodiak's money. [b3] Put in the job that they forgot to bill. [b4] And take out what Honey won't pay. [b5] That's $300,000, so Sloth's number was a third too high. And no single test would have found all of that. The letters caught the motel. A contract caught Kodiak, a job sheet caught the missing bill, and the late payments caught Honey.
+Let's put it all together. [b0] Sloth said $400,000. [b1] Take out the motel that was never there. [b2] Take out Kodiak's money. [b3] Put in the job that they billed too late. [b4] And take out what Honey won't pay. [b5] That's $300,000, so Sloth's number was a third too high. And no single test would have found all of that. The letters caught the motel. A contract caught Kodiak, a job sheet caught the missing job, and the late payments caught Honey.
 
 ## A photo and a movie (movie)
 
@@ -181,7 +181,7 @@ So here's what to ask about any number. [r1] Is it there? [r2] Is it ours? [r3] 
 
 ## One from the book (question)
 
-Here's one from the book. Polar sold some of its customer accounts to somebody else, and the buyer can't give them back. The auditor takes the list of accounts that were sold, and compares it with the year-end list. So what's the worry here? [stop] Stop the video here, and work it out. [pause 8]
+Here's one from the book. Polar sold some of its customer accounts to a finance company, and if a customer doesn't pay, that's the buyer's loss. The auditor takes the list of accounts that were sold, and compares it with the year-end list. So what's the worry here? [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 

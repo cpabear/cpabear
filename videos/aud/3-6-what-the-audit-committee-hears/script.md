@@ -101,7 +101,7 @@ strip 3
 [left 64]
 list numbers
 - @t1 A fight with the CFO over old lamps, now settled
-- @t2 $9,000 of errors that he won't fix, and not material
+- @t2 $9,000 of errors that he won't fix: not trivial, not material
 - @t3 A clerk who stole $2,000 of lamps
 - @t4 A control that failed until Panda fixed it in November
 [right]
@@ -116,7 +116,7 @@ table What happened | The committee? | Why
 strip done 3 @a4 More than you'd think
 ```
 
-It's March, and you're almost done. Here are four things from your notes. [t1] You and the CFO disagreed about how much some old lamps were worth. After two meetings, he came around. [t2] You found $9,000 of errors that he won't fix, and they aren't material. [t3] A clerk stole $2,000 worth of lamps. [t4] And one of Panda's important controls didn't work, until they fixed it in November. Which of these does the committee have to hear about? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The disagreement? Yes, even though it's settled, because it tells them something about how the CFO looks at the numbers. [a2] The small errors? Yes. The line isn't what's material. It's what's clearly trivial. You tell them, and you ask for the errors to be fixed. [a3] The theft? You'd tell management. The committee has to hear about fraud when it's by management, or by somebody with a key part in internal control, or when it makes the statements materially wrong. This isn't any of those. [a4] And the control? Yes. Even though it's fixed now. You'd also tell them about anything that made the audit hard, like getting papers three weeks late, and what you think of the company's policies and estimates.
+It's March, and you're almost done. Here are four things from your notes. [t1] You and the CFO disagreed about how much some old lamps were worth. After two meetings, he came around. [t2] You found $9,000 of errors that he won't fix. They aren't trivial, but they aren't material. [t3] A clerk stole $2,000 worth of lamps. [t4] And one of Panda's important controls didn't work, until they fixed it in November. Which of these does the committee have to hear about? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The disagreement? Yes, even though it's settled, because it tells them something about how the CFO looks at the numbers. [a2] The small errors? Yes. The line isn't what's material. It's what's clearly trivial. You tell them, and you ask for the errors to be fixed. [a3] The theft? You'd tell management. The committee has to hear about fraud when it's by management, or by somebody with a key part in internal control, or when it makes the statements materially wrong. This isn't any of those. [a4] And the control? Yes. Even though it's fixed now. You'd also tell them about anything that made the audit hard, like getting papers three weeks late, and what you think of the company's policies and estimates.
 
 ## The letter (letter)
 

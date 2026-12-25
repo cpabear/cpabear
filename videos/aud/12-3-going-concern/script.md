@@ -15,24 +15,24 @@ links: Going Concern: the chapter, practice questions, and simulations
 image store 4:3 ;; The owner of a small outdoor gear store switching off the lights at closing time, half the shelves empty, seen from the street at dusk
 [right]
 table tight Koala Inc. |
-- @cash Cash | $900,000
+- @cash Cash today | $900,000
 - @loss Lost each month | $70,000
 - @loan November loan | $400,000
 text @say What does our report say?
 ```
 
-Koala Inc. sells tents and hiking boots. We've finished its audit, and every number checks out. [cash] It says that it has $900,000 in cash, and it does. But look a little longer. [loss] It loses about $70,000 a month. [loan] And in November, it has to pay back a loan of $400,000. The numbers are right, and the company might not live through the year. [say] So what does an auditor say about that? [title] In this video, we'll follow Koala's cash month by month, test the plans that are supposed to save it, and end with the words that go in the report.
+Koala Inc. sells tents and hiking boots. We've finished its audit, and every number checks out. [cash] Today is March 15, and it has $900,000 in the bank. But look a little longer. [loss] It loses about $70,000 a month. [loan] And in November, it has to pay back a loan of $400,000. The numbers are right, and the company might not live through the year. [say] So what does an auditor say about that? [title] In this video, we'll follow Koala's cash month by month, test the plans that are supposed to save it, and end with the words that go in the report.
 
 ## How far ahead we look (window)
 
 ```screen
 # One year, but from which day?
-timeline 0..15.4 pad=150
-- @ye 0 December 31 ;; Year 1
-- @av 3.2 March 15 ;; Available
-- @dec 12 December 31 ;; Year 2
-- @mar 15.2 March 15 ;; Year 3
-- @gs span green 3.2..15.2 Koala: one year from here
+timeline 0..14.6 pad=130
+- @ye 0 w=230 December 31 ;; Year 1
+- @av 2.5 March 15 ;; Available
+- @dec 12 w=230 December 31 ;; Year 2
+- @mar 14.5 March 15 ;; Year 3
+- @gs span green 2.5..14.5 Koala: one year from here
 - @is span gray row=2 0..12 PCAOB: no more than one year from the balance sheet
 note @gaap A public company's management counts the way Koala's does ;; Only its auditor's period is shorter
 ```
@@ -57,15 +57,14 @@ How did we get worried about Koala? We were just doing the audit. [s1] The incom
 
 ```screen
 # The cash runs out in November
-chart h=640 x=0..12 y=-400..1000:200 $ xt="0 March 15, 4 July 15, 8 November 15, 12 March 15"
+chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 November 15, 12 March 15"
 - @zero hline gray 0
-- @l1 line dark 0,900 8,340 dur=2.4
-- @l2 line green 8,340 8,-60
-- @l3 line green 8,-60 12,-340 dur=1.6
-- @beg dot dark 0,900 at=0.25,960 ;; $900,000
-- @due dot dark 8,340 at=8.25,400 ;; The loan comes due
-- @short dot green 12,-340 at=9.6,-370 ;; $340,000 short
-small In thousands of dollars
+- @l1 line dark 0,900000 8,340000 dur=2.4
+- @l2 line green 8,340000 8,-60000
+- @l3 line green 8,-60000 12,-340000 dur=1.6
+- @beg dot dark 0,900000 at=0.25,960000 ;; $900,000
+- @due dot dark 8,340000 at=8.25,400000 ;; The loan comes due
+- @short dot green 12,-340000 at=9.1,-370000 ;; $340,000 short
 ```
 
 So we draw it. [beg] Koala has $900,000 on March 15, [l1] and it loses $70,000 a month. By November 15, eight months later, it's down to $340,000. [due] And that's the day that the loan comes due. [l2] Koala owes $400,000, and it doesn't have it. [zero] The line goes through zero. [l3] Four months after that, at the end of our year, [short] it would be $340,000 short. That's well inside the period, for us, and for the PCAOB. So the signs do raise substantial doubt. But we aren't finished, because Koala's management has some plans.
@@ -97,12 +96,11 @@ A plan only helps if it passes two tests. It has to be probable that the plan wi
 
 ```screen
 # Her money keeps the line above zero
-chart h=640 x=0..12 y=-400..1000:200 $ xt="0 March 15, 4 July 15, 8 November 15, 12 March 15"
+chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 November 15, 12 March 15"
 - @old hline gray 0
-- @old line gray 0,900 8,340 8,-60 12,-340 ;; Without her money
-- @up line green 0,900 7,410 7,810 8,740 8,340 12,60 dur=3
-- @left dot green 12,60 at=10.2,330 ;; $60,000 left
-small In thousands of dollars
+- @old line gray 0,900000 8,340000 8,-60000 12,-340000 ;; Without her money
+- @up line green 0,900000 7,410000 7,810000 8,740000 8,340000 12,60000 dur=3
+- @left dot green 12,60000 at=10.2,330000 ;; $60,000 left
 --- @but
 # What if her shares were already pledged?
 flow
@@ -154,7 +152,7 @@ So, for a company like Koala. [r1] Weigh the signs together. [r2] Look one year 
 
 ## One from the book (question)
 
-Now one from the book. It's about signs. Four things happened at Polar Inc., and three of them can happen at a healthy company. The other one tells you that somebody who knows Polar well has stopped trusting it. [stop] Stop the video here, and work it out. [pause 8]
+Now one from the book. It's about signs. Four things happened at Polar Inc., and three of them can happen at a healthy company. Look for the one that says Polar may not be able to pay its bills. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
@@ -178,4 +176,4 @@ answers
 
 ## Where to go next (outro)
 
-So the numbers can all be right, and there can still be something that you have to say. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, it's management's turn to put something in writing, and one line that it doesn't want to sign. [date] See you there.
+So the numbers can all be right, and there can still be something that you have to say. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, it's management's turn to put something in writing, and our letter comes back with changes. [date] See you there.

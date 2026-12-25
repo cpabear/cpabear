@@ -41,7 +41,7 @@ list ticks
 - @l2 Somebody at Panda has the skill to oversee the work
 - @l3 Panda takes responsibility for the results
 - @l4 All of it is in writing
-- (x@chk+0.4) @chk Signing Panda's checks is management's job
+- (x@chk+0.4) @chk The firm signs Panda's checks
 ```
 
 Keeping the books is a nonattest service, which means that it isn't an audit or a review. A firm can do a lot of those for a private client. What matters is who decides. [p1] The firm can suggest a journal entry. [p2] But somebody at Panda has to approve it. [p3] Then the firm can post it. [p4] And Panda answers for its own books. So the firm does the work, and Panda makes the decisions. [set] Before any of that starts, a few things have to be true. [l1] Panda agrees to make the management decisions. [l2] It picks somebody to oversee the work, a person with the skill, knowledge, or experience to do it. [l3] And Panda takes responsibility for how it turns out. [l4] The firm should put all of that in writing first. So the books are a yes. And the checks? [chk] That's a no. If you sign the checks, you decide where Panda's money goes. That's management's job, even if it's only for the summer.

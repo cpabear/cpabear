@@ -223,7 +223,7 @@ svg h=560
 [right]
 list
 - @ong Ongoing ;; Each month, read the list of payments that skipped approval
-- @sep Separate ;; Once a year, an outsider tests 25 payments
+- @sep Separate ;; Once a year, someone outside the process tests 25
 - @fix Report it, and fix it ;; @again Then check that it got fixed
 ```
 
@@ -237,12 +237,12 @@ It's six months later. Is anybody still doing all of this? [lit] That's the top 
 table tight With the list of new vendors | Floor
 - @t1 The system sends it to the owner | @a1! Information
 - @t2 The owner calls any company that looks wrong | @a2! Control activity
-- @t3 An outsider checks that the owner did | @a3! Monitoring
+- @t3 Someone else checks that the owner did | @a3! Monitoring
 [right]
 countdown Which floor?
 ```
 
-Let's see if you can sort them. Take that list of new vendors. [t1] The system sends it to the owner every Monday. [t2] The owner goes down it, and calls any company that doesn't look right. [t3] And in December, somebody from outside checks that the owner really did that, every week. It's the same list. Which floor is each one on? [stop] Stop the video here, and work it out. [pause 8] Ask what each one does. The first one moves information to somebody who needs it. [a1] Fourth floor. The second one uses it to catch a mistake. [a2] So it's a control activity, on the third. And the last one doesn't look for bad vendors at all. It checks on a control. [a3] That's monitoring. On the exam, all three can sound the same.
+Let's see if you can sort them. Take that list of new vendors. [t1] The system sends it to the owner every Monday. [t2] The owner goes down it, and calls any company that doesn't look right. [t3] And in December, somebody else checks that the owner really did that, every week. It's the same list. Which floor is each one on? [stop] Stop the video here, and work it out. [pause 8] Ask what each one does. The first one moves information to somebody who needs it. [a1] Fourth floor. The second one uses it to catch a mistake. [a2] So it's a control activity, on the third. And the last one doesn't look for bad vendors at all. It checks on a control. [a3] That's monitoring. On the exam, all three can sound the same.
 
 ## All five at once (whole)
 
@@ -316,4 +316,4 @@ What do these rules do? [k1] They stop the wrong person from changing a program,
 
 ## Where to go next (outro)
 
-So nobody missed a signature at Koala. The floors around that rule were dark. [links] The full chapter is free on cpabear.com, along with practice questions on all 17 principles. [next] In the next video, we'll stay on the third floor, and look for the one person in an office who has too much power. [date] See you there.
+So nobody missed a signature at Koala. The floors around that rule were dark. [links] The full chapter is free on cpabear.com, along with more questions like this one. [next] In the next video, we'll stay on the third floor, and look for the one person in an office who has too much power. [date] See you there.

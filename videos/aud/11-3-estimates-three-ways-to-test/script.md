@@ -56,18 +56,18 @@ So before we look at this year, we look at the old ones. This is called a retros
 ```screen
 strip 1
 # Two months later, some of them have come back
-timeline 0..8
+timeline 0..7
 - @ye 0 December 31
 - @feb 4 February 28
-- @rep 7 Our report
-- @win span green 0..7 Things we can still find out
+- @rep 6 Our report
+- @win span green 0..6 Things we can still find out
 table tight | Claims | Cost
-- @nor A normal year | 400 | $100,000
-- @now This year | 410 | $102,500
-note @pace A fifth of the claims come by the end of February ;; So all of them would cost about $512,500.
+- @nor A fifth of 2,000 | 400 | $100,000
+- @now What came in | 410 | $102,500
+note @pace All of them would cost about $512,500 ;; Five times what came in by the end of February
 ```
 
-Here's the first way. Wait, and see what happens. [ye] The balance sheet is at December 31, [rep] but we don't sign our report until March. [win] Whatever happens in between, we get to see. [feb] By the end of February, some of those heaters have come back. [nor] In a normal year, that's about 400 of them. [now] This year, it's 410, and Bear paid $102,500 to fix them. [pace] In past years, about a fifth of the claims have come in by then. So if this year is the same, the whole thing should cost around $512,500. That's close to Bear's $500,000, and nobody at Bear had to tell us that. It just happened.
+Here's the first way. Wait, and see what happens. [ye] The balance sheet is at December 31, [rep] but we don't sign our report until March. [win] Whatever happens in between, we get to see. [feb] By the end of February, some of those heaters have come back. Bear's records show that in past years, about a fifth of the claims had come in by then. [nor] So if 2,000 is right, we'd expect about 400. [now] There are 410, and Bear paid $102,500 to fix them. [pace] If that's a fifth of them, the whole thing should cost around $512,500. That's close to Bear's $500,000. And those 410 claims aren't anybody's guess. They really happened.
 
 ## It won't always work (limits)
 
@@ -129,7 +129,7 @@ The hard part is the assumptions, so let's stay on the 2%. Bear says that it com
 
 ```screen
 strip 3
-# We work it out without Bear's number
+# We work out a range of our own
 table | Low | High
 - @k1 Heaters that come back | 2,000 | 2,000
 - @k2 Cost of each repair | $240 | $265

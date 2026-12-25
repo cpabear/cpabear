@@ -203,7 +203,7 @@ table tight Year 1 | Evidence
 - (hl@oct) @oct October to December | None yet
 [right]
 answers
-- @ok Obtain evidence about significant changes... ;; Then roll the results forward
+- @ok Obtain evidence about significant changes... ;; The two steps that roll it forward
 - @x1 Nothing more... ;; Three months have no evidence
 - @x2 Repeat the full interim sample... ;; More than the standard asks
 - @x3 Obtain a written representation... ;; Only management's word

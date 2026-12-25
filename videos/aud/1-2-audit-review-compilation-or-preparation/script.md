@@ -73,7 +73,7 @@ list plain
 - (x) @ass Give assurance
 ```
 
-Next, Cub wants to rent a fourth place, and the landlord would like to see something from a CPA. This is a compilation. [read] Nora reads the statements, and asks if anything is obviously wrong. If an arcade had no rent on its income statement, she'd say something. [ver] But she doesn't check that the numbers are true. [rep] And this time, there's a report. The landlord sees a page with a CPA's signature on it, and feels better. Should he? Well, read what it says. She didn't audit these statements, and she didn't review them. [ass] So she gives no assurance. That's a trap on the exam, too. A report and assurance are two different things.
+Next, Cub wants to rent a fourth place, and the landlord would like to see something from a CPA. This is a compilation. [read] Nora reads the statements, and looks for anything that's obviously wrong. If an arcade had no rent on its income statement, she'd say something. [ver] But she doesn't check that the numbers are true. [rep] And this time, there's a report. The landlord sees a page with a CPA's signature on it, and feels better. Should he? Well, read what it says. She didn't audit these statements, and she didn't review them. [ass] So she gives no assurance. That's a trap on the exam, too. A report and assurance are two different things.
 
 ## The bank wants a review (review)
 
@@ -84,27 +84,28 @@ columns h=400
 - @sal Sales | 10%
 - @rep green Repairs | 60%
 [right]
-note @why Why so much? ;; @mach A new $10,000 machine is in there
+note @why Why so much? ;; @mach A burst pipe cost $10,000
 note @fix Take it out ;; Repairs are up by 10%, too
+note @lim Her conclusion ;; Limited assurance
 ```
 
-Now the bank. Cub wants a line of credit, and the bank says that a review is enough. So Nora compares, and she asks. Those are the two main things in a review. [sal] Cub's sales went up by 10%. [rep] But what it spent on repairs went up by 60%, from $20,000 to $32,000. That doesn't fit. So she asks the owner. [why] Why so much? [mach] And it turns out that somebody bought a new game machine for $10,000, and put it in with the repairs. That's equipment. [fix] Cub takes it out, and now repairs are up by 10%, just like sales. At the end, the managers sign a letter about what they've told her, and Nora writes her conclusion. She's not aware of any material changes that the statements need. That's limited assurance. She looked for things that seemed odd. She didn't prove that the rest was right.
+Now the bank. Cub wants a line of credit, and the bank says that a review is enough. So Nora compares, and she asks. Those are the two main things in a review. [sal] Cub's sales went up by 10%. [rep] But what it spent on repairs went up by 60%, from $20,000 to $32,000. That doesn't fit. So she asks the owner. [why] Why so much? [mach] And it turns out that a pipe burst in one of the arcades, and it cost $10,000 to fix. [fix] Take that out, and repairs are up by 10%, just like sales. So now it makes sense, and nothing in the statements has to change. At the end, the managers sign a letter about what they've told her, and Nora writes her conclusion. [lim] She's not aware of any material modifications that should be made. In plain words, she doesn't know of anything big that has to change. That's limited assurance. She looked for things that seemed odd. She didn't prove that the rest was right.
 
 ## A bigger loan (audit)
 
 ```screen
 # An audit: now show me
 table In a review, she asks | In an audit, she also checks
-- @a1 Did you buy a machine? | @b1 She looks at the invoice, and the machine
+- @a1 What was this repair for? | @b1 She looks at the bill, and the payment
 - @a2 Do customers owe you this? | @b2 She writes to the customers
 - @a3 Who approves the payments? | @b3 She tests if they really do
-[left 50]
-note @c1 Limited assurance ;; Not aware of any material changes
+[left 56]
+note @c1 Limited assurance ;; Not aware of any material modifications
 [right]
-note @c2 Reasonable assurance ;; The statements are presented fairly
+note @c2 Reasonable assurance ;; Statements are presented fairly
 ```
 
-Two years later, Cub wants to buy the whole building, for $3,000,000. And the bank says that this time, it wants an audit. So what's the difference? In a review, Nora asks. In an audit, she says, show me. [a1] She asked if Cub bought a machine. [b1] Now she looks at the invoice, and then she goes to see the machine. [a2] She asked if customers really owed the money. [b2] Now she writes to them. [a3] She might ask who approves the payments. [b3] If she wants to rely on that, she has to test it. It's a lot more work, so she can say a lot more. [c1] In a review, she says that nothing came to her attention. [c2] In an audit, she gives an opinion: the statements are presented fairly, in all material respects.
+Two years later, Cub wants to buy the whole building, for $3,000,000. And the bank says that this time, it wants an audit. So what's the difference? In a review, Nora asks. In an audit, she says, show me. [a1] The first time, she asked what a big repair was for. [b1] Now she'd look at the plumber's bill, and at the payment. [a2] She asked if customers really owed the money. [b2] Now she writes to them. [a3] She might ask who approves the payments. [b3] If she wants to rely on that, she has to test it. It's a lot more work, so she can say a lot more. [c1] In a review, all she says is that she's not aware of any material modifications. [c2] In an audit, she gives an opinion: the statements are presented fairly, in all material respects.
 
 ## Her husband owns some of it (spouse)
 

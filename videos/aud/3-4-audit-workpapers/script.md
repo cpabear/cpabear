@@ -166,7 +166,7 @@ svg h=744
 <text data-at="concl" x="36" y="596">Once corrected, these purchases are fairly stated.</text>
 <text data-at="by" x="36" y="664">Prepared by T. Cub</text>
 <text data-at="by" x="838" y="664" text-anchor="end">February 10, Year 2</text>
-<text data-at="rev" x="36" y="706">Reviewed by M. Ursa</text>
+<text data-at="rev" x="36" y="706">Reviewed in full by M. Ursa</text>
 <text data-at="rev" x="838" y="706" text-anchor="end">February 17, Year 2</text>
 </g>
 [right]
@@ -208,7 +208,7 @@ countdown
 buckets
 - @keep Keep
   - @a1 The manual ;; Evidence, even if it disagrees
-  - @a4 Notes of the talk ;; What was said, when, and by whom
+  - @a4 Notes of the talk ;; What, when, and with whom
 - @out Throw out
   - @a2 The first draft ;; The final memo replaced it
   - @a3 The second copy ;; You already have one
@@ -240,7 +240,7 @@ table | Private company | Public company
 - @p5 Significant findings, in one document | No such rule | @p5b Yes, with links to the work
 ```
 
-All of that was for Grizzly, which is private. [p1] For a public company, you follow the PCAOB's standard. [p2] The reader is the same, [p3] and just talking isn't enough there, either. But it adds two things. [p4] If the file doesn't show that you did a test, [p4b] you have to prove it with other evidence, and it has to be persuasive. "I remember doing it" doesn't count. [p5] And all of the significant findings have to be listed together, [p5b] in one engagement completion document that points to the work behind each one.
+All of that was for Grizzly, which is private. [p1] For a public company, you follow the PCAOB's standard. [p2] The reader is the same, [p3] and just talking isn't enough there, either. But it asks for more, and two of those things matter here. [p4] If the file doesn't show that you did a test, [p4b] you have to prove it with other evidence, and it has to be persuasive. "I remember doing it" doesn't count. [p5] And all of the significant findings have to be listed together, [p5b] in one engagement completion document that points to the work behind each one.
 
 ## Before you sign (recap)
 

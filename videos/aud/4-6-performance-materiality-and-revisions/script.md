@@ -107,7 +107,7 @@ Now it's February. When we planned this audit, [o1] we thought that Grizzly woul
 ## Is the work still enough? (enough)
 
 ```screen
-# A lower number means that some work is not enough
+# A lower number: is the work still enough?
 table Account | Tested with | We need | Is it enough?
 - (hl@e2) @e1 Receivables | $140,000 | $105,000 | @e2 Look again
 - @f1 Inventory | $90,000 | $105,000 | @f2 Yes
@@ -151,7 +151,7 @@ svg h=440
 note @h6 Nothing says that the client has to approve it ;; Materiality is your judgment
 ```
 
-Then you write it down. [h1] Which benchmark did you use, [h2] what's the materiality, [h3] and what's performance materiality? And say why you chose each one. When a number changes, don't erase the old one. The file keeps both, [h5] with the reason. [h6] And the client doesn't have to approve any of this. In fact, think twice before you tell them. If somebody knew that you were testing with $105,000, what size of mistake would they hide?
+Then you write it down. [h1] Which benchmark did you use, [h2] what's the materiality, [h3] and what's performance materiality? And say why you chose each one. When a number changes, don't erase the old one. The file keeps both, [h5] with the reason. [h6] And the client doesn't have to approve any of this. In fact, auditors usually don't share the exact amounts. If somebody knew that you were testing with $105,000, what size of mistake would they hide?
 
 ## Four numbers (recap)
 
@@ -181,7 +181,7 @@ table Found | On the list
 - @b $15,000 | -
 - @c $45,000 | $45,000
 - @d $70,000 | $70,000
-- (total) @e | $115,000
+- (total) @e Total | $115,000
 [right]
 answers
 - @x1 $0 ;; Trivial is not the same as immaterial

@@ -1,0 +1,679 @@
+1
+00:00:00,600 --> 00:00:05,440
+Say that you're auditing Bear Co.,
+and you're worried about one thing.
+
+2
+00:00:05,440 --> 00:00:08,760
+It may have left some of
+its bills out of the books.
+
+3
+00:00:08,760 --> 00:00:10,080
+What do you do?
+
+4
+00:00:10,080 --> 00:00:12,720
+You could ask its customers what they owe.
+
+5
+00:00:12,720 --> 00:00:14,680
+You could count the inventory.
+
+6
+00:00:14,680 --> 00:00:17,275
+You could take the bills
+that it did record,
+
+7
+00:00:17,275 --> 00:00:19,840
+and look for the invoice behind each one.
+
+8
+00:00:19,840 --> 00:00:23,200
+Or you could look at what
+it paid after year-end.
+
+9
+00:00:23,200 --> 00:00:26,440
+Auditors really do all
+four of those things.
+
+10
+00:00:26,440 --> 00:00:30,560
+But only one of them is good at
+finding a bill that got left out.
+
+11
+00:00:30,560 --> 00:00:33,560
+That's what a lot of AUD
+questions feel like.
+
+12
+00:00:33,560 --> 00:00:37,347
+In this video, you'll see what's
+on the exam and how it's scored.
+
+13
+00:00:37,347 --> 00:00:40,298
+And before we're done, you'll
+know which one to pick.
+
+14
+00:00:40,998 --> 00:00:43,944
+First, where does AUD fit?
+
+15
+00:00:44,264 --> 00:00:47,944
+To pass the CPA exam,
+you pass four sections.
+
+16
+00:00:47,944 --> 00:00:51,144
+Everybody takes three of
+them, the Core sections.
+
+17
+00:00:51,384 --> 00:00:53,224
+FAR is accounting.
+
+18
+00:00:53,224 --> 00:00:56,744
+AUD stands for Auditing and Attestation.
+
+19
+00:00:56,744 --> 00:01:00,024
+And REG is taxation and regulation.
+
+20
+00:01:00,024 --> 00:01:03,384
+The fourth is a Discipline,
+and you choose it from three.
+
+21
+00:01:03,624 --> 00:01:06,424
+FAR asks if you can get the numbers right.
+
+22
+00:01:06,424 --> 00:01:08,904
+AUD asks something else.
+
+23
+00:01:08,904 --> 00:01:11,784
+Somebody hands you numbers
+that they say are right.
+
+24
+00:01:11,784 --> 00:01:14,367
+Can you decide what to
+check, go and check it,
+
+25
+00:01:14,367 --> 00:01:16,745
+and then tell people what you found?
+
+26
+00:01:17,445 --> 00:01:21,536
+You get four hours, and the
+questions come in five groups,
+
+27
+00:01:21,536 --> 00:01:22,885
+called testlets.
+
+28
+00:01:22,885 --> 00:01:27,125
+The first two are multiple
+choice, 39 questions in each.
+
+29
+00:01:27,125 --> 00:01:31,285
+That's 78 in all, and FAR only has 50.
+
+30
+00:01:31,285 --> 00:01:36,165
+The last three are simulations:
+two, then three, then two.
+
+31
+00:01:36,165 --> 00:01:38,485
+Multiple choice is half of your score,
+
+32
+00:01:38,485 --> 00:01:41,605
+and those seven simulations
+are the other half.
+
+33
+00:01:41,605 --> 00:01:43,005
+Now look at the time.
+
+34
+00:01:43,005 --> 00:01:47,234
+Our own practice clock gives you
+90 seconds for a multiple-choice
+
+35
+00:01:47,234 --> 00:01:49,965
+question, and 18 minutes for a simulation.
+
+36
+00:01:49,965 --> 00:01:56,165
+So the questions take 117 minutes,
+and the simulations take 126.
+
+37
+00:01:56,165 --> 00:01:58,525
+That's more than four hours.
+
+38
+00:01:58,525 --> 00:02:03,005
+It's only three minutes over, but
+there's nothing left to check your work.
+
+39
+00:02:03,005 --> 00:02:06,845
+At 80 seconds a question, you'd
+have ten minutes to spare.
+
+40
+00:02:06,845 --> 00:02:11,249
+The exam doesn't set a pace for
+you, so practice with the clock on.
+
+41
+00:02:11,949 --> 00:02:14,175
+So what's a simulation?
+
+42
+00:02:14,335 --> 00:02:15,855
+It's a small job.
+
+43
+00:02:15,855 --> 00:02:19,596
+In this one, from the practice
+pages on cpabear.com,
+
+44
+00:02:19,596 --> 00:02:23,455
+an auditor has asked six
+customers what they owe.
+
+45
+00:02:23,615 --> 00:02:27,695
+Up here are the exhibits, which are
+the documents that you work from.
+
+46
+00:02:27,855 --> 00:02:30,655
+This one has what the
+customers wrote back.
+
+47
+00:02:30,655 --> 00:02:32,815
+And down here is the job.
+
+48
+00:02:32,815 --> 00:02:35,970
+For each customer, what do
+you make of the answer,
+
+49
+00:02:35,970 --> 00:02:37,775
+and what do you do next?
+
+50
+00:02:37,775 --> 00:02:41,530
+In others, somebody hands you a
+draft of a letter or a report,
+
+51
+00:02:41,530 --> 00:02:44,015
+and you fix the parts that are wrong.
+
+52
+00:02:44,015 --> 00:02:48,015
+Our screen is laid out like the
+exam's, so you can get used to it.
+
+53
+00:02:48,015 --> 00:02:51,667
+The exam moves to an updated
+screen in July 2027,
+
+54
+00:02:51,667 --> 00:02:54,975
+but the move doesn't change what it tests.
+
+55
+00:02:54,975 --> 00:02:58,660
+And we have no connection to
+the people who make the exam.
+
+56
+00:02:59,360 --> 00:03:00,720
+What's on it?
+
+57
+00:03:00,720 --> 00:03:05,520
+The AICPA, which writes the
+exam, publishes a blueprint.
+
+58
+00:03:05,520 --> 00:03:08,560
+This series follows the one for 2027.
+
+59
+00:03:08,560 --> 00:03:14,000
+It splits AUD into four areas, and
+they go in the same order as an audit.
+
+60
+00:03:14,000 --> 00:03:17,280
+The first is ethics and
+general principles.
+
+61
+00:03:17,280 --> 00:03:21,360
+Should you take this job, and
+can people trust you to do it?
+
+62
+00:03:21,360 --> 00:03:24,000
+The second is risk and planning.
+
+63
+00:03:24,000 --> 00:03:26,120
+Where could the numbers be wrong?
+
+64
+00:03:26,120 --> 00:03:30,320
+The third is the biggest,
+up to 40% of the exam.
+
+65
+00:03:30,320 --> 00:03:34,000
+It's the procedures, and the
+evidence that you get from them.
+
+66
+00:03:34,000 --> 00:03:35,280
+You had a worry.
+
+67
+00:03:35,280 --> 00:03:36,560
+Were you right?
+
+68
+00:03:36,560 --> 00:03:38,800
+And the last one is the report.
+
+69
+00:03:38,800 --> 00:03:41,904
+What do you tell people,
+and in which words?
+
+70
+00:03:42,604 --> 00:03:46,593
+The blueprint also says how
+hard the questions push.
+
+71
+00:03:46,593 --> 00:03:48,448
+Say that a customer writes back,
+
+72
+00:03:48,448 --> 00:03:51,313
+and says that it owes
+less than the books say.
+
+73
+00:03:51,313 --> 00:03:55,473
+About a third of AUD is
+remembering and understanding.
+
+74
+00:03:55,473 --> 00:04:00,033
+You'd know that asking a customer in
+writing is called a confirmation.
+
+75
+00:04:00,033 --> 00:04:02,433
+Another third is application.
+
+76
+00:04:02,433 --> 00:04:05,073
+You'd choose which customers to write to.
+
+77
+00:04:05,073 --> 00:04:07,553
+About a fifth is analysis.
+
+78
+00:04:07,553 --> 00:04:10,273
+You'd find out why the two numbers differ.
+
+79
+00:04:10,273 --> 00:04:13,633
+And then there's a level
+that no other section has.
+
+80
+00:04:13,633 --> 00:04:15,713
+It's called evaluation.
+
+81
+00:04:15,713 --> 00:04:17,226
+You've heard from everybody,
+
+82
+00:04:17,226 --> 00:04:20,113
+and you've looked into the
+ones that didn't agree.
+
+83
+00:04:20,113 --> 00:04:22,673
+Is that enough evidence to sign your name?
+
+84
+00:04:22,673 --> 00:04:25,073
+You can't memorize the answer to that.
+
+85
+00:04:25,073 --> 00:04:27,675
+You need to know what the evidence is for.
+
+86
+00:04:28,375 --> 00:04:31,944
+Two habits will help you
+on almost every question.
+
+87
+00:04:31,944 --> 00:04:33,304
+Here's the first one.
+
+88
+00:04:33,464 --> 00:04:35,784
+Find out who the client is.
+
+89
+00:04:35,784 --> 00:04:40,056
+If the question says nonissuer,
+that's a private company,
+
+90
+00:04:40,056 --> 00:04:41,904
+or a charity, or a city.
+
+91
+00:04:41,904 --> 00:04:45,144
+Its audit follows the AICPA's standards.
+
+92
+00:04:45,144 --> 00:04:48,624
+If it says issuer, think
+of a public company.
+
+93
+00:04:48,624 --> 00:04:54,184
+That audit follows the PCAOB, and the
+SEC has rules on independence, too.
+
+94
+00:04:54,184 --> 00:04:56,744
+Most of what you'll learn works for both.
+
+95
+00:04:56,744 --> 00:05:01,424
+But some of it doesn't, like how long
+an auditor has to close the file.
+
+96
+00:05:01,424 --> 00:05:04,616
+And the exam likes to ask
+about the parts that differ.
+
+97
+00:05:05,316 --> 00:05:09,348
+The second habit is to ask
+what each procedure is for.
+
+98
+00:05:09,348 --> 00:05:11,908
+Let's go back to Bear's missing bills.
+
+99
+00:05:11,908 --> 00:05:16,188
+Ask the customers, and you'll find
+money that they don't really owe.
+
+100
+00:05:16,188 --> 00:05:17,828
+That's a different worry.
+
+101
+00:05:17,828 --> 00:05:21,748
+Count the inventory, and you'll
+find goods that aren't there.
+
+102
+00:05:21,748 --> 00:05:26,281
+Check the bills that Bear recorded,
+and you'll find out if those are real.
+
+103
+00:05:26,281 --> 00:05:28,895
+But you want the ones
+that aren't recorded.
+
+104
+00:05:28,895 --> 00:05:32,815
+You could check every line of
+that list, and never see one.
+
+105
+00:05:32,815 --> 00:05:36,068
+So look at what Bear paid
+in January and February.
+
+106
+00:05:36,068 --> 00:05:38,636
+If it paid for something
+that it got in December,
+
+107
+00:05:38,636 --> 00:05:41,348
+that bill should have been
+on the books at year-end.
+
+108
+00:05:41,348 --> 00:05:43,588
+All four are good procedures.
+
+109
+00:05:43,588 --> 00:05:45,961
+Only one answers the worry.
+
+110
+00:05:45,961 --> 00:05:49,534
+And if you know why somebody would
+do a test, you can work that out,
+
+111
+00:05:49,534 --> 00:05:52,420
+even when you've never
+seen the question before.
+
+112
+00:05:53,120 --> 00:05:57,548
+This series follows the AUD
+textbook on cpabear.com,
+
+113
+00:05:57,548 --> 00:06:00,720
+except that the big ideas come first.
+
+114
+00:06:00,720 --> 00:06:02,722
+Unit 1 is one whole audit,
+
+115
+00:06:02,722 --> 00:06:07,000
+and a few ideas that you'll
+use in every unit after it.
+
+116
+00:06:07,000 --> 00:06:08,560
+So start there.
+
+117
+00:06:08,560 --> 00:06:12,400
+Then it's ethics, and
+deciding to take a client.
+
+118
+00:06:12,400 --> 00:06:17,040
+Units 4 to 6 are planning,
+risk, and internal control.
+
+119
+00:06:17,040 --> 00:06:20,080
+Units 7 to 11 are the biggest part.
+
+120
+00:06:20,080 --> 00:06:24,194
+That's the evidence, and how
+to audit cash, inventory,
+
+121
+00:06:24,194 --> 00:06:25,920
+revenue, and the rest.
+
+122
+00:06:25,920 --> 00:06:29,000
+Then we finish the audit,
+and write the report.
+
+123
+00:06:29,000 --> 00:06:32,862
+And the last unit is the work
+that isn't a regular audit.
+
+124
+00:06:33,562 --> 00:06:35,462
+And here's how to use each lesson.
+
+125
+00:06:35,462 --> 00:06:38,251
+Watch it, and when a question comes up,
+
+126
+00:06:38,251 --> 00:06:41,302
+really stop the video and work it out.
+
+127
+00:06:41,302 --> 00:06:43,528
+Then read the same part of the chapter,
+
+128
+00:06:43,528 --> 00:06:46,902
+which has the details that
+a short video leaves out.
+
+129
+00:06:46,902 --> 00:06:49,462
+Practice next, while it's fresh.
+
+130
+00:06:49,462 --> 00:06:50,636
+When you get one wrong,
+
+131
+00:06:50,636 --> 00:06:54,102
+ask what the choice that you
+picked would have been good for.
+
+132
+00:06:54,102 --> 00:06:56,995
+Then come back a few days
+later with the flashcards,
+
+133
+00:06:56,995 --> 00:06:59,062
+and see what you still remember.
+
+134
+00:06:59,062 --> 00:07:01,542
+One more thing, to be honest with you.
+
+135
+00:07:01,702 --> 00:07:03,803
+CPA Bear is a young project,
+
+136
+00:07:03,803 --> 00:07:08,102
+and it's probably not enough
+to pass the exam by itself.
+
+137
+00:07:08,102 --> 00:07:10,448
+It works best as a way to get started,
+
+138
+00:07:10,448 --> 00:07:13,616
+or beside the prep
+materials you already have.
+
+139
+00:07:14,316 --> 00:07:16,060
+Here it is on one screen.
+
+140
+00:07:16,060 --> 00:07:19,480
+You get four hours, for 78 multiple-choice
+
+141
+00:07:19,480 --> 00:07:22,380
+questions and seven simulations.
+
+142
+00:07:22,380 --> 00:07:24,780
+Each kind is half of your score.
+
+143
+00:07:24,780 --> 00:07:28,460
+When you read a question,
+find out who the client is.
+
+144
+00:07:28,460 --> 00:07:32,546
+And when you read the choices,
+ask what each one would find.
+
+145
+00:07:33,245 --> 00:07:34,925
+That's the AUD exam.
+
+146
+00:07:34,925 --> 00:07:38,989
+The textbook, the practice
+questions, the simulations,
+
+147
+00:07:38,989 --> 00:07:42,445
+and the flashcards are
+free on cpabear.com.
+
+148
+00:07:42,445 --> 00:07:46,768
+In the next video, we'll follow one
+audit from the first phone call to
+
+149
+00:07:46,768 --> 00:07:51,005
+the signed report, so that everything
+after it has a place to go.
+
+150
+00:07:51,005 --> 00:07:52,069
+See you there.

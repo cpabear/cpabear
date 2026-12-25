@@ -153,7 +153,7 @@ svg h=490
 text @col To steal and hide it now, **two people would have to work together**
 ```
 
-So how do we fix it? We don't need a camera, and we don't need to hire anybody. We just move two jobs. [m1] Otis posts the payments now, working from the slips that come with the checks, and never sees a check. [m2] Walt reconciles the bank account, and doesn't touch cash or customer accounts. [col] Fern still handles the checks. But if one goes missing, Otis's records won't match the bank, and Walt will see it. Could it still happen? Yes, if two of them work together. That's called collusion, and no control stops all of it. But it's a lot harder to ask somebody to steal with you than to do it alone.
+So how do we fix it? We don't need a camera, and we don't need to hire anybody. We just move two jobs. [m1] Otis posts the payments now, working from the slips that come with the checks, and never sees a check. [m2] Walt reconciles the bank account, and doesn't touch cash or customer accounts. [col] Fern still handles the checks. But if one goes missing, Otis's records won't match the bank, and Walt will see it. And if the slip goes missing with it, the customer gets another bill, and it'll call. Could it still happen? Yes, if two of them work together. That's called collusion, and no control stops all of it. But it's a lot harder to ask somebody to steal with you than to do it alone.
 
 ## What if there are only two people? (small)
 
@@ -183,7 +183,7 @@ buckets
   - @d2 Last month's payments are reviewed
 ```
 
-One more thing the exam asks about. [pre] Splitting up the jobs is a preventive control. It stops the theft from happening, or from getting into the books. [det] Walt's reconciliation is detective. It finds it afterward, and it only helps if Walt follows up. And watch the timing. [p2] If you review a payment before it goes out, that's preventive. [d2] If you review last month's payments, that's detective. It's the same person doing the same kind of work. The only thing that changed is when.
+One more thing the exam asks about. [pre] Splitting up the jobs is a preventive control. It stops a theft before it happens, or a mistake before it gets into the books. [det] Walt's reconciliation is detective. It finds it afterward, and it only helps if Walt follows up. And watch the timing. [p2] If you review a payment before it goes out, that's preventive. [d2] If you review last month's payments, that's detective. It's the same person doing the same kind of work. The only thing that changed is when.
 
 ## Now the purchases (try)
 
@@ -281,7 +281,7 @@ answers
 - @ok Endorsing each check...
 ```
 
-The cashier has custody, so ask if each new job could hide a theft. [k1] Posting payments? Yes. [x1] That's lapping, the first thing that Fern could do. [k2] Approving write-offs? Yes. [x2] Keep the check, and write off the account. [k3] The bank reconciliation? Yes. [x3] That's the deposit in transit that never arrives. [k4] And stamping each check "For deposit only"? That doesn't record anything, and it doesn't approve anything. [ok] It's just part of taking care of the checks, and it even makes them harder to steal, because nobody can cash a check with that on the back.
+The cashier has custody, so ask if each new job could hide a theft. [k1] Posting payments? Yes. [x1] That's lapping, the first thing that Fern could do. [k2] Approving write-offs? Yes. [x2] Keep the check, and write off the account. [k3] The bank reconciliation? Yes. [x3] That's the deposit in transit that never arrives. [k4] And stamping each check "For deposit only"? That doesn't record anything, and it doesn't approve anything. [ok] It's just part of taking care of the checks, and it even makes them harder to steal, because a check with that on the back is hard to cash.
 
 ## Where to go next (outro)
 

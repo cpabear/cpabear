@@ -80,7 +80,7 @@ list ticks
 note @who Kodiak lists those itself ;; If a claim is probable, and the loss is at least reasonably possible.
 ```
 
-There's one trap here. [y1] We ask about the cases on the list, [y2] we ask if any are missing, [y3] and we ask if anything limited the answer. [n1] But we don't ask the lawyer to tell us about claims that nobody has made yet. Say that Kodiak has a problem that its customers don't know about. If the lawyer wrote that down for us, it could break a confidence, and it could even start the lawsuit. [who] So Kodiak lists those, when it's probable that somebody will make the claim, and there's a reasonable chance of a loss. The lawyer only confirms that they'd tell Kodiak if they thought one had to be disclosed.
+There's one trap here. [y1] We ask about the cases on the list, [y2] we ask if any are missing, [y3] and we ask if anything limited the answer. [n1] But we don't ask the lawyer to tell us about claims that nobody has made yet. Say that Kodiak has a problem that its customers don't know about. If the lawyer wrote that down for us, it could break a confidence, and it could even start the lawsuit. [who] So Kodiak lists those, when it's probable that somebody will make the claim, and a loss is at least reasonably possible. The lawyer can disagree with that list, and confirms that they'd tell Kodiak about any claim that had to be disclosed.
 
 ## Four cases (reply)
 
@@ -107,7 +107,7 @@ svg h=590
 <g data-at="b1"><text x="1090" y="62" font-weight="500">Accrue $200,000</text><text class="ax" x="1090" y="110">Disclose up to $150,000 more</text></g>
 <g data-at="b2"><text x="1090" y="200" font-weight="500">Disclose it</text><text class="ax" x="1090" y="248">No liability on the books</text></g>
 <g data-at="b3"><text x="1090" y="338" font-weight="500">Nothing</text><text class="ax" x="1090" y="386">A loss is remote</text></g>
-<g data-at="b4"><text x="1090" y="476" font-weight="500">We don't know yet</text><text class="ax" x="1090" y="524">So we ask again</text></g>
+<g data-at="b4" data-hide="1" data-fx="fade"><text x="1090" y="476" font-weight="500">We don't know yet</text><text class="ax" x="1090" y="524">So we ask again</text></g>
 ```
 
 Two weeks later, the answers come back. Here's what they say about the first three cases. [c1] "A loss is probable, from $200,000 to $350,000," and the lawyer can't say that any amount in there is more likely. [c2] "A loss is reasonably possible, up to $600,000." [c3] And, "This action will not result in any liability." What should Kodiak do about each one? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The injury is probable. [b1] With a range, and no best number in it, Kodiak accrues the low end. That's $200,000, and it discloses the other $150,000. [a2] The trademark lawsuit is reasonably possible, [b2] so it goes in the notes, and not on the balance sheet. [a3] For the supplier, there's no doubt about what that sentence means. A loss is remote, [b3] so Kodiak doesn't need to do anything. [a4] And then there's the wage claim. That's the letter you opened this morning. [mark] What does it say about how likely a loss is? [pause 1.5] [b4] It doesn't.
@@ -161,7 +161,7 @@ Here's one from the book. Grizzly's management says that every case is remote, a
 [left 34]
 table If it says | A loss is
 - @a "Without merit" | ==@a+0.8 Remote==
-- @b Anything softer | Possible
+- @b Anything softer | Not ruled out
 [right]
 answers
 - @ok "We believe that the plaintiff's case against Grizzly is without merit." ;; It leaves no room for a loss

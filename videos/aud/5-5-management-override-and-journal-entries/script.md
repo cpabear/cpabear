@@ -13,27 +13,28 @@ question: MCQ-AUD-00326
 [left 56]
 doc Journal entry 38,214 ;; Cub Entertainment
 - @a Date | December 31
-- @a Receivables, up | $2,000,000
-- @a Streaming revenue, up | $2,000,000
+- @a Receivables, up | $1,652,400
+- @a Other revenue, up | $1,652,400
 - @b Debits and credits | Equal
 - @b User | Authorized
 [right]
 image night 4:3 ;; Late at night, one lit office on a dark floor, with a person at a computer seen from behind through the glass
 ```
 
-Cub Entertainment made about 40,000 journal entries this year. This is one of them. [a] It adds $2 million of revenue on December 31. [b] The debits equal the credits, the person who made it was allowed into the system, and the computer took it without a word. Every control did what it was supposed to do. And it's fake. [title] So how would you ever pick this one out of 40,000? There are three tests that you have to do in every single audit, and this video is about what they're for, and how you do them.
+Cub Entertainment made about 40,000 journal entries this year. This is one of them. [a] It adds more than $1.6 million of revenue on December 31. [b] The debits equal the credits, the person who made it was allowed into the system, and the computer took it without a word. Every control did what it was supposed to do. And it's fake. [title] So how would you ever pick this one out of 40,000? There are three tests that you have to do in every single audit, and this video is about what they're for, and how you do them.
 
 ## The controls work for everybody else (override)
 
 ```screen
 # The boss can go around the controls
-svg h=360
+svg h=370
 <trail y="120" stops="s1 210, s2 630, s3 1050, s4 1470" />
 <g data-at="s1"><icon name="notebook-text" x="210" y="36" size="60" /><text x="210" y="196" text-anchor="middle">Contract</text></g>
 <g data-at="s2"><icon name="truck" x="630" y="36" size="60" /><text x="630" y="196" text-anchor="middle">Delivery</text></g>
 <g data-at="s3"><icon name="receipt-text" x="1050" y="36" size="60" /><text x="1050" y="196" text-anchor="middle">Invoice</text></g>
 <g data-at="s4"><icon name="landmark" x="1470" y="36" size="60" /><text x="1470" y="196" text-anchor="middle">Ledger</text></g>
-<g data-at="go"><icon name="crown" x="210" y="276" size="60" /><text x="270" y="310">The boss</text><path d="M450 296H1470V226" stroke="var(--green)" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" /><path d="M1454 242L1470 222L1486 242" stroke="var(--green)" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g data-at="go"><icon name="crown" x="210" y="284" size="60" /><text x="260" y="327">The boss</text></g>
+<arrow x="460" y="273" width="1110" class="green" data-at="go" text="Straight into the ledger" />
 [left 50]
 note @f1 A fraud risk ;; In every audit, and always significant
 [right]
@@ -69,40 +70,48 @@ chart h=470 x=0..18 y=0..2400000:800000 $ xt="0 December 25, 6 December 31, 18 J
 - @all dot gray 9.8,230000
 - @all dot gray 10.4,130000
 - @close vline gray 11 at=11.3,2150000 ;; Books closed
-- @hit dot green 15,2000000
+- @hit dot green 15,1652400
 ```
 
-There are three ways to override the controls, so there are three tests. The first is journal entries. Before you pick any, you make sure that you've got all of them. A fake entry could easily be the one that's missing from the list. [e1] So take the balances at the start of the year, [e2] add every entry on the list, [e3] and see if you get to the balances at the end. If you do, the list is complete. [all] Then you have a computer look through it. Here are the entries around year-end, by day and by size. Most of them look alike. [close] The books closed on January 5. [hit] So what's this one doing here, four days later?
+There are three ways to override the controls, so there are three tests. The first is journal entries. Before you pick any, you make sure that you've got all of them. A fake entry could easily be the one that's missing from the list. [e1] So take the balances at the start of the year, [e2] add every entry on the list, [e3] and see if you get to the balances at the end. If you do, that's good evidence that the list is complete. [all] Then you have a computer look through it. Here are the bigger ones around year-end, by day and by size. Most of them look alike. [close] The books closed on January 5. [hit] So what's this one doing here, four days later?
 
 ## What makes an entry stand out (clues)
 
 ```screen
-# Who, when, how much, and why
-[left 52]
+# Five things to ask about any entry
+[left 54]
 doc Journal entry 38,214 ;; Cub Entertainment
 - (hl@c1) @c0 Posted | January 9, 11:42 p.m.
-- (hl@c2) @c0 By | L. Reyes, VP of sales
-- @c3 Amount | $2,000,000
-- @c4 Explanation | Blank
+- (hl@c2) @c0 Account | Other revenue
+- (hl@c3) @c0 Explanation | Blank
+- @c4 By | L. Reyes, accountant
+- @c5 Amount | $1,652,400
 [right]
-table tight The clues |
-- @c1 When | After closing
-- @c2 Who | Never posts
-- @c3 How much | A round number
-- @c4 Why | No reason given
-[full]
-text @c5 Start at the end of the year, and then look at the rest of it
+table tight Ask | What's odd
+- @c1 When? | After closing
+- @c2 Where? | Rarely used
+- @c3 Why? | No reason given
+- @c4 Who? | Never posts
+- @c5 How much? | Round number
+--- @c6
+# Start at the end of the year
+timeline 0..13 pad=130
+- @c6 0 January 1
+- @c6 12 December 31
+- @c6 span green 11..13 Test here
+- @c7 span gray 0..11 Then decide about the rest
+note @c6 Entries at or after year-end ;; That's where this often happens
 ```
 
-[c0] Let's look at it the way an auditor would. [c1] When was it posted? On January 9, at 11:42 at night, and it's dated December 31. That's after closing. [c2] Who posted it? The vice president of sales. She hasn't made another entry all year. [c3] How much is it? $2 million, on the nose. Real sales don't usually come out that even. [c4] And why was it made? That box is blank. Any one of these can be innocent. An accountant posts things after closing all the time. But when you see several of them on one entry, you stop. [c5] And you start with the end of the year, because that's where this often happens. Then you think about whether to test the rest of the year, too.
+[c0] Let's look at it the way an auditor would. [c1] When was it posted? On January 9, at 11:42 at night, and it's dated December 31. That's after closing. [c2] Where did it go? Into an account called other revenue, and nothing else has gone in there all year. [c3] And why was it made? That box is blank. [c4] Now, who posted it? An accountant, who does this every day, so that part's normal. If it were somebody who never makes entries, that would be a clue, too. [c5] And how much is it? It isn't a round number. Real sales don't usually come out even, so if it were, you'd wonder about that as well. Any one of these can be innocent. Accountants post things after closing all the time. But when you see several of them on one entry, you stop. [c6] And you start with the end of the year, because that's where this often happens. [c7] Then you think about whether to test the rest of the year, too.
 
 ## What the auditor does next (next)
 
 ```screen
-# The entry gets her to the bonus
+# The entry gets the managers their bonus
 stack max=6000000 Cub's profit
 - @p1 gray 3400000 $3,400,000 ;; Without the entry
-- @p2 green 2000000 $2,000,000 ;; The entry
+- @p2 green 1652400 $1,652,400 ;; The entry
 - (mark) @p3 5000000 Bonus target
 table tight What is behind it? |
 - @q1 Contract | None
@@ -110,7 +119,7 @@ table tight What is behind it? |
 - @q3 Cash since then | None
 ```
 
-Finding it isn't the end. Now you ask for what's behind it. [q1] Is there a contract? No. [q2] An invoice? No. [q3] Has anybody paid? No. So you talk to the accountants, and one of them says, "She told us to leave the books open that night." Then you ask why somebody would do this. [p1] Without the entry, Cub made $3,400,000. [p2] With it, $5,400,000. [p3] And the managers get a bonus at five million. Now you know what you're looking at.
+Finding it isn't the end. Now you ask for what's behind it. [q1] Is there a contract? No. [q2] An invoice? No. [q3] Has anybody paid? No. So you talk to the accountant who posted it, who says, "The vice president of sales told me to." Then you ask why somebody would want that. [p1] Without the entry, Cub made $3,400,000. [p2] With it, just over five million. [p3] And the managers get a bonus at exactly five million. Now you know what you're looking at.
 
 ## Keep them guessing (guess)
 
@@ -129,11 +138,11 @@ svg h=330
 <g data-at="h2+1.20" data-fx="up"><column x="1340" y="180" width="84" height="110" class="gray" /></g>
 <g data-at="h2+1.35" data-fx="up"><column x="1470" y="144" width="84" height="146" class="gray" /></g>
 <path class="gr" d="M260 290H1600" />
-<g data-at="h3" data-fx="fade"><path d="M260 92H1600" stroke="var(--green)" stroke-width="5" stroke-dasharray="16 12" /><text x="260" y="60">The auditors asked about additions above this line</text></g>
+<g data-at="h3" data-fx="fade"><path d="M260 92H1600" stroke="var(--green)" stroke-width="5" stroke-dasharray="16 12" /><text x="260" y="60">The auditors only asked above this line, the SEC alleged</text></g>
 text @h4 If they know what you test, they know where to hide
 ```
 
-You might be thinking, I'll just look at the big entries. That isn't enough, and here's why. In 2003, the {SEC|S E C} brought a case against a health care company called HealthSouth. [h1] It alleged that earnings were overstated by at least $1.4 billion. [h2] Part of that, it said, was false additions to fixed assets, spread over a lot of locations. [h3] And it said the company knew that the auditors only asked about additions above a certain amount. So it kept each one below that. [h4] If the client knows what you're going to test, they know where to hide things. So look at some small entries, too. Change what you test from year to year, and don't tell them about it first.
+You might be thinking, I'll just look at the big entries. That isn't enough, and here's why. In 2003, the {SEC|S E C} brought a case against a health care company called HealthSouth. [h1] It alleged that earnings were overstated by at least $1.4 billion. [h2] Part of that, it said, was hidden as false additions to fixed assets, in different amounts at different locations. [h3] And it said the company knew that the auditors only asked about additions above a certain amount, and was careful to stay below it. [h4] If the client knows what you're going to test, they know where to hide things. So look at some small entries, too. Change what you test from year to year, and don't tell them about it first.
 
 ## Test two: which way do the guesses lean? (lean)
 
@@ -173,10 +182,10 @@ table What is odd | What you would ask
 - @o1 Almost no cash | <Did Cub really let go of it?
 - @o2 A brand-new buyer | <Who is behind it?
 - @o3 Three days before year-end | <Is it all about the $4 million gain?
-- @o4 The board never saw it | <Who else doesn't know?
+- @o4 The board never approved it | <Why didn't anybody ask them?
 ```
 
-The third test is for big, unusual deals. You try this one. On December 28, Cub sold an old theater. [d1] It was on the books at $5 million, and it sold for $9 million. [d2] The buyer paid $300,000 in cash, and owes the rest over ten years. [d3] The buyer is a company that was formed in November, and Cub's board never approved the sale. What bothers you about it? See if you can find three things. [stop] Stop the video here, and work it out. [pause 8] [done] There are at least four. [o1] There's almost no cash, so did Cub really let go of the theater? [o2] The buyer's a month old, so who's behind it? [o3] It happened three days before year-end, and there's a $4 million gain. [o4] And the board never saw it. The question that you're answering is about the business reason. Does this deal make sense, apart from what it does to the numbers?
+The third test is for big, unusual deals. You try this one. On December 28, Cub sold an old theater. [d1] It was on the books at $5 million, and it sold for $9 million. [d2] The buyer paid $300,000 in cash, and owes the rest over ten years. [d3] The buyer is a company that was formed in November, and Cub's board never approved the sale. What bothers you about it? See if you can find three things. [stop] Stop the video here, and work it out. [pause 8] [done] There are at least four. [o1] There's almost no cash, so did Cub really let go of the theater? [o2] The buyer's brand-new, so who's behind it? [o3] It happened three days before year-end, and there's a $4 million gain. [o4] And the board never approved it, so why didn't anybody ask? The question that you're answering is about the business reason. Does this deal make sense, apart from what it does to the numbers?
 
 ## Three tests, every time (recap)
 

@@ -68,7 +68,7 @@ svg h=650
 timeline 0..10 pad=190
 - @ye 0 December 31 ;; Their date
 - @rep 7.4 March 6 ;; Our report
-- @hole span gray 0..7.4 Nobody has vouched for these weeks
+- @hole span gray 0..7.4 Nothing in writing for these weeks
 note @yrs It covers every year in our report ;; Even the years before these managers came
 ```
 
@@ -89,13 +89,13 @@ small @rest Other lines: fraud, lawsuits, estimates, related parties, later even
 buckets
 - @b1 A limit is fine
   - @b2 Lawsuits
-  - @b3 Errors they did not correct
+  - @b3 Events after year-end
 - @n1 No limit
   - @n2 The four lines
   - @n3 Fraud by management, or by people who run the controls
 ```
 
-Now, the lines themselves. There can be fifteen or more of them, but four hold up all the rest, because they're about what management is responsible for. [l1] We prepared the statements fairly. [l2] We're responsible for internal control. [l3] We gave you all the information, and let you talk to anybody. [l4] And we recorded every transaction. [rest] The others cover fraud, breaking the law, lawsuits, and so on. [mat] Can Panda limit a line to things that are material? [b1] Often, yes. [b2] We don't need to hear about every small claim, [b3] and it can say that the errors it didn't correct are immaterial. [n1] But some lines don't depend on an amount. [n2] The four that we just saw are like that. [n3] So is fraud by management, or by somebody with a big part in the controls. If the chief executive stole $500, we want to know.
+Now, the lines themselves. There can be fifteen or more of them, but four hold up all the rest, because they're about what management is responsible for. [l1] We prepared the statements fairly. [l2] We're responsible for internal control. [l3] We gave you all the information, and let you talk to anybody. [l4] And we recorded every transaction. [rest] The others cover fraud, breaking the law, lawsuits, and so on. [mat] Can Panda limit a line to things that are material? [b1] Often, yes, once we've agreed on what material means. [b2] We don't need to hear about every small claim, [b3] or every small thing that happened after year-end. [n1] But some lines don't depend on an amount. [n2] The four that we just saw are like that. [n3] So is fraud by management, or by somebody with a big part in the controls. If the chief executive stole $500, we want to know.
 
 ## Now mark up the letter (mark)
 

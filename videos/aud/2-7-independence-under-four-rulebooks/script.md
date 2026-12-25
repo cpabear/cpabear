@@ -51,11 +51,11 @@ Start with who's in charge. [r1] The AICPA's Code covers its members on every jo
 table Client | On top of the AICPA | Can the firm keep its books?
 - @a1 Sun Bear Foods | @a1b Nothing | @a1c Yes, if its own people decide
 - @a2 Polar Inc. | @a2b SEC and PCAOB | @a2c No
-- @a3 Kodiak County | @a3b GAO | @a3c Yes, with more safeguards
+- @a3 Kodiak County | @a3b GAO | @a3c Yes, if safeguards are enough
 - @a4 Polar's 401(k) | @a4b DOL | @a4c No
 ```
 
-Now go down the list. [a1] Sun Bear Foods is private, [a1b] so it's only the AICPA. [a1c] That's a yes, if somebody at the company knows enough to oversee the work, and the company makes the decisions. [a2] Polar [a2b] has the SEC. [a2c] That's a no, and it doesn't matter who approves it. [a3] The county [a3b] has the GAO, and it's a careful yes. [a3c] Before you start, you have to be sure that the county will make the decisions, and that it's named somebody with the skill to oversee you. And you have to document that. There's more. Building the whole set of statements from the trial balance is a significant threat. So you write that down, and you need safeguards for it. [a4] And then there's the plan. [a4b] The DOL says that if you keep a plan's financial records, you aren't independent of it. [a4c] So it's a no, however good the oversight is.
+Now go down the list. [a1] Sun Bear Foods is private, [a1b] so it's only the AICPA. [a1c] That's a yes, if somebody at the company knows enough to oversee the work, and the company makes the decisions. [a2] Polar [a2b] has the SEC. [a2c] That's a no, and it doesn't matter who approves it. [a3] The county [a3b] has the GAO, and it's a careful yes. [a3c] Before you start, you have to be sure that the county will make the decisions, and that it's named somebody with the skill to oversee you. And you have to document that. There's more. Building the whole set of statements from the trial balance is a significant threat. So you write that down, and you need safeguards for it. If they aren't enough, it's a no here, too. [a4] And then there's the plan. [a4b] The DOL says that if you keep a plan's financial records, you aren't independent of it. [a4c] So it's a no, however good the oversight is.
 
 ## Who does the auditor answer to? (gao)
 
@@ -74,33 +74,33 @@ note @bi Bias threat ;; Your convictions decide before the evidence does
 
 The GAO's framework works like the AICPA's, and it has seven threats, too. Five of them are the same. But two are its own, and they fit government. Take Kodiak County. [ia] It has an internal audit team, and that team reports to [dir] the finance director. Now it's asked to audit [buy] the purchasing team, and that team reports to the finance director, too. [st] That's a structural threat. The problem isn't the auditor's character. It's where they sit. You fix it by changing where they sit, like having voters elect the auditor, or having the auditor answer to the legislature. [bi] The other one is bias. That's when your politics, or your beliefs, make up your mind before the evidence does. Those two take the place of advocacy and adverse interest.
 
-## Leo's ten shares (leo)
+## Carl's ten shares (carl)
 
 ```screen
 # The same ten shares, and two answers
 [left 40]
 image beach 4:3 ;; A panda audit partner in sunglasses on a Miami beach, staring in shock at the stock app on a phone
 [right]
-table The audit of | Is Leo a problem?
+table The audit of | Is Carl a problem?
 - @pa Polar Inc. | @pb No: not a covered person
-- @qa Polar's 401(k) | @qb Yes: the DOL covers ==@every every partner==
+- @qa Its 401(k) plan | @qb Yes: the DOL covers ==@every every partner==
 ```
 
-The DOL's rules are the ones that surprise people. Leo's a partner in Miami. Both of Polar's audits are done in Chicago, and he's never worked on either of them. He owns 10 shares of Polar. [pa] For the audit of Polar itself, that's fine. [pb] He's not on the team, he's not in the lead partner's office, and he doesn't supervise anybody on it. The AICPA and the SEC both leave him alone. [qa] But now look at the audit of the plan. [qb] The DOL covers [every] every partner in the firm, wherever they work. And it doesn't only look at the plan. It looks at the plan's sponsor, and that's Polar. So 10 shares in Miami cost the firm the plan audit.
+The DOL's rules are the ones that surprise people. Carl's a partner in Miami. Both of Polar's audits are done in Chicago, and he's never done any work for Polar. He owns 10 shares of Polar. [pa] For the audit of Polar itself, that's fine. [pb] He's not on the team, he's not in the lead partner's office, and he doesn't supervise anybody on it. The AICPA and the SEC both leave him alone. [qa] But now look at the audit of the plan. [qb] The DOL covers [every] every partner in the firm, wherever they work. And it doesn't only look at the plan. It looks at the plan's sponsor, and that's Polar. So 10 shares in Miami cost the firm the plan audit.
 
 ## The DOL looks back (back)
 
 ```screen
 # He has sold them, but the DOL looks back
 timeline 0..19 pad=60
-- @s1 9 ^ October, Year 4 ;; Leo sells
+- @s1 9 ^ October, Year 4 ;; Carl sells
 - @s2 14 March, Year 5 ;; The audit starts
 - @y4 span row=1 green 0..12 The year in the statements
 - @aud span row=2 gray 14..18.5 The audit
 note @new A new auditor gets an exception ;; Traded stock, if it's sold before the letter and any work
 ```
 
-So Leo sells his shares in October. The audit of the plan's Year 4 statements doesn't start until March, Year 5. [s1] [s2] He's owned nothing for months. Is it all right now? [aud] The DOL looks at the time of the audit, [y4] but it also looks at the whole year that the statements cover. And in Year 4, he was an owner until October. So the firm still isn't independent. [new] There's one way out, and it's for a new auditor. If the firm didn't audit the plan the year before, and the stock is publicly traded, then it only has to be sold in time. That means before the firm signs its first letter, or starts any work, whichever comes first. This firm audits the plan every year, so that doesn't help it.
+[s1] So Carl sells his shares in October. The audit of the plan's Year 4 statements doesn't start [s2] until March, Year 5. He's owned nothing for months. Is it all right now? [aud] The DOL looks at the time of the audit, [y4] but it also looks at the whole year that the statements cover. And in Year 4, he was an owner until October. So the firm still isn't independent. [new] There's one way out, and it's for a new auditor. If the firm didn't audit the plan the year before, and the stock is publicly traded, then it only has to be sold in time. That means before the firm signs its first letter, or starts any work, whichever comes first. This firm audits the plan every year, so that doesn't help it.
 
 ## Which one costs you the plan? (try)
 

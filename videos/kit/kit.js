@@ -13,6 +13,15 @@
   const GRAY = "rgb(96, 103, 112)", INK = "#1c1e21";
   const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .title, .title *";
   const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
+  /** Moves a part along its path, again and again, for as long as the board is up. */
+  const again = (el, t, until, run, d) => {
+    gsap.set(el, { opacity: 0 });
+    for (let at = t; at < until; at += d + 0.4) {
+      tl.fromTo(el, { x: 0 }, { x: run, duration: d, ease: "sine.inOut", immediateRender: false }, at);
+      tl.set(el, { opacity: 1 }, at);
+      tl.set(el, { opacity: 0 }, at + d);
+    }
+  };
   const enter = {
     rise: (el, t, d) => tl.fromTo(el, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: d || 0.55 }, t),
     left: (el, t, d) => tl.fromTo(el, { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: d || 0.55 }, t),
@@ -32,14 +41,9 @@
       const run = Number(el.dataset.run), glow = el.querySelector(".glows"), words = el.querySelector("text"), board = el.closest(".board");
       tl.fromTo(el.querySelector(".runs"), { x: -run }, { x: 0, duration: d, ease: "power2.inOut" }, t);
       if (words) tl.fromTo(words, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "none" }, t + d * 0.35);
-      const until = Number(board.dataset.endAt);
-      gsap.set(glow, { opacity: 0 });
-      for (let at = t + d + 0.1; at < until; at += 3.2) {
-        tl.fromTo(glow, { x: 0 }, { x: run + Math.sign(run) * 290, duration: 2.8, ease: "sine.inOut", immediateRender: false }, at);
-        tl.set(glow, { opacity: 1 }, at);
-        tl.set(glow, { opacity: 0 }, at + 2.8);
-      }
+      again(glow, t + d + 0.1, Number(board.dataset.endAt), run + Math.sign(run) * 290, 2.8);
     },
+    pass: (el, t) => again(el, t, Number(el.closest(".board").dataset.endAt), Number(el.dataset.run), 3.4), // the wave along a road
     ink: (el, t) => tl.to(el, { color: INK, duration: 0.3 }, t),
     set: (el, t) => { gsap.set(el, { opacity: 0 }); tl.set(el, { opacity: 1 }, t); },
   };

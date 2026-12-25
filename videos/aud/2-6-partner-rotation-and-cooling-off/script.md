@@ -81,10 +81,10 @@ Now you try it, for two partners on another public company's audit. [n1] Nora le
 
 ```screen
 # She worked on it in the year that counts
-timeline 0..20 pad=70
-- @feb 12.6 ^ February, Year 2 ;; Tess leaves the audit
+timeline 1..19 pad=70
+- @feb 13.2 ^ February, Year 2 ;; Tess leaves the audit
 - @file 14 March 1, Year 2 ;; Bear files
-- @hire 18.4 June ;; She starts
+- @hire 17.5 June, Year 2 ;; She starts
 - @from 2 March, Year 1
 - @win span green 2..14 One year
 note @bad Tess was on the audit ==during that year== ;; So the firm isn't independent of Bear
@@ -96,11 +96,11 @@ Now for Tess. She isn't rotating. She's going to work for the client, and she's 
 
 ```screen
 # A year later, the same job is fine
-timeline 12..32 pad=70
-- @feb 12.9 ^ February, Year 2 ;; Tess leaves the audit
+timeline 12.5..31 pad=70
+- @feb 13.2 ^ February, Year 2 ;; Tess leaves the audit
 - @from 14 March, Year 2
 - @file 26 March 1, Year 3 ;; Bear files
-- @hire 30 June ;; She starts
+- @hire 29.5 June, Year 3 ;; She starts
 - @win span gray 14..26 She did nothing for Bear
 note @aicpa A private client has no set waiting period ;; The firm looks at money, ties, and the threat
 ```

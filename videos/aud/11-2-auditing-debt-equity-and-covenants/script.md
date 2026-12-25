@@ -59,7 +59,7 @@ table tight On Panda's list | Months, at 5% | Interest
 - (total) @exp What we expect | | $140,000
 stack max=165000 What Panda recorded: $165,000
 - @rec 140000 $140,000 ;; Expected
-- @gap green 25000 $25,000 ;; 5% of $500,000
+- @gap! green 25000 $25,000 ;; 5% of $500,000
 ```
 
 Start with the interest, because it can tell you about a loan that nobody mentioned. Panda gives us a list with two loans on it. [l1] It owed the bank $2,400,000 all year, so at 5%, that's $120,000 of interest. [l2] There's also a loan for some equipment, $800,000, at the same rate. But Panda got that one on July 1, so it's only half a year, and that's $20,000. [exp] We'd expect $140,000. [rec] Panda recorded $165,000. So what's the other $25,000? [pause 1.5] [gap] At 5%, that's what you'd pay in a year on another $500,000. And there's no loan like that on the list. If it had gone the other way, and the interest was too low, we'd ask if Panda forgot to accrue some.
@@ -91,7 +91,7 @@ table | Panda's numbers | Audited numbers
 - @ca Current assets | $3,300,000 | @ca2 $3,300,000
 - @cl Current liabilities | 2,000,000 | @cl2 2,500,000
 - (total) @r1 Current ratio | 1.65 | @r2! [g:1.32]
-note @min The contract says at least 1.5 ;; A passing ratio turns into a violation.
+note @min! The contract says at least 1.5 ;; A passing ratio turns into a violation.
 ```
 
 Now, let's go back to that promise. Panda has already checked it for us. [ca] It has $3,300,000 of current assets, [cl] and $2,000,000 of current liabilities. [r1] That's a ratio of 1.65, so it passes. But we don't rely on the client's math. We do our own, with the audited numbers. [ca2] The current assets are fine. [cl2] But the loan we just found is due in March. It's a current liability, so there's really $2,500,000 of those. What does that do to the ratio? [pause 2] [r2] It's 1.32. [min] The contract says 1.5. So Panda broke its promise, and it didn't even know.

@@ -50,13 +50,13 @@ table Where | Share of sales | What is going on | The work
 text @old "Significant component" is ==@old2 from the old rules==
 ```
 
-First, what work do you need, and where? [k1] You could go by size. Canada's a lot bigger. [k2] Mexico is only 8% of sales, so why worry about it? [k2n] Well, it switched to a new system in June, and in July, its controller quit. Where do you think the mistakes are? So you ask what could be wrong in the group's statements, and where, and that's where you do the work. [k1w] In Canada, you may only need receivables and inventory. [k2w] In Mexico, you do a lot more. Size still counts, because a big number can hide a big mistake. But you start with the risk. [old] If your notes tell you to find the significant components first, they're old. [old2] That was the rule until SAS 149, which covers audits of years ending on or after December 15, 2026.
+First, what work do you need, and where? [k1] You could go by size. Canada's a lot bigger. [k2] Mexico is only 8% of sales, so why worry about it? [k2n] Well, it switched to a new system in June, and in July, its controller quit. Where do you think the mistakes are? So you ask what could be wrong in the group's statements, and where, and that's where you do the work. [k1w] In Canada, you may only need receivables and inventory. [k2w] In Mexico, you do a lot more. Size still counts, because a big number can hide a big mistake. But you start with the risk. [old] If your notes tell you to find the significant components first, they're old. [old2] That was the rule until SAS 149, which covers audits of periods ending on or after December 15, 2026.
 
 ## Three small mistakes (add)
 
 ```screen
 # Each one is too small to matter
-stack max=1200000 Mistakes that nobody caught
+stack max=1200000 Mistakes that nobody fixed
 - @m1 350000 $350,000 ;; Parent
 - @m2 350000 $350,000 ;; Canada
 - @m3 350000 $350,000 ;; Mexico
@@ -64,24 +64,22 @@ stack max=1200000 Mistakes that nobody caught
 table The limits that you set | Amount
 - @s1 Group materiality | $1,000,000
 - @s2 Group performance materiality | 750,000
-- @s3 Canada and Mexico, each | @s3v 400,000
+- @s3 Canada and Mexico, each | @s3v 300,000
 ```
 
-Here's a problem that you only get with a group. You've decided that mistakes of $1 million would matter. [m1] Now say that there's a $350,000 mistake at the parent, and nobody catches it. That's not enough to matter. [m2] And there's one in Canada. The auditor there says, "It's small. Let it go." [m3] And there's one in Mexico. Everybody's right about their own piece. [lim] But added up, they're over the line. That's called aggregation risk. So what do you do? You give each of them a lower limit to work with. [s1] Materiality for the group is $1 million. [s2] You already work to a lower number, $750,000, to leave some room. That's performance materiality. [s3] And for each component, it has to be lower than that. [s3v] Let's say $400,000. And you set it. They don't.
+Here's a problem that you only get with a group. You've decided that mistakes of $1 million would matter. [m1] Now say that there's a $350,000 mistake at the parent, and nobody catches it. That's not enough to matter. [m2] And there's one in Canada. The auditor there says, "It's small. Let it go." [m3] And there's one in Mexico. Everybody's right about their own piece. [lim] But added up, they're over the line. That's called aggregation risk. So what do you do? You give each of them a lower limit to work with. [s1] Materiality for the group is $1 million. [s2] You already work to a lower number, $750,000, to leave some room. That's performance materiality. [s3] And for each component, it has to be lower than that. [s3v] Let's say $300,000. Now nobody can let a $350,000 mistake go. And you set that limit. They don't.
 
 ## They work for you now (team)
 
 ```screen
 # A component auditor is on your team
-svg h=460
-<g data-at="b1"><icon name="user" x="160" y="150" size="80" /><text x="160" y="288" text-anchor="middle" font-weight="500">You</text></g>
-<g data-at="b1"><icon name="users" x="1520" y="150" size="80" /><text x="1520" y="288" text-anchor="middle" font-weight="500">Toronto</text></g>
-<g data-at="b2" data-fx="fade"><path d="M290 130H1390M1370 116L1390 130L1370 144" fill="none" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" /></g>
-<text data-at="b2" x="840" y="100" text-anchor="middle">The work to do, and the limit to use</text>
-<text data-at="b3" x="840" y="50" text-anchor="middle" class="ax">Related parties, and doubts about going concern</text>
-<g data-at="b4" data-fx="fade"><path d="M1390 250H290M310 236L290 250L310 264" fill="none" stroke="var(--quiet)" stroke-width="5" stroke-linejoin="round" /></g>
-<text data-at="b4" x="840" y="312" text-anchor="middle">Mistakes, weak controls, and any sign of fraud</text>
-<text data-at="b5" x="840" y="430" text-anchor="middle" font-weight="500">You direct it, you supervise it, and you review it</text>
+svg h=440
+<g data-at="b1"><icon name="user" x="160" y="110" size="80" /><text x="160" y="248" text-anchor="middle" font-weight="500">You</text></g>
+<g data-at="b1"><icon name="users" x="1520" y="110" size="80" /><text x="1520" y="248" text-anchor="middle" font-weight="500">Toronto</text></g>
+<arrow x="290" y="20" width="1100" class="green" data-at="b2" text="The work to do, and the limit to use" />
+<text data-at="b3" x="318" y="164" class="ax">Related parties, and doubts about going concern</text>
+<arrow x="290" y="208" width="1100" class="gray" way="back" data-at="b4" text="Mistakes, weak controls, and any sign of fraud" />
+<text data-at="b5" x="840" y="400" text-anchor="middle" font-weight="500">You direct it, you supervise it, and you review it</text>
 ```
 
 So the people in Toronto are from another firm. [b1] But for this audit, they're on your team. They're called component auditors. [b2] You tell them what to do, and what limit to use. [b3] You tell them what you know, too, like who Bear's related parties are, or if you doubt that a company can stay in business. [b4] And they tell you what they find: mistakes, weak controls, and any sign of fraud. [b5] You direct the work, you supervise it, and you review it, the same as you would with somebody down the hall. That's why the report doesn't say a word about them. You wouldn't thank your own staff in an audit report, either. You're responsible for all of it.
@@ -139,10 +137,10 @@ table The report on the group |
 - @z0 Is the opinion modified? | @z0 No
 - @z1 Who signs it? | @z1 You
 - @z2 Do you name the other firm? | @z2 Only if it agrees, and its report is included
-note @pub Issuer (PCAOB) ;; The lead auditor can refer to another firm's audit, too
+note @pub Issuer (PCAOB) ;; The lead auditor can refer to a firm, too, and has to name it
 ```
 
-So here's what your report could look like. On the left, everybody's on your team, and you don't mention anybody. On the right, you refer to Sloth's auditor. [a1] You say that you didn't audit Sloth. [a2] You say how big it is, so that a reader knows how much of this isn't yours. [a3] And you say that for that part, you're going by the other firm's report. This is the only time in an audit that you can divide the responsibility. You can't do it with an expert, and you can't do it with the client's internal auditors. [clean] Does it mean that something's wrong? [z0] No. It's still a clean opinion. [z1] You sign it. [z2] And you don't put the other firm's name in, unless it agrees, and you include its report. [pub] For a public company, you'd be called the lead auditor, and the PCAOB lets you refer to another firm, too.
+So here's what your report could look like. On the left, everybody's on your team, and you don't mention anybody. On the right, you refer to Sloth's auditor. [a1] You say that you didn't audit Sloth. [a2] You say how big it is, so that a reader knows how much of this isn't yours. [a3] And you say that for that part, you're going by the other firm's report. This is the only time in an audit that you can divide the responsibility. You can't do it with an expert, and you can't do it with the client's internal auditors. [clean] Does it mean that something's wrong? [z0] No. It's still a clean opinion. [z1] You sign it. [z2] And you don't put the other firm's name in, unless it agrees, and you include its report. [pub] For a public company, you'd be called the lead auditor, and the PCAOB lets you refer to another firm, too. But there, you have to name it.
 
 ## On your team, or not (recap)
 

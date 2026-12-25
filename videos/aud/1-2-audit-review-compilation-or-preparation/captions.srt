@@ -1,0 +1,613 @@
+1
+00:00:00,600 --> 00:00:05,080
+Cub Entertainment has three
+arcades, and it wants a loan.
+
+2
+00:00:05,080 --> 00:00:08,120
+So it sends the bank its
+financial statements.
+
+3
+00:00:08,120 --> 00:00:10,200
+And the bank sends them back.
+
+4
+00:00:10,200 --> 00:00:12,680
+A month later, Cub tries again.
+
+5
+00:00:12,680 --> 00:00:15,480
+It's the same company, and the same date.
+
+6
+00:00:15,480 --> 00:00:17,480
+Every number is the same.
+
+7
+00:00:17,480 --> 00:00:20,040
+And this time, the bank says yes.
+
+8
+00:00:20,040 --> 00:00:21,880
+So what changed?
+
+9
+00:00:21,880 --> 00:00:24,120
+You won't find it on the balance sheet.
+
+10
+00:00:24,280 --> 00:00:27,720
+In this video, we'll see what
+the bank was looking for.
+
+11
+00:00:27,720 --> 00:00:31,510
+And after that, when somebody tells
+you who needs the statements,
+
+12
+00:00:31,510 --> 00:00:34,380
+you'll know which of
+four services to pick.
+
+13
+00:00:35,080 --> 00:00:40,565
+What changed is how far a CPA was
+willing to stand behind the numbers.
+
+14
+00:00:40,565 --> 00:00:45,125
+The word for that is assurance,
+and there are three levels of it.
+
+15
+00:00:45,125 --> 00:00:47,765
+A preparation gives none at all.
+
+16
+00:00:47,765 --> 00:00:50,565
+A compilation gives none, either.
+
+17
+00:00:50,565 --> 00:00:53,525
+A review gives limited assurance.
+
+18
+00:00:53,525 --> 00:00:56,765
+And an audit gives reasonable assurance.
+
+19
+00:00:56,765 --> 00:01:00,085
+That's high, but it
+still isn't a guarantee.
+
+20
+00:01:00,085 --> 00:01:01,845
+Nobody gives you that.
+
+21
+00:01:01,845 --> 00:01:06,685
+The first three follow the SSARSs,
+which are AICPA standards.
+
+22
+00:01:06,685 --> 00:01:11,085
+They're only for nonissuers, such
+as a private company like Cub.
+
+23
+00:01:11,085 --> 00:01:13,845
+An audit has standards of its own.
+
+24
+00:01:13,845 --> 00:01:18,085
+Now let's meet four people who
+want something from Cub's CPA.
+
+25
+00:01:18,085 --> 00:01:19,697
+Her name is Nora.
+
+26
+00:01:20,397 --> 00:01:23,001
+The first one is Cub's owner.
+
+27
+00:01:23,161 --> 00:01:26,761
+Every month, she'd like to know
+if the arcades are making money.
+
+28
+00:01:26,761 --> 00:01:28,921
+She doesn't need anybody to check.
+
+29
+00:01:28,921 --> 00:01:32,641
+She just needs somebody who's good
+at it to put the numbers in order.
+
+30
+00:01:32,641 --> 00:01:34,761
+That's a preparation.
+
+31
+00:01:34,761 --> 00:01:38,361
+Nora takes Cub's records, and
+makes statements out of them.
+
+32
+00:01:38,361 --> 00:01:40,281
+She doesn't write a report.
+
+33
+00:01:40,281 --> 00:01:43,801
+So what if one of these pages
+ends up on somebody else's desk?
+
+34
+00:01:43,801 --> 00:01:46,041
+There's a line on every page.
+
+35
+00:01:46,041 --> 00:01:49,001
+It says that no assurance is provided.
+
+36
+00:01:49,001 --> 00:01:51,108
+So the page speaks for itself.
+
+37
+00:01:51,808 --> 00:01:54,342
+Next, Cub wants to rent a fourth place,
+
+38
+00:01:54,342 --> 00:01:58,288
+and the landlord would like
+to see something from a CPA.
+
+39
+00:01:58,448 --> 00:02:00,208
+This is a compilation.
+
+40
+00:02:00,208 --> 00:02:04,768
+Nora reads the statements, and looks
+for anything that's obviously wrong.
+
+41
+00:02:04,768 --> 00:02:09,328
+If an arcade had no rent on its income
+statement, she'd say something.
+
+42
+00:02:09,328 --> 00:02:12,208
+But she doesn't check that
+the numbers are true.
+
+43
+00:02:12,368 --> 00:02:14,848
+And this time, there's a report.
+
+44
+00:02:14,848 --> 00:02:19,328
+The landlord sees a page with a CPA's
+signature on it, and feels better.
+
+45
+00:02:19,488 --> 00:02:20,448
+Should he?
+
+46
+00:02:20,608 --> 00:02:22,768
+Well, read what it says.
+
+47
+00:02:22,768 --> 00:02:26,528
+She didn't audit these statements,
+and she didn't review them.
+
+48
+00:02:26,528 --> 00:02:28,928
+So she gives no assurance.
+
+49
+00:02:28,928 --> 00:02:31,088
+That's a trap on the exam, too.
+
+50
+00:02:31,088 --> 00:02:34,645
+A report and assurance
+are two different things.
+
+51
+00:02:35,345 --> 00:02:36,354
+Now the bank.
+
+52
+00:02:36,354 --> 00:02:41,634
+Cub wants a line of credit, and the
+bank says that a review is enough.
+
+53
+00:02:41,634 --> 00:02:44,674
+So Nora compares, and she asks.
+
+54
+00:02:44,674 --> 00:02:47,234
+Those are the two main things in a review.
+
+55
+00:02:47,474 --> 00:02:50,194
+Cub's sales went up by 10%.
+
+56
+00:02:50,194 --> 00:02:58,154
+But what it spent on repairs went
+up by 60%, from $20,000 to $32,000.
+
+57
+00:02:58,154 --> 00:02:59,554
+That doesn't fit.
+
+58
+00:02:59,554 --> 00:03:01,474
+So she asks the owner.
+
+59
+00:03:01,474 --> 00:03:02,914
+Why so much?
+
+60
+00:03:02,914 --> 00:03:07,062
+And it turns out that a pipe
+burst in one of the arcades,
+
+61
+00:03:07,062 --> 00:03:09,114
+and it cost $10,000 to fix.
+
+62
+00:03:09,114 --> 00:03:13,594
+Take that out, and repairs are
+up by 10%, just like sales.
+
+63
+00:03:13,594 --> 00:03:17,954
+So now it makes sense, and nothing
+in the statements has to change.
+
+64
+00:03:17,954 --> 00:03:22,020
+At the end, the managers sign a
+letter about what they've told her,
+
+65
+00:03:22,020 --> 00:03:23,954
+and Nora writes her conclusion.
+
+66
+00:03:23,954 --> 00:03:28,274
+She's not aware of any material
+modifications that should be made.
+
+67
+00:03:28,274 --> 00:03:32,514
+In plain words, she doesn't know of
+anything big that has to change.
+
+68
+00:03:32,514 --> 00:03:34,594
+That's limited assurance.
+
+69
+00:03:34,594 --> 00:03:37,074
+She looked for things that seemed odd.
+
+70
+00:03:37,074 --> 00:03:39,763
+She didn't prove that the rest was right.
+
+71
+00:03:40,463 --> 00:03:46,220
+Two years later, Cub wants to buy
+the whole building, for $3,000,000.
+
+72
+00:03:46,220 --> 00:03:49,860
+And the bank says that this
+time, it wants an audit.
+
+73
+00:03:49,860 --> 00:03:51,860
+So what's the difference?
+
+74
+00:03:51,860 --> 00:03:54,260
+In a review, Nora asks.
+
+75
+00:03:54,260 --> 00:03:57,460
+In an audit, she says, show me.
+
+76
+00:03:57,700 --> 00:04:01,460
+The first time, she asked
+what a big repair was for.
+
+77
+00:04:01,460 --> 00:04:05,140
+Now she'd look at the plumber's
+bill, and at the payment.
+
+78
+00:04:05,140 --> 00:04:08,100
+She asked if customers
+really owed the money.
+
+79
+00:04:08,100 --> 00:04:10,020
+Now she writes to them.
+
+80
+00:04:10,020 --> 00:04:12,620
+She might ask who approves the payments.
+
+81
+00:04:12,620 --> 00:04:15,940
+If she wants to rely on
+that, she has to test it.
+
+82
+00:04:15,940 --> 00:04:19,740
+It's a lot more work, so
+she can say a lot more.
+
+83
+00:04:19,740 --> 00:04:22,930
+In a review, all she
+says is that she's not
+
+84
+00:04:22,930 --> 00:04:25,580
+aware of any material modifications.
+
+85
+00:04:25,580 --> 00:04:30,449
+In an audit, she gives an opinion:
+the statements are presented fairly,
+
+86
+00:04:30,449 --> 00:04:32,539
+in all material respects.
+
+87
+00:04:33,239 --> 00:04:35,122
+Now let's change one thing.
+
+88
+00:04:35,122 --> 00:04:39,202
+Say that Nora's husband owns 10% of Cub.
+
+89
+00:04:39,202 --> 00:04:41,442
+So she isn't independent.
+
+90
+00:04:41,682 --> 00:04:44,242
+Which of the four can she still do?
+
+91
+00:04:44,242 --> 00:04:47,155
+Stop the video, and decide on all four.
+
+92
+00:04:54,755 --> 00:04:56,993
+Start from what each one promises.
+
+93
+00:04:56,993 --> 00:05:02,353
+In a review or an audit, she tells you
+how far you can trust the numbers.
+
+94
+00:05:02,353 --> 00:05:06,113
+If her family owns part of the
+company, that isn't worth much.
+
+95
+00:05:06,113 --> 00:05:08,273
+So she can't do either one.
+
+96
+00:05:08,433 --> 00:05:13,233
+In a compilation, she promises
+nothing, so she can still do it.
+
+97
+00:05:13,233 --> 00:05:16,913
+But her report has to say
+that she's not independent.
+
+98
+00:05:16,913 --> 00:05:19,153
+And a preparation is fine, too.
+
+99
+00:05:19,153 --> 00:05:20,993
+Does she have to tell anybody?
+
+100
+00:05:20,993 --> 00:05:21,793
+No.
+
+101
+00:05:21,793 --> 00:05:24,148
+There isn't even a report to say it in.
+
+102
+00:05:24,848 --> 00:05:28,847
+So who needs the statements, and
+what will they do with them?
+
+103
+00:05:29,007 --> 00:05:33,647
+The owner just wanted to see her
+numbers, so she got a preparation.
+
+104
+00:05:33,647 --> 00:05:38,927
+The landlord wanted a CPA's
+report, but not a CPA's promise.
+
+105
+00:05:38,927 --> 00:05:40,847
+That's a compilation.
+
+106
+00:05:40,847 --> 00:05:45,567
+The bank with a line of credit wanted
+somebody to ask some hard questions.
+
+107
+00:05:45,567 --> 00:05:47,087
+That's a review.
+
+108
+00:05:47,087 --> 00:05:52,047
+And with $3,000,000 on the table,
+it wanted somebody to go and check.
+
+109
+00:05:52,047 --> 00:05:53,727
+That's an audit.
+
+110
+00:05:53,967 --> 00:05:56,527
+So back to those two balance sheets.
+
+111
+00:05:56,527 --> 00:05:59,887
+The first time, Cub sent
+the bank a preparation.
+
+112
+00:05:59,887 --> 00:06:02,498
+The second time, it sent a review.
+
+113
+00:06:03,198 --> 00:06:04,935
+Here's one from the book.
+
+114
+00:06:04,935 --> 00:06:07,918
+A firm is doing a review
+of Grizzly Industries,
+
+115
+00:06:07,918 --> 00:06:12,215
+and you have to pick the procedure
+that it would most likely do.
+
+116
+00:06:12,215 --> 00:06:15,015
+All four of them are real procedures.
+
+117
+00:06:15,015 --> 00:06:20,535
+So ask which one is asking or
+comparing, and which ones are checking.
+
+118
+00:06:20,535 --> 00:06:22,849
+Stop the video here, and work it out.
+
+119
+00:06:31,549 --> 00:06:35,215
+A review is mostly asking and comparing.
+
+120
+00:06:35,215 --> 00:06:38,975
+So it's the one that compares
+expenses with the prior year.
+
+121
+00:06:38,975 --> 00:06:41,535
+That's just what Nora
+did with the repairs.
+
+122
+00:06:41,695 --> 00:06:43,581
+Writing to customers is checking,
+
+123
+00:06:43,581 --> 00:06:46,975
+because you're getting evidence
+from somebody outside.
+
+124
+00:06:46,975 --> 00:06:48,415
+That's for an audit.
+
+125
+00:06:48,575 --> 00:06:50,735
+So is testing the controls.
+
+126
+00:06:50,735 --> 00:06:54,175
+In a review, you don't even
+have to learn how they work.
+
+127
+00:06:54,175 --> 00:06:57,775
+And watching the inventory count
+is an audit procedure, too.
+
+128
+00:06:58,255 --> 00:07:02,655
+Now, the question says that the bank
+will accept reviewed statements.
+
+129
+00:07:02,655 --> 00:07:04,895
+That doesn't change what a review is.
+
+130
+00:07:04,895 --> 00:07:07,595
+It only tells you why Grizzly wanted one.
+
+131
+00:07:08,295 --> 00:07:12,451
+So when you see a CPA's name
+on some financial statements,
+
+132
+00:07:12,451 --> 00:07:15,015
+ask what the CPA was hired to do.
+
+133
+00:07:15,015 --> 00:07:17,850
+The full chapter is free on cpabear.com,
+
+134
+00:07:17,850 --> 00:07:21,655
+along with practice questions
+on all four services.
+
+135
+00:07:21,655 --> 00:07:24,637
+In the next video, we'll
+open up one number,
+
+136
+00:07:24,637 --> 00:07:27,287
+the money that customers owe a company,
+
+137
+00:07:27,287 --> 00:07:30,375
+and find out how many
+ways it can be wrong.
+
+138
+00:07:30,375 --> 00:07:31,429
+See you there.

@@ -30,7 +30,7 @@ svg h=250
 <path d="M60 150H1620" stroke="var(--text)" stroke-width="3" />
 <g data-at="rng"><path d="M660 122H1380" stroke="var(--tint)" stroke-width="54" /><path d="M660 95V150M1380 95V150" stroke="var(--green)" stroke-width="3" /><text x="660" y="206" text-anchor="middle">$200,000</text><text x="1380" y="206" text-anchor="middle">$260,000</text><text x="1020" y="60" text-anchor="middle" font-weight="500">Our range</text></g>
 <g data-at="pol"><path d="M420 95V150" stroke="var(--text)" stroke-width="3" /><circle cx="420" cy="150" r="11" fill="var(--text)" /><text x="420" y="60" text-anchor="middle" font-weight="500">Polar's allowance</text><text x="420" y="206" text-anchor="middle">$180,000</text></g>
-<text data-at="near" data-fx="fade" x="540" y="130" text-anchor="middle" font-weight="500">$20,000</text>
+<text data-at="near" data-hide="1" data-fx="fade" x="540" y="130" text-anchor="middle" font-weight="500">$20,000</text>
 table tight Three ways to measure it | How far off?
 - @d3 To the far end | $80,000
 - @d2 To the middle | 50,000
@@ -47,7 +47,7 @@ svg h=250
 <path d="M60 150H1620" stroke="var(--text)" stroke-width="3" />
 <g data-at="po"><path d="M1020 95V150" stroke="var(--green)" stroke-width="4" /><circle cx="1020" cy="150" r="13" fill="var(--green)" /><text x="1020" y="60" text-anchor="middle" font-weight="500">What our evidence supports</text><text x="1020" y="206" text-anchor="middle">$230,000</text></g>
 <path d="M420 95V150" stroke="var(--text)" stroke-width="3" /><circle cx="420" cy="150" r="11" fill="var(--text)" /><text x="420" y="60" text-anchor="middle" font-weight="500">Polar's allowance</text><text x="420" y="206" text-anchor="middle">$180,000</text>
-<text data-at="all" data-fx="fade" x="720" y="130" text-anchor="middle" font-weight="500">$50,000</text>
+<text data-at="all" data-hide="1" data-fx="fade" x="720" y="130" text-anchor="middle" font-weight="500">$50,000</text>
 table tight What the auditor has | Measure
 - @ra A range | <To the nearest end
 - @one One supported amount | <All the way to it
@@ -72,7 +72,7 @@ svg h=240
 <path d="M60 150H1620" stroke="var(--text)" stroke-width="3" />
 <path d="M400 122H1000" stroke="var(--tint)" stroke-width="54" /><path d="M400 95V150M1000 95V150" stroke="var(--green)" stroke-width="3" /><text x="400" y="206" text-anchor="middle">$420,000</text><text x="1000" y="206" text-anchor="middle">$470,000</text><text x="700" y="60" text-anchor="middle" font-weight="500">Our range</text>
 <path d="M1360 95V150" stroke="var(--text)" stroke-width="3" /><circle cx="1360" cy="150" r="11" fill="var(--text)" /><text x="1360" y="60" text-anchor="middle" font-weight="500">Kermode's reserve</text><text x="1360" y="206" text-anchor="middle">$500,000</text>
-<text data-at="ans" data-fx="fade" x="1180" y="130" text-anchor="middle" font-weight="500">$30,000</text>
+<text data-at="ans" data-hide="1" data-fx="fade" x="1180" y="130" text-anchor="middle" font-weight="500">$30,000</text>
 note @safe Playing it safe? ;; Kermode could use the extra to lift a bad year.
 ```
 
@@ -98,18 +98,18 @@ Here's how. [y1] In Year 1, a company earns $150,000. That's a good year. So it 
 ```screen
 # Every one of these is inside our range
 svg h=540
-<g data-at="lean" data-fx="fade"><path d="M640 21H684" stroke="var(--green)" stroke-width="8" /><text class="sm" x="700" y="32">The end that helps income</text></g>
-<g data-at="al"><text x="0" y="146" font-weight="500">Allowance</text><text class="ax" x="616" y="146" text-anchor="end">$200,000</text><text class="ax" x="1424" y="146">$260,000</text><path d="M640 134H1400" stroke="var(--line)" stroke-width="26" /><text x="640" y="100" text-anchor="middle" font-weight="500">$200,000</text></g>
-<path data-at="lean+0.0" d="M640 110V158" stroke="var(--green)" stroke-width="8" />
+<g data-at="lean" data-hide="1" data-fx="fade"><path d="M640 21H684" stroke="var(--green)" stroke-width="8" /><text class="sm" x="700" y="32">The end that helps income</text></g>
+<g data-at="al"><text x="0" y="146" font-weight="500">Allowance</text><text class="ax" x="616" y="146" text-anchor="end">$200,000</text><text class="ax" x="1424" y="146">$260,000</text><path d="M640 134H1400" stroke="var(--line)" stroke-width="26" /><text x="640" y="100" font-weight="500">$200,000</text></g>
+<path data-at="lean+0.0" data-hide="1" d="M640 110V158" stroke="var(--green)" stroke-width="8" />
 <circle data-at="al" cx="640" cy="134" r="13" fill="var(--text)" />
 <g data-at="wa"><text x="0" y="268" font-weight="500">Warranty reserve</text><text class="ax" x="616" y="268" text-anchor="end">$300,000</text><text class="ax" x="1424" y="268">$380,000</text><path d="M640 256H1400" stroke="var(--line)" stroke-width="26" /><text x="735" y="222" text-anchor="middle" font-weight="500">$310,000</text></g>
-<path data-at="lean+0.2" d="M640 232V280" stroke="var(--green)" stroke-width="8" />
+<path data-at="lean+0.2" data-hide="1" d="M640 232V280" stroke="var(--green)" stroke-width="8" />
 <circle data-at="wa" cx="735" cy="256" r="13" fill="var(--text)" />
 <g data-at="ob"><text x="0" y="390" font-weight="500">Inventory reserve</text><text class="ax" x="616" y="390" text-anchor="end">$140,000</text><text class="ax" x="1424" y="390">$200,000</text><path d="M640 378H1400" stroke="var(--line)" stroke-width="26" /><text x="703" y="344" text-anchor="middle" font-weight="500">$145,000</text></g>
-<path data-at="lean+0.4" d="M640 354V402" stroke="var(--green)" stroke-width="8" />
+<path data-at="lean+0.4" data-hide="1" d="M640 354V402" stroke="var(--green)" stroke-width="8" />
 <circle data-at="ob" cx="703" cy="378" r="13" fill="var(--text)" />
 <g data-at="in"><text x="0" y="512" font-weight="500">Investment</text><text class="ax" x="616" y="512" text-anchor="end">$700,000</text><text class="ax" x="1424" y="512">$800,000</text><path d="M640 500H1400" stroke="var(--line)" stroke-width="26" /><text x="1324" y="466" text-anchor="middle" font-weight="500">$790,000</text></g>
-<path data-at="lean+0.6" d="M1400 476V524" stroke="var(--green)" stroke-width="8" />
+<path data-at="lean+0.6" data-hide="1" d="M1400 476V524" stroke="var(--green)" stroke-width="8" />
 <circle data-at="in" cx="1324" cy="500" r="13" fill="var(--text)" />
 ```
 
@@ -126,7 +126,7 @@ flow
 note @fr Is it on purpose? ;; Then we have to consider fraud.
 ```
 
-That's called management bias. Now, be careful here, because it's easy to do too much, or too little. [f1] Each estimate is inside its range, so none of them is misstated on its own. [no1] We don't write up the distance to the middle. [f2] But we can't just accept all four and go home, because they do all lean the same way. [no2] If they were scattered, we'd leave it there. [f3] So we step back, and look at what all of them do to the financial statements together. Four small pushes can add up to something material. We also ask if our risk assessment still makes sense. [fr] Is it fraud? A pattern doesn't prove that. But if it looks like Polar is doing it on purpose, then we have to consider it.
+That's called management bias. Now, be careful here, because it's easy to do too much, or too little. [f1] Is each one inside its range? [no1] If one weren't, we'd record the difference. But they all are, so none of them is misstated on its own, and we don't write up the distance to the middle. [f2] But we can't just accept all four and go home, because they do all lean the same way. [no2] If they were scattered, we'd leave it there. [f3] So we step back, and look at what all of them do to the financial statements together. Four small pushes can add up to something material. We also ask if our risk assessment still makes sense. [fr] Is it fraud? A pattern doesn't prove that. But if it looks like Polar is doing it on purpose, then we have to consider it.
 
 ## Other ways to lean (signs)
 
@@ -143,15 +143,15 @@ Leaning to one side isn't the only sign. [g1] Polar changes how long it expects 
 ## The minutes say something else (minutes)
 
 ```screen
-# One of these cannot be true
+# The minutes contradict the model
 [left 50]
 doc Impairment model ;; The west factory
 - @m1 This year's sales | $4,000,000
 - @m2 (hl@m2+0.5) Growth, every year | 10%
 [right]
-doc Board minutes ;; December 14
+doc Board minutes ;; The west factory, December 14
 - @b1 Largest customer | Leaving
-- @b2 (hl@b2+0.5) Share of our sales | 30%
+- @b2 (hl@b2+0.5) Share of its sales | 30%
 [full]
 note @fix Get it settled before accepting the number ;; Ask Polar to change the model, then test the new one.
 ```

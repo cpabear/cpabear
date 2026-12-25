@@ -201,7 +201,7 @@ answers
 - @x3 The consumer price index ;; Lags, too
 ```
 
-The auditor needs something that moves early. [a] Before anybody can build a house, they need a permit. [a2] So permits come first, and then the building, and then the lumber. [ok] And it's also about Polar's own customers, which makes it even better evidence. [b] {GDP|G D P} measures what the economy is doing right now, [x1] so it can tell you that a recovery has started, but not that one is coming. [c] Unemployment falls late, [x2] since companies wait to hire. [d] And consumer prices lag, too. [x3] They also don't say much about building.
+The auditor needs something that moves early. [a] Before anybody can build a house, they need a permit. [a2] So permits come first, and then the lumber, and then the house. [ok] And it's also about Polar's own customers, which makes it even better evidence. [b] {GDP|G D P} measures what the economy is doing right now, [x1] so it can tell you that a recovery has started, but not that one is coming. [c] Unemployment falls late, [x2] since companies wait to hire. [d] And consumer prices lag, too. [x3] They also don't say much about building.
 
 ## Where to go next (outro)
 

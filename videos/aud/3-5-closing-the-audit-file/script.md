@@ -93,7 +93,7 @@ doc Memo added to the file ;; Honey Entertainment
 - @why Why | Inspectors asked how we chose the sales
 ```
 
-Now it's July. Honey's file closed back in March, and the PCAOB's inspectors are looking at it. [o1] They open the page on revenue, and they see that you tested 40 sales. [o2] They can see when it was prepared, [o3] and when it was reviewed. But they can't tell how you picked those 40. You did it properly. You just didn't write it down very well. So do you fix the page? No. [stay] That page stays exactly the way it was. [o4] After the file closes, nothing gets deleted, and nothing gets replaced. What you can do is add something. You write a memo, and it says three things: [when] when it was added, [who] who wrote it [who2] and who reviewed it, [why] and why. Put that next to the story we started with. An honest addition tells everybody that it's an addition.
+Now it's July. Honey's file closed back in March, and the PCAOB's inspectors are looking at it. [o1] They open the page on revenue, and they see that you tested 40 sales. [o2] They can see when it was prepared, [o3] and when it was reviewed. But they can't tell how you picked those 40. You did it properly. You just didn't write it down very well. So do you fix the page? No. [o4] That page stays exactly the way it was. [stay] After the file closes, nothing gets deleted, and nothing gets replaced. What you can do is add something. You write a memo, and it says three things: [when] when it was added, [who] who wrote it [who2] and who reviewed it, [why] and why. Put that next to the story we started with. An honest addition tells everybody that it's an addition.
 
 ## How long you keep it (keep)
 

@@ -27,7 +27,7 @@ You're auditing Grizzly Inc. On Monday, you ask the controller if customers can 
 svg h=400
 <trail y="160" stops="c1 210, c2 630, c3 1050, c4 1470" />
 <g data-at="c1"><icon name="handshake" x="210" y="68" size="56" /><text x="210" y="224" text-anchor="middle" font-weight="500">The deal</text><text x="210" y="272" text-anchor="middle" class="ax">Sales staff</text></g>
-<g data-at="c2"><icon name="file-text" x="630" y="68" size="56" /><text x="630" y="224" text-anchor="middle" font-weight="500">The contract</text><text x="630" y="272" text-anchor="middle" class="ax">In-house lawyer</text></g>
+<g data-at="c2"><icon name="file-text" x="630" y="68" size="56" /><text x="630" y="224" text-anchor="middle" font-weight="500">The contract</text><text x="630" y="272" text-anchor="middle" class="ax">Company lawyer</text></g>
 <g data-at="c3"><icon name="truck" x="1050" y="68" size="56" /><text x="1050" y="224" text-anchor="middle" font-weight="500">The shipment</text><text x="1050" y="272" text-anchor="middle" class="ax">Warehouse</text><text x="1050" y="314" text-anchor="middle" class="ax">supervisor</text></g>
 <g data-at="c4"><icon name="notebook-text" x="1470" y="68" size="56" /><text x="1470" y="224" text-anchor="middle" font-weight="500">The entry</text><text x="1470" y="272" text-anchor="middle" class="ax">Controller</text></g>
 ```
@@ -143,7 +143,7 @@ There's one more thing to do, and it's easy to forget. [m1] The controller told 
 [left 64]
 table tight At Grizzly | They say
 - @t1 Warehouse supervisor | <"We count the stock every Friday."
-- @t2 In-house lawyer | <"That lawsuit is settled."
+- @t2 Company lawyer | <"That lawsuit is settled."
 - @t3 Sales manager | <"Polar still owes us $80,000."
 [right]
 countdown

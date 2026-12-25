@@ -205,4 +205,4 @@ answers
 
 ## What's next (outro)
 
-So the Yellow Book never throws out the audit that you know. It adds to it. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, there's enough federal money for that third layer. A nonprofit runs ten programs, and we'll work out which ones have to be audited. [date] See you there.
+So the Yellow Book never throws out the audit that you know. It adds to it. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, there's enough federal money for that third layer. A nonprofit runs eight programs, and we'll work out which ones have to be audited. [date] See you there.

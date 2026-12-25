@@ -62,10 +62,10 @@ Think about it. The CFO prepares the numbers, and we check them. If the CFO coul
 # Section 302: the CEO and the CFO both sign
 [left 58]
 doc Certification ;; For annual and quarterly reports
-- @c1 No material misstatement that I know of
+- @c1 I know of no material misstatement
 - @c2 The statements present Polar fairly
 - @c3 I am responsible for the controls
-- @c4 I reported weak controls and any fraud
+- @c4 I reported weak controls and fraud
 [right]
 note @kn "Based on my knowledge" ;; It is not a guarantee
 note @tell Told to two groups ;; Auditor and audit committee
@@ -163,7 +163,7 @@ Here's one from the book. The board of a public company did a favor for its CFO,
 ```screen
 # A loan to an executive is out, at any rate
 [left 47]
-table Kodiak's facts | It matters?
+table Kodiak's facts | Does it matter?
 - @a It is an issuer | Yes
 - (hl@b2) @b A loan to the CFO | Yes
 - @c A fair interest rate | No
@@ -176,7 +176,7 @@ answers
 - @x3 Section 406, on codes of ethics ;; What they have to tell you
 ```
 
-[a] Kodiak is an issuer, so this law applies. [b] And it made a personal loan to its CFO. [b2] That's exactly what Section 402 generally prohibits. [ok] So what about the interest? [c] The rate is fair, and it doesn't help. The section isn't about a cheap loan. It's about any personal loan. [d] And the board can't approve its way around it. Now the others. [x1] 302 is what the officers sign, [x2] 404 is the report on internal control, [x3] and 406 asks whether there's a code of ethics. You could say that this loan looks bad under any code. But 406 only asks if there is one.
+[a] Kodiak is an issuer, so this law applies. It isn't a lender, so the few exceptions don't help. [b] And it made a personal loan to its CFO. [b2] That's exactly what Section 402 generally prohibits. [ok] So what about the interest? [c] The rate is fair, and it doesn't help. The section isn't about a cheap loan. It's about any personal loan. [d] And the board can't approve its way around it. Now the others. [x1] 302 is what the officers sign, [x2] 404 is the report on internal control, [x3] and 406 asks whether there's a code of ethics. You could say that this loan looks bad under any code. But 406 only asks if there is one.
 
 ## Where to go next (outro)
 

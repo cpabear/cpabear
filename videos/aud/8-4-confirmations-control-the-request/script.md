@@ -29,15 +29,13 @@ Parmalat was a big Italian dairy company. Its 2002 statements included an accoun
 # Two papers from the same bank
 svg h=500
 <g data-at="stmt"><icon name="landmark" x="240" y="30" size="72" /><icon name="factory" x="840" y="30" size="72" /><icon name="user" x="1440" y="30" size="72" /></g>
-<g data-at="stmt" data-fx="fade"><path d="M340 66H730M710 52L730 66L710 80" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /></g>
-<g data-at="hand" data-fx="fade"><path d="M940 66H1330M1310 52L1330 66L1310 80" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /></g>
+<arrow x="340" y="25" width="390" class="gray" data-at="stmt" text="Bank statement" />
+<arrow x="940" y="25" width="390" class="gray" data-at="hand" text="The same paper" />
 <g data-at="stmt"><text x="240" y="156" text-anchor="middle" class="ax">The bank</text><text x="840" y="156" text-anchor="middle" class="ax">Kodiak</text><text x="1440" y="156" text-anchor="middle" class="ax">You</text></g>
-<text data-at="stmt" x="535" y="38" text-anchor="middle">Bank statement</text>
 <path class="gr" d="M0 240H1680" />
 <g data-at="conf"><icon name="landmark" x="240" y="330" size="72" /><icon name="user" x="1440" y="330" size="72" /></g>
-<g data-at="conf" data-fx="fade"><path d="M340 366H1330M1310 352L1330 366L1310 380" fill="none" stroke="var(--green)" stroke-width="6" stroke-linejoin="round" /></g>
+<arrow x="340" y="325" width="990" class="green" data-at="conf" text="Confirmation" />
 <g data-at="conf"><text x="240" y="456" text-anchor="middle" class="ax">The bank</text><text x="1440" y="456" text-anchor="middle" class="ax">You</text></g>
-<text data-at="conf" x="835" y="338" text-anchor="middle">Confirmation</text>
 ```
 
 Your client is Kodiak Partners, and it says that it has $800,000 at Black Bear Bank. [stmt] You could look at the bank statement. That was written by the bank, so it's not bad. [hand] But it went to Kodiak first, and Kodiak gave it to you. Somebody there could've changed it. [conf] A confirmation skips that stop. It's a written answer that comes from somebody outside the company, directly to the auditor. There are two parts to that, and you need both. It has to come from outside, and it has to come straight to you. If it stops at Kodiak on the way, you've lost the thing that made it better.
@@ -70,17 +68,17 @@ So let's send one. Kodiak's controller is named Ash, and Ash is very helpful. [p
 doc From Kodiak's list
 - Bank | Black Bear Bank
 - Contact | Audit desk
-- (hl@odd) Email | blackbear-bank.net
+- (hl@odd) Email | blackbear-bank.example
 [right]
 doc From the bank's website
 - Bank | Black Bear Bank
 - Contact | Audit desk
-- @real Email | blackbearbank.com
+- @real Email | blackbearbank.example
 [full]
 text @who If you had used the first one, **who would have answered**?
 ```
 
-Here's the address that Ash gave you. It looks fine. So you go to the bank's website, and you look for yourself. [real] It's one word, dot com. [odd] Ash's version has a hyphen, and it ends in dot net. Maybe it's an old address, or a typo. Or maybe somebody at Kodiak set it up last week. [who] If you'd written to that one, who would've answered you? So always check the address somewhere that the client doesn't control. Now, is there anything that the client can do? Yes. A bank usually won't talk to you without its customer's permission, so Kodiak signs the request. It just doesn't send it. And if you use an online service for this, as most auditors do with banks, you check that service's controls, too.
+Here's the address that Ash gave you. It looks fine. So you go to the bank's website, and you look for yourself. [real] The bank's name is one word. [odd] Ash's version has a hyphen in the middle. Maybe it's an old address, or a typo. Or maybe somebody at Kodiak set it up last week. [who] If you'd written to that one, who would've answered you? So always check the address somewhere that the client doesn't control. Now, is there anything that the client can do? Yes. A bank usually won't talk to you without its customer's permission, so Kodiak signs the request. It just doesn't send it. And if you use an online service for this, as most auditors do with banks, you check that service's controls, too.
 
 ## Three ways to ask (forms)
 
@@ -141,7 +139,7 @@ list numbers
 text @doc Write down which one it is, and why.
 ```
 
-Do you have to confirm at all? It depends on the client. [rec] Start with receivables. [recA] For a company that isn't public, the answer's yes, unless you have a reason not to. I'll show you those in a second. [recP] For a public company, you confirm, or you use direct access. That means that you, not the client, go into the bank's or the customer's records and look. And if neither one is possible for the receivables, you do other tests. [cash] Now cash. [cashP] For a public company, it's the same. [cashA] For the others, there's no rule yet, even though almost everybody does it. A new standard adds one, for years ending on or after December 15, 2028. [un] So when can you skip the receivables? [u1] When they're immaterial. [u2] When it wouldn't work, because you know that these customers don't reply. [u3] Or when the risk is low, and your other tests take care of it. [doc] And you have to document your reason.
+Do you have to confirm at all? It depends on the client. [rec] Start with receivables. [recA] For a company that isn't public, the answer's yes, unless you have a reason not to. I'll show you those in a second. [recP] For a public company, you confirm, or you use direct access. That means that you, not the client, go into the bank's or the customer's records and look. And if neither one is possible for the receivables, you do other tests. [cash] Now cash. [cashP] For a public company, it's the same. [cashA] For the others, there's no rule yet, even though almost everybody does it. A new standard adds one, for periods ending on or after December 15, 2028. [un] So when can you skip the receivables? [u1] When they're immaterial. [u2] When it wouldn't work, because you know that these customers don't reply. [u3] Or when the risk is low, and your other tests take care of it. [doc] And you have to document your reason.
 
 ## Find the weak links (try)
 
@@ -164,7 +162,7 @@ table What happened | Is it fine? | Why
 - @d4 Ash forwards the reply | @d4 No | @d4 It comes straight to you
 ```
 
-Your turn. Here are four things that happened with Kodiak's confirmations. [t1] Kodiak signed the request. [t2] Ash handed the envelope to the mail carrier. [t3] You called the bank, at a number from its website. [t4] And the bank emailed its answer to Ash, who sent it on to you. Two of them would make you start over. Which two? [stop] Stop the video here, and work it out. [pause 8] [done] [d1] The signature is fine. The bank needs Kodiak's permission. [d2] The envelope isn't, even if you wrote the letter. [d3] The phone call is fine, because you found the number on your own. [d4] And the reply isn't. It stopped at Kodiak on its way to you.
+Your turn. Here are four things that happened with Kodiak's confirmations. [t1] Kodiak signed the request. [t2] Ash handed the envelope to the mail carrier. [t3] You called the bank to check its address, at a number from its website. [t4] And the bank emailed its answer to Ash, who sent it on to you. Two of them would make you start over. Which two? [stop] Stop the video here, and work it out. [pause 8] [done] [d1] The signature is fine. The bank needs Kodiak's permission. [d2] The envelope isn't, even if you wrote the letter. [d3] The phone call is fine, because you found the number on your own. [d4] And the reply isn't. It stopped at Kodiak on its way to you.
 
 ## From start to finish (recap)
 
@@ -204,4 +202,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time that somebody offers to mail it for you, say thank you, and mail it yourself. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the replies come in. Some agree, some don't, and one comes back unopened. [date] See you there.
+So the next time that somebody offers to mail it for you, say thank you, and mail it yourself. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the replies come in. Three disagree, one customer never answers, and one letter comes back unopened. [date] See you there.

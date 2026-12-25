@@ -18,7 +18,7 @@ note @b We cannot tell ;; Nobody can check $900,000 of it
 text @same Do they get the same opinion?
 ```
 
-We're auditing Koala Inc., which sells furniture. [a] Suppose we find that its inventory is $900,000 too high, and Koala won't fix it. [b] Now suppose something else happened. A flood ruined the count sheets for one warehouse, and nobody can tell us if the $900,000 of sofas in there is right. Which one is worse, a number that's wrong, or a number that nobody can check? [same] And do they get the same opinion? [title] In this video, we'll take one company, change one fact at a time, and put each case on a grid. By the end, you'll need just two questions to find the opinion.
+We're auditing Kodiak Corp., which sells furniture. [a] Suppose we find that its inventory is $900,000 too high, and Kodiak won't fix it. [b] Now suppose something else happened. A flood ruined the count sheets for one warehouse, and nobody can tell us if the $900,000 of sofas in there is right. Which one is worse, a number that's wrong, or a number that nobody can check? [same] And do they get the same opinion? [title] In this video, we'll take one company, change one fact at a time, and put each case on a grid. By the end, you'll need just two questions to find the opinion.
 
 ## Two questions (grid)
 
@@ -52,7 +52,7 @@ svg h=536
 <rect data-at="touch+0.9" data-fx="sweep" x="419.5" y="232.8" width="192.5" height="13.1" fill="var(--marker)" />
 <rect data-at="touch+1.4" data-fx="sweep" x="419.5" y="328.8" width="177.2" height="13.1" fill="var(--marker)" />
 <rect data-at="touch+1.9" data-fx="sweep" x="419.5" y="376.8" width="181.8" height="13.1" fill="var(--marker)" />
-<text x="44" y="64" font-weight="500">Koala Inc.</text><path class="gr" d="M44 92H736" />
+<text x="44" y="64" font-weight="500">Kodiak Corp.</text><path class="gr" d="M44 92H736" />
 <text x="44" y="142" class="ax">Balance sheet</text>
 <text x="44" y="196">Cash</text>
 <text x="44" y="244">Receivables</text>
@@ -75,7 +75,7 @@ table tight Two questions |
 note @op! Qualified opinion ;; Fairly presented, except for this
 ```
 
-Here's the first case. Some of Koala's sofas will sell for less than they cost. So GAAP says to write them down, by $900,000, and Koala won't. [prob] What's the problem? The statements are wrong. We know it, and we know by how much. [far] And how far does it reach? [touch] It changes inventory, cost of sales, the tax, net income, and equity. But cash is fine. Receivables, debt, and sales are fine. A reader can still use those. [op] So the opinion is qualified. The statements are fairly presented, except for this one matter.
+Here's the first case. Some of Kodiak's sofas will sell for less than they cost. So GAAP says to write them down, by $900,000, and Kodiak won't. [prob] What's the problem? The statements are wrong. We know it, and we know by how much. [far] And how far does it reach? [touch] It changes inventory, cost of sales, the tax, net income, and equity. But cash is fine. Receivables, debt, and sales are fine. A reader can still use those. [op] So the opinion is qualified. The statements are fairly presented, except for this one matter.
 
 ## Wrong nearly everywhere (many)
 
@@ -97,7 +97,7 @@ svg h=536
 <rect data-at="far+1.5" data-fx="sweep" x="419.5" y="280.8" width="108.1" height="13.1" fill="var(--marker)" />
 <rect data-at="far+1.7" data-fx="sweep" x="419.5" y="328.8" width="177.2" height="13.1" fill="var(--marker)" />
 <rect data-at="far+1.9" data-fx="sweep" x="419.5" y="376.8" width="181.8" height="13.1" fill="var(--marker)" />
-<text x="44" y="64" font-weight="500">Koala Inc.</text><path class="gr" d="M44 92H736" />
+<text x="44" y="64" font-weight="500">Kodiak Corp.</text><path class="gr" d="M44 92H736" />
 <text x="44" y="142" class="ax">Balance sheet</text>
 <text x="44" y="196">Cash</text>
 <text x="44" y="244">Receivables</text>
@@ -120,7 +120,7 @@ table tight Two questions |
 note @op! Adverse opinion ;; Not fairly presented
 ```
 
-Now change the facts. Koala owns another furniture company, and leaves it out of its statements. [liab] It leaves out some of its own debt, too. [rev] And all of its stores record sales too early. [prob] It's the same kind of problem. The statements are wrong. [far] But look at how far it goes. There's hardly a line that you could still use. And you can't say "except for" when there's nothing much left. [op] So the opinion is adverse. It says that the statements do not present fairly, and that's as bad as it gets.
+Now change the facts. Kodiak owns another furniture company, and leaves it out of its statements. [liab] It leaves out some of its own debt, too. [rev] And all of its stores record sales too early. [prob] It's the same kind of problem. The statements are wrong. [far] But look at how far it goes. There's hardly a line that you could still use. And you can't say "except for" when there's nothing much left. [op] So the opinion is adverse. It says that the statements do not present fairly, and that's as bad as it gets.
 
 ## Pervasive (pervasive)
 
@@ -130,12 +130,12 @@ list numbers
 - @p1 Spread out ;; Many accounts, as in case 2
 - @p2 One place, but a large one ;; A big share of the statements
 - @p3 A disclosure ;; Readers cannot do without it
-stack @bar max=20 Koala's total assets: $20 million
+stack @bar max=20 Kodiak's total assets: $20 million
 - @land green 13 $13 million ;; One piece of land, at the wrong amount
 - @land+0.6 gray 7 $7 million ;; Everything else
 ```
 
-That word, pervasive, is where people lose points. There are three ways for a problem to be pervasive. [p1] It's spread out, over a lot of accounts. That was case 2. [p2] Or it's in just one place, but that place is a large part of the statements. [bar] Say that Koala has $20 million of assets, [land] and $13 million of that is one piece of land, at the wrong amount. It's only one line. But it's most of the company, so it's still pervasive. [p3] And the third way is a disclosure that's so basic that readers can't understand the statements without it.
+That word, pervasive, is where people lose points. There are three ways for a problem to be pervasive. [p1] It's spread out, over a lot of accounts. That was case 2. [p2] Or it's in just one place, but that place is a large part of the statements. [bar] Say that Kodiak has $20 million of assets, [land] and $13 million of that is one piece of land, at the wrong amount. It's only one line. But it's most of the company, so it's still pervasive. [p3] And the third way is a disclosure that's so basic that readers can't understand the statements without it.
 
 ## We can't tell, in one place (flood)
 
@@ -150,7 +150,7 @@ svg h=536
 <rect data-at="touch+0.15" data-fx="sweep" x="419.5" y="232.8" width="192.5" height="13.1" fill="var(--marker)" />
 <rect data-at="touch+0.30" data-fx="sweep" x="419.5" y="328.8" width="177.2" height="13.1" fill="var(--marker)" />
 <rect data-at="touch+0.45" data-fx="sweep" x="419.5" y="376.8" width="181.8" height="13.1" fill="var(--marker)" />
-<text x="44" y="64" font-weight="500">Koala Inc.</text><path class="gr" d="M44 92H736" />
+<text x="44" y="64" font-weight="500">Kodiak Corp.</text><path class="gr" d="M44 92H736" />
 <text x="44" y="142" class="ax">Balance sheet</text>
 <text x="44" y="196">Cash</text>
 <text x="44" y="244">Receivables</text>
@@ -195,7 +195,7 @@ svg h=536
 <rect data-at="far+1.7" data-fx="sweep" x="419.5" y="280.8" width="108.1" height="13.1" fill="var(--marker)" />
 <rect data-at="far+1.9" data-fx="sweep" x="419.5" y="328.8" width="177.2" height="13.1" fill="var(--marker)" />
 <rect data-at="far+2.1" data-fx="sweep" x="419.5" y="376.8" width="181.8" height="13.1" fill="var(--marker)" />
-<text x="44" y="64" font-weight="500">Koala Inc.</text><path class="gr" d="M44 92H736" />
+<text x="44" y="64" font-weight="500">Kodiak Corp.</text><path class="gr" d="M44 92H736" />
 <text x="44" y="142" class="ax">Balance sheet</text>
 <text x="44" y="196">Cash</text>
 <text x="44" y="244">Receivables</text>
@@ -226,7 +226,7 @@ svg h=350
 <g data-at="t4"><icon name="file-text" x="1495" y="66" size="52" /><text class="sm" x="1495" y="214" text-anchor="middle">Disclaim, or<tspan x="1495" dy="42">withdraw</tspan></text></g>
 ```
 
-And here's the last one. There's no flood. This time, Koala's managers just say no. [n1] We can't write to its customers. [n2] We can't watch the inventory being counted. And we can't see the records of its largest subsidiary. [prob] So we don't have the evidence, [far] and that could touch nearly everything. [op] So we disclaim. We don't express an opinion. That doesn't mean that the statements are wrong. It means that we couldn't find out. [steps] We don't go straight there, though. When it's management that's holding us back, [t1] we ask them to remove the limit first. [t2] If they won't, we tell those charged with governance, [t3] and we try to get the evidence some other way. [t4] If too much is still missing, we disclaim, or we withdraw, if that's practicable.
+And here's the last one. There's no flood. This time, Kodiak's managers just say no. [n1] We can't write to its customers. [n2] We can't watch the inventory being counted. And we can't see the records of its largest subsidiary. [prob] So we don't have the evidence, [far] and that could touch nearly everything. [op] So we disclaim. We don't express an opinion. That doesn't mean that the statements are wrong. It means that we couldn't find out. [steps] We don't go straight there, though. When it's management that's holding us back, [t1] we ask them to remove the limit first. [t2] If they won't, we tell those charged with governance, [t3] and we try to get the evidence some other way. [t4] If too much is still missing, we disclaim, or we withdraw, if that's practicable.
 
 ## The words (words)
 
@@ -261,14 +261,14 @@ list
 - @d3 Key audit matters ;; Not reported
 ```
 
-On the exam, you may have to pick the words. Koala is a nonissuer, so these are from the AICPA's standards. [w1] When it's qualified for a misstatement, it's "except for the effects." [w2] When it's qualified for missing evidence, it's "the possible effects." [w3] Adverse is "do not present fairly." [w4] And a disclaimer says that we don't express an opinion. [dis] The section gets a new name each time, and the next one, the basis, gets a new name, too, and tells the reader why. But a disclaimer changes more than that. [d1] It says that we were engaged to audit the statements, not that we audited them. [d2] It drops the line that says our evidence is sufficient and appropriate. [d3] And it doesn't report key audit matters. That could make it look as if we'd learned more than we did.
+On the exam, you may have to pick the words. Kodiak is a nonissuer, so these are from the AICPA's standards. [w1] When it's qualified for a misstatement, it's "except for the effects." [w2] When it's qualified for missing evidence, it's "the possible effects." [w3] Adverse is "do not present fairly." [w4] And a disclaimer says that we don't express an opinion. [dis] The section gets a new name each time, and the next one, the basis, gets a new name, too, and tells the reader why. But a disclaimer changes more than that. [d1] It says that we were engaged to audit the statements, not that we audited them. [d2] It drops the line that says our evidence is sufficient and appropriate. [d3] And it doesn't report key audit matters. That could make it look as if we'd learned more than we did.
 
 ## Three more (sort)
 
 ```screen
 # Which opinion does each one get?
 [left 66]
-table tight  | At Koala, and all of them material
+table tight  | At Kodiak, and all of them material
 - @s1 1 | <It charges its leases to rent, with nothing on the balance sheet
 - @s2 2 | <An affiliate abroad will not show us its records
 - @s3 3 | <A lawsuit could cost millions, and the notes explain it fully
@@ -282,7 +282,7 @@ table | The problem | The opinion
 - @a3 Lawsuit | @b3 None, it follows GAAP | @c3 Clean
 ```
 
-Three quick ones, and all of them are material. [s1] Koala charges its lease payments to rent, and puts nothing on the balance sheet. [s2] It owns part of a company abroad, and that company won't show us its records. [s3] And it's being sued. It could cost millions. Koala has accrued what GAAP requires, and the notes explain all of it. Which opinion does each one get? [stop] Stop the video here, and work it out. [pause 8] [back] [a1] The leases [b1] are a misstatement, and you can name the accounts that it touches. [c1] So it's qualified. [a2] With the affiliate, [b2] we can't get the evidence, but it's one investment. [c2] That's qualified, too, for the possible effects. [a3] And the lawsuit is the trap. [b3] There's no problem here. Being unsure about the future isn't a misstatement, if the accounting and the notes are right. [c3] So it's a clean opinion. We might add a paragraph that points to the note, and that's another video.
+Three quick ones, and all of them are material. [s1] Kodiak charges its lease payments to rent, and puts nothing on the balance sheet. [s2] It owns part of a company abroad, and that company won't show us its records. [s3] And it's being sued. It could cost millions. Kodiak has accrued what GAAP requires, and the notes explain all of it. Which opinion does each one get? [stop] Stop the video here, and work it out. [pause 8] [back] [a1] The leases [b1] are a misstatement, and you can name the accounts that it touches. [c1] So it's qualified. [a2] With the affiliate, [b2] we can't get the evidence, but it's one investment. [c2] That's qualified, too, for the possible effects. [a3] And the lawsuit is the trap. [b3] There's no problem here. Being unsure about the future isn't a misstatement, if the accounting and the notes are right. [c3] So it's a clean opinion. We might add a paragraph that points to the note, and that's another video.
 
 ## The grid (recap)
 

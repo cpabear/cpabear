@@ -12,7 +12,7 @@ question: MCQ-AUD-00057
 # Which of these can the auditor still do?
 svg h=400
 <g data-at="book"><icon name="notebook-text" x="210" y="70" size="100" /><text x="210" y="244" text-anchor="middle" font-weight="500">Keeping its books</text><text x="210" y="292" text-anchor="middle" class="ax">Every month</text></g>
-<g data-at="pen"><icon name="umbrella" x="630" y="70" size="100" /><text x="630" y="244" text-anchor="middle" font-weight="500">The pension estimate</text><text x="630" y="292" text-anchor="middle" class="ax">Every fall</text></g>
+<g data-at="pen"><icon name="piggy-bank" x="630" y="70" size="100" /><text x="630" y="244" text-anchor="middle" font-weight="500">The pension estimate</text><text x="630" y="292" text-anchor="middle" class="ax">Every fall</text></g>
 <g data-at="ia"><icon name="search-check" x="1050" y="70" size="100" /><text x="1050" y="244" text-anchor="middle" font-weight="500">Internal audit</text><text x="1050" y="292" text-anchor="middle" class="ax">Some of it</text></g>
 <g data-at="tax"><icon name="receipt-text" x="1470" y="70" size="100" /><text x="1470" y="244" text-anchor="middle" font-weight="500">Its tax return</text><text x="1470" y="292" text-anchor="middle" class="ax">Every spring</text></g>
 ```
@@ -44,14 +44,13 @@ buckets
   - @k4 Actuarial work
   - @k5 Internal audit
 - @b2 It would be management
-  - @k6 Management jobs
-  - @k7 Hiring and HR
+  - @k6 Management and HR
 - @b3 It would take a side
-  - @k8 Selling securities
-  - @k9 Legal and expert work
+  - @k7 Selling securities
+  - @k8 Legal and expert work
 ```
 
-The Sarbanes-Oxley Act has a list of services that you can't sell to a public company that you audit. [b1] Most of them are there because you'd end up auditing your own work. [k1] That's bookkeeping, [k2] building its financial systems, [k3] putting a value on what it owns, [k4] actuarial work, [k5] and running its internal audit. [b2] Then there's work that would make you part of management, [k6] like making its decisions, [k7] or hiring its people. [b3] And there's work that puts you on its side. [k8] You can't be its broker, or its investment banker, [k9] and you can't be its lawyer, or its expert in court. The ninth item is a catch-all, for anything else that the PCAOB decides to ban. And you can't fix any of these with a safeguard. Even if the audit committee says yes, the answer is still no.
+The Sarbanes-Oxley Act has a list of services that you can't sell to a public company that you audit. [b1] Most of them are there because you'd end up auditing your own work. [k1] That's bookkeeping, [k2] building its financial systems, [k3] putting a value on what it owns, [k4] actuarial work, [k5] and running its internal audit. [b2] Then there's work that would make you part of management, [k6] like making its decisions, or hiring its people. [b3] And there's work that puts you on its side. [k7] You can't be its broker, or its investment banker, [k8] and you can't be its lawyer, or its expert in court. The ninth item is a catch-all, for anything else that the PCAOB decides to ban. And you can't fix any of these with a safeguard. Even if the audit committee says yes, the answer is still no.
 
 ## Which one stays? (try)
 
@@ -70,7 +69,7 @@ countdown
 svg h=400
 <g data-at="book"><icon name="notebook-text" x="210" y="70" size="100" /><text x="210" y="244" text-anchor="middle" font-weight="500">Keeping its books</text></g>
 <g data-at="book2" data-fx="fade" data-hide="1"><circle cx="298" cy="82" r="21" fill="var(--quiet)" /><path d="M290 74L306 90M306 74L290 90" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><text x="210" y="292" text-anchor="middle" class="ax">Audits its own work</text></g>
-<g data-at="pen"><icon name="umbrella" x="630" y="70" size="100" /><text x="630" y="244" text-anchor="middle" font-weight="500">The pension estimate</text></g>
+<g data-at="pen"><icon name="piggy-bank" x="630" y="70" size="100" /><text x="630" y="244" text-anchor="middle" font-weight="500">The pension estimate</text></g>
 <g data-at="pen2" data-fx="fade" data-hide="1"><circle cx="718" cy="82" r="21" fill="var(--quiet)" /><path d="M710 74L726 90M726 74L710 90" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><text x="630" y="292" text-anchor="middle" class="ax">Audits its own work</text></g>
 <g data-at="ia"><icon name="search-check" x="1050" y="70" size="100" /><text x="1050" y="244" text-anchor="middle" font-weight="500">Internal audit</text></g>
 <g data-at="ia2" data-fx="fade" data-hide="1"><circle cx="1138" cy="82" r="21" fill="var(--quiet)" /><path d="M1130 74L1146 90M1146 74L1130 90" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><text x="1050" y="292" text-anchor="middle" class="ax">Relies on its own work</text></g>
@@ -78,7 +77,7 @@ svg h=400
 <g data-at="tax2" data-fx="fade" data-hide="1"><circle cx="1558" cy="82" r="21" fill="var(--green)" /><path d="M1549 82L1556 90L1568 75" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><text x="1470" y="292" text-anchor="middle" class="ax">Not on the list</text></g>
 ```
 
-So back to Grizzly, and the four things that you do. [l1] The books, [l2] the pension, [l3] the internal audit, [l4] and the tax return. Which one can you keep? [stop] Stop the video here, and work it out. [pause 8] [done] [book] The books [book2] have to go. That one's first on the list. [pen] The pension estimate surprises people, because for a private company it's usually fine. [pen2] For a public one, actuarial work is banned. [ia] For internal audit, you could do some of it when Grizzly was private. [ia2] Now you can't. [tax] That leaves the tax return. [tax2] Preparing a company's taxes isn't on the list, and neither is planning for them. So you can keep it, but you can't just carry on.
+So back to Grizzly, and the four things that you do. [l1] The books, [l2] the pension, [l3] the internal audit, [l4] and the tax return. Which one can you keep? [stop] Stop the video here, and work it out. [pause 8] [done] [book] The books [book2] have to go. That one's first on the list. [pen] The pension estimate surprises people, because for a private company it's usually fine. [pen2] For a public one, actuarial work is banned. [ia] For internal audit, you could do some of it when Grizzly was private. [ia2] Now you can't. [tax] That leaves the tax return. [tax2] Preparing a company's taxes isn't on the list, and neither is tax planning. So you can keep it, but you can't just carry on.
 
 ## Ask the audit committee first (committee)
 

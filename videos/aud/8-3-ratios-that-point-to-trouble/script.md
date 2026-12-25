@@ -64,7 +64,7 @@ stack max=100 Year 2: out of each $100 of sales
 note @fake A sale with no coat behind it ;; It adds revenue, but it adds no cost
 ```
 
-The second ratio is gross margin. [c1] In Year 1, out of every $100 of sales, $60 went to the cost of the coats, [m1] and $40 was left. That's 40%. [c2] In Year 2, [m2] it's 45%. That sounds like good news. But Polar didn't raise its prices, and wool didn't get any cheaper. So how do you make more money on the same coat? You could sell better. Or you could record a sale when nothing was shipped. [fake] That adds to revenue, and there's no coat, so it doesn't add any cost.
+The second ratio is gross margin. [c1] In Year 1, out of every $100 of sales, $60 went to the cost of the coats, [m1] and $40 was left. That's 40%. [c2] In Year 2, [m2] it's 45%. That sounds like good news. But Polar didn't raise its prices, and wool didn't get any cheaper. So how do you make more money on the same coat? Well, somebody could record a sale when nothing was shipped. [fake] That adds to revenue, and there's no coat, so it doesn't add any cost.
 
 ## The one that stayed put (turn)
 
@@ -74,10 +74,10 @@ table tight Polar Inc. | Year 1 | Year 2
 - @t1 Cost of goods sold | $2,190,000 | $2,409,000
 - @t2 Average inventory | 365,000 | 401,500
 - (total) @t3 Inventory turnover | 6 times | 6 times
-note @clear So the problem is probably not in the warehouse ;; It is in sales and receivables
+note @clear So the problem is probably not in the warehouse ;; Start with sales and receivables
 ```
 
-The third one is inventory turnover. How many times did Polar sell through its stock? [t1] Take the cost of goods sold, [t2] and divide it by the average inventory. [t3] It's 6 times, in both years. That's helpful, too. A ratio that doesn't move can clear a part of the company. [clear] If somebody had overstated the inventory, this would've gone down. So don't start in the warehouse. Go to sales, and to receivables.
+The third one is inventory turnover. How many times did Polar sell through its stock? [t1] Take the cost of goods sold, [t2] and divide it by the average inventory. [t3] It's 6 times, in both years. That's a clue, too. [clear] If somebody had overstated the inventory, this probably would've gone down. So don't start in the warehouse. Go to sales, and to receivables.
 
 ## Which way does it push? (push)
 

@@ -83,7 +83,7 @@ svg h=670
 <text data-at="c2" x="1330" y="350">Completeness</text>
 ```
 
-Now let's take the whole page. [a] We've done the first one. [a1] Inventory, [a2] valuation. [b] Next, the big customer that's losing money. What follows? It may not pay its bills. [b1] So the account is receivables. Panda has an allowance for credit losses, and it may be too low. [b2] That's valuation again. [c] And in May, Panda began to sell in Canada. A new country has new tax returns, and somebody at Panda may not know about them. [c1] So a tax could be owed that nobody recorded. [c2] What's the assertion when something is missing? Completeness. One fact can lead to more than one place, too. Those Canadian shops pay in Canadian dollars, so Panda has to restate what they owe at today's exchange rate. That's another one for receivables.
+Now let's take the whole page. [a] We've done the first one. [a1] Inventory, [a2] valuation. [b] Next, the big customer that's losing money. What follows? It may not pay its bills. [b1] So the account is receivables. Panda has an allowance for credit losses, and it may be too low. [b2] That's valuation again. [c] And in May, Panda began to sell in Canada. A new country has new tax returns, and somebody at Panda may not know about them. [c1] So a tax could be owed that nobody recorded. [c2] What's the assertion when something is missing? Completeness. One fact can lead to more than one place, too. Those Canadian shops pay in Canadian dollars, so Panda has to convert what they owe at the year-end exchange rate. That's another one for receivables.
 
 ## Follow the pressure (bonus)
 
@@ -99,7 +99,7 @@ note @tempt What would you be tempted to do? ;; Record a January sale in Decembe
 note @bon Sales: cutoff ;; @bon2 Look at the last days of the quarter
 ```
 
-The next two facts are another kind. They're about how people get measured, because people work to the number that they're measured by. [goal] Panda's sales manager gets a bonus if sales reach $5,000,000 this quarter. [now] It's December 28, and they're at $4,800,000. [gap] That's $200,000 short, with three days to go. [tempt] What would you be tempted to do? There's an order going out on January 3. If it's recorded on December 31, everybody gets the bonus. [bon] So the account is sales, and the assertion is cutoff. Is it in the right year? We're not saying that anybody did it. We're saying that there's a reason to, [bon2] so we'll look at the last days of the quarter.
+The next two facts are another kind. They're about how people get measured, because people work to the number that they're measured by. [goal] Panda's sales manager gets a bonus if sales reach $5,000,000 this quarter. [now] It's December 28, and they're at $4,800,000. [gap] That's $200,000 short, with three days to go. [tempt] What would you be tempted to do? There's an order going out on January 3. If it's recorded on December 31, the manager gets the bonus. [bon] So the account is sales, and the assertion is cutoff. Is it in the right year? We're not saying that anybody did it. We're saying that there's a reason to, [bon2] so we'll look at the last days of the quarter.
 
 ## Pressure from outside (loan)
 
@@ -150,7 +150,7 @@ svg h=670
 <text data-at="f1" x="930" y="602">Not in this year's statements</text>
 ```
 
-So we can finish the page. [d] The sales bonus [d1] leads to sales, [d2] and cutoff. [e] The bank loan [e1] leads to accrued expenses, [e2] and completeness. [f] And then there's the designer. Let's give it one more chance. If the designer retires in three years, which number is wrong now? [f1] It doesn't lead anywhere. It's a real problem for Panda, and it isn't in this year's statements. Now go back to the customer that's losing money. Today, that's a question about one allowance. But if that customer closes, and Panda loses a big piece of its sales, then a year from now we could be asking if Panda can stay in business. So a fact can matter now, or later, or not at all.
+So we can finish the page. [d] The sales bonus [d1] leads to sales, [d2] and cutoff. [e] The bank loan [e1] leads to accrued expenses, [e2] and completeness. [f] And then there's the designer. Let's give it one more chance. If the designer retires in three years, which number is wrong now? [f1] It doesn't lead anywhere. It's a real problem for Panda, and it isn't in this year's statements. Now go back to the customer that's losing money. Today, that's a question about one allowance. But if that customer closes, and Panda loses a big piece of its sales, then a year from now we could be asking if Panda can stay in business. So a fact can reach the statements now, or later, or never.
 
 ## Three more facts (try)
 
@@ -196,7 +196,7 @@ Here's one from the book. Grizzly has a plan to grow its sales, and you get four
 # The plan changes who owes money, and for how long
 [left 44]
 table Grizzly's facts | Leads to
-- (hl@a2) @a Weak credit, 120 days | Receivables
+- (hl@a2) @a Little history, 120 days | Receivables
 - @b Same suppliers | Nothing new
 - @c Stock sells in 30 days | Nothing old
 [right]

@@ -16,7 +16,7 @@
 @font-face { font-family: "Source Serif 4"; src: url("kit/source-serif-4.woff2") format("woff2"); font-weight: 200 900; font-display: block; }
 
 :root {
-  --text: #1c1e21; --quiet: #606770; --line: #dadde1; --ahead: #cdd2d7; --track: #ebedf0;
+  --text: #1c1e21; --quiet: #606770; --line: #dadde1; --ahead: #cdd2d7; --road: #aeb5bd; --track: #ebedf0;
 --green: #00ab4f; --green-text: #007f38; --tint: #d3ffd9; --marker: #b4f7c1;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -153,6 +153,7 @@ td .sub { display: block; }
 .st { width: 100%; max-width: 1300px; } .st .cap { line-height: 1.3; } .st .cap .sub { display: block; margin: 0; }
 .st tbody td, .st tbody tr.last td { border: 0; padding-top: 0.12em; padding-bottom: 0.12em; line-height: 1.3; }
 .st td + td > span { display: inline-block; min-width: 4.4em; } .st tr.total td + td > span:not(:empty) { border-top: 2px solid var(--text); } .st tr.double td + td > span:not(:empty) { border-top: 2px solid var(--text); border-bottom: 6px double var(--text); }
+.ta { display: grid; grid-template-columns: 1fr 1fr; align-content: start; }
 .ta .cap { grid-column: 1 / 3; margin: 0; padding-bottom: 0.4em; text-align: center; border-bottom: 3px solid var(--text); }
 .ta .side { padding: 0.5em 0.9em 0.3em 0; } .ta .side + .side { padding: 0.5em 0 0.3em 0.9em; border-left: 3px solid var(--text); }
 .ta .te { position: relative; display: flex; justify-content: space-between; gap: 0.6em; padding: 0.25em 0; }

@@ -53,7 +53,7 @@ table What it says | So watch for
 - @f4 The CFO's bonus depends on income | @g4 Entries that raise income
 ```
 
-So what do you want from that email? Four things. [f1] The books were closed on January 14, [g1] so anything after that is suspicious. [f2] Two people post entries by hand, Ortiz and Lindqvist, and the system posts the routine ones. [g2] So you want to know about anybody else. [f3] There's an account called suspense, and it had three entries all year. [g3] That's an odd place for anything to go. [f4] And the {CFO|C F O} gets a bonus that depends on operating income. [g4] So ask who would gain if an entry were wrong. It also says that performance materiality is $150,000. Keep that one in mind, because it's there to tempt you.
+So what do you want from that email? Four things. [f1] The books were closed on January 14, [g1] so anything posted after that needs a closer look. [f2] Two people post entries by hand, Ortiz and Lindqvist, and the system posts the routine ones. [g2] So you want to know about anybody else. [f3] There's an account called suspense, and it had three entries all year. [g3] That's an odd place for anything to go. [f4] And the {CFO|C F O} gets a bonus that depends on operating income. [g4] So ask who would gain if an entry were wrong. It also says that performance materiality is $150,000. Keep that one in mind, because it's there to tempt you.
 
 ## Your turn first (try)
 
@@ -75,14 +75,14 @@ Try it on your own first. [go] Open the simulation from the link below. [time] G
 ```screen
 strip 1
 # Sales start at zero, and the credits add
-[left 52]
+[left 60]
 tacct Sales revenue, from the file
 - @b0 right Beginning | 0
 - @b1 right Credits | 9,212,400
 - @b2 left Debits | 133,400
-- @b3 right (total) Should be | 9,079,000
+- @b3 right (total) Ending | 9,079,000
 [right]
-table tight Sales revenue |
+table tight Sales |
 - @t1 Trial balance | $9,464,000
 - @t2 From the file | 9,079,000
 - (total) @t3 Missing | $385,000
@@ -96,14 +96,14 @@ Part 1. Before you test any entries, you need to know that you've got all of the
 strip 1
 strip done 1 @t3 $385,000 and $14,000
 # A liability works the same way
-[left 52]
+[left 60]
 tacct Accrued liabilities, from the file
 - @b0 right Beginning | 286,500
 - @b1 right Credits | 1,151,200
 - @b2 left Debits | 1,097,700
-- @b3 right (total) Should be | 340,000
+- @b3 right (total) Ending | 340,000
 [right]
-table tight Accrued liabilities |
+table tight The liability |
 - @t1 Trial balance | $354,000
 - @t2 From the file | 340,000
 - (total) @t3 Missing | $14,000
@@ -130,30 +130,34 @@ So now what? You've got seven flagged entries waiting. Do you go ahead? Cash agr
 ```screen
 strip 3
 # Every entry has two dates, so use both
-svg h=500
-<text x="430" y="32" text-anchor="middle" class="ax">Year-end</text>
-<path d="M430 56V480" stroke="var(--line)" stroke-width="4" />
+svg h=560
+<text x="430" y="32" text-anchor="middle" class="ax">December 31</text>
+<path d="M430 56V464" stroke="var(--line)" stroke-width="4" />
 <text x="864" y="32" text-anchor="middle" class="ax">Books closed</text>
-<path d="M864 56V480" stroke="var(--line)" stroke-width="4" />
+<path d="M864 56V464" stroke="var(--line)" stroke-width="4" />
 <g data-at="a1"><text x="0" y="143" font-weight="500">2417</text><text x="120" y="143">Freight</text></g>
 <path data-at="a2" data-fx="draw" data-d="0.7" d="M1019 130H430" stroke="var(--quiet)" stroke-width="4" fill="none" pathLength="1000" style="stroke-dasharray:1000 1000" />
 <circle data-at="a1+0.4" data-fx="fade" data-hide="1" cx="1019" cy="130" r="13" fill="#ffffff" stroke="var(--text)" stroke-width="6" />
 <circle data-at="a2+0.6" data-fx="fade" data-hide="1" cx="430" cy="130" r="16" fill="var(--green)" />
-<g data-at="a1+0.4" data-fx="fade" data-hide="1"><text x="1019" y="188" text-anchor="middle" class="ax">Posted January 19</text></g>
+<g data-at="a1+0.4" data-fx="fade" data-hide="1"><text x="1019" y="188" text-anchor="middle" class="ax">January 19</text></g>
 <g data-at="a3" data-hide="1" data-fx="fade"><text x="1360" y="122" font-weight="500">Select</text><text x="1360" y="168" class="ax">Changes Year 2</text></g>
 <g data-at="b1"><text x="0" y="281" font-weight="500">2501</text><text x="120" y="281">Sales</text></g>
 <path data-at="b2" data-fx="draw" data-d="0.7" d="M1112 268H430" stroke="var(--quiet)" stroke-width="4" fill="none" pathLength="1000" style="stroke-dasharray:1000 1000" />
 <circle data-at="b1+0.4" data-fx="fade" data-hide="1" cx="1112" cy="268" r="13" fill="#ffffff" stroke="var(--text)" stroke-width="6" />
 <circle data-at="b2+0.6" data-fx="fade" data-hide="1" cx="430" cy="268" r="16" fill="var(--green)" />
-<g data-at="b1+0.4" data-fx="fade" data-hide="1"><text x="1112" y="326" text-anchor="middle" class="ax">Posted January 22</text></g>
+<g data-at="b1+0.4" data-fx="fade" data-hide="1"><text x="1112" y="326" text-anchor="middle" class="ax">January 22</text></g>
 <g data-at="b3" data-hide="1" data-fx="fade"><text x="1360" y="260" font-weight="500">Select</text><text x="1360" y="306" class="ax">Changes Year 2</text></g>
 <g data-at="c1"><text x="0" y="419" font-weight="500">3005</text><text x="120" y="419">Rent</text></g>
 <path data-at="c2" data-fx="draw" data-d="0.7" d="M1050 406H616" stroke="var(--quiet)" stroke-width="4" fill="none" pathLength="1000" style="stroke-dasharray:1000 1000" />
 <circle data-at="c1+0.4" data-fx="fade" data-hide="1" cx="1050" cy="406" r="13" fill="#ffffff" stroke="var(--text)" stroke-width="6" />
 <circle data-at="c2+0.6" data-fx="fade" data-hide="1" cx="616" cy="406" r="16" fill="var(--text)" />
-<g data-at="c1+0.4" data-fx="fade" data-hide="1"><text x="1050" y="464" text-anchor="middle" class="ax">Posted January 20</text></g>
-<g data-at="c2+0.6" data-fx="fade" data-hide="1"><text x="620" y="464" text-anchor="middle" class="ax">Dated January 6</text></g>
+<g data-at="c1+0.4" data-fx="fade" data-hide="1"><text x="1050" y="464" text-anchor="middle" class="ax">January 20</text></g>
+<g data-at="c2+0.6" data-fx="fade" data-hide="1"><text x="620" y="464" text-anchor="middle" class="ax">January 6</text></g>
 <g data-at="c3" data-hide="1" data-fx="fade"><text x="1360" y="398" font-weight="500">Leave it</text><text x="1360" y="444" class="ax">Belongs to Year 3</text></g>
+<circle cx="446" cy="532" r="16" fill="var(--text)" />
+<text x="480" y="545">Date on the entry</text>
+<circle cx="876" cy="532" r="13" fill="#ffffff" stroke="var(--text)" stroke-width="6" />
+<text x="908" y="545">Day it was posted</text>
 ```
 
 Part 2. The seven entries. Let's start with the three that were posted after the books were closed. Every entry has two dates. There's the day that somebody typed it in, and there's the date that they put on it, which decides what year it goes in. [a1] Entry {2417|twenty-four seventeen} was typed in on January 19. [a2] But it's dated December 31. [a3] So it changed last year after last year was closed, and you select it. [b1] {2501|Twenty-five oh one} is the one that we started with. It was typed in on January 22, [b2] and it's also dated December 31. [b3] Select it. [c1] Now {3005|thirty oh five}, on January 20. It was flagged for the same reason. [c2] But it's dated January 6. It's the rent for January. [c3] It belongs in Year 3, and that isn't the year that you're auditing. So you leave it. If you only look at the day it was posted, all three look the same. You need both dates.
@@ -163,15 +167,15 @@ Part 2. The seven entries. Let's start with the three that were posted after the
 ```screen
 strip 3
 # Four more, and each one has its own reason
-table tight Entry | <What it does | <What stands out | Select it?
-- @a 0942 | <Suspense up, cost of sales down | <An account nobody uses | @a1 Yes
-- @b 1180 | <Receivables up, sales up | <Exactly $150,000, no reason given | @b1 Yes
-- @c 2266 | <Inventory up, cost of sales down | <The CFO posted it | @c1 Yes
-- @d 2390 | <Depreciation | <The system posts it every month | @d1 No
+table Entry | <What stands out | Select it?
+- @a 0942 | <It uses the suspense account | @a1 Yes
+- @b 1180 | <Exactly $150,000, and no reason given | @b1 Yes
+- @c 2266 | <The CFO posted it | @c1 Yes
+- @d 2390 | <The system posts it every month | @d1 No
 strip done 3 @d1 Five of them
 ```
 
-Four to go, and here the right reason counts as much as the right answer. [a] Entry {0942|oh nine forty-two} moves $58,914 out of cost of goods sold, and puts it in suspense. [a1] So you select it, because that's an account that hardly anybody uses. [b] {1180|Eleven eighty} is a sale for exactly $150,000, and nobody wrote down why. [b1] It's a round number, with no description, so select it. [c] {2266|Twenty-two sixty-six} has a description, and it isn't round. So look at who posted it. It was the {CFO|C F O}, who's never posted one before. [c1] Select it. [d] And {2390|twenty-three ninety} is $61,277 of depreciation, posted on December 31. It was flagged because it's big, and because of the day. But the system posts depreciation every single month. [d1] That's the most ordinary entry on the list, so you leave it.
+Four to go, and here the right reason counts as much as the right answer. [a] Entry {0942|oh nine forty-two} moves $58,914 out of cost of goods sold, and puts it in suspense. [a1] So you select it, because that's an account that hardly anybody uses. [b] {1180|Eleven eighty} is a sale for exactly $150,000, and nobody wrote down why. [b1] It's a round number, with no description, so select it. [c] {2266|Twenty-two sixty-six} takes $46,815 out of cost of goods sold, too. It has a description, and it isn't round. So look at who posted it. It was the {CFO|C F O}, who has the right to post entries, but never used it in earlier years. [c1] Select it. [d] And {2390|twenty-three ninety} is $61,277 of depreciation, posted on December 31. It was flagged because it's big, and because of the day. But the system posts depreciation every single month. [d1] That's the most ordinary entry on the list, so you leave it.
 
 ## Now look at all five (lean)
 
@@ -183,13 +187,15 @@ stack max=378269 The five entries you selected: $378,269
 - @s3 gray 46815 $46,815 ;; 2266
 - @s4 gray 37940 $37,940 ;; 2417
 - @s5 green 84600 $84,600 ;; 2501
-table tight For the last one, ask to see |
+--- @take
+# Then go and get the support, one entry at a time
+table For entry 2501, ask for | And find out
 - @n1 The order | Did a customer want it?
 - @n2 The shipping papers | Did it leave by December 31?
-- @n3 The person who approved it | Why so late?
+- @n3 Whoever approved it | Why was it so late?
 ```
 
-That's the end of the simulation, but don't put it away yet. Look at the five that you picked. [s1] This one raises income. [s2] So does this one. [s3] And this one, [s4] and this one, [s5] and this one. All five go the same way, and somebody has a bonus that depends on it. Does that prove anything? No. And $378,269 isn't a misstatement. It's how much you have to look into. So for each of these, you go and get the support. Take that last sale. [n1] Did a customer order it? [n2] Did it leave the building by December 31? [n3] And who approved it, and why was it so late? If it really shipped in December, then it's just late paperwork.
+That's the end of the simulation, but don't put it away yet. Look at the five that you picked. [s1] This one raises income. [s2] So does this one. [s3] And this one, [s4] and this one, [s5] and this one. All five go the same way, and somebody has a bonus that depends on it. Does that prove anything? No. And $378,269 isn't a misstatement. It's how much you have to look into. So for each of these, you go and get the support. [take] Take that last sale. [n1] Did a customer order it? [n2] Did it leave the building by December 31? [n3] And who approved it, and why was it so late? If it really shipped in December, then it's just late paperwork.
 
 ## In every audit (recap)
 

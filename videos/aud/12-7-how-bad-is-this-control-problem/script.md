@@ -15,7 +15,7 @@ links: Misstatements and Internal Control Deficiencies: the chapter, practice qu
 image buyer 4:3 ;; A purchasing manager alone at a computer in a bike shop office, approving a payment, an open and empty cash box on the desk behind
 [right]
 note @cash Petty cash was stolen ;; It cost $1,500
-note @ven One person adds vendors, and pays them ;; It cost nothing, so far
+note @ven One person adds and pays vendors ;; It cost nothing, so far
 ```
 
 Grizzly Inc. sells mountain bikes, and we've found two problems with its controls. [cash] Somebody left the petty cash box open, and $1,500 was stolen. [ven] And in the purchasing office, one person can add a new vendor to the system, and then pay it. We checked, and nothing bad has happened there. So which one is worse? If you go by what it cost, it's the cash box. But we're going to write to Grizzly's board about the other one. [title] In this video, you'll learn the two questions that rank a control problem, what can move it up or down, and who has to hear about it.
@@ -29,7 +29,7 @@ table Level | What it means
 - @s Significant deficiency | The board should know about it
 - @m Material weakness | A material error could well get through
 [left 50]
-note @des Wrong design ;; Nobody was asked to check the prices
+note @des Wrong design ;; Nobody was asked to check
 [right]
 note @op Wrong operation ;; Somebody was asked, and never did
 ```
@@ -43,16 +43,16 @@ Start at the bottom. [d] A deficiency means that a control doesn't stop mistakes
 [left 72]
 table tight Problem at Grizzly | At risk
 - @t1 The petty cash box is left open | $1,500
-- @t2 One person adds vendors, and pays them | $2,400,000
+- @t2 One person adds and pays vendors | $2,400,000
 - @t3 Nobody checks the warranty estimate | $600,000
 - @t4 One rare kind of lease has no review | $900,000
 small @mat Materiality is $200,000
 [right]
-countdown Which are material weaknesses?
+countdown Find the worst ones
 --- @map
 # Both answers have to be yes
 svg h=640
-<rect x="720" y="20" width="920" height="250" fill="var(--tint)" data-at="mw" data-fx="fade" />
+<rect x="720" y="20" width="920" height="250" fill="var(--tint)" fill-opacity="0.45" data-at="mw" data-fx="fade" />
 <text data-at="mw" x="1610" y="66" text-anchor="end" font-weight="500" fill="var(--green-text)">Material weakness</text>
 <path d="M250 20V560H1640" fill="none" stroke="var(--text)" stroke-width="3" />
 <path data-at="big" data-fx="sweep" d="M250 270H1640" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" />
@@ -71,7 +71,7 @@ So how do you decide? You ask two questions. How likely is it that an error gets
 
 ```screen
 # Measure what is exposed, not what you found
-svg h=340
+svg h=290
 <g data-at="f"><bar x="0" y="20" width="36" class="green" /><text x="70" y="62" font-weight="500">$3,000</text><text x="210" y="62" class="ax">The error we found</text></g>
 <bar x="0" y="150" width="1680" class="gray" data-at="e" />
 <g data-at="e+0.6"><text x="0" y="264" font-weight="500">$600,000</text><text x="190" y="264" class="ax">The whole estimate, which nobody checks</text></g>
@@ -88,15 +88,15 @@ Here's the mistake that people make. [f] In that warranty estimate, we found one
 ```screen
 # Another control can move the dot
 svg h=590
-<rect x="720" y="20" width="920" height="220" fill="var(--tint)" />
+<rect x="720" y="20" width="920" height="220" fill="var(--tint)" fill-opacity="0.45" />
 <text x="1610" y="66" text-anchor="end" font-weight="500" fill="var(--green-text)">Material weakness</text>
 <path d="M250 20V500H1640" fill="none" stroke="var(--text)" stroke-width="3" />
 <path d="M250 240H1640M720 20V500" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" />
 <text x="225" y="50" text-anchor="end" class="ax">Large</text><text x="225" y="253" text-anchor="end">$200,000</text><text x="225" y="500" text-anchor="end" class="ax">Small</text>
 <text x="250" y="552" class="ax">Remote</text><text x="720" y="552" text-anchor="middle">More than remote</text><text x="1640" y="552" text-anchor="end" class="ax">Likely</text>
 <circle cx="1360" cy="150" r="16" fill="var(--quiet)" /><text x="1390" y="162">Vendors</text>
-<arrow x="590" y="150" width="740" class="green" way="back" data-at="go" />
-<g data-at="land"><circle cx="540" cy="150" r="16" fill="var(--green)" /><text x="540" y="210" text-anchor="middle" font-weight="500">After her review</text></g>
+<arrow x="660" y="108" width="670" class="green" way="back" data-at="go" />
+<g data-at="land"><circle cx="490" cy="150" r="16" fill="var(--green)" /><text x="490" y="212" text-anchor="middle" font-weight="500">After her review</text></g>
 text @still Not a material weakness, but still a **significant deficiency**
 ```
 

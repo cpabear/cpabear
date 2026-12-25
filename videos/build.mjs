@@ -79,7 +79,7 @@ const icons = join(REPO, "node_modules/lucide-react/dist/esm/icons");
 const icon = (id) => {
   const path = join(icons, `${id}.mjs`);
   if (!existsSync(path)) return fail(`there is no lucide icon "${id}"`), "";
-  const body = /node: (\[[\s\S]*?\n  \]),?\n/.exec(readFileSync(path, "utf8"));
+  const body = /node: (\[[\s\S]*?\n  \]|\[.*\]),?\n/.exec(readFileSync(path, "utf8"));
   const node = Function(`return ${body ? body[1] : "[]"}`)();
   if (!node.length) fail(`could not read the icon "${id}"`);
   return `<svg class="icon" viewBox="0 0 24 24">${node.map(([tag, { key, ...a }]) => `<${tag} ${Object.entries(a).map(([k, v]) => `${k}="${v}"`).join(" ")} />`).join("")}</svg>`;
@@ -616,8 +616,27 @@ const BLOCKS = {
     // <icon name="truck" x="495" y="168" size="52" />, a lucide icon with its middle at x and its top at y.
     // <trail y="268" stops="c1 150, c2 495, c3 840" />, a dot at each stop, joined by small chevrons that point the way.
     // All of it is light gray until black runs along it to reach each dot at its cue.
-    let arrows = 0, trails = 0;
-    const withArrows = drawn.replace(/<trail\b([^>]*?)\/>/g, (_, attrs) => {
+    // <road y="80" from="166" to="1514" around="840" data-at="truck" />, the same chevrons between two places, with room
+    // around what stands on it (around="840 1200" for two). A darker wave keeps running along it. class="green" draws a
+    // green one over it at its cue.
+    let arrows = 0, trails = 0, roads = 0;
+    const withRoads = drawn.replace(/<road\b([^>]*?)\/>/g, (_, attrs) => {
+      const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
+      const [y, from, to, green] = [+a.y, +a.from, +a.to, a.class === "green"], cue = /^(\w+)([+-][\d.]+)?$/.exec(a["data-at"] ?? "");
+      if (![y, from, to].every(Number.isFinite) || !cue) return fail(`${scene.id}: a road needs y, from, to, and data-at`), "";
+      const way = Math.sign(to - from), stands = (a.around ?? "").split(/[\s,]+/).filter(Boolean).map(Number), n = Math.round(Math.abs(to - from) / 24.6), step = (to - from) / n;
+      const d = Array.from({ length: n + 1 }, (_, k) => from + step * k).filter((x) => stands.every((s) => Math.abs(x - s) >= 104))
+        .map((x) => `M${+(x - way * 3.8).toFixed(1)} ${y - 7}L${+(x + way * 3.8).toFixed(1)} ${y}L${+(x - way * 3.8).toFixed(1)} ${y + 7}`).join("");
+      const id = `${scene.id}-road-${++roads}`, wide = 420, when = (later) => `data-at="${cue[1]}+${+(Number(cue[2] ?? 0) + later).toFixed(2)}"`.replace("+-", "-");
+      const row = (color) => `<path d="${d}" fill="none" stroke="var(--${color})" stroke-width="2.5" />`, room = `maskUnits="userSpaceOnUse" x="${Math.min(from, to) - 12}" y="${y - 12}" width="${Math.abs(to - from) + 24}" height="24"`;
+      const start = way > 0 ? from - wide : from; // the wave starts just before the road and leaves at its end
+      return (green
+        ? `<mask id="${id}-in" ${room}><path d="M${from - way * 12} ${y}H${to + way * 12}" stroke="#fff" stroke-width="24" pathLength="1000" stroke-dasharray="1000" ${when(0)} data-fx="draw" data-d="1.1" data-hide="1" /></mask><g mask="url(#${id}-in)">${row("green")}</g>`
+        : `<g ${when(0)} data-fx="fade">${row("road")}</g>`)
+        + `<linearGradient id="${id}-soft"><stop offset="0" stop-color="#fff" stop-opacity="0" /><stop offset="0.5" stop-color="#fff" /><stop offset="1" stop-color="#fff" stop-opacity="0" /></linearGradient>`
+        + `<mask id="${id}" ${room}><rect x="${start}" y="${y - 12}" width="${wide}" height="24" fill="url(#${id}-soft)" ${when(green ? 1.2 : 0.7)} data-fx="pass" data-run="${to - from + way * wide}" data-hide="1" /></mask><g mask="url(#${id})">${row(green ? "green-text" : "quiet")}</g>`;
+    });
+    const withArrows = withRoads.replace(/<trail\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
       const stops = (a.stops ?? "").split(/\s*,\s*/).map((s) => /^(\w+)([+-][\d.]+)?\s+(-?[\d.]+)$/.exec(s)).map((m) => m && { cue: m[1], off: Number(m[2] ?? 0), x: Number(m[3]) });
       if (!Number.isFinite(+a.y) || stops.length < 2 || !stops.every(Boolean)) return fail(`${scene.id}: a trail needs y, and stops such as "c1 150, c2 495"`), "";
@@ -663,7 +682,9 @@ const BLOCKS = {
     const h = Number(o.h ?? 600);
     // A marker says where to look, so it waits for its cue, where the rest of a drawing shows in gray until then.
     const withMarkers = withArrows.replace(/<rect (?=[^>]*data-at)(?=[^>]*var\(--marker\))(?![^>]*data-hide)/g, '<rect data-hide="1" ');
-    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${withMarkers.replace(/data-at="(\w+)([+-][\d.]+)?"/g, (_, cue, off) => `data-t="${seconds(cue, off).toFixed(3)}"`)}</svg>`;
+    const withCues = withMarkers.replace(/data-at="(\w+)(!?)([+-][\d.]+)?"/g, (_, cue, hide, off) => `data-t="${seconds(cue, off).toFixed(3)}"${hide ? ' data-hide="1"' : ""}`);
+    for (const [, cue] of withCues.matchAll(/data-at="([^"]*)"/g)) fail(`${scene.id}: a drawing cannot use the cue "${cue}"`);
+    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${withCues}</svg>`;
   },
   /** The countdown, for a problem in the video's own words: the facts beside it, and [stop] and [pause 8] in the narration. */
   countdown: (args) => countdown(args),

@@ -38,17 +38,17 @@ list
 # Two standards, and one idea
 table Standard | <Client | The question to ask
 - @ai AICPA | <Nonissuer | <Would it influence the judgment of a reasonable user?
-- @pc PCAOB | <Issuer | <Would it change the total mix of information for a reasonable investor?
+- @pc PCAOB | <Issuer | <Would it significantly alter the total mix of information for a reasonable investor?
 note @sl Both of them need a substantial likelihood ;; More than "maybe"
 ```
 
-Here's a loan officer. Grizzly wants to borrow money, and its financial statements are on the desk. If we fixed our mistake, would the bank decide anything differently? If the answer is probably yes, the mistake is material. That's the whole idea. But whose judgment is it? A reasonable user's. [u1] Somebody who knows something about business, [u2] and who reads the statements with care. [u3] And we think of the users as a group, so it isn't about one nervous lender. [std] Grizzly is a private company, [ai] so we follow the AICPA. Is there a substantial likelihood that this would influence a reasonable user? [pc] For a public company, the PCAOB borrows its words from the securities laws. Would a reasonable investor say that it changes the total mix of information? [sl] They both mean the same thing. You only need to recognize the words.
+Here's a loan officer. Grizzly wants to borrow money, and its financial statements are on the desk. If we fixed our mistake, would the bank decide anything differently? If the answer is probably yes, the mistake is material. That's the whole idea. But whose judgment is it? A reasonable user's. [u1] Somebody who knows something about business, [u2] and who reads the statements with care. [u3] And we think of the users as a group, so it isn't about one nervous lender. [std] Grizzly is a private company, [ai] so we follow the AICPA. Is there a substantial likelihood that this would influence a reasonable user? [pc] For a public company, the PCAOB borrows its words from the securities laws. Would a reasonable investor say that it significantly changes the total mix of information? [sl] They both mean the same thing. You only need to recognize the words.
 
 ## Pick the line (pick)
 
 ```screen
 # Pick the line that they look at first
-[left 68]
+[left 72]
 statement Grizzly Inc. ;; Income, Year 2 | 9 months | Full year
 - @r Revenue | $30,000,000 | @y $40,000,000
 - @r Cost of sales | (18,000,000) | @y (24,000,000)
@@ -128,21 +128,21 @@ note @mat2 So $50,000 is material here ;; And nowhere near $200,000
 
 ```screen
 # Size is not the only thing that counts
-table A bad year at Grizzly | Reported | Mistake | Corrected
+table A bad year at Grizzly | Reported | Correction | Corrected
 - @n1 Revenue | $40,000,000 | @n2 ($50,000) | @n2 $39,950,000
 - @n1 Expenses | (39,970,000) | | @n2 (39,970,000)
-- (total) @n1 Income before taxes | $30,000 | @n2 ($50,000) | @n3 [g:($20,000)]
+- (total) @n1 Income before taxes | $30,000 | @n2 ($50,000) | @n3! [g:($20,000)]
 note @hf Materiality: 0.5% of revenue, or $200,000 ;; The mistake is only a quarter of it
 --- @more
-# A small mistake is material when it...
+# A small mistake can be material when it...
 table What it does | Why you would want to know
 - @o1 Hides a broken loan covenant | <The bank could ask for its money
-- @o2 Is a fraud, or illegal | <Somebody may have done it on purpose
-- @o3 Raises a bonus | <Somebody had a reason to do it
+- @o2 Is a fraud, or illegal | <Management may not be honest
+- @o3 Raises management's bonus | <Somebody had a reason to do it
 - @o4 Hides a trend | <The growth may not be real
 ```
 
-And sometimes, the number isn't enough. Let's say that Grizzly has a terrible year. [n1] Revenue is still $40,000,000, but it only makes $30,000. So we use revenue as the benchmark. [hf] Half of 1% is $200,000 again. Now remember our sale of $50,000 that never happened. It's far below $200,000. Can we let it go? [pause 1.5] Take it out, and look. [n2] Revenue goes down by $50,000, [n3] and that small profit is a loss of $20,000. The bank would want to know that. So it's material because of what it does. [more] The same goes for a small mistake [o1] that hides a broken loan covenant. [o2] Or one that's a fraud. [o3] Or one that gets somebody a bonus, [o4] or covers up a trend, like three years of growth that should've been two.
+And sometimes, the number isn't enough. Let's say that Grizzly has a terrible year. [n1] Revenue is still $40,000,000, but it only makes $30,000. So we use revenue as the benchmark. [hf] Half of 1% is $200,000 again. Now remember our sale of $50,000 that never happened. It's far below $200,000. Can we let it go? [pause 1.5] Take it out, and look. [n2] Revenue goes down by $50,000, [n3] and that small profit is a loss of $20,000. The bank would want to know that. So it's material because of what it does. [more] The same can go for a small mistake [o1] that hides a broken loan covenant. [o2] Or one that's a fraud. [o3] Or one that gets management a bonus, [o4] or covers up a trend, like three years of growth that should've been two.
 
 ## Three clients (try)
 
@@ -150,9 +150,9 @@ And sometimes, the number isn't enough. Let's say that Grizzly has a terrible ye
 # Set materiality for three clients
 [left 70]
 table tight The client | What we know | Use
-- @c1 A steady shop | Income of $900,000, in 6 months | 5%
-- @c2 A food bank | Expenses of $6,000,000 | 1%
-- @c3 A small bank | Assets of $800,000,000 | 0.5%
+- @c1 Steady shop | Income of $900,000 in 6 months | 5%
+- @c2 Food bank | Expenses of $6,000,000 | 1%
+- @c3 Small bank | Assets of $800,000,000 | 0.5%
 [right]
 countdown Three numbers
 --- @done

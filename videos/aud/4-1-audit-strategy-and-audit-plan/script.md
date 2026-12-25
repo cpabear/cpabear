@@ -64,7 +64,7 @@ Before we copy anything, we ask one question. What's different this year? [last]
 ## The new system (system)
 
 ```screen
-# One change, and four new lines
+# One change, and four additions
 svg h=550
 <rect x="0" y="0" width="800" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect x="880" y="0" width="800" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
@@ -172,7 +172,7 @@ Every one of those changes takes somebody's time, so we need a time budget. [h0]
 ## November (revise)
 
 ```screen
-# A surprise changes both papers
+# The new system doesn't make anybody check
 buckets
 - @st Overall audit strategy
   - @st1 ~~@st2 Rely on Koala's check of each bill~~
@@ -180,7 +180,7 @@ buckets
 - @pl Audit plan
   - @pl1 ~~@pl2 Look at 20 bills~~
   - @pl3! Look at 60 bills
-note @both Neither paper is finished until the audit is ;; Update both, and keep them in the file
+note @both! Neither paper is finished until the audit is ;; Update both, and keep them in the file
 ```
 
 It's November now. We walk that purchase through the new system, and there's a problem. [st] Koala is supposed to check every bill before it pays. [st1] We were going to rely on that. But the new system doesn't make anybody do it. So which paper do we fix? [pause 1.5] [st2] The strategy, because we can't rely on that check anymore. [st3] We'll have to get there with our own tests. [pl] And that means the plan, too. [pl1] We were going to look at 20 bills, [pl2] and that won't be enough. [pl3] Let's say 60. [both] Planning doesn't end when the testing starts. Whenever you learn something that changes the risks, you go back and update both.
@@ -220,8 +220,8 @@ answers
 - @x3 The locations and subsidiaries... ;; Scope, so strategy
 ```
 
-The question wants the audit plan, so look for the one that describes a single procedure. [a] The dates for talking to the audit committee [x1] are part of the calendar for the whole audit. That's strategy. [b] A valuation specialist is a decision about who does the work, [x2] so that's strategy, too, even though it's only for goodwill. [c] The locations [x3] are the scope. [d] And that leaves the sample size. [d2] It's how many receivables to confirm, so it's the extent of one test. [ok] That goes in the plan.
+The question wants the audit plan, so look for the one that describes a single procedure. [a] The dates for talking to the audit committee [x1] are part of the calendar for the whole audit. That's strategy. [b] Using a valuation specialist is a decision about who does the work, [x2] so that's strategy, too, even though it's only for goodwill. [c] The locations [x3] are the scope. [d] And that leaves the sample size. [d2] It's how many receivables to confirm, so it's the extent of one test. [ok] That goes in the plan.
 
 ## Where to go next (outro)
 
-So last year's file is a good place to start. It just isn't this year's audit. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation where you fix a real file. [next] In the next video, we'll look outside the company, at prices, paychecks, and recessions, and what they do to a client's numbers. [date] See you there.
+So last year's file is a good place to start. It just isn't this year's audit. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation where you sort the decisions for another audit. [next] In the next video, we'll look outside the company, at prices, paychecks, and recessions, and what they do to a client's numbers. [date] See you there.

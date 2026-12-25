@@ -91,7 +91,7 @@ image manager 4:3 ;; A relaxed sales manager in a warehouse doorway waves away a
 [right]
 note @say The sales manager says ;; "That trucker always gets it wrong."
 note @may It could be true ;; @back So what would back it up?
-countdown Name two papers that Polar didn't write
+countdown Think of two places to look
 ```
 
 So we ask. Polar's sales manager laughs, [say] and says, "Oh, that trucker always gets it wrong." He's friendly, and he sounds sure. And you know what? [may] It could be true. But right now, all we have is somebody telling us so. [back] What would back it up? You need something that Polar didn't write. [stop] So stop the video, and think of two places where you could look. [pause 8]
@@ -138,7 +138,7 @@ So why would a smart person let this go? Because every easy answer sounds like a
 # Do not try harder: change how you work
 cards
 - @g1 :users: Talk it over ;; Someone sees what you missed
-- @g2 :scale: Switch sides ;; One person argues against you
+- @g2 :scale: Switch sides ;; Argue the other side
 - @g3 :target: Decide first ;; What would change your mind?
 - @g4 :search-check: Ask an outsider ;; Nothing to defend
 --- @doc
@@ -171,7 +171,7 @@ So here's what to do. [r1] Before you start, don't assume that management is hon
 
 ## One from the book (question)
 
-Here's one from the book. Panda has had eight good audits in a row, and its managers have always been honest with you. So what attitude should you bring to this year's audit? Read each choice, and ask if it has already made up its mind. [stop] Stop the video here, and work it out. [pause 8]
+Here's one from the book. Panda has had eight good audits in a row, and you've never caught its managers in a lie. So what attitude should you bring to this year's audit? Read each choice, and ask if it has already made up its mind. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
@@ -188,4 +188,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time that two out of three agree, go and look at the third one. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you fix a memo that trusts management too much. [next] In the next video, your client hires a new CFO, and he's your husband's brother. We'll look at the seven threats to independence, and what to do about them. [date] See you there.
+So the next time that two out of three agree, go and look at the third one. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you fix a memo that trusts management too much. [next] In the next video, a client hires a new CFO, and he's the auditor's brother-in-law. We'll look at the seven threats to independence, and what to do about them. [date] See you there.

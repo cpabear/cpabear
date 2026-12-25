@@ -17,7 +17,7 @@ doc Draft engagement letter ;; Pruett & Vance LLP, to Marlowe Cabinetry Inc.
 - @one Our fee for the audit will be 1% of the credit line that the bank renews...
 ```
 
-Marlowe Cabinetry makes kitchen cabinets, and it needs an audit for its bank. A staff accountant at your firm has drafted the engagement letter. [abs] It promises absolute assurance. [unm] It promises a clean opinion, no matter what. [one] And it says that you'll get paid when the bank renews the loan. The partner is about to sign it, and you're the last person to read it first. [title] In this simulation, we'll go through that letter one passage at a time, and decide what stays, what changes, and what has to go.
+Marlowe Cabinetry makes kitchen cabinets, and it needs an audit for its bank. A staff accountant at your firm has drafted the engagement letter. [abs] It promises absolute assurance. [unm] It promises a clean opinion, no matter what. [one] And it says that you'll get paid when the bank renews the loan. The partner is about to sign it, and you're the last person who gets to read it. [title] In this simulation, we'll go through that letter one passage at a time, and decide what stays, what changes, and what has to go.
 
 ## What is on the screen (view)
 

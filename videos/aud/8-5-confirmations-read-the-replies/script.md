@@ -19,7 +19,7 @@ table Customer | On the books | The reply
 - @c5 Moon Bear Marine | 35,000 | Returned by the post office
 ```
 
-Grizzly Inc. sells kayaks. You're its auditor, and you wrote to five of its customers to ask what they owed at December 31. Here's what came back. [c1] Sun Bear says that it owes a lot less. [c2] So does Panda. [c3] Kodiak says that it doesn't owe anything. [c4] Koala never wrote back. [c5] And the last one came back unopened. None of them agrees with the books. So is everything wrong? No. Some of these are perfectly fine. And one of them could be a crime. [title] In this video, we'll open all five, and find out which is which.
+Grizzly Inc. sells kayaks. You're its auditor, and you wrote to five of its customers to ask what they owed at December 31. Here's what came back. [c1] Sun Bear says that it owes a lot less. [c2] So does Panda. [c3] Kodiak says that it doesn't owe anything. [c4] Koala never wrote back. [c5] And the last one came back unopened. None of them agrees with the books. So is everything wrong? No. Some of these are perfectly fine. And at least one of them could be a crime. [title] In this video, we'll open all five, and find out which is which.
 
 ## A difference is not a mistake yet (exception)
 
@@ -45,14 +45,14 @@ doc Sun Bear Rentals ;; Reply to the auditor
 - We owe | $9,000
 [right]
 list
-- (v@ok1) @chk The check is in the bank records
+- (v@ok1) @chk The check is in the January receipts
 - (v@ok2) @cut It came in after year-end
 note @fine Timing ;; The books were right
 --- @line
 # Both of them were right on December 31
 timeline 0..10 pad=170
 - @l1 2 December 29 ;; Sun Bear mails $15,000
-- @l2 5 December 31 ;; The date you asked about
+- @l2 4.8 December 31 ;; The date you asked about
 - @l3 9 January 3 ;; Grizzly gets the check
 - @l1 span gray 2..9 In the mail
 ```
@@ -151,7 +151,7 @@ flow join
 note @src From the auditor's resignation letter ;; Filed with the SEC
 ```
 
-So far, we've believed the replies. Should we? In 2011, the auditor of Longtop Financial was working on that year's audit. [q1] It already had written replies from the company's banks. [q2] Then it decided to visit some of those banks in person. [q3] And according to its resignation letter, replies that it had already received were said to be false. [src] So the auditor quit, and the letter was filed with the SEC. So ask where a reply came from. A strange email address, a sign that something was changed, or a reply that went through the client all mean the same thing. Contact the sender yourself.
+So far, we've believed the replies. Should we? In 2011, the auditor of Longtop Financial was working on that year's audit. [q1] It already had written replies from the company's banks. [q2] Then it made follow-up visits to some of the banks. [q3] And according to its resignation letter, replies that it had already received were said to be false. [src] The auditor quit. False records of the company's cash were its first reason, and its letter was filed with the SEC. So ask where a reply came from. A strange email address, a sign that something was changed, or a reply that went through the client all mean the same thing. Contact the sender yourself.
 
 ## Which can you use? (try)
 
@@ -177,7 +177,7 @@ Try these. [t1] A customer calls you up and says, "Yes, that's right." [t2] A ba
 ## Sorted (recap)
 
 ```screen
-# One was fine, and two may be fake
+# Two were fine, and two may be fake
 table Customer | It turned out to be | So you
 - @r1 Sun Bear | Timing | Check it, and move on
 - @r2 Panda | A misstatement | Propose an adjustment

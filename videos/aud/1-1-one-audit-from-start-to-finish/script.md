@@ -28,7 +28,7 @@ Bear Co. sells tents and sleeping bags. [year] Its year ends on December 31, [du
 # An audit helps the bank trust the numbers
 cards
 - @m :briefcase: Bear's managers ;; Prepare the statements
-- @a :search-check: The auditor ;; Gives an opinion on them
+- @a :search-check: The auditor ;; Gives an opinion
 - @b :landmark: The bank ;; Can rely on them more
 note @r Reasonable assurance ;; High, but not a guarantee
 ```
@@ -142,8 +142,8 @@ strip 5
 strip done 4 January
 # Three checks before we sign
 [left 50]
-list ticks
-- @s1 We looked at events after year-end
+list numbers
+- @s1 We looked at later events
 - @s2 Management put it in writing
 - @s3 We have enough evidence
 [right]

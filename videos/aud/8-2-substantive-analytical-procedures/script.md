@@ -158,7 +158,7 @@ stack max=1000000 On the books
 note @why No change can be the warning ;; Did a bill get left out?
 ```
 
-Here's one more, and it's sneaky. Panda pays for the building's electricity. [q1] The price went up by 10% this year, and the building used about the same amount of power. [q2] The expense went from $900,000 to $905,000. [q3] And you'd look into anything over $40,000. So, is this one fine? [stop] Stop the video here, and work it out. [pause 8] [done] It only moved by $5,000, so it looks fine. But what did you expect? [e1] 10% more than $900,000 is $990,000. [e2] The books are at $905,000, [e3] so they're $85,000 short. [why] Something should have happened here, and it didn't. Maybe a bill got left out. So don't compare this year with last year. Compare it with what you know. If something should have changed, and it didn't, that's a warning, too.
+Here's one more, and it's sneaky. Panda pays for the building's electricity. [q1] The price went up by 10% this year, and the building used about the same amount of power. [q2] The expense went from $900,000 to $905,000. [q3] And you'd look into anything over $40,000. So, is this one fine? [stop] Stop the video here, and work it out. [pause 8] [done] It only moved by $5,000, so it looks fine. But what did you expect? [e1] 10% more than $900,000 is $990,000. [e2] The books are at $905,000, [e3] so they're $85,000 short. [why] Something should have happened here, and it didn't. Maybe a bill got left out. So don't just compare this year with last year. Compare it with what you know. If something should have changed, and it didn't, that's a warning, too.
 
 ## Five steps (recap)
 

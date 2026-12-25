@@ -73,7 +73,7 @@ svg h=560
 <arrow x="457" y="400" width="1111" class="green" data-at="jump" text="Straight from the programmer to the live system" />
 ```
 
-Now watch the zero. Marlow is a programmer at Ursa. [c2] In June, Marlow opened the payment program, meaning to work on something else, and typed one zero too many. [c5] Then Marlow moved the program into production. That was allowed. Marlow had access to both ends. [z1] There was no request, [z3] no test, [z4] and no approval. [jump] It went straight through. In this story, it was an accident. But it didn't have to be. If one person can write the code and put it to work, that person can turn off any control in the program. It's the same problem as somebody who handles the cash and keeps the records.
+Now watch the zero. Marlow is a programmer at Ursa. [z1] Nobody asked for a new limit. [c2] But in June, Marlow opened the payment program, meaning to work on something else, and typed one zero too many. [z3] Nobody tested it, [z4] and nobody approved it. [c5] Then Marlow moved the program into production. That was allowed. Marlow had access to both ends. [jump] So the zero went straight through. In this story, it was an accident. But it didn't have to be. If one person can write the code and put it to work, that person can turn off any control in the program. It's the same problem as somebody who handles the cash and keeps the records.
 
 ## Pick a change (log)
 
@@ -87,7 +87,7 @@ table Change | Written by | Tested | Approved by | Moved by
 countdown Three have a problem
 ```
 
-So what does the auditor do? You get a list of every change that went live this year, and you get it from the system. If you asked for a stack of approved requests, the zero wouldn't be in it. Then you pick some, and look for the five stops. Here are four of them, and three have a problem. Can you find them? [stop] Stop the video here, and work it out. [pause 8] The first one's fine. [a2] On 2204, IT approved it, but nobody from the business did. Maybe it works perfectly, and it isn't what anybody wanted. [a3] 2207 is our zero, and it missed almost everything. [a4] And 2210 looks good, until you see that Perry wrote it, and Perry moved it. It had two approvals. But Perry could've changed it again on the way in.
+So what does the auditor do? You get a list of every change that went live this year, and you get it from the system. If you asked for a stack of approved requests, the zero wouldn't be in it. Then you pick some, and check the stops. Here are four of them, and three have a problem. Can you find them? [stop] Stop the video here, and work it out. [pause 8] The first one's fine. [a2] On 2204, IT approved it, but nobody from the business did. Maybe it works perfectly, and it isn't what anybody wanted. [a3] 2207 is our zero, and it missed almost everything. [a4] And 2210 looks good, until you see that Perry wrote it, and Perry moved it. It had two approvals. But Perry could've changed it again on the way in.
 
 ## When it can't wait (emer)
 

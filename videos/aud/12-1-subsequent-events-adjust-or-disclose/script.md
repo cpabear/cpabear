@@ -66,11 +66,11 @@ So we have the fire. And here's another one that we heard about. [late] A custom
 
 ```screen
 # The balance sheet uses the price on December 31
-chart h=500 x=0..4 y=0..600:200 $ xt="0 October 31, 2 December 31, 4 February 28"
-- @line line dark 0,470 1,510 2,500 3,460 4,400 dur=2.4
-- @dot dot green 2,500 at=2.1,560 ;; $500,000 on the balance sheet
-- @low dot gray 4,400 at=3.45,300 ;; $400,000
-small Polar's shares in other companies, in thousands
+chart h=500 x=0..4 y=0..600000:200000 $ xt="0 October 31, 2 December 31, 4 February 28"
+- @line line dark 0,470000 1,510000 2,500000 3,460000 4,400000 dur=2.4
+- @dot dot green 2,500000 at=2.1,560000 ;; $500,000 on the balance sheet
+- @low dot gray 4,400000 at=3.45,300000 ;; $400,000
+small Polar's shares in other companies
 text @same Exchange rates and tax rates work the same way
 --- @inv
 # But a sale in January can tell you about December
@@ -100,7 +100,7 @@ list numbers
 - @l5 Get letters from the lawyer and management
 --- @trap
 # Later papers can still be about December
-table In February, we look at | To find
+table After year-end, we look at | To find
 - @t1 The minutes of a meeting | New events
 - @t2 A lawyer's letter, dated near March 6 | New events
 - @t3 A customer's reply about its balance | The balance on December 31

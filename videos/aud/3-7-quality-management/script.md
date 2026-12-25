@@ -14,7 +14,7 @@ cards
 - @cp :files: Copied workpapers ;; Only the dates were new
 - @mt :calendar: Planning meetings ;; They never took place
 - @rv :user: Second reviews ;; The firm didn't get them
-small BF Borgers, 2024, as the SEC found. The firm settled without admitting or denying it.
+small From the SEC's findings on BF Borgers, 2024. The firm settled without admitting or denying them.
 ```
 
 Somebody opens last year's workpapers, changes the dates, and saves them as this year's. It takes about a minute. In 2024, the SEC found that people at an audit firm, {BF Borgers|B F Borgers}, [cp] had copied their workpapers like that. [mt] The files described planning meetings that never took place. In all, it said, the firm's failures affected more than 1,500 filings. The firm settled, without admitting or denying the findings. But notice this part. [rv] A second partner was supposed to look at those audits before the reports went out, and the SEC found that the firm hadn't gotten those reviews. [title] In this video, we'll see who checks the auditors, inside the firm and outside it.
@@ -41,7 +41,7 @@ list numbers
 - @o1 What do we want? ;; People who know the client's business
 - @o2 What could go wrong? ;; We've never audited a hospital
 - @o3 What will we do about it? ;; Train two people, and ask a specialist
-note @year Once a year ;; Is the system working? The managing partner decides
+note @year At least once a year ;; Is the system working? The managing partner decides
 ```
 
 What's in this system? Each firm starts with its own risks. [o1] Say that you want every audit to have people who understand the client's business. That's a quality objective. [o2] What could get in the way? Your firm has just taken on its first hospital. That's a quality risk. [o3] And what will you do about it? You train two people, and you bring in a specialist. That's your response. A small firm that only does compilations will have a much simpler system than one that audits banks. [year] And at least once a year, the managing partner has to say if it's working. It's the same standard as in an audit: reasonable assurance, and not a guarantee.
@@ -122,7 +122,7 @@ What does the reviewer do? They don't do the audit again. [w1] They sit down wit
 ## Two sets of rules (rules)
 
 ```screen
-# The PCAOB now has a system of its own
+# The PCAOB has a standard of its own
 table | Private clients | Public clients
 - @t1 The firm's system | SQMS 1 | @t1b QC 1000
 - @t2 In effect | December 15, 2025 | @t2b December 15, 2026

@@ -80,7 +80,7 @@ shot exam-view.png w=1080
 small @note CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
 ```
 
-So what's a simulation? It's a small job. In this one, from the practice pages on cpabear.com, an auditor has asked six customers what they owe. [ex] Up here are the exhibits, which are the documents that you work from. [doc] This one has what the customers wrote back. [task] And down here is the job. For each customer, what do you make of the answer, and what do you do next? In others, somebody hands you a draft of a letter or a report, and you fix the parts that are wrong. [note] Our screen is laid out like the exam's, so you can get used to it. The exam moves to an updated screen in July 2027, but what it tests stays the same. And we have no connection to the people who make the exam.
+So what's a simulation? It's a small job. In this one, from the practice pages on cpabear.com, an auditor has asked six customers what they owe. [ex] Up here are the exhibits, which are the documents that you work from. [doc] This one has what the customers wrote back. [task] And down here is the job. For each customer, what do you make of the answer, and what do you do next? In others, somebody hands you a draft of a letter or a report, and you fix the parts that are wrong. [note] Our screen is laid out like the exam's, so you can get used to it. The exam moves to an updated screen in July 2027, but the move doesn't change what it tests. And we have no connection to the people who make the exam.
 
 ## What it covers (areas)
 
@@ -146,7 +146,7 @@ The second habit is to ask what each procedure is for. Let's go back to Bear's m
 ## How the series is arranged (series)
 
 ```screen
-# The series follows one audit, start to finish
+# The series goes in the order of an audit
 table Units | What they teach
 - @u1 1 | One whole audit, and the ideas that every unit uses
 - @u2 2 and 3 | Ethics, and taking on a client

@@ -55,7 +55,7 @@ svg h=580
 <text data-at="d5" x="960" y="514">Nobody else approved it</text>
 ```
 
-So we get the agreement, and we read it. For each line, we ask if two strangers would've done it this way. [c1] It's dated December 29. [d1] That's two days before the year ended. [c2] The price is $600,000. [d2] We call a dealer, who'd give us about $200,000. [c3] And look at the payment. [d3] Juniper doesn't have to pay for 18 months, and there's no interest. So Cub hasn't been paid anything yet. [c4] We look up Juniper, [d4] and it's only two months old. It doesn't have a website, or any employees that we can find. [c5] And Rosa Vega signed for Cub. She's the CEO, [d5] and we can't find anyone else who approved it. A deal like this is called a significant unusual transaction. It might be fine. But we need to understand what it's for.
+So we get the agreement, and we read it. For each line, we ask if two strangers would've done it this way. [c1] It's dated December 29. [d1] That's two days before the year ended. [c2] The price is $600,000. [d2] We call a dealer, who'd give us about $200,000. [c3] And look at the payment. [d3] Juniper doesn't have to pay for 18 months, and there's no interest. So Cub hasn't been paid anything yet. [c4] We look up Juniper, [d4] and it was less than two months old when it bought them. It doesn't have a website, or any employees that we can find. [c5] And Rosa Vega signed for Cub. She's the CEO, [d5] and we can't find anyone else who approved it. A deal like this is called a significant unusual transaction. It might be fine. But we need to understand what it's for.
 
 ## Same street, same number (match)
 
@@ -68,12 +68,12 @@ doc State record ;; Juniper LLC
 [right]
 doc Rosa's questionnaire ;; From last year's audit file
 - @r1 Brother | Leo Vega
-- @r2 (hl@same) His address | 14 Alder Lane
+- @r2! (hl@same) His address | 14 Alder Lane
 [full]
 note @list Juniper was not on Cub's list of related parties ;; Asking is only the start.
 ```
 
-We ask Rosa if she knows the buyer. She says no, it's just a company that wanted some projectors. [list] We'd already asked Cub for a list of its related parties, and Juniper isn't on it. You always start by asking. But you can't stop there, because the thing you're worried about is that they'll leave something out. So we get the state's record for Juniper. [s1] It started in November, [s2] and there's an address. Then somebody on the team remembers a form in last year's file. Every year, Cub's officers fill out a questionnaire about their outside interests. [r1] Rosa wrote that she has a brother, Leo, [r2] and where he lives. [same] It's the same address. This time, it was an old form. It could just as easily be the board minutes, or a bank confirmation, or a guarantee on a loan.
+We ask Rosa if she knows the buyer. She says no, it's just a company that wanted some projectors. [list] We'd already asked Cub for a list of its related parties, and Juniper isn't on it. You always start by asking. But you can't stop there, because the thing you're worried about is that they'll leave something out. So we get the state's record for Juniper. [s1] It started in November, [s2] and there's an address. Then somebody on the team remembers a form in last year's file. Every year, Cub's officers fill out a questionnaire about their outside interests, and Cub's form asks about their families, too. [r1] Rosa wrote that she has a brother, Leo, [r2] and where he lives. [same] It's the same address. This time, it was an old form. It could just as easily be the board minutes, or a bank confirmation, or a guarantee on a loan.
 
 ## The line you couldn't see (map)
 
@@ -83,15 +83,15 @@ svg h=520
 <g data-at="cub"><icon name="building" x="300" y="372" size="72" /><text x="300" y="496" text-anchor="middle" font-weight="500">Cub Entertainment</text></g>
 <g data-at="jun"><icon name="building" x="1380" y="372" size="72" /><text x="1380" y="496" text-anchor="middle" font-weight="500">Juniper LLC</text></g>
 <g data-at="sale"><path d="M380 408H1300" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="840" y="382" text-anchor="middle">Sale, $600,000</text></g>
-<g data-at="rosa" data-fx="fade"><icon name="user" x="300" y="66" size="72" /><text x="300" y="36" text-anchor="middle" font-weight="500">Rosa</text></g>
-<g data-at="leo" data-fx="fade"><icon name="user" x="1380" y="66" size="72" /><text x="1380" y="36" text-anchor="middle" font-weight="500">Leo</text></g>
-<g data-at="rosa+0.3" data-fx="fade"><path d="M300 160V350" stroke="var(--green)" stroke-width="6" /><text x="330" y="268">Runs it, and owns 60%</text></g>
-<g data-at="leo+0.3" data-fx="fade"><path d="M364 102H1316" stroke="var(--green)" stroke-width="6" /><text x="840" y="76" text-anchor="middle">Sister and brother</text></g>
-<g data-at="own" data-fx="fade"><path d="M1380 160V350" stroke="var(--green)" stroke-width="6" /><text x="1350" y="268" text-anchor="end">Owns all of it</text></g>
+<g data-at="rosa" data-hide="1" data-fx="fade"><icon name="user" x="300" y="66" size="72" /><text x="300" y="36" text-anchor="middle" font-weight="500">Rosa</text></g>
+<g data-at="leo" data-hide="1" data-fx="fade"><icon name="user" x="1380" y="66" size="72" /><text x="1380" y="36" text-anchor="middle" font-weight="500">Leo</text></g>
+<g data-at="rosa+0.3" data-hide="1" data-fx="fade"><path d="M300 160V350" stroke="var(--green)" stroke-width="6" /><text x="330" y="268">Runs it, and owns 60%</text></g>
+<g data-at="leo+0.3" data-hide="1" data-fx="fade"><path d="M364 102H1316" stroke="var(--green)" stroke-width="6" /><text x="840" y="76" text-anchor="middle">Sister and brother</text></g>
+<g data-at="own" data-hide="1" data-fx="fade"><path d="M1380 160V350" stroke="var(--green)" stroke-width="6" /><text x="1350" y="268" text-anchor="end">Owns all of it</text></g>
 note @legal It is legal ;; But the reader has a right to know.
 ```
 
-Here's what Cub showed us. [cub] There's a company, [jun] there's a buyer, [sale] and there's a sale between them. Now put in what we found. [rosa] Rosa runs Cub, and she owns 60% of it. [leo] Leo is her brother. [own] And Leo owns Juniper. So it wasn't two strangers after all. It was one family, on both sides. Is that illegal? [legal] No. A company can do business with the owner's brother. But they might not bargain the way that strangers would, so the people who read the financial statements have a right to know.
+Here's what Cub showed us. [cub] There's a company, [jun] there's a buyer, [sale] and there's a sale between them. Now put in what we found. [rosa] Rosa runs Cub, and she owns 60% of it. [leo] Leo is her brother. [own] And when we get Juniper's ownership records, Leo owns all of it. So it wasn't two strangers after all. It was one family, on both sides. Is that illegal? [legal] No. A company can do business with the owner's brother. But they might not bargain the way that strangers would, so the people who read the financial statements have a right to know.
 
 ## Who counts? (who)
 
@@ -134,7 +134,7 @@ Now, this is a serious problem, and it isn't because Leo is her brother. It's be
 ## What the note has to say (note)
 
 ```screen
-# The note tells the reader who the buyer was
+# The note says how the buyer is related
 [left 56]
 doc Note 9 ;; Related party transactions
 - @n1 Buyer | Owned by the CEO's brother
@@ -146,7 +146,7 @@ doc Note 9 ;; Related party transactions
 note @prove Can Cub prove it? ;; If not, and the line stays, our opinion is qualified or adverse.
 ```
 
-So what does Cub have to tell people? [n1] It has to say who the buyer is, [n2] what the deal was, [n3] how much it was for, [n4] and how much is still owed. And Cub wants to add one more line. [n5] It says that Juniper got the same terms as anyone would. That's called an arm's-length claim. [prove] Cub can only say it if it can back it up. We have a dealer who'd pay $200,000. [cut] So it has to come out. If Cub won't take it out, that's a departure from GAAP, and our opinion is qualified or adverse. And a good note doesn't fix a bad number. If Juniper can't pay, that $600,000 receivable is wrong, too.
+So what does Cub have to tell people? [n1] It has to say how the buyer is related to Cub, [n2] what the deal was, [n3] how much it was for, [n4] and how much is still owed. And Cub wants to add one more line. [n5] It says that Juniper got the same terms as anyone would. That's called an arm's-length claim. [prove] Cub can only say it if it can back it up. We have a dealer who'd pay $200,000. [cut] So it has to come out. If Cub won't take it out, that's a departure from GAAP, and our opinion is qualified or adverse. And a good note doesn't fix a bad number. If Juniper only has $4,000, and it can't pay, then that $600,000 receivable is too high, whatever the note says.
 
 ## Before you answer (recap)
 

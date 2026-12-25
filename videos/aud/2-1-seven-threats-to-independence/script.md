@@ -112,8 +112,8 @@ svg h=590
 <text data-at="new" x="1306" y="488">No ties to Dan</text>
 <g data-at="sg"><icon name="shield-check" x="1155" y="330" size="64" /><text x="1218" y="374">A safeguard</text></g>
 <path data-at="line" data-fx="fade" d="M0 246H1680" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="16 12" />
-<text data-at="line" x="1680" y="174" text-anchor="end">An acceptable level</text>
-<text data-at="out" x="1680" y="220" text-anchor="end" class="ax">To a reasonable outsider</text>
+<text data-at="line" x="1680" y="160" text-anchor="end">An acceptable level</text>
+<text data-at="out" x="1680" y="206" text-anchor="end" class="ax">To a reasonable outsider</text>
 <text x="175" y="566" text-anchor="middle" font-weight="500">Maya leads</text>
 <text data-at="new" x="1155" y="566" text-anchor="middle" font-weight="500">New partner</text>
 ```

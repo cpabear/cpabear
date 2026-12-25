@@ -23,7 +23,7 @@ svg h=600
 <g data-at="leo"><icon name="user" x="1150" y="326" size="76" /><text x="1150" y="454" text-anchor="middle" font-weight="500">Leo</text><text x="1150" y="500" text-anchor="middle" class="ax">Partner</text><text x="1150" y="544" text-anchor="middle" class="ax">no work for Polar</text></g>
 ```
 
-Honeycomb and Hollow audits Polar, a private company. And it turns out that seven people at the firm each own 10 shares of it. [maya] Maya runs the audit. [eli] Eli's on her team. [vera] Vera and [sam] Sam sit down the hall, and they've never worked on Polar. [hank] Then there are three people in Chicago: [june] a supervisor, a manager, [leo] and a partner who couldn't tell you what Polar sells. Ten shares, maybe $300 worth. So whose shares are a problem? [title] In this video, we'll go through them one by one, and then we'll do the same with their families.
+Honeycomb and Hollow audits Polar, a private company. And it turns out that seven people at the firm each own 10 shares of it. [maya] Maya runs the audit. [eli] Eli's on her team. [vera] Vera and [sam] Sam sit down the hall, and they've never worked on Polar. Then there are three people in Chicago: [hank] a supervisor, [june] a manager, [leo] and a partner who couldn't tell you what Polar sells. Ten shares, maybe $300 worth. So whose shares are a problem? [title] In this video, we'll go through them one by one, and then we'll do the same with their families.
 
 ## One by one (who)
 
@@ -91,7 +91,7 @@ What if you never wanted the shares? Vera's uncle dies, and he leaves her some P
 # Two circles of family
 tree
 - Eli, on the audit team
-  - @imm Immediate family ;; Spouse or partner, and dependents
+  - @imm Immediate family ;; Spouse or equivalent, and dependents
     - @imm2 Treated ==like Eli==
   - @rel Close relatives ;; Parents, siblings, // and nondependent children
     - @key A key position at Polar
@@ -104,7 +104,7 @@ table Her brother | If she's on the team | If she's a partner down the hall
 note @inf For the partner, it also has to give him ==@inf+1 significant influence== over Polar
 ```
 
-Now, their families. There are two circles. [imm] The first is immediate family: a husband or wife, or a partner who's the same as one, and anybody who depends on you. [imm2] Treat them as if they were Eli. If his wife owns one share, that's a problem. [rel] The second circle is close relatives. Those are parents, brothers and sisters, and children who don't depend on you. The rule is easier on them, and only two things matter. [key] One is a key position, like CEO, CFO, or controller, a job that shapes the financial statements. [int] The other is money: an interest in Polar that Eli knows is material to that person, or one that gives them significant influence. [bro] And for relatives, it matters what the auditor does. Say that Vera's brother [b1] is Polar's controller. [b1a] If Vera's on the team, independence is impaired. [b1b] If she's only a partner down the hall, it still is. [b2] Now say that he owns 1% of Polar, and it's a lot of money for him. [b2a] On the team, that's enough. [b2b] Down the hall, it isn't. [b2c] For her, [inf] the interest has to be big for him, and it has to give him significant influence, too.
+Now, their families. There are two circles. [imm] The first is immediate family: a husband or wife, or somebody who's the same as one, and anybody who depends on you. [imm2] Treat them as if they were Eli. If his wife owns one share, that's a problem. [rel] The second circle is close relatives. Those are parents, brothers and sisters, and children who don't depend on you. The rule is easier on them, and only two things matter. [key] One is a key position, like CEO, CFO, or controller, a job that shapes the financial statements. [int] The other is money: an interest in Polar that Eli knows is material to that person, or one that gives them significant influence. [bro] And for relatives, it matters what the auditor does. Say that Vera's brother [b1] is Polar's controller. [b1a] If Vera's on the team, independence is impaired. [b1b] If she's only a partner down the hall, it still is. [b2] Now say that he owns 1% of Polar, and it's a lot of money for him. [b2a] On the team, that's enough. [b2b] Down the hall, it isn't. [b2c] For her, [inf] the interest has to be big for him, and it has to give him significant influence, too.
 
 ## Too close, and not family (friends)
 
@@ -113,13 +113,13 @@ Now, their families. There are two circles. [imm] The first is immediate family:
 [left 45]
 image cabin 4:3 ;; Two families of bears around a campfire at a lake cabin, one auditor and one finance chief laughing together, with an open laptop forgotten on a log
 [right]
-table @ey Ernst & Young, 2016 | It paid
+table @ey Ernst & Young, 2016 | Settled for
 - @fr A close friendship with a client's CFO | $4,975,000
-- @ro A romance with a client's finance executive | 4,366,000
+- @ro A romantic relationship with a finance executive | 4,366,000
 small @adm Without admitting or denying the SEC's findings
 ```
 
-What about a friend? The Code has no specific rule for that, so you're back to the last video. Name the threat, and weigh it. And weigh it honestly, because this one has cost real money. [ey] In 2016, the SEC settled with Ernst and Young over its audits of two public companies. [fr] In one, it found that a senior partner had an improperly close friendship with the client's CFO. They stayed at each other's homes, and they took trips together with their families. [ro] In the other, a partner had a romantic relationship with a finance executive at the client. The firm had asked its people about family, jobs, and money. It hadn't specifically asked about close relationships outside the family. [adm] It paid about $9.3 million in all, without admitting or denying the findings.
+What about a friend? The Code has no specific rule for that, so you're back to the last video. Name the threat, and weigh it. And weigh it honestly, because this one has cost real money. [ey] In 2016, the SEC settled with Ernst and Young over its audits of two public companies. [fr] In one, it found that the senior partner on the audit had an improperly close friendship with the client's CFO. They stayed at each other's homes, and they took trips together with their families. [ro] In the other, it found that a partner had a romantic relationship with a finance executive at the client. The firm had asked its people about family, jobs, and money. It hadn't specifically asked about close relationships outside the family. [adm] It agreed to pay about $9.3 million in all, without admitting or denying the findings.
 
 ## Sold in September (period)
 
@@ -129,7 +129,7 @@ timeline 0..12 pad=70
 - @r1 2.4 March ;; Year 1 report
 - @buy 5.4 June ;; Tom buys
 - @sell 8.4 September ;; Tom sells
-- @l2 11 November ;; Year 2 letter
+- @l2 10.4 November ;; Year 2 letter
 - @eng span row=2 gray 0..12 Polar is the firm's client
 - @tom span row=1 green 5.4..8.4 Tom's shares
 note @new A brand new client is different ;; Sold before the engagement began? No problem.
@@ -156,7 +156,7 @@ table | Who is it? | So is it impaired?
 - @a3 Leo | @a3b Not a covered member | @a3c No
 ```
 
-Try three of them. [t1] Hank's wife owns one share of Polar. [t2] Eli's father runs its warehouse. [t3] And Leo, from Chicago, buys 100 more shares. Which ones are a problem? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] Hank is covered, because he supervises Maya. [a1b] His wife is immediate family, and it's a direct interest, [a1c] so one share is enough. [a2] Eli's on the team, [a2b] and his father is a close relative. [a2c] But running a warehouse isn't a key position. It doesn't shape the statements. [a3] And Leo [a3b] isn't covered, [a3c] so he can buy all he likes.
+Try three of them. [t1] Hank's wife owns one share of Polar. [t2] Eli's father runs its warehouse. [t3] And Leo, from Chicago, buys 100 more shares. Which ones are a problem? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] Hank is covered, because he supervises Maya. [a1b] His wife is immediate family, and it's a direct interest, [a1c] so one share is enough. [a2] Eli's on the team, [a2b] and his father is a close relative. [a2c] But running a warehouse isn't a key position. It doesn't shape the statements. [a3] And Leo [a3b] isn't covered, [a3c] so his 100 shares are fine.
 
 ## Three questions (recap)
 
