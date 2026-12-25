@@ -31,11 +31,11 @@ Bear Co. sells robots to factories. [p1] On its own, the robot is $50,000. [p2] 
 table | What Bear knows | How it gets a price
 - @a1 Robot | It sells the robot alone, for $50,000 | **Observable price** ;; @best The best evidence
 - @a2 Software | Similar software sells for $30,000 | **Adjusted market assessment**
-- @a3 Training | It costs $16,000, plus a 25% margin | **Expected cost plus margin**
+- @a3 Training | It costs $16,000, plus a $4,000 margin | **Expected cost plus margin**
 note @listp A list price is not evidence ;; What matters is what customers really pay.
 ```
 
-Step four splits the price in proportion to standalone selling prices, so the first job is to find them. Bear has a different kind of evidence for each one. [a1] It sells the robot by itself all the time, for $50,000. [best] That's an observable price, and it's the best evidence you can have. [a2] It never sells the software alone, so it looks at the market. Customers pay about $30,000 for similar software. That's the adjusted market assessment. [a3] Nobody else offers this training, so Bear starts with what it costs, $16,000, and adds its normal margin of 25%. That's $20,000, by expected cost plus margin. [listp] Watch out for a list price on the exam. A number in a catalog doesn't tell you what customers really pay. There's a third way to make an estimate, and we'll get to it in a minute.
+Step four splits the price in proportion to standalone selling prices, so the first job is to find them. Bear has a different kind of evidence for each one. [a1] It sells the robot by itself all the time, for $50,000. [best] That's an observable price, and it's the best evidence you can have. [a2] It never sells the software alone, so it looks at the market. Customers pay about $30,000 for similar software. That's the adjusted market assessment. [a3] Nobody else offers this training, so Bear starts with what it costs, $16,000, and adds its normal margin, $4,000. That's $20,000, by expected cost plus margin. [listp] Watch out for a list price on the exam. A number in a catalog doesn't tell you what customers really pay. There's a third way to make an estimate, and we'll get to it in a minute.
 
 ## The usual split (split)
 
@@ -54,7 +54,7 @@ Now split it. You did this in 10.1, so we'll go quickly. [s1] The robot is half 
 
 ```screen
 # Bear's own sales show whose discount it is
-table tight What it regularly charges | Alone | As a pair
+table tight | On its own | Sold as a pair
 - @e1 Robot | $50,000 | 
 - @e3 Software | $30,000 | 
 - @e3+1.2 Training | $20,000 | 
@@ -75,7 +75,7 @@ stack @proof max=100 With evidence: only two share it ;; @obs It is observable, 
 eq @prop $30,000 ÷ $50,000 | **= 60% of each price**
 ```
 
-Look at what Bear regularly charges. [e1] The robot, alone, is always $50,000. [e3] The software is $30,000 and the training is $20,000, [e4] so separately, those two are $50,000. [e2] But Bear regularly sells them together, as a pair, for $30,000. [e5] So the pair always comes with $20,000 off. [e6] And that's exactly what this customer saves. So Bear can show, from its own sales, that the whole discount belongs to the pair. It has nothing to do with the robot. [two] Here's the split that we made before. [proof] And here's the new one. [n1] The robot keeps its full $50,000. [prop] The other $30,000 is 60% of what the pair sells for separately. [n2] So the software gets 60% of its price, $18,000, [n3] and the training gets $12,000. That's the one more fact from the beginning. [obs] The evidence has to be observable, and it has to explain the whole discount. A sales manager's opinion isn't enough.
+Look at what Bear regularly sells. [e1] The robot, alone, is always $50,000. [e3] On their own, the software would be $30,000 and the training $20,000, [e4] so separately, those two are $50,000. [e2] But Bear regularly sells them together, as a pair, for $30,000. [e5] So the pair always comes with $20,000 off. [e6] And that's exactly what this customer saves. So Bear can show, from its own sales, that the whole discount belongs to the pair. It has nothing to do with the robot. [two] Here's the split that we made before. [proof] And here's the new one. [n1] The robot keeps its full $50,000. [prop] The other $30,000 is 60% of what the pair sells for separately. [n2] So the software gets 60% of its price, $18,000, [n3] and the training gets $12,000. That's the one more thing that Bear had to prove. [obs] The evidence has to be observable, and it has to explain the whole discount. A sales manager's opinion isn't enough.
 
 ## When there is no price (residual)
 
@@ -141,7 +141,7 @@ recap
 - @r1 It is sold alone | @r1b Use that price
 - @r2 It is never sold alone | @r2b Market price, or cost plus margin
 - @r3 The price is all over the place | @r3b Residual: what is left
-- @r4 There is a discount | @r4b Share it, without evidence
+- @r4 There is a discount | @r4b Share it, unless evidence says no
 - @r5 The price changes later | @r5b The same split as day one
 ```
 

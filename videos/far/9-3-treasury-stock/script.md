@@ -3,6 +3,7 @@ number: 9.3
 title: Treasury stock
 subtitle: Two methods, and never a gain or a loss
 bear: scale
+links: Stockholders' Equity: the chapter, practice questions, and simulations
 ---
 
 ## Easy money (hook)

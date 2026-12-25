@@ -17,7 +17,7 @@ stack max=60000 Vendor B rents it: $20,000 a year
 - @r1 gray 20000 Year 2
 - @r1 gray 20000 Year 3
 text @asset Only one of them puts software on the books.
-text @setup But both need $30,000 of setup, and that is always an asset.
+text @setup But both need $30,000 of setup, and it is an asset either way.
 ```
 
 Black Bear Sports needs a new ordering system, and it's found two vendors. [buy] The first one sells the software for $60,000. [r1] The second one rents it, over the internet, for $20,000 a year, for three years. It's the same money, and the same screens for the people who use it. [asset] But if Black Bear buys it, it has an asset called software. If it rents, it doesn't. Now here's the strange part. Either way, it has to pay a consultant $30,000 to set the system up. [setup] And that $30,000 is an asset both times, even when there's no software on the books. [title] In this video, you'll see why. We'll follow one project from start to finish, and you'll learn which costs are assets, and how long they last.

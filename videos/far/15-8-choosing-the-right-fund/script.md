@@ -29,8 +29,8 @@ Here's a property tax bill from Grizzly County. [county] $1,200 is for the count
 # Grizzly County's money comes with strings attached
 svg h=570
 <g data-at="start+0.4" data-fx="fade">
-<path class="gr" d="M22 282C300 240 540 324 860 290S1400 250 1658 292" fill="none" style="stroke:#ebedf0;stroke-width:44;stroke-linecap:round" />
-<path class="gr" d="M400 15C420 110 385 190 405 280M836 292C856 400 826 460 846 555M1212 15C1196 110 1232 190 1214 268" fill="none" style="stroke:#ebedf0;stroke-width:30;stroke-linecap:round" />
+<path class="gr" d="M22 282C300 240 540 324 860 290S1400 250 1658 292" fill="none" style="stroke:var(--track);stroke-width:44;stroke-linecap:round" />
+<path class="gr" d="M400 15C420 110 385 190 405 280M836 292C856 400 826 460 846 555M1212 15C1196 110 1232 190 1214 268" fill="none" style="stroke:var(--track);stroke-width:30;stroke-linecap:round" />
 <path class="gr" d="M22 282C300 240 540 324 860 290S1400 250 1658 292" fill="none" style="stroke:#ffffff;stroke-width:4;stroke-dasharray:22 20" />
 </g>
 <g data-at="police"><g class="icon" transform="translate(153 4) scale(3.5)" style="stroke-width:1.4"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></g><text x="195" y="130" text-anchor="middle" font-weight="600">Police</text></g>
@@ -119,7 +119,7 @@ list numbers
 note @cap Costs include capital costs ;; @golf A golf course whose fees cover only operating costs has a choice.
 ```
 
-If the money is the county's own, go to question two. Do customers pay for it? If they do, [prop] you're looking at a proprietary fund, and all that's left is to ask who the customers are. [water] If they're the public, it's an enterprise fund. [util] The water utility is one. [motor] If they're the county's other departments, it's an internal service fund. [pool] That's the motor pool, which charges them just enough to recover its costs. [both] What if it's both? Say the county's printing office starts printing for the towns nearby. [in] As long as the county itself is the main customer, it's still an internal service fund. [shift] But if the towns come to buy most of the work, it's an enterprise fund, even if they only pay what it costs. [must] Here's another point the exam tests. When an activity charges the public, a government may use an enterprise fund. When does it have to? When any one of three things is true. [c1] The activity's debt is secured only by its own net revenues. [c2] The law says its fees have to recover its costs. [c3] Or its own pricing policy sets the fees to do that. [cap] And here, costs include capital costs. [golf] So a golf course with fees that cover only its operating costs can go either way.
+If the money is the county's own, go to question two. Do customers pay for it? If they do, [prop] you're looking at a proprietary fund, and all that's left is to ask who the customers are. [water] If they're the public, it's an enterprise fund. [util] The water utility is one. [motor] If they're the county's other departments, it's an internal service fund. [pool] That's the motor pool, which charges them just enough to recover its costs. [both] What if it's both? Say the county's printing office starts printing for the towns nearby. [in] As long as the county itself is the main customer, which the standards call the predominant participant, it's still an internal service fund. [shift] But if the towns come to buy most of the work, it's an enterprise fund, even if they only pay what it costs. [must] Here's another point the exam tests. When an activity charges the public, a government may use an enterprise fund. When does it have to? When any one of three things is true. [c1] The activity's debt is secured only by its own net revenues. [c2] The law says its fees have to recover its costs. [c3] Or its own pricing policy sets the fees to do that. [cap] And here, costs include capital costs. [golf] So a golf course with fees that cover only its operating costs can go either way.
 
 ## Question 3: what is it for? (purpose)
 
@@ -176,8 +176,8 @@ That leaves the cemetery, and it's an easy one to get wrong. [gift] Someone give
 # Name each fund before it appears
 svg h=570
 <g data-at="start+0.4" data-fx="fade">
-<path class="gr" d="M22 282C300 240 540 324 860 290S1400 250 1658 292" fill="none" style="stroke:#ebedf0;stroke-width:44;stroke-linecap:round" />
-<path class="gr" d="M400 15C420 110 385 190 405 280M836 292C856 400 826 460 846 555M1212 15C1196 110 1232 190 1214 268" fill="none" style="stroke:#ebedf0;stroke-width:30;stroke-linecap:round" />
+<path class="gr" d="M22 282C300 240 540 324 860 290S1400 250 1658 292" fill="none" style="stroke:var(--track);stroke-width:44;stroke-linecap:round" />
+<path class="gr" d="M400 15C420 110 385 190 405 280M836 292C856 400 826 460 846 555M1212 15C1196 110 1232 190 1214 268" fill="none" style="stroke:var(--track);stroke-width:30;stroke-linecap:round" />
 <path class="gr" d="M22 282C300 240 540 324 860 290S1400 250 1658 292" fill="none" style="stroke:#ffffff;stroke-width:4;stroke-dasharray:22 20" />
 </g>
 <g><g class="icon" transform="translate(153 4) scale(3.5)" style="stroke-width:1.4"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></g><text class="ax" x="195" y="130" text-anchor="middle">Police</text><g data-at="police" data-hide="1"><text x="195" y="174" text-anchor="middle" font-weight="600">General</text></g></g>

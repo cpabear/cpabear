@@ -45,7 +45,7 @@ table | Asset | Expense
 - @d1 Your own brand | | @d2 Always
 ```
 
-Once you have that idea, you can sort almost anything. [a1] A customer list? If you buy it from somebody, it's an asset. [a2] If you build it yourself, with ads and phone calls, it's an expense. [b1] What about a lawsuit to defend your patent? If you win, the legal costs go into the patent, because now that right is stronger. [b2] If you lose, they're an expense, and you write off the patent too. [c1] The cost of opening a new office is a start-up cost. [c2] That's always an expense, even though it feels like it should last. [d1] And a brand that you built yourself? [d2] It could be the most valuable thing you have, and it still never goes on your books.
+Once you have that idea, you can sort almost anything. [a1] A customer list? If you buy it from somebody, it's an asset. [a2] If you build it yourself, with ads and phone calls, it's an expense. [b1] What about a lawsuit to defend your patent? If you win, the legal costs go into the patent, because they protected a right that still has value. [b2] If you lose, they're an expense, and you write off the patent too. [c1] The cost of opening a new office is a start-up cost. [c2] That's always an expense, even though it feels like it should last. [d1] And a brand that you built yourself? [d2] It could be the most valuable thing you have, and it still never goes on your books.
 
 ## How long will it last? (life)
 

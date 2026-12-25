@@ -107,7 +107,7 @@ Here's the whole statement. [s1] Operating is $490,000, and that's where the sec
 table When the college sells it | Cash from the sale
 - @g1 Nearly immediately | @g3 Like a gift of cash
 - @g2 Later, after keeping it as an investment | @g2b **Investing**
-note @g4 One catch ;; The college put no limits of its own on the sale.
+note @g4 Like cash only if ;; the college put no limits of its own on the sale.
 --- @i0
 # Income on the endowment has a rule, too
 table $30,000 of dividends | Section

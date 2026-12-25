@@ -155,7 +155,7 @@ text @memo **No entry**, just a memo
 note @trap If the par value does not change ;; Move the par of the new shares, as for a large stock dividend.
 ```
 
-And that brings us back to Nvidia. A split isn't a dividend at all. Say that Panda splits its stock 2 for 1. [sh] The 100,000 shares [sh2] become 200,000. [pr] The $5 par [pr2] is cut in half, to $2.50. [tot] Multiply them, [tot2] and common stock is $500,000 before and after. [memo] Not one account changes, so there's no entry. Panda just makes a memo of it. [trap] There's one catch, though. If a company calls it a split, but leaves the par value alone, then total par does go up. That's a split in the form of a dividend. Move the par of the new shares to common stock, the same way as a large stock dividend.
+That leaves the stock split, and it isn't a dividend at all. Say that Panda splits its stock 2 for 1. [sh] The 100,000 shares [sh2] become 200,000. [pr] The $5 par [pr2] is cut in half, to $2.50. [tot] Multiply them, [tot2] and common stock is $500,000 before and after. [memo] Not one account changes, so there's no entry. Panda just makes a memo of it. [trap] There's one catch, though. If a company calls it a split, but leaves the par value alone, then total par does go up. That's a split in the form of a dividend. Move the par of the new shares to common stock, the same way as a large stock dividend.
 
 ## All five, side by side (recap)
 

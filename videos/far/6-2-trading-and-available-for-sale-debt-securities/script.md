@@ -67,21 +67,24 @@ timeline 0..2 pad=240
 - @g span green 0..2 $4,000 gain
 text @c2 Proceeds minus **amortized cost**
 --- @out
-# Then the loss leaves equity
-[left 62]
-journal Sells the bond for $104,000
+# The entry for the sale
+journal Panda sells the bond for $104,000
 - @j1 Dr Cash | 104,000
 - @j2 Cr Investment in AFS securities | 90,000
 - @j3 Cr Unrealized loss on AFS (OCI) | 10,000
 - @j4 Cr Gain on sale of investments | 4,000
-[right]
+--- @room
+# The loss leaves equity
+[left 52]
 tacct AOCI
 - @t1 left Year 1 | 10,000
 - @t2 right Sale | 10,000
 - @t3 right (total) Balance | 0
+[right]
+text @t3 This is called a // **reclassification adjustment**
 ```
 
-Now make it available for sale instead. Panda might hold this bond for years, so today's price may never be the price it gets. The balance sheet still shows what the bond is worth, $90,000. [dr] But the loss goes to other comprehensive income, or OCI, [cr] and net income shows nothing. [oci] OCI is this year's change. [aoci] And it adds up in a line in equity called accumulated other comprehensive income, or AOCI. Think of that as a waiting room. The loss sits there until Panda sells. [sale] And in Year 2, it does, for $104,000. This time, the gain in net income does count from cost. Year 1's loss was never in net income, so nothing has been counted yet. [c2] The gain is the proceeds, minus amortized cost. Panda paid the full face amount, so its amortized cost is just the $100,000, [g] and the gain is $4,000. [out] Here's the entry. [j1] Debit cash. [j2] Take the bond off the books, at the $90,000 where it's been sitting. [j3] Then empty the waiting room. [t1] The $10,000 loss went into AOCI in Year 1, [t2] so now it comes out. [t3] That's called a reclassification adjustment. [j4] And the $4,000 gain goes in net income.
+Now make it available for sale instead. Panda might hold this bond for years, so today's price may never be the price it gets. The balance sheet still shows what the bond is worth, $90,000. [dr] But the loss goes to other comprehensive income, or OCI, [cr] and net income shows nothing. [oci] OCI is this year's change. [aoci] And it adds up in a line in equity called accumulated other comprehensive income, or AOCI. Think of that as a waiting room. The loss sits there until Panda sells. [sale] And in Year 2, it does, for $104,000. This time, the gain in net income does count from cost. Year 1's loss was never in net income, so nothing has been counted yet. [c2] The gain is the proceeds, minus amortized cost. Panda paid the full face amount, so its amortized cost is just the $100,000, [g] and the gain is $4,000. [out] Here's the entry. [j1] Debit cash. [j2] Take the bond off the books, at the $90,000 where it's been sitting. [j3] Then take the $10,000 loss out of the waiting room. [j4] And the $4,000 gain goes in net income. [room] Look at what that did to AOCI. [t1] The loss went in at the end of Year 1, [t2] and now it comes back out, [t3] so nothing's left. That's called a reclassification adjustment.
 
 ## The same total (total)
 

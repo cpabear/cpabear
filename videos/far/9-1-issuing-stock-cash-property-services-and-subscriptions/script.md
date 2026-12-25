@@ -12,7 +12,6 @@ links: Stockholders' Equity: the chapter, practice questions, and simulations
 [left 46]
 doc Stock certificate ;; Bear Co.
 - @cert Common stock | 1 share
-- @cert+0.8 Price paid | $20
 - @par (hl@par) Par value | $5
 [right]
 big @q Which number goes in the books?
@@ -94,7 +93,7 @@ cards
 - @b :building: What Bear gets ;; An appraiser says // it is worth $140,000
 - @s :trending-up: What Bear gives ;; The stock trades // at $30 a share
 eq @fv 5,000 × $30 | @tot **= $150,000**
-note @why Use the fair value that is easier to determine ;; A price in an active market beats an appraiser's opinion.
+note @why Use the fair value that is more readily determinable ;; A price in an active market beats an appraiser's opinion.
 --- @again
 # Then the same split as before
 stack max=150 The building, at $150,000
@@ -106,7 +105,7 @@ journal Issues 5,000 shares for a building
 - @ap Cr APIC | 125,000
 ```
 
-Now take the cash away. Bear wants a building, and it pays with 5,000 shares of its stock. What does it put in the books? [b] An appraiser says that the building is worth $140,000. [s] But Bear's stock trades every day, and right now, it's at $30. [fv] 5,000 shares, at $30 each, [tot] is $150,000. So we have two answers. Which one wins? [why] The rule is to use the fair value of what you give, or of what you get, whichever is easier to determine. An appraisal is one person's opinion. A price in an active market is what people really pay. So here, the stock wins. If Bear's stock didn't trade anywhere, you'd turn to the appraisal. [again] Debit the building for $150,000, and split the credit the way you always do. [cs] $5 of par, on 5,000 shares, is $25,000. [ap] And the other $125,000 is APIC.
+Now take the cash away. Bear wants a building, and it pays with 5,000 shares of its stock. What does it put in the books? [b] An appraiser says that the building is worth $140,000. [s] But Bear's stock trades every day, and right now, it's at $30. [fv] 5,000 shares, at $30 each, [tot] is $150,000. So we have two answers. Which one wins? [why] The rule for property is to use the fair value of what you give, or of what you get, whichever is more readily determinable. That just means easier to find. An appraisal is one person's opinion. A price in an active market is what people really pay. So here, the stock wins. If Bear's stock didn't trade anywhere, you'd turn to the appraisal. [again] Debit the building for $150,000, and split the credit the way you always do. [cs] $5 of par, on 5,000 shares, is $25,000. [ap] And the other $125,000 is APIC.
 
 ## Stock for a lawyer's time (services)
 
@@ -125,7 +124,7 @@ journal Pays in stock
 note @rule When someone who is not an employee is paid in stock ;; Use the fair value of the shares on the grant date, not the bill.
 ```
 
-Next, Bear needs to pay its lawyer. [bill] The bill is $14,000, and the lawyer agrees to take 500 shares instead. At $30 each, those shares are worth $15,000. So here are two numbers again, but this time, you don't have to choose. [rule] When someone who isn't an employee gets paid in stock, use the fair value of the shares on the grant date. [dr] So the legal expense is $15,000, and not the $14,000 on the bill. [cs] The par on 500 shares is $2,500, [ap] and the rest is APIC.
+Next, Bear needs to pay its lawyer. [bill] The bill is $14,000, and the lawyer agrees to take 500 shares instead. At $30 each, those shares are worth $15,000. So here are two numbers again, but this time, you don't get to choose. [rule] Paying for work with stock is a share-based payment, and that has its own rule. When someone who isn't an employee gets paid in stock, use the fair value of the shares on the grant date. [dr] So the legal expense is $15,000, and not the $14,000 on the bill. [cs] The par on 500 shares is $2,500, [ap] and the rest is APIC.
 
 ## Stock for a promise (promise)
 
@@ -150,7 +149,7 @@ table Part of equity | Signs | Pays half | Pays the rest
 note @exc The rare exception ;; An asset, if there is substantial evidence that it will be paid soon
 ```
 
-Last, what if all that Bear gets is a promise? An investor signs a contract to buy 2,000 shares at $30, and pay in installments. It's called a stock subscription. [sign] On the day it signs, no money changes hands. [half] Later, the investor pays half, [rest] and then the other half. Only then does Bear issue the shares. [dr] On day one, debit subscriptions receivable for the full $60,000. [cs] The par goes to common stock subscribed. That account holds the place until the shares are issued. [ap] And APIC gets its $50,000 right away. [trap] Now, here's the trap. That receivable looks like an asset, but it generally isn't one. It's subtracted from equity. [one] So on day one, you add $10,000 and $50,000, [less] and you take off $60,000. [zero] That's zero. It should be, because Bear hasn't collected anything yet. [two] When half the money comes in, the receivable drops to $30,000, so equity is up by $30,000. [three] And when the rest comes in, the receivable is gone. The $10,000 moves over to common stock, and equity is up by the full $60,000. [exc] There's one exception. If there's substantial evidence that the investor will pay within a reasonably short time, it can be an asset. But public companies generally don't get that choice.
+Last, what if all that Bear gets is a promise? An investor signs a contract to buy 2,000 shares at $30, and pay in installments. It's called a stock subscription. [sign] On the day of the signing, no money changes hands. [half] Later, the investor pays half, [rest] and then the other half. Only then does Bear issue the shares. [dr] On day one, debit subscriptions receivable for the full $60,000. [cs] The par goes to common stock subscribed. That account holds the place until the shares are issued. [ap] And APIC gets its $50,000 right away. [trap] Now, here's the trap. That receivable looks like an asset, but it generally isn't one. It's subtracted from equity. [one] So on day one, you add $10,000 and $50,000, [less] and you take off $60,000. [zero] That's zero. It should be, because Bear hasn't collected anything yet. [two] When half the money comes in, the receivable drops to $30,000, so equity is up by $30,000. [three] And when the rest comes in, the receivable is gone. The $10,000 moves over to common stock, and equity is up by the full $60,000. [exc] There's one exception. If there's substantial evidence that the investor will pay within a reasonably short time, it can be an asset. But public companies generally don't get that choice.
 
 ## What came in, and what to record (recap)
 

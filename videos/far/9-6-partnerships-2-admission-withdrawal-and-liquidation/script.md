@@ -116,7 +116,7 @@ table Capital after Cub pays $100,000 for 20% | Bonus | Goodwill
 note @low If Cub paid less than the share is worth ;; Start from the old partners' side: $300,000 ÷ 75% = $400,000.
 ```
 
-There's a second method. Go back to Cub paying $100,000 for 20%. [i] If 20% is worth $100,000, [i2] then the whole partnership must be worth $500,000. [rec] But the books only show $400,000. [gw] The missing $100,000 is goodwill, and it belongs to the old partners, because they built it. [cmp] Compare the two. [g] The goodwill goes 60% to Grizzly, [p] and 40% to Panda. [c] And now Cub's capital is just what Cub paid. [tt] The bonus method only moves capital around, while the goodwill method adds an asset. [low] And if Cub pays less than the share is worth, start from the old partners' side. If Cub gets 25%, their $300,000 is the other 75%, so the whole thing is worth $400,000. On the exam, use the method that the question names.
+There's a second method. Go back to Cub paying $100,000 for 20%. [i] If 20% is worth $100,000, [i2] then the whole partnership must be worth $500,000. [rec] But the books only show $400,000. [gw] The missing $100,000 is goodwill, and it belongs to the old partners, because they built it. [cmp] Compare the two. [g] The goodwill goes 60% to Grizzly, [p] and 40% to Panda. [c] And now Cub's capital is just what Cub paid. [tt] The bonus method only moves capital around, while the goodwill method adds an asset. [low] And if Cub pays less than the share is worth, start from the old partners' side. If Cub gets 25%, their $300,000 is the other 75%, so the whole thing is worth $400,000. This time, the goodwill goes to Cub. On the exam, use the method that the question names.
 
 ## Update the old values first (revalue)
 

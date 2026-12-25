@@ -97,7 +97,7 @@ buckets
   - @s2a **It has to be an asset** ;; It lasts five years, not one
 ```
 
-There's a shortcut, too. If the asset would last one year or less, you're allowed to expense the cost right away. It's a practical expedient, and it saves a lot of work for small, short contracts. [s1] So a $900 commission on a 12-month contract, with no renewal expected, [s1a] can go straight to expense. But be careful with what you measure. [s2] Take the same contract, where the customer should renew four times, with no commission on the renewals. The contract is still 12 months, but the asset would last for five years, [s2a] so you can't use the shortcut. It's the life of the asset that counts, not the length of the contract.
+There's a shortcut, too. If the asset would last one year or less, you're allowed to expense the cost of winning the contract right away. It's a practical expedient, and it saves a lot of work for small, short contracts. [s1] So a $900 commission on a 12-month contract, with no renewal expected, [s1a] can go straight to expense. But be careful with what you measure. [s2] Take the same contract, where the customer should renew four times, with no commission on the renewals. The contract is still 12 months, but the asset would last for five years, [s2a] so you can't use the shortcut. It's the life of the asset that counts, not the length of the contract.
 
 ## When the asset is too big (impair)
 

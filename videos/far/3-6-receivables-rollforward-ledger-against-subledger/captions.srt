@@ -1,0 +1,556 @@
+1
+00:00:00,600 --> 00:00:05,266
+On December 31, Polar Co.
+checks what its customers owe.
+
+2
+00:00:05,266 --> 00:00:09,426
+The general ledger says $118,000.
+
+3
+00:00:09,426 --> 00:00:13,546
+The customer records say $117,000.
+
+4
+00:00:13,546 --> 00:00:16,186
+They're only $1,000 apart.
+
+5
+00:00:16,186 --> 00:00:20,946
+So somebody on the staff says to
+write off the $1,000, and go home.
+
+6
+00:00:20,946 --> 00:00:23,373
+But both numbers are wrong.
+
+7
+00:00:23,373 --> 00:00:29,666
+There are three mistakes in here, and
+customers really owe Polar $120,000.
+
+8
+00:00:29,666 --> 00:00:33,877
+In this video, you'll learn to build
+the number that both records should
+
+9
+00:00:33,877 --> 00:00:38,372
+show, find out why they don't, and
+decide which mistakes need an entry.
+
+10
+00:00:39,072 --> 00:00:42,184
+First, why are there two records?
+
+11
+00:00:42,184 --> 00:00:46,384
+The general ledger keeps one number
+for all of accounts receivable.
+
+12
+00:00:46,384 --> 00:00:48,664
+It's called the control account.
+
+13
+00:00:48,664 --> 00:00:52,976
+The subledger keeps the detail,
+one balance for each customer,
+
+14
+00:00:52,976 --> 00:00:54,904
+so Polar knows who to call.
+
+15
+00:00:54,904 --> 00:00:58,424
+Add up the customers, and you should
+get the number in the ledger.
+
+16
+00:00:58,424 --> 00:01:02,344
+Every sale and every payment
+is supposed to reach both.
+
+17
+00:01:02,344 --> 00:01:06,207
+When the totals don't match,
+something reached only one of them,
+
+18
+00:01:06,207 --> 00:01:08,331
+or reached one of them wrong.
+
+19
+00:01:09,031 --> 00:01:11,271
+So which record is right?
+
+20
+00:01:11,271 --> 00:01:15,911
+To find out, build a third
+number, called a rollforward.
+
+21
+00:01:15,911 --> 00:01:19,667
+Take the balance at the start
+of the year, add what went up,
+
+22
+00:01:19,667 --> 00:01:21,671
+and subtract what went down.
+
+23
+00:01:21,671 --> 00:01:24,711
+The trick is where each line comes from.
+
+24
+00:01:24,711 --> 00:01:28,151
+The beginning balance comes
+from last year's statements.
+
+25
+00:01:28,151 --> 00:01:30,911
+Credit sales come from the sales journal,
+
+26
+00:01:30,911 --> 00:01:33,191
+collections from the
+cash receipts journal,
+
+27
+00:01:33,191 --> 00:01:35,591
+credit memos from their own register,
+
+28
+00:01:35,591 --> 00:01:38,151
+and write-offs from the approved list.
+
+29
+00:01:38,151 --> 00:01:39,976
+None of it comes from the ledger,
+
+30
+00:01:39,976 --> 00:01:42,471
+because the ledger is what you're testing.
+
+31
+00:01:42,471 --> 00:01:44,951
+And don't solve for a missing line.
+
+32
+00:01:44,951 --> 00:01:48,551
+A line that you made up
+to fit will always fit.
+
+33
+00:01:48,551 --> 00:01:51,111
+Be careful with the cash receipts journal.
+
+34
+00:01:51,111 --> 00:01:54,791
+It shows $230,000 for the year.
+
+35
+00:01:54,791 --> 00:01:59,551
+But $20,000 of that was cash sales,
+which were never receivables,
+
+36
+00:01:59,551 --> 00:02:02,951
+and $5,000 came from selling an old van.
+
+37
+00:02:02,951 --> 00:02:06,933
+Only $205,000 was collected on account.
+
+38
+00:02:07,633 --> 00:02:08,833
+Now put it together.
+
+39
+00:02:08,833 --> 00:02:14,033
+Polar started the year with
+$100,000 of receivables.
+
+40
+00:02:14,033 --> 00:02:17,713
+It sold $240,000 on credit.
+
+41
+00:02:17,713 --> 00:02:21,486
+It put back $2,000 of accounts
+that it had written off,
+
+42
+00:02:21,486 --> 00:02:24,193
+because those customers paid after all.
+
+43
+00:02:24,193 --> 00:02:30,513
+It collected $205,000, gave
+credits of $14,000 for returns,
+
+44
+00:02:30,513 --> 00:02:32,993
+and wrote off $8,000.
+
+45
+00:02:32,993 --> 00:02:36,513
+That leaves $115,000.
+
+46
+00:02:36,513 --> 00:02:39,858
+So the ledger looks $3,000 too high,
+
+47
+00:02:39,858 --> 00:02:43,713
+and the subledger looks $2,000 too high.
+
+48
+00:02:43,713 --> 00:02:45,397
+Now you know what you're looking for.
+
+49
+00:02:46,097 --> 00:02:50,779
+Work on each side by itself, the way
+you do in a bank reconciliation.
+
+50
+00:02:50,939 --> 00:02:55,599
+Polar's register shows a $3,000 credit
+memo that reached the customer's
+
+51
+00:02:55,599 --> 00:02:58,459
+account, but never reached the ledger.
+
+52
+00:02:58,619 --> 00:03:03,339
+Take it out, and the
+ledger is at $115,000.
+
+53
+00:03:03,339 --> 00:03:08,219
+In the subledger, one $2,000
+invoice was typed in twice.
+
+54
+00:03:08,219 --> 00:03:12,619
+Take one out, and that's $115,000, too.
+
+55
+00:03:12,619 --> 00:03:14,779
+Look at what almost happened.
+
+56
+00:03:14,779 --> 00:03:17,685
+The two records were $1,000 apart,
+
+57
+00:03:17,685 --> 00:03:21,499
+but there were $5,000
+of mistakes behind it.
+
+58
+00:03:21,499 --> 00:03:24,539
+Now, which of them needs a journal entry?
+
+59
+00:03:24,539 --> 00:03:26,779
+Only the one that's wrong in the ledger.
+
+60
+00:03:26,779 --> 00:03:28,939
+Debit sales returns and allowances,
+
+61
+00:03:28,939 --> 00:03:32,859
+and credit accounts
+receivable, for $3,000.
+
+62
+00:03:32,859 --> 00:03:37,419
+The other invoice is only wrong in
+the subledger, so you fix it there.
+
+63
+00:03:37,419 --> 00:03:41,106
+If you made an entry for it, you'd
+break a number that was right.
+
+64
+00:03:41,806 --> 00:03:47,966
+So both records say $115,000,
+and the rollforward does, too.
+
+65
+00:03:47,966 --> 00:03:49,166
+Are we done?
+
+66
+00:03:49,166 --> 00:03:50,286
+Not yet.
+
+67
+00:03:50,446 --> 00:03:54,686
+Three records can agree, and
+all be missing the same thing.
+
+68
+00:03:54,846 --> 00:04:00,496
+Polar's shipping log shows an order
+for $5,000 that left on December 31,
+
+69
+00:04:00,496 --> 00:04:02,366
+FOB shipping point.
+
+70
+00:04:02,526 --> 00:04:05,566
+That means it was sold the moment it left.
+
+71
+00:04:05,566 --> 00:04:10,333
+But the invoice wasn't typed until
+January 4, so the sales journal,
+
+72
+00:04:10,333 --> 00:04:14,606
+the ledger, and the subledger
+all put it in the next year.
+
+73
+00:04:14,766 --> 00:04:17,966
+You'd never find it by comparing
+the books with each other.
+
+74
+00:04:17,966 --> 00:04:21,566
+You need something from outside
+them, like the shipping log.
+
+75
+00:04:21,726 --> 00:04:30,526
+So the $115,000 is $5,000 short,
+and the right balance is $120,000.
+
+76
+00:04:30,526 --> 00:04:33,086
+Record the receivable, and the sale.
+
+77
+00:04:33,086 --> 00:04:37,006
+And because the goods are gone,
+record their $3,000 cost,
+
+78
+00:04:37,006 --> 00:04:39,074
+and take them out of inventory.
+
+79
+00:04:39,774 --> 00:04:42,413
+A few more things belong in a rollforward.
+
+80
+00:04:42,573 --> 00:04:45,140
+If a customer signs a
+note for what it owes,
+
+81
+00:04:45,140 --> 00:04:49,133
+the balance moves from accounts
+receivable to notes receivable.
+
+82
+00:04:49,293 --> 00:04:53,213
+No cash came in, but accounts
+receivable went down.
+
+83
+00:04:53,453 --> 00:04:56,820
+If Polar factors some accounts,
+and it counts as a sale,
+
+84
+00:04:56,820 --> 00:05:01,613
+they come out at their full face amount,
+not at the cash it got for them.
+
+85
+00:05:01,613 --> 00:05:06,493
+But if it only pledges them, they're
+still Polar's, so they stay.
+
+86
+00:05:06,493 --> 00:05:10,173
+And once the balance is fixed,
+go back to the allowance.
+
+87
+00:05:10,173 --> 00:05:14,067
+The aging schedule comes from
+the subledger, mistakes and all,
+
+88
+00:05:14,067 --> 00:05:15,457
+so run it again.
+
+89
+00:05:16,157 --> 00:05:17,824
+Here it is on one screen.
+
+90
+00:05:17,824 --> 00:05:22,624
+When two records don't match,
+ask whose mistake it is.
+
+91
+00:05:22,624 --> 00:05:25,344
+If the ledger is wrong, make an entry.
+
+92
+00:05:25,344 --> 00:05:29,024
+If only the subledger
+is wrong, fix it there.
+
+93
+00:05:29,024 --> 00:05:32,290
+If something is missing from
+both, it needs an entry,
+
+94
+00:05:32,290 --> 00:05:34,064
+and it goes into both.
+
+95
+00:05:34,224 --> 00:05:36,784
+If the two reports are
+for different dates,
+
+96
+00:05:36,784 --> 00:05:39,104
+just run them again for the same one.
+
+97
+00:05:39,104 --> 00:05:42,544
+And if you can't explain
+it yet, keep looking.
+
+98
+00:05:42,544 --> 00:05:45,033
+Don't make up an entry to close the gap.
+
+99
+00:05:45,733 --> 00:05:47,893
+Now you try one from the book.
+
+100
+00:05:47,893 --> 00:05:52,453
+Panda has a ledger, a
+subledger, and three mistakes.
+
+101
+00:05:52,453 --> 00:05:57,093
+For each one, decide which side
+it's on before you touch a number.
+
+102
+00:05:57,253 --> 00:05:59,680
+Stop the video here, and work it out.
+
+103
+00:06:08,380 --> 00:06:10,380
+Do one side at a time.
+
+104
+00:06:10,540 --> 00:06:14,460
+The ledger starts at $87,600.
+
+105
+00:06:14,460 --> 00:06:19,044
+A customer paid $2,100, and the
+ledger put it in sales revenue,
+
+106
+00:06:19,044 --> 00:06:22,380
+so the receivable is still sitting there.
+
+107
+00:06:22,380 --> 00:06:23,500
+Take it out.
+
+108
+00:06:23,500 --> 00:06:27,260
+The $1,500 credit memo
+never got to the ledger.
+
+109
+00:06:27,260 --> 00:06:28,700
+Take that out, too.
+
+110
+00:06:28,700 --> 00:06:31,180
+That's $84,000.
+
+111
+00:06:31,180 --> 00:06:36,300
+Now check it against the
+subledger, at $84,900.
+
+112
+00:06:36,300 --> 00:06:40,500
+One invoice is in there
+twice, so take out $900,
+
+113
+00:06:40,500 --> 00:06:43,100
+and you're at $84,000 again.
+
+114
+00:06:43,660 --> 00:06:45,580
+Now the wrong answers.
+
+115
+00:06:45,580 --> 00:06:52,140
+$83,100 takes the $900 out of the
+ledger, where the invoice was right.
+
+116
+00:06:52,140 --> 00:06:57,580
+$84,900 trusts the subledger,
+duplicate and all.
+
+117
+00:06:57,580 --> 00:07:02,062
+And $85,500 takes the credit
+memo back from the customer,
+
+118
+00:07:02,062 --> 00:07:04,540
+so that the two records agree.
+
+119
+00:07:04,540 --> 00:07:07,197
+They would, and both would be wrong.
+
+120
+00:07:07,897 --> 00:07:12,457
+That's the receivables rollforward,
+and that's the end of this unit.
+
+121
+00:07:12,457 --> 00:07:17,737
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+122
+00:07:17,737 --> 00:07:20,351
+In the next video, we'll
+start on inventory,
+
+123
+00:07:20,351 --> 00:07:22,857
+with goods that are still on the truck.
+
+124
+00:07:22,857 --> 00:07:23,880
+See you there.

@@ -16,7 +16,7 @@ table This year | Cash to Panda | Panda's income
 big @q Which one is income?
 ```
 
-Panda Industries owns 30% of Sloth Security. This year, two things happen. [a] Sloth earns $200,000, and Panda gets no cash from it at all. [b] Then Sloth pays a dividend, and Panda gets a check for $15,000. [q] So which one is Panda's income? It feels like it should be the check. But it's the other one. [ai] Panda reports $60,000 for the year it got nothing, [bi] and nothing for the check. [title] That's the equity method. In this video, we'll follow one account, Panda's investment in Sloth, and you'll see everything that makes it go up or down.
+Panda Industries owns 30% of Sloth Security. This year, two things happen. [a] Sloth earns $200,000, and Panda gets no cash from it at all. [b] Then Sloth pays a dividend, and Panda gets a check for $15,000. [q] So which one is Panda's income? It feels like it should be the check. But it's the other one. [ai] Panda reports $60,000 of income when it gets no cash, [bi] and nothing when it gets the check. [title] That's the equity method. In this video, we'll follow one account, Panda's investment in Sloth, and you'll see everything that makes it go up or down.
 
 ## Think of a savings account (idea)
 
@@ -56,7 +56,7 @@ list
 - @di Any dividend income
 ```
 
-Here are the two entries. Sloth earns $200,000, and 30% of that is $60,000. [a1] Debit the investment, [a2] and credit equity in earnings, which is income. When Sloth pays $50,000 of dividends, Panda's share is $15,000. [b1] Debit cash, [b2] and credit the investment. No income. [acct] Now put them in the account. [cost] Panda paid $600,000 for its stock. [up] Add its share of the earnings, [down] take off its share of the dividends, [bal] and the balance is $645,000. [no] Look at what's missing. [fv] There's no stock price. Sloth's shares can go up or down, and this account doesn't care. [di] And there's no dividend income. If a question mentions a dividend, it's usually there to see if you'll add it to income.
+Here are the two entries. Sloth earns $200,000, and 30% of that is $60,000. [a1] Debit the investment, [a2] and credit equity in earnings, which is income. When Sloth pays $50,000 of dividends, Panda's share is $15,000. [b1] Debit cash, [b2] and credit the investment. No income. [acct] Now put them in the account. [cost] Panda paid $600,000 for its stock. [up] Add its share of the earnings, [down] take off its share of the dividends, [bal] and the balance is $645,000. [no] Look at what's missing. [fv] There's no stock price. Sloth's shares can go up or down, and this account doesn't care. [di] And there's no dividend income. If a question mentions a dividend, it may be there to see if you'll add it to income.
 
 ## What Panda paid for (excess)
 
@@ -102,7 +102,7 @@ table Paid extra for | It reduces Panda's income
 note @other Goodwill is not tested by itself ;; Panda checks the whole investment for a drop that is not temporary.
 ```
 
-[w1] The building has ten years left, so that extra $60,000 has to wear out over ten years. [w2] Divide it, [w3] and you get $6,000 a year. Sloth won't record that. Its own depreciation is based on its own books. So Panda has to do it, and it takes the $6,000 off its share of the earnings. [t1] In the account, [t2] that's one more credit, [t3] and the balance is $639,000. [inc] In income, the $60,000 share [inc2] drops by $6,000, [inc3] to $54,000. [trap] The usual mistake is to divide the full $200,000 by ten. Panda only paid for 30% of it. [which] Not everything in the price wears out. [x1] A building or equipment does, over its remaining life. [x2] Inventory does all at once, when it's sold, and that's usually in the first year. [x3] Land doesn't wear out, [x4] and Panda doesn't amortize the goodwill either. [other] It doesn't even test that goodwill by itself. It checks the whole investment, for a drop in value that isn't temporary.
+[w1] The building has ten years left, so that extra $60,000 has to wear out over ten years. [w2] Divide it, [w3] and you get $6,000 a year. Sloth won't record that. Its own depreciation is based on its own books. So Panda has to do it, and it takes the $6,000 off its share of the earnings. [t1] In the account, [t2] that's one more credit, [t3] and the balance is $639,000. [inc] In income, the $60,000 share [inc2] drops by $6,000, [inc3] to $54,000. [trap] The usual mistake is to divide the full $200,000 by ten. Panda only paid for 30% of it. [which] Not everything in the price wears out. [x1] A building or equipment does, over its remaining life. [x2] The extra cost of inventory is expensed when Sloth sells it, usually in the first year. [x3] Land doesn't wear out, [x4] and Panda doesn't amortize the goodwill either. [other] It doesn't even test that goodwill by itself. It checks the whole investment, for a drop in value that isn't temporary.
 
 ## Losses (loss)
 
@@ -133,7 +133,7 @@ Three more things come up on the exam, and they're all quick. [m1] First, prefer
 
 ```screen
 # When the stake grows, only the future changes
-timeline 0..10 pad=200
+timeline 0..10 pad=280
 - @g0 0 15% ;; Shares at fair value, // $300,000
 - @g1 5 25% ;; Pays $200,000 for // another 10%
 - @g0 span gray 0..5 Fair value
@@ -193,4 +193,4 @@ answers
 
 ## Where to go next (outro)
 
-That's the last stop on our map of investments. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where somebody has drafted this account, and you find the mistakes. [next] In the next video, we'll move on to things you can own but can't touch, like patents and trademarks. [date] See you there.
+That's the equity method, and it leaves one stop on our map: control. That one gets its own videos, later in the series. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where somebody has drafted this account, and you find the mistakes. [next] In the next video, we'll move on to things you can own but can't touch, like patents and trademarks. [date] See you there.

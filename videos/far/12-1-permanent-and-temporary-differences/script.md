@@ -3,7 +3,7 @@ number: 12.1
 title: Permanent and // temporary differences
 subtitle: Why the books and the tax return disagree
 bear: reg
-links: Accounting for Income Taxes: the chapter, practice questions, and simulations
+links: Accounting for Income Taxes, with practice questions and simulations
 ---
 
 ## Two expenses that look the same (hook)
@@ -74,7 +74,7 @@ table With only the two permanent differences |
 - @p2 Municipal interest and the fine | (10,000)
 - @p3 (total) Income that is ever taxed | $190,000
 - @p4 Tax, at 21% | $39,900
-eq @e1 $39,900 ÷ $200,000 | @e2 **= about 20%** | @eff the effective tax rate
+eq @e1 $39,900 ÷ $200,000 | @e2 **= about 20%** | @eff (the effective tax rate)
 ```
 
 Take the permanent ones first. Suppose that those two were all Grizzly had. [p1] It has $200,000 of book income, [p2] but the net $10,000 is never going to be taxed. [p3] So the tax is on $190,000. [p4] At 21%, that's $39,900. [e1] Now compare that with the income that people see in the income statement. [e2] It's about 20%, and not 21%. [eff] That's called the effective tax rate, and permanent differences are what move it. If a question asks why a company's rate isn't the rate in the law, look for something permanent.

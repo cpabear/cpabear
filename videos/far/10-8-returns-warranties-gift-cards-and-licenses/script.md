@@ -71,7 +71,7 @@ list numbers
 - @x9 It does more than fix defects
 ```
 
-Next, warranties. [w1] Every speaker comes with a one-year warranty. If it breaks, Polar fixes it. That only promises that the customer gets what they paid for, a speaker that works. [w2] It's not a second promise, so all of the $200 is still revenue today. [w4] What Polar records is the expected cost of the repairs, as a liability on the day of the sale. That's an assurance-type warranty. [x1] Polar also sells an extended warranty for $48. It lasts two years, and it covers you even if you drop the speaker. That goes beyond a speaker that works. [x3] It's a service, and it's a performance obligation of its own. [x4] The revenue comes over the two years. [x5] If 50 customers buy one, that's $2,400, or $100 a month. [x6] And if the question doesn't tell you which kind it is? A warranty is more likely to be a service [x7] if the law doesn't require it, [x8] if it lasts a long time, [x9] or if it does more than fix defects.
+Next, warranties. [w1] Every speaker comes with a one-year warranty. If it breaks, Polar fixes it. That only promises that the customer gets what they paid for, a speaker that works. [w2] It's not a second promise, so all of the $200 is still revenue today. [w4] What Polar records is the expected cost of the repairs, as a liability on the day of the sale. That's an assurance-type warranty. [x1] Polar also sells an extended warranty for $48. It lasts two years, and it covers you even if you drop the speaker. That goes beyond a speaker that works. [x3] It's a service-type warranty, and it's a performance obligation of its own. [x4] The revenue comes over the two years. [x5] If 50 customers buy one, that's $2,400, or $100 a month. [x6] And if the question doesn't tell you which kind it is? A warranty is more likely to be a service [x7] if the law doesn't require it, [x8] if it lasts a long time, [x9] or if it does more than fix defects.
 
 ## Points for next time (points)
 
@@ -87,7 +87,7 @@ buckets
 small @mr **A material right:** something the customer could not get without buying first
 ```
 
-Polar also gives points. [p1] A customer pays $400 for speakers, [p2] and gets points that are worth $100 on the next order. [mr] Nobody gets those points without buying first, so they're a material right. That makes them a second promise, and it needs a share of the $400. [p3] Out of $500 of standalone value, [p1g] the speakers get 80%, or $320, [p1h] and that's revenue today. [p2g] The points get $80, [p2h] and that waits until the customer uses them, or they expire. If everybody gets the same discount anyway, it isn't a second promise, and there's nothing to defer.
+Polar also gives points. [p1] A customer pays $400 for speakers, [p2] and gets points for the next order. After allowing for points that never get used, they're worth $100. [mr] Nobody gets those points without buying first, so they're a material right. That makes them a second promise, and it needs a share of the $400. [p3] Out of $500 of standalone value, [p1g] the speakers get 80%, or $320, [p1h] and that's revenue today. [p2g] The points get $80, [p2h] and that waits until the customer uses them, or they expire. If everybody gets the same discount anyway, it isn't a second promise, and there's nothing to defer.
 
 ## The money on the card (cards)
 
@@ -151,7 +151,7 @@ Here it is on one screen. [r1] With returns, [r1b] record only what you expect t
 
 ## Your turn (question)
 
-Now you try one from the book. Grizzly Inc. sells merchandise, and some of it will come back. It gives you the cost, too. Decide if you need it. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Grizzly Inc. sells merchandise, and some of it will come back. The question gives you the cost, too. Decide if you need it. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
