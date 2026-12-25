@@ -96,7 +96,7 @@ stack @i1 max=14100 ISO: $10,500
 text @save She saves $3,600, but ==@ded+1 Kodiak loses its deduction==
 ```
 
-Now put a tax on each path. Say that Dana's wages are taxed at 24%, and her long-term gains at 15%. [n1] With the {NQSO|N Q S O}, the $40,000 of wages costs her $9,600, and she owes it for 2026. [n2] A year later, the $30,000 gain costs her $4,500. That's $14,100 altogether. [i1] With the {ISO|I S O}, it's 15% of the whole $70,000, and that's $10,500. [save] So she saves $3,600, and she doesn't pay anything until she has the money from the sale. And that's before payroll tax on the wages. So why doesn't every company do it this way? Look at it from Kodiak's side. [ded] It had a $40,000 deduction on the first path, and it has none on this one.
+Now put a tax on each path. Say that Dana's wages are taxed at 24%, and her long-term gains at 15%. [n1] With the {NQSO|N Q S O}, the $40,000 of wages costs her $9,600, and she owes it for 2026. [n2] A year later, the $30,000 gain costs her $4,500. That's $14,100 altogether. [i1] With the {ISO|I S O}, it's 15% of the whole $70,000, and that's $10,500. [save] So she saves $3,600. And unless the alternative minimum tax gets in the way, she doesn't pay anything until she has the money from the sale. And that's before payroll tax on the wages. So why doesn't every company do it this way? Look at it from Kodiak's side. [ded] It had a $40,000 deduction on the first path, and it has none on this one.
 
 ## Two clocks (clocks)
 

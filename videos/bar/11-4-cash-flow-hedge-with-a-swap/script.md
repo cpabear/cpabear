@@ -9,12 +9,13 @@ bear: hourglass
 
 ```screen
 # The contracts ended, but the cost did not
-[left 46]
+[left 44]
 image fueling 4:3 ;; An airport worker in a yellow vest fueling a parked plane, checking the meter on the hose
 [right]
-table Southwest, June 30, 2025
+cap Southwest Airlines, June 30, 2025
+table
 - @a Fuel hedges | Ended
-- @b Still in AOCI | About $209 million
+- @b In AOCI | About $209 million
 - @c To fuel expense | Through 2027
 ```
 

@@ -13,10 +13,11 @@ question: MCQ-BAR-01043
 [left 50]
 image budget-office 4:3 ;; A city budget director at a tall office window, a thick annual report open in both hands, with bridges and rooftops outside
 [right]
-table New York City, June 30, 2025 | Billions
-- @a Fund balances | $5.9
-- @b Net position | -$196.1
-- (total) @c Apart by about | $202
+cap New York City, June 30, 2025
+table
+- @a Fund balances | $5.9 billion
+- @b Net position | -$196.1 billion
+- (total) @c Apart by about | $202 billion
 ```
 
 New York City's annual report for June 30, 2025, has two numbers in it that don't seem to belong together. [a] The city's governmental funds had fund balances of $5.9 billion. [b] And its governmental activities had a net position of negative $196.1 billion. It's the same city, on the same day, in the same report. [c] The two are about $202 billion apart, and nobody made a mistake. In fact, the report has a page that explains every dollar of it. [title] In this video, we'll build that page for a smaller place, one bar at a time.
@@ -25,7 +26,6 @@ New York City's annual report for June 30, 2025, has two numbers in it that don'
 
 ```screen
 # Fund balance is only what can be spent soon
-[left 50]
 buckets
 - @f In the funds
   - @f1 Cash
@@ -35,7 +35,6 @@ buckets
   - @g1 Buildings and roads
   - @g2 Bonds
   - @g3 Promises to workers
-[full]
 note @r1 Add what the county owns, and the funds leave out ;; ==@r2 Subtract what it owes, and the funds leave out==
 ```
 
@@ -55,9 +54,11 @@ bridge h=420 $
 - @s (start) Fund balances | 12.4
 - @cap green Capital assets | +53
 - @so (total) So far | 65.4
+[full]
+text @gone In the funds, a road is **spending**, and then it is gone
 ```
 
-Here's Grizzly County, on June 30. [s] Its governmental funds have $12.4 million of fund balance. Now, what does the county own that isn't in there? Its roads, its buildings, its trucks. A fund counted those as expenditures when they were bought, and after that, they're gone from its books. You can't pay next month's bills with a road. But the county still owns them. [c1] They cost $85 million. [c2] They've been depreciated by $32 million, [c3] so what's left is $53 million. [cap] Add that, and not the $85 million. [so] So far, we're at $65.4 million.
+Here's Grizzly County, on June 30. [s] Its governmental funds have $12.4 million of fund balance. Now, what does the county own that isn't in there? Its roads, its buildings, its trucks. [gone] A fund counted those as expenditures when they were bought, and after that, they're gone from its books. You can't pay next month's bills with a road. But the county still owns them. [c1] They cost $85 million. [c2] They've been depreciated by $32 million, [c3] so what's left is $53 million. [cap] Add that, and not the $85 million. [so] So far, we're at $65.4 million.
 
 ## What the county borrowed (debt)
 
@@ -99,14 +100,21 @@ note @d2 Deferred inflows ;; Gains not counted yet, so subtract
 # Add the taxes that are earned but come in late
 timeline 0..6 pad=170
 - @y 0 June 30 ;; Year-end
-- @soon span green 0..2 Soon enough for the funds
-- @late 4.6 November ;; $860,000 comes in
-table Property taxes | Funds | Government-wide | Add?
-- @t1 This year's, paid late | Deferred inflow | Revenue | @t1b **$860,000**
-- @t2 Next year's, paid early | Deferred inflow | Deferred inflow | @t2b No line
+- @soon span green 0..2.6 Soon enough for the funds
+- @late 4.8 Months later ;; $860,000 comes in
+[left 50]
+note @t1 In the funds ;; A deferred inflow
+[right]
+note @t1b Government-wide ;; Revenue, ==@t1c so add $860,000==
+--- @early
+# If both sets agree, there is no line
+table Property taxes | In the funds | Government-wide
+- @e1 This year's, paid late | Deferred inflow | Revenue
+- @t2 Next year's, paid early | Deferred inflow | Deferred inflow
+note @t2b Only the first one is a reconciling item ;; Ask if the two sets disagree
 ```
 
-Two more, and both of them add. The first one is property taxes. [y] At year-end, some of this year's taxes haven't been paid. [soon] The funds count them as revenue only if the money comes in soon enough to pay this year's bills. [late] Grizzly has $860,000 that won't. [t1] So the funds hold it back as a deferred inflow. The government-wide statements don't care when the cash arrives. The county earned it, so it's revenue. [t1b] Add $860,000. But watch out for the other kind of deferred inflow. [t2] Say that some people pay next year's taxes early. That isn't revenue yet in either set. [t2b] It's the same on both sides, so it doesn't get a line. Before you add a deferred inflow, ask if the two sets really disagree about it.
+Two more, and both of them add. The first one is property taxes. [y] At year-end, some of this year's taxes haven't been paid. [soon] The funds count them as revenue only if the money comes in soon enough to pay this year's bills. [late] Grizzly has $860,000 that won't. [t1] So the funds hold it back as a deferred inflow. [t1b] The government-wide statements don't care when the cash arrives. The county earned it, so it's revenue. [t1c] Add $860,000. [early] But watch out. [e1] That's one kind of deferred inflow, and there's another. [t2] Say that some people pay next year's taxes early. That isn't revenue yet in either set. [t2b] It's the same on both sides, so it doesn't get a line. Before you add a deferred inflow, ask if the two sets really disagree.
 
 ## The county garage (garage)
 
@@ -115,14 +123,19 @@ Two more, and both of them add. The first one is property taxes. [y] At year-end
 [left 50]
 image garage 4:3 ;; A mechanic in a county garage under a raised police car, with a snowplow waiting at the open door
 [right]
-table Grizzly County | Millions
-- @s So far | $23.91
-- @t Late property taxes | 0.86
-- @g Garage's net position | 1.23
-- (total) @e Net position | ==@e+0.6 $26.00==
+list plain
+- @w0 The garage sends each department a bill ;; It is an internal service fund
+- @w1 Police cars, park trucks, snowplows ;; All governmental activities
+--- @last
+# Two small bars, and we are there
+bridge h=440 $
+- @s (start) So far | 23.91
+- @t Late property taxes | +0.86
+- @g Garage's net position | +1.23
+- @e (total) Net position | 26
 ```
 
-[s] The last one is easy to miss. Say that Grizzly has a garage that fixes the trucks for every department, and it sends them a bill. That's an internal service fund. Its statements are with the proprietary funds, so none of it is in the $12.4 million that we started with. But who does it work for? The police, the parks, the roads. Those are governmental activities, so that's where it goes. [t] After the taxes, [g] add the garage's whole net position, $1.23 million. [e] And we're there. The county's net position is $26 million.
+The last one is easy to miss. Say that Grizzly has a garage that fixes the trucks for every department, [w0] and it sends them a bill. That's an internal service fund. Its statements are with the proprietary funds, so none of it is in the $12.4 million that we started with. But who does it work for? [w1] The police, the parks, the roads. Those are governmental activities, so that's where it goes. [last] So let's finish the bridge. [s] We were at $23.91 million. [t] Add the late taxes, $860,000. [g] Then add the garage's whole net position, $1.23 million. [e] And we're there. The county's net position is $26 million.
 
 ## All ten at once (full)
 
@@ -142,15 +155,18 @@ svg h=580
 <g data-at="two+0.35" data-fx="fade"><rect x="1418" y="316.6" width="104" height="7.3" fill="var(--tint)" /><rect x="1418" y="316.6" width="104" height="5" fill="var(--green)" /><text class="sm" x="1470" y="302.6" text-anchor="middle">+1.23</text></g>
 <g data-at="net" data-fx="fade"><rect x="1558" y="316.6" width="104" height="153.4" fill="var(--line)" /><rect x="1558" y="316.6" width="104" height="5" fill="var(--text)" /><text class="sm" x="1610" y="302.6" text-anchor="middle">$26</text></g>
 <path d="M0 471H1680" stroke="var(--text)" stroke-width="3" />
-<g data-at="s" data-fx="fade"><text class="sm" x="70" y="520" text-anchor="middle" font-weight="500">Fund</text><text class="sm" x="70" y="562" text-anchor="middle" font-weight="500">balances</text></g>
-<g data-at="own" data-fx="fade"><text class="sm" x="210" y="520" text-anchor="middle">Owns</text></g>
-<g data-at="debt" data-fx="fade"><text class="sm" x="490" y="520" text-anchor="middle">Borrowed</text></g>
-<g data-at="ppl" data-fx="fade"><text class="sm" x="980" y="520" text-anchor="middle">Owes its workers</text></g>
-<g data-at="two" data-fx="fade"><text class="sm" x="1470" y="520" text-anchor="middle">Two more</text></g>
-<g data-at="net" data-fx="fade"><text class="sm" x="1610" y="520" text-anchor="middle" font-weight="500">Net</text><text class="sm" x="1610" y="562" text-anchor="middle" font-weight="500">position</text></g>
+<path data-at="debt" data-fx="fade" d="M298 492H682" stroke="var(--line)" stroke-width="4" />
+<path data-at="ppl" data-fx="fade" d="M718 492H1242" stroke="var(--line)" stroke-width="4" />
+<path data-at="two" data-fx="fade" d="M1278 492H1522" stroke="var(--line)" stroke-width="4" />
+<g data-at="s" data-fx="fade"><text class="sm" x="70" y="538" text-anchor="middle" font-weight="500">Fund</text><text class="sm" x="70" y="580" text-anchor="middle" font-weight="500">balances</text></g>
+<g data-at="own" data-fx="fade"><text class="sm" x="210" y="538" text-anchor="middle">Owns</text></g>
+<g data-at="debt" data-fx="fade"><text class="sm" x="490" y="538" text-anchor="middle">Borrowed</text></g>
+<g data-at="ppl" data-fx="fade"><text class="sm" x="980" y="538" text-anchor="middle">Owes its workers</text></g>
+<g data-at="two" data-fx="fade"><text class="sm" x="1400" y="538" text-anchor="middle">Two more</text></g>
+<g data-at="net" data-fx="fade"><text class="sm" x="1610" y="538" text-anchor="middle" font-weight="500">Net</text><text class="sm" x="1610" y="580" text-anchor="middle" font-weight="500">position</text></g>
 --- @ny
 # New York's page works the same way
-table New York City, June 30, 2025 | Billions
+table tight New York City, June 30, 2025 | Billions
 - @n0 Fund balances | $5.9
 - @n1 Capital assets | 88.9
 - @n2 Bonds and notes | (121.0)
@@ -186,16 +202,16 @@ Here's one from the book. It's about the year, and not just the last day of it. 
 # Ask what each one does to both
 [left 54]
 table | Fund balance | Net position
-- @a Principal repaid | Down | ==@a2 No change==
-- @b Bond proceeds | Up | No change
-- @c Police salaries | Down | Down
-- @d Depreciation | No change | Down
+- @a Principal | Down | ==@a2 Same==
+- @b Proceeds | Up | Same
+- @c Salaries | Down | Down
+- @d Depreciation | Same | Down
 [right]
 answers
 - @ok Principal repaid on general obligation bonds
-- @x1 Proceeds of general obligation bonds issued in the year ;; Raise fund balance
-- @x2 Salaries paid to police officers during the year ;; Lower both
-- @x3 Depreciation of the city's fire trucks for the year ;; Lowers only net position
+- @x1 Proceeds of general obligation bonds issued in the year
+- @x2 Salaries paid to police officers during the year
+- @x3 Depreciation of the city's fire trucks for the year
 ```
 
 You're looking for something that lowers fund balance and leaves net position alone. [a] When the city repays principal, the fund spends cash, so fund balance goes down. [a2] But the debt goes down by the same amount, so net position doesn't change. [ok] That's the answer. [b] Bond proceeds are the same idea, backward. [x1] They raise fund balance. [c] Salaries are a cost in both sets, [x2] so they lower both. [d] And depreciation is the opposite of what we want. The funds never record it, [x3] so it lowers net position and leaves fund balance alone.
