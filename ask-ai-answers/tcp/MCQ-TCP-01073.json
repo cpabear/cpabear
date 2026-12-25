@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01073.mcq-steps.v1",
+      "id": "MCQ-TCP-01073.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total liabilities afterward.** $400,000 existing + $150,000 mortgage = $550,000.\n2. **Alex's share.** 25% × $550,000 = $137,500.\n3. **Net liability relief.** $150,000 relieved - $137,500 picked up = $12,500.\n4. **Test for gain.** $12,500 is less than his $50,000 basis, so gain is $0.\n5. **Outside basis.** $50,000 - $150,000 + $137,500 = $37,500.\n\nThe answer is $0; $37,500. On the exam, figure a new partner's share of all partnership liabilities after the contribution, not just the debt he brings.",
+      "text": "1. **The test.** A §721 contribution needs no control, so a 25% interest is no obstacle. Alex has gain only if his net relief from debt exceeds the basis he contributes.\n2. **Bruin's debts afterward.** $400,000 + $150,000 = $550,000.\n3. **Alex's share.** He takes on part of every debt, not only the one he brought: $550,000 × 25% = $137,500.\n4. **Net relief.** $150,000 - $137,500 = $12,500, treated as cash paid to him.\n5. **Gain.** $12,500 is less than his $50,000 basis in the land, so $0.\n6. **Outside basis.** The mortgage goes out in full, and his share comes in: $50,000 - $150,000 + $137,500 = $37,500. The answer is **$0; $37,500**.\n\nThe most common slip is to count only his share of his own mortgage, $37,500, and forget the $400,000 Bruin already owed. That gives $62,500; $0. Comparing the whole mortgage with his basis is the corporate rule and gives $100,000; $0. The land's $300,000 value plays no part.",
       "followups": [
         "What if Bruin had only $100,000 of liabilities?",
         "How would contributing cash too change the gain test?",
         "What is Bruin's basis in the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01073.mcq-explain-choices": 3,
     "MCQ-TCP-01073.mcq-concept": 3,
-    "MCQ-TCP-01073.mcq-steps": 1
+    "MCQ-TCP-01073.mcq-steps": 2
   }
 }

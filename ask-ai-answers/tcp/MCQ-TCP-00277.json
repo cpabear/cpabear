@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00277.mcq-steps.v1",
+      "id": "MCQ-TCP-00277.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add the members' contributions.** $90,000 + $40,000 = $130,000.\n2. **Use the group's adjusted CTI.** $1,800,000, which already nets Panda Retail's $100,000 loss against Panda Industries' $1,900,000.\n3. **Compute the cap.** 10% × $1,800,000 = $180,000. The contributions are below it.\n4. **Compute the floor.** 1% × $1,800,000 = $18,000.\n5. **Deduct the contributions above the floor, up to the cap.** $130,000 - $18,000 = $112,000.\n\nThe answer is $112,000.\n\nOn the exam, check the cap before you subtract the floor. If contributions exceed the cap, the deduction is the cap less the floor.",
+      "text": "1. **Whose limits.** A consolidated group figures its charitable deduction once, on group totals, not member by member.\n2. **Contributions.** Add every member's gifts, including those of a member with a loss: $90,000 + $40,000 = $130,000.\n3. **Base.** Use adjusted CTI of $1,800,000. It already nets Panda Retail's $100,000 loss against Panda Industries' $1,900,000.\n4. **Cap.** Gifts are deductible up to 10% of the base: $1,800,000 × 10% = $180,000. The $130,000 is below it, so the cap takes nothing away.\n5. **Floor.** Starting in 2026, a corporation gets no deduction for gifts up to 1% of the base: $1,800,000 × 1% = $18,000.\n6. **Deduction.** $130,000 - $18,000 = **$112,000**.\n\nThe most common slip is to forget the new floor, which gives $130,000. Using the 0.5% floor for individuals gives $121,000. Applying the limits to each member gives $71,000, because Panda Retail, with its loss, would deduct nothing.",
       "followups": [
-        "How much carries forward if contributions exceed the cap?",
-        "When did the 1% corporate floor take effect?",
-        "What would a $2,000,000 adjusted CTI change?"
+        "What if the group had given $200,000 instead?",
+        "What would a $2,000,000 adjusted CTI change?",
+        "Would a dividends-received deduction change adjusted CTI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00277.mcq-explain-choices": 1,
     "MCQ-TCP-00277.mcq-concept": 3,
-    "MCQ-TCP-00277.mcq-steps": 1
+    "MCQ-TCP-00277.mcq-steps": 2
   }
 }

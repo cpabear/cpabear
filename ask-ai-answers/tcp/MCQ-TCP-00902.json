@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00902.mcq-steps.v1",
+      "id": "MCQ-TCP-00902.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the gifts at FMV.** $300,000 + $100,000 + $40,000 = $440,000.\n2. **Apply one exclusion per donee.** Kim, the charity, and the son each get $19,000, $57,000 in all.\n3. **Figure the marital deduction.** $300,000 - $19,000 = $281,000.\n4. **Figure the charitable deduction.** $100,000 - $19,000 = $81,000.\n5. **Check taxable gifts.** $440,000 - $57,000 - $281,000 - $81,000 = $21,000, the son's gift after his exclusion.\n\nThe deductions are $281,000 and $81,000, respectively. On the exam, take the exclusion off every donee's gift first, then deduct what remains of gifts to a citizen spouse or a charity.",
+      "text": "1. **Order of the computation.** Start with gifts at FMV, subtract the annual exclusions, then the marital deduction, then the charitable deduction. So each deduction can cover only what the exclusions leave.\n2. **Exclusions.** Every donee gets $19,000, a spouse and a charity included.\n3. **Marital deduction.** Kim is a U.S. citizen, so the deduction is unlimited: $300,000 - $19,000 = $281,000.\n4. **Charitable deduction.** The gift tax sets no percentage limit: $100,000 - $19,000 = $81,000. The answer is **$281,000; $81,000**.\n5. **What stays out.** The stock's $30,000 basis, because a gift is valued at FMV.\n6. **Check.** Total gifts are $440,000, and $440,000 - $57,000 - $281,000 - $81,000 = $21,000. That is the son's $40,000 less his exclusion.\n\nThe most common slip is to deduct the full gifts, which gives $300,000; $100,000 and counts each $19,000 twice. Skipping the exclusion for only one of the two gives $281,000; $100,000 or $300,000; $81,000.",
       "followups": [
         "What if the son's gift went into an accumulation trust?",
         "Does Lee owe gift tax on the $21,000?",
-        "Would a gift to Kim alone require a gift tax return?"
+        "What if Kim were not a U.S. citizen?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00902.mcq-explain-choices": 3,
     "MCQ-TCP-00902.mcq-concept": 3,
-    "MCQ-TCP-00902.mcq-steps": 1
+    "MCQ-TCP-00902.mcq-steps": 2
   }
 }

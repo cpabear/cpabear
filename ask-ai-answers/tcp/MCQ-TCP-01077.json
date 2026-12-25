@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01077.mcq-steps.v1",
+      "id": "MCQ-TCP-01077.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Polar's gain.** $300,000 FMV - $120,000 adjusted basis = $180,000.\n2. **Its character.** Depreciation taken is $400,000 - $120,000 = $280,000. The gain is less, so all $180,000 is §1245 recapture, ordinary income.\n3. **Jordan's share.** The gain passes through by stock ownership: 60% × $180,000 = $108,000 of ordinary income.\n4. **New stock basis.** $90,000 + $108,000 = $198,000.\n5. **Gain on the stock.** $300,000 received - $198,000 = $102,000 of capital gain.\n6. **Check.** $108,000 + $102,000 = $210,000, which equals $300,000 - $90,000.\n\nThe answer is $108,000; $102,000. On the exam, always run the pass-through and the basis increase before the stock computation.",
+      "text": "1. **Polar's gain.** In a liquidation, an S corporation is treated as selling its assets at FMV: $300,000 - $120,000 = $180,000 on the equipment.\n2. **Its character.** Depreciation taken is $400,000 - $120,000 = $280,000, more than the gain. So all $180,000 is §1245 recapture, ordinary income.\n3. **Jordan's share.** The gain passes through by stock ownership, not by who receives the asset: $180,000 × 60% = $108,000.\n4. **New stock basis.** Income already taxed to him raises his basis, so it is not taxed again: $90,000 + $108,000 = $198,000.\n5. **Gain on the stock.** $300,000 - $198,000 = $102,000, a capital gain. The answer is **$108,000; $102,000**.\n6. **Check.** $108,000 + $102,000 = $210,000, which equals $300,000 - $90,000.\n\nThe most common slip is to skip the basis increase, which gives $108,000; $210,000. Skipping the corporate level gives $0; $210,000, the right total with the ordinary income hidden. Giving Jordan all of Polar's gain, because he took the equipment, gives $180,000; $30,000.",
       "followups": [
         "What ordinary income does Riley report?",
         "How would the answer change if Polar were a partnership?",
         "What if Jordan's stock basis were $250,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01077.mcq-explain-choices": 3,
     "MCQ-TCP-01077.mcq-concept": 3,
-    "MCQ-TCP-01077.mcq-steps": 1
+    "MCQ-TCP-01077.mcq-steps": 2
   }
 }

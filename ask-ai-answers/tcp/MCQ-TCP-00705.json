@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00705.mcq-steps.v1",
+      "id": "MCQ-TCP-00705.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute gross profit.** $300,000 - $90,000 - $15,000 = $195,000.\n2. **Compute the contract price.** No mortgage, so it equals the $300,000 selling price.\n3. **Compute the gross profit percentage.** $195,000 ÷ $300,000 = 65%.\n4. **Find the 2027 payments.** The $60,000 paid at closing. The note's installments begin in 2028.\n5. **Compute the 2027 gain.** 65% × $60,000 = $39,000.\n6. **Check the total.** Five payments of $60,000 × 65% = $195,000, the full gross profit.\n\nAnswer: $39,000.\n\nSubtract selling expenses in gross profit before you divide. Leaving them out is the most common way to land on a slightly too-high percentage.",
+      "text": "1. **Gross profit.** This is the total gain to spread, and selling expenses reduce it: $300,000 - $90,000 - $15,000 = $195,000.\n2. **Contract price.** This is what the buyer will pay Casey in all. No mortgage is assumed, so it is the $300,000 selling price.\n3. **Gross profit percentage.** $195,000 ÷ $300,000 = 65%. Each dollar of principal is 65 cents of gain and 35 cents of recovered cost.\n4. **2027 payments.** Only the $60,000 at closing counts. The note is not a payment until it is collected, beginning in 2028.\n5. **2027 gain.** $60,000 × 65% = **$39,000**. Any interest is reported separately, as ordinary income.\n6. **Check.** Five payments make $39,000 × 5 = $195,000, the whole gross profit.\n\nThe most common slip is to leave out the selling expenses, which raises the percentage to 70% and gives $42,000. Treating the whole payment as gain gives $60,000. Recognizing all $195,000 now would take an election out of the installment method.",
       "followups": [
         "What will Casey recognize in 2028?",
         "What if the commissions had been $30,000?",
-        "Is Casey's gain capital or ordinary?"
+        "Why might a seller elect out of the installment method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00705.mcq-explain-choices": 3,
     "MCQ-TCP-00705.mcq-concept": 3,
-    "MCQ-TCP-00705.mcq-steps": 1
+    "MCQ-TCP-00705.mcq-steps": 2
   }
 }

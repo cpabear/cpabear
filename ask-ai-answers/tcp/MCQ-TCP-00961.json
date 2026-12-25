@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00961.mcq-steps.v1",
+      "id": "MCQ-TCP-00961.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Net the members' ordinary items.** $150,000 - $400,000 = ($250,000).\n2. **Set aside the capital loss.** Kodiak Realty's $50,000 capital loss is a consolidated net capital loss. It cannot offset ordinary income, so it is not part of the CNOL.\n3. **Leave the 80% limit for later.** The limit applies when the CNOL is deducted in a later year, not in the loss year.\n4. **State the CNOL.** $250,000, attributed to Cub Supply and carried forward indefinitely.\n\nThe answer is $250,000. On the exam, keep capital losses in their own bucket before you compute any NOL.",
+      "text": "1. **Ordinary items.** A consolidated return combines the members, so Bear Co.'s income absorbs part of Cub Supply's loss: $400,000 - $150,000 = $250,000 of net loss.\n2. **Capital loss.** Kodiak Realty's $50,000 cannot offset ordinary income, so it stays out of the CNOL. It carries back 3 years and forward 5 on its own, and with no gains from 2023 through 2025, it goes forward.\n3. **80% limit.** This limits the deduction in a later year, measured on that year's CTI. It takes nothing off the loss when the loss arises.\n4. **CNOL.** The group's loss is **$250,000**, carried forward indefinitely. The $500,000 expected for 2027 matters only when the loss is deducted.\n\nThe most common slip is to add the capital loss, which gives $300,000. Applying the 80% limit to the loss itself gives $200,000. Stopping at Cub Supply's own loss gives $400,000.",
       "followups": [
-        "Where does Kodiak Realty's capital loss go next?",
+        "Which member is the CNOL attributed to?",
         "How much of the CNOL is used in 2027?",
         "What if Kodiak Realty also had an operating loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00961.mcq-explain-choices": 3,
     "MCQ-TCP-00961.mcq-concept": 3,
-    "MCQ-TCP-00961.mcq-steps": 1
+    "MCQ-TCP-00961.mcq-steps": 2
   }
 }

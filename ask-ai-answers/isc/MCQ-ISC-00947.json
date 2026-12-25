@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00947.mcq-steps.v1",
+      "id": "MCQ-ISC-00947.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List every row from both queries.** North: (1, 302, $15,000), (2, 301, $8,200), (3, 301, $8,200). South: (1, 302, $15,000), (2, 305, $4,100).\n2. **Find rows identical in every selected column.** North's row 1 and South's row 1 match on PaymentID, VendorID, and Amount.\n3. **Keep one copy of each.** Four distinct rows remain.\n4. **Total them.** $15,000 + $8,200 + $8,200 + $4,100 = $35,500.\n5. **Reconcile.** Five payments totaling $50,500 went in, so $15,000 is missing.\n\nThe answer is $35,500. On the exam, compare whole rows across every selected column before deciding what `UNION` removes.",
+      "text": "1. **The rule.** Plain `UNION` drops a row only when it repeats another row in every selected column, here PaymentID, VendorID, and Amount. So compare whole rows.\n2. **North's two $8,200 payments.** They share a vendor and an amount, but their PaymentIDs are 2 and 3. One different column is enough, so both stay.\n3. **The two $15,000 payments.** Each division numbers its payments from 1, so both rows read 1, 302, 15000. They are two real payments, but the query cannot tell them apart, and `UNION` keeps one.\n4. **Total.** Four rows are left: $15,000 + $8,200 + $8,200 + $4,100 = **$35,500**.\n5. **Check.** The five payments made total $50,500, so the result is one payment short: $50,500 - $35,500 = $15,000.\n\nThe most tempting slip is to trust the payment IDs to keep every row apart, which gives $50,500. Comparing only vendor and amount also drops one of North's $8,200 payments and gives $27,300.",
       "followups": [
-        "What would UNION ALL return here?",
+        "How would adding a division column change the result?",
         "What if South numbered its payments from 101?",
-        "Would selecting only VendorID and Amount lose more?"
+        "How would a record count reveal the missing payment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00947.mcq-explain-choices": 3,
     "MCQ-ISC-00947.mcq-concept": 3,
-    "MCQ-ISC-00947.mcq-steps": 1
+    "MCQ-ISC-00947.mcq-steps": 2
   }
 }

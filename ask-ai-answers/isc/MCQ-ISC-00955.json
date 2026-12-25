@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00955.mcq-steps.v1",
+      "id": "MCQ-ISC-00955.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Group the payments by vendor and amount.** Vendor 50 at $700: 601, 603, 606, 607. Vendor 51 at $1,250: 602, 605, 608. Vendor 52 at $700: 604.\n2. **Count the pairs in each group.** Four payments: 4 × 3 ÷ 2 = 6. Three payments: 3 × 2 ÷ 2 = 3. One payment: 0.\n3. **Apply the `<` condition.** It lists each pair once and blocks self-matches, so nothing doubles.\n4. **Add.** 6 + 3 + 0 = 9.\n\nThe answer is 9. On the exam, count pairs, not payments, and check whether the condition is `<` (each pair once) or `<>` (each pair twice).",
+      "text": "1. **What makes a match.** Two payments match when they have the same vendor and the same amount. Vendor 50 has four at $700 (601, 603, 606, 607), vendor 51 has three at $1,250 (602, 605, 608), and vendor 52 has one at $700 (604).\n2. **What `<` does.** It stops a payment from matching itself, and it lists each pair once, with the lower ID first. So the query returns one row for each pair.\n3. **Vendor 50.** Each of 4 payments has 3 partners, and that counts every pair twice, so halve it: 4 × 3 ÷ 2 = 6.\n4. **Vendor 51.** 3 × 2 ÷ 2 = 3.\n5. **Vendor 52.** Payment 604 shares the $700 but not the vendor: 0.\n6. **Total.** 6 + 3 + 0 = **9**.\n\nThe most common slip is to count payments instead of pairs: 7 have a match, and 5 repeat an earlier one. Reading `<` as `<>` lists each pair twice and gives 18.",
       "followups": [
-        "How many rows with a not-equal condition instead?",
         "What if payment 604 were to vendor 50?",
-        "How many pairs would five matching payments form?"
+        "How many pairs would five matching payments form?",
+        "Why might these payments not be duplicates at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00955.mcq-explain-choices": 3,
     "MCQ-ISC-00955.mcq-concept": 3,
-    "MCQ-ISC-00955.mcq-steps": 1
+    "MCQ-ISC-00955.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01074.mcq-steps.v1",
+      "id": "MCQ-TCP-01074.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Partnership: Dana's share of the liability.** 50% × $90,000 = $45,000.\n2. **Partnership: net relief.** $90,000 - $45,000 = $45,000, less than her $50,000 basis, so no gain.\n3. **Partnership: basis in equipment.** Carryover, $50,000.\n4. **S corporation: control.** Dana and Kim together own 100%, so §351 applies.\n5. **S corporation: §357(c) gain.** $90,000 liability - $50,000 basis = $40,000.\n6. **S corporation: basis in equipment.** $50,000 + $40,000 = $90,000.\n\nThe answer is $50,000; $90,000. On the exam, run each entity's liability test separately, and keep the entity's basis in the property apart from the owner's basis in her interest.",
+      "text": "1. **What decides it.** Either way, the business starts from Dana's $50,000 basis. A corporation adds any gain she recognizes, so test her debt relief in each form.\n2. **Partnership.** As a partner, Dana keeps half of the liability: $90,000 × 50% = $45,000. Her net relief is the other $45,000, below her $50,000 basis, so she has no gain. The basis carries over at $50,000.\n3. **S corporation: rule.** It is formed under §351 like any corporation, and Dana and Kim have control together. A shareholder keeps no share of corporate debt, so all $90,000 counts.\n4. **S corporation: gain.** Under §357(c), the excess over basis is gain: $90,000 - $50,000 = $40,000.\n5. **S corporation: basis.** $50,000 + $40,000 = $90,000. The answer is **$50,000; $90,000**.\n\nThe most common slip is to treat the S corporation like a partnership because it is a pass-through, which gives $50,000; $50,000. Answering with Dana's basis in her interest and her stock gives $5,000; $0.",
       "followups": [
-        "What is Dana's stock basis in the S corporation?",
+        "What is Kim's basis in each form?",
         "What if the liability were only $40,000?",
         "How would a C corporation formation differ here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01074.mcq-explain-choices": 3,
     "MCQ-TCP-01074.mcq-concept": 3,
-    "MCQ-TCP-01074.mcq-steps": 1
+    "MCQ-TCP-01074.mcq-steps": 2
   }
 }

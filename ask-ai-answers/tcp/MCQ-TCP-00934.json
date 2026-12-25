@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00934.mcq-steps.v1",
+      "id": "MCQ-TCP-00934.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute each parcel's gain or loss.** Parcel 1: $120,000 - $70,000 = $50,000 gain. Parcel 2: $50,000 - $80,000 = $30,000 loss.\n2. **Apply §311.** Recognize the gain; do not recognize the loss. Net recognized gain: $50,000.\n3. **Measure the distribution.** Total FMV: $120,000 + $50,000 = $170,000. There are no liabilities, so nothing is subtracted.\n4. **Test against E&P.** Polar's E&P exceeds $170,000, so the whole amount is a dividend.\n\nThe answer is $50,000; $170,000. On the exam, handle each property separately: gains count, losses vanish, and the shareholder always uses FMV.",
+      "text": "1. **Rule for Polar.** A corporation that distributes property is treated as if it sold the property at FMV, but only for gains (§311(b)). Test each parcel by itself.\n2. **Parcel 1.** $120,000 - $70,000 = $50,000 gain, recognized.\n3. **Parcel 2.** The $80,000 basis is above the $50,000 value, a loss of $30,000. No loss is allowed on a nonliquidating distribution, and the loss cannot reduce the gain on Parcel 1. Polar's net recognized gain is $50,000.\n4. **Amount distributed.** Riley receives the land's value, whatever Polar paid for it: $120,000 + $50,000 = $170,000. No liability comes with it, so nothing is subtracted.\n5. **Dividend.** A distribution is a dividend up to the corporation's E&P, which is well above $170,000, so all of it is. The answer is **$50,000; $170,000**.\n\nThe most common slip is to net the loss against the gain, which gives $20,000. Measuring Riley's dividend by Polar's bases, $70,000 + $80,000, gives $150,000.",
       "followups": [
         "What is Riley's basis in Parcel 2?",
         "How much does Polar's E&P change in total?",
         "What if Riley assumed a $20,000 mortgage on Parcel 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00934.mcq-explain-choices": 3,
     "MCQ-TCP-00934.mcq-concept": 1,
-    "MCQ-TCP-00934.mcq-steps": 1
+    "MCQ-TCP-00934.mcq-steps": 2
   }
 }

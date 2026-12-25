@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00896.mcq-steps.v1",
+      "id": "MCQ-TCP-00896.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Spread the 529 contribution.** $95,000 ÷ 5 = $19,000 is treated as given in each year from 2026 through 2030, including 2027.\n2. **Set aside the tuition.** The $30,000 was paid directly to the university, so it is not a gift.\n3. **Total the 2027 gifts to the grandson.** $19,000 + $25,000 = $44,000.\n4. **Subtract the 2027 annual exclusion.** $44,000 - $20,000 = $24,000.\n\nDana's taxable gifts to her grandson for 2027 are $24,000. On the exam, list every gift to one donee for the year, including a 529 share from an earlier election, before applying that year's exclusion once.",
+      "text": "1. **529 contribution.** The election treats the $95,000 as given evenly over 5 years, 2026 through 2030: $95,000 ÷ 5 = $19,000 a year. So $19,000 is a 2027 gift, although Dana paid it in 2026.\n2. **Tuition.** Tuition paid directly to the university is not a gift, so the $30,000 is left out.\n3. **2027 gifts to the grandson.** Add the 529 share to the cash: $19,000 + $25,000 = $44,000.\n4. **Exclusion.** There is one exclusion for each donee each year, at the 2027 amount: $44,000 - $20,000 = **$24,000**.\n5. **Where the exclusion goes.** The 529 share stays at $19,000 when the exclusion rises, so $1,000 of the 2027 exclusion is left for the cash.\n\nThe most common slip is to forget the 529 share, because nothing was paid into the plan in 2027. That gives $5,000. Treating the election as using the whole 2027 exclusion gives $25,000. Counting the tuition as a gift gives $54,000.",
       "followups": [
         "How much cash could Dana give him in 2027 tax free?",
-        "What if Dana's husband consented to split gifts?",
+        "What if Dana had given the tuition money to the grandson?",
         "Would a gift to his sister share this exclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00896.mcq-explain-choices": 3,
     "MCQ-TCP-00896.mcq-concept": 3,
-    "MCQ-TCP-00896.mcq-steps": 1
+    "MCQ-TCP-00896.mcq-steps": 2
   }
 }

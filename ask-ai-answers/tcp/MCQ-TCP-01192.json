@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01192.mcq-steps.v1",
+      "id": "MCQ-TCP-01192.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the amount realized.** $650,000 FMV + $50,000 cash - $20,000 expenses = $680,000.\n2. **Compute the realized gain.** $680,000 - $260,000 = $420,000.\n3. **Net the boot.** $50,000 cash - $20,000 expenses = $30,000 of net boot received.\n4. **Find the gain recognized.** The lesser of $30,000 or $420,000 = $30,000.\n5. **Find the deferred gain.** $420,000 - $30,000 = $390,000.\n6. **Compute the basis.** $650,000 - $390,000 = $260,000. Check: $260,000 - $30,000 + $30,000 = $260,000.\n\nThe answer is $260,000. On the exam, compute basis both ways, FMV less deferred gain and old basis plus adjustments, and make sure they agree.",
+      "text": "1. **Amount realized.** Exchange expenses reduce it: $650,000 + $50,000 - $20,000 = $680,000.\n2. **Realized gain.** $680,000 - $260,000 = $420,000.\n3. **Net boot.** The cash is boot, and the expenses come off it first: $50,000 - $20,000 = $30,000.\n4. **Recognized gain.** The lesser of the $30,000 of net boot and the $420,000 realized: $30,000.\n5. **Deferred gain.** $420,000 - $30,000 = $390,000.\n6. **Basis.** The new property's value less the deferred gain, so that the gain is taxed later: $650,000 - $390,000 = **$260,000**.\n7. **Check.** Old basis, less net boot, plus gain: $260,000 - $30,000 + $30,000 = $260,000.\n\nThe most common slip is the draft's, which enters the property at its $650,000 value and would let Grizzly depreciate gain it never paid tax on. Adding the gain but not subtracting the boot gives $290,000. Subtracting all $50,000 of cash gives $240,000.",
       "followups": [
         "What if Grizzly had paid $50,000 instead of receiving it?",
-        "Would the answer change if expenses were $60,000?",
+        "How is the basis split between building and land?",
         "Where does the $30,000 gain go on the return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01192.mcq-explain-choices": 3,
     "MCQ-TCP-01192.mcq-concept": 4,
-    "MCQ-TCP-01192.mcq-steps": 1
+    "MCQ-TCP-01192.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00949.mcq-steps.v1",
+      "id": "MCQ-ISC-00949.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Apply UPPER to each description.** Case no longer matters.\n2. **Test each for ADJ anywhere.**\n   - 1201, ADJUSTMENT: yes, $5,000.\n   - 1202, ADJ.: yes, $1,200.\n   - 1203, ADJACENT: yes, $800.\n   - 1204, READJUST: yes, $3,000.\n   - 1205, NULL: unknown, not returned.\n   - 1206, PLUG: no.\n3. **Add the matches.** $5,000 + $1,200 + $800 + $3,000 = $10,000.\n\nThe answer is $10,000. On the exam, rewrite each value the way the function changes it, then apply the pattern letter by letter.",
+      "text": "1. **What UPPER does.** It turns each description into capitals before the comparison, so it no longer matters how anyone typed the word.\n2. **What the pattern asks.** The `%` on each side allows any text, or none, before and after ADJ. The three letters may sit anywhere.\n3. **Entries that pass.** ADJUSTMENT (1201), ADJ. (1202), ADJACENT (1203), and READJUST (1204) all contain ADJ. Entry 1203 is not an adjustment, but `LIKE` compares letters, not meanings.\n4. **Entries that fail.** Entry 1205 has a NULL description, so the test is unknown, not true, and the row is dropped. Entry 1206 never uses the letters ADJ.\n5. **Total.** $5,000 + $1,200 + $800 + $3,000 = **$10,000**.\n\nThe most common slip is to judge each entry by its meaning and leave out 1203, which gives $9,200. Forgetting `UPPER` leaves only entry 1201, $5,000. Reading the pattern as \"starts with ADJ\" leaves nothing, $0.",
       "followups": [
-        "What would 'ADJ%' return instead?",
-        "What if UPPER were left out here?",
-        "How do I keep noise like adjacent out?"
+        "How do I keep noise like adjacent out?",
+        "How would I find entries with no description?",
+        "What other tests should go with a keyword search?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00949.mcq-explain-choices": 3,
     "MCQ-ISC-00949.mcq-concept": 3,
-    "MCQ-ISC-00949.mcq-steps": 1
+    "MCQ-ISC-00949.mcq-steps": 2
   }
 }

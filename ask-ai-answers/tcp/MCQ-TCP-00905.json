@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00905.mcq-steps.v1",
+      "id": "MCQ-TCP-00905.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the pro rata share.** 20% × $6,000,000 = $1,200,000.\n2. **Apply the discount.** $1,200,000 × (1 - 25%) = $900,000.\n3. **Split the gift.** $900,000 ÷ 2 = $450,000 for Alex and $450,000 for Morgan.\n4. **Apply Alex's annual exclusion.** $450,000 - $19,000 = $431,000.\n5. **Check Morgan's side.** Morgan reports the same $431,000, so the couple's taxable gifts total $862,000, against $1,162,000 without the discount.\n\nAlex reports a $431,000 taxable gift. On the exam, value the interest actually given with its discount, split it if the couple elected, and only then subtract each spouse's exclusion.",
+      "text": "1. **Pro rata share.** $6,000,000 × 20% = $1,200,000.\n2. **Value of the gift.** A gift is worth what a buyer would pay for the interest given. A 20% interest cannot control the LLC and is hard to sell, so the 25% discount applies: $1,200,000 × 75% = $900,000. The 80% that Alex keeps does not change this.\n3. **Split it.** The election treats half as made by each spouse, although Alex owned the whole LLC: $900,000 ÷ 2 = $450,000.\n4. **Exclusion.** Alex subtracts his own $19,000 from his own half: $450,000 - $19,000 = **$431,000**. Morgan does the same on her return.\n\nThe most common slip is to take one exclusion before splitting, ($900,000 - $19,000) ÷ 2, which gives $440,500 and lets each spouse use only half an exclusion. Leaving out the discount gives $581,000, and ignoring the election gives $881,000. The order matters: discount, split, then exclusion.",
       "followups": [
-        "What does Morgan report for the same gift?",
         "How would gifts to two children be valued?",
-        "How much exclusion does the discount save Alex and Morgan?"
+        "How much do the discounts save the couple?",
+        "What if Alex gave the son a 60% interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00905.mcq-explain-choices": 3,
     "MCQ-TCP-00905.mcq-concept": 3,
-    "MCQ-TCP-00905.mcq-steps": 1
+    "MCQ-TCP-00905.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01185.mcq-steps.v1",
+      "id": "MCQ-TCP-01185.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Split the price.** Business 60% × $20,000 = $12,000; personal 40% × $20,000 = $8,000.\n2. **Split the cost.** Business 60% × $50,000 = $30,000; personal 40% × $50,000 = $20,000.\n3. **Take depreciation from the business part only.** $30,000 - $15,000 = $15,000 business basis.\n4. **Compute the business result.** $12,000 - $15,000 = $3,000 loss, deductible.\n5. **Compute the personal result.** $8,000 - $20,000 = $12,000 loss, not deductible.\n\nJordan deducts $3,000. On the exam, whenever an asset has personal use, split it into two assets before computing anything.",
+      "text": "1. **Two assets.** A truck used 60% for business and 40% personally is treated as two assets, because a loss on personal property is never deductible. Split the price and the cost the same way.\n2. **Business price.** $20,000 × 60% = $12,000.\n3. **Business basis.** The business share of the cost is $50,000 × 60% = $30,000. All of the depreciation came from that part: $30,000 - $15,000 = $15,000.\n4. **Business loss.** $15,000 - $12,000 = **$3,000**, deductible.\n5. **Personal part.** Cost is $20,000 and price is $8,000, so the loss is $20,000 - $8,000 = $12,000, not deductible.\n6. **What stays out.** The $85,000 of profit does not limit the loss.\n\nThe most common slip is the draft's single line, which deducts both losses and gives $15,000. Splitting the price but not the cost gives $35,000 - $12,000 = $23,000. Giving the business part the whole price turns the loss into a gain, so $0.",
       "followups": [
-        "What if Jordan's business use had been 80%?",
-        "Would a gain on the business part be §1245 recapture?",
-        "How much did the draft's error overstate Jordan's deductions?"
+        "What if the truck had sold for $30,000?",
+        "How would a gain on the personal part be taxed?",
+        "Where does the $3,000 loss go on the return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01185.mcq-explain-choices": 1,
     "MCQ-TCP-01185.mcq-concept": 1,
-    "MCQ-TCP-01185.mcq-steps": 1
+    "MCQ-TCP-01185.mcq-steps": 2
   }
 }

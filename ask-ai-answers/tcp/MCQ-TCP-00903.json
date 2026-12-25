@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00903.mcq-steps.v1",
+      "id": "MCQ-TCP-00903.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total cumulative gifts.** $15,500,000 + $1,500,000 = $17,000,000.\n2. **Tentative tax on all gifts.** $345,800 + 40% × ($17,000,000 - $1,000,000) = $345,800 + $6,400,000 = $6,745,800.\n3. **Tentative tax on earlier gifts.** $345,800 + 40% × ($15,500,000 - $1,000,000) = $345,800 + $5,800,000 = $6,145,800.\n4. **Tax on the 2027 gifts before credit.** $6,745,800 - $6,145,800 = $600,000.\n5. **Credit remaining.** The 2027 credit of $6,137,800 less the $5,945,800 used in 2026 = $192,000.\n6. **Gift tax due.** $600,000 - $192,000 = $408,000.\n\nMorgan owes $408,000. On the exam, check the answer with the shortcut: 40% × ($17,000,000 - $15,480,000) = $608,000, less the $200,000 already paid, is $408,000.",
+      "text": "1. **Method.** Gift tax is cumulative. Figure the tax on all lifetime gifts, subtract the tax on the earlier ones, then subtract the credit not yet used.\n2. **Tax on all gifts.** Gifts total $15,500,000 + $1,500,000 = $17,000,000. The tax is $345,800 on the first $1,000,000 plus 40% of the rest: $345,800 + $6,400,000 = $6,745,800.\n3. **Tax on the 2026 gifts.** $345,800 + $14,500,000 × 40% = $6,145,800.\n4. **Tax on the 2027 gifts.** $6,745,800 - $6,145,800 = $600,000.\n5. **Credit left.** Morgan used all $5,945,800 of the 2026 credit, but the larger 2027 exclusion raises the credit: $6,137,800 - $5,945,800 = $192,000.\n6. **Gift tax.** $600,000 - $192,000 = **$408,000**.\n\nThe most common slip is to forget that new credit, which gives $600,000. The shortcut also traps: 40% of the $1,520,000 above the 2027 exclusion is $608,000, but that includes the $200,000 Morgan paid for 2026. Testing the 2027 gifts alone gives $0.",
       "followups": [
-        "Why was the full $5,945,800 of credit used in 2026?",
+        "How much could Morgan have given in 2027 tax free?",
         "What if Morgan's 2026 gifts had been only $15,000,000?",
         "How does the estate tax credit Morgan's gift tax payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00903.mcq-explain-choices": 3,
     "MCQ-TCP-00903.mcq-concept": 3,
-    "MCQ-TCP-00903.mcq-steps": 1
+    "MCQ-TCP-00903.mcq-steps": 2
   }
 }

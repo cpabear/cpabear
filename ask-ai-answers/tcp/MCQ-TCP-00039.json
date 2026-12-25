@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00039.mcq-steps.v1",
+      "id": "MCQ-TCP-00039.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute 90% of the 2027 tax.** 90% × $36,000 = $32,400.\n2. **Pick the prior-year percentage.** It depends on 2026 AGI: $120,000 is not over $150,000, so 100%.\n3. **Compute the prior-year amount.** 100% × $24,000 = $24,000.\n4. **Take the lesser.** Required annual payment: $24,000, or $6,000 per installment.\n5. **Compare with withholding.** $26,000 withheld evenly is $26,000 ÷ 4 = $6,500 a quarter, more than each $6,000 installment.\n6. **Find the estimates needed.** None: $0.\n\nAnswer: $0.\n\nRead the AGI years carefully. The 110% test looks back at the prior year's AGI, and a high current-year AGI is a common distractor.",
+      "text": "1. **Current-year test.** 90% of the 2027 tax: $36,000 × 90% = $32,400.\n2. **Prior-year test.** The 110% rule looks at last year's AGI. Blake's 2026 AGI was $120,000, not over $150,000, so 100% of the 2026 tax is enough: $24,000. The $165,000 expected for 2027 stays out.\n3. **Required annual payment.** Meeting either test avoids the penalty, so take the lesser: $24,000, due in four installments of $24,000 ÷ 4 = $6,000.\n4. **Compare withholding.** Withholding counts just as estimated payments do. Blake's is $26,000 ÷ 4 = $6,500 a quarter, which covers each installment.\n5. **Estimated payments needed.** None: **$0**.\n\nThe most common slip is to aim for 90% of the 2027 tax and miss the lower prior-year test, which gives $32,400 - $26,000 = $6,400. Letting the higher 2027 AGI trigger the 110% rule gives $26,400 - $26,000 = $400. Paying the whole projected balance gives $10,000. Blake will owe that with the return, without a penalty.",
       "followups": [
-        "How much will Blake owe with the 2027 return?",
         "What if Blake's 2027 tax were projected at $25,000?",
-        "What if all of Blake's withholding came in December?"
+        "What if all of Blake's withholding came in December?",
+        "What if Blake's 2026 AGI had been $160,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00039.mcq-explain-choices": 1,
     "MCQ-TCP-00039.mcq-concept": 3,
-    "MCQ-TCP-00039.mcq-steps": 1
+    "MCQ-TCP-00039.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00746.mcq-steps.v1",
+      "id": "MCQ-TCP-00746.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the gross profit percentage.** ($500,000 - $200,000) ÷ $500,000 = 60%.\n2. **Find the unpaid balance.** $400,000 note - $100,000 paid in 2025 = $300,000.\n3. **Find the note's basis.** $300,000 × (100% - 60%) = $120,000.\n4. **Compute the gain.** $285,000 from the bank - $120,000 = $165,000.\n5. **Characterize it.** The land was used in the business for nine years, so the gain is §1231 gain on Form 4797.\n\nAnswer: $165,000.\n\nCheck the total: $60,000 in 2024 + $60,000 in 2025 + $165,000 in 2026 = $285,000, the $300,000 of gain on the land sale less the bank's $15,000 discount.",
+      "text": "1. **Gross profit percentage.** ($500,000 - $200,000) ÷ $500,000 = 60%, so 60 cents of each dollar of principal is gain.\n2. **Unpaid balance.** The 2025 payment has been collected: $400,000 - $100,000 = $300,000.\n3. **Note's basis.** The 60% not yet reported is not basis. Only the other 40% is: $300,000 × 40% = $120,000.\n4. **Why there is gain now.** Den could defer the gain only while it held the note. Selling the note is a disposition, which triggers the rest.\n5. **Gain.** $285,000 - $120,000 = **$165,000**, a §1231 gain like the gain on the land.\n6. **Check.** Den reports $60,000 + $60,000 + $165,000 = $285,000 in all, the $300,000 total gain less the bank's $15,000 discount.\n\nThe most tempting slip is to take the $300,000 face as basis, which gives a $15,000 loss. Using 60% as the basis share gives $105,000.",
       "followups": [
         "What if the bank had paid $300,000 for the note?",
         "What would the basis be after the 2026 payment?",
-        "Does the bank's discount ever become a loss?"
+        "What if Den had given the note away instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00746.mcq-explain-choices": 3,
     "MCQ-TCP-00746.mcq-concept": 3,
-    "MCQ-TCP-00746.mcq-steps": 1
+    "MCQ-TCP-00746.mcq-steps": 2
   }
 }

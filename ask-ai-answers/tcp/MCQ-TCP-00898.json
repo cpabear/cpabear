@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00898.mcq-steps.v1",
+      "id": "MCQ-TCP-00898.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List each donee's total gift.** Daughter $60,000, nephew $10,000, niece $50,000.\n2. **Split every gift in half.** The election covers both spouses' gifts, so Pat's half is $30,000, $5,000, and $25,000.\n3. **Apply Pat's own exclusion per donee.** Daughter: $30,000 - $19,000 = $11,000. Nephew: $5,000 is fully excluded, $0. Niece: $25,000 - $19,000 = $6,000.\n4. **Add Pat's taxable gifts.** $11,000 + $0 + $6,000 = $17,000.\n\nPat reports $17,000 of taxable gifts. On the exam, when gift splitting is elected, halve every gift to a third party by either spouse first, then take one $19,000 exclusion per donee for each spouse.",
+      "text": "1. **What the election covers.** It reaches every gift either spouse makes to a third party that year, not only the larger ones or Pat's own. So Pat is treated as making half of all three.\n2. **Pat's halves.** Daughter: $60,000 ÷ 2 = $30,000. Nephew: $10,000 ÷ 2 = $5,000. Niece: $50,000 ÷ 2 = $25,000.\n3. **Pat's exclusions.** She has $19,000 for each donee. Daughter: $30,000 - $19,000 = $11,000. Niece: $25,000 - $19,000 = $6,000. The nephew's $5,000 is fully excluded, and the unused $14,000 cannot be moved to another donee.\n4. **Total.** $11,000 + $0 + $6,000 = **$17,000**. Sam reports the same amount.\n\nThe most common slip is to split only Pat's own gift to the niece, which gives $6,000. Taking both spouses' exclusions, $38,000 a donee, from Pat's halves gives $0. Ignoring the election leaves her whole gift to the niece less one exclusion, $31,000.",
       "followups": [
         "What would Sam report without the election?",
         "Do Pat's split gifts use her own unified credit?",
         "What if Pat gave the niece only $30,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00898.mcq-explain-choices": 3,
     "MCQ-TCP-00898.mcq-concept": 3,
-    "MCQ-TCP-00898.mcq-steps": 1
+    "MCQ-TCP-00898.mcq-steps": 2
   }
 }

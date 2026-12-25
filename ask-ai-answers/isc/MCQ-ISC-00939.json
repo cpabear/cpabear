@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00939.mcq-steps.v1",
+      "id": "MCQ-ISC-00939.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Apply `WHERE`.** `CustomerID IN (101, 103)` keeps invoices 5001, 5003, 5004, and 5008. Customer 102 is not listed, so 5002 and 5005 are out.\n2. **Count the rows.** `COUNT(*)` = 4. The `CASE` does not remove any of them.\n3. **Compute the `CASE` for each row.**\n   - 5001, Paid: 0.\n   - 5003, Open: $18,000.\n   - 5004, Disputed: 0.\n   - 5008, Open: $6,000.\n4. **Sum the `CASE` values.** $0 + $18,000 + $0 + $6,000 = $24,000.\n\nThe query returns 4 and $24,000. On the exam, filter with `WHERE` first, then evaluate the `CASE` on every row that remains.",
+      "text": "1. **Filter the rows.** `IN (101, 103)` is a list, not a range, so customer 102's invoices are out. Four invoices remain: 5001, 5003, 5004, and 5008.\n2. **Count them.** `COUNT(*)` counts every row that `WHERE` kept. The `CASE` only computes a value for each row and removes none, so the count is 4.\n3. **Value of the CASE.** An invoice gives its amount only if its status is exactly Open. Invoice 5001 is Paid and 5004 is Disputed, so each gives $0. Invoices 5003 and 5008 are Open: $18,000 and $6,000.\n4. **Sum.** $0 + $18,000 + $0 + $6,000 = $24,000. The query returns **4; $24,000**.\n\nThe most common slip is to think that the `CASE` filters rows, which gives 2; $24,000. Counting disputed invoice 5004 as open, because it is unpaid, adds its $9,500 and gives $33,500. Reading `IN` as a range brings in customer 102 and gives 6; $99,000.",
       "followups": [
         "What would SUM(Amount) return for the same rows?",
-        "What would COUNT(*) be without the WHERE clause?",
-        "What if the CASE tested Status <> 'Paid' instead?"
+        "What would the query return without the WHERE clause?",
+        "What if the CASE had no ELSE?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00939.mcq-explain-choices": 3,
     "MCQ-ISC-00939.mcq-concept": 3,
-    "MCQ-ISC-00939.mcq-steps": 1
+    "MCQ-ISC-00939.mcq-steps": 2
   }
 }

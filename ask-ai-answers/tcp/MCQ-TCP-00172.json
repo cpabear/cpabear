@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00172.mcq-steps.v1",
+      "id": "MCQ-TCP-00172.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the son's taxable gift.** Cash is a present interest: $700,000 - $19,000 = $681,000.\n2. **Compute the charity's taxable gift.** $1,000,000 - $19,000 exclusion - $981,000 charitable deduction = $0. The income tax limit does not apply.\n3. **Find the exclusion left.** $15,000,000 - $14,800,000 used = $200,000.\n4. **Find the excess.** $681,000 - $200,000 = $481,000.\n5. **Apply 40%.** Cumulative transfers are far above $1,000,000: $481,000 × 40% = $192,400.\n\nAnswer: $192,400.\n\nWhen a gift tax question gives an income tax limit, set it aside. The gift tax charitable deduction has no percentage limit.",
+      "text": "1. **Son's gift.** Cash is a present interest, so the annual exclusion applies: $700,000 - $19,000 = $681,000.\n2. **Charity's gift.** The gift tax deduction for charity has no percentage limit, so it covers everything the exclusion leaves: $1,000,000 - $19,000 - $981,000 = $0. The $120,000 is an income tax limit and stays out.\n3. **Exclusion left.** Morgan has $200,000 of her basic exclusion amount, so that much of the son's gift bears no tax: $681,000 - $200,000 = $481,000.\n4. **Gift tax.** Her cumulative gifts are far above $1,000,000, so the rest is taxed at the top rate: $481,000 × 40% = **$192,400**.\n\nThe most common slip is to carry the income tax limit into the gift tax. That leaves $861,000 of the charity's gift taxable and gives $536,800. Ignoring the $200,000 of exclusion left gives $272,400, and skipping the son's annual exclusion gives $200,000.",
       "followups": [
-        "What is the tentative tax on $15,481,000?",
         "What if Morgan had given her son $500,000 instead?",
-        "Must Morgan file Form 709 for 2026?"
+        "Must Morgan file Form 709 for 2026?",
+        "What if Morgan had not made any earlier gifts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00172.mcq-explain-choices": 3,
     "MCQ-TCP-00172.mcq-concept": 1,
-    "MCQ-TCP-00172.mcq-steps": 1
+    "MCQ-TCP-00172.mcq-steps": 2
   }
 }

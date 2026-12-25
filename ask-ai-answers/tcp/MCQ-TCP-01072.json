@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01072.mcq-steps.v1",
+      "id": "MCQ-TCP-01072.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the shares afterward.** 100 old shares + 400 new shares = 500.\n2. **Identify the transferors.** Only Alex transfers property, so Kim's 100 shares do not count.\n3. **Test control.** 400 / 500 = 80%, which meets the 80% test.\n4. **Compute realized gain.** $1,000,000 - $400,000 = $600,000.\n5. **Recognized gain.** No boot, so $0 under §351.\n6. **Stock basis.** Land basis $400,000 - $0 boot + $0 gain = $400,000.\n\nThe answer is $0; $400,000. On the exam, measure control against the shares outstanding after the exchange, and count only shares held by transferors.",
+      "text": "1. **Whose shares count.** Section 351 looks at the stock owned afterward by those who transfer property in the exchange. Kim transfers nothing, so her 100 shares do not help Alex.\n2. **Shares outstanding afterward.** 100 + 400 = 500.\n3. **Control.** 400 ÷ 500 = 80%. The test is at least 80%, so exactly 80% is enough, and Alex passes alone.\n4. **Gain.** He realizes $1,000,000 - $400,000 = $600,000, but he receives only stock and no boot, so he recognizes $0.\n5. **Stock basis.** The stock takes the land's $400,000 basis, which keeps the $600,000 of gain alive until he sells. The answer is **$0; $400,000**.\n\nThe most tempting slip is to see that Kim is not a transferor and conclude that the exchange fails, which gives $600,000; $1,000,000. The first half is right, but Alex does not need her. Giving the stock its FMV basis, $0; $1,000,000, would erase the deferred gain.",
       "followups": [
+        "What if Alex had received only 300 shares?",
         "What if Panda also paid Alex $50,000 of cash?",
-        "Would 399 shares change the result?",
         "What is Panda's basis in the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01072.mcq-explain-choices": 3,
     "MCQ-TCP-01072.mcq-concept": 3,
-    "MCQ-TCP-01072.mcq-steps": 1
+    "MCQ-TCP-01072.mcq-steps": 2
   }
 }

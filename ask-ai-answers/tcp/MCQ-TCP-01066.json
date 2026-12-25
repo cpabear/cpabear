@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01066.mcq-steps.v1",
+      "id": "MCQ-TCP-01066.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Corporate tax.** 21% × $200,000 = $42,000.\n2. **After-tax profit.** $200,000 - $42,000 = $158,000.\n3. **Dividends paid.** Half of $158,000 = $79,000.\n4. **Riley's dividend tax.** 23.8% × $79,000 = $18,802.\n5. **Total current tax.** $42,000 + $18,802 = $60,802.\n6. **Check against the pass-through.** 37% × ($200,000 - 20% × $200,000) = 37% × $160,000 = $59,200, so the C corporation costs $1,602 more a year.\n\nThe answer is $60,802. On the exam, compute the corporate tax first, then tax only the part actually paid out as dividends.",
+      "text": "1. **Corporate tax.** The corporation is taxed on all of its profit, whether it keeps the money or pays it out: $200,000 × 21% = $42,000.\n2. **Profit after tax.** $200,000 - $42,000 = $158,000.\n3. **Dividends.** Half is paid out: $158,000 ÷ 2 = $79,000.\n4. **Riley's tax.** Only what he receives is taxed to him, at the dividend rate: $79,000 × 23.8% = $18,802.\n5. **Total.** $42,000 + $18,802 = **$60,802**.\n6. **What stays out.** The $79,000 the corporation keeps bears no second tax yet. The 37% rate and the QBI deduction apply only to a pass-through.\n\nThe most common slip is to stop at the corporate tax, $42,000, which would be right only if nothing were paid out. Counting only Riley's tax gives $18,802. Figuring the pass-through, $160,000 × 37%, gives $59,200, which is close but answers a different question.",
       "followups": [
-        "How would the answer change in the 35% bracket?",
         "What is the total tax if everything is paid out?",
-        "What does Riley owe when the kept profit is distributed?"
+        "What does Riley owe when the kept profit is distributed?",
+        "When can kept profit draw the accumulated earnings tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01066.mcq-explain-choices": 3,
     "MCQ-TCP-01066.mcq-concept": 3,
-    "MCQ-TCP-01066.mcq-steps": 1
+    "MCQ-TCP-01066.mcq-steps": 2
   }
 }

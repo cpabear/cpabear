@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00513.mcq-steps.v1",
+      "id": "MCQ-TCP-00513.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find Grizzly's gain on the land.** $600,000 FMV - $200,000 basis = $400,000.\n2. **Find Grizzly's tax.** 21% × $400,000 = $84,000.\n3. **Find the cash left to distribute.** $100,000 - $84,000 = $16,000.\n4. **Find what Alex receives.** Land at $600,000 + $16,000 of cash = $616,000.\n5. **Find Alex's gain.** $616,000 - $250,000 stock basis = $366,000, a capital gain.\n\nAnswer: $366,000.\n\nOn the exam, when the corporation pays its tax out of the assets it distributes, take the tax out first. The shareholder's amount realized is what is left after the corporation settles its own bill.",
+      "text": "1. **Grizzly's gain.** A liquidating C corporation is taxed as if it sold its assets at FMV: $600,000 - $200,000 = $400,000 on the land.\n2. **Grizzly's tax.** $400,000 × 21% = $84,000.\n3. **Cash left.** The tax is paid before anything reaches Alex: $100,000 - $84,000 = $16,000.\n4. **What Alex receives.** The land counts at its FMV, and the remaining cash comes with it: $600,000 + $16,000 = $616,000.\n5. **Alex's gain.** A liquidation is taxed to the shareholder like a sale of the stock, so subtract his stock basis: $616,000 - $250,000 = **$366,000**, a capital gain.\n\nThe most common slip is to give Alex all $100,000 of cash, as if there were no corporate tax, which gives $450,000. Leaving the cash out altogether gives $350,000. Answering $400,000 reports Grizzly's gain, the first level of tax. Alex's gain is a second level, measured from his own basis in the stock.",
       "followups": [
+        "What is Alex's basis in the land?",
         "What if Alex's stock basis were $700,000?",
-        "How much tax would Alex pay at 23.8%?",
         "What if Grizzly also had a $50,000 liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00513.mcq-explain-choices": 3,
     "MCQ-TCP-00513.mcq-concept": 3,
-    "MCQ-TCP-00513.mcq-steps": 1
+    "MCQ-TCP-00513.mcq-steps": 2
   }
 }

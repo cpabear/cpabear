@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00837.mcq-steps.v1",
+      "id": "MCQ-TCP-00837.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find who qualifies.** Sam is 67 and qualifies; Pat is 62 and does not. Starting amount: $6,000.\n2. **Pick the threshold.** On a joint return, the phase-out starts at $150,000 of MAGI.\n3. **Find the excess.** $180,000 - $150,000 = $30,000.\n4. **Compute the reduction.** 6% × $30,000 = $1,800.\n5. **Subtract.** $6,000 - $1,800 = $4,200.\n\nThe senior deduction is $4,200. On the exam, count only the spouses who are 65 or older, and use the joint threshold for a joint return.",
+      "text": "1. **Who qualifies.** The deduction is $6,000 for each taxpayer age 65 or older. Sam is 67 and qualifies. Pat is 62 and does not, so the couple starts with one $6,000.\n2. **Threshold.** The deduction phases out as income rises, and on a joint return the phase-out starts at $150,000 of MAGI.\n3. **Excess MAGI.** $180,000 - $150,000 = $30,000.\n4. **Reduction.** The deduction falls by 6% of the excess: $30,000 × 6% = $1,800.\n5. **Deduction.** $6,000 - $1,800 = **$4,200**.\n6. **What stays out.** Taking the standard deduction does not matter, because the senior deduction is allowed whether or not the couple itemizes.\n\nThe most common slip is to skip the phase-out, which gives $6,000. Giving Pat a deduction too gives $8,400. Using the $75,000 threshold for other filers makes the reduction $105,000 × 6% = $6,300, more than the deduction itself, which gives $0.",
       "followups": [
         "What if their MAGI were $240,000?",
-        "What would a single filer with the same MAGI get?",
+        "What if Sam and Pat filed separate returns?",
         "Is the $6,000 amount indexed for inflation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00837.mcq-explain-choices": 3,
     "MCQ-TCP-00837.mcq-concept": 1,
-    "MCQ-TCP-00837.mcq-steps": 1
+    "MCQ-TCP-00837.mcq-steps": 2
   }
 }

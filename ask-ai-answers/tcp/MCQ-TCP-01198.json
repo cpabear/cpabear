@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01198.mcq-steps.v2",
+      "id": "MCQ-TCP-01198.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with the building.** The lesser of $100,000 of depreciation or the $150,000 gain: $100,000.\n2. **Subtract §1250 recapture.** Straight-line depreciation leaves none: $100,000 - $0 = $100,000.\n3. **Compute the net §1231 gain.** $150,000 - $20,000 = $130,000.\n4. **Apply the limit.** The lesser of $100,000 or $130,000: $100,000.\n5. **Subtract the lookback.** The nonrecaptured 2023 loss: $100,000 - $30,000 = $70,000.\n\nThe answer is $70,000. On the exam, take the steps in the worksheet's order: depreciation, recapture, the net §1231 limit, then the lookback.",
+      "text": "1. **Starting amount.** Unrecaptured §1250 gain is the part of a building's gain that comes from depreciation. Take the lesser of the $100,000 of depreciation and the $150,000 gain: $100,000.\n2. **§1250 recapture.** It would come out first, but straight-line depreciation leaves none.\n3. **Net §1231 gain.** The machine's loss counts here: $150,000 - $20,000 = $130,000.\n4. **Limit.** The amount cannot exceed the net §1231 gain. $100,000 is below $130,000, so nothing is cut.\n5. **Lookback.** The 2023 loss makes $30,000 of this year's §1231 gain ordinary, and that comes out of the unrecaptured §1250 gain first: $100,000 - $30,000 = **$70,000**.\n\nThe most common slip is to stop before the lookback, which gives $100,000. Subtracting the machine's loss directly, instead of using it only in the limit, gives $80,000. Subtracting both the loss and the lookback gives $50,000.",
       "followups": [
         "How much of the gain is taxed at lower rates?",
         "What if the building's gain had been only $70,000?",
         "Where is the $30,000 of ordinary income reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01198.mcq-explain-choices": 4,
     "MCQ-TCP-01198.mcq-concept": 4,
-    "MCQ-TCP-01198.mcq-steps": 2
+    "MCQ-TCP-01198.mcq-steps": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01173.mcq-steps.v1",
+      "id": "MCQ-TCP-01173.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Gross profit.** $400,000 - $120,000 - $0 of selling expenses = $280,000.\n2. **Contract price.** No mortgage, so $400,000.\n3. **Gross profit percentage.** $280,000 ÷ $400,000 = 70%.\n4. **Separate the 2028 receipts.** Principal $100,000; interest $18,000 (6% × the $300,000 unpaid balance).\n5. **Gain on the principal.** $100,000 × 70% = $70,000.\n6. **Interest.** The $18,000 is ordinary interest income, not gain.\n\nThe answer is $70,000. On the exam, pull the interest out of each receipt before applying the gross profit percentage.",
+      "text": "1. **Gross profit.** $400,000 - $120,000 = $280,000.\n2. **Contract price.** The buyer assumes no mortgage, so it is the full $400,000.\n3. **Gross profit percentage.** $280,000 ÷ $400,000 = 70%. It is fixed in the year of sale and applies to every later payment.\n4. **Split the 2028 receipts.** The $100,000 installment is principal. The other $18,000 is a year's interest, $300,000 × 6%. It pays Logan for waiting, not for the land, so it is ordinary income reported on its own.\n5. **2028 gain.** $100,000 × 70% = **$70,000**. The other $30,000 of the installment is a tax-free recovery of basis.\n6. **Check.** Four payments of principal make $70,000 × 4 = $280,000, the whole gross profit.\n\nThe most common slip is to add the interest to the gain, which gives $88,000. Treating the whole installment as gain gives $100,000, and treating everything received as gain gives $118,000.",
       "followups": [
         "How much interest would Logan report in 2029?",
-        "What gain does Logan report in 2027?",
-        "What if the buyer had assumed a $100,000 mortgage?"
+        "What if the buyer had assumed a $100,000 mortgage?",
+        "What if Logan had elected out of the installment method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01173.mcq-explain-choices": 3,
     "MCQ-TCP-01173.mcq-concept": 3,
-    "MCQ-TCP-01173.mcq-steps": 1
+    "MCQ-TCP-01173.mcq-steps": 2
   }
 }

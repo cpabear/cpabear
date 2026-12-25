@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00525.mcq-steps.v1",
+      "id": "MCQ-TCP-00525.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find Bear Co.'s gain on the asset sale.** $2,000,000 - $800,000 = $1,200,000.\n2. **Find Bear Co.'s tax.** 21% × $1,200,000 = $252,000.\n3. **Find the cash left to distribute.** $2,000,000 - $252,000 = $1,748,000.\n4. **Find Jordan's gain in the liquidation.** $1,748,000 - $500,000 = $1,248,000.\n5. **Find Jordan's tax.** 23.8% × $1,248,000 = $297,024.\n6. **Add the two levels.** $252,000 + $297,024 = $549,024.\n\nAnswer: $549,024.\n\nOn the exam, check which sale the question asks about. Both $357,000 (the stock sale) and $252,000 (the corporate tax alone) appear as choices, and each is a real number from the comparison.",
+      "text": "1. **Bear Co.'s gain.** The corporation is the seller of the assets, so the first gain is its own: $2,000,000 - $800,000 = $1,200,000.\n2. **Bear Co.'s tax.** $1,200,000 × 21% = $252,000.\n3. **Cash left to distribute.** $2,000,000 - $252,000 = $1,748,000.\n4. **Jordan's gain.** The liquidation is taxed to him like a sale of his stock, so the proceeds are taxed a second time: $1,748,000 - $500,000 = $1,248,000.\n5. **Jordan's tax.** $1,248,000 × 23.8% = $297,024.\n6. **Total.** $252,000 + $297,024 = **$549,024**.\n\nThe most tempting slip is to answer for the other offer. Selling the stock costs $1,500,000 × 23.8% = $357,000, because the gain is taxed only once, to Jordan. For the asset sale, stopping at Bear Co.'s tax gives $252,000, and counting only Jordan's gives $297,024. Each is only part of the bill.",
       "followups": [
-        "What if Jordan's gains were taxed at 20%?",
+        "Why would a buyer still prefer the assets?",
         "What if the assets' basis were $1,500,000?",
-        "What if the buyer offered $2,500,000 instead?"
+        "How would an S corporation's asset sale be taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00525.mcq-explain-choices": 3,
     "MCQ-TCP-00525.mcq-concept": 4,
-    "MCQ-TCP-00525.mcq-steps": 1
+    "MCQ-TCP-00525.mcq-steps": 2
   }
 }

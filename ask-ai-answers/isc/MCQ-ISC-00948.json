@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00948.mcq-steps.v1",
+      "id": "MCQ-ISC-00948.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Read the function.** `SUBSTRING(InvoiceRef, 5, 2)` returns characters 5 and 6, counting from 1.\n2. **Apply it to each reference.** INV-IL-0041 gives IL. INV-NY-0042 gives NY. INVIL-0043 gives L-. inv-il-0044 gives il. INV-IL-0045 gives IL.\n3. **Compare with 'IL', case sensitive.** Only 0041 and 0045 match; il fails because of its case.\n4. **Add the amounts.** $5,000 + $2,500 = $7,500.\n\nThe answer is $7,500. On the exam, write out each string with position numbers under it before applying the function.",
+      "text": "1. **What the function reads.** `SUBSTRING(InvoiceRef, 5, 2)` starts at the fifth character, counting from 1, and takes two. In a reference keyed as intended, INV and a dash fill the first four places, so characters 5 and 6 are the state code.\n2. **References keyed correctly.** INV-IL-0041 and INV-IL-0045 give IL and pass. INV-NY-0042 gives NY and fails.\n3. **INVIL-0043.** The first dash is missing, so everything after INV sits one place to the left. Characters 5 and 6 are L-, which fails.\n4. **inv-il-0044.** The letters are in the right place, but the comparison is case sensitive, and il does not equal IL.\n5. **Total.** $5,000 + $2,500 = **$7,500**. Actual Illinois sales are $4,000 + $1,000 = $5,000 higher, and nothing in the result says so.\n\nThe most common slip is to treat `SUBSTRING` as a search for IL anywhere in the text, which adds INVIL-0043 and gives $11,500. Ignoring case adds inv-il-0044 and gives $8,500.",
       "followups": [
-        "What if the comparison were not case sensitive?",
+        "How do I find references in the wrong format?",
         "What would SUBSTRING(InvoiceRef, 1, 3) return?",
-        "How do I find references in the wrong format?"
+        "How could the query catch all four Illinois sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00948.mcq-explain-choices": 3,
     "MCQ-ISC-00948.mcq-concept": 3,
-    "MCQ-ISC-00948.mcq-steps": 1
+    "MCQ-ISC-00948.mcq-steps": 2
   }
 }

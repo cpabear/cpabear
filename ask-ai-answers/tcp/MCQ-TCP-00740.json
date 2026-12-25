@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00740.mcq-steps.v1",
+      "id": "MCQ-TCP-00740.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List each asset's price from the allocation.** Inventory $20,000, equipment $90,000, covenant $60,000, goodwill $280,000, for $450,000 in all.\n2. **Inventory.** $20,000 - $15,000 = $5,000, ordinary.\n3. **Equipment.** $90,000 - $10,000 = $80,000, less than the $100,000 of depreciation, so all §1245 ordinary income.\n4. **Covenant.** $60,000, ordinary income to Dakota.\n5. **Goodwill she built.** $280,000 - $0 = $280,000, long-term capital gain.\n6. **Total the ordinary income.** $5,000 + $80,000 + $60,000 = $145,000.\n\nAnswer: $145,000.\n\nWhen a business sale lists a covenant not to compete, pull it out of goodwill before totaling the capital gain.",
+      "text": "1. **The rule.** Selling a sole proprietorship is a sale of each asset, not of one thing called the business. Work down the allocation and give each gain its own character.\n2. **Inventory.** It is not a capital asset, so its gain is ordinary: $20,000 - $15,000 = $5,000.\n3. **Equipment.** $90,000 - $10,000 = $80,000. The gain is less than the $100,000 of depreciation, so all of it is §1245 recapture, which is ordinary.\n4. **Covenant.** The $60,000 pays Dakota to stay out of the business, so it is ordinary income with no basis against it.\n5. **Goodwill.** She built it, so it is a capital asset, and its $280,000 stays out.\n6. **Ordinary income.** $5,000 + $80,000 + $60,000 = **$145,000**.\n\nThe most common slip is the draft's, which puts the covenant with the goodwill and gives $85,000. Treating the equipment's gain as §1231 gain gives $65,000. Forgetting the inventory gives $140,000.",
       "followups": [
         "What if the equipment had sold for $120,000?",
-        "How much long-term capital gain does Dakota report?",
+        "What if Dakota had bought the goodwill and amortized it?",
         "What if the covenant ran for only one year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00740.mcq-explain-choices": 1,
     "MCQ-TCP-00740.mcq-concept": 3,
-    "MCQ-TCP-00740.mcq-steps": 1
+    "MCQ-TCP-00740.mcq-steps": 2
   }
 }

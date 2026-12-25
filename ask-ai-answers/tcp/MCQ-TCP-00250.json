@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00250.mcq-steps.v1",
+      "id": "MCQ-TCP-00250.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the taxes.** Income tax, $60,000: creditable. VAT, $30,000: not creditable, so deductible.\n2. **Taxable income.** $1,030,000 - $30,000 = $1,000,000.\n3. **U.S. tax before credits.** 21% × $1,000,000 = $210,000.\n4. **Foreign-source taxable income.** The VAT is a branch expense: $330,000 - $30,000 = $300,000.\n5. **Limitation.** $210,000 × $300,000 / $1,000,000 = $63,000.\n6. **Credit.** The smaller of $60,000 paid and $63,000: $60,000.\n7. **Tax after the credit.** $210,000 - $60,000 = $150,000.\n\nAnswer: $150,000.\n\nWhen a question lists several foreign taxes, sort them before computing anything. A noncreditable tax changes both taxable income and foreign-source income, so deduct it first; only then build the limitation fraction.",
+      "text": "1. **Sort the two taxes.** Only foreign income taxes can be credited. The $60,000 of income tax qualifies. The $30,000 of value-added tax does not, so it is deducted as a business expense.\n2. **Worldwide taxable income.** $1,030,000 - $30,000 = $1,000,000.\n3. **U.S. tax before credits.** $1,000,000 × 21% = $210,000.\n4. **Foreign-source taxable income.** The VAT is a cost of the branch, so it lowers the foreign share too: $330,000 - $30,000 = $300,000.\n5. **Limitation.** $210,000 × $300,000 ÷ $1,000,000 = $63,000.\n6. **Credit.** The $60,000 paid is below the limitation, so all of it is credited.\n7. **U.S. tax.** $210,000 - $60,000 = **$150,000**.\n\nThe most common slip is to leave the VAT out altogether. Taxable income then stays at $1,030,000, and the answer comes to $156,300. Crediting the VAT gives $147,000. Deducting the income tax gives $197,400, but Grizzly chose the credit.",
       "followups": [
-        "How much U.S. tax does deducting the VAT save?",
+        "What if the branch had paid $70,000 of income tax?",
         "Can Grizzly switch to deducting the tax next year?",
-        "What if Grizzly had chosen to deduct the income tax?"
+        "How much U.S. tax does deducting the VAT save?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00250.mcq-explain-choices": 3,
     "MCQ-TCP-00250.mcq-concept": 3,
-    "MCQ-TCP-00250.mcq-steps": 1
+    "MCQ-TCP-00250.mcq-steps": 2
   }
 }

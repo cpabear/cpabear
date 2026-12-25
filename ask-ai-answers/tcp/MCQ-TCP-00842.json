@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00842.mcq-steps.v1",
+      "id": "MCQ-TCP-00842.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute 90% of the current year's tax.** 90% × $60,000 = $54,000.\n2. **Compute the prior-year test.** 2026 AGI of $400,000 exceeded $150,000, so use 110%: 110% × $80,000 = $88,000.\n3. **Take the lesser.** Required annual payment: $54,000.\n4. **Subtract withholding.** $54,000 - $30,000 = $24,000.\n5. **Divide into installments.** $24,000 ÷ 4 = $6,000.\n\nEach quarterly payment is $6,000. On the exam, compute both safe harbors every time and take the lesser, even for a high-income client.",
+      "text": "1. **Current-year test.** 90% of the 2027 tax: $60,000 × 90% = $54,000.\n2. **Prior-year test.** Taylor's 2026 AGI of $400,000 was above $150,000, so it takes 110% of the 2026 tax: $80,000 × 110% = $88,000.\n3. **Required annual payment.** Meeting either test avoids the penalty, so take the lesser: $54,000. When income falls, the current-year test is often the lower one.\n4. **Withholding.** It counts toward the requirement, and it is treated as paid evenly: $54,000 - $30,000 = $24,000 left to pay.\n5. **Each installment.** $24,000 ÷ 4 = **$6,000**.\n\nThe most common slip is to think that high income forces the prior-year test, which gives ($88,000 - $30,000) ÷ 4 = $14,500. High income raises that test from 100% to 110%, but it never takes the current-year test away. Ignoring the withholding gives $13,500. Aiming for all of the 2027 tax gives $7,500.",
       "followups": [
         "What if the 2027 tax were $100,000 instead?",
         "How much will Taylor owe with the 2027 return?",
         "Is the penalty figured separately for each installment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00842.mcq-explain-choices": 3,
     "MCQ-TCP-00842.mcq-concept": 3,
-    "MCQ-TCP-00842.mcq-steps": 1
+    "MCQ-TCP-00842.mcq-steps": 2
   }
 }

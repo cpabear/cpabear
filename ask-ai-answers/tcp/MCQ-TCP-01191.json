@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01191.mcq-steps.v1",
+      "id": "MCQ-TCP-01191.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the gross profit percentage.** ($300,000 - $90,000) ÷ $300,000 = 70%.\n2. **Find the unpaid balance.** $240,000 note - $60,000 collected in 2025 = $180,000.\n3. **Compute the note's basis.** $180,000 × (100% - 70%) = $54,000.\n4. **Value the note.** A gift or cancellation uses FMV, $150,000, but Blake is related, so the value is at least the $180,000 face.\n5. **Compute the gain.** $180,000 - $54,000 = $126,000, long-term capital gain like the land.\n\nThe answer is $126,000. On the exam, when a note is canceled, check first whether the obligor is related: if so, use the face amount.",
+      "text": "1. **Gross profit percentage.** ($300,000 - $90,000) ÷ $300,000 = 70%.\n2. **Unpaid balance.** One installment has been collected: $240,000 - $60,000 = $180,000.\n3. **Note's basis.** Of each unpaid dollar, 70 cents is gain not yet reported, so only the other 30% is basis: $180,000 × 30% = $54,000.\n4. **Why there is gain.** Canceling the note is a disposition, even as a gift, and it ends the deferral.\n5. **Value of the note.** A gift is normally measured at FMV, $150,000. Blake owes the note and is Casey's son, so the value is at least the $180,000 face.\n6. **Gain.** $180,000 - $54,000 = **$126,000**, long-term capital gain like the land's.\n\nThe most common slip is to use the $150,000 FMV, which gives $96,000. Applying 70% to that FMV gives $105,000. The draft's $0 misses the disposition, because no cash changed hands and the land was sold in 2024.",
       "followups": [
         "What if the note's FMV had exceeded its face?",
         "How much gain would collecting every payment have produced?",
         "What if Casey canceled the note after the 2026 payment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01191.mcq-explain-choices": 3,
     "MCQ-TCP-01191.mcq-concept": 3,
-    "MCQ-TCP-01191.mcq-steps": 1
+    "MCQ-TCP-01191.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00845.mcq-steps.v1",
+      "id": "MCQ-TCP-00845.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the amount realized.** The charity takes over the $50,000 mortgage, so the amount realized is $50,000.\n2. **Split the value into sale and gift.** Sale: $50,000. Gift: $200,000 - $50,000 = $150,000.\n3. **Allocate basis to the sale.** $40,000 × $50,000 ÷ $200,000 = $10,000.\n4. **Compute the gain.** $50,000 - $10,000 = $40,000.\n5. **Classify it.** Jordan held the land 8 years, so the gain is long-term capital gain.\n\nJordan recognizes $40,000 of gain. On the exam, treat any debt the charity takes over as cash received, then prorate the basis.",
+      "text": "1. **Why there is a sale.** Jordan gets no cash, but the charity takes over a $50,000 debt. Being freed of a debt counts as an amount realized, so this is a bargain sale: part sale, part gift.\n2. **Amount realized.** $50,000.\n3. **Share sold.** Compare it with the land's value: $50,000 ÷ $200,000 = 25%. The other 75% is a gift.\n4. **Basis of the part sold.** Basis is split in the same proportion, so the sale cannot use all of it: $40,000 × 25% = $10,000.\n5. **Gain.** $50,000 - $10,000 = **$40,000**, long-term capital gain after 8 years.\n6. **What stays out.** Jordan's AGI limits the charitable deduction, not the gain.\n\nThe most common slip is to subtract the whole $40,000 basis, which gives $10,000. Seeing only a gift gives $0. Taxing all of the land's appreciation gives $160,000, but the appreciation in the part given away is never taxed.",
       "followups": [
-        "What is Jordan's charitable deduction before the floor?",
+        "What is Jordan's charitable deduction after the 0.5% floor?",
         "What if the land had been held only 10 months?",
-        "How much basis goes with the gift part?"
+        "What if the land had no mortgage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00845.mcq-explain-choices": 3,
     "MCQ-TCP-00845.mcq-concept": 3,
-    "MCQ-TCP-00845.mcq-steps": 1
+    "MCQ-TCP-00845.mcq-steps": 2
   }
 }

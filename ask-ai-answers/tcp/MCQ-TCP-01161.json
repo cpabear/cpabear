@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01161.mcq-steps.v2",
+      "id": "MCQ-TCP-01161.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Computers: find the basis.** $40,000 cost - $40,000 bonus depreciation = $0.\n2. **Computers: find the gain.** $12,000 - $0 = $12,000.\n3. **Computers: recapture.** Lesser of the $12,000 gain or $40,000 of depreciation = $12,000.\n4. **Truck: find the basis.** $70,000 - $42,000 = $28,000.\n5. **Truck: find the gain.** $75,000 - $28,000 = $47,000.\n6. **Truck: recapture.** Lesser of the $47,000 gain or $42,000 of depreciation = $42,000. The other $5,000 is §1231 gain.\n7. **Add the recapture.** $12,000 + $42,000 = $54,000.\n\nThe answer is $54,000. On the exam, compute recapture one asset at a time, as the lesser of that asset's gain or its depreciation.",
+      "text": "1. **The rule.** Depreciation reduced ordinary income, so §1245 makes the gain ordinary up to all of the depreciation taken. Work each asset by itself, as the lesser of its gain and its depreciation.\n2. **Computers: gain.** Bonus depreciation cut the basis to $40,000 - $40,000 = $0, so the whole $12,000 price is gain.\n3. **Computers: recapture.** Bonus depreciation counts like any other. The $12,000 gain is less than $40,000, so all of it is ordinary.\n4. **Truck: gain.** The basis is $70,000 - $42,000 = $28,000, and the gain is $75,000 - $28,000 = $47,000.\n5. **Truck: recapture.** It stops at the $42,000 of depreciation. The other $5,000 is the price above original cost, which is §1231 gain.\n6. **Total.** $12,000 + $42,000 = **$54,000**.\n\nThe most common slip is to make the truck's whole gain ordinary, which gives $59,000. Adding up the depreciation without comparing it with each gain gives $82,000. Leaving bonus depreciation out of recapture gives $42,000.",
       "followups": [
         "How is the truck's $5,000 §1231 gain taxed?",
         "What if Bear had elected out of bonus depreciation?",
         "Would a loss on the computers reduce the truck's recapture?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01161.mcq-explain-choices": 4,
     "MCQ-TCP-01161.mcq-concept": 2,
-    "MCQ-TCP-01161.mcq-steps": 2
+    "MCQ-TCP-01161.mcq-steps": 3
   }
 }

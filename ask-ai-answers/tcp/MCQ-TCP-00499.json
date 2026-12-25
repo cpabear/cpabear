@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00499.mcq-steps.v1",
+      "id": "MCQ-TCP-00499.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find net earnings from self-employment.** 92.35% × $100,000 = $92,350.\n2. **Find the self-employment tax.** 15.3% × $92,350 = $14,129.55, or $14,130 rounded.\n3. **Find the S corporation's payroll tax.** 7.65% withheld from Jordan plus 7.65% paid by the corporation: 15.3% × $40,000 = $6,120.\n4. **Confirm the rest is free of both taxes.** The $100,000 - $40,000 = $60,000 left after the salary passes through to Jordan with no payroll or self-employment tax.\n5. **Find the difference.** $14,130 - $6,120 = $8,010.\n\nAnswer: $8,010.\n\nOn the exam, apply the 92.35% to self-employment income only. Wages bear payroll tax on the full salary, with no 92.35% factor.",
+      "text": "1. **LLC: what is taxed.** With no election, a single-member LLC is disregarded, so Jordan pays self-employment tax on the whole profit, whatever he takes out.\n2. **LLC: base.** Net earnings from self-employment are only 92.35% of the profit: $100,000 × 92.35% = $92,350.\n3. **LLC: tax.** $92,350 × 15.3% = $14,129.55, or $14,130.\n4. **S corporation: base.** Payroll tax falls only on salary, and the salary must be reasonable: $40,000. The other $60,000 passes through free of both taxes.\n5. **S corporation: tax.** Jordan and the corporation each pay 7.65%, or 15.3% together, on the full salary: $40,000 × 15.3% = $6,120.\n6. **Savings.** $14,130 - $6,120 = **$8,010**.\n\nThe most common slip is to forget the 92.35% factor for the LLC, which gives $9,180. Counting only the half withheld from Jordan's pay gives $11,070. Paying no salary at all would seem to save $14,130, but Jordan works in the business, so it must pay him.",
       "followups": [
         "How much would a $50,000 salary save instead?",
-        "Is the employer's half of payroll tax deductible?",
+        "Is the additional Medicare tax ever part of this?",
         "What if Jordan's LLC had two members?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00499.mcq-explain-choices": 3,
     "MCQ-TCP-00499.mcq-concept": 3,
-    "MCQ-TCP-00499.mcq-steps": 1
+    "MCQ-TCP-00499.mcq-steps": 2
   }
 }

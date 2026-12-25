@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00707.mcq-steps.v1",
+      "id": "MCQ-TCP-00707.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute gross profit.** $500,000 - $150,000 = $350,000.\n2. **Compare the mortgage with basis.** $250,000 - $150,000 = $100,000 of excess, treated as a 2027 payment.\n3. **Compute the contract price.** $500,000 - $250,000 + $100,000 = $350,000.\n4. **Compute the gross profit percentage.** $350,000 ÷ $350,000 = 100%.\n5. **Total the 2027 payments.** $50,000 cash + $100,000 deemed payment = $150,000.\n6. **Compute the 2027 gain.** 100% × $150,000 = $150,000.\n\nAnswer: $150,000.\n\nWhenever the assumed mortgage is larger than basis, expect a 100% gross profit percentage and a deemed payment in the year of sale. The 2027 gain is then the cash plus the excess.",
+      "text": "1. **Gross profit.** $500,000 - $150,000 = $350,000.\n2. **Mortgage over basis.** A mortgage the buyer assumes is normally not a payment. Relief from it first recovers the seller's basis. Here it is larger than the whole basis, and the excess counts as a payment in the year of sale: $250,000 - $150,000 = $100,000.\n3. **Contract price.** Take out the mortgage and put the excess back: $500,000 - $250,000 + $100,000 = $350,000.\n4. **Gross profit percentage.** $350,000 ÷ $350,000 = 100%. The mortgage used up all of the basis, so every other dollar is gain.\n5. **2027 payments.** $50,000 of cash + $100,000 of excess = $150,000.\n6. **2027 gain.** $150,000 × 100% = **$150,000**.\n\nThe most common slip is to count only the cash, which gives $50,000. Counting only the excess gives $100,000. Ignoring the excess and dividing by the selling price gives 70% of the cash, $35,000.",
       "followups": [
         "How much gain does Jordan recognize in 2028?",
         "What if Jordan's basis had been $300,000?",
         "What if the buyer paid no cash at closing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00707.mcq-explain-choices": 1,
     "MCQ-TCP-00707.mcq-concept": 3,
-    "MCQ-TCP-00707.mcq-steps": 1
+    "MCQ-TCP-00707.mcq-steps": 2
   }
 }

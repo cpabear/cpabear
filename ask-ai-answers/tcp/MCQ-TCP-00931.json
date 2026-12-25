@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00931.mcq-steps.v1",
+      "id": "MCQ-TCP-00931.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check control.** Jordan owns all of Polar's stock afterward, so §351 applies.\n2. **Compute realized gain.** Amount realized: $170,000 of stock + $30,000 of debt relief = $200,000. Realized gain: $200,000 - $120,000 = $80,000.\n3. **Identify boot.** The loan has no business purpose, so under §357(b) all $30,000 is boot.\n4. **Compute recognized gain.** The lesser of $80,000 and $30,000: $30,000.\n5. **Compute stock basis.** $120,000 basis - $30,000 liability + $30,000 gain = $120,000.\n\nThe answer is $30,000; $120,000. On the exam, read the facts behind any liability: a personal debt taken on just before the transfer is a §357(b) signal.",
+      "text": "1. **Does §351 apply?** Jordan owns all of the stock afterward, well over the required 80%. So gain is taxed only to the extent of boot.\n2. **Realized gain.** Relief from the loan is part of what Jordan receives: $170,000 + $30,000 - $120,000 = $80,000.\n3. **Boot.** A liability the corporation assumes is usually not boot. This assumption has no business purpose, so §357(b) treats the entire $30,000 as boot.\n4. **Recognized gain.** The lesser of the $30,000 of boot and the $80,000 realized: $30,000.\n5. **Stock basis.** Subtract the liability, because Jordan has already received that value, and add the gain, because it has been taxed: $120,000 - $30,000 + $30,000 = $120,000. The answer is **$30,000; $120,000**.\n\nThe most common slip is to treat the loan like an ordinary mortgage, which gives $0; $90,000. Leaving the recognized gain out of basis gives $30,000; $90,000. Taxing the whole gain, as if §351 did not apply, gives $80,000; $170,000.",
       "followups": [
         "What is Polar's basis in the equipment?",
         "What if the loan were $150,000 with a business purpose?",
-        "Does §357(b) disqualify the whole §351 exchange?"
+        "What if Jordan also received $10,000 of cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00931.mcq-explain-choices": 1,
     "MCQ-TCP-00931.mcq-concept": 3,
-    "MCQ-TCP-00931.mcq-steps": 1
+    "MCQ-TCP-00931.mcq-steps": 2
   }
 }

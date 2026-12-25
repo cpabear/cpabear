@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01175.mcq-steps.v2",
+      "id": "MCQ-TCP-01175.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Adjusted basis.** $200,000 - $150,000 = $50,000.\n2. **Gain.** $160,000 - $50,000 = $110,000.\n3. **§1245 recapture.** The lesser of the $110,000 gain or the $150,000 of depreciation = $110,000, all recognized in 2027.\n4. **Installment gain.** $160,000 - $50,000 - $110,000 = $0, so the gross profit percentage is 0%.\n5. **2027 total.** $110,000 of recapture + 0% × $20,000 = $110,000.\n\nThe answer is $110,000. On the exam, take the recapture out of the gain first and run only what is left through the installment method.",
+      "text": "1. **Gain.** The adjusted basis is $200,000 - $150,000 = $50,000, so the gain is $160,000 - $50,000 = $110,000.\n2. **§1245 recapture.** It is the lesser of the $110,000 gain and the $150,000 of depreciation, so the whole $110,000 is ordinary income.\n3. **When it is taxed.** The installment method never defers recapture. Recapture takes back deductions Riley has already used, so it is recognized in the year of sale, however little cash comes in.\n4. **What is left to spread.** The recapture is added to basis, so it is not taxed again as payments arrive: $160,000 - $50,000 - $110,000 = $0.\n5. **2027 gain.** $110,000 + $0 = **$110,000**, although Riley received only $20,000 at closing.\n\nThe most common slip is to run the whole gain through the installment method: $110,000 ÷ $160,000 = 68.75%, and 68.75% of $20,000 is $13,750. Capping the recapture at the cash received gives $20,000. Recapturing all $150,000 of depreciation goes past the gain.",
       "followups": [
         "What if the equipment sold for $260,000?",
         "How much gain does Riley recognize in 2028?",
         "What if Riley had taken only $80,000 of depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01175.mcq-explain-choices": 4,
     "MCQ-TCP-01175.mcq-concept": 4,
-    "MCQ-TCP-01175.mcq-steps": 2
+    "MCQ-TCP-01175.mcq-steps": 3
   }
 }

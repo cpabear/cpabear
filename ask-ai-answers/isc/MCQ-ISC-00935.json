@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00935.mcq-steps.v1",
+      "id": "MCQ-ISC-00935.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the rows with a value.** Amount is present for 301 ($1,800), 303 ($650), 304 ($0), and 305 ($2,400). Orders 302 and 306 are NULL.\n2. **Compute `COUNT(Amount)`.** It counts the rows with a value: 4. The zero counts, because it is a known amount.\n3. **Compute `MIN(Amount)`.** Compare the four values present: $0 is less than $650, $1,800, and $2,400, so the minimum is $0. The NULLs are ignored.\n\nThe query returns 4 and $0. On the exam, cross out the NULL rows before applying any aggregate except `COUNT(*)`, and keep the zeros.",
+      "text": "1. **Rows with an amount.** Every aggregate function except `COUNT(*)` skips NULLs, so set aside orders 302 and 306 first. That leaves 301 ($1,800), 303 ($650), 304 ($0), and 305 ($2,400).\n2. **Why order 304 stays.** A zero is a known amount: the replacement is free. A NULL means that nobody has recorded the amount yet. Only the NULLs are skipped.\n3. **Priced.** `COUNT(Amount)` counts the values that are present: 4.\n4. **Smallest.** `MIN(Amount)` compares the same four values, and $0 is the lowest. The query returns **4; $0**.\n5. **Check.** The table has 6 rows, and 6 - 2 = 4. The gap of 2 is the number of orders not yet priced, which a reviewer should follow up.\n\nThe most common slip is to treat the zero as missing, which gives 3; $650. Counting every row, as `COUNT(*)` does, gives 6; $0. Treating NULL as the lowest value gives 6; NULL.",
       "followups": [
-        "What would COUNT(*) return for this table?",
         "What would SUM(Amount) return?",
-        "Is a zero amount ever treated like a NULL?"
+        "How would AVG(Amount) treat the zero?",
+        "How could I list the orders not yet priced?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00935.mcq-explain-choices": 3,
     "MCQ-ISC-00935.mcq-concept": 1,
-    "MCQ-ISC-00935.mcq-steps": 1
+    "MCQ-ISC-00935.mcq-steps": 2
   }
 }

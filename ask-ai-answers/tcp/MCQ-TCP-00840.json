@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00840.mcq-steps.v1",
+      "id": "MCQ-TCP-00840.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure the flood loss.** The decline in value, $25,000, is less than the $200,000 basis, so use $25,000. Subtract insurance: $25,000 - $10,000 = $15,000.\n2. **Subtract the $100 floor.** $15,000 - $100 = $14,900.\n3. **Compute 10% of AGI.** 10% × $80,000 = $8,000.\n4. **Subtract it.** $14,900 - $8,000 = $6,900.\n5. **Screen out the car loss.** It was not from a declared disaster, and Alex has no casualty gains, so it is not deductible.\n\nAlex deducts $6,900. On the exam, first ask whether each loss came from a declared disaster, then apply the $100 and 10% floors in that order.",
+      "text": "1. **Which losses count.** With no casualty gains, a personal casualty loss is deductible only if it comes from a declared disaster. The flood qualifies. The car accident does not, so its $3,000 stays out.\n2. **Size of the flood loss.** Use the lesser of the decline in value, $25,000, and the home's basis, $200,000: $25,000.\n3. **Insurance.** Only the part Alex bears is a loss: $25,000 - $10,000 = $15,000.\n4. **$100 floor.** It applies to each casualty: $15,000 - $100 = $14,900.\n5. **10% of AGI.** Only the loss above this amount is deductible: $80,000 × 10% = $8,000.\n6. **Deduction.** $14,900 - $8,000 = **$6,900**.\n\nThe most common slip is to stop after the $100 floor, which gives $14,900. Deducting the car loss too adds $3,000 - $100 = $2,900 and gives $9,800. Forgetting the $100 floor gives $7,000.",
       "followups": [
         "What if Alex's AGI were $150,000?",
         "How would a casualty gain change the car loss?",
         "What if the home's basis were only $20,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00840.mcq-explain-choices": 3,
     "MCQ-TCP-00840.mcq-concept": 1,
-    "MCQ-TCP-00840.mcq-steps": 1
+    "MCQ-TCP-00840.mcq-steps": 2
   }
 }

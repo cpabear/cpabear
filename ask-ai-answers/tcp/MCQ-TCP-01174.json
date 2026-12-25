@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01174.mcq-steps.v1",
+      "id": "MCQ-TCP-01174.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test the mortgage.** Basis plus selling expenses = $300,000 + $20,000 = $320,000. The $200,000 mortgage does not exceed it, so there is no deemed payment.\n2. **Gross profit.** $800,000 - $300,000 - $20,000 = $480,000.\n3. **Contract price.** $800,000 - $200,000 = $600,000.\n4. **Gross profit percentage.** $480,000 ÷ $600,000 = 80%.\n5. **2027 gain.** $120,000 received at closing × 80% = $96,000.\n6. **Check.** Total payments are $120,000 + 4 × $120,000 = $600,000, and 80% of that is $480,000, the gross profit.\n\nThe answer is $96,000. On the exam, compare the mortgage with basis plus selling expenses before you compute the contract price.",
+      "text": "1. **Test the mortgage.** An assumed mortgage counts as a payment only to the extent it exceeds basis plus selling expenses: $300,000 + $20,000 = $320,000. The $200,000 mortgage is less, so none of it is a payment.\n2. **Gross profit.** This is the total gain to spread: $800,000 - $300,000 - $20,000 = $480,000.\n3. **Contract price.** Leave out the mortgage, because Panda never collects that part of the price from the buyer: $800,000 - $200,000 = $600,000.\n4. **Gross profit percentage.** $480,000 ÷ $600,000 = 80%.\n5. **2027 gain.** Only the $120,000 at closing was received: $120,000 × 80% = **$96,000**.\n6. **Check.** All five payments total $600,000, and $600,000 × 80% = $480,000.\n\nThe most common slip is to divide by the $800,000 selling price, which gives 60% and $72,000 and would leave some gain untaxed. Taking the selling expenses off the payment too gives $80,000. Subtracting the mortgage from gross profit as well gives $56,000.",
       "followups": [
         "What if the mortgage had been $350,000?",
         "What gain does Panda recognize in 2028?",
         "How would the answer change with no selling expenses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01174.mcq-explain-choices": 3,
     "MCQ-TCP-01174.mcq-concept": 3,
-    "MCQ-TCP-01174.mcq-steps": 1
+    "MCQ-TCP-01174.mcq-steps": 2
   }
 }

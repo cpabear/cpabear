@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01071.mcq-steps.v1",
+      "id": "MCQ-TCP-01071.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm control.** Riley (80 shares) and Pat (20 shares) are both transferors and own 100%, so §351 applies.\n2. **Compute realized gain.** $50,000 FMV - $44,000 basis = $6,000.\n3. **Identify boot.** $10,000 of cash.\n4. **Recognized gain.** The lesser of boot and realized gain: $6,000.\n5. **Stock basis.** $44,000 - $10,000 boot + $6,000 gain = $40,000.\n6. **Corporation's basis.** $44,000 + $6,000 = $50,000.\n\nThe answer is $6,000; $40,000. On the exam, always compute realized gain first, since it caps the gain recognized on boot.",
+      "text": "1. **Does §351 apply?** Riley and Pat both transfer property, since cash counts, and together they own all of the stock. So Pat is taxed only because she also receives cash.\n2. **Realized gain.** She receives $40,000 of stock and $10,000 of cash: $40,000 + $10,000 - $44,000 = $6,000.\n3. **Recognized gain.** The cash is boot, which triggers gain, but never more than there is to tax. The lesser of $10,000 and $6,000 is $6,000.\n4. **Stock basis.** Subtract the cash she took out and add the gain already taxed: $44,000 - $10,000 + $6,000 = $40,000. The answer is **$6,000; $40,000**.\n5. **What stays out.** The $70,000 original cost, because the $44,000 adjusted basis already reflects it.\n\nThe most common slip is to tax all of the boot, which gives $10,000; $44,000. Forgetting to subtract the cash gives a basis of $50,000, which is Grizzly's basis in the equipment. Treating the cash as tax-free gives $0; $34,000.",
       "followups": [
         "What if the boot were only $5,000?",
-        "How is Riley's stock basis figured?",
-        "Does the equipment's $70,000 original cost matter?"
+        "What is Riley's stock basis?",
+        "What if Pat's basis had been $55,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01071.mcq-explain-choices": 3,
     "MCQ-TCP-01071.mcq-concept": 3,
-    "MCQ-TCP-01071.mcq-steps": 1
+    "MCQ-TCP-01071.mcq-steps": 2
   }
 }

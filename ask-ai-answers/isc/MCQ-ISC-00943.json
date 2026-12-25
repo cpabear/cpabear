@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00943.mcq-steps.v1",
+      "id": "MCQ-ISC-00943.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the keys on each side.** Receipts: D-21, D-22, D-22, D-23. BankDeposits: D-21, D-22, D-24.\n2. **Count matched pairs.** D-21: 1 receipt × 1 deposit = 1. D-22: 2 receipts × 1 deposit = 2. Matched rows: 3.\n3. **Add unmatched rows from the left.** Receipt 804 (D-23) has no deposit: +1.\n4. **Add unmatched rows from the right.** Deposit D-24 has no receipt: +1.\n5. **Total.** 3 + 1 + 1 = 5.\n\nThe answer is 5. On the exam, count a full outer join as matched pairs plus the unmatched rows from each side, and multiply when a key repeats.",
+      "text": "1. **What the join keeps.** A full outer join returns every matched pair, plus the rows on either side that have no match. Count the three groups separately.\n2. **Matched pairs.** A join pairs a row with every row that has the same key, so multiply the counts. D-21 has 1 receipt × 1 deposit = 1 row. D-22 has 2 receipts × 1 deposit = 2 rows. Together, 1 + 2 = 3.\n3. **Receipts with no deposit.** Receipt 804 points to D-23, which is not in the bank file. The join keeps it, with NULLs on the bank side: 1 row.\n4. **Deposits with no receipt.** D-24 is only in the bank file: 1 row.\n5. **Total.** 3 + 1 + 1 = **5**. The amounts play no part, because the join compares only deposit references.\n\nThe most common slip is to give each deposit reference one row, which gives 4. Stopping at the matched rows gives 3, the inner join's count.",
       "followups": [
-        "What would an inner join return for these tables?",
+        "How would I list only the unmatched items?",
         "How many rows if D-22 appeared twice in BankDeposits?",
         "Why not use UNION ALL for this reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00943.mcq-explain-choices": 3,
     "MCQ-ISC-00943.mcq-concept": 3,
-    "MCQ-ISC-00943.mcq-steps": 1
+    "MCQ-ISC-00943.mcq-steps": 2
   }
 }

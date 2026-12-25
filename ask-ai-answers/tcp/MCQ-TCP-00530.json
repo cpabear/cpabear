@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00530.mcq-steps.v1",
+      "id": "MCQ-TCP-00530.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the basis contributed.** The building's adjusted basis: $180,000.\n2. **Subtract the liability the partnership assumes.** $180,000 - $90,000 = $90,000.\n3. **Find Pat's share of the mortgage.** The partners share it equally: $90,000 / 3 = $30,000.\n4. **Add her share.** $90,000 + $30,000 = $120,000.\n5. **Check for gain.** Net relief is $90,000 - $30,000 = $60,000, less than her $180,000 basis, so no gain and no further adjustment.\n\nAnswer: $120,000.\n\nOn the exam, the liability enters outside basis twice, once out in full and once back in at the partner's share. Write both lines before you total.",
+      "text": "1. **Starting point.** A §721 contribution is not a sale, so Pat carries over the building's adjusted basis, not its value: $180,000.\n2. **Mortgage leaves Pat.** The partnership assumes the debt, which counts as cash paid to her and lowers her basis: $180,000 - $90,000 = $90,000.\n3. **Her share comes back.** As a partner, she is still responsible for one-third of the partnership's debt. That counts as cash she puts in: $90,000 ÷ 3 = $30,000.\n4. **Outside basis.** $90,000 + $30,000 = **$120,000**.\n5. **Gain check.** Her net relief is $90,000 - $30,000 = $60,000, less than her $180,000 basis, so she recognizes no gain and nothing more is adjusted.\n\nThe most common slip is to use the building's value, which gives $330,000 - $90,000 = $240,000. That is what her interest is worth, not her basis. Adding her share of the mortgage without first subtracting the whole mortgage gives $210,000, and ignoring the mortgage gives $180,000.",
       "followups": [
-        "Could Pat face the 7-year rules on a later distribution?",
-        "What if the building were worth $500,000?",
+        "What is Kim's outside basis?",
+        "What is the partnership's basis in the building?",
         "What if Pat's basis in the building were $40,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00530.mcq-explain-choices": 1,
     "MCQ-TCP-00530.mcq-concept": 3,
-    "MCQ-TCP-00530.mcq-steps": 1
+    "MCQ-TCP-00530.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01197.mcq-steps.v2",
+      "id": "MCQ-TCP-01197.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the amount realized.** Cash plus liability relief: $200,000 + $60,000 = $260,000.\n2. **Compute the gain.** $260,000 - $140,000 outside basis = $120,000.\n3. **Identify the hot assets.** The §1245 recapture ($25,000) and the uncollected receivables of a cash-method partnership ($15,000). The investment land is not a hot asset.\n4. **Compute the ordinary part.** $25,000 + $15,000 = $40,000, on Form 4797, Part II.\n5. **Compute the capital part.** $120,000 - $40,000 = $80,000, long-term because she held the interest for eight years.\n\nThe answer is $80,000. On the exam, check that liabilities appear on both sides: in outside basis and in the amount realized.",
+      "text": "1. **Amount realized.** The buyer takes over Morgan's share of the liabilities, and that relief counts like cash: $200,000 + $60,000 = $260,000. Her outside basis already includes the same share, so leaving it out here would understate the gain.\n2. **Total gain.** $260,000 - $140,000 = $120,000.\n3. **Hot assets.** Section 751 makes her share of this income ordinary. The §1245 recapture counts, $25,000, and so do the uncollected receivables of a cash-method partnership, $15,000: $25,000 + $15,000 = $40,000.\n4. **What stays out.** Land held as an investment is not a hot asset, so its $30,000 remains in the capital part.\n5. **Capital gain.** $120,000 - $40,000 = **$80,000**, long-term after eight years.\n\nThe most common slip is to leave out the liabilities, which gives $20,000. Treating the land's gain as ordinary too gives $50,000. Counting the recapture but not the receivables gives $95,000.",
       "followups": [
         "What if Morgan had held the interest for ten months?",
         "How would $10,000 of inventory gain change the answer?",
         "What if the buyer paid $250,000 in cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01197.mcq-explain-choices": 4,
     "MCQ-TCP-01197.mcq-concept": 4,
-    "MCQ-TCP-01197.mcq-steps": 2
+    "MCQ-TCP-01197.mcq-steps": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00166.mcq-steps.v1",
+      "id": "MCQ-TCP-00166.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Write the relationship.** Gift + tax = $700,000, and tax = 40% × gift.\n2. **Combine.** Gift × 1.40 = $700,000.\n3. **Solve.** $700,000 ÷ 1.40 = $500,000.\n4. **Check.** Tax: $500,000 × 40% = $200,000. $500,000 + $200,000 = $700,000.\n\nAnswer: $500,000.\n\nWhen a donor pays the gift tax out of a fixed fund, divide the fund by 1 plus the rate. Subtracting 40% of the fund gives the estate tax result instead.",
+      "text": "1. **How the tax is figured.** Gift tax falls only on what the daughter receives. The dollars Dana uses to pay the tax are not taxed themselves.\n2. **No shelter left.** Dana has used her basic exclusion amount and this year's annual exclusion for her daughter. So every dollar of the gift bears 40%.\n3. **Set up the total.** The gift plus 40% of the gift must use up the fund, so the gift × 1.40 = $700,000.\n4. **Solve.** $700,000 ÷ 1.40 = **$500,000**.\n5. **Check.** The tax is $500,000 × 40% = $200,000, and $500,000 + $200,000 = $700,000.\n\nThe most common slip is to take 40% off the whole $700,000, which gives $420,000. The estate tax works that way, because it also taxes the dollars that pay the tax. A $420,000 gift would bear only $168,000 of gift tax and leave $112,000 of the fund unused. Answering $280,000 gives the 40% itself, and $700,000 leaves nothing to pay the tax.",
       "followups": [
-        "How much does the daughter get if Dana keeps the cash?",
         "What if Dana had $1,000,000 to spend instead?",
-        "Would Dana file Form 709 for this gift?"
+        "What if Dana died within 3 years of the gift?",
+        "What if Dana still had some annual exclusion left?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00166.mcq-explain-choices": 1,
     "MCQ-TCP-00166.mcq-concept": 3,
-    "MCQ-TCP-00166.mcq-steps": 1
+    "MCQ-TCP-00166.mcq-steps": 2
   }
 }

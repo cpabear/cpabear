@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00261.mcq-steps.v1",
+      "id": "MCQ-TCP-00261.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Branch.** The income is Bear Co.'s own: 21% × $500,000 = $105,000.\n2. **CFC status.** Bear Co. owns 100%, so the corporation is a CFC.\n3. **Classify the CFC's income.** None is Subpart F income, so all $500,000 is tested income, included as NCTI.\n4. **§250 deduction.** 40% × $500,000 = $200,000, leaving $300,000.\n5. **Tax on the CFC route.** 21% × $300,000 = $63,000.\n6. **Order the pair.** Branch first, then CFC: $105,000; $63,000.\n\nAnswer: $105,000; $63,000.\n\nWatch for questions built on the pre-2026 GILTI rules. Under NCTI the deduction is 40%, not 50%, so the effective rate is 12.6%, not 10.5%.",
+      "text": "1. **Branch.** A branch is part of Bear Co., so its income goes on Bear Co.'s own return as it is earned: $500,000 × 21% = $105,000.\n2. **What the CFC route includes.** A foreign subsidiary is a separate corporation, but a U.S. shareholder must include a CFC's income currently, paid out or not. None of it is Subpart F income, so all $500,000 is net CFC tested income (NCTI).\n3. **§250 deduction.** A domestic C corporation deducts 40% of its NCTI, $500,000 × 40% = $200,000, which leaves $500,000 - $200,000 = $300,000.\n4. **Tax on the CFC route.** $300,000 × 21% = $63,000.\n5. **Foreign tax credit.** None on either route, because Country Z charges no income tax. The answer is **$105,000; $63,000**.\n\nThe most common slip is to assume that a subsidiary's earnings go untaxed until they are distributed, which gives $105,000; $0. Using the 50% deduction from the GILTI rules before 2026 gives $52,500 for the CFC.",
       "followups": [
         "What if $100,000 of the income were Subpart F income?",
-        "What is the effective U.S. rate on NCTI?",
+        "How would Country Z income tax change the CFC route?",
         "Is a later dividend from the CFC taxed again?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00261.mcq-explain-choices": 1,
     "MCQ-TCP-00261.mcq-concept": 3,
-    "MCQ-TCP-00261.mcq-steps": 1
+    "MCQ-TCP-00261.mcq-steps": 2
   }
 }

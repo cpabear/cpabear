@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00161.mcq-steps.v1",
+      "id": "MCQ-TCP-00161.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find net appreciation.** FMV $1,000,000 - basis $400,000 = $600,000.\n2. **Find the amount of the gift.** FMV $1,000,000 - annual exclusion $19,000 = $981,000.\n3. **Compute the tax attributable to appreciation.** $392,400 × $600,000 ÷ $981,000 = $240,000.\n4. **Add it to the carryover basis.** $400,000 + $240,000 = $640,000.\n\nAnswer: $640,000.\n\nA quick check: the tax here is 40% of the $981,000 gift, so the increase is simply 40% × $600,000 = $240,000. When the gift tax is a flat 40% of the gift, the increase is 40% of the appreciation.",
+      "text": "1. **Starting basis.** A donee takes over the donor's basis, so the daughter starts at $400,000. A gift does not reset basis to value, as a death would.\n2. **What is added.** Basis rises by the gift tax on the stock's appreciation, but not by the tax on the rest of its value.\n3. **Net appreciation.** $1,000,000 - $400,000 = $600,000.\n4. **Amount of the gift.** The tax was figured after the annual exclusion, so the fraction uses the same amount: $1,000,000 - $19,000 = $981,000.\n5. **Tax on the appreciation.** $392,400 × $600,000 ÷ $981,000 = $240,000. The tax was a flat 40% of the gift, so $600,000 × 40% gives the same figure.\n6. **Basis.** $400,000 + $240,000 = **$640,000**.\n\nThe most common slip is to add all of the gift tax, which gives $792,400. Dividing by the full $1,000,000 value instead of $981,000 gives $635,440. Stopping at the carryover basis gives $400,000.",
       "followups": [
         "What gain does the daughter have selling at $1,100,000?",
         "What if Morgan's basis had been $900,000?",
-        "Would the increase differ if Morgan had exclusion left?"
+        "What if Morgan had kept the stock until death?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00161.mcq-explain-choices": 1,
     "MCQ-TCP-00161.mcq-concept": 3,
-    "MCQ-TCP-00161.mcq-steps": 1
+    "MCQ-TCP-00161.mcq-steps": 2
   }
 }

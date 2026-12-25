@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00960.mcq-steps.v2",
+      "id": "MCQ-TCP-00960.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with CTI before the limit.** $1,000,000.\n2. **Add back business interest expense.** $1,000,000 + $900,000 = $1,900,000.\n3. **Take out business interest income.** $1,900,000 - $50,000 = $1,850,000.\n4. **Add back depreciation and amortization.** $1,850,000 + $600,000 + $100,000 = $2,550,000 of ATI.\n5. **Compute the limit.** $50,000 + 30% × $2,550,000 = $50,000 + $765,000 = $815,000.\n6. **Compare with the interest.** $815,000 is less than $900,000, so the group deducts $815,000 and carries $85,000 forward.\n\nThe answer is $815,000. On the exam, rebuild ATI one adjustment at a time, and remember that the interest income goes into the limit too.",
+      "text": "1. **Take interest out of income.** The limit is based on adjusted taxable income (ATI), which leaves out business interest on both sides. Add back the expense and remove the income: $1,000,000 + $900,000 - $50,000 = $1,850,000.\n2. **Add back depreciation and amortization.** For tax years beginning after 2024, ATI leaves these out again: $1,850,000 + $600,000 + $100,000 = $2,550,000.\n3. **30% of ATI.** $2,550,000 × 30% = $765,000.\n4. **Limit.** Interest expense is also deductible up to the business interest the group earned, so add that income: $765,000 + $50,000 = $815,000.\n5. **Compare.** The banks were paid $900,000, so the group deducts **$815,000**. The other $85,000 carries forward indefinitely.\n\nThe most common slip is to drop the $50,000 of interest income in step 4, which gives $765,000. Skipping the add-back in step 2, the rule for 2022 through 2024, gives $605,000. Applying 30% to CTI itself gives $350,000.",
       "followups": [
         "What is the group's CTI after the limit?",
         "How would an NOL deduction change ATI?",
         "What if Panda Retail paid interest to Panda Industries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00960.mcq-explain-choices": 4,
     "MCQ-TCP-00960.mcq-concept": 4,
-    "MCQ-TCP-00960.mcq-steps": 2
+    "MCQ-TCP-00960.mcq-steps": 3
   }
 }

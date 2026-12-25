@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00038.mcq-steps.v1",
+      "id": "MCQ-TCP-00038.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute 90% of the current year's tax.** 90% × $60,000 = $54,000.\n2. **Compute the prior-year safe harbor.** 2026 AGI of $200,000 exceeded $150,000, so use 110%: 110% × $40,000 = $44,000.\n3. **Take the lesser.** Required annual payment: $44,000.\n4. **Subtract what is already coming.** $44,000 - $20,000 = $24,000.\n5. **Check the timing.** Withholding is treated as paid evenly, so the full $44,000 counts as $11,000 a quarter, matching each required installment of 25% × $44,000 = $11,000.\n\nAnswer: $24,000 of additional December withholding.\n\nWhen a question asks how to fix underpaid quarters late in the year, think withholding, not an estimated payment.",
+      "text": "1. **Current-year test.** 90% of the 2027 tax: $60,000 × 90% = $54,000.\n2. **Prior-year test.** Morgan's 2026 AGI of $200,000 was above $150,000, so the test is 110% of the 2026 tax, not 100%: $40,000 × 110% = $44,000.\n3. **Required annual payment.** Meeting either test avoids the penalty, so take the lesser: $44,000.\n4. **Additional withholding.** The $20,000 already coming counts toward it: $44,000 - $20,000 = **$24,000**.\n5. **Why December works.** Withholding is treated as paid evenly through the year, whenever it is withheld. Each quarter gets $44,000 ÷ 4 = $11,000, so the earlier installments are covered too. A late estimated payment would not reach back that way.\n\nThe most common slip is to aim for 90% of the 2027 tax, which gives $34,000. Aiming for all of the 2027 tax gives $40,000. Forgetting the $20,000 already being withheld gives $44,000.",
       "followups": [
         "How much will Morgan owe with the 2027 return?",
         "Does the $1,000 rule help Morgan avoid the penalty?",
-        "What if Morgan had no withholding at all?"
+        "What if Morgan's 2026 AGI had been $140,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00038.mcq-explain-choices": 1,
     "MCQ-TCP-00038.mcq-concept": 3,
-    "MCQ-TCP-00038.mcq-steps": 1
+    "MCQ-TCP-00038.mcq-steps": 2
   }
 }

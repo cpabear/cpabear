@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00938.mcq-steps.v1",
+      "id": "MCQ-ISC-00938.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Apply `WHERE` to each sale.** `Region <> 'East'`:\n   - Sale 1, East: false, dropped.\n   - Sales 2 and 4, West: true, kept.\n   - Sale 6, South: true, kept.\n   - Sales 3 and 5, NULL: unknown, dropped.\n2. **Group the kept rows by region.** West: $2,500 + $3,000 = $5,500. South: $1,200.\n3. **Add the Total column.** $5,500 + $1,200 = $6,700.\n4. **Reconcile.** The table's sales outside East are $2,500 + $1,800 + $3,000 + $700 + $1,200 = $9,200, so $2,500 has dropped out.\n\nThe Total column adds up to $6,700. On the exam, apply `WHERE` before you group, and treat a NULL row as dropped by any comparison.",
+      "text": "1. **Order of the query.** `WHERE` runs before `GROUP BY`, so decide first which sales ever reach the groups.\n2. **Sales with a region.** `Region <> 'East'` is false for sale 1, which is dropped. It is true for West (sales 2 and 4) and South (sale 6), which stay.\n3. **Sales with no region.** NULL means unknown, so the database cannot say whether the region differs from East. `WHERE` keeps only rows that test true, so sales 3 and 5 are dropped.\n4. **Group totals.** West: $2,500 + $3,000 = $5,500. South: $1,200.\n5. **Add the Total column.** $5,500 + $1,200 = **$6,700**.\n6. **What went missing.** $1,800 + $700 = $2,500 of sales outside East, with no sign of it in the result.\n\nThe most tempting slip is to expect a NULL group, which gives $9,200. `GROUP BY` would form one, but these rows never reach it. Expecting the groups to add up to the whole table gives $13,200.",
       "followups": [
-        "What would COUNT(*) show for the West row?",
-        "How many rows does the result have?",
+        "How can I keep the sales with no region?",
+        "What would GROUP BY show without the WHERE clause?",
         "Would WHERE Region IN ('West', 'South') give the same result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00938.mcq-explain-choices": 3,
     "MCQ-ISC-00938.mcq-concept": 3,
-    "MCQ-ISC-00938.mcq-steps": 1
+    "MCQ-ISC-00938.mcq-steps": 2
   }
 }

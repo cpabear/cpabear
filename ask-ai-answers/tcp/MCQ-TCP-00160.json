@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00160.mcq-steps.v1",
+      "id": "MCQ-TCP-00160.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add cumulative taxable gifts.** $12,000,000 (2026) + $4,000,000 (2027) = $16,000,000.\n2. **Use the current year's exclusion.** The 2027 basic exclusion amount is $15,480,000.\n3. **Find the excess.** $16,000,000 - $15,480,000 = $520,000.\n4. **Apply 40%.** Cumulative transfers are well above $1,000,000, so every dollar of the excess is taxed at 40%: $520,000 × 40% = $208,000.\n5. **Check with the formal method.** $6,345,800 - $4,745,800 = $1,600,000 before credit; credit left $6,137,800 - $4,745,800 = $1,392,000; $1,600,000 - $1,392,000 = $208,000.\n\nAnswer: $208,000.\n\nOn the exam, the shortcut (cumulative gifts less the current year's exclusion, times 40%) is fast and safe once both figures are above $1,000,000.",
+      "text": "1. **Cumulative gifts.** The exclusion covers a lifetime of taxable gifts, not each year's, so add the earlier ones: $12,000,000 + $4,000,000 = $16,000,000.\n2. **Exclusion.** Use the amount for the year of the new gift, $15,480,000. The increase from 2026 gives Dana more room.\n3. **Excess.** $16,000,000 - $15,480,000 = $520,000.\n4. **Gift tax.** Cumulative gifts are far above $1,000,000, so every dollar of the excess is taxed at the top rate: $520,000 × 40% = **$208,000**.\n5. **Check with the formal method.** Tax on the 2027 gifts before the credit is $4,000,000 × 40% = $1,600,000. The credit left is $6,137,800 - $4,745,800 = $1,392,000, and $1,600,000 - $1,392,000 = $208,000.\n\nThe most common slip is to test the 2027 gifts alone against the exclusion, which gives $0. Using the 2026 exclusion of $15,000,000 gives $400,000. Taxing all of the 2027 gifts ignores the credit still left and gives $1,600,000.",
       "followups": [
-        "What is the tentative tax on $12,000,000?",
-        "How much more could Dana have given tax-free in 2027?",
-        "What if Dana gave the $4,000,000 in 2026 instead?"
+        "How is the tentative tax on $12,000,000 figured?",
+        "What if Dana gave the $4,000,000 in 2026 instead?",
+        "How will these gifts affect Dana's estate tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00160.mcq-explain-choices": 1,
     "MCQ-TCP-00160.mcq-concept": 1,
-    "MCQ-TCP-00160.mcq-steps": 1
+    "MCQ-TCP-00160.mcq-steps": 2
   }
 }

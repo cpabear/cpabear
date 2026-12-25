@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00754.mcq-steps.v2",
+      "id": "MCQ-TCP-00754.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the loss limit.** Stock basis before the loss: $12,000. Avery made no loans, so there is no debt basis.\n2. **Check the other limits.** She materially participates, so the passive activity rules do not limit the loss.\n3. **Split the loss.** Allowed: $12,000. Suspended: $30,000 - $12,000 = $18,000.\n4. **Net the allowed part.** $20,000 land gain - $12,000 = $8,000 net §1231 gain.\n5. **Answer.** $18,000 is suspended and carried forward to 2027.\n\nOn the exam, apply the basis limit to a pass-through loss before any netting. The size of the owner's other gains never raises the limit.",
+      "text": "1. **Why there is a limit.** An S corporation's loss passes through only as far as the shareholder has basis, because she cannot deduct more than she has invested.\n2. **Avery's basis.** Her stock basis is $12,000. She made no loans to the corporation, so no debt basis is added.\n3. **Other limits.** She materially participates, so the passive activity rules do not hold back the loss.\n4. **Split the loss.** She can use $12,000 now. The rest is $30,000 - $12,000 = **$18,000**, suspended until she has more basis.\n5. **What stays out.** The land gain does not set the limit. It meets only the allowed part: $20,000 - $12,000 = $8,000 of net §1231 gain, not the draft's $10,000 loss.\n\nThe most common slip is the draft's, which uses the whole K-1 loss and suspends $0. Letting the loss absorb the $20,000 land gain first gives $10,000. Answering $12,000 gives the part she can use.",
       "followups": [
         "What if Avery's stock basis had been $40,000?",
-        "Where does the $8,000 net gain end up?",
+        "How could Avery use the suspended loss in 2027?",
         "What if the land had been held only six months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00754.mcq-explain-choices": 2,
     "MCQ-TCP-00754.mcq-concept": 4,
-    "MCQ-TCP-00754.mcq-steps": 2
+    "MCQ-TCP-00754.mcq-steps": 3
   }
 }

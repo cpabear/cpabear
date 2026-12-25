@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00755.mcq-steps.v2",
+      "id": "MCQ-TCP-00755.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the amount realized.** $150,000 of cash. Kodiak has no liabilities, so nothing is added.\n2. **Compute the total gain.** $150,000 - $60,000 outside basis = $90,000.\n3. **Find Finley's share of hot asset income.** §1245 recapture, an unrealized receivable, $32,000 + inventory gain $8,000 = $40,000.\n4. **Make that part ordinary.** $40,000 of ordinary income, on Form 4797, Part II.\n5. **The rest is capital.** $90,000 - $40,000 = $50,000, long-term because she held the interest seven years, on Form 8949.\n\nAnswer: $50,000.\n\nOn the exam, list every hot asset share the partnership reports, recapture included, before subtracting from the total gain.",
+      "text": "1. **Total gain.** Kodiak has no liabilities, so the $150,000 of cash is the whole amount realized: $150,000 - $60,000 = $90,000.\n2. **Why it is split.** A partnership interest is a capital asset, but §751 looks through it to the partnership's hot assets. Otherwise a partner could turn ordinary income into capital gain by selling the interest.\n3. **Recapture.** The §1245 recapture Kodiak would have counts as an unrealized receivable, a hot asset: $32,000.\n4. **Inventory.** It is a hot asset too: $8,000.\n5. **Ordinary part.** $32,000 + $8,000 = $40,000.\n6. **Capital part.** $90,000 - $40,000 = **$50,000**, long-term because Finley held the interest for seven years.\n\nThe most common slip is the draft's, which treats the whole gain as capital and gives $90,000. Remembering the recapture but not the inventory gives $58,000. Remembering the inventory but not the recapture gives $82,000.",
       "followups": [
         "What if Finley's outside basis had been $120,000?",
         "Where does the $40,000 of ordinary income go?",
-        "What if Kodiak held no inventory?"
+        "Would the answer differ if Kodiak were an S corporation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00755.mcq-explain-choices": 2,
     "MCQ-TCP-00755.mcq-concept": 4,
-    "MCQ-TCP-00755.mcq-steps": 2
+    "MCQ-TCP-00755.mcq-steps": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01184.mcq-steps.v1",
+      "id": "MCQ-TCP-01184.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the donor's basis.** $90,000.\n2. **Compare it with the value at the gift.** $70,000 is lower, so the dual basis rule applies.\n3. **Set both bases.** Basis for gain is $90,000; basis for loss is $70,000.\n4. **Place the price.** $62,000 is below both, so the sale is a loss measured from $70,000.\n5. **Compute.** $70,000 - $62,000 = $8,000 loss.\n\nMorgan reports an $8,000 capital loss. On the exam, when gifted property was worth less than the donor's basis at the gift, set out both bases before computing, then see where the price falls.",
+      "text": "1. **Usual rule.** A donee takes the donor's basis, which would be $90,000.\n2. **Compare it with the value at the gift.** The land was worth only $70,000, so it carried a built-in loss: $90,000 - $70,000 = $20,000. The dual basis rule then applies, so that one person's loss cannot be given to another.\n3. **Two bases.** For a gain, Morgan uses $90,000. For a loss, she uses the lower value, $70,000.\n4. **Place the price.** $62,000 is below both, so the sale is a loss, measured from $70,000.\n5. **Loss.** $70,000 - $62,000 = **$8,000**, a capital loss, because the land was an investment.\n\nThe most common slip is the draft's, which measures the loss from the uncle's basis and gives $28,000. Answering $20,000 picks the decline during the uncle's ownership. Answering $0 applies the rule for a price between the two bases.",
       "followups": [
-        "What if the price had been between the two bases?",
+        "What if Morgan had sold the land for $100,000?",
         "How would the answer change if the land were inherited?",
         "What if the land had been worth $95,000 at the gift?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01184.mcq-explain-choices": 3,
     "MCQ-TCP-01184.mcq-concept": 3,
-    "MCQ-TCP-01184.mcq-steps": 1
+    "MCQ-TCP-01184.mcq-steps": 2
   }
 }

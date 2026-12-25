@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00497.mcq-steps.v1",
+      "id": "MCQ-TCP-00497.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the corporate tax.** 21% × $300,000 = $63,000.\n2. **Find the profit left to pay out.** $300,000 - $63,000 = $237,000, all paid to Pat as dividends.\n3. **Find Pat's tax on the dividends.** 23.8% × $237,000 = $56,406.\n4. **Add the two levels.** $63,000 + $56,406 = $119,406.\n5. **Set aside what does not apply.** The 37% rate and the QBI deduction belong to the pass-through alternative (37% × $240,000 = $88,800), not to a C corporation.\n\nAnswer: $119,406.\n\nOn the exam, a shortcut checks the total: the combined rate on profit paid out is 21% + 79% × 23.8% = 39.802%, and 39.802% × $300,000 = $119,406.",
+      "text": "1. **Corporate tax.** A C corporation is a separate taxpayer, so its profit is taxed first at its own flat rate: $300,000 × 21% = $63,000.\n2. **Dividends.** Only the profit left after tax can be paid out: $300,000 - $63,000 = $237,000.\n3. **Pat's tax.** The same profit is taxed again when it reaches her. Qualified dividends bear 23.8%, not her 37% rate on ordinary income: $237,000 × 23.8% = $56,406.\n4. **Total.** $63,000 + $56,406 = **$119,406**.\n5. **What stays out.** The 37% rate and the 20% QBI deduction belong to the pass-through alternative. A C corporation's profit earns no QBI deduction.\n6. **Check.** The combined rate is 21% + 79% × 23.8% = 39.802%, and $300,000 × 39.802% = $119,406.\n\nThe most common slip is to stop after one level of tax. The corporation's alone is $63,000, and Pat's alone is $56,406. Figuring the pass-through instead, $240,000 × 37%, gives $88,800.",
       "followups": [
+        "What if the corporation kept all of its profit?",
         "What if Pat's dividend rate were 15%?",
-        "How much does the pass-through save Pat each year?",
-        "What if Pat's ordinary rate were 32%?"
+        "When can a C corporation still come out ahead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00497.mcq-explain-choices": 3,
     "MCQ-TCP-00497.mcq-concept": 3,
-    "MCQ-TCP-00497.mcq-steps": 1
+    "MCQ-TCP-00497.mcq-steps": 2
   }
 }

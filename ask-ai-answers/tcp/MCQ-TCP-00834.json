@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00834.mcq-steps.v1",
+      "id": "MCQ-TCP-00834.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the election.** Logan elected $3,000 for 2026.\n2. **Subtract 2026 expenses.** $3,000 - $2,200 = $800 left at December 31.\n3. **Apply the grace period.** Expenses incurred through March 15, 2027, are paid from the 2026 balance first: $800 - $500 = $300.\n4. **Check the April expenses.** The $200 incurred in April comes after the grace period ends, so it cannot use 2026 money.\n5. **Find the forfeiture.** The $300 left after March 15 is forfeited.\n\nLogan forfeits $300. On the exam, put each expense on a timeline against the plan year and any grace period before subtracting.",
+      "text": "1. **The rule.** Unspent health FSA money is generally forfeited. This plan softens that with a grace period, so sort each expense by the date it was incurred.\n2. **2026 expenses.** They come out of the 2026 election first: $3,000 - $2,200 = $800 left on December 31.\n3. **Grace period.** Expenses through March 15, 2027, may still use 2026 money, and the plan spends that money first: $800 - $500 = $300.\n4. **April expenses.** The $200 comes after the grace period ends, so it cannot use the 2026 balance.\n5. **Forfeited.** Nothing else can draw on the balance, and the plan has no carryover, so Logan loses **$300**.\n6. **What stays out.** The $3,400 limit only caps what Logan could have elected.\n\nThe most common slip is to stop at December 31, which gives $800. Counting the April expenses as well gives $100. Treating the balance like an HSA, which carries over without limit, gives $0.",
       "followups": [
-        "What if the April expenses had been incurred in March?",
-        "Would a larger election have saved Logan more tax?",
+        "What if Logan had elected only $2,500?",
+        "How long can a plan's grace period run?",
         "What is the 2027 limit on health FSA salary reductions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00834.mcq-explain-choices": 3,
     "MCQ-TCP-00834.mcq-concept": 3,
-    "MCQ-TCP-00834.mcq-steps": 1
+    "MCQ-TCP-00834.mcq-steps": 2
   }
 }

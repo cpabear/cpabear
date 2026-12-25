@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01067.mcq-steps.v1",
+      "id": "MCQ-TCP-01067.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the shortfall in salary.** Reasonable salary $70,000 - salary paid $20,000 = $50,000.\n2. **Recharacterize that amount.** The IRS treats $50,000 of the $160,000 of distributions as wages.\n3. **Apply both shares of payroll tax.** 7.65% employee + 7.65% employer = 15.3%.\n4. **Compute the added tax.** 15.3% × $50,000 = $7,650.\n5. **Check the rest.** $160,000 - $50,000 = $110,000 stays a distribution, free of payroll tax.\n\nThe answer is $7,650. On the exam, read whether the question asks for the total payroll tax or only the tax added by the adjustment, and count both shares unless it says otherwise.",
+      "text": "1. **Why the IRS can adjust.** Payroll tax falls on salary, not on an S corporation's distributions. So an owner who works in the business must be paid a reasonable salary, and the IRS can treat distributions as wages to get there.\n2. **Added wages.** The adjustment covers only the shortfall: $70,000 - $20,000 = $50,000.\n3. **Rate.** The employee and the employer each owe 7.65%, or 15.3% together. Dana's wages are below both thresholds, so the full rate applies and no extra Medicare tax does.\n4. **Added tax.** $50,000 × 15.3% = **$7,650**.\n5. **What stays out.** The first $20,000 has already borne payroll tax, and the other $160,000 - $50,000 = $110,000 remains a distribution.\n\nThe most common slip is to tax the whole $70,000 salary, which gives $10,710 and charges the first $20,000 twice. Counting only the employee's share gives $3,825. Treating every dollar distributed as wages gives $24,480.",
       "followups": [
-        "What is Dana's total payroll tax after the adjustment?",
-        "What if her wages exceeded the Social Security wage base?",
-        "How much does the S corporation still save over an LLC?"
+        "What if Dana's wages exceeded the Social Security wage base?",
+        "What if Polar had paid Dana no salary at all?",
+        "What would an LLC with no election have paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01067.mcq-explain-choices": 3,
     "MCQ-TCP-01067.mcq-concept": 3,
-    "MCQ-TCP-01067.mcq-steps": 1
+    "MCQ-TCP-01067.mcq-steps": 2
   }
 }

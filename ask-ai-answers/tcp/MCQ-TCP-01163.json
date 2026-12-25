@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01163.mcq-steps.v1",
+      "id": "MCQ-TCP-01163.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find Quinn's basis at the gift.** $60,000 - $36,000 = $24,000.\n2. **Find Sasha's starting basis.** The truck was worth $30,000, more than $24,000, so she takes the carryover basis of $24,000.\n3. **Reduce it by her depreciation.** $24,000 - $4,000 = $20,000.\n4. **Compute the gain.** $28,000 - $20,000 = $8,000.\n5. **Total the depreciation subject to recapture.** Quinn's $36,000 + Sasha's $4,000 = $40,000.\n6. **Apply §1245.** Lesser of the $8,000 gain or $40,000 of depreciation = $8,000 of ordinary income.\n\nThe answer is $8,000. On the exam, carry the donor's depreciation forward with the donor's basis whenever property changes hands by gift.",
+      "text": "1. **Quinn's basis.** $60,000 - $36,000 = $24,000.\n2. **Sasha's starting basis.** A donee takes over the donor's basis. The truck was worth $30,000, more than $24,000, so the special rule for property with a built-in loss does not apply.\n3. **Basis at the sale.** Her own depreciation reduces it: $24,000 - $4,000 = $20,000.\n4. **Gain.** $28,000 - $20,000 = $8,000.\n5. **Depreciation that counts.** A gift does not trigger recapture, but it does not erase it either. Quinn's depreciation came along with his basis: $36,000 + $4,000 = $40,000.\n6. **Ordinary income.** Take the lesser of the $8,000 gain and the $40,000: **$8,000**. Nothing is left over as §1231 gain.\n\nThe most common slip is to count only Sasha's own depreciation, which gives $4,000. Starting from the $30,000 value, the rule for inherited property, gives a gain of only $2,000. Answering $40,000 forgets that recapture cannot exceed the gain.",
       "followups": [
         "How much would be §1231 gain at a $70,000 price?",
         "What if Sasha had inherited the truck instead?",
-        "Does a gift ever trigger recapture for the donor?"
+        "What if Sasha sold the truck for $15,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01163.mcq-explain-choices": 3,
     "MCQ-TCP-01163.mcq-concept": 3,
-    "MCQ-TCP-01163.mcq-steps": 1
+    "MCQ-TCP-01163.mcq-steps": 2
   }
 }
