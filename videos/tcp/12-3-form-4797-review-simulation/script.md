@@ -101,13 +101,13 @@ Welcome back. Start with the five sales, and get the gain on each one. [g1] The 
 
 ```screen
 strip 1
-# Only the depreciation is taxed at 25%
+# The 25% rate stops at the depreciation
 stack max=328 Gain on the office building: $328,000
 - @dep green 192 $192,000 ;; From depreciation
 - @gro gray 136 $136,000 ;; Above the cost
 table tight | Draft | Corrected
 - @r1 Section 1250 ordinary income | 0 | @a1! 0
-- @r2 Unrecaptured Section 1250 gain, at 25% | 328,000 | @a2! **192,000**
+- @r2 Unrecaptured Section 1250 gain | 328,000 | @a2! **192,000**
 --- @low
 strip 1
 # The rest goes with the land
@@ -117,7 +117,7 @@ table Section 1231 gain at 0%, 15%, or 20% | Draft | Corrected
 - (total) @l3 Total | 40,000 | @l3b! ==@l3b+0.5 176,000==
 ```
 
-Start with Desmond's office building. [r1] The first line is ordinary income, and the draft says zero. Check it anyway. The ledger says straight-line, so there's nothing extra to take back, [a1] and zero is right. [r2] The next line is the gain that's taxed at up to 25%, and the draft put the whole gain there. The staff note says it's because the building was depreciated. But that isn't enough. The 25% is only for the part that came from the depreciation. [dep] Desmond took $192,000. [gro] The other $136,000 is above what he paid for the building, so it's growth. [a2] This line should be $192,000. [low] So where does the growth go? It goes to the next line, with the land. [l1] The land's $40,000 was already there, and nobody depreciates land, so none of that is taxed at 25%. [l2] Now add the growth on the building, [l2b] $136,000. [l3] And the total [l3b] is $176,000. The draft had most of that in the wrong rate.
+Start with Desmond's office building. [r1] The first line is ordinary income, and the draft says zero. Check it anyway. The ledger says straight-line, so there's nothing extra to take back, [a1] and zero is right. [r2] The next line is the gain that's taxed at up to 25%, and by the way, 25% is the answer to one of the two short questions. The draft put the whole gain there. The staff note says it's because the building was depreciated. But that isn't enough. [dep] The 25% is only for the part that came from the depreciation, and Desmond took $192,000. [gro] The other $136,000 is above what he paid for the building, so it's growth. [a2] This line should be $192,000. [low] So where does the growth go? It goes to the next line, with the land. [l1] The land's $40,000 was already there, and nobody depreciates land, so none of that is taxed at 25%. [l2] Now add the growth on the building, [l2b] $136,000. [l3] And the total [l3b] is $176,000. The draft had most of that at the wrong rate.
 
 ## Desmond's scanner (scanner)
 
@@ -126,19 +126,27 @@ strip 2
 # Bonus depreciation comes back, too
 stack max=95 Depreciation on the scanner: $95,000
 - @back green 70 $70,000 ;; Comes back as ordinary income
-- @keep gray 25 $25,000 ;; Really was lost
+- @keep gray 25 $25,000 ;; Real loss in value
 table tight | Draft | Corrected
 - @r1 Section 1245 ordinary income | 0 | @a1! **70,000**
 - @r2 Section 1231 gain | 70,000 | @a2! **0**
 ```
 
-Next is the scanner. The deduction itself was fine, because he signed the contract on January 27, 2025, and the 100% rate is for property acquired after January 19. Now put your two numbers side by side. The depreciation is $95,000, and the gain is $70,000. The gain is smaller, [back] so all $70,000 comes back as ordinary income. [keep] The other $25,000 doesn't, because the scanner really did lose that much. So why did the draft say zero? The staff note says that bonus depreciation isn't regular depreciation. That's true, and it doesn't matter. For equipment, all of the depreciation counts. [r1] So ordinary income [a1] is $70,000. [r2] And the scanner's {Section 1231|Section twelve thirty-one} gain [a2] is zero. That one isn't a cell you fill in, but you'd have to fix it on the return.
+Next is the scanner. [r1] The draft has nothing as ordinary income, [r2] and all $70,000 as {Section 1231|Section twelve thirty-one} gain. So put your two numbers side by side. The depreciation is $95,000, and the gain is $70,000. The gain is smaller, [back] so all $70,000 comes back as ordinary income. [keep] The other $25,000 doesn't, because the scanner really did lose that much. So why did the draft say zero? The staff note says that bonus depreciation isn't regular depreciation. That's true, and it doesn't matter. For equipment, all of the depreciation counts. [a1] So ordinary income is $70,000, [a2] and the {Section 1231|Section twelve thirty-one} gain is zero. That second one isn't a cell you fill in, but you'd have to fix it on the return.
 
 ## The corporation (corp)
 
 ```screen
 strip 3
-# A corporation makes 20% of it ordinary
+# The same kind of building, with a different seller
+table | Desmond's office | The corporation's factory
+- @s2 Depreciation | $192,000 | $420,000
+- @s3 Gain | 328,000 | 320,000
+- @s4 The smaller one | $192,000 | ==@s4+4 $320,000==
+- @s5 What happens to it | Up to 25% | @s6 20% is ordinary
+--- @fac
+strip 3
+# So 20% of the gain is ordinary
 stack max=320 Gain on the factory building: $320,000
 - @f1 green 64 $64,000 ;; 20%, ordinary
 - @f2 gray 256 $256,000 ;; Section 1231 gain
@@ -151,28 +159,30 @@ strip 3
 table The corporation's machine | Amount
 - @m1 Depreciation | 150,000
 - @m2 Gain | 110,000
-- (total) @m3 Ordinary income: the smaller one | ==@m3+0.8 110,000==
+- @m3 Ordinary income, the smaller one | ==@m3+0.8 110,000==
 text @m4 The draft says 110,000, too
 ```
 
-Now the corporation. It sold a factory building, and that was depreciated straight-line, just like Desmond's. But the seller's a C corporation, so the 25% rate is no use here. You need {Section 291|Section two ninety-one}. The depreciation is $420,000, and the gain is $320,000. This time the gain is smaller, because the factory sold for less than it cost. [f1] So take 20% of $320,000, and that's $64,000 of ordinary income. [f2] The other $256,000 is still {Section 1231|Section twelve thirty-one} gain. [r1] The draft had zero, [a1] and it should be $64,000. [r2] That brings the next line down [a2] to $256,000. [cnc] The last line is the corporation's machine. [m1] It took $150,000 of depreciation, [m2] and the gain is $110,000. [m3] The smaller one is the gain, so it's all ordinary. [m4] And that's what the draft has. When a line is right, leave it alone.
+Now the corporation. It sold a factory building, and that was depreciated straight-line, just like Desmond's office. So look at the two of them side by side. [s2] The factory's depreciation is $420,000, [s3] and its gain is $320,000. [s4] For Desmond, the depreciation was the smaller number. Here, it's the gain, because the factory sold for less than it cost. [s5] And the rule is different, too. Desmond's part is taxed at up to 25%. [s6] A C corporation uses {Section 291|Section two ninety-one}, and that makes 20% of the smaller number ordinary. [fac] So take 20% of $320,000, [f1] and that's $64,000. [f2] The other $256,000 is still {Section 1231|Section twelve thirty-one} gain. [r1] The draft had zero on the first line, [a1] and it should be $64,000. [r2] That brings the next line down [a2] to $256,000. [cnc] The last line is the corporation's machine. [m1] It took $150,000 of depreciation, [m2] and the gain is $110,000. [m3] The smaller one is the gain, so it's all ordinary. [m4] And that's what the draft has. When a line is right, leave it alone.
 
 ## The messages (messages)
 
 ```screen
 strip 3
 # Work every message, then look past them
-shot messages.png
-- @m1 (until@m2) fill 333,28,1290,42 ;; none
-- @m1 (until@m2) fill 30,71,426,42 ;; none
-- @m2 (until@m3) fill 458,71,1186,42 ;; none
-table What you found | How you found it
+shot messages.png w=1680
+- @m1 (until@m2) fill 333,20,1290,42 ;; none
+- @m1 (until@m2) fill 30,63,426,42 ;; none
+- @m2 (until@n1) fill 458,63,1186,42 ;; none
+- @n1 (until@m3) fill 190,138,1480,42 ;; none
+- @n1 (until@m3) fill 30,182,1364,42 ;; none
+table tight What you found | How you found it
 - @m1 The scanner is ordinary | Message 1
 - @m2 The factory needs its 20% | Message 2
 - @m3 $136,000 is not 25% gain | ==@m3+3 No message at all==
 ```
 
-Now go back to the messages at the bottom of the draft. [m1] The first one says to confirm recapture on the scanner. You did, and the draft was wrong. [m2] The second one says that a corporation sold a building with no {Section 291|Section two ninety-one} amount. That's also one of the two questions under the table. How do you clear it? You enter the 20% of ordinary income. The other question asks for the highest rate on the gain from Desmond's depreciation, and that's 25%. [m3] But look at what isn't here. Nothing warned you about the $136,000 that was at the wrong rate. The software didn't notice. So when all the messages are gone, you're still not done.
+Now go back to the messages at the bottom of the draft. [m1] The first one says to confirm recapture on the scanner. You did, and the draft was wrong. [m2] The second one says that a corporation sold a building with no {Section 291|Section two ninety-one} amount. That's the other short question under the table: how do you clear it? You enter the 20% of ordinary income. [n1] Then there's the staff note. It gives two reasons, and neither one held up. [m3] But look at what isn't here. No message warned you about the $136,000 that was at the wrong rate. The software didn't notice. So when all the messages are gone, you're still not done.
 
 ## Prove it (check)
 

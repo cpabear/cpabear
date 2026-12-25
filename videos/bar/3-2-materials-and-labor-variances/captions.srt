@@ -1,0 +1,655 @@
+1
+00:00:00,600 --> 00:00:03,462
+Panda Industries makes bamboo crates.
+
+2
+00:00:03,462 --> 00:00:06,342
+Last week, it made 100 of them.
+
+3
+00:00:06,342 --> 00:00:09,542
+The labor should have cost $900.
+
+4
+00:00:09,542 --> 00:00:13,062
+And it cost $900, to the dollar.
+
+5
+00:00:13,062 --> 00:00:16,902
+So the variance is zero,
+and everybody can go home.
+
+6
+00:00:16,902 --> 00:00:17,782
+Right?
+
+7
+00:00:17,782 --> 00:00:19,422
+Not yet.
+
+8
+00:00:19,422 --> 00:00:24,981
+Inside that zero, there's a
+problem that cost Panda $180,
+
+9
+00:00:24,981 --> 00:00:28,662
+and a saving of $180 that's hiding it.
+
+10
+00:00:28,662 --> 00:00:31,664
+In this video, we'll draw
+a cost as a rectangle,
+
+11
+00:00:31,664 --> 00:00:35,495
+and then we'll cut strips off
+it until you can see both.
+
+12
+00:00:36,195 --> 00:00:41,283
+In FAR, you compared a cost with
+its budget, and you got one number.
+
+13
+00:00:41,283 --> 00:00:45,923
+In the last video, we adjusted that
+budget for what was really made.
+
+14
+00:00:45,923 --> 00:00:48,403
+Now we'll split the number in two.
+
+15
+00:00:48,563 --> 00:00:51,923
+Here's Panda's standard
+cost card for one crate.
+
+16
+00:00:51,923 --> 00:00:56,003
+It should take 3 pounds
+of bamboo, at $5 a pound.
+
+17
+00:00:56,003 --> 00:01:00,483
+And it should take half an
+hour of labor, at $18 an hour.
+
+18
+00:01:00,483 --> 00:01:03,083
+Panda made 100 crates.
+
+19
+00:01:03,083 --> 00:01:05,283
+So what is it allowed to use?
+
+20
+00:01:05,283 --> 00:01:08,323
+300 pounds, and 50 hours.
+
+21
+00:01:08,883 --> 00:01:13,603
+Now, a question may also tell you how
+many crates Panda planned to make.
+
+22
+00:01:13,603 --> 00:01:14,803
+You don't need it.
+
+23
+00:01:14,803 --> 00:01:17,417
+What you're allowed
+depends on what you made,
+
+24
+00:01:17,417 --> 00:01:19,521
+not on what you meant to make.
+
+25
+00:01:20,221 --> 00:01:23,694
+A cost is a quantity times a price.
+
+26
+00:01:23,694 --> 00:01:25,614
+So let's draw it that way.
+
+27
+00:01:25,614 --> 00:01:29,934
+The pounds go along the bottom,
+and the price goes up the side.
+
+28
+00:01:29,934 --> 00:01:32,654
+Then the area is the cost.
+
+29
+00:01:32,654 --> 00:01:39,774
+300 pounds at $5 is $1,500, and that's
+what the bamboo should have cost.
+
+30
+00:01:39,934 --> 00:01:45,614
+But Panda used 360 pounds,
+and it paid $6 for each one.
+
+31
+00:01:45,614 --> 00:01:52,654
+That's $2,160, or $660 too much.
+
+32
+00:01:52,654 --> 00:01:55,614
+Now you can see where the $660 is.
+
+33
+00:01:55,614 --> 00:01:57,774
+There's a strip on the side.
+
+34
+00:01:57,774 --> 00:02:02,974
+That's the extra bamboo, 60 pounds
+more than 100 crates should need,
+
+35
+00:02:02,974 --> 00:02:05,854
+at the standard price of $5.
+
+36
+00:02:05,854 --> 00:02:07,694
+$300.
+
+37
+00:02:07,694 --> 00:02:10,494
+It's called the quantity variance.
+
+38
+00:02:10,494 --> 00:02:12,334
+And there's a strip on top.
+
+39
+00:02:12,334 --> 00:02:14,254
+That's the extra price.
+
+40
+00:02:14,254 --> 00:02:19,294
+Panda paid $1 too much, on all 360 pounds.
+
+41
+00:02:19,294 --> 00:02:21,374
+$360.
+
+42
+00:02:21,374 --> 00:02:23,454
+It's the price variance.
+
+43
+00:02:23,454 --> 00:02:29,214
+300 and 360 is 660, so
+there's nothing left over.
+
+44
+00:02:29,214 --> 00:02:31,211
+And both of them are unfavorable,
+
+45
+00:02:31,211 --> 00:02:34,019
+because both of them made the cost go up.
+
+46
+00:02:34,719 --> 00:02:37,033
+There's one more piece to talk about.
+
+47
+00:02:37,033 --> 00:02:38,553
+It's this corner.
+
+48
+00:02:38,713 --> 00:02:44,033
+The 60 extra pounds, times
+the extra dollar, is $60.
+
+49
+00:02:44,033 --> 00:02:47,993
+So is that a quantity
+problem, or a price problem?
+
+50
+00:02:48,153 --> 00:02:49,833
+It could be either one.
+
+51
+00:02:49,833 --> 00:02:54,153
+But we have to put it somewhere,
+and it goes with the price.
+
+52
+00:02:54,153 --> 00:02:55,833
+Here's why that makes sense.
+
+53
+00:02:55,993 --> 00:02:59,993
+The people in the workshop decide
+how much bamboo gets used.
+
+54
+00:02:59,993 --> 00:03:02,473
+Somebody else agrees to the price.
+
+55
+00:03:02,633 --> 00:03:07,513
+So if the market price jumps, that
+shouldn't change the workshop's number.
+
+56
+00:03:07,673 --> 00:03:11,913
+So the quantity variance always
+uses the standard price.
+
+57
+00:03:11,913 --> 00:03:14,553
+60 pounds at $5.
+
+58
+00:03:14,553 --> 00:03:19,913
+If you use the $6 that
+Panda paid, you get $360.
+
+59
+00:03:19,913 --> 00:03:23,593
+That's the wrong answer that the
+exam likes to put in front of you.
+
+60
+00:03:23,593 --> 00:03:27,793
+Add it to the price variance,
+and you're at $720.
+
+61
+00:03:27,793 --> 00:03:31,113
+Panda was only $660 over.
+
+62
+00:03:31,113 --> 00:03:33,256
+You counted the corner twice.
+
+63
+00:03:33,956 --> 00:03:37,556
+So far, we've gone by the
+bamboo that Panda used.
+
+64
+00:03:37,556 --> 00:03:40,676
+But it didn't buy 360 pounds.
+
+65
+00:03:40,676 --> 00:03:44,956
+It bought 400, and the other
+40 are still in the storeroom.
+
+66
+00:03:44,956 --> 00:03:48,036
+So how long should the top strip be?
+
+67
+00:03:48,036 --> 00:03:52,756
+Measure the price variance
+at use, and it's 360 pounds.
+
+68
+00:03:52,756 --> 00:03:55,956
+That's the $360 that we had.
+
+69
+00:03:55,956 --> 00:04:01,476
+Measure it at purchase, and
+it's all 400, so it's $400.
+
+70
+00:04:01,476 --> 00:04:05,236
+Most companies do it at purchase,
+and it's the better control.
+
+71
+00:04:05,236 --> 00:04:08,436
+You hear about the price when
+somebody agrees to pay it,
+
+72
+00:04:08,436 --> 00:04:11,156
+and not weeks later, when
+the bamboo gets used.
+
+73
+00:04:11,156 --> 00:04:13,396
+The strip on the side doesn't change.
+
+74
+00:04:13,396 --> 00:04:16,596
+It's still 60 pounds at $5.
+
+75
+00:04:16,596 --> 00:04:21,626
+So when a question gives you two
+numbers, pounds bought and pounds used,
+
+76
+00:04:21,626 --> 00:04:25,126
+look for the words "at
+purchase" or "at use."
+
+77
+00:04:25,826 --> 00:04:29,501
+Now let's go back to that
+zero, and you can do this one.
+
+78
+00:04:29,661 --> 00:04:33,901
+Panda was allowed 50
+hours, at $18 an hour.
+
+79
+00:04:34,061 --> 00:04:38,541
+The crew took 60 hours,
+and it was paid $15.
+
+80
+00:04:38,541 --> 00:04:41,501
+The two strips have other
+names when it's labor.
+
+81
+00:04:41,501 --> 00:04:44,141
+The one on top is the rate variance,
+
+82
+00:04:44,141 --> 00:04:47,501
+and the one on the side is
+the efficiency variance.
+
+83
+00:04:47,501 --> 00:04:49,261
+The idea is the same.
+
+84
+00:04:49,261 --> 00:04:51,748
+Stop the video here, and work it out.
+
+85
+00:05:00,448 --> 00:05:03,488
+Start with the rectangle
+that Panda was allowed.
+
+86
+00:05:03,488 --> 00:05:07,968
+50 hours at $18 is $900.
+
+87
+00:05:07,968 --> 00:05:10,848
+The crew took 10 hours too long.
+
+88
+00:05:10,848 --> 00:05:16,208
+At the standard rate, that's
+$180, and it's unfavorable.
+
+89
+00:05:16,368 --> 00:05:22,048
+But it was paid $3 an hour less
+than standard, on all 60 hours.
+
+90
+00:05:22,048 --> 00:05:24,848
+So this time, a strip comes off the top.
+
+91
+00:05:24,848 --> 00:05:28,848
+That's $180, too, and it's favorable.
+
+92
+00:05:28,848 --> 00:05:31,728
+Put them together, and you get zero.
+
+93
+00:05:31,888 --> 00:05:33,408
+Is that just luck?
+
+94
+00:05:33,568 --> 00:05:34,928
+Maybe not.
+
+95
+00:05:34,928 --> 00:05:39,168
+A cheaper crew may have less
+experience, so it takes longer.
+
+96
+00:05:39,168 --> 00:05:41,968
+One decision can make both strips.
+
+97
+00:05:42,128 --> 00:05:43,408
+And one more thing.
+
+98
+00:05:43,408 --> 00:05:45,968
+You can't keep labor in a storeroom.
+
+99
+00:05:45,968 --> 00:05:49,328
+So there's no choice
+between purchase and use.
+
+100
+00:05:49,328 --> 00:05:53,281
+The rate variance is always on
+the hours that people worked.
+
+101
+00:05:53,981 --> 00:05:56,541
+So how does this get into the books?
+
+102
+00:05:56,701 --> 00:06:02,701
+Work in process gets what the crates
+should have cost, 50 hours at $18.
+
+103
+00:06:02,701 --> 00:06:08,661
+Wages payable gets what Panda
+really owes, 60 hours at $15.
+
+104
+00:06:08,661 --> 00:06:13,421
+They're both $900 here, but
+that's only because of the zero.
+
+105
+00:06:13,421 --> 00:06:15,981
+The variances get accounts of their own.
+
+106
+00:06:15,981 --> 00:06:19,581
+An unfavorable one is a
+debit, like an expense.
+
+107
+00:06:19,581 --> 00:06:22,101
+A favorable one is a credit.
+
+108
+00:06:22,101 --> 00:06:23,901
+Materials work the same way.
+
+109
+00:06:23,901 --> 00:06:26,559
+If the price variance
+is taken at purchase,
+
+110
+00:06:26,559 --> 00:06:29,941
+raw materials goes on the
+books at the standard price.
+
+111
+00:06:29,941 --> 00:06:33,512
+That's 400 pounds at $5, or $2,000,
+
+112
+00:06:33,512 --> 00:06:37,781
+even though Panda paid $2,400 for them.
+
+113
+00:06:38,481 --> 00:06:40,788
+Here's how to work any of these.
+
+114
+00:06:40,788 --> 00:06:43,268
+First, find what was allowed.
+
+115
+00:06:43,268 --> 00:06:46,868
+It's the units made, times
+the standard quantity.
+
+116
+00:06:46,868 --> 00:06:51,748
+The strip on the side is the extra
+quantity, always at the standard price.
+
+117
+00:06:51,748 --> 00:06:56,628
+The strip on top is the extra price,
+on the whole actual quantity.
+
+118
+00:06:56,628 --> 00:06:59,108
+If a company bought more than it used,
+
+119
+00:06:59,108 --> 00:07:01,988
+read which one the price variance goes by.
+
+120
+00:07:01,988 --> 00:07:04,388
+And you don't need a formula for the sign.
+
+121
+00:07:04,388 --> 00:07:07,292
+If it raised the cost, it's unfavorable.
+
+122
+00:07:07,992 --> 00:07:11,582
+Here's one from the book,
+and it runs backward.
+
+123
+00:07:11,582 --> 00:07:14,618
+You get the two variances
+for Kodiak's labor,
+
+124
+00:07:14,618 --> 00:07:17,262
+and you have to find what it paid.
+
+125
+00:07:17,422 --> 00:07:21,502
+Start with what Kodiak was
+allowed, and watch the signs.
+
+126
+00:07:21,662 --> 00:07:24,294
+Stop the video here, and work it out.
+
+127
+00:07:32,994 --> 00:07:38,397
+Kodiak made 4,000 units, and each
+one is allowed an hour and a half.
+
+128
+00:07:38,397 --> 00:07:45,437
+So that's 6,000 hours,
+at $22, or $132,000.
+
+129
+00:07:45,437 --> 00:07:48,157
+The efficiency variance is favorable.
+
+130
+00:07:48,157 --> 00:07:52,797
+The crew was faster than it
+had to be, so take $4,400 off.
+
+131
+00:07:52,797 --> 00:07:55,321
+That gets us to $127,600,
+
+132
+00:07:55,321 --> 00:08:00,277
+and that's the actual hours
+at the standard rate.
+
+133
+00:08:00,277 --> 00:08:02,157
+Then add the strip on top.
+
+134
+00:08:02,157 --> 00:08:07,397
+The rate variance is unfavorable,
+so Kodiak paid more than standard.
+
+135
+00:08:07,397 --> 00:08:13,437
+Add $2,900, and the payroll was $130,500.
+
+136
+00:08:13,437 --> 00:08:17,558
+If you got $124,700, you
+took the rate variance
+
+137
+00:08:17,558 --> 00:08:20,557
+off when you should have added it.
+
+138
+00:08:20,557 --> 00:08:25,637
+$127,600 stops one step too early.
+
+139
+00:08:25,637 --> 00:08:29,917
+And $132,000 is what the
+labor should have cost.
+
+140
+00:08:29,917 --> 00:08:31,981
+It leaves out both strips.
+
+141
+00:08:32,681 --> 00:08:36,447
+So the next time somebody
+shows you a variance of zero,
+
+142
+00:08:36,447 --> 00:08:39,321
+draw the rectangle before you go home.
+
+143
+00:08:39,321 --> 00:08:42,031
+The full chapter is free on cpabear.com,
+
+144
+00:08:42,031 --> 00:08:46,961
+along with practice questions and a
+simulation about a change of supplier.
+
+145
+00:08:46,961 --> 00:08:50,071
+In the next video, we'll
+do the same for overhead,
+
+146
+00:08:50,071 --> 00:08:54,601
+and we'll meet a variance that has
+nothing to do with what anybody spent.
+
+147
+00:08:54,601 --> 00:08:55,595
+See you there.
