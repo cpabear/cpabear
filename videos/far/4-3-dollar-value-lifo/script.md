@@ -89,10 +89,10 @@ Step two. [d1] Polar started with $300,000, and that was already in base-year pr
 # Year 2: more goods, so a third layer
 eq @g1 $456,000 ÷ 1.20 | @g2 = $380,000, | @g3 up **$30,000** from last year
 [left 46]
-svg h=320
-<g data-at="new" data-fx="fade"><text class="ax" x="0" y="63">Year 2</text><rect x="170.0" y="0" width="54.8" height="100" rx="8" style="fill:var(--tint)" /><text x="246.8" y="63.0" text-anchor="start" font-weight="600">$30,000</text></g>
-<g><text class="ax" x="0" y="173">Year 1</text><rect x="170.0" y="110" width="91.3" height="100" rx="8" style="fill:var(--track)" /><text x="283.3333333333333" y="173.0" text-anchor="start" font-weight="600">$50,000</text></g>
-<g><text class="ax" x="0" y="283">Base</text><rect x="170.0" y="220" width="548.0" height="100" rx="8" style="fill:var(--track)" /><text x="444.0" y="283.0" text-anchor="middle" font-weight="600">$300,000</text></g>
+svg h=316
+<g data-at="new" data-fx="fade"><text class="ax" x="0" y="52">Year 2</text><bar x="150" y="0" width="34" lines="3" class="green" /><text x="206" y="52" font-weight="600">$30,000</text></g>
+<g><text class="ax" x="0" y="172">Year 1</text><bar x="150" y="120" width="62" lines="5" class="gray" /><text x="234" y="172" font-weight="600">$50,000</text></g>
+<g><text class="ax" x="0" y="292">Base</text><bar x="150" y="240" width="412" lines="30" class="gray" /><text x="584" y="292" font-weight="600">$300,000</text></g>
 [right]
 table tight Layer | Index | LIFO
 - @h1 Year 2 | 1.20 | $36,000
@@ -115,10 +115,10 @@ stack max=459000 In base-year prices, ÷ 1.35
 --- @peel
 # Peel the newest layer first
 [left 46]
-svg h=320
-<g><text class="ax" x="0" y="63">Year 2</text><rect x="170.0" y="0" width="54.8" height="100" rx="8" style="fill:var(--track)" /><rect x="170.0" y="0" width="54.8" height="100" rx="8" style="fill:white" data-at="p2" data-fx="fade" data-hide="" /><rect x="171.5" y="1.5" width="51.8" height="97" rx="7" style="fill:none;stroke:var(--quiet)" stroke-width="3" stroke-dasharray="12 9" data-at="p2" data-fx="fade" data-hide="" /><text x="246.8" y="63.0" text-anchor="start" font-weight="600" data-at="p2" data-hide="">$0</text></g>
-<g><text class="ax" x="0" y="173">Year 1</text><rect x="170.0" y="110" width="73.1" height="100" rx="8" style="fill:var(--track)" /><rect x="247.1" y="110" width="18.3" height="100" rx="8" style="fill:var(--track)" /><rect x="247.1" y="110" width="18.3" height="100" rx="8" style="fill:white" data-at="p3" data-fx="fade" data-hide="" /><rect x="248.6" y="111.5" width="15.3" height="97" rx="7" style="fill:none;stroke:var(--quiet)" stroke-width="3" stroke-dasharray="12 9" data-at="p3" data-fx="fade" data-hide="" /><text x="291.3333333333333" y="173.0" text-anchor="start" font-weight="600" data-at="p3" data-hide="">$40,000</text></g>
-<g><text class="ax" x="0" y="283">Base</text><rect x="170.0" y="220" width="548.0" height="100" rx="8" style="fill:var(--track)" /><text x="444.0" y="283.0" text-anchor="middle" font-weight="600">$300,000</text></g>
+svg h=316
+<g><text class="ax" x="0" y="52">Year 2</text><bar x="150" y="0" width="34" lines="3" class="gray" /><rect x="148" y="0" width="38" height="76" style="fill:white" data-at="p2" data-fx="fade" data-hide="" /><bar x="150" y="0" width="34" lines="3" class="hatch" data-at="p2" data-fx="fade" data-hide="" /><text x="206" y="52" font-weight="600" data-at="p2" data-hide="">$0</text></g>
+<g><text class="ax" x="0" y="172">Year 1</text><bar x="150" y="120" width="62" lines="5" class="gray" /><rect x="204" y="120" width="10" height="76" style="fill:white" data-at="p3" data-fx="fade" data-hide="" /><bar x="206" y="120" width="6" lines="1" class="hatch" data-at="p3" data-fx="fade" data-hide="" /><text x="234" y="172" font-weight="600" data-at="p3" data-hide="">$40,000</text></g>
+<g><text class="ax" x="0" y="292">Base</text><bar x="150" y="240" width="412" lines="30" class="gray" /><text x="584" y="292" font-weight="600">$300,000</text></g>
 [right]
 table tight Layer | Index | LIFO
 - @p2 Year 2 | 1.20 | $0

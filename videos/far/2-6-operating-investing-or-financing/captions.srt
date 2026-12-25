@@ -1,0 +1,584 @@
+1
+00:00:00,600 --> 00:00:02,915
+Here are three movie theaters.
+
+2
+00:00:02,915 --> 00:00:07,795
+Each one has $30,000 more in the
+bank than it had a year ago.
+
+3
+00:00:07,795 --> 00:00:10,595
+The first one got it by selling tickets.
+
+4
+00:00:10,595 --> 00:00:12,942
+The second one sold a building.
+
+5
+00:00:12,942 --> 00:00:15,355
+And the third one borrowed it.
+
+6
+00:00:15,355 --> 00:00:18,168
+They all have the same extra $30,000,
+
+7
+00:00:18,168 --> 00:00:21,915
+but only one of them can
+count on doing it again.
+
+8
+00:00:21,915 --> 00:00:24,520
+That's why the statement
+of cash flows doesn't
+
+9
+00:00:24,520 --> 00:00:26,595
+just tell you how much cash changed.
+
+10
+00:00:26,595 --> 00:00:29,315
+It tells you where the cash came from.
+
+11
+00:00:29,315 --> 00:00:33,129
+In this video, you'll learn how
+to put any cash flow in the right
+
+12
+00:00:33,129 --> 00:00:37,054
+section, including the ones that
+nearly everybody gets wrong.
+
+13
+00:00:37,754 --> 00:00:41,108
+Let's follow one theater,
+Cub Entertainment.
+
+14
+00:00:41,108 --> 00:00:43,347
+It starts the year with $50,000,
+
+15
+00:00:43,347 --> 00:00:46,948
+and the statement counts
+three things in that.
+
+16
+00:00:46,948 --> 00:00:48,883
+Cash, cash equivalents,
+
+17
+00:00:48,883 --> 00:00:53,103
+which are short-term investments due
+within three months of the day Cub
+
+18
+00:00:53,103 --> 00:00:55,668
+buys them, and restricted cash.
+
+19
+00:00:55,908 --> 00:00:59,908
+Moving money from one of these
+to another isn't a cash flow.
+
+20
+00:00:59,908 --> 00:01:03,091
+So if Cub buys a Treasury
+bill that's due in 60 days,
+
+21
+00:01:03,091 --> 00:01:05,988
+nothing shows up on the statement at all.
+
+22
+00:01:05,988 --> 00:01:10,548
+But a six-month certificate of
+deposit isn't a cash equivalent.
+
+23
+00:01:10,548 --> 00:01:13,024
+Buying one is a real outflow.
+
+24
+00:01:13,724 --> 00:01:17,343
+Every cash flow goes into
+one of three buckets.
+
+25
+00:01:17,343 --> 00:01:19,983
+Operating is the everyday business.
+
+26
+00:01:19,983 --> 00:01:22,983
+For Cub, that's selling
+tickets and popcorn,
+
+27
+00:01:22,983 --> 00:01:25,183
+and paying for staff and films.
+
+28
+00:01:25,343 --> 00:01:28,728
+Investing is buying and
+selling things that last,
+
+29
+00:01:28,728 --> 00:01:30,863
+and lending money to others.
+
+30
+00:01:30,863 --> 00:01:35,583
+New screens go here, and so does the
+cash from selling an old projector.
+
+31
+00:01:35,583 --> 00:01:39,370
+Financing is dealing with the
+people who fund the company:
+
+32
+00:01:39,370 --> 00:01:41,343
+its owners and its lenders.
+
+33
+00:01:41,343 --> 00:01:44,543
+When Cub borrows from the
+bank, that's financing.
+
+34
+00:01:44,543 --> 00:01:49,023
+So is paying back what it borrowed,
+and so is selling new stock.
+
+35
+00:01:49,023 --> 00:01:53,455
+And if something isn't investing
+or financing, it's operating.
+
+36
+00:01:54,155 --> 00:01:56,060
+Those were the easy ones.
+
+37
+00:01:56,060 --> 00:01:59,020
+Now the ones the exam loves.
+
+38
+00:01:59,020 --> 00:02:02,940
+Cub pays the bank $12,000 of interest.
+
+39
+00:02:02,940 --> 00:02:03,862
+Which bucket?
+
+40
+00:02:05,462 --> 00:02:06,950
+It's operating.
+
+41
+00:02:06,950 --> 00:02:08,568
+The loan is financing,
+
+42
+00:02:08,568 --> 00:02:13,430
+but U.S. GAAP treats the interest
+as a cost of running the business.
+
+43
+00:02:13,430 --> 00:02:17,230
+Next, Cub pays a dividend
+to its stockholders.
+
+44
+00:02:17,230 --> 00:02:19,190
+That one is financing.
+
+45
+00:02:19,190 --> 00:02:21,310
+A dividend isn't an expense.
+
+46
+00:02:21,310 --> 00:02:23,350
+It's a payment to the owners.
+
+47
+00:02:23,350 --> 00:02:26,550
+What about interest and
+dividends that Cub receives?
+
+48
+00:02:26,550 --> 00:02:27,790
+Operating.
+
+49
+00:02:27,790 --> 00:02:29,590
+And its income taxes?
+
+50
+00:02:29,590 --> 00:02:33,350
+All operating, even the
+tax on something it sold.
+
+51
+00:02:33,350 --> 00:02:36,750
+Last, Cub lends money to
+one of its suppliers.
+
+52
+00:02:36,750 --> 00:02:40,790
+That's investing, because Cub
+is the one doing the lending.
+
+53
+00:02:40,790 --> 00:02:43,430
+There's a test that settles most of these.
+
+54
+00:02:43,430 --> 00:02:46,030
+Ask whether it goes through net income.
+
+55
+00:02:46,030 --> 00:02:49,110
+Interest and taxes do,
+so they're operating.
+
+56
+00:02:49,110 --> 00:02:51,441
+Dividends paid never do.
+
+57
+00:02:52,141 --> 00:02:55,056
+If you're not sure, look
+at the journal entry.
+
+58
+00:02:55,056 --> 00:02:57,536
+The credit to cash tells you how much.
+
+59
+00:02:57,536 --> 00:03:00,256
+The other side tells you where it goes.
+
+60
+00:03:00,256 --> 00:03:05,496
+Take Cub's payment to the
+bank, one check for $37,000.
+
+61
+00:03:05,496 --> 00:03:10,096
+$25,000 of it pays down the
+note, so that's financing.
+
+62
+00:03:10,096 --> 00:03:14,656
+The other $12,000 is interest,
+so that's operating.
+
+63
+00:03:14,656 --> 00:03:16,976
+One check, two sections.
+
+64
+00:03:16,976 --> 00:03:20,161
+A payment on a finance
+lease splits the same way:
+
+65
+00:03:20,161 --> 00:03:24,256
+the principal is financing,
+and the interest is operating.
+
+66
+00:03:24,256 --> 00:03:26,336
+An operating lease is simpler.
+
+67
+00:03:26,336 --> 00:03:28,510
+The whole payment is operating.
+
+68
+00:03:29,210 --> 00:03:32,328
+Collecting money goes
+in one of two places.
+
+69
+00:03:32,328 --> 00:03:36,008
+It depends on why Cub was owed
+the money in the first place.
+
+70
+00:03:36,008 --> 00:03:39,648
+If it came from a sale to a
+customer, it's operating.
+
+71
+00:03:39,648 --> 00:03:42,248
+That's true even for a two-year note.
+
+72
+00:03:42,248 --> 00:03:46,408
+If Cub lent the money, collecting
+the principal is investing.
+
+73
+00:03:46,408 --> 00:03:48,968
+The interest is operating either way.
+
+74
+00:03:48,968 --> 00:03:53,555
+Selling customer receivables to a
+factor is just another way to collect
+
+75
+00:03:53,555 --> 00:03:55,968
+from customers, so that's operating.
+
+76
+00:03:55,968 --> 00:04:01,288
+But borrowing against them is a
+loan, and a loan is financing.
+
+77
+00:04:01,288 --> 00:04:03,128
+One more habit to build.
+
+78
+00:04:03,128 --> 00:04:07,768
+When Cub sells the old projector,
+it was carried at $5,000,
+
+79
+00:04:07,768 --> 00:04:10,168
+so there's a $3,000 gain.
+
+80
+00:04:10,168 --> 00:04:13,608
+The investing section doesn't
+care about either number.
+
+81
+00:04:13,608 --> 00:04:17,528
+It shows the cash that
+came in, all $8,000.
+
+82
+00:04:17,528 --> 00:04:20,709
+In the next video, you'll see
+what happens to the gain.
+
+83
+00:04:21,409 --> 00:04:23,005
+Now put Cub's year together.
+
+84
+00:04:23,005 --> 00:04:26,125
+It started with $50,000.
+
+85
+00:04:26,125 --> 00:04:29,325
+Operations brought in $70,000.
+
+86
+00:04:29,325 --> 00:04:34,765
+It spent $87,000 on investing,
+mostly on those new screens.
+
+87
+00:04:34,765 --> 00:04:40,605
+Stockholders and the bank put in
+$47,000, after dividends and repayments.
+
+88
+00:04:40,605 --> 00:04:43,565
+And that leaves $80,000.
+
+89
+00:04:43,565 --> 00:04:49,245
+That's another theater with an extra
+$30,000, but now you can see why.
+
+90
+00:04:49,245 --> 00:04:53,885
+The movies made money, and Cub
+put it into things that last.
+
+91
+00:04:54,445 --> 00:04:58,685
+There's one kind of deal you won't
+find anywhere on this statement.
+
+92
+00:04:58,685 --> 00:05:02,925
+Say Cub gets a piece of land, and
+pays for it with its own stock.
+
+93
+00:05:02,925 --> 00:05:07,005
+No cash moved, so there's
+no outflow and no inflow.
+
+94
+00:05:07,005 --> 00:05:09,293
+It's too important to leave out, though,
+
+95
+00:05:09,293 --> 00:05:12,148
+so it goes in a separate
+schedule or a note.
+
+96
+00:05:12,848 --> 00:05:14,440
+Here it is on one screen.
+
+97
+00:05:14,440 --> 00:05:19,240
+Interest, paid or received,
+and taxes: operating.
+
+98
+00:05:19,240 --> 00:05:21,960
+Dividends received: operating.
+
+99
+00:05:21,960 --> 00:05:24,520
+Dividends paid: financing.
+
+100
+00:05:24,520 --> 00:05:29,880
+Buying or selling long-term assets,
+and lending to others: investing.
+
+101
+00:05:29,880 --> 00:05:34,019
+The principal on a loan is
+financing if you owe it,
+
+102
+00:05:34,019 --> 00:05:37,000
+and investing if it's owed to you.
+
+103
+00:05:37,000 --> 00:05:41,320
+And if no cash moved, or it only
+moved into cash equivalents,
+
+104
+00:05:41,320 --> 00:05:43,233
+it isn't on the statement.
+
+105
+00:05:43,933 --> 00:05:44,962
+Now you try one.
+
+106
+00:05:44,962 --> 00:05:47,602
+This question is from the book.
+
+107
+00:05:47,602 --> 00:05:50,375
+Polar Co. has seven cash transactions,
+
+108
+00:05:50,375 --> 00:05:54,402
+and you want net cash used
+in investing activities.
+
+109
+00:05:54,562 --> 00:05:59,682
+Put each one in a bucket first, and
+then add up only the bucket you need.
+
+110
+00:05:59,842 --> 00:06:02,275
+Stop the video here, and work it out.
+
+111
+00:06:10,975 --> 00:06:11,818
+Let's sort them.
+
+112
+00:06:11,818 --> 00:06:17,178
+The equipment is investing, $150,000 out.
+
+113
+00:06:17,178 --> 00:06:22,483
+The land is investing too, and it's
+the $55,000 of cash that counts,
+
+114
+00:06:22,483 --> 00:06:25,498
+not the $40,000 it was carried at.
+
+115
+00:06:25,498 --> 00:06:29,258
+The loan to the supplier is $30,000 out.
+
+116
+00:06:29,258 --> 00:06:32,938
+The principal on the note is $20,000 in.
+
+117
+00:06:32,938 --> 00:06:35,738
+The interest on that note is operating.
+
+118
+00:06:35,738 --> 00:06:40,167
+The Treasury bill is due in 60
+days, so it's a cash equivalent,
+
+119
+00:06:40,167 --> 00:06:42,378
+and it isn't a cash flow.
+
+120
+00:06:42,378 --> 00:06:44,618
+The dividends are financing.
+
+121
+00:06:44,618 --> 00:06:53,338
+Out goes $180,000, in comes
+$75,000, and that's $105,000 used.
+
+122
+00:06:53,818 --> 00:06:55,658
+Now the wrong answers.
+
+123
+00:06:55,658 --> 00:07:01,178
+$102,000 lets the $3,000 of
+interest into investing.
+
+124
+00:07:01,178 --> 00:07:05,658
+$120,000 uses the land's carrying amount.
+
+125
+00:07:05,658 --> 00:07:10,491
+And $130,000 treats the
+Treasury bill as an investment.
+
+126
+00:07:11,191 --> 00:07:14,551
+Now you can put any cash
+flow in the right section.
+
+127
+00:07:14,551 --> 00:07:19,471
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+128
+00:07:19,471 --> 00:07:23,589
+In the next video, we'll take the
+hardest of the three, operating,
+
+129
+00:07:23,589 --> 00:07:27,111
+and get there from net income,
+with the indirect method.
+
+130
+00:07:27,111 --> 00:07:28,115
+See you there.

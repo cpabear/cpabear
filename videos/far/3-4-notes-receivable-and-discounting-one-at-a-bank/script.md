@@ -86,16 +86,16 @@ Now, back to the bank. The word discount has a second meaning here. To discount 
 
 ```screen
 # The loss is $1,600, not $600
-svg h=520
+svg h=490
 <text x="0" y="40" style="fill:var(--quiet)">$56,000</text>
 <text x="1640" y="40" text-anchor="end" style="fill:var(--quiet)">$66,000</text>
-<g data-at="face"><rect x="0" y="70" width="654" height="110" style="fill:var(--line)" /><text x="24" y="139" font-weight="600">Face: $60,000</text></g>
-<g data-at="earned"><rect x="658" y="70" width="162" height="110" style="fill:var(--line)" /><text x="739" y="139" text-anchor="middle" font-weight="600">$1,000</text></g>
-<g data-at="tocome"><rect x="824" y="72" width="814" height="106" style="fill:none;stroke:var(--quiet);stroke-width:3;stroke-dasharray:10 10" /><text x="1231" y="139" text-anchor="middle" style="fill:var(--quiet)">$5,000 not earned yet</text></g>
-<g data-at="cash"><rect x="0" y="220" width="557" height="110" style="fill:var(--line)" /><text x="24" y="289" font-weight="600">Proceeds: $59,400</text></g>
-<g data-at="gap"><rect x="561" y="220" width="259" height="110" style="fill:var(--tint)" /><text x="690" y="289" text-anchor="middle" font-weight="600">$1,600</text><line x1="820" y1="180" x2="820" y2="345" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="book"><text x="820" y="400" text-anchor="middle" font-weight="600">On the books: $61,000</text></g>
-<g data-at="check"><text x="0" y="490">The bank charges $6,600. The $5,000 still to come covers part of that.</text></g>
+<g data-at="face"><bar x="0" y="70" width="632" /><text x="0" y="192">Face: $60,000</text></g>
+<g data-at="earned"><bar x="656" y="70" width="144" /><text x="656" y="192">$1,000</text></g>
+<g data-at="tocome"><bar x="846" y="70" width="794" class="hatch" /><text x="846" y="192" style="fill:var(--quiet)">$5,000 not earned yet</text></g>
+<g data-at="cash"><bar x="0" y="240" width="534" /><text x="0" y="362">Proceeds: $59,400</text></g>
+<g data-at="gap"><bar x="558" y="240" width="242" class="green" /><text x="558" y="362" font-weight="600">$1,600</text><line x1="820" y1="60" x2="820" y2="330" style="stroke:var(--text);stroke-width:4" /></g>
+<g data-at="book"><text x="846" y="292" font-weight="600">On the books: $61,000</text></g>
+<g data-at="check"><text x="0" y="470">The bank charges $6,600. The $5,000 still to come covers part of that.</text></g>
 ```
 
 So how much does Kodiak lose? It's tempting to say $600, the difference between $60,000 and $59,400. But that isn't what the note is worth on the books. [face] By March 1, the books show the $60,000 face amount, [earned] plus two months of interest that Kodiak has already earned. That's another $1,000. [book] So the carrying amount is $61,000. [cash] The bank pays $59,400, [gap] and the loss is $1,600. That's the fourth step: compare the proceeds with the carrying amount. [tocome] You can check it from the other end. There's $5,000 of interest that Kodiak won't be around to earn. [check] The bank charges $6,600, and that interest covers $5,000 of it. The other $1,600 is the loss.

@@ -51,15 +51,16 @@ Here's the top and the bottom of each statement. [s] Apple sold about $479 billi
 ```screen
 # Where $100 of sales goes
 svg h=640
+<g data-at="bars"><rect x="0" y="632" width="230" height="3" style="fill:var(--text)" /><rect x="900" y="632" width="230" height="3" style="fill:var(--text)" /></g>
 <text x="0" y="34" font-weight="600" data-at="bars">Apple</text>
-<g data-at="ac"><rect x="0" y="66.0" width="230" height="286.7" style="fill:var(--line)" /><text x="258" y="222.3">$51</text><text x="348" y="222.3">Cost of what it sold</text></g>
-<g data-at="ar"><rect x="0" y="356.7" width="230" height="53.0" style="fill:var(--line)" /><text x="258" y="396.2">$10</text><text x="348" y="396.2">Research and development</text></g>
-<g data-at="as"><rect x="0" y="413.7" width="230" height="30.2" style="fill:var(--line)" /><text x="258" y="441.8">$6</text><text x="348" y="441.8">Selling and running it</text></g>
-<g data-at="ao"><rect x="0" y="447.9" width="230" height="184.1" style="fill:var(--tint)" /><text x="258" y="552.9" font-weight="600">$33</text><text x="348" y="552.9" font-weight="600">Operating income</text></g>
+<g data-at="ac"><column x="0" y="66.0" width="230" height="286.7" class="gray" /><text x="258" y="222.3">$51</text><text x="348" y="222.3">Cost of what it sold</text></g>
+<g data-at="ar"><column x="0" y="356.7" width="230" height="53.0" class="gray" /><text x="258" y="396.2">$10</text><text x="348" y="396.2">Research and development</text></g>
+<g data-at="as"><column x="0" y="413.7" width="230" height="30.2" class="gray" /><text x="258" y="441.8">$6</text><text x="348" y="441.8">Selling and running it</text></g>
+<g data-at="ao"><column x="0" y="447.9" width="230" height="184.1" class="green" /><text x="258" y="552.9" font-weight="600">$33</text><text x="348" y="552.9" font-weight="600">Operating income</text></g>
 <text x="900" y="34" font-weight="600" data-at="bars">Costco</text>
-<g data-at="cc"><rect x="900" y="66.0" width="230" height="491.9" style="fill:var(--line)" /><text x="1158" y="325.0">$87</text><text x="1248" y="325.0">Cost of the goods</text></g>
-<g data-at="cs"><rect x="900" y="561.9" width="230" height="47.3" style="fill:var(--line)" /><text x="1158" y="592.6">$9</text><text x="1248" y="592.6">Selling and running it</text></g>
-<g data-at="co"><rect x="900" y="613.2" width="230" height="18.8" style="fill:var(--tint)" /><text x="1158" y="639.6" font-weight="600">$4</text><text x="1248" y="639.6" font-weight="600">Operating income</text></g>
+<g data-at="cc"><column x="900" y="66.0" width="230" height="491.9" class="gray" /><text x="1158" y="325.0">$87</text><text x="1248" y="325.0">Cost of the goods</text></g>
+<g data-at="cs"><column x="900" y="561.9" width="230" height="47.3" class="gray" /><text x="1158" y="592.6">$9</text><text x="1248" y="592.6">Selling and running it</text></g>
+<g data-at="co"><column x="900" y="613.2" width="230" height="18.8" class="green" /><text x="1158" y="639.6" font-weight="600">$4</text><text x="1248" y="639.6" font-weight="600">Operating income</text></g>
 <text class="ax" data-at="say1" x="348" y="270">It sells for about twice that</text><text class="ax" data-at="say2" x="1248" y="374">They sell for a little more</text>
 ```
 

@@ -120,13 +120,13 @@ So where does the expense come from? Look at the allowance for the whole year. [
 
 ```screen
 # A debit balance makes the expense larger
-svg h=520
-<g><line x1="360" y1="70" x2="360" y2="500" style="stroke:var(--quiet);stroke-width:3;stroke-dasharray:10 10" /><text x="360" y="45" text-anchor="middle" style="fill:var(--quiet)">Zero</text></g>
-<g><line x1="1640" y1="70" x2="1640" y2="500" style="stroke:var(--quiet);stroke-width:3;stroke-dasharray:10 10" /><text x="1680" y="45" text-anchor="end" style="fill:var(--quiet)">Needed: $8,000</text></g>
-<g data-at="cr"><text x="520" y="130" font-weight="600">Starts at a $1,000 credit</text><circle cx="520" cy="205" r="14" style="fill:var(--text)" /></g>
-<g data-at="cr2"><rect x="520" y="160" width="1120" height="90" style="fill:var(--tint)" /><circle cx="520" cy="205" r="14" style="fill:var(--text)" /><text x="1080" y="219" text-anchor="middle" font-weight="600">Expense: $7,000</text></g>
-<g data-at="dr"><text x="385" y="350" font-weight="600">Starts at a $1,000 debit</text><circle cx="200" cy="425" r="14" style="fill:var(--text)" /></g>
-<g data-at="dr2" data-hide="1"><rect x="200" y="380" width="1440" height="90" style="fill:var(--tint)" /><circle cx="200" cy="425" r="14" style="fill:var(--text)" /><text x="1080" y="439" text-anchor="middle" font-weight="600">Expense: $9,000</text><line x1="360" y1="380" x2="360" y2="470" style="stroke:var(--quiet);stroke-width:3;stroke-dasharray:10 10" /></g>
+svg h=470
+<g><line x1="360" y1="70" x2="360" y2="450" style="stroke:var(--quiet);stroke-width:3;stroke-dasharray:10 10" /><text x="360" y="45" text-anchor="middle" style="fill:var(--quiet)">Zero</text></g>
+<g><line x1="1640" y1="70" x2="1640" y2="450" style="stroke:var(--quiet);stroke-width:3;stroke-dasharray:10 10" /><text x="1680" y="45" text-anchor="end" style="fill:var(--quiet)">Needed: $8,000</text></g>
+<g data-at="cr"><text x="520" y="130">Starts at a $1,000 credit</text><circle cx="520" cy="190" r="14" style="fill:var(--text)" /></g>
+<g data-at="cr2"><bar x="546" y="152" width="1080" class="green" /><text x="1626" y="130" text-anchor="end" font-weight="600">Expense: $7,000</text></g>
+<g data-at="dr"><text x="385" y="330">Starts at a $1,000 debit</text><circle cx="200" cy="390" r="14" style="fill:var(--text)" /></g>
+<g data-at="dr2" data-hide="1"><bar x="222" y="352" width="1404" class="green" /><text x="1626" y="330" text-anchor="end" font-weight="600">Expense: $9,000</text></g>
 ```
 
 Here's the trap. [cr] Bear had a $1,000 credit left before the adjustment, [cr2] so it needed $7,000 more to reach $8,000. But what if it had written off $2,000 more during the year? [dr] Then the account would start from a debit balance of $1,000, below zero, because the write-offs were larger than the allowance. How much is the expense now? [pause 1.5] [dr2] It's $9,000. It takes $1,000 to get back to zero, and then another $8,000. So before you subtract, check which side the balance is on.

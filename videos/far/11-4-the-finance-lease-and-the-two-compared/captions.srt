@@ -1,0 +1,555 @@
+1
+00:00:00,600 --> 00:00:05,603
+Panda Industries leases two trucks
+from Kodiak, and they're identical.
+
+2
+00:00:05,603 --> 00:00:09,366
+Both leases run for five
+years, and in Year 1,
+
+3
+00:00:09,366 --> 00:00:13,363
+Panda sends Kodiak $20,000 for each one.
+
+4
+00:00:13,363 --> 00:00:15,363
+Now look at how they show up.
+
+5
+00:00:15,363 --> 00:00:24,163
+On the income statement, truck 7 costs
+$20,000, and truck 8 costs $21,904.
+
+6
+00:00:24,163 --> 00:00:26,115
+In the cash flow statement,
+
+7
+00:00:26,115 --> 00:00:30,003
+truck 7 takes $20,000 out
+of operating activities.
+
+8
+00:00:30,003 --> 00:00:34,403
+Truck 8 takes only $5,055.
+
+9
+00:00:34,403 --> 00:00:38,022
+In this video, you'll see what a
+finance lease does differently,
+
+10
+00:00:38,022 --> 00:00:40,639
+and then we'll put the
+two kinds side by side,
+
+11
+00:00:40,639 --> 00:00:43,934
+because that's how the exam
+likes to ask about them.
+
+12
+00:00:44,634 --> 00:00:47,674
+There's one difference
+between the two contracts.
+
+13
+00:00:47,674 --> 00:00:52,314
+For truck 8, Panda guarantees
+part of its value at the end.
+
+14
+00:00:52,314 --> 00:00:55,905
+Truck 7 has no guarantee,
+so it's an operating lease,
+
+15
+00:00:55,905 --> 00:00:57,834
+like in the last video.
+
+16
+00:00:57,994 --> 00:01:02,181
+But the guarantee pushes
+truck 8 over the 90% line,
+
+17
+00:01:02,181 --> 00:01:04,394
+so it's a finance lease.
+
+18
+00:01:04,394 --> 00:01:09,527
+Panda doesn't expect to owe
+anything on the guarantee,
+
+19
+00:01:09,527 --> 00:01:13,434
+so both leases start at the same $84,247.
+
+20
+00:01:13,434 --> 00:01:16,532
+The accounting treats it as
+if Panda had borrowed money,
+
+21
+00:01:16,532 --> 00:01:17,794
+and bought the truck.
+
+22
+00:01:17,794 --> 00:01:21,314
+So there are two expenses:
+the interest on the loan,
+
+23
+00:01:21,314 --> 00:01:23,874
+and the cost of using up what you bought.
+
+24
+00:01:23,874 --> 00:01:25,754
+So here's Year 1.
+
+25
+00:01:25,754 --> 00:01:32,634
+The interest is the same $5,055 as
+before, 6% of the opening liability.
+
+26
+00:01:32,634 --> 00:01:35,434
+But this time, it gets its own line.
+
+27
+00:01:35,434 --> 00:01:39,801
+The rest of the payment comes off the
+liability, and the cash goes out.
+
+28
+00:01:40,501 --> 00:01:41,993
+Now the asset.
+
+29
+00:01:42,153 --> 00:01:46,273
+In an operating lease, its
+amortization was a plug.
+
+30
+00:01:46,273 --> 00:01:49,113
+Here, it stands on its own feet.
+
+31
+00:01:49,113 --> 00:01:55,513
+Take the $84,247, and spread
+it evenly over five years.
+
+32
+00:01:55,513 --> 00:01:59,273
+That's $16,849.
+
+33
+00:01:59,273 --> 00:02:02,873
+Debit amortization expense,
+and credit the asset.
+
+34
+00:02:02,873 --> 00:02:07,593
+It'll be the same amount every year,
+no matter what the interest is doing.
+
+35
+00:02:07,593 --> 00:02:11,833
+The exam has a trap here,
+and it's the five years.
+
+36
+00:02:11,833 --> 00:02:14,713
+Ask who has the truck
+when the lease is over.
+
+37
+00:02:14,713 --> 00:02:19,236
+If the title passes to Panda, or Panda
+is reasonably certain to buy it,
+
+38
+00:02:19,236 --> 00:02:22,233
+then it will use the
+truck for its whole life.
+
+39
+00:02:22,233 --> 00:02:24,793
+So amortize over the 10 years.
+
+40
+00:02:24,793 --> 00:02:28,664
+If the truck goes back to Kodiak,
+like this one, use the lease term,
+
+41
+00:02:28,664 --> 00:02:31,195
+unless the truck will wear out sooner.
+
+42
+00:02:31,895 --> 00:02:33,975
+Add the two pieces together.
+
+43
+00:02:33,975 --> 00:02:41,735
+$5,055 of interest, and
+$16,849 of amortization.
+
+44
+00:02:41,735 --> 00:02:47,495
+That's $21,904 for truck 8 in Year 1.
+
+45
+00:02:47,495 --> 00:02:50,295
+Here's the picture over all five years.
+
+46
+00:02:50,295 --> 00:02:54,615
+The operating lease is the
+flat line, $20,000 a year.
+
+47
+00:02:54,615 --> 00:02:57,975
+The finance lease starts
+above it, and comes down.
+
+48
+00:02:57,975 --> 00:03:00,054
+The amortization never moves,
+
+49
+00:03:00,054 --> 00:03:04,055
+but the interest shrinks as
+Panda pays off the liability.
+
+50
+00:03:04,055 --> 00:03:06,855
+By the third year,
+they're nearly the same.
+
+51
+00:03:06,855 --> 00:03:09,815
+After that, the finance
+lease is the cheaper one.
+
+52
+00:03:09,815 --> 00:03:14,135
+That's what front-loaded means:
+more of the expense comes early.
+
+53
+00:03:14,135 --> 00:03:15,575
+Now add up the column.
+
+54
+00:03:15,575 --> 00:03:20,135
+It's $100,000, exactly
+what Panda pays in rent.
+
+55
+00:03:20,135 --> 00:03:22,695
+And so is five years of the flat line.
+
+56
+00:03:22,695 --> 00:03:25,647
+The kind of lease changes
+when the expense shows up,
+
+57
+00:03:25,647 --> 00:03:27,606
+and never how much there is.
+
+58
+00:03:28,306 --> 00:03:30,306
+Now the cash flow statement.
+
+59
+00:03:30,466 --> 00:03:33,986
+Panda pays $20,000 for each truck.
+
+60
+00:03:33,986 --> 00:03:38,466
+With the operating lease, all of
+it is an operating cash outflow.
+
+61
+00:03:38,466 --> 00:03:39,746
+It's rent.
+
+62
+00:03:39,746 --> 00:03:42,706
+With the finance lease,
+you split the payment.
+
+63
+00:03:42,706 --> 00:03:47,106
+The interest, $5,055, is still operating.
+
+64
+00:03:47,106 --> 00:03:51,075
+But the other $14,945 is paying down debt,
+
+65
+00:03:51,075 --> 00:03:54,706
+so it goes in financing activities.
+
+66
+00:03:54,866 --> 00:03:58,226
+That's why truck 8 looked
+so cheap at the beginning.
+
+67
+00:03:58,226 --> 00:03:59,986
+The cash didn't go away.
+
+68
+00:03:59,986 --> 00:04:01,356
+It just moved.
+
+69
+00:04:02,056 --> 00:04:04,048
+What about the balance sheet?
+
+70
+00:04:04,048 --> 00:04:09,008
+At the end of Year 1, it's $69,302.
+
+71
+00:04:09,008 --> 00:04:10,848
+How much of that is current?
+
+72
+00:04:11,008 --> 00:04:16,048
+It's tempting to say $20,000,
+because that's next year's payment.
+
+73
+00:04:16,048 --> 00:04:20,949
+But $4,158 of that payment
+is interest for Year 2,
+
+74
+00:04:20,949 --> 00:04:24,208
+and Year 2 hasn't happened yet.
+
+75
+00:04:24,208 --> 00:04:29,008
+The current portion is $15,842.
+
+76
+00:04:29,008 --> 00:04:32,488
+That's how much the liability
+will drop in the next year.
+
+77
+00:04:32,488 --> 00:04:37,648
+The rest, $53,460, is noncurrent.
+
+78
+00:04:37,808 --> 00:04:40,448
+Operating leases are split the same way.
+
+79
+00:04:41,008 --> 00:04:42,928
+Now compare the two trucks.
+
+80
+00:04:42,928 --> 00:04:45,728
+The liabilities match, every year.
+
+81
+00:04:45,728 --> 00:04:51,008
+The assets don't, because truck 8's
+amortization was bigger in Year 1.
+
+82
+00:04:51,008 --> 00:04:54,688
+And Panda can't put the two
+kinds together in one line.
+
+83
+00:04:54,688 --> 00:04:58,961
+It shows them separately, or it says
+in the notes where each one is.
+
+84
+00:04:59,661 --> 00:05:00,901
+Let's put them side by side.
+
+85
+00:05:00,901 --> 00:05:05,453
+Both kinds put an asset and a
+liability on the balance sheet.
+
+86
+00:05:05,453 --> 00:05:08,541
+The operating lease has one flat cost.
+
+87
+00:05:08,541 --> 00:05:13,469
+The finance lease has interest and
+amortization, on separate lines.
+
+88
+00:05:13,469 --> 00:05:17,901
+So in the early years, the operating
+lease has the lower expense,
+
+89
+00:05:17,901 --> 00:05:20,061
+and the finance lease has the higher one.
+
+90
+00:05:20,061 --> 00:05:23,101
+For operating cash, it's
+the other way around.
+
+91
+00:05:23,101 --> 00:05:25,501
+The operating lease takes out more,
+
+92
+00:05:25,501 --> 00:05:29,581
+because the finance lease moves
+the principal to financing.
+
+93
+00:05:29,581 --> 00:05:33,445
+And over the whole lease, the
+total expense is the same.
+
+94
+00:05:34,145 --> 00:05:38,225
+Now you try one from the book,
+and there are no numbers in it.
+
+95
+00:05:38,465 --> 00:05:41,025
+Polar signs a five-year lease.
+
+96
+00:05:41,025 --> 00:05:44,592
+The question asks what changes
+if it's an operating lease,
+
+97
+00:05:44,592 --> 00:05:46,625
+instead of a finance lease.
+
+98
+00:05:46,785 --> 00:05:49,185
+Watch the order of that comparison.
+
+99
+00:05:49,185 --> 00:05:51,546
+Stop the video here, and work it out.
+
+100
+00:06:00,246 --> 00:06:04,840
+The question starts from the operating
+lease, so do that one first.
+
+101
+00:06:04,840 --> 00:06:08,360
+Its expense in Year 1 is
+the same as the payment.
+
+102
+00:06:08,360 --> 00:06:13,154
+A finance lease adds interest
+and amortization, and in Year 1,
+
+103
+00:06:13,154 --> 00:06:14,760
+that comes to more.
+
+104
+00:06:14,760 --> 00:06:18,040
+So the operating lease's expense is lower.
+
+105
+00:06:18,040 --> 00:06:19,400
+Now the cash.
+
+106
+00:06:19,400 --> 00:06:23,720
+The operating lease puts the whole
+payment in operating activities.
+
+107
+00:06:23,720 --> 00:06:26,760
+The finance lease puts
+only the interest there.
+
+108
+00:06:26,760 --> 00:06:30,120
+So the operating lease's
+outflow is higher.
+
+109
+00:06:30,120 --> 00:06:32,200
+Lower, and higher.
+
+110
+00:06:32,200 --> 00:06:33,480
+Now the others.
+
+111
+00:06:33,480 --> 00:06:35,640
+Higher expense is backward.
+
+112
+00:06:35,640 --> 00:06:37,400
+That's the finance lease.
+
+113
+00:06:37,400 --> 00:06:41,773
+No effect on cash forgets that a
+finance lease splits the payment.
+
+114
+00:06:41,773 --> 00:06:46,266
+And no effect on expense would be
+true for all five years added up,
+
+115
+00:06:46,266 --> 00:06:47,921
+but not for Year 1.
+
+116
+00:06:48,621 --> 00:06:50,941
+That's the last of the lease videos.
+
+117
+00:06:50,941 --> 00:06:55,101
+Same truck, same cash, and
+two ways to tell the story.
+
+118
+00:06:55,101 --> 00:06:59,807
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+119
+00:06:59,807 --> 00:07:04,141
+and a simulation where you account
+for one lease of each kind.
+
+120
+00:07:04,141 --> 00:07:07,113
+In the next video, we'll
+start on income taxes,
+
+121
+00:07:07,113 --> 00:07:11,697
+and find out why the income in the
+books and the income on the tax return
+
+122
+00:07:11,697 --> 00:07:14,221
+are almost never the same number.
+
+123
+00:07:14,221 --> 00:07:15,278
+See you there.

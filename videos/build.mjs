@@ -552,10 +552,23 @@ const BLOCKS = {
     }).join("")}</div>`;
   },
   svg: (args, items, t, width, raw) => {
-    // Any drawing, with data-at="cue+0.5" and data-fx on its parts.
+    // Any drawing, with data-at="cue+0.5" and data-fx on its parts. Two tags draw amounts as the other blocks do:
+    // <bar x="0" y="0" width="600" class="green" />, a bar of fine lines (lines="30" sets how many), and
+    // <column x="0" y="0" width="230" height="300" class="gray" />, a bar that stands up.
+    const drawn = raw.replace(/<(bar|column)\b([^>]*?)\/>/g, (_, tag, attrs) => {
+      const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
+      const [x, y, w, tall, color] = [+a.x, +a.y, +a.width, +(a.height ?? TALL), a.class ?? "gray"];
+      if (![x, y, w, tall].every(Number.isFinite)) return fail(`${scene.id}: a ${tag} needs x, y, and width${tag === "column" ? ", and height" : ""}`), "";
+      if (!(tag === "bar" ? ["green", "gray", "dark", "hatch"] : ["green", "gray", "dark"]).includes(color)) return fail(`${scene.id}: a ${tag} cannot be "${color}"`), "";
+      const cues = Object.entries(a).filter(([k]) => k.startsWith("data-")).map(([k, v]) => ` ${k}="${v}"`).join("");
+      if (tag === "column") return `<foreignObject x="${x}" y="${y}" width="${w}" height="${tall}"${cues}><div style="height:100%;background:${column(color)}"></div></foreignObject>`;
+      const n = Math.max(1, Number(a.lines ?? Math.round((w - THIN) / APART) + 1));
+      const at = (i) => +(x + THIN / 2 + (n > 1 ? (i * (w - THIN)) / (n - 1) : 0)).toFixed(1);
+      return `<g class="lines ${color}"${cues}><path d="${Array.from({ length: n }, (_, i) => `M${at(i)} ${y}v${tall}`).join("")}" /></g>`;
+    });
     const [o] = options(args);
     const h = Number(o.h ?? 600);
-    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${raw.replace(/data-at="(\w+)([+-][\d.]+)?"/g, (_, cue, off) => `data-t="${seconds(cue, off).toFixed(3)}"`)}</svg>`;
+    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${drawn.replace(/data-at="(\w+)([+-][\d.]+)?"/g, (_, cue, off) => `data-t="${seconds(cue, off).toFixed(3)}"`)}</svg>`;
   },
   answers: (args, items, t) => {
     const q = question();

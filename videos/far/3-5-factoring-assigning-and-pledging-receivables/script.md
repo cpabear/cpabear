@@ -53,11 +53,11 @@ journal B: a loan
 - @b2 Cr Secured borrowing | 97,000
 --- @missing
 # Under the loan, the receivables never leave
-svg h=470
-<g data-at="r1"><text x="0" y="68" font-weight="600">A: Grizzly has</text><rect x="440" y="0" width="582" height="110" style="fill:var(--line)" /><text x="470" y="69" font-weight="600">Cash: $97,000</text></g>
-<g data-at="r2"><text x="0" y="238" font-weight="600">B: Grizzly has</text><rect x="440" y="170" width="582" height="110" style="fill:var(--line)" /><text x="470" y="239" font-weight="600">Cash: $97,000</text></g>
-<g data-at="r2b"><rect x="1026" y="170" width="600" height="110" style="fill:var(--line)" /><text x="1056" y="239" font-weight="600">Receivables: $100,000</text></g>
-<g data-at="r4"><text x="0" y="408" font-weight="600">B: Grizzly owes</text><rect x="440" y="340" width="582" height="110" style="fill:var(--tint)" /><text x="470" y="409" font-weight="600">Borrowing: $97,000</text></g>
+svg h=480
+<g data-at="r1"><text x="0" y="52" font-weight="600">A: Grizzly has</text><bar x="440" y="0" width="582" /><text x="440" y="122">Cash: $97,000</text></g>
+<g data-at="r2"><text x="0" y="222" font-weight="600">B: Grizzly has</text><bar x="440" y="170" width="582" /><text x="440" y="292">Cash: $97,000</text></g>
+<g data-at="r2b"><bar x="1046" y="170" width="600" /><text x="1046" y="292">Receivables: $100,000</text></g>
+<g data-at="r4"><text x="0" y="392" font-weight="600">B: Grizzly owes</text><bar x="440" y="340" width="582" class="green" /><text x="440" y="462">Borrowing: $97,000</text></g>
 text @r3 The $3,000 is a **loss** under A, and **interest expense** under B.
 ```
 

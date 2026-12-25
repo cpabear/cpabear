@@ -1,0 +1,666 @@
+1
+00:00:00,600 --> 00:00:03,875
+Polar Co. made two investments in Year 1.
+
+2
+00:00:03,875 --> 00:00:10,835
+It bought some stock for $50,000, and
+by December, it was worth $58,000.
+
+3
+00:00:10,835 --> 00:00:12,515
+It bought a bond, too.
+
+4
+00:00:12,515 --> 00:00:15,795
+Same cost, same value
+at the end of the year.
+
+5
+00:00:15,795 --> 00:00:20,795
+The gain on the stock is in
+net income, all $8,000 of it.
+
+6
+00:00:20,795 --> 00:00:23,075
+The gain on the bond isn't.
+
+7
+00:00:23,075 --> 00:00:24,915
+So where did it go?
+
+8
+00:00:25,075 --> 00:00:29,412
+In this video, we'll follow that
+$8,000 to a place called other
+
+9
+00:00:29,412 --> 00:00:31,235
+comprehensive income.
+
+10
+00:00:31,235 --> 00:00:35,289
+You'll see what else ends up there,
+and how it finds its way back.
+
+11
+00:00:35,989 --> 00:00:40,678
+Every gain or loss that a company
+records ends up in equity.
+
+12
+00:00:40,678 --> 00:00:43,238
+But there are two ways to get there.
+
+13
+00:00:43,238 --> 00:00:47,958
+Most of them go through net income,
+which closes to retained earnings.
+
+14
+00:00:47,958 --> 00:00:50,198
+A few take the other path.
+
+15
+00:00:50,198 --> 00:00:54,198
+They go to other
+comprehensive income, or OCI,
+
+16
+00:00:54,198 --> 00:00:57,449
+and that closes to its own line in equity:
+
+17
+00:00:57,449 --> 00:01:01,478
+accumulated other
+comprehensive income, or AOCI.
+
+18
+00:01:01,878 --> 00:01:03,798
+Why have a second path?
+
+19
+00:01:03,798 --> 00:01:06,986
+Because some values move up
+and down with the market,
+
+20
+00:01:06,986 --> 00:01:10,438
+and they may well move back
+before anything is sold.
+
+21
+00:01:10,438 --> 00:01:12,676
+If all of that went through net income,
+
+22
+00:01:12,676 --> 00:01:15,081
+it would jump around for reasons that have
+
+23
+00:01:15,081 --> 00:01:17,478
+nothing to do with how the business did.
+
+24
+00:01:17,478 --> 00:01:20,861
+Add the two together, and you
+get comprehensive income.
+
+25
+00:01:21,561 --> 00:01:23,474
+So what goes there?
+
+26
+00:01:23,474 --> 00:01:28,514
+It's a short list, and there's a
+word to help you remember it: PUFI.
+
+27
+00:01:28,514 --> 00:01:30,514
+P is for pensions.
+
+28
+00:01:30,514 --> 00:01:34,339
+When a plan changes, or the
+estimates behind it do,
+
+29
+00:01:34,339 --> 00:01:37,314
+those adjustments start out in OCI.
+
+30
+00:01:37,314 --> 00:01:41,562
+U is for unrealized gains and
+losses on available-for-sale debt
+
+31
+00:01:41,562 --> 00:01:44,034
+securities, like Polar's bond.
+
+32
+00:01:44,034 --> 00:01:47,154
+Gains and losses on cash
+flow hedges go with them.
+
+33
+00:01:47,394 --> 00:01:49,868
+F is for foreign currency translation,
+
+34
+00:01:49,868 --> 00:01:53,954
+from turning a foreign subsidiary's
+statements into dollars.
+
+35
+00:01:53,954 --> 00:01:57,474
+And I is for instrument-specific
+credit risk.
+
+36
+00:01:57,474 --> 00:02:01,154
+That's for a company that carries
+its own debt at fair value.
+
+37
+00:02:01,154 --> 00:02:05,375
+When the value moves because the
+company's own credit got better or
+
+38
+00:02:05,375 --> 00:02:07,794
+worse, that part goes to OCI.
+
+39
+00:02:07,794 --> 00:02:11,455
+If something isn't on this
+list, it goes to net income.
+
+40
+00:02:12,155 --> 00:02:16,231
+The exam likes to put these next
+to items that look just like them.
+
+41
+00:02:16,231 --> 00:02:19,431
+So here are five from Polar's second year.
+
+42
+00:02:19,431 --> 00:02:22,071
+Say where each one goes before I do.
+
+43
+00:02:22,071 --> 00:02:24,071
+Its stock went up.
+
+44
+00:02:24,071 --> 00:02:25,431
+Net income.
+
+45
+00:02:25,431 --> 00:02:29,431
+Stock isn't on the list, and
+neither are trading securities.
+
+46
+00:02:29,431 --> 00:02:34,631
+It has a subsidiary in France, and
+translated its statements into dollars.
+
+47
+00:02:34,631 --> 00:02:35,751
+OCI.
+
+48
+00:02:35,751 --> 00:02:37,031
+That's the F.
+
+49
+00:02:37,031 --> 00:02:40,951
+It owes a supplier in
+yen, and the yen went up.
+
+50
+00:02:40,951 --> 00:02:42,231
+Net income.
+
+51
+00:02:42,231 --> 00:02:45,431
+That's a transaction
+loss, not translation.
+
+52
+00:02:45,431 --> 00:02:50,071
+An available-for-sale bond went down,
+because the borrower is in trouble.
+
+53
+00:02:50,071 --> 00:02:51,431
+Net income.
+
+54
+00:02:51,431 --> 00:02:56,071
+The U covers changes in price, but
+a credit loss doesn't get to wait.
+
+55
+00:02:56,071 --> 00:02:58,669
+And it gave its employees better pensions
+
+56
+00:02:58,669 --> 00:03:00,951
+for years they've already worked.
+
+57
+00:03:00,951 --> 00:03:02,071
+OCI.
+
+58
+00:03:02,071 --> 00:03:04,901
+That's prior service cost, the P.
+
+59
+00:03:05,601 --> 00:03:07,921
+Now let's record Polar's bond.
+
+60
+00:03:07,921 --> 00:03:11,739
+Its value goes up by
+$8,000, so debit the fair
+
+61
+00:03:11,739 --> 00:03:15,121
+value adjustment, and credit OCI.
+
+62
+00:03:15,121 --> 00:03:18,561
+But one day, Polar will
+owe tax on that gain.
+
+63
+00:03:18,561 --> 00:03:22,081
+At 25%, that's $2,000.
+
+64
+00:03:22,081 --> 00:03:24,081
+And here's the part to notice.
+
+65
+00:03:24,081 --> 00:03:28,321
+The debit goes to OCI, not
+to income tax expense.
+
+66
+00:03:28,321 --> 00:03:30,641
+The tax follows the gain.
+
+67
+00:03:30,641 --> 00:03:35,761
+Credit a deferred tax liability, because
+nothing is due until Polar sells.
+
+68
+00:03:35,761 --> 00:03:40,041
+So after tax, the bond
+adds $6,000 to equity,
+
+69
+00:03:40,041 --> 00:03:42,901
+and the other $2,000 is set aside.
+
+70
+00:03:43,601 --> 00:03:46,047
+AOCI is a waiting room.
+
+71
+00:03:46,047 --> 00:03:49,735
+When the gain is finally
+realized, it moves out of there,
+
+72
+00:03:49,735 --> 00:03:51,487
+and into net income.
+
+73
+00:03:51,487 --> 00:03:55,007
+That move is called a
+reclassification adjustment.
+
+74
+00:03:55,167 --> 00:03:56,917
+Let's watch it happen to the bond,
+
+75
+00:03:56,917 --> 00:03:59,567
+and leave out tax to
+keep the numbers simple.
+
+76
+00:03:59,807 --> 00:04:02,447
+Polar paid $50,000.
+
+77
+00:04:02,447 --> 00:04:06,447
+At the end of Year 1,
+it was worth $58,000.
+
+78
+00:04:06,447 --> 00:04:11,487
+And in June of Year 2,
+Polar sells it for $61,000.
+
+79
+00:04:11,487 --> 00:04:15,167
+Year 1 puts $8,000 into AOCI.
+
+80
+00:04:15,167 --> 00:04:19,733
+In Year 2, the bond goes up
+another $3,000 before the sale,
+
+81
+00:04:19,733 --> 00:04:21,487
+and that goes in, too.
+
+82
+00:04:21,487 --> 00:04:26,207
+Then the bond is sold, and
+the whole $11,000 comes out.
+
+83
+00:04:26,207 --> 00:04:28,447
+Now the balance is zero.
+
+84
+00:04:28,447 --> 00:04:34,847
+So net income shows nothing in Year
+1, and an $11,000 gain in Year 2.
+
+85
+00:04:34,847 --> 00:04:38,207
+OCI shows $8,000 in Year 1.
+
+86
+00:04:38,207 --> 00:04:45,967
+In Year 2, it's up $3,000 and down
+$11,000, so it's minus $8,000.
+
+87
+00:04:45,967 --> 00:04:50,927
+Comprehensive income is
+$8,000, and then $3,000.
+
+88
+00:04:50,927 --> 00:04:53,807
+That's just how much the
+bond went up each year.
+
+89
+00:04:53,807 --> 00:04:55,967
+What if you skip the adjustment?
+
+90
+00:04:55,967 --> 00:04:59,727
+The bond really earned Polar $11,000.
+
+91
+00:04:59,727 --> 00:05:03,007
+But OCI has already counted
+that on the way up,
+
+92
+00:05:03,007 --> 00:05:05,927
+and net income counts
+it again on the sale.
+
+93
+00:05:05,927 --> 00:05:07,967
+That's why it has to come out.
+
+94
+00:05:07,967 --> 00:05:10,634
+A sale moves everything at once.
+
+95
+00:05:10,634 --> 00:05:13,583
+Pension amounts leave
+AOCI a little at a time,
+
+96
+00:05:13,583 --> 00:05:16,429
+as they become part of pension expense.
+
+97
+00:05:17,129 --> 00:05:19,677
+Here's how Polar shows all of this.
+
+98
+00:05:19,677 --> 00:05:23,357
+It starts with net income of $200,000.
+
+99
+00:05:23,357 --> 00:05:27,357
+Then the OCI items, each one net of tax.
+
+100
+00:05:27,357 --> 00:05:33,437
+For the bond, that's the $8,000
+decrease we just worked out, less 25%.
+
+101
+00:05:33,437 --> 00:05:37,757
+A translation gain from France,
+and the prior service cost.
+
+102
+00:05:37,757 --> 00:05:44,317
+OCI comes to $9,000, and
+comprehensive income to $209,000.
+
+103
+00:05:44,317 --> 00:05:47,437
+AOCI is the running total of all that.
+
+104
+00:05:47,437 --> 00:05:52,557
+OCI goes into AOCI the way net
+income goes into retained earnings.
+
+105
+00:05:52,557 --> 00:05:56,637
+The bond's gain from Year 1 was
+sitting there, and now it's gone.
+
+106
+00:05:56,637 --> 00:05:59,837
+The translation gain and
+the pension cost are new.
+
+107
+00:05:59,837 --> 00:06:05,037
+So AOCI goes from $6,000 to $15,000.
+
+108
+00:06:05,037 --> 00:06:11,037
+Watch which one a question wants: this
+year's OCI, or the balance in AOCI.
+
+109
+00:06:11,037 --> 00:06:12,557
+And where does it go?
+
+110
+00:06:12,557 --> 00:06:14,317
+You have two choices.
+
+111
+00:06:14,317 --> 00:06:18,077
+One statement that starts with
+revenues and runs all the way down,
+
+112
+00:06:18,077 --> 00:06:21,357
+or two statements, one
+right after the other.
+
+113
+00:06:21,357 --> 00:06:26,480
+What you can't do is show OCI only in
+the statement of changes in equity.
+
+114
+00:06:27,180 --> 00:06:28,855
+Here it is on one screen.
+
+115
+00:06:28,855 --> 00:06:31,575
+Four kinds of items go to OCI.
+
+116
+00:06:31,575 --> 00:06:33,895
+PUFI, and nothing else.
+
+117
+00:06:33,895 --> 00:06:37,975
+Gains on stock and trading
+securities, and credit losses,
+
+118
+00:06:37,975 --> 00:06:39,575
+stay in net income.
+
+119
+00:06:39,575 --> 00:06:42,455
+Tax follows each item.
+
+120
+00:06:42,455 --> 00:06:44,935
+AOCI is the running total.
+
+121
+00:06:44,935 --> 00:06:50,215
+When an item is realized, it comes
+out of OCI and goes into net income.
+
+122
+00:06:50,215 --> 00:06:53,799
+And you can show it in one
+statement, or two in a row.
+
+123
+00:06:54,499 --> 00:06:56,006
+Now you try one.
+
+124
+00:06:56,006 --> 00:06:57,926
+This question is from the book.
+
+125
+00:06:58,166 --> 00:07:02,646
+Grizzly Inc. sells one available-for-sale
+security during the year,
+
+126
+00:07:02,646 --> 00:07:04,086
+and buys another.
+
+127
+00:07:04,086 --> 00:07:06,566
+What's its OCI for Year 2?
+
+128
+00:07:06,806 --> 00:07:09,126
+Go one security at a time.
+
+129
+00:07:09,126 --> 00:07:11,516
+Stop the video here, and work it out.
+
+130
+00:07:20,216 --> 00:07:21,554
+Start with the easy one.
+
+131
+00:07:21,554 --> 00:07:26,885
+The new security went
+from $50,000 to $70,000,
+
+132
+00:07:26,885 --> 00:07:30,834
+so that's a $20,000 gain in OCI.
+
+133
+00:07:30,834 --> 00:07:34,360
+The old one started the year at $90,000,
+
+134
+00:07:34,360 --> 00:07:37,834
+and rose to $93,000 before it was sold.
+
+135
+00:07:37,834 --> 00:07:40,434
+That's $3,000 more.
+
+136
+00:07:40,434 --> 00:07:41,714
+Then the sale.
+
+137
+00:07:41,714 --> 00:07:47,333
+Grizzly paid $80,000 for it,
+so the whole gain is $13,000,
+
+138
+00:07:47,333 --> 00:07:50,114
+and all of it leaves OCI.
+
+139
+00:07:50,354 --> 00:07:57,234
+$20,000 plus $3,000, less
+$13,000, is $10,000.
+
+140
+00:07:57,714 --> 00:07:59,474
+Now the wrong answers.
+
+141
+00:07:59,954 --> 00:08:06,994
+$7,000 takes out the $13,000, but
+never puts in the last $3,000.
+
+142
+00:08:06,994 --> 00:08:10,754
+$20,000 looks only at the new security.
+
+143
+00:08:10,754 --> 00:08:14,216
+And $23,000 forgets the reclassification,
+
+144
+00:08:14,216 --> 00:08:17,336
+so the old gain is counted twice.
+
+145
+00:08:18,036 --> 00:08:20,436
+That's other comprehensive income.
+
+146
+00:08:20,436 --> 00:08:23,330
+The full chapter is free on cpabear.com,
+
+147
+00:08:23,330 --> 00:08:27,716
+along with practice questions
+and a simulation on this topic.
+
+148
+00:08:27,716 --> 00:08:33,135
+In the next video, we'll put everything
+that moves equity into one grid:
+
+149
+00:08:33,135 --> 00:08:36,036
+net income, OCI, dividends, and stock.
+
+150
+00:08:36,036 --> 00:08:37,051
+See you there.
