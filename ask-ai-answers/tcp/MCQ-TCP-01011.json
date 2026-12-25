@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01011.mcq-steps.v2",
+      "id": "MCQ-TCP-01011.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find Pat's outside basis.** $150,000, with no liabilities.\n2. **Find his share of inside basis.** 25% × ($100,000 + $300,000) = $100,000.\n3. **Compute the adjustment.** $150,000 - $100,000 = $50,000.\n4. **Allocate it.** Cash has no built-in gain, so all $50,000 goes to the land.\n5. **Find Grizzly's gain.** $540,000 - $300,000 = $240,000, and 25% of it is $60,000 for each partner.\n6. **Apply the adjustment to Pat only.** $60,000 - $50,000 = $10,000. Alex: $60,000.\n\nPat reports $10,000 and Alex $60,000. On the exam, apply a §743(b) adjustment only to the partner who bought in.",
+      "text": "1. **Pat's adjustment.** With no liabilities, his outside basis is the $150,000 he paid. His share of inside basis is ($100,000 + $300,000) × 25% = $100,000. The §743(b) adjustment is $150,000 - $100,000 = $50,000.\n2. **Where it goes.** All of it goes to the land, the only asset with built-in gain. It equals the appreciation Pat paid for.\n3. **Gain on the land.** $540,000 - $300,000 = $240,000, and each 25% partner is allocated $60,000.\n4. **Pat.** His adjustment offsets most of his share: $60,000 - $50,000 = $10,000. That is 25% of the $40,000 rise after he bought in.\n5. **Alex.** The adjustment belongs to the buyer alone, so Alex reports all $60,000. The answer is **$10,000; $60,000**.\n\nThe most common slip is to share the adjustment among all the partners, which gives $47,500 each. That is how a §734(b) adjustment works. Ignoring the adjustment gives $60,000 each, and letting it cover all of Pat's gain gives him $0.",
       "followups": [
         "What if the land sold for $480,000 instead?",
-        "How does §734(b) differ from §743(b)?",
+        "Would the adjustment matter if Grizzly kept the land?",
         "What if Pat had paid $140,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01011.mcq-explain-choices": 4,
     "MCQ-TCP-01011.mcq-concept": 4,
-    "MCQ-TCP-01011.mcq-steps": 2
+    "MCQ-TCP-01011.mcq-steps": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01002.mcq-steps.v1",
+      "id": "MCQ-TCP-01002.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Figure Dana's share before any guaranteed payment.** 40% × $120,000 = $48,000.\n2. **Compare it with the minimum.** $60,000 - $48,000 = $12,000 shortfall.\n3. **Treat the shortfall as a guaranteed payment.** $12,000, which Kodiak deducts.\n4. **Find Kodiak's remaining income.** $120,000 - $12,000 = $108,000.\n5. **Allocate it.** Dana keeps her $48,000 share; the other partners get $108,000 - $48,000 = $60,000.\n6. **Check Dana's total.** $12,000 + $48,000 = $60,000, her minimum.\n\nThe answer is $12,000; $48,000. On the exam, always compute the share before the guaranteed payment first.",
+      "text": "1. **What the agreement promises.** Dana gets a share of income, topped up if it falls short of $60,000. Only the top-up is a guaranteed payment, because the rest depends on Kodiak's income.\n2. **Dana's share.** The agreement figures it before any guaranteed payment: $120,000 × 40% = $48,000.\n3. **Top-up.** $60,000 - $48,000 = $12,000.\n4. **Answer in the order asked.** Guaranteed payment, then distributive share: **$12,000; $48,000**. The $60,000 of cash she received does not decide the split.\n5. **Check.** Kodiak deducts the top-up: $120,000 - $12,000 = $108,000. Dana takes $48,000 of that, and the others get $108,000 - $48,000 = $60,000, so they bear the cost of her minimum.\n\nThe most common slip is to treat the whole minimum as a guaranteed payment, which gives $60,000; $24,000. Figuring the 40% after deducting the top-up gives $12,000; $43,200, and leaves Dana short of her $60,000.",
       "followups": [
         "What if Kodiak's income were $150,000 or more?",
-        "Who bears the deduction for Dana's guaranteed payment?",
-        "Does the cash Kodiak paid change the allocation?"
+        "What if Kodiak's income were only $50,000?",
+        "Does Dana owe self-employment tax on the $12,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01002.mcq-explain-choices": 3,
     "MCQ-TCP-01002.mcq-concept": 1,
-    "MCQ-TCP-01002.mcq-steps": 1
+    "MCQ-TCP-01002.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00972.mcq-steps.v1",
+      "id": "MCQ-TCP-00972.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Basis in the land.** Bear Co. takes distributed property at fair market value: $140,000.\n2. **Amount of the distribution.** The property's value, $140,000, which Bear Co. excludes from income.\n3. **Reduce the stock basis.** $600,000 - $140,000 = $460,000.\n4. **Check Kodiak Realty's gain.** $140,000 - $80,000 = $60,000, deferred while Bear Co. holds the land, so no basis increase in 2026.\n\nThe land's basis is $140,000 and the stock's is $460,000. On the exam, use the property's value for both the distributee's basis and the stock basis reduction.",
+      "text": "1. **Income.** A dividend between members is excluded, in cash or in property, so Bear Co. reports none of it.\n2. **Basis in the land.** Bear Co. takes distributed property at its fair market value, $140,000. Kodiak Realty's $80,000 basis does not carry over.\n3. **Basis in the stock.** The distribution took value out of Kodiak Realty, so it reduces Bear Co.'s stock basis by the land's value: $600,000 - $140,000 = $460,000.\n4. **Kodiak Realty's gain.** $140,000 - $80,000 = $60,000 is deferred while the land stays in the group. It raises the stock basis only in the year it is taken into account, so nothing is added for 2026.\n5. **Answer in the order asked.** Land, then stock: **$140,000; $460,000**.\n\nThe most common slip is to reduce the stock basis by Kodiak Realty's $80,000 basis in the land, which gives $520,000. Assuming that an excluded dividend changes nothing leaves the stock at $600,000.",
       "followups": [
-        "What does the group's 2026 CTI include from the distribution?",
+        "What if the land were worth less than $80,000?",
         "What if Kodiak Realty leaves the group in 2027?",
-        "How does a cash dividend change Bear Co.'s basis?"
+        "What does each report when Bear Co. sells the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00972.mcq-explain-choices": 3,
     "MCQ-TCP-00972.mcq-concept": 3,
-    "MCQ-TCP-00972.mcq-steps": 1
+    "MCQ-TCP-00972.mcq-steps": 2
   }
 }

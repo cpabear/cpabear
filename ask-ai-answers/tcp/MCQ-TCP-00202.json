@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00202.mcq-steps.v1",
+      "id": "MCQ-TCP-00202.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify who paid each share of the premiums.** Panda 75%; Morgan 25%.\n2. **Check how Morgan paid.** Through the cafeteria plan with pretax salary, so her 25% is treated as paid by Panda.\n3. **Find the share paid with after-tax dollars.** 0%.\n4. **Compute the tax-free benefits.** $30,000 × 0% = $0.\n5. **Compute the taxable benefits.** $30,000 - $0 = $30,000.\n\nAnswer: $30,000.\n\nExam tip: before you split disability benefits by who paid, ask how the employee paid. Only after-tax dollars buy tax-free benefits.",
+      "text": "1. **The rule.** Disability benefits are tax-free only to the extent they come from premiums paid with after-tax dollars. If the premium was never taxed, the benefit is.\n2. **Panda's 75%.** Panda paid these premiums, and they were not part of Morgan's taxable pay. That share of the benefits is taxable: $30,000 × 75% = $22,500.\n3. **Morgan's 25%.** She paid through the cafeteria plan with pretax salary, so this money was never taxed either. It counts as paid by Panda: $30,000 × 25% = $7,500, also taxable.\n4. **Total.** $22,500 + $7,500 = **$30,000**. No part of the coverage was bought with after-tax dollars.\n\nThe most common slip is to exclude Morgan's 25% because she paid it, which gives $22,500. That would be right only if she had used after-tax dollars. Taxing her share instead of Panda's gives $7,500. Treating the benefits like life insurance proceeds gives $0.",
       "followups": [
-        "What if Morgan had paid her 25% after tax?",
+        "What if Panda reported its premiums as Morgan's wages?",
         "What if Morgan paid all of the premiums after tax?",
         "Can Morgan deduct her own premium payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00202.mcq-explain-choices": 1,
     "MCQ-TCP-00202.mcq-concept": 3,
-    "MCQ-TCP-00202.mcq-steps": 1
+    "MCQ-TCP-00202.mcq-steps": 2
   }
 }

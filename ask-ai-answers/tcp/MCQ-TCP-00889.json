@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00889.mcq-steps.v1",
+      "id": "MCQ-TCP-00889.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the business deductions allowed in 2026.** Sole proprietorship loss, $300,000, plus Kodiak losses released by the sale, $40,000 = $340,000.\n2. **List the business income.** Polar Inc. ordinary income, $20,000. Dividends are portfolio income and stay out.\n3. **Net them.** $340,000 - $20,000 = $320,000 of net business loss.\n4. **Pick the threshold.** Peyton is single: $256,000.\n5. **Compute the excess.** $320,000 - $256,000 = $64,000.\n\nThe answer is $64,000. On the exam, ask of each loss whether an earlier hurdle allowed it this year before counting it.",
+      "text": "1. **What the limit looks at.** It comes last, after the basis, at-risk, and passive limits. So it counts only business losses that those limits allow this year.\n2. **Sole proprietorship.** Peyton materially participates, and the loss cleared the earlier limits: $300,000.\n3. **Kodiak's losses.** Selling the entire interest to an unrelated buyer releases the $40,000. Once allowed, it is a business deduction like any other: $300,000 + $40,000 = $340,000.\n4. **Business income.** Polar's $20,000 counts. The dividends are portfolio income, so they stay out: $340,000 - $20,000 = $320,000.\n5. **Excess.** Peyton is single, so the threshold is $256,000: $320,000 - $256,000 = **$64,000**. It becomes part of Peyton's NOL carryforward.\n\nThe most common slip is to leave out the released losses, which gives $24,000. Counting the dividends as business income gives $56,000. The $512,000 threshold is for joint filers and gives $0.",
       "followups": [
         "How much of the loss offsets Peyton's other income in 2026?",
-        "What if Peyton were married filing jointly?",
-        "What if the Kodiak losses were still suspended?"
+        "How is the $64,000 used in 2027?",
+        "What if the S corporation income were $100,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00889.mcq-explain-choices": 1,
     "MCQ-TCP-00889.mcq-concept": 3,
-    "MCQ-TCP-00889.mcq-steps": 1
+    "MCQ-TCP-00889.mcq-steps": 2
   }
 }

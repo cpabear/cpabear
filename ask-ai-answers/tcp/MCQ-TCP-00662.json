@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00662.mcq-steps.v2",
+      "id": "MCQ-TCP-00662.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the realized gain.** $650,000 - $200,000 = $450,000.\n2. **Apply §121 first.** Casey is single and met the ownership and use test, so she excludes $250,000. Gain left: $450,000 - $250,000 = $200,000.\n3. **Reduce the proceeds for §1033.** $650,000 - $250,000 = $400,000.\n4. **Find the proceeds not reinvested.** $400,000 - $380,000 = $20,000.\n5. **Find the recognized gain.** The lesser of $200,000 or $20,000 = $20,000.\n6. **Find the deferred gain and basis.** $200,000 - $20,000 = $180,000 deferred; basis $380,000 - $180,000 = $200,000.\n\nAnswer: $20,000.\n\nTake the exclusion out twice: once from the gain and once from the proceeds. Forgetting the second subtraction gives $200,000.",
+      "text": "1. **Realized gain.** $650,000 - $200,000 = $450,000.\n2. **Exclusion first.** A destroyed principal residence is treated as sold. Casey owned and lived in it for six years and is single, so §121 excludes $250,000, leaving $450,000 - $250,000 = $200,000.\n3. **Amount to reinvest.** The excluded gain is tax-free for good, so §1033 takes it out of the proceeds too: $650,000 - $250,000 = $400,000.\n4. **Amount not reinvested.** $400,000 - $380,000 = $20,000.\n5. **Recognized gain.** Take the smaller of the $200,000 of gain left and the $20,000 not reinvested: **$20,000**. The other $180,000 is deferred through a lower basis in the new home.\n\nThe most common slip is to take the exclusion out of the gain but not out of the proceeds. Then $650,000 - $380,000 = $270,000 looks unspent, and all $200,000 is taxed. Leaving out the exclusion altogether gives $270,000.",
       "followups": [
         "What if Casey had spent $400,000 on the new home?",
         "What if the home had been condemned instead of burned?",
         "What if Casey's basis in the home had been $500,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00662.mcq-explain-choices": 2,
     "MCQ-TCP-00662.mcq-concept": 4,
-    "MCQ-TCP-00662.mcq-steps": 2
+    "MCQ-TCP-00662.mcq-steps": 3
   }
 }

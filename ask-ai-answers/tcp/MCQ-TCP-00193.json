@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00193.mcq-steps.v2",
+      "id": "MCQ-TCP-00193.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with the annual limit.** $5,000 per child for 2027, from all sources combined.\n2. **Leave out deposits outside the limit.** The Treasury's $1,000 pilot deposit does not count.\n3. **Count the employer contribution.** Bear Co.'s $2,500 under §128 counts.\n4. **Count Robin's contribution.** $1,000 counts.\n5. **Total what counts.** $2,500 + $1,000 = $3,500.\n6. **Find the room left.** $5,000 - $3,500 = $1,500.\n\nAnswer: $1,500.\n\nExam tip: the employer's $2,500 is excluded from Robin's income, but excluded from income is not the same as outside the limit. Keep the income question and the limit question separate.",
+      "text": "1. **The limit.** There is one limit for each child's account, $5,000 for 2027, and everyone who contributes shares it.\n2. **Treasury's deposit.** The $1,000 pilot contribution is outside the limit by a special rule, so it uses none of the room.\n3. **Employer's contribution.** Bear Co.'s $2,500 is excluded from Robin's income, but that is a separate question. It still counts toward the $5,000.\n4. **Robin's contribution.** The $1,000 counts too: $2,500 + $1,000 = $3,500 used.\n5. **Room left.** $5,000 - $3,500 = **$1,500**, the most that Robin's parents can add.\n\nThe most common slip is to assume that a contribution Robin is not taxed on does not count, which gives $4,000. Counting the Treasury's $1,000 in place of the employer's $2,500 gives $3,000. Giving Robin's parents a $5,000 limit of their own ignores that the limit belongs to the account.",
       "followups": [
         "What if Bear Co. had contributed only $1,000?",
         "Would a gift from a charity use up the limit?",
         "Which of these contributions will be basis later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00193.mcq-explain-choices": 2,
     "MCQ-TCP-00193.mcq-concept": 4,
-    "MCQ-TCP-00193.mcq-steps": 2
+    "MCQ-TCP-00193.mcq-steps": 3
   }
 }

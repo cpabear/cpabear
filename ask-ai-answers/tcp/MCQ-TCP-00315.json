@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00315.mcq-steps.v1",
+      "id": "MCQ-TCP-00315.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with Bear Co.'s basis.** $100,000 at the start of 2026.\n2. **Reduce it for losses the group used.** $250,000 over 2026 and 2027.\n3. **Compute the ending basis.** $100,000 - $250,000 = ($150,000), an excess loss account. Do not stop at zero.\n4. **Compute the gain on the sale.** Amount realized less basis: $50,000 - (-$150,000) = $200,000.\n\nAnswer: $200,000 gain.\n\nTreat an excess loss account as a negative number in the gain formula. Subtracting a negative basis adds it to the price, which is the step the $150,000 choice leaves out.",
+      "text": "1. **Why basis moves.** The group has already deducted Kodiak Realty's losses. If the stock basis stayed at $100,000, Bear Co. could deduct them again by selling the stock.\n2. **Investment adjustments.** So each loss the group uses reduces Bear Co.'s basis, $250,000 over the two years.\n3. **Ending basis.** $100,000 - $250,000 = ($150,000). In a consolidated group, basis can go below zero, and the negative amount is called an excess loss account.\n4. **Gain.** Selling the stock brings that account into income along with the price: $50,000 + $150,000 = **$200,000 gain**.\n5. **Check.** On its own investment, Bear Co. lost $100,000 - $50,000 = $50,000. The group deducted $250,000, so $250,000 - $50,000 = $200,000 must come back.\n\nThe most common slip is to stop basis at zero, which gives a $50,000 gain. Leaving out the sale price gives $150,000. Using the original $100,000 basis gives a $50,000 loss.",
       "followups": [
         "What if Bear Co. sold the stock for $0?",
         "What if Kodiak Realty had $60,000 of income in 2027?",
         "How would a dividend from Kodiak Realty change the gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00315.mcq-explain-choices": 3,
     "MCQ-TCP-00315.mcq-concept": 3,
-    "MCQ-TCP-00315.mcq-steps": 1
+    "MCQ-TCP-00315.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00180.mcq-steps.v2",
+      "id": "MCQ-TCP-00180.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the vested balance.** $90,000 - $20,000 of unvested matching contributions = $70,000.\n2. **Take half of it.** $70,000 / 2 = $35,000.\n3. **Apply the floor.** The greater of $35,000 or $10,000 is $35,000.\n4. **Apply the cap.** The lesser of $35,000 or $50,000 is $35,000.\n5. **Leave out the IRA.** The $60,000 traditional IRA cannot make loans and does not count toward the plan's limit.\n\nAnswer: $35,000.\n\nWork the formula from the inside out: vested balance, half of it, the $10,000 floor, then the $50,000 cap. Each wrong choice skips or distorts one of those steps.",
+      "text": "1. **Vested balance.** The limit looks only at money that is already Morgan's to keep. The unvested match could still be forfeited, so it comes out: $90,000 - $20,000 = $70,000.\n2. **Half of it.** $70,000 × 50% = $35,000.\n3. **Floor.** The rule takes the greater of half the vested balance or $10,000, which helps people with small balances. Morgan's $35,000 is already greater, so the floor changes nothing.\n4. **Cap.** Then take the lesser of that amount or $50,000: **$35,000**.\n5. **The IRA.** The $60,000 stays out. IRAs cannot make loans, and the plan's limit looks only at the balance in the plan.\n\nThe most common slip is to take half of the whole $90,000 balance, which gives $45,000. Another is to remember only the $50,000 cap. Adding the IRA to the vested balance before halving gives $65,000.",
       "followups": [
         "What if the unvested match were $70,000 instead?",
         "When does the $10,000 floor change the answer?",
-        "What is the most anyone can borrow from a 401(k)?"
+        "What balance would let Morgan borrow the full $50,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00180.mcq-explain-choices": 2,
     "MCQ-TCP-00180.mcq-concept": 4,
-    "MCQ-TCP-00180.mcq-steps": 2
+    "MCQ-TCP-00180.mcq-steps": 3
   }
 }

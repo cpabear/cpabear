@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00832.mcq-steps.v1",
+      "id": "MCQ-TCP-00832.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the base amount.** 16% × $132,900 = $21,264.\n2. **Compute the expense limit.** 30% × $132,900 = $39,870; Skyler's $35,000 is under it.\n3. **Compute the housing exclusion.** $35,000 - $21,264 = $13,736.\n4. **Limit the earned income exclusion.** The lesser of $132,900 or $140,000 - $13,736 = $126,264.\n5. **Add the two exclusions.** $13,736 + $126,264 = $140,000.\n6. **Check against the salary.** $140,000 equals the salary, so nothing more can be excluded; the $2,000 of interest stays taxable.\n\nThe answer is $140,000. On the exam, figure housing first, then cap the earned income exclusion by what is left of the salary.",
+      "text": "1. **Base amount.** Only housing costs above 16% of the maximum exclusion can be excluded: $132,900 × 16% = $21,264.\n2. **Limit on expenses.** They count up to 30% of the maximum: $132,900 × 30% = $39,870. Skyler's $35,000 is under that, so all of it counts.\n3. **Housing exclusion.** This one is figured first: $35,000 - $21,264 = $13,736.\n4. **Earned income exclusion.** The same salary cannot be excluded twice, so it covers at most what the housing exclusion leaves: $140,000 - $13,736 = $126,264. That is below $132,900, so it is the limit here.\n5. **Total.** $13,736 + $126,264 = **$140,000**, all of the salary.\n6. **Interest.** The $2,000 is not earned income, so it stays taxable.\n\nThe most common slip is to add the housing exclusion to the full $132,900. That gives $146,636, more than Skyler earned. Forgetting the housing exclusion gives $132,900.",
       "followups": [
         "What if Skyler's salary were $200,000?",
         "How does the stacking rule apply to both exclusions?",
         "Which housing costs do not count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00832.mcq-explain-choices": 3,
     "MCQ-TCP-00832.mcq-concept": 1,
-    "MCQ-TCP-00832.mcq-steps": 1
+    "MCQ-TCP-00832.mcq-steps": 2
   }
 }

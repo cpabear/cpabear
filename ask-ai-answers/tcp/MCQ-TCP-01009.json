@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01009.mcq-steps.v1",
+      "id": "MCQ-TCP-01009.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start Pat's basis.** $100,000 of cash + 40% × $50,000 of liabilities = $120,000.\n2. **Count the days.** January 1 through March 31 is 31 + 28 + 31 = 90 days for Sam, so Pat has 365 - 90 = 275.\n3. **Prorate the year's income.** $365,000 / 365 = $1,000 a day, and $1,000 × 275 = $275,000.\n4. **Take Pat's share.** 40% × $275,000 = $110,000.\n5. **Add it to basis.** $120,000 + $110,000 = $230,000.\n\nPat's outside basis at year end is $230,000. On the exam, note which allocation method applies before you look at the income split.",
+      "text": "1. **Starting basis.** A buyer starts with the price paid plus the share of partnership debt taken on: $50,000 × 40% = $20,000, and $100,000 + $20,000 = $120,000.\n2. **Method.** The partners agreed to prorate, so the year's income is spread evenly by day. When it was really earned, $125,000 before the sale and $240,000 after, plays no part.\n3. **Income per day.** $365,000 ÷ 365 = $1,000.\n4. **Pat's days.** Sam held the interest for 31 + 28 + 31 = 90 days, which leaves 365 - 90 = 275.\n5. **Pat's share.** $1,000 × 275 = $275,000, and $275,000 × 40% = $110,000.\n6. **Year-end basis.** There were no distributions: $120,000 + $110,000 = **$230,000**.\n\nThe most common slip is to give Pat 40% of the $240,000 earned after the sale. That is the interim closing method, and it gives $216,000. Leaving out the liabilities gives $210,000, and leaving out the income gives $120,000.",
       "followups": [
         "What would Sam's share of income be here?",
-        "How would an interim closing change Pat's basis?",
+        "Which method applies if the partners agree on nothing?",
         "What if Kodiak had made a cash distribution to Pat?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01009.mcq-explain-choices": 3,
     "MCQ-TCP-01009.mcq-concept": 3,
-    "MCQ-TCP-01009.mcq-steps": 1
+    "MCQ-TCP-01009.mcq-steps": 2
   }
 }

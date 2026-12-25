@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00318.mcq-steps.v1",
+      "id": "MCQ-TCP-00318.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the intercompany item.** $80,000 - $100,000 = $20,000 loss.\n2. **Split it by what left the group.** 60% resold: 60% × $20,000 = $12,000 allowed. 40% still held: 40% × $20,000 = $8,000 deferred.\n3. **Find what the separate figure includes.** The $500,000 deducts the full $20,000.\n4. **Adjust for the deferral.** Remove the deferred part of the deduction by adding it back: +$8,000.\n5. **Compute CTI.** $500,000 + $8,000 = $508,000.\n\nAnswer: $508,000.\n\nBefore adjusting, ask what the separate-return figure already contains. A deferred gain comes out of income, and a deferred loss goes back in.",
+      "text": "1. **Intercompany loss.** Bear Co. sold the goods for less than they cost: $100,000 - $80,000 = $20,000 loss.\n2. **Timing rule.** An intercompany loss waits on the same terms as a profit. The members count as one corporation, so the loss counts only as the goods reach outside customers.\n3. **Loss allowed now.** Cub Supply resold 60% of the goods: $20,000 × 60% = $12,000.\n4. **Loss deferred.** The other 40% is still in inventory: $20,000 × 40% = $8,000.\n5. **CTI.** The $500,000 already deducts the full $20,000, which is $8,000 too much for 2026. Adding it back undoes the extra deduction: $500,000 + $8,000 = **$508,000**.\n\nThe most common slip is to subtract the $8,000, out of habit from deferred profits, which gives $492,000. Making no adjustment gives $500,000. Deferring the whole loss gives $520,000.",
       "followups": [
         "What if Cub Supply had resold only 25% of the goods?",
         "What is 2027 CTI's adjustment when the rest sell?",
         "What if Bear Co.'s figure had not deducted the loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00318.mcq-explain-choices": 3,
     "MCQ-TCP-00318.mcq-concept": 3,
-    "MCQ-TCP-00318.mcq-steps": 1
+    "MCQ-TCP-00318.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01142.mcq-steps.v1",
+      "id": "MCQ-TCP-01142.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute realized gain.** $300,000 + $200,000 + $100,000 - $350,000 = $250,000.\n2. **Identify boot.** The equipment is personal property: $100,000 of boot.\n3. **Recognize gain.** The lesser of $100,000 or $250,000 is $100,000.\n4. **Set the equipment's basis.** Its FMV, $100,000.\n5. **Compute the houses' total basis.** $350,000 - $100,000 + $0 + $100,000 = $350,000. Check: $500,000 - $150,000 deferred gain = $350,000.\n6. **Split by value.** House A: $350,000 × ($300,000 ÷ $500,000) = $210,000. House B: $350,000 - $210,000 = $140,000.\n\nThe answer is $210,000. On the exam, take the boot out first, then split only the like-kind total.",
+      "text": "1. **Realized gain.** Panda receives $300,000 + $200,000 + $100,000 = $600,000, so its gain is $600,000 - $350,000 = $250,000.\n2. **Boot.** Only real property qualifies for a like-kind exchange. The equipment is personal property, so it is $100,000 of boot.\n3. **Recognized gain.** The smaller of $100,000 and $250,000 is $100,000.\n4. **Basis of the two houses.** Subtract the boot received and add the gain recognized: $350,000 - $100,000 + $100,000 = $350,000. The equipment takes its own FMV as basis, so it stays out of the split.\n5. **House A's share.** Split the total by value: $300,000 ÷ $500,000 = 60%, and $350,000 × 60% = **$210,000**.\n6. **Check.** The houses' $500,000 FMV less the $150,000 of deferred gain is $350,000.\n\nThe most common slip is to spread the $350,000 over all three properties, which gives House A $175,000. Forgetting to add back the $100,000 of recognized gain gives $150,000.",
       "followups": [
         "What if the equipment were worth $300,000?",
         "How would a mortgage on the apartment building change this?",
-        "Why is boot property left out of the split?"
+        "What if Panda also received $20,000 of cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01142.mcq-explain-choices": 3,
     "MCQ-TCP-01142.mcq-concept": 3,
-    "MCQ-TCP-01142.mcq-steps": 1
+    "MCQ-TCP-01142.mcq-steps": 2
   }
 }

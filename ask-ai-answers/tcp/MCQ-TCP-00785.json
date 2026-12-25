@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00785.mcq-steps.v2",
+      "id": "MCQ-TCP-00785.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Alex's direct shares.** 200.\n2. **Family attribution.** Blake is his brother: add all 150. The uncle is not family under §267: add nothing. Running total 350.\n3. **Entity attribution.** Cub owns 300 Polar shares and Alex owns 40% of Cub: 40% × 300 = 120. Running total 470.\n4. **Convert.** 470 ÷ 1,000 = 47%.\n5. **Compare with the threshold.** 47% is not more than 50%, so Alex and Polar are not related.\n\nAnswer: 47%.\n\nThe exam often pairs a relative who counts with one who does not. Before adding anyone, check the four groups: siblings, spouse, ancestors, and lineal descendants.",
+      "text": "1. **Direct ownership.** 200 ÷ 1,000 = 20%.\n2. **Brother.** Under §267, family means siblings, spouse, ancestors, and lineal descendants. A family member's shares count in full: 150 ÷ 1,000 = 15%.\n3. **Uncle.** He is outside that group, so his 100 shares add nothing.\n4. **Cub Inc.** Stock a corporation owns is attributed to its shareholders in proportion to their holdings, with no minimum stake: 300 × 40% = 120 shares, or 12%.\n5. **Total.** 20% + 15% + 12% = **47%**.\n6. **What it means.** An individual and a corporation are related only above 50%, so Alex and Polar are not. A loss on a sale between them would be allowed.\n\nThe most common slip is to give Alex all of Cub's shares, which gives 65%. Counting the uncle gives 57%. Leaving out the brother gives 32%, which follows the narrower family rule for stock redemptions.",
       "followups": [
-        "Could Alex sell Polar land at a deductible loss?",
+        "What if Alex owned 60% of Cub instead?",
         "What if Blake were Alex's brother-in-law?",
         "What if Cub were a partnership Alex owned 40% of?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00785.mcq-explain-choices": 2,
     "MCQ-TCP-00785.mcq-concept": 4,
-    "MCQ-TCP-00785.mcq-steps": 2
+    "MCQ-TCP-00785.mcq-steps": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01007.mcq-steps.v1",
+      "id": "MCQ-TCP-01007.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Take out the cash.** $150,000 - $30,000 = $120,000 to assign.\n2. **Start with Kodiak's bases.** $10,000 + $50,000 = $60,000. Increase needed: $120,000 - $60,000 = $60,000.\n3. **Step up to FMV first.** Parcel A: $40,000 - $10,000 = $30,000. Parcel B: $60,000 - $50,000 = $10,000. The total, $40,000, is less than $60,000, so both reach FMV.\n4. **Spread the rest by FMV.** $60,000 - $40,000 = $20,000. Parcel B: $20,000 × $60,000 / $100,000 = $12,000.\n5. **Add.** $60,000 + $12,000 = $72,000.\n\nParcel B's basis is $72,000. On the exam, check that the parcels' bases add up to the basis you started with.",
+      "text": "1. **Basis to assign.** $150,000 - $30,000 of cash = $120,000. Alex's interest ends, so all of it must go to the parcels.\n2. **Increase needed.** The parcels start with Kodiak's bases, $10,000 + $50,000 = $60,000. They must rise by $120,000 - $60,000 = $60,000.\n3. **First, up to FMV.** The increase goes to unrealized appreciation: Parcel A, $40,000 - $10,000 = $30,000, and Parcel B, $60,000 - $50,000 = $10,000. That uses $40,000, so both reach FMV.\n4. **Then, by FMV.** The last $20,000 has no appreciation left to follow, so it is spread by value. Parcel B is $60,000 of the $100,000: $20,000 × 60% = $12,000.\n5. **Parcel B's basis.** $60,000 + $12,000 = **$72,000**.\n6. **Check.** Parcel A ends at $40,000 + $8,000 = $48,000, and $48,000 + $72,000 = $120,000.\n\nThe most common slip is to stop once the parcels reach FMV, which gives $60,000 and leaves $20,000 unassigned. Spreading that $20,000 by appreciation gives $65,000.",
       "followups": [
-        "What is Alex's basis in Parcel A?",
+        "What if this were a nonliquidating distribution?",
         "What if the increase needed were only $20,000?",
         "What happens if Alex later sells Parcel B?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01007.mcq-explain-choices": 3,
     "MCQ-TCP-01007.mcq-concept": 3,
-    "MCQ-TCP-01007.mcq-steps": 1
+    "MCQ-TCP-01007.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00828.mcq-steps.v1",
+      "id": "MCQ-TCP-00828.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the kiddie tax applies.** Age 16, living parents, no joint return, and unearned income over $2,700.\n2. **Separate the income.** Unearned: $6,500 of interest. Earned: $4,000 of wages, taxed at the child's rates.\n3. **Take off the first layer.** $1,350, offset by the standard deduction.\n4. **Take off the second layer.** $1,350, taxed at the child's rate.\n5. **Compute net unearned income.** $6,500 - $1,350 - $1,350 = $3,800, taxed at Rowan's rate.\n\nThe answer is $3,800. On the exam, set wages aside first: they never enter the kiddie tax layers.",
+      "text": "1. **Does the kiddie tax apply?** The child is under 18, has a living parent, files no joint return, and has more than $2,700 of unearned income. It does.\n2. **Wages.** The $4,000 is earned income, which is always taxed at the child's own rates, so it stays out.\n3. **First layer.** The first $1,350 of interest is offset by the standard deduction.\n4. **Second layer.** The next $1,350 is taxed at the child's rate, so a little investment income stays lightly taxed.\n5. **Net unearned income.** Only the rest is taxed at Rowan's rate: $6,500 - $1,350 - $1,350 = **$3,800**.\n6. **Source of the bonds.** They came from the grandparents, but the tax looks at the kind of income, not at who gave the property.\n\nThe most common slip is to subtract only one layer, which gives $5,150. Applying the layers to all $10,500 of income, wages included, gives $7,800.",
       "followups": [
         "What tax would the child owe on the $3,800 at 32%?",
         "What if the child were 18 and self-supporting?",
-        "How would $2,000 more of wages change the answer?"
+        "Could Rowan elect to report the child's income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00828.mcq-explain-choices": 3,
     "MCQ-TCP-00828.mcq-concept": 3,
-    "MCQ-TCP-00828.mcq-steps": 1
+    "MCQ-TCP-00828.mcq-steps": 2
   }
 }

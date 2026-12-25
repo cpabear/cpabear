@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00825.mcq-steps.v1",
+      "id": "MCQ-TCP-00825.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute AMTI.** $650,000 + $32,200 + $400,000 = $1,082,200.\n2. **Find the excess over the threshold.** $1,082,200 - $1,000,000 = $82,200.\n3. **Reduce the exemption.** 50% × $82,200 = $41,100; $140,200 - $41,100 = $99,100.\n4. **Compute the AMT base.** $1,082,200 - $99,100 = $983,100.\n5. **Tax the first $244,500 at 26%.** 26% × $244,500 = $63,570.\n6. **Tax the rest at 28%.** $983,100 - $244,500 = $738,600; 28% × $738,600 = $206,808.\n7. **Total the tentative minimum tax.** $63,570 + $206,808 = $270,378.\n8. **Subtract the regular tax.** $270,378 - $165,040 = $105,338.\n\nThe answer is $105,338. On the exam, check the phase-out before you subtract the exemption, using 50 cents per dollar from 2026 on.",
+      "text": "1. **AMTI.** The AMT does not allow the standard deduction, and it counts the ISO bargain element that regular tax leaves out. Add both back: $650,000 + $32,200 + $400,000 = $1,082,200.\n2. **Exemption.** It shrinks once AMTI passes $1,000,000: ($1,082,200 - $1,000,000) × 50% = $41,100. That leaves $140,200 - $41,100 = $99,100.\n3. **AMT base.** $1,082,200 - $99,100 = $983,100.\n4. **Tax at 26%.** $244,500 × 26% = $63,570.\n5. **Tax at 28%.** The rest of the base is $983,100 - $244,500 = $738,600, and $738,600 × 28% = $206,808.\n6. **Tentative minimum tax.** $63,570 + $206,808 = $270,378.\n7. **AMT.** Only the excess over the regular tax is owed as AMT: $270,378 - $165,040 = **$105,338**.\n\nThe most common slip is to use the full $140,200 exemption, which gives $93,830. Reducing it by 25% of the excess, the rule before 2026, gives $99,584. Taxing the whole base at 26% gives $90,566.",
       "followups": [
         "How would the answer change for a single filer?",
         "What if part of their income were long-term capital gain?",
         "When will they be able to use the credit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00825.mcq-explain-choices": 3,
     "MCQ-TCP-00825.mcq-concept": 3,
-    "MCQ-TCP-00825.mcq-steps": 1
+    "MCQ-TCP-00825.mcq-steps": 2
   }
 }

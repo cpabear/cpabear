@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01001.mcq-steps.v1",
+      "id": "MCQ-TCP-01001.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the payment.** A fixed amount for services as a partner is a guaranteed payment, ordinary income to Dana.\n2. **Decide whether Kodiak deducts it.** It is part of the warehouse's cost, so Kodiak capitalizes it.\n3. **Find Kodiak's ordinary income.** With no deduction for the payment, it stays $100,000.\n4. **Figure Dana's share.** 30% × $100,000 = $30,000.\n5. **Add the payment.** $60,000 + $30,000 = $90,000.\n6. **Set aside the distribution.** The $20,000 reduces basis and is not income.\n\nDana reports $90,000. On the exam, decide whether the partnership deducts the payment before figuring the partners' shares.",
+      "text": "1. **Kind of payment.** Dana's $60,000 is fixed without regard to Kodiak's income and pays for her work as a partner. That makes it a guaranteed payment, ordinary income to her.\n2. **Kodiak's side.** A partnership usually deducts a guaranteed payment. This one pays for building a warehouse, so it becomes part of the building's cost, and Kodiak deducts nothing for it.\n3. **Kodiak's ordinary income.** It stays at $100,000.\n4. **Dana's share.** $100,000 × 30% = $30,000.\n5. **Total.** $60,000 + $30,000 = **$90,000**.\n6. **Distribution.** The $20,000 of cash is not income. It reduces Dana's outside basis.\n\nThe most common slip is to deduct the payment out of habit. Her share is then 30% of $40,000, and the total comes to $72,000. Leaving the payment out because Kodiak capitalizes it gives $30,000, but the partnership's treatment does not change Dana's.",
       "followups": [
-        "How would Dana's income change if Kodiak deducted it?",
+        "Does Dana owe self-employment tax on the payment?",
         "How does a guaranteed payment affect the other partners?",
         "Is the $20,000 distribution ever taxable to Dana?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01001.mcq-explain-choices": 3,
     "MCQ-TCP-01001.mcq-concept": 3,
-    "MCQ-TCP-01001.mcq-steps": 1
+    "MCQ-TCP-01001.mcq-steps": 2
   }
 }

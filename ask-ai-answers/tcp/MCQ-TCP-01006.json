@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01006.mcq-steps.v1",
+      "id": "MCQ-TCP-01006.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Note what Alex receives.** Only cash, so a loss is possible.\n2. **Count the deemed cash.** Relief of his $10,000 share of liabilities: $60,000 + $10,000 = $70,000.\n3. **Test for gain.** $70,000 is less than $90,000, so there is no gain.\n4. **Compute the loss.** $90,000 - $70,000 = $20,000.\n5. **Find the character.** It is a loss on the sale of the interest: capital, long-term after eight years.\n\nAlex recognizes a $20,000 capital loss. On the exam, add liability relief to the cash before comparing it with outside basis.",
+      "text": "1. **Can there be a loss?** Yes. A liquidating distribution produces a loss only if the partner receives nothing but cash, unrealized receivables, and inventory. Other property would absorb the leftover basis instead.\n2. **Cash received.** Relief from a share of liabilities counts as cash. The $10,000 is already in Alex's $90,000 basis, so it belongs on this side too: $60,000 + $10,000 = $70,000.\n3. **Gain or loss.** The cash is below basis, so there is no gain. His interest has ended, so the basis left over has nowhere to go and becomes a loss: $90,000 - $70,000 = **$20,000**.\n4. **Character.** It is treated as a loss on selling the interest: a capital loss, long-term after eight years.\n\nThe most common slip is to forget the relief from liabilities, which gives $30,000. Taking the liabilities out of basis and also counting them as cash gives $10,000. The $0 choice applies the rule for distributions that do not end the interest.",
       "followups": [
-        "Would Alex recognize a loss if he received land too?",
+        "What if the cash had been $85,000?",
         "What if Alex had been a partner for only six months?",
         "How does liability relief affect a nonliquidating distribution?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01006.mcq-explain-choices": 3,
     "MCQ-TCP-01006.mcq-concept": 3,
-    "MCQ-TCP-01006.mcq-steps": 1
+    "MCQ-TCP-01006.mcq-steps": 2
   }
 }

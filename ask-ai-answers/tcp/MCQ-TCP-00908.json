@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00908.mcq-steps.v1",
+      "id": "MCQ-TCP-00908.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the accounts that count.** Traditional, SEP, and SIMPLE IRAs count; the 401(k) does not. Avery's traditional IRA is empty at year-end, and her SEP IRA is worth $28,000.\n2. **Add back the conversion.** $28,000 + $7,000 = $35,000.\n3. **Find the basis percentage.** $7,000 ÷ $35,000 = 20%.\n4. **Find the tax-free part.** 20% × $7,000 = $1,400.\n5. **Find the taxable part.** $7,000 - $1,400 = $5,600.\n\nThe answer is $5,600. On the exam, list every IRA the owner has, SEP and SIMPLE IRAs included, and cross out employer plans before computing the ratio.",
+      "text": "1. **Pro rata rule.** Avery cannot choose which IRA dollars are converted. All of an owner's traditional, SEP, and SIMPLE IRAs count as one account, and each converted dollar carries the same share of basis.\n2. **Accounts that count.** The SEP IRA is worth $28,000 at year-end. The $105,000 in the 401(k) is in an employer plan, not an IRA, so it stays out.\n3. **Total.** The converted money has already left the traditional IRA, so add it back: $28,000 + $7,000 = $35,000.\n4. **Basis share.** The nondeductible contribution is the only after-tax money: $7,000 ÷ $35,000 = 20%.\n5. **Taxable part.** $7,000 × 20% = $1,400 is tax-free, and $7,000 - $1,400 = **$5,600** is income.\n\nThe most common slip is to trace the basis to the IRA that was converted, which gives $0. Adding the 401(k) to the total gives $6,650. Stopping at $1,400 reports the tax-free part.",
       "followups": [
         "What if Avery converted only $3,500?",
         "What if the SEP IRA were worth $63,000?",
-        "Does the 401(k) ever affect the pro rata rule?"
+        "What happens to the rest of Avery's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00908.mcq-explain-choices": 3,
     "MCQ-TCP-00908.mcq-concept": 3,
-    "MCQ-TCP-00908.mcq-steps": 1
+    "MCQ-TCP-00908.mcq-steps": 2
   }
 }

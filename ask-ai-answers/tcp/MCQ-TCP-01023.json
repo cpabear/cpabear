@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01023.mcq-steps.v2",
+      "id": "MCQ-TCP-01023.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find Pat's share of debt before.** Half of the $30,000 nonrecourse mortgage: $15,000.\n2. **Find her share after.** The $30,000 recourse loan is all Sam's, so Pat's share is $0.\n3. **Measure the deemed distribution.** $15,000 - $0 = $15,000.\n4. **Bring basis forward with the year's income.** $8,000 + $3,000 = $11,000.\n5. **Test the deemed distribution.** $15,000 - $11,000 = $4,000 of gain, and basis ends at $0.\n\nThe answer is $0; $4,000. On the exam, recompute every partner's share after any refinancing and treat each change as cash in or cash out.",
+      "text": "1. **Pat's share of the old debt.** No partner bears the risk on a nonrecourse mortgage, so it is shared by profits: $30,000 × 50% = $15,000.\n2. **Pat's share of the new debt.** A recourse loan goes to the partner who would have to pay it. That is Sam alone, so Pat's share is $0.\n3. **Deemed distribution.** A drop in a partner's share of debt counts as money received: $15,000 - $0 = $15,000. Kodiak's total debt is unchanged, but Pat's share is not.\n4. **Basis before it.** The year's income increases basis first: $8,000 + $3,000 = $11,000.\n5. **Gain.** Money above basis is taxed: $15,000 - $11,000 = $4,000. Basis ends at zero, so the answer is **$0; $4,000**.\n\nThe most common slip is to see the same $30,000 of debt and conclude that nothing happened, which gives $11,000; $0. Testing against the $8,000 opening basis, without the year's income, gives a $7,000 gain.",
       "followups": [
         "By how much does Sam's outside basis rise?",
         "What if Pat's share of income had been $8,000?",
         "Is Pat's §731 gain capital or ordinary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01023.mcq-explain-choices": 4,
     "MCQ-TCP-01023.mcq-concept": 4,
-    "MCQ-TCP-01023.mcq-steps": 2
+    "MCQ-TCP-01023.mcq-steps": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00829.mcq-steps.v1",
+      "id": "MCQ-TCP-00829.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check eligibility.** Age 10, only dividends, $2,500 is between $1,350 and $13,500, and no withholding: the election is available.\n2. **Find the tax on the child's own return.** $2,500 - $1,350 standard deduction = $1,150, taxed at 0% = $0.\n3. **Find the amount added to Ellis's income.** $2,500 is below $2,700, so $0.\n4. **Compute the separate 10% tax.** 10% × ($2,500 - $1,350) = $115 (the most it can be is $135).\n5. **Compare.** $115 - $0 = $115 more under the election.\n\nThe answer is $115. On the exam, check what kind of income the child has before assuming the election costs nothing.",
+      "text": "1. **Is the election open?** Yes. The child is under 19, has only dividends, has income between $1,350 and $13,500, and had no tax withheld or paid.\n2. **Tax on the child's own return.** After the standard deduction, $2,500 - $1,350 = $1,150 is taxable. These are qualified dividends taxed at 0%, so the tax is $0.\n3. **Tax at Ellis's rates.** Only the child's income above $2,700 joins Ellis's income. There is none, so the 32% rate plays no part.\n4. **The separate 10% tax.** The election adds a flat 10% on the child's income between $1,350 and $2,700, whatever kind it is: ($2,500 - $1,350) × 10% = $115.\n5. **Increase.** $115 - $0 = **$115**. The election saves a return but gives up the 0% rate.\n\nThe most common slip is to assume that the election never changes the tax, which gives $0. That is usually true for interest, not for these dividends. Taxing all $2,500 at 10% gives $250.",
       "followups": [
         "What if the child's dividends were $9,000?",
-        "Would the answer change for interest instead of dividends?",
+        "What if the child also had $500 of wages?",
         "Could the election add to Ellis's net investment income tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00829.mcq-explain-choices": 3,
     "MCQ-TCP-00829.mcq-concept": 3,
-    "MCQ-TCP-00829.mcq-steps": 1
+    "MCQ-TCP-00829.mcq-steps": 2
   }
 }

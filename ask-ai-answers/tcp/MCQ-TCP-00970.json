@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00970.mcq-steps.v1",
+      "id": "MCQ-TCP-00970.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Bear Co.'s intercompany gain.** Adjusted basis: $100,000 - 3 × $10,000 = $70,000. Gain: $100,000 - $70,000 = $30,000.\n2. **Cub Supply's extra depreciation.** On the $30,000 excess: $30,000 ÷ 10 = $3,000. Its total is $10,000 + $3,000 = $13,000.\n3. **Gain taken into account in 2026.** Equal to the extra depreciation: $3,000. Deferred: $30,000 - $3,000 = $27,000.\n4. **Adjust the members' total.** The $800,000 includes the whole gain, so take out the deferred part: $800,000 - $27,000 = $773,000.\n\nCTI is $773,000. On the exam, check that the group's net deduction equals the seller's old depreciation: $13,000 - $3,000 = $10,000.",
+      "text": "1. **Intercompany gain.** $100,000 - $70,000 = $30,000.\n2. **Extra depreciation.** Without the sale, the machine would have produced $10,000 of depreciation. Cub Supply also depreciates the $30,000 it paid above Bear Co.'s basis: $30,000 ÷ 10 = $3,000.\n3. **Gain taken into account.** Bear Co. reports its gain as Cub Supply uses up the extra basis, so that the two cancel. That is $3,000 of ordinary income for 2026.\n4. **Gain deferred.** $30,000 - $3,000 = $27,000.\n5. **CTI.** The $800,000 includes the whole gain, so take out the deferred part: $800,000 - $27,000 = **$773,000**.\n6. **Check.** The group's net deduction is $13,000 - $3,000 = $10,000, as if the machine had never moved.\n\nThe most common slip is to defer the whole gain, as with land, which gives $770,000. Matching all $13,000 of Cub Supply's depreciation, instead of only the extra part, gives $783,000.",
       "followups": [
         "What is Cub Supply's basis at the end of 2026?",
         "How much gain does Bear Co. report in 2027?",
         "What if the gain were on land instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00970.mcq-explain-choices": 3,
     "MCQ-TCP-00970.mcq-concept": 3,
-    "MCQ-TCP-00970.mcq-steps": 1
+    "MCQ-TCP-00970.mcq-steps": 2
   }
 }

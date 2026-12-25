@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00883.mcq-steps.v1",
+      "id": "MCQ-TCP-00883.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Gather the passive losses.** Activity B's carryforward, $18,000, plus Activity B's 2026 loss, $5,000 = $23,000.\n2. **Gather the passive income.** Activity A, $12,000.\n3. **Leave out the other income.** Wages are active and interest is portfolio income, so neither enters the netting.\n4. **Net.** $12,000 - $23,000 = ($11,000), a net passive loss.\n5. **Allocate it.** Activity B is the only loss activity, so all $11,000 is assigned to it and carried to 2027.\n\nThe answer is $11,000. On the exam, add the prior-year carryforward to the current year's passive losses before netting.",
+      "text": "1. **Passive losses.** A suspended loss is treated as a loss of the same activity in the next year, so the carryforward joins the 2026 netting: $18,000 + $5,000 = $23,000, all from Activity B.\n2. **Passive income.** Marlow does not materially participate in Activity A, so its $12,000 is passive and can absorb passive losses.\n3. **Other income.** The wages are active income, and the interest is portfolio income. Passive losses cannot offset either one, so both stay out.\n4. **Net passive loss.** $23,000 - $12,000 = **$11,000**, suspended and carried to 2027.\n5. **Where it sits.** Activity B is the only loss activity, so all of it is assigned there. That matters later, because a full taxable sale of Activity B would release it.\n\nThe most common slip is to use only one of Activity B's two losses. Leaving out the 2026 loss gives $6,000, and leaving out the carryforward gives $0. Letting the interest absorb part of the loss gives $8,000.",
       "followups": [
         "How much of Activity B's loss did Marlow use in 2026?",
         "What if Marlow had $25,000 of passive income instead?",
         "Would selling Activity A release any suspended losses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00883.mcq-explain-choices": 1,
     "MCQ-TCP-00883.mcq-concept": 1,
-    "MCQ-TCP-00883.mcq-steps": 1
+    "MCQ-TCP-00883.mcq-steps": 2
   }
 }

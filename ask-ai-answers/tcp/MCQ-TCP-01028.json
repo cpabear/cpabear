@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01028.mcq-steps.v1",
+      "id": "MCQ-TCP-01028.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Raise the amount at risk.** $0 + $6,000 contribution = $6,000.\n2. **Release the at-risk carryforward.** The lesser of $12,000 and $6,000 clears: $6,000. Still suspended under §465: $12,000 - $6,000 = $6,000.\n3. **Apply the passive limit.** A $6,000 passive loss against $4,000 of passive income: $4,000 allowed, and $6,000 - $4,000 = $2,000 suspended under §469.\n4. **Skip the basis limit.** The loss already reduced basis in 2026.\n\nThe answer is $4,000. On the exam, label every carryforward with the limit that suspended it and run it through the limits that come after.",
+      "text": "1. **Amount at risk.** A loss suspended under the at-risk rules comes back as the amount at risk rises. Contributed cash is at risk: $0 + $6,000 = $6,000. Income from the other activity adds nothing, because each activity has its own amount at risk.\n2. **At-risk limit.** Of the $12,000, only $6,000 clears. The other $12,000 - $6,000 = $6,000 stays suspended under §465.\n3. **Passive limit.** The $6,000 is still a passive loss, so it must meet the next limit. Income from any passive activity can absorb it: **$4,000** is deducted, and $6,000 - $4,000 = $2,000 is suspended under §469.\n4. **Basis limit.** Skip it. The loss already reduced Jordan's basis when it cleared that limit in 2026.\n\nThe most common slip is to stop after the at-risk limit, which gives $6,000. Adding the other activity's $4,000 to the amount at risk gives $10,000, and releasing the whole carryforward gives $12,000.",
       "followups": [
         "What if Polar Leasing had $3,000 of income?",
         "How would a $15,000 contribution change the answer?",
         "When can the $2,000 passive loss be used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01028.mcq-explain-choices": 3,
     "MCQ-TCP-01028.mcq-concept": 3,
-    "MCQ-TCP-01028.mcq-steps": 1
+    "MCQ-TCP-01028.mcq-steps": 2
   }
 }

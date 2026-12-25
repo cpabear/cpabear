@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01146.mcq-steps.v2",
+      "id": "MCQ-TCP-01146.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the realized gain.** $150,000 proceeds - $60,000 adjusted basis = $90,000.\n2. **Find the proceeds not reinvested.** $150,000 - $130,000 = $20,000.\n3. **Compute the recognized gain.** The lesser of $90,000 or $20,000 is $20,000.\n4. **Compute the deferred gain.** $90,000 - $20,000 = $70,000.\n5. **Compute the replacement's basis.** $130,000 cost - $70,000 deferred gain = $60,000.\n6. **Check.** $60,000 old basis - $20,000 kept + $20,000 recognized = $60,000.\n\nThe answer is $20,000; $60,000. On the exam, write the deferred gain on its own line before computing basis, so you never subtract the recognized gain by mistake.",
+      "text": "1. **Realized gain.** $150,000 - $60,000 = $90,000.\n2. **Proceeds not reinvested.** Section 1033 defers gain because the money went back into similar property. What Panda kept does not qualify: $150,000 - $130,000 = $20,000.\n3. **Recognized gain.** The smaller of the $90,000 gain and the $20,000 kept is $20,000.\n4. **Deferred gain.** $90,000 - $20,000 = $70,000.\n5. **Basis.** The deferred gain lowers the new press's basis, so that it can be taxed later: $130,000 - $70,000 = $60,000. The answer is **$20,000; $60,000**.\n6. **Check.** $60,000 old basis - $20,000 kept + $20,000 recognized = $60,000.\n\nThe most common slip is to subtract the recognized gain instead of the deferred gain, which gives a basis of $110,000. Leaving the press at its full cost gives $130,000. Taxing the whole gain because some cash was kept gives $90,000; $130,000.",
       "followups": [
         "What if Panda had not made the §1033 election?",
         "How much would Panda defer if it reinvested $100,000?",
         "Does the five-year holding period matter here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01146.mcq-explain-choices": 4,
     "MCQ-TCP-01146.mcq-concept": 4,
-    "MCQ-TCP-01146.mcq-steps": 2
+    "MCQ-TCP-01146.mcq-steps": 3
   }
 }

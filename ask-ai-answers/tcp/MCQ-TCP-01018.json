@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01018.mcq-steps.v1",
+      "id": "MCQ-TCP-01018.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the net increase.** $5,000 of income - $2,000 distribution = $3,000.\n2. **Restore debt basis first.** $4,000 + $3,000 = $7,000, effective immediately before the repayment.\n3. **Send the rest of the income to stock basis.** $5,000 - $3,000 = $2,000; the $2,000 distribution reduces it to $0, tax-free.\n4. **Measure the repayment.** $16,000 repaid - $7,000 of debt basis = $9,000 of income.\n5. **Classify it.** Open account, no written note, so the $9,000 is ordinary income.\n\nThe answer is $9,000; ordinary income. On the exam, compute the year's net increase before measuring a repayment, then check whether a note exists.",
+      "text": "1. **Net increase.** Debt basis comes back only by the income left after the year's decreases, and distributions are one of them: $5,000 - $2,000 = $3,000.\n2. **Debt basis.** A net increase restores debt basis before stock basis. In the year of a repayment, it does so just before the repayment: $4,000 + $3,000 = $7,000.\n3. **Stock basis.** The other $5,000 - $3,000 = $2,000 of income goes here, and the $2,000 distribution uses it up, tax-free.\n4. **Income on the repayment.** Dana recovers her debt basis tax-free, and the rest is income: $16,000 - $7,000 = $9,000.\n5. **Character.** Advances on open account have no note, so repaying them is not a sale or exchange. The answer is **$9,000; ordinary income**.\n\nThe most common slip is to restore debt basis by the full $5,000 of income, which gives $7,000. Using the $4,000 from the start of the year gives $12,000. Capital gain would need a written note.",
       "followups": [
-        "What is Dana's debt basis after the repayment?",
+        "What if Cub had repaid only $8,000?",
         "What if Cub had a loss in 2026?",
         "Would a payment on a guarantee create debt basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01018.mcq-explain-choices": 3,
     "MCQ-TCP-01018.mcq-concept": 3,
-    "MCQ-TCP-01018.mcq-steps": 1
+    "MCQ-TCP-01018.mcq-steps": 2
   }
 }

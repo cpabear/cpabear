@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00924.mcq-steps.v1",
+      "id": "MCQ-TCP-00924.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the value at death.** The stock is worth $900,000.\n2. **Find the amount included.** Community property belongs half to each spouse, so Jordan's estate includes $900,000 × 50% = $450,000.\n3. **Step up Jordan's half.** Casey's basis in the half she inherits is its $450,000 value at death.\n4. **Step up Casey's own half.** For community property, the survivor's half also steps up, to $450,000.\n5. **Add the halves.** $450,000 + $450,000 = $900,000.\n\nThe answer is $450,000; $900,000. On the exam, check the form of ownership before figuring basis: community property steps up both halves, spousal joint tenancy only one.",
+      "text": "1. **Gross estate.** Community property belongs half to each spouse, so only Jordan's half is included: $900,000 × 50% = $450,000. Leaving it to Casey does not take it out. The marital deduction comes later, in figuring the taxable estate.\n2. **Basis in Jordan's half.** Inherited property takes its value at death: $450,000.\n3. **Basis in Casey's half.** This is what sets community property apart. The survivor's own half also steps up to its value at death, $450,000, although it is not in the estate.\n4. **Total basis.** $450,000 + $450,000 = $900,000. The $300,000 cost no longer matters. The answer is **$450,000; $900,000**.\n\nThe most common slip is to step up only Jordan's half and keep Casey's half at its cost: $450,000 + $150,000 = $600,000. That is the rule for spouses who own property as joint tenants. Including Casey's half in the estate gives $900,000; $900,000.",
       "followups": [
         "What would Casey's gain be if she sold for $950,000?",
-        "How would joint tenancy change Casey's basis?",
+        "What if Jordan's will left his half to their son?",
         "What if Casey had died first instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00924.mcq-explain-choices": 3,
     "MCQ-TCP-00924.mcq-concept": 1,
-    "MCQ-TCP-00924.mcq-steps": 1
+    "MCQ-TCP-00924.mcq-steps": 2
   }
 }

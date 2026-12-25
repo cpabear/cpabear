@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00025.mcq-steps.v1",
+      "id": "MCQ-TCP-00025.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Standard deduction.** A dependent with only unearned income: $1,350.\n2. **Taxable income.** $2,500 - $1,350 = $1,150.\n3. **Net unearned income.** Unearned income of $2,500 is below the $2,700 threshold, so net unearned income is zero. Nothing is taxed at Dana's rate.\n4. **Tax at the child's rate.** 10% × $1,150 = $115.\n\nAnswer: $115.\n\nBefore reaching for the parent's rate, compare unearned income with the threshold. If it is $2,700 or less for 2026, the kiddie tax computation stops there.",
+      "text": "1. **Standard deduction.** A dependent with only unearned income gets the $1,350 base amount, not the full deduction for a single filer.\n2. **Taxable income.** $2,500 - $1,350 = $1,150.\n3. **Kiddie tax test.** At 17, the child is young enough for the kiddie tax. It reaches only unearned income above two layers of the base amount, though: 2 × $1,350 = $2,700. The child's $2,500 is below that, so none of it is taxed at Dana's 32% rate.\n4. **Tax.** All of the taxable income falls in the second layer, which is taxed at the child's own rate: $1,150 × 10% = **$115**.\n\nThe most common slip is to see a parent's rate in the question and use it. Taxing the $1,150 at 32% gives $368. Skipping the standard deduction gives $250, and giving the child the full $16,100 single deduction gives $0.",
       "followups": [
         "What if the interest had been $3,000?",
         "Which form would the child file if the kiddie tax applied?",
         "What are the layer amounts for 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00025.mcq-explain-choices": 1,
     "MCQ-TCP-00025.mcq-concept": 3,
-    "MCQ-TCP-00025.mcq-steps": 1
+    "MCQ-TCP-00025.mcq-steps": 2
   }
 }

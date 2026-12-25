@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00192.mcq-steps.v1",
+      "id": "MCQ-TCP-00192.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the K-12 limit for the year.** $20,000 for 2026.\n2. **Find the nonqualified excess.** $26,000 - $20,000 = $6,000.\n3. **Find the earnings share of the account.** $40,000 ÷ $100,000 = 40%.\n4. **Compute the taxable earnings.** $6,000 × 40% = $2,400 of ordinary income.\n5. **Find the tax-free part of the excess.** $6,000 - $2,400 = $3,600, a return of contributions.\n\nAnswer: $2,400.\n\nThe $2,400 also bears the 10% additional tax, $240, since no scholarship or other exception applies. On the exam, watch the year: the $10,000 limit applies before 2026.",
+      "text": "1. **Amount over the limit.** Starting in 2026, a 529 plan can pay up to $20,000 a year of K-12 costs tax-free. The rest is a nonqualified distribution: $26,000 - $20,000 = $6,000.\n2. **Earnings share.** Every withdrawal carries the same mix as the whole account, so Harper cannot choose to take contributions out first: $40,000 ÷ $100,000 = 40%.\n3. **Taxable part.** The contributions were made with after-tax money, so only the earnings in the excess are income: $6,000 × 40% = **$2,400**. The other $3,600 comes back tax-free.\n4. **Additional tax.** The $2,400 also bears a 10% additional tax, $2,400 × 10% = $240, but that is a tax, not more income.\n\nThe most common slip is to tax the whole $6,000 excess. Using the $10,000 limit that applied before 2026 makes the excess $16,000 and gives $6,400. Treating all private school tuition as qualified gives $0.",
       "followups": [
         "What if the account held $50,000 of earnings?",
-        "What if the withdrawal had been in 2025?",
+        "Which other K-12 costs can a 529 plan pay?",
         "How does the whole $26,000 split between earnings and contributions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00192.mcq-explain-choices": 1,
     "MCQ-TCP-00192.mcq-concept": 3,
-    "MCQ-TCP-00192.mcq-steps": 1
+    "MCQ-TCP-00192.mcq-steps": 2
   }
 }

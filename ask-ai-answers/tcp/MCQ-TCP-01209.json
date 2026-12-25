@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01209.mcq-steps.v2",
+      "id": "MCQ-TCP-01209.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with direct ownership.** Logan owns 0 shares.\n2. **Add each family member's shares in full.** Grandmother (ancestor) 300, son (lineal descendant) 250, brother (sibling) 200.\n3. **Drop anyone outside the family.** The wife's brother is an in-law. His shares reach Logan's wife but cannot be attributed again to Logan.\n4. **Total the shares.** 0 + 300 + 250 + 200 = 750.\n5. **Convert to a percentage.** 750 ÷ 1,000 = 75%.\n\nThe answer is 75%, which is more than 50%, so Logan and Panda are related. On the exam, mark each shareholder family or not before adding.",
+      "text": "1. **Direct ownership.** Logan owns no shares. That does not stop family attribution, because only the partner rule requires stock of one's own.\n2. **Grandmother.** All ancestors count, not only parents: 300 shares.\n3. **Son.** He is a lineal descendant: 250 shares.\n4. **Brother.** Siblings count under §267: 200 shares.\n5. **Wife's brother.** An in-law is not family. His shares are attributed to his sister, Logan's wife, but stock attributed under the family rule cannot be passed on again: 0 shares.\n6. **Total.** Family shares count in full: 300 + 250 + 200 = 750, and 750 ÷ 1,000 = **75%**. That is more than 50%, so Logan's loss on the warehouse would be disallowed.\n\nThe most common slip is to leave out the brother, as the stock redemption rules do, which gives 55%. Leaving out the grandmother gives 45%. Requiring Logan to own some stock first gives 0%.",
       "followups": [
-        "Would Logan's loss on the warehouse be deductible?",
+        "What if Logan sold the warehouse at a gain?",
         "What if the grandmother's shares were held by her trust?",
         "Does the 50% test count shares or value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01209.mcq-explain-choices": 4,
     "MCQ-TCP-01209.mcq-concept": 4,
-    "MCQ-TCP-01209.mcq-steps": 2
+    "MCQ-TCP-01209.mcq-steps": 3
   }
 }

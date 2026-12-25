@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00324.mcq-steps.v1",
+      "id": "MCQ-TCP-00324.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute CTI before the DRD.** $200,000 + $100,000 - $280,000 = $20,000.\n2. **Find the rate.** Polar is 25% owned: 65%.\n3. **Compute the full DRD.** 65% × $100,000 = $65,000.\n4. **Test the NOL exception.** $20,000 - $65,000 = ($45,000). The full DRD creates a loss, so the taxable income limit does not apply.\n5. **Deduct the full DRD.** CTI = ($45,000), a consolidated NOL of $45,000.\n\nAnswer: $45,000.\n\nRun the NOL test before you compute the limit. If you compute 65% × CTI first, it is easy to stop there and land on a positive CTI.",
+      "text": "1. **CTI before the DRD.** Polar is only 25% owned, so it is not a member, and its dividend is included in income: $200,000 + $100,000 - $280,000 = $20,000.\n2. **Full DRD.** A corporation owned 20% or more, but outside the group, gets the 65% rate: $100,000 × 65% = $65,000.\n3. **Usual limit.** The DRD is normally capped at 65% of taxable income: $20,000 × 65% = $13,000. The cap falls away when the full DRD would create or increase a consolidated NOL.\n4. **Test for a loss.** $20,000 - $65,000 = ($45,000). The full DRD creates a loss, so no cap applies.\n5. **Consolidated NOL.** The group deducts all $65,000 and has a loss of **$45,000**.\n\nThe most common slip is to stop at the $13,000 cap. That leaves CTI of $7,000 and an NOL of $0. The 50% rate, for holdings under 20%, gives $30,000. Excluding the dividend, as if Polar were a member, gives $80,000.",
       "followups": [
         "What CTI results if Cub Supply lost only $200,000?",
         "What if the Polar dividend were $40,000?",
         "Can the CNOL be carried back?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00324.mcq-explain-choices": 3,
     "MCQ-TCP-00324.mcq-concept": 3,
-    "MCQ-TCP-00324.mcq-steps": 1
+    "MCQ-TCP-00324.mcq-steps": 2
   }
 }

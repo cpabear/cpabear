@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00402.mcq-steps.v2",
+      "id": "MCQ-TCP-00402.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with outside basis.** $25,000.\n2. **Take out the money first.** $25,000 - $5,000 = $20,000. The cash does not exceed basis, so there is no gain.\n3. **Give the inventory Kodiak's basis.** $12,000, which fits within the $20,000 left: $20,000 - $12,000 = $8,000.\n4. **Give the land the remainder.** $8,000, less than Kodiak's $18,000, so the land absorbs the whole shortfall.\n5. **Check the ending balance.** $25,000 - $5,000 - $12,000 - $8,000 = $0.\n\nAnswer: $8,000.\n\nWhen a distribution includes inventory or receivables, settle those at the partnership's basis before you look at any other property. The FMVs usually only distract.",
+      "text": "1. **Cash first.** Money always reduces outside basis before any property does: $25,000 - $5,000 = $20,000. The cash is less than her basis, so Kim has no gain.\n2. **Inventory next.** Section 732(c) serves inventory and receivables ahead of other property, so that the ordinary income built into them is preserved. The $20,000 covers Kodiak's basis in full, so the inventory takes $12,000.\n3. **Land last.** The land takes what is left, up to Kodiak's $18,000 basis: $20,000 - $12,000 = **$8,000**. It absorbs the whole shortfall.\n4. **Values.** The $15,000 and $20,000 FMVs stay out, because a distribution carries over basis, not value.\n5. **Check.** $5,000 + $12,000 + $8,000 = $25,000, so Kim's outside basis ends at zero.\n\nThe most common slip is to split the $20,000 between the two properties in proportion to Kodiak's bases, which gives the land $12,000. Assigning basis to the properties before the cash comes out gives $13,000.",
       "followups": [
         "What if the cash had been $15,000?",
-        "What would Kim's basis be in the inventory?",
-        "How would a disguised sale change this computation?"
+        "What gain would Kim have if she sold the land?",
+        "What if the land came with a second parcel?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00402.mcq-explain-choices": 4,
     "MCQ-TCP-00402.mcq-concept": 4,
-    "MCQ-TCP-00402.mcq-steps": 2
+    "MCQ-TCP-00402.mcq-steps": 3
   }
 }

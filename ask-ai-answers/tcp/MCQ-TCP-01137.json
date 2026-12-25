@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01137.mcq-steps.v1",
+      "id": "MCQ-TCP-01137.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Net the liabilities.** Relieved $300,000 - assumed $200,000 = $100,000 of net boot received.\n2. **Find the amount realized.** $400,000 warehouse + $300,000 relief - $200,000 assumed = $500,000.\n3. **Compute realized gain.** $500,000 - $440,000 = $60,000.\n4. **Recognize the lesser.** The lesser of $100,000 or $60,000 is $60,000.\n5. **Check basis.** $440,000 - $300,000 + $200,000 + $60,000 = $400,000, the warehouse's FMV, so no gain is deferred.\n\nThe answer is $60,000. On the exam, compute both the net boot and the realized gain before you pick: recognized gain is always the smaller.",
+      "text": "1. **Amount realized.** Debt relief counts like money received, and debt assumed like money paid: $400,000 + $300,000 - $200,000 = $500,000.\n2. **Realized gain.** $500,000 - $440,000 = $60,000.\n3. **Net boot received.** Bear gets rid of more debt than it takes on: $300,000 - $200,000 = $100,000.\n4. **Recognized gain.** Boot makes gain taxable, but it cannot create gain that is not there. Take the smaller of $100,000 and $60,000: **$60,000**.\n5. **Check.** With all of the gain taxed, the warehouse should take its FMV as basis: $440,000 - $300,000 + $200,000 + $60,000 = $400,000.\n\nThe most common slip is to tax the whole $100,000 of net boot. Another is to see that each side's equity is $200,000 and call it an even swap, which gives $0. Equal equity makes the trade fair, but the debt relief is still boot. Ignoring the mortgage Bear assumes gives $260,000.",
       "followups": [
         "What if Bear's basis were $340,000 instead?",
         "Would Grizzly recognize any gain here?",
         "How do I handle cash paid along with liabilities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01137.mcq-explain-choices": 3,
     "MCQ-TCP-01137.mcq-concept": 3,
-    "MCQ-TCP-01137.mcq-steps": 1
+    "MCQ-TCP-01137.mcq-steps": 2
   }
 }

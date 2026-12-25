@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01012.mcq-steps.v2",
+      "id": "MCQ-TCP-01012.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find when the year closes for Dana.** On her date of death, August 31.\n2. **Apply the interim closing.** Kodiak's income through August 31 is $90,000.\n3. **Take Dana's share.** 40% × $90,000 = $36,000, reported on her final return.\n4. **Assign the rest to the estate.** 40% × $60,000 = $24,000.\n5. **Check the total.** $36,000 + $24,000 = $60,000, which is 40% of the year's $150,000.\n\nDana's final return reports $36,000. On the exam, split the year at the date of death just as you would at the date of a sale.",
+      "text": "1. **When the year closes.** A partner's death closes the partnership's year for that partner on the date of death. For Dana, that is August 31. The other partners' year runs on.\n2. **Method.** An interim closing uses what Kodiak really earned before and after the date, not an even spread by day. Through August 31, that is $90,000.\n3. **Dana's final return.** $90,000 × 40% = **$36,000**.\n4. **The estate's share.** The estate holds the interest from then on: $60,000 × 40% = $24,000.\n5. **Check.** $36,000 + $24,000 = $60,000, which is 40% of the year's $150,000.\n6. **Section 754.** The election affects the estate's share of Kodiak's inside basis. It does not change how income is split.\n\nThe most common slip is to put the whole year's share on the final return, which gives $60,000. Letting Kodiak's year run on for Dana, so that the estate reports all of it, gives $0. The $24,000 is the estate's part.",
       "followups": [
         "Does the estate report the $24,000 on its own return?",
         "What if the year's income were prorated by day?",
-        "Does Kodiak's year close for the other partners?"
+        "How does the §754 election help the estate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01012.mcq-explain-choices": 4,
     "MCQ-TCP-01012.mcq-concept": 4,
-    "MCQ-TCP-01012.mcq-steps": 2
+    "MCQ-TCP-01012.mcq-steps": 3
   }
 }

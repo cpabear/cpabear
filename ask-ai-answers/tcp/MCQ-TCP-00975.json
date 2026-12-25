@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00975.mcq-steps.v2",
+      "id": "MCQ-TCP-00975.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Net the group's §1231 items.** $30,000 - $50,000 = ($20,000), a net §1231 loss.\n2. **Classify the net.** A net §1231 loss is ordinary, so it reduces ordinary income.\n3. **Net the capital items.** No capital gains; Bear Co.'s ($40,000) capital loss leaves a net capital loss, which is not deductible this year.\n4. **Compute CTI.** $500,000 - $20,000 = $480,000.\n\nCTI is $480,000. On the exam, net §1231 items across all members first, then decide whether the result is capital or ordinary.",
+      "text": "1. **Level of netting.** A consolidated group nets §1231 items on its combined totals, not member by member.\n2. **Net §1231 result.** The loss is larger than the gain: $50,000 - $30,000 = $20,000 net loss.\n3. **Character.** A net §1231 loss is ordinary, so it reduces ordinary income. The five-year lookback matters only in a year with a net gain.\n4. **Capital loss.** Bear Co.'s $40,000 loss can offset only capital gains. The §1231 net is a loss, so the group has none, and the $40,000 carries to other years.\n5. **CTI.** $500,000 - $20,000 = **$480,000**.\n\nThe most common slip is to net member by member. Kodiak Realty's gain then disappears against the capital loss, all $50,000 of Cub Supply's loss is ordinary, and CTI comes to $450,000. Deducting the capital loss from ordinary income gives $440,000. The $3,000 allowance, which is for individuals, gives $477,000.",
       "followups": [
-        "How would member-by-member netting change CTI?",
-        "What happens to the $40,000 capital loss?",
+        "What if the §1231 gain had been $70,000?",
+        "How long can the group carry the $40,000 loss?",
         "What if there were a prior net §1231 loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00975.mcq-explain-choices": 4,
     "MCQ-TCP-00975.mcq-concept": 4,
-    "MCQ-TCP-00975.mcq-steps": 2
+    "MCQ-TCP-00975.mcq-steps": 3
   }
 }

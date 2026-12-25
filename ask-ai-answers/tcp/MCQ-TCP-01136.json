@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01136.mcq-steps.v1",
+      "id": "MCQ-TCP-01136.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total what Kodiak gave.** Land basis $500,000 + cash paid $30,000 = $530,000.\n2. **Compute realized gain or loss.** $450,000 warehouse - $530,000 = ($80,000), a realized loss.\n3. **Apply the loss rule.** Losses are never recognized in a like-kind exchange, so the recognized loss is $0 and the whole $80,000 is deferred.\n4. **Compute basis.** $500,000 - $0 boot received + $30,000 boot given + $0 gain recognized = $530,000.\n5. **Check it.** $450,000 FMV + $80,000 deferred loss = $530,000.\n\nThe answer is $530,000. On the exam, always run the FMV check: a deferred loss is added to FMV, and a deferred gain is subtracted.",
+      "text": "1. **What Kodiak gave up.** Use the land's basis, not its $420,000 value, because gain or loss is measured from basis: $500,000 + $30,000 = $530,000.\n2. **Realized loss.** It received a warehouse worth $450,000: $530,000 - $450,000 = $80,000 loss.\n3. **Loss recognized.** Losses are never recognized in a like-kind exchange, and paying cash does not change that. The whole $80,000 is deferred.\n4. **Basis.** The land's basis carries over, and the cash paid is more money invested, so it is added: $500,000 + $30,000 = **$530,000**. There is no boot received to subtract and no gain to add.\n5. **Check.** $450,000 FMV + $80,000 deferred loss = $530,000. The loss is still there, built into the warehouse's basis.\n\nThe most common slip is to subtract the cash, as if Kodiak had received it, which gives $470,000. Leaving the cash out gives $500,000. Using the warehouse's FMV gives $450,000, as if the loss had been allowed.",
       "followups": [
         "What if the land's FMV were above its basis?",
         "What holding period does the warehouse take?",
         "How would selling the land for cash change the result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01136.mcq-explain-choices": 3,
     "MCQ-TCP-01136.mcq-concept": 3,
-    "MCQ-TCP-01136.mcq-steps": 1
+    "MCQ-TCP-01136.mcq-steps": 2
   }
 }

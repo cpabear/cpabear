@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01008.mcq-steps.v1",
+      "id": "MCQ-TCP-01008.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find Jordan's bases.** His $80,000 outside basis covers Kodiak's bases, so the receivables take $0 and the inventory $20,000.\n2. **Receivables.** Collected for $15,000 - $0 = $15,000, always ordinary.\n3. **Inventory gain.** $32,000 - $20,000 = $12,000.\n4. **Check the 5-year window.** Sold in 2032, more than 5 years after the 2026 distribution.\n5. **Find the inventory gain's character.** Held as an investment, so capital, not ordinary.\n6. **Total ordinary income.** $15,000 + $0 = $15,000.\n\nJordan reports $15,000 of ordinary income. On the exam, check the sale date against the 5-year window before deciding character.",
+      "text": "1. **Jordan's bases.** His $80,000 outside basis covers Kodiak's bases, so they carry over: $0 for the receivables and $20,000 for the inventory.\n2. **Rule.** A distribution should not turn ordinary income into capital gain. So §735 keeps the ordinary character, for good on receivables and for 5 years on inventory.\n3. **Receivables.** $15,000 - $0 = $15,000 of ordinary income, however Jordan holds them.\n4. **Inventory.** $32,000 - $20,000 = $12,000 of gain. The sale came more than 5 years after the distribution, so the character now depends on how Jordan held it. He held it as an investment, so the gain is capital.\n5. **Ordinary income.** Only the receivables count: **$15,000**.\n\nThe most common slip is to treat the inventory as ordinary forever, which gives $27,000. Keeping only its $6,000 of appreciation before the distribution ordinary gives $21,000, but after 5 years the whole gain changes character.",
       "followups": [
         "What is Jordan's outside basis after the distribution?",
         "What if Jordan sold the inventory in 2029 instead?",
         "Would the inventory gain be long-term capital gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01008.mcq-explain-choices": 3,
     "MCQ-TCP-01008.mcq-concept": 1,
-    "MCQ-TCP-01008.mcq-steps": 1
+    "MCQ-TCP-01008.mcq-steps": 2
   }
 }

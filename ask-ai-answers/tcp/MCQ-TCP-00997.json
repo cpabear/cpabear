@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00997.mcq-steps.v1",
+      "id": "MCQ-TCP-00997.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the liabilities.** The bank loan is recourse; the equipment note is nonrecourse.\n2. **Allocate the recourse loan by risk of loss.** Blake bears half: 50% × $200,000 = $100,000.\n3. **Allocate the nonrecourse note by profits.** Blake's profit share is 40%: 40% × $100,000 = $40,000.\n4. **Add them.** $100,000 + $40,000 = $140,000.\n5. **Check the total.** Alex gets $100,000 + $60,000 = $160,000, and $140,000 + $160,000 = $300,000, all of the debt.\n\nBlake's outside basis increases by $140,000. On the exam, write the loss ratio next to recourse debt and the profit ratio next to nonrecourse debt before multiplying.",
+      "text": "1. **Why debt matters.** A rise in a partner's share of partnership debt is treated as a cash contribution. How the debt is shared depends on who would have to repay it.\n2. **Recourse loan.** It goes to the partners who bear the risk of loss, and Blake bears half: $200,000 × 50% = $100,000.\n3. **Nonrecourse note.** No partner would have to repay it, so it is shared by profits: $100,000 × 40% = $40,000.\n4. **Total.** $100,000 + $40,000 = **$140,000**.\n5. **Interest.** The $14,000 is a deduction that flows through to the partners. It does not change how the debt is shared.\n6. **Check.** Alex takes the other $100,000 + $60,000 = $160,000, and $140,000 + $160,000 = $300,000, all of the debt.\n\nThe most common slip is to use the 40% profit ratio for both debts, which gives $120,000. Switching the two ratios gives $130,000. Counting only the recourse loan is the at-risk rule, and it gives $100,000.",
       "followups": [
-        "What would Alex's basis increase be under these facts?",
+        "What if they shared losses 60% and 40% too?",
         "What if Blake were a limited partner instead?",
         "How would repaying the note affect Blake's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00997.mcq-explain-choices": 3,
     "MCQ-TCP-00997.mcq-concept": 1,
-    "MCQ-TCP-00997.mcq-steps": 1
+    "MCQ-TCP-00997.mcq-steps": 2
   }
 }

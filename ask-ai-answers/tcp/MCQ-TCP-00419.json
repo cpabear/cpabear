@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00419.mcq-steps.v1",
+      "id": "MCQ-TCP-00419.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with outside basis.** $5,000.\n2. **Add the land's adjusted basis.** $5,000 + $12,000 = $17,000.\n3. **Find the net relief.** Mortgage assumed $40,000 less Kim's $20,000 share as a partnership liability = $20,000.\n4. **Compare the net relief with basis.** $20,000 - $17,000 = $3,000 of gain under §731(a).\n5. **Set ending basis.** $17,000 - $17,000 = $0. Basis stops at zero.\n\nAnswer: $3,000.\n\nOn the exam, net the increase and the decrease from the same transaction before testing against basis. Testing the full $40,000 first and adding the $20,000 back after would overstate the gain.",
+      "text": "1. **Basis before the debt moves.** Contributed property adds its adjusted basis, not its value, to the basis Kim already had: $5,000 + $12,000 = $17,000. The $60,000 FMV stays out.\n2. **Debt relief.** When Kodiak assumes the $40,000 mortgage, Kim is treated as receiving that much money.\n3. **Net relief.** As a partner, she takes on a $20,000 share of the same debt, which counts as money she contributes. Both happen in one transaction, so only the net counts: $40,000 - $20,000 = $20,000.\n4. **Gain.** A distribution of money is taxed only to the extent it exceeds outside basis (§731(a)): $20,000 - $17,000 = **$3,000**.\n5. **Ending basis.** It falls to zero and stops there, because the excess has become gain.\n\nThe most common slip is to test the net relief against the land's $12,000 basis alone, which gives $8,000. Comparing the whole mortgage with the land's basis is the S corporation rule, and it gives $28,000.",
       "followups": [
         "What if Kim's outside basis began at $10,000?",
         "What if Kodiak assumed only a $25,000 mortgage?",
         "What if Kim's share of the mortgage were zero?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00419.mcq-explain-choices": 3,
     "MCQ-TCP-00419.mcq-concept": 3,
-    "MCQ-TCP-00419.mcq-steps": 1
+    "MCQ-TCP-00419.mcq-steps": 2
   }
 }

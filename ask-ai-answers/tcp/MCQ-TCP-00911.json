@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00911.mcq-steps.v1",
+      "id": "MCQ-TCP-00911.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the exclusion ratio.** $54,000 ÷ $90,000 = 60%.\n2. **Split each payment.** 60% × $500 = $300 tax-free, so $200 is taxable.\n3. **Find the investment already recovered.** 174 × $300 = $52,200.\n4. **Find what is left to recover.** $54,000 - $52,200 = $1,800, which is 6 payments × $300.\n5. **First six payments this year.** 6 × $200 = $1,200 taxable.\n6. **Last six payments.** Fully taxable: 6 × $500 = $3,000.\n7. **Total taxable.** $1,200 + $3,000 = $4,200.\n\nThe answer is $4,200. On the exam, check whether the investment is fully recovered before applying the ratio.",
+      "text": "1. **Exclusion ratio.** Each payment returns part of what Sky paid with after-tax money: $54,000 ÷ $90,000 = 60%. So $500 × 60% = $300 of each payment is tax-free, and $200 is taxable.\n2. **Recovered so far.** 174 × $300 = $52,200.\n3. **Left to recover.** The tax-free part ends once the whole investment is back: $54,000 - $52,200 = $1,800. That lasts $1,800 ÷ $300 = 6 more payments.\n4. **First six payments this year.** 6 × $200 = $1,200 taxable.\n5. **Last six payments.** No investment is left to return, so each is fully taxable: 6 × $500 = $3,000.\n6. **Total.** $1,200 + $3,000 = **$4,200**.\n\nThe most common slip is to apply the 40% taxable share to all 12 payments, which gives $2,400. Counting only the last six gives $3,000. The $1,800 choice is the tax-free part of the year's payments.",
       "followups": [
         "What if Sky had received only 150 payments before?",
         "What if the expected return were $108,000?",
-        "How are payments taxed before the investment is recovered?"
+        "How would a withdrawal before the payments began be taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00911.mcq-explain-choices": 1,
     "MCQ-TCP-00911.mcq-concept": 1,
-    "MCQ-TCP-00911.mcq-steps": 1
+    "MCQ-TCP-00911.mcq-steps": 2
   }
 }

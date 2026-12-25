@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00915.mcq-steps.v1",
+      "id": "MCQ-TCP-00915.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the kind of income.** The stock pays qualified dividends, taxed at 15% for Harper.\n2. **Add the NIIT.** Harper owes 3.8% on investment income: 15% + 3.8% = 18.8%.\n3. **Apply the formula.** 4% × (1 - 0.188) = 4% × 0.812 = 3.248%, or 3.25%.\n4. **Leave out what the question excludes.** State taxes and price changes are out, and the bond's 5% yield is not needed for the stock's return.\n\nThe answer is 3.25%. On the exam, match the rate to the kind of income first, then multiply; divide only when converting a tax-exempt yield.",
+      "text": "1. **What is asked.** Only the stock's dividends. The bond's 5% yield and Harper's 35% rate on ordinary income stay out, because the dividends are qualified.\n2. **Combined rate.** Qualified dividends are taxed at 15%. Harper also owes the 3.8% net investment income tax, which reaches dividends too: 15% + 3.8% = 18.8%.\n3. **Share kept.** An after-tax return is the pretax return × (1 - tax rate), because the tax takes a slice of each dollar: 1 - 0.188 = 0.812.\n4. **After-tax return.** 4% × 0.812 = 3.248%, which rounds to **3.25%**.\n5. **Sense check.** The result must be below the 4% pretax yield, since the dividends are taxed.\n\nThe most common slip is to leave out the 3.8% tax, which gives 3.40%. Using the 35% ordinary rate gives 2.45%. Dividing by 0.812 instead of multiplying gives 4.93%, which fails the sense check. Division is for turning a tax-exempt yield into a tax-equivalent one.",
       "followups": [
         "What is the bond's after-tax return for Harper?",
-        "What if Harper did not owe the NIIT?",
-        "What municipal bond yield would match the stock's dividends?"
+        "How would a 3.5% municipal bond compare?",
+        "What if Harper's dividend rate were 20%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00915.mcq-explain-choices": 1,
     "MCQ-TCP-00915.mcq-concept": 3,
-    "MCQ-TCP-00915.mcq-steps": 1
+    "MCQ-TCP-00915.mcq-steps": 2
   }
 }

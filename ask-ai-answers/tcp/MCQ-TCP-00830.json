@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00830.mcq-steps.v1",
+      "id": "MCQ-TCP-00830.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the forgone interest on each loan.** Kai: 4% × $100,000 = $4,000. Lane: 4% × $150,000 = $6,000.\n2. **Record Grizzly's interest income.** $4,000 + $6,000 = $10,000.\n3. **Classify each deemed transfer.** Kai is an employee, so compensation. Lane is a shareholder, so a dividend.\n4. **Take the deductions.** Compensation to Kai is deductible: $4,000. The dividend to Lane is not: $0.\n5. **Net the effect.** $10,000 - $4,000 = $6,000.\n\nThe answer is $6,000. On the exam, name the relationship first, because it decides whether the lender gets a deduction.",
+      "text": "1. **Forgone interest.** Neither loan charges interest, so all interest at the AFR is forgone. Kai: $100,000 × 4% = $4,000. Lane: $150,000 × 4% = $6,000.\n2. **Interest income.** Grizzly is treated as receiving both amounts: $4,000 + $6,000 = $10,000.\n3. **Transfer to Kai.** Grizzly is also treated as having first paid each borrower the same amount. Kai is an employee, so the $4,000 is compensation, deductible like any wages.\n4. **Transfer to Lane.** Lane is a shareholder, and Grizzly has ample E&P, so the $6,000 is a dividend. Dividends are never deductible.\n5. **Net effect.** $10,000 - $4,000 = **$6,000**. Kai's loan cancels out, and Lane's does not.\n6. **Use of the money.** It affects only whether the borrowers can deduct their deemed interest.\n\nThe most common slip is to deduct both transfers, which gives $0. Deducting neither gives $10,000, and deducting the dividend instead of the compensation gives $4,000.",
       "followups": [
-        "What if both loans were to employees?",
         "How does each borrower's AGI change?",
+        "What if Kai's loan had been only $8,000?",
         "What if the applicable federal rate were 5%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00830.mcq-explain-choices": 3,
     "MCQ-TCP-00830.mcq-concept": 1,
-    "MCQ-TCP-00830.mcq-steps": 1
+    "MCQ-TCP-00830.mcq-steps": 2
   }
 }

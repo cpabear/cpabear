@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00196.mcq-steps.v1",
+      "id": "MCQ-TCP-00196.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the scholarship by what it pays.** Tuition and required fees $12,000, required books $1,000, room and board $7,000.\n2. **Exclude the qualified parts.** $12,000 + $1,000 = $13,000 is tax-free.\n3. **Include the room and board.** $7,000 is taxable.\n4. **Treat the stipend as pay.** The $5,000 is for teaching the university requires, so it is taxable compensation.\n5. **Add the taxable parts.** $7,000 + $5,000 = $12,000.\n\nAnswer: $12,000.\n\nExam tip: sort every scholarship dollar into \"costs of the courses\" and \"everything else.\" Books count when the courses require them; room, board, travel, and pay for services never do.",
+      "text": "1. **The rule.** A degree candidate's scholarship is tax-free only as far as it pays the costs of the courses: tuition, required fees, and required books, supplies, and equipment.\n2. **Tax-free part.** $12,000 + $1,000 = $13,000.\n3. **Room and board.** These are living costs, not course costs, so the $7,000 is taxable.\n4. **Stipend.** The $5,000 pays for teaching the university requires. Pay for services is compensation, even when every student in the program must do the work.\n5. **Gross income.** $7,000 + $5,000 = **$12,000**.\n6. **Check.** Dana received $20,000 + $5,000 = $25,000 in all, and $13,000 + $12,000 = $25,000.\n\nThe most common slip is to find only one of the two taxable pieces. The stipend alone gives $5,000, and the room and board alone gives $7,000. Taxing the books as well gives $13,000, but books the courses require are a qualified expense.",
       "followups": [
-        "How much of Dana's $20,000 scholarship is tax-free?",
+        "How does the scholarship affect a 529 withdrawal?",
         "Would travel money in the scholarship be taxable?",
         "What if the stipend paid for required research instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00196.mcq-explain-choices": 1,
     "MCQ-TCP-00196.mcq-concept": 3,
-    "MCQ-TCP-00196.mcq-steps": 1
+    "MCQ-TCP-00196.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01141.mcq-steps.v1",
+      "id": "MCQ-TCP-01141.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the amount realized.** $392,000 land + $8,000 cash - $20,000 expenses = $380,000.\n2. **Compute realized gain.** $380,000 - $180,000 = $200,000.\n3. **Reduce boot by expenses.** $8,000 cash - $20,000 expenses, but not below zero, leaves $0 of net boot.\n4. **Recognize gain.** The lesser of $0 or $200,000 is $0.\n5. **Add leftover expenses to basis.** $20,000 - $8,000 = $12,000 left over, so basis is $180,000 + $12,000 = $192,000.\n6. **Check.** $392,000 FMV - $200,000 deferred gain = $192,000.\n\nThe answer is $0; $192,000. On the exam, apply expenses to cash boot first, and carry only the remainder to basis.",
+      "text": "1. **Amount realized.** The costs of the exchange reduce what Grizzly realizes: $392,000 + $8,000 - $20,000 = $380,000.\n2. **Realized gain.** $380,000 - $180,000 = $200,000.\n3. **Net boot.** Expenses first reduce the cash received, though not below zero, because cash that goes to pay the costs is not kept. The $8,000 is wiped out, so the recognized gain is $0.\n4. **Expenses left over.** $20,000 - $8,000 = $12,000. Grizzly paid this out of its own pocket, so it counts as more money invested in the new land.\n5. **Basis.** $180,000 + $12,000 = $192,000. The answer is **$0; $192,000**.\n6. **Check.** $392,000 FMV - $200,000 deferred gain = $192,000.\n\nThe most common slip is to stop once the cash is wiped out, which gives a basis of $180,000. Subtracting the cash and forgetting the expenses gives $172,000. Taxing the cash as boot gives $8,000; $200,000.",
       "followups": [
         "What if Grizzly's expenses were only $5,000?",
         "What if Grizzly also received a truck as boot?",
         "How would a mortgage on the old land change this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01141.mcq-explain-choices": 3,
     "MCQ-TCP-01141.mcq-concept": 3,
-    "MCQ-TCP-01141.mcq-steps": 1
+    "MCQ-TCP-01141.mcq-steps": 2
   }
 }

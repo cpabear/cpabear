@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00916.mcq-steps.v1",
+      "id": "MCQ-TCP-00916.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the expenses.** Qualified: $20,000 + $1,000 + $1,500 + $12,500 = $35,000. Nonqualified: the $5,000 for the car.\n2. **Find the earnings share.** $30,000 ÷ $100,000 = 30%.\n3. **Taxable earnings.** $5,000 × 30% = $1,500, ordinary income to the mother as the account owner.\n4. **Additional tax.** No scholarship, death, or disability exception applies: 10% × $1,500 = $150.\n5. **Contributions.** The other $5,000 × 70% = $3,500 comes back tax-free.\n\nThe answer is $1,500; $150. On the exam, mark each expense as qualified or not, then tax only the earnings share of the nonqualified total.",
+      "text": "1. **Qualified expenses.** Tuition, fees, books, and a computer used for school count. So does room and board, because Quinn is enrolled at least half-time: $20,000 + $1,000 + $1,500 + $12,500 = $35,000.\n2. **Nonqualified part.** A car is not a qualified expense, even one driven to campus: $40,000 - $35,000 = $5,000.\n3. **Earnings share.** Every withdrawal carries the account's mix: $30,000 ÷ $100,000 = 30%.\n4. **Income.** The contributions were made with after-tax money, so only the earnings are taxed, to Quinn's mother as the account owner: $5,000 × 30% = $1,500.\n5. **Additional tax.** It applies to the same earnings, and Quinn has no scholarship that would waive it: $1,500 × 10% = $150. The answer is **$1,500; $150**.\n\nThe most common slip is to tax the whole $5,000 spent on the car, which gives $5,000; $500. Treating room and board as nonqualified gives $5,250; $525. Doing the same with the laptop gives $1,950; $195.",
       "followups": [
         "What if the account were half earnings?",
-        "What if the mother spent $8,000 on the car?",
+        "What if Quinn were enrolled less than half-time?",
         "What if Quinn received a $2,000 tax-free scholarship?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00916.mcq-explain-choices": 3,
     "MCQ-TCP-00916.mcq-concept": 3,
-    "MCQ-TCP-00916.mcq-steps": 1
+    "MCQ-TCP-00916.mcq-steps": 2
   }
 }

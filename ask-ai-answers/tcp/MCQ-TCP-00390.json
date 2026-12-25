@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00390.mcq-steps.v2",
+      "id": "MCQ-TCP-00390.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find Pat's outside basis.** $90,000 cash + $30,000 share of liabilities = $120,000.\n2. **Find his share of inside basis.** 25% × $400,000 = $100,000. Use total inside basis, not basis net of liabilities.\n3. **Compute the adjustment.** $120,000 - $100,000 = $20,000.\n4. **Check it against the built-in gain.** Kodiak's FMV exceeds its basis by $480,000 - $400,000 = $80,000, and Pat's 25% share is $20,000. The two agree.\n\nAnswer: $20,000.\n\nIf the adjustment does not equal the buyer's share of the built-in gain or loss (when the price matches FMV), recheck how the liabilities were handled.",
+      "text": "1. **What the adjustment does.** Pat paid for a share of Kodiak's appreciation, but Kodiak's basis in its assets did not change. The §743(b) adjustment closes that gap, so that he is not taxed on gain he already paid for.\n2. **Pat's outside basis.** Count the cash and the liabilities he takes over: $90,000 + $30,000 = $120,000.\n3. **His share of inside basis.** Use the total basis of the assets, not the basis net of debt, because his outside basis includes the debt too: $400,000 × 25% = $100,000.\n4. **Adjustment.** $120,000 - $100,000 = **$20,000**.\n5. **Check.** Kodiak's built-in gain is $480,000 - $400,000 = $80,000, and Pat's share is $80,000 × 25% = $20,000.\n\nThe most common slip is to count the liabilities on only one side. Leaving them out of outside basis gives ($10,000). Leaving them out of inside basis gives $50,000. The whole built-in gain, $80,000, belongs to all the partners.",
       "followups": [
         "What if Pat paid $100,000 of cash?",
         "What if Pat bought a 10% interest at the same value?",
         "What if Kodiak's inside basis were $500,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00390.mcq-explain-choices": 4,
     "MCQ-TCP-00390.mcq-concept": 4,
-    "MCQ-TCP-00390.mcq-steps": 2
+    "MCQ-TCP-00390.mcq-steps": 3
   }
 }

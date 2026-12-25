@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00008.mcq-steps.v2",
+      "id": "MCQ-TCP-00008.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Income reported under the election, 2026.** ($12 - $2) × 1,000 = $10,000 of ordinary income.\n2. **Basis.** $2,000 paid + $10,000 reported = $12,000.\n3. **Forfeiture in 2027.** Casey resigns before vesting, and Polar returns nothing.\n4. **Apply the forfeiture rule.** Loss = amount paid - amount received back = $2,000 - $0 = $2,000. The $10,000 reported under the election is not deductible.\n5. **Character.** The $2,000 is a capital loss.\n\nAnswer: $2,000.\n\nAfter a forfeiture of stock covered by a §83(b) election, set basis aside and start from the cash the employee paid.",
+      "text": "1. **What the election did.** It taxed Casey at grant instead of at vesting: ($12 - $2) × 1,000 = $10,000 of ordinary income for 2026.\n2. **Basis.** The shares then had a basis of the amount paid plus the income reported: $2,000 + $10,000 = $12,000. A sale would use that figure, but a forfeiture does not.\n3. **Forfeiture rule.** No deduction is allowed for the income already reported. That is the risk Casey accepted in return for being taxed on the low grant-date value.\n4. **Loss allowed.** Casey can deduct only what was paid for the shares and not returned: 1,000 × $2 = $2,000. Polar returned nothing, so the loss is **$2,000**.\n5. **Character.** It is a capital loss, not an ordinary one.\n\nThe most common slip is to deduct the full $12,000 basis, as if the shares had been sold for nothing. Deducting the income reported at grant gives $10,000. The other extreme, that nothing is deductible, gives $0.",
       "followups": [
         "What if the shares had been worth $2 at grant?",
         "What if Casey had paid nothing for the shares?",
         "How does an RSU forfeiture compare with this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00008.mcq-explain-choices": 2,
     "MCQ-TCP-00008.mcq-concept": 4,
-    "MCQ-TCP-00008.mcq-steps": 2
+    "MCQ-TCP-00008.mcq-steps": 3
   }
 }

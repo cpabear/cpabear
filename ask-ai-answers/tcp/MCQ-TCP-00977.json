@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00977.mcq-steps.v2",
+      "id": "MCQ-TCP-00977.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Buyer's own result.** Sun Bear Sporting: $150,000 - $160,000 = ($10,000).\n2. **Seller's deferred gain.** Salmon Logistics: $160,000 - $90,000 = $70,000, taken into account in 2027.\n3. **Net the group's capital items.** $70,000 - $10,000 - $25,000 = $35,000.\n4. **Compute CTI.** $400,000 + $35,000 = $435,000.\n5. **Check the land.** $70,000 - $10,000 = $60,000 = $150,000 - $90,000.\n\nCTI is $435,000. On the exam, in the year property leaves the group, list both members' items and then net every member's capital items together.",
+      "text": "1. **Sun Bear Sporting's result.** Its basis is the price it paid Salmon Logistics: $160,000 - $150,000 = $10,000 loss.\n2. **Salmon Logistics' gain.** The land has now left the group, so the gain deferred in 2026 comes in: $160,000 - $90,000 = $70,000.\n3. **Check the land.** $70,000 - $10,000 = $60,000, which equals the gain one corporation would have had, $150,000 - $90,000.\n4. **The group's capital items.** All members' capital gains and losses are netted together, so Grizzly's loss offsets part of the land gain: $60,000 - $25,000 = $35,000.\n5. **CTI.** $400,000 + $35,000 = **$435,000**.\n\nThe most common slip is to forget the deferred gain. The capital items then net to a loss, which a corporation cannot deduct from ordinary income, and CTI stays at $400,000. Leaving out Sun Bear Sporting's loss gives $445,000, and leaving out Grizzly's gives $460,000.",
       "followups": [
         "What if Grizzly's capital loss were $80,000?",
         "What did the group report in 2026?",
         "How would a §1231 gain change the netting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00977.mcq-explain-choices": 4,
     "MCQ-TCP-00977.mcq-concept": 4,
-    "MCQ-TCP-00977.mcq-steps": 2
+    "MCQ-TCP-00977.mcq-steps": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00968.mcq-steps.v1",
+      "id": "MCQ-TCP-00968.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the goods still in the group.** Sun Bear Sporting's ending inventory holds $90,000 of Grizzly's goods, at transfer price.\n2. **Convert the markup to the price base.** Price = cost × 1.25, so cost = $90,000 ÷ 1.25 = $72,000.\n3. **Compute the deferred profit.** $90,000 - $72,000 = $18,000.\n4. **Check for profit coming back.** Sun Bear Sporting held none of Grizzly's goods at the start of 2026, so nothing deferred earlier is taken into account.\n5. **Adjust the members' total.** $750,000 - $18,000 = $732,000.\n\nCTI is $732,000. On the exam, ask whether a markup is on cost or on price before you multiply.",
+      "text": "1. **Goods still in the group.** Only Grizzly's profit on goods in Sun Bear Sporting's ending inventory waits, because the group has not sold them to anyone. They are carried at the $90,000 it paid. Its $600,000 of sales to customers stays out of the adjustment.\n2. **Grizzly's cost.** The 25% markup is on cost, so the price is 125% of cost: $90,000 ÷ 1.25 = $72,000.\n3. **Deferred profit.** $90,000 - $72,000 = $18,000.\n4. **Profit coming back.** None. Sun Bear Sporting held no Grizzly goods at the start of the year, so no earlier deferral is released.\n5. **CTI.** The members' total includes all of Grizzly's profit, so take out the deferred part: $750,000 - $18,000 = **$732,000**.\n\nThe most common slip is to take 25% of the $90,000 price, $22,500, which gives $727,500. Deferring the whole $90,000 gives $660,000, although $72,000 of it is only Grizzly's cost.",
       "followups": [
-        "What would CTI be if the markup were on price?",
+        "What if the markup were 50% on cost?",
         "When does Grizzly report the $18,000?",
         "What if Sun Bear Sporting had beginning inventory from Grizzly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00968.mcq-explain-choices": 3,
     "MCQ-TCP-00968.mcq-concept": 3,
-    "MCQ-TCP-00968.mcq-steps": 1
+    "MCQ-TCP-00968.mcq-steps": 2
   }
 }

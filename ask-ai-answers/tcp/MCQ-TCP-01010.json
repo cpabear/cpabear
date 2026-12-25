@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01010.mcq-steps.v1",
+      "id": "MCQ-TCP-01010.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the amount realized.** $70,000 of cash + $30,000 of liabilities relieved = $100,000.\n2. **Find the overall result.** $100,000 - $120,000 = a $20,000 loss.\n3. **Find the §751 amount.** Inventory appreciation is $100,000 - $60,000 = $40,000, and Sam's 30% is $12,000 of ordinary income.\n4. **Find the capital part.** A $20,000 loss less $12,000 of ordinary income = a $32,000 capital loss.\n5. **Check.** $12,000 of income and a $32,000 loss net to a $20,000 loss.\n\nSam reports $12,000 of ordinary income and a $32,000 capital loss. On the exam, figure the §751 piece first and make the capital piece the plug.",
+      "text": "1. **Amount realized.** Relief from a share of debt counts like money received: $70,000 + $30,000 = $100,000.\n2. **Overall result.** $120,000 - $100,000 = $20,000 loss.\n3. **Ordinary income.** Without a special rule, selling the interest would turn profit on inventory into capital gain. So §751 carves out Sam's share of the inventory's appreciation: ($100,000 - $60,000) × 30% = $12,000. It applies even when the sale as a whole is a loss.\n4. **Capital loss.** The two pieces must net to the $20,000 loss, so the capital loss has to be larger: $20,000 + $12,000 = $32,000. The answer is **$12,000; $32,000**.\n5. **Check.** A $32,000 loss less $12,000 of income is a $20,000 loss.\n\nThe most common slip is to subtract the $12,000 from the loss instead of adding it, which gives $12,000; $8,000. Calling the whole loss capital gives $0; $20,000. Leaving out the liabilities gives a capital loss of $62,000.",
       "followups": [
         "How would a sale at a gain change the split?",
         "What if Sam's share of profits were 40%?",
         "What is Pat's outside basis after buying the interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01010.mcq-explain-choices": 3,
     "MCQ-TCP-01010.mcq-concept": 3,
-    "MCQ-TCP-01010.mcq-steps": 1
+    "MCQ-TCP-01010.mcq-steps": 2
   }
 }

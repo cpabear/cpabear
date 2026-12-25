@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00669.mcq-steps.v1",
+      "id": "MCQ-TCP-00669.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the amount realized.** $700,000 + $100,000 relief - $250,000 assumed - $50,000 cash paid = $500,000.\n2. **Find the realized gain.** $500,000 - $200,000 = $300,000.\n3. **Net the boot.** Relieved $100,000, against $250,000 assumed plus $50,000 paid: no net boot received, so recognized gain is $0.\n4. **Apply the basis formula.** $200,000 - $100,000 + $250,000 + $50,000 + $0 = $400,000.\n5. **Check.** $700,000 FMV - $300,000 deferred gain = $400,000. With nothing recognized, the whole $300,000 realized gain is deferred.\n\nAnswer: $400,000.\n\nWhen no gain is recognized, the check is the fastest route: basis is the new property's FMV less the whole realized gain.",
+      "text": "1. **Amount realized.** Kodiak receives a warehouse and debt relief, and gives up cash and takes on debt: $700,000 + $100,000 - $250,000 - $50,000 = $500,000.\n2. **Realized gain.** $500,000 - $200,000 = $300,000.\n3. **Net boot.** Debt relief is boot received, but the debt assumed and the cash paid offset it. Kodiak gave $250,000 + $50,000 = $300,000 against $100,000 received, so it has no net boot received and recognizes $0.\n4. **Basis.** Subtract boot received from the old basis and add boot given: $200,000 - $100,000 + $250,000 + $50,000 = **$400,000**. No gain was recognized, so nothing more is added.\n5. **Check.** $700,000 FMV - $300,000 deferred gain = $400,000.\n\nThe most common slip is to skip the $100,000 of debt relief because it triggered no gain. It still reduces basis, and leaving it out gives $500,000. Leaving out the cash gives $350,000, and ignoring both mortgages gives $250,000.",
       "followups": [
         "What if Panda had paid Kodiak the $50,000 instead?",
         "Which party in this exchange receives boot?",
         "What if both mortgages had been $100,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00669.mcq-explain-choices": 1,
     "MCQ-TCP-00669.mcq-concept": 1,
-    "MCQ-TCP-00669.mcq-steps": 1
+    "MCQ-TCP-00669.mcq-steps": 2
   }
 }

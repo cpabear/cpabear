@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00913.mcq-steps.v1",
+      "id": "MCQ-TCP-00913.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Traditional: amount invested.** The deferral is pretax, so $10,000.\n2. **Traditional: value at withdrawal.** $10,000 × 3 = $30,000.\n3. **Traditional: after tax.** $30,000 × (1 - 0.24) = $22,800.\n4. **Roth: amount invested.** The tax comes first: $10,000 × (1 - 0.24) = $7,600.\n5. **Roth: value at withdrawal.** $7,600 × 3 = $22,800, tax-free.\n6. **Compare.** The traditional account leaves $22,800 and the Roth leaves $22,800.\n\nThe answer is $22,800; $22,800. On the exam, compare the two tax rates before computing anything: equal rates mean equal results.",
+      "text": "1. **Traditional: amount invested.** The deferral comes out of salary before tax, so the full $10,000 goes in.\n2. **Traditional: growth.** $10,000 × 3 = $30,000.\n3. **Traditional: tax at the end.** The whole withdrawal is ordinary income: $30,000 × (1 - 0.24) = $22,800.\n4. **Roth: amount invested.** The tax comes first, so less goes in: $10,000 × (1 - 0.24) = $7,600.\n5. **Roth: growth.** $7,600 × 3 = $22,800, and a qualified withdrawal is tax-free.\n6. **Answer in the order asked.** **$22,800; $22,800**. Both accounts multiply $10,000 by 3 and by 0.76, only in a different order, so equal tax rates always give equal results.\n\nThe most common slip is to put the full $10,000 into the Roth, which gives $30,000 for it. Taxing the traditional deferral going in and again coming out gives $17,328. So does taxing the Roth's withdrawal.",
       "followups": [
-        "What if the investments only doubled?",
+        "When would the Roth come out ahead?",
         "What if Pat's retirement rate were 22%?",
         "How would an employer match change the schedule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00913.mcq-explain-choices": 3,
     "MCQ-TCP-00913.mcq-concept": 3,
-    "MCQ-TCP-00913.mcq-steps": 1
+    "MCQ-TCP-00913.mcq-steps": 2
   }
 }

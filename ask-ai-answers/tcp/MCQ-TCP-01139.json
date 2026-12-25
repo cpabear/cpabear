@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01139.mcq-steps.v1",
+      "id": "MCQ-TCP-01139.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check who held the proceeds.** The buyer paid $600,000 into Panda's own bank account, so Panda had actual receipt.\n2. **Decide whether §1031 applies.** Actual receipt makes the exchange fail, even though the 45-day and 180-day deadlines were met. The sale is taxable.\n3. **Compute the gain.** $600,000 - $250,000 = $350,000, all recognized in 2026.\n4. **Set the building's basis.** The building is a separate purchase: $600,000 + $50,000 = $650,000 cost basis.\n\nThe answer is $350,000; $650,000. On the exam, before counting days in a deferred exchange, check where the cash went.",
+      "text": "1. **Who held the money.** A deferred exchange works only if the taxpayer never has actual or constructive receipt of the proceeds. The buyer paid the $600,000 into Panda's own account, so Panda received it.\n2. **Effect.** The exchange fails. Meeting the 45-day and 180-day deadlines does not rescue it, because they are a separate requirement.\n3. **Gain.** This is an ordinary taxable sale: $600,000 - $250,000 = $350,000, all recognized in 2026.\n4. **Basis.** The office building is a separate purchase, so its basis is its full cost, Panda's own cash included: $600,000 + $50,000 = $650,000. No gain is deferred, so nothing reduces it.\n5. **Answer in the order asked.** **$350,000; $650,000**.\n\nThe most common slip is to check only the deadlines and treat the exchange as valid, which gives $0; $300,000. Taxing the gain but keeping the exchange's basis gives $350,000; $300,000. Leaving out Panda's own cash gives a basis of $600,000.",
       "followups": [
-        "What would Panda's basis be if a QI had held the cash?",
-        "What if Panda bought the building on day 200?",
-        "What if Panda identified the building on day 50?"
+        "How does a qualified intermediary prevent receipt of the cash?",
+        "What if a QI held the cash but identification came late?",
+        "What holding period does the office building take?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01139.mcq-explain-choices": 3,
     "MCQ-TCP-01139.mcq-concept": 3,
-    "MCQ-TCP-01139.mcq-steps": 1
+    "MCQ-TCP-01139.mcq-steps": 2
   }
 }

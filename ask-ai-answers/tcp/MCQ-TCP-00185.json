@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00185.mcq-steps.v1",
+      "id": "MCQ-TCP-00185.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the formula.** Bear chose the dollar-for-dollar match up to 3% of compensation for 2026.\n2. **Find Pat's cap.** $70,000 × 3% = $2,100.\n3. **Match Pat.** The lesser of her $6,000 deferral and $2,100: $2,100.\n4. **Find Quinn's cap.** $40,000 × 3% = $1,200.\n5. **Match Quinn.** The lesser of his $0 deferral and $1,200: $0.\n6. **Add them.** $2,100 + $0 = $2,100.\n\nAnswer: $2,100.\n\nExam tip: under a match, each employee's contribution is the lesser of two amounts, what the employee deferred and the percentage of pay. A nonelective contribution has only one amount, the percentage of pay.",
+      "text": "1. **Which contribution.** Bear chose the dollar-for-dollar match, so its cost follows what each employee defers, up to 3% of pay. The 2% contribution for every eligible employee is the option it did not choose.\n2. **Pat's cap.** $70,000 × 3% = $2,100.\n3. **Pat's match.** She deferred $6,000, more than the cap, so Bear stops at $2,100.\n4. **Quinn's match.** Quinn's cap would be $40,000 × 3% = $1,200, but there are no deferrals to match, so the match is $0.\n5. **Total.** $2,100 + $0 = **$2,100**.\n6. **Number of employees.** The 20 employees matter only because a SIMPLE IRA is open to employers with 100 or fewer.\n\nThe most common slip is to give both employees 3% of pay, which gives $3,300. Matching all of Pat's deferrals gives $6,000. Using the 2% option for both gives $2,200.",
       "followups": [
-        "What would the 2% nonelective option cost Bear?",
+        "When would the 2% option cost Bear less?",
         "What if Quinn had deferred $500?",
         "Could Bear give Pat a 2% contribution and skip Quinn?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00185.mcq-explain-choices": 1,
     "MCQ-TCP-00185.mcq-concept": 3,
-    "MCQ-TCP-00185.mcq-steps": 1
+    "MCQ-TCP-00185.mcq-steps": 2
   }
 }

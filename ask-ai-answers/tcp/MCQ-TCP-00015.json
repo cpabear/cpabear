@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00015.mcq-steps.v1",
+      "id": "MCQ-TCP-00015.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Size the credit.** All $9,000 of the 2026 AMT came from the ISO exercise, a deferral item, so the credit is $9,000.\n2. **Find the 2027 limit.** Regular tax minus tentative minimum tax: $52,000 - $48,500 = $3,500.\n3. **Use the lesser.** $3,500 is less than $9,000, so Kim uses $3,500 and pays $48,500.\n4. **Carry the rest forward.** $9,000 - $3,500 = $5,500 to 2028.\n\nAnswer: $5,500.\n\nRead the last line of the stem twice. The credit used and the credit carried forward are both among the choices, and together they add up to the total credit.",
+      "text": "1. **Size of the credit.** An ISO exercise is a deferral item: it changes when income is taxed and reverses later. AMT caused by such items is recoverable, so all $9,000 becomes a credit.\n2. **Limit for 2027.** The credit can cut regular tax only down to the tentative minimum tax, so that using it never creates new AMT: $52,000 - $48,500 = $3,500.\n3. **Credit used.** Take the smaller of $9,000 and $3,500. Kim uses $3,500 and pays $52,000 - $3,500 = $48,500.\n4. **Credit carried forward.** $9,000 - $3,500 = **$5,500** goes to 2028.\n5. **The shares.** Kim still holds them, but that does not block the credit. What matters is the gap between the two taxes.\n\nThe most common slip is to answer $3,500, the credit used, when the question asks what is left. Waiting for a sale of the shares before using any credit gives $9,000.",
       "followups": [
         "What if Kim's 2027 regular tax had been $60,000?",
         "Which AMT items never produce a credit?",
-        "How long can Kim carry the credit forward?"
+        "How would selling the shares free up more credit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00015.mcq-explain-choices": 4,
     "MCQ-TCP-00015.mcq-concept": 1,
-    "MCQ-TCP-00015.mcq-steps": 1
+    "MCQ-TCP-00015.mcq-steps": 2
   }
 }

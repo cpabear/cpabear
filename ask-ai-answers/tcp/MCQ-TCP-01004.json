@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01004.mcq-steps.v1",
+      "id": "MCQ-TCP-01004.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with January 1 basis.** $20,000.\n2. **Add the year's income first.** $20,000 + $25,000 = $45,000.\n3. **Subtract the cash.** $45,000 - $35,000 = $10,000. The cash does not exceed basis, so the gain is $0.\n4. **Assign basis to the land.** The lesser of Grizzly's $18,000 or Sarah's remaining $10,000: $10,000.\n5. **Find the ending outside basis.** $10,000 - $10,000 = $0.\n\nThe answer is $0; $10,000. On the exam, add the year's income before testing distributions for gain, and take cash out before property.",
+      "text": "1. **Order.** The year's income increases basis before any distribution reduces it. An advance against a share of income is treated as made at year-end, so the June date does not matter.\n2. **Basis before the distributions.** $20,000 + $25,000 = $45,000.\n3. **Cash.** Money comes out before property and is taxed only above basis. $45,000 - $35,000 = $10,000 is left, so the gain is $0.\n4. **Land.** Distributed property triggers no gain. It takes the smaller of Grizzly's $18,000 basis and the $10,000 Sarah has left. The $30,000 FMV plays no part.\n5. **Answer in the order asked.** **$0; $10,000**. Sarah's outside basis is then zero.\n\nThe most common slip is to test the June cash against the January 1 basis: $35,000 - $20,000 = $15,000 of gain, for an answer of $15,000; $18,000. Giving the land Grizzly's full basis gives $0; $18,000, more basis than Sarah has left.",
       "followups": [
         "What would Sarah's gain be if she later sold the land?",
         "What if the land's inside basis were $8,000?",
         "Would a loss for the year come before the distributions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01004.mcq-explain-choices": 3,
     "MCQ-TCP-01004.mcq-concept": 3,
-    "MCQ-TCP-01004.mcq-steps": 1
+    "MCQ-TCP-01004.mcq-steps": 2
   }
 }

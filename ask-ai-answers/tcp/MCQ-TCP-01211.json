@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01211.mcq-steps.v2",
+      "id": "MCQ-TCP-01211.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start at the bottom of the chain.** Cub owns 75% of Sloth Security.\n2. **Attribute to Polar.** Polar owns 60% of Cub: 60% × 75% = 45%.\n3. **Attribute to Avery.** Avery owns 70% of Polar: 70% × 45% = 31.5%.\n4. **Add family attribution in full.** Ellis, Avery's husband, owns 20%: 31.5% + 20% = 51.5%.\n5. **Apply the test.** 51.5% is more than 50%, so Avery and Sloth Security are related.\n\nThe answer is 51.5%. On the exam, multiply down the chain for entities, then add family shares in full.",
+      "text": "1. **Bottom of the chain.** Cub owns 75% of Sloth Security. Attribution passes that up one owner at a time, always in proportion.\n2. **To Polar.** Polar owns 60% of Cub: 60% × 75% = 45%.\n3. **To Avery.** Stock attributed from a corporation is treated as actually owned, so it can move up again. Avery owns 70% of Polar: 70% × 45% = 31.5%.\n4. **Ellis.** A spouse is family, and family shares are added in full, not in proportion: 20%.\n5. **Total.** 31.5% + 20% = **51.5%**.\n6. **What it means.** That is more than 50%, so Avery and Sloth Security are related, and a loss on a sale between them would be disallowed.\n\nThe most common slip is to skip a link because the owner controls the corporation. Skipping Avery's 70% gives 65%, and skipping both upper links gives 95%. Leaving out Ellis gives 31.5%.",
       "followups": [
-        "Would a loss on Avery's sale to Sloth be disallowed?",
+        "Are Cub and Sloth Security related to each other?",
         "What if Polar owned only 40% of Cub?",
         "How would a sibling's Sloth shares change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01211.mcq-explain-choices": 4,
     "MCQ-TCP-01211.mcq-concept": 2,
-    "MCQ-TCP-01211.mcq-steps": 2
+    "MCQ-TCP-01211.mcq-steps": 3
   }
 }
