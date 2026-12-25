@@ -14,17 +14,18 @@ question: MCQ-AUD-00896
 image flood 4:3 ;; An auditor in rubber boots stands in a flooded furniture warehouse, holding up a dripping sheet of paper, with sofas in the water behind them
 [right]
 note @a We know that it is wrong ;; Inventory is $900,000 too high
-note @b We cannot tell ;; Nobody can check $900,000 of inventory
+note @b We cannot tell ;; Nobody can check $900,000 of it
+text @same Do they get the same opinion?
 ```
 
-We're auditing Koala Inc., which sells furniture. [a] Suppose we find that its inventory is $900,000 too high, and Koala won't fix it. [b] Now suppose something else happened. A flood ruined the count sheets for one warehouse, and nobody can tell us if the $900,000 of sofas in there is right. Which one is worse, a number that's wrong, or a number that nobody can check? And do they get the same opinion? [title] In this video, we'll take one company, change one fact at a time, and put each case on a grid. By the end, you'll need just two questions to find the opinion.
+We're auditing Koala Inc., which sells furniture. [a] Suppose we find that its inventory is $900,000 too high, and Koala won't fix it. [b] Now suppose something else happened. A flood ruined the count sheets for one warehouse, and nobody can tell us if the $900,000 of sofas in there is right. Which one is worse, a number that's wrong, or a number that nobody can check? [same] And do they get the same opinion? [title] In this video, we'll take one company, change one fact at a time, and put each case on a grid. By the end, you'll need just two questions to find the opinion.
 
 ## Two questions (grid)
 
 ```screen
 # Ask two questions, in this order
 svg h=560
-<g data-at="q1"><text x="0" y="40" class="ax">1. What is the problem?</text></g><g data-at="q2"><text x="1680" y="40" text-anchor="end" class="ax">2. How far does it reach?</text></g>
+<g data-at="q1"><text x="0" y="40" class="ax">1. What is the problem?</text></g><g data-at="q2"><text x="470" y="40" class="ax">2. How far does it reach?</text></g>
 <text data-at="c1" x="470" y="110" font-weight="500">Material</text><text data-at="c2" x="1100" y="110" font-weight="500">Material and pervasive</text>
 <path d="M0 140H1680" stroke="var(--text)" stroke-width="2" /><path class="gr" d="M0 340H1680M1050 140V540M430 140V540" />
 <text data-at="r1" x="0" y="228" font-weight="500">The statements<tspan x="0" dy="46">are wrong</tspan></text>
@@ -43,9 +44,9 @@ A clean opinion needs two things. The statements have to be fairly presented, an
 ```screen
 # Case 1: wrong, but only in one place
 [left 50]
-svg h=520
+svg h=536
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="780" height="516" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="0" y="0" width="780" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="touch+0.4" data-fx="sweep" x="39.5" y="280.8" width="159.7" height="13.1" fill="var(--marker)" />
 <rect data-at="touch+2.4" data-fx="sweep" x="39.5" y="472.8" width="109.0" height="13.1" fill="var(--marker)" />
 <rect data-at="touch+0.9" data-fx="sweep" x="419.5" y="232.8" width="192.5" height="13.1" fill="var(--marker)" />
@@ -74,16 +75,16 @@ table tight Two questions |
 note @op! Qualified opinion ;; Fairly presented, except for this
 ```
 
-Here's the first case. Some of Koala's sofas will sell for less than they cost. So GAAP says to write them down, by $900,000, and Koala won't. [prob] What's the problem? The statements are wrong. We know it, and we know by how much. [far] And how far does it reach? [touch] It changes inventory. It changes cost of sales, the tax, and net income, and so it changes equity. But cash is fine. Receivables, debt, and sales are fine. A reader can still use all of that. [op] So the opinion is qualified. The statements are fairly presented, except for this one matter.
+Here's the first case. Some of Koala's sofas will sell for less than they cost. So GAAP says to write them down, by $900,000, and Koala won't. [prob] What's the problem? The statements are wrong. We know it, and we know by how much. [far] And how far does it reach? [touch] It changes inventory, cost of sales, the tax, net income, and equity. But cash is fine. Receivables, debt, and sales are fine. A reader can still use those. [op] So the opinion is qualified. The statements are fairly presented, except for this one matter.
 
 ## Wrong nearly everywhere (many)
 
 ```screen
 # Case 2: wrong nearly everywhere
 [left 50]
-svg h=520
+svg h=536
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="780" height="516" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="0" y="0" width="780" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="far+0.3" data-fx="sweep" x="39.5" y="184.8" width="83.1" height="13.1" fill="var(--marker)" />
 <rect data-at="rev+0.8" data-fx="sweep" x="39.5" y="232.8" width="188.3" height="13.1" fill="var(--marker)" />
 <rect data-at="far+0.5" data-fx="sweep" x="39.5" y="280.8" width="159.7" height="13.1" fill="var(--marker)" />
@@ -119,16 +120,16 @@ table tight Two questions |
 note @op! Adverse opinion ;; Not fairly presented
 ```
 
-Now change the facts. Koala owns another furniture company, and leaves it out of its statements. [liab] It leaves out some of its own debt, too. [rev] And all of its stores record sales too early. [prob] It's the same kind of problem. The statements are wrong. [far] But look at how far it goes. There's hardly a line in there that you could still use. And you can't say "except for" when there's nothing much left. [op] So the opinion is adverse. It says that the statements do not present fairly, and that's as bad as it gets.
+Now change the facts. Koala owns another furniture company, and leaves it out of its statements. [liab] It leaves out some of its own debt, too. [rev] And all of its stores record sales too early. [prob] It's the same kind of problem. The statements are wrong. [far] But look at how far it goes. There's hardly a line that you could still use. And you can't say "except for" when there's nothing much left. [op] So the opinion is adverse. It says that the statements do not present fairly, and that's as bad as it gets.
 
 ## Pervasive (pervasive)
 
 ```screen
 # There are three ways to be pervasive
 list numbers
-- @p1 It is spread out ;; Many accounts, as in case 2
-- @p2 It is in one place, but a large one ;; A big share of the statements
-- @p3 It is a disclosure that readers cannot do without ;; Fundamental to understanding them
+- @p1 Spread out ;; Many accounts, as in case 2
+- @p2 One place, but a large one ;; A big share of the statements
+- @p3 A disclosure ;; Readers cannot do without it
 stack @bar max=20 Koala's total assets: $20 million
 - @land green 13 $13 million ;; One piece of land, at the wrong amount
 - @land+0.6 gray 7 $7 million ;; Everything else
@@ -141,9 +142,9 @@ That word, pervasive, is where people lose points. There are three ways for a pr
 ```screen
 # Case 3: we cannot tell, but only in one place
 [left 50]
-svg h=520
+svg h=536
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="780" height="516" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="0" y="0" width="780" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="touch+0.00" data-fx="sweep" x="39.5" y="280.8" width="159.7" height="13.1" fill="var(--marker)" />
 <rect data-at="touch+0.60" data-fx="sweep" x="39.5" y="472.8" width="109.0" height="13.1" fill="var(--marker)" />
 <rect data-at="touch+0.15" data-fx="sweep" x="419.5" y="232.8" width="192.5" height="13.1" fill="var(--marker)" />
@@ -179,9 +180,9 @@ Go back to the start, and let the flood happen. The count sheets for one warehou
 ```screen
 # Case 4: we cannot tell about most of it
 [left 50]
-svg h=520
+svg h=536
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="780" height="516" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="0" y="0" width="780" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="far+0.3" data-fx="sweep" x="39.5" y="184.8" width="83.1" height="13.1" fill="var(--marker)" />
 <rect data-at="n1+0.5" data-fx="sweep" x="39.5" y="232.8" width="188.3" height="13.1" fill="var(--marker)" />
 <rect data-at="n2+0.5" data-fx="sweep" x="39.5" y="280.8" width="159.7" height="13.1" fill="var(--marker)" />
@@ -267,7 +268,7 @@ On the exam, you may have to pick the words. Koala is a nonissuer, so these are 
 ```screen
 # Which opinion does each one get?
 [left 66]
-table tight At Koala, all of them material |
+table tight  | At Koala, and all of them material
 - @s1 1 | <It charges its leases to rent, with nothing on the balance sheet
 - @s2 2 | <An affiliate abroad will not show us its records
 - @s3 3 | <A lawsuit could cost millions, and the notes explain it fully
@@ -288,12 +289,12 @@ Three quick ones, and all of them are material. [s1] Koala charges its lease pay
 ```screen
 # The whole grid
 svg h=560
-<g data-at="q1"><text x="0" y="40" class="ax">1. What is the problem?</text></g><g data-at="q2"><text x="1680" y="40" text-anchor="end" class="ax">2. How far does it reach?</text></g>
+<g data-at="q1"><text x="0" y="40" class="ax">1. What is the problem?</text></g><g data-at="q2"><text x="470" y="40" class="ax">2. How far does it reach?</text></g>
 <text x="470" y="110" font-weight="500">Material</text><text x="1100" y="110" font-weight="500">Material and pervasive</text>
 <path d="M0 140H1680" stroke="var(--text)" stroke-width="2" /><path class="gr" d="M0 340H1680M1050 140V540M430 140V540" />
 <text x="0" y="228" font-weight="500">The statements<tspan x="0" dy="46">are wrong</tspan></text>
 <text x="0" y="428" font-weight="500">We cannot get<tspan x="0" dy="46">the evidence</tspan></text>
-<g data-at="k1"><text x="470" y="228" font-weight="500">Qualified</text><text x="470" y="274" class="ax">Case 1: inventory not written down</text></g>
+<g data-at="k1"><text x="470" y="228" font-weight="500">Qualified</text><text x="470" y="274" class="ax">Case 1: no write-down</text></g>
 <g data-at="k2"><text x="1100" y="228" font-weight="500">Adverse</text><text x="1100" y="274" class="ax">Case 2: wrong nearly everywhere</text></g>
 <g data-at="k3"><text x="470" y="428" font-weight="500">Qualified</text><text x="470" y="474" class="ax">Case 3: count sheets ruined</text></g>
 <g data-at="k4"><text x="1100" y="428" font-weight="500">Disclaimer</text><text x="1100" y="474" class="ax">Case 4: management said no</text></g>
@@ -310,21 +311,19 @@ Now one from the chapter. It's Panda Industries, and something happened at a sub
 ```screen
 # No evidence, and most of the company
 [left 46]
-table tight Two questions |
-- @p What is wrong? | No evidence
-- @f How far? | 60% of assets and revenue
-stack @bar max=100 Panda
+note @p No evidence ;; The records burned
+stack @f max=100 Panda's assets and revenue
 - @sub green 60 60% ;; The subsidiary
-- @oth gray 40 40% ;; The rest
+- @sub+0.5 gray 40 40% ;; The rest
 [right]
 answers
 - @ok A disclaimer of opinion
 - @x1 A qualified opinion ;; One subsidiary, but most of Panda
 - @x2 An adverse opinion ;; Nothing was found to be wrong
-- @x3 An unmodified opinion... ;; A paragraph cannot replace evidence
+- @x3 An unmodified opinion... ;; It cannot replace evidence
 ```
 
-[p] The records burned, and there's no other way to check. So it's evidence, and that rules out an adverse opinion. [x2] Adverse says that the statements are wrong, and nobody found that. [f] How far could it reach? It's only one subsidiary. [bar] But that subsidiary [sub] is 60% of the assets and the revenue. [oth] So it's in one place, but it's a large one. That's pervasive. [ok] The answer is a disclaimer. [x1] If you said qualified, you probably thought that one subsidiary was one place. [x3] And a clean opinion with an extra paragraph can't work. You can't make up for missing evidence by pointing at it. By the way, it doesn't matter that nobody was at fault. A fire counts just like a refusal does.
+[p] The records burned, and there's no other way to check. So it's evidence, and that rules out an adverse opinion. [x2] Adverse says that the statements are wrong, and nobody found that. [f] How far could it reach? It's only one subsidiary. But that subsidiary [sub] is 60% of the assets and the revenue. So it's in one place, but it's a large one. That's pervasive. [ok] The answer is a disclaimer. [x1] If you said qualified, you probably thought that one subsidiary was one place. [x3] And a clean opinion with an extra paragraph can't work. You can't make up for missing evidence by pointing at it. By the way, it doesn't matter that nobody was at fault. A fire counts just like a refusal does.
 
 ## Where to go next (outro)
 

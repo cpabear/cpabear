@@ -42,7 +42,7 @@ svg h=430
 <trail y="188" stops="c1 210, c2 630, c3 1050, c4 1470" />
 <g data-at="c1"><icon name="store" x="210" y="80" size="60" /><text x="210" y="266" text-anchor="middle" font-weight="500">Cub Bakery</text><text x="210" y="314" text-anchor="middle" class="ax">Trusts the firm</text></g>
 <g data-at="c2"><icon name="laptop" x="630" y="80" size="60" /><text x="630" y="266" text-anchor="middle" font-weight="500">Theo</text><text x="630" y="314" text-anchor="middle" class="ax">Works at the firm</text></g>
-<g data-at="c3"><icon name="cloud" x="1050" y="80" size="60" /><text x="1050" y="266" text-anchor="middle" font-weight="500">A free chatbot</text><text x="1050" y="314" text-anchor="middle" class="ax">Keeps what you type</text></g>
+<g data-at="c3"><icon name="bot" x="1050" y="80" size="60" /><text x="1050" y="266" text-anchor="middle" font-weight="500">A free chatbot</text><text x="1050" y="314" text-anchor="middle" class="ax">Keeps what you type</text></g>
 <g data-at="c4"><icon name="building" x="1470" y="80" size="60" /><text x="1470" y="266" text-anchor="middle" font-weight="500">Its owner</text><text x="1470" y="314" text-anchor="middle" class="ax">Can use it</text></g>
 --- @two
 # Tell the client, and then get one of the two

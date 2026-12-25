@@ -2,7 +2,7 @@
 number: 11.4
 title: Accounting estimates 2: // outside the range, // and always the same way
 subtitle: Measure the ones that miss, then look at which way they lean
-bear: scale
+bear: piggy
 links: Auditing Accounting Estimates: the chapter, practice questions, and simulations
 ---
 
@@ -30,7 +30,7 @@ svg h=250
 <path d="M60 150H1620" stroke="var(--text)" stroke-width="3" />
 <g data-at="rng"><path d="M660 122H1380" stroke="var(--tint)" stroke-width="54" /><path d="M660 95V150M1380 95V150" stroke="var(--green)" stroke-width="3" /><text x="660" y="206" text-anchor="middle">$200,000</text><text x="1380" y="206" text-anchor="middle">$260,000</text><text x="1020" y="60" text-anchor="middle" font-weight="500">Our range</text></g>
 <g data-at="pol"><path d="M420 95V150" stroke="var(--text)" stroke-width="3" /><circle cx="420" cy="150" r="11" fill="var(--text)" /><text x="420" y="60" text-anchor="middle" font-weight="500">Polar's allowance</text><text x="420" y="206" text-anchor="middle">$180,000</text></g>
-<text data-at="near!" x="540" y="130" text-anchor="middle" font-weight="500">$20,000</text>
+<text data-at="near" data-fx="fade" x="540" y="130" text-anchor="middle" font-weight="500">$20,000</text>
 table tight Three ways to measure it | How far off?
 - @d3 To the far end | $80,000
 - @d2 To the middle | 50,000
@@ -47,7 +47,7 @@ svg h=250
 <path d="M60 150H1620" stroke="var(--text)" stroke-width="3" />
 <g data-at="po"><path d="M1020 95V150" stroke="var(--green)" stroke-width="4" /><circle cx="1020" cy="150" r="13" fill="var(--green)" /><text x="1020" y="60" text-anchor="middle" font-weight="500">What our evidence supports</text><text x="1020" y="206" text-anchor="middle">$230,000</text></g>
 <path d="M420 95V150" stroke="var(--text)" stroke-width="3" /><circle cx="420" cy="150" r="11" fill="var(--text)" /><text x="420" y="60" text-anchor="middle" font-weight="500">Polar's allowance</text><text x="420" y="206" text-anchor="middle">$180,000</text>
-<text data-at="all" x="720" y="130" text-anchor="middle" font-weight="500">$50,000</text>
+<text data-at="all" data-fx="fade" x="720" y="130" text-anchor="middle" font-weight="500">$50,000</text>
 table tight What the auditor has | Measure
 - @ra A range | <To the nearest end
 - @one One supported amount | <All the way to it
@@ -72,7 +72,7 @@ svg h=240
 <path d="M60 150H1620" stroke="var(--text)" stroke-width="3" />
 <path d="M400 122H1000" stroke="var(--tint)" stroke-width="54" /><path d="M400 95V150M1000 95V150" stroke="var(--green)" stroke-width="3" /><text x="400" y="206" text-anchor="middle">$420,000</text><text x="1000" y="206" text-anchor="middle">$470,000</text><text x="700" y="60" text-anchor="middle" font-weight="500">Our range</text>
 <path d="M1360 95V150" stroke="var(--text)" stroke-width="3" /><circle cx="1360" cy="150" r="11" fill="var(--text)" /><text x="1360" y="60" text-anchor="middle" font-weight="500">Kermode's reserve</text><text x="1360" y="206" text-anchor="middle">$500,000</text>
-<text data-at="ans" x="1180" y="130" text-anchor="middle" font-weight="500">$30,000</text>
+<text data-at="ans" data-fx="fade" x="1180" y="130" text-anchor="middle" font-weight="500">$30,000</text>
 note @safe Playing it safe? ;; Kermode could use the extra to lift a bad year.
 ```
 

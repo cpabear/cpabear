@@ -24,13 +24,13 @@ Your firm has audited Grizzly for years. It's a private company, and you do more
 ```screen
 # Four things that an auditor can't be
 cards
-- @p1 :handshake: A partner or a rival ;; Shared or opposing interests
+- @p1 :handshake: Its partner ;; Or its opponent
 - @p2 :repeat: Its own checker ;; Auditing its own work
 - @p3 :briefcase: The boss ;; Acting as management
 - @p4 :megaphone: A cheerleader ;; Speaking up for the client
 ```
 
-For a private company, the AICPA asks a flexible question. Is there a threat, and can a safeguard bring it down? A public company has thousands of owners who will never meet the auditor. So for the most serious threats, the SEC doesn't ask about safeguards. It just says no. Behind its rules, there are four principles. [p1] Don't have an interest that you share with the client, or one that goes against it. [p2] Don't audit your own work. [p3] Don't act as management, or as an employee. [p4] And don't be the client's advocate. If you remember those four, you can work out most of the list that comes next.
+For a private company, the AICPA asks a flexible question. Is there a threat, and can a safeguard bring it down? A public company has thousands of owners who will never meet the auditor. So for the most serious threats, the SEC doesn't ask about safeguards. It just says no. Behind its rules, there are four principles. [p1] Don't have an interest that you share with the client, or one that conflicts with it. [p2] Don't audit your own work. [p3] Don't act as management, or as an employee. [p4] And don't be the client's advocate. If you remember those four, you can work out most of the list that comes next.
 
 ## The list (bans)
 
@@ -93,9 +93,9 @@ svg h=400
 --- @miss
 # What if everybody missed one?
 [left 46]
-columns
-- @m1 gray $50,000 The limit
-- @m2 green $40,000 The missed work
+columns h=360 $
+- @m1 5% of the fees | 50,000
+- @m2 green The missed work | 40,000
 [right]
 list ticks
 - @t1 Nobody saw it as nonaudit work at the start
@@ -109,14 +109,14 @@ At a public company, the auditor doesn't work for the CFO. The audit committee h
 
 ```screen
 # Whose tax return is it?
-[left 42]
-image shoebox 4:3 ;; A finance chief bear in a suit, smiling hopefully, holding out a shoebox stuffed with receipts to a polar bear auditor
+[left 40]
+image shoebox 4:3 ;; A finance chief bear in a suit, hopefully holding out a shoebox of receipts to a polar bear auditor
 [right]
 table Whose return | Can you do it?
 - @w1 Grizzly's | @w1b Yes, if it's approved
 - (hl@w2b) @w2 The CFO's | @w2b No
-- @w3 The CFO's husband's | @w3b No
-- @w4 A director's | @w4b Yes, if that's their only role
+- @w3 Their husband's | @w3b No
+- @w4 A director's | @w4b Yes, if only on the board
 ```
 
 So you do Grizzly's tax return. [w1] The committee approved it, [w1b] and that's fine. Then the CFO comes by with a shoebox full of receipts. "While you're at it, could you do mine?" [w2] It's a small job, and it has nothing to do with the audit. [w2b] And the PCAOB says no. The CFO oversees the financial reporting, and you can't do the taxes of anybody in that kind of role. [w3] The same goes for their immediate family, [w3b] so it's no for the husband, too. [w4] But a director who only sits on the board? [w4b] That's allowed. And some tax work is off the table for everybody. You can't sell the company an aggressive tax shelter, and you can't take a cut of the tax that it saves.
@@ -125,11 +125,11 @@ So you do Grizzly's tax return. [w1] The committee approved it, [w1b] and that's
 
 ```screen
 # What changed when Grizzly went public
-table | Private: the AICPA | Public: the SEC and PCAOB
+table | Private: AICPA | Public: SEC and PCAOB
 - @r1 The approach | @r1a Threats and safeguards | @r1b Some things are banned
-- @r2 Extra services | @r2a Many, if management decides | @r2b Nine kinds are banned
+- @r2 Extra services | @r2a Many are allowed | @r2b Nine kinds are banned
 - @r3 Who approves | @r3a No committee needed | @r3b The audit committee, first
-- @r4 Independence letter | @r4a Not required | @r4b At the start, and every year
+- @r4 In writing | @r4a Not required | @r4b Before, and every year
 ```
 
 So here's what changed. [r1] The AICPA [r1a] weighs threats against safeguards, [r1b] and the SEC draws hard lines. [r2] For a private client, [r2a] you can do many extra services, as long as management makes the decisions. [r2b] For a public one, there are nine kinds that you can't do at all. [r3] And for the rest, [r3a] a private company doesn't need a committee's approval. [r3b] A public one does, and it comes first. [r4] There's one more thing. [r4a] The AICPA doesn't make you do this, [r4b] but the PCAOB does. Before you take the job, and at least once a year after that, you tell the audit committee in writing about anything that might affect your independence.

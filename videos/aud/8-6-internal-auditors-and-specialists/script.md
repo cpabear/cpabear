@@ -1,6 +1,6 @@
 ---
 number: 8.6
-title: Internal auditors and specialists: // how much can you lean on them?
+title: Internal auditors and // specialists: how much // can you lean on them?
 subtitle: Whose work you can use, and what you still have to do
 bear: scale
 question: MCQ-AUD-00585
@@ -21,7 +21,7 @@ table tight Internal audit's work |
 text @take Do you take it?
 ```
 
-"We've already done that." It's your first day at Sun Bear Hotels, and that's Quinn, who runs internal audit. [w1] Quinn's team tested 500 invoices this year. [w2] It went to every hotel. [w3] It wrote down what was wrong, and it checked that somebody fixed it. All of it's in these binders, and it would save you two weeks. [take] Do you take it? If you say yes to all of it, your client is auditing itself. If you say no, you'll do two weeks of work that somebody's already done well. [title] In this video, you'll learn whose work you can use, how much of it, and what you always have to do yourself.
+"We've already done that." It's your first day at Sun Bear Hotels, and that's Quinn, who runs internal audit. [w1] Quinn's team tested 500 invoices this year. [w2] It went to every hotel. [w3] It found three problems, and they've been fixed. It's all in these binders, and it would save you two weeks. [take] Do you take it? If you say yes to all of it, your client is auditing itself. If you say no, you'll do two weeks of work that somebody's already done well. [title] In this video, you'll learn whose work you can use, how much of it, and what you always have to do yourself.
 
 ## Can you use it at all? (gates)
 
@@ -94,7 +94,7 @@ svg h=460
 </g>
 ```
 
-So the answer's yes. How much can you use? It depends on what's being tested. [a1] Take the invoices for soap and towels. Did somebody approve it, and does the amount match? There isn't much to argue about, and the risk is low. You can let their work carry most of that. [a2] The bank account for the payroll has a bit more risk, so you do more. [a3] And then there are bad debts. How much will the wedding planners never pay? That's an estimate, and somebody has to use their judgment. That's you. You make every big judgment in the audit, and you never hand one over. So the scale tips toward you when there's more judgment, when the risk is higher, and when their objectivity or their skill isn't as strong.
+So the answer's yes. How much can you use? It depends on what's being tested. [a1] Take the invoices for soap and towels. Did somebody approve it, and does the amount match? There isn't much to argue about, and the risk is low. You can let their work carry most of that. [a2] The bank account for the payroll has a bit more risk, so you do more. [a3] And then there are bad debts. How much of what customers owe will never come in? That's an estimate, and it takes judgment. So it's yours. You make every big judgment in the audit, and you never hand one over. So the scale tips toward you when there's more judgment, when the risk is higher, and when their objectivity or their skill isn't as strong.
 
 ## Check some of it again (redo)
 
@@ -131,7 +131,7 @@ cards
 - @n4 :user: Your decisions ;; How far to trust them
 ```
 
-There's another way that Quinn could help. Instead of using what the team already did, you borrow two of its people, and they work for you. That's called direct assistance. [l1] Before they start, you get a letter from Sun Bear, which says that they're allowed to follow your instructions, [l2] and that nobody will get in the way. You also look at each person. Are they skilled enough, and is there anything that would make it hard for them to be honest? [d1] Then you tell them what to do, [d2] you supervise it, [d3] and you review it, like you would with anybody on your team. [no] But there are four things that you can't give them. [n1] Anything that takes a big judgment. [n2] Anything where the risk is high, unless it hardly takes any judgment. [n3] Anything that they've already worked on and reported on, because then they'd be grading themselves. [n4] And any decision about how much you'll trust internal audit. That one's yours.
+There's another way that Quinn could help. Instead of using what the team already did, you borrow two of its people, and they work for you. That's called direct assistance. [l1] Before they start, you get a letter from Sun Bear, which says that they're allowed to follow your instructions, [l2] and that nobody will get in the way. You also look at each person. Are they skilled enough, and is there anything that would make it hard for them to be honest? [d1] Then you tell them what to do, [d2] you supervise it, [d3] and you review it, like you would with anybody on your team. [no] The PCAOB allows this for public companies, too. But Sun Bear isn't public, and the AICPA has four things that you can't give them. [n1] Anything that takes a big judgment. [n2] Anything where the risk is high, unless it hardly takes any judgment. [n3] Anything that they've already worked on and reported on, because then they'd be grading themselves. [n4] And any decision about how much you'll trust internal audit. That one's yours.
 
 ## When you need an expert (expert)
 
@@ -144,7 +144,7 @@ table  | Sun Bear's appraiser | Your appraiser
 - @e4 And you | Test what it did | @e4y Agree on the job first
 ```
 
-Now a different kind of help. Sun Bear had to write down one of its hotels, and it hired an appraiser to say what the hotel's worth. You're good at accounting, but you don't value hotels for a living. So you hire an appraiser, too. The standards call both of them specialists, and that means an expert in something other than accounting or auditing. [e1] [e1y] The first one works for Sun Bear, and the second one works for you. [e2] Sun Bear's number goes into the books. [e2y] Yours is what you compare it with. [e3] [e3y] For both of them, you ask if they're good at it, and if they've got any ties to Sun Bear. [e4] With theirs, you look at the work, and decide if it's good evidence. [e4y] With yours, you also agree on the job before it starts: what it will do, who does what, how you'll stay in touch, and that it keeps Sun Bear's information private.
+Now a different kind of help. Sun Bear had to write down one of its hotels, and it hired an appraiser to say what the hotel's worth. You don't value hotels for a living, so you hire an appraiser, too. The standards call them both specialists. That means experts in something other than accounting or auditing. [e1] [e1y] The first one works for Sun Bear, and the second one works for you. [e2] Sun Bear's number goes into the books. [e2y] Yours is what you compare it with. [e3] [e3y] For both of them, you ask if they're good at it, and if they've got any ties to Sun Bear. [e4] With theirs, you look at the work, and decide if it's good evidence. [e4y] With yours, you also agree on the job before it starts: what it will do, who does what, how you'll stay in touch, and that it keeps Sun Bear's information private.
 
 ## Too good a match (try)
 
@@ -163,10 +163,10 @@ doc What you saw in October
 countdown What is wrong with this estimate?
 --- @done
 # Good method, old number
-bridge h=400
-- @v1 gray First estimate | 14,200,000
+bridge h=400 $
+- @v1 (start) First estimate | 14,200,000
 - @v2 South wing closed | -5,200,000
-- @v3 green (total) New estimate | 9,000,000
+- @v3 (total) green New estimate | 9,000,000
 note @v4 The books still say $14,000,000 ;; Now you have a question for Sun Bear
 ```
 
