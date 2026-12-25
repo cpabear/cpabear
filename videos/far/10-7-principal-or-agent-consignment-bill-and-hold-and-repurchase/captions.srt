@@ -1,0 +1,585 @@
+1
+00:00:00,600 --> 00:00:05,277
+It's December 31, and Grizzly
+Inc. is counting its bikes.
+
+2
+00:00:05,277 --> 00:00:09,197
+There are 10 in a shop across
+town, waiting for buyers.
+
+3
+00:00:09,197 --> 00:00:12,557
+There are 20 more in
+Grizzly's own warehouse.
+
+4
+00:00:12,557 --> 00:00:15,037
+So which ones has it sold?
+
+5
+00:00:15,037 --> 00:00:17,557
+The 10 across town are not sold.
+
+6
+00:00:17,557 --> 00:00:19,117
+They're still Grizzly's.
+
+7
+00:00:19,117 --> 00:00:24,437
+The 20 in its own warehouse are sold,
+and they aren't Grizzly's anymore.
+
+8
+00:00:24,437 --> 00:00:29,143
+That sounds backward, until you
+stop asking where the bikes are,
+
+9
+00:00:29,143 --> 00:00:31,997
+and start asking who controls them.
+
+10
+00:00:31,997 --> 00:00:36,667
+In this video, we'll use that one
+question for four kinds of deals:
+
+11
+00:00:36,667 --> 00:00:40,377
+selling for someone else,
+consignment, bill-and-hold,
+
+12
+00:00:40,377 --> 00:00:43,387
+and a sale with a promise to buy back.
+
+13
+00:00:44,087 --> 00:00:47,652
+Grizzly's website sells
+two kinds of bikes,
+
+14
+00:00:47,652 --> 00:00:50,487
+and both cost the customer $1,000.
+
+15
+00:00:50,487 --> 00:00:53,007
+The first kind belongs to Kodiak.
+
+16
+00:00:53,007 --> 00:00:57,289
+Grizzly lists the bike on its
+website, and when somebody buys it,
+
+17
+00:00:57,289 --> 00:00:58,367
+Kodiak ships it.
+
+18
+00:00:58,367 --> 00:01:00,407
+Grizzly never has it.
+
+19
+00:01:00,407 --> 00:01:02,807
+So Grizzly is an agent.
+
+20
+00:01:02,807 --> 00:01:06,007
+All it does is find a
+buyer for someone else.
+
+21
+00:01:06,007 --> 00:01:09,461
+The second kind, Grizzly
+buys from Kodiak first,
+
+22
+00:01:09,461 --> 00:01:12,194
+and then sells from its own warehouse.
+
+23
+00:01:12,194 --> 00:01:15,713
+It controls that bike
+before the customer does,
+
+24
+00:01:15,713 --> 00:01:17,847
+so Grizzly is the principal.
+
+25
+00:01:17,847 --> 00:01:20,247
+What does control look like?
+
+26
+00:01:20,247 --> 00:01:22,087
+There are three signs.
+
+27
+00:01:22,087 --> 00:01:25,287
+Who's responsible for getting
+the bike to the customer?
+
+28
+00:01:25,287 --> 00:01:27,847
+Who's stuck with it if it doesn't sell?
+
+29
+00:01:27,847 --> 00:01:30,167
+And who sets the price?
+
+30
+00:01:30,167 --> 00:01:34,434
+For the listed bike, the answer
+is Kodiak all three times.
+
+31
+00:01:34,434 --> 00:01:36,647
+For the other one, it's Grizzly.
+
+32
+00:01:36,647 --> 00:01:38,407
+Now look at the revenue.
+
+33
+00:01:38,407 --> 00:01:43,927
+The agent keeps a 20% commission,
+so its revenue is $200.
+
+34
+00:01:43,927 --> 00:01:47,207
+The other $800 was never Grizzly's.
+
+35
+00:01:47,207 --> 00:01:52,967
+The principal reports the full
+$1,000, and a cost of $700.
+
+36
+00:01:52,967 --> 00:01:55,447
+On the exam, that's the trap.
+
+37
+00:01:55,447 --> 00:02:01,205
+The customer pays the same price both
+times, but revenue is $200 in one,
+
+38
+00:02:01,205 --> 00:02:03,498
+and $1,000 in the other.
+
+39
+00:02:04,198 --> 00:02:06,281
+Now back to the shop across town.
+
+40
+00:02:06,281 --> 00:02:08,881
+Grizzly sent it 10 bikes.
+
+41
+00:02:08,881 --> 00:02:12,385
+The shop doesn't owe anything
+for them until one is sold,
+
+42
+00:02:12,385 --> 00:02:14,961
+and it can send them back at any time.
+
+43
+00:02:14,961 --> 00:02:17,041
+So who controls them?
+
+44
+00:02:17,041 --> 00:02:18,481
+Grizzly does.
+
+45
+00:02:18,481 --> 00:02:22,961
+That's a consignment, and dropping
+off the bikes isn't a sale.
+
+46
+00:02:22,961 --> 00:02:26,801
+Grizzly has to wait until the
+shop sells one to a customer.
+
+47
+00:02:26,801 --> 00:02:30,081
+By the end of January,
+the shop has sold 6,
+
+48
+00:02:30,081 --> 00:02:34,081
+so now Grizzly has $6,000 of revenue.
+
+49
+00:02:34,081 --> 00:02:38,081
+The shop kept 10% of that, or $600.
+
+50
+00:02:38,081 --> 00:02:40,321
+Don't subtract it from the revenue.
+
+51
+00:02:40,321 --> 00:02:44,344
+Grizzly is the principal here,
+so it reports the full price,
+
+52
+00:02:44,344 --> 00:02:46,801
+and the commission is an expense.
+
+53
+00:02:46,801 --> 00:02:51,841
+The other 4 bikes are still in Grizzly's
+inventory, with no revenue yet.
+
+54
+00:02:51,841 --> 00:02:55,921
+And back on December 31,
+that was true of all 10.
+
+55
+00:02:55,921 --> 00:02:58,549
+The shop was still waiting for buyers.
+
+56
+00:02:59,249 --> 00:03:00,441
+And here's the opposite.
+
+57
+00:03:00,441 --> 00:03:05,401
+A rental company orders
+20 bikes for $20,000.
+
+58
+00:03:05,401 --> 00:03:08,155
+Grizzly builds them and sends the bill,
+
+59
+00:03:08,155 --> 00:03:10,961
+but it keeps them in its own warehouse.
+
+60
+00:03:10,961 --> 00:03:13,521
+That's called bill-and-hold.
+
+61
+00:03:13,521 --> 00:03:18,205
+The rental company can have control
+even though it doesn't have the
+
+62
+00:03:18,205 --> 00:03:22,441
+bikes, but there are four tests,
+and you need all of them.
+
+63
+00:03:22,441 --> 00:03:25,561
+First, there has to be a real reason.
+
+64
+00:03:25,561 --> 00:03:29,881
+Here, the customer asked, because
+its new building isn't finished.
+
+65
+00:03:29,881 --> 00:03:33,961
+Second, the bikes are set
+aside as the customer's.
+
+66
+00:03:33,961 --> 00:03:37,081
+Third, they're ready to go today.
+
+67
+00:03:37,081 --> 00:03:40,620
+And fourth, Grizzly can't
+use them for anything else,
+
+68
+00:03:40,620 --> 00:03:42,601
+or send them to someone else.
+
+69
+00:03:42,601 --> 00:03:47,721
+Pass all four, and Grizzly
+records $20,000 of revenue now.
+
+70
+00:03:47,721 --> 00:03:50,734
+Miss one, and it waits for delivery.
+
+71
+00:03:50,734 --> 00:03:53,934
+Whether the customer has
+paid isn't on this list.
+
+72
+00:03:53,934 --> 00:03:56,021
+That's a favorite wrong answer.
+
+73
+00:03:56,721 --> 00:03:58,401
+One more kind of deal.
+
+74
+00:03:58,641 --> 00:04:02,607
+Grizzly sells 50 bikes
+to a dealer for $50,000,
+
+75
+00:04:02,607 --> 00:04:06,241
+and it promises to buy
+them back in a year.
+
+76
+00:04:06,241 --> 00:04:10,582
+The dealer has the bikes, but it can't
+really do what it wants with them,
+
+77
+00:04:10,582 --> 00:04:12,601
+because they have to come back.
+
+78
+00:04:12,601 --> 00:04:16,321
+So it never gets control,
+and there's no sale.
+
+79
+00:04:16,321 --> 00:04:17,761
+What is it, then?
+
+80
+00:04:17,761 --> 00:04:19,681
+Compare the two prices.
+
+81
+00:04:19,681 --> 00:04:23,281
+Say that Grizzly pays
+$40,000 to get them back.
+
+82
+00:04:23,281 --> 00:04:27,601
+The dealer had the bikes for
+a year, and it cost $10,000.
+
+83
+00:04:27,601 --> 00:04:30,561
+That's rent, so it's a lease.
+
+84
+00:04:30,561 --> 00:04:34,241
+Now say that Grizzly pays $55,000.
+
+85
+00:04:34,241 --> 00:04:39,321
+It got $50,000 today, and it gives
+back more than that in a year.
+
+86
+00:04:39,321 --> 00:04:43,641
+That's a loan, and the
+extra $5,000 is interest.
+
+87
+00:04:43,641 --> 00:04:46,161
+So it's a financing arrangement.
+
+88
+00:04:46,161 --> 00:04:51,361
+The bikes stay on Grizzly's books,
+and the $50,000 is a liability.
+
+89
+00:04:51,361 --> 00:04:53,921
+It also matters whose choice it is.
+
+90
+00:04:53,921 --> 00:04:57,654
+If Grizzly must buy the bikes
+back, that's a forward.
+
+91
+00:04:57,654 --> 00:05:00,664
+If it may buy them back,
+that's a call option,
+
+92
+00:05:00,664 --> 00:05:02,561
+and the answers are the same.
+
+93
+00:05:02,561 --> 00:05:05,364
+Either way, Grizzly can
+get the bikes back,
+
+94
+00:05:05,364 --> 00:05:07,761
+so the customer doesn't control them.
+
+95
+00:05:07,761 --> 00:05:11,681
+A put option is different, because
+it's the customer's choice.
+
+96
+00:05:11,681 --> 00:05:14,801
+So ask if the customer
+is likely to use it.
+
+97
+00:05:14,801 --> 00:05:18,561
+If they have a strong reason to,
+you get the same two answers.
+
+98
+00:05:18,561 --> 00:05:21,179
+If not, it's a sale
+with a right of return,
+
+99
+00:05:21,179 --> 00:05:23,900
+and that's coming up in the next video.
+
+100
+00:05:24,600 --> 00:05:26,267
+Here it is on one screen.
+
+101
+00:05:26,267 --> 00:05:31,547
+If you're selling for someone else,
+your revenue is only the commission.
+
+102
+00:05:31,547 --> 00:05:34,907
+If you controlled it first,
+it's the full price.
+
+103
+00:05:34,907 --> 00:05:38,267
+On consignment, wait
+until the shop sells it.
+
+104
+00:05:38,267 --> 00:05:42,827
+With bill-and-hold, record it
+now, if it passes all four tests.
+
+105
+00:05:42,827 --> 00:05:48,027
+And if you must, or may, buy
+it back, there's no sale.
+
+106
+00:05:48,027 --> 00:05:50,040
+It's a lease or a loan.
+
+107
+00:05:50,740 --> 00:05:52,977
+Now you try one from the book.
+
+108
+00:05:52,977 --> 00:05:57,697
+Cub Entertainment sells tickets, and
+it does it in two different ways.
+
+109
+00:05:57,697 --> 00:06:02,017
+Take them one at a time, and
+ask who controls the tickets.
+
+110
+00:06:02,017 --> 00:06:04,631
+Stop the video here, and work it out.
+
+111
+00:06:13,331 --> 00:06:16,190
+The listed tickets
+belong to other sellers,
+
+112
+00:06:16,190 --> 00:06:18,574
+and those sellers set the prices.
+
+113
+00:06:18,574 --> 00:06:22,174
+Cub never controls them, so it's an agent.
+
+114
+00:06:22,334 --> 00:06:29,214
+Its revenue is 15% of
+$500,000, which is $75,000.
+
+115
+00:06:29,214 --> 00:06:31,454
+The concert tickets are different.
+
+116
+00:06:31,454 --> 00:06:36,094
+Cub bought them, it couldn't return
+them, and it set the prices.
+
+117
+00:06:36,094 --> 00:06:41,214
+It's the principal, so it
+reports the full $200,000.
+
+118
+00:06:41,214 --> 00:06:45,294
+Together, that's $275,000.
+
+119
+00:06:45,854 --> 00:06:47,854
+Now the wrong answers.
+
+120
+00:06:47,854 --> 00:06:54,414
+$125,000 counts only the $50,000
+profit on the concert tickets.
+
+121
+00:06:54,414 --> 00:07:00,494
+Cub should report the full price,
+and show the $150,000 as a cost.
+
+122
+00:07:00,494 --> 00:07:04,334
+$550,000 has them switched.
+
+123
+00:07:04,334 --> 00:07:08,002
+And $700,000 is everything
+that customers paid,
+
+124
+00:07:08,002 --> 00:07:11,916
+but most of that belongs
+to the other sellers.
+
+125
+00:07:12,617 --> 00:07:14,768
+That's who controls the goods.
+
+126
+00:07:14,768 --> 00:07:17,615
+The full chapter is free on cpabear.com,
+
+127
+00:07:17,615 --> 00:07:21,088
+along with practice
+questions and simulations.
+
+128
+00:07:21,088 --> 00:07:25,942
+In the next video, we'll look at
+what you still owe after a sale:
+
+129
+00:07:25,942 --> 00:07:30,288
+returns, warranties, and gift
+cards that nobody ever uses.
+
+130
+00:07:30,288 --> 00:07:31,305
+See you there.

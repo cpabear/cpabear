@@ -123,7 +123,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 - `@cue` at the start of a block, an item, or a table cell says when it wakes up. Until then it is faded. `@cue+1.2` is 1.2 seconds later. `@cue!` keeps it hidden until then: use it where a faded preview would give away an answer the viewer is working on. An item with no cue follows the one before it.
 - `;;` starts smaller text under the main text, `|` separates cells, and ` // ` breaks a line.
 - In any text: `**bold**`, `==highlight==`, `==@cue highlight==`, `~~struck out~~`, `[g:green]`, `[q:gray]`, and `:icon-name:` for a [lucide](https://lucide.dev/icons/) icon.
-- Colors for the part of a drawing: `gray` (which most parts take by themselves), `dark` (a deeper gray, or black for a line), and `green` for what matters.
+- Colors for the part of a drawing: `gray` (which most parts take by themselves), `dark` (a deeper gray, or black for a line), and `green` for what matters. Columns and bridges end in a line, over a fill that fades: their colors are `EDGE` and `BODY` in `build.mjs`.
 
 | Block | What it draws |
 |---|---|

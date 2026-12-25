@@ -137,7 +137,7 @@ const table = (args, items, start, kind) => {
   let heads = args.includes("|") ? args : "";
   if (kind === "st") [caption, heads] = args.includes("|") ? [args.slice(0, args.indexOf("|")).trim(), args.slice(args.indexOf("|"))] : [args, ""];
   // A column of amounts lines up on the right, and any other on the left.
-  const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?[%x)]?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
+  const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?([%x)]|[FU])?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
   const onRight = Array.from({ length: Math.max(...items.map((i) => cells(i.rest).length)) }, (_, c) => {
     const own = items.map((i) => (cells(i.rest)[c] ?? "").trim()).filter(Boolean);
     return c > 0 && (kind === "st" || (own.length > 0 && own.filter(amount).length * 2 >= own.length));
@@ -201,6 +201,10 @@ const image = (args, t, width) => {
   const inside = file ? `<img src="${file}" alt="" />` : `${icon("image")}<span>${inline(about ?? "")}</span><span class="q">${name}, ${across ?? 4}:${down ?? 3}</span>`;
   return `<div class="picture${file ? "" : " empty"}" style="width:${px(w)};height:${px(h)}"${fx(t)}>${inside}</div>`;
 };
+// A bar of a column chart: a line where it ends, over a fill that fades toward where it starts.
+const EDGE = { size: 5, green: "#4cc983", gray: "#8a919b", dark: "#5c636e" };
+const BODY = { green: "#d3ffd9", gray: "#d5d9de", dark: "#c3c8ce" };
+const column = (color, down = false) => `linear-gradient(${EDGE[color]}, ${EDGE[color]}) ${down ? "bottom" : "top"} / 100% ${EDGE.size}px no-repeat, linear-gradient(to ${down ? "top" : "bottom"}, ${BODY[color]}, #ffffff)`;
 
 const BLOCKS = {
   image: (args, items, t, width) => image(args, t, width),
@@ -364,18 +368,18 @@ const BLOCKS = {
       const left = n * slot + (slot - wide) / 2;
       let base = 0;
       list.forEach((v, s) => {
-        const tall = Math.max((v.value / high) * room, v.value ? 3 : 0);
+        const tall = v.value ? Math.max((v.value / high) * room, EDGE.size) : 0;
         const w = stacked ? wide : wide / list.length - 6;
         const x = stacked ? left : left + s * (wide / list.length) + 3;
         const when = v.tv ?? times[n] + s * 0.15;
         const color = d.color && !series[s] ? d.color : series[s]?.color ?? "gray";
-        html += `<div class="colbar" style="left:${px(x)};width:${px(w)};top:${px(LINE + 8 + room - base - tall)};height:${px(tall)};background:${FILLS[color]}"${fx(when, "up")}></div>`;
-        if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall)}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
+        html += `<div class="colbar" style="left:${px(x)};width:${px(w)};top:${px(LINE + 8 + room - base - tall)};height:${px(tall)};background:${column(color)}"${fx(when, "up")}></div>`;
+        if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall - 2)}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
         if (stacked) base += tall;
       });
       html += `<div class="lab" style="left:${px(n * slot + 20)};width:${px(slot - 40)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(d.own[0])}</div>`;
     });
-    return `${series.length ? `<div class="legend"${fx(t, "fade")}>${series.map((s) => `<span><i style="background:${FILLS[s.color]}"></i>${inline(s.label)}</span>`).join("")}</div>` : ""}<div class="plot" style="height:${height + GAP + LINE * Number(o.lines ?? Math.max(...data.map((d) => linesIn(d.own[0], slot - 40))))}px;width:${px(width)}">${html}<div class="base" style="top:${height}px"${fx(t, "fade")}></div></div>`;
+    return `${series.length ? `<div class="legend"${fx(t, "fade")}>${series.map((s) => `<span><i style="background:${BODY[s.color]};border-top:${EDGE.size}px solid ${EDGE[s.color]}"></i>${inline(s.label)}</span>`).join("")}</div>` : ""}<div class="plot" style="height:${height + GAP + LINE * Number(o.lines ?? Math.max(...data.map((d) => linesIn(d.own[0], slot - 40))))}px;width:${px(width)}">${html}<div class="base" style="top:${height}px"${fx(t, "fade")}></div></div>`;
   },
   bridge: (args, items, t, width) => {
     // bridge h=520 $, then: - @a (start) Net income | 500, - Depreciation | +80, - (total) Cash | 640
@@ -394,19 +398,18 @@ const BLOCKS = {
     });
     const high = Number(o.max ?? Math.max(...bars.flatMap((b) => [b.from, b.to])));
     const low = Number(o.min ?? Math.min(0, ...bars.flatMap((b) => [b.from, b.to])));
-    const top = LINE + 8;
+    const top = LINE + 14;
     const y = (v) => top + ((high - Math.max(v, low)) / (high - low)) * (height - top);
     const slot = width / bars.length;
     const times = step(bars, t + 0.3, 0.3);
     let html = "";
     bars.forEach((b, n) => {
       const upper = y(Math.max(b.from, b.to));
-      const tall = Math.max(y(Math.min(b.from, b.to)) - upper, 4);
-      const color = b.color ?? (b.whole ? "gray" : b.value < 0 ? "dark" : "green");
-      const axis = Math.max(low, 0); // a bar is square where it stands on the axis, or hangs from it
-      const corners = Math.min(b.from, b.to) <= axis && Math.max(b.from, b.to) > axis ? "8px 8px 0 0" : Math.max(b.from, b.to) === axis ? "0 0 8px 8px" : "8px";
-      html += `<div class="brbar" style="border-radius:${corners};left:${px(n * slot + slot * 0.13)};width:${px(slot * 0.74)};top:${px(upper)};height:${px(tall)};background:${FILLS[color]};transform-origin:center ${b.value < 0 && !b.whole ? "top" : "bottom"}"${fx(times[n], "up")}></div>`;
-      html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - LINE - 2)}"${fx(after(times[n], 0.3), "fade")}>${b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`}</div>`;
+      const tall = Math.max(y(Math.min(b.from, b.to)) - upper, EDGE.size);
+      const color = b.color ?? (b.whole || b.value < 0 ? "gray" : "green");
+      const down = b.to < b.from; // the line goes where the step ends
+      html += `<div class="brbar" style="left:${px(n * slot + slot * 0.13)};width:${px(slot * 0.74)};top:${px(upper)};height:${px(tall)};background:${column(color, down)};transform-origin:center ${down ? "top" : "bottom"}"${fx(times[n], "up")}></div>`;
+      html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - LINE - 8)}"${fx(after(times[n], 0.3), "fade")}>${b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`}</div>`;
       html += `<div class="lab" style="left:${px(n * slot + 20)};width:${px(slot - 40)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(b.label)}</div>`;
     });
     return `<div class="plot" style="height:${height + GAP + LINE * Number(o.lines ?? Math.max(...bars.map((b) => linesIn(b.label, slot - 40))))}px;width:${px(width)}">${html}<div class="base" style="top:${px(y(Math.max(low, 0)))}"${fx(t, "fade")}></div></div>`;
