@@ -215,10 +215,11 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .stem p { text-wrap: pretty; } .stem p + p, .stem table + p { margin-top: 0.8em; } .stem table { width: auto; min-width: 70%; margin: 0.8em 0; } .stem th, .stem td { padding: 0.25em 0.6em; } .stem th:first-child, .stem td:first-child { padding-left: 0; } .stem ul { padding-left: 1.1em; margin: 0.6em 0; }
 .stem .c { text-align: center; } .stem .l { text-align: left; }
 .choices { display: flex; flex-direction: column; gap: 0.9em; } .choices > div { display: flex; gap: 0.68em; align-items: flex-start; } .choices .abc { margin-top: 0.14em; }
-.qright { position: relative; }
+/* The timer stands well clear of the logo under it. When long choices leave less room, it shares what there is with the gap above it. */
+.qgrid { grid-template-rows: 100%; } .qright { display: flex; flex-direction: column; } .qright > * { flex: none; } .qright::before { content: ""; order: 1; flex: 1 1 26px; } .qright > .stop { order: 2; } .qright::after { content: ""; order: 3; flex: 3 1 0; max-height: 76px; }
 /* The ring is as tall as the two lines beside it */
-.stop { position: absolute; left: 0; bottom: 0; display: flex; align-items: center; gap: 0.75em; line-height: 1.3; } .stop .dial { position: relative; width: 2.2em; height: 2.2em; flex: none; } .stop svg { display: block; width: 100%; height: 100%; } .stop circle { fill: none; stroke-width: 34; }
-.body .stop { position: static; } .stop .n { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 500; line-height: 1; } .stop b { display: block; font-weight: 500; } .stop p { margin: 0; } .stop p span { color: var(--quiet); }
+.stop { display: flex; align-items: center; gap: 0.75em; line-height: 1.3; } .stop .dial { position: relative; width: 2.2em; height: 2.2em; flex: none; } .stop svg { display: block; width: 100%; height: 100%; } .stop circle { fill: none; stroke-width: 34; }
+.stop .n { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 500; line-height: 1; } .stop b { display: block; font-weight: 500; } .stop p { margin: 0; } .stop p span { color: var(--quiet); }
 .answers { display: flex; flex-direction: column; gap: 0.75em; }
 .ans { position: relative; padding-left: 1.8em; } 
 .ans .abc { position: absolute; left: 0; top: 0.09em; }
