@@ -3,45 +3,45 @@
   "hash": "482f190847a7",
   "answers": [
     {
-      "id": "TBS-BAR-00029.tbs-concept.v1",
+      "id": "TBS-BAR-00029.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Consolidated statements show the parent and subsidiary as one company, so dealings between them disappear.\n\n- **Intercompany items.** Eliminate sales, loans, interest and dividends between the two in full, whatever the ownership percentage.\n- **Unrealized profit.** Remove profit still in ending inventory. Add back profit from beginning inventory once the goods are sold.\n- **Acquisition adjustments.** Fair value step-ups are depreciated in consolidation.\n- **Noncontrolling interest.** Its share of income reflects step-up depreciation and the subsidiary's own (upstream) inventory profits, not the parent's. Its dividends are financing outflows.\n\nMercer Valley's sales run both ways, so note who sold each batch. See [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#noncontrolling-interest).",
+      "text": "Consolidated statements present a parent and its subsidiary as if they were one company. One company cannot sell to itself, lend to itself, or earn a profit by moving goods from one of its warehouses to another. So the two sets of numbers are added together, and then everything that happened only inside the group is taken out.\n\n- **Intercompany sales, interest, and dividends.** They are eliminated in full, whatever percentage the parent owns. The group either dealt with an outsider or it did not.\n- **Profit still in inventory.** When one company marks up goods and the other still holds them, the markup has not been earned from an outsider. It comes out of ending inventory and raises cost of goods sold. When those goods are sold in the next year, the same profit is earned and lowers cost of goods sold.\n- **Fair value differences.** Without pushdown accounting, the subsidiary's own books keep the old carrying amounts. The extra depreciation on an asset that was worth more at acquisition is recorded only in consolidation, every year.\n- **The outside owners' share.** The noncontrolling interest takes its percentage of the subsidiary's income after the adjustments that belong to the subsidiary. An inventory profit belongs to the company that made the sale.\n- **The outside owners' balance.** The noncontrolling interest is part of equity. It grows with its share of income and falls with the dividends paid to it.\n\nFor Mercer Valley, the sales run in both directions, so write down the seller, the margin, and the goods still on hand for each. Then ask whose income each adjustment changes. For the cash flow question, follow the money: did it leave the group, and who received it? See [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#noncontrolling-interest) and, for profit in inventory, [Intercompany Inventory Transactions](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-inventory-transactions).",
       "followups": [
-        "How do upstream and downstream sales differ?",
-        "Why are intercompany sales eliminated in full?",
-        "Why is the parent's dividend income removed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00029.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Sales (B2).** Add both companies and remove both directions of intercompany sales: $9,000,000 + $4,000,000 - $800,000 - $500,000 = $11,700,000.\n2. **Cost of goods sold (B3).** Combined cost less $1,300,000 of intercompany sales is $6,700,000. Profit still in ending inventory is $200,000 × 30% = $60,000 on Tolland's sales and $100,000 × 20% = $20,000 on Mercer Valley's. Profit in beginning inventory is $150,000 × 30% = $45,000, which is earned this year when the goods are sold. So $6,700,000 + $60,000 + $20,000 - $45,000 = $6,735,000.\n3. **Inventory (B4).** Remove the unrealized profit from the combined balances: $1,300,000 + $700,000 - $60,000 - $20,000 = $1,920,000.\n4. **Consolidated net income (B5).** Operating expenses include step-up depreciation of $400,000 ÷ 8 = $50,000, so they are $2,100,000 + $700,000 + $50,000 = $2,850,000. The dividend income and the loan interest are intercompany, so they drop out. That leaves $11,700,000 - $6,735,000 - $2,850,000 = $2,115,000.\n5. **Noncontrolling share (B6).** Adjust Tolland's income for the step-up depreciation and the profit on its own sales: $670,000 - $50,000 - $60,000 + $45,000 = $605,000. The 20% share is $121,000.\n6. **Mercer Valley's share (B7).** The parent's share is whatever is left after taking the noncontrolling share out of consolidated income: $2,115,000 - $121,000 = $1,994,000.\n7. **Noncontrolling interest (B8).** Add its income share and subtract its 20% of the $200,000 dividends: $1,640,000 + $121,000 - $40,000 = $1,721,000.\n8. **Dividends to outsiders (second table, B2).** Report a financing outflow, because the noncontrolling shareholders are owners of consolidated equity.",
-      "followups": [
-        "Why does the downstream profit skip the noncontrolling interest?",
-        "How is beginning inventory profit realized?",
-        "How would an impairment of goodwill change consolidated income?"
+        "Can losses push the noncontrolling interest below zero?",
+        "When does a majority owner not consolidate?",
+        "What happens when the parent buys out the outside owners?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00029.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Separate Financial Statements.** Start your consolidated sales, cost, expense and inventory amounts from these. Decide what happens to the dividend income and the intercompany interest.\n\n**Intercompany Schedule.** Item 1 gives the ownership share and equipment step-up. Item 2 starts the noncontrolling interest balance. Items 3 and 4 give the sales, margins and inventory held, so note which company is the seller in each. Item 5 is the intercompany loan, and item 6 gives the dividends for the balance and cash flow tasks. The share price and the acquisition-date noncontrolling interest value are not needed for your amounts.",
+      "id": "TBS-BAR-00029.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Sales (first table, B2).** Add both companies from the Separate Financial Statements, then remove both directions of intercompany sales in the schedule: $9,000,000 + $4,000,000 - $800,000 - $500,000 = **$11,700,000**. Owning 80% makes no difference, because a sale inside the group is no sale at all.\n2. **Cost of goods sold (B3).** Remove the same $1,300,000: $5,400,000 + $2,600,000 - $1,300,000 = $6,700,000. Then correct for profit in inventory:\n   - Ending inventory bought from Tolland: $200,000 × 30% = $60,000, not yet earned.\n   - Ending inventory bought from Mercer Valley: $100,000 × 20% = $20,000, not yet earned.\n   - Beginning inventory bought from Tolland: $150,000 × 30% = $45,000, earned this year when the goods were sold.\n\n   Unearned profit raises the cost and earned profit lowers it: $6,700,000 + $60,000 + $20,000 - $45,000 = **$6,735,000**.\n3. **Inventory (B4).** Carry the goods at their cost to the group: $1,300,000 + $700,000 - $60,000 - $20,000 = **$1,920,000**.\n4. **Consolidated net income (B5).** Tolland's equipment was worth $400,000 more than its carrying amount, with 8 years left, so consolidation adds $400,000 ÷ 8 = $50,000 of depreciation. Operating expenses are $2,100,000 + $700,000 + $50,000 = $2,850,000. The $160,000 dividend and the $30,000 of loan interest are internal and drop out. Net income is $11,700,000 - $6,735,000 - $2,850,000 = **$2,115,000**.\n5. **Noncontrolling share of income (B6).** Adjust Tolland's income for the extra depreciation and for the profit on Tolland's own sales: $670,000 - $50,000 - $60,000 + $45,000 = $605,000. The outside owners get 20% × $605,000 = **$121,000**. The $20,000 stays out, because Mercer Valley made that sale. Using the unadjusted $670,000 would give $134,000.\n6. **Mercer Valley's share (B7).** The rest belongs to the parent: $2,115,000 - $121,000 = **$1,994,000**.\n7. **Noncontrolling interest at year-end (B8).** Start with the January 1 balance, add the share of income, and subtract the share of dividends, 20% × $200,000 = $40,000: $1,640,000 + $121,000 - $40,000 = **$1,721,000**. The $1,500,000 is its value two years earlier.\n8. **Dividends to the outside owners (second table, B2).** Choose **Financing activities outflow**. The outside shareholders are owners of part of the group's equity, so this is a distribution to owners. Only the $160,000 paid to Mercer Valley stays inside the group and is eliminated.",
       "followups": [
-        "How is unrealized profit in inventory measured?",
-        "How is noncontrolling interest presented in the balance sheet?",
-        "What happens to intercompany loans in consolidation?"
+        "What if Mercer Valley sold 10% of Tolland's shares?",
+        "What if Tolland had reported a loss?",
+        "What if Tolland issued new shares to outside investors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00029.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Separate Financial Statements.** These are the starting amounts for every line you combine.\n\n- **Sales, cost of goods sold, and operating expenses.** Add the two columns first, and adjust afterward. That way each elimination is easy to trace.\n- **Dividend income.** Look at who paid it, and ask whether the group as a whole earned anything.\n- **Interest on the loan.** One company reports income and the other an equal expense.\n- **Net income.** Tolland's figure is the start of the outside owners' share, not the end.\n- **Inventory.** The balances include goods at the seller's price, so they need the information in the other exhibit.\n- **The last sentence.** Without pushdown accounting, Tolland's expenses are based on its old carrying amounts.\n\n**Intercompany Schedule.** Each item feeds a different adjustment.\n\n- **Item 1.** Take the ownership percentage, the equipment difference, and its remaining life. The fair value of the noncontrolling interest is from the acquisition date, so compare its date with the balance you need. Goodwill is not impaired, so it changes no answer.\n- **Item 2.** This is the opening balance for the last row of the first table.\n- **Items 3 and 4.** For each, note the seller, the margin on the selling price, the year's sales, and the goods still on hand at the start and at the end. Item 4 says \"Since January, Year 3\", so ask whether there was any opening inventory from those sales. The seller decides whose income an unearned profit reduces.\n- **Item 5.** The loan is between the two companies. Check it against the interest line in the income statements.\n- **Item 6.** Split the dividends between the parent and the outside owners. One part matters for the balance and for the cash flow question.\n- **The share price.** Nothing here is measured at Mercer Valley's market price, so it changes no answer.",
+      "followups": [
+        "What if the outside owners had to approve Tolland's budget?",
+        "How is a redeemable noncontrolling interest presented?",
+        "How would a foreign subsidiary be brought into these statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00029.tbs-concept": 1,
-    "TBS-BAR-00029.tbs-steps": 2,
-    "TBS-BAR-00029.tbs-exhibits": 1
+    "TBS-BAR-00029.tbs-concept": 2,
+    "TBS-BAR-00029.tbs-steps": 3,
+    "TBS-BAR-00029.tbs-exhibits": 2
   }
 }
