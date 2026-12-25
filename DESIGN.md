@@ -44,7 +44,7 @@ Light mode is the page on white; dark mode is the page on `#1b1b1d`. Outside the
 | Body text | `#1c1e21` | `#f0f0f0` | Infima's default in light mode; `--ifm-color-content` in dark mode |
 | Links (green) | `#008940` | `#30c162` | `--ifm-color-primary` |
 | Links on a tinted fill | `#007b3a` | `#30c162` | `--cpab-link-on-fill` |
-| Hairline (1px: the Ask AI panel's edge beside the exam, the slid-out sidebar, the home page's popups) | `#ebedf0` | `#2c2d30` | `--cpab-hairline` |
+| Hairline (1px: the slid-out sidebar, the home page's popups) | `#ebedf0` | `#2c2d30` | `--cpab-hairline` |
 | Highlight (lemon) | `#fef925` | `#f1eb00` | `--cpab-highlight` |
 | Text on a highlight | `#1c1e21` | `#1c1e21` | `--cpab-highlight-text` |
 

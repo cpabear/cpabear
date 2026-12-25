@@ -36,28 +36,13 @@
 }
 
 /* Beside the exam, which is light in both modes, the panel keeps the reader's
-   mode, and only here has a line along its edge. */
+   mode. */
 .aside[data-exam] {
   color-scheme: light;
 }
 
 [data-theme="dark"] .aside[data-exam] {
   color-scheme: dark;
-}
-
-.aside[data-exam]::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  width: 1px;
-  background: var(--cpab-hairline);
-}
-
-.aside[data-exam][data-side="left"]::before {
-  right: 0;
-  left: auto;
 }
 
 /* The handle along the panel's inner edge that drags it wider or narrower
