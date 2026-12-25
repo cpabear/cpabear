@@ -38,7 +38,7 @@ Once the script and its screens are done, voice it. Leave out `--draft`:
 .venv/bin/python videos/narrate.py videos/far/2-7-the-indirect-method
 ```
 
-This voices each scene, then builds the video. A video takes about half a minute and 1,700 credits. Before it asks for anything, it checks that the account has enough credits for every scene it has to voice, at the model's listed rate (about twice what has been charged so far), and stops if not. It keeps the scenes it has voiced (in `~/.cache/cpabear-videos/voiced`), so a second run pays only for scenes whose words have changed: finish the words first. Then listen to it all once, since no check hears a word read wrong. After a change to the screens alone, build it again without the voice:
+This voices each scene, then builds the video. A video takes about half a minute and 1,700 credits. Before it asks for anything, it checks that the account has enough credits for every scene it has to voice, at the model's listed rate (about twice what has been charged so far), and stops if not. It keeps the scenes it has voiced (in `~/.cache/cpabear-videos/voiced`), so a second run pays only for scenes whose words have changed: finish the words first. With `--draft` it asks for no voice at all: it guesses the times, and the video can be built and rendered silent, with its captions in `videos/build/<video>/captions.srt`, until there are credits to voice it. Then listen to it all once, since no check hears a word read wrong. After a change to the screens alone, build it again without the voice:
 
 ```bash
 node videos/build.mjs videos/far/2-7-the-indirect-method --sheet
