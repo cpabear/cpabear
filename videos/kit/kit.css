@@ -120,9 +120,9 @@ mark > span { position: relative; }
 .bucket { position: relative; display: flex; flex-direction: column; gap: 0.8em; }
 .bucket b { font-weight: 600; } .bucket .sub { display: block; }
 .blocks { display: flex; gap: 8px; }
-.blocks > div { position: relative; flex: 1; height: 1.8em; border-radius: 8px; background: var(--track); overflow: hidden; }
+.blocks > div { position: relative; flex: 1; height: 1.8em; overflow: hidden; }
 .blocks > div i { position: absolute; inset: 0; transform-origin: left center; }
-.blabels { display: flex; justify-content: space-between; margin-top: 0.4em; }
+.blabels { display: flex; justify-content: space-between; margin-top: 0.65em; }
 
 /* Tables, journals, T-accounts, statements */
 /* Rules sit on the cells: a collapsed table paints them itself, so they would not fade with their row. */
@@ -211,12 +211,13 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .stem .c { text-align: center; } .stem .l { text-align: left; }
 .choices { display: flex; flex-direction: column; gap: 0.9em; } .choices > div { display: flex; gap: 0.6em; align-items: flex-start; } .choices i { flex: none; width: 1.1em; height: 1.1em; margin-top: 0.16em; border: 3px solid #8d949e; border-radius: 50%; }
 .qright { position: relative; }
-.stop { position: absolute; left: 0; bottom: 0; height: 150px; display: flex; align-items: center; gap: 32px; } .stop .dial { position: relative; width: 150px; height: 150px; flex: none; } .stop svg { width: 150px; height: 150px; transform: rotate(-90deg); } .stop circle { fill: none; stroke-width: 13; }
-.body .stop { position: static; } .stop .n { position: absolute; inset: 0; display: grid; place-items: center; font-size: 60px; font-weight: 600; letter-spacing: -0.022em; } .stop b { display: block; } .stop p span { color: var(--quiet); }
+/* The ring is as tall as the two lines beside it */
+.stop { position: absolute; left: 0; bottom: 0; display: flex; align-items: center; gap: 0.75em; line-height: 1.3; } .stop .dial { position: relative; width: 2.2em; height: 2.2em; flex: none; } .stop svg { display: block; width: 100%; height: 100%; } .stop circle { fill: none; stroke-width: 34; }
+.body .stop { position: static; } .stop .n { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 500; line-height: 1; } .stop b { display: block; font-weight: 500; } .stop p { margin: 0; } .stop p span { color: var(--quiet); }
 .answers { display: flex; flex-direction: column; gap: 0.75em; }
 .ans { position: relative; padding-left: 1.95em; } 
 .ans .ring { position: absolute; left: 0.1em; top: 0.15em; width: 1.05em; height: 1.05em; border: 3px solid #8d949e; border-radius: 50%; } .ans .mk { position: absolute; left: 0; top: 0.05em; }
-.ans b { display: block; } .ans .sub { display: block; }
+.ans b { display: block; font-weight: inherit; } .ans .sub { display: block; }
 
 /* A picture of the site or the exam view, with boxes drawn over it */
 .shot { position: relative; align-self: center; border-radius: 10px; overflow: hidden; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); } .shot img { display: block; width: 100%; } .shot .bx { position: absolute; border: 6px solid var(--green); border-radius: 10px; } .shot .bx.fillbx { border: 0; background: rgb(0 171 79 / 18%); }

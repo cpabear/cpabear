@@ -3,6 +3,7 @@ number: 5.2
 title: Capitalized interest
 subtitle: When interest belongs in the asset
 bear: hourglass
+question: MCQ-FAR-01129
 links: Property, Plant, and Equipment: the chapter, practice questions, and simulations
 strip: Average the spending | Apply the rates | Check the cap
 ---
@@ -165,30 +166,27 @@ Here it is on one screen. [r1] Average the spending, [r1b] by weighting each pay
 
 ## Your turn (question)
 
-Now you try one from the book. Grizzly Inc. builds a plant, with three payments, one construction loan, and two other debts. Take the three steps in order. You'll want a calculator. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. You won't need a calculator for this one. Work stops on Bear Co.'s warehouse four times, but the clock on the interest stops only once. Look at how long each break is, and at who decided on it. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly capitalizes $113,800
-[left 56]
-table
-- @s1 $600,000 × 12/12 | $600,000
-- @s2 $900,000 × 8/12 | 600,000
-- @s3 $480,000 × 4/12 | 160,000
-- @s4 (total) Average spending | $1,360,000
-- @s5 $500,000 × 9% | $45,000
-- @s6 $860,000 × 8% | @s6b 68,800
-- @s7 (double) Capitalized interest | $113,800
-[right]
+# Who stopped the work, and for how long?
+table The break | How long | Who or what stopped it | The interest
+- @a1 Wiring plans | 3 weeks | The city | @a2 Keeps going in
+- @b1 Wet concrete | 2 weeks | The building work itself | @b2 Keeps going in
+- @c1 A holiday | 1 week | The calendar | @c2 Keeps going in
+- @d1 Steel prices | 4 months | @d2 Bear's own choice | @d3 **Stops**
+--- @ans
+# Bear's own four-month halt
 answers
-- @ok $113,800
-- @w1 $118,100 ;; Uses a simple average, 8.5%
-- @w2 $122,400 ;; Uses 9% on all of it
-- @w3 $163,400 ;; Skips the averaging
+- @x1 A three-week halt... ;; An outside delay
+- @x2 A two-week wait... ;; Part of building it
+- @x3 A one-week stop... ;; Too short to matter
+- @ok Bear halting all work... ;; Bear put the project on hold
 ```
 
-Step one. [s1] The first payment was out all year, so it's $600,000. [s2] The $900,000 on May 1 was out for eight months, and that's $600,000 too. [s3] And the $480,000 on September 1 was out for four months, so it's $160,000. [s4] The average is $1,360,000. Step two. [s5] The construction loan covers the first $500,000, at 9%. That's $45,000. [s6] The other $860,000 gets the average rate on the other debt. That's $240,000 of interest on $3 million, or 8%, [s6b] so it's $68,800. [s7] Together, [ok] $113,800. And step three: Grizzly's actual interest was $285,000, so the cap doesn't matter. Now the wrong answers. [w1] $118,100 uses 8.5%, the simple average of 7 and 10. [w2] $122,400 puts the construction rate on everything. [w3] And $163,400 charges interest on all the spending, as if every dollar was paid on January 1.
+Take the four breaks in order. [a1] A city inspector stops the work for three weeks. That comes from outside, and Bear can't do anything about it. [a2] So the interest keeps going into the warehouse. [b1] Then the concrete has to dry for two weeks. Nobody's working, but you can't put up a frame until it's hard. [b2] That's part of building a warehouse, so nothing changes. [c1] The holiday is one week, [c2] and a short break doesn't count. [d1] The last one is four months, [d2] and nobody made Bear do it. It decided to wait for cheaper steel. [d3] So the clock stops, and those four months of interest are an expense. It starts again when the work does. [ans] Here are the choices again. [x1] The inspector is an outside delay. [x2] The concrete is part of the job. [x3] The holiday is too short to matter. [ok] And the long wait for steel is the one that Bear chose for itself. Waiting might even be a smart move. But while the project's on hold, nothing is getting the warehouse ready.
 
 ## Where to go next (outro)
 

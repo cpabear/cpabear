@@ -4,6 +4,7 @@ title: Partnerships 1: // formation and dividing income
 subtitle: Who put in what, and who gets what
 bear: dancing
 links: Partnership Accounting: the chapter, practice questions, and a simulation
+question: MCQ-FAR-00485
 ---
 
 ## Who gets more? (hook)
@@ -201,28 +202,29 @@ Here's the whole thing. [r1] When a partner puts something in, [r1b] record its 
 
 ## Your turn (question)
 
-Now you try one from the book. Bear and Polar have an agreement a lot like the one you just saw. Set up a schedule, take it one layer at a time, and watch out for a number that you don't need. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Grizzly and Panda are starting another partnership, and this time, Grizzly puts in the property. Look at what comes along with it, and at which of the numbers belong to Grizzly. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar's share: $19,600
+# Grizzly's capital is $160,000
 [left 56]
-table Layer | Bear | Polar
-- @s Salary | $30,000 | $20,000
-- @i Interest | 10,000 | 6,000
-- @r The rest, 60:40 | (9,600) | (6,400)
-- @ok (total) Share | $30,400 | $19,600
-eq @m $50,000 - $66,000 = ($16,000)
+stack max=250 The land, at its fair value of $250,000
+- @debt gray 90 $90,000 ;; Mortgage
+- @net green 160 $160,000 ;; Grizzly's capital
+table fit
+- @fv Land | $250,000
+- @debt Mortgage | (90,000)
+- (double) @net Grizzly's capital | $160,000
 [right]
 answers
-- @ok $19,600
-- @w1 $20,000 ;; 40% of all the income
-- @w2 $25,000 ;; An equal split
-- @w3 $26,000 ;; Leaves out the shortfall
+- @w1 $50,000 ;; Uses the old cost of the land
+- @w2 $140,000 ;; Is only the old cost
+- @net $160,000
+- @w3 $250,000 ;; Leaves out the mortgage
 ```
 
-Start at the top. [s] Salaries are $30,000 for Bear, and $20,000 for Polar. [i] Interest is 10% of their beginning capital, so that's $10,000 and $6,000. Together, the allowances come to $66,000. [m] But the partnership earned only $50,000, so there's a shortfall of $16,000. [r] Polar's share of that is 40%, or $6,400. [ok] $20,000, plus $6,000, minus $6,400, is $19,600. And the withdrawals? You don't need them. They come out of capital, not out of income. Now the wrong answers. [w1] $20,000 is just 40% of the income, with no allowances at all. [w2] $25,000 is an equal split, and that's only for an agreement that says nothing. [w3] And $26,000 is Polar's salary and interest. It stops one layer too soon.
+It works like the building you saw. [fv] Record the land at its fair value today, $250,000. The $140,000 that Grizzly paid for it years ago doesn't matter. [debt] The partnership takes over the $90,000 mortgage, so that part isn't Grizzly's contribution. [net] The rest is, and it's $160,000. You don't need Panda's cash and inventory, because they go into Panda's capital. Now the wrong answers. [w1] $50,000 takes off the mortgage, but it starts from the old cost. [w2] $140,000 is just the old cost, with nothing taken off. [w3] And $250,000 has the right value for the land, but it forgets that the partnership now owes the $90,000.
 
 ## Where to go next (outro)
 

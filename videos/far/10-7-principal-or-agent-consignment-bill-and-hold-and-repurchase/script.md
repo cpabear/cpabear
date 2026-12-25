@@ -4,6 +4,7 @@ title: Principal or agent, // consignment, bill-and-hold, // and repurchase
 subtitle: Do not ask where the goods are. Ask who controls them
 bear: scale
 links: Revenue Recognition: the chapter, practice questions, and simulations
+question: MCQ-FAR-01274
 ---
 
 ## Thirty bikes on December 31 (hook)
@@ -116,26 +117,27 @@ Here it is on one screen. [c1] If you're selling for someone else, [c1b] your re
 
 ## Your turn (question)
 
-Now you try one from the book. Cub Entertainment sells tickets, and it does it in two different ways. Take them one at a time, and ask who controls the tickets. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Panda Industries sells equipment online, and a supplier ships some of it straight to the customer. Look for the fact that shows Panda is in control. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Cub: $275,000
-[left 56]
-table | Role | Revenue
-- @a1 Listed tickets ;; @a1b 15% commission | @a1c Agent | @a1d $75,000
-- @a2 Concert tickets ;; @a2b No returns | @a2c Principal | @a2d 200,000
-- (double) @ok Total | | $275,000
+# Setting the price is a sign of control
+[left 48]
+table fit What a company does | Shows control?
+- @s1 Has to deliver | Yes
+- @s2 Loses if it does not sell | Yes
+- (hl@s3) @s3 Sets the price | Yes
+- @s4 Collects the cash | No
 [right]
 answers
-- @w1 $125,000 ;; Both of them net
-- @ok $275,000
-- @w2 $550,000 ;; The two are switched
-- @w3 $700,000 ;; Both of them in full
+- @s3 Panda alone sets the prices ...
+- @w1 Panda collects the full price ... ;; An agent can do that, too
+- @w2 Panda receives a fixed 12% ... ;; That is a commission
+- @w3 The supplier handles all returns ... ;; Points to the supplier
 ```
 
-[a1] The listed tickets belong to other sellers, and those sellers set the prices. Cub never controls them, [a1c] so it's an agent. [a1b] Its revenue is 15% of $500,000, [a1d] which is $75,000. [a2] The concert tickets are different. Cub bought them, [a2b] it couldn't return them, and it set the prices. [a2c] It's the principal, [a2d] so it reports the full $200,000. [ok] Together, that's $275,000. Now the wrong answers. [w1] $125,000 counts only the $50,000 profit on the concert tickets. Cub should report the full price, and show the $150,000 as a cost. [w2] $550,000 has them switched. [w3] And $700,000 is everything that customers paid, but most of that belongs to the other sellers.
+Panda is the principal if it controls the equipment before the customer does. So go back to the three signs. [s1] Does it have to get the goods to the customer? [s2] Is it stuck with them if they don't sell? [s3] And does it set the price? One of the choices says that Panda alone sets the prices, and that's a sign of control. Now the wrong answers. [s4] [w1] Collecting the full price tells you nothing. An agent often takes the customer's money, and then sends the supplier its share. [w2] A fixed 12% of each sale is a commission, and that's how you pay an agent. [w3] And if the supplier handles the returns and repairs, the supplier is the one who answers to the customer. That makes Panda look like an agent, too.
 
 ## Where to go next (outro)
 

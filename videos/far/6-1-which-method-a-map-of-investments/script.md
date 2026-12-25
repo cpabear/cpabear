@@ -3,6 +3,7 @@ number: 6.1
 title: Which method? // A map of investments
 subtitle: Three questions for any investment
 bear: globe
+question: MCQ-FAR-00281
 links: Investments: the chapter, practice questions, and simulations
 ---
 
@@ -141,26 +142,27 @@ Here's the whole map, from the top. [top] Did the company elect the fair value o
 
 ## Your turn (question)
 
-Now you try one from the book. Bear Co. buys some bonds, makes an election, and has second thoughts a year later. Watch out, because some of the facts don't change the answer. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Bear Co. has four investments, and only one of them can be reported at amortized cost. The question takes care of the fair value option for you, so use the rest of the map. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# The election comes first
-[left 46]
-table The fact | Matters?
-- @f1 It elected the fair value option | @f1y **Yes**
-- @f2 It intends to hold the bonds | @f2n No
-- @f3 The board votes to change | @f3n No
-[right]
+# Put each one on the map
+table Investment | What is it? | The plan | Method
+- @a1 Treasury notes | Debt | @a2 Hold to maturity | @a3 **Amortized cost**
+- @b1 Listed stock | Equity | @b2 Doesn't matter | @b3 Fair value
+- @c1 Corporate bonds | Debt | @c2 May sell for cash | @c3 Fair value
+- @d1 Municipal bonds | Debt | @d2 Short-term profit | @d3 Fair value
+--- @ans
+# Bear: the Treasury notes
 answers
-- @x1 Amortized cost, because Bear intends... ;; Held to maturity, without the election
-- @x2 Amortized cost, because Bear's board... ;; The election cannot be reversed
-- @x3 Fair value, with the change in fair value in other... ;; Available for sale
-- @ok Fair value, with the change in fair value in net income
+- @ok Treasury notes... ;; It has the intent and the ability
+- @x1 Listed common stock... ;; Stock is never held to maturity
+- @x2 Corporate bonds... ;; Available for sale
+- @x3 Municipal bonds... ;; Trading
 ```
 
-Look for the election first. [f1] Bear made one [f1y] when it bought the bonds, so they're at fair value from the first day. [f2] It also intends to hold them until they mature. [f2n] That would matter for held to maturity, but not after the election. [f3] And in Year 2, the board votes for amortized cost. [f3n] That changes nothing, because the election can't be reversed. [ok] So the bonds stay at fair value, and the change goes in net income. Now the wrong answers. [x1] Amortized cost because of Bear's intent is the held-to-maturity answer. It skips the election. [x2] Amortized cost because of the vote lets Bear undo the election, and it can't. [x3] And fair value through OCI is the available-for-sale answer. Under the election, the change goes in net income.
+There's only one spot on the map with amortized cost, and that's held to maturity. So take the four investments, one at a time. [a1] Treasury notes are debt. [a2] Bear intends to hold them until they mature, and it's able to. [a3] That's both halves of held to maturity, so they're at amortized cost. [b1] The common stock is equity, [b2] so the plan doesn't matter. [b3] It's at fair value, in net income. [c1] The corporate bonds are debt, [c2] but Bear would sell them if it needed the cash. [c3] So they're at fair value. [d1] And the municipal bonds are debt, too, [d2] but Bear wants a quick profit. [d3] Fair value again. [ans] [ok] So the answer is the Treasury notes. Now the wrong answers. [x1] Ten years sounds like a long time to hold a stock, but stock has no maturity date. So it can't be held to maturity. [x2] The corporate bonds are available for sale, because Bear might need to sell them. [x3] And the municipal bonds are trading securities. Did you notice that three of the four were debt? What it is only gets you halfway. Then you need the plan.
 
 ## Where to go next (outro)
 

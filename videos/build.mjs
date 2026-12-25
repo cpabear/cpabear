@@ -210,6 +210,8 @@ const BODY = { green: "#d3ffd9", gray: "#d5d9de", dark: "#c3c8ce" };
 /** A period on a timeline is a column on its side: the line is where it begins, and the fill fades to PALE, never to nothing, so its end shows. */
 const PALE = { green: "#ecffef", gray: "#eff1f3", dark: "#e4e7eb" };
 const band = (color) => `linear-gradient(${EDGE[color]}, ${EDGE[color]}) left / ${EDGE.size}px 100% no-repeat, linear-gradient(to right, ${BODY[color]}, ${PALE[color]})`;
+/** A block for one month (or day, or year) is a short column. One not reached yet is paler. */
+const block = (color) => `linear-gradient(${EDGE[color] ?? "#a7adb5"}, ${EDGE[color] ?? "#a7adb5"}) top / 100% ${EDGE.size - 1}px no-repeat, linear-gradient(to bottom, ${BODY[color] ?? "#e4e7eb"}, ${color === "track" ? "#f8f9fa" : PALE[color]})`;
 const column = (color, down = false) => `linear-gradient(${EDGE[color]}, ${EDGE[color]}) ${down ? "bottom" : "top"} / 100% ${EDGE.size}px no-repeat, linear-gradient(to ${down ? "top" : "bottom"}, ${BODY[color]}, #ffffff)`;
 
 const BLOCKS = {
@@ -282,7 +284,7 @@ const BLOCKS = {
     const [count, labels] = rest.split(/\s*;;\s*/);
     const fills = [];
     for (const item of items) for (let i = 0; i < Number(item.rest); i++) fills.push([item.color ?? "green", (item.time ?? t + 0.6) + i * Number(o.pace ?? 0.12)]);
-    return `<div${fx(t)}><div class="blocks">${Array.from({ length: Number(count) }, (_, i) => `<div>${fills[i] ? `<i class="c-${fills[i][0]}"${fx(fills[i][1], "grow", 0.3)}></i>` : ""}</div>`).join("")}</div>${labels ? `<div class="blabels sub">${cells(labels).map((l) => `<span>${inline(l)}</span>`).join("")}</div>` : ""}</div>`;
+    return `<div${fx(t)}><div class="blocks">${Array.from({ length: Number(count) }, (_, i) => `<div style="background:${block("track")}">${fills[i] ? `<i style="background:${block(fills[i][0])}"${fx(fills[i][1], "grow", 0.3)}></i>` : ""}</div>`).join("")}</div>${labels ? `<div class="blabels sub">${cells(labels).map((l) => `<span>${inline(l)}</span>`).join("")}</div>` : ""}</div>`;
   },
   table: (args, items, t) => table(args, items, t),
   statement: (args, items, t) => table(args, items, t, "st"),
@@ -505,8 +507,11 @@ const BLOCKS = {
       const m = /^(-?[\d.]+)\s*(\^)?\s*(.*)$/.exec(item.rest);
       if (!m) return fail(`${scene.id}: a timeline event should start with its position: ${item.rest}`);
       const [oo, body] = options(m[3]);
-      const w = Number(oo.w ?? own[m[2] ? "up" : "down"]);
       const x = at(+m[1]);
+      let w = Number(oo.w ?? own[m[2] ? "up" : "down"]);
+      // Near an end, a label that fits between its tick and the edge still sits under its tick.
+      const half = Math.min(x, width - x);
+      if (half < w / 2 && Math.max(...body.split(/\s*;;\s*/).map(wideOf)) / 2 + 6 <= half) w = 2 * half;
       const left = Math.min(Math.max(x - w / 2, 0), width - w);
       const align = left === 0 && x < w / 2 - 20 ? "left" : left === width - w && x > left + w / 2 + 20 ? "right" : "center";
       html += `<div class="tick" style="left:${px(x - 2.5)};top:${axis - 13}px;height:31px"${fx(times[n], "fade")}></div>`;
@@ -580,7 +585,7 @@ const BLOCKS = {
     return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${drawn.replace(/data-at="(\w+)([+-][\d.]+)?"/g, (_, cue, off) => `data-t="${seconds(cue, off).toFixed(3)}"`)}</svg>`;
   },
   /** The countdown, for a problem in the video's own words: the facts beside it, and [stop] and [pause 8] in the narration. */
-  countdown: () => countdown(),
+  countdown: (args) => countdown(args),
   answers: (args, items, t) => {
     const q = question();
     const long = q.choices.some((c) => c.plain.length > 34);
@@ -717,10 +722,12 @@ const board = (lines, start, end, last) => {
 };
 
 /** The dial that counts down while the viewer works: from [stop], through [pause 8]. */
-function countdown() {
+function countdown(then) {
   const c = CUES.scenes[scene.id], stopAt = seconds("stop"), pause = c.pause ?? stopAt, count = Math.round(c.pauseLength ?? 8);
   const digits = Array.from({ length: count }, (_, i) => `<div class="n" data-fx="set" data-t="${(i ? pause + i : stopAt + 0.4).toFixed(3)}" data-out="${(pause + i + 0.99).toFixed(3)}" data-outd="0.01">${count - i}</div>`).join("");
-  return `<div class="stop"><div class="dial"${fx(stopAt + 0.2, "fade")}><svg viewBox="0 0 250 250"><circle cx="125" cy="125" r="112" stroke="#ebedf0" /><circle cx="125" cy="125" r="112" stroke="#00ab4f" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000"${fx(pause, "undraw", count)} /></svg>${digits}</div><p${fx(stopAt)}><b>Stop the video</b><span>Work it out</span></p></div>`;
+  // A watch's ticks, five a second: the marks of a mask, with a gray ring under it and a green one that runs out.
+  const ticks = Array.from({ length: 40 }, (_, i) => `<path d="M125 6V38" transform="rotate(${(i + 0.5) * 9} 125 125)" />`).join(""), ring = (color, rest = "") => `<circle cx="125" cy="125" r="103" stroke="${color}" transform="rotate(-90 125 125)"${rest} />`;
+  return `<div class="stop"><div class="dial"${fx(stopAt + 0.2, "fade")}><svg viewBox="0 0 250 250"><mask id="ticks-${scene.id}" maskUnits="userSpaceOnUse" x="0" y="0" width="250" height="250"><g stroke="#fff" stroke-width="7">${ticks}</g></mask><g mask="url(#ticks-${scene.id})">${ring("#dadde1")}${ring("#00ab4f", ` pathLength="1000" style="stroke-dasharray:1000 1000"${fx(pause, "undraw", count)}`)}</g></svg>${digits}</div><p${fx(stopAt)}><b>Stop the video</b><span>${inline(then || "Work it out")}</span></p></div>`;
 }
 
 const sectionsHTML = [];

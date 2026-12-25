@@ -4,6 +4,7 @@ title: Accounting changes: // prospective or retrospective?
 subtitle: Which years change, and by how much
 bear: hourglass
 links: Accounting Changes and Error Corrections: the chapter, practice questions, and simulations
+question: MCQ-FAR-00614
 ---
 
 ## Two changes on the same day (hook)
@@ -166,30 +167,27 @@ Here it is on one screen. [r1] A change in estimate [r1b] goes forward: what's l
 
 ## Your turn (question)
 
-Now you try one from the book. Bear Co. switches a piece of equipment from double-declining balance to straight-line, two years in. Watch for a number that you don't need. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Bear Co. makes four changes in the same year. Say forward or back for each of them, and see which one is left. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Bear Co.: $18,750
-[left 52]
-table
-- @t1 Cost | $250,000
-- @t2 Year 1, at 20% | (50,000)
-- @t3 Year 2, 20% of $200,000 | (40,000)
-- @t4 (total) Book value | $160,000
-- @t5 Salvage value | (10,000)
-- @t6 (total) Left to depreciate | $150,000
-- @t7 Years left | ÷ 8
+# The equity method starts from that day on
+[left 48]
+table fit What Bear did | Direction
+- @t1 New inventory method | Back
+- @t2 Consolidated statements | Back
+- @t3 Fixed an old error | Back
+- (hl@t4) @t4 Raised its stake to 25% | **Forward**
 [right]
 answers
-- @ok $18,750 ;; $150,000 over the 8 years left
-- @x1 $20,000 ;; Forgets the salvage value
-- @x2 $24,000 ;; Straight-line since day one
-- @x3 $32,000 ;; Keeps the old 20% rate
+- @x1 Switching from FIFO ... ;; A change in principle
+- @x2 Presenting consolidated ... ;; A change in reporting entity
+- @x3 Correcting depreciation ... ;; An error, so restate
+- @ok Adopting the equity method ...
 ```
 
-It's a depreciation method, so it goes forward. First, find the book value. [t1] The equipment cost $250,000. [t2] Double the straight-line rate is 20%, so Year 1 is $50,000. [t3] Year 2 is 20% of the $200,000 that's left, or $40,000. [t4] That leaves $160,000. [t5] Double-declining balance ignored the salvage value along the way, but straight-line doesn't, so take out $10,000. [t6] That's $150,000 to go, [t7] over the 8 years that are left. [ok] The answer is $18,750. [x1] $20,000 forgets the salvage value. [x2] $24,000 is straight-line from the day Bear bought it. That's going back, and this change goes forward. [x3] And $32,000 keeps the old rate, as if nothing had changed. The $170,000 fair value? Depreciation never uses it.
+Take them one at a time. [t1] [x1] FIFO to weighted average is a change in principle. It isn't a change to LIFO, so it goes back. [t2] [x2] Consolidated statements in place of individual ones? That's a change in reporting entity, and it goes back, too. [t3] [x3] Leaving out depreciation was an error. The Year 1 statements were wrong, so Bear has to restate them. [t4] And then there's the stake that grew to 25%. Bear is still the same reporting entity, and nothing it reported before was wrong. [ok] So it uses the equity method from the day it qualifies, and nothing earlier changes.
 
 ## Where to go next (outro)
 

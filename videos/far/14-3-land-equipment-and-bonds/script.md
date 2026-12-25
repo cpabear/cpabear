@@ -4,6 +4,7 @@ title: Consolidation 3: // land, equipment, and bonds
 subtitle: What the books say, against what would be there with no sale
 bear: camera
 links: Consolidated Financial Statements: the chapter, practice questions, and simulations
+question: MCQ-FAR-00642
 ---
 
 ## One machine, two answers (hook)
@@ -127,28 +128,29 @@ Here it is on one screen. [r1] Land goes [r1b] back to its first cost. [r2] The 
 
 ## Your turn (question)
 
-Now you try one from the book. Bear Co. sold equipment to Polar Co. a year ago, and you want the group's depreciation for Year 2. Start with the gain. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book, about land. Bear Co. sold it to Polar Co., and two years later, Polar sold it to somebody outside the group. You want the group's gain in Year 3. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Depreciation for Year 2: $284,000
-[left 52]
-table Year 2 | Amount
-- @b1 Gain: $120,000 - $90,000 | $30,000
-- @b2 Extra: $30,000 ÷ 5 | $6,000
-- @b3 Bear and Polar together | $290,000
-- @b4 Less the extra | (6,000)
-- @b5 (total)(double) The group | $284,000
+# The group's gain is $50,000
+[left 56]
+table fit
+- @a1 Sold to an outsider | $150,000
+- @a2 First cost | (100,000)
+- (double) @ok The group's gain | $50,000
+stack @w max=50 Where the $50,000 comes from
+- @w gray 30 $30,000 ;; Waiting since Year 1
+- @n green 20 $20,000 ;; Polar's gain
 [right]
 answers
-- @w1 $266,000 ;; Takes out all of it
-- @w2 $278,000 ;; Takes out two years
-- @b5 $284,000
-- @w3 $290,000 ;; Takes out nothing
+- @x1 $20,000 ;; Only Polar's own gain
+- @x2 $30,000 ;; Only what was waiting
+- @x3 $44,000 ;; Only 80% of what waited
+- @ok $50,000
 ```
 
-First, the gain. The equipment's book value was $150,000, less $60,000, so $90,000. [b1] Bear sold it for $120,000, and that's a gain of $30,000. [b2] There are five years left, so the extra depreciation is $6,000 a year. [b3] Now add the two companies. $200,000 and $90,000 is $290,000. [b4] Take out the $6,000, [b5] and the group has $284,000. Now the wrong answers. [w1] $266,000 takes out all $24,000 of Polar's depreciation, as if the group didn't use the equipment. [w2] $278,000 takes out two years of the extra. But this is Year 2's income statement, so it gets Year 2's $6,000. Year 1's is in opening retained earnings. [w3] And $290,000 takes out nothing.
+There's a sale to an outsider, so go back to the first cost. [a1] The land left the group for $150,000. [a2] And the group had paid $100,000 for it, back when Bear bought it. [ok] So the gain is $50,000. You can also build it from two parts. [w] Bear's $30,000 gain has been waiting since Year 1, and now it's earned. [n] Polar's books add $20,000 more. Now the wrong answers. [x1] $20,000 is only the gain in Polar's own books. [x2] $30,000 is only the part that was waiting. [x3] And $44,000 adds Polar's $20,000 to 80% of the $30,000. But when the land leaves the group, the whole gain is earned, so the 80% doesn't matter.
 
 ## Where to go next (outro)
 

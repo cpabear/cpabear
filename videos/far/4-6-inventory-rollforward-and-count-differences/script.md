@@ -3,6 +3,7 @@ number: 4.6
 title: Inventory rollforward // and count differences
 subtitle: The count is short. How much of it is really gone?
 bear: checklist
+question: MCQ-FAR-00935
 ---
 
 ## A count that was too good (hook)
@@ -160,31 +161,27 @@ Here it is on one screen, and the order matters. [r1] Fix the count, [r1b] so it
 
 ## Your turn (question)
 
-Now you try one from the book. Kodiak has a count, a set of records, and one amount to find: the shrinkage. Fix the count, fix the records, and only then subtract. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Kodiak's count doesn't match its records, and there are four reasons. For each one, ask which number is wrong. Is it the count, or is it the books? [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Kodiak Partners: $1,800
-[left 56]
-table tight December 31 | Amount
-- @a1 The count | $180,000
-- @a2 Held for a supplier | (6,000)
-- @a3 Out at a retailer | 9,000
-- @a4 In transit | 4,000
-- @a5 (total) What Kodiak owns | $187,000
-- @b1 The records | $191,300
-- @b2 Return never recorded | (2,500)
-- @b3 (total) What they should say | $188,800
-[right]
+# Is the count wrong, or are the books?
+table What happened | The count | The books
+- @b1 Held for a supplier, and counted | @b2 Take it out | @b2 Right
+- @c1 Out at a retailer, and not counted | @c2 Add it | @c2 Right
+- @d1 FOB shipping point, in transit | @d2 Add it | @d2 Right
+- @a1 FOB destination, in transit | @a2 Right | @a3 **Take it out**
+--- @ans
+# Kodiak: the goods bought FOB destination
 answers
-- @ok $1,800
-- @x1 $4,300 ;; Never fixes the records
-- @x2 $5,800 ;; Misses the goods in transit
-- @x3 $10,800 ;; Misses the goods at the retailer
+- @ok Goods bought FOB destination... ;; Not Kodiak's yet, but the books say so
+- @x1 Goods bought FOB shipping point... ;; Kodiak's, and already recorded
+- @x2 Goods held on consignment... ;; Fix the count, not the ledger
+- @x3 Goods Kodiak placed on consignment... ;; Fix the count, not the ledger
 ```
 
-Fix the count first. [a1] It starts at $180,000. [a2] $6,000 belongs to a supplier, so take it out. [a3] Add the $9,000 that's out at a retailer, [a4] and the $4,000 in transit, because Kodiak bought it FOB shipping point. [a5] Kodiak owns $187,000. Now fix the records. [b1] They say $191,300. [b2] A $2,500 return was never recorded, so take it out. [b3] They should say $188,800. [ok] The difference is $1,800, and that's the shrinkage. Now the wrong answers. [x1] $4,300 fixes the count and forgets the records. It treats the return as if those goods had gone missing. [x2] $5,800 leaves out the goods in transit. [x3] And $10,800 leaves out the goods at the retailer. Every one of those writes off something that isn't missing.
+An entry fixes the books, so look for the item that the books got wrong. Start with the consignments. [b1] These goods belong to a supplier, but the staff counted them. [b2] So the count is wrong, and it comes down. The books never had them. [c1] These goods are Kodiak's, and nobody counted them, because they're at a retailer. [c2] The count is wrong again, and it goes up. [d1] Next, the goods in transit, bought FOB shipping point. They're Kodiak's already, and the invoice is recorded. [d2] So the books are right, and the count has to catch up. [a1] And the last one was bought FOB destination. It's still on the road, so it isn't Kodiak's yet. [a2] The count is right to leave it out. [a3] But Kodiak recorded the invoice on December 31, so the books are too high. [ans] [ok] That's the one that needs an entry. Take it out of inventory, and out of accounts payable. [x1] The other goods in transit are in the books, right where they belong. [x2] The supplier's goods only need to come off the count sheet, [x3] and the goods at the retailer only need to go on it. If you made an entry for any of those, you'd be breaking a ledger that was right.
 
 ## Where to go next (outro)
 

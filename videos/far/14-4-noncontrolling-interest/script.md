@@ -4,6 +4,7 @@ title: Consolidation 4: // noncontrolling interest
 subtitle: How the group's income is split between two sets of owners
 bear: knitting
 links: Consolidated Financial Statements: the chapter, practice questions, and simulations
+question: MCQ-FAR-01324
 ---
 
 ## Where did $3,000 go? (hook)
@@ -141,28 +142,27 @@ Here it is on one screen. [r1] Their share of income [r1b] is their percentage o
 
 ## Your turn (question)
 
-Now you try one from the book. Bear Co. owns 80% of Polar Co., and you want the noncontrolling interest's share of net income. There are more numbers here than you need. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book, and there's nothing to add up this time. Bear Co. controls Polar Co., but it doesn't own all of it. Decide how much of Polar comes in, and then where the other owners go. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# The other owners' share: $35,600
-[left 52]
-table Year 2 | Amount
-- @a1 Polar's net income | $200,000
-- @a2 Write-up: $120,000 ÷ 10 | (12,000)
-- @a3 Upstream profit | (10,000)
-- @a4 (total) Adjusted net income | $178,000
-- @a5 (total)(double) 20% of it | $35,600
+# All of Polar comes in, and the others go in equity
+[left 48]
+stack max=100 Polar's assets
+- @a1 gray 100 100% ;; All in Bear's statements
+stack max=100 Who owns them
+- @b1 gray 70 70% ;; Bear
+- @b2 green 30 30% ;; Others, in equity
 [right]
 answers
-- @w1 $32,600 ;; Takes out downstream, too
-- @a5 $35,600
-- @w2 $37,600 ;; Leaves in the upstream profit
-- @w3 $40,000 ;; Adjusts for nothing
+- @ok All of Polar's assets, with the other shareholders' interest in equity
+- @x1 All of Polar's assets, with the other shareholders' interest as a liability ;; They are owners, not lenders
+- @x2 70% of Polar's assets... ;; Control brings in all of them
+- @x3 Polar as one investment line... ;; Only without control
 ```
 
-Which numbers are part of what Polar earned? [a1] Start with its net income, $200,000. [a2] The building was written up by $120,000, over 10 years. That's $12,000 of depreciation. [a3] Then find the upstream profit. It's in Bear's inventory, on goods bought from Polar. $10,000. [a4] So Polar's adjusted income is $178,000, [a5] and 20% of that is $35,600. Now the wrong answers. [w1] $32,600 also takes out the $15,000 on the goods that Bear sold. That's downstream, so it's all Bear's. [w2] $37,600 forgets the upstream profit. [w3] And $40,000 is 20% of what Polar reported, with no adjustments at all. The $50,000 of dividends? Not needed. Those change the balance, not the share of income.
+Take it in two steps. [a1] Bear controls Polar, so it brings in all of Polar's assets, not 70% of them. It doesn't matter that Polar is a finance company. [b1] Then ask who owns them. Bear owns 70%. [b2] The other 30% is the noncontrolling interest, and it gets its own line in equity. [ok] That's the first choice. Now the wrong answers. [x1] It isn't a liability, because Bear and Polar don't owe these people that money. They're owners. [x2] 70% of the assets is Bear's share, but control brings in everything, and the split comes after that. [x3] And one investment line is the equity method. That's for a company you can influence, but don't control.
 
 ## Where to go next (outro)
 

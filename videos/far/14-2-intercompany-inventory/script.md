@@ -4,6 +4,7 @@ title: Consolidation 2: intercompany inventory
 subtitle: When a sale inside the group turns into real profit
 bear: bicycle
 links: Consolidated Financial Statements: the chapter, practice questions, and simulations
+question: MCQ-FAR-01329
 ---
 
 ## A $40,000 profit (hook)
@@ -142,27 +143,29 @@ Here it is on one screen. [r1] The sale inside the group [r1b] comes out, all of
 
 ## Your turn (question)
 
-Now you try one from the book. Bear Co. sells goods to Polar Co., and Polar still has some of them. You want the group's cost of goods sold. Take the two steps in order. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Polar Co. sells goods to its parent, Bear Co., and Bear still has some of them. You want what those goods cost the group. Check what the 20% is a percentage of, and don't use a number just because it's there. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Cost of goods sold: $865,000
-[left 52]
-table Cost of goods sold |
-- @a1 Bear and Polar together | $1,000,000
-- @a2 The sale between them | (150,000)
-- @a3 Profit on the shelf ;; 30% × $50,000 | 15,000
-- @a4 (total)(double) The group | $865,000
+# The group carries the goods at $72,000
+[left 56]
+stack max=90 What Bear paid Polar: $90,000
+- @c gray 72 $72,000 ;; Cost to the group
+- @p green 18 $18,000 ;; Profit
+table fit
+- @a1 In Bear's books | $90,000
+- @p Profit, at 20% | (18,000)
+- (double) @c For the group | $72,000
 [right]
 answers
-- @a4 $865,000
-- @w1 $900,000 ;; Adds back all of the profit
-- @w2 $1,000,000 ;; Takes out nothing
-- @w3 $1,015,000 ;; Skips the first step
+- @c $72,000
+- @w1 $75,000 ;; Uses a markup on cost
+- @w2 $77,400 ;; Takes out only 70% of it
+- @w3 $90,000 ;; Leaves the profit in
 ```
 
-[a1] Start with both companies, $600,000 and $400,000. That's a million dollars. [a2] Step 1: take out the whole sale, $150,000. [a3] Step 2: the profit on the shelf. Bear made $50,000 on the sale, and Polar still has 30% of the goods, so $15,000 hasn't been earned. Add it. [a4] That's $865,000. Now the wrong answers. [w1] $900,000 adds back all $50,000 of the profit, but 70% of the goods are gone, and that profit is real. [w2] A million dollars takes out nothing, as if the group could sell to itself. [w3] And $1,015,000 does step 2, but forgets step 1. The 80% was there to tempt you. It doesn't change anything here.
+[a1] Bear carries the goods at what it paid Polar, $90,000. [p] Polar earns a gross margin of 20% on its sales. That's a percentage of the price, so take 20% of the $90,000. $18,000 is profit that the group hasn't earned yet. [c] Take it out, and the goods cost the group $72,000. Now the wrong answers. [w1] $75,000 divides by 1.2, and that's for a markup of 20% on cost. [w2] $77,400 takes out only 70% of the profit, because Bear owns 70% of Polar. But all of it has to come out. The percentage only decides who gives it up. [w3] And $90,000 leaves Polar's profit in the inventory. The $300,000 of sales for the year? You didn't need it.
 
 ## Where to go next (outro)
 

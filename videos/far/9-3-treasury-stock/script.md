@@ -4,6 +4,7 @@ title: Treasury stock
 subtitle: Two methods, and never a gain or a loss
 bear: scale
 links: Stockholders' Equity: the chapter, practice questions, and simulations
+question: MCQ-FAR-00463
 ---
 
 ## Easy money (hook)
@@ -182,26 +183,29 @@ Here it is on one screen. [r1] Under the cost method, record the shares at what 
 
 ## Your turn (question)
 
-Now you try one. This question is from the book. Bear Co. buys back 3,000 of its shares and sells them again in two batches, one above cost and one below. How much comes out of retained earnings? You won't need every number they give you. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one. This question is from the book. Bear Co. buys back some of its shares, and later it sells half of them again. This time, it's the par value method. So ask yourself which of those days touches retained earnings. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Bear Co.: $4,000 from retained earnings
+# Bear charges $14,000 to retained earnings
 [left 56]
-table Sold again | APIC | Retained // earnings
-- @a1 1,000 at $46 ;; $6 above cost | $6,000 |
-- @a2 2,000 at $35 ;; $5 below cost | @a3 (6,000) | @ok (4,000)
-- @ok (total) Total | $0 | ($4,000)
+stack max=25 Each share, bought back at $25
+- @a1 gray 18 $18 ;; What it was issued for
+- @a2 green 7 $7 ;; Retained earnings
+table fit
+- @a2 Charge for each share | $7
+- @a3 Shares bought back | 2,000
+- (double) @ok Retained earnings | $14,000
 [right]
 answers
-- @w1 $0 ;; Uses the original APIC
-- @ok $4,000
-- @w2 $10,000 ;; Skips the $6,000 of APIC
-- @w3 $45,000 ;; Uses the par value method
+- @w1 $0 ;; Uses the cost method
+- @w2 $7,000 ;; Only the shares it still holds
+- @w3 $9,000 ;; Takes off a gain on the sale
+- @ok $14,000
 ```
 
-Bear uses the cost method, so the number that matters is the $40 it paid. The $10 par and the {$25 issue price|twenty-five dollar issue price} are only there to distract you. [a1] The first 1,000 shares sell at $46. That's $6 above cost, so $6,000 goes into APIC from treasury stock. [a2] The other 2,000 sell at $35. That's $5 below cost, so Bear is $10,000 short. [a3] The APIC covers $6,000 of it, and then it's empty. [ok] The last $4,000 comes out of retained earnings. Now the wrong answers. [w1] Zero takes the whole shortfall from the original APIC, and that's off limits. [w2] $10,000 goes straight to retained earnings and skips the treasury stock APIC. [w3] And $45,000 is the par value method: $15 above the issue price, times 3,000 shares. The math is fine, but it's the wrong method. So before you touch a number, find the method.
+Under the par value method, retained earnings takes its charge on the day of the buyback. [a1] Bear issued each share for $18. [a2] It pays $25 to get one back, so the other $7 comes out of retained earnings. [a3] And it bought back 2,000 of them, [ok] so that's $14,000. The later sale at $30 is like a new issue. Everything above par goes to APIC, and retained earnings doesn't move. Now the wrong answers. [w1] $0 is the cost method, where a buyback never touches retained earnings. [w2] $7,000 counts only the 1,000 shares that Bear still holds, but the charge was for all 2,000. [w3] And $9,000 treats the sale at $30 as a $5,000 gain, and takes that off. A company doesn't have a gain on its own shares.
 
 ## Where to go next (outro)
 

@@ -5,6 +5,7 @@ subtitle: One contract, adjusted one feature at a time
 bear: coins
 strip: Uncertain amounts | Timing | Paid in stock | Paid back
 links: Revenue Recognition: the chapter, practice questions, and simulations
+question: MCQ-FAR-00513
 ---
 
 ## Read the rest of the contract (hook)
@@ -172,27 +173,30 @@ Here's the whole contract. [go] Start at $500,000. [g1] Take off the expected re
 
 ## Your turn (question)
 
-Now you try one from the book. Grizzly Inc. builds a machine, and it might earn a bonus. There's also some sales tax on the bill, and you saw what to do with that back in 10.1. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Bear Co. sells to a retailer, and it pays that retailer for two things. Take each payment by itself, and ask what Bear got for it. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly: $450,000
-[left 54]
-table
-- @a1 Fixed price | $400,000
-- @a2 Bonus ;; @likely All of it, or none | 50,000
-- @a3 (quiet) Sales tax ;; Collected for the state | Left out
-- (double) @a4 Transaction price | $450,000
+# Bear's revenue is $562,000
+[left 56]
+stack max=20 What Bear paid for ads: $20,000
+- @b1 gray 12 $12,000 ;; Expense
+- @b2 green 8 $8,000 ;; Off the price
+table fit
+- @a1 Sales | $600,000
+- @a2 Shelf placement | (30,000)
+- @a3 Ads, above fair value | (8,000)
+- (double) @ok Revenue | $562,000
 [right]
 answers
-- @w1 $400,000 ;; Leaves out the bonus
-- @w2 $440,000 ;; Weights the bonus by 80%
-- @ok $450,000
-- @w3 $474,000 ;; Adds the sales tax
+- @ok $562,000
+- @w1 $570,000 ;; Takes off only the shelf fee
+- @w2 $580,000 ;; Takes off only the ads
+- @w3 $600,000 ;; Takes off nothing
 ```
 
-[a1] The fixed price is $400,000. [a2] The bonus is all or nothing, [likely] so use the most likely amount. At an 80% chance, that's the full $50,000. It passes the constraint, too, because the question tells you that a significant reversal isn't likely. [a3] The sales tax belongs to the state, so it's never part of the price. [a4] That makes [ok] $450,000. Now the wrong answers. [w1] $400,000 leaves the bonus out, and that would be right only if it failed the constraint. [w2] $440,000 is the expected value. It takes 80% of the bonus, and that's an amount Grizzly can never receive. [w3] And $474,000 counts the state's money as Grizzly's.
+[a1] Bear sold $600,000 of products. [a2] The $30,000 is for a good spot on the shelf. Bear gets nothing distinct for that, so all of it comes off the price. [b1] The ads are a real service, and they're worth $12,000, so that much is an advertising expense. [b2] But Bear paid $20,000. The other $8,000 is a discount, [a3] so it comes off, too. [ok] That makes $562,000. Now the wrong answers. [w1] $570,000 treats all $20,000 for the ads as an expense, and misses the extra $8,000. [w2] $580,000 has the two payments switched. It takes off the ads, and expenses the shelf fee. [w3] And $600,000 treats both of them as expenses.
 
 ## Where to go next (outro)
 

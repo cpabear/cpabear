@@ -3,6 +3,7 @@ number: 6.4
 title: Equity securities and // the measurement alternative
 subtitle: What to do when there is no price to look up
 bear: crystal-ball
+question: MCQ-FAR-01145
 links: Investments: the chapter, practice questions, and simulations
 ---
 
@@ -130,28 +131,35 @@ Here are the two branches together. [r1] Fair value is for stock with a price yo
 
 ## Your turn (question)
 
-Now you try one from the book. Kodiak Corp. owns shares in a private company, under the measurement alternative. Several numbers look like a value. Only one is good evidence. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. This stock is listed, so you can look up its price. Kodiak Partners gets a dividend, sells half of its shares, and keeps the other half. You want everything that lands in net income in Year 2, and only in Year 2. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Kodiak: $460,000
-[left 54]
-table The fact | Use it?
-- @f1 New investor pays $46 | @f1a **Yes**
-- @f2 $5,000 dividend | @f2a No
-- @f3 Kodiak's own model | @f3a No
-- @f4 No sign of impairment | @f4a No write-down
-eq @m 10,000 × $46 | @ok **= $460,000**
+# Year 2 starts from $80,000, not from cost
+stack max=80000 On the books, January 1: 2,000 shares at $40
+- @a1 gray 40000 $40,000 ;; The 1,000 shares it sells
+- @a2 green 40000 $40,000 ;; The 1,000 shares it keeps
+table | On the books | In Year 2 | Change
+- @b1 Sold in October | $40,000 | $43,000 | $3,000
+- @c1 Kept | 40,000 | 38,000 | (2,000)
+--- @sum
+# Kodiak: $4,000 in net income
+[left 56]
+table Year 2 | Net income
+- @d1 Dividends | $3,000
+- @d2 Gain on the shares sold | 3,000
+- @d3 Drop on the shares kept | (2,000)
+- @ok (double) Total | $4,000
 [right]
 answers
-- @x1 $400,000 ;; Stays at cost
-- @x2 $455,000 ;; Subtracts the dividend
-- @ok $460,000
-- @x3 $480,000 ;; Trusts its own model
+- @ok $4,000
+- @x1 $6,000 ;; Leaves out the drop
+- @x2 $11,000 ;; Counts the sale from cost
+- @x3 $14,000 ;; Counts it all from cost
 ```
 
-Kodiak starts at its cost, $400,000. Then look for evidence. [f1] In June, a new investor pays $46 for identical shares, in an orderly deal. [f1a] That counts. [f2] The dividend is income, [f2a] so it doesn't change the investment. [f3] Kodiak's own model [f3a] isn't an observable price. [f4] And there's no sign of impairment, [f4a] so there's no write-down. [m] That leaves 10,000 shares at $46, [ok] and that's $460,000. Now the wrong answers. [x1] $400,000 stays at cost, and misses the June sale. [x2] $455,000 takes the dividend off, as the equity method would. [x3] And $480,000 trusts the model, but nobody paid that price.
+Start with what's on the books. At the end of Year 1, the 2,000 shares were worth $80,000, or $40 a share. Kodiak put that rise in Year 1's net income, so you don't count it again. [a1] Half of the shares get sold, [a2] and half stay. [b1] The ones it sold were on the books at $40,000, and they brought in $43,000. That's a gain of $3,000. [c1] The ones it kept were at $40,000 too, and now they're worth $38,000. That's a drop of $2,000, and it counts, even though Kodiak hasn't sold them. [sum] Now add it up. [d1] The dividends are income, $3,000. [d2] Add the $3,000 gain, [d3] and take off the $2,000 drop. [ok] The answer is $4,000. Now the wrong answers. [x1] $6,000 leaves out the drop on the shares that Kodiak kept, as if it could wait in OCI. For stock, it can't. [x2] $11,000 counts the sale from the $35 a share that Kodiak paid, and ignores the shares it kept. [x3] And $14,000 counts all of the shares from cost. Both of those use the rise from Year 1 a second time.
 
 ## Where to go next (outro)
 

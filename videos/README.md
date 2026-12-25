@@ -146,12 +146,12 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `bridge h=460 $` | A running total: `- @a (start) Net income \| 500`, `- @b Depreciation \| +80`, `- @c (total) Cash \| 580`. It fails if it does not add up |
 | `chart h=600 x=0..24 y=0..1800:600 $ xt="0 Day one, 24 Month 24"` | A line chart: `- @a line green 0,720 24,1800 at=4,1500 ;; Revenue`. Also `area`, `dot`, `hline`, and `vline`. Without `at`, a label goes at the end of its line; `at` puts it anywhere clear of the lines |
 | `timeline 0..12` | `- @a 3 March 31 ;; Paid $500` puts an event at 3, `3 ^` above the line. `- @b span green 3..9 Service` is a bar over it, with a line where the period begins and a fill that gets paler toward its end. Events take a few words each, and `w=300`, after the position, sets how wide one is |
-| `blocks 24 ;; Month 1 \| Month 24` | Equal boxes that fill: `- @a green 3` |
+| `blocks 24 ;; Month 1 \| Month 24` | Equal blocks, one for each month (or day, or year), that fill: `- @a green 3` |
 | `flow` | Questions in order: `- @a Is it probable? ;; note \| No > Disclose it`, and a third part names the way on when it is not Yes or No. Last, `- @b (end) Record it` |
 | `tree` | `- @a Investments`, with branches indented two spaces a level |
 | `recap` | Numbered lines with results: `- @a Expense \| @a Carrying value × market rate` |
 | `answers` | The question's choices, one line each in any order: `- @a $82,125 ;; why it is right or what it missed`. A long choice can end in `...` |
-| `countdown` | "Stop the video", with the dial that counts down, for a problem told in a few facts of our own. The narration needs `[stop]` and `[pause 8]`, as in `question` |
+| `countdown` | "Stop the video", with the watch that counts down, for a problem told in a few facts of our own. The second line is "Work it out" unless the block gives another (`countdown Come back when you're done`). The narration needs `[stop]` and `[pause 8]`, as in `question` |
 | `image name 4:3 ;; What it shows` | A picture. Until `name.webp` (or `.png`, `.jpg`, `.svg`) is in the video's folder, a dashed frame keeps its place and says what goes there. `4:3` is the shape and `w=900` the width. In `buckets`, `  - image name 2:1 ;; ...` puts one over a column's heading |
 | `shot file.png` | A picture from the video's folder, with `- @a box 100,200,300,80` or `fill` to point at part of it (pixels of the picture) |
 | `strip 2`, `strip done 2 @cue $1,800` | Moves along the numbered steps at the top (a black line draws over the dots to the next one), and writes the result of one under its name |

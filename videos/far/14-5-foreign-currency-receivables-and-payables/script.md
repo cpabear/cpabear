@@ -4,6 +4,7 @@ title: Foreign currency // receivables and payables
 subtitle: Three dates, three exchange rates, and what moves
 bear: globe
 links: Foreign Currency Issues: the chapter, practice questions, and a simulation
+question: MCQ-FAR-00672
 ---
 
 ## Three prices for one machine (hook)
@@ -134,26 +135,27 @@ Here it is on one screen. [r1] On the day of the transaction, record both sides 
 
 ## Your turn (question)
 
-Now you try one from the book. Kodiak Corp. sold some parts to a customer in Switzerland, and it'll be paid in francs. You want the receivable at year-end. There are four rates in the table, and you need one. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Bear Co. has a receivable in euros and a payable in euros, and the euro gets weaker. There aren't any amounts, so make some up if it helps. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# The receivable at year-end: $460,000
-[left 52]
-table 400,000 francs | Rate | Receivable
-- @a1 November 20 | $1.10 | $440,000
-- @a2 (hl@a2) December 31 | 1.15 | $460,000
-- @a3 (total) Gain in Year 1 | | $20,000
+# The receivable loses, and the payable gains
+[left 56]
+table fit Say €100,000 | At $1.20 | At $1.10
+- @r Receivable | $120,000 | @r2 $110,000
+- @p Payable | 120,000 | @p2 110,000
+eq @r3 Bear gets $10,000 less: | **a loss**
+eq @p3 Bear pays $10,000 less: | **a gain**
 [right]
 answers
-- @w1 $440,000 ;; The day of the sale
-- @w2 $448,000 ;; The day it was collected
-- @a2 $460,000
-- @w3 $464,000 ;; The forward rate
+- @ok Loss; gain
+- @x1 Loss; loss ;; Has the payable wrong
+- @x2 Gain; gain ;; Has the receivable wrong
+- @x3 Gain; loss ;; Is for a stronger euro
 ```
 
-[a1] Kodiak recorded the receivable at $1.10, so it started at $440,000. But it's a monetary item, and the question asks about December 31. [a2] So use the spot rate on that day, $1.15. That's $460,000. [a3] And the $20,000 increase is a gain in Year 1. Each wrong answer is a wrong date, or a wrong kind of rate. [w1] $440,000 never moves the receivable. [w2] $448,000 uses the day it was collected, in February. Kodiak did know that rate when it issued its statements, but the change happened in Year 2, so it belongs in Year 2. [w3] And $464,000 uses the forward rate.
+Let's make up some numbers. Say that both of them are for 100,000 euros, and a euro goes from $1.20 down to $1.10. [r] The receivable was worth $120,000. [r2] Now it's worth $110,000. [r3] Bear is going to get fewer dollars, so that's a loss. [p] The payable starts at $120,000, too, [p2] and it goes down to $110,000. [p3] But this time, Bear pays fewer dollars, and that's a gain. [ok] So it's a loss, and then a gain. Now the wrong answers. [x1] A loss on both has the payable wrong. [x2] A gain on both has the receivable wrong. If the two are in the same currency, they always go in opposite directions. [x3] And the last one is what you'd get if the euro had become stronger.
 
 ## Where to go next (outro)
 

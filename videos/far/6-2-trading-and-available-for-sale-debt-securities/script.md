@@ -3,6 +3,7 @@ number: 6.2
 title: Trading and available-for-sale // debt securities
 subtitle: Same bond, same profit, different years
 bear: balloons
+question: MCQ-FAR-00009
 links: Investments: the chapter, practice questions, and simulations
 ---
 
@@ -164,29 +165,28 @@ Here it is on one screen. Both kinds of bonds are at fair value. [r1] For tradin
 
 ## Your turn (question)
 
-Here's one from the book. Polar Co. has bonds that are available for sale, and their value has dropped. Read the last sentence before the question twice, because it decides which rule you use. [stop] Stop the video here, and work it out. [pause 8]
+Here's one from the book. Panda's bonds are available for sale, and you'll get two amounts for the drop in their value. Check which one the question asks about, because each one has its own place. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar: $25,000 in net income
-[left 52]
-table
-- @a1 Amortized cost | $500,000
-- @a2 Fair value | 440,000
-- @a3 (total) Drop in value | $60,000
-stack max=60000 Where the drop goes
-- @a4 green 25000 $25,000 ;; Net income
-- @a5 gray 35000 $35,000 ;; OCI
-[right]
+# The year's loss, or the whole loss?
+stack max=20000 The drop since Panda bought the bonds: $20,000
+- @a1 gray 12000 $12,000 ;; Year 1
+- @a2 green 8000 $8,000 ;; Year 2
+table Statement | What it covers | Loss
+- @b1 Comprehensive income: OCI | Year 2 only | $8,000
+- @c1 Balance sheet: AOCI | Everything so far | $20,000
+--- @ans
+# Panda: in AOCI, on the balance sheet
 answers
-- @x1 $0 ;; Sends it all to OCI
-- @ok $25,000
-- @x2 $35,000 ;; The part that goes to OCI
-- @x3 $60,000 ;; Only if Polar will sell
+- @x1 Income statement... ;; Not until Panda sells the bonds
+- @ok Balance sheet... ;; The running total, in equity
+- @x2 Statement of comprehensive income... ;; Shows only the $8,000 from Year 2
+- @x3 Statement of cash flows... ;; No cash has moved
 ```
 
-[a1] The bonds cost $500,000, [a2] and they're worth $440,000. [a3] So the drop is $60,000. Will Polar sell them? The question says it doesn't intend to, and it probably won't have to. So split the loss. [a4] The credit loss is $25,000. That's under the $60,000 cap, so all of it counts, [ok] and that's the expense. [a5] The other $35,000 came from interest rates, so it waits in OCI. Now the wrong answers. [x1] Zero sends the whole drop to OCI, as if a credit loss could wait there too. [x2] $35,000 has the split backward. [x3] And $60,000 is right only if Polar is going to sell, or will probably have to.
+The bonds have dropped by $20,000 since Panda bought them. [a1] $12,000 of that happened in Year 1, [a2] and $8,000 in Year 2. Interest rates did it, so there's no credit loss, and none of it goes in net income. It all goes through OCI. [b1] But OCI is only this year's change, so Year 2 shows the $8,000. [c1] The running total is AOCI, the waiting room. That's a line in equity, on the balance sheet, and it has the whole $20,000. [ans] Now look at the choices. [x1] The income statement is where the loss would go for a trading security. For these bonds, it waits until Panda sells. [ok] The balance sheet is the answer. [x2] The statement of comprehensive income is the tempting one, because it does show a loss on these bonds. But it's just the $8,000 from this year. [x3] And the statement of cash flows shows cash. The price dropped, but no money went in or out.
 
 ## Where to go next (outro)
 

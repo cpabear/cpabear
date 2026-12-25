@@ -4,6 +4,7 @@ title: Correcting errors
 subtitle: Where the fix goes when the old statements were wrong
 bear: checklist
 links: Accounting Changes and Error Corrections: the chapter, practice questions, and simulations
+question: MCQ-FAR-00225
 ---
 
 ## Hertz goes back (hook)
@@ -168,27 +169,27 @@ Here it is on one screen. [r1] Missing depreciation [r1b] stays wrong until you 
 
 ## Your turn (question)
 
-Now you try one from the book. Polar Co. finds two errors in Year 3: one from Year 1, and one from the end of Year 2. For each one, ask whether it has reversed yet. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Bear Co. misses some goods in its count, and nobody ever finds out. Follow the mistake through both years, one line at a time. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar Co.: $52,500
-[left 54]
-table The error | Pretax | After tax
-- @d1 Depreciation | $50,000 | @d2 $37,500
-- @i1 Inventory too high | 20,000 | @i2 15,000
-- @ok (total) Reduce by | $70,000 | $52,500
-small @why The inventory error reverses when Year 3 closes
+# Year 1 is too low, and Year 2 is too high
+[left 56]
+table fit After one bad count | <Year 1 | <Year 2
+- @b2 Beginning inventory | < Right | < Low
+- @e1 Ending inventory | < Low | < @e2 Right
+- @c1 Cost of goods sold | < High | < @c2 Low
+- (hl@n1) @n1 Net income | < **Low** | < @n2 **High**
 [right]
 answers
-- @x1 $22,500 ;; Has the inventory backward
-- @x2 $37,500 ;; Leaves the inventory out
-- @ok $52,500
-- @x3 $70,000 ;; Forgets the tax
+- @x1 Overstated; understated ;; Is backward
+- @x2 Understated; no effect ;; Stops after Year 1
+- @x3 Understated; understated ;; Repeats Year 1
+- @ok Understated; overstated
 ```
 
-Take them one at a time. [d1] The $50,000 of missing depreciation won't reverse until the equipment is gone, so retained earnings is still too high. [d2] Take out 25% for tax, and that's $37,500. [i1] Now the inventory. It was $20,000 too high at the end of Year 2, so Year 2's income was too high. [why] Has it reversed? Not yet. That happens when Year 3 closes, and we're at the start of Year 3. [i2] So it counts, too: $15,000 after tax. [ok] Together, that's $52,500. Now the wrong answers. [x1] $22,500 has the inventory error backward. It adds $15,000 back, when it should take it off. [x2] $37,500 leaves the inventory out, as if it had already reversed. [x3] And $70,000 is right before tax, but a prior period adjustment is always net of tax.
+Bear left $15,000 of goods out of its count. [e1] So ending inventory in Year 1 is too low. [c1] The missing goods end up in cost of goods sold, which is too high, [n1] and net income is too low. [b2] Now Year 2 starts with that same count, so its beginning inventory is too low. [e2] The count at the end of Year 2 is right. [c2] That makes cost of goods sold too low, [n2] and net income too high, by the same $15,000. [ok] So it's understated, and then overstated. Now the wrong answers. [x1] The first one is backward. It's what you'd get from a count that's too high. [x2] No effect in Year 2 forgets that one year's ending inventory is the next year's beginning inventory. [x3] And understated twice misses the turn. The error reverses in Year 2. It doesn't happen again.
 
 ## Where to go next (outro)
 

@@ -4,6 +4,7 @@ title: Returns, warranties, // gift cards, and licenses
 subtitle: What do you still owe after the sale?
 bear: coffee
 links: Revenue Recognition: the chapter, practice questions, and simulations
+question: MCQ-FAR-00545
 ---
 
 ## Coffee that nobody picks up (hook)
@@ -151,27 +152,29 @@ Here it is on one screen. [r1] With returns, [r1b] record only what you expect t
 
 ## Your turn (question)
 
-Now you try one from the book. Grizzly Inc. sells merchandise, and some of it will come back. The question gives you the cost, too. Decide if you need it. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Cub Entertainment sells gift cards, and some of them will never be used. Before you do any math, find out who gets to keep that money. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly: $768,000
-[left 54]
-table
-- @a1 Sold | $800,000
-- @a2 Expected back ;; @a2b 4% of $800,000 | (32,000)
-- (double) @ok Sales revenue | $768,000
-note @a3 Refund liability: $32,000 ;; @a4 Right of return asset: $22,400
+# Cub: $45,000
+[left 56]
+stack max=100 Cub sold $100,000 of gift cards
+- @a1 green 45 $45,000 ;; Used: revenue
+- @a2 gray 55 $55,000 ;; Still a liability
+table fit Unused money goes to | Cub | State
+- @a1 Cards used | $45,000 | $45,000
+- @b1 Breakage | 5,000 | @b2 0
+- (double) @b1 Revenue | $50,000 | @ok $45,000
 [right]
 answers
-- @ok $768,000
-- @w1 $777,600 ;; Takes off only the cost
-- @w2 $790,400 ;; Nets the asset and the liability
-- @w3 $800,000 ;; Ignores the returns
+- @ok $45,000
+- @w1 $50,000 ;; Adds half of the breakage
+- @w2 $55,000 ;; Adds all of the breakage
+- @w3 $100,000 ;; Records the cards when sold
 ```
 
-[a1] Grizzly sold $800,000 of merchandise. [a2] It expects 4% to come back, [a2b] and that's $32,000. [ok] So revenue is what it expects to keep, $768,000. [a3] The $32,000 is a refund liability. The cost matters only for the other entry, [a4] where 70% of $32,000, or $22,400, is the right of return asset. Now the wrong answers. [w1] $777,600 takes off the cost of the returns, but Grizzly gives back the price, not the cost. [w2] $790,400 nets the asset against the liability, and those two never go together. [w3] And $800,000 ignores the returns completely.
+[a1] Customers used $45,000 of the cards, so that much is revenue. [a2] The other $55,000 is still a liability. Now, what about the breakage? [b1] If Cub could keep it, it would record half of the $10,000, because half of the cards it expects to be used have been used. [b2] But here, the law sends the unused money to the state. It was never going to be Cub's, so there's no breakage revenue at all. [ok] The answer is just $45,000. Now the wrong answers. [w1] $50,000 adds that $5,000, as if Cub got to keep it. [w2] $55,000 adds all $10,000, and that's wrong even for a company that keeps its breakage. [w3] And $100,000 records the cards on the day they're sold, before Cub has given anybody anything.
 
 ## Where to go next (outro)
 

@@ -3,6 +3,7 @@ number: 5.1
 title: What goes into // the cost of an asset
 subtitle: One test for machines, land, and buildings
 bear: checklist
+question: MCQ-FAR-01483
 links: Property, Plant, and Equipment: the chapter, practice questions, and simulations
 ---
 
@@ -183,31 +184,27 @@ Here it is on one screen. [r1] Ask whether the cost was necessary to get the ass
 
 ## Your turn (question)
 
-Now you try one from the book. Bear Co. bought a site for a new factory, and here are eight amounts. You only want the ones that belong to the land. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Grizzly Inc. has four charges sitting in its repairs expense, and one of them doesn't belong there. For each one, ask what's better after the work than before it. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Bear's land: $452,000
-[left 54]
-table
-- @s1 Purchase price | $400,000
-- @s2 Title and legal fees | 6,000
-- @s3 Back taxes | 9,000
-- @s4 Razing, $30,000 - $5,000 | 25,000
-- @s5 Grading and draining | 12,000
-- @s6 (double) Land | $452,000
-- @s7 (quiet) Architect's fees | Building
-- @s8 (quiet) Parking lot | Improvements
-[right]
+# Did the work make anything better?
+table What Grizzly paid for | What it adds | So it is
+- @b1 Cleaning the ovens | @b2 Nothing new | @b2 Expense
+- @c1 New belts for worn ones | @c2 Nothing new | @c2 Expense
+- @d1 Paint for the warehouse | @d2 Nothing new | @d2 Expense
+- @a1 Overhaul of an oven | @a2 Four more years of life | @a3 **An asset**
+--- @ans
+# Grizzly: capitalize the overhaul
 answers
-- @ok $452,000
-- @w1 $457,000 ;; Leaves out the $5,000 of salvage
-- @w2 $477,000 ;; Adds the architect's fees
-- @w3 $497,000 ;; Adds the parking lot
+- @ok Overhauling an oven... ;; It gives the oven a longer life
+- @x1 Yearly cleaning... ;; Keeps the ovens running
+- @x2 Replacing worn mixer belts... ;; An ordinary repair, on schedule
+- @x3 Repainting... ;; Looks better, but lasts no longer
 ```
 
-[s1] Start with the price, $400,000. [s2] Add $6,000 for the title insurance and the legal fees. [s3] Add the seller's back taxes, $9,000. [s4] Razing the old building cost $30,000, but Bear got $5,000 back, so add $25,000. [s5] Grading and draining, $12,000. [s6] That's [ok] $452,000. [s7] The architect's fees belong to the building, [s8] and the parking lot is a land improvement. Now the wrong answers. [w1] $457,000 forgets the $5,000 that Bear got for the salvaged materials. [w2] $477,000 puts the architect's fees in the land. [w3] And $497,000 puts the parking lot in there. That one matters, because in the land account, it'd never be depreciated.
+Look for a longer life, more capacity, or more efficiency. [b1] Cleaning and oiling the ovens every year [b2] doesn't add any of those. It just keeps them running. [c1] New belts go on when the old ones wear out. [c2] The mixers work the way they did before, no better. [d1] And the warehouse gets a coat of paint. [d2] It's no bigger, and it won't last any longer. [a1] But the overhaul [a2] gives the oven four more years. [a3] So that's an asset. [ans] [ok] Grizzly should take the overhaul out of expense, and put it in the cost of the oven. Then it's depreciated over the years that are left. Now the wrong answers. [x1] Cleaning is routine maintenance, and it comes around every year. [x2] The belts can fool you, because Grizzly bought something new. But replacing a worn part on schedule is an ordinary repair. [x3] And paint makes the place look better, but looking better isn't on the list. All three of those stay in expense, right where Grizzly had them.
 
 ## Where to go next (outro)
 

@@ -3,6 +3,7 @@ number: 5.5
 title: Held for sale, // and disposals
 subtitle: What changes when an asset is on its way out
 bear: camera
+question: MCQ-FAR-00250
 links: Property, Plant, and Equipment: the chapter, practice questions, and simulations
 ---
 
@@ -167,30 +168,28 @@ Here it is on one screen, side by side with an asset that you keep. [r1] When yo
 
 ## Your turn (question)
 
-Now you try one from the book. Polar Co. decides to sell a warehouse on September 30, and it's still there at the end of the year. Start by bringing the depreciation up to September. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Polar Co. wants to sell its headquarters. It's made a plan, and it has somebody looking for a buyer. You want the one fact that keeps the building from being held for sale, so check each one against the six tests. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# The warehouse comes back to $490,000
-[left 56]
-table
-- @s1 Cost | $900,000
-- @s2 Depreciation so far | (410,000)
-- @s3 (total) Carrying amount | $490,000
-- @s4 A sale would bring | $450,000
-- @s5 Loss | $40,000
-- @s6 At December 31 | $500,000
-- @s7 (double) Limit: no higher than | $490,000
-[right]
+# Which fact fails a test?
+table The test | What Polar says | Pass?
+- @a1 A reasonable price | Close to its fair value | @a2 Yes
+- @b1 A sale within one year | About nine months | @b2 Yes
+- @c1 Can be sold now, as it is | A few weeks to move out | @c2 Yes
+- @d1 Can be sold now, as it is | Not until the new building is done | @d2 **No**
+text @hold One "no" is enough: **still held for use**
+--- @ans
+# Polar won't leave until its new building is ready
 answers
-- @w1 $450,000 ;; Keeps the write-down
-- @w2 $480,000 ;; Keeps depreciating
-- @ok $490,000
-- @w3 $500,000 ;; Forgets the limit
+- @x1 Polar has listed the building... ;; A reasonable price is what you want
+- @x2 Polar expects to complete the sale... ;; Inside the one-year limit
+- @x3 Polar will need a few weeks... ;; Normal for any building
+- @ok Polar will not vacate... ;; Polar itself is holding up the sale
 ```
 
-First, September 30. [s1] The warehouse cost $900,000. [s2] It had $380,000 of depreciation in January, and nine more months is $30,000, so that's $410,000. [s3] It's carried at $490,000. [s4] A sale would bring $470,000, less $20,000. That's $450,000, [s5] so there's a loss of $40,000. [s6] Now December 31. A sale would bring $525,000, less $25,000, and that's $500,000. It went up by $50,000. [s7] But Polar only wrote off $40,000, so it can't go back above $490,000. [ok] That's the answer. Now the wrong ones. [w1] $450,000 leaves the write-down in place, as if Polar were keeping the warehouse. [w2] $480,000 keeps on depreciating until December. [w3] And $500,000 forgets the limit.
+Match each fact to its test. [a1] A price that's close to fair value is a reasonable price. [a2] That's a pass. [b1] Nine months is less than a year. [b2] That's a pass, too. [c1] The next two are both about whether the building can be sold right now. A few weeks to move out is normal, and any buyer would expect it. [c2] Pass. [d1] But if Polar is staying until its new headquarters is built, [d2] then nobody can have this building yet, whatever they offer. That's a fail, [hold] and one is enough. The building is still held for use, and Polar keeps depreciating it. [ans] So here's why the others are wrong. [x1] The question asks what would prevent it, and a fair price helps. [x2] So does a sale in nine months. [x3] The few weeks to move out might make you stop and think. But that comes after the sale, and it's what every seller needs. [ok] Waiting for a new building is Polar's own delay, and that's the difference.
 
 ## Where to go next (outro)
 

@@ -1033,6 +1033,20 @@
     ]
   },
   {
+    "number": "11.5",
+    "title": "Four lease liabilities, worked",
+    "folder": "11-5-four-lease-liabilities-worked",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "Four short problems, each with one catch",
+    "question": "MCQ-FAR-00560",
+    "chapter": "Lease Accounting",
+    "sources": [
+      "/far/special-topics-and-transactions/lease-accounting#initial-measurement",
+      "/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception"
+    ]
+  },
+  {
     "number": "12.1",
     "title": "Permanent and temporary differences",
     "folder": "12-1-permanent-and-temporary-differences",

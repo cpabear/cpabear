@@ -3,6 +3,7 @@ number: 6.5
 title: The equity method
 subtitle: One account, and everything that moves it
 bear: piggy
+question: MCQ-FAR-00071
 links: Investments: the chapter, practice questions, and simulations
 ---
 
@@ -169,27 +170,35 @@ Here's the whole account on one screen. [up] What makes it go up? [u1] The price
 
 ## Your turn (question)
 
-Now try one from the book. Grizzly Inc. pays more than book value for 25% of Kodiak, and part of the extra is for equipment. Read carefully what they ask for: the income, not the investment. [stop] Stop the video here, and work it out. [pause 8]
+Now try one from the book. Grizzly Inc. owns 25% of Kodiak, and four things happen at Kodiak in Year 2. You want two amounts, one for net income and one for OCI. For each fact, ask which of the two it goes in, if it goes in either one. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly: $105,000 of income
-[left 54]
-table Grizzly's 25% share | Income
-- @a1 Net income ;; 25% of $500,000 | $125,000
-- @a2 Equipment ;; $100,000 over 5 years | @a3 (20,000)
-- @ok (total) Equity in earnings | $105,000
-text @fv The $980,000 fair value is not used
+# Where does each fact go?
+table Kodiak, Year 2 | Grizzly's 25% | Net income | OCI
+- @a1 Net income, $400,000 | @a2 $100,000 | @a3 $100,000 |
+- @b1 Gain in OCI, $80,000 | @b2 20,000 | | @b3 $20,000
+- @c1 Dividends, $100,000 | @c2 25,000 | @c3 No | @c3 No
+- @d1 Fair value of the stake | @d2 Not used | @d3 No | @d3 No
+- @e1 (total) Grizzly reports | | $100,000 | $20,000
+--- @ans
+# Grizzly: $100,000 in income, $20,000 in OCI
+[left 56]
+tacct Investment in Kodiak
+- @a3 left Income | 100,000
+- @b3 left OCI | 20,000
+- @x1 right Dividends | 25,000
+- @x1 left (total) Increase | 95,000
 [right]
 answers
-- @x1 $45,000 ;; Uses the whole $400,000
-- @x2 $55,000 ;; Subtracts the dividends
-- @ok $105,000
-- @x3 $125,000 ;; Forgets the equipment
+- @x1 $75,000; $20,000 ;; Subtracts the dividends
+- @x2 $100,000; $0 ;; Leaves out the OCI
+- @ok $100,000; $20,000
+- @x3 $120,000; $0 ;; Puts the OCI in net income
 ```
 
-[a1] Start with Grizzly's share of net income. 25% of $500,000 is $125,000. [a2] Now the equipment. It was worth $400,000 more than its books, and Grizzly paid for 25% of that, which is $100,000. [a3] Over five years, that's $20,000 a year. [ok] So its equity in earnings is $105,000. The rest of the extra is goodwill, and it doesn't touch income. [fv] Neither does the $980,000 fair value. Now the wrong answers. [x1] $45,000 takes a fifth of the whole $400,000, but Grizzly bought only a quarter of it. [x2] $55,000 subtracts Grizzly's $50,000 share of the dividends, too. That comes off the investment, not the income. [x3] And $125,000 forgets the equipment altogether.
+Take the facts one at a time. [a1] Kodiak earned $400,000. [a2] Grizzly's 25% of that is $100,000, [a3] and it's income. [b1] Kodiak also has an $80,000 gain in OCI. [b2] Grizzly's share is $20,000, [b3] and it goes in Grizzly's own OCI. [c1] Kodiak paid $100,000 of dividends, [c2] and $25,000 of that came to Grizzly. [c3] But that's just taking money out of the account. It isn't income, and it isn't OCI. [d1] And the fair value of the stake, $1.5 million, [d2] isn't used at all. [d3] The equity method doesn't follow the stock price. [e1] So Grizzly reports $100,000 and $20,000. [ans] Now the wrong answers. [x1] $75,000 takes the dividends off the income. They come off the investment instead. [x2] The second one has the income right, but it leaves out Grizzly's share of the OCI. [ok] The third one is the answer. [x3] And $120,000 adds the two shares together, and puts them both in net income. The total is right for the investment account, before the dividends. But a gain in Kodiak's OCI stays in OCI when it gets to Grizzly.
 
 ## Where to go next (outro)
 

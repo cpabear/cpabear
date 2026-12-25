@@ -3,6 +3,7 @@ number: 6.3
 title: Held-to-maturity bonds // and amortized cost
 subtitle: Why the price along the way does not count
 bear: hourglass
+question: MCQ-FAR-01142
 links: Investments: the chapter, practice questions, and simulations
 ---
 
@@ -161,26 +162,27 @@ An exam question will hand you a lot of numbers, so give each one its job. [r1] 
 
 ## Your turn (question)
 
-Now you try one from the book. Polar Co. pays a premium for some bonds, and it's going to hold them to maturity. You need the interest income for Year 2, so you'll have to get through Year 1 first. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book, and there's no math in it. Panda Industries sells one of its held-to-maturity bonds three years early. Remember the promise that the whole method rests on, and look for a reason that doesn't break it. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar: $14,474 of interest income in Year 2
-[left 66]
-table Year | Amortized cost, // January 1 | Income, // 7% | Cash, // 8% | Premium
-- @a1 1 | $208,200 | @a1b $14,574 | @a1c $16,000 | @a1d $1,426
-- @a2 2 | @a2 206,774 | @ok ==@ok 14,474== | @a2c 16,000 | @a2c 1,526
-note @fv The $205,000 fair value ;; Not used
-[right]
+# Did the bond change, or did Panda?
+table Why Panda sells early | What changed | Its other bonds
+- @a1 To pay for a plant | Panda needs cash | @a2 In doubt
+- @b1 The price went up | Panda wants the gain | @b2 In doubt
+- @c1 Other bonds pay more | Panda wants the yield | @c2 In doubt
+- @d1 The issuer is in trouble | The bond itself | @d2 **Held to maturity**
+--- @ans
+# Panda: the issuer's credit got much worse
 answers
-- @ok $14,474
-- @x1 $14,574 ;; Year 1's income
-- @x2 $16,000 ;; The cash
-- @x3 $17,526 ;; Adds the premium
+- @ok A significant decline... ;; One of the few exceptions
+- @x1 A need for cash... ;; That fits available for sale
+- @x2 A drop in market interest rates... ;; Selling on the price breaks the promise
+- @x3 A better yield... ;; Swapping breaks it, too
 ```
 
-[a1] Start with the price, $208,200. [a1b] Year 1's income is 7% of that, $14,574. [a1c] The cash is 8% of $200,000, which is $16,000. [a1d] Polar collects $1,426 more than it earns, so that much of the premium is used up. It's a premium, so subtract it. [a2] Year 2 starts at $206,774. [ok] 7% of that is $14,474, and that's the answer. [fv] The $205,000 fair value is there to tempt you, and you don't need it. Now the wrong answers. [x1] $14,574 is the income for Year 1. It's the right math, one year too early. [x2] $16,000 is the cash. [a2c] [x3] And $17,526 takes Year 2's premium of $1,526, and adds it to the cash, as if it were a discount.
+For each reason, ask what changed. [a1] Say that Panda sells to pay for a new plant. The bond is fine. It's Panda that needs the cash. [a2] So if it sells one bond for that, why wouldn't it sell the others? Now they're all in doubt. [b1] Next, interest rates drop, and the price goes up. Panda takes the gain. [b2] But it said that the price didn't matter. [c1] Or some other bond pays more, so Panda swaps. [c2] It could do that with any of its bonds. [d1] The last one isn't like the rest. The company that owes the money is in serious trouble. [d2] Panda did mean to hold the bond, but it's not the same bond anymore. So its other bonds stay where they are. [ans] [ok] That's the answer, a significant decline in the issuer's creditworthiness. [x1] A company that may need the cash should have called its bonds available for sale from the start. [x2] Selling because the price is up breaks the promise. [x3] And so does selling for a better yield. You could say all three of those about almost any bond, on almost any day.
 
 ## Where to go next (outro)
 

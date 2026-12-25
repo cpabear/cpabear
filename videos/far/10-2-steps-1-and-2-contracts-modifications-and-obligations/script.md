@@ -4,6 +4,7 @@ title: Steps 1 and 2: contracts, // modifications, and obligations
 subtitle: One word decides most of it: distinct
 bear: checklist
 links: Revenue Recognition: the chapter, practice questions, and simulations
+question: MCQ-FAR-00509
 ---
 
 ## The hotel wants a better price (hook)
@@ -159,29 +160,29 @@ Here it is on one screen. [r1] A promise that's distinct [r1b] is its own obliga
 
 ## Your turn (question)
 
-Now you try one from the book. Polar Co. has a customer who changes an order halfway through. You'll see three different prices, and you won't need all of them in your calculation. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Kodiak Corp. sells another machine, and it comes with a few extras. You're counting the performance obligations. So take them one at a time, and ask if each one is distinct. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar Co.: $23,125
-[left 54]
-text @a0 Not at the $45 price, so **prospective**
-table Left to deliver | Units | Total
-- @a1 Old contract, at $50 | 600 | $30,000
-- @a2 Added, at $35 | 200 | 7,000
-- (total) @a3 Together | 800 | $37,000
-eq @a4 $37,000 ÷ 800 | = $46.25
-eq @a5 500 × $46.25 | **= $23,125**
+# Kodiak has 3 performance obligations
+[left 56]
+table fit In the deal | Its own promise?
+- @a1 Machine | Yes
+- @a2 Installation | Yes
+- @a3 Maintenance | Yes
+- @a4 Warranty | No
+- @a5 Shipping | No
+- (double) @ok Obligations | 3
 [right]
 answers
-- @w1 $22,500 ;; Uses the $45 standalone price
-- @w2 $22,750 ;; Catches up, as if the units were not distinct
-- @ok $23,125
-- @w3 $25,000 ;; Keeps the old $50 price
+- @w1 1 ;; Treats it all as one item
+- @w2 2 ;; Joins the first two
+- @ok 3
+- @w3 4 ;; Adds the warranty or the shipping
 ```
 
-Start with the added units. They're distinct, but the price is $35, and the product sells for $45 on its own. So they're not a separate contract. [a0] The units left are distinct from the ones delivered, so go prospective. [a1] 600 units are left from the old contract. At $50, that's $30,000. [a2] Add 200 units at $35, or $7,000. [a3] That's $37,000 for 800 units, [a4] which is $46.25 each. [a5] Polar delivers 500 of them this year, so it records [ok] $23,125. Now the wrong answers. [w1] $22,500 uses the $45 standalone price. You needed that price to choose the method, but it isn't what the customer pays. [w2] $22,750 is the catch-up. That's for work that isn't distinct, and each of these units is. [w3] And $25,000 keeps the old $50 price, as if the new units were a separate contract.
+[a1] The machine is a promise of its own. [a2] The installation is routine. It doesn't change the machine, and other companies could do it, so it's distinct, too. [a3] The same goes for the maintenance. [a4] The warranty only says that the machine will work, so Kodiak accrues its cost, as Polar did for the phone in 10.1. [a5] And under FOB destination, Kodiak is moving its own machine, so shipping is a cost. [ok] That leaves three. Now the wrong answers. [w1] One would be right only if everything went into a single combined item. [w2] Two joins the installation to the machine, and that works only when the installation changes the machine. [w3] And four counts the warranty, or the shipping, as one more promise.
 
 ## Where to go next (outro)
 

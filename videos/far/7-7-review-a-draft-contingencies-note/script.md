@@ -78,13 +78,7 @@ list numbers
 - @time Give yourself about 20 minutes
 - @no Finish both parts before you open **Show Correct Answer**
 [right]
-svg h=420 w=620
-<g data-at="stop" data-fx="fade" data-hide="">
-<circle cx="310" cy="170" r="130" fill="none" stroke="var(--track)" stroke-width="16" />
-<circle cx="310" cy="170" r="130" fill="none" stroke="var(--green)" stroke-width="16" stroke-linecap="round" pathLength="1000" transform="rotate(-90 310 170)" style="stroke-dasharray:1000 1000" data-at="pause" data-fx="undraw" data-d="8" data-hide="" />
-<path d="M284 124V216M336 124V216" stroke="var(--text)" stroke-width="22" stroke-linecap="round" />
-<text x="310" y="376" text-anchor="middle" font-size="44" font-weight="600" fill="var(--text)">Stop the video</text>
-</g>
+countdown Come back when you're done
 ```
 
 Now it's your turn. [go] Open the simulation from the link below. [time] Give yourself about 20 minutes, [no] and finish both parts before you look at the correct answers. [stop] Stop the video here, and come back when you're done. [pause 8]
