@@ -11,7 +11,7 @@ One row for each unit of [the plan](plan.md). "Written" means that the script bu
 | 4. Data and databases | 4 | All | All |
 | 5. SQL and combined data | 5 | All | All |
 | 6. Business processes | 4 | All | All |
-| 7. Laws and frameworks | 6 |  |  |
+| 7. Laws and frameworks | 6 | All | All |
 | 8. Threats and attacks | 5 |  |  |
 | 9. Defenses, and how to test them | 10 | 9.3, 9.4 | 9.3, 9.4 |
 | 10. Confidentiality, privacy, and incident response | 9 |  |  |
