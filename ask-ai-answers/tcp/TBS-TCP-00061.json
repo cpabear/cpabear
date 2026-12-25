@@ -3,28 +3,28 @@
   "hash": "0740081cdb8a",
   "answers": [
     {
-      "id": "TBS-TCP-00061.tbs-concept.v1",
+      "id": "TBS-TCP-00061.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The deductions for tips, overtime, car loan interest, and seniors all reduce taxable income after AGI. A couple gets them whether they itemize or take the standard deduction.\n\n- **Tips.** Only voluntary tips in a listed tipped occupation, reported to the employer or on a tax form, qualify.\n- **Overtime.** Only the extra premium the Fair Labor Standards Act requires counts.\n- **Car loan interest.** The loan must buy a new, personal-use vehicle assembled in the United States.\n- **Senior.** Each spouse 65 or older gets $6,000.\n- **Phase-outs.** Each shrinks as modified AGI passes its own threshold.\n\nHere, each item of pay and each loan must be tested before you apply the limits. See [Temporary Deductions for 2025-2028](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#temporary-deductions-for-2025-2028).",
+      "text": "The deductions for tips, overtime, car loan interest, and seniors all reduce taxable income after AGI. A couple gets them whether they itemize or take the standard deduction.\n\n- **Tips.** Only voluntary tips in a listed tipped occupation, reported to the employer or on a tax form, qualify.\n- **Overtime.** Only the extra premium the Fair Labor Standards Act requires counts.\n- **Car loan interest.** The loan must be taken out after 2024, be secured by the vehicle, and buy a new, personal-use vehicle assembled in the United States.\n- **Senior.** Each spouse 65 or older gets $6,000.\n- **Phase-outs.** On a joint return, tips and overtime start to shrink at modified AGI of $300,000, car loan interest at $200,000, and the senior deduction at $150,000.\n\nHere, each item of pay and each loan must be tested before you apply the limits. See [Temporary Deductions for 2025-2028](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#temporary-deductions-for-2025-2028).",
       "followups": [
         "How does each of the four deductions phase out?",
         "What is modified AGI for these deductions?",
         "Which deductions can married people filing separately claim?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00061.tbs-steps.v1",
+      "id": "TBS-TCP-00061.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **AGI and MAGI (B2, B3).** Add both box 1 wages from the pay summaries to the interest and dividends: $48,300 + $147,000 + $3,100 + $5,600 = $204,000. Municipal interest is excluded. They have no excluded foreign or possession income, so MAGI is also $204,000.\n2. **Tips (B4).** Only the $22,600 that diners chose to leave qualifies. The service charge is compulsory, so it is not a tip. No limit applies at this income.\n3. **Overtime (B5).** At time and a half, one-third of the overtime pay is the required premium: $36,000 ÷ 3 = $12,000. The union's holiday premium does not qualify.\n4. **Car interest (B6).** Only the new pickup qualifies, because the SUV was used. MAGI is $4,000 over $200,000, so lose $200 per $1,000: $3,900 - $800 = $3,100.\n5. **Senior deduction (B7).** Only Fenella is 65. Reduce $6,000 by 6% of MAGI over $150,000: $6,000 - $3,240 = $2,760.\n6. **Taxable income (B8).** The standard deduction, $32,200 + $1,650 = $33,850, beats $24,700 of itemized deductions. Subtract it and the four deductions: $204,000 - $33,850 - $22,600 - $12,000 - $3,100 - $2,760 = $129,690.\n7. **Both spouses 65 (second table, B2).** Each spouse's deduction is reduced separately, so the total is 2 × $2,760 = $5,520.\n8. **Separate returns (B3).** Choose \"Only the car loan interest deduction,\" because the other three require a joint return.\n9. **Effect on AGI (B4).** They reduce taxable income but not AGI, whether or not the couple itemizes.",
+      "text": "1. **AGI and MAGI (B2, B3).** Add both box 1 wages from the pay summaries to the interest and dividends: $48,300 + $147,000 + $3,100 + $5,600 = $204,000. Municipal interest is excluded. They have no excluded foreign or possession income, so MAGI is also $204,000.\n2. **Tips (B4).** Only the $22,600 that diners chose to leave qualifies. The service charge is compulsory, so it is not a tip. The tips are under the $25,000 limit, and MAGI is under the $300,000 threshold, so nothing is lost.\n3. **Overtime (B5).** At time and a half, one-third of the overtime pay is the required premium: $36,000 ÷ 3 = $12,000. The holiday premium comes from the union contract, not the Act, so it does not qualify.\n4. **Car interest (B6).** Only the new pickup qualifies, because the SUV was used. The deduction falls by $200 for each $1,000 of MAGI over $200,000. MAGI is $4,000 over, so it falls by 4 × $200 = $800: $3,900 - $800 = $3,100.\n5. **Senior deduction (B7).** Only Fenella is 65 or older at year-end. Her $6,000 falls by 6% of MAGI over $150,000: 6% × ($204,000 - $150,000) = $3,240. That leaves $6,000 - $3,240 = $2,760.\n6. **Taxable income (B8).** The standard deduction, $32,200 + $1,650 = $33,850, beats $24,700 of itemized deductions. Subtract it and the four deductions: $204,000 - $33,850 - $22,600 - $12,000 - $3,100 - $2,760 = $129,690.\n7. **Both spouses 65 (second table, B2).** Each spouse's deduction is reduced separately, so the total is 2 × $2,760 = $5,520.\n8. **Separate returns (B3).** Choose \"Only the car loan interest deduction,\" because the other three require a joint return.\n9. **Effect on AGI (B4).** They reduce taxable income but not AGI, whether or not the couple itemizes.",
       "followups": [
-        "Why isn't the banquet service charge a qualified tip?",
+        "Are qualified tips still subject to social security tax?",
         "Why is only one-third of the overtime pay deductible?",
-        "Why doesn't the used SUV qualify?"
+        "What is the most car loan interest anyone can deduct?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00061.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00061.tbs-concept": 1,
-    "TBS-TCP-00061.tbs-steps": 1,
+    "TBS-TCP-00061.tbs-concept": 2,
+    "TBS-TCP-00061.tbs-steps": 2,
     "TBS-TCP-00061.tbs-exhibits": 1
   }
 }

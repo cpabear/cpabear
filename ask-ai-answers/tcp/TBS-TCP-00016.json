@@ -3,28 +3,28 @@
   "hash": "e2b07ff90ea4",
   "answers": [
     {
-      "id": "TBS-TCP-00016.tbs-concept.v1",
+      "id": "TBS-TCP-00016.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Under §351, no gain or loss is recognized when people transfer property for stock and together control the corporation afterward.\n\n- **Control.** It is at least 80%, counting stock held by everyone who transfers property. Services are not property.\n- **Boot.** Cash triggers gain up to the cash received. Assumed debt usually does not.\n- **Shareholder basis.** Start with the property's basis, subtract boot and assumed debt, and add gain recognized.\n- **Corporation basis.** It takes the transferor's basis plus gain, but a net built-in loss can limit it to value.\n- **Capital contributions.** Shareholders' are excluded from income; a government's are not.\n\nHere, test control first, then each person. See [Contributions of Property (§351)](/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351).",
+      "text": "Under §351, no gain or loss is recognized when people transfer property for stock and together control the corporation afterward.\n\n- **Control.** It is at least 80%, counting stock held by everyone who transfers property. Services are not property.\n- **Boot.** Cash triggers gain up to the cash received. Assumed debt usually does not.\n- **Shareholder basis.** Start with the property's basis, subtract boot and assumed debt, and add gain recognized.\n- **Corporation basis.** It takes the transferor's basis plus gain, but a net built-in loss can limit it to value.\n- **Capital contributions.** A shareholder's contribution is not income to the corporation, and it adds to the shareholder's stock basis. Property from a government is income to the corporation.\n\nHere, test control first, then each person. See [Contributions of Property (§351)](/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351).",
       "followups": [
         "When does assumed debt create gain?",
         "What does the 362(e)(2)(C) election do?",
         "Why are services not property for control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00016.tbs-steps.v1",
+      "id": "TBS-TCP-00016.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **§351 (Table 1, B2).** Answer yes, because Dalia and Victor, who transferred property, together own at least 80% afterward: 93 + 34 = 127 of 130 shares.\n2. **Dalia's gain (second table, B2).** Dalia realizes a $180,000 gain but recognizes it only up to the $20,000 of cash received. The assumed mortgage adds no gain.\n3. **Dalia's new shares (B3).** Start with the land's basis, subtract the cash and mortgage, and add the gain: $120,000 - $20,000 - $50,000 + $20,000 = $70,000.\n4. **Harrow's land (B4).** Harrow takes Dalia's basis in the land plus the gain Dalia recognized: $120,000 + $20,000 = $140,000.\n5. **Victor's loss (B5).** A §351 exchange recognizes no loss, so Victor's realized loss is deferred. Enter 0.\n6. **Victor's shares (B6).** His stock takes the router's $55,000 basis, since no election is made.\n7. **Router (B7).** Its basis exceeds its value, so Harrow is limited to the $40,000 value.\n8. **Pell (B8).** Services are not property, so Pell's shares are ordinary income at their value: 3 × $10,000 = $30,000.\n9. **County parcel (B9).** A contribution by a government is not a contribution to capital, so Harrow includes the parcel's $75,000 value in income.\n10. **Dalia at year end (B10).** Add her original basis, new shares, and October contribution: $210,000 + $70,000 + $93,000 = $373,000.",
+      "text": "1. **§351 (Table 1, B2).** Answer yes, because Dalia and Victor, who transferred property, together own at least 80% afterward: 93 + 34 = 127 of 130 shares.\n2. **Dalia's gain (second table, B2).** Dalia's 23 shares are worth $230,000. With the cash and the debt relief, the realized gain is $230,000 + $20,000 + $50,000 - $120,000 = $180,000, but Dalia recognizes it only up to the $20,000 of cash. The assumed mortgage adds no gain, because it was taken out to buy the land and is less than the land's basis.\n3. **Dalia's new shares (B3).** Start with the land's basis, subtract the cash and mortgage, and add the gain: $120,000 - $20,000 - $50,000 + $20,000 = $70,000.\n4. **Harrow's land (B4).** Harrow takes Dalia's basis in the land plus the gain Dalia recognized: $120,000 + $20,000 = $140,000.\n5. **Victor's loss (B5).** Victor realizes a loss of $55,000 - $40,000 = $15,000, but a §351 exchange recognizes no loss. It is deferred, so enter 0.\n6. **Victor's shares (B6).** His stock takes the router's $55,000 basis, since no election is made.\n7. **Router (B7).** Its basis exceeds its value, so Harrow is limited to the $40,000 value.\n8. **Pell (B8).** Services are not property, so Pell's shares are ordinary income at their value: 3 × $10,000 = $30,000.\n9. **County parcel (B9).** A contribution by a government is not a contribution to capital, so Harrow includes the parcel's $75,000 value in income.\n10. **Dalia at year end (B10).** Add her original basis, new shares, and October contribution: $210,000 + $70,000 + $93,000 = $373,000.",
       "followups": [
         "Why is Victor's loss preserved only in his stock?",
         "What if Pell had also contributed property?",
         "How is a contribution without new shares treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00016.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00016.tbs-concept": 1,
-    "TBS-TCP-00016.tbs-steps": 1,
+    "TBS-TCP-00016.tbs-concept": 2,
+    "TBS-TCP-00016.tbs-steps": 2,
     "TBS-TCP-00016.tbs-exhibits": 1
   }
 }

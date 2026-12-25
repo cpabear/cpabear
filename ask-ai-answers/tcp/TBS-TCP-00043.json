@@ -3,45 +3,45 @@
   "hash": "b9c1f4fa5d28",
   "answers": [
     {
-      "id": "TBS-TCP-00043.tbs-concept.v1",
+      "id": "TBS-TCP-00043.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Business property gains and losses are sorted in a set order before anyone knows which are taxed at capital gain rates.\n\n- **Recapture first.** Gain on equipment is ordinary income up to the depreciation allowed (§1245).\n- **Holding period.** Business property held one year or less gives ordinary gain or loss.\n- **Casualties and thefts.** Net these on long-held property first. A net loss keeps them all out of §1231.\n- **Section 1231 netting.** A net gain is long-term capital gain, a net loss is ordinary.\n- **Lookback.** A net gain is ordinary up to losses of the past 5 years not yet recaptured.\n\nInvestment shares are capital assets and stay outside this netting. See [The §1231 Netting Process](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-netting-process).",
+      "text": "Business property gains and losses are sorted in a set order before anyone knows which are taxed at capital gain rates.\n\n- **Recapture first.** Gain on equipment is ordinary income up to the depreciation allowed (§1245).\n- **Holding period.** Business property held one year or less gives ordinary gain or loss.\n- **Casualties and thefts.** For business property held more than one year, net these gains and losses with each other first. If the losses are larger, all of them are ordinary and stay out of §1231.\n- **Section 1231 netting.** A net gain is long-term capital gain, a net loss is ordinary.\n- **Lookback.** A net gain is ordinary up to the net §1231 losses of the past 5 years not yet recaptured.\n\nInvestment shares are capital assets and stay outside this netting. See [The §1231 Netting Process](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-netting-process).",
       "followups": [
         "Which assets count as §1231 property?",
         "Why does the lookback rule exist?",
         "How is a theft loss measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00043.tbs-steps.v1",
+      "id": "TBS-TCP-00043.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Truck recapture (first table, B2).** The gain, $64,000 - $22,000 = $42,000, is less than the $50,000 depreciation, so all of it is ordinary.\n2. **Shed and forklift (B3).** Net the casualty gain against the theft loss: $5,000 - $9,000 = a $4,000 loss. Enter -4,000.\n3. **Net §1231 gain (B4).** Only the land gain and showroom loss remain: $85,000 - $30,000 = $55,000.\n4. **Prior losses (B5).** For 2021 to 2025, losses of $18,000 and $25,000, less the $10,000 and $6,000 already recaptured, leave $27,000.\n5. **Lookback and capital gain (B6, B7).** The lesser of $55,000 or $27,000, which is $27,000, is ordinary. The remaining $28,000 is long-term capital gain.\n6. **Showroom (second table, B2).** It was a business building held over a year and sold at a loss, so choose §1231 gain or loss, netted with the other §1231 items.\n7. **Shed (B3).** Casualty and theft losses exceed the gains, so choose ordinary for that reason.\n8. **Loader (B4).** It was held only from January to November, so choose ordinary, because it was held one year or less.\n9. **Norland shares (B5).** They are investments held over a year, so choose long-term capital gain or loss, outside §1231.",
+      "text": "1. **Truck recapture (first table, B2).** Gain on equipment is ordinary up to the depreciation taken. The gain, $64,000 - $22,000 = $42,000, is less than the $50,000 depreciation, so all of it is ordinary.\n2. **Shed and forklift (B3).** Net the casualty gain against the theft loss: $5,000 - $9,000 = a $4,000 loss. Enter -4,000.\n3. **Net §1231 gain (B4).** The truck's gain is all recapture, and the shed and forklift netted to a loss, so they stay out. The loader was held one year or less, and the shares are an investment. Only the land gain and showroom loss remain: $85,000 - $30,000 = $55,000.\n4. **Prior losses (B5).** For 2021 to 2025, losses of $18,000 and $25,000, less the $10,000 and $6,000 already recaptured, leave $27,000.\n5. **Lookback and capital gain (B6, B7).** The lesser of $55,000 or $27,000, which is $27,000, is ordinary. The remaining $28,000 is long-term capital gain.\n6. **Showroom (second table, B2).** It was a business building held over a year and sold at a loss, so choose §1231 gain or loss, netted with the other §1231 items.\n7. **Shed (B3).** Casualty and theft losses exceed the gains, so choose ordinary for that reason.\n8. **Loader (B4).** It was held only from January to November, so choose ordinary, because it was held one year or less.\n9. **Norland shares (B5).** They are investments held over a year, so choose long-term capital gain or loss, outside §1231.",
       "followups": [
         "What if the shed gain had exceeded the forklift loss?",
         "Do any of the old losses remain after 2026?",
         "Why is the 2020 gain ignored?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00043.tbs-exhibits.v1",
+      "id": "TBS-TCP-00043.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**2026 Asset Disposition Worksheet.** This drives every row. For each asset, check what it is, how long it was held, how it left, and its gain or loss. The truck's depreciation matters for recapture, and the notes on the shed, forklift, and loader matter for their treatment.\n\n**Section 1231 History.** Use it for the losses row and the lookback rows. Count only the years the rule reaches, and check how much of each loss has already been recaptured.\n\n**Email from Client.** It confirms how the shed and forklift were lost, and that the forklift claim was denied. It also gives the loader's short ownership. You can skip Tomas's wages and the plan to buy a truck.",
+      "text": "**2026 Asset Disposition Worksheet.** This drives every row. For each asset, check what it is, how long it was held, how it left, and its gain or loss. The truck's depreciation matters for recapture, and the notes on the shed, forklift, and loader matter for their treatment.\n\n**Section 1231 History.** Use it for the losses row and the lookback rows. Count only the years the rule reaches, and check how much of each loss has already been recaptured.\n\n**Email from Client.** It confirms how the shed and forklift were lost, and that the forklift claim was denied. It also says when the loader was bought and sold. You can skip Tomas's wages and the plan to buy a truck.",
       "followups": [
         "How many years does the lookback reach back?",
         "What makes property a capital asset?",
         "How does the holding period affect business property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00043.tbs-concept": 1,
-    "TBS-TCP-00043.tbs-steps": 1,
-    "TBS-TCP-00043.tbs-exhibits": 1
+    "TBS-TCP-00043.tbs-concept": 2,
+    "TBS-TCP-00043.tbs-steps": 2,
+    "TBS-TCP-00043.tbs-exhibits": 2
   }
 }

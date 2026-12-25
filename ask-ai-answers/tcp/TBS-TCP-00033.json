@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00033.tbs-steps.v1",
+      "id": "TBS-TCP-00033.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"The trust is a simple trust\".** The Trust Instrument Excerpt lets Northvale accumulate income, so the trust is complex.\n2. **\"It therefore deducts a $300 exemption\".** Replace it, because a complex trust deducts an exemption of only $100.\n3. **\"The trust's accounting income\".** Keep it. From the 2026 Trust Accounting Summary, add the interest and dividends, then subtract the fees charged to income: $40,000 + $30,000 + $10,000 - $4,000 - $2,000 = $74,000.\n4. **\"The $25,000 capital gain\".** The instrument adds the gain to principal, and none of it was paid to Celia. The trust is therefore taxed on it.\n5. **\"Only the $4,000\".** The whole fee is a trust administration cost, whichever account pays it. Only the tax-exempt share is disallowed: $8,000 - 12.5% × $8,000 = $7,000.\n6. **\"The $2,000 fee\".** Individuals file no trust return, so the fee is deductible, less the 12.5% tax-exempt share: $2,000 - $250 = $1,750.\n7. **\"Ridgeway Advisors' $3,000\".** Individuals commonly pay for investment advice, and Ridgeway charges its standard fee, so none of it is deductible.\n8. **\"Because the trust is complex\".** Keep it. A complex trust has 65 days into the next year, which in 2027 ends on March 6.\n9. **\"Northvale must file\".** The return is due April 15, 2027, and the automatic extension of 5½ months runs to September 30, 2027.\n10. **\"She must also attach Form 7203\".** Delete it. Form 7203 figures an S corporation shareholder's basis, which has nothing to do with a trust beneficiary.",
+      "text": "1. **\"The trust is a simple trust\".** The Trust Instrument Excerpt lets Northvale accumulate income, so the trust is complex.\n2. **\"It therefore deducts a $300 exemption\".** Replace it, because a complex trust deducts an exemption of only $100.\n3. **\"The trust's accounting income\".** Keep it. From the 2026 Trust Accounting Summary, add the interest and dividends, then subtract the fees charged to income: $40,000 + $30,000 + $10,000 - $4,000 - $2,000 = $74,000.\n4. **\"The $25,000 capital gain\".** The instrument adds the gain to principal, and none of it was paid to Celia. The trust is therefore taxed on it.\n5. **\"Only the $4,000\".** The whole fee is a trust administration cost, whichever account pays it. Only the tax-exempt share is disallowed: $8,000 - 12.5% × $8,000 = $7,000.\n6. **\"The $2,000 fee\".** Individuals file no trust return, so the fee is deductible, less the 12.5% tax-exempt share: $2,000 - $250 = $1,750.\n7. **\"Ridgeway Advisors' $3,000\".** Individuals commonly pay for investment advice, and Ridgeway charges its standard fee, so none of it is deductible.\n8. **\"Because the trust is complex\".** Keep it. A complex trust may elect to treat a distribution made in the first 65 days of the next year as made on the last day of this one. In 2027, the 65th day is March 6.\n9. **\"Northvale must file\".** The return is due April 15, 2027, and the automatic extension of 5½ months runs to September 30, 2027.\n10. **\"She must also attach Form 7203\".** Delete it. Form 7203 figures an S corporation shareholder's basis, which has nothing to do with a trust beneficiary.",
       "followups": [
         "Why is the investment advisory fee treated differently?",
         "Why is part of a fee lost to tax-exempt income?",
         "How is the 65th day counted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00033.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00033.tbs-concept": 1,
-    "TBS-TCP-00033.tbs-steps": 1,
+    "TBS-TCP-00033.tbs-steps": 2,
     "TBS-TCP-00033.tbs-exhibits": 1
   }
 }

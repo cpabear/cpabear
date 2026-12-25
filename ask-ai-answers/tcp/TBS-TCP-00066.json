@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00066.tbs-steps.v1",
+      "id": "TBS-TCP-00066.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Income share (B2).** Sale Terms and Income closes the books at the sale, so Ruairi gets only first-half income: 25% × $180,000 = $45,000.\n2. **Outside basis (B3).** Allocated income raises basis, so add it to his January 1 basis of $480,000: $480,000 + $45,000 = $525,000.\n3. **Amount realized (B4).** Count the cash and his mortgage share that Esme takes over: $270,000 + $150,000 = $420,000.\n4. **Ordinary income (B5).** His share of the inventory's built-in gain is ordinary: 25% × $120,000 = $30,000.\n5. **Capital loss (B6).** The total loss is $420,000 - $525,000 = -$105,000. Take out the $30,000 of ordinary income, which leaves a capital loss of -$135,000.\n6. **Esme's basis (B7).** Her cost is the cash plus the mortgage share she takes on, or $420,000.\n7. **Total adjustment (B8).** Her share of inside basis is 25% × $2,100,000 = $525,000. Her $420,000 outside basis less that share gives -$105,000.\n8. **Allocation (B9, B10).** Inventory gets her $30,000 share of its gain. The capital assets get the rest, -$135,000. The building's part is 25% × -$500,000 = -$125,000.\n9. **Why mandatory (second table, B2).** Partnership basis exceeds value by $420,000, which is more than the $250,000 threshold.\n10. **Building sale (B3).** Esme's share of the $500,000 loss is offset by her -$125,000 adjustment, so she reports no loss.",
+      "text": "1. **Income share (B2).** Sale Terms and Income closes the books at the sale, so Ruairi gets only first-half income: 25% × $180,000 = $45,000.\n2. **Outside basis (B3).** Allocated income raises basis, so add it to his January 1 basis of $480,000: $480,000 + $45,000 = $525,000.\n3. **Amount realized (B4).** Count the cash and his mortgage share that Esme takes over: $270,000 + $150,000 = $420,000.\n4. **Ordinary income (B5).** His share of the inventory's built-in gain is ordinary: 25% × ($320,000 - $200,000) = $30,000. The receivables have no gain, because their basis equals their value.\n5. **Capital loss (B6).** The total loss is $420,000 - $525,000 = -$105,000. Take out the $30,000 of ordinary income, which leaves a capital loss of -$135,000.\n6. **Esme's basis (B7).** Her cost is the cash plus the mortgage share she takes on, or $420,000.\n7. **Total adjustment (B8).** Her share of inside basis is 25% × $2,100,000 = $525,000. Her $420,000 outside basis less that share gives -$105,000.\n8. **Allocation (B9, B10).** Inventory gets her $30,000 share of its gain. Taking that from the total adjustment of -$105,000 leaves -$135,000 for the capital assets, the building and the land. The building's part is her share of its built-in loss: 25% × ($900,000 - $1,400,000) = -$125,000.\n9. **Why mandatory (second table, B2).** Partnership basis exceeds value by $420,000, which is more than the $250,000 threshold.\n10. **Building sale (B3).** Esme's share of the $500,000 loss is offset by her -$125,000 adjustment, so she reports no loss.",
       "followups": [
         "Why does debt relief count in the amount realized?",
         "Why can Ruairi have ordinary income and a capital loss?",
         "Why can't Esme deduct the building's built-in loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00066.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00066.tbs-concept": 1,
-    "TBS-TCP-00066.tbs-steps": 1,
+    "TBS-TCP-00066.tbs-steps": 2,
     "TBS-TCP-00066.tbs-exhibits": 1
   }
 }

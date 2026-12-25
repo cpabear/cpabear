@@ -3,28 +3,28 @@
   "hash": "f16da7f88c56",
   "answers": [
     {
-      "id": "TBS-TCP-00024.tbs-concept.v1",
+      "id": "TBS-TCP-00024.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A liquidating distribution usually moves the partner's outside basis onto the property received, instead of creating gain.\n\n- **Money first.** Cash and relief from partnership debt reduce basis. Gain arises only if this money exceeds basis.\n- **Receivables and inventory next.** They take no more than the partnership's basis.\n- **Other property last.** It absorbs all remaining basis, with any increase going first to appreciated assets.\n- **§754 election.** If the partner's basis in property differs from the partnership's, it adjusts its remaining property of the same class.\n- **Later sales.** Distributed inventory keeps ordinary character for five years.\n\nHere Teresa's debt share and two parcels of land drive the work. See [Liquidating Distributions](/tcp/entity-tax-compliance/partnerships#liquidating-distributions).",
+      "text": "A liquidating distribution usually moves the partner's outside basis onto the property received, instead of creating gain.\n\n- **Money first.** Cash and relief from partnership debt reduce basis. Gain arises only if this money exceeds basis.\n- **Receivables and inventory next.** They take no more than the partnership's basis.\n- **Other property last.** It absorbs all remaining basis, with any increase going first to appreciated assets.\n- **§754 election.** When this election is in effect and the partner's basis in the property differs from the partnership's, the partnership adjusts its remaining property of the same class.\n- **Later sales.** Distributed inventory keeps ordinary character for five years.\n\nHere Teresa's debt share and two parcels of land drive the work. See [Liquidating Distributions](/tcp/entity-tax-compliance/partnerships#liquidating-distributions).",
       "followups": [
         "Why is debt relief treated as a cash distribution?",
         "When can a partner recognize a loss on liquidation?",
         "Which assets count as hot assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00024.tbs-steps.v1",
+      "id": "TBS-TCP-00024.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Basis before distribution (first table, B2).** Add her share of the year's income items: $196,000 + $22,000 + $2,000 = $220,000.\n2. **Money and gain (B3, B4).** Her released loan share counts as money: $16,000 + $60,000 = $76,000. That is below basis, so the gain is 0.\n3. **Receivables and inventory (B5, B6).** They take the partnership's basis, $24,000 and $36,000, not their market value.\n4. **Land (B7, B8).** The basis left is $220,000 - $76,000 - $24,000 - $36,000 = $84,000. The parcels start at $30,000 and $24,000, leaving a $30,000 increase. Split it by appreciation of $40,000 and $8,000. Land A is $30,000 + $25,000 = $55,000, and Land B is $24,000 + $5,000 = $29,000.\n5. **Partnership adjustment (B9).** Teresa takes the land at $84,000 against Halcyon's $54,000, so Halcyon reduces other property by the difference: enter -30,000.\n6. **Which asset (second table, B2).** The land is capital gain property, so the adjustment goes to the plant, the only remaining asset in that class.\n7. **Inventory sale (B3).** A 2029 sale is within five years of the distribution, so the gain is ordinary income.\n8. **Holding period (B4).** For Land A, she includes the partnership's holding period.",
+      "text": "1. **Basis before distribution (first table, B2).** Add her share of the year's income items: $196,000 + $22,000 + $2,000 = $220,000.\n2. **Money and gain (B3, B4).** Her released loan share counts as money: $16,000 + $60,000 = $76,000. That is below basis, so the gain is 0.\n3. **Receivables and inventory (B5, B6).** They take the partnership's basis, $24,000 and $36,000, not their market value.\n4. **Land (B7, B8).** The basis left is $220,000 - $76,000 - $24,000 - $36,000 = $84,000. The parcels start at $30,000 and $24,000, leaving a $30,000 increase. Split it by their appreciation, $40,000 and $8,000. Land A gets $30,000 × $40,000 ÷ $48,000 = $25,000, and Land B gets the other $5,000. Land A is $30,000 + $25,000 = $55,000, and Land B is $24,000 + $5,000 = $29,000.\n5. **Partnership adjustment (B9).** Halcyon has a §754 election in effect, so it must adjust. Teresa takes the land at $84,000 against Halcyon's $54,000, so Halcyon reduces other property by the difference: enter -30,000.\n6. **Which asset (second table, B2).** The land is capital gain property, so the adjustment goes to the plant, the only remaining asset in that class.\n7. **Inventory sale (B3).** A 2029 sale is within five years of the distribution, so the gain is ordinary income.\n8. **Holding period (B4).** A partner's holding period for distributed property includes the partnership's holding period, so choose that for Land A.",
       "followups": [
         "Why can't Land A be valued at fair market value?",
         "Why does the plant's basis go down?",
         "What happens to inventory sold after five years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00024.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00024.tbs-concept": 1,
-    "TBS-TCP-00024.tbs-steps": 1,
+    "TBS-TCP-00024.tbs-concept": 2,
+    "TBS-TCP-00024.tbs-steps": 2,
     "TBS-TCP-00024.tbs-exhibits": 1
   }
 }

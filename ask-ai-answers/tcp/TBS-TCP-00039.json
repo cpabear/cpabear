@@ -3,45 +3,45 @@
   "hash": "fbb32d813495",
   "answers": [
     {
-      "id": "TBS-TCP-00039.tbs-concept.v1",
+      "id": "TBS-TCP-00039.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An owner's salary is judged by whether it is reasonable for the work, and the two entity types face opposite temptations.\n\n- **S corporation.** Wages bear FICA but distributions do not. Owners may set pay too low, and the IRS can recast distributions as wages.\n- **C corporation.** Salary is deductible but dividends are not. Unreasonably high pay becomes a constructive dividend.\n- **Year-end bonuses.** An accrual corporation's deduction waits if a related cash-method payee has not yet included the pay.\n\nQuillfeather illustrates the first problem, and Ostrow the other two. See [Reasonable Compensation](/tcp/entity-tax-planning/tax-planning-for-s-corporations#reasonable-compensation).",
+      "text": "An owner's salary is judged by whether it is reasonable for the work, and the two entity types face opposite temptations.\n\n- **S corporation.** Wages bear FICA but distributions do not. Owners may set pay too low, and the IRS can recast distributions as wages.\n- **C corporation.** Salary is deductible but dividends are not. Unreasonably high pay becomes a constructive dividend.\n- **Year-end bonuses.** An accrual corporation deducts a bonus fixed by year-end in that year if it pays within 2½ months after year-end. If the payee is a related person on the cash method, the deduction waits until that person includes the pay in income.\n\nQuillfeather illustrates the first problem, and Ostrow the other two. See [Reasonable Compensation](/tcp/entity-tax-planning/tax-planning-for-s-corporations#reasonable-compensation).",
       "followups": [
         "How does salary affect the business income deduction?",
         "Who counts as related for accrued bonuses?",
         "What factors show that pay is reasonable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00039.tbs-steps.v1",
+      "id": "TBS-TCP-00039.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Plan A FICA (B2).** From the Salary Options, the employer and Rhea each pay 7.65%, so the total is 15.3% × $36,000 = $5,508.\n2. **Plan B FICA (B3).** The same combined rate applies to the larger salary: 15.3% × $110,000 = $16,830.\n3. **Ordinary income (B4).** Quillfeather deducts the salary and its own FICA share of $8,415: $300,000 - $110,000 - $8,415 = $181,585.\n4. **QBI deduction (B5).** Rhea's wages are not qualified business income, so take 20% of the corporation's ordinary income: 20% × $181,585 = $36,317.\n5. **Plan A exam (B6).** The study shows $36,000 is far too low for Rhea's work. Choose that part of the distributions is treated as wages, with payroll taxes, interest, and penalties.\n6. **Excess salary (second table, B2).** The Meeting Notes show ample earnings and profits. The excess is therefore a constructive dividend, which Ostrow cannot deduct and Daniel is taxed on.\n7. **Extra tax (B3).** Ostrow loses the deduction for the excess, $700,000 - $450,000 = $250,000. The added tax is 21% × $250,000 = $52,500.\n8. **Bonus deduction (B4).** Daniel owns all the stock, so the $60,000 bonus waits until it is paid in 2027. A nephew is not a related party here, so Felipe's $25,000 is deductible in 2026.",
+      "text": "1. **Plan A FICA (B2).** From the Salary Options, the employer and Rhea each pay 7.65%, so the total is 15.3% × $36,000 = $5,508.\n2. **Plan B FICA (B3).** The same combined rate applies to the larger salary: 15.3% × $110,000 = $16,830.\n3. **Ordinary income (B4).** Quillfeather deducts the salary and its own FICA share, 7.65% × $110,000 = $8,415: $300,000 - $110,000 - $8,415 = $181,585.\n4. **QBI deduction (B5).** Rhea's wages are not qualified business income, so take 20% of the corporation's ordinary income: 20% × $181,585 = $36,317.\n5. **Plan A exam (B6).** The study shows $36,000 is far too low for Rhea's work. Choose that part of the distributions is treated as wages, with payroll taxes, interest, and penalties.\n6. **Excess salary (second table, B2).** Pay above a reasonable amount is not a business expense. The Meeting Notes show ample earnings and profits. The excess is therefore a constructive dividend, which Ostrow cannot deduct and Daniel is taxed on.\n7. **Extra tax (B3).** Ostrow loses the deduction for the excess, $700,000 - $450,000 = $250,000. The added tax is 21% × $250,000 = $52,500.\n8. **Bonus deduction (B4).** Both bonuses are fixed by year-end and paid within 2½ months after it, so they would normally be deducted in 2026. But pay owed to a related cash-method payee is deducted only when the payee includes it. Daniel owns all the stock, so his $60,000 waits until 2027. A nephew is not a related party here, so Felipe's $25,000 is deductible in 2026.",
       "followups": [
         "Would a low salary end the S election?",
-        "Why is Felipe's bonus deductible now?",
-        "Why is a constructive dividend costly?"
+        "Which family members count as related for bonuses?",
+        "How is pay tested for being reasonable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00039.tbs-exhibits.v1",
+      "id": "TBS-TCP-00039.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
       "text": "**Quillfeather Studio Inc.: Salary Options.** Use the two salaries, the FICA rates, and the expected profit for the first table. Rhea's role and the study matter for the IRS question. The income facts below the table settle the business income deduction.\n\n**Ostrow Fabrication Inc.: Meeting Notes.** Use the earnings and profits, proposed and reasonable pay, and the bonus dates, methods, ownership, and family tie. Check who is related to Daniel before deciding the bonus deduction.",
       "followups": [
         "Why does reasonable compensation matter?",
         "How are bonuses paid after year end deducted?",
-        "What is a constructive dividend?"
+        "How is pay above a reasonable amount taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00039.tbs-concept": 1,
-    "TBS-TCP-00039.tbs-steps": 1,
-    "TBS-TCP-00039.tbs-exhibits": 1
+    "TBS-TCP-00039.tbs-concept": 2,
+    "TBS-TCP-00039.tbs-steps": 2,
+    "TBS-TCP-00039.tbs-exhibits": 2
   }
 }

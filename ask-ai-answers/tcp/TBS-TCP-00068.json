@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00068.tbs-steps.v1",
+      "id": "TBS-TCP-00068.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Corentin (B2, B3).** The transferors own all the stock, so §351 applies. He recognizes his $30,000 of cash, which is less than his $150,000 realized gain. His stock basis is $50,000 - $30,000 + $30,000 = $50,000.\n2. **Agathe (B4, B5).** Her mortgage exceeds her basis, so she has gain of $190,000 - $140,000 = $50,000. Tavish adds that gain to her basis: $140,000 + $50,000 = $190,000.\n3. **Plan A, Merriwether (B6).** It is taxed as if it sold the property: $120,000 on inventory plus $140,000 on equipment is $260,000. The land loss goes to a related owner in a non-pro-rata distribution, so it is disallowed.\n4. **Plan A, Duquesne (B7).** It owns only 75%, so it is taxed on $750,000 of property less its $600,000 basis, or $150,000.\n5. **Plan B (B8, B9).** At 80%, Merriwether is taxed only on the equipment going to Wilhelmina, $140,000. Duquesne takes over the land's $430,000 basis.\n6. **Character (second table, B2).** Corentin's gain is ordinary §1245 recapture, because depreciation exceeds the $30,000 gain.\n7. **Borrowing for personal debts (B3).** With no business purpose, all $190,000 is boot. It is less than her $260,000 realized gain, so she recognizes $190,000.\n8. **Best plan (B4).** Choose Plan B, because Merriwether's gain is $120,000 less and Duquesne recognizes no gain.",
+      "text": "1. **Corentin (B2, B3).** The transferors own all the stock, so §351 applies. He recognizes his $30,000 of cash, which is less than his $150,000 realized gain. His stock basis is $50,000 - $30,000 + $30,000 = $50,000.\n2. **Agathe (B4, B5).** Her mortgage exceeds her basis, so she has gain of $190,000 - $140,000 = $50,000. Tavish adds that gain to her basis: $140,000 + $50,000 = $190,000.\n3. **Plan A, Merriwether (B6).** It is taxed as if it sold the property: $120,000 on inventory plus $140,000 on equipment is $260,000. The land's $150,000 loss is disallowed, because the land goes to an owner of more than 50% in a distribution that is not pro rata.\n4. **Plan A, Duquesne (B7).** It owns only 75%, so §332 does not apply. It receives $300,000 of inventory, $280,000 of land, and $170,000 of cash, or $750,000. Its gain is $750,000 - $600,000 = $150,000.\n5. **Plan B (B8, B9).** Duquesne would own 80%, so §332 and §337 apply. Merriwether is taxed only on the equipment going to Wilhelmina: $200,000 - $60,000 = $140,000. Duquesne takes over the land's $430,000 basis.\n6. **Character (second table, B2).** Corentin's gain is ordinary §1245 recapture, because depreciation exceeds the $30,000 gain.\n7. **Borrowing for personal debts (B3).** With no business purpose, all $190,000 is boot. It is less than her $260,000 realized gain, so she recognizes $190,000.\n8. **Best plan (B4).** Choose Plan B, because Merriwether's gain is $120,000 less and Duquesne recognizes no gain.",
       "followups": [
-        "Why is Corentin's gain ordinary income?",
-        "Why is the land loss disallowed under Plan A?",
+        "What happens to the land's built-in loss under Plan B?",
+        "When could Merriwether deduct a loss on the land?",
         "How does Plan B affect Wilhelmina?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00068.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00068.tbs-concept": 1,
-    "TBS-TCP-00068.tbs-steps": 1,
+    "TBS-TCP-00068.tbs-steps": 2,
     "TBS-TCP-00068.tbs-exhibits": 1
   }
 }

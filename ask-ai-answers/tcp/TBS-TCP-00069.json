@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00069.tbs-steps.v1",
+      "id": "TBS-TCP-00069.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Net unrealized gain (B2).** From the Conversion Appraisal, add each asset's gain at conversion and subtract the trucks' loss: $30,000 + $120,000 + $80,000 + $210,000 - $35,000 = $405,000.\n2. **Patent (B3).** Built-in gain is limited to what existed at conversion, the patent's value less its basis: $250,000 - $40,000 = $210,000.\n3. **Net built-in gain and tax (B4, B5).** Subtract the trucks' $20,000 loss to get $190,000. Taxable income caps it at $145,000, so the tax is 21% × $145,000 = $30,450.\n4. **Carryover (B6).** The gain above the taxable income cap, $190,000 - $145,000 = $45,000, is treated as recognized in 2027.\n5. **Passive income (B7, B8).** Net-lease rent, interest, and dividends total $250,000, or $200,000 net. The excess over 25% of receipts is $250,000 - $217,500 = $32,500. So $200,000 × $32,500 ÷ $250,000 = $26,000, taxed at 21% as $5,460.\n6. **2027 sale (B9).** The warehouse gain of $200,000 plus $45,000 comes to $245,000. It is capped by the unused net unrealized gain, $230,000, so the tax is $48,300.\n7. **January 2028 sale (second table, B2).** Only the $45,000 carryover is taxed, $9,450, so the tax falls by $38,850.\n8. **No salary (B3).** Theron works full time, so the IRS may treat distributions as wages.\n9. **Termination (B4).** The sale to Sackville, a partnership, ends the election.",
+      "text": "1. **Net unrealized gain (B2).** From the Conversion Appraisal, add each asset's gain at conversion and subtract the trucks' loss: $30,000 + $120,000 + $80,000 + $210,000 - $35,000 = $405,000.\n2. **Patent (B3).** Built-in gain is limited to what existed at conversion, the patent's value less its basis: $250,000 - $40,000 = $210,000.\n3. **Net built-in gain and tax (B4, B5).** Subtract the trucks' $20,000 loss to get $190,000. Taxable income caps it at $145,000, so the tax is 21% × $145,000 = $30,450.\n4. **Carryover (B6).** The gain above the taxable income cap, $190,000 - $145,000 = $45,000, is treated as recognized in 2027.\n5. **Passive income (B7, B8).** Net-lease rent, interest, and dividends total $250,000. Less $50,000 of expenses, that is $200,000 net. The excess over 25% of receipts is $250,000 - 25% × $870,000 = $32,500. So $200,000 × $32,500 ÷ $250,000 = $26,000, taxed at 21% as $5,460.\n6. **2027 sale (B9).** The land and building had $120,000 + $80,000 = $200,000 of gain at conversion. With the $45,000 carryover, that is $245,000. It is capped by the net unrealized gain not yet used: $405,000 - $30,000 - $145,000 = $230,000. The tax is 21% × $230,000 = $48,300.\n7. **January 2028 sale (second table, B2).** The five-year period ends on December 31, 2027, so the sale escapes the tax. Only the $45,000 carryover is taxed in 2027: 21% × $45,000 = $9,450. The tax falls by $48,300 - $9,450 = $38,850.\n8. **No salary (B3).** Theron works full time, so the IRS may treat part of the distributions as wages.\n9. **Termination (B4).** The sale to Sackville, a partnership, ends the election.",
       "followups": [
         "Why is the equipment rent not passive?",
-        "Why is patent gain above $210,000 not built-in?",
+        "Can too much passive income end the S election?",
         "Why don't nonvoting shares end the election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00069.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00069.tbs-concept": 1,
-    "TBS-TCP-00069.tbs-steps": 1,
+    "TBS-TCP-00069.tbs-steps": 2,
     "TBS-TCP-00069.tbs-exhibits": 1
   }
 }

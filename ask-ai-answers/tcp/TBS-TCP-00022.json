@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00022.tbs-steps.v1",
+      "id": "TBS-TCP-00022.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **AAA available (first table, C2).** Add the taxable income items and subtract the contributions and nondeductible expenses: $25,000 + $90,000 + $5,000 + $10,000 - $6,000 - $3,000 = $121,000. Tax-exempt interest and Owen's capital contribution stay out.\n2. **Charged to AAA (C3).** The $150,000 of distributions is more than AAA, so enter 121,000.\n3. **AAA at year-end (C4).** The distributions use up the account, and they cannot take it below zero, so enter 0.\n4. **OAA (C5).** Tax-exempt interest is added to this account instead of AAA: $3,000 + $5,000 = $8,000.\n5. **Accumulated E&P (C6).** The distributions that AAA cannot cover, $150,000 - $121,000 = $29,000, come out of E&P, so the balance left is $40,000 - $29,000 = $11,000.\n6. **Nadia's dividend and gain (C7, C8).** Nadia's 60% of the E&P layer is a $17,400 dividend. The other $72,600 comes from AAA and is within basis, so capital gain is 0.\n7. **Nadia's basis (C9).** Start at $42,000 and add $66,000 of income items, giving $108,000. Subtract $72,600 from AAA, $1,800 of nondeductible expenses, and $3,600 of contributions, leaving $30,000. The dividend does not reduce basis.\n8. **With the election (second table, B2).** The first $40,000 distributed is E&P, so Nadia's dividend is 60% × $40,000 = $24,000.",
+      "text": "1. **AAA available (first table, C2).** Add the taxable income items and subtract the contributions and nondeductible expenses: $25,000 + $90,000 + $5,000 + $10,000 - $6,000 - $3,000 = $121,000. Tax-exempt interest and Owen's capital contribution stay out.\n2. **Charged to AAA (C3).** The $150,000 of distributions is more than AAA, so enter 121,000.\n3. **AAA at year-end (C4).** The distributions use up the account, and they cannot take it below zero, so enter 0.\n4. **OAA (C5).** Tax-exempt interest is added to this account instead of AAA: $3,000 + $5,000 = $8,000.\n5. **Accumulated E&P (C6).** The distributions that AAA cannot cover, $150,000 - $121,000 = $29,000, come out of E&P, so the balance left is $40,000 - $29,000 = $11,000.\n6. **Nadia's dividend and gain (C7, C8).** Nadia received 60% of the distributions, so 60% of the E&P layer is a dividend: 60% × $29,000 = $17,400. The other $90,000 - $17,400 = $72,600 comes from AAA. It is less than the $108,000 of basis worked out in the next step, so capital gain is 0.\n7. **Nadia's basis (C9).** Start at $42,000 and add $66,000 of income items, giving $108,000. Subtract $72,600 from AAA, $1,800 of nondeductible expenses, and $3,600 of contributions, leaving $30,000. The dividend does not reduce basis.\n8. **With the election (second table, B2).** The first $40,000 distributed is E&P, so Nadia's dividend is 60% × $40,000 = $24,000.",
       "followups": [
         "Why are distributions subtracted from basis before losses?",
         "What happens when a distribution exceeds AAA and E&P?",
         "Why might shareholders elect to distribute E&P first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00022.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00022.tbs-concept": 1,
-    "TBS-TCP-00022.tbs-steps": 1,
+    "TBS-TCP-00022.tbs-steps": 2,
     "TBS-TCP-00022.tbs-exhibits": 1
   }
 }

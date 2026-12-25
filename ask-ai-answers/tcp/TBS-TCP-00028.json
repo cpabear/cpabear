@@ -15,33 +15,33 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00028.tbs-steps.v1",
+      "id": "TBS-TCP-00028.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Nexus now (first table, B2, B3, B4).** State N has property and staff, so Ardent is taxed for physical presence beyond solicitation. In State P, soliciting is protected by P.L. 86-272. The gross receipts tax still applies, because $6,000,000 of sales exceeds $500,000.\n2. **With the team (B5).** Installing and repairing goes beyond solicitation, so State P's income tax applies.\n3. **State M income (second table, B2).** State M adds the State P sales to its own, so its factor is $12,000,000 ÷ $20,000,000 = 60%. Then 60% × $5,000,000 + $200,000 dividends = $3,200,000.\n4. **State N (B3, B4).** Average sales of 40%, payroll of 25%, and property of 25% to get 30.00%. Property uses original cost plus 8 × rent and omits the investment building. Income is 30% × $5,000,000 + $300,000 rent = $1,800,000.\n5. **Proposed State M tax (third table, B2).** Throwback ends, so the factor is 30%. The tax is 7% × (30% × $5,000,000 + $200,000) = $119,000.\n6. **Proposed State P tax (B3).** Its sales factor is 30%, so the tax is 9% × $1,500,000 = $135,000.\n7. **Net change (B4).** State N stays at $108,000. The new total, $119,000 + $108,000 + $135,000 = $362,000, less today's $332,000, gives an increase of $30,000.",
+      "text": "1. **Nexus now (first table, B2, B3, B4).** State N has property and staff, so Ardent is taxed for physical presence beyond solicitation. In State P, soliciting is protected by P.L. 86-272. The gross receipts tax still applies, because $6,000,000 of sales exceeds $500,000.\n2. **With the team (B5).** Installing and repairing goes beyond solicitation, so State P's income tax applies.\n3. **State M income (second table, B2).** State P cannot tax Ardent's net income now, so State M throws those sales back to itself. Its factor is $12,000,000 ÷ $20,000,000 = 60%. Then 60% × $5,000,000 + $200,000 dividends = $3,200,000.\n4. **State N (B3, B4).** Average sales of 40%, payroll of 25%, and property of 25% to get 30.00%. The property factor uses original cost plus 8 × rent and omits the investment building: ($1,000,000 + 8 × $250,000) ÷ ($10,000,000 + 8 × $250,000) = 25%. Income is 30% × $5,000,000 + $300,000 rent = $1,800,000.\n5. **Proposed State M tax (third table, B2).** Throwback ends, so the factor is 30%. The tax is 7% × (30% × $5,000,000 + $200,000) = $119,000.\n6. **Proposed State P tax (B3).** Its sales factor is 30%, so the tax is 9% × $1,500,000 = $135,000.\n7. **Net change (B4).** Today's taxes are 7% × $3,200,000 = $224,000 in State M and 6% × $1,800,000 = $108,000 in State N, or $332,000. State N stays at $108,000. The new total is $119,000 + $108,000 + $135,000 = $362,000, an increase of $30,000.",
       "followups": [
         "Why does State N's tax stay the same?",
         "Why is the gross receipts tax not protected?",
         "When does moving payroll change a state's share?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00028.tbs-exhibits.v1",
+      "id": "TBS-TCP-00028.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**State Tax Summary.** For each tax, check the nexus standard and whether it is on net income. For amounts, use each state's factor formula and rate, State M's throwback rule, and the notes on how property and nonbusiness income are measured.\n\n**Apportionment Data.** Use the sales for every factor. Payroll and property matter only where the state uses three factors. Decide which of the cost, book value, rent, and investment building lines belong in the property factor.\n\n**Income Summary.** Treat business income separately from the two nonbusiness items, and check where each nonbusiness item is allocated. The note on the office building tells you how it is used.\n\n**Email from Chief Financial Officer.** This gives what Ardent does in each state now, which drives nexus, and what the service team would do. The stated assumptions about sales, total payroll, and property limit what changes.",
+      "text": "**State Tax Summary.** For each tax, check the nexus standard and whether it is on net income. For amounts, use each state's factor formula and rate, State M's throwback rule, and the notes on how property and nonbusiness income are measured.\n\n**Apportionment Data.** Every state's formula uses the sales row. Payroll and property matter only where the state uses three factors. Decide which of the cost, book value, rent, and investment building lines belong in the property factor.\n\n**Income Summary.** Treat business income separately from the two nonbusiness items, and check where each nonbusiness item is allocated. The note on the office building tells you how it is used.\n\n**Email from Chief Financial Officer.** This gives what Ardent does in each state now, which drives nexus, and what the service team would do. The stated assumptions about sales, total payroll, and property limit what changes.",
       "followups": [
         "How do single sales factor states apportion income?",
         "Why do single sales factors matter for planning?",
         "How can a corporation avoid a throwback rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-TCP-00028.tbs-concept": 1,
-    "TBS-TCP-00028.tbs-steps": 1,
-    "TBS-TCP-00028.tbs-exhibits": 1
+    "TBS-TCP-00028.tbs-steps": 2,
+    "TBS-TCP-00028.tbs-exhibits": 2
   }
 }

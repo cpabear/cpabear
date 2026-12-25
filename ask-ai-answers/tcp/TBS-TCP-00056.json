@@ -3,28 +3,28 @@
   "hash": "218a1662ad6e",
   "answers": [
     {
-      "id": "TBS-TCP-00056.tbs-concept.v1",
+      "id": "TBS-TCP-00056.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An exempt organization's size and type decide how it applies for exemption, what it files, and what tax it pays.\n\n- **Form 1023-EZ.** Actual receipts for the past three years, and projected receipts for this year and the next two, stay at $50,000 or less each year. Assets are $250,000 or less.\n- **Annual return.** Form 990-N, 990-EZ, or 990 turns on receipts and assets. A private foundation files 990-PF.\n- **Public support.** At least 33⅓% must come from the public. Gifts from each private donor, including a foundation, count only up to 2% of total support.\n- **Excise tax.** A private foundation pays 1.39% of net investment income.\n\nEach organization in the memo is tested against the rule that fits it. See [Annual Filing Requirements](/tcp/entity-tax-compliance/tax-exempt-organizations#annual-filing-requirements).",
+      "text": "An exempt organization's size and type decide how it applies for exemption, what it files, and what tax it pays.\n\n- **Applying.** Form 1023-EZ needs assets of $250,000 or less, and receipts of $50,000 or less in each of the past three years, this year, and the next two. Applying within 27 months after the month of formation makes the exemption reach back to formation.\n- **Annual return.** Form 990-N is for receipts normally $50,000 or less. Form 990-EZ needs receipts under $200,000 and year-end assets under $500,000. Others file Form 990, or 990-PF for a private foundation.\n- **Public support.** At least 33⅓% must come from the public. Gifts from each private donor, including a foundation, count only up to 2% of total support.\n- **Excise tax.** A private foundation pays 1.39% of net investment income.\n\nEach organization in the memo is tested against the rule that fits it. See [Annual Filing Requirements](/tcp/entity-tax-compliance/tax-exempt-organizations#annual-filing-requirements).",
       "followups": [
         "What makes a charity a private foundation?",
-        "Which organizations can file Form 990-N?",
+        "What happens if an organization never files its annual return?",
         "What counts as net investment income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00056.tbs-steps.v1",
+      "id": "TBS-TCP-00056.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Meadowsweet's form (\"Meadowsweet may apply\").** Its highest projected year, $46,000, and $12,000 of assets fit the limits. Keep the text.\n2. **Ospreyfield's form.** Receipts of $68,000 for 2027 and $95,000 for 2028 exceed $50,000. It must use the full Form 1023.\n3. **Ospreyfield's deadline.** The 27 months run from the end of February 2026, so choose May 31, 2028.\n4. **Kettle River's return.** Its $540,000 of assets reach $500,000, so it files Form 990.\n5. **Kettle River's percentage.** Total support leaves out the $60,000 gain, giving $800,000. Its 2% cap is $16,000. Public support is $90,000 county + $210,000 individuals + $16,000 founder + $16,000 foundation = $332,000. That is 41.50%.\n6. **Public support conclusion.** Because 41.50% is at least 33⅓%, keep the original sentence.\n7. **Wilder Commons.** Its three-year average is ($38,000 + $52,000 + $44,000) ÷ 3 = $44,667. It may file Form 990-N.\n8. **Hollander's tax.** Net investment income is $90,000 + $28,000 + $20,000 net gain - $18,000 fees = $120,000. Choose $1,668, or 1.39% of it.\n9. **Grant sentence (\"Kettle River must also pay\").** The tax falls only on a foundation's own investment income, so delete the passage.",
+      "text": "1. **Meadowsweet's form (\"Meadowsweet may apply\").** Its highest projected year, $46,000, and $12,000 of assets fit the limits. Keep the text.\n2. **Ospreyfield's form.** Receipts of $68,000 for 2027 and $95,000 for 2028 exceed $50,000. It must use the full Form 1023.\n3. **Ospreyfield's deadline.** The 27 months run from the end of February 2026, so choose May 31, 2028.\n4. **Kettle River's return.** Form 990-EZ also requires year-end assets under $500,000. Kettle River has $540,000, so it files Form 990.\n5. **Kettle River's percentage.** Total support leaves out the $60,000 gain: $300,000 + $150,000 + $90,000 + $210,000 + $50,000 = $800,000. Each private donor counts only up to 2% of that, $16,000. The county grant counts in full, and no individual gave more than the cap. Public support is $90,000 county + $210,000 individuals + $16,000 founder + $16,000 foundation = $332,000. $332,000 ÷ $800,000 = 41.50%.\n6. **Public support conclusion.** Because 41.50% is at least 33⅓%, keep the original sentence.\n7. **Wilder Commons.** Form 990-N looks at the average of the year and the two before it: ($38,000 + $52,000 + $44,000) ÷ 3 = $44,667. That is $50,000 or less, so it may file Form 990-N.\n8. **Hollander's tax.** Net investment income is $90,000 + $28,000 + $20,000 net gain - $18,000 fees = $120,000. Choose $1,668, or 1.39% of it.\n9. **Grant sentence (\"Kettle River must also pay\").** The tax falls only on a foundation's own investment income, so delete the passage.",
       "followups": [
         "Why is the capital gain left out of total support?",
-        "Why doesn't one large year block Form 990-N?",
+        "What if Kettle River had fallen below 33⅓%?",
         "Are grants paid deductible against investment income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00056.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00056.tbs-concept": 1,
-    "TBS-TCP-00056.tbs-steps": 1,
+    "TBS-TCP-00056.tbs-concept": 2,
+    "TBS-TCP-00056.tbs-steps": 2,
     "TBS-TCP-00056.tbs-exhibits": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "346aac3d1042",
   "answers": [
     {
-      "id": "TBS-TCP-00057.tbs-concept.v1",
+      "id": "TBS-TCP-00057.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Two penalty taxes target earnings a C corporation keeps instead of paying out: the accumulated earnings tax and the personal holding company tax.\n\n- **Accumulated earnings tax.** It is 20% of accumulated taxable income. A credit protects amounts kept for specific, feasible business needs.\n- **Personal holding company.** Five or fewer individuals own over 50% in value at some time in the last half of the year, and at least 60% of adjusted ordinary gross income is passive-type income. The tax is 20% of undistributed income.\n- **No overlap.** A personal holding company is not subject to the accumulated earnings tax.\n\nKestner Ridge operates a business, while Holdings must be tested for personal holding company status. See [Penalty taxes](/reg/taxation-of-entities/c-corporation#penalty-taxes) in the REG chapter on C corporations.",
+      "text": "Two penalty taxes target earnings a C corporation keeps instead of paying out: the accumulated earnings tax and the personal holding company tax.\n\n- **Accumulated earnings tax.** It is 20% of accumulated taxable income. A credit protects amounts kept for specific, feasible business needs, but only the part of those needs that earnings kept from earlier years do not already cover.\n- **Personal holding company.** Five or fewer individuals own over 50% in value at some time in the last half of the year, and at least 60% of adjusted ordinary gross income is passive-type income. The tax is 20% of undistributed income.\n- **No overlap.** A personal holding company is not subject to the accumulated earnings tax.\n\nKestner Ridge operates a business, while Holdings must be tested for personal holding company status. See [Penalty taxes](/reg/taxation-of-entities/c-corporation#penalty-taxes) in the REG chapter on C corporations.",
       "followups": [
         "What makes a business need reasonable?",
         "How do dividends reduce these taxes?",
         "What counts as personal holding company income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00057.tbs-steps.v1",
+      "id": "TBS-TCP-00057.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Suits and equipment loan (first table, B2, B3).** The Research Notes list both expected product liability losses and repaying business debt as reasonable needs, so both count.\n2. **Other uses (B4, B5, B6).** The loan to Martin is personal, the utility stocks are unrelated to the business, and the acquisition fund has no plan. None of these counts.\n3. **Credit (second table, B2).** Reasonable needs are the building, working capital, loan, and reserve: $900,000 + $650,000 + $250,000 + $260,000 = $2,060,000. Subtract prior earnings and profits of $1,900,000. The $160,000 credit is within the $516,200 limit.\n4. **Accumulated taxable income (B3).** Add back the deduction and subtract tax, dividends, and credit: $780,000 + $20,000 - $163,800 - $120,000 - $160,000 = $356,200.\n5. **Accumulated earnings tax (B4).** Apply the 20% tax rate to the accumulated taxable income: 20% × $356,200 = $71,240.\n6. **Ownership (third table, B2).** Martin, Paul, and three 5% holders own 75%, so five or fewer individuals own more than half.\n7. **Income test (B3).** Capital gain is left out of ordinary gross income of $330,000. Dividends and interest of $240,000 are 72.73% of it.\n8. **Undistributed income (B4).** Tax on the gain is $56,700 - $42,000 = $14,700, so the gain adjustment is $55,300. Then $270,000 + $90,000 - $56,700 - $55,300 - $30,000 = $218,000.\n9. **Personal holding company tax (B5).** Apply the 20% tax rate to the undistributed income: 20% × $218,000 = $43,600.",
+      "text": "1. **Suits and equipment loan (first table, B2, B3).** The Research Notes list both expected product liability losses and repaying business debt as reasonable needs, so both count.\n2. **Other uses (B4, B5, B6).** The loan to Martin is personal, the utility stocks are unrelated to the business, and the acquisition fund has no plan. None of these counts.\n3. **Credit (second table, B2).** Reasonable needs are the building, working capital, loan, and reserve: $900,000 + $650,000 + $250,000 + $260,000 = $2,060,000. Subtract prior earnings and profits of $1,900,000, leaving a credit of $160,000. The limit is current earnings and profits less dividends, $636,200 - $120,000 = $516,200, so it does not bind.\n4. **Accumulated taxable income (B3).** Add back the deduction and subtract tax, dividends, and credit: $780,000 + $20,000 - $163,800 - $120,000 - $160,000 = $356,200.\n5. **Accumulated earnings tax (B4).** Apply the 20% tax rate to the accumulated taxable income: 20% × $356,200 = $71,240.\n6. **Ownership (third table, B2).** Martin, Paul, and three 5% holders own 75%, so five or fewer individuals own more than half.\n7. **Income test (B3).** Ordinary gross income leaves out the capital gain: $180,000 + $60,000 + $90,000 = $330,000. Dividends and interest are $240,000, and $240,000 ÷ $330,000 = 72.73%.\n8. **Undistributed income (B4).** Without the gain, the tax would be 21% × $200,000 = $42,000, so the tax on the gain is $56,700 - $42,000 = $14,700. Subtract the gain net of that tax, $70,000 - $14,700 = $55,300. Then add back the dividends received deduction and subtract tax, the net gain, and dividends paid: $270,000 + $90,000 - $56,700 - $55,300 - $30,000 = $218,000.\n9. **Personal holding company tax (B5).** Apply the 20% tax rate to the undistributed income: 20% × $218,000 = $43,600.",
       "followups": [
         "Why doesn't the $250,000 minimum credit help Kestner Ridge?",
         "Why is the capital gain removed from the income test?",
         "Could a dividend remove Holdings' tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00057.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00057.tbs-concept": 1,
-    "TBS-TCP-00057.tbs-steps": 1,
+    "TBS-TCP-00057.tbs-concept": 2,
+    "TBS-TCP-00057.tbs-steps": 2,
     "TBS-TCP-00057.tbs-exhibits": 1
   }
 }

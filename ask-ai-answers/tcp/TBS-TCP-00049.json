@@ -3,28 +3,28 @@
   "hash": "a0cf4b6a406e",
   "answers": [
     {
-      "id": "TBS-TCP-00049.tbs-concept.v1",
+      "id": "TBS-TCP-00049.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A sale of a business is a separate sale of each asset, and each asset keeps its own character.\n\n- **Allocation.** Under the residual method, the price is assigned to the assets class by class up to fair value. Goodwill takes what is left.\n- **Ordinary items.** Cash-method receivables, inventory, §1245 recapture and a covenant not to compete give ordinary income.\n- **Building and land.** Business real property is §1231 property. Straight-line depreciation causes no §1250 recapture.\n- **Goodwill.** Self-created goodwill gives the seller capital gain.\n- **Buyer.** Goodwill and a covenant are both amortized over 15 years.\n\nHere the allocation in the agreement drives every gain. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
       "followups": [
-        "What is the residual method?",
+        "Which asset classes come before goodwill?",
         "Why is a covenant payment ordinary income?",
-        "How does a buyer amortize goodwill?"
+        "Must the buyer and seller agree on the allocation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00049.tbs-steps.v1",
+      "id": "TBS-TCP-00049.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Goodwill (first table, B2).** Under the residual method, goodwill takes what is left. First allocate to receivables $60,000, inventory $90,000, equipment, building and land $710,000, and the covenant $50,000. The total is $910,000, so goodwill gets $1,200,000 - $910,000 = $290,000.\n2. **Equipment and building gains (B3, B4).** Each gain is the Schedule A price minus adjusted basis. The equipment's is $210,000 - $140,000 = $70,000, and the building's is $380,000 - $255,000 = $125,000.\n3. **Ordinary income (B5).** Add receivables $60,000, inventory gain $20,000, equipment recapture $70,000 and the covenant $50,000, for $200,000.\n4. **Receivables (second table, B2).** They have no basis under the cash method, so choose ordinary income, not recapture.\n5. **Equipment (B3).** The gain is below the $160,000 depreciation, so choose §1245 recapture.\n6. **Building (B4).** It was depreciated straight-line, so there is no excess to recapture. Choose §1231 gain.\n7. **Covenant and goodwill (B5, B6).** A covenant payment is ordinary income, not recapture. Goodwill she built is long-term capital gain.\n8. **Lattice's request (third table, B2).** Moving $150,000 turns capital gain into ordinary income. Choose that answer, since Lattice amortizes both over 15 years anyway.",
+      "text": "1. **Goodwill (first table, B2).** Under the residual method, goodwill takes what is left. First allocate to receivables $60,000, inventory $90,000, and the covenant $50,000. The equipment, building and land take $210,000 + $380,000 + $120,000 = $710,000. The total is $910,000, so goodwill gets $1,200,000 - $910,000 = $290,000.\n2. **Equipment and building gains (B3, B4).** Each gain is the Schedule A price minus adjusted basis. The equipment's is $210,000 - $140,000 = $70,000, and the building's is $380,000 - $255,000 = $125,000.\n3. **Ordinary income (B5).** The inventory gain is $90,000 - $70,000 = $20,000. Add receivables $60,000, that $20,000, equipment recapture $70,000 and the covenant $50,000, for $200,000.\n4. **Receivables (second table, B2).** They have no basis under the cash method, so choose ordinary income, not recapture.\n5. **Equipment (B3).** The gain is below the $160,000 depreciation, so choose §1245 recapture.\n6. **Building (B4).** It was depreciated straight-line, so there is no excess to recapture. Choose §1231 gain.\n7. **Covenant and goodwill (B5, B6).** The covenant pays Odalys to stay out of the business, much like pay for services, so it is ordinary income, not recapture. Goodwill she built since 2005 is a capital asset that was never amortized, so it is long-term capital gain.\n8. **Lattice's request (third table, B2).** Moving $150,000 turns capital gain into ordinary income. Choose that answer, since Lattice amortizes both over 15 years anyway.",
       "followups": [
         "How much of the building gain is taxed at 25%?",
         "Why is there no recapture on the receivables?",
         "What if the goodwill had been purchased?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00049.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00049.tbs-concept": 1,
-    "TBS-TCP-00049.tbs-steps": 1,
+    "TBS-TCP-00049.tbs-concept": 2,
+    "TBS-TCP-00049.tbs-steps": 2,
     "TBS-TCP-00049.tbs-exhibits": 1
   }
 }

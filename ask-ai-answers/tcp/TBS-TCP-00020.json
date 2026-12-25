@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00020.tbs-steps.v1",
+      "id": "TBS-TCP-00020.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Land (Table 1, B2).** Value less basis is $500,000 - $150,000 = $350,000. The smaller mortgage does not change it.\n2. **Truck (B3).** Enter 0. Nadia owns over 50%, the truck goes only to Nadia, and it was a recent §351 contribution.\n3. **Equipment and securities (B4, B5).** The equipment gains $120,000 - $40,000 = $80,000. The securities lose $90,000 - $130,000, so enter -40,000, allowed because Owen holds only 30%.\n4. **Character (second table, B2).** It is ordinary income under §1245, since past depreciation of $160,000 exceeds the gain.\n5. **Tax (third table, B2).** Combine the two gains and the securities loss: $350,000 + $80,000 - $40,000 = $390,000 of taxable income. The tax is 21% × $390,000 = $81,900.\n6. **Nadia's gain (B3).** Add cash, land, and truck, less the mortgage: $130,000 + $500,000 + $30,000 - $100,000 = $560,000. Subtract basis: $560,000 - $180,000 = $380,000.\n7. **Owen's loss (B4).** Owen receives equipment, securities, and cash worth $120,000 + $90,000 + $30,000 = $240,000. The stock basis is $260,000, so enter -20,000.\n8. **New bases (B5, B6).** Both take fair market value: $500,000 for the land and $120,000 for the equipment.",
+      "text": "1. **Land (Table 1, B2).** Value less basis is $500,000 - $150,000 = $350,000. The smaller mortgage does not change it.\n2. **Truck (B3).** Enter 0. Nadia owns over 50%, the truck goes only to Nadia, and it was a recent §351 contribution.\n3. **Equipment and securities (B4, B5).** The equipment gains $120,000 - $40,000 = $80,000. The securities lose $90,000 - $130,000, so enter -40,000, allowed because Owen holds only 30%.\n4. **Character (second table, B2).** Past depreciation is $200,000 - $40,000 = $160,000, which exceeds the gain, so all of the gain is ordinary income under §1245.\n5. **Tax (third table, B2).** With no earlier §1231 losses, the land's §1231 gain is treated as long-term capital gain, so the capital loss on the securities can offset it. Taxable income is $350,000 + $80,000 - $40,000 = $390,000. The tax is 21% × $390,000 = $81,900.\n6. **Nadia's gain (B3).** Add cash, land, and truck, less the mortgage: $130,000 + $500,000 + $30,000 - $100,000 = $560,000. Subtract basis: $560,000 - $180,000 = $380,000.\n7. **Owen's loss (B4).** Owen receives equipment, securities, and cash worth $120,000 + $90,000 + $30,000 = $240,000. The stock basis is $260,000, so enter -20,000.\n8. **New bases (B5, B6).** Both take fair market value: $500,000 for the land and $120,000 for the equipment.",
       "followups": [
         "What if the truck had gone to Owen?",
         "Why can Owen deduct a liquidation loss?",
         "Why doesn't the mortgage change Nadia's land basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00020.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00020.tbs-concept": 1,
-    "TBS-TCP-00020.tbs-steps": 1,
+    "TBS-TCP-00020.tbs-steps": 2,
     "TBS-TCP-00020.tbs-exhibits": 1
   }
 }

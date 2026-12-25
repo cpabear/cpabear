@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00037.tbs-steps.v1",
+      "id": "TBS-TCP-00037.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Partnership loss (B2).** From the Business Plan Summary, each share is 50% × $260,000 = $130,000. Basis is $50,000 cash plus $200,000 guaranteed debt, so all of it is deductible.\n2. **S corporation loss (B3).** A guarantee adds no basis, so only the $50,000 of stock basis is deductible.\n3. **C corporation (B4).** A C corporation's loss stays inside the corporation, so each owner deducts 0.\n4. **C corporation total (second table, B2).** The Projection for a Profitable Year gives salaries of $160,000. Corporate tax is 21% × $200,000 = $42,000. Dividend tax is 18.8% × $158,000 = $29,704, and salary tax is 32% × $160,000 = $51,200. Together that is $122,904.\n5. **S corporation total (B3).** The $200,000 pass-through less its 20% deduction is $160,000. Add the salaries and tax at 32%: 32% × $320,000 = $102,400.\n6. **Partnership income tax (B4).** All $360,000 is qualified business income. After the 20% deduction, $288,000 remains, and 32% of it is $92,160.\n7. **Self-employment tax (B5).** Each partner's share is $180,000, so each pays $180,000 × 92.35% × 15.3% = $25,433. Both together pay $50,866.\n8. **Loss question (third table, B2).** Choose that a guarantee gives no basis and only a shareholder's direct loans do.\n9. **Lowest total (B3).** Add payroll taxes to income taxes. FICA on $160,000 of salaries is $24,480, giving $126,880 for the S corporation and $147,384 for the C corporation. The partnership totals $143,026. Choose the S corporation.",
+      "text": "1. **Partnership loss (B2).** From the Business Plan Summary, each share is 50% × $260,000 = $130,000. Basis is $50,000 cash plus $200,000 guaranteed debt, so all of it is deductible.\n2. **S corporation loss (B3).** A guarantee adds no basis, so only the $50,000 of stock basis is deductible.\n3. **C corporation (B4).** A C corporation's loss stays inside the corporation, so each owner deducts 0.\n4. **C corporation total (second table, B2).** The Projection for a Profitable Year gives salaries of $160,000. Corporate taxable income is $360,000 - $160,000 = $200,000, and the tax is 21% × $200,000 = $42,000. The rest, $200,000 - $42,000 = $158,000, is paid as dividends. Dividend tax is 18.8% × $158,000 = $29,704, and salary tax is 32% × $160,000 = $51,200. Together that is $122,904.\n5. **S corporation total (B3).** The $200,000 pass-through less its 20% deduction is $160,000. Add the salaries and tax at 32%: 32% × $320,000 = $102,400.\n6. **Partnership income tax (B4).** All $360,000 is qualified business income. After the 20% deduction, $288,000 remains, and 32% of it is $92,160.\n7. **Self-employment tax (B5).** Both owners work full time in the business, so their shares are self-employment income. Each partner's share is $180,000, so each pays $180,000 × 92.35% × 15.3% = $25,433. Both together pay $50,866.\n8. **Loss question (third table, B2).** Choose that a guarantee gives no basis and only a shareholder's direct loans do.\n9. **Lowest total (B3).** Add payroll taxes to income taxes. FICA on $160,000 of salaries is $24,480, giving $126,880 for the S corporation and $147,384 for the C corporation. The partnership totals $143,026. Choose the S corporation.",
       "followups": [
         "What happens to the suspended S corporation loss?",
         "Why is the partnership's income tax the lowest?",
         "Why don't salaries count as qualified business income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00037.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00037.tbs-concept": 1,
-    "TBS-TCP-00037.tbs-steps": 1,
+    "TBS-TCP-00037.tbs-steps": 2,
     "TBS-TCP-00037.tbs-exhibits": 1
   }
 }

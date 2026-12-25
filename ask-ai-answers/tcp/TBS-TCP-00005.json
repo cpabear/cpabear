@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00005.tbs-steps.v1",
+      "id": "TBS-TCP-00005.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Current-year tax (B2).** The projection's total of $100,600 includes all four taxes that count.\n2. **Required annual payment (B3).** Ninety percent of this year's tax is 90% × $100,600 = $90,540. Since 2025 AGI exceeded $150,000, the prior-year figure is 110% × $76,000 = $83,600. Use the smaller, $83,600.\n3. **Installment (B4).** Each of the four installments is one quarter of the required payment: $83,600 × 25% = $20,900.\n4. **December withholding (B5).** Projected withholding is $46,010 income tax plus $990 Additional Medicare Tax, or $47,000. With $15,000 of estimates, the shortfall is $83,600 - $47,000 - $15,000 = $21,600. Extra withholding spreads evenly, so no installment is short.\n5. **April balance (B6).** Subtract the withholding, estimates, and extra withholding from the total tax: $100,600 - $47,000 - $15,000 - $21,600 = $17,000.\n6. **2027 payment (B7).** The 2026 AGI of $476,875 exceeds $150,000, so the prior-year test uses 110% of this year's tax: 110% × $100,600 = $110,660.\n7. **Medicare withholding (second table, B2).** The $990 is withholding, treated as paid in equal parts.\n8. **June estimate (B3).** An estimate counts on the date it is paid.\n9. **Social Security (B4).** It is neither part of the tax nor a payment of it.\n10. **January payment instead (B5).** The first three installments stay short until January 15, so they are penalized until then. The January payment covers the fourth on time. Choose a penalty on the first three only.",
+      "text": "1. **Current-year tax (B2).** The projection's total of $100,600 includes all four taxes that count.\n2. **Required annual payment (B3).** Ninety percent of this year's tax is 90% × $100,600 = $90,540. Since 2025 AGI exceeded $150,000, the prior-year figure is 110% × $76,000 = $83,600. Use the smaller, $83,600.\n3. **Installment (B4).** Each of the four installments is one quarter of the required payment: $83,600 × 25% = $20,900.\n4. **December withholding (B5).** Projected withholding is $46,010 income tax plus $990 Additional Medicare Tax, or $47,000. With $15,000 of estimates, the shortfall is $83,600 - $47,000 - $15,000 = $21,600. Extra withholding spreads evenly, so no installment is short.\n5. **April balance (B6).** Subtract the withholding, estimates, and extra withholding from the total tax: $100,600 - $47,000 - $15,000 - $21,600 = $17,000.\n6. **2027 payment (B7).** The 2026 AGI of $476,875 exceeds $150,000, so the prior-year test uses 110% of this year's tax: 110% × $100,600 = $110,660.\n7. **Medicare withholding (second table, B2).** The $990 is withholding, treated as paid in equal parts.\n8. **June estimate (B3).** An estimate counts on the date it is paid.\n9. **Social Security (B4).** It is neither part of the tax nor a payment of it.\n10. **January payment instead (B5).** Without the extra withholding, each of the first three dates has only $47,000 ÷ 4 + $5,000 = $16,750 paid, against $20,900 required. Those installments stay short until January 15, so they are penalized until then. The January payment covers the fourth on time. Choose a penalty on the first three only.",
       "followups": [
         "Why doesn't a January payment cure earlier shortfalls?",
-        "How much would Simone pay in January?",
+        "Would extra withholding in January 2027 count for 2026?",
         "What if 2026 tax ends higher than projected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00005.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00005.tbs-concept": 1,
-    "TBS-TCP-00005.tbs-steps": 1,
+    "TBS-TCP-00005.tbs-steps": 2,
     "TBS-TCP-00005.tbs-exhibits": 1
   }
 }
