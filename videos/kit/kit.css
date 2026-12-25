@@ -161,7 +161,6 @@ td .sub { display: block; }
 .plot .base { left: 0; right: 0; height: 3px; background: var(--text); }
 .plot .colbar { border-radius: 8px 8px 0 0; transform-origin: center bottom; }
 .plot .brbar { border-radius: 8px; }
-.plot .link { height: 2px; background: #8d949e; }
 .plot .val { text-align: center; line-height: 1.2; font-weight: 600; white-space: nowrap; }
 .plot .lab { text-align: center; line-height: 1.2; }
 .legend { display: flex; gap: 1.6em; } .legend span { display: flex; align-items: center; gap: 0.4em; } .legend i { width: 0.8em; height: 0.8em; border-radius: 0.2em; }
