@@ -3,16 +3,16 @@
   "hash": "335fdd63b59e",
   "answers": [
     {
-      "id": "TBS-REG-00020.tbs-concept.v1",
+      "id": "TBS-REG-00020.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The business's form and the person's role decide who can bind it and who must pay its debts.\n\n- **Partner authority.** Ordinary-course acts bind a partnership unless the third party knew of a limit. Other acts need the partners' authorization.\n- **Partner liability.** General partners are personally liable. A limited partner can be, if the partner takes control and the third party reasonably believes the partner is general.\n- **Promoters.** A promoter stays liable until a novation.\n- **Conflicts.** Approval by disinterested directors after full disclosure protects the deal.\n- **Winding up.** Creditors, including partner lenders, come before capital.\n\nThe families' questions apply one rule each. See [Comparison of Business Structures](/reg/business-law/business-structures#comparison-of-business-structures).",
+      "text": "The business's form and the person's role decide who can bind it and who must pay its debts.\n\n- **Partner authority.** Ordinary-course acts bind a partnership unless the third party knew of a limit. Other acts need the partners' authorization.\n- **Partner liability.** General partners are personally liable. A limited partner can be, if the partner takes control and the third party reasonably believes the partner is general.\n- **Promoters.** A promoter stays liable on a contract signed before incorporation until the other party agrees to a release (a novation).\n- **Conflicts.** Approval by disinterested directors after full disclosure protects the deal.\n- **Profits and winding up.** If the agreement is silent, limited partnership profits follow contributions received. In winding up, creditors, including partner lenders, come before capital.\n\nThe families' questions apply one rule each. See [Comparison of Business Structures](/reg/business-law/business-structures#comparison-of-business-structures).",
       "followups": [
         "How does an LLC differ from an S corporation?",
         "When does a court pierce the corporate veil?",
         "What happens when a partner dissociates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00020.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00020.tbs-concept": 1,
+    "TBS-REG-00020.tbs-concept": 2,
     "TBS-REG-00020.tbs-steps": 1,
     "TBS-REG-00020.tbs-exhibits": 1
   }

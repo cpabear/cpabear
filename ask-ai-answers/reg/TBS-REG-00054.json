@@ -3,28 +3,28 @@
   "hash": "9bc23d3b5710",
   "answers": [
     {
-      "id": "TBS-REG-00054.tbs-concept.v1",
+      "id": "TBS-REG-00054.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Each question turns on who owes a duty, who was harmed, or who has authority to act.\n\n- **Directors.** The business judgment rule protects an informed, good-faith decision without a conflict, even if it loses money. Taking the corporation's opportunity breaches loyalty.\n- **Shareholders.** Inspecting records takes a written request with a proper purpose. A harm to the corporation needs a derivative suit. A harm to one shareholder supports a direct suit.\n- **LLCs.** In a manager-managed LLC, being a member gives no authority to bind it.\n- **Partners.** A new partner is not personally liable for earlier partnership debts.\n\nTeresa's six questions each fit one of these rules. See [Fiduciary Duties of Managers](/reg/business-law/business-structures#fiduciary-duties-of-managers).",
+      "text": "Each question turns on who owes a duty, who was harmed, or who has authority to act.\n\n- **Directors.** The business judgment rule protects an informed, good-faith decision without a conflict, even if it loses money. A director who takes a business opportunity that belongs to the corporation, without first offering it to the corporation, breaches the duty of loyalty.\n- **Shareholders.** Inspecting records takes a written request with a proper purpose. A harm to the corporation needs a derivative suit. A harm to one shareholder supports a direct suit.\n- **LLCs.** In a manager-managed LLC, being a member gives no authority to bind it.\n- **Partners.** A new partner is not personally liable for earlier partnership debts.\n\nTeresa's six questions each fit one of these rules. See [Fiduciary Duties of Managers](/reg/business-law/business-structures#fiduciary-duties-of-managers).",
       "followups": [
         "What makes a shareholder suit derivative instead of direct?",
         "When may a court pierce the corporate veil?",
         "What does a partner's joint and several liability mean?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00054.tbs-steps.v1",
+      "id": "TBS-REG-00054.tbs-steps.v2",
       "preset": "tbs-steps",
       "text": "1. **\"Because the board reviewed\".** The minutes show two meetings, expert reports, and no interested director. The business judgment rule applies, so keep the original text.\n2. **\"Lyle acted properly\".** Lyle learned of the need at a board meeting and bought the building himself. Choose that he likely breached loyalty by taking the opportunity.\n3. **\"Because you own only 3%\".** Inspection does not depend on share size. Choose that the written, good-faith request for a proper purpose entitles Teresa to those records.\n4. **\"You must also have held\".** No holding period or approval applies, so delete the text.\n5. **\"Before suing\".** A written demand and a 90-day wait, with its two exceptions, is right. Keep the original.\n6. **\"If you win\".** A derivative recovery goes to Juniper Ridge, though the court may order it to pay Teresa's reasonable expenses. Choose that version.\n7. **\"Your claim for the unpaid June dividend\".** The declared dividend went unpaid to Teresa alone, so choose a direct suit.\n8. **\"The LLC is bound\".** The LLC is manager-managed and Tomas is not a manager. Choose that signing alone does not bind it.\n9. **\"Ben Okoye is personally liable\".** The 2024 loan predates Ben's March 2026 admission. Choose no personal liability, though the $50,000 contribution is at risk.\n10. **\"For the $30,000 owed\".** This July 2026 debt came after Ben joined. Partnership assets come first, then any partner for the full amount. Keep the original.",
       "followups": [
         "Why is Ben's contribution still at risk?",
-        "How long must a shareholder wait after a written demand?",
+        "Which shareholders may bring a derivative suit?",
         "Who can bind a member-managed LLC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00054.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00054.tbs-concept": 1,
-    "TBS-REG-00054.tbs-steps": 1,
+    "TBS-REG-00054.tbs-concept": 2,
+    "TBS-REG-00054.tbs-steps": 2,
     "TBS-REG-00054.tbs-exhibits": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "cee657798842",
   "answers": [
     {
-      "id": "TBS-REG-00034.tbs-concept.v1",
+      "id": "TBS-REG-00034.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "How an activity or a casualty is taxed depends first on its character: business, hobby, or personal.\n\n- **Profit motive.** A profit in 3 of the 5 years ending with the current year presumes a business. Without it, all the facts decide.\n- **Not for profit.** Income is taxed as other income, but expenses beyond cost of goods sold are not deductible.\n- **Personal casualty gain.** Insurance above basis is a gain.\n- **Personal casualty loss.** Outside a declared disaster, it is allowed only against personal casualty gains. Each event has a $100 floor.\n- **Netting.** If gains exceed losses, all are capital gains and losses, with no 10%-of-AGI floor.\n\nCheck each sentence of Corinne's memo against these rules. See [Hobby Losses (§183)](/reg/taxation-of-individuals/loss-limitations#hobby-losses-183).",
+      "text": "How an activity or a casualty is taxed depends first on its character: business, hobby, or personal.\n\n- **Profit motive.** A profit in 3 of the 5 years ending with the current year creates a presumption that the activity is for profit. Without that presumption, all the facts decide.\n- **Not for profit.** Income is taxed as other income, but expenses beyond cost of goods sold are not deductible.\n- **Personal casualty gain.** Insurance above basis is a gain.\n- **Personal casualty loss.** Outside a declared disaster, it is allowed only against personal casualty gains. Each event has a $100 floor.\n- **Netting.** If gains exceed losses, all are capital gains and losses, with no 10%-of-AGI floor.\n\nCheck each sentence of Corinne's memo against these rules. See [Hobby Losses (§183)](/reg/taxation-of-individuals/loss-limitations#hobby-losses-183).",
       "followups": [
         "What factors show a profit motive?",
         "How is a personal casualty loss measured?",
         "Can a gain from insurance be deferred?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00034.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00034.tbs-concept": 1,
+    "TBS-REG-00034.tbs-concept": 2,
     "TBS-REG-00034.tbs-steps": 1,
     "TBS-REG-00034.tbs-exhibits": 1
   }

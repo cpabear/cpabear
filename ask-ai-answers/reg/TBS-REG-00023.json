@@ -3,16 +3,16 @@
   "hash": "11b87166d2cc",
   "answers": [
     {
-      "id": "TBS-REG-00023.tbs-concept.v1",
+      "id": "TBS-REG-00023.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Everything you receive is gross income unless a specific rule excludes it. So test each item for an exclusion, and check how far that exclusion reaches.\n\n- **Interest and gifts.** State and local bond interest and gifts received are excluded. U.S. Treasury interest is federally taxable.\n- **Recoveries.** A refund of a deducted tax is income only to the extent the deduction helped. Damages for a physical injury are excluded, but punitive damages are not.\n- **Payments with a taxable part.** Interest inside life insurance installments is taxable. So is scholarship money for room and board.\n- **Fringe benefits.** Group-term life, employee discounts, small gifts, and service awards are excluded only within limits.\n\nSeveral Ledesma items are only partly taxable, so split them. See [Major Exclusions](/reg/taxation-of-individuals/gross-income#major-exclusions).",
+      "text": "Everything you receive is gross income unless a specific rule excludes it. So test each item for an exclusion, and check how far that exclusion reaches.\n\n- **Interest and gifts.** State and local bond interest and gifts received are excluded. U.S. Treasury interest is federally taxable.\n- **Recoveries.** A refund of a deducted tax is income only to the extent the deduction helped. Damages for a physical injury are excluded, but punitive damages are not.\n- **Payments with a taxable part.** Interest inside life insurance installments is taxable. So is scholarship money for room and board.\n- **Fringe benefits.** Exclusions cover the first $50,000 of group-term life, employee discounts up to the employer's gross profit percentage, small noncash gifts, and limited service awards. Gift cards are taxable.\n\nSeveral Ledesma items are only partly taxable, so split them. See [Major Exclusions](/reg/taxation-of-individuals/gross-income#major-exclusions).",
       "followups": [
         "How does the tax benefit rule work?",
         "Why are punitive damages always taxable?",
         "Which fringe benefits are de minimis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00023.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00023.tbs-concept": 1,
+    "TBS-REG-00023.tbs-concept": 2,
     "TBS-REG-00023.tbs-steps": 1,
     "TBS-REG-00023.tbs-exhibits": 1
   }

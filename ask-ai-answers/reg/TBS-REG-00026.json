@@ -3,16 +3,16 @@
   "hash": "e31757408432",
   "answers": [
     {
-      "id": "TBS-REG-00026.tbs-concept.v1",
+      "id": "TBS-REG-00026.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "Adjustments to income are deductions subtracted from gross income to reach AGI. You can take them even with the standard deduction.\n\n- **Educator expenses.** Unreimbursed classroom costs of an eligible teacher, up to the cap.\n- **HSA.** Spouses with family coverage share one limit. Employer contributions reduce it, and each spouse 55 or older may add a catch-up to their own HSA. An excess bears a 6% excise tax while it remains.\n- **Self-employment tax.** Half of it is an adjustment.\n- **Others.** An early withdrawal penalty is deductible in full. Student loan interest is capped at $2,500 and phases out with income.\n\nBuild each Ashgrove adjustment separately, then subtract the total from gross income. See [Adjustments to Gross Income](/reg/taxation-of-individuals/adjustments-and-deductions#adjustments-to-gross-income).",
       "followups": [
         "Who counts as an eligible educator?",
         "How is self-employment tax computed?",
-        "Who can make an HSA catch-up contribution?"
+        "Who is eligible to contribute to an HSA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00026.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00026.tbs-concept": 1,
+    "TBS-REG-00026.tbs-concept": 2,
     "TBS-REG-00026.tbs-steps": 1,
     "TBS-REG-00026.tbs-exhibits": 1
   }

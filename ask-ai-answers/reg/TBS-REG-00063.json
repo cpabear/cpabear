@@ -3,16 +3,16 @@
   "hash": "144468ee7539",
   "answers": [
     {
-      "id": "TBS-REG-00063.tbs-concept.v1",
+      "id": "TBS-REG-00063.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Under Article 9, first ask when an interest attached, then how it was perfected, and only then who has priority.\n\n- **Attachment.** It needs value, the debtor's rights in the collateral, and a signed security agreement or the secured party's possession.\n- **Perfection.** It usually takes filing, but possession can work, and a purchase money interest (PMSI) in consumer goods is automatic.\n- **Priority.** The first to file or perfect usually wins. A PMSI can jump ahead if it meets timing rules, which for inventory also require notice.\n- **Buyers.** A buyer in the ordinary course takes free of the seller's security interest.\n\nHere, sort each item of collateral by how Lowmoor or the buyer uses it. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
+      "text": "Under Article 9, first ask when an interest attached, then how it was perfected, and only then who has priority.\n\n- **Attachment.** It needs value, the debtor's rights in the collateral, and a signed security agreement or the secured party's possession.\n- **Perfection.** It usually takes filing, but possession can work, and it cannot come before attachment. A purchase money security interest (PMSI), which secures the price of the goods, is perfected automatically in consumer goods.\n- **Priority.** The first to file or perfect usually wins. A PMSI in equipment jumps ahead if it is perfected within 20 days after delivery. A PMSI in inventory jumps ahead only if it is perfected, and the earlier secured party is notified, before delivery.\n- **Buyers.** A buyer in the ordinary course takes free of a security interest the seller created.\n\nHere, sort each item of collateral by how Lowmoor or the buyer uses it. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
       "followups": [
-        "What makes a security interest a PMSI?",
+        "What is an after-acquired property clause?",
         "Why does filing early matter?",
         "Who is a buyer in the ordinary course?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00063.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00063.tbs-concept": 1,
+    "TBS-REG-00063.tbs-concept": 2,
     "TBS-REG-00063.tbs-steps": 1,
     "TBS-REG-00063.tbs-exhibits": 1
   }

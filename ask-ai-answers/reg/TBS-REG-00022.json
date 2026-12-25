@@ -3,16 +3,16 @@
   "hash": "f13bd916197e",
   "answers": [
     {
-      "id": "TBS-REG-00022.tbs-concept.v1",
+      "id": "TBS-REG-00022.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Tax basis is recovered over a period and method that depend on the type of asset.\n\n- **Buying a business.** Under the residual method, identifiable assets take their fair market values. The rest of the price is goodwill.\n- **Section 197 intangibles.** Goodwill, customer lists, trade names, and covenants made with a business purchase are amortized over 15 years, whatever their contract term or book treatment. Count from the month of acquisition.\n- **Buildings.** Use straight-line with the mid-month convention: 27.5 years for residential rental property, 39 years for nonresidential. A building is residential if dwelling units give at least 80% of its gross rent. Land is not depreciated.\n\nTallgrass bought a business and a mixed-use building and sold a store, so classify each asset first. See [Section 197 Intangibles](/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles).",
+      "text": "Tax basis is recovered over a period and method that depend on the type of asset.\n\n- **Buying a business.** Under the residual method, identifiable assets take their fair market values. The rest of the price is goodwill.\n- **Section 197 intangibles.** Goodwill, customer lists, trade names, and covenants made with a business purchase are amortized over 15 years, whatever their contract term or book treatment. Count from the month of acquisition.\n- **Buildings.** Use straight-line: 27.5 years for residential rental property, 39 years for nonresidential. A building is residential if dwelling units give at least 80% of its gross rent. The mid-month convention counts half of the month a building is placed in service or sold. Land is not depreciated.\n\nTallgrass bought a business and a mixed-use building and sold a store, so classify each asset first. See [Section 197 Intangibles](/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles).",
       "followups": [
         "Why is goodwill amortized for tax but not for books?",
-        "How does the mid-month convention work?",
-        "When is a mixed-use building residential rental property?"
+        "What if a Section 197 intangible becomes worthless early?",
+        "How does the mid-month convention differ from the half-year convention?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00022.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00022.tbs-concept": 1,
+    "TBS-REG-00022.tbs-concept": 2,
     "TBS-REG-00022.tbs-steps": 1,
     "TBS-REG-00022.tbs-exhibits": 1
   }

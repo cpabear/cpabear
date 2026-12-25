@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00055.tbs-steps.v1",
+      "id": "TBS-REG-00055.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Vehicle A use (first table, B2).** From the mileage log, business miles over total miles is 3,500 ÷ 10,000 = 35%.\n2. **Vehicle A depreciation (C2).** Use is now 50% or less, so apply the ADS year 2 rate: $36,000 × 35% × 20% = $2,520. This is under the reduced cap.\n3. **Vehicle B use (B3).** Commuting does not count, so business use is 12,600 ÷ 18,000 = 70%.\n4. **Vehicle B depreciation (C3).** Bonus applies to $52,000 × 70% = $36,400, but the first-year cap limits it to $20,300 × 70% = $14,210.\n5. **Vehicle C use (B4).** Leave out the commuting miles again, so business use is 4,600 ÷ 10,000 = 46%.\n6. **Vehicle C depreciation (C4).** The heavy SUV has no caps, but 46% use requires ADS: $60,000 × 46% × 10% = $2,760.\n7. **Recapture (second table, B2).** ADS would have allowed $36,000 × 80% × 10% = $2,880 for 2025. Subtract that from the depreciation claimed: $16,160 - $2,880 = $13,280.\n8. **Character (B3).** Recaptured depreciation is ordinary income, since nothing was sold.\n9. **Method for Vehicle C (B4).** Listed property used 50% or less takes ADS straight-line.",
+      "text": "1. **Vehicle A use (first table, B2).** From the mileage log, business miles over total miles is 3,500 ÷ 10,000 = 35%.\n2. **Vehicle A depreciation (C2).** Use is now 50% or less, so apply the ADS year 2 rate: $36,000 × 35% × 20% = $2,520. This is under the reduced cap.\n3. **Vehicle B use (B3).** Commuting does not count, so business use is 12,600 ÷ 18,000 = 70%.\n4. **Vehicle B depreciation (C3).** Bonus applies to $52,000 × 70% = $36,400, but the first-year cap limits it to $20,300 × 70% = $14,210.\n5. **Vehicle C use (B4).** Leave out the commuting miles again, so business use is 4,600 ÷ 10,000 = 46%.\n6. **Vehicle C depreciation (C4).** The heavy SUV has no caps, but 46% use requires ADS: $60,000 × 46% × 10% = $2,760.\n7. **Recapture (second table, B2).** Vehicle A's business use fell to 50% or less in 2026, so the 2025 depreciation above the ADS amount goes back into income. ADS would have allowed $36,000 × 80% × 10% = $2,880 for 2025. Subtract that from the depreciation claimed: $16,160 - $2,880 = $13,280.\n8. **Character (B3).** Recaptured depreciation is ordinary income, since nothing was sold.\n9. **Method for Vehicle C (B4).** Listed property used 50% or less takes ADS straight-line.",
       "followups": [
         "Where is the recaptured amount reported?",
         "What happens to Vehicle A's basis after recapture?",
         "Can a heavy SUV ever qualify for bonus depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00055.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00055.tbs-concept": 1,
-    "TBS-REG-00055.tbs-steps": 1,
+    "TBS-REG-00055.tbs-steps": 2,
     "TBS-REG-00055.tbs-exhibits": 1
   }
 }

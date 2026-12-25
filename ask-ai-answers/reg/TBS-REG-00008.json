@@ -3,28 +3,28 @@
   "hash": "4faaeb0c41fd",
   "answers": [
     {
-      "id": "TBS-REG-00008.tbs-concept.v1",
+      "id": "TBS-REG-00008.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "How you get property decides its starting basis.\n\n- **Purchase.** Cost, plus the costs of acquiring title. Loan costs are not included, and a lump sum is split by relative fair market value.\n- **Gift.** The donor's basis, plus gift tax on the appreciation. If value is below that basis, losses use the value, and a price in between gives no gain or loss.\n- **Inheritance.** Value at death, or on the alternate valuation date if elected.\n- **Converted to rental.** Depreciation starts from the lower of adjusted basis and value at conversion.\n\nMatch each property here to its rule. See [Gifted Property](/reg/property-transactions/determination-of-basis#gifted-property).",
+      "text": "How you get property decides its starting basis.\n\n- **Purchase.** Cost, plus the costs of acquiring title. Loan costs are not included, and a lump sum is split by relative fair market value.\n- **Gift.** The donor's basis, plus gift tax on the appreciation. If the value at the gift is below the donor's basis, a loss is figured from that value instead. A sale price between the two gives no gain or loss.\n- **Inheritance.** Value at death. If the executor elects the alternate valuation date, it is the value six months later, or on the date the property is distributed or sold if that comes first.\n- **Converted to rental.** Depreciation starts from the lower of adjusted basis and value at conversion.\n\nMatch each property here to its rule. See [Gifted Property](/reg/property-transactions/determination-of-basis#gifted-property).",
       "followups": [
         "When does a donee's holding period include the donor's?",
-        "What is the alternate valuation date?",
+        "When may an executor elect the alternate valuation date?",
         "Why are loan points left out of basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00008.tbs-steps.v1",
+      "id": "TBS-REG-00008.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Office building (B2).** From the Settlement Statement, add title costs to the price: $480,000 + $2,400 + $3,900 + $2,700 = $489,000. Points and taxes for Corinne's own period are not basis. The building's share is $489,000 × $390,000 ÷ $520,000 = $366,750.\n2. **Rosalind's land (B3).** The appreciation is $250,000 - $90,000 = $160,000. Add the gift tax on it to Rosalind's $90,000 basis: $92,400 × $160,000 ÷ $231,000 = $64,000. The basis is $154,000.\n3. **Bitterroot sale (B4, B5).** Value at the gift, $30,000, was below Wendell's $42,000, so the loss basis is $30,000: $26,500 - $30,000 = -$3,500. The holding period starts at the gift, January 20, so it is a short-term capital loss.\n4. **Sale at $36,000 (B6).** The price falls between the two bases, so there is no gain or loss. Enter 0.\n5. **Ashgrove shares (B7).** The alternate date was elected, and these were distributed before six months passed. Use the September 1 value: $184,000.\n6. **Former home (B8).** The house's adjusted basis is $380,000 - $80,000 + $25,000 = $325,000. Its value of $255,000 is lower, so enter 255,000.",
+      "text": "1. **Office building (B2).** From the Settlement Statement, add title costs to the price: $480,000 + $2,400 + $3,900 + $2,700 = $489,000. Points and taxes for Corinne's own period are not basis. The appraisal puts the building at $390,000 of a total $130,000 + $390,000 = $520,000, so its share is $489,000 × $390,000 ÷ $520,000 = $366,750.\n2. **Rosalind's land (B3).** The appreciation is $250,000 - $90,000 = $160,000. The gift tax on it is the tax paid times the appreciation over the taxable gift: $92,400 × $160,000 ÷ $231,000 = $64,000. Add that to Rosalind's basis: $90,000 + $64,000 = $154,000.\n3. **Bitterroot sale (B4, B5).** Value at the gift, $30,000, was below Wendell's $42,000, so the loss basis is $30,000: $26,500 - $30,000 = -$3,500. When that value is the basis, the holding period starts at the gift, January 20. She sold on September 14, within a year, so it is a short-term capital loss.\n4. **Sale at $36,000 (B6).** The basis for gain is $42,000 and the basis for loss is $30,000. The price falls between them, so there is no gain or loss. Enter 0.\n5. **Ashgrove shares (B7).** The alternate date was elected, and these were distributed before six months passed. Use the September 1 value: $184,000.\n6. **Former home (B8).** The house's adjusted basis is $380,000 - $80,000 + $25,000 = $325,000. Its value of $255,000 is lower, so enter 255,000.",
       "followups": [
-        "What would the basis be without the alternate valuation election?",
-        "Why is there neither gain nor loss at $36,000?",
-        "Which value applies when a home becomes a rental?"
+        "What would the Ashgrove basis be without the election?",
+        "How does Corinne recover the points on the loan?",
+        "What basis applies if Corinne later sells the former home?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00008.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00008.tbs-concept": 1,
-    "TBS-REG-00008.tbs-steps": 1,
+    "TBS-REG-00008.tbs-concept": 2,
+    "TBS-REG-00008.tbs-steps": 2,
     "TBS-REG-00008.tbs-exhibits": 1
   }
 }

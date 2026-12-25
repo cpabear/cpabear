@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00037.tbs-steps.v1",
+      "id": "TBS-REG-00037.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Federal tax (C2 of the first table).** The Income Statement shows current and deferred expense, and both are added back: $140,805 + $3,465 = $144,270.\n2. **Capital losses (C3).** The net loss of $18,000 - $7,000 = $11,000 cannot be deducted by a corporation, so add it.\n3. **Prepaid rent (C4).** The $24,000 received in December is taxable now but not yet book income. Enter $24,000.\n4. **Depreciation (C5, C9).** Tax depreciation is larger, so enter 0 on line 5a and $210,000 - $142,000 = $68,000 on line 8.\n5. **Meals and entertainment (C6).** Add back half the meals and all the golf outing: $9,000 + $6,500 = $15,500.\n6. **Other expenses (C7).** Add the fine $7,500, the premiums $4,800, bad debt above write-offs $31,000 - $19,000 = $12,000, and warranty above claims $26,000 - $21,500 = $4,500. The total is $28,800. State tax is deductible.\n7. **Line 7 (C8).** Only tax-exempt interest, $9,600, belongs, since the dividends are taxable.\n8. **Line 10 (C10).** Add book income and lines 2 through 5: $550,530 + $144,270 + $11,000 + $24,000 + $15,500 + $28,800 = $774,100. Subtract lines 7 and 8: $774,100 - $9,600 - $68,000 = $696,500.\n9. **Dividends-received deduction (B2 of the second table).** It is a special deduction, so choose deducted after line 28.",
+      "text": "1. **Federal tax (C2 of the first table).** The Income Statement shows current and deferred expense, and both are added back: $140,805 + $3,465 = $144,270.\n2. **Capital losses (C3).** The net loss of $18,000 - $7,000 = $11,000 cannot be deducted by a corporation, so add it.\n3. **Prepaid rent (C4).** The $24,000 received in December is taxable now but not yet book income. Enter $24,000.\n4. **Depreciation (C5, C9).** Tax depreciation is larger, so enter 0 on line 5a and $210,000 - $142,000 = $68,000 on line 8.\n5. **Meals and entertainment (C6).** Customer meals are only half deductible, and entertainment such as the golf outing is not deductible at all. Add back $9,000 + $6,500 = $15,500.\n6. **Other expenses (C7).** Add the fine, $7,500, and the life insurance premiums, $4,800, because neither is deductible. The return deducts only actual write-offs and claims paid. So also add the extra bad debt expense, $31,000 - $19,000 = $12,000, and the extra warranty expense, $26,000 - $21,500 = $4,500. The total is $28,800. Leave out state income tax, because the return deducts it.\n7. **Line 7 (C8).** Only tax-exempt interest, $9,600, belongs, since the dividends are taxable.\n8. **Line 10 (C10).** Add book income and lines 2 through 5: $550,530 + $144,270 + $11,000 + $24,000 + $15,500 + $28,800 = $774,100. Subtract lines 7 and 8: $774,100 - $9,600 - $68,000 = $696,500.\n9. **Dividends-received deduction (B2 of the second table).** It is a special deduction, so choose deducted after line 28.",
       "followups": [
-        "Why is state income tax not added back?",
+        "Which of these differences will never reverse?",
         "What happens to the net capital loss later?",
-        "Would fully exempt interest ever be taxed?"
+        "What if book depreciation were larger than tax depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00037.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00037.tbs-concept": 1,
-    "TBS-REG-00037.tbs-steps": 1,
+    "TBS-REG-00037.tbs-steps": 2,
     "TBS-REG-00037.tbs-exhibits": 1
   }
 }

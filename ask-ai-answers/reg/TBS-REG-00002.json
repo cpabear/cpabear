@@ -3,28 +3,28 @@
   "hash": "ea78a903dce4",
   "answers": [
     {
-      "id": "TBS-REG-00002.tbs-concept.v1",
+      "id": "TBS-REG-00002.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Preparer penalties have their own triggers and formulas. Section 6694 punishes understatements. Section 6695 punishes compliance failures with fixed amounts.\n\n- **Unreasonable position (§6694(a)).** The greater of $1,000 or 50% of the preparer's income from the return. A disclosed position needs only a reasonable basis, unless it is a tax shelter or reportable transaction.\n- **Willful or reckless conduct (§6694(b)).** The greater of $5,000 or 75% of that income, reduced by any §6694(a) penalty paid for the return.\n- **Compliance failures (§6695).** A set amount for each failure, some with a yearly cap.\n\nThe tax understated is never the base. Match each finding here to its penalty. See [Penalties on Tax Return Preparers](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#penalties-on-tax-return-preparers).",
+      "text": "Preparer penalties have their own triggers and formulas. Section 6694 punishes understatements. Section 6695 punishes compliance failures with fixed amounts.\n\n- **Unreasonable position (§6694(a)).** This applies when the preparer knew or should have known that an undisclosed position lacked substantial authority. The penalty is the greater of $1,000 or 50% of the preparer's income from the return. A disclosed position needs only a reasonable basis, unless it is a tax shelter or reportable transaction.\n- **Willful or reckless conduct (§6694(b)).** The greater of $5,000 or 75% of that income, reduced by any §6694(a) penalty paid for the return.\n- **Compliance failures (§6695).** A set amount for each failure, some with a yearly cap.\n\nThe tax understated is never the base. Match each finding here to its penalty. See [Penalties on Tax Return Preparers](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#penalties-on-tax-return-preparers).",
       "followups": [
         "What counts as willful or reckless conduct by a preparer?",
         "Who is a tax return preparer?",
         "Which credits trigger preparer due diligence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00002.tbs-steps.v1",
+      "id": "TBS-REG-00002.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Kemp (B2).** The position was undisclosed and lacked substantial authority. The penalty is the greater of $1,000 or half the $3,600 fee: 50% × $3,600 = $1,800.\n2. **Lusk (B3).** The position was disclosed on Form 8275 and had a reasonable basis, and it is no tax shelter or reportable transaction. No penalty applies, so enter 0.\n3. **Ortega (B4).** Half the fee is 50% × $1,500 = $750. That is below the $1,000 floor, so enter 1,000.\n4. **Pruett (B5).** The willful penalty is the greater of $5,000 or 75% of the $4,000 fee, which is $3,000, so it is $5,000. Subtract the $2,000 already paid under §6694(a): $5,000 - $2,000 = $3,000.\n5. **Missing PTINs (B6).** The Section 6695 Penalty Amounts exhibit charges $65 per return, capped at $33,000 a year. 540 × $65 = $35,100, so enter 33,000.\n6. **Refund checks (B7).** The penalty is $665 for each client check negotiated, with no yearly cap. Three checks give 3 × $665 = $1,995.\n7. **Due diligence (B8).** Penalties apply separately to head of household status, the earned income credit, the child tax credit, and the American opportunity credit. The child and dependent care credit is not covered. 4 × $665 = $2,660.\n8. **Unsigned returns (B9).** Each of the 9 paid returns costs $65: 9 × $65 = $585. The sister's return was free, so Kerr is not a preparer for it.",
+      "text": "1. **Kemp (B2).** The position was undisclosed and lacked substantial authority. The penalty is the greater of $1,000 or half the $3,600 fee: 50% × $3,600 = $1,800.\n2. **Lusk (B3).** The position was disclosed on Form 8275 and had a reasonable basis, and it is no tax shelter or reportable transaction. No penalty applies, so enter 0.\n3. **Ortega (B4).** This position was also undisclosed and lacked substantial authority, so the same penalty applies. Half the fee is 50% × $1,500 = $750. That is below the $1,000 floor, so enter 1,000.\n4. **Pruett (B5).** The willful penalty is the greater of $5,000 or 75% of the $4,000 fee, which is $3,000, so it is $5,000. Subtract the $2,000 already paid under §6694(a): $5,000 - $2,000 = $3,000.\n5. **Missing PTINs (B6).** The Section 6695 Penalty Amounts exhibit charges $65 per return, capped at $33,000 a year. 540 × $65 = $35,100, so enter 33,000.\n6. **Refund checks (B7).** The penalty is $665 for each client check negotiated, with no yearly cap. Three checks give 3 × $665 = $1,995.\n7. **Due diligence (B8).** Penalties apply separately to head of household status, the earned income credit, the child tax credit, and the American opportunity credit. The child and dependent care credit is not covered. 4 × $665 = $2,660.\n8. **Unsigned returns (B9).** Each of the 9 paid returns costs $65: 9 × $65 = $585. The sister's return was free, so Kerr is not a preparer for it.",
       "followups": [
         "Why is the understated tax not the penalty base?",
         "How does disclosure protect a preparer?",
         "Why are free returns outside the preparer rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00002.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00002.tbs-concept": 1,
-    "TBS-REG-00002.tbs-steps": 1,
+    "TBS-REG-00002.tbs-concept": 2,
+    "TBS-REG-00002.tbs-steps": 2,
     "TBS-REG-00002.tbs-exhibits": 1
   }
 }

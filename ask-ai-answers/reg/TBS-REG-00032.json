@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00032.tbs-steps.v1",
+      "id": "TBS-REG-00032.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Basis and required payment (B2 of the first table, B2 of the second).** The 2025 Return Summary shows AGI of $172,000, above $150,000, so the prior-year test is 110% × $30,000 = $33,000. That is less than 90% × $38,400 = $34,560. Choose 110% of the 2025 tax and enter $33,000.\n2. **Installment (B3).** Each of the four due dates requires one fourth of the annual payment: $33,000 ÷ 4 = $8,250.\n3. **April (B4).** Withholding of $12,000 counts as $3,000 on each date. With the $4,000 payment, April has $7,000, so the shortfall is $8,250 - $7,000 = $1,250.\n4. **June (B5).** The $7,000 paid for June first cures April's $1,250, leaving $5,750. The June shortfall is $8,250 - $5,750 = $2,500.\n5. **September (B6).** September has $3,000 + $6,000 = $9,000. After curing $2,500, $6,500 remains, so the shortfall is $8,250 - $6,500 = $1,750.\n6. **January (B7).** The $12,000 counted in January cures September's $1,750 and covers the whole $8,250 installment, so enter 0.\n7. **Penalty (B8).** Charge 7% on each shortfall until the next payment cures it. April is $1,250 × 7% × 61 ÷ 365 = $15. June is $2,500 × 7% × 92 ÷ 365 = $44. September is $1,750 × 7% × 122 ÷ 365 = $41. The total is $100.\n8. **All withholding instead (third table, B2).** $21,000 counts as $5,250 on each date. Cumulative payments then meet every cumulative requirement, so there is no penalty, because withholding is treated as paid in equal parts.",
+      "text": "1. **Basis and required payment (B2 of the first table, B2 of the second).** The 2025 Return Summary shows AGI of $172,000, above $150,000, so the prior-year test is 110% × $30,000 = $33,000. That is less than 90% × $38,400 = $34,560. Choose 110% of the 2025 tax and enter $33,000.\n2. **Installment (B3).** Each of the four due dates requires one fourth of the annual payment: $33,000 ÷ 4 = $8,250.\n3. **April (B4).** Withholding of $12,000 counts as $3,000 on each date. With the $4,000 payment, April has $7,000, so the shortfall is $8,250 - $7,000 = $1,250.\n4. **June (B5).** The $7,000 paid for June first cures April's $1,250, leaving $5,750. The June shortfall is $8,250 - $5,750 = $2,500.\n5. **September (B6).** September has $3,000 + $6,000 = $9,000. After curing $2,500, $6,500 remains, so the shortfall is $8,250 - $6,500 = $1,750.\n6. **January (B7).** The $12,000 counted in January cures September's $1,750 and covers the whole $8,250 installment, so enter 0.\n7. **Penalty (B8).** Charge 7% on each shortfall until the next payment cures it. April is $1,250 × 7% × 61 ÷ 365 = $15. June is $2,500 × 7% × 92 ÷ 365 = $44. September is $1,750 × 7% × 122 ÷ 365 = $41. The total is $100.\n8. **More withholding, no January payment (third table, B2).** Withholding is now $12,000 + $9,000 = $21,000, which counts as $5,250 on each date, even though the extra was withheld in December. Cumulative payments then meet every cumulative requirement, so there is no penalty, because withholding is treated as paid in equal parts.",
       "followups": [
         "Why doesn't the large January payment remove the penalty?",
         "Would electing actual withholding dates help the Laurents?",
         "When would the 100% prior-year test apply instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00032.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00032.tbs-concept": 1,
-    "TBS-REG-00032.tbs-steps": 1,
+    "TBS-REG-00032.tbs-steps": 2,
     "TBS-REG-00032.tbs-exhibits": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00012.tbs-steps.v1",
+      "id": "TBS-REG-00012.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The first table:\n\n1. **Arrowpoint (B2).** Velez signed in her own name for an undisclosed Quillan, with authority. Both are liable.\n2. **Northbay Linen (B3).** Okafor named Quillan and stayed within his authority, so only Quillan is liable.\n3. **Cyclist (B4).** A coffee stop on the route is a small detour within Lind's job, despite the rule. Both are liable.\n4. **Sunday move (B5).** Burris's personal 90-mile trip is a frolic, so only Burris is liable.\n5. **Florist van (B6).** Fairfield is an independent contractor, so Quillan is not liable. Mercer is, for his own negligence.\n6. **Spire Audio (B7).** Wilkes had no authority and Quillan refused approval, so only Wilkes is liable.\n7. **Ballroom (B8).** Faye made a false statement about the space Faye was hired to book. Both are liable, although Faye is a contractor and Quillan did not know.\n\nThe second table, using the three exhibits:\n\n8. **Velez's claim (B2).** Quillan owes the authorized survey cost, $28,000, plus coach travel, $2,350: $28,000 + $2,350 = $30,350. It owes nothing for the $900 upgrades, which were barred, or the $1,200 fence repair, which her carelessness caused.\n9. **Finder's fee (B3).** The Seller's Closing Statement shows a secret $15,000 fee. Loyalty requires Velez to hand over all of it: $15,000.\n10. **Settlement (B4).** Lind's negligence made Quillan pay, so Quillan may recover the full $18,000.",
+      "text": "The first table:\n\n1. **Arrowpoint (B2).** Velez signed in her own name, with authority, for a principal Arrowpoint did not know about. An undisclosed principal is bound by its agent's authorized contract, and the agent is liable because the third party dealt with her alone. Both are liable.\n2. **Northbay Linen (B3).** Okafor named Quillan and stayed within his authority, so only Quillan is liable.\n3. **Cyclist (B4).** A coffee stop on the route is a small detour within Lind's job, and Quillan's rule against stops does not change that. Quillan is liable for its employee's negligence, and Lind for her own. Both are liable.\n4. **Sunday move (B5).** Burris's personal 90-mile trip is a frolic, so only Burris is liable.\n5. **Florist van (B6).** Fairfield is an independent contractor, so Quillan is not liable. Mercer is, for his own negligence.\n6. **Spire Audio (B7).** Wilkes had no authority and Quillan refused approval, so only Wilkes is liable.\n7. **Ballroom (B8).** A principal answers for false statements on a subject its agent is authorized to speak about, and Faye was hired to book this space. Both are liable, although Faye is a contractor and Quillan did not know.\n\nThe second table, using the three exhibits:\n\n8. **Velez's claim (B2).** Quillan owes the authorized survey cost, $28,000, plus coach travel, $2,350: $28,000 + $2,350 = $30,350. It owes nothing for the $900 upgrades, which were barred, or the $1,200 fence repair, which her carelessness caused.\n9. **Finder's fee (B3).** The Seller's Closing Statement shows a secret $15,000 fee. Loyalty requires Velez to hand over all of it: $15,000.\n10. **Settlement (B4).** An agent must repay a principal for what the agent's own wrong made it pay. Lind's negligence cost Quillan the settlement, so it may recover the full $18,000.",
       "followups": [
         "Can Arrowpoint collect from both Velez and Quillan?",
         "Why is Quillan liable for a contractor's lie but not negligence?",
         "Must Quillan prove harm to recover the finder's fee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00012.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00012.tbs-concept": 1,
-    "TBS-REG-00012.tbs-steps": 1,
+    "TBS-REG-00012.tbs-steps": 2,
     "TBS-REG-00012.tbs-exhibits": 1
   }
 }

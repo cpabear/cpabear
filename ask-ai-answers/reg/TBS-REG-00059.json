@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00059.tbs-steps.v1",
+      "id": "TBS-REG-00059.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Delacroix Ceramics (first table, B2).** It has one individual owner and no election, so it is disregarded, on Corrine's Schedule C.\n2. **Kiln Supply (B3).** Its sole member is Delacroix Holdings, so its income goes on Holdings' Form 1120.\n3. **Glaze & Fire (B4).** The timely Form 2553 makes it an S corporation, filing Form 1120-S.\n4. **Tidewater (B5).** The 2023 corporate election still applies with one owner: C corporation, Form 1120.\n5. **Harborview (B6).** Its election took effect June 1, 2026, within the 75-day limit, so it is a C corporation filing Form 1120.\n6. **Saltgrass (B7).** Two members and no election make a partnership, filing Form 1065.\n7. **Tidewater timing (second table, B2).** Count 60 months from March 1, 2023: the earliest date is March 1, 2028. Corrine owned half then, so no exception applies.\n8. **Tidewater effect (B3).** An association that becomes disregarded is treated as liquidating into Corrine, which can produce taxable gain for both.\n9. **Harborview limit (B4).** An election effective at formation is not a change, so no limit applies.\n10. **Saltgrass S election (B5).** Every member of an S corporation must be eligible. Henrik is a nonresident alien, so answer No.",
+      "text": "1. **Delacroix Ceramics (first table, B2).** It has one individual owner and no election, so it is disregarded, on Corrine's Schedule C.\n2. **Kiln Supply (B3).** It has one member and no election, so it is disregarded too. Its member is Delacroix Holdings, not Corrine, so its income goes on Holdings' Form 1120.\n3. **Glaze & Fire (B4).** The timely Form 2553 makes it an S corporation, filing Form 1120-S.\n4. **Tidewater (B5).** The 2023 corporate election still applies with one owner: C corporation, Form 1120.\n5. **Harborview (B6).** Its election took effect June 1, 2026, within the 75-day limit, so it is a C corporation filing Form 1120.\n6. **Saltgrass (B7).** Two members and no election make a partnership, filing Form 1065.\n7. **Tidewater timing (second table, B2).** The earlier election took effect March 1, 2023, and a new one must wait 60 months: March 1, 2028. The IRS may allow an earlier change only when new owners hold more than 50%. Corrine already owned half when the 2023 election was filed, so that exception does not help.\n8. **Tidewater effect (B3).** An association that becomes disregarded is treated as liquidating into Corrine, which can produce taxable gain for both.\n9. **Harborview limit (B4).** An election effective at formation is not a change, so no limit applies.\n10. **Saltgrass S election (B5).** Every member of an S corporation must be eligible. Henrik is a nonresident alien, so answer No.",
       "followups": [
         "Why doesn't adding or losing members change an elected classification?",
         "How is gain figured when Tidewater liquidates?",
         "How could Saltgrass become eligible for S status?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00059.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00059.tbs-concept": 1,
-    "TBS-REG-00059.tbs-steps": 1,
+    "TBS-REG-00059.tbs-steps": 2,
     "TBS-REG-00059.tbs-exhibits": 1
   }
 }

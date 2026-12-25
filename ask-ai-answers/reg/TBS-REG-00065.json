@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00065.tbs-steps.v1",
+      "id": "TBS-REG-00065.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Medical (B2).** From the Medical Expense Log, add $12,700 - $1,500 + $1,300 + $2,600 + $5,400 = $20,500. Premiums paid pretax, whitening, the gym, and nonprescription items do not qualify. Subtract the 7.5% floor of $13,500: $7,000.\n2. **Investment interest (B3).** Net investment income is $2,400 + $1,100 = $3,500, which limits the $9,000 paid.\n3. **Carryforward (B4).** The interest that could not be deducted this year carries forward: $9,000 - $3,500 = $5,500.\n4. **Casualty (B5).** No disaster was declared and there are no casualty gains, so enter 0.\n5. **Charity (B6).** Stock is limited to 30% × $180,000 = $54,000. Add $6,000 cash for $60,000, then subtract the 0.5% floor of $900: $59,100.\n6. **Charity carryforward (B7).** The stock excess is $60,000 - $54,000 = $6,000. Because the 30% limit was exceeded, the $900 floor amount carries too: $6,900.\n7. **Total (B8).** Add $7,000, the confirmed $15,200 taxes and $14,800 mortgage interest, $3,500, $0, and $59,100: $99,600. This beats the $32,200 standard deduction.\n8. **Taxable income (B9).** Subtract the total itemized deductions from adjusted gross income: $180,000 - $99,600 = $80,400.",
+      "text": "1. **Medical (B2).** From the Medical Expense Log, add $12,700 - $1,500 + $1,300 + $2,600 + $5,400 = $20,500. Premiums paid pretax, whitening, the gym, and nonprescription items do not qualify. Subtract the floor, 7.5% × $180,000 = $13,500: $7,000.\n2. **Investment interest (B3).** The deduction cannot exceed net investment income. Without the election, qualified dividends and capital gain are left out, so only taxable interest and nonqualified dividends count: $2,400 + $1,100 = $3,500. That is less than the $9,000 paid, so deduct $3,500.\n3. **Carryforward (B4).** The interest that could not be deducted this year carries forward: $9,000 - $3,500 = $5,500.\n4. **Casualty (B5).** No disaster was declared and there are no casualty gains, so enter 0.\n5. **Charity (B6).** Stock is limited to 30% × $180,000 = $54,000. Add $6,000 cash for $60,000, then subtract the 0.5% floor of $900: $59,100.\n6. **Charity carryforward (B7).** The stock excess is $60,000 - $54,000 = $6,000. Because the 30% limit was exceeded, the $900 floor amount carries too: $6,900.\n7. **Total (B8).** Add $7,000, the confirmed $15,200 taxes and $14,800 mortgage interest, $3,500, $0, and $59,100: $99,600. This beats the $32,200 standard deduction.\n8. **Taxable income (B9).** Subtract the total itemized deductions from adjusted gross income: $180,000 - $99,600 = $80,400.",
       "followups": [
         "Why doesn't Maeve's volunteer time count?",
         "How long can the charitable carryforward last?",
         "What would a disaster declaration change for the tornado?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00065.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00065.tbs-concept": 1,
-    "TBS-REG-00065.tbs-steps": 1,
+    "TBS-REG-00065.tbs-steps": 2,
     "TBS-REG-00065.tbs-exhibits": 1
   }
 }

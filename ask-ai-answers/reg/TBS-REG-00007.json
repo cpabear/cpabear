@@ -3,28 +3,28 @@
   "hash": "f3ac86b40edc",
   "answers": [
     {
-      "id": "TBS-REG-00007.tbs-concept.v1",
+      "id": "TBS-REG-00007.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A CPA's ability to withhold or share client information depends on narrow privileges and on duties that protect the information.\n\n- **Section 7525.** It protects tax advice from a CPA only in noncriminal tax matters. It does not cover return preparation.\n- **Attorney's engagement.** Work done to help an attorney advise a client may fall under the attorney-client privilege, even in criminal matters.\n- **Fifth Amendment.** It is personal and does not stop an accountant from producing a client's documents.\n- **Disclosure and security.** Using return information for another purpose generally needs written consent. Large breaches of unencrypted data must be reported.\n\nCheck each passage of the memo against the matching rule. See [Privileged Communications](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privileged-communications).",
+      "text": "A CPA's ability to withhold or share client information depends on narrow privileges and on duties that protect the information.\n\n- **Section 7525.** It protects tax advice from a CPA only in noncriminal tax matters. It does not cover return preparation.\n- **State privilege.** A state's accountant-client privilege generally does not apply in a federal tax matter.\n- **Attorney's engagement.** Work done to help an attorney advise a client may fall under the attorney-client privilege, even in criminal matters.\n- **Fifth Amendment.** It is personal and does not stop an accountant from producing a client's documents.\n- **Disclosure and security.** Using return information for another purpose generally needs written consent. A breach of unencrypted information about 500 or more clients must be reported to the Federal Trade Commission.\n\nCheck each passage of the memo against the matching rule. See [Privileged Communications](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privileged-communications).",
       "followups": [
         "What is a Kovel arrangement?",
         "Who counts as a federally authorized tax practitioner?",
         "What is the difference between §6713 and §7216?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00007.tbs-steps.v1",
+      "id": "TBS-REG-00007.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Section 7525 protects our March 14...\"** This is CPA tax advice in a civil examination, so §7525 applies. Keep the original text.\n2. **\"The same privilege protects our workpapers...\"** Section 7525 does not reach return preparation. Choose the version saying the workpapers are not privileged.\n3. **\"Because §7525 also applies in criminal...\"** Criminal Investigation's summons is a criminal matter, where §7525 does not apply. Choose the version saying it does not protect the letter.\n4. **\"Mr. Ashby may assert his Fifth Amendment...\"** The privilege is personal and compels nothing from him. Choose the version saying he cannot use it to stop the firm producing his records.\n5. **\"In addition, our state's accountant-client...\"** A state accountant-client privilege generally does not apply in a federal tax matter. Delete the text.\n6. **\"If Ms. Okafor engages our firm...\"** Work for an attorney to help them advise a client may be privileged, even in criminal matters. Keep the original text.\n7. **\"Ms. Whitcombe's approval by phone...\"** An oral approval is not enough. Choose the version saying that before we send her return, she must sign and date a written consent naming the lender and the information.\n8. **\"Disclosing return information without...\"** A civil penalty under §6713 and a misdemeanor under §7216 are the right consequences. Keep the original text.\n9. **\"Because fewer than 1,000 clients' records...\"** The laptop held unencrypted data on 620 clients, over the 500 threshold. Choose the version requiring FTC notice as soon as possible, within 30 days of discovery.",
+      "text": "1. **\"Section 7525 protects our March 14...\"** This is CPA tax advice in a civil examination, so §7525 applies. Keep the original text.\n2. **\"The same privilege protects our workpapers...\"** Section 7525 does not reach return preparation. Choose the version saying the workpapers are not privileged.\n3. **\"Because §7525 also applies in criminal...\"** Criminal Investigation's summons is a criminal matter, where §7525 does not apply. Choose the version saying it does not protect the letter.\n4. **\"Mr. Ashby may assert his Fifth Amendment...\"** The privilege is personal, and the summons is addressed to the firm, so it compels nothing from him. Choose the version saying he cannot use it to stop the firm from producing his records.\n5. **\"In addition, our state's accountant-client...\"** A state accountant-client privilege generally does not apply in a federal tax matter. Delete the text.\n6. **\"If Ms. Okafor engages our firm...\"** When an attorney engages an accountant to help her advise a client, their confidential communications may come under the attorney-client privilege, even in criminal matters. Keep the original text.\n7. **\"Ms. Whitcombe's approval by phone...\"** An oral approval is not enough. Choose the version saying that before we send her return, she must sign and date a written consent naming the lender and the information.\n8. **\"Disclosing return information without...\"** A civil penalty under §6713 and a misdemeanor under §7216 are the right consequences. Keep the original text.\n9. **\"Because fewer than 1,000 clients' records...\"** The laptop held unencrypted data on 620 clients, over the 500 threshold. Choose the version requiring FTC notice as soon as possible, within 30 days of discovery.",
       "followups": [
         "Why can't the firm assert the client's Fifth Amendment privilege?",
         "What must a written consent to disclose include?",
         "Who must follow the FTC Safeguards Rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00007.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00007.tbs-concept": 1,
-    "TBS-REG-00007.tbs-steps": 1,
+    "TBS-REG-00007.tbs-concept": 2,
+    "TBS-REG-00007.tbs-steps": 2,
     "TBS-REG-00007.tbs-exhibits": 1
   }
 }

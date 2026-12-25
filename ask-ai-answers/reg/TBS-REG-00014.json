@@ -3,28 +3,28 @@
   "hash": "91482f9d21c1",
   "answers": [
     {
-      "id": "TBS-REG-00014.tbs-concept.v1",
+      "id": "TBS-REG-00014.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Under UCC Article 2, a sale of goods for $500 or more generally needs a writing signed by the party it is enforced against. Several exceptions apply.\n\n- **Merchant's confirmation.** Between merchants, a signed confirmation binds a recipient who does not object in writing within 10 days.\n- **Other exceptions.** Specially made goods once substantially begun, goods received and accepted, and admissions in court.\n- **Firm offers.** A merchant's signed promise to hold an offer open binds for at most three months.\n- **Added terms.** Between merchants, they join the contract unless they materially alter it, the offer limits acceptance, or the other side objects.\n\nTest each Tillery agreement and exchange against these separately. See [Statute of Frauds](/reg/business-law/sales-article-of-the-ucc#statute-of-frauds).",
+      "text": "Under UCC Article 2, a sale of goods for $500 or more generally needs a writing signed by the party it is enforced against. Several exceptions apply.\n\n- **Merchant's confirmation.** Between merchants, a signed confirmation binds a recipient who does not object in writing within 10 days.\n- **Special goods.** No writing is needed for goods made specially for the buyer, once the seller has substantially begun them.\n- **Partial exceptions.** An oral sale is also enforceable for goods received and accepted, or for the quantity admitted in court, but no further.\n- **Firm offers.** A merchant's signed promise to hold an offer open binds for at most three months.\n- **Added terms.** Between merchants, they join the contract unless they materially alter it, the offer limits acceptance to its own terms, or the other side objects.\n\nTest each Tillery agreement and exchange against these separately. See [Statute of Frauds](/reg/business-law/sales-article-of-the-ucc#statute-of-frauds).",
       "followups": [
         "What makes an added term a material alteration?",
         "What is a merchant's firm offer?",
         "Who counts as a merchant under Article 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00014.tbs-steps.v1",
+      "id": "TBS-REG-00014.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The first table, from the Schedule of Disputed Agreements:\n\n1. **Alder plywood (B2).** Tillery objected 14 days after receiving Alder's confirmation, past the 10 days. It is enforceable by merchant's written confirmation.\n2. **Lakeview cabinets (B3).** They carry Lakeview's logo, and work was well under way. They are specially manufactured goods.\n3. **Brisco vanities (B4).** Nothing is signed, so it is enforceable only to the extent of goods received and accepted.\n4. **Ridgeline slides (B5).** Ridgeline objected in writing 5 days after receipt and signed nothing else. Not enforceable.\n5. **Cormac lacquer (B6).** Cormac admits a contract in its court answer, so it is enforceable to the extent admitted.\n\nThe second table:\n\n6. **Vanity units (B2).** Brisco received and accepted only the first lot of vanities, so enter 15.\n7. **Lacquer gallons (B3).** Cormac admits 150 gallons, not 250, so enter 150.\n\nThe third table:\n\n8. **Cherry offer (B2).** It stayed irrevocable only to April 5. Alder revoked on May 8, before Tillery accepted, so there is no contract.\n9. **Order 7714 (B3).** Trade-standard late interest is not material, and Tillery did not object. The contract includes the added term.\n10. **Order 7731 (B4).** A warranty disclaimer is material. The contract forms without the added term.",
+      "text": "The first table, from the Schedule of Disputed Agreements:\n\n1. **Alder plywood (B2).** Tillery objected 14 days after receiving Alder's confirmation, past the 10 days. It is enforceable by merchant's written confirmation.\n2. **Lakeview cabinets (B3).** They carry Lakeview's logo, so Tillery could not sell them to others, and it had finished about 60% of the work. The agreement is enforceable because they are specially manufactured goods.\n3. **Brisco vanities (B4).** Nothing is signed, so it is enforceable only to the extent of goods received and accepted.\n4. **Ridgeline slides (B5).** Ridgeline objected in writing 5 days after receiving the confirmation, within the 10 days, and signed nothing else. Not enforceable.\n5. **Cormac lacquer (B6).** Cormac admits a contract in its court answer, so it is enforceable to the extent admitted.\n\nThe second table:\n\n6. **Vanity units (B2).** Brisco received and accepted only the first lot of vanities, so enter 15.\n7. **Lacquer gallons (B3).** Cormac admits 150 gallons, not 250, so enter 150.\n\nThe third table:\n\n8. **Cherry offer (B2).** Alder promised six months, but a firm offer made without payment is irrevocable for at most three, to April 5. Alder revoked on May 8, before Tillery accepted, so there is no contract.\n9. **Order 7714 (B3).** Trade-standard late interest is not material, and Tillery did not object. The contract includes the added term.\n10. **Order 7731 (B4).** A warranty disclaimer is material. The contract forms without the added term.",
       "followups": [
         "What if Tillery had objected to Alder within 10 days?",
-        "Does a court admission cover more than the quantity admitted?",
-        "Why could Alder revoke despite promising six months?"
+        "Would paying Alder have kept its offer open for six months?",
+        "What if late interest were unusual in the lumber trade?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00014.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00014.tbs-concept": 1,
-    "TBS-REG-00014.tbs-steps": 1,
+    "TBS-REG-00014.tbs-concept": 2,
+    "TBS-REG-00014.tbs-steps": 2,
     "TBS-REG-00014.tbs-exhibits": 1
   }
 }

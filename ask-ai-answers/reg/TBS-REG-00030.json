@@ -3,28 +3,28 @@
   "hash": "82d2626682a7",
   "answers": [
     {
-      "id": "TBS-REG-00030.tbs-concept.v1",
+      "id": "TBS-REG-00030.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Filing status turns on marital status on December 31 and on who lived in the home. Dependency has its own tests.\n\n- **Married.** A spouse's death still leaves you married for that year. Qualifying surviving spouse status covers the two following years, if you have a dependent child.\n- **Head of household.** You must be unmarried or treated as unmarried, pay over half the home's cost, and have a qualifying person. A dependent parent may live elsewhere.\n- **Qualifying child.** Relationship, age (under 19, or under 24 if a student), residency, and support tests apply.\n- **Qualifying relative.** The person is a listed relative or lives with you all year. Their gross income must be under the limit, and you must give over half their support.\n\nApply these client by client. See [The Five Filing Statuses](/reg/taxation-of-individuals/filing-status#the-five-filing-statuses).",
+      "text": "Filing status turns on marital status on December 31 and on who lived in the home. Dependency has its own tests.\n\n- **Married.** A spouse's death still leaves you married for that year. Qualifying surviving spouse status covers the two following years, if you have a dependent child.\n- **Head of household.** You must be unmarried, or treated as unmarried (only if your spouse was gone for the last six months), pay over half the home's cost, and have a qualifying person. A dependent parent may live elsewhere. An unrelated dependent does not count.\n- **Qualifying child.** Relationship, age (under 19, or under 24 if a student), residency, and support tests apply.\n- **Qualifying relative.** The person is a listed relative or lives with you all year. Their gross income must be under the limit, and you must give over half their support.\n\nApply these client by client. See [The Five Filing Statuses](/reg/taxation-of-individuals/filing-status#the-five-filing-statuses).",
       "followups": [
-        "When is a married person treated as unmarried?",
+        "What counts as the cost of keeping up a home?",
         "What are the qualifying child tests?",
-        "Can a friend be your dependent?"
+        "What if two people could claim the same child?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00030.tbs-steps.v1",
+      "id": "TBS-REG-00030.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Abel (B2).** His wife died in 2025 and he has not remarried. Ivy lived with him all year and he paid the home's costs, so he is a qualifying surviving spouse.\n2. **Bettina (B3).** She was divorced by December 31, Leo lived with her, and she paid the home's costs, so she is head of household. Releasing the dependency claim does not change that.\n3. **Cyrus (B4).** Joanna lived there after June 30, so he is not treated as unmarried. She will not file jointly, so use married filing separately.\n4. **Delia (B5).** Agnes is a dependent parent and Delia pays over half the cost of Agnes's home, so Delia is head of household even though Agnes lives elsewhere.\n5. **Emmett (B6).** Sloane is a dependent only as a household member, so he files as single.\n6. **Glen (B7).** Farrah died during 2026, he has not remarried, and the executor agrees, so he files married filing jointly.\n7. **Owen (B2, second table).** He is a student under 24 who did not support himself, so he is a qualifying child. His wages do not matter.\n8. **Agnes (B3, second table).** Nontaxable Social Security does not count, so her gross income is $4,800, under $5,300. With Delia's support, she is a qualifying relative.\n9. **Rhys (B4, second table).** At 25 he is too old to be a child, and $9,000 is too much income for a relative. He is not a dependent.\n10. **Sloane (B5, second table).** She lived there all year, had no income, and was supported, so she is a qualifying relative.",
+      "text": "1. **Abel (B2).** His wife died in 2025 and he has not remarried. Ivy lived with him all year and he paid the home's costs, so he is a qualifying surviving spouse.\n2. **Bettina (B3).** She was divorced by December 31, Leo lived with her, and she paid the home's costs, so she is head of household. Releasing the dependency claim does not change that.\n3. **Cyrus (B4).** Joanna lived there until August 3, so she was not out of the home for all of the last six months of the year, and he is not treated as unmarried. She will not file jointly, so use married filing separately.\n4. **Delia (B5).** Agnes is a dependent parent and Delia pays over half the cost of Agnes's home, so Delia is head of household even though Agnes lives elsewhere.\n5. **Emmett (B6).** Sloane is his dependent only because she lives in his household, not because they are related. A dependent like that never makes the taxpayer head of household, so he files as single.\n6. **Glen (B7).** Farrah died during 2026, he has not remarried, and the executor agrees, so he files married filing jointly.\n7. **Owen (B2, second table).** He is a student under 24 who did not support himself, so he is a qualifying child. His wages do not matter.\n8. **Agnes (B3, second table).** Nontaxable Social Security does not count, so her gross income is $4,800, under $5,300. With Delia's support, she is a qualifying relative.\n9. **Rhys (B4, second table).** At 25 he is too old to be a child, and $9,000 is too much income for a relative. He is not a dependent.\n10. **Sloane (B5, second table).** She lived there all year, had no income, and was supported, so she is a qualifying relative.",
       "followups": [
-        "Why does Sloane not qualify Emmett for head of household?",
+        "What if Joanna had moved out in June?",
         "What status could Abel use after 2027?",
         "Why are Agnes's Social Security benefits left out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00030.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00030.tbs-concept": 1,
-    "TBS-REG-00030.tbs-steps": 1,
+    "TBS-REG-00030.tbs-concept": 2,
+    "TBS-REG-00030.tbs-steps": 2,
     "TBS-REG-00030.tbs-exhibits": 1
   }
 }

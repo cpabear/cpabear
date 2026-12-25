@@ -3,16 +3,16 @@
   "hash": "8f797a04376d",
   "answers": [
     {
-      "id": "TBS-REG-00001.tbs-concept.v1",
+      "id": "TBS-REG-00001.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Circular 230 governs practice before the IRS. It makes some actions duties, bans others, and leaves the rest to the practitioner's choice.\n\n- **Client's error.** A practitioner who knows of an error or omission on a return must promptly tell the client, with its consequences.\n- **Fees and checks.** Contingent fees are barred except in limited cases, a published fee binds for a time, and a client's federal refund check may not be negotiated.\n- **Conflicts.** Adverse clients may both be represented only under set conditions.\n- **Records and advice.** Client records go back on request. Clients must hear of likely penalties. Client information may generally be relied on in good faith.\n\nEach proposal here turns on one of these, often on an exception. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
+      "text": "Circular 230 governs practice before the IRS. It requires some actions, bans others, and leaves the rest to the practitioner.\n\n- **Client's error.** A practitioner who knows of an error or omission on a return must promptly tell the client about it and its consequences.\n- **Fees and checks.** Contingent fees are barred except in limited cases. A published fixed fee binds for at least 30 days after it last ran. A client's federal refund check may not be negotiated.\n- **Conflicts.** Clients with adverse interests may both be represented only if it can be done competently and lawfully and each gives informed consent, confirmed in writing.\n- **Records and advice.** A client's own records must generally be returned on request. Clients must be told of likely penalties. Client information may generally be relied on in good faith.\n\nEach proposal here turns on one of these. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
       "followups": [
         "When may a practitioner charge a contingent fee?",
         "What makes a conflict of interest under Circular 230?",
         "Which records must a practitioner return to a client?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00001.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00001.tbs-concept": 1,
+    "TBS-REG-00001.tbs-concept": 2,
     "TBS-REG-00001.tbs-steps": 1,
     "TBS-REG-00001.tbs-exhibits": 1
   }

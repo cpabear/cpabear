@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00039.tbs-steps.v1",
+      "id": "TBS-REG-00039.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Because the distributions exceed current E&P.\"** The Research Note allocates $80,000 pro rata: $80,000 × $60,000 ÷ $160,000 = $30,000 to March and $50,000 to October. Keep the original text.\n2. **\"Accumulated E&P is also allocated.\"** It goes in date order instead. March needs $30,000 more, so October gets the remaining $6,000. Choose the date-order revision.\n3. **Ben, \"$17,400 is a dividend.\"** March is $60,000 of E&P on a $60,000 payment, so all $24,000 is a dividend. His later sale changes nothing.\n4. **Ana, \"Her dividends total $69,600.\"** She gets 60% of each dividend amount: $36,000 + 60% × $56,000 = $69,600. Keep the original text.\n5. **Ana, \"The remaining $26,400.\"** It first reduces her $15,000 basis to zero. The other $11,400 is long-term gain, since she has held the stock since 2011. Choose that revision.\n6. **Cora, \"$22,400 is a dividend.\"** Her 40% of $56,000 is $22,400. The other $17,600 reduces her basis to $192,400. Keep the original text.\n7. **\"Halvorsen may deduct the $116,000.\"** A corporation cannot deduct its own dividends, so delete the text.\n8. **\"Because its distributions exceeded its E&P.\"** E&P falls only by the dividends paid, so the year-end balance is $36,000 + $80,000 - $116,000 = $0. Choose the revision showing $0.",
+      "text": "1. **\"Because the distributions exceed current E&P.\"** The Research Note allocates $80,000 pro rata: $80,000 × $60,000 ÷ $160,000 = $30,000 to March and $50,000 to October. Keep the original text.\n2. **\"Accumulated E&P is also allocated.\"** It goes in date order instead. Current E&P left $30,000 of the March payment uncovered, so March takes $30,000 of the $36,000. October gets the remaining $6,000. Choose the date-order revision.\n3. **Ben, \"$17,400 is a dividend.\"** E&P covers the whole $60,000 March payment, so all of Ben's $24,000 is a dividend. His later sale changes nothing. Choose the revision that says so.\n4. **Ana, \"Her dividends total $69,600.\"** The October dividend is the E&P it was given, $50,000 + $6,000 = $56,000. Ana gets 60% of each dividend: $36,000 for March and 60% × $56,000 = $33,600 for October, or $69,600. Keep the original text.\n5. **Ana, \"The remaining $26,400.\"** It first reduces her $15,000 basis to zero. The other $11,400 is long-term gain, since she has held the stock since 2011. Choose that revision.\n6. **Cora, \"$22,400 is a dividend.\"** Her 40% of $56,000 is $22,400. The other $17,600 reduces her basis to $192,400. Keep the original text.\n7. **\"Halvorsen may deduct the $116,000.\"** A corporation cannot deduct its own dividends, so delete the text.\n8. **\"Because its distributions exceeded its E&P.\"** E&P falls only by the dividends paid, so the year-end balance is $36,000 + $80,000 - $116,000 = $0. Choose the revision showing $0.",
       "followups": [
         "What if current E&P had been negative?",
         "Why does Ben's later sale not matter?",
         "Does the corporation's E&P ever go negative?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00039.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00039.tbs-concept": 1,
-    "TBS-REG-00039.tbs-steps": 1,
+    "TBS-REG-00039.tbs-steps": 2,
     "TBS-REG-00039.tbs-exhibits": 1
   }
 }
