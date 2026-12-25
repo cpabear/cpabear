@@ -25,25 +25,25 @@ Cub Lake is a small city, with five outside boards that work with it. [a] The ci
 
 ```screen
 # Cub Lake has five boards around it
-svg h=545
-<building x="590" y="0" width="500" height="250" />
-<icon name="landmark" x="840" y="138" size="96" />
-<text x="840" y="306" text-anchor="middle" font-weight="500">Cub Lake</text>
+svg h=630
+<building x="590" y="0" width="500" height="230" />
+<icon name="landmark" x="840" y="112" size="96" />
+<text x="840" y="288" text-anchor="middle" font-weight="500">Cub Lake</text>
 <icon name="droplets" x="250" y="14" size="88" data-at="w" />
 <text x="250" y="158" text-anchor="middle" font-weight="500" data-at="w" data-fx="fade">Water authority</text>
 <text class="ax" x="250" y="206" text-anchor="middle" data-at="w" data-fx="fade">Mayor picks 5 of 7</text>
-<icon name="hospital" x="250" y="314" size="88" data-at="h" />
-<text x="250" y="458" text-anchor="middle" font-weight="500" data-at="h" data-fx="fade">Hospital</text>
-<text class="ax" x="250" y="506" text-anchor="middle" data-at="h" data-fx="fade">Mayor picks 4 of 7</text>
-<icon name="construction" x="840" y="344" size="88" data-at="b" />
-<text x="840" y="488" text-anchor="middle" font-weight="500" data-at="b" data-fx="fade">Building authority</text>
-<text class="ax" x="840" y="536" text-anchor="middle" data-at="b" data-fx="fade">The council is the board</text>
+<icon name="hospital" x="250" y="394" size="88" data-at="h" />
+<text x="250" y="538" text-anchor="middle" font-weight="500" data-at="h" data-fx="fade">Hospital</text>
+<text class="ax" x="250" y="586" text-anchor="middle" data-at="h" data-fx="fade">Mayor picks 4 of 7</text>
+<icon name="construction" x="840" y="394" size="88" data-at="b" />
+<text x="840" y="538" text-anchor="middle" font-weight="500" data-at="b" data-fx="fade">Building authority</text>
+<text class="ax" x="840" y="586" text-anchor="middle" data-at="b" data-fx="fade">The council is the board</text>
 <icon name="trees" x="1430" y="14" size="88" data-at="p" />
 <text x="1430" y="158" text-anchor="middle" font-weight="500" data-at="p" data-fx="fade">Parks foundation</text>
 <text class="ax" x="1430" y="206" text-anchor="middle" data-at="p" data-fx="fade">Picks its own board</text>
-<icon name="school" x="1430" y="314" size="88" data-at="s" />
-<text x="1430" y="458" text-anchor="middle" font-weight="500" data-at="s" data-fx="fade">School district</text>
-<text class="ax" x="1430" y="506" text-anchor="middle" data-at="s" data-fx="fade">Voters pick its board</text>
+<icon name="school" x="1430" y="394" size="88" data-at="s" />
+<text x="1430" y="538" text-anchor="middle" font-weight="500" data-at="s" data-fx="fade">School district</text>
+<text class="ax" x="1430" y="586" text-anchor="middle" data-at="s" data-fx="fade">Voters pick its board</text>
 ```
 
 Here they are. [w] The water authority sells water to homes and shops, and the mayor picks 5 of its 7 board members. [h] The hospital treats anyone, and the mayor picks 4 of its 7. [b] The building authority puts up city buildings, and the city council itself is its board. [p] The parks foundation raises money for the city's parks, and it picks its own board. [s] And the school district's board is elected by the voters. In FAR, you looked at the city's own statements. In BAR, you also decide who gets in them. If the city leaves out a board that it answers for, it could hide its debts there. If it puts in one that it doesn't, it looks richer than it is.

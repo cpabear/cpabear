@@ -29,7 +29,7 @@ Here's all of the property and equipment at Sloth Security. [h1] They had $2,400
 ```screen
 # Hang one test on each step
 svg h=580
-<path d="M20 380H1660" stroke="var(--text)" stroke-width="3" />
+<path d="M20 381.5H1660" stroke="var(--text)" stroke-width="3" />
 <g data-at="b1"><column x="85" y="119" width="250" height="261" class="gray" /><text x="210" y="101" text-anchor="middle">$2,400,000</text><text x="210" y="440" text-anchor="middle" font-weight="500">Last year's balance</text></g>
 <text data-at="w1" class="ax" x="210" y="496" text-anchor="middle">Agree it to last<tspan x="210" dy="44">year's audit</tspan></text>
 <g data-at="b2"><column x="505" y="70" width="250" height="49" class="green" /><text x="630" y="52" text-anchor="middle">+$450,000</text><text x="630" y="440" text-anchor="middle" font-weight="500">Bought</text></g>

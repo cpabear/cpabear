@@ -40,9 +40,9 @@ When a city sells water, the customer pays, and gets water. That's an ordinary s
 
 ```screen
 # The fund stops counting after 60 days
-svg h=622
+svg h=676
 <rect x="800" y="0" width="300" height="228" fill="var(--track)" />
-<path d="M0 228H1640" stroke="var(--text)" stroke-width="3" />
+<path d="M0 229.5H1640" stroke="var(--text)" stroke-width="3" />
 <text x="350" y="276" class="ax" text-anchor="middle">Year 1</text><text x="950" y="276" class="ax" text-anchor="middle">60 days</text><text x="1360" y="276" class="ax" text-anchor="middle">Later</text>
 <column x="200" y="14" width="300" height="214" class="gray" data-at="y1" />
 <g data-at="y1" data-fx="fade"><text x="524" y="44" font-weight="500">$600,000</text><text x="524" y="86" class="ax">collected</text></g>
@@ -50,10 +50,10 @@ svg h=622
 <g data-at="y2" data-fx="fade"><text x="950" y="163" text-anchor="middle" font-weight="500">$120,000</text></g>
 <column x="1260" y="205.173" width="200" height="22.8267" class="gray" data-at="y3" />
 <g data-at="y3" data-fx="fade"><text x="1360" y="183" text-anchor="middle" font-weight="500">$64,000</text></g>
-<bar x="0" y="330" width="1640" class="green" data-at="gov" />
-<bar x="0" y="496" width="1100" class="gray" data-at="fund" />
-<g data-at="gov" data-fx="fade"><text x="0" y="446" font-weight="500">The city counts it all: $784,000</text></g>
-<g data-at="fund" data-fx="fade"><text x="0" y="612" font-weight="500">The fund stops here: $720,000</text></g>
+<bar x="0" y="342" width="1640" class="green" data-at="gov" />
+<bar x="0" y="536" width="1100" class="gray" data-at="fund" />
+<g data-at="gov" data-fx="fade"><text x="0" y="468" font-weight="500">The city counts it all: $784,000</text></g>
+<g data-at="fund" data-fx="fade"><text x="0" y="662" font-weight="500">The fund stops here: $720,000</text></g>
 ```
 
 In FAR, you saw a property tax counted in two ways. Let's do that again, one step at a time. Panda Bay sends out $800,000 of property tax bills for Year 1, and it expects that $16,000 will never be paid. [y1] It collects $600,000 during the year. [y2] It gets another $120,000 in January and February. [y3] And the last $64,000 comes in later than that. The tax was levied for Year 1. [gov] So for the city as a whole, all $784,000 is revenue of Year 1. It doesn't matter when the checks come. [fund] The General Fund has to pass one more test. The money has to come soon enough to pay this year's bills. For property tax, that means within 60 days of year-end. So the fund counts only $720,000.

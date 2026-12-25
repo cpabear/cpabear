@@ -28,12 +28,12 @@ One day in June, there's a lot of money moving around in Panda Falls. [a] The Ge
 
 ```screen
 # Four ways to move money
-svg h=590
-<icon name="landmark" x="200" y="70" size="110" /><text x="200" y="228" class="sm" text-anchor="middle" font-weight="500">General Fund</text><icon name="droplets" x="1440" y="70" size="110" /><text x="1440" y="228" class="sm" text-anchor="middle" font-weight="500">Water utility</text><icon name="banknote" x="200" y="410" size="110" /><text x="200" y="568" class="sm" text-anchor="middle" font-weight="500">Debt service fund</text>
+svg h=650
+<icon name="landmark" x="200" y="70" size="110" /><text x="200" y="228" class="sm" text-anchor="middle" font-weight="500">General Fund</text><icon name="droplets" x="1440" y="70" size="110" /><text x="1440" y="228" class="sm" text-anchor="middle" font-weight="500">Water utility</text><icon name="banknote" x="200" y="466" size="110" /><text x="200" y="624" class="sm" text-anchor="middle" font-weight="500">Debt service fund</text>
 <road y="66" from="380" to="1260" data-at="a" /><g data-at="a" data-fx="fade"><text x="820" y="34" text-anchor="middle"><tspan font-weight="500">Loaned</tspan> <tspan fill="var(--quiet)">$60,000</tspan></text></g>
 <road y="180" from="380" to="1260" data-at="b" /><g data-at="b" data-fx="fade"><text x="820" y="148" text-anchor="middle"><tspan font-weight="500">Charged</tspan> <tspan fill="var(--quiet)">$40,000 for water</tspan></text></g>
 <road y="294" from="1260" to="380" data-at="d" /><g data-at="d" data-fx="fade"><text x="820" y="262" text-anchor="middle"><tspan font-weight="500">Repaid</tspan> <tspan fill="var(--quiet)">$5,000 for a pump</tspan></text></g>
-<path d="M200 254L200 390" fill="none" stroke="var(--text)" stroke-width="4" data-at="c" data-fx="draw" pathLength="1000" style="stroke-dasharray:1000" /><path d="M187.6 370.0L200 390L212.4 370.0" fill="none" stroke="var(--text)" stroke-width="4" data-at="c+0.5" data-fx="fade" data-hide="1" /><g data-at="c" data-fx="fade"><text x="250" y="366" text-anchor="start"><tspan font-weight="500">Given</tspan> <tspan fill="var(--quiet)">$200,000 for the bonds</tspan></text></g>
+<g transform="translate(200 0) rotate(90)"><road y="0" from="268" to="440" data-at="c" /></g><g data-at="c" data-fx="fade"><text x="250" y="398" text-anchor="start"><tspan font-weight="500">Given</tspan> <tspan fill="var(--quiet)">$200,000 for the bonds</tspan></text></g>
 ```
 
 Every fund keeps its own books, so when money moves, both sides have to record it. To know how, ask what the first fund gets back. [a] For the loan, it gets the money back. [b] For the water bill, it gets water, at the same price that everybody else in town pays. The standards call that an interfund service. [c] For the bond money, it gets nothing. The debt service fund needs the cash to pay the bondholders, and it's never sending it back. That's a transfer. [d] The pump is a little different. The General Fund paid a repair bill that belonged to the water utility, and now the utility is making it right. That's a reimbursement. So there's a loan, a sale, a gift, and a correction.
@@ -79,11 +79,11 @@ Now the money for the bond payments. [t1] It's a transfer, so in the General Fun
 # If both ends are in one column, it's gone
 svg h=600
 <rect x="0" y="0" width="860" height="540" fill="var(--track)" /><rect x="1240" y="0" width="400" height="540" fill="var(--track)" />
-<icon name="landmark" x="170" y="40" size="100" /><text x="170" y="188" class="sm" text-anchor="middle" font-weight="500">General Fund</text><icon name="droplets" x="1440" y="60" size="100" /><text x="1440" y="208" class="sm" text-anchor="middle" font-weight="500">Water utility</text><icon name="banknote" x="170" y="366" size="100" /><text x="170" y="514" class="sm" text-anchor="middle" font-weight="500">Debt service</text><icon name="car" x="640" y="366" size="100" /><text x="640" y="514" class="sm" text-anchor="middle" font-weight="500">Motor pool</text>
-<g transform="translate(170 0) rotate(90)"><road y="0" from="226" to="340" data-at="z1" /></g><g data-at="z1" data-fx="fade"><text x="206" y="274" font-weight="500">Given</text></g><text x="206" y="320" class="ax" data-at="o1!" data-fx="fade">Taken out</text>
-<g transform="translate(560 366) rotate(210)"><road y="0" from="196" to="4" data-at="z2" /></g><g data-at="z2" data-fx="fade"><text x="546" y="258" font-weight="500">Charged</text></g><text x="546" y="304" class="ax" data-at="o2!" data-fx="fade">Taken out</text>
-<road y="80" from="320" to="1320" class="green" data-at="z3" /><g data-at="z3" data-fx="fade"><text x="1050" y="48" text-anchor="middle" font-weight="500">Loaned</text></g>
-<road y="190" from="320" to="1320" class="green" data-at="z4" /><g data-at="z4" data-fx="fade"><text x="1050" y="158" text-anchor="middle" font-weight="500">Charged</text></g>
+<icon name="landmark" x="550" y="40" size="100" /><text x="550" y="188" class="sm" text-anchor="middle" font-weight="500">General Fund</text><icon name="droplets" x="1440" y="40" size="100" /><text x="1440" y="188" class="sm" text-anchor="middle" font-weight="500">Water utility</text><icon name="banknote" x="130" y="40" size="100" /><text x="130" y="188" class="sm" text-anchor="middle" font-weight="500">Debt service</text><icon name="car" x="550" y="366" size="100" /><text x="550" y="514" class="sm" text-anchor="middle" font-weight="500">Motor pool</text>
+<road y="106" from="440" to="250" data-at="z1" /><g data-at="z1" data-fx="fade"><text x="340" y="64" text-anchor="middle" font-weight="500">Given</text></g><text x="340" y="174" class="ax" text-anchor="middle" data-at="o1!" data-fx="fade">Taken out</text>
+<g transform="translate(550 0) rotate(90)"><road y="0" from="222" to="346" data-at="z2" /></g><g data-at="z2" data-fx="fade"><text x="600" y="272" font-weight="500">Charged</text></g><text x="600" y="318" class="ax" data-at="o2!" data-fx="fade">Taken out</text>
+<road y="66" from="680" to="1320" class="green" data-at="z3" /><g data-at="z3" data-fx="fade"><text x="1050" y="30" text-anchor="middle" font-weight="500">Loaned</text></g>
+<road y="166" from="680" to="1320" class="green" data-at="z4" /><g data-at="z4" data-fx="fade"><text x="1050" y="130" text-anchor="middle" font-weight="500">Charged</text></g>
 <text x="0" y="586" class="sm" font-weight="500">Governmental activities</text><text x="1240" y="586" class="sm" font-weight="500">Business-type</text>
 ```
 
