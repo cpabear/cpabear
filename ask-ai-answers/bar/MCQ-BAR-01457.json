@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01457.mcq-steps.v1",
+      "id": "MCQ-BAR-01457.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the change in rates.** 4.75% - 4.00% = 0.75 percentage point, or 0.0075.\n2. **Pick the price base.** Use the market value, $1,040,000, not the $1,000,000 par value.\n3. **Set up the formula.** Price change ≈ -duration × change in rate × price = -8.0 × 0.0075 × $1,040,000.\n4. **Compute.** 8.0 × 0.0075 = 0.06, and 0.06 × $1,040,000 = $62,400, so the change is -$62,400.\n5. **Check the direction.** Rates rose, so the value falls, to about $1,040,000 - $62,400 = $977,600.\n\nThe change is about ($62,400). On the exam, multiply by the change in rates, not their level, and apply duration to market value.",
+      "text": "1. **Change in yield.** Prices respond to how far yields move, not to their level: 4.75% - 4.00% = 0.75%, or 0.0075.\n2. **Percentage change in price.** Modified duration tells how much the price moves for each point of yield, about 8% here: 8.0 × 0.75% = 6%.\n3. **Amount.** Duration measures a change in price, so apply it to what the bonds are worth now: 6% × $1,040,000 = $62,400.\n4. **Direction.** Yields rose, and buyers will pay less for bonds with older, lower payments. The change is **($62,400)**, which leaves the bonds worth about $977,600.\n5. **Coupon, maturity, and par.** They stay out. The coupon and the 10 years are already built into the duration, and par is only what is repaid at the end.\n\nThe most common slip is to apply the 6% to par, which gives ($60,000). Multiplying by the new 4.75% yield instead of the change gives ($395,200). Missing the inverse relationship gives a $62,400 gain.",
       "followups": [
         "What if the question gave Macaulay duration instead?",
         "How much would a 1-point rise cost Kodiak?",
-        "What would the bonds be worth if yields fell instead?"
+        "How could Kodiak reduce this interest rate risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01457.mcq-explain-choices": 1,
     "MCQ-BAR-01457.mcq-concept": 1,
-    "MCQ-BAR-01457.mcq-steps": 1
+    "MCQ-BAR-01457.mcq-steps": 2
   }
 }

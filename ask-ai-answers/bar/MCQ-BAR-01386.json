@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01386.mcq-steps.v1",
+      "id": "MCQ-BAR-01386.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the shares under each plan.** Debt: 800,000. Stock: $5,000,000 ÷ $25 = 200,000 new shares, for 1,000,000.\n2. **Find the interest under each plan.** Debt: 6% × $5,000,000 = $300,000. Stock: $0.\n3. **Set EPS equal.** (EBIT - $300,000) × 0.75 ÷ 800,000 = EBIT × 0.75 ÷ 1,000,000. Cancel the 0.75.\n4. **Simplify.** Divide both share counts by 200,000: (EBIT - $300,000) ÷ 4 = EBIT ÷ 5.\n5. **Solve.** 5 EBIT - $1,500,000 = 4 EBIT, so EBIT = $1,500,000.\n6. **Check.** ($1,500,000 - $300,000) × 0.75 ÷ 800,000 = $1.125, and $1,500,000 × 0.75 ÷ 1,000,000 = $1.125.\n\nThe indifference point is $1,500,000. On the exam, plug the answer back into both plans; equal EPS proves it.",
+      "text": "1. **Debt plan.** Panda keeps 800,000 shares and pays interest of 6% × $5,000,000 = $300,000.\n2. **Stock plan.** There is no interest, but more shares divide the earnings: $5,000,000 ÷ $25 = 200,000 new shares, for 1,000,000 in all.\n3. **Set EPS equal.** Both plans keep 75% of pretax income, so the tax rate cancels: (EBIT - $300,000) ÷ 800,000 = EBIT ÷ 1,000,000.\n4. **Solve.** The shares are in a ratio of 4 to 5, so 5 × (EBIT - $300,000) = 4 × EBIT. That gives 5 EBIT - $1,500,000 = 4 EBIT, and EBIT is **$1,500,000**.\n5. **Check.** $1,200,000 × 75% ÷ 800,000 = $1.125, and $1,500,000 × 75% ÷ 1,000,000 = $1.125.\n6. **Expected EBIT.** The $1,800,000 stays out of the equation. It only tells Panda which side of the point it expects to be on.\n\nThe most common slip is to use after-tax interest of $225,000, which gives $1,125,000. Dividing the answer by 75% gives $2,000,000.",
       "followups": [
         "What is EPS under each plan at $1,800,000?",
         "How would a $30 share price change the answer?",
         "What if the debt rate were 8%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01386.mcq-explain-choices": 3,
     "MCQ-BAR-01386.mcq-concept": 3,
-    "MCQ-BAR-01386.mcq-steps": 1
+    "MCQ-BAR-01386.mcq-steps": 2
   }
 }

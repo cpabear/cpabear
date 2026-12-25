@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01769.mcq-steps.v2",
+      "id": "MCQ-BAR-01769.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with the net change in fund balances.** $3,000,000.\n2. **Find the pension expenditures.** The contributions paid, $1,100,000, with no change in amounts due and unpaid. All of it counts, including the $300,000 paid after the measurement date.\n3. **Find pension expense.** $1,450,000 under GASB 68.\n4. **Compute the reconciling item.** $1,100,000 - $1,450,000 = -$350,000.\n5. **Apply it.** $3,000,000 - $350,000 = $2,650,000.\n\nThe change in net position is $2,650,000. On the exam, set the contributions against pension expense and let the sign of the difference decide; ignore the size of the net pension liability.",
+      "text": "1. **What the funds charged.** The pension expenditure is the contributions paid, plus any change in contributions due and unpaid. Nothing was unpaid at either year-end, so it is $1,100,000.\n2. **What the statement of activities charges.** It reports $1,450,000 of pension expense, which does not depend on the cash paid.\n3. **Reconciling item.** Government-wide statements charge more than the funds did: $1,450,000 - $1,100,000 = $350,000, so the item is subtracted.\n4. **Change in net position.** $3,000,000 - $350,000 = **$2,650,000**.\n5. **Contributions after the measurement date.** The $300,000 becomes a deferred outflow of resources, not pension expense. Its expenditure still has to be replaced along with the rest, so use the full $1,100,000.\n6. **Net pension liability.** The $5,000,000 stays out, because it is a balance, not a change for the year.\n\nThe most common slip is to add back only the $800,000 paid before the measurement date, which gives $2,350,000. Adding the $350,000 instead of subtracting it gives $3,350,000.",
       "followups": [
         "What if pension expense had been $900,000?",
         "How would $100,000 of unpaid contributions change the expenditure?",
-        "Where do the post-measurement-date contributions appear government-wide?"
+        "What happens to the $300,000 deferred outflow next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01769.mcq-explain-choices": 2,
     "MCQ-BAR-01769.mcq-concept": 4,
-    "MCQ-BAR-01769.mcq-steps": 2
+    "MCQ-BAR-01769.mcq-steps": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01245.mcq-steps.v1",
+      "id": "MCQ-BAR-01245.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick the base.** The question asks about a common-size balance sheet, so the base is total assets, $720,000.\n2. **Take the line item at the same date.** Inventory at December 31, Year 2, is $180,000.\n3. **Divide.** $180,000 ÷ $720,000 = 0.25.\n4. **Express it as a percentage.** 0.25 × 100 = 25.0%.\n5. **Set aside what is not needed.** Net revenue is the income statement's base, and the Year 1 inventory belongs to horizontal analysis.\n\nThe answer is 25.0%. On the exam, name the statement first: a balance sheet means total assets, and an income statement means net revenue.",
+      "text": "1. **Base.** A common-size statement states every line as a percentage of one amount, so that companies of different sizes can be compared. On a balance sheet that amount is total assets: $720,000.\n2. **Inventory.** Use the balance at the same date as the base, December 31, Year 2: $180,000.\n3. **Percentage.** $180,000 ÷ $720,000 = **25.0%**. A quarter of Polar's assets are held as inventory.\n4. **Net revenue.** The $2,400,000 stays out. It is the base for the income statement.\n5. **Year 1 inventory.** The $150,000 stays out too. Comparing one year with another is horizontal analysis.\n\nThe most common slip is to divide by total current assets, because inventory is one of them. That gives 40.0%, but every line on the statement uses the same base, subtotals included. Dividing by net revenue gives 7.5%. The growth in inventory from Year 1, $30,000 ÷ $150,000, gives 20.0%.",
       "followups": [
         "What share of total assets is noncurrent?",
-        "How much did inventory grow from Year 1 to Year 2?",
-        "What would inventory be as a share of current assets?"
+        "What would total current assets show in this statement?",
+        "What would a common-size income statement show for net revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01245.mcq-explain-choices": 1,
     "MCQ-BAR-01245.mcq-concept": 3,
-    "MCQ-BAR-01245.mcq-steps": 1
+    "MCQ-BAR-01245.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01053.mcq-steps.v1",
+      "id": "MCQ-BAR-01053.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the fund amount.** The general fund's pension expenditures equal its contributions: $900,000.\n2. **Find the government-wide amount.** Pension expense under GASB 68: $650,000.\n3. **Compute the reconciling item.** $900,000 - $650,000 = $250,000. It is positive, because the funds charged more, so it is added.\n4. **Apply it.** $2,400,000 + $250,000 = $2,650,000.\n5. **Set aside the liability.** The $6,000,000 net pension liability is a balance at year-end, not part of the change for the year.\n\nThe answer is $2,650,000.\n\nOn the exam, compute contributions minus pension expense and keep the sign: positive adds, negative subtracts.",
+      "text": "1. **What the funds charged.** Governmental funds report what they contributed, so $900,000 of pension expenditures is already in the net change in fund balances.\n2. **What the statement of activities charges.** It reports pension expense measured under GASB 68, which follows the net pension liability, not the cash paid: $650,000.\n3. **Reconciling item.** Take out the first and put in the second: $900,000 - $650,000 = $250,000. The funds charged more than the government-wide statements do, so the item is added.\n4. **Change in net position.** $2,400,000 + $250,000 = **$2,650,000**.\n5. **Net pension liability.** The $6,000,000 stays out. It is a balance at year-end, and the question asks for the change during the year.\n\nThe most common slip is to subtract pension expense without adding back the contributions, which gives $1,750,000 and counts pension cost twice. Subtracting the $250,000 instead of adding it gives $2,150,000. Making no adjustment gives $2,400,000.",
       "followups": [
         "What would the item be if the expense were $1,200,000?",
         "Can this item be shown as two reconciling lines?",
-        "Why isn't the contribution itself the pension expense?"
+        "What if some of the contributions were still unpaid at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01053.mcq-explain-choices": 1,
     "MCQ-BAR-01053.mcq-concept": 3,
-    "MCQ-BAR-01053.mcq-steps": 1
+    "MCQ-BAR-01053.mcq-steps": 2
   }
 }

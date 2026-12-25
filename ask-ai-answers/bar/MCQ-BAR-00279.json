@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00279.mcq-steps.v1",
+      "id": "MCQ-BAR-00279.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Gross up the preferred dividends.** They come from after-tax income, so their pretax equivalent is $90,000 ÷ (1 - 25%) = $90,000 ÷ 0.75 = $120,000.\n2. **Subtract all fixed financing charges from EBIT.** $800,000 - $100,000 - $120,000 = $580,000.\n3. **Divide.** DFL = $800,000 ÷ $580,000 = 1.38.\n4. **Check through earnings to common.** At EBIT of $800,000: $700,000 × 75% - $90,000 = $435,000. At $880,000, 10% higher: $780,000 × 75% - $90,000 = $495,000. That is 13.8% higher, or 1.38 × 10%.\n\nThe answer is 1.38.\n\nOn the exam, divide preferred dividends by (1 - T); never multiply. At a 25% rate, each $1 of dividends needs $1.33 of pretax earnings.",
+      "text": "1. **Pretax cost of the preferred dividends.** Interest is deductible, but preferred dividends are paid from after-tax income. Sloth has to earn more than $90,000 before tax to pay them: $90,000 ÷ (1 - 25%) = $120,000.\n2. **EBIT left after fixed charges.** Both come ahead of the common shareholders: $800,000 - $100,000 - $120,000 = $580,000.\n3. **Degree of financial leverage.** Compare EBIT with what is left for common: $800,000 ÷ $580,000 = **1.38**.\n4. **Check.** Earnings for common are $700,000 × 75% - $90,000 = $435,000. If EBIT rises 10%, to $880,000, they are $780,000 × 75% - $90,000 = $495,000, which is 13.8% higher.\n5. **Shares.** The 200,000 shares stay out. They divide earnings before and after a change in EBIT alike, so the percentage is the same.\n\nThe most common slip is to subtract the $90,000 as if it were deductible, which gives 1.31. Multiplying it by 75% instead of dividing gives 1.26, and leaving it out gives 1.14.",
       "followups": [
         "What would DFL be if EBIT were $1,000,000?",
-        "Why don't the 200,000 shares matter?",
+        "What if Sloth paid off all of its debt?",
         "How does DFL combine with DOL?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00279.mcq-explain-choices": 1,
     "MCQ-BAR-00279.mcq-concept": 3,
-    "MCQ-BAR-00279.mcq-steps": 1
+    "MCQ-BAR-00279.mcq-steps": 2
   }
 }

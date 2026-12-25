@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01795.mcq-steps.v1",
+      "id": "MCQ-BAR-01795.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **General Fund.** A governmental fund reports the purchase as a capital outlay expenditure: $480,000.\n2. **Depreciable base.** Cost less salvage value: $480,000 - $40,000 = $440,000.\n3. **Annual depreciation.** $440,000 ÷ 10 years = $44,000.\n4. **Months in service in Year 2.** July 1 to December 31 is 6 months.\n5. **Year 2 depreciation.** $44,000 × 6/12 = $22,000, reported government-wide in the public safety function.\n\nThe answer is $480,000; $22,000. On the exam, answer each part of a two-part question in its own set of statements before you look at the choices.",
+      "text": "1. **General Fund expenditure.** The fund measures current financial resources, and the truck used up $480,000 of them at once. The whole price is a capital outlay expenditure, with no asset and no depreciation in the fund.\n2. **Depreciable amount.** The government-wide statements measure economic resources. The truck will serve for years and is above the $5,000 threshold, so it is capitalized and its cost less salvage value is spread out: $480,000 - $40,000 = $440,000.\n3. **Annual depreciation.** $440,000 ÷ 10 = $44,000.\n4. **Year 2 depreciation.** Bear counts months in service, and July 1 to December 31 is six: $44,000 × 6/12 = $22,000.\n5. **Both amounts, in the order asked.** The fund's expenditure comes first, then the depreciation: **$480,000; $22,000**.\n\nThe most common slip is to record a full year of depreciation, $44,000. Ignoring the salvage value gives $24,000. Capitalizing the truck in the General Fund gives $0 for the first amount.",
       "followups": [
         "What would Year 3 depreciation be?",
         "What is the truck's carrying amount at year-end?",
         "How is a later change in the truck's life handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01795.mcq-explain-choices": 3,
     "MCQ-BAR-01795.mcq-concept": 1,
-    "MCQ-BAR-01795.mcq-steps": 1
+    "MCQ-BAR-01795.mcq-steps": 2
   }
 }

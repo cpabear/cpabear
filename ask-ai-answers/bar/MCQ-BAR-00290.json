@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00290.mcq-steps.v1",
+      "id": "MCQ-BAR-00290.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the inputs.** Risk-free rate 4%, beta 1.5, market risk premium 6%.\n2. **Check whether the 6% is a premium or a return.** It is labeled the market risk premium, so use it as given.\n3. **Scale the premium by beta.** 1.5 × 6% = 9%.\n4. **Add the risk-free rate.** 4% + 9% = 13%.\n5. **Set aside the bond yield.** The 6.5% is for the cost of debt.\n\nThe answer is 13.00%.\n\nOn the exam, look at the words next to the market figure. Subtract the risk-free rate only from a market return, never from a premium.",
+      "text": "1. **Risk-free rate.** Investors can earn 4% without taking any risk, so the cost of equity starts there.\n2. **Market risk premium.** The 6% is what the market pays on top of the risk-free rate. The subtraction has already been done, so use it as it is.\n3. **Panda's own premium.** A beta of 1.5 means that Panda's stock moves about 1.5 times as much as the market, so its shareholders require 1.5 times the premium: 1.5 × 6% = 9%.\n4. **Cost of equity.** 4% + 9% = **13.00%**.\n5. **Bond yield.** The 6.5% stays out. It is what lenders require, so it belongs in the cost of debt.\n\nThe most common slip is to treat the 6% as the whole market return and subtract the risk-free rate again: 4% + 1.5 × (6% - 4%) = 7.00%. Leaving out the risk-free rate gives 9.00%, and ignoring beta gives 10.00%.",
       "followups": [
         "What if the risk-free rate rose to 5%?",
         "Would the answer change at a 25% tax rate?",
         "How would 13% enter Panda's WACC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00290.mcq-explain-choices": 1,
     "MCQ-BAR-00290.mcq-concept": 3,
-    "MCQ-BAR-00290.mcq-steps": 1
+    "MCQ-BAR-00290.mcq-steps": 2
   }
 }

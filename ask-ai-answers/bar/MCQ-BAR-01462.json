@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01462.mcq-steps.v1",
+      "id": "MCQ-BAR-01462.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the idle capacity.** 50,000 - 45,000 = 5,000 lamps.\n2. **Find the displaced regular sales.** 8,000 - 5,000 = 3,000 lamps.\n3. **Compute the order's contribution margin.** 8,000 × ($23 - $18) = 8,000 × $5 = $40,000.\n4. **Compute the margin lost on regular sales.** 3,000 × ($30 - $18) = 3,000 × $12 = $36,000.\n5. **Net them.** $40,000 - $36,000 = $4,000.\n6. **Leave out fixed overhead.** The $6 a lamp is incurred either way.\n\nOperating income rises by $4,000. On the exam, compare the order with the idle capacity first; only the units beyond it carry an opportunity cost.",
+      "text": "1. **Idle capacity.** Lamps made with idle capacity displace nothing: 50,000 - 45,000 = 5,000.\n2. **Regular sales lost.** The retailer wants all 8,000 or none, so the rest must come out of regular sales: 8,000 - 5,000 = 3,000 lamps.\n3. **Contribution from the order.** Each lamp brings in its price less the variable cost it adds: 8,000 × ($23 - $18) = $40,000.\n4. **Contribution given up.** Each lost regular sale would have earned more. This is the opportunity cost of the order: 3,000 × ($30 - $18) = $36,000.\n5. **Effect on operating income.** $40,000 - $36,000 = **$4,000**.\n6. **Fixed overhead.** The $6 a lamp stays out, because the total does not change with the order.\n\nThe most common slip is to ignore the capacity limit, which gives $40,000. Treating all 8,000 lamps as lost regular sales gives ($56,000). Charging the order with fixed overhead gives ($44,000).",
       "followups": [
         "At what order price would Panda break even?",
         "What if the retailer would take any quantity?",
         "What if regular sales were only 40,000 lamps?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01462.mcq-explain-choices": 3,
     "MCQ-BAR-01462.mcq-concept": 3,
-    "MCQ-BAR-01462.mcq-steps": 1
+    "MCQ-BAR-01462.mcq-steps": 2
   }
 }

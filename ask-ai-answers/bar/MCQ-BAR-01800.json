@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01800.mcq-steps.v1",
+      "id": "MCQ-BAR-01800.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Decide whether the roads are depreciated.** The county no longer meets the modified approach's requirements, so depreciation begins in Year 3.\n2. **Identify the treatment.** The switch is a change in accounting estimate, applied prospectively. No catch-up.\n3. **Find the carrying amount.** The roads were never depreciated, so it is their historical cost: $72,000,000.\n4. **Find the remaining life.** 36 years, with no salvage value.\n5. **Compute Year 3 depreciation.** $72,000,000 ÷ 36 = $2,000,000.\n\nDepreciation is $2,000,000. On the exam, when a question offers \"what depreciation would have been,\" treat it as a distractor: prospective changes never look back.",
+      "text": "1. **Whether to depreciate.** The modified approach lets a county skip depreciation only while it keeps the roads near the condition level it set. Grizzly no longer does, so depreciation begins in Year 3.\n2. **How the change is applied.** It is a change in accounting estimate, so it affects only Year 3 and later. Nothing is recorded for the 12 years already past, and the $18,000,000 stays out.\n3. **Carrying amount.** The roads were never depreciated, so all of their historical cost is still on the books: $72,000,000.\n4. **Remaining life.** The roads will last 36 more years, with no salvage value to subtract.\n5. **Year 3 depreciation.** $72,000,000 ÷ 36 = **$2,000,000**.\n\nThe most common slip is to use the 48-year life counted from the start, which gives $1,500,000 and would leave part of the cost undepreciated when the roads wear out. Adding the $18,000,000 as a catch-up to that gives $19,500,000.",
       "followups": [
         "What is the roads' carrying amount after Year 3?",
         "How would a salvage value change the computation?",
-        "Must the county restate its earlier statements?"
+        "How is resurfacing reported once the county depreciates the roads?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01800.mcq-explain-choices": 3,
     "MCQ-BAR-01800.mcq-concept": 3,
-    "MCQ-BAR-01800.mcq-steps": 1
+    "MCQ-BAR-01800.mcq-steps": 2
   }
 }

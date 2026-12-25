@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01244.mcq-steps.v1",
+      "id": "MCQ-BAR-01244.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Read the two indexes.** Revenue's index is 90.0 in Year 2 and 117.0 in Year 3.\n2. **Find the change in points.** 117.0 - 90.0 = 27.0 points.\n3. **Divide by the earlier year's index.** 27.0 ÷ 90.0 = 0.30, or 30.0%.\n4. **Check in dollars, if you like.** Year 2 revenue: $2,000,000 × 0.90 = $1,800,000. Year 3 revenue: $2,000,000 × 1.17 = $2,340,000. Change: $540,000 ÷ $1,800,000 = 30.0%.\n\nThe answer is 30.0%. On the exam, never read a point change as a percentage unless one of the two years is the base year.",
+      "text": "1. **What the indexes mean.** Each one states a year's revenue as a percentage of Year 1 revenue. Year 2 was 90.0% of it, and Year 3 was 117.0%.\n2. **Change in points.** 117.0 - 90.0 = 27.0 points. These are points of Year 1 revenue, not yet a percentage of Year 2.\n3. **Percentage increase.** Growth is measured from the year it starts in, so divide by the Year 2 index: 27.0 ÷ 90.0 = **30.0%**.\n4. **Check in dollars.** Year 2 revenue was $2,000,000 × 0.90 = $1,800,000, and Year 3 revenue was $2,000,000 × 1.17 = $2,340,000. The increase is $540,000, and $540,000 ÷ $1,800,000 = 30.0%. The $2,000,000 is not needed for the answer, because it cancels.\n\nThe most common slip is to read the 27 points as 27.0%. That works only when the starting year is the base year, whose index is 100. Growth since Year 1 is 17.0%, and dividing by the Year 3 index gives 23.1%.",
       "followups": [
-        "How much did cost of goods sold grow from Year 2 to Year 3?",
-        "Would the answer change with Year 2 as the base?",
-        "What was revenue in dollars in Year 3?"
+        "How much did cost of goods sold grow in Year 3?",
+        "What was the percentage change from Year 1 to Year 2?",
+        "What do these indexes suggest about Grizzly's gross margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01244.mcq-explain-choices": 3,
     "MCQ-BAR-01244.mcq-concept": 3,
-    "MCQ-BAR-01244.mcq-steps": 1
+    "MCQ-BAR-01244.mcq-steps": 2
   }
 }

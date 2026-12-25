@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00818.mcq-steps.v1",
+      "id": "MCQ-BAR-00818.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Roll forward notes receivable.** Start at $600,000. Add new loans: $600,000 + $250,000 = $850,000. Subtract principal repaid: $850,000 - $180,000 = $670,000.\n2. **Remove the defaulted loans.** They are treated as distributions, so they are no longer owed to the plan: $670,000 - $40,000 = $630,000.\n3. **Add the deemed distributions to benefits paid.** $2,100,000 in cash + $40,000 of defaulted loans = $2,140,000.\n\nThe answer is \"$630,000; $2,140,000.\"\n\nOn the exam, follow the $40,000 across both halves of the answer: it must leave notes receivable and enter benefits paid. A choice that moves it only one way, or not at all, is wrong.",
+      "text": "1. **New loans and repayments.** A loan is money the participant owes back to the plan. New loans raise the balance and repaid principal lowers it: $600,000 + $250,000 - $180,000 = $670,000.\n2. **Defaulted loans.** Under the plan document they become distributions, so nobody owes that money to the plan any more: $670,000 - $40,000 = $630,000.\n3. **Benefits paid.** The participants keep the $40,000, so it is a benefit they have received, just like the cash paid to those who retired or left: $2,100,000 + $40,000 = $2,140,000.\n4. **Both amounts, in the order asked.** Notes receivable first, then benefits paid: **$630,000; $2,140,000**.\n\nThe most common slip is to handle the default in only one place. Adding it to benefits paid but leaving it in notes receivable gives $670,000; $2,140,000, which counts the same money as paid out and still owed. Ignoring the default gives $670,000; $2,100,000.",
       "followups": [
-        "Where do these loans appear on the statement of net assets?",
+        "Do new loans change the plan's net assets?",
         "Is interest on participant loans an addition?",
         "Where does the cash from loan repayments go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00818.mcq-explain-choices": 1,
     "MCQ-BAR-00818.mcq-concept": 3,
-    "MCQ-BAR-00818.mcq-steps": 1
+    "MCQ-BAR-00818.mcq-steps": 2
   }
 }

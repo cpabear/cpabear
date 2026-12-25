@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01385.mcq-steps.v1",
+      "id": "MCQ-BAR-01385.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the minimum current assets.** 1.5 × $1,800,000 = $2,700,000.\n2. **Find the room.** $3,000,000 - $2,700,000 = $300,000.\n3. **Confirm the dividend's effect.** Paid in cash before year-end, it lowers cash, a current asset, and leaves current liabilities unchanged.\n4. **Check.** ($3,000,000 - $300,000) ÷ $1,800,000 = $2,700,000 ÷ $1,800,000 = 1.5.\n5. **Confirm there is enough cash.** $300,000 is less than the $1,000,000 of cash.\n\nThe largest dividend is $300,000. On the exam, work out which side of the ratio a transaction moves before you solve for the limit.",
+      "text": "1. **What the dividend changes.** It is declared and paid before year-end, so cash falls and no liability is left. Only current assets move.\n2. **Lowest current assets allowed.** Current liabilities stay at $1,800,000, so the covenant sets a floor: 1.5 × $1,800,000 = $2,700,000.\n3. **Largest dividend.** Everything above the floor can be paid out: $3,000,000 - $2,700,000 = **$300,000**.\n4. **Check.** $2,700,000 ÷ $1,800,000 = 1.5, exactly the minimum, and Sloth's $1,000,000 of cash is more than enough.\n5. **Net income.** The $900,000 stays out. The covenant looks at the balance sheet, and the loan agreement sets no limit tied to earnings.\n\nThe most common slip is to solve for the wrong side of the ratio, $3,000,000 ÷ 1.5 - $1,800,000 = $200,000. That is how much current liabilities could grow, not how much current assets could fall. Paying out all of the cash gives $1,000,000 and a ratio of only 1.11.",
       "followups": [
         "What if Sloth also paid $200,000 of current liabilities?",
         "How would declaring without paying change the limit?",
-        "What is Sloth's working capital after the dividend?"
+        "What can the lender do if Sloth breaches the covenant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01385.mcq-explain-choices": 3,
     "MCQ-BAR-01385.mcq-concept": 3,
-    "MCQ-BAR-01385.mcq-steps": 1
+    "MCQ-BAR-01385.mcq-steps": 2
   }
 }

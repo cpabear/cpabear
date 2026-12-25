@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01799.mcq-steps.v1",
+      "id": "MCQ-BAR-01799.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the beginning balance.** $50,000,000.\n2. **Add purchases.** $50,000,000 + $3,000,000 = $53,000,000.\n3. **Add donations at acquisition value.** $53,000,000 + $1,000,000 = $54,000,000.\n4. **Subtract depreciation and amortization.** $54,000,000 - $2,500,000 = $51,500,000.\n5. **Find the carrying amount of assets sold.** $800,000 - $600,000 = $200,000.\n6. **Subtract it.** $51,500,000 - $200,000 = $51,300,000.\n\nCapital assets, net, are $51,300,000. On the exam, take a disposal out at its carrying amount, and keep the sale price for the gain or loss.",
+      "text": "1. **Equipment bought.** Purchases add to the balance at cost: $50,000,000 + $3,000,000 = $53,000,000.\n2. **Donated land.** The county now controls the land, though it paid nothing. A donated asset is recorded at acquisition value, so the developer's $600,000 cost does not matter: $53,000,000 + $1,000,000 = $54,000,000.\n3. **Depreciation and amortization.** The year's charge raises the accumulated balance and lowers the net: $54,000,000 - $2,500,000 = $51,500,000.\n4. **Vehicles sold.** Only their carrying amount was in the net balance, so only that comes out: $800,000 - $600,000 = $200,000.\n5. **Ending balance.** $51,500,000 - $200,000 = **$51,300,000**.\n6. **Replacement cost.** The $85,000,000 stays out, because capital assets are carried at historical cost.\n\nThe most common slip is to remove the vehicles at their $250,000 sale price, which gives $51,250,000. Removing their full cost gives $50,700,000, because the accumulated depreciation has to leave with it.",
       "followups": [
         "What gain or loss does the vehicle sale produce?",
-        "Why isn't the donated land recorded at the developer's cost?",
+        "How do the governmental funds report the vehicle sale?",
         "What if the vehicles had been fully depreciated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01799.mcq-explain-choices": 3,
     "MCQ-BAR-01799.mcq-concept": 1,
-    "MCQ-BAR-01799.mcq-steps": 1
+    "MCQ-BAR-01799.mcq-steps": 2
   }
 }

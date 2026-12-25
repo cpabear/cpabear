@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00271.mcq-steps.v1",
+      "id": "MCQ-BAR-00271.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Grow the dividend one year.** The $1.60 was just paid, so next year's dividend is $1.60 × 1.05 = $1.68.\n2. **Find the net proceeds of a new share.** Flotation costs are 10% of the price: $40 × (1 - 10%) = $36.\n3. **Compute the dividend yield.** $1.68 ÷ $36 = 0.0467, or 4.67%.\n4. **Add growth.** 4.67% + 5% = 9.67%.\n\nThe answer is 9.67%.\n\nOn the exam, check two phrases before computing. \"Just paid\" means grow the dividend first. \"New shares\" or \"flotation costs\" means divide by the net proceeds, not the market price.",
+      "text": "1. **Next year's dividend.** The model values a share by the dividends its buyer will receive. The $1.60 was just paid, so a new shareholder's first dividend is a year away and 5% larger: $1.60 × 1.05 = $1.68.\n2. **Net proceeds of a new share.** Panda keeps only what is left after flotation costs, so that is the amount the return has to be earned on: $40 × (1 - 10%) = $36.\n3. **Dividend yield.** $1.68 ÷ $36 = 0.0467, or 4.67%.\n4. **Cost of new equity.** Shareholders earn the growth in dividends as well as the yield: 4.67% + 5% = **9.67%**.\n\nThe most common slip is to divide by the full $40 price: $1.68 ÷ $40 + 5% = 9.20%. That is the cost of retained earnings, which carry no flotation costs. Forgetting to grow the dividend gives 9.44%, and making both slips gives 9.00%.",
       "followups": [
         "What would flotation costs of 5% give instead?",
-        "How would the cost of retained earnings be computed here?",
-        "Why is next year's dividend used, not this year's?"
+        "When would Panda use retained earnings before issuing new shares?",
+        "How would faster dividend growth change the cost of equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00271.mcq-explain-choices": 1,
     "MCQ-BAR-00271.mcq-concept": 3,
-    "MCQ-BAR-00271.mcq-steps": 1
+    "MCQ-BAR-00271.mcq-steps": 2
   }
 }

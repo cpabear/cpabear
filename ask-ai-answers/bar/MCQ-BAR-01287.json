@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01287.mcq-steps.v1",
+      "id": "MCQ-BAR-01287.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Read the basis.** Bear prorates on total ending balances, so set aside the applied overhead column.\n2. **Total the balances.** $100,000 + $150,000 + $750,000 = $1,000,000.\n3. **Find finished goods' share.** $150,000 ÷ $1,000,000 = 15%.\n4. **Allocate the balance.** 15% × $24,000 = $3,600.\n5. **Decide the direction.** Underapplied means undercosted, so add: $150,000 + $3,600 = $153,600.\n\nFinished goods is $153,600. On the exam, check two things before computing: which basis the question names, and whether the balance is under- or overapplied.",
+      "text": "1. **Why the balance is shared.** Year 2's jobs now sit in work in process, finished goods, and cost of goods sold, and all of them were undercosted. The amount is material, so each account takes a share.\n2. **Total of the balances.** The question names total ending balances as the basis, so the applied overhead column stays out: $100,000 + $150,000 + $750,000 = $1,000,000.\n3. **Finished goods' share.** $150,000 ÷ $1,000,000 = 15%.\n4. **Amount to finished goods.** 15% × $24,000 = $3,600.\n5. **Adjusted finished goods.** Underapplied means the jobs were charged too little, so the correction adds cost: $150,000 + $3,600 = **$153,600**.\n\nThe most common slip is to use the applied overhead column, where finished goods holds $50,000 ÷ $400,000 = 12.5%. That gives $153,000. It is the more accurate basis, but not the one Bear uses. Subtracting the share instead of adding it gives $146,400.",
       "followups": [
         "What share would work in process receive on applied overhead?",
-        "What if the $24,000 had been overapplied?",
+        "What if Bear considered the $24,000 immaterial?",
         "What journal entry records this proration?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01287.mcq-explain-choices": 3,
     "MCQ-BAR-01287.mcq-concept": 3,
-    "MCQ-BAR-01287.mcq-steps": 1
+    "MCQ-BAR-01287.mcq-steps": 2
   }
 }

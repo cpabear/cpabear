@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01649.mcq-steps.v1",
+      "id": "MCQ-BAR-01649.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Write the reconciliation.** Beginning + benefits accumulated + interest + assumption change - benefits paid = ending.\n2. **Set the sign of the assumption change.** A lower discount rate raises the present value, so the $700,000 is an increase.\n3. **Fill in the known amounts.** $24,000,000 + benefits accumulated + $1,680,000 + $700,000 - $2,300,000 = $25,100,000.\n4. **Combine the knowns.** $24,000,000 + $1,680,000 + $700,000 - $2,300,000 = $24,080,000.\n5. **Solve.** Benefits accumulated = $25,100,000 - $24,080,000 = $1,020,000.\n6. **Ignore the contributions.** The $2,000,000 changes net assets, not the obligation.\n\nBenefits accumulated are $1,020,000. On the exam, decide the direction of each assumption change before plugging in any numbers.",
+      "text": "1. **How the obligation moves.** Four things changed it this year: benefits accumulated, interest, the new discount rate, and benefits paid. Three are given, so solve for the fourth.\n2. **Interest.** The benefits are one year closer to being paid, so their present value grows by $1,680,000.\n3. **Discount rate.** A lower rate also makes a present value larger, so the $700,000 is an increase.\n4. **Benefits paid.** Amounts already paid are no longer owed, so they reduce the obligation by $2,300,000.\n5. **Balance without benefits accumulated.** $24,000,000 + $1,680,000 + $700,000 - $2,300,000 = $24,080,000.\n6. **Benefits accumulated.** The rest of the ending balance is what employees earned in Year 3: $25,100,000 - $24,080,000 = **$1,020,000**.\n7. **Employer contributions.** The $2,000,000 stays out. It adds to the plan's assets, not to what it owes.\n\nThe most common slip is to treat the lower discount rate as a decrease, which gives $2,420,000. Leaving it out gives $1,720,000, and leaving out interest gives $2,700,000.",
       "followups": [
         "What if the discount rate had been raised instead?",
         "How would a plan merger change the reconciliation?",
         "What would the funded status be with $26,000,000 of net assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01649.mcq-explain-choices": 3,
     "MCQ-BAR-01649.mcq-concept": 3,
-    "MCQ-BAR-01649.mcq-steps": 1
+    "MCQ-BAR-01649.mcq-steps": 2
   }
 }

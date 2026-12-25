@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01459.mcq-steps.v1",
+      "id": "MCQ-BAR-01459.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the hedged amount.** 300,000 × $1.26 = $378,000.\n2. **Compute the unhedged amount at settlement.** 300,000 × $1.33 = $399,000.\n3. **Compare.** $378,000 - $399,000 = -$21,000.\n4. **Check the logic.** The pound strengthened, so locking in a lower rate cost Panda money. The $1.28 spot rate on the day it hedged does not enter the comparison.\n\nThe forward decreased Panda's dollars by $21,000. On the exam, compare the hedged amount with the spot rate on the settlement date, never the spot rate on the day the hedge was made.",
+      "text": "1. **Dollars with the forward.** The contract fixes the rate at which Panda sells its pounds, so later moves do not matter: 300,000 × $1.26 = $378,000.\n2. **Dollars without the forward.** Panda would have collected the pounds and sold them that day, at the spot rate then: 300,000 × $1.33 = $399,000.\n3. **Difference.** The hedge brought in less: $399,000 - $378,000 = $21,000, a decrease of **($21,000)**.\n4. **Direction.** Panda was worried about a weaker pound, and the pound became stronger. The forward would have protected Panda below $1.26, and in exchange it gave up any gain above $1.26.\n5. **Spot rate on the day of the hedge.** The $1.28 stays out, because Panda could not have collected at that rate either way.\n\nThe most common slip is to get the size right and call it an increase, which gives $21,000. Comparing the forward with the $1.28 rate gives ($6,000). Measuring the pound's rise from $1.28 to $1.33 gives $15,000.",
       "followups": [
         "What if the spot rate at collection were $1.22?",
         "How would the answer change for a £300,000 payable?",
         "Why hedge at all if the hedge can lose money?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01459.mcq-explain-choices": 3,
     "MCQ-BAR-01459.mcq-concept": 3,
-    "MCQ-BAR-01459.mcq-steps": 1
+    "MCQ-BAR-01459.mcq-steps": 2
   }
 }

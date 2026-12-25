@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01058.mcq-steps.v1",
+      "id": "MCQ-BAR-01058.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with total fund balances.** $4,000,000.\n2. **Add capital assets, net.** $26,000,000 - $9,000,000 = $17,000,000. Running total: $21,000,000.\n3. **Find the bonds' carrying amount.** Face less the discount: $10,000,000 - $250,000 = $9,750,000.\n4. **Total the liabilities.** Bonds $9,750,000 + lease liability $1,200,000 + accrued interest $150,000 = $11,100,000.\n5. **Subtract them.** $21,000,000 - $11,100,000 = $9,900,000.\n\nThe answer is $9,900,000.\n\nOn the exam, net the premium or discount into the bonds before you subtract: a premium makes the subtraction bigger, and a discount makes it smaller.",
+      "text": "1. **Capital assets, net.** The funds charged these assets to expenditures when they were bought, so they are missing from fund balance. Add what is left after depreciation: $26,000,000 - $9,000,000 = $17,000,000.\n2. **Bonds.** The funds leave out long-term debt. Government-wide, a discount reduces the bonds' carrying amount: $10,000,000 - $250,000 = $9,750,000.\n3. **Accrued interest.** The funds wait until interest is due on January 1. The accrual basis already counts the $150,000 as a liability.\n4. **Total liabilities to subtract.** Include the lease liability, which the funds also leave out: $9,750,000 + $1,200,000 + $150,000 = $11,100,000.\n5. **Net position.** $4,000,000 + $17,000,000 - $11,100,000 = **$9,900,000**.\n\nThe most common slip is to treat the discount like a premium and subtract $10,250,000 of bonds, which gives $9,400,000. Leaving out the accrued interest gives $10,050,000. Adding the capital assets at cost gives $18,900,000.",
       "followups": [
         "Where would deferred outflows for pensions fit here?",
         "How did the funds report the discount when the bonds were issued?",
         "What if the interest were due on December 31 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01058.mcq-explain-choices": 1,
     "MCQ-BAR-01058.mcq-concept": 3,
-    "MCQ-BAR-01058.mcq-steps": 1
+    "MCQ-BAR-01058.mcq-steps": 2
   }
 }

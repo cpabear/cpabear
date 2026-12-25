@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01295.mcq-steps.v1",
+      "id": "MCQ-BAR-01295.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify what changes.** Revenue and the separable cost change; the joint cost does not.\n2. **Added revenue.** $45,000 - $15,000 = $30,000.\n3. **Added cost.** $22,000 to process skim milk into yogurt.\n4. **Net effect.** $30,000 - $22,000 = $8,000 increase in operating income.\n5. **Ignore the joint cost.** The $12,000 allocation is the same whichever choice Polar makes.\n\nOperating income rises by $8,000. On the exam, cross out allocated joint costs in any sell-or-process-further question, then compare added revenue with added cost.",
+      "text": "1. **What differs between the choices.** By the split-off point, the joint cost has been spent whether Polar sells skim milk or makes yogurt. It is sunk, so the $12,000 stays out. Only later revenue and cost can differ.\n2. **Added revenue.** Making yogurt means giving up the $15,000 Polar could have had at split-off, so count only the increase: $45,000 - $15,000 = $30,000.\n3. **Added cost.** The $22,000 of processing is spent only if Polar makes yogurt.\n4. **Increase in operating income.** $30,000 - $22,000 = **$8,000**, so Polar should process further.\n\nThe most common slip is to forget the revenue given up at split-off, which gives $45,000 - $22,000 = $23,000. Another is to charge the joint cost in place of it, which gives $45,000 - $22,000 - $12,000 = $11,000. The allocation is needed to value inventory, but it does not change with this decision. Stopping at the added revenue gives $30,000.",
       "followups": [
         "What if the separable cost were $32,000?",
         "How would the $12,000 allocation be computed by NRV?",
-        "Is a joint cost ever relevant to a decision?"
+        "What is the lowest yogurt price worth processing for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01295.mcq-explain-choices": 3,
     "MCQ-BAR-01295.mcq-concept": 3,
-    "MCQ-BAR-01295.mcq-steps": 1
+    "MCQ-BAR-01295.mcq-steps": 2
   }
 }

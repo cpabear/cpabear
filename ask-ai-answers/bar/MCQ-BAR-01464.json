@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01464.mcq-steps.v1",
+      "id": "MCQ-BAR-01464.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the cash Panda would redeploy.** The sale brings $8,000,000.\n2. **Compute what it would earn.** $8,000,000 × 12% = $960,000 a year.\n3. **Find what selling gives up.** The unit produces $900,000 a year.\n4. **Compare.** $960,000 - $900,000 = $60,000 a year in favor of selling.\n5. **Set aside the accounting figures.** The $6,500,000 book value, the $1,500,000 gain, and the $4,000,000 of revenue do not affect the cash comparison.\n\nSelling gives Panda a net advantage of $60,000 a year. On the exam, compare cash with cash: what the proceeds would earn against what the unit produces.",
+      "text": "1. **Cash that could be put to work.** Selling turns the unit into $8,000,000 of cash, and taxes are ignored, so Panda can invest all of it.\n2. **What that cash would earn.** $8,000,000 × 12% = $960,000 a year in the core business.\n3. **What selling gives up.** The unit's own cash flows end with the sale. They are the opportunity cost: $900,000 a year.\n4. **Annual advantage.** Both amounts repeat every year, so they can be compared directly: $960,000 - $900,000 = **$60,000** in favor of selling.\n5. **What stays out.** The $6,500,000 book value records past cost, and the $4,000,000 of revenue is before the unit's expenses. Neither is cash that Panda gains or loses by selling.\n\nThe most common slip is to apply the 12% to the book value, which gives $780,000 a year and makes selling look $120,000 worse. Forgetting the $900,000 gives $960,000. The accounting gain, $1,500,000, happens once, so it is not an annual figure.",
       "followups": [
         "At what offer price would selling break even?",
         "What if Panda could earn only 10% on the proceeds?",
-        "Why doesn't the accounting gain matter here?"
+        "What nonfinancial factors would Panda weigh before selling?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01464.mcq-explain-choices": 3,
     "MCQ-BAR-01464.mcq-concept": 3,
-    "MCQ-BAR-01464.mcq-steps": 1
+    "MCQ-BAR-01464.mcq-steps": 2
   }
 }

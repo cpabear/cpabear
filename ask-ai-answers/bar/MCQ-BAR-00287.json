@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00287.mcq-steps.v1",
+      "id": "MCQ-BAR-00287.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the amount that moves.** A conversion under the original terms is recorded at the bonds' carrying amount, here their $1,500,000 face value.\n2. **Reduce debt.** $5,000,000 - $1,500,000 = $3,500,000.\n3. **Increase equity.** $3,000,000 + $1,500,000 = $4,500,000.\n4. **Compute the ratio.** $3,500,000 ÷ $4,500,000 = 0.78.\n5. **Leave out the market value.** 60,000 shares × $30 = $1,800,000, but market value does not enter the entry.\n\nThe answer is 0.78, down from $5,000,000 ÷ $3,000,000 = 1.67.\n\nOn the exam, remember that a conversion changes both the numerator and the denominator of debt-to-equity: move the carrying amount out of one and into the other.",
+      "text": "1. **Amount that moves.** A conversion under the bonds' original terms swaps one claim on Grizzly for another, with no gain or loss. It is recorded at the bonds' carrying amount, here their $1,500,000 face value.\n2. **Debt after conversion.** The bonds no longer have to be repaid: $5,000,000 - $1,500,000 = $3,500,000.\n3. **Equity after conversion.** The same amount becomes common stock and additional paid-in capital: $3,000,000 + $1,500,000 = $4,500,000.\n4. **Debt-to-equity.** $3,500,000 ÷ $4,500,000 = **0.78**, down from 1.67.\n5. **Market value of the shares.** The new shares are worth 60,000 × $30 = $1,800,000, but that stays out, because the entry uses the carrying amount.\n\nThe most common slip is to take the bonds out of debt and stop, which gives $3,500,000 ÷ $3,000,000 = 1.17. Dividing by debt plus equity gives 0.44, which is the debt-to-total-capital ratio.",
       "followups": [
         "What if only half the bonds converted?",
         "What if the bonds were carried at a discount?",
-        "What if Grizzly's equity were $5,000,000 before conversion?"
+        "How would the conversion affect earnings per share?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00287.mcq-explain-choices": 1,
     "MCQ-BAR-00287.mcq-concept": 3,
-    "MCQ-BAR-00287.mcq-steps": 1
+    "MCQ-BAR-00287.mcq-steps": 2
   }
 }

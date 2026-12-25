@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01653.mcq-steps.v1",
+      "id": "MCQ-BAR-01653.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the net increase.** $12,900,000 - $12,000,000 = $900,000.\n2. **Total the deductions.** Benefits paid $1,500,000 + administrative expenses $90,000 = $1,590,000.\n3. **Find total additions.** Net increase + deductions: $900,000 + $1,590,000 = $2,490,000.\n4. **Total the known additions.** Interest and dividends $480,000 + net appreciation $760,000 (realized and unrealized) + participant contributions $200,000 = $1,440,000.\n5. **Solve for employer contributions.** $2,490,000 - $1,440,000 = $1,050,000.\n6. **Ignore the sponsor's pension cost.** The $1,300,000 belongs in Kodiak's own statements.\n\nEmployer contributions are $1,050,000. On the exam, write out the rollforward, beginning plus additions minus deductions equals ending, and solve for the one unknown.",
+      "text": "1. **Net increase.** Net assets grew by $12,900,000 - $12,000,000 = $900,000. That is what additions left after deductions.\n2. **Deductions.** Benefits and administrative expenses both left the plan: $1,500,000 + $90,000 = $1,590,000.\n3. **Total additions.** They had to cover the deductions and still leave the increase: $900,000 + $1,590,000 = $2,490,000.\n4. **Additions already known.** Use all $760,000 of net appreciation. The plan reports investments at fair value, so the unrealized part counts: $480,000 + $760,000 + $200,000 = $1,440,000.\n5. **Employer contributions.** They are the only other addition, so they are the rest: $2,490,000 - $1,440,000 = **$1,050,000**.\n6. **Sponsor's pension cost.** The $1,300,000 stays out. It is an expense in Kodiak's own statements, not the amount it paid into the plan.\n\nThe most common slip is to leave out the unrealized appreciation, which gives $1,550,000. Another is to forget the administrative expenses, which gives $960,000.",
       "followups": [
         "What if the unrealized $500,000 had been a loss?",
         "Would a contribution receivable at year-end be included?",
         "How would participant loans affect this rollforward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01653.mcq-explain-choices": 3,
     "MCQ-BAR-01653.mcq-concept": 1,
-    "MCQ-BAR-01653.mcq-steps": 1
+    "MCQ-BAR-01653.mcq-steps": 2
   }
 }

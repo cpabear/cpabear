@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01387.mcq-steps.v1",
+      "id": "MCQ-BAR-01387.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Interest saved, before tax.** 6% × $4,000,000 = $240,000.\n2. **Interest saved, after tax.** $240,000 × (1 - 0.25) = $180,000.\n3. **New net income.** $2,000,000 + $180,000 = $2,180,000.\n4. **New shares.** $4,000,000 ÷ $1,000 = 4,000 bonds, and 4,000 × 50 = 200,000 shares.\n5. **Total shares.** 1,000,000 + 200,000 = 1,200,000.\n6. **EPS.** $2,180,000 ÷ 1,200,000 = $1.82.\n\nEPS is $1.82. On the exam, adjust the numerator and the denominator together, and add back interest net of tax.",
+      "text": "1. **Interest that stops.** Once the bonds are converted, Polar no longer pays on them: 6% × $4,000,000 = $240,000.\n2. **Added net income.** That interest was deductible, so losing it also raises the tax: $240,000 × (1 - 25%) = $180,000.\n3. **New net income.** $2,000,000 + $180,000 = $2,180,000.\n4. **Total shares.** There are $4,000,000 ÷ $1,000 = 4,000 bonds, each converting into 50 shares: 4,000 × 50 = 200,000 new shares, for 1,200,000 in all. Conversion on January 1 means they count for the whole year.\n5. **EPS.** $2,180,000 ÷ 1,200,000 = **$1.82**.\n6. **Share price.** The $45 stays out, because the bond terms fix the number of shares.\n\nThe most common slip is to add the shares but not the interest saved, which gives $1.67. Adding back all $240,000 gives $1.87, and dividing by the original 1,000,000 shares gives $2.18.",
       "followups": [
         "How much did conversion dilute each share?",
         "What if the bonds carried a 10% coupon?",
         "How would conversion change Polar's debt-to-equity ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01387.mcq-explain-choices": 3,
     "MCQ-BAR-01387.mcq-concept": 3,
-    "MCQ-BAR-01387.mcq-steps": 1
+    "MCQ-BAR-01387.mcq-steps": 2
   }
 }

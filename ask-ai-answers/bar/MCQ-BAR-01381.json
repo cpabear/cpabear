@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01381.mcq-steps.v1",
+      "id": "MCQ-BAR-01381.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Percentage change in EBIT.** ($520,000 - $400,000) ÷ $400,000 = $120,000 ÷ $400,000 = 30%.\n2. **Percentage change in EPS.** ($3.15 - $2.25) ÷ $2.25 = $0.90 ÷ $2.25 = 40%.\n3. **Divide the EPS change by the EBIT change.** 40% ÷ 30% = 1.33.\n4. **Check with the formula.** EBIT ÷ (EBIT - interest) = $400,000 ÷ ($400,000 - $100,000) = $400,000 ÷ $300,000 = 1.33.\n5. **Leave sales aside.** Sales feed DOL and DTL, not DFL.\n\nDFL is 1.33. On the exam, measure each percentage change from the earlier year, and keep the pairs straight: DOL is sales to EBIT, DFL is EBIT to EPS, and DTL is sales to EPS.",
+      "text": "1. **Change in EBIT.** Financial leverage links EBIT to EPS, so measure how far each one moved, starting from Year 1: ($520,000 - $400,000) ÷ $400,000 = 30%.\n2. **Change in EPS.** ($3.15 - $2.25) ÷ $2.25 = 40%.\n3. **Degree of financial leverage.** The effect goes over its cause, so the EPS change is on top: 40% ÷ 30% = **1.33**. Each 1% change in EBIT moves EPS by about 1.33%.\n4. **Check.** The formula uses Year 1 amounts and should agree: $400,000 ÷ ($400,000 - $100,000) = 1.33. EPS moves more because the $100,000 of interest does not grow with EBIT.\n5. **Sales.** They stay out. Sales act on EBIT through operating leverage, one step earlier.\n\nThe most common slip is to start from the 15% change in sales. Comparing it with EPS gives total leverage, 2.67, and comparing it with EBIT gives operating leverage, 2.00. Dividing 30% by 40% turns the ratio over and gives 0.75.",
       "followups": [
-        "What was Bear's degree of operating leverage?",
-        "Why measure the changes from Year 1, not Year 2?",
-        "How would more interest change Bear's DFL?"
+        "What would Bear's DFL be at the Year 2 level?",
+        "How would more interest change Bear's DFL?",
+        "How are DOL, DFL, and DTL related?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01381.mcq-explain-choices": 3,
     "MCQ-BAR-01381.mcq-concept": 1,
-    "MCQ-BAR-01381.mcq-steps": 1
+    "MCQ-BAR-01381.mcq-steps": 2
   }
 }

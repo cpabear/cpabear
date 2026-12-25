@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01286.mcq-steps.v1",
+      "id": "MCQ-BAR-01286.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the predetermined rate.** $640,000 ÷ 40,000 = $16 per direct labor hour.\n2. **Compute applied overhead from actual hours.** 42,000 × $16 = $672,000.\n3. **Read the balance.** Overapplied means applied overhead exceeded actual overhead.\n4. **Solve for actual overhead.** $672,000 - $18,000 = $654,000.\n5. **Check.** $672,000 applied - $654,000 actual = $18,000 overapplied.\n\nActual overhead was $654,000. On the exam, compute applied overhead first; the balance always compares actual overhead with applied overhead, never with the estimate.",
+      "text": "1. **Predetermined rate.** Panda set the rate before the year began, so it comes from the estimates: $640,000 ÷ 40,000 = $16 per direct labor hour.\n2. **Applied overhead.** Jobs are charged for the hours they really used, so switch to actual hours: 42,000 × $16 = $672,000.\n3. **What the balance means.** Manufacturing Overhead is debited for overhead incurred and credited for overhead applied. Overapplied means the credits are larger, so jobs were charged $18,000 more than Panda spent.\n4. **Actual overhead.** Take that excess back out: $672,000 - $18,000 = **$654,000**.\n5. **The estimate.** The $640,000 has done its job once the rate is set. The balance never compares anything with it.\n\nThe most common slip is to read the balance the wrong way and add it, which gives $690,000, as if overhead were underapplied. Adding it to the $640,000 estimate gives $658,000 and leaves out the 2,000 extra hours that were charged to jobs.",
       "followups": [
         "What if the $18,000 balance had been underapplied?",
         "What journal entry closes the $18,000 balance?",
         "How much does closing it change cost of goods sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01286.mcq-explain-choices": 1,
     "MCQ-BAR-01286.mcq-concept": 1,
-    "MCQ-BAR-01286.mcq-steps": 1
+    "MCQ-BAR-01286.mcq-steps": 2
   }
 }

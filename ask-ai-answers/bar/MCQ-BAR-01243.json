@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01243.mcq-steps.v1",
+      "id": "MCQ-BAR-01243.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute gross profit for each year.** Year 1: $600,000 - $360,000 = $240,000. Year 2: $690,000 - $420,000 = $270,000.\n2. **Find the dollar change.** $270,000 - $240,000 = $30,000.\n3. **Divide by the prior period.** $30,000 ÷ $240,000 = 0.125.\n4. **Express it as a percentage.** 0.125 × 100 = 12.5%.\n5. **Check the result against its parts.** Revenue grew 15.0% and cost of goods sold 16.7%, so gross profit should grow more slowly than revenue. 12.5% fits.\n\nThe answer is 12.5%. On the exam, compute a subtotal for each year before comparing, and always divide by the earlier year.",
+      "text": "1. **Year 1 gross profit.** The table does not give gross profit, so work it out for each year first. It is revenue less cost of goods sold: $600,000 - $360,000 = $240,000.\n2. **Year 2 gross profit.** $690,000 - $420,000 = $270,000.\n3. **Dollar change.** $270,000 - $240,000 = $30,000.\n4. **Percentage change.** Horizontal analysis measures growth from where the item started, so divide by the earlier year: $30,000 ÷ $240,000 = **12.5%**.\n5. **Check.** Cost of goods sold grew faster (16.7%) than revenue (15.0%), so gross profit should grow more slowly than revenue, and it does.\n6. **Operating expenses.** They stay out, because they are subtracted after gross profit.\n\nThe most common slip is to divide by the later year's $270,000, which gives 11.1%. Another is to report the growth of a different line. Revenue gives 15.0%, and cost of goods sold gives 16.7%.",
       "followups": [
         "What was the gross margin in each year?",
         "Did operating income grow faster than gross profit?",
         "What percentage change did operating expenses show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01243.mcq-explain-choices": 3,
     "MCQ-BAR-01243.mcq-concept": 3,
-    "MCQ-BAR-01243.mcq-steps": 1
+    "MCQ-BAR-01243.mcq-steps": 2
   }
 }

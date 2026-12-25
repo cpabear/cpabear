@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01106.mcq-steps.v1",
+      "id": "MCQ-BAR-01106.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Take the contract.** Payments to the construction contractor: $3,600,000.\n2. **Add the costs of getting the garage ready.** Architect and engineering fees, $180,000, and building permits, $20,000: $3,600,000 + $180,000 + $20,000 = $3,800,000.\n3. **Exclude the interest.** Under GASB 89, the $150,000 of interest incurred during construction is expensed, not capitalized.\n4. **Exclude the insurance.** The $12,000 covers the year after the garage entered service, so it is an operating cost.\n\nThe answer is $3,800,000.\n\nOn the exam, construction-period interest is the classic GASB and FASB difference. A business capitalizes it; a government expenses it.",
+      "text": "1. **Contractor payments.** A government records a capital asset at historical cost, which includes every cost of getting it ready for use. The construction itself comes first: $3,600,000.\n2. **Fees and permits.** The garage could not have been designed or legally built without them, so they belong in its cost: $180,000 + $20,000 = $200,000.\n3. **Cost of the garage.** $3,600,000 + $200,000 = **$3,800,000**.\n4. **Interest.** Under GASB 89, a government expenses the interest incurred during construction, so the $150,000 stays out.\n5. **Insurance.** The $12,000 covers the year after the garage opened. It is a cost of using the garage, not of getting it ready, so it becomes an expense as the months pass.\n\nThe most tempting slip is to capitalize the interest, which gives $3,950,000. That is the FASB rule for businesses, not the rule for governments. Counting only the contractor's payments gives $3,600,000.",
       "followups": [
         "What if the county also paid $50,000 for site preparation?",
-        "How would a business measure this garage's cost?",
+        "How much insurance expense belongs to Year 2?",
         "What entry moves the garage out of construction in progress?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01106.mcq-explain-choices": 1,
     "MCQ-BAR-01106.mcq-concept": 3,
-    "MCQ-BAR-01106.mcq-steps": 1
+    "MCQ-BAR-01106.mcq-steps": 2
   }
 }

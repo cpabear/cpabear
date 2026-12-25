@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00447.mcq-steps.v1",
+      "id": "MCQ-BAR-00447.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the cost to make.** 20,000 × $12 = $240,000 of variable cost.\n2. **Set aside the fixed overhead.** 20,000 × $5 = $100,000 continues either way, so it is irrelevant.\n3. **Find the cost to buy.** 20,000 × $15 = $300,000.\n4. **Credit buying with the rent.** $300,000 - $40,000 = $260,000 net.\n5. **Compare.** $240,000 - $260,000 = -$20,000. Buying is $20,000 worse.\n\nThe answer is ($20,000).\n\nA quick check per unit: the rent is $40,000 ÷ 20,000 = $2 a unit, so buying costs $15 - $2 = $13 a unit against $12 to make. That $1 difference × 20,000 units = $20,000.",
+      "text": "1. **Cost to make.** Count only what Grizzly would stop paying if it bought the part, which is the variable cost: 20,000 × $12 = $240,000.\n2. **Fixed overhead.** The $5 a unit, $100,000 in all, continues either way. It cannot favor one choice over the other, so it stays out.\n3. **Cost to buy.** 20,000 × $15 = $300,000.\n4. **Rent.** Buying frees the space, which can then earn $40,000. That rent is the opportunity cost of making the part, so credit it to buying: $300,000 - $40,000 = $260,000.\n5. **Compare.** Buying costs more: $260,000 - $240,000 = $20,000, a net disadvantage of **($20,000)**. Grizzly should keep making the part.\n\nThe most common slip is to charge the fixed overhead to making the part, for $340,000. With the rent, buying then looks $80,000 better, and without it, $40,000 better. Leaving out only the rent gives ($60,000).",
       "followups": [
         "What if the supplier cut its price to $13?",
         "What if the rent were $70,000 a year?",
         "What if Grizzly needed 30,000 parts a year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00447.mcq-explain-choices": 1,
     "MCQ-BAR-00447.mcq-concept": 3,
-    "MCQ-BAR-00447.mcq-steps": 1
+    "MCQ-BAR-00447.mcq-steps": 2
   }
 }

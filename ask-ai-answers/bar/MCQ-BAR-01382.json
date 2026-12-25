@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01382.mcq-steps.v1",
+      "id": "MCQ-BAR-01382.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the fixed charges.** Interest of $150,000, paid before tax, and preferred dividends of $60,000, paid after tax.\n2. **Gross up the preferred dividends.** $60,000 ÷ (1 - 0.25) = $60,000 ÷ 0.75 = $80,000 of pretax earnings.\n3. **Add the pretax charges.** $150,000 + $80,000 = $230,000.\n4. **Check with an income statement.** EBIT $230,000 - interest $150,000 = pretax income $80,000. Tax at 25% is $20,000, so net income is $60,000. Less preferred dividends of $60,000 leaves $0 for common.\n\nEBIT must be $230,000. On the exam, divide preferred dividends by (1 - T), never multiply, and prove the answer with a quick income statement.",
+      "text": "1. **Interest.** It is deducted before tax, so each dollar of interest takes exactly one dollar of EBIT: $150,000.\n2. **Preferred dividends.** They are paid from after-tax income, so Sloth has to earn more than $60,000 before tax to pay them. At a 25% rate, it keeps 75 cents of each pretax dollar: $60,000 ÷ 0.75 = $80,000.\n3. **EBIT needed.** $150,000 + $80,000 = **$230,000**.\n4. **Check.** $230,000 - $150,000 = $80,000 of pretax income. Tax is $20,000, so net income is $60,000, which just pays the preferred dividends and leaves nothing for common.\n5. **Common shares.** The 300,000 shares stay out, because zero earnings are zero per share for any number of shares.\n\nThe most common slip is to add the dividends at $60,000, as if they were deductible, which gives $210,000. Multiplying by 75% instead of dividing gives $195,000. Stopping at interest gives $150,000.",
       "followups": [
         "What is Sloth's EPS at EBIT of $530,000?",
         "How does this amount relate to the DFL formula?",
-        "What if Sloth had no preferred stock?"
+        "What if Sloth's tax rate rose to 40%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01382.mcq-explain-choices": 3,
     "MCQ-BAR-01382.mcq-concept": 3,
-    "MCQ-BAR-01382.mcq-steps": 1
+    "MCQ-BAR-01382.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01112.mcq-steps.v1",
+      "id": "MCQ-BAR-01112.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the subscription liability.** $300,000.\n2. **Add the payment to the vendor at commencement.** $300,000 + $75,000 = $375,000.\n3. **Sort the implementation costs.** Configuration, coding, and testing are initial implementation, so capitalize $80,000. Evaluating alternatives and choosing the vendor are preliminary project costs, so expense $25,000. Training is always expensed: $12,000.\n4. **Add the capitalizable costs.** $375,000 + $80,000 = $455,000.\n5. **Subtract the vendor incentive.** $455,000 - $15,000 = $440,000.\n\nThe answer is $440,000.\n\nOn the exam, sort SBITA costs by stage before adding anything. Only the initial implementation stage builds the asset, and training never does.",
+      "text": "1. **Subscription liability.** The asset starts from the liability, the present value of the payments expected during the term: $300,000.\n2. **Payment at commencement.** The $75,000 was already paid, so the liability leaves it out, but it is part of what the subscription cost: $300,000 + $75,000 = $375,000.\n3. **Implementation costs.** GASB 96 sorts them by stage. Configuration, coding, and testing make the system usable, so they are capitalized: $375,000 + $80,000 = $455,000.\n4. **Vendor incentive.** Money back from the vendor lowers the cost: $455,000 - $15,000 = **$440,000**.\n5. **Costs that stay out.** The $25,000 was spent before the county had chosen a system, in the preliminary project stage, which is expensed. The $12,000 of training is expensed whatever the stage.\n\nThe most common slip is to treat training as part of getting the system ready, which gives $452,000. Capitalizing the $25,000 gives $465,000, and adding the incentive instead of subtracting it gives $470,000.",
       "followups": [
         "What is the Year 2 amortization if the term governs?",
-        "What if the county had spent $10,000 on troubleshooting?",
-        "How much of the county's spending is expensed here?"
+        "How would a governmental fund record this subscription at commencement?",
+        "What if the subscription's maximum possible term were 12 months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01112.mcq-explain-choices": 1,
     "MCQ-BAR-01112.mcq-concept": 3,
-    "MCQ-BAR-01112.mcq-steps": 1
+    "MCQ-BAR-01112.mcq-steps": 2
   }
 }

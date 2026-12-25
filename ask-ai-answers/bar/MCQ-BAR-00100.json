@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00100.mcq-steps.v1",
+      "id": "MCQ-BAR-00100.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the by-product's NRV.** $8,000 sales value - $2,000 selling and delivery costs = $6,000.\n2. **Reduce the joint cost.** Under the production method, $120,000 - $6,000 = $114,000 is left to allocate.\n3. **Total the main products' sales value at split-off.** $100,000 + $60,000 = $160,000.\n4. **Find Product M's share.** $100,000 ÷ $160,000 = 62.5%.\n5. **Allocate.** $114,000 × 62.5% = $71,250.\n\nThe answer is $71,250.\n\nAs a check, Product N gets $114,000 × 37.5% = $42,750, and $71,250 + $42,750 + $6,000 = $120,000. The pounds, 7,000 and 3,000, are there for a wrong choice; the question names sales value at split-off as the basis.",
+      "text": "1. **By-product's net realizable value.** Sun Bear records the by-product in inventory when it is produced, at what it will bring in after the costs to sell it: $8,000 - $2,000 = $6,000.\n2. **Joint cost to allocate.** That $6,000 is now carried by the by-product, so only the rest belongs to the main products: $120,000 - $6,000 = $114,000.\n3. **Product M's share.** The question names relative sales value at split-off as the basis: $100,000 ÷ ($100,000 + $60,000) = 62.5%.\n4. **Joint cost for Product M.** $114,000 × 62.5% = **$71,250**.\n5. **Check.** Product N gets $114,000 × 37.5% = $42,750, and $71,250 + $42,750 + $6,000 = $120,000.\n6. **Pounds.** The 7,000 and 3,000 stay out. They matter only when joint cost is allocated by physical units.\n\nThe most common slip is to allocate the full $120,000, which gives $75,000. Deducting the by-product's $8,000 sales value instead of its NRV gives $70,000, and allocating by pounds gives $79,800.",
       "followups": [
-        "What would Product M get under the sales method?",
+        "When would the sales method record the by-product?",
         "Where does the $6,000 of by-product inventory appear?",
         "How should Sun Bear decide whether to process M further?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00100.mcq-explain-choices": 1,
     "MCQ-BAR-00100.mcq-concept": 3,
-    "MCQ-BAR-00100.mcq-steps": 1
+    "MCQ-BAR-00100.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00278.mcq-steps.v1",
+      "id": "MCQ-BAR-00278.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute DOL.** $900,000 ÷ $300,000 = 3.0.\n2. **Compute DFL.** $300,000 ÷ ($300,000 - $60,000) = $300,000 ÷ $240,000 = 1.25.\n3. **Multiply for DTL.** 3.0 × 1.25 = 3.75, or directly $900,000 ÷ $240,000 = 3.75.\n4. **Apply it to the change in sales.** 3.75 × 10% = 37.5%.\n5. **Check through EPS.** Expected: ($300,000 - $60,000) × 75% ÷ 100,000 = $1.80. With higher sales, contribution margin is $990,000, fixed costs stay at $900,000 - $300,000 = $600,000, EBIT is $390,000, and EPS is ($390,000 - $60,000) × 75% ÷ 100,000 = $2.475. Then $2.475 ÷ $1.80 = 1.375, a 37.5% increase.\n\nThe answer is 37.5%.\n\nOn the exam, multiply the degrees of leverage; never add them.",
+      "text": "1. **Operating leverage.** Fixed operating costs do not move with sales, so EBIT changes by a larger percentage than sales do: $900,000 ÷ $300,000 = 3.0.\n2. **Financial leverage.** Fixed interest does the same thing between EBIT and EPS: $300,000 ÷ ($300,000 - $60,000) = 1.25.\n3. **Total leverage.** The second effect works on a change the first has already magnified, so multiply: 3.0 × 1.25 = 3.75.\n4. **Change in EPS.** 3.75 × 10% = **37.5%**.\n5. **Check.** Expected EPS is $240,000 × 75% ÷ 100,000 = $1.80. With 10% more sales, contribution margin and EBIT both rise $90,000, so EPS is ($390,000 - $60,000) × 75% ÷ 100,000 = $2.475, and $2.475 ÷ $1.80 = 1.375.\n\nThe most common slip is to stop at operating leverage, which gives 30.0%, the change in EBIT. Adding the two degrees instead of multiplying them gives 42.5%. The tax rate and the number of shares do not change the percentage.",
       "followups": [
         "What would EBIT be if sales rose 20%?",
-        "What is Moon Bear's DFL on its own?",
-        "Can I skip DOL and DFL and compute DTL directly?"
+        "What if Moon Bear had no debt?",
+        "How far would EPS fall if sales dropped 10%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00278.mcq-explain-choices": 3,
     "MCQ-BAR-00278.mcq-concept": 3,
-    "MCQ-BAR-00278.mcq-steps": 1
+    "MCQ-BAR-00278.mcq-steps": 2
   }
 }

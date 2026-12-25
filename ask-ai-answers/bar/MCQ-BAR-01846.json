@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01846.mcq-steps.v1",
+      "id": "MCQ-BAR-01846.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **The expenditure equals the work billed.** $1,200,000, including the retainage.\n2. **Compute the retainage.** $1,200,000 × 10% = $120,000.\n3. **Compute the amount due now.** $1,200,000 - $120,000 = $1,080,000.\n4. **Subtract payments.** $1,080,000 - $900,000 = $180,000 of contracts payable.\n5. **Add the retainage liability.** $180,000 + $120,000 = $300,000 of total contracts payable.\n6. **Leave the rest as an encumbrance.** $2,500,000 - $1,200,000 = $1,300,000 is neither an expenditure nor a liability.\n\nThe answer is $1,200,000; $300,000. On the exam, record the full billing first, then split the credit between the amount due and the amount retained.",
+      "text": "1. **Expenditure.** The fund owes for work as it is performed, so the expenditure is everything billed for completed work: $1,200,000. The amount withheld is part of it, because the contractor has earned it.\n2. **Retained percentage.** $1,200,000 × 10% = $120,000. The county will pay it once the station is finished and accepted, so it is a liability now.\n3. **Rest of the billings.** $1,200,000 - $120,000 = $1,080,000 was due, and $900,000 was paid: $1,080,000 - $900,000 = $180,000 still owed.\n4. **Total contracts payable.** $180,000 + $120,000 = $300,000.\n5. **Work not yet done.** The other $1,300,000 of the contract stays out. It is only an encumbrance, a budgetary commitment.\n6. **Both amounts, in the order asked.** The expenditure first, then the liability: **$1,200,000; $300,000**.\n\nThe most common slip is to forget that the retainage is owed, which gives a liability of $180,000. Taking it out of the cost as well gives an expenditure of $1,080,000.",
       "followups": [
         "What entry records the $900,000 of payments?",
         "What if the contract withheld 5% instead?",
         "How is the fire station reported government-wide?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01846.mcq-explain-choices": 1,
     "MCQ-BAR-01846.mcq-concept": 3,
-    "MCQ-BAR-01846.mcq-steps": 1
+    "MCQ-BAR-01846.mcq-steps": 2
   }
 }

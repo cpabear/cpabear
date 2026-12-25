@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01844.mcq-steps.v1",
+      "id": "MCQ-BAR-01844.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with leave used and paid in Year 2.** $310,000.\n2. **Add matured leave still unpaid at year-end.** Owed to December retirees, $14,000, and used but unpaid, $6,000: $310,000 + $14,000 + $6,000 = $330,000.\n3. **Exclude the payment to Year 1 retirees.** The $25,000 matured, and was an expenditure, in Year 1; paying it only settled the fund liability.\n4. **Exclude the unmatured increase.** The $90,000 of leave to be used in later years is reported only government-wide.\n\nCompensated absences expenditures are $330,000. On the exam, ask of each amount when it matured, not when it was paid.",
+      "text": "1. **When leave becomes an expenditure.** A governmental fund recognizes leave when it matures: when employees use it, or when they leave and are owed what they saved up. The date of payment does not decide it.\n2. **Leave used and paid.** It matured in Year 2: $310,000.\n3. **Leave matured but unpaid.** December's retirees are owed $14,000, and $6,000 of leave was used late in the month: $14,000 + $6,000 = $20,000. This is also a fund liability at year-end.\n4. **Year 2 expenditures.** $310,000 + $20,000 = **$330,000**.\n5. **Payment to Year 1 retirees.** The $25,000 stays out. It was an expenditure in Year 1, so the January payment only settled a liability.\n6. **Increase in unmatured leave.** The $90,000 stays out. Employees will use it in later years, so only the government-wide statements report it.\n\nThe most common slip is to add up the cash paid, $310,000 + $25,000 = $335,000. Adding the $25,000 to the matured leave gives $355,000, and adding the $90,000 gives $420,000.",
       "followups": [
-        "What liability does the General Fund report at year-end?",
+        "What entry records the $25,000 paid in January?",
         "How would the statement of activities measure this expense?",
         "What if the retirees had been paid on December 31?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01844.mcq-explain-choices": 3,
     "MCQ-BAR-01844.mcq-concept": 3,
-    "MCQ-BAR-01844.mcq-steps": 1
+    "MCQ-BAR-01844.mcq-steps": 2
   }
 }

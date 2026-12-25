@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01119.mcq-steps.v1",
+      "id": "MCQ-BAR-01119.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Apply the threshold to each item.** Laptops: $1,500 each, below $5,000, so expensed. Copier: $12,000, capitalized. Vehicle: $45,000, capitalized.\n2. **Build the copier's cost.** $12,000 + $800 of delivery and installation = $12,800.\n3. **Build the vehicle's cost.** $45,000. The $1,200 of insurance covers a period of use, so it is an operating cost.\n4. **Add the capitalized items.** $12,800 + $45,000 = $57,800.\n\nThe answer is $57,800.\n\nOn the exam, apply the threshold one item at a time, and add to each capitalized item only the costs of getting it ready for use.",
+      "text": "1. **Laptops.** The $5,000 threshold applies to each item, not to the size of the order. Each laptop costs $1,500, so all 40 are expensed.\n2. **Copier.** It passes the test at $12,000. Delivery and installation put it in place and made it usable, so they are part of its cost: $12,000 + $800 = $12,800.\n3. **Vehicle.** It passes at $45,000. The $1,200 of insurance stays out, because it pays for a year of use rather than for getting the vehicle ready.\n4. **Addition to machinery and equipment.** $12,800 + $45,000 = **$57,800**.\n5. **The General Fund.** The fund itself reports every one of these payments as an expenditure. The assets appear only in the government-wide statements.\n\nThe most common slip is to test the laptops as a group. Their $60,000 total passes the threshold, and capitalizing it gives $117,800. Leaving out the copier's delivery and installation gives $57,000.",
       "followups": [
         "What if each laptop cost $5,500?",
         "Would freight on the vehicle be capitalized?",
         "What if the threshold were $1,000 per item?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01119.mcq-explain-choices": 1,
     "MCQ-BAR-01119.mcq-concept": 3,
-    "MCQ-BAR-01119.mcq-steps": 1
+    "MCQ-BAR-01119.mcq-steps": 2
   }
 }

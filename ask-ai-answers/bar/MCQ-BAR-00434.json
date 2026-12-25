@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00434.mcq-steps.v1",
+      "id": "MCQ-BAR-00434.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the hedged cost.** 400,000 × $1.12 = $448,000.\n2. **Find the unhedged cost at settlement.** 400,000 × $1.17 = $468,000.\n3. **Subtract.** $468,000 - $448,000 = $20,000.\n4. **Check with the rate gap.** 400,000 × ($1.17 - $1.12) = 400,000 × $0.05 = $20,000.\n5. **Set aside today's spot rate.** The $1.10 rate on the day Grizzly hedged does not enter the comparison.\n\nThe answer is $20,000.\n\nOn the exam, compare the forward rate with the spot rate on the settlement date, never with the spot rate on the day of the hedge.",
+      "text": "1. **Cost with the forward.** The contract fixes the rate, so Grizzly pays the same dollars wherever the euro goes: 400,000 × $1.12 = $448,000.\n2. **Cost without the forward.** Grizzly would have bought the euros when the bill came due, at that day's spot rate: 400,000 × $1.17 = $468,000.\n3. **Reduction.** $468,000 - $448,000 = **$20,000**.\n4. **Check.** The hedge saved $1.17 - $1.12 = $0.05 on each euro, and 400,000 × $0.05 = $20,000.\n5. **Today's spot rate.** The $1.10 stays out. Grizzly had no way to lock it in with this contract, and it would not have been the rate at settlement either.\n\nThe most common slip is to measure the euro's whole rise, from $1.10 to $1.17, which gives $28,000. Grizzly locked in $1.12, so the first $0.02 of that rise was never saved. Counting only that $0.02 gives $8,000. If the euro had fallen below $1.12, the hedge would have cost Grizzly money instead.",
       "followups": [
         "What would the hedge save at a $1.20 spot rate?",
         "What if Grizzly had hedged only half the payable?",
-        "Why doesn't the $1.10 spot rate matter here?"
+        "What if Grizzly had a euro receivable instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00434.mcq-explain-choices": 1,
     "MCQ-BAR-00434.mcq-concept": 3,
-    "MCQ-BAR-00434.mcq-steps": 1
+    "MCQ-BAR-00434.mcq-steps": 2
   }
 }

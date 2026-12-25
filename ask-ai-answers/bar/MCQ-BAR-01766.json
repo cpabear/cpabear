@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01766.mcq-steps.v1",
+      "id": "MCQ-BAR-01766.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with total fund balances.** $3,200,000.\n2. **Add capital assets, net.** $3,200,000 + $28,000,000 = $31,200,000.\n3. **Add deferred outflows related to OPEB.** $31,200,000 + $500,000 = $31,700,000.\n4. **Subtract the long-term liabilities the funds leave out.** Notes of $4,000,000 and the net OPEB liability of $2,500,000: $31,700,000 - $6,500,000 = $25,200,000.\n5. **Subtract deferred inflows related to OPEB.** $25,200,000 - $200,000 = $25,000,000.\n6. **Subtract only the compensated absences that have not matured.** $600,000 - $50,000 = $550,000; $25,000,000 - $550,000 = $24,450,000.\n\nNet position is $24,450,000. On the exam, before subtracting a liability, ask whether the funds already report any of it.",
+      "text": "1. **Items to add.** The funds leave out capital assets and deferred outflows related to OPEB, both of which raise net position: $3,200,000 + $28,000,000 + $500,000 = $31,700,000.\n2. **Compensated absences to subtract.** The general fund already reports the $50,000 that matured, so fund balance is already lower by it. Subtract only the rest: $600,000 - $50,000 = $550,000.\n3. **All items to subtract.** The funds also leave out the notes, the net OPEB liability, and the deferred inflows: $4,000,000 + $2,500,000 + $200,000 + $550,000 = $7,250,000.\n4. **Net position.** $31,700,000 - $7,250,000 = **$24,450,000**.\n5. **Depreciation expense.** The $1,900,000 stays out. It is already in the net amount of the capital assets, and this reconciliation is of balances, not of the year's change.\n\nThe most common slip is to subtract all $600,000 of compensated absences, which gives $24,400,000 and counts the $50,000 twice. Leaving out both OPEB deferrals gives $24,150,000, and reversing their signs gives $23,850,000.",
       "followups": [
         "What if none of the compensated absences had matured?",
-        "Why is depreciation expense not a reconciling item here?",
-        "What if the OPEB deferred inflows exceeded the outflows?"
+        "What if the OPEB deferred inflows exceeded the outflows?",
+        "What if the notes had an unamortized premium?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01766.mcq-explain-choices": 1,
     "MCQ-BAR-01766.mcq-concept": 3,
-    "MCQ-BAR-01766.mcq-steps": 1
+    "MCQ-BAR-01766.mcq-steps": 2
   }
 }

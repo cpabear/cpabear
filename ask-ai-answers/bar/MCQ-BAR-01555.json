@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01555.mcq-steps.v1",
+      "id": "MCQ-BAR-01555.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Shares issued.** 20,000 × $40 = $800,000 of equity ($20,000 common stock, $780,000 additional paid-in capital).\n2. **Share issue costs.** Reduce additional paid-in capital: -$20,000.\n3. **Noncontrolling interest.** Reported in consolidated equity at fair value: +$300,000.\n4. **Legal and advisory fees.** Expensed, reducing retained earnings: -$50,000.\n5. **Items with no equity effect.** The $500,000 of cash, the $60,000 earn-out liability, the $1,500,000 of net assets, and goodwill.\n6. **Total.** $800,000 - $20,000 + $300,000 - $50,000 = $1,030,000.\n\nTotal equity rises by $1,030,000. On the exam, picture the journal entry and add up only the amounts that land in equity accounts.",
+      "text": "1. **Shares issued.** Shares given in an acquisition are measured at their fair value, not at par: 20,000 × $40 = $800,000. All of it lands in equity, $20,000 in common stock and $780,000 in additional paid-in capital.\n2. **Share issue costs.** The $20,000 reduces what the shares brought in, so it comes out of additional paid-in capital.\n3. **Noncontrolling interest.** Consolidated equity also holds the stake of Polar's other owners, at fair value: $300,000.\n4. **Legal and advisory fees.** Acquisition-related costs are expensed, which lowers retained earnings by $50,000.\n5. **Increase in equity.** $800,000 - $20,000 + $300,000 - $50,000 = **$1,030,000**.\n6. **What stays out.** The $500,000 of cash and the $60,000 earn-out, payable in cash, change assets and liabilities, not equity.\n\nThe most common slip is to leave out the noncontrolling interest, which gives $730,000. Adding the fees to goodwill instead of expensing them gives $1,080,000.",
       "followups": [
         "What if Bear's earn-out were settled in fixed shares?",
         "How much goodwill does the acquisition create?",
         "How is the noncontrolling interest's fair value usually measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01555.mcq-explain-choices": 3,
     "MCQ-BAR-01555.mcq-concept": 3,
-    "MCQ-BAR-01555.mcq-steps": 1
+    "MCQ-BAR-01555.mcq-steps": 2
   }
 }

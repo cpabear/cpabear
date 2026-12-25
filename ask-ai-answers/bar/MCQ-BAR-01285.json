@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01285.mcq-steps.v1",
+      "id": "MCQ-BAR-01285.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the materials requisitioned from the Raw Materials account.** $18,000 beginning + $260,000 purchases - $22,000 ending = $256,000.\n2. **Take out indirect materials.** $256,000 - $14,000 = $242,000.\n3. **Set aside the labor fact.** The $45,000 of supervisors' salaries is indirect labor, not materials.\n4. **Check with the entry.** Debit Work in Process $242,000 and Manufacturing Overhead $14,000; credit Raw Materials $256,000.\n\nGrizzly debits $242,000 to Work in Process for direct materials. On the exam, roll the Raw Materials account forward first, then split what was used into direct and indirect.",
+      "text": "1. **Materials requisitioned.** Grizzly had the beginning balance and its purchases to use. Whatever was not left at year-end went to the factory: $18,000 + $260,000 - $22,000 = $256,000.\n2. **Indirect materials.** Glue, sandpaper, and finishes cannot be traced to one cabinet, so their $14,000 is debited to Manufacturing Overhead. It reaches the jobs later, through the overhead rate.\n3. **Direct materials.** The rest went to specific jobs: $256,000 - $14,000 = **$242,000**.\n4. **Check.** The two debits, $242,000 to Work in Process and $14,000 to Manufacturing Overhead, equal the $256,000 credit to Raw Materials.\n5. **Supervisors' pay.** The $45,000 stays out. It is indirect labor, another part of overhead.\n\nThe most common slip is to debit everything requisitioned to Work in Process, which gives $256,000. Starting from purchases and ignoring the change in Raw Materials gives $246,000. Adding that $4,000 increase instead of subtracting it gives $250,000.",
       "followups": [
         "What if ending raw materials had been $12,000?",
         "Do purchases of materials ever go straight to Work in Process?",
-        "Where do the indirect materials show up on job cost sheets?"
+        "What entry records the supervisors' $45,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01285.mcq-explain-choices": 3,
     "MCQ-BAR-01285.mcq-concept": 1,
-    "MCQ-BAR-01285.mcq-steps": 1
+    "MCQ-BAR-01285.mcq-steps": 2
   }
 }

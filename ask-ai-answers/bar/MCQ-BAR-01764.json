@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01764.mcq-steps.v1",
+      "id": "MCQ-BAR-01764.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check the funds.** No cash changed hands, so the funds recorded nothing; every effect comes from the conversion.\n2. **Measure the donation.** Use acquisition value, $1,600,000, not the developer's $1,200,000 cost. This is capital grants and contributions revenue.\n3. **Compute depreciation for the months held.** $1,600,000 ÷ 40 = $40,000 a year; $40,000 × 6/12 for July through December = $20,000.\n4. **Net the two.** $1,600,000 - $20,000 = $1,580,000.\n\nThe donation and its depreciation increase the change in net position by $1,580,000. On the exam, circle the date received: it fixes both the date for measuring acquisition value and the months of depreciation.",
+      "text": "1. **What the funds recorded.** Nothing, because no current financial resources changed hands. The whole effect comes from the conversion to government-wide statements.\n2. **Donation revenue.** A donated asset is measured at acquisition value on the date the city receives it, and the same $1,600,000 is reported as capital grants and contributions revenue. The developer's $1,200,000 stays out, because it says what the streets cost someone else.\n3. **Depreciation for a full year.** From then on, the asset is depreciated like any other: $1,600,000 ÷ 40 = $40,000.\n4. **Year 2 depreciation.** Bear had the streets from July 1 to December 31, six months: $40,000 × 6/12 = $20,000.\n5. **Increase in the change in net position.** $1,600,000 - $20,000 = **$1,580,000**.\n\nThe most common slip is to charge a full year of depreciation, which gives $1,560,000. Starting from the developer's cost gives $1,185,000, and forgetting depreciation gives $1,600,000.",
       "followups": [
         "How would the answer change if the city received land?",
-        "What if the streets were received on January 1?",
+        "What is the infrastructure's carrying amount at year-end?",
         "How is the donation recorded on the conversion worksheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01764.mcq-explain-choices": 1,
     "MCQ-BAR-01764.mcq-concept": 3,
-    "MCQ-BAR-01764.mcq-steps": 1
+    "MCQ-BAR-01764.mcq-steps": 2
   }
 }

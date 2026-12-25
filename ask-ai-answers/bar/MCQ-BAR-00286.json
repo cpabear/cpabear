@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00286.mcq-steps.v1",
+      "id": "MCQ-BAR-00286.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the new interest.** $2,000,000 × 8% = $160,000.\n2. **Compute the added pretax income.** $240,000 of new EBIT - $160,000 of interest = $80,000.\n3. **Tax it.** $80,000 × (1 - 25%) = $60,000.\n4. **Find the new net income.** $600,000 + $60,000 = $660,000.\n5. **Divide by equity.** Borrowing does not change equity, so it stays $4,000,000: $660,000 ÷ $4,000,000 = 16.5%.\n\nThe answer is 16.50%.\n\nOn the exam, take the added EBIT, subtract the added interest, then tax the difference. Skipping either step gives one of the wrong choices.",
+      "text": "1. **New interest.** The lenders are paid before the owners see any of the new earnings: $2,000,000 × 8% = $160,000.\n2. **Added pretax income.** $240,000 - $160,000 = $80,000.\n3. **Added net income.** Interest is deductible, so tax applies to what is left after it: $80,000 × (1 - 25%) = $60,000.\n4. **New net income.** $600,000 + $60,000 = $660,000.\n5. **Return on equity.** Borrowing adds to debt, not to the owners' investment, so equity stays at $4,000,000: $660,000 ÷ $4,000,000 = **16.50%**.\n6. **Why it rose.** ROE was 15%. The equipment earns $180,000 ÷ $2,000,000 = 9% after tax, more than the debt's after-tax cost of 6%, and the owners keep the difference.\n\nThe most common slip is to forget the interest, which gives 19.50%. Forgetting the tax on the added $80,000 gives 17.00%, and dividing by all $6,000,000 of capital gives 11.00%.",
       "followups": [
-        "What was Grizzly's ROE before the expansion?",
         "What if the loan carried 10% interest?",
-        "Why does equity stay at $4,000,000?"
+        "What if Grizzly issued stock instead of borrowing?",
+        "At what interest rate would ROE stay at 15%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00286.mcq-explain-choices": 1,
     "MCQ-BAR-00286.mcq-concept": 3,
-    "MCQ-BAR-00286.mcq-steps": 1
+    "MCQ-BAR-00286.mcq-steps": 2
   }
 }

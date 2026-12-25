@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01384.mcq-steps.v1",
+      "id": "MCQ-BAR-01384.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute cash available.** EBITDA = EBIT + depreciation and amortization = $1,500,000 + $500,000 = $2,000,000.\n2. **Find the debt service cap.** DSCR = cash available ÷ debt service must be at least 1.25, so debt service can be at most $2,000,000 ÷ 1.25 = $1,600,000.\n3. **Subtract interest.** $1,600,000 - $300,000 = $1,300,000 of principal.\n4. **Check.** $2,000,000 ÷ ($300,000 + $1,300,000) = $2,000,000 ÷ $1,600,000 = 1.25.\n\nThe most principal is $1,300,000. On the exam, rearrange the ratio to solve for the limit, and remember that debt service is interest plus principal.",
+      "text": "1. **Cash available.** The lender measures it as EBITDA. Depreciation and amortization lowered EBIT without using cash, so add them back: $1,500,000 + $500,000 = $2,000,000.\n2. **Most debt service allowed.** The ratio is cash available divided by debt service, so divide by the minimum to find the limit: $2,000,000 ÷ 1.25 = $1,600,000.\n3. **Most principal.** Debt service is interest plus scheduled principal, and interest takes its share first: $1,600,000 - $300,000 = **$1,300,000**.\n4. **Check.** $2,000,000 ÷ ($300,000 + $1,300,000) = 1.25, exactly the minimum.\n5. **Tax rate.** The 25% stays out, because this lender measures cash before taxes.\n\nThe most common slip is to report the whole $1,600,000 as principal and forget that interest is part of debt service. Subtracting interest from EBITDA gives $1,700,000, which leaves no cushion at all. Starting from EBIT gives $900,000.",
       "followups": [
         "What DSCR would $1,000,000 of principal give?",
-        "How would higher depreciation change the answer?",
+        "What if the lender also subtracted taxes from cash available?",
         "What if the minimum DSCR were 1.5?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01384.mcq-explain-choices": 1,
     "MCQ-BAR-01384.mcq-concept": 3,
-    "MCQ-BAR-01384.mcq-steps": 1
+    "MCQ-BAR-01384.mcq-steps": 2
   }
 }

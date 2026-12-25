@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01456.mcq-steps.v1",
+      "id": "MCQ-BAR-01456.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick out the monetary assets.** Cash $500,000 + receivables $1,300,000 = $1,800,000.\n2. **Pick out the monetary liabilities.** Payables $600,000 + note $400,000 = $1,000,000.\n3. **Leave out nonmonetary items.** Inventory ($800,000) and land ($2,000,000) are not part of the net monetary position.\n4. **Find the net position.** $1,000,000 - $1,800,000 = -$800,000, so Bear holds net monetary assets of $800,000.\n5. **Apply the inflation rate.** -$800,000 × 6% = -$48,000.\n\nThe result is a purchasing power loss of about $48,000. On the exam, check the sign: net monetary assets lose during inflation, and net monetary liabilities gain.",
+      "text": "1. **Monetary assets.** Inflation erodes only what is fixed in dollars. Cash and receivables are, because Bear will collect the same dollars whatever they buy by then: $500,000 + $1,300,000 = $1,800,000.\n2. **Monetary liabilities.** Bear will repay a fixed number of dollars too: $600,000 + $400,000 = $1,000,000.\n3. **Items left out.** Inventory and land are nonmonetary. Their prices tend to rise with inflation, so they stay out.\n4. **Net position.** $1,800,000 - $1,000,000 = $800,000 of net monetary assets.\n5. **Purchasing power loss.** Holding more fixed dollars than it owes, Bear loses as they buy less: $800,000 × 6% = $48,000, shown as **($48,000)**.\n\nThe most common slip is to report a $48,000 gain. A gain goes to a company that owes more fixed dollars than it holds. Forgetting the liabilities gives ($108,000), and counting inventory as a monetary asset gives ($96,000).",
       "followups": [
         "What if Bear's note payable were $1,500,000?",
         "How would 2% deflation affect Bear?",
-        "Would equipment count as a monetary asset?"
+        "Does this loss appear in Bear's financial statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01456.mcq-explain-choices": 3,
     "MCQ-BAR-01456.mcq-concept": 1,
-    "MCQ-BAR-01456.mcq-steps": 1
+    "MCQ-BAR-01456.mcq-steps": 2
   }
 }

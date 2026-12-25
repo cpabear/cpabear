@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01603.mcq-steps.v1",
+      "id": "MCQ-BAR-01603.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the forward's result.** ($1.20 - $1.10) × 300,000 pounds = $30,000 loss, held in AOCI.\n2. **Record the aluminum at the price paid.** $330,000, with no adjustment for the loss.\n3. **Cost of the aluminum sold.** 70% × $330,000 = $231,000.\n4. **Reclassify the matching loss.** 70% × $30,000 = $21,000, which increases cost of goods sold.\n5. **Add.** $231,000 + $21,000 = $252,000.\n6. **Check.** 210,000 pounds sold × $1.20 = $252,000, the locked-in price.\n\nCost of goods sold for the aluminum is $252,000. On the exam, check your answer against the locked-in price times the units that reached earnings.",
+      "text": "1. **Loss on the forward.** Kodiak agreed to pay $1.20 and the market price is $1.10, so the contract lost the difference: 300,000 × ($1.20 - $1.10) = $30,000. In a cash flow hedge, that loss waits in AOCI until the aluminum affects earnings.\n2. **Cost of the aluminum.** Under U.S. GAAP, the loss does not adjust it, so inventory is recorded at the $330,000 paid.\n3. **Aluminum sold.** Kodiak has sold the products that used 70% of it: 70% × $330,000 = $231,000.\n4. **Loss reclassified.** The same share of the loss moves to cost of goods sold, and a loss increases it: 70% × $30,000 = $21,000.\n5. **Cost of goods sold.** $231,000 + $21,000 = **$252,000**.\n6. **Check.** 210,000 pounds × $1.20, the price Kodiak locked in, is $252,000.\n\nThe most common slip is to reclassify the whole $30,000 at once, which gives $261,000. Leaving the loss in AOCI gives $231,000, and treating it as a gain gives $210,000.",
       "followups": [
         "What is the aluminum's carrying amount in inventory at year-end?",
-        "What if all the products had been sold by year-end?",
+        "What happens to the $9,000 still in AOCI?",
         "What if aluminum had risen to $1.30 a pound?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01603.mcq-explain-choices": 3,
     "MCQ-BAR-01603.mcq-concept": 3,
-    "MCQ-BAR-01603.mcq-steps": 1
+    "MCQ-BAR-01603.mcq-steps": 2
   }
 }

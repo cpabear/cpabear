@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01801.mcq-steps.v1",
+      "id": "MCQ-BAR-01801.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each building by its situation.** Elm School will not be used again; Oak School's impairment is temporary.\n2. **Measure Elm School.** Lower of carrying amount or fair value: $2,800,000 is lower than $4,000,000.\n3. **Compute Elm's loss.** $4,000,000 - $2,800,000 = $1,200,000.\n4. **Measure Oak School.** A temporary impairment is not written down: loss $0.\n5. **Add the losses.** $1,200,000 + $0 = $1,200,000.\n6. **Ignore replacement cost.** The $9,000,000 matters only for physical damage.\n\nThe impairment loss is $1,200,000. On the exam, name the cause of each impairment first; the cause picks the measurement approach.",
+      "text": "1. **Elm School's situation.** The county will never use it again, so its value now lies in what it could be sold for. Such an asset is reported at the lower of its carrying amount or fair value.\n2. **Elm School's loss.** Fair value is lower, so write the building down to it: $4,000,000 - $2,800,000 = $1,200,000.\n3. **Oak School's situation.** The county can show that this impairment is temporary, because the school will reopen when enrollment recovers. A temporary impairment is not written down, even though fair value is below the $3,000,000 carrying amount.\n4. **Total loss.** $1,200,000 + $0 = **$1,200,000**.\n5. **Replacement cost.** The $9,000,000 stays out. It is used only for physical damage, under the restoration cost approach.\n\nThe most common slip is to write down Oak School too, by $3,000,000 - $1,900,000 = $1,100,000, which gives $2,300,000. Another is to report Elm School's fair value, $2,800,000, as if it were the loss.",
       "followups": [
         "What if Elm's fair value exceeded its carrying amount?",
         "How is the Elm School write-down recorded?",
         "How would a flood-damaged school's loss be measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01801.mcq-explain-choices": 3,
     "MCQ-BAR-01801.mcq-concept": 3,
-    "MCQ-BAR-01801.mcq-steps": 1
+    "MCQ-BAR-01801.mcq-steps": 2
   }
 }

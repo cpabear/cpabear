@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00926.mcq-steps.v1",
+      "id": "MCQ-BAR-00926.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure investments at fair value.** Use $72,000,000, not the $66,000,000 cost.\n2. **Compute fiduciary net position.** $72,000,000 + $4,500,000 - $1,500,000 = $75,000,000.\n3. **Subtract from the total pension liability.** $90,000,000 - $75,000,000 = $15,000,000.\n4. **Set aside covered payroll.** The $30,000,000 is used only in the RSI ratio: $15,000,000 ÷ $30,000,000 = 50%.\n\nThe answer is $15,000,000.\n\nOn the exam, a net pension liability question usually hinges on fiduciary net position: investments at fair value, and liabilities subtracted. Both mistakes appear among the choices.",
+      "text": "1. **What the net pension liability measures.** Members have earned benefits with a present value of $90,000,000, the total pension liability. The question is how much of that the plan has not yet set aside.\n2. **Fiduciary net position.** This is what the plan has set aside. Investments count at fair value, and the plan's own debts come out, because that money is already owed to others: $72,000,000 + $4,500,000 - $1,500,000 = $75,000,000.\n3. **Net pension liability.** $90,000,000 - $75,000,000 = **$15,000,000**. The plan discloses it in the notes, not on the face of its statements.\n4. **Covered payroll.** The $30,000,000 stays out. It serves only for a ratio in the required supplementary information.\n\nThe most common slip is to subtract total assets and ignore the plan's liabilities, which gives $13,500,000. Using the investments' $66,000,000 cost gives $21,000,000. Answering $0 confuses the statements, which show no such liability, with the notes, which disclose it.",
       "followups": [
         "What is fiduciary net position as a percentage here?",
-        "What if the investments' fair value had been $66,000,000?",
+        "What if the actuary lowered the discount rate?",
         "Where does Grizzly County report this liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00926.mcq-explain-choices": 1,
     "MCQ-BAR-00926.mcq-concept": 3,
-    "MCQ-BAR-00926.mcq-steps": 1
+    "MCQ-BAR-00926.mcq-steps": 2
   }
 }

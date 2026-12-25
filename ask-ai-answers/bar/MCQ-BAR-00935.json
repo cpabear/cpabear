@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00935.mcq-steps.v1",
+      "id": "MCQ-BAR-00935.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find ending net position.** Total assets $30,000,000 - total liabilities $600,000 = $29,400,000. The investments are already at fair value.\n2. **Find the net increase.** Additions $7,500,000 - deductions $4,100,000 = $3,400,000.\n3. **Work backward.** Beginning + net increase = ending, so beginning = $29,400,000 - $3,400,000 = $26,000,000.\n4. **Check forward.** $26,000,000 + $7,500,000 - $4,100,000 = $29,400,000.\n\nThe answer is $26,000,000.\n\nOn the exam, write the rollforward as one line and solve for the blank: beginning + additions - deductions = assets - liabilities.",
+      "text": "1. **Ending net position.** The question gives the end of the year and asks for the start, so begin with June 30, Year 2: $30,000,000 - $600,000 = $29,400,000.\n2. **Net increase for the year.** Additions raised net position and deductions lowered it: $7,500,000 - $4,100,000 = $3,400,000.\n3. **Beginning net position.** The fund grew during the year, so it started with less. Take the increase back out: $29,400,000 - $3,400,000 = **$26,000,000**.\n4. **Check.** $26,000,000 + $7,500,000 - $4,100,000 = $29,400,000.\n5. **Investments' cost.** The $25,000,000 stays out. Total assets already include the investments at fair value, which is how the fund reports them.\n\nThe most common slip is to add the increase instead of subtracting it, which gives $32,800,000. Subtracting the additions but forgetting to add back the deductions gives $21,900,000. Starting from total assets, without taking out the liabilities, gives $26,600,000.",
       "followups": [
         "What if deductions had exceeded additions?",
         "What if liabilities had been $1,000,000 instead?",
         "What are typical deductions for an OPEB trust fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00935.mcq-explain-choices": 1,
     "MCQ-BAR-00935.mcq-concept": 1,
-    "MCQ-BAR-00935.mcq-steps": 1
+    "MCQ-BAR-00935.mcq-steps": 2
   }
 }

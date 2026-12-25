@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00098.mcq-steps.v1",
+      "id": "MCQ-BAR-00098.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute normal spoilage.** 5% × 12,000 good units = 600 units.\n2. **Find abnormal spoilage.** 800 - 600 = 200 units.\n3. **Cost the good units.** 12,000 × $15.00 = $180,000.\n4. **Add the normal spoilage.** 600 × $15.00 = $9,000, so the transfer is $180,000 + $9,000 = $189,000.\n5. **Send the abnormal spoilage to a loss.** 200 × $15.00 = $3,000, not part of the transfer.\n6. **Leave ending work in process alone.** Its $21,000 has not reached inspection.\n\nThe answer is $189,000.\n\nA quick check: the transfer plus the loss should equal all the units inspected at full cost, 12,800 × $15.00 = $192,000 = $189,000 + $3,000.",
+      "text": "1. **Normal spoilage.** Some spoilage is expected even when the process runs well, here 5% of the good units: 5% × 12,000 = 600 units.\n2. **Abnormal spoilage.** The rest was avoidable: 800 - 600 = 200 units.\n3. **Good units.** Inspection comes at the end, so each unit carries its full cost: 12,000 × $15.00 = $180,000.\n4. **Cost of normal spoilage.** Losing these units is part of the cost of making good ones, so their cost goes along with them: 600 × $15.00 = $9,000.\n5. **Transfer to Finished Goods.** $180,000 + $9,000 = **$189,000**.\n6. **What stays out.** The abnormal spoilage, 200 × $15.00 = $3,000, is a loss of the period. The $21,000 in ending work in process has not reached inspection.\n\nThe most common slip is to transfer the cost of all 800 spoiled units, which gives $192,000. Leaving out spoilage altogether gives $180,000.",
       "followups": [
         "What if normal spoilage were 2% of good units?",
         "Where does the $3,000 loss appear?",
         "Does the costing method change the spoilage treatment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00098.mcq-explain-choices": 1,
     "MCQ-BAR-00098.mcq-concept": 3,
-    "MCQ-BAR-00098.mcq-steps": 1
+    "MCQ-BAR-00098.mcq-steps": 2
   }
 }

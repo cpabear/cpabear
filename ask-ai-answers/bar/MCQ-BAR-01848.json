@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01848.mcq-steps.v1",
+      "id": "MCQ-BAR-01848.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with fund expenditures.** $2,820,000.\n2. **Swap capital outlay for depreciation.** $2,820,000 - $600,000 + $150,000 = $2,370,000.\n3. **Remove principal.** $2,370,000 - $200,000 = $2,170,000.\n4. **Adjust supplies.** Inventory rose $32,000 - $20,000 = $12,000, so subtract it: $2,170,000 - $12,000 = $2,158,000.\n5. **Adjust interest.** Accrued interest rose $6,000, so add it: $2,158,000 + $6,000 = $2,164,000.\n6. **Adjust compensated absences.** The unmatured liability fell $25,000, so subtract it: $2,164,000 - $25,000 = $2,139,000.\n\nGovernment-wide expenses are $2,139,000. On the exam, decide each sign by asking whether accrual expense is higher or lower than the expenditure.",
+      "text": "1. **Capital assets.** The fund charged the whole purchase, but accrual accounting spreads it over the assets' lives. Take out the outlay and put in the year's depreciation: $2,820,000 - $600,000 + $150,000 = $2,370,000.\n2. **Principal.** Repaying debt reduces a liability, so it is not an expense: $2,370,000 - $200,000 = $2,170,000.\n3. **Supplies.** The purchase method charged everything bought, but $32,000 - $20,000 = $12,000 went into inventory instead of being used: $2,170,000 - $12,000 = $2,158,000.\n4. **Interest.** Interest that has built up is an expense even before it is due: $2,158,000 + $6,000 = $2,164,000.\n5. **Compensated absences.** The liability fell because employees used more leave than they earned. The expense is the leave earned, so it is $25,000 less than the fund charged: $2,164,000 - $25,000 = **$2,139,000**.\n\nThe most common slip is to get the last sign wrong and add the $25,000, which gives $2,189,000. Subtracting the accrued interest gives $2,127,000. Removing the outlay but forgetting depreciation gives $1,989,000.",
       "followups": [
         "Would the supplies adjustment differ under the consumption method?",
         "What if the compensated absences liability had risen instead?",
         "How would a new equipment lease change the conversion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01848.mcq-explain-choices": 3,
     "MCQ-BAR-01848.mcq-concept": 3,
-    "MCQ-BAR-01848.mcq-steps": 1
+    "MCQ-BAR-01848.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01650.mcq-steps.v1",
+      "id": "MCQ-BAR-01650.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with cash benefits paid.** $1,800,000.\n2. **Add defaulted loans treated as distributions.** They leave notes receivable and become benefits paid: $1,800,000 + $45,000 = $1,845,000.\n3. **Add administrative expenses.** $1,845,000 + $60,000 = $1,905,000.\n4. **Leave out new loans.** The $300,000 moves money from investments to notes receivable, with no change in net assets.\n5. **Leave out forfeitures.** The $25,000 stays in the plan, so it is not a deduction.\n\nTotal deductions are $1,905,000. On the exam, ask of each item whether money left the plan for good: only those items are deductions.",
+      "text": "1. **What counts as a deduction.** A deduction reduces net assets, so the money has to leave the plan for good. Test each item against that.\n2. **Benefits paid.** Cash went to participants. The defaulted loans count too, because under the plan document participants keep that money and owe nothing back: $1,800,000 + $45,000 = $1,845,000.\n3. **Administrative expenses.** The $60,000 was paid to outsiders for running the plan.\n4. **Total deductions.** $1,845,000 + $60,000 = **$1,905,000**.\n5. **New loans.** The $300,000 stays out. The plan has swapped investments for notes receivable of the same amount.\n6. **Forfeitures.** The $25,000 stays out. The participants who left lost it, but the plan still holds it.\n\nThe most common slip is to leave out the defaulted loans because no cash was paid this year, which gives $1,860,000. Deducting the forfeitures as well gives $1,930,000, and deducting the new loans gives $2,205,000.",
       "followups": [
         "How would these defaults change notes receivable at year-end?",
         "How would a repayment of loan principal be reported?",
-        "Which items would be additions for this plan?"
+        "How may the plan use the $25,000 of forfeitures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01650.mcq-explain-choices": 3,
     "MCQ-BAR-01650.mcq-concept": 3,
-    "MCQ-BAR-01650.mcq-steps": 1
+    "MCQ-BAR-01650.mcq-steps": 2
   }
 }

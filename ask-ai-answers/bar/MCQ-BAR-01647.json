@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01647.mcq-steps.v1",
+      "id": "MCQ-BAR-01647.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the change in the balance.** $11,200,000 - $10,000,000 = $1,200,000.\n2. **Take out purchases.** Buying investments raises the balance without any appreciation: $1,200,000 - $3,000,000 = ($1,800,000).\n3. **Add back sales proceeds.** Sales removed $2,500,000 from the balance: ($1,800,000) + $2,500,000 = $700,000.\n4. **Leave out interest and dividends.** The $300,000 was received in cash and not reinvested, so it is a separate addition, not appreciation.\n\nNet appreciation in fair value is $700,000. On the exam, roll the investment account forward: beginning balance, plus purchases, minus sales proceeds, plus net appreciation, equals the ending balance, then solve for the missing piece.",
+      "text": "1. **Balance before any change in value.** Purchases and sales move money into and out of the investment balance without making the plan richer or poorer. With no change in fair value, the year would have ended at $10,000,000 + $3,000,000 - $2,500,000 = $10,500,000.\n2. **Net appreciation.** The balance really ended higher, and only a rise in value can explain the rest: $11,200,000 - $10,500,000 = **$700,000**.\n3. **What it includes.** Sales came out at their proceeds, so gains and losses on the investments sold are in this figure, along with those on investments still held. That is what the plan's single line should show.\n4. **Interest and dividends.** The $300,000 stays out. It was received in cash and not reinvested, so it never entered this balance.\n\nThe most common slip is to call the whole increase appreciation, which gives $1,200,000. Reversing the purchases and sales gives $1,700,000. Adding the interest and dividends gives $1,000,000, which is total investment income.",
       "followups": [
         "What if dividends had been reinvested in the funds?",
         "How would a net loss in fair value be shown?",
-        "What is total investment income for Year 2?"
+        "Are a plan's investments always reported at fair value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01647.mcq-explain-choices": 3,
     "MCQ-BAR-01647.mcq-concept": 3,
-    "MCQ-BAR-01647.mcq-steps": 1
+    "MCQ-BAR-01647.mcq-steps": 2
   }
 }

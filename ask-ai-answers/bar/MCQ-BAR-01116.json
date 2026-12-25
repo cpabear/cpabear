@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01116.mcq-steps.v1",
+      "id": "MCQ-BAR-01116.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the cause and approach.** A new fire code is a change in laws or regulations, so use the service units approach.\n2. **Compute the carrying amount.** $30,000,000 - $12,000,000 = $18,000,000.\n3. **Compute the share of service units lost.** (8,000 - 6,000) ÷ 8,000 = 2,000 ÷ 8,000 = 25%.\n4. **Compute the loss.** 25% × $18,000,000 = $4,500,000.\n5. **Set aside the replacement cost.** The $28,000,000 is not used in this approach.\n\nThe answer is $4,500,000.\n\nOn the exam, the denominator is the capacity before the change, and the base is the carrying amount. Each wrong choice changes one of those two.",
+      "text": "1. **Approach.** The arena is not damaged. A new fire code limits how much service it can give, so use the service units approach, with seats as the units.\n2. **Share of service units lost.** The carrying amount paid for all 8,000 seats, so measure the loss against the capacity before the change: 8,000 - 6,000 = 2,000 seats, and 2,000 ÷ 8,000 = 25%.\n3. **Carrying amount.** Depreciation has already charged part of the cost to earlier years, so only the rest can be written down: $30,000,000 - $12,000,000 = $18,000,000.\n4. **Impairment loss.** 25% × $18,000,000 = **$4,500,000**.\n5. **Replacement cost.** The $28,000,000 stays out. It is used for physical damage, under the restoration cost approach.\n\nThe most common slip is to apply the 25% to the arena's full cost, which gives $7,500,000. Another is to divide by the 6,000 seats that remain. That makes the share one third and the loss $6,000,000.",
       "followups": [
         "What is the arena's carrying amount after the loss?",
         "What if capacity fell to 7,000 seats instead?",
         "Which approach applies to a change in manner of use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01116.mcq-explain-choices": 3,
     "MCQ-BAR-01116.mcq-concept": 3,
-    "MCQ-BAR-01116.mcq-steps": 1
+    "MCQ-BAR-01116.mcq-steps": 2
   }
 }

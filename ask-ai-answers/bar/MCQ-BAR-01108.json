@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01108.mcq-steps.v1",
+      "id": "MCQ-BAR-01108.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the original annual depreciation.** ($4,800,000 - $300,000) ÷ 30 = $150,000.\n2. **Compute accumulated depreciation through Year 8.** $150,000 × 8 = $1,200,000.\n3. **Find the carrying amount at the start of Year 9.** $4,800,000 - $1,200,000 = $3,600,000.\n4. **Subtract the revised salvage value.** $3,600,000 - $180,000 = $3,420,000 left to depreciate.\n5. **Spread it over the revised remaining life.** $3,420,000 ÷ 12 = $285,000.\n\nThe answer is $285,000.\n\nOn the exam, a change in estimate always starts from the carrying amount at the date of the change. Use the new salvage value and the remaining life, not the new total life.",
+      "text": "1. **Original annual depreciation.** Straight-line spreads cost less salvage value over the life: ($4,800,000 - $300,000) ÷ 30 = $150,000.\n2. **Depreciation already recorded.** Years 1 through 8 are complete: $150,000 × 8 = $1,200,000.\n3. **Carrying amount at the start of Year 9.** A new life or salvage value is a change in accounting estimate, applied only from the change onward. The new figures therefore start from what is left on the books: $4,800,000 - $1,200,000 = $3,600,000.\n4. **Amount left to depreciate.** Use the revised salvage value: $3,600,000 - $180,000 = $3,420,000.\n5. **Year 9 depreciation.** Spread it over the 12 years that remain: $3,420,000 ÷ 12 = **$285,000**.\n6. **Replacement cost.** The $6,500,000 stays out, because depreciation is based on historical cost.\n\nThe most tempting slip is to act as if the new estimates had applied from the start: ($4,800,000 - $180,000) ÷ 20 = $231,000. Keeping the old salvage value gives $275,000.",
       "followups": [
         "What is the garage's carrying amount at the end of Year 9?",
-        "What if the salvage value had stayed at $300,000?",
+        "What if the garage were expected to last 20 more years?",
         "How much total depreciation will the garage ever record?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01108.mcq-explain-choices": 3,
     "MCQ-BAR-01108.mcq-concept": 3,
-    "MCQ-BAR-01108.mcq-steps": 1
+    "MCQ-BAR-01108.mcq-steps": 2
   }
 }

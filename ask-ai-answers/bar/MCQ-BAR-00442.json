@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00442.mcq-steps.v1",
+      "id": "MCQ-BAR-00442.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the premium.** $90,000,000 - $72,000,000 = $18,000,000 over standalone value.\n2. **Pick the synergy estimate the question names.** The analysts' realistic $15,000,000, not the managers' $25,000,000.\n3. **Find the value to Grizzly.** $72,000,000 + $15,000,000 = $87,000,000.\n4. **Compare with the price.** $87,000,000 - $90,000,000 = -$3,000,000.\n5. **Check through the premium.** $18,000,000 - $15,000,000 = $3,000,000 not earned back.\n6. **Set aside revenue.** The $60,000,000 does not enter.\n\nThe answer is ($3,000,000).\n\nOn the exam, a stem with two synergy estimates is testing whether you use the realistic one. Read which one the question asks for before you add.",
+      "text": "1. **Synergies to count.** Synergies are often overestimated, and the question names the analysts' estimate, so use the realistic $15,000,000. The managers' $25,000,000 stays out.\n2. **Value to Grizzly.** The competitor is worth what it earns alone plus what the combination adds: $72,000,000 + $15,000,000 = $87,000,000.\n3. **Compare with the price.** $90,000,000 - $87,000,000 = $3,000,000. The value falls short, so the answer is **($3,000,000)**.\n4. **Check.** The price includes a premium of $90,000,000 - $72,000,000 = $18,000,000 over standalone value. Synergies earn back $15,000,000 of it and leave $3,000,000 uncovered.\n5. **Revenue.** The $60,000,000 stays out, because sales are already reflected in the standalone value.\n\nThe most common slip is to use the managers' estimate, which gives $7,000,000 and makes an overpriced deal look good. Counting the $15,000,000 as pure gain ignores the premium that it first has to earn back. Ignoring synergies gives ($18,000,000).",
       "followups": [
         "What if realistic synergies were $20,000,000?",
         "What if the standalone value were $80,000,000?",
         "Should Grizzly walk away from this deal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00442.mcq-explain-choices": 1,
     "MCQ-BAR-00442.mcq-concept": 1,
-    "MCQ-BAR-00442.mcq-steps": 1
+    "MCQ-BAR-00442.mcq-steps": 2
   }
 }
