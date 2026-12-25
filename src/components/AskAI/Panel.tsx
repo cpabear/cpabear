@@ -41,7 +41,7 @@ import Answer from "./Answer";
 import { holdReadingPlace } from "./keepPlace";
 import { band } from "./page";
 import { SHEET_FULL, SHEET_HALF, setHalfSheet, type SheetHeight } from "./sheet";
-import { getAskSide, setAskSide, useAskSide } from "./side";
+import { getAskSide, setAskSide, useAskSide, useAskSideFixed } from "./side";
 import { useAskScreenKind, useIsExam } from "./screen";
 import { resetAskWidth, setAskWidth, widthLimits } from "./width";
 import { focusToggle } from "./Toggle";
@@ -502,6 +502,7 @@ function IconButton({
 
 function Chat({ phone }: { phone: boolean }): React.JSX.Element {
   const s = useAskAI();
+  const sideFixed = useAskSideFixed();
   const Title = phone ? Drawer.Title : "h2";
   const empty = s.messages.length === 0 && !s.question && s.quotes.length === 0;
   const available = Boolean(s.status?.available);
@@ -531,7 +532,7 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
           <AboutAnswers />
         </div>
         <div className={styles.headerActions}>
-          {phone ? null : <SideButton />}
+          {phone || sideFixed ? null : <SideButton />}
           {available ? (
             <IconButton
               label="New chat"
@@ -980,7 +981,7 @@ function Conversation({
                 </>
               ) : target?.kind === "flashcard" && isLiveOnly(state, target) ? (
                 <>
-                  {ASK_AI_NAME} can explain a card in plain English, work through
+                  {ASK_AI_NAME} can explain a card in more detail, work through
                   an example, and tell you why it matters.
                 </>
               ) : target && isLiveOnly(state, target) ? (
