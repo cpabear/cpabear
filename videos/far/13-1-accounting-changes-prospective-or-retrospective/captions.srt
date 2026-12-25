@@ -1,0 +1,756 @@
+1
+00:00:00,600 --> 00:00:05,117
+On the first day of Year 3,
+Grizzly Inc. makes two changes.
+
+2
+00:00:05,117 --> 00:00:09,117
+It decides that its trucks
+will last 8 years, not 10.
+
+3
+00:00:09,117 --> 00:00:13,357
+And it switches its inventory
+from FIFO to weighted average.
+
+4
+00:00:13,517 --> 00:00:15,597
+Both of them change its profit.
+
+5
+00:00:15,597 --> 00:00:18,347
+But only one of them
+makes Grizzly go back,
+
+6
+00:00:18,347 --> 00:00:21,837
+and restate the Year 2
+numbers it already published.
+
+7
+00:00:21,837 --> 00:00:22,797
+Which one?
+
+8
+00:00:22,957 --> 00:00:24,317
+The inventory.
+
+9
+00:00:24,317 --> 00:00:27,757
+The trucks leave Year 2 exactly as it was.
+
+10
+00:00:27,757 --> 00:00:31,990
+In this video, you'll learn which
+changes go forward and which ones go
+
+11
+00:00:31,990 --> 00:00:34,834
+back, and how to get the number for each.
+
+12
+00:00:35,534 --> 00:00:37,854
+There are only two directions.
+
+13
+00:00:37,854 --> 00:00:40,894
+Prospective means from here on.
+
+14
+00:00:40,894 --> 00:00:45,694
+The change touches this year and the
+years after it, and nothing before.
+
+15
+00:00:45,934 --> 00:00:50,659
+Retrospective means that you treat
+the new way as if you'd always used
+
+16
+00:00:50,659 --> 00:00:53,534
+it, so the earlier years change too.
+
+17
+00:00:53,534 --> 00:00:55,374
+How do you know which one?
+
+18
+00:00:55,374 --> 00:00:56,814
+Ask what happened.
+
+19
+00:00:56,814 --> 00:01:01,054
+If the company learned something
+new, the old numbers weren't wrong.
+
+20
+00:01:01,054 --> 00:01:03,774
+They used the best
+information at the time.
+
+21
+00:01:03,774 --> 00:01:06,654
+So leave them alone, and go forward.
+
+22
+00:01:06,654 --> 00:01:09,818
+If the company picked a
+different accounting method,
+
+23
+00:01:09,818 --> 00:01:12,325
+readers can't compare this year with last
+
+24
+00:01:12,325 --> 00:01:14,414
+year until both use the same one.
+
+25
+00:01:14,414 --> 00:01:15,783
+So go back.
+
+26
+00:01:16,483 --> 00:01:18,003
+Start with the trucks.
+
+27
+00:01:18,163 --> 00:01:21,137
+Grizzly bought them for $150,000,
+
+28
+00:01:21,137 --> 00:01:25,043
+with a 10-year life and no salvage value.
+
+29
+00:01:25,043 --> 00:01:29,923
+It depreciated them for two
+years, at $15,000 a year.
+
+30
+00:01:29,923 --> 00:01:36,083
+So on the first day of Year 3,
+the book value is $120,000.
+
+31
+00:01:36,083 --> 00:01:37,843
+Nobody made a mistake.
+
+32
+00:01:37,843 --> 00:01:40,800
+A useful life is an estimate, and when an
+
+33
+00:01:40,800 --> 00:01:43,283
+estimate changes, you go forward.
+
+34
+00:01:43,283 --> 00:01:46,963
+The old plan was to spread
+that over eight more years.
+
+35
+00:01:46,963 --> 00:01:51,843
+But now the trucks will last 8 years
+in total, and two of them are gone.
+
+36
+00:01:51,843 --> 00:01:53,443
+That leaves six.
+
+37
+00:01:53,443 --> 00:01:58,723
+$120,000 over 6 years is $20,000 a year.
+
+38
+00:01:58,723 --> 00:02:03,043
+The line gets steeper from here,
+and nothing behind it moves.
+
+39
+00:02:03,043 --> 00:02:04,723
+Two slips to avoid.
+
+40
+00:02:04,723 --> 00:02:07,043
+Don't start again from the cost.
+
+41
+00:02:07,043 --> 00:02:09,923
+And don't divide by the new total life.
+
+42
+00:02:09,923 --> 00:02:12,896
+Use what's left, over
+the years that are left.
+
+43
+00:02:13,596 --> 00:02:16,148
+Here's the one the exam loves.
+
+44
+00:02:16,308 --> 00:02:18,548
+Grizzly also has a machine.
+
+45
+00:02:18,548 --> 00:02:23,925
+It cost $100,000, with a five-year
+life and no salvage value,
+
+46
+00:02:23,925 --> 00:02:28,988
+and Grizzly used double-declining
+balance, at 40% a year.
+
+47
+00:02:28,988 --> 00:02:37,028
+That's $40,000 in Year 1, and $24,000
+in Year 2, which leaves $36,000.
+
+48
+00:02:37,028 --> 00:02:39,268
+Now it switches to straight-line.
+
+49
+00:02:39,268 --> 00:02:43,188
+That's a new method, so it
+sounds like it should go back.
+
+50
+00:02:43,188 --> 00:02:44,468
+It doesn't.
+
+51
+00:02:44,468 --> 00:02:49,092
+The reason for the switch is a new
+view of how the machine gets used up,
+
+52
+00:02:49,092 --> 00:02:50,708
+and that's an estimate.
+
+53
+00:02:50,708 --> 00:02:53,026
+So take the $36,000 that's left,
+
+54
+00:02:53,026 --> 00:02:56,548
+and spread it over the
+three years that are left.
+
+55
+00:02:56,548 --> 00:02:58,788
+$12,000 a year.
+
+56
+00:02:58,788 --> 00:03:02,694
+The official name is a
+mouthful: a change in estimate,
+
+57
+00:03:02,694 --> 00:03:05,188
+effected by a change in principle.
+
+58
+00:03:05,188 --> 00:03:07,748
+It goes forward, like any estimate.
+
+59
+00:03:07,748 --> 00:03:09,498
+But because a method changed,
+
+60
+00:03:09,498 --> 00:03:12,988
+Grizzly has to explain why
+the new one is preferable.
+
+61
+00:03:13,688 --> 00:03:15,581
+Now the inventory.
+
+62
+00:03:15,581 --> 00:03:19,341
+In Year 3, Grizzly uses weighted average.
+
+63
+00:03:19,341 --> 00:03:23,086
+FIFO to weighted average is a
+change in accounting principle,
+
+64
+00:03:23,086 --> 00:03:25,741
+from one accepted method to another.
+
+65
+00:03:25,741 --> 00:03:30,141
+A company can do it by choice only
+if the new one is preferable.
+
+66
+00:03:30,301 --> 00:03:31,901
+And it goes back.
+
+67
+00:03:31,901 --> 00:03:38,461
+Grizzly's report shows Year 2 beside
+Year 3, so Year 2 has to be restated.
+
+68
+00:03:38,461 --> 00:03:42,541
+Year 1 isn't in the report
+at all, but it still counts.
+
+69
+00:03:42,541 --> 00:03:45,767
+At the end of Year 1,
+inventory would've been
+
+70
+00:03:45,767 --> 00:03:48,461
+$20,000 lower under the new method.
+
+71
+00:03:48,461 --> 00:03:51,154
+There's no Year 1 income statement to fix,
+
+72
+00:03:51,154 --> 00:03:55,341
+so that goes into retained earnings
+on the first day of Year 2.
+
+73
+00:03:55,341 --> 00:04:00,141
+By the end of Year 2, the difference
+had grown by another $10,000.
+
+74
+00:04:00,141 --> 00:04:05,341
+That part belongs to Year 2, so it
+goes into Year 2's cost of goods sold.
+
+75
+00:04:05,341 --> 00:04:07,181
+And take out the tax.
+
+76
+00:04:07,181 --> 00:04:12,541
+At 25%, $5,000 of the $20,000 is tax.
+
+77
+00:04:12,541 --> 00:04:16,221
+The other $15,000 comes
+out of retained earnings.
+
+78
+00:04:16,221 --> 00:04:21,701
+If Grizzly had reported $400,000,
+it subtracts the $15,000,
+
+79
+00:04:21,701 --> 00:04:25,901
+and starts Year 2 at $385,000.
+
+80
+00:04:25,901 --> 00:04:27,261
+Look at that date.
+
+81
+00:04:27,261 --> 00:04:31,373
+The adjustment goes at the start of
+the earliest year in the report,
+
+82
+00:04:31,373 --> 00:04:33,341
+not on the day of the change.
+
+83
+00:04:33,341 --> 00:04:35,990
+The exam likes to give you both numbers.
+
+84
+00:04:36,690 --> 00:04:39,288
+What if a company can't go back?
+
+85
+00:04:39,448 --> 00:04:41,928
+Cost and trouble aren't an excuse.
+
+86
+00:04:41,928 --> 00:04:46,808
+It has to be impracticable, even
+after every reasonable effort.
+
+87
+00:04:46,968 --> 00:04:50,808
+If it can work out each past
+year, it restates them all.
+
+88
+00:04:50,808 --> 00:04:55,128
+If it can't do that, but it knows
+the total effect up to some date,
+
+89
+00:04:55,128 --> 00:04:57,553
+it adjusts the balance sheet at that date,
+
+90
+00:04:57,553 --> 00:05:00,008
+and leaves the earlier years alone.
+
+91
+00:05:00,008 --> 00:05:04,488
+And if it can't find even
+that, it goes forward only.
+
+92
+00:05:04,488 --> 00:05:07,688
+The case to remember is a change to LIFO.
+
+93
+00:05:07,688 --> 00:05:10,296
+The old layers usually can't be rebuilt,
+
+94
+00:05:10,296 --> 00:05:14,408
+so the beginning inventory of that
+year becomes the first layer.
+
+95
+00:05:14,408 --> 00:05:17,368
+But notice, that's a change to LIFO.
+
+96
+00:05:17,368 --> 00:05:21,368
+A change from LIFO goes
+back like any other.
+
+97
+00:05:21,368 --> 00:05:22,808
+One more limit.
+
+98
+00:05:22,808 --> 00:05:26,305
+Going back covers the direct
+effects: the inventory,
+
+99
+00:05:26,305 --> 00:05:29,368
+its cost of goods sold,
+and the tax on them.
+
+100
+00:05:29,368 --> 00:05:32,808
+But say that Grizzly pays a
+bonus based on its profit.
+
+101
+00:05:32,808 --> 00:05:35,426
+The new method would've
+changed the profit,
+
+102
+00:05:35,426 --> 00:05:37,928
+so it would've changed the bonus, too.
+
+103
+00:05:37,928 --> 00:05:41,608
+That's an indirect effect,
+and it's never restated.
+
+104
+00:05:41,608 --> 00:05:43,962
+It belongs in the year of the change.
+
+105
+00:05:44,662 --> 00:05:47,838
+There's one more kind of
+change that goes back:
+
+106
+00:05:47,838 --> 00:05:50,342
+a change in the reporting entity.
+
+107
+00:05:50,342 --> 00:05:52,521
+That's when the statements
+cover a different
+
+108
+00:05:52,521 --> 00:05:54,422
+group of companies than before.
+
+109
+00:05:54,662 --> 00:05:58,742
+Say that consolidated statements
+replace the individual ones.
+
+110
+00:05:58,742 --> 00:06:03,382
+Restate every year in the report, as
+if it had always been that group.
+
+111
+00:06:03,382 --> 00:06:07,302
+The same goes if the list of
+subsidiaries in the group changes.
+
+112
+00:06:07,542 --> 00:06:10,262
+But two things only look like it.
+
+113
+00:06:10,422 --> 00:06:13,382
+Buying a company isn't a change in entity.
+
+114
+00:06:13,382 --> 00:06:16,342
+Its results come in from
+the day of the purchase.
+
+115
+00:06:16,342 --> 00:06:19,782
+And if a stake grows until
+the equity method applies,
+
+116
+00:06:19,782 --> 00:06:21,702
+that starts on that day, too.
+
+117
+00:06:21,862 --> 00:06:25,268
+In both of those, nothing
+earlier is restated.
+
+118
+00:06:25,968 --> 00:06:27,562
+Your turn to sort them.
+
+119
+00:06:27,562 --> 00:06:30,202
+Say forward or back before I do.
+
+120
+00:06:30,202 --> 00:06:33,192
+A truck's salvage value goes down.
+
+121
+00:06:34,292 --> 00:06:35,377
+Forward.
+
+122
+00:06:35,377 --> 00:06:36,817
+It's an estimate.
+
+123
+00:06:36,817 --> 00:06:38,698
+FIFO to LIFO.
+
+124
+00:06:39,798 --> 00:06:40,886
+Forward.
+
+125
+00:06:40,886 --> 00:06:42,486
+That's the exception.
+
+126
+00:06:42,486 --> 00:06:44,442
+LIFO to FIFO.
+
+127
+00:06:45,542 --> 00:06:46,577
+Back.
+
+128
+00:06:46,577 --> 00:06:50,397
+Straight-line depreciation
+to double-declining balance.
+
+129
+00:06:51,497 --> 00:06:54,936
+Forward, like any new depreciation method.
+
+130
+00:06:54,936 --> 00:06:58,147
+And the cash basis to the accrual basis.
+
+131
+00:06:59,247 --> 00:07:02,607
+Back, but not as a change in principle.
+
+132
+00:07:02,607 --> 00:07:06,967
+The cash basis isn't GAAP, so
+the old statements were wrong.
+
+133
+00:07:06,967 --> 00:07:10,569
+That's an error, and
+errors get the next video.
+
+134
+00:07:11,269 --> 00:07:12,869
+Here it is on one screen.
+
+135
+00:07:12,869 --> 00:07:16,558
+A change in estimate goes
+forward: what's left,
+
+136
+00:07:16,558 --> 00:07:19,109
+over the years that are left.
+
+137
+00:07:19,109 --> 00:07:22,167
+A change in depreciation
+method goes forward too,
+
+138
+00:07:22,167 --> 00:07:25,429
+with a reason why the
+new one is preferable.
+
+139
+00:07:25,429 --> 00:07:28,196
+A change in principle
+goes back, net of tax,
+
+140
+00:07:28,196 --> 00:07:31,534
+to the start of the earliest
+year in the report,
+
+141
+00:07:31,534 --> 00:07:33,989
+unless it's a change to LIFO.
+
+142
+00:07:33,989 --> 00:07:37,327
+And a change in reporting
+entity goes back.
+
+143
+00:07:38,027 --> 00:07:40,420
+Now you try one from the book.
+
+144
+00:07:40,420 --> 00:07:44,855
+Bear Co. switches a piece of equipment
+from double-declining balance to
+
+145
+00:07:44,855 --> 00:07:46,980
+straight-line, two years in.
+
+146
+00:07:47,220 --> 00:07:49,780
+Watch for a number that you don't need.
+
+147
+00:07:49,780 --> 00:07:52,124
+Stop the video here, and work it out.
+
+148
+00:08:00,824 --> 00:08:04,698
+It's a depreciation method,
+so it goes forward.
+
+149
+00:08:04,698 --> 00:08:07,018
+First, find the book value.
+
+150
+00:08:07,018 --> 00:08:10,538
+The equipment cost $250,000.
+
+151
+00:08:10,538 --> 00:08:16,618
+Double the straight-line rate
+is 20%, so Year 1 is $50,000.
+
+152
+00:08:16,618 --> 00:08:23,258
+Year 2 is 20% of the $200,000
+that's left, or $40,000.
+
+153
+00:08:23,258 --> 00:08:26,378
+That leaves $160,000.
+
+154
+00:08:26,538 --> 00:08:31,070
+Double-declining balance ignored
+the salvage value along the way,
+
+155
+00:08:31,070 --> 00:08:34,778
+but straight-line doesn't,
+so take out $10,000.
+
+156
+00:08:34,778 --> 00:08:39,818
+That's $150,000 to go, over
+the 8 years that are left.
+
+157
+00:08:39,818 --> 00:08:43,978
+The answer is $18,750.
+
+158
+00:08:43,978 --> 00:08:47,138
+$20,000 forgets the salvage value.
+
+159
+00:08:47,138 --> 00:08:51,258
+$24,000 is straight-line
+from the day Bear bought it.
+
+160
+00:08:51,258 --> 00:08:54,898
+That's going back, and
+this change goes forward.
+
+161
+00:08:54,898 --> 00:08:59,658
+And $32,000 keeps the old rate,
+as if nothing had changed.
+
+162
+00:08:59,658 --> 00:09:02,778
+The $170,000 fair value?
+
+163
+00:09:02,778 --> 00:09:05,298
+Depreciation never uses it.
+
+164
+00:09:05,998 --> 00:09:07,758
+That's accounting changes.
+
+165
+00:09:07,758 --> 00:09:10,549
+The full chapter is free on cpabear.com,
+
+166
+00:09:10,549 --> 00:09:15,381
+along with practice questions and a
+simulation that has you classify a
+
+167
+00:09:15,381 --> 00:09:17,118
+whole list of changes.
+
+168
+00:09:17,118 --> 00:09:20,893
+In the next video, the old
+statements really were wrong,
+
+169
+00:09:20,893 --> 00:09:25,278
+and we'll trace a mistake through
+two years of income and equity.
+
+170
+00:09:25,278 --> 00:09:26,362
+See you there.

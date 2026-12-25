@@ -1,0 +1,739 @@
+1
+00:00:00,600 --> 00:00:06,061
+It's December 31, and Bear Co. has a
+warehouse full of honey that it has
+
+2
+00:00:06,061 --> 00:00:08,171
+to measure at fair value.
+
+3
+00:00:08,171 --> 00:00:10,691
+So what's one barrel worth?
+
+4
+00:00:10,691 --> 00:00:14,838
+If Bear had to get rid of it
+tonight, it could get $60.
+
+5
+00:00:14,838 --> 00:00:20,438
+If it took its time, and sold the
+honey the way it always does, $110.
+
+6
+00:00:20,438 --> 00:00:25,664
+To buy another barrel just
+like it, Bear would pay $118.
+
+7
+00:00:25,664 --> 00:00:32,131
+And if Bear used it in its own candy,
+it figures the barrel is worth $125.
+
+8
+00:00:32,131 --> 00:00:36,278
+Four honest numbers, and only
+one of them is a fair value.
+
+9
+00:00:36,278 --> 00:00:40,944
+It's the $110, or at least,
+that's where you start.
+
+10
+00:00:40,944 --> 00:00:44,803
+In this video, you'll learn whose
+price counts, in which market,
+
+11
+00:00:44,803 --> 00:00:47,162
+and how sure you can be about it.
+
+12
+00:00:47,862 --> 00:00:50,722
+Here's the definition, a little shortened.
+
+13
+00:00:50,882 --> 00:00:55,015
+Fair value is the price to sell
+an asset, in an orderly sale,
+
+14
+00:00:55,015 --> 00:00:59,122
+between market participants,
+on the day you measure it.
+
+15
+00:00:59,122 --> 00:01:01,682
+Each part throws out one of our numbers.
+
+16
+00:01:01,682 --> 00:01:06,082
+It's a selling price, so what Bear
+would pay for a new barrel is out.
+
+17
+00:01:06,322 --> 00:01:08,162
+The sale is orderly.
+
+18
+00:01:08,162 --> 00:01:11,202
+It has had a normal amount
+of time on the market.
+
+19
+00:01:11,202 --> 00:01:14,402
+So the price for dumping
+it tonight is out.
+
+20
+00:01:14,402 --> 00:01:17,030
+And it's a price between
+market participants:
+
+21
+00:01:17,030 --> 00:01:21,602
+buyers and sellers who know the market,
+and have nothing to do with Bear.
+
+22
+00:01:21,762 --> 00:01:24,962
+What Bear plans to do with the
+honey doesn't matter to them.
+
+23
+00:01:24,962 --> 00:01:26,562
+So that's out, too.
+
+24
+00:01:26,882 --> 00:01:29,602
+That leaves the $110.
+
+25
+00:01:29,602 --> 00:01:31,139
+It works for a debt, too:
+
+26
+00:01:31,139 --> 00:01:34,685
+it's the price you'd pay to
+hand the debt to somebody else,
+
+27
+00:01:34,685 --> 00:01:36,149
+not to pay it off.
+
+28
+00:01:36,849 --> 00:01:40,449
+But a barrel of honey can
+sell in more than one place.
+
+29
+00:01:40,449 --> 00:01:42,849
+So which market do you use?
+
+30
+00:01:42,849 --> 00:01:45,289
+Look for the principal market first.
+
+31
+00:01:45,289 --> 00:01:48,369
+That's the one with the
+most volume and activity.
+
+32
+00:01:48,369 --> 00:01:52,102
+In the North, 90,000
+barrels are sold in a year.
+
+33
+00:01:52,102 --> 00:01:54,529
+In the South, it's 30,000.
+
+34
+00:01:54,529 --> 00:01:58,929
+So the North is the principal market,
+and that's the end of the search.
+
+35
+00:01:58,929 --> 00:02:02,876
+You use its price, even if Bear
+could do better somewhere else.
+
+36
+00:02:02,876 --> 00:02:05,569
+The price there is $110.
+
+37
+00:02:05,569 --> 00:02:09,649
+It costs $10 to move a barrel
+there, and you take that off.
+
+38
+00:02:09,649 --> 00:02:12,689
+Where the honey sits
+is part of what it is.
+
+39
+00:02:12,689 --> 00:02:15,729
+So the fair value is $100.
+
+40
+00:02:15,729 --> 00:02:18,902
+There's a sales commission,
+too, but don't take that off.
+
+41
+00:02:18,902 --> 00:02:21,809
+It belongs to the sale, not to the honey.
+
+42
+00:02:21,809 --> 00:02:24,529
+Now say that neither
+market is the main one.
+
+43
+00:02:24,529 --> 00:02:27,596
+Then you need the most
+advantageous market.
+
+44
+00:02:27,596 --> 00:02:31,329
+That's where Bear would keep the
+most, after all of its costs.
+
+45
+00:02:31,329 --> 00:02:38,049
+In the North, it's $110, less $10 of
+transport, less a $25 commission.
+
+46
+00:02:38,049 --> 00:02:40,609
+Bear keeps $75.
+
+47
+00:02:40,609 --> 00:02:46,529
+In the South, it's only $100,
+less $15, less a $5 commission.
+
+48
+00:02:46,529 --> 00:02:48,609
+Bear keeps $80.
+
+49
+00:02:48,609 --> 00:02:51,889
+So the South wins, even
+with a lower price.
+
+50
+00:02:51,889 --> 00:02:53,916
+But watch the last step.
+
+51
+00:02:53,916 --> 00:02:58,129
+The commission helped you choose the
+market, and now its job is done.
+
+52
+00:02:58,129 --> 00:03:02,876
+The fair value is $100,
+less the $15 of transport.
+
+53
+00:03:02,876 --> 00:03:06,274
+That's $85, not $80.
+
+54
+00:03:06,974 --> 00:03:10,221
+The same idea answers two other questions.
+
+55
+00:03:10,381 --> 00:03:12,781
+Take the land under Bear's warehouse.
+
+56
+00:03:12,781 --> 00:03:16,781
+As a warehouse, it would
+sell for $800,000.
+
+57
+00:03:16,781 --> 00:03:21,591
+But the zoning allows homes, and
+builders would pay $1.2 million,
+
+58
+00:03:21,591 --> 00:03:24,541
+even after the cost of clearing it.
+
+59
+00:03:24,701 --> 00:03:26,861
+Bear plans to keep the warehouse.
+
+60
+00:03:26,861 --> 00:03:27,981
+It doesn't matter.
+
+61
+00:03:27,981 --> 00:03:31,581
+The fair value is $1.2 million.
+
+62
+00:03:31,821 --> 00:03:34,701
+That's called the highest and best use.
+
+63
+00:03:34,701 --> 00:03:39,576
+It has to be physically possible,
+legal, and financially feasible,
+
+64
+00:03:39,576 --> 00:03:43,541
+and it's only for nonfinancial
+assets, like land.
+
+65
+00:03:43,661 --> 00:03:45,341
+Now some shares.
+
+66
+00:03:45,341 --> 00:03:49,581
+Bear holds 50,000 of them,
+and they closed at $40.
+
+67
+00:03:49,581 --> 00:03:52,061
+That's $2 million.
+
+68
+00:03:52,061 --> 00:03:55,999
+You can't take a discount because
+the block is so big that selling it
+
+69
+00:03:55,999 --> 00:03:57,501
+would push the price down.
+
+70
+00:03:57,501 --> 00:04:00,863
+And you can't take one
+because Bear signed an
+
+71
+00:04:00,863 --> 00:04:03,581
+agreement not to sell for 180 days.
+
+72
+00:04:03,581 --> 00:04:05,421
+Those facts are about Bear.
+
+73
+00:04:05,421 --> 00:04:07,110
+They aren't about the shares.
+
+74
+00:04:07,810 --> 00:04:10,370
+Honey has a price that you can look up.
+
+75
+00:04:10,370 --> 00:04:12,930
+A used bottling machine doesn't.
+
+76
+00:04:13,170 --> 00:04:15,410
+So there are three approaches.
+
+77
+00:04:15,410 --> 00:04:19,090
+The market approach looks at
+what similar machines sell for.
+
+78
+00:04:19,090 --> 00:04:21,650
+Say that's $52,000.
+
+79
+00:04:21,650 --> 00:04:25,170
+The cost approach asks what
+it would take to replace it.
+
+80
+00:04:25,170 --> 00:04:27,890
+A new one is $90,000.
+
+81
+00:04:27,890 --> 00:04:33,730
+Take off $30,000 for wear, and $10,000
+because newer machines do more.
+
+82
+00:04:33,730 --> 00:04:35,890
+That's $50,000.
+
+83
+00:04:35,890 --> 00:04:39,336
+The income approach asks how
+much cash it'll bring in,
+
+84
+00:04:39,336 --> 00:04:41,170
+and discounts that to today.
+
+85
+00:04:41,170 --> 00:04:46,930
+$12,500 a year for five years, at
+the 8% that the market would use,
+
+86
+00:04:46,930 --> 00:04:50,690
+comes to $49,909.
+
+87
+00:04:50,690 --> 00:04:53,890
+They won't match exactly,
+and they don't have to.
+
+88
+00:04:53,890 --> 00:04:55,970
+But you don't just average them.
+
+89
+00:04:55,970 --> 00:05:00,490
+You choose the amount in that range
+that represents fair value best.
+
+90
+00:05:00,490 --> 00:05:03,984
+And if you change to a new technique
+next year because it gives you a
+
+91
+00:05:03,984 --> 00:05:06,450
+better answer, that's
+a change in estimate.
+
+92
+00:05:06,450 --> 00:05:08,724
+You don't go back and restate.
+
+93
+00:05:09,424 --> 00:05:13,645
+Now, a reader wants to know
+how solid that number is.
+
+94
+00:05:13,645 --> 00:05:18,765
+So every fair value gets a level,
+and the level is about the inputs.
+
+95
+00:05:18,765 --> 00:05:24,093
+Level 1 is the best you can have: a
+quoted price, for the identical item,
+
+96
+00:05:24,093 --> 00:05:27,405
+in an active market, with no adjustments.
+
+97
+00:05:27,405 --> 00:05:30,685
+Level 2 is anything else
+that you can observe.
+
+98
+00:05:30,685 --> 00:05:32,445
+The price of a similar item.
+
+99
+00:05:32,445 --> 00:05:35,965
+The price of the same item in
+a market that isn't active.
+
+100
+00:05:35,965 --> 00:05:38,365
+Or interest rates and yield curves.
+
+101
+00:05:38,525 --> 00:05:41,364
+And Level 3 is what
+nobody outside can see:
+
+102
+00:05:41,364 --> 00:05:45,645
+the company's own assumptions
+about what the market would use.
+
+103
+00:05:45,645 --> 00:05:47,405
+Most models mix them.
+
+104
+00:05:47,405 --> 00:05:51,325
+Say that Bear values a license
+by discounting its cash flows.
+
+105
+00:05:51,325 --> 00:05:53,445
+It uses the Treasury yield curve,
+
+106
+00:05:53,445 --> 00:05:56,045
+and a credit spread that
+anybody can look up.
+
+107
+00:05:56,045 --> 00:05:58,045
+Those are both Level 2.
+
+108
+00:05:58,045 --> 00:06:01,928
+But the cash flows come from
+Bear's own sales forecast,
+
+109
+00:06:01,928 --> 00:06:03,645
+and that's Level 3.
+
+110
+00:06:03,645 --> 00:06:05,485
+So what's the whole thing?
+
+111
+00:06:05,485 --> 00:06:09,005
+Take the lowest level among the
+inputs that are significant.
+
+112
+00:06:09,005 --> 00:06:13,085
+The forecast is significant,
+so it's all Level 3.
+
+113
+00:06:13,085 --> 00:06:17,005
+If it hardly made a difference, the
+measurement would stay in Level 2.
+
+114
+00:06:17,165 --> 00:06:19,485
+So don't let the approach fool you.
+
+115
+00:06:19,485 --> 00:06:22,365
+A discounted cash flow can be either one.
+
+116
+00:06:22,365 --> 00:06:24,086
+Look at what went into it.
+
+117
+00:06:24,786 --> 00:06:25,963
+Try these.
+
+118
+00:06:25,963 --> 00:06:27,803
+Say the level before I do.
+
+119
+00:06:28,123 --> 00:06:32,109
+Shares, at their closing price
+on the New York Stock Exchange.
+
+120
+00:06:33,209 --> 00:06:34,066
+Level 1.
+
+121
+00:06:34,066 --> 00:06:38,414
+An interest rate swap,
+valued with a yield curve.
+
+122
+00:06:39,514 --> 00:06:40,306
+Level 2.
+
+123
+00:06:40,306 --> 00:06:42,466
+You can look up the curve.
+
+124
+00:06:42,466 --> 00:06:46,495
+A private company, valued
+with Bear's own forecast.
+
+125
+00:06:47,595 --> 00:06:48,875
+Level 3.
+
+126
+00:06:49,035 --> 00:06:54,146
+And a share of a hedge fund, at the
+fund's net asset value per share.
+
+127
+00:06:55,246 --> 00:06:56,991
+That's a trick question.
+
+128
+00:06:56,991 --> 00:07:02,263
+When you use net asset value as the
+shortcut, it isn't in any level.
+
+129
+00:07:02,963 --> 00:07:04,398
+Here's the whole thing.
+
+130
+00:07:04,558 --> 00:07:05,998
+What price is it?
+
+131
+00:07:05,998 --> 00:07:08,171
+The one to sell, in an orderly sale,
+
+132
+00:07:08,171 --> 00:07:11,118
+to people who have nothing to do with you.
+
+133
+00:07:11,118 --> 00:07:12,318
+Which market?
+
+134
+00:07:12,318 --> 00:07:13,598
+The principal one.
+
+135
+00:07:13,598 --> 00:07:16,638
+If there isn't one, take
+the most advantageous.
+
+136
+00:07:16,638 --> 00:07:18,318
+Which costs come off?
+
+137
+00:07:18,318 --> 00:07:19,358
+Transport.
+
+138
+00:07:19,358 --> 00:07:20,958
+Never the commission.
+
+139
+00:07:20,958 --> 00:07:22,318
+And which level?
+
+140
+00:07:22,318 --> 00:07:25,587
+The level of the lowest
+input that's significant.
+
+141
+00:07:26,287 --> 00:07:28,600
+Now you try one from the book.
+
+142
+00:07:28,600 --> 00:07:34,600
+Polar Co. has 1,000 units of a commodity,
+and two markets to choose from.
+
+143
+00:07:34,600 --> 00:07:38,760
+Before you touch the costs,
+decide which market counts.
+
+144
+00:07:38,760 --> 00:07:41,222
+Stop the video here, and work it out.
+
+145
+00:07:49,922 --> 00:07:51,200
+Start with the market.
+
+146
+00:07:51,200 --> 00:07:56,008
+X has the most volume and activity,
+so it's the principal market,
+
+147
+00:07:56,008 --> 00:07:59,760
+and Y is out, even though
+its price is higher.
+
+148
+00:08:00,000 --> 00:08:02,720
+The price in X is $50.
+
+149
+00:08:02,720 --> 00:08:05,360
+Take off the $2 to get the goods there.
+
+150
+00:08:05,360 --> 00:08:11,360
+That's $48 a unit, and
+$48,000 for all 1,000.
+
+151
+00:08:11,360 --> 00:08:13,120
+Now the wrong answers.
+
+152
+00:08:13,280 --> 00:08:17,360
+$45,000 takes off the
+transaction costs as well.
+
+153
+00:08:17,360 --> 00:08:19,360
+Those belong to the sale.
+
+154
+00:08:19,360 --> 00:08:23,200
+$47,000 has the two costs mixed up.
+
+155
+00:08:23,200 --> 00:08:28,240
+It takes off the $3 of transaction
+costs, and leaves the transport in.
+
+156
+00:08:28,240 --> 00:08:31,760
+And $55,000 goes to Market Y.
+
+157
+00:08:31,760 --> 00:08:36,960
+Polar would keep more there,
+$51 a unit against $45.
+
+158
+00:08:36,960 --> 00:08:40,685
+But when there's a principal market,
+you don't get to shop around.
+
+159
+00:08:41,385 --> 00:08:43,305
+That's fair value.
+
+160
+00:08:43,305 --> 00:08:46,031
+The full chapter is free on cpabear.com,
+
+161
+00:08:46,031 --> 00:08:50,419
+along with practice questions and
+a simulation on the approaches,
+
+162
+00:08:50,419 --> 00:08:53,545
+the levels, and the best use of an asset.
+
+163
+00:08:53,545 --> 00:08:56,642
+In the next video, one
+company buys another,
+
+164
+00:08:56,642 --> 00:08:59,705
+and two sets of books have to become one.
+
+165
+00:08:59,705 --> 00:09:00,778
+See you there.
