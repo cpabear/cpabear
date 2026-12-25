@@ -3,45 +3,45 @@
   "hash": "7615458729f3",
   "answers": [
     {
-      "id": "TBS-BAR-00027.tbs-concept.v2",
+      "id": "TBS-BAR-00027.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Research and development (R&D) costs are generally expensed as they are incurred. The task turns on what counts as R&D and in which year its cost becomes an expense.\n\n- **Alternative future use.** Equipment or purchased assets with another use are capitalized, and their depreciation while they are used in research is R&D expense. Without one, they are expensed at once.\n- **Advance payments.** A nonrefundable payment for future research is deferred and expensed as the work is performed.\n- **Work for others.** Research done under contract for another party that owns the results is not the company's R&D.\n- **Exclusions.** Routine quality control and market research are not R&D.\n\nPellucid charged all of these to one account, so each needs its own test. See [Costs Included in R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-included-in-rd).",
+      "text": "Research may never lead to a product, so its future benefit is too uncertain to carry as an asset. U.S. GAAP therefore expenses research and development costs as they are incurred. Most of the work lies in three questions: is the cost R&D at all, does it buy something with a life beyond this project, and has the work been done yet?\n\n- **Is it R&D?** R&D looks for new knowledge or turns knowledge into a new or much better product or process. That includes a pilot plant too small for commercial production. It does not include routine quality control in production, market research, or legal work on patents, which belong to making, selling, or protecting a product.\n- **Whose R&D is it?** When a customer pays for the work and owns the results, the costs belong to a contract. They are matched with the contract revenue.\n- **Alternative future use.** Equipment, materials, or rights that can serve other research projects or regular operations are assets, and their depreciation or amortization is R&D expense while they are used in research. If they can serve only one project, the full cost is an expense when acquired, however long they will last.\n- **Purchased projects.** Unfinished research bought in a business combination is an intangible asset. Bought on its own, or with other assets that are not a business, it follows the alternative future use test.\n- **Payments in advance.** A nonrefundable payment for research still to be done is an asset, and it becomes expense as the work is performed. Until then, the company holds a right to services.\n\nFor Pellucid, look past the fact that one division was charged for everything. For each line, find out who benefits, what else the item could be used for, and how much had been done by December 31. See [Costs Included in R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-included-in-rd).",
       "followups": [
-        "What does alternative future use mean?",
-        "How is acquired in-process R&D treated in a business combination?",
-        "Why are nonrefundable advance payments deferred?"
+        "How is software to be sold treated before feasibility?",
+        "What happens when an acquired research project is abandoned?",
+        "Are the costs of a prototype R&D?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00027.tbs-steps.v1",
+      "id": "TBS-BAR-00027.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Salaries (T-1, B2).** The chemists work on research and development, so their pay is expensed in full.\n2. **Pilot plant (T-2, B3).** It is too small for commercial production and has no other use. Expense the whole $500,000 now.\n3. **Equipment (T-3, B4).** It will serve later projects, so capitalize it. Only the depreciation is R&D: $400,000 ÷ 5 = $80,000.\n4. **Varden fee (T-4, B5).** The fee is paid ahead of the work, so capitalize it as a prepayment. Expense it as tests are performed.\n5. **CoroGuard formula (T-5, B6).** This is an asset purchase, not a business, and the formula has no other use. Expense it in full.\n6. **Halberd work (T-6, B7).** Halberd pays for it and owns the results, so it is a cost of contract services, not R&D.\n7. **Quality control and survey (T-7, T-8, B8, B9).** Routine testing in production is a production cost. A buyer survey is selling and marketing expense.\n8. **R&D expense (second table, B2).** Add salaries, plant, depreciation, tests performed and formula: $640,000 + $500,000 + $80,000 + $90,000 + $350,000 = $1,660,000. The patent application is a Year 3 cost.\n9. **Prepaid R&D (second table, B3).** Subtract the tests performed from the fee paid: $300,000 - $90,000 = $210,000.",
+      "text": "1. **T-1, chemists' pay (first table, B2).** They are developing ThermaShield, so choose **Research and development expense in full**.\n2. **T-2, pilot plant (B3).** The director's email says that it is far too small for commercial production and that nothing in it can be used elsewhere. Choose **Research and development expense in full**. It will stand until the project ends, but physical life is not the test.\n3. **T-3, spectrometry equipment (B4).** It will serve several later projects, so it has an alternative future use. Choose **Capitalize; depreciation for the year is R&D expense**.\n4. **T-4, Varden payment (B5).** The agreement covers 12 months of tests from October 1. Choose **Capitalize as a prepayment; R&D expense as the work is performed**. \"Not refundable\" does not mean used up: Varden still owes the tests.\n5. **T-5, CoroGuard formula (B6).** Only a formula and notebooks were bought, so this is not a business combination, and the formula has no other use. Choose **Research and development expense in full**. Carrying it as an intangible would be right only if it had come with a business.\n6. **T-6, Halberd testing (B7).** Halberd pays $260,000 and owns the results, so choose **Cost of contract services; not R&D**.\n7. **T-7, quality control (B8).** The testing is routine and takes place in commercial production, so choose **Cost of production; not R&D**.\n8. **T-8, buyer survey (B9).** Asking buyers about demand is market research, so choose **Selling and marketing expense; not R&D**.\n9. **R&D expense (second table, B2).** T-3 adds a year of depreciation, since it was bought on January 2: $400,000 ÷ 5 = $80,000. T-4 adds only the $90,000 of tests in Varden's report.\n\n   | Item | R&D expense |\n   |---|---:|\n   | T-1 Salaries | $640,000 |\n   | T-2 Pilot plant | 500,000 |\n   | T-3 Depreciation | 80,000 |\n   | T-4 Tests performed | 90,000 |\n   | T-5 Formula | 350,000 |\n   | **Total** | **$1,660,000** |\n\n   The $45,000 patent application is a Year 3 legal cost, so it is out on both counts.\n10. **Prepaid R&D (B3).** This is what Varden still owes in tests: $300,000 - $90,000 = **$210,000**. Pellucid expects the work to be finished, so nothing has to be written off. Spreading the fee evenly would give $75,000 for three months, but the actual work done is the better guide.",
       "followups": [
-        "What if the pilot plant could be reused?",
-        "When would a purchased formula be capitalized?",
-        "How is revenue from contract research matched with costs?"
+        "What if Pellucid canceled the Varden tests in Year 3?",
+        "What if CoroGuard had come with its employees and laboratory?",
+        "What entry records the Varden payment and the tests performed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00027.tbs-exhibits.v1",
+      "id": "TBS-BAR-00027.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Technical Division Cost Ledger.** These are the eight costs to classify, with their amounts. Their sitting in one account says nothing about how to treat them.\n\n**Email from Director of Research.** For the pilot plant, equipment and formula, look for other uses, and for the formula whether a business came with it. The equipment's life and straight-line method give its depreciation. For Halberd, note who pays and who owns the results. Decide which year the patent application cost belongs to.\n\n**Varden Laboratories Agreement.** This is for the Varden row and both totals. Note the payment date, the refund term, the testing period and the value of tests performed by December 31.",
+      "text": "**Technical Division Cost Ledger.** This lists the eight costs and their amounts.\n\n- **Descriptions.** Some settle the treatment by themselves. Look for words that point to developing a product, making it, selling it, or working for someone else.\n- **Dates.** The purchase date of the equipment sets how much depreciation Year 2 bears.\n- **The total.** All eight costs were charged to one account, which says nothing about how any of them should be reported. Do not expect the total to appear in your answer.\n\n**Email from Director of Research.** This gives the facts behind four of the costs, and it mentions a fifth that is not in the ledger.\n\n- **T-2.** Compare the plant's size with a commercial plant, and read what will happen to it when the project ends.\n- **T-3.** Ask whether the equipment has work to do after ThermaShield. The life, the residual value, the method, and its use in Year 2 all go into the depreciation.\n- **T-5.** Answer two questions: did a business come with the formula, and does the formula have any other use?\n- **T-6.** Note who pays and who owns the results. The $260,000 fee is revenue, so it does not go into the R&D total.\n- **Patent application.** Check the year the cost will be incurred and what kind of work it is.\n\n**Varden Laboratories Agreement.** This is for the T-4 row and both amounts in the second table.\n\n- **Testing period and payment date.** Compare when Pellucid paid with when Varden does the work.\n- **Refund term.** Decide whether losing the right to a refund means that the benefit has been used.\n- **Quarterly report.** The value of tests performed by December 31 splits the fee into two parts. The expectation that Varden will finish matters too, because an advance stays an asset only while the services are still expected.",
       "followups": [
-        "Which activities count as research and development?",
-        "How do refund terms affect an advance payment?",
-        "Is market research part of research and development?"
+        "What makes a cost clearly related to R&D?",
+        "How is equipment with several uses shown on the balance sheet?",
+        "Is adapting a product for one customer R&D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00027.tbs-concept": 2,
-    "TBS-BAR-00027.tbs-steps": 1,
-    "TBS-BAR-00027.tbs-exhibits": 1
+    "TBS-BAR-00027.tbs-concept": 3,
+    "TBS-BAR-00027.tbs-steps": 2,
+    "TBS-BAR-00027.tbs-exhibits": 2
   }
 }

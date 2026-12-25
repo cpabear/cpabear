@@ -3,45 +3,45 @@
   "hash": "8f2a9d3bbab9",
   "answers": [
     {
-      "id": "TBS-BAR-00026.tbs-concept.v1",
+      "id": "TBS-BAR-00026.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An equity-classified option is measured once, at its grant-date fair value. That cost is expensed over the service period, with a matching credit to additional paid-in capital (APIC) for stock options.\n\n- **Graded attribution.** Each tranche is treated as a separate award over its own service period, so more cost falls in the early years.\n- **Forfeitures when they occur.** Cost already recorded on unvested options is reversed.\n- **Vested options that expire.** Expense is not reversed. The balance moves to ordinary APIC.\n- **Exercise.** Remove the options' balance and record the new shares. The market price is not used.\n\nCobalt Ridge's engineers have three tranches, leavers and exercises across two years. See [Equity-Classified Awards](/bar/technical-accounting-assets-and-revenue/stock-compensation#equity-classified-awards).",
+      "text": "Stock options are pay for work, so their cost is an expense of the periods in which employees earn them. For an option settled in shares, the value is fixed once, at the grant date, and later moves in the share price do not change it. The credit goes to equity, because the company will hand over shares and not cash.\n\n- **Graded vesting.** When an award vests in parts and has only service conditions, the company chooses a policy. It may spread the whole cost evenly over the full service period, as long as the cost to date covers the parts already vested. Or it may treat each part as a separate award with its own service period, which puts more cost in the early years. The total is the same.\n- **Unvested options that are forfeited.** The employee never earned them, so no cost should remain. Under a policy of recording forfeitures as they occur, the cost recorded so far is reversed in the period the employee leaves. The other policy estimates forfeitures from the start.\n- **Vested options that expire.** The work was done and the options were earned, so the cost stands. The amount only moves from one equity account to another.\n- **Exercise.** The holder pays the exercise price and gives up the option. Both are part of what the company received for the new shares, so both go into common stock, at par, and additional paid-in capital.\n\nFor Cobalt Ridge, sort every departure in the log by one question: had these options vested yet? Then follow each tranche separately, with the number of engineers still employed at each year-end. See [Graded Vesting](/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting).",
       "followups": [
-        "How does graded attribution differ from straight-line?",
-        "Why aren't equity awards remeasured after the grant date?",
-        "How would liability classification change the accounting?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00026.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Year 1 cost (entry 1).** One tranche is 400 × $6 = $2,400. Year 1 takes all of the first, half of the second and a third of the third, or $4,400 an engineer. For the 23 who stayed, debit Compensation expense and credit APIC, stock options for $101,200.\n2. **Expiration (entry 2).** These 1,200 options had vested, so expense stays. At $6 each, debit APIC, stock options and credit Additional paid-in capital for $7,200.\n3. **Exercise (entry 3).** Debit Cash for 4,000 × $20 = $80,000 and APIC, stock options for 4,000 × $6 = $24,000. Credit Common stock at $1 par for $4,000 and Additional paid-in capital for $100,000.\n4. **Year 2 cost (entry 4).** For each of the 20 who stayed, Year 2 takes the other half of the second tranche, $1,200, and a third of the third, $800. That is 20 × $2,000 = $40,000. The three leavers forfeited those two tranches, so reverse the 3 × $2,000 = $6,000 recorded on them in Year 1. Debit Compensation expense and credit APIC, stock options for $34,000.\n5. **Option balance (B2).** Start with the Year 1 credit, remove the expired and exercised amounts, then add the Year 2 cost: $101,200 - $7,200 - $24,000 + $34,000 = $104,000.\n6. **Unrecognized cost (B3).** Only a third of the third tranche is left for 20 engineers: 20 × $2,400 ÷ 3 = $16,000.\n7. **Straight-line Year 1 (B4).** Spread all three tranches for 23 engineers over three years: 23 × $7,200 ÷ 3 = $55,200. That total is no less than the value of the tranches already vested, as required.",
-      "followups": [
-        "Why is the leavers' first tranche not reversed?",
-        "What if forfeitures were estimated instead?",
-        "Why is the $31 market price ignored?"
+        "How would a performance condition change the cost?",
+        "When does a stock option become a liability?",
+        "What tax effect do nonqualified options have for the company?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00026.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Stock Option Award Terms.** Use the number of engineers, the options each received, the $20 exercise price, the $1 par and the three vesting dates. The forfeiture and expiry terms tell you how to treat each departure.\n\n**Valuation and Policy Memo.** The $6.00 fair value prices every option. All three policies matter: graded attribution, forfeitures when they occur and equity classification. The model's inputs are already built into the $6.00, so skip them.\n\n**Option Activity Log.** For each departure or expiry, decide whether the options had vested. The June 30 and September 28 rows involve the same three engineers. Use the exercise row for entry 3, and the vesting rows to count who remains each year.",
+      "id": "TBS-BAR-00026.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Year 1 cost (entry 1).** Each engineer has three tranches of 400 options at the memo's $6.00: 400 × $6 = $2,400 each. The policy treats each tranche as its own award, so Year 1 takes all of the first, half of the second, and a third of the third: $2,400 + $1,200 + $800 = $4,400. The log shows 23 engineers left at year-end, and forfeited options carry no cost: 23 × $4,400 = $101,200.\n\n```journal\nDr. Compensation expense[x] 101,200\nCr. Additional paid-in capital, stock options[e] 101,200\n```\n\n2. **Expiration (entry 2).** The three engineers who left on June 30 had vested in these 1,200 options, so the expense stays and there is no gain. Move 1,200 × $6 = $7,200 within equity.\n\n```journal\nDr. Additional paid-in capital, stock options[e] 7,200\nCr. Additional paid-in capital[e] 7,200\n```\n\n3. **Exercise (entry 3).** Cash is 4,000 × $20 = $80,000. The option account gives up what was recorded for them, 4,000 × $6 = $24,000. Common stock takes par, 4,000 × $1 = $4,000, and the rest is $80,000 + $24,000 - $4,000 = $100,000. The $31 market price is not used, because equity awards are never remeasured.\n\n```journal\nDr. Cash[a] 80,000\nDr. Additional paid-in capital, stock options[e] 24,000\nCr. Common stock[e] 4,000\nCr. Additional paid-in capital[e] 100,000\n```\n\n4. **Year 2 cost (entry 4).** For the 20 engineers still there, Year 2 takes the other half of the second tranche and another third of the third: $1,200 + $800 = $2,000 each, or 20 × $2,000 = $40,000. The three who left lost those two tranches, so reverse the $2,000 each recorded for them in Year 1: 3 × $2,000 = $6,000. Their first tranche had vested, so it is not reversed. The net is $40,000 - $6,000 = $34,000.\n\n```journal\nDr. Compensation expense[x] 34,000\nCr. Additional paid-in capital, stock options[e] 34,000\n```\n\n5. **Balance of the option account (B2).** Carry the four entries through the account: $101,200 - $7,200 - $24,000 + $34,000 = **$104,000**.\n6. **Cost still to come (B3).** The first two tranches are fully expensed. Only the last third of the third tranche is left, for 20 engineers: 20 × $2,400 × 1/3 = **$16,000**.\n7. **Straight-line Year 1 (B4).** One engineer's full award is 3 × $2,400 = $7,200. Spread over three years for 23 engineers, that is 23 × $7,200 ÷ 3 = **$55,200**. The cost to date may not be less than the vested tranche, 23 × $2,400 = $55,200. It is equal, so nothing is added.",
       "followups": [
-        "What makes an option vested?",
-        "How is compensation cost measured at the grant date?",
-        "What happens to cost when an employee forfeits options?"
+        "What if Cobalt Ridge had estimated forfeitures at the grant date?",
+        "What if the exercise price were lowered in Year 2?",
+        "How would cash settlement change the November 12 entry?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00026.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Stock Option Award Terms.** This gives the size and shape of the award.\n\n- **Item 1.** Take the number of engineers and the options each one received. The $1 par value is for the exercise entry.\n- **Item 2.** The exercise price is what a holder pays for each share. The 10-year life changes no answer.\n- **Item 3.** This is the key to the cost. Note the three dates and work out how long each tranche takes to earn. There are only service conditions, which is what lets the company choose between two methods.\n- **Item 4.** It treats unvested and vested options differently when an engineer leaves. Use it to decide what kind of event each departure is.\n\n**Valuation and Policy Memo.** This gives the price of an option and the rules to apply.\n\n- **Fair value.** One grant-date amount covers every tranche. Decide whether anything that happens later should change it. The volatility, interest rate, and expected term are already built in, so skip them.\n- **Policy 1.** It sets how much of each tranche belongs to each year. The last row of the table asks for the other method, so keep the two apart.\n- **Policy 2.** It tells you when a departure affects the cost.\n- **Policy 3.** It tells you which kind of account takes the credit.\n\n**Option Activity Log.** This gives the counts, and two of the rows are entries by themselves.\n\n- **Departures.** For each one, separate the options that had vested from those that had not. The June 30 and September 28 rows are about the same three engineers.\n- **Vesting rows.** Use them for the number of engineers still employed at each year-end.\n- **Exercise row.** Take the number of options and the price paid. Ask whether the market price has any part in an award of this class.",
+      "followups": [
+        "What is a requisite service period?",
+        "How do the inputs change an option's fair value?",
+        "How do the entries for restricted stock units differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00026.tbs-concept": 1,
-    "TBS-BAR-00026.tbs-steps": 2,
-    "TBS-BAR-00026.tbs-exhibits": 1
+    "TBS-BAR-00026.tbs-concept": 2,
+    "TBS-BAR-00026.tbs-steps": 3,
+    "TBS-BAR-00026.tbs-exhibits": 2
   }
 }

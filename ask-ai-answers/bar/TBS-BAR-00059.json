@@ -3,45 +3,45 @@
   "hash": "e9d12bef287e",
   "answers": [
     {
-      "id": "TBS-BAR-00059.tbs-concept.v2",
+      "id": "TBS-BAR-00059.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A nonexchange revenue's class decides when it is recognized, and the basis of accounting decides whether it must also be collected in time.\n\n- **Derived tax.** A tax on exchanges between other parties. It is recognized when the underlying transaction occurs.\n- **Imposed.** An amount the government charges others directly, not on an exchange. Property taxes are revenue for the year they are levied for, and fines are revenue once the government has an enforceable claim.\n- **Mandated and voluntary.** A mandated program is one that another government requires. A voluntary grant or gift is entered into willingly. Both are recognized when eligibility requirements, such as incurring allowable costs or a time requirement, are met.\n- **Modified accrual.** Revenue also must be available. Unavailable amounts are deferred inflows.\n\nHere, you apply each rule, using the county's 60-day availability period. See [The Four Classes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#the-four-classes).",
+      "text": "In a nonexchange transaction, a government receives resources without giving equal value back, so there is no sale to mark when revenue is earned. GASB 33 supplies the marker instead. It sorts these transactions into four classes, and each class has its own event.\n\n- **Derived tax revenue.** A tax on exchanges between other parties. Revenue arises when that exchange takes place, whenever the tax is paid.\n- **Imposed nonexchange revenue.** An amount charged to people or property, not to an exchange. Property taxes are revenue of the period they are levied for. Fines are revenue when the government has an enforceable claim.\n- **Government-mandated.** One government requires another to run a program and pays for it.\n- **Voluntary.** The parties enter willingly, as with a grant the government applies for or a gift. For both of these last two classes, revenue waits until every eligibility requirement is met, such as incurring allowable costs or reaching the period of use.\n\nThe basis of accounting then adds a layer. Government-wide statements use full accrual and stop there. Governmental funds use modified accrual, so the revenue must also be available, meaning collected during the year or soon enough after it to pay the year's bills.\n\nMoney that is not yet revenue goes to one of two places. If only time or availability is missing, it is a **deferred inflow of resources**. If something else must still happen, such as spending on allowable costs or the taxed sale itself, it is a **liability**, because the government has not yet earned the right to keep it.\n\nFor Marrick, find for each item who required it, which year it belongs to, and when the cash came compared with 60 days after year-end. See [What to Record When Cash Arrives Early](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#what-to-record-when-cash-arrives-early).",
       "followups": [
-        "What makes a revenue \"available\" under modified accrual?",
-        "How do time requirements create deferred inflows?",
-        "When is advance grant cash a liability?"
+        "Does a purpose restriction delay grant revenue?",
+        "How is a permanent endowment recognized?",
+        "When is income tax revenue recognized?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00059.tbs-steps.v2",
+      "id": "TBS-BAR-00059.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Classes (B2, B3).** Sales tax is derived, because it comes from retailers' sales. Fines are imposed on individuals.\n2. **Juvenile program and grant (B4, B5).** State law requires the juvenile program, so it is a government-mandated nonexchange transaction. The county chose to apply for the federal grant, so it is a voluntary nonexchange transaction.\n3. **Donated land (B6).** The developer gave the land willingly for nothing equal in return, so it is also a voluntary nonexchange transaction.\n4. **Property taxes (second table, B2, C2).** The general fund counts what was collected on the Year 2 levy during the year or within 60 days after it: $18,700,000 + $600,000 = $19,300,000. Government-wide, the whole levy belongs to Year 2 whenever it is collected, less the 2% uncollectible: $20,000,000 - $400,000 = $19,600,000.\n5. **Sales tax (B3, C3).** The general fund counts $7,200,000 + $700,000 = $7,900,000, because April 30 is too late. Government-wide adds the $150,000, for $8,050,000. The $40,000 prepayment is for later sales, so it is a liability.\n6. **Workforce grant (B4, C4).** Both statements report revenue as allowable costs are incurred: $500,000. The unspent $300,000 of the advance is a liability.\n7. **General fund deferred inflows (third table, B2).** Add unavailable property tax $300,000, early Year 3 levy $250,000, unavailable sales tax $150,000, the state's unavailable $300,000 for the juvenile program, and the $400,000 library grant, which the county may not use until Year 3: $1,400,000.\n8. **Government-wide deferred inflows (B3).** Availability does not apply, so only the time requirements remain: $250,000 + $400,000 = $650,000.",
+      "text": "1. **Sales tax (first table, B2).** The tax falls on sales between retailers and their customers, so it is **Derived tax revenue**.\n2. **Court fines (B3).** The county charges violators directly, and no exchange lies behind it: **Imposed nonexchange revenue**. The violator gets nothing of value, so it is not exchange-like, as a permit fee might be.\n3. **Juvenile diversion program (B4).** State law requires the program and the state pays for it, so it is a **Government-mandated nonexchange transaction**.\n4. **Workforce grant and donated land (B5 and B6).** The county chose to apply for the grant, and the developer chose to give the land for nothing equal in return. Each is a **Voluntary nonexchange transaction**.\n5. **Property taxes (second table, B2 and C2).** The general fund needs taxes levied for Year 2 and collected by 60 days after year-end: $18,700,000 + $600,000 = **$19,300,000**. Government-wide, the whole levy belongs to Year 2, net of the 2% uncollectible: $20,000,000 - $400,000 = **$19,600,000**. The $250,000 paid toward the Year 3 levy is in neither.\n6. **Sales tax (B3 and C3).** All the tax on Year 2 sales is Year 2 revenue government-wide: $7,200,000 + $700,000 + $150,000 = **$8,050,000**. The $150,000 came on April 30, too late for the general fund, which reports $7,200,000 + $700,000 = **$7,900,000**. The $40,000 prepaid on January sales is a liability, since those sales have not happened.\n7. **Workforce grant (B4 and C4).** Revenue follows allowable costs, so it is **$500,000** in both columns, not the $800,000 received. The other $300,000 is a liability (unearned revenue), because costs, not just time, are missing.\n8. **General fund deferred inflows (third table, B2).** Two items are early, and three belong to Year 2 but came too late to be available.\n\n   | Item | Amount |\n   |---|---:|\n   | Year 2 property taxes expected in summer | $300,000 |\n   | Year 2 sales tax received April 30 | 150,000 |\n   | State's juvenile program payment, April 20 | 300,000 |\n   | Year 3 property taxes paid in December | 250,000 |\n   | Library grant for use only in Year 3 | 400,000 |\n   | **Total** | **$1,400,000** |\n\n   The state's $300,000 is easy to miss. The costs were incurred, so only availability is lacking.\n9. **Government-wide deferred inflows (B3).** Availability does not matter here, so the three late items are already revenue. Only the two that wait for Year 3 remain: $250,000 + $400,000 = **$650,000**. The $300,000 unspent advance and the $40,000 prepayment are liabilities on both statements.",
       "followups": [
-        "Why aren't unspent grant advances deferred inflows?",
-        "When is the Year 3 levy recognized as revenue?",
-        "How is donated land reported in governmental funds?"
+        "What entry records the unavailable property taxes?",
+        "What if the lien date had been in November, Year 2?",
+        "What happens to these deferred inflows in Year 3?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00059.tbs-exhibits.v1",
+      "id": "TBS-BAR-00059.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Tax Revenue Schedule.** For property taxes, separate the Year 2 levy from the Year 3 levy, and date each collection against the county's availability period. Note the uncollectible estimate. For sales tax, look for when the sales happened and when each amount arrived, including any prepayment.\n\n**Other Revenue Sources.** Item by item, ask who imposed or chose the arrangement, which sets the class. For the grants, check what must happen before revenue is earned, such as costs or a year of use, and when the cash came. The note below states the 60-day rule and which resources sit outside the general fund.",
+      "text": "**Tax Revenue Schedule.** This is for the two tax rows of the revenue table and part of the deferred inflows.\n\n- **Year 2 levy.** You need the levy, the uncollectible percentage, and three groups of collections. Set each date beside the county's 60-day period. One column depends on those dates, and the other does not.\n- **Year 3 levy.** Ask which year the taxes are for. The December payments arrived before that year began, so decide what that makes them on each statement. The November adoption date does not change the year. The January 1 lien date means that the county has no receivable for this levy at year-end.\n- **Sales tax.** Sort the amounts by when the sales took place, then by when the cash came. The $40,000 fails one of those tests, so work out which one, and whether what is missing is more than time.\n\n**Other Revenue Sources.** This is for four of the five classes, the grant row, and the rest of the deferred inflows.\n\n- **Court fines.** Ask whether the county is taxing someone else's transaction or charging a person directly. All of it was collected in Year 2.\n- **Juvenile program.** Find who decided that the county must run it. Then compare the date of the last state payment with the availability period.\n- **Workforce grant.** Note the words \"applied for\" for the class. For the amounts, compare cash advanced with allowable costs incurred, and decide which one the revenue follows.\n- **State library grant.** No row asks for its class or its revenue. Note when the money came and when it may be used.\n- **Donated land.** The table asks only for its class. The developer's cost and the acquisition value change no answer.\n- **The note at the end.** It gives the 60-day rule for all revenues, and it says that everything but the land is in the general fund.",
       "followups": [
-        "How are the four nonexchange classes different?",
-        "What is a time requirement on a grant?",
-        "How does modified accrual differ from accrual here?"
+        "At what amount is donated land recorded government-wide?",
+        "How does the state record its side of a grant?",
+        "When is a pass-through grant reported as revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00059.tbs-concept": 2,
-    "TBS-BAR-00059.tbs-steps": 2,
-    "TBS-BAR-00059.tbs-exhibits": 1
+    "TBS-BAR-00059.tbs-concept": 3,
+    "TBS-BAR-00059.tbs-steps": 3,
+    "TBS-BAR-00059.tbs-exhibits": 2
   }
 }

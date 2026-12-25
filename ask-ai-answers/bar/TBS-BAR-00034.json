@@ -3,45 +3,45 @@
   "hash": "849fd349a541",
   "answers": [
     {
-      "id": "TBS-BAR-00034.tbs-concept.v1",
+      "id": "TBS-BAR-00034.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Revenue is the amount the company expects to be entitled to for what it controls and transfers. Variable prices are estimated, and agents report only their cut.\n\n- **Estimate.** Use the expected value when there are many similar contracts or outcomes. Use the most likely amount when there are two outcomes.\n- **Constraint.** Include variable amounts only if a significant reversal is probably not going to happen.\n- **Principal or agent.** A principal controls the good before the customer gets it and reports gross. An agent only arranges the sale and reports net.\n- **Credit risk.** A customer's inability to pay is a credit loss, not a lower price.\n\nHalberd's contracts each raise one of these points, or none. See [Estimating Variable Consideration](/bar/technical-accounting-assets-and-revenue/revenue-recognition#estimating-variable-consideration).",
+      "text": "Revenue is the amount a company expects to be entitled to for the goods or services it controls and transfers. Two questions follow. How much is that when the price depends on something still to happen? And is the company selling the goods, or only arranging for someone else to sell them?\n\n- **Variable consideration.** Returns, rebates, bonuses, and success fees make the price variable even when the invoice shows one figure. Estimate it with the method that better predicts the result. The **expected value** weights each outcome by its probability, and it suits many similar contracts or many outcomes. The **most likely amount** suits a contract with two outcomes, where an average would be a price that nobody will ever pay.\n- **The constraint.** Include the estimate only as far as it is probable that a significant reversal of revenue will not occur. The risk is higher when the outcome is outside the company's influence, stays open for a long time, or is new to the company.\n- **Principal or agent.** A principal controls the good before the customer gets it, and it reports the full price. An agent arranges the sale and reports its fee. The signs of control are primary responsibility for the promise, inventory risk, and freedom to set the price. Who ships the goods does not settle it.\n- **Concession or credit loss.** If the company plans to accept less, revenue falls. If the customer may be unable to pay, revenue stays and the shortfall is a credit loss.\n\nFor Halberd, ask of each contract whether the price can change and how many outcomes there are, or who carries the responsibility, the risk, and the pricing. An exception flag, or the lack of one, proves nothing. See [Estimating Variable Consideration](/bar/technical-accounting-assets-and-revenue/revenue-recognition#estimating-variable-consideration).",
       "followups": [
-        "What makes the constraint apply?",
-        "What signs show that a company is a principal?",
-        "How does a price concession differ from a credit loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00034.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **HP-101 (B2, C2).** Returns make the price variable. With 40 similar contracts and a steady return history, use the expected value method. Halberd expects 6% of the boxes back, so revenue covers the other 94%: $2,400,000 × 94% = $2,256,000, leaving a $144,000 refund liability.\n2. **HP-102 (B3, C3).** Wexford either earns the rebate or does not, so use the most likely amount. Its 30,000 units plus 26,000 firm orders pass 50,000, so the price is $36. Revenue is 30,000 × $36 = $1,080,000.\n3. **HP-103 (B4, C4).** The success fee depends on a regulator, stays uncertain until Year 4, and Halberd has no experience with such fees. Constrain it. Only the $300,000 fixed fee is Year 2 revenue.\n4. **HP-104 (B5, C5).** Vendors set prices, ship, and answer for quality, and Halberd never holds the goods. Report net as an agent. Halberd remits 88% to the vendors and keeps 12%: $1,500,000 × 12% = $180,000.\n5. **HP-105 (B6, C6).** Halberd is primarily responsible, pays for every box printed, and sets the price, so it is the principal. No change: report $900,000. The expected 2% shortfall is a credit loss, not a price cut.",
-      "followups": [
-        "Why not use a probability-weighted price for HP-102?",
-        "When would Halberd recognize the HP-103 success fee?",
-        "What is the entry for expected returns?"
+        "How often is variable consideration re-estimated?",
+        "When does a payment to a customer reduce revenue?",
+        "Can a company be principal on some sales and agent on others?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00034.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Contract Data Extract.** Read each contract's pricing terms for anything that could change the price: returns, rebates, or contingent fees. Read the fulfillment terms for who holds inventory risk, sets prices, and is responsible to the customer. These decide the principal or agent question for HP-104 and HP-105.\n\n**Revenue Analytics Output.** Compare each basis with the contract's terms, one at a time, including the contract with no exception flag. The billings and payments are your starting figures.\n\n**Email from Controller.** Use the return history for HP-101, the firm orders and probability for HP-102, and the facts about approval for HP-103. For HP-105, decide whether the expected shortfall is a price concession or a credit problem. Days sales outstanding changes no answer.",
+      "id": "TBS-BAR-00034.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **HP-101 (B2 and C2).** The contract extract lets retailers return unsold boxes, so the price is variable. Halberd has 40 similar contracts and a steady history of 5.5% to 6.5%, so choose **Estimate variable consideration with the expected value method**. The staff asked what each retailer would most likely do and got no returns at all, which has not happened in five seasons. The controller expects 6% back: $2,400,000 × 94% = **$2,256,000**. The other $144,000 is a refund liability. The $1,450,000 cost of the boxes affects cost of sales, not revenue.\n2. **HP-102 (B3 and C3).** Wexford either reaches 50,000 units or it does not, so choose **Estimate variable consideration with the most likely amount method**. The staff's $36.60 can never be the price: it will be $36 or $40. Units shipped plus firm orders are 30,000 + 26,000 = 56,000, so $36 is the likely one. Revenue is 30,000 × $36 = **$1,080,000**. The $4 a unit already billed above that, $120,000, is a refund liability.\n3. **HP-103 (B4 and C4).** The success fee depends on a regulator, will not be settled until Year 4, and is the first of its kind for Halberd. Nobody can call a reversal unlikely enough, so choose **Constrain the variable consideration**. The design work was finished and accepted in November, so the fixed fee is earned: **$300,000**. The staff's extra $100,000 comes out. Halberd will receive $200,000 or nothing, never half.\n4. **HP-104 (B5 and C5).** The vendors set prices, ship, take returns, and answer for quality, and Halberd never holds the goods. It does not control them, so choose **Report revenue net, as an agent**. It remits 88% and keeps 12%: $1,500,000 × 12% = **$180,000**. The 12% gross margin the analytics flagged was really a commission.\n5. **HP-105 (B6 and C6).** Delmont prints and ships, which looks like HP-104. But Halberd answers for the specifications, remakes rejected orders at its own cost, sets the price, and pays for every box even if the customer refuses it. It is the principal, so choose **No change: the recorded revenue is correct**, at **$900,000**. The 2% that may go uncollected comes from customers in financial difficulty. Halberd has offered no price concessions, so the $18,000 is a credit loss, not a cut in revenue.",
       "followups": [
-        "What does a right of return do to revenue?",
-        "When is each estimation method more predictive?",
-        "What makes a company primarily responsible?"
+        "What entry records HP-101's expected returns?",
+        "What if Wexford's orders later fell short of 50,000?",
+        "When could Halberd first recognize the success fee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00034.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Contract Data Extract.** This gives the terms that decide each conclusion.\n\n- **Pricing and variable terms.** For HP-101, HP-102, and HP-103, find what could change the price and count the possible outcomes. Note whether there is one contract or many like it.\n- **Fulfillment and other terms.** For HP-104 and HP-105, make the same three checks: who is responsible to the customer, who loses if goods are rejected or unsold, and who sets the price. In both contracts someone else ships, so look past the shipping.\n- **HP-103.** Check whether any work remains, since the fixed fee and the success fee need separate answers.\n- **The cost of the gift boxes.** It changes no answer, because the table asks only for revenue.\n\n**Revenue Analytics Output.** This gives the amounts to start from and the staff's reasoning, which is what you are testing.\n\n- **Staff's basis.** For each contract, name the method the staff used, then ask whether it fits the number of outcomes or the company's role.\n- **Billings or customer payments.** These are the base for most of the corrected amounts, along with the units in HP-102.\n- **Exception flag.** A flag points to something unusual. Review the contract with no flag as carefully as the others.\n\n**Email from Controller.** This gives the estimates that the contracts leave out.\n\n- **HP-101.** The return history gives you a rate and shows how reliable it is.\n- **HP-102.** Add the firm orders to the units already shipped and compare the total with the threshold.\n- **HP-103.** Test the success fee against the factors that make a reversal more likely: whose decision it is, when it comes, and what experience Halberd has.\n- **HP-105.** Read why some billings may go uncollected, and whether Halberd plans to accept less.\n- **Days sales outstanding.** It changes no answer.",
+      "followups": [
+        "What is an implicit price concession?",
+        "How is a refund liability different from a contract liability?",
+        "What does a low gross margin suggest about a seller's role?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00034.tbs-concept": 1,
-    "TBS-BAR-00034.tbs-steps": 2,
-    "TBS-BAR-00034.tbs-exhibits": 1
+    "TBS-BAR-00034.tbs-concept": 2,
+    "TBS-BAR-00034.tbs-steps": 3,
+    "TBS-BAR-00034.tbs-exhibits": 2
   }
 }
