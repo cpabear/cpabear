@@ -681,6 +681,15 @@ A nonliquidating distribution is taxed in three tiers. It is a dividend to the e
 
 When one or more persons transfer property to a corporation for its stock and together **control** it (own at least 80%) immediately afterward, no gain or loss is generally recognized under **Section 351**. The shareholders take a basis in their stock equal to the basis of the property transferred, adjusted for any boot, and the corporation takes a carryover basis in the property.
 
+Two things a founder often brings to a new corporation, a debt and personal work, can be taxed even though the rest of the exchange is not:
+
+- **Debt greater than basis.** When a corporation takes over a shareholder's debt, the relief is generally not boot. But if the debt assumed exceeds the total basis of the property the shareholder transfers, the excess is gain under **Section 357(c)**. Debt assumed also lowers the shareholder's stock basis, which cannot go below zero, and any gain the shareholder recognizes raises both the stock basis and the corporation's basis in the property.
+- **Stock for services.** Services are not property, so Section 351 does not cover them. A person who receives stock for services has **ordinary income** equal to the stock's fair market value and takes that value as basis. Unless that person also transfers property, those shares do not count toward the 80% control test.
+
+> **Example:** Taylor, Morgan, and Casey form Cub Supply. Taylor transfers land worth \$95,000, with a basis of \$30,000 and a \$45,000 mortgage that Cub Supply assumes, for 50 shares. Morgan transfers \$40,000 of cash for 40 shares. Casey receives the other 10 shares, worth \$10,000, for legal work. Taylor and Morgan, who transferred property, own 90%, so Section 351 applies. Taylor still recognizes a gain of \$45,000 - \$30,000 = \$15,000. Her stock basis is \$30,000 - \$45,000 + \$15,000 = \$0, and Cub Supply's basis in the land is \$30,000 + \$15,000 = \$45,000. Casey has \$10,000 of ordinary income and a \$10,000 stock basis.
+
+TCP tests these exchanges in more depth, including boot, the holding period, and debt assumed for a tax-avoidance purpose: see [Contributions of Property](../../tcp/entity-tax-compliance/c-corporations.md#contributions-of-property-351).
+
 <MultipleChoice id="MCQ-REG-00765">
 
 Dana and Lee form Sun Bear Inc. Dana transfers land with a basis of \$40,000 and a fair market value of \$100,000 for 50 shares of stock, and Lee transfers equipment with a basis of \$90,000 and a fair market value of \$100,000 for the other 50 shares. Neither receives any other property, and Sun Bear assumes no liabilities. What are Dana's basis in her Sun Bear stock and Sun Bear's basis in the land, respectively?

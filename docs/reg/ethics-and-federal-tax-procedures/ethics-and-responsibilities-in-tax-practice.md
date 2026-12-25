@@ -190,6 +190,8 @@ A practitioner may not advise a position that lacks a reasonable basis, and this
 
 Separately, a practitioner may not charge an **unconscionable** fee for any IRS matter.
 
+A court has limited how far the ban reaches. In *Ridgely v. Lew* (2014), a federal district court held that preparing an **ordinary refund claim**, an amended return or refund claim filed before the IRS examines the return, is not practice before the IRS, so the IRS cannot enforce the ban on contingent fees for that work. The ban is still in Circular 230, and in December 2024 Treasury proposed to replace it with a rule that makes a contingent fee for preparing any return, or any refund claim before an examination, disreputable conduct. The case changes little for a CPA who is bound by the AICPA Code, which prohibits a contingent fee for preparing an original or amended return or a refund claim, whoever the client is (see [Code of Professional Conduct](../../aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct.md#how-the-code-is-organized)).
+
 **Client records.** At the client's request, a practitioner must promptly return the client's records needed to comply with federal tax obligations, even during a fee dispute. The practitioner may keep copies. What the practitioner may hold back while unpaid is its own work product, such as a return it prepared but has not yet delivered. If state law lets a practitioner keep a client's records during a fee dispute, Circular 230 requires the practitioner to return only the records the client must attach to its return, while giving the client reasonable access to review and copy the rest.
 
 **Advertising and solicitation.** Practitioners may advertise, but not with false, fraudulent, coercive, or misleading statements. They may publish fee information such as hourly rates and fixed fees. An enrolled agent may describe the credential as "enrolled to represent taxpayers before the Internal Revenue Service" but may not use the word "certified" or imply employment by the IRS.
@@ -221,8 +223,8 @@ Bear Co. proposes several fee arrangements to its CPA. Under Circular 230, which
   > A fee based on the result of preparing an original return is a contingent fee, and preparing a return is not one of the exceptions.
 - A fee of 25% of the refund on an amended return filed 8 months after the IRS gave notice of an examination
   > An amended return or refund claim qualifies only if it is filed within 120 days after the client receives written notice of the examination. Eight months is too late.
-- A fee of 30% of the refund on an amended return claiming a missed deduction, with no examination under way
-  > An amended return filed outside an examination falls under the general ban. The refund claim exception covers only claims solely for statutory interest or penalties.
+- A fee of \$15,000 that is due only if the IRS grants a private letter ruling the CPA requests for Bear
+  > A ruling request is a matter before the IRS, and a fee that is due only if it succeeds is contingent. None of the three exceptions covers a ruling request.
 
 A practitioner generally may not charge a fee that depends on the outcome of a matter before the IRS. The exceptions are services in connection with an IRS examination of, or challenge to, an original return, or an amended return or refund claim filed within 120 days after the client received written notice of the examination; services on a refund claim solely for statutory interest or penalties; and services in a judicial proceeding under the Code. Only the fee for representing Bear in the examination of its original return fits an exception.
 

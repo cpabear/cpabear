@@ -543,7 +543,7 @@ A private company has no quoted share price and often no history of its own vola
 | --- | --- |
 | **Calculated value** | If the entity cannot reasonably estimate its own expected volatility, it uses the historical volatility of an appropriate industry sector index instead |
 | **Current share price** (ASU 2021-07) | For equity-classified awards, the entity may use as the current share price a valuation performed under the methods that the tax rules for deferred compensation (IRC Section 409A) presume reasonable, such as an independent appraisal |
-| **Expected term** | For simple at-the-money options with a service condition, the entity may estimate the expected term as the midpoint between the vesting date and the end of the contractual term |
+| **Expected term** | The entity may estimate the expected term as the midpoint between the vesting date and the end of the contractual term. The option must be granted at the money and have no market condition, and the holder must be unable to sell or hedge it and have only a short time to exercise it after leaving. The midpoint works for a service condition and for a performance condition that is **probable** of being met. If a performance condition is not probable and the award does not state a service period, the entity uses the full contractual term |
 | **Intrinsic value for liabilities** | The entity may measure all liability-classified awards at intrinsic value, remeasured at each reporting date |
 
 <MultipleChoice id="MCQ-BAR-00558">

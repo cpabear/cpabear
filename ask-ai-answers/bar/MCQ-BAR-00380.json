@@ -1,11 +1,11 @@
 {
   "question": "MCQ-BAR-00380",
-  "hash": "1e1266a2d867",
+  "hash": "40ec8e9920ab",
   "answers": [
     {
-      "id": "MCQ-BAR-00380.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-00380.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Stable demand and dependable access to bank credit.\" The proposal adds two risks, stockouts from thin safety stock and refinancing from rolled-over notes, and these two conditions directly reduce them.\n\n**Stable demand and dependable access to bank credit.** This is the answer. Less safety stock means more stockouts when demand jumps; stable demand makes jumps less likely. Rolling over 90-day notes means Grizzly depends on the bank renewing them; dependable access to credit makes that safe to count on.\n\n**Volatile sales and a weak balance sheet.** These call for a conservative strategy. Volatile sales make thin safety stock dangerous, and a weak balance sheet makes it more likely the bank declines a renewal. A company like this wants a cushion of current assets and long-term financing to ride out a bad quarter.\n\n**A loan covenant setting a high minimum current ratio.** Financing permanent assets with short-term notes adds to current liabilities, and holding less inventory lowers current assets, so the aggressive strategy lowers the current ratio. A high minimum could put Grizzly in default.\n\n**Short-term rates above long-term rates.** With an inverted yield curve, short-term debt costs more than long-term debt, so the aggressive strategy would add risk without its usual saving.\n\nThe aggressive strategy earns more, at the cost of refinancing, interest rate, stockout, and covenant risk. Only the first choice eases those risks; each of the others makes at least one of them worse or removes the reward.",
+      "text": "The answer is \"Stable demand and dependable access to bank credit.\" The proposal adds two risks, stockouts from thin safety stock and refinancing from rolled-over notes, and these two conditions directly reduce them.\n\n**Stable demand and dependable access to bank credit.** This is the answer. Less safety stock means more stockouts when demand jumps; stable demand makes jumps less likely. Rolling over 90-day notes means Grizzly depends on the bank renewing them; dependable access to credit makes that safe to count on.\n\n**Volatile sales and a weak balance sheet.** These call for a conservative strategy. Volatile sales make thin safety stock dangerous, and a weak balance sheet makes it more likely the bank declines a renewal. A company like this wants a cushion of current assets and long-term financing to ride out a bad quarter.\n\n**A loan covenant setting a high minimum current ratio.** Financing permanent assets with short-term notes adds to current liabilities, and holding less inventory lowers current assets, so the aggressive strategy lowers the current ratio. A high minimum could put Grizzly in default.\n\n**Short-term rates above long-term rates.** With an inverted yield curve, short-term debt costs more than long-term debt, so financing permanent assets with 90-day notes would raise Grizzly's interest cost as well as its risk. Holding less safety stock would still save money, but that half of the plan does not need short-term notes.\n\nThe aggressive strategy earns more, at the cost of refinancing, interest rate, stockout, and covenant risk. Only the first choice eases those risks; each of the others makes at least one of them worse or removes the reward.",
       "followups": [
         "Why is matching the usual starting point?",
         "How large a sales drop would erase Panda's aggressive advantage?",
@@ -15,7 +15,7 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00380.mcq-concept.v3",
+      "id": "MCQ-BAR-00380.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests when a company can afford to lean aggressive.\n\nThe aggressive strategy earns more because lean current assets and short-term debt cost less. But it brings risks, and each one is eased or sharpened by conditions the company faces:\n\n| What the aggressive strategy risks | Eased by | Made worse by |\n|---|---|---|\n| Stockouts from thin safety stock | Stable demand | Volatile sales |\n| Refinancing: the bank declines to renew | Dependable access to credit, a strong credit rating | A weak balance sheet |\n| Default on a current ratio covenant | No tight covenants | A high minimum current ratio |\n| Its interest saving | A normal yield curve | An inverted yield curve |\n\nThe chapter's guidance follows from the table. Matching is the usual starting point. A company with stable demand, a strong credit rating, and dependable access to bank credit can lean aggressive. One with volatile sales, a weak balance sheet, or tight covenants should lean conservative.\n\nGrizzly's CFO proposes both halves of the aggressive strategy: less safety stock and short-term financing of permanent needs. Stable demand eases the first, and dependable credit eases the second. Every other choice sits in the \"made worse by\" column. That is why the answer is \"Stable demand and dependable access to bank credit.\" See [Reading the Trade-Off](/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off).",
       "followups": [
@@ -28,8 +28,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00380.mcq-explain-choices": 3,
-    "MCQ-BAR-00380.mcq-concept": 3,
+    "MCQ-BAR-00380.mcq-explain-choices": 4,
+    "MCQ-BAR-00380.mcq-concept": 4,
     "MCQ-BAR-00380.mcq-remember": 1
   }
 }

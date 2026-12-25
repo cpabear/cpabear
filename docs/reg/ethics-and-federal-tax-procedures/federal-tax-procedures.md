@@ -487,7 +487,7 @@ The accuracy-related penalty is **20% of the underpayment** attributable to any 
 |---|---|
 | **Negligence or disregard of rules** | Failure to make a reasonable attempt to comply, including failure to keep adequate books and records |
 | **Substantial understatement** | For individuals, the understatement exceeds the greater of 10% of the correct tax or \$5,000 (5% instead of 10% for a taxpayer who claims the QBI deduction). For most C corporations, it exceeds the lesser of (1) 10% of the correct tax (or \$10,000, if greater) or (2) \$10,000,000 |
-| **Substantial valuation misstatement** | The value or adjusted basis claimed for property is **150% or more** of the correct amount. The rate doubles to **40%** for a **gross** valuation misstatement (200% or more) |
+| **Substantial valuation misstatement** | The value or adjusted basis claimed for property is **150% or more** of the correct amount. The rate doubles to **40%** for a **gross** valuation misstatement (200% or more). Neither rate applies unless the year's underpayment from valuation misstatements exceeds **\$5,000**, or \$10,000 for most C corporations |
 | **Overstated charitable deduction for non-itemizers** | Any overstatement of the deduction for cash gifts by a taxpayer who takes the standard deduction (§170(p), available from 2026). The rate is **50%** |
 
 Once an understatement is substantial, the 20% penalty applies to the whole underpayment it causes, not just to the part above the threshold. Items that have substantial authority, or that were adequately disclosed and have a reasonable basis, are left out of the understatement first (never a tax shelter item).
@@ -684,7 +684,7 @@ A U.S. person (a citizen, resident, or domestic entity) with a financial interes
 
 | Violation | Penalty |
 |---|---|
-| **Non-willful** | Up to \$10,000 per violation (adjusted for inflation). The Supreme Court held in 2023 that the penalty applies per report, not per account |
+| **Non-willful** | Up to \$10,000 per violation (adjusted for inflation). The Supreme Court held in 2023 that the penalty applies per report, not per account. No penalty applies if the violation was due to **reasonable cause** and the account balance was properly reported, a defense that a willful violation does not have |
 | **Willful** | The greater of \$100,000 (adjusted for inflation) or 50% of the account balance at the time of the violation |
 | **Criminal** | Fines and imprisonment for willful violations |
 

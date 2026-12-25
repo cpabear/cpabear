@@ -33,6 +33,14 @@ This page lists the changes worth knowing about, newest first. Small corrections
 - **All of a chapter's questions in one place.** A practice set now includes the multiple-choice questions from its chapter, beside its own. To practice only questions that are not in the textbook, turn off "Include questions from the textbook" on a section's practice page.
 - **An About page.** The new [About page](/about) says what CPA Bear is and where it stands.
 - **Flashcards.** Every chapter now has flashcards: its key ideas as short cards, with a term or a short question on the front and the answer on the back. Open them from Flashcards in the top bar, then study a whole section, a few chapters, or just one, in order or shuffled. Click a card to turn it over, and drag it aside, or use the arrow keys, to go on to the next.
+- **Filled in: rules the REG and BAR chapters left out or stated too broadly.** Each was checked against the Code, the regulations, or FASB's text:
+  - When a corporation takes over a shareholder's debt that exceeds the basis of the property transferred, the excess is gain, and stock received for services is ordinary income, even when the rest of the formation is tax-free.
+  - A federal court held in 2014 that the IRS cannot enforce its ban on contingent fees for a refund claim filed before any examination. The AICPA Code still prohibits those fees for CPAs. One wrong choice in a practice question is replaced.
+  - The valuation misstatement penalty applies only when the underpayment it causes exceeds \$5,000, or \$10,000 for most C corporations.
+  - Reasonable cause excuses a non-willful FBAR violation when the account balance was properly reported.
+  - Every state and general-purpose local government is a primary government. Only a special-purpose government has to meet the three criteria.
+  - When short-term rates are above long-term rates, an aggressive working capital strategy pays more interest, but it still saves money by holding fewer current assets.
+  - A private company may use the simplified expected term for options with a performance condition that is probable, not only for those with a service condition.
 - **Corrected: where an audit report covers supplementary information, and three other AUD rules.** Writing longer Ask AI answers turned up four things the AUD chapters, questions, flashcards, or simulations had wrong:
   - In a nonissuer's audit report, required supplementary information and supplementary information each have a section of their own, not an other-matter paragraph. The other-matter paragraph was the rule before SAS 140. Two practice questions are replaced.
   - Treasury releases the net pay, so someone outside payroll and treasury reconciles the payroll bank account.
