@@ -78,7 +78,7 @@ Let's do it for 2026. All of these are Ruby's share. [t0] She starts at $40,000.
 bridge h=470 $
 - @b0 (start) Jan 1 | 40000
 - @b1 1. Business income | +50000
-- @b2 1. Tax-exempt interest | +4000
+- @b2 1. Exempt interest | +4000
 - @b3 2. Cash paid out | -50000
 - @b4 3. Fines | -2000
 - @b5 4. Gifts to charity | -12000

@@ -46,10 +46,10 @@ Here it is in our practice exam view, and the link is below the video. [exh] The
 
 ```screen
 # Match each rate to its job
-timeline 0..5 pad=170 up=1
+timeline 0..4.2 pad=170 up=1
 - @now span gray 0..2.6 Year 2: 21%
-- @later span green 2.6..5 Year 3 and later: 25%
-- @law 1.95 November 18 ;; Signed
+- @later span green 2.6..4.2 Year 3 and later: 25%
+- @law 1.9 November 18 ;; Signed
 - @ye 2.6 Year-end
 table The amount | The rate
 - @t1 Tax on this year's income | 21%

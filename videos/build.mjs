@@ -90,6 +90,8 @@ const icon = (id) => {
   return `<svg class="icon" viewBox="0 0 24 24">${node.map(([tag, { key, ...a }]) => `<${tag} ${Object.entries(a).map(([k, v]) => `${k}="${v}"`).join(" ")} />`).join("")}</svg>`;
 };
 const escape = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+// Keeps a line from ending inside a word such as self-insurance, in the title, a T account, and a document.
+const whole = (html) => html.replace(/(?<![\w<"=-])\w+(?:-\w+)+(?![^<]*>)/g, `<span style="white-space:nowrap">$&</span>`);
 /** Bold, highlights, strikes, colors, icons, and line breaks. */
 const inline = (text, time = null) => {
   const mark = (tag) => (_, body) => {
@@ -320,7 +322,7 @@ const BLOCKS = {
       const [label, amount] = cells(rest);
       const [ta, value] = takeCue(amount ?? "");
       const lit = f.hl === true ? times[n] + 0.4 : f.hl;
-      return `<div class="te${f.total ? " total" : ""}"${fx(times[n])}><span>${under(inline(label), lit)}</span><span${ta === null ? "" : fx(ta)}>${under(inline(value, times[n]), lit, 1)}</span></div>`;
+      return `<div class="te${f.total ? " total" : ""}"${fx(times[n])}><span>${under(whole(inline(label)), lit)}</span><span${ta === null ? "" : fx(ta)}>${under(inline(value, times[n]), lit, 1)}</span></div>`;
     }).join("");
     return `<div class="ta"><div class="cap"${fx(t)}>${pair(args, { bold: false })}</div><div class="side">${side("left")}</div><div class="side">${side("right")}</div></div>`;
   },
@@ -331,7 +333,7 @@ const BLOCKS = {
       const f = item.flags;
       const lit = f.hl === true ? times[n] + 0.4 : f.hl;
       const own = cells(item.rest);
-      return `<div class="dl${f.total ? " total" : ""}${f.label ? " label" : ""}"${fx(times[n], "fade")}>${own.map((c, place) => { const [tc, r] = takeCue(c); return `<span${tc === null ? "" : fx(tc)}>${under(inline(r, times[n]), lit, place)}</span>`; }).join("")}</div>`;
+      return `<div class="dl${f.total ? " total" : ""}${f.label ? " label" : ""}"${fx(times[n], "fade")}>${own.map((c, place) => { const [tc, r] = takeCue(c); return `<span${tc === null ? "" : fx(tc)}>${under(whole(inline(r, times[n])), lit, place)}</span>`; }).join("")}</div>`;
     }).join("")}</div>`;
   },
   code: (args, items, t) => {
@@ -892,8 +894,6 @@ for (const own of scenes) {
     boards.push([lines, from, titled ?? c.end]);
     html = boards.filter(([l]) => l.some((x) => x.trim())).map(([l, a, b], i, all) => board(l, a, b, i === all.length - 1)).join("\n");
     if (titled) {
-      // A line of the title never ends inside a word such as self-insurance.
-      const whole = (t) => t.replace(/(?<![\w<"=-])\w+(?:-\w+)+(?![^<]*>)/g, `<span style="white-space:nowrap">$&</span>`);
       html += `<div class="title" data-t="${titled.toFixed(3)}" data-fx="fade" data-d="0.3" data-out="${(c.end - 0.28).toFixed(3)}"><img src="${bear(meta.bear ?? "far")}" alt=""${fx(titled + 0.15, "pop")} /><h1${fx(titled + 0.3)}>${whole(inline(meta.title))}</h1>${meta.subtitle ? `<p${fx(titled + 0.5)}>${inline(meta.subtitle)}</p>` : ""}</div>`;
     }
     if (scene.id === "outro") {
