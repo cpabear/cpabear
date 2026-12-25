@@ -66,6 +66,8 @@ The [full legal text of CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc
 
 **Quoted and third-party material.** The book quotes and paraphrases standards, statutes, regulations, and the AICPA's CPA Exam Blueprints. That material belongs to its publishers and keeps its own terms, and so do documents by others kept in the repository for reference, such as the blueprint PDF.
 
+**The mobile app.** CPA Bear for Android and iOS is in development, in the repository's `apps/mobile` folder. No license has been chosen for that folder yet, so until one is, neither license covers it and all rights are reserved.
+
 **Fonts and software.** Inter, Source Serif 4, and Archivo are loaded from Google Fonts under the SIL Open Font License. The exam view of the practice sets uses Roboto, Roboto Condensed, and Carlito, under the same license. The site is built on open-source packages, each under its own license as published on npm, among them Docusaurus, React, KaTeX, Mermaid, Pagefind, Base UI, and Better Auth (MIT), lucide-react (ISC), and the Anthropic SDK (Apache-2.0).
 
 ## Questions

@@ -17,3 +17,7 @@ The site loads all of Archivo (every width and weight, upright and italic) so th
 3. Run `npm run build`, and look at the navbar, the footer, `/sign-in`, `/textbook`, and a chapter that names a section code. Nothing should look different. On December 25, 2026, the wordmark at four sizes and the codes at four weights came out pixel for pixel the same with either link.
 
 If Archivo is used for anything else by then, add its letters, widths, and weights to the link first.
+
+## Finish the mobile app for a first release
+
+`apps/mobile` has the textbook, practice questions, and flashcards, and is in neither store. "What it does not do yet" and "Before the first release" in [its README](apps/mobile/README.md) list what is left, in an order that works: the license and the price first, since they decide the rest; then the store accounts, updates over the air, and the privacy policy. Saved progress and sign-in come after that, and need changes to the Worker too.

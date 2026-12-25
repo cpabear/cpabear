@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { markCodes, splitCodes } from "./codes";
+import { markCodes, splitCodes } from "./section-codes";
 
 const codes = (text: string) =>
   (splitCodes(text) ?? []).filter((piece) => piece.code).map((piece) => piece.text);

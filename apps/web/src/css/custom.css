@@ -1093,6 +1093,27 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
   display: none !important;
 }
 
+/* The mobile app (apps/mobile) shows a chapter in a web view, under its own
+   header, with ?docusaurus-data-app=1 in the address, which Docusaurus turns
+   into this attribute before the page paints. Only the chapter is left: its
+   heading, its text, and the links and date at its end. The app opens every
+   link itself, so its screens stand in for the navbar, the sidebar, and the
+   Previous and Next links. Ask AI needs an account, which the app does not
+   have yet. */
+html[data-app] {
+  --ifm-navbar-height: 0rem;
+}
+
+html[data-app] .navbar,
+html[data-app] .theme-announcement-bar,
+html[data-app] .theme-doc-sidebar-container,
+html[data-app] .theme-doc-breadcrumbs,
+html[data-app] .pagination-nav,
+html[data-app] .theme-layout-footer,
+html[data-app] [data-ask-ai-control] {
+  display: none !important;
+}
+
 /* On desktop, Docusaurus's back-to-top button stacks above the Ask AI
    launcher in the bottom right corner, and moves left of the panel while it
    is open. Phones have no launcher, so it keeps its place there. */

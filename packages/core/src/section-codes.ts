@@ -1,8 +1,8 @@
 // Where an exam section's three-letter code (FAR, AUD, REG, BAR, ISC, or TCP)
-// stands on its own in a text, so it can be set in the codes' own typeface
-// (.cpab-code in src/css/custom.css). plugins/rehype-section-codes.ts finds the
-// codes in the chapters with it, and index.tsx those in the interface, so it
-// has no React in it.
+// stands on its own in a text, so it can be set in the codes' own typeface.
+// On the site, that is .cpab-code (apps/web/src/css/custom.css):
+// apps/web/plugins/rehype-section-codes.ts finds the codes in the chapters with
+// this, and apps/web/src/components/SectionCode those in the interface.
 //
 // A code inside a longer name is left as it is: a question's ID
 // (MCQ-FAR-00001), or TCP where it is the network protocol (TCP/IP, TCP 443).

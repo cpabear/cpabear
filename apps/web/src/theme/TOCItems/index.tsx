@@ -2,7 +2,7 @@ import React, { useMemo } from "react";
 import TOCItems from "@theme-original/TOCItems";
 import type { Props } from "@theme/TOCItems";
 import { useContents } from "@site/src/components/Practice/contents";
-import { markCodes } from "@site/src/components/SectionCode/codes";
+import { markCodes } from "@cpabear/core/section-codes";
 
 // Swizzled (wrapped) links of a page's table of contents, on desktop and on
 // phones alike. On a practice set they include the headings that came with its

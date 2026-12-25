@@ -3,7 +3,7 @@ import clsx from "clsx";
 import { useHistory } from "@docusaurus/router";
 import { Search } from "lucide-react";
 import { withCodes } from "@site/src/components/SectionCode";
-import { markCodes } from "@site/src/components/SectionCode/codes";
+import { markCodes } from "@cpabear/core/section-codes";
 import { isExamShown } from "@site/src/components/Practice/settings";
 import styles from "./styles.module.css";
 

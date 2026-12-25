@@ -11,7 +11,7 @@
   },
 
   // The Worker has its own settings, in worker/tsconfig.json, and so does
-  // the script that writes Ask AI's saved answers with its code, in
+  // the scripts, one of which runs the Worker's code, in
   // scripts/tsconfig.json.
-  "exclude": [".docusaurus", "build", "worker", "scripts/write-ask-ai-answers.ts"]
+  "exclude": [".docusaurus", "build", "worker", "scripts"]
 }

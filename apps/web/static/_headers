@@ -6,3 +6,14 @@
 # Search engines should index the chapters, not these copies.
 /ask-ai-context/*
   X-Robots-Tag: noindex
+
+# The cards and questions that the mobile apps download
+# (scripts/write-app-content.ts). A file's name holds a hash of what is in it,
+# so a phone or Cloudflare may keep it for good; the catalog names the current
+# ones, so it is checked each time. The apps do not need the CORS header, but
+# the app does when it runs in a browser for development.
+/app-content/*
+  X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+/app-content/*/files/*
+  Cache-Control: public, max-age=31536000, immutable

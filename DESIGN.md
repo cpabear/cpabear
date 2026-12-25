@@ -223,6 +223,7 @@ A few rules of use go with the numbers:
 - `src/components/Home/shared.tsx` (`usePalette`): the link and right accents and the line color in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
 - `worker/email.ts`: the light-mode link color, for the link in sign-in email.
 - `src/pages/brand/index.tsx`: the main colors in both modes, which the brand guidelines (`/brand`) show side by side and copy. Its stylesheet repeats the page and text colors for the light and dark panels, and the link accent for the clear space lines.
+- `apps/mobile/src/theme.ts`: the colors and typefaces of the mobile app, where CSS variables do not reach. Its right and wrong rows are the fills mixed as on the site, worked out ahead of time. The app's splash screen and Android icon repeat the page colors in `apps/mobile/app.json`.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
 The other way around, `custom.css` repeats the page and hairline colors of the exam view's two looks, and the teal and orange of the CPA exam's, in the bands it paints before that screen has loaded, and the practice pages' small pictures of the exam view (`src/components/Practice/thumbnails.tsx`) repeat several.

@@ -30,8 +30,9 @@ Most changes reload automatically while the dev server is running. Search is bui
 | `npm run build` | Build the production site into `apps/web/build/` and generate the Pagefind search index |
 | `npm run serve` | Serve the production build locally |
 | `npm run typecheck` | Run TypeScript type checking |
-| `npm test` | Run the unit tests of the site and the shared code |
+| `npm test` | Run the unit tests of the site, the app, and the shared code |
 | `npm run check-questions` | Lint the practice questions and heading IDs |
+| `npm run mobile` | Start the mobile app's dev server (see [its README](apps/mobile/README.md)) |
 | `npm run clear` | Clear the Docusaurus cache |
 | `npx wrangler dev` | Serve the build locally with Cloudflare's routing, including redirects and 404 handling (run after a build) |
 
@@ -44,6 +45,7 @@ The repository is a monorepo of npm workspaces. Run every command from its root.
 | Path | Contents |
 |---|---|
 | `apps/web/` | The site and its Worker |
+| `apps/mobile/` | The Android and iOS app, in React Native with Expo (see [its README](apps/mobile/README.md)) |
 | `packages/core/` | TypeScript that the site, the Worker, and the mobile apps share, free of React and browser APIs |
 | `wrangler.jsonc` | Cloudflare Workers configuration for production and preview deployments |
 | `AGENTS.md` | Conventions for contributors and AI agents, including the AI agent policy |

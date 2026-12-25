@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "CPA Bear",
+    "slug": "cpabear",
+    "scheme": "cpabear",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#ffffff",
+    "ios": {
+      "bundleIdentifier": "com.cpabear.app",
+      "supportsTablet": true,
+      "icon": {
+        "light": "./assets/images/icon.png",
+        "dark": "./assets/images/icon-dark.png"
+      },
+      "infoPlist": { "ITSAppUsesNonExemptEncryption": false }
+    },
+    "android": {
+      "package": "com.cpabear.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff",
+        "foregroundImage": "./assets/images/icon-android.png"
+      }
+    },
+    "web": { "output": "single" },
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash.png",
+          "imageWidth": 140,
+          "backgroundColor": "#ffffff",
+          "dark": { "image": "./assets/images/splash-dark.png", "backgroundColor": "#1b1b1d" }
+        }
+      ]
+    ],
+    "experiments": { "reactCompiler": true }
+  }
+}

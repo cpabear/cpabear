@@ -1,4 +1,4 @@
-import { splitCodes } from "../src/components/SectionCode/codes";
+import { splitCodes } from "@cpabear/core/section-codes";
 
 // Rehype plugin that sets every exam section's code (FAR, AUD, REG, BAR, ISC,
 // TCP) in a page's text in the codes' own typeface: "REG's rules" becomes
