@@ -9,7 +9,7 @@ One row for each unit of [the plan](plan.md). "Written" means that the script bu
 | 2. Availability | 5 | All | All |
 | 3. Change management | 5 | All | All |
 | 4. Data and databases | 4 | All | All |
-| 5. SQL and combined data | 5 | 5.2 | 5.2 |
+| 5. SQL and combined data | 5 | All | All |
 | 6. Business processes | 4 | All | All |
 | 7. Laws and frameworks | 6 |  |  |
 | 8. Threats and attacks | 5 |  |  |
