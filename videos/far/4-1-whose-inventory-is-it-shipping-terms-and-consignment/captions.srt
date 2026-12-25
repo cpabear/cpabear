@@ -181,12 +181,12 @@ These papers read FOB destination.
 The destination is where the trip ends.
 
 41
-00:02:07,554 --> 00:02:11,314
+00:02:07,554 --> 00:02:11,512
 So title doesn't pass until
 the poles get to Panda's dock,
 
 42
-00:02:11,314 --> 00:02:13,874
+00:02:11,512 --> 00:02:13,874
 and that won't be until January 3.
 
 43
