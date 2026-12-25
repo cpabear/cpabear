@@ -14,7 +14,7 @@ table Microsoft buys Activision Blizzard | In millions
 - @a1 Total price, October 13, 2023 | $75,408
 - @a2 Goodwill, as reported for March 2024 | 50,989
 - @a3 Goodwill, final, September 2024 | 51,001
-- (total) @a4 Change | $12
+- @a4 Change in goodwill | **12**
 text @a5 Who is allowed to change it?
 ```
 

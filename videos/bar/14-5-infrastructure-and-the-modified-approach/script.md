@@ -4,7 +4,7 @@ title: Roads that are never depreciated
 subtitle: What a county has to promise, and then prove
 bear: bicycle
 question: MCQ-BAR-01015
-links: Capital Assets and Infrastructure: the chapter, practice questions, and a simulation
+links: Capital Assets and Infrastructure Assets: the chapter, practice questions, and a simulation
 ---
 
 ## Same roads, different numbers (hook)

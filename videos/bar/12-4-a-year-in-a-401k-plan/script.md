@@ -18,7 +18,7 @@ table Koala Inc. 401(k) Plan
 - @b A loan nobody is repaying | $10,000
 ```
 
-[a] In March, somebody at Koala borrows $20,000 from their own 401(k), to buy a car. The money leaves the plan's investments, and it goes straight to the car dealer. [b] In June, somebody else quits, and stops paying back a loan of $10,000. No money moves at all. Now, which one of those makes the plan smaller? It's the one where nothing seemed to happen. [title] In this video, we'll follow Koala's 401(k) for a whole year, and build the statement that shows everything that went in and everything that went out.
+[a] In April, somebody at Koala borrows $20,000 from their own 401(k), to buy a car. The money leaves the plan's investments, and it goes straight to the car dealer. [b] In June, somebody else quits, and stops paying back a loan of $10,000. No money moves at all. Now, which one of those makes the plan smaller? It's the one where nothing seemed to happen. [title] In this video, we'll follow Koala's 401(k) for a whole year, and build the statement that shows everything that went in and everything that went out.
 
 ## Where the year starts (start)
 
@@ -95,15 +95,14 @@ table Loans in Year 2 | Amount
 countdown
 --- @done
 # Only the interest and the default do
-svg h=560
-<path data-at="done" d="M60 60H1080V500H60Z" class="gr" />
-<text data-at="done" x="100" y="124" class="ax">Inside the plan</text>
-<text data-at="done" x="290" y="300" text-anchor="middle" font-weight="500">Investments</text>
-<text data-at="done" x="880" y="300" text-anchor="middle" font-weight="500">Loans</text>
-<road y="230" from="440" to="760" data-at="a1" /><text data-at="a1" x="600" y="190" text-anchor="middle">$100,000 lent</text>
-<road y="350" from="760" to="440" data-at="a2" /><text data-at="a2" x="600" y="424" text-anchor="middle">$60,000 repaid</text>
-<road y="430" from="1500" to="1100" class="green" data-at="a3" /><text data-at="a3" x="1300" y="500" text-anchor="middle">+$5,000 interest</text>
-<road y="230" from="1100" to="1500" class="green" data-at="a4" /><text data-at="a4" x="1300" y="190" text-anchor="middle">-$10,000 default</text>
+svg h=520
+<text data-at="done" x="0" y="50" class="ax">Inside the plan</text><text data-at="done" x="1240" y="50" class="ax">Outside</text>
+<path data-at="done" d="M1140 20V500" class="gr" />
+<text data-at="done" x="0" y="285" font-weight="500">Investments</text><text data-at="done" x="760" y="285" font-weight="500">Loans</text>
+<road y="215" from="290" to="710" data-at="a1" /><text data-at="a1" x="500" y="170" text-anchor="middle">$100,000 lent</text>
+<road y="335" from="710" to="290" data-at="a2" /><text data-at="a2" x="500" y="405" text-anchor="middle">$60,000 repaid</text>
+<road y="335" from="1300" to="980" class="green" data-at="a3" /><text data-at="a3" x="1340" y="348">$5,000 of interest</text>
+<road y="215" from="980" to="1300" class="green" data-at="a4" /><text data-at="a4" x="1340" y="228">$10,000 default</text>
 ```
 
 Now the loans, and this part's yours. During the year, [q1] people borrowed $100,000 from their accounts. [q2] They paid back $60,000 of principal, [q3] and $5,000 of interest. [q4] And one loan of $10,000 went into default. Which of those change the plan's net assets? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] When somebody borrows, the plan has fewer investments, and a bigger note receivable. It's the same total. [a2] When they pay back principal, it goes the other way. Same total. [a3] The interest is new money, so it's an addition, on a line of its own. [a4] And the default? Before, somebody owed the plan $10,000. Now nobody does. The plan treats it as if it had paid that person a benefit. So it's a deduction.
@@ -125,7 +124,7 @@ That gives us the other half. [b1] The plan paid $480,000 to people who left or 
 ## The whole statement (whole)
 
 ```screen
-# The plan grew by $955,000
+# First, everything that was new
 statement Koala Inc. 401(k) Plan ;; Changes in net assets available for benefits | Year 2
 - @w1 Interest and dividends | $120,000
 - @w1 Net appreciation in fair value | 400,000
@@ -133,7 +132,11 @@ statement Koala Inc. 401(k) Plan ;; Changes in net assets available for benefits
 - @w3 Employer contributions | 300,000
 - @w3 Participant contributions | 600,000
 - @w3 Rollovers | 50,000
-- (total) @w4 Total additions | 1,475,000
+- (total) @w4 Total additions | $1,475,000
+--- @w5
+# The plan grew by $955,000
+statement Koala Inc. 401(k) Plan ;; Changes in net assets available for benefits | Year 2
+- Total additions | $1,475,000
 - @w5 Benefits paid | (490,000)
 - @w5 Administrative expenses | (30,000)
 - (total) @w6 Net increase | 955,000

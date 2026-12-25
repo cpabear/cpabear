@@ -13,13 +13,13 @@ question: MCQ-BAR-00457
 [left 46]
 image fridge 4:3 ;; A shopper at an open supermarket fridge, reaching past a well-known package for the cheaper one next to it
 [right]
-table Kraft Heinz, February 2019 | Loss
+table Kraft Heinz, end of 2018 | Loss
 - @g Goodwill | $7.1 billion
 - @i Intangible assets | $8.3 billion
 - (total) @t Impairment losses | $15.4 billion
 ```
 
-In February 2019, Kraft Heinz told its investors that some of what it owned was worth less than its books said. [g] It wrote down goodwill by $7.1 billion, mostly in two parts of the business. [i] And it wrote down intangible assets by $8.3 billion, mostly the Kraft and Oscar Mayer trademarks. [t] That's $15.4 billion of losses in one quarter. So here's a question. When a brand and the goodwill around it both need a test, does it matter which one goes first? It does. [title] In this video, we'll test a trade name, and then the goodwill, and you'll see how the wrong order makes the loss too big.
+In February 2019, Kraft Heinz told its investors that some of what it owned was worth less than its books said. [g] It wrote down goodwill by $7.1 billion, mostly in two parts of the business. [i] And it wrote down intangible assets by $8.3 billion, mostly the Kraft and Oscar Mayer trademarks. [t] That's $15.4 billion of losses in one quarter, as it first reported them. So here's a question. When a brand and the goodwill around it both need a test, does it matter which one goes first? It does. [title] In this video, we'll test a trade name, and then the goodwill, and you'll see how the wrong order makes the loss too big.
 
 ## A business on the books (unit)
 
