@@ -1,0 +1,777 @@
+1
+00:00:00,600 --> 00:00:05,160
+Kirkwhistle makes toys, and this
+is its bank reconciliation.
+
+2
+00:00:05,160 --> 00:00:07,880
+The balance per bank agrees with the bank.
+
+3
+00:00:07,880 --> 00:00:11,640
+Add the deposits in transit,
+take off the outstanding checks,
+
+4
+00:00:11,640 --> 00:00:15,000
+and you get the balance in
+the books, to the dollar.
+
+5
+00:00:15,000 --> 00:00:17,400
+The arithmetic is perfect.
+
+6
+00:00:17,400 --> 00:00:20,280
+And Kirkwhistle did not
+have that much cash.
+
+7
+00:00:20,440 --> 00:00:24,621
+In this simulation, you'll find out
+which lines are wrong, fix them,
+
+8
+00:00:24,621 --> 00:00:27,384
+and work out how much was really there.
+
+9
+00:00:28,084 --> 00:00:30,637
+Here it is, in our practice exam view.
+
+10
+00:00:30,637 --> 00:00:32,797
+The link is below the video.
+
+11
+00:00:32,797 --> 00:00:36,436
+There are four exhibits: the
+client's reconciliation,
+
+12
+00:00:36,436 --> 00:00:41,289
+a cutoff bank statement, a schedule
+of transfers between bank accounts,
+
+13
+00:00:41,289 --> 00:00:43,037
+and a page of notes.
+
+14
+00:00:43,197 --> 00:00:47,525
+The cutoff statement is the bank's own
+list of what happened in the first
+
+15
+00:00:47,525 --> 00:00:49,037
+12 days of January.
+
+16
+00:00:49,197 --> 00:00:53,437
+Part 1 asks what the evidence
+shows about six items.
+
+17
+00:00:53,437 --> 00:00:58,204
+After that come the transfers,
+three entries, and one last number.
+
+18
+00:00:58,904 --> 00:01:03,384
+Before you answer anything,
+ask who made each exhibit.
+
+19
+00:01:03,544 --> 00:01:06,104
+The bookkeeper made the reconciliation.
+
+20
+00:01:06,104 --> 00:01:09,704
+The bank made the cutoff statement,
+and sent it straight to us.
+
+21
+00:01:09,704 --> 00:01:12,085
+So nobody at Kirkwhistle could change it,
+
+22
+00:01:12,085 --> 00:01:14,584
+and that's why it's the one to trust.
+
+23
+00:01:15,144 --> 00:01:19,384
+Then check the two against each
+other, in both directions.
+
+24
+00:01:19,384 --> 00:01:23,464
+Take each item on the client's
+list, and look for it at the bank.
+
+25
+00:01:23,464 --> 00:01:27,864
+Then take each item at the bank, and
+look for it on the client's list.
+
+26
+00:01:27,864 --> 00:01:30,172
+Most people only do the first half.
+
+27
+00:01:30,872 --> 00:01:32,779
+Try it yourself first.
+
+28
+00:01:32,779 --> 00:01:35,179
+Open the simulation from the link below.
+
+29
+00:01:35,179 --> 00:01:37,259
+Give it about 18 minutes,
+
+30
+00:01:37,259 --> 00:01:41,419
+and finish all four parts
+before you look at the answers.
+
+31
+00:01:41,419 --> 00:01:44,359
+Stop the video here, and
+come back when you're done.
+
+32
+00:01:53,059 --> 00:01:55,900
+Part 1 begins with two deposits.
+
+33
+00:01:55,900 --> 00:01:58,975
+The bookkeeper recorded
+both on December 31,
+
+34
+00:01:58,975 --> 00:02:02,380
+and called both of them
+deposits in transit.
+
+35
+00:02:02,620 --> 00:02:04,220
+Take deposit A.
+
+36
+00:02:04,220 --> 00:02:08,180
+The mailroom has those checks
+on its list for December 31,
+
+37
+00:02:08,180 --> 00:02:11,180
+and the bank had the money on January 2.
+
+38
+00:02:11,180 --> 00:02:15,100
+That's a normal deposit in transit,
+so there's nothing to correct.
+
+39
+00:02:15,660 --> 00:02:19,980
+Now deposit B, for $22,400.
+
+40
+00:02:19,980 --> 00:02:23,100
+The bank didn't get it until January 9.
+
+41
+00:02:23,100 --> 00:02:26,060
+That's slow, so look at the notes.
+
+42
+00:02:26,060 --> 00:02:29,260
+The customer's check is dated January 6.
+
+43
+00:02:29,260 --> 00:02:32,300
+It got to Kirkwhistle on January 8.
+
+44
+00:02:32,300 --> 00:02:35,020
+So how did it get into December?
+
+45
+00:02:35,020 --> 00:02:36,540
+Somebody put it there.
+
+46
+00:02:36,540 --> 00:02:40,620
+On December 31, that customer
+still owed the money.
+
+47
+00:02:40,620 --> 00:02:45,031
+So cash is overstated, and accounts
+receivable is understated.
+
+48
+00:02:45,731 --> 00:02:47,702
+Next, the checks.
+
+49
+00:02:47,702 --> 00:02:50,902
+Here's the client's list
+of outstanding checks.
+
+50
+00:02:50,902 --> 00:02:55,542
+And here are the checks dated in
+December that the bank paid in January.
+
+51
+00:02:55,542 --> 00:02:57,782
+Go from left to right first.
+
+52
+00:02:57,782 --> 00:03:01,233
+Checks 5098 and 5105
+were dated in December,
+
+53
+00:03:01,233 --> 00:03:06,262
+and they cleared a few days into
+January, for the right amounts.
+
+54
+00:03:06,262 --> 00:03:07,222
+They're fine.
+
+55
+00:03:07,382 --> 00:03:13,862
+But the four checks from 5110 to
+5113 hadn't cleared by January 12,
+
+56
+00:03:13,862 --> 00:03:16,862
+and neither had check 4987.
+
+57
+00:03:16,862 --> 00:03:18,102
+Hold on to those.
+
+58
+00:03:18,342 --> 00:03:20,262
+Now go back the other way.
+
+59
+00:03:20,262 --> 00:03:23,976
+The bank paid check
+5102, dated December 27,
+
+60
+00:03:23,976 --> 00:03:27,062
+and it isn't on the client's list.
+
+61
+00:03:27,062 --> 00:03:31,542
+Neither is check 5116, and
+we'll need that one in part 2.
+
+62
+00:03:31,702 --> 00:03:35,584
+If you only checked the client's
+list, you'd never see those two.
+
+63
+00:03:36,284 --> 00:03:39,082
+So what happened to those four checks?
+
+64
+00:03:39,082 --> 00:03:40,602
+The notes tell you.
+
+65
+00:03:40,602 --> 00:03:43,668
+They were written and
+recorded on December 30,
+
+66
+00:03:43,668 --> 00:03:46,842
+and then the treasurer
+locked them in a safe.
+
+67
+00:03:46,842 --> 00:03:49,562
+The vendors got them three weeks later.
+
+68
+00:03:49,562 --> 00:03:51,002
+Is that a payment?
+
+69
+00:03:51,162 --> 00:03:52,042
+No.
+
+70
+00:03:52,042 --> 00:03:55,630
+On December 31, Kirkwhistle
+still had the cash,
+
+71
+00:03:55,630 --> 00:03:57,842
+and it still owed the bills.
+
+72
+00:03:57,842 --> 00:04:01,882
+So cash is understated, and
+so is accounts payable.
+
+73
+00:04:02,042 --> 00:04:04,122
+Why would anyone do that?
+
+74
+00:04:04,122 --> 00:04:07,082
+The notes say that it
+was to conserve cash.
+
+75
+00:04:07,082 --> 00:04:10,661
+But when a company pays
+down its payables on paper,
+
+76
+00:04:10,661 --> 00:04:15,002
+its current ratio can look
+better, too, so an auditor asks.
+
+77
+00:04:15,002 --> 00:04:18,362
+And check 4987 is from June.
+
+78
+00:04:18,362 --> 00:04:20,783
+Nobody knows why it hasn't been cashed,
+
+79
+00:04:20,783 --> 00:04:23,242
+and nothing in the exhibits tells you.
+
+80
+00:04:23,242 --> 00:04:24,602
+So don't guess.
+
+81
+00:04:24,602 --> 00:04:27,489
+The answer is that it's not explained yet.
+
+82
+00:04:28,189 --> 00:04:29,857
+Now the big one.
+
+83
+00:04:30,017 --> 00:04:35,753
+Check 5102, for $9,640,
+was recorded in December,
+
+84
+00:04:35,753 --> 00:04:38,817
+and it cleared in January.
+
+85
+00:04:38,817 --> 00:04:43,777
+So on December 31 it was outstanding,
+and it belongs on the list.
+
+86
+00:04:43,777 --> 00:04:45,457
+Let's put it back.
+
+87
+00:04:45,457 --> 00:04:48,257
+Same bank balance, same deposits.
+
+88
+00:04:48,257 --> 00:04:53,857
+But the outstanding
+checks go up, by $9,640.
+
+89
+00:04:53,857 --> 00:04:59,777
+And now the bank side
+isn't $196,585 anymore.
+
+90
+00:04:59,777 --> 00:05:04,337
+It's $186,945.
+
+91
+00:05:04,337 --> 00:05:08,097
+The books haven't moved,
+so the two don't agree.
+
+92
+00:05:08,097 --> 00:05:10,577
+Do you see what the
+missing check was doing?
+
+93
+00:05:10,577 --> 00:05:12,977
+It was covering a hole.
+
+94
+00:05:12,977 --> 00:05:15,697
+That's a classic way to hide a shortage.
+
+95
+00:05:15,697 --> 00:05:17,697
+And look at who had the chance.
+
+96
+00:05:17,697 --> 00:05:21,557
+The bookkeeper opens the bank
+statements, records the cash,
+
+97
+00:05:21,557 --> 00:05:25,137
+and prepares the reconciliation,
+and nobody reviews it.
+
+98
+00:05:25,137 --> 00:05:28,257
+We don't know yet that
+anybody stole anything.
+
+99
+00:05:28,257 --> 00:05:31,317
+But this is the item you
+go and ask about first.
+
+100
+00:05:32,017 --> 00:05:36,378
+Part 2 is about cash moving between
+Kirkwhistle's own accounts.
+
+101
+00:05:36,378 --> 00:05:38,858
+Moving it shouldn't change the total.
+
+102
+00:05:38,858 --> 00:05:41,045
+So there's just one question.
+
+103
+00:05:41,045 --> 00:05:45,898
+In the books, did it go out and come
+in on the same side of year-end?
+
+104
+00:05:45,898 --> 00:05:50,245
+Transfer 1 went out in December,
+and came in in December.
+
+105
+00:05:50,245 --> 00:05:53,658
+So total cash is right,
+and you enter zero.
+
+106
+00:05:53,658 --> 00:05:59,578
+Transfer 2 went out on December 31,
+and didn't come in until January 2.
+
+107
+00:05:59,578 --> 00:06:02,538
+So at year-end, it's in neither account.
+
+108
+00:06:02,538 --> 00:06:04,591
+That's a cutoff mistake.
+
+109
+00:06:04,591 --> 00:06:08,618
+Cash is understated, and
+you enter minus 8,000.
+
+110
+00:06:08,618 --> 00:06:10,938
+Transfer 3 is the trap.
+
+111
+00:06:10,938 --> 00:06:13,765
+The bank handled both sides in January.
+
+112
+00:06:13,765 --> 00:06:15,871
+But this question is about the books,
+
+113
+00:06:15,871 --> 00:06:19,978
+and the books have it going out
+and coming in on December 30.
+
+114
+00:06:19,978 --> 00:06:21,578
+So it's zero.
+
+115
+00:06:21,578 --> 00:06:23,418
+And then transfer 4.
+
+116
+00:06:23,418 --> 00:06:28,538
+It came in on December 31, and it
+didn't go out until January 3.
+
+117
+00:06:28,538 --> 00:06:33,071
+So on December 31, the same
+cash is in two accounts.
+
+118
+00:06:33,071 --> 00:06:36,538
+Cash is overstated by $15,000.
+
+119
+00:06:36,538 --> 00:06:39,483
+In before out is the pattern of kiting.
+
+120
+00:06:40,183 --> 00:06:42,343
+Part 3 asks for the entries.
+
+121
+00:06:42,343 --> 00:06:46,023
+The first two just undo what December did.
+
+122
+00:06:46,023 --> 00:06:53,383
+For deposit B, debit accounts receivable,
+and credit cash, for $22,400.
+
+123
+00:06:53,383 --> 00:06:56,023
+For the checks in the safe, debit cash,
+
+124
+00:06:56,023 --> 00:07:00,903
+and credit accounts payable, for $38,700.
+
+125
+00:07:00,903 --> 00:07:05,943
+Transfer 4 is harder, and it helps
+to ask which account is wrong.
+
+126
+00:07:05,943 --> 00:07:10,503
+The payroll account got the cash
+on December 31, so it's right.
+
+127
+00:07:10,503 --> 00:07:11,743
+Leave it alone.
+
+128
+00:07:11,743 --> 00:07:15,361
+The operating account wrote
+the check that same day,
+
+129
+00:07:15,361 --> 00:07:18,223
+and didn't record it, so it's too high.
+
+130
+00:07:18,223 --> 00:07:21,663
+And what did the bookkeeper
+credit when the cash came in?
+
+131
+00:07:21,663 --> 00:07:22,943
+Other income.
+
+132
+00:07:22,943 --> 00:07:26,423
+But you don't earn anything
+by moving your own money.
+
+133
+00:07:26,423 --> 00:07:31,894
+So debit other income, and credit
+operating cash, for $15,000.
+
+134
+00:07:32,594 --> 00:07:35,303
+Part 4 asks for one number.
+
+135
+00:07:35,463 --> 00:07:38,903
+How much cash did the
+operating account really have?
+
+136
+00:07:39,063 --> 00:07:40,903
+You need the checks first.
+
+137
+00:07:40,903 --> 00:07:44,263
+Which ones were really out on December 31?
+
+138
+00:07:44,263 --> 00:07:47,623
+The old one from June,
+since nobody has cashed it.
+
+139
+00:07:47,623 --> 00:07:49,543
+The two that cleared normally.
+
+140
+00:07:49,543 --> 00:07:51,303
+The one that was left off.
+
+141
+00:07:51,303 --> 00:07:56,823
+And check 5116, because that's
+the check behind transfer 4.
+
+142
+00:07:56,823 --> 00:08:01,223
+It was written on December 31,
+and the bank paid it in January.
+
+143
+00:08:01,223 --> 00:08:06,143
+Together, that's $44,665.
+
+144
+00:08:06,263 --> 00:08:08,023
+Notice what isn't here.
+
+145
+00:08:08,023 --> 00:08:12,663
+The checks in the safe weren't
+outstanding, because nobody had sent them.
+
+146
+00:08:12,663 --> 00:08:14,343
+Now begin with the bank.
+
+147
+00:08:14,343 --> 00:08:19,063
+It says $214,560.
+
+148
+00:08:19,063 --> 00:08:22,503
+Add deposit A, and only deposit A.
+
+149
+00:08:22,503 --> 00:08:24,423
+Take off the five checks.
+
+150
+00:08:24,423 --> 00:08:29,194
+And you get $188,245.
+
+151
+00:08:29,894 --> 00:08:34,037
+We're done with the simulation,
+but let's do one more thing.
+
+152
+00:08:34,037 --> 00:08:37,077
+Take the books, and
+post our three entries.
+
+153
+00:08:37,077 --> 00:08:41,917
+You get $197,885.
+
+154
+00:08:41,917 --> 00:08:48,277
+And we just found that
+only $188,245 was there.
+
+155
+00:08:48,277 --> 00:08:52,357
+The difference is $9,640.
+
+156
+00:08:52,357 --> 00:08:54,277
+Have you seen that number before?
+
+157
+00:08:54,277 --> 00:08:56,837
+It's check 5102.
+
+158
+00:08:56,837 --> 00:09:00,117
+That's the one gap that
+our entries don't close.
+
+159
+00:09:00,117 --> 00:09:03,637
+And that's why part 3 didn't
+ask you for an entry.
+
+160
+00:09:03,637 --> 00:09:06,844
+You can't write one until you
+know where the cash went.
+
+161
+00:09:07,544 --> 00:09:09,304
+So here's what to take with you.
+
+162
+00:09:09,304 --> 00:09:14,504
+Ask who made each paper, and trust
+the one that the bank sent you.
+
+163
+00:09:14,504 --> 00:09:16,251
+Match in both directions,
+
+164
+00:09:16,251 --> 00:09:19,624
+because only the second
+one finds what's missing.
+
+165
+00:09:19,624 --> 00:09:23,503
+For deposits and checks, ask
+when the cash really moved,
+
+166
+00:09:23,503 --> 00:09:25,584
+not when somebody recorded it.
+
+167
+00:09:25,584 --> 00:09:28,864
+And for transfers, look at
+the dates in the books.
+
+168
+00:09:28,864 --> 00:09:32,499
+If it came in before it
+went out, think of kiting.
+
+169
+00:09:33,199 --> 00:09:36,719
+Everything added up,
+and it was still wrong.
+
+170
+00:09:36,959 --> 00:09:39,726
+This simulation is free on cpabear.com,
+
+171
+00:09:39,726 --> 00:09:43,119
+along with more like it
+and the full chapter.
+
+172
+00:09:43,119 --> 00:09:45,855
+Next, we go from cash to investments,
+
+173
+00:09:45,855 --> 00:09:49,279
+and we'll test a price that nobody quotes.
+
+174
+00:09:49,279 --> 00:09:50,363
+See you there.

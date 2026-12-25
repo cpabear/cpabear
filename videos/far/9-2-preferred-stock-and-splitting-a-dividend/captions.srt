@@ -1,0 +1,613 @@
+1
+00:00:00,600 --> 00:00:01,501
+Kodiak Corp.
+
+2
+00:00:01,501 --> 00:00:05,768
+pays no dividends in Year
+1, and none in Year 2.
+
+3
+00:00:05,928 --> 00:00:12,568
+Then in Year 3, business is
+good, and it declares $150,000.
+
+4
+00:00:12,568 --> 00:00:16,568
+Kodiak has 150,000 shares of common stock,
+
+5
+00:00:16,568 --> 00:00:19,608
+and only 10,000 shares of preferred.
+
+6
+00:00:19,608 --> 00:00:23,288
+So how much of that money goes
+to the common stockholders?
+
+7
+00:00:23,288 --> 00:00:25,168
+$30,000.
+
+8
+00:00:25,168 --> 00:00:27,848
+The preferred stockholders take the rest.
+
+9
+00:00:27,848 --> 00:00:32,171
+In this video, you'll see how to
+split any dividend between the two,
+
+10
+00:00:32,171 --> 00:00:36,142
+and which one word in the
+question can change the answer.
+
+11
+00:00:36,842 --> 00:00:38,709
+Preferred stock is a trade.
+
+12
+00:00:38,709 --> 00:00:41,909
+The people who own it are first in line.
+
+13
+00:00:41,909 --> 00:00:44,709
+They get their dividend
+before common does.
+
+14
+00:00:44,709 --> 00:00:48,789
+If the company is ever liquidated,
+they get paid first there, too.
+
+15
+00:00:48,789 --> 00:00:51,989
+In return, they usually
+give up their vote.
+
+16
+00:00:51,989 --> 00:00:54,869
+The common stockholders
+get whatever is left.
+
+17
+00:00:54,869 --> 00:00:58,149
+That could be a lot, or
+it could be nothing.
+
+18
+00:00:58,149 --> 00:01:00,149
+But they're the ones who vote.
+
+19
+00:01:00,709 --> 00:01:03,589
+So how much is the preferred dividend?
+
+20
+00:01:03,589 --> 00:01:05,869
+It's a percentage of par.
+
+21
+00:01:05,869 --> 00:01:12,469
+Kodiak has 10,000 preferred shares,
+with a par of $50, and they pay 8%.
+
+22
+00:01:12,469 --> 00:01:15,509
+That's $40,000 a year.
+
+23
+00:01:15,509 --> 00:01:18,754
+Investors may have paid more
+than $50 for those shares,
+
+24
+00:01:18,754 --> 00:01:20,069
+and it doesn't matter.
+
+25
+00:01:20,069 --> 00:01:22,442
+The rate always goes with par.
+
+26
+00:01:23,142 --> 00:01:27,816
+A company doesn't owe anyone a
+dividend until its board declares one.
+
+27
+00:01:27,816 --> 00:01:32,216
+And in Year 1 and Year 2,
+Kodiak's board didn't.
+
+28
+00:01:32,216 --> 00:01:36,696
+So what happens to the $40,000
+for each of those years?
+
+29
+00:01:36,696 --> 00:01:39,016
+That depends on one word.
+
+30
+00:01:39,016 --> 00:01:43,549
+If the preferred stock is cumulative,
+the skipped dividends add up.
+
+31
+00:01:43,549 --> 00:01:46,056
+They're called dividends in arrears.
+
+32
+00:01:46,056 --> 00:01:49,983
+By Year 3, that's $120,000 that has to be
+
+33
+00:01:49,983 --> 00:01:53,123
+paid before common gets anything.
+
+34
+00:01:53,123 --> 00:01:57,416
+If it's noncumulative, a skipped
+dividend is gone for good.
+
+35
+00:01:57,416 --> 00:02:00,536
+Only this year's $40,000 counts.
+
+36
+00:02:00,536 --> 00:02:02,643
+Here's a favorite on the exam.
+
+37
+00:02:02,643 --> 00:02:08,096
+At the end of Year 2, how much is
+Kodiak's liability for those arrears?
+
+38
+00:02:08,096 --> 00:02:08,696
+Zero.
+
+39
+00:02:08,696 --> 00:02:12,456
+They aren't a liability, because
+the board hasn't declared them.
+
+40
+00:02:12,456 --> 00:02:16,129
+Kodiak tells its investors about
+them in the notes instead.
+
+41
+00:02:16,829 --> 00:02:19,755
+Kodiak's preferred stock is cumulative.
+
+42
+00:02:19,996 --> 00:02:24,236
+So now we have three buckets,
+and we fill them in order.
+
+43
+00:02:24,396 --> 00:02:27,355
+Pour in the $150,000.
+
+44
+00:02:27,355 --> 00:02:29,195
+The arrears go first.
+
+45
+00:02:29,195 --> 00:02:35,316
+That's two years, at $40,000
+each, so they take $80,000.
+
+46
+00:02:35,316 --> 00:02:38,373
+That leaves $70,000, and this year's
+
+47
+00:02:38,373 --> 00:02:41,836
+preferred dividend takes $40,000 of it.
+
+48
+00:02:41,836 --> 00:02:45,035
+Only then does anything
+reach the common stock.
+
+49
+00:02:45,035 --> 00:02:47,996
+It gets the last $30,000.
+
+50
+00:02:47,996 --> 00:02:52,448
+If the stock were noncumulative,
+there wouldn't be a first bucket.
+
+51
+00:02:52,448 --> 00:02:56,007
+Preferred would get its
+$40,000 for this year,
+
+52
+00:02:56,007 --> 00:02:59,275
+and common would get the other $110,000.
+
+53
+00:02:59,275 --> 00:03:01,195
+Now try a smaller number.
+
+54
+00:03:01,195 --> 00:03:04,795
+Say that the board declares only $100,000.
+
+55
+00:03:04,795 --> 00:03:08,156
+The arrears still take their $80,000.
+
+56
+00:03:08,156 --> 00:03:12,341
+That leaves $20,000 for this
+year's preferred dividend,
+
+57
+00:03:12,341 --> 00:03:14,075
+and it isn't enough.
+
+58
+00:03:14,075 --> 00:03:16,556
+So common gets nothing at all.
+
+59
+00:03:16,556 --> 00:03:20,953
+And the $20,000 that preferred
+didn't get goes into arrears,
+
+60
+00:03:20,953 --> 00:03:23,443
+so next year, it comes first.
+
+61
+00:03:24,143 --> 00:03:28,796
+Usually, preferred gets its set
+dividend, and that's the end of it.
+
+62
+00:03:28,796 --> 00:03:31,676
+But some preferred stock is participating.
+
+63
+00:03:31,676 --> 00:03:36,196
+It gets its own dividend, and
+then it comes back for more.
+
+64
+00:03:36,196 --> 00:03:41,796
+Say that Kodiak's stock is fully
+participating, there are no arrears,
+
+65
+00:03:41,796 --> 00:03:44,596
+and the board declares $240,000.
+
+66
+00:03:44,596 --> 00:03:48,196
+Preferred goes first,
+as always, with its 8%.
+
+67
+00:03:48,196 --> 00:03:52,636
+Then common gets the same
+rate, 8%, on its own par.
+
+68
+00:03:52,636 --> 00:04:01,530
+Kodiak's 150,000 common shares have
+a par of $10, or $1,500,000 in all,
+
+69
+00:04:01,530 --> 00:04:03,956
+so that's $120,000.
+
+70
+00:04:03,956 --> 00:04:08,836
+There's still $80,000 left,
+and the two classes share it.
+
+71
+00:04:08,836 --> 00:04:09,556
+How?
+
+72
+00:04:09,556 --> 00:04:13,636
+By total par, and not by
+the number of shares.
+
+73
+00:04:13,636 --> 00:04:18,516
+Preferred has $500,000 of
+the par, which is 25%.
+
+74
+00:04:18,516 --> 00:04:21,236
+Common has the other 75%.
+
+75
+00:04:21,236 --> 00:04:24,596
+So start with each one's own 8%.
+
+76
+00:04:24,596 --> 00:04:31,156
+Then add their shares of the $80,000,
+which are $20,000 and $60,000.
+
+77
+00:04:31,156 --> 00:04:36,836
+Preferred ends up with $60,000,
+and common with $180,000.
+
+78
+00:04:36,836 --> 00:04:38,596
+Here's a quick way to check it.
+
+79
+00:04:38,596 --> 00:04:40,362
+When there are no arrears,
+
+80
+00:04:40,362 --> 00:04:44,285
+each of them should end up with
+the same percentage of par,
+
+81
+00:04:44,285 --> 00:04:45,476
+and they do: 12%.
+
+82
+00:04:45,476 --> 00:04:49,993
+If the stock doesn't participate,
+and most preferred stock doesn't,
+
+83
+00:04:49,993 --> 00:04:54,378
+preferred stops at $40,000, and
+common gets everything else.
+
+84
+00:04:55,078 --> 00:04:57,207
+There's one more thing to check,
+
+85
+00:04:57,207 --> 00:05:00,641
+and that's whether preferred
+stock is equity at all.
+
+86
+00:05:00,641 --> 00:05:03,679
+Some of it has to be
+redeemed, on a set date,
+
+87
+00:05:03,679 --> 00:05:06,401
+or on some event that's certain to come.
+
+88
+00:05:06,401 --> 00:05:10,204
+The company can't get out of
+paying, so it's a liability,
+
+89
+00:05:10,204 --> 00:05:12,801
+and the dividends are interest expense.
+
+90
+00:05:12,801 --> 00:05:15,281
+But what if it's up to the holder?
+
+91
+00:05:15,281 --> 00:05:19,081
+The holder can ask for cash,
+but might never do it.
+
+92
+00:05:19,081 --> 00:05:20,881
+Then it's still equity.
+
+93
+00:05:20,881 --> 00:05:24,313
+For a public company, though,
+it goes in a spot of its own,
+
+94
+00:05:24,313 --> 00:05:27,041
+between the liabilities
+and the rest of equity.
+
+95
+00:05:27,041 --> 00:05:29,441
+That's called temporary equity.
+
+96
+00:05:29,441 --> 00:05:31,961
+Anything else is plain equity.
+
+97
+00:05:31,961 --> 00:05:35,921
+If it's callable, only the company
+can decide to buy it back.
+
+98
+00:05:35,921 --> 00:05:39,041
+If it's convertible, it can
+turn into common stock.
+
+99
+00:05:39,041 --> 00:05:42,588
+When it does, move its carrying
+amount over to common,
+
+100
+00:05:42,588 --> 00:05:44,343
+with no gain or loss.
+
+101
+00:05:45,043 --> 00:05:47,030
+Here's how to split any dividend.
+
+102
+00:05:47,030 --> 00:05:49,190
+Start with the arrears.
+
+103
+00:05:49,190 --> 00:05:53,750
+If the stock is cumulative, that's
+every year the company skipped.
+
+104
+00:05:53,750 --> 00:05:57,620
+Next is this year's preferred
+dividend, the rate times par,
+
+105
+00:05:57,620 --> 00:05:59,910
+and both kinds get that one.
+
+106
+00:06:00,070 --> 00:06:02,470
+Common stock gets whatever is left.
+
+107
+00:06:02,470 --> 00:06:06,351
+If the preferred stock participates,
+give common the same rate,
+
+108
+00:06:06,351 --> 00:06:08,630
+and share the rest by total par.
+
+109
+00:06:08,630 --> 00:06:12,710
+And until the board declares a
+dividend, there's no liability.
+
+110
+00:06:12,710 --> 00:06:14,885
+Arrears are only a note.
+
+111
+00:06:15,585 --> 00:06:17,658
+Now you try one from the book.
+
+112
+00:06:17,658 --> 00:06:21,696
+This time, Polar Co. has two
+kinds of preferred stock,
+
+113
+00:06:21,696 --> 00:06:24,218
+and one of them is cumulative.
+
+114
+00:06:24,218 --> 00:06:26,218
+Watch how you treat each one.
+
+115
+00:06:26,218 --> 00:06:28,522
+Stop the video here, and work it out.
+
+116
+00:06:37,222 --> 00:06:39,683
+Take the cumulative stock first.
+
+117
+00:06:39,683 --> 00:06:47,043
+5,000 shares, times $100 of par,
+times 6%, is $30,000 a year.
+
+118
+00:06:47,043 --> 00:06:51,283
+It missed two years, so
+that's $60,000 of arrears,
+
+119
+00:06:51,283 --> 00:06:54,483
+and another $30,000 for Year 3.
+
+120
+00:06:54,483 --> 00:06:57,163
+That's $90,000.
+
+121
+00:06:57,283 --> 00:06:59,443
+Now the noncumulative stock.
+
+122
+00:06:59,443 --> 00:07:06,163
+10,000 shares, times $50,
+times 5%, is $25,000 a year.
+
+123
+00:07:06,163 --> 00:07:08,403
+Its skipped dividends are gone.
+
+124
+00:07:08,403 --> 00:07:11,923
+But it still gets this year's $25,000.
+
+125
+00:07:11,923 --> 00:07:18,563
+Polar declared $200,000, so
+$85,000 is left for common.
+
+126
+00:07:18,563 --> 00:07:20,483
+Now the wrong answers.
+
+127
+00:07:20,483 --> 00:07:25,203
+$35,000 pays arrears on the
+noncumulative stock, too.
+
+128
+00:07:25,203 --> 00:07:29,683
+$110,000 gives the
+noncumulative stock nothing.
+
+129
+00:07:29,683 --> 00:07:34,163
+It loses the years that were skipped,
+but it doesn't lose this one.
+
+130
+00:07:34,163 --> 00:07:38,533
+And $145,000 leaves out the
+arrears on the cumulative stock,
+
+131
+00:07:38,533 --> 00:07:41,656
+and those come before everything else.
+
+132
+00:07:42,356 --> 00:07:44,516
+That's how you split a dividend.
+
+133
+00:07:44,516 --> 00:07:47,438
+The full chapter is free on cpabear.com,
+
+134
+00:07:47,438 --> 00:07:50,996
+along with practice
+questions and simulations.
+
+135
+00:07:50,996 --> 00:07:54,657
+In the next video, a company
+buys back its own stock,
+
+136
+00:07:54,657 --> 00:07:58,196
+and we'll see why it can
+never make a profit on it.
+
+137
+00:07:58,196 --> 00:07:59,237
+See you there.

@@ -1,0 +1,574 @@
+1
+00:00:00,600 --> 00:00:02,840
+Bear Co. has a bank loan.
+
+2
+00:00:02,840 --> 00:00:09,080
+It owes $1,200,000, and the
+loan isn't due until Year 6.
+
+3
+00:00:09,080 --> 00:00:12,440
+Bear has never been late, not even once.
+
+4
+00:00:12,440 --> 00:00:18,360
+And still, on December 31, its bank
+has the right to demand every dollar.
+
+5
+00:00:18,360 --> 00:00:20,680
+So what did Bear do wrong?
+
+6
+00:00:20,680 --> 00:00:25,480
+It broke a promise, and that promise
+had nothing to do with a payment.
+
+7
+00:00:25,800 --> 00:00:30,571
+In this video, you'll check Bear's
+promises the way the exam asks you to,
+
+8
+00:00:30,571 --> 00:00:33,473
+one ratio at a time,
+and you'll see what one
+
+9
+00:00:33,473 --> 00:00:36,387
+broken promise does to a balance sheet.
+
+10
+00:00:37,087 --> 00:00:41,646
+When a bank lends money for years,
+it can't just wait and hope.
+
+11
+00:00:41,646 --> 00:00:45,726
+So it writes conditions into
+the loan, to protect itself.
+
+12
+00:00:45,726 --> 00:00:48,126
+Those are called covenants.
+
+13
+00:00:48,126 --> 00:00:50,606
+Some of them limit what Bear can do.
+
+14
+00:00:50,606 --> 00:00:54,206
+It might not be allowed to pay
+dividends above a certain amount.
+
+15
+00:00:54,366 --> 00:00:57,366
+Others are ratios that
+Bear has to keep up,
+
+16
+00:00:57,366 --> 00:01:02,286
+such as a minimum current ratio,
+or a maximum debt-to-equity ratio.
+
+17
+00:01:02,526 --> 00:01:06,926
+If Bear breaks any of them, that's
+called a technical default.
+
+18
+00:01:06,926 --> 00:01:10,747
+It counts, even if every
+payment was made on time.
+
+19
+00:01:11,447 --> 00:01:15,896
+Every year, Bear has to show its
+bank that it kept its promises.
+
+20
+00:01:15,896 --> 00:01:17,816
+This agreement has three.
+
+21
+00:01:17,816 --> 00:01:21,096
+A current ratio of at least 1.5.
+
+22
+00:01:21,096 --> 00:01:23,976
+Debt-to-equity of no more than 2.
+
+23
+00:01:23,976 --> 00:01:27,336
+And times interest earned of at least 3.
+
+24
+00:01:27,336 --> 00:01:31,976
+That one asks how many times over
+Bear's earnings could pay its interest.
+
+25
+00:01:32,136 --> 00:01:36,496
+On the right are the numbers that
+you need: two for the current ratio,
+
+26
+00:01:36,496 --> 00:01:39,896
+two for debt-to-equity,
+and two for interest.
+
+27
+00:01:39,896 --> 00:01:44,216
+EBIT is earnings before
+interest and taxes.
+
+28
+00:01:44,216 --> 00:01:46,936
+Now check them, one line at a time.
+
+29
+00:01:46,936 --> 00:01:51,736
+Current assets, divided by
+current liabilities, is 1.8.
+
+30
+00:01:51,736 --> 00:01:56,056
+It has to be at least 1.5, so Bear passes.
+
+31
+00:01:56,056 --> 00:02:00,696
+Total liabilities, divided
+by equity, is also 1.8.
+
+32
+00:02:00,696 --> 00:02:05,976
+This limit is a maximum, so lower
+is better, and Bear passes again.
+
+33
+00:02:06,136 --> 00:02:14,056
+Then $300,000 of earnings, divided
+by $120,000 of interest, is 2.5.
+
+34
+00:02:14,056 --> 00:02:16,376
+It has to be at least 3.
+
+35
+00:02:16,376 --> 00:02:17,896
+Bear fails.
+
+36
+00:02:17,896 --> 00:02:20,376
+Two out of three isn't good enough.
+
+37
+00:02:20,376 --> 00:02:23,156
+One broken covenant is all it takes.
+
+38
+00:02:23,856 --> 00:02:29,692
+Look at that $300,000 again, because
+a question may not hand it to you.
+
+39
+00:02:29,692 --> 00:02:32,252
+It may give you net income instead.
+
+40
+00:02:32,492 --> 00:02:36,652
+Bear's net income is $135,000.
+
+41
+00:02:36,652 --> 00:02:39,932
+That's after interest, and after taxes.
+
+42
+00:02:39,932 --> 00:02:44,172
+You want earnings before both
+of them, so add them back.
+
+43
+00:02:44,172 --> 00:02:47,052
+$45,000 of income tax.
+
+44
+00:02:47,052 --> 00:02:49,932
+$120,000 of interest.
+
+45
+00:02:49,932 --> 00:02:53,212
+And you're at $300,000.
+
+46
+00:02:53,212 --> 00:02:58,143
+If you add back only one of them, or
+neither one, you get a lower ratio,
+
+47
+00:02:58,143 --> 00:03:01,313
+and you might fail a company that passed.
+
+48
+00:03:02,013 --> 00:03:03,973
+Here's a trap to watch for.
+
+49
+00:03:04,133 --> 00:03:06,764
+The agreement can define its own terms,
+
+50
+00:03:06,764 --> 00:03:10,373
+and its definition beats
+the one in your textbook.
+
+51
+00:03:10,373 --> 00:03:11,973
+Take the current ratio.
+
+52
+00:03:12,133 --> 00:03:15,813
+Bear's current assets are $900,000.
+
+53
+00:03:15,813 --> 00:03:21,027
+But say that $180,000 of that is money
+that Bear's own officers owe it,
+
+54
+00:03:21,027 --> 00:03:24,293
+and the agreement tells
+you to leave it out.
+
+55
+00:03:24,293 --> 00:03:27,973
+Now only $720,000 counts.
+
+56
+00:03:27,973 --> 00:03:33,493
+Divide by the same $500,000,
+and the ratio is 1.44.
+
+57
+00:03:33,493 --> 00:03:36,933
+That's a fail, where you
+had a pass a minute ago.
+
+58
+00:03:36,933 --> 00:03:39,093
+It works the same way for debt.
+
+59
+00:03:39,093 --> 00:03:44,133
+Say that Bear has some bonds, too,
+with a face value of $100,000.
+
+60
+00:03:44,133 --> 00:03:48,100
+If the agreement says debt is total
+liabilities on the balance sheet,
+
+61
+00:03:48,100 --> 00:03:50,533
+then use what the balance sheet shows.
+
+62
+00:03:50,533 --> 00:03:55,733
+Bonds are on there at $94,000, after
+their discount and issue costs.
+
+63
+00:03:55,733 --> 00:03:59,552
+So read the definitions
+first, and then calculate.
+
+64
+00:04:00,252 --> 00:04:04,092
+Back to our certificate, and
+the covenant that Bear broke.
+
+65
+00:04:04,092 --> 00:04:08,452
+In this agreement, that gives the
+bank the right to demand its money.
+
+66
+00:04:08,452 --> 00:04:11,132
+So the loan can't stay where it is.
+
+67
+00:04:11,292 --> 00:04:16,092
+Before, Bear had $500,000
+of current liabilities,
+
+68
+00:04:16,092 --> 00:04:19,932
+and $1,300,000 that was noncurrent.
+
+69
+00:04:19,932 --> 00:04:22,172
+The loan was in that second part.
+
+70
+00:04:22,412 --> 00:04:27,052
+Now all $1,200,000 of it is current.
+
+71
+00:04:27,212 --> 00:04:30,492
+Not just a part of it,
+but the entire loan.
+
+72
+00:04:30,732 --> 00:04:32,652
+Bear owes the same total.
+
+73
+00:04:32,652 --> 00:04:36,332
+It's just due a lot
+sooner, if the bank asks.
+
+74
+00:04:36,332 --> 00:04:38,172
+And look at the current ratio.
+
+75
+00:04:38,332 --> 00:04:45,332
+$900,000, divided by $1,700,000, is 0.53.
+
+76
+00:04:45,332 --> 00:04:48,172
+A minute ago, it was 1.8.
+
+77
+00:04:48,172 --> 00:04:52,742
+That's why this matters so much to
+anyone who reads Bear's balance sheet.
+
+78
+00:04:53,442 --> 00:04:56,530
+There are two ways to
+keep the loan noncurrent.
+
+79
+00:04:56,530 --> 00:05:01,090
+The first is a waiver, where the
+bank agrees not to demand its money.
+
+80
+00:05:01,250 --> 00:05:04,050
+But it has to pass two tests.
+
+81
+00:05:04,050 --> 00:05:06,370
+First, the date it's signed.
+
+82
+00:05:06,530 --> 00:05:09,570
+Bear issues its statements on March 31,
+
+83
+00:05:09,570 --> 00:05:12,290
+so it needs the waiver before then.
+
+84
+00:05:12,290 --> 00:05:15,650
+A waiver signed in April is too late.
+
+85
+00:05:15,890 --> 00:05:18,130
+Second, how long it lasts.
+
+86
+00:05:18,130 --> 00:05:21,970
+It has to cover more than one
+year from the balance sheet date.
+
+87
+00:05:21,970 --> 00:05:26,660
+A waiver until October 31 of
+Year 2 is only ten months,
+
+88
+00:05:26,660 --> 00:05:29,170
+so the loan is still current.
+
+89
+00:05:29,170 --> 00:05:35,170
+A waiver until June 30 of Year 3 is
+eighteen months, and that works.
+
+90
+00:05:35,170 --> 00:05:38,274
+The second way is a grace
+period in the agreement,
+
+91
+00:05:38,274 --> 00:05:40,930
+which gives Bear time to fix the problem.
+
+92
+00:05:40,930 --> 00:05:45,090
+That works only if it's probable
+that Bear will fix it in time.
+
+93
+00:05:45,090 --> 00:05:47,009
+Hoping isn't enough.
+
+94
+00:05:47,709 --> 00:05:49,297
+Here it is on one screen.
+
+95
+00:05:49,297 --> 00:05:52,497
+Read the agreement's definitions first.
+
+96
+00:05:52,497 --> 00:05:55,137
+Calculate each ratio their way.
+
+97
+00:05:55,137 --> 00:05:56,617
+Compare it with the limit,
+
+98
+00:05:56,617 --> 00:05:59,937
+and check whether that's
+a minimum or a maximum.
+
+99
+00:06:00,097 --> 00:06:03,417
+If one fails, and the bank
+can demand its money,
+
+100
+00:06:03,417 --> 00:06:05,457
+the whole loan is current.
+
+101
+00:06:05,457 --> 00:06:09,740
+Unless Bear has a waiver that's
+signed in time and lasts more than a
+
+102
+00:06:09,740 --> 00:06:14,152
+year, or a grace period in which
+it'll probably fix the problem.
+
+103
+00:06:14,852 --> 00:06:17,009
+Now you try one from the book.
+
+104
+00:06:17,009 --> 00:06:20,564
+Sloth Security wants to know
+its times interest earned,
+
+105
+00:06:20,564 --> 00:06:23,249
+which is the ratio that Bear failed.
+
+106
+00:06:23,409 --> 00:06:27,009
+You get four numbers, and
+you don't need all of them.
+
+107
+00:06:27,009 --> 00:06:29,400
+Stop the video here, and work it out.
+
+108
+00:06:38,100 --> 00:06:41,298
+You need earnings before
+interest and taxes,
+
+109
+00:06:41,298 --> 00:06:43,700
+so build it up from net income.
+
+110
+00:06:43,700 --> 00:06:46,340
+That's $210,000.
+
+111
+00:06:46,340 --> 00:06:49,860
+Add back the income tax, $70,000.
+
+112
+00:06:49,860 --> 00:06:52,980
+Add back the interest, $40,000.
+
+113
+00:06:52,980 --> 00:06:55,940
+That's $320,000.
+
+114
+00:06:55,940 --> 00:06:58,740
+Divide by the interest, and you get 8.
+
+115
+00:06:58,740 --> 00:07:03,140
+If a lender asked Sloth for at
+least 3, it would pass easily.
+
+116
+00:07:03,700 --> 00:07:05,700
+Now the wrong answers.
+
+117
+00:07:05,700 --> 00:07:09,780
+5.25 uses net income as it is.
+
+118
+00:07:09,780 --> 00:07:13,380
+7 adds back the tax, but not the interest.
+
+119
+00:07:13,380 --> 00:07:17,380
+And 8.75 adds back depreciation, too.
+
+120
+00:07:17,380 --> 00:07:21,380
+Depreciation isn't interest,
+and it isn't a tax.
+
+121
+00:07:21,380 --> 00:07:23,905
+It's a regular expense, so it stays in,
+
+122
+00:07:23,905 --> 00:07:27,208
+unless the loan agreement
+says something else.
+
+123
+00:07:27,908 --> 00:07:33,070
+That's debt covenants, and that's the
+end of the unit on long-term debt.
+
+124
+00:07:33,070 --> 00:07:35,782
+The full chapter is free on cpabear.com,
+
+125
+00:07:35,782 --> 00:07:40,213
+along with practice questions and
+a simulation with a whole credit
+
+126
+00:07:40,213 --> 00:07:41,510
+agreement to check.
+
+127
+00:07:41,510 --> 00:07:45,340
+In the next video, we'll
+move from lenders to owners,
+
+128
+00:07:45,340 --> 00:07:46,910
+and issue some stock.
+
+129
+00:07:46,910 --> 00:07:47,909
+See you there.

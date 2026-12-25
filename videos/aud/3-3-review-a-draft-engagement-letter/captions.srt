@@ -1,0 +1,824 @@
+1
+00:00:00,600 --> 00:00:03,538
+Marlowe Cabinetry makes kitchen cabinets,
+
+2
+00:00:03,538 --> 00:00:06,306
+and it needs an audit for its bank.
+
+3
+00:00:06,306 --> 00:00:10,306
+A staff accountant at your firm
+has drafted the engagement letter.
+
+4
+00:00:10,306 --> 00:00:13,106
+It promises absolute assurance.
+
+5
+00:00:13,106 --> 00:00:16,786
+It promises a clean
+opinion, no matter what.
+
+6
+00:00:16,786 --> 00:00:20,626
+And it says that you'll get paid
+when the bank renews the loan.
+
+7
+00:00:20,626 --> 00:00:22,804
+The partner is about to sign it,
+
+8
+00:00:22,804 --> 00:00:25,986
+and you're the last person
+who gets to read it.
+
+9
+00:00:25,986 --> 00:00:30,726
+In this simulation, we'll go through
+that letter one passage at a time,
+
+10
+00:00:30,726 --> 00:00:34,812
+and decide what stays, what
+changes, and what has to go.
+
+11
+00:00:35,512 --> 00:00:38,059
+Here it is, in our practice exam view.
+
+12
+00:00:38,059 --> 00:00:40,219
+The link is below the video.
+
+13
+00:00:40,219 --> 00:00:43,188
+There are two exhibits:
+the partner's notes,
+
+14
+00:00:43,188 --> 00:00:46,859
+and an email from Marlowe's
+chief financial officer.
+
+15
+00:00:46,859 --> 00:00:49,179
+The email is open on the right.
+
+16
+00:00:49,179 --> 00:00:51,682
+Under the exhibits is the draft letter,
+
+17
+00:00:51,682 --> 00:00:54,299
+and ten passages in it are underlined.
+
+18
+00:00:54,299 --> 00:00:56,699
+Click one, and its choices open.
+
+19
+00:00:56,699 --> 00:00:59,814
+You can keep the original
+text, you can delete it,
+
+20
+00:00:59,814 --> 00:01:02,619
+or you can replace it with something else.
+
+21
+00:01:02,619 --> 00:01:06,142
+And you don't know how
+many of the ten are wrong.
+
+22
+00:01:06,842 --> 00:01:08,682
+Don't start with the letter.
+
+23
+00:01:08,682 --> 00:01:12,362
+Start with the exhibits, and
+ask what each one is worth.
+
+24
+00:01:12,522 --> 00:01:14,682
+The partner's notes are facts.
+
+25
+00:01:14,682 --> 00:01:16,842
+Two of them will matter a lot.
+
+26
+00:01:16,842 --> 00:01:20,522
+Marlowe is privately held,
+so it's a nonissuer.
+
+27
+00:01:20,522 --> 00:01:24,324
+And on October 27, the partner and the CFO
+
+28
+00:01:24,324 --> 00:01:27,642
+agreed on a fixed fee of $68,000.
+
+29
+00:01:27,882 --> 00:01:29,882
+The email is different.
+
+30
+00:01:29,882 --> 00:01:34,522
+The CFO is asking for three
+things, and nobody has said yes.
+
+31
+00:01:34,522 --> 00:01:35,962
+Now look at the draft.
+
+32
+00:01:35,962 --> 00:01:38,477
+The staff accountant
+took all three requests,
+
+33
+00:01:38,477 --> 00:01:40,362
+and put them right in the letter.
+
+34
+00:01:40,362 --> 00:01:42,741
+So that's where I'd expect trouble.
+
+35
+00:01:43,441 --> 00:01:45,341
+Try it yourself first.
+
+36
+00:01:45,341 --> 00:01:47,821
+Open the simulation from the link below.
+
+37
+00:01:47,821 --> 00:01:49,661
+Give it about 18 minutes,
+
+38
+00:01:49,661 --> 00:01:54,381
+and decide on all ten passages
+before you look at the answers.
+
+39
+00:01:54,381 --> 00:01:57,520
+Stop the video here, and
+come back when you're done.
+
+40
+00:02:06,220 --> 00:02:08,380
+The first passage is the objective.
+
+41
+00:02:08,380 --> 00:02:11,260
+The draft has two things wrong with it.
+
+42
+00:02:11,260 --> 00:02:16,300
+It says absolute assurance, and
+an audit never gives you that.
+
+43
+00:02:16,300 --> 00:02:18,470
+And it says free of misstatement,
+
+44
+00:02:18,470 --> 00:02:22,700
+when an audit is only about
+misstatements that are material.
+
+45
+00:02:22,860 --> 00:02:25,500
+So look for the choice that fixes both.
+
+46
+00:02:25,500 --> 00:02:26,780
+This one does.
+
+47
+00:02:26,780 --> 00:02:31,169
+Reasonable assurance, about whether
+the statements as a whole are free
+
+48
+00:02:31,169 --> 00:02:35,260
+from material misstatement,
+whether it's from fraud or error.
+
+49
+00:02:35,260 --> 00:02:37,820
+The next one says limited assurance.
+
+50
+00:02:37,820 --> 00:02:41,340
+That's a review, and
+Marlowe asked for an audit.
+
+51
+00:02:41,340 --> 00:02:45,357
+And the last one says that you'll
+detect every error and fraud,
+
+52
+00:02:45,357 --> 00:02:47,201
+and nobody can do that.
+
+53
+00:02:47,901 --> 00:02:50,059
+Next, the standards.
+
+54
+00:02:50,059 --> 00:02:53,419
+The draft says that you'll
+follow the PCAOB's.
+
+55
+00:02:53,579 --> 00:02:56,219
+The answer is one word in the notes.
+
+56
+00:02:56,219 --> 00:02:58,539
+Marlowe is a nonissuer.
+
+57
+00:02:58,539 --> 00:03:01,979
+The PCAOB's standards are
+for public companies.
+
+58
+00:03:01,979 --> 00:03:04,779
+For a private one, you follow generally
+
+59
+00:03:04,779 --> 00:03:07,739
+accepted auditing standards, or GAAS.
+
+60
+00:03:07,739 --> 00:03:09,857
+There's a choice that names SSARS,
+
+61
+00:03:09,857 --> 00:03:12,859
+but those are for reviews
+and compilations.
+
+62
+00:03:12,859 --> 00:03:15,562
+And another names Government
+Auditing Standards,
+
+63
+00:03:15,562 --> 00:03:18,169
+but nothing in the notes calls for them.
+
+64
+00:03:18,869 --> 00:03:22,147
+Passage three says that
+you might miss something,
+
+65
+00:03:22,147 --> 00:03:24,347
+even if you do the audit properly.
+
+66
+00:03:24,507 --> 00:03:28,267
+It looks like an excuse, and
+it's tempting to fix it.
+
+67
+00:03:28,267 --> 00:03:29,307
+Don't.
+
+68
+00:03:29,307 --> 00:03:33,387
+That's the inherent limitations,
+and the letter has to say it.
+
+69
+00:03:33,627 --> 00:03:35,387
+Look at the other two choices.
+
+70
+00:03:35,627 --> 00:03:38,907
+One says that you'll
+examine every transaction.
+
+71
+00:03:38,907 --> 00:03:39,947
+You won't.
+
+72
+00:03:40,107 --> 00:03:44,107
+The other says that any material
+fraud will be detected.
+
+73
+00:03:44,107 --> 00:03:47,227
+It might not be, because
+somebody is hiding it.
+
+74
+00:03:47,467 --> 00:03:52,107
+Words like "every" and "any"
+are a good reason to slow down.
+
+75
+00:03:52,507 --> 00:03:54,667
+So you pick the original text.
+
+76
+00:03:54,667 --> 00:03:58,995
+It's a real answer, and it'll be
+right more than once in this letter.
+
+77
+00:03:59,695 --> 00:04:03,012
+The fourth passage is
+about internal control.
+
+78
+00:04:03,012 --> 00:04:07,012
+The draft promises to test it,
+and to give an opinion on it.
+
+79
+00:04:07,012 --> 00:04:08,932
+Did Marlowe ask for that?
+
+80
+00:04:08,932 --> 00:04:09,812
+No.
+
+81
+00:04:09,812 --> 00:04:13,092
+It asked for an audit of
+its financial statements.
+
+82
+00:04:13,092 --> 00:04:17,092
+In every audit, you study the controls
+that matter to the statements,
+
+83
+00:04:17,092 --> 00:04:19,332
+so that you can plan the right tests.
+
+84
+00:04:19,332 --> 00:04:23,492
+An opinion on whether the controls
+work is a different engagement.
+
+85
+00:04:23,652 --> 00:04:26,121
+One of the choices goes
+too far the other way,
+
+86
+00:04:26,121 --> 00:04:29,332
+and says that you won't look
+at the controls at all.
+
+87
+00:04:29,332 --> 00:04:33,172
+And one says that you'll design
+them, which is management's job.
+
+88
+00:04:33,332 --> 00:04:37,752
+So in our own part of the letter,
+only the third passage was right.
+
+89
+00:04:38,452 --> 00:04:40,372
+Now management's part.
+
+90
+00:04:40,372 --> 00:04:44,411
+Passage five says that management
+is responsible for the statements,
+
+91
+00:04:44,411 --> 00:04:47,012
+and for the internal control behind them.
+
+92
+00:04:47,012 --> 00:04:49,492
+That's right, so it stays.
+
+93
+00:04:49,492 --> 00:04:54,372
+But read the other choices anyway,
+because one of them is a nice trap.
+
+94
+00:04:54,372 --> 00:04:59,012
+It says that management prepares the
+statements in accordance with GAAS.
+
+95
+00:04:59,172 --> 00:05:03,172
+GAAP, with a P, is a set of
+rules for the statements.
+
+96
+00:05:03,332 --> 00:05:07,332
+GAAS, with an S, is a set
+of rules for the audit.
+
+97
+00:05:07,332 --> 00:05:10,525
+If you're reading fast, you
+won't see the difference.
+
+98
+00:05:11,225 --> 00:05:15,176
+Passage six sounds fine
+until you get to the end.
+
+99
+00:05:15,416 --> 00:05:17,936
+Management will give you
+access to the records
+
+100
+00:05:17,936 --> 00:05:20,376
+that management considers relevant.
+
+101
+00:05:20,936 --> 00:05:23,336
+So who's deciding what you see?
+
+102
+00:05:23,336 --> 00:05:25,336
+The people that you're auditing.
+
+103
+00:05:25,336 --> 00:05:27,336
+You need three things.
+
+104
+00:05:27,336 --> 00:05:31,176
+All of the relevant information
+that management knows about.
+
+105
+00:05:31,176 --> 00:05:33,336
+Anything more that you ask for.
+
+106
+00:05:33,336 --> 00:05:36,936
+And unrestricted access
+to people at the company.
+
+107
+00:05:36,936 --> 00:05:41,134
+The other choices let the CFO
+pick which employees you talk to,
+
+108
+00:05:41,134 --> 00:05:44,296
+or let the board hold
+back what's confidential.
+
+109
+00:05:44,296 --> 00:05:47,185
+Each of those would limit
+the scope of your audit.
+
+110
+00:05:47,885 --> 00:05:52,310
+Passage seven says that you'll ask
+management for written representations
+
+111
+00:05:52,310 --> 00:05:53,706
+when the audit ends.
+
+112
+00:05:53,706 --> 00:05:55,226
+That's right, too.
+
+113
+00:05:55,226 --> 00:05:58,826
+You don't ask for them only when
+you've proposed an adjustment.
+
+114
+00:05:58,826 --> 00:06:01,066
+You ask in every audit.
+
+115
+00:06:01,066 --> 00:06:04,346
+And they never take the
+place of your own tests.
+
+116
+00:06:04,346 --> 00:06:08,506
+Somebody telling you that a number is
+right isn't the same as finding out.
+
+117
+00:06:08,666 --> 00:06:13,968
+So here, two passages stay, and
+only the one about access changes.
+
+118
+00:06:14,668 --> 00:06:16,748
+Now the CFO's requests.
+
+119
+00:06:16,748 --> 00:06:18,828
+The first one is for the bank.
+
+120
+00:06:18,828 --> 00:06:22,960
+It wants a letter from you saying
+that the audit found no significant
+
+121
+00:06:22,960 --> 00:06:25,148
+deficiencies in internal control.
+
+122
+00:06:25,148 --> 00:06:26,668
+Can you write that?
+
+123
+00:06:26,668 --> 00:06:27,548
+No.
+
+124
+00:06:27,548 --> 00:06:30,588
+The audit isn't designed
+to find all of them.
+
+125
+00:06:30,588 --> 00:06:32,490
+So if you write that you found none,
+
+126
+00:06:32,490 --> 00:06:34,959
+the bank will think that
+the controls are fine,
+
+127
+00:06:34,959 --> 00:06:36,748
+and you never checked that.
+
+128
+00:06:36,908 --> 00:06:41,388
+One of the choices adds, "provided
+that none come to our attention."
+
+129
+00:06:41,548 --> 00:06:46,028
+It sounds careful, but it's still a
+letter that says there weren't any.
+
+130
+00:06:46,028 --> 00:06:48,268
+So don't try to fix this sentence.
+
+131
+00:06:48,268 --> 00:06:49,251
+Delete it.
+
+132
+00:06:49,951 --> 00:06:53,662
+The CFO's second request
+is an unmodified opinion,
+
+133
+00:06:53,662 --> 00:06:55,754
+promised before you start.
+
+134
+00:06:55,754 --> 00:06:57,994
+The bank won't take anything else.
+
+135
+00:06:57,994 --> 00:07:00,874
+But you haven't tested anything yet.
+
+136
+00:07:00,874 --> 00:07:03,594
+And under any circumstances?
+
+137
+00:07:03,594 --> 00:07:07,554
+What if you find a big mistake,
+and Marlowe won't fix it?
+
+138
+00:07:07,554 --> 00:07:11,154
+So the right choice says that
+you expect to issue a report,
+
+139
+00:07:11,154 --> 00:07:14,914
+and that circumstances may
+arise in which it's different.
+
+140
+00:07:14,914 --> 00:07:18,594
+Another choice lets management
+ask for a qualified opinion.
+
+141
+00:07:18,594 --> 00:07:21,754
+The evidence decides that, not the client.
+
+142
+00:07:21,754 --> 00:07:25,297
+And the last one says that if
+you can't give a clean opinion,
+
+143
+00:07:25,297 --> 00:07:27,434
+you'll give a review report instead.
+
+144
+00:07:27,434 --> 00:07:29,434
+We saw that in the last video.
+
+145
+00:07:29,434 --> 00:07:34,489
+Doing less work to get away from a
+bad answer is never a good reason.
+
+146
+00:07:35,189 --> 00:07:37,026
+And the third request is the fee.
+
+147
+00:07:37,026 --> 00:07:40,587
+The draft says that you'll
+get 1% of the credit line,
+
+148
+00:07:40,587 --> 00:07:42,119
+if the bank renews it.
+
+149
+00:07:42,119 --> 00:07:44,439
+Now think about what that does to you.
+
+150
+00:07:44,439 --> 00:07:47,439
+If the bank says no, you don't get paid.
+
+151
+00:07:47,439 --> 00:07:50,599
+So you'd really want those
+statements to look good.
+
+152
+00:07:50,599 --> 00:07:52,296
+That's a contingent fee,
+
+153
+00:07:52,296 --> 00:07:55,799
+and an auditor can't take
+one from an audit client.
+
+154
+00:07:55,799 --> 00:07:58,039
+Putting a cap on it doesn't help.
+
+155
+00:07:58,039 --> 00:07:59,939
+It still depends on the bank.
+
+156
+00:07:59,939 --> 00:08:03,077
+And this choice has the
+right number in it,
+
+157
+00:08:03,077 --> 00:08:06,479
+but you only get paid if
+the opinion is clean.
+
+158
+00:08:06,479 --> 00:08:08,279
+That's contingent, too.
+
+159
+00:08:08,279 --> 00:08:12,359
+So it's the fixed fee
+from the notes, $68,000,
+
+160
+00:08:12,359 --> 00:08:17,839
+with 40% when fieldwork begins, and
+60% when the report is delivered.
+
+161
+00:08:17,839 --> 00:08:20,119
+Delivered, whatever it says.
+
+162
+00:08:20,119 --> 00:08:21,527
+That's the difference.
+
+163
+00:08:22,227 --> 00:08:23,899
+So let's check it.
+
+164
+00:08:23,899 --> 00:08:28,779
+Three passages were right, and you
+leave them alone: the limitations,
+
+165
+00:08:28,779 --> 00:08:32,779
+management's responsibilities,
+and the written representations.
+
+166
+00:08:32,779 --> 00:08:38,459
+Six had to change: the objective,
+the standards, internal control,
+
+167
+00:08:38,459 --> 00:08:41,299
+access, the report, and the fee.
+
+168
+00:08:41,299 --> 00:08:45,019
+And only one gets deleted,
+the letter to the bank.
+
+169
+00:08:45,179 --> 00:08:47,491
+If you changed one of the three good ones,
+
+170
+00:08:47,491 --> 00:08:50,611
+ask yourself if there was
+really something wrong with it,
+
+171
+00:08:50,611 --> 00:08:53,377
+or if you just thought
+that there should be.
+
+172
+00:08:54,077 --> 00:08:56,599
+Here's what to take to any of these.
+
+173
+00:08:56,599 --> 00:09:00,269
+Read the notes first,
+because one word in there,
+
+174
+00:09:00,269 --> 00:09:03,719
+like "nonissuer," can
+settle a whole passage.
+
+175
+00:09:03,719 --> 00:09:07,559
+When you see an email, ask
+if anybody agreed to it.
+
+176
+00:09:07,559 --> 00:09:12,639
+Slow down when you see words
+like "every," "any," and "only."
+
+177
+00:09:12,639 --> 00:09:15,576
+And don't be afraid to
+leave something alone.
+
+178
+00:09:16,276 --> 00:09:18,996
+This letter is ready for the partner now.
+
+179
+00:09:18,996 --> 00:09:21,856
+The simulation is free on cpabear.com,
+
+180
+00:09:21,856 --> 00:09:25,396
+along with more like it
+and the full chapter.
+
+181
+00:09:25,396 --> 00:09:28,313
+In the next video, the audit is under way,
+
+182
+00:09:28,313 --> 00:09:33,076
+and we'll take a workpaper that
+nobody else could follow, and fix it.
+
+183
+00:09:33,076 --> 00:09:34,087
+See you there.

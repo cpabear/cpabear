@@ -1,0 +1,636 @@
+1
+00:00:00,600 --> 00:00:05,160
+Cub Entertainment runs a theme
+park, and it has two old rides.
+
+2
+00:00:05,160 --> 00:00:07,960
+A carousel, and a roller coaster.
+
+3
+00:00:07,960 --> 00:00:11,600
+Both are on the books at $800,000.
+
+4
+00:00:11,600 --> 00:00:14,600
+And both are worth less than that today.
+
+5
+00:00:14,600 --> 00:00:21,000
+The carousel would sell for about
+$600,000, and the coaster for $500,000.
+
+6
+00:00:21,000 --> 00:00:24,040
+So how big is the loss on each one?
+
+7
+00:00:24,040 --> 00:00:26,360
+On the carousel, zero.
+
+8
+00:00:26,360 --> 00:00:30,040
+On the coaster, $300,000.
+
+9
+00:00:30,040 --> 00:00:32,680
+Why does only one of them have a loss?
+
+10
+00:00:32,680 --> 00:00:36,833
+In this video, you'll learn the
+two-step test that decides it,
+
+11
+00:00:36,833 --> 00:00:40,397
+and why the two steps use
+two different numbers.
+
+12
+00:00:41,097 --> 00:00:44,449
+First, when do you even run this test?
+
+13
+00:00:44,449 --> 00:00:45,969
+Not every year.
+
+14
+00:00:45,969 --> 00:00:50,482
+A company tests an asset that it's
+keeping only when something tells it
+
+15
+00:00:50,482 --> 00:00:52,769
+that the cost may not come back.
+
+16
+00:00:52,769 --> 00:00:55,489
+At Cub, it was the number of riders.
+
+17
+00:00:55,489 --> 00:01:01,409
+It was slipping already, and then, in
+Year 3, it fell by more than half.
+
+18
+00:01:01,409 --> 00:01:03,729
+That's called a triggering event.
+
+19
+00:01:03,729 --> 00:01:07,329
+It could also be a big drop
+in the asset's market price.
+
+20
+00:01:07,329 --> 00:01:12,769
+It could be a bad change in how the
+asset is used, or a history of losses.
+
+21
+00:01:12,769 --> 00:01:17,969
+In a question, look for that sentence,
+because it's your signal to start.
+
+22
+00:01:17,969 --> 00:01:20,140
+No signal, no test.
+
+23
+00:01:20,840 --> 00:01:23,781
+Step one asks a simple question.
+
+24
+00:01:23,941 --> 00:01:28,341
+If Cub just keeps running the
+ride, will it get its money back?
+
+25
+00:01:28,341 --> 00:01:29,701
+Take the carousel.
+
+26
+00:01:29,701 --> 00:01:32,981
+It's on the books at $800,000.
+
+27
+00:01:32,981 --> 00:01:38,821
+Cub thinks that it'll bring in
+$170,000 a year for five more years.
+
+28
+00:01:38,821 --> 00:01:42,741
+Add that up, and it's $850,000.
+
+29
+00:01:42,901 --> 00:01:46,901
+The exam calls that the
+undiscounted future cash flows.
+
+30
+00:01:47,061 --> 00:01:51,821
+$850,000 is more than $800,000.
+
+31
+00:01:51,821 --> 00:01:56,181
+So Cub gets its money back,
+and you stop right there.
+
+32
+00:01:56,181 --> 00:02:01,781
+There's no loss, even though the
+carousel is worth only $600,000 today.
+
+33
+00:02:01,941 --> 00:02:04,821
+Cub isn't selling it,
+so that doesn't matter.
+
+34
+00:02:05,381 --> 00:02:06,741
+Now the coaster.
+
+35
+00:02:06,741 --> 00:02:09,861
+It's on the books at $800,000 too.
+
+36
+00:02:09,861 --> 00:02:15,141
+But Cub expects only $150,000
+a year, for four years.
+
+37
+00:02:15,141 --> 00:02:17,461
+That's $600,000.
+
+38
+00:02:17,461 --> 00:02:20,981
+And that doesn't cover $800,000.
+
+39
+00:02:20,981 --> 00:02:25,701
+So the coaster fails the test,
+and it goes on to step two.
+
+40
+00:02:25,701 --> 00:02:27,941
+Notice that you just add the cash up.
+
+41
+00:02:27,941 --> 00:02:30,821
+You don't take anything off for the wait.
+
+42
+00:02:30,821 --> 00:02:33,019
+That's what undiscounted means.
+
+43
+00:02:33,719 --> 00:02:34,587
+Step two.
+
+44
+00:02:34,587 --> 00:02:39,067
+The coaster has a problem,
+so how much is lost?
+
+45
+00:02:39,227 --> 00:02:42,987
+Start with what's on the books, $800,000.
+
+46
+00:02:42,987 --> 00:02:45,867
+And now, go down to fair value.
+
+47
+00:02:45,867 --> 00:02:48,187
+That's $500,000.
+
+48
+00:02:48,187 --> 00:02:51,627
+So the loss is $300,000.
+
+49
+00:02:51,627 --> 00:02:56,107
+Debit impairment loss, and
+credit accumulated depreciation.
+
+50
+00:02:56,107 --> 00:03:01,467
+The book value drops to $500,000,
+and that's the new starting point.
+
+51
+00:03:02,267 --> 00:03:05,547
+Sometimes a question gives
+you the costs to sell, too.
+
+52
+00:03:05,547 --> 00:03:06,627
+Leave them out.
+
+53
+00:03:06,627 --> 00:03:09,854
+Cub is keeping this ride,
+so it won't pay them.
+
+54
+00:03:10,554 --> 00:03:14,634
+Let's slow down here, because
+this is the heart of it.
+
+55
+00:03:14,634 --> 00:03:18,474
+There are two questions, and
+each one has its own number.
+
+56
+00:03:18,714 --> 00:03:20,234
+Is there a loss?
+
+57
+00:03:20,234 --> 00:03:23,674
+For that, use the undiscounted cash flows.
+
+58
+00:03:23,674 --> 00:03:29,514
+$600,000 doesn't cover $800,000, so yes.
+
+59
+00:03:29,514 --> 00:03:31,114
+How big is it?
+
+60
+00:03:31,114 --> 00:03:33,754
+For that, use the fair value.
+
+61
+00:03:33,754 --> 00:03:39,594
+$800,000, minus $500,000, is $300,000.
+
+62
+00:03:39,594 --> 00:03:41,194
+And here's the trap.
+
+63
+00:03:41,194 --> 00:03:44,554
+The exam will offer you $200,000.
+
+64
+00:03:44,554 --> 00:03:48,154
+That's $800,000 minus the cash flows.
+
+65
+00:03:48,154 --> 00:03:52,714
+It uses step one's number to
+answer step two's question.
+
+66
+00:03:52,714 --> 00:03:56,234
+So why isn't the ride worth $600,000?
+
+67
+00:03:56,234 --> 00:03:59,120
+Because that cash comes
+in over four years,
+
+68
+00:03:59,120 --> 00:04:02,874
+and money that you have to
+wait for is worth less today.
+
+69
+00:04:02,874 --> 00:04:06,474
+A buyer would pay only $500,000 for it.
+
+70
+00:04:06,474 --> 00:04:11,154
+Step one doesn't take that off,
+so it's the easier test to pass.
+
+71
+00:04:11,154 --> 00:04:14,576
+An asset has to be in
+real trouble to fail it.
+
+72
+00:04:15,276 --> 00:04:16,956
+What happens next year?
+
+73
+00:04:17,196 --> 00:04:22,636
+Cub keeps the ride, so it keeps
+depreciating it, but from the new number.
+
+74
+00:04:22,636 --> 00:04:29,116
+Before, it was $800,000 over
+four years, or $200,000 a year.
+
+75
+00:04:29,116 --> 00:04:35,836
+Now it's $500,000 over
+four years, so $125,000.
+
+76
+00:04:35,836 --> 00:04:38,956
+And the book value goes down from there.
+
+77
+00:04:38,956 --> 00:04:44,087
+Now say that the coaster gets
+popular again, and a year later,
+
+78
+00:04:44,087 --> 00:04:45,836
+it's worth $550,000.
+
+79
+00:04:45,836 --> 00:04:47,996
+Can Cub write it back up?
+
+80
+00:04:47,996 --> 00:04:48,636
+No.
+
+81
+00:04:48,636 --> 00:04:53,356
+When you keep the asset, U.S. GAAP
+never lets you reverse the loss.
+
+82
+00:04:53,356 --> 00:04:56,419
+If the question gives you a
+fair value from a later year,
+
+83
+00:04:56,419 --> 00:04:58,351
+it's just there to tempt you.
+
+84
+00:04:59,051 --> 00:05:02,062
+One more idea, and then you'll try one.
+
+85
+00:05:02,062 --> 00:05:04,462
+Cub also has a water park.
+
+86
+00:05:04,462 --> 00:05:06,862
+Could you test the wave pool by itself?
+
+87
+00:05:06,862 --> 00:05:08,222
+Or the slides?
+
+88
+00:05:08,462 --> 00:05:12,382
+No, because nobody buys a
+ticket just for the pool.
+
+89
+00:05:12,382 --> 00:05:14,942
+The cash comes in for the whole park.
+
+90
+00:05:14,942 --> 00:05:18,108
+So you test the whole
+park as one asset group:
+
+91
+00:05:18,108 --> 00:05:21,582
+the lowest level that has
+cash flows of its own.
+
+92
+00:05:21,582 --> 00:05:23,422
+The two steps are the same.
+
+93
+00:05:23,582 --> 00:05:25,982
+It's on the books at a million dollars.
+
+94
+00:05:25,982 --> 00:05:30,542
+The cash flows are $900,000, so it fails.
+
+95
+00:05:30,542 --> 00:05:37,422
+The fair value is $820,000,
+so the loss is $180,000.
+
+96
+00:05:37,422 --> 00:05:39,902
+Now, who takes that loss?
+
+97
+00:05:39,902 --> 00:05:41,742
+There are three rules.
+
+98
+00:05:41,742 --> 00:05:45,022
+First, the snack inventory
+takes none of it.
+
+99
+00:05:45,022 --> 00:05:47,342
+Inventory has its own rules.
+
+100
+00:05:47,342 --> 00:05:50,142
+Only the long-lived assets share the loss.
+
+101
+00:05:50,382 --> 00:05:53,502
+Second, they share it
+by their book values.
+
+102
+00:05:53,502 --> 00:05:57,142
+$600,000 and $300,000.
+
+103
+00:05:57,142 --> 00:06:01,422
+So the slides take six ninths, $120,000,
+
+104
+00:06:01,422 --> 00:06:05,102
+and the pool takes three ninths, $60,000.
+
+105
+00:06:05,342 --> 00:06:10,542
+Third, don't push an asset below
+its own fair value, if you know it.
+
+106
+00:06:10,542 --> 00:06:13,342
+We had $60,000 for the pool.
+
+107
+00:06:13,342 --> 00:06:18,142
+But say that an appraiser
+puts the pool at $270,000.
+
+108
+00:06:18,142 --> 00:06:21,342
+Then it can only lose $30,000.
+
+109
+00:06:21,342 --> 00:06:26,111
+So stop there, and move the other
+$30,000 over to the slides.
+
+110
+00:06:26,811 --> 00:06:29,028
+Here it is on one screen.
+
+111
+00:06:29,028 --> 00:06:32,788
+Wait for a triggering event,
+and then test the asset.
+
+112
+00:06:32,788 --> 00:06:34,148
+Is there a loss?
+
+113
+00:06:34,308 --> 00:06:38,228
+Compare the carrying amount with
+the undiscounted cash flows.
+
+114
+00:06:38,228 --> 00:06:42,548
+That's the exam's name for the amount
+on the books: the carrying amount.
+
+115
+00:06:42,548 --> 00:06:43,748
+How big is it?
+
+116
+00:06:43,748 --> 00:06:46,708
+Carrying amount, minus fair value.
+
+117
+00:06:46,868 --> 00:06:50,468
+Since you're keeping the asset,
+ignore the costs to sell.
+
+118
+00:06:50,468 --> 00:06:53,668
+And if it recovers later, ignore that too.
+
+119
+00:06:53,668 --> 00:06:57,695
+In a group, only the long-lived
+assets share the loss.
+
+120
+00:06:58,395 --> 00:07:00,710
+Now you try one from the book.
+
+121
+00:07:00,710 --> 00:07:05,750
+Demand falls for a product that Grizzly
+Inc. makes on one of its machines.
+
+122
+00:07:05,750 --> 00:07:08,310
+Grizzly plans to keep the machine.
+
+123
+00:07:08,310 --> 00:07:11,910
+You'll get five numbers, and
+you won't need all of them.
+
+124
+00:07:11,910 --> 00:07:14,383
+Stop the video here, and work it out.
+
+125
+00:07:23,083 --> 00:07:25,075
+Start with what's on the books.
+
+126
+00:07:25,075 --> 00:07:31,475
+The cost is $800,000, less
+$300,000 of depreciation so far,
+
+127
+00:07:31,475 --> 00:07:35,315
+so the carrying amount is $500,000.
+
+128
+00:07:35,315 --> 00:07:36,595
+Step one.
+
+129
+00:07:36,595 --> 00:07:40,995
+The undiscounted cash flows are $430,000.
+
+130
+00:07:40,995 --> 00:07:45,635
+That's less than $500,000,
+so there is a loss.
+
+131
+00:07:45,635 --> 00:07:46,835
+Step two.
+
+132
+00:07:46,835 --> 00:07:50,715
+The fair value is $360,000.
+
+133
+00:07:50,715 --> 00:07:57,955
+$500,000, minus $360,000, is $140,000.
+
+134
+00:07:57,955 --> 00:08:00,995
+Now look at how each
+wrong answer was made.
+
+135
+00:08:00,995 --> 00:08:08,515
+$70,000 is the gap in step one,
+the $500,000 minus the $430,000.
+
+136
+00:08:08,515 --> 00:08:11,075
+That only tells you that there's a loss.
+
+137
+00:08:11,075 --> 00:08:15,400
+$150,000 takes off the
+$10,000 of costs to sell,
+
+138
+00:08:15,400 --> 00:08:18,595
+but Grizzly is keeping the machine.
+
+139
+00:08:18,595 --> 00:08:24,825
+And $440,000 starts from the original
+cost, and forgets the depreciation.
+
+140
+00:08:25,525 --> 00:08:28,885
+That's impairment, when
+you keep the asset.
+
+141
+00:08:28,885 --> 00:08:34,085
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+142
+00:08:34,085 --> 00:08:38,445
+In the next video, the company
+decides to sell the asset instead.
+
+143
+00:08:38,445 --> 00:08:42,805
+The rules change, and this
+time, a loss can come back.
+
+144
+00:08:42,805 --> 00:08:43,838
+See you there.

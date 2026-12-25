@@ -1,0 +1,782 @@
+1
+00:00:00,600 --> 00:00:04,323
+Panda Industries signs two
+contracts with Kodiak.
+
+2
+00:00:04,323 --> 00:00:09,243
+Both run for five years, and
+both cost $20,000 a year.
+
+3
+00:00:09,243 --> 00:00:14,243
+In the first, Panda gets truck number
+7, and sends it wherever it likes.
+
+4
+00:00:14,243 --> 00:00:19,603
+In the second, Kodiak makes Panda's
+deliveries, with any truck it chooses.
+
+5
+00:00:19,603 --> 00:00:26,723
+The first contract puts a liability
+of $84,247 on Panda's balance sheet.
+
+6
+00:00:26,723 --> 00:00:29,443
+The second puts nothing there at all.
+
+7
+00:00:29,443 --> 00:00:30,483
+Why?
+
+8
+00:00:30,483 --> 00:00:34,399
+In this video, you'll learn how to
+tell when a contract is a lease,
+
+9
+00:00:34,399 --> 00:00:37,506
+and then which of the two
+kinds of lease it is.
+
+10
+00:00:38,206 --> 00:00:42,440
+A lease gives you the right to control
+the use of an identified asset,
+
+11
+00:00:42,440 --> 00:00:45,583
+for a period of time, in
+exchange for payment.
+
+12
+00:00:46,063 --> 00:00:51,023
+Two words in there do all the
+work: identified, and control.
+
+13
+00:00:51,343 --> 00:00:52,943
+Identified first.
+
+14
+00:00:52,943 --> 00:00:55,183
+Can you say which asset it is?
+
+15
+00:00:55,343 --> 00:00:58,143
+Contract 1 names truck 7.
+
+16
+00:00:58,143 --> 00:01:00,943
+In contract 2, any truck will do.
+
+17
+00:01:01,503 --> 00:01:04,783
+Now control, and that takes two things.
+
+18
+00:01:04,783 --> 00:01:09,183
+Panda has to direct how the
+truck is used, and what for.
+
+19
+00:01:09,183 --> 00:01:12,050
+And it has to get substantially all of the
+
+20
+00:01:12,050 --> 00:01:14,863
+economic benefits while it has the truck.
+
+21
+00:01:14,863 --> 00:01:17,503
+With truck 7, Panda does both.
+
+22
+00:01:17,503 --> 00:01:21,343
+It picks the routes, and
+nobody else uses the truck.
+
+23
+00:01:21,343 --> 00:01:24,863
+In contract 2, Kodiak runs the trucks.
+
+24
+00:01:24,863 --> 00:01:27,263
+So the first contract is a lease.
+
+25
+00:01:27,263 --> 00:01:28,831
+The second is a service,
+
+26
+00:01:28,831 --> 00:01:32,805
+and Panda records the expense
+as the deliveries are made.
+
+27
+00:01:33,505 --> 00:01:36,465
+The exam likes to blur that first word.
+
+28
+00:01:36,465 --> 00:01:38,985
+Suppose the contract names truck 7,
+
+29
+00:01:38,985 --> 00:01:42,065
+but lets Kodiak swap in a different one.
+
+30
+00:01:42,065 --> 00:01:44,465
+Is truck 7 still identified?
+
+31
+00:01:44,625 --> 00:01:46,225
+Ask two things.
+
+32
+00:01:46,385 --> 00:01:49,745
+Is Kodiak able to make
+that swap in practice?
+
+33
+00:01:49,745 --> 00:01:52,625
+And would it come out ahead by doing it?
+
+34
+00:01:52,785 --> 00:01:57,029
+If a swap would only cost Kodiak
+money, it's a right on paper,
+
+35
+00:01:57,029 --> 00:01:59,665
+and truck 7 is still identified.
+
+36
+00:01:59,665 --> 00:02:02,460
+But if swapping is easy, and it pays,
+
+37
+00:02:02,460 --> 00:02:06,305
+the right is what the
+standard calls substantive.
+
+38
+00:02:06,305 --> 00:02:10,225
+There's no identified
+asset, so there's no lease.
+
+39
+00:02:10,225 --> 00:02:13,345
+The same thinking works for
+a piece of something bigger.
+
+40
+00:02:13,505 --> 00:02:17,665
+Say that Panda buys 20% of
+what a power plant puts out.
+
+41
+00:02:17,665 --> 00:02:19,825
+The rest goes to other customers.
+
+42
+00:02:19,985 --> 00:02:22,625
+Can you point to Panda's 20%?
+
+43
+00:02:22,785 --> 00:02:23,905
+You can't.
+
+44
+00:02:23,905 --> 00:02:25,765
+It isn't physically distinct,
+
+45
+00:02:25,765 --> 00:02:29,265
+and it's nowhere near all
+of the plant's capacity.
+
+46
+00:02:29,425 --> 00:02:33,669
+Panda is buying electricity,
+not leasing a power plant.
+
+47
+00:02:34,369 --> 00:02:35,960
+Why does it matter?
+
+48
+00:02:35,960 --> 00:02:39,960
+Because once it's a lease,
+Panda records two things.
+
+49
+00:02:39,960 --> 00:02:44,040
+A right-of-use asset, which
+is its right to use truck 7.
+
+50
+00:02:44,040 --> 00:02:47,560
+And a lease liability,
+for the payments it owes.
+
+51
+00:02:47,560 --> 00:02:53,880
+That's the $84,247, and the next
+video shows how to work it out.
+
+52
+00:02:53,880 --> 00:02:59,320
+Under ASC 842, almost every lease
+goes on the balance sheet this way.
+
+53
+00:02:59,320 --> 00:03:02,360
+The one way to stay off is a short lease.
+
+54
+00:03:02,360 --> 00:03:06,526
+If the term is 12 months or less, a
+company can choose to leave it out,
+
+55
+00:03:06,526 --> 00:03:09,160
+and just record a straight-line expense.
+
+56
+00:03:09,160 --> 00:03:12,200
+Say that Panda rents a
+forklift for nine months.
+
+57
+00:03:12,200 --> 00:03:13,560
+That's short enough.
+
+58
+00:03:13,560 --> 00:03:15,861
+But suppose it can renew for six more,
+
+59
+00:03:15,861 --> 00:03:18,760
+and it's reasonably certain that it will.
+
+60
+00:03:18,760 --> 00:03:21,000
+Then those months count too.
+
+61
+00:03:21,000 --> 00:03:24,840
+The term is 15 months, and
+that's over the limit.
+
+62
+00:03:24,840 --> 00:03:27,807
+A short lease also can't
+have a purchase option
+
+63
+00:03:27,807 --> 00:03:30,520
+that Panda is reasonably certain to use.
+
+64
+00:03:30,520 --> 00:03:34,087
+And Panda makes this choice
+for a whole class of assets,
+
+65
+00:03:34,087 --> 00:03:38,116
+such as all of its forklifts,
+and not one lease at a time.
+
+66
+00:03:38,816 --> 00:03:42,710
+Now the second question:
+which kind of lease is it?
+
+67
+00:03:42,710 --> 00:03:47,590
+Did Panda just rent the truck,
+or did it, in effect, buy it?
+
+68
+00:03:47,830 --> 00:03:53,510
+Five tests decide, and their first
+letters spell OWNES, with an extra E.
+
+69
+00:03:53,670 --> 00:03:54,790
+Ownership.
+
+70
+00:03:54,950 --> 00:03:56,310
+Written option.
+
+71
+00:03:56,310 --> 00:03:57,750
+Ninety percent.
+
+72
+00:03:57,750 --> 00:03:59,270
+Economic life.
+
+73
+00:03:59,270 --> 00:04:01,270
+And specialized.
+
+74
+00:04:01,270 --> 00:04:05,030
+If even one is a yes,
+it's a finance lease.
+
+75
+00:04:05,030 --> 00:04:08,870
+It takes five no's to
+make an operating lease.
+
+76
+00:04:08,870 --> 00:04:10,630
+So here are the facts.
+
+77
+00:04:10,630 --> 00:04:16,710
+Truck 7 is worth $100,000 today,
+and it has 10 years of life left.
+
+78
+00:04:16,710 --> 00:04:20,710
+Panda pays $20,000 a year, for five years.
+
+79
+00:04:20,710 --> 00:04:24,710
+At the end, Panda may buy the
+truck at its fair value then.
+
+80
+00:04:24,710 --> 00:04:30,070
+And it guarantees Kodiak that the
+truck will still be worth $10,000.
+
+81
+00:04:30,070 --> 00:04:32,130
+Keep that last line in mind.
+
+82
+00:04:32,830 --> 00:04:35,062
+O is for ownership.
+
+83
+00:04:35,062 --> 00:04:38,422
+Does the title pass to Panda
+by the end of the lease?
+
+84
+00:04:38,422 --> 00:04:39,142
+No.
+
+85
+00:04:39,142 --> 00:04:41,622
+Truck 7 goes back to Kodiak.
+
+86
+00:04:42,262 --> 00:04:45,222
+W is for a written purchase option.
+
+87
+00:04:45,222 --> 00:04:49,431
+It counts only if Panda is
+reasonably certain to use it,
+
+88
+00:04:49,431 --> 00:04:51,142
+so look at the price.
+
+89
+00:04:51,142 --> 00:04:55,097
+Say that the truck should be
+worth $30,000 at the end,
+
+90
+00:04:55,097 --> 00:04:57,622
+and Panda could buy it for $5,000.
+
+91
+00:04:57,622 --> 00:04:59,622
+It would be silly not to.
+
+92
+00:04:59,622 --> 00:05:01,302
+That would be a yes.
+
+93
+00:05:01,302 --> 00:05:06,662
+But Panda's real option is to pay
+whatever the truck is worth on that day.
+
+94
+00:05:06,662 --> 00:05:11,622
+Anyone would pay that, so it gives
+Panda no special reason to buy.
+
+95
+00:05:11,622 --> 00:05:12,896
+W is a no.
+
+96
+00:05:13,596 --> 00:05:15,868
+N is for ninety percent.
+
+97
+00:05:16,108 --> 00:05:18,455
+Take the present value of the payments,
+
+98
+00:05:18,455 --> 00:05:21,428
+and compare it with what
+the asset is worth today.
+
+99
+00:05:21,428 --> 00:05:25,228
+Paying for nearly all of the
+truck is a lot like buying it.
+
+100
+00:05:25,228 --> 00:05:31,148
+The fair value is $100,000,
+so the line is at $90,000.
+
+101
+00:05:31,148 --> 00:05:38,028
+The five payments, discounted
+at 6%, are worth $84,247.
+
+102
+00:05:38,028 --> 00:05:43,948
+That's 84%, so it falls short, and
+plenty of people stop right there.
+
+103
+00:05:43,948 --> 00:05:46,748
+But remember the last
+line of the contract.
+
+104
+00:05:46,748 --> 00:05:51,308
+Panda guarantees that the truck
+will be worth $10,000 at the end.
+
+105
+00:05:51,308 --> 00:05:54,508
+If it's worth less, Panda
+makes up the difference.
+
+106
+00:05:54,508 --> 00:05:57,449
+For this test, you count
+the whole guarantee,
+
+107
+00:05:57,449 --> 00:06:00,582
+even though Panda expects
+a truck worth $30,000,
+
+108
+00:06:00,582 --> 00:06:02,348
+and expects to owe nothing.
+
+109
+00:06:02,348 --> 00:06:07,708
+At present value, the
+guarantee adds $7,473.
+
+110
+00:06:07,708 --> 00:06:14,468
+Together, that's $91,720,
+or 92% of the fair value.
+
+111
+00:06:14,468 --> 00:06:18,508
+So N is a yes, and Panda
+has a finance lease.
+
+112
+00:06:18,508 --> 00:06:21,628
+Just don't carry that
+guarantee into the liability.
+
+113
+00:06:21,628 --> 00:06:25,345
+The liability counts only
+what Panda expects to owe.
+
+114
+00:06:26,045 --> 00:06:29,622
+One yes is enough, so
+you could stop there.
+
+115
+00:06:29,782 --> 00:06:34,662
+But a question can turn on any
+of the five, so let's finish.
+
+116
+00:06:34,662 --> 00:06:36,982
+E is for economic life.
+
+117
+00:06:36,982 --> 00:06:41,142
+Does the lease cover the major part
+of the life the asset has left?
+
+118
+00:06:41,142 --> 00:06:44,822
+Panda has the truck for five
+of its 10 remaining years.
+
+119
+00:06:44,822 --> 00:06:51,382
+That's 50%, and the usual
+line is 75%, so E is a no.
+
+120
+00:06:51,382 --> 00:06:54,245
+For a used truck, count
+the years it has left,
+
+121
+00:06:54,245 --> 00:06:56,822
+and not the years it had when it was new.
+
+122
+00:06:56,822 --> 00:07:00,596
+And if the lease begins near
+the end of the asset's life,
+
+123
+00:07:00,596 --> 00:07:04,185
+commonly the last 25%,
+skip this test altogether.
+
+124
+00:07:04,885 --> 00:07:05,778
+Last one.
+
+125
+00:07:05,778 --> 00:07:08,378
+S is for specialized.
+
+126
+00:07:08,378 --> 00:07:13,018
+When the lease is over, does the asset
+have any other use to its owner?
+
+127
+00:07:13,338 --> 00:07:15,578
+Truck 7 is a normal truck.
+
+128
+00:07:15,578 --> 00:07:19,738
+Somebody else can drive it
+the next day, so S is a no.
+
+129
+00:07:19,978 --> 00:07:25,142
+It would be a yes if Kodiak had
+built something so unusual that only
+
+130
+00:07:25,142 --> 00:07:27,258
+Panda could ever use it.
+
+131
+00:07:27,258 --> 00:07:30,458
+So that's four no's, and one yes.
+
+132
+00:07:30,458 --> 00:07:33,018
+Truck 7 is a finance lease.
+
+133
+00:07:33,018 --> 00:07:36,947
+Take away the guarantee, and the
+same truck, at the same price,
+
+134
+00:07:36,947 --> 00:07:38,698
+is an operating lease.
+
+135
+00:07:38,858 --> 00:07:41,178
+Both kinds go on the balance sheet.
+
+136
+00:07:41,178 --> 00:07:45,583
+The kind of lease decides how the cost
+shows up in the income statement.
+
+137
+00:07:46,283 --> 00:07:50,350
+Here's the whole thing on one
+screen, in the order you'd ask it.
+
+138
+00:07:50,350 --> 00:07:53,390
+Does the customer control
+an identified asset?
+
+139
+00:07:53,390 --> 00:07:55,390
+If not, it's a service.
+
+140
+00:07:55,390 --> 00:07:58,510
+If it's a lease, is it 12 months or less?
+
+141
+00:07:58,510 --> 00:08:00,510
+Then it can stay off the balance sheet.
+
+142
+00:08:00,510 --> 00:08:03,150
+If not, run the five tests.
+
+143
+00:08:03,150 --> 00:08:05,590
+One yes makes it a finance lease.
+
+144
+00:08:05,590 --> 00:08:08,574
+And if they're all no,
+it's an operating lease.
+
+145
+00:08:09,274 --> 00:08:10,707
+Now you try one.
+
+146
+00:08:10,867 --> 00:08:13,027
+This question is from the book.
+
+147
+00:08:13,027 --> 00:08:15,294
+Bear leases a machine from Polar,
+
+148
+00:08:15,294 --> 00:08:19,347
+and each answer gives you one
+more fact about the lease.
+
+149
+00:08:19,347 --> 00:08:23,907
+Which one, all by itself,
+makes this a finance lease?
+
+150
+00:08:23,907 --> 00:08:26,269
+Stop the video here, and work it out.
+
+151
+00:08:34,969 --> 00:08:36,547
+Take the tests in order.
+
+152
+00:08:36,547 --> 00:08:38,307
+Ownership.
+
+153
+00:08:38,307 --> 00:08:41,747
+The title stays with Polar, so no.
+
+154
+00:08:41,747 --> 00:08:43,027
+Written option.
+
+155
+00:08:43,027 --> 00:08:45,560
+There is one, but it's at fair value,
+
+156
+00:08:45,560 --> 00:08:48,627
+so Bear has no special reason to use it.
+
+157
+00:08:48,627 --> 00:08:49,507
+No.
+
+158
+00:08:49,507 --> 00:08:50,947
+Ninety percent.
+
+159
+00:08:50,947 --> 00:08:56,787
+$170,000 out of $200,000 is 85%.
+
+160
+00:08:56,787 --> 00:08:59,427
+That's close, but it's short.
+
+161
+00:08:59,427 --> 00:09:00,947
+Economic life.
+
+162
+00:09:00,947 --> 00:09:03,987
+Seven years out of 10 is 70%.
+
+163
+00:09:03,987 --> 00:09:06,627
+Close again, and short again.
+
+164
+00:09:06,627 --> 00:09:08,467
+And specialized.
+
+165
+00:09:08,467 --> 00:09:13,187
+The machine is built to Bear's design,
+and Polar has no other use for it.
+
+166
+00:09:13,187 --> 00:09:16,707
+That's a yes, and one yes is all it takes.
+
+167
+00:09:16,707 --> 00:09:19,027
+Look at how the wrong answers were made.
+
+168
+00:09:19,027 --> 00:09:21,286
+Two of them land just under the line,
+
+169
+00:09:21,286 --> 00:09:25,848
+and the third is an option that sounds
+good until you check the price.
+
+170
+00:09:26,548 --> 00:09:29,373
+So now you can tell a
+lease from a service,
+
+171
+00:09:29,373 --> 00:09:32,548
+and a finance lease from an operating one.
+
+172
+00:09:32,548 --> 00:09:37,748
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+173
+00:09:37,748 --> 00:09:43,143
+In the next video, we'll work out
+where that $84,247 comes from,
+
+174
+00:09:43,143 --> 00:09:46,868
+and what goes into the right-of-use asset.
+
+175
+00:09:46,868 --> 00:09:47,924
+See you there.

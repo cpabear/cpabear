@@ -1,0 +1,630 @@
+1
+00:00:00,600 --> 00:00:03,871
+Here are four audit
+clients of the same firm.
+
+2
+00:00:03,871 --> 00:00:06,191
+There's a food company with one owner.
+
+3
+00:00:06,191 --> 00:00:08,591
+There's Polar, a public company.
+
+4
+00:00:08,591 --> 00:00:12,424
+There's a county, and
+there's Polar's 401(k) plan,
+
+5
+00:00:12,424 --> 00:00:14,391
+which has its own audit.
+
+6
+00:00:14,391 --> 00:00:18,351
+This spring, all four of
+them ask for the same favor.
+
+7
+00:00:18,351 --> 00:00:22,511
+Could you keep our books, too, and
+turn them into financial statements?
+
+8
+00:00:22,511 --> 00:00:26,191
+The firm would do exactly
+the same work for each one.
+
+9
+00:00:26,191 --> 00:00:28,911
+And it can say yes to two of them.
+
+10
+00:00:28,911 --> 00:00:29,951
+Which two?
+
+11
+00:00:30,111 --> 00:00:34,433
+In this video, we'll find out who
+writes the rules for each client,
+
+12
+00:00:34,433 --> 00:00:36,548
+and what each of them adds.
+
+13
+00:00:37,248 --> 00:00:39,161
+Start with who's in charge.
+
+14
+00:00:39,161 --> 00:00:43,473
+The AICPA's Code covers
+its members on every job,
+
+15
+00:00:43,473 --> 00:00:46,281
+so that's all four clients.
+
+16
+00:00:46,281 --> 00:00:48,601
+The other rulebooks go on top of it.
+
+17
+00:00:48,601 --> 00:00:50,441
+They don't replace it.
+
+18
+00:00:50,441 --> 00:00:54,921
+For a public company, you
+add the SEC and the PCAOB.
+
+19
+00:00:54,921 --> 00:00:59,089
+For an audit under Government Auditing
+Standards, like this county's,
+
+20
+00:00:59,089 --> 00:01:00,521
+you add the GAO.
+
+21
+00:01:00,521 --> 00:01:04,361
+People call that book
+GAGAS, or the Yellow Book.
+
+22
+00:01:04,361 --> 00:01:08,757
+And for an employee benefit plan
+that's covered by a law called ERISA,
+
+23
+00:01:08,757 --> 00:01:11,881
+you add the Department
+of Labor, or the DOL.
+
+24
+00:01:12,361 --> 00:01:14,681
+What if two of them disagree?
+
+25
+00:01:14,681 --> 00:01:18,634
+You have to follow both,
+so the stricter one wins.
+
+26
+00:01:19,334 --> 00:01:21,004
+Now go down the list.
+
+27
+00:01:21,164 --> 00:01:25,724
+Sun Bear Foods is private,
+so it's only the AICPA.
+
+28
+00:01:25,724 --> 00:01:29,851
+That's a yes, if somebody at the
+company knows enough to oversee the
+
+29
+00:01:29,851 --> 00:01:32,844
+work, and the company makes the decisions.
+
+30
+00:01:32,844 --> 00:01:35,084
+Polar has the SEC.
+
+31
+00:01:35,084 --> 00:01:38,844
+That's a no, and it doesn't
+matter who approves it.
+
+32
+00:01:38,844 --> 00:01:43,324
+The county has the GAO,
+and it's a careful yes.
+
+33
+00:01:43,324 --> 00:01:47,187
+Before you start, you have to be
+sure that the county will make the
+
+34
+00:01:47,187 --> 00:01:51,564
+decisions, and that it's named somebody
+with the skill to oversee you.
+
+35
+00:01:51,564 --> 00:01:54,044
+And you have to document that.
+
+36
+00:01:54,044 --> 00:01:55,084
+There's more.
+
+37
+00:01:55,244 --> 00:01:58,803
+Building the whole set of statements
+from the trial balance is a
+
+38
+00:01:58,803 --> 00:02:00,044
+significant threat.
+
+39
+00:02:00,044 --> 00:02:03,964
+So you write that down, and
+you need safeguards for it.
+
+40
+00:02:03,964 --> 00:02:06,924
+If they aren't enough,
+it's a no here, too.
+
+41
+00:02:06,924 --> 00:02:08,844
+And then there's the plan.
+
+42
+00:02:08,844 --> 00:02:12,577
+The DOL says that if you keep
+a plan's financial records,
+
+43
+00:02:12,577 --> 00:02:14,564
+you aren't independent of it.
+
+44
+00:02:14,564 --> 00:02:18,050
+So it's a no, however
+good the oversight is.
+
+45
+00:02:18,750 --> 00:02:24,457
+The GAO's framework works like the
+AICPA's, and it has seven threats, too.
+
+46
+00:02:24,457 --> 00:02:26,417
+Five of them are the same.
+
+47
+00:02:26,417 --> 00:02:30,097
+But two are its own, and
+they fit government.
+
+48
+00:02:30,097 --> 00:02:31,657
+Take Kodiak County.
+
+49
+00:02:31,657 --> 00:02:33,472
+It has an internal audit team,
+
+50
+00:02:33,472 --> 00:02:36,617
+and that team reports to
+the finance director.
+
+51
+00:02:36,617 --> 00:02:39,227
+Now it's asked to audit
+the purchasing team,
+
+52
+00:02:39,227 --> 00:02:42,537
+and that team reports to
+the finance director, too.
+
+53
+00:02:42,537 --> 00:02:44,697
+That's a structural threat.
+
+54
+00:02:44,697 --> 00:02:47,297
+The problem isn't the auditor's character.
+
+55
+00:02:47,297 --> 00:02:48,937
+It's where they sit.
+
+56
+00:02:48,937 --> 00:02:51,333
+You fix it by changing where they sit,
+
+57
+00:02:51,333 --> 00:02:53,668
+like having voters elect the auditor,
+
+58
+00:02:53,668 --> 00:02:56,737
+or having the auditor
+answer to the legislature.
+
+59
+00:02:56,737 --> 00:02:58,937
+The other one is bias.
+
+60
+00:02:58,937 --> 00:03:01,668
+That's when your politics,
+or your beliefs,
+
+61
+00:03:01,668 --> 00:03:04,377
+make up your mind before
+the evidence does.
+
+62
+00:03:04,377 --> 00:03:08,298
+Those two take the place of
+advocacy and adverse interest.
+
+63
+00:03:08,998 --> 00:03:12,561
+The DOL's rules are the
+ones that surprise people.
+
+64
+00:03:12,561 --> 00:03:14,721
+Carl's a partner in Miami.
+
+65
+00:03:14,721 --> 00:03:17,563
+Both of Polar's audits
+are done in Chicago,
+
+66
+00:03:17,563 --> 00:03:20,561
+and he's never done any work for Polar.
+
+67
+00:03:20,561 --> 00:03:22,961
+He owns 10 shares of Polar.
+
+68
+00:03:22,961 --> 00:03:26,081
+For the audit of Polar
+itself, that's fine.
+
+69
+00:03:26,081 --> 00:03:29,741
+He's not on the team, he's not
+in the lead partner's office,
+
+70
+00:03:29,741 --> 00:03:32,321
+and he doesn't supervise anybody on it.
+
+71
+00:03:32,321 --> 00:03:36,241
+The AICPA and the SEC
+both leave him alone.
+
+72
+00:03:36,241 --> 00:03:38,961
+But now look at the audit of the plan.
+
+73
+00:03:38,961 --> 00:03:43,441
+The DOL covers every partner in
+the firm, wherever they work.
+
+74
+00:03:43,441 --> 00:03:46,001
+And it doesn't only look at the plan.
+
+75
+00:03:46,001 --> 00:03:49,681
+It looks at the plan's
+sponsor, and that's Polar.
+
+76
+00:03:49,681 --> 00:03:53,897
+So 10 shares in Miami cost
+the firm the plan audit.
+
+77
+00:03:54,597 --> 00:03:57,475
+So Carl sells his shares in October.
+
+78
+00:03:57,475 --> 00:03:59,815
+The audit of the plan's Year 4 statements
+
+79
+00:03:59,815 --> 00:04:02,835
+doesn't start until March, Year 5.
+
+80
+00:04:02,835 --> 00:04:05,235
+He's owned nothing for months.
+
+81
+00:04:05,235 --> 00:04:06,835
+Is it all right now?
+
+82
+00:04:06,835 --> 00:04:09,315
+The DOL looks at the time of the audit,
+
+83
+00:04:09,315 --> 00:04:13,435
+but it also looks at the whole
+year that the statements cover.
+
+84
+00:04:13,435 --> 00:04:17,315
+And in Year 4, he was
+an owner until October.
+
+85
+00:04:17,315 --> 00:04:20,195
+So the firm still isn't independent.
+
+86
+00:04:20,515 --> 00:04:24,355
+There's one way out, and
+it's for a new auditor.
+
+87
+00:04:24,355 --> 00:04:27,525
+If the firm didn't audit
+the plan the year before,
+
+88
+00:04:27,525 --> 00:04:32,275
+and the stock is publicly traded,
+then it only has to be sold in time.
+
+89
+00:04:32,275 --> 00:04:36,612
+That means before the firm signs its
+first letter, or starts any work,
+
+90
+00:04:36,612 --> 00:04:38,355
+whichever comes first.
+
+91
+00:04:38,515 --> 00:04:42,777
+This firm audits the plan every
+year, so that doesn't help it.
+
+92
+00:04:43,477 --> 00:04:45,797
+Now try it with another plan.
+
+93
+00:04:45,797 --> 00:04:51,237
+Cub Outfitters is a private company,
+and your firm audits its 401(k).
+
+94
+00:04:51,237 --> 00:04:54,357
+The firm also prepares Cub's tax return.
+
+95
+00:04:54,357 --> 00:04:57,557
+An actuary at the firm does
+some work for the plan.
+
+96
+00:04:57,557 --> 00:04:59,973
+And the firm keeps the plan's records,
+
+97
+00:04:59,973 --> 00:05:02,917
+while a skilled manager
+at Cub oversees it.
+
+98
+00:05:02,917 --> 00:05:05,317
+Which of those costs you the audit?
+
+99
+00:05:05,317 --> 00:05:07,700
+Stop the video here, and work it out.
+
+100
+00:05:15,300 --> 00:05:18,487
+Other professional work for
+the sponsor is allowed.
+
+101
+00:05:18,487 --> 00:05:22,087
+And so is the actuary,
+because the DOL says so.
+
+102
+00:05:22,087 --> 00:05:23,607
+It's the records.
+
+103
+00:05:23,767 --> 00:05:27,687
+For the AICPA, a skilled
+manager might be enough.
+
+104
+00:05:27,687 --> 00:05:30,412
+For the DOL, nothing is.
+
+105
+00:05:31,112 --> 00:05:35,032
+So when you get one of these,
+don't start with the favor.
+
+106
+00:05:35,032 --> 00:05:36,632
+Start with the client.
+
+107
+00:05:36,632 --> 00:05:38,232
+Is it a public company?
+
+108
+00:05:38,232 --> 00:05:40,392
+Then you can't keep the books.
+
+109
+00:05:40,392 --> 00:05:43,272
+Is it an employee benefit
+plan under ERISA?
+
+110
+00:05:43,272 --> 00:05:48,232
+Then you can't keep them either, and
+you check every partner in the firm.
+
+111
+00:05:48,232 --> 00:05:51,192
+Is the audit under Government
+Auditing Standards?
+
+112
+00:05:51,192 --> 00:05:55,032
+Then you need safeguards, and
+you need them in writing.
+
+113
+00:05:55,032 --> 00:05:59,432
+And if it's none of those, you've
+got the AICPA's Code by itself.
+
+114
+00:05:59,432 --> 00:06:01,032
+It never went away.
+
+115
+00:06:01,032 --> 00:06:02,748
+It's under all of them.
+
+116
+00:06:03,448 --> 00:06:05,089
+Here's one from the book.
+
+117
+00:06:05,249 --> 00:06:10,049
+The partners are AICPA members,
+and the client is a city.
+
+118
+00:06:10,049 --> 00:06:11,517
+It gets federal money,
+
+119
+00:06:11,517 --> 00:06:15,729
+and that money comes with a
+condition about how it's audited.
+
+120
+00:06:15,729 --> 00:06:18,369
+So which rulebooks are on the table?
+
+121
+00:06:18,529 --> 00:06:21,053
+Stop the video here, and work it out.
+
+122
+00:06:29,753 --> 00:06:33,833
+The partners are AICPA
+members, so the Code applies.
+
+123
+00:06:33,833 --> 00:06:35,473
+It always does.
+
+124
+00:06:35,473 --> 00:06:39,467
+The federal awards require
+Government Auditing Standards,
+
+125
+00:06:39,467 --> 00:06:41,113
+so GAGAS goes on top.
+
+126
+00:06:41,113 --> 00:06:47,073
+And the city isn't an issuer, so
+there's no SEC here, and no PCAOB.
+
+127
+00:06:47,073 --> 00:06:51,073
+That's the Code and GAGAS,
+and the stricter one decides.
+
+128
+00:06:51,073 --> 00:06:55,820
+If you picked GAGAS alone, remember
+that it doesn't replace the Code.
+
+129
+00:06:55,820 --> 00:07:00,038
+The SEC and the PCAOB sound
+right for a public client,
+
+130
+00:07:00,038 --> 00:07:02,700
+but a city isn't a public company.
+
+131
+00:07:02,700 --> 00:07:06,222
+And the Code alone leaves out the
+condition on the federal money.
+
+132
+00:07:06,922 --> 00:07:09,962
+So the favor was the same every time.
+
+133
+00:07:09,962 --> 00:07:12,522
+It was the client that changed the answer.
+
+134
+00:07:12,682 --> 00:07:17,773
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+135
+00:07:17,773 --> 00:07:21,002
+and a simulation on the GAO and the DOL.
+
+136
+00:07:21,242 --> 00:07:22,842
+That's the end of ethics.
+
+137
+00:07:22,842 --> 00:07:26,022
+In the next video, a tent maker calls and
+
+138
+00:07:26,022 --> 00:07:29,002
+offers your firm a $90,000 audit.
+
+139
+00:07:29,002 --> 00:07:33,002
+We'll go through the three questions
+to ask before you say yes.
+
+140
+00:07:33,002 --> 00:07:34,029
+See you there.

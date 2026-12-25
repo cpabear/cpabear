@@ -1,0 +1,548 @@
+1
+00:00:00,600 --> 00:00:02,823
+A dealer has a truck for sale.
+
+2
+00:00:02,823 --> 00:00:05,783
+Pay $100,000 in cash.
+
+3
+00:00:05,783 --> 00:00:13,143
+Or sign a note, and pay $121,000
+in two years, at 0% interest.
+
+4
+00:00:13,303 --> 00:00:16,103
+Polar takes the truck and signs the note.
+
+5
+00:00:16,263 --> 00:00:19,223
+So how much does it owe on day one?
+
+6
+00:00:19,383 --> 00:00:22,903
+The note says $121,000.
+
+7
+00:00:22,903 --> 00:00:25,783
+But that isn't what goes
+on the balance sheet.
+
+8
+00:00:25,783 --> 00:00:28,823
+Polar owes $100,000.
+
+9
+00:00:28,983 --> 00:00:32,682
+In this video, you'll see
+where the other $21,000 goes,
+
+10
+00:00:32,682 --> 00:00:36,647
+and you'll learn the one rule
+that runs every note payable,
+
+11
+00:00:36,647 --> 00:00:41,341
+including the loans with equal
+payments that show up on the exam.
+
+12
+00:00:42,041 --> 00:00:44,361
+Nobody lends money for free.
+
+13
+00:00:44,521 --> 00:00:48,498
+Anyone with cash could've
+bought this truck for $100,000,
+
+14
+00:00:48,498 --> 00:00:50,681
+so that's what it's worth.
+
+15
+00:00:50,841 --> 00:00:55,881
+Polar will pay $21,000 more,
+only because it pays later.
+
+16
+00:00:55,881 --> 00:00:58,601
+That's interest, whatever the ad calls it.
+
+17
+00:00:58,761 --> 00:01:02,681
+So the truck goes on
+the books at $100,000.
+
+18
+00:01:02,681 --> 00:01:07,321
+The note goes on at its face, $121,000.
+
+19
+00:01:07,321 --> 00:01:11,081
+And the $21,000 in between is a discount.
+
+20
+00:01:11,081 --> 00:01:15,081
+It's a contra-liability, so
+it's subtracted from the note.
+
+21
+00:01:15,241 --> 00:01:19,183
+Polar's balance sheet
+shows $100,000 of debt.
+
+22
+00:01:19,883 --> 00:01:23,003
+Here, the cash price made it easy.
+
+23
+00:01:23,003 --> 00:01:24,603
+What if you don't have one?
+
+24
+00:01:24,763 --> 00:01:28,858
+First, look for a value that you
+can see: what the truck is worth,
+
+25
+00:01:28,858 --> 00:01:31,723
+or what the note itself would sell for.
+
+26
+00:01:31,723 --> 00:01:33,723
+Use whichever one is clearer.
+
+27
+00:01:33,723 --> 00:01:35,963
+Just don't use a list price.
+
+28
+00:01:35,963 --> 00:01:39,963
+That's what the seller is asking,
+not what buyers really pay.
+
+29
+00:01:40,203 --> 00:01:44,363
+If you can't find either one,
+then you impute an interest rate.
+
+30
+00:01:44,363 --> 00:01:48,843
+That means you use the rate that an
+independent lender would charge Polar.
+
+31
+00:01:48,843 --> 00:01:50,683
+Say that's 10%.
+
+32
+00:01:50,683 --> 00:01:54,443
+The factor for two years is about 0.83,
+
+33
+00:01:54,443 --> 00:01:57,923
+and the note is worth the same $100,000.
+
+34
+00:01:57,923 --> 00:02:01,723
+So the rate is the last
+resort, not the first.
+
+35
+00:02:01,723 --> 00:02:03,723
+Does every note need this?
+
+36
+00:02:03,723 --> 00:02:04,523
+No.
+
+37
+00:02:04,523 --> 00:02:08,380
+If a note pays the market rate, its
+present value is its face amount,
+
+38
+00:02:08,380 --> 00:02:10,363
+and there's nothing to adjust.
+
+39
+00:02:10,523 --> 00:02:15,003
+It's when a note pays no interest,
+or an unreasonably low rate,
+
+40
+00:02:15,003 --> 00:02:17,459
+that the face amount is the wrong number.
+
+41
+00:02:18,159 --> 00:02:19,759
+Now the interest.
+
+42
+00:02:19,919 --> 00:02:21,759
+Here's the one rule.
+
+43
+00:02:21,759 --> 00:02:26,319
+Interest expense is the balance at the
+start of the year, times the rate.
+
+44
+00:02:26,559 --> 00:02:29,599
+Polar starts with $100,000.
+
+45
+00:02:29,599 --> 00:02:33,759
+At 10%, that's $10,000 for Year 1.
+
+46
+00:02:33,759 --> 00:02:35,759
+Debit interest expense.
+
+47
+00:02:35,759 --> 00:02:40,719
+But Polar doesn't pay anything yet,
+so the credit doesn't go to cash.
+
+48
+00:02:40,719 --> 00:02:42,399
+It goes to the discount.
+
+49
+00:02:42,559 --> 00:02:46,079
+The discount gets smaller,
+and the debt gets bigger.
+
+50
+00:02:46,079 --> 00:02:48,799
+It's $110,000 now.
+
+51
+00:02:49,039 --> 00:02:51,919
+In Year 2, take 10% of that.
+
+52
+00:02:51,919 --> 00:02:53,839
+$11,000.
+
+53
+00:02:53,839 --> 00:02:57,919
+Notice that it's more than last
+year, because Polar owes more.
+
+54
+00:02:57,919 --> 00:03:04,221
+And that brings the note to $121,000,
+exactly what Polar has to pay.
+
+55
+00:03:04,921 --> 00:03:07,217
+Most loans don't work like that.
+
+56
+00:03:07,217 --> 00:03:10,777
+You pay them back a little
+at a time, like a car loan.
+
+57
+00:03:10,777 --> 00:03:12,657
+That's an installment note.
+
+58
+00:03:13,217 --> 00:03:19,537
+Say that Polar also borrows
+$331,000 from its bank, at 10%.
+
+59
+00:03:19,537 --> 00:03:26,577
+It'll pay the bank $133,100 at the
+end of each year, for three years.
+
+60
+00:03:26,577 --> 00:03:30,977
+The payments are all the same,
+but what's inside them changes.
+
+61
+00:03:30,977 --> 00:03:37,857
+In Year 1, $33,100 of the payment is
+interest, and the rest is principal.
+
+62
+00:03:37,857 --> 00:03:40,657
+In Year 2, the interest is smaller.
+
+63
+00:03:40,657 --> 00:03:45,297
+And by Year 3, it's only $12,100.
+
+64
+00:03:45,297 --> 00:03:46,177
+Why?
+
+65
+00:03:46,177 --> 00:03:48,955
+Because each payment brings
+down what Polar owes,
+
+66
+00:03:48,955 --> 00:03:51,521
+and there's less to charge interest on.
+
+67
+00:03:52,221 --> 00:03:56,293
+Here's how you get those
+numbers, and it's the same rule.
+
+68
+00:03:56,293 --> 00:04:00,653
+Start with the balance, $331,000.
+
+69
+00:04:00,653 --> 00:04:05,733
+Times 10%, the interest is $33,100.
+
+70
+00:04:05,733 --> 00:04:13,973
+Polar pays $133,100, so what's
+left, $100,000, is principal.
+
+71
+00:04:13,973 --> 00:04:18,773
+Take that off, and Polar owes $231,000.
+
+72
+00:04:18,773 --> 00:04:20,773
+Year 2 starts there.
+
+73
+00:04:20,773 --> 00:04:24,413
+10% is $23,100.
+
+74
+00:04:24,413 --> 00:04:31,013
+The payment is the same, so more of it
+is principal, and $121,000 is left.
+
+75
+00:04:31,013 --> 00:04:35,213
+In Year 3, the interest is $12,100,
+
+76
+00:04:35,213 --> 00:04:39,653
+and the last payment pays off
+everything else, down to zero.
+
+77
+00:04:39,653 --> 00:04:43,813
+The mistake to avoid is taking the
+whole payment off the balance.
+
+78
+00:04:43,813 --> 00:04:48,046
+Interest comes out first, and
+only the rest pays down the debt.
+
+79
+00:04:48,746 --> 00:04:51,523
+One more thing that the exam asks about.
+
+80
+00:04:51,523 --> 00:04:57,043
+At the end of Year 1, Polar owes $231,000.
+
+81
+00:04:57,043 --> 00:04:59,683
+How much of that is a current liability?
+
+82
+00:05:00,163 --> 00:05:03,283
+It's what Polar will pay
+off within the next year.
+
+83
+00:05:03,443 --> 00:05:08,803
+You might say $133,100, the next payment.
+
+84
+00:05:09,043 --> 00:05:13,408
+But $23,100 of that is
+interest for Year 2,
+
+85
+00:05:13,408 --> 00:05:16,563
+and Year 2 hasn't happened yet.
+
+86
+00:05:16,563 --> 00:05:19,523
+You can't owe interest
+that hasn't built up.
+
+87
+00:05:19,523 --> 00:05:25,523
+So the current part is $110,000,
+the principal in the next payment,
+
+88
+00:05:25,523 --> 00:05:29,726
+and the other $121,000 is noncurrent.
+
+89
+00:05:30,426 --> 00:05:32,173
+Here it is on one screen.
+
+90
+00:05:32,173 --> 00:05:36,474
+On day one, a note goes on the
+books at its present value,
+
+91
+00:05:36,474 --> 00:05:39,133
+and that's not always its face.
+
+92
+00:05:39,373 --> 00:05:43,933
+Every year, interest is the balance
+at the start, times the rate.
+
+93
+00:05:43,933 --> 00:05:47,936
+With a noninterest-bearing note,
+nothing is paid along the way,
+
+94
+00:05:47,936 --> 00:05:50,413
+so the balance climbs to the face.
+
+95
+00:05:50,413 --> 00:05:52,013
+With an installment note,
+
+96
+00:05:52,013 --> 00:05:55,271
+each payment covers the
+interest and some principal,
+
+97
+00:05:55,271 --> 00:05:57,453
+so the balance falls to zero.
+
+98
+00:05:57,453 --> 00:06:01,181
+And the current portion is the
+principal due in the next year.
+
+99
+00:06:01,881 --> 00:06:04,121
+Now you try one from the book.
+
+100
+00:06:04,121 --> 00:06:11,401
+Kodiak borrows $405,800, and pays it
+back in three equal installments.
+
+101
+00:06:11,401 --> 00:06:17,201
+The question asks for the interest in
+Year 2, so you'll need Year 1 first.
+
+102
+00:06:17,201 --> 00:06:19,526
+Stop the video here, and work it out.
+
+103
+00:06:28,226 --> 00:06:29,977
+Start with Year 1.
+
+104
+00:06:29,977 --> 00:06:39,737
+The balance is $405,800, and 8%
+of that is $32,464 of interest.
+
+105
+00:06:39,737 --> 00:06:49,577
+The payment is $157,464, so the
+rest of it, $125,000, is principal.
+
+106
+00:06:49,577 --> 00:06:53,497
+That leaves $280,800.
+
+107
+00:06:53,497 --> 00:06:55,497
+Year 2 starts there.
+
+108
+00:06:55,497 --> 00:07:03,337
+8% of $280,800 is $22,464.
+
+109
+00:07:03,337 --> 00:07:05,177
+Now the wrong answers.
+
+110
+00:07:05,177 --> 00:07:10,140
+$19,867 takes the whole first
+payment off the balance,
+
+111
+00:07:10,140 --> 00:07:13,257
+as if none of it were interest.
+
+112
+00:07:13,257 --> 00:07:19,577
+$22,197 adds up all of the
+interest, and divides it by three.
+
+113
+00:07:19,577 --> 00:07:21,849
+But interest follows the balance,
+
+114
+00:07:21,849 --> 00:07:24,777
+so it's never the same two years in a row.
+
+115
+00:07:24,777 --> 00:07:30,057
+And $32,464 is the interest for Year 1.
+
+116
+00:07:30,057 --> 00:07:33,897
+The ten-year life of the equipment
+is only there to distract you.
+
+117
+00:07:33,897 --> 00:07:36,742
+It's for depreciation, not for the loan.
+
+118
+00:07:37,442 --> 00:07:39,282
+That's notes payable.
+
+119
+00:07:39,282 --> 00:07:41,966
+The full chapter is free on cpabear.com,
+
+120
+00:07:41,966 --> 00:07:45,042
+along with practice
+questions and a simulation
+
+121
+00:07:45,042 --> 00:07:47,282
+with three notes to work through.
+
+122
+00:07:47,282 --> 00:07:50,418
+In the next video, we'll
+move from notes to bonds,
+
+123
+00:07:50,418 --> 00:07:54,802
+and find out why investors might pay
+less than what's printed on them.
+
+124
+00:07:54,802 --> 00:07:55,833
+See you there.

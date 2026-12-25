@@ -1,0 +1,1575 @@
+[
+  {
+    "number": "0.1",
+    "title": "How the AUD exam works and how to use this series",
+    "folder": "0-1-how-the-aud-exam-works-and-how-to-use-this-series",
+    "type": "lesson",
+    "minutes": 6,
+    "visual": "Bar in four parts, one for each content area, over a strip of the five testlets",
+    "chapter": "Auditing and Attestation (AUD)",
+    "sources": [
+      "/aud#the-exam-at-a-glance",
+      "/aud#how-to-study-this-section"
+    ]
+  },
+  {
+    "number": "1.1",
+    "title": "One audit from start to finish",
+    "folder": "1-1-one-audit-from-start-to-finish",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Timeline of one Bear Co. audit, from acceptance to the report, that the later units come back to",
+    "question": "MCQ-AUD-00176",
+    "chapter": "Nature and Scope of Engagements",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#what-an-audit-is",
+      "/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#the-general-requirements-of-gaas",
+      "/aud/audit-planning-and-risk-assessment/planning-the-audit#preliminary-engagement-activities"
+    ]
+  },
+  {
+    "number": "1.2",
+    "title": "Audit, review, compilation, or preparation?",
+    "folder": "1-2-audit-review-compilation-or-preparation",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Columns that rise from no assurance to reasonable assurance, with one client request dropped into each",
+    "question": "MCQ-AUD-00092",
+    "chapter": "Nature and Scope of Engagements",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services",
+      "/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels"
+    ]
+  },
+  {
+    "number": "1.3",
+    "title": "Assertions: how one number can be wrong",
+    "folder": "1-3-assertions-how-one-number-can-be-wrong",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "One receivables balance opened into its assertions, each with the misstatement it would catch",
+    "question": "MCQ-AUD-00190",
+    "chapter": "Planning the Audit",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/planning-the-audit#financial-statement-assertions",
+      "/aud/audit-planning-and-risk-assessment/planning-the-audit#assertions-about-disclosures"
+    ]
+  },
+  {
+    "number": "1.4",
+    "title": "Skepticism: the shipment that did not add up",
+    "folder": "1-4-professional-skepticism-and-bias",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Three documents side by side with the contradictions marked, then the bias behind each easy answer",
+    "question": "MCQ-AUD-00037",
+    "simulation": "TBS-AUD-00053",
+    "chapter": "Professional Skepticism and Professional Judgment",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism",
+      "/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases",
+      "/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#judgment-making-shortcuts"
+    ]
+  },
+  {
+    "number": "2.1",
+    "title": "The seven threats and what to do about them",
+    "folder": "2-1-seven-threats-to-independence",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Decision tree: identify the threat, evaluate it, apply a safeguard, or walk away",
+    "question": "MCQ-AUD-01259",
+    "simulation": "TBS-AUD-00001",
+    "chapter": "Code of Professional Conduct",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach",
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats"
+    ]
+  },
+  {
+    "number": "2.2",
+    "title": "Independence 1: who is covered, and what they may own",
+    "folder": "2-2-independence-people-and-financial-interests",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Map of a firm's two offices and an engagement team, each person ruled in or out in turn",
+    "question": "MCQ-AUD-00016",
+    "simulation": "TBS-AUD-00061",
+    "chapter": "Code of Professional Conduct",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#who-must-be-independent",
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#financial-interests",
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships"
+    ]
+  },
+  {
+    "number": "2.3",
+    "title": "Independence 2: extra services, fees, gifts, and lawsuits",
+    "folder": "2-3-independence-services-fees-and-gifts",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Table of client requests, with the ruling on each filled in line by line",
+    "question": "MCQ-AUD-00018",
+    "chapter": "Code of Professional Conduct",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services",
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#fees",
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#gifts-and-entertainment",
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#actual-or-threatened-litigation"
+    ]
+  },
+  {
+    "number": "2.4",
+    "title": "Client secrets, client records, and referral fees",
+    "folder": "2-4-client-secrets-records-and-referral-fees",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Folder of client papers sorted into must return, may charge for, and may keep",
+    "question": "MCQ-AUD-00028",
+    "simulation": "TBS-AUD-00071",
+    "chapter": "Code of Professional Conduct",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#confidential-client-information-including-ai-and-other-tools",
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#client-records-requests",
+      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#referral-fees"
+    ]
+  },
+  {
+    "number": "2.5",
+    "title": "What the SEC and PCAOB add for public companies",
+    "folder": "2-5-sec-and-pcaob-independence-rules",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Table of services against two columns, private client and issuer, that fills in yes and no",
+    "question": "MCQ-AUD-00057",
+    "simulation": "TBS-AUD-00002",
+    "chapter": "SEC, PCAOB, and Other Independence Rules",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#sec-independence-rules",
+      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#services-an-issuers-auditor-may-not-provide",
+      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-audit-committees-role",
+      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-rules-on-tax-services"
+    ]
+  },
+  {
+    "number": "2.6",
+    "title": "Partner rotation and the cooling-off year",
+    "folder": "2-6-partner-rotation-and-cooling-off",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Timeline of ten audits, with one bar for each partner's years on and years off",
+    "question": "MCQ-AUD-00062",
+    "chapter": "SEC, PCAOB, and Other Independence Rules",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#partner-rotation",
+      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#employment-cooling-off"
+    ]
+  },
+  {
+    "number": "2.7",
+    "title": "One auditor, four rulebooks: AICPA, SEC, GAO, and DOL",
+    "folder": "2-7-independence-under-four-rulebooks",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Matrix of four rulebooks against one set of facts, a column ruled at a time",
+    "question": "MCQ-AUD-00053",
+    "simulation": "TBS-AUD-00052",
+    "chapter": "SEC, PCAOB, and Other Independence Rules",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-sets-the-rules",
+      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#government-auditing-standards-gao",
+      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#department-of-labor-erisa-plan-audits"
+    ]
+  },
+  {
+    "number": "3.1",
+    "title": "Should we take this client?",
+    "folder": "3-1-accepting-an-audit-client",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Three questions in a row with an exit after each, and the predecessor's answer marked up",
+    "question": "MCQ-AUD-00103",
+    "chapter": "Engagement Acceptance and Terms",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit",
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#deciding-whether-to-accept-the-client",
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#communicating-with-the-predecessor-auditor"
+    ]
+  },
+  {
+    "number": "3.2",
+    "title": "The engagement letter, clause by clause",
+    "folder": "3-2-the-audit-engagement-letter",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A real engagement letter marked up, then a client's request to downgrade the audit",
+    "question": "MCQ-AUD-00939",
+    "simulation": "TBS-AUD-00004",
+    "chapter": "Engagement Acceptance and Terms",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter",
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement",
+      "/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter"
+    ]
+  },
+  {
+    "number": "3.3",
+    "title": "Simulation: review a draft engagement letter",
+    "folder": "3-3-review-a-draft-engagement-letter",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-AUD-00003",
+    "chapter": "Engagement Acceptance and Terms",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter"
+    ]
+  },
+  {
+    "number": "3.4",
+    "title": "Workpapers: could a stranger follow your work?",
+    "folder": "3-4-audit-workpapers",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "One thin workpaper, rebuilt line by line until an experienced auditor could follow it",
+    "question": "MCQ-AUD-01316",
+    "simulation": "TBS-AUD-00006",
+    "chapter": "Engagement Documentation",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-experienced-auditor-standard",
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-documentation-must-show",
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#significant-matters-and-judgments",
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-the-file-need-not-contain"
+    ]
+  },
+  {
+    "number": "3.5",
+    "title": "Closing the audit file: 60 days or 14",
+    "folder": "3-5-closing-the-audit-file",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Two timelines, one for a nonissuer and one for an issuer, from report date to the end of retention",
+    "question": "MCQ-AUD-01350",
+    "chapter": "Engagement Documentation",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention",
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-report-date-and-the-assembly-period",
+      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#changes-after-the-documentation-completion-date",
+      "/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-documentation-basics"
+    ]
+  },
+  {
+    "number": "3.6",
+    "title": "What the audit committee hears, and when",
+    "folder": "3-6-what-the-audit-committee-hears",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Conversation along the audit's timeline: messages before, during, and after the fieldwork",
+    "question": "MCQ-AUD-01032",
+    "simulation": "TBS-AUD-00005",
+    "chapter": "Communications with Audit Committees",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/communications-with-audit-committees#what-the-auditor-communicates",
+      "/aud/completing-the-audit-and-reporting/communications-with-audit-committees#planned-scope-and-timing",
+      "/aud/completing-the-audit-and-reporting/communications-with-audit-committees#significant-findings-from-the-audit",
+      "/aud/completing-the-audit-and-reporting/communications-with-audit-committees#form-and-timing",
+      "/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing"
+    ]
+  },
+  {
+    "number": "3.7",
+    "title": "Who checks the auditors? Quality management",
+    "folder": "3-7-quality-management",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Org chart of a firm, with the quality system above it and the second reviewer beside the partner",
+    "question": "MCQ-AUD-00157",
+    "simulation": "TBS-AUD-00051",
+    "chapter": "Quality Management",
+    "sources": [
+      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-firms-system-of-quality-management",
+      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#eight-components",
+      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#engagement-quality-reviews",
+      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#which-engagements-need-one",
+      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#who-can-serve",
+      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-pcaobs-qc-1000"
+    ]
+  },
+  {
+    "number": "4.1",
+    "title": "Audit strategy and audit plan: fix last year's file",
+    "folder": "4-1-audit-strategy-and-audit-plan",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Last year's plan marked up for what changed, with each note moved to the strategy or the plan",
+    "question": "MCQ-AUD-00177",
+    "simulation": "TBS-AUD-00007",
+    "chapter": "Planning the Audit",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/planning-the-audit#overall-audit-strategy",
+      "/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-plan",
+      "/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year"
+    ]
+  },
+  {
+    "number": "4.2",
+    "title": "Demand, elasticity, and the business cycle for auditors",
+    "folder": "4-2-demand-elasticity-and-the-business-cycle",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Demand curve and business cycle drawn as charts, with a tent maker's revenue moving along them",
+    "question": "MCQ-AUD-00200",
+    "simulation": "TBS-AUD-00054",
+    "chapter": "Understanding the Entity and Its Environment",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#economic-concepts-the-exam-tests",
+      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#income-and-cross-price-elasticity",
+      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#external-factors"
+    ]
+  },
+  {
+    "number": "4.3",
+    "title": "Read a business and name its risks",
+    "folder": "4-3-business-risks-and-misstatement-risks",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Page of facts about one company, with lines from each fact to an account and an assertion",
+    "question": "MCQ-AUD-00203",
+    "chapter": "Understanding the Entity and Its Environment",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-factors",
+      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#business-risks-and-risks-of-material-misstatement",
+      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#measures-used-to-assess-financial-performance"
+    ]
+  },
+  {
+    "number": "4.4",
+    "title": "Sarbanes-Oxley: who signs, who watches, who tests",
+    "folder": "4-4-sarbanes-oxley-who-signs-and-who-tests",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Org chart of a public company, with a section number pinned to each job",
+    "question": "MCQ-AUD-00215",
+    "simulation": "TBS-AUD-00073",
+    "chapter": "Understanding the Entity and Its Environment",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#corporate-governance-under-the-sarbanes-oxley-act"
+    ]
+  },
+  {
+    "number": "4.5",
+    "title": "Materiality 1: from a benchmark to a number",
+    "folder": "4-5-materiality-from-a-benchmark",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Statement of income with one line picked as the benchmark, and the computation beside it",
+    "question": "MCQ-AUD-00224",
+    "simulation": "TBS-AUD-00015",
+    "chapter": "Materiality",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/materiality#what-materiality-means",
+      "/aud/audit-planning-and-risk-assessment/materiality#materiality-for-the-financial-statements-as-a-whole",
+      "/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks"
+    ]
+  },
+  {
+    "number": "4.6",
+    "title": "Materiality 2: performance materiality, and changing your mind",
+    "folder": "4-6-performance-materiality-and-revisions",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Bar in parts: overall materiality, the cushion, and what is left for each account, then the same bar shrinking",
+    "question": "MCQ-AUD-00226",
+    "simulation": "TBS-AUD-00016",
+    "chapter": "Materiality",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/materiality#performance-materiality",
+      "/aud/audit-planning-and-risk-assessment/materiality#tolerable-misstatement",
+      "/aud/audit-planning-and-risk-assessment/materiality#revising-materiality-during-the-audit"
+    ]
+  },
+  {
+    "number": "5.1",
+    "title": "The audit risk model, with numbers",
+    "folder": "5-1-the-audit-risk-model",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Bridge that starts at inherent risk and steps down to audit risk, worked twice",
+    "question": "MCQ-AUD-00239",
+    "chapter": "Risk Assessment Procedures",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-audit-risk-model",
+      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#control-risk",
+      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response"
+    ]
+  },
+  {
+    "number": "5.2",
+    "title": "Inherent risk: place it on the spectrum",
+    "folder": "5-2-the-inherent-risk-spectrum",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A sliding scale from low to high, with five accounts placed and the significant risks marked",
+    "question": "MCQ-AUD-00247",
+    "chapter": "Risk Assessment Procedures",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#inherent-risk-and-the-inherent-risk-factors",
+      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#significant-risks",
+      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-stand-back-requirement"
+    ]
+  },
+  {
+    "number": "5.3",
+    "title": "From a risk to the right procedure",
+    "folder": "5-3-from-a-risk-to-a-procedure",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Table of four risks, with the nature, timing, and extent of the answer filled in for each",
+    "question": "MCQ-AUD-00523",
+    "simulation": "TBS-AUD-00018",
+    "chapter": "Risk Assessment Procedures",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response",
+      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#financial-statement-level-and-assertion-level",
+      "/aud/audit-evidence-and-procedures/substantive-procedures#nature-timing-and-extent"
+    ]
+  },
+  {
+    "number": "5.4",
+    "title": "The fraud triangle and the clerk who paid himself",
+    "folder": "5-4-the-fraud-triangle",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Triangle that fills in one side at a time from the facts of a case, then the auditor's steps",
+    "question": "MCQ-AUD-00258",
+    "simulation": "TBS-AUD-00017",
+    "chapter": "Fraud Risk",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/fraud-risk#two-types-of-fraud",
+      "/aud/audit-planning-and-risk-assessment/fraud-risk#the-fraud-triangle",
+      "/aud/audit-planning-and-risk-assessment/fraud-risk#the-auditors-required-steps",
+      "/aud/audit-planning-and-risk-assessment/fraud-risk#5-respond-to-the-assessed-risks"
+    ]
+  },
+  {
+    "number": "5.5",
+    "title": "Management override: three tests in every audit",
+    "folder": "5-5-management-override-and-journal-entries",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Late journal entry marked up: who posted it, when, and why it matters",
+    "question": "MCQ-AUD-00326",
+    "simulation": "TBS-AUD-00074",
+    "chapter": "Limitations of Controls and Management Override",
+    "sources": [
+      "/aud/internal-control/limitations-of-controls-and-management-override#how-management-override-happens",
+      "/aud/internal-control/limitations-of-controls-and-management-override#required-audit-procedures",
+      "/aud/internal-control/limitations-of-controls-and-management-override#1-test-the-appropriateness-of-journal-entries-and-other-adjustments",
+      "/aud/internal-control/limitations-of-controls-and-management-override#2-review-accounting-estimates-for-bias"
+    ]
+  },
+  {
+    "number": "5.6",
+    "title": "The client broke a law. Now what?",
+    "folder": "5-6-when-a-client-breaks-a-law",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two columns, laws that set amounts and laws that do not, then a chain of who must be told",
+    "question": "MCQ-AUD-00276",
+    "simulation": "TBS-AUD-00055",
+    "chapter": "Compliance with Laws and Regulations",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#two-categories-of-laws-and-regulations",
+      "/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#when-noncompliance-is-identified-or-suspected",
+      "/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#outside-the-entity",
+      "/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#section-10a-for-issuer-audits"
+    ]
+  },
+  {
+    "number": "6.1",
+    "title": "The five parts of COSO in one small company",
+    "folder": "6-1-the-coso-framework",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Cube turned into five floors of a building, each lit with one control from the same company",
+    "question": "MCQ-AUD-00312",
+    "simulation": "TBS-AUD-00008",
+    "chapter": "COSO Framework",
+    "sources": [
+      "/aud/internal-control/coso-framework#how-the-framework-is-built",
+      "/aud/internal-control/coso-framework#control-environment",
+      "/aud/internal-control/coso-framework#monitoring-activities",
+      "/aud/internal-control/coso-framework#control-activities"
+    ]
+  },
+  {
+    "number": "6.2",
+    "title": "Segregation of duties: spot the person with too much power",
+    "folder": "6-2-segregation-of-duties",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Table of four people against four duties, with the bad overlaps ringed and then moved",
+    "question": "MCQ-AUD-01408",
+    "chapter": "COSO Framework",
+    "sources": [
+      "/aud/internal-control/coso-framework#segregation-of-duties",
+      "/aud/internal-control/coso-framework#preventive-and-detective-controls"
+    ]
+  },
+  {
+    "number": "6.3",
+    "title": "IT general controls: who can change the program?",
+    "folder": "6-3-it-general-controls",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Path of one program change from request to production, with a gate at each step",
+    "question": "MCQ-AUD-00342",
+    "simulation": "TBS-AUD-00009",
+    "chapter": "Information Technology Controls",
+    "sources": [
+      "/aud/internal-control/information-technology-controls#general-it-controls",
+      "/aud/internal-control/information-technology-controls#managing-access",
+      "/aud/internal-control/information-technology-controls#managing-program-and-other-changes",
+      "/aud/internal-control/information-technology-controls#managing-it-operations"
+    ]
+  },
+  {
+    "number": "6.4",
+    "title": "Application controls: catch the bad batch",
+    "folder": "6-4-application-controls-and-batch-totals",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Batch of invoices with its record count, control total, and hash total worked line by line",
+    "question": "MCQ-AUD-00472",
+    "chapter": "Information Technology Controls",
+    "sources": [
+      "/aud/internal-control/information-technology-controls#application-controls",
+      "/aud/internal-control/information-technology-controls#automated-and-manual-controls",
+      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#hash-totals"
+    ]
+  },
+  {
+    "number": "6.5",
+    "title": "Draw the flowchart: from order to cash",
+    "folder": "6-5-flowchart-from-order-to-cash",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Flowchart built one shape at a time from a client's narrative, with the points where it could go wrong",
+    "question": "MCQ-AUD-00372",
+    "simulation": "TBS-AUD-00011",
+    "chapter": "Business Processes and Walkthroughs",
+    "sources": [
+      "/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process",
+      "/aud/internal-control/business-processes-and-walkthroughs#from-significant-accounts-to-processes",
+      "/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong",
+      "/aud/internal-control/controls-in-business-processes#the-clients-process-narrative"
+    ]
+  },
+  {
+    "number": "6.6",
+    "title": "Walk one sale through the system",
+    "folder": "6-6-walk-one-sale-through-the-system",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Sales order SO-48213 followed from document to document, with the spot where the credit limit was passed marked",
+    "question": "MCQ-AUD-00376",
+    "chapter": "Controls in Business Processes",
+    "sources": [
+      "/aud/internal-control/controls-in-business-processes#case-bear-co-order-to-cash",
+      "/aud/internal-control/controls-in-business-processes#walkthrough-notes-sales-order-so-48213",
+      "/aud/internal-control/business-processes-and-walkthroughs#performing-a-walkthrough",
+      "/aud/internal-control/business-processes-and-walkthroughs#steps-and-probing-questions"
+    ]
+  },
+  {
+    "number": "6.7",
+    "title": "Good design, bad design, or not in use?",
+    "folder": "6-7-control-design-and-implementation",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Risk and control matrix for the same case, with the conclusion on each control filled in",
+    "question": "MCQ-AUD-00404",
+    "chapter": "Controls in Business Processes",
+    "sources": [
+      "/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness",
+      "/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed",
+      "/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation",
+      "/aud/internal-control/controls-in-business-processes#risk-and-control-matrix"
+    ]
+  },
+  {
+    "number": "6.8",
+    "title": "Buying and paying: the three-way match",
+    "folder": "6-8-the-three-way-match",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Purchase order, receiving report, and invoice laid side by side and matched line by line",
+    "question": "MCQ-AUD-00730",
+    "simulation": "TBS-AUD-00012",
+    "chapter": "Auditing Payables and Expenses",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#controls-in-the-expenditure-cycle",
+      "/aud/internal-control/controls-in-business-processes#choosing-the-controls-to-test"
+    ]
+  },
+  {
+    "number": "6.9",
+    "title": "Simulation: walk through a payroll process",
+    "folder": "6-9-walk-through-a-payroll-process",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-AUD-00075",
+    "chapter": "Business Processes and Walkthroughs",
+    "sources": [
+      "/aud/internal-control/business-processes-and-walkthroughs#performing-a-walkthrough",
+      "/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong"
+    ]
+  },
+  {
+    "number": "6.10",
+    "title": "SOC 1 reports: relying on someone else's controls",
+    "folder": "6-10-soc-1-reports",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Timeline of the report's period against the client's year, with the gap shaded",
+    "question": "MCQ-AUD-00432",
+    "simulation": "TBS-AUD-00014",
+    "chapter": "SOC Reports",
+    "sources": [
+      "/aud/internal-control/soc-reports#type-1-and-type-2-reports",
+      "/aud/internal-control/soc-reports#using-a-soc-1-report",
+      "/aud/internal-control/soc-reports#gap-periods-and-bridge-letters",
+      "/aud/internal-control/soc-reports#complementary-user-entity-controls"
+    ]
+  },
+  {
+    "number": "7.1",
+    "title": "Which evidence would you trust?",
+    "folder": "7-1-which-audit-evidence-to-trust",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Ladder of six pieces of evidence for one balance, moved up and down until the order is right",
+    "question": "MCQ-AUD-00451",
+    "simulation": "TBS-AUD-00023",
+    "chapter": "Audit Evidence",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/audit-evidence#sufficiency-and-appropriateness",
+      "/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability",
+      "/aud/audit-evidence-and-procedures/audit-evidence#evidence-about-one-assertion-cannot-replace-another"
+    ]
+  },
+  {
+    "number": "7.2",
+    "title": "Vouching and tracing: which way are you going?",
+    "folder": "7-2-vouching-and-tracing",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Journal on one side and shipping documents on the other, with a line drawn each way",
+    "question": "MCQ-AUD-01487",
+    "chapter": "Audit Evidence",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/audit-evidence#direction-of-testing-vouching-and-tracing",
+      "/aud/audit-evidence-and-procedures/substantive-procedures#tests-of-details"
+    ]
+  },
+  {
+    "number": "7.3",
+    "title": "The interview: what did the sales manager just say?",
+    "folder": "7-3-the-audit-interview",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Transcript marked up, with the follow-up question written beside each marked answer",
+    "question": "MCQ-AUD-00456",
+    "chapter": "Audit Evidence",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/audit-evidence#inquiry-and-interviews",
+      "/aud/audit-evidence-and-procedures/audit-evidence#evaluating-evidence-with-skepticism"
+    ]
+  },
+  {
+    "number": "7.4",
+    "title": "Can you rely on this report?",
+    "folder": "7-4-reliability-of-client-reports",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Client schedule with four checks run across it, one of which fails",
+    "question": "MCQ-AUD-00484",
+    "simulation": "TBS-AUD-00056",
+    "chapter": "Reliability of Data and Information",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#attributes-of-reliable-data",
+      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#procedures-to-validate-reliability",
+      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#validating-search-or-query-criteria",
+      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#applying-the-four-attributes-to-an-ai-generated-schedule"
+    ]
+  },
+  {
+    "number": "7.5",
+    "title": "Ask for the data, then clean it",
+    "folder": "7-5-requesting-and-cleaning-audit-data",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two tables joined on a key, with the duplicate, the blank, and the wrong date fixed",
+    "question": "MCQ-AUD-00487",
+    "simulation": "TBS-AUD-00066",
+    "chapter": "Audit Data Analytics",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/audit-data-analytics#requesting-data",
+      "/aud/audit-evidence-and-procedures/audit-data-analytics#transforming-data",
+      "/aud/audit-evidence-and-procedures/audit-data-analytics#relational-databases",
+      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#reconciling-to-control-totals"
+    ]
+  },
+  {
+    "number": "7.6",
+    "title": "Reading an audit data analytic",
+    "folder": "7-6-reading-an-audit-data-analytic",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Scatter chart of a year of sales, with the outliers ringed and sorted into errors and explanations",
+    "question": "MCQ-AUD-00552",
+    "chapter": "Audit Data Analytics",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/audit-data-analytics#four-categories-of-analytics",
+      "/aud/audit-evidence-and-procedures/audit-data-analytics#visualizations",
+      "/aud/audit-evidence-and-procedures/audit-data-analytics#evaluating-exceptions",
+      "/aud/audit-evidence-and-procedures/audit-data-analytics#putting-it-together-auditing-revenue-at-grizzly-inc"
+    ]
+  },
+  {
+    "number": "7.7",
+    "title": "Simulation: test the journal entries",
+    "folder": "7-7-test-the-journal-entries",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-AUD-00022",
+    "chapter": "Audit Data Analytics",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/audit-data-analytics#journal-entry-analytics"
+    ]
+  },
+  {
+    "number": "8.1",
+    "title": "Testing a control: how, when, and how often",
+    "folder": "8-1-testing-a-control",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Timeline of the year with the interim test and the months left over shaded",
+    "question": "MCQ-AUD-00495",
+    "simulation": "TBS-AUD-00026",
+    "chapter": "Tests of Controls",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/tests-of-controls#when-tests-of-controls-are-required",
+      "/aud/audit-evidence-and-procedures/tests-of-controls#procedures-used-to-test-controls",
+      "/aud/audit-evidence-and-procedures/tests-of-controls#testing-at-an-interim-date",
+      "/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits"
+    ]
+  },
+  {
+    "number": "8.2",
+    "title": "Substantive analytical procedures: expect a number first",
+    "folder": "8-2-substantive-analytical-procedures",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Rent from 400 apartments, expected against recorded, with the threshold as a band around the expectation",
+    "question": "MCQ-AUD-00532",
+    "simulation": "TBS-AUD-00027",
+    "chapter": "Analytical Procedures",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/analytical-procedures#step-1-determine-suitability",
+      "/aud/audit-evidence-and-procedures/analytical-procedures#step-5-investigate-significant-differences",
+      "/aud/audit-evidence-and-procedures/analytical-procedures#worked-example"
+    ]
+  },
+  {
+    "number": "8.3",
+    "title": "Ratios that point to trouble, at the start and at the end",
+    "folder": "8-3-ratios-that-point-to-trouble",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two years in columns, with days in receivables and gross margin computed and read",
+    "question": "MCQ-AUD-00525",
+    "simulation": "TBS-AUD-00010",
+    "chapter": "Analytical Procedures",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/analytical-procedures#ratios-that-point-to-misstatements",
+      "/aud/audit-evidence-and-procedures/analytical-procedures#analytical-procedures-in-risk-assessment",
+      "/aud/audit-evidence-and-procedures/analytical-procedures#the-overall-review-near-the-end-of-the-audit"
+    ]
+  },
+  {
+    "number": "8.4",
+    "title": "Confirmations 1: keep control of the request",
+    "folder": "8-4-confirmations-control-the-request",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Path of one request from the auditor to the bank and back, with the places a client could step in",
+    "question": "MCQ-AUD-00570",
+    "simulation": "TBS-AUD-00067",
+    "chapter": "External Confirmations",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/external-confirmations#forms-of-confirmation-requests",
+      "/aud/audit-evidence-and-procedures/external-confirmations#maintaining-control-over-the-process",
+      "/aud/audit-evidence-and-procedures/external-confirmations#when-confirmations-are-required"
+    ]
+  },
+  {
+    "number": "8.5",
+    "title": "Confirmations 2: what the replies tell you",
+    "folder": "8-5-confirmations-read-the-replies",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Five replies as marked-up slips, each sorted into timing, misstatement, or follow up",
+    "question": "MCQ-AUD-00577",
+    "simulation": "TBS-AUD-00028",
+    "chapter": "External Confirmations",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/external-confirmations#exceptions",
+      "/aud/audit-evidence-and-procedures/external-confirmations#nonresponses",
+      "/aud/audit-evidence-and-procedures/external-confirmations#is-the-response-reliable",
+      "/aud/audit-evidence-and-procedures/external-confirmations#requests-returned-undelivered"
+    ]
+  },
+  {
+    "number": "8.6",
+    "title": "Internal auditors and specialists: how much can you lean on them?",
+    "folder": "8-6-internal-auditors-and-specialists",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Scale that tips as competence, objectivity, and the risk of the area change",
+    "question": "MCQ-AUD-00585",
+    "simulation": "TBS-AUD-00019",
+    "chapter": "Using the Work of Others",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/using-the-work-of-others#evaluating-the-function",
+      "/aud/audit-evidence-and-procedures/using-the-work-of-others#how-much-to-use",
+      "/aud/audit-evidence-and-procedures/using-the-work-of-others#direct-assistance",
+      "/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-specialists"
+    ]
+  },
+  {
+    "number": "8.7",
+    "title": "Group audits: who does the work, and who signs",
+    "folder": "8-7-group-audits",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Parent and three subsidiaries, each with its auditor, and the two forms the report can take",
+    "question": "MCQ-AUD-01555",
+    "simulation": "TBS-AUD-00065",
+    "chapter": "Using the Work of Others",
+    "sources": [
+      "/aud/audit-evidence-and-procedures/using-the-work-of-others#group-audits",
+      "/aud/audit-evidence-and-procedures/using-the-work-of-others#key-ideas-in-sas-149",
+      "/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor",
+      "/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149"
+    ]
+  },
+  {
+    "number": "9.1",
+    "title": "Sampling: four ways a sample can mislead you",
+    "folder": "9-1-four-sampling-risks",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Two by two grid of what the sample says and what is true, for controls and for balances",
+    "question": "MCQ-AUD-00611",
+    "simulation": "TBS-AUD-00077",
+    "chapter": "Audit Sampling Concepts",
+    "sources": [
+      "/aud/audit-sampling/audit-sampling-concepts#the-four-sampling-risks",
+      "/aud/audit-sampling/audit-sampling-concepts#sampling-risk-and-nonsampling-risk",
+      "/aud/audit-sampling/audit-sampling-concepts#matching-the-method-to-the-procedure"
+    ]
+  },
+  {
+    "number": "9.2",
+    "title": "Attribute sampling 1: how many items to test",
+    "folder": "9-2-attribute-sampling-sample-size",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Sample size table read by row and column, then a bar that grows and shrinks with each factor",
+    "question": "MCQ-AUD-00626",
+    "chapter": "Sampling for Tests of Controls",
+    "sources": [
+      "/aud/audit-sampling/sampling-for-tests-of-controls#determining-the-sample-size",
+      "/aud/audit-sampling/sampling-for-tests-of-controls#tolerable-deviation-rate",
+      "/aud/audit-sampling/sampling-for-tests-of-controls#factors-that-drive-sample-size"
+    ]
+  },
+  {
+    "number": "9.3",
+    "title": "Attribute sampling 2: did the control pass?",
+    "folder": "9-3-attribute-sampling-did-the-control-pass",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Deviation rate and its allowance stacked in a bar against the tolerable rate, for one deviation and then two",
+    "question": "MCQ-AUD-00620",
+    "simulation": "TBS-AUD-00024",
+    "chapter": "Sampling for Tests of Controls",
+    "sources": [
+      "/aud/audit-sampling/sampling-for-tests-of-controls#evaluating-the-results",
+      "/aud/audit-sampling/sampling-for-tests-of-controls#worked-example-honey-entertainment",
+      "/aud/audit-sampling/sampling-for-tests-of-controls#when-the-control-fails",
+      "/aud/audit-sampling/sampling-for-tests-of-controls#testing-several-attributes-with-one-sample"
+    ]
+  },
+  {
+    "number": "9.4",
+    "title": "Monetary unit sampling: every dollar gets a number",
+    "folder": "9-4-monetary-unit-sampling",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Long bar of invoices with a marker at every interval, then the errors found and projected",
+    "question": "MCQ-AUD-00645",
+    "simulation": "TBS-AUD-00025",
+    "chapter": "Sampling for Substantive Tests",
+    "sources": [
+      "/aud/audit-sampling/sampling-for-substantive-tests#probability-proportional-to-size-pps-sampling",
+      "/aud/audit-sampling/sampling-for-substantive-tests#sample-size-and-sampling-interval",
+      "/aud/audit-sampling/sampling-for-substantive-tests#selecting-the-sample",
+      "/aud/audit-sampling/sampling-for-substantive-tests#evaluating-a-pps-sample"
+    ]
+  },
+  {
+    "number": "9.5",
+    "title": "Ratio, difference, and mean: project the error three ways",
+    "folder": "9-5-ratio-difference-and-mean-estimation",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "One sample projected three ways in a table, with a chart of the strata",
+    "question": "MCQ-AUD-00647",
+    "simulation": "TBS-AUD-00038",
+    "chapter": "Sampling for Substantive Tests",
+    "sources": [
+      "/aud/audit-sampling/sampling-for-substantive-tests#mean-per-unit-estimation",
+      "/aud/audit-sampling/sampling-for-substantive-tests#ratio-estimation",
+      "/aud/audit-sampling/sampling-for-substantive-tests#difference-estimation",
+      "/aud/audit-sampling/sampling-for-substantive-tests#stratification"
+    ]
+  },
+  {
+    "number": "10.1",
+    "title": "Lapping and kiting: money that is in two places",
+    "folder": "10-1-lapping-and-kiting",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two bank accounts and a calendar, with one check moving between them over the year-end",
+    "question": "MCQ-AUD-00664",
+    "chapter": "Auditing Cash and Investments",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#cash-fraud-schemes",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#lapping",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#kiting"
+    ]
+  },
+  {
+    "number": "10.2",
+    "title": "Simulation: a bank reconciliation and four transfers",
+    "folder": "10-2-bank-reconciliation-cutoff-statement-and-transfers",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-AUD-00078",
+    "chapter": "Auditing Cash and Investments",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#testing-the-bank-reconciliation",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#kiting"
+    ]
+  },
+  {
+    "number": "10.3",
+    "title": "Investments: test a price nobody quotes",
+    "folder": "10-3-auditing-investment-prices",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Portfolio table with the evidence for each level filled in, and the hardest price recomputed",
+    "question": "MCQ-AUD-00671",
+    "simulation": "TBS-AUD-00057",
+    "chapter": "Auditing Cash and Investments",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#investments-in-securities",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#fair-value-audit-considerations",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#pricing-services-and-broker-quotes",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#example-grizzly-industries-portfolio"
+    ]
+  },
+  {
+    "number": "10.4",
+    "title": "Revenue: the risk you presume is there",
+    "folder": "10-4-auditing-revenue-and-cutoff",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Year-end line on a calendar, with shipments and invoices on each side of it",
+    "question": "MCQ-AUD-00684",
+    "simulation": "TBS-AUD-00076",
+    "chapter": "Fraud Risk",
+    "sources": [
+      "/aud/audit-planning-and-risk-assessment/fraud-risk#revenue-recognition-a-presumed-fraud-risk",
+      "/aud/audit-planning-and-risk-assessment/fraud-risk#analytical-procedures-that-point-to-revenue-fraud",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cutoff",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#bill-and-hold-arrangements"
+    ]
+  },
+  {
+    "number": "10.5",
+    "title": "The inventory count: watch, test, and tie it out",
+    "folder": "10-5-observing-the-inventory-count",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Warehouse floor and count sheet side by side, with test counts drawn both ways",
+    "question": "MCQ-AUD-00700",
+    "simulation": "TBS-AUD-00058",
+    "chapter": "Auditing Inventory and Cost of Sales",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#observing-the-physical-count",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#rolling-an-early-count-forward"
+    ]
+  },
+  {
+    "number": "10.6",
+    "title": "Inventory you cannot see: warehouses, consignments, and goods in transit",
+    "folder": "10-6-inventory-held-elsewhere",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Map of where one company's goods are, each place ruled in or out of the count",
+    "question": "MCQ-AUD-00702",
+    "chapter": "Auditing Inventory and Cost of Sales",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#inventory-held-by-others",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cutoff-and-ownership",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#valuation"
+    ]
+  },
+  {
+    "number": "10.7",
+    "title": "Property and equipment: work the rollforward",
+    "folder": "10-7-auditing-property-and-equipment",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Rollforward bridge from opening to closing balance, with a test hung on each step",
+    "question": "MCQ-AUD-00719",
+    "simulation": "TBS-AUD-00029",
+    "chapter": "Auditing Property, Plant, and Equipment",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#starting-with-the-rollforward",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#vouching-additions",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#reviewing-disposals",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#searching-repairs-expense-for-capital-items"
+    ]
+  },
+  {
+    "number": "11.1",
+    "title": "The search for unrecorded liabilities",
+    "folder": "11-1-the-search-for-unrecorded-liabilities",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "January payments listed beside the December payables, with the missing ones marked",
+    "question": "MCQ-AUD-00733",
+    "simulation": "TBS-AUD-00021",
+    "chapter": "Auditing Payables and Expenses",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#vendor-statements",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#confirming-accounts-payable"
+    ]
+  },
+  {
+    "number": "11.2",
+    "title": "Debt and equity: read the contract, then test the covenant",
+    "folder": "11-2-auditing-debt-equity-and-covenants",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Loan agreement marked up, and the covenant computed under it",
+    "question": "MCQ-AUD-00744",
+    "simulation": "TBS-AUD-00030",
+    "chapter": "Auditing Debt and Equity",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#debt",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#confirmation-and-documents",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#analytical-procedures-on-interest-expense"
+    ]
+  },
+  {
+    "number": "11.3",
+    "title": "Accounting estimates 1: three ways to test a guess",
+    "folder": "11-3-estimates-three-ways-to-test",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Warranty reserve rebuilt three ways in columns that should meet",
+    "question": "MCQ-AUD-00761",
+    "simulation": "TBS-AUD-00064",
+    "chapter": "Auditing Accounting Estimates",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#why-estimates-carry-risk",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#three-ways-to-respond",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#example-bear-cos-warranty-reserve"
+    ]
+  },
+  {
+    "number": "11.4",
+    "title": "Accounting estimates 2: outside the range, and always the same way",
+    "folder": "11-4-estimates-ranges-and-bias",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Number line with the auditor's range and management's point, for four estimates at once",
+    "question": "MCQ-AUD-00768",
+    "simulation": "TBS-AUD-00037",
+    "chapter": "Auditing Accounting Estimates",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-managements-amount-falls-outside-the-range",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#contradictory-evidence-and-specialists",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#indicators-of-management-bias"
+    ]
+  },
+  {
+    "number": "11.5",
+    "title": "What the lawyer's letter really says",
+    "folder": "11-5-the-lawyers-letter",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Lawyer's reply marked up phrase by phrase, with the accounting beside each",
+    "question": "MCQ-AUD-00783",
+    "simulation": "TBS-AUD-00035",
+    "chapter": "Litigation, Claims, and Assessments",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#procedures-to-detect-litigation",
+      "/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#the-letter-of-audit-inquiry",
+      "/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#limits-on-the-lawyers-response",
+      "/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#reading-the-lawyers-evaluation"
+    ]
+  },
+  {
+    "number": "11.6",
+    "title": "Related parties: find the deal behind the deal",
+    "folder": "11-6-auditing-related-parties",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Map of a company, its owner, and the owner's family, with an undisclosed line that appears",
+    "question": "MCQ-AUD-00796",
+    "simulation": "TBS-AUD-00063",
+    "chapter": "Auditing Related Parties",
+    "sources": [
+      "/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions",
+      "/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#responding-to-related-party-transactions"
+    ]
+  },
+  {
+    "number": "12.1",
+    "title": "After year-end: adjust, disclose, or leave it out?",
+    "folder": "12-1-subsequent-events-adjust-or-disclose",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Timeline from year-end to the report, with five events sorted as they arrive",
+    "question": "MCQ-AUD-00807",
+    "simulation": "TBS-AUD-00031",
+    "chapter": "Subsequent Events",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/subsequent-events#two-types-of-subsequent-events",
+      "/aud/completing-the-audit-and-reporting/subsequent-events#procedures-to-identify-subsequent-events",
+      "/aud/completing-the-audit-and-reporting/subsequent-events#prices-and-rates-that-change-after-year-end"
+    ]
+  },
+  {
+    "number": "12.2",
+    "title": "Facts that surface after the report is signed",
+    "folder": "12-2-facts-found-after-the-audit-report",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "One line of dates cut at the report date and the release date, with a different duty in each stretch",
+    "question": "MCQ-AUD-00815",
+    "simulation": "TBS-AUD-00079",
+    "chapter": "Subsequent Events",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/subsequent-events#the-report-date-ends-the-search",
+      "/aud/completing-the-audit-and-reporting/subsequent-events#before-the-report-is-released",
+      "/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released",
+      "/aud/completing-the-audit-and-reporting/subsequent-events#omitted-procedures-discovered-after-the-report-release-date",
+      "/aud/completing-the-audit-and-reporting/subsequent-events#dual-dating"
+    ]
+  },
+  {
+    "number": "12.3",
+    "title": "Going concern: will it last another year?",
+    "folder": "12-3-going-concern",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Cash running down month by month in a chart, then management's plan tested against it",
+    "question": "MCQ-AUD-00838",
+    "simulation": "TBS-AUD-00032",
+    "chapter": "Going Concern",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/going-concern#conditions-and-events-that-may-raise-substantial-doubt",
+      "/aud/completing-the-audit-and-reporting/going-concern#the-look-ahead-period",
+      "/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans",
+      "/aud/completing-the-audit-and-reporting/going-concern#reporting"
+    ]
+  },
+  {
+    "number": "12.4",
+    "title": "The representation letter: what management must put in writing",
+    "folder": "12-4-the-representation-letter",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Representation letter marked up: the date, the signers, and the line that management wants to soften",
+    "question": "MCQ-AUD-00963",
+    "simulation": "TBS-AUD-00033",
+    "chapter": "Written Representations",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/written-representations#representations-the-auditor-must-request",
+      "/aud/completing-the-audit-and-reporting/written-representations#date-and-periods-covered",
+      "/aud/completing-the-audit-and-reporting/written-representations#refusal-to-provide-representations",
+      "/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter"
+    ]
+  },
+  {
+    "number": "12.5",
+    "title": "Add up the errors: the summary of misstatements",
+    "folder": "12-5-the-summary-of-misstatements",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Summary schedule filled in line by line, with the total held up against materiality",
+    "question": "MCQ-AUD-01781",
+    "simulation": "TBS-AUD-00069",
+    "chapter": "Misstatements and Internal Control Deficiencies",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#types-of-misstatements",
+      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-uncorrected-misstatements",
+      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#example-summary-of-uncorrected-misstatements",
+      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors"
+    ]
+  },
+  {
+    "number": "12.6",
+    "title": "Simulation: uncorrected misstatements and a loan covenant",
+    "folder": "12-6-uncorrected-misstatements-and-a-loan-covenant",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-AUD-00034",
+    "chapter": "Misstatements and Internal Control Deficiencies",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-uncorrected-misstatements",
+      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors"
+    ]
+  },
+  {
+    "number": "12.7",
+    "title": "How bad is this control problem?",
+    "folder": "12-7-how-bad-is-this-control-problem",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Chart of likelihood against size, with four deficiencies plotted and one moved by a compensating control",
+    "question": "MCQ-AUD-01787",
+    "simulation": "TBS-AUD-00013",
+    "chapter": "Misstatements and Internal Control Deficiencies",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-severity",
+      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-deficiencies-in-combination",
+      "/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies",
+      "/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#indicators-of-a-material-weakness"
+    ]
+  },
+  {
+    "number": "13.1",
+    "title": "Build the auditor's report",
+    "folder": "13-1-build-the-auditors-report",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Blank letterhead that fills in section by section, with the reason for each",
+    "question": "MCQ-AUD-00925",
+    "chapter": "Audit Reports: Unmodified and Modified Opinions",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-unmodified-opinion",
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-nonissuer-report",
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#dating-the-report",
+      "/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion"
+    ]
+  },
+  {
+    "number": "13.2",
+    "title": "The public company report and its critical audit matters",
+    "folder": "13-2-the-issuer-report-and-critical-audit-matters",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A real public report marked up, then two filters that decide what becomes a critical audit matter",
+    "question": "MCQ-AUD-00889",
+    "simulation": "TBS-AUD-00042",
+    "chapter": "Audit Reports: Unmodified and Modified Opinions",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report",
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#critical-audit-matters-issuers",
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#cam-wording-and-documentation"
+    ]
+  },
+  {
+    "number": "13.3",
+    "title": "Which opinion? Material, pervasive, or neither",
+    "folder": "13-3-which-audit-opinion",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two by two grid of cause and reach, with four cases placed in it",
+    "question": "MCQ-AUD-00896",
+    "simulation": "TBS-AUD-00039",
+    "chapter": "Audit Reports: Unmodified and Modified Opinions",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#modified-opinions",
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-statements-are-misstated",
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-auditor-cannot-obtain-enough-evidence",
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes"
+    ]
+  },
+  {
+    "number": "13.4",
+    "title": "Simulation: write a qualified report",
+    "folder": "13-4-write-a-qualified-report",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-AUD-00043",
+    "chapter": "Audit Reports: Unmodified and Modified Opinions",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#describing-the-matter-in-the-basis-section",
+      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes"
+    ]
+  },
+  {
+    "number": "13.5",
+    "title": "Emphasis of matter or other matter?",
+    "folder": "13-5-emphasis-of-matter-or-other-matter",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Report page with an empty slot, and six paragraphs to place in it or leave out",
+    "question": "MCQ-AUD-01893",
+    "simulation": "TBS-AUD-00040",
+    "chapter": "Emphasis of Matter and Other Matter Paragraphs",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#emphasis-of-matter-paragraphs-nonissuers",
+      "/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#other-matter-paragraphs-nonissuers",
+      "/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#telling-them-apart"
+    ]
+  },
+  {
+    "number": "13.6",
+    "title": "Reporting on internal control: one weakness is enough",
+    "folder": "13-6-reporting-on-internal-control",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two reports side by side, one on the statements and one on controls, with the opinions that can differ",
+    "question": "MCQ-AUD-01015",
+    "simulation": "TBS-AUD-00080",
+    "chapter": "Reporting on Internal Control",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach",
+      "/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-opinion-on-internal-control",
+      "/aud/completing-the-audit-and-reporting/reporting-on-internal-control#managements-report-on-icfr",
+      "/aud/completing-the-audit-and-reporting/reporting-on-internal-control#how-the-two-opinions-relate",
+      "/aud/completing-the-audit-and-reporting/reporting-on-internal-control#combined-or-separate-reports"
+    ]
+  },
+  {
+    "number": "14.1",
+    "title": "Two years, one report: comparatives and consistency",
+    "folder": "14-1-comparative-statements-and-consistency",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two columns of years, with the auditor and the opinion on each, and a paragraph added for each change",
+    "question": "MCQ-AUD-01058",
+    "simulation": "TBS-AUD-00047",
+    "chapter": "Comparative Statements and Consistency",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#what-affects-consistency",
+      "/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#change-in-accounting-principle",
+      "/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter",
+      "/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-on-prior-periods",
+      "/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#a-predecessor-audited-the-prior-period"
+    ]
+  },
+  {
+    "number": "14.2",
+    "title": "Everything else in the annual report",
+    "folder": "14-2-other-and-supplementary-information",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Annual report opened like a book, with each part sorted into three duties",
+    "question": "MCQ-AUD-01078",
+    "simulation": "TBS-AUD-00046",
+    "chapter": "Other Information in Audited Documents",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#the-auditors-responsibilities",
+      "/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#identifying-the-annual-report",
+      "/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#responding-to-a-problem",
+      "/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories",
+      "/aud/completing-the-audit-and-reporting/supplementary-information#sorting-a-governments-annual-comprehensive-financial-report"
+    ]
+  },
+  {
+    "number": "14.3",
+    "title": "Reviewing a quarter: interim reviews",
+    "folder": "14-3-interim-reviews",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Four quarters in columns, with the margin that falls and the question it raises",
+    "question": "MCQ-AUD-01094",
+    "chapter": "Review of Interim Financial Information",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#what-a-review-is",
+      "/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#procedures",
+      "/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-review-report",
+      "/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#modifications-to-the-report"
+    ]
+  },
+  {
+    "number": "14.4",
+    "title": "Cash basis, tax basis, and other special-purpose frameworks",
+    "folder": "14-4-special-purpose-frameworks",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Table of five frameworks, with what each adds to the report filled in",
+    "question": "MCQ-AUD-01823",
+    "simulation": "TBS-AUD-00048",
+    "chapter": "Special-Purpose Frameworks",
+    "sources": [
+      "/aud/completing-the-audit-and-reporting/special-purpose-frameworks#the-five-special-purpose-frameworks",
+      "/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes",
+      "/aud/completing-the-audit-and-reporting/special-purpose-frameworks#when-the-report-restricts-its-use"
+    ]
+  },
+  {
+    "number": "15.1",
+    "title": "Preparation and compilation: no assurance, two reports or none",
+    "folder": "15-1-preparation-and-compilation",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Two pages side by side, the legend on one and the report on the other, marked up",
+    "question": "MCQ-AUD-01152",
+    "simulation": "TBS-AUD-00045",
+    "chapter": "Accounting and Review Services",
+    "sources": [
+      "/aud/attestation-and-review-engagements/accounting-and-review-services#preparation-engagements-ar-c-70",
+      "/aud/attestation-and-review-engagements/accounting-and-review-services#statements-prepared-during-a-consulting-engagement-ssars-27",
+      "/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels",
+      "/aud/attestation-and-review-engagements/accounting-and-review-services#compilation-engagements-ar-c-80",
+      "/aud/attestation-and-review-engagements/accounting-and-review-services#the-compilation-report",
+      "/aud/attestation-and-review-engagements/accounting-and-review-services#independence-in-a-compilation"
+    ]
+  },
+  {
+    "number": "15.2",
+    "title": "The review report: not aware of any changes",
+    "folder": "15-2-the-review-report",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Review report marked up beside the audit report, with the words that differ",
+    "question": "MCQ-AUD-01161",
+    "simulation": "TBS-AUD-00044",
+    "chapter": "Accounting and Review Services",
+    "sources": [
+      "/aud/attestation-and-review-engagements/accounting-and-review-services#review-engagements-ar-c-90",
+      "/aud/attestation-and-review-engagements/accounting-and-review-services#review-procedures",
+      "/aud/attestation-and-review-engagements/accounting-and-review-services#the-review-report",
+      "/aud/attestation-and-review-engagements/accounting-and-review-services#when-the-statements-are-materially-misstated",
+      "/aud/attestation-and-review-engagements/sample-accountant-reports#review-report"
+    ]
+  },
+  {
+    "number": "15.3",
+    "title": "Attestation: examine it or review it",
+    "folder": "15-3-attestation-examinations-and-reviews",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Three building blocks, subject matter, criteria, and assertion, that become a report",
+    "question": "MCQ-AUD-01136",
+    "simulation": "TBS-AUD-00049",
+    "chapter": "Attestation Engagements",
+    "sources": [
+      "/aud/attestation-and-review-engagements/attestation-engagements#the-building-blocks-subject-matter-criteria-and-assertions",
+      "/aud/attestation-and-review-engagements/attestation-engagements#examination-engagements",
+      "/aud/attestation-and-review-engagements/attestation-engagements#review-engagements",
+      "/aud/attestation-and-review-engagements/attestation-engagements#prospective-financial-statements",
+      "/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report"
+    ]
+  },
+  {
+    "number": "15.4",
+    "title": "Agreed-upon procedures: findings, no conclusion",
+    "folder": "15-4-agreed-upon-procedures",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Report with bad findings struck out and rewritten as facts",
+    "question": "MCQ-AUD-01857",
+    "simulation": "TBS-AUD-00060",
+    "chapter": "Attestation Engagements",
+    "sources": [
+      "/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements",
+      "/aud/attestation-and-review-engagements/attestation-engagements#findings-and-materiality-limits",
+      "/aud/attestation-and-review-engagements/sample-accountant-reports#agreed-upon-procedures-report"
+    ]
+  },
+  {
+    "number": "15.5",
+    "title": "Reporting on compliance: three settings",
+    "folder": "15-5-reporting-on-compliance",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Decision tree from who is asking to the report they get",
+    "question": "MCQ-AUD-01238",
+    "chapter": "Reporting on Compliance",
+    "sources": [
+      "/aud/attestation-and-review-engagements/reporting-on-compliance#three-settings-for-compliance-reporting",
+      "/aud/attestation-and-review-engagements/reporting-on-compliance#reports-in-connection-with-an-audit-au-c-806",
+      "/aud/attestation-and-review-engagements/reporting-on-compliance#examination-of-compliance"
+    ]
+  },
+  {
+    "number": "15.6",
+    "title": "The Yellow Book: what government audits add",
+    "folder": "15-6-the-yellow-book",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Stack of three layers, GAAS, the Yellow Book, and the single audit, each adding a report",
+    "question": "MCQ-AUD-01197",
+    "chapter": "Governmental Auditing",
+    "sources": [
+      "/aud/attestation-and-review-engagements/governmental-auditing#what-gagas-is-and-when-it-applies",
+      "/aud/attestation-and-review-engagements/governmental-auditing#types-of-gagas-engagements",
+      "/aud/attestation-and-review-engagements/governmental-auditing#additional-reporting-in-a-gagas-financial-audit",
+      "/aud/attestation-and-review-engagements/governmental-auditing#views-of-responsible-officials"
+    ]
+  },
+  {
+    "number": "15.7",
+    "title": "Single audits 1: pick the major programs",
+    "folder": "15-7-single-audits-major-programs",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Table of federal programs worked through four steps, with the coverage percentage at the foot",
+    "question": "MCQ-AUD-01218",
+    "simulation": "TBS-AUD-00036",
+    "chapter": "Uniform Guidance for Single Audits",
+    "sources": [
+      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#when-is-a-single-audit-required",
+      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-1-classify-programs-as-type-a-or-type-b",
+      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-4-determine-the-major-programs-and-check-coverage",
+      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#worked-example"
+    ]
+  },
+  {
+    "number": "15.8",
+    "title": "Single audits 2: questioned costs and the schedule of findings",
+    "folder": "15-8-single-audits-questioned-costs",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Grant spending tested item by item, with the questioned costs carried to a schedule",
+    "question": "MCQ-AUD-01226",
+    "simulation": "TBS-AUD-00059",
+    "chapter": "Uniform Guidance for Single Audits",
+    "sources": [
+      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#compliance-requirements-and-the-compliance-supplement",
+      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-auditors-reports",
+      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs"
+    ]
+  }
+]

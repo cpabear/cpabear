@@ -1,0 +1,242 @@
+/* The look every video shares. Colors, typefaces, and weights follow DESIGN.md
+   (light mode).
+
+   A screen has two sizes of text: 60px for its heading and its large figures,
+   and 44px for the text, so what is less important is gray, not small. Labels
+   on a drawing, and the gray line that gives its units, are 36px.
+   build.mjs sets --k to 0.82 on a board that is too full for that, which takes
+   all of its text to 36px together. Only the steps along the top and the
+   footer are smaller (28px). Text sits on the page itself: no filled or
+   outlined boxes around it. Black, gray, and
+   white do nearly everything. The one color is green, and it marks what the
+   screen is about: the part of a bar, the line, the right answer. */
+@font-face { font-family: "Inter"; src: url("kit/inter.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Archivo"; src: url("kit/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+@font-face { font-family: "JetBrains Mono"; src: url("kit/jetbrains-mono.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Source Serif 4"; src: url("kit/source-serif-4.woff2") format("woff2"); font-weight: 200 900; font-display: block; }
+
+:root {
+  --text: #1c1e21; --quiet: #606770; --line: #dadde1; --ahead: #cdd2d7; --road: #aeb5bd; --track: #ebedf0; --building: #e6e9ec;
+--green: #00ab4f; --green-text: #007f38; --on-tint: #066334; --tint: #d3ffd9; --marker: #b4f7c1;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #ffffff; }
+#root {
+  position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #ffffff; color: var(--text);
+  font-family: "Inter", sans-serif; font-size: 44px; line-height: 1.35; letter-spacing: -0.0103em;
+}
+/* 600 is for titles, column headings, and totals alone; black does the rest of the work */
+h1, h2, h3, th { font-weight: 600; } b { font-weight: 500; }
+em, i { font-style: normal; }
+.clip, .board { position: absolute; inset: 0; } .board { isolation: isolate; } /* so that highlights sit under the text and over the page */
+.head { position: absolute; left: 120px; right: 120px; top: 84px; font-size: 60px; font-weight: 600; letter-spacing: -0.0225em; line-height: 1.15; }
+.body { position: absolute; left: 120px; right: 120px; top: 212px; bottom: 124px; display: flex; flex-direction: column; gap: 1.5em; font-size: calc(44px * var(--k, 1)); text-wrap: pretty; } /* pretty: no last line of a single word where it can be helped */
+.body > *, .col > * { flex-shrink: 0; }
+.headless .body { top: 120px; }
+/* The room that is left goes a third above and two thirds below, and nothing is ever cut off at the top. */
+.body::before { content: ""; flex: 1 0 0; margin-bottom: -1.5em; } .body::after { content: ""; flex: 2 0 0; margin-top: -1.5em; } .headless .body::after { flex-grow: 1; }
+.wave { display: none; width: 176px; height: 18px; overflow: visible; fill: none; stroke: #bcc2c9; stroke-width: 1.5; stroke-linecap: round; } .waved > .wave { display: block; margin: 0.4em 0; }
+/* The same wave upright and thinner, in place of the thin line between two sections. A wave needs more room around it than a line: here the sections move apart, and it stands a little nearer the first, whose lines rarely fill their width. */
+.upright .row.alike, .upright .buckets:has(> :nth-child(2):last-child) { column-gap: 180px; }
+.upright .row.alike > .col + .col::before, .upright .bucket:nth-child(2):last-child::before { width: 18px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 15.334' fill='none' stroke='%23bcc2c9' stroke-width='0.9'%3E%3Cpath d='M4 -7.667q-6.5 3.83 0 7.667t0 7.667t0 7.667t0 7.667'/%3E%3C/svg%3E") center top / 18px 34.3px round; }
+.upright .row.alike > .col + .col::before, .upright .bucket:nth-child(2):last-child::before { left: -109px; }
+.striped .head { top: 210px; }
+.striped .body { top: 312px; }
+.striped.headless .body { top: 212px; }
+.row { display: flex; gap: 120px; align-items: flex-start; width: 100%; }
+.headless .row { align-items: center; }
+.row.alike { align-items: stretch; } .row.alike > .col + .col::before { content: ""; position: absolute; left: -61px; top: 0; bottom: 0; width: 2px; background: var(--line); } /* as between buckets */
+.col { position: relative; display: flex; flex-direction: column; gap: 1.3em; min-width: 0; }
+.code { font-family: "Archivo", sans-serif; font-stretch: 125%; font-weight: 600; letter-spacing: 0; }
+.sub { color: var(--quiet); font-weight: 400; }
+.icon { width: 1.2em; height: 1.2em; vertical-align: -0.22em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.g { color: var(--green-text); font-weight: 500; } .q { color: var(--quiet); font-weight: 400; }
+.c-green { background: var(--tint); } .c-gray { background: #e4e7eb; } .c-dark { background: #c3c8ce; }
+mark { position: relative; display: inline-block; background: none; color: inherit; }
+mark > i { position: absolute; inset: 0.04em -0.12em; border-radius: 0.14em; background: var(--tint); transform-origin: left center; }
+mark > span { position: relative; }
+.struck { position: relative; display: inline-block; }
+.struck > i { position: absolute; left: -0.12em; right: -0.12em; top: 52%; height: 0.1em; border-radius: 1em; background: var(--quiet); transform-origin: left center; }
+
+/* The strip of steps, the footer, the title card, and the outro */
+.strip { position: absolute; left: 120px; top: 28px; width: 1680px; display: grid; gap: 40px; font-size: 28px; line-height: 36px; }
+.strip .way { position: relative; height: 40px; }
+.strip svg, .strip i { position: absolute; left: 50px; top: 16px; height: 8px; }
+.strip circle { fill: var(--track); }
+.strip i { left: 39px; right: -41px; background: linear-gradient(var(--text), var(--text)) center / 100% 4px no-repeat, #fff; transform-origin: left center; } /* covers the dots as it grows, and joins the two circles */
+.strip em { position: absolute; left: 0; top: 0; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-size: 22px; font-style: normal; font-weight: 600; letter-spacing: 0; line-height: 1; background: var(--track); color: #a7adb5; }
+.strip em.on { background: var(--text); color: #fff; }
+.strip b { display: block; margin-top: 20px; color: var(--quiet); }
+.strip span { display: block; color: var(--quiet); }
+.footer { position: absolute; left: 120px; right: 120px; top: 990px; height: 48px; display: flex; align-items: center; justify-content: space-between; font-size: 28px; color: var(--quiet); }
+.footer img { height: 48px; }
+.title { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: #ffffff; }
+.title img { height: 300px; }
+.title h1 { max-width: 1600px; margin-top: 40px; font-size: 112px; letter-spacing: -0.0365em; line-height: 1.08; text-wrap: balance; }
+.title p { max-width: 1500px; margin-top: 28px; color: var(--quiet); }
+.outro .logo { position: absolute; left: 120px; top: 96px; height: 124px; }
+.outro .art { position: absolute; right: 120px; top: 96px; width: 780px; }
+.outro .links { position: absolute; left: 120px; top: 356px; width: 800px; text-wrap: balance; }
+.outro .links b { display: block; font-weight: 400; } .outro .links span { display: block; margin-top: 10px; color: var(--quiet); }
+.outro .next { position: absolute; left: 120px; top: 716px; width: 1680px; }
+.outro .footer { font-size: 36px; top: 948px; } .outro .footer b { display: flex; align-items: center; gap: 12px; color: var(--text); } .outro .footer .icon { width: 30px; height: 30px; stroke-width: 2; }
+
+/* Statements and notes */
+.big { font-weight: 600; line-height: 1.25; text-wrap: balance; } /* the size of the other text; alone on a board, it is the title */
+.headless .big { font-size: calc(60em / 44); letter-spacing: -0.026em; text-align: center; } .headless .row .big { text-align: left; }
+.big .sub { display: block; margin-top: 0.4em; } .headless .big .sub { font-size: calc(44em / 60); letter-spacing: -0.0103em; }
+.eq { line-height: 1.25; }
+.eq > span { display: inline-block; margin-right: 0.28em; } .eq > span:has(.struck) { margin-right: 0.62em; } /* so that two struck numbers do not look like one */
+.eq .sub { display: block; }
+.headless .eq { text-align: center; }
+.note > b { display: block; }
+
+/* Lists */
+.list { display: flex; flex-direction: column; gap: 0.8em; }
+.list.tight { gap: 0.5em; }
+.li { display: flex; gap: 0.7em; align-items: flex-start; }
+.li > div { flex: 1; min-width: 0; }
+.li .sub { display: block; }
+.mk { position: relative; top: 0.05em; flex: none; width: 1.25em; height: 1.25em; padding: 0.27em; border-radius: 50%; background: var(--green); fill: none; stroke: #ffffff; stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+.mk.x { background: #8d949e; } .mk.w { background: var(--text); }
+.spot { position: relative; flex: none; height: 1.25em; } .spot > i { position: absolute; left: 0; top: 0.05em; width: 1.25em; height: 1.25em; border-radius: 50%; background: #8d949e; } /* where a mark will go */
+/* Numbered lines and the recap: a table of a number, a line, and what goes with it */
+.rows { display: grid; grid-template-columns: max-content 1fr; width: 100%; } .rows.three { grid-template-columns: max-content fit-content(64%) 1fr; }
+.rows > div { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; column-gap: 1em; align-items: baseline; padding: 0.5em 0; border-bottom: 1px solid var(--line); }
+.rows.tight > div { padding: 0.35em 0; } .rows > div:first-child { padding-top: 0; } .rows > div:last-child { padding-bottom: 0; border-bottom: 0; } .rows.three .q { padding-left: 1em; }
+.rows .n { color: var(--quiet); } .rows .sub { display: block; }
+.dot { flex: none; width: 0.3em; height: 0.3em; margin: 0.53em 0.1em 0 0.1em; border-radius: 50%; background: var(--text); } .list:has(.mk) .dot { margin-left: 0.47em; margin-right: 0.48em; }
+
+/* Columns of text: cards and buckets */
+.cards { display: flex; gap: 2.2em; align-items: flex-start; }
+.card { flex: 1; min-width: 0; }
+.card .top > .icon { display: block; width: 2.2em; height: 2.2em; margin-bottom: 0.5em; stroke-width: 1.4; }
+.card b, .card .sub { display: block; }
+.headless .card, .joined .card { text-align: center; } .headless .card .icon, .joined .card .icon { margin-left: auto; margin-right: auto; }
+.joint { flex: none; align-self: center; line-height: 1; }
+.joined { gap: 1.2em; }
+.buckets { display: grid; gap: 3em; }
+.bucket + .bucket::before { content: ""; position: absolute; left: -1.5em; top: 0; bottom: 0; width: 2px; background: var(--line); } /* a thin line between two columns */
+.bucket { position: relative; display: flex; flex-direction: column; gap: 0.8em; }
+.bucket .sub { display: block; }
+.blocks { display: flex; gap: 8px; }
+.blocks > div { position: relative; flex: 1; height: 1.8em; overflow: hidden; }
+.blocks > div i { position: absolute; inset: 0; transform-origin: left center; }
+.blabels { display: flex; justify-content: space-between; margin-top: 0.65em; }
+
+/* Tables, journals, T-accounts, statements */
+/* Rules sit on the cells: a collapsed table paints them itself, so they would not fade with their row. */
+table { border-collapse: separate; border-spacing: 0; width: auto; min-width: 66%; max-width: 100%; } .col table, .jr table { width: 100%; } .jr table { max-width: 1300px; }
+table.fit { min-width: 0; width: auto; }
+th, td { padding: 0.5em 0.7em; text-align: right; vertical-align: top; }
+table.tight th, table.tight td { padding-top: 0.3em; padding-bottom: 0.3em; }
+th { line-height: 1.2; vertical-align: bottom; }
+th:first-child, td:first-child { padding-left: 0; text-align: left; } th:last-child, td:last-child { padding-right: 0; }
+th.l, td.l { text-align: left; }
+td:not(:first-child), .te > span:last-child, svg.line .ax { font-variant-numeric: tabular-nums; } td.l { font-variant-numeric: normal; }
+svg.line .unlit .ax { font-variant-numeric: normal; } /* as wide as the words that take their place */
+.te > span:last-child { white-space: nowrap; }
+thead th { border-bottom: 2px solid var(--text); }
+tbody tr { position: relative; }
+tbody td { border-bottom: 1px solid var(--line); } tbody tr:last-child td { border-bottom: 0; } /* none under the last row */
+tr.total td, tr.double td { font-weight: 600; border-top: 2px solid var(--text); } tr.double td, tbody tr.double.last td { border-bottom: 6px double var(--text); }
+tr:has(+ tr.total) td, tr:has(+ tr.double) td { border-bottom: 0; }
+tr.label td { font-weight: 500; } tr.quiet td { color: var(--quiet); }
+/* A row that lights up: a marker under its words, clear of the table's lines. --low is how far the marker's foot sits above the bottom of the letters' box, which puts it 0.06em under the baseline in either typeface. */
+.lit { --low: 0.18em; margin: 0 -0.14em; padding: 0 0.14em; background: linear-gradient(0deg, transparent var(--low), var(--marker) var(--low) calc(var(--low) + 0.41em), transparent 0) no-repeat left; }
+.doc .lit { --low: 0.275em; } .query .lit { --low: 0.24em; }
+td .sub { display: block; }
+.cap { margin-bottom: 0.5em; font-weight: 500; }
+.cap .sub { display: inline; margin-left: 0.5em; }
+.jr tr.cr td:first-child { padding-left: 1.6em; } .jr th { width: 4.8em; } .jr th:first-child { width: auto; }
+.jr thead th { font-weight: 400; color: var(--quiet); } .jr thead th:first-child { font-weight: 600; color: var(--text); }
+.st { width: 100%; max-width: 1300px; } .st .cap { line-height: 1.3; } .st .cap .sub { display: block; margin: 0; }
+.st tbody td, .st tbody tr.last td { border: 0; padding-top: 0.12em; padding-bottom: 0.12em; line-height: 1.3; }
+.st td + td > span { display: inline-block; min-width: 4.4em; } .st tr.total td + td > span:not(:empty) { border-top: 2px solid var(--text); } .st tr.double td + td > span:not(:empty) { border-top: 2px solid var(--text); border-bottom: 6px double var(--text); }
+.ta { display: grid; grid-template-columns: 1fr 1fr; align-content: start; }
+.ta .cap { grid-column: 1 / 3; margin: 0; padding-bottom: 0.4em; text-align: center; border-bottom: 3px solid var(--text); }
+.ta .side { padding: 0.5em 0.9em 0.3em 0; } .ta .side + .side { padding: 0.5em 0 0.3em 0.9em; border-left: 3px solid var(--text); }
+.ta .te { position: relative; display: flex; justify-content: space-between; gap: 0.6em; padding: 0.25em 0; }
+.ta .te > span:first-child { color: var(--quiet); } .ta .te.total { margin-top: 0.3em; padding-top: 0.4em; border-top: 2px solid var(--text); font-weight: 600; } .ta .te.total > span:first-child { color: inherit; }
+.recap { grid-template-columns: max-content 1fr 1fr; } .recap.wide { grid-template-columns: max-content 1fr; }
+.recap b { font-weight: inherit; } /* the two columns are enough to tell a step from its result */
+
+/* A paper document, the one thing with an outline, for when the lesson is what a document says */
+/* A query, a log, or a rule: its lines alone, in one color, at the size of a label */
+.query { font-family: "JetBrains Mono", monospace; font-variant-ligatures: none; letter-spacing: 0; } .query > div:not(.cap) { width: max-content; font-size: 0.82em; line-height: 1.6; white-space: pre; } .query .cap { font-family: Inter, sans-serif; }
+.doc { position: relative; z-index: 0; padding: 1.1em 1.3em; border-radius: 8px; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); font-family: "Source Serif 4", serif; background: #ffffff; }
+.doc h3 { font-size: 1em; } .doc h3 + .sub, .doc h3:last-of-type { margin-bottom: 0.5em; } .doc h3:has(+ .sub) { margin-bottom: 0; }
+.doc .dl { position: relative; display: flex; justify-content: space-between; gap: 1em; padding: 0.25em 0; } .doc .dl.total { border-top: 2px solid var(--text); font-weight: 600; } .doc .dl.label { font-weight: 500; }
+
+/* Charts */
+.stk .bar { position: relative; height: 76px; margin-top: 0.45em; } .stk .bar:first-child { margin-top: 0; }
+.lines { position: absolute; top: 0; overflow: visible; } .lines path { stroke: #a7adb5; stroke-width: 6; fill: none; } .lines.green path { stroke: var(--green); } .lines.dark path { stroke: var(--text); }
+.lines.hatch path { stroke: #c3c8ce; stroke-dasharray: 7 7.5; } /* what is missing */
+.stk .at { position: absolute; top: -14px; bottom: -14px; border-left: 5px dashed var(--text); } .stk .at b { position: absolute; bottom: 100%; margin-bottom: 0.15em; left: 0; transform: translateX(-50%); white-space: nowrap; line-height: 1.25; }
+.stk .under { display: grid; margin-top: 0.4em; line-height: 1.25; white-space: nowrap; } .stk .under > div { grid-area: 1 / 1; justify-self: start; } .stk .under > .at-end { justify-self: end; text-align: right; }
+.stk .under b, .stk .under .sub { display: block; }
+.plot { position: relative; }
+.plot > * { position: absolute; }
+.plot .base { left: 0; right: 0; height: 3px; background: var(--text); }
+.plot .colbar { transform-origin: center bottom; }
+.plot .val { text-align: center; line-height: 1.2; font-weight: 500; white-space: nowrap; }
+.plot .lab { text-align: center; line-height: 1.2; }
+.legend { display: flex; gap: 1.6em; } .legend span { display: flex; align-items: center; gap: 0.4em; } .legend i { width: 0.8em; height: 0.8em; }
+svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; fill: var(--text); } svg.line .ax { fill: var(--quiet); } svg.line .sm { font-size: 0.9em; } svg.line .gr { stroke: var(--line); stroke-width: 2; }
+.tl { position: relative; }
+.tl > * { position: absolute; }
+.tl .axis { left: 0; right: 0; height: 4px; border-radius: 2px; background: var(--text); transform-origin: left center; }
+.tl .tick { width: 4px; border-radius: 2px; background: var(--text); }
+.tl .ahead { background: var(--ahead); } /* the stretch, and the ticks, that the voice has not reached */
+.tl .ev { line-height: 1.25; } .tl .ev b, .tl .ev .sub { display: block; }
+.tl .span { display: grid; place-items: center start; box-sizing: border-box; transform-origin: left center; font-weight: 500; white-space: nowrap; }
+
+/* Decisions: text and lines, with no boxes */
+.flow { display: flex; flex-direction: column; }
+.gate { position: relative; display: grid; grid-template-columns: 1fr var(--wire, 200px) 0.8fr; align-items: center; gap: 0.8em; }
+.gate .qbox b, .gate .out b, .gend b { display: block; } .gate .sub, .gend .sub { display: block; }
+.gate .qbox, .gate .out, .gend { line-height: 1.3; }
+.gate .wire { position: relative; height: 3px; background: var(--text); } .gate .wire span { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; line-height: 1.2; white-space: nowrap; }
+.gate .wire::after, .down::after { content: ""; position: absolute; border: solid var(--text); border-width: 0 3px 3px 0; width: 16px; height: 16px; }
+.gate .wire::after { right: 0; top: -7px; transform: rotate(-45deg); }
+.down { position: relative; width: 3px; height: 1.9em; margin: 0.75em 0 0.8em 1.6em; background: var(--text); } .down::after { left: -7px; bottom: 1px; transform: rotate(45deg); } .down span { position: absolute; left: 40px; top: 50%; transform: translateY(-54%); line-height: 1.2; }
+.tree { display: flex; justify-content: center; }
+.tn { display: flex; flex-direction: column; align-items: center; }
+.tn > .tb { padding: 0 0.3em; text-align: center; line-height: 1.3; } .tn > .tb b, .tn > .tb .sub { display: block; }
+.tk { position: relative; display: flex; gap: 1em; align-items: flex-start; padding-top: 2.1em; }
+.tk > .tn { position: relative; }
+.tk > .tn > .wv { position: absolute; left: 50%; top: -1em; width: 3px; height: 0.75em; margin-left: -1.5px; background: #8d949e; }
+.tk > .tn > .wh { position: absolute; top: -1em; height: 3px; background: #8d949e; left: -0.5em; right: -0.5em; } .tk > .stem + .tn > .wh { left: 50%; } .tk > .tn:last-child > .wh { right: 50%; } .tk > .stem + .tn:last-child > .wh { display: none; }
+.tk > .stem { position: absolute; left: 50%; top: 0.3em; width: 3px; height: 0.8em; margin-left: -1.5px; background: #8d949e; }
+
+/* The practice question and its answer */
+.qlabel { position: absolute; left: 120px; top: 72px; display: flex; align-items: baseline; gap: 24px; font-size: 28px; } .qlabel b { color: var(--green-text); } .qlabel span { color: var(--quiet); }
+.qgrid { position: absolute; left: 120px; right: 120px; top: 146px; bottom: 124px; display: grid; gap: 120px; font-size: calc(44px * var(--k, 1)); line-height: 1.42; letter-spacing: -0.0085em; }
+.stem p { text-wrap: pretty; } .stem p + p, .stem table + p { margin-top: 0.8em; } .stem table { width: auto; min-width: 70%; margin: 0.8em 0; } .stem th, .stem td { padding: 0.25em 0.6em; } .stem th:first-child, .stem td:first-child { padding-left: 0; } .stem ul { padding-left: 1.1em; margin: 0.6em 0; }
+.stem .c { text-align: center; } .stem .l { text-align: left; }
+.choices { display: flex; flex-direction: column; gap: 0.9em; } .choices > div { display: flex; gap: 0.68em; align-items: flex-start; } .choices .abc { margin-top: 0.14em; }
+.qright { position: relative; }
+/* The ring is as tall as the two lines beside it */
+.stop { position: absolute; left: 0; bottom: 0; display: flex; align-items: center; gap: 0.75em; line-height: 1.3; } .stop .dial { position: relative; width: 2.2em; height: 2.2em; flex: none; } .stop svg { display: block; width: 100%; height: 100%; } .stop circle { fill: none; stroke-width: 34; }
+.body .stop { position: static; } .stop .n { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 500; line-height: 1; } .stop b { display: block; font-weight: 500; } .stop p { margin: 0; } .stop p span { color: var(--quiet); }
+.answers { display: flex; flex-direction: column; gap: 0.75em; }
+.ans { position: relative; padding-left: 1.8em; } 
+.ans .abc { position: absolute; left: 0; top: 0.09em; }
+/* A choice's letter in a very light circle, like the steps ahead in a strip; the right one turns green. */
+.abc { flex: none; width: 1.12em; height: 1.12em; } .abc circle { fill: var(--track); } .abc path { fill: #a7adb5; } .abc.on circle { fill: var(--green); } .abc.on path { fill: #ffffff; }
+.ans b { display: block; font-weight: inherit; } .ans .sub { display: block; }
+
+/* A picture of the site or the exam view, with boxes drawn over it */
+.shot { position: relative; align-self: center; border-radius: 10px; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); } .shot img { display: block; width: 100%; border-radius: 10px; } .shot .bx { position: absolute; border: 2px solid var(--green); border-radius: 8px; } /* Its number hangs outside the corner, far enough to the left to stay clear of the exam's previous arrow */
+.shot .bx b { position: absolute; left: -37px; top: -23px; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--green); color: #ffffff; font-size: 23px; font-weight: 600; line-height: 1; letter-spacing: 0; }
+.shot .bx.fillbx { border: 0; background: rgb(0 171 79 / 18%); }
+/* A picture, and the marked place that waits for one */
+.picture { flex: none; } .row:has(> .col > .picture:only-child) { align-items: center; } .picture img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.picture.empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5em; padding: 0 1.2em; border: 3px dashed #a7adb5; border-radius: 14px; text-align: center; } .picture.empty .icon { width: 1.8em; height: 1.8em; stroke-width: 1.4; color: var(--quiet); }
+.art { align-self: center; display: block; }
+.eq .q { margin-left: 1.2em; }
+.plot, .legend, .tl, svg.line, .stk .under, .stk .at, .blocks + *, .wire span, .down span, .label { font-size: calc(36px * max(var(--k, 1), 0.89)); }
+
+/* An arrow-shaped band: pale at its start, full at its tip (see flow in kit.js) */
+stop.arrow.ahead { stop-color: #e4e7eb; } .unlit { opacity: 0; }
+stop.arrow.green { stop-color: #b4f3c2; } stop.arrow.gray { stop-color: #d3d8dd; } stop.glow.green { stop-color: #74e096; } stop.glow.gray { stop-color: #a3abb0; }

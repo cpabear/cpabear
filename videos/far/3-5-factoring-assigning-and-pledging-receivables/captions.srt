@@ -1,0 +1,582 @@
+1
+00:00:00,600 --> 00:00:05,600
+Grizzly Inc. needs cash, and it
+can't wait for its customers to pay.
+
+2
+00:00:05,600 --> 00:00:09,160
+So a finance company
+offers it two contracts.
+
+3
+00:00:09,160 --> 00:00:14,080
+In both of them, Grizzly hands
+over $100,000 of receivables,
+
+4
+00:00:14,080 --> 00:00:17,320
+and gets $97,000 in cash.
+
+5
+00:00:17,320 --> 00:00:19,480
+There's just one difference.
+
+6
+00:00:19,480 --> 00:00:22,151
+Contract B says that Grizzly will buy the
+
+7
+00:00:22,151 --> 00:00:24,840
+receivables back before they're due.
+
+8
+00:00:25,000 --> 00:00:28,304
+That one line turns a sale into a loan,
+
+9
+00:00:28,304 --> 00:00:33,000
+and puts $97,000 of debt on
+Grizzly's balance sheet.
+
+10
+00:00:33,160 --> 00:00:37,006
+In this video, you'll learn how
+to tell a sale from a loan,
+
+11
+00:00:37,006 --> 00:00:40,804
+and how to record factoring,
+assigning, and pledging.
+
+12
+00:00:41,504 --> 00:00:44,748
+The question is never what
+the contract is called.
+
+13
+00:00:44,748 --> 00:00:47,564
+It's who controls the receivables now,
+
+14
+00:00:47,564 --> 00:00:50,748
+and it takes three yeses
+to call it a sale.
+
+15
+00:00:50,748 --> 00:00:54,428
+First, are they legally
+isolated from Grizzly?
+
+16
+00:00:54,428 --> 00:00:58,348
+If Grizzly went bankrupt, could
+its creditors still get to them?
+
+17
+00:00:58,348 --> 00:01:00,748
+If they could, it's a borrowing.
+
+18
+00:01:00,748 --> 00:01:04,108
+Second, can the buyer do
+what it likes with them?
+
+19
+00:01:04,108 --> 00:01:08,508
+It has to be able to resell them, or
+pledge them for a loan of its own.
+
+20
+00:01:08,508 --> 00:01:10,948
+If it can't, it's a borrowing.
+
+21
+00:01:10,948 --> 00:01:14,308
+And third, has Grizzly really let go?
+
+22
+00:01:14,308 --> 00:01:17,748
+An agreement to buy them
+back means that it hasn't.
+
+23
+00:01:17,748 --> 00:01:20,228
+With three yeses, it's a sale.
+
+24
+00:01:20,228 --> 00:01:22,904
+With even one no, it's
+a secured borrowing,
+
+25
+00:01:22,904 --> 00:01:26,406
+which is a loan with the
+receivables as collateral.
+
+26
+00:01:27,106 --> 00:01:29,422
+Here's what that does to the books.
+
+27
+00:01:29,422 --> 00:01:32,222
+Under contract A, it's a sale.
+
+28
+00:01:32,222 --> 00:01:35,742
+Grizzly takes in the cash,
+and the receivables come off.
+
+29
+00:01:35,742 --> 00:01:39,102
+The $3,000 that it gave up is a loss.
+
+30
+00:01:39,342 --> 00:01:41,742
+Contract B is a loan.
+
+31
+00:01:41,742 --> 00:01:45,902
+The cash is the same, but the
+credit goes to a liability.
+
+32
+00:01:45,902 --> 00:01:49,022
+So compare what Grizzly
+has after each one.
+
+33
+00:01:49,022 --> 00:01:52,462
+With the sale, it has the
+cash, and that's all.
+
+34
+00:01:52,622 --> 00:01:57,099
+With the loan, it has the cash,
+and it still has the receivables,
+
+35
+00:01:57,099 --> 00:01:59,102
+because they never left.
+
+36
+00:01:59,102 --> 00:02:02,982
+But now it owes $97,000.
+
+37
+00:02:02,982 --> 00:02:07,445
+So anyone who reads the balance
+sheet sees a company with a lot more
+
+38
+00:02:07,445 --> 00:02:10,222
+debt, and that's why the test matters.
+
+39
+00:02:10,222 --> 00:02:14,222
+And under the loan, the
+$3,000 isn't a loss.
+
+40
+00:02:14,222 --> 00:02:15,876
+It's the price of borrowing,
+
+41
+00:02:15,876 --> 00:02:19,527
+so it becomes interest expense
+over the life of the loan.
+
+42
+00:02:20,227 --> 00:02:24,368
+Selling receivables to a finance
+company is called factoring,
+
+43
+00:02:24,368 --> 00:02:27,267
+and the finance company is the factor.
+
+44
+00:02:27,267 --> 00:02:29,827
+Here's a deal with a little more in it.
+
+45
+00:02:30,067 --> 00:02:34,067
+Grizzly factors $100,000 of receivables.
+
+46
+00:02:34,067 --> 00:02:38,954
+The factor takes a fee of 3%,
+and it holds back another 5%,
+
+47
+00:02:38,954 --> 00:02:41,627
+in case customers return some goods.
+
+48
+00:02:41,627 --> 00:02:44,947
+So Grizzly gets $92,000.
+
+49
+00:02:44,947 --> 00:02:46,627
+Debit cash.
+
+50
+00:02:46,627 --> 00:02:50,787
+Now, the $5,000 that was
+held back isn't gone.
+
+51
+00:02:50,787 --> 00:02:53,937
+The factor will pay it once
+the accounts are settled,
+
+52
+00:02:53,937 --> 00:02:56,787
+so it's a receivable, due from the factor.
+
+53
+00:02:57,027 --> 00:03:00,227
+Only the $3,000 fee is a loss.
+
+54
+00:03:00,227 --> 00:03:03,587
+Don't add the two together
+and call it $8,000.
+
+55
+00:03:03,827 --> 00:03:06,627
+And the receivables come off the books.
+
+56
+00:03:06,627 --> 00:03:10,843
+That was without recourse, which
+means that if a customer doesn't pay,
+
+57
+00:03:10,843 --> 00:03:12,787
+it's the factor's problem.
+
+58
+00:03:13,027 --> 00:03:15,827
+With recourse, it's Grizzly's problem.
+
+59
+00:03:15,827 --> 00:03:18,707
+It has to make up for the
+customers who don't pay.
+
+60
+00:03:18,947 --> 00:03:22,104
+If the three conditions are
+met, it's still a sale,
+
+61
+00:03:22,104 --> 00:03:24,387
+but Grizzly has made a promise.
+
+62
+00:03:24,707 --> 00:03:27,827
+Say that its fair value is $2,000.
+
+63
+00:03:27,827 --> 00:03:33,855
+Record it as a liability, and the
+loss goes from $3,000 to $5,000.
+
+64
+00:03:34,554 --> 00:03:37,714
+Pledging and assigning are both loans.
+
+65
+00:03:37,714 --> 00:03:42,194
+In a pledge, Grizzly's receivables
+in general are the collateral.
+
+66
+00:03:42,194 --> 00:03:44,234
+It records only the loan.
+
+67
+00:03:44,234 --> 00:03:46,634
+Nothing happens to the receivables.
+
+68
+00:03:46,634 --> 00:03:50,874
+In an assignment, Grizzly
+names the specific accounts.
+
+69
+00:03:50,874 --> 00:03:52,264
+So it records the loan,
+
+70
+00:03:52,264 --> 00:03:55,354
+and moves those accounts to
+an account of their own.
+
+71
+00:03:55,354 --> 00:03:58,154
+It discloses either one in the notes.
+
+72
+00:03:58,154 --> 00:03:59,674
+Here's an assignment.
+
+73
+00:03:59,674 --> 00:04:04,987
+Grizzly assigns $100,000 of
+receivables for an $80,000 loan,
+
+74
+00:04:04,987 --> 00:04:07,967
+and the lender keeps a fee of 1%.
+
+75
+00:04:07,967 --> 00:04:10,582
+Credit the note for $80,000.
+
+76
+00:04:10,582 --> 00:04:17,274
+The cash is $79,200, and the $800
+fee is a discount on the note.
+
+77
+00:04:17,274 --> 00:04:21,080
+Grizzly reports the note net of
+whatever is left of that fee,
+
+78
+00:04:21,080 --> 00:04:24,594
+and the fee turns into interest
+expense over the loan.
+
+79
+00:04:24,594 --> 00:04:28,474
+Then the receivables move to
+accounts receivable assigned.
+
+80
+00:04:28,474 --> 00:04:30,982
+Notice that they don't
+leave the balance sheet.
+
+81
+00:04:30,982 --> 00:04:32,714
+They just change accounts.
+
+82
+00:04:32,714 --> 00:04:36,299
+When those customers pay, Grizzly
+credits the assigned account,
+
+83
+00:04:36,299 --> 00:04:38,884
+and uses the cash to pay down the note.
+
+84
+00:04:39,584 --> 00:04:41,824
+Now try three quick ones.
+
+85
+00:04:41,824 --> 00:04:43,424
+Sale or loan?
+
+86
+00:04:43,424 --> 00:04:46,774
+The buyer isn't allowed to
+resell the receivables.
+
+87
+00:04:47,874 --> 00:04:52,354
+That's a loan, because the buyer
+doesn't really control them.
+
+88
+00:04:52,354 --> 00:04:55,361
+Grizzly guarantees that
+the customers will pay,
+
+89
+00:04:55,361 --> 00:04:57,828
+and all three conditions are met.
+
+90
+00:04:58,928 --> 00:05:00,055
+It's a sale.
+
+91
+00:05:00,055 --> 00:05:02,175
+This is the trap.
+
+92
+00:05:02,175 --> 00:05:04,975
+Recourse isn't one of
+the three conditions.
+
+93
+00:05:04,975 --> 00:05:08,735
+It makes the loss larger,
+but it doesn't make a loan.
+
+94
+00:05:08,735 --> 00:05:13,972
+The buyer holds back 5% for returns,
+and all three conditions are met.
+
+95
+00:05:15,072 --> 00:05:16,672
+That's a sale, too.
+
+96
+00:05:16,672 --> 00:05:19,466
+A holdback is only a receivable.
+
+97
+00:05:20,166 --> 00:05:22,326
+Here it is on one screen.
+
+98
+00:05:22,326 --> 00:05:26,086
+If Grizzly factors its
+receivables and gives up control,
+
+99
+00:05:26,086 --> 00:05:29,206
+they come off the books,
+and the fee is a loss.
+
+100
+00:05:29,366 --> 00:05:33,206
+Recourse adds a liability,
+and makes the loss larger.
+
+101
+00:05:33,206 --> 00:05:36,246
+An agreement to buy them
+back makes it a loan.
+
+102
+00:05:36,246 --> 00:05:39,286
+For a pledge, record only the loan.
+
+103
+00:05:39,286 --> 00:05:41,426
+For an assignment, record the loan,
+
+104
+00:05:41,426 --> 00:05:44,368
+and move the receivables
+to their own account.
+
+105
+00:05:45,068 --> 00:05:47,228
+Now you try one from the book.
+
+106
+00:05:47,228 --> 00:05:49,228
+There's nothing to compute.
+
+107
+00:05:49,228 --> 00:05:54,668
+Take each choice, and ask whether Bear
+Co. still controls the receivables.
+
+108
+00:05:54,668 --> 00:05:57,194
+Stop the video here, and work it out.
+
+109
+00:06:05,894 --> 00:06:09,487
+We're looking for the
+loan, so look for a no.
+
+110
+00:06:09,647 --> 00:06:13,887
+The question tells you that the
+receivables are isolated from Bear.
+
+111
+00:06:13,887 --> 00:06:18,927
+So check the other two conditions:
+can the buyer pledge or resell them,
+
+112
+00:06:18,927 --> 00:06:21,007
+and has Bear let go?
+
+113
+00:06:21,007 --> 00:06:25,436
+In the second choice, Bear is both
+entitled and obligated to buy the
+
+114
+00:06:25,436 --> 00:06:27,007
+receivables back.
+
+115
+00:06:27,007 --> 00:06:31,807
+That means it never let
+go, so the cash is a loan.
+
+116
+00:06:31,807 --> 00:06:33,487
+Now the wrong answers.
+
+117
+00:06:33,487 --> 00:06:37,500
+If the finance company takes the
+credit risk and can resell the
+
+118
+00:06:37,500 --> 00:06:40,607
+receivables, that's the
+clearest sale there is.
+
+119
+00:06:40,607 --> 00:06:44,127
+If Bear guarantees
+collection, that's recourse.
+
+120
+00:06:44,127 --> 00:06:49,104
+The choice says that all three
+conditions are met, so it's a sale,
+
+121
+00:06:49,104 --> 00:06:50,607
+with a liability.
+
+122
+00:06:50,607 --> 00:06:54,533
+And a holdback for returns has
+nothing to do with control.
+
+123
+00:06:55,233 --> 00:06:57,940
+That's how to raise cash from receivables.
+
+124
+00:06:57,940 --> 00:07:00,557
+The full chapter is free on cpabear.com,
+
+125
+00:07:00,557 --> 00:07:04,897
+along with practice questions and
+a simulation with the entries for
+
+126
+00:07:04,897 --> 00:07:07,220
+factoring and for an assignment.
+
+127
+00:07:07,220 --> 00:07:10,840
+In the next video, we'll check
+the receivables that are left,
+
+128
+00:07:10,840 --> 00:07:14,180
+and find out why two sets
+of records don't agree.
+
+129
+00:07:14,180 --> 00:07:15,267
+See you there.

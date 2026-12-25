@@ -1,0 +1,755 @@
+1
+00:00:00,600 --> 00:00:05,288
+At Koala Inc., no supplier
+gets paid until Robin signs.
+
+2
+00:00:05,288 --> 00:00:07,528
+Robin supervises accounts payable,
+
+3
+00:00:07,528 --> 00:00:12,248
+and checks every invoice against what
+Koala ordered, and what came in.
+
+4
+00:00:12,248 --> 00:00:13,688
+You're the auditor.
+
+5
+00:00:13,688 --> 00:00:17,448
+It's September, and you ask
+if that really happens.
+
+6
+00:00:17,448 --> 00:00:19,848
+"Every one," says Robin.
+
+7
+00:00:19,848 --> 00:00:25,608
+So you pull the papers for 25
+payments, and all 25 are signed.
+
+8
+00:00:25,608 --> 00:00:28,568
+Can you rely on this
+control for the whole year?
+
+9
+00:00:28,568 --> 00:00:29,608
+Not yet.
+
+10
+00:00:29,608 --> 00:00:32,168
+There are two holes in what you have.
+
+11
+00:00:32,168 --> 00:00:36,702
+In this video, you'll learn how to
+test a control, when to test it,
+
+12
+00:00:36,702 --> 00:00:40,502
+and how often, and you'll
+find both of those holes.
+
+13
+00:00:41,202 --> 00:00:43,762
+First, do you even have to test it?
+
+14
+00:00:43,762 --> 00:00:47,166
+You already know that this
+control is well designed,
+
+15
+00:00:47,166 --> 00:00:49,042
+and that Koala uses it.
+
+16
+00:00:49,042 --> 00:00:51,122
+That's part of every audit.
+
+17
+00:00:51,122 --> 00:00:54,242
+A test of controls asks something more.
+
+18
+00:00:54,242 --> 00:00:56,802
+Did it work, all year long?
+
+19
+00:00:56,962 --> 00:00:59,522
+If the answer is yes, you can lean on it,
+
+20
+00:00:59,522 --> 00:01:02,482
+and do less testing of
+the payments themselves.
+
+21
+00:01:02,482 --> 00:01:04,802
+Less, but never none.
+
+22
+00:01:05,042 --> 00:01:09,602
+Or you can skip the control, and do
+all of your work on the payments.
+
+23
+00:01:09,602 --> 00:01:14,082
+Then control risk is at the maximum,
+as if the control did nothing.
+
+24
+00:01:14,242 --> 00:01:18,642
+Sometimes that's faster, like when
+there are only a few big payments.
+
+25
+00:01:18,642 --> 00:01:21,202
+So mostly, it's your choice.
+
+26
+00:01:21,202 --> 00:01:23,842
+But there are three times when it isn't.
+
+27
+00:01:24,082 --> 00:01:26,482
+You plan to rely on the control.
+
+28
+00:01:26,482 --> 00:01:27,682
+That's us.
+
+29
+00:01:27,682 --> 00:01:30,882
+Or your other tests can't give you enough.
+
+30
+00:01:30,882 --> 00:01:35,017
+Think of an online store, where
+everything happens inside a system,
+
+31
+00:01:35,017 --> 00:01:37,122
+and there's no paper to look at.
+
+32
+00:01:37,122 --> 00:01:40,101
+Or it's an integrated
+audit of a public company,
+
+33
+00:01:40,101 --> 00:01:43,176
+so your report covers
+internal control, too.
+
+34
+00:01:43,876 --> 00:01:48,674
+There are four ways to test a control,
+and they aren't equally good.
+
+35
+00:01:48,674 --> 00:01:50,754
+The weakest is inquiry.
+
+36
+00:01:50,754 --> 00:01:51,914
+You ask.
+
+37
+00:01:51,914 --> 00:01:56,514
+But that's only Robin's word,
+so it's never enough by itself.
+
+38
+00:01:56,514 --> 00:01:58,594
+Next is observation.
+
+39
+00:01:58,594 --> 00:02:00,754
+You stand there and watch.
+
+40
+00:02:00,754 --> 00:02:04,064
+But people are careful when
+an auditor is watching,
+
+41
+00:02:04,064 --> 00:02:06,754
+and it only tells you about that one day.
+
+42
+00:02:06,754 --> 00:02:11,314
+Use it when a control leaves nothing
+behind, like who opens the mail.
+
+43
+00:02:11,314 --> 00:02:13,274
+Then there's inspection.
+
+44
+00:02:13,274 --> 00:02:15,634
+You look at the papers for the signature.
+
+45
+00:02:15,634 --> 00:02:19,874
+That's strong, because the paper is
+there for any day that you pick.
+
+46
+00:02:19,874 --> 00:02:22,674
+And the strongest is reperformance.
+
+47
+00:02:22,674 --> 00:02:26,412
+You do the check yourself, and
+see if you get what Robin got.
+
+48
+00:02:27,112 --> 00:02:29,227
+And here's why that matters.
+
+49
+00:02:29,227 --> 00:02:32,747
+Say that one of your 25
+payments looked like this.
+
+50
+00:02:32,747 --> 00:02:35,307
+Koala ordered 100 chairs.
+
+51
+00:02:35,307 --> 00:02:37,547
+It received 100 chairs.
+
+52
+00:02:37,547 --> 00:02:40,507
+The supplier billed it for 120.
+
+53
+00:02:40,507 --> 00:02:42,747
+And there's Robin's signature.
+
+54
+00:02:42,747 --> 00:02:46,907
+If all you do is look for a
+signature, this one passes.
+
+55
+00:02:46,907 --> 00:02:50,427
+If you match the papers
+yourself, it fails.
+
+56
+00:02:50,427 --> 00:02:52,827
+So this is the first hole.
+
+57
+00:02:52,827 --> 00:02:55,787
+A signature tells you
+that somebody looked.
+
+58
+00:02:55,787 --> 00:02:59,147
+Only doing it again tells you
+whether the check worked.
+
+59
+00:02:59,147 --> 00:03:03,147
+So you go back, and you
+match all 25 yourself.
+
+60
+00:03:03,147 --> 00:03:05,990
+And at Koala, all 25 agree.
+
+61
+00:03:06,690 --> 00:03:08,821
+How many do you need to test?
+
+62
+00:03:08,821 --> 00:03:11,061
+It depends on who does the check.
+
+63
+00:03:11,061 --> 00:03:14,581
+A person gets tired, and has bad days.
+
+64
+00:03:14,581 --> 00:03:19,701
+A program does the same thing every
+time, until somebody changes it.
+
+65
+00:03:19,701 --> 00:03:22,181
+So for a person, you test a sample,
+
+66
+00:03:22,181 --> 00:03:25,061
+and it has to come from all over the year.
+
+67
+00:03:25,061 --> 00:03:27,861
+For a program, one test may be enough,
+
+68
+00:03:27,861 --> 00:03:30,741
+as long as the IT general controls work.
+
+69
+00:03:30,741 --> 00:03:34,981
+Those control who can get into the
+program, and who can change it.
+
+70
+00:03:34,981 --> 00:03:36,541
+Robin's a person.
+
+71
+00:03:36,541 --> 00:03:38,465
+So let's look at the calendar.
+
+72
+00:03:39,164 --> 00:03:40,757
+Here's Koala's year.
+
+73
+00:03:41,077 --> 00:03:44,757
+You tested payments from
+January through September.
+
+74
+00:03:44,757 --> 00:03:47,557
+That's called testing at an interim date.
+
+75
+00:03:47,557 --> 00:03:49,317
+But look at what's left.
+
+76
+00:03:49,317 --> 00:03:52,477
+There are three months that
+you know nothing about,
+
+77
+00:03:52,477 --> 00:03:56,197
+and you want to rely on the
+control all the way to year-end.
+
+78
+00:03:56,197 --> 00:03:57,877
+That's the second hole.
+
+79
+00:03:58,037 --> 00:04:00,759
+So you have to roll your results forward,
+
+80
+00:04:00,759 --> 00:04:03,637
+and the standard asks for two things.
+
+81
+00:04:03,637 --> 00:04:08,517
+First, get evidence about any
+significant changes since September.
+
+82
+00:04:08,517 --> 00:04:12,906
+And second, decide what more you
+need for the time that's left.
+
+83
+00:04:13,606 --> 00:04:18,246
+So you go back to Koala in January,
+and you ask what's changed.
+
+84
+00:04:18,246 --> 00:04:20,086
+The process is the same.
+
+85
+00:04:20,086 --> 00:04:21,926
+The papers are the same.
+
+86
+00:04:21,926 --> 00:04:24,126
+But Robin left in October,
+
+87
+00:04:24,126 --> 00:04:28,086
+and somebody new has been
+checking the invoices ever since.
+
+88
+00:04:28,086 --> 00:04:30,166
+You don't just take their word for it.
+
+89
+00:04:30,166 --> 00:04:33,926
+You inspect the fourth-quarter
+papers, and see who signed.
+
+90
+00:04:33,926 --> 00:04:38,006
+Then you test some more payments,
+from the new supervisor's weeks.
+
+91
+00:04:38,166 --> 00:04:41,286
+Do you have to do all 25 over again?
+
+92
+00:04:41,446 --> 00:04:42,246
+No.
+
+93
+00:04:42,246 --> 00:04:44,566
+The standard doesn't give you a number.
+
+94
+00:04:44,566 --> 00:04:47,446
+You need more when a lot
+of the year is left,
+
+95
+00:04:47,446 --> 00:04:50,246
+or when your first tests found problems,
+
+96
+00:04:50,246 --> 00:04:53,846
+or when you're planning to cut
+back a lot on your other work.
+
+97
+00:04:53,846 --> 00:04:55,446
+It's your judgment.
+
+98
+00:04:55,446 --> 00:04:58,139
+But "nothing" is never the answer.
+
+99
+00:04:58,839 --> 00:05:00,808
+Now, how often?
+
+100
+00:05:00,808 --> 00:05:02,888
+Do you need to do this every year?
+
+101
+00:05:03,048 --> 00:05:08,168
+Koala isn't a public company,
+so the AICPA's rules apply.
+
+102
+00:05:08,168 --> 00:05:10,888
+Say that you test a control in Year 1.
+
+103
+00:05:10,888 --> 00:05:14,145
+You can use that evidence
+in Year 2 and Year 3,
+
+104
+00:05:14,145 --> 00:05:16,488
+as long as nothing has changed.
+
+105
+00:05:16,488 --> 00:05:19,048
+And you have to check that each year.
+
+106
+00:05:19,048 --> 00:05:20,968
+Asking isn't enough.
+
+107
+00:05:20,968 --> 00:05:24,648
+You ask, and you also observe or inspect.
+
+108
+00:05:24,648 --> 00:05:26,648
+But you can't do that forever.
+
+109
+00:05:26,648 --> 00:05:31,727
+You have to test it at least once
+in every third audit, so by Year 4,
+
+110
+00:05:31,727 --> 00:05:33,128
+it's time again.
+
+111
+00:05:33,128 --> 00:05:36,138
+And you should test some of
+your controls every year,
+
+112
+00:05:36,138 --> 00:05:38,488
+so they don't all come due at once.
+
+113
+00:05:38,648 --> 00:05:40,728
+What if a control changes?
+
+114
+00:05:40,728 --> 00:05:43,448
+Then you test the new version, that year.
+
+115
+00:05:43,448 --> 00:05:47,688
+And if it addresses a significant
+risk, you test it every year.
+
+116
+00:05:47,848 --> 00:05:50,248
+For a public company, it's simpler.
+
+117
+00:05:50,248 --> 00:05:53,608
+The PCAOB doesn't have a three-year rule.
+
+118
+00:05:53,608 --> 00:05:57,484
+You need evidence every year, for
+every control that you rely on,
+
+119
+00:05:57,484 --> 00:06:01,819
+though what you know from earlier
+audits can make the test smaller.
+
+120
+00:06:02,519 --> 00:06:03,296
+Try this one.
+
+121
+00:06:03,296 --> 00:06:08,656
+It's the Year 3 audit, and you
+want to rely on three controls.
+
+122
+00:06:08,896 --> 00:06:13,936
+The approval of new vendors was tested
+in Year 1, and nothing's changed.
+
+123
+00:06:14,096 --> 00:06:17,315
+The approval of price changes
+was tested last year,
+
+124
+00:06:17,315 --> 00:06:19,696
+but it runs on new software now.
+
+125
+00:06:19,856 --> 00:06:23,929
+And the review of sales at the
+end of the year hasn't changed,
+
+126
+00:06:23,929 --> 00:06:26,576
+but it addresses a significant risk.
+
+127
+00:06:26,576 --> 00:06:29,376
+Which ones do you have to test this year?
+
+128
+00:06:29,376 --> 00:06:31,821
+Stop the video here, and work it out.
+
+129
+00:06:39,421 --> 00:06:40,421
+New vendors?
+
+130
+00:06:40,421 --> 00:06:41,421
+You don't have to.
+
+131
+00:06:41,421 --> 00:06:46,301
+Year 1 still counts for this audit,
+but it won't for the next one.
+
+132
+00:06:46,301 --> 00:06:47,581
+Price changes?
+
+133
+00:06:47,581 --> 00:06:48,301
+Yes.
+
+134
+00:06:48,301 --> 00:06:50,061
+It's a different control now.
+
+135
+00:06:50,061 --> 00:06:52,141
+And the review of late sales?
+
+136
+00:06:52,141 --> 00:06:52,861
+Yes.
+
+137
+00:06:52,861 --> 00:06:56,783
+A significant risk means
+a new test, every year.
+
+138
+00:06:57,483 --> 00:06:59,403
+So here's the whole thing.
+
+139
+00:06:59,403 --> 00:07:03,083
+If you want to rely on
+a control, you test it.
+
+140
+00:07:03,083 --> 00:07:07,825
+Asking is never enough by
+itself, so you also watch,
+
+141
+00:07:07,825 --> 00:07:09,963
+inspect, or do it over.
+
+142
+00:07:09,963 --> 00:07:11,943
+You can test early in the year,
+
+143
+00:07:11,943 --> 00:07:16,723
+but then you have to find out what
+changed, and decide what more you need.
+
+144
+00:07:16,723 --> 00:07:18,203
+And how often?
+
+145
+00:07:18,203 --> 00:07:23,003
+For a control that hasn't changed,
+at least once in every third audit.
+
+146
+00:07:23,003 --> 00:07:27,091
+For a significant risk, or a
+public company, every year.
+
+147
+00:07:27,791 --> 00:07:29,307
+Here's one from the book.
+
+148
+00:07:29,307 --> 00:07:32,793
+It's about Polar Inc., which
+isn't a public company,
+
+149
+00:07:32,793 --> 00:07:36,507
+and its auditor tested a
+control through September.
+
+150
+00:07:36,507 --> 00:07:40,827
+Look at what the auditor plans
+to rely on, and what's missing.
+
+151
+00:07:40,827 --> 00:07:43,434
+Stop the video here, and work it out.
+
+152
+00:07:52,134 --> 00:07:54,417
+The auditor has nine good months.
+
+153
+00:07:54,417 --> 00:07:57,897
+And it wants to rely on
+the control for twelve.
+
+154
+00:07:57,897 --> 00:08:01,220
+So it needs something for
+October through December,
+
+155
+00:08:01,220 --> 00:08:03,057
+and that's our two steps.
+
+156
+00:08:03,057 --> 00:08:08,337
+Get evidence about significant changes,
+and decide what more is needed.
+
+157
+00:08:08,337 --> 00:08:10,577
+What about doing nothing?
+
+158
+00:08:10,577 --> 00:08:13,617
+Nine good months don't tell
+you about the other three.
+
+159
+00:08:13,617 --> 00:08:17,377
+Repeating the whole sample
+goes too far the other way.
+
+160
+00:08:17,377 --> 00:08:19,902
+Testing a few more might be part of it,
+
+161
+00:08:19,902 --> 00:08:23,217
+but nobody says that it
+has to be the whole thing.
+
+162
+00:08:23,217 --> 00:08:27,697
+And a written representation is
+management saying that nothing changed.
+
+163
+00:08:27,697 --> 00:08:29,794
+That's still just somebody's word.
+
+164
+00:08:30,494 --> 00:08:34,876
+So the next time that you see
+a signature, ask two things.
+
+165
+00:08:34,876 --> 00:08:36,796
+Did the check really work?
+
+166
+00:08:36,796 --> 00:08:39,516
+And what happened after I left?
+
+167
+00:08:39,516 --> 00:08:42,343
+The full chapter is free on cpabear.com,
+
+168
+00:08:42,343 --> 00:08:45,996
+along with practice
+questions and simulations.
+
+169
+00:08:45,996 --> 00:08:49,606
+In the next video, we'll test
+the rent from 400 apartments,
+
+170
+00:08:49,606 --> 00:08:53,276
+and most of the work will
+be a little multiplication.
+
+171
+00:08:53,276 --> 00:08:54,270
+See you there.

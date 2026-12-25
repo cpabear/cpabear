@@ -1,0 +1,686 @@
+1
+00:00:00,600 --> 00:00:01,447
+Kodiak Corp.
+
+2
+00:00:01,447 --> 00:00:08,167
+supplies hotels, and one of them
+orders 100 coffee makers at $100 each.
+
+3
+00:00:08,167 --> 00:00:11,687
+Kodiak has delivered 60 of
+them when the hotel calls.
+
+4
+00:00:11,687 --> 00:00:14,127
+It still wants the other 40.
+
+5
+00:00:14,127 --> 00:00:18,887
+It also wants 20 more, but
+only if they're $70 each.
+
+6
+00:00:19,047 --> 00:00:20,807
+Kodiak says yes.
+
+7
+00:00:20,807 --> 00:00:24,887
+So how much revenue does it
+record on the next coffee maker?
+
+8
+00:00:24,887 --> 00:00:27,207
+$100, the old price?
+
+9
+00:00:27,207 --> 00:00:29,047
+$70, the new one?
+
+10
+00:00:29,847 --> 00:00:30,327
+Neither.
+
+11
+00:00:30,327 --> 00:00:32,247
+It's $90.
+
+12
+00:00:32,247 --> 00:00:35,484
+In this video, you'll see
+where that comes from,
+
+13
+00:00:35,484 --> 00:00:38,247
+and you'll learn to take a bundle apart.
+
+14
+00:00:38,247 --> 00:00:40,916
+That's the hard part of steps one and two,
+
+15
+00:00:40,916 --> 00:00:43,676
+and most of it comes down to one word.
+
+16
+00:00:44,376 --> 00:00:48,853
+We'll start with step two, because
+step one needs the same idea.
+
+17
+00:00:49,013 --> 00:00:53,573
+The hotel also buys a laundry
+deal from Kodiak, for one price.
+
+18
+00:00:53,573 --> 00:00:58,053
+There's a machine, the installation,
+and two years of maintenance.
+
+19
+00:00:58,053 --> 00:00:59,893
+How many promises is that?
+
+20
+00:01:00,053 --> 00:01:02,693
+You saw the two tests in the last video.
+
+21
+00:01:02,693 --> 00:01:07,041
+A promise is distinct when the customer
+can benefit from it on its own,
+
+22
+00:01:07,041 --> 00:01:09,253
+or with things that are easy to get,
+
+23
+00:01:09,253 --> 00:01:13,253
+and when it's separate from the
+other promises in the contract.
+
+24
+00:01:13,253 --> 00:01:15,253
+Now, the facts matter.
+
+25
+00:01:15,413 --> 00:01:17,813
+Say that the installation is routine.
+
+26
+00:01:17,813 --> 00:01:19,431
+Kodiak plugs the machine in,
+
+27
+00:01:19,431 --> 00:01:22,533
+and other companies could
+do that just as well.
+
+28
+00:01:22,533 --> 00:01:28,453
+Then all three are distinct, so Kodiak
+has three performance obligations.
+
+29
+00:01:28,693 --> 00:01:30,533
+Change one fact.
+
+30
+00:01:30,533 --> 00:01:32,834
+The laundry room is an odd shape,
+
+31
+00:01:32,834 --> 00:01:36,053
+so Kodiak has to rebuild
+the machine to fit.
+
+32
+00:01:36,053 --> 00:01:39,573
+The hotel isn't buying a
+machine and some labor anymore.
+
+33
+00:01:39,573 --> 00:01:42,503
+It's buying one machine
+that works in that room,
+
+34
+00:01:42,503 --> 00:01:45,253
+and the installation is an ingredient.
+
+35
+00:01:45,253 --> 00:01:48,453
+So those two become one obligation.
+
+36
+00:01:48,453 --> 00:01:51,733
+The maintenance is still
+separate, and that makes two.
+
+37
+00:01:51,893 --> 00:01:54,533
+The invoice looks exactly the same.
+
+38
+00:01:54,533 --> 00:01:56,453
+So don't count its lines.
+
+39
+00:01:56,453 --> 00:01:58,406
+Ask what the work does.
+
+40
+00:01:59,106 --> 00:02:00,697
+What about shipping?
+
+41
+00:02:00,697 --> 00:02:03,017
+Ask whose machine is on the truck.
+
+42
+00:02:03,017 --> 00:02:08,057
+Under FOB destination, the hotel gets
+control when the machine arrives.
+
+43
+00:02:08,057 --> 00:02:11,817
+So on the road, Kodiak is
+moving its own machine.
+
+44
+00:02:11,817 --> 00:02:15,977
+That's just part of keeping its
+promise, so shipping is a cost.
+
+45
+00:02:15,977 --> 00:02:21,097
+Under FOB shipping point, the hotel
+gets control at Kodiak's dock.
+
+46
+00:02:21,097 --> 00:02:24,297
+Now Kodiak is moving
+somebody else's machine.
+
+47
+00:02:24,297 --> 00:02:28,217
+That's a service for the customer,
+so it's a promise of its own.
+
+48
+00:02:28,217 --> 00:02:29,817
+But there's a shortcut.
+
+49
+00:02:29,817 --> 00:02:33,657
+Kodiak can elect to treat
+that shipping as a cost, too.
+
+50
+00:02:33,657 --> 00:02:36,858
+So on the exam, find the
+moment that control passes,
+
+51
+00:02:36,858 --> 00:02:40,762
+and look at whether the shipping
+comes before it or after.
+
+52
+00:02:41,462 --> 00:02:43,062
+Now step one.
+
+53
+00:02:43,222 --> 00:02:46,502
+You already know the five
+tests for a contract.
+
+54
+00:02:46,502 --> 00:02:50,222
+The next question is how
+many contracts there are.
+
+55
+00:02:50,222 --> 00:02:55,735
+Say that on Monday, Kodiak sells
+the hotel that laundry machine for
+
+56
+00:02:55,735 --> 00:02:59,302
+$2,000, when anyone
+else would pay $15,000.
+
+57
+00:02:59,302 --> 00:03:03,753
+On Thursday, it sells the
+maintenance for $18,000,
+
+58
+00:03:03,753 --> 00:03:06,182
+when it's normally $5,000.
+
+59
+00:03:06,182 --> 00:03:08,662
+Neither price makes sense alone.
+
+60
+00:03:08,662 --> 00:03:10,582
+So look at them together.
+
+61
+00:03:10,582 --> 00:03:14,522
+If they're with the same
+customer, at about the same time,
+
+62
+00:03:14,522 --> 00:03:17,942
+combine them when any one
+of three things is true.
+
+63
+00:03:17,942 --> 00:03:21,542
+They were negotiated as a
+package, with one goal.
+
+64
+00:03:21,542 --> 00:03:24,342
+The price of one depends on the other.
+
+65
+00:03:24,342 --> 00:03:29,502
+Or the promises in them make up
+a single performance obligation.
+
+66
+00:03:29,502 --> 00:03:33,515
+Here, the price of the machine
+clearly depends on the maintenance.
+
+67
+00:03:33,515 --> 00:03:37,682
+So it's one contract, for
+$20,000, and in step four,
+
+68
+00:03:37,682 --> 00:03:40,362
+that price gets split fairly.
+
+69
+00:03:41,062 --> 00:03:43,695
+Now let's go back to the coffee makers.
+
+70
+00:03:43,695 --> 00:03:46,467
+The hotel changed the
+order halfway through,
+
+71
+00:03:46,467 --> 00:03:49,455
+and that's called a contract modification.
+
+72
+00:03:49,695 --> 00:03:51,935
+Two questions tell you what to do.
+
+73
+00:03:51,935 --> 00:03:55,198
+First, is the customer
+adding something distinct,
+
+74
+00:03:55,198 --> 00:03:57,295
+and paying its full price?
+
+75
+00:03:57,455 --> 00:04:00,735
+By that, I mean what it
+sells for on its own.
+
+76
+00:04:00,735 --> 00:04:03,924
+If so, the extra order
+is a separate contract,
+
+77
+00:04:03,924 --> 00:04:06,495
+and the old one stays as it was.
+
+78
+00:04:06,735 --> 00:04:10,255
+If not, look at everything
+that's left to deliver.
+
+79
+00:04:10,255 --> 00:04:13,215
+Is it distinct from what's
+already been delivered?
+
+80
+00:04:13,215 --> 00:04:18,006
+If it is, act as if the old contract
+ended, and a new one starts now,
+
+81
+00:04:18,006 --> 00:04:19,855
+for all that's left.
+
+82
+00:04:19,855 --> 00:04:21,855
+That's the prospective method.
+
+83
+00:04:22,015 --> 00:04:26,495
+And if it isn't distinct, there's
+no clean place to start over.
+
+84
+00:04:26,495 --> 00:04:31,110
+So you stay in the old contract, and
+adjust its revenue with a catch-up.
+
+85
+00:04:31,810 --> 00:04:38,097
+When the hotel calls, Kodiak sells
+that coffee maker to anyone for $95.
+
+86
+00:04:38,097 --> 00:04:40,657
+Suppose the hotel had agreed to that.
+
+87
+00:04:40,657 --> 00:04:44,017
+The new ones are distinct,
+and they're at full price,
+
+88
+00:04:44,017 --> 00:04:46,337
+so they'd be a separate contract.
+
+89
+00:04:46,337 --> 00:04:52,897
+Kodiak would record $100 for each of
+the 40, and $95 for each of the 20.
+
+90
+00:04:52,897 --> 00:04:55,977
+But the hotel only paid $70.
+
+91
+00:04:55,977 --> 00:04:58,937
+That isn't what 20 coffee makers sell for.
+
+92
+00:04:58,937 --> 00:05:03,777
+It's a favor on the whole order,
+so the 20 can't stand alone.
+
+93
+00:05:03,777 --> 00:05:05,537
+Go to the second question.
+
+94
+00:05:05,537 --> 00:05:09,015
+Each coffee maker is distinct
+from the ones before it,
+
+95
+00:05:09,015 --> 00:05:12,257
+so Kodiak starts over with
+everything that's left.
+
+96
+00:05:12,257 --> 00:05:17,857
+There's $4,000 still to come on
+the 40, plus $1,400 on the 20.
+
+97
+00:05:17,857 --> 00:05:20,537
+That's $5,400.
+
+98
+00:05:20,537 --> 00:05:24,177
+Over 60 coffee makers, it's $90 each.
+
+99
+00:05:24,177 --> 00:05:26,017
+There's the number from the beginning.
+
+100
+00:05:26,017 --> 00:05:27,457
+And the first 60?
+
+101
+00:05:27,457 --> 00:05:29,937
+They stay at $100.
+
+102
+00:05:29,937 --> 00:05:33,143
+Prospective means that you never go back.
+
+103
+00:05:33,843 --> 00:05:35,923
+So when do you go back?
+
+104
+00:05:36,083 --> 00:05:39,683
+Kodiak is also building the
+hotel a custom kitchen.
+
+105
+00:05:39,843 --> 00:05:44,963
+Every part goes into one finished
+kitchen, so it's one obligation.
+
+106
+00:05:45,123 --> 00:05:48,323
+The price is $100,000.
+
+107
+00:05:48,323 --> 00:05:53,203
+Half the work is done, so
+Kodiak has recorded $50,000.
+
+108
+00:05:53,203 --> 00:05:56,163
+Then the hotel asks for a bigger layout.
+
+109
+00:05:56,163 --> 00:05:59,763
+The price goes up to $120,000.
+
+110
+00:05:59,763 --> 00:06:04,963
+And measured against the bigger
+job, the work is only 45% done.
+
+111
+00:06:04,963 --> 00:06:08,764
+The rest of the kitchen isn't
+distinct from the part that's built,
+
+112
+00:06:08,764 --> 00:06:11,603
+so Kodiak can't treat
+it as a new contract.
+
+113
+00:06:11,603 --> 00:06:13,843
+It refigures the whole thing.
+
+114
+00:06:14,003 --> 00:06:19,523
+45% of $120,000 is $54,000.
+
+115
+00:06:19,523 --> 00:06:25,203
+It already has $50,000, so it
+records the other $4,000 today.
+
+116
+00:06:25,203 --> 00:06:27,404
+That's the cumulative catch-up.
+
+117
+00:06:28,104 --> 00:06:29,856
+Here it is on one screen.
+
+118
+00:06:29,856 --> 00:06:33,616
+A promise that's distinct
+is its own obligation.
+
+119
+00:06:33,616 --> 00:06:37,776
+Promises that go into one
+item are a single obligation.
+
+120
+00:06:37,776 --> 00:06:41,856
+When a customer adds distinct
+goods at their full price,
+
+121
+00:06:41,856 --> 00:06:43,936
+that's a separate contract.
+
+122
+00:06:43,936 --> 00:06:48,416
+At any other price, pool everything
+that's left, and start over.
+
+123
+00:06:48,416 --> 00:06:52,576
+And when the change is part of
+the same project, catch up today.
+
+124
+00:06:52,576 --> 00:06:55,741
+The exam gives you the
+standalone price for a reason,
+
+125
+00:06:55,741 --> 00:06:59,306
+so compare it with the price
+of the added goods first.
+
+126
+00:07:00,006 --> 00:07:02,240
+Now you try one from the book.
+
+127
+00:07:02,240 --> 00:07:03,160
+Kodiak Corp.
+
+128
+00:07:03,160 --> 00:07:07,040
+sells another machine, and
+it comes with a few extras.
+
+129
+00:07:07,040 --> 00:07:10,000
+You're counting the
+performance obligations.
+
+130
+00:07:10,000 --> 00:07:14,400
+So take them one at a time, and
+ask if each one is distinct.
+
+131
+00:07:14,560 --> 00:07:17,079
+Stop the video here, and work it out.
+
+132
+00:07:25,779 --> 00:07:28,371
+The machine is a promise of its own.
+
+133
+00:07:28,371 --> 00:07:30,491
+The installation is routine.
+
+134
+00:07:30,491 --> 00:07:34,599
+It doesn't change the machine,
+and other companies could do it,
+
+135
+00:07:34,599 --> 00:07:36,091
+so it's distinct, too.
+
+136
+00:07:36,091 --> 00:07:38,091
+The same goes for the maintenance.
+
+137
+00:07:38,091 --> 00:07:41,706
+The warranty only says that
+the machine will work,
+
+138
+00:07:41,706 --> 00:07:46,331
+so Kodiak accrues its cost, as
+Polar did for the phone in 10.1.
+
+139
+00:07:46,331 --> 00:07:51,094
+And under FOB destination, Kodiak
+is moving its own machine,
+
+140
+00:07:51,094 --> 00:07:52,931
+so shipping is a cost.
+
+141
+00:07:52,931 --> 00:07:54,411
+That leaves three.
+
+142
+00:07:54,411 --> 00:07:56,291
+Now the wrong answers.
+
+143
+00:07:56,291 --> 00:08:01,051
+One would be right only if everything
+went into a single combined item.
+
+144
+00:08:01,051 --> 00:08:03,738
+Two joins the installation to the machine,
+
+145
+00:08:03,738 --> 00:08:07,691
+and that works only when the
+installation changes the machine.
+
+146
+00:08:07,691 --> 00:08:12,493
+And four counts the warranty, or
+the shipping, as one more promise.
+
+147
+00:08:13,193 --> 00:08:15,267
+That's steps one and two.
+
+148
+00:08:15,267 --> 00:08:18,114
+The full chapter is free on cpabear.com,
+
+149
+00:08:18,114 --> 00:08:21,587
+along with practice
+questions and simulations.
+
+150
+00:08:21,587 --> 00:08:26,192
+In the next video, we'll take one
+contract with bonuses, rebates,
+
+151
+00:08:26,192 --> 00:08:30,787
+and a payment going the wrong
+way, and find its real price.
+
+152
+00:08:30,787 --> 00:08:31,788
+See you there.

@@ -1,0 +1,695 @@
+1
+00:00:00,600 --> 00:00:04,562
+It's September, and you're planning
+the audit of Panda Industries,
+
+2
+00:00:04,562 --> 00:00:06,107
+which makes lamps.
+
+3
+00:00:06,107 --> 00:00:08,427
+You're sitting down with
+its audit committee.
+
+4
+00:00:08,427 --> 00:00:11,387
+The chair is friendly,
+and she's trying to help.
+
+5
+00:00:11,387 --> 00:00:15,707
+She asks which warehouses you're
+going to count on December 31.
+
+6
+00:00:15,707 --> 00:00:18,987
+She'd like to let the managers know,
+so that they're ready for you.
+
+7
+00:00:19,147 --> 00:00:20,507
+What do you say to her?
+
+8
+00:00:20,827 --> 00:00:23,947
+You do have to tell this
+committee about your plan.
+
+9
+00:00:23,947 --> 00:00:26,427
+So do you have to tell her that?
+
+10
+00:00:26,747 --> 00:00:30,526
+In this video, we'll follow one
+audit from September to May,
+
+11
+00:00:30,526 --> 00:00:34,119
+and see what the auditor tells
+the audit committee, when,
+
+12
+00:00:34,119 --> 00:00:36,750
+and whether it has to be in writing.
+
+13
+00:00:37,450 --> 00:00:39,064
+Why do you have to talk to them at all?
+
+14
+00:00:39,064 --> 00:00:41,277
+You do the audit for the owners.
+
+15
+00:00:41,277 --> 00:00:43,963
+But every day, you're
+working with management,
+
+16
+00:00:43,963 --> 00:00:47,137
+and those are the people whose
+numbers you're checking.
+
+17
+00:00:47,137 --> 00:00:49,757
+The audit committee sits between the two.
+
+18
+00:00:49,757 --> 00:00:52,052
+It oversees the financial reporting,
+
+19
+00:00:52,052 --> 00:00:55,917
+and it can only do that if
+somebody tells it what's going on.
+
+20
+00:00:55,917 --> 00:01:00,117
+The standards call these people
+"those charged with governance."
+
+21
+00:01:00,117 --> 00:01:03,428
+In a public company, it's
+usually the audit committee.
+
+22
+00:01:03,428 --> 00:01:06,684
+In a small company, it
+could be the whole board,
+
+23
+00:01:06,684 --> 00:01:09,357
+or one owner who runs everything.
+
+24
+00:01:09,357 --> 00:01:12,822
+And then you don't have to
+tell her the same thing twice.
+
+25
+00:01:13,522 --> 00:01:16,317
+There are four times
+to talk in this audit.
+
+26
+00:01:16,317 --> 00:01:18,637
+In September, it's the plan.
+
+27
+00:01:18,637 --> 00:01:21,997
+During the fieldwork,
+it's whatever comes up.
+
+28
+00:01:21,997 --> 00:01:25,517
+In March, before you finish,
+it's what you found.
+
+29
+00:01:25,517 --> 00:01:28,077
+And after that, there may be a letter.
+
+30
+00:01:28,317 --> 00:01:31,592
+Panda is private, so we'll
+use the AICPA's rules,
+
+31
+00:01:31,592 --> 00:01:35,070
+and then see what changes
+for a public company.
+
+32
+00:01:35,770 --> 00:01:38,308
+So here's what you bring in September.
+
+33
+00:01:38,308 --> 00:01:42,428
+First, what an audit is,
+and what it can promise.
+
+34
+00:01:42,428 --> 00:01:46,388
+That's reasonable assurance,
+and not a guarantee.
+
+35
+00:01:46,388 --> 00:01:51,748
+Then the significant risks, which
+for Panda are revenue and inventory.
+
+36
+00:01:51,748 --> 00:01:55,708
+You say how you'll handle them,
+but only in general terms.
+
+37
+00:01:55,708 --> 00:01:58,668
+You'd also say if you're
+bringing in a specialist.
+
+38
+00:01:58,668 --> 00:02:00,868
+You say when you'll be there.
+
+39
+00:02:00,868 --> 00:02:04,145
+And you can explain how you
+think about materiality,
+
+40
+00:02:04,145 --> 00:02:06,388
+but you don't give them the number.
+
+41
+00:02:06,388 --> 00:02:07,828
+And the warehouses?
+
+42
+00:02:07,828 --> 00:02:11,588
+You tell the chair, kindly,
+that you can't say.
+
+43
+00:02:11,588 --> 00:02:13,859
+If the managers know that you're coming,
+
+44
+00:02:13,859 --> 00:02:16,748
+those are the only warehouses
+that'll be in order.
+
+45
+00:02:16,748 --> 00:02:18,300
+So you give them the plan,
+
+46
+00:02:18,300 --> 00:02:22,147
+but not in so much detail that
+somebody could get around it.
+
+47
+00:02:22,847 --> 00:02:27,065
+Now it's January, and this
+time, the chair calls you.
+
+48
+00:02:27,225 --> 00:02:29,856
+She's heard that some
+sales were shipped early,
+
+49
+00:02:29,856 --> 00:02:31,945
+before the customers wanted them.
+
+50
+00:02:31,945 --> 00:02:35,865
+Two people in the warehouse told her
+that they'd been ordered to do it.
+
+51
+00:02:35,865 --> 00:02:40,025
+That's a big help, because you'd
+never have heard it from the CFO.
+
+52
+00:02:40,265 --> 00:02:41,937
+You add it to your fraud risks,
+
+53
+00:02:41,937 --> 00:02:44,665
+and you test more of
+the sales in December.
+
+54
+00:02:44,665 --> 00:02:47,305
+So the conversation runs both ways.
+
+55
+00:02:47,305 --> 00:02:49,545
+And this was only a phone call.
+
+56
+00:02:49,545 --> 00:02:50,905
+Is that allowed?
+
+57
+00:02:50,905 --> 00:02:56,345
+Yes, but you write it down: what
+was said, when, and with whom.
+
+58
+00:02:56,345 --> 00:03:00,745
+And if a committee never tells you
+anything, that's a problem, too.
+
+59
+00:03:00,745 --> 00:03:04,419
+You have to ask yourself if you're
+getting what you need for the audit.
+
+60
+00:03:05,119 --> 00:03:06,946
+Who should you tell first?
+
+61
+00:03:07,186 --> 00:03:10,786
+Most of the time, it makes
+sense to start with management.
+
+62
+00:03:10,786 --> 00:03:12,243
+They can clear up the facts,
+
+63
+00:03:12,243 --> 00:03:15,106
+and maybe there's a good
+reason for what you saw.
+
+64
+00:03:15,266 --> 00:03:16,866
+But not here.
+
+65
+00:03:16,866 --> 00:03:21,026
+If it's about whether management is
+honest, you go to the committee.
+
+66
+00:03:21,026 --> 00:03:23,506
+You don't give the CFO a preview.
+
+67
+00:03:23,746 --> 00:03:27,026
+The same is true if it's about
+whether they can do the job.
+
+68
+00:03:27,026 --> 00:03:30,313
+For anything else, talk
+to management first.
+
+69
+00:03:31,013 --> 00:03:34,110
+It's March, and you're almost done.
+
+70
+00:03:34,110 --> 00:03:36,430
+Here are four things from your notes.
+
+71
+00:03:36,670 --> 00:03:41,310
+You and the CFO disagreed about how
+much some old lamps were worth.
+
+72
+00:03:41,310 --> 00:03:44,030
+After two meetings, he came around.
+
+73
+00:03:44,030 --> 00:03:48,510
+You found $9,000 of
+errors that he won't fix.
+
+74
+00:03:48,510 --> 00:03:51,390
+They aren't trivial, but
+they aren't material.
+
+75
+00:03:51,550 --> 00:03:55,070
+A clerk stole $2,000 worth of lamps.
+
+76
+00:03:55,070 --> 00:03:58,363
+And one of Panda's important
+controls didn't work,
+
+77
+00:03:58,363 --> 00:04:00,830
+until they fixed it in November.
+
+78
+00:04:01,070 --> 00:04:03,870
+Which of these does the
+committee have to hear about?
+
+79
+00:04:03,870 --> 00:04:06,263
+Stop the video here, and work it out.
+
+80
+00:04:13,863 --> 00:04:14,792
+The disagreement?
+
+81
+00:04:14,792 --> 00:04:16,785
+Yes, even though it's settled,
+
+82
+00:04:16,785 --> 00:04:21,832
+because it tells them something about
+how the CFO looks at the numbers.
+
+83
+00:04:21,832 --> 00:04:23,352
+The small errors?
+
+84
+00:04:23,352 --> 00:04:24,312
+Yes.
+
+85
+00:04:24,312 --> 00:04:26,312
+The line isn't what's material.
+
+86
+00:04:26,312 --> 00:04:28,472
+It's what's clearly trivial.
+
+87
+00:04:28,472 --> 00:04:31,832
+You tell them, and you ask
+for the errors to be fixed.
+
+88
+00:04:31,832 --> 00:04:32,952
+The theft?
+
+89
+00:04:32,952 --> 00:04:34,472
+You'd tell management.
+
+90
+00:04:34,472 --> 00:04:38,129
+The committee has to hear about
+fraud when it's by management,
+
+91
+00:04:38,129 --> 00:04:41,147
+or by somebody with a key
+part in internal control,
+
+92
+00:04:41,147 --> 00:04:44,232
+or when it makes the
+statements materially wrong.
+
+93
+00:04:44,232 --> 00:04:46,072
+This isn't any of those.
+
+94
+00:04:46,072 --> 00:04:47,352
+And the control?
+
+95
+00:04:47,352 --> 00:04:48,072
+Yes.
+
+96
+00:04:48,072 --> 00:04:49,752
+Even though it's fixed now.
+
+97
+00:04:49,752 --> 00:04:53,207
+You'd also tell them about
+anything that made the audit hard,
+
+98
+00:04:53,207 --> 00:04:55,325
+like getting papers three weeks late,
+
+99
+00:04:55,325 --> 00:04:59,014
+and what you think of the
+company's policies and estimates.
+
+100
+00:04:59,714 --> 00:05:02,834
+So does all of this have to be in writing?
+
+101
+00:05:02,834 --> 00:05:04,194
+The plan doesn't.
+
+102
+00:05:04,194 --> 00:05:06,954
+You can just tell them,
+and keep a note of it.
+
+103
+00:05:06,954 --> 00:05:11,194
+The findings go in writing if you
+decide that talking isn't enough.
+
+104
+00:05:11,194 --> 00:05:12,834
+That's your judgment.
+
+105
+00:05:12,834 --> 00:05:17,773
+But for two things, you don't get to
+choose: significant deficiencies,
+
+106
+00:05:17,773 --> 00:05:21,034
+and material weaknesses
+in internal control.
+
+107
+00:05:21,034 --> 00:05:24,994
+Those are the serious ones, and
+they always go in a letter.
+
+108
+00:05:24,994 --> 00:05:28,434
+It says what's wrong, and what
+could happen because of it.
+
+109
+00:05:28,434 --> 00:05:31,354
+It says that you aren't giving
+an opinion on the controls,
+
+110
+00:05:31,354 --> 00:05:33,817
+and that it's only for people at Panda,
+
+111
+00:05:33,817 --> 00:05:36,954
+and for a regulator if you
+have to report to one.
+
+112
+00:05:36,954 --> 00:05:38,114
+When's it due?
+
+113
+00:05:38,114 --> 00:05:43,194
+For a private company, no later than
+60 days after the report is released.
+
+114
+00:05:43,194 --> 00:05:47,606
+Panda's report went out on March
+10, so it has until May 9.
+
+115
+00:05:48,306 --> 00:05:50,609
+What if Panda were public?
+
+116
+00:05:50,769 --> 00:05:53,169
+The big change is the timing.
+
+117
+00:05:53,169 --> 00:05:55,772
+Everything that you have
+to tell the committee,
+
+118
+00:05:55,772 --> 00:05:58,169
+you tell them before the report is issued.
+
+119
+00:05:58,169 --> 00:06:01,489
+And that includes the letter
+about control weaknesses.
+
+120
+00:06:01,489 --> 00:06:04,809
+The 60 days is only for private companies.
+
+121
+00:06:04,809 --> 00:06:07,769
+You also have to write to
+them about your independence,
+
+122
+00:06:07,769 --> 00:06:11,929
+before you take the job, and at
+least once a year after that.
+
+123
+00:06:11,929 --> 00:06:14,209
+And they see a draft of your report,
+
+124
+00:06:14,209 --> 00:06:16,529
+with the critical audit matters in it.
+
+125
+00:06:16,529 --> 00:06:20,405
+They hear about the critical accounting
+policies and estimates, too.
+
+126
+00:06:21,105 --> 00:06:22,945
+So here's the whole audit.
+
+127
+00:06:22,945 --> 00:06:27,825
+Before the work, you share the
+plan, but not the surprises.
+
+128
+00:06:27,985 --> 00:06:32,145
+During it, you talk about what
+comes up, and you listen.
+
+129
+00:06:32,145 --> 00:06:36,060
+Near the end, you tell them what
+you found, even if it's settled,
+
+130
+00:06:36,060 --> 00:06:37,825
+and even if it's small.
+
+131
+00:06:38,065 --> 00:06:41,585
+Serious control weaknesses
+always go in writing.
+
+132
+00:06:41,585 --> 00:06:45,662
+And for a public company, all
+of it comes before the report.
+
+133
+00:06:46,362 --> 00:06:48,202
+Now one from the chapter.
+
+134
+00:06:48,522 --> 00:06:49,864
+The client is private,
+
+135
+00:06:49,864 --> 00:06:53,246
+and the auditor thinks that
+talking would be good enough,
+
+136
+00:06:53,246 --> 00:06:55,162
+wherever there's a choice.
+
+137
+00:06:55,402 --> 00:06:58,202
+One of these doesn't give you a choice.
+
+138
+00:06:58,202 --> 00:07:00,822
+Stop the video here, and work it out.
+
+139
+00:07:09,522 --> 00:07:13,494
+The planned scope and timing is
+what you told them in September.
+
+140
+00:07:13,494 --> 00:07:17,214
+You can just say it, as long as
+you write down what was said.
+
+141
+00:07:17,214 --> 00:07:21,974
+The disagreement has to be communicated,
+even though it was resolved.
+
+142
+00:07:21,974 --> 00:07:26,804
+But it's a finding, so it only has
+to be in writing if talking isn't
+
+143
+00:07:26,804 --> 00:07:29,894
+enough, and this auditor
+thinks that it is.
+
+144
+00:07:29,894 --> 00:07:32,454
+The difficulties work the same way.
+
+145
+00:07:32,454 --> 00:07:34,934
+And that leaves the material weakness.
+
+146
+00:07:34,934 --> 00:07:39,005
+It goes in writing every time,
+whatever the auditor thinks.
+
+147
+00:07:39,705 --> 00:07:44,665
+So the committee hears more than you
+might expect, and usually earlier.
+
+148
+00:07:44,665 --> 00:07:47,671
+The full chapter is free on cpabear.com,
+
+149
+00:07:47,671 --> 00:07:51,825
+along with practice questions
+and a simulation on this.
+
+150
+00:07:51,825 --> 00:07:55,665
+The auditor checks the company,
+and the committee listens.
+
+151
+00:07:55,665 --> 00:07:57,825
+But who checks the auditor?
+
+152
+00:07:57,825 --> 00:07:59,385
+That's the next video.
+
+153
+00:07:59,385 --> 00:08:00,417
+See you there.

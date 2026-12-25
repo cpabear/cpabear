@@ -1,0 +1,570 @@
+1
+00:00:00,600 --> 00:00:01,880
+This is Maya.
+
+2
+00:00:01,880 --> 00:00:06,520
+She runs the audit of Bear Co.,
+and she's done it for years.
+
+3
+00:00:06,520 --> 00:00:09,640
+Last month, Bear hired a new CFO.
+
+4
+00:00:09,640 --> 00:00:14,600
+His name is Dan, and he's in charge of
+the numbers that Maya has to judge.
+
+5
+00:00:14,600 --> 00:00:17,400
+And Dan is her husband's brother.
+
+6
+00:00:17,400 --> 00:00:20,360
+The two families spend
+every summer together.
+
+7
+00:00:20,680 --> 00:00:23,560
+So can Maya still run this audit?
+
+8
+00:00:23,880 --> 00:00:28,440
+You could look for a rule about
+brothers-in-law, but there isn't one.
+
+9
+00:00:28,440 --> 00:00:32,631
+In this video, you'll learn what an
+auditor does when there's no rule,
+
+10
+00:00:32,631 --> 00:00:37,400
+and you'll meet the seven threats that
+the exam wants you to know by name.
+
+11
+00:00:38,100 --> 00:00:40,159
+Always start with the rules.
+
+12
+00:00:40,159 --> 00:00:43,277
+Bear isn't a public company, so for Maya,
+
+13
+00:00:43,277 --> 00:00:47,239
+that's the AICPA's Code
+of Professional Conduct.
+
+14
+00:00:47,479 --> 00:00:50,279
+Say that Tom owned a few shares of Bear.
+
+15
+00:00:50,279 --> 00:00:51,719
+There's a rule for that.
+
+16
+00:00:51,719 --> 00:00:56,679
+Her husband's shares count as
+hers, and even one is too many.
+
+17
+00:00:56,679 --> 00:00:58,759
+Say that Tom were the CFO.
+
+18
+00:00:58,759 --> 00:01:00,439
+There's a rule for that, too.
+
+19
+00:01:00,439 --> 00:01:03,639
+And when a rule says no,
+that's the end of it.
+
+20
+00:01:03,639 --> 00:01:06,519
+You can't fix it with an extra review.
+
+21
+00:01:06,519 --> 00:01:08,699
+But Dan is her husband's brother,
+
+22
+00:01:08,699 --> 00:01:11,959
+and the Code's family rules
+don't reach that far.
+
+23
+00:01:11,959 --> 00:01:13,799
+So there's no rule.
+
+24
+00:01:13,799 --> 00:01:15,959
+That doesn't mean there's no problem.
+
+25
+00:01:15,959 --> 00:01:18,410
+It means that you have to work it out.
+
+26
+00:01:19,110 --> 00:01:24,038
+The Code calls this the conceptual
+framework, and it's four steps.
+
+27
+00:01:24,038 --> 00:01:26,278
+First, name the threat.
+
+28
+00:01:26,278 --> 00:01:29,318
+That's whatever could
+pull on Maya's judgment.
+
+29
+00:01:29,558 --> 00:01:31,558
+Second, weigh it.
+
+30
+00:01:31,558 --> 00:01:33,798
+Is it small enough to live with?
+
+31
+00:01:33,798 --> 00:01:35,960
+If it isn't, look for a safeguard,
+
+32
+00:01:35,960 --> 00:01:40,438
+which is anything that takes the
+threat away, or makes it smaller.
+
+33
+00:01:40,598 --> 00:01:45,238
+And if nothing works, you say
+no to the job, or you stop.
+
+34
+00:01:45,478 --> 00:01:48,402
+The first step is where
+the seven names come in.
+
+35
+00:01:49,102 --> 00:01:53,138
+Three of the seven are about
+getting too close to the client.
+
+36
+00:01:53,138 --> 00:01:55,698
+Familiarity is Maya's problem.
+
+37
+00:01:55,698 --> 00:01:58,106
+It's a long or close relationship,
+
+38
+00:01:58,106 --> 00:02:01,218
+and it makes you want to believe people.
+
+39
+00:02:01,218 --> 00:02:05,418
+Advocacy is when you take the
+client's side in front of others.
+
+40
+00:02:05,418 --> 00:02:09,138
+Say that the firm helps to sell
+Bear's shares to investors.
+
+41
+00:02:09,138 --> 00:02:13,178
+Now you're cheering for the company
+that you're supposed to judge.
+
+42
+00:02:13,178 --> 00:02:16,152
+And management participation
+is when you start
+
+43
+00:02:16,152 --> 00:02:18,258
+to do management's job for them.
+
+44
+00:02:18,258 --> 00:02:21,632
+You hire their staff, or
+you approve their payments.
+
+45
+00:02:22,332 --> 00:02:25,392
+In the other four, something
+is pulling on you.
+
+46
+00:02:25,392 --> 00:02:28,160
+Self-interest is money.
+
+47
+00:02:28,160 --> 00:02:32,672
+You own stock in the client, or it
+pays a big share of all your fees.
+
+48
+00:02:32,672 --> 00:02:36,552
+Self-review is when you'd
+be checking your own work.
+
+49
+00:02:36,552 --> 00:02:40,072
+The firm prepared the depreciation
+schedules last spring,
+
+50
+00:02:40,072 --> 00:02:41,952
+and now it has to audit them.
+
+51
+00:02:41,952 --> 00:02:44,064
+Who wants to find a mistake there?
+
+52
+00:02:44,064 --> 00:02:46,872
+Undue influence is pressure.
+
+53
+00:02:46,872 --> 00:02:52,112
+The CEO says, accept our accounting,
+or we'll find another auditor.
+
+54
+00:02:52,112 --> 00:02:55,264
+And adverse interest is when
+you're on opposite sides,
+
+55
+00:02:55,264 --> 00:02:58,586
+like a firm and a client
+that are suing each other.
+
+56
+00:02:59,286 --> 00:03:00,169
+Your turn.
+
+57
+00:03:00,169 --> 00:03:03,371
+Here are three things that
+could happen with Bear,
+
+58
+00:03:03,371 --> 00:03:05,969
+and each one is a different threat.
+
+59
+00:03:06,209 --> 00:03:09,329
+In the first, Bear sues the firm.
+
+60
+00:03:09,489 --> 00:03:12,048
+In the second, Bear sues a supplier,
+
+61
+00:03:12,048 --> 00:03:16,529
+and somebody from the firm
+testifies for Bear as an expert.
+
+62
+00:03:16,769 --> 00:03:21,169
+In the third, the firm builds
+Bear a new inventory system.
+
+63
+00:03:21,409 --> 00:03:24,010
+Stop the video here, and work it out.
+
+64
+00:03:31,610 --> 00:03:36,698
+The first two both have a lawsuit in
+them, so ask whose side you're on.
+
+65
+00:03:36,858 --> 00:03:40,378
+When Bear sues the firm,
+you're against each other.
+
+66
+00:03:40,378 --> 00:03:42,378
+That's adverse interest.
+
+67
+00:03:42,378 --> 00:03:45,658
+When you testify for
+Bear, you're on its side.
+
+68
+00:03:45,658 --> 00:03:47,338
+That's advocacy.
+
+69
+00:03:47,338 --> 00:03:51,658
+And if you audit a system that
+you built, that's self-review.
+
+70
+00:03:51,818 --> 00:03:53,498
+But don't stop at the name.
+
+71
+00:03:53,498 --> 00:03:55,813
+Go back and ask if there's a rule,
+
+72
+00:03:55,813 --> 00:03:58,698
+because for an expert witness, there is.
+
+73
+00:03:58,698 --> 00:04:03,052
+Apart from one narrow case,
+no safeguard is good enough.
+
+74
+00:04:03,752 --> 00:04:05,023
+Back to Maya.
+
+75
+00:04:05,183 --> 00:04:07,503
+The threat is familiarity.
+
+76
+00:04:07,503 --> 00:04:09,503
+So how big is it?
+
+77
+00:04:09,503 --> 00:04:14,303
+There's a line called an acceptable
+level, and here's how you find it.
+
+78
+00:04:14,303 --> 00:04:19,103
+Imagine a reasonable person from
+outside, who knows all the facts.
+
+79
+00:04:19,103 --> 00:04:23,023
+Would they likely say that
+Maya can still be fair?
+
+80
+00:04:23,023 --> 00:04:25,823
+Well, Dan is family, by marriage.
+
+81
+00:04:25,823 --> 00:04:27,983
+The two families are close.
+
+82
+00:04:27,983 --> 00:04:30,863
+And he doesn't drive a truck for Bear.
+
+83
+00:04:30,863 --> 00:04:33,743
+He answers for the statements
+that she's judging.
+
+84
+00:04:33,743 --> 00:04:35,903
+That's over the line.
+
+85
+00:04:35,903 --> 00:04:38,303
+So the firm needs a safeguard.
+
+86
+00:04:38,303 --> 00:04:42,664
+Some of them come from the profession
+or the law, some from the client,
+
+87
+00:04:42,664 --> 00:04:46,943
+and some from the firm, like having
+another partner review the work.
+
+88
+00:04:46,943 --> 00:04:49,423
+This time, the firm goes further.
+
+89
+00:04:49,423 --> 00:04:54,463
+It puts a different partner in
+charge, somebody with no ties to Dan.
+
+90
+00:04:54,463 --> 00:04:58,029
+Now it's under the line, and the
+firm can go on with the audit.
+
+91
+00:04:58,729 --> 00:05:02,316
+Here's the whole decision,
+and the order matters.
+
+92
+00:05:02,316 --> 00:05:03,996
+Is there a rule for it?
+
+93
+00:05:03,996 --> 00:05:07,676
+Then follow the rule, and don't
+look for a way around it.
+
+94
+00:05:07,676 --> 00:05:11,196
+If there isn't, name the
+threat and weigh it.
+
+95
+00:05:11,196 --> 00:05:13,356
+Is it at an acceptable level?
+
+96
+00:05:13,356 --> 00:05:14,716
+Then go ahead.
+
+97
+00:05:14,716 --> 00:05:17,676
+If not, can a safeguard get it there?
+
+98
+00:05:17,676 --> 00:05:18,956
+Then use it.
+
+99
+00:05:18,956 --> 00:05:23,676
+And if nothing gets it there,
+say no to the job, or stop.
+
+100
+00:05:23,836 --> 00:05:28,076
+For an audit client, that means
+your independence is impaired.
+
+101
+00:05:28,076 --> 00:05:30,670
+That's the Code's word for broken.
+
+102
+00:05:31,370 --> 00:05:33,517
+Here's one from the practice set.
+
+103
+00:05:33,517 --> 00:05:37,837
+The client is Grizzly, and
+it isn't a public company.
+
+104
+00:05:37,837 --> 00:05:39,837
+There are four situations.
+
+105
+00:05:39,837 --> 00:05:43,806
+All of them are threats, but
+you're looking for one kind,
+
+106
+00:05:43,806 --> 00:05:45,837
+management participation.
+
+107
+00:05:45,837 --> 00:05:48,372
+Stop the video here, and work it out.
+
+108
+00:05:57,072 --> 00:05:59,304
+Look for the one where the auditor makes a
+
+109
+00:05:59,304 --> 00:06:01,624
+decision that belongs to the company.
+
+110
+00:06:01,784 --> 00:06:04,984
+Which customers do we give
+up on, and write off?
+
+111
+00:06:04,984 --> 00:06:07,064
+That's for management to decide.
+
+112
+00:06:07,064 --> 00:06:11,864
+The auditor comes in later, and asks
+if the balance that's left is fair.
+
+113
+00:06:12,024 --> 00:06:15,544
+So when the audit senior picks
+the balances to write off,
+
+114
+00:06:15,544 --> 00:06:17,784
+that's management participation.
+
+115
+00:06:17,944 --> 00:06:22,324
+Writing to the lenders to ask for
+more credit is taking the client's
+
+116
+00:06:22,324 --> 00:06:24,264
+side, so it's advocacy.
+
+117
+00:06:24,264 --> 00:06:28,344
+Fifteen years and a weekly
+golf game is familiarity.
+
+118
+00:06:28,344 --> 00:06:33,128
+And when the CEO says that you'll
+lose the tax work, that's pressure,
+
+119
+00:06:33,128 --> 00:06:35,168
+so it's undue influence.
+
+120
+00:06:35,868 --> 00:06:39,787
+So the next time there's
+no rule, don't stop there.
+
+121
+00:06:39,787 --> 00:06:43,467
+Name the threat, and see if
+you can get it under the line.
+
+122
+00:06:43,467 --> 00:06:48,100
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+123
+00:06:48,100 --> 00:06:51,147
+and a simulation on
+threats and safeguards.
+
+124
+00:06:51,147 --> 00:06:55,387
+In the next video, there are
+rules, and lots of them.
+
+125
+00:06:55,387 --> 00:06:58,200
+We'll walk through a
+firm, person by person,
+
+126
+00:06:58,200 --> 00:07:01,307
+and find out whose stock can end an audit.
+
+127
+00:07:01,307 --> 00:07:02,379
+See you there.

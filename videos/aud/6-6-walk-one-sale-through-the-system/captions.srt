@@ -1,0 +1,736 @@
+1
+00:00:00,600 --> 00:00:05,115
+In October, Bear Co. got an order
+from a customer called Sun Bear
+
+2
+00:00:05,115 --> 00:00:08,635
+Sporting, for $35,000.
+
+3
+00:00:08,635 --> 00:00:16,715
+Sun Bear already owed $128,400,
+and its credit limit is $150,000.
+
+4
+00:00:16,715 --> 00:00:19,315
+So this order put it over.
+
+5
+00:00:19,315 --> 00:00:22,355
+By $13,400.
+
+6
+00:00:22,355 --> 00:00:24,235
+And it went straight through.
+
+7
+00:00:24,235 --> 00:00:27,155
+Nobody held it, and nobody approved it.
+
+8
+00:00:27,155 --> 00:00:29,115
+Did somebody break a rule?
+
+9
+00:00:29,115 --> 00:00:31,310
+In this video, we're the auditors,
+
+10
+00:00:31,310 --> 00:00:34,848
+and we'll walk that one order
+through the whole company.
+
+11
+00:00:34,848 --> 00:00:37,213
+We'll find out why nobody stopped it,
+
+12
+00:00:37,213 --> 00:00:40,227
+and we'll find something worse on the way.
+
+13
+00:00:40,927 --> 00:00:43,323
+This is called a walkthrough.
+
+14
+00:00:43,323 --> 00:00:46,043
+You pick one typical sale from this year.
+
+15
+00:00:46,043 --> 00:00:49,323
+You begin where it began,
+with the customer's order.
+
+16
+00:00:49,323 --> 00:00:52,110
+And you follow it forward, step by step,
+
+17
+00:00:52,110 --> 00:00:55,763
+sitting down with the people
+who really do the work.
+
+18
+00:00:55,763 --> 00:00:59,563
+At every stop, you ask
+what's supposed to happen.
+
+19
+00:00:59,563 --> 00:01:01,083
+Then you check.
+
+20
+00:01:01,083 --> 00:01:04,217
+You look at the document,
+you watch somebody do it,
+
+21
+00:01:04,217 --> 00:01:05,883
+or you try it yourself.
+
+22
+00:01:05,883 --> 00:01:10,603
+That last part matters, because
+asking is never enough.
+
+23
+00:01:10,603 --> 00:01:14,626
+People tell you how it should
+work, and they usually believe it.
+
+24
+00:01:15,326 --> 00:01:17,003
+Stop one is the order.
+
+25
+00:01:17,003 --> 00:01:22,843
+Sun Bear asked for 120 tents,
+and 200 sleeping bags.
+
+26
+00:01:22,843 --> 00:01:25,723
+That's $35,000.
+
+27
+00:01:25,723 --> 00:01:29,981
+We compare its purchase order with
+the sales order that Bear's clerk
+
+28
+00:01:29,981 --> 00:01:31,803
+typed in, and they agree.
+
+29
+00:01:31,803 --> 00:01:36,363
+We compare the prices with the company's
+price file, and those agree, too.
+
+30
+00:01:36,363 --> 00:01:40,763
+The clerk tells us that nobody
+at this desk can change a price.
+
+31
+00:01:40,763 --> 00:01:42,283
+So what do we do?
+
+32
+00:01:42,443 --> 00:01:44,443
+We ask the clerk to try.
+
+33
+00:01:44,443 --> 00:01:47,403
+Type in a different price,
+and see what happens.
+
+34
+00:01:47,403 --> 00:01:49,403
+The field is locked.
+
+35
+00:01:49,403 --> 00:01:53,915
+So here's a control that's
+designed well, and we saw it work.
+
+36
+00:01:54,615 --> 00:01:58,851
+Stop two is credit, and this
+is the one we came for.
+
+37
+00:01:59,171 --> 00:02:03,971
+Sun Bear owed $128,400.
+
+38
+00:02:03,971 --> 00:02:09,171
+Add this order, and it's $163,400.
+
+39
+00:02:09,171 --> 00:02:12,771
+The limit is $150,000.
+
+40
+00:02:12,771 --> 00:02:15,571
+So why didn't the system stop it?
+
+41
+00:02:15,571 --> 00:02:19,411
+We ask the credit manager, and
+then we look at the setting.
+
+42
+00:02:19,411 --> 00:02:23,971
+The system only checks new
+customers, in their first 12 months.
+
+43
+00:02:23,971 --> 00:02:28,771
+Sun Bear has been buying from Bear
+for years, so nobody checked.
+
+44
+00:02:28,771 --> 00:02:32,221
+The credit manager looks at
+past-due balances once a month,
+
+45
+00:02:32,221 --> 00:02:34,691
+and that's after the goods are gone.
+
+46
+00:02:34,851 --> 00:02:37,011
+How big is this hole?
+
+47
+00:02:37,011 --> 00:02:41,411
+New customers are only
+6.4% of Bear's sales.
+
+48
+00:02:41,411 --> 00:02:45,491
+The other 93.6% never get checked.
+
+49
+00:02:45,491 --> 00:02:47,891
+So what kind of problem is that?
+
+50
+00:02:47,891 --> 00:02:49,447
+Did the control fail?
+
+51
+00:02:50,547 --> 00:02:51,027
+No.
+
+52
+00:02:51,027 --> 00:02:54,467
+It held every order that
+it was told to hold.
+
+53
+00:02:54,467 --> 00:02:57,427
+It just wasn't told to
+hold enough of them.
+
+54
+00:02:57,427 --> 00:02:59,347
+That's a gap in the design.
+
+55
+00:02:59,347 --> 00:03:01,027
+Nobody broke a rule.
+
+56
+00:03:01,027 --> 00:03:02,977
+The rule was too small.
+
+57
+00:03:03,677 --> 00:03:05,994
+Stop three is the warehouse.
+
+58
+00:03:06,154 --> 00:03:12,634
+Sun Bear ordered 120 tents,
+and 120 went out on October 8.
+
+59
+00:03:12,634 --> 00:03:18,114
+It ordered 200 sleeping bags,
+but only 190 were on the shelf.
+
+60
+00:03:18,114 --> 00:03:20,354
+The other 10 went out later.
+
+61
+00:03:20,354 --> 00:03:22,554
+So what should the invoice say?
+
+62
+00:03:22,554 --> 00:03:28,074
+120 tents, and 190 bags, not 200.
+
+63
+00:03:28,074 --> 00:03:34,234
+That's $34,360, and that's
+exactly what we find.
+
+64
+00:03:34,234 --> 00:03:38,650
+The system takes the quantity from
+the shipment, not from the order,
+
+65
+00:03:38,650 --> 00:03:40,434
+and it uses the ship date.
+
+66
+00:03:40,434 --> 00:03:45,034
+So this one works, and our order
+turned out to be a good one to pick.
+
+67
+00:03:45,034 --> 00:03:48,501
+If everything had shipped, we
+couldn't have seen the difference.
+
+68
+00:03:49,201 --> 00:03:50,473
+Stop four.
+
+69
+00:03:50,633 --> 00:03:54,153
+What happens if a shipment
+never makes it to billing?
+
+70
+00:03:54,313 --> 00:03:57,833
+Bear has a control for
+that, and it's a good one.
+
+71
+00:03:58,073 --> 00:04:02,953
+Every morning, the system makes a list
+of shipments that have no invoice.
+
+72
+00:04:02,953 --> 00:04:06,113
+It goes to the billing
+supervisor, who clears each one,
+
+73
+00:04:06,113 --> 00:04:07,753
+and initials the report.
+
+74
+00:04:07,993 --> 00:04:12,393
+So we ask to see the one for October
+8, the day our order shipped,
+
+75
+00:04:12,393 --> 00:04:13,753
+with the initials on it.
+
+76
+00:04:14,153 --> 00:04:15,593
+There isn't one.
+
+77
+00:04:15,593 --> 00:04:19,433
+The last initials in the
+log are from August 21.
+
+78
+00:04:19,593 --> 00:04:22,233
+That was the old supervisor's last day.
+
+79
+00:04:22,393 --> 00:04:27,193
+The new one started on September 14,
+and has never heard of the report.
+
+80
+00:04:27,433 --> 00:04:32,553
+It still goes out every morning, to
+an email address that nobody opens.
+
+81
+00:04:32,553 --> 00:04:35,673
+So nobody was checking
+when our sale shipped,
+
+82
+00:04:35,673 --> 00:04:37,833
+and nobody has checked since.
+
+83
+00:04:37,833 --> 00:04:39,433
+The design is fine.
+
+84
+00:04:39,433 --> 00:04:41,833
+It just isn't being used.
+
+85
+00:04:41,833 --> 00:04:43,730
+We run the report ourselves,
+
+86
+00:04:43,730 --> 00:04:47,513
+and there are 46 shipments on
+it that were never billed.
+
+87
+00:04:47,513 --> 00:04:51,453
+Some are recent, but most of them
+have been sitting there for over a
+
+88
+00:04:51,453 --> 00:04:54,473
+month, and a few of them for over two.
+
+89
+00:04:54,473 --> 00:05:01,593
+That's $212,450, more
+than half of materiality.
+
+90
+00:05:01,593 --> 00:05:03,113
+And notice this.
+
+91
+00:05:03,113 --> 00:05:05,913
+Our own sale was billed just fine.
+
+92
+00:05:05,913 --> 00:05:10,153
+If we'd only looked at our own
+invoice, we'd have missed all of it.
+
+93
+00:05:10,153 --> 00:05:13,118
+We found it because we
+asked to see the proof.
+
+94
+00:05:13,818 --> 00:05:15,632
+The last stop is the close.
+
+95
+00:05:15,632 --> 00:05:19,712
+The invoice went into
+receivables, and into sales.
+
+96
+00:05:19,712 --> 00:05:22,272
+Sun Bear paid it on November 6.
+
+97
+00:05:22,272 --> 00:05:25,845
+Every month, an accountant compares
+the customer accounts with the
+
+98
+00:05:25,845 --> 00:05:28,672
+general ledger, and the
+controller signs it.
+
+99
+00:05:28,672 --> 00:05:30,032
+We look at October.
+
+100
+00:05:30,032 --> 00:05:33,392
+There's no difference,
+and that control works.
+
+101
+00:05:33,392 --> 00:05:37,379
+So does that make you feel
+better about those 46 shipments?
+
+102
+00:05:38,479 --> 00:05:39,256
+It shouldn't.
+
+103
+00:05:39,256 --> 00:05:43,223
+They aren't in the customer accounts,
+and they aren't in the ledger,
+
+104
+00:05:43,223 --> 00:05:45,176
+so the two agree perfectly.
+
+105
+00:05:45,336 --> 00:05:49,929
+A control can work, and still have
+nothing to say about your problem.
+
+106
+00:05:50,629 --> 00:05:55,429
+So that's five stops, and at
+each one we had two questions.
+
+107
+00:05:55,589 --> 00:05:59,029
+Is this control designed
+well enough to do its job?
+
+108
+00:05:59,029 --> 00:06:01,349
+And is anybody using it?
+
+109
+00:06:01,589 --> 00:06:03,989
+The locked prices pass both.
+
+110
+00:06:03,989 --> 00:06:06,629
+The credit check fails the first one.
+
+111
+00:06:06,629 --> 00:06:10,229
+They use it every day,
+but it can't do the job.
+
+112
+00:06:10,389 --> 00:06:12,389
+Billing passes both.
+
+113
+00:06:12,389 --> 00:06:17,589
+The report on unbilled shipments is
+well designed, but nobody is using it.
+
+114
+00:06:17,589 --> 00:06:19,989
+And the reconciliation passes.
+
+115
+00:06:20,149 --> 00:06:25,109
+Those two problems look alike, but we
+handle each of them in its own way.
+
+116
+00:06:25,109 --> 00:06:29,109
+For credit, we'll compare every
+customer's balance with its limit,
+
+117
+00:06:29,109 --> 00:06:31,829
+since we're worried about
+customers who can't pay.
+
+118
+00:06:31,989 --> 00:06:36,229
+For the report, we'll match the whole
+year's shipments to the invoices,
+
+119
+00:06:36,229 --> 00:06:39,029
+since we're worried about
+sales that were left out.
+
+120
+00:06:39,029 --> 00:06:42,666
+And we'll ask Bear to bill
+those 46 shipments now.
+
+121
+00:06:43,366 --> 00:06:45,813
+One more thing before you try this.
+
+122
+00:06:45,813 --> 00:06:47,813
+We walked one sale.
+
+123
+00:06:47,813 --> 00:06:49,893
+What can we really say?
+
+124
+00:06:49,893 --> 00:06:52,893
+We can say whether the
+control is designed well.
+
+125
+00:06:52,893 --> 00:06:55,573
+We can say whether somebody is using it.
+
+126
+00:06:55,573 --> 00:06:58,693
+But we can't say that it worked all year.
+
+127
+00:06:58,693 --> 00:07:02,262
+If you watch a supervisor
+check one report in October,
+
+128
+00:07:02,262 --> 00:07:04,613
+that tells you nothing about March.
+
+129
+00:07:04,613 --> 00:07:09,093
+To rely on it, you'd have to test
+it, and that's a different job.
+
+130
+00:07:09,093 --> 00:07:12,409
+There's one exception, for
+some automated controls,
+
+131
+00:07:12,409 --> 00:07:16,891
+and it only works if the company's
+general IT controls are good.
+
+132
+00:07:17,591 --> 00:07:19,957
+So here's how you walk a sale.
+
+133
+00:07:19,957 --> 00:07:23,477
+Pick a real one, a typical
+one, from this year.
+
+134
+00:07:23,477 --> 00:07:25,316
+Begin with the customer's order,
+
+135
+00:07:25,316 --> 00:07:28,677
+and go forward until you're
+in the financial statements.
+
+136
+00:07:28,677 --> 00:07:32,117
+At every stop, ask, and then check.
+
+137
+00:07:32,117 --> 00:07:37,157
+For each control, ask if it's designed
+well, and if anybody is using it.
+
+138
+00:07:37,157 --> 00:07:40,780
+And remember that it's one
+sale, not the whole year.
+
+139
+00:07:41,480 --> 00:07:43,617
+Here's a short one from the book.
+
+140
+00:07:43,617 --> 00:07:47,875
+Polar's auditor is planning a
+walkthrough of its sales process,
+
+141
+00:07:47,875 --> 00:07:50,137
+and you get four ways to do it.
+
+142
+00:07:50,137 --> 00:07:53,337
+Only one of them does
+everything that we just did.
+
+143
+00:07:53,337 --> 00:07:55,694
+Stop the video here, and work it out.
+
+144
+00:08:04,394 --> 00:08:06,932
+Check each choice against what we did.
+
+145
+00:08:07,092 --> 00:08:11,652
+We used a sale from this year,
+so last year's sale is out.
+
+146
+00:08:11,652 --> 00:08:14,212
+It would show you how things worked then.
+
+147
+00:08:14,212 --> 00:08:17,972
+We followed a real sale, with
+the people who handled it.
+
+148
+00:08:17,972 --> 00:08:19,793
+A flowchart is only a map,
+
+149
+00:08:19,793 --> 00:08:24,052
+and going over it with the
+sales manager is just asking.
+
+150
+00:08:24,052 --> 00:08:27,732
+We began with the customer's
+order, and we went forward.
+
+151
+00:08:27,732 --> 00:08:31,719
+Picking a sale out of the revenue
+account and going back is a good test
+
+152
+00:08:31,719 --> 00:08:32,932
+for something else.
+
+153
+00:08:32,932 --> 00:08:34,292
+It's vouching.
+
+154
+00:08:34,292 --> 00:08:37,155
+So it's the one that takes
+a sale from this year,
+
+155
+00:08:37,155 --> 00:08:40,361
+and follows it forward
+from the customer's order.
+
+156
+00:08:41,061 --> 00:08:43,861
+So nobody broke a rule on that order.
+
+157
+00:08:43,861 --> 00:08:46,661
+You only find that out by walking it.
+
+158
+00:08:46,661 --> 00:08:51,540
+The full chapter is free on
+cpabear.com, and this case is in it,
+
+159
+00:08:51,540 --> 00:08:53,621
+with a lot more to find.
+
+160
+00:08:53,621 --> 00:08:56,661
+Look at who can change a
+customer's credit limit.
+
+161
+00:08:56,661 --> 00:08:59,693
+In the next video, you'll
+get a set of controls,
+
+162
+00:08:59,693 --> 00:09:02,230
+and decide which ones have a bad design,
+
+163
+00:09:02,230 --> 00:09:04,661
+and which ones just aren't being used.
+
+164
+00:09:04,661 --> 00:09:05,672
+See you there.

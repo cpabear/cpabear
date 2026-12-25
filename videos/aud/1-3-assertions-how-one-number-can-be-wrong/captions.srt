@@ -1,0 +1,691 @@
+1
+00:00:00,600 --> 00:00:04,980
+Your friend says, "my
+truck is worth $20,000."
+
+2
+00:00:04,980 --> 00:00:06,900
+It sounds like one claim.
+
+3
+00:00:06,900 --> 00:00:08,140
+But count them.
+
+4
+00:00:08,140 --> 00:00:09,260
+There's a truck.
+
+5
+00:00:09,260 --> 00:00:10,940
+It belongs to your friend.
+
+6
+00:00:10,940 --> 00:00:13,353
+It's worth $20,000.
+
+7
+00:00:13,353 --> 00:00:15,773
+And if you asked about all their trucks,
+
+8
+00:00:15,773 --> 00:00:18,713
+you'd assume that they
+told you about every one.
+
+9
+00:00:18,713 --> 00:00:21,567
+Any of those could be
+false, all by itself.
+
+10
+00:00:21,567 --> 00:00:25,140
+The truck could be real,
+and shiny, and rented.
+
+11
+00:00:25,140 --> 00:00:28,580
+Every number on a balance
+sheet works the same way.
+
+12
+00:00:28,580 --> 00:00:31,033
+In this video, we'll
+take one number apart,
+
+13
+00:00:31,033 --> 00:00:33,719
+and find everything that's wrong with it.
+
+14
+00:00:34,419 --> 00:00:36,973
+Sloth Security puts in alarms.
+
+15
+00:00:36,973 --> 00:00:38,745
+At the end of the year,
+
+16
+00:00:38,745 --> 00:00:43,133
+its balance sheet says that
+customers owe it $400,000.
+
+17
+00:00:43,293 --> 00:00:45,693
+Sloth's managers put that number there,
+
+18
+00:00:45,693 --> 00:00:48,173
+and they're telling you four things.
+
+19
+00:00:48,173 --> 00:00:50,493
+Somebody really owes this.
+
+20
+00:00:50,493 --> 00:00:52,013
+They owe it to us.
+
+21
+00:00:52,013 --> 00:00:53,453
+Nothing's missing.
+
+22
+00:00:53,453 --> 00:00:55,853
+And we'll get this much.
+
+23
+00:00:56,013 --> 00:00:59,293
+The word for a claim like
+that is an assertion.
+
+24
+00:00:59,533 --> 00:01:02,093
+Why do auditors care about these names?
+
+25
+00:01:02,093 --> 00:01:05,213
+Because one test can't check all four.
+
+26
+00:01:05,213 --> 00:01:09,053
+If you know which claim you're worried
+about, you know which test to do.
+
+27
+00:01:09,053 --> 00:01:10,695
+So let's go through them.
+
+28
+00:01:11,395 --> 00:01:14,978
+Here's the list behind that $400,000.
+
+29
+00:01:14,978 --> 00:01:18,818
+First, does somebody
+really owe each of these?
+
+30
+00:01:18,818 --> 00:01:21,778
+So we write to the customers, and ask.
+
+31
+00:01:21,778 --> 00:01:24,258
+Most of them write back, and say yes.
+
+32
+00:01:24,258 --> 00:01:28,258
+But the letter to Moonlight
+Motel comes back unopened.
+
+33
+00:01:28,258 --> 00:01:31,938
+There's no motel at that
+address, and there never was.
+
+34
+00:01:32,098 --> 00:01:34,898
+Somebody at Sloth made up a customer.
+
+35
+00:01:34,898 --> 00:01:38,018
+That $30,000 doesn't exist.
+
+36
+00:01:38,578 --> 00:01:40,853
+This is the claim that
+you worry about when
+
+37
+00:01:40,853 --> 00:01:43,373
+something on the books might not be real.
+
+38
+00:01:44,073 --> 00:01:48,149
+Next, look at the line that
+says "billed for Kodiak."
+
+39
+00:01:48,149 --> 00:01:51,349
+We write to those customers,
+and they're real.
+
+40
+00:01:51,349 --> 00:01:54,629
+They say that they owe $40,000.
+
+41
+00:01:54,629 --> 00:01:56,389
+So we're done, right?
+
+42
+00:01:56,549 --> 00:01:57,509
+No.
+
+43
+00:01:57,509 --> 00:01:59,509
+We read the contract.
+
+44
+00:01:59,509 --> 00:02:03,189
+Sloth only sends out the
+bills, and collects the money,
+
+45
+00:02:03,189 --> 00:02:07,435
+and then it passes the money on to
+another company, Kodiak Alarms,
+
+46
+00:02:07,435 --> 00:02:10,069
+and gets a small fee for the work.
+
+47
+00:02:10,069 --> 00:02:12,149
+So this is the rented truck.
+
+48
+00:02:12,149 --> 00:02:17,029
+It's real, it's right there in
+the driveway, and it isn't yours.
+
+49
+00:02:17,029 --> 00:02:19,509
+And look at what our first test told us.
+
+50
+00:02:19,509 --> 00:02:22,309
+The customers said, yes, we owe this.
+
+51
+00:02:22,309 --> 00:02:23,509
+That's true.
+
+52
+00:02:23,509 --> 00:02:26,055
+It just didn't answer the second question.
+
+53
+00:02:26,755 --> 00:02:28,513
+Now for the hard one.
+
+54
+00:02:28,753 --> 00:02:30,673
+Is anything missing?
+
+55
+00:02:30,673 --> 00:02:35,494
+You could check every name on that
+list all day, and you'd never find it,
+
+56
+00:02:35,494 --> 00:02:37,393
+because it isn't there.
+
+57
+00:02:37,553 --> 00:02:40,673
+So you have to start somewhere else.
+
+58
+00:02:40,673 --> 00:02:43,888
+We take the job sheets that
+Sloth's crews filled in,
+
+59
+00:02:43,888 --> 00:02:46,273
+and we look for each one on the books.
+
+60
+00:02:46,273 --> 00:02:49,953
+And here's an alarm that
+they put in on December 18.
+
+61
+00:02:49,953 --> 00:02:53,233
+The bill didn't go out until January 9.
+
+62
+00:02:53,233 --> 00:02:59,713
+So at year-end, a customer owed
+$25,000, and it wasn't on the list.
+
+63
+00:02:59,713 --> 00:03:01,473
+That's completeness.
+
+64
+00:03:01,473 --> 00:03:03,180
+And of Sloth's four problems,
+
+65
+00:03:03,180 --> 00:03:06,311
+it's the only one that
+makes the number too low.
+
+66
+00:03:07,011 --> 00:03:09,555
+And the last one is Honey Entertainment.
+
+67
+00:03:09,555 --> 00:03:14,443
+It's a real customer, it owes the
+money, and it owes it to Sloth.
+
+68
+00:03:14,443 --> 00:03:18,851
+But it's nine months late,
+and it's closing its doors.
+
+69
+00:03:18,851 --> 00:03:24,283
+So we look at how late each customer
+is, and who has paid since year-end.
+
+70
+00:03:24,283 --> 00:03:28,563
+Sloth can expect about $25,000 from Honey.
+
+71
+00:03:28,563 --> 00:03:32,483
+The other $55,000 isn't coming.
+
+72
+00:03:32,643 --> 00:03:36,891
+A receivable belongs on the balance
+sheet at what you expect to collect,
+
+73
+00:03:36,891 --> 00:03:38,803
+not at what's on the bill.
+
+74
+00:03:38,963 --> 00:03:44,534
+The exam's long name for this one is
+accuracy, valuation, and allocation.
+
+75
+00:03:45,234 --> 00:03:46,500
+Let's put it all together.
+
+76
+00:03:46,500 --> 00:03:50,500
+Sloth said $400,000.
+
+77
+00:03:50,500 --> 00:03:53,060
+Take out the motel that was never there.
+
+78
+00:03:53,060 --> 00:03:54,980
+Take out Kodiak's money.
+
+79
+00:03:54,980 --> 00:03:57,660
+Put in the job that they billed too late.
+
+80
+00:03:57,660 --> 00:04:00,340
+And take out what Honey won't pay.
+
+81
+00:04:00,340 --> 00:04:06,100
+That's $300,000, so Sloth's
+number was a third too high.
+
+82
+00:04:06,100 --> 00:04:09,300
+And no single test would
+have found all of that.
+
+83
+00:04:09,300 --> 00:04:11,220
+The letters caught the motel.
+
+84
+00:04:11,220 --> 00:04:15,008
+A contract caught Kodiak, a job
+sheet caught the missing job,
+
+85
+00:04:15,008 --> 00:04:17,546
+and the late payments caught Honey.
+
+86
+00:04:18,247 --> 00:04:21,336
+One more thing, and the exam loves it.
+
+87
+00:04:21,336 --> 00:04:25,416
+Some of the names change when
+you look at sales and expenses.
+
+88
+00:04:25,576 --> 00:04:28,536
+A balance is a photo of one day.
+
+89
+00:04:28,536 --> 00:04:31,496
+Sales are a movie of the whole year.
+
+90
+00:04:31,496 --> 00:04:34,136
+In a photo, a thing exists.
+
+91
+00:04:34,136 --> 00:04:36,216
+In a movie, it occurred.
+
+92
+00:04:36,216 --> 00:04:38,376
+Did this sale really happen?
+
+93
+00:04:38,376 --> 00:04:41,016
+Completeness is the same in both.
+
+94
+00:04:41,016 --> 00:04:43,416
+Valuation becomes accuracy.
+
+95
+00:04:43,576 --> 00:04:47,576
+Rights is only for a balance,
+since you can't own a sale.
+
+96
+00:04:47,576 --> 00:04:50,056
+And cutoff is only for the movie.
+
+97
+00:04:50,056 --> 00:04:52,776
+Did it happen in this
+year, or the next one?
+
+98
+00:04:52,936 --> 00:04:56,504
+That alarm from December was
+completeness for the balance,
+
+99
+00:04:56,504 --> 00:04:58,296
+and cutoff for the sales.
+
+100
+00:04:58,296 --> 00:05:00,776
+Then there are two that go with both.
+
+101
+00:05:00,776 --> 00:05:03,896
+Classification asks if
+it's in the right account.
+
+102
+00:05:03,896 --> 00:05:06,373
+And presentation asks if it's described so
+
+103
+00:05:06,373 --> 00:05:08,616
+that somebody can understand it.
+
+104
+00:05:08,616 --> 00:05:10,776
+That matters most in the notes.
+
+105
+00:05:10,776 --> 00:05:12,616
+The notes make claims, too.
+
+106
+00:05:12,616 --> 00:05:15,496
+If a big contract should
+be in there, and it isn't,
+
+107
+00:05:15,496 --> 00:05:17,416
+that's completeness again.
+
+108
+00:05:17,416 --> 00:05:21,313
+And if the client is an issuer,
+the PCAOB has its own list,
+
+109
+00:05:21,313 --> 00:05:23,336
+with five groups instead.
+
+110
+00:05:23,336 --> 00:05:25,173
+But the ideas are the same.
+
+111
+00:05:25,873 --> 00:05:30,273
+This works on any account, so
+let's try it on inventory.
+
+112
+00:05:30,273 --> 00:05:32,593
+Panda Industries has a warehouse,
+
+113
+00:05:32,593 --> 00:05:35,433
+and here are four things
+that we found in it.
+
+114
+00:05:35,433 --> 00:05:37,993
+Which claim is wrong in each one?
+
+115
+00:05:37,993 --> 00:05:40,799
+Stop the video, and work out all four.
+
+116
+00:05:48,399 --> 00:05:49,196
+Okay.
+
+117
+00:05:49,196 --> 00:05:51,996
+The empty boxes are existence.
+
+118
+00:05:51,996 --> 00:05:55,596
+Panda says that something's
+there, and it isn't.
+
+119
+00:05:55,596 --> 00:05:59,596
+The supplier's chairs are
+real, but they're not Panda's.
+
+120
+00:05:59,596 --> 00:06:00,956
+That's rights.
+
+121
+00:06:00,956 --> 00:06:03,836
+The lamps are there, and Panda owns them.
+
+122
+00:06:03,836 --> 00:06:07,836
+They're just not worth what
+they cost, so that's valuation.
+
+123
+00:06:07,836 --> 00:06:11,742
+And the truckload that nobody
+counted is completeness.
+
+124
+00:06:12,442 --> 00:06:15,382
+So here's what to ask about any number.
+
+125
+00:06:15,542 --> 00:06:16,742
+Is it there?
+
+126
+00:06:16,742 --> 00:06:18,182
+Is it ours?
+
+127
+00:06:18,182 --> 00:06:19,782
+Is anything missing?
+
+128
+00:06:19,782 --> 00:06:21,462
+Is it the right amount?
+
+129
+00:06:21,462 --> 00:06:25,302
+And for sales and expenses,
+is it in the right year?
+
+130
+00:06:25,542 --> 00:06:30,262
+If a question describes a procedure,
+ask which of these it could answer.
+
+131
+00:06:30,262 --> 00:06:31,848
+That's the assertion.
+
+132
+00:06:32,548 --> 00:06:33,983
+Here's one from the book.
+
+133
+00:06:33,983 --> 00:06:38,126
+Polar sold some of its customer
+accounts to a finance company,
+
+134
+00:06:38,126 --> 00:06:42,143
+and if a customer doesn't
+pay, that's the buyer's loss.
+
+135
+00:06:42,303 --> 00:06:45,158
+The auditor takes the list
+of accounts that were sold,
+
+136
+00:06:45,158 --> 00:06:47,583
+and compares it with the year-end list.
+
+137
+00:06:48,143 --> 00:06:50,303
+So what's the worry here?
+
+138
+00:06:50,303 --> 00:06:52,705
+Stop the video here, and work it out.
+
+139
+00:07:01,405 --> 00:07:04,039
+Think about the accounts that Polar sold.
+
+140
+00:07:04,039 --> 00:07:08,039
+The customers still owe
+that money, so it's real.
+
+141
+00:07:08,199 --> 00:07:10,919
+But they don't owe it to Polar anymore.
+
+142
+00:07:10,919 --> 00:07:14,107
+If one of those accounts
+is still on Polar's list,
+
+143
+00:07:14,107 --> 00:07:17,039
+then Polar is showing
+something that it sold.
+
+144
+00:07:17,039 --> 00:07:20,359
+So the assertion is
+rights and obligations.
+
+145
+00:07:20,599 --> 00:07:22,839
+Completeness goes the other way.
+
+146
+00:07:22,839 --> 00:07:26,519
+It looks for something that
+should be on the list, and isn't.
+
+147
+00:07:26,679 --> 00:07:28,919
+Existence is the trap.
+
+148
+00:07:28,919 --> 00:07:32,439
+The customers are real, and
+they really owe the money.
+
+149
+00:07:32,439 --> 00:07:34,759
+The question is, to whom?
+
+150
+00:07:34,759 --> 00:07:38,086
+And valuation asks how
+much of it will get paid,
+
+151
+00:07:38,086 --> 00:07:40,522
+and nobody's asking that here.
+
+152
+00:07:41,222 --> 00:07:46,159
+From now on, when you see one number,
+look for the claims inside it.
+
+153
+00:07:46,159 --> 00:07:48,879
+The full chapter is free on cpabear.com,
+
+154
+00:07:48,879 --> 00:07:52,079
+along with practice
+questions on assertions.
+
+155
+00:07:52,079 --> 00:07:56,025
+In the next video, a sale has
+three documents behind it,
+
+156
+00:07:56,025 --> 00:07:57,759
+and they don't agree.
+
+157
+00:07:57,759 --> 00:08:03,039
+We'll see what a good auditor does
+next, and why it's so easy not to.
+
+158
+00:08:03,039 --> 00:08:04,113
+See you there.

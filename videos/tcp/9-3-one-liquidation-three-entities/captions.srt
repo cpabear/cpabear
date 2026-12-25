@@ -1,0 +1,715 @@
+1
+00:00:00,600 --> 00:00:03,480
+Nina is closing Black Bear Orchards.
+
+2
+00:00:03,480 --> 00:00:10,280
+It owns some land that cost $100,000,
+and it's worth $300,000 now.
+
+3
+00:00:10,280 --> 00:00:13,800
+It also has $42,000 in the bank.
+
+4
+00:00:13,800 --> 00:00:18,120
+Nina will take all of it, and
+that's the end of the company.
+
+5
+00:00:18,120 --> 00:00:20,360
+So how much tax is there?
+
+6
+00:00:20,520 --> 00:00:23,400
+That depends on what kind of entity it is.
+
+7
+00:00:23,400 --> 00:00:27,960
+If it's a C corporation,
+the answer is $86,000.
+
+8
+00:00:27,960 --> 00:00:32,600
+If it's an S corporation, it's $52,400.
+
+9
+00:00:32,600 --> 00:00:37,320
+And if it's a partnership, it's
+nothing at all, at least for now.
+
+10
+00:00:37,320 --> 00:00:40,596
+In this video, we'll close
+the same company three times,
+
+11
+00:00:40,596 --> 00:00:43,984
+and find out where each of
+those numbers comes from.
+
+12
+00:00:44,684 --> 00:00:48,679
+When a company closes, its
+property makes one trip.
+
+13
+00:00:48,679 --> 00:00:51,559
+It leaves the company,
+and it reaches the owner.
+
+14
+00:00:51,719 --> 00:00:54,421
+So there are two places
+where tax can happen,
+
+15
+00:00:54,421 --> 00:00:56,759
+and you check them in that order.
+
+16
+00:00:56,999 --> 00:00:58,759
+Take a C corporation.
+
+17
+00:00:58,759 --> 00:01:02,759
+It's taxed as if it sold
+everything at today's value.
+
+18
+00:01:02,759 --> 00:01:06,199
+Then the owner is taxed,
+too, on what she gets.
+
+19
+00:01:06,199 --> 00:01:08,679
+That's two levels of tax.
+
+20
+00:01:08,679 --> 00:01:11,559
+An S corporation starts out the same way.
+
+21
+00:01:11,559 --> 00:01:14,199
+It also acts as if it sold everything.
+
+22
+00:01:14,199 --> 00:01:16,439
+But it doesn't pay the tax.
+
+23
+00:01:16,439 --> 00:01:21,266
+The gain passes through, so
+the owner pays, and only once.
+
+24
+00:01:21,266 --> 00:01:23,879
+A partnership is the odd one out.
+
+25
+00:01:23,879 --> 00:01:26,519
+It doesn't act as if it sold anything.
+
+26
+00:01:26,519 --> 00:01:29,986
+And most of the time, the
+partner isn't taxed yet, either.
+
+27
+00:01:30,686 --> 00:01:34,126
+Now let's put the numbers
+in, one row at a time.
+
+28
+00:01:34,126 --> 00:01:36,286
+We'll start inside the company.
+
+29
+00:01:36,286 --> 00:01:41,966
+The land cost $100,000,
+and it's worth $300,000.
+
+30
+00:01:41,966 --> 00:01:46,566
+So the C corporation
+has a gain of $200,000,
+
+31
+00:01:46,566 --> 00:01:49,246
+and the S corporation has the same one.
+
+32
+00:01:49,246 --> 00:01:51,486
+The partnership has none.
+
+33
+00:01:51,486 --> 00:01:53,166
+Who pays tax on that?
+
+34
+00:01:53,166 --> 00:01:58,686
+The C corporation does, at
+21%, and that's $42,000.
+
+35
+00:01:58,686 --> 00:02:00,846
+The other two don't pay anything.
+
+36
+00:02:00,846 --> 00:02:03,566
+And look at what that
+does to the bank account.
+
+37
+00:02:03,566 --> 00:02:08,206
+The C corporation's cash is gone,
+and the others still have theirs.
+
+38
+00:02:08,206 --> 00:02:10,206
+I'm keeping two of these simple.
+
+39
+00:02:10,206 --> 00:02:13,249
+The S corporation was
+never a C corporation,
+
+40
+00:02:13,249 --> 00:02:17,166
+or it could owe a tax of
+its own, on built-in gains.
+
+41
+00:02:17,166 --> 00:02:20,688
+And in the partnership, these
+numbers are Nina's share,
+
+42
+00:02:20,688 --> 00:02:22,661
+and she put in only cash.
+
+43
+00:02:23,361 --> 00:02:25,201
+Now go to Nina's side.
+
+44
+00:02:25,201 --> 00:02:26,561
+What does she get?
+
+45
+00:02:26,561 --> 00:02:31,681
+From the C corporation, just the land,
+because the cash went to the tax.
+
+46
+00:02:31,681 --> 00:02:35,441
+From the other two, she
+gets the land and the cash.
+
+47
+00:02:35,441 --> 00:02:39,081
+That's $342,000.
+
+48
+00:02:39,201 --> 00:02:41,121
+Next, you need her basis.
+
+49
+00:02:41,121 --> 00:02:45,441
+She put in $80,000, and
+that's the same in all three.
+
+50
+00:02:45,441 --> 00:02:48,961
+For the C corporation, it stays $80,000.
+
+51
+00:02:48,961 --> 00:02:50,801
+For the partnership, too.
+
+52
+00:02:50,801 --> 00:02:54,936
+But the S corporation's
+$200,000 passed through to her,
+
+53
+00:02:54,936 --> 00:02:56,801
+and she's taxed on it.
+
+54
+00:02:56,801 --> 00:03:01,201
+So it goes into her basis first,
+before you do anything else.
+
+55
+00:03:01,201 --> 00:03:04,481
+That makes it $280,000.
+
+56
+00:03:04,481 --> 00:03:06,161
+Now find her gain.
+
+57
+00:03:06,161 --> 00:03:10,321
+With the C corporation, it's $220,000.
+
+58
+00:03:10,321 --> 00:03:13,548
+With the S corporation, it's $62,000,
+
+59
+00:03:13,548 --> 00:03:17,281
+on top of the $200,000
+that passed through.
+
+60
+00:03:17,281 --> 00:03:19,841
+And with the partnership, there isn't one.
+
+61
+00:03:19,841 --> 00:03:24,840
+A partner has a gain only when
+the cash is more than her basis,
+
+62
+00:03:24,840 --> 00:03:28,052
+and $42,000 isn't more than $80,000.
+
+63
+00:03:28,752 --> 00:03:33,392
+Say that Nina pays 20% on
+every gain that she reports.
+
+64
+00:03:33,392 --> 00:03:37,872
+With the C corporation,
+the company paid $42,000,
+
+65
+00:03:37,872 --> 00:03:44,392
+and she pays 20% of
+$220,000, which is $44,000.
+
+66
+00:03:44,392 --> 00:03:50,512
+That's $86,000, on land
+that's worth $300,000.
+
+67
+00:03:50,512 --> 00:03:57,792
+With the S corporation, she has two
+gains, the $200,000 and the $62,000.
+
+68
+00:03:57,792 --> 00:04:01,872
+20% of that is $52,400.
+
+69
+00:04:01,872 --> 00:04:06,192
+It's the same growth in value,
+but it's only taxed once.
+
+70
+00:04:06,192 --> 00:04:09,472
+And with the partnership,
+she pays nothing this year.
+
+71
+00:04:10,172 --> 00:04:13,052
+So is the partnership a free pass?
+
+72
+00:04:13,212 --> 00:04:15,372
+Look at the land that she's holding now.
+
+73
+00:04:15,372 --> 00:04:16,972
+What's her basis in it?
+
+74
+00:04:16,972 --> 00:04:20,892
+With the two corporations, it's $300,000.
+
+75
+00:04:20,892 --> 00:04:25,612
+The gain has been taxed already, so
+she starts fresh at today's value.
+
+76
+00:04:25,612 --> 00:04:27,612
+The partnership is different.
+
+77
+00:04:27,612 --> 00:04:33,052
+She takes her own $80,000,
+subtracts the $42,000 of cash,
+
+78
+00:04:33,052 --> 00:04:35,532
+and whatever's left goes to the land.
+
+79
+00:04:35,532 --> 00:04:38,172
+That's only $38,000.
+
+80
+00:04:38,172 --> 00:04:42,812
+Now say that she sells the
+land next week for $300,000.
+
+81
+00:04:42,812 --> 00:04:45,212
+With a corporation, there's no gain.
+
+82
+00:04:45,212 --> 00:04:50,092
+With the partnership,
+she has $262,000 of it.
+
+83
+00:04:50,092 --> 00:04:53,932
+And that's exactly what the S
+corporation taxed the first time.
+
+84
+00:04:53,932 --> 00:04:56,012
+So the tax didn't go away.
+
+85
+00:04:56,012 --> 00:04:57,937
+It waited for her to sell.
+
+86
+00:04:58,637 --> 00:05:01,878
+There are two times when
+a partner doesn't wait.
+
+87
+00:05:01,878 --> 00:05:04,838
+The first is a lot of cash.
+
+88
+00:05:04,838 --> 00:05:10,198
+Say that Nina gets $100,000
+in cash, and then the land.
+
+89
+00:05:10,198 --> 00:05:16,598
+Her basis is only $80,000, so she
+has a $20,000 gain right away.
+
+90
+00:05:16,918 --> 00:05:19,398
+The second is a loss.
+
+91
+00:05:19,398 --> 00:05:21,478
+This time there's no land.
+
+92
+00:05:21,478 --> 00:05:23,936
+She gets the $42,000 of cash,
+
+93
+00:05:23,936 --> 00:05:28,358
+and some inventory that cost
+the partnership $10,000.
+
+94
+00:05:28,358 --> 00:05:32,758
+The cash brings her basis down to $38,000.
+
+95
+00:05:32,758 --> 00:05:34,838
+Land could take all of that.
+
+96
+00:05:34,838 --> 00:05:39,792
+But inventory can't have a higher
+basis than the partnership had,
+
+97
+00:05:39,792 --> 00:05:41,638
+so it stops at $10,000.
+
+98
+00:05:41,638 --> 00:05:47,558
+That leaves $28,000 with nowhere
+to go, and it's a capital loss.
+
+99
+00:05:47,558 --> 00:05:51,586
+She gets that loss only when there's
+nothing in the box but cash,
+
+100
+00:05:51,586 --> 00:05:54,306
+inventory, and unrealized receivables.
+
+101
+00:05:55,006 --> 00:05:58,030
+Now you try one, before we go to the book.
+
+102
+00:05:58,030 --> 00:05:59,550
+Cub is closing.
+
+103
+00:05:59,550 --> 00:06:06,350
+It has land that's worth $250,000,
+with a basis of 150,000,
+
+104
+00:06:06,350 --> 00:06:09,710
+and it has $21,000 of cash.
+
+105
+00:06:09,710 --> 00:06:13,710
+The owner's basis is $120,000.
+
+106
+00:06:13,710 --> 00:06:17,836
+How much gain does the owner
+report if it's a C corporation,
+
+107
+00:06:17,836 --> 00:06:20,590
+an S corporation, and a partnership?
+
+108
+00:06:20,590 --> 00:06:23,552
+Stop the video here,
+and work out all three.
+
+109
+00:06:32,252 --> 00:06:36,058
+The company's gain is $100,000.
+
+110
+00:06:36,058 --> 00:06:39,538
+With a C corporation, it's taxed inside,
+
+111
+00:06:39,538 --> 00:06:43,258
+so the tax takes all $21,000 of the cash.
+
+112
+00:06:43,258 --> 00:06:47,498
+The owner gets the land, for $250,000.
+
+113
+00:06:47,498 --> 00:06:52,618
+Take off the basis, and
+the gain is $130,000.
+
+114
+00:06:52,618 --> 00:06:57,218
+With an S corporation, the
+$100,000 passes through.
+
+115
+00:06:57,218 --> 00:07:01,098
+So the basis goes up to $220,000.
+
+116
+00:07:01,098 --> 00:07:06,378
+The owner gets the land
+and the cash, $271,000.
+
+117
+00:07:06,378 --> 00:07:12,618
+That's another $51,000 of
+gain, and $151,000 in all.
+
+118
+00:07:12,618 --> 00:07:14,982
+And with a partnership, there's none,
+
+119
+00:07:14,982 --> 00:07:17,818
+because the cash is less than the basis.
+
+120
+00:07:17,818 --> 00:07:22,018
+Did you notice that the S
+corporation's owner reports the most?
+
+121
+00:07:22,018 --> 00:07:23,852
+It's still the cheaper way out,
+
+122
+00:07:23,852 --> 00:07:27,003
+because the C corporation
+paid a tax of its own.
+
+123
+00:07:27,703 --> 00:07:29,840
+Here it is in three rows.
+
+124
+00:07:29,840 --> 00:07:31,520
+First, the company.
+
+125
+00:07:31,680 --> 00:07:34,080
+A C corporation pays.
+
+126
+00:07:34,080 --> 00:07:37,600
+An S corporation passes its gain through.
+
+127
+00:07:37,600 --> 00:07:39,680
+A partnership has none.
+
+128
+00:07:40,160 --> 00:07:41,760
+Then, the owner.
+
+129
+00:07:41,760 --> 00:07:46,688
+In both corporations, she compares
+what she gets with her stock basis,
+
+130
+00:07:46,688 --> 00:07:49,920
+and the S corporation
+raises that basis first.
+
+131
+00:07:49,920 --> 00:07:52,947
+In a partnership, she has a gain only when
+
+132
+00:07:52,947 --> 00:07:55,360
+the cash is more than her basis.
+
+133
+00:07:55,360 --> 00:07:57,440
+And last, the property.
+
+134
+00:07:57,440 --> 00:08:00,880
+From a corporation, it
+comes at today's value.
+
+135
+00:08:00,880 --> 00:08:04,658
+From a partnership, it takes
+what's left of her own basis,
+
+136
+00:08:04,658 --> 00:08:06,530
+so the tax comes later.
+
+137
+00:08:07,230 --> 00:08:08,910
+Now one from the chapter.
+
+138
+00:08:09,070 --> 00:08:12,590
+It's a partnership, and
+there's no land in this one.
+
+139
+00:08:12,590 --> 00:08:14,750
+The partner's name is Taylor.
+
+140
+00:08:14,910 --> 00:08:18,830
+Follow her basis, and watch
+what each asset can take.
+
+141
+00:08:18,830 --> 00:08:21,301
+Stop the video here, and work it out.
+
+142
+00:08:30,001 --> 00:08:32,467
+First, can she have a loss at all?
+
+143
+00:08:32,467 --> 00:08:36,707
+She gets only cash and inventory, so yes.
+
+144
+00:08:36,707 --> 00:08:40,227
+Taylor starts with $90,000 of basis.
+
+145
+00:08:40,227 --> 00:08:43,107
+The cash takes $20,000 of it.
+
+146
+00:08:43,107 --> 00:08:47,686
+The inventory takes $15,000, because
+that was the partnership's basis,
+
+147
+00:08:47,686 --> 00:08:49,827
+and it can't take any more.
+
+148
+00:08:49,987 --> 00:08:55,187
+That leaves $55,000, and
+that's her capital loss.
+
+149
+00:08:55,187 --> 00:08:57,347
+Now the wrong answers.
+
+150
+00:08:57,347 --> 00:09:00,255
+Zero would be right if
+she'd been given land,
+
+151
+00:09:00,255 --> 00:09:02,587
+because land takes whatever's left.
+
+152
+00:09:02,587 --> 00:09:08,067
+$45,000 takes off what the inventory
+is worth, and you need its basis.
+
+153
+00:09:08,067 --> 00:09:12,929
+And $70,000 stops after the
+cash, and forgets the inventory.
+
+154
+00:09:13,629 --> 00:09:16,924
+So when a company holds
+land that has gone up,
+
+155
+00:09:16,924 --> 00:09:19,949
+a partnership is the easiest one to leave.
+
+156
+00:09:19,949 --> 00:09:22,819
+The full chapter is free on cpabear.com,
+
+157
+00:09:22,819 --> 00:09:26,709
+along with practice questions
+and a simulation on this.
+
+158
+00:09:26,709 --> 00:09:29,533
+In the next video,
+somebody wants to buy the
+
+159
+00:09:29,533 --> 00:09:31,442
+company instead of closing it.
+
+160
+00:09:31,442 --> 00:09:36,829
+We'll work through a full simulation:
+sell the stock, or sell the assets?
+
+161
+00:09:36,829 --> 00:09:37,874
+See you there.

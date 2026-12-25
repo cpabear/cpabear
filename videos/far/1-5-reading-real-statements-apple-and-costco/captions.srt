@@ -1,0 +1,590 @@
+1
+00:00:00,600 --> 00:00:03,512
+You probably know both of these companies.
+
+2
+00:00:03,512 --> 00:00:09,952
+When Apple takes in $100 of sales,
+it ends up with about $28 of profit.
+
+3
+00:00:09,952 --> 00:00:14,872
+When Costco takes in $100,
+it ends up with about three.
+
+4
+00:00:14,872 --> 00:00:17,472
+So is Costco a bad business?
+
+5
+00:00:17,472 --> 00:00:18,672
+Not at all.
+
+6
+00:00:18,672 --> 00:00:22,592
+And you can see why in the statements
+that each company publishes.
+
+7
+00:00:22,592 --> 00:00:26,119
+In this video, we'll open
+two real income statements,
+
+8
+00:00:26,119 --> 00:00:31,026
+put them side by side, and work out
+how each company makes its money.
+
+9
+00:00:31,726 --> 00:00:33,616
+Anyone can read these.
+
+10
+00:00:33,616 --> 00:00:39,166
+A company that files with the SEC puts
+its audited statements in a yearly
+
+11
+00:00:39,166 --> 00:00:43,536
+report, Form 10-K, and it's
+free on the SEC's website.
+
+12
+00:00:43,536 --> 00:00:47,376
+Before you look at a single
+number, read the heading.
+
+13
+00:00:47,376 --> 00:00:50,870
+Consolidated means that it
+covers the parent company,
+
+14
+00:00:50,870 --> 00:00:53,216
+and every company that it controls.
+
+15
+00:00:53,216 --> 00:00:54,696
+Then the date.
+
+16
+00:00:54,696 --> 00:00:57,976
+A company's year doesn't
+have to end in December.
+
+17
+00:00:57,976 --> 00:01:02,496
+Apple's ends in late September, and
+Costco's near the end of August.
+
+18
+00:01:02,496 --> 00:01:04,496
+And last, the units.
+
+19
+00:01:04,496 --> 00:01:05,896
+In millions.
+
+20
+00:01:05,896 --> 00:01:15,123
+So when Apple's sales say 478,834,
+that's about $479 billion.
+
+21
+00:01:15,823 --> 00:01:18,850
+Here's the top and the
+bottom of each statement.
+
+22
+00:01:19,090 --> 00:01:23,330
+Apple sold about $479 billion.
+
+23
+00:01:23,330 --> 00:01:28,530
+Costco took in about $303 billion,
+counting its membership fees.
+
+24
+00:01:28,690 --> 00:01:34,770
+At the bottom, Apple earned 132
+billion, and Costco earned nine.
+
+25
+00:01:34,770 --> 00:01:39,170
+It's hard to compare those, because
+one company is bigger than the other.
+
+26
+00:01:39,170 --> 00:01:42,450
+So divide each one by its own sales.
+
+27
+00:01:42,450 --> 00:01:48,610
+For Apple, 132 over 479 is 28%.
+
+28
+00:01:48,610 --> 00:01:53,410
+For Costco, nine over 303 is 3%.
+
+29
+00:01:53,410 --> 00:01:57,010
+That's where the $28 and the $3 came from.
+
+30
+00:01:57,010 --> 00:01:59,467
+And you can do the same to every line.
+
+31
+00:02:00,167 --> 00:02:01,439
+Let's do that.
+
+32
+00:02:01,439 --> 00:02:06,559
+Take $100 of sales at each company,
+and follow it down the statement.
+
+33
+00:02:06,559 --> 00:02:10,559
+At Apple, $51 is the cost of what it sold.
+
+34
+00:02:10,559 --> 00:02:12,839
+Ten goes to research and development,
+
+35
+00:02:12,839 --> 00:02:15,919
+and six goes to selling
+and running the company.
+
+36
+00:02:15,919 --> 00:02:19,839
+That leaves $33 of operating income.
+
+37
+00:02:19,839 --> 00:02:20,879
+Now Costco.
+
+38
+00:02:20,879 --> 00:02:24,319
+The goods on its shelves take $87.
+
+39
+00:02:24,319 --> 00:02:26,919
+Selling and running the
+company takes nine.
+
+40
+00:02:26,919 --> 00:02:28,959
+And that leaves four.
+
+41
+00:02:28,959 --> 00:02:31,007
+Interest and tax come after this,
+
+42
+00:02:31,007 --> 00:02:33,919
+and they take you down
+to the 28 and the three.
+
+43
+00:02:33,919 --> 00:02:36,599
+But the bars already tell you a lot.
+
+44
+00:02:36,599 --> 00:02:39,919
+Apple sells things for
+about twice what they cost.
+
+45
+00:02:39,919 --> 00:02:42,875
+Costco sells them for only
+a little more than it paid.
+
+46
+00:02:43,575 --> 00:02:46,920
+Apple's statement doesn't
+give one number for sales.
+
+47
+00:02:46,920 --> 00:02:52,680
+It gives two, products and services,
+and each one has its own cost.
+
+48
+00:02:52,680 --> 00:02:54,120
+Look at the difference.
+
+49
+00:02:54,120 --> 00:02:59,403
+When Apple sells $100 of products,
+such as iPhones and Macs,
+
+50
+00:02:59,403 --> 00:03:02,840
+it keeps about $39 after their cost.
+
+51
+00:03:02,840 --> 00:03:08,686
+When it sells $100 of services,
+such as the App Store and iCloud,
+
+52
+00:03:08,686 --> 00:03:10,400
+it keeps about 76.
+
+53
+00:03:10,400 --> 00:03:14,181
+So services are only about
+a quarter of Apple's sales,
+
+54
+00:03:14,181 --> 00:03:17,960
+but they bring in about
+40% of its gross margin.
+
+55
+00:03:17,960 --> 00:03:20,280
+You'd never see that from the total.
+
+56
+00:03:20,440 --> 00:03:22,600
+And Apple can't leave it out.
+
+57
+00:03:22,600 --> 00:03:27,471
+The SEC requires a separate line for
+any kind of revenue that's more than
+
+58
+00:03:27,471 --> 00:03:28,990
+10% of the total.
+
+59
+00:03:29,690 --> 00:03:31,976
+Costco has a line of its own, too.
+
+60
+00:03:31,976 --> 00:03:36,696
+Its operating income was
+about $11.7 billion.
+
+61
+00:03:36,696 --> 00:03:39,976
+And its membership fees were about 5.9.
+
+62
+00:03:39,976 --> 00:03:42,270
+That's only 2% of its revenue,
+
+63
+00:03:42,270 --> 00:03:46,136
+but it equals about half
+of its operating income.
+
+64
+00:03:46,136 --> 00:03:50,776
+The goods earn very little, and
+the fees make a big difference.
+
+65
+00:03:50,776 --> 00:03:53,416
+So how do you record a fee like that?
+
+66
+00:03:53,576 --> 00:03:56,696
+Members pay for the whole year up front.
+
+67
+00:03:56,696 --> 00:03:59,856
+Say that a year costs $120.
+
+68
+00:03:59,856 --> 00:04:02,951
+On the day you join, the
+store has your money,
+
+69
+00:04:02,951 --> 00:04:05,456
+but it hasn't earned any of it yet.
+
+70
+00:04:05,456 --> 00:04:08,816
+After four months, a third
+of the year has gone by.
+
+71
+00:04:08,816 --> 00:04:11,296
+So $40 is revenue.
+
+72
+00:04:11,296 --> 00:04:14,083
+The other $80 is a liability.
+
+73
+00:04:14,083 --> 00:04:17,363
+The store still owes you
+eight months of shopping.
+
+74
+00:04:17,363 --> 00:04:21,611
+On Costco's balance sheet, it's
+called deferred membership fees,
+
+75
+00:04:21,611 --> 00:04:25,409
+and at the end of the year,
+it was about $3 billion.
+
+76
+00:04:26,109 --> 00:04:30,890
+So how does Costco do well
+on $3 in every hundred?
+
+77
+00:04:30,890 --> 00:04:35,530
+Put its sales next to a number from
+the balance sheet: total assets.
+
+78
+00:04:35,690 --> 00:04:42,770
+Apple has about $405 billion of
+assets, and it sold about 479.
+
+79
+00:04:42,770 --> 00:04:47,610
+So each dollar of assets brought
+in about a dollar twenty of sales.
+
+80
+00:04:47,610 --> 00:04:53,130
+Costco has about 89 billion of
+assets, and it took in 303.
+
+81
+00:04:53,130 --> 00:04:56,810
+That's about three dollars and
+forty cents for each dollar.
+
+82
+00:04:56,810 --> 00:04:59,530
+Apple earns a lot on each sale.
+
+83
+00:04:59,530 --> 00:05:03,730
+Costco earns a little, and
+does it again and again.
+
+84
+00:05:03,730 --> 00:05:06,490
+They both make billions of dollars a year.
+
+85
+00:05:06,490 --> 00:05:08,687
+They just get there in different ways.
+
+86
+00:05:09,387 --> 00:05:11,214
+Here's what to watch out for.
+
+87
+00:05:11,374 --> 00:05:15,454
+Both statements have a heading
+that says operating expenses.
+
+88
+00:05:15,454 --> 00:05:18,774
+Under Apple's, you'll find
+research and development,
+
+89
+00:05:18,774 --> 00:05:21,374
+and selling and administrative costs.
+
+90
+00:05:21,534 --> 00:05:24,174
+The cost of what it sold is higher up.
+
+91
+00:05:24,414 --> 00:05:26,334
+Now look under Costco's.
+
+92
+00:05:26,334 --> 00:05:29,014
+The first thing there is
+the cost of the goods,
+
+93
+00:05:29,014 --> 00:05:31,934
+and then selling and administrative costs.
+
+94
+00:05:32,094 --> 00:05:36,574
+So if you compared the two totals,
+you'd be comparing different things.
+
+95
+00:05:36,814 --> 00:05:40,894
+It also means that Costco has
+no line for gross profit.
+
+96
+00:05:40,894 --> 00:05:43,934
+Apple shows one, and
+calls it gross margin.
+
+97
+00:05:43,934 --> 00:05:48,334
+For Costco, you take net sales, and
+subtract the merchandise costs.
+
+98
+00:05:48,334 --> 00:05:50,734
+That leaves about 11%.
+
+99
+00:05:50,734 --> 00:05:54,281
+So look at what's inside a
+line before you compare it.
+
+100
+00:05:54,981 --> 00:05:58,101
+You can do this with any
+company's statements.
+
+101
+00:05:58,101 --> 00:05:59,861
+Read the heading first.
+
+102
+00:05:59,861 --> 00:06:03,301
+Divide by sales, so size doesn't matter.
+
+103
+00:06:03,301 --> 00:06:05,993
+Look for the line that
+other companies don't have,
+
+104
+00:06:05,993 --> 00:06:08,901
+because it often tells
+you about the business.
+
+105
+00:06:08,901 --> 00:06:11,381
+Set sales against assets.
+
+106
+00:06:11,381 --> 00:06:15,821
+And before you compare two lines,
+check that they hold the same things.
+
+107
+00:06:16,521 --> 00:06:18,507
+Now you try one from the book.
+
+108
+00:06:18,507 --> 00:06:22,526
+It's about membership fees,
+and it asks for two amounts:
+
+109
+00:06:22,526 --> 00:06:27,147
+this year's revenue, and what's
+still a liability at the end.
+
+110
+00:06:27,147 --> 00:06:29,547
+Watch the date that the members paid.
+
+111
+00:06:29,547 --> 00:06:32,075
+Stop the video here, and work it out.
+
+112
+00:06:40,775 --> 00:06:42,446
+Start with the cash.
+
+113
+00:06:42,606 --> 00:06:49,646
+20,000 members paid $60
+each, and that's $1,200,000.
+
+114
+00:06:49,646 --> 00:06:53,188
+They paid on October 1, so
+by the end of the year,
+
+115
+00:06:53,188 --> 00:06:56,046
+three months of the twelve have gone by.
+
+116
+00:06:56,046 --> 00:07:01,166
+Three twelfths is $300,000,
+and that's revenue.
+
+117
+00:07:01,166 --> 00:07:03,246
+Nine months are still to come.
+
+118
+00:07:03,246 --> 00:07:09,406
+That's $900,000, and it's a liability
+called deferred membership fees.
+
+119
+00:07:09,406 --> 00:07:14,046
+So the answer is 300,000 and 900,000.
+
+120
+00:07:14,046 --> 00:07:17,567
+The first choice waits until
+the memberships run out,
+
+121
+00:07:17,567 --> 00:07:20,606
+but Polar earns the fee
+as each month goes by.
+
+122
+00:07:20,606 --> 00:07:24,233
+The third has the right
+amounts in the wrong places.
+
+123
+00:07:24,233 --> 00:07:28,517
+And the last one counts the whole
+fee as revenue on the day it's paid.
+
+124
+00:07:29,217 --> 00:07:32,397
+That's how you read a
+real income statement.
+
+125
+00:07:32,397 --> 00:07:35,837
+The full chapter is free on cpabear.com.
+
+126
+00:07:35,837 --> 00:07:38,842
+It has more of Apple's
+and Costco's statements,
+
+127
+00:07:38,842 --> 00:07:42,877
+along with a bank's and a
+utility's, and practice questions.
+
+128
+00:07:42,877 --> 00:07:46,192
+In the next video, we'll take
+the statements one at a time,
+
+129
+00:07:46,192 --> 00:07:50,077
+starting with the balance sheet,
+and what makes something current.
+
+130
+00:07:50,077 --> 00:07:51,139
+See you there.

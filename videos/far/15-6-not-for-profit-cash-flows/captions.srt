@@ -1,0 +1,564 @@
+1
+00:00:00,600 --> 00:00:04,581
+On Monday, Kodiak College
+gets two checks in the mail.
+
+2
+00:00:04,581 --> 00:00:08,141
+Each one is for $400,000.
+
+3
+00:00:08,141 --> 00:00:12,141
+The first donor writes, This
+is for your new library.
+
+4
+00:00:12,141 --> 00:00:15,621
+The second one writes,
+Use it however you like.
+
+5
+00:00:15,621 --> 00:00:20,061
+That night, the board votes to spend
+the second check on the library, too.
+
+6
+00:00:20,061 --> 00:00:25,368
+So the same amount of cash came in on
+the same day, for the same building.
+
+7
+00:00:25,368 --> 00:00:27,570
+But on the statement of cash flows,
+
+8
+00:00:27,570 --> 00:00:30,301
+those checks land in
+two different sections.
+
+9
+00:00:30,301 --> 00:00:33,573
+In this video, you'll learn
+which gifts are operating,
+
+10
+00:00:33,573 --> 00:00:35,120
+which ones are financing,
+
+11
+00:00:35,120 --> 00:00:39,268
+and how to get from the change
+in net assets to operating cash.
+
+12
+00:00:39,968 --> 00:00:43,486
+Ask two questions about any gift of cash.
+
+13
+00:00:43,486 --> 00:00:46,206
+First, did the donor restrict it?
+
+14
+00:00:46,206 --> 00:00:48,286
+If not, it's operating.
+
+15
+00:00:48,286 --> 00:00:50,286
+If so, what for?
+
+16
+00:00:50,526 --> 00:00:55,406
+If it's for a long-lived asset, like
+a building, or for an endowment,
+
+17
+00:00:55,406 --> 00:00:57,166
+then it's financing.
+
+18
+00:00:57,166 --> 00:01:00,046
+If it's for anything else, it's operating.
+
+19
+00:01:00,286 --> 00:01:02,046
+So try four of them.
+
+20
+00:01:02,206 --> 00:01:04,686
+A donor gives money for the library.
+
+21
+00:01:04,686 --> 00:01:09,326
+That's a donor, and it's a
+long-lived asset, so it's financing.
+
+22
+00:01:09,486 --> 00:01:14,046
+A donor says to use it for anything,
+and the board picks the library.
+
+23
+00:01:14,046 --> 00:01:17,406
+The board isn't a donor,
+so it's operating.
+
+24
+00:01:17,566 --> 00:01:21,138
+A gift for this year's tutoring
+program is restricted,
+
+25
+00:01:21,138 --> 00:01:23,806
+but tutoring isn't a long-lived asset.
+
+26
+00:01:23,806 --> 00:01:25,326
+That's operating, too.
+
+27
+00:01:25,486 --> 00:01:30,766
+This one catches people, because
+restricted doesn't always mean financing.
+
+28
+00:01:30,766 --> 00:01:35,443
+And money to keep forever is an
+endowment, so it's financing.
+
+29
+00:01:36,143 --> 00:01:39,548
+But why would a gift ever be financing?
+
+30
+00:01:39,548 --> 00:01:41,788
+Think about who's in that section.
+
+31
+00:01:41,788 --> 00:01:44,764
+In a business, it's
+lenders and stockholders,
+
+32
+00:01:44,764 --> 00:01:47,628
+the people who put up
+the money to build it.
+
+33
+00:01:47,628 --> 00:01:52,348
+A not-for-profit has lenders, but
+it doesn't have any stockholders.
+
+34
+00:01:52,348 --> 00:01:54,598
+The people who pay for its buildings,
+
+35
+00:01:54,598 --> 00:01:57,388
+and build up its endowment, are donors.
+
+36
+00:01:57,388 --> 00:02:00,828
+So those gifts go where stock
+would go for a business.
+
+37
+00:02:00,988 --> 00:02:06,028
+Any other gift counts as money to
+run the college, so it's operating.
+
+38
+00:02:06,028 --> 00:02:09,864
+And when the college pays the
+builder, that's an investing outflow,
+
+39
+00:02:09,864 --> 00:02:11,900
+no matter whose money it was.
+
+40
+00:02:12,600 --> 00:02:15,000
+Now let's get to operating cash.
+
+41
+00:02:15,000 --> 00:02:19,173
+A not-for-profit can use the direct
+method or the indirect method,
+
+42
+00:02:19,173 --> 00:02:20,760
+just like a business.
+
+43
+00:02:20,760 --> 00:02:22,680
+Let's do the indirect one.
+
+44
+00:02:22,680 --> 00:02:25,240
+A business starts with net income.
+
+45
+00:02:25,240 --> 00:02:29,062
+A not-for-profit starts with
+the change in total net assets,
+
+46
+00:02:29,062 --> 00:02:30,920
+both classes together.
+
+47
+00:02:30,920 --> 00:02:36,440
+For Kodiak College, that's $900,000,
+and both of those checks are in it.
+
+48
+00:02:36,600 --> 00:02:38,520
+Then the usual steps.
+
+49
+00:02:38,520 --> 00:02:44,200
+Add back $120,000 of depreciation,
+because it didn't take any cash.
+
+50
+00:02:44,200 --> 00:02:47,160
+Receivables went up by $30,000.
+
+51
+00:02:47,160 --> 00:02:51,080
+That's revenue the college hasn't
+collected, so take it out.
+
+52
+00:02:51,080 --> 00:02:53,640
+Payables went up by $10,000.
+
+53
+00:02:53,640 --> 00:02:57,080
+Those are bills it hasn't
+paid, so add it back.
+
+54
+00:02:57,080 --> 00:02:59,684
+That's $1,000,000 so far.
+
+55
+00:03:00,384 --> 00:03:02,674
+But $1,000,000 is too high,
+
+56
+00:03:02,674 --> 00:03:06,964
+because some of that increase
+isn't operating cash.
+
+57
+00:03:06,964 --> 00:03:08,780
+Take out the first check,
+
+58
+00:03:08,780 --> 00:03:12,284
+the $400,000 that the donor
+gave for the library.
+
+59
+00:03:12,284 --> 00:03:15,884
+It's real cash, but it
+belongs in financing.
+
+60
+00:03:15,884 --> 00:03:19,004
+Leave it here, and you'd count it twice.
+
+61
+00:03:19,004 --> 00:03:23,164
+Then the college's investments
+went up by $50,000.
+
+62
+00:03:23,164 --> 00:03:26,764
+Nobody sold anything, so
+that's not cash at all.
+
+63
+00:03:26,764 --> 00:03:31,244
+And a company gave the college
+$60,000 of lab equipment.
+
+64
+00:03:31,244 --> 00:03:35,244
+That's contribution revenue,
+but no cash came with it.
+
+65
+00:03:35,244 --> 00:03:41,164
+So net cash from operating
+activities is $490,000.
+
+66
+00:03:41,164 --> 00:03:43,084
+Notice what we didn't take out.
+
+67
+00:03:43,084 --> 00:03:45,226
+The second check is still in there.
+
+68
+00:03:45,926 --> 00:03:47,670
+Here's the whole statement.
+
+69
+00:03:47,910 --> 00:03:53,670
+Operating is $490,000, and that's
+where the second check is.
+
+70
+00:03:53,670 --> 00:03:59,350
+Investing is the $650,000 that the
+college paid the builder this year.
+
+71
+00:03:59,350 --> 00:04:03,470
+Financing is the first check, $400,000.
+
+72
+00:04:03,470 --> 00:04:07,430
+So cash went up by $240,000.
+
+73
+00:04:07,430 --> 00:04:11,030
+And the lab equipment isn't
+in any of the three sections.
+
+74
+00:04:11,030 --> 00:04:12,856
+A gift of land, a building,
+
+75
+00:04:12,856 --> 00:04:16,768
+or equipment is a noncash
+investing and financing activity,
+
+76
+00:04:16,768 --> 00:04:20,232
+so the college discloses
+it with the statement.
+
+77
+00:04:20,932 --> 00:04:23,806
+There's one more case the exam likes.
+
+78
+00:04:23,806 --> 00:04:27,606
+Somebody gives the college
+stock, and the college sells it.
+
+79
+00:04:27,606 --> 00:04:30,557
+If it sells the stock nearly immediately,
+
+80
+00:04:30,557 --> 00:04:33,286
+it's as if the donor had given cash.
+
+81
+00:04:33,286 --> 00:04:35,566
+So ask the same two questions.
+
+82
+00:04:35,566 --> 00:04:40,130
+It's operating, unless the donor
+restricted it for something like a
+
+83
+00:04:40,130 --> 00:04:43,606
+building or an endowment,
+and then it's financing.
+
+84
+00:04:43,606 --> 00:04:46,487
+That works only if the
+college didn't put any
+
+85
+00:04:46,487 --> 00:04:48,526
+limits of its own on the sale.
+
+86
+00:04:48,526 --> 00:04:52,393
+But if it keeps the stock as an
+investment, and sells it later,
+
+87
+00:04:52,393 --> 00:04:57,086
+the cash is an investing inflow,
+like any other sale of investments.
+
+88
+00:04:57,086 --> 00:04:58,313
+And one more.
+
+89
+00:04:58,313 --> 00:05:02,686
+Say that the endowment's investments
+pay $30,000 of dividends.
+
+90
+00:05:02,686 --> 00:05:05,326
+If the college can spend
+them, they're operating,
+
+91
+00:05:05,326 --> 00:05:07,006
+the same as in a business.
+
+92
+00:05:07,006 --> 00:05:10,407
+But some donors want the
+income added to the endowment,
+
+93
+00:05:10,407 --> 00:05:11,966
+so that it keeps growing.
+
+94
+00:05:11,966 --> 00:05:15,326
+That's a donor's restriction
+for a long-term purpose,
+
+95
+00:05:15,326 --> 00:05:18,028
+so those dividends are financing.
+
+96
+00:05:18,728 --> 00:05:20,688
+So back to our two checks.
+
+97
+00:05:20,688 --> 00:05:25,005
+The second one had no donor
+restriction, so it's operating,
+
+98
+00:05:25,005 --> 00:05:27,128
+whatever the board decided.
+
+99
+00:05:27,128 --> 00:05:31,688
+Even a restricted gift is operating
+if it's for this year's programs.
+
+100
+00:05:31,688 --> 00:05:36,248
+The first check was restricted for
+a building, so it's financing.
+
+101
+00:05:36,248 --> 00:05:38,048
+With the indirect method,
+
+102
+00:05:38,048 --> 00:05:41,688
+subtract those financing gifts
+from the change in net assets.
+
+103
+00:05:41,688 --> 00:05:46,933
+And if a gift isn't cash, like
+equipment, subtract it, and disclose it.
+
+104
+00:05:47,633 --> 00:05:49,627
+Now you try one from the book.
+
+105
+00:05:49,867 --> 00:05:53,822
+Polar University receives
+cash in four different ways,
+
+106
+00:05:53,822 --> 00:05:56,347
+and only one of them is financing.
+
+107
+00:05:56,347 --> 00:05:58,187
+Look for what the donor said.
+
+108
+00:05:58,187 --> 00:06:00,472
+Stop the video here, and work it out.
+
+109
+00:06:09,172 --> 00:06:13,003
+Nobody restricted the first
+dividends, so they're operating,
+
+110
+00:06:13,003 --> 00:06:15,332
+just as they'd be in a business.
+
+111
+00:06:15,332 --> 00:06:18,311
+Selling investments is
+an investing inflow,
+
+112
+00:06:18,311 --> 00:06:20,692
+even when the endowment owns them.
+
+113
+00:06:20,692 --> 00:06:25,172
+The gift for tutoring is
+restricted, and that's the trap.
+
+114
+00:06:25,172 --> 00:06:27,172
+Tutoring is a program.
+
+115
+00:06:27,172 --> 00:06:31,892
+It isn't a building or an endowment,
+so the gift is operating.
+
+116
+00:06:31,892 --> 00:06:33,652
+That leaves the last one.
+
+117
+00:06:33,652 --> 00:06:37,892
+A donor says that these dividends
+have to be added to the endowment.
+
+118
+00:06:37,892 --> 00:06:43,044
+It's a donor's restriction, for a
+long-term purpose, so they're financing.
+
+119
+00:06:43,744 --> 00:06:49,104
+So with a gift of cash, look for
+the donor's words, not the board's.
+
+120
+00:06:49,104 --> 00:06:51,988
+The full chapter is free on cpabear.com,
+
+121
+00:06:51,988 --> 00:06:55,584
+along with practice
+questions and simulations.
+
+122
+00:06:55,584 --> 00:06:59,200
+Next, we'll go from charities to cities,
+
+123
+00:06:59,200 --> 00:07:04,756
+and see how one fire truck can
+cost $200,000 in one statement,
+
+124
+00:07:04,756 --> 00:07:06,864
+and $20,000 in another.
+
+125
+00:07:06,864 --> 00:07:07,870
+See you there.

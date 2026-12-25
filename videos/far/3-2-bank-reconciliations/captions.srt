@@ -1,0 +1,645 @@
+1
+00:00:00,600 --> 00:00:04,120
+In June 2020, a German
+payments company called
+
+2
+00:00:04,120 --> 00:00:07,372
+Wirecard had a problem with its cash.
+
+3
+00:00:07,372 --> 00:00:12,412
+Its books showed 1.9 billion
+euros in trust accounts at banks.
+
+4
+00:00:12,412 --> 00:00:15,132
+That was about a quarter
+of its balance sheet.
+
+5
+00:00:15,132 --> 00:00:18,625
+Its auditor, EY, refused to
+sign off on the statements,
+
+6
+00:00:18,625 --> 00:00:22,332
+because it couldn't confirm
+that the money was there.
+
+7
+00:00:22,492 --> 00:00:27,612
+A few days later, Wirecard said
+that it most likely didn't exist.
+
+8
+00:00:28,172 --> 00:00:32,012
+So the cash on a company's
+books is only a claim.
+
+9
+00:00:32,012 --> 00:00:34,172
+The proof is at the bank.
+
+10
+00:00:34,172 --> 00:00:37,668
+In this video, you'll learn to
+check one against the other,
+
+11
+00:00:37,668 --> 00:00:42,146
+explain every difference, and record
+only the ones that need an entry.
+
+12
+00:00:42,846 --> 00:00:46,233
+Here's Panda Industries on December 31.
+
+13
+00:00:46,233 --> 00:00:51,393
+Its general ledger says
+that it has $48,630.
+
+14
+00:00:51,393 --> 00:00:54,753
+The bank says $52,000.
+
+15
+00:00:54,753 --> 00:00:56,553
+Neither one is lying.
+
+16
+00:00:56,553 --> 00:01:00,553
+Each side just knows something that
+the other hasn't heard about yet.
+
+17
+00:01:00,553 --> 00:01:04,326
+Panda knows about a deposit it
+made on the last day of the month,
+
+18
+00:01:04,326 --> 00:01:07,500
+and about checks it wrote
+that nobody has cashed.
+
+19
+00:01:07,500 --> 00:01:10,246
+And the bank knows about
+interest and fees,
+
+20
+00:01:10,246 --> 00:01:15,313
+or money it collected for Panda, and
+about customers' checks that bounced.
+
+21
+00:01:15,313 --> 00:01:19,260
+So a reconciliation doesn't
+change one number into the other.
+
+22
+00:01:19,260 --> 00:01:23,873
+It takes both of them to a third
+number, the true cash balance.
+
+23
+00:01:23,873 --> 00:01:26,440
+And that's the one that
+goes on the balance sheet.
+
+24
+00:01:27,140 --> 00:01:32,660
+Start with the bank's $52,000, and
+fix what the bank doesn't know.
+
+25
+00:01:32,660 --> 00:01:36,083
+On December 31, Panda deposited $9,000,
+
+26
+00:01:36,083 --> 00:01:40,500
+but the bank didn't credit
+it until January 2.
+
+27
+00:01:40,500 --> 00:01:42,820
+That's a deposit in transit.
+
+28
+00:01:42,820 --> 00:01:43,780
+Add it.
+
+29
+00:01:43,780 --> 00:01:48,500
+Panda also wrote checks for
+$13,000 that haven't cleared.
+
+30
+00:01:48,500 --> 00:01:50,740
+Those are outstanding checks.
+
+31
+00:01:50,740 --> 00:01:54,260
+The money is as good as
+gone, so subtract them.
+
+32
+00:01:54,260 --> 00:01:57,860
+And once in a while, the
+bank makes a mistake.
+
+33
+00:01:57,860 --> 00:02:02,256
+In December, it charged Panda's account
+for a $2,000 check that belonged
+
+34
+00:02:02,256 --> 00:02:03,940
+to another customer.
+
+35
+00:02:03,940 --> 00:02:06,740
+Add it back, and ask the bank to fix it.
+
+36
+00:02:06,740 --> 00:02:09,940
+The adjusted balance is $50,000.
+
+37
+00:02:10,580 --> 00:02:13,380
+Notice that Panda doesn't
+record any of this.
+
+38
+00:02:13,380 --> 00:02:15,820
+Its own books already had these right.
+
+39
+00:02:16,520 --> 00:02:17,520
+Now the other side.
+
+40
+00:02:17,520 --> 00:02:20,715
+Start with the $48,630 on the books,
+
+41
+00:02:20,715 --> 00:02:24,680
+and read the bank statement
+for anything new.
+
+42
+00:02:24,680 --> 00:02:28,480
+The bank collected a
+$3,000 note for Panda.
+
+43
+00:02:28,480 --> 00:02:29,400
+Add it.
+
+44
+00:02:29,400 --> 00:02:32,060
+It paid $100 of interest.
+
+45
+00:02:32,060 --> 00:02:33,160
+Add that, too.
+
+46
+00:02:33,160 --> 00:02:39,400
+A customer's check for $1,500 came
+back for insufficient funds, or NSF.
+
+47
+00:02:39,400 --> 00:02:43,640
+Panda counted that money when the
+check came in, so take it out.
+
+48
+00:02:43,640 --> 00:02:46,708
+And subtract the $50 service charge.
+
+49
+00:02:46,708 --> 00:02:51,280
+There's one more thing, and this
+one doesn't come from the bank.
+
+50
+00:02:51,280 --> 00:02:53,760
+It's a mistake that Panda made itself.
+
+51
+00:02:53,760 --> 00:02:55,520
+We'll work that out next.
+
+52
+00:02:55,520 --> 00:03:03,081
+It takes off $180, and the books land
+on $50,000, the same as the bank.
+
+53
+00:03:03,781 --> 00:03:06,692
+Errors in the books are
+where people lose points,
+
+54
+00:03:06,692 --> 00:03:09,479
+because the correction can go either way.
+
+55
+00:03:09,719 --> 00:03:15,719
+Panda wrote a check to a supplier for
+$860, and that's what the bank paid.
+
+56
+00:03:15,879 --> 00:03:19,999
+But Panda's bookkeeper typed $680.
+
+57
+00:03:19,999 --> 00:03:22,839
+So ask what the books should have said.
+
+58
+00:03:22,839 --> 00:03:26,279
+They should have taken out $180 more.
+
+59
+00:03:26,279 --> 00:03:32,119
+The payment was recorded too low, which
+leaves cash too high, so subtract.
+
+60
+00:03:32,279 --> 00:03:37,239
+This kind of mistake, with two digits
+switched, is called a transposition.
+
+61
+00:03:37,239 --> 00:03:42,082
+The difference always divides evenly
+by 9, so when you see one like that,
+
+62
+00:03:42,082 --> 00:03:44,119
+look for switched digits.
+
+63
+00:03:44,359 --> 00:03:46,039
+Now turn it around.
+
+64
+00:03:46,039 --> 00:03:50,112
+If Panda had recorded
+$860 for a $680 check,
+
+65
+00:03:50,112 --> 00:03:56,124
+it would have taken out too much,
+and you'd add the $180 back.
+
+66
+00:03:56,824 --> 00:03:59,464
+So here's the picture to keep in mind.
+
+67
+00:03:59,464 --> 00:04:04,664
+The bank side starts at
+$52,000, and takes three steps.
+
+68
+00:04:04,664 --> 00:04:10,384
+The book side starts at
+$48,630, and takes five.
+
+69
+00:04:10,384 --> 00:04:13,464
+And they meet at $50,000.
+
+70
+00:04:13,464 --> 00:04:17,224
+But only one of those paths
+turns into journal entries.
+
+71
+00:04:17,224 --> 00:04:19,864
+The bank's items will clear on their own.
+
+72
+00:04:19,864 --> 00:04:26,504
+The book side won't, because
+Panda's ledger still says $48,630.
+
+73
+00:04:26,504 --> 00:04:32,104
+Cash goes up by $1,370,
+the net of all five.
+
+74
+00:04:32,104 --> 00:04:35,224
+The returned check goes back
+into accounts receivable,
+
+75
+00:04:35,224 --> 00:04:37,864
+because that customer
+still owes the money.
+
+76
+00:04:37,864 --> 00:04:39,624
+It isn't an expense.
+
+77
+00:04:39,624 --> 00:04:42,184
+The service charge is an expense.
+
+78
+00:04:42,344 --> 00:04:44,824
+The error goes to accounts payable.
+
+79
+00:04:44,824 --> 00:04:49,304
+Panda paid the supplier
+$180 more than it recorded.
+
+80
+00:04:49,304 --> 00:04:53,054
+And credit the note that the bank
+collected, and the interest.
+
+81
+00:04:53,754 --> 00:04:57,274
+Sometimes the exam won't
+tell you what's in transit.
+
+82
+00:04:57,274 --> 00:05:01,914
+You have to find it, and you can
+treat it like any other account.
+
+83
+00:05:01,914 --> 00:05:06,634
+Say that Panda had $5,000 in
+transit when December began.
+
+84
+00:05:06,634 --> 00:05:11,354
+It recorded $84,000 of
+deposits during the month.
+
+85
+00:05:11,354 --> 00:05:13,754
+Now, what did the bank credit?
+
+86
+00:05:13,754 --> 00:05:19,914
+The statement shows $83,100
+of credits, but be careful.
+
+87
+00:05:19,914 --> 00:05:25,034
+$3,000 of that is the note,
+and $100 is interest.
+
+88
+00:05:25,034 --> 00:05:27,594
+Those were never Panda's deposits.
+
+89
+00:05:27,594 --> 00:05:30,154
+That leaves $80,000.
+
+90
+00:05:30,154 --> 00:05:36,474
+So $80,000 left the account,
+and $9,000 is still in transit.
+
+91
+00:05:36,474 --> 00:05:39,034
+Outstanding checks work the same way.
+
+92
+00:05:39,034 --> 00:05:41,734
+Start with the old list,
+add the checks you wrote,
+
+93
+00:05:41,734 --> 00:05:44,041
+and subtract the ones the bank paid.
+
+94
+00:05:44,741 --> 00:05:47,577
+And what if the two sides don't meet?
+
+95
+00:05:47,577 --> 00:05:51,417
+Don't make up the difference with
+an entry to miscellaneous expense.
+
+96
+00:05:51,417 --> 00:05:55,337
+That's called a plug, and
+it only hides the problem.
+
+97
+00:05:55,577 --> 00:05:58,217
+The size of the difference is a clue.
+
+98
+00:05:58,217 --> 00:06:03,017
+If it matches one item, something
+was probably left out of one side.
+
+99
+00:06:03,017 --> 00:06:07,657
+If it's twice an item, somebody added
+where they should have subtracted.
+
+100
+00:06:07,657 --> 00:06:11,577
+And if it divides by 9,
+look for switched digits.
+
+101
+00:06:11,577 --> 00:06:14,297
+Even a small difference is worth tracing.
+
+102
+00:06:14,297 --> 00:06:17,806
+It could be two big mistakes
+that happen to cancel out.
+
+103
+00:06:18,506 --> 00:06:20,178
+Here it is on one screen.
+
+104
+00:06:20,178 --> 00:06:24,738
+For every item, ask who
+doesn't know about it yet.
+
+105
+00:06:24,738 --> 00:06:27,458
+If it's the bank, fix the bank side.
+
+106
+00:06:27,458 --> 00:06:31,018
+Add deposits in transit,
+subtract outstanding checks,
+
+107
+00:06:31,018 --> 00:06:33,058
+and correct the bank's errors.
+
+108
+00:06:33,058 --> 00:06:34,978
+None of that gets an entry.
+
+109
+00:06:34,978 --> 00:06:37,778
+If it's the company, fix the book side.
+
+110
+00:06:37,778 --> 00:06:41,818
+Add collections and interest,
+subtract fees and returned checks,
+
+111
+00:06:41,818 --> 00:06:44,258
+and correct the company's own errors.
+
+112
+00:06:44,258 --> 00:06:46,006
+All of that does.
+
+113
+00:06:46,706 --> 00:06:48,857
+Now you try one from the book.
+
+114
+00:06:48,857 --> 00:06:50,997
+You know where Bear Co. ended up,
+
+115
+00:06:50,997 --> 00:06:54,057
+but not where the bank statement started.
+
+116
+00:06:54,057 --> 00:06:56,617
+So this time, you're going backward.
+
+117
+00:06:56,617 --> 00:06:59,063
+Stop the video here, and work it out.
+
+118
+00:07:07,764 --> 00:07:13,476
+Start where the reconciliation
+ends, at $38,600.
+
+119
+00:07:13,476 --> 00:07:18,377
+All three items are ones that the
+bank didn't know about, or got wrong,
+
+120
+00:07:18,377 --> 00:07:20,636
+so they're all on the bank side.
+
+121
+00:07:20,636 --> 00:07:23,836
+Usually, you'd add the
+deposits in transit.
+
+122
+00:07:23,836 --> 00:07:27,436
+Going backward, take $4,200 off.
+
+123
+00:07:27,436 --> 00:07:30,076
+You'd subtract the outstanding checks.
+
+124
+00:07:30,076 --> 00:07:33,196
+So put $7,100 back.
+
+125
+00:07:33,196 --> 00:07:36,876
+And the bank charged Bear
+for somebody else's check.
+
+126
+00:07:36,876 --> 00:07:42,676
+Usually, you'd add that back,
+so here, subtract $350.
+
+127
+00:07:42,676 --> 00:07:46,156
+That's $41,150.
+
+128
+00:07:46,156 --> 00:07:48,956
+You can check it by going forward again.
+
+129
+00:07:48,956 --> 00:07:50,636
+Now the wrong answers.
+
+130
+00:07:50,636 --> 00:07:54,621
+$35,350 still adds the
+deposits in transit,
+
+131
+00:07:54,621 --> 00:07:58,636
+and still subtracts the
+outstanding checks.
+
+132
+00:07:58,636 --> 00:08:01,356
+That's the way forward, not back.
+
+133
+00:08:01,356 --> 00:08:05,596
+$41,500 leaves out the bank's error.
+
+134
+00:08:05,596 --> 00:08:10,716
+And $41,850 adds the $350.
+
+135
+00:08:10,716 --> 00:08:13,666
+But the bank had already
+taken that money out,
+
+136
+00:08:13,666 --> 00:08:16,640
+so its balance was too low, not too high.
+
+137
+00:08:17,340 --> 00:08:19,580
+That's the bank reconciliation.
+
+138
+00:08:19,580 --> 00:08:22,326
+The full chapter is free on cpabear.com,
+
+139
+00:08:22,326 --> 00:08:25,475
+along with practice
+questions and a simulation
+
+140
+00:08:25,475 --> 00:08:28,060
+with a bank statement to reconcile.
+
+141
+00:08:28,060 --> 00:08:30,718
+In the next video, we'll leave the bank,
+
+142
+00:08:30,718 --> 00:08:33,980
+and turn to the customers
+who might never pay.
+
+143
+00:08:33,980 --> 00:08:35,093
+See you there.

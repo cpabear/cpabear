@@ -1,0 +1,680 @@
+1
+00:00:00,600 --> 00:00:03,320
+You're across the street
+from an apartment building.
+
+2
+00:00:03,320 --> 00:00:05,880
+It has 400 apartments.
+
+3
+00:00:05,880 --> 00:00:12,360
+They rent for about $1,500 a month,
+and about 95% of them are occupied.
+
+4
+00:00:12,360 --> 00:00:15,560
+How much rent should the owner
+have on the books this year?
+
+5
+00:00:15,560 --> 00:00:18,431
+You can work that out right
+here on the sidewalk,
+
+6
+00:00:18,431 --> 00:00:20,520
+and you haven't seen the books yet.
+
+7
+00:00:20,520 --> 00:00:22,680
+That's the best time to do it.
+
+8
+00:00:22,680 --> 00:00:26,699
+In this video, you'll turn a number
+like that into audit evidence,
+
+9
+00:00:26,699 --> 00:00:31,057
+and you'll find out what to do when
+the books don't agree with it.
+
+10
+00:00:31,757 --> 00:00:36,041
+The owner is Panda Properties,
+and you're auditing its rent.
+
+11
+00:00:36,041 --> 00:00:38,521
+You could do that with tests of details.
+
+12
+00:00:38,521 --> 00:00:43,481
+There are 380 tenants, and
+each one paid 12 times.
+
+13
+00:00:43,481 --> 00:00:47,761
+That's 4,560 payments you could pick from.
+
+14
+00:00:47,761 --> 00:00:50,413
+Or you can work out what
+the total should be,
+
+15
+00:00:50,413 --> 00:00:52,441
+and see if the books are close.
+
+16
+00:00:52,441 --> 00:00:55,561
+That's a substantive analytical procedure.
+
+17
+00:00:55,561 --> 00:00:58,681
+Now, here's something that
+the exam likes to ask.
+
+18
+00:00:58,681 --> 00:01:02,361
+You have to use analytical
+procedures when you plan the audit,
+
+19
+00:01:02,361 --> 00:01:05,961
+and again near the end,
+and that's the next video.
+
+20
+00:01:05,961 --> 00:01:10,601
+But here in the middle, as evidence
+about an account, they're optional.
+
+21
+00:01:10,601 --> 00:01:13,781
+If you do use one, there are five steps.
+
+22
+00:01:14,481 --> 00:01:15,481
+Step one.
+
+23
+00:01:15,481 --> 00:01:17,841
+Does this test even fit?
+
+24
+00:01:18,081 --> 00:01:22,831
+It works when there are a lot of small
+transactions that all behave the
+
+25
+00:01:22,831 --> 00:01:26,001
+same way, like rent, payroll, or interest.
+
+26
+00:01:26,161 --> 00:01:28,511
+That's why it's usually
+better for the income
+
+27
+00:01:28,511 --> 00:01:30,721
+statement than for the balance sheet.
+
+28
+00:01:30,721 --> 00:01:33,517
+It doesn't work for
+something that happens once,
+
+29
+00:01:33,517 --> 00:01:35,201
+like a lawsuit settlement.
+
+30
+00:01:35,201 --> 00:01:37,441
+There's nothing to predict it from.
+
+31
+00:01:37,441 --> 00:01:42,001
+And if there's a significant
+risk, it isn't enough by itself.
+
+32
+00:01:42,001 --> 00:01:45,730
+If substantive tests are all
+you're doing about that risk,
+
+33
+00:01:45,730 --> 00:01:48,441
+some of them have to be tests of details.
+
+34
+00:01:48,441 --> 00:01:50,711
+And in the audit of a public company,
+
+35
+00:01:50,711 --> 00:01:53,361
+that's true for every significant risk.
+
+36
+00:01:53,361 --> 00:01:55,601
+Rent from 400 apartments?
+
+37
+00:01:55,601 --> 00:01:57,248
+That's a great fit.
+
+38
+00:01:57,948 --> 00:01:58,740
+Step two.
+
+39
+00:01:58,740 --> 00:02:02,900
+Your number is only as
+good as what goes into it.
+
+40
+00:02:03,060 --> 00:02:06,180
+Panda says there are 400 apartments.
+
+41
+00:02:06,180 --> 00:02:10,500
+So do the county's records, and
+that's somebody outside the company.
+
+42
+00:02:10,740 --> 00:02:14,140
+The $1,500 comes from Panda's rent list,
+
+43
+00:02:14,140 --> 00:02:17,300
+and you agreed a few of
+those to signed leases.
+
+44
+00:02:17,300 --> 00:02:20,500
+And the 95% comes from the leasing office,
+
+45
+00:02:20,500 --> 00:02:23,620
+and you tested the
+controls over its reports.
+
+46
+00:02:23,620 --> 00:02:29,140
+Now, what if that 95% came from the
+same person who records the rent?
+
+47
+00:02:29,300 --> 00:02:32,020
+Then you'd be comparing
+the books with themselves.
+
+48
+00:02:32,020 --> 00:02:35,780
+If they were wrong, your number
+would be wrong in the same way.
+
+49
+00:02:35,780 --> 00:02:36,988
+These are fine.
+
+50
+00:02:37,688 --> 00:02:39,105
+Step three.
+
+51
+00:02:39,105 --> 00:02:47,025
+400 apartments, at $1,500,
+for 12 months, is $7,200,000.
+
+52
+00:02:47,025 --> 00:02:49,585
+But not all of them are occupied.
+
+53
+00:02:49,585 --> 00:02:56,465
+Take off the 5% that are empty,
+and you expect $6,840,000.
+
+54
+00:02:56,465 --> 00:02:59,105
+Write that down before
+you look at the books.
+
+55
+00:02:59,105 --> 00:03:03,745
+If you see their number first, it's
+very easy to talk yourself into it.
+
+56
+00:03:03,745 --> 00:03:06,145
+And there's a way to make this better.
+
+57
+00:03:06,145 --> 00:03:09,665
+You could work it out for
+each month, or each building.
+
+58
+00:03:09,665 --> 00:03:13,665
+A small mistake can hide in
+a total for the whole year.
+
+59
+00:03:13,665 --> 00:03:16,325
+It's a lot harder to hide it in one month.
+
+60
+00:03:17,025 --> 00:03:18,297
+Step four.
+
+61
+00:03:18,297 --> 00:03:20,937
+The books won't match you to the dollar.
+
+62
+00:03:21,097 --> 00:03:23,897
+So how far off is too far?
+
+63
+00:03:23,897 --> 00:03:26,937
+You decide that now, before you look.
+
+64
+00:03:26,937 --> 00:03:29,347
+It starts with performance materiality,
+
+65
+00:03:29,347 --> 00:03:32,297
+and with how much this test has to prove.
+
+66
+00:03:32,297 --> 00:03:35,020
+When the risk is higher,
+the limit is lower,
+
+67
+00:03:35,020 --> 00:03:37,257
+because you want better evidence.
+
+68
+00:03:37,257 --> 00:03:40,857
+For Panda, it's $60,000 either way.
+
+69
+00:03:41,417 --> 00:03:42,697
+Now you can look.
+
+70
+00:03:42,697 --> 00:03:45,737
+The books say $7,000,000.
+
+71
+00:03:45,737 --> 00:03:51,737
+That's $160,000 away from you,
+and it's well outside the limit.
+
+72
+00:03:51,737 --> 00:03:54,217
+Does that mean that the books are wrong?
+
+73
+00:03:54,217 --> 00:03:54,857
+No.
+
+74
+00:03:54,857 --> 00:03:59,105
+It means that one of you is wrong,
+and you don't know which one yet.
+
+75
+00:03:59,805 --> 00:04:00,753
+Step five.
+
+76
+00:04:00,753 --> 00:04:02,993
+Find out why.
+
+77
+00:04:02,993 --> 00:04:05,633
+And this is where the detail helps.
+
+78
+00:04:05,793 --> 00:04:09,393
+You expected $570,000 a month.
+
+79
+00:04:09,393 --> 00:04:12,913
+From January to June, that's
+exactly what you see.
+
+80
+00:04:13,073 --> 00:04:16,033
+Then in July, it jumps.
+
+81
+00:04:16,033 --> 00:04:19,233
+So now you can ask a much better question.
+
+82
+00:04:19,233 --> 00:04:21,473
+Not "why is your rent high?"
+
+83
+00:04:21,473 --> 00:04:23,713
+but "what happened in July?"
+
+84
+00:04:23,953 --> 00:04:25,793
+The manager has an answer.
+
+85
+00:04:25,793 --> 00:04:29,633
+A lot of leases were renewed on
+July 1, and the rent went up.
+
+86
+00:04:29,793 --> 00:04:31,073
+That sounds right.
+
+87
+00:04:31,073 --> 00:04:34,113
+A lot of people would write
+that down and go to lunch.
+
+88
+00:04:34,113 --> 00:04:36,993
+But an explanation isn't evidence.
+
+89
+00:04:36,993 --> 00:04:39,091
+It's just what the manager said.
+
+90
+00:04:39,791 --> 00:04:41,791
+So you corroborate it.
+
+91
+00:04:41,791 --> 00:04:43,471
+You get the list of renewals.
+
+92
+00:04:43,471 --> 00:04:45,871
+There are 200 of them.
+
+93
+00:04:45,871 --> 00:04:52,031
+You pull a sample of those leases, and
+each one goes up by $100 on July 1.
+
+94
+00:04:52,031 --> 00:04:54,271
+You see the tenants paying it, too.
+
+95
+00:04:54,271 --> 00:04:58,631
+So the manager's right, and it was
+your number that was out of date.
+
+96
+00:04:58,631 --> 00:05:00,031
+Fix it.
+
+97
+00:05:00,031 --> 00:05:07,471
+200 apartments, at $100 more,
+for 6 months, is $120,000.
+
+98
+00:05:07,471 --> 00:05:11,711
+Now you expect $6,960,000.
+
+99
+00:05:11,711 --> 00:05:16,911
+The books say $7,000,000, so
+you're only $40,000 apart.
+
+100
+00:05:16,911 --> 00:05:20,031
+That's inside the limit,
+and you can stop there.
+
+101
+00:05:20,031 --> 00:05:22,751
+What if the leases hadn't backed it up?
+
+102
+00:05:22,751 --> 00:05:24,751
+Then the difference is still open.
+
+103
+00:05:24,751 --> 00:05:27,511
+You do other work,
+usually tests of details,
+
+104
+00:05:27,511 --> 00:05:30,610
+and you treat it as a
+possible misstatement.
+
+105
+00:05:31,310 --> 00:05:34,906
+Here's one more, and it's sneaky.
+
+106
+00:05:34,906 --> 00:05:37,786
+Panda pays for the building's electricity.
+
+107
+00:05:37,786 --> 00:05:39,954
+The price went up by 10% this year,
+
+108
+00:05:39,954 --> 00:05:43,546
+and the building used about
+the same amount of power.
+
+109
+00:05:43,706 --> 00:05:49,026
+The expense went from
+$900,000 to $905,000.
+
+110
+00:05:49,026 --> 00:05:53,066
+And you'd look into anything over $40,000.
+
+111
+00:05:53,066 --> 00:05:55,066
+So, is this one fine?
+
+112
+00:05:55,066 --> 00:05:57,432
+Stop the video here, and work it out.
+
+113
+00:06:05,032 --> 00:06:09,533
+It only moved by $5,000, so it looks fine.
+
+114
+00:06:09,533 --> 00:06:11,373
+But what did you expect?
+
+115
+00:06:11,373 --> 00:06:17,333
+10% more than $900,000 is $990,000.
+
+116
+00:06:17,333 --> 00:06:23,373
+The books are at $905,000,
+so they're $85,000 short.
+
+117
+00:06:23,373 --> 00:06:26,573
+Something should have
+happened here, and it didn't.
+
+118
+00:06:26,573 --> 00:06:28,813
+Maybe a bill got left out.
+
+119
+00:06:28,813 --> 00:06:31,973
+So don't just compare
+this year with last year.
+
+120
+00:06:31,973 --> 00:06:34,013
+Compare it with what you know.
+
+121
+00:06:34,013 --> 00:06:38,322
+If something should have changed, and
+it didn't, that's a warning, too.
+
+122
+00:06:39,022 --> 00:06:41,422
+So those are the five steps.
+
+123
+00:06:41,422 --> 00:06:43,502
+Make sure that the test fits.
+
+124
+00:06:43,502 --> 00:06:45,502
+Check the data that goes in.
+
+125
+00:06:45,502 --> 00:06:49,342
+Work out your own number, in
+as much detail as you can.
+
+126
+00:06:49,502 --> 00:06:51,742
+Set the limit before you look.
+
+127
+00:06:51,742 --> 00:06:54,596
+And if the books are
+outside of it, ask why,
+
+128
+00:06:54,596 --> 00:06:57,422
+and then get evidence for the answer.
+
+129
+00:06:57,422 --> 00:07:00,950
+You document all of it, starting
+with what you expected,
+
+130
+00:07:00,950 --> 00:07:02,712
+and how you got there.
+
+131
+00:07:03,412 --> 00:07:05,232
+Here's one from the book.
+
+132
+00:07:05,232 --> 00:07:09,135
+Bear Co. pays its sales staff
+a commission on every sale,
+
+133
+00:07:09,135 --> 00:07:12,752
+and the auditor is looking
+at commission expense.
+
+134
+00:07:12,752 --> 00:07:16,352
+Before you look at the choices,
+work out what it should be.
+
+135
+00:07:16,512 --> 00:07:19,047
+Stop the video here, and work it out.
+
+136
+00:07:27,747 --> 00:07:33,258
+Commissions are 5% of sales,
+and sales were $10,000,000,
+
+137
+00:07:33,258 --> 00:07:35,955
+so you'd expect $500,000.
+
+138
+00:07:35,955 --> 00:07:39,555
+The books say $402,000.
+
+139
+00:07:39,555 --> 00:07:43,075
+That's $98,000 less than you'd expect.
+
+140
+00:07:43,235 --> 00:07:44,995
+So you investigate.
+
+141
+00:07:45,155 --> 00:07:49,875
+Sales went up by $2,000,000,
+and commissions just sat there.
+
+142
+00:07:50,115 --> 00:07:53,556
+If you accepted it because
+it only changed by $2,000,
+
+143
+00:07:53,556 --> 00:07:57,715
+you compared it with last year,
+and not with what you know.
+
+144
+00:07:57,875 --> 00:08:01,155
+If you wanted management's
+explanation, that's half of it.
+
+145
+00:08:01,155 --> 00:08:03,075
+You still have to check it.
+
+146
+00:08:03,075 --> 00:08:06,835
+And if you went straight to an
+adjustment, you went too fast.
+
+147
+00:08:06,835 --> 00:08:08,858
+You don't know yet who's wrong.
+
+148
+00:08:09,558 --> 00:08:14,038
+So before you open the books, write
+down what you think they'll say.
+
+149
+00:08:14,038 --> 00:08:16,922
+The full chapter is free on cpabear.com,
+
+150
+00:08:16,922 --> 00:08:20,438
+along with practice
+questions and simulations.
+
+151
+00:08:20,438 --> 00:08:25,127
+In the next video, we'll use ratios
+to find out where a company's trouble
+
+152
+00:08:25,127 --> 00:08:27,281
+is, before you've tested a thing,
+
+153
+00:08:27,281 --> 00:08:29,958
+and once more after you've tested it all.
+
+154
+00:08:29,958 --> 00:08:30,972
+See you there.

@@ -1,0 +1,572 @@
+1
+00:00:00,600 --> 00:00:05,458
+In the last video, Bear Co. measured
+four leases on the first day.
+
+2
+00:00:05,458 --> 00:00:09,018
+That's the easy part, because
+nothing has moved yet.
+
+3
+00:00:09,018 --> 00:00:13,178
+Now it's a year later, and
+the exam has new questions.
+
+4
+00:00:13,178 --> 00:00:16,538
+What does Bear owe on the
+conveyor at year-end?
+
+5
+00:00:16,538 --> 00:00:19,738
+How much of the forklift
+lease is due next year?
+
+6
+00:00:19,738 --> 00:00:23,071
+What does an office cost
+while the rent is free?
+
+7
+00:00:23,071 --> 00:00:26,458
+And how long do the new shelves
+in the warehouse count?
+
+8
+00:00:26,458 --> 00:00:29,498
+Four short problems,
+and one rule for each.
+
+9
+00:00:29,498 --> 00:00:30,498
+Let's go.
+
+10
+00:00:31,198 --> 00:00:33,098
+First, the conveyor.
+
+11
+00:00:33,258 --> 00:00:39,098
+The liability was $58,213 on January 1,
+
+12
+00:00:39,098 --> 00:00:43,818
+and Bear pays its rent of
+$20,000 every January 1.
+
+13
+00:00:44,058 --> 00:00:47,486
+The first payment was made on day one,
+
+14
+00:00:47,486 --> 00:00:51,658
+and the $58,213 is what was left after it.
+
+15
+00:00:51,658 --> 00:00:53,658
+The rate is 6%.
+
+16
+00:00:54,138 --> 00:00:58,778
+So what does Bear owe on
+December 31 of the same year?
+
+17
+00:00:58,778 --> 00:01:00,901
+Stop the video here, and work it out.
+
+18
+00:01:09,601 --> 00:01:11,192
+Look at the calendar.
+
+19
+00:01:11,192 --> 00:01:14,232
+Bear paid on the first day of Year 1.
+
+20
+00:01:14,232 --> 00:01:17,672
+The next payment is due
+the day after year-end.
+
+21
+00:01:17,672 --> 00:01:21,080
+So between those two dates,
+Bear pays nothing at all,
+
+22
+00:01:21,080 --> 00:01:23,752
+and the debt just collects interest.
+
+23
+00:01:24,312 --> 00:01:28,072
+Start with $58,213.
+
+24
+00:01:28,072 --> 00:01:32,632
+6% of that is $3,493.
+
+25
+00:01:32,632 --> 00:01:37,752
+Add it, and Bear owes $61,706.
+
+26
+00:01:37,752 --> 00:01:42,072
+That feels strange, because
+you expect a debt to go down.
+
+27
+00:01:42,072 --> 00:01:49,272
+If you got $41,706, you took away a
+payment that hasn't happened yet.
+
+28
+00:01:49,432 --> 00:01:53,012
+Always check the date of the payment
+before you touch the balance.
+
+29
+00:01:53,712 --> 00:01:55,632
+Next, the forklifts.
+
+30
+00:01:55,632 --> 00:02:00,592
+They started at $77,965,
+
+31
+00:02:00,592 --> 00:02:05,752
+and $22,500 of rent is paid
+at the end of every year.
+
+32
+00:02:05,752 --> 00:02:08,112
+The rate is 6% again.
+
+33
+00:02:08,112 --> 00:02:11,738
+Bear is preparing its balance
+sheet at the end of Year 1,
+
+34
+00:02:11,738 --> 00:02:13,632
+just after the first payment.
+
+35
+00:02:13,632 --> 00:02:16,272
+How much of the liability is current?
+
+36
+00:02:16,272 --> 00:02:18,641
+Stop the video here, and work it out.
+
+37
+00:02:27,341 --> 00:02:29,863
+You need two rows of the schedule.
+
+38
+00:02:29,863 --> 00:02:34,023
+Start with $77,965.
+
+39
+00:02:34,023 --> 00:02:40,903
+In Year 1, interest is 6%
+of that, which is $4,678.
+
+40
+00:02:40,903 --> 00:02:52,423
+The rest of the $22,500 is principal,
+$17,822, and that leaves $60,143.
+
+41
+00:02:52,423 --> 00:02:54,743
+That's the total at year-end.
+
+42
+00:02:54,743 --> 00:02:57,463
+Now, how much of it goes away next year?
+
+43
+00:02:57,463 --> 00:02:58,903
+Run Year 2.
+
+44
+00:02:58,903 --> 00:03:06,703
+Interest is $3,609, so
+$18,891 is principal,
+
+45
+00:03:06,703 --> 00:03:11,063
+and $41,252 will still be there.
+
+46
+00:03:11,063 --> 00:03:17,703
+So the current part is $18,891,
+and the rest is noncurrent.
+
+47
+00:03:17,703 --> 00:03:21,143
+Why not the whole $22,500?
+
+48
+00:03:21,143 --> 00:03:24,377
+Because part of that payment
+is interest for Year 2,
+
+49
+00:03:24,377 --> 00:03:28,423
+and on the last day of Year 1,
+that interest hasn't built up yet.
+
+50
+00:03:28,423 --> 00:03:30,412
+And if you got $17,822,
+
+51
+00:03:30,412 --> 00:03:35,039
+that's the principal from
+the year that just ended.
+
+52
+00:03:35,739 --> 00:03:37,739
+Bear needs an office, too.
+
+53
+00:03:37,739 --> 00:03:40,699
+It's an operating lease, for three years.
+
+54
+00:03:40,699 --> 00:03:44,929
+The rent is $6,000 a month,
+and to get Bear to sign,
+
+55
+00:03:44,929 --> 00:03:47,979
+the landlord made the
+first six months free.
+
+56
+00:03:47,979 --> 00:03:50,779
+What is Bear's lease cost for Year 1?
+
+57
+00:03:50,939 --> 00:03:53,537
+Stop the video here, and work it out.
+
+58
+00:04:02,237 --> 00:04:05,189
+Free months aren't free, really.
+
+59
+00:04:05,189 --> 00:04:07,749
+The landlord just built
+them into the price.
+
+60
+00:04:07,749 --> 00:04:10,128
+So take everything that Bear will pay,
+
+61
+00:04:10,128 --> 00:04:13,605
+and spread it over every month
+that Bear has the office,
+
+62
+00:04:13,605 --> 00:04:15,349
+including the free ones.
+
+63
+00:04:15,349 --> 00:04:17,429
+There are 36 months.
+
+64
+00:04:17,429 --> 00:04:21,309
+Six of them are free, so
+there are only 30 payments.
+
+65
+00:04:21,309 --> 00:04:26,149
+30 times $6,000 is $180,000.
+
+66
+00:04:26,149 --> 00:04:31,109
+Divide that by three years, and
+the cost is $60,000 a year.
+
+67
+00:04:31,109 --> 00:04:36,709
+If you got $72,000, you counted the
+free months as if Bear paid for them.
+
+68
+00:04:36,709 --> 00:04:40,389
+And if you got $36,000, that's the cash.
+
+69
+00:04:40,629 --> 00:04:43,989
+In Year 1, Bear pays for only six months,
+
+70
+00:04:43,989 --> 00:04:46,709
+but it uses the office for all twelve.
+
+71
+00:04:46,709 --> 00:04:48,755
+So at the end of the year,
+
+72
+00:04:48,755 --> 00:04:52,709
+Bear has $24,000 of cost
+that it hasn't paid for.
+
+73
+00:04:52,709 --> 00:04:54,719
+That's called accrued rent,
+
+74
+00:04:54,719 --> 00:05:00,288
+and it's why the right-of-use asset
+ends up $24,000 below the liability.
+
+75
+00:05:00,988 --> 00:05:04,146
+The last problem isn't
+about the rent at all.
+
+76
+00:05:04,146 --> 00:05:07,026
+It's about what Bear adds to the building.
+
+77
+00:05:07,346 --> 00:05:12,626
+Bear spends $96,000 on
+shelves, bolted to the floor,
+
+78
+00:05:12,626 --> 00:05:15,986
+and they're ready on January 1 of Year 3.
+
+79
+00:05:15,986 --> 00:05:18,306
+They'll last for 10 years.
+
+80
+00:05:18,546 --> 00:05:23,266
+The lease on the warehouse runs for
+eight years, and it started in Year 1.
+
+81
+00:05:23,266 --> 00:05:25,271
+The shelves stay with the building,
+
+82
+00:05:25,271 --> 00:05:28,386
+and they'll be worth
+nothing to Bear in the end.
+
+83
+00:05:28,386 --> 00:05:32,386
+How much amortization does
+Bear record in Year 3?
+
+84
+00:05:32,386 --> 00:05:34,528
+Stop the video here, and work it out.
+
+85
+00:05:43,228 --> 00:05:45,571
+Shelves that are bolted to someone else's
+
+86
+00:05:45,571 --> 00:05:47,948
+floor are a leasehold improvement.
+
+87
+00:05:47,948 --> 00:05:50,338
+You amortize them over their useful life,
+
+88
+00:05:50,338 --> 00:05:53,868
+or over what's left of the
+lease, whichever is shorter.
+
+89
+00:05:54,108 --> 00:05:56,668
+The shelves would last for 10 years.
+
+90
+00:05:56,668 --> 00:06:01,788
+The lease started on day one, but the
+shelves weren't there until Year 3.
+
+91
+00:06:01,788 --> 00:06:06,628
+And the lease ends after Year
+8, so only six years are left.
+
+92
+00:06:06,628 --> 00:06:08,188
+Six is shorter.
+
+93
+00:06:08,188 --> 00:06:14,108
+$96,000, divided by
+six, is $16,000 a year.
+
+94
+00:06:14,108 --> 00:06:15,948
+Here are the two misses.
+
+95
+00:06:15,948 --> 00:06:19,222
+$9,600 uses the full life of the shelves,
+
+96
+00:06:19,222 --> 00:06:22,108
+but Bear won't be there to use them.
+
+97
+00:06:22,108 --> 00:06:25,481
+$12,000 uses all eight years of the lease,
+
+98
+00:06:25,481 --> 00:06:28,188
+but two of those are already gone.
+
+99
+00:06:28,188 --> 00:06:29,948
+There's one exception.
+
+100
+00:06:29,948 --> 00:06:33,628
+Suppose the landlord is
+Bear's own parent company.
+
+101
+00:06:33,628 --> 00:06:35,656
+Then the two are under common control,
+
+102
+00:06:35,656 --> 00:06:37,683
+and Bear uses the life of the shelves,
+
+103
+00:06:37,683 --> 00:06:40,111
+as long as it keeps using the building.
+
+104
+00:06:40,811 --> 00:06:43,451
+Let's put the four rules
+next to each other.
+
+105
+00:06:43,691 --> 00:06:46,533
+For the balance at
+year-end, add the interest,
+
+106
+00:06:46,533 --> 00:06:49,291
+and check the date of the next payment.
+
+107
+00:06:49,531 --> 00:06:54,331
+The current part is next year's
+principal, and not next year's payment.
+
+108
+00:06:54,811 --> 00:06:58,241
+When some of the rent is
+free, take all of the rent,
+
+109
+00:06:58,241 --> 00:07:00,971
+and spread it over all of the years.
+
+110
+00:07:00,971 --> 00:07:05,232
+And improvements last as long as
+the shorter one, their own life,
+
+111
+00:07:05,232 --> 00:07:07,246
+or the lease that's left.
+
+112
+00:07:07,946 --> 00:07:12,173
+Here's one from the book, about how
+leases look on the balance sheet.
+
+113
+00:07:12,173 --> 00:07:14,876
+Stop the video here, and work it out.
+
+114
+00:07:23,576 --> 00:07:26,056
+Start with the one that's never allowed.
+
+115
+00:07:26,056 --> 00:07:29,757
+A finance lease and an operating
+lease can't share a line,
+
+116
+00:07:29,757 --> 00:07:31,896
+even if the notes explain it.
+
+117
+00:07:31,896 --> 00:07:33,896
+The next one you just did.
+
+118
+00:07:33,896 --> 00:07:37,736
+The current part is principal,
+and not the whole payment.
+
+119
+00:07:37,736 --> 00:07:41,433
+And operating leases get split
+into current and noncurrent,
+
+120
+00:07:41,433 --> 00:07:43,496
+the same as finance leases.
+
+121
+00:07:43,736 --> 00:07:45,576
+That leaves the first one.
+
+122
+00:07:45,576 --> 00:07:48,934
+Bear could put its finance leases
+in with property and equipment,
+
+123
+00:07:48,934 --> 00:07:51,725
+as long as the notes say
+that they're in there.
+
+124
+00:07:52,425 --> 00:07:55,125
+That's a full year of leases.
+
+125
+00:07:55,125 --> 00:07:59,221
+The chapter, with practice
+questions and simulations,
+
+126
+00:07:59,221 --> 00:08:01,205
+is free on cpabear.com.
+
+127
+00:08:01,205 --> 00:08:04,462
+In the next video, we'll
+take on a whole simulation,
+
+128
+00:08:04,462 --> 00:08:09,125
+with rent that follows an index, and
+a renewal that changes the numbers.
+
+129
+00:08:09,125 --> 00:08:10,165
+See you there.

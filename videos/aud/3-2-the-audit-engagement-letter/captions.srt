@@ -1,0 +1,716 @@
+1
+00:00:00,600 --> 00:00:03,049
+It's May, and the phone rings.
+
+2
+00:00:03,049 --> 00:00:07,824
+It's the CEO of Bear Co. You
+finished its audit two months ago,
+
+3
+00:00:07,824 --> 00:00:09,769
+and the report was clean.
+
+4
+00:00:09,769 --> 00:00:14,849
+Now she's found out that a
+cashier stole $60,000 last year.
+
+5
+00:00:14,849 --> 00:00:17,769
+"We paid you to catch that," she says.
+
+6
+00:00:17,929 --> 00:00:18,969
+Did they?
+
+7
+00:00:18,969 --> 00:00:20,369
+Is she right?
+
+8
+00:00:20,369 --> 00:00:24,097
+The answer is in a letter that
+she signed last September,
+
+9
+00:00:24,097 --> 00:00:26,169
+before you did any work at all.
+
+10
+00:00:26,169 --> 00:00:29,868
+In this video, we'll read that
+letter one clause at a time,
+
+11
+00:00:29,868 --> 00:00:33,089
+and by the end you'll know
+what she was promised.
+
+12
+00:00:33,089 --> 00:00:36,686
+Then we'll see what happens when
+a client wants to change the deal
+
+13
+00:00:36,686 --> 00:00:37,945
+halfway through.
+
+14
+00:00:38,645 --> 00:00:40,639
+First, look at the dates.
+
+15
+00:00:40,639 --> 00:00:43,599
+The letter goes out on September 15,
+
+16
+00:00:43,599 --> 00:00:47,279
+and Bear's CEO signs a copy a week later.
+
+17
+00:00:47,279 --> 00:00:49,999
+The work doesn't start until November.
+
+18
+00:00:50,159 --> 00:00:56,079
+So both sides agree on the job, in
+writing, before anybody does any of it.
+
+19
+00:00:56,079 --> 00:00:59,679
+It comes from the auditor,
+on the auditor's letterhead.
+
+20
+00:00:59,679 --> 00:01:03,599
+It goes to management, or to the
+people in charge of governance.
+
+21
+00:01:03,599 --> 00:01:06,319
+Here, that's Bear's audit committee.
+
+22
+00:01:06,319 --> 00:01:10,879
+Bear is a private company, so
+these are the AICPA's rules.
+
+23
+00:01:10,879 --> 00:01:14,159
+They say that six things
+have to be in this letter.
+
+24
+00:01:14,159 --> 00:01:15,312
+Let's find them.
+
+25
+00:01:16,012 --> 00:01:19,326
+The first one is the objective and scope.
+
+26
+00:01:19,326 --> 00:01:22,366
+In other words, what is Bear buying?
+
+27
+00:01:22,366 --> 00:01:25,646
+It's buying an opinion on
+its financial statements.
+
+28
+00:01:25,646 --> 00:01:28,286
+And look at how carefully this is worded.
+
+29
+00:01:28,286 --> 00:01:30,926
+We'll get reasonable assurance.
+
+30
+00:01:30,926 --> 00:01:35,486
+That's a high level, but the letter
+says that it isn't a guarantee.
+
+31
+00:01:35,486 --> 00:01:38,686
+And we're looking for
+material misstatements,
+
+32
+00:01:38,686 --> 00:01:41,794
+the ones that are big enough to
+matter to somebody who reads the
+
+33
+00:01:41,794 --> 00:01:43,246
+statements as a whole.
+
+34
+00:01:43,406 --> 00:01:46,206
+So nobody promised to find every mistake,
+
+35
+00:01:46,206 --> 00:01:49,474
+or every cashier with
+a hand in the drawer.
+
+36
+00:01:50,174 --> 00:01:53,895
+The second one is the
+auditor's responsibilities.
+
+37
+00:01:53,895 --> 00:01:58,215
+We'll follow GAAS, and use our
+judgment, and stay skeptical.
+
+38
+00:01:58,375 --> 00:02:02,098
+We'll study internal control,
+but only to plan our tests,
+
+39
+00:02:02,098 --> 00:02:04,535
+and not to give an opinion on it.
+
+40
+00:02:04,535 --> 00:02:08,495
+And the third one is the sentence
+that you need when the phone rings.
+
+41
+00:02:08,495 --> 00:02:11,255
+It's called the inherent limitations.
+
+42
+00:02:11,415 --> 00:02:14,688
+There's an unavoidable risk
+that we'll miss something,
+
+43
+00:02:14,688 --> 00:02:19,015
+even something material, and even
+when we do everything right.
+
+44
+00:02:19,015 --> 00:02:20,055
+Why?
+
+45
+00:02:20,055 --> 00:02:22,875
+Because people who steal also hide it,
+
+46
+00:02:22,875 --> 00:02:26,135
+and sometimes they help each other lie.
+
+47
+00:02:26,135 --> 00:02:28,375
+So was the CEO right?
+
+48
+00:02:28,535 --> 00:02:31,495
+If the audit was done properly, no.
+
+49
+00:02:31,495 --> 00:02:34,619
+A $60,000 theft can
+slip past a good audit,
+
+50
+00:02:34,619 --> 00:02:37,575
+and she agreed to that in September.
+
+51
+00:02:37,735 --> 00:02:42,276
+This is why the letter can never
+say, "We will detect any fraud."
+
+52
+00:02:42,976 --> 00:02:45,730
+The fourth one is management's side.
+
+53
+00:02:45,730 --> 00:02:47,150
+You've seen these before,
+
+54
+00:02:47,150 --> 00:02:51,136
+since they're the same three things
+that management had to accept before
+
+55
+00:02:51,136 --> 00:02:52,290
+we took the job.
+
+56
+00:02:52,290 --> 00:02:54,810
+It's responsible for the
+financial statements,
+
+57
+00:02:54,810 --> 00:02:57,050
+for the internal control behind them,
+
+58
+00:02:57,050 --> 00:03:00,610
+and for giving us access to
+information and to people.
+
+59
+00:03:00,610 --> 00:03:02,290
+Now they're in writing.
+
+60
+00:03:02,450 --> 00:03:06,095
+And the letter tells them that
+we'll ask for some of this again,
+
+61
+00:03:06,095 --> 00:03:08,290
+in writing, when the audit ends.
+
+62
+00:03:08,290 --> 00:03:11,610
+The fifth one is hiding
+inside the first line.
+
+63
+00:03:11,610 --> 00:03:12,770
+Do you see it?
+
+64
+00:03:12,770 --> 00:03:14,410
+It's the framework.
+
+65
+00:03:14,410 --> 00:03:18,124
+The letter has to say which rules
+the statements will follow,
+
+66
+00:03:18,124 --> 00:03:20,381
+and for Bear, that's U.S. GAAP.
+
+67
+00:03:21,081 --> 00:03:23,448
+And the sixth one is the report.
+
+68
+00:03:23,448 --> 00:03:27,288
+The letter describes the report
+that we expect to write,
+
+69
+00:03:27,288 --> 00:03:29,848
+and then it takes a step back.
+
+70
+00:03:29,848 --> 00:03:33,688
+Circumstances may arise in
+which our report is different.
+
+71
+00:03:33,928 --> 00:03:36,408
+Clients don't love that sentence.
+
+72
+00:03:36,408 --> 00:03:39,629
+They'll ask if you could just say
+that the opinion will be clean,
+
+73
+00:03:39,629 --> 00:03:41,688
+because the bank wants to hear it.
+
+74
+00:03:41,928 --> 00:03:42,968
+You can't.
+
+75
+00:03:42,968 --> 00:03:46,248
+It's September, and you
+haven't tested anything yet.
+
+76
+00:03:46,488 --> 00:03:50,791
+So the letter says what you expect,
+and it leaves the door open.
+
+77
+00:03:51,491 --> 00:03:53,548
+So those are the six.
+
+78
+00:03:53,548 --> 00:03:56,188
+But Bear's letter has more in it.
+
+79
+00:03:56,188 --> 00:04:02,188
+It says that the fee is
+$185,000, billed every month.
+
+80
+00:04:02,348 --> 00:04:06,668
+It says when fieldwork starts, and
+when we'll watch the inventory count.
+
+81
+00:04:06,908 --> 00:04:09,428
+Some letters say that
+we'll use a specialist,
+
+82
+00:04:09,428 --> 00:04:12,348
+or what we've arranged
+with the last auditor.
+
+83
+00:04:12,348 --> 00:04:16,108
+All of that is useful, and
+you'd want most of it in there.
+
+84
+00:04:16,108 --> 00:04:18,428
+But none of it is required.
+
+85
+00:04:18,668 --> 00:04:19,970
+That surprises people,
+
+86
+00:04:19,970 --> 00:04:23,708
+because the fee is the first
+thing that a client looks for.
+
+87
+00:04:23,948 --> 00:04:28,737
+So on the exam, when a question
+asks what the letter must include,
+
+88
+00:04:28,737 --> 00:04:30,556
+the fee is a trap.
+
+89
+00:04:31,256 --> 00:04:34,136
+Next September, do you send it again?
+
+90
+00:04:34,296 --> 00:04:37,896
+For a private company
+like Bear, not always.
+
+91
+00:04:37,896 --> 00:04:39,976
+You have a letter from Year 1.
+
+92
+00:04:39,976 --> 00:04:42,856
+Each year, you ask if
+anything has changed.
+
+93
+00:04:42,856 --> 00:04:47,644
+If not, you remind management of
+the terms, out loud or in writing,
+
+94
+00:04:47,644 --> 00:04:50,216
+and you write down that you did.
+
+95
+00:04:50,216 --> 00:04:54,616
+Then, in Year 4, Bear's
+board replaces the CEO.
+
+96
+00:04:54,616 --> 00:04:59,256
+The new one never agreed to any of
+this, so you send a new letter.
+
+97
+00:04:59,416 --> 00:05:03,633
+You'd do the same after a big
+change in the owners, the business,
+
+98
+00:05:03,633 --> 00:05:08,616
+or the framework, or if management
+seems confused about what an audit is.
+
+99
+00:05:08,616 --> 00:05:10,936
+A public company is different.
+
+100
+00:05:10,936 --> 00:05:14,296
+The PCAOB's rule is a letter every year,
+
+101
+00:05:14,296 --> 00:05:18,126
+and it goes to the audit committee,
+even if nothing has changed.
+
+102
+00:05:18,826 --> 00:05:22,426
+Now it's February, and
+the audit is half done.
+
+103
+00:05:22,426 --> 00:05:25,738
+Bear's CFO asks you to
+turn it into a review,
+
+104
+00:05:25,738 --> 00:05:29,386
+which is less work and
+gives less assurance.
+
+105
+00:05:29,386 --> 00:05:30,266
+Can you?
+
+106
+00:05:30,506 --> 00:05:33,306
+Only if there's reasonable justification.
+
+107
+00:05:33,466 --> 00:05:36,986
+Here are four reasons that
+the CFO might give you.
+
+108
+00:05:37,146 --> 00:05:40,106
+The bank now accepts reviewed statements.
+
+109
+00:05:40,106 --> 00:05:42,906
+A review is what we
+thought we'd asked for.
+
+110
+00:05:43,066 --> 00:05:45,626
+We don't like what you found in revenue.
+
+111
+00:05:45,626 --> 00:05:48,906
+And, you may not confirm our receivables.
+
+112
+00:05:48,906 --> 00:05:50,506
+Which ones are good enough?
+
+113
+00:05:50,986 --> 00:05:53,193
+Stop the video here, and work it out.
+
+114
+00:06:00,793 --> 00:06:03,089
+Ask what's behind each one.
+
+115
+00:06:03,089 --> 00:06:05,649
+If the bank doesn't need an audit anymore,
+
+116
+00:06:05,649 --> 00:06:08,529
+that's a real change in what Bear needs.
+
+117
+00:06:08,529 --> 00:06:12,289
+And if there was an honest
+misunderstanding, that's fine, too.
+
+118
+00:06:12,289 --> 00:06:16,849
+But if you found a problem, Bear is
+trying to get away from the answer.
+
+119
+00:06:16,849 --> 00:06:19,049
+And if it won't let you do your tests,
+
+120
+00:06:19,049 --> 00:06:21,649
+a review would hide that from the bank.
+
+121
+00:06:21,649 --> 00:06:23,861
+So you say no to both.
+
+122
+00:06:24,561 --> 00:06:27,988
+If you agree, you put the
+new terms in writing.
+
+123
+00:06:27,988 --> 00:06:31,348
+And the review report says
+nothing about the audit.
+
+124
+00:06:31,348 --> 00:06:36,228
+Not that there was one, not the tests
+that you did, and not why it ended.
+
+125
+00:06:36,388 --> 00:06:38,868
+That sounds like hiding something.
+
+126
+00:06:38,868 --> 00:06:42,088
+But if a reader hears that
+you confirmed receivables,
+
+127
+00:06:42,088 --> 00:06:45,828
+they may think that a review
+gives them more than it does.
+
+128
+00:06:45,828 --> 00:06:48,788
+And if you refuse, the audit goes on.
+
+129
+00:06:48,788 --> 00:06:50,788
+What if the client won't let it?
+
+130
+00:06:50,788 --> 00:06:53,988
+Then you withdraw, if the law allows it.
+
+131
+00:06:53,988 --> 00:06:57,108
+You explain what happened to
+those charged with governance,
+
+132
+00:06:57,108 --> 00:06:59,975
+and you find out if you
+have to tell anybody else.
+
+133
+00:07:00,675 --> 00:07:02,755
+So here's what to remember.
+
+134
+00:07:02,755 --> 00:07:07,715
+The letter has to have six things in
+it, and the fee isn't one of them.
+
+135
+00:07:07,955 --> 00:07:10,745
+It never promises to catch every fraud,
+
+136
+00:07:10,745 --> 00:07:13,795
+and it never promises a clean opinion.
+
+137
+00:07:14,035 --> 00:07:17,875
+A public company's audit committee
+gets a letter every year.
+
+138
+00:07:17,875 --> 00:07:22,355
+A private company gets a new one when
+something important has changed.
+
+139
+00:07:22,515 --> 00:07:26,280
+And if a client wants less
+than an audit, ask why.
+
+140
+00:07:26,980 --> 00:07:28,736
+Here's one from the book.
+
+141
+00:07:28,736 --> 00:07:31,345
+Polar's chief financial officer wants the
+
+142
+00:07:31,345 --> 00:07:33,856
+letter to be as short as possible.
+
+143
+00:07:34,016 --> 00:07:36,416
+So what can't you cut?
+
+144
+00:07:36,416 --> 00:07:38,789
+Stop the video here, and work it out.
+
+145
+00:07:47,489 --> 00:07:49,969
+Hold each one up against the six.
+
+146
+00:07:50,129 --> 00:07:53,480
+The fee and the billing are
+in nearly every letter,
+
+147
+00:07:53,480 --> 00:07:55,569
+but nobody requires them.
+
+148
+00:07:55,569 --> 00:07:58,009
+The dates of the work are optional, too.
+
+149
+00:07:58,009 --> 00:08:01,249
+And so is a plan to use
+a valuation specialist.
+
+150
+00:08:01,249 --> 00:08:05,329
+You could cut all three, and the
+letter would still do its job.
+
+151
+00:08:05,329 --> 00:08:09,649
+But the expected form and content
+of the report is one of the six.
+
+152
+00:08:09,649 --> 00:08:13,863
+It has to be there, along with the
+sentence that says that the report may
+
+153
+00:08:13,863 --> 00:08:15,687
+turn out to be different.
+
+154
+00:08:16,387 --> 00:08:17,969
+So when a client says,
+
+155
+00:08:17,969 --> 00:08:21,825
+"We paid you to catch that,"
+you know where to look.
+
+156
+00:08:21,825 --> 00:08:24,167
+The chapter is free on cpabear.com,
+
+157
+00:08:24,167 --> 00:08:27,985
+along with a full sample
+letter and practice questions.
+
+158
+00:08:27,985 --> 00:08:30,769
+In the next video, we'll
+open a simulation,
+
+159
+00:08:30,769 --> 00:08:35,185
+and fix a draft of a letter like
+this one that nobody should sign.
+
+160
+00:08:35,185 --> 00:08:36,198
+See you there.

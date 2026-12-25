@@ -1,0 +1,677 @@
+1
+00:00:00,600 --> 00:00:03,475
+Kodiak Corp.'s year ended on December 31,
+
+2
+00:00:03,475 --> 00:00:06,967
+but its statements won't
+be out until March.
+
+3
+00:00:06,967 --> 00:00:09,927
+In between, it gets some bad news.
+
+4
+00:00:09,927 --> 00:00:14,647
+A customer that owes it
+$50,000 files for bankruptcy.
+
+5
+00:00:14,807 --> 00:00:20,087
+On the same day, so does another
+one, and it owes $50,000, too.
+
+6
+00:00:20,087 --> 00:00:22,247
+Same amount, same date.
+
+7
+00:00:22,247 --> 00:00:26,247
+But only one of them changes the
+numbers for the year that just ended.
+
+8
+00:00:26,247 --> 00:00:27,847
+It's Customer A.
+
+9
+00:00:27,847 --> 00:00:31,047
+And nothing you've seen
+so far can tell you why.
+
+10
+00:00:31,287 --> 00:00:35,486
+In this video, you'll learn the one
+question that sorts these events,
+
+11
+00:00:35,486 --> 00:00:38,345
+and the few places where it doesn't work.
+
+12
+00:00:39,045 --> 00:00:41,296
+These are called subsequent events,
+
+13
+00:00:41,296 --> 00:00:44,885
+and they only count if they
+happen inside a window.
+
+14
+00:00:45,125 --> 00:00:46,965
+It opens at year-end.
+
+15
+00:00:46,965 --> 00:00:48,325
+When does it close?
+
+16
+00:00:48,325 --> 00:00:50,085
+That depends on the company.
+
+17
+00:00:50,085 --> 00:00:51,992
+For one that files with the SEC,
+
+18
+00:00:51,992 --> 00:00:54,885
+it stays open until the
+statements are issued.
+
+19
+00:00:54,885 --> 00:00:57,045
+Here, that's March 1.
+
+20
+00:00:57,045 --> 00:00:59,393
+For most other companies,
+it closes earlier,
+
+21
+00:00:59,393 --> 00:01:02,405
+when the statements are
+available to be issued.
+
+22
+00:01:02,405 --> 00:01:05,207
+That means they're
+complete, they follow GAAP,
+
+23
+00:01:05,207 --> 00:01:08,885
+and everyone who has to approve
+them has approved them.
+
+24
+00:01:08,885 --> 00:01:12,605
+So say that something
+happens on February 25.
+
+25
+00:01:12,605 --> 00:01:15,925
+If Kodiak files with the SEC, it counts.
+
+26
+00:01:15,925 --> 00:01:19,925
+If it doesn't, the window
+closed on February 20.
+
+27
+00:01:19,925 --> 00:01:24,721
+And a company that isn't an SEC
+filer has to say which date it used.
+
+28
+00:01:25,421 --> 00:01:27,977
+Now for the question that does the work.
+
+29
+00:01:28,217 --> 00:01:31,177
+Did the cause exist at year-end?
+
+30
+00:01:31,177 --> 00:01:33,657
+Let's go back to the two customers.
+
+31
+00:01:33,657 --> 00:01:36,377
+Look at why Customer A failed.
+
+32
+00:01:36,377 --> 00:01:39,097
+It had been losing money since September.
+
+33
+00:01:39,097 --> 00:01:44,537
+The bankruptcy came in January, but
+the trouble was there on December 31.
+
+34
+00:01:44,537 --> 00:01:48,457
+That $50,000 was already a bad receivable.
+
+35
+00:01:48,457 --> 00:01:51,097
+Kodiak just didn't know it yet.
+
+36
+00:01:51,097 --> 00:01:54,377
+So it adjusts the Year 1 numbers.
+
+37
+00:01:54,377 --> 00:01:57,737
+Customer B was healthy on December 31.
+
+38
+00:01:57,737 --> 00:02:02,057
+Then its building burned down in
+January, and that's what put it under.
+
+39
+00:02:02,057 --> 00:02:05,577
+On December 31, that receivable was good.
+
+40
+00:02:05,577 --> 00:02:10,217
+So Kodiak leaves the numbers alone,
+and discloses what happened.
+
+41
+00:02:10,217 --> 00:02:11,897
+Each type has a name.
+
+42
+00:02:11,897 --> 00:02:15,737
+The first is a recognized
+event, or Type I.
+
+43
+00:02:15,737 --> 00:02:16,857
+Adjust for it.
+
+44
+00:02:16,857 --> 00:02:20,857
+The second is a nonrecognized
+event, or Type II.
+
+45
+00:02:20,857 --> 00:02:22,137
+Don't adjust.
+
+46
+00:02:22,137 --> 00:02:25,977
+Disclose it, if the statements
+would mislead someone without it.
+
+47
+00:02:25,977 --> 00:02:30,377
+Think of the balance sheet as a
+picture taken on December 31.
+
+48
+00:02:30,377 --> 00:02:33,417
+News that comes later can
+make the picture sharper.
+
+49
+00:02:33,417 --> 00:02:35,953
+It can't change what was there that day.
+
+50
+00:02:36,653 --> 00:02:39,589
+Here's a classic one: a lawsuit.
+
+51
+00:02:39,589 --> 00:02:43,029
+A customer got hurt in October, and sued.
+
+52
+00:02:43,029 --> 00:02:48,309
+At year-end, Kodiak accrued
+$60,000, its best estimate.
+
+53
+00:02:48,309 --> 00:02:52,789
+Then in February, it settles for $85,000.
+
+54
+00:02:52,789 --> 00:02:55,669
+That's $25,000 more.
+
+55
+00:02:55,669 --> 00:02:59,920
+The injury happened in Year 1, so
+the cause existed at year-end,
+
+56
+00:02:59,920 --> 00:03:03,389
+and the settlement is just
+a better measure of it.
+
+57
+00:03:03,389 --> 00:03:06,069
+So Kodiak adjusts Year 1.
+
+58
+00:03:06,069 --> 00:03:10,909
+Debit the loss for the $25,000,
+and credit the liability.
+
+59
+00:03:10,909 --> 00:03:14,429
+Now the balance sheet shows $85,000.
+
+60
+00:03:14,429 --> 00:03:19,269
+So read what the question wants:
+the adjustment, or the balance.
+
+61
+00:03:19,269 --> 00:03:20,789
+And watch the dates.
+
+62
+00:03:20,789 --> 00:03:22,674
+If the injury was in December,
+
+63
+00:03:22,674 --> 00:03:27,669
+and the customer doesn't sue until
+January, it still belongs in Year 1.
+
+64
+00:03:27,669 --> 00:03:30,503
+What matters is when the injury happened.
+
+65
+00:03:31,203 --> 00:03:34,483
+What about an event
+that you only disclose?
+
+66
+00:03:34,483 --> 00:03:39,777
+Say that a fire destroys Kodiak's
+main warehouse on January 25,
+
+67
+00:03:39,777 --> 00:03:42,083
+and it had no insurance.
+
+68
+00:03:42,083 --> 00:03:46,963
+The building was still standing on
+December 31, so there's no entry.
+
+69
+00:03:47,123 --> 00:03:48,243
+There's a note.
+
+70
+00:03:48,243 --> 00:03:53,264
+It says two things: what happened,
+and about how much it'll cost,
+
+71
+00:03:53,264 --> 00:03:56,083
+or that nobody can estimate it yet.
+
+72
+00:03:56,563 --> 00:04:00,881
+Once in a while, an event is so
+big that words aren't enough,
+
+73
+00:04:00,881 --> 00:04:04,643
+like a bond issue that
+doubles the company's debt.
+
+74
+00:04:04,643 --> 00:04:08,003
+Then the note may show
+pro forma numbers, too.
+
+75
+00:04:08,003 --> 00:04:12,723
+That's the balance sheet as if the
+event had happened on December 31.
+
+76
+00:04:12,723 --> 00:04:14,723
+It goes next to the real one.
+
+77
+00:04:14,723 --> 00:04:16,324
+It doesn't replace it.
+
+78
+00:04:17,024 --> 00:04:17,811
+Try a few.
+
+79
+00:04:17,811 --> 00:04:21,411
+Say adjust or disclose before I do.
+
+80
+00:04:21,571 --> 00:04:23,971
+All of these happen in February.
+
+81
+00:04:23,971 --> 00:04:26,030
+Kodiak buys a competitor.
+
+82
+00:04:27,130 --> 00:04:28,490
+Disclose.
+
+83
+00:04:28,490 --> 00:04:30,410
+That's a new transaction.
+
+84
+00:04:30,410 --> 00:04:33,940
+It finds out about a fraud
+that took place last summer.
+
+85
+00:04:35,040 --> 00:04:36,146
+Adjust.
+
+86
+00:04:36,146 --> 00:04:39,106
+The fraud was already
+in the Year 1 numbers.
+
+87
+00:04:39,106 --> 00:04:42,804
+The market falls, and its
+investments fall with it.
+
+88
+00:04:43,904 --> 00:04:44,781
+Disclose.
+
+89
+00:04:44,781 --> 00:04:49,101
+On December 31, they were
+worth what they were worth.
+
+90
+00:04:49,101 --> 00:04:51,879
+And it sells some inventory
+for less than cost,
+
+91
+00:04:51,879 --> 00:04:55,173
+because the price had
+already dropped by year-end.
+
+92
+00:04:56,273 --> 00:04:57,460
+Adjust.
+
+93
+00:04:57,460 --> 00:05:00,764
+That sale is evidence
+of the inventory's net
+
+94
+00:05:00,764 --> 00:05:03,513
+realizable value on December 31.
+
+95
+00:05:04,213 --> 00:05:07,813
+Now the places where that
+question gives the wrong answer.
+
+96
+00:05:07,813 --> 00:05:09,733
+The first is a gain.
+
+97
+00:05:09,973 --> 00:05:14,269
+Kodiak sued a competitor in
+Year 1, and in February,
+
+98
+00:05:14,269 --> 00:05:17,893
+the competitor agrees to pay $300,000.
+
+99
+00:05:17,893 --> 00:05:22,373
+The case existed at year-end,
+but this is a gain contingency.
+
+100
+00:05:22,373 --> 00:05:26,693
+It has to wait until it's
+realized, and that's in Year 2.
+
+101
+00:05:26,693 --> 00:05:29,653
+So if you're the one paying, adjust.
+
+102
+00:05:29,653 --> 00:05:32,773
+If you're the one
+collecting, only disclose.
+
+103
+00:05:33,013 --> 00:05:35,413
+The second is income tax.
+
+104
+00:05:35,413 --> 00:05:40,613
+Say that a tax dispute settles in
+January, or a new tax rate becomes law.
+
+105
+00:05:40,613 --> 00:05:44,026
+Deferred taxes and tax
+positions use the law
+
+106
+00:05:44,026 --> 00:05:46,533
+and the facts as of December 31.
+
+107
+00:05:46,533 --> 00:05:51,493
+So the change goes in Year 2, and
+you disclose it if it's significant.
+
+108
+00:05:51,733 --> 00:05:53,813
+And then there are dividends.
+
+109
+00:05:53,813 --> 00:05:58,506
+A cash dividend declared in January
+isn't a liability on December 31,
+
+110
+00:05:58,506 --> 00:06:01,093
+because nobody had declared it yet.
+
+111
+00:06:01,093 --> 00:06:04,133
+A stock dividend isn't in
+the balance sheet either.
+
+112
+00:06:04,133 --> 00:06:07,896
+But it does change one number
+in the Year 1 statements:
+
+113
+00:06:07,896 --> 00:06:09,493
+earnings per share.
+
+114
+00:06:09,493 --> 00:06:15,173
+Say that Kodiak earned $330,000,
+and had 100,000 shares.
+
+115
+00:06:15,173 --> 00:06:18,053
+That's $3.30 a share.
+
+116
+00:06:18,053 --> 00:06:22,849
+After a 10% stock dividend in
+January, there are 110,000 shares,
+
+117
+00:06:22,849 --> 00:06:25,893
+and nothing new came into the company.
+
+118
+00:06:25,893 --> 00:06:28,915
+So Year 1 reports $3.00.
+
+119
+00:06:29,615 --> 00:06:32,168
+Here's all of it on one screen.
+
+120
+00:06:32,168 --> 00:06:35,688
+First, did it happen
+before the window closed?
+
+121
+00:06:35,688 --> 00:06:39,048
+If it didn't, it isn't
+part of these statements.
+
+122
+00:06:39,048 --> 00:06:42,168
+Then, did the cause exist at year-end?
+
+123
+00:06:42,168 --> 00:06:44,128
+If it did, adjust.
+
+124
+00:06:44,128 --> 00:06:48,888
+If it didn't, disclose it, when
+leaving it out would mislead someone.
+
+125
+00:06:48,888 --> 00:06:53,316
+And remember the exceptions: gains
+and income taxes wait for Year 2,
+
+126
+00:06:53,316 --> 00:06:56,797
+and a stock dividend
+changes earnings per share.
+
+127
+00:06:57,497 --> 00:06:59,417
+Now you try one from the book.
+
+128
+00:06:59,417 --> 00:07:02,385
+Grizzly Inc. has four events in February,
+
+129
+00:07:02,385 --> 00:07:06,057
+and only one of them goes
+in the Year 1 numbers.
+
+130
+00:07:06,057 --> 00:07:09,657
+For each one, ask when the cause arose.
+
+131
+00:07:09,657 --> 00:07:12,029
+Stop the video here, and work it out.
+
+132
+00:07:20,729 --> 00:07:23,270
+Find the cause behind each one.
+
+133
+00:07:23,270 --> 00:07:25,830
+The bonds are brand new in February.
+
+134
+00:07:25,830 --> 00:07:27,910
+Disclose them if they're material.
+
+135
+00:07:27,910 --> 00:07:32,950
+The lawsuit settled in February, too,
+but it's about an injury in Year 1.
+
+136
+00:07:32,950 --> 00:07:34,913
+That existed on December 31,
+
+137
+00:07:34,913 --> 00:07:38,350
+so Grizzly adjusts its
+accrual to the settlement.
+
+138
+00:07:38,350 --> 00:07:39,670
+That's the answer.
+
+139
+00:07:39,670 --> 00:07:42,278
+The investments fell
+because the market fell,
+
+140
+00:07:42,278 --> 00:07:44,270
+and that happened after year-end.
+
+141
+00:07:44,270 --> 00:07:47,430
+They stay at their December 31 fair value.
+
+142
+00:07:47,430 --> 00:07:51,190
+And the customer is our
+Customer B all over again.
+
+143
+00:07:51,190 --> 00:07:53,204
+It could pay on December 31,
+
+144
+00:07:53,204 --> 00:07:56,550
+and then its warehouse
+burned down in February.
+
+145
+00:07:56,550 --> 00:07:59,308
+So Grizzly leaves its receivables alone.
+
+146
+00:08:00,008 --> 00:08:01,848
+That's subsequent events.
+
+147
+00:08:01,848 --> 00:08:04,736
+The full chapter is free on cpabear.com,
+
+148
+00:08:04,736 --> 00:08:07,271
+along with practice questions and a
+
+149
+00:08:07,271 --> 00:08:10,128
+simulation with a set of events to sort.
+
+150
+00:08:10,128 --> 00:08:14,012
+In the next video, we'll ask
+what fair value really means,
+
+151
+00:08:14,012 --> 00:08:17,448
+when the same asset sells
+for two different prices.
+
+152
+00:08:17,448 --> 00:08:18,467
+See you there.

@@ -1,0 +1,730 @@
+1
+00:00:00,600 --> 00:00:04,984
+In June 2002, the SEC sued WorldCom.
+
+2
+00:00:04,984 --> 00:00:10,978
+It said that the company had overstated
+its income by about $3 billion in
+
+3
+00:00:10,978 --> 00:00:16,104
+2001, and by almost $800 million
+more in the next three months.
+
+4
+00:00:16,104 --> 00:00:17,784
+How do you do that?
+
+5
+00:00:17,784 --> 00:00:23,264
+The SEC said that WorldCom took
+about $3.8 billion of its costs,
+
+6
+00:00:23,264 --> 00:00:27,384
+and recorded them as assets, when
+they should have been expenses.
+
+7
+00:00:27,624 --> 00:00:30,744
+So when does a cost go into an asset?
+
+8
+00:00:30,744 --> 00:00:34,744
+In this video, you'll learn
+the one test that decides it,
+
+9
+00:00:34,744 --> 00:00:37,986
+and how the exam uses it
+on machines, on land,
+
+10
+00:00:37,986 --> 00:00:41,421
+and on a whole factory
+bought for one price.
+
+11
+00:00:42,121 --> 00:00:45,153
+First, here's why it matters so much.
+
+12
+00:00:45,473 --> 00:00:49,393
+Say that Polar Co. spends $100,000.
+
+13
+00:00:49,393 --> 00:00:55,073
+If that's an expense, all $100,000
+comes out of this year's income.
+
+14
+00:00:55,073 --> 00:01:00,993
+But if it's an asset that lasts
+four years, only $25,000 does.
+
+15
+00:01:00,993 --> 00:01:05,367
+The rest waits on the balance sheet,
+and comes out a little at a time,
+
+16
+00:01:05,367 --> 00:01:06,753
+as depreciation.
+
+17
+00:01:06,913 --> 00:01:10,353
+It's the same cash, and
+the same total in the end.
+
+18
+00:01:10,353 --> 00:01:14,273
+But Year 1 looks $75,000 better.
+
+19
+00:01:14,433 --> 00:01:16,849
+That's why there has to be a rule.
+
+20
+00:01:17,550 --> 00:01:18,783
+And here's the rule.
+
+21
+00:01:18,783 --> 00:01:22,823
+An asset is recorded at
+its historical cost.
+
+22
+00:01:22,823 --> 00:01:27,475
+So for each cost, ask whether
+Polar needed it to buy the asset,
+
+23
+00:01:27,475 --> 00:01:30,463
+or to get it ready for its intended use.
+
+24
+00:01:30,463 --> 00:01:34,023
+If a cost passes that
+test, add it to the asset.
+
+25
+00:01:34,023 --> 00:01:36,303
+We say that it's capitalized.
+
+26
+00:01:36,303 --> 00:01:38,663
+If it doesn't, leave it out.
+
+27
+00:01:38,663 --> 00:01:42,347
+We'll use that test on
+property, plant, and equipment,
+
+28
+00:01:42,347 --> 00:01:44,303
+and it has a definition too.
+
+29
+00:01:44,303 --> 00:01:46,103
+It's used in the business.
+
+30
+00:01:46,103 --> 00:01:49,583
+It isn't for sale, and
+it isn't an investment.
+
+31
+00:01:49,583 --> 00:01:50,943
+You can touch it.
+
+32
+00:01:50,943 --> 00:01:53,703
+And it lasts longer than a year.
+
+33
+00:01:53,703 --> 00:01:57,343
+So the land under Polar's
+factory is on the list.
+
+34
+00:01:57,343 --> 00:02:01,583
+Land that Polar bought just because
+the price might go up is not.
+
+35
+00:02:01,583 --> 00:02:03,297
+That's an investment.
+
+36
+00:02:03,997 --> 00:02:08,874
+Polar buys a machine for the factory,
+and here's everything it paid.
+
+37
+00:02:08,874 --> 00:02:11,274
+Let's take it one line at a time.
+
+38
+00:02:11,274 --> 00:02:18,314
+The invoice says $100,000, but Polar
+paid early and got $2,000 off.
+
+39
+00:02:18,314 --> 00:02:21,674
+So the price is $98,000.
+
+40
+00:02:21,674 --> 00:02:24,794
+The cost is always net of the discount.
+
+41
+00:02:25,114 --> 00:02:27,514
+Freight, $3,000.
+
+42
+00:02:27,514 --> 00:02:31,514
+The machine can't work until
+it gets there, so it's in.
+
+43
+00:02:31,514 --> 00:02:34,314
+So is $5,000 to install it.
+
+44
+00:02:34,314 --> 00:02:39,754
+And $2,000 of test runs, because it
+wasn't ready until it was tested.
+
+45
+00:02:39,754 --> 00:02:42,314
+Now the $4,000 repair.
+
+46
+00:02:42,314 --> 00:02:44,794
+Polar's own workers dropped it.
+
+47
+00:02:44,794 --> 00:02:47,594
+Was that necessary to
+get the machine ready?
+
+48
+00:02:47,594 --> 00:02:48,234
+No.
+
+49
+00:02:48,234 --> 00:02:51,274
+It was a mistake, so it's an expense.
+
+50
+00:02:51,274 --> 00:02:55,067
+And the maintenance contract pays
+for service over the next year,
+
+51
+00:02:55,067 --> 00:02:57,434
+after the machine is already running.
+
+52
+00:02:57,434 --> 00:02:59,434
+That's a prepaid expense.
+
+53
+00:02:59,594 --> 00:03:04,022
+So the machine goes on
+the books at $108,000.
+
+54
+00:03:04,722 --> 00:03:09,172
+Land uses the same test,
+but it has a few surprises.
+
+55
+00:03:09,412 --> 00:03:13,332
+Polar pays $300,000 for the site.
+
+56
+00:03:13,492 --> 00:03:19,092
+Title insurance and legal fees are
+part of buying it, so add $5,000.
+
+57
+00:03:19,092 --> 00:03:22,582
+The seller never paid
+$8,000 of property taxes,
+
+58
+00:03:22,582 --> 00:03:25,172
+and Polar agreed to pay them.
+
+59
+00:03:25,172 --> 00:03:28,692
+That's part of the price of
+getting the land, so it goes in.
+
+60
+00:03:28,932 --> 00:03:31,473
+There's an old building in the way,
+
+61
+00:03:31,473 --> 00:03:35,332
+and it costs $20,000 to
+tear it down, or raze it.
+
+62
+00:03:35,492 --> 00:03:39,332
+That goes to the land too, because
+it's what gets the land ready.
+
+63
+00:03:39,332 --> 00:03:44,212
+But Polar sells the scrap for
+$3,000, so take that off.
+
+64
+00:03:44,212 --> 00:03:47,812
+And grading and draining add $10,000.
+
+65
+00:03:47,812 --> 00:03:51,572
+The land costs $340,000.
+
+66
+00:03:51,892 --> 00:03:57,372
+Then Polar starts to build, and one
+site turns into three accounts.
+
+67
+00:03:57,492 --> 00:04:01,092
+Land is never depreciated,
+because it doesn't wear out.
+
+68
+00:04:01,092 --> 00:04:03,652
+But some things on the land do wear out.
+
+69
+00:04:03,652 --> 00:04:04,932
+The parking lot.
+
+70
+00:04:04,932 --> 00:04:07,972
+Fences, lights, and irrigation.
+
+71
+00:04:07,972 --> 00:04:09,812
+Those are land improvements.
+
+72
+00:04:09,812 --> 00:04:13,252
+They get their own account,
+and they're depreciated.
+
+73
+00:04:13,252 --> 00:04:15,172
+The building is the third one,
+
+74
+00:04:15,172 --> 00:04:18,132
+and it includes what
+Polar paid the architect.
+
+75
+00:04:18,132 --> 00:04:21,292
+The exam likes to give you
+all of these in one list,
+
+76
+00:04:21,292 --> 00:04:23,243
+and then ask for the land.
+
+77
+00:04:23,943 --> 00:04:27,215
+Sometimes the exam skips
+the shopping list.
+
+78
+00:04:27,215 --> 00:04:32,957
+Polar pays $900,000 for a second
+factory: the land, the building,
+
+79
+00:04:32,957 --> 00:04:36,255
+and the equipment, all for one price.
+
+80
+00:04:36,255 --> 00:04:38,015
+How much is each one?
+
+81
+00:04:38,015 --> 00:04:45,535
+An appraiser says that they're worth
+$400,000, $500,000, and $100,000.
+
+82
+00:04:45,535 --> 00:04:51,055
+That's a million dollars, and
+Polar paid only $900,000.
+
+83
+00:04:51,055 --> 00:04:53,935
+So don't record the appraised values.
+
+84
+00:04:53,935 --> 00:04:56,015
+Use them to split the price.
+
+85
+00:04:56,015 --> 00:05:03,935
+The land is 40% of the total value, so
+it gets 40% of the price, $360,000.
+
+86
+00:05:03,935 --> 00:05:08,015
+The building gets half, $450,000.
+
+87
+00:05:08,015 --> 00:05:11,055
+And the equipment gets $90,000.
+
+88
+00:05:11,055 --> 00:05:14,488
+The split matters, because the
+land won't be depreciated,
+
+89
+00:05:14,488 --> 00:05:18,495
+and the building and the equipment
+will be, over different lives.
+
+90
+00:05:18,495 --> 00:05:21,168
+If there are closing
+costs on the whole deal,
+
+91
+00:05:21,168 --> 00:05:24,095
+add them to the price
+first, and split the total.
+
+92
+00:05:24,095 --> 00:05:26,409
+And if you're told what
+the assets were worth
+
+93
+00:05:26,409 --> 00:05:28,469
+on the seller's books, ignore it.
+
+94
+00:05:29,169 --> 00:05:32,663
+Two short ones, for when
+there isn't a simple price.
+
+95
+00:05:32,903 --> 00:05:35,773
+If somebody donates an asset to Polar,
+
+96
+00:05:35,773 --> 00:05:38,503
+record it at fair value on that day.
+
+97
+00:05:38,503 --> 00:05:42,983
+The other side of the entry is
+contribution revenue, or a gain.
+
+98
+00:05:42,983 --> 00:05:45,549
+And if Polar pays over several years,
+
+99
+00:05:45,549 --> 00:05:49,303
+and the seller says that
+there's no interest, there is.
+
+100
+00:05:49,303 --> 00:05:51,463
+It's hiding in the price.
+
+101
+00:05:51,463 --> 00:05:55,303
+So record the asset at the
+present value of the payments.
+
+102
+00:05:55,303 --> 00:06:01,817
+$100,000 due in two years,
+when the market rate is 8%,
+
+103
+00:06:01,817 --> 00:06:04,503
+is only $85,734 today.
+
+104
+00:06:04,503 --> 00:06:07,805
+The rest is interest
+expense over the two years.
+
+105
+00:06:08,505 --> 00:06:12,579
+Once an asset is in use, the
+question changes a little.
+
+106
+00:06:12,739 --> 00:06:17,299
+Does this cost just keep it
+working, or does it make it better?
+
+107
+00:06:17,859 --> 00:06:21,139
+Say asset or expense before I do.
+
+108
+00:06:21,139 --> 00:06:23,042
+Oil and routine service.
+
+109
+00:06:24,142 --> 00:06:25,342
+Expense.
+
+110
+00:06:25,342 --> 00:06:27,342
+That's ordinary maintenance.
+
+111
+00:06:27,342 --> 00:06:31,386
+An overhaul that adds three
+years to a machine's life.
+
+112
+00:06:32,486 --> 00:06:33,095
+Asset.
+
+113
+00:06:33,095 --> 00:06:37,495
+You may also see it debited
+to accumulated depreciation.
+
+114
+00:06:37,495 --> 00:06:40,215
+Either way, book value goes up.
+
+115
+00:06:40,455 --> 00:06:41,874
+A new wing.
+
+116
+00:06:42,974 --> 00:06:44,014
+Asset.
+
+117
+00:06:44,014 --> 00:06:47,592
+And fixing a loading dock
+that a truck ran into.
+
+118
+00:06:48,692 --> 00:06:49,948
+Expense.
+
+119
+00:06:49,948 --> 00:06:52,268
+It only puts back what was there.
+
+120
+00:06:52,268 --> 00:06:57,148
+So look for a longer life, more
+capacity, or more efficiency.
+
+121
+00:06:57,308 --> 00:07:00,934
+If a cost doesn't add any
+of those, it's an expense,
+
+122
+00:07:00,934 --> 00:07:02,976
+no matter how big it is.
+
+123
+00:07:03,676 --> 00:07:05,631
+Here it is on one screen.
+
+124
+00:07:05,631 --> 00:07:09,751
+Ask whether the cost was
+necessary to get the asset ready.
+
+125
+00:07:09,911 --> 00:07:12,951
+Start with the price, less any discounts.
+
+126
+00:07:13,111 --> 00:07:17,778
+Land takes in the seller's back taxes,
+the cost of razing what's there,
+
+127
+00:07:17,778 --> 00:07:20,391
+less any scrap, and the grading.
+
+128
+00:07:20,391 --> 00:07:25,191
+Parking lots and fences are land
+improvements, and they're depreciated.
+
+129
+00:07:25,191 --> 00:07:29,271
+One price for several assets
+gets split by fair value.
+
+130
+00:07:29,271 --> 00:07:33,549
+And after that, a cost that makes
+the asset better is an asset,
+
+131
+00:07:33,549 --> 00:07:36,946
+and a cost that keeps it
+the same is an expense.
+
+132
+00:07:37,646 --> 00:07:39,966
+Now you try one from the book.
+
+133
+00:07:39,966 --> 00:07:43,724
+Grizzly Inc. has four charges
+sitting in its repairs expense,
+
+134
+00:07:43,724 --> 00:07:46,366
+and one of them doesn't belong there.
+
+135
+00:07:46,526 --> 00:07:50,766
+For each one, ask what's better
+after the work than before it.
+
+136
+00:07:50,926 --> 00:07:53,478
+Stop the video here, and work it out.
+
+137
+00:08:02,178 --> 00:08:06,714
+Look for a longer life, more
+capacity, or more efficiency.
+
+138
+00:08:06,954 --> 00:08:11,034
+Cleaning and oiling the ovens every
+year doesn't add any of those.
+
+139
+00:08:11,034 --> 00:08:12,634
+It just keeps them running.
+
+140
+00:08:12,874 --> 00:08:15,754
+New belts go on when
+the old ones wear out.
+
+141
+00:08:15,754 --> 00:08:19,194
+The mixers work the way
+they did before, no better.
+
+142
+00:08:19,194 --> 00:08:21,514
+And the warehouse gets a coat of paint.
+
+143
+00:08:21,514 --> 00:08:24,554
+It's no bigger, and it
+won't last any longer.
+
+144
+00:08:24,874 --> 00:08:28,474
+But the overhaul gives
+the oven four more years.
+
+145
+00:08:28,474 --> 00:08:30,474
+So that's an asset.
+
+146
+00:08:30,474 --> 00:08:33,134
+Grizzly should take the
+overhaul out of expense,
+
+147
+00:08:33,134 --> 00:08:35,514
+and put it in the cost of the oven.
+
+148
+00:08:35,514 --> 00:08:39,314
+Then it's depreciated over
+the years that are left.
+
+149
+00:08:39,434 --> 00:08:41,514
+Now the wrong answers.
+
+150
+00:08:41,514 --> 00:08:45,514
+Cleaning is routine maintenance,
+and it comes around every year.
+
+151
+00:08:45,674 --> 00:08:49,194
+The belts can fool you, because
+Grizzly bought something new.
+
+152
+00:08:49,194 --> 00:08:53,514
+But replacing a worn part on
+schedule is an ordinary repair.
+
+153
+00:08:53,674 --> 00:08:55,891
+And paint makes the place look better,
+
+154
+00:08:55,891 --> 00:08:58,394
+but looking better isn't on the list.
+
+155
+00:08:58,554 --> 00:09:02,711
+All three of those stay in expense,
+right where Grizzly had them.
+
+156
+00:09:03,411 --> 00:09:05,846
+So that's what goes into
+the cost of an asset.
+
+157
+00:09:05,846 --> 00:09:08,877
+The full chapter is free on cpabear.com,
+
+158
+00:09:08,877 --> 00:09:12,358
+along with practice
+questions and simulations.
+
+159
+00:09:12,358 --> 00:09:15,124
+There's one more cost that can go in,
+
+160
+00:09:15,124 --> 00:09:20,678
+if a company builds the asset itself:
+the interest it pays along the way.
+
+161
+00:09:20,678 --> 00:09:22,118
+That's the next video.
+
+162
+00:09:22,118 --> 00:09:23,114
+See you there.

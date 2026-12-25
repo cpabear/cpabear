@@ -1,0 +1,566 @@
+1
+00:00:00,600 --> 00:00:03,689
+Bear Co. runs payroll for other companies,
+
+2
+00:00:03,689 --> 00:00:07,560
+and it just signed a big
+customer for three years.
+
+3
+00:00:07,560 --> 00:00:14,000
+To get there, it spent $108,000,
+before the first day of work.
+
+4
+00:00:14,000 --> 00:00:17,720
+$36,000 was the salesperson's commission.
+
+5
+00:00:17,720 --> 00:00:21,440
+$60,000 was for setting up
+the customer's account.
+
+6
+00:00:21,440 --> 00:00:24,840
+And $12,000 went into making the bid.
+
+7
+00:00:24,840 --> 00:00:28,280
+So how much of that is
+an expense in Year 1?
+
+8
+00:00:28,280 --> 00:00:31,040
+Only $28,000.
+
+9
+00:00:31,040 --> 00:00:35,640
+The other $80,000 is still on the
+balance sheet at the end of the year.
+
+10
+00:00:35,800 --> 00:00:40,350
+In this video, you'll learn which
+costs of a contract become an asset,
+
+11
+00:00:40,350 --> 00:00:44,467
+how long they stay there, and
+what makes them leave early.
+
+12
+00:00:45,167 --> 00:00:48,203
+Start with what it cost
+to win the contract.
+
+13
+00:00:48,203 --> 00:00:52,443
+There's one question to ask,
+and it's a little strange.
+
+14
+00:00:52,443 --> 00:00:54,603
+What if Bear had lost?
+
+15
+00:00:54,603 --> 00:00:56,043
+Take the commission.
+
+16
+00:00:56,043 --> 00:01:00,763
+If the customer had said no, the
+salesperson would have been paid nothing.
+
+17
+00:01:00,763 --> 00:01:06,923
+Bear paid that $36,000 only
+because it won, so it's an asset.
+
+18
+00:01:06,923 --> 00:01:08,283
+Now the lawyers.
+
+19
+00:01:08,283 --> 00:01:11,483
+They charged $8,000 to write the bid.
+
+20
+00:01:11,483 --> 00:01:16,283
+Bear owes them that, win or
+lose, so it's an expense.
+
+21
+00:01:16,283 --> 00:01:20,523
+The $4,000 of flights to present
+the bid are the same story.
+
+22
+00:01:20,523 --> 00:01:22,763
+The airline gets paid either way.
+
+23
+00:01:22,763 --> 00:01:24,283
+That's an expense, too.
+
+24
+00:01:24,443 --> 00:01:28,965
+Costs that you pay only because you
+won are called incremental costs of
+
+25
+00:01:28,965 --> 00:01:30,763
+obtaining a contract.
+
+26
+00:01:30,763 --> 00:01:32,523
+And there's one condition.
+
+27
+00:01:32,523 --> 00:01:34,571
+You have to expect to recover them,
+
+28
+00:01:34,571 --> 00:01:38,498
+which means the contract should
+bring in enough to cover them.
+
+29
+00:01:39,198 --> 00:01:41,109
+Winning is one thing.
+
+30
+00:01:41,109 --> 00:01:43,875
+Getting ready to do the work is another,
+
+31
+00:01:43,875 --> 00:01:47,109
+and those are costs to fulfill a contract.
+
+32
+00:01:47,429 --> 00:01:51,589
+First, check if another standard
+already covers the cost.
+
+33
+00:01:51,589 --> 00:01:55,989
+Say that Bear also bought
+$40,000 of new servers.
+
+34
+00:01:55,989 --> 00:01:59,625
+Those are equipment, so they
+follow the rules for equipment,
+
+35
+00:01:59,625 --> 00:02:02,149
+and they aren't a contract cost at all.
+
+36
+00:02:02,149 --> 00:02:03,749
+That's why I left them out.
+
+37
+00:02:03,989 --> 00:02:07,349
+If nothing else covers it,
+there are three tests.
+
+38
+00:02:07,349 --> 00:02:10,869
+A cost that passes all three is an asset.
+
+39
+00:02:10,869 --> 00:02:12,869
+Otherwise, it's an expense.
+
+40
+00:02:12,869 --> 00:02:17,109
+Bear's setup cost is
+$60,000, and it passes.
+
+41
+00:02:17,109 --> 00:02:18,229
+Let's see why.
+
+42
+00:02:18,389 --> 00:02:22,949
+Bear had to move years of the
+customer's records into its own system.
+
+43
+00:02:23,589 --> 00:02:27,509
+First, does the cost relate
+directly to this contract?
+
+44
+00:02:27,509 --> 00:02:30,389
+Yes, it's this customer's data.
+
+45
+00:02:30,389 --> 00:02:33,413
+Second, does it create
+something that Bear will
+
+46
+00:02:33,413 --> 00:02:35,669
+use for work it still has to do?
+
+47
+00:02:35,669 --> 00:02:39,669
+Yes, it'll run payroll from
+those records for years.
+
+48
+00:02:39,669 --> 00:02:43,029
+Third, does Bear expect to recover it?
+
+49
+00:02:43,029 --> 00:02:43,589
+Yes.
+
+50
+00:02:43,589 --> 00:02:47,657
+If it failed even one, the
+whole cost would be an expense.
+
+51
+00:02:48,357 --> 00:02:53,074
+So Bear has two assets, $96,000 in all.
+
+52
+00:02:53,234 --> 00:02:57,234
+Now they have to turn into
+expense, in step with the service.
+
+53
+00:02:57,234 --> 00:03:00,034
+The question is, over how long?
+
+54
+00:03:00,034 --> 00:03:02,754
+The contract runs for three years.
+
+55
+00:03:02,754 --> 00:03:06,274
+But Bear expects the customer
+to renew for three more,
+
+56
+00:03:06,274 --> 00:03:09,314
+and it doesn't pay a
+commission on renewals.
+
+57
+00:03:09,314 --> 00:03:14,274
+So that one commission is really
+buying six years of business.
+
+58
+00:03:14,274 --> 00:03:16,514
+That's how long the asset lasts.
+
+59
+00:03:16,514 --> 00:03:20,834
+Stopping at three years is the mistake
+that the exam wants you to make.
+
+60
+00:03:20,834 --> 00:03:25,714
+$36,000 over six years is $6,000 a year.
+
+61
+00:03:25,714 --> 00:03:29,834
+The records will still be
+there after the renewal, too,
+
+62
+00:03:29,834 --> 00:03:32,354
+so the setup is $10,000 a year.
+
+63
+00:03:32,354 --> 00:03:35,394
+Together, that's $16,000.
+
+64
+00:03:35,394 --> 00:03:37,634
+Here's what it looks
+like for the commission.
+
+65
+00:03:37,634 --> 00:03:42,674
+On day one, debit contract
+acquisition costs, and credit cash.
+
+66
+00:03:42,674 --> 00:03:47,394
+Then every year, debit commission
+expense, and credit the asset.
+
+67
+00:03:47,394 --> 00:03:51,794
+Between them, the two
+assets start at $96,000.
+
+68
+00:03:51,794 --> 00:03:54,254
+After one year, they're down to $80,000,
+
+69
+00:03:54,254 --> 00:03:56,834
+which is the number from the beginning.
+
+70
+00:03:56,834 --> 00:04:02,201
+Then it's $16,000 less each year,
+until there's nothing left.
+
+71
+00:04:02,901 --> 00:04:04,649
+There's a shortcut, too.
+
+72
+00:04:04,649 --> 00:04:07,124
+If the asset would last one year or less,
+
+73
+00:04:07,124 --> 00:04:11,529
+you're allowed to expense the cost
+of winning the contract right away.
+
+74
+00:04:11,529 --> 00:04:15,650
+It's a practical expedient, and
+it saves a lot of work for small,
+
+75
+00:04:15,650 --> 00:04:17,049
+short contracts.
+
+76
+00:04:17,209 --> 00:04:22,649
+So a $900 commission on a 12-month
+contract, with no renewal expected,
+
+77
+00:04:22,649 --> 00:04:24,569
+can go straight to expense.
+
+78
+00:04:24,809 --> 00:04:27,369
+But be careful with what you measure.
+
+79
+00:04:27,529 --> 00:04:31,279
+Take the same contract, where the
+customer should renew four times,
+
+80
+00:04:31,279 --> 00:04:33,689
+with no commission on the renewals.
+
+81
+00:04:33,689 --> 00:04:38,729
+The contract is still 12 months, but
+the asset would last for five years,
+
+82
+00:04:38,729 --> 00:04:40,969
+so you can't use the shortcut.
+
+83
+00:04:40,969 --> 00:04:45,207
+It's the life of the asset that counts,
+not the length of the contract.
+
+84
+00:04:45,907 --> 00:04:48,112
+One last thing can happen.
+
+85
+00:04:48,272 --> 00:04:54,512
+After two years, Bear still has $64,000
+on the books for this customer.
+
+86
+00:04:54,512 --> 00:04:57,451
+Then the customer sells
+half of its business,
+
+87
+00:04:57,451 --> 00:05:00,032
+and it needs a much smaller service.
+
+88
+00:05:00,032 --> 00:05:03,872
+Can the asset stay at $64,000?
+
+89
+00:05:03,872 --> 00:05:08,672
+Bear now expects to collect
+$200,000 more from this customer.
+
+90
+00:05:08,672 --> 00:05:13,072
+It'll cost $160,000 to
+do the rest of the work.
+
+91
+00:05:13,072 --> 00:05:17,952
+That leaves $40,000, and that's
+the most the asset can be.
+
+92
+00:05:17,952 --> 00:05:24,032
+So $40,000 stays, and the other
+$24,000 is an impairment loss.
+
+93
+00:05:24,032 --> 00:05:28,032
+If the customer bounces back
+next year, the loss stays.
+
+94
+00:05:28,032 --> 00:05:32,600
+Under U.S. GAAP, you never reverse
+an impairment of contract costs.
+
+95
+00:05:33,300 --> 00:05:34,980
+Here it is on one screen.
+
+96
+00:05:34,980 --> 00:05:39,220
+If you paid it only because
+you won, it's an asset.
+
+97
+00:05:39,220 --> 00:05:42,740
+If you would've paid it
+anyway, it's an expense.
+
+98
+00:05:42,740 --> 00:05:48,100
+The cost of getting ready is an asset
+only if it passes all three tests.
+
+99
+00:05:48,100 --> 00:05:50,245
+The asset lasts for the contract,
+
+100
+00:05:50,245 --> 00:05:53,380
+plus any renewals that
+the cost also covers.
+
+101
+00:05:53,380 --> 00:05:57,859
+And if it's more than you can
+recover, write it down, for good.
+
+102
+00:05:58,559 --> 00:06:00,795
+Now you try one from the book.
+
+103
+00:06:00,795 --> 00:06:03,692
+Panda Industries won a two-year contract,
+
+104
+00:06:03,692 --> 00:06:06,875
+and it had three kinds
+of cost along the way.
+
+105
+00:06:06,875 --> 00:06:11,995
+The question asks for the asset at
+the end of Year 1, not the expense.
+
+106
+00:06:11,995 --> 00:06:14,340
+Stop the video here, and work it out.
+
+107
+00:06:23,040 --> 00:06:27,873
+Panda would have paid for the lawyers
+and the travel even if it had lost,
+
+108
+00:06:27,873 --> 00:06:29,549
+so those are expenses.
+
+109
+00:06:29,549 --> 00:06:35,949
+The $24,000 commission was paid only
+because it won, so it's an asset.
+
+110
+00:06:35,949 --> 00:06:40,067
+The contract is for two years,
+but Panda expects two more,
+
+111
+00:06:40,067 --> 00:06:42,989
+and it pays nothing on the renewal.
+
+112
+00:06:42,989 --> 00:06:47,709
+So the asset lasts four
+years, at $6,000 a year.
+
+113
+00:06:47,709 --> 00:06:51,789
+After one year, $18,000 is left.
+
+114
+00:06:51,789 --> 00:06:53,469
+Now the wrong answers.
+
+115
+00:06:53,709 --> 00:06:56,503
+$0 expenses the commission right away,
+
+116
+00:06:56,503 --> 00:07:01,549
+but you can do that only when the
+asset would last a year or less.
+
+117
+00:07:01,549 --> 00:07:06,829
+$6,000 is the expense for the year,
+and the question asked for the asset.
+
+118
+00:07:06,829 --> 00:07:10,825
+And $12,000 spreads the commission
+over the first two years,
+
+119
+00:07:10,825 --> 00:07:13,190
+and forgets about the renewal.
+
+120
+00:07:13,890 --> 00:07:15,890
+That's contract costs.
+
+121
+00:07:15,890 --> 00:07:18,812
+The full chapter is free on cpabear.com,
+
+122
+00:07:18,812 --> 00:07:22,370
+along with practice
+questions and simulations.
+
+123
+00:07:22,370 --> 00:07:26,668
+In the next video, we'll look at goods
+that sit in one place and belong
+
+124
+00:07:26,668 --> 00:07:30,370
+to someone else, and work out
+who gets to record the sale.
+
+125
+00:07:30,370 --> 00:07:31,430
+See you there.

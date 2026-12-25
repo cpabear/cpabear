@@ -1,0 +1,589 @@
+1
+00:00:00,600 --> 00:00:03,960
+Grizzly Inc. has two expenses in Year 1.
+
+2
+00:00:03,960 --> 00:00:08,080
+One is a $10,000 fine that
+it paid to a regulator.
+
+3
+00:00:08,080 --> 00:00:11,002
+The other is a $10,000 warranty accrual,
+
+4
+00:00:11,002 --> 00:00:14,360
+for repairs that it
+expects to make next year.
+
+5
+00:00:14,360 --> 00:00:16,440
+Both of them are in the books.
+
+6
+00:00:16,440 --> 00:00:20,120
+And this year, the tax
+return allows neither one.
+
+7
+00:00:20,120 --> 00:00:23,000
+So far, they look exactly the same.
+
+8
+00:00:23,000 --> 00:00:27,360
+But one of them will be deducted
+later, and the other never will.
+
+9
+00:00:27,360 --> 00:00:30,739
+That's the difference between
+recording a deferred tax asset,
+
+10
+00:00:30,739 --> 00:00:32,360
+and recording nothing at all.
+
+11
+00:00:32,360 --> 00:00:36,312
+In this video, you'll learn how to
+sort anything that the books and the
+
+12
+00:00:36,312 --> 00:00:40,773
+tax return treat differently, and how
+to get from one income to the other.
+
+13
+00:00:41,473 --> 00:00:43,073
+The books follow GAAP.
+
+14
+00:00:43,073 --> 00:00:46,273
+The tax return follows the tax law.
+
+15
+00:00:46,273 --> 00:00:50,273
+So take each expense, and
+follow it for two years.
+
+16
+00:00:50,273 --> 00:00:55,073
+The books record the warranty in Year
+1, when Grizzly sells the product.
+
+17
+00:00:55,073 --> 00:01:00,273
+The tax return waits until Grizzly
+pays for the repairs, in Year 2.
+
+18
+00:01:00,273 --> 00:01:01,753
+But look at the totals.
+
+19
+00:01:01,753 --> 00:01:03,073
+They're the same.
+
+20
+00:01:03,073 --> 00:01:04,953
+Only the years are different.
+
+21
+00:01:04,953 --> 00:01:07,153
+That's a temporary difference.
+
+22
+00:01:07,153 --> 00:01:10,353
+What happens in one year
+turns around in another.
+
+23
+00:01:10,913 --> 00:01:12,353
+Now the fine.
+
+24
+00:01:12,353 --> 00:01:14,673
+The books record it in Year 1.
+
+25
+00:01:14,673 --> 00:01:16,993
+The tax return never does.
+
+26
+00:01:16,993 --> 00:01:20,033
+The totals don't match,
+and they never will.
+
+27
+00:01:20,033 --> 00:01:21,953
+That's a permanent difference.
+
+28
+00:01:21,953 --> 00:01:26,495
+There's nothing to turn around, so
+it never creates a deferred tax.
+
+29
+00:01:27,195 --> 00:01:30,267
+There's a short list of
+permanent differences,
+
+30
+00:01:30,267 --> 00:01:32,679
+and it comes up again and again.
+
+31
+00:01:32,679 --> 00:01:35,879
+Two are income that's never taxed.
+
+32
+00:01:35,879 --> 00:01:38,119
+Interest on municipal bonds.
+
+33
+00:01:38,119 --> 00:01:42,519
+And the money that a life insurance
+policy pays when somebody dies.
+
+34
+00:01:42,759 --> 00:01:46,599
+The other two are expenses
+that are never deducted.
+
+35
+00:01:46,599 --> 00:01:48,439
+Fines and penalties.
+
+36
+00:01:48,439 --> 00:01:52,039
+And the premiums on that
+same kind of life insurance.
+
+37
+00:01:52,039 --> 00:01:54,885
+That's for policies that
+pay the company itself,
+
+38
+00:01:54,885 --> 00:01:57,159
+like one on the life of an officer.
+
+39
+00:01:57,159 --> 00:02:01,709
+It can't deduct the premiums, but it
+isn't taxed on the payout, either.
+
+40
+00:02:02,409 --> 00:02:03,842
+Now let's use them.
+
+41
+00:02:04,082 --> 00:02:07,921
+Grizzly's pretax income
+in the books is $200,000,
+
+42
+00:02:07,921 --> 00:02:11,042
+and the tax return starts from there.
+
+43
+00:02:11,042 --> 00:02:15,282
+The trick is to ask what the
+books did, and then undo it.
+
+44
+00:02:15,522 --> 00:02:19,602
+The books include $20,000
+of municipal bond interest.
+
+45
+00:02:19,602 --> 00:02:22,322
+It's never taxed, so take it out.
+
+46
+00:02:22,322 --> 00:02:24,562
+The books subtracted the fine.
+
+47
+00:02:24,562 --> 00:02:28,482
+The tax return doesn't
+allow that, so add it back.
+
+48
+00:02:28,482 --> 00:02:30,402
+Now the temporary ones.
+
+49
+00:02:30,402 --> 00:02:35,428
+Tax depreciation was $60,000
+more than book depreciation,
+
+50
+00:02:35,428 --> 00:02:38,882
+so the return deducts another $60,000.
+
+51
+00:02:38,882 --> 00:02:43,036
+And the warranty isn't
+deductible until Grizzly pays,
+
+52
+00:02:43,036 --> 00:02:45,042
+so add back the $10,000.
+
+53
+00:02:45,042 --> 00:02:49,522
+That leaves $140,000 of taxable income.
+
+54
+00:02:49,522 --> 00:02:53,042
+Notice that the fine and the
+warranty did the same thing here.
+
+55
+00:02:53,042 --> 00:02:55,613
+The difference shows
+up in what comes next.
+
+56
+00:02:56,313 --> 00:02:58,450
+Take the permanent ones first.
+
+57
+00:02:58,450 --> 00:03:01,650
+Suppose that those two
+were all Grizzly had.
+
+58
+00:03:01,650 --> 00:03:04,930
+It has $200,000 of book income,
+
+59
+00:03:04,930 --> 00:03:08,970
+but the net $10,000 is
+never going to be taxed.
+
+60
+00:03:08,970 --> 00:03:12,930
+So the tax is on $190,000.
+
+61
+00:03:12,930 --> 00:03:17,490
+At 21%, that's $39,900.
+
+62
+00:03:17,490 --> 00:03:21,530
+Now compare that with the income that
+people see in the income statement.
+
+63
+00:03:21,530 --> 00:03:25,290
+It's about 20%, and not 21%.
+
+64
+00:03:25,290 --> 00:03:30,330
+That's called the effective tax rate,
+and permanent differences move it.
+
+65
+00:03:30,330 --> 00:03:34,428
+If a question asks why a company's
+rate isn't the rate in the law,
+
+66
+00:03:34,428 --> 00:03:36,601
+look for something permanent.
+
+67
+00:03:37,301 --> 00:03:40,016
+The temporary ones leave something behind,
+
+68
+00:03:40,016 --> 00:03:43,326
+because the tax return
+still has to turn around.
+
+69
+00:03:43,326 --> 00:03:45,086
+Take the depreciation.
+
+70
+00:03:45,086 --> 00:03:49,726
+Grizzly deducts more now, so
+there's less left to deduct later.
+
+71
+00:03:49,726 --> 00:03:52,206
+That means more tax later.
+
+72
+00:03:52,366 --> 00:03:54,526
+The warranty is the opposite.
+
+73
+00:03:54,526 --> 00:03:59,326
+Nothing now, and a deduction
+later, so that's less tax.
+
+74
+00:03:59,326 --> 00:04:01,806
+So there's one question to ask.
+
+75
+00:04:01,806 --> 00:04:06,526
+When this reverses, will
+taxable income go up, or down?
+
+76
+00:04:06,526 --> 00:04:09,757
+If it goes up, Grizzly will owe more tax,
+
+77
+00:04:09,757 --> 00:04:12,606
+and that's a deferred tax liability.
+
+78
+00:04:12,606 --> 00:04:15,973
+If it goes down, Grizzly
+will save some tax,
+
+79
+00:04:15,973 --> 00:04:18,526
+and that's a deferred tax asset.
+
+80
+00:04:18,526 --> 00:04:21,886
+Don't start from whether
+it's income or an expense.
+
+81
+00:04:21,886 --> 00:04:23,865
+Start from what happens later.
+
+82
+00:04:24,565 --> 00:04:25,428
+Let's try some.
+
+83
+00:04:25,428 --> 00:04:27,668
+An installment sale.
+
+84
+00:04:27,828 --> 00:04:32,548
+The profit is in the books now, but
+it's taxed as the customer pays.
+
+85
+00:04:32,548 --> 00:04:36,708
+That's a liability, because the
+income is still going to be taxed.
+
+86
+00:04:36,948 --> 00:04:39,348
+The allowance for credit losses.
+
+87
+00:04:39,348 --> 00:04:41,428
+The books have the expense now.
+
+88
+00:04:41,428 --> 00:04:44,335
+That's an asset, because
+the deduction comes later,
+
+89
+00:04:44,335 --> 00:04:46,468
+when an account is written off.
+
+90
+00:04:46,628 --> 00:04:48,628
+Here's the one that people miss.
+
+91
+00:04:48,788 --> 00:04:51,828
+Grizzly collects next
+year's rent in advance.
+
+92
+00:04:51,828 --> 00:04:55,828
+It's taxed right away, but the
+books wait until it's earned.
+
+93
+00:04:55,988 --> 00:04:58,205
+Asset, or liability?
+
+94
+00:04:59,305 --> 00:05:00,265
+Asset.
+
+95
+00:05:00,265 --> 00:05:03,040
+The tax is already paid, so next year,
+
+96
+00:05:03,040 --> 00:05:06,665
+Grizzly has book income
+that isn't taxed again.
+
+97
+00:05:06,665 --> 00:05:09,145
+And interest on municipal bonds?
+
+98
+00:05:09,145 --> 00:05:09,945
+Neither.
+
+99
+00:05:09,945 --> 00:05:11,225
+It's permanent.
+
+100
+00:05:11,225 --> 00:05:14,517
+The exam loves to slip one
+of those into the list.
+
+101
+00:05:15,217 --> 00:05:17,921
+So you only need two questions.
+
+102
+00:05:17,921 --> 00:05:19,761
+Does it ever reverse?
+
+103
+00:05:19,761 --> 00:05:21,841
+If not, it's permanent.
+
+104
+00:05:21,841 --> 00:05:25,841
+It changes the effective rate,
+and there's no deferred tax.
+
+105
+00:05:25,841 --> 00:05:29,681
+If it does, what happens
+to taxable income then?
+
+106
+00:05:29,681 --> 00:05:32,001
+Up, and it's a liability.
+
+107
+00:05:32,001 --> 00:05:33,993
+Down, and it's an asset.
+
+108
+00:05:34,693 --> 00:05:36,851
+Now you try one from the book.
+
+109
+00:05:36,851 --> 00:05:40,011
+Four things happen at Panda
+Industries this year.
+
+110
+00:05:40,011 --> 00:05:43,225
+You're looking for the one
+that creates an asset,
+
+111
+00:05:43,225 --> 00:05:45,491
+so think about what happens later.
+
+112
+00:05:45,491 --> 00:05:47,856
+Stop the video here, and work it out.
+
+113
+00:05:56,556 --> 00:05:59,310
+Ask the same question about each one.
+
+114
+00:05:59,470 --> 00:06:02,190
+What will it do to taxable income later?
+
+115
+00:06:02,430 --> 00:06:07,310
+Bigger depreciation on the tax return
+means there's less left to deduct.
+
+116
+00:06:07,310 --> 00:06:11,470
+Taxable income goes up later,
+so that's a liability.
+
+117
+00:06:11,630 --> 00:06:14,590
+Municipal bond interest never gets taxed.
+
+118
+00:06:14,590 --> 00:06:17,550
+It's permanent, so it creates neither one.
+
+119
+00:06:17,710 --> 00:06:20,949
+The profit on an installment
+sale is in the books now,
+
+120
+00:06:20,949 --> 00:06:23,470
+and it's taxed as the cash comes in.
+
+121
+00:06:23,470 --> 00:06:26,590
+That's still ahead, so it's a liability.
+
+122
+00:06:26,590 --> 00:06:27,790
+And the rent?
+
+123
+00:06:27,790 --> 00:06:30,350
+Panda has already paid the tax on it.
+
+124
+00:06:30,350 --> 00:06:31,710
+When it earns that rent,
+
+125
+00:06:31,710 --> 00:06:34,830
+the books will show income
+that isn't taxed again.
+
+126
+00:06:34,830 --> 00:06:39,041
+Taxable income will be lower than
+book income, and that's an asset.
+
+127
+00:06:39,741 --> 00:06:43,741
+So the fine was permanent, and
+the warranty was temporary.
+
+128
+00:06:43,741 --> 00:06:45,501
+That's all it takes to sort them.
+
+129
+00:06:45,661 --> 00:06:48,640
+The full chapter is free on cpabear.com,
+
+130
+00:06:48,640 --> 00:06:52,061
+along with practice
+questions and simulations.
+
+131
+00:06:52,061 --> 00:06:56,082
+In the next video, we'll put
+numbers on the temporary ones,
+
+132
+00:06:56,082 --> 00:06:59,981
+and watch a deferred tax
+liability grow, and then shrink.
+
+133
+00:06:59,981 --> 00:07:01,005
+See you there.

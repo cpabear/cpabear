@@ -1,0 +1,619 @@
+1
+00:00:00,600 --> 00:00:04,978
+You're going through a folder at
+Polar Inc., and a letter falls out.
+
+2
+00:00:04,978 --> 00:00:07,058
+It's from the state water board.
+
+3
+00:00:07,058 --> 00:00:11,978
+It says that Polar's cannery dumped
+waste water into a river all summer,
+
+4
+00:00:11,978 --> 00:00:13,858
+and there'll be a penalty.
+
+5
+00:00:13,858 --> 00:00:16,098
+Nobody at Polar mentioned it.
+
+6
+00:00:16,098 --> 00:00:18,018
+So what do you do now?
+
+7
+00:00:18,018 --> 00:00:19,538
+Do you call the state?
+
+8
+00:00:19,538 --> 00:00:20,818
+Do you quit?
+
+9
+00:00:20,818 --> 00:00:23,892
+Do you put the letter back,
+because you're an accountant,
+
+10
+00:00:23,892 --> 00:00:25,538
+and not a police officer?
+
+11
+00:00:25,538 --> 00:00:27,618
+There's a right order for this.
+
+12
+00:00:27,618 --> 00:00:30,866
+In this video, we'll work
+out what kind of law it is,
+
+13
+00:00:30,866 --> 00:00:34,394
+what it does to the numbers,
+and who has to be told.
+
+14
+00:00:35,094 --> 00:00:37,810
+First, what kind of law is it?
+
+15
+00:00:37,810 --> 00:00:42,210
+There are only two kinds, and there's
+one question that sorts them.
+
+16
+00:00:42,210 --> 00:00:45,431
+Does the law tell the
+company how much to record,
+
+17
+00:00:45,431 --> 00:00:47,570
+or what it has to disclose?
+
+18
+00:00:47,730 --> 00:00:48,690
+Some do.
+
+19
+00:00:48,690 --> 00:00:50,530
+Pension rules are like that.
+
+20
+00:00:50,530 --> 00:00:52,758
+So are the terms of a government contract,
+
+21
+00:00:52,758 --> 00:00:55,490
+because they decide how
+much revenue you get.
+
+22
+00:00:55,650 --> 00:00:58,930
+Those laws have a direct
+effect on the statements.
+
+23
+00:00:58,930 --> 00:01:02,690
+Other laws only tell a company
+how to run its business.
+
+24
+00:01:02,690 --> 00:01:04,370
+Don't dump this in the river.
+
+25
+00:01:04,370 --> 00:01:06,530
+Don't open without a license.
+
+26
+00:01:06,530 --> 00:01:10,530
+If nobody breaks them, they
+never touch the numbers at all.
+
+27
+00:01:10,530 --> 00:01:13,090
+And your job isn't the same for both.
+
+28
+00:01:13,090 --> 00:01:17,090
+If the law sets a number, you
+test that number like any other.
+
+29
+00:01:17,090 --> 00:01:21,056
+For the rest, you ask management and
+the board if they're following the
+
+30
+00:01:21,056 --> 00:01:23,970
+law, and you read the
+letters from the regulators.
+
+31
+00:01:23,970 --> 00:01:25,650
+That's how you found this one.
+
+32
+00:01:25,650 --> 00:01:28,859
+The AICPA calls all of this noncompliance,
+
+33
+00:01:28,859 --> 00:01:34,706
+and the PCAOB calls it illegal acts,
+but they sort the laws the same way.
+
+34
+00:01:35,406 --> 00:01:36,517
+Here's where people slip.
+
+35
+00:01:36,517 --> 00:01:41,744
+A pollution fine of $50,000
+feels like an "other law."
+
+36
+00:01:41,744 --> 00:01:46,757
+But make it $5 million, and it
+feels like it has a direct effect.
+
+37
+00:01:46,757 --> 00:01:50,325
+It's a lot of money, and it's
+right there in the statements.
+
+38
+00:01:50,325 --> 00:01:52,410
+It doesn't work that way.
+
+39
+00:01:52,410 --> 00:01:55,157
+You sort the law, and not the fine.
+
+40
+00:01:55,157 --> 00:01:58,837
+A pollution law tells you what
+you can't put in the river.
+
+41
+00:01:58,837 --> 00:02:01,637
+It never tells you how much to record.
+
+42
+00:02:01,637 --> 00:02:04,837
+So it's an other law,
+whatever the fine is.
+
+43
+00:02:04,837 --> 00:02:08,517
+And following the law is management's job.
+
+44
+00:02:08,517 --> 00:02:12,437
+You aren't a lawyer, and nobody
+expects you to catch everything.
+
+45
+00:02:12,437 --> 00:02:16,133
+But once you've seen the
+letter, you can't unsee it.
+
+46
+00:02:16,834 --> 00:02:18,514
+So here's the order.
+
+47
+00:02:18,514 --> 00:02:21,153
+First, find out what happened.
+
+48
+00:02:21,153 --> 00:02:25,234
+What did Polar dump, how
+much, and who knew about it?
+
+49
+00:02:25,394 --> 00:02:27,873
+Next, what could it cost?
+
+50
+00:02:27,873 --> 00:02:32,593
+Think about fines, damages, and
+anything that has to go in the notes.
+
+51
+00:02:32,593 --> 00:02:36,193
+Then talk to management, and
+the board if you need to.
+
+52
+00:02:36,193 --> 00:02:38,593
+You might suggest that they call a lawyer.
+
+53
+00:02:38,593 --> 00:02:41,474
+After that, you rethink the audit.
+
+54
+00:02:41,474 --> 00:02:44,474
+They had this letter, and
+they didn't tell you.
+
+55
+00:02:44,474 --> 00:02:47,559
+So you have to ask what
+else they haven't told you,
+
+56
+00:02:47,559 --> 00:02:49,954
+and whether you can rely on their word.
+
+57
+00:02:49,954 --> 00:02:53,633
+If management was in on it,
+you'd even think about leaving.
+
+58
+00:02:53,633 --> 00:02:55,713
+And you write all of it down.
+
+59
+00:02:56,413 --> 00:02:57,533
+Let's do the cost.
+
+60
+00:02:57,533 --> 00:03:01,693
+Polar's lawyers say that
+a fine is probable.
+
+61
+00:03:01,693 --> 00:03:08,253
+It'll be at least $200,000, and
+it could be as much as $500,000.
+
+62
+00:03:08,253 --> 00:03:11,613
+No number in between looks
+any better than another.
+
+63
+00:03:11,613 --> 00:03:13,933
+Polar hasn't recorded anything.
+
+64
+00:03:13,933 --> 00:03:15,693
+How much should it record?
+
+65
+00:03:15,853 --> 00:03:18,373
+Stop the video here, and work it out.
+
+66
+00:03:25,973 --> 00:03:28,917
+If a loss is probable,
+and there's a range,
+
+67
+00:03:28,917 --> 00:03:33,640
+and nothing in the range is a better
+guess, you record the low end.
+
+68
+00:03:33,640 --> 00:03:36,200
+So it's $200,000.
+
+69
+00:03:36,200 --> 00:03:40,520
+And the notes say that it
+could be $300,000 more.
+
+70
+00:03:40,680 --> 00:03:44,360
+If Polar does that, your
+opinion can still be clean.
+
+71
+00:03:44,360 --> 00:03:47,880
+The client broke the law, and the
+statements are right about it.
+
+72
+00:03:47,880 --> 00:03:51,068
+If Polar won't fix it, and it's material,
+
+73
+00:03:51,068 --> 00:03:54,040
+the opinion is qualified or adverse.
+
+74
+00:03:54,040 --> 00:03:58,726
+And if you can't get the evidence,
+it's qualified, or you disclaim.
+
+75
+00:03:59,426 --> 00:04:01,257
+Now, who do you tell?
+
+76
+00:04:01,257 --> 00:04:04,217
+Start inside the company.
+
+77
+00:04:04,217 --> 00:04:06,570
+Unless it's clearly inconsequential,
+
+78
+00:04:06,570 --> 00:04:09,177
+which just means that it doesn't matter,
+
+79
+00:04:09,177 --> 00:04:11,897
+you tell the people who
+oversee management.
+
+80
+00:04:11,897 --> 00:04:13,817
+That's usually the board.
+
+81
+00:04:13,817 --> 00:04:18,201
+And if you think that somebody did
+it on purpose, and it's material,
+
+82
+00:04:18,201 --> 00:04:20,457
+you tell them as soon as you can.
+
+83
+00:04:20,457 --> 00:04:23,737
+But what if somebody at
+the top is in on it?
+
+84
+00:04:23,737 --> 00:04:27,657
+Then you go one level above
+them, like the audit committee.
+
+85
+00:04:27,657 --> 00:04:31,568
+If there's nobody higher, you think
+about getting a lawyer of your own.
+
+86
+00:04:32,268 --> 00:04:35,228
+So do you call the state about that river?
+
+87
+00:04:35,468 --> 00:04:37,628
+Ordinarily, no.
+
+88
+00:04:37,628 --> 00:04:40,828
+What you learn in an
+audit is confidential.
+
+89
+00:04:40,828 --> 00:04:44,428
+You don't tell a reporter, and
+you don't tell the neighbors.
+
+90
+00:04:44,588 --> 00:04:46,908
+But there are exceptions.
+
+91
+00:04:46,908 --> 00:04:50,160
+If a new auditor takes over
+and asks you, you answer,
+
+92
+00:04:50,160 --> 00:04:52,908
+as long as the client gives permission.
+
+93
+00:04:53,068 --> 00:04:56,108
+If there's a subpoena, you may have to.
+
+94
+00:04:56,108 --> 00:05:00,436
+And audits done under government rules
+can make you report it to somebody
+
+95
+00:05:00,436 --> 00:05:03,468
+outside, like the agency
+that gave the grant.
+
+96
+00:05:03,628 --> 00:05:07,758
+There's one more exception,
+and it has a clock on it.
+
+97
+00:05:08,458 --> 00:05:11,178
+Say that Polar were a public company.
+
+98
+00:05:11,178 --> 00:05:14,178
+Now there's a law called Section 10A.
+
+99
+00:05:14,178 --> 00:05:18,564
+You've told management and the audit
+committee, and nobody's fixed it,
+
+100
+00:05:18,564 --> 00:05:19,818
+not even the board.
+
+101
+00:05:19,818 --> 00:05:22,491
+It's material, and if they don't act,
+
+102
+00:05:22,491 --> 00:05:25,978
+you'll have to change
+your report, or resign.
+
+103
+00:05:25,978 --> 00:05:29,418
+So on Monday, you report
+it to the full board.
+
+104
+00:05:29,418 --> 00:05:34,298
+The board has one business day to
+tell the SEC, and to send you a copy.
+
+105
+00:05:34,298 --> 00:05:35,818
+That's Tuesday.
+
+106
+00:05:35,818 --> 00:05:40,111
+If Tuesday ends, and you don't
+have your copy, then on Wednesday,
+
+107
+00:05:40,111 --> 00:05:42,858
+you send your report to the SEC yourself.
+
+108
+00:05:42,858 --> 00:05:44,618
+You can resign, too.
+
+109
+00:05:44,618 --> 00:05:46,816
+But that doesn't get
+you out of sending it.
+
+110
+00:05:47,516 --> 00:05:52,396
+So when a letter falls out of a
+folder, ask what kind of law it is.
+
+111
+00:05:52,396 --> 00:05:54,716
+Work out what it does to the numbers.
+
+112
+00:05:54,716 --> 00:05:57,276
+Tell the people above whoever did it.
+
+113
+00:05:57,276 --> 00:06:00,156
+Outside the company, it's usually no one.
+
+114
+00:06:00,156 --> 00:06:03,234
+But for a public company,
+the clock can start.
+
+115
+00:06:03,934 --> 00:06:05,737
+Here's one from the book.
+
+116
+00:06:05,737 --> 00:06:07,617
+The auditor of Kodiak Corp.
+
+117
+00:06:07,617 --> 00:06:12,777
+has four laws to think about, and
+only one of them has a direct effect.
+
+118
+00:06:12,777 --> 00:06:16,057
+So ask the same question about each one.
+
+119
+00:06:16,057 --> 00:06:18,617
+Does it tell you how much to record?
+
+120
+00:06:18,857 --> 00:06:21,322
+Stop the video here, and work it out.
+
+121
+00:06:30,022 --> 00:06:33,862
+Only one of these tells
+Kodiak how much to record.
+
+122
+00:06:33,862 --> 00:06:35,582
+The tax law does.
+
+123
+00:06:35,582 --> 00:06:39,822
+It's how you work out income tax
+expense, and what the company owes.
+
+124
+00:06:39,822 --> 00:06:42,622
+So you test it like any other number.
+
+125
+00:06:42,622 --> 00:06:45,809
+The other three tell Kodiak how to behave.
+
+126
+00:06:45,809 --> 00:06:48,689
+The safety rules are
+about running a factory.
+
+127
+00:06:48,689 --> 00:06:52,449
+The privacy rules are about looking
+after people's information.
+
+128
+00:06:52,449 --> 00:06:56,422
+And the FCPA says that you
+can't bribe a foreign official.
+
+129
+00:06:56,422 --> 00:06:59,702
+Breaking any of them could cost a fortune.
+
+130
+00:06:59,702 --> 00:07:02,092
+That still doesn't make them direct.
+
+131
+00:07:02,792 --> 00:07:05,592
+So you don't have to be a police officer.
+
+132
+00:07:05,592 --> 00:07:07,912
+You just can't put the letter back.
+
+133
+00:07:07,912 --> 00:07:12,959
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+134
+00:07:12,959 --> 00:07:16,152
+and a simulation on laws and regulations.
+
+135
+00:07:16,152 --> 00:07:17,832
+That's the end of this unit.
+
+136
+00:07:17,832 --> 00:07:22,039
+Next, we'll look at the thing that's
+supposed to stop all of this,
+
+137
+00:07:22,039 --> 00:07:23,912
+which is internal control.
+
+138
+00:07:23,912 --> 00:07:26,792
+We'll take it apart in one small company.
+
+139
+00:07:26,792 --> 00:07:27,837
+See you there.

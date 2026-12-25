@@ -1,0 +1,690 @@
+1
+00:00:00,600 --> 00:00:03,431
+Cub Entertainment runs a small theater.
+
+2
+00:00:03,431 --> 00:00:07,231
+Its owners and its bank get
+one set of statements a year.
+
+3
+00:00:07,231 --> 00:00:08,511
+Here's the draft.
+
+4
+00:00:08,511 --> 00:00:09,911
+The revenue is right.
+
+5
+00:00:09,911 --> 00:00:11,511
+The expenses are right.
+
+6
+00:00:11,511 --> 00:00:13,231
+The total is right.
+
+7
+00:00:13,231 --> 00:00:17,391
+Then the accountant picks up a
+pen, and crosses out the title.
+
+8
+00:00:17,391 --> 00:00:18,911
+Income Statement.
+
+9
+00:00:19,071 --> 00:00:20,511
+What's wrong with that?
+
+10
+00:00:20,671 --> 00:00:24,507
+In this video, we'll look at
+statements that don't follow GAAP:
+
+11
+00:00:24,507 --> 00:00:27,444
+how they're put together,
+what they have to say,
+
+12
+00:00:27,444 --> 00:00:29,641
+and what they can't be called.
+
+13
+00:00:30,341 --> 00:00:32,741
+Not every business needs GAAP.
+
+14
+00:00:32,741 --> 00:00:36,101
+A small one, with one
+bank and a few owners,
+
+15
+00:00:36,101 --> 00:00:39,621
+may find that full GAAP
+costs more than it's worth.
+
+16
+00:00:39,621 --> 00:00:44,341
+So it can use something simpler,
+called a special purpose framework.
+
+17
+00:00:44,501 --> 00:00:47,301
+Most of the time, that means one of three.
+
+18
+00:00:47,301 --> 00:00:50,581
+The cash basis, the modified cash basis,
+
+19
+00:00:50,581 --> 00:00:53,941
+or the basis that it
+uses on its tax return.
+
+20
+00:00:53,941 --> 00:00:57,221
+A regulator or a contract
+can set one as well.
+
+21
+00:00:57,381 --> 00:01:00,461
+You may also see an older
+name for most of these,
+
+22
+00:01:00,461 --> 00:01:03,381
+other comprehensive bases of accounting.
+
+23
+00:01:03,621 --> 00:01:05,781
+So how different are they?
+
+24
+00:01:05,781 --> 00:01:08,229
+It depends on what the company bought.
+
+25
+00:01:08,929 --> 00:01:12,770
+On January 1, Cub paid $50,000 for a sound
+
+26
+00:01:12,770 --> 00:01:16,294
+system that it will use for five years.
+
+27
+00:01:16,294 --> 00:01:20,574
+On the pure cash basis, an
+expense is cash that you pay.
+
+28
+00:01:20,574 --> 00:01:23,887
+So the whole $50,000 lands in Year 1,
+
+29
+00:01:23,887 --> 00:01:27,454
+and then there's nothing for four years.
+
+30
+00:01:27,454 --> 00:01:32,174
+That makes the first year look
+terrible, and the rest look too good.
+
+31
+00:01:32,174 --> 00:01:35,614
+The modified cash basis
+fixes the worst of this.
+
+32
+00:01:35,614 --> 00:01:39,614
+It starts from cash, but it puts
+the sound system on the books and
+
+33
+00:01:39,614 --> 00:01:43,094
+depreciates it, $10,000 a year.
+
+34
+00:01:43,094 --> 00:01:45,801
+Now each year carries its share.
+
+35
+00:01:45,801 --> 00:01:47,534
+What else can you modify?
+
+36
+00:01:47,534 --> 00:01:49,534
+You can't just pick what you like.
+
+37
+00:01:49,534 --> 00:01:51,971
+Each change needs substantial support,
+
+38
+00:01:51,971 --> 00:01:56,294
+which generally means that it's
+what GAAP would do with that item.
+
+39
+00:01:56,294 --> 00:01:58,494
+So you can depreciate equipment.
+
+40
+00:01:58,494 --> 00:02:02,467
+You can record a loan as a
+liability, instead of as a receipt.
+
+41
+00:02:02,467 --> 00:02:05,401
+You can carry inventory until it's sold.
+
+42
+00:02:05,401 --> 00:02:08,254
+But GAAP doesn't capitalize
+office salaries,
+
+43
+00:02:08,254 --> 00:02:10,654
+or write equipment up to an appraisal,
+
+44
+00:02:10,654 --> 00:02:13,294
+or book revenue when an order comes in.
+
+45
+00:02:13,294 --> 00:02:15,401
+So you can't do that here.
+
+46
+00:02:15,401 --> 00:02:19,236
+And whatever you choose, do
+it the same way every year.
+
+47
+00:02:19,936 --> 00:02:23,763
+Here's Cub's whole first
+year, on each basis.
+
+48
+00:02:23,763 --> 00:02:31,123
+It collected $180,000, and paid
+$120,000 for wages and rent.
+
+49
+00:02:31,123 --> 00:02:33,283
+Those are the same in both columns.
+
+50
+00:02:33,283 --> 00:02:36,243
+It also borrowed $30,000.
+
+51
+00:02:36,243 --> 00:02:40,483
+On the cash basis, that's a
+receipt, like any other cash.
+
+52
+00:02:40,483 --> 00:02:44,083
+On the modified basis,
+it isn't income at all.
+
+53
+00:02:44,083 --> 00:02:48,083
+The sound system is a $50,000
+payment in one column,
+
+54
+00:02:48,083 --> 00:02:51,603
+and $10,000 of depreciation in the other.
+
+55
+00:02:51,603 --> 00:02:57,763
+So the cash basis says $40,000, and
+the modified basis says $50,000.
+
+56
+00:02:57,923 --> 00:03:01,523
+And what came out of income
+went onto the other statement.
+
+57
+00:03:01,683 --> 00:03:06,643
+Cub began with $20,000 of
+cash, and it ended with 60.
+
+58
+00:03:06,643 --> 00:03:11,363
+The sound system is there,
+so assets are $100,000.
+
+59
+00:03:11,363 --> 00:03:12,723
+The loan is there.
+
+60
+00:03:12,723 --> 00:03:18,403
+And equity is the $20,000 that
+it began with, plus the $50,000.
+
+61
+00:03:18,403 --> 00:03:19,923
+It balances.
+
+62
+00:03:19,923 --> 00:03:21,603
+Notice what's missing.
+
+63
+00:03:21,603 --> 00:03:24,756
+There are no receivables,
+and no wages payable,
+
+64
+00:03:24,756 --> 00:03:27,653
+because Cub didn't choose to add them.
+
+65
+00:03:28,353 --> 00:03:31,553
+So why did the accountant
+cross out the title?
+
+66
+00:03:31,553 --> 00:03:37,153
+A reader who sees balance sheet, or
+income statement, will assume GAAP.
+
+67
+00:03:37,153 --> 00:03:39,153
+These numbers aren't GAAP.
+
+68
+00:03:39,153 --> 00:03:41,473
+So the title has to warn them.
+
+69
+00:03:41,633 --> 00:03:44,753
+For the cash basis, instead
+of a balance sheet,
+
+70
+00:03:44,753 --> 00:03:47,621
+you have a statement of
+assets and liabilities
+
+71
+00:03:47,621 --> 00:03:49,793
+arising from cash transactions.
+
+72
+00:03:49,793 --> 00:03:54,732
+For the modified cash basis, it's a
+statement of assets, liabilities,
+
+73
+00:03:54,732 --> 00:03:58,113
+and equity, and the basis
+goes right in the title.
+
+74
+00:03:58,113 --> 00:04:00,913
+The tax basis works the same way.
+
+75
+00:04:00,913 --> 00:04:02,193
+Now the other one.
+
+76
+00:04:02,193 --> 00:04:04,353
+Cross out income statement.
+
+77
+00:04:04,353 --> 00:04:08,913
+On the cash basis, it's a statement
+of cash receipts and disbursements.
+
+78
+00:04:08,913 --> 00:04:13,587
+On the modified cash basis, it's a
+statement of revenues and expenses,
+
+79
+00:04:13,587 --> 00:04:15,473
+with the basis named again.
+
+80
+00:04:15,473 --> 00:04:17,473
+That's the title that Cub needs.
+
+81
+00:04:17,473 --> 00:04:20,033
+And on the tax basis, the same.
+
+82
+00:04:20,033 --> 00:04:22,673
+You don't have to learn
+these word for word.
+
+83
+00:04:22,673 --> 00:04:25,510
+Look for the title that names the basis,
+
+84
+00:04:25,510 --> 00:04:29,073
+or that says cash receipts
+or cash transactions.
+
+85
+00:04:29,073 --> 00:04:31,633
+Just don't pick a statement of cash flows.
+
+86
+00:04:31,633 --> 00:04:33,140
+That's a GAAP title too.
+
+87
+00:04:33,840 --> 00:04:35,271
+What else has to be in there?
+
+88
+00:04:35,271 --> 00:04:37,911
+You need both of those statements.
+
+89
+00:04:37,911 --> 00:04:40,501
+You need to explain the changes in equity,
+
+90
+00:04:40,501 --> 00:04:43,271
+in a statement of its own or in the notes.
+
+91
+00:04:43,271 --> 00:04:47,751
+You need a note that describes the
+basis, and how it differs from GAAP.
+
+92
+00:04:47,751 --> 00:04:52,261
+And if an item is like one in
+GAAP, such as a loan or equipment,
+
+93
+00:04:52,261 --> 00:04:55,031
+give the same kind of disclosure.
+
+94
+00:04:55,031 --> 00:04:56,771
+Now for what you don't need,
+
+95
+00:04:56,771 --> 00:04:59,831
+because that's where the
+wrong answers come from.
+
+96
+00:04:59,831 --> 00:05:02,631
+You don't need a statement of cash flows.
+
+97
+00:05:02,631 --> 00:05:04,914
+And you don't need to work out the dollar
+
+98
+00:05:04,914 --> 00:05:07,351
+effect of each difference from GAAP.
+
+99
+00:05:07,351 --> 00:05:09,666
+Describe it, but don't measure it.
+
+100
+00:05:10,366 --> 00:05:13,530
+The last one is the income tax basis.
+
+101
+00:05:13,530 --> 00:05:15,130
+The rule is simple.
+
+102
+00:05:15,130 --> 00:05:18,570
+Use the same methods that
+you use on the tax return.
+
+103
+00:05:18,570 --> 00:05:20,410
+So what changes?
+
+104
+00:05:20,410 --> 00:05:25,450
+Depreciation uses tax methods
+and lives, not the useful life.
+
+105
+00:05:25,450 --> 00:05:28,170
+Credit losses count when
+you write off an account.
+
+106
+00:05:28,170 --> 00:05:30,010
+There's no allowance.
+
+107
+00:05:30,010 --> 00:05:33,210
+Warranties and lawsuits
+count when you pay them.
+
+108
+00:05:33,210 --> 00:05:37,450
+Rent that you receive in advance
+is revenue when the cash comes in.
+
+109
+00:05:37,450 --> 00:05:39,551
+And there are no deferred taxes,
+
+110
+00:05:39,551 --> 00:05:43,050
+because the books and the
+return already agree.
+
+111
+00:05:43,050 --> 00:05:47,770
+Say that Cub's pretax income
+under GAAP is $90,000.
+
+112
+00:05:47,770 --> 00:05:52,810
+Tax depreciation is $15,000
+higher, so take that off.
+
+113
+00:05:52,810 --> 00:05:58,581
+GAAP has $6,000 of credit losses,
+but Cub only wrote off $2,000,
+
+114
+00:05:58,581 --> 00:06:00,330
+so add back four.
+
+115
+00:06:00,330 --> 00:06:02,890
+That's $79,000.
+
+116
+00:06:02,890 --> 00:06:04,810
+Now, here's the trap.
+
+117
+00:06:04,810 --> 00:06:09,589
+That $90,000 includes $1,000
+of interest on city bonds,
+
+118
+00:06:09,589 --> 00:06:11,690
+and it's not taxed.
+
+119
+00:06:11,690 --> 00:06:13,530
+So do you take it out?
+
+120
+00:06:13,690 --> 00:06:14,570
+No.
+
+121
+00:06:14,570 --> 00:06:17,690
+The statements still show
+everything that happened,
+
+122
+00:06:17,690 --> 00:06:19,410
+even if it never gets taxed.
+
+123
+00:06:19,410 --> 00:06:22,324
+The same goes for a fine
+that isn't deductible.
+
+124
+00:06:23,024 --> 00:06:24,452
+Here's all of it.
+
+125
+00:06:24,452 --> 00:06:27,572
+The cash basis is receipts and payments.
+
+126
+00:06:27,572 --> 00:06:31,892
+The modified cash basis adds
+changes that GAAP would support.
+
+127
+00:06:31,892 --> 00:06:35,732
+The income tax basis uses
+the methods on the return.
+
+128
+00:06:35,732 --> 00:06:38,132
+None of them can use GAAP's titles.
+
+129
+00:06:38,132 --> 00:06:39,945
+And the notes describe the basis,
+
+130
+00:06:39,945 --> 00:06:42,639
+without putting dollars
+on the differences.
+
+131
+00:06:43,339 --> 00:06:45,579
+Now you try one from the book.
+
+132
+00:06:45,579 --> 00:06:48,947
+Kodiak Partners uses the
+modified cash basis,
+
+133
+00:06:48,947 --> 00:06:53,419
+and you need the one thing that
+its statements must include.
+
+134
+00:06:53,419 --> 00:06:56,007
+Stop the video here, and work it out.
+
+135
+00:07:04,707 --> 00:07:06,682
+Take them one at a time.
+
+136
+00:07:06,682 --> 00:07:08,682
+A statement of cash flows?
+
+137
+00:07:08,682 --> 00:07:09,482
+No.
+
+138
+00:07:09,482 --> 00:07:13,082
+That's a GAAP requirement,
+and it doesn't carry over.
+
+139
+00:07:13,082 --> 00:07:15,082
+Titles that match GAAP's?
+
+140
+00:07:15,082 --> 00:07:16,442
+That's backward.
+
+141
+00:07:16,442 --> 00:07:19,962
+The titles are what keep a reader
+from thinking this is GAAP.
+
+142
+00:07:20,442 --> 00:07:24,762
+Now there are two notes left,
+and they look almost the same.
+
+143
+00:07:24,762 --> 00:07:27,482
+One quantifies the effect
+of each difference.
+
+144
+00:07:27,482 --> 00:07:30,562
+The other describes how the basis differs.
+
+145
+00:07:30,562 --> 00:07:33,242
+Kodiak has to describe the differences.
+
+146
+00:07:33,242 --> 00:07:35,402
+It doesn't have to measure them.
+
+147
+00:07:35,402 --> 00:07:37,802
+So the answer is the last one.
+
+148
+00:07:37,802 --> 00:07:39,696
+When two choices are this close,
+
+149
+00:07:39,696 --> 00:07:43,079
+the one word that's different
+is the whole question.
+
+150
+00:07:43,779 --> 00:07:45,966
+That's what goes into
+statements that aren't GAAP.
+
+151
+00:07:45,966 --> 00:07:48,888
+The full chapter is free on cpabear.com,
+
+152
+00:07:48,888 --> 00:07:53,283
+along with practice questions
+and a simulation on this topic.
+
+153
+00:07:53,283 --> 00:07:56,197
+In the next video, we'll start on ratios,
+
+154
+00:07:56,197 --> 00:07:59,319
+with a company that's
+making money and still
+
+155
+00:07:59,319 --> 00:08:01,619
+can't pay its suppliers on time.
+
+156
+00:08:01,619 --> 00:08:02,628
+See you there.

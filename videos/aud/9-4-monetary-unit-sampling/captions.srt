@@ -1,0 +1,790 @@
+1
+00:00:00,600 --> 00:00:05,785
+Grizzly Industries says that its
+customers owe it $1,000,000.
+
+2
+00:00:05,785 --> 00:00:10,425
+There are 600 of them, and you've
+got time to check about 50.
+
+3
+00:00:10,425 --> 00:00:12,345
+So which 50?
+
+4
+00:00:12,345 --> 00:00:15,185
+You could just draw names out of a hat.
+
+5
+00:00:15,185 --> 00:00:20,377
+But then the customer who owes $400
+is as likely to come up as the one
+
+6
+00:00:20,377 --> 00:00:25,332
+who owes $40,000, and that isn't
+where you want to spend your time.
+
+7
+00:00:25,332 --> 00:00:29,865
+In this video, we'll give every
+dollar a number, and pick dollars.
+
+8
+00:00:29,865 --> 00:00:32,269
+Then we'll take the mistakes we find,
+
+9
+00:00:32,269 --> 00:00:36,087
+and work out what they say
+about the whole $1,000,000.
+
+10
+00:00:36,787 --> 00:00:38,142
+Here's the idea.
+
+11
+00:00:38,142 --> 00:00:41,942
+If you draw customers, a small
+balance gets one chance,
+
+12
+00:00:41,942 --> 00:00:44,302
+and a big one gets one chance.
+
+13
+00:00:44,302 --> 00:00:48,582
+If you draw dollars, the
+small one gets 400 chances,
+
+14
+00:00:48,582 --> 00:00:51,462
+and the big one gets 40,000.
+
+15
+00:00:51,462 --> 00:00:53,902
+So you end up looking where the money is.
+
+16
+00:00:54,222 --> 00:00:55,982
+How do you draw dollars?
+
+17
+00:00:55,982 --> 00:00:59,662
+Put every dollar in one
+long line, and number them.
+
+18
+00:00:59,662 --> 00:01:05,502
+The first customer owes $4,000, so
+that's dollars 1 through 4,000.
+
+19
+00:01:05,502 --> 00:01:08,142
+The second owes $9,000.
+
+20
+00:01:08,142 --> 00:01:12,622
+Those are the next 9,000
+dollars, and they end at 13,000.
+
+21
+00:01:12,622 --> 00:01:16,742
+The third one is big, $32,000.
+
+22
+00:01:16,742 --> 00:01:20,382
+And so on, all the way
+to the millionth dollar.
+
+23
+00:01:20,382 --> 00:01:23,182
+This is called monetary unit sampling.
+
+24
+00:01:23,182 --> 00:01:26,382
+You'll also see it called
+dollar unit sampling,
+
+25
+00:01:26,382 --> 00:01:31,022
+or probability-proportional-to-size
+sampling, which is PPS for short.
+
+26
+00:01:31,022 --> 00:01:32,462
+It's all the same thing.
+
+27
+00:01:32,462 --> 00:01:35,822
+And when you pick a dollar,
+you don't test one dollar.
+
+28
+00:01:35,822 --> 00:01:38,361
+You test the whole balance that it's in.
+
+29
+00:01:39,061 --> 00:01:42,412
+Next, how far apart should the dollars be?
+
+30
+00:01:42,572 --> 00:01:44,990
+That starts with tolerable misstatement,
+
+31
+00:01:44,990 --> 00:01:47,348
+how much could be wrong in this account
+
+32
+00:01:47,348 --> 00:01:49,692
+before we'd have a problem with it.
+
+33
+00:01:49,692 --> 00:01:52,492
+For us, it's $60,000.
+
+34
+00:01:52,492 --> 00:01:55,292
+Divide that by a reliability factor.
+
+35
+00:01:55,292 --> 00:01:59,292
+It comes from a table, and it
+depends on how sure you want to be.
+
+36
+00:01:59,292 --> 00:02:04,892
+For 95% confidence, when you don't
+expect any misstatements, it's 3.00.
+
+37
+00:02:04,892 --> 00:02:09,212
+$60,000 divided by 3 is $20,000.
+
+38
+00:02:09,212 --> 00:02:14,572
+That's the sampling interval, so we
+pick one dollar out of every 20,000.
+
+39
+00:02:14,572 --> 00:02:17,372
+There's $1,000,000 in receivables.
+
+40
+00:02:17,372 --> 00:02:20,972
+Divide by the interval, and
+we have a sample of 50.
+
+41
+00:02:20,972 --> 00:02:23,932
+What if we could only
+tolerate half as much?
+
+42
+00:02:23,932 --> 00:02:26,279
+Then the interval would be half as wide,
+
+43
+00:02:26,279 --> 00:02:28,740
+and we'd need to test twice as many.
+
+44
+00:02:29,440 --> 00:02:30,948
+Now we pick.
+
+45
+00:02:30,948 --> 00:02:35,348
+You need a random place to start,
+somewhere in the first 20,000.
+
+46
+00:02:35,348 --> 00:02:37,908
+Let's say it's 7,000.
+
+47
+00:02:37,908 --> 00:02:43,508
+Dollar number 7,000 belongs to
+customer 2, so customer 2 is in.
+
+48
+00:02:43,668 --> 00:02:46,988
+Then we go up by 20,000 each time.
+
+49
+00:02:46,988 --> 00:02:50,188
+27,000 lands on customer 3.
+
+50
+00:02:50,188 --> 00:02:52,908
+47,000 is customer 4.
+
+51
+00:02:52,908 --> 00:02:56,468
+And 67,000 is customer 6.
+
+52
+00:02:56,468 --> 00:02:58,148
+Look at customer 3.
+
+53
+00:02:58,148 --> 00:03:02,072
+It owes $32,000, and that's
+more than the interval,
+
+54
+00:03:02,072 --> 00:03:04,868
+so we couldn't have stepped over it.
+
+55
+00:03:04,868 --> 00:03:09,108
+A balance that big always gets
+picked, wherever you start.
+
+56
+00:03:09,108 --> 00:03:11,428
+The others need some luck.
+
+57
+00:03:11,428 --> 00:03:13,445
+Customers 1 and 5 didn't get picked,
+
+58
+00:03:13,445 --> 00:03:16,189
+because none of our
+dollars landed on them.
+
+59
+00:03:16,889 --> 00:03:21,849
+So we send out our 50 confirmations,
+we look at the invoices,
+
+60
+00:03:21,849 --> 00:03:24,609
+and 47 of the balances are fine.
+
+61
+00:03:24,609 --> 00:03:26,409
+Three are too high.
+
+62
+00:03:26,409 --> 00:03:33,529
+Customer 3 really owes $31,000,
+so that one's off by $1,000.
+
+63
+00:03:33,529 --> 00:03:38,809
+Customer 4 owes $9,000,
+and that's another $1,000.
+
+64
+00:03:38,969 --> 00:03:44,355
+And farther down the list, customer
+38 is on the books for $800,
+
+65
+00:03:44,355 --> 00:03:46,329
+and only owes $400.
+
+66
+00:03:46,489 --> 00:03:49,689
+Altogether, that's $2,400.
+
+67
+00:03:49,689 --> 00:03:53,289
+Out of $1,000,000, that
+sounds like nothing.
+
+68
+00:03:53,529 --> 00:03:57,796
+But what about the 550 customers
+that we didn't look at?
+
+69
+00:03:58,496 --> 00:04:02,896
+So we project each mistake, and
+there are two ways to do it.
+
+70
+00:04:02,896 --> 00:04:05,936
+Customer 3 is bigger than the interval.
+
+71
+00:04:05,936 --> 00:04:08,148
+Every balance that size gets tested,
+
+72
+00:04:08,148 --> 00:04:11,856
+so there's nobody out there
+that it's standing in for.
+
+73
+00:04:11,856 --> 00:04:15,856
+We found $1,000, and we use $1,000.
+
+74
+00:04:16,096 --> 00:04:18,256
+Customer 4 is different.
+
+75
+00:04:18,256 --> 00:04:21,821
+It's smaller than the interval,
+so when we picked it,
+
+76
+00:04:21,821 --> 00:04:25,416
+it stood in for a whole
+stretch of 20,000 dollars.
+
+77
+00:04:25,416 --> 00:04:30,976
+And it was off by $1,000
+out of $10,000, or 10%.
+
+78
+00:04:30,976 --> 00:04:34,896
+So we figure that 10% of
+the whole stretch is wrong.
+
+79
+00:04:34,896 --> 00:04:37,096
+That's $2,000.
+
+80
+00:04:37,096 --> 00:04:39,696
+That percentage is called the tainting.
+
+81
+00:04:39,696 --> 00:04:44,411
+It's the same $1,000 mistake,
+and it counts for twice as much.
+
+82
+00:04:45,111 --> 00:04:46,217
+Let's put them together.
+
+83
+00:04:46,217 --> 00:04:52,537
+$1,000 for customer 3, and
+$2,000 for customer 4.
+
+84
+00:04:52,537 --> 00:04:54,857
+Now try customer 38.
+
+85
+00:04:54,857 --> 00:04:59,977
+The books said $800, and
+it should've been $400.
+
+86
+00:04:59,977 --> 00:05:01,342
+What do we project?
+
+87
+00:05:02,442 --> 00:05:04,362
+Half of it was wrong.
+
+88
+00:05:04,362 --> 00:05:10,922
+So we take half of the interval, and
+that's $10,000, from a $400 mistake.
+
+89
+00:05:10,922 --> 00:05:13,562
+The size of the mistake
+isn't what matters.
+
+90
+00:05:13,562 --> 00:05:16,042
+It's how wrong the balance was.
+
+91
+00:05:16,042 --> 00:05:19,322
+So the total is $13,000.
+
+92
+00:05:19,322 --> 00:05:22,638
+That's our best guess of what's
+wrong in the whole account.
+
+93
+00:05:23,338 --> 00:05:28,775
+But a best guess comes from a
+sample, and a sample can be unlucky.
+
+94
+00:05:28,775 --> 00:05:31,175
+So we add an allowance for that.
+
+95
+00:05:31,175 --> 00:05:33,895
+We start with the $13,000.
+
+96
+00:05:33,895 --> 00:05:36,415
+Then we add basic precision.
+
+97
+00:05:36,415 --> 00:05:39,735
+That's the reliability
+factor times the interval,
+
+98
+00:05:39,735 --> 00:05:43,855
+3 times $20,000, so $60,000.
+
+99
+00:05:43,855 --> 00:05:47,975
+You'd add that even if you
+hadn't found a single mistake.
+
+100
+00:05:47,975 --> 00:05:49,793
+Then there's a little more,
+
+101
+00:05:49,793 --> 00:05:53,575
+because each mistake that we
+did find makes us less sure.
+
+102
+00:05:53,575 --> 00:05:56,295
+It's called the incremental allowance.
+
+103
+00:05:56,295 --> 00:06:00,690
+Leave out customer 3, since we tested
+all of it, and take the other two,
+
+104
+00:06:00,690 --> 00:06:02,295
+with the bigger one first.
+
+105
+00:06:02,295 --> 00:06:05,095
+The multipliers come from the same table.
+
+106
+00:06:05,095 --> 00:06:10,135
+Each one is how much the factor goes
+up for one more mistake, minus one.
+
+107
+00:06:10,135 --> 00:06:12,935
+So we add $8,600.
+
+108
+00:06:12,935 --> 00:06:16,855
+All together, it's $81,600.
+
+109
+00:06:16,855 --> 00:06:19,033
+That's the upper misstatement limit.
+
+110
+00:06:19,733 --> 00:06:21,328
+Now we decide.
+
+111
+00:06:21,328 --> 00:06:24,848
+The limit is $81,600.
+
+112
+00:06:24,848 --> 00:06:27,808
+We can tolerate $60,000.
+
+113
+00:06:27,808 --> 00:06:29,448
+So it's over.
+
+114
+00:06:29,448 --> 00:06:34,591
+We only found $2,400, and
+we projected $13,000,
+
+115
+00:06:34,591 --> 00:06:38,568
+and both of those are under $60,000.
+
+116
+00:06:38,568 --> 00:06:41,195
+But it's the limit that you compare.
+
+117
+00:06:41,195 --> 00:06:43,808
+What if we hadn't found any mistakes?
+
+118
+00:06:43,808 --> 00:06:48,756
+Then the limit would be just the
+basic precision, exactly $60,000,
+
+119
+00:06:48,756 --> 00:06:51,568
+and we could've accepted the balance.
+
+120
+00:06:51,568 --> 00:06:55,848
+We planned for no mistakes, so
+there wasn't any room for them.
+
+121
+00:06:55,848 --> 00:06:57,648
+But we found three.
+
+122
+00:06:57,648 --> 00:07:03,408
+So at 95% confidence, we can't say
+that receivables are fairly stated.
+
+123
+00:07:03,408 --> 00:07:04,928
+What happens now?
+
+124
+00:07:04,928 --> 00:07:08,075
+Grizzly can look into it,
+and correct the balance.
+
+125
+00:07:08,075 --> 00:07:09,688
+We can test more.
+
+126
+00:07:09,688 --> 00:07:12,004
+Or we can propose an adjustment.
+
+127
+00:07:12,704 --> 00:07:14,704
+There's one more thing to know.
+
+128
+00:07:14,864 --> 00:07:18,144
+We gave a number to every
+dollar on the books.
+
+129
+00:07:18,144 --> 00:07:22,493
+So this works well when you're worried
+that something on the books isn't
+
+130
+00:07:22,493 --> 00:07:24,224
+real, or is too high.
+
+131
+00:07:24,224 --> 00:07:27,184
+And it always gets the biggest balances.
+
+132
+00:07:27,344 --> 00:07:30,144
+But what if a balance is too low?
+
+133
+00:07:30,144 --> 00:07:34,304
+It doesn't have many dollars,
+so it probably won't be picked.
+
+134
+00:07:34,304 --> 00:07:38,464
+And if somebody left out a bill,
+there aren't any dollars to pick.
+
+135
+00:07:38,464 --> 00:07:41,786
+So if you're testing accounts
+payable for completeness,
+
+136
+00:07:41,786 --> 00:07:43,550
+this is the wrong tool.
+
+137
+00:07:44,250 --> 00:07:48,158
+Tolerable misstatement, divided
+by the reliability factor,
+
+138
+00:07:48,158 --> 00:07:50,001
+gives you the interval.
+
+139
+00:07:50,001 --> 00:07:52,635
+Start at a random dollar in the first one,
+
+140
+00:07:52,635 --> 00:07:55,121
+and go up by the interval each time.
+
+141
+00:07:55,121 --> 00:07:58,161
+Test the whole balance behind each dollar.
+
+142
+00:07:58,161 --> 00:07:59,921
+Project the mistakes.
+
+143
+00:07:59,921 --> 00:08:04,241
+If the balance is at least as big as
+the interval, use what you found.
+
+144
+00:08:04,241 --> 00:08:07,041
+If it's smaller, use the percentage.
+
+145
+00:08:07,041 --> 00:08:09,321
+Add the allowance to get the upper limit,
+
+146
+00:08:09,321 --> 00:08:11,867
+and compare that with
+what you can tolerate.
+
+147
+00:08:12,567 --> 00:08:13,955
+Here's one from the book.
+
+148
+00:08:13,955 --> 00:08:17,667
+It has four tests, and
+it uses the longer name,
+
+149
+00:08:17,667 --> 00:08:21,195
+probability-proportional-to-size sampling.
+
+150
+00:08:21,195 --> 00:08:24,955
+It wants the test where
+this method fits the least.
+
+151
+00:08:24,955 --> 00:08:28,507
+So for each one, ask what the
+auditor is worried about,
+
+152
+00:08:28,507 --> 00:08:31,515
+and whether there's a
+dollar there to pick.
+
+153
+00:08:31,515 --> 00:08:34,099
+Stop the video here, and work it out.
+
+154
+00:08:42,799 --> 00:08:44,841
+What does this method need?
+
+155
+00:08:44,841 --> 00:08:46,921
+A dollar that it can pick.
+
+156
+00:08:46,921 --> 00:08:49,401
+If it's on the books, it can come up.
+
+157
+00:08:49,401 --> 00:08:52,121
+If somebody left it out, it can't.
+
+158
+00:08:52,121 --> 00:08:55,881
+So look for the test that's
+worried about something missing.
+
+159
+00:08:55,881 --> 00:08:58,601
+That's the completeness
+of accounts payable.
+
+160
+00:08:58,761 --> 00:09:01,844
+A bill that was never
+recorded has no dollars,
+
+161
+00:09:01,844 --> 00:09:06,361
+and one that was recorded for too
+little probably won't come up.
+
+162
+00:09:06,361 --> 00:09:09,881
+The existence of receivables
+is just the opposite.
+
+163
+00:09:09,881 --> 00:09:13,695
+There, you're worried that
+something on the books isn't real,
+
+164
+00:09:13,695 --> 00:09:16,761
+and every one of those
+dollars has a chance.
+
+165
+00:09:16,761 --> 00:09:19,881
+What if you expect only a few mistakes?
+
+166
+00:09:19,881 --> 00:09:22,201
+That's when this method works best.
+
+167
+00:09:22,201 --> 00:09:26,134
+Every mistake adds to the
+allowance, so with a lot of them,
+
+168
+00:09:26,134 --> 00:09:27,721
+the limit goes up fast.
+
+169
+00:09:27,721 --> 00:09:30,877
+And when a few large items
+make up most of the balance,
+
+170
+00:09:30,877 --> 00:09:33,475
+they get picked without any extra work.
+
+171
+00:09:34,175 --> 00:09:37,748
+So you pick the dollars,
+you project what you find,
+
+172
+00:09:37,748 --> 00:09:41,052
+and you compare the
+limit, not the mistakes.
+
+173
+00:09:41,052 --> 00:09:43,713
+The full chapter is free on cpabear.com,
+
+174
+00:09:43,713 --> 00:09:46,764
+along with practice
+questions and a simulation
+
+175
+00:09:46,764 --> 00:09:49,052
+where you do all of this yourself.
+
+176
+00:09:49,052 --> 00:09:53,083
+In the next video, we'll estimate
+a whole account from a sample,
+
+177
+00:09:53,083 --> 00:09:54,812
+in three different ways.
+
+178
+00:09:54,812 --> 00:09:55,821
+See you there.

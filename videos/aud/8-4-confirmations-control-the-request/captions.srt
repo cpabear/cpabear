@@ -1,0 +1,721 @@
+1
+00:00:00,600 --> 00:00:03,769
+Parmalat was a big Italian dairy company.
+
+2
+00:00:03,769 --> 00:00:08,569
+Its 2002 statements included an
+account that belonged to a subsidiary,
+
+3
+00:00:08,569 --> 00:00:13,209
+with about $4.9 billion
+in cash and securities.
+
+4
+00:00:13,209 --> 00:00:16,569
+It was supposed to be at
+Bank of America in New York.
+
+5
+00:00:16,569 --> 00:00:20,409
+And the subsidiary's auditors
+had a confirmation that said so.
+
+6
+00:00:20,649 --> 00:00:25,049
+Then in 2003, the SEC sued Parmalat.
+
+7
+00:00:25,049 --> 00:00:27,749
+It alleged that the account didn't exist,
+
+8
+00:00:27,749 --> 00:00:30,889
+and that the confirmation had been forged.
+
+9
+00:00:30,889 --> 00:00:33,769
+So a letter from the bank isn't enough.
+
+10
+00:00:33,769 --> 00:00:36,169
+How do you know that it's from the bank?
+
+11
+00:00:36,169 --> 00:00:40,518
+In this video, we'll follow one
+request from your desk to a bank and
+
+12
+00:00:40,518 --> 00:00:45,330
+back, and find every place where
+somebody else could get a hand on it.
+
+13
+00:00:46,030 --> 00:00:48,703
+Your client is Kodiak Partners,
+
+14
+00:00:48,703 --> 00:00:53,327
+and it says that it has
+$800,000 at Black Bear Bank.
+
+15
+00:00:53,327 --> 00:00:55,167
+You could look at the bank statement.
+
+16
+00:00:55,167 --> 00:00:57,967
+That was written by the
+bank, so it's not bad.
+
+17
+00:00:58,127 --> 00:01:02,447
+But it went to Kodiak first,
+and Kodiak gave it to you.
+
+18
+00:01:02,607 --> 00:01:04,687
+Somebody there could've changed it.
+
+19
+00:01:04,847 --> 00:01:07,327
+A confirmation skips that stop.
+
+20
+00:01:07,327 --> 00:01:11,052
+It's a written answer that comes
+from somebody outside the company,
+
+21
+00:01:11,052 --> 00:01:12,767
+directly to the auditor.
+
+22
+00:01:12,927 --> 00:01:15,887
+There are two parts to
+that, and you need both.
+
+23
+00:01:15,887 --> 00:01:20,367
+It has to come from outside, and
+it has to come straight to you.
+
+24
+00:01:20,527 --> 00:01:22,269
+If it stops at Kodiak on the way,
+
+25
+00:01:22,269 --> 00:01:24,820
+you've lost the thing that made it better.
+
+26
+00:01:25,520 --> 00:01:27,200
+So let's send one.
+
+27
+00:01:27,360 --> 00:01:32,320
+Kodiak's controller is named
+Ash, and Ash is very helpful.
+
+28
+00:01:32,480 --> 00:01:34,400
+First, you pick the balance.
+
+29
+00:01:34,400 --> 00:01:37,120
+"Oh, you can skip that one," says Ash.
+
+30
+00:01:37,120 --> 00:01:38,560
+"It's tiny."
+
+31
+00:01:38,560 --> 00:01:39,520
+No.
+
+32
+00:01:39,520 --> 00:01:41,760
+You decide what gets confirmed.
+
+33
+00:01:41,760 --> 00:01:43,440
+Then you need an address.
+
+34
+00:01:43,440 --> 00:01:44,720
+"I have it right here."
+
+35
+00:01:44,720 --> 00:01:47,440
+You can take it, but
+you check it yourself.
+
+36
+00:01:47,440 --> 00:01:48,800
+We'll come back to that.
+
+37
+00:01:48,800 --> 00:01:50,080
+Then you send it.
+
+38
+00:01:50,080 --> 00:01:52,000
+"I'm going to the post office anyway."
+
+39
+00:01:52,000 --> 00:01:53,120
+No, thank you.
+
+40
+00:01:53,120 --> 00:01:57,840
+If Ash mails it, Ash can change
+it, or never mail it at all.
+
+41
+00:01:57,840 --> 00:01:59,600
+And then the reply.
+
+42
+00:01:59,600 --> 00:02:00,960
+"It came to our office.
+
+43
+00:02:00,960 --> 00:02:01,920
+Here you go."
+
+44
+00:02:01,920 --> 00:02:03,200
+That one's no good.
+
+45
+00:02:03,200 --> 00:02:04,880
+It has to come to you.
+
+46
+00:02:04,880 --> 00:02:07,520
+Ash may be completely honest.
+
+47
+00:02:07,520 --> 00:02:10,975
+But if you can't rule out
+that somebody got in the way,
+
+48
+00:02:10,975 --> 00:02:12,880
+the reply isn't worth much.
+
+49
+00:02:12,880 --> 00:02:16,967
+So you keep control, from
+the first step to the last.
+
+50
+00:02:17,667 --> 00:02:19,814
+Here's the address that Ash gave you.
+
+51
+00:02:19,814 --> 00:02:21,094
+It looks fine.
+
+52
+00:02:21,334 --> 00:02:25,254
+So you go to the bank's website,
+and you look for yourself.
+
+53
+00:02:25,254 --> 00:02:27,494
+The bank's name is one word.
+
+54
+00:02:27,494 --> 00:02:30,134
+Ash's version has a hyphen in the middle.
+
+55
+00:02:30,294 --> 00:02:33,334
+Maybe it's an old address, or a typo.
+
+56
+00:02:33,334 --> 00:02:37,094
+Or maybe somebody at Kodiak
+set it up last week.
+
+57
+00:02:37,254 --> 00:02:40,454
+If you'd written to that one,
+who would've answered you?
+
+58
+00:02:40,694 --> 00:02:44,854
+So always check the address somewhere
+that the client doesn't control.
+
+59
+00:02:45,174 --> 00:02:48,454
+Now, is there anything
+that the client can do?
+
+60
+00:02:48,614 --> 00:02:49,574
+Yes.
+
+61
+00:02:49,574 --> 00:02:53,824
+A bank usually won't talk to you
+without its customer's permission,
+
+62
+00:02:53,824 --> 00:02:55,894
+so Kodiak signs the request.
+
+63
+00:02:55,894 --> 00:02:57,574
+It just doesn't send it.
+
+64
+00:02:57,574 --> 00:03:00,148
+And if you use an online service for this,
+
+65
+00:03:00,148 --> 00:03:04,799
+as most auditors do with banks, you
+check that service's controls, too.
+
+66
+00:03:05,499 --> 00:03:07,519
+Now, the letter itself.
+
+67
+00:03:07,679 --> 00:03:10,399
+Say that you're writing
+to Kodiak's customers.
+
+68
+00:03:10,399 --> 00:03:12,479
+You have three ways to ask.
+
+69
+00:03:12,479 --> 00:03:15,999
+You can leave the amount blank,
+and let the customer fill it in.
+
+70
+00:03:16,159 --> 00:03:20,319
+You can write in what Kodiak's
+books say, and ask if they agree.
+
+71
+00:03:20,559 --> 00:03:23,279
+Both of those are positive confirmations.
+
+72
+00:03:23,279 --> 00:03:25,279
+You want an answer either way.
+
+73
+00:03:25,519 --> 00:03:29,839
+Or you can say, write back
+only if this is wrong.
+
+74
+00:03:29,839 --> 00:03:31,919
+That's a negative confirmation.
+
+75
+00:03:32,319 --> 00:03:33,759
+Which one's best?
+
+76
+00:03:33,759 --> 00:03:35,119
+The blank one.
+
+77
+00:03:35,119 --> 00:03:37,519
+The customer has to go and look.
+
+78
+00:03:37,519 --> 00:03:41,199
+With the filled-in one, a busy
+person might just sign it.
+
+79
+00:03:41,199 --> 00:03:45,679
+But a blank one is more work,
+so fewer people send it back.
+
+80
+00:03:45,679 --> 00:03:48,799
+And look at what happens
+when nobody answers.
+
+81
+00:03:48,799 --> 00:03:51,279
+With a positive one, you follow up.
+
+82
+00:03:51,279 --> 00:03:54,399
+With a negative one,
+you treat it as a yes.
+
+83
+00:03:54,399 --> 00:03:57,119
+But did the customer check it and agree?
+
+84
+00:03:57,119 --> 00:03:58,879
+Or did it go in the trash?
+
+85
+00:03:58,879 --> 00:04:00,085
+You can't tell.
+
+86
+00:04:00,785 --> 00:04:03,743
+So when can you use negative ones?
+
+87
+00:04:03,743 --> 00:04:08,383
+They're cheap, and with thousands
+of tiny balances, they make sense.
+
+88
+00:04:08,543 --> 00:04:10,763
+For a company that isn't public,
+
+89
+00:04:10,763 --> 00:04:13,723
+they can be your only
+test of the balances,
+
+90
+00:04:13,723 --> 00:04:16,223
+but only if four things are true.
+
+91
+00:04:16,223 --> 00:04:19,983
+The risk is low, and you've
+tested the controls.
+
+92
+00:04:19,983 --> 00:04:23,183
+There are a lot of small
+balances that look alike.
+
+93
+00:04:23,183 --> 00:04:25,503
+You don't expect many mistakes.
+
+94
+00:04:25,503 --> 00:04:29,423
+And you don't know of any reason
+that people would ignore them.
+
+95
+00:04:29,423 --> 00:04:31,183
+It takes all four.
+
+96
+00:04:31,343 --> 00:04:34,406
+For a public company,
+the PCAOB doesn't let
+
+97
+00:04:34,406 --> 00:04:37,103
+negative ones stand alone at all.
+
+98
+00:04:37,103 --> 00:04:39,248
+You have to do something else, too.
+
+99
+00:04:39,948 --> 00:04:42,263
+Do you have to confirm at all?
+
+100
+00:04:42,263 --> 00:04:44,103
+It depends on the client.
+
+101
+00:04:44,103 --> 00:04:45,863
+Start with receivables.
+
+102
+00:04:45,863 --> 00:04:49,157
+For a company that isn't
+public, the answer's yes,
+
+103
+00:04:49,157 --> 00:04:51,303
+unless you have a reason not to.
+
+104
+00:04:51,303 --> 00:04:53,223
+I'll show you those in a second.
+
+105
+00:04:53,223 --> 00:04:58,343
+For a public company, you confirm,
+or you use direct access.
+
+106
+00:04:58,343 --> 00:05:00,718
+That means that you, not the client,
+
+107
+00:05:00,718 --> 00:05:04,263
+go into the bank's or the
+customer's records and look.
+
+108
+00:05:04,263 --> 00:05:09,143
+And if neither one is possible for
+the receivables, you do other tests.
+
+109
+00:05:09,143 --> 00:05:10,263
+Now cash.
+
+110
+00:05:10,263 --> 00:05:12,743
+For a public company, it's the same.
+
+111
+00:05:12,743 --> 00:05:17,543
+For the others, there's no rule yet,
+even though almost everybody does it.
+
+112
+00:05:17,543 --> 00:05:24,423
+A new standard adds one, for periods
+ending on or after December 15, 2028.
+
+113
+00:05:24,423 --> 00:05:27,143
+So when can you skip the receivables?
+
+114
+00:05:27,143 --> 00:05:28,823
+When they're immaterial.
+
+115
+00:05:28,823 --> 00:05:33,063
+When it wouldn't work, because you
+know that these customers don't reply.
+
+116
+00:05:33,063 --> 00:05:37,303
+Or when the risk is low, and your
+other tests take care of it.
+
+117
+00:05:37,303 --> 00:05:39,818
+And you have to document your reason.
+
+118
+00:05:40,518 --> 00:05:41,393
+Your turn.
+
+119
+00:05:41,393 --> 00:05:45,993
+Here are four things that happened
+with Kodiak's confirmations.
+
+120
+00:05:45,993 --> 00:05:48,313
+Kodiak signed the request.
+
+121
+00:05:48,313 --> 00:05:51,273
+Ash handed the envelope
+to the mail carrier.
+
+122
+00:05:51,273 --> 00:05:55,433
+You called the bank to check its
+address, at a number from its website.
+
+123
+00:05:55,433 --> 00:05:59,513
+And the bank emailed its answer
+to Ash, who sent it on to you.
+
+124
+00:05:59,753 --> 00:06:02,233
+Two of them would make you start over.
+
+125
+00:06:02,233 --> 00:06:03,353
+Which two?
+
+126
+00:06:03,353 --> 00:06:05,718
+Stop the video here, and work it out.
+
+127
+00:06:13,318 --> 00:06:15,267
+The signature is fine.
+
+128
+00:06:15,267 --> 00:06:17,827
+The bank needs Kodiak's permission.
+
+129
+00:06:17,827 --> 00:06:21,347
+The envelope isn't, even
+if you wrote the letter.
+
+130
+00:06:21,347 --> 00:06:25,107
+The phone call is fine, because
+you found the number on your own.
+
+131
+00:06:25,107 --> 00:06:27,267
+And the reply isn't.
+
+132
+00:06:27,267 --> 00:06:29,950
+It stopped at Kodiak on its way to you.
+
+133
+00:06:30,650 --> 00:06:32,633
+So that's the whole trip.
+
+134
+00:06:32,633 --> 00:06:34,233
+You choose the balance.
+
+135
+00:06:34,233 --> 00:06:38,153
+You check the address, in a place
+that the client can't change.
+
+136
+00:06:38,153 --> 00:06:41,833
+You send the request, in the
+form that fits the risk.
+
+137
+00:06:41,833 --> 00:06:44,313
+And the reply comes straight back to you.
+
+138
+00:06:44,313 --> 00:06:47,070
+The client gives
+permission, and that's all.
+
+139
+00:06:47,770 --> 00:06:48,932
+Here's one from the book.
+
+140
+00:06:48,932 --> 00:06:51,892
+It's about Grizzly Inc.'s receivables.
+
+141
+00:06:51,892 --> 00:06:55,168
+There's a big new customer,
+a strange address,
+
+142
+00:06:55,168 --> 00:06:58,932
+and a controller who'd like
+to save you some time.
+
+143
+00:06:58,932 --> 00:07:01,436
+Stop the video here, and work it out.
+
+144
+00:07:10,136 --> 00:07:13,999
+A big new customer, with
+a post office box in the
+
+145
+00:07:13,999 --> 00:07:16,567
+same city as Grizzly's own office.
+
+146
+00:07:16,727 --> 00:07:18,887
+Anybody could rent that box.
+
+147
+00:07:18,887 --> 00:07:22,647
+And somebody at Grizzly
+wants to mail the requests.
+
+148
+00:07:22,647 --> 00:07:26,468
+So you check the address with
+a source outside of Grizzly,
+
+149
+00:07:26,468 --> 00:07:28,167
+before anything goes out.
+
+150
+00:07:28,167 --> 00:07:30,029
+Grizzly did give permission,
+
+151
+00:07:30,029 --> 00:07:33,127
+but that doesn't tell you
+who's at the address.
+
+152
+00:07:33,127 --> 00:07:34,706
+If the controller mails it,
+
+153
+00:07:34,706 --> 00:07:37,567
+it doesn't matter that you
+wrote it and signed it.
+
+154
+00:07:37,567 --> 00:07:39,247
+You've lost control.
+
+155
+00:07:39,247 --> 00:07:42,065
+And the sales manager
+works for Grizzly, too,
+
+156
+00:07:42,065 --> 00:07:45,038
+so you'd be asking the same company twice.
+
+157
+00:07:45,738 --> 00:07:50,397
+So the next time that somebody offers
+to mail it for you, say thank you,
+
+158
+00:07:50,397 --> 00:07:52,138
+and mail it yourself.
+
+159
+00:07:52,298 --> 00:07:55,182
+The full chapter is free on cpabear.com,
+
+160
+00:07:55,182 --> 00:07:58,698
+along with practice
+questions and simulations.
+
+161
+00:07:58,698 --> 00:08:01,658
+In the next video, the replies come in.
+
+162
+00:08:01,658 --> 00:08:05,133
+Three disagree, one
+customer never answers,
+
+163
+00:08:05,133 --> 00:08:07,978
+and one letter comes back unopened.
+
+164
+00:08:07,978 --> 00:08:09,034
+See you there.

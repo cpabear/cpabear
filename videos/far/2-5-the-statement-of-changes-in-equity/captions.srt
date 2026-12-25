@@ -1,0 +1,652 @@
+1
+00:00:00,600 --> 00:00:03,074
+Grizzly Inc. makes fishing rods.
+
+2
+00:00:03,074 --> 00:00:06,434
+It started the year with
+$1,000,000 of equity,
+
+3
+00:00:06,434 --> 00:00:11,514
+and finished with $1,277,000.
+
+4
+00:00:11,514 --> 00:00:15,234
+That's $277,000 more.
+
+5
+00:00:15,234 --> 00:00:19,274
+But its net income was only $200,000.
+
+6
+00:00:19,274 --> 00:00:22,994
+So where did the other $77,000 come from?
+
+7
+00:00:23,474 --> 00:00:26,914
+Net income is just one of
+the things that move equity.
+
+8
+00:00:26,914 --> 00:00:30,855
+In this video, we'll build the
+statement that shows all of them,
+
+9
+00:00:30,855 --> 00:00:34,467
+one row at a time, and then
+use it to catch mistakes.
+
+10
+00:00:35,167 --> 00:00:38,205
+A balance sheet shows equity on one day.
+
+11
+00:00:38,205 --> 00:00:41,565
+There's one at the start of
+the year, and one at the end.
+
+12
+00:00:41,565 --> 00:00:44,765
+This statement fills in
+what happened in between.
+
+13
+00:00:44,925 --> 00:00:48,866
+If a company presents a balance
+sheet and an income statement,
+
+14
+00:00:48,866 --> 00:00:53,245
+GAAP requires it to show the changes
+in each separate part of equity,
+
+15
+00:00:53,245 --> 00:00:55,805
+and in the number of shares outstanding.
+
+16
+00:00:55,805 --> 00:00:58,925
+So retained earnings alone won't do.
+
+17
+00:00:59,085 --> 00:01:01,405
+That's why the statement is a grid.
+
+18
+00:01:01,405 --> 00:01:06,205
+Each column is a part of equity, and
+each row is something that happened.
+
+19
+00:01:06,205 --> 00:01:09,485
+The first row comes from
+last year's balance sheet.
+
+20
+00:01:09,485 --> 00:01:14,325
+Grizzly has 90,000 shares
+of common stock, at $1 par,
+
+21
+00:01:14,325 --> 00:01:16,445
+and no treasury stock yet.
+
+22
+00:01:16,445 --> 00:01:18,564
+Everything is in thousands.
+
+23
+00:01:19,264 --> 00:01:23,331
+Before the year even starts,
+there's something to fix.
+
+24
+00:01:23,331 --> 00:01:28,531
+Last year, Grizzly forgot to
+record $40,000 of depreciation.
+
+25
+00:01:28,691 --> 00:01:33,811
+It's tempting to just record it now,
+but it isn't this year's expense.
+
+26
+00:01:33,811 --> 00:01:35,246
+It belongs to last year,
+
+27
+00:01:35,246 --> 00:01:39,571
+and last year's net income is already
+sitting in retained earnings.
+
+28
+00:01:39,571 --> 00:01:43,171
+So the correction goes
+straight there, net of tax.
+
+29
+00:01:43,331 --> 00:01:47,411
+That's $30,000, after 25% for tax.
+
+30
+00:01:47,651 --> 00:01:51,971
+On the grid, it's a row of its own,
+in the retained earnings column.
+
+31
+00:01:51,971 --> 00:01:56,371
+Then you draw a line, and show
+the balances again, as restated.
+
+32
+00:01:56,531 --> 00:02:01,571
+Retained earnings really
+started the year at $370,000,
+
+33
+00:02:01,571 --> 00:02:05,319
+and total equity at $970,000.
+
+34
+00:02:06,019 --> 00:02:07,537
+Next, the income.
+
+35
+00:02:07,537 --> 00:02:12,817
+Net income of $200,000 goes in
+the retained earnings column,
+
+36
+00:02:12,817 --> 00:02:14,177
+and in the total.
+
+37
+00:02:14,337 --> 00:02:19,718
+Grizzly also had $15,000 of other
+comprehensive income, net of tax,
+
+38
+00:02:19,718 --> 00:02:21,777
+from a bond that went up.
+
+39
+00:02:21,777 --> 00:02:24,417
+That goes in the AOCI column.
+
+40
+00:02:24,417 --> 00:02:27,057
+It never goes in retained earnings.
+
+41
+00:02:27,057 --> 00:02:29,773
+If a draft has only one row for income,
+
+42
+00:02:29,773 --> 00:02:32,617
+check that OCI hasn't been left out.
+
+43
+00:02:33,317 --> 00:02:35,077
+Now the stockholders.
+
+44
+00:02:35,237 --> 00:02:41,157
+In March, Grizzly issues
+12,000 new shares at $16 each.
+
+45
+00:02:41,157 --> 00:02:45,837
+$1 of that is par, and
+the other $15 is APIC.
+
+46
+00:02:45,837 --> 00:02:52,837
+So $12,000 goes to common
+stock, and $180,000 to APIC.
+
+47
+00:02:52,837 --> 00:02:57,317
+In June, it buys back 2,000 shares at $20.
+
+48
+00:02:57,317 --> 00:03:01,477
+That's $40,000 of treasury
+stock, at what it paid.
+
+49
+00:03:01,477 --> 00:03:05,477
+On the grid, the new shares
+fill two columns in one row,
+
+50
+00:03:05,477 --> 00:03:09,477
+and add $192,000 to the total.
+
+51
+00:03:09,477 --> 00:03:13,957
+Treasury stock has a column of
+its own, and it's a negative one.
+
+52
+00:03:13,957 --> 00:03:17,237
+Equity goes down by $40,000.
+
+53
+00:03:17,237 --> 00:03:19,379
+The 2,000 shares are still issued,
+
+54
+00:03:19,379 --> 00:03:22,227
+so the common stock column doesn't move.
+
+55
+00:03:22,927 --> 00:03:27,887
+Two dividends are left, and this is
+where most of the mistakes happen.
+
+56
+00:03:28,127 --> 00:03:33,247
+In December, Grizzly declares
+a cash dividend of $60,000.
+
+57
+00:03:33,247 --> 00:03:40,687
+It pays $45,000 before year-end, and
+still owes $15,000 on December 31.
+
+58
+00:03:40,687 --> 00:03:43,367
+So how much comes out of equity?
+
+59
+00:03:43,367 --> 00:03:45,607
+All $60,000.
+
+60
+00:03:45,607 --> 00:03:49,087
+Retained earnings goes down
+when a dividend is declared.
+
+61
+00:03:49,087 --> 00:03:52,847
+The payment only settles
+what the company owes.
+
+62
+00:03:52,847 --> 00:03:54,927
+Then there's the stock dividend.
+
+63
+00:03:54,927 --> 00:03:57,922
+Grizzly has 100,000 shares outstanding,
+
+64
+00:03:57,922 --> 00:04:00,927
+and it gives its stockholders 5% more.
+
+65
+00:04:00,927 --> 00:04:02,927
+That's 5,000 shares.
+
+66
+00:04:02,927 --> 00:04:08,948
+A small stock dividend like this is
+recorded at fair value, $20 a share,
+
+67
+00:04:08,948 --> 00:04:11,087
+so it comes to $100,000.
+
+68
+00:04:11,087 --> 00:04:14,847
+It leaves retained earnings, and
+goes into common stock at par,
+
+69
+00:04:14,847 --> 00:04:16,847
+with the rest in APIC.
+
+70
+00:04:16,847 --> 00:04:19,567
+Total equity doesn't change at all.
+
+71
+00:04:19,567 --> 00:04:25,007
+So on the grid, the cash dividend is
+minus $60,000 in retained earnings,
+
+72
+00:04:25,007 --> 00:04:26,207
+and in the total.
+
+73
+00:04:26,207 --> 00:04:30,568
+The stock dividend touches three
+columns, but its total is zero.
+
+74
+00:04:31,268 --> 00:04:32,388
+Now add it up.
+
+75
+00:04:32,388 --> 00:04:36,068
+Go down each column from
+the restated balance.
+
+76
+00:04:36,068 --> 00:04:39,908
+Those are the numbers that go in the
+equity section of the balance sheet.
+
+77
+00:04:39,908 --> 00:04:41,508
+Then check the corner.
+
+78
+00:04:41,508 --> 00:04:47,828
+Add the last row across,
+and you get $1,277,000.
+
+79
+00:04:47,828 --> 00:04:51,348
+Add the total column down,
+and you should get the same.
+
+80
+00:04:51,348 --> 00:04:54,028
+If you don't, some row is wrong.
+
+81
+00:04:54,028 --> 00:04:56,908
+And here's the answer to the
+question we started with.
+
+82
+00:04:56,908 --> 00:05:00,228
+The old error took away $30,000.
+
+83
+00:05:00,228 --> 00:05:06,468
+Net income added $200,000,
+and OCI added $15,000.
+
+84
+00:05:06,468 --> 00:05:10,308
+New stock brought in $192,000.
+
+85
+00:05:10,308 --> 00:05:13,948
+Treasury stock and cash dividends
+took some of that back out.
+
+86
+00:05:13,948 --> 00:05:18,868
+And that's how you get to $1,277,000.
+
+87
+00:05:18,868 --> 00:05:21,596
+The stock dividend isn't
+even in the picture.
+
+88
+00:05:22,296 --> 00:05:27,176
+This statement touches all the others,
+so it's good at catching errors.
+
+89
+00:05:27,176 --> 00:05:30,456
+Net income has to match
+the income statement.
+
+90
+00:05:30,456 --> 00:05:34,336
+OCI has to match the statement
+of comprehensive income.
+
+91
+00:05:34,336 --> 00:05:37,776
+The ending balances have to
+match the balance sheet.
+
+92
+00:05:37,776 --> 00:05:40,078
+And cash from stock, treasury stock,
+
+93
+00:05:40,078 --> 00:05:42,852
+and dividends paid shows
+up in the financing
+
+94
+00:05:42,852 --> 00:05:45,256
+section of the cash flow statement.
+
+95
+00:05:45,256 --> 00:05:49,736
+There, the dividend is only
+the $45,000 that was paid.
+
+96
+00:05:49,736 --> 00:05:52,096
+The last piece is the shares.
+
+97
+00:05:52,096 --> 00:05:55,523
+Start with 90,000, add the 12,000 issued,
+
+98
+00:05:55,523 --> 00:05:58,056
+and take off the 2,000 bought back.
+
+99
+00:05:58,056 --> 00:06:00,981
+That's the 100,000 that
+got the stock dividend,
+
+100
+00:06:00,981 --> 00:06:03,336
+because treasury shares don't get one.
+
+101
+00:06:03,336 --> 00:06:08,403
+Add 5,000 for that, and there
+are 105,000 shares outstanding.
+
+102
+00:06:08,403 --> 00:06:12,776
+Put the treasury shares back,
+and 107,000 are issued.
+
+103
+00:06:12,776 --> 00:06:18,269
+At $1 par, that's the $107,000
+of common stock on the grid.
+
+104
+00:06:18,269 --> 00:06:19,603
+And a stock split?
+
+105
+00:06:19,603 --> 00:06:22,841
+It changes the shares,
+but no dollars at all.
+
+106
+00:06:23,541 --> 00:06:25,121
+Here it is on one screen.
+
+107
+00:06:25,121 --> 00:06:30,561
+Net income and OCI raise equity,
+in two different columns.
+
+108
+00:06:30,561 --> 00:06:34,881
+Issuing stock raises it:
+par first, then APIC.
+
+109
+00:06:34,881 --> 00:06:38,241
+Treasury stock brings it down, at cost.
+
+110
+00:06:38,241 --> 00:06:41,361
+So do cash dividends, on
+the day they're declared.
+
+111
+00:06:41,361 --> 00:06:44,721
+Stock dividends and splits
+don't change the total.
+
+112
+00:06:44,721 --> 00:06:49,151
+And an old error changes the
+opening balance, net of tax.
+
+113
+00:06:49,851 --> 00:06:50,885
+Now you try one.
+
+114
+00:06:50,885 --> 00:06:55,365
+This question is from the book,
+and there's nothing to add up.
+
+115
+00:06:55,605 --> 00:06:58,208
+Bear Co. does four things in Year 2,
+
+116
+00:06:58,208 --> 00:07:01,845
+and only one of them
+brings total equity down.
+
+117
+00:07:02,085 --> 00:07:05,765
+Picture a row on the grid for
+each one, and look at the total.
+
+118
+00:07:05,925 --> 00:07:08,299
+Stop the video here, and work it out.
+
+119
+00:07:16,999 --> 00:07:19,319
+Let's fill in a row for each one.
+
+120
+00:07:19,319 --> 00:07:23,959
+The stock dividend is 40% this
+time, but it works the same way.
+
+121
+00:07:23,959 --> 00:07:28,159
+It moves an amount out of retained
+earnings and into the stock accounts,
+
+122
+00:07:28,159 --> 00:07:30,279
+so the total is zero.
+
+123
+00:07:30,279 --> 00:07:34,039
+The split changes the number
+of shares, and nothing else.
+
+124
+00:07:34,199 --> 00:07:36,666
+The cash dividend was declared in Year 1,
+
+125
+00:07:36,666 --> 00:07:39,319
+so that's when it came out of equity.
+
+126
+00:07:39,319 --> 00:07:42,759
+Paying it in Year 2 only
+settles a liability.
+
+127
+00:07:42,999 --> 00:07:44,679
+That leaves the land.
+
+128
+00:07:44,679 --> 00:07:47,707
+Bear will give it to its
+stockholders instead of cash,
+
+129
+00:07:47,707 --> 00:07:50,279
+and that's called a property dividend.
+
+130
+00:07:50,279 --> 00:07:53,519
+It still comes out of retained
+earnings on the day it's declared,
+
+131
+00:07:53,519 --> 00:07:55,319
+so the total goes down.
+
+132
+00:07:55,639 --> 00:07:57,159
+Here are the choices.
+
+133
+00:07:57,159 --> 00:08:01,479
+The stock dividend is a trap if you
+only look at retained earnings.
+
+134
+00:08:01,479 --> 00:08:04,519
+That goes down, but total equity doesn't.
+
+135
+00:08:04,519 --> 00:08:08,839
+The split changes the shares
+and the par, not the dollars.
+
+136
+00:08:08,839 --> 00:08:13,239
+Paying the cash dividend is the
+right idea in the wrong year.
+
+137
+00:08:13,239 --> 00:08:16,839
+And declaring the property
+dividend is the answer.
+
+138
+00:08:16,839 --> 00:08:20,554
+Cash or land, the date that
+counts is the declaration.
+
+139
+00:08:21,254 --> 00:08:23,894
+That's the statement of changes in equity.
+
+140
+00:08:23,894 --> 00:08:26,871
+The full chapter is free on cpabear.com,
+
+141
+00:08:26,871 --> 00:08:31,774
+along with practice questions and
+a simulation on this exact skill.
+
+142
+00:08:31,774 --> 00:08:36,006
+In the next video, we'll start
+on the statement of cash flows,
+
+143
+00:08:36,006 --> 00:08:40,854
+with one question for every dollar:
+operating, investing, or financing?
+
+144
+00:08:40,854 --> 00:08:41,928
+See you there.

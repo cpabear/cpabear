@@ -1,0 +1,542 @@
+1
+00:00:00,600 --> 00:00:07,353
+On January 1, a customer signs a note
+for $60,000, and gives it to Kodiak.
+
+2
+00:00:07,353 --> 00:00:11,858
+It pays 10% interest, so
+at the end of the year,
+
+3
+00:00:11,858 --> 00:00:14,633
+the customer will owe $66,000.
+
+4
+00:00:14,633 --> 00:00:17,193
+But Kodiak needs cash sooner.
+
+5
+00:00:17,193 --> 00:00:23,953
+On March 1, it takes the note to the
+bank, and the bank pays $59,400.
+
+6
+00:00:23,953 --> 00:00:25,353
+That's odd.
+
+7
+00:00:25,353 --> 00:00:28,348
+The note has been earning
+interest for two months,
+
+8
+00:00:28,348 --> 00:00:30,953
+and it brings in less
+than it started with.
+
+9
+00:00:30,953 --> 00:00:34,942
+In this video, you'll learn how
+the bank gets to that number,
+
+10
+00:00:34,942 --> 00:00:39,845
+how big Kodiak's loss is, and how to
+record a note in the first place.
+
+11
+00:00:40,545 --> 00:00:43,898
+Start with what a note is
+worth on the day you get it.
+
+12
+00:00:43,898 --> 00:00:47,138
+If it pays a fair rate of
+interest, that's easy.
+
+13
+00:00:47,138 --> 00:00:51,378
+Record it at its face amount, and
+accrue the interest as time goes by.
+
+14
+00:00:51,378 --> 00:00:56,218
+But some notes pay no interest,
+or a rate that's far too low.
+
+15
+00:00:56,218 --> 00:00:58,858
+Nobody really lends money for free.
+
+16
+00:00:58,858 --> 00:01:01,778
+The interest is just hiding in the price.
+
+17
+00:01:01,778 --> 00:01:06,298
+So record that note at its present
+value, using the market rate.
+
+18
+00:01:06,298 --> 00:01:12,031
+Say that Kodiak sells a machine from
+its inventory for a $12,100 note,
+
+19
+00:01:12,031 --> 00:01:14,938
+due in two years, with no interest.
+
+20
+00:01:14,938 --> 00:01:17,258
+The market rate is 10%.
+
+21
+00:01:17,258 --> 00:01:21,538
+The present value is
+$10,000, so that's the sale.
+
+22
+00:01:21,538 --> 00:01:25,418
+The other $2,100 is interest for waiting.
+
+23
+00:01:25,418 --> 00:01:29,978
+Debit the note at its face amount,
+credit revenue for $10,000,
+
+24
+00:01:29,978 --> 00:01:34,247
+and put the rest in an account
+called discount on notes receivable.
+
+25
+00:01:34,946 --> 00:01:38,363
+Then the discount turns
+into interest income.
+
+26
+00:01:38,523 --> 00:01:41,243
+The note starts at $10,000.
+
+27
+00:01:41,243 --> 00:01:46,252
+In the first year, it earns
+10% of that, or $1,000,
+
+28
+00:01:46,252 --> 00:01:48,843
+and it grows to $11,000.
+
+29
+00:01:48,843 --> 00:01:55,163
+In the second year, it earns
+10% of $11,000, so $1,100.
+
+30
+00:01:55,163 --> 00:02:00,923
+And now the note is at $12,100,
+just as the customer pays it.
+
+31
+00:02:01,083 --> 00:02:03,483
+That's the effective interest method.
+
+32
+00:02:03,483 --> 00:02:06,326
+On the balance sheet,
+any discount that's left
+
+33
+00:02:06,326 --> 00:02:08,923
+is subtracted from the face amount.
+
+34
+00:02:08,923 --> 00:02:10,763
+There are two shortcuts.
+
+35
+00:02:10,763 --> 00:02:13,106
+If the machine has a regular cash price,
+
+36
+00:02:13,106 --> 00:02:15,243
+you don't need present value at all.
+
+37
+00:02:15,243 --> 00:02:19,803
+The cash price is the revenue, and
+anything above it is interest.
+
+38
+00:02:19,803 --> 00:02:22,811
+And if the customer will pay
+within a year of the sale,
+
+39
+00:02:22,811 --> 00:02:25,682
+the seller is allowed to
+skip the discounting.
+
+40
+00:02:26,382 --> 00:02:27,944
+Now, back to the bank.
+
+41
+00:02:27,944 --> 00:02:31,784
+The word discount has
+a second meaning here.
+
+42
+00:02:31,944 --> 00:02:37,304
+To discount a note is to hand it to
+a bank, before it's due, for cash.
+
+43
+00:02:37,304 --> 00:02:40,024
+And the bank works backward from the end.
+
+44
+00:02:40,024 --> 00:02:42,284
+First, find the maturity value,
+
+45
+00:02:42,284 --> 00:02:46,784
+which is everything that the
+customer will pay on December 31.
+
+46
+00:02:46,784 --> 00:02:53,944
+That's $60,000, plus a full
+year of interest, so $66,000.
+
+47
+00:02:53,944 --> 00:02:56,504
+Second, find the bank's charge.
+
+48
+00:02:56,504 --> 00:03:01,208
+This bank charges 12%, and it
+takes that on the whole $66,000,
+
+49
+00:03:01,208 --> 00:03:04,424
+because that's the money it's waiting for.
+
+50
+00:03:04,424 --> 00:03:07,464
+It has to wait 10 months, not 12.
+
+51
+00:03:07,464 --> 00:03:12,424
+So the charge, called the
+bank discount, is $6,600.
+
+52
+00:03:12,424 --> 00:03:14,424
+Third, subtract.
+
+53
+00:03:14,424 --> 00:03:18,208
+Kodiak gets $59,400.
+
+54
+00:03:18,908 --> 00:03:21,626
+So how much does Kodiak lose?
+
+55
+00:03:21,786 --> 00:03:29,986
+It's tempting to say $600, the
+difference between $60,000 and $59,400.
+
+56
+00:03:29,986 --> 00:03:33,226
+But that isn't what the
+note is worth on the books.
+
+57
+00:03:33,226 --> 00:03:37,586
+By March 1, the books show
+the $60,000 face amount,
+
+58
+00:03:37,586 --> 00:03:41,546
+plus two months of interest
+that Kodiak has already earned.
+
+59
+00:03:41,546 --> 00:03:44,106
+That's another $1,000.
+
+60
+00:03:44,106 --> 00:03:48,226
+So the carrying amount is $61,000.
+
+61
+00:03:48,226 --> 00:03:54,866
+The bank pays $59,400,
+and the loss is $1,600.
+
+62
+00:03:54,866 --> 00:03:59,226
+That's the fourth step: compare the
+proceeds with the carrying amount.
+
+63
+00:03:59,226 --> 00:04:01,066
+You can check it from the other end.
+
+64
+00:04:01,066 --> 00:04:05,626
+There's $5,000 of interest that
+Kodiak won't be around to earn.
+
+65
+00:04:05,626 --> 00:04:11,506
+The bank charges $6,600, and that
+interest covers $5,000 of it.
+
+66
+00:04:11,506 --> 00:04:14,542
+The other $1,600 is the loss.
+
+67
+00:04:15,242 --> 00:04:16,552
+Here's the entry.
+
+68
+00:04:16,952 --> 00:04:24,072
+Debit cash for $59,400,
+and the loss for $1,600.
+
+69
+00:04:24,072 --> 00:04:27,752
+Then take the note and its
+interest off the books.
+
+70
+00:04:27,752 --> 00:04:30,952
+But banks usually want one more thing.
+
+71
+00:04:30,952 --> 00:04:33,592
+They discount the note with recourse.
+
+72
+00:04:33,592 --> 00:04:36,062
+If the customer doesn't pay in December,
+
+73
+00:04:36,062 --> 00:04:38,872
+the bank comes back to
+Kodiak for the money.
+
+74
+00:04:38,872 --> 00:04:41,192
+That promise is worth something.
+
+75
+00:04:41,192 --> 00:04:44,232
+Say its fair value is $300.
+
+76
+00:04:44,232 --> 00:04:46,552
+Kodiak records it as a liability,
+
+77
+00:04:46,552 --> 00:04:52,312
+and the loss goes up by
+the same $300, to $1,900.
+
+78
+00:04:52,312 --> 00:04:55,912
+All of this assumes that
+Kodiak really sold the note.
+
+79
+00:04:55,912 --> 00:05:00,872
+If it did, the note comes off the
+books, and there's a gain or a loss.
+
+80
+00:05:00,872 --> 00:05:05,032
+But sometimes a transfer like
+this doesn't count as a sale.
+
+81
+00:05:05,032 --> 00:05:11,392
+Then the note stays where it is, and
+the $59,400 is a loan from the bank.
+
+82
+00:05:11,392 --> 00:05:13,666
+The next video shows you how to tell.
+
+83
+00:05:14,366 --> 00:05:16,040
+Here it is on one screen.
+
+84
+00:05:16,040 --> 00:05:19,862
+Start with the maturity
+value: the face amount,
+
+85
+00:05:19,862 --> 00:05:22,360
+plus all of the interest to the end.
+
+86
+00:05:22,360 --> 00:05:26,320
+The bank takes its rate on that
+amount, for the time that's left.
+
+87
+00:05:26,320 --> 00:05:29,560
+Subtract that charge, and
+you have the proceeds.
+
+88
+00:05:29,560 --> 00:05:33,452
+Then compare them with the carrying
+amount, which is the face,
+
+89
+00:05:33,452 --> 00:05:35,720
+plus the interest earned so far.
+
+90
+00:05:35,720 --> 00:05:39,824
+And if there's recourse, its fair
+value makes the loss larger.
+
+91
+00:05:40,524 --> 00:05:42,515
+Now you try one from the book.
+
+92
+00:05:42,515 --> 00:05:47,315
+It's a six-month note this time, so
+count the months before you start.
+
+93
+00:05:47,315 --> 00:05:51,040
+There's no recourse, but
+there are two interest rates,
+
+94
+00:05:51,040 --> 00:05:54,435
+so be sure to use each
+one in the right place.
+
+95
+00:05:54,435 --> 00:05:56,815
+Stop the video here, and work it out.
+
+96
+00:06:05,515 --> 00:06:07,114
+Take the four steps.
+
+97
+00:06:07,114 --> 00:06:10,794
+The note earns 12% a year for six months.
+
+98
+00:06:10,794 --> 00:06:18,554
+That's $3,600 of interest, so
+the maturity value is $63,600.
+
+99
+00:06:18,554 --> 00:06:23,594
+Bear goes to the bank on October
+1, so the bank waits four months.
+
+100
+00:06:23,594 --> 00:06:30,474
+It takes 9% of the maturity value
+for four months, which is $1,908.
+
+101
+00:06:30,474 --> 00:06:35,114
+The proceeds are $61,692.
+
+102
+00:06:35,114 --> 00:06:37,874
+Now compare them with the carrying amount.
+
+103
+00:06:37,874 --> 00:06:40,474
+That's the $60,000 face amount,
+
+104
+00:06:40,474 --> 00:06:45,274
+plus two months of interest that
+Bear has already earned, $1,200.
+
+105
+00:06:45,274 --> 00:06:50,994
+The proceeds are higher, so
+this one's a gain, of $492.
+
+106
+00:06:50,994 --> 00:06:56,714
+It's a gain because the bank wants
+only 9% on a note that pays 12%.
+
+107
+00:06:56,714 --> 00:06:58,714
+Now the wrong answers.
+
+108
+00:06:58,714 --> 00:07:03,598
+$600 takes the bank's 9% on
+the $60,000 face amount,
+
+109
+00:07:03,598 --> 00:07:06,074
+not on the maturity value.
+
+110
+00:07:06,074 --> 00:07:11,674
+$1,692 compares the proceeds
+with the face amount alone.
+
+111
+00:07:11,674 --> 00:07:14,714
+It forgets the interest
+that's already on the books.
+
+112
+00:07:14,714 --> 00:07:19,194
+And $1,908 is the bank's whole charge.
+
+113
+00:07:19,194 --> 00:07:22,548
+But the note still has
+$2,400 of interest to come,
+
+114
+00:07:22,548 --> 00:07:24,856
+and that more than covers it.
+
+115
+00:07:25,556 --> 00:07:27,553
+That's notes receivable.
+
+116
+00:07:27,553 --> 00:07:32,753
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+117
+00:07:32,753 --> 00:07:36,838
+In the next video, we'll turn
+to whole groups of receivables,
+
+118
+00:07:36,838 --> 00:07:41,073
+and the line in a contract
+that turns a sale into a loan.
+
+119
+00:07:41,073 --> 00:07:42,133
+See you there.

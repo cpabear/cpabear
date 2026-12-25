@@ -1,0 +1,547 @@
+1
+00:00:00,600 --> 00:00:03,845
+The FAR exam has 57 questions.
+
+2
+00:00:03,845 --> 00:00:06,165
+50 of them are multiple choice.
+
+3
+00:00:06,165 --> 00:00:10,565
+The other seven are something
+else, called simulations.
+
+4
+00:00:10,565 --> 00:00:14,353
+So how much of your score do you
+think those seven are worth?
+
+5
+00:00:15,453 --> 00:00:16,013
+Half.
+
+6
+00:00:16,013 --> 00:00:18,483
+If you only practice multiple choice,
+
+7
+00:00:18,483 --> 00:00:21,613
+you're getting ready for half of the exam.
+
+8
+00:00:21,773 --> 00:00:25,795
+In this video, you'll see what's
+on the FAR exam, how it's scored,
+
+9
+00:00:25,795 --> 00:00:29,016
+and how to use this series
+to get ready for it.
+
+10
+00:00:29,716 --> 00:00:32,108
+First, where does FAR fit?
+
+11
+00:00:32,108 --> 00:00:36,508
+To pass the CPA exam,
+you pass four sections.
+
+12
+00:00:36,508 --> 00:00:40,348
+Three of them are Core sections,
+and everybody takes those.
+
+13
+00:00:40,588 --> 00:00:44,268
+FAR stands for Financial
+Accounting and Reporting.
+
+14
+00:00:44,268 --> 00:00:48,428
+The other two are auditing,
+and taxation and regulation.
+
+15
+00:00:48,428 --> 00:00:51,788
+The fourth is a Discipline,
+and you choose it from three.
+
+16
+00:00:51,948 --> 00:00:55,561
+In most places, you have to
+pass all four within 30 months,
+
+17
+00:00:55,561 --> 00:00:57,948
+so check the rule where you live.
+
+18
+00:00:58,508 --> 00:01:01,468
+FAR has one big question behind it.
+
+19
+00:01:01,468 --> 00:01:05,868
+Can you prepare, review, and correct
+financial statements under GAAP,
+
+20
+00:01:05,868 --> 00:01:08,588
+the accounting rules of the United States?
+
+21
+00:01:08,588 --> 00:01:12,617
+It's the section with the most to
+learn, so it helps to have a plan.
+
+22
+00:01:13,317 --> 00:01:17,502
+You get four hours, and the
+questions come in five groups,
+
+23
+00:01:17,502 --> 00:01:18,917
+called testlets.
+
+24
+00:01:18,917 --> 00:01:23,717
+The first two testlets are multiple
+choice, 25 questions in each.
+
+25
+00:01:23,717 --> 00:01:28,437
+The last three are simulations:
+two, then three, then two.
+
+26
+00:01:28,757 --> 00:01:31,037
+Multiple choice is half of your score,
+
+27
+00:01:31,037 --> 00:01:33,557
+and the simulations are the other half.
+
+28
+00:01:33,557 --> 00:01:35,077
+Now look at the time.
+
+29
+00:01:35,077 --> 00:01:38,489
+At 90 seconds for each
+multiple-choice question,
+
+30
+00:01:38,489 --> 00:01:40,997
+the first half takes 75 minutes.
+
+31
+00:01:40,997 --> 00:01:43,313
+At 18 minutes for each simulation,
+
+32
+00:01:43,313 --> 00:01:46,837
+the second half takes a
+little over two hours.
+
+33
+00:01:46,837 --> 00:01:49,397
+That leaves 39 minutes to spare.
+
+34
+00:01:49,877 --> 00:01:52,917
+Those paces are the ones
+on our own practice clock.
+
+35
+00:01:52,917 --> 00:01:55,443
+The exam only gives you the four hours,
+
+36
+00:01:55,443 --> 00:01:57,957
+and how you spend them is up to you.
+
+37
+00:01:57,957 --> 00:02:00,849
+Just don't let the first
+half eat into the second.
+
+38
+00:02:01,549 --> 00:02:03,789
+So what's a simulation?
+
+39
+00:02:03,949 --> 00:02:08,429
+A multiple-choice question gives
+you a few facts and four answers.
+
+40
+00:02:08,429 --> 00:02:11,709
+A simulation gives you a small job to do.
+
+41
+00:02:11,709 --> 00:02:15,549
+This is one from the practice
+pages on cpabear.com.
+
+42
+00:02:15,709 --> 00:02:19,869
+Up here are the exhibits, which are
+the documents that you work from.
+
+43
+00:02:19,869 --> 00:02:22,029
+This one is an income statement.
+
+44
+00:02:22,029 --> 00:02:24,189
+And down here is the job.
+
+45
+00:02:24,189 --> 00:02:28,589
+Somebody drafted a statement, and you
+fill in what each line should be.
+
+46
+00:02:28,589 --> 00:02:32,989
+Other simulations ask for journal
+entries, or choices from a list.
+
+47
+00:02:32,989 --> 00:02:35,676
+Our practice screen is
+laid out like the exam's,
+
+48
+00:02:35,676 --> 00:02:38,109
+so you can get used to working this way.
+
+49
+00:02:38,109 --> 00:02:41,820
+In July 2027 the exam moves
+to an updated screen,
+
+50
+00:02:41,820 --> 00:02:44,669
+but what it tests stays the same.
+
+51
+00:02:44,669 --> 00:02:48,180
+And we have no connection to
+the people who make the exam.
+
+52
+00:02:48,880 --> 00:02:50,127
+What's on it?
+
+53
+00:02:50,127 --> 00:02:55,367
+The AICPA, which writes the exam,
+publishes a blueprint of it.
+
+54
+00:02:55,367 --> 00:03:01,594
+This series follows the one for 2027,
+and it splits FAR into three areas.
+
+55
+00:03:01,594 --> 00:03:04,047
+The first is financial reporting.
+
+56
+00:03:04,047 --> 00:03:07,567
+That's the statements themselves,
+along with not-for-profits,
+
+57
+00:03:07,567 --> 00:03:10,447
+state and local governments,
+and public companies.
+
+58
+00:03:10,447 --> 00:03:13,327
+It's 30 to 40% of the exam.
+
+59
+00:03:13,327 --> 00:03:18,582
+The second takes the accounts on a
+balance sheet one at a time: cash,
+
+60
+00:03:18,582 --> 00:03:22,527
+inventory, equipment,
+investments, debt, and equity.
+
+61
+00:03:22,527 --> 00:03:25,034
+That's another 30 to 40%.
+
+62
+00:03:25,034 --> 00:03:30,394
+And the third is transactions, such
+as revenue, leases, and income taxes.
+
+63
+00:03:30,394 --> 00:03:33,167
+That's 25 to 35%.
+
+64
+00:03:33,167 --> 00:03:36,767
+So there's no small area
+that you can afford to skip.
+
+65
+00:03:36,767 --> 00:03:39,807
+Give each topic time to match its weight.
+
+66
+00:03:39,807 --> 00:03:43,254
+Three weeks on governments,
+and no time left for revenue,
+
+67
+00:03:43,254 --> 00:03:44,903
+would be a bad trade.
+
+68
+00:03:45,603 --> 00:03:49,363
+The blueprint also says how
+hard the questions push.
+
+69
+00:03:49,363 --> 00:03:51,043
+There are three levels.
+
+70
+00:03:51,043 --> 00:03:55,603
+Only about 10% of FAR is
+remembering and understanding.
+
+71
+00:03:55,843 --> 00:03:58,563
+Say that a company owns a delivery truck.
+
+72
+00:03:58,563 --> 00:04:03,085
+At this level, you'd know what
+depreciation is: the cost of the truck,
+
+73
+00:04:03,085 --> 00:04:05,443
+spread over the years it's used.
+
+74
+00:04:05,443 --> 00:04:07,923
+About half is application.
+
+75
+00:04:07,923 --> 00:04:11,043
+Now you'd work out this
+year's depreciation.
+
+76
+00:04:11,043 --> 00:04:14,243
+And about 40% is analysis.
+
+77
+00:04:14,243 --> 00:04:18,562
+Here, somebody hands you a depreciation
+schedule with a mistake in it,
+
+78
+00:04:18,562 --> 00:04:20,403
+and you find the mistake.
+
+79
+00:04:20,403 --> 00:04:23,763
+So knowing the rule is
+only where you start.
+
+80
+00:04:23,763 --> 00:04:26,426
+Most of the exam is about using it.
+
+81
+00:04:27,126 --> 00:04:31,317
+This series follows the FAR
+textbook on cpabear.com,
+
+82
+00:04:31,317 --> 00:04:34,086
+except that the basics come first.
+
+83
+00:04:34,086 --> 00:04:36,406
+Unit 1 is the foundations.
+
+84
+00:04:36,406 --> 00:04:38,886
+Unit 2 is the financial statements,
+
+85
+00:04:38,886 --> 00:04:44,006
+and units 3 to 9 take the accounts
+one at a time, from cash to equity.
+
+86
+00:04:44,006 --> 00:04:47,099
+Units 10 to 14 are the transactions.
+
+87
+00:04:47,099 --> 00:04:50,920
+And the last two units cover
+not-for-profits, governments,
+
+88
+00:04:50,920 --> 00:04:53,686
+public companies, and financial ratios.
+
+89
+00:04:53,686 --> 00:04:55,326
+So where do you start?
+
+90
+00:04:55,326 --> 00:04:59,126
+If debits and credits are new to
+you, or it's been a few years,
+
+91
+00:04:59,126 --> 00:05:01,259
+start with video 1.1.
+
+92
+00:05:01,259 --> 00:05:04,406
+It assumes that you've
+never seen any accounting.
+
+93
+00:05:04,406 --> 00:05:07,213
+If you use them every
+day, skip ahead to 1.3,
+
+94
+00:05:07,213 --> 00:05:09,748
+and see how the statements connect.
+
+95
+00:05:10,448 --> 00:05:12,367
+And here's how to use each lesson.
+
+96
+00:05:12,367 --> 00:05:15,116
+Watch it, and when a question comes up,
+
+97
+00:05:15,116 --> 00:05:18,207
+really stop the video and work it out.
+
+98
+00:05:18,207 --> 00:05:20,767
+That's where you find out
+whether you followed.
+
+99
+00:05:20,767 --> 00:05:23,028
+Then read the same part of the chapter,
+
+100
+00:05:23,028 --> 00:05:26,367
+which has the details that
+a short video leaves out.
+
+101
+00:05:26,527 --> 00:05:29,087
+Practice next, while it's fresh.
+
+102
+00:05:29,087 --> 00:05:33,247
+Do the questions for that chapter,
+and a simulation if there is one.
+
+103
+00:05:33,247 --> 00:05:36,060
+Then come back a few days
+later, close the book,
+
+104
+00:05:36,060 --> 00:05:38,527
+and see what you can still remember.
+
+105
+00:05:38,527 --> 00:05:40,367
+The flashcards are good for that.
+
+106
+00:05:40,527 --> 00:05:42,847
+One more thing, to be honest with you.
+
+107
+00:05:43,007 --> 00:05:45,054
+CPA Bear is a young project,
+
+108
+00:05:45,054 --> 00:05:49,247
+and it's probably not enough
+to pass the exam by itself.
+
+109
+00:05:49,247 --> 00:05:51,628
+It works best as a way to get started,
+
+110
+00:05:51,628 --> 00:05:54,837
+or beside the prep
+materials you already have.
+
+111
+00:05:55,537 --> 00:05:57,534
+Here it is on one screen.
+
+112
+00:05:57,534 --> 00:06:00,582
+You get four hours, for 50 multiple-choice
+
+113
+00:06:00,582 --> 00:06:03,134
+questions and seven simulations.
+
+114
+00:06:03,134 --> 00:06:05,534
+Each kind is half of your score.
+
+115
+00:06:05,534 --> 00:06:08,894
+There are three areas, and
+none of them is small.
+
+116
+00:06:08,894 --> 00:06:13,895
+And for each lesson, watch,
+read, practice, and come back.
+
+117
+00:06:14,595 --> 00:06:16,355
+That's the FAR exam.
+
+118
+00:06:16,355 --> 00:06:20,261
+The textbook, the practice
+questions, the simulations,
+
+119
+00:06:20,261 --> 00:06:23,795
+and the flashcards are
+free on cpabear.com.
+
+120
+00:06:23,795 --> 00:06:26,933
+In the next video, we'll
+start from nothing at all,
+
+121
+00:06:26,933 --> 00:06:30,915
+and build the one picture that
+the rest of accounting sits on.
+
+122
+00:06:30,915 --> 00:06:32,025
+See you there.

@@ -1,0 +1,601 @@
+1
+00:00:00,600 --> 00:00:03,462
+Panda Industries still has truck 7.
+
+2
+00:00:03,462 --> 00:00:08,902
+But this time there's no guarantee,
+so the lease is an operating lease.
+
+3
+00:00:08,902 --> 00:00:11,782
+Here's all that the income
+statement says about it.
+
+4
+00:00:11,782 --> 00:00:15,062
+$20,000 of lease expense in Year 1.
+
+5
+00:00:15,062 --> 00:00:19,862
+$20,000 in Year 2, and the
+same in every year after that.
+
+6
+00:00:19,862 --> 00:00:21,382
+Perfectly flat.
+
+7
+00:00:21,382 --> 00:00:28,342
+But on day one, Panda owed $84,247, at 6%.
+
+8
+00:00:28,342 --> 00:00:32,902
+That's more than $5,000 of
+interest in the first year alone.
+
+9
+00:00:32,902 --> 00:00:34,582
+So where is it?
+
+10
+00:00:34,582 --> 00:00:38,043
+In this video, you'll find
+out where the interest goes,
+
+11
+00:00:38,043 --> 00:00:42,150
+and why it makes the right-of-use
+asset behave so strangely.
+
+12
+00:00:42,850 --> 00:00:45,525
+The income statement is the easy part.
+
+13
+00:00:45,525 --> 00:00:50,525
+An operating lease has a single lease
+cost, spread evenly over the term.
+
+14
+00:00:50,525 --> 00:00:55,045
+Five payments of $20,000 come to $100,000.
+
+15
+00:00:55,045 --> 00:00:58,485
+Over five years, that's $20,000 a year.
+
+16
+00:00:58,485 --> 00:01:03,605
+So at the end of Year 1, Panda debits
+lease expense, and credits cash.
+
+17
+00:01:03,605 --> 00:01:08,805
+But if it stopped there, the liability
+and the asset would never change.
+
+18
+00:01:08,805 --> 00:01:10,645
+So there's a second entry.
+
+19
+00:01:10,645 --> 00:01:17,685
+It takes $14,945 off the liability,
+and the same amount off the asset.
+
+20
+00:01:17,685 --> 00:01:20,625
+That number is the whole
+trick to an operating lease,
+
+21
+00:01:20,625 --> 00:01:22,822
+so let's see where it comes from.
+
+22
+00:01:23,522 --> 00:01:27,386
+Behind the scenes, the
+liability works like any loan.
+
+23
+00:01:27,386 --> 00:01:35,906
+In Year 1, 6% of $84,247
+is $5,055 of interest.
+
+24
+00:01:35,906 --> 00:01:43,946
+Panda pays $20,000, so the other
+$14,945 comes off what it owes.
+
+25
+00:01:43,946 --> 00:01:45,786
+Now look at the expense.
+
+26
+00:01:45,786 --> 00:01:50,106
+It has to be $20,000,
+because the cost is flat.
+
+27
+00:01:50,106 --> 00:01:54,666
+The interest already uses up $5,055 of it.
+
+28
+00:01:54,666 --> 00:01:58,346
+So the amortization of the
+asset is whatever is left.
+
+29
+00:01:58,346 --> 00:02:01,306
+It has nothing to do with
+how the truck wears out.
+
+30
+00:02:01,306 --> 00:02:05,306
+It's a plug: the lease
+cost, minus the interest.
+
+31
+00:02:05,306 --> 00:02:07,306
+And that's where the interest went.
+
+32
+00:02:07,306 --> 00:02:09,119
+It's inside the $20,000,
+
+33
+00:02:09,119 --> 00:02:13,145
+and the income statement
+never shows it by itself.
+
+34
+00:02:13,845 --> 00:02:15,518
+Here's the whole lease.
+
+35
+00:02:15,678 --> 00:02:20,598
+Both numbers start at $84,247.
+
+36
+00:02:20,598 --> 00:02:22,718
+Year 1, you've just done.
+
+37
+00:02:22,718 --> 00:02:29,718
+In Year 2, Panda owes less, so
+the interest drops to $4,158.
+
+38
+00:02:29,718 --> 00:02:37,118
+The lease cost doesn't change, so
+the plug has to go up, to $15,842.
+
+39
+00:02:37,118 --> 00:02:38,678
+It keeps going like that.
+
+40
+00:02:38,678 --> 00:02:40,838
+Less interest, more plug.
+
+41
+00:02:40,838 --> 00:02:44,958
+And after the fifth payment,
+both numbers land on zero.
+
+42
+00:02:45,438 --> 00:02:47,678
+Here's the same thing as a picture.
+
+43
+00:02:47,678 --> 00:02:50,238
+The interest shrinks every year.
+
+44
+00:02:50,238 --> 00:02:53,118
+The plug grows by exactly as much.
+
+45
+00:02:53,118 --> 00:02:55,998
+And so the total never moves.
+
+46
+00:02:55,998 --> 00:03:00,488
+When the rent is level, like this,
+and there's nothing else to spread,
+
+47
+00:03:00,488 --> 00:03:04,557
+the liability and the asset
+stay equal the whole way down.
+
+48
+00:03:05,257 --> 00:03:08,373
+That flat number isn't always the rent.
+
+49
+00:03:08,373 --> 00:03:11,493
+It spreads the whole
+fixed cost of the lease.
+
+50
+00:03:11,493 --> 00:03:14,733
+Say that the rent is still $100,000,
+
+51
+00:03:14,733 --> 00:03:19,493
+but Panda also paid a $5,000
+commission to get the lease.
+
+52
+00:03:19,653 --> 00:03:26,933
+Now the total is $105,000, so
+the flat cost is $21,000 a year.
+
+53
+00:03:27,093 --> 00:03:31,093
+An incentive from Kodiak would
+bring it down in the same way.
+
+54
+00:03:31,093 --> 00:03:33,733
+Then add the rent that depends on use.
+
+55
+00:03:33,733 --> 00:03:39,333
+Panda pays 10 cents a mile, and
+in Year 1 it drove 12,000 miles.
+
+56
+00:03:39,333 --> 00:03:40,773
+You don't spread that part.
+
+57
+00:03:40,773 --> 00:03:42,933
+It goes in the year it happens.
+
+58
+00:03:42,933 --> 00:03:47,813
+So Year 1's lease cost is $22,200.
+
+59
+00:03:47,813 --> 00:03:50,231
+One question can use all three.
+
+60
+00:03:50,931 --> 00:03:53,011
+Now for a harder version.
+
+61
+00:03:53,011 --> 00:03:58,931
+Same truck, same $100,000, but
+Kodiak lets Panda start low.
+
+62
+00:03:58,931 --> 00:04:04,611
+$10,000 in Year 1, and $5,000
+more each year after that.
+
+63
+00:04:04,611 --> 00:04:08,491
+The cost is still flat, at $20,000 a year.
+
+64
+00:04:08,491 --> 00:04:15,731
+So in Year 1, Panda has an expense
+of $20,000, but pays only $10,000.
+
+65
+00:04:15,731 --> 00:04:17,331
+Watch what that does.
+
+66
+00:04:17,331 --> 00:04:21,906
+At 6%, these payments are worth $81,796,
+
+67
+00:04:21,906 --> 00:04:25,891
+so that's where both numbers start.
+
+68
+00:04:25,891 --> 00:04:30,371
+The liability grows with interest,
+and the payment brings it down.
+
+69
+00:04:30,371 --> 00:04:33,291
+For the asset, it's the
+same plug as always.
+
+70
+00:04:33,291 --> 00:04:36,131
+$20,000, minus the interest.
+
+71
+00:04:36,131 --> 00:04:44,824
+The liability ends at $76,704,
+and the asset ends at $66,704.
+
+72
+00:04:44,824 --> 00:04:46,454
+They're $10,000 apart,
+
+73
+00:04:46,454 --> 00:04:51,171
+which is exactly the rent that
+Panda has expensed and hasn't paid.
+
+74
+00:04:51,171 --> 00:04:53,341
+It's called accrued rent.
+
+75
+00:04:54,041 --> 00:04:56,833
+That gives you a shortcut for any year.
+
+76
+00:04:56,833 --> 00:05:00,593
+The asset is the liability,
+with one adjustment.
+
+77
+00:05:00,593 --> 00:05:04,033
+To get the direction
+right, ask who's ahead.
+
+78
+00:05:04,033 --> 00:05:06,513
+Here, the cost is ahead of the cash,
+
+79
+00:05:06,513 --> 00:05:09,833
+so the asset sits below the liability.
+
+80
+00:05:09,833 --> 00:05:12,793
+That's accrued rent, and you subtract it.
+
+81
+00:05:12,793 --> 00:05:14,273
+Now flip it around.
+
+82
+00:05:14,273 --> 00:05:16,999
+If the rent starts high and comes down,
+
+83
+00:05:16,999 --> 00:05:19,913
+Panda has paid more than it has expensed.
+
+84
+00:05:19,913 --> 00:05:22,673
+That's prepaid rent, and you add it.
+
+85
+00:05:22,673 --> 00:05:27,463
+Either way, the cash and the cost
+add up to the same $100,000,
+
+86
+00:05:27,463 --> 00:05:30,673
+so the gap closes by the last payment.
+
+87
+00:05:30,673 --> 00:05:33,233
+If there was a commission or an incentive,
+
+88
+00:05:33,233 --> 00:05:36,372
+adjust for whatever hasn't
+been amortized yet.
+
+89
+00:05:37,072 --> 00:05:39,531
+One thing can break the pattern.
+
+90
+00:05:39,531 --> 00:05:41,611
+Go back to the level rent.
+
+91
+00:05:41,611 --> 00:05:47,451
+After two years, both
+balances are $53,460.
+
+92
+00:05:47,451 --> 00:05:50,531
+Then Panda parks the truck for good.
+
+93
+00:05:50,531 --> 00:05:55,211
+Its lease is tested on its own,
+and it fails the impairment test.
+
+94
+00:05:55,211 --> 00:06:00,978
+The asset is worth only $30,000,
+so Panda writes it down,
+
+95
+00:06:00,978 --> 00:06:04,331
+and records a loss of $23,460.
+
+96
+00:06:04,331 --> 00:06:09,131
+But it still owes every payment,
+so the liability doesn't move.
+
+97
+00:06:09,131 --> 00:06:11,531
+From here on, there's no plug.
+
+98
+00:06:11,531 --> 00:06:15,531
+The asset is amortized straight-line
+over the three years left.
+
+99
+00:06:15,531 --> 00:06:17,531
+That's $10,000.
+
+100
+00:06:17,531 --> 00:06:26,091
+Add the interest on the liability,
+$3,208, and the Year 3 cost is $13,208.
+
+101
+00:06:26,091 --> 00:06:30,339
+In Year 4, Panda will owe less,
+so the interest is lower,
+
+102
+00:06:30,339 --> 00:06:31,771
+and so is the cost.
+
+103
+00:06:31,771 --> 00:06:33,710
+It isn't flat anymore.
+
+104
+00:06:34,410 --> 00:06:37,130
+So work each year in this order.
+
+105
+00:06:37,130 --> 00:06:42,170
+First, the flat cost: everything
+fixed, divided by the years.
+
+106
+00:06:42,170 --> 00:06:44,810
+Then the interest on the liability.
+
+107
+00:06:44,810 --> 00:06:49,050
+The liability goes down by the
+payment, minus that interest.
+
+108
+00:06:49,050 --> 00:06:53,650
+The asset goes down by the lease
+cost, minus the same interest.
+
+109
+00:06:53,650 --> 00:06:55,710
+And if the two balances differ,
+
+110
+00:06:55,710 --> 00:06:59,328
+check that the gap is the
+accrued or prepaid rent.
+
+111
+00:07:00,028 --> 00:07:02,180
+Now you try one from the book.
+
+112
+00:07:02,180 --> 00:07:06,420
+Kodiak leases an office, and
+it gets some cash for signing.
+
+113
+00:07:06,420 --> 00:07:08,779
+You need the lease cost for Year 1,
+
+114
+00:07:08,779 --> 00:07:11,980
+and two of the numbers
+in there won't help you.
+
+115
+00:07:11,980 --> 00:07:14,323
+Stop the video here, and work it out.
+
+116
+00:07:23,023 --> 00:07:27,783
+You want the flat number, so
+find the whole fixed cost first.
+
+117
+00:07:27,783 --> 00:07:33,543
+Four payments of $36,000 come to $144,000.
+
+118
+00:07:33,543 --> 00:07:37,943
+Kodiak got $8,000 back for
+signing, so subtract it.
+
+119
+00:07:37,943 --> 00:07:42,223
+The lease really costs $136,000.
+
+120
+00:07:42,223 --> 00:07:46,063
+Over four years, that's $34,000 a year.
+
+121
+00:07:46,063 --> 00:07:48,943
+And the 5%, and the present value?
+
+122
+00:07:48,943 --> 00:07:53,583
+You'd need those for the liability,
+but not for the flat cost.
+
+123
+00:07:53,583 --> 00:07:55,423
+Now the wrong answers.
+
+124
+00:07:55,423 --> 00:08:00,623
+$28,000 takes the whole $8,000
+off the first year's rent.
+
+125
+00:08:00,623 --> 00:08:03,343
+It gets spread out, like everything else.
+
+126
+00:08:03,343 --> 00:08:08,183
+$36,000 is just the rent,
+and it forgets the cash.
+
+127
+00:08:08,183 --> 00:08:12,842
+And $38,000 adds the cash,
+as if Kodiak had paid it.
+
+128
+00:08:13,542 --> 00:08:15,862
+So the interest was there all along.
+
+129
+00:08:15,862 --> 00:08:18,822
+It's just hidden inside a flat number.
+
+130
+00:08:18,822 --> 00:08:21,649
+The full chapter is free on cpabear.com,
+
+131
+00:08:21,649 --> 00:08:25,062
+along with practice
+questions and simulations.
+
+132
+00:08:25,062 --> 00:08:28,292
+In the next video, we'll
+take an identical truck,
+
+133
+00:08:28,292 --> 00:08:30,182
+and make it a finance lease.
+
+134
+00:08:30,182 --> 00:08:34,982
+The interest comes out into the open,
+and the expense stops being flat.
+
+135
+00:08:34,982 --> 00:08:36,031
+See you there.

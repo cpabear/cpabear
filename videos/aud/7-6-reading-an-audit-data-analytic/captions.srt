@@ -1,0 +1,607 @@
+1
+00:00:00,600 --> 00:00:06,033
+This is a whole year of sales at Polar
+Inc., and it's all on one chart.
+
+2
+00:00:06,033 --> 00:00:08,113
+Every dot is one sale.
+
+3
+00:00:08,113 --> 00:00:11,606
+There are 60 of them, and
+you didn't take a sample.
+
+4
+00:00:11,606 --> 00:00:13,553
+You've got everything.
+
+5
+00:00:13,553 --> 00:00:16,006
+Most of them fall along a line.
+
+6
+00:00:16,006 --> 00:00:18,273
+But four of them don't.
+
+7
+00:00:18,273 --> 00:00:19,873
+So here's the question.
+
+8
+00:00:19,873 --> 00:00:22,433
+Did you just find four mistakes?
+
+9
+00:00:22,433 --> 00:00:26,913
+A lot of people would say yes, and
+they'd be wrong about two of them.
+
+10
+00:00:26,913 --> 00:00:28,936
+In this video, we'll read the chart,
+
+11
+00:00:28,936 --> 00:00:32,999
+and then we'll find out what each
+one of those four dots really is.
+
+12
+00:00:33,699 --> 00:00:38,419
+Before you look at the odd ones,
+ask why the others line up.
+
+13
+00:00:38,419 --> 00:00:43,379
+Polar sells one thing, a cooler, for $120.
+
+14
+00:00:43,379 --> 00:00:46,015
+Along the bottom is how many were shipped,
+
+15
+00:00:46,015 --> 00:00:48,179
+and that comes from the warehouse.
+
+16
+00:00:48,179 --> 00:00:53,379
+Up the side is how much was recorded,
+and that comes from accounting.
+
+17
+00:00:53,379 --> 00:00:56,533
+So if the warehouse shipped 100 of them,
+
+18
+00:00:56,533 --> 00:00:59,539
+accounting should have about $12,000.
+
+19
+00:00:59,539 --> 00:01:01,946
+Every sale should be close to this line,
+
+20
+00:01:01,946 --> 00:01:05,059
+give or take a small discount
+or a delivery charge.
+
+21
+00:01:05,059 --> 00:01:07,059
+That's your expectation.
+
+22
+00:01:07,059 --> 00:01:09,943
+And it's a good test,
+because the two numbers
+
+23
+00:01:09,943 --> 00:01:11,939
+come from two different places.
+
+24
+00:01:11,939 --> 00:01:16,190
+If you don't know what you expect
+to see, a chart is only a picture.
+
+25
+00:01:16,890 --> 00:01:19,610
+Why this chart, and not another one?
+
+26
+00:01:19,610 --> 00:01:22,570
+Because each one is good
+at something different.
+
+27
+00:01:22,570 --> 00:01:26,650
+A bar chart compares groups,
+like sales by product.
+
+28
+00:01:26,650 --> 00:01:31,610
+A line chart shows how something
+changes over time, like sales by month.
+
+29
+00:01:31,610 --> 00:01:34,999
+A scatter plot puts two facts
+about each item together,
+
+30
+00:01:34,999 --> 00:01:38,970
+and it's the best one for finding
+something that doesn't fit.
+
+31
+00:01:38,970 --> 00:01:42,706
+A histogram takes one number,
+like the size of a payment,
+
+32
+00:01:42,706 --> 00:01:46,330
+and shows you how many are
+small, and how many are big.
+
+33
+00:01:46,330 --> 00:01:49,268
+And a heat map shows you
+where things pile up,
+
+34
+00:01:49,268 --> 00:01:53,050
+like which people post entries,
+and at what time of day.
+
+35
+00:01:53,050 --> 00:01:56,614
+So start with your question,
+and then pick the chart.
+
+36
+00:01:57,314 --> 00:01:58,994
+Now the four dots.
+
+37
+00:01:59,154 --> 00:02:01,394
+The chart can't tell you what they are.
+
+38
+00:02:01,394 --> 00:02:06,274
+It only tells you where to look,
+so you go and pull the papers.
+
+39
+00:02:06,274 --> 00:02:10,914
+Number one is 40 units, for $48,000.
+
+40
+00:02:10,914 --> 00:02:15,394
+At $120 each, that's $4,800.
+
+41
+00:02:15,394 --> 00:02:17,714
+Somebody typed an extra zero.
+
+42
+00:02:17,714 --> 00:02:22,394
+Number two is $18,000,
+and nothing was shipped.
+
+43
+00:02:22,394 --> 00:02:25,874
+Well, it was shipped, but on January 3.
+
+44
+00:02:25,874 --> 00:02:30,754
+Number three is 400
+units for only $24,000.
+
+45
+00:02:30,754 --> 00:02:32,274
+That's half price.
+
+46
+00:02:32,274 --> 00:02:34,099
+But it was a clearance sale,
+
+47
+00:02:34,099 --> 00:02:37,074
+and the sales director
+approved it in writing.
+
+48
+00:02:37,074 --> 00:02:40,658
+And number four is $36,000 with no units,
+
+49
+00:02:40,658 --> 00:02:43,554
+so it looks just like number two.
+
+50
+00:02:43,554 --> 00:02:47,954
+But the warehouse did ship
+it, 300 units, in June.
+
+51
+00:02:47,954 --> 00:02:50,594
+The field was left blank in your file.
+
+52
+00:02:50,594 --> 00:02:54,474
+So when something stands out,
+it's one of three things.
+
+53
+00:02:54,474 --> 00:02:57,354
+It's a misstatement, like the extra zero,
+
+54
+00:02:57,354 --> 00:03:00,034
+or the sale that was recorded too early.
+
+55
+00:03:00,034 --> 00:03:04,834
+It's unusual, but there's a good reason
+for it, like the clearance sale.
+
+56
+00:03:04,834 --> 00:03:08,754
+Or there's something wrong with
+your data, like that blank.
+
+57
+00:03:08,914 --> 00:03:10,914
+Look at two and four again.
+
+58
+00:03:10,914 --> 00:03:12,754
+They looked the same on the chart,
+
+59
+00:03:12,754 --> 00:03:15,414
+and they had nothing
+to do with each other.
+
+60
+00:03:16,114 --> 00:03:18,994
+So two of them are real mistakes.
+
+61
+00:03:18,994 --> 00:03:20,434
+How bad is it?
+
+62
+00:03:20,434 --> 00:03:27,394
+The first one put sales $43,200 too
+high, and that's about accuracy.
+
+63
+00:03:27,554 --> 00:03:31,954
+The second one is $18,000,
+and that's cutoff.
+
+64
+00:03:31,954 --> 00:03:33,874
+It belongs in next year.
+
+65
+00:03:33,874 --> 00:03:37,714
+Together, it's $61,200.
+
+66
+00:03:37,714 --> 00:03:41,609
+Your tolerable misstatement
+for sales is $50,000,
+
+67
+00:03:41,609 --> 00:03:43,874
+so you're already over it.
+
+68
+00:03:43,874 --> 00:03:45,874
+But don't stop at the total.
+
+69
+00:03:45,874 --> 00:03:48,274
+Ask if there could be more like these.
+
+70
+00:03:48,274 --> 00:03:52,994
+An extra zero is probably
+one person on one bad day.
+
+71
+00:03:52,994 --> 00:03:56,229
+But if one sale was recorded
+before it was shipped,
+
+72
+00:03:56,229 --> 00:04:01,314
+there could be others, so you look at
+every sale from the end of December.
+
+73
+00:04:01,314 --> 00:04:05,593
+And then you decide if you've got
+enough, or if you need to do more work.
+
+74
+00:04:06,293 --> 00:04:09,813
+Now, what if all 60 dots were on the line?
+
+75
+00:04:09,813 --> 00:04:11,173
+Would you be done?
+
+76
+00:04:11,173 --> 00:04:13,573
+It's tempting to say yes.
+
+77
+00:04:13,573 --> 00:04:15,893
+But say that somebody made up a sale.
+
+78
+00:04:15,893 --> 00:04:18,624
+They wrote up 200 units,
+at the normal price,
+
+79
+00:04:18,624 --> 00:04:21,813
+and they faked the shipping
+record to go with it.
+
+80
+00:04:21,813 --> 00:04:23,653
+Where does that dot go?
+
+81
+00:04:23,653 --> 00:04:27,453
+It goes right on the line,
+with all of the honest ones.
+
+82
+00:04:27,453 --> 00:04:31,504
+This chart looks for amounts
+that don't fit what was shipped,
+
+83
+00:04:31,504 --> 00:04:33,493
+and this one fits perfectly.
+
+84
+00:04:33,493 --> 00:04:35,222
+So when a test finds nothing,
+
+85
+00:04:35,222 --> 00:04:39,013
+ask if it could have found the
+thing that you're worried about.
+
+86
+00:04:39,013 --> 00:04:41,573
+And ask if the data was any good.
+
+87
+00:04:41,573 --> 00:04:45,019
+No exceptions doesn't
+mean no misstatements.
+
+88
+00:04:45,719 --> 00:04:48,919
+One last thing, and the
+exam likes this one.
+
+89
+00:04:49,159 --> 00:04:54,039
+Analytics come in four kinds, and
+each kind answers a question.
+
+90
+00:04:54,039 --> 00:04:55,399
+What happened?
+
+91
+00:04:55,399 --> 00:04:56,919
+Why did it happen?
+
+92
+00:04:56,919 --> 00:04:58,679
+What's likely to happen?
+
+93
+00:04:58,679 --> 00:05:00,839
+And what should we do about it?
+
+94
+00:05:00,999 --> 00:05:03,159
+Here are four jobs.
+
+95
+00:05:03,159 --> 00:05:06,439
+You build a model of
+next year's bad debts.
+
+96
+00:05:06,439 --> 00:05:09,639
+You add up December's
+sales for each customer.
+
+97
+00:05:09,639 --> 00:05:12,999
+You use risk scores to
+choose what to test.
+
+98
+00:05:12,999 --> 00:05:16,519
+And you dig into why one customer doubled.
+
+99
+00:05:16,519 --> 00:05:18,759
+Match each one to its question.
+
+100
+00:05:18,759 --> 00:05:20,893
+Stop the video here, and work it out.
+
+101
+00:05:28,493 --> 00:05:33,338
+Adding up December sales tells you
+what happened, and that's descriptive.
+
+102
+00:05:33,498 --> 00:05:36,842
+Asking why one customer
+doubled is diagnostic,
+
+103
+00:05:36,842 --> 00:05:40,058
+the way a doctor finds
+out why you're sick.
+
+104
+00:05:40,058 --> 00:05:43,818
+Looking ahead to next year's
+bad debts is predictive.
+
+105
+00:05:43,818 --> 00:05:47,916
+And using scores to decide
+what to test is prescriptive,
+
+106
+00:05:47,916 --> 00:05:50,378
+because it tells you what to do.
+
+107
+00:05:50,378 --> 00:05:54,049
+Most of what auditors do today
+is one of the first two.
+
+108
+00:05:54,749 --> 00:05:57,229
+So here's how to read one of these.
+
+109
+00:05:57,469 --> 00:06:00,269
+Know what you expect before you look.
+
+110
+00:06:00,269 --> 00:06:02,589
+Pick the chart that fits your question.
+
+111
+00:06:02,749 --> 00:06:05,613
+When something stands out, find out why,
+
+112
+00:06:05,613 --> 00:06:08,269
+because it isn't always a mistake.
+
+113
+00:06:08,269 --> 00:06:11,949
+If it is, add it up, and
+ask if there are more.
+
+114
+00:06:11,949 --> 00:06:16,051
+And if nothing stands out, ask if
+this test could have found it.
+
+115
+00:06:16,751 --> 00:06:18,424
+Here's one from the chapter.
+
+116
+00:06:18,664 --> 00:06:23,126
+The auditor wants to find invoices
+that took a long time to get paid,
+
+117
+00:06:23,126 --> 00:06:24,744
+for how big they are.
+
+118
+00:06:24,744 --> 00:06:26,584
+Four charts to pick from.
+
+119
+00:06:26,584 --> 00:06:30,104
+Ask how many facts you
+need about each invoice.
+
+120
+00:06:30,104 --> 00:06:32,694
+Stop the video here, and work it out.
+
+121
+00:06:41,394 --> 00:06:46,754
+You need to see every invoice, and
+how big it is, and how long it took.
+
+122
+00:06:46,754 --> 00:06:50,514
+That's two facts for each
+one, so it's a scatter plot.
+
+123
+00:06:50,514 --> 00:06:54,726
+An invoice that's slow for its size
+will sit away from the others,
+
+124
+00:06:54,726 --> 00:06:56,514
+just like our four dots.
+
+125
+00:06:56,514 --> 00:06:58,834
+The histogram is the close one.
+
+126
+00:06:58,834 --> 00:07:03,394
+It does have every invoice, and it
+shows you which ones were slow.
+
+127
+00:07:03,394 --> 00:07:08,354
+But it leaves out the size, so you
+can't tell if a slow one was unusual.
+
+128
+00:07:08,354 --> 00:07:11,234
+And the other two only show you totals.
+
+129
+00:07:11,234 --> 00:07:15,484
+Once you've added the invoices together,
+you can't see any one of them.
+
+130
+00:07:16,184 --> 00:07:18,673
+So let the chart show you where to look,
+
+131
+00:07:18,673 --> 00:07:21,464
+and let the papers tell you what happened.
+
+132
+00:07:21,464 --> 00:07:24,210
+The full chapter is free on cpabear.com,
+
+133
+00:07:24,210 --> 00:07:27,464
+along with practice
+questions on all of this.
+
+134
+00:07:27,464 --> 00:07:31,365
+In the next video, we'll put this
+unit to work in a simulation,
+
+135
+00:07:31,365 --> 00:07:34,104
+and test a whole year of journal entries.
+
+136
+00:07:34,104 --> 00:07:35,154
+See you there.

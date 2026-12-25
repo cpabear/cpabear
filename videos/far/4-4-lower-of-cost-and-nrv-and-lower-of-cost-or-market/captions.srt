@@ -1,0 +1,671 @@
+1
+00:00:00,600 --> 00:00:04,840
+Cub Co. has 1,000 pairs of
+headphones in its warehouse.
+
+2
+00:00:04,840 --> 00:00:10,200
+They cost $100 each, and
+Cub can sell them for $130.
+
+3
+00:00:10,200 --> 00:00:12,600
+So what goes on the balance sheet?
+
+4
+00:00:12,600 --> 00:00:17,880
+If Cub uses FIFO, it's
+$100,000, just what they cost.
+
+5
+00:00:17,880 --> 00:00:22,200
+But if Cub uses LIFO, it's $90,000.
+
+6
+00:00:22,200 --> 00:00:23,640
+It has to write them down,
+
+7
+00:00:23,640 --> 00:00:26,280
+even though it's going to
+sell them at a profit.
+
+8
+00:00:26,280 --> 00:00:30,777
+In this video, you'll learn the two
+tests that inventory has to pass at
+
+9
+00:00:30,777 --> 00:00:32,839
+year-end, when to use which one,
+
+10
+00:00:32,839 --> 00:00:36,549
+and why those headphones
+pass one and fail the other.
+
+11
+00:00:37,249 --> 00:00:39,569
+Inventory starts out at cost.
+
+12
+00:00:39,569 --> 00:00:42,449
+But things happen to goods on a shelf.
+
+13
+00:00:42,449 --> 00:00:47,409
+They get damaged, they go out of
+date, or their prices just fall.
+
+14
+00:00:47,409 --> 00:00:50,109
+And you shouldn't carry
+inventory at more than
+
+15
+00:00:50,109 --> 00:00:52,049
+you can get back by selling it.
+
+16
+00:00:52,049 --> 00:00:54,609
+So at year-end, you test it.
+
+17
+00:00:54,609 --> 00:00:57,969
+The test depends on how
+the company measures cost.
+
+18
+00:00:57,969 --> 00:01:03,017
+If it uses FIFO, or average
+cost, or almost anything else,
+
+19
+00:01:03,017 --> 00:01:08,129
+it's the lower of cost and
+net realizable value, or NRV.
+
+20
+00:01:08,129 --> 00:01:11,673
+If it uses LIFO, or the
+retail inventory method,
+
+21
+00:01:11,673 --> 00:01:15,144
+which is in the next
+video, it's an older test,
+
+22
+00:01:15,144 --> 00:01:17,409
+the lower of cost or market.
+
+23
+00:01:17,409 --> 00:01:20,089
+They sound the same, and they aren't.
+
+24
+00:01:20,089 --> 00:01:25,489
+So on the exam, before you look
+at any prices, find the method.
+
+25
+00:01:25,489 --> 00:01:27,604
+Let's take the easier one first.
+
+26
+00:01:28,304 --> 00:01:30,924
+Cub measures its speakers with FIFO.
+
+27
+00:01:30,924 --> 00:01:33,084
+They cost $40 each.
+
+28
+00:01:33,084 --> 00:01:36,741
+Then a competitor came
+out with a better one,
+
+29
+00:01:36,741 --> 00:01:39,644
+and now Cub expects to get only $36.
+
+30
+00:01:39,644 --> 00:01:41,324
+But it won't keep all of that.
+
+31
+00:01:41,324 --> 00:01:46,764
+It needs to put them in new boxes,
+for $2 each, and pay $4 to ship them.
+
+32
+00:01:46,764 --> 00:01:48,844
+That leaves $30.
+
+33
+00:01:48,844 --> 00:01:51,910
+That's net realizable
+value: the selling price,
+
+34
+00:01:51,910 --> 00:01:55,351
+less what it costs to finish
+the goods and sell them.
+
+35
+00:01:55,351 --> 00:01:59,431
+The speakers cost $40,
+and they'll bring in $30.
+
+36
+00:01:59,431 --> 00:02:01,164
+The lower one wins.
+
+37
+00:02:01,164 --> 00:02:02,988
+Cub has 1,000 of them,
+
+38
+00:02:02,988 --> 00:02:08,924
+so debit a loss on inventory write-down
+for $10,000, and credit inventory.
+
+39
+00:02:08,924 --> 00:02:12,976
+Questions about this test love
+to give you two extra numbers,
+
+40
+00:02:12,976 --> 00:02:16,284
+the replacement cost and
+the normal profit margin.
+
+41
+00:02:16,284 --> 00:02:18,286
+You don't need either one.
+
+42
+00:02:18,986 --> 00:02:21,946
+Now follow those speakers
+for another year.
+
+43
+00:02:21,946 --> 00:02:26,506
+They went onto the books at
+$40, and came down to $30.
+
+44
+00:02:26,506 --> 00:02:29,546
+That $30 is their new cost.
+
+45
+00:02:29,546 --> 00:02:33,150
+In Year 2, a store chain
+decides that it loves them,
+
+46
+00:02:33,150 --> 00:02:35,066
+and the price goes back up.
+
+47
+00:02:35,066 --> 00:02:39,306
+By the end of Year 2, NRV is $37.
+
+48
+00:02:39,306 --> 00:02:42,906
+So can Cub write them back up by $7?
+
+49
+00:02:42,906 --> 00:02:43,866
+No.
+
+50
+00:02:43,866 --> 00:02:50,933
+You compare the new cost, $30, with
+$37, and the lower one is $30.
+
+51
+00:02:50,933 --> 00:02:54,533
+It's as if Cub had bought them
+for $30 in the first place.
+
+52
+00:02:54,533 --> 00:02:56,826
+The $40 is gone.
+
+53
+00:02:56,826 --> 00:03:00,746
+If it sells them for more, the
+profit shows up when they're sold.
+
+54
+00:03:00,746 --> 00:03:03,786
+There's one exception,
+and it's a small one.
+
+55
+00:03:03,786 --> 00:03:06,846
+If the price recovers within
+the same fiscal year,
+
+56
+00:03:06,846 --> 00:03:10,266
+a company can take the loss
+back in its interim reports,
+
+57
+00:03:10,266 --> 00:03:12,106
+like its quarterly statements.
+
+58
+00:03:12,106 --> 00:03:15,134
+Once the year is over, so is that chance.
+
+59
+00:03:15,834 --> 00:03:19,403
+Watch how a question tells
+you to group things, too.
+
+60
+00:03:19,403 --> 00:03:21,460
+Go back to the end of Year 1,
+
+61
+00:03:21,460 --> 00:03:24,763
+and say that Cub tests
+each product separately.
+
+62
+00:03:24,763 --> 00:03:30,523
+The speakers cost $40,000,
+and their NRV is $30,000.
+
+63
+00:03:30,523 --> 00:03:32,843
+Use $30,000.
+
+64
+00:03:32,843 --> 00:03:39,936
+It also has cameras that cost
+$25,000, and their NRV is $45,000.
+
+65
+00:03:39,936 --> 00:03:42,843
+Those stay at $25,000.
+
+66
+00:03:42,843 --> 00:03:44,470
+Now look at the totals.
+
+67
+00:03:44,470 --> 00:03:49,400
+If you compared $65,000 of
+cost with $75,000 of NRV,
+
+68
+00:03:49,400 --> 00:03:52,603
+you'd say that everything is fine.
+
+69
+00:03:52,603 --> 00:03:55,717
+But the profit on the
+cameras hasn't happened yet,
+
+70
+00:03:55,717 --> 00:03:58,443
+and it can't cover the
+loss on the speakers.
+
+71
+00:03:58,443 --> 00:04:01,895
+So the answer is $55,000.
+
+72
+00:04:02,595 --> 00:04:06,222
+Now the other test, for
+LIFO and the retail method.
+
+73
+00:04:06,222 --> 00:04:09,235
+This one compares cost with market.
+
+74
+00:04:09,235 --> 00:04:11,884
+Market starts out as replacement cost:
+
+75
+00:04:11,884 --> 00:04:15,155
+what Cub would pay to buy
+the same goods today.
+
+76
+00:04:15,155 --> 00:04:18,839
+The idea is that if your
+supplier's price has dropped,
+
+77
+00:04:18,839 --> 00:04:20,995
+your goods are worth less, too.
+
+78
+00:04:20,995 --> 00:04:24,273
+But replacement cost can
+be a strange number,
+
+79
+00:04:24,273 --> 00:04:26,795
+so there are limits on both sides.
+
+80
+00:04:26,795 --> 00:04:28,542
+Back to the headphones.
+
+81
+00:04:28,542 --> 00:04:33,955
+They sell for $130, and it
+costs $10 to sell them.
+
+82
+00:04:33,955 --> 00:04:38,467
+So NRV is $120, and that's the ceiling.
+
+83
+00:04:38,467 --> 00:04:40,505
+Market can't be more than that,
+
+84
+00:04:40,505 --> 00:04:43,475
+because Cub will never
+collect more than that.
+
+85
+00:04:43,475 --> 00:04:46,462
+The normal profit on a pair is $30.
+
+86
+00:04:46,462 --> 00:04:49,395
+Take that off, too, and you're at $90.
+
+87
+00:04:49,395 --> 00:04:50,835
+That's the floor.
+
+88
+00:04:50,835 --> 00:04:53,075
+Market can't be less than that.
+
+89
+00:04:53,075 --> 00:04:56,860
+If you wrote them down any lower,
+you'd take a bigger loss now,
+
+90
+00:04:56,860 --> 00:04:59,922
+just to show an extra-large
+profit next year.
+
+91
+00:05:00,622 --> 00:05:05,328
+Put all of that on a number line,
+and let the replacement cost move.
+
+92
+00:05:05,328 --> 00:05:07,968
+The shaded part is where market can be.
+
+93
+00:05:08,208 --> 00:05:12,128
+Start with a replacement cost of $125.
+
+94
+00:05:12,128 --> 00:05:17,248
+That's above the ceiling,
+so market stops at $120.
+
+95
+00:05:17,248 --> 00:05:19,328
+Now compare it with cost.
+
+96
+00:05:19,328 --> 00:05:24,928
+Cost is $100, and that's
+lower, so report $100.
+
+97
+00:05:24,928 --> 00:05:31,088
+At $105, it's between the
+limits, so market is $105.
+
+98
+00:05:31,088 --> 00:05:32,768
+Cost is still lower.
+
+99
+00:05:32,768 --> 00:05:34,048
+No write-down.
+
+100
+00:05:34,048 --> 00:05:39,488
+At $95, it's still between
+them, so market is $95.
+
+101
+00:05:39,488 --> 00:05:44,928
+This time market is lower, so
+write the headphones down to $95.
+
+102
+00:05:44,928 --> 00:05:48,848
+And the real number, for Cub, is $85.
+
+103
+00:05:48,848 --> 00:05:53,168
+That's below the floor, so
+market comes up to $90.
+
+104
+00:05:53,168 --> 00:05:57,088
+That's less than cost, so report $90.
+
+105
+00:05:57,088 --> 00:05:59,568
+And there's the answer from the beginning.
+
+106
+00:05:59,568 --> 00:06:05,435
+With FIFO, you compare the $100
+cost with NRV, which is $120,
+
+107
+00:06:05,435 --> 00:06:07,408
+and nothing happens.
+
+108
+00:06:07,408 --> 00:06:11,249
+With LIFO, you compare it
+with market, which is $90,
+
+109
+00:06:11,249 --> 00:06:13,648
+and you have to write them down.
+
+110
+00:06:13,648 --> 00:06:16,848
+If you'd rather not draw a
+line, here's a shortcut.
+
+111
+00:06:16,848 --> 00:06:20,968
+Write down the replacement cost,
+the floor, and the ceiling.
+
+112
+00:06:20,968 --> 00:06:23,235
+Market is always the one in the middle.
+
+113
+00:06:23,935 --> 00:06:25,606
+Here it is on one screen.
+
+114
+00:06:25,606 --> 00:06:30,166
+For FIFO, average cost, and
+nearly everything else,
+
+115
+00:06:30,166 --> 00:06:33,126
+use the lower of cost and NRV.
+
+116
+00:06:33,286 --> 00:06:38,566
+For LIFO and the retail method,
+use the lower of cost or market.
+
+117
+00:06:38,726 --> 00:06:43,366
+NRV is the selling price, less
+the costs to finish and sell.
+
+118
+00:06:43,526 --> 00:06:48,486
+Market is the middle one of replacement
+cost, the ceiling, and the floor.
+
+119
+00:06:48,486 --> 00:06:51,913
+And once you've written something
+down, that's its new cost,
+
+120
+00:06:51,913 --> 00:06:53,931
+and it doesn't go back up.
+
+121
+00:06:54,631 --> 00:06:56,596
+Now you try one from the book.
+
+122
+00:06:56,836 --> 00:06:58,664
+Panda has a batch of lanterns,
+
+123
+00:06:58,664 --> 00:07:02,916
+and there are four amounts in the
+question that could describe them.
+
+124
+00:07:02,916 --> 00:07:06,236
+Only one belongs on the
+Year 2 balance sheet.
+
+125
+00:07:06,236 --> 00:07:08,436
+Find the cost flow method first.
+
+126
+00:07:08,436 --> 00:07:10,928
+Stop the video here, and work it out.
+
+127
+00:07:19,628 --> 00:07:25,503
+Panda uses FIFO, so the test
+is the lower of cost and NRV.
+
+128
+00:07:25,503 --> 00:07:28,463
+The lanterns cost $60,000.
+
+129
+00:07:28,463 --> 00:07:32,991
+But at the end of Year 1, they
+were written down to $52,000,
+
+130
+00:07:32,991 --> 00:07:36,143
+and from then on, that's their cost.
+
+131
+00:07:36,143 --> 00:07:40,143
+A year later, NRV is $58,000.
+
+132
+00:07:40,143 --> 00:07:45,608
+The question also gives you a replacement
+cost of $50,000, and with FIFO,
+
+133
+00:07:45,608 --> 00:07:47,263
+you don't use it.
+
+134
+00:07:47,423 --> 00:07:55,063
+So compare $52,000 with $58,000,
+and the lower one is $52,000.
+
+135
+00:07:55,063 --> 00:07:57,543
+The lanterns don't move.
+
+136
+00:07:57,663 --> 00:07:59,423
+Now the wrong answers.
+
+137
+00:07:59,423 --> 00:08:02,623
+$50,000 is that replacement cost.
+
+138
+00:08:02,623 --> 00:08:06,303
+It would only matter for
+LIFO or the retail method.
+
+139
+00:08:06,303 --> 00:08:12,623
+$58,000 writes the lanterns back up,
+and annual statements can't do that.
+
+140
+00:08:12,623 --> 00:08:16,494
+And $60,000 goes all the way
+back to the original cost,
+
+141
+00:08:16,494 --> 00:08:19,103
+as if the write-down never happened.
+
+142
+00:08:19,103 --> 00:08:22,357
+So when a question mentions
+last year's write-down,
+
+143
+00:08:22,357 --> 00:08:25,323
+start from the new cost, not the old one.
+
+144
+00:08:26,023 --> 00:08:29,143
+That's how inventory gets
+measured at year-end.
+
+145
+00:08:29,143 --> 00:08:34,023
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+146
+00:08:34,023 --> 00:08:38,263
+and a simulation that puts six
+products through both tests.
+
+147
+00:08:38,263 --> 00:08:42,480
+In the next video, we'll figure out
+how much inventory there is when
+
+148
+00:08:42,480 --> 00:08:44,183
+nobody can count it.
+
+149
+00:08:44,183 --> 00:08:45,193
+See you there.

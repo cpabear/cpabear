@@ -1,0 +1,707 @@
+1
+00:00:00,600 --> 00:00:04,641
+It's October, and you've been
+put on the audit of Koala Inc.,
+
+2
+00:00:04,641 --> 00:00:07,112
+a company that makes wooden toys.
+
+3
+00:00:07,112 --> 00:00:11,192
+Somebody hands you last year's
+file, and it's a good one.
+
+4
+00:00:11,192 --> 00:00:14,352
+It says what to do about
+cash, about inventory,
+
+5
+00:00:14,352 --> 00:00:16,552
+and about sales at the end of the year.
+
+6
+00:00:16,712 --> 00:00:19,672
+So can you change the dates, and start?
+
+7
+00:00:20,072 --> 00:00:21,672
+Look at that last line.
+
+8
+00:00:21,672 --> 00:00:24,392
+It says to test 10 sales.
+
+9
+00:00:24,392 --> 00:00:26,998
+What it doesn't say is that last year,
+
+10
+00:00:26,998 --> 00:00:30,472
+3 of those 10 were recorded
+in the wrong year.
+
+11
+00:00:30,792 --> 00:00:33,612
+In this video, we'll go
+through last year's file
+
+12
+00:00:33,612 --> 00:00:35,992
+and fix what doesn't fit anymore.
+
+13
+00:00:35,992 --> 00:00:38,582
+And we'll put each change
+on the right paper,
+
+14
+00:00:38,582 --> 00:00:43,036
+because there are two of them, and
+the exam will ask you which is which.
+
+15
+00:00:43,735 --> 00:00:47,387
+The first paper is the
+overall audit strategy.
+
+16
+00:00:47,387 --> 00:00:49,547
+Which companies are we auditing?
+
+17
+00:00:49,547 --> 00:00:51,307
+When is the report due?
+
+18
+00:00:51,307 --> 00:00:53,307
+Where do we need to be careful?
+
+19
+00:00:53,307 --> 00:00:54,987
+And who's on the team?
+
+20
+00:00:55,147 --> 00:01:00,267
+So it sets the scope, the timing, and
+the direction of the whole audit.
+
+21
+00:01:00,507 --> 00:01:04,747
+The second is the audit plan,
+and that's the work itself.
+
+22
+00:01:04,747 --> 00:01:09,227
+It says what to do, when to do
+it, and how much of it to do.
+
+23
+00:01:09,227 --> 00:01:10,747
+Think of a road trip.
+
+24
+00:01:10,747 --> 00:01:14,294
+The strategy is where you're
+going, when you have to be there,
+
+25
+00:01:14,294 --> 00:01:15,787
+and who's driving.
+
+26
+00:01:15,787 --> 00:01:19,307
+The plan is the directions, turn by turn.
+
+27
+00:01:19,307 --> 00:01:23,485
+And the standards have three words
+for what's in the directions:
+
+28
+00:01:23,485 --> 00:01:27,467
+the nature, the timing, and
+the extent of each procedure.
+
+29
+00:01:27,467 --> 00:01:28,811
+The strategy comes first,
+
+30
+00:01:28,811 --> 00:01:32,675
+since you can't write directions
+until you know where you're going.
+
+31
+00:01:33,375 --> 00:01:37,375
+Before we copy anything,
+we ask one question.
+
+32
+00:01:37,375 --> 00:01:39,215
+What's different this year?
+
+33
+00:01:39,695 --> 00:01:44,975
+Well, there's what we found in February,
+those 3 sales in the wrong year.
+
+34
+00:01:44,975 --> 00:01:48,815
+In May, Koala moved to a
+new accounting system.
+
+35
+00:01:48,815 --> 00:01:53,375
+In August, it bought another
+toy company, called Cub Toys.
+
+36
+00:01:53,375 --> 00:01:57,135
+And last year's file doesn't
+know about any of it.
+
+37
+00:01:57,135 --> 00:02:01,559
+So those are the things to look
+for: old mistakes, new systems,
+
+38
+00:02:01,559 --> 00:02:04,335
+and companies that were bought or sold.
+
+39
+00:02:04,335 --> 00:02:08,975
+Add new accounting standards,
+and key people who came or left.
+
+40
+00:02:08,975 --> 00:02:10,895
+And some things stayed the same.
+
+41
+00:02:10,895 --> 00:02:13,747
+Koala still has one bank and two accounts,
+
+42
+00:02:13,747 --> 00:02:17,332
+so that part of the plan
+can stay just as it is.
+
+43
+00:02:18,032 --> 00:02:20,272
+Let's take the new system first.
+
+44
+00:02:20,272 --> 00:02:23,472
+A lot can go wrong when a
+company moves its books,
+
+45
+00:02:23,472 --> 00:02:26,672
+so it goes on the strategy, under focus.
+
+46
+00:02:26,672 --> 00:02:29,952
+And nobody on our team
+is an expert in systems,
+
+47
+00:02:29,952 --> 00:02:32,832
+so we'll bring in an IT specialist.
+
+48
+00:02:32,832 --> 00:02:35,232
+Those are two decisions about the audit.
+
+49
+00:02:35,232 --> 00:02:38,192
+But they don't tell anybody
+what to do on Monday morning.
+
+50
+00:02:38,192 --> 00:02:39,872
+That's the plan's job.
+
+51
+00:02:40,032 --> 00:02:43,647
+Somebody has to match the balances
+in the old system with the ones that
+
+52
+00:02:43,647 --> 00:02:45,232
+landed in the new one.
+
+53
+00:02:45,232 --> 00:02:48,750
+And somebody has to walk one
+purchase through the new system,
+
+54
+00:02:48,750 --> 00:02:50,512
+to see how it works now.
+
+55
+00:02:50,672 --> 00:02:54,032
+So those are procedures,
+and they go in the plan.
+
+56
+00:02:54,272 --> 00:02:57,274
+One change, and it touched both papers.
+
+57
+00:02:57,974 --> 00:03:00,199
+Next, Cub Toys.
+
+58
+00:03:00,199 --> 00:03:03,039
+Last year, we audited one company.
+
+59
+00:03:03,039 --> 00:03:06,479
+This year, there are two,
+and that's the scope.
+
+60
+00:03:06,479 --> 00:03:11,359
+Cub also has its own warehouse,
+so the plan needs a second count.
+
+61
+00:03:11,359 --> 00:03:13,559
+And then there are the sales.
+
+62
+00:03:13,559 --> 00:03:17,079
+Cutoff goes on the strategy,
+as a place to be careful.
+
+63
+00:03:17,079 --> 00:03:20,559
+And in the plan, 10 sales
+isn't enough anymore.
+
+64
+00:03:20,559 --> 00:03:22,279
+We'll test 30.
+
+65
+00:03:22,279 --> 00:03:24,866
+Now look at everything that's still gray.
+
+66
+00:03:24,866 --> 00:03:29,079
+The report is due on the same day,
+and the cash is in the same bank.
+
+67
+00:03:29,079 --> 00:03:31,319
+You don't have to rewrite the whole file.
+
+68
+00:03:31,319 --> 00:03:34,005
+You just can't roll it
+forward without looking.
+
+69
+00:03:34,705 --> 00:03:36,163
+Here's where people get caught.
+
+70
+00:03:36,163 --> 00:03:39,149
+The word "timing" is on both papers.
+
+71
+00:03:39,149 --> 00:03:42,776
+In the strategy, it's the
+calendar for the whole audit.
+
+72
+00:03:42,776 --> 00:03:44,376
+When is the report due?
+
+73
+00:03:44,376 --> 00:03:46,527
+When do we meet with the audit committee?
+
+74
+00:03:46,527 --> 00:03:49,532
+In the plan, it's about one procedure.
+
+75
+00:03:49,532 --> 00:03:51,452
+When do we count the inventory?
+
+76
+00:03:51,452 --> 00:03:53,656
+Risk works the same way.
+
+77
+00:03:53,656 --> 00:03:57,976
+The strategy says where it is, and
+the plan says what we do about it.
+
+78
+00:03:57,976 --> 00:03:59,816
+So don't go by the word.
+
+79
+00:03:59,816 --> 00:04:02,332
+Ask if it describes one procedure.
+
+80
+00:04:02,332 --> 00:04:04,436
+If it does, it's in the plan.
+
+81
+00:04:04,436 --> 00:04:07,356
+If it's about the whole
+audit, it's strategy.
+
+82
+00:04:07,356 --> 00:04:10,976
+And what about using a specialist?
+
+83
+00:04:10,976 --> 00:04:13,136
+That sounds like a small detail.
+
+84
+00:04:13,136 --> 00:04:17,106
+But it's a decision about who
+does the work, so it's strategy.
+
+85
+00:04:17,806 --> 00:04:18,526
+You try it.
+
+86
+00:04:18,526 --> 00:04:21,646
+Here are four notes for Koala's file.
+
+87
+00:04:21,886 --> 00:04:23,566
+Set materiality.
+
+88
+00:04:23,566 --> 00:04:26,686
+Finish the interim work by November 20.
+
+89
+00:04:26,686 --> 00:04:29,886
+Recount 15 items at Cub's warehouse.
+
+90
+00:04:29,886 --> 00:04:33,966
+And ask the warehouse manager
+how returns are handled.
+
+91
+00:04:34,126 --> 00:04:37,806
+Which ones go on the strategy,
+and which ones in the plan?
+
+92
+00:04:37,966 --> 00:04:40,469
+Stop the video here, and work it out.
+
+93
+00:04:48,069 --> 00:04:53,509
+Materiality is one number for all of
+the statements, so it's strategy.
+
+94
+00:04:53,509 --> 00:04:58,069
+The interim date is part of the
+calendar, so that's strategy, too.
+
+95
+00:04:58,069 --> 00:05:01,429
+15 items is how much of one test to do.
+
+96
+00:05:01,429 --> 00:05:02,869
+That's the plan.
+
+97
+00:05:02,869 --> 00:05:08,282
+The last one is harder, since asking
+a question doesn't feel like a test.
+
+98
+00:05:08,282 --> 00:05:12,149
+But it's how we learn about the
+business, and where the risks are.
+
+99
+00:05:12,149 --> 00:05:16,181
+That's called a risk assessment
+procedure, and those go in the plan,
+
+100
+00:05:16,181 --> 00:05:17,788
+right beside the tests.
+
+101
+00:05:18,488 --> 00:05:22,095
+Every one of those changes
+takes somebody's time,
+
+102
+00:05:22,095 --> 00:05:24,218
+so we need a time budget.
+
+103
+00:05:24,218 --> 00:05:27,258
+Start with the hours that
+last year really took.
+
+104
+00:05:27,258 --> 00:05:30,218
+For Koala, that was 320.
+
+105
+00:05:30,218 --> 00:05:34,858
+Use the real hours, not what somebody
+hoped for in last year's budget.
+
+106
+00:05:35,018 --> 00:05:40,698
+Then add 50 for the new system, 60
+for Cub Toys, and 20 for the sales.
+
+107
+00:05:40,698 --> 00:05:42,698
+That's 450.
+
+108
+00:05:42,698 --> 00:05:45,401
+We also send Koala a list of what we need,
+
+109
+00:05:45,401 --> 00:05:48,458
+with a name and a due date on every line.
+
+110
+00:05:48,458 --> 00:05:53,178
+You'll hear people call it the PBC
+list, for "prepared by client."
+
+111
+00:05:53,338 --> 00:05:55,271
+This year it needs something new,
+
+112
+00:05:55,271 --> 00:05:57,828
+a schedule that shows
+how the balances moved
+
+113
+00:05:57,828 --> 00:06:00,218
+from the old system to the new one.
+
+114
+00:06:00,918 --> 00:06:02,629
+It's November now.
+
+115
+00:06:02,629 --> 00:06:07,429
+We walk that purchase through the
+new system, and there's a problem.
+
+116
+00:06:07,589 --> 00:06:11,269
+Koala is supposed to check
+every bill before it pays.
+
+117
+00:06:11,269 --> 00:06:13,349
+We were going to rely on that.
+
+118
+00:06:13,349 --> 00:06:16,469
+But the new system doesn't
+make anybody do it.
+
+119
+00:06:16,469 --> 00:06:19,012
+So which paper do we fix?
+
+120
+00:06:20,112 --> 00:06:24,317
+The strategy, because we can't
+rely on that check anymore.
+
+121
+00:06:24,317 --> 00:06:26,797
+We'll have to get there
+with our own tests.
+
+122
+00:06:26,797 --> 00:06:28,957
+And that means the plan, too.
+
+123
+00:06:28,957 --> 00:06:32,717
+We were going to look at 20
+bills, and that won't be enough.
+
+124
+00:06:32,717 --> 00:06:34,557
+Let's say 60.
+
+125
+00:06:34,557 --> 00:06:37,357
+Planning doesn't end
+when the testing starts.
+
+126
+00:06:37,357 --> 00:06:40,490
+Whenever you learn something
+that changes the risks,
+
+127
+00:06:40,490 --> 00:06:42,545
+you go back and update both.
+
+128
+00:06:43,245 --> 00:06:48,114
+So when somebody hands you last
+year's file, ask what's different:
+
+129
+00:06:48,114 --> 00:06:53,485
+old mistakes, new systems, new
+companies, new people, new rules.
+
+130
+00:06:53,485 --> 00:06:57,005
+If it's about the whole audit,
+it goes on the strategy.
+
+131
+00:06:57,005 --> 00:07:01,243
+If it's about one procedure, it
+goes in the plan, with its nature,
+
+132
+00:07:01,243 --> 00:07:02,685
+timing, and extent.
+
+133
+00:07:02,685 --> 00:07:06,493
+And when something new comes up,
+even in the middle of the audit,
+
+134
+00:07:06,493 --> 00:07:07,817
+go back to both.
+
+135
+00:07:08,517 --> 00:07:10,336
+Here's one from the book,
+
+136
+00:07:10,336 --> 00:07:14,174
+about an audit of Polar Inc.
+You get four decisions.
+
+137
+00:07:14,174 --> 00:07:16,188
+Three of them belong on one paper,
+
+138
+00:07:16,188 --> 00:07:19,294
+and you want the one that
+belongs on the other.
+
+139
+00:07:19,454 --> 00:07:21,914
+Stop the video here, and work it out.
+
+140
+00:07:30,614 --> 00:07:32,901
+The question wants the audit plan,
+
+141
+00:07:32,901 --> 00:07:36,749
+so look for the one that
+describes a single procedure.
+
+142
+00:07:36,749 --> 00:07:40,456
+The dates for talking to the audit
+committee are part of the calendar for
+
+143
+00:07:40,456 --> 00:07:41,709
+the whole audit.
+
+144
+00:07:41,709 --> 00:07:43,389
+That's strategy.
+
+145
+00:07:43,629 --> 00:07:48,029
+Using a valuation specialist is a
+decision about who does the work,
+
+146
+00:07:48,029 --> 00:07:51,869
+so that's strategy, too, even
+though it's only for goodwill.
+
+147
+00:07:52,029 --> 00:07:54,349
+The locations are the scope.
+
+148
+00:07:54,349 --> 00:07:56,509
+And that leaves the sample size.
+
+149
+00:07:56,509 --> 00:08:01,549
+It's how many receivables to confirm,
+so it's the extent of one test.
+
+150
+00:08:01,549 --> 00:08:03,053
+That goes in the plan.
+
+151
+00:08:03,753 --> 00:08:07,033
+So last year's file is
+a good place to start.
+
+152
+00:08:07,033 --> 00:08:09,353
+It just isn't this year's audit.
+
+153
+00:08:09,353 --> 00:08:11,880
+The full chapter is free on cpabear.com,
+
+154
+00:08:11,880 --> 00:08:15,947
+along with practice questions and
+a simulation where you sort the
+
+155
+00:08:15,947 --> 00:08:18,153
+decisions for another audit.
+
+156
+00:08:18,153 --> 00:08:22,852
+In the next video, we'll look outside
+the company, at prices, paychecks,
+
+157
+00:08:22,852 --> 00:08:26,633
+and recessions, and what they
+do to a client's numbers.
+
+158
+00:08:26,633 --> 00:08:27,647
+See you there.

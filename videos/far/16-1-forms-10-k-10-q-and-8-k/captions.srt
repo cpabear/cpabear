@@ -1,0 +1,698 @@
+1
+00:00:00,600 --> 00:00:05,608
+It's a Thursday in late August, and
+Grizzly Inc. fires its auditor.
+
+2
+00:00:05,608 --> 00:00:10,088
+Grizzly is a public company, so
+investors will want to know.
+
+3
+00:00:10,248 --> 00:00:14,248
+But its next regular report
+isn't due until November.
+
+4
+00:00:14,248 --> 00:00:16,568
+So can the news wait until then?
+
+5
+00:00:16,568 --> 00:00:18,648
+That's more than two months.
+
+6
+00:00:18,648 --> 00:00:19,768
+It can't.
+
+7
+00:00:19,768 --> 00:00:22,088
+Grizzly has less than a week.
+
+8
+00:00:22,328 --> 00:00:26,717
+In this video, you'll learn the three
+forms that a public company files,
+
+9
+00:00:26,717 --> 00:00:30,364
+what goes in each one, and
+how long it has to file it.
+
+10
+00:00:31,064 --> 00:00:33,770
+First, who makes these rules?
+
+11
+00:00:34,010 --> 00:00:36,810
+The accounting rules come from the FASB.
+
+12
+00:00:36,810 --> 00:00:41,045
+The SEC has the legal power to
+set them for public companies,
+
+13
+00:00:41,045 --> 00:00:44,330
+but it has long relied
+on the FASB to do it.
+
+14
+00:00:44,330 --> 00:00:49,450
+What the SEC does set is what companies
+report to investors, and when.
+
+15
+00:00:49,610 --> 00:00:53,210
+Regulation S-X covers the
+financial statements.
+
+16
+00:00:53,210 --> 00:00:55,158
+Regulation S-K covers the rest,
+
+17
+00:00:55,158 --> 00:00:59,210
+like the description of the
+business and the risks it faces.
+
+18
+00:00:59,450 --> 00:01:01,770
+Now look at one year for Grizzly.
+
+19
+00:01:01,770 --> 00:01:04,970
+Its fiscal year ends on December 31.
+
+20
+00:01:04,970 --> 00:01:07,530
+In March, it files a 10-K.
+
+21
+00:01:07,530 --> 00:01:11,290
+That's the annual report, and
+it covers all of last year.
+
+22
+00:01:11,290 --> 00:01:15,850
+Then it files a 10-Q after the
+first quarter, after the second,
+
+23
+00:01:15,850 --> 00:01:17,530
+and after the third.
+
+24
+00:01:17,530 --> 00:01:19,530
+But not after the fourth.
+
+25
+00:01:19,530 --> 00:01:21,850
+The next 10-K covers that one.
+
+26
+00:01:21,850 --> 00:01:26,276
+And whenever something big happens
+in between, it files an 8-K.
+
+27
+00:01:26,976 --> 00:01:30,573
+Start with the 10-K, because
+it's the most complete.
+
+28
+00:01:30,573 --> 00:01:32,950
+It describes the business, its risks,
+
+29
+00:01:32,950 --> 00:01:35,853
+and how it manages threats like hackers.
+
+30
+00:01:36,013 --> 00:01:40,013
+It has a report from management on
+the company's internal control.
+
+31
+00:01:40,013 --> 00:01:43,133
+But for FAR, know these three items.
+
+32
+00:01:43,373 --> 00:01:49,053
+Item 7 is management's discussion
+and analysis, or MD&A.
+
+33
+00:01:49,213 --> 00:01:53,102
+It's the story behind the numbers,
+in management's own words:
+
+34
+00:01:53,102 --> 00:01:57,453
+how the year went, and whether
+there's enough cash for what's ahead.
+
+35
+00:01:57,693 --> 00:02:00,893
+Item 7A is about market risk.
+
+36
+00:02:00,893 --> 00:02:04,468
+What happens to Grizzly if
+interest rates, exchange rates,
+
+37
+00:02:04,468 --> 00:02:06,573
+or prices move against it?
+
+38
+00:02:06,733 --> 00:02:09,152
+And Item 8 is the financial statements,
+
+39
+00:02:09,152 --> 00:02:12,173
+with their notes and the auditor's report.
+
+40
+00:02:12,173 --> 00:02:13,773
+These are audited.
+
+41
+00:02:13,773 --> 00:02:15,373
+Let's see if they stick.
+
+42
+00:02:15,533 --> 00:02:18,573
+I'll describe something,
+and you name the item.
+
+43
+00:02:18,733 --> 00:02:22,147
+An explanation of why
+sales fell this year.
+
+44
+00:02:23,247 --> 00:02:24,096
+Item 7.
+
+45
+00:02:24,096 --> 00:02:27,136
+Explaining is management's job.
+
+46
+00:02:27,136 --> 00:02:28,816
+The auditor's opinion.
+
+47
+00:02:29,056 --> 00:02:32,176
+Item 8, right beside the statements.
+
+48
+00:02:32,176 --> 00:02:35,376
+What a rise in interest
+rates would cost Grizzly.
+
+49
+00:02:35,376 --> 00:02:37,056
+Item 7A.
+
+50
+00:02:37,056 --> 00:02:39,856
+And a trend that could use up its cash.
+
+51
+00:02:39,856 --> 00:02:41,616
+That's Item 7 again.
+
+52
+00:02:41,776 --> 00:02:46,783
+Trends, uncertainties, and
+liquidity all belong in MD&A.
+
+53
+00:02:47,483 --> 00:02:50,123
+How many years go in a 10-K?
+
+54
+00:02:50,123 --> 00:02:51,883
+Two for the balance sheet.
+
+55
+00:02:51,883 --> 00:02:54,963
+For the other statements, generally three.
+
+56
+00:02:54,963 --> 00:02:59,083
+But a smaller reporting company
+gives two years of everything.
+
+57
+00:02:59,083 --> 00:03:02,483
+It can also leave out Item 7A altogether.
+
+58
+00:03:02,483 --> 00:03:06,203
+It can't leave out MD&A or the statements.
+
+59
+00:03:06,203 --> 00:03:10,523
+There's one more size rule, and
+it's about internal control.
+
+60
+00:03:10,523 --> 00:03:15,883
+Management has to report on it in
+every 10-K after the company's first.
+
+61
+00:03:15,883 --> 00:03:19,683
+The auditor's own report on
+it is called an attestation,
+
+62
+00:03:19,683 --> 00:03:22,503
+and only the bigger companies need that:
+
+63
+00:03:22,503 --> 00:03:25,363
+accelerated and large accelerated filers.
+
+64
+00:03:25,363 --> 00:03:27,455
+We'll get to what those are in a minute.
+
+65
+00:03:28,155 --> 00:03:31,672
+The 10-Q is a shorter
+version of the same thing.
+
+66
+00:03:31,672 --> 00:03:35,032
+The statements come first
+here, so they're Item 1.
+
+67
+00:03:35,032 --> 00:03:36,472
+They're condensed.
+
+68
+00:03:36,472 --> 00:03:42,952
+MD&A is Item 2, and it covers what's
+changed since the last annual report.
+
+69
+00:03:42,952 --> 00:03:45,192
+Market risk is Item 3.
+
+70
+00:03:45,192 --> 00:03:47,672
+And the auditor does less work.
+
+71
+00:03:47,672 --> 00:03:49,672
+A 10-Q isn't audited.
+
+72
+00:03:49,672 --> 00:03:50,872
+It's reviewed.
+
+73
+00:03:50,872 --> 00:03:55,192
+So if an answer says that a
+10-Q is audited, cross it out.
+
+74
+00:03:55,352 --> 00:03:58,152
+Now, what does a 10-Q compare?
+
+75
+00:03:58,312 --> 00:04:00,232
+Take Grizzly's third quarter.
+
+76
+00:04:00,232 --> 00:04:04,072
+The income statement shows the
+quarter, and the nine months to date.
+
+77
+00:04:04,072 --> 00:04:07,432
+Beside them, it shows the
+same periods last year.
+
+78
+00:04:07,432 --> 00:04:10,792
+The cash flow statement
+shows only the nine months.
+
+79
+00:04:10,792 --> 00:04:12,872
+But the balance sheet is different.
+
+80
+00:04:12,872 --> 00:04:14,872
+You'd expect last September.
+
+81
+00:04:14,872 --> 00:04:17,918
+It's compared with December
+31, the end of last year,
+
+82
+00:04:17,918 --> 00:04:21,103
+because that's the last
+one that was audited.
+
+83
+00:04:21,803 --> 00:04:23,643
+How long do they have?
+
+84
+00:04:23,643 --> 00:04:28,203
+It depends on size, and
+size means public float.
+
+85
+00:04:28,203 --> 00:04:32,321
+That's the market value of the common
+shares in the hands of outsiders,
+
+86
+00:04:32,321 --> 00:04:35,483
+so leave out what the
+officers and directors own.
+
+87
+00:04:35,483 --> 00:04:40,723
+With $700 million or more, you're
+a large accelerated filer.
+
+88
+00:04:40,723 --> 00:04:44,523
+From $75 million up to there, accelerated.
+
+89
+00:04:44,523 --> 00:04:47,243
+Below that, non-accelerated.
+
+90
+00:04:47,243 --> 00:04:50,923
+Now the days, counted from
+the end of the period.
+
+91
+00:04:50,923 --> 00:04:55,203
+For the 10-K, it's 60, 75, and 90.
+
+92
+00:04:55,203 --> 00:04:57,544
+The biggest companies get the least time,
+
+93
+00:04:57,544 --> 00:05:00,523
+because they have the most
+resources to do the work.
+
+94
+00:05:00,523 --> 00:05:04,723
+For the 10-Q, it's 40, 40, and 45.
+
+95
+00:05:04,723 --> 00:05:10,391
+Grizzly has a float of $500
+million, so it's accelerated:
+
+96
+00:05:10,391 --> 00:05:12,523
+75 days, and then 40.
+
+97
+00:05:12,523 --> 00:05:13,803
+One exception.
+
+98
+00:05:13,803 --> 00:05:17,203
+If annual revenue is below $100 million,
+
+99
+00:05:17,203 --> 00:05:20,363
+and the float is below $700 million,
+
+100
+00:05:20,363 --> 00:05:23,563
+the company is a non-accelerated filer,
+
+101
+00:05:23,563 --> 00:05:26,763
+even if its float is over $75 million.
+
+102
+00:05:26,763 --> 00:05:30,916
+So when a question gives you
+revenue, it's there for a reason.
+
+103
+00:05:31,616 --> 00:05:35,376
+That leaves the 8-K,
+and Grizzly's auditor.
+
+104
+00:05:35,536 --> 00:05:38,336
+An 8-K doesn't cover a period.
+
+105
+00:05:38,336 --> 00:05:43,216
+It reports a material event, so
+investors don't have to wait.
+
+106
+00:05:43,216 --> 00:05:44,416
+What counts?
+
+107
+00:05:44,416 --> 00:05:46,016
+A change of auditor.
+
+108
+00:05:46,016 --> 00:05:48,976
+A big acquisition, or a bankruptcy.
+
+109
+00:05:48,976 --> 00:05:52,096
+A director or a top officer who leaves.
+
+110
+00:05:52,096 --> 00:05:56,816
+Or finding out that statements it
+already issued can't be relied on.
+
+111
+00:05:56,976 --> 00:05:58,256
+What doesn't?
+
+112
+00:05:58,256 --> 00:06:02,016
+Hiring a regional manager,
+a drop in the stock price,
+
+113
+00:06:02,016 --> 00:06:05,056
+or the auditor's routine
+review of a quarter.
+
+114
+00:06:05,216 --> 00:06:09,296
+The deadline is generally four
+business days after the event.
+
+115
+00:06:09,296 --> 00:06:13,456
+Grizzly acted on a Thursday,
+so Friday is day one.
+
+116
+00:06:13,456 --> 00:06:14,816
+Skip the weekend.
+
+117
+00:06:14,816 --> 00:06:16,416
+Monday, two.
+
+118
+00:06:16,416 --> 00:06:17,936
+Tuesday, three.
+
+119
+00:06:17,936 --> 00:06:20,096
+And on Wednesday, it's due.
+
+120
+00:06:20,256 --> 00:06:23,616
+So no, the news can't wait until November.
+
+121
+00:06:23,856 --> 00:06:26,416
+There's one event with a different clock.
+
+122
+00:06:26,416 --> 00:06:30,976
+When a company is hacked, it may
+not know right away how bad it is.
+
+123
+00:06:30,976 --> 00:06:35,194
+So the four days start when it
+decides that the attack is material,
+
+124
+00:06:35,194 --> 00:06:36,976
+not when it finds it.
+
+125
+00:06:36,976 --> 00:06:38,976
+But it can't put off deciding.
+
+126
+00:06:38,976 --> 00:06:42,173
+It has to do that without
+unreasonable delay.
+
+127
+00:06:42,873 --> 00:06:45,508
+Here are all three on one screen.
+
+128
+00:06:45,668 --> 00:06:49,704
+The 10-K covers the
+year, it's audited, and
+
+129
+00:06:49,704 --> 00:06:52,948
+it's due in 60, 75, or 90 days.
+
+130
+00:06:53,108 --> 00:06:58,597
+The 10-Q covers each of the first
+three quarters, it's reviewed,
+
+131
+00:06:58,597 --> 00:07:00,788
+and it's due in 40 or 45.
+
+132
+00:07:00,788 --> 00:07:03,668
+And the 8-K covers a material event.
+
+133
+00:07:03,668 --> 00:07:06,308
+It usually has no financial statements,
+
+134
+00:07:06,308 --> 00:07:08,899
+and it's due in four business days.
+
+135
+00:07:09,599 --> 00:07:11,756
+Now you try one from the book.
+
+136
+00:07:11,756 --> 00:07:14,716
+Polar Co. is hit by ransomware.
+
+137
+00:07:14,716 --> 00:07:18,716
+You'll see three dates, and only
+one of them starts the clock.
+
+138
+00:07:18,716 --> 00:07:21,132
+Stop the video here, and work it out.
+
+139
+00:07:29,832 --> 00:07:31,239
+Put the three dates in a row.
+
+140
+00:07:31,239 --> 00:07:35,052
+On April 20, Polar discovers the attack.
+
+141
+00:07:35,052 --> 00:07:39,052
+On May 6, it decides that
+the attack is material.
+
+142
+00:07:39,052 --> 00:07:42,052
+And on June 30, the quarter ends.
+
+143
+00:07:42,052 --> 00:07:44,146
+A cyberattack goes on an 8-K,
+
+144
+00:07:44,146 --> 00:07:48,972
+and the four days start when the
+company decides that it's material.
+
+145
+00:07:48,972 --> 00:07:54,092
+So the 8-K is due four
+business days after May 6.
+
+146
+00:07:54,092 --> 00:07:56,092
+Now the wrong answers.
+
+147
+00:07:56,092 --> 00:07:59,041
+April 20 is when Polar found the attack,
+
+148
+00:07:59,041 --> 00:08:02,599
+and it still had to work
+out how serious it was.
+
+149
+00:08:02,599 --> 00:08:06,332
+The 10-Q would make
+investors wait for months.
+
+150
+00:08:06,332 --> 00:08:09,569
+And the 10-K does have
+a cybersecurity item,
+
+151
+00:08:09,569 --> 00:08:14,572
+but it describes how Polar manages
+that kind of risk in general.
+
+152
+00:08:14,572 --> 00:08:17,550
+It isn't where a new attack gets reported.
+
+153
+00:08:18,250 --> 00:08:19,514
+Those are the three forms.
+
+154
+00:08:19,514 --> 00:08:22,575
+The full chapter is free on cpabear.com,
+
+155
+00:08:22,575 --> 00:08:27,170
+along with practice questions
+and a simulation on this topic.
+
+156
+00:08:27,170 --> 00:08:31,790
+In the next video, we'll take the
+one number that every public company
+
+157
+00:08:31,790 --> 00:08:35,450
+has to put on its income
+statement: earnings per share.
+
+158
+00:08:35,450 --> 00:08:36,465
+See you there.

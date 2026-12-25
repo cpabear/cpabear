@@ -1,0 +1,668 @@
+1
+00:00:00,600 --> 00:00:04,810
+In May 2024, Nvidia made an announcement.
+
+2
+00:00:04,810 --> 00:00:09,770
+For every share of stock you
+owned, you'd get nine more, free.
+
+3
+00:00:09,770 --> 00:00:13,930
+So a stockholder with 10
+shares ends up with 100.
+
+4
+00:00:13,930 --> 00:00:17,610
+The next dividend was $0.10
+a share before the split,
+
+5
+00:00:17,610 --> 00:00:20,810
+and that's the same as
+$0.01 a share after it.
+
+6
+00:00:20,810 --> 00:00:24,130
+Either way, this
+stockholder gets a dollar.
+
+7
+00:00:24,130 --> 00:00:28,170
+So what did all those new shares
+really give this stockholder?
+
+8
+00:00:28,170 --> 00:00:29,130
+Nothing.
+
+9
+00:00:29,130 --> 00:00:32,650
+It's the same ownership,
+cut into more pieces.
+
+10
+00:00:32,650 --> 00:00:36,090
+Sometimes a company really
+does give something away.
+
+11
+00:00:36,090 --> 00:00:40,449
+In this video, you'll learn to tell
+the difference, with cash dividends,
+
+12
+00:00:40,449 --> 00:00:43,715
+property dividends, stock
+dividends, and splits.
+
+13
+00:00:44,415 --> 00:00:46,095
+Start with cash.
+
+14
+00:00:46,255 --> 00:00:49,811
+Panda Industries has
+100,000 shares outstanding,
+
+15
+00:00:49,811 --> 00:00:53,695
+and its board declares a
+dividend of $3 a share.
+
+16
+00:00:53,695 --> 00:00:56,495
+That's $300,000.
+
+17
+00:00:56,495 --> 00:00:59,295
+A cash dividend comes with three dates.
+
+18
+00:00:59,295 --> 00:01:01,775
+On March 1, the board declares it.
+
+19
+00:01:01,775 --> 00:01:06,495
+From that moment, Panda owes the
+money, so debit retained earnings,
+
+20
+00:01:06,495 --> 00:01:08,655
+and credit dividends payable.
+
+21
+00:01:08,655 --> 00:01:12,335
+On March 20, Panda checks
+who owns the shares.
+
+22
+00:01:12,335 --> 00:01:15,295
+That's the record date,
+and there's no entry.
+
+23
+00:01:15,295 --> 00:01:18,175
+And on April 15, the cash goes out.
+
+24
+00:01:18,175 --> 00:01:20,895
+Debit the payable, and credit cash.
+
+25
+00:01:20,895 --> 00:01:24,255
+Notice that the second
+entry doesn't touch equity.
+
+26
+00:01:24,255 --> 00:01:29,135
+Here's Panda's equity before all
+this, $2,000,000 in three parts.
+
+27
+00:01:29,135 --> 00:01:32,495
+We'll come back to this picture
+for every kind of dividend.
+
+28
+00:01:32,495 --> 00:01:36,596
+The cash dividend takes $300,000
+out of retained earnings,
+
+29
+00:01:36,596 --> 00:01:38,255
+and out of the total.
+
+30
+00:01:38,255 --> 00:01:41,425
+And it happens on the day that
+the dividend is declared,
+
+31
+00:01:41,425 --> 00:01:43,215
+not on the day it's paid.
+
+32
+00:01:43,375 --> 00:01:44,415
+One more thing.
+
+33
+00:01:44,415 --> 00:01:49,269
+Dividends go only to outstanding
+shares, so if you see treasury shares,
+
+34
+00:01:49,269 --> 00:01:51,017
+take them out first.
+
+35
+00:01:51,717 --> 00:01:54,483
+What if the dividend is bigger than that?
+
+36
+00:01:54,483 --> 00:01:57,911
+Say that Panda declares $1,200,000,
+
+37
+00:01:57,911 --> 00:02:02,803
+but it has only $1,000,000
+of retained earnings.
+
+38
+00:02:02,803 --> 00:02:05,956
+The first $1,000,000 is
+a share of the profits,
+
+39
+00:02:05,956 --> 00:02:09,443
+so it comes out of retained
+earnings, as usual.
+
+40
+00:02:09,603 --> 00:02:15,203
+But the last $200,000 can't be profits,
+because there aren't any left.
+
+41
+00:02:15,363 --> 00:02:19,763
+Panda is handing its stockholders
+some of their own investment back.
+
+42
+00:02:19,763 --> 00:02:24,323
+That part is a liquidating
+dividend, and it comes out of APIC.
+
+43
+00:02:24,323 --> 00:02:29,363
+The payable is still the full $1,200,000.
+
+44
+00:02:29,363 --> 00:02:33,420
+And the rule is the same if the board
+simply says that part of a dividend
+
+45
+00:02:33,420 --> 00:02:35,081
+is a return of capital.
+
+46
+00:02:35,781 --> 00:02:38,499
+A dividend doesn't have to be cash.
+
+47
+00:02:38,659 --> 00:02:42,579
+Say that Panda gives its stockholders
+some investments instead.
+
+48
+00:02:42,579 --> 00:02:48,789
+They're on its books at $120,000,
+and on the day of the declaration,
+
+49
+00:02:48,789 --> 00:02:51,139
+they're worth $150,000.
+
+50
+00:02:51,139 --> 00:02:54,899
+That's a property dividend,
+and it takes two steps.
+
+51
+00:02:54,899 --> 00:03:00,099
+First, bring the investments up to
+fair value, as if Panda had sold them.
+
+52
+00:03:00,099 --> 00:03:04,859
+That's a gain of $30,000,
+and it goes in net income.
+
+53
+00:03:04,859 --> 00:03:10,419
+Then record the dividend at
+that fair value, $150,000.
+
+54
+00:03:10,419 --> 00:03:15,259
+When the investments go out, debit
+the payable, and credit investments.
+
+55
+00:03:15,259 --> 00:03:18,339
+The day that counts is
+the declaration date.
+
+56
+00:03:18,339 --> 00:03:22,339
+If the value changes before
+they're handed over, ignore it.
+
+57
+00:03:22,339 --> 00:03:24,739
+Now look at what happens to equity.
+
+58
+00:03:24,739 --> 00:03:32,259
+The gain raises it by $30,000, and
+the dividend lowers it by $150,000.
+
+59
+00:03:32,259 --> 00:03:34,540
+So the net change is $120,000,
+
+60
+00:03:34,540 --> 00:03:39,134
+which is just what the investments
+were on the books for.
+
+61
+00:03:39,834 --> 00:03:43,806
+Now the other kind of dividend,
+where stockholders get more stock.
+
+62
+00:03:43,806 --> 00:03:47,406
+Panda gives everyone 10% more shares.
+
+63
+00:03:47,406 --> 00:03:49,052
+What leaves the company?
+
+64
+00:03:49,052 --> 00:03:50,149
+Nothing.
+
+65
+00:03:50,149 --> 00:03:52,566
+There's no cash and no property.
+
+66
+00:03:52,566 --> 00:03:54,997
+And if everyone gets 10% more,
+
+67
+00:03:54,997 --> 00:03:58,526
+everyone still owns the
+same slice of Panda.
+
+68
+00:03:58,526 --> 00:04:01,833
+So the total stays at $2,000,000.
+
+69
+00:04:01,833 --> 00:04:05,817
+An amount just moves from one
+part of equity to another.
+
+70
+00:04:05,817 --> 00:04:11,006
+It comes out of retained earnings, and
+it goes into common stock and APIC.
+
+71
+00:04:11,006 --> 00:04:12,366
+That's the green part.
+
+72
+00:04:12,366 --> 00:04:14,414
+But how much moves?
+
+73
+00:04:14,414 --> 00:04:18,840
+If the new shares are less than
+20% to 25% of the old ones,
+
+74
+00:04:18,840 --> 00:04:23,214
+it's a small stock dividend,
+and you use their fair value.
+
+75
+00:04:23,214 --> 00:04:28,174
+The idea is that so few new shares
+won't change the market price.
+
+76
+00:04:28,174 --> 00:04:32,846
+10% of 100,000 shares is 10,000 new ones.
+
+77
+00:04:32,846 --> 00:04:39,006
+The stock is at $30, so $300,000
+comes out of retained earnings.
+
+78
+00:04:39,006 --> 00:04:43,753
+The par goes to an account called
+common stock dividend distributable.
+
+79
+00:04:43,753 --> 00:04:47,433
+That's $5 a share, or $50,000.
+
+80
+00:04:47,433 --> 00:04:51,326
+The other $250,000 goes to APIC.
+
+81
+00:04:51,326 --> 00:04:54,206
+And that long account name is a trap.
+
+82
+00:04:54,206 --> 00:04:58,476
+It sounds like something Panda
+owes, but it's part of equity,
+
+83
+00:04:58,476 --> 00:05:02,606
+because Panda will never use
+its assets to settle it.
+
+84
+00:05:02,606 --> 00:05:06,114
+When the shares go out, it
+turns into common stock.
+
+85
+00:05:06,814 --> 00:05:10,927
+Now start over, and make
+the stock dividend 50%.
+
+86
+00:05:10,927 --> 00:05:15,807
+That's more than 20% to
+25%, so it's a large one.
+
+87
+00:05:15,807 --> 00:05:20,176
+With that many new shares around,
+the market price will probably drop,
+
+88
+00:05:20,176 --> 00:05:23,487
+so today's price isn't
+a good measure anymore.
+
+89
+00:05:23,487 --> 00:05:25,407
+Use par instead.
+
+90
+00:05:25,407 --> 00:05:31,967
+50,000 new shares, at
+$5 of par, is $250,000.
+
+91
+00:05:31,967 --> 00:05:36,287
+That comes out of retained earnings,
+and it all goes to common stock.
+
+92
+00:05:36,287 --> 00:05:40,447
+APIC doesn't move, because there's
+nothing above par to put there.
+
+93
+00:05:40,607 --> 00:05:43,727
+And the total is still $2,000,000.
+
+94
+00:05:44,047 --> 00:05:48,263
+So a large stock dividend can
+move less money than a small one,
+
+95
+00:05:48,263 --> 00:05:50,376
+and that surprises people.
+
+96
+00:05:51,076 --> 00:05:55,636
+That leaves the stock split,
+and it isn't a dividend at all.
+
+97
+00:05:55,876 --> 00:05:58,916
+Say that Panda splits its stock 2 for 1.
+
+98
+00:05:58,916 --> 00:06:02,516
+The 100,000 shares become 200,000.
+
+99
+00:06:02,516 --> 00:06:07,156
+The $5 par is cut in half, to $2.50.
+
+100
+00:06:07,156 --> 00:06:12,996
+Multiply them, and common stock
+is $500,000 before and after.
+
+101
+00:06:12,996 --> 00:06:16,436
+Not one account changes,
+so there's no entry.
+
+102
+00:06:16,436 --> 00:06:18,676
+Panda just makes a memo of it.
+
+103
+00:06:18,676 --> 00:06:20,676
+There's one catch, though.
+
+104
+00:06:20,676 --> 00:06:25,036
+If a company calls it a split,
+but leaves the par value alone,
+
+105
+00:06:25,036 --> 00:06:27,316
+then total par does go up.
+
+106
+00:06:27,316 --> 00:06:30,036
+That's a split in the form of a dividend.
+
+107
+00:06:30,036 --> 00:06:32,878
+Move the par of the new
+shares to common stock,
+
+108
+00:06:32,878 --> 00:06:35,587
+the same way as a large stock dividend.
+
+109
+00:06:36,287 --> 00:06:37,803
+Here they all are, side by side.
+
+110
+00:06:37,803 --> 00:06:41,616
+Panda starts with equity of $2,000,000.
+
+111
+00:06:41,616 --> 00:06:45,683
+A cash dividend takes the cash
+out of retained earnings.
+
+112
+00:06:45,683 --> 00:06:49,764
+A property dividend takes out what
+the property was on the books for,
+
+113
+00:06:49,764 --> 00:06:51,243
+once you count the gain.
+
+114
+00:06:51,243 --> 00:06:55,611
+In both, assets leave the
+company, so the total falls.
+
+115
+00:06:55,611 --> 00:06:59,883
+A small stock dividend moves the
+fair value of the new shares.
+
+116
+00:06:59,883 --> 00:07:02,416
+A large one moves only their par.
+
+117
+00:07:02,416 --> 00:07:05,243
+And a split moves nothing.
+
+118
+00:07:05,243 --> 00:07:08,523
+In all three of those,
+the total doesn't change.
+
+119
+00:07:08,523 --> 00:07:10,670
+Only the number of shares does.
+
+120
+00:07:11,371 --> 00:07:13,672
+Now you try one from the book.
+
+121
+00:07:13,672 --> 00:07:16,215
+Cub Entertainment declares
+a stock dividend,
+
+122
+00:07:16,215 --> 00:07:20,232
+and the question gives you three
+different prices for its stock.
+
+123
+00:07:20,392 --> 00:07:23,912
+First, decide whether it's small or large.
+
+124
+00:07:23,912 --> 00:07:25,912
+Then pick the right price.
+
+125
+00:07:25,912 --> 00:07:28,363
+Stop the video here, and work it out.
+
+126
+00:07:37,063 --> 00:07:39,125
+Small or large?
+
+127
+00:07:39,125 --> 00:07:44,525
+It's 15%, so it's small,
+and that means fair value.
+
+128
+00:07:44,525 --> 00:07:49,485
+15% of 200,000 shares is 30,000 new ones.
+
+129
+00:07:49,485 --> 00:07:51,045
+Now pick the price.
+
+130
+00:07:51,045 --> 00:07:55,925
+$10 is what the stock was first
+issued for, and that's history.
+
+131
+00:07:55,925 --> 00:08:00,805
+$16 is the price after the shares
+went out, and that's too late.
+
+132
+00:08:00,805 --> 00:08:05,445
+You want the price on the
+day of the declaration, $18.
+
+133
+00:08:05,445 --> 00:08:12,525
+So 30,000 shares, times $18, is $540,000.
+
+134
+00:08:12,645 --> 00:08:14,805
+Now the wrong answers.
+
+135
+00:08:14,805 --> 00:08:18,565
+Zero treats it as a split,
+with nothing but a memo.
+
+136
+00:08:18,565 --> 00:08:21,960
+$60,000 is only the $2
+par on the new shares,
+
+137
+00:08:21,960 --> 00:08:25,845
+and that would be right for
+a large stock dividend.
+
+138
+00:08:25,845 --> 00:08:30,725
+And $480,000 is only the
+part that goes to APIC.
+
+139
+00:08:30,725 --> 00:08:34,630
+Retained earnings gives up the
+whole amount, par included.
+
+140
+00:08:35,330 --> 00:08:38,290
+That's what a company can
+give its stockholders.
+
+141
+00:08:38,290 --> 00:08:43,367
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+142
+00:08:43,367 --> 00:08:47,598
+and a simulation with a cash
+dividend, a property dividend,
+
+143
+00:08:47,598 --> 00:08:50,770
+and a return of capital, all in one year.
+
+144
+00:08:50,770 --> 00:08:53,837
+In the next video, we'll
+leave corporations behind,
+
+145
+00:08:53,837 --> 00:08:57,970
+and look at partnerships, where
+every owner has a capital account.
+
+146
+00:08:57,970 --> 00:08:59,033
+See you there.
