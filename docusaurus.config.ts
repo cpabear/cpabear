@@ -152,9 +152,11 @@ const config: Config = {
     "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap",
     // Body text (see --cpab-font-body in src/css/custom.css)
     "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap",
-    // The exam sections' codes (.cpab-code in src/css/custom.css): the font's
-    // widest cut, with the letters of the six codes alone, about 3 KB
-    "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,400..600&display=swap&text=ABCDEFGIPRSTU",
+    // The exam sections' codes (.cpab-code in src/css/custom.css). For now, all
+    // of Archivo, to try it on other text: every width (62% to 125%), weight,
+    // and letter, about 90 KB for Latin. The codes alone need 3 KB:
+    // family=Archivo:wdth,wght@125,400..600&display=swap&text=ABCDEFGIPRSTU
+    "https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap",
     {
       href: "https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css",
       type: "text/css",
