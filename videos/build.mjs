@@ -669,7 +669,7 @@ const board = (lines, start, end, last) => {
     const [time, args] = takeCue(b.args);
     return BLOCKS[b.kind](args, b.items, time ?? begin + (head ? 0.15 : 0), width, b.raw);
   }).join("\n");
-  let html = "";
+  const parts = []; // the board from top to bottom, each part with its kind
   let row = null;
   const flush = () => {
     if (!row) return;
@@ -677,7 +677,7 @@ const board = (lines, start, end, last) => {
     const wl = Math.round((1680 - 120) * (leftShare / 100)), wr = 1680 - 120 - wl;
     // Two sections of the same kind get a thin line between them. A drawing or a document marks its own edge.
     const alike = row.left.list[0]?.kind === row.right.list[0]?.kind && ["cap", "big", "text", "note", "list", "eq", "table", "journal", "statement"].includes(row.left.list[0]?.kind);
-    html += `<div class="row${alike ? " alike" : ""}"><div class="col" style="width:${wl}px">${drawn(row.left.list, wl)}</div><div class="col" style="width:${wr}px">${drawn(row.right.list, wr)}</div></div>`;
+    parts.push(["row", `<div class="row${alike ? " alike" : ""}"><div class="col" style="width:${wl}px">${drawn(row.left.list, wl)}</div><div class="col" style="width:${wr}px">${drawn(row.right.list, wr)}</div></div>`]);
     row = null;
   };
   for (const b of blocks) {
@@ -689,9 +689,13 @@ const board = (lines, start, end, last) => {
         row ??= { left: { list: [] }, right: { list: [] } };
         if (b.share) row[b.area].share = b.share;
       }
-    } else if (b.area === "full" || !b.area) { flush(); html += drawn([b], 1680); } else row[b.area].list.push(b);
+    } else if (b.area === "full" || !b.area) { flush(); parts.push([b.kind, drawn([b], 1680)]); } else row[b.area].list.push(b);
   }
   flush();
+  // The website's short wave before the last part, for a board that turns out to have the room (see ROOMY). None after words that lead into a figure, or before its caption.
+  const leads = ["big", "text", "note", "list", "eq", "cap", "small"], [before, final] = parts.slice(-2).map(([kind]) => kind);
+  if (final && !leads.includes(before) && !["cap", "small"].includes(final)) parts.splice(-1, 0, ["wave", `<svg class="wave" viewBox="0 0 78.67 8"${fx(begin, "fade")}><path aria-hidden="true" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" /></svg>`]);
+  const html = parts.map(([, part]) => part).join("");
   const [ht, title] = head ? takeCue(head.args) : [null, ""];
   const asks = scenes.findIndex((s) => s.id === "question");
   const striped = strips && stripHTML.length && scene.id !== "hook" && (asks < 0 || scenes.indexOf(scene) < asks);
@@ -805,7 +809,8 @@ await ruler.addInitScript(() => (window.MEASURING = true));
 await ruler.goto(`file://${page}`);
 await ruler.evaluate(() => document.fonts.ready);
 await ruler.addStyleTag({ content: ".hl, mark > i { display: none !important; }" }); // a highlight reaches past its text on purpose
-const sizes = await ruler.evaluate(() => {
+const ROOMY = 200; // a board with this many pixels to spare gets a wave as its separator
+const sizes = await ruler.evaluate((ROOMY) => {
   const result = {};
   const crowds = (el) => el.nextElementSibling && el.getBoundingClientRect().right > el.nextElementSibling.getBoundingClientRect().left - 20; // a bar's label runs into the next
   for (const box of document.querySelectorAll(".board")) {
@@ -834,7 +839,11 @@ const sizes = await ruler.evaluate(() => {
     const head = box.querySelector(".head");
     const wraps = head && head.getBoundingClientRect().height > 90;
     let used = 0;
-    if (!asked) for (const el of body.children) used += el.getBoundingClientRect().height + 60;
+    const own = asked ? [] : [...body.children].filter((el) => !el.matches(".wave")), box2 = own.map((el) => el.getBoundingClientRect());
+    const roomy = own.length > 0 && body.clientHeight - (Math.max(...box2.map((r) => r.bottom)) - Math.min(...box2.map((r) => r.top))) >= ROOMY;
+    // One wave to a board: across it above the last part, or else upright between two sections side by side.
+    const waved = !roomy ? "" : own.length < body.children.length ? " waved" : [...body.querySelectorAll(".row.alike, .buckets")].some((el) => el.children.length === 2) ? " upright" : "";
+    for (const el of own) used += el.getBoundingClientRect().height + 60;
     const why = [];
     if (k < bottom) { // say what does not fit
       const edge = body.getBoundingClientRect();
@@ -844,22 +853,22 @@ const sizes = await ruler.evaluate(() => {
         if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".under > div") && crowds(el)) || (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }
     }
-    result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; ")];
+    result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; "), waved];
   }
   return result;
-});
+}, ROOMY);
 // How much room each choice's explanation takes, which kit.js opens as it comes.
 const room = await ruler.$$eval(".ans", (all) => all.map((a) => (a.querySelector(".sub")?.getBoundingClientRect().height ?? 0).toFixed(1)));
 let choice = 0;
 let final = html.replace(/<div class="ans\b(?!wers)/g, (m) => `${m.replace("<div", `<div data-room="${room[choice++]}"`)}`);
 const startOf = Object.fromEntries([...html.matchAll(/id="(b\d+)" data-start-at="([\d.]+)" data-end-at="([\d.]+)"/g)].map((m) => [m[1], [Number(m[2]), Number(m[3])]]));
-for (const [id, [k, ok, scene0, wraps, share, why]] of Object.entries(sizes)) {
+for (const [id, [k, ok, scene0, wraps, share, why, waved]] of Object.entries(sizes)) {
   const where = `${scene0} (${startOf[id].map((t) => t.toFixed(0)).join("-")} s)`;
   if (!ok) fail(`${where}: too much for one screen even at the smallest size; split it or cut it (${why})`);
   if (ok && k < 1 && share < 1 && id !== `b${boardCount}`) console.log(`note: ${where}: small text (${Math.round(44 * k)}px); with fewer words, or a second board, it would match the others`);
   if (wraps) fail(`${where}: the heading runs onto a second line; shorten it`);
   if (share < 0.34 && startOf[id][1] - startOf[id][0] > 9) fail(`${where}: a mostly empty screen for ${(startOf[id][1] - startOf[id][0]).toFixed(0)} seconds; add to it, or put it on the board before or after`);
-  final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1" style="--k:${k}"`)));
+  final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1${waved}" style="--k:${k}"`)));
 }
 writeFileSync(page, final);
 await tab.goto(`file://${page}`);
