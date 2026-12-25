@@ -72,6 +72,8 @@ const take = (text) => {
   if (/^(blue|lemon|yellow|red|orange) /.test(rest)) fail(`${scene.id}: "${rest.slice(0, 40)}": the colors are green, for what the board is about, and gray and dark for the rest`);
   return { time, flags, color: m?.[1], rest: rest.trim() };
 };
+/** The time a little after a part, for its label, which stays hidden with it if the part is. */
+const after = (time, gap) => (kept.has(time.toFixed(3)) && kept.add((time + gap).toFixed(3)), time + gap);
 const fx = (time, effect = "rise", duration) => ` data-t="${time.toFixed(3)}"${effect === "rise" ? "" : ` data-fx="${effect}"`}${duration ? ` data-d="${duration}"` : ""}${kept.has(time.toFixed(3)) ? " data-hide" : ""}`;
 const icons = join(REPO, "node_modules/lucide-react/dist/esm/icons");
 const icon = (id) => {
@@ -305,7 +307,7 @@ const BLOCKS = {
       const path = Array.from({ length: Math.max(last - from, 1) }, (_, i) => `M${x(from + i) - x(from) + THIN / 2} 0V${TALL}`).join("");
       lines.push(`<svg class="lines ${p.flags.hatch ? "hatch" : (p.color ?? "gray")}" style="left:${px(x(from))}" width="${x(Math.max(last - 1, from)) - x(from) + THIN}" height="${TALL}"${fx(times[n], "sweep")}><path d="${path}" /></svg>`);
       const over = x(from) + Math.max(...p.body.split(/;;|\/\//).map(wideOf)) > width; // a label with no room to its right ends where the bar does
-      if (p.body) labels.push(`<div class="${over ? "at-end" : ""}" style="margin-left:${px(over ? 0 : x(from))}"${fx(times[n] + 0.35, "fade")}>${pair(p.body)}</div>`);
+      if (p.body) labels.push(`<div class="${over ? "at-end" : ""}" style="margin-left:${px(over ? 0 : x(from))}"${fx(after(times[n], 0.35), "fade")}>${pair(p.body)}</div>`);
     });
     for (const mark of marks) {
       const [, value, words] = /^([\d.]+)\s*(.*)$/.exec(mark.rest);
@@ -341,7 +343,7 @@ const BLOCKS = {
         const when = v.tv ?? times[n] + s * 0.15;
         const color = d.color && !series[s] ? d.color : series[s]?.color ?? "gray";
         html += `<div class="colbar" style="left:${px(x)};width:${px(w)};top:${px(LINE + 8 + room - base - tall)};height:${px(tall)};background:${FILLS[color]}"${fx(when, "up")}></div>`;
-        if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall)}"${fx(when + 0.35, "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
+        if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall)}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
         if (stacked) base += tall;
       });
       html += `<div class="lab" style="left:${px(n * slot + 20)};width:${px(slot - 40)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(d.own[0])}</div>`;
@@ -377,7 +379,7 @@ const BLOCKS = {
       const axis = Math.max(low, 0); // a bar is square where it stands on the axis, or hangs from it
       const corners = Math.min(b.from, b.to) <= axis && Math.max(b.from, b.to) > axis ? "8px 8px 0 0" : Math.max(b.from, b.to) === axis ? "0 0 8px 8px" : "8px";
       html += `<div class="brbar" style="border-radius:${corners};left:${px(n * slot + slot * 0.13)};width:${px(slot * 0.74)};top:${px(upper)};height:${px(tall)};background:${FILLS[color]};transform-origin:center ${b.value < 0 && !b.whole ? "top" : "bottom"}"${fx(times[n], "up")}></div>`;
-      html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - LINE - 2)}"${fx(times[n] + 0.3, "fade")}>${b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`}</div>`;
+      html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - LINE - 2)}"${fx(after(times[n], 0.3), "fade")}>${b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`}</div>`;
       html += `<div class="lab" style="left:${px(n * slot + 20)};width:${px(slot - 40)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(b.label)}</div>`;
     });
     return `<div class="plot" style="height:${height + GAP + LINE * Number(o.lines ?? Math.max(...bars.map((b) => linesIn(b.label, slot - 40))))}px;width:${px(width)}">${html}<div class="base" style="top:${px(y(Math.max(low, 0)))}"${fx(t, "fade")}></div></div>`;
