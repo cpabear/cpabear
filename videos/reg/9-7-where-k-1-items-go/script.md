@@ -109,7 +109,7 @@ table | Company | Imani
 - (total) @h5 On her Schedule E | | $16,000
 ```
 
-Let's go back to the guaranteed payment. It's what a partner gets for work, or for lending the company money, no matter how the year turns out. The company deducts it, almost like a wage. But a partner isn't an employee, so there's no W-2. She just reports all of it. That can make for a strange year. Suppose that it rains all summer in 2027. [g1] The company makes only $10,000 before it pays her, [g2] and she still gets her $18,000. [g3] She owns 25%. What does she report? [stop] Stop the video here, and work it out. [pause 8] [work] [h1] The company deducts all $18,000, [h2] and it made only $10,000 before that, [h3] so it has a loss of $8,000. [h4] Her share of that is $2,000. [h5] She reports $18,000 of pay, less $2,000 of loss, and that's $16,000. If you got $18,000, you left out the loss. If you got $20,500, you gave her a share of the profit before she was paid.
+Let's go back to the guaranteed payment. It's what a partner gets for work, or for the use of the money that they put in, no matter how the year turns out. The company deducts it, almost like a wage. But a partner isn't an employee, so there's no W-2. She just reports all of it. That can make for a strange year. Suppose that it rains all summer in 2027. [g1] The company makes only $10,000 before it pays her, [g2] and she still gets her $18,000. [g3] She owns 25%. What does she report? [stop] Stop the video here, and work it out. [pause 8] [work] [h1] The company deducts all $18,000, [h2] and it made only $10,000 before that, [h3] so it has a loss of $8,000. [h4] Her share of that is $2,000. [h5] She reports $18,000 of pay, less $2,000 of loss, and that's $16,000. If you got $18,000, you left out the loss. If you got $20,500, you gave her a share of the profit before she was paid.
 
 ## If it were an S corporation (scorp)
 
@@ -131,10 +131,10 @@ recap
 - @r1 Is it the business itself? | @r1 Schedule E, and so is her pay
 - @r2 Is it from an investment? | @r2 Schedule B or Schedule D
 - @r3 Is it a gift? | @r3 Schedule A, after AGI
-- @r4 Is it cash paid out? | @r4 It isn't income
+- @r4 Is it cash paid out? | @r4 Not income, up to her basis
 ```
 
-So for each line, ask what it is. [r1] If it's the business itself, or a guaranteed payment, it's Schedule E. [r2] Interest and dividends go on Schedule B, and gains go on Schedule D. [r3] A gift goes on Schedule A, so it never touches AGI. [r4] And cash that's paid out isn't income. It only changes her basis.
+So for each line, ask what it is. [r1] If it's the business itself, or a guaranteed payment, it's Schedule E. [r2] Interest and dividends go on Schedule B, and gains go on Schedule D. [r3] A gift goes on Schedule A, so it never touches AGI. [r4] And cash that's paid out isn't income, as long as her basis covers it. It just lowers that basis.
 
 ## Your turn (question)
 

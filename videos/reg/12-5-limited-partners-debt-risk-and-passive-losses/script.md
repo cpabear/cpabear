@@ -49,7 +49,7 @@ stack @sell max=210000 It is from the building's old owner: only $60,000 is at r
 - @s2 (hatch) 150000 $150,000 ;; Not at risk
 ```
 
-Basis was the first limit. Pearl's $75,000 loss fits, easily. The second one is the at-risk limit, and it asks a tougher question. How much could you really lose? Her cash, yes. But nobody can make Pearl pay that mortgage. So a nonrecourse loan normally isn't at risk. There's one big exception, and it's for real estate. [bank] If the loan's for holding real property, it's secured by that property, and it comes from a bank or a government, it counts. [b1] So Pearl has $60,000 of cash, [b2] and $150,000 of mortgage at risk. Now change the lender. [sell] Say that the old owner of the building lent them the money to buy it. That doesn't count, because the lender is the seller. [s1] So she has only her $60,000 at risk, [s2] with exactly the same basis. The exam loves that change. And a loan to buy equipment doesn't count, either.
+Basis was the first limit. Pearl's $75,000 loss fits, easily. The second one is the at-risk limit, and it asks a tougher question. How much could you really lose? Her cash, yes. But nobody can make Pearl pay that mortgage. So a nonrecourse loan normally isn't at risk. There's one big exception, and it's for real estate. [bank] If the loan's for holding real property, it's secured by that property, and it comes from a bank or a government, it counts. [b1] So Pearl has $60,000 of cash, [b2] and $150,000 of mortgage at risk. Now change the lender. [sell] Say that the old owner of the building lent them the money to buy it. That doesn't count, because the lender is the seller. [s1] So she has only her $60,000 at risk, [s2] with exactly the same basis. The exam loves that change. And a nonrecourse loan to buy equipment doesn't count, either.
 
 ## The rental allowance (rental)
 
@@ -78,7 +78,7 @@ table Test | A limited partner can use it
 - @t6 Regular, continuous, and substantial work | @u6 No
 ```
 
-What if Polar ran a restaurant instead? Then the hours do matter. A loss from a business is passive if you don't materially participate in it. Most owners have seven ways to show that they do. A limited partner gets only three. [t1] The first one is working more than 500 hours in the year. [u1] [t2] The second is having done it already, in any 5 of the last 10 years. [u2] [t3] And the third is for personal services, like a law firm, with any 3 earlier years. [u3] The rest are closed, and those are the ones that you'll see as wrong answers. [t4] Working more than 100 hours, with nobody working more, [u4] isn't enough. [t5] Doing nearly all the work [u5] isn't enough. [t6] And being there regularly [u6] isn't enough. So in a business, a limited partner's loss is usually passive, too.
+What if Polar ran a restaurant instead? Then the hours do matter. A loss from a business is passive if you don't materially participate in it. Most owners have seven ways to show that they do. A limited partner gets only three. [t1] The first one is working more than 500 hours in the year. [u1] [t2] The second is having done it already, in any 5 of the last 10 years. [u2] [t3] And the third is for personal services, like a law firm, with any 3 earlier years. [u3] The other four are closed. Here are three that you'll see as wrong answers. [t4] Working more than 100 hours, with nobody working more, [u4] isn't enough. [t5] Doing nearly all the work [u5] isn't enough. [t6] And being there regularly [u6] isn't enough. So in a business, a limited partner's loss is usually passive, too.
 
 ## What a passive loss can touch (offset)
 
@@ -108,7 +108,7 @@ table With the old owner's loan |
 countdown
 ```
 
-Let's put it all together, with one change. The mortgage isn't from a bank this time. It's from the old owner. [a] Pearl put in $60,000, [b] and her share of the mortgage is $150,000. [c] Her share of the loss is $75,000. [d] She has $10,000 of income from the bike shop, where she only invests, [e] and $80,000 of wages. How much of the loss can she deduct this year? [stop] Stop the video here, and work it out. [pause 8]
+Let's put it all together, with two changes. First, the mortgage isn't from a bank this time. It's from the old owner. [a] Pearl put in $60,000, [b] and her share of the mortgage is $150,000. [c] Her share of the loss is $75,000. [d] And second, she has $10,000 of income from that bike shop, where she only invests. [e] She still has her $80,000 of wages. How much of the loss can she deduct this year? [stop] Stop the video here, and work it out. [pause 8]
 
 ## Two limits stop most of it (worked)
 
@@ -144,7 +144,7 @@ So here's a limited partner, on one screen. [r1] Recourse debt [r1b] usually bel
 
 ## Your turn (question)
 
-Now you try one from the book. Four limited partners all worked in the same business, and each of them passes one of the seven tests. But only one of those tests is open to a limited partner. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. It describes four limited partners, and each of them passes one of the seven tests. But only one of those tests is open to a limited partner. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 

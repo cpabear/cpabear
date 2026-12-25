@@ -75,7 +75,7 @@ columns h=330 $ bare lines=2
 note @trap Table rates go on the full cost, every year ;; @tab 20%, 32%, 19.20%, 11.52%, 11.52%, 5.76%
 ```
 
-Now the first year. There are two ways to deduct a lot more of it, Section 179 and bonus depreciation. They're in the next video, so in this one, Koala always turns them both down. [buy] It bought the copier in March, so does it get 10 months? No. It depends on the convention, and for equipment, you start with the half-year convention. Whatever day you bought it, [h] you act as if it was the middle of the year. So it's six months, for a copier from January or from December. [e] $60,000, times 40%, times a half, [e2] is $12,000. That's our first number. [six] Suppose that Koala buys nothing else this year, and look at the whole life of this copier. [y1] After 2026, it still has $48,000 to go. [y2] So 2027 is 40% of that. [y3] 2028 is 40% of what's left after that. [y4] Then straight-line on the rest catches up, and MACRS switches to it. [y6] And since the first year was only half a year, the other half shows up at the end, in a sixth tax year. [trap] On the exam, you'll often get a table of rates. [tab] Use each rate on the full $60,000, not on what's left. The table has already done the shrinking for you.
+Now the first year. There are two ways to deduct a lot more of it, Section 179 and bonus depreciation. They're in the next video, so in this one, Koala always turns them both down. [buy] It bought the copier in March, so does it get 10 months? No. It depends on the convention, and for equipment, you start with the half-year convention. Whatever day you bought it, [h] you act as if it was the middle of the year. So it's six months, for a copier from January or from December. [e] $60,000, times 40%, times a half, [e2] is $12,000. That's our first number. [six] Suppose that Koala buys nothing else this year, and look at the whole life of this copier. [y1] After 2026, it still has $48,000 to go. [y2] So 2027 is 40% of that. [y3] 2028 is 40% of what's left after that. [y4] Then straight-line on the rest catches up, and MACRS switches to it. [y6] And since the first year was only half a year, the other half shows up at the end, in a sixth tax year. If Koala sells it before then, it gets half a year for the year of the sale, too. [trap] On the exam, you'll often get a table of rates. [tab] Use each rate on the full $60,000, not on what's left. The table has already done the shrinking for you.
 
 ## The 40% test (test)
 
@@ -85,12 +85,13 @@ stack max=160000 Bought in 2026: $160,000
 - @n green 100000 $100,000 ;; @pct November: 62.5%
 - @m gray 60000 $60,000 ;; March
 - (mark) @line 64000 40%
-table @out Leave out of the test | Why
-- @o1 Buildings | They have their own convention
-- @o2 Cost expensed under Section 179 | It is already deducted
+table @out Does it count in the test? | Answer
+- @o1 Buildings | No, they have their own convention
+- @o2 Cost expensed under Section 179 | No, it comes off first
+- @o3 Bonus depreciation | Yes, the cost still counts
 ```
 
-But Koala did buy something else. [n] In November, it spent $100,000 on a bigger copier, [m] so that's $160,000 for the year. And here's the weak spot in the half-year convention. You could buy everything in the last week of December, and still get six months. So the law has a test. How much of what you bought this year went into service in the last three months? [pct] For Koala, it's 62.5%. [line] The limit is 40%. If you go over it, you lose the half-year convention, and not only for the late purchase. You lose it for everything in the test. [out] Two things stay out of it. [o1] Buildings do, because they have a convention of their own. [o2] And so does any cost that you've already deducted under Section 179.
+But Koala did buy something else. [n] In November, it spent $100,000 on a bigger copier, [m] so that's $160,000 for the year. And here's the weak spot in the half-year convention. You could buy everything in the last week of December, and still get six months. So the law has a test. How much of what you bought this year went into service in the last three months? [pct] For Koala, it's 62.5%. [line] The limit is 40%. If you go over it, you lose the half-year convention, and not only for the late purchase. You lose it for everything in the test. [out] But some things stay out of it. [o1] Buildings do, because they have a convention of their own. [o2] And so does any cost that you expense under Section 179, because that comes off first. [o3] Bonus depreciation is different. That cost still counts, even if you deduct all of it.
 
 ## The mid-quarter convention (quarter)
 

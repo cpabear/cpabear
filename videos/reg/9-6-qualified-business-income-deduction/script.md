@@ -19,7 +19,7 @@ table In 2026 | Rita | Cole
 - (total) @d Deduction | $12,000 | $0
 ```
 
-Rita and Cole each own a business. In 2026, [a] each of them makes a profit of $120,000. [b] Each of them pays one part-time employee $24,000, [c] and each of them has taxable income of $320,000, because they have other income, too. They're both single. There's a deduction just for owning a business. [d] Rita gets $12,000 of it, and Cole gets nothing. If they'd both made less, they'd both have gotten $24,000. So what did Cole do? He gives advice for a living, and Rita bakes bread. [title] In this video, you'll see where that deduction comes from, and why it depends on two things: how much you make, and what you do.
+Rita and Cole each own a business. In 2026, [a] each of them makes a profit of $120,000. [b] Each of them pays one part-time employee $24,000, [c] and each of them has taxable income of $320,000, because they have other income, too. They're both single. There's a deduction just for owning a business. [d] Rita gets $12,000 of it, and Cole gets nothing. If their other income had been lower, they'd both have gotten $24,000. So what did Cole do? He gives advice for a living, and Rita bakes bread. [title] In this video, you'll see where that deduction comes from, and why it depends on two things: how much you make, and what you do.
 
 ## 20% of the profit (what)
 
@@ -80,7 +80,7 @@ table An SSTB: nothing at the top
 - @s1 :heart-pulse: Doctors and nurses
 - @s2 :scale: Lawyers and accountants
 - @s3 :message-circle: Consultants
-- @s4 :trending-up: Financial advisers and brokers
+- @s4 :trending-up: Financial advisers
 - @s5 :music: Performers and athletes
 [right]
 table Still counts

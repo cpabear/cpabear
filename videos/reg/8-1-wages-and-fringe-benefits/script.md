@@ -79,7 +79,7 @@ table @l1
 eq @box Box 1 so far: | @tot $82,300 + $500 | @sum **= $82,800**
 ```
 
-Then there are the ones with a limit. [care] Koala pays $8,000 for her son's day care. [ex] The rule excludes $7,500, [tx] so the last $500 goes in box 1. That limit went up in 2026. It used to be $5,000, so don't let the old number catch you. Two more work the same way. [l1] Koala can pay up to $5,250 toward her tuition, or her student loans. [l2] And it can pay for a train pass, or for parking, up to a limit for each month. That last one goes up with inflation, so a question should give it to you. The other two, you should know. [box] For Maya, it's just the $500 of child care, [tot] [sum] so box 1 is at $82,800.
+Then there are the ones with a limit. [care] Koala pays $8,000 for her son's day care. [ex] The rule excludes $7,500, [tx] so the last $500 goes in box 1. That limit went up in 2026. It used to be $5,000, so don't let the old number catch you. Two more work the same way. [l1] Koala can pay up to $5,250 toward her tuition, or her student loans. [l2] And it can pay for a train pass, or for parking, up to a limit for each month. That one goes up with inflation, and starting in 2027, so does the $5,250. So a question should give you those two. The $7,500, you should know. [box] For Maya, it's just the $500 of child care, [tot] [sum] so box 1 is at $82,800.
 
 ## A discount (disc)
 

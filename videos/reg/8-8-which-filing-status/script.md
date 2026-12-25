@@ -130,7 +130,7 @@ The last one is Toby. He's never been married, and he lives alone. So he's singl
 # Which status for each of them?
 [left 66]
 list plain
-- @a **Ada**'s husband moved out on September 1. Their son, 7, lives with her.
+- @a **Ada**'s husband moved out on September 1, and won't file jointly. Their son, 7, lives with her.
 - @b **Ben**'s wife died in March. He has no children, and has not remarried.
 - @c **Cora** has never married. She supports her boyfriend, who lives with her.
 [right]

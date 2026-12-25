@@ -50,7 +50,7 @@ stack @pay max=8000 One year: $8,000
 - @y green 3000 $3,000 ;; Taxed
 ```
 
-So how do you split it? Look at the whole deal first. Alma paid $100,000 for the annuity, and it pays her $8,000 a year, for the rest of her life. Nobody knows how long that is, so the IRS has a table, and it says 20 years. [tot] That's $160,000. [own] $100,000 of it is just her own money coming back. [inc] The other $60,000 is income. [p] So her share is 100 over 160, [p2] or 62.5%. Now use that on every payment. [pay] Out of $8,000, [x] $5,000 is her own money, so it isn't taxed. [y] $3,000 is.
+So how do you split it? Look at the whole deal first. Alma paid $100,000 for the annuity, and it pays her $8,000 a year, for the rest of her life. Nobody knows how long that is, so the IRS has a table. Alma was 65 when the payments started, and for that age, it says 20 years. [tot] That's $160,000. [own] $100,000 of it is just her own money coming back. [inc] The other $60,000 is income. [p] So her share is 100 over 160, [p2] or 62.5%. Now use that on every payment. [pay] Out of $8,000, [x] $5,000 is her own money, so it isn't taxed. [y] $3,000 is.
 
 ## What if she lives longer? (long)
 
@@ -175,13 +175,13 @@ So let's put Alma's year together. [t] $66,000 came in. [p] The pension and the 
 # Tax it once, and test Social Security
 recap
 - @r1 Was it taxed going in? | @r1b If not, all of it is taxed now
-- @r2 A Roth, after 5 years | @r2b Comes out free
+- @r2 A Roth, at 59 1/2, after 5 years | @r2b Comes out free
 - @r3 An annuity | @r3b What she paid ÷ what she expects
-- @r4 Social Security | @r4b Count city bonds, and half of it
+- @r4 Social Security | @r4b City bonds count, and half the benefits
 - @r5 The most that can be taxed | @r5b 85% of the benefits
 ```
 
-Here's the short version. [r1] Was the money taxed going in? [r1b] If it wasn't, it's all taxed now. [r2] A Roth was, [r2b] so after 5 years, it comes out free. [r3] An annuity is a mix, [r3b] so divide what she paid by what she expects to get. [r4] For Social Security, [r4b] add up the other income, the tax-exempt interest, and half of the benefits. Then see how far it goes past the lines. [r5] And [r5b] never tax more than 85% of it.
+Here's the short version. [r1] Was the money taxed going in? [r1b] If it wasn't, it's all taxed now. [r2] A Roth was, [r2b] so once she's 59 and a half, and it's been 5 years, it comes out free. [r3] An annuity is a mix, [r3b] so divide what she paid by what she expects to get. [r4] For Social Security, [r4b] add up the other income, the tax-exempt interest, and half of the benefits. Then see how far it goes past the lines. [r5] And [r5b] never tax more than 85% of it.
 
 ## Your turn (question)
 
@@ -210,4 +210,4 @@ Start with the whole deal. [a] $500 a month, for 17 and a half years, is $105,00
 
 ## Where to go next (outro)
 
-So tax the money once, and give Social Security a test of its own. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a pension, an annuity, a few IRAs, and a married couple's Social Security. [next] In the next video, somebody gets hurt, sues, and wins. We'll go through the check, one part at a time, and see what's income. [date] See you there.
+So tax the money once, and give Social Security a test of its own. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a pension, an annuity, a few IRAs, and a married couple's Social Security. [next] In the next video, somebody gets hurt, sues, and gets a check. We'll go through it, one part at a time, and see what's income. [date] See you there.

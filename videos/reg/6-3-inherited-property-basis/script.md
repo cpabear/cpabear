@@ -50,7 +50,7 @@ table If Otis | The $20,000 loss
 - @t3 Sells it himself, now | @t3a Goes on his own return
 ```
 
-Now here's the part that people forget. [cost] Otis has some Polar stock, too. He paid $50,000 for it, [now] and it's down to $30,000. If he still has it when he dies, Ruby's basis is $30,000. It's a step-down. [gone] And the $20,000 that he lost is never deducted, by anybody. [t1] So if he leaves her this stock, [t1a] the loss is gone. [t2] What if he gives it to her while he's alive? [t2a] That won't save it. You saw why last time. You can't give somebody else your loss. [t3] The one way to use it is for Otis to sell the stock himself, [t3a] and take the loss on his own return. So with property that's gone up, it can pay to hold on. With property that's gone down, it can pay to sell.
+Now here's the part that people forget. [cost] Otis has some Polar stock, too. He paid $50,000 for it, [now] and it's down to $30,000. If he still has it when he dies, Ruby's basis is $30,000. It's a step-down. [gone] And the $20,000 that he lost is never deducted, by anybody. [t1] So if he leaves her this stock, [t1a] the loss is gone. [t2] What if he gives it to her while he's alive? [t2a] That won't save it. You saw why last time. You can't give somebody else your loss. [t3] The simple way to use it is for Otis to sell the stock himself, [t3a] and take the loss on his own return. So with property that's gone up, it can pay to hold on. With property that's gone down, it can pay to sell.
 
 ## Always long-term (hold)
 
@@ -125,6 +125,7 @@ Let's try it with three things that Otis leaves her. [a] There's some land, [b] 
 
 ```screen
 # When one spouse dies, does half step up, or all?
+text @cab The cabin cost $160,000, and it's worth $400,000 when Otis dies
 stack @j max=400000 Joint tenants: her basis is $280,000
 - @j1 gray 80000 $80,000 ;; Half the cost
 - @j2 green 200000 $200,000 ;; Half the value
@@ -132,7 +133,7 @@ stack @cp max=400000 Community property: her basis is $400,000
 - @cp1 green 400000 $400,000 ;; All of the value
 ```
 
-One more. Otis and his wife, Pearl, own a cabin together. It cost $160,000, and it's worth $400,000 when he dies. What's Pearl's basis now? It depends on how they owned it. [j] Say that they're joint tenants, with a right of survivorship. Then half of the cabin is in his estate, no matter who paid for it, and only that half gets a new basis. [j1] Her own half stays at half of the cost, $80,000. [j2] His half goes to half of the value, $200,000. So she's at $280,000. [cp] But in some states, such as California and Texas, a couple's property can be community property. As long as at least half of it is in his estate, [cp1] both halves get a new basis, even the half that was already hers. So she starts at $400,000.
+One more. Otis and his wife, Pearl, own a cabin together. [cab] It cost $160,000, and it's worth $400,000 when he dies. What's Pearl's basis now? It depends on how they owned it. [j] Say that they're joint tenants, with a right of survivorship. Then half of the cabin is in his estate, no matter who paid for it, and only that half gets a new basis. [j1] Her own half stays at half of the cost, $80,000. [j2] His half goes to half of the value, $200,000. So she's at $280,000. [cp] But in some states, such as California and Texas, a couple's property can be community property. As long as at least half of it is in his estate, [cp1] both halves get a new basis, even the half that was already hers. So she starts at $400,000.
 
 ## All of it on one screen (recap)
 

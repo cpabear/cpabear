@@ -35,7 +35,7 @@ cards
 note @boat What the agent found at Koala ;; $300,000 for a boat: not a business expense
 ```
 
-Let's go back to the start. The IRS picks returns in a few ways. Sometimes a computer score says that it looks unusual. Sometimes a W-2 or a 1099 doesn't match. And sometimes it's just random. Then there are three ways to look at it. [c] The smallest one is by mail, about one item. [o] The next is at an IRS office, and you bring your records. [f] And the biggest one is a field audit, where a revenue agent comes to you and goes through the books. That's what Koala got. [boat] And the agent found a $300,000 deduction for a boat. Koala says that it's for meeting customers. The agent says that it's for fishing. At a 21% rate, that deduction is worth $63,000 of tax.
+Let's go back to the start. The IRS picks returns in a few ways. Sometimes a computer score says that one looks unusual. Sometimes a W-2 or a 1099 doesn't match. And sometimes it's just random. Then there are three ways to look at it. [c] The smallest one is by mail, about one item. [o] The next is at an IRS office, and you bring your records. [f] And the biggest one is a field audit, where a revenue agent comes to you and goes through the books. That's what Koala got. [boat] And the agent found a $300,000 deduction for a boat. Koala says that it's for meeting customers. The agent says that it's for fishing. At a 21% rate, that deduction is worth $63,000 of tax.
 
 ## The first letter (thirty)
 

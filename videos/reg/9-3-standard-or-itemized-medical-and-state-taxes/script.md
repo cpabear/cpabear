@@ -122,7 +122,7 @@ Let's fill in the form. [l1] $15,900 for medical, [l2] and $12,300 for taxes. [l
 ```screen
 # The cap shrinks as income rises
 chart h=560 x=200..700 y=0..50000:10000 $ xt="200 $200, 300 $300, 400 $400, 505 $505, 606 $606, 700 $700"
-- @c1 line green 200,40400 505,40400 at=330,43500 ;; Joint: $40,400
+- @c1 line green 200,40400 505,40400 at=330,43500 ;; Single or joint: $40,400
 - @c2 line green 505,40400 606.33,10000 dur=1.6
 - @c3 line green 606.33,10000 700,10000 at=625,13000 ;; $10,000
 - @kv dot dark 565,22400 at=576,23600 ;; $22,400
@@ -141,7 +141,7 @@ table 2026 | Joint | Each, if separate
 - (total) @h5 Kent and Vivian | $22,400 | $11,200
 ```
 
-There's one more limit on taxes, and it's a favorite on the exam. All of these taxes together have a cap. [c1] For 2026, it's $40,400. Mina and Jon are far below it. But if your income is high enough, the cap gets smaller. [c2] Past $505,000, it loses 30% of every extra dollar, [c3] until it stops at $10,000. Take Kent and Vivian. They paid $52,000 of state taxes, and their income is $565,000. That's $60,000 over, and 30% of that is $18,000. [kv] So their cap is $22,400. Now change one fact. Suppose that they file separately, with half of the income and half of the taxes each. [s1] Then each of them gets this gray line. It starts lower, [s2] it falls sooner, [s3] and it stops at $5,000. [sv] And each of them can deduct $11,200. [half] It looks new, but it's the same rule, with every number cut in half. [h1] The cap is $20,200. [h2] It begins to shrink at $252,500. [h3] The percentage is still 30%, so each of them loses $9,000. [h4] The bottom is $5,000. [h5] So together, they're right where they were. The usual mistake is to cut the cap in half, and forget the other two.
+There's one more limit on taxes, and it's a favorite on the exam. All of these taxes together have a cap. [c1] For 2026, it's $40,400, for a single person or a couple. Mina and Jon are far below it. But if your income is high enough, the cap gets smaller. [c2] Past $505,000, it loses 30% of every extra dollar, [c3] until it stops at $10,000. Take Kent and Vivian. They paid $52,000 of state taxes, and their income is $565,000. That's $60,000 over, and 30% of that is $18,000. [kv] So their cap is $22,400. Now change one fact. Suppose that they file separately, with half of the income and half of the taxes each. [s1] Then each of them gets this gray line. It starts lower, [s2] it falls sooner, [s3] and it stops at $5,000. [sv] And each of them can deduct $11,200. [half] It looks new, but it's the same rule, with every number cut in half. [h1] The cap is $20,200. [h2] It begins to shrink at $252,500. [h3] The percentage is still 30%, so each of them loses $9,000. [h4] The bottom is $5,000. [h5] So together, they're right where they were. The usual mistake is to cut the cap in half, and forget the other two.
 
 ## From a bill to a deduction (recap)
 

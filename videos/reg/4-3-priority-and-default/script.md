@@ -66,10 +66,10 @@ timeline 0..30 pad=90
 - @m4 span green 0..20 20 days for equipment
 table What Sloth sold | It beats the bank if
 - @e Equipment | It is perfected within 20 days
-- @i Inventory | It is perfected when they arrive, and it tells the bank
+- @i Inventory | It is perfected, and has told the bank, by delivery
 ```
 
-There's one way to cut in line. Say that Panda needs a new saw, and Sloth Tools sells it one on credit. [m1] It arrives on June 3, and Sloth keeps a claim on it for the price. That's a purchase money security interest. The bank's agreement covers all of the equipment that Panda ever gets, and the bank filed back in February. So the bank should win, right? Not here. [m4] For equipment, Sloth has 20 days after delivery to get perfected. [m2] It files on June 18, [e] so it goes ahead of the bank. That's fair, because without Sloth's credit, there'd be no saw. [m3] If it waits past June 23, it loses that. [i] And if Panda were going to resell the saws, they'd be inventory, and it's harder. Sloth would have to be perfected by the time they arrive, and it'd have to tell the bank.
+There's one way to cut in line. Say that Panda needs a new saw, and Sloth Tools sells it one on credit. [m1] It arrives on June 3, and Sloth keeps a claim on it for the price. That's a purchase money security interest. The bank's agreement covers all of the equipment that Panda ever gets, and the bank filed back in February. So the bank should win, right? Not here. [m4] For equipment, Sloth has 20 days after delivery to get perfected. [m2] It files on June 18, [e] so it goes ahead of the bank. That's fair, because without Sloth's credit, there'd be no saw. [m3] If it waits past June 23, it loses that. [i] And if Panda were going to resell the saws, they'd be inventory, and it's harder. By the time they arrive, Sloth would have to be perfected, and it'd have to have told the bank.
 
 ## Can a lender take it from a buyer? (buyers)
 
@@ -165,7 +165,7 @@ table The lender wants to keep it | Can it?
 - @k3 Consumer goods, 60% paid | @k3b! No, it has to sell within 90 days
 ```
 
-What if Panda wants its machine back? Until it's sold, Panda can redeem it. [r0] Say it missed $2,000 of payments. Is that enough? Usually not. A loan agreement often lets the bank call the whole loan when you miss a payment. [r1] If it did, all $30,000 is due. [r2] Add what the bank has spent so far, $1,500 on the repossession. [r3] So Panda pays $31,500. [r4] And once the machine is sold, it's too late. [keep] One more question. Can a lender skip the sale, and keep the thing? [k1] It can offer to keep it and call the debt even. [k1b] That works, unless the debtor objects within 20 days. [k2] If it wants to keep it and still collect the rest, [k2b] the debtor has to agree. [k3] And for consumer goods that are 60% paid for, [k3b] it can't keep them. It has to sell within 90 days, because a sale protects the buyer, who may have some money coming back.
+What if Panda wants its machine back? Until it's sold, Panda can redeem it. [r0] Say it missed $2,000 of payments. Is that enough? Usually not. A loan agreement often lets the bank call the whole loan when you miss a payment. [r1] If it did, all $30,000 is due. [r2] Add what the bank has spent so far, $1,500 on the repossession. [r3] So Panda pays $31,500. [r4] And once the machine is sold, it's too late. [keep] One more question. Can a lender skip the sale, and keep the thing? [k1] It can offer to keep it and cancel the whole debt. [k1b] That works, unless the debtor objects within 20 days. [k2] If it wants to keep it and still collect the rest, [k2b] the debtor has to agree. [k3] And for consumer goods that are 60% paid for, [k3b] it can't keep them. It has to sell within 90 days, because a sale protects the buyer, who may have some money coming back.
 
 ## All of it on one screen (recap)
 

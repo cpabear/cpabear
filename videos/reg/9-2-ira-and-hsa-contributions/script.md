@@ -31,14 +31,14 @@ flow
 - @q3 Is he enrolled in Medicare? | Yes > No contribution
 - @q4 (end) He can put money in an HSA
 --- @new
-# Since 2026, these do not get in the way
+# These do not get in the way anymore
 cards
 - @n1 :shopping-bag: A bronze or catastrophic plan ;; From an exchange
 - @n2 :stethoscope: A monthly fee to a primary care doctor ;; Within a cap
 - @n3 :video: Telehealth visits ;; Paid before the deductible
 ```
 
-First, can he have an HSA at all? [q1] It goes with a high-deductible health plan. That's a plan where you pay a lot yourself before the insurance starts. Bruno has one at work, just for himself. [q2] But the second question is the one that people miss. He can't have any other health coverage, unless that's a high-deductible plan, too. It doesn't matter who pays for it, or whose job it comes from. [q3] And every month that he's in Medicare is out. [q4] Bruno passes, so he can put money in. [new] Starting in 2026, the law got easier in three ways, and new rules are good for exam questions. [n1] A bronze or catastrophic plan from an exchange now counts as a high-deductible plan. [n2] You can pay a primary care doctor a monthly fee, as long as it's within a cap. [n3] And the plan can pay for telehealth before you've met the deductible.
+First, can he have an HSA at all? [q1] It goes with a high-deductible health plan. That's a plan where you pay a lot yourself before the insurance starts. Bruno has one at work, just for himself. [q2] But the second question is the one that people miss. He can't have any other health coverage, unless that's a high-deductible plan, too. Dental and vision plans are fine. But for a regular plan, it doesn't matter who pays for it, or whose job it comes from. [q3] And every month that he's in Medicare is out. [q4] Bruno passes, so he can put money in. [new] The 2025 tax law made this easier in three ways, and new rules are good for exam questions. [n1] Starting in 2026, a bronze or catastrophic plan from an exchange counts as a high-deductible plan. [n2] You can also pay a primary care doctor a monthly fee, as long as it's within a cap. [n3] And one rule is now permanent: the plan can pay for telehealth before you've met the deductible.
 
 ## The first jar (hsa)
 
@@ -209,7 +209,7 @@ answers
 - @ok She is also covered by her spouse's...
 ```
 
-There are two tests. [a] Rae has a high-deductible plan, so she passes the first one. [b] The second one says that she can't have any other kind of coverage. [b2] Her spouse's plan covers her, too, and it isn't a high-deductible plan. [ok] So she's out, for every month that she has it. It doesn't matter that it comes from somebody else's job. The other three are all things that the law allows now. [x1] A bronze plan from an exchange counts as a high-deductible plan. [x2] A monthly fee to a primary care doctor is fine, within the cap. [x3] And telehealth before the deductible is allowed permanently. If you picked one of those, you know the old rules.
+Take the tests in order. [a] Rae has a high-deductible plan, so she passes the first one. [b] The second one says that she can't have any other kind of coverage. [b2] Her spouse's plan covers her, too, and it isn't a high-deductible plan. [ok] So she's out, for every month that she has it. It doesn't matter that it comes from somebody else's job. The other three are all things that the law allows now. [x1] A bronze plan from an exchange counts as a high-deductible plan. [x2] A monthly fee to a primary care doctor is fine, within the cap. [x3] And telehealth before the deductible is allowed permanently. If you picked one of those, you know the old rules.
 
 ## Where to go next (outro)
 

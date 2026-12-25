@@ -161,7 +161,7 @@ answers
 - @x3 $45,000 ;; Leaves out this year's income
 ```
 
-[a] Nora starts at $20,000. [b] Step one, add the $30,000 of income. [c] That's $50,000. [d] Step two, the distribution. She got $65,000, [e] and only $50,000 of it is covered, [ok] so she has a capital gain of $15,000. The $5,000 loss is step four, and there's nothing left for it, so it waits. [x1] $20,000 is what you get if the loss comes off before the cash. That's Ruby's mistake again. [x2] $35,000 counts only this year's income, and forgets the $20,000 that she started with. [x3] And $45,000 does the opposite. It looks at her basis on January 1, and forgets to add the income.
+[a] Nora starts at $20,000. [b] Step one, add the $30,000 of income. [c] That's $50,000. [d] Step two, the distribution. She got $65,000, [e] and only $50,000 of it is covered, [ok] so she has a capital gain of $15,000. The $5,000 loss is step four, and there's nothing left for it, so it waits. [x1] $20,000 is what you get if the loss comes off before the cash. That's the wrong order again. [x2] $35,000 counts only this year's income, and forgets the $20,000 that she started with. [x3] And $45,000 does the opposite. It looks at her basis on January 1, and forgets to add the income.
 
 ## Where to go next (outro)
 

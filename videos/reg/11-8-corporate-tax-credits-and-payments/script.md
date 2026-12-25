@@ -82,7 +82,7 @@ table Grizzly | Amount
 text @e **All of it fits**
 ```
 
-The research credit belongs to a group called the general business credit, and the group has a limit. [a] Grizzly's tax is $189,000 after the foreign credit. [b] It has to keep 25% of the part that's over $25,000. That's $41,000. [c] So business credits can use up to $148,000. [d] Grizzly has only $49,000, [e] so it takes all of it. If there were too much, the extra would go back one year, and then forward for 20.
+The research credit belongs to a group called the general business credit, and the group has a limit. [a] Grizzly's tax is $189,000 after the foreign credit. [b] It still has to pay 25% of the part that's over $25,000. That's $41,000. [c] So business credits can use up to $148,000. [d] Grizzly has only $49,000, [e] so it takes all of it. If there were too much, the extra would go back one year, and then forward for 20.
 
 ## Four payments (dates)
 
@@ -141,7 +141,7 @@ columns h=430 $
 text @x June is $35,000, plus the ==@x+3.4 $5,000 saved in April==
 ```
 
-Now for Kodiak. [a] It made $1.3 million in 2024. If a corporation has $1 million or more of taxable income in any of the last three years, it's a large corporation. A large corporation can use last year's tax for the first payment only. After that, it's a quarter of this year's tax. And whatever it saved on the first payment gets added to the second. [b] Its tax was $120,000 last year, [c] and it's $140,000 this year. What should the four payments be? [stop] Stop the video here, and work it out. [pause 8] [go] [p1] In April, it can still use last year, so $30,000 is fine. [p2] In June, it owes [x] a quarter of this year's tax, $35,000, and the $5,000 that it saved in April. That's $40,000. [p3] Then $35,000 in September, [p4] and $35,000 in December. Kodiak paid $30,000 in June, so it was already behind. And Grizzly should be careful, too. It just made $1 million, so next year, it's a large corporation.
+Now for Kodiak. [a] It made $1.3 million in 2024. If a corporation had $1 million or more of taxable income in any of the three years before this one, it's a large corporation. A large corporation can use last year's tax for the first payment only. After that, it's a quarter of this year's tax. And whatever it saved on the first payment gets added to the second. [b] Its tax was $120,000 last year, [c] and it's $140,000 this year. What should the four payments be? [stop] Stop the video here, and work it out. [pause 8] [go] [p1] In April, it can still use last year, so $30,000 is fine. [p2] In June, it owes [x] a quarter of this year's tax, $35,000, and the $5,000 that it saved in April. That's $40,000. [p3] Then $35,000 in September, [p4] and $35,000 in December. Kodiak paid $30,000 in June, so it was already behind. And Grizzly should be careful, too. It just made $1 million, so next year, it's a large corporation.
 
 ## The whole path (recap)
 

@@ -31,7 +31,7 @@ table Due April 15, 2027 | The clock starts | Three years end
 - @n Never filed | @n1! Never | @n2! No end
 ```
 
-As a rule, the IRS has three years to add more tax. The hard part is, three years from when? It's the day that you filed, or the day that the return was due, whichever is later. [e] So take Kodiak. It filed in February, but the return wasn't due until April 15. What starts the clock? [pause 1.5] [e1] April 15. Filing early doesn't buy you anything, so its three years end on [e2] April 15, 2030. [x] What if it had taken an extension, and filed on September 10? [x1] Then the clock starts that day, because it's later, [x2] and it ends on September 10, 2030. [n] And if it never filed at all? [n1] Then nothing ever started the clock, [n2] and the IRS can come back whenever it wants to. [k] So for Kodiak, the date to remember is April 15.
+As a rule, the IRS has three years to add more tax. The hard part is, three years from when? It's the day that you filed, or the day that the return was due, whichever is later. [e] So take Kodiak. It filed in February, but the return wasn't due until April 15. What starts the clock? [pause 1.5] [e1] April 15. Filing early doesn't start the clock early, so its three years end on [e2] April 15, 2030. [x] What if it had taken an extension, and filed on September 10? [x1] Then the clock starts that day, because it's later than April 15. An extension doesn't move the due date for this rule. [x2] So it ends on September 10, 2030. [n] And if it never filed at all? [n1] Then nothing ever started the clock, [n2] and the IRS can come back whenever it wants to. [k] So for Kodiak, the date to remember is April 15.
 
 ## Twenty-five percent of what? (test)
 

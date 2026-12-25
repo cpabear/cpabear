@@ -12,15 +12,15 @@ links: Federal Tax Procedures: the chapter and its practice questions
 # The IRS said yes, but not to Koala
 [left 52]
 doc Private letter ruling ;; Sent to Panda Industries
-- @q Question | A new floor
+- @q Question | Foundation work
 - @a Answer | Deduct it now
 - @s Signed | The IRS
 [right]
-note @k Koala Inc. ;; Has the same floor, and the same facts
+note @k Koala Inc. ;; Did the same work, on the same facts
 note @c Can Koala deduct it, too? ;; The letter isn't theirs
 ```
 
-Panda Industries put a new floor in its warehouse. [q] It wanted to deduct the whole cost right away, and it wasn't sure, so it wrote to the IRS and asked. [a] The IRS wrote back and said yes. [s] It's in writing, and it's signed. [k] Now, another company, Koala, has the same kind of warehouse, and it just put in the same floor. Koala's CPA finds a copy of the letter online. [c] So can Koala rely on it, and deduct its floor, too? No, it can't. [title] In this video, you'll see why, and you'll see which source wins when two sources of tax law disagree.
+Panda Industries fixed the old foundation under its warehouse. [q] It wanted to deduct the whole cost right away, and it wasn't sure, so it wrote to the IRS and asked. [a] The IRS wrote back and said yes. [s] It's in writing, and it's signed. [k] Now, another company, Koala, has the same kind of warehouse, and it just had the same work done. Koala's CPA finds a copy of the letter online. [c] So can Koala rely on it, and deduct its own cost, too? No, it can't. [title] In this video, you'll see why, and you'll see which source wins when two sources of tax law disagree.
 
 ## The staircase (stairs)
 
@@ -78,7 +78,7 @@ svg h=600
 <g data-at="p"><text x="1280" y="476" text-anchor="middle" font-weight="500">Tax Court, for Kodiak</text><text x="1280" y="526" text-anchor="middle" style="fill:var(--green-text)">Deduct it now</text></g>
 ```
 
-If the client and the IRS can't agree, a court decides, and courts have a ladder of their own. [s] A Supreme Court decision binds every other court. Under it are the courts of appeals, one for each part of the country. Each one binds the trial courts in its own area, and only there. So let's say that Koala is in Denver, and that Kodiak, with the same new floor, is in Miami. [d] The appeals court for Denver has said to spread the cost of a floor over many years. [m] The one for Miami has said that you can deduct it now. Then both cases go to the Tax Court, which hears cases from the whole country. What does it do? It follows the court that would hear the appeal. [k] So Koala loses, [p] and Kodiak wins, on the same question, in the same court.
+If the client and the IRS can't agree, a court decides, and courts have a ladder of their own. [s] A Supreme Court decision binds every other court. Under it are the courts of appeals, one for each part of the country. Each one binds the trial courts in its own area, and only there. So let's say that Koala is in Denver, and that Kodiak, with the same work on its own warehouse, is in Miami. [d] The appeals court for Denver has said to spread the cost of work like that over many years. [m] The one for Miami has said that you can deduct it now. Then both cases go to the Tax Court, which hears cases from the whole country. What does it do? It follows the court that would hear the appeal. [k] So Koala loses, [p] and Kodiak wins, on the same question, in the same court.
 
 ## Three kinds of Tax Court opinions (opinions)
 
@@ -96,7 +96,7 @@ And Tax Court opinions aren't all equal. [r] A regular opinion is for a new or i
 ## Who wins these three? (try)
 
 ```screen
-# Koala wants to deduct the floor now. Can it?
+# Koala wants to deduct the work now. Can it?
 table Against Koala | For Koala | Who wins?
 - @a A final regulation | A revenue ruling | @a2! The regulation
 - @b A proposed regulation | A revenue ruling | @b2! Koala
@@ -104,7 +104,7 @@ table Against Koala | For Koala | Who wins?
 countdown
 ```
 
-Your turn, with three short fights. Koala is in Denver, it wants to deduct the floor now, and any rulings here are about the same facts. [a] First, a final regulation is against it, and a revenue ruling is for it. [b] Second, a proposed regulation is against it, and a revenue ruling is for it. [c] Third, its own appeals court is against it, and a Tax Court opinion is for it. Who wins each one? [stop] Stop the video here, and work it out. [pause 8] [a2] In the first one, the final regulation is a step higher, so it wins. [b2] In the second, the proposed regulation binds nobody, and Koala can rely on the ruling. [c2] And in the third, the Tax Court would follow the appeals court for Denver, even over its own opinion.
+Your turn, with three short fights. Koala is in Denver, it wants to deduct the work now, and any rulings here are about the same facts. [a] First, a final regulation is against it, and a revenue ruling is for it. [b] Second, a proposed regulation is against it, and a revenue ruling is for it. [c] Third, its own appeals court is against it, and a Tax Court opinion is for it. Who wins each one? [stop] Stop the video here, and work it out. [pause 8] [a2] In the first one, the final regulation is a step higher, so it wins. [b2] In the second, the proposed regulation binds nobody, and Koala can rely on the ruling. [c2] And in the third, the Tax Court would follow the appeals court for Denver, even over its own opinion.
 
 ## The case of the herring boats (loper)
 

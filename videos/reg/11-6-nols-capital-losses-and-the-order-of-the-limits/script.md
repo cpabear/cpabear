@@ -58,7 +58,7 @@ table A loss from | Before 2018 | After 2017
 text @first Use the ==@first+1 older one== first
 ```
 
-Now the loss from the business. That's a net operating loss, or {NOL|N O L} for short. [x] Kodiak lost $300,000 in 2024. A loss from after 2017 doesn't go back at all. It only goes forward, but it never runs out. [y] In 2025, Kodiak made $200,000. Could it erase all of that? No. [y1] An old loss can take out only 80% of taxable income. That's $160,000, [y2] so Kodiak still paid tax on $40,000. [x1] It used up $160,000 of the loss, [x2] and it has $140,000 left. That's the old loss we started with. [old] If a question gives you a loss from before 2018, the rules are different. [o1] It could go back two years, [o2] and it lasts for only 20. [o3] But it can erase all of the income. [first] When there's one of each, use the older one first. Then take 80% of what's left, not 80% of the whole.
+Now the loss from the business. That's a net operating loss, or {NOL|N O L} for short. [x] Kodiak lost $300,000 in 2024. A loss from after 2017 generally doesn't go back. It only goes forward, but it never runs out. [y] In 2025, Kodiak made $200,000. Could it erase all of that? No. [y1] An old loss can take out only 80% of taxable income. That's $160,000, [y2] so Kodiak still paid tax on $40,000. [x1] It used up $160,000 of the loss, [x2] and it has $140,000 left. That's the old loss we started with. [old] If a question gives you a loss from before 2018, the rules are different. [o1] It could go back two years, [o2] and it lasts for only 20. [o3] But it can erase all of the income. [first] When there's one of each, use the older one first. Then take 80% of what's left, not 80% of the whole.
 
 ## The order (order)
 
@@ -66,7 +66,7 @@ Now the loss from the business. That's a net operating loss, or {NOL|N O L} for 
 # Four steps, in this order
 list numbers
 - @s1 Income ;; Without the loss on stock
-- @s2 Gift ;; 1% and 10% of income, less the old loss
+- @s2 Gift ;; 1% and 10% of the income after the old loss
 - @s3 Dividends ;; The limit comes after the gift
 - @s4 Old loss ;; 80% of what is left
 ```
@@ -159,7 +159,7 @@ Here it is on one screen. [a] A capital loss goes only against capital gains. A 
 
 ## Your turn (question)
 
-Now you try one from the book. Bear Co. has all three: a gift, some dividends, and an old loss from 2023. It asks for taxable income, so take the steps in order, and be careful with the income that you use for the gift. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Bear Co. has all three: a gift, some dividends, and an old loss from 2023. The question asks for taxable income, so take the steps in order, and be careful with the income that you use for the gift. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 

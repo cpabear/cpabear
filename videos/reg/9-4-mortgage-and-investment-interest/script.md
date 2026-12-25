@@ -36,7 +36,7 @@ table Each one is $50,000, on the house | Home interest?
 - @s :plane: A trip to Japan | @s2 No
 ```
 
-Start with what counts at all. There are two questions. [q1] First, is the loan secured by your main home, or by one other home? If you have a house, a cabin, and a condo, the third one is out. [q2] Second, what did you do with the money? It has to buy, build, or improve the home that secures the loan. [q3] If it passes both, it's home interest. The second question is where people slip, because of home equity loans. [line] Say that Grace borrows another $50,000 against her house. [k] If she puts in a new kitchen, [k2] it counts. [c] If she pays off her credit cards, [c2] it doesn't. [s] And if she takes a trip to Japan, she'll have a good time, [s2] but it still doesn't count. The bank calls all three of them a home equity loan. The name doesn't matter. Follow the money.
+Start with what counts at all. There are two questions. [q1] First, is the loan secured by your main home, or by one other home? If you have a house, a cabin, and a condo, the third one is out. [q2] Second, what did you do with the money? It has to buy, build, or substantially improve the home that secures the loan. [q3] If it passes both, it's home interest. The second question is where people slip, because of home equity loans. [line] Say that Grace borrows another $50,000 against her house. [k] If she puts in a new kitchen, [k2] it counts. [c] If she pays off her credit cards, [c2] it doesn't. [s] And if she takes a trip to Japan, she'll have a good time, [s2] but it still doesn't count. The bank calls all three of them a home equity loan. The name doesn't matter. Follow the money.
 
 ## Over the line (limit)
 
@@ -103,9 +103,10 @@ table If AGI is $103,200 | For 2026
 - @calc Over $100,000 by | $3,200
 - @step Steps of $1,000 | 4
 - @calc2 Lost, at 10% a step | 40%
+- (total) @prem Deducted, if the premiums are $1,500 | $900
 ```
 
-Two smaller things come with a mortgage. One is points. That's money you pay the bank on the first day, to get a lower rate. [p0] Say it's $5,400, on a 15-year loan. [p15] [buy] If the loan is to buy or improve your main home, you usually deduct all of it this year. If you're refinancing, you spread it over the loan. [refi] That's 180 months, [mo] or $30 each. [six] The loan started on July 1, so 2026 gets six of them, $180. A loan on a second home is spread out, too. [pmi] The other one is mortgage insurance, and it counts again, starting in 2026. [keep] But it fades out. You lose 10% for every $1,000 of AGI above $100,000, and part of a thousand counts as a whole one. [calc] So at $103,200, [step] that's four steps, [gone] [calc2] and 40% is gone. $1,500 of premiums turns into $900.
+Two smaller things come with a mortgage. One is points. That's money you pay the bank on the first day, to get a lower rate. [p0] Say it's $5,400, on a 15-year loan. [p15] [buy] If the loan is to buy or improve your main home, you usually deduct all of it this year. If you're refinancing, you spread it over the loan. [refi] That's 180 months, [mo] or $30 each. [six] The loan started on July 1, so 2026 gets six of them, $180. A loan on a second home is spread out, too. [pmi] The other one is mortgage insurance, and it counts again, starting in 2026. [keep] But it fades out. You lose 10% for every $1,000 of AGI above $100,000, and part of a thousand counts as a whole one. [calc] So at $103,200, [step] that's four steps, [gone] [calc2] and 40% is gone. [prem] $1,500 of premiums turns into $900.
 
 ## Borrowing to invest (invest)
 
@@ -123,7 +124,7 @@ table Walt's $9,000 of interest | As it is | If he chooses
 - @car Carried to 2027 | $3,000 | @j3 $0
 ```
 
-Now for the other kind. Walt also borrows from his broker to buy stocks and bonds. [paid] In 2026, that costs him $9,000 of interest. For this kind, there's no limit on the loan. The limit is what his investments earned. [inc] He has $6,000 of taxable interest, after his expenses. [q] He also has $4,000 of qualified dividends, but those don't count. They're already taxed at a lower rate. [elect] [i1] So with $6,000 of income, [ded] he deducts $6,000, [car] and carries the other $3,000 to next year. It never expires. Walt does have a choice. He can say, tax $3,000 of those dividends at the regular rate. [j1] Then his investment income is $9,000, [j2] and he deducts everything now. [j3] What he gives up is the lower rate on that $3,000. Long-term gains work the same way. And what about credit cards, or a loan for a vacation? That's personal interest, and none of it counts.
+Now for the other kind. Walt also borrows from his broker to buy stocks and bonds. [paid] In 2026, that costs him $9,000 of interest. For this kind, there's no limit on the loan. The limit is what his investments earned. [inc] He has $6,000 of taxable interest, after any expenses that he can deduct. [q] He also has $4,000 of qualified dividends, but those don't count. They're already taxed at a lower rate. [elect] [i1] So with $6,000 of income, [ded] he deducts $6,000, [car] and carries the other $3,000 to next year. It never expires. Walt does have a choice. He can say, tax $3,000 of those dividends at the regular rate. [j1] Then his investment income is $9,000, [j2] and he deducts everything now. [j3] What he gives up is the lower rate on that $3,000. Long-term gains work the same way. And what about credit cards, or a loan for a vacation? That's personal interest, and none of it counts.
 
 ## Three questions for any loan (recap)
 

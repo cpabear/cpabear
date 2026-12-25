@@ -12,13 +12,13 @@ links: This simulation, more on bankruptcy, and the chapter
 ```screen
 # There isn't enough for everybody
 stack @owed max=276850 Still owed: $276,850
-- @o1 gray 276850 $276,850 ;; To the bank, the staff, customers, the IRS, and suppliers
+- @o1 gray 276850 $276,850 ;; To the bank, the staff, customers, the IRS, suppliers, and the trustee
 stack @cash max=276850 Left to pay it with: $126,850
 - @c1 green 126850 $126,850 ;; Cash
 - @c2 (hatch) 150000 $150,000 ;; Nobody gets this
 ```
 
-Lowell Kitchen Supply sold kitchen equipment, and it's just gone bankrupt. [owed] It still owes $276,850. It owes its bank, [o1] its own staff, customers who paid for kitchens that they never got, the IRS, and a lot of suppliers. [cash] And after everything's been sold, [c1] the trustee has $126,850. [c2] That's $150,000 short. So who goes without? They don't all lose the same share. Some of them get every dollar, and some get only a small part. [title] Let's work the whole simulation, one creditor at a time, and at the end, we'll make sure that every dollar went somewhere.
+Lowell Kitchen Supply sold kitchen equipment, and it's just gone bankrupt. [owed] It still owes $276,850. It owes its bank, [o1] its own staff, customers who paid for kitchens that they never got, the IRS, a lot of suppliers, and the trustee who's running the case. [cash] And after everything's been sold, [c1] the trustee has $126,850. [c2] That's $150,000 short. So who goes without? They don't all lose the same share. Some of them get every dollar, and some get only a small part. [title] Let's work the whole simulation, one creditor at a time, and at the end, we'll make sure that every dollar went somewhere.
 
 ## What is on the screen (view)
 
@@ -243,7 +243,7 @@ Does every dollar go somewhere? [p1] Add up the five cells, but leave out the ba
 recap
 - @r1 Count the days back | @r1b 90 days, 1 year, 2 years
 - @r2 Split every claim in two | @r2b Priority, and the rest
-- @r3 Check who, when, and the limit | @r3b Rob, Tom, and Coral Bay
+- @r3 Check who, when, and the limit | @r3b Coral Bay, Tom, and Rob
 - @r4 Find the rate last | @r4b What is left, over what is owed
 - @r5 Prove the total | @r5b Every dollar goes to somebody
 ```

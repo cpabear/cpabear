@@ -51,7 +51,7 @@ table Property | State B | Everywhere
 text @q7 $1,000,000 of $4,000,000 is ==@q7+1.2 25%==
 ```
 
-Let's do it for State B. In an earlier video, Kodiak only asked for orders there, so State B couldn't tax its income. Now it has a warehouse there, so it can. [q1] Kodiak owns the factory in State A. It paid $3,000,000 for it. [q2] And it rents the warehouse in State B, for $125,000 a year. So how do you compare something that you own with something that you rent? [q3] There are two rules. [q4] What you own counts at what it cost. Don't take off any depreciation. [q5] What you rent counts at 8 times the rent for a year. That turns a year of rent into something like a price. So the warehouse counts as $1,000,000. [q6] Everywhere, it's $4,000,000. [q7] That makes State B's part 25%.
+Let's do it for State B. In an earlier video, Kodiak only asked for orders there, so State B couldn't tax its income. Now it has a warehouse there, so it can. [q1] Kodiak owns the factory in State A. It paid $3,000,000 for it. [q2] And it rents the warehouse in State B, for $125,000 a year. So how do you compare something that you own with something that you rent? [q3] There are two rules. [q4] What you own counts at what it cost. Don't take off any depreciation. If it buys or sells property during the year, use the average. [q5] What you rent counts at 8 times the rent for a year. That turns a year of rent into something like a price. So the warehouse counts as $1,000,000. [q6] Everywhere, it's $4,000,000. [q7] That makes State B's part 25%.
 
 ## Fill in all three (fill)
 

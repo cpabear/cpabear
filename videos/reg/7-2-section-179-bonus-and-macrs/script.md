@@ -101,15 +101,15 @@ This is where all three rules get a turn. Grizzly still elects $100,000 under Se
 
 ```screen
 # They do not cover the same things
-table On Grizzly's farm | Section 179 | Bonus
+table What Grizzly buys | Section 179 | Bonus
 - @h The harvester, new or used | @h1 Yes | @h1 Yes
-- @f A fence | @f1! No | @f1! Yes
+- @f A parking lot for its store | @f1! No | @f1! Yes
 - @r A new roof on its store | @r1! Yes | @r1! No
 - @q New walls inside the store | @q1! Yes | @q1! Yes
 - @b The store building | @b1! No | @b1! No
 ```
 
-The two fast rules don't cover the same things. [h] The harvester is equipment, [h1] so it qualifies for both. A used one would, too, if Grizzly never used it before, and didn't buy it from a related party. What about [f] a fence? Bonus covers anything with a recovery period of 20 years or less. A fence is 15-year property, [f1] so it gets the bonus. But Section 179 doesn't take land improvements. [r] A new roof is just the opposite. It's part of a 39-year building, so there's no bonus. But Section 179 has a list of work on business buildings that it will take, [r1] and roofs are on it. So are heating and air conditioning, fire protection, alarms, and security systems. [q] New walls inside the store are qualified improvement property, [q1] and both rules take that. [b] And the store building itself [b1] gets neither one.
+The two fast rules don't cover the same things. [h] The harvester is equipment, [h1] so it qualifies for both. A used one would, too, if Grizzly never used it before, and didn't buy it from a related party. Grizzly has a store, too. What about [f] a parking lot for it? Bonus covers anything with a recovery period of 20 years or less. A parking lot is 15-year property, [f1] so it gets the bonus. But Section 179 doesn't take land improvements. [r] A new roof is just the opposite. It's part of a 39-year building, so there's no bonus. But Section 179 has a list of work on business buildings that it will take, [r1] and roofs are on it. So are heating and air conditioning, fire protection, alarms, and security systems. [q] New walls inside the store are qualified improvement property, [q1] and both rules take that. [b] And the store building itself [b1] gets neither one.
 
 ## Only one can make a loss (income)
 
@@ -136,7 +136,7 @@ table Grizzly's big year | 2026
 - @f1 Equipment placed in service | $4,290,000
 - @f2 Dollar limit | $2,560,000
 - @f3 The limit shrinks above | $4,090,000
-- @f4 Business income | $2,000,000
+- @f4 Income, after other deductions | $2,000,000
 [right]
 countdown
 --- @done
@@ -150,7 +150,7 @@ bridge h=420 min=1400000 max=2560000 $
 small @b1 The bars start at $1.4 million
 ```
 
-The other limit is a dollar amount, and you can try that one. Suppose Grizzly has a big year. [f1] It places $4,290,000 of equipment in service. [f2] The most that Section 179 allows for 2026 is $2,560,000. [f3] And that limit comes down, a dollar for a dollar, once you buy more than $4,090,000. Those amounts change every year, so a question will give them to you. [f4] The business makes $2 million. [stop] Stop the video here, and work it out. [pause 8] [done] [b1] Start with the limit. [b2] Grizzly went $200,000 over the line, so take $200,000 off. [b3] That leaves $2,360,000. [b4] But the business made only $2 million. So $360,000 carries forward, [b5] and Grizzly deducts $2 million. What about the cost that it didn't elect? Bonus takes that, because bonus comes second, and it has no limits.
+The other limit is a dollar amount, and you can try that one. Suppose Grizzly has a big year. [f1] It places $4,290,000 of equipment in service. [f2] The most that Section 179 allows for 2026 is $2,560,000. [f3] And that limit comes down, a dollar for a dollar, once you buy more than $4,090,000. Those amounts change every year, so a question will give them to you. [f4] The business makes $2 million, after every other deduction. [stop] Stop the video here, and work it out. [pause 8] [done] [b1] Start with the limit. [b2] Grizzly went $200,000 over the line, so take $200,000 off. [b3] That leaves $2,360,000. [b4] But the business made only $2 million. So $360,000 carries forward, [b5] and Grizzly deducts $2 million. What about the cost that it didn't elect? Bonus takes that, because bonus comes second, and it has no limits.
 
 ## The order, on one screen (recap)
 
@@ -178,7 +178,7 @@ table tight | Section 179 | Bonus
 - @a1 You get it | If elected | By default
 - @a2 Dollar limit | Yes | No
 - @a3 A loss | No | Yes
-- @a4 Fences | No | Yes
+- @a4 Parking lots | No | Yes
 [right]
 answers
 - @x1 Section 179 has no dollar limit... ;; It is the one with a limit

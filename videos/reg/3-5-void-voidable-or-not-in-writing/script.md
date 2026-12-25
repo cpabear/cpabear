@@ -106,7 +106,7 @@ table MY LEGS | What it covers
 - @w6 Surety | Paying somebody else's debt
 ```
 
-What if there's no paper at all? Nora and Leo shake hands on the cabin, and nobody writes anything down. Most contracts are fine that way. But a few kinds need a writing. It's called the Statute of Frauds, and you can remember the list as "my legs." [w1] Marriage, like a prenup. [w2] A year, for contracts that can't be finished within one. [w3] Land. [w4] An executor who promises to pay an estate's debts with their own money. [w5] Goods, for $500 or more. [w6] And a surety, who promises to pay somebody else's debt. The cabin is land, so the handshake is unenforceable. It isn't void. If they both go through with it, that's fine. But if one of them backs out, the other can't make them do it.
+What if there's no paper at all? Nora and Leo shake hands on the cabin, and nobody writes anything down. Most contracts are fine that way. But a few kinds need a writing. It's called the Statute of Frauds, and you can remember the list as "my legs." [w1] Marriage, like a prenup. [w2] A year, for contracts that can't be finished within a year of making them. [w3] Land. [w4] An executor who promises to pay an estate's debts with their own money. [w5] Goods, for $500 or more. [w6] And a surety, who promises to pay somebody else's debt. The cabin is land, so the handshake is unenforceable. It isn't void. If they both go through with it, that's fine. But if one of them backs out, the other can't make them do it.
 
 ## Who has to sign? (sign)
 
@@ -138,7 +138,7 @@ buckets
   - @z3 Mostly to help yourself
 ```
 
-There are two exceptions to know. [x1] The first one is for land. Say that Leo and Nora only shook hands, [x2] but she let him move in, [x3] and he paid part of the price, or built a dock. Nobody does that unless they're buying the place, so a court can enforce the deal. Paying some of the price usually isn't enough by itself, because she can just give it back. [z1] The second is for paying somebody else's debt. [z2] Say that you promise to pay it, [z3] and you're mostly doing that to help yourself, and not them. Then your promise counts, even if you only said it. Say that a builder's steel supplier is behind on its own bills. The builder might promise to pay them, just to keep the steel coming.
+There are two exceptions to know, and goods have their own, in video 3.8. [x1] The first one is for land. Say that Leo and Nora only shook hands, [x2] but she let him move in, [x3] and he paid part of the price, or built a dock. Nobody does that unless they're buying the place, so a court can enforce the deal. Paying some of the price usually isn't enough by itself, because she can just give it back. [z1] The second is for paying somebody else's debt. [z2] Say that you promise to pay it, [z3] and you're mostly doing that to help yourself, and not them. Then your promise counts, even if you only said it. Say that a builder's steel supplier is behind on its own bills. The builder might promise to pay them, just to keep the steel coming.
 
 ## Three questions (recap)
 
@@ -151,7 +151,7 @@ flow
 - @f4 (end) Valid
 ```
 
-So here's how to sort them. [f1] First, is the purpose illegal, or did somebody not even know that it was a contract? [f1b] Then it's void. [f2] If not, can one side choose to cancel, because of age, or a lie, or a threat? [f2b] That's voidable. [f3] And if not, did it need a writing that isn't there? [f3b] Then it's unenforceable. [f4] If it gets through all three, it's valid.
+So here's how to sort them. [f1] First, is the purpose illegal, or was somebody tricked about what the paper even was? [f1b] Then it's void. [f2] If not, can one side choose to cancel, because of age, or a lie, or a threat? [f2b] That's voidable. [f3] And if not, did it need a writing that isn't there? [f3b] Then it's unenforceable. [f4] If it gets through all three, it's valid.
 
 ## Your turn (question)
 

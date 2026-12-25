@@ -64,10 +64,11 @@ table What Ines does with her Polar stock | Whose income?
 - @a Keeps it, and has the dividends sent to Kit | @a1 Ines's
 - @b Gives Kit the stock, and later dividends come in | @b1 Kit's
 - @c Gives Kit the stock, after a dividend is already hers | @c1 That one is Ines's
+text @kid While Kit is young, the kiddie tax can use her parents' rate
 text @d On the exam: who owned the property ==@d+2 when the income was earned?==
 ```
 
-Is there anything that Ines could do? There is, but it costs her more. Property can be a tree, too. Say that she owns some stock in Polar, and it pays a dividend every year. [a] If she keeps the stock, and tells Polar to send the dividends to Kit, that's the same thing again. [a1] They're taxed to Ines. [b] But if she gives Kit the stock, then she's given away the tree. [b1] The dividends after that belong to Kit, and they're taxed to Kit. And Ines can't get the stock back. [c] One trap is the timing. For every dividend, there's a day that decides who gets paid. If Ines still owned the stock on that day, the fruit was hers before the tree changed hands. [c1] So it's still taxed to Ines, even if the check goes to Kit. [d] So when you see something given away, ask who owned the property when the income was earned.
+Is there anything that Ines could do? There is, but it costs her more. Property can be a tree, too. Say that she owns some stock in Polar, and it pays a dividend every year. [a] If she keeps the stock, and tells Polar to send the dividends to Kit, that's the same thing again. [a1] They're taxed to Ines. [b] But if she gives Kit the stock, then she's given away the tree. [b1] The dividends after that belong to Kit, and they're taxed to Kit. And Ines can't get the stock back. It may not save much tax yet, either. [kid] While Kit's young, investment income above a small amount is taxed at her parents' rate. That's called the kiddie tax. [c] One trap is the timing. For every dividend, there's a day that decides who gets paid. If Ines still owned the stock on that day, the fruit was hers before the tree changed hands. [c1] So it's still taxed to Ines, even if the check goes to Kit. [d] So when you see something given away, ask who owned the property when the income was earned.
 
 ## Nine states with their own rule (state)
 

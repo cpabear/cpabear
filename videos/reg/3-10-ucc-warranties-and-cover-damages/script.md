@@ -87,11 +87,11 @@ stack @c3 max=29000 What it costs now: $29,000
 bridge h=440 $
 - @b1 (start) Extra price | 5,000
 - @b2 Shipping | +600
-- @b3 Lost dinners | +2,000
+- @b3 Lost profit | +2,000
 - @b4 (total) Damages | 7,600
 ```
 
-May 20 comes, and Kodiak hasn't sent anything better. Grizzly hasn't paid yet, so it cancels, and it buys 30 heaters from somebody else. That's called cover. You have to do it in good faith, and you can't wait around. [c1] Kodiak's price was [c2] $24,000. [c3] The new ones cost $29,000. [c4] Grizzly was always going to pay the first 24. [c5] So Kodiak owes the difference, and that's $5,000. [sum] But that isn't everything. [b1] Start with the $5,000. [b2] Grizzly paid $600 for fast shipping, and that's an incidental cost, so add it. [b3] And it had to close the terrace for two nights, and lost $2,000. Kodiak knew why Grizzly wanted those heaters, and Grizzly couldn't have avoided it, so that counts, too. [b4] That's $7,600.
+May 20 comes, and Kodiak hasn't sent anything better. Grizzly hasn't paid yet, so it cancels, and it buys 30 heaters from somebody else. That's called cover. You have to do it in good faith, and you can't wait around. [c1] Kodiak's price was [c2] $24,000. [c3] The new ones cost $29,000. [c4] Grizzly was always going to pay the first 24. [c5] So Kodiak owes the difference, and that's $5,000. [sum] But that isn't everything. [b1] Start with the $5,000. [b2] Grizzly paid $600 for fast shipping, and that's an incidental cost, so add it. [b3] And it had to close the terrace for two nights, and lost $2,000 of profit. Kodiak knew why Grizzly wanted those heaters, and Grizzly couldn't have avoided it, so that counts, too. [b4] That's $7,600.
 
 ## If you don't cover (choices)
 
