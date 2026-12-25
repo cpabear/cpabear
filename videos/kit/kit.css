@@ -178,10 +178,10 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .gate { position: relative; display: grid; grid-template-columns: 1fr var(--wire, 200px) 0.8fr; align-items: center; gap: 0.8em; }
 .gate .qbox b, .gate .out b, .gend b { display: block; } .gate .sub, .gend .sub { display: block; }
 .gate .qbox, .gate .out, .gend { line-height: 1.3; }
-.gate .wire { position: relative; height: 3px; background: var(--text); } .gate .wire span { position: absolute; left: 0; right: 0; bottom: 6px; text-align: center; line-height: 1.2; white-space: nowrap; }
+.gate .wire { position: relative; height: 3px; background: var(--text); } .gate .wire span { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; line-height: 1.2; white-space: nowrap; }
 .gate .wire::after, .down::after { content: ""; position: absolute; border: solid var(--text); border-width: 0 3px 3px 0; width: 16px; height: 16px; }
 .gate .wire::after { right: 0; top: -7px; transform: rotate(-45deg); }
-.down { position: relative; width: 3px; height: 1.9em; margin: 0.35em 0 0.5em 1.6em; background: var(--text); } .down::after { left: -7px; bottom: 1px; transform: rotate(45deg); } .down span { position: absolute; left: 26px; top: 50%; transform: translateY(-54%); line-height: 1.2; }
+.down { position: relative; width: 3px; height: 1.9em; margin: 0.75em 0 0.8em 1.6em; background: var(--text); } .down::after { left: -7px; bottom: 1px; transform: rotate(45deg); } .down span { position: absolute; left: 40px; top: 50%; transform: translateY(-54%); line-height: 1.2; }
 .tree { display: flex; justify-content: center; }
 .tn { display: flex; flex-direction: column; align-items: center; }
 .tn > .tb { padding: 0 0.3em; text-align: center; line-height: 1.3; } .tn > .tb b, .tn > .tb .sub { display: block; }
