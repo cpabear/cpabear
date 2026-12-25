@@ -1194,7 +1194,7 @@ const accountingChanges: TbsQuestion = {
       ],
     ]),
     p(
-      "**Part 2.** Using the exhibits, enter in column B each amount for the Year 3 financial statements. Enter whole numbers.",
+      "**Part 2.** Using the exhibits, enter in column B each of Ivyridge's own amounts for the Year 3 financial statements, before they are combined with Fulbrook's. Enter whole numbers.",
     ),
     grid("amounts", [560, 260], [
       [head("Item"), head("Amount ($)")],
