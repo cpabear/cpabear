@@ -26,17 +26,17 @@ A bakery signs up with Bear. To get it started, a team at Bear loads the records
 ```screen
 # Before you draw a line, follow one pay run
 svg h=606
-<g data-at="w1!"><icon name="clock" x="170" y="80" size="72" /><text x="170" y="192" text-anchor="middle" font-weight="500">Time clocks</text><text x="170" y="234" class="ax" text-anchor="middle">Employers'</text></g>
-<path data-at="w2!" data-fx="draw" d="M230 116H470" pathLength="1000" stroke-dasharray="1000" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<g data-at="w2!"><icon name="monitor" x="520" y="80" size="72" /><text x="520" y="192" text-anchor="middle" font-weight="500">Portal</text></g>
-<path data-at="w3!" data-fx="draw" d="M570 116H760" pathLength="1000" stroke-dasharray="1000" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<g data-at="w3!"><icon name="calculator" x="810" y="80" size="72" /><text x="810" y="192" text-anchor="middle" font-weight="500">Payroll program</text></g>
-<g data-at="w4!"><icon name="database" x="520" y="250" size="72" /><text x="520" y="362" text-anchor="middle" font-weight="500">Database</text></g>
-<g data-at="w5!"><icon name="server" x="810" y="250" size="72" /><text x="810" y="362" text-anchor="middle" font-weight="500">Servers</text><text x="810" y="404" class="ax" text-anchor="middle">At Kingfisher</text></g>
-<path data-at="w6!" data-fx="draw" d="M860 116H1050" pathLength="1000" stroke-dasharray="1000" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<g data-at="w6!"><icon name="file-text" x="1100" y="80" size="72" /><text x="1100" y="192" text-anchor="middle" font-weight="500">Bank file</text></g>
-<path data-at="w7!" data-fx="draw" d="M1150 116H1430" pathLength="1000" stroke-dasharray="1000" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<g data-at="w7!"><icon name="landmark" x="1480" y="80" size="72" /><text x="1480" y="192" text-anchor="middle" font-weight="500">The bank</text></g>
+<g data-at="w1!"><icon name="clock" x="142" y="80" size="72" /><text x="142" y="192" text-anchor="middle" font-weight="500">Time clocks</text><text x="142" y="234" class="ax" text-anchor="middle">Employers'</text></g>
+<g data-at="w2!" data-fx="fade"><road y="116" from="205" to="445" data-at="w2" /></g>
+<g data-at="w2!"><icon name="monitor" x="500" y="80" size="72" /><text x="500" y="192" text-anchor="middle" font-weight="500">Portal</text></g>
+<g data-at="w3!" data-fx="fade"><road y="116" from="565" to="775" data-at="w3" /></g>
+<g data-at="w3!"><icon name="calculator" x="840" y="80" size="72" /><text x="840" y="192" text-anchor="middle" font-weight="500">Payroll program</text></g>
+<g data-at="w4!"><icon name="database" x="500" y="320" size="72" /><text x="500" y="432" text-anchor="middle" font-weight="500">Database</text></g>
+<g data-at="w5!"><icon name="server" x="840" y="320" size="72" /><text x="840" y="432" text-anchor="middle" font-weight="500">Servers</text><text x="840" y="474" class="ax" text-anchor="middle">At Kingfisher</text></g>
+<g data-at="w6!" data-fx="fade"><road y="116" from="905" to="1115" data-at="w6" /></g>
+<g data-at="w6!"><icon name="file-text" x="1180" y="80" size="72" /><text x="1180" y="192" text-anchor="middle" font-weight="500">Bank file</text></g>
+<g data-at="w7!" data-fx="fade"><road y="116" from="1245" to="1490" data-at="w7" /></g>
+<g data-at="w7!"><icon name="landmark" x="1550" y="80" size="72" /><text x="1550" y="192" text-anchor="middle" font-weight="500">The bank</text></g>
 ```
 
 Management draws this line, and you check it. So before you look at theirs, follow one pay run from the beginning to the end. [w1] An employer's time clocks count the hours. [w2] Somebody at the employer uploads them to Bear's portal. [w3] The payroll program works out what everybody's owed, [w4] with the pay rates in Bear's database. [w5] All of that runs on servers in Kingfisher's data center. [w6] Then the program makes a file, [w7] and sends it to the bank, and the bank pays people. That's one walkthrough. Now you know what it takes to pay somebody.
@@ -46,21 +46,23 @@ Management draws this line, and you check it. So before you look at theirs, foll
 ```screen
 # Is it needed for payroll, or for Bear's promises?
 svg h=606
-<g data-at="ln!" data-fx="fade"><rect x="330" y="6" width="950" height="594" rx="40" fill="var(--tint)" stroke="var(--green)" stroke-width="5" /><text x="376" y="60" font-weight="500">Inside</text></g>
-<icon name="clock" x="170" y="80" size="72" /><text x="170" y="192" text-anchor="middle" font-weight="500">Time clocks</text><text x="170" y="234" class="ax" text-anchor="middle">Employers'</text>
-<path d="M230 116H470" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="monitor" x="520" y="80" size="72" /><text x="520" y="192" text-anchor="middle" font-weight="500">Portal</text>
-<path d="M570 116H760" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="calculator" x="810" y="80" size="72" /><text x="810" y="192" text-anchor="middle" font-weight="500">Payroll program</text>
-<icon name="database" x="520" y="250" size="72" /><text x="520" y="362" text-anchor="middle" font-weight="500">Database</text>
-<icon name="server" x="810" y="250" size="72" /><text x="810" y="362" text-anchor="middle" font-weight="500">Servers</text><text x="810" y="404" class="ax" text-anchor="middle">At Kingfisher</text>
-<path d="M860 116H1050" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="file-text" x="1100" y="80" size="72" /><text x="1100" y="192" text-anchor="middle" font-weight="500">Bank file</text>
-<path d="M1150 116H1430" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="landmark" x="1480" y="80" size="72" /><text x="1480" y="192" text-anchor="middle" font-weight="500">The bank</text>
-<g data-at="kf!"><icon name="server" x="810" y="250" size="72" class="green" /></g>
-<g data-at="kfs"><text x="810" y="446" class="ax" text-anchor="middle">Say who runs them</text></g>
-<g data-at="ck!"><text x="170" y="56" text-anchor="middle" font-weight="500">Outside</text></g>
+<path data-at="ln!" data-fx="draw" data-d="2" d="M330 170V530Q330 570 370 570H1310Q1350 570 1350 530V170M1350 62V44Q1350 4 1310 4H524M372 4H370Q330 4 330 44V62" pathLength="1000" stroke-dasharray="1000" fill="none" stroke="var(--green)" stroke-width="5" />
+<g data-at="ln!+1.4" data-fx="fade"><circle cx="330" cy="62" r="7" fill="var(--green)" /><circle cx="330" cy="170" r="7" fill="var(--green)" /><circle cx="1350" cy="62" r="7" fill="var(--green)" /><circle cx="1350" cy="170" r="7" fill="var(--green)" /><text x="448" y="17" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Inside</text></g>
+<icon name="clock" x="142" y="80" size="72" /><text x="142" y="192" text-anchor="middle" font-weight="500">Time clocks</text><text x="142" y="234" class="ax" text-anchor="middle">Employers'</text>
+<road y="116" from="205" to="445" data-at="start" />
+<icon name="monitor" x="500" y="80" size="72" /><text x="500" y="192" text-anchor="middle" font-weight="500">Portal</text>
+<road y="116" from="565" to="775" data-at="start" />
+<icon name="calculator" x="840" y="80" size="72" /><text x="840" y="192" text-anchor="middle" font-weight="500">Payroll program</text>
+<road y="116" from="905" to="1115" data-at="start" />
+<icon name="file-text" x="1180" y="80" size="72" /><text x="1180" y="192" text-anchor="middle" font-weight="500">Bank file</text>
+<icon name="database" x="500" y="320" size="72" /><text x="500" y="432" text-anchor="middle" font-weight="500">Database</text>
+<icon name="server" x="840" y="320" size="72" /><text x="840" y="432" text-anchor="middle" font-weight="500">Servers</text><text x="840" y="474" class="ax" text-anchor="middle">At Kingfisher</text>
+<road y="116" from="1245" to="1490" data-at="start" />
+<icon name="landmark" x="1550" y="80" size="72" /><text x="1550" y="192" text-anchor="middle" font-weight="500">The bank</text>
+<g data-at="ln!+1.4" data-fx="fade"><g style="--road:var(--text);--quiet:var(--text)"><road y="116" from="205" to="445" data-at="ln+1.4" /><road y="116" from="1245" to="1490" data-at="ln+1.4" /></g></g>
+<g data-at="kf!"><icon name="server" x="840" y="320" size="72" class="green" /></g>
+<g data-at="kfs!"><text x="840" y="516" class="ax" text-anchor="middle">Say who runs them</text></g>
+<g data-at="ck!" data-fx="fade"><text x="142" y="17" class="ax" text-anchor="middle" font-weight="500">Outside</text><text x="1550" y="17" class="ax" text-anchor="middle" font-weight="500">Outside</text></g>
 ```
 
 So where does the line go? There's one question to ask about each thing. Is it needed to provide the service, or to keep the promises that Bear makes about it? [ln] The portal, the program, and the database are easy. Without them, nobody gets paid. [kf] Now, what about Kingfisher's servers? Bear carved Kingfisher out, so you might want to put them outside. Don't. Carving out decides whose controls you test. It doesn't decide what the system is. [kfs] The payroll runs on those servers, so they're inside, and the description has to say who runs them. [ck] And the time clocks belong to the employers. Bear can't pay anybody without the hours, but they show up ready to use. So the clocks are outside, and so is the bank.
@@ -70,25 +72,26 @@ So where does the line go? There's one question to ask about each thing. Is it n
 ```screen
 # Three things cross the line
 svg h=606
-<rect x="330" y="6" width="950" height="594" rx="40" fill="var(--tint)" stroke="var(--green)" stroke-width="5" /><text x="376" y="60" font-weight="500">Inside</text>
-<text x="170" y="56" text-anchor="middle" font-weight="500">Outside</text>
-<icon name="clock" x="170" y="80" size="72" /><text x="170" y="192" text-anchor="middle" font-weight="500">Time clocks</text><text x="170" y="234" class="ax" text-anchor="middle">Employers'</text>
-<path d="M230 116H470" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="monitor" x="520" y="80" size="72" /><text x="520" y="192" text-anchor="middle" font-weight="500">Portal</text>
-<path d="M570 116H760" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="calculator" x="810" y="80" size="72" /><text x="810" y="192" text-anchor="middle" font-weight="500">Payroll program</text>
-<icon name="database" x="520" y="250" size="72" /><text x="520" y="362" text-anchor="middle" font-weight="500">Database</text>
-<icon name="server" x="810" y="250" size="72" /><text x="810" y="362" text-anchor="middle" font-weight="500">Servers</text><text x="810" y="404" class="ax" text-anchor="middle">At Kingfisher</text>
-<path d="M860 116H1050" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="file-text" x="1100" y="80" size="72" /><text x="1100" y="192" text-anchor="middle" font-weight="500">Bank file</text>
-<path d="M1150 116H1430" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="landmark" x="1480" y="80" size="72" /><text x="1480" y="192" text-anchor="middle" font-weight="500">The bank</text>
-<path data-at="x1!" data-fx="draw" d="M230 116H470" pathLength="1000" stroke-dasharray="1000" fill="none" stroke="var(--green)" stroke-width="7" />
-<path data-at="x2!" data-fx="draw" d="M1150 116H1430" pathLength="1000" stroke-dasharray="1000" fill="none" stroke="var(--green)" stroke-width="7" />
-<g data-at="x3!"><icon name="users" x="1480" y="250" size="72" /><text x="1480" y="362" text-anchor="middle" font-weight="500">HR system</text></g>
-<path data-at="x4!" data-fx="draw" d="M1430 286H1150" pathLength="1000" stroke-dasharray="1000" fill="none" stroke="var(--green)" stroke-width="7" />
-<rect data-at="x5" data-fx="sweep" x="1042" y="349" width="116" height="15" fill="var(--marker)" />
-<g data-at="x4!"><icon name="user-x" x="1100" y="250" size="72" /><text x="1100" y="362" text-anchor="middle" font-weight="500">Notice</text><text x="1100" y="404" class="ax" text-anchor="middle">Somebody left</text></g>
+<path d="M330 170V530Q330 570 370 570H1310Q1350 570 1350 530V170M1350 62V44Q1350 4 1310 4H524M372 4H370Q330 4 330 44V62" fill="none" stroke="var(--green)" stroke-width="5" /><circle cx="330" cy="62" r="7" fill="var(--green)" /><circle cx="330" cy="170" r="7" fill="var(--green)" /><circle cx="1350" cy="62" r="7" fill="var(--green)" /><circle cx="1350" cy="170" r="7" fill="var(--green)" /><text x="448" y="17" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Inside</text>
+<text x="142" y="17" class="ax" text-anchor="middle" font-weight="500">Outside</text><text x="1550" y="17" class="ax" text-anchor="middle" font-weight="500">Outside</text>
+<g style="color:var(--quiet)"><icon name="clock" x="142" y="80" size="72" /></g><text x="142" y="192" class="ax" text-anchor="middle" font-weight="500">Time clocks</text><text x="142" y="234" class="ax" text-anchor="middle">Employers'</text>
+<g style="--road:var(--text);--quiet:var(--text)"><road y="116" from="205" to="445" data-at="start" /></g>
+<icon name="monitor" x="500" y="80" size="72" /><text x="500" y="192" text-anchor="middle" font-weight="500">Portal</text>
+<road y="116" from="565" to="775" data-at="start" />
+<icon name="calculator" x="840" y="80" size="72" /><text x="840" y="192" text-anchor="middle" font-weight="500">Payroll program</text>
+<road y="116" from="905" to="1115" data-at="start" />
+<icon name="file-text" x="1180" y="80" size="72" /><text x="1180" y="192" text-anchor="middle" font-weight="500">Bank file</text>
+<icon name="database" x="500" y="320" size="72" /><text x="500" y="432" text-anchor="middle" font-weight="500">Database</text>
+<icon name="server" x="840" y="320" size="72" /><text x="840" y="432" text-anchor="middle" font-weight="500">Servers</text><text x="840" y="474" class="ax" text-anchor="middle">At Kingfisher</text>
+<g style="--road:var(--text);--quiet:var(--text)"><road y="116" from="1245" to="1490" data-at="start" /></g>
+<g style="color:var(--quiet)"><icon name="landmark" x="1550" y="80" size="72" /></g><text x="1550" y="192" class="ax" text-anchor="middle" font-weight="500">The bank</text>
+<road y="116" from="205" to="445" data-at="x1" class="green" />
+<road y="116" from="1245" to="1490" data-at="x2" class="green" />
+<g data-at="x3!"><g style="color:var(--quiet)"><icon name="users" x="1550" y="320" size="72" /></g><text x="1550" y="432" class="ax" text-anchor="middle" font-weight="500">HR system</text></g>
+<g data-at="x4!" data-fx="fade"><rect x="1340" y="302" width="20" height="108" fill="#ffffff" /><circle cx="1350" cy="302" r="7" fill="var(--green)" /><circle cx="1350" cy="410" r="7" fill="var(--green)" /></g>
+<road y="356" from="1490" to="1245" data-at="x4+0.3" class="green" />
+<rect data-at="x5" data-fx="sweep" x="1122" y="419" width="116" height="15" fill="var(--marker)" />
+<g data-at="x4!"><icon name="user-x" x="1180" y="320" size="72" /><text x="1180" y="432" text-anchor="middle" font-weight="500">Notice</text><text x="1180" y="474" class="ax" text-anchor="middle">Somebody left</text></g>
 ```
 
 The hard part is what goes across. [x1] The hours come in. Once they're in the portal, they're Bear's to look after. [x2] The bank file goes out. Making it and sending it are inside. What the bank does with it is outside. And here's one that people get wrong. [x3] Bear has an {HR|H R} system, for its own staff. It has nothing to do with paying the bakery's people, so it's outside. But say that somebody leaves Bear. [x4] The {HR|H R} system sends a notice to IT, and that's what tells IT to shut off the login. If that notice stops, a person who doesn't work there any more can still open the payroll. [x5] So the system's outside, and the notice is inside.
@@ -126,27 +129,27 @@ countdown Where does each one go?
 --- @ans
 # All ten are on the map
 svg h=606
-<rect x="330" y="6" width="950" height="594" rx="40" fill="var(--tint)" stroke="var(--green)" stroke-width="5" /><text x="376" y="60" font-weight="500">Inside</text>
-<text x="170" y="56" text-anchor="middle" font-weight="500">Outside</text>
-<icon name="clock" x="170" y="80" size="72" /><text x="170" y="192" text-anchor="middle" font-weight="500">Time clocks</text>
-<path d="M230 116H470" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="monitor" x="520" y="80" size="72" /><text x="520" y="192" text-anchor="middle" font-weight="500">Portal</text>
-<path d="M570 116H760" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="calculator" x="810" y="80" size="72" /><text x="810" y="192" text-anchor="middle" font-weight="500">Payroll program</text>
-<icon name="database" x="520" y="250" size="72" /><text x="520" y="362" text-anchor="middle" font-weight="500">Database</text>
-<icon name="server" x="810" y="250" size="72" /><text x="810" y="362" text-anchor="middle" font-weight="500">Servers</text><text x="810" y="404" class="ax" text-anchor="middle">At Kingfisher</text>
-<path d="M860 116H1050" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="file-text" x="1100" y="80" size="72" /><text x="1100" y="192" text-anchor="middle" font-weight="500">Bank file</text>
-<path d="M1150 116H1430" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="landmark" x="1480" y="80" size="72" /><text x="1480" y="192" text-anchor="middle" font-weight="500">The bank</text>
-<icon name="users" x="1480" y="250" size="72" /><text x="1480" y="362" text-anchor="middle" font-weight="500">HR system</text>
-<path d="M1430 286H1150" fill="none" stroke="var(--ahead)" stroke-width="5" />
-<icon name="user-x" x="1100" y="250" size="72" /><text x="1100" y="362" text-anchor="middle" font-weight="500">Notice</text><text x="1100" y="404" class="ax" text-anchor="middle">Somebody left</text>
-<icon name="bell-ring" x="640" y="430" size="72" /><text x="640" y="542" text-anchor="middle" font-weight="500">Security tools</text>
-<icon name="headset" x="980" y="430" size="72" /><text x="980" y="542" text-anchor="middle" font-weight="500">Service line</text>
-<g data-at="a1!"><icon name="receipt" x="170" y="250" size="72" /><text x="170" y="362" text-anchor="middle" font-weight="500">Billing</text><g data-at="s1!"><text x="170" y="404" class="ax" text-anchor="middle">Say so</text></g></g>
-<g data-at="a2!"><icon name="user-plus" x="170" y="430" size="72" /><text x="170" y="542" text-anchor="middle" font-weight="500">New-client team</text><g data-at="s2!"><text x="170" y="584" class="ax" text-anchor="middle">Say so</text></g></g>
-<g data-at="a3!"><icon name="spray-can" x="1480" y="430" size="72" /><text x="1480" y="542" text-anchor="middle" font-weight="500">Cleaners</text></g>
+<path d="M330 156V564Q330 604 370 604H1310Q1350 604 1350 564V348M1350 240V156M1350 48V44Q1350 4 1310 4H524M372 4H370Q330 4 330 44V48" fill="none" stroke="var(--green)" stroke-width="5" /><circle cx="330" cy="48" r="7" fill="var(--green)" /><circle cx="330" cy="156" r="7" fill="var(--green)" /><circle cx="1350" cy="48" r="7" fill="var(--green)" /><circle cx="1350" cy="156" r="7" fill="var(--green)" /><circle cx="1350" cy="240" r="7" fill="var(--green)" /><circle cx="1350" cy="348" r="7" fill="var(--green)" /><text x="448" y="17" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Inside</text>
+<text x="142" y="17" class="ax" text-anchor="middle" font-weight="500">Outside</text><text x="1550" y="17" class="ax" text-anchor="middle" font-weight="500">Outside</text>
+<g style="color:var(--quiet)"><icon name="clock" x="142" y="70" size="64" /></g><text x="142" y="170" class="ax" text-anchor="middle" font-weight="500">Time clocks</text>
+<g style="--road:var(--text);--quiet:var(--text)"><road y="102" from="205" to="445" data-at="ans" /></g>
+<icon name="monitor" x="500" y="70" size="64" /><text x="500" y="170" text-anchor="middle" font-weight="500">Portal</text>
+<road y="102" from="565" to="775" data-at="ans" />
+<icon name="calculator" x="840" y="70" size="64" /><text x="840" y="170" text-anchor="middle" font-weight="500">Payroll program</text>
+<road y="102" from="905" to="1115" data-at="ans" />
+<icon name="file-text" x="1180" y="70" size="64" /><text x="1180" y="170" text-anchor="middle" font-weight="500">Bank file</text>
+<icon name="database" x="500" y="262" size="64" /><text x="500" y="362" text-anchor="middle" font-weight="500">Database</text>
+<icon name="server" x="840" y="262" size="64" /><text x="840" y="362" text-anchor="middle" font-weight="500">Servers</text><text x="840" y="402" class="ax" text-anchor="middle">At Kingfisher</text>
+<g style="--road:var(--text);--quiet:var(--text)"><road y="102" from="1245" to="1490" data-at="ans" /></g>
+<g style="color:var(--quiet)"><icon name="landmark" x="1550" y="70" size="64" /></g><text x="1550" y="170" class="ax" text-anchor="middle" font-weight="500">The bank</text>
+<g style="color:var(--quiet)"><icon name="users" x="1550" y="262" size="64" /></g><text x="1550" y="362" class="ax" text-anchor="middle" font-weight="500">HR system</text>
+<g style="--road:var(--text);--quiet:var(--text)"><road y="294" from="1490" to="1245" data-at="ans" /></g>
+<icon name="user-x" x="1180" y="262" size="64" /><text x="1180" y="362" text-anchor="middle" font-weight="500">Notice</text><text x="1180" y="402" class="ax" text-anchor="middle">Somebody left</text>
+<icon name="bell-ring" x="670" y="446" size="64" /><text x="670" y="546" text-anchor="middle" font-weight="500">Security tools</text>
+<icon name="headset" x="1010" y="446" size="64" /><text x="1010" y="546" text-anchor="middle" font-weight="500">Service line</text>
+<g data-at="a1!"><g style="color:var(--quiet)"><icon name="receipt" x="142" y="262" size="64" /></g><text x="142" y="362" class="ax" text-anchor="middle" font-weight="500">Billing</text><g data-at="s1!"><text x="142" y="402" class="ax" text-anchor="middle">Say so</text></g></g>
+<g data-at="a2!"><g style="color:var(--quiet)"><icon name="user-plus" x="142" y="446" size="64" /></g><text x="142" y="546" class="ax" text-anchor="middle" font-weight="500">New-client team</text><g data-at="s2!"><text x="142" y="586" class="ax" text-anchor="middle">Say so</text></g></g>
+<g data-at="a3!"><g style="color:var(--quiet)"><icon name="spray-can" x="1550" y="446" size="64" /></g><text x="1550" y="546" class="ax" text-anchor="middle" font-weight="500">Cleaners</text></g>
 ```
 
 There are three left. [v1] The billing system sends clients their invoices. [v2] The new-client team loads the records when somebody signs up, and it has its own tools for that. [v3] And a company cleans the offices. Inside, or outside? [stop] Stop the video here, and work it out. [pause 8] [ans] All three are outside. [a1] Bear can pay people without sending an invoice. [a2] The new-client team is a separate team with separate tools, and once it's finished, the payroll runs without it. [a3] And the cleaners have nothing to do with it. But look at the first two again. A client could easily think that they were covered. [s1] So for billing, [s2] and for new clients, the description has to say it in so many words: this is not part of the system.
