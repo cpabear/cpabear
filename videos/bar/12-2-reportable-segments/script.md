@@ -25,13 +25,13 @@ Grizzly sells tents, canvas, bikes, and boats, and it rents out gear. [a] Put it
 ```screen
 # A segment is what the boss looks at
 list numbers
-- @w1 It does business ;; It may earn revenue, even from inside the company
+- @w1 It does business ;; It may earn revenue, even internally
 - @w2 The top decision maker reviews it ;; Regularly, to decide where money goes
-- @w3 It has its own numbers
+- @w3 It has its own numbers ;; Discrete financial information
 note @hq Headquarters is not a segment ;; It earns nothing, or a little on the side
 ```
 
-In FAR, you prepared statements for the whole company. Public companies also have to break some of that up, by operating segment. And they don't get to invent the pieces for the report. You use the ones that management already uses. [w1] A segment does some kind of business. [w2] Its results are reviewed regularly by the chief operating decision maker, or {CODM|C O D M}. That's whoever decides where the money goes, often the CEO. [w3] And it has numbers of its own. [hq] Headquarters isn't a segment, even if it earns a little rent on a spare floor. So Grizzly has five. Now, which ones have to be reported? There are three tests, and passing any one of them is enough.
+In FAR, you prepared statements for the whole company. Public companies also have to break some of that up, by operating segment. And they don't get to invent the pieces for the report. You use the ones that management already uses. [w1] A segment does some kind of business. [w2] Its results are reviewed regularly by the chief operating decision maker, or {CODM|C O D M}. That's whoever decides where the money goes, often the CEO. [w3] And it has numbers of its own, or discrete financial information. [hq] Headquarters isn't a segment, even if it earns a little rent on a spare floor. So Grizzly has five. Now, which ones have to be reported? There are three tests, and passing any one of them is enough.
 
 ## Test 1: revenue (revenue)
 
@@ -52,7 +52,7 @@ svg h=600
 <path data-at="line" d="M443 40V560" stroke="var(--text)" stroke-width="3" stroke-dasharray="7 7" /><text data-at="line" x="443" y="24" text-anchor="middle" font-weight="500">$90</text>
 ```
 
-The first test is revenue. [a] Tents has $540 million. [b] Canvas sells only $20 million to customers. [bi] But it also sells $100 million of cloth to Tents. For this test, that counts, so Canvas has $120 million. [c] Then there's Bikes, [d] Boats, and Rentals. Add up all five, inside sales included, and you get $900 million. [line] So the line is 10% of that, $90 million. Don't use the $800 million from the income statement. The inside sales are gone from that one. Tents is over the line, and so is Canvas. The other three aren't, but they get two more chances.
+The first test is revenue. [a] Tents has $540 million. [b] Canvas sells only $20 million to customers. [bi] But it also sells $100 million of cloth to Tents. For this test, that counts, so Canvas has $120 million. [c] Then there's Bikes, [d] Boats, and Rentals. Add up all five, inside sales included, and you get $900 million. [line] So the line is 10% of that, $90 million, and landing right on it is enough. Don't use the $800 million from the income statement. The inside sales are gone from that one. Tents is over the line, and so is Canvas. The other three aren't, but they get two more chances.
 
 ## Test 2: profit or loss (profit)
 
@@ -66,7 +66,7 @@ stack max=150 Losses: $60
 text @t 10% of $150 = **$15**
 --- @go
 # A big loss passes, too
-table In millions | Profit or loss | Over $15?
+table In millions | Profit or loss | At least $15?
 - @r1 Tents | $116 | Yes
 - @r2 Canvas | 8 | No
 - (hl@r3+1) @r3 Bikes | (60) | Yes

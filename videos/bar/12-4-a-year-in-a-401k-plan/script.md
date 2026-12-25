@@ -18,7 +18,7 @@ table Koala Inc. 401(k) Plan
 - @b A loan nobody is repaying | $10,000
 ```
 
-[a] In April, somebody at Koala borrows $20,000 from their own 401(k), to buy a car. The money leaves the plan's investments, and it goes straight to the car dealer. [b] In June, somebody else quits, and stops paying back a loan of $10,000. No money moves at all. Now, which one of those makes the plan smaller? It's the one where nothing seemed to happen. [title] In this video, we'll follow Koala's 401(k) for a whole year, and build the statement that shows everything that went in and everything that went out.
+[a] In April, somebody at Koala borrows $20,000 from their own 401(k), to buy a car. The money leaves the plan's investments, and it ends up at a car dealer. [b] In June, somebody else quits, and stops paying back a loan of $10,000. No money moves at all. Now, which one of those makes the plan smaller? It may not be the one you'd pick. [title] In this video, we'll follow Koala's 401(k) for a whole year, and build the statement that shows everything that went in and everything that went out.
 
 ## Where the year starts (start)
 
@@ -39,15 +39,15 @@ The last video had the big picture. A 401(k) presents its net assets, and what c
 ```screen
 # December's promise counts in December
 timeline 0..13 pad=130
-- @p span green 0..12 $600,000 from paychecks
+- @p span gray 0..12 $600,000 from paychecks
 - @p 0 January 1
 - @r 3 ^ March ;; $50,000 rolled over
 - @v 11.5 ^ December 15 ;; Board approves $25,000
 - @j 13 January ;; Koala pays it
 table Year 2 additions | Amount
 - @p2 Employees | $600,000
-- (hl@k2+0.6) @k Koala | @k2 $300,000
 - @r2 Rollovers | 50,000
+- (hl@k2+0.6) @k Koala | @k2 300,000
 ```
 
 [p] All year long, employees put in part of their pay, $600,000 in all. [p2] That's an addition. [r] In March, a new employee moves $50,000 over from an old employer's plan. [r2] That's called a rollover. It's new to this plan, so it's an addition, too. [k] Then there's Koala's share. It paid $275,000 during the year. [v] And on December 15, the board approved another $25,000. [j] Koala doesn't send it until January. So does it count? Yes. The board made a formal commitment before the year ended, so the plan has a receivable. [k2] Koala's contributions are $300,000.
@@ -73,7 +73,7 @@ Why $300,000? The plan's formula said $310,000. Here's what happened to the rest
 # Sold or not, the gain is one line
 stack max=400000 Net appreciation: $400,000
 - @s gray 90000 $90,000 ;; Sold
-- @h green 310000 $310,000 ;; Still held
+- @h gray 310000 $310,000 ;; Still held
 table Year 2 additions | Amount
 - @d Interest and dividends | $120,000
 - (hl@g+0.6) @g Net appreciation in fair value | $400,000
@@ -158,7 +158,7 @@ table The receivables | Amount
 - @k Owed by Koala | 25,000
 ```
 
-Then check it against the other statement, the one with the net assets. [n] There are two receivables. [l] The loans started at $200,000. Add the new ones, and take off what was repaid, and the default. That's $230,000, and it includes any interest that's owed. Nobody was behind on that. [k] And there's the $25,000 that Koala hasn't sent yet. [i] The investments are $5,700,000. Together, that's $5,955,000. It ties.
+Then check it against the other statement, the one with the net assets. [n] There are two receivables. [l] The loans started at $200,000. Add the new ones, and take off what was repaid, and the default. That's $230,000. If people still owed any interest, it'd go in here, too. [k] And there's the $25,000 that Koala hasn't sent yet. [i] The investments are $5,700,000. Together, that's $5,955,000. It ties.
 
 ## What are the investments worth? (value)
 

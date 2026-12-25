@@ -8,7 +8,7 @@ bear: biplane
 ## One number, three readers (hook)
 
 ```screen
-# Three readers want the same $40,000,000
+# Three readers want the same $400,000,000
 [left 42]
 image annual-report 4:3 ;; An investor at a kitchen table reading a printed annual report, a laptop open to the same page beside it
 [right]
@@ -18,7 +18,7 @@ table Who is reading | What they want
 - @c A computer | What is it?
 ```
 
-Polar Inc. sold $40,000,000 of ski equipment this year, and that number's going into its annual report. Now think about who'll read it. [a] An auditor wants to know if it's right. [b] An investor wants to know why it isn't $32,000,000, like last year. [c] And a computer, which reads thousands of these reports, wants to know what the number even is. Is that revenue? Is it debt? In dollars, or in shares? A 10-K has to answer all three, and there's a different set of rules for each one. [title] In this video, we'll follow the $40,000,000 through the report, and at each stop, you'll learn whose rules it's under.
+Polar Inc. sold $400,000,000 of ski equipment this year, and that number's going into its annual report. Now think about who'll read it. [a] An auditor wants to know if it's right. [b] An investor wants to know why it isn't $320,000,000, like last year. [c] And a computer, which reads thousands of these reports, wants to know what the number even is. Is that revenue? Is it debt? In dollars, or in shares? A 10-K has to answer all three, and there's a different set of rules for each one. [title] In this video, we'll follow the $400,000,000 through the report, and at each stop, you'll learn whose rules it's under.
 
 ## The trip (map)
 
@@ -31,7 +31,7 @@ svg h=420
 <g data-at="s3"><icon name="tag" x="1480" y="74" size="76" /><text x="1480" y="262" text-anchor="middle" font-weight="500">The tag</text><text x="1480" y="314" text-anchor="middle" class="ax">XBRL</text></g>
 ```
 
-In FAR, you learned which forms a public company files, and when they're due. Now we're going inside one. [s1] First, the number shows up in the financial statements. What they look like is set by Regulation S-X. [s2] Then it shows up again, where management explains it. That part is under Regulation S-K. [s3] And both times, there's a tag on it that you can't see on the page. That's XBRL. Here's an easy way to keep the two regulations apart. S-X is about the statements. S-K is about everything around them.
+In FAR, you learned which forms a public company files, and when they're due. Now we're going inside one. [s1] First, the number shows up in the financial statements. What they look like is set by Regulation S-X. [s2] Then it shows up again, where management explains it. That part is under Regulation S-K. [s3] And back in the statements, there's a tag on it that you can't see on the page. That's XBRL. Here's an easy way to keep the two regulations apart. S-X is about the statements. S-K is about everything around them.
 
 ## Stop 1: the statements (sx)
 
@@ -48,7 +48,7 @@ list plain
 - @sm Smaller reporting companies ;; Two years of everything
 ```
 
-The first stop is the income statement, so we're under S-X. S-X sets the form and the content of the financial statements, and which years you have to show. [i] For income, comprehensive income, cash flows, and changes in equity, it's three years. So Polar's $40,000,000 sits beside last year's $32,000,000, and the year before that. [b1] [b2] For the balance sheet, it's only two year-ends. That's worth a minute, because the exam likes to switch them. [n] S-X covers the notes, too, and the extra schedules, like the one for the allowance for credit losses. [sm] And a smaller reporting company can show two years of everything.
+The first stop is the income statement, so we're under S-X. S-X sets the form and the content of the financial statements, and which years you have to show. [i] For income, comprehensive income, cash flows, and changes in equity, it's three years. So Polar's $400,000,000 sits beside last year's $320,000,000, and the year before that. [b1] [b2] For the balance sheet, it's only two year-ends. That's worth a minute, because the exam likes to switch them. [n] S-X covers the notes, too, and the extra schedules, like the one for the allowance for credit losses. [sm] And a smaller reporting company can show two years of everything.
 
 ## Your turn: the quarterly report (tenq)
 
@@ -78,14 +78,14 @@ S-X has rules for quarterly reports, too. Say that Polar files a 10-Q for the qu
 ```screen
 # The statements say how much, and MD&A says why
 bridge h=400 $
-- @s (start) Year 2 | 32000000
-- @p Prices | +5000000
-- @n New stores | +3000000
-- @e (total) Year 3 | 40000000
+- @s (start) Year 2 | 320000000
+- @p Prices | +50000000
+- @n New stores | +30000000
+- @e (total) Year 3 | 400000000
 text @know Then, what management **knows is coming**
 ```
 
-The second stop is where Polar explains itself. [s] The income statement shows $32,000,000, [e] and then $40,000,000. It doesn't say why. That's the job of management's discussion and analysis, or MD&A, and it's under S-K. [p] $5,000,000 came from higher prices. [n] $3,000,000 came from new stores. That's what an investor wants, because prices and stores don't mean the same thing for next year. [know] And MD&A looks ahead. If Polar knows about a trend, or an event, that's reasonably likely to change its results, it has to say so. A lease that's running out on its biggest store would be one.
+The second stop is where Polar explains itself. [s] The income statement shows $320,000,000, [e] and then $400,000,000. It doesn't say why. That's the job of management's discussion and analysis, or MD&A, and it's under S-K. [p] $50,000,000 came from higher prices. [n] $30,000,000 came from new stores. That's what an investor wants, because prices and stores don't mean the same thing for next year. [know] And MD&A looks ahead. If Polar knows about a trend, or an event, that's reasonably likely to change its results, it has to say so. A lease that's running out on its biggest store would be one.
 
 ## What goes in MD&A (parts)
 
@@ -118,7 +118,7 @@ MD&A is just one part of S-K. [b] There's also the description of the business: 
 ```screen
 # Behind the number, there is a tag
 svg h=520
-<text data-at="n" x="0" y="280" font-weight="500" style="font-size:92px;letter-spacing:-2px">$40,000,000</text>
+<text data-at="n" x="0" y="280" font-weight="500" style="font-size:84px;letter-spacing:-2px">$400,000,000</text>
 <g data-at="tg"><icon name="tag" x="700" y="216" size="72" /></g>
 <g data-at="t1"><text x="860" y="80" class="ax">Element</text><text x="1080" y="80" font-weight="500">Revenues</text></g>
 <path class="gr" d="M860 122H1680" />
@@ -129,7 +129,7 @@ svg h=520
 <g data-at="t4"><text x="860" y="428" class="ax">Unit</text><text x="1080" y="428" font-weight="500">U.S. dollars</text></g>
 ```
 
-The third stop is inside the number itself. [n] On your screen, it just says $40,000,000. [tg] But there's a tag behind it, and that's what a computer reads. XBRL is the language that those tags are written in. [t1] The tag says what this is, by picking an element from a dictionary. This one's called Revenues. [t2] It says whose it is. [t3] It says when. [t4] And it says what it's counted in. So a program can take the revenue of every ski company in the country, and line them up, and nobody has to type a thing. In a 10-K, the tags are right in the same document that you read. That's called Inline XBRL.
+The third stop is inside the number itself. [n] On your screen, it just says $400,000,000. [tg] But there's a tag behind it, and that's what a computer reads. XBRL is the language that those tags are written in. [t1] The tag says what this is, by picking an element from a dictionary. This one's called Revenues. [t2] It says whose it is. [t3] It says when. [t4] And it says what it's counted in. So a program can take the revenue of every ski company in the country, and line them up, and nobody has to type a thing. In a 10-K, the tags are right in the same document that you read. That's called Inline XBRL.
 
 ## An instant, or a stretch of time (period)
 
@@ -142,7 +142,7 @@ timeline 0..12 pad=120
 table | Instant or duration?
 - @c1 Cash on the balance sheet | Instant
 - @c2 Cash from operations | Duration
-- (hl@c3b) @c3 Cash at the bottom of the cash flows | @c3b Instant
+- (hl@c3b) @c3 Cash at the bottom of the cash flows | @c3b! Instant
 ```
 
 Look at when again, because the exam does. [d] Revenue builds up over the whole year, so its tag has two dates, a start and an end. That's called a duration. [i] Cash on December 31 is just there on that day, so its tag has one date. That's an instant. [c1] So cash on the balance sheet is an instant. [c2] Cash from operations is a duration. [c3] Now, what about the cash balance on the last line of the statement of cash flows? The rest of that statement covers a year. [c3b] But this is still a balance, on one day. So it's an instant. It depends on what the number measures, not on which statement it's in.
@@ -159,7 +159,7 @@ list plain
 - @g2 The audit opinion ;; It does not cover the tags
 ```
 
-Three more facts about tags. [g1] The dictionary is called the U.S. GAAP taxonomy. The SEC makes companies use it, but the FASB maintains it. [f1] If there's an element that fits, you use that one. [f2] You make up your own, an extension element, only when nothing fits. If everybody made up their own, you couldn't compare anybody. [g2] And the auditor's opinion doesn't cover the tags. It covers the statements.
+Three more facts about tags. [f1] If the dictionary has an element that fits, you use that one. [f2] You make up your own, an extension element, only when nothing fits. If everybody made up their own, you couldn't compare one company with another. [g1] The dictionary is called the U.S. GAAP taxonomy. The SEC makes companies use it, but the FASB maintains it. [g2] And the auditor's opinion doesn't cover the tags. It covers the statements.
 
 ## The whole trip (recap)
 

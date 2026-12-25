@@ -9,7 +9,7 @@ links: Financial Statements of Employee Benefit Plans: the chapter, its practice
 ## Two people retire (hook)
 
 ```screen
-# The market falls 20% the week they retire
+# The market falls 20% right after they retire
 [left 42]
 image two-retirees 4:3 ;; Two retired friends in folding chairs on a dock, fishing side by side on a quiet morning
 [right]
@@ -28,11 +28,11 @@ buckets
 - @g Grizzly: defined benefit
   - @g1 Promises $2,000 a month, later
   - @g2 If markets fall, Grizzly pays in more
-  - @g3 **Reports what it has promised**
+  - @g3 **The plan reports that promise**
 - @k Koala: defined contribution
   - @k1 Promises 6% of pay, now
   - @k2 If markets fall, the account shrinks
-  - @k3 **Has no promise to report**
+  - @k3 **The plan has no promise to report**
 ```
 
 It comes down to the promise. [g] Grizzly has a defined benefit plan. [g1] It promises a benefit, so much a month, and that usually comes from a formula with your pay and your years on the job. [g2] If the investments do badly, the promise doesn't change. So Grizzly has to put in more. Grizzly has the risk. [k] Koala has a defined contribution plan. A 401(k) is one of those. [k1] It promises a deposit, like 6% of your pay, into an account with your name on it. After that, Koala's done. [k2] If the investments do badly, your account is smaller, and nobody makes it up. You have the risk. That difference is going to show up in the reports. [g3] Only Grizzly's plan has to say what it's promised. [k3] Koala's plan owes you what's in your account, and nothing else.
@@ -49,7 +49,7 @@ svg h=470
 <g data-at="b"><icon name="users" x="1540" y="176" size="120" /><text x="1540" y="424" text-anchor="middle" font-weight="500">Retirees</text></g>
 ```
 
-In FAR, you saw a pension from the company's side, as a liability on its balance sheet. This is the other side. [p] A plan is usually a trust, and it's separate from the company. [c] The company puts money in. [b] The trust invests it, and pays the people who've retired. And the trust has financial statements of its own. The people who read them have one question: is there enough in there to pay me?
+In FAR, you met pensions from the company's side, on its own statements. This is the other side. [p] A plan is usually a trust, and it's separate from the company. [c] The company puts money in. [b] The trust invests it, and pays the people who've retired. And the trust has financial statements of its own. The people who read them have one question: is there enough in there to pay me?
 
 ## What both plans present (both)
 
@@ -83,7 +83,7 @@ stack max=10000000 What it has promised so far
 - @v3 green 800000 $800,000 ;; Not vested
 ```
 
-Now go back to that question. Is there enough? [n] At Grizzly, $9,000,000 doesn't tell you, until you know what's been promised. So a defined benefit plan needs one more number. An actuary takes all the benefits that people have earned so far, and works out what they're worth today. It's called the actuarial present value of accumulated plan benefits. [v1] Part of it goes to people who are already retired. [v2] Part of it belongs to people who are still working, but who've vested. [v3] And part of it isn't vested yet. It's $10,000,000 in all. [u] So the plan is $1,000,000 short. We say that it's underfunded. And at Koala? There's nothing to work out.
+Now go back to that question. Is there enough? [n] For Grizzly's plan, $9,000,000 doesn't tell you, until you know what's been promised. So a defined benefit plan needs one more number. An actuary takes all the benefits that people have earned so far, and works out what they're worth today. It's called the actuarial present value of accumulated plan benefits. [v1] Part of it goes to people who are already retired. [v2] Part of it belongs to people who aren't being paid yet, but who've vested, so it's theirs even if they quit. [v3] And part of it isn't vested yet. It's $10,000,000 in all. [u] So the plan is $1,000,000 short. We say that it's underfunded. And Koala's plan? There's nothing to work out.
 
 ## Where that number goes (where)
 
@@ -97,7 +97,7 @@ list plain
 - @w2 One rule ;; All of it in one place
 ```
 
-Here's a mistake that's easy to make. You see $9,000,000 of net assets, and $10,000,000 of promises, and you want to subtract. Don't. [f1] Only things like unpaid bills come off net assets. [f2] The promised benefits are reported beside it, and the reader compares the two. [w1] Grizzly can give them a statement of their own, or combine them with the net asset statements, or put them in the notes. [w2] It just can't split them up. All of it goes in one place.
+Here's a mistake that's easy to make. You see $9,000,000 of net assets, and $10,000,000 of promises, and you want to subtract. Don't. [f1] Only things like unpaid bills come off net assets. [f2] The promised benefits are reported beside it, and the reader compares the two. [w1] The plan can give them a statement of their own, or combine them with the net asset statements, or put them in the notes. [w2] It just can't split them up. All of it goes in one place.
 
 ## Why the promise changed (changes)
 
@@ -112,7 +112,7 @@ bridge h=430 $
 small @m Changes to the plan, or to the assumptions, get lines of their own.
 ```
 
-Grizzly also has to show why that number changed. [s] The promises started the year at $9,700,000. [e] People worked another year, so they earned more. [i] Everybody's a year closer to being paid, so there's interest. [p] And $900,000 went out in checks. That's the same $900,000 that comes off net assets, on the other statement. [t] That's how you get to $10,000,000. [m] And if Grizzly had changed the plan, or if the actuary had changed an assumption, like how long people live, a reader would want to know. So if it's significant, it has to be shown.
+The plan also has to show why that number changed. [s] The promises started the year at $9,700,000. [e] People worked another year, so they earned more. [i] Everybody's a year closer to being paid, so there's interest. [p] And $900,000 went out in checks. That's the same $900,000 that comes off net assets, on the other statement. [t] That's how you get to $10,000,000. [m] And if Grizzly had changed the plan, or if the actuary had changed an assumption, like how long people live, a reader would want to know. So if it's significant, it has to be shown.
 
 ## Which date? (dates)
 
@@ -126,7 +126,7 @@ timeline 0..2 pad=170
 text @d4 Then show net assets **at that date**
 ```
 
-There's one more thing about the date. [d3] It's better to measure the benefits at the end of the year, on the same day as the net assets. [d2] But an actuary's work takes time, so the plan's allowed to use the beginning of the year. Then you've got a new problem. You'd be comparing last year's promises with this year's money. [d4] So Grizzly would also have to show net assets at that earlier date, [d1] and the changes for the year before. That way, the two always match.
+There's one more thing about the date. [d3] It's better to measure the benefits at the end of the year, on the same day as the net assets. [d2] But an actuary's work takes time, so the plan's allowed to use the beginning of the year. Then you've got a new problem. You'd be comparing last year's promises with this year's money. [d4] So the plan would also have to show net assets at that earlier date, [d1] and the changes for the year before. That way, the two always match.
 
 ## Your turn: whose report is it? (try)
 
