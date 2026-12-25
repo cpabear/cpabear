@@ -3,7 +3,7 @@ number: 12.3
 title: The full tax provision, // start to finish
 subtitle: One worksheet, and one entry
 bear: knitting
-links: Accounting for Income Taxes, with practice questions and simulations
+links: Accounting for Income Taxes: the chapter, practice questions, and simulations
 question: MCQ-FAR-01294
 ---
 

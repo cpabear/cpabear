@@ -601,6 +601,7 @@ const BLOCKS = {
     // <column x="0" y="0" width="230" height="300" class="gray" />, a bar that stands up.
     // <arrow x="150" y="26" width="1418" class="green" data-at="fwd" text="Tracing goes forward" />, a band shaped like an
     // arrow, which grows from its start to its tip at its cue. way="back" points it to the left, and x is its left end.
+    // size="44" sets the size of its words, and what follows ;; in them is in regular weight.
     const drawn = raw.replace(/<(bar|column)\b([^>]*?)\/>/g, (_, tag, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
       const [x, y, w, tall, color] = [+a.x, +a.y, +a.width, +(a.height ?? TALL), a.class ?? "gray"];
@@ -646,7 +647,7 @@ const BLOCKS = {
       const X = (at) => +(back ? x + w - at : x + at).toFixed(1), points = (list) => `M${list.map(([at, down]) => `${X(at)} ${+(y + down).toFixed(1)}`).join("L")}Z`;
       const head = (at) => [[at - tip, 0], [at, tall / 2], [at - tip, tall]], hollow = (at) => head(at).reverse();
       const glow = tall * 3.4; // a chevron of deeper color, with a long tail, which passes along the arrow
-      const words = (more) => (a.text ? `<text x="${X(28)}" y="${+(y + tall / 2 + 13).toFixed(1)}" text-anchor="${back ? "end" : "start"}" font-weight="500"${more}>${a.text}</text>` : "");
+      const type = Number(a.size ?? 36), words = (more) => (a.text ? `<text x="${X(a.size ? 40 : 28)}" y="${+(y + tall / 2 + type * 0.36).toFixed(1)}" text-anchor="${back ? "end" : "start"}" font-weight="500"${a.size ? ` style="font-size:${type}px"` : ""}${more}>${a.text.replace(/\s*;;\s*(.*)/, '<tspan dx="36" font-weight="400">$1</tspan>')}</text>` : "");
       const whole = points([[0, 0], ...head(w), [0, tall]]), edge = points([...head(w), ...hollow(w - line)]);
       // Until its turn an arrow is light gray, like the line of a trail.
       return `<g class="unlit"><linearGradient id="${id}-gray" x1="${back ? 1 : 0}" x2="${back ? 0 : 1}"><stop offset="0" class="arrow ahead" stop-opacity="0.35" /><stop offset="1" class="arrow ahead" /></linearGradient><path d="${whole}" fill="url(#${id}-gray)" /><path d="${edge}" fill="#c3c8ce" />${words(' class="ax"')}</g><g data-at="${a["data-at"]}" data-fx="flow" data-d="1.1" data-run="${back ? -w : w}">
@@ -854,7 +855,11 @@ for (const own of scenes) {
     if (scene.id === "outro") {
       copyFileSync(join(HERE, "kit/bears-building.webp"), join(out, "kit/bears-building.webp"));
       boardCount++;
-      html = `<div class="board outro" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}"><img class="logo" src="kit/cpa-bear-wordmark.webp" alt=""${fx(c.start + 0.3, "fade")} /><img class="art" src="kit/bears-building.webp" alt=""${fx(c.start + 0.5, "pop")} /><div class="links"${fx(seconds("links"))}><b>cpabear.com</b><span>${inline(meta.links ?? `${entry.chapter}: the chapter and its practice questions`)}</span></div>${c.next !== undefined && next ? `<div class="next"${fx(seconds("next"))}><span>Next</span><b>${next.number} ${inline(next.title)}</b></div>` : ""}<div class="date"${fx(c.date === undefined ? c.start + 1.5 : seconds("date"))}>Follows the 2027 CPA Exam Blueprints. Made in December 2026.</div></div>`;
+      // "Inventory: the chapter and its practice questions" is the chapter in black, with what is there under it in gray.
+      const [, chapter, there] = /^(.*?): (the chapter.*)$/.exec(meta.links ?? `${entry.chapter}: the chapter and its practice questions`) ?? [, meta.links, ""];
+      if (c.date !== undefined) seconds("date"); // the last words, which change nothing on screen
+      const arrow = c.next !== undefined && next ? BLOCKS.svg("h=130", [], 0, 1680, `<arrow x="0" y="0" width="1680" height="130" size="44" class="green" data-at="next" text="Next ;; ${next.number} ${inline(next.title)}" />`) : "";
+      html = `<div class="board outro" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}"><img class="logo" src="kit/cpa-bear-wordmark.webp" alt=""${fx(c.start + 0.3, "fade")} /><img class="art" src="kit/bears-building.webp" alt=""${fx(c.start + 0.5, "pop")} /><div class="links"${fx(seconds("links"))}><b>${inline(chapter)}</b>${there ? `<span>${inline(there[0].toUpperCase() + there.slice(1))}</span>` : ""}</div>${arrow ? `<div class="next">${arrow}</div>` : ""}<div class="footer"><span${fx(c.start + 0.5, "fade")}>Follows the CPA Exam Blueprints</span><b${fx(seconds("links"))}>${icon("globe")}cpabear.com</b></div></div>`;
     }
   }
   sectionsHTML.push(`<section id="${scene.id}" class="clip" data-start="${c.start}" data-duration="${(c.end - c.start).toFixed(3)}">\n${html}\n</section>`);
@@ -965,6 +970,10 @@ const sizes = await ruler.evaluate((ROOMY) => {
   }
   return result;
 }, ROOMY);
+// The name of the next video stays on one line, short of the arrow's tip.
+const nextWide = await ruler.$$eval(".outro .next text", (all) => Math.max(0, ...all.map((t) => t.getComputedTextLength())));
+const nextSize = Math.min(44, Math.floor((44 * 1520) / nextWide));
+if (nextSize < 36) fail(`outro: the next video's title is too long for the arrow (${nextSize}px)`);
 // How much room each choice's explanation takes, which kit.js opens as it comes.
 const room = await ruler.$$eval(".ans", (all) => all.map((a) => (a.querySelector(".sub")?.getBoundingClientRect().height ?? 0).toFixed(1)));
 let choice = 0;
@@ -978,6 +987,7 @@ for (const [id, [k, ok, scene0, wraps, share, why, waved]] of Object.entries(siz
   if (share < 0.34 && startOf[id][1] - startOf[id][0] > 9) fail(`${where}: a mostly empty screen for ${(startOf[id][1] - startOf[id][0]).toFixed(0)} seconds; add to it, or put it on the board before or after`);
   final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1${waved}" style="--k:${k}"`)));
 }
+if (nextSize < 44) final = final.replace(/(<div class="next">[\s\S]*?)(?=<div class="footer">)/, (part) => part.replaceAll("font-size:44px", `font-size:${nextSize}px`));
 writeFileSync(page, final);
 await tab.goto(`file://${page}`);
 await tab.evaluate(() => document.fonts.ready);

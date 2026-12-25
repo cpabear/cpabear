@@ -3,7 +3,7 @@ number: 12.5
 title: Uncertain tax positions
 subtitle: When the IRS might say no
 bear: sitting-cross-legged
-links: Accounting for Income Taxes, with practice questions and simulations
+links: Accounting for Income Taxes: the chapter, practice questions, and simulations
 ---
 
 ## A deduction that might not last (hook)

@@ -74,14 +74,12 @@ mark > span { position: relative; }
 .title img { height: 300px; }
 .title h1 { max-width: 1600px; margin-top: 40px; font-size: 112px; letter-spacing: -0.0365em; line-height: 1.08; text-wrap: balance; }
 .title p { max-width: 1500px; margin-top: 28px; color: var(--quiet); }
-.outro .logo { position: absolute; left: 120px; top: 140px; height: 150px; }
-.outro .art { position: absolute; right: 80px; top: 130px; width: 800px; }
-.outro .links { position: absolute; left: 120px; top: 410px; width: 800px; }
-.outro .links b { display: block; font-weight: 500; }
-.outro .links span { display: block; margin-top: 6px; }
-.outro .next { position: absolute; left: 120px; top: 700px; width: 1680px; }
-.outro .next span { display: block; color: var(--quiet); } .outro .next b { display: block; margin-top: 6px; }
-.outro .date { position: absolute; left: 120px; top: 996px; font-size: 28px; color: var(--quiet); }
+.outro .logo { position: absolute; left: 120px; top: 96px; height: 124px; }
+.outro .art { position: absolute; right: 120px; top: 96px; width: 780px; }
+.outro .links { position: absolute; left: 120px; top: 356px; width: 800px; text-wrap: balance; }
+.outro .links b { display: block; font-weight: 400; } .outro .links span { display: block; margin-top: 10px; color: var(--quiet); }
+.outro .next { position: absolute; left: 120px; top: 716px; width: 1680px; }
+.outro .footer { font-size: 36px; top: 948px; } .outro .footer b { display: flex; align-items: center; gap: 12px; color: var(--text); } .outro .footer .icon { width: 30px; height: 30px; stroke-width: 2; }
 
 /* Statements and notes */
 .big { font-weight: 600; line-height: 1.25; text-wrap: balance; } /* the size of the other text; alone on a board, it is the title */
@@ -136,6 +134,7 @@ th { line-height: 1.2; vertical-align: bottom; }
 th:first-child, td:first-child { padding-left: 0; text-align: left; } th:last-child, td:last-child { padding-right: 0; }
 th.l, td.l { text-align: left; }
 td:not(:first-child), .te > span:last-child, svg.line .ax { font-variant-numeric: tabular-nums; } td.l { font-variant-numeric: normal; }
+svg.line .unlit .ax { font-variant-numeric: normal; } /* as wide as the words that take their place */
 .te > span:last-child { white-space: nowrap; }
 thead th { border-bottom: 2px solid var(--text); }
 tbody tr { position: relative; }

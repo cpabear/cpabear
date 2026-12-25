@@ -3,7 +3,7 @@ number: 12.4
 title: Valuation allowance, rate changes, // and loss carryforwards
 subtitle: Three ways to shrink a deferred tax asset
 bear: balloons
-links: Accounting for Income Taxes, with practice questions and simulations
+links: Accounting for Income Taxes: the chapter, practice questions, and simulations
 question: MCQ-FAR-01298
 ---
 
