@@ -1,0 +1,682 @@
+1
+00:00:00,600 --> 00:00:04,457
+Honeycomb and Hollow audits
+Polar, a private company.
+
+2
+00:00:04,457 --> 00:00:09,777
+And it turns out that seven people at
+the firm each own 10 shares of it.
+
+3
+00:00:09,777 --> 00:00:11,457
+Maya runs the audit.
+
+4
+00:00:11,457 --> 00:00:13,057
+Eli's on her team.
+
+5
+00:00:13,057 --> 00:00:17,617
+Vera and Sam sit down the hall,
+and they've never worked on Polar.
+
+6
+00:00:17,617 --> 00:00:21,977
+Then there are three people in
+Chicago: a supervisor, a manager,
+
+7
+00:00:21,977 --> 00:00:25,297
+and a partner who couldn't
+tell you what Polar sells.
+
+8
+00:00:25,457 --> 00:00:29,057
+Ten shares, maybe $300 worth.
+
+9
+00:00:29,297 --> 00:00:31,697
+So whose shares are a problem?
+
+10
+00:00:31,857 --> 00:00:34,580
+In this video, we'll go
+through them one by one,
+
+11
+00:00:34,580 --> 00:00:37,591
+and then we'll do the
+same with their families.
+
+12
+00:00:38,291 --> 00:00:40,774
+The people who have to be independent of a
+
+13
+00:00:40,774 --> 00:00:43,138
+client are called covered members.
+
+14
+00:00:43,378 --> 00:00:46,658
+Maya leads the audit,
+and Eli is on the team.
+
+15
+00:00:46,658 --> 00:00:48,098
+So they're covered.
+
+16
+00:00:48,098 --> 00:00:49,538
+That's the easy part.
+
+17
+00:00:49,778 --> 00:00:53,378
+Vera's a tax partner who
+has never worked on Polar.
+
+18
+00:00:53,378 --> 00:00:58,178
+But she's covered, because every partner
+in the lead partner's office is.
+
+19
+00:00:58,178 --> 00:01:01,858
+Sam works in that office too,
+and he isn't on the audit.
+
+20
+00:01:01,858 --> 00:01:03,538
+He's not covered.
+
+21
+00:01:03,538 --> 00:01:08,018
+That office rule is only for
+partners, and Sam's on the staff.
+
+22
+00:01:08,018 --> 00:01:09,298
+Now Chicago.
+
+23
+00:01:09,298 --> 00:01:11,538
+Hank is Maya's supervisor.
+
+24
+00:01:11,538 --> 00:01:16,338
+He can influence the audit, so he's
+covered, even from another city.
+
+25
+00:01:16,338 --> 00:01:19,778
+June gave Polar 12 hours
+of tax help this year.
+
+26
+00:01:19,778 --> 00:01:24,418
+For a partner or a manager, the
+line is 10, so she's covered.
+
+27
+00:01:24,418 --> 00:01:27,698
+And Leo is a partner in the
+wrong office to matter.
+
+28
+00:01:27,698 --> 00:01:30,898
+He's not covered, and
+he can keep his shares.
+
+29
+00:01:30,898 --> 00:01:34,244
+That's five out of seven, and
+the firm itself makes six,
+
+30
+00:01:34,244 --> 00:01:36,581
+along with its own benefit plans.
+
+31
+00:01:37,281 --> 00:01:40,001
+So what can a covered member own?
+
+32
+00:01:40,161 --> 00:01:43,201
+Eli's 10 shares are a direct interest.
+
+33
+00:01:43,201 --> 00:01:46,681
+He owns a piece of the
+client, in his own name.
+
+34
+00:01:46,681 --> 00:01:49,401
+And for that, the size doesn't matter.
+
+35
+00:01:49,401 --> 00:01:54,161
+One share is enough, and the
+firm's independence is impaired.
+
+36
+00:01:54,161 --> 00:01:58,041
+Now say that Eli has some money
+in a diversified mutual fund,
+
+37
+00:01:58,041 --> 00:02:01,121
+and the fund owns a little bit of Polar.
+
+38
+00:02:01,121 --> 00:02:03,121
+That's an indirect interest.
+
+39
+00:02:03,121 --> 00:02:06,161
+It's a problem only if it's material.
+
+40
+00:02:06,161 --> 00:02:08,001
+And material to whom?
+
+41
+00:02:08,001 --> 00:02:09,121
+To Eli.
+
+42
+00:02:09,121 --> 00:02:11,495
+Not to Polar, and not to the firm.
+
+43
+00:02:12,195 --> 00:02:14,707
+What if you never wanted the shares?
+
+44
+00:02:14,947 --> 00:02:18,867
+Vera's uncle dies, and he
+leaves her some Polar stock.
+
+45
+00:02:18,867 --> 00:02:22,867
+She didn't buy it, so the Code gives
+her some time to get rid of it.
+
+46
+00:02:22,867 --> 00:02:25,347
+But when does the clock start?
+
+47
+00:02:25,347 --> 00:02:28,067
+She hears about the will on March 12.
+
+48
+00:02:28,067 --> 00:02:30,738
+The estate hands over
+the shares on April 1,
+
+49
+00:02:30,738 --> 00:02:33,987
+and that's the first day
+that she can sell them.
+
+50
+00:02:33,987 --> 00:02:35,187
+It takes both.
+
+51
+00:02:35,187 --> 00:02:39,267
+She has to know about them, and
+she has to be able to sell.
+
+52
+00:02:39,267 --> 00:02:44,547
+So the 30 days start on April
+1, and May 1 is the last day.
+
+53
+00:02:44,547 --> 00:02:45,907
+And that's the limit.
+
+54
+00:02:45,907 --> 00:02:48,403
+If she can sell sooner, she should.
+
+55
+00:02:49,103 --> 00:02:51,103
+Now, their families.
+
+56
+00:02:51,103 --> 00:02:52,863
+There are two circles.
+
+57
+00:02:52,863 --> 00:02:56,449
+The first is immediate
+family: a husband or wife,
+
+58
+00:02:56,449 --> 00:03:01,263
+or somebody who's the same as one,
+and anybody who depends on you.
+
+59
+00:03:01,263 --> 00:03:03,583
+Treat them as if they were Eli.
+
+60
+00:03:03,583 --> 00:03:07,343
+If his wife owns one
+share, that's a problem.
+
+61
+00:03:07,343 --> 00:03:10,103
+The second circle is close relatives.
+
+62
+00:03:10,103 --> 00:03:12,689
+Those are parents, brothers and sisters,
+
+63
+00:03:12,689 --> 00:03:15,103
+and children who don't depend on you.
+
+64
+00:03:15,103 --> 00:03:19,063
+The rule is easier on them,
+and only two things matter.
+
+65
+00:03:19,063 --> 00:03:23,236
+One is a key position, like
+CEO, CFO, or controller,
+
+66
+00:03:23,236 --> 00:03:26,743
+a job that shapes the
+financial statements.
+
+67
+00:03:26,743 --> 00:03:31,828
+The other is money: an interest in
+Polar that Eli knows is material to
+
+68
+00:03:31,828 --> 00:03:36,063
+that person, or one that gives
+them significant influence.
+
+69
+00:03:36,063 --> 00:03:39,663
+And for relatives, it matters
+what the auditor does.
+
+70
+00:03:39,663 --> 00:03:42,650
+Say that Vera's brother
+is Polar's controller.
+
+71
+00:03:42,650 --> 00:03:45,823
+If Vera's on the team,
+independence is impaired.
+
+72
+00:03:45,823 --> 00:03:49,343
+If she's only a partner
+down the hall, it still is.
+
+73
+00:03:49,343 --> 00:03:54,303
+Now say that he owns 1% of Polar,
+and it's a lot of money for him.
+
+74
+00:03:54,303 --> 00:03:56,303
+On the team, that's enough.
+
+75
+00:03:56,303 --> 00:03:58,383
+Down the hall, it isn't.
+
+76
+00:03:58,383 --> 00:04:01,263
+For her, the interest
+has to be big for him,
+
+77
+00:04:01,263 --> 00:04:04,516
+and it has to give him
+significant influence, too.
+
+78
+00:04:05,216 --> 00:04:07,046
+What about a friend?
+
+79
+00:04:07,206 --> 00:04:12,326
+The Code has no specific rule for that,
+so you're back to the last video.
+
+80
+00:04:12,326 --> 00:04:14,566
+Name the threat, and weigh it.
+
+81
+00:04:14,566 --> 00:04:19,686
+And weigh it honestly, because
+this one has cost real money.
+
+82
+00:04:19,686 --> 00:04:24,757
+In 2016, the SEC settled with Ernst
+and Young over its audits of two
+
+83
+00:04:24,757 --> 00:04:26,486
+public companies.
+
+84
+00:04:26,486 --> 00:04:30,897
+In one, it found that the senior
+partner on the audit had an improperly
+
+85
+00:04:30,897 --> 00:04:33,686
+close friendship with the client's CFO.
+
+86
+00:04:33,846 --> 00:04:35,513
+They stayed at each other's homes,
+
+87
+00:04:35,513 --> 00:04:38,246
+and they took trips together
+with their families.
+
+88
+00:04:38,486 --> 00:04:42,491
+In the other, it found that a partner
+had a romantic relationship with a
+
+89
+00:04:42,491 --> 00:04:44,646
+finance executive at the client.
+
+90
+00:04:44,886 --> 00:04:49,046
+The firm had asked its people
+about family, jobs, and money.
+
+91
+00:04:49,046 --> 00:04:54,006
+It hadn't specifically asked about
+close relationships outside the family.
+
+92
+00:04:54,166 --> 00:04:57,447
+It agreed to pay about
+$9.3 million in all,
+
+93
+00:04:57,447 --> 00:05:00,978
+without admitting or denying the findings.
+
+94
+00:05:01,678 --> 00:05:05,438
+One more trap, and this one is about time.
+
+95
+00:05:05,678 --> 00:05:07,918
+Maya's husband is Tom.
+
+96
+00:05:07,918 --> 00:05:12,478
+The firm issues its report on
+Polar's Year 1 statements in March.
+
+97
+00:05:12,478 --> 00:05:15,118
+In June, Tom buys some stock.
+
+98
+00:05:15,118 --> 00:05:17,278
+In September, he sells it.
+
+99
+00:05:17,278 --> 00:05:21,278
+And the letter for the Year 2
+audit isn't signed until November.
+
+100
+00:05:21,278 --> 00:05:24,158
+So he only had it between two audits.
+
+101
+00:05:24,158 --> 00:05:25,598
+Is that all right?
+
+102
+00:05:25,598 --> 00:05:27,278
+No, it isn't.
+
+103
+00:05:27,278 --> 00:05:30,638
+The period doesn't stop
+and start with each audit.
+
+104
+00:05:30,638 --> 00:05:35,598
+It runs for as long as Polar is a
+client, until one side ends it.
+
+105
+00:05:35,598 --> 00:05:37,998
+With a brand new client, it's different.
+
+106
+00:05:37,998 --> 00:05:41,988
+If you sold your shares before the
+engagement began, you're fine.
+
+107
+00:05:42,688 --> 00:05:44,185
+Try three of them.
+
+108
+00:05:44,425 --> 00:05:47,465
+Hank's wife owns one share of Polar.
+
+109
+00:05:47,465 --> 00:05:50,025
+Eli's father runs its warehouse.
+
+110
+00:05:50,025 --> 00:05:54,505
+And Leo, from Chicago,
+buys 100 more shares.
+
+111
+00:05:54,505 --> 00:05:56,345
+Which ones are a problem?
+
+112
+00:05:56,345 --> 00:05:58,956
+Stop the video here, and work it out.
+
+113
+00:06:06,556 --> 00:06:10,196
+Hank is covered, because
+he supervises Maya.
+
+114
+00:06:10,196 --> 00:06:14,036
+His wife is immediate family,
+and it's a direct interest,
+
+115
+00:06:14,036 --> 00:06:15,996
+so one share is enough.
+
+116
+00:06:15,996 --> 00:06:19,756
+Eli's on the team, and his
+father is a close relative.
+
+117
+00:06:19,756 --> 00:06:22,849
+But running a warehouse
+isn't a key position.
+
+118
+00:06:22,849 --> 00:06:24,876
+It doesn't shape the statements.
+
+119
+00:06:24,876 --> 00:06:28,737
+And Leo isn't covered, so
+his 100 shares are fine.
+
+120
+00:06:29,437 --> 00:06:31,618
+So here's how to work these.
+
+121
+00:06:31,618 --> 00:06:33,538
+First, who is it?
+
+122
+00:06:33,538 --> 00:06:37,778
+A covered member, their immediate
+family, or a close relative?
+
+123
+00:06:37,938 --> 00:06:42,898
+If it's nobody on that list, look
+at the threat, and not at the rule.
+
+124
+00:06:43,618 --> 00:06:45,618
+Second, what do they have?
+
+125
+00:06:45,618 --> 00:06:50,978
+A direct interest, an indirect one,
+or a job that shapes the numbers?
+
+126
+00:06:50,978 --> 00:06:53,218
+And third, when?
+
+127
+00:06:53,218 --> 00:06:57,925
+Any time that the company was a client
+can count, even between two audits.
+
+128
+00:06:58,625 --> 00:07:00,140
+Here's one from the book.
+
+129
+00:07:00,380 --> 00:07:03,500
+A senior on the Bear
+audit has four relatives,
+
+130
+00:07:03,500 --> 00:07:06,780
+and each of them has some
+connection with Bear.
+
+131
+00:07:06,780 --> 00:07:11,660
+Put each one in the right circle first,
+and then look at what they have.
+
+132
+00:07:11,660 --> 00:07:14,268
+Stop the video here, and work it out.
+
+133
+00:07:22,968 --> 00:07:27,112
+His wife is immediate family,
+so treat her like him.
+
+134
+00:07:27,112 --> 00:07:32,432
+But she owns a mutual fund, and that's
+indirect, and it isn't material.
+
+135
+00:07:32,432 --> 00:07:33,992
+So she's fine.
+
+136
+00:07:33,992 --> 00:07:36,392
+His brother is a close relative.
+
+137
+00:07:36,392 --> 00:07:41,032
+His stock would matter if it were a
+lot of money for him, and it isn't.
+
+138
+00:07:41,032 --> 00:07:44,312
+If you picked him, you
+used the rule for a wife.
+
+139
+00:07:44,472 --> 00:07:48,472
+His sister is a close relative,
+too, and she works for Bear.
+
+140
+00:07:48,472 --> 00:07:50,952
+But selling isn't a key position.
+
+141
+00:07:51,112 --> 00:07:53,192
+And then there's his mother.
+
+142
+00:07:53,192 --> 00:07:56,072
+She's the CFO, and nobody
+has more influence
+
+143
+00:07:56,072 --> 00:07:58,232
+over the statements than that.
+
+144
+00:07:58,232 --> 00:08:01,709
+So she's the one who impairs
+the firm's independence.
+
+145
+00:08:02,409 --> 00:08:06,329
+So before you look at the
+shares, look at the person.
+
+146
+00:08:06,329 --> 00:08:09,929
+The full chapter is free on cpabear.com.
+
+147
+00:08:09,929 --> 00:08:12,066
+It also covers loans from a client,
+
+148
+00:08:12,066 --> 00:08:15,849
+and there's a simulation about
+a firm that audits a bank.
+
+149
+00:08:16,009 --> 00:08:21,183
+In the next video, the client starts
+asking for favors: keep our books,
+
+150
+00:08:21,183 --> 00:08:24,009
+value our brand, and take this gift.
+
+151
+00:08:24,009 --> 00:08:25,122
+See you there.

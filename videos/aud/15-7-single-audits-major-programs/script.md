@@ -140,11 +140,11 @@ stack max=20 Our first two programs
 - @m1+0.4 gray 15.4 Everything else
 - (mark) @m2 8 40%, or $8 million
 svg h=240
-<text data-at="m3" x="0" y="32">With meals added</text>
-<g data-at="m3" data-fx="sweep"><bar x="0" y="72" width="384" class="green" /></g><text data-at="m3" x="0" y="196">$4.6 million</text>
-<g data-at="m3+0.4" data-fx="sweep"><bar x="414" y="72" width="270" class="green" /></g><text data-at="m3+0.4" x="414" y="196">$3.5 million</text><text data-at="m3+0.4" x="414" y="240" class="ax">Now it's 40.5%</text>
-<g data-at="m3+0.8" data-fx="sweep"><bar x="714" y="72" width="966" class="gray" /></g><text data-at="m3+0.8" x="714" y="196">Everything else</text>
-<g data-at="m4" data-fx="fade"><path d="M671 58V162" fill="none" stroke="var(--text)" stroke-width="5" stroke-dasharray="10 5" /><text x="671" y="44" text-anchor="middle">40%</text></g>
+<text data-at="m3" x="0" y="32" font-weight="500" style="font-size:46px">With meals added</text>
+<g data-at="m3" data-fx="sweep"><bar x="0" y="72" width="366" class="green" /></g><text data-at="m3" x="0" y="196" font-weight="500">$4.6 million</text>
+<g data-at="m3+0.4" data-fx="sweep"><bar x="396" y="72" width="288" class="green" /></g><text data-at="m3+0.4" x="396" y="196" font-weight="500">$3.5 million</text><text data-at="m3+0.4" x="396" y="240" class="ax">Now it's 40.5%</text>
+<g data-at="m3+0.8" data-fx="sweep"><bar x="714" y="72" width="966" class="gray" /></g><text data-at="m3+0.8" x="714" y="196" font-weight="500">Everything else</text>
+<g data-at="m4" data-fx="fade"><path d="M673 58V162" fill="none" stroke="var(--text)" stroke-width="5" stroke-dasharray="10 5" /><text x="673" y="44" text-anchor="middle" font-weight="500">40%</text></g>
 ```
 
 So here's what we have to test. [m1] Health centers and after school come to $4.6 million. That's 23% of Bruin's $20 million. [m2] Is that enough? Normally, the major programs have to cover at least 40% of all of the federal money that was spent. Here, that's $8 million. We're short. So we add programs until we get there, even ones with low risk. [m3] We add meals, at $3.5 million, [m4] and that takes us to $8.1 million, or 40.5%. That'll do it. So Bruin has three major programs, and those three get tested.

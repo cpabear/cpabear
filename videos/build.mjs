@@ -76,7 +76,10 @@ const take = (text) => {
 const after = (time, gap) => (kept.has(time.toFixed(3)) && kept.add((time + gap).toFixed(3)), time + gap);
 const fx = (time, effect = "rise", duration) => ` data-t="${time.toFixed(3)}"${effect === "rise" ? "" : ` data-fx="${effect}"`}${duration ? ` data-d="${duration}"` : ""}${kept.has(time.toFixed(3)) ? " data-hide" : ""}`;
 const icons = join(REPO, "node_modules/lucide-react/dist/esm/icons");
+/** Phosphor's bicycle (MIT License, Copyright (c) 2020 Phosphor Icons), as lines on lucide's grid: lucide's own bike has a rider. */
+const EXTRA = { bicycle: '<circle cx="4.5" cy="15" r="3.75" /><circle cx="19.5" cy="15" r="3.75" /><path d="M4.5 15L9 9.1875H16.1M12.375 15L7.125 6H4.5M19.5 15L14.25 6H18a1.5 1.5 0 0 1 1.5 1.5" />' };
 const icon = (id) => {
+  if (EXTRA[id]) return `<svg class="icon" viewBox="0 0 24 24">${EXTRA[id]}</svg>`;
   const path = join(icons, `${id}.mjs`);
   if (!existsSync(path)) return fail(`there is no lucide icon "${id}"`), "";
   const body = /node: (\[[\s\S]*?\n  \]|\[.*\]),?\n/.exec(readFileSync(path, "utf8"));
@@ -652,6 +655,13 @@ const BLOCKS = {
           return `<mask id="${id}" maskUnits="userSpaceOnUse" x="${left}" y="${y - 12}" width="${Math.abs(s.x - stops[n].x)}" height="24"><path d="M${stops[n].x} ${y}H${s.x}" stroke="#fff" stroke-width="24" pathLength="1000" stroke-dasharray="1000" ${when(s, -0.4)} data-fx="draw" data-d="0.7" data-hide="1" /></mask><g mask="url(#${id})">${row(n, "text")}</g>`;
         }).join("")
         + stops.map((s, n) => `<circle ${dot(s)} fill="var(--text)" ${when(s, n ? 0.2 : 0)} data-fx="fade" data-d="0.25" data-hide="1" />`).join("");
+    }).replace(/<building\b([^>]*?)\/>/g, (_, attrs) => {
+      // <building x="0" y="10" width="700" height="400" green="k2" />, a plain gray shape with a roof and no outline, x its
+      // left side and y the top of its roof. The roof has the same slope at every width. It turns green at its cue.
+      const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]])), [x, y, w, tall] = [+a.x, +a.y, +a.width, +a.height];
+      if (![x, y, w, tall].every(Number.isFinite)) return fail(`${scene.id}: a building needs x, y, width, and height`), "";
+      const eave = +(y + w * 0.12).toFixed(1), shape = `<path d="M${x} ${eave}L${x + w / 2} ${y}L${x + w} ${eave}V${y + tall}H${x}Z"`;
+      return `<g${a["data-at"] ? ` data-at="${a["data-at"]}" data-fx="fade"` : ""}>${shape} style="fill:var(--building)" />${a.green ? `${shape} style="fill:var(--tint)" data-at="${a.green}" data-fx="fade" data-hide="1" />` : ""}</g>`;
     }).replace(/<icon\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]])), size = +(a.size ?? 52);
       if (![+a.x, +a.y, size].every(Number.isFinite) || !a.name) return fail(`${scene.id}: an icon needs name, x, and y`), "";

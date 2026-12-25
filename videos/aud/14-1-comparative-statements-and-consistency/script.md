@@ -102,7 +102,7 @@ table  | Year 1 | Year 2
 note @om! Then we add an other-matter paragraph ;; The old opinion, its date, and why it is different now
 ```
 
-Next, look at who did the audit. [w] If it was us, both times, then one report covers both years. [o] And we don't just repeat what we said last year. We update it. We ask if anything that we learned this year changes our mind about Year 1. Usually, nothing does. [x] But say that last year's opinion was qualified, and Polar has now fixed the problem in the Year 1 statements. Now Year 1 is clean. [om] That's a different opinion from the one that readers have, so we add an other-matter paragraph, with the date and type of the old opinion, and why it changed.
+Next, look at who did the audit. [w] If it was us, both times, then one report covers both years. [o] And we don't just repeat what we said last year. We update it. We ask if anything that we learned this year changes our mind about Year 1. Usually, nothing does. [x] But say that last year's opinion was qualified, and Polar has now fixed the problem in the Year 1 statements. Now Year 1 is clean. [om] That's a different opinion from the one that readers have. So on top of the emphasis of matter for the correction, we add an other-matter paragraph, with the date and type of the old opinion, and why it changed.
 
 ## A different auditor (pred)
 
@@ -145,7 +145,7 @@ There's one more thing about a first audit. Year 2 starts where Year 1 ended. [b
 ```screen
 # What would you add to the report?
 [left 66]
-table tight  | At Polar, and all of them material
+table tight  | At Polar, a nonissuer, and all of them material
 - @s1 1 | It adopts a new accounting standard
 - @s2 2 | It expects its trucks to last longer
 - @s3 3 | It corrects an error in Year 1

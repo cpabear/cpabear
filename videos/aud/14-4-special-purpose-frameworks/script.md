@@ -115,7 +115,7 @@ note @al! Restriction on Use ;; "...intended ==@al+4 solely== for..." and it nam
 text @why Anyone can look up the tax rules. Nobody else has Kodiak's loan agreement.
 ```
 
-For two of the five, that isn't enough. [c1] Say that Kodiak Partners has a loan, and the agreement has its own rules for income. Kodiak knows those rules, and so does the bank. If a supplier picks up the statements, they could get everything wrong. [c2] A regulator's rules are like that, too. [al] So we add an other-matter paragraph, called Restriction on Use. It names who the report is for, and says that nobody else should use it. [why] Cash basis and tax basis reports don't need it, since those rules aren't private. Now, we don't have to stop Kodiak from passing a copy around. We just have to say who it was written for.
+For two of the five, that isn't enough. [c1] Say that Kodiak Corp. has a loan, and the agreement has its own rules for income. Kodiak knows those rules, and so does the bank. If a supplier picks up the statements, they could get everything wrong. [c2] A regulator's rules are like that, too. [al] So we add an other-matter paragraph, called Restriction on Use. It names who the report is for, and says that nobody else should use it. [why] Cash basis and tax basis reports don't need it, since those rules aren't private. Now, we don't have to stop Kodiak from passing a copy around. We just have to say who it was written for.
 
 ## When everyone will read it (general)
 

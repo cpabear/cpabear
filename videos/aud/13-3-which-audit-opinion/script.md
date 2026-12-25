@@ -237,6 +237,7 @@ table Opinion | In the opinion section
 - @w2 Qualified, no evidence | "except for the **possible** effects..."
 - @w3 Adverse | "do not present fairly"
 - @w4 Disclaimer | "we do not express an opinion"
+note @why Where the reason goes ;; Nonissuer: the basis section. Issuer: a paragraph right after the opinion.
 --- @dis
 # A disclaimer changes more than the opinion
 [left 44]
@@ -261,7 +262,7 @@ list
 - @d3 Key audit matters ;; Not reported
 ```
 
-On the exam, you may have to pick the words. Kodiak is a nonissuer, so these are from the AICPA's standards. [w1] When it's qualified for a misstatement, it's "except for the effects." [w2] When it's qualified for missing evidence, it's "the possible effects." [w3] Adverse is "do not present fairly." [w4] And a disclaimer says that we don't express an opinion. [dis] The section gets a new name each time, and the next one, the basis, gets a new name, too, and tells the reader why. But a disclaimer changes more than that. [d1] It says that we were engaged to audit the statements, not that we audited them. [d2] It drops the line that says our evidence is sufficient and appropriate. [d3] And it doesn't report key audit matters. That could make it look as if we'd learned more than we did.
+On the exam, you may have to pick the words. Kodiak is a nonissuer, so these are from the AICPA's standards. [w1] When it's qualified for a misstatement, it's "except for the effects." [w2] When it's qualified for missing evidence, it's "the possible effects." [w3] Adverse is "do not present fairly." [w4] And a disclaimer says that we don't express an opinion. [why] The section gets a new name each time, and the next one, the basis, gets a new name, too, and tells the reader why. A public company's report gives the reason in a paragraph right after the opinion instead. [dis] But a disclaimer changes more than that. [d1] It says that we were engaged to audit the statements, not that we audited them. [d2] It drops the line that says our evidence is sufficient and appropriate. [d3] And it doesn't report key audit matters. That could make it look as if we'd learned more than we did.
 
 ## Three more (sort)
 

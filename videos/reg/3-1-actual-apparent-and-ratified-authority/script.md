@@ -84,8 +84,8 @@ svg h=540 w=800
 <g><icon name="factory" x="710" y="340" size="92" /><text x="710" y="480" text-anchor="middle">Kodiak</text></g>
 [right]
 table What Kodiak saw | Bear Co.
-- @y Leo's orders, for 3 years | Paid them all
-- @lim The new $10,000 limit | Told only Leo
+- @y 3 years of orders | Paid them all
+- @lim The new limit | Told only Leo
 text @bound So ==@bound2 Bear has to buy the oven==
 --- @who
 # Listen for who said it
@@ -107,10 +107,10 @@ timeline 0..10 pad=90
 - @hear 7.8 March 20 ;; Kodiak finds out
 - @act span row=2 gray 0..2.4 Actual
 - @app span row=1 green 0..7.8 Apparent authority
-table To end it for | Bear has to give
+table Who has to hear? | How?
 - @n1 Sellers that Leo dealt with | Actual notice
 - @n2 Sellers that only knew of him | Constructive notice, as in a newspaper
-text @n3 If the **law** ends the agency, nobody needs notice
+- @n3 Nobody, if the law ends the agency | No notice
 ```
 
 Now say that on March 1, [fire] Bear fires Leo. [act] His actual authority ends right there. But on March 10, [sign] he's back at Kodiak, and he signs for a mixer. Is Bear bound? [pause 1] It is, because nobody told Kodiak. [app] The apparent authority goes on [hear] until Kodiak finds out. So if you fire an agent, you have to say so. [n1] The sellers that he dealt with have to get actual notice. [n2] For the ones that only knew about him, a notice in the newspaper is enough. [n3] But sometimes nobody ends the agency, and the law does it for them. If the principal is a person, and that person dies, the authority ends at once, with no notice to anybody.

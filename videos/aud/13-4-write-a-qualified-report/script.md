@@ -119,7 +119,7 @@ table tight Year 2 expense | Amount
 - @e On the books | 200,000
 - (total) @d Not taken | $1,000,000
 [right]
-table tight Year 2 overstatement | Amount
+table tight Overstatement | Amount
 - @p Income before tax | $1,000,000
 - @t Income tax, 25% | 250,000
 - (total) @n Net income | $750,000

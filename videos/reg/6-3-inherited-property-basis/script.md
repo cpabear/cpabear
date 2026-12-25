@@ -29,10 +29,10 @@ Otis bought some Panda stock when he was young. [c] He paid $20,000 for it, [w] 
 # The $70,000 of growth is never taxed
 stack @gift max=95000 A gift: she keeps his basis
 - gray 20000 $20,000 ;; Basis
-- @g1 dark 75000 $75,000 ;; Gain
+- @g1 green 75000 $75,000 ;; Gain
 stack @left max=95000 Left to her: the value at his death
 - gray 90000 $90,000 ;; Basis
-- @g2 dark 5000 $5,000 ;; Gain
+- @g2 green 5000 $5,000 ;; Gain
 ```
 
 You know the first one from the last video. [gift] When a gift has gone up in value, the basis comes along with it. Ruby keeps his $20,000, [g1] so she pays the tax on everything that happened since. [left] But property from somebody who died gets a new basis, and it's the fair market value on the date of death. If the shares are worth $90,000 that day, that's Ruby's basis. [g2] All that's left to tax is the $5,000 that they went up after that. So what about the $70,000 that they grew while Otis had them? He never sold, so he never paid. And Ruby starts at $90,000. Nobody pays income tax on it, ever. It's called a step-up in basis.
@@ -86,22 +86,19 @@ There's one thing that can change that number. [d0] The shares are worth $90,000
 
 ```screen
 # No new basis for income he never reported
-[left 50]
-note @st The shares ;; Growth that he never sold
-stack @st+0.3 max=90000
-- gray 90000 $90,000 ;; Ruby's basis
-[right]
-note @ira His traditional IRA ;; Pay that was never taxed
-stack @ira+0.3 max=90000
-- @inc (hatch) 90000 $0 ;; Ruby's basis
-[full]
+stack @st max=90000 The shares: her basis is $90,000
+- gray 90000 $90,000 ;; The value at his death
+stack @ira max=90000 His traditional IRA: her basis is $0
+- @inc green 90000 $90,000 ;; Pay that was never taxed, so all of it is income
+--- @name
+# It's called income in respect of a decedent
 table  | Ruby reports
 - @i1 A traditional IRA or 401(k) | @i1 All of it, as she takes it out
 - @i2 His last paycheck, unpaid | @i2 All of it, when she gets it
 - @i3 An installment note | @i3 The rest of his gain, as she collects
 ```
 
-Now, the big exception. [st] The shares got a new basis. [ira] But Otis also has $90,000 in a traditional IRA. That's pay that he put away before anybody taxed it. If it got a new basis at death, nobody would ever pay tax on it. So it doesn't. [inc] Ruby takes his basis, and here, that's zero. The name for this is income in respect of a decedent. It means income that Otis had coming to him, but never reported. [i1] So as Ruby takes money out of the IRA, she reports all of it, and it's ordinary income, just as it would've been for him. [i2] The same goes for a last paycheck that his employer still owed him, [i3] and for a note from an installment sale. If the estate paid estate tax on any of this, she may get a deduction for that tax. But it doesn't change what goes into her income.
+Now, the big exception. [st] The shares got a new basis. [ira] But Otis also has $90,000 in a traditional IRA. That's pay that he put away before anybody taxed it. If it got a new basis at death, nobody would ever pay tax on it. So it doesn't. [inc] Ruby takes his basis, and here, that's zero. [name] The name for this is income in respect of a decedent. It means income that Otis had coming to him, but never reported. [i1] So as Ruby takes money out of the IRA, she reports all of it, and it's ordinary income, just as it would've been for him. [i2] The same goes for a last paycheck that his employer still owed him, [i3] and for a note from an installment sale. If the estate paid estate tax on any of this, she may get a deduction for that tax. But it doesn't change what goes into her income.
 
 ## What does Ruby start with? (try)
 
@@ -128,17 +125,14 @@ Let's try it with three things that Otis leaves her. [a] There's some land, [b] 
 
 ```screen
 # When one spouse dies, does half step up, or all?
-stack @j max=400000 Joint tenants with right of survivorship
+stack @j max=400000 Joint tenants: her basis is $280,000
 - @j1 gray 80000 $80,000 ;; Half the cost
 - @j2 green 200000 $200,000 ;; Half the value
-stack @cp max=400000 Community property
+stack @cp max=400000 Community property: her basis is $400,000
 - @cp1 green 400000 $400,000 ;; All of the value
-table Pearl's basis in the cabin | Amount
-- @a Joint tenants | $280,000
-- @b Community property | $400,000
 ```
 
-One more. Otis and his wife, Pearl, own a cabin together. It cost $160,000, and it's worth $400,000 when he dies. What's Pearl's basis now? It depends on how they owned it. [j] Most couples are joint tenants, with a right of survivorship. Then half of the cabin is in his estate, no matter who paid for it, and only that half gets a new basis. [j1] Her own half stays at half of the cost, $80,000. [j2] His half goes to half of the value, $200,000. [a] So she's at $280,000. [cp] But in some states, such as California and Texas, a couple's property can be community property. As long as at least half of it is in his estate, [cp1] both halves get a new basis, even the half that was already hers. [b] So she starts at $400,000.
+One more. Otis and his wife, Pearl, own a cabin together. It cost $160,000, and it's worth $400,000 when he dies. What's Pearl's basis now? It depends on how they owned it. [j] Most couples are joint tenants, with a right of survivorship. Then half of the cabin is in his estate, no matter who paid for it, and only that half gets a new basis. [j1] Her own half stays at half of the cost, $80,000. [j2] His half goes to half of the value, $200,000. So she's at $280,000. [cp] But in some states, such as California and Texas, a couple's property can be community property. As long as at least half of it is in his estate, [cp1] both halves get a new basis, even the half that was already hers. So she starts at $400,000.
 
 ## All of it on one screen (recap)
 
@@ -163,10 +157,10 @@ Now you try one from the book. Dana inherits four things from her father, and on
 # Three of the four are income he never reported
 [left 44]
 table Her father had | Taxed yet?
-- @a The brokerage account | Bought with taxed money
-- @b The 401(k) | Not yet
-- @c The bonus | Not yet
-- @d The note | Not all of it
+- @a The shares | Yes
+- @b The 401(k) | No
+- @c The bonus | No
+- @d The note | Only in part
 [right]
 answers
 - @ok Shares of stock he held in a... ;; Steps up or down to the value

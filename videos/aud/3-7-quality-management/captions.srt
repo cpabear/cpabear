@@ -1,0 +1,712 @@
+1
+00:00:00,600 --> 00:00:04,291
+Somebody opens last year's
+workpapers, changes the dates,
+
+2
+00:00:04,291 --> 00:00:06,600
+and saves them as this year's.
+
+3
+00:00:06,600 --> 00:00:08,200
+It takes about a minute.
+
+4
+00:00:08,440 --> 00:00:14,520
+In 2024, the SEC found that people
+at an audit firm, BF Borgers,
+
+5
+00:00:14,520 --> 00:00:17,000
+had copied their workpapers like that.
+
+6
+00:00:17,000 --> 00:00:20,920
+The files described planning
+meetings that never took place.
+
+7
+00:00:20,920 --> 00:00:27,000
+In all, it said, the firm's failures
+affected more than 1,500 filings.
+
+8
+00:00:27,000 --> 00:00:31,240
+The firm settled, without
+admitting or denying the findings.
+
+9
+00:00:31,240 --> 00:00:32,920
+But notice this part.
+
+10
+00:00:32,920 --> 00:00:37,208
+A second partner was supposed to look
+at those audits before the reports
+
+11
+00:00:37,208 --> 00:00:41,720
+went out, and the SEC found that the
+firm hadn't gotten those reviews.
+
+12
+00:00:41,960 --> 00:00:45,388
+In this video, we'll see
+who checks the auditors,
+
+13
+00:00:45,388 --> 00:00:47,914
+inside the firm and outside it.
+
+14
+00:00:48,614 --> 00:00:51,647
+Here's a firm, Honeycomb and Hollow.
+
+15
+00:00:51,647 --> 00:00:54,367
+At the top there's the managing partner.
+
+16
+00:00:54,367 --> 00:00:56,227
+Further down, there's an audit,
+
+17
+00:00:56,227 --> 00:00:59,327
+with a partner in charge
+of it, and a team.
+
+18
+00:00:59,327 --> 00:01:04,207
+The engagement partner is responsible
+for the quality of that one audit.
+
+19
+00:01:04,207 --> 00:01:07,887
+But who makes sure that every
+partner does it properly?
+
+20
+00:01:07,887 --> 00:01:10,423
+The firm does, with a system of quality
+
+21
+00:01:10,423 --> 00:01:13,327
+management that sits over all of its work.
+
+22
+00:01:13,327 --> 00:01:16,447
+And the managing partner
+has to answer for it.
+
+23
+00:01:16,447 --> 00:01:19,501
+Then, for some audits,
+there's one more person,
+
+24
+00:01:19,501 --> 00:01:22,527
+next to the partner and not on the team.
+
+25
+00:01:22,527 --> 00:01:25,087
+That's the engagement quality reviewer.
+
+26
+00:01:25,087 --> 00:01:28,518
+We'll take the system first,
+and then that second look.
+
+27
+00:01:29,218 --> 00:01:31,058
+What's in this system?
+
+28
+00:01:31,378 --> 00:01:34,018
+Each firm starts with its own risks.
+
+29
+00:01:34,178 --> 00:01:36,975
+Say that you want every
+audit to have people who
+
+30
+00:01:36,975 --> 00:01:39,138
+understand the client's business.
+
+31
+00:01:39,138 --> 00:01:40,978
+That's a quality objective.
+
+32
+00:01:41,138 --> 00:01:42,898
+What could get in the way?
+
+33
+00:01:42,898 --> 00:01:46,418
+Your firm has just taken
+on its first hospital.
+
+34
+00:01:46,418 --> 00:01:48,418
+That's a quality risk.
+
+35
+00:01:48,418 --> 00:01:50,178
+And what will you do about it?
+
+36
+00:01:50,178 --> 00:01:53,458
+You train two people, and
+you bring in a specialist.
+
+37
+00:01:53,458 --> 00:01:55,138
+That's your response.
+
+38
+00:01:55,138 --> 00:01:59,752
+A small firm that only does compilations
+will have a much simpler system
+
+39
+00:01:59,752 --> 00:02:01,698
+than one that audits banks.
+
+40
+00:02:01,698 --> 00:02:06,498
+And at least once a year, the managing
+partner has to say if it's working.
+
+41
+00:02:06,498 --> 00:02:10,415
+It's the same standard as in an
+audit: reasonable assurance,
+
+42
+00:02:10,415 --> 00:02:12,099
+and not a guarantee.
+
+43
+00:02:12,799 --> 00:02:14,842
+The system has eight parts.
+
+44
+00:02:14,842 --> 00:02:18,802
+Two of them are processes that
+run through all the rest.
+
+45
+00:02:18,802 --> 00:02:21,922
+One is what we just did,
+the risk assessment.
+
+46
+00:02:21,922 --> 00:02:25,617
+The other is monitoring, where
+you check if it's working,
+
+47
+00:02:25,617 --> 00:02:27,162
+and you fix what isn't.
+
+48
+00:02:27,162 --> 00:02:29,962
+In between, there are six areas.
+
+49
+00:02:29,962 --> 00:02:32,762
+Leadership, and the culture it sets.
+
+50
+00:02:32,762 --> 00:02:36,082
+Ethics, and that includes independence.
+
+51
+00:02:36,082 --> 00:02:39,242
+Which clients you take on,
+and which ones you keep.
+
+52
+00:02:39,242 --> 00:02:43,226
+How the work gets done: directing
+people, reviewing them,
+
+53
+00:02:43,226 --> 00:02:45,642
+and getting advice when it's hard.
+
+54
+00:02:45,642 --> 00:02:50,322
+Resources, which means people,
+technology, and know-how.
+
+55
+00:02:50,322 --> 00:02:53,402
+And getting information to
+the people who need it.
+
+56
+00:02:53,402 --> 00:02:55,929
+If a question describes
+a problem at a firm,
+
+57
+00:02:55,929 --> 00:02:58,744
+you should be able to
+say where it belongs.
+
+58
+00:02:59,444 --> 00:03:01,204
+Now the second look.
+
+59
+00:03:01,204 --> 00:03:04,804
+Its full name is an
+engagement quality review.
+
+60
+00:03:04,804 --> 00:03:06,244
+When do you need one?
+
+61
+00:03:06,244 --> 00:03:09,124
+If the client is public, always.
+
+62
+00:03:09,124 --> 00:03:13,204
+That's every audit, and every
+review of its interim statements.
+
+63
+00:03:13,204 --> 00:03:16,004
+It doesn't matter how safe it looks.
+
+64
+00:03:16,004 --> 00:03:20,804
+For a private client, you need one
+if a law or a regulation says so,
+
+65
+00:03:20,804 --> 00:03:23,524
+or if your own firm's policy does.
+
+66
+00:03:23,524 --> 00:03:26,164
+So take Grizzly, which is private.
+
+67
+00:03:26,164 --> 00:03:28,747
+Say that it might not survive the year,
+
+68
+00:03:28,747 --> 00:03:31,684
+and it's asking a lot
+of lenders for money.
+
+69
+00:03:31,684 --> 00:03:34,884
+No standard says that you need
+a second reviewer for that.
+
+70
+00:03:34,884 --> 00:03:38,484
+A lot of firms would, because
+they've written it in their policy.
+
+71
+00:03:38,484 --> 00:03:41,263
+And if none of these
+fits, you don't need one.
+
+72
+00:03:41,963 --> 00:03:43,779
+Who can be the reviewer?
+
+73
+00:03:43,779 --> 00:03:46,391
+It has to be somebody who knows enough,
+
+74
+00:03:46,391 --> 00:03:50,659
+who has the time and the
+authority, and who's independent.
+
+75
+00:03:50,659 --> 00:03:52,979
+And they can't be on the team.
+
+76
+00:03:53,139 --> 00:03:56,019
+But what about somebody who used to be?
+
+77
+00:03:56,179 --> 00:03:58,339
+Honey Entertainment is public.
+
+78
+00:03:58,339 --> 00:04:01,219
+One partner led its audits through Year 2,
+
+79
+00:04:01,219 --> 00:04:03,859
+and now she'd like to be
+its quality reviewer.
+
+80
+00:04:03,859 --> 00:04:06,259
+What's the first year
+that she could do it?
+
+81
+00:04:06,259 --> 00:04:09,699
+The PCAOB makes her sit out two years.
+
+82
+00:04:09,699 --> 00:04:12,157
+Stop the video here, and work it out.
+
+83
+00:04:19,757 --> 00:04:23,269
+She led the audits of Year 1 and Year 2.
+
+84
+00:04:23,269 --> 00:04:25,561
+She can't review Year 3 or Year 4,
+
+85
+00:04:25,561 --> 00:04:29,557
+because she'd be looking at
+decisions that she made herself,
+
+86
+00:04:29,557 --> 00:04:32,549
+and it's hard to be objective about those.
+
+87
+00:04:32,549 --> 00:04:34,869
+So she can review Year 5.
+
+88
+00:04:34,869 --> 00:04:37,749
+The smallest firms can
+be let off this rule.
+
+89
+00:04:37,749 --> 00:04:42,149
+And for a private company, the
+AICPA doesn't give you a number.
+
+90
+00:04:42,149 --> 00:04:44,912
+The firm's policy has to
+deal with the problem,
+
+91
+00:04:44,912 --> 00:04:47,903
+and it could set a waiting
+period of its own.
+
+92
+00:04:48,603 --> 00:04:50,086
+What does the reviewer do?
+
+93
+00:04:50,086 --> 00:04:52,806
+They don't do the audit again.
+
+94
+00:04:52,806 --> 00:04:57,126
+They sit down with the partner, and
+they go through the big judgments.
+
+95
+00:04:57,126 --> 00:05:01,286
+They read the workpapers behind
+those, but not all of them.
+
+96
+00:05:01,286 --> 00:05:03,501
+And they read the financial statements,
+
+97
+00:05:03,501 --> 00:05:05,926
+and the report that's about to go out.
+
+98
+00:05:05,926 --> 00:05:08,246
+What if they don't agree with something?
+
+99
+00:05:08,246 --> 00:05:09,766
+They tell the partner.
+
+100
+00:05:09,766 --> 00:05:11,197
+If that doesn't settle it,
+
+101
+00:05:11,197 --> 00:05:14,246
+they tell the firm that they
+can't finish the review.
+
+102
+00:05:14,246 --> 00:05:17,766
+And until they do finish,
+the report waits.
+
+103
+00:05:17,766 --> 00:05:21,046
+For a private company, you
+can't release the report.
+
+104
+00:05:21,046 --> 00:05:23,872
+For a public one, you
+can't let the client use
+
+105
+00:05:23,872 --> 00:05:26,136
+it until the reviewer approves.
+
+106
+00:05:26,836 --> 00:05:29,108
+There are two sets of rules here.
+
+107
+00:05:29,108 --> 00:05:33,588
+For private clients, the firm's
+system comes from the AICPA,
+
+108
+00:05:33,588 --> 00:05:38,548
+and firms had to have it in
+place by December 15, 2025.
+
+109
+00:05:38,548 --> 00:05:44,148
+For public clients, the PCAOB
+has its own, called QC 1000,
+
+110
+00:05:44,148 --> 00:05:46,308
+and it took effect a year later.
+
+111
+00:05:46,308 --> 00:05:50,468
+The exam can test it from January 1, 2027.
+
+112
+00:05:50,468 --> 00:05:54,946
+A few parts of it were
+changed in September of 2026,
+
+113
+00:05:54,946 --> 00:05:59,588
+and those changes can't be
+tested until July 12, 2027.
+
+114
+00:05:59,588 --> 00:06:02,948
+The design is the same,
+with the same eight parts.
+
+115
+00:06:02,948 --> 00:06:06,068
+Under both, you check
+the system every year.
+
+116
+00:06:06,068 --> 00:06:11,668
+But under QC 1000, you also have
+to report the result to the PCAOB.
+
+117
+00:06:11,668 --> 00:06:15,251
+And the second look has its
+own standard on each side.
+
+118
+00:06:15,951 --> 00:06:17,894
+And who checks the firm?
+
+119
+00:06:18,054 --> 00:06:20,694
+First, the firm checks itself.
+
+120
+00:06:20,694 --> 00:06:22,965
+It takes finished audits off the shelf,
+
+121
+00:06:22,965 --> 00:06:26,374
+so that every partner gets
+looked at sooner or later.
+
+122
+00:06:26,534 --> 00:06:29,635
+If there's a problem, it
+finds out why, fixes it,
+
+123
+00:06:29,635 --> 00:06:32,374
+and goes back to see if the fix worked.
+
+124
+00:06:32,374 --> 00:06:34,010
+Then there's peer review,
+
+125
+00:06:34,010 --> 00:06:37,334
+for firms in the AICPA
+that do this kind of work.
+
+126
+00:06:37,334 --> 00:06:42,134
+And if a firm audits public
+companies, the PCAOB inspects it.
+
+127
+00:06:42,134 --> 00:06:45,390
+That's every year for a firm
+with more than 100 of them,
+
+128
+00:06:45,390 --> 00:06:48,304
+and at least every three
+years for the rest.
+
+129
+00:06:49,004 --> 00:06:51,564
+So who checks the auditors?
+
+130
+00:06:51,724 --> 00:06:55,804
+First, a system that the firm
+builds around its own risks.
+
+131
+00:06:55,804 --> 00:06:58,844
+The managing partner has to answer for it.
+
+132
+00:06:58,844 --> 00:07:03,724
+Then a second reviewer, for every
+public audit and interim review.
+
+133
+00:07:03,724 --> 00:07:09,044
+For a private client, only if a law
+or the firm's own policy asks for it.
+
+134
+00:07:09,044 --> 00:07:12,788
+And until that person is done,
+the report doesn't go out.
+
+135
+00:07:13,488 --> 00:07:15,318
+Now one from the chapter.
+
+136
+00:07:15,318 --> 00:07:17,461
+It gives you four engagements,
+
+137
+00:07:17,461 --> 00:07:20,998
+and it says to forget about
+the firm's own policy.
+
+138
+00:07:20,998 --> 00:07:23,878
+Which one still needs a second reviewer?
+
+139
+00:07:23,878 --> 00:07:26,325
+Stop the video here, and work it out.
+
+140
+00:07:35,025 --> 00:07:36,705
+Go back to the flow.
+
+141
+00:07:36,945 --> 00:07:40,478
+The first question was
+whether the client is public,
+
+142
+00:07:40,478 --> 00:07:42,465
+and only one of these is.
+
+143
+00:07:42,465 --> 00:07:45,499
+A private company that
+might not survive is a
+
+144
+00:07:45,499 --> 00:07:47,665
+good reason for a second look.
+
+145
+00:07:47,665 --> 00:07:50,193
+But it's the firm's
+policy that asks for it,
+
+146
+00:07:50,193 --> 00:07:52,865
+and you've been told to leave that out.
+
+147
+00:07:52,865 --> 00:07:54,705
+It's the same with the lenders.
+
+148
+00:07:54,705 --> 00:07:59,505
+A compilation gives no assurance, and
+nothing requires a review of one.
+
+149
+00:07:59,745 --> 00:08:01,505
+That leaves the issuer.
+
+150
+00:08:01,505 --> 00:08:04,677
+It's only an interim
+review, and not an audit,
+
+151
+00:08:04,677 --> 00:08:08,653
+but the PCAOB wants a second
+reviewer for those, too.
+
+152
+00:08:09,353 --> 00:08:13,673
+So the question to ask first is
+whether the client is public.
+
+153
+00:08:13,673 --> 00:08:16,441
+The full chapter is free on cpabear.com,
+
+154
+00:08:16,441 --> 00:08:20,393
+along with practice questions
+and a simulation on this.
+
+155
+00:08:20,393 --> 00:08:23,513
+We started with a file that
+was copied from last year.
+
+156
+00:08:23,513 --> 00:08:27,702
+In the next video, we'll start a
+new audit from last year's file the
+
+157
+00:08:27,702 --> 00:08:30,633
+right way, and fix
+everything that's changed.
+
+158
+00:08:30,633 --> 00:08:31,722
+See you there.

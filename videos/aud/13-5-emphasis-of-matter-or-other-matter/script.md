@@ -188,19 +188,19 @@ countdown
 # Each one has a place on the page
 svg h=720
 <g style="font-family:'Source Serif 4',serif;font-size:32px"><rect x="0" y="0" width="600" height="706" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="a4+0.3" data-fx="sweep" x="39.5" y="48.8" width="133.3" height="13.1" fill="var(--marker)" />
+<rect data-at="a4+0.3" data-fx="sweep" x="39.5" y="48.8" width="475.3" height="13.1" fill="var(--marker)" />
 <rect data-at="a3+0.3" data-fx="sweep" x="39.5" y="161.8" width="407.2" height="13.1" fill="var(--marker)" />
 <rect data-at="a1+0.3" data-fx="sweep" x="39.5" y="274.8" width="302.8" height="13.1" fill="var(--marker)" />
 <rect data-at="a2+0.3" data-fx="sweep" x="39.5" y="500.8" width="204.8" height="13.1" fill="var(--marker)" />
 <rect data-at="a5+0.3" data-fx="sweep" x="39.5" y="613.8" width="288.8" height="13.1" fill="var(--marker)" />
-<text x="44" y="60" font-weight="500">Opinion</text><rect x="44" y="82" width="512" height="7" rx="3.5" fill="var(--line)" /><rect x="44" y="100" width="439" height="7" rx="3.5" fill="var(--line)" />
+<text x="44" y="60" font-weight="500">Opinion, and Basis for Opinion</text><rect x="44" y="82" width="512" height="7" rx="3.5" fill="var(--line)" /><rect x="44" y="100" width="439" height="7" rx="3.5" fill="var(--line)" />
 <g data-at="a4" style="font-family:Inter,sans-serif"><path d="M632 50H700" stroke="var(--quiet)" stroke-width="3" /><text x="728" y="60" font-weight="500" style="font-family:var(--sans,Inter);font-size:38px">The loan guarantee</text><text x="728" y="104" class="ax" style="font-family:var(--sans,Inter);font-size:34px">A note is missing, so the opinion changes</text></g>
 <text x="44" y="173" font-weight="500">Substantial Doubt About...</text><rect x="44" y="195" width="512" height="7" rx="3.5" fill="var(--line)" /><rect x="44" y="213" width="439" height="7" rx="3.5" fill="var(--line)" />
 <g data-at="a3" style="font-family:Inter,sans-serif"><path d="M632 163H700" stroke="var(--quiet)" stroke-width="3" /><text x="728" y="173" font-weight="500" style="font-family:var(--sans,Inter);font-size:38px">Doubt about staying open</text><text x="728" y="217" class="ax" style="font-family:var(--sans,Inter);font-size:34px">It has its own section</text></g>
 <text x="44" y="286" font-weight="500">Emphasis of Matter</text>
 <g data-at="a1" style="font-family:Inter,sans-serif"><path d="M632 276H700" stroke="var(--quiet)" stroke-width="3" /><text x="728" y="286" font-weight="500" style="font-family:var(--sans,Inter);font-size:38px">The new standard, in Note 3</text><text x="728" y="330" class="ax" style="font-family:var(--sans,Inter);font-size:34px">We must</text></g>
 <g data-at="a6" style="font-family:Inter,sans-serif"><path d="M632 389H700" stroke="var(--quiet)" stroke-width="3" /><text x="728" y="399" font-weight="500" style="font-family:var(--sans,Inter);font-size:38px">The land deal, in Note 16</text><text x="728" y="443" class="ax" style="font-family:var(--sans,Inter);font-size:34px">We may</text></g>
-<text x="44" y="512" font-weight="500">Other Matter</text><rect x="44" y="534" width="512" height="7" rx="3.5" fill="var(--line)" /><rect x="44" y="552" width="439" height="7" rx="3.5" fill="var(--line)" />
+<text x="44" y="512" font-weight="500">Other Matter</text><text x="44" y="568" class="ax">Responsibilities (two sections)</text>
 <g data-at="a2" style="font-family:Inter,sans-serif"><path d="M632 502H700" stroke="var(--quiet)" stroke-width="3" /><text x="728" y="512" font-weight="500" style="font-family:var(--sans,Inter);font-size:38px">Another firm's audit</text><text x="728" y="556" class="ax" style="font-family:var(--sans,Inter);font-size:34px">Only our report can say it</text></g>
 <text x="44" y="625" font-weight="500">Other Information</text><rect x="44" y="647" width="512" height="7" rx="3.5" fill="var(--line)" /><rect x="44" y="665" width="439" height="7" rx="3.5" fill="var(--line)" />
 <g data-at="a5" style="font-family:Inter,sans-serif"><path d="M632 615H700" stroke="var(--quiet)" stroke-width="3" /><text x="728" y="625" font-weight="500" style="font-family:var(--sans,Inter);font-size:38px">The owner's letter</text><text x="728" y="669" class="ax" style="font-family:var(--sans,Inter);font-size:34px">Not the same as other matter</text></g></g>

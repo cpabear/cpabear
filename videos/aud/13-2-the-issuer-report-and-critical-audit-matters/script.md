@@ -235,7 +235,7 @@ table The report | CAMs
 note @kam For a nonissuer, they are key audit matters ;; Only when the auditor is engaged to report them
 ```
 
-Does every issuer's report have this section? Nearly. [y1] With a clean opinion, yes. And if there weren't any CAMs, the report has to say that, too. [y2] With a qualified opinion, it's still there. [n1] With an adverse opinion, or a disclaimer, it isn't required, since the reader has bigger things to worry about. [n2] And some issuers are exempt, such as emerging growth companies, brokers and dealers, most investment companies, and employee benefit plans. Their auditors can still include CAMs if they want to. [kam] And what about a nonissuer, like Bear? There, they're called key audit matters, and you'll only see them if the auditor was engaged to report them.
+Does every issuer's report have this section? Nearly. [y1] With a clean opinion, yes. And if there weren't any CAMs, the report has to say that, too. [y2] With a qualified opinion, it's still there. [n1] With an adverse opinion, or a disclaimer, it isn't required, since the reader has bigger things to worry about. [n2] And some audits are exempt, such as those of emerging growth companies, brokers and dealers, most investment companies, and employee benefit plans. The auditor can still include CAMs by choice. [kam] And what about a nonissuer, like Bear? There, they're called key audit matters, and you'll only see them if the auditor was engaged to report them.
 
 ## Side by side (recap)
 

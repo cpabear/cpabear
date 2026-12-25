@@ -65,7 +65,7 @@ flow
 - @f3 (end) No security interest
 ```
 
-What if nothing gets signed? [f1] Say that Ben borrows some money, and all he does is hand over a painting. No paper. [f2] The lender has the painting on its own wall. [f2b] That's enough. Possession takes the place of a signature, and so does control, for things that you can't hold. [f3] But if there's no signature, and the lender isn't holding anything, there's no security interest at all. Just a loan.
+What if nothing gets signed? [f1] If the debtor signed, [f1b] you're done. But say that Ben borrows some money, and all he does is hand over a painting. No paper. [f2] The lender has the painting on its own wall. [f2b] That's enough. Possession takes the place of a signature, and so does control, for things that you can't hold. [f3] But if there's no signature, and the lender isn't holding anything, there's no security interest at all. Just a loan.
 
 ## What the claim can reach (reach)
 
@@ -76,9 +76,10 @@ svg h=420
 <g data-at="p1"><icon name="package" x="250" y="132" size="60" /><text x="250" y="308" text-anchor="middle" font-weight="500">Paper in stock</text><text x="250" y="358" text-anchor="middle" class="ax">Named in the agreement</text></g>
 <g data-at="p2"><icon name="banknote" x="840" y="132" size="60" /><text x="840" y="308" text-anchor="middle" font-weight="500">A customer's check</text><text x="840" y="358" text-anchor="middle" class="ax">Automatic</text></g>
 <g data-at="p3"><icon name="truck" x="1430" y="132" size="60" /><text x="1430" y="308" text-anchor="middle" font-weight="500">New paper</text><text x="1430" y="358" text-anchor="middle" class="ax">Only with a clause</text></g>
+text @lim For consumer goods, the clause has a **10-day limit**
 ```
 
-A press just sits there. But what if the collateral is something that Koala sells, [p1] like paper? [p2] When a customer buys it, the claim moves to the check. Those are called proceeds, and it happens automatically, even if the agreement doesn't mention them. [p3] Then Koala buys more paper. The claim reaches that only if the agreement has an after-acquired property clause, which covers what Koala gets later. Lenders love those. There's one limit, and it's for consumer goods. The clause reaches only what the debtor gets within 10 days after the lender gives value.
+A press just sits there. But what if the collateral is something that Koala sells, [p1] like paper? [p2] When a customer buys it, the claim moves to the check. Those are called proceeds, and it happens automatically, even if the agreement doesn't mention them. [p3] Then Koala buys more paper. The claim reaches that only if the agreement has an after-acquired property clause, which covers what Koala gets later. Lenders love those. [lim] There's one limit, and it's for consumer goods. The clause reaches only what the debtor gets within 10 days after the lender gives value.
 
 ## From Koala to the world (perfect)
 
@@ -151,11 +152,11 @@ table tight Kodiak's milling machine | Date
 countdown Find two dates
 --- @ans
 # Nothing attaches before the money
-timeline 0..12 pad=60
+timeline 0..14 pad=60
 - @e1 2 May 2 ;; Signed
 - @e2 5 May 5 ;; Filed
 - @e3 9 May 9 ;; Loan
-- @e4 span green 9..12 Attached, perfected
+- @e4 span green 9..14 Attached and perfected
 text @e5 Both happen on **May 9**
 ```
 
@@ -183,18 +184,18 @@ Here's one from the practice set. Four interests have all attached, and only one
 
 ```screen
 # Match the method to the collateral
-[left 50]
+[left 44]
 table The collateral | It needs
-- @a A checking account | Control
-- @b Cash in a safe | Possession
-- @c A car | The title
-- @d A refrigerator at home | @d2 ==Nothing more==
+- @a Checking account | Control
+- @b Cash | Possession
+- @c Ava's car | A note on the title
+- @d Ava's refrigerator | @d2 ==Nothing more==
 [right]
 answers
-- @x1 Polar Bank's interest in... ;; Filing doesn't work here
-- @x2 Kodiak Inc.'s interest in cash... ;; Bear still has the cash
-- @x3 Grizzly Motors' PMSI in a car... ;; Not noted on the title
-- @ok Polar Co.'s PMSI in a refrigerator... ;; Perfected when it attached
+- @x1 Polar Bank's...
+- @x2 Kodiak Inc.'s...
+- @x3 Grizzly Motors'...
+- @ok Polar Co.'s...
 ```
 
 [a] The checking account needs control. [x1] Polar Bank filed a form, and that does nothing. [b] The cash needs possession. [x2] Kodiak filed, too, but the money is still in Bear's safe. [c] The car is a trap. It's for personal use, and the seller's credit paid for it, so it looks automatic. But a car has a title, [x3] and nobody noted anything on it. [d] That leaves the refrigerator. It's for Ava's kitchen, so it's consumer goods, and Polar's credit paid for it. [ok] So it's perfected with nothing filed, [d2] because there's nothing more to do.

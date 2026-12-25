@@ -115,8 +115,8 @@ Before we issue anything, Bear City gets to answer. [d1] We send over a draft wi
 svg h=660
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="842" height="650" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text data-at="g1" data-fx="fade" x="421" y="60" text-anchor="middle" font-weight="500">Report on Internal Control Over Financial Reporting</text>
-<text data-at="g1" data-fx="fade" x="421" y="102" text-anchor="middle" font-weight="500">and on Compliance and Other Matters...</text>
+<text data-at="g1" data-fx="fade" x="421" y="60" text-anchor="middle" font-weight="500">Report on Internal Control Over Financial</text>
+<text data-at="g1" data-fx="fade" x="421" y="102" text-anchor="middle" font-weight="500">Reporting and on Compliance and Other Matters...</text>
 <path class="gr" d="M40 172H802" />
 <rect data-at="g4+0.3" data-fx="sweep" x="35.5" y="262.8" width="642.1" height="13.1" fill="var(--marker)" />
 <text data-at="g4" data-fx="fade" x="40" y="232">... we considered Bear City's internal control...</text>

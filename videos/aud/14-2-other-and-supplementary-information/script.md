@@ -76,7 +76,7 @@ note @no No assurance ;; And no search for proof
 note @sec A section in our report ;; "Other Information"
 ```
 
-The CEO's letter is other information. We read it, and we compare. [r1] If it repeats a number from the statements, or explains one, we check some of those against the statements. We pick the ones that readers care about. [r2] If it isn't in the statements, like how many states they sell in, we ask if it fits with what we learned in the audit. [r3] And for the rest, we just stay alert. [no] We don't look for outside proof, and we don't give any assurance, not even a little. [sec] Our report on a nonissuer gets a section called Other Information. It says what we read, and that our opinion doesn't cover it.
+The CEO's letter is other information. We read it, and we compare. [r1] If it repeats a number from the statements, or explains one, we check some of those against the statements. We pick the ones that readers care about. [r2] If it isn't in the statements, like how many states they sell in, we ask if it fits with what we learned in the audit. [r3] And for the rest, we just stay alert. [no] We don't look for outside proof, and we don't give any assurance, not even a little. [sec] Our report on a nonissuer gets a section called Other Information. It says what we read, and that our opinion doesn't cover it. For a public company, the duty is the same, but the report doesn't need that section.
 
 ## Which page is wrong? (wrong)
 
@@ -130,7 +130,7 @@ list
 note @bad! If it is missing, or wrong ;; Say so in its own section, and leave the opinion alone
 ```
 
-That leaves the first question. You'll see required supplementary information mostly with governments. Say that we audit a county. The GASB says that some things have to come with its statements. [g1] Management's discussion and analysis. [g2] A schedule that puts the budget next to the actual results. [g3] And schedules about its pensions. We don't audit any of those. We do limited procedures. [n1] We ask management how it was prepared, [n2] we compare the answers with the statements and with what we know, [n3] and we get it in writing. Then it gets a section in our report, with no opinion and no assurance. [bad] And what if the county leaves out the pension schedules? We say that in the section. The opinion doesn't change, because those schedules were never part of the statements.
+That leaves the first question. You'll see required supplementary information mostly with governments. Say that we audit a county. The GASB says that some things have to come with its statements. [g1] Management's discussion and analysis. [g2] A schedule that puts the budget next to the actual results. [g3] And schedules about its pensions. We don't audit any of those. We do limited procedures. [n1] We ask management how it was prepared, [n2] we compare it with their answers, with the statements, and with what we know, [n3] and we get it in writing. Then it gets a section in our report, with no opinion and no assurance. [bad] And what if the county leaves out the pension schedules? We say that in the section. The opinion doesn't change, because those schedules were never part of the statements.
 
 ## The trap (trap)
 

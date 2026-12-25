@@ -39,7 +39,7 @@ In most of an audit, you look for risks. With revenue, you start with one. [q1] 
 table The trick | How you catch it
 - @w1 A sale that never happened | @w1b Confirm it with the customer
 - @w2 A side agreement | @w2b Confirm the terms, too
-- @w3 More than customers need | @w3b Look for returns in January
+- @w3 Channel stuffing | @w3b Look for returns in January
 - @w4 Goods on consignment | @w4b Read the dealer's agreement
 - @w5 Next year's sale, this year | @w5b Test the cutoff
 ```
@@ -85,7 +85,7 @@ You test cutoff with the papers. [ye] Look at the last few days before year-end,
 ```screen
 # Bill and hold: all four have to be true
 [left 40]
-image crates 4:3 ;; An auditor in a warehouse, reading the customer's name on a tag that hangs from a crated snow blower
+image crates 4:3 ;; An auditor reading the customer's name on the tag of a crated snow blower
 [right]
 table It must be true | What you look at
 - @h1 The customer asked for it | @h1b Its letter
@@ -114,10 +114,9 @@ table Amount | Control passes | Recorded | This year's revenue is
 - @a3 40,000 | January | December | @b3 $40,000 too high
 - @a4 12,000 | December | January | @b4 $12,000 too low
 - (total) @net Altogether | | | [g:$53,000 too high]
-note @miss Grizzly beat its target by $50,000 ;; Fix these, and it missed
 ```
 
-Your turn. Here are four more of Grizzly's sales. [t1] [t2] [t3] [t4] For each one, find the day that control passed, and compare it with the day it was recorded. How far off is this year's revenue? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The first one shipped in December, and that's when control passed. [b1] So it's right. [a2] The second one is FOB destination, and it got there in January. [b2] That's $25,000 too early. [a3] The third one shipped in January. [b3] That's another $40,000. [a4] And the last one goes the other way. It shipped on December 31, but it wasn't recorded until January. [b4] So this year is missing $12,000. [net] Altogether, revenue is $53,000 too high. [miss] And Grizzly only beat its target by $50,000. Take these out, and it missed.
+Your turn. Here are four more of Grizzly's sales. [t1] [t2] [t3] [t4] For each one, find the day that control passed, and compare it with the day it was recorded. How far off is this year's revenue? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The first one shipped in December, and that's when control passed. [b1] So it's right. [a2] The second one is FOB destination, and it got there in January. [b2] That's $25,000 too early. [a3] The third one shipped in January. [b3] That's another $40,000. [a4] And the last one goes the other way. It shipped on December 31, but it wasn't recorded until January. [b4] So this year is missing $12,000. [net] Altogether, revenue is $53,000 too high. And Grizzly only beat its target by $50,000. Take these out, and it missed.
 
 ## From the risk to one sale (recap)
 

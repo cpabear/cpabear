@@ -31,7 +31,7 @@ table  | Financial statements | Internal control (ICFR)
 note @small! Smaller and newer public companies ;; Management still reports on its controls, but the auditor doesn't
 ```
 
-Our client is Panda Industries, a large public company. So we follow the PCAOB, and do both audits together. [q] One opinion asks if the statements are fairly presented. The other one asks if its internal control over financial reporting was effective. On the exam, that's {ICFR|I C F R}. [w] The first covers the whole year. The second is about a single day, the last day of the year. Remember that date, because questions are built on it. [r] Panda's management reports on both, and so do we. [small] A smaller public company, or a newly public one that qualifies as an emerging growth company, doesn't need our opinion on its controls. But management still has to report on them.
+Our client is Panda Industries, a large public company. So we follow the PCAOB, and do both audits together. [q] One opinion asks if the statements are fairly presented. The other one asks if its internal control over financial reporting was effective. On the exam, that's {ICFR|I C F R}. [w] The first covers the whole year. The second is about a single day, the last day of the year. Remember that date, because questions are built on it. [r] Panda's management reports on both, and so do we. [small] A smaller public company, or a newly public one that qualifies as an emerging growth company, doesn't need our opinion on its controls. But management still has to report on them, starting with the company's second annual report.
 
 ## Start at the top (path)
 
@@ -114,7 +114,7 @@ svg h=560
 <text x="920" y="124" font-weight="500">Opinion on Internal Control</text>
 <text x="920" y="166" font-weight="500">over Financial Reporting</text>
 <text x="920" y="214" style="font-size:32px">...because of the effect of the material</text>
-<text x="920" y="258" style="font-size:32px">weakness described below, the Company</text>
+<text x="920" y="258" style="font-size:32px">weakness described below..., the Company</text>
 <text x="920" y="302" style="font-size:32px">has not maintained effective internal control</text>
 <text x="920" y="346" style="font-size:32px">over financial reporting as of December 31...</text>
 <text x="920" y="410" style="font-size:32px">A material weakness is a deficiency...</text>

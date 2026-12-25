@@ -1,0 +1,792 @@
+1
+00:00:00,600 --> 00:00:03,205
+Koala Inc. sells electric bikes.
+
+2
+00:00:03,205 --> 00:00:07,045
+It paid its people $14 million this year.
+
+3
+00:00:07,045 --> 00:00:10,718
+And it expects to spend $2
+million fixing batteries,
+
+4
+00:00:10,718 --> 00:00:14,405
+under a warranty that it's
+never offered before.
+
+5
+00:00:14,405 --> 00:00:15,765
+You're the auditor.
+
+6
+00:00:15,765 --> 00:00:18,005
+Which one would you worry about more?
+
+7
+00:00:18,725 --> 00:00:20,805
+Most people go for the big one.
+
+8
+00:00:20,805 --> 00:00:24,745
+But payroll is one of the safest
+numbers in the whole company,
+
+9
+00:00:24,745 --> 00:00:27,765
+and the little one should
+keep you up at night.
+
+10
+00:00:27,765 --> 00:00:31,211
+In this video, we'll take
+five of Koala's accounts,
+
+11
+00:00:31,211 --> 00:00:34,725
+and place each one on a
+scale from low to high.
+
+12
+00:00:34,725 --> 00:00:37,306
+Then you'll see what happens
+to the ones at the top.
+
+13
+00:00:38,006 --> 00:00:40,486
+So what's inherent risk?
+
+14
+00:00:40,486 --> 00:00:43,148
+It's how easily a number could be wrong,
+
+15
+00:00:43,148 --> 00:00:45,766
+before you think about any controls.
+
+16
+00:00:45,766 --> 00:00:50,326
+The standard calls this scale a
+spectrum, from lower to higher.
+
+17
+00:00:50,326 --> 00:00:53,926
+To place something on it, you
+ask two questions together.
+
+18
+00:00:54,086 --> 00:00:56,246
+How likely is a mistake here?
+
+19
+00:00:56,246 --> 00:00:59,606
+And if there is one, how big could it be?
+
+20
+00:01:00,326 --> 00:01:02,486
+Notice what I'm not asking.
+
+21
+00:01:02,486 --> 00:01:05,388
+Suppose Koala's CFO tells
+you that three people
+
+22
+00:01:05,388 --> 00:01:07,846
+check the warranty number every month.
+
+23
+00:01:07,846 --> 00:01:12,086
+That's great, and it matters later,
+when you assess control risk.
+
+24
+00:01:12,086 --> 00:01:15,046
+But it doesn't move the
+number on this scale.
+
+25
+00:01:15,046 --> 00:01:17,851
+Inherent risk is assessed by itself.
+
+26
+00:01:18,551 --> 00:01:21,785
+And how do you judge whether
+a mistake is likely?
+
+27
+00:01:21,945 --> 00:01:24,025
+There are five things to look for.
+
+28
+00:01:24,025 --> 00:01:26,665
+These are the inherent risk factors.
+
+29
+00:01:26,905 --> 00:01:28,105
+Complexity.
+
+30
+00:01:28,105 --> 00:01:32,345
+Is the number hard to work out,
+like the value of a derivative?
+
+31
+00:01:32,505 --> 00:01:33,785
+Subjectivity.
+
+32
+00:01:33,785 --> 00:01:37,945
+Does somebody have to use judgment,
+like picking a fair value?
+
+33
+00:01:38,105 --> 00:01:39,145
+Change.
+
+34
+00:01:39,145 --> 00:01:43,123
+Is something new this year, like
+a system, an accounting standard,
+
+35
+00:01:43,123 --> 00:01:45,305
+or a company that they bought?
+
+36
+00:01:45,465 --> 00:01:46,825
+Uncertainty.
+
+37
+00:01:46,825 --> 00:01:49,289
+Is it something that nobody can know yet,
+
+38
+00:01:49,289 --> 00:01:51,625
+like how a lawsuit will come out?
+
+39
+00:01:51,785 --> 00:01:54,825
+And the last one is bias or fraud.
+
+40
+00:01:54,825 --> 00:01:57,545
+Does somebody gain if the number's wrong?
+
+41
+00:01:57,545 --> 00:01:59,885
+That could be a bonus that depends on it,
+
+42
+00:01:59,885 --> 00:02:02,180
+or something that's easy to steal.
+
+43
+00:02:02,880 --> 00:02:03,758
+Let's place them.
+
+44
+00:02:03,758 --> 00:02:09,518
+Koala paid $1.2 million for
+insurance that covers next year.
+
+45
+00:02:09,518 --> 00:02:12,078
+There's one policy and one bill.
+
+46
+00:02:12,078 --> 00:02:16,398
+Nothing's complex, nothing's
+new, and nobody has to guess.
+
+47
+00:02:16,398 --> 00:02:18,878
+That goes near the lower end.
+
+48
+00:02:18,878 --> 00:02:21,758
+Now the $14 million of payroll.
+
+49
+00:02:21,758 --> 00:02:25,598
+It's the same people, with
+the same pay, every month.
+
+50
+00:02:25,598 --> 00:02:28,638
+There's nothing to judge,
+and nothing changed.
+
+51
+00:02:28,638 --> 00:02:30,478
+So it goes down here, too.
+
+52
+00:02:30,478 --> 00:02:35,438
+It's a lot of money, but size by
+itself doesn't make a number risky.
+
+53
+00:02:35,438 --> 00:02:39,599
+A mistake here isn't very
+likely, and if there is one,
+
+54
+00:02:39,599 --> 00:02:43,631
+it's probably one paycheck,
+and not $14 million.
+
+55
+00:02:44,331 --> 00:02:47,847
+Next, the spare batteries
+in Koala's stores.
+
+56
+00:02:47,847 --> 00:02:53,047
+It has 3,000 of them,
+and each one costs $800,
+
+57
+00:02:53,047 --> 00:02:56,647
+so that's $2.4 million on the books.
+
+58
+00:02:56,647 --> 00:02:58,167
+Are they hard to count?
+
+59
+00:02:58,167 --> 00:02:58,887
+No.
+
+60
+00:02:58,887 --> 00:03:00,247
+Hard to price?
+
+61
+00:03:00,247 --> 00:03:01,207
+No.
+
+62
+00:03:01,207 --> 00:03:05,607
+But a battery fits in a backpack,
+and you could sell it by tonight.
+
+63
+00:03:05,607 --> 00:03:07,527
+That's the last factor.
+
+64
+00:03:07,527 --> 00:03:11,106
+If batteries are walking out
+the door, they're on the books,
+
+65
+00:03:11,106 --> 00:03:12,967
+and they're not on the shelf.
+
+66
+00:03:12,967 --> 00:03:15,607
+So we'd put this one around the middle.
+
+67
+00:03:15,607 --> 00:03:18,127
+You might put it a little
+higher, and that's fine.
+
+68
+00:03:18,127 --> 00:03:19,487
+It's a judgment.
+
+69
+00:03:19,487 --> 00:03:22,234
+What matters is that you can say why.
+
+70
+00:03:22,934 --> 00:03:25,006
+Here's one that people get wrong.
+
+71
+00:03:25,166 --> 00:03:28,563
+On December 30, Koala
+signed a contract to sell
+
+72
+00:03:28,563 --> 00:03:32,046
+bikes to a city, for $6 million.
+
+73
+00:03:32,046 --> 00:03:35,086
+The worry is that it went
+into the wrong year.
+
+74
+00:03:35,086 --> 00:03:36,606
+Is that likely?
+
+75
+00:03:36,606 --> 00:03:37,806
+Not very.
+
+76
+00:03:37,806 --> 00:03:41,486
+The terms are standard, and
+Koala has done this before.
+
+77
+00:03:41,486 --> 00:03:43,526
+So does it go in the middle?
+
+78
+00:03:44,626 --> 00:03:46,366
+Look at the other question.
+
+79
+00:03:46,366 --> 00:03:49,326
+Materiality is $1 million.
+
+80
+00:03:49,326 --> 00:03:53,246
+If this one's wrong, it's
+wrong by 6 times that.
+
+81
+00:03:53,246 --> 00:03:56,206
+So it can go up here, near the upper end.
+
+82
+00:03:56,206 --> 00:03:59,566
+It doesn't have to be
+both likely and large.
+
+83
+00:03:59,566 --> 00:04:03,581
+If a mistake is fairly unlikely,
+but it would be enormous,
+
+84
+00:04:03,581 --> 00:04:05,274
+that can be enough.
+
+85
+00:04:05,974 --> 00:04:07,494
+And now the warranty.
+
+86
+00:04:07,494 --> 00:04:10,694
+The battery is new, and
+so is the warranty.
+
+87
+00:04:10,694 --> 00:04:12,454
+That's change.
+
+88
+00:04:12,454 --> 00:04:14,934
+Koala has been selling it for four months,
+
+89
+00:04:14,934 --> 00:04:17,814
+and it's promised to
+fix it for five years.
+
+90
+00:04:17,974 --> 00:04:20,534
+Nobody knows how many will fail.
+
+91
+00:04:20,534 --> 00:04:22,214
+That's uncertainty.
+
+92
+00:04:22,374 --> 00:04:27,014
+So Koala's engineers have to
+guess, and that's subjectivity.
+
+93
+00:04:27,014 --> 00:04:30,256
+And the managers get a bonus
+that depends on profit,
+
+94
+00:04:30,256 --> 00:04:32,614
+so a low guess is good for them.
+
+95
+00:04:32,614 --> 00:04:34,054
+That's bias.
+
+96
+00:04:34,054 --> 00:04:38,134
+We've got four factors, and
+they're all pointing the same way.
+
+97
+00:04:38,134 --> 00:04:42,411
+So the little $2 million
+goes above everything else.
+
+98
+00:04:43,111 --> 00:04:45,509
+So why bother placing them?
+
+99
+00:04:45,509 --> 00:04:48,229
+Because of what happens at this end.
+
+100
+00:04:48,229 --> 00:04:51,216
+When inherent risk is
+close to the upper end,
+
+101
+00:04:51,216 --> 00:04:53,509
+it's called a significant risk.
+
+102
+00:04:53,509 --> 00:04:57,029
+For Koala, that's the city
+sale and the warranty.
+
+103
+00:04:57,189 --> 00:05:01,509
+But there's a second way in,
+and the exam loves this one.
+
+104
+00:05:01,509 --> 00:05:04,518
+Some risks are significant
+because a standard says so,
+
+105
+00:05:04,518 --> 00:05:07,269
+and it doesn't matter
+where you'd put them.
+
+106
+00:05:07,429 --> 00:05:09,011
+Every fraud risk is one,
+
+107
+00:05:09,011 --> 00:05:13,909
+and that always includes the risk that
+management overrides the controls.
+
+108
+00:05:13,909 --> 00:05:17,515
+If you think that somebody could
+steal enough batteries to matter,
+
+109
+00:05:17,515 --> 00:05:19,909
+that's one, too, right
+there in the middle.
+
+110
+00:05:19,909 --> 00:05:22,771
+So is the fraud risk that
+you presume in revenue,
+
+111
+00:05:22,771 --> 00:05:26,669
+unless you conclude that it doesn't
+apply, and you write down why.
+
+112
+00:05:26,669 --> 00:05:29,410
+And so are significant
+deals with related parties,
+
+113
+00:05:29,410 --> 00:05:32,551
+when they're outside the
+normal course of business.
+
+114
+00:05:33,251 --> 00:05:36,900
+What do you have to do
+with a significant risk?
+
+115
+00:05:36,900 --> 00:05:39,393
+First, look at the controls over it,
+
+116
+00:05:39,393 --> 00:05:42,100
+even if you don't plan to rely on them.
+
+117
+00:05:42,100 --> 00:05:46,100
+Are they designed well, and
+are they really in place?
+
+118
+00:05:46,100 --> 00:05:50,260
+Then your procedures have to
+be aimed at that one risk.
+
+119
+00:05:50,260 --> 00:05:53,580
+A general test of the
+account isn't enough.
+
+120
+00:05:53,580 --> 00:05:58,580
+And you need tests of details, where
+you look at the items themselves.
+
+121
+00:05:58,580 --> 00:06:03,094
+Under AICPA standards, for a company
+like Koala that isn't public,
+
+122
+00:06:03,094 --> 00:06:06,340
+that's when you're doing
+only substantive work.
+
+123
+00:06:06,340 --> 00:06:10,593
+For a public company, the
+PCAOB wants them every time,
+
+124
+00:06:10,593 --> 00:06:13,380
+even if you also test the controls.
+
+125
+00:06:13,380 --> 00:06:18,260
+And if you do rely on a control over
+this risk, you test it this year.
+
+126
+00:06:18,260 --> 00:06:20,598
+Last year's test doesn't count.
+
+127
+00:06:21,298 --> 00:06:25,240
+There's one last step,
+and it's easy to forget.
+
+128
+00:06:25,240 --> 00:06:28,040
+You've decided which
+accounts are significant.
+
+129
+00:06:28,040 --> 00:06:30,880
+That's a lower bar than
+a significant risk.
+
+130
+00:06:30,880 --> 00:06:34,800
+It only takes a reasonable
+chance of a material mistake.
+
+131
+00:06:34,800 --> 00:06:39,040
+Now stand back, and look at the
+big ones that you left off.
+
+132
+00:06:39,040 --> 00:06:41,640
+Take each one, and ask again.
+
+133
+00:06:41,640 --> 00:06:43,240
+Are we still sure?
+
+134
+00:06:43,720 --> 00:06:44,760
+Payroll.
+
+135
+00:06:44,760 --> 00:06:45,480
+Yes.
+
+136
+00:06:45,720 --> 00:06:46,520
+Insurance.
+
+137
+00:06:46,520 --> 00:06:47,240
+Yes.
+
+138
+00:06:47,240 --> 00:06:51,080
+Customer deposits, $1.3 million.
+
+139
+00:06:51,080 --> 00:06:51,880
+Hold on.
+
+140
+00:06:51,880 --> 00:06:55,080
+Koala moved those to a
+new system in October.
+
+141
+00:06:55,080 --> 00:06:58,360
+That's change, and we
+walked right past it.
+
+142
+00:06:58,360 --> 00:07:00,360
+So we take another look.
+
+143
+00:07:00,360 --> 00:07:05,000
+And even when the answer is yes, you
+aren't finished with an account.
+
+144
+00:07:05,000 --> 00:07:07,974
+Every material class of
+transactions, balance,
+
+145
+00:07:07,974 --> 00:07:12,992
+and disclosure gets some substantive
+procedures, however low the risk is.
+
+146
+00:07:13,692 --> 00:07:15,592
+So here's the whole thing.
+
+147
+00:07:15,752 --> 00:07:18,312
+Judge it before any controls.
+
+148
+00:07:18,312 --> 00:07:22,086
+Ask how likely a mistake is
+and how big it could be,
+
+149
+00:07:22,086 --> 00:07:25,832
+and remember that a very
+big one can be enough.
+
+150
+00:07:25,992 --> 00:07:27,912
+Look for the five factors.
+
+151
+00:07:27,912 --> 00:07:31,512
+If it's close to the upper
+end, it's a significant risk.
+
+152
+00:07:31,512 --> 00:07:35,106
+And fraud risks are significant
+wherever you'd put them.
+
+153
+00:07:35,806 --> 00:07:37,312
+Here's one from the book.
+
+154
+00:07:37,552 --> 00:07:39,813
+You'll see four risks at Bear Co.,
+
+155
+00:07:39,813 --> 00:07:44,472
+and one of them is significant no
+matter where it falls on the scale.
+
+156
+00:07:44,472 --> 00:07:46,912
+So don't look for the biggest number.
+
+157
+00:07:46,912 --> 00:07:49,407
+Stop the video here, and work it out.
+
+158
+00:07:58,107 --> 00:08:00,664
+There are two ways to be significant.
+
+159
+00:08:00,664 --> 00:08:03,193
+One is to be close to the upper end,
+
+160
+00:08:03,193 --> 00:08:06,344
+and nothing here says that any of them is.
+
+161
+00:08:06,344 --> 00:08:09,224
+The other is that a standard says so.
+
+162
+00:08:09,224 --> 00:08:11,864
+And that's true of just one of these.
+
+163
+00:08:11,864 --> 00:08:16,157
+The risk that management will override
+the controls is a fraud risk,
+
+164
+00:08:16,157 --> 00:08:20,024
+it's there in every company,
+and it's always significant.
+
+165
+00:08:20,024 --> 00:08:23,864
+The accounts payable balance
+is large, but it's routine.
+
+166
+00:08:23,864 --> 00:08:26,904
+That's Koala's payroll all over again.
+
+167
+00:08:26,904 --> 00:08:31,384
+Bear's payroll goes through an outside
+service, but it's still routine.
+
+168
+00:08:31,384 --> 00:08:35,583
+And straight-line depreciation on
+ordinary equipment is about as simple
+
+169
+00:08:35,583 --> 00:08:37,091
+as accounting gets.
+
+170
+00:08:37,791 --> 00:08:40,431
+So don't start with the biggest number.
+
+171
+00:08:40,431 --> 00:08:43,391
+Start with the one that
+somebody had to guess.
+
+172
+00:08:43,391 --> 00:08:46,061
+The full chapter is free on cpabear.com,
+
+173
+00:08:46,061 --> 00:08:49,311
+along with practice
+questions on all of this.
+
+174
+00:08:49,311 --> 00:08:51,311
+Now you know where the risks are.
+
+175
+00:08:51,311 --> 00:08:54,831
+In the next video, we'll
+decide what to do about them,
+
+176
+00:08:54,831 --> 00:08:59,791
+and we'll meet an auditor who did
+twice the work, and learned nothing.
+
+177
+00:08:59,791 --> 00:09:00,814
+See you there.
