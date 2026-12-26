@@ -27,6 +27,8 @@ same = {"gap": "gaap", "ink": "inc", "co": "company", "fasby": "fazbee", "fasb":
 def norm(t):
     t = re.sub(r"\b(\d*)(1st|2nd|3rd)\b", lambda k: (k[1] + "0-" if k[1] else "") + {"1st": "first", "2nd": "second", "3rd": "third"}[k[2]], t)  # as a date is said
     t = re.sub(r"cpa ?bea?re?[. ]*(dot)? ?com", "cpa bear dot com", t, flags=re.I)
+    t = re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", t)  # what is said, not what is written
+    t = re.sub(r"\b([A-Z]{2,})(\d)", r"\1 \2", t)  # SOC2, as it hears SOC 2
     t = n.say(re.sub(r"[{}|\[\]]", " ", t)).lower().replace("-", " ").replace("'", "")
     return [same.get(w, w) for w in re.findall(r"[a-z0-9]+", t)]
 for f in sys.argv[1:]:

@@ -35,6 +35,7 @@ def model():
 
             get = lambda name: hf_hub_download(MODEL, name, cache_dir=KEPT / "models")
             options = onnxruntime.SessionOptions()
+            options.enable_cpu_mem_arena = False  # it would keep the memory of the longest passage
             options.intra_op_num_threads = int(os.environ.get("ALIGN_THREADS", 2))
             _model.extend([onnxruntime.InferenceSession(get("onnx/model_quantized.onnx"), options), json.loads(Path(get("vocab.json")).read_text())])
     return _model
@@ -49,7 +50,8 @@ def chances(audio: np.ndarray) -> np.ndarray:
         before = min(begin, EDGE * HEARD // STEP)
         clip = audio[(begin - before) * STEP : (end + EDGE * HEARD // STEP) * STEP + 80]
         clip = (clip - clip.mean()) / (clip.std() + 1e-7)
-        out = session.run(None, {session.get_inputs()[0].name: clip[None].astype(np.float32)})[0][0]
+        with _lock:  # one at a time: a few at once can fill the memory
+            out = session.run(None, {session.get_inputs()[0].name: clip[None].astype(np.float32)})[0][0]
         out = out - np.logaddexp.reduce(out, axis=1, keepdims=True)
         part = out[before : before + end - begin]
         found.append(np.pad(part, ((0, end - begin - len(part)), (0, 0)), mode="edge"))

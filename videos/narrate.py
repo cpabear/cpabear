@@ -18,7 +18,6 @@ ELEVENLABS_API_KEY. See videos/README.md for the script's format and for the set
 
 import base64
 import hashlib
-import io
 import json
 import os
 import re
@@ -183,6 +182,7 @@ def say(text: str) -> str:
     text = re.sub(r"(\d[\d,]*(?:\.\d+)?)%", lambda m: f"{words(m[1])} percent", text)
     text = re.sub(rf"\b({MONTHS}) (\d{{1,2}})\b(?!,\d)", lambda m: f"{m[1]} {num2words(int(m[2]), to='ordinal')}", text)
     text = re.sub(r"(?<![\d,.])(19|20)(\d\d)(?![\d,]|\.\d)", year, text)
+    text = re.sub(r"\b(\d{1,2}):0(\d)\b", lambda m: f"{words(m[1])} oh {words(m[2])}" if m[2] != "0" else f"{words(m[1])} o'clock", text)
     text = re.sub(r"(\d[\d,]*\d(?:\.\d+)?|\d(?:\.\d+)?)", lambda m: words(m[1]), text)
     return text.replace('"', "")
 
@@ -399,6 +399,20 @@ class Rob(Voice):
     def ask(self, text: str):
         import align
 
+        came = self.file(text).with_suffix(".wav")  # kept as soon as it comes, in case the timing is cut short
+        if not came.exists():
+            self.fetch(text, came)
+        audio, rate = sf.read(came, dtype="int16")
+        starts, ends, faint = align.times(audio / 32768, rate, text)
+        if faint:
+            print(f"listen: these words are faint in {text[:40]!r}: {', '.join(f'{word} at {at}s' for word, at in faint)}")
+        part = self.file(text).with_suffix(f".{os.getpid()}.npz")
+        np.savez(part, audio=audio, rate=rate, starts=starts, ends=ends)
+        part.replace(self.file(text))
+        came.unlink()
+
+    def fetch(self, text: str, to: Path):
+        """Voices a passage, and counts its characters."""
         body = {"input": text, "model": ROB_MODEL, "voice_id": ROB, "response_format": ROB_FORMAT, **ROB_SETTINGS}
         if self.sounds(text):
             body["phoneme_hints"] = self.sounds(text)
@@ -418,13 +432,9 @@ class Rob(Voice):
         KEPT.mkdir(parents=True, exist_ok=True)
         with SENT.open("a") as ledger:
             ledger.write(f"{len(text)}\n")
-        audio, rate = sf.read(io.BytesIO(base64.b64decode(voiced["audio_data"])), dtype="int16")
-        starts, ends, faint = align.times(audio / 32768, rate, text)
-        if faint:
-            print(f"listen: these words are faint in {text[:40]!r}: {', '.join(f'{word} at {at}s' for word, at in faint)}")
-        part = self.file(text).with_suffix(f".{os.getpid()}.npz")
-        np.savez(part, audio=audio, rate=rate, starts=starts, ends=ends)
-        part.replace(self.file(text))
+        part = to.with_suffix(f".{os.getpid()}.part")
+        part.write_bytes(base64.b64decode(voiced["audio_data"]))
+        part.replace(to)
 
     def sound(self, saved) -> np.ndarray:
         pipe = ["ffmpeg", "-v", "error", "-f", "s16le", "-ar", str(int(saved["rate"])), "-ac", "1", "-i", "-", "-ar", str(RATE), "-f", "f32le", "-"]
