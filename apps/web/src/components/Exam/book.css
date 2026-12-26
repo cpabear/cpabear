@@ -18,6 +18,12 @@
   --book-fill: #f5f7f8;
   --book-shadow: 0 0 0 1px rgb(17 24 39 / 0.05), 0 1px 3px rgb(17 24 39 / 0.09);
 
+  /* A reminder: the bookmark, the fill of its question's number, and the digits
+     of that number while it is the current one, on the ink. */
+  --book-mark: #009af1;
+  --book-mark-fill: #b7ddff;
+  --book-mark-on-ink: #8accff;
+
   /* The exam's colors, as this look has them: its teal is the ink, and its
      orange, on what is hovered or open, the book's link color. */
   --exam-teal: var(--book-ink);
@@ -109,9 +115,9 @@
   }
 }
 
-/* A number with a reminder is marked as with a highlighter, in place of the flag. */
+/* A number with a reminder takes a pale tint of the bookmark, in place of the flag. */
 .exam.exam--book .exam-pager .exam-pager__link--flagged {
-  background: var(--cpab-highlight);
+  background: var(--book-mark-fill);
   color: #1c1e21;
 }
 
@@ -122,7 +128,7 @@
 }
 
 .exam.exam--book .exam-pager .exam-pager__link--current.exam-pager__link--flagged {
-  color: var(--cpab-highlight);
+  color: var(--book-mark-on-ink);
 }
 
 .exam.exam--book .exam-pager__flag {
@@ -159,8 +165,9 @@
   font-weight: 400;
 }
 
-/* The reminder, a small ribbon close to the number. Under the mouse it darkens
-   and slides down a little, as if pulled, with no fill behind it. */
+/* The reminder, a small ribbon close to the number: an outline, or solid once
+   set. Under the mouse it slides down a little, as if pulled, with no fill
+   behind it, and the outline darkens. */
 .exam.exam--book .exam-mark {
   display: flex;
   align-items: center;
@@ -178,7 +185,7 @@
 }
 
 @media (hover: hover) {
-  .exam.exam--book .exam-mark:hover {
+  .exam.exam--book .exam-mark:not(.exam-mark--set):hover {
     color: var(--book-ink);
   }
 }
@@ -190,11 +197,11 @@
 }
 
 .exam.exam--book .exam-mark--set {
-  color: #1c1e21;
+  color: var(--book-mark);
 }
 
 .exam--book .exam-mark--set svg {
-  fill: var(--cpab-highlight);
+  fill: currentColor;
 }
 
 .exam.exam--book .exam-ask {
@@ -596,7 +603,7 @@
   padding: 0;
 }
 
-/* As in the numbers over the question: quieter once answered, lit by a
+/* As in the numbers over the question: quieter once answered, tinted by a
    reminder, and dark for the one on the screen. */
 .exam.exam--book .exam-overview__row--attempted :is(.exam-overview__digits, .exam-overview__text) {
   color: #666d7a;
@@ -604,7 +611,7 @@
 }
 
 .exam.exam--book .exam-overview__row--flagged .exam-overview__digits {
-  background: var(--cpab-highlight);
+  background: var(--book-mark-fill);
   color: #1c1e21;
 }
 
@@ -614,7 +621,7 @@
 }
 
 .exam.exam--book .exam-overview__row--current.exam-overview__row--flagged .exam-overview__digits {
-  color: var(--cpab-highlight);
+  color: var(--book-mark-on-ink);
 }
 
 .exam.exam--book .exam-overview__flag {

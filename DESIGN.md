@@ -172,7 +172,9 @@ The book's look, the default, takes the palette's light values and a few grays o
 | Quiet gray | `#6b7280` | "of 40" and the letters and numbers around a response table |
 | Page | `#f1f3f4` | Behind the question card |
 | Hairline | `#e3e6e8` | Over the card and its foot on phones |
-| Lemon | `#fef925` | The number and bookmark of a question with a reminder (the palette's highlight) |
+| Azure | `#009af1` | The bookmark of a question with a reminder: the azure of a note's bar, a step deeper so that it has 3:1 on the card |
+| Pale azure | `#b7ddff` | The number of a question with a reminder |
+| Light azure | `#8accff` | The digits of that number while it is the current one, on the ink |
 
 The CPA exam's look copies that exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`. The calculator's keys keep them in both looks, and so does the spreadsheet, whose others are written out in `spreadsheet/ui/spreadsheet.css`.
 
