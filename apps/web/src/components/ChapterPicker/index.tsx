@@ -216,7 +216,11 @@ export function Dock({
           </>
         ) : null}
       </p>
-      <button type="button" className={clsx(styles.button, styles.clear)} onClick={onClear}>
+      <button
+        type="button"
+        className={clsx("cpab-tap", styles.button, styles.clear)}
+        onClick={onClear}
+      >
         <X size={16} aria-hidden />
         Clear
       </button>
