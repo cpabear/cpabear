@@ -23,10 +23,11 @@ sys.path.insert(0, str(V))
 import narrate as n  # noqa: E402
 
 m = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=2)
-same = {"gap": "gaap", "ink": "inc", "co": "company", "fasby": "fazbee", "fasb": "fazbee", "gasb": "gazbee", "gatsby": "gazbee", "okay": "ok", "off": "off", "dollars": "dollar"}
+same = {"gap": "gaap", "ink": "inc", "co": "company", "fasby": "fazbee", "fasb": "fazbee", "gasb": "gazbee", "gatsby": "gazbee", "okay": "ok", "odd": "awed", "off": "off", "dollars": "dollar"}
 def norm(t):
-    t = re.sub(r"\b(\d*)(1st|2nd|3rd)\b", lambda k: (k[1] + "0-" if k[1] else "") + {"1st": "first", "2nd": "second", "3rd": "third"}[k[2]], t)  # as a date is said
-    t = re.sub(r"cpa ?bea?re?[. ]*(dot)? ?com", "cpa bear dot com", t, flags=re.I)
+    t = re.sub(r"\b(\d+)(?:st|nd|rd|th)\b", lambda k: n.num2words(int(k[1]), to="ordinal"), t)  # as a date is said
+    t = re.sub(r"cpa ?be?a?re?[. ]*(dot)? ?com", "cpa bear dot com", t, flags=re.I)
+    t = t.replace("\u2019", "'").replace("'ve", " have")
     t = re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", t)  # what is said, not what is written
     t = re.sub(r"\b([A-Z]{2,})(\d)", r"\1 \2", t)  # SOC2, as it hears SOC 2
     t = n.say(re.sub(r"[{}|\[\]]", " ", t)).lower().replace("-", " ").replace("'", "")

@@ -1,0 +1,593 @@
+1
+00:00:00,608 --> 00:00:02,048
+Look at these two for a second.
+
+2
+00:00:02,048 --> 00:00:05,088
+Grizzly Inc. sells a tent for $250.
+
+3
+00:00:05,088 --> 00:00:06,828
+Polar orders 40 of them.
+
+4
+00:00:06,828 --> 00:00:09,048
+A clerk types it in, and presses save.
+
+5
+00:00:10,836 --> 00:00:13,096
+The clerk typed $205.
+
+6
+00:00:13,096 --> 00:00:16,596
+It's an easy mistake, with two
+digits the wrong way around.
+
+7
+00:00:16,596 --> 00:00:21,436
+So the order says $8,200,
+and it should say $10,000.
+
+8
+00:00:21,436 --> 00:00:23,856
+That's one box on one screen.
+
+9
+00:00:23,856 --> 00:00:27,216
+By the time the clerk picks up a
+coffee, how many places are wrong?
+
+10
+00:00:27,316 --> 00:00:30,494
+In this video, we'll follow that
+price through five parts of Grizzly's
+
+11
+00:00:30,494 --> 00:00:33,176
+system, and see where
+somebody could've stopped it.
+
+12
+00:00:34,111 --> 00:00:36,971
+Years ago, each department
+had its own program.
+
+13
+00:00:36,971 --> 00:00:38,311
+Sales would take the order.
+
+14
+00:00:38,311 --> 00:00:40,831
+Then somebody would type it
+again for the warehouse,
+
+15
+00:00:40,831 --> 00:00:43,511
+and again for the invoice,
+and again for the ledger,
+
+16
+00:00:43,511 --> 00:00:46,711
+and again for management accounting,
+which reports the margins.
+
+17
+00:00:46,711 --> 00:00:49,901
+An enterprise resource
+planning system, or ERP,
+
+18
+00:00:49,901 --> 00:00:52,171
+puts them all on one database.
+
+19
+00:00:52,171 --> 00:00:56,031
+Each part is called a module, and
+they all use the same records.
+
+20
+00:00:56,031 --> 00:00:58,851
+So you type it once, and everybody has it.
+
+21
+00:00:58,851 --> 00:01:02,011
+It's faster, and you lose
+all those typing mistakes.
+
+22
+00:01:02,011 --> 00:01:03,891
+But you lose something else too.
+
+23
+00:01:03,891 --> 00:01:06,670
+Every time that somebody
+typed the order again,
+
+24
+00:01:06,670 --> 00:01:10,371
+there was a chance that they'd
+stop and say, wait, $205?
+
+25
+00:01:10,371 --> 00:01:14,051
+Now nobody types it again,
+so nobody looks twice.
+
+26
+00:01:14,970 --> 00:01:18,290
+So the clerk presses save,
+and the order starts to move.
+
+27
+00:01:18,290 --> 00:01:20,170
+First, it goes to inventory.
+
+28
+00:01:20,170 --> 00:01:22,850
+Forty tents leave the
+warehouse, and that's right.
+
+29
+00:01:22,850 --> 00:01:24,610
+Inventory counts tents.
+
+30
+00:01:24,610 --> 00:01:26,370
+It doesn't care what they sold for.
+
+31
+00:01:26,370 --> 00:01:28,470
+So the cost of those tents is right too.
+
+32
+00:01:28,470 --> 00:01:30,050
+It's $6,000.
+
+33
+00:01:30,350 --> 00:01:32,530
+The other way, it goes to receivables.
+
+34
+00:01:32,530 --> 00:01:35,110
+Polar gets an invoice for $8,200.
+
+35
+00:01:35,110 --> 00:01:36,230
+That one's wrong.
+
+36
+00:01:36,490 --> 00:01:38,750
+Both of them end up in the general ledger.
+
+37
+00:01:38,750 --> 00:01:42,650
+The sale posts at $8,200,
+and so does the receivable.
+
+38
+00:01:42,910 --> 00:01:46,090
+The debits equal the credits,
+so nothing looks strange.
+
+39
+00:01:46,090 --> 00:01:48,510
+And then it's in the report
+that the managers read.
+
+40
+00:01:48,870 --> 00:01:54,150
+It says that they made $2,200 on this
+order, and it should've been $4,000.
+
+41
+00:01:54,150 --> 00:01:58,150
+So we've got five modules, and the
+number is wrong in four of them.
+
+42
+00:01:58,150 --> 00:01:59,430
+It took about a second.
+
+43
+00:02:00,246 --> 00:02:03,378
+Could you find it by comparing
+one module with another?
+
+44
+00:02:03,378 --> 00:02:05,918
+The order says $8,200.
+
+45
+00:02:05,918 --> 00:02:08,418
+The invoice says $8,200.
+
+46
+00:02:08,418 --> 00:02:10,878
+The ledger says $8,200.
+
+47
+00:02:10,878 --> 00:02:11,838
+They all agree.
+
+48
+00:02:11,838 --> 00:02:12,838
+Of course they do.
+
+49
+00:02:12,838 --> 00:02:15,078
+They're all copies of the same mistake.
+
+50
+00:02:15,078 --> 00:02:17,838
+You'd only find it by going back
+to something outside the order,
+
+51
+00:02:17,838 --> 00:02:19,178
+like the price list.
+
+52
+00:02:19,178 --> 00:02:23,078
+That's why the control has to be at
+the front, before the order's saved.
+
+53
+00:02:23,178 --> 00:02:26,238
+The system looks up the price,
+so the clerk never types it.
+
+54
+00:02:26,238 --> 00:02:29,438
+And if somebody wants a different
+one, a manager approves it first.
+
+55
+00:02:29,538 --> 00:02:34,058
+So when you find a weak control in a
+system like this, don't stop there.
+
+56
+00:02:34,058 --> 00:02:36,658
+Follow it downstream,
+and see what it touched.
+
+57
+00:02:37,552 --> 00:02:39,252
+Now let's make it worse.
+
+58
+00:02:39,252 --> 00:02:41,232
+The clerk's mistake was on one order.
+
+59
+00:02:41,232 --> 00:02:42,552
+That's 40 tents.
+
+60
+00:02:42,552 --> 00:02:45,472
+But say that somebody changes
+the price on the list.
+
+61
+00:02:45,632 --> 00:02:50,932
+Now every tent that Grizzly sells
+is $205, until someone notices.
+
+62
+00:02:50,932 --> 00:02:53,072
+The price list is master data.
+
+63
+00:02:53,072 --> 00:02:56,492
+So are the records for customers,
+vendors, and employees.
+
+64
+00:02:56,492 --> 00:02:59,652
+They sit still, and every
+transaction uses them.
+
+65
+00:02:59,652 --> 00:03:03,379
+That means that one change to master
+data can do as much damage as
+
+66
+00:03:03,379 --> 00:03:04,952
+thousands of orders.
+
+67
+00:03:04,952 --> 00:03:06,792
+So it gets controls of its own.
+
+68
+00:03:06,792 --> 00:03:08,646
+This is every change from one week,
+
+69
+00:03:08,646 --> 00:03:11,612
+and somebody who doesn't
+make the changes reads it.
+
+70
+00:03:11,612 --> 00:03:12,712
+There's a new vendor.
+
+71
+00:03:12,712 --> 00:03:15,612
+The data team added it,
+and a manager approved it.
+
+72
+00:03:15,612 --> 00:03:17,012
+That's how it should look.
+
+73
+00:03:17,012 --> 00:03:19,054
+It's a small team, and
+they don't handle the
+
+74
+00:03:19,054 --> 00:03:20,972
+orders that use what they change.
+
+75
+00:03:20,972 --> 00:03:24,092
+And here's a tent price,
+changed by a sales clerk.
+
+76
+00:03:24,092 --> 00:03:26,872
+Nobody approved it, so that's
+the one you'd ask about.
+
+77
+00:03:26,872 --> 00:03:28,192
+The last one's fine.
+
+78
+00:03:28,192 --> 00:03:30,632
+But some changes need
+more than a signature.
+
+79
+00:03:30,732 --> 00:03:34,612
+Say that an email asks you to send a
+vendor's money to a new bank account.
+
+80
+00:03:34,612 --> 00:03:37,472
+You call the vendor, at the
+number you already had.
+
+81
+00:03:37,472 --> 00:03:39,072
+Never the one in the email.
+
+82
+00:03:39,847 --> 00:03:42,067
+So how does Grizzly fix the order?
+
+83
+00:03:42,207 --> 00:03:45,347
+Polar agrees that the price was $250.
+
+84
+00:03:45,347 --> 00:03:48,527
+The easy way would be to open
+the entry and type over it.
+
+85
+00:03:48,527 --> 00:03:50,107
+A good system won't let you.
+
+86
+00:03:50,107 --> 00:03:51,847
+The first entry stays there.
+
+87
+00:03:51,847 --> 00:03:55,067
+Then an accountant posts a
+second one that reverses it,
+
+88
+00:03:55,067 --> 00:03:57,087
+and a third one at the right price.
+
+89
+00:03:57,087 --> 00:03:59,907
+Polar owes $10,000, which is right.
+
+90
+00:04:00,027 --> 00:04:01,867
+And anybody can see what happened.
+
+91
+00:04:01,867 --> 00:04:05,767
+Each line says who did it, and
+when, and which one it came from.
+
+92
+00:04:05,767 --> 00:04:07,667
+That's called an audit trail.
+
+93
+00:04:07,667 --> 00:04:09,662
+You can start at the
+number in the financial
+
+94
+00:04:09,662 --> 00:04:11,747
+statements and walk back to the order.
+
+95
+00:04:11,907 --> 00:04:14,587
+Or you can start at the
+order, and walk forward.
+
+96
+00:04:14,827 --> 00:04:16,717
+If somebody could type over an entry,
+
+97
+00:04:16,717 --> 00:04:19,307
+you'd be walking on a
+path with holes in it.
+
+98
+00:04:20,209 --> 00:04:21,589
+So here's what to remember.
+
+99
+00:04:21,589 --> 00:04:25,509
+In an ERP system, you enter it
+once, and every module gets it.
+
+100
+00:04:25,509 --> 00:04:28,809
+So the modules agreeing with
+each other doesn't prove much.
+
+101
+00:04:28,809 --> 00:04:31,889
+The best place for a control
+is before it's saved.
+
+102
+00:04:31,889 --> 00:04:33,629
+Master data needs the most care,
+
+103
+00:04:33,629 --> 00:04:36,949
+because one change hits every
+transaction that uses it.
+
+104
+00:04:36,949 --> 00:04:40,089
+And when something's wrong, you
+reverse it and enter it again.
+
+105
+00:04:40,835 --> 00:04:42,175
+Here's one from the chapter.
+
+106
+00:04:42,175 --> 00:04:43,055
+Kodiak Corp.
+
+107
+00:04:43,055 --> 00:04:47,195
+gives its people access by role, and
+you're looking at pairs of rights.
+
+108
+00:04:47,195 --> 00:04:49,424
+Which pair would let one
+person get money sent
+
+109
+00:04:49,424 --> 00:04:51,295
+to a vendor that doesn't exist?
+
+110
+00:04:51,295 --> 00:04:53,275
+Stop the video here, and work it out.
+
+111
+00:05:02,227 --> 00:05:05,087
+What would you need to pay a
+vendor that doesn't exist?
+
+112
+00:05:05,087 --> 00:05:08,727
+First, it has to be on the vendor
+list, or the system won't pay it.
+
+113
+00:05:08,727 --> 00:05:10,587
+And then it has to send an invoice.
+
+114
+00:05:10,587 --> 00:05:14,667
+So the dangerous pair is adding
+vendors and entering their invoices.
+
+115
+00:05:14,667 --> 00:05:17,607
+One person could make up a
+company, and then bill for it.
+
+116
+00:05:17,607 --> 00:05:19,428
+The first right is over master data,
+
+117
+00:05:19,428 --> 00:05:22,387
+and the second is over the
+transactions that use it.
+
+118
+00:05:22,507 --> 00:05:24,787
+Those should never be in the same hands.
+
+119
+00:05:24,787 --> 00:05:28,567
+The next pair has the invoices,
+but only a look at a report.
+
+120
+00:05:28,567 --> 00:05:31,647
+The one with sales orders has
+nothing to do with vendors.
+
+121
+00:05:31,647 --> 00:05:35,087
+And the last one can see the
+vendor list, but can't change it.
+
+122
+00:05:35,087 --> 00:05:38,067
+When you read these, watch
+for the word viewing.
+
+123
+00:05:38,067 --> 00:05:41,307
+Looking at something is a lot
+less dangerous than changing it.
+
+124
+00:05:42,283 --> 00:05:45,470
+So when a number's wrong in one of
+these systems, ask where it came in,
+
+125
+00:05:45,470 --> 00:05:47,463
+and then follow it all the way down.
+
+126
+00:05:47,623 --> 00:05:49,949
+The full chapter is free on cpabear.com,
+
+127
+00:05:49,949 --> 00:05:52,903
+along with practice
+questions on all of this.
+
+128
+00:05:53,003 --> 00:05:55,903
+In the next video, the order
+doesn't come from a clerk at all.
+
+129
+00:05:55,903 --> 00:05:57,886
+It comes straight from
+the customer's computer,
+
+130
+00:05:57,886 --> 00:06:00,623
+and we'll see what has to be
+checked when there's no paper.
+
+131
+00:06:00,623 --> 00:06:01,483
+See you there.

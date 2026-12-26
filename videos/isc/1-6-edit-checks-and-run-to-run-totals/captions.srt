@@ -1,0 +1,660 @@
+1
+00:00:00,646 --> 00:00:02,850
+Every day, Public Health
+England reported how
+
+2
+00:00:02,850 --> 00:00:05,006
+many new cases of COVID there were.
+
+3
+00:00:05,006 --> 00:00:09,046
+And in October 2020, it found
+that some had been left out.
+
+4
+00:00:09,446 --> 00:00:11,162
+The test results came in as files,
+
+5
+00:00:11,162 --> 00:00:13,416
+and an automatic process
+loaded them into the
+
+6
+00:00:13,416 --> 00:00:15,286
+systems that did the counting.
+
+7
+00:00:15,586 --> 00:00:19,066
+That process would only take
+a file up to a certain size.
+
+8
+00:00:19,426 --> 00:00:22,966
+And some of the files with positive
+results were bigger than that.
+
+9
+00:00:22,966 --> 00:00:28,746
+So 15,841 cases, from about a
+week, weren't in the daily totals.
+
+10
+00:00:28,926 --> 00:00:32,046
+The people who'd been tested
+still got their own results.
+
+11
+00:00:32,286 --> 00:00:36,366
+The trouble was in one step,
+between the files and the count.
+
+12
+00:00:36,606 --> 00:00:39,346
+So a record can let you down in two ways.
+
+13
+00:00:39,346 --> 00:00:42,328
+It can be wrong when it goes
+in, or it can be right,
+
+14
+00:00:42,328 --> 00:00:43,906
+and get lost on the way.
+
+15
+00:00:44,126 --> 00:00:46,146
+In this video, we'll catch both.
+
+16
+00:00:46,446 --> 00:00:48,504
+First, six bad entries on one screen,
+
+17
+00:00:48,504 --> 00:00:52,586
+and then one time card that goes
+missing in the middle of a payroll.
+
+18
+00:00:53,376 --> 00:00:55,016
+AUD showed you how to add up a batch,
+
+19
+00:00:55,016 --> 00:00:57,936
+and it went quickly through a
+few checks on a single box.
+
+20
+00:00:57,936 --> 00:01:01,276
+Here, we'll take one record,
+while somebody's still typing it.
+
+21
+00:01:01,276 --> 00:01:03,776
+The checks that run on it
+are called edit checks.
+
+22
+00:01:03,776 --> 00:01:05,696
+Every box on this order has a problem.
+
+23
+00:01:05,696 --> 00:01:06,816
+See what you can find.
+
+24
+00:01:09,674 --> 00:01:11,114
+Start with the customer number.
+
+25
+00:01:11,114 --> 00:01:14,494
+Its last digit is worked out from
+the other four, with a formula.
+
+26
+00:01:14,494 --> 00:01:17,994
+Somebody swapped two of them,
+so the last one doesn't fit.
+
+27
+00:01:17,994 --> 00:01:19,274
+That's a check digit.
+
+28
+00:01:19,514 --> 00:01:20,594
+Then the state.
+
+29
+00:01:20,594 --> 00:01:22,554
+There's no state called ZX.
+
+30
+00:01:22,774 --> 00:01:25,934
+A validity check compares it
+with a list, and it isn't there.
+
+31
+00:01:26,134 --> 00:01:30,614
+The quantity is 5,000, and the most
+that anybody can enter is 500.
+
+32
+00:01:30,754 --> 00:01:34,254
+That's a limit check, and some
+people call it a range check.
+
+33
+00:01:34,254 --> 00:01:35,734
+The delivery date's empty.
+
+34
+00:01:35,734 --> 00:01:38,874
+A completeness check won't save
+the order until it's filled in.
+
+35
+00:01:39,014 --> 00:01:41,834
+This customer already sent us
+an order with that number.
+
+36
+00:01:41,834 --> 00:01:44,594
+So a duplicate check turns
+the second one away.
+
+37
+00:01:44,594 --> 00:01:47,134
+And the freight is $4,800.
+
+38
+00:01:47,134 --> 00:01:50,494
+The system allows that much,
+because some orders are huge.
+
+39
+00:01:50,494 --> 00:01:54,054
+But this customer's orders
+usually ship for about $60.
+
+40
+00:01:54,154 --> 00:01:57,894
+A reasonableness check asks whether
+it makes sense for this customer.
+
+41
+00:01:57,894 --> 00:02:01,622
+A program can run a limit check or
+a reasonableness check again later,
+
+42
+00:02:01,622 --> 00:02:05,854
+so you'll also see both of them listed
+with the controls over processing.
+
+43
+00:02:06,696 --> 00:02:08,401
+The first two are easy to mix up,
+
+44
+00:02:08,401 --> 00:02:10,856
+so let's go back to that customer number.
+
+45
+00:02:11,016 --> 00:02:14,736
+Say that Bear's numbers had only
+four digits, and no check digit.
+
+46
+00:02:14,896 --> 00:02:19,916
+The customer is 4123, and
+the clerk types 4213.
+
+47
+00:02:19,916 --> 00:02:21,076
+Is that on the list?
+
+48
+00:02:21,316 --> 00:02:22,136
+It is.
+
+49
+00:02:22,136 --> 00:02:23,276
+It's somebody else.
+
+50
+00:02:23,276 --> 00:02:25,283
+So the validity check says it's fine,
+
+51
+00:02:25,283 --> 00:02:27,636
+and the wrong company gets the order.
+
+52
+00:02:27,816 --> 00:02:30,896
+Now say that every number gets
+a check digit on the end.
+
+53
+00:02:30,896 --> 00:02:34,900
+The clerk makes the same swap,
+but 4213 should end in 5,
+
+54
+00:02:34,900 --> 00:02:36,996
+and this one ends in 6.
+
+55
+00:02:36,996 --> 00:02:38,136
+So it stops.
+
+56
+00:02:38,376 --> 00:02:41,596
+A swap like that almost
+never gets past the formula.
+
+57
+00:02:41,716 --> 00:02:44,816
+But what if the clerk picks
+the wrong customer altogether?
+
+58
+00:02:44,816 --> 00:02:47,656
+It's a real number, and
+the last digit fits.
+
+59
+00:02:47,656 --> 00:02:49,316
+Every check says yes.
+
+60
+00:02:49,316 --> 00:02:51,916
+So these checks only
+stop what they can see.
+
+61
+00:02:51,916 --> 00:02:54,298
+And there's one thing that
+none of them can see,
+
+62
+00:02:54,298 --> 00:02:56,496
+and that's a record that isn't there.
+
+63
+00:02:57,391 --> 00:03:00,151
+Bear Co. does its payroll in three runs.
+
+64
+00:03:00,151 --> 00:03:02,011
+First, the time cards go in.
+
+65
+00:03:02,131 --> 00:03:03,791
+Then the system works out the pay.
+
+66
+00:03:03,791 --> 00:03:05,571
+And then it posts to the ledger.
+
+67
+00:03:05,771 --> 00:03:11,091
+The first run finishes with
+310 cards, and 12,480 hours.
+
+68
+00:03:11,191 --> 00:03:13,711
+It writes those two numbers
+down, and hands them on.
+
+69
+00:03:13,971 --> 00:03:17,151
+The second run counts what it
+got before it does anything.
+
+70
+00:03:17,151 --> 00:03:21,711
+It's got 309 cards, and 12,440 hours.
+
+71
+00:03:21,711 --> 00:03:22,691
+What's missing?
+
+72
+00:03:24,498 --> 00:03:26,678
+One card, with 40 hours on it.
+
+73
+00:03:26,678 --> 00:03:28,678
+Somebody was about to not get paid.
+
+74
+00:03:28,678 --> 00:03:32,158
+So payroll stops there, and nothing
+gets posted until they find it.
+
+75
+00:03:32,158 --> 00:03:33,598
+That's a run-to-run total.
+
+76
+00:03:33,598 --> 00:03:37,178
+The batch total that you learned in
+AUD checks what went in at the start.
+
+77
+00:03:37,178 --> 00:03:38,992
+This one's carried all the way through,
+
+78
+00:03:38,992 --> 00:03:42,678
+so it notices a loss in the middle,
+and it tells you which step lost it.
+
+79
+00:03:42,678 --> 00:03:46,778
+Without it, the second run would've
+worked perfectly, on 309 cards.
+
+80
+00:03:47,644 --> 00:03:50,029
+There's another way to find
+something that isn't there,
+
+81
+00:03:50,029 --> 00:03:51,664
+if your records are numbered.
+
+82
+00:03:51,884 --> 00:03:56,784
+Bear's paychecks run from 5041 to 5351.
+
+83
+00:03:57,064 --> 00:04:00,984
+A sequence check goes down the numbers,
+and looks for gaps and repeats.
+
+84
+00:04:01,244 --> 00:04:03,604
+5107 is missing.
+
+85
+00:04:03,604 --> 00:04:05,144
+And nothing's there twice.
+
+86
+00:04:05,144 --> 00:04:06,244
+So what happened to it?
+
+87
+00:04:06,484 --> 00:04:07,744
+It might have been voided.
+
+88
+00:04:07,744 --> 00:04:09,044
+It might be lost.
+
+89
+00:04:09,044 --> 00:04:10,524
+Or somebody might have it.
+
+90
+00:04:10,664 --> 00:04:12,364
+The report can't tell you that.
+
+91
+00:04:12,364 --> 00:04:14,284
+It can only tell you to go and look.
+
+92
+00:04:14,584 --> 00:04:16,224
+It works for other papers too.
+
+93
+00:04:16,384 --> 00:04:18,241
+If there's a gap in the
+shipping documents,
+
+94
+00:04:18,241 --> 00:04:21,004
+you might've sent something
+out and never billed for it.
+
+95
+00:04:21,224 --> 00:04:24,588
+But if the report comes out every
+week, and nobody follows it up,
+
+96
+00:04:24,588 --> 00:04:26,364
+it isn't much of a control.
+
+97
+00:04:27,250 --> 00:04:29,710
+Now they've found the card,
+and payroll's finished.
+
+98
+00:04:29,710 --> 00:04:32,650
+There are still three things
+to ask about what comes out.
+
+99
+00:04:32,770 --> 00:04:34,310
+First, is it all there?
+
+100
+00:04:34,310 --> 00:04:37,270
+The payroll register should agree
+with the run that it came from.
+
+101
+00:04:37,410 --> 00:04:39,170
+Second, does it look right?
+
+102
+00:04:39,390 --> 00:04:43,258
+If somebody's rate was typed as
+$350 an hour instead of $35,
+
+103
+00:04:43,258 --> 00:04:45,160
+every total will still agree,
+
+104
+00:04:45,160 --> 00:04:48,670
+because it's the same
+mistake all the way through.
+
+105
+00:04:48,670 --> 00:04:50,330
+It takes a person to notice that.
+
+106
+00:04:50,490 --> 00:04:52,210
+And third, who can see it?
+
+107
+00:04:52,330 --> 00:04:55,795
+A payroll report that sits on a
+shared printer tells everybody what
+
+108
+00:04:55,795 --> 00:04:56,970
+everybody makes.
+
+109
+00:04:56,970 --> 00:05:00,572
+So it goes to a short list of people,
+there's a record of who opened it,
+
+110
+00:05:00,572 --> 00:05:04,130
+and once it's been kept as long
+as it has to be, it's destroyed.
+
+111
+00:05:05,047 --> 00:05:06,827
+So there are three places to look.
+
+112
+00:05:06,827 --> 00:05:09,827
+Going in, you check each
+record, one box at a time.
+
+113
+00:05:09,827 --> 00:05:11,387
+Those are input controls.
+
+114
+00:05:11,387 --> 00:05:14,347
+On the way through, you carry
+the totals from run to run,
+
+115
+00:05:14,347 --> 00:05:16,167
+and you look for gaps in the numbers.
+
+116
+00:05:16,167 --> 00:05:17,887
+Those are processing controls.
+
+117
+00:05:17,887 --> 00:05:21,467
+Coming out, you compare it with where
+it came from, and somebody reads it.
+
+118
+00:05:21,467 --> 00:05:23,947
+And after that, only the
+right people see it.
+
+119
+00:05:23,947 --> 00:05:25,687
+Those are output controls.
+
+120
+00:05:26,542 --> 00:05:27,942
+Here's one from the chapter.
+
+121
+00:05:27,942 --> 00:05:30,799
+Kingfisher Industries runs
+payroll for other companies,
+
+122
+00:05:30,799 --> 00:05:33,322
+and it's about to send a file to the bank.
+
+123
+00:05:33,322 --> 00:05:37,542
+The question asks how to be sure that
+the file is complete and accurate.
+
+124
+00:05:37,722 --> 00:05:39,122
+Hold on to those two words.
+
+125
+00:05:39,122 --> 00:05:41,262
+Stop the video here, and work it out.
+
+126
+00:05:50,110 --> 00:05:52,017
+Complete means that nothing's missing,
+
+127
+00:05:52,017 --> 00:05:54,530
+and accurate means that nothing's changed.
+
+128
+00:05:54,530 --> 00:05:56,170
+So what would show you both?
+
+129
+00:05:56,170 --> 00:05:58,770
+You'd put the file next
+to the payroll register.
+
+130
+00:05:58,770 --> 00:06:01,950
+If the number of payments is the
+same, nobody's been left out.
+
+131
+00:06:02,070 --> 00:06:04,730
+If the total's the same,
+the money agrees too.
+
+132
+00:06:04,730 --> 00:06:05,830
+So that's the one.
+
+133
+00:06:05,930 --> 00:06:08,550
+Agree the count and the
+total to the register.
+
+134
+00:06:08,750 --> 00:06:12,590
+Encrypting it keeps it private, but
+you can encrypt a file that's wrong.
+
+135
+00:06:12,590 --> 00:06:15,070
+The distribution list
+is about who gets it.
+
+136
+00:06:15,070 --> 00:06:18,190
+And keeping a copy helps you
+later, after it's gone out.
+
+137
+00:06:18,330 --> 00:06:19,650
+Those are all worth doing.
+
+138
+00:06:19,650 --> 00:06:21,470
+They just don't answer this question.
+
+139
+00:06:21,470 --> 00:06:23,237
+When you see complete and accurate,
+
+140
+00:06:23,237 --> 00:06:26,090
+look for the choice where
+two things get compared.
+
+141
+00:06:26,985 --> 00:06:30,525
+So check each record on its way in,
+and count them on the way through.
+
+142
+00:06:30,525 --> 00:06:32,834
+The full chapter is free on cpabear.com,
+
+143
+00:06:32,834 --> 00:06:36,765
+along with practice questions
+and a simulation on all of this.
+
+144
+00:06:36,765 --> 00:06:39,645
+In the next video, it isn't
+one record that's missing.
+
+145
+00:06:39,645 --> 00:06:43,204
+The whole system's down, and we'll
+work out how long a company can wait,
+
+146
+00:06:43,204 --> 00:06:45,105
+and how much data it can stand to lose.
+
+147
+00:06:45,105 --> 00:06:46,305
+See you there.
