@@ -30,10 +30,8 @@ svg h=556
 <g style="font-size:44px">
 <icon name="user-round" x="200" y="180" size="96" /><text x="200" y="336" text-anchor="middle" font-weight="500">Jack, the lender</text>
 <g data-at="n"><icon name="user-round" x="1480" y="180" size="96" /><text x="1480" y="336" text-anchor="middle" font-weight="500">Nell, his daughter</text></g>
-<path data-at="g" d="M290 180C560 60 1120 60 1380 174" stroke="var(--green)" stroke-width="5" stroke-dasharray="18 14" fill="none" />
-<path data-at="g" d="M1374 146L1388 178L1354 186" stroke="var(--green)" stroke-width="5" fill="none" />
-<path data-at="i" d="M1388 380C1120 494 560 494 300 384" stroke="var(--green)" stroke-width="5" stroke-dasharray="18 14" fill="none" />
-<path data-at="i" d="M306 412L292 380L326 372" stroke="var(--green)" stroke-width="5" fill="none" />
+<road curve="290 180 560 60 1120 60 1390 180" data-at="g" /><road curve="290 180 560 60 1120 60 1390 180" class="green" data-at="g" />
+<road curve="1390 380 1120 500 560 500 290 380" data-at="i" /><road curve="1390 380 1120 500 560 500 290 380" class="green" data-at="i" />
 <g data-at="g"><text x="840" y="44" text-anchor="middle">As if he gave her $9,600</text></g>
 <g data-at="i"><text x="840" y="544" text-anchor="middle">As if she paid it back, as interest</text></g>
 <g data-at="l"><text x="840" y="244" text-anchor="middle">A $240,000 loan with no interest</text></g>

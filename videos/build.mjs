@@ -668,7 +668,7 @@ const BLOCKS = {
       const d = bend ? along(bend) : Array.from({ length: n + 1 }, (_, k) => from + step * k).filter((x) => stands.every((s) => Math.abs(x - s) >= 104))
         .map((x) => `M${+(x - way * 3.8).toFixed(1)} ${y - 7}L${+(x + way * 3.8).toFixed(1)} ${y}L${+(x - way * 3.8).toFixed(1)} ${y + 7}`).join("");
       const id = `${scene.id}-road-${++roads}`, wide = 420, when = (later) => `data-at="${cue[1]}+${+(Number(cue[2] ?? 0) + later).toFixed(2)}"`.replace("+-", "-");
-      const row = (color) => `<path d="${d}" fill="none" stroke="var(--${color})" stroke-width="2.5" />`, [top, tall] = bend ? [Math.min(y, bend[7]) - 12, Math.abs(bend[7] - y) + 24] : [y - 12, 24];
+      const row = (color) => `<path d="${d}" fill="none" stroke="var(--${color})" stroke-width="2.5" />`, ys = bend ? [1, 3, 5, 7].map((i) => bend[i]) : [y], top = Math.min(...ys) - 12, tall = Math.max(...ys) + 12 - top; // a curve may bow past its ends
       const room = `maskUnits="userSpaceOnUse" x="${Math.min(from, to) - 12}" y="${top}" width="${Math.abs(to - from) + 24}" height="${tall}"`;
       const start = way > 0 ? from - wide : from; // the wave starts just before the road and leaves at its end
       return (green
