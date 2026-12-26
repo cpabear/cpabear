@@ -10,21 +10,21 @@ In the current design, 503 videos are rendered: 152 with the voice and 351 silen
 | AUD | 98 | 64 | 34 | 3 | 52,000 |
 | REG | 100 | 5 | 95 | None | 146,000 |
 | BAR | 94 | 5 | 89 | None | 139,000 |
-| ISC | 78 | 19 | 59 | 3, with Rob | None |
+| ISC | 78 | 78 | None | None | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **561** | **210** | **351** | **63** | **466,000** |
+| **All** | **561** | **269** | **292** | **60** | **466,000** |
 
 The credits are estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
 ## ISC has another voice: Voxtral's Rob
 
-All 78 ISC videos are to have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob, so the section has one narrator. That includes the five that had the ElevenLabs voice. The other sections keep Lauren unless this list says otherwise.
+All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob, so the section has one narrator. That includes the five that once had the ElevenLabs voice. The other sections keep Lauren unless this list says otherwise.
 
-- **Done.** Rob's voice is in 0.1 to 3.1, 3.3, 3.4, and 11.8. Lauren's is still in 5.2, 9.3, and 9.4, and the other 59 are silent.
+- **Done.** All 78 are recorded, so nothing is left to pay for. 16 are checked and rendered with Rob's voice: 0.1 to 3.1, 3.3, 3.4, and 11.8. For the others, bring the recordings back as the [README](README.md#keep-the-recordings) says, then check and render them.
 - **How.** `narrate.py` picks the voice by the section (`voice_of`). Rob's settings, spellings, and sounds are `ROB_SETTINGS`, `ROB_SPOKEN`, and `ROB_SOUNDS` there, apart from Lauren's. Mistral sends no times with the voice, so [`align.py`](align.py) finds each word in the audio. On ElevenLabs recordings, half the words came within 0.04 seconds of the times it gave, and 19 in 20 within about 0.3.
-- **Cost.** $13 per million characters in December 2026. The section is 1,061 passages and about 521,400 characters, so $6.78, or about $8.50 with a quarter more for retakes. `narrate.py` counts what it sends (in `~/.cache/cpabear-videos/voxtral-characters.txt`) and stops at `ASK_AT`, a little under $12: ask the project's owner before raising it.
+- **Cost.** $13 per million characters in December 2026. The section is 1,061 passages and about 521,400 characters, and it cost $7.00 with the tests and retakes. `narrate.py` counts what it sends (in `~/.cache/cpabear-videos/voxtral-characters.txt`) and stops at `ASK_AT`, a little under $12: ask the project's owner before raising it.
 - **Pace.** Rob is quicker than Lauren: 11.8 went from 8.7 to 7.4 minutes with the same words. Look at every screen again once a video is voiced.
-- **The model is a public preview,** so it can change without notice: voice the section over a day or two, not weeks.
+- **The model is a public preview,** so it can change without notice. The section was voiced in one afternoon (December 26, 2026), so listen to a passage recorded later beside the ones around it.
 - **Disclosure.** Mistral's terms say its speech may not be passed off as a person's, so say wherever the videos are published that the voice is generated.
 
 ## Voice again: 60 videos, about 13,000 credits
@@ -45,7 +45,7 @@ for n in 0-1 1-2 1-3 1-4 1-5 2-1 2-4 2-5 2-7 2-8 2-10 2-12 3-3 3-5 3-6 4-1 4-3 4
 for n in 0-1 5-2 7-2; do .venv/bin/python videos/narrate.py videos/aud/$n-*/ || break; done
 ```
 
-## Never voiced: 351 videos, about 452,000 credits for the 292 outside ISC
+## Never voiced: 292 videos, about 452,000 credits
 
 A video that has been voiced has a `captions.srt` beside its `script.md`, and one that never was does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
 
@@ -105,23 +105,6 @@ Check a fact in five of these before you voice them: 2.8 (what it says about the
 | 12. Public companies and benefit plans | 4 of 4 | 12.1, 12.2, 12.3, 12.4 | 6,200 |
 | 13. A government's statements | 7 of 8 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.8 | 10,700 |
 | 14. A government's transactions | 8 of 8 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8 | 12,000 |
-
-### ISC: 62 videos left for Rob, about 415,000 characters
-
-No ElevenLabs credits: see [Voxtral's Rob](#isc-has-another-voice-voxtrals-rob), above. Three of these have Lauren's voice now (5.2, 9.3, 9.4).
-
-| Unit | To voice | Videos | Characters |
-|---|---:|---|---:|
-| 3. Change management | 2 of 5 | 3.2, 3.5 | 12,900 |
-| 4. Data and databases | 4 of 4 | 4.1, 4.2, 4.3, 4.4 | 26,900 |
-| 5. SQL and combined data | 5 of 5 | 5.1, 5.2, 5.3, 5.4, 5.5 | 35,400 |
-| 6. Business processes | 4 of 4 | 6.1, 6.2, 6.3, 6.4 | 28,700 |
-| 7. Laws and frameworks | 6 of 6 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6 | 42,400 |
-| 8. Threats and attacks | 5 of 5 | 8.1, 8.2, 8.3, 8.4, 8.5 | 34,500 |
-| 9. Defenses, and how to test them | 10 of 10 | 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8, 9.9, 9.10 | 64,500 |
-| 10. Confidentiality, privacy, and incident response | 9 of 9 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9 | 59,000 |
-| 11. Planning a SOC engagement | 8 of 9 | 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.9 | 50,200 |
-| 12. Testing and reporting in a SOC engagement | 9 of 9 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9 | 60,300 |
 
 ### TCP: 74 videos, about 116,000 credits
 
