@@ -2,7 +2,7 @@
 
 As of December 26, 2026. All 561 scripts are written and checked, and what is left is the voice.
 
-In the current design, 503 videos are rendered: 194 with the voice and 309 silent, with captions. The other 58 (the first 56 FAR videos under "Voice again", and AUD 5.2 and 7.2) are not, since the recordings they have say the old words.
+In the current design, 503 videos are rendered: 211 with the voice and 292 silent, with captions. The other 58 (the first 56 FAR videos under "Voice again", and AUD 5.2 and 7.2) are not, since the recordings they have say the old words.
 
 | Section | Scripts | Voiced | Never voiced | Voice again | Credits, about |
 |---|---:|---:|---:|---:|---:|
@@ -20,9 +20,9 @@ The credits are estimates, at what was charged in December 2026: about 0.22 a ch
 
 All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob, so the section has one narrator. That includes the five that once had the ElevenLabs voice. The other sections keep Lauren unless this list says otherwise.
 
-- **Done.** All 78 are recorded, so nothing is left to pay for. 61 are checked and rendered with Rob's voice: 0.1 to 10.8, 11.1, and 11.8. For the others, bring the recordings back as the [README](README.md#keep-the-recordings) says, then check and render them.
+- **Done.** All 78 are recorded, checked, and rendered.
 - **How.** `narrate.py` picks the voice by the section (`voice_of`). Rob's settings, spellings, and sounds are `ROB_SETTINGS`, `ROB_SPOKEN`, and `ROB_SOUNDS` there, apart from Lauren's. Mistral sends no times with the voice, so [`align.py`](align.py) finds each word in the audio. On ElevenLabs recordings, half the words came within 0.04 seconds of the times it gave, and 19 in 20 within about 0.3.
-- **Cost.** $13 per million characters in December 2026. The section is 1,061 passages and about 521,400 characters, and it cost $7.00 with the tests and retakes. `narrate.py` counts what it sends (in `~/.cache/cpabear-videos/voxtral-characters.txt`) and stops at `ASK_AT`, a little under $12: ask the project's owner before raising it.
+- **Cost.** $13 per million characters in December 2026. The section is 1,061 passages and about 521,400 characters, and it cost $7.05 with the tests and retakes. `narrate.py` counts what it sends (in `~/.cache/cpabear-videos/voxtral-characters.txt`) and stops at `ASK_AT`, a little under $12: ask the project's owner before raising it.
 - **Pace.** Rob is quicker than Lauren: 11.8 went from 8.7 to 7.4 minutes with the same words. Look at every screen again once a video is voiced.
 - **The model is a public preview,** so it can change without notice. The section was voiced in one afternoon (December 26, 2026), so listen to a passage recorded later beside the ones around it.
 - **Disclosure.** Mistral's terms say its speech may not be passed off as a person's, so say wherever the videos are published that the voice is generated.
@@ -136,6 +136,6 @@ Read the opening of 8.4 once before you voice it. It tells the story of *Bob Jon
    for d in $(ls -dv videos/aud/*/); do [ -f "$d/captions.srt" ] || .venv/bin/python videos/narrate.py "$d" || break; done
    ```
 
-4. Listen to each one all the way through. Words to listen for: respondeat superior (REG 3.2), PTIN and Circular 230 (REG 1.1 to 1.3), MAD (BAR 4.4), JEDI (BAR 10.1), EDI (ISC 1.5), COVID (ISC 1.6), the queries' letters (ISC 5.5), and APT and STRIDE (ISC 8.5).
+4. Listen to each one all the way through. Words to listen for: respondeat superior (REG 3.2), PTIN and Circular 230 (REG 1.1 to 1.3), MAD (BAR 4.4), and JEDI (BAR 10.1).
 5. Render it again, since the voice changes its timing, and use that in place of the silent video.
 6. Commit its `captions.srt`, and take its number out of the lists above.
