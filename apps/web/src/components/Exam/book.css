@@ -159,26 +159,33 @@
   font-weight: 400;
 }
 
+/* The reminder, a small ribbon close to the number. Under the mouse it darkens
+   and slides down a little, as if pulled, with no fill behind it. */
 .exam.exam--book .exam-mark {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
+  width: 24px;
   height: 30px;
-  border-radius: 50%;
+  margin-left: -7px;
+  border-radius: 6px;
   color: var(--book-quiet);
+  transition: color 120ms;
 }
 
 .exam--book .exam-mark svg {
-  width: 18px;
-  height: 18px;
-  stroke-width: 1.75;
+  transition: transform 150ms ease-out;
 }
 
 @media (hover: hover) {
   .exam.exam--book .exam-mark:hover {
-    background: var(--book-fill);
     color: var(--book-ink);
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .exam--book .exam-mark:hover svg {
+    transform: translateY(1.5px);
   }
 }
 
@@ -198,20 +205,26 @@
   margin: 0 -10px 0 auto;
   padding: 0 10px;
   border-radius: 6px;
-  color: var(--exam-book-link);
+  color: #374151;
   font-size: 14px;
   font-weight: 500;
   white-space: nowrap;
 }
 
-.exam--book .exam-ask img {
-  width: 19px;
+.exam--book .exam-ask :is(img, svg) {
+  width: 15px;
   height: auto;
+}
+
+/* The x has room of its own around it. */
+.exam--book .exam-ask svg {
+  margin-right: -2px;
 }
 
 @media (hover: hover) {
   .exam.exam--book .exam-ask:hover {
     background: var(--book-fill);
+    color: #111827;
   }
 }
 
@@ -1096,11 +1109,6 @@
     position: absolute;
     inset: -6px -2px;
     content: "";
-  }
-
-  .exam.exam--book .exam-mark {
-    width: 40px;
-    height: 40px;
   }
 
   .exam.exam--book :is(.exam-ask, .exam-step) {
