@@ -1,0 +1,659 @@
+1
+00:00:00,629 --> 00:00:03,849
+Illini Entertainment keeps its
+books in Polar's software.
+
+2
+00:00:03,849 --> 00:00:05,589
+Its bookkeeper quit in March.
+
+3
+00:00:05,589 --> 00:00:08,409
+And in May, somebody signs
+in to Illini's books.
+
+4
+00:00:08,409 --> 00:00:09,309
+It's the bookkeeper.
+
+5
+00:00:09,309 --> 00:00:10,329
+The password's right.
+
+6
+00:00:10,329 --> 00:00:12,249
+The code from their phone is right, too.
+
+7
+00:00:12,249 --> 00:00:14,121
+And they change the bank
+account that one of
+
+8
+00:00:14,121 --> 00:00:15,769
+Illini's vendors gets paid at.
+
+9
+00:00:15,929 --> 00:00:18,684
+Now, Polar has a SOC 2
+report with a clean opinion,
+
+10
+00:00:18,684 --> 00:00:22,369
+and the way that people read it,
+only the right people get in.
+
+11
+00:00:22,489 --> 00:00:24,689
+So did Polar's controls fail?
+
+12
+00:00:24,689 --> 00:00:26,449
+Did the auditors miss something?
+
+13
+00:00:26,449 --> 00:00:30,524
+In this video, we'll build the wall
+round those books one row at a time,
+
+14
+00:00:30,524 --> 00:00:33,549
+and see which bricks were
+never Polar's to lay.
+
+15
+00:00:34,328 --> 00:00:36,091
+Here's the promise, up at the top:
+
+16
+00:00:36,091 --> 00:00:38,628
+only the right people can open your books.
+
+17
+00:00:38,628 --> 00:00:40,428
+The wall has to reach that line.
+
+18
+00:00:40,588 --> 00:00:44,188
+The bottom rows belong to Kingfisher,
+which runs the data centers.
+
+19
+00:00:44,188 --> 00:00:46,328
+It keeps strangers away from the servers.
+
+20
+00:00:46,448 --> 00:00:48,128
+The middle rows are Polar's.
+
+21
+00:00:48,128 --> 00:00:51,048
+The software checks every
+password, and every code.
+
+22
+00:00:51,048 --> 00:00:52,988
+And the top rows are Illini's.
+
+23
+00:00:52,988 --> 00:00:54,728
+It decides who gets a login,
+
+24
+00:00:54,728 --> 00:00:57,448
+and it takes the login
+away when somebody leaves.
+
+25
+00:00:57,448 --> 00:00:59,068
+You've seen this split before.
+
+26
+00:00:59,068 --> 00:01:02,988
+In 1.2, we drew it between a
+cloud company and its customer.
+
+27
+00:01:02,988 --> 00:01:06,568
+Here, it's written into a report,
+and you're the one examining it.
+
+28
+00:01:07,558 --> 00:01:09,138
+So look at that night in May.
+
+29
+00:01:09,138 --> 00:01:10,438
+Was the password right?
+
+30
+00:01:10,438 --> 00:01:11,018
+Yes.
+
+31
+00:01:11,018 --> 00:01:12,118
+Was the code right?
+
+32
+00:01:12,118 --> 00:01:12,838
+Yes.
+
+33
+00:01:12,838 --> 00:01:14,118
+Polar's rows held.
+
+34
+00:01:14,278 --> 00:01:16,698
+But there's one thing
+that Polar can't check.
+
+35
+00:01:16,698 --> 00:01:18,798
+Does this person still work at Illini?
+
+36
+00:01:19,218 --> 00:01:21,263
+Polar has 1,850 customers,
+
+37
+00:01:21,263 --> 00:01:25,358
+and it has no way to know
+who quit at which one.
+
+38
+00:01:25,358 --> 00:01:28,758
+Only Illini knows, and Illini
+never took the login away.
+
+39
+00:01:29,218 --> 00:01:32,558
+So the wall's too short, and
+it's too short at Illini.
+
+40
+00:01:32,558 --> 00:01:34,878
+It doesn't touch any
+other customer's wall.
+
+41
+00:01:34,878 --> 00:01:36,638
+The gap is Illini's.
+
+42
+00:01:36,638 --> 00:01:40,278
+It isn't Polar's, and Polar's
+report doesn't cover it.
+
+43
+00:01:40,278 --> 00:01:43,458
+If you were Illini's own auditor,
+you'd go and test for it there,
+
+44
+00:01:43,458 --> 00:01:44,918
+the way we did in AUD.
+
+45
+00:01:45,798 --> 00:01:48,058
+The exam has a name for each set.
+
+46
+00:01:48,058 --> 00:01:50,218
+The middle rows are Polar's own controls.
+
+47
+00:01:50,218 --> 00:01:51,278
+You test those.
+
+48
+00:01:51,378 --> 00:01:53,525
+The bottom rows are the
+ones from last time,
+
+49
+00:01:53,525 --> 00:01:56,398
+the complementary subservice
+organization controls.
+
+50
+00:01:56,398 --> 00:01:59,758
+Kingfisher's carved out, so they're
+listed, and you don't test them.
+
+51
+00:01:59,958 --> 00:02:03,478
+And the top rows are complementary
+user entity controls.
+
+52
+00:02:03,478 --> 00:02:05,458
+The user entity is the customer.
+
+53
+00:02:05,578 --> 00:02:07,619
+Polar's management
+designed its system on the
+
+54
+00:02:07,619 --> 00:02:09,838
+assumption that customers would do these.
+
+55
+00:02:09,938 --> 00:02:12,678
+So management works out what
+they are, and lists them.
+
+56
+00:02:12,678 --> 00:02:14,038
+You don't test them.
+
+57
+00:02:14,038 --> 00:02:16,408
+They happen at 1,850 other companies,
+
+58
+00:02:16,408 --> 00:02:19,178
+and you weren't hired by any of those.
+
+59
+00:02:20,044 --> 00:02:22,044
+So does that mean that you just skip them?
+
+60
+00:02:22,044 --> 00:02:22,524
+No.
+
+61
+00:02:22,524 --> 00:02:25,904
+You don't test the controls, but
+you do look hard at the list.
+
+62
+00:02:26,004 --> 00:02:28,044
+Say that Polar starts a new control.
+
+63
+00:02:28,164 --> 00:02:30,197
+Every month, each customer
+gets a list of the
+
+64
+00:02:30,197 --> 00:02:31,964
+people who can open its books.
+
+65
+00:02:31,964 --> 00:02:33,024
+That sounds good.
+
+66
+00:02:33,024 --> 00:02:34,404
+But what does it assume?
+
+67
+00:02:34,404 --> 00:02:36,444
+That somebody at the customer reads it.
+
+68
+00:02:36,444 --> 00:02:38,744
+If nobody does, it's only an email.
+
+69
+00:02:38,744 --> 00:02:41,764
+So is that on the list of
+things customers have to do?
+
+70
+00:02:41,924 --> 00:02:45,944
+If it isn't, the list isn't complete,
+and you ask management to add it.
+
+71
+00:02:46,044 --> 00:02:49,121
+That's your part here: is the
+list complete, is it accurate,
+
+72
+00:02:49,121 --> 00:02:50,744
+and does it belong there?
+
+73
+00:02:51,600 --> 00:02:54,880
+If you open Polar's report,
+you'll find them in three places.
+
+74
+00:02:54,880 --> 00:02:56,860
+Management lists them in the description.
+
+75
+00:02:56,860 --> 00:02:59,580
+Your own report says that
+you didn't evaluate them.
+
+76
+00:02:59,740 --> 00:03:01,940
+And then there's the opinion itself.
+
+77
+00:03:01,940 --> 00:03:05,620
+The controls operated effectively,
+if customers applied theirs.
+
+78
+00:03:05,780 --> 00:03:07,700
+That "if" does a lot of work.
+
+79
+00:03:07,820 --> 00:03:10,040
+Does it make this a qualified opinion?
+
+80
+00:03:10,040 --> 00:03:10,640
+No.
+
+81
+00:03:10,740 --> 00:03:13,400
+Nearly every SOC report
+has controls like these,
+
+82
+00:03:13,400 --> 00:03:15,680
+and a list of them isn't a problem.
+
+83
+00:03:15,680 --> 00:03:17,380
+It's a message to the reader.
+
+84
+00:03:17,520 --> 00:03:20,530
+Somebody at Illini should have
+read that page, and asked,
+
+85
+00:03:20,530 --> 00:03:22,020
+"Who does this here?"
+
+86
+00:03:22,797 --> 00:03:25,157
+Now, don't put everything on that list.
+
+87
+00:03:25,157 --> 00:03:27,057
+Customers have to do lots of things.
+
+88
+00:03:27,057 --> 00:03:27,937
+They pay the bill.
+
+89
+00:03:27,937 --> 00:03:31,037
+That's in the contract, and it
+has nothing to do with controls.
+
+90
+00:03:31,037 --> 00:03:32,617
+They type in the right numbers.
+
+91
+00:03:32,617 --> 00:03:33,752
+That's a responsibility,
+
+92
+00:03:33,752 --> 00:03:37,137
+and they're usually told about it
+in the contract or the manual.
+
+93
+00:03:37,137 --> 00:03:39,377
+But Polar's controls don't lean on it.
+
+94
+00:03:39,377 --> 00:03:41,237
+They remove people who leave.
+
+95
+00:03:41,237 --> 00:03:44,774
+That one's different, because Polar's
+sign-in only keeps out the wrong
+
+96
+00:03:44,774 --> 00:03:47,217
+people if somebody tells it who they are.
+
+97
+00:03:47,217 --> 00:03:49,977
+So ask whether the wall
+falls short without it.
+
+98
+00:03:49,977 --> 00:03:52,397
+If it does, it's a CUEC.
+
+99
+00:03:53,313 --> 00:03:55,814
+There's one more list, and
+people forget about it.
+
+100
+00:03:55,814 --> 00:03:58,820
+Kingfisher has its own SOC
+2 report, and in that one,
+
+101
+00:03:58,820 --> 00:04:00,354
+Polar is the customer.
+
+102
+00:04:00,354 --> 00:04:02,914
+So Kingfisher's report
+has a line for Polar.
+
+103
+00:04:02,914 --> 00:04:05,954
+Tell us when somebody may no
+longer enter the building.
+
+104
+00:04:05,954 --> 00:04:07,434
+That's Polar's job now.
+
+105
+00:04:07,434 --> 00:04:10,328
+If an engineer leaves Polar,
+and nobody tells Kingfisher,
+
+106
+00:04:10,328 --> 00:04:12,474
+the guard will still open the door.
+
+107
+00:04:12,474 --> 00:04:15,334
+And since it's Polar's
+control, you do test it.
+
+108
+00:04:15,334 --> 00:04:17,534
+It works the same way one step down.
+
+109
+00:04:17,534 --> 00:04:21,634
+Polar's report has a line for Illini,
+and that's where your testing stops.
+
+110
+00:04:22,489 --> 00:04:23,879
+Here are four controls.
+
+111
+00:04:23,879 --> 00:04:26,099
+Kingfisher's guard checks every badge.
+
+112
+00:04:26,099 --> 00:04:28,699
+Illini goes over its list
+of users every quarter.
+
+113
+00:04:28,699 --> 00:04:31,639
+Polar locks an account
+after five wrong passwords.
+
+114
+00:04:31,639 --> 00:04:33,799
+And Polar tells Kingfisher who's left.
+
+115
+00:04:33,999 --> 00:04:35,419
+You're writing Polar's report.
+
+116
+00:04:35,419 --> 00:04:36,679
+Which ones do you test?
+
+117
+00:04:36,679 --> 00:04:38,639
+Stop the video here, and work it out.
+
+118
+00:04:46,440 --> 00:04:50,500
+The guard works for Kingfisher,
+so that's listed, and not tested.
+
+119
+00:04:50,500 --> 00:04:53,378
+The list of users is
+Illini's, so that's a CUEC,
+
+120
+00:04:53,378 --> 00:04:55,540
+and you don't test it, either.
+
+121
+00:04:55,640 --> 00:04:58,220
+Locking the account is Polar's, so you do.
+
+122
+00:04:58,400 --> 00:05:00,220
+And the last one's the trap.
+
+123
+00:05:00,220 --> 00:05:03,380
+It shows up in Kingfisher's report
+as something for customers.
+
+124
+00:05:03,380 --> 00:05:07,368
+But the customer is Polar, so in this
+report, it's Polar's own control,
+
+125
+00:05:07,368 --> 00:05:08,634
+and you test it.
+
+126
+00:05:09,400 --> 00:05:11,920
+This one's about Bear,
+and its payroll system.
+
+127
+00:05:11,920 --> 00:05:15,480
+Kingfisher runs Bear's data
+center, too, and it's carved out.
+
+128
+00:05:15,480 --> 00:05:16,900
+You'll see four controls.
+
+129
+00:05:16,900 --> 00:05:18,120
+Ask who does each one.
+
+130
+00:05:18,120 --> 00:05:20,260
+Stop the video here, and work it out.
+
+131
+00:05:29,155 --> 00:05:31,295
+Who restricts access to the data center?
+
+132
+00:05:31,295 --> 00:05:32,235
+Kingfisher does.
+
+133
+00:05:32,235 --> 00:05:34,015
+That makes it a CSOC.
+
+134
+00:05:34,175 --> 00:05:35,895
+Who encrypts the payroll files?
+
+135
+00:05:35,895 --> 00:05:36,835
+Bear does.
+
+136
+00:05:36,835 --> 00:05:39,275
+That's its own control, so you test it.
+
+137
+00:05:39,275 --> 00:05:41,595
+And who reviews Kingfisher's report?
+
+138
+00:05:41,755 --> 00:05:45,055
+This one has Kingfisher's name in it,
+but look at who does the reviewing.
+
+139
+00:05:45,055 --> 00:05:46,595
+It's Bear's vendor manager.
+
+140
+00:05:46,595 --> 00:05:48,595
+So that's Bear's own control, too.
+
+141
+00:05:48,715 --> 00:05:51,935
+That leaves the employers, and
+they're Bear's user entities.
+
+142
+00:05:51,935 --> 00:05:54,535
+They manage their own users'
+accounts in the portal,
+
+143
+00:05:54,535 --> 00:05:56,555
+and Bear counts on them to do it.
+
+144
+00:05:57,395 --> 00:05:59,791
+So the next time that somebody
+hands you a SOC report,
+
+145
+00:05:59,791 --> 00:06:01,755
+find the list that's meant for you.
+
+146
+00:06:01,755 --> 00:06:04,185
+The full chapter is free on cpabear.com,
+
+147
+00:06:04,185 --> 00:06:06,955
+with practice questions and a simulation.
+
+148
+00:06:06,955 --> 00:06:10,004
+In the next video, a company wants
+to hire us for one of these reports,
+
+149
+00:06:10,004 --> 00:06:12,415
+and we'll find out if
+we're allowed to say yes.
+
+150
+00:06:12,415 --> 00:06:13,295
+See you there.

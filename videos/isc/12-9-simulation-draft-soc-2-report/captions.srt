@@ -1,0 +1,743 @@
+1
+00:00:00,642 --> 00:00:03,190
+Your firm has just finished
+a SOC 2 examination,
+
+2
+00:00:03,190 --> 00:00:06,062
+and a staff accountant
+has drafted the report.
+
+3
+00:00:06,062 --> 00:00:07,482
+It sounds very good.
+
+4
+00:00:07,482 --> 00:00:10,502
+They tested the controls at the
+company that hosts the system.
+
+5
+00:00:10,502 --> 00:00:12,442
+They went to five of the customers.
+
+6
+00:00:12,442 --> 00:00:15,122
+They even examined what
+management had to say.
+
+7
+00:00:15,122 --> 00:00:16,542
+There's one problem.
+
+8
+00:00:16,642 --> 00:00:17,742
+Nobody did that.
+
+9
+00:00:17,982 --> 00:00:19,582
+Nobody did that, either.
+
+10
+00:00:19,582 --> 00:00:20,382
+Or that.
+
+11
+00:00:20,542 --> 00:00:24,502
+And on March 6, this goes to the
+client, with your firm's name on it.
+
+12
+00:00:24,502 --> 00:00:26,082
+You're the senior on the job.
+
+13
+00:00:26,082 --> 00:00:28,622
+Let's work the whole
+simulation, and fix it.
+
+14
+00:00:29,477 --> 00:00:33,317
+Here it is, in our practice exam
+view, and the link's below the video.
+
+15
+00:00:33,317 --> 00:00:37,037
+There are three exhibits, and
+each one opens beside the task.
+
+16
+00:00:37,037 --> 00:00:39,577
+In the draft, ten passages are underlined.
+
+17
+00:00:39,757 --> 00:00:42,277
+You worked one like this in 10.9.
+
+18
+00:00:42,277 --> 00:00:44,621
+You click a passage, and then you keep it,
+
+19
+00:00:44,621 --> 00:00:47,017
+swap it for another version, or delete it.
+
+20
+00:00:47,017 --> 00:00:48,427
+Some of them are right already,
+
+21
+00:00:48,427 --> 00:00:50,897
+so don't change something
+just because you can.
+
+22
+00:00:51,733 --> 00:00:53,793
+The memo's the one that
+you'll use the most.
+
+23
+00:00:53,793 --> 00:00:56,838
+It says what the team did and
+didn't do, what it concluded,
+
+24
+00:00:56,838 --> 00:00:58,953
+and when each thing was finished.
+
+25
+00:00:58,953 --> 00:01:00,833
+Read it first, and keep it open.
+
+26
+00:01:00,833 --> 00:01:05,073
+The second one has the whole
+story of one exception, for A1.2.
+
+27
+00:01:05,073 --> 00:01:07,033
+That's the criterion about backups.
+
+28
+00:01:07,033 --> 00:01:09,393
+And the third is management's response.
+
+29
+00:01:09,393 --> 00:01:10,973
+Remember whose words those are.
+
+30
+00:01:11,961 --> 00:01:13,261
+Now try it yourself.
+
+31
+00:01:13,261 --> 00:01:14,641
+Open it from the link below.
+
+32
+00:01:14,641 --> 00:01:16,201
+Give it about 18 minutes,
+
+33
+00:01:16,201 --> 00:01:19,041
+and decide all ten before
+you look at the answers.
+
+34
+00:01:19,041 --> 00:01:21,501
+Stop the video here, and
+come back when you're done.
+
+35
+00:01:30,212 --> 00:01:31,380
+Good, you're back.
+
+36
+00:01:31,500 --> 00:01:33,240
+Let's start with two that are right.
+
+37
+00:01:33,340 --> 00:01:37,540
+The draft says, "throughout the
+period January 1 to December 31."
+
+38
+00:01:37,700 --> 00:01:40,720
+The memo says that it's a
+Type 2, for that whole year.
+
+39
+00:01:40,720 --> 00:01:41,780
+So it stays.
+
+40
+00:01:42,040 --> 00:01:44,980
+"As of December 31" is
+how you'd write a Type 1.
+
+41
+00:01:45,080 --> 00:01:48,564
+There's another choice that runs the
+period up to the date of the report,
+
+42
+00:01:48,564 --> 00:01:50,800
+but nobody tested January and February.
+
+43
+00:01:51,100 --> 00:01:54,867
+And further down, the draft says
+that you followed the attestation
+
+44
+00:01:54,867 --> 00:01:56,560
+standards of the AICPA.
+
+45
+00:01:56,700 --> 00:01:57,860
+That stays, too.
+
+46
+00:01:58,140 --> 00:02:00,858
+Auditing standards are for an
+audit of financial statements,
+
+47
+00:02:00,858 --> 00:02:02,080
+and this isn't one.
+
+48
+00:02:03,011 --> 00:02:04,771
+Now for those three sentences.
+
+49
+00:02:04,771 --> 00:02:07,852
+Ferrisgate makes software that
+plans deliveries for trucks,
+
+50
+00:02:07,852 --> 00:02:09,691
+and it's called RouteLedger.
+
+51
+00:02:09,831 --> 00:02:11,311
+That's what the team examined.
+
+52
+00:02:11,511 --> 00:02:13,771
+Everything else is outside the fence.
+
+53
+00:02:13,771 --> 00:02:16,531
+Cirrane hosts RouteLedger on its servers.
+
+54
+00:02:16,671 --> 00:02:20,411
+The memo says that Cirrane didn't want
+to take part, so it's carved out.
+
+55
+00:02:20,411 --> 00:02:23,991
+The report names it, and says that
+you didn't examine its controls.
+
+56
+00:02:24,171 --> 00:02:26,991
+The customers have four
+controls of their own to do.
+
+57
+00:02:26,991 --> 00:02:29,271
+The memo says that you didn't test those.
+
+58
+00:02:29,271 --> 00:02:31,208
+So the report says that they're necessary,
+
+59
+00:02:31,208 --> 00:02:33,231
+and that you haven't evaluated them.
+
+60
+00:02:33,391 --> 00:02:36,171
+And Section V is
+management's own response.
+
+61
+00:02:36,171 --> 00:02:38,771
+You read it, and you don't
+give an opinion on it.
+
+62
+00:02:39,725 --> 00:02:41,433
+For Cirrane, there are four versions,
+
+63
+00:02:41,433 --> 00:02:44,485
+and it's worth looking at the
+ones that you shouldn't pick.
+
+64
+00:02:44,585 --> 00:02:46,985
+The draft says that you
+tested its controls.
+
+65
+00:02:46,985 --> 00:02:47,865
+You didn't.
+
+66
+00:02:47,865 --> 00:02:50,574
+The next one says that
+because Cirrane's carved out,
+
+67
+00:02:50,574 --> 00:02:52,865
+the description doesn't even name it.
+
+68
+00:02:52,865 --> 00:02:53,945
+That's the trap.
+
+69
+00:02:53,945 --> 00:02:56,045
+Carved out doesn't mean left out.
+
+70
+00:02:56,045 --> 00:02:58,176
+The description still has to name Cirrane,
+
+71
+00:02:58,176 --> 00:03:01,945
+and list the kinds of controls that
+Ferrisgate counts on it to have.
+
+72
+00:03:02,065 --> 00:03:04,081
+The next one says that you tested them,
+
+73
+00:03:04,081 --> 00:03:06,265
+but Cirrane didn't sign an assertion.
+
+74
+00:03:06,265 --> 00:03:07,765
+You still didn't test them.
+
+75
+00:03:07,765 --> 00:03:08,805
+So it's this one.
+
+76
+00:03:08,905 --> 00:03:12,065
+The examination didn't extend
+to Cirrane's controls.
+
+77
+00:03:12,065 --> 00:03:13,025
+That's part one.
+
+78
+00:03:13,866 --> 00:03:15,456
+Part two is the exception.
+
+79
+00:03:15,456 --> 00:03:19,036
+Every night, Ferrisgate copies
+its backups to a second region.
+
+80
+00:03:19,136 --> 00:03:22,416
+Every morning, an engineer
+reads the report, signs it,
+
+81
+00:03:22,416 --> 00:03:25,416
+and gets anything that failed
+run again the same day.
+
+82
+00:03:25,516 --> 00:03:28,976
+In September, that engineer
+left, and nobody took over.
+
+83
+00:03:29,296 --> 00:03:31,757
+So from September 8 to September 30,
+
+84
+00:03:31,757 --> 00:03:35,416
+there are 23 mornings with
+nobody's name on them.
+
+85
+00:03:35,556 --> 00:03:39,461
+The sample found three, and then
+the team went and looked at all 23,
+
+86
+00:03:39,461 --> 00:03:41,316
+like you did in 12.4.
+
+87
+00:03:41,676 --> 00:03:43,916
+On nine of them, the copy had failed.
+
+88
+00:03:44,096 --> 00:03:46,996
+Nobody ran those again until October 2.
+
+89
+00:03:46,996 --> 00:03:48,796
+And nothing else would've noticed.
+
+90
+00:03:48,956 --> 00:03:53,080
+So the memo says that A1.2
+wasn't met, that it's material,
+
+91
+00:03:53,080 --> 00:03:56,276
+and that it stays in that one criterion.
+
+92
+00:03:57,169 --> 00:04:00,169
+So what does the paragraph
+before the opinion say?
+
+93
+00:04:00,289 --> 00:04:03,749
+It's four versions again, and
+they're the gates from 12.7.
+
+94
+00:04:03,969 --> 00:04:06,409
+The draft says that the design was bad.
+
+95
+00:04:06,529 --> 00:04:07,369
+Was it?
+
+96
+00:04:07,369 --> 00:04:10,418
+If that engineer had been there
+every morning, it would've worked,
+
+97
+00:04:10,418 --> 00:04:13,049
+and the exhibit says that
+it's suitably designed.
+
+98
+00:04:13,269 --> 00:04:14,749
+Is the description wrong?
+
+99
+00:04:14,749 --> 00:04:16,389
+The memo says that it isn't.
+
+100
+00:04:16,509 --> 00:04:18,209
+Were you unable to get the evidence?
+
+101
+00:04:18,209 --> 00:04:20,149
+You looked at all 23 days.
+
+102
+00:04:20,149 --> 00:04:21,889
+You know exactly what happened.
+
+103
+00:04:21,889 --> 00:04:25,229
+So the control didn't operate
+effectively throughout the period.
+
+104
+00:04:25,229 --> 00:04:26,489
+That's the one to pick.
+
+105
+00:04:27,357 --> 00:04:29,277
+The next sentence starts out fine.
+
+106
+00:04:29,277 --> 00:04:31,996
+Management got a new
+engineer on October 2,
+
+107
+00:04:31,996 --> 00:04:34,517
+and failed jobs now page somebody.
+
+108
+00:04:34,517 --> 00:04:35,957
+That's what management says.
+
+109
+00:04:35,957 --> 00:04:39,537
+And then the draft says, "so we
+consider the matter resolved."
+
+110
+00:04:39,537 --> 00:04:40,957
+You never looked at that.
+
+111
+00:04:40,957 --> 00:04:41,957
+So this one goes.
+
+112
+00:04:41,957 --> 00:04:43,757
+You don't change it, you delete it.
+
+113
+00:04:43,757 --> 00:04:45,877
+There are two versions
+that try to save it.
+
+114
+00:04:45,997 --> 00:04:48,448
+One says that they corrected
+it before the end of the year,
+
+115
+00:04:48,448 --> 00:04:50,217
+so it doesn't affect your opinion.
+
+116
+00:04:50,217 --> 00:04:52,264
+But the opinion's about the whole period,
+
+117
+00:04:52,264 --> 00:04:54,337
+and it didn't work for 23 days of it.
+
+118
+00:04:54,337 --> 00:04:58,017
+The other one says that the fix is
+in Section IV, with your tests.
+
+119
+00:04:58,017 --> 00:05:01,237
+It's in Section V, with the
+rest of management's response.
+
+120
+00:05:02,118 --> 00:05:03,518
+And then comes the opinion.
+
+121
+00:05:03,518 --> 00:05:06,618
+The draft goes straight to
+"in all material respects."
+
+122
+00:05:06,618 --> 00:05:08,058
+That's a clean opinion,
+
+123
+00:05:08,058 --> 00:05:10,598
+right after a paragraph
+that says something failed.
+
+124
+00:05:10,598 --> 00:05:14,858
+It's material, and it stays in
+one criterion, so it's qualified.
+
+125
+00:05:15,158 --> 00:05:16,728
+"Except for the effects of the matter
+
+126
+00:05:16,728 --> 00:05:18,698
+described in the preceding paragraph."
+
+127
+00:05:18,978 --> 00:05:21,838
+One of the others says that
+you don't express an opinion.
+
+128
+00:05:21,838 --> 00:05:24,278
+That's a disclaimer, and
+you had all the evidence.
+
+129
+00:05:24,398 --> 00:05:27,158
+And one says, "without
+regard to the matter."
+
+130
+00:05:27,158 --> 00:05:28,958
+That's telling the reader to ignore it.
+
+131
+00:05:29,841 --> 00:05:31,521
+There are two passages left.
+
+132
+00:05:31,521 --> 00:05:33,541
+The first is who may use the report.
+
+133
+00:05:33,681 --> 00:05:37,075
+The draft lists Ferrisgate, its
+customers, its business partners,
+
+134
+00:05:37,075 --> 00:05:40,007
+their practitioners, possible
+customers, and regulators,
+
+135
+00:05:40,007 --> 00:05:42,761
+as long as they know
+enough to understand it.
+
+136
+00:05:42,761 --> 00:05:44,261
+That's right, so keep it.
+
+137
+00:05:44,261 --> 00:05:48,081
+If it said that anybody could read it
+on the website, that'd be a SOC 3.
+
+138
+00:05:48,081 --> 00:05:49,641
+And the last one's the date.
+
+139
+00:05:49,641 --> 00:05:53,201
+The draft says February 20, and
+that's when the tests were done.
+
+140
+00:05:53,201 --> 00:05:55,961
+On the 27th, you finished
+reviewing your files.
+
+141
+00:05:55,961 --> 00:05:58,201
+On March 6, it goes to the client.
+
+142
+00:05:58,201 --> 00:06:01,801
+But your opinion covers the description,
+and management's assertion.
+
+143
+00:06:01,801 --> 00:06:03,281
+When did you get the final ones?
+
+144
+00:06:03,281 --> 00:06:04,401
+On March 4.
+
+145
+00:06:04,401 --> 00:06:07,741
+You can't have all your evidence
+before that, so that's the date.
+
+146
+00:06:08,592 --> 00:06:09,672
+So that's all ten.
+
+147
+00:06:09,672 --> 00:06:11,652
+Three were right, and you left them alone.
+
+148
+00:06:11,652 --> 00:06:13,312
+Six needed another version.
+
+149
+00:06:13,312 --> 00:06:14,732
+And one had to go.
+
+150
+00:06:14,852 --> 00:06:17,852
+If you changed all ten, look
+again at those first three.
+
+151
+00:06:17,852 --> 00:06:20,048
+On the exam, leaving a good sentence alone
+
+152
+00:06:20,048 --> 00:06:22,492
+counts just as much as fixing a bad one.
+
+153
+00:06:23,350 --> 00:06:26,909
+Here's what to keep, for this kind of
+simulation, and for your first job.
+
+154
+00:06:27,069 --> 00:06:30,509
+Whenever a report claims that you
+did something, find the work.
+
+155
+00:06:30,609 --> 00:06:34,274
+When something went wrong, ask if
+it's the description, the design,
+
+156
+00:06:34,274 --> 00:06:37,569
+or the operation, because
+each one has its own words.
+
+157
+00:06:37,569 --> 00:06:40,969
+Keep management's answers to your
+findings in a section of their own.
+
+158
+00:06:40,969 --> 00:06:43,889
+And for the date, look for
+the last piece of evidence.
+
+159
+00:06:44,754 --> 00:06:47,489
+And that's the last
+video in the ISC series.
+
+160
+00:06:47,489 --> 00:06:50,799
+We started with one journal entry
+that somebody changed over a weekend,
+
+161
+00:06:50,799 --> 00:06:54,063
+and we've ended with a report that
+tells other people whether they can
+
+162
+00:06:54,063 --> 00:06:55,369
+trust a whole system.
+
+163
+00:06:55,369 --> 00:06:59,454
+This simulation's free on cpabear.com,
+along with others on SOC reports,
+
+164
+00:06:59,454 --> 00:07:01,069
+and the full chapter.
+
+165
+00:07:01,069 --> 00:07:03,462
+If there's a topic that
+you're still not sure about,
+
+166
+00:07:03,462 --> 00:07:05,989
+go back to its video, and
+then do its questions.
+
+167
+00:07:05,989 --> 00:07:07,249
+Good luck on the exam.

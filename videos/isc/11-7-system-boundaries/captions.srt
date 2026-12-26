@@ -1,0 +1,592 @@
+1
+00:00:00,651 --> 00:00:02,551
+A bakery signs up with Bear.
+
+2
+00:00:02,551 --> 00:00:06,631
+To get it started, a team at Bear
+loads the records of its 30 employees,
+
+3
+00:00:06,631 --> 00:00:09,076
+and the file, with everybody's
+bank account in it,
+
+4
+00:00:09,076 --> 00:00:10,771
+goes to a different bakery.
+
+5
+00:00:11,011 --> 00:00:12,491
+The owner's furious.
+
+6
+00:00:12,731 --> 00:00:16,531
+Bear has a SOC 2 report about
+security, with a clean opinion.
+
+7
+00:00:16,751 --> 00:00:19,091
+So how did the auditors miss this?
+
+8
+00:00:19,091 --> 00:00:20,302
+They never looked there,
+
+9
+00:00:20,302 --> 00:00:22,433
+because that team's
+work wasn't part of the
+
+10
+00:00:22,433 --> 00:00:24,431
+system that the report was about.
+
+11
+00:00:24,611 --> 00:00:26,631
+And nobody had told the bakery that.
+
+12
+00:00:26,951 --> 00:00:30,420
+In this video, we'll draw the
+line round Bear's payroll system,
+
+13
+00:00:30,420 --> 00:00:33,531
+and put ten things on one
+side of it or the other.
+
+14
+00:00:34,412 --> 00:00:36,872
+Management draws this
+line, and you check it.
+
+15
+00:00:36,872 --> 00:00:38,285
+So before you look at theirs,
+
+16
+00:00:38,285 --> 00:00:40,992
+follow one pay run from
+the beginning to the end.
+
+17
+00:00:41,112 --> 00:00:43,512
+An employer's time clocks count the hours.
+
+18
+00:00:43,512 --> 00:00:46,432
+Somebody at the employer
+uploads them to Bear's portal.
+
+19
+00:00:46,432 --> 00:00:48,912
+The payroll program works
+out what everybody's owed,
+
+20
+00:00:48,912 --> 00:00:51,072
+with the pay rates in Bear's database.
+
+21
+00:00:51,172 --> 00:00:54,212
+All of that runs on servers
+in Kingfisher's data center.
+
+22
+00:00:54,392 --> 00:00:57,104
+Then the program makes a file,
+and sends it to the bank,
+
+23
+00:00:57,104 --> 00:00:58,532
+and the bank pays people.
+
+24
+00:00:58,532 --> 00:00:59,772
+That's one walkthrough.
+
+25
+00:00:59,772 --> 00:01:01,732
+Now you know what it
+takes to pay somebody.
+
+26
+00:01:02,618 --> 00:01:04,378
+So where does the line go?
+
+27
+00:01:04,378 --> 00:01:06,898
+There's one question to
+ask about each thing.
+
+28
+00:01:06,898 --> 00:01:08,666
+Is it needed to provide the service,
+
+29
+00:01:08,666 --> 00:01:11,378
+or to keep the promises
+that Bear makes about it?
+
+30
+00:01:11,378 --> 00:01:14,258
+The portal, the program,
+and the database are easy.
+
+31
+00:01:14,258 --> 00:01:16,178
+Without them, nobody gets paid.
+
+32
+00:01:16,318 --> 00:01:18,598
+Now, what about Kingfisher's servers?
+
+33
+00:01:18,698 --> 00:01:22,218
+Bear carved Kingfisher out, so you
+might want to put them outside.
+
+34
+00:01:22,378 --> 00:01:23,058
+Don't.
+
+35
+00:01:23,158 --> 00:01:25,658
+Carving out decides
+whose controls you test.
+
+36
+00:01:25,658 --> 00:01:27,658
+It doesn't decide what the system is.
+
+37
+00:01:27,658 --> 00:01:30,451
+The payroll runs on those
+servers, so they're inside,
+
+38
+00:01:30,451 --> 00:01:33,138
+and the description has
+to say who runs them.
+
+39
+00:01:33,138 --> 00:01:35,578
+And the time clocks
+belong to the employers.
+
+40
+00:01:35,718 --> 00:01:39,838
+Bear can't pay anybody without the
+hours, but they show up ready to use.
+
+41
+00:01:39,838 --> 00:01:42,498
+So the clocks are outside,
+and so is the bank.
+
+42
+00:01:43,359 --> 00:01:45,299
+The hard part is what goes across.
+
+43
+00:01:45,299 --> 00:01:46,419
+The hours come in.
+
+44
+00:01:46,559 --> 00:01:48,979
+Once they're in the portal,
+they're Bear's to look after.
+
+45
+00:01:49,199 --> 00:01:50,559
+The bank file goes out.
+
+46
+00:01:50,559 --> 00:01:52,879
+Making it and sending it are inside.
+
+47
+00:01:52,879 --> 00:01:55,199
+What the bank does with it is outside.
+
+48
+00:01:55,479 --> 00:01:57,139
+And here's one that people get wrong.
+
+49
+00:01:57,279 --> 00:01:59,979
+Bear has an HR system, for its own staff.
+
+50
+00:01:59,979 --> 00:02:03,599
+It has nothing to do with paying the
+bakery's people, so it's outside.
+
+51
+00:02:03,859 --> 00:02:05,739
+But say that somebody leaves Bear.
+
+52
+00:02:05,739 --> 00:02:07,934
+The HR system sends a notice to IT,
+
+53
+00:02:07,934 --> 00:02:11,199
+and that's what tells IT
+to shut off the login.
+
+54
+00:02:11,419 --> 00:02:15,377
+If that notice stops, a person who
+doesn't work there any more can still
+
+55
+00:02:15,377 --> 00:02:16,699
+open the payroll.
+
+56
+00:02:16,919 --> 00:02:20,039
+So the system's outside,
+and the notice is inside.
+
+57
+00:02:20,965 --> 00:02:22,865
+Now look at the line that Bear drew.
+
+58
+00:02:22,865 --> 00:02:25,268
+This is its draft, and
+these are your notes,
+
+59
+00:02:25,268 --> 00:02:28,285
+from the network diagram
+and from walking around.
+
+60
+00:02:28,405 --> 00:02:29,425
+What's missing?
+
+61
+00:02:29,425 --> 00:02:33,205
+There's a tool that watches for
+break-ins, and looks for weak spots.
+
+62
+00:02:33,205 --> 00:02:36,285
+And there's a phone line that
+clients call when something's wrong.
+
+63
+00:02:36,285 --> 00:02:38,065
+Bear says that those aren't payroll.
+
+64
+00:02:38,065 --> 00:02:40,545
+And it's true, neither one pays anybody.
+
+65
+00:02:40,545 --> 00:02:42,765
+But remember the second
+half of the question.
+
+66
+00:02:42,765 --> 00:02:44,545
+Bear promises security.
+
+67
+00:02:44,545 --> 00:02:46,765
+The tool is how it keeps that promise,
+
+68
+00:02:46,765 --> 00:02:49,885
+and the phone line is how it hears
+that something's gone wrong.
+
+69
+00:02:49,885 --> 00:02:51,645
+So both of them are inside.
+
+70
+00:02:51,745 --> 00:02:54,985
+You tell Bear what you found,
+and Bear changes the draft.
+
+71
+00:02:55,085 --> 00:02:56,165
+You don't write it.
+
+72
+00:02:56,165 --> 00:02:58,585
+If you did, you'd be
+checking your own work.
+
+73
+00:02:59,519 --> 00:03:00,799
+There are three left.
+
+74
+00:03:00,799 --> 00:03:03,279
+The billing system sends
+clients their invoices.
+
+75
+00:03:03,279 --> 00:03:06,302
+The new-client team loads the
+records when somebody signs up,
+
+76
+00:03:06,302 --> 00:03:08,439
+and it has its own tools for that.
+
+77
+00:03:08,439 --> 00:03:10,479
+And a company cleans the offices.
+
+78
+00:03:10,619 --> 00:03:12,259
+Inside, or outside?
+
+79
+00:03:12,399 --> 00:03:14,339
+Stop the video here, and work it out.
+
+80
+00:03:22,231 --> 00:03:23,671
+All three are outside.
+
+81
+00:03:23,671 --> 00:03:26,311
+Bear can pay people without
+sending an invoice.
+
+82
+00:03:26,311 --> 00:03:29,300
+The new-client team is a separate
+team with separate tools,
+
+83
+00:03:29,300 --> 00:03:32,291
+and once it's finished, the
+payroll runs without it.
+
+84
+00:03:32,291 --> 00:03:34,551
+And the cleaners have
+nothing to do with it.
+
+85
+00:03:34,551 --> 00:03:36,291
+But look at the first two again.
+
+86
+00:03:36,431 --> 00:03:38,771
+A client could easily think
+that they were covered.
+
+87
+00:03:38,771 --> 00:03:40,811
+So for billing, and for new clients,
+
+88
+00:03:40,811 --> 00:03:43,509
+the description has to
+say it in so many words:
+
+89
+00:03:43,509 --> 00:03:45,651
+this is not part of the system.
+
+90
+00:03:46,426 --> 00:03:48,421
+And that's what went wrong for the bakery.
+
+91
+00:03:48,421 --> 00:03:50,481
+Bear was allowed to leave that team out.
+
+92
+00:03:50,621 --> 00:03:54,001
+The description said what was
+inside, and it never said this.
+
+93
+00:03:54,201 --> 00:03:57,721
+Now, a sentence doesn't stop a file
+from going to the wrong place.
+
+94
+00:03:57,721 --> 00:04:01,261
+But the owner would have read it, and
+asked, "Then who checks that part?"
+
+95
+00:04:01,481 --> 00:04:04,441
+Bear should've written it, and its
+auditors should've asked for it.
+
+96
+00:04:04,601 --> 00:04:07,099
+The opinion only covers
+what's inside the line,
+
+97
+00:04:07,099 --> 00:04:09,841
+so the reader has to
+know where that line is.
+
+98
+00:04:10,698 --> 00:04:12,978
+How do you know that you
+haven't forgotten something?
+
+99
+00:04:12,978 --> 00:04:15,938
+For a SOC 2, there are five
+kinds of things to look for.
+
+100
+00:04:15,938 --> 00:04:17,538
+We've got all of them already.
+
+101
+00:04:17,858 --> 00:04:20,538
+Infrastructure is the
+servers and the network.
+
+102
+00:04:20,538 --> 00:04:22,778
+Software is the portal and the program.
+
+103
+00:04:22,778 --> 00:04:26,158
+People are the ones who run it,
+watch it, and answer the phone.
+
+104
+00:04:26,158 --> 00:04:27,645
+Procedures are what they do,
+
+105
+00:04:27,645 --> 00:04:30,498
+like shutting off a login
+when that notice comes.
+
+106
+00:04:30,498 --> 00:04:33,898
+And data is the hours, the
+pay rates, and the bank file.
+
+107
+00:04:34,078 --> 00:04:38,118
+If the draft only has the first two,
+it's described a pile of computers.
+
+108
+00:04:38,118 --> 00:04:39,818
+It hasn't described a system.
+
+109
+00:04:40,545 --> 00:04:41,722
+This time, it's Grizzly,
+
+110
+00:04:41,722 --> 00:04:45,277
+which stores documents in the cloud
+and promises to keep them safe.
+
+111
+00:04:45,417 --> 00:04:48,217
+Ask our one question, and
+don't forget the second half.
+
+112
+00:04:48,217 --> 00:04:50,277
+Stop the video here, and work it out.
+
+113
+00:04:59,236 --> 00:05:01,336
+The service is storing documents.
+
+114
+00:05:01,336 --> 00:05:02,856
+The promise is security.
+
+115
+00:05:02,856 --> 00:05:06,896
+The website brings in new customers,
+but nobody's documents depend on it.
+
+116
+00:05:06,996 --> 00:05:09,716
+The billing system's
+outside, the same as Bear's.
+
+117
+00:05:09,876 --> 00:05:11,273
+Customers see those invoices,
+
+118
+00:05:11,273 --> 00:05:13,740
+so the description should
+say that it isn't covered,
+
+119
+00:05:13,740 --> 00:05:15,396
+if they might think it was.
+
+120
+00:05:15,556 --> 00:05:18,056
+The general ledger is
+for Grizzly's own books.
+
+121
+00:05:18,056 --> 00:05:19,396
+That leaves the keys.
+
+122
+00:05:19,576 --> 00:05:21,736
+Every document is locked with one.
+
+123
+00:05:21,736 --> 00:05:24,396
+If somebody gets the keys,
+they get the documents.
+
+124
+00:05:24,396 --> 00:05:27,476
+It's a tool that makes a
+control work, so it's inside.
+
+125
+00:05:28,325 --> 00:05:31,425
+So ask if the service needs it,
+then ask if the promise needs it,
+
+126
+00:05:31,425 --> 00:05:33,805
+and if a reader could
+get it wrong, say so.
+
+127
+00:05:33,805 --> 00:05:36,255
+The full chapter is free on cpabear.com,
+
+128
+00:05:36,255 --> 00:05:39,125
+with practice questions and a simulation.
+
+129
+00:05:39,125 --> 00:05:42,230
+In the next video, we'll read all
+of Polar's draft description,
+
+130
+00:05:42,230 --> 00:05:45,085
+one line at a time, and
+mark up what has to change.
+
+131
+00:05:45,085 --> 00:05:45,925
+See you there.

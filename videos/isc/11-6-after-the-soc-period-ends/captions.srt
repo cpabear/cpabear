@@ -1,0 +1,615 @@
+1
+00:00:00,606 --> 00:00:05,106
+You've finished a SOC 2 report on
+Kodiak, which handles insurance claims.
+
+2
+00:00:05,106 --> 00:00:09,613
+It covers January to June, it's dated
+September 4, and in your tests,
+
+3
+00:00:09,613 --> 00:00:13,086
+there was a signature on every
+weekly review of who has access.
+
+4
+00:00:13,246 --> 00:00:16,026
+It's now October 20, and your phone rings.
+
+5
+00:00:16,126 --> 00:00:17,986
+It's a person who used to work there.
+
+6
+00:00:18,086 --> 00:00:19,866
+"Those weekly reviews," they say.
+
+7
+00:00:20,006 --> 00:00:21,066
+"Nobody did them.
+
+8
+00:00:21,066 --> 00:00:23,726
+We made up the signatures
+the night before you came."
+
+9
+00:00:23,726 --> 00:00:24,806
+So what do you do?
+
+10
+00:00:24,806 --> 00:00:26,066
+The job's finished.
+
+11
+00:00:26,066 --> 00:00:27,526
+Is it still your problem?
+
+12
+00:00:27,626 --> 00:00:30,813
+In this video, we'll put four
+pieces of news on one line,
+
+13
+00:00:30,813 --> 00:00:34,786
+and see that what you have to do
+depends on where each one lands.
+
+14
+00:00:35,666 --> 00:00:37,306
+There are two dates that matter.
+
+15
+00:00:37,306 --> 00:00:39,366
+The period ends on June 30.
+
+16
+00:00:39,366 --> 00:00:41,297
+And you date your report September 4,
+
+17
+00:00:41,297 --> 00:00:45,056
+because by then you've got all your
+evidence, with the final description,
+
+18
+00:00:45,056 --> 00:00:46,726
+and the signed assertion.
+
+19
+00:00:46,866 --> 00:00:48,766
+After that, it's out in the world.
+
+20
+00:00:48,766 --> 00:00:52,686
+So there are three stretches, and you
+do something different in each one.
+
+21
+00:00:52,686 --> 00:00:54,786
+In the first, you test controls.
+
+22
+00:00:54,786 --> 00:00:57,826
+In the second, you may still
+be finishing those tests.
+
+23
+00:00:57,826 --> 00:00:59,786
+But you're also looking for news.
+
+24
+00:00:59,786 --> 00:01:02,178
+What happens in there,
+or comes out in there,
+
+25
+00:01:02,178 --> 00:01:04,086
+is called a subsequent event.
+
+26
+00:01:04,086 --> 00:01:06,526
+In the third, you've stopped looking, too.
+
+27
+00:01:06,526 --> 00:01:08,966
+But if somebody calls, you can't hang up.
+
+28
+00:01:08,966 --> 00:01:12,397
+What you hear then, about something
+that was already true when you
+
+29
+00:01:12,397 --> 00:01:15,306
+signed, is called a
+subsequently discovered fact.
+
+30
+00:01:16,160 --> 00:01:17,100
+So how do you look?
+
+31
+00:01:17,100 --> 00:01:17,940
+You read.
+
+32
+00:01:18,060 --> 00:01:21,840
+Here's a report from Kodiak's own
+internal auditors, from July.
+
+33
+00:01:22,060 --> 00:01:24,010
+They found that somebody else had used an
+
+34
+00:01:24,010 --> 00:01:26,220
+administrator's account, back in March.
+
+35
+00:01:26,380 --> 00:01:28,520
+And here are the minutes
+of a meeting in August.
+
+36
+00:01:28,520 --> 00:01:31,280
+The claims system has moved
+to a new data center.
+
+37
+00:01:31,480 --> 00:01:33,620
+You read what the regulators wrote, too.
+
+38
+00:01:33,800 --> 00:01:35,473
+And you ask management straight out:
+
+39
+00:01:35,473 --> 00:01:39,220
+has anything happened since June that
+could change what you're telling us?
+
+40
+00:01:39,500 --> 00:01:42,580
+You keep this up until the day
+that you date your report.
+
+41
+00:01:42,580 --> 00:01:46,700
+What you don't do is test how the
+controls worked in July and August.
+
+42
+00:01:46,700 --> 00:01:47,980
+That isn't your period.
+
+43
+00:01:48,828 --> 00:01:50,468
+Now put those two on the line.
+
+44
+00:01:50,468 --> 00:01:53,628
+For each one, ask: when
+was it already true?
+
+45
+00:01:53,628 --> 00:01:55,588
+You heard about the account in July.
+
+46
+00:01:55,588 --> 00:01:58,988
+But the break-in was in March,
+and March is in your period.
+
+47
+00:01:59,088 --> 00:02:01,728
+So this is evidence about the
+thing you're reporting on.
+
+48
+00:02:01,728 --> 00:02:04,396
+Kodiak may have to put the
+incident in its description,
+
+49
+00:02:04,396 --> 00:02:07,748
+and you have to think again about
+your opinion on who gets in.
+
+50
+00:02:07,848 --> 00:02:09,248
+The move is different.
+
+51
+00:02:09,348 --> 00:02:12,502
+On June 30, those servers were
+still in the old building,
+
+52
+00:02:12,502 --> 00:02:14,988
+and that's the system that you tested.
+
+53
+00:02:14,988 --> 00:02:18,448
+So your opinion about January
+to June doesn't change.
+
+54
+00:02:18,448 --> 00:02:21,348
+But would a reader be
+misled if nobody told them?
+
+55
+00:02:21,348 --> 00:02:23,708
+If so, it has to be disclosed.
+
+56
+00:02:23,708 --> 00:02:26,388
+Kodiak should do that, in its description.
+
+57
+00:02:26,388 --> 00:02:29,288
+And if it won't, you
+do it, in your report.
+
+58
+00:02:30,058 --> 00:02:32,438
+On the last day,
+management signs a letter.
+
+59
+00:02:32,578 --> 00:02:36,278
+These are the written representations,
+and you need them every time.
+
+60
+00:02:36,278 --> 00:02:38,298
+They're dated the same day as your report.
+
+61
+00:02:38,538 --> 00:02:40,498
+Management stands by its assertion.
+
+62
+00:02:40,618 --> 00:02:43,098
+The description is its own responsibility.
+
+63
+00:02:43,258 --> 00:02:45,318
+It gave you everything that you asked for.
+
+64
+00:02:45,498 --> 00:02:47,178
+It told you about every incident,
+
+65
+00:02:47,178 --> 00:02:49,618
+and about whatever happened after June 30.
+
+66
+00:02:49,878 --> 00:02:52,818
+So the letter comes back, and
+somebody's crossed out a line.
+
+67
+00:02:53,098 --> 00:02:55,938
+Kodiak won't say that it told
+you about every incident.
+
+68
+00:02:56,158 --> 00:02:58,998
+How would that make you feel about
+everything else it's told you?
+
+69
+00:02:59,178 --> 00:03:00,738
+That's a limit on your scope.
+
+70
+00:03:00,858 --> 00:03:02,107
+So you talk to management,
+
+71
+00:03:02,107 --> 00:03:04,958
+and you ask yourself if you
+can still trust the rest.
+
+72
+00:03:05,118 --> 00:03:08,598
+If the line stays out, you usually
+can't give a clean opinion.
+
+73
+00:03:08,698 --> 00:03:12,778
+It might be qualified, it might be a
+disclaimer, or you might walk away.
+
+74
+00:03:12,978 --> 00:03:16,418
+In the end, Kodiak puts the
+line back, and you sign.
+
+75
+00:03:17,195 --> 00:03:19,135
+And that brings us back to October.
+
+76
+00:03:19,135 --> 00:03:22,035
+You didn't go looking for this
+call, and you didn't have to.
+
+77
+00:03:22,216 --> 00:03:25,276
+Nobody expects you to keep
+searching once the report's out.
+
+78
+00:03:25,276 --> 00:03:26,516
+But now you know.
+
+79
+00:03:26,656 --> 00:03:28,496
+So when was it already true?
+
+80
+00:03:28,596 --> 00:03:32,016
+The reviews were missing in the
+spring, long before you signed.
+
+81
+00:03:32,216 --> 00:03:33,822
+If you'd known that on September 4,
+
+82
+00:03:33,822 --> 00:03:36,096
+you might have written a different report.
+
+83
+00:03:36,276 --> 00:03:37,415
+Now here's one more.
+
+84
+00:03:37,415 --> 00:03:40,776
+In November, Kodiak's system
+goes down for two days.
+
+85
+00:03:40,776 --> 00:03:42,816
+That's bad news for its clients.
+
+86
+00:03:42,816 --> 00:03:45,376
+But on September 4, it hadn't happened.
+
+87
+00:03:45,376 --> 00:03:47,816
+You couldn't have known
+it, and nobody could.
+
+88
+00:03:47,816 --> 00:03:50,635
+So it isn't a subsequently
+discovered fact.
+
+89
+00:03:50,635 --> 00:03:54,336
+That name is only for something that
+was already true when you signed.
+
+90
+00:03:55,238 --> 00:03:56,578
+So what do you do about the call?
+
+91
+00:03:56,578 --> 00:03:58,958
+You might want to write
+to every client tonight.
+
+92
+00:03:58,958 --> 00:03:59,758
+Not yet.
+
+93
+00:03:59,758 --> 00:04:02,338
+Right now, all you have
+is one person's word.
+
+94
+00:04:02,538 --> 00:04:04,758
+First, you talk to Kodiak's management.
+
+95
+00:04:04,758 --> 00:04:08,158
+You find out if it's true, and if
+it would have changed your report.
+
+96
+00:04:08,158 --> 00:04:11,450
+If it would have, somebody has to tell
+the people who are relying on it,
+
+97
+00:04:11,450 --> 00:04:13,418
+and you work on that with Kodiak.
+
+98
+00:04:13,418 --> 00:04:15,498
+You may have to revise the report, too.
+
+99
+00:04:15,498 --> 00:04:18,912
+And if Kodiak won't help, you act
+on your own, usually with a lawyer,
+
+100
+00:04:18,912 --> 00:04:21,058
+so that nobody goes on trusting it.
+
+101
+00:04:21,058 --> 00:04:24,318
+What you can't do is say that the
+report's out, so it's too late.
+
+102
+00:04:25,155 --> 00:04:26,215
+Try it with Panda.
+
+103
+00:04:26,215 --> 00:04:30,475
+Its period is all of Year 1, and
+you'll date your report February 20.
+
+104
+00:04:30,715 --> 00:04:34,655
+On January 9, you learn that the
+backups stopped running in October.
+
+105
+00:04:34,655 --> 00:04:36,716
+On January 28, Panda buys a rival,
+
+106
+00:04:36,716 --> 00:04:40,375
+and moves all of that company's
+clients onto its system.
+
+107
+00:04:40,375 --> 00:04:42,710
+And on April 3, a client
+tells you that the
+
+108
+00:04:42,710 --> 00:04:44,975
+access list you looked at was a fake.
+
+109
+00:04:44,975 --> 00:04:46,935
+What does each one do to your report?
+
+110
+00:04:46,935 --> 00:04:48,955
+Stop the video here, and work it out.
+
+111
+00:04:56,749 --> 00:05:00,129
+The backups stopped in October,
+and that's inside the period.
+
+112
+00:05:00,129 --> 00:05:02,769
+So it can change the
+description, and your opinion.
+
+113
+00:05:02,769 --> 00:05:05,809
+Panda bought the rival in
+January, after the period.
+
+114
+00:05:05,809 --> 00:05:09,269
+Your opinion stays the same,
+but readers may need to know.
+
+115
+00:05:09,269 --> 00:05:13,529
+And the list was fake all along, but
+you heard about it after your report.
+
+116
+00:05:13,529 --> 00:05:16,309
+So you go to Panda, and
+you find out if it's true.
+
+117
+00:05:17,149 --> 00:05:21,869
+Here's Bear, with its year ended
+December 31, and a report dated March 6.
+
+118
+00:05:21,869 --> 00:05:23,769
+You're picking a procedure this time.
+
+119
+00:05:23,929 --> 00:05:25,809
+Ask which stretch each one looks at.
+
+120
+00:05:25,809 --> 00:05:27,749
+Stop the video here, and work it out.
+
+121
+00:05:36,658 --> 00:05:41,638
+The stretch we want starts after
+December 31, and it ends on March 6.
+
+122
+00:05:41,638 --> 00:05:43,878
+And the job there is to look for news.
+
+123
+00:05:43,878 --> 00:05:46,552
+Reading internal audit's
+reports is a good idea,
+
+124
+00:05:46,552 --> 00:05:50,198
+but these stop on December 31,
+just when you should start.
+
+125
+00:05:50,198 --> 00:05:54,178
+Testing January and February has the
+right months, and the wrong job.
+
+126
+00:05:54,358 --> 00:05:56,078
+The opinion's about Year 1.
+
+127
+00:05:56,078 --> 00:06:00,018
+Searching for a year after March 6
+is more than anybody asks of you.
+
+128
+00:06:00,018 --> 00:06:01,758
+You listen, but you don't look.
+
+129
+00:06:02,018 --> 00:06:04,802
+So it's reading the regulators'
+reports and the minutes,
+
+130
+00:06:04,802 --> 00:06:07,058
+all the way to the date of the report.
+
+131
+00:06:07,978 --> 00:06:11,298
+So when news comes late, don't
+start with when you heard it.
+
+132
+00:06:11,298 --> 00:06:12,938
+Ask when it was already true.
+
+133
+00:06:12,938 --> 00:06:15,198
+The full chapter is free on cpabear.com,
+
+134
+00:06:15,198 --> 00:06:17,858
+with practice questions and a simulation.
+
+135
+00:06:17,978 --> 00:06:21,362
+In the next video, we'll draw a
+line round Bear's payroll system,
+
+136
+00:06:21,362 --> 00:06:23,218
+and decide what goes inside.
+
+137
+00:06:23,218 --> 00:06:24,098
+See you there.

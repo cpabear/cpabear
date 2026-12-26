@@ -1,0 +1,677 @@
+1
+00:00:00,685 --> 00:00:02,539
+Say there's a storm in another city,
+
+2
+00:00:02,539 --> 00:00:05,225
+and the power fails in
+one of the buildings.
+
+3
+00:00:05,225 --> 00:00:06,945
+Polar doesn't own that building.
+
+4
+00:00:06,945 --> 00:00:08,625
+Nobody from Polar works there.
+
+5
+00:00:08,625 --> 00:00:11,445
+But Polar's servers are
+inside, and when they stop,
+
+6
+00:00:11,445 --> 00:00:14,985
+1,850 businesses can't open their books.
+
+7
+00:00:14,985 --> 00:00:17,766
+So does that building belong
+in Polar's SOC 2 report,
+
+8
+00:00:17,766 --> 00:00:19,945
+or is it somebody else's problem?
+
+9
+00:00:19,945 --> 00:00:22,996
+In this video, we'll take four
+companies that work for Polar,
+
+10
+00:00:22,996 --> 00:00:24,965
+decide which ones belong in its report,
+
+11
+00:00:24,965 --> 00:00:27,285
+and see the two ways to put them there.
+
+12
+00:00:28,019 --> 00:00:28,976
+Here are the four.
+
+13
+00:00:28,976 --> 00:00:31,176
+Kingfisher runs the two data centers.
+
+14
+00:00:31,176 --> 00:00:34,796
+A subsidiary of Polar's own loads
+the bank files every night.
+
+15
+00:00:34,796 --> 00:00:37,456
+A translator writes the
+help pages in Spanish.
+
+16
+00:00:37,456 --> 00:00:39,816
+And a caterer brings lunch to the office.
+
+17
+00:00:40,276 --> 00:00:44,436
+Ask about each one: is its work part
+of the service that customers get?
+
+18
+00:00:44,556 --> 00:00:45,596
+The servers are.
+
+19
+00:00:45,596 --> 00:00:46,796
+The bank files are.
+
+20
+00:00:46,796 --> 00:00:50,516
+So are the help pages, since customers
+read them inside the software.
+
+21
+00:00:50,516 --> 00:00:53,636
+Lunch isn't, so that's just a
+vendor, and you're done with it.
+
+22
+00:00:53,956 --> 00:00:55,777
+Then ask: to keep its promises,
+
+23
+00:00:55,777 --> 00:00:59,136
+does Polar need that company's
+own controls to work?
+
+24
+00:00:59,656 --> 00:01:01,156
+Kingfisher's, yes.
+
+25
+00:01:01,156 --> 00:01:03,476
+Polar can't guard a door in another city.
+
+26
+00:01:03,476 --> 00:01:05,336
+The subsidiary's, yes.
+
+27
+00:01:05,336 --> 00:01:06,696
+But the translator's?
+
+28
+00:01:06,696 --> 00:01:10,016
+Somebody at Polar reads every
+page before it goes up.
+
+29
+00:01:10,016 --> 00:01:13,396
+If the translator has a bad
+day, Polar catches it alone.
+
+30
+00:01:13,396 --> 00:01:14,796
+So that's a vendor, too.
+
+31
+00:01:14,916 --> 00:01:17,796
+Two yeses make it a
+subservice organization.
+
+32
+00:01:18,607 --> 00:01:20,267
+So Kingfisher's in the picture.
+
+33
+00:01:20,267 --> 00:01:21,427
+Now, how do you show it?
+
+34
+00:01:21,687 --> 00:01:23,360
+Management picks one of two ways,
+
+35
+00:01:23,360 --> 00:01:25,777
+and it picks separately for each company.
+
+36
+00:01:26,007 --> 00:01:27,967
+The first is the carve-out method.
+
+37
+00:01:28,167 --> 00:01:31,047
+Kingfisher's controls
+stay outside the report.
+
+38
+00:01:31,187 --> 00:01:34,387
+Polar's description still names
+it and says what it does.
+
+39
+00:01:34,387 --> 00:01:36,997
+And it lists the controls
+that Polar's counting on,
+
+40
+00:01:36,997 --> 00:01:40,107
+called complementary subservice
+organization controls.
+
+41
+00:01:40,467 --> 00:01:42,987
+Kingfisher keeps strangers
+out of the building.
+
+42
+00:01:42,987 --> 00:01:46,467
+It protects the servers from
+fire, flooding, and power loss.
+
+43
+00:01:46,467 --> 00:01:48,167
+You don't test any of those.
+
+44
+00:01:48,167 --> 00:01:50,817
+What you do test is the way
+that Polar checks on them,
+
+45
+00:01:50,817 --> 00:01:52,807
+since that's Polar's own control.
+
+46
+00:01:53,247 --> 00:01:55,967
+This is the usual way with
+a big hosting company,
+
+47
+00:01:55,967 --> 00:01:59,407
+since it won't open its doors for
+the auditors of every customer.
+
+48
+00:01:59,647 --> 00:02:02,507
+And if Polar's customers want
+to know more about Kingfisher,
+
+49
+00:02:02,507 --> 00:02:05,227
+they ask for Kingfisher's own SOC report.
+
+50
+00:02:05,667 --> 00:02:08,507
+In that one, Kingfisher is
+the service organization,
+
+51
+00:02:08,507 --> 00:02:10,127
+and Polar's just a customer.
+
+52
+00:02:10,327 --> 00:02:13,447
+The names go with the report,
+and not with the company.
+
+53
+00:02:14,161 --> 00:02:16,061
+The second is the inclusive method.
+
+54
+00:02:16,061 --> 00:02:17,821
+The other company comes inside.
+
+55
+00:02:17,821 --> 00:02:21,061
+Management describes Polar's
+controls, and you test them.
+
+56
+00:02:21,061 --> 00:02:24,433
+It describes the subsidiary's,
+too, and you test those as well,
+
+57
+00:02:24,433 --> 00:02:25,781
+all in one report.
+
+58
+00:02:26,021 --> 00:02:28,981
+Kingfisher can stay carved
+out in that same report.
+
+59
+00:02:28,981 --> 00:02:30,761
+But this way asks for more.
+
+60
+00:02:30,761 --> 00:02:34,201
+The subsidiary's management
+has to sign its own assertion.
+
+61
+00:02:34,201 --> 00:02:36,501
+And you have to be independent
+of the subsidiary,
+
+62
+00:02:36,501 --> 00:02:38,221
+the way that you are of Polar.
+
+63
+00:02:38,221 --> 00:02:39,901
+With a carve-out, you don't.
+
+64
+00:02:40,081 --> 00:02:42,725
+So it only works with a company
+that's willing to open up,
+
+65
+00:02:42,725 --> 00:02:44,961
+and that's usually one in the same group.
+
+66
+00:02:45,820 --> 00:02:47,719
+Let's go back to that check on Kingfisher,
+
+67
+00:02:47,719 --> 00:02:49,874
+because this is where it often goes wrong.
+
+68
+00:02:49,874 --> 00:02:51,494
+You ask how Polar does it.
+
+69
+00:02:51,494 --> 00:02:55,494
+The vendor manager opens a folder,
+and there it is: Kingfisher's report.
+
+70
+00:02:55,494 --> 00:02:59,074
+It came by email, somebody wrote
+back "thanks," and saved it.
+
+71
+00:02:59,074 --> 00:03:00,214
+Is that a control?
+
+72
+00:03:01,022 --> 00:03:01,682
+No.
+
+73
+00:03:01,682 --> 00:03:02,642
+Nobody read it.
+
+74
+00:03:02,642 --> 00:03:04,935
+If it said that anybody can
+walk into the building,
+
+75
+00:03:04,935 --> 00:03:06,482
+Polar still wouldn't know.
+
+76
+00:03:06,642 --> 00:03:08,162
+Here's one that you can test.
+
+77
+00:03:08,162 --> 00:03:09,459
+Somebody reads the report,
+
+78
+00:03:09,459 --> 00:03:12,742
+and makes sure that it covers
+the buildings that Polar uses.
+
+79
+00:03:12,902 --> 00:03:15,822
+They look at each deviation,
+and what it means for Polar.
+
+80
+00:03:15,822 --> 00:03:17,802
+They check that Polar does its own part.
+
+81
+00:03:17,802 --> 00:03:20,122
+And they write it down,
+and somebody approves it.
+
+82
+00:03:20,962 --> 00:03:23,742
+Now it's November, and you're
+in the middle of testing.
+
+83
+00:03:23,902 --> 00:03:24,982
+A letter comes in.
+
+84
+00:03:25,322 --> 00:03:28,202
+Polar would like to carve out
+the subsidiary after all.
+
+85
+00:03:28,462 --> 00:03:31,442
+Management picks the
+method, so can it do that?
+
+86
+00:03:31,442 --> 00:03:32,222
+Ask why.
+
+87
+00:03:32,502 --> 00:03:34,602
+Did something change at the subsidiary?
+
+88
+00:03:34,602 --> 00:03:35,662
+No, nothing.
+
+89
+00:03:35,822 --> 00:03:36,882
+So what's new?
+
+90
+00:03:36,882 --> 00:03:37,662
+You are.
+
+91
+00:03:37,922 --> 00:03:41,642
+You've just found deviations there,
+in who can get into the bank files.
+
+92
+00:03:41,862 --> 00:03:42,982
+Put it on a line.
+
+93
+00:03:43,282 --> 00:03:46,682
+In January, everybody agreed
+on the inclusive method.
+
+94
+00:03:46,982 --> 00:03:49,682
+Late in October, you found the deviations.
+
+95
+00:03:49,802 --> 00:03:52,002
+And two weeks later, here's the letter.
+
+96
+00:03:52,302 --> 00:03:54,344
+If the subsidiary's carved out now,
+
+97
+00:03:54,344 --> 00:03:57,182
+those deviations disappear
+from the report.
+
+98
+00:03:57,522 --> 00:04:00,512
+A change like this needs a
+reasonable justification,
+
+99
+00:04:00,512 --> 00:04:02,942
+and hiding what you found isn't one.
+
+100
+00:04:03,202 --> 00:04:04,602
+So you say no.
+
+101
+00:04:04,842 --> 00:04:08,042
+And if Polar won't let you finish
+the job that it agreed to,
+
+102
+00:04:08,042 --> 00:04:10,382
+you withdraw, where the law lets you.
+
+103
+00:04:11,229 --> 00:04:13,769
+Here's how the two look to
+somebody who reads the report.
+
+104
+00:04:13,769 --> 00:04:15,424
+With a carve-out, they see a name,
+
+105
+00:04:15,424 --> 00:04:17,829
+and the controls that Polar's counting on.
+
+106
+00:04:17,829 --> 00:04:20,989
+With the inclusive method, they
+see the other company's controls.
+
+107
+00:04:21,129 --> 00:04:22,829
+One assertion, or two.
+
+108
+00:04:22,829 --> 00:04:26,809
+Your tests cover only how Polar checks
+on it, or its own controls, too.
+
+109
+00:04:26,809 --> 00:04:29,569
+And with a carve-out, there's
+an "if" in your opinion.
+
+110
+00:04:29,569 --> 00:04:33,209
+Polar's controls did their job,
+if Kingfisher's did theirs.
+
+111
+00:04:33,209 --> 00:04:36,189
+With the inclusive method,
+your opinion covers both.
+
+112
+00:04:37,088 --> 00:04:39,008
+You try it with a different company.
+
+113
+00:04:39,008 --> 00:04:41,848
+Kodiak handles insurance
+claims for its clients.
+
+114
+00:04:41,968 --> 00:04:44,307
+One company prints the
+checks, and mails them,
+
+115
+00:04:44,307 --> 00:04:46,548
+and nobody at Kodiak sees them again.
+
+116
+00:04:46,688 --> 00:04:49,308
+Bear runs the payroll
+for Kodiak's own people.
+
+117
+00:04:49,308 --> 00:04:51,235
+And a doctor looks at the hard claims,
+
+118
+00:04:51,235 --> 00:04:54,008
+and then Kodiak's staff
+go over every one again.
+
+119
+00:04:54,128 --> 00:04:56,868
+Which of them are
+subservice organizations?
+
+120
+00:04:56,868 --> 00:04:58,948
+Stop the video here, and work it out.
+
+121
+00:05:06,723 --> 00:05:08,943
+The checks are part of
+what clients pay for,
+
+122
+00:05:08,943 --> 00:05:11,163
+and nobody at Kodiak
+would catch a wrong one,
+
+123
+00:05:11,163 --> 00:05:13,603
+so that's a subservice organization.
+
+124
+00:05:13,743 --> 00:05:16,403
+Bear is a service
+organization, and a big one.
+
+125
+00:05:16,403 --> 00:05:18,483
+But it isn't part of the claims service.
+
+126
+00:05:18,483 --> 00:05:20,303
+For this report, it's a vendor.
+
+127
+00:05:20,463 --> 00:05:24,263
+The doctor's work is part of the
+service, but Kodiak goes over all of it,
+
+128
+00:05:24,263 --> 00:05:25,943
+so that's a vendor, too.
+
+129
+00:05:26,809 --> 00:05:28,209
+Now it's Bear's turn.
+
+130
+00:05:28,209 --> 00:05:29,923
+It runs payroll, it has four vendors,
+
+131
+00:05:29,923 --> 00:05:32,849
+and three of them have something
+to do with its clients.
+
+132
+00:05:32,849 --> 00:05:34,829
+Put both questions to each one.
+
+133
+00:05:34,829 --> 00:05:36,829
+Stop the video here, and work it out.
+
+134
+00:05:45,736 --> 00:05:48,576
+First, whose work is part
+of the payroll service?
+
+135
+00:05:48,576 --> 00:05:49,716
+The cleaners' isn't.
+
+136
+00:05:49,716 --> 00:05:52,996
+The law firm's isn't, even
+though its work goes to clients.
+
+137
+00:05:53,116 --> 00:05:55,916
+A contract about the
+service isn't the service.
+
+138
+00:05:55,916 --> 00:05:57,036
+That leaves two.
+
+139
+00:05:57,036 --> 00:05:58,996
+Whose controls does Bear need?
+
+140
+00:05:58,996 --> 00:06:00,814
+The data entry firm types in the hours,
+
+141
+00:06:00,814 --> 00:06:02,856
+and that's certainly part of payroll.
+
+142
+00:06:02,856 --> 00:06:06,576
+But Bear checks every batch
+against the client's own totals.
+
+143
+00:06:06,576 --> 00:06:10,156
+If the firm makes a mistake,
+Bear finds it without any help.
+
+144
+00:06:10,156 --> 00:06:11,916
+So it's the data center.
+
+145
+00:06:11,916 --> 00:06:14,136
+Bear can't lock those doors by itself.
+
+146
+00:06:15,078 --> 00:06:17,778
+So being important to a
+company isn't enough.
+
+147
+00:06:17,778 --> 00:06:20,738
+Ask if it's part of the service,
+and if you need its controls.
+
+148
+00:06:20,738 --> 00:06:23,158
+The full chapter is free on cpabear.com,
+
+149
+00:06:23,158 --> 00:06:26,038
+with practice questions and a simulation.
+
+150
+00:06:26,038 --> 00:06:29,633
+In the next video, we'll look at the
+controls that nobody at Polar or
+
+151
+00:06:29,633 --> 00:06:32,458
+Kingfisher can do, because
+they belong to the customer.
+
+152
+00:06:32,458 --> 00:06:33,218
+See you there.
