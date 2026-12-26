@@ -10,6 +10,7 @@ The video series that teaches the textbook, section by section: FAR first, then 
 | `WRITING.md` | The brief for writing a script, and for checking one |
 | `PROGRESS.md` | Which videos still need the voice, what it takes, and how to do it |
 | `tools/` | `check.py` builds a draft and lists what to fix in it, `listen.py` transcribes the narration and lists where it differs from the script, `sim.mjs` opens a simulation to take its picture, and `voices.py` makes a small copy of the recordings |
+| `PRONUNCIATION.md` | How names and acronyms are said (AUD, REG, SOC 2), for any voice. Read it before voicing anything |
 | `narrate.py` | Voices a script, times it, and writes the captions |
 | `build.mjs` | Lays the screens out to the narration's times, checks them, and writes a [HyperFrames](https://hyperframes.heygen.com/) composition |
 | `render.mjs` | Renders the composition to an MP4 |
@@ -106,6 +107,7 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 - **Details.** `number` is the video's number in `list.json`. `bear` is the picture on the title card (`bear-<name>.webp` in `apps/web/static/img`; use one that fits the topic). `strip: Contract | Obligations | Price` names steps that stay along the top. ` // ` in `title` says where the title card breaks it. `question:` and `links:` (the line under cpabear.com at the end) replace what the list and the chapter give.
 - **The wave.** A board with 200 pixels or more to spare gets the website's short wave before its last part, which sets the takeaway apart from the figure, but not after words that lead into a figure or before a caption. A board with room that gets none, and has two sections side by side, has the wave upright between them in place of the thin line. A wave gets more room around it than a line does. A board never has both. `build.mjs` adds them (`ROOMY`), so a script never asks for one.
 - **Cues.** A word in square brackets, such as `[dr]`, is not spoken. It marks the moment that `@dr` on the screen happens. Put it just before the words it belongs to. Use a name once in a scene. `start`, `end`, and `pause` are taken. `[pause 1.5]` is a silence, in any scene, such as to let the viewer answer first.
+- **Names and acronyms.** The voice should say them as working accountants do: [PRONUNCIATION.md](PRONUNCIATION.md) has the list. When a script brings in a new one, look up how people say it, add it there, and add it to `SPOKEN` or `KNOWN` in `narrate.py`.
 - **Numbers.** Write them as figures: `$1,800`, `$2.5 million`, `90%`, `October 1`, `1/3`. The voice reads them out, and the captions keep the figures. Where it would read something wrong, write `{as written|as spoken}`, such as `{Topic 842|Topic eight forty-two}`. Names it gets wrong everywhere go in `SPOKEN` in `narrate.py`.
 - **Characters.** The rules in [AGENTS.md](../AGENTS.md) hold: no dashes other than hyphens, no arrows, no curly quotes, and three periods in place of the ellipsis character. `×`, `÷`, and `=` are fine on screen, but write them as words in the narration.
 
