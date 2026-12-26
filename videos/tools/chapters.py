@@ -171,12 +171,12 @@ def make(chapter, draft):
         run("node", VIDEOS / "render.mjs", name, piece, "--to", f"{length / FPS - 0.001:.4f}")
         audio, rate = sf.read(build / "narration.wav", dtype="float32", always_2d=True); assert rate == RATE
         audio = audio[: length * RATE // FPS]; sound.append(np.pad(audio, ((0, length * RATE // FPS - len(audio)), (0, 0))))
-        begins = frames / FPS; marks.append((begins, f"{v['number']} {v['title']}")); pieces.append(piece)
+        begins = frames / FPS; marks.append((begins, f"{v['number']} {v['title']}")); pieces.append((piece, length / FPS))
         words += [(a + begins, min(b, length / FPS) + begins, text) for a, b, text in captions((build if draft else folder) / "captions.srt") if a < length / FPS]
         frames += length
     srt = out.with_suffix(".srt"); srt.write_text("\n".join(f"{i}\n{narrate.stamp(a)} --> {narrate.stamp(b)}\n{t}\n" for i, (a, b, t) in enumerate(words, 1)))
     wav, order, meta = OUT / "sound.wav", OUT / "pieces.txt", OUT / "marks.txt"
-    sf.write(wav, np.concatenate(sound), RATE); order.write_text("".join(f"file '{p}'\n" for p in pieces))
+    sf.write(wav, np.concatenate(sound), RATE); order.write_text("".join(f"file '{p}'\nduration {s:.6f}\n" for p, s in pieces))
     ends = [round(a * 1000) for a, _ in marks[1:]] + [round(frames / FPS * 1000)]
     safe = lambda text: re.sub(r"([=;#\\])", r"\\\1", text)
     meta.write_text(f";FFMETADATA1\ntitle={safe(chapter['name'])}\n" + "".join(f"[CHAPTER]\nTIMEBASE=1/1000\nSTART={round(a * 1000)}\nEND={end}\ntitle={safe(t)}\n" for (a, t), end in zip(marks, ends)))
@@ -186,7 +186,7 @@ def make(chapter, draft):
     video, audio = (next(s for s in probe if s["codec_type"] == kind) for kind in ("video", "audio"))
     if (video["width"], video["height"], int(video["nb_read_packets"])) != (1920, 1080, frames): sys.exit(f"{out.name}: {video}, and {frames} frames were expected")
     if abs(float(video["duration"]) - frames / FPS) > 0.05 or abs(float(audio["duration"]) - frames / FPS) > 0.05: sys.exit(f"{out.name}: the picture lasts {video['duration']} s and the sound {audio['duration']}, not {frames / FPS:.2f}")
-    for file in (*pieces, wav, order, meta): file.unlink()
+    for file in (*(p for p, _ in pieces), wav, order, meta): file.unlink()
     out.with_suffix(".json").write_text(json.dumps({chapter["key"]: {
         "made from": os.environ.get("MADE_FROM"), "commit": os.environ.get("GITHUB_SHA"), "on": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"),
         "seconds": round(frames / FPS, 1), "bytes": out.stat().st_size, "videos": [[clock(a), t] for a, t in marks]}}, indent=1))
@@ -224,7 +224,7 @@ def notes():
             m = made[c["key"]]; lines.append(f"| {link(c['key'] + '.mp4', c['name'])} | {clock(m['seconds'])} | {m['bytes'] / 1e6:.0f} MB | {link(c['key'] + '.srt', 'SRT')} | {m['on']} |")
         if later := [c["name"] for c in own if c["key"] not in made]: lines += ["", f"**Still to come ({len(later)}):** {'; '.join(later)}."]
         lines += ["", "The narration is a generated voice. The captions are also inside each video, off until you turn them on in your player.", "",
-                  "Follows the 2027 CPA Exam Blueprints. The videos are under [CC BY-NC 4.0](https://cpabear.com/license), and are not affiliated with or endorsed by the AICPA, NASBA, or Prometric.", "", "## What is in each video", ""]
+                  "Follows the 2027 CPA Exam Blueprints. CPA Bear is not affiliated with or endorsed by the AICPA, NASBA, or Prometric. [How its content, name, and bears may be used](https://cpabear.com/license)", "", "## What is in each video", ""]
         for c in ready: lines += [f"**[{c['name']}](https://cpabear.com{c['page']})**", "", "```text", *(f"{at} {name}" for at, name in made[c["key"]]["videos"]), "```", ""]
         with tempfile.TemporaryDirectory() as tmp:
             text, record = Path(tmp) / "notes.md", Path(tmp) / MADE
