@@ -836,7 +836,7 @@ const board = (lines, start, end, last) => {
     // strip 2, and later strip done 2 @cue The result
     const m = /^(done )?(\d)\s*(.*)$/.exec(b.args);
     const [time, text] = takeCue(m[3]);
-    stripHTML.push({ step: Number(m[2]), done: Boolean(m[1]), time: time ?? begin, text });
+    stripHTML.push({ step: Number(m[2]), done: Boolean(m[1]), time: time ?? begin, begin, text });
   }
   const drawn = (list, width) => list.map((b) => {
     const [time, args] = takeCue(b.args);
@@ -948,9 +948,10 @@ for (const s of scenes) for (const cue of Object.keys(CUES.scenes[s.id])) if (![
 const first = CUES.scenes[scenes[0].id], lastScene = CUES.scenes[scenes.at(-1).id];
 let strip = "";
 if (strips && stripHTML.length) {
-  const from = Math.min(...stripHTML.map((s) => s.time));
   const until = CUES.scenes.question?.start ?? lastScene.start;
-  const starts = strips.map((_, i) => (stripHTML.find((s) => s.step === i + 1 && !s.done) ?? stripHTML.find((s) => s.step === i + 1))?.time);
+  // A step with only a "done" line starts with that line's board, not when its result is said.
+  const starts = strips.map((_, i) => stripHTML.find((s) => s.step === i + 1 && !s.done)?.time ?? stripHTML.find((s) => s.step === i + 1)?.begin);
+  const from = Math.min(...stripHTML.map((s) => s.time), ...starts.filter(Boolean));
   // Dots run from one circle to the next, and a straight black line covers them as the next step begins.
   const run = 1720 / strips.length - 60, gaps = Math.round((run - 8) / 18);
   const dots = `<svg width="${run.toFixed(1)}" height="8">${Array.from({ length: gaps + 1 }, (_, n) => `<circle cx="${(4 + (n * (run - 8)) / gaps).toFixed(1)}" cy="4" r="4" />`).join("")}</svg>`;
