@@ -27,21 +27,21 @@ It's ten past two in the morning, and the night shift's working at Bear. Before 
 # Two of these three get somewhere
 svg h=590
 <g data-at="a1!"><icon name="store" x="190" y="6" size="72" /><text x="190" y="118" text-anchor="middle" font-weight="500">A client</text><text x="190" y="160" class="ax" text-anchor="middle">The portal is down</text></g>
-<path data-at="a2!" data-fx="draw" pathLength="1000" stroke-dasharray="1000" d="M260 42H630" fill="none" stroke="var(--green)" stroke-width="6" />
+<road y="42" from="265" to="625" class="green" data-at="a2" />
 <g data-at="a2!"><icon name="headset" x="700" y="6" size="72" /><text x="700" y="118" text-anchor="middle" font-weight="500">Service line</text></g>
-<path data-at="a3!" data-fx="draw" pathLength="1000" stroke-dasharray="1000" d="M770 42H1060" fill="none" stroke="var(--green)" stroke-width="6" />
+<road y="42" from="775" to="1055" class="green" data-at="a3" />
 <g data-at="a3!"><icon name="wrench" x="1130" y="6" size="72" /><text x="1130" y="118" text-anchor="middle" font-weight="500">Operations</text></g>
-<path data-at="a4!" data-fx="draw" pathLength="1000" stroke-dasharray="1000" d="M1200 42H1460" fill="none" stroke="var(--green)" stroke-width="6" />
+<road y="42" from="1205" to="1455" class="green" data-at="a4" />
 <g data-at="a4!"><icon name="circle-check" x="1530" y="6" size="72" /><text x="1530" y="118" text-anchor="middle" font-weight="500">Fixed</text></g>
 <g data-at="b1!"><icon name="user" x="190" y="216" size="72" /><text x="190" y="328" text-anchor="middle" font-weight="500">A day clerk</text><text x="190" y="370" class="ax" text-anchor="middle">Someone who left signed in</text></g>
-<path data-at="b2!" data-fx="draw" pathLength="1000" stroke-dasharray="1000" d="M260 252H630" fill="none" stroke="var(--green)" stroke-width="6" />
+<road y="252" from="265" to="625" class="green" data-at="b2" />
 <g data-at="b2!"><icon name="user-cog" x="700" y="216" size="72" /><text x="700" y="328" text-anchor="middle" font-weight="500">Shift supervisor</text></g>
-<path data-at="b3!" data-fx="draw" pathLength="1000" stroke-dasharray="1000" d="M770 252H1060" fill="none" stroke="var(--green)" stroke-width="6" />
+<road y="252" from="775" to="1055" class="green" data-at="b3" />
 <g data-at="b3!"><icon name="shield" x="1130" y="216" size="72" /><text x="1130" y="328" text-anchor="middle" font-weight="500">Security team</text></g>
-<path data-at="b4!" data-fx="draw" pathLength="1000" stroke-dasharray="1000" d="M1200 252H1460" fill="none" stroke="var(--green)" stroke-width="6" />
+<road y="252" from="1205" to="1455" class="green" data-at="b4" />
 <g data-at="b4!"><icon name="circle-check" x="1530" y="216" size="72" /><text x="1530" y="328" text-anchor="middle" font-weight="500">Login shut off</text></g>
 <g data-at="c1!"><icon name="user" x="190" y="426" size="72" /><text x="190" y="538" text-anchor="middle" font-weight="500">The night clerk</text><text x="190" y="580" class="ax" text-anchor="middle">My supervisor is faking it</text></g>
-<path data-at="c2!" data-fx="draw" pathLength="1000" stroke-dasharray="1000" d="M260 462H630" fill="none" stroke="var(--green)" stroke-width="6" />
+<road y="462" from="265" to="625" class="green" data-at="c2" />
 <g data-at="c2!"><icon name="user-cog" x="700" y="426" size="72" /><text x="700" y="538" text-anchor="middle" font-weight="500">Shift supervisor</text></g>
 <g data-at="c3!"><text x="800" y="474" class="ax">It stops here</text></g>
 ```
@@ -54,16 +54,16 @@ Here are all three. [a1] A client says that the portal's down. [a2] That goes to
 # A second way, for when the first one is the problem
 svg h=510
 <icon name="user" x="170" y="300" size="72" /><text x="170" y="412" text-anchor="middle" font-weight="500">The night clerk</text>
-<path d="M240 336H590" fill="none" stroke="var(--ahead)" stroke-width="5" />
+<road y="336" from="245" to="585" data-at="h1-11.6" />
 <icon name="user-cog" x="660" y="300" size="72" /><text x="660" y="412" text-anchor="middle" font-weight="500">Shift supervisor</text>
-<path d="M730 336H1020" fill="none" stroke="var(--ahead)" stroke-width="5" />
+<road y="336" from="735" to="1015" data-at="h1-11.6" />
 <icon name="briefcase" x="1090" y="300" size="72" /><text x="1090" y="412" text-anchor="middle" font-weight="500">The manager</text>
 <text x="660" y="500" class="ax" text-anchor="middle">The normal way</text>
-<path data-at="h1!" data-fx="draw" pathLength="1000" stroke-dasharray="1000" d="M190 280C240 120 480 60 780 56" fill="none" stroke="var(--green)" stroke-width="7" />
-<g data-at="sk"><text x="875" y="256" class="ax" text-anchor="middle">Neither one hears about it first</text></g>
-<g data-at="sep"><text x="850" y="176" class="ax" text-anchor="middle">A separate line</text></g>
+<road curve="190 270 240 120 480 60 770 56" class="green" data-at="h1" />
+<g data-at="sk!"><text x="875" y="256" class="ax" text-anchor="middle">Neither one hears about it first</text></g>
+<g data-at="sep!"><text x="850" y="176" class="ax" text-anchor="middle">A separate line</text></g>
 <g data-at="h1!"><icon name="phone" x="850" y="20" size="72" /><text x="850" y="132" text-anchor="middle" font-weight="500">Outside hotline</text></g>
-<path data-at="h2!" data-fx="draw" pathLength="1000" stroke-dasharray="1000" d="M920 56C1180 60 1400 120 1480 280" fill="none" stroke="var(--green)" stroke-width="7" />
+<road curve="930 56 1180 60 1400 120 1484 270" class="green" data-at="h2" />
 <g data-at="h2!"><icon name="landmark" x="1500" y="300" size="72" /><text x="1500" y="412" text-anchor="middle" font-weight="500">Audit committee</text><text x="1500" y="454" class="ax" text-anchor="middle">The chair</text></g>
 ```
 

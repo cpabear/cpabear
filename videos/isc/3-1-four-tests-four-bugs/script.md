@@ -79,7 +79,7 @@ svg h=250
 <g data-at="cents" data-fx="fade"><text x="210" y="236" class="ax" text-anchor="middle">Counts in cents: $20</text></g>
 <g data-at="read" data-fx="fade"><text x="1470" y="236" class="ax" text-anchor="middle">Counts in dollars: $2,000</text></g>
 [left 50]
-note @alone! Each one alone ;; Passes its own test
+note @alone Each one alone ;; Passes its own test
 [right]
 note @tog The two together ;; @off Off by $1,980
 ```

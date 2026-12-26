@@ -106,7 +106,8 @@ So let's split Morgan's check in two. Grizzly pays [mar] $40,000 on March 31, [s
 table Grizzly's E&P | Balance | Does it count?
 - @old Accumulated, from earlier years | ($100,000) | @no! No, ignore it
 - @cur Current, for 2026 | 40,000 | @yes! Yes
-text @d! Of the $100,000 check, ==@d+0.6 $40,000 is a dividend==
+text @cur+2.6 Morgan gets one check, for $100,000
+text @d! ==@d+0.6 $40,000 is a dividend==
 small @rest! Then $30,000 of basis, and a $30,000 gain
 ```
 

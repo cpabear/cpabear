@@ -167,31 +167,31 @@ svg h=570
 <rect x="734" y="112" width="142" height="80" rx="6" style="fill:var(--green);fill-opacity:0.42" />
 <rect x="734" y="24" width="142" height="80" rx="6" style="fill:var(--green);fill-opacity:0.42" />
 <g data-at="k" data-fx="fade" data-hide="1"><circle cx="655.0" cy="152.0" r="35" fill="#ffffff" stroke="var(--text)" stroke-width="5" /></g>
-<text x="205.0" y="429.0" text-anchor="middle" class="ax" style="font-size:36px">1</text>
-<text x="205.0" y="341.0" text-anchor="middle" class="ax" style="font-size:36px">2</text>
-<text x="205.0" y="253.0" text-anchor="middle" class="ax" style="font-size:36px">3</text>
-<text x="205.0" y="165.0" text-anchor="middle" class="ax" style="font-size:36px">4</text>
-<text x="205.0" y="77.0" text-anchor="middle" class="ax" style="font-size:36px">5</text>
-<text x="355.0" y="429.0" text-anchor="middle" class="ax" style="font-size:36px">2</text>
-<text x="355.0" y="341.0" text-anchor="middle" class="ax" style="font-size:36px">4</text>
-<text x="355.0" y="253.0" text-anchor="middle" class="ax" style="font-size:36px">6</text>
-<text x="355.0" y="165.0" text-anchor="middle" class="ax" style="font-size:36px">8</text>
-<text x="355.0" y="77.0" text-anchor="middle" class="ax" style="font-size:36px">10</text>
-<text x="505.0" y="429.0" text-anchor="middle" class="ax" style="font-size:36px">3</text>
-<text x="505.0" y="341.0" text-anchor="middle" class="ax" style="font-size:36px">6</text>
-<text x="505.0" y="253.0" text-anchor="middle" class="ax" style="font-size:36px">9</text>
-<text x="505.0" y="165.0" text-anchor="middle" class="ax" style="font-size:36px">12</text>
-<text x="505.0" y="77.0" text-anchor="middle" class="ax" style="font-size:36px">15</text>
-<text x="655.0" y="429.0" text-anchor="middle" class="ax" style="font-size:36px">4</text>
-<text x="655.0" y="341.0" text-anchor="middle" class="ax" style="font-size:36px">8</text>
-<text x="655.0" y="253.0" text-anchor="middle" class="ax" style="font-size:36px">12</text>
-<text x="655.0" y="165.0" text-anchor="middle" class="ax" style="font-size:36px">16</text>
-<text x="655.0" y="77.0" text-anchor="middle" class="ax" style="font-size:36px">20</text>
-<text x="805.0" y="429.0" text-anchor="middle" class="ax" style="font-size:36px">5</text>
-<text x="805.0" y="341.0" text-anchor="middle" class="ax" style="font-size:36px">10</text>
-<text x="805.0" y="253.0" text-anchor="middle" class="ax" style="font-size:36px">15</text>
-<text x="805.0" y="165.0" text-anchor="middle" class="ax" style="font-size:36px">20</text>
-<text x="805.0" y="77.0" text-anchor="middle" class="ax" style="font-size:36px">25</text>
+<text x="205.0" y="429.0" text-anchor="middle" style="font-size:36px">1</text>
+<text x="205.0" y="341.0" text-anchor="middle" style="font-size:36px">2</text>
+<text x="205.0" y="253.0" text-anchor="middle" style="font-size:36px">3</text>
+<text x="205.0" y="165.0" text-anchor="middle" style="font-size:36px">4</text>
+<text x="205.0" y="77.0" text-anchor="middle" style="font-size:36px">5</text>
+<text x="355.0" y="429.0" text-anchor="middle" style="font-size:36px">2</text>
+<text x="355.0" y="341.0" text-anchor="middle" style="font-size:36px">4</text>
+<text x="355.0" y="253.0" text-anchor="middle" style="font-size:36px">6</text>
+<text x="355.0" y="165.0" text-anchor="middle" style="font-size:36px">8</text>
+<text x="355.0" y="77.0" text-anchor="middle" style="font-size:36px">10</text>
+<text x="505.0" y="429.0" text-anchor="middle" style="font-size:36px">3</text>
+<text x="505.0" y="341.0" text-anchor="middle" style="font-size:36px">6</text>
+<text x="505.0" y="253.0" text-anchor="middle" style="font-size:36px">9</text>
+<text x="505.0" y="165.0" text-anchor="middle" style="font-size:36px">12</text>
+<text x="505.0" y="77.0" text-anchor="middle" style="font-size:36px">15</text>
+<text x="655.0" y="429.0" text-anchor="middle" style="font-size:36px">4</text>
+<text x="655.0" y="341.0" text-anchor="middle" style="font-size:36px">8</text>
+<text x="655.0" y="253.0" text-anchor="middle" style="font-size:36px">12</text>
+<text x="655.0" y="165.0" text-anchor="middle" style="font-size:36px">16</text>
+<text x="655.0" y="77.0" text-anchor="middle" style="font-size:36px">20</text>
+<text x="805.0" y="429.0" text-anchor="middle" style="font-size:36px">5</text>
+<text x="805.0" y="341.0" text-anchor="middle" style="font-size:36px">10</text>
+<text x="805.0" y="253.0" text-anchor="middle" style="font-size:36px">15</text>
+<text x="805.0" y="165.0" text-anchor="middle" style="font-size:36px">20</text>
+<text x="805.0" y="77.0" text-anchor="middle" style="font-size:36px">25</text>
 <text x="96" y="429.0" text-anchor="middle" style="font-size:36px">1</text>
 <text x="205.0" y="506" text-anchor="middle" style="font-size:36px">1</text>
 <text x="96" y="341.0" text-anchor="middle" style="font-size:36px">2</text>
@@ -238,31 +238,31 @@ svg h=570
 <circle cx="655.0" cy="152.0" r="35" fill="#ffffff" stroke="var(--text)" stroke-width="3" stroke-dasharray="8 7" />
 <g data-at="mv+0.7" data-fx="fade" data-hide="1"><circle cx="355.0" cy="152.0" r="35" fill="#ffffff" stroke="var(--text)" stroke-width="5" /></g>
 <g data-at="ts+0.6" data-fx="fade" data-hide="1"><circle cx="655.0" cy="416.0" r="35" fill="#ffffff" stroke="var(--text)" stroke-width="5" /></g>
-<text x="205.0" y="429.0" text-anchor="middle" class="ax" style="font-size:36px">1</text>
-<text x="205.0" y="341.0" text-anchor="middle" class="ax" style="font-size:36px">2</text>
-<text x="205.0" y="253.0" text-anchor="middle" class="ax" style="font-size:36px">3</text>
-<text x="205.0" y="165.0" text-anchor="middle" class="ax" style="font-size:36px">4</text>
-<text x="205.0" y="77.0" text-anchor="middle" class="ax" style="font-size:36px">5</text>
-<text x="355.0" y="429.0" text-anchor="middle" class="ax" style="font-size:36px">2</text>
-<text x="355.0" y="341.0" text-anchor="middle" class="ax" style="font-size:36px">4</text>
-<text x="355.0" y="253.0" text-anchor="middle" class="ax" style="font-size:36px">6</text>
-<text x="355.0" y="165.0" text-anchor="middle" class="ax" style="font-size:36px">8</text>
-<text x="355.0" y="77.0" text-anchor="middle" class="ax" style="font-size:36px">10</text>
-<text x="505.0" y="429.0" text-anchor="middle" class="ax" style="font-size:36px">3</text>
-<text x="505.0" y="341.0" text-anchor="middle" class="ax" style="font-size:36px">6</text>
-<text x="505.0" y="253.0" text-anchor="middle" class="ax" style="font-size:36px">9</text>
-<text x="505.0" y="165.0" text-anchor="middle" class="ax" style="font-size:36px">12</text>
-<text x="505.0" y="77.0" text-anchor="middle" class="ax" style="font-size:36px">15</text>
-<text x="655.0" y="429.0" text-anchor="middle" class="ax" style="font-size:36px">4</text>
-<text x="655.0" y="341.0" text-anchor="middle" class="ax" style="font-size:36px">8</text>
-<text x="655.0" y="253.0" text-anchor="middle" class="ax" style="font-size:36px">12</text>
-<text x="655.0" y="165.0" text-anchor="middle" class="ax" style="font-size:36px">16</text>
-<text x="655.0" y="77.0" text-anchor="middle" class="ax" style="font-size:36px">20</text>
-<text x="805.0" y="429.0" text-anchor="middle" class="ax" style="font-size:36px">5</text>
-<text x="805.0" y="341.0" text-anchor="middle" class="ax" style="font-size:36px">10</text>
-<text x="805.0" y="253.0" text-anchor="middle" class="ax" style="font-size:36px">15</text>
-<text x="805.0" y="165.0" text-anchor="middle" class="ax" style="font-size:36px">20</text>
-<text x="805.0" y="77.0" text-anchor="middle" class="ax" style="font-size:36px">25</text>
+<text x="205.0" y="429.0" text-anchor="middle" style="font-size:36px">1</text>
+<text x="205.0" y="341.0" text-anchor="middle" style="font-size:36px">2</text>
+<text x="205.0" y="253.0" text-anchor="middle" style="font-size:36px">3</text>
+<text x="205.0" y="165.0" text-anchor="middle" style="font-size:36px">4</text>
+<text x="205.0" y="77.0" text-anchor="middle" style="font-size:36px">5</text>
+<text x="355.0" y="429.0" text-anchor="middle" style="font-size:36px">2</text>
+<text x="355.0" y="341.0" text-anchor="middle" style="font-size:36px">4</text>
+<text x="355.0" y="253.0" text-anchor="middle" style="font-size:36px">6</text>
+<text x="355.0" y="165.0" text-anchor="middle" style="font-size:36px">8</text>
+<text x="355.0" y="77.0" text-anchor="middle" style="font-size:36px">10</text>
+<text x="505.0" y="429.0" text-anchor="middle" style="font-size:36px">3</text>
+<text x="505.0" y="341.0" text-anchor="middle" style="font-size:36px">6</text>
+<text x="505.0" y="253.0" text-anchor="middle" style="font-size:36px">9</text>
+<text x="505.0" y="165.0" text-anchor="middle" style="font-size:36px">12</text>
+<text x="505.0" y="77.0" text-anchor="middle" style="font-size:36px">15</text>
+<text x="655.0" y="429.0" text-anchor="middle" style="font-size:36px">4</text>
+<text x="655.0" y="341.0" text-anchor="middle" style="font-size:36px">8</text>
+<text x="655.0" y="253.0" text-anchor="middle" style="font-size:36px">12</text>
+<text x="655.0" y="165.0" text-anchor="middle" style="font-size:36px">16</text>
+<text x="655.0" y="77.0" text-anchor="middle" style="font-size:36px">20</text>
+<text x="805.0" y="429.0" text-anchor="middle" style="font-size:36px">5</text>
+<text x="805.0" y="341.0" text-anchor="middle" style="font-size:36px">10</text>
+<text x="805.0" y="253.0" text-anchor="middle" style="font-size:36px">15</text>
+<text x="805.0" y="165.0" text-anchor="middle" style="font-size:36px">20</text>
+<text x="805.0" y="77.0" text-anchor="middle" style="font-size:36px">25</text>
 <text x="96" y="429.0" text-anchor="middle" style="font-size:36px">1</text>
 <text x="205.0" y="506" text-anchor="middle" style="font-size:36px">1</text>
 <text x="96" y="341.0" text-anchor="middle" style="font-size:36px">2</text>

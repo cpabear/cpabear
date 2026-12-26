@@ -57,11 +57,12 @@ table tight Kind of income | Foreign tax | Lid
 --- @draw
 # One basket is too full, and one has room
 svg h=510
+<path d="M90 420H1680" stroke="var(--text)" stroke-width="3" />
 <g data-at="b1"><column x="120" y="168" width="240" height="252" class="green" /><text x="430" y="312" font-weight="500">$63,000 credited</text></g>
 <g data-at="b1o"><column x="120" y="44" width="240" height="108" class="gray" /><text class="ax" x="430" y="106">$27,000 doesn't fit</text></g>
 <g data-at="b1"><path d="M90 160H390" fill="none" stroke="var(--text)" stroke-width="4" /><text x="430" y="173">Lid: $63,000</text><text x="240" y="484" text-anchor="middle" font-weight="500">General, Japan</text></g>
-<g data-at="b2"><column x="1020" y="360" width="240" height="60" class="green" /><text x="1330" y="414" font-weight="500">$15,000 credited</text></g>
-<g data-at="b2o"><path d="M990 344H1290" fill="none" stroke="var(--text)" stroke-width="4" /><text x="1330" y="350">Lid: $18,900</text></g>
+<g data-at="b2"><column x="1020" y="360" width="240" height="60" class="green" /><text x="1330" y="394" font-weight="500">$15,000 credited</text></g>
+<g data-at="b2o"><path d="M990 344H1290" fill="none" stroke="var(--text)" stroke-width="4" /><text x="1330" y="330">Lid: $18,900</text></g>
 <g data-at="b2"><text x="1140" y="484" text-anchor="middle" font-weight="500">Passive, Peru</text></g>
 ```
 

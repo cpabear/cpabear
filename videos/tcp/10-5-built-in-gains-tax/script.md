@@ -27,8 +27,8 @@ Opal owns all of Koala Inc. now, and she's tired of paying tax twice. So Koala e
 ```screen
 # The land grew on both sides of the line
 chart h=540 x=2018..2033 y=0..500000:100000 $ xt="2018 Bought in 2018, 2027 January 2027, 2032 January 2032" right=70
-- @old area green 2029,100000 2029,340000 2029.5,340000 2029.5,100000 at=2029.75,250000 ;; $240,000 before
-- @new area dark 2029,346000 2029,400000 2029.5,400000 2029.5,346000 at=2029.75,350000 ;; $60,000 after
+- @old area green 2029,100000 2029,340000 2029.5,340000 2029.5,100000 at=2029.75,225000 ;; $240,000 // before
+- @new area dark 2029,346000 2029,400000 2029.5,400000 2029.5,346000 at=2029.75,355000 ;; $60,000 // after
 - @five! area gray 2027,0 2027,500000 2032,500000 2032,0
 - @price line dark 2018,100000 2027,340000 2029,400000
 - @buy dot dark 2018,100000 at=2018.3,55000 ;; $100,000

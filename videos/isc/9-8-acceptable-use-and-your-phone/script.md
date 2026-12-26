@@ -98,7 +98,7 @@ svg h=580
 <g data-at="p1" data-fx="fade"><path d="M362 20H668A44 44 0 0 1 712 64V516A44 44 0 0 1 668 560H362Z" style="fill:var(--building)" /><text x="402" y="96" font-weight="500">Personal</text></g>
 <g data-at="p1" data-fx="fade"><icon name="image" x="434" y="140" size="64" /><text x="488" y="185" style="font-size:38px">Photos</text><icon name="message-circle" x="434" y="258" size="64" /><text x="488" y="303" style="font-size:38px">Messages</text><icon name="music" x="434" y="376" size="64" /><text x="488" y="421" style="font-size:38px">Music</text></g>
 <g data-at="wp" data-fx="fade" data-hide="1"><rect x="20" y="130" width="310" height="320" style="fill:var(--tint)" /></g>
-<text x="40" y="520" class="ax" data-at="wp" data-fx="fade" data-hide="1">Erased</text>
+<text x="40" y="520" data-at="wp" data-fx="fade" data-hide="1">Erased</text>
 <g data-at="fw" data-fx="fade"><text x="860" y="110" font-weight="500">Full wipe</text><text x="860" y="166">Both sides go, photos and all</text></g>
 <g data-at="sw" data-fx="fade"><text x="860" y="280" font-weight="500">Selective wipe</text><text x="860" y="336">Only the work side goes</text></g>
 <g data-at="see" data-fx="fade"><text x="860" y="450" font-weight="500">What Illini can see</text><text x="860" y="506">The work side, and the phone's settings</text></g>

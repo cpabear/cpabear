@@ -14,6 +14,18 @@ As of December 25, 2026. All 561 scripts are written and checked, and what is le
 
 The credits are estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
+## ISC gets another voice: Voxtral's Rob
+
+All 78 ISC videos are to be voiced with Mistral's Voxtral Mini TTS 3.1, including the five that have the ElevenLabs voice (2.2, 5.2, 9.3, 9.4, 11.8), so the section has one narrator. The other sections keep Lauren unless this list says otherwise.
+
+- **Settings.** Model `voxtral-mini-tts-3-1`, preset voice Rob (American English), expressiveness 2 (the default in Mistral's Studio), with realtime off. The key is in `MISTRAL_API_KEY`. The model is in public preview, so it can change without notice: voice the section over a day or two, not weeks.
+- **Request.** `POST https://api.mistral.ai/v1/audio/speech` with `model`, `input` (the words), `voice_id` (Rob is `voice_485`), `expressiveness`, `language` (`en`), and `response_format` (`wav`, `flac`, or `mp3`). It answers with JSON whose `audio_data` is the sound in base64, mono at 24 kHz. This is from [the documentation](https://docs.mistral.ai/studio/audio/text-to-speech) on December 26, 2026, whose examples still name `voxtral-mini-tts-3-0`, and has not been tried. It gives no longest text, no way to carry the tone from one request to the next, and no rule for reading numbers, so keep sending words from `say()`.
+- **Cost.** The section is 1,061 passages and 521,564 characters, the longest 1,266: $6.78 at $13 per million characters, or about $8.50 with a quarter more for retakes. Mistral does not say in an answer what it charged, so count the characters sent.
+- **To write first.** `narrate.py` knows only ElevenLabs. Add Voxtral beside it, for ISC alone, and leave the ElevenLabs settings and the key of its cache (`Voice.file`) as they are, or every recording already paid for would be voiced again.
+- **Timing.** ElevenLabs returns when each character is said, and the screens and captions depend on it. Mistral's documentation mentions no such times for speech, and its transcription gives none for words. Find them from the audio instead, with faster-whisper's word times matched to the script's words, as `tools/listen.py` does. In two ElevenLabs videos checked that way, half the cues came within 0.1 to 0.13 seconds of ElevenLabs's own times, and the worst was 1.4 seconds off, so look at the cues that match poorly.
+- **Pronunciation.** The respellings in `SPOKEN` (such as "sock" for SOC) were chosen for Lauren. Try them on Rob before the whole section: the ISC list, then {SOC 2|sock two} and the like in the scripts. Voxtral also takes `phoneme_hints`, a word's sounds from a fixed list.
+- **Disclosure.** Mistral's terms say its speech may not be passed off as a person's, so say wherever the videos are published that the voice is generated.
+
 ## Voice again: 58 videos, about 12,500 credits
 
 The reviews changed words in these after they were voiced, so their recordings and their `captions.srt` say the old ones. Start here: they are cheap, and FAR is finished once they are done.

@@ -140,10 +140,10 @@ svg h=640
 <text x="632" y="626" text-anchor="middle" font-weight="500">Impact</text>
 <text x="204" y="86" text-anchor="end" font-weight="500">Likelihood</text>
 <circle cx="632" cy="160" r="17" fill="var(--text)" />
-<text data-at="ac!" data-fx="fade" x="642" y="226" text-anchor="start" font-weight="500">Accept</text>
+<text data-at="ac!" data-fx="fade" x="632" y="226" text-anchor="middle" font-weight="500">Accept</text>
 <path d="M632 132L632 58" fill="none" stroke="var(--quiet)" stroke-width="6" stroke-linecap="round" pathLength="1000" stroke-dasharray="1000" data-at="av2!" data-fx="draw" data-d="0.8" /><circle data-at="av2!+0.6" data-fx="fade" cx="632" cy="30" r="17" fill="#ffffff" stroke="var(--green)" stroke-width="6" /><text data-at="av2!+0.6" data-fx="fade" x="666" y="43" text-anchor="start" font-weight="500">Avoid</text>
 <path d="M660 160L874 160" fill="none" stroke="var(--quiet)" stroke-width="6" stroke-linecap="round" pathLength="1000" stroke-dasharray="1000" data-at="pu2!" data-fx="draw" data-d="0.8" /><circle data-at="pu2!+0.6" data-fx="fade" cx="902" cy="160" r="17" fill="var(--green)" /><text data-at="pu2!+0.6" data-fx="fade" x="902" y="226" text-anchor="middle" font-weight="500">Pursue</text>
-<path d="M632 188L632 408" fill="none" stroke="var(--quiet)" stroke-width="6" stroke-linecap="round" pathLength="1000" stroke-dasharray="1000" data-at="re2!" data-fx="draw" data-d="0.8" /><circle data-at="re2!+0.6" data-fx="fade" cx="632" cy="436" r="17" fill="var(--green)" /><text data-at="re2!+0.6" data-fx="fade" x="632" y="502" text-anchor="middle" font-weight="500">Reduce</text>
+<path d="M632 262L632 408" fill="none" stroke="var(--quiet)" stroke-width="6" stroke-linecap="round" pathLength="1000" stroke-dasharray="1000" data-at="re2!" data-fx="draw" data-d="0.8" /><circle data-at="re2!+0.6" data-fx="fade" cx="632" cy="436" r="17" fill="var(--green)" /><text data-at="re2!+0.6" data-fx="fade" x="632" y="502" text-anchor="middle" font-weight="500">Reduce</text>
 <path d="M604 160L390 160" fill="none" stroke="var(--quiet)" stroke-width="6" stroke-linecap="round" pathLength="1000" stroke-dasharray="1000" data-at="sh2!" data-fx="draw" data-d="0.8" /><circle data-at="sh2!+0.6" data-fx="fade" cx="362" cy="160" r="17" fill="var(--green)" /><text data-at="sh2!+0.6" data-fx="fade" x="362" y="226" text-anchor="middle" font-weight="500">Share</text>
 [right]
 table tight Response | At Sloth

@@ -54,16 +54,16 @@ svg h=700
 <g data-at="r5"><text x="350" y="395" font-weight="500">CC5</text><text x="460" y="395">Control activities</text></g>
 <rect data-at="c6" data-fx="fade" x="60" y="280" width="200" height="60" rx="8" fill="var(--marker)" />
 <g data-at="c6"><text x="350" y="323" font-weight="500">CC6</text><text x="460" y="323">Access</text></g>
-<g data-at="c6+0.6"><text x="900" y="323" class="ax">Is that login gone?</text></g>
+<g data-at="c6+0.6"><text x="810" y="323" class="ax">Is that login gone?</text></g>
 <rect data-at="c7" data-fx="fade" x="65" y="208" width="190" height="60" rx="8" fill="var(--marker)" />
 <g data-at="c7"><text x="350" y="251" font-weight="500">CC7</text><text x="460" y="251">Operations</text></g>
-<g data-at="c7+0.6"><text x="900" y="251" class="ax">Would anybody notice?</text></g>
+<g data-at="c7+0.6"><text x="810" y="251" class="ax">Would anybody notice?</text></g>
 <rect data-at="c8" data-fx="fade" x="70" y="136" width="180" height="60" rx="8" fill="var(--marker)" />
 <g data-at="c8"><text x="350" y="179" font-weight="500">CC8</text><text x="460" y="179">Changes</text></g>
-<g data-at="c8+0.6"><text x="900" y="179" class="ax">Who approved it?</text></g>
+<g data-at="c8+0.6"><text x="810" y="179" class="ax">Who approved it?</text></g>
 <rect data-at="c9" data-fx="fade" x="75" y="64" width="170" height="60" rx="8" fill="var(--marker)" />
 <g data-at="c9"><text x="350" y="107" font-weight="500">CC9</text><text x="460" y="107">Risk mitigation</text></g>
-<g data-at="c9+0.6"><text x="900" y="107" class="ax">What if a vendor fails?</text></g>
+<g data-at="c9+0.6"><text x="810" y="107" class="ax">What if a vendor fails?</text></g>
 <g data-at="p17"><text x="1320" y="520" font-weight="500">From COSO</text><text x="1320" y="566" class="ax">Its 17 principles</text></g>
 <g data-at="top"><text x="1320" y="180" font-weight="500">About the system</text><text x="1320" y="226" class="ax">Four more groups</text></g>
 <g data-at="sec"><text x="1320" y="350" font-weight="500">All nine</text><text x="1320" y="396" class="ax">Security</text></g>

@@ -154,6 +154,7 @@ Now the third move. Once you convert, you can't change your mind, so price it fi
 stack max=35000 All of Ines's traditional IRAs: $35,000
 - @a green 7000 $7,000 ;; Already taxed, 20%
 - @b gray 28000 $28,000 ;; Never taxed, 80%
+text @p She can't pick which dollars she converts
 --- @m
 # Get the old IRA out before December 31
 table She converts $7,000 | Old IRA stays | Old IRA goes to the 401(k)
@@ -162,7 +163,7 @@ table She converts $7,000 | Old IRA stays | Old IRA goes to the 401(k)
 - @e Taxed | $5,600 | @e2 ==@e2+0.4 $0==
 ```
 
-And then there's Ines. She and her husband make $530,000, and that's too much to put money straight into a Roth. So she goes in through the back door. [a] She puts $7,000 into a traditional IRA. She can't deduct it, so she's already paid tax on that money. A week later, she converts it. So there's no tax, right? Well, [b] she's got another IRA, with $28,000 from an old job, and nobody's ever paid tax on that. The IRS looks at both of them as one IRA. So only 20% of it has been taxed, and she doesn't get to say which dollars she's converting. [m] So look at the $7,000 that she's converting. [c] With the old IRA still there, [d] 20% of it isn't taxed, [e] and the other $5,600 is. But they measure this on December 31. So before then, [c2] she rolls the old IRA into her 401(k) at work, if the plan takes it. A 401(k) doesn't count. [d2] Now the only money left was already taxed, [e2] and she owes nothing.
+And then there's Ines. She and her husband make $530,000, and that's too much to put money straight into a Roth. So she goes in through the back door. [a] She puts $7,000 into a traditional IRA. She can't deduct it, so she's already paid tax on that money. A week later, she converts it. So there's no tax, right? Well, [b] she's got another IRA, with $28,000 from an old job, and nobody's ever paid tax on that. The IRS looks at both of them as one IRA. So only 20% of it has been taxed, [p] and she doesn't get to say which dollars she's converting. [m] So look at the $7,000 that she's converting. [c] With the old IRA still there, [d] 20% of it isn't taxed, [e] and the other $5,600 is. But they measure this on December 31. So before then, [c2] she rolls the old IRA into her 401(k) at work, if the plan takes it. A 401(k) doesn't count. [d2] Now the only money left was already taxed, [e2] and she owes nothing.
 
 ## The December order (recap)
 

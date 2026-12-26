@@ -28,14 +28,14 @@ You're a partner at a CPA firm, and Bear has sent you an email. It wants a {SOC 
 ```screen
 # Who do you have to be independent of?
 svg h=590
-<path data-at="kf" data-fx="fade" class="gr" d="M930 270L1390 120" />
-<path data-at="em" data-fx="fade" class="gr" d="M930 330L1390 440" />
+<path data-at="kf" data-fx="fade" d="M930 270L1390 120" fill="none" stroke="var(--ahead)" stroke-width="5" />
+<path data-at="em" data-fx="fade" d="M930 330L1390 440" fill="none" stroke="var(--ahead)" stroke-width="5" />
 <g data-at="yo"><icon name="user-check" x="120" y="236" size="88" /><text x="120" y="376" text-anchor="middle" font-weight="500">You</text></g>
 <g data-at="be"><icon name="building-2" x="840" y="236" size="88" /><text x="840" y="376" text-anchor="middle" font-weight="500">Bear</text><text x="840" y="420" class="ax" text-anchor="middle">The client</text></g>
 <g data-at="kf"><icon name="server" x="1480" y="40" size="88" /><text x="1480" y="180" text-anchor="middle" font-weight="500">Kingfisher</text><text x="1480" y="224" class="ax" text-anchor="middle">Subservice organization</text></g>
 <g data-at="em"><icon name="store" x="1480" y="374" size="88" /><text x="1480" y="514" text-anchor="middle" font-weight="500">640 employers</text></g>
 <path data-at="b!" data-fx="draw" d="M210 280H750" pathLength="1000" stroke-dasharray="1000" stroke="var(--green)" stroke-width="7" /><g data-at="b!"><text x="480" y="330" text-anchor="middle">Always</text></g>
-<path data-at="k!" data-fx="draw" d="M170 210C340 60 900 60 1390 78" pathLength="1000" stroke-dasharray="1000" fill="none" stroke="var(--green)" stroke-width="7" /><g data-at="k!"><text x="640" y="50" text-anchor="middle">Only if it's inside the report</text></g>
+<path data-at="k!" data-fx="draw" d="M170 210C340 60 900 60 1390 78" pathLength="1000" stroke-dasharray="1000" fill="none" stroke="var(--green)" stroke-width="7" /><g data-at="k!"><text x="640" y="38" text-anchor="middle">Only if it's inside the report</text></g>
 <g data-at="c!"><text x="1480" y="558" class="ax" text-anchor="middle">No line needed</text></g>
 ```
 

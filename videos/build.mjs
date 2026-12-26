@@ -174,7 +174,7 @@ const table = (args, items, start, kind) => {
       let [t, rest] = takeCue(left ? raw.slice(1).trim() : raw);
       if (plain[c]) rest = rest.replaceAll("**", "");
       const inner = `<span${t === null ? "" : `${fx(t)} style="display:inline-block"`}>${pair(rest, { bold: false, time: t ?? times[n], lit, place: c })}</span>`;
-      return `<td${left || !onRight[c] ? ' class="l"' : ""}${indent ? ` style="padding-left:${0.2 + indent * 1.1}em"` : ""}>${rest || kind === "st" ? inner : ""}</td>`;
+      return `<td${left || !onRight[c] ? ' class="l"' : /[a-z]-[a-z]/i.test(rest) ? ' class="w"' : ""}${indent ? ` style="padding-left:${0.2 + indent * 1.1}em"` : ""}>${rest || kind === "st" ? inner : ""}</td>`;
     }).join("");
     return `<tr class="${names.join(" ")}"${fx(times[n], kind === "st" ? "fade" : "left")}>${body}</tr>`;
   });
@@ -555,8 +555,7 @@ const BLOCKS = {
         if (!m) return fail(`${scene.id}: a span should read "span lemon 3..9 Label": ${item.rest}`);
         const row = Number(oo.row ?? 1);
         const from = at(+m[2]) - EDGE.size / 2, w = at(+m[3]) - at(+m[2]) - 4;
-        const inset = Math.min(26, Math.max((w - wideOf(m[4])) / 2, 0)); // a narrow band centers its label
-        html += `<div class="span" style="background:${band(m[1] ?? "gray")};left:${px(from)};width:${px(w)};padding-left:${px(inset)};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
+        html += `<div class="span" style="background:${band(m[1] ?? "gray")};left:${px(from)};width:${px(w)};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
         return;
       }
       const m = /^(-?[\d.]+)\s*(\^)?\s*(.*)$/.exec(item.rest);
@@ -636,7 +635,7 @@ const BLOCKS = {
       if (![x, y, w, tall].every(Number.isFinite)) return fail(`${scene.id}: a ${tag} needs x, y, and width${tag === "column" ? ", and height" : ""}`), "";
       if (!(tag === "bar" ? ["green", "gray", "dark", "hatch"] : ["green", "gray", "dark"]).includes(color)) return fail(`${scene.id}: a ${tag} cannot be "${color}"`), "";
       const cues = Object.entries(a).filter(([k]) => k.startsWith("data-")).map(([k, v]) => ` ${k}="${v}"`).join("");
-      if (tag === "column") return `<foreignObject x="${x}" y="${y}" width="${w}" height="${tall}"${cues}><div style="height:100%;background:${column(color)}"></div></foreignObject>`;
+      if (tag === "column") return `<foreignObject x="${x}" y="${y}" width="${w}" height="${tall}"${cues}><div style="height:calc(100% - 2px);background:${column(color)}"></div></foreignObject>`; // its foot stops just above the line it stands on
       const n = Math.max(1, Number(a.lines ?? Math.round((w - THIN) / APART) + 1));
       const at = (i) => +(x + THIN / 2 + (n > 1 ? (i * (w - THIN)) / (n - 1) : 0)).toFixed(1);
       return `<g class="lines ${color}"${cues}><path d="${Array.from({ length: n }, (_, i) => `M${at(i)} ${y}v${tall}`).join("")}" /></g>`;
@@ -669,7 +668,7 @@ const BLOCKS = {
       const d = bend ? along(bend) : Array.from({ length: n + 1 }, (_, k) => from + step * k).filter((x) => stands.every((s) => Math.abs(x - s) >= 104))
         .map((x) => `M${+(x - way * 3.8).toFixed(1)} ${y - 7}L${+(x + way * 3.8).toFixed(1)} ${y}L${+(x - way * 3.8).toFixed(1)} ${y + 7}`).join("");
       const id = `${scene.id}-road-${++roads}`, wide = 420, when = (later) => `data-at="${cue[1]}+${+(Number(cue[2] ?? 0) + later).toFixed(2)}"`.replace("+-", "-");
-      const row = (color) => `<path d="${d}" fill="none" stroke="var(--${color})" stroke-width="2.5" />`, [top, tall] = bend ? [Math.min(y, bend[7]) - 12, Math.abs(bend[7] - y) + 24] : [y - 12, 24];
+      const row = (color) => `<path d="${d}" fill="none" stroke="var(--${color})" stroke-width="2.5" />`, ys = bend ? [1, 3, 5, 7].map((i) => bend[i]) : [y], top = Math.min(...ys) - 12, tall = Math.max(...ys) + 12 - top; // a curve may bow past its ends
       const room = `maskUnits="userSpaceOnUse" x="${Math.min(from, to) - 12}" y="${top}" width="${Math.abs(to - from) + 24}" height="${tall}"`;
       const start = way > 0 ? from - wide : from; // the wave starts just before the road and leaves at its end
       return (green
@@ -735,7 +734,7 @@ const BLOCKS = {
     const withMarkers = withArrows.replace(/<rect (?=[^>]*data-at)(?=[^>]*var\(--marker\))(?![^>]*data-hide)/g, '<rect data-hide="1" ');
     const withCues = withMarkers.replace(/data-at="(\w+)(!?)([+-][\d.]+)?"/g, (_, cue, hide, off) => `data-t="${seconds(cue, off).toFixed(3)}"${hide ? ' data-hide="1"' : ""}`);
     for (const [, cue] of withCues.matchAll(/data-at="([^"]*)"/g)) fail(`${scene.id}: a drawing cannot use the cue "${cue}"`);
-    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${withCues}</svg>`;
+    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${withCues.replace(/(<text[^>]*class=")(?=ax[^>]*>[^<]*(?:[a-z]-[a-z]|\d-\d))/gi, "$1w ")}</svg>`;
   },
   /** The countdown, for a problem in the video's own words: the facts beside it, and [stop] and [pause 8] in the narration. */
   countdown: (args) => countdown(args),
@@ -836,7 +835,7 @@ const board = (lines, start, end, last) => {
     // strip 2, and later strip done 2 @cue The result
     const m = /^(done )?(\d)\s*(.*)$/.exec(b.args);
     const [time, text] = takeCue(m[3]);
-    stripHTML.push({ step: Number(m[2]), done: Boolean(m[1]), time: time ?? begin, text });
+    stripHTML.push({ step: Number(m[2]), done: Boolean(m[1]), time: time ?? begin, begin, text });
   }
   const drawn = (list, width) => list.map((b) => {
     const [time, args] = takeCue(b.args);
@@ -850,7 +849,10 @@ const board = (lines, start, end, last) => {
     const wl = Math.round((1680 - 120) * (leftShare / 100)), wr = 1680 - 120 - wl;
     // Two sections of the same kind get a thin line between them. A drawing or a document marks its own edge.
     const alike = row.left.list[0]?.kind === row.right.list[0]?.kind && ["cap", "big", "text", "note", "list", "eq", "table", "journal", "statement"].includes(row.left.list[0]?.kind);
-    parts.push(["row", `<div class="row${alike ? " alike" : ""}"><div class="col" style="width:${wl}px">${drawn(row.left.list, wl)}</div><div class="col" style="width:${wr}px">${drawn(row.right.list, wr)}</div></div>`]);
+    // The line belongs to the second section, so it comes with it when all of that section is hidden until its cue.
+    const [first, second] = [drawn(row.left.list, wl), drawn(row.right.list, wr)], waits = [...second.matchAll(/<div[^>]*? data-t="([\d.]+)"[^>]*>/g)];
+    const awaited = alike && waits.length && waits.every(([tag]) => tag.includes(" data-hide")) ? fx(Math.min(...waits.map((m) => Number(m[1]))), "fade") : "";
+    parts.push(["row", `<div class="row${alike ? " alike" : ""}"><div class="col" style="width:${wl}px">${first}</div><div class="col" style="width:${wr}px"${awaited}>${second}</div></div>`]);
     row = null;
   };
   for (const b of blocks) {
@@ -865,9 +867,10 @@ const board = (lines, start, end, last) => {
     } else if (b.area === "full" || !b.area) { flush(); parts.push([b.kind, drawn([b], 1680)]); } else row[b.area].list.push(b);
   }
   flush();
-  // The website's short wave before the last part, for a board that turns out to have the room (see ROOMY). None after words that lead into a figure, or before its caption.
+  // The website's short wave before the last part, for a board that turns out to have the room (see ROOMY). None after words that lead into a figure, or before its caption. It comes with that part when the part is hidden until its cue, as a countdown is.
   const leads = ["big", "text", "note", "list", "eq", "cap", "small"], [before, final] = parts.slice(-2).map(([kind]) => kind);
-  if (final && !leads.includes(before) && !["cap", "small"].includes(final)) parts.splice(-1, 0, ["wave", `<svg class="wave" viewBox="0 0 78.67 8"${fx(begin, "fade")}><path aria-hidden="true" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" /></svg>`]);
+  const awaited = final && /^(?:(?:<div class="rows[^>]*>)?<div[^>]*? data-t="([\d.]+)"[^>]*? data-hide|<div class="stop"><div class="dial" data-t="([\d.]+)")/.exec(parts.at(-1)[1])?.slice(1).find(Boolean);
+  if (final && !leads.includes(before) && !["cap", "small"].includes(final)) parts.splice(-1, 0, ["wave", `<svg class="wave" viewBox="0 0 78.67 8"${fx(awaited ? Number(awaited) : begin, "fade").replace(" data-hide", "")}${awaited ? " data-hide" : ""}><path aria-hidden="true" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" /></svg>`]);
   const html = parts.map(([, part]) => part).join("");
   const [ht, title] = head ? takeCue(head.args) : [null, ""];
   const asks = scenes.findIndex((s) => isQuestion(s.id));
@@ -944,9 +947,10 @@ for (const s of scenes) for (const cue of Object.keys(CUES.scenes[s.id])) if (![
 const first = CUES.scenes[scenes[0].id], lastScene = CUES.scenes[scenes.at(-1).id];
 let strip = "";
 if (strips && stripHTML.length) {
-  const from = Math.min(...stripHTML.map((s) => s.time));
   const until = CUES.scenes.question?.start ?? lastScene.start;
-  const starts = strips.map((_, i) => (stripHTML.find((s) => s.step === i + 1 && !s.done) ?? stripHTML.find((s) => s.step === i + 1))?.time);
+  // A step with only a "done" line starts with that line's board, not when its result is said.
+  const starts = strips.map((_, i) => stripHTML.find((s) => s.step === i + 1 && !s.done)?.time ?? stripHTML.find((s) => s.step === i + 1)?.begin);
+  const from = Math.min(...stripHTML.map((s) => s.time), ...starts.filter(Boolean));
   // Dots run from one circle to the next, and a straight black line covers them as the next step begins.
   const run = 1720 / strips.length - 60, gaps = Math.round((run - 8) / 18);
   const dots = `<svg width="${run.toFixed(1)}" height="8">${Array.from({ length: gaps + 1 }, (_, n) => `<circle cx="${(4 + (n * (run - 8)) / gaps).toFixed(1)}" cy="4" r="4" />`).join("")}</svg>`;
