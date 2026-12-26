@@ -11,7 +11,9 @@ left silent, so the screens can be worked out before the voice, which costs
 credits, is asked for it. A draft can be rendered too, as a video with no voice.
 Its times are guesses, so its captions go beside it in videos/build/ instead.
 
-The voice is ElevenLabs's, and needs an API key in ELEVENLABS_API_KEY. See videos/README.md for the script's format and for the setup.
+ISC has a voice of Mistral's, Voxtral's Rob, and needs an API key in
+MISTRAL_API_KEY. The other sections have one of ElevenLabs's, and need one in
+ELEVENLABS_API_KEY. See videos/README.md for the script's format and for the setup.
 """
 
 import base64
@@ -41,6 +43,16 @@ FORMAT = "mp3_44100_192"
 AT_ONCE = 4  # requests at a time; the Creator plan allows 5
 COST = 0.5  # credits a character at the model's listed rate; about 0.22 was charged in December 2026
 PACE = 0.07  # seconds a character, for a draft: what this voice takes, with its pauses
+
+# ISC's voice, from Mistral
+ROB = "voice_485"  # "Rob", American English, one of Voxtral's own voices
+ROB_MODEL = "voxtral-mini-tts-3-1"  # a public preview
+ROB_SETTINGS = {"expressiveness": 2, "language": "en"}
+ROB_FORMAT = "wav"  # 24 kHz, 16 bits
+ROB_PACE = 0.062  # seconds a character, for a draft
+PRICE = 13  # dollars for a million characters, in December 2026
+ASK_AT = 900_000  # characters sent in all, a little under $12: ask the project's owner before going past it
+SENT = KEPT.parent / "voxtral-characters.txt"  # how many were in each request
 
 LEAD_IN = 0.6  # silence before the first word
 SCENE_GAP = 1.1  # between scenes
@@ -75,6 +87,17 @@ KNOWN = set(
     "AS DOL GAO GDPR IASB OMB QC SOX WMS LP SSTB AOTC QSST ESBT RUPA OPR AFSP QIP AFR FSA RMD CTI CFC QCD PTET DSUE QSBS "
     "IRR DSO DIO DPO CTA EVA EOQ ERM XBRL ESG SAR CVP SWOT JIT CSF DSS PCI CRM VPN TLS IDS IPS ETL CIO MTBF MFA DLP DFD BPMN RPA RAID CSP HHS EU CIS SP DC PO AIS PIN USB URL PDF CSV".split()
 )
+# Rob says letters as one word when they are written as one (ERP, not E R P), and these need a spelling of their own.
+ROB_SPOKEN = {
+    "PHI": "PH I", "CSOC": "C-S-O-C", "CUEC": "CU EC", "SQL": "S-Q-L", "US": "U.S.", "EU": "E.U.", "IT": "I.T.", "AI": "A.I.",
+    "PI": "P-I", "MEA": "M-E-A", "ATC": "A-T-C", "PIN": "pin", "dee-doss": "dee doss", "awed": "AUD", "reg": "REG",
+}
+# And these need their sounds, in Mistral's phonetic letters, since no spelling is right every time ("reg." came out as "regular").
+ROB_SOUNDS = {
+    "AUD": ["ɔ", "d"], "REG": ["ɹ", "ɛ", "g"], "columnar": ["k", "ə", "l", "ʌ", "m", "n", "ɚ"], "Columnar": ["k", "ə", "l", "ʌ", "m", "n", "ɚ"],
+}
+# Short forms that start with A. In any other run of letters, such as "A D M Z" for "a DMZ", the A is a word.
+WITH_A = {"AI", "AP", "AR", "ACL", "AES", "API", "APT", "ATC", "AICPA"}
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 # After a dollar amount and one of these, "a $500 gain" is "a five hundred dollar gain".
 THINGS = (
@@ -159,8 +182,24 @@ def say(text: str) -> str:
     text = re.sub(r"(\d[\d,]*(?:\.\d+)?)%", lambda m: f"{words(m[1])} percent", text)
     text = re.sub(rf"\b({MONTHS}) (\d{{1,2}})\b(?!,\d)", lambda m: f"{m[1]} {num2words(int(m[2]), to='ordinal')}", text)
     text = re.sub(r"(?<![\d,.])(19|20)(\d\d)(?![\d,]|\.\d)", year, text)
+    text = re.sub(r"\b(\d{1,2}):0(\d)\b", lambda m: f"{words(m[1])} oh {words(m[2])}" if m[2] != "0" else f"{words(m[1])} o'clock", text)
     text = re.sub(r"(\d[\d,]*\d(?:\.\d+)?|\d(?:\.\d+)?)", lambda m: words(m[1]), text)
     return text.replace('"', "")
+
+
+def rob_says(text: str) -> str:
+    """The same, as Rob should read it."""
+
+    def close(m):
+        letters = m[0].replace(" ", "")
+        if letters[0] == "A" and letters not in WITH_A:
+            return m[0] if len(letters) == 2 else "A " + letters[1:]
+        return letters
+
+    text = re.sub(r"(?<![\w'.-])[A-Z](?: [A-Z])+(?![\w-])", close, say(text))
+    for short, said in ROB_SPOKEN.items():
+        text = re.sub(rf"(?<![\w.-]){re.escape(short)}(?![\w-])", said, text)
+    return text.replace("..", ".")  # a sentence that ends with U.S.
 
 
 def unsure(text: str) -> list[str]:
@@ -247,6 +286,10 @@ def passages(parts):
 
 
 class Voice:
+    """ElevenLabs's Lauren, the voice of every section but ISC."""
+
+    pace, say = PACE, staticmethod(say)
+
     def __init__(self, draft: bool):
         self.draft, self.guessed, self.credits = draft, 0, 0
 
@@ -292,29 +335,37 @@ class Voice:
         except (OSError, ValueError, KeyError) as error:
             raise SystemExit(f"nothing was voiced: ElevenLabs did not say how many credits are left ({error})")
 
+    def afford(self, missing: list[str]):
+        """Stops if the account does not have the credits for these passages."""
+        need, left = int(sum(map(len, missing)) * COST) + 1, self.left()
+        if need > left:
+            raise SystemExit(f"nothing was voiced: not enough credits, since this may take {need:,} and {left:,} are left")
+        print(f"credits: this may take up to {need:,}, and {left:,} are left")
+
     def prepare(self, wanted: list[list[str]]):
         """Voices every passage that is not kept from before, a few at a time, if
-        the account has the credits for all of them."""
-        missing = [text for text in dict.fromkeys(" ".join(map(say, texts)) for texts in wanted) if not self.file(text).exists()]
+        the account can pay for all of them."""
+        missing = [text for text in dict.fromkeys(" ".join(map(self.say, texts)) for texts in wanted) if not self.file(text).exists()]
         if missing and not self.draft:
-            need, left = int(sum(map(len, missing)) * COST) + 1, self.left()
-            if need > left:
-                raise SystemExit(f"nothing was voiced: not enough credits, since this may take {need:,} and {left:,} are left")
-            print(f"credits: this may take up to {need:,}, and {left:,} are left")
+            self.afford(missing)
             with ThreadPoolExecutor(AT_ONCE) as pool:
                 list(pool.map(self.ask, missing))
+
+    def sound(self, saved) -> np.ndarray:
+        """A kept recording's audio."""
+        return saved["audio"]
 
     def speak(self, texts: list[str]):
         """One passage, in pieces. Returns the audio, trimmed of silence, and when
         each piece starts and ends."""
-        spoken = [say(text) for text in texts]
+        spoken = [self.say(text) for text in texts]
         edges = np.cumsum([0] + [len(text) + 1 for text in spoken])
         kept = self.file(" ".join(spoken))
         if not kept.exists():
             self.guessed += 1
-            return np.zeros(int(edges[-1] * PACE * RATE), dtype=np.float32), (edges[:-1] * PACE).tolist(), (edges[1:] * PACE).tolist()
+            return np.zeros(int(edges[-1] * self.pace * RATE), dtype=np.float32), (edges[:-1] * self.pace).tolist(), (edges[1:] * self.pace).tolist()
         saved = np.load(kept)
-        audio = saved["audio"]
+        audio = self.sound(saved)
         loud = np.flatnonzero(np.abs(audio) > 0.01)
         first, last = max(loud[0] / RATE - 0.04, 0), min(loud[-1] / RATE + 0.08, len(audio) / RATE)
         clip = audio[int(first * RATE) : int(last * RATE)].copy()
@@ -323,6 +374,76 @@ class Voice:
         clip[-ramp:] *= np.linspace(1, 0, ramp)
         within = lambda t: float(np.clip(t - first, 0, last - first))
         return clip, [within(saved["starts"][e]) for e in edges[:-1]], [within(saved["ends"][e - 2]) for e in edges[1:]]
+
+
+class Rob(Voice):
+    """Voxtral's Rob, the voice of ISC. Mistral sends no times with the voice, so
+    align.py finds them, and its audio is kept as it came, at 24 kHz."""
+
+    pace, say = ROB_PACE, staticmethod(rob_says)
+
+    def sounds(self, text: str) -> dict[str, list[str]]:
+        return {word: ROB_SOUNDS[word] for word in ROB_SOUNDS if re.search(rf"\b{word}\b", text)}
+
+    def file(self, text: str) -> Path:
+        key = hashlib.sha256(json.dumps([ROB, ROB_MODEL, ROB_SETTINGS, ROB_FORMAT, text, *filter(None, [self.sounds(text)])]).encode()).hexdigest()[:24]
+        return KEPT / f"{key}.npz"
+
+    def afford(self, missing: list[str]):
+        """Stops before the characters sent in all pass ASK_AT."""
+        need, sent = sum(map(len, missing)), sum(map(int, SENT.read_text().split())) if SENT.exists() else 0
+        if need + sent > ASK_AT:
+            raise SystemExit(f"nothing was voiced: {sent:,} characters were sent before, and {need:,} more would pass {ASK_AT:,}; ask before raising ASK_AT")
+        print(f"Voxtral: {need:,} characters, about ${need * PRICE / 1e6:.2f}, after {sent:,} before")
+
+    def ask(self, text: str):
+        import align
+
+        came = self.file(text).with_suffix(".wav")  # kept as soon as it comes, in case the timing is cut short
+        if not came.exists():
+            self.fetch(text, came)
+        audio, rate = sf.read(came, dtype="int16")
+        starts, ends, faint = align.times(audio / 32768, rate, text)
+        if faint:
+            print(f"listen: these words are faint in {text[:40]!r}: {', '.join(f'{word} at {at}s' for word, at in faint)}")
+        part = self.file(text).with_suffix(f".{os.getpid()}.npz")
+        np.savez(part, audio=audio, rate=rate, starts=starts, ends=ends)
+        part.replace(self.file(text))
+        came.unlink()
+
+    def fetch(self, text: str, to: Path):
+        """Voices a passage, and counts its characters."""
+        body = {"input": text, "model": ROB_MODEL, "voice_id": ROB, "response_format": ROB_FORMAT, **ROB_SETTINGS}
+        if self.sounds(text):
+            body["phoneme_hints"] = self.sounds(text)
+        headers = {"Authorization": f"Bearer {os.environ['MISTRAL_API_KEY']}", "Content-Type": "application/json"}
+        for tries in range(6):
+            try:
+                with urllib.request.urlopen(urllib.request.Request("https://api.mistral.ai/v1/audio/speech", json.dumps(body).encode(), headers), timeout=300) as answer:
+                    voiced = json.load(answer)
+                break
+            except urllib.error.HTTPError as error:
+                if error.code not in (429, 500, 502, 503, 504) or tries == 5:
+                    raise SystemExit(f"Mistral refused ({error.code}): {error.read().decode()[:300]}")
+            except (urllib.error.URLError, TimeoutError) as error:
+                if tries == 5:
+                    raise SystemExit(f"Mistral did not answer: {error}")
+            time.sleep(4 * 2**tries)
+        KEPT.mkdir(parents=True, exist_ok=True)
+        with SENT.open("a") as ledger:
+            ledger.write(f"{len(text)}\n")
+        part = to.with_suffix(f".{os.getpid()}.part")
+        part.write_bytes(base64.b64decode(voiced["audio_data"]))
+        part.replace(to)
+
+    def sound(self, saved) -> np.ndarray:
+        pipe = ["ffmpeg", "-v", "error", "-f", "s16le", "-ar", str(int(saved["rate"])), "-ac", "1", "-i", "-", "-ar", str(RATE), "-f", "f32le", "-"]
+        return np.frombuffer(subprocess.run(pipe, input=saved["audio"].tobytes(), capture_output=True, check=True).stdout, np.float32)
+
+
+def voice_of(folder: Path, draft: bool) -> Voice:
+    """The voice of a video, by its section."""
+    return (Rob if folder.resolve().parent.name == "isc" else Voice)(draft)
 
 
 def captions_for(texts, starts, start, end):
@@ -377,7 +498,7 @@ def main(folder: Path, draft: bool):
     scenes = read_script(folder / "script.md")
     out = Path(__file__).parent / "build" / folder.name
     out.mkdir(parents=True, exist_ok=True)
-    voice = Voice(draft)
+    voice = voice_of(folder, draft)
     voice.prepare([[value for group in run for kind, value in group if kind == "text"] for scene in scenes for kind, run in passages(scene["parts"]) if kind == "speech"])
     track, now, captions, cues, spans = [], 0.0, [], {}, []
 

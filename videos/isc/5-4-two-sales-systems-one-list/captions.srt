@@ -1,0 +1,679 @@
+1
+00:00:00,612 --> 00:00:04,392
+Panda Industries wants to know
+who its ten best customers are.
+
+2
+00:00:04,392 --> 00:00:08,612
+Right now, number ten on the
+list buys $120,000 a year.
+
+3
+00:00:08,612 --> 00:00:10,272
+And here's Cedar Cafe.
+
+4
+00:00:10,392 --> 00:00:13,343
+Panda's wholesale system
+says that it buys $90,000,
+
+5
+00:00:13,343 --> 00:00:15,332
+so it doesn't make the list.
+
+6
+00:00:15,532 --> 00:00:19,252
+But Cedar Cafe also orders
+from Panda's online store,
+
+7
+00:00:19,252 --> 00:00:21,452
+and that's another $60,000.
+
+8
+00:00:21,452 --> 00:00:24,372
+Together, it's $150,000.
+
+9
+00:00:24,372 --> 00:00:27,128
+So one of Panda's best
+customers is missing,
+
+10
+00:00:27,128 --> 00:00:30,772
+because in Panda's computers,
+it's two smaller ones.
+
+11
+00:00:30,772 --> 00:00:33,145
+In this video, we'll put
+the two systems together,
+
+12
+00:00:33,145 --> 00:00:35,592
+and check that nothing
+falls out on the way.
+
+13
+00:00:36,434 --> 00:00:37,814
+Here's what Panda has.
+
+14
+00:00:37,814 --> 00:00:42,256
+The online store has 640 customers,
+and the wholesale business,
+
+15
+00:00:42,256 --> 00:00:44,254
+in the ERP system, has 360.
+
+16
+00:00:44,254 --> 00:00:46,314
+That's 1,000 records.
+
+17
+00:00:46,314 --> 00:00:48,614
+So how many customers does Panda have?
+
+18
+00:00:50,068 --> 00:00:53,388
+Not 1,000, because 40
+of them buy from both.
+
+19
+00:00:53,508 --> 00:00:58,448
+Each list has those 40 in it, so
+there are really 960 customers.
+
+20
+00:00:58,448 --> 00:01:01,548
+And nothing in either system
+tells you which 40 they are.
+
+21
+00:01:01,548 --> 00:01:04,028
+You have to work that out
+before you add anything up.
+
+22
+00:01:04,964 --> 00:01:06,264
+Why is that hard?
+
+23
+00:01:06,404 --> 00:01:09,384
+Look at how each system
+writes down the same cafe.
+
+24
+00:01:09,384 --> 00:01:13,944
+The store calls it S 2204, and it
+puts the month first in a date.
+
+25
+00:01:13,944 --> 00:01:18,744
+The ERP system calls it 10873,
+and it puts the year first.
+
+26
+00:01:18,864 --> 00:01:22,964
+So an analyst picks one way of doing
+things, and changes the other to fit.
+
+27
+00:01:23,124 --> 00:01:25,264
+Here, the store's data changes.
+
+28
+00:01:25,424 --> 00:01:27,224
+Every date gets turned around.
+
+29
+00:01:27,424 --> 00:01:30,584
+And every customer needs
+the ERP system's number.
+
+30
+00:01:30,584 --> 00:01:33,464
+For that, the analyst
+builds a mapping table.
+
+31
+00:01:33,564 --> 00:01:35,919
+Each row has a store customer on one side,
+
+32
+00:01:35,919 --> 00:01:39,004
+and that same customer's
+ERP number on the other.
+
+33
+00:01:39,284 --> 00:01:42,364
+A customer that only buys
+online needs a row, too.
+
+34
+00:01:42,604 --> 00:01:44,004
+There's Cedar Cafe.
+
+35
+00:01:44,004 --> 00:01:45,932
+Now its two halves have one number,
+
+36
+00:01:45,932 --> 00:01:48,904
+and all 40 of those
+customers will show up once.
+
+37
+00:01:49,144 --> 00:01:51,864
+The one thing that shouldn't
+change is the amount.
+
+38
+00:01:52,780 --> 00:01:55,179
+This work has a name that
+you'll see on the exam.
+
+39
+00:01:55,179 --> 00:01:59,140
+You extract the data, which means
+that you copy it out of both systems.
+
+40
+00:01:59,140 --> 00:02:02,559
+You transform it, and that's the
+dates and the customer numbers.
+
+41
+00:02:02,559 --> 00:02:04,480
+And you load it into one place.
+
+42
+00:02:04,599 --> 00:02:07,980
+Extract, transform, load, or ETL.
+
+43
+00:02:08,119 --> 00:02:10,640
+Then there's one more
+step that people skip.
+
+44
+00:02:10,640 --> 00:02:13,460
+You go back and check it
+against where it came from.
+
+45
+00:02:13,460 --> 00:02:16,740
+ETL is the most common way,
+but it isn't the only one.
+
+46
+00:02:16,960 --> 00:02:19,529
+With data virtualization,
+the data stays where it is,
+
+47
+00:02:19,529 --> 00:02:21,480
+and you just see it all together.
+
+48
+00:02:21,480 --> 00:02:25,640
+With an API, the systems pass data
+to each other as things happen.
+
+49
+00:02:25,640 --> 00:02:28,378
+And you can always copy it
+by hand into a spreadsheet,
+
+50
+00:02:28,378 --> 00:02:30,659
+which has the most risk of a mistake.
+
+51
+00:02:30,659 --> 00:02:33,980
+Whichever one you use, that
+last check is the same.
+
+52
+00:02:34,786 --> 00:02:36,186
+So let's do the check.
+
+53
+00:02:36,186 --> 00:02:40,186
+The general ledger says that
+Panda sold $10,000,000 last year.
+
+54
+00:02:40,186 --> 00:02:43,006
+The ERP system has $7,000,000 of that,
+
+55
+00:02:43,006 --> 00:02:45,246
+and the online store has the other three.
+
+56
+00:02:45,246 --> 00:02:48,826
+So when you put them together,
+it should come to the same ten.
+
+57
+00:02:49,346 --> 00:02:52,566
+And it comes to $9,800,000.
+
+58
+00:02:52,666 --> 00:02:54,746
+Look how small that is on the screen.
+
+59
+00:02:54,746 --> 00:02:58,346
+It's 2 percent, and nobody would
+ever notice it in a report.
+
+60
+00:02:58,606 --> 00:03:02,064
+But those sales belong to somebody,
+and for each of those customers,
+
+61
+00:03:02,064 --> 00:03:03,466
+the number is wrong.
+
+62
+00:03:03,566 --> 00:03:05,366
+So don't use any of it yet.
+
+63
+00:03:05,466 --> 00:03:07,426
+First find out what's missing.
+
+64
+00:03:07,426 --> 00:03:10,946
+The store's own records
+still have all $3,000,000.
+
+65
+00:03:11,086 --> 00:03:13,946
+We turned the dates around,
+we matched up the customers,
+
+66
+00:03:13,946 --> 00:03:16,906
+and only $2,800,000 came out.
+
+67
+00:03:16,906 --> 00:03:18,466
+So where would you look?
+
+68
+00:03:21,375 --> 00:03:23,195
+Look at the mapping table first.
+
+69
+00:03:23,195 --> 00:03:25,845
+The store's sales were matched
+to it with an inner join,
+
+70
+00:03:25,845 --> 00:03:28,915
+and you know what that does
+with a row that has no match.
+
+71
+00:03:28,915 --> 00:03:30,855
+It drops it, and it doesn't tell you.
+
+72
+00:03:30,955 --> 00:03:32,815
+So let's ask for those rows.
+
+73
+00:03:32,815 --> 00:03:34,615
+Start with the store's sales.
+
+74
+00:03:34,615 --> 00:03:36,975
+A left join keeps every one of them.
+
+75
+00:03:36,975 --> 00:03:40,495
+And then we ask for the ones where
+the mapping table has nothing.
+
+76
+00:03:40,495 --> 00:03:42,115
+Four customers come back.
+
+77
+00:03:42,115 --> 00:03:43,175
+Look at their numbers.
+
+78
+00:03:43,175 --> 00:03:44,855
+They're the last four to sign up,
+
+79
+00:03:44,855 --> 00:03:47,835
+and somebody built the mapping
+table before they did.
+
+80
+00:03:47,835 --> 00:03:51,615
+Their sales come to $200,000,
+which is all of it.
+
+81
+00:03:51,615 --> 00:03:54,655
+So you add those four to the
+table, you run it again,
+
+82
+00:03:54,655 --> 00:03:57,275
+and now the total is $10,000,000.
+
+83
+00:03:57,275 --> 00:03:59,226
+Then you can bring in the product costs,
+
+84
+00:03:59,226 --> 00:04:01,815
+and see how much Panda
+makes on each customer.
+
+85
+00:04:02,603 --> 00:04:06,143
+When two systems don't agree,
+there are five places to look.
+
+86
+00:04:06,143 --> 00:04:07,423
+We've seen two of them.
+
+87
+00:04:07,703 --> 00:04:10,183
+One is the format, like the dates.
+
+88
+00:04:10,183 --> 00:04:13,103
+Another is duplicates,
+like our 40 customers.
+
+89
+00:04:13,283 --> 00:04:15,083
+The data itself could be poor.
+
+90
+00:04:15,083 --> 00:04:18,863
+Or the timing's off, because the two
+lists were pulled on different days.
+
+91
+00:04:19,123 --> 00:04:21,303
+And the last one is the sneakiest.
+
+92
+00:04:21,443 --> 00:04:23,603
+Both systems have something called a sale,
+
+93
+00:04:23,603 --> 00:04:26,063
+but they don't mean the same thing by it.
+
+94
+00:04:26,263 --> 00:04:30,023
+Say that the store counts what the
+customer paid, with the sales tax.
+
+95
+00:04:30,203 --> 00:04:33,323
+The ledger doesn't, because
+the tax isn't Panda's money.
+
+96
+00:04:33,463 --> 00:04:37,303
+So now the total comes out too high,
+and nobody typed anything wrong.
+
+97
+00:04:38,056 --> 00:04:42,318
+Putting two systems together also
+shows you how good the data was.
+
+98
+00:04:42,458 --> 00:04:46,578
+Here's one customer record, and I've
+put something wrong on every line.
+
+99
+00:04:46,778 --> 00:04:50,478
+This customer is in the system a
+second time, under another number.
+
+100
+00:04:50,698 --> 00:04:52,338
+That's uniqueness.
+
+101
+00:04:52,658 --> 00:04:56,458
+The ZIP code is letters, so it doesn't
+follow the rule for a ZIP code.
+
+102
+00:04:56,598 --> 00:04:57,818
+That's validity.
+
+103
+00:04:58,018 --> 00:04:59,858
+The tax ID is blank.
+
+104
+00:04:59,858 --> 00:05:01,218
+That's completeness.
+
+105
+00:05:01,318 --> 00:05:04,178
+It's active here, and
+closed in the other system.
+
+106
+00:05:04,298 --> 00:05:05,838
+That's consistency.
+
+107
+00:05:06,178 --> 00:05:09,778
+The balance is from last Friday,
+and people use it every day.
+
+108
+00:05:09,958 --> 00:05:11,458
+That's timeliness.
+
+109
+00:05:11,678 --> 00:05:15,518
+And the terms say 30 days,
+but the contract says 60.
+
+110
+00:05:15,658 --> 00:05:17,178
+That's accuracy.
+
+111
+00:05:17,498 --> 00:05:19,498
+Two of those are easy to mix up.
+
+112
+00:05:19,718 --> 00:05:22,138
+Valid means that it follows the rules.
+
+113
+00:05:22,338 --> 00:05:24,238
+Accurate means that it's true.
+
+114
+00:05:24,358 --> 00:05:28,998
+A shipping date of February 30 isn't
+valid, because there's no such day.
+
+115
+00:05:28,998 --> 00:05:33,018
+February 3 is a perfectly good
+date, so the computer takes it.
+
+116
+00:05:33,138 --> 00:05:35,258
+But the truck left on the 13th.
+
+117
+00:05:35,258 --> 00:05:37,298
+So it's valid, and it's wrong.
+
+118
+00:05:37,598 --> 00:05:39,478
+Only the 13th is both.
+
+119
+00:05:39,658 --> 00:05:42,629
+And if both systems say the
+3rd, they're consistent,
+
+120
+00:05:42,629 --> 00:05:44,318
+and they're both wrong.
+
+121
+00:05:45,192 --> 00:05:49,372
+So before anybody uses the combined
+data, get the formats to match.
+
+122
+00:05:49,372 --> 00:05:52,352
+Make sure that every customer
+has a row in the mapping table.
+
+123
+00:05:52,532 --> 00:05:55,392
+And check that the total still
+agrees with the general ledger.
+
+124
+00:05:55,492 --> 00:05:57,592
+If it's too low, something was dropped.
+
+125
+00:05:57,592 --> 00:06:00,006
+If it's too high, something
+was counted twice,
+
+126
+00:06:00,006 --> 00:06:02,512
+or the two systems mean different things.
+
+127
+00:06:02,612 --> 00:06:06,172
+And remember that valid only
+means that it follows the rules.
+
+128
+00:06:07,045 --> 00:06:10,605
+Here's one about a single number
+that somebody typed into a system.
+
+129
+00:06:10,605 --> 00:06:12,665
+The system checked it, and let it through.
+
+130
+00:06:12,785 --> 00:06:16,185
+Ask yourself what the check was
+looking at, and what it couldn't know.
+
+131
+00:06:16,185 --> 00:06:18,185
+Stop the video here, and work it out.
+
+132
+00:06:27,066 --> 00:06:30,064
+The credit manager approved $8,000.
+
+133
+00:06:30,064 --> 00:06:32,404
+The clerk typed in $80,000.
+
+134
+00:06:32,404 --> 00:06:36,104
+So the number in the system isn't
+the real one, and that's accuracy.
+
+135
+00:06:36,224 --> 00:06:38,024
+Validity is the tempting one.
+
+136
+00:06:38,144 --> 00:06:42,452
+But the system takes anything
+from $1,000 to $100,000,
+
+137
+00:06:42,452 --> 00:06:45,044
+and $80,000 is in that range.
+
+138
+00:06:45,044 --> 00:06:46,124
+It's valid.
+
+139
+00:06:46,124 --> 00:06:48,444
+That's exactly why the
+check let it through.
+
+140
+00:06:48,544 --> 00:06:51,084
+Nothing's missing, so
+it isn't completeness.
+
+141
+00:06:51,084 --> 00:06:54,424
+And the limit was only recorded
+once, so it isn't uniqueness.
+
+142
+00:06:54,744 --> 00:06:58,545
+To catch this one, somebody has to
+compare what's in the system with what
+
+143
+00:06:58,545 --> 00:07:00,024
+the manager approved.
+
+144
+00:07:00,976 --> 00:07:05,256
+So when somebody puts two systems
+together for you, ask one thing first.
+
+145
+00:07:05,256 --> 00:07:07,576
+Does it still add up to
+what the ledger says?
+
+146
+00:07:07,576 --> 00:07:09,741
+The full chapter is free on cpabear.com,
+
+147
+00:07:09,741 --> 00:07:12,516
+along with practice
+questions on all of this.
+
+148
+00:07:12,616 --> 00:07:15,836
+In the next video, we'll work
+through a whole simulation together.
+
+149
+00:07:15,836 --> 00:07:19,096
+You'll get eight questions and
+eleven queries, and match them up.
+
+150
+00:07:19,096 --> 00:07:19,956
+See you there.

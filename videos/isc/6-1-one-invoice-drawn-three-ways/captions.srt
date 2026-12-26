@@ -1,0 +1,708 @@
+1
+00:00:00,643 --> 00:00:03,483
+A bill comes in at Polar
+Inc. Somebody types it in.
+
+2
+00:00:03,483 --> 00:00:06,593
+The system checks it against the
+order and the goods that came,
+
+3
+00:00:06,593 --> 00:00:09,423
+and if they match, it goes
+on the list to be paid.
+
+4
+00:00:09,583 --> 00:00:11,843
+Now three people want you to draw that.
+
+5
+00:00:11,943 --> 00:00:14,763
+The first one asks what
+happens if it doesn't match.
+
+6
+00:00:14,763 --> 00:00:18,683
+The second one asks where the data's
+kept, like the vendor's bank account.
+
+7
+00:00:18,683 --> 00:00:21,143
+And the third one asks who does each step.
+
+8
+00:00:21,303 --> 00:00:24,643
+You could make a perfect drawing,
+and still answer only one of them.
+
+9
+00:00:24,763 --> 00:00:27,489
+In this video, we'll draw
+the same invoice three ways,
+
+10
+00:00:27,489 --> 00:00:30,863
+and see what each drawing tells
+you, and what it leaves out.
+
+11
+00:00:31,622 --> 00:00:33,102
+Let's start with a flowchart.
+
+12
+00:00:33,102 --> 00:00:36,242
+AUD showed you how to draw one,
+so I'll only add what's new.
+
+13
+00:00:36,562 --> 00:00:38,882
+A document often has a wavy bottom.
+
+14
+00:00:38,882 --> 00:00:42,142
+And when there's work to do, the
+shape can tell you who's doing it.
+
+15
+00:00:42,522 --> 00:00:45,982
+If the top slopes, like a
+keyboard, somebody's typing.
+
+16
+00:00:45,982 --> 00:00:47,242
+That's manual input.
+
+17
+00:00:47,702 --> 00:00:50,762
+If it's wider at the top,
+somebody's doing it by hand.
+
+18
+00:00:50,762 --> 00:00:52,502
+That's a manual operation.
+
+19
+00:00:52,502 --> 00:00:55,622
+And a plain rectangle is a
+step that a computer does.
+
+20
+00:00:55,622 --> 00:00:58,882
+So before you've read a word, you
+can see where the people are.
+
+21
+00:00:58,882 --> 00:01:02,286
+And if a chart follows each piece
+of paper from one department to the
+
+22
+00:01:02,286 --> 00:01:04,582
+next, it's called a document flowchart.
+
+23
+00:01:05,529 --> 00:01:08,269
+So here's how Polar's
+invoice is supposed to go.
+
+24
+00:01:08,269 --> 00:01:09,989
+It comes in as a document.
+
+25
+00:01:09,989 --> 00:01:12,309
+A clerk in accounts payable keys it in.
+
+26
+00:01:12,309 --> 00:01:14,784
+The system compares it with
+the order and the receipt,
+
+27
+00:01:14,784 --> 00:01:16,709
+which are already in the database.
+
+28
+00:01:16,869 --> 00:01:17,849
+Do they match?
+
+29
+00:01:17,989 --> 00:01:22,289
+If they do, it goes into open payables,
+and this shape, like home plate,
+
+30
+00:01:22,289 --> 00:01:25,169
+says that the story
+continues on another page.
+
+31
+00:01:25,349 --> 00:01:27,889
+If they don't, it prints
+on an exception report.
+
+32
+00:01:28,089 --> 00:01:31,349
+The buyer sorts it out, and it
+goes back to be matched again.
+
+33
+00:01:31,609 --> 00:01:35,869
+Now, any arrow that goes back to an
+earlier step is worth a second look.
+
+34
+00:01:35,989 --> 00:01:38,529
+It means that somebody's
+doing the work twice.
+
+35
+00:01:38,789 --> 00:01:44,229
+Say that 225 of Polar's 1,500 invoices
+go around this loop each month.
+
+36
+00:01:44,229 --> 00:01:48,069
+Before you hire somebody to work
+through that pile, ask why they fail.
+
+37
+00:01:48,169 --> 00:01:50,629
+Maybe the prices on the
+orders are out of date.
+
+38
+00:01:50,629 --> 00:01:52,669
+So the first person has an answer.
+
+39
+00:01:52,829 --> 00:01:54,829
+But look for the vendor's bank account.
+
+40
+00:01:54,949 --> 00:01:56,029
+It isn't on here.
+
+41
+00:01:56,846 --> 00:01:59,386
+For the second person,
+forget about the steps.
+
+42
+00:01:59,386 --> 00:02:03,206
+A data flow diagram shows you one
+thing, and that's where the data goes.
+
+43
+00:02:03,406 --> 00:02:06,906
+Anybody outside the process gets
+a plain box, like the vendor,
+
+44
+00:02:06,906 --> 00:02:08,326
+and the purchasing department.
+
+45
+00:02:08,326 --> 00:02:10,446
+They're called external entities.
+
+46
+00:02:10,446 --> 00:02:13,106
+The work itself is one rounded box.
+
+47
+00:02:13,306 --> 00:02:14,506
+The invoice comes in.
+
+48
+00:02:14,506 --> 00:02:16,306
+The order and the receipt come in.
+
+49
+00:02:16,306 --> 00:02:19,186
+And if something's wrong,
+an exception goes back out.
+
+50
+00:02:19,186 --> 00:02:21,546
+This one's called a context diagram.
+
+51
+00:02:21,686 --> 00:02:25,221
+The whole process is a single
+box, with the number zero,
+
+52
+00:02:25,221 --> 00:02:27,606
+so all it shows you is the edge.
+
+53
+00:02:28,536 --> 00:02:29,516
+Now open the box.
+
+54
+00:02:29,516 --> 00:02:31,256
+This one's called level 0.
+
+55
+00:02:31,256 --> 00:02:34,176
+There's a numbered process
+for each big piece of work.
+
+56
+00:02:34,476 --> 00:02:36,076
+One, record the invoice.
+
+57
+00:02:36,076 --> 00:02:37,576
+Two, match it.
+
+58
+00:02:37,576 --> 00:02:40,216
+And there's something
+new, the pairs of lines.
+
+59
+00:02:40,216 --> 00:02:43,396
+Those are data stores, the
+places where data is kept.
+
+60
+00:02:43,396 --> 00:02:45,836
+Recording an invoice
+reads the vendor master,
+
+61
+00:02:45,836 --> 00:02:48,376
+and matching one writes to open payables.
+
+62
+00:02:48,376 --> 00:02:50,136
+There's one rule to check.
+
+63
+00:02:50,136 --> 00:02:53,356
+Whatever crossed the edge before
+still has to cross it here.
+
+64
+00:02:53,356 --> 00:02:56,124
+The invoice comes in, the
+order and the receipt come in,
+
+65
+00:02:56,124 --> 00:02:57,856
+and the exception goes out.
+
+66
+00:02:57,856 --> 00:02:59,276
+That's called balancing.
+
+67
+00:02:59,276 --> 00:03:01,316
+And now you can answer the second person.
+
+68
+00:03:01,316 --> 00:03:03,834
+The vendor master is where
+Polar keeps its vendors,
+
+69
+00:03:03,834 --> 00:03:05,396
+and their bank accounts.
+
+70
+00:03:05,396 --> 00:03:06,836
+Process one reads it.
+
+71
+00:03:06,836 --> 00:03:10,196
+So whoever can change that file
+can change where the money goes.
+
+72
+00:03:10,196 --> 00:03:12,090
+The drawing won't tell you who that is,
+
+73
+00:03:12,090 --> 00:03:14,216
+but now you know to go and find out.
+
+74
+00:03:14,216 --> 00:03:15,916
+But there's no diamond on here.
+
+75
+00:03:15,916 --> 00:03:19,736
+You can't tell what happens first, or
+whether anybody approves anything.
+
+76
+00:03:19,736 --> 00:03:22,136
+A data flow diagram never shows that.
+
+77
+00:03:23,081 --> 00:03:25,576
+Every flow has to start
+or end at a process,
+
+78
+00:03:25,576 --> 00:03:29,161
+and every process needs
+something in, and something out.
+
+79
+00:03:29,161 --> 00:03:31,752
+So here are three little
+pieces of a data flow diagram,
+
+80
+00:03:31,752 --> 00:03:33,441
+and each one has a mistake.
+
+81
+00:03:33,441 --> 00:03:36,541
+In the first one, two
+flows go into process 4.
+
+82
+00:03:36,541 --> 00:03:39,541
+In the second, one comes out of process 5.
+
+83
+00:03:39,541 --> 00:03:42,981
+And in the third, the vendor's
+invoice goes to a data store.
+
+84
+00:03:43,261 --> 00:03:45,361
+Stop the video here, and work it out.
+
+85
+00:03:53,088 --> 00:03:56,148
+Process 4 takes data in,
+and nothing comes out.
+
+86
+00:03:56,148 --> 00:03:57,788
+That's called a black hole.
+
+87
+00:03:57,788 --> 00:04:01,748
+Maybe somebody forgot to draw the
+report, or maybe nobody uses it.
+
+88
+00:04:01,968 --> 00:04:03,828
+Process 5 is the opposite.
+
+89
+00:04:03,828 --> 00:04:05,968
+Something comes out, and nothing went in.
+
+90
+00:04:05,968 --> 00:04:07,068
+That's a miracle.
+
+91
+00:04:07,168 --> 00:04:09,588
+And in the third one,
+there's no process at all.
+
+92
+00:04:09,588 --> 00:04:12,708
+Data can't go from a vendor
+to a file by itself.
+
+93
+00:04:13,646 --> 00:04:15,424
+The third drawing is BPMN,
+
+94
+00:04:15,424 --> 00:04:19,526
+which is short for Business
+Process Model and Notation.
+
+95
+00:04:19,526 --> 00:04:22,366
+Each company gets a big
+rectangle, called a pool.
+
+96
+00:04:22,506 --> 00:04:27,006
+This one's Polar, and inside it,
+everybody who does something gets a lane.
+
+97
+00:04:27,106 --> 00:04:29,146
+A thin circle is where it starts.
+
+98
+00:04:29,146 --> 00:04:32,906
+A dashed arrow is a message
+flow, from one pool to another.
+
+99
+00:04:33,006 --> 00:04:34,786
+Here, that's the invoice.
+
+100
+00:04:34,906 --> 00:04:37,606
+Inside the pool, solid
+arrows show the order.
+
+101
+00:04:37,606 --> 00:04:39,466
+They're called sequence flows.
+
+102
+00:04:39,466 --> 00:04:41,206
+The clerk enters the invoice.
+
+103
+00:04:41,206 --> 00:04:42,566
+The system matches it.
+
+104
+00:04:42,566 --> 00:04:44,346
+A diamond is called a gateway.
+
+105
+00:04:44,346 --> 00:04:48,406
+If it matches, the system posts
+it, and a thick circle is the end.
+
+106
+00:04:48,406 --> 00:04:51,726
+If it doesn't, the buyer
+resolves it, and it goes back.
+
+107
+00:04:51,846 --> 00:04:54,066
+So where's the third person's answer?
+
+108
+00:04:54,066 --> 00:04:55,546
+It's down the left side.
+
+109
+00:04:55,546 --> 00:04:59,366
+The clerk enters, the system
+matches, the buyer resolves.
+
+110
+00:04:59,366 --> 00:05:03,075
+If you ever see a single lane that
+adds a vendor, records the invoice,
+
+111
+00:05:03,075 --> 00:05:06,731
+and sends the money, that's a problem
+with the segregation of duties,
+
+112
+00:05:06,731 --> 00:05:09,386
+and you can see it before you ask anybody.
+
+113
+00:05:09,386 --> 00:05:11,046
+And what does this one leave out?
+
+114
+00:05:11,046 --> 00:05:12,086
+The files.
+
+115
+00:05:12,086 --> 00:05:14,266
+Nothing here says where the data's kept.
+
+116
+00:05:15,136 --> 00:05:17,336
+The mark inside that diamond matters, too.
+
+117
+00:05:17,336 --> 00:05:19,321
+Suppose that two approvals come after it,
+
+118
+00:05:19,321 --> 00:05:21,436
+the manager's and the controller's.
+
+119
+00:05:21,436 --> 00:05:25,436
+An X means that it takes one
+path or the other, never both.
+
+120
+00:05:25,436 --> 00:05:27,536
+A plus means both of them, every time,
+
+121
+00:05:27,536 --> 00:05:30,076
+and the work waits until both are done.
+
+122
+00:05:30,076 --> 00:05:33,136
+And a circle means one or
+more, whichever ones apply.
+
+123
+00:05:33,296 --> 00:05:36,298
+So if somebody tells you that
+every payment gets two approvals,
+
+124
+00:05:36,298 --> 00:05:37,496
+look at the mark.
+
+125
+00:05:37,596 --> 00:05:39,455
+If it's an X, it gets one.
+
+126
+00:05:40,198 --> 00:05:42,338
+So let's go back to our three people.
+
+127
+00:05:42,338 --> 00:05:45,258
+What happens next, and
+what if it doesn't match?
+
+128
+00:05:45,258 --> 00:05:47,958
+A flowchart tells you, and so does BPMN.
+
+129
+00:05:47,958 --> 00:05:49,978
+A data flow diagram doesn't.
+
+130
+00:05:49,978 --> 00:05:53,638
+What data does each process
+use, and where is it kept?
+
+131
+00:05:53,638 --> 00:05:55,158
+That's the data flow diagram.
+
+132
+00:05:55,418 --> 00:05:59,538
+Our flowchart showed some of the
+files, and BPMN didn't show any.
+
+133
+00:05:59,538 --> 00:06:01,158
+And who does each step?
+
+134
+00:06:01,158 --> 00:06:02,798
+That's what the lanes are for.
+
+135
+00:06:02,798 --> 00:06:06,378
+A flowchart can do it too, if you
+give each department a column.
+
+136
+00:06:06,378 --> 00:06:08,338
+And a data flow diagram can't.
+
+137
+00:06:09,225 --> 00:06:10,485
+Here's one from the chapter.
+
+138
+00:06:10,485 --> 00:06:13,105
+It's Polar again, but
+this time it's payroll,
+
+139
+00:06:13,105 --> 00:06:16,125
+and an IT auditor is
+about to plan some tests.
+
+140
+00:06:16,225 --> 00:06:19,425
+Read the three things that this
+auditor needs the drawing to show.
+
+141
+00:06:19,425 --> 00:06:21,425
+Stop the video here, and work it out.
+
+142
+00:06:30,250 --> 00:06:33,710
+The auditor wants to know who
+can read and change the data.
+
+143
+00:06:33,710 --> 00:06:35,870
+So the drawing has to show each process,
+
+144
+00:06:35,870 --> 00:06:39,210
+the data stores that it reads
+and writes, and who's outside.
+
+145
+00:06:39,590 --> 00:06:42,150
+That's a data flow diagram, at level 0.
+
+146
+00:06:42,290 --> 00:06:45,955
+A context diagram is the same kind
+of drawing, but payroll is one box,
+
+147
+00:06:45,955 --> 00:06:48,110
+and there aren't any stores in it.
+
+148
+00:06:48,470 --> 00:06:51,710
+A document flowchart follows
+the paper between departments.
+
+149
+00:06:51,710 --> 00:06:54,010
+It doesn't match each process to its data.
+
+150
+00:06:54,290 --> 00:06:57,290
+And BPMN shows who does what, and when.
+
+151
+00:06:57,530 --> 00:07:00,650
+This auditor will want that later,
+to see where the controls are.
+
+152
+00:07:01,496 --> 00:07:03,676
+So it was the same invoice every time.
+
+153
+00:07:03,676 --> 00:07:05,676
+What changed was the question.
+
+154
+00:07:05,676 --> 00:07:07,882
+The full chapter is free on cpabear.com,
+
+155
+00:07:07,882 --> 00:07:10,596
+along with practice
+questions on all three.
+
+156
+00:07:10,736 --> 00:07:13,810
+In the next video, we'll put
+numbers on a process like this one,
+
+157
+00:07:13,810 --> 00:07:16,676
+and find the one step that's
+holding up all the rest.
+
+158
+00:07:16,676 --> 00:07:17,536
+See you there.

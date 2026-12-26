@@ -1,0 +1,637 @@
+1
+00:00:00,638 --> 00:00:02,822
+On Friday afternoon,
+the controller at Polar
+
+2
+00:00:02,822 --> 00:00:04,758
+Inc. approves a journal entry.
+
+3
+00:00:04,758 --> 00:00:07,498
+It records a sale of $40,000.
+
+4
+00:00:07,618 --> 00:00:11,018
+On Monday morning, the
+same entry says $90,000.
+
+5
+00:00:11,018 --> 00:00:14,558
+The debits still equal the
+credits, so nothing looks broken.
+
+6
+00:00:14,558 --> 00:00:18,118
+And the accounting system keeps a log
+of everything that people do in it.
+
+7
+00:00:18,318 --> 00:00:20,418
+All weekend, nobody signed in.
+
+8
+00:00:20,618 --> 00:00:22,938
+But somebody changed that number.
+
+9
+00:00:23,038 --> 00:00:24,638
+So where were they standing?
+
+10
+00:00:24,758 --> 00:00:28,358
+In this video, we'll go down through
+the six layers of technology under
+
+11
+00:00:28,358 --> 00:00:32,058
+that one entry, and find the three
+places where somebody could've changed
+
+12
+00:00:32,058 --> 00:00:34,358
+it, and the log that would've noticed.
+
+13
+00:00:35,211 --> 00:00:38,531
+At the top is the data,
+which is the entry itself.
+
+14
+00:00:38,531 --> 00:00:40,191
+That's the part that you care about.
+
+15
+00:00:40,191 --> 00:00:41,731
+It belongs to an application.
+
+16
+00:00:41,731 --> 00:00:44,431
+That's the program that the
+accountants open every morning.
+
+17
+00:00:44,531 --> 00:00:46,931
+Under that is a layer called middleware.
+
+18
+00:00:46,931 --> 00:00:48,491
+We'll come back to it in a minute.
+
+19
+00:00:48,491 --> 00:00:51,791
+Next is the operating system,
+like Windows or Linux.
+
+20
+00:00:51,891 --> 00:00:55,311
+It runs the computer, and it
+decides who can sign in to it.
+
+21
+00:00:55,311 --> 00:00:59,051
+Then there's virtualization, which
+lets one machine act like many.
+
+22
+00:00:59,051 --> 00:01:01,411
+And at the bottom are the
+things that you could touch.
+
+23
+00:01:01,411 --> 00:01:03,747
+The servers, the storage,
+the network equipment,
+
+24
+00:01:03,747 --> 00:01:05,771
+and the building that they're in.
+
+25
+00:01:05,771 --> 00:01:08,271
+Every layer depends on
+all the ones below it.
+
+26
+00:01:08,271 --> 00:01:12,551
+So that $40,000 is only as safe as
+everything that it's standing on.
+
+27
+00:01:13,391 --> 00:01:16,411
+Now back to the middle one,
+because the exam likes it.
+
+28
+00:01:16,531 --> 00:01:19,147
+Middleware does the jobs
+that every program needs,
+
+29
+00:01:19,147 --> 00:01:21,351
+so nobody has to build them twice.
+
+30
+00:01:21,351 --> 00:01:23,525
+The one that matters
+most to an accountant is
+
+31
+00:01:23,525 --> 00:01:25,391
+the database management system.
+
+32
+00:01:25,491 --> 00:01:29,611
+It stores the data, enforces rules
+about it, and controls who gets to it.
+
+33
+00:01:29,811 --> 00:01:32,211
+Then there's application server software.
+
+34
+00:01:32,211 --> 00:01:34,295
+It runs the programs, and passes requests
+
+35
+00:01:34,295 --> 00:01:36,611
+between them and the people using them.
+
+36
+00:01:36,611 --> 00:01:38,351
+And there's integration software.
+
+37
+00:01:38,351 --> 00:01:41,523
+When purchasing approves a bill,
+and it shows up in accounting,
+
+38
+00:01:41,523 --> 00:01:43,291
+that's what carried it over.
+
+39
+00:01:43,291 --> 00:01:44,711
+So here's how to tell.
+
+40
+00:01:44,711 --> 00:01:47,731
+If people open it to do their
+jobs, it's an application.
+
+41
+00:01:47,731 --> 00:01:50,831
+If it runs the whole computer,
+it's the operating system.
+
+42
+00:01:50,831 --> 00:01:54,951
+And if it sits in between, and works
+for the programs, it's middleware.
+
+43
+00:01:55,795 --> 00:01:58,715
+So who could've changed the $40,000?
+
+44
+00:01:58,715 --> 00:02:02,795
+An administrator is a person who can
+change almost anything in one layer.
+
+45
+00:02:02,795 --> 00:02:06,135
+And there are three layers where an
+administrator can reach that number.
+
+46
+00:02:06,415 --> 00:02:08,055
+The first is the application.
+
+47
+00:02:08,195 --> 00:02:12,035
+Its administrator could change the
+entry in the accounting program itself.
+
+48
+00:02:12,035 --> 00:02:13,895
+That would be in the application's log.
+
+49
+00:02:14,215 --> 00:02:16,155
+The second is the database.
+
+50
+00:02:16,155 --> 00:02:19,174
+Its administrator can change the
+data right where it's stored,
+
+51
+00:02:19,174 --> 00:02:21,395
+and never open the accounting program.
+
+52
+00:02:21,635 --> 00:02:24,715
+So none of the program's
+rules get a chance to run.
+
+53
+00:02:24,715 --> 00:02:26,875
+No limit, no approval, nothing.
+
+54
+00:02:26,995 --> 00:02:29,315
+So the application's log won't have it.
+
+55
+00:02:29,315 --> 00:02:31,175
+The database's log will.
+
+56
+00:02:31,355 --> 00:02:33,295
+And the third is the operating system.
+
+57
+00:02:33,595 --> 00:02:35,872
+Its administrator controls
+the whole server,
+
+58
+00:02:35,872 --> 00:02:38,275
+and the database lives on that server.
+
+59
+00:02:38,275 --> 00:02:40,655
+So you'd look in the
+operating system's log.
+
+60
+00:02:40,875 --> 00:02:43,275
+Each log sees only its own layer.
+
+61
+00:02:44,018 --> 00:02:45,109
+Back to Polar.
+
+62
+00:02:45,289 --> 00:02:48,149
+We've got three logs,
+and one long weekend.
+
+63
+00:02:48,389 --> 00:02:51,029
+The application's log is
+empty, and we knew that.
+
+64
+00:02:51,249 --> 00:02:54,969
+The operating system's log has
+one line, from early Sunday.
+
+65
+00:02:54,969 --> 00:02:56,869
+It's a restart that was planned.
+
+66
+00:02:56,869 --> 00:02:58,629
+And here's the database's log.
+
+67
+00:02:58,629 --> 00:03:01,149
+It's Saturday night, at 11:41.
+
+68
+00:03:01,149 --> 00:03:06,369
+A database administrator changed two
+rows, and they're both in entry 2207.
+
+69
+00:03:06,369 --> 00:03:09,029
+So the accounting program's
+controls didn't break.
+
+70
+00:03:09,029 --> 00:03:10,929
+The change went in underneath them.
+
+71
+00:03:10,929 --> 00:03:13,009
+Now the controller knows who to ask.
+
+72
+00:03:13,009 --> 00:03:15,449
+But look at what had to
+be true for this to work.
+
+73
+00:03:15,449 --> 00:03:17,329
+Somebody had turned that log on.
+
+74
+00:03:17,329 --> 00:03:19,489
+The administrator couldn't erase the line.
+
+75
+00:03:19,489 --> 00:03:22,469
+And somebody other than the
+administrator sat down and read it.
+
+76
+00:03:22,469 --> 00:03:25,569
+If any one of those is missing,
+you might never find out.
+
+77
+00:03:26,452 --> 00:03:28,072
+What about the bottom two layers?
+
+78
+00:03:28,072 --> 00:03:29,732
+They're a different kind of problem.
+
+79
+00:03:29,732 --> 00:03:32,752
+Polar's accounting server isn't
+really a machine of its own.
+
+80
+00:03:32,752 --> 00:03:35,952
+It's one real machine, and
+software called a hypervisor,
+
+81
+00:03:35,952 --> 00:03:37,772
+which makes it act like three.
+
+82
+00:03:37,872 --> 00:03:39,659
+The accounting program is on one of them,
+
+83
+00:03:39,659 --> 00:03:42,352
+and the web store and the
+payroll are on the others.
+
+84
+00:03:42,352 --> 00:03:44,172
+That saves a lot of hardware.
+
+85
+00:03:44,292 --> 00:03:47,874
+But if the real machine fails, or
+somebody takes over the hypervisor,
+
+86
+00:03:47,874 --> 00:03:50,452
+all three of them are in trouble at once.
+
+87
+00:03:50,452 --> 00:03:52,728
+So that machine and its
+hypervisor need tight
+
+88
+00:03:52,728 --> 00:03:54,552
+control over who gets to them.
+
+89
+00:03:54,552 --> 00:03:56,272
+And patches don't travel up.
+
+90
+00:03:56,272 --> 00:03:59,692
+A patch fixes a known weakness
+in one piece of software.
+
+91
+00:03:59,692 --> 00:04:01,115
+The hypervisor needs its own,
+
+92
+00:04:01,115 --> 00:04:03,732
+and so does each of the
+three operating systems.
+
+93
+00:04:03,732 --> 00:04:05,912
+That's four of them to keep up to date.
+
+94
+00:04:06,780 --> 00:04:09,540
+Now here's what an auditor
+does with all of this.
+
+95
+00:04:09,540 --> 00:04:12,798
+You ask Polar's controller how
+many people can change the ledger,
+
+96
+00:04:12,798 --> 00:04:14,580
+and the controller says two.
+
+97
+00:04:14,580 --> 00:04:16,540
+And that's right, for the application.
+
+98
+00:04:16,540 --> 00:04:18,380
+It's Juniper and Moss.
+
+99
+00:04:18,520 --> 00:04:21,040
+Then you ask for the
+administrators of the database.
+
+100
+00:04:21,040 --> 00:04:22,900
+That's Wren and Sage.
+
+101
+00:04:22,900 --> 00:04:24,740
+And then for the operating system.
+
+102
+00:04:24,740 --> 00:04:26,580
+Sage again, and Birch.
+
+103
+00:04:26,720 --> 00:04:29,200
+So how many people can change the ledger?
+
+104
+00:04:30,869 --> 00:04:31,429
+Five.
+
+105
+00:04:31,429 --> 00:04:32,929
+The controller wasn't lying.
+
+106
+00:04:32,929 --> 00:04:34,789
+The controller counted one layer.
+
+107
+00:04:34,789 --> 00:04:37,150
+So for each of the five,
+you ask why they need it,
+
+108
+00:04:37,150 --> 00:04:39,389
+and who reads the log of what they do.
+
+109
+00:04:39,389 --> 00:04:42,989
+If Sage is the one reading the
+database's log, you've got a finding.
+
+110
+00:04:43,829 --> 00:04:46,505
+So when a question gives
+you a list of technology,
+
+111
+00:04:46,505 --> 00:04:48,649
+put each thing on its layer first.
+
+112
+00:04:48,649 --> 00:04:50,229
+The numbers are data.
+
+113
+00:04:50,229 --> 00:04:53,249
+If people open it to do their
+jobs, it's an application.
+
+114
+00:04:53,249 --> 00:04:55,682
+If it works for the
+applications, it's middleware,
+
+115
+00:04:55,682 --> 00:04:58,849
+and the database management
+system is the one to remember.
+
+116
+00:04:58,949 --> 00:05:01,809
+If it runs one computer,
+it's the operating system.
+
+117
+00:05:01,809 --> 00:05:05,449
+And below that, it's the machine,
+and whatever splits it into many.
+
+118
+00:05:06,212 --> 00:05:07,500
+Here's one from the chapter.
+
+119
+00:05:07,500 --> 00:05:08,947
+It's about Panda Industries,
+
+120
+00:05:08,947 --> 00:05:12,420
+and it names five different
+pieces of its accounting system.
+
+121
+00:05:12,420 --> 00:05:15,560
+Before you look at the choices,
+put each piece on its layer.
+
+122
+00:05:15,560 --> 00:05:17,580
+Stop the video here, and work it out.
+
+123
+00:05:26,348 --> 00:05:27,845
+Let's put them on their layers.
+
+124
+00:05:27,845 --> 00:05:31,205
+People use the accounting application,
+so that one's an application.
+
+125
+00:05:31,205 --> 00:05:32,805
+The journal entries are data.
+
+126
+00:05:33,125 --> 00:05:35,305
+Linux is an operating system.
+
+127
+00:05:35,305 --> 00:05:37,665
+That leaves the database
+management system,
+
+128
+00:05:37,665 --> 00:05:41,385
+and the software that carries invoices
+from purchasing to accounting.
+
+129
+00:05:41,525 --> 00:05:44,585
+Those two work for the applications,
+so they're the middleware.
+
+130
+00:05:45,025 --> 00:05:48,125
+Every other choice has one of
+them, and one thing that isn't.
+
+131
+00:05:48,265 --> 00:05:50,165
+Linux is the layer below.
+
+132
+00:05:50,265 --> 00:05:52,865
+The accounting application
+is the layer above.
+
+133
+00:05:52,865 --> 00:05:55,565
+And the journal entries are
+what the database holds.
+
+134
+00:05:55,565 --> 00:05:57,445
+They aren't the software that holds them.
+
+135
+00:05:58,228 --> 00:06:01,868
+So the number changed on a layer that
+the accounting program can't see.
+
+136
+00:06:01,868 --> 00:06:04,024
+When somebody tells you
+that a system is locked,
+
+137
+00:06:04,024 --> 00:06:05,848
+ask them which layer they mean.
+
+138
+00:06:05,848 --> 00:06:08,127
+The full chapter is free on cpabear.com,
+
+139
+00:06:08,127 --> 00:06:11,008
+along with practice
+questions on all of this.
+
+140
+00:06:11,008 --> 00:06:14,177
+In the next video, Polar moves
+some of its systems to the cloud,
+
+141
+00:06:14,177 --> 00:06:17,628
+and we'll see which of these
+layers it still has to look after.
+
+142
+00:06:17,628 --> 00:06:18,448
+See you there.
