@@ -1,0 +1,664 @@
+1
+00:00:00,681 --> 00:00:03,421
+Somebody at Bear Co. asked
+its database a question,
+
+2
+00:00:03,421 --> 00:00:05,081
+and this is how you ask one.
+
+3
+00:00:05,081 --> 00:00:07,541
+The language is called SQL.
+
+4
+00:00:07,541 --> 00:00:10,181
+On the exam, nobody asks you to write it.
+
+5
+00:00:10,181 --> 00:00:12,621
+They show you a query, and
+you say what comes back.
+
+6
+00:00:12,801 --> 00:00:18,121
+This one returned customer 102,
+which is Grizzly, with $75,000.
+
+7
+00:00:18,121 --> 00:00:20,561
+Now look at customer 101, Polar.
+
+8
+00:00:20,561 --> 00:00:24,341
+It has two invoices, and
+they add up to $30,000.
+
+9
+00:00:24,341 --> 00:00:27,181
+The query says more than $20,000.
+
+10
+00:00:27,181 --> 00:00:29,341
+So why isn't Polar on the list?
+
+11
+00:00:29,341 --> 00:00:32,293
+In this video, you'll read a
+query in the order it runs,
+
+12
+00:00:32,293 --> 00:00:34,661
+and see exactly where Polar drops out.
+
+13
+00:00:35,551 --> 00:00:38,791
+Read it from the top, and
+the first word is SELECT.
+
+14
+00:00:39,031 --> 00:00:41,471
+That's the part that says
+what you want to see.
+
+15
+00:00:41,471 --> 00:00:42,851
+But think about a restaurant.
+
+16
+00:00:42,851 --> 00:00:44,504
+You say what you want on your plate,
+
+17
+00:00:44,504 --> 00:00:46,691
+and that's the first thing on the order.
+
+18
+00:00:46,691 --> 00:00:48,851
+In the kitchen, the plate comes last.
+
+19
+00:00:48,991 --> 00:00:50,851
+A query works the same way.
+
+20
+00:00:51,031 --> 00:00:53,631
+So let's number the lines
+in the order they run.
+
+21
+00:00:53,911 --> 00:00:55,291
+One, FROM.
+
+22
+00:00:55,391 --> 00:00:56,671
+Go to the invoice table.
+
+23
+00:00:56,891 --> 00:00:58,351
+Two, WHERE.
+
+24
+00:00:58,451 --> 00:01:01,491
+Look at one row at a time,
+and keep the open ones.
+
+25
+00:01:01,651 --> 00:01:03,371
+Three, GROUP BY.
+
+26
+00:01:03,571 --> 00:01:07,131
+Put the rows that are left into
+groups, one for each customer.
+
+27
+00:01:07,411 --> 00:01:08,951
+Four, HAVING.
+
+28
+00:01:09,051 --> 00:01:13,191
+Look at one group at a time,
+and keep the ones over $20,000.
+
+29
+00:01:13,331 --> 00:01:15,877
+Only now, at five, does
+it come back to the top,
+
+30
+00:01:15,877 --> 00:01:18,771
+and work out the two
+columns that you asked for.
+
+31
+00:01:18,991 --> 00:01:20,831
+And six, ORDER BY.
+
+32
+00:01:21,071 --> 00:01:23,491
+Sort what's left, with the biggest first.
+
+33
+00:01:23,611 --> 00:01:26,151
+So on the exam, don't start at the top.
+
+34
+00:01:26,151 --> 00:01:27,271
+Start at FROM.
+
+35
+00:01:28,077 --> 00:01:28,897
+Let's run it.
+
+36
+00:01:28,897 --> 00:01:32,197
+Here's the table, with eight
+invoices, one to a row.
+
+37
+00:01:32,197 --> 00:01:35,857
+The WHERE line keeps a row
+only if its status is Open.
+
+38
+00:01:35,857 --> 00:01:38,537
+So 5001 goes, because it's been paid.
+
+39
+00:01:38,537 --> 00:01:40,377
+And 5004 goes, too.
+
+40
+00:01:40,377 --> 00:01:42,297
+The customer is disputing that one.
+
+41
+00:01:42,297 --> 00:01:45,777
+That leaves six rows, and $110,000.
+
+42
+00:01:45,777 --> 00:01:48,737
+Notice that this line only
+ever looks at one row.
+
+43
+00:01:48,737 --> 00:01:50,577
+It can't know what a customer owes in all,
+
+44
+00:01:50,577 --> 00:01:52,457
+because nothing's been added up yet.
+
+45
+00:01:52,457 --> 00:01:54,977
+And did you see whose
+invoice was the first to go?
+
+46
+00:01:57,315 --> 00:02:01,195
+Step three gathers those six rows
+into groups, one for each customer.
+
+47
+00:02:01,195 --> 00:02:02,915
+Polar has one row left.
+
+48
+00:02:02,915 --> 00:02:05,095
+Grizzly has two, so they stack up.
+
+49
+00:02:05,095 --> 00:02:08,895
+Panda, Kodiak, and customer
+199 have one each.
+
+50
+00:02:09,095 --> 00:02:13,055
+Six rows became five groups,
+and now each group has a total.
+
+51
+00:02:13,055 --> 00:02:14,575
+So step four can use it.
+
+52
+00:02:14,575 --> 00:02:18,555
+HAVING keeps a group only when
+its total is more than $20,000.
+
+53
+00:02:18,555 --> 00:02:20,375
+And that's one group: Grizzly.
+
+54
+00:02:20,375 --> 00:02:23,495
+Polar has $18,000, so it just misses.
+
+55
+00:02:23,495 --> 00:02:26,675
+But remember that first invoice,
+the one that was already paid?
+
+56
+00:02:26,675 --> 00:02:29,295
+It was Polar's, for $12,000.
+
+57
+00:02:29,295 --> 00:02:31,615
+With that one, Polar would
+have been over the line.
+
+58
+00:02:31,615 --> 00:02:34,455
+But it was gone before
+anybody added anything up.
+
+59
+00:02:34,455 --> 00:02:38,375
+So Polar fails at step four, because
+of what happened at step two.
+
+60
+00:02:39,221 --> 00:02:40,761
+Now watch the whole thing shrink.
+
+61
+00:02:40,941 --> 00:02:42,081
+Eight invoices come in.
+
+62
+00:02:42,081 --> 00:02:43,201
+WHERE leaves six.
+
+63
+00:02:43,381 --> 00:02:46,801
+GROUP BY turns them into five
+groups, and HAVING leaves one.
+
+64
+00:02:46,921 --> 00:02:50,286
+Then SELECT works out the two
+columns, the customer and the total,
+
+65
+00:02:50,286 --> 00:02:51,641
+for that one group.
+
+66
+00:02:51,801 --> 00:02:54,521
+And with a single row,
+there's nothing left to sort.
+
+67
+00:02:54,521 --> 00:02:57,961
+So everything that went missing
+went missing before SELECT.
+
+68
+00:02:57,961 --> 00:02:59,997
+That matters when somebody
+hands you a list,
+
+69
+00:02:59,997 --> 00:03:01,861
+and asks whether it's complete.
+
+70
+00:03:01,861 --> 00:03:04,641
+The top line decides what
+you see about each row.
+
+71
+00:03:04,641 --> 00:03:08,481
+It's the four steps before it that
+decide which rows are there at all.
+
+72
+00:03:08,481 --> 00:03:10,481
+Those are the lines to read twice.
+
+73
+00:03:11,378 --> 00:03:13,418
+Here's a mistake that the exam likes.
+
+74
+00:03:13,418 --> 00:03:15,195
+You want the customers with big totals,
+
+75
+00:03:15,195 --> 00:03:17,258
+so you write it the way you'd say it.
+
+76
+00:03:17,258 --> 00:03:20,118
+Where the sum is more than $20,000.
+
+77
+00:03:20,118 --> 00:03:21,438
+And you get an error.
+
+78
+00:03:21,438 --> 00:03:25,047
+WHERE runs at step two, and there
+are no groups until step three,
+
+79
+00:03:25,047 --> 00:03:26,978
+so there's no total to test.
+
+80
+00:03:27,138 --> 00:03:30,058
+Put it in HAVING, and it
+tests each group's total.
+
+81
+00:03:30,238 --> 00:03:33,058
+The last one is harder to
+spot, because it runs.
+
+82
+00:03:33,058 --> 00:03:35,918
+Where the amount is more than $20,000.
+
+83
+00:03:35,918 --> 00:03:38,338
+That tests one invoice at a time.
+
+84
+00:03:38,338 --> 00:03:42,837
+So a customer with ten invoices of
+$15,000 each would never show up,
+
+85
+00:03:42,837 --> 00:03:44,998
+and nothing would tell you.
+
+86
+00:03:45,806 --> 00:03:46,806
+Now you try one.
+
+87
+00:03:46,806 --> 00:03:49,166
+Take out the WHERE line,
+and leave the rest alone.
+
+88
+00:03:49,166 --> 00:03:50,746
+Which customers come back?
+
+89
+00:03:50,746 --> 00:03:52,686
+Stop the video here, and work it out.
+
+90
+00:04:00,406 --> 00:04:02,646
+This time, nothing drops out at step two,
+
+91
+00:04:02,646 --> 00:04:04,886
+so all eight rows go on to the groups.
+
+92
+00:04:04,886 --> 00:04:07,886
+Grizzly has $75,000 again.
+
+93
+00:04:07,986 --> 00:04:12,746
+And now Polar has $30,000, so it's on
+the list, too, right below Grizzly.
+
+94
+00:04:12,746 --> 00:04:14,286
+So which query is right?
+
+95
+00:04:14,426 --> 00:04:16,586
+You can't say until you know the question.
+
+96
+00:04:16,586 --> 00:04:20,906
+The first one asks who has more
+than $20,000 in open invoices.
+
+97
+00:04:20,906 --> 00:04:25,386
+The second asks who was ever billed
+more than $20,000, paid or not.
+
+98
+00:04:25,506 --> 00:04:29,366
+Both of them run, and neither one tells
+you which question it's answering.
+
+99
+00:04:30,156 --> 00:04:33,676
+One more thing about WHERE, because
+plain English can fool you here.
+
+100
+00:04:33,676 --> 00:04:37,516
+Say that you want every invoice except
+the paid and the disputed ones.
+
+101
+00:04:37,736 --> 00:04:41,516
+You could write, status is not
+paid, or status is not disputed.
+
+102
+00:04:41,716 --> 00:04:44,676
+Those two signs side by
+side mean not equal.
+
+103
+00:04:44,816 --> 00:04:46,496
+It sounds right, so let's test it.
+
+104
+00:04:46,496 --> 00:04:47,916
+Take a paid invoice.
+
+105
+00:04:47,916 --> 00:04:49,096
+Is it not paid?
+
+106
+00:04:49,096 --> 00:04:49,636
+No.
+
+107
+00:04:49,636 --> 00:04:50,916
+Is it not disputed?
+
+108
+00:04:50,916 --> 00:04:51,596
+Yes.
+
+109
+00:04:51,736 --> 00:04:54,736
+With OR, one yes is enough, so it stays.
+
+110
+00:04:54,976 --> 00:04:58,276
+A disputed one passes the
+other test, so it stays, too.
+
+111
+00:04:58,276 --> 00:04:59,716
+And so do the open ones.
+
+112
+00:04:59,956 --> 00:05:02,316
+That's a filter that
+lets everything through.
+
+113
+00:05:02,316 --> 00:05:05,756
+With AND, it has to pass
+both tests, so those two go,
+
+114
+00:05:05,756 --> 00:05:07,536
+and only the open ones stay.
+
+115
+00:05:07,756 --> 00:05:09,796
+You'll also see the word NOT.
+
+116
+00:05:09,796 --> 00:05:12,896
+By itself, it covers only
+the test right after it.
+
+117
+00:05:13,016 --> 00:05:14,994
+So this one leaves out the paid invoice,
+
+118
+00:05:14,994 --> 00:05:17,276
+and then lets the disputed one back in.
+
+119
+00:05:17,456 --> 00:05:21,054
+Put parentheses around both tests,
+and it covers them together:
+
+120
+00:05:21,054 --> 00:05:22,916
+neither paid nor disputed.
+
+121
+00:05:23,136 --> 00:05:24,516
+That's the six we wanted.
+
+122
+00:05:25,436 --> 00:05:27,313
+Here's the order to know for the exam.
+
+123
+00:05:27,453 --> 00:05:30,233
+FROM, with any join, reads the tables.
+
+124
+00:05:30,233 --> 00:05:31,773
+WHERE drops rows.
+
+125
+00:05:31,773 --> 00:05:35,593
+GROUP BY gathers what's left,
+and HAVING drops whole groups.
+
+126
+00:05:35,593 --> 00:05:37,653
+Then SELECT works out the columns.
+
+127
+00:05:37,653 --> 00:05:41,933
+DISTINCT, which we didn't use, takes
+out repeats, and ORDER BY sorts.
+
+128
+00:05:41,933 --> 00:05:44,413
+If you only keep one thing, keep this.
+
+129
+00:05:44,413 --> 00:05:47,593
+WHERE filters rows, and
+HAVING filters totals.
+
+130
+00:05:48,537 --> 00:05:50,497
+This one is about a single WHERE line.
+
+131
+00:05:50,497 --> 00:05:54,000
+An auditor wants the journal entries
+that came from neither of two
+
+132
+00:05:54,000 --> 00:05:56,917
+systems, and all four
+choices look a lot alike.
+
+133
+00:05:56,917 --> 00:06:00,197
+Test each one the way we just
+did, with one entry of each kind.
+
+134
+00:06:00,317 --> 00:06:02,337
+Stop the video here, and work it out.
+
+135
+00:06:11,230 --> 00:06:14,450
+An AP entry should go, and
+so should an AR entry.
+
+136
+00:06:14,610 --> 00:06:16,490
+Payroll and manual should stay.
+
+137
+00:06:16,610 --> 00:06:21,250
+NOT, with parentheses around
+AP or AR, does exactly that.
+
+138
+00:06:21,390 --> 00:06:23,690
+An entry stays only if it's neither one.
+
+139
+00:06:23,910 --> 00:06:27,350
+The two not-equals joined by
+OR let everything through.
+
+140
+00:06:27,630 --> 00:06:30,610
+An AP entry isn't AR, so it passes.
+
+141
+00:06:30,850 --> 00:06:34,310
+NOT, around AP and AR, sounds strict.
+
+142
+00:06:34,310 --> 00:06:38,150
+But no entry ever comes from both, so
+there's nothing for it to leave out.
+
+143
+00:06:38,330 --> 00:06:41,349
+And without the parentheses,
+NOT covers only AP,
+
+144
+00:06:41,349 --> 00:06:44,090
+and the AR entries come right back in.
+
+145
+00:06:44,939 --> 00:06:48,659
+So start at FROM, and follow the rows
+until you see where they drop out.
+
+146
+00:06:48,759 --> 00:06:50,933
+The full chapter is free on cpabear.com,
+
+147
+00:06:50,933 --> 00:06:53,799
+along with practice
+questions on all of this.
+
+148
+00:06:53,799 --> 00:06:56,403
+In the next video, we'll
+put two tables together,
+
+149
+00:06:56,403 --> 00:06:59,719
+and a list that looks perfect
+will come up $4,000 short.
+
+150
+00:06:59,719 --> 00:07:00,579
+See you there.

@@ -1,0 +1,729 @@
+1
+00:00:00,646 --> 00:00:02,673
+It's the first Monday of the month,
+
+2
+00:00:02,673 --> 00:00:05,606
+and Koala Inc. is selling
+bikes in 40 stores.
+
+3
+00:00:05,806 --> 00:00:07,766
+All morning, the registers are quick.
+
+4
+00:00:07,886 --> 00:00:10,806
+Then it's 2 o'clock, and
+they all slow to a crawl.
+
+5
+00:00:11,046 --> 00:00:13,966
+There are people standing
+in line, holding helmets.
+
+6
+00:00:14,226 --> 00:00:16,126
+An hour later, everything's fine.
+
+7
+00:00:16,266 --> 00:00:19,106
+It did the same thing last month,
+and the month before that.
+
+8
+00:00:19,286 --> 00:00:20,366
+Nothing's broken.
+
+9
+00:00:20,606 --> 00:00:23,726
+At 2 o'clock, somebody at the
+head office asked a question.
+
+10
+00:00:23,886 --> 00:00:26,871
+How much have we sold, in every
+region, in every quarter,
+
+11
+00:00:26,871 --> 00:00:28,506
+for the last five years?
+
+12
+00:00:28,726 --> 00:00:32,315
+In this video, you'll see why a
+question like that needs a database of
+
+13
+00:00:32,315 --> 00:00:35,546
+its own, and why the data in
+it is laid out like a star.
+
+14
+00:00:36,426 --> 00:00:39,486
+Koala's registers all
+write to one database.
+
+15
+00:00:39,486 --> 00:00:41,446
+Every sale is a small job.
+
+16
+00:00:41,546 --> 00:00:42,446
+Add a row here.
+
+17
+00:00:42,446 --> 00:00:43,746
+Change a row there.
+
+18
+00:00:43,746 --> 00:00:45,551
+Hundreds of people are doing that at once,
+
+19
+00:00:45,551 --> 00:00:47,546
+and each of them needs it to be quick.
+
+20
+00:00:47,726 --> 00:00:51,726
+That's called online transaction
+processing, or OLTP.
+
+21
+00:00:51,846 --> 00:00:53,326
+It keeps the business running.
+
+22
+00:00:53,426 --> 00:00:57,026
+Now somebody at the head office
+asks about five years of sales.
+
+23
+00:00:57,026 --> 00:00:59,286
+That's one person, with one question.
+
+24
+00:00:59,426 --> 00:01:02,553
+But to answer it, the database
+has to read millions of rows,
+
+25
+00:01:02,553 --> 00:01:05,106
+while people are waiting at the registers.
+
+26
+00:01:05,286 --> 00:01:09,526
+That kind of work is online
+analytical processing, or OLAP.
+
+27
+00:01:09,786 --> 00:01:12,206
+So you don't want both jobs in one place.
+
+28
+00:01:12,206 --> 00:01:15,498
+You copy the data into a second
+database, built for questions,
+
+29
+00:01:15,498 --> 00:01:16,786
+and ask it there.
+
+30
+00:01:17,006 --> 00:01:19,106
+That one's called a data warehouse.
+
+31
+00:01:19,106 --> 00:01:22,313
+It keeps years of history, from
+all of the company's systems,
+
+32
+00:01:22,313 --> 00:01:24,006
+and nobody types into it.
+
+33
+00:01:24,807 --> 00:01:26,247
+So how does it get there?
+
+34
+00:01:26,247 --> 00:01:28,687
+In three steps, usually overnight.
+
+35
+00:01:28,927 --> 00:01:30,567
+First, you extract it.
+
+36
+00:01:30,567 --> 00:01:32,855
+You take the rows out of
+the registers, the website,
+
+37
+00:01:32,855 --> 00:01:34,507
+and anything else you've got.
+
+38
+00:01:34,747 --> 00:01:37,867
+Then you transform it, which
+means that you clean it.
+
+39
+00:01:38,027 --> 00:01:41,587
+Three systems wrote Colorado
+three ways, so now it's one.
+
+40
+00:01:41,587 --> 00:01:44,627
+And this sale came over
+twice, so one of them goes.
+
+41
+00:01:44,627 --> 00:01:46,307
+Then you load it into the warehouse.
+
+42
+00:01:46,307 --> 00:01:49,507
+Extract, transform, load, or ETL.
+
+43
+00:01:49,507 --> 00:01:52,427
+And as an auditor, you'd want
+to see that somebody counted.
+
+44
+00:01:52,427 --> 00:01:55,707
+Four rows came out, one was
+a copy, and three went in.
+
+45
+00:01:55,707 --> 00:01:59,247
+Now, Koala doesn't copy five
+years of sales every night.
+
+46
+00:01:59,247 --> 00:02:01,267
+It takes only the rows that changed.
+
+47
+00:02:01,267 --> 00:02:02,187
+How does it know?
+
+48
+00:02:02,187 --> 00:02:03,847
+It looks at the date on each row.
+
+49
+00:02:03,847 --> 00:02:05,887
+This one hasn't changed, so leave it.
+
+50
+00:02:05,887 --> 00:02:08,007
+This one has a new date, so take it.
+
+51
+00:02:08,007 --> 00:02:11,567
+But somebody fixed this one with a
+program that didn't update the date.
+
+52
+00:02:11,567 --> 00:02:13,207
+So it gets left behind.
+
+53
+00:02:13,207 --> 00:02:15,280
+A safer way is change data capture,
+
+54
+00:02:15,280 --> 00:02:18,347
+which reads the database's
+own list of changes.
+
+55
+00:02:18,347 --> 00:02:21,827
+And either way, compare the count
+and the total with the source.
+
+56
+00:02:22,730 --> 00:02:25,010
+A warehouse isn't the
+only place to put it.
+
+57
+00:02:25,010 --> 00:02:27,750
+A data lake takes
+everything just as it is.
+
+58
+00:02:27,870 --> 00:02:30,830
+Web logs, photos,
+recordings of phone calls.
+
+59
+00:02:30,830 --> 00:02:33,024
+You don't clean it, and
+you don't decide what
+
+60
+00:02:33,024 --> 00:02:34,950
+it's for until somebody uses it.
+
+61
+00:02:35,150 --> 00:02:39,150
+In a warehouse, you do that work
+first, so the reports can count on it.
+
+62
+00:02:39,310 --> 00:02:43,230
+And a data mart is one part of the
+warehouse, for one department.
+
+63
+00:02:43,230 --> 00:02:46,702
+If finance only needs the sales
+and the budget, it gets those,
+
+64
+00:02:46,702 --> 00:02:48,590
+and its reports run faster.
+
+65
+00:02:48,730 --> 00:02:51,270
+In a lake, the steps come
+in a different order.
+
+66
+00:02:51,270 --> 00:02:53,650
+You load first, and transform later.
+
+67
+00:02:53,650 --> 00:02:55,110
+So it's ELT.
+
+68
+00:02:55,330 --> 00:02:57,582
+That's handy when you want
+to try something new,
+
+69
+00:02:57,582 --> 00:02:59,610
+because the raw data's still there.
+
+70
+00:02:59,610 --> 00:03:01,230
+But so are its mistakes.
+
+71
+00:03:01,230 --> 00:03:04,456
+So you keep the raw tables apart,
+you limit who can open them,
+
+72
+00:03:04,456 --> 00:03:07,570
+and you let the reports use
+only what's been checked.
+
+73
+00:03:08,473 --> 00:03:10,413
+Now let's look inside the warehouse.
+
+74
+00:03:10,413 --> 00:03:11,473
+Here's one sale.
+
+75
+00:03:11,473 --> 00:03:15,493
+On March 14, Juniper bought
+trail bikes at the Denver store.
+
+76
+00:03:15,493 --> 00:03:17,973
+There were two of them, for $1,200.
+
+77
+00:03:17,973 --> 00:03:19,933
+Which of those would you ever add up?
+
+78
+00:03:21,230 --> 00:03:22,850
+The quantity and the amount.
+
+79
+00:03:22,850 --> 00:03:23,570
+That's all.
+
+80
+00:03:23,570 --> 00:03:25,290
+You'd never add up a customer.
+
+81
+00:03:25,430 --> 00:03:27,350
+Everything else tells you about the sale.
+
+82
+00:03:27,350 --> 00:03:28,150
+When was it?
+
+83
+00:03:28,150 --> 00:03:29,650
+Who, what, and where?
+
+84
+00:03:29,750 --> 00:03:31,370
+So that's how you split it.
+
+85
+00:03:31,370 --> 00:03:33,870
+The sale goes in the
+middle, with its numbers.
+
+86
+00:03:33,870 --> 00:03:38,210
+That's the fact table, and it gets one
+row for each product on each sale.
+
+87
+00:03:38,210 --> 00:03:41,050
+Then there's a table for the
+dates, one for the customers,
+
+88
+00:03:41,050 --> 00:03:43,470
+one for the products,
+and one for the stores.
+
+89
+00:03:43,470 --> 00:03:45,250
+Those are the dimension tables.
+
+90
+00:03:45,250 --> 00:03:47,970
+How does the sale know
+which customer it was?
+
+91
+00:03:47,970 --> 00:03:49,210
+It keeps a number.
+
+92
+00:03:49,210 --> 00:03:52,161
+It says 88, you find 88
+in the customer table,
+
+93
+00:03:52,161 --> 00:03:54,650
+and that's Juniper, in the West.
+
+94
+00:03:54,650 --> 00:03:56,010
+Now look at the shape of it.
+
+95
+00:03:56,010 --> 00:03:57,530
+That's a star schema.
+
+96
+00:03:57,530 --> 00:03:59,950
+A schema is just the plan of a database.
+
+97
+00:04:00,834 --> 00:04:02,734
+So let's ask a piece of our question.
+
+98
+00:04:02,734 --> 00:04:05,694
+How much did we sell in the
+West, in the first quarter?
+
+99
+00:04:05,694 --> 00:04:07,774
+You find the West in the customer table.
+
+100
+00:04:07,774 --> 00:04:10,214
+You find the first quarter
+in the date table.
+
+101
+00:04:10,214 --> 00:04:12,514
+Those two tell you which sales you want.
+
+102
+00:04:12,614 --> 00:04:15,234
+Then you go to the middle,
+and add up the amounts.
+
+103
+00:04:15,234 --> 00:04:16,394
+It's always like that.
+
+104
+00:04:16,394 --> 00:04:18,834
+You pick with the points,
+and you add up the middle.
+
+105
+00:04:19,607 --> 00:04:21,167
+Now look at one of those points.
+
+106
+00:04:21,167 --> 00:04:23,623
+In the product table,
+every bike says bikes,
+
+107
+00:04:23,623 --> 00:04:26,807
+and the helmet and the
+gloves both say safety gear.
+
+108
+00:04:26,807 --> 00:04:29,087
+It's the same word, over and over.
+
+109
+00:04:29,087 --> 00:04:31,559
+You could move the categories
+into a table of their own,
+
+110
+00:04:31,559 --> 00:04:33,147
+and keep a number instead.
+
+111
+00:04:33,147 --> 00:04:36,727
+Do that all the way around, and the
+points of the star start to split.
+
+112
+00:04:36,727 --> 00:04:39,527
+So this is a star, and
+this is a snowflake.
+
+113
+00:04:39,527 --> 00:04:40,627
+Which one's better?
+
+114
+00:04:40,627 --> 00:04:43,967
+The snowflake doesn't repeat
+itself, so it takes less room.
+
+115
+00:04:43,967 --> 00:04:47,407
+The star has fewer tables to
+match up, so it answers faster.
+
+116
+00:04:47,407 --> 00:04:49,627
+For a warehouse, that's often worth it.
+
+117
+00:04:49,627 --> 00:04:51,934
+Repeating something is risky
+when people are typing,
+
+118
+00:04:51,934 --> 00:04:54,847
+because they'll change it in
+one place and forget the other.
+
+119
+00:04:54,847 --> 00:04:57,127
+But nobody types into a warehouse.
+
+120
+00:04:58,158 --> 00:05:00,738
+One more thing, and it's the
+one that catches people.
+
+121
+00:05:00,738 --> 00:05:02,918
+What does one row stand for?
+
+122
+00:05:02,918 --> 00:05:05,978
+In our star, it's one product on one sale.
+
+123
+00:05:05,978 --> 00:05:10,218
+But another table might keep one
+row for each store, each day.
+
+124
+00:05:10,398 --> 00:05:15,358
+Add up Denver's sales for
+March 14, and you get $1,920.
+
+125
+00:05:15,358 --> 00:05:18,538
+That's the same number, in
+one row instead of four.
+
+126
+00:05:18,658 --> 00:05:21,418
+But now ask that row who bought something.
+
+127
+00:05:21,518 --> 00:05:22,638
+It can't tell you.
+
+128
+00:05:22,638 --> 00:05:26,418
+Somebody added it up before it was
+loaded, and the customers are gone.
+
+129
+00:05:26,538 --> 00:05:29,858
+How much detail one row
+has is called the grain.
+
+130
+00:05:29,858 --> 00:05:31,818
+You can always add up to something bigger.
+
+131
+00:05:31,818 --> 00:05:33,138
+You can't go back down.
+
+132
+00:05:33,258 --> 00:05:37,998
+So before you use a table from a
+warehouse, ask what one row means.
+
+133
+00:05:38,937 --> 00:05:39,957
+So here's the path.
+
+134
+00:05:39,957 --> 00:05:42,597
+The registers write one row at a time.
+
+135
+00:05:42,597 --> 00:05:46,477
+The big questions go to a warehouse,
+and somebody counts what was loaded.
+
+136
+00:05:46,577 --> 00:05:48,977
+In the middle are the
+numbers that you'd add up.
+
+137
+00:05:49,097 --> 00:05:51,557
+Around it is everything
+that describes them.
+
+138
+00:05:51,557 --> 00:05:54,186
+And before you use a table,
+know what one row stands for,
+
+139
+00:05:54,186 --> 00:05:56,037
+because you can't take it apart.
+
+140
+00:05:56,905 --> 00:05:58,285
+Here's one from the chapter.
+
+141
+00:05:58,285 --> 00:06:01,605
+Polar is drawing up a star
+of its own, for its sales.
+
+142
+00:06:01,605 --> 00:06:03,188
+You get a list of what it records,
+
+143
+00:06:03,188 --> 00:06:05,585
+and one of the choices
+belongs in the middle.
+
+144
+00:06:05,585 --> 00:06:07,685
+Stop the video here, and work it out.
+
+145
+00:06:16,575 --> 00:06:18,275
+Ask the same thing about each one.
+
+146
+00:06:18,275 --> 00:06:19,515
+Would you ever add it up?
+
+147
+00:06:19,515 --> 00:06:21,315
+The quantity sold, yes.
+
+148
+00:06:21,315 --> 00:06:23,715
+It's a number, and it belongs to the sale.
+
+149
+00:06:23,715 --> 00:06:25,575
+You'd never add up regions.
+
+150
+00:06:25,575 --> 00:06:28,895
+A region describes a customer, so
+it goes in the customer table.
+
+151
+00:06:28,995 --> 00:06:31,115
+A category describes a product.
+
+152
+00:06:31,115 --> 00:06:33,431
+In a snowflake, it might
+get a table of its own,
+
+153
+00:06:33,431 --> 00:06:35,675
+but it still wouldn't be in the middle.
+
+154
+00:06:35,675 --> 00:06:37,595
+And a quarter describes a date.
+
+155
+00:06:37,715 --> 00:06:40,635
+All three of those are good for
+picking the sales that you want.
+
+156
+00:06:40,635 --> 00:06:42,695
+They're just not what
+you add up at the end.
+
+157
+00:06:43,717 --> 00:06:45,837
+So if you'd add it up,
+it goes in the middle.
+
+158
+00:06:45,837 --> 00:06:48,657
+If it describes something,
+it's a point of the star.
+
+159
+00:06:48,757 --> 00:06:51,018
+The full chapter is free on cpabear.com,
+
+160
+00:06:51,018 --> 00:06:54,917
+along with practice questions
+and a simulation on all of this.
+
+161
+00:06:54,917 --> 00:06:59,105
+In the next video, we'll look at those
+little numbers that tie one table
+
+162
+00:06:59,105 --> 00:07:03,617
+to another, and at an invoice for
+$4,000 whose number points to nobody.
+
+163
+00:07:03,617 --> 00:07:04,457
+See you there.

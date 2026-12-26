@@ -1,0 +1,662 @@
+1
+00:00:00,600 --> 00:00:04,225
+Do you remember the insurance company
+that asked you if Kodiak passed?
+
+2
+00:00:04,225 --> 00:00:06,765
+Change chairs, because now you work there.
+
+3
+00:00:06,945 --> 00:00:10,905
+Kodiak handles your claims, and this
+morning, it sent you two reports.
+
+4
+00:00:10,905 --> 00:00:12,645
+Here's one, and here's the other.
+
+5
+00:00:12,845 --> 00:00:16,445
+It's the same company, the same
+system, the same six months,
+
+6
+00:00:16,445 --> 00:00:18,085
+and the same auditor.
+
+7
+00:00:18,345 --> 00:00:22,745
+Each one's about 80 pages long, and
+on the cover, one digit is different.
+
+8
+00:00:22,745 --> 00:00:24,025
+Do you have to read them both?
+
+9
+00:00:24,125 --> 00:00:27,725
+In this video, we'll open them side
+by side, and turn the pages together,
+
+10
+00:00:27,725 --> 00:00:31,045
+so you know where to look, and
+what each one can't tell you.
+
+11
+00:00:31,881 --> 00:00:33,201
+Start with what's the same.
+
+12
+00:00:33,201 --> 00:00:35,121
+Both of them have five sections.
+
+13
+00:00:35,121 --> 00:00:37,981
+First, the auditor's own
+report, with the opinion in it.
+
+14
+00:00:38,201 --> 00:00:41,761
+Then a page that management
+signs, called its assertion.
+
+15
+00:00:41,861 --> 00:00:43,735
+It says that the description is right,
+
+16
+00:00:43,735 --> 00:00:46,681
+and that the controls were
+designed well, and worked.
+
+17
+00:00:46,821 --> 00:00:48,037
+Management says it first,
+
+18
+00:00:48,037 --> 00:00:51,181
+and then the auditor gives an
+opinion on the same points.
+
+19
+00:00:51,181 --> 00:00:54,601
+Then a long description of the
+system, and that's management's, too.
+
+20
+00:00:54,701 --> 00:00:57,307
+Then the controls, with what
+the auditor did to test them,
+
+21
+00:00:57,307 --> 00:00:58,541
+and what came out.
+
+22
+00:00:58,541 --> 00:01:01,901
+And at the end, anything else
+that management wants to say.
+
+23
+00:01:01,901 --> 00:01:03,001
+That one's optional.
+
+24
+00:01:03,001 --> 00:01:06,401
+The numbers are only a habit,
+but nearly everybody uses them.
+
+25
+00:01:06,401 --> 00:01:07,821
+Now let's open the first one.
+
+26
+00:01:08,757 --> 00:01:10,717
+People turn to the opinion right away.
+
+27
+00:01:10,717 --> 00:01:12,211
+Read the page before it first,
+
+28
+00:01:12,211 --> 00:01:15,197
+because it tells you what
+the opinion doesn't cover.
+
+29
+00:01:15,197 --> 00:01:17,337
+This part's nearly the same in both.
+
+30
+00:01:17,537 --> 00:01:19,637
+The period is January to June.
+
+31
+00:01:19,637 --> 00:01:21,757
+So for July, you don't know anything yet.
+
+32
+00:01:22,057 --> 00:01:25,277
+Another company hosts Kodiak's
+system, and it's carved out.
+
+33
+00:01:25,277 --> 00:01:28,577
+Nobody examined it, so you'd
+need a report on that one, too.
+
+34
+00:01:28,937 --> 00:01:31,937
+Kodiak counts on its
+customers to do some things.
+
+35
+00:01:31,937 --> 00:01:32,797
+That's you.
+
+36
+00:01:32,977 --> 00:01:35,317
+And the auditor didn't
+check if you do them.
+
+37
+00:01:35,457 --> 00:01:37,218
+And it says that controls can fail,
+
+38
+00:01:37,218 --> 00:01:40,357
+and that last spring doesn't
+tell you about next spring.
+
+39
+00:01:41,142 --> 00:01:42,622
+And here are the two opinions.
+
+40
+00:01:42,622 --> 00:01:45,802
+In the SOC 1, the description
+"fairly presents" the system,
+
+41
+00:01:45,802 --> 00:01:48,282
+and the controls achieve
+the control objectives.
+
+42
+00:01:48,382 --> 00:01:52,042
+In the SOC 2, the description
+follows the description criteria,
+
+43
+00:01:52,042 --> 00:01:55,622
+and the controls are measured
+against the trust services criteria.
+
+44
+00:01:55,802 --> 00:01:58,102
+And did you see the two
+words near the start?
+
+45
+00:01:58,102 --> 00:01:59,222
+"Except for."
+
+46
+00:01:59,342 --> 00:02:00,802
+That one's qualified.
+
+47
+00:02:00,802 --> 00:02:03,222
+Keep a finger on it,
+because we'll find out why.
+
+48
+00:02:03,502 --> 00:02:04,822
+So how are they different?
+
+49
+00:02:04,922 --> 00:02:07,742
+In a SOC 1, Kodiak sets the objectives.
+
+50
+00:02:07,742 --> 00:02:11,302
+In a SOC 2, the criteria
+are the same for everybody.
+
+51
+00:02:11,302 --> 00:02:15,242
+The SOC 1 is for Kodiak, its
+customers, and their auditors.
+
+52
+00:02:15,242 --> 00:02:18,120
+The SOC 2 lets in more people
+who know enough to follow it,
+
+53
+00:02:18,120 --> 00:02:20,822
+like a regulator, or
+somebody who might sign up.
+
+54
+00:02:21,002 --> 00:02:23,002
+Neither one belongs on a website.
+
+55
+00:02:23,102 --> 00:02:25,910
+Your financial statement
+auditor will ask for the SOC 1,
+
+56
+00:02:25,910 --> 00:02:28,262
+because your claims are in your books.
+
+57
+00:02:28,262 --> 00:02:30,722
+And the SOC 2 goes to your security team.
+
+58
+00:02:30,822 --> 00:02:37,942
+The auditor follows AT-C 105 and 205
+for both, and adds 320 for the SOC 1.
+
+59
+00:02:38,774 --> 00:02:41,074
+Now turn to Section III, the description.
+
+60
+00:02:41,074 --> 00:02:44,164
+In the SOC 1, it's about how
+a claim gets in, gets paid,
+
+61
+00:02:44,164 --> 00:02:46,014
+and gets into the records.
+
+62
+00:02:46,014 --> 00:02:50,055
+In the SOC 2, it's about what Kodiak
+promises, what the system's made of,
+
+63
+00:02:50,055 --> 00:02:51,834
+and any serious incidents.
+
+64
+00:02:51,834 --> 00:02:53,274
+You'd like to know about those.
+
+65
+00:02:53,274 --> 00:02:55,634
+But whichever one you have, look for this.
+
+66
+00:02:55,794 --> 00:02:58,108
+"User entities should
+compare claims paid with
+
+67
+00:02:58,108 --> 00:03:00,034
+their own records every month."
+
+68
+00:03:00,194 --> 00:03:02,422
+"User entities should
+tell Kodiak right away
+
+69
+00:03:02,422 --> 00:03:04,594
+when somebody with a login leaves."
+
+70
+00:03:04,594 --> 00:03:08,594
+You met these in 11.4, and
+"user entities" means you.
+
+71
+00:03:08,714 --> 00:03:12,034
+They're different in the two reports,
+because the goals are different.
+
+72
+00:03:12,034 --> 00:03:15,414
+If you don't do your part, a
+clean opinion doesn't help you.
+
+73
+00:03:16,222 --> 00:03:18,882
+And Section IV is where
+most of the pages are.
+
+74
+00:03:18,882 --> 00:03:20,282
+Remember "except for"?
+
+75
+00:03:20,282 --> 00:03:21,062
+Here's why.
+
+76
+00:03:21,222 --> 00:03:25,722
+In the SOC 2, look under
+CC6.2, about who gets a login.
+
+77
+00:03:25,722 --> 00:03:28,382
+A manager has to approve every new one.
+
+78
+00:03:28,382 --> 00:03:32,022
+For six of the 25 that the
+auditor tested, nobody did.
+
+79
+00:03:32,022 --> 00:03:33,382
+Now look in the SOC 1.
+
+80
+00:03:33,382 --> 00:03:35,942
+It's the same control,
+and it's the same six.
+
+81
+00:03:36,042 --> 00:03:37,782
+But that opinion was clean.
+
+82
+00:03:37,782 --> 00:03:38,742
+How can it be?
+
+83
+00:03:39,962 --> 00:03:41,102
+The goal's different.
+
+84
+00:03:41,102 --> 00:03:44,002
+Here, the goal is that claim
+payments are authorized.
+
+85
+00:03:44,002 --> 00:03:45,662
+And there's another control for that.
+
+86
+00:03:45,662 --> 00:03:49,282
+A second person approves every
+payment, and it never failed.
+
+87
+00:03:49,282 --> 00:03:52,362
+For CC6.2, nothing else did the job.
+
+88
+00:03:52,462 --> 00:03:56,042
+So the same exception can count in
+one report, and not in the other.
+
+89
+00:03:56,042 --> 00:03:59,342
+That's why you read Section IV
+even when the opinion's clean.
+
+90
+00:04:00,202 --> 00:04:01,802
+There's one more in the folder.
+
+91
+00:04:01,802 --> 00:04:04,982
+Kodiak sent it two winters
+ago, when its system was new.
+
+92
+00:04:04,982 --> 00:04:07,242
+It's a SOC 1, and it's a Type 1.
+
+93
+00:04:07,562 --> 00:04:09,002
+Turn to Section IV.
+
+94
+00:04:09,282 --> 00:04:11,902
+The objectives are there,
+and so are the controls.
+
+95
+00:04:11,902 --> 00:04:14,782
+But there aren't any tests,
+and there aren't any results.
+
+96
+00:04:15,042 --> 00:04:17,242
+It even says so on the auditor's page.
+
+97
+00:04:17,242 --> 00:04:19,963
+They didn't do any procedures
+on whether the controls worked,
+
+98
+00:04:19,963 --> 00:04:21,942
+so they don't give an opinion on it.
+
+99
+00:04:22,182 --> 00:04:24,662
+And it's as of one day, November 30.
+
+100
+00:04:24,902 --> 00:04:27,202
+It tells you that Kodiak had a good plan.
+
+101
+00:04:28,085 --> 00:04:30,205
+So now your boss has four questions.
+
+102
+00:04:30,205 --> 00:04:31,725
+What do we have to do ourselves?
+
+103
+00:04:31,725 --> 00:04:33,285
+Did it cover all of last year?
+
+104
+00:04:33,285 --> 00:04:34,845
+What went wrong in the tests?
+
+105
+00:04:34,845 --> 00:04:36,785
+And Kodiak says that it's fixed.
+
+106
+00:04:36,785 --> 00:04:38,105
+Did the auditor check?
+
+107
+00:04:38,105 --> 00:04:39,765
+Which section is each one in?
+
+108
+00:04:39,765 --> 00:04:41,765
+Stop the video here, and work it out.
+
+109
+00:04:49,450 --> 00:04:52,410
+What you have to do is in the
+description, Section III.
+
+110
+00:04:52,410 --> 00:04:55,610
+The period is in Section
+I, and it's half a year.
+
+111
+00:04:55,750 --> 00:04:58,050
+What went wrong is in Section IV.
+
+112
+00:04:58,050 --> 00:05:00,250
+And management's answer is in Section V.
+
+113
+00:05:00,450 --> 00:05:01,675
+The auditor reads that one,
+
+114
+00:05:01,675 --> 00:05:04,830
+and says right in the report that
+the opinion doesn't cover it.
+
+115
+00:05:05,620 --> 00:05:07,240
+So here's how to read either one.
+
+116
+00:05:07,240 --> 00:05:10,488
+In the auditor's report, look
+for the period, what's left out,
+
+117
+00:05:10,488 --> 00:05:12,280
+and the words "except for."
+
+118
+00:05:12,500 --> 00:05:14,500
+Management signs for the same points.
+
+119
+00:05:14,600 --> 00:05:17,000
+In the description, find
+what you have to do.
+
+120
+00:05:17,000 --> 00:05:19,960
+Read every exception, even
+if the opinion's clean.
+
+121
+00:05:19,960 --> 00:05:23,840
+And take the last section for what
+it is, which is management talking.
+
+122
+00:05:24,631 --> 00:05:26,039
+Here's one from the chapters.
+
+123
+00:05:26,039 --> 00:05:27,257
+This time it's Kingfisher,
+
+124
+00:05:27,257 --> 00:05:30,919
+and it has two reports on the software
+that it uses for its accounting.
+
+125
+00:05:30,919 --> 00:05:34,699
+Three of the four choices are in both
+of them, so find the one that isn't.
+
+126
+00:05:34,699 --> 00:05:36,739
+Stop the video here, and work it out.
+
+127
+00:05:45,552 --> 00:05:47,092
+Cross off what's in both.
+
+128
+00:05:47,092 --> 00:05:49,032
+The controls that the customer has to do?
+
+129
+00:05:49,032 --> 00:05:50,952
+You just saw one in each report.
+
+130
+00:05:50,952 --> 00:05:52,512
+The provider's own controls?
+
+131
+00:05:52,512 --> 00:05:53,712
+Those are in both, too.
+
+132
+00:05:53,712 --> 00:05:58,332
+A SOC 1 lines them up with its objectives,
+and a SOC 2 with the criteria.
+
+133
+00:05:58,332 --> 00:06:00,232
+And the other companies that it uses?
+
+134
+00:06:00,232 --> 00:06:03,612
+Both descriptions name them, and
+say what they're counted on to do.
+
+135
+00:06:03,612 --> 00:06:04,872
+So what's left?
+
+136
+00:06:04,872 --> 00:06:07,972
+A SOC 1 is built around
+control objectives.
+
+137
+00:06:07,972 --> 00:06:10,675
+A SOC 2 is built around
+what the company promises,
+
+138
+00:06:10,675 --> 00:06:13,732
+and what its system needs
+to keep those promises.
+
+139
+00:06:13,732 --> 00:06:16,878
+Those are the service commitments
+and system requirements,
+
+140
+00:06:16,878 --> 00:06:18,772
+and only the SOC 2 has them.
+
+141
+00:06:19,581 --> 00:06:21,904
+So the next time somebody
+sends you 80 pages,
+
+142
+00:06:21,904 --> 00:06:24,041
+you know which ones to open first.
+
+143
+00:06:24,041 --> 00:06:27,923
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+144
+00:06:27,923 --> 00:06:31,341
+and a simulation where you go
+through a vendor's report.
+
+145
+00:06:31,681 --> 00:06:34,921
+The next video is the last
+one in the ISC series.
+
+146
+00:06:34,921 --> 00:06:38,017
+Somebody has drafted a SOC 2
+report, and it's full of mistakes,
+
+147
+00:06:38,017 --> 00:06:39,441
+and you get to fix it.
+
+148
+00:06:39,441 --> 00:06:40,301
+See you there.

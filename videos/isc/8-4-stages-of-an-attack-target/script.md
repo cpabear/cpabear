@@ -132,7 +132,7 @@ small An example from Bear Co., not from Target
 svg h=310
 <g data-at="g1" data-fx="fade"><rect x="0" y="0" width="760" height="306" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="66" font-weight="500">Bear Co.'s server</text><text x="720" y="66" text-anchor="end" class="ax">Its own log</text><path class="gr" d="M40 96H720" /></g></g>
 <g data-at="g2" data-fx="fade"><rect x="920" y="0" width="760" height="306" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><g style="font-family:'Source Serif 4',serif"><text x="960" y="66" font-weight="500">The log server</text><text x="1640" y="66" text-anchor="end" class="ax">Run by other people</text><path class="gr" d="M960 96H1640" /></g></g>
-<rect data-at="g5" data-fx="sweep" data-hide="1" x="955" y="259.4" width="370.9" height="14.8" fill="var(--marker)" />
+<rect data-at="g5" data-fx="sweep" data-hide="1" x="955" y="259.4" width="348" height="14.8" fill="var(--marker)" />
 <g data-at="g1" data-fx="fade"><text x="40" y="152" style="font-family:'JetBrains Mono',monospace">2:07  Signed in</text></g>
 <g data-at="g2" data-fx="fade"><text x="960" y="152" style="font-family:'JetBrains Mono',monospace">2:07  Signed in</text></g>
 <g data-at="g1" data-fx="fade"><text x="40" y="212" style="font-family:'JetBrains Mono',monospace">2:12  Files copied</text></g>

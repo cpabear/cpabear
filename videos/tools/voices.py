@@ -18,16 +18,18 @@ KEPT = narrate.KEPT; RATE = 48_000; SECTIONS = ("far", "aud", "reg", "bar", "isc
 def ffmpeg(*options, data): return subprocess.run(["ffmpeg", "-v", "error", *options], input=data, capture_output=True, check=True).stdout
 def small(file):
     """A recording as Opus, and its times."""
-    with np.load(file) as z: audio, times = z["audio"], {"samples": len(z["audio"]), "starts": z["starts"].tolist(), "ends": z["ends"].tolist()}
-    return ffmpeg("-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", "-", "-c:a", "libopus", "-b:a", "64k", "-f", "ogg", "-", data=audio.tobytes()), times
+    with np.load(file) as z: audio, rate, times = z["audio"], int(z["rate"]) if "rate" in z else RATE, {"samples": len(z["audio"]), "starts": np.round(z["starts"], 3).tolist(), "ends": np.round(z["ends"], 3).tolist()}
+    if rate != RATE: times = {"rate": rate, **times}  # ISC's voice is kept at 24 kHz and 16 bits
+    return ffmpeg("-f", "s16le" if rate != RATE else "f32le", "-ar", str(rate), "-ac", "1", "-i", "-", "-c:a", "libopus", "-b:a", "64k", "-f", "ogg", "-", data=audio.tobytes()), times
 def put_back(name, sound, times):
     """Writes a recording where narrate.py looks for it, unless it is there already."""
     to = KEPT / f"{name}.npz"
     if to.exists(): return 0
-    audio = np.frombuffer(ffmpeg("-i", "-", "-ar", str(RATE), "-ac", "1", "-f", "f32le", "-", data=sound), np.float32)
+    rate = times.get("rate", RATE); more = {"rate": rate} if rate != RATE else {}
+    audio = np.frombuffer(ffmpeg("-i", "-", "-ar", str(rate), "-ac", "1", "-f", "s16le" if more else "f32le", "-", data=sound), np.int16 if more else np.float32)
     audio = np.pad(audio, (0, max(0, times["samples"] - len(audio))))[: times["samples"]]
     KEPT.mkdir(parents=True, exist_ok=True); half = KEPT / f"{name}.part.npz"
-    np.savez(half, audio=audio, starts=times["starts"], ends=times["ends"]); half.replace(to)
+    np.savez(half, audio=audio, starts=times["starts"], ends=times["ends"], **more); half.replace(to)
     return 1
 def videos(names):
     """The folders of the videos named, in the series' order: far, or far/10-1-five-steps-of-revenue."""
@@ -38,11 +40,11 @@ def videos(names):
         else: sys.exit(f"{name}: no such section or video")
 def spoken(folder):
     """What the voice says in a video: the name of each passage's recording, and its words."""
-    voice = narrate.Voice(True)
+    voice = narrate.voice_of(folder, True)
     for scene in narrate.read_script(folder / "script.md"):
         for kind, run in narrate.passages(scene["parts"]):
             if kind != "speech": continue
-            words = " ".join(narrate.say(value) for group in run for part, value in group if part == "text")
+            words = " ".join(voice.say(value) for group in run for part, value in group if part == "text")
             yield voice.file(words), words
 def save(repository, names):
     todo = []

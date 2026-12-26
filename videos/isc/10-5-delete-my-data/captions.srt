@@ -1,0 +1,616 @@
+1
+00:00:00,639 --> 00:00:03,279
+Maren bought a kettle from
+Kingfisher Industries.
+
+2
+00:00:03,279 --> 00:00:04,679
+That was four years ago.
+
+3
+00:00:04,679 --> 00:00:05,719
+It's a good kettle.
+
+4
+00:00:05,719 --> 00:00:09,219
+And every month since then,
+Kingfisher has sent her a catalog.
+
+5
+00:00:09,339 --> 00:00:11,739
+So on March 3, she writes them an email.
+
+6
+00:00:11,739 --> 00:00:14,119
+It says, delete my data.
+
+7
+00:00:14,299 --> 00:00:16,459
+Now look at it from Kingfisher's side.
+
+8
+00:00:16,459 --> 00:00:17,839
+Nobody stole her address.
+
+9
+00:00:17,839 --> 00:00:18,979
+Nobody leaked it.
+
+10
+00:00:18,979 --> 00:00:22,859
+It's in an encrypted database, and
+only the right people can open it.
+
+11
+00:00:22,959 --> 00:00:24,579
+So what did they do wrong?
+
+12
+00:00:24,579 --> 00:00:25,539
+Maybe nothing.
+
+13
+00:00:25,539 --> 00:00:28,219
+But she lives in Denmark,
+and she's allowed to ask.
+
+14
+00:00:28,339 --> 00:00:31,431
+In this video, we'll follow
+her request for three weeks,
+
+15
+00:00:31,431 --> 00:00:34,599
+check every step, and then
+see one that went badly.
+
+16
+00:00:35,464 --> 00:00:39,004
+First, there are two words that
+sound the same, and they aren't.
+
+17
+00:00:39,304 --> 00:00:41,844
+Confidentiality asks who can see it.
+
+18
+00:00:41,964 --> 00:00:44,304
+You keep it away from
+everybody who shouldn't.
+
+19
+00:00:44,764 --> 00:00:46,744
+Privacy asks something else.
+
+20
+00:00:46,864 --> 00:00:49,944
+This is about a person, so
+what may you do with it?
+
+21
+00:00:50,084 --> 00:00:50,984
+Did you tell her?
+
+22
+00:00:50,984 --> 00:00:52,064
+Did she agree?
+
+23
+00:00:52,064 --> 00:00:54,844
+Can she look at it, fix
+it, or take it back?
+
+24
+00:00:55,324 --> 00:00:57,924
+So here's Kingfisher's
+design for a new kettle.
+
+25
+00:00:57,924 --> 00:01:00,144
+It's a secret, and it isn't about anybody.
+
+26
+00:01:00,144 --> 00:01:01,564
+That's only confidential.
+
+27
+00:01:02,124 --> 00:01:03,784
+Maren's address is both.
+
+28
+00:01:04,004 --> 00:01:07,344
+And here's a review that she wrote
+on the website, with her name on it.
+
+29
+00:01:07,544 --> 00:01:10,164
+The whole world can read
+it, so it's no secret.
+
+30
+00:01:10,164 --> 00:01:11,464
+But it's still hers.
+
+31
+00:01:11,624 --> 00:01:15,244
+So you can lock something up perfectly,
+and still have a privacy problem.
+
+32
+00:01:15,864 --> 00:01:19,024
+In a SOC 2 report, they're
+two separate categories.
+
+33
+00:01:19,024 --> 00:01:22,864
+Confidentiality has its own
+criteria, and they're numbered C1.
+
+34
+00:01:23,004 --> 00:01:27,684
+Privacy's go from P1 to P8, and they
+cover things like notice, consent,
+
+35
+00:01:27,684 --> 00:01:29,904
+and what Maren's asking for.
+
+36
+00:01:30,842 --> 00:01:34,012
+Kingfisher has customers in
+Europe, so the GDPR applies,
+
+37
+00:01:34,012 --> 00:01:36,362
+and it's got a procedure for this.
+
+38
+00:01:36,362 --> 00:01:39,002
+First, log the request
+on the day it arrives,
+
+39
+00:01:39,002 --> 00:01:40,922
+because that's when the clock starts.
+
+40
+00:01:40,922 --> 00:01:44,462
+Second, if there's any real
+doubt, make sure that it's her.
+
+41
+00:01:44,642 --> 00:01:48,214
+If a stranger writes in and says he's
+Maren, and you send him her file,
+
+42
+00:01:48,214 --> 00:01:50,102
+then you've just had a breach.
+
+43
+00:01:50,282 --> 00:01:53,382
+Third, delete it, from
+every system that has it.
+
+44
+00:01:53,382 --> 00:01:54,982
+There's always more than one.
+
+45
+00:01:55,162 --> 00:01:59,162
+Fourth, tell everybody that you gave
+it to, because they've got a copy.
+
+46
+00:01:59,162 --> 00:02:03,162
+The law only lets you skip that if
+it's impossible, or far too much work.
+
+47
+00:02:03,402 --> 00:02:07,742
+And fifth, answer her, without
+undue delay, and within one month.
+
+48
+00:02:07,742 --> 00:02:08,822
+That's in the law.
+
+49
+00:02:08,822 --> 00:02:10,002
+What if it's a hard one?
+
+50
+00:02:10,002 --> 00:02:11,622
+You can take two more months.
+
+51
+00:02:11,622 --> 00:02:15,302
+But you have to tell her that, and
+why, before the first month is up.
+
+52
+00:02:16,266 --> 00:02:17,466
+Now you're the auditor.
+
+53
+00:02:17,466 --> 00:02:20,686
+You pick one request, and you
+follow it from start to finish.
+
+54
+00:02:20,686 --> 00:02:21,786
+That's a walkthrough.
+
+55
+00:02:21,786 --> 00:02:23,326
+And you've picked Maren's.
+
+56
+00:02:23,326 --> 00:02:27,066
+Her email came in on March 3,
+and it was logged on March 3.
+
+57
+00:02:27,066 --> 00:02:28,286
+So the clock's right.
+
+58
+00:02:28,286 --> 00:02:31,826
+On the 4th, she signed in to her
+account, so they know that it's her.
+
+59
+00:02:31,926 --> 00:02:34,793
+On the 10th, she was deleted
+from the customer database,
+
+60
+00:02:34,793 --> 00:02:37,286
+and from the system that sends the emails.
+
+61
+00:02:37,286 --> 00:02:38,206
+That's two.
+
+62
+00:02:38,206 --> 00:02:40,066
+Ask how they know that
+there isn't a third.
+
+63
+00:02:40,226 --> 00:02:44,506
+On the 17th, they told the company
+that prints and mails the catalogs.
+
+64
+00:02:44,506 --> 00:02:46,166
+That's the one that people forget.
+
+65
+00:02:46,286 --> 00:02:48,391
+If they'd forgotten it,
+she'd have been deleted,
+
+66
+00:02:48,391 --> 00:02:50,546
+and she'd still get a catalog in April.
+
+67
+00:02:50,546 --> 00:02:54,026
+On the 24th, they wrote back to
+her, and said that it was done.
+
+68
+00:02:54,026 --> 00:02:55,606
+They had until April 3.
+
+69
+00:02:55,606 --> 00:02:56,806
+So this one's fine.
+
+70
+00:02:57,686 --> 00:02:59,726
+One isn't enough, so you pick another.
+
+71
+00:02:59,726 --> 00:03:00,726
+This is Jonas.
+
+72
+00:03:00,726 --> 00:03:02,886
+He emailed the help desk on March 5.
+
+73
+00:03:02,886 --> 00:03:06,086
+The help desk passed it on,
+and it was logged on March 10.
+
+74
+00:03:06,086 --> 00:03:07,986
+He gave his name and his address.
+
+75
+00:03:07,986 --> 00:03:10,746
+He was deleted from both
+systems on March 18,
+
+76
+00:03:10,746 --> 00:03:12,846
+and he got his answer on April 8.
+
+77
+00:03:12,846 --> 00:03:14,986
+Kingfisher says that this one's fine, too.
+
+78
+00:03:14,986 --> 00:03:17,986
+It was logged on March 10,
+and answered within a month.
+
+79
+00:03:17,986 --> 00:03:18,846
+What do you say?
+
+80
+00:03:18,846 --> 00:03:21,146
+Stop the video, and find what went wrong.
+
+81
+00:03:28,896 --> 00:03:29,956
+Start with the clock.
+
+82
+00:03:29,956 --> 00:03:32,716
+It doesn't start when the right
+department opens the email.
+
+83
+00:03:32,716 --> 00:03:36,036
+It starts when Kingfisher gets
+it, and that was March 5.
+
+84
+00:03:36,036 --> 00:03:39,656
+So the answer was due by April
+5, and it was three days late.
+
+85
+00:03:39,896 --> 00:03:41,476
+Next, his name and address.
+
+86
+00:03:41,476 --> 00:03:43,976
+Anybody who's ever picked
+up his mail knows those.
+
+87
+00:03:44,076 --> 00:03:45,876
+That doesn't show it was Jonas.
+
+88
+00:03:45,876 --> 00:03:47,556
+And look for what isn't there.
+
+89
+00:03:47,556 --> 00:03:49,996
+Nobody told the company
+that prints the catalogs.
+
+90
+00:03:49,996 --> 00:03:52,976
+So he's been deleted twice,
+and he'll still get a catalog.
+
+91
+00:03:53,918 --> 00:03:55,158
+So what do you write down?
+
+92
+00:03:55,158 --> 00:03:57,931
+The procedure had the right
+steps in it, and for Jonas,
+
+93
+00:03:57,931 --> 00:03:59,398
+people didn't do them.
+
+94
+00:03:59,398 --> 00:04:01,258
+That's an operating deviation.
+
+95
+00:04:01,478 --> 00:04:03,878
+Now say that step 4 had
+never been written.
+
+96
+00:04:04,118 --> 00:04:06,371
+Everybody does all that
+the procedure says,
+
+97
+00:04:06,371 --> 00:04:09,178
+and nobody ever calls the
+printer, for anybody.
+
+98
+00:04:09,278 --> 00:04:11,038
+That's a design deficiency.
+
+99
+00:04:11,038 --> 00:04:13,458
+It matters, because the fix is different.
+
+100
+00:04:13,458 --> 00:04:16,206
+You'd train people for the first
+one, and for the second one,
+
+101
+00:04:16,206 --> 00:04:18,158
+you'd have to change the procedure.
+
+102
+00:04:18,914 --> 00:04:21,743
+Does Maren get everything
+deleted, whatever it is?
+
+103
+00:04:21,743 --> 00:04:22,363
+No.
+
+104
+00:04:22,363 --> 00:04:24,056
+Say that she never paid for the kettle,
+
+105
+00:04:24,056 --> 00:04:26,023
+and Kingfisher's taking her to court.
+
+106
+00:04:26,123 --> 00:04:29,363
+Her name on the catalog list
+has nothing to do with that.
+
+107
+00:04:29,363 --> 00:04:30,103
+So it goes.
+
+108
+00:04:30,103 --> 00:04:33,403
+But the bill, and the letters about
+it, are what the case is about.
+
+109
+00:04:33,663 --> 00:04:36,663
+The law lets you keep what
+you need for a legal claim.
+
+110
+00:04:36,663 --> 00:04:39,723
+It doesn't let you keep the rest of
+it, just because there's a claim.
+
+111
+00:04:40,559 --> 00:04:42,219
+So here's what to look for.
+
+112
+00:04:42,399 --> 00:04:44,859
+Confidentiality is about who can see it,
+
+113
+00:04:44,859 --> 00:04:47,319
+and privacy is about
+what you may do with it.
+
+114
+00:04:47,519 --> 00:04:51,479
+The clock is one month, and it starts
+on the day that the request arrives.
+
+115
+00:04:51,479 --> 00:04:54,119
+Don't forget the copies that
+you gave to somebody else.
+
+116
+00:04:54,219 --> 00:04:57,679
+And if there's a legal claim, keep
+what it needs, and nothing more.
+
+117
+00:04:58,474 --> 00:05:00,119
+Here's one from the practice set.
+
+118
+00:05:00,119 --> 00:05:04,639
+A former client asks Bear to delete
+everything, and she's also suing Bear.
+
+119
+00:05:04,639 --> 00:05:08,259
+So sort her data into two piles
+before you look at the choices.
+
+120
+00:05:08,259 --> 00:05:10,319
+Stop the video here, and work it out.
+
+121
+00:05:19,253 --> 00:05:21,849
+The files from the engagement
+are what the lawsuit's about,
+
+122
+00:05:21,849 --> 00:05:23,353
+so they're under the hold.
+
+123
+00:05:23,353 --> 00:05:24,673
+The mailing list isn't.
+
+124
+00:05:24,673 --> 00:05:28,673
+So Bear keeps the first pile, and
+it erases the second one now.
+
+125
+00:05:28,833 --> 00:05:31,448
+If it erased all of it, it'd
+be destroying evidence,
+
+126
+00:05:31,448 --> 00:05:33,733
+and her right doesn't reach that far.
+
+127
+00:05:33,733 --> 00:05:37,055
+If it kept all of it, it'd be using
+the lawsuit as an excuse to keep
+
+128
+00:05:37,055 --> 00:05:38,273
+sending her mail.
+
+129
+00:05:38,413 --> 00:05:40,513
+And if you take the names
+out of the evidence,
+
+130
+00:05:40,513 --> 00:05:42,253
+it isn't much use as evidence.
+
+131
+00:05:43,213 --> 00:05:47,093
+So when somebody says, delete my
+data, ask who else has a copy.
+
+132
+00:05:47,093 --> 00:05:49,330
+The full chapter is free on cpabear.com,
+
+133
+00:05:49,330 --> 00:05:53,153
+along with practice questions
+and a simulation on all of this.
+
+134
+00:05:53,153 --> 00:05:55,813
+In the next video, somebody
+does steal the data.
+
+135
+00:05:55,813 --> 00:05:58,742
+We'll put a price on that before
+it happens, and after it does,
+
+136
+00:05:58,742 --> 00:06:01,553
+we'll see which bills the
+insurance company won't pay.
+
+137
+00:06:01,553 --> 00:06:02,353
+See you there.

@@ -1,0 +1,582 @@
+1
+00:00:00,702 --> 00:00:03,862
+Bear Co. runs its order
+system at a cloud provider.
+
+2
+00:00:03,862 --> 00:00:07,626
+Their contract is called a
+service level agreement, or SLA,
+
+3
+00:00:07,626 --> 00:00:12,122
+and it says that the system will
+be available 99.9% of the time.
+
+4
+00:00:12,122 --> 00:00:13,942
+That sounds almost perfect.
+
+5
+00:00:14,102 --> 00:00:17,022
+So how much time does it leave
+the provider in a month?
+
+6
+00:00:17,022 --> 00:00:17,922
+What's your guess?
+
+7
+00:00:17,922 --> 00:00:18,722
+A second?
+
+8
+00:00:18,722 --> 00:00:19,422
+A minute?
+
+9
+00:00:19,422 --> 00:00:20,162
+An hour?
+
+10
+00:00:20,162 --> 00:00:21,102
+A whole day?
+
+11
+00:00:21,282 --> 00:00:24,478
+It's worth working out once, because
+Bear's paying for that number,
+
+12
+00:00:24,478 --> 00:00:26,242
+and somebody has to check it.
+
+13
+00:00:26,462 --> 00:00:29,291
+In this video, we'll turn
+a percentage into minutes,
+
+14
+00:00:29,291 --> 00:00:31,106
+test a month against the promise,
+
+15
+00:00:31,106 --> 00:00:34,122
+and see which fix does the
+most for a bad number.
+
+16
+00:00:34,999 --> 00:00:36,719
+Let's cut that month down.
+
+17
+00:00:36,719 --> 00:00:40,019
+Thirty days, around the
+clock, is 720 hours.
+
+18
+00:00:40,019 --> 00:00:42,739
+The provider can miss a tenth of 1%,
+
+19
+00:00:42,739 --> 00:00:47,759
+and a tenth of 1% of 720 is 0.72 hours.
+
+20
+00:00:47,759 --> 00:00:51,899
+So it all fits in the last day, and
+in the last hour of the last day.
+
+21
+00:00:51,899 --> 00:00:55,479
+And 0.72 of an hour is about 43 minutes.
+
+22
+00:00:55,479 --> 00:00:58,199
+That's everything the provider
+gets, for the whole month.
+
+23
+00:00:58,199 --> 00:01:00,999
+You could use it up with
+one bad software update.
+
+24
+00:01:01,763 --> 00:01:03,523
+It helps to know the neighbors, too.
+
+25
+00:01:03,523 --> 00:01:08,143
+At 99%, a system can be
+down for 7.2 hours a month.
+
+26
+00:01:08,143 --> 00:01:11,083
+At 99.9, it's 43 minutes.
+
+27
+00:01:11,083 --> 00:01:14,143
+And at 99.99, it's about four.
+
+28
+00:01:14,423 --> 00:01:17,709
+So 99 and 99.99 look
+nearly the same on paper,
+
+29
+00:01:17,709 --> 00:01:22,903
+and one is most of a working day,
+while the other is a coffee break.
+
+30
+00:01:22,903 --> 00:01:26,423
+Each extra nine takes away nine
+tenths of the time that's left.
+
+31
+00:01:26,423 --> 00:01:28,586
+That's why each one usually costs more,
+
+32
+00:01:28,586 --> 00:01:32,123
+and why you ask what a system
+needs before you pay for it.
+
+33
+00:01:33,111 --> 00:01:35,011
+Now let's test a real month.
+
+34
+00:01:35,191 --> 00:01:37,741
+On the last day, while Bear
+was closing its books,
+
+35
+00:01:37,741 --> 00:01:40,471
+the order system went down for two hours.
+
+36
+00:01:40,471 --> 00:01:42,551
+Did the provider keep its promise?
+
+37
+00:01:42,551 --> 00:01:46,171
+Start with the agreed service
+time, which is 720 hours.
+
+38
+00:01:46,171 --> 00:01:47,571
+Take away the two hours.
+
+39
+00:01:47,571 --> 00:01:49,311
+That leaves 718.
+
+40
+00:01:49,511 --> 00:01:54,231
+Then divide by the agreed
+time, and it's 99.72%.
+
+41
+00:01:54,371 --> 00:01:56,051
+So the provider missed it.
+
+42
+00:01:56,171 --> 00:02:00,031
+One bad morning did that, and
+the other 29 days were perfect.
+
+43
+00:02:00,151 --> 00:02:02,661
+Now, the provider's
+report might say that the
+
+44
+00:02:02,661 --> 00:02:05,271
+system was up more than 99% of the time.
+
+45
+00:02:05,271 --> 00:02:08,111
+That's true, and it doesn't
+tell you that they missed.
+
+46
+00:02:08,111 --> 00:02:10,951
+So take the hours, and do
+the division yourself.
+
+47
+00:02:11,866 --> 00:02:14,205
+Bear's payroll software
+comes from another company,
+
+48
+00:02:14,205 --> 00:02:15,915
+and that contract's different.
+
+49
+00:02:15,915 --> 00:02:20,935
+It promises 99%, but only from
+8 to 6, Monday to Friday.
+
+50
+00:02:20,935 --> 00:02:25,175
+That's ten hours a day for 20
+workdays, so 200 hours in the month.
+
+51
+00:02:25,175 --> 00:02:26,635
+It went down twice.
+
+52
+00:02:26,635 --> 00:02:29,762
+Once on a Tuesday, for three
+hours, and once on a Sunday,
+
+53
+00:02:29,762 --> 00:02:31,675
+for six hours of maintenance.
+
+54
+00:02:31,675 --> 00:02:32,895
+Did it keep the promise?
+
+55
+00:02:32,895 --> 00:02:34,775
+Stop the video here, and work it out.
+
+56
+00:02:42,649 --> 00:02:46,149
+Nobody promised you Sunday, so
+those six hours don't count.
+
+57
+00:02:46,149 --> 00:02:47,769
+The three on Tuesday do.
+
+58
+00:02:47,869 --> 00:02:53,589
+So it was there for 197 of the
+200 hours, and that's 98.5%.
+
+59
+00:02:53,589 --> 00:02:55,769
+It promised 99, so it missed.
+
+60
+00:02:55,869 --> 00:03:00,601
+Now, if you divided by the whole
+month, 720 hours, you got 99.6%,
+
+61
+00:03:00,601 --> 00:03:03,929
+and you just let a broken promise go by.
+
+62
+00:03:03,929 --> 00:03:07,569
+So before you divide anything,
+read which hours were agreed.
+
+63
+00:03:08,448 --> 00:03:11,948
+Knowing that a system missed its
+number doesn't tell you what to fix.
+
+64
+00:03:12,048 --> 00:03:14,428
+So let's take one that Bear runs itself.
+
+65
+00:03:14,428 --> 00:03:18,188
+Its shipping system was supposed
+to run for 2,000 hours this year.
+
+66
+00:03:18,288 --> 00:03:22,768
+It failed ten times, and it was
+down for 100 of those hours.
+
+67
+00:03:22,768 --> 00:03:24,728
+Now look at one average failure.
+
+68
+00:03:24,848 --> 00:03:30,039
+It ran 1,900 hours between ten
+failures, so it runs for 190 hours,
+
+69
+00:03:30,039 --> 00:03:31,828
+and then it breaks.
+
+70
+00:03:31,828 --> 00:03:34,810
+That's the mean time
+between failures, or MTBF,
+
+71
+00:03:34,810 --> 00:03:36,868
+and you want it to be long.
+
+72
+00:03:36,868 --> 00:03:39,448
+Then somebody spends 10
+hours getting it back.
+
+73
+00:03:39,448 --> 00:03:44,108
+That's the mean time to repair, or
+MTTR, and you want it to be short.
+
+74
+00:03:44,108 --> 00:03:47,168
+Put them together, 190 out of 200,
+
+75
+00:03:47,168 --> 00:03:50,228
+and the system's available
+95% of the time.
+
+76
+00:03:51,052 --> 00:03:53,432
+So Bear wants something better than 95.
+
+77
+00:03:53,432 --> 00:03:54,552
+What should it pay for?
+
+78
+00:03:54,732 --> 00:03:57,132
+It could make the system
+fail half as often.
+
+79
+00:03:57,132 --> 00:04:01,252
+Then it runs for 380 hours,
+and the repair still takes 10.
+
+80
+00:04:01,252 --> 00:04:04,072
+That comes to 97.4%.
+
+81
+00:04:04,272 --> 00:04:07,832
+Or it could leave the failures alone,
+and repair them in half the time.
+
+82
+00:04:07,832 --> 00:04:10,452
+That's 97.4%, too.
+
+83
+00:04:10,612 --> 00:04:12,192
+It's exactly the same.
+
+84
+00:04:12,192 --> 00:04:15,456
+So cutting the repair in half is
+worth as much as doubling the time
+
+85
+00:04:15,456 --> 00:04:16,672
+between failures.
+
+86
+00:04:16,672 --> 00:04:20,458
+And if Bear could get the repair
+down to two hours, it'd be at 99%,
+
+87
+00:04:20,458 --> 00:04:24,552
+with a system that breaks just
+as often as it does today.
+
+88
+00:04:24,552 --> 00:04:26,072
+So which one's cheaper?
+
+89
+00:04:26,072 --> 00:04:29,710
+To fail less often, you buy better
+hardware, and redundant parts,
+
+90
+00:04:29,710 --> 00:04:32,032
+which are extra ones that
+are already running,
+
+91
+00:04:32,032 --> 00:04:33,992
+and you're careful with every change.
+
+92
+00:04:33,992 --> 00:04:37,532
+To repair faster, you need someone
+to hear about it right away,
+
+93
+00:04:37,532 --> 00:04:40,012
+a spare part, with the steps written down,
+
+94
+00:04:40,012 --> 00:04:42,632
+or a second server that
+takes over by itself.
+
+95
+00:04:42,772 --> 00:04:45,072
+Often, that's the one that costs less.
+
+96
+00:04:45,955 --> 00:04:49,275
+Whenever somebody gives you a
+percentage, turn it back into time.
+
+97
+00:04:49,415 --> 00:04:52,795
+Find what the promise allows,
+from the hours that were agreed.
+
+98
+00:04:52,795 --> 00:04:54,467
+Test the month with the same hours,
+
+99
+00:04:54,467 --> 00:04:57,175
+and count only the downtime
+that falls inside them.
+
+100
+00:04:57,175 --> 00:04:58,607
+And if it's not good enough,
+
+101
+00:04:58,607 --> 00:05:02,160
+split it into how often the system
+fails and how long the repair takes,
+
+102
+00:05:02,160 --> 00:05:04,435
+and see which one's cheaper to change.
+
+103
+00:05:05,326 --> 00:05:06,726
+Here's one from the chapter.
+
+104
+00:05:06,726 --> 00:05:09,809
+Kodiak's warehouse system is
+available 98% of the time,
+
+105
+00:05:09,809 --> 00:05:12,326
+and you've got four ways to improve it.
+
+106
+00:05:12,326 --> 00:05:13,875
+There's a fast way through this one,
+
+107
+00:05:13,875 --> 00:05:16,386
+if you remember what halving
+the repair is worth.
+
+108
+00:05:16,386 --> 00:05:18,406
+Stop the video here, and work it out.
+
+109
+00:05:27,238 --> 00:05:31,638
+Today, it runs for 490 hours,
+and it takes 10 to repair.
+
+110
+00:05:31,778 --> 00:05:37,138
+Cutting the repair to five would be
+the same as doubling the 490, to 980.
+
+111
+00:05:37,138 --> 00:05:39,769
+So the biggest number on the page, 990,
+
+112
+00:05:39,769 --> 00:05:42,998
+is about as good as a
+repair of five hours.
+
+113
+00:05:43,098 --> 00:05:44,978
+It gets you to 99.0%.
+
+114
+00:05:45,078 --> 00:05:47,538
+And one of these gets
+the repair down to four.
+
+115
+00:05:47,638 --> 00:05:53,358
+That's 490 divided by 494, or 99.2%.
+
+116
+00:05:53,478 --> 00:05:54,718
+So that's the one.
+
+117
+00:05:54,718 --> 00:05:58,145
+If you picked 990, you went for
+the biggest change in hours,
+
+118
+00:05:58,145 --> 00:05:59,838
+and it comes in second.
+
+119
+00:06:00,078 --> 00:06:05,398
+Going to 740 is only half again
+as long, so it gets you to 98.7.
+
+120
+00:06:05,398 --> 00:06:09,538
+And a repair of seven hours
+is about the same, at 98.6.
+
+121
+00:06:10,515 --> 00:06:14,275
+A string of nines sounds good,
+so ask two things about it.
+
+122
+00:06:14,275 --> 00:06:15,475
+Nines of which hours?
+
+123
+00:06:15,475 --> 00:06:17,315
+And how many minutes does that leave?
+
+124
+00:06:17,455 --> 00:06:19,765
+The full chapter is free on cpabear.com,
+
+125
+00:06:19,765 --> 00:06:23,375
+along with practice questions
+and a simulation on uptime.
+
+126
+00:06:23,635 --> 00:06:27,255
+In the next video, we'll put this
+whole unit to work on a simulation.
+
+127
+00:06:27,255 --> 00:06:30,119
+There's an online grocer,
+with three backup schedules,
+
+128
+00:06:30,119 --> 00:06:33,755
+and you have to say which recovery
+objectives each one meets.
+
+129
+00:06:33,755 --> 00:06:34,615
+See you there.

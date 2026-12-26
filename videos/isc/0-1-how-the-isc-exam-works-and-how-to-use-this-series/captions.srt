@@ -1,0 +1,706 @@
+1
+00:00:00,628 --> 00:00:04,468
+Koala Inc. bought a system that
+watches its network for break-ins.
+
+2
+00:00:04,568 --> 00:00:07,188
+At 2:10 on a Saturday
+morning, it spotted one.
+
+3
+00:00:07,188 --> 00:00:09,128
+It sent out an alert, right away.
+
+4
+00:00:09,128 --> 00:00:11,788
+And the attacker got into
+the payroll server anyway.
+
+5
+00:00:11,788 --> 00:00:14,668
+The system did exactly
+what it was built to do.
+
+6
+00:00:14,768 --> 00:00:15,848
+So what went wrong?
+
+7
+00:00:15,848 --> 00:00:19,868
+The answer is one letter, and this
+exam is full of questions like that.
+
+8
+00:00:19,868 --> 00:00:23,304
+In this video, you'll see what's
+on the ISC exam, how it's scored,
+
+9
+00:00:23,304 --> 00:00:25,088
+and how to use this series.
+
+10
+00:00:25,228 --> 00:00:26,928
+And we'll find that letter.
+
+11
+00:00:27,717 --> 00:00:31,117
+ISC stands for Information
+Systems and Controls.
+
+12
+00:00:31,117 --> 00:00:33,474
+Everybody takes FAR, AUD, and REG,
+
+13
+00:00:33,474 --> 00:00:38,117
+and then you choose one of three
+Disciplines: BAR, ISC, or TCP.
+
+14
+00:00:38,317 --> 00:00:42,757
+ISC fits you if you're headed for
+IT audit, advisory, or SOC work.
+
+15
+00:00:42,917 --> 00:00:46,208
+AUD taught you what a control is,
+and how to use a SOC 1 report,
+
+16
+00:00:46,208 --> 00:00:49,697
+where another auditor has tested
+somebody's controls for you.
+
+17
+00:00:49,697 --> 00:00:52,177
+In ISC, you're that other auditor.
+
+18
+00:00:52,177 --> 00:00:54,817
+So if you've never worked
+in IT, don't worry.
+
+19
+00:00:54,817 --> 00:00:57,917
+You'll read a database query,
+but you won't build a system.
+
+20
+00:00:57,917 --> 00:01:01,617
+And if you have worked in IT,
+knowing the technology isn't enough.
+
+21
+00:01:01,617 --> 00:01:05,377
+You have to decide if a control is
+any good, and say how you know.
+
+22
+00:01:06,217 --> 00:01:11,797
+The AICPA writes the exam, and its
+blueprint for 2027 has three areas.
+
+23
+00:01:11,917 --> 00:01:14,497
+Let's take Koala's bad
+night through all three.
+
+24
+00:01:14,497 --> 00:01:17,117
+That payroll server runs
+at a cloud provider.
+
+25
+00:01:17,117 --> 00:01:20,317
+The first area is systems and
+data: the cloud, backups,
+
+26
+00:01:20,317 --> 00:01:22,717
+changes to programs, and databases.
+
+27
+00:01:22,997 --> 00:01:26,197
+It asks whose job it was to
+keep that server patched.
+
+28
+00:01:26,197 --> 00:01:29,322
+The second is security,
+confidentiality, and privacy,
+
+29
+00:01:29,322 --> 00:01:30,957
+and it's just as big.
+
+30
+00:01:30,957 --> 00:01:33,757
+It asks which control would
+have stopped the attack.
+
+31
+00:01:33,757 --> 00:01:35,817
+The third is SOC engagements.
+
+32
+00:01:35,817 --> 00:01:38,737
+That's short for System
+and Organization Controls.
+
+33
+00:01:38,737 --> 00:01:42,557
+An auditor tests the provider's
+controls, and writes a report on them.
+
+34
+00:01:42,557 --> 00:01:45,437
+It's the smallest area, but
+it builds on the other two.
+
+35
+00:01:46,246 --> 00:01:49,519
+You get four hours, and the
+questions come in five groups,
+
+36
+00:01:49,519 --> 00:01:50,826
+called testlets.
+
+37
+00:01:50,826 --> 00:01:54,296
+The first two are multiple
+choice, 41 questions in each.
+
+38
+00:01:54,296 --> 00:01:57,426
+That's 82, and no other
+section has that many.
+
+39
+00:01:57,626 --> 00:02:01,326
+Then come the simulations:
+one, then three, then two.
+
+40
+00:02:01,326 --> 00:02:04,426
+That's six, and no other
+section has so few.
+
+41
+00:02:04,666 --> 00:02:08,066
+And in every other section, the
+two kinds are half and half.
+
+42
+00:02:08,206 --> 00:02:13,926
+In ISC, multiple choice is 60% of your
+score, and the simulations are 40.
+
+43
+00:02:14,186 --> 00:02:15,366
+Now, the time.
+
+44
+00:02:15,366 --> 00:02:18,646
+Our own practice clock gives
+you 90 seconds for a question,
+
+45
+00:02:18,646 --> 00:02:21,886
+and 82 of them take 123 minutes.
+
+46
+00:02:21,886 --> 00:02:26,026
+The simulations, at 18
+minutes each, take 108 more.
+
+47
+00:02:26,026 --> 00:02:27,726
+That leaves you only nine.
+
+48
+00:02:27,726 --> 00:02:30,459
+But a lot of ISC questions
+ask what something is,
+
+49
+00:02:30,459 --> 00:02:32,786
+and you either know it or you don't.
+
+50
+00:02:32,786 --> 00:02:34,666
+So answer, and move on.
+
+51
+00:02:34,666 --> 00:02:38,486
+At 75 seconds each, you'd have
+about half an hour to spare.
+
+52
+00:02:39,242 --> 00:02:42,853
+You can take FAR, AUD, or REG
+nearly any time of the year,
+
+53
+00:02:42,853 --> 00:02:45,292
+but the Disciplines have windows.
+
+54
+00:02:45,292 --> 00:02:49,459
+As a rule, you can take ISC only in
+the first month of each quarter:
+
+55
+00:02:49,459 --> 00:02:51,912
+January, April, July, and October.
+
+56
+00:02:52,192 --> 00:02:56,302
+In 2027, the summer window moves,
+to July 12 through August 12,
+
+57
+00:02:56,302 --> 00:02:59,652
+because the exam is
+changing to a new screen.
+
+58
+00:02:59,652 --> 00:03:01,752
+What it tests stays the same.
+
+59
+00:03:01,752 --> 00:03:02,712
+Then you wait.
+
+60
+00:03:02,712 --> 00:03:06,912
+Everybody in a window gets a score on
+the same day, weeks after it closes.
+
+61
+00:03:07,272 --> 00:03:11,232
+If your credit for another section
+runs out soon, count that wait, too.
+
+62
+00:03:11,372 --> 00:03:14,132
+And check the dates before you
+book, because they can move.
+
+63
+00:03:15,012 --> 00:03:19,992
+Here's an ISC simulation, from the
+practice pages on cpabear.com.
+
+64
+00:03:20,192 --> 00:03:23,352
+At the top are the exhibits,
+the papers that you work from.
+
+65
+00:03:23,552 --> 00:03:27,752
+This one is a company's plan for a
+break-in: what to do, and how fast.
+
+66
+00:03:27,952 --> 00:03:29,323
+Then there was a break-in,
+
+67
+00:03:29,323 --> 00:03:31,608
+and down here is a
+manager's draft report on
+
+68
+00:03:31,608 --> 00:03:33,632
+how well they followed the plan.
+
+69
+00:03:33,892 --> 00:03:35,372
+You're the internal auditor.
+
+70
+00:03:35,372 --> 00:03:39,692
+For each underlined part, is it right,
+or should it say something else?
+
+71
+00:03:39,832 --> 00:03:41,595
+That's a lot of ISC, right there:
+
+72
+00:03:41,595 --> 00:03:44,172
+what was supposed to happen, and what did?
+
+73
+00:03:44,332 --> 00:03:47,412
+We'll work through this one
+together, in video 10.9.
+
+74
+00:03:47,512 --> 00:03:49,572
+Our screen is laid out like the exam's,
+
+75
+00:03:49,572 --> 00:03:52,032
+but we have no connection to its makers.
+
+76
+00:03:52,920 --> 00:03:55,060
+Now, back to Koala, and that letter.
+
+77
+00:03:55,060 --> 00:03:58,660
+What it bought was an IDS, an
+intrusion detection system.
+
+78
+00:03:58,660 --> 00:04:01,620
+It sits beside the traffic,
+and watches a copy of it.
+
+79
+00:04:01,620 --> 00:04:04,980
+When it sees an attack, it sends
+an alert, and that's all it does.
+
+80
+00:04:05,100 --> 00:04:07,420
+Somebody has to read the alert, and act.
+
+81
+00:04:07,560 --> 00:04:11,100
+The other one is an IPS, an
+intrusion prevention system.
+
+82
+00:04:11,100 --> 00:04:13,080
+This one sits right in the path.
+
+83
+00:04:13,080 --> 00:04:15,180
+When it sees an attack, it blocks it.
+
+84
+00:04:15,180 --> 00:04:16,540
+A D or a P.
+
+85
+00:04:16,540 --> 00:04:19,708
+When a question asks which system
+would have stopped the attack,
+
+86
+00:04:19,708 --> 00:04:21,960
+that one letter is the whole question.
+
+87
+00:04:22,714 --> 00:04:25,934
+The blueprint also says how
+hard the questions push.
+
+88
+00:04:25,934 --> 00:04:30,874
+In ISC, 55 to 65% is
+remembering and understanding.
+
+89
+00:04:31,154 --> 00:04:33,534
+No other section leans on it this much.
+
+90
+00:04:33,534 --> 00:04:35,854
+You'd know that an IDS only warns.
+
+91
+00:04:35,974 --> 00:04:37,934
+About a quarter is application.
+
+92
+00:04:37,934 --> 00:04:40,474
+You'd pick the system that
+would have blocked the attack.
+
+93
+00:04:40,594 --> 00:04:42,554
+And the rest is analysis.
+
+94
+00:04:42,694 --> 00:04:46,494
+Most of that is finding what's wrong
+with a control, so let's try it.
+
+95
+00:04:46,734 --> 00:04:49,434
+The warning came, so
+why didn't anybody act?
+
+96
+00:04:49,434 --> 00:04:52,374
+Koala wants somebody on
+every alert within an hour.
+
+97
+00:04:52,374 --> 00:04:56,754
+And its rule says to read the alerts
+at 8:30, every weekday morning.
+
+98
+00:04:56,854 --> 00:04:59,274
+This one came in at 2:10 on Saturday.
+
+99
+00:04:59,374 --> 00:05:01,954
+Somebody read it on Monday, right at 8:30.
+
+100
+00:05:01,954 --> 00:05:03,634
+That's 54 hours.
+
+101
+00:05:03,634 --> 00:05:05,234
+Did anybody break the rule?
+
+102
+00:05:05,354 --> 00:05:05,934
+No.
+
+103
+00:05:06,034 --> 00:05:07,614
+The rule was the problem.
+
+104
+00:05:07,614 --> 00:05:11,214
+It's too slow to meet the goal,
+even when everybody follows it.
+
+105
+00:05:11,214 --> 00:05:12,994
+That's a design deficiency.
+
+106
+00:05:13,154 --> 00:05:17,234
+Now say that the rule put somebody on
+call, who slept through the alert.
+
+107
+00:05:17,234 --> 00:05:19,511
+The rule is fine, but it wasn't followed,
+
+108
+00:05:19,511 --> 00:05:21,754
+and that's an operating deviation.
+
+109
+00:05:21,754 --> 00:05:26,174
+The two need different fixes, so the
+exam wants to know which one it is.
+
+110
+00:05:27,058 --> 00:05:30,238
+That's twice now that one
+word decided the answer.
+
+111
+00:05:30,238 --> 00:05:31,950
+So learn the words of ISC in pairs,
+
+112
+00:05:31,950 --> 00:05:34,558
+along with the question
+that tells them apart.
+
+113
+00:05:34,558 --> 00:05:37,038
+You have two already:
+does it block anything,
+
+114
+00:05:37,038 --> 00:05:38,538
+and could it ever have worked?
+
+115
+00:05:38,758 --> 00:05:40,798
+There's another pair waiting
+for you in the cloud,
+
+116
+00:05:40,798 --> 00:05:42,138
+and one in the SOC report.
+
+117
+00:05:42,238 --> 00:05:45,455
+Keep one page for them, and when
+a video gives you a new pair,
+
+118
+00:05:45,455 --> 00:05:47,378
+write it down with its question.
+
+119
+00:05:48,223 --> 00:05:51,940
+This series follows the ISC
+textbook on cpabear.com,
+
+120
+00:05:51,940 --> 00:05:54,023
+with a few topics moved.
+
+121
+00:05:54,223 --> 00:05:57,023
+Units 1 to 6 are systems and data.
+
+122
+00:05:57,023 --> 00:05:59,007
+Start here, because you can't protect a
+
+123
+00:05:59,007 --> 00:06:01,143
+system until you know how it works.
+
+124
+00:06:01,323 --> 00:06:05,144
+Units 7 to 10 are security and
+privacy: what the rules ask for,
+
+125
+00:06:05,144 --> 00:06:09,783
+then the attacks, the defenses, and
+what a company does after a breach.
+
+126
+00:06:09,923 --> 00:06:12,492
+And units 11 and 12 are SOC engagements,
+
+127
+00:06:12,492 --> 00:06:15,523
+from taking the job to writing the report.
+
+128
+00:06:15,663 --> 00:06:18,083
+If controls are new to
+you, or it's been a while,
+
+129
+00:06:18,083 --> 00:06:20,743
+watch Unit 6 of our AUD series first.
+
+130
+00:06:21,575 --> 00:06:23,395
+And here's how to use each lesson.
+
+131
+00:06:23,395 --> 00:06:27,115
+Watch it, and when a question comes
+up, stop the video and work it out.
+
+132
+00:06:27,275 --> 00:06:30,815
+Then read the same part of the chapter,
+for the terms that we left out.
+
+133
+00:06:30,915 --> 00:06:31,975
+Practice next.
+
+134
+00:06:31,975 --> 00:06:35,715
+When you miss one, go back and
+find the word that you read past.
+
+135
+00:06:35,935 --> 00:06:38,815
+Then come back a few days
+later with the flashcards.
+
+136
+00:06:38,915 --> 00:06:40,955
+And one more thing, to be honest with you.
+
+137
+00:06:41,135 --> 00:06:42,787
+CPA Bear is a young project,
+
+138
+00:06:42,787 --> 00:06:46,375
+and it's probably not enough
+to pass the exam by itself.
+
+139
+00:06:46,535 --> 00:06:48,481
+It works best as a way to get started,
+
+140
+00:06:48,481 --> 00:06:51,175
+or beside the prep
+materials you already have.
+
+141
+00:06:52,109 --> 00:06:53,509
+Here it is on one screen.
+
+142
+00:06:53,509 --> 00:06:56,709
+You get four hours, and there
+are four windows a year.
+
+143
+00:06:56,709 --> 00:07:00,469
+There are 82 multiple-choice
+questions and six simulations,
+
+144
+00:07:00,469 --> 00:07:02,029
+and the questions count for more.
+
+145
+00:07:02,029 --> 00:07:03,909
+Learn the words in pairs.
+
+146
+00:07:03,909 --> 00:07:06,809
+And whenever you see a
+control, ask two things.
+
+147
+00:07:06,809 --> 00:07:07,649
+Could it work?
+
+148
+00:07:07,649 --> 00:07:08,589
+And did it?
+
+149
+00:07:09,408 --> 00:07:10,720
+That's the ISC exam.
+
+150
+00:07:10,720 --> 00:07:13,998
+The textbook, the practice
+questions, the simulations,
+
+151
+00:07:13,998 --> 00:07:16,960
+and the flashcards are
+free on cpabear.com.
+
+152
+00:07:16,960 --> 00:07:19,536
+In the next video, we'll
+take one journal entry,
+
+153
+00:07:19,536 --> 00:07:22,008
+look at the six layers
+of technology under it,
+
+154
+00:07:22,008 --> 00:07:25,320
+and ask who'd notice if somebody
+changed the number down there.
+
+155
+00:07:25,320 --> 00:07:26,120
+See you there.

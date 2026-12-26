@@ -26,17 +26,17 @@ A bakery signs up with Bear. To get it started, a team at Bear loads the records
 ```screen
 # Before you draw a line, follow one pay run
 svg h=606
-<g data-at="w1!"><icon name="clock" x="142" y="80" size="72" /><text x="142" y="192" text-anchor="middle" font-weight="500">Time clocks</text><text x="142" y="234" class="ax" text-anchor="middle">Employers'</text></g>
-<g data-at="w2!" data-fx="fade"><road y="116" from="205" to="445" data-at="w2" /></g>
-<g data-at="w2!"><icon name="monitor" x="500" y="80" size="72" /><text x="500" y="192" text-anchor="middle" font-weight="500">Portal</text></g>
-<g data-at="w3!" data-fx="fade"><road y="116" from="565" to="775" data-at="w3" /></g>
-<g data-at="w3!"><icon name="calculator" x="840" y="80" size="72" /><text x="840" y="192" text-anchor="middle" font-weight="500">Payroll program</text></g>
-<g data-at="w4!"><icon name="database" x="500" y="320" size="72" /><text x="500" y="432" text-anchor="middle" font-weight="500">Database</text></g>
-<g data-at="w5!"><icon name="server" x="840" y="320" size="72" /><text x="840" y="432" text-anchor="middle" font-weight="500">Servers</text><text x="840" y="474" class="ax" text-anchor="middle">At Kingfisher</text></g>
-<g data-at="w6!" data-fx="fade"><road y="116" from="905" to="1115" data-at="w6" /></g>
-<g data-at="w6!"><icon name="file-text" x="1180" y="80" size="72" /><text x="1180" y="192" text-anchor="middle" font-weight="500">Bank file</text></g>
-<g data-at="w7!" data-fx="fade"><road y="116" from="1245" to="1490" data-at="w7" /></g>
-<g data-at="w7!"><icon name="landmark" x="1550" y="80" size="72" /><text x="1550" y="192" text-anchor="middle" font-weight="500">The bank</text></g>
+<g data-at="w1"><icon name="clock" x="142" y="80" size="72" /><text x="142" y="192" text-anchor="middle" font-weight="500">Time clocks</text><text x="142" y="234" class="ax" text-anchor="middle">Employers'</text></g>
+<g data-at="w2" data-fx="fade"><road y="116" from="205" to="445" data-at="w2" /></g>
+<g data-at="w2"><icon name="monitor" x="500" y="80" size="72" /><text x="500" y="192" text-anchor="middle" font-weight="500">Portal</text></g>
+<g data-at="w3" data-fx="fade"><road y="116" from="565" to="775" data-at="w3" /></g>
+<g data-at="w3"><icon name="calculator" x="840" y="80" size="72" /><text x="840" y="192" text-anchor="middle" font-weight="500">Payroll program</text></g>
+<g data-at="w4"><icon name="database" x="500" y="320" size="72" /><text x="500" y="432" text-anchor="middle" font-weight="500">Database</text></g>
+<g data-at="w5"><icon name="server" x="840" y="320" size="72" /><text x="840" y="432" text-anchor="middle" font-weight="500">Servers</text><text x="840" y="474" class="ax" text-anchor="middle">At Kingfisher</text></g>
+<g data-at="w6" data-fx="fade"><road y="116" from="905" to="1115" data-at="w6" /></g>
+<g data-at="w6"><icon name="file-text" x="1180" y="80" size="72" /><text x="1180" y="192" text-anchor="middle" font-weight="500">Bank file</text></g>
+<g data-at="w7" data-fx="fade"><road y="116" from="1245" to="1490" data-at="w7" /></g>
+<g data-at="w7"><icon name="landmark" x="1550" y="80" size="72" /><text x="1550" y="192" text-anchor="middle" font-weight="500">The bank</text></g>
 ```
 
 Management draws this line, and you check it. So before you look at theirs, follow one pay run from the beginning to the end. [w1] An employer's time clocks count the hours. [w2] Somebody at the employer uploads them to Bear's portal. [w3] The payroll program works out what everybody's owed, [w4] with the pay rates in Bear's database. [w5] All of that runs on servers in Kingfisher's data center. [w6] Then the program makes a file, [w7] and sends it to the bank, and the bank pays people. That's one walkthrough. Now you know what it takes to pay somebody.

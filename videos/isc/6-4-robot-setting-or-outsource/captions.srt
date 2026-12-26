@@ -1,0 +1,669 @@
+1
+00:00:00,650 --> 00:00:02,950
+The robot always looks great in the demo.
+
+2
+00:00:03,050 --> 00:00:06,102
+It's only a piece of software,
+but it opens the invoice,
+
+3
+00:00:06,102 --> 00:00:09,930
+reads the screen, clicks the
+buttons, and never takes a day off.
+
+4
+00:00:10,150 --> 00:00:12,110
+And Polar Inc. could use the help.
+
+5
+00:00:12,110 --> 00:00:17,059
+Typing in 18,000 invoices a year,
+and matching each one by hand,
+
+6
+00:00:17,059 --> 00:00:18,830
+takes 3,300 hours.
+
+7
+00:00:18,830 --> 00:00:21,670
+That's $132,000.
+
+8
+00:00:21,670 --> 00:00:23,930
+But two more people are waiting outside.
+
+9
+00:00:24,130 --> 00:00:27,236
+One says that the system Polar
+already owns can do this,
+
+10
+00:00:27,236 --> 00:00:28,890
+if somebody sets it up.
+
+11
+00:00:28,990 --> 00:00:32,050
+The other says, just send
+your invoices to us.
+
+12
+00:00:32,210 --> 00:00:36,710
+In this video, we'll work out what
+each one saves over three years.
+
+13
+00:00:36,710 --> 00:00:39,391
+And we'll look at which
+control each one changes,
+
+14
+00:00:39,391 --> 00:00:42,150
+because every one of
+them changes something.
+
+15
+00:00:42,889 --> 00:00:44,889
+Remember the spreadsheet
+from the last video?
+
+16
+00:00:44,889 --> 00:00:48,949
+The clerk types every invoice into
+it, and nobody else ever looks.
+
+17
+00:00:48,949 --> 00:00:50,749
+So could a robot fill that in?
+
+18
+00:00:50,749 --> 00:00:51,369
+Sure.
+
+19
+00:00:51,369 --> 00:00:55,329
+It'd be fast, it'd be perfect,
+and still nobody would read it.
+
+20
+00:00:55,329 --> 00:00:58,849
+If you automate a step that nobody
+needs, you just get it faster.
+
+21
+00:00:58,949 --> 00:01:01,529
+So before you buy anything,
+look at each step.
+
+22
+00:01:01,529 --> 00:01:02,609
+Is it a control?
+
+23
+00:01:02,609 --> 00:01:03,589
+Then you keep it.
+
+24
+00:01:03,689 --> 00:01:06,429
+If it isn't, and nobody
+uses it, throw it out.
+
+25
+00:01:06,429 --> 00:01:08,409
+And then you automate what's left.
+
+26
+00:01:09,359 --> 00:01:10,959
+So here's what's left.
+
+27
+00:01:10,959 --> 00:01:13,444
+By hand, the way the manual says to do it,
+
+28
+00:01:13,444 --> 00:01:17,079
+it's 5 minutes to type in an
+invoice, and 6 to match it.
+
+29
+00:01:17,179 --> 00:01:18,539
+Now, the robot.
+
+30
+00:01:18,539 --> 00:01:22,779
+The exam calls this robotic
+process automation, or RPA.
+
+31
+00:01:22,919 --> 00:01:25,939
+It does the matching, and
+it gets 85 percent of them.
+
+32
+00:01:26,079 --> 00:01:28,036
+But somebody still types in every invoice,
+
+33
+00:01:28,036 --> 00:01:30,939
+and somebody still sorts out
+the ones that don't match.
+
+34
+00:01:31,059 --> 00:01:33,939
+That's $70,800 of clerk time.
+
+35
+00:01:34,159 --> 00:01:39,299
+The robot is $12,000 a
+year, so it's $82,800.
+
+36
+00:01:39,419 --> 00:01:40,959
+The setting does more.
+
+37
+00:01:40,959 --> 00:01:45,259
+It isn't free, because Polar has to
+pay for one more part of its system.
+
+38
+00:01:45,259 --> 00:01:48,909
+But that part reads the invoice
+by itself, and then matches it.
+
+39
+00:01:49,039 --> 00:01:53,019
+A clerk only checks it for a minute,
+and sorts out the same exceptions.
+
+40
+00:01:53,139 --> 00:02:00,859
+That's $22,800 of clerk time, and
+$18,000 for the system, or $40,800.
+
+41
+00:02:00,979 --> 00:02:02,779
+And then there's outsourcing.
+
+42
+00:02:02,919 --> 00:02:05,519
+The other company charges $4 an invoice.
+
+43
+00:02:05,699 --> 00:02:07,779
+That's $72,000.
+
+44
+00:02:07,779 --> 00:02:11,299
+But Polar still looks after the
+exceptions, the vendor file,
+
+45
+00:02:11,299 --> 00:02:15,979
+and that company's control
+report, so it's $81,600.
+
+46
+00:02:16,876 --> 00:02:19,476
+But each one also costs
+something up front.
+
+47
+00:02:19,476 --> 00:02:21,876
+That's the black part at
+the bottom of each bar.
+
+48
+00:02:22,016 --> 00:02:23,996
+So let's add up three years.
+
+49
+00:02:23,996 --> 00:02:27,716
+By hand, that's $396,000.
+
+50
+00:02:27,856 --> 00:02:32,136
+The robot takes $20,000 to build,
+and then three years to run.
+
+51
+00:02:32,396 --> 00:02:36,536
+Polar comes out $127,600 ahead.
+
+52
+00:02:36,776 --> 00:02:40,096
+The setting costs the
+most to start, $40,000.
+
+53
+00:02:40,096 --> 00:02:41,336
+But look at the gap.
+
+54
+00:02:41,336 --> 00:02:44,496
+It's $233,600.
+
+55
+00:02:44,496 --> 00:02:48,256
+And moving the work to
+somebody else takes $15,000,
+
+56
+00:02:48,256 --> 00:02:52,276
+and leaves Polar $136,200 ahead.
+
+57
+00:02:52,276 --> 00:02:54,936
+That number's called the
+three-year net benefit.
+
+58
+00:02:55,256 --> 00:02:58,636
+It's three years of savings,
+less what you paid to start.
+
+59
+00:02:59,515 --> 00:03:01,815
+And how fast does each one pay you back?
+
+60
+00:03:01,815 --> 00:03:03,935
+The robot takes about 5 months.
+
+61
+00:03:03,935 --> 00:03:05,595
+The setting takes a little longer.
+
+62
+00:03:05,595 --> 00:03:09,015
+And sending it out is the
+fastest, at under 4 months.
+
+63
+00:03:09,015 --> 00:03:12,601
+So if you go by payback, you'd
+pick the outside company,
+
+64
+00:03:12,601 --> 00:03:15,455
+and you'd be almost $100,000 worse off.
+
+65
+00:03:15,555 --> 00:03:18,375
+The slowest one to pay
+back is the best one here.
+
+66
+00:03:18,375 --> 00:03:22,375
+They all pay back within six months,
+so payback doesn't decide it.
+
+67
+00:03:22,375 --> 00:03:24,535
+One warning about all of
+these numbers, though.
+
+68
+00:03:24,535 --> 00:03:27,235
+An hour saved isn't cash
+until you stop paying for it,
+
+69
+00:03:27,235 --> 00:03:30,875
+or until that person does something
+else that you'd have paid for.
+
+70
+00:03:31,724 --> 00:03:33,264
+Now, the controls.
+
+71
+00:03:33,264 --> 00:03:35,864
+The robot logs in, just like a person.
+
+72
+00:03:35,864 --> 00:03:37,657
+So it needs a login of its own,
+
+73
+00:03:37,657 --> 00:03:41,384
+and it should only be able to
+match invoices, not pay them.
+
+74
+00:03:41,384 --> 00:03:43,204
+Don't let it borrow the supervisor's.
+
+75
+00:03:43,424 --> 00:03:47,284
+When somebody changes its rules, the
+change gets approved and tested.
+
+76
+00:03:47,284 --> 00:03:50,444
+And somebody has to look at what
+it couldn't match, every day.
+
+77
+00:03:50,444 --> 00:03:53,004
+If a screen moves, a robot doesn't ask.
+
+78
+00:03:53,004 --> 00:03:55,664
+It just stops, or keeps
+clicking the wrong thing.
+
+79
+00:03:55,664 --> 00:03:59,044
+With the setting, the match
+itself is now part of the system.
+
+80
+00:03:59,044 --> 00:04:02,229
+So what if somebody changes
+how far off a price can be,
+
+81
+00:04:02,229 --> 00:04:03,764
+from 2 percent to 20?
+
+82
+00:04:03,764 --> 00:04:07,424
+That's a change to a control, so
+it gets approved and tested too.
+
+83
+00:04:07,424 --> 00:04:09,527
+The person who can change
+it shouldn't be the
+
+84
+00:04:09,527 --> 00:04:11,244
+person who enters the invoices.
+
+85
+00:04:11,244 --> 00:04:13,604
+And you test that it
+really stops a bad one.
+
+86
+00:04:13,604 --> 00:04:16,744
+And if somebody else does the
+work, is it their problem now?
+
+87
+00:04:16,744 --> 00:04:17,364
+No.
+
+88
+00:04:17,364 --> 00:04:19,064
+Polar's still responsible.
+
+89
+00:04:19,064 --> 00:04:21,600
+So it reads the company's
+SOC 1 Type 2 report,
+
+90
+00:04:21,600 --> 00:04:25,744
+which says whether its controls
+really worked, over the whole period.
+
+91
+00:04:25,744 --> 00:04:29,126
+That report also lists the checks
+that it expects Polar to do,
+
+92
+00:04:29,126 --> 00:04:31,204
+and Polar has to really do them.
+
+93
+00:04:31,204 --> 00:04:34,124
+And the contract says
+how fast, and how well.
+
+94
+00:04:34,124 --> 00:04:35,864
+So the setting wins on the money.
+
+95
+00:04:35,864 --> 00:04:39,413
+And it's the only one that both gets
+rid of the typing and keeps the
+
+96
+00:04:39,413 --> 00:04:42,384
+match in Polar's own system,
+where you can see it.
+
+97
+00:04:43,264 --> 00:04:45,644
+So is the robot ever the right answer?
+
+98
+00:04:45,644 --> 00:04:46,284
+Sure.
+
+99
+00:04:46,284 --> 00:04:47,804
+It's good when there's a lot of work,
+
+100
+00:04:47,804 --> 00:04:51,291
+when it's done the same way every
+time, and when it follows rules,
+
+101
+00:04:51,291 --> 00:04:53,184
+so nobody has to use judgment.
+
+102
+00:04:53,184 --> 00:04:55,004
+And the screens have to stay put.
+
+103
+00:04:55,124 --> 00:04:57,106
+It's at its best between two systems that
+
+104
+00:04:57,106 --> 00:04:59,124
+can't be connected any other way.
+
+105
+00:04:59,124 --> 00:05:02,262
+Polar's match didn't need one,
+because the order, the receipt,
+
+106
+00:05:02,262 --> 00:05:04,604
+and the invoice were all in one system.
+
+107
+00:05:05,403 --> 00:05:06,363
+Here's one for you.
+
+108
+00:05:06,363 --> 00:05:09,543
+Koala Inc. checks its
+expense reports by hand,
+
+109
+00:05:09,543 --> 00:05:12,263
+and that costs $48,000 a year.
+
+110
+00:05:12,263 --> 00:05:14,903
+A robot could do all
+but 20 percent of them.
+
+111
+00:05:14,903 --> 00:05:19,083
+It costs $8,400 a year,
+and $20,000 to build.
+
+112
+00:05:19,263 --> 00:05:21,983
+How far ahead is Koala after three years?
+
+113
+00:05:21,983 --> 00:05:24,043
+Stop the video here, and work it out.
+
+114
+00:05:31,815 --> 00:05:33,275
+Start with what it costs today.
+
+115
+00:05:33,275 --> 00:05:37,375
+People still check 20
+percent, so that's $9,600.
+
+116
+00:05:37,375 --> 00:05:41,295
+Add the robot's fee, and
+Koala saves $30,000 a year.
+
+117
+00:05:41,475 --> 00:05:43,955
+Three years of that is $90,000.
+
+118
+00:05:43,955 --> 00:05:47,715
+Take off the $20,000,
+and it's $70,000 ahead.
+
+119
+00:05:48,579 --> 00:05:52,599
+So before you buy a robot, throw
+out the steps that nobody needs.
+
+120
+00:05:52,599 --> 00:05:55,139
+Then see what your own
+system can already do.
+
+121
+00:05:55,139 --> 00:05:58,539
+Compare three years of savings,
+less what it costs to start.
+
+122
+00:05:58,539 --> 00:06:02,419
+And ask what new control each one
+needs, because there's always one.
+
+123
+00:06:03,234 --> 00:06:04,554
+This one's from the chapter.
+
+124
+00:06:04,674 --> 00:06:08,514
+Bear Co. wants a robot too,
+and it has four jobs in mind.
+
+125
+00:06:08,634 --> 00:06:10,234
+Only one of them is a good fit.
+
+126
+00:06:10,234 --> 00:06:12,294
+Stop the video here, and work it out.
+
+127
+00:06:21,150 --> 00:06:24,250
+How much of what customers
+owe will never come in?
+
+128
+00:06:24,250 --> 00:06:26,850
+That takes judgment, so
+it's not for a robot.
+
+129
+00:06:27,150 --> 00:06:29,470
+Negotiating is different
+with every supplier,
+
+130
+00:06:29,470 --> 00:06:31,450
+so there aren't any rules to follow.
+
+131
+00:06:31,670 --> 00:06:35,110
+The old billing system has
+rules, but it's gone next month.
+
+132
+00:06:35,110 --> 00:06:37,570
+The robot would break as
+soon as it was built.
+
+133
+00:06:37,710 --> 00:06:39,890
+And matching 3,000 invoices?
+
+134
+00:06:39,890 --> 00:06:42,861
+It's the same thing over
+and over, with fixed rules,
+
+135
+00:06:42,861 --> 00:06:45,430
+in a system that isn't going anywhere.
+
+136
+00:06:45,430 --> 00:06:46,370
+That's the one.
+
+137
+00:06:46,970 --> 00:06:48,761
+Polar didn't need a robot for this,
+
+138
+00:06:48,761 --> 00:06:51,250
+because its own system could do the match.
+
+139
+00:06:51,350 --> 00:06:53,245
+But nobody's offering Bear that here,
+
+140
+00:06:53,245 --> 00:06:55,490
+and the other three don't fit at all.
+
+141
+00:06:56,265 --> 00:06:59,225
+So Polar changes the setting,
+and the robot goes home.
+
+142
+00:06:59,225 --> 00:07:03,497
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+143
+00:07:03,497 --> 00:07:06,685
+and a simulation on which
+jobs to give a robot.
+
+144
+00:07:06,845 --> 00:07:08,165
+That's the end of this unit.
+
+145
+00:07:08,265 --> 00:07:09,865
+The next one's about the law.
+
+146
+00:07:09,865 --> 00:07:11,376
+We'll start at a doctor's office,
+
+147
+00:07:11,376 --> 00:07:14,725
+and find out where a patient's
+record can go, and where it can't.
+
+148
+00:07:14,725 --> 00:07:15,625
+See you there.

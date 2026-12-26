@@ -1,0 +1,734 @@
+1
+00:00:00,614 --> 00:00:02,470
+You tap your card, you get your coffee,
+
+2
+00:00:02,470 --> 00:00:04,474
+and you don't think about it again.
+
+3
+00:00:04,474 --> 00:00:05,634
+Somebody else does.
+
+4
+00:00:05,634 --> 00:00:08,691
+This morning, there's an assessor
+behind the counter at Koala Coffee,
+
+5
+00:00:08,691 --> 00:00:11,974
+and she's here to check how the
+shop looks after your card number.
+
+6
+00:00:12,134 --> 00:00:14,614
+So you'd expect her to
+go to the card terminal.
+
+7
+00:00:14,714 --> 00:00:17,834
+But first, she's looking at the
+tablet that plays the music.
+
+8
+00:00:17,834 --> 00:00:21,734
+It's never seen a card in its life,
+and it's on her list all the same.
+
+9
+00:00:21,734 --> 00:00:22,414
+Why?
+
+10
+00:00:22,634 --> 00:00:25,667
+In this video, we'll follow one
+card number out of the shop,
+
+11
+00:00:25,667 --> 00:00:27,955
+see what each stop has
+to do to keep it safe,
+
+12
+00:00:27,955 --> 00:00:30,394
+and find out what's wrong with the music.
+
+13
+00:00:31,310 --> 00:00:32,750
+So start with the tap.
+
+14
+00:00:32,750 --> 00:00:34,250
+The terminal reads your card.
+
+15
+00:00:34,250 --> 00:00:36,792
+It passes the number to a
+server in the back room,
+
+16
+00:00:36,792 --> 00:00:38,088
+and Koala keeps it there,
+
+17
+00:00:38,088 --> 00:00:41,030
+because you've got the app
+and you like to reorder.
+
+18
+00:00:41,270 --> 00:00:42,790
+Then it goes out over the internet,
+
+19
+00:00:42,790 --> 00:00:46,150
+to the company that processes the
+payment, which gets it approved.
+
+20
+00:00:46,290 --> 00:00:49,291
+And every place that stores
+the number, processes it,
+
+21
+00:00:49,291 --> 00:00:51,970
+or sends it has to follow the same rules.
+
+22
+00:00:52,130 --> 00:00:55,090
+That's Koala, and it's the
+payment processor, too.
+
+23
+00:00:55,310 --> 00:00:58,370
+The rules are called the
+Payment Card Industry
+
+24
+00:00:58,370 --> 00:01:01,050
+Data Security Standard, or PCI DSS.
+
+25
+00:01:01,976 --> 00:01:05,216
+Now, HIPAA is a law, and so is the GDPR.
+
+26
+00:01:05,216 --> 00:01:06,336
+This one isn't.
+
+27
+00:01:06,336 --> 00:01:09,195
+It's published by the PCI
+Security Standards Council,
+
+28
+00:01:09,195 --> 00:01:11,396
+which the big card brands started.
+
+29
+00:01:11,536 --> 00:01:14,176
+To take cards, you sign
+a contract with a bank.
+
+30
+00:01:14,176 --> 00:01:16,856
+And it says that you'll meet PCI DSS.
+
+31
+00:01:16,856 --> 00:01:18,996
+So nobody from the government is coming.
+
+32
+00:01:18,996 --> 00:01:21,816
+But if you want to take cards,
+you don't get to say no.
+
+33
+00:01:21,956 --> 00:01:24,856
+The version in force is 4.0.1.
+
+34
+00:01:24,856 --> 00:01:28,016
+The exam's references call it version 4.x.
+
+35
+00:01:28,876 --> 00:01:30,116
+So what's on the card?
+
+36
+00:01:30,116 --> 00:01:33,696
+On the front, there's the number,
+the name, and the expiration date.
+
+37
+00:01:33,696 --> 00:01:36,376
+There's also a service code,
+which you don't see printed.
+
+38
+00:01:36,376 --> 00:01:37,996
+That's cardholder data.
+
+39
+00:01:38,116 --> 00:01:41,936
+A business can keep it if it has a
+reason to, as long as it's protected.
+
+40
+00:01:42,056 --> 00:01:43,756
+Now there's the other kind.
+
+41
+00:01:43,756 --> 00:01:46,476
+What's in the chip, what's
+on the magnetic stripe,
+
+42
+00:01:46,476 --> 00:01:50,216
+and the card verification code, which
+is the three digits on the back.
+
+43
+00:01:50,216 --> 00:01:51,656
+The PIN is one of these, too.
+
+44
+00:01:51,656 --> 00:01:55,046
+That's sensitive authentication data,
+and once the sale's authorized,
+
+45
+00:01:55,046 --> 00:01:56,676
+you can't keep any of it.
+
+46
+00:01:56,676 --> 00:01:57,956
+What if it's encrypted?
+
+47
+00:01:59,269 --> 00:02:00,029
+Still no.
+
+48
+00:02:00,029 --> 00:02:02,149
+For these, encryption doesn't help.
+
+49
+00:02:03,065 --> 00:02:05,025
+Now we can go back to the music.
+
+50
+00:02:05,165 --> 00:02:06,485
+Here's what's in the shop.
+
+51
+00:02:06,485 --> 00:02:07,585
+The card terminal.
+
+52
+00:02:07,585 --> 00:02:08,465
+The server.
+
+53
+00:02:08,465 --> 00:02:09,905
+The computer in the office.
+
+54
+00:02:09,905 --> 00:02:10,905
+And the tablet.
+
+55
+00:02:10,905 --> 00:02:13,645
+Two of them handle cards,
+and two of them don't.
+
+56
+00:02:13,645 --> 00:02:16,745
+But they're all on the same
+network, with nothing between them.
+
+57
+00:02:16,745 --> 00:02:18,538
+So if somebody breaks into the tablet,
+
+58
+00:02:18,538 --> 00:02:20,705
+they're one step away from the server.
+
+59
+00:02:20,705 --> 00:02:24,405
+The systems that handle cards are
+called the cardholder data environment,
+
+60
+00:02:24,405 --> 00:02:27,405
+and the rules cover whatever's
+connected to it, too.
+
+61
+00:02:27,525 --> 00:02:28,785
+Here, that's everything.
+
+62
+00:02:28,785 --> 00:02:29,985
+It's all in scope.
+
+63
+00:02:29,985 --> 00:02:31,405
+What could Koala do?
+
+64
+00:02:31,405 --> 00:02:33,116
+It can put a firewall in the middle,
+
+65
+00:02:33,116 --> 00:02:35,305
+so that the music can't reach the cards.
+
+66
+00:02:35,305 --> 00:02:37,085
+That's called segmentation.
+
+67
+00:02:37,085 --> 00:02:41,065
+Now the terminal and the server are
+in scope, and the other two are out.
+
+68
+00:02:41,065 --> 00:02:43,725
+PCI DSS doesn't make you do this.
+
+69
+00:02:43,725 --> 00:02:46,549
+But somebody has to check
+everything that's in scope,
+
+70
+00:02:46,549 --> 00:02:48,465
+so a wall can pay for itself.
+
+71
+00:02:49,358 --> 00:02:51,838
+There are 12 requirements, in six goals.
+
+72
+00:02:51,838 --> 00:02:54,175
+You'll have to know which
+one's broken when you see it,
+
+73
+00:02:54,175 --> 00:02:56,078
+so let's put them where they belong.
+
+74
+00:02:56,238 --> 00:02:58,658
+The first goal is to
+build a secure network.
+
+75
+00:02:58,758 --> 00:03:00,918
+Requirement 1 is that firewall.
+
+76
+00:03:00,918 --> 00:03:02,418
+It controls what gets through.
+
+77
+00:03:02,418 --> 00:03:04,578
+Requirement 2 is about settings.
+
+78
+00:03:04,578 --> 00:03:08,578
+A new terminal comes with a password
+that everybody knows, so change it.
+
+79
+00:03:08,578 --> 00:03:10,984
+The second goal is to
+protect the data itself,
+
+80
+00:03:10,984 --> 00:03:13,778
+and there's a pair here
+that's easy to mix up.
+
+81
+00:03:13,778 --> 00:03:16,958
+Requirement 3 is about the
+number while it's sitting still.
+
+82
+00:03:16,958 --> 00:03:18,978
+If you store it, make it unreadable.
+
+83
+00:03:18,978 --> 00:03:21,878
+Requirement 4 is about the
+number while it's moving.
+
+84
+00:03:21,878 --> 00:03:24,118
+If it goes over the internet, encrypt it.
+
+85
+00:03:24,118 --> 00:03:26,551
+Say that Koala encrypts
+everything it sends,
+
+86
+00:03:26,551 --> 00:03:29,438
+and then saves it on the
+server as plain text.
+
+87
+00:03:29,598 --> 00:03:33,078
+Requirement 4 is fine,
+and requirement 3 isn't.
+
+88
+00:03:33,968 --> 00:03:35,548
+The other eight aren't about the number.
+
+89
+00:03:35,548 --> 00:03:37,548
+They're about everything around it.
+
+90
+00:03:37,548 --> 00:03:39,248
+Goal three is about weaknesses.
+
+91
+00:03:39,248 --> 00:03:41,260
+Protect against malware, that's 5,
+
+92
+00:03:41,260 --> 00:03:44,648
+and keep the software safe
+and up to date, that's 6.
+
+93
+00:03:45,028 --> 00:03:46,948
+Goal four is about people.
+
+94
+00:03:46,948 --> 00:03:49,748
+They see card data only
+if their job needs it.
+
+95
+00:03:49,748 --> 00:03:51,408
+Everybody has their own sign-in.
+
+96
+00:03:51,408 --> 00:03:53,768
+And the server's behind a door that locks.
+
+97
+00:03:54,128 --> 00:03:56,048
+Goal five is to keep watching.
+
+98
+00:03:56,048 --> 00:03:59,368
+Keep logs, read them, and test
+the whole thing regularly.
+
+99
+00:03:59,668 --> 00:04:04,128
+And goal six is number 12, the policy
+that tells everybody what to do.
+
+100
+00:04:04,971 --> 00:04:07,531
+So by lunch, she's got four findings.
+
+101
+00:04:07,531 --> 00:04:10,011
+The server still has the
+password that it came with.
+
+102
+00:04:10,231 --> 00:04:12,471
+Three baristas share one sign-in.
+
+103
+00:04:12,471 --> 00:04:15,920
+When somebody orders in the app, the
+server saves the three-digit code,
+
+104
+00:04:15,920 --> 00:04:17,291
+and it's encrypted.
+
+105
+00:04:17,291 --> 00:04:20,051
+And there are logs, but
+nobody ever looks at them.
+
+106
+00:04:20,191 --> 00:04:22,291
+Which requirement does each one break?
+
+107
+00:04:22,531 --> 00:04:24,816
+Stop the video, and see
+if you can place them.
+
+108
+00:04:32,446 --> 00:04:33,026
+Ready?
+
+109
+00:04:33,026 --> 00:04:35,146
+The password is requirement 2.
+
+110
+00:04:35,266 --> 00:04:37,326
+It's a setting that nobody changed.
+
+111
+00:04:37,326 --> 00:04:39,146
+The sign-in is requirement 8.
+
+112
+00:04:39,146 --> 00:04:42,366
+If something goes wrong, you can't
+tell which of the three did it.
+
+113
+00:04:42,486 --> 00:04:46,026
+The codes are requirement 3, and
+this is the one that catches people.
+
+114
+00:04:46,026 --> 00:04:49,406
+It's stored data, and it's
+encrypted, so it sounds fine.
+
+115
+00:04:49,406 --> 00:04:51,206
+But you can't keep those at all.
+
+116
+00:04:51,206 --> 00:04:53,066
+And the logs are number 10.
+
+117
+00:04:53,929 --> 00:04:55,729
+Why does Koala get a visit?
+
+118
+00:04:55,729 --> 00:04:57,069
+Because it's big.
+
+119
+00:04:57,069 --> 00:04:58,909
+It's got 900 shops.
+
+120
+00:04:59,009 --> 00:05:02,376
+In general, the largest merchants
+need an outside assessor,
+
+121
+00:05:02,376 --> 00:05:04,509
+called a Qualified Security Assessor,
+
+122
+00:05:04,509 --> 00:05:07,149
+who writes a Report on
+Compliance every year.
+
+123
+00:05:07,149 --> 00:05:09,809
+There's a bakery next door
+that takes cards, too.
+
+124
+00:05:09,809 --> 00:05:13,589
+It'll probably check itself, and fill
+in a Self-Assessment Questionnaire.
+
+125
+00:05:13,589 --> 00:05:15,229
+The rules are the same for both.
+
+126
+00:05:15,349 --> 00:05:17,129
+It's the proof that's different.
+
+127
+00:05:17,129 --> 00:05:20,269
+And PCI DSS doesn't decide who does which.
+
+128
+00:05:20,269 --> 00:05:22,189
+The card brands and the banks do.
+
+129
+00:05:22,429 --> 00:05:25,306
+And if Koala pays another
+company to handle its cards,
+
+130
+00:05:25,306 --> 00:05:26,909
+it's still responsible.
+
+131
+00:05:27,049 --> 00:05:30,477
+It needs a written agreement, and
+at least once every 12 months,
+
+132
+00:05:30,477 --> 00:05:33,409
+it has to check that the
+company still complies.
+
+133
+00:05:34,335 --> 00:05:35,475
+So here's what to keep.
+
+134
+00:05:35,475 --> 00:05:37,375
+It's a contract, and not a law.
+
+135
+00:05:37,535 --> 00:05:40,377
+You can never keep what's in
+the chip or on the stripe,
+
+136
+00:05:40,377 --> 00:05:42,015
+or the code, or the PIN.
+
+137
+00:05:42,015 --> 00:05:44,365
+What's in scope is the
+systems with card data,
+
+138
+00:05:44,365 --> 00:05:46,015
+and whatever's connected to them.
+
+139
+00:05:46,015 --> 00:05:48,378
+Requirement 3 is for a
+number that's stored,
+
+140
+00:05:48,378 --> 00:05:51,115
+and requirement 4 is
+for one that's moving.
+
+141
+00:05:51,115 --> 00:05:54,675
+And whether you need an assessor is
+up to the card brands and your bank.
+
+142
+00:05:55,534 --> 00:05:56,874
+Here's one from the chapter.
+
+143
+00:05:56,874 --> 00:05:59,974
+Kodiak Outfitters does one thing
+right with its card numbers,
+
+144
+00:05:59,974 --> 00:06:01,454
+and one thing wrong.
+
+145
+00:06:01,454 --> 00:06:04,834
+Find the thing that's wrong, and ask
+where the number is when it happens.
+
+146
+00:06:04,834 --> 00:06:06,754
+Stop the video here, and work it out.
+
+147
+00:06:15,562 --> 00:06:19,422
+In the database, the numbers are
+encrypted, and the keys are looked after.
+
+148
+00:06:19,422 --> 00:06:20,617
+So requirement 3 is fine,
+
+149
+00:06:20,617 --> 00:06:23,822
+even though it's the one with
+encryption written all over it.
+
+150
+00:06:23,822 --> 00:06:26,772
+But the checkout page sends
+each number over the internet,
+
+151
+00:06:26,772 --> 00:06:29,022
+and anybody on the way could read it.
+
+152
+00:06:29,122 --> 00:06:32,082
+That's a number that's moving,
+so it's requirement 4.
+
+153
+00:06:32,202 --> 00:06:34,422
+Requirement 1 is the firewall.
+
+154
+00:06:34,422 --> 00:06:38,482
+It decides what gets through, but it
+doesn't make the number unreadable.
+
+155
+00:06:38,482 --> 00:06:42,222
+And requirement 6 sounds right,
+because the page is software.
+
+156
+00:06:42,222 --> 00:06:45,422
+But it's about writing safe
+code and keeping it up to date.
+
+157
+00:06:46,314 --> 00:06:47,829
+So the next time you tap a card,
+
+158
+00:06:47,829 --> 00:06:50,294
+look for the tablet
+that's playing the music.
+
+159
+00:06:50,414 --> 00:06:52,741
+The full chapter is free on cpabear.com,
+
+160
+00:06:52,741 --> 00:06:55,694
+along with practice
+questions on all of this.
+
+161
+00:06:55,794 --> 00:06:58,814
+In the next video, there's
+no law and no contract.
+
+162
+00:06:58,814 --> 00:07:02,522
+A board of directors asks its chief
+information security officer one
+
+163
+00:07:02,522 --> 00:07:04,534
+short question, are we secure?
+
+164
+00:07:04,814 --> 00:07:07,374
+Yes would be the wrong
+answer, and so would no.
+
+165
+00:07:07,374 --> 00:07:08,254
+See you there.
