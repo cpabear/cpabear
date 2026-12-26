@@ -328,27 +328,25 @@ function SignInForm({ mode }: { mode: Exclude<AuthMode, "reset-password"> }): Re
     <div className={styles.stack}>
       {showProviders ? (
         <div className={styles.providers}>
-          {status.providers.map((provider) => (
-            <button
-              key={provider}
-              type="button"
-              className={styles.outlineButton}
-              disabled={busy !== null}
-              onClick={() => void startSocial(provider)}
-            >
-              {busy === provider ? (
-                <>
-                  <Spinner />
-                  Redirecting...
-                </>
-              ) : (
-                <>
-                  <ProviderLogo provider={provider} />
-                  {verb} with {PROVIDER_NAMES[provider]}
-                </>
-              )}
-            </button>
-          ))}
+          {/* The parts have room for a name alone, so the label says the rest.
+              While one waits, a spinner takes its logo's place. */}
+          {status.providers.map((provider) => {
+            const name = PROVIDER_NAMES[provider];
+            const action = `${verb} with ${name}`;
+            return (
+              <button
+                key={provider}
+                type="button"
+                className={styles.provider}
+                disabled={busy !== null}
+                aria-label={busy === provider ? `Redirecting to ${name}...` : action}
+                onClick={() => void startSocial(provider)}
+              >
+                {busy === provider ? <Spinner /> : <ProviderLogo provider={provider} />}
+                <span>{status.providers.length === 1 ? action : name}</span>
+              </button>
+            );
+          })}
         </div>
       ) : null}
 
