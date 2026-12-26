@@ -394,6 +394,7 @@ export default function ExamShell(props: ExamShellProps) {
               isAttempted={isAttempted}
               hasReminder={hasReminder}
               onGoTo={goTo}
+              bookLook={bookLook}
             />
             <section
               ref={card}

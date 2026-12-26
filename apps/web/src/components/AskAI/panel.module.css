@@ -46,16 +46,13 @@
   color-scheme: dark;
 }
 
-/* In the exam view's own look, the panel is a card like the question's, under
-   the bar, which spans the window (custom.css leaves it the room). */
+/* In the exam view's own look, the panel starts under the bar, which spans the
+   window, and fills the rest of its side. Both are white, so the bar casts a
+   faint shadow on the panel's top edge, which sets the two apart. The negative
+   spread keeps it off the other edges. */
 html:not([data-exam-look="exam"]) .aside[data-exam] {
-  top: calc(var(--exam-bar) + 12px);
-  right: 12px;
-  bottom: 12px;
-  border-radius: 8px;
-  box-shadow:
-    0 0 0 1px rgb(17 24 39 / 5%),
-    0 1px 3px rgb(17 24 39 / 9%);
+  top: var(--exam-bar);
+  box-shadow: inset 0 5px 6px -5px rgb(17 24 39 / 0.14);
 }
 
 /* The handle along the panel's inner edge that drags it wider or narrower

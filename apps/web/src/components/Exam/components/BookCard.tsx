@@ -1,7 +1,8 @@
 import useBaseUrl from "@docusaurus/useBaseUrl";
-import { Bookmark, ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, X } from "lucide-react";
 
 import { ASK_AI_NAME, toggleAskAI, useAskAI } from "@site/src/components/AskAI/store";
+import { RibbonIcon } from "../icons";
 
 // The top and the foot of the question's card in the book's look. The CPA
 // exam's has arrows on both sides of a large number in their place
@@ -21,33 +22,35 @@ export function CardHead(props: {
       </h2>
       <button
         type="button"
-        className={`exam-mark${props.reminder ? " exam-mark--set" : ""}`}
+        className={`cpab-tap exam-mark${props.reminder ? " exam-mark--set" : ""}`}
         aria-label="Reminder"
         title={props.reminder ? "Remove the reminder" : "Remind me to come back"}
         aria-pressed={props.reminder}
         onClick={props.onToggleReminder}
       >
-        <Bookmark aria-hidden />
+        <RibbonIcon />
       </button>
       <AskButton />
     </div>
   );
 }
 
+/** Opens the Ask AI panel, and says that it closes it while it is open. */
 function AskButton() {
   const { open } = useAskAI();
+  const hat = useBaseUrl("/img/ask-ai/hat.webp");
   return (
     <button
       type="button"
       className="exam-ask"
-      aria-pressed={open}
+      aria-expanded={open}
       aria-controls="ask-ai-panel"
       data-ask-ai-toggle="exam"
       data-ask-ai-control=""
       onClick={toggleAskAI}
     >
-      <img src={useBaseUrl("/img/ask-ai/hat.webp")} alt="" width={64} height={60} />
-      {ASK_AI_NAME}
+      {open ? <X aria-hidden /> : <img src={hat} alt="" width={64} height={60} />}
+      {open ? `Close ${ASK_AI_NAME}` : ASK_AI_NAME}
     </button>
   );
 }

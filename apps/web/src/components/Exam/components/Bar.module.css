@@ -10,7 +10,6 @@
   box-sizing: border-box;
   height: var(--exam-bar);
   padding: 0 16px 0 10px;
-  border-bottom: 1px solid #e3e6e8;
   background: #ffffff;
   color: #1f2937;
   font-family: var(--ifm-font-family-base);
@@ -139,15 +138,10 @@
 @media (max-width: 700px) and (min-height: 545px) {
   .bar {
     grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-rows: calc(var(--exam-bar) - 1px) auto;
+    grid-template-rows: var(--exam-bar) auto;
     height: auto;
     padding: 0 10px 0 6px;
-    border-bottom: 0;
-    background: linear-gradient(
-      #ffffff calc(var(--exam-bar) - 1px),
-      #e3e6e8 calc(var(--exam-bar) - 1px) var(--exam-bar),
-      #f1f3f4 var(--exam-bar)
-    );
+    background: linear-gradient(#ffffff var(--exam-bar), #f1f3f4 var(--exam-bar));
   }
 
   .tools {

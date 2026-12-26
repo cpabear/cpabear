@@ -105,6 +105,32 @@ export function BookmarkIcon(props: IconProps) {
   );
 }
 
+/** The book look's reminder: a slim ribbon with a deep notch, drawn as an outline that can be filled. */
+export function RibbonIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 10 14" width="10" height="14" fill="none" {...base} {...props}>
+      <path
+        d="M2.6.9h4.8a1.2 1.2 0 0 1 1.2 1.2v10.7L5 10l-3.6 2.8V2.1A1.2 1.2 0 0 1 2.6.9z"
+        stroke="currentColor"
+        strokeWidth="1.3"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+/** The same ribbon, solid and small, for the corner of a question's number. */
+export function SmallRibbonIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 6 9" width="7" height="10" {...base} {...props}>
+      <path
+        d="M0 1.1A1.1 1.1 0 0 1 1.1 0h3.8A1.1 1.1 0 0 1 6 1.1V9L3 6.7 0 9z"
+        fill="currentColor"
+      />
+    </svg>
+  );
+}
+
 /** The small reminder flag beside a question number: 6 by 12, cut to a notch at the foot. */
 export function FlagIcon(props: IconProps) {
   return (

@@ -1,4 +1,4 @@
-import { FlagIcon } from "../icons";
+import { FlagIcon, SmallRibbonIcon } from "../icons";
 import type { ExamItem } from "../types";
 import { Modal } from "./Modal";
 
@@ -65,10 +65,15 @@ export function Overview(props: OverviewProps) {
                 >
                   <span className="exam-overview__number">
                     <span className="exam-sr-only">Question </span>
-                    <span className="exam-overview__digits">{i + 1}</span>
-                    <FlagIcon
-                      className={`exam-overview__flag${reminder ? " exam-overview__flag--set" : ""}`}
-                    />
+                    <span className="exam-overview__digits">
+                      {i + 1}
+                      {bookLook && reminder && <SmallRibbonIcon className="exam-number-mark" />}
+                    </span>
+                    {!bookLook && (
+                      <FlagIcon
+                        className={`exam-overview__flag${reminder ? " exam-overview__flag--set" : ""}`}
+                      />
+                    )}
                     <span className="exam-sr-only">
                       {attempted ? ", answered" : ", not answered"}
                       {reminder ? ", reminder set. " : ". "}

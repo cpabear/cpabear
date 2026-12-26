@@ -18,6 +18,12 @@
   --book-fill: #f5f7f8;
   --book-shadow: 0 0 0 1px rgb(17 24 39 / 0.05), 0 1px 3px rgb(17 24 39 / 0.09);
 
+  /* A reminder: the bookmark on the card, the small one on the corner of its
+     question's number, which is on the gray, and the fill of that number. */
+  --book-mark: #009af1;
+  --book-mark-small: #0092e4;
+  --book-mark-fill: #d3ebff;
+
   /* The exam's colors, as this look has them: its teal is the ink, and its
      orange, on what is hovered or open, the book's link color. */
   --exam-teal: var(--book-ink);
@@ -96,6 +102,10 @@
   text-align: center;
 }
 
+.exam.exam--book :is(.exam-pager__link, .exam-overview__digits) {
+  position: relative;
+}
+
 .exam.exam--book .exam-pager .exam-pager__link--attempted {
   color: #666d7a;
   font-weight: 400;
@@ -109,9 +119,10 @@
   }
 }
 
-/* A number with a reminder is marked as with a highlighter, in place of the flag. */
+/* A number with a reminder takes a pale tint of the bookmark and, over its
+   corner, a small one, in place of the flag. */
 .exam.exam--book .exam-pager .exam-pager__link--flagged {
-  background: var(--cpab-highlight);
+  background: var(--book-mark-fill);
   color: #1c1e21;
 }
 
@@ -121,12 +132,26 @@
   font-weight: 500;
 }
 
-.exam.exam--book .exam-pager .exam-pager__link--current.exam-pager__link--flagged {
-  color: var(--cpab-highlight);
+/* The small ribbon, here and in the Overview. A line in the color of the page
+   behind sets it off from the number's square. */
+.exam--book .exam-number-mark {
+  position: absolute;
+  top: -2px;
+  right: -3px;
+  overflow: visible;
+  color: var(--book-mark-small);
+  pointer-events: none;
 }
 
-.exam.exam--book .exam-pager__flag {
-  display: none;
+.exam--book .exam-number-mark path {
+  stroke: var(--exam-page);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+
+.exam--book .exam-overview .exam-number-mark path {
+  stroke: #fff;
 }
 
 /* ---- The question card ------------------------------------------------ */
@@ -159,35 +184,43 @@
   font-weight: 400;
 }
 
+/* The reminder, a small ribbon close to the number: an outline, or solid once
+   set. Under the mouse it slides down a little, as if pulled, with no fill
+   behind it, and the outline darkens. */
 .exam.exam--book .exam-mark {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
+  width: 24px;
   height: 30px;
-  border-radius: 50%;
+  margin-left: -7px;
+  border-radius: 6px;
   color: var(--book-quiet);
+  transition: color 120ms;
 }
 
 .exam--book .exam-mark svg {
-  width: 18px;
-  height: 18px;
-  stroke-width: 1.75;
+  transition: transform 150ms ease-out;
 }
 
 @media (hover: hover) {
-  .exam.exam--book .exam-mark:hover {
-    background: var(--book-fill);
+  .exam.exam--book .exam-mark:not(.exam-mark--set):hover {
     color: var(--book-ink);
   }
 }
 
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .exam--book .exam-mark:hover svg {
+    transform: translateY(1.5px);
+  }
+}
+
 .exam.exam--book .exam-mark--set {
-  color: #1c1e21;
+  color: var(--book-mark);
 }
 
 .exam--book .exam-mark--set svg {
-  fill: var(--cpab-highlight);
+  fill: currentColor;
 }
 
 .exam.exam--book .exam-ask {
@@ -198,20 +231,26 @@
   margin: 0 -10px 0 auto;
   padding: 0 10px;
   border-radius: 6px;
-  color: var(--exam-book-link);
+  color: #374151;
   font-size: 14px;
   font-weight: 500;
   white-space: nowrap;
 }
 
-.exam--book .exam-ask img {
-  width: 19px;
+.exam--book .exam-ask :is(img, svg) {
+  width: 15px;
   height: auto;
+}
+
+/* The x has room of its own around it. */
+.exam--book .exam-ask svg {
+  margin-right: -2px;
 }
 
 @media (hover: hover) {
   .exam.exam--book .exam-ask:hover {
     background: var(--book-fill);
+    color: #111827;
   }
 }
 
@@ -583,7 +622,7 @@
   padding: 0;
 }
 
-/* As in the numbers over the question: quieter once answered, lit by a
+/* As in the numbers over the question: quieter once answered, tinted by a
    reminder, and dark for the one on the screen. */
 .exam.exam--book .exam-overview__row--attempted :is(.exam-overview__digits, .exam-overview__text) {
   color: #666d7a;
@@ -591,21 +630,13 @@
 }
 
 .exam.exam--book .exam-overview__row--flagged .exam-overview__digits {
-  background: var(--cpab-highlight);
+  background: var(--book-mark-fill);
   color: #1c1e21;
 }
 
 .exam.exam--book .exam-overview__row--current .exam-overview__digits {
   background: var(--book-ink);
   color: #fff;
-}
-
-.exam.exam--book .exam-overview__row--current.exam-overview__row--flagged .exam-overview__digits {
-  color: var(--cpab-highlight);
-}
-
-.exam.exam--book .exam-overview__flag {
-  display: none;
 }
 
 @media (hover: hover) {
@@ -1096,11 +1127,6 @@
     position: absolute;
     inset: -6px -2px;
     content: "";
-  }
-
-  .exam.exam--book .exam-mark {
-    width: 40px;
-    height: 40px;
   }
 
   .exam.exam--book :is(.exam-ask, .exam-step) {

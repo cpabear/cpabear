@@ -171,8 +171,10 @@ The book's look, the default, takes the palette's light values and a few grays o
 | Ink | `#1f2937` | The current question number, Try again and Accept, and the bar's text and icons |
 | Quiet gray | `#6b7280` | "of 40" and the letters and numbers around a response table |
 | Page | `#f1f3f4` | Behind the question card |
-| Hairline | `#e3e6e8` | Under the bar, and over the card and its foot on phones |
-| Lemon | `#fef925` | The number and bookmark of a question with a reminder (the palette's highlight) |
+| Hairline | `#e3e6e8` | Over the card and its foot on phones |
+| Azure | `#009af1` | The bookmark of a question with a reminder: the azure of a note's bar, a step deeper so that it has 3:1 on the card |
+| Small azure | `#0092e4` | The small bookmark on the number of a question with a reminder: a step deeper again, for 3:1 on the page's gray |
+| Pale azure | `#d3ebff` | The square of that number, unless it is the current one, whose square stays ink |
 
 The CPA exam's look copies that exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`. The calculator's keys keep them in both looks, and so does the spreadsheet, whose others are written out in `spreadsheet/ui/spreadsheet.css`.
 
@@ -226,7 +228,7 @@ A few rules of use go with the numbers:
 - `apps/mobile/src/theme.ts`: the colors and typefaces of the mobile app, where CSS variables do not reach. Its right and wrong rows are the fills mixed as on the site, worked out ahead of time. The app's splash screen and Android icon repeat the page colors in `apps/mobile/app.json`.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
-The other way around, `custom.css` repeats the page and hairline colors of the exam view's two looks, and the teal and orange of the CPA exam's, in the bands it paints before that screen has loaded, and the practice pages' small pictures of the exam view (`src/components/Practice/thumbnails.tsx`) repeat several.
+The other way around, `custom.css` repeats the page colors of the exam view's two looks, and the teal and orange of the CPA exam's, in the bands it paints before that screen has loaded, and the practice pages' small pictures of the exam view (`src/components/Practice/thumbnails.tsx`) repeat several.
 
 ## Logo and wordmark
 

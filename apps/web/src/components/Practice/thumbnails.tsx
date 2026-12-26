@@ -21,7 +21,6 @@ export function TestThumbnail(): React.JSX.Element {
       <rect width={240} height={150} fill="#f1f3f4" />
       {/* The bar: the title, the tools, and the switch between the views */}
       <rect width={240} height={17} fill="#ffffff" />
-      <rect y={17} width={240} height={0.8} fill="#e3e6e8" />
       <g fill="#1f2937">
         <Line x={10} y={7} width={36} />
         {[84, 103, 122, 141].map((x) => (
@@ -51,8 +50,8 @@ export function TestThumbnail(): React.JSX.Element {
       <g fill="#1f2937">
         <Line x={22} y={46} width={38} />
       </g>
-      <Line x={194} y={46} width={24} className={styles.accent} />
       <g fill="#5d6572">
+        <Line x={194} y={46} width={24} />
         <Line x={34} y={60} width={150} />
         <Line x={34} y={67} width={118} />
       </g>
