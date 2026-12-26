@@ -147,6 +147,7 @@ tr.label td { font-weight: 500; } tr.quiet td { color: var(--quiet); }
 .doc .lit { --low: 0.275em; } .query .lit { --low: 0.24em; }
 td .sub { display: block; }
 .cap { margin-bottom: 0.5em; font-weight: 500; }
+.cap:has(+ .list), .cap:has(+ .rows) { margin-bottom: -0.2em; } .cap:has(+ .tb0) { margin-bottom: -0.6em; } /* a heading sits close to its own list or table, whose first row has space of its own */
 .cap .sub { display: inline; margin-left: 0.5em; }
 .jr tr.cr td:first-child { padding-left: 1.6em; } .jr th { width: 4.8em; } .jr th:first-child { width: auto; }
 .jr thead th { font-weight: 400; color: var(--quiet); } .jr thead th:first-child { font-weight: 600; color: var(--text); }
