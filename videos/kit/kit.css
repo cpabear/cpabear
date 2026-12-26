@@ -196,7 +196,7 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .tl .span > span { flex: none; }
 
 /* Decisions: text and lines, with no boxes */
-.flow { display: flex; flex-direction: column; }
+.flow { display: flex; flex-direction: column; padding-top: 0.6em; } /* room under the heading for the first "Yes", which stands above its arrow */
 .gate { position: relative; display: grid; grid-template-columns: 1fr var(--wire, 200px) 0.8fr; align-items: center; gap: 0.8em; }
 .gate .qbox b, .gate .out b, .gend b { display: block; } .gate .sub, .gend .sub { display: block; }
 .gate .qbox, .gate .out, .gend { line-height: 1.3; }

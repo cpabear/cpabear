@@ -1,6 +1,8 @@
 # Where the series stands
 
-As of December 25, 2026. All 561 scripts are written and checked, and what is left is the voice.
+As of December 26, 2026. All 561 scripts are written and checked, and what is left is the voice.
+
+In the current design, 503 videos are rendered: 138 with the voice and 365 silent, with captions. The other 58 (the FAR videos under "Voice again", and AUD 5.2 and 7.2) are not, since the recordings they have say the old words.
 
 | Section | Scripts | Voiced | Never voiced | Voice again | Credits, about |
 |---|---:|---:|---:|---:|---:|
