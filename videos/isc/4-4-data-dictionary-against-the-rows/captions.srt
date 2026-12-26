@@ -1,0 +1,635 @@
+1
+00:00:00,608 --> 00:00:05,163
+Here's an order for cardboard
+boxes, from Polar Inc.,
+
+2
+00:00:05,163 --> 00:00:07,588
+and it comes to $14,800.
+
+3
+00:00:08,008 --> 00:00:11,212
+At Polar, the purchasing
+manager has to approve
+
+4
+00:00:11,212 --> 00:00:13,748
+anything that's $15,000 or more.
+
+5
+00:00:14,068 --> 00:00:16,548
+Under that, the buyer
+can approve it alone.
+
+6
+00:00:16,808 --> 00:00:18,828
+So this one went straight through.
+
+7
+00:00:19,128 --> 00:00:20,948
+Now look at how it adds up.
+
+8
+00:00:21,068 --> 00:00:26,128
+There's a line for 4,000
+boxes, and that's $16,000.
+
+9
+00:00:26,308 --> 00:00:29,048
+And then there's a line for negative 300.
+
+10
+00:00:30,307 --> 00:00:33,087
+How do you order negative 300 boxes?
+
+11
+00:00:33,087 --> 00:00:33,847
+You don't.
+
+12
+00:00:33,847 --> 00:00:36,427
+But somebody typed it,
+and the database took it.
+
+13
+00:00:36,427 --> 00:00:39,749
+In this video, you'll find out where
+the rule against that was written
+
+14
+00:00:39,749 --> 00:00:41,647
+down, and what else got past it.
+
+15
+00:00:42,525 --> 00:00:44,325
+Polar has a data dictionary.
+
+16
+00:00:44,325 --> 00:00:47,519
+It says what each field means,
+what kind of value goes in it,
+
+17
+00:00:47,519 --> 00:00:49,085
+and what the rules are.
+
+18
+00:00:49,085 --> 00:00:51,925
+A quantity is a whole number,
+and it's more than zero.
+
+19
+00:00:52,185 --> 00:00:56,145
+Every vendor has a tax ID, and no
+two vendors have the same one.
+
+20
+00:00:56,145 --> 00:00:58,425
+And so on, for every field there is.
+
+21
+00:00:58,545 --> 00:01:02,025
+It's data about your data,
+and that's called metadata.
+
+22
+00:01:02,145 --> 00:01:03,345
+So can you trust it?
+
+23
+00:01:03,345 --> 00:01:05,125
+That depends on where it comes from.
+
+24
+00:01:05,125 --> 00:01:08,885
+If it's built into the database,
+it changes when the database does.
+
+25
+00:01:08,885 --> 00:01:10,445
+That's an active dictionary.
+
+26
+00:01:10,565 --> 00:01:13,735
+If it's a document that somebody
+types, it's called passive,
+
+27
+00:01:13,735 --> 00:01:17,045
+and it's only as good as the
+last person who updated it.
+
+28
+00:01:18,013 --> 00:01:19,133
+So how do you use it?
+
+29
+00:01:19,133 --> 00:01:21,033
+You've got three things to compare.
+
+30
+00:01:21,033 --> 00:01:23,313
+The dictionary says what
+the data should be.
+
+31
+00:01:23,313 --> 00:01:25,478
+The schema is the design of the database,
+
+32
+00:01:25,478 --> 00:01:28,333
+so it shows you what the
+database really checks.
+
+33
+00:01:28,333 --> 00:01:30,213
+And the rows are what's in there.
+
+34
+00:01:30,353 --> 00:01:33,018
+If a rule's in the dictionary
+and it isn't in the schema,
+
+35
+00:01:33,018 --> 00:01:34,673
+then nobody's checking it.
+
+36
+00:01:34,673 --> 00:01:38,133
+If a row breaks a rule in the
+dictionary, it's already gone wrong.
+
+37
+00:01:38,133 --> 00:01:40,656
+And if a row breaks a rule
+that is in the schema,
+
+38
+00:01:40,656 --> 00:01:44,033
+then the rule wasn't on yet,
+or somebody had turned it off.
+
+39
+00:01:44,948 --> 00:01:46,288
+Start with the boxes.
+
+40
+00:01:46,288 --> 00:01:48,708
+The dictionary says more than zero.
+
+41
+00:01:48,708 --> 00:01:51,148
+So negative 300 breaks the rule.
+
+42
+00:01:51,248 --> 00:01:54,948
+But the schema doesn't have that
+rule, so the database never checked.
+
+43
+00:01:55,148 --> 00:01:57,868
+Maybe it was a return,
+typed in the wrong place.
+
+44
+00:01:58,068 --> 00:02:01,408
+Maybe somebody wanted
+to stay under $15,000.
+
+45
+00:02:01,408 --> 00:02:02,448
+You don't know yet.
+
+46
+00:02:02,448 --> 00:02:06,708
+But a $16,000 order went out,
+and the manager never saw it.
+
+47
+00:02:06,948 --> 00:02:10,508
+A bad value in a field is a
+problem with domain integrity.
+
+48
+00:02:10,748 --> 00:02:12,328
+Next, the order number.
+
+49
+00:02:12,508 --> 00:02:15,068
+The dictionary says it's the primary key.
+
+50
+00:02:15,168 --> 00:02:18,868
+But 7003 is here twice, for two vendors.
+
+51
+00:02:18,868 --> 00:02:23,728
+So when a bill comes in for 7003, you
+could match it to the wrong order.
+
+52
+00:02:23,728 --> 00:02:25,448
+That's entity integrity.
+
+53
+00:02:25,668 --> 00:02:26,668
+Now the vendor.
+
+54
+00:02:26,668 --> 00:02:28,368
+It has to be an approved one.
+
+55
+00:02:28,368 --> 00:02:34,208
+But order 7004 went to vendor
+260, and there's no vendor 260.
+
+56
+00:02:34,348 --> 00:02:36,788
+This time, the schema did have the rule.
+
+57
+00:02:36,788 --> 00:02:39,111
+Somebody turned it off
+to move the data over,
+
+58
+00:02:39,111 --> 00:02:41,168
+and it never got turned back on.
+
+59
+00:02:41,168 --> 00:02:44,288
+And the order's for $12,000 of consulting.
+
+60
+00:02:44,288 --> 00:02:48,116
+A vendor that nobody approved is just
+what a made-up vendor looks like,
+
+61
+00:02:48,116 --> 00:02:51,308
+so nobody should pay this
+until you know who it is.
+
+62
+00:02:51,308 --> 00:02:53,168
+That's referential integrity.
+
+63
+00:02:53,969 --> 00:02:56,029
+Those last two do something else.
+
+64
+00:02:56,029 --> 00:02:59,889
+Add up every line on every
+order, and you get $34,000.
+
+65
+00:02:59,989 --> 00:03:04,929
+But if you ask for a report
+by vendor, it says $22,400.
+
+66
+00:03:04,929 --> 00:03:10,729
+That's $11,600 less, and there's
+nothing on the list for $11,600.
+
+67
+00:03:10,729 --> 00:03:11,729
+Where did it go?
+
+68
+00:03:11,869 --> 00:03:13,619
+The report leaves out the $12,000,
+
+69
+00:03:13,619 --> 00:03:16,469
+because it doesn't have a
+vendor to put it under.
+
+70
+00:03:16,569 --> 00:03:22,449
+And it counts $400 of labels twice,
+because order 7003 has two vendors.
+
+71
+00:03:22,449 --> 00:03:26,569
+So when a report doesn't agree with
+the lines, don't look for one mistake.
+
+72
+00:03:27,406 --> 00:03:28,535
+There are three more.
+
+73
+00:03:28,535 --> 00:03:31,595
+Each order has the buyer's
+number, and that's all it needs.
+
+74
+00:03:31,595 --> 00:03:33,555
+But it has the name, too.
+
+75
+00:03:33,555 --> 00:03:37,115
+So buyer 31 is Dana Cole
+on two orders, and D.
+
+76
+00:03:37,115 --> 00:03:38,475
+Cole on the third.
+
+77
+00:03:38,475 --> 00:03:39,815
+And which one's the third?
+
+78
+00:03:39,815 --> 00:03:41,695
+It's the $12,000 one.
+
+79
+00:03:41,855 --> 00:03:45,435
+So if you looked up everything that
+Dana Cole bought, you'd miss it.
+
+80
+00:03:45,535 --> 00:03:48,335
+The name goes with the buyer,
+and not with the order.
+
+81
+00:03:48,335 --> 00:03:49,935
+That's third normal form.
+
+82
+00:03:50,175 --> 00:03:51,395
+Now the tax ID.
+
+83
+00:03:51,395 --> 00:03:53,435
+There should be one vendor for each.
+
+84
+00:03:53,435 --> 00:03:56,715
+But these two have the same one,
+and different bank accounts.
+
+85
+00:03:56,715 --> 00:03:59,955
+So the same bill could get
+paid twice, once to each.
+
+86
+00:04:00,055 --> 00:04:02,215
+And look who got the order for the boxes.
+
+87
+00:04:02,355 --> 00:04:03,715
+And here's the last one.
+
+88
+00:04:03,715 --> 00:04:06,715
+The vendor table has two
+columns for bank accounts.
+
+89
+00:04:06,715 --> 00:04:08,455
+So what do you do with a third one?
+
+90
+00:04:08,555 --> 00:04:11,608
+And if you're checking whether a
+vendor shares an account with an
+
+91
+00:04:11,608 --> 00:04:15,155
+employee, it's easy to check the
+first column and forget the second.
+
+92
+00:04:15,155 --> 00:04:17,095
+That breaks first normal form.
+
+93
+00:04:17,930 --> 00:04:18,910
+That's six.
+
+94
+00:04:18,910 --> 00:04:20,090
+And you know what's strange?
+
+95
+00:04:20,090 --> 00:04:23,510
+You could've found five of them
+without looking at a single row.
+
+96
+00:04:23,510 --> 00:04:26,910
+You just read the dictionary
+and the schema, side by side.
+
+97
+00:04:27,030 --> 00:04:30,509
+The vendor who wasn't there is
+the only one that takes the rows,
+
+98
+00:04:30,509 --> 00:04:32,890
+because on paper, that rule was fine.
+
+99
+00:04:33,010 --> 00:04:35,010
+So how do you fix one of these?
+
+100
+00:04:35,110 --> 00:04:36,950
+First, you fix the rows.
+
+101
+00:04:36,950 --> 00:04:40,850
+Find out which bank account is real,
+and make those two vendors one.
+
+102
+00:04:40,990 --> 00:04:44,050
+Then you add the rule, so
+it can't happen again.
+
+103
+00:04:44,050 --> 00:04:45,630
+It has to go in that order.
+
+104
+00:04:45,730 --> 00:04:47,692
+If two vendors still share a tax ID,
+
+105
+00:04:47,692 --> 00:04:50,870
+the database won't take a
+rule that says they can't.
+
+106
+00:04:50,870 --> 00:04:53,190
+And you don't fix it by
+changing the dictionary.
+
+107
+00:04:53,190 --> 00:04:54,970
+The rule wasn't what's wrong.
+
+108
+00:04:55,777 --> 00:04:58,657
+So for each thing you
+find, say four things.
+
+109
+00:04:58,657 --> 00:04:59,697
+What's the rule?
+
+110
+00:04:59,697 --> 00:05:01,717
+What could go wrong if nobody follows it?
+
+111
+00:05:01,717 --> 00:05:03,077
+Has it happened already?
+
+112
+00:05:03,077 --> 00:05:04,417
+That's what the rows are for.
+
+113
+00:05:04,417 --> 00:05:05,497
+And how do you fix it?
+
+114
+00:05:05,497 --> 00:05:07,537
+The rows first, and then the rule.
+
+115
+00:05:08,444 --> 00:05:09,624
+Now one from the chapter.
+
+116
+00:05:09,624 --> 00:05:11,084
+This time it's Grizzly.
+
+117
+00:05:11,084 --> 00:05:14,964
+Its dictionary has a rule about
+invoices, and 14 of them break it.
+
+118
+00:05:14,964 --> 00:05:16,764
+You get four ways to fix that.
+
+119
+00:05:16,764 --> 00:05:18,804
+Stop the video here, and work it out.
+
+120
+00:05:27,624 --> 00:05:28,902
+You need two things here.
+
+121
+00:05:28,902 --> 00:05:32,002
+You need to fix the 14, and
+you need to stop the next one.
+
+122
+00:05:32,262 --> 00:05:36,402
+If you add the rule and leave the
+rows, the 14 still don't have a date.
+
+123
+00:05:36,402 --> 00:05:38,702
+And most databases won't
+even take the rule.
+
+124
+00:05:39,042 --> 00:05:40,408
+If you say the date's optional,
+
+125
+00:05:40,408 --> 00:05:42,942
+you've just changed the
+rule to match the mistake.
+
+126
+00:05:43,062 --> 00:05:46,422
+An invoice with no date
+doesn't belong to any month.
+
+127
+00:05:46,602 --> 00:05:50,102
+If the screen asks for it, that helps
+with whatever's typed on the screen.
+
+128
+00:05:50,102 --> 00:05:52,862
+But a file from another
+system goes right around it.
+
+129
+00:05:53,082 --> 00:05:55,542
+Or you find the 14 dates
+in the shipping records,
+
+130
+00:05:55,542 --> 00:05:57,222
+and then you add the rule.
+
+131
+00:05:57,482 --> 00:05:59,482
+That's the only one that does both.
+
+132
+00:05:59,482 --> 00:06:02,662
+So supply the dates, and
+then declare it not null.
+
+133
+00:06:02,902 --> 00:06:06,622
+The other three all leave you with
+14 invoices that have no date.
+
+134
+00:06:07,589 --> 00:06:09,701
+So the dictionary says
+what should be there,
+
+135
+00:06:09,701 --> 00:06:11,429
+and the rows tell you what is.
+
+136
+00:06:11,429 --> 00:06:12,349
+Look at both.
+
+137
+00:06:12,349 --> 00:06:14,602
+The full chapter is free on cpabear.com,
+
+138
+00:06:14,602 --> 00:06:18,409
+along with practice questions
+and a simulation on all of this.
+
+139
+00:06:18,569 --> 00:06:20,987
+In the next video, we'll
+go back to Bear Co.,
+
+140
+00:06:20,987 --> 00:06:24,869
+and ask its database a question in
+the language that databases use.
+
+141
+00:06:24,869 --> 00:06:28,729
+And you'll see why the first line you
+read is nearly the last one to run.
+
+142
+00:06:28,729 --> 00:06:29,629
+See you there.

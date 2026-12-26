@@ -1,0 +1,644 @@
+1
+00:00:00,600 --> 00:00:04,280
+Three people at Bear Co. each
+asked the database a question.
+
+2
+00:00:04,280 --> 00:00:07,846
+An auditor wanted every entry
+to the liability accounts,
+
+3
+00:00:07,846 --> 00:00:10,060
+and got one line, for $3,000.
+
+4
+00:00:10,240 --> 00:00:14,532
+The credit manager wanted every
+customer who isn't approved for $25,000
+
+5
+00:00:14,532 --> 00:00:16,600
+of credit, and got one name.
+
+6
+00:00:16,880 --> 00:00:19,280
+And internal audit asked
+whether any vendor has
+
+7
+00:00:19,280 --> 00:00:21,280
+the same address as an employee.
+
+8
+00:00:21,660 --> 00:00:24,220
+None, it said, which
+sounds like good news.
+
+9
+00:00:24,220 --> 00:00:26,020
+There were no error messages.
+
+10
+00:00:26,020 --> 00:00:28,140
+And all three answers are wrong.
+
+11
+00:00:28,360 --> 00:00:32,360
+In this video, we'll find what each
+query lost, and how you'd catch it.
+
+12
+00:00:33,229 --> 00:00:34,809
+Start with the liabilities.
+
+13
+00:00:34,809 --> 00:00:37,483
+Bear's system stores a
+debit as a positive number,
+
+14
+00:00:37,483 --> 00:00:39,509
+and a credit as a negative one.
+
+15
+00:00:39,609 --> 00:00:42,869
+So here's Bear buying
+$12,000 of goods on credit.
+
+16
+00:00:43,009 --> 00:00:46,669
+The inventory goes above the line,
+and the payable goes below it.
+
+17
+00:00:46,669 --> 00:00:49,109
+Here's a loan, for $45,000.
+
+18
+00:00:49,109 --> 00:00:51,629
+And here's Bear paying a supplier $3,000,
+
+19
+00:00:51,629 --> 00:00:55,089
+so this time the payable
+is the one that's debited.
+
+20
+00:00:55,249 --> 00:00:59,209
+The query asks for the liability
+accounts, the ones that start with a 2.
+
+21
+00:00:59,209 --> 00:01:02,149
+That gives you three lines,
+and so far it's fine.
+
+22
+00:01:02,149 --> 00:01:04,689
+Then it asks for amounts above zero.
+
+23
+00:01:04,689 --> 00:01:06,129
+And look at what goes.
+
+24
+00:01:06,129 --> 00:01:09,529
+Both of the new debts are credits,
+so they're below the line.
+
+25
+00:01:09,529 --> 00:01:11,549
+The only thing left is the payment.
+
+26
+00:01:11,549 --> 00:01:13,488
+The auditor asked for what Bear owes,
+
+27
+00:01:13,488 --> 00:01:16,369
+and got the one entry that
+takes some of it away.
+
+28
+00:01:16,369 --> 00:01:17,429
+The fix is easy.
+
+29
+00:01:17,429 --> 00:01:19,849
+Take that line out, and
+all three come back.
+
+30
+00:01:20,029 --> 00:01:22,177
+Now you have a net credit of $54,000,
+
+31
+00:01:22,177 --> 00:01:25,969
+and that's a number you can
+compare with the general ledger.
+
+32
+00:01:26,761 --> 00:01:30,561
+Before we leave that query, look at
+how it finds the liability accounts.
+
+33
+00:01:30,561 --> 00:01:33,161
+It uses the word LIKE, and a pattern.
+
+34
+00:01:33,161 --> 00:01:36,261
+The percent sign stands for
+any number of characters.
+
+35
+00:01:36,261 --> 00:01:39,901
+So a 2 and then a percent sign
+means that it starts with 2,
+
+36
+00:01:39,901 --> 00:01:42,181
+and after that, anything goes.
+
+37
+00:01:42,181 --> 00:01:45,121
+Turn it around, and it
+means that it ends with 2.
+
+38
+00:01:45,321 --> 00:01:48,761
+That finds the inventory here,
+and no liability at all.
+
+39
+00:01:49,081 --> 00:01:50,641
+An underscore is different.
+
+40
+00:01:50,641 --> 00:01:54,278
+It stands for exactly one
+character, so this one finds 21,
+
+41
+00:01:54,278 --> 00:01:57,021
+and it misses a code with four digits.
+
+42
+00:01:57,021 --> 00:01:59,121
+And even the right pattern
+depends on something
+
+43
+00:01:59,121 --> 00:02:00,921
+that you can't see in the query.
+
+44
+00:02:00,921 --> 00:02:03,613
+Does every liability account
+at Bear start with a 2,
+
+45
+00:02:03,613 --> 00:02:05,241
+and does anything else?
+
+46
+00:02:05,241 --> 00:02:07,541
+For that, you'd look at
+the chart of accounts.
+
+47
+00:02:08,441 --> 00:02:10,141
+Next, the credit manager.
+
+48
+00:02:10,141 --> 00:02:13,441
+The query asks for a limit under $25,000.
+
+49
+00:02:13,601 --> 00:02:16,601
+Kodiak's is $20,000, so it comes back.
+
+50
+00:02:16,941 --> 00:02:20,521
+Panda, Polar, and Grizzly are
+all higher, so they don't.
+
+51
+00:02:20,861 --> 00:02:22,121
+So far, so good.
+
+52
+00:02:22,301 --> 00:02:25,841
+But Bear has five customers,
+and that's only four.
+
+53
+00:02:26,221 --> 00:02:28,441
+The fifth is Sun Bear Sporting.
+
+54
+00:02:28,761 --> 00:02:32,461
+Nobody ever set a limit for it, so
+the database has nothing there.
+
+55
+00:02:32,461 --> 00:02:33,621
+It has a NULL.
+
+56
+00:02:33,961 --> 00:02:36,581
+Is nothing less than $25,000?
+
+57
+00:02:36,761 --> 00:02:39,501
+The database won't say
+yes, and it won't say no.
+
+58
+00:02:39,681 --> 00:02:41,281
+The answer is unknown.
+
+59
+00:02:41,601 --> 00:02:45,021
+And a WHERE line keeps a row
+only when the test is true.
+
+60
+00:02:45,161 --> 00:02:46,333
+So Sun Bear is dropped,
+
+61
+00:02:46,333 --> 00:02:49,861
+and it's the customer that the
+manager most needs to hear about.
+
+62
+00:02:50,281 --> 00:02:51,521
+Here's a worse one.
+
+63
+00:02:51,521 --> 00:02:54,321
+You might think of asking for
+a limit that equals null.
+
+64
+00:02:54,521 --> 00:02:56,961
+That's unknown, too, for every customer.
+
+65
+00:02:56,961 --> 00:03:00,921
+So nothing comes back, and it looks
+as if every customer has a limit.
+
+66
+00:03:01,061 --> 00:03:03,281
+The test that works is IS NULL.
+
+67
+00:03:03,541 --> 00:03:05,401
+Ask for both, and you get both.
+
+68
+00:03:06,338 --> 00:03:07,607
+And then the addresses.
+
+69
+00:03:07,987 --> 00:03:10,286
+Internal audit joined the
+vendors to the employees,
+
+70
+00:03:10,286 --> 00:03:12,367
+wherever the two addresses were equal.
+
+71
+00:03:12,667 --> 00:03:15,147
+Den Builders is at 12 Oak Street.
+
+72
+00:03:15,147 --> 00:03:17,307
+And so is Morgan Lee, who works at Bear.
+
+73
+00:03:17,307 --> 00:03:18,267
+You can see that.
+
+74
+00:03:18,267 --> 00:03:19,567
+Why couldn't the query?
+
+75
+00:03:19,567 --> 00:03:22,207
+Because it compares one
+character at a time.
+
+76
+00:03:22,207 --> 00:03:24,987
+Here's the vendor's address,
+the way somebody typed it,
+
+77
+00:03:24,987 --> 00:03:26,387
+and here's the employee's.
+
+78
+00:03:26,387 --> 00:03:29,367
+The letters are small in one,
+and capitals in the other.
+
+79
+00:03:29,367 --> 00:03:31,527
+And somebody hit the space bar at the end.
+
+80
+00:03:31,527 --> 00:03:34,312
+You'd never see that on a
+screen, but to the database,
+
+81
+00:03:34,312 --> 00:03:35,907
+it's one more character.
+
+82
+00:03:35,907 --> 00:03:37,247
+So these two aren't equal.
+
+83
+00:03:37,407 --> 00:03:41,667
+Now take the extra space off, and make
+everything capitals, on both sides.
+
+84
+00:03:41,667 --> 00:03:42,987
+And they match.
+
+85
+00:03:42,987 --> 00:03:47,007
+In the query, TRIM takes off the
+space, and UPPER makes the capitals.
+
+86
+00:03:47,007 --> 00:03:49,687
+Run it again, and two pairs turn up.
+
+87
+00:03:49,687 --> 00:03:50,927
+What does that tell you?
+
+88
+00:03:50,927 --> 00:03:52,807
+Not that anybody did anything wrong.
+
+89
+00:03:52,807 --> 00:03:56,331
+But an employee could be sending bills
+from a company that doesn't really
+
+90
+00:03:56,331 --> 00:03:58,227
+exist, so you'd look into both.
+
+91
+00:03:58,227 --> 00:04:01,567
+And if somebody had typed out the
+word street, you'd still miss it.
+
+92
+00:04:02,457 --> 00:04:03,997
+So how would you have caught these?
+
+93
+00:04:03,997 --> 00:04:07,677
+Not by reading the results, because
+every row that came back was true.
+
+94
+00:04:07,677 --> 00:04:10,357
+For the liabilities, you'd
+go to the general ledger.
+
+95
+00:04:10,357 --> 00:04:13,997
+It says $54,000, and you have $3,000.
+
+96
+00:04:13,997 --> 00:04:17,457
+For the credit limits, turn the
+question around, and count.
+
+97
+00:04:17,677 --> 00:04:20,417
+One customer is under $25,000.
+
+98
+00:04:20,417 --> 00:04:22,337
+Three are at that or over.
+
+99
+00:04:22,337 --> 00:04:25,337
+That's four, and Bear has five customers.
+
+100
+00:04:25,337 --> 00:04:27,937
+For the addresses, there's
+no total to compare.
+
+101
+00:04:27,937 --> 00:04:31,077
+But a result of none should make
+you look at the data itself,
+
+102
+00:04:31,077 --> 00:04:34,657
+and you'd see that people type
+addresses in all sorts of ways.
+
+103
+00:04:34,657 --> 00:04:38,997
+On the exam, you'll see two words
+for this: relevant, and complete.
+
+104
+00:04:38,997 --> 00:04:40,697
+Start with what you asked for.
+
+105
+00:04:40,697 --> 00:04:42,977
+The data is complete if you got all of it.
+
+106
+00:04:42,977 --> 00:04:47,017
+Ours never was, because every one of
+those queries left something out.
+
+107
+00:04:47,017 --> 00:04:49,777
+And the data is relevant
+if you got nothing else.
+
+108
+00:04:49,877 --> 00:04:53,917
+Ask for December's unpaid invoices,
+forget the line with the dates,
+
+109
+00:04:53,917 --> 00:04:55,777
+and November's come back with them.
+
+110
+00:04:55,777 --> 00:04:58,537
+Nothing's missing, but some
+of it doesn't belong there.
+
+111
+00:04:58,537 --> 00:05:01,457
+You want both: all of it, and only it.
+
+112
+00:05:02,438 --> 00:05:06,038
+So when somebody shows you a
+query, don't ask whether it runs.
+
+113
+00:05:06,158 --> 00:05:07,958
+Go through these, in order.
+
+114
+00:05:07,958 --> 00:05:10,098
+Say what you want, in plain words.
+
+115
+00:05:10,098 --> 00:05:11,398
+Then look at the tables.
+
+116
+00:05:11,398 --> 00:05:14,678
+Look at the joins, for rows
+they could drop or repeat.
+
+117
+00:05:14,778 --> 00:05:17,083
+Look at the WHERE line,
+for a sign, a pattern,
+
+118
+00:05:17,083 --> 00:05:19,758
+or a blank that throws
+out something you wanted.
+
+119
+00:05:19,758 --> 00:05:21,458
+Check what the groups are adding up.
+
+120
+00:05:21,458 --> 00:05:23,207
+And then take the count and the total,
+
+121
+00:05:23,207 --> 00:05:26,478
+and compare them with something
+that didn't come from the query.
+
+122
+00:05:27,302 --> 00:05:30,462
+Here's one from the chapter, and
+this time it's about revenue.
+
+123
+00:05:30,662 --> 00:05:33,102
+The debits and credits
+are stored the same way.
+
+124
+00:05:33,102 --> 00:05:34,581
+But read what this auditor wants,
+
+125
+00:05:34,581 --> 00:05:37,062
+because it isn't everything
+in those accounts.
+
+126
+00:05:37,062 --> 00:05:39,102
+Stop the video here, and work it out.
+
+127
+00:05:48,005 --> 00:05:50,345
+Try each one on a few lines like these.
+
+128
+00:05:50,345 --> 00:05:53,025
+The auditor wants only
+the credits to revenue.
+
+129
+00:05:53,025 --> 00:05:57,285
+So the code has to start with a 4,
+and the amount has to be below zero.
+
+130
+00:05:57,465 --> 00:06:01,705
+That's a 4 and then a percent sign,
+with an amount less than zero.
+
+131
+00:06:01,805 --> 00:06:05,627
+Put the percent sign first, and
+you get the last line instead,
+
+132
+00:06:05,627 --> 00:06:07,745
+because 1104 ends with a 4.
+
+133
+00:06:07,745 --> 00:06:10,954
+An amount above zero gives you
+the debits, such as a return,
+
+134
+00:06:10,954 --> 00:06:13,985
+and that's the opposite of
+what the auditor wants.
+
+135
+00:06:14,105 --> 00:06:17,645
+And with an underscore, the code
+can have only two characters.
+
+136
+00:06:17,645 --> 00:06:20,745
+Every code at Bear has four,
+so nothing would come back.
+
+137
+00:06:21,655 --> 00:06:24,855
+A query that runs has only told
+you that it was typed correctly.
+
+138
+00:06:24,855 --> 00:06:27,055
+Whether it's right is still your question.
+
+139
+00:06:27,055 --> 00:06:29,363
+The full chapter is free on cpabear.com,
+
+140
+00:06:29,363 --> 00:06:32,295
+along with practice
+questions on all of this.
+
+141
+00:06:32,295 --> 00:06:35,355
+In the next video, we'll put
+two sales systems together.
+
+142
+00:06:35,355 --> 00:06:39,455
+They should come to $10,000,000,
+and they come out $200,000 short.
+
+143
+00:06:39,455 --> 00:06:40,335
+See you there.

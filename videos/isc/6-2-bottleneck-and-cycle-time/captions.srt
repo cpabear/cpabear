@@ -1,0 +1,702 @@
+1
+00:00:00,639 --> 00:00:04,719
+At Grizzly Inc., every invoice goes
+through three groups of people.
+
+2
+00:00:04,879 --> 00:00:08,719
+One types it in, one matches it to
+the order, and one approves it.
+
+3
+00:00:08,899 --> 00:00:11,025
+All three are busy, all three want help,
+
+4
+00:00:11,025 --> 00:00:13,759
+and Grizzly has the money
+to hire two people.
+
+5
+00:00:13,859 --> 00:00:14,899
+Who gets them?
+
+6
+00:00:14,899 --> 00:00:16,779
+And there's something strange here.
+
+7
+00:00:16,779 --> 00:00:20,099
+It takes five working days for
+an invoice to get through.
+
+8
+00:00:20,219 --> 00:00:24,519
+But if you add up all the work that
+anybody does on it, it's 12 minutes.
+
+9
+00:00:24,519 --> 00:00:26,639
+So where does the rest of the week go?
+
+10
+00:00:26,779 --> 00:00:30,397
+In this video, you'll learn how to
+find the step that holds up the rest,
+
+11
+00:00:30,397 --> 00:00:34,019
+how to measure the waiting, and
+which steps you should never cut.
+
+12
+00:00:34,844 --> 00:00:37,684
+In the last video, we drew
+a process like this one.
+
+13
+00:00:37,784 --> 00:00:39,444
+Now let's put numbers on it.
+
+14
+00:00:39,804 --> 00:00:42,851
+Everybody at Grizzly takes
+4 minutes for each invoice,
+
+15
+00:00:42,851 --> 00:00:45,024
+so one person can do 15 an hour.
+
+16
+00:00:45,244 --> 00:00:48,844
+Eight people type, so typing
+can handle 120 an hour.
+
+17
+00:00:48,984 --> 00:00:50,604
+That's called its capacity.
+
+18
+00:00:50,864 --> 00:00:53,164
+Six people match, so that's 90.
+
+19
+00:00:53,164 --> 00:00:55,784
+And four people approve, so that's 60.
+
+20
+00:00:55,964 --> 00:00:58,364
+So how many can Grizzly
+get through in an hour?
+
+21
+00:00:58,544 --> 00:01:01,244
+It isn't 120, and it isn't the average.
+
+22
+00:01:01,244 --> 00:01:02,264
+It's 60.
+
+23
+00:01:02,404 --> 00:01:04,784
+It doesn't matter how
+fast the first two are.
+
+24
+00:01:05,004 --> 00:01:07,924
+Every invoice still has to
+get through the last one.
+
+25
+00:01:07,924 --> 00:01:09,664
+That step's called the bottleneck.
+
+26
+00:01:10,064 --> 00:01:12,171
+On a flowchart, it's often easy to spot:
+
+27
+00:01:12,171 --> 00:01:13,919
+a lot of arrows run into one box,
+
+28
+00:01:13,919 --> 00:01:17,044
+or work sits there until
+somebody does a whole batch.
+
+29
+00:01:18,001 --> 00:01:21,501
+So say that Grizzly gives both
+of the new people to matching.
+
+30
+00:01:21,501 --> 00:01:24,121
+Matching has a lot to
+do, and it sounds fair.
+
+31
+00:01:24,221 --> 00:01:25,221
+What happens?
+
+32
+00:01:25,401 --> 00:01:27,921
+Take one busy morning, four hours long.
+
+33
+00:01:28,141 --> 00:01:32,621
+Before, matching finished 90 an
+hour, and approval finished 60.
+
+34
+00:01:32,761 --> 00:01:36,881
+So by noon, 120 invoices
+were waiting to be approved.
+
+35
+00:01:37,081 --> 00:01:38,861
+Each one of these is ten.
+
+36
+00:01:39,241 --> 00:01:42,081
+Now matching does 120 an hour.
+
+37
+00:01:42,081 --> 00:01:45,121
+And by noon, 240 are waiting.
+
+38
+00:01:45,121 --> 00:01:47,661
+The line for approval got twice as long.
+
+39
+00:01:47,781 --> 00:01:49,221
+And how many got approved?
+
+40
+00:01:49,361 --> 00:01:51,961
+240, the same as before.
+
+41
+00:01:52,201 --> 00:01:53,726
+Grizzly paid for two people,
+
+42
+00:01:53,726 --> 00:01:57,121
+and all it bought was a bigger
+pile in front of approval.
+
+43
+00:01:57,321 --> 00:01:58,841
+You'll see that on the exam.
+
+44
+00:01:59,101 --> 00:02:03,261
+Adding people anywhere except the
+bottleneck doesn't get more work out.
+
+45
+00:02:04,080 --> 00:02:05,840
+So the help goes to approval.
+
+46
+00:02:05,840 --> 00:02:09,360
+With six people there, that
+step can handle 90 an hour.
+
+47
+00:02:09,360 --> 00:02:11,000
+And now Grizzly gets through 90.
+
+48
+00:02:11,000 --> 00:02:13,740
+That's half again as many,
+for the same two people.
+
+49
+00:02:13,740 --> 00:02:17,140
+So what if it hires two more,
+and puts them on approval too?
+
+50
+00:02:17,320 --> 00:02:19,520
+Approval could handle 120.
+
+51
+00:02:19,520 --> 00:02:20,760
+How many get through now?
+
+52
+00:02:22,073 --> 00:02:25,153
+Still 90, because matching can only do 90.
+
+53
+00:02:25,153 --> 00:02:28,793
+You fixed one bottleneck, and
+the next slowest step took over.
+
+54
+00:02:28,793 --> 00:02:31,433
+So you don't just ask
+where it's stuck today.
+
+55
+00:02:31,433 --> 00:02:34,433
+You ask how far you'd get before
+it's stuck somewhere else.
+
+56
+00:02:35,366 --> 00:02:36,406
+Here's one for you.
+
+57
+00:02:36,406 --> 00:02:39,026
+Koala Inc. ships orders in four steps.
+
+58
+00:02:39,026 --> 00:02:41,926
+It can enter 50 an hour,
+check the credit on 20,
+
+59
+00:02:41,926 --> 00:02:44,946
+pick the goods for 35, and ship 45.
+
+60
+00:02:45,126 --> 00:02:47,226
+How many orders can it get out in an hour?
+
+61
+00:02:47,226 --> 00:02:50,146
+And if it doubles the people who
+check credit, how many then?
+
+62
+00:02:50,346 --> 00:02:52,466
+Stop the video here, and work it out.
+
+63
+00:03:00,233 --> 00:03:01,713
+Today, it's 20.
+
+64
+00:03:01,713 --> 00:03:03,673
+Checking credit is the bottleneck.
+
+65
+00:03:03,673 --> 00:03:05,993
+Double that, and credit can handle 40.
+
+66
+00:03:05,993 --> 00:03:08,413
+But picking can still only do 35.
+
+67
+00:03:08,413 --> 00:03:12,253
+So the whole process goes
+from 20 to 35, not to 40.
+
+68
+00:03:13,072 --> 00:03:14,532
+Now, the other question.
+
+69
+00:03:14,672 --> 00:03:16,552
+Why does one invoice take a week?
+
+70
+00:03:16,692 --> 00:03:20,092
+Here are its five days, eight
+hours each, drawn to scale.
+
+71
+00:03:20,252 --> 00:03:21,332
+Somebody typed it in.
+
+72
+00:03:21,332 --> 00:03:22,952
+That took 4 minutes.
+
+73
+00:03:23,052 --> 00:03:24,932
+Two days later, somebody matched it.
+
+74
+00:03:24,932 --> 00:03:26,032
+That's 4 more.
+
+75
+00:03:26,132 --> 00:03:29,572
+And at the end of the last day,
+somebody approved it, and that took 4.
+
+76
+00:03:29,692 --> 00:03:31,052
+You can hardly see them.
+
+77
+00:03:31,052 --> 00:03:32,692
+Everything in gray is waiting.
+
+78
+00:03:32,692 --> 00:03:35,928
+The whole thing, from start
+to finish, is the cycle time,
+
+79
+00:03:35,928 --> 00:03:37,592
+and it's 2,400 minutes.
+
+80
+00:03:37,592 --> 00:03:41,332
+The part where somebody's working on
+it is the touch time, and that's 12.
+
+81
+00:03:41,332 --> 00:03:44,692
+Divide one by the other, and
+you get half of 1 percent.
+
+82
+00:03:44,692 --> 00:03:48,972
+That's called cycle time efficiency,
+and in office work it's often tiny.
+
+83
+00:03:49,786 --> 00:03:51,006
+So what would you change?
+
+84
+00:03:51,006 --> 00:03:52,366
+Here's the week as it is.
+
+85
+00:03:52,486 --> 00:03:55,526
+Say that everybody learns
+to work twice as fast.
+
+86
+00:03:55,526 --> 00:03:59,726
+The 12 minutes become 6, and the
+week gets shorter by 6 minutes.
+
+87
+00:03:59,726 --> 00:04:00,926
+Nobody would notice.
+
+88
+00:04:01,086 --> 00:04:04,306
+Now leave the work alone, and
+take out two days of waiting.
+
+89
+00:04:04,306 --> 00:04:06,035
+Maybe the approvers can do it on a phone,
+
+90
+00:04:06,035 --> 00:04:08,166
+and don't have to get
+back to a desk first.
+
+91
+00:04:08,166 --> 00:04:11,766
+That's 1,440 minutes, or three days.
+
+92
+00:04:12,066 --> 00:04:15,066
+So when you read a process,
+don't just look at the boxes.
+
+93
+00:04:15,066 --> 00:04:16,826
+Look at what happens between them.
+
+94
+00:04:17,565 --> 00:04:19,360
+And what about the steps themselves?
+
+95
+00:04:19,360 --> 00:04:20,640
+Could you just drop some?
+
+96
+00:04:20,640 --> 00:04:24,569
+To decide, ask who each one is
+for: the customer of the process,
+
+97
+00:04:24,569 --> 00:04:26,420
+the business, or nobody.
+
+98
+00:04:26,640 --> 00:04:28,380
+Somebody types the invoice in.
+
+99
+00:04:28,380 --> 00:04:31,020
+But the vendor already
+sent that data in a file.
+
+100
+00:04:31,020 --> 00:04:34,180
+It has to be recorded, but
+nobody needs it typed again.
+
+101
+00:04:34,500 --> 00:04:36,180
+Then it waits, twice.
+
+102
+00:04:36,360 --> 00:04:37,840
+Nobody needs that either.
+
+103
+00:04:37,840 --> 00:04:39,880
+Those are non-value-adding.
+
+104
+00:04:39,880 --> 00:04:41,300
+The match is different.
+
+105
+00:04:41,300 --> 00:04:43,904
+The vendor doesn't care
+about it, but Grizzly does,
+
+106
+00:04:43,904 --> 00:04:47,460
+because it stops Grizzly from
+paying for goods that never came.
+
+107
+00:04:47,680 --> 00:04:49,300
+It's the same with the approval.
+
+108
+00:04:49,300 --> 00:04:51,620
+Those are called business value-adding.
+
+109
+00:04:51,620 --> 00:04:53,456
+They don't do anything for the customer,
+
+110
+00:04:53,456 --> 00:04:56,020
+but the business needs
+them to stay in control.
+
+111
+00:04:56,020 --> 00:04:58,882
+And paying the right vendor
+the right amount, on time,
+
+112
+00:04:58,882 --> 00:05:01,000
+is what the whole process is for.
+
+113
+00:05:01,160 --> 00:05:04,820
+That's value-adding, the kind of work
+that the customer would pay for.
+
+114
+00:05:05,020 --> 00:05:07,460
+So you get rid of the
+ones that nobody needs.
+
+115
+00:05:07,460 --> 00:05:10,580
+You keep the ones it's all
+for, and make them faster.
+
+116
+00:05:10,780 --> 00:05:12,140
+And the ones in the middle?
+
+117
+00:05:12,140 --> 00:05:13,820
+This is where people go wrong.
+
+118
+00:05:13,920 --> 00:05:16,936
+A control takes time, and
+the customer never sees it,
+
+119
+00:05:16,936 --> 00:05:18,700
+so it looks like waste.
+
+120
+00:05:18,700 --> 00:05:22,940
+If you cut the match, you save a few
+minutes, and take on a big risk.
+
+121
+00:05:22,940 --> 00:05:25,520
+So let the system do it,
+and make it cheaper.
+
+122
+00:05:25,520 --> 00:05:26,480
+But keep it.
+
+123
+00:05:27,334 --> 00:05:30,314
+So before Grizzly hires
+anybody, here's what to ask.
+
+124
+00:05:30,474 --> 00:05:31,834
+How much gets through?
+
+125
+00:05:31,954 --> 00:05:33,994
+Only what the slowest step can handle.
+
+126
+00:05:34,094 --> 00:05:35,234
+Where does help count?
+
+127
+00:05:35,234 --> 00:05:36,274
+At the bottleneck.
+
+128
+00:05:36,474 --> 00:05:38,874
+And after you fix it, find the next one.
+
+129
+00:05:38,874 --> 00:05:40,214
+Why does it take so long?
+
+130
+00:05:40,214 --> 00:05:42,074
+It's nearly always the waiting.
+
+131
+00:05:42,074 --> 00:05:43,194
+And what can you cut?
+
+132
+00:05:43,194 --> 00:05:44,074
+The waste.
+
+133
+00:05:44,274 --> 00:05:46,614
+Never a control, just
+because it looks slow.
+
+134
+00:05:47,534 --> 00:05:48,854
+This one's from the chapter.
+
+135
+00:05:48,854 --> 00:05:52,069
+Panda Industries pays its employees
+back for what they spend,
+
+136
+00:05:52,069 --> 00:05:54,474
+and you get four steps from that process.
+
+137
+00:05:54,474 --> 00:05:56,394
+For each one, ask who it's for.
+
+138
+00:05:56,394 --> 00:05:58,454
+Stop the video here, and work it out.
+
+139
+00:06:07,333 --> 00:06:10,193
+Reports sit in a tray
+for the weekly batch.
+
+140
+00:06:10,193 --> 00:06:11,173
+Who's that for?
+
+141
+00:06:11,333 --> 00:06:11,913
+Nobody.
+
+142
+00:06:11,913 --> 00:06:14,273
+It's non-value-adding, so it should go.
+
+143
+00:06:14,593 --> 00:06:18,333
+Somebody copies every receipt,
+and then files the original too.
+
+144
+00:06:18,493 --> 00:06:21,233
+Nobody needs the copy,
+so that's waste as well.
+
+145
+00:06:21,493 --> 00:06:23,273
+The employee gets the money.
+
+146
+00:06:23,273 --> 00:06:26,406
+That's what the whole process
+is for, so it's value-adding,
+
+147
+00:06:26,406 --> 00:06:28,173
+not business value-adding.
+
+148
+00:06:28,173 --> 00:06:29,933
+That's the choice that catches people.
+
+149
+00:06:30,353 --> 00:06:33,513
+And the manager checks the report
+against the travel policy.
+
+150
+00:06:33,773 --> 00:06:37,173
+The employee wouldn't miss that
+at all, but Panda needs it.
+
+151
+00:06:37,333 --> 00:06:40,833
+So the approval is business
+value-adding, and you keep it.
+
+152
+00:06:41,688 --> 00:06:43,374
+So the new people go to approval,
+
+153
+00:06:43,374 --> 00:06:45,808
+and the next thing to fix is the waiting.
+
+154
+00:06:45,808 --> 00:06:49,857
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+155
+00:06:49,857 --> 00:06:53,748
+and a simulation where you read
+a drawing of a whole process.
+
+156
+00:06:53,748 --> 00:06:58,028
+Now, back at Polar, the manual says
+that every invoice gets matched.
+
+157
+00:06:58,028 --> 00:07:00,451
+In the next video, we'll
+sit down beside a clerk,
+
+158
+00:07:00,451 --> 00:07:02,148
+and see what really happens.
+
+159
+00:07:02,148 --> 00:07:02,988
+See you there.

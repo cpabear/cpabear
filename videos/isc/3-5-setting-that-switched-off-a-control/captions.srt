@@ -1,0 +1,631 @@
+1
+00:00:00,659 --> 00:00:03,579
+Bear Co. ordered 100 office chairs.
+
+2
+00:00:03,739 --> 00:00:08,039
+They agreed on $40 each, so that's $4,000.
+
+3
+00:00:08,479 --> 00:00:11,839
+Then the bill came, and it said $47.
+
+4
+00:00:11,999 --> 00:00:14,319
+That's $700 too much.
+
+5
+00:00:14,799 --> 00:00:17,859
+Now, Bear Co. has a
+control for exactly this.
+
+6
+00:00:18,199 --> 00:00:22,419
+Before anything gets paid, the system
+compares the bill with the order.
+
+7
+00:00:22,659 --> 00:00:24,379
+Nobody can forget to do it.
+
+8
+00:00:24,679 --> 00:00:27,399
+So on this bill, was
+the control turned on?
+
+9
+00:00:27,399 --> 00:00:28,299
+It was.
+
+10
+00:00:28,439 --> 00:00:29,399
+Did it run?
+
+11
+00:00:29,399 --> 00:00:30,219
+It did.
+
+12
+00:00:30,319 --> 00:00:34,559
+And it said, that's fine,
+and paid all $4,700.
+
+13
+00:00:34,899 --> 00:00:38,287
+In this video, we'll find
+out how a control can be on,
+
+14
+00:00:38,287 --> 00:00:42,259
+and do its job every single
+time, and stop almost nothing.
+
+15
+00:00:42,479 --> 00:00:44,379
+Then we'll look at how you'd catch it.
+
+16
+00:00:45,226 --> 00:00:48,306
+Here are a few of Bear Co.'s
+settings for paying bills.
+
+17
+00:00:48,426 --> 00:00:50,886
+The system looks for a
+bill that came in twice.
+
+18
+00:00:50,886 --> 00:00:53,866
+Anything over $10,000
+needs a second approval.
+
+19
+00:00:53,866 --> 00:00:56,646
+And the price on a bill can be off by 2%.
+
+20
+00:00:56,646 --> 00:00:58,046
+Why let it be off at all?
+
+21
+00:00:58,764 --> 00:01:00,871
+Because small differences are normal.
+
+22
+00:01:00,871 --> 00:01:03,307
+Something got rounded, or
+there's a little shipping,
+
+23
+00:01:03,307 --> 00:01:05,991
+and you don't want to stop
+every bill over a penny.
+
+24
+00:01:05,991 --> 00:01:08,211
+So up to 2%, it pays.
+
+25
+00:01:08,211 --> 00:01:11,471
+Over 2%, it stops, and
+a person has to look.
+
+26
+00:01:11,471 --> 00:01:13,811
+That 2% is called the tolerance,
+
+27
+00:01:13,811 --> 00:01:17,071
+and settings like these are
+called configuration parameters.
+
+28
+00:01:17,071 --> 00:01:18,251
+This isn't programming.
+
+29
+00:01:18,251 --> 00:01:21,551
+You go to a screen, you type
+a number, and you click save.
+
+30
+00:01:21,551 --> 00:01:25,351
+And from that second on, every bill
+gets measured against the new number.
+
+31
+00:01:26,227 --> 00:01:27,947
+Let's run three bills through it.
+
+32
+00:01:27,947 --> 00:01:30,787
+The shelving was off by 1.5%.
+
+33
+00:01:30,787 --> 00:01:33,027
+At a limit of 2%, it gets paid.
+
+34
+00:01:33,027 --> 00:01:36,607
+The chairs were $700 over on $4,000.
+
+35
+00:01:36,607 --> 00:01:39,327
+That's 17.5%, so they stop.
+
+36
+00:01:39,327 --> 00:01:41,927
+And the laptops were 23% over.
+
+37
+00:01:41,927 --> 00:01:42,707
+Stop.
+
+38
+00:01:42,707 --> 00:01:45,527
+Now somebody changes one
+number, from 2 to 20.
+
+39
+00:01:45,527 --> 00:01:47,567
+What happens to the same three bills?
+
+40
+00:01:49,346 --> 00:01:50,666
+The shelving still gets paid.
+
+41
+00:01:50,666 --> 00:01:52,086
+And now the chairs do, too.
+
+42
+00:01:52,086 --> 00:01:54,126
+That's our $4,700.
+
+43
+00:01:54,126 --> 00:01:55,966
+The laptops still get stopped.
+
+44
+00:01:55,966 --> 00:01:57,366
+And that's the nasty part.
+
+45
+00:01:57,486 --> 00:01:59,486
+The control still catches
+something now and then,
+
+46
+00:01:59,486 --> 00:02:01,246
+so everybody thinks that it works.
+
+47
+00:02:02,148 --> 00:02:05,148
+So you're the auditor, and
+it's the end of December.
+
+48
+00:02:05,148 --> 00:02:08,968
+Take the bills that Bear Co. paid this
+year, and put a dot for each one.
+
+49
+00:02:09,068 --> 00:02:11,768
+The higher the dot, the
+further off the price was.
+
+50
+00:02:11,768 --> 00:02:14,908
+Here's the line at 2%, where
+the limit's supposed to be.
+
+51
+00:02:15,068 --> 00:02:18,548
+In the first half of the year,
+everything that got paid is under it.
+
+52
+00:02:19,239 --> 00:02:20,519
+Then look at the summer.
+
+53
+00:02:20,519 --> 00:02:22,019
+The dots start to climb.
+
+54
+00:02:22,159 --> 00:02:25,559
+5%, 12%, 19%.
+
+55
+00:02:25,659 --> 00:02:28,599
+Every green one should've
+stopped, and they all got paid.
+
+56
+00:02:28,879 --> 00:02:30,779
+There are our chairs, in October.
+
+57
+00:02:30,779 --> 00:02:34,339
+And here's the line that the
+system was really using, up at 20.
+
+58
+00:02:34,339 --> 00:02:36,351
+You haven't even opened the settings yet,
+
+59
+00:02:36,351 --> 00:02:39,699
+and you already know that something
+changed around the end of June.
+
+60
+00:02:40,588 --> 00:02:42,848
+Now open the history of that one setting.
+
+61
+00:02:42,848 --> 00:02:44,168
+It used to say 2.
+
+62
+00:02:44,168 --> 00:02:45,268
+It says 20.
+
+63
+00:02:45,368 --> 00:02:49,328
+Somebody changed it on June 28,
+and it was an administrator in IT.
+
+64
+00:02:49,588 --> 00:02:50,668
+The change ticket?
+
+65
+00:02:50,668 --> 00:02:51,568
+There isn't one.
+
+66
+00:02:51,768 --> 00:02:55,728
+So there's no sign that anybody asked
+for it, approved it, or tested it.
+
+67
+00:02:55,848 --> 00:02:57,028
+Was somebody stealing?
+
+68
+00:02:57,028 --> 00:02:57,848
+You don't know.
+
+69
+00:02:58,028 --> 00:03:01,208
+Maybe the bills were piling up, and
+somebody wanted them to go away.
+
+70
+00:03:01,308 --> 00:03:02,988
+It doesn't change your answer.
+
+71
+00:03:03,108 --> 00:03:07,408
+For six months, this control wasn't
+the one that Bear Co. thinks it has.
+
+72
+00:03:07,408 --> 00:03:10,088
+So putting it back to 2% isn't enough.
+
+73
+00:03:10,308 --> 00:03:13,354
+Somebody has to go back
+through every bill since
+
+74
+00:03:13,354 --> 00:03:15,868
+June 28 that was more than 2% off.
+
+75
+00:03:16,788 --> 00:03:18,388
+So where did it go wrong?
+
+76
+00:03:18,388 --> 00:03:21,148
+There are four places to
+look, and they go in order.
+
+77
+00:03:21,148 --> 00:03:23,028
+Did the right people pick the number?
+
+78
+00:03:23,028 --> 00:03:23,688
+Yes.
+
+79
+00:03:23,688 --> 00:03:25,908
+The controller approved 2%.
+
+80
+00:03:25,908 --> 00:03:27,628
+Did it get into the system like that?
+
+81
+00:03:27,628 --> 00:03:28,328
+Yes.
+
+82
+00:03:28,508 --> 00:03:30,608
+In January, it was 2%.
+
+83
+00:03:30,808 --> 00:03:33,548
+After that, can somebody
+change it without approval?
+
+84
+00:03:33,548 --> 00:03:34,708
+That's where it broke.
+
+85
+00:03:34,968 --> 00:03:36,528
+One person could do it alone.
+
+86
+00:03:36,628 --> 00:03:37,668
+And the last one.
+
+87
+00:03:37,668 --> 00:03:40,628
+Does anybody compare the
+settings with the approved list?
+
+88
+00:03:40,628 --> 00:03:41,588
+Nobody did.
+
+89
+00:03:41,748 --> 00:03:44,068
+That approved list is called a baseline.
+
+90
+00:03:44,208 --> 00:03:47,051
+If a tool checked the system
+against it every night,
+
+91
+00:03:47,051 --> 00:03:49,328
+somebody would've known on June 29.
+
+92
+00:03:49,528 --> 00:03:53,488
+And this would be a problem with one
+day of bills, and not six months.
+
+93
+00:03:54,502 --> 00:03:58,122
+One more way to end up here, and
+nobody has to change a thing.
+
+94
+00:03:58,122 --> 00:04:01,402
+When you buy a system, it comes
+with settings already filled in.
+
+95
+00:04:01,562 --> 00:04:04,482
+This one would let a price be off by 15%.
+
+96
+00:04:04,482 --> 00:04:08,002
+It doesn't look for duplicates, and
+nothing needs a second approval.
+
+97
+00:04:08,002 --> 00:04:10,569
+The vendor picked those so
+that it would run anywhere,
+
+98
+00:04:10,569 --> 00:04:12,502
+on the first day, for everybody.
+
+99
+00:04:12,502 --> 00:04:14,702
+They don't know what your
+company can live with.
+
+100
+00:04:14,702 --> 00:04:18,082
+So before it goes live, somebody
+has to go through them.
+
+101
+00:04:18,082 --> 00:04:21,082
+And it isn't IT, and it
+isn't the consultant.
+
+102
+00:04:21,082 --> 00:04:23,002
+It's whoever owns the process.
+
+103
+00:04:23,002 --> 00:04:26,762
+The accounts payable manager picks the
+limit, the controller approves it,
+
+104
+00:04:26,762 --> 00:04:29,182
+it goes on the baseline,
+and it gets tested.
+
+105
+00:04:29,302 --> 00:04:31,460
+And check them all again after an upgrade,
+
+106
+00:04:31,460 --> 00:04:35,222
+because an upgrade can add new
+settings, or reset the ones you had.
+
+107
+00:04:36,106 --> 00:04:38,266
+The exam has four words for this.
+
+108
+00:04:38,266 --> 00:04:39,046
+Selected.
+
+109
+00:04:39,046 --> 00:04:40,746
+Did the right person choose it?
+
+110
+00:04:40,746 --> 00:04:41,586
+Implemented.
+
+111
+00:04:41,586 --> 00:04:43,406
+Is that really what's in the system?
+
+112
+00:04:43,406 --> 00:04:44,386
+Maintained.
+
+113
+00:04:44,506 --> 00:04:47,226
+When it changed, did that go
+through change management?
+
+114
+00:04:47,446 --> 00:04:48,366
+And monitored.
+
+115
+00:04:48,366 --> 00:04:50,446
+Is anybody comparing it with the baseline?
+
+116
+00:04:50,766 --> 00:04:53,126
+Changing a setting is a
+change like any other.
+
+117
+00:04:53,126 --> 00:04:55,826
+It needs a ticket, even
+when it's only one number.
+
+118
+00:04:56,662 --> 00:04:57,915
+Here's one from the chapter.
+
+119
+00:04:57,915 --> 00:05:00,020
+Grizzly's buying a new payables system,
+
+120
+00:05:00,020 --> 00:05:02,395
+and the consultant has a suggestion.
+
+121
+00:05:02,395 --> 00:05:04,455
+Ask yourself who should be choosing.
+
+122
+00:05:04,575 --> 00:05:06,615
+Stop the video here, and work it out.
+
+123
+00:05:15,440 --> 00:05:18,202
+The vendor and the consultant
+both know the software.
+
+124
+00:05:18,202 --> 00:05:20,201
+But they don't know how much risk Grizzly
+
+125
+00:05:20,201 --> 00:05:22,362
+wants to take when it pays its bills.
+
+126
+00:05:22,462 --> 00:05:24,342
+The people who run payables do.
+
+127
+00:05:24,442 --> 00:05:28,222
+So they decide, somebody approves
+it, and it goes on the baseline.
+
+128
+00:05:28,402 --> 00:05:31,462
+The vendor's settings did
+work for a lot of customers.
+
+129
+00:05:31,462 --> 00:05:33,362
+That doesn't make them right for this one.
+
+130
+00:05:33,522 --> 00:05:36,188
+The consultant can explain
+what each setting does,
+
+131
+00:05:36,188 --> 00:05:37,842
+but it isn't their call.
+
+132
+00:05:38,042 --> 00:05:41,822
+And the last one's a trap, because
+checking every week sounds great.
+
+133
+00:05:41,822 --> 00:05:43,805
+But if nobody ever approved the list,
+
+134
+00:05:43,805 --> 00:05:47,282
+you're only making sure that
+the wrong settings stay wrong.
+
+135
+00:05:48,093 --> 00:05:50,769
+So when somebody tells you
+that a control is automatic,
+
+136
+00:05:50,769 --> 00:05:52,213
+ask what it's set to.
+
+137
+00:05:52,213 --> 00:05:54,538
+The full chapter is free on cpabear.com,
+
+138
+00:05:54,538 --> 00:05:58,453
+along with practice questions
+and a simulation on all of this.
+
+139
+00:05:58,593 --> 00:06:02,414
+In the next video, somebody at the
+head office asks one big question,
+
+140
+00:06:02,414 --> 00:06:05,653
+and the cash registers in
+40 stores slow to a crawl.
+
+141
+00:06:05,653 --> 00:06:07,592
+We'll see where a question
+like that belongs,
+
+142
+00:06:07,592 --> 00:06:09,973
+and why the data there
+is laid out like a star.
+
+143
+00:06:10,173 --> 00:06:11,033
+See you there.
