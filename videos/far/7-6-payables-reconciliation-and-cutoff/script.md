@@ -141,8 +141,7 @@ One more trap. At year-end, Kodiak makes a list of goods it's received, but hasn
 flow
 - @r1 Is it only waiting? | @r1b Yes > Timing: no entry | No
 - @r2 Is the ledger wrong? | @r2b Yes > Make an entry | No
-- @r3 (end) Fix the subledger: no entry
-text @r4 Then look for what is in **neither one**
+- @r3 (end) Fix the subledger: no entry ;; Then look for what is in ==@r4 neither one==
 ```
 
 So for each difference, ask three things in order. [r1] Is it just waiting, on the mail or on the vendor? [r1b] Then it's timing, and there's nothing to record. [r2] If not, is the ledger wrong? [r2b] Then make an entry. [r3] If the ledger is right, the subledger is wrong, so correct the vendor's account, and leave the ledger alone. [r4] And when everything agrees, you're still not finished. Go and look for the bills that aren't in either one.
