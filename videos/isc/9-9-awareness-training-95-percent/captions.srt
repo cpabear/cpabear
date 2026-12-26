@@ -1,0 +1,556 @@
+1
+00:00:00,657 --> 00:00:03,887
+On Tuesday morning, Polar Inc. sent
+everybody a fake phishing email,
+
+2
+00:00:03,887 --> 00:00:05,457
+to see who'd fall for it.
+
+3
+00:00:05,617 --> 00:00:08,032
+Rosa, who's helping with
+the new customer system,
+
+4
+00:00:08,032 --> 00:00:10,557
+typed in her password
+in less than a minute.
+
+5
+00:00:10,657 --> 00:00:13,797
+So you're the auditor, and you want to
+know what kind of training she had.
+
+6
+00:00:13,797 --> 00:00:15,977
+You open the report from
+the training system.
+
+7
+00:00:15,977 --> 00:00:20,267
+It has 300 people in it, and 285
+of them finished the course.
+
+8
+00:00:20,267 --> 00:00:22,977
+That's 95%, and it looks great.
+
+9
+00:00:22,977 --> 00:00:24,317
+You type in her name.
+
+10
+00:00:24,317 --> 00:00:25,397
+She isn't there.
+
+11
+00:00:25,397 --> 00:00:27,957
+She didn't fail the course,
+and she isn't late.
+
+12
+00:00:27,957 --> 00:00:30,597
+As far as this report
+knows, there's no Rosa.
+
+13
+00:00:30,597 --> 00:00:33,453
+In this video, we'll find out how
+many others it doesn't know about,
+
+14
+00:00:33,453 --> 00:00:35,757
+and then ask if the
+training's doing any good.
+
+15
+00:00:36,688 --> 00:00:37,968
+The report isn't wrong.
+
+16
+00:00:37,968 --> 00:00:40,548
+There are 300 people in that system.
+
+17
+00:00:40,548 --> 00:00:43,588
+285 finished, and 15 haven't yet.
+
+18
+00:00:43,588 --> 00:00:46,168
+Divide, and you get 95%.
+
+19
+00:00:46,168 --> 00:00:48,028
+But 95% of what?
+
+20
+00:00:48,128 --> 00:00:49,788
+Of the people who were enrolled.
+
+21
+00:00:49,788 --> 00:00:51,708
+And that isn't what you were asked.
+
+22
+00:00:51,708 --> 00:00:55,073
+Polar's policy says that every
+employee, and every contractor,
+
+23
+00:00:55,073 --> 00:00:56,988
+takes the course every year.
+
+24
+00:00:56,988 --> 00:01:00,402
+So the number at the bottom has to
+be everybody that the policy covers,
+
+25
+00:01:00,402 --> 00:01:02,968
+and the training system
+can't tell you that.
+
+26
+00:01:02,968 --> 00:01:05,568
+It only knows the people
+somebody told it about.
+
+27
+00:01:06,555 --> 00:01:10,115
+So get a list that the training
+system had nothing to do with.
+
+28
+00:01:10,115 --> 00:01:12,975
+HR has one, because HR
+knows who gets paid.
+
+29
+00:01:13,095 --> 00:01:15,795
+It has 310 active employees.
+
+30
+00:01:15,795 --> 00:01:18,655
+Put it next to the training
+system, and go name by name.
+
+31
+00:01:18,835 --> 00:01:20,115
+Adams is on both.
+
+32
+00:01:20,115 --> 00:01:22,915
+Baker was hired in May,
+and nobody enrolled Baker.
+
+33
+00:01:22,915 --> 00:01:24,175
+Cole, yes.
+
+34
+00:01:24,315 --> 00:01:26,615
+Diaz is there, and just hasn't finished.
+
+35
+00:01:26,615 --> 00:01:29,355
+And Evans started in
+June, and isn't there.
+
+36
+00:01:29,355 --> 00:01:32,135
+When you get to the end,
+ten employees are missing.
+
+37
+00:01:32,135 --> 00:01:33,255
+Is that everybody?
+
+38
+00:01:34,051 --> 00:01:36,111
+HR doesn't pay the contractors.
+
+39
+00:01:36,111 --> 00:01:38,331
+Procurement does, so ask them, too.
+
+40
+00:01:38,331 --> 00:01:39,431
+They have 20.
+
+41
+00:01:39,431 --> 00:01:41,771
+And not one of them is
+in the training system.
+
+42
+00:01:41,771 --> 00:01:42,791
+There's Rosa.
+
+43
+00:01:42,791 --> 00:01:46,063
+If you went the other way, and
+started with the training system,
+
+44
+00:01:46,063 --> 00:01:49,131
+you'd match all 300 names,
+and never see any of this.
+
+45
+00:01:50,046 --> 00:01:51,186
+Now do it again.
+
+46
+00:01:51,186 --> 00:01:53,726
+It was 285 out of 300.
+
+47
+00:01:53,726 --> 00:01:55,926
+The 285 don't change.
+
+48
+00:01:55,926 --> 00:01:57,526
+Those people did finish.
+
+49
+00:01:57,826 --> 00:02:03,766
+But the bottom number's 310 employees,
+and 20 contractors, so it's 330.
+
+50
+00:02:03,766 --> 00:02:05,726
+That's about 86%.
+
+51
+00:02:05,726 --> 00:02:07,986
+And here are the 30 that nobody could see.
+
+52
+00:02:08,366 --> 00:02:11,166
+So how many people at Polar
+haven't had the training?
+
+53
+00:02:11,166 --> 00:02:12,466
+It isn't 15.
+
+54
+00:02:12,466 --> 00:02:15,726
+It's 15 who are late, and
+30 who were never asked.
+
+55
+00:02:15,726 --> 00:02:17,126
+That makes 45.
+
+56
+00:02:17,826 --> 00:02:19,306
+One more thing to watch for.
+
+57
+00:02:19,466 --> 00:02:23,146
+If somebody finished the course and
+then left the company, take them out.
+
+58
+00:02:23,266 --> 00:02:25,586
+They don't count on top, or on the bottom.
+
+59
+00:02:26,392 --> 00:02:28,652
+How did 30 people fall through?
+
+60
+00:02:28,652 --> 00:02:31,012
+You could guess, or you
+could do a walkthrough.
+
+61
+00:02:31,232 --> 00:02:34,672
+Take one person, and follow
+them through the whole process.
+
+62
+00:02:34,872 --> 00:02:38,552
+Read what's supposed to happen, watch
+it, and ask the people who do it.
+
+63
+00:02:38,892 --> 00:02:41,592
+On your first day at Polar,
+you get an email account.
+
+64
+00:02:41,752 --> 00:02:43,172
+That's true for everybody.
+
+65
+00:02:43,532 --> 00:02:46,652
+HR puts you on the roster,
+because HR hired you.
+
+66
+00:02:46,952 --> 00:02:51,372
+Once a year, in the spring, the training
+system copies the names from HR.
+
+67
+00:02:51,552 --> 00:02:53,292
+And then you show up in the report.
+
+68
+00:02:53,452 --> 00:02:54,852
+It works for Adams.
+
+69
+00:02:54,852 --> 00:02:58,912
+It doesn't work for Baker, who came
+in May, after the names were copied.
+
+70
+00:02:59,192 --> 00:03:01,372
+Baker would've waited until next spring.
+
+71
+00:03:01,532 --> 00:03:06,012
+And Rosa never gets as far as HR,
+because procurement signed her contract.
+
+72
+00:03:06,112 --> 00:03:07,352
+She'd wait forever.
+
+73
+00:03:07,352 --> 00:03:09,192
+So nobody broke a rule here.
+
+74
+00:03:09,312 --> 00:03:11,792
+The process was built
+with two holes in it.
+
+75
+00:03:11,792 --> 00:03:14,992
+And every one of these people
+had email on the first day.
+
+76
+00:03:15,775 --> 00:03:18,135
+Now suppose that everybody
+takes the course.
+
+77
+00:03:18,135 --> 00:03:19,395
+Is everybody safer?
+
+78
+00:03:19,395 --> 00:03:20,515
+You don't know yet.
+
+79
+00:03:20,515 --> 00:03:23,375
+People can click through a course
+while they're eating lunch.
+
+80
+00:03:23,375 --> 00:03:25,675
+That's why Polar sends the fake emails.
+
+81
+00:03:25,875 --> 00:03:27,875
+Say that this is how the last year went.
+
+82
+00:03:28,035 --> 00:03:31,435
+In the first quarter, 19%
+of people clicked on one.
+
+83
+00:03:31,435 --> 00:03:33,515
+By the last quarter, it was 8.
+
+84
+00:03:33,515 --> 00:03:34,895
+And look at the other line.
+
+85
+00:03:34,895 --> 00:03:37,135
+That's how many people told IT about it.
+
+86
+00:03:37,235 --> 00:03:39,935
+It went from 12% to 46.
+
+87
+00:03:40,095 --> 00:03:41,788
+The email's the same kind of trick,
+
+88
+00:03:41,788 --> 00:03:44,135
+and people are doing something different.
+
+89
+00:03:44,135 --> 00:03:46,095
+But split it up, and look again.
+
+90
+00:03:46,275 --> 00:03:49,135
+Of the 310 employees, 16 clicked.
+
+91
+00:03:49,135 --> 00:03:50,695
+That's about 5%.
+
+92
+00:03:50,795 --> 00:03:55,215
+Of the 20 contractors,
+nine did, and that's 45%.
+
+93
+00:03:55,215 --> 00:03:58,795
+The people who never got the training
+are the ones who are still clicking.
+
+94
+00:03:58,795 --> 00:04:01,775
+And look for anybody who
+clicks every single time.
+
+95
+00:04:01,775 --> 00:04:05,615
+They need somebody to sit down with
+them, and not the same course again.
+
+96
+00:04:06,414 --> 00:04:09,974
+So you have four tests, and each
+one tells you something different.
+
+97
+00:04:09,974 --> 00:04:13,034
+If you want to know whether the
+course is any good, read it.
+
+98
+00:04:13,034 --> 00:04:15,634
+Is this year's kind of
+fake email in there?
+
+99
+00:04:15,634 --> 00:04:18,595
+If you want to know who took it,
+compare it with a list from HR,
+
+100
+00:04:18,595 --> 00:04:20,134
+and one from procurement.
+
+101
+00:04:20,234 --> 00:04:23,514
+To see where the process breaks,
+walk one person through it.
+
+102
+00:04:23,674 --> 00:04:25,758
+And to see if it changed what people do,
+
+103
+00:04:25,758 --> 00:04:28,394
+follow the clicks and
+the reports over time.
+
+104
+00:04:29,147 --> 00:04:30,465
+Here's one from the chapter.
+
+105
+00:04:30,465 --> 00:04:32,658
+Illini Entertainment has a yearly course,
+
+106
+00:04:32,658 --> 00:04:35,145
+and a fake phishing email every quarter.
+
+107
+00:04:35,245 --> 00:04:38,885
+Four tests are on the list, and
+all of them are worth doing.
+
+108
+00:04:38,885 --> 00:04:40,865
+Look for what management wants to know.
+
+109
+00:04:40,865 --> 00:04:42,905
+Stop the video here, and work it out.
+
+110
+00:04:51,795 --> 00:04:54,795
+Management wants to know if
+people respond differently.
+
+111
+00:04:54,795 --> 00:04:58,095
+So you need to see what they
+did, and see it more than once.
+
+112
+00:04:58,255 --> 00:05:00,815
+That's the trend in the
+clicks and the reports.
+
+113
+00:05:00,955 --> 00:05:03,515
+The completion records tell
+you who took the course.
+
+114
+00:05:03,515 --> 00:05:05,995
+Somebody can finish it,
+and click the next day.
+
+115
+00:05:05,995 --> 00:05:08,295
+The materials tell you
+what the course says.
+
+116
+00:05:08,395 --> 00:05:11,455
+And the policy and the schedule
+tell you what was planned.
+
+117
+00:05:12,358 --> 00:05:15,740
+So when somebody gives you a
+percentage, ask what's on the bottom,
+
+118
+00:05:15,740 --> 00:05:17,138
+and who counted it.
+
+119
+00:05:17,138 --> 00:05:19,465
+The full chapter is free on cpabear.com,
+
+120
+00:05:19,465 --> 00:05:22,478
+along with practice
+questions on all of this.
+
+121
+00:05:22,478 --> 00:05:24,238
+Now somebody has to tell Polar.
+
+122
+00:05:24,238 --> 00:05:28,000
+In the next video, we'll write this
+up as one finding, in five parts,
+
+123
+00:05:28,000 --> 00:05:29,898
+and decide how serious it is.
+
+124
+00:05:29,898 --> 00:05:30,718
+See you there.

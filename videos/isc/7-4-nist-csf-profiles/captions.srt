@@ -1,0 +1,732 @@
+1
+00:00:00,677 --> 00:00:03,917
+Bear Co.'s board has twenty
+minutes for cybersecurity.
+
+2
+00:00:03,917 --> 00:00:07,544
+So one of the directors looks at the
+chief information security officer,
+
+3
+00:00:07,544 --> 00:00:09,137
+and asks, are we secure?
+
+4
+00:00:09,257 --> 00:00:12,777
+If she says yes, she's one bad
+morning away from being wrong.
+
+5
+00:00:12,957 --> 00:00:16,177
+If she says no, they'll want to know
+what she's been doing all year.
+
+6
+00:00:16,277 --> 00:00:19,257
+And "it depends" is true,
+but nobody can vote on it.
+
+7
+00:00:19,417 --> 00:00:22,357
+In this video, we'll give her
+an answer that a board can use.
+
+8
+00:00:22,357 --> 00:00:24,517
+It says where Bear is,
+where it wants to be,
+
+9
+00:00:24,517 --> 00:00:26,357
+and what's missing in between.
+
+10
+00:00:26,477 --> 00:00:29,397
+That's what the NIST
+Cybersecurity Framework is for.
+
+11
+00:00:30,347 --> 00:00:33,627
+It's easier if something goes
+wrong, so let's break something.
+
+12
+00:00:33,627 --> 00:00:35,387
+Bear has an online store.
+
+13
+00:00:35,507 --> 00:00:38,300
+Weeks ago, somebody listed
+every system that it runs on,
+
+14
+00:00:38,300 --> 00:00:40,367
+and what could happen to each one.
+
+15
+00:00:40,507 --> 00:00:43,447
+They made sure that only three
+people can change an order.
+
+16
+00:00:43,607 --> 00:00:46,863
+Then, one night, somebody gets
+into one of those three accounts,
+
+17
+00:00:46,863 --> 00:00:49,267
+and starts changing where the orders go.
+
+18
+00:00:49,467 --> 00:00:51,747
+At ten past one, an alert goes off.
+
+19
+00:00:52,027 --> 00:00:54,387
+By 1:25, the account's shut off.
+
+20
+00:00:54,547 --> 00:00:58,487
+And by six, the orders are right again,
+and the customers have been told.
+
+21
+00:00:58,587 --> 00:01:00,007
+Now look at what you just saw.
+
+22
+00:01:00,107 --> 00:01:01,387
+They knew what they had.
+
+23
+00:01:01,387 --> 00:01:02,587
+That's Identify.
+
+24
+00:01:02,587 --> 00:01:04,187
+They limited who could touch it.
+
+25
+00:01:04,187 --> 00:01:04,967
+Protect.
+
+26
+00:01:04,967 --> 00:01:06,047
+They noticed.
+
+27
+00:01:06,047 --> 00:01:06,867
+Detect.
+
+28
+00:01:06,867 --> 00:01:08,407
+They did something about it.
+
+29
+00:01:08,407 --> 00:01:09,267
+Respond.
+
+30
+00:01:09,267 --> 00:01:10,807
+And they got back to normal.
+
+31
+00:01:10,807 --> 00:01:11,747
+Recover.
+
+32
+00:01:11,747 --> 00:01:14,607
+Those are five of the six
+functions in the framework.
+
+33
+00:01:15,640 --> 00:01:18,900
+And who decided that only three
+people could change an order?
+
+34
+00:01:18,900 --> 00:01:20,700
+That's the sixth one, Govern.
+
+35
+00:01:20,700 --> 00:01:24,680
+It covers the strategy, the policies,
+and who's responsible for what.
+
+36
+00:01:24,860 --> 00:01:27,791
+It's new in version 2.0,
+which came out in 2024,
+
+37
+00:01:27,791 --> 00:01:31,940
+and it sits in the middle, because
+it steers all of the others.
+
+38
+00:01:31,940 --> 00:01:33,200
+And they aren't steps.
+
+39
+00:01:33,300 --> 00:01:36,020
+In the story, they came one after another.
+
+40
+00:01:36,020 --> 00:01:39,220
+But Bear doesn't stop identifying
+when it starts to protect.
+
+41
+00:01:39,380 --> 00:01:40,840
+Somebody's watching tonight,
+
+42
+00:01:40,840 --> 00:01:44,324
+and the plans for responding and
+recovering have to be ready before
+
+43
+00:01:44,324 --> 00:01:45,800
+anybody needs them.
+
+44
+00:01:45,800 --> 00:01:48,540
+All six run at the same
+time, all the time.
+
+45
+00:01:49,453 --> 00:01:51,573
+Some of the work moved
+when Govern arrived.
+
+46
+00:01:51,673 --> 00:01:55,115
+Under Identify, Bear finds things
+out, like what the store runs on,
+
+47
+00:01:55,115 --> 00:01:56,933
+and what could happen to it.
+
+48
+00:01:57,133 --> 00:02:00,753
+But somebody has to decide how much
+of that risk Bear can live with.
+
+49
+00:02:01,033 --> 00:02:03,935
+The directors say that the store
+can be down for an afternoon,
+
+50
+00:02:03,935 --> 00:02:05,993
+but the customer list can't get out.
+
+51
+00:02:06,133 --> 00:02:08,553
+That's part of the risk
+management strategy.
+
+52
+00:02:08,793 --> 00:02:12,713
+In version 1.1, the strategy
+was under Identify, too.
+
+53
+00:02:12,933 --> 00:02:16,433
+In 2.0, it's in Govern, and it
+isn't the only thing that moved.
+
+54
+00:02:16,673 --> 00:02:19,757
+So think of Govern as the place
+where Bear sets the rules,
+
+55
+00:02:19,757 --> 00:02:23,033
+for its own people, and for
+anybody else it depends on.
+
+56
+00:02:23,911 --> 00:02:25,211
+So back to the board.
+
+57
+00:02:25,211 --> 00:02:29,191
+Under those six functions, the
+framework has a long list of outcomes.
+
+58
+00:02:29,191 --> 00:02:30,931
+That list is called the Core.
+
+59
+00:02:31,211 --> 00:02:35,091
+An outcome says what should be
+true, like, "backups are tested."
+
+60
+00:02:35,091 --> 00:02:36,351
+It doesn't say how.
+
+61
+00:02:36,851 --> 00:02:40,851
+Bear goes through the list for its
+online store, and picks 40 that matter.
+
+62
+00:02:40,851 --> 00:02:43,691
+That's Bear's own number,
+and not the framework's.
+
+63
+00:02:43,911 --> 00:02:45,991
+Today, 28 of them are true.
+
+64
+00:02:45,991 --> 00:02:47,731
+That's its Current Profile.
+
+65
+00:02:47,731 --> 00:02:49,171
+It wants all 40.
+
+66
+00:02:49,171 --> 00:02:50,831
+That's its Target Profile.
+
+67
+00:02:50,951 --> 00:02:53,011
+And the 12 in green are the gap.
+
+68
+00:02:53,171 --> 00:02:54,811
+Now she's got something to say.
+
+69
+00:02:54,811 --> 00:02:56,571
+Not yes, and not no.
+
+70
+00:02:56,851 --> 00:03:00,591
+We're here, we want to be there,
+and these 12 are what's missing.
+
+71
+00:03:00,691 --> 00:03:03,151
+But 28 out of 40 isn't a grade.
+
+72
+00:03:03,151 --> 00:03:04,691
+The framework doesn't give any.
+
+73
+00:03:04,691 --> 00:03:07,771
+It's voluntary, so nobody's
+checking up on Bear.
+
+74
+00:03:08,614 --> 00:03:11,434
+Let's take one green square, and close it.
+
+75
+00:03:11,434 --> 00:03:13,814
+The framework has five steps for this.
+
+76
+00:03:13,814 --> 00:03:17,774
+First, scope the Profile, which
+means deciding what it covers.
+
+77
+00:03:17,774 --> 00:03:19,474
+It doesn't have to be the whole company.
+
+78
+00:03:19,474 --> 00:03:21,794
+Bear's covers only its online store.
+
+79
+00:03:21,794 --> 00:03:24,498
+Second, gather the information,
+like the policies,
+
+80
+00:03:24,498 --> 00:03:27,814
+and the analysis of what the
+business can't do without.
+
+81
+00:03:27,974 --> 00:03:32,434
+Third, create the Profile, both
+what's true now and what you want.
+
+82
+00:03:32,534 --> 00:03:36,034
+Fourth, analyze the gaps
+between them, and make a plan.
+
+83
+00:03:36,034 --> 00:03:38,332
+Bear backs up its customer
+data every night,
+
+84
+00:03:38,332 --> 00:03:40,834
+but nobody has ever tried to restore it.
+
+85
+00:03:40,834 --> 00:03:43,134
+It wants to know that a restore works.
+
+86
+00:03:43,134 --> 00:03:46,634
+And fifth, implement the
+plan, and update the Profile.
+
+87
+00:03:46,634 --> 00:03:50,814
+The IT manager will test one every
+quarter, starting by a set date.
+
+88
+00:03:50,814 --> 00:03:54,054
+Once that's running, Bear
+updates its Current Profile.
+
+89
+00:03:54,054 --> 00:03:57,894
+That square isn't green anymore, and
+it starts again with the next one.
+
+90
+00:03:58,741 --> 00:04:01,321
+So you've seen two of the
+framework's three parts.
+
+91
+00:04:01,321 --> 00:04:04,241
+The Core is the long list
+of what should be true.
+
+92
+00:04:04,241 --> 00:04:06,534
+The Organizational
+Profiles say which of it
+
+93
+00:04:06,534 --> 00:04:08,601
+is true for Bear, now and later.
+
+94
+00:04:08,721 --> 00:04:10,721
+And the third part is the Tiers.
+
+95
+00:04:10,721 --> 00:04:13,821
+A Tier says how rigorous you
+are about managing the risk.
+
+96
+00:04:13,821 --> 00:04:15,261
+It isn't a grade, either.
+
+97
+00:04:15,261 --> 00:04:18,421
+You pick the Tier that fits your
+risks, and what you can spend.
+
+98
+00:04:18,421 --> 00:04:20,441
+The chapter has a table with all four.
+
+99
+00:04:21,293 --> 00:04:23,693
+Now, would all of that
+protect Bear's customers?
+
+100
+00:04:23,693 --> 00:04:25,213
+Here's cybersecurity risk.
+
+101
+00:04:25,213 --> 00:04:27,893
+That's a threat to your
+systems or your data.
+
+102
+00:04:27,893 --> 00:04:29,253
+And here's privacy risk.
+
+103
+00:04:29,253 --> 00:04:32,593
+That's when using people's data
+causes a problem for the people.
+
+104
+00:04:32,593 --> 00:04:34,553
+They overlap, but they aren't the same.
+
+105
+00:04:34,693 --> 00:04:36,093
+Where would you put these three?
+
+106
+00:04:36,273 --> 00:04:39,593
+The store's down for an afternoon,
+and no personal data's involved.
+
+107
+00:04:39,593 --> 00:04:40,933
+That's security only.
+
+108
+00:04:40,933 --> 00:04:42,573
+Somebody steals the customer list.
+
+109
+00:04:42,573 --> 00:04:43,413
+That's both.
+
+110
+00:04:43,513 --> 00:04:46,573
+It's called a cybersecurity-related
+privacy event.
+
+111
+00:04:46,693 --> 00:04:47,833
+And the last one.
+
+112
+00:04:47,833 --> 00:04:50,993
+Bear's app records where
+its customers go, all day.
+
+113
+00:04:50,993 --> 00:04:52,033
+Nobody broke in.
+
+114
+00:04:52,033 --> 00:04:54,553
+It's working exactly the
+way it was designed.
+
+115
+00:04:55,707 --> 00:04:58,787
+That's privacy only, and
+a firewall won't help.
+
+116
+00:04:59,730 --> 00:05:02,890
+So NIST has a second one,
+the Privacy Framework.
+
+117
+00:05:03,130 --> 00:05:07,430
+It's built the same way, with five
+functions, and a P after each name.
+
+118
+00:05:07,590 --> 00:05:09,190
+Three of them you've already met.
+
+119
+00:05:09,310 --> 00:05:11,550
+The new ones are what the app was missing.
+
+120
+00:05:11,690 --> 00:05:15,555
+Control-P is about managing the data
+closely enough that customers can
+
+121
+00:05:15,555 --> 00:05:18,730
+say what they want, and see
+it, or have it deleted.
+
+122
+00:05:18,970 --> 00:05:22,090
+Communicate-P is about telling
+people what you do with it.
+
+123
+00:05:22,230 --> 00:05:24,420
+And for finding a breach,
+and getting over it,
+
+124
+00:05:24,420 --> 00:05:26,450
+you go back to the first framework.
+
+125
+00:05:26,630 --> 00:05:28,470
+Watch the names of the parts.
+
+126
+00:05:28,590 --> 00:05:32,370
+Version 1.1 of this one
+came out in December 2026,
+
+127
+00:05:32,370 --> 00:05:34,770
+and it changed two of them.
+
+128
+00:05:34,770 --> 00:05:39,950
+The 2027 blueprint still uses the names
+from version 1.0, so learn those.
+
+129
+00:05:40,873 --> 00:05:42,213
+So here's what to keep.
+
+130
+00:05:42,213 --> 00:05:46,293
+There are six functions, and they run
+together, with Govern in the middle.
+
+131
+00:05:46,293 --> 00:05:49,513
+The strategy for risk has been
+in Govern since version 2.0.
+
+132
+00:05:49,513 --> 00:05:51,452
+The Current Profile is where you are,
+
+133
+00:05:51,452 --> 00:05:55,373
+the Target Profile is where you want
+to be, and the gap is your plan.
+
+134
+00:05:55,513 --> 00:05:59,733
+The framework's three parts are the
+Core, the Profiles, and the Tiers.
+
+135
+00:05:59,733 --> 00:06:02,473
+And privacy can go wrong
+when security doesn't.
+
+136
+00:06:03,323 --> 00:06:04,723
+Here's one from the chapter.
+
+137
+00:06:04,723 --> 00:06:07,554
+Polar Inc. checks its vendors
+before it signs with them,
+
+138
+00:06:07,554 --> 00:06:09,423
+and it keeps checking afterward.
+
+139
+00:06:09,423 --> 00:06:10,763
+Which function is that?
+
+140
+00:06:10,863 --> 00:06:12,583
+We haven't sorted that one yet.
+
+141
+00:06:12,583 --> 00:06:14,843
+And look at which version
+the question names.
+
+142
+00:06:14,843 --> 00:06:16,843
+Stop the video here, and work it out.
+
+143
+00:06:25,645 --> 00:06:28,502
+Checking a vendor before you
+sign, and all the way through,
+
+144
+00:06:28,502 --> 00:06:30,425
+is supply chain risk management.
+
+145
+00:06:30,705 --> 00:06:34,665
+In version 1.1, that was in
+Identify, along with the strategy.
+
+146
+00:06:34,665 --> 00:06:38,305
+So Identify is what you'd say if
+you learned it a few years ago.
+
+147
+00:06:38,305 --> 00:06:40,205
+Version 2.0 moved them both.
+
+148
+00:06:40,205 --> 00:06:41,125
+So it's Govern.
+
+149
+00:06:41,125 --> 00:06:43,905
+Polar's setting the rules for
+the companies it depends on.
+
+150
+00:06:43,905 --> 00:06:47,425
+Protect is the safeguards
+themselves, like who can sign in.
+
+151
+00:06:47,425 --> 00:06:49,885
+And Detect is about finding an attack.
+
+152
+00:06:49,885 --> 00:06:52,145
+An unsafe vendor isn't an attack.
+
+153
+00:06:53,023 --> 00:06:55,328
+So the next time somebody
+asks whether you're secure,
+
+154
+00:06:55,328 --> 00:06:57,943
+tell them where you are,
+and where you want to be.
+
+155
+00:06:57,943 --> 00:07:00,450
+The full chapter is free on cpabear.com,
+
+156
+00:07:00,450 --> 00:07:03,643
+along with practice
+questions on all of this.
+
+157
+00:07:03,643 --> 00:07:07,343
+The framework told Bear what should
+be true, and it left out how.
+
+158
+00:07:07,483 --> 00:07:09,843
+In the next video, we'll
+go and get the how.
+
+159
+00:07:09,843 --> 00:07:11,525
+We'll open a catalog of controls,
+
+160
+00:07:11,525 --> 00:07:13,800
+and find out why the
+most important number in
+
+161
+00:07:13,800 --> 00:07:15,783
+one of them has been left blank.
+
+162
+00:07:15,963 --> 00:07:16,883
+See you there.

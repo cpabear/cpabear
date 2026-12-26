@@ -2,17 +2,17 @@
 
 As of December 26, 2026. All 561 scripts are written and checked, and what is left is the voice.
 
-In the current design, 503 videos are rendered: 145 with the voice and 358 silent, with captions. The other 58 (the FAR videos under "Voice again", and AUD 5.2 and 7.2) are not, since the recordings they have say the old words.
+In the current design, 503 videos are rendered: 152 with the voice and 351 silent, with captions. The other 58 (the first 56 FAR videos under "Voice again", and AUD 5.2 and 7.2) are not, since the recordings they have say the old words.
 
 | Section | Scripts | Voiced | Never voiced | Voice again | Credits, about |
 |---|---:|---:|---:|---:|---:|
-| FAR | 112 | 112 | None | 56 | 12,000 |
+| FAR | 112 | 112 | None | 57 | 12,000 |
 | AUD | 98 | 64 | 34 | 3 | 52,000 |
 | REG | 100 | 5 | 95 | None | 146,000 |
 | BAR | 94 | 5 | 89 | None | 139,000 |
-| ISC | 78 | 12 | 66 | 4, with Rob | None |
+| ISC | 78 | 19 | 59 | 3, with Rob | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **561** | **203** | **358** | **63** | **466,000** |
+| **All** | **561** | **210** | **351** | **63** | **466,000** |
 
 The credits are estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
@@ -20,31 +20,32 @@ The credits are estimates, at what was charged in December 2026: about 0.22 a ch
 
 All 78 ISC videos are to have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob, so the section has one narrator. That includes the five that had the ElevenLabs voice. The other sections keep Lauren unless this list says otherwise.
 
-- **Done.** Rob's voice is in 0.1 to 1.6 and 11.8. Lauren's is still in 2.2, 5.2, 9.3, and 9.4, and the other 66 are silent.
+- **Done.** Rob's voice is in 0.1 to 3.1, 3.3, 3.4, and 11.8. Lauren's is still in 5.2, 9.3, and 9.4, and the other 59 are silent.
 - **How.** `narrate.py` picks the voice by the section (`voice_of`). Rob's settings, spellings, and sounds are `ROB_SETTINGS`, `ROB_SPOKEN`, and `ROB_SOUNDS` there, apart from Lauren's. Mistral sends no times with the voice, so [`align.py`](align.py) finds each word in the audio. On ElevenLabs recordings, half the words came within 0.04 seconds of the times it gave, and 19 in 20 within about 0.3.
 - **Cost.** $13 per million characters in December 2026. The section is 1,061 passages and about 521,400 characters, so $6.78, or about $8.50 with a quarter more for retakes. `narrate.py` counts what it sends (in `~/.cache/cpabear-videos/voxtral-characters.txt`) and stops at `ASK_AT`, a little under $12: ask the project's owner before raising it.
 - **Pace.** Rob is quicker than Lauren: 11.8 went from 8.7 to 7.4 minutes with the same words. Look at every screen again once a video is voiced.
 - **The model is a public preview,** so it can change without notice: voice the section over a day or two, not weeks.
 - **Disclosure.** Mistral's terms say its speech may not be passed off as a person's, so say wherever the videos are published that the voice is generated.
 
-## Voice again: 59 videos, about 13,000 credits
+## Voice again: 60 videos, about 13,000 credits
 
 The reviews changed words in these after they were voiced, so their recordings and their `captions.srt` say the old ones. Start here: they are cheap, and FAR is finished once they are done.
 
 - **FAR (56):** 0.1, 1.2, 1.3, 1.4, 1.5, 2.1, 2.4, 2.5, 2.7, 2.8, 2.10, 2.12, 3.3, 3.5, 3.6, 4.3, 4.6, 5.3, 6.1, 6.2, 6.4, 7.2, 7.3, 7.5, 8.4, 8.6, 9.6, 10.3, 10.4, 10.6, 10.8, 11.3, 11.4, 11.5, 11.6, 12.1, 12.5, 12.6, 12.8, 13.2, 13.3, 13.4, 14.3, 14.4, 15.4, 15.6, 15.7, 15.8, 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8
+- **FAR 4.1:** its words did not change, but the voice says "the thirty-onest" for "the 31st", which `narrate.py` used to spell that way. It is rendered with the slip.
 - **AUD (3):** 0.1 (the voice spells out "A-U-D"; it is one word), 5.2, 7.2
 
-Only the passages that changed are voiced, which is why it costs so little. That holds where the earlier recordings are kept (`~/.cache/cpabear-videos/voiced`). On a new machine, bring them back first from [cpabear/narration](https://github.com/cpabear/narration), as the [README](README.md#keep-the-recordings) says. Without them, these 59 cost about 92,000 credits.
+Only the passages that changed are voiced, which is why it costs so little. That holds where the earlier recordings are kept (`~/.cache/cpabear-videos/voiced`). On a new machine, bring them back first from [cpabear/narration](https://github.com/cpabear/narration), as the [README](README.md#keep-the-recordings) says. Without them, these 60 cost about 94,000 credits.
 
 ```bash
-for n in 0-1 1-2 1-3 1-4 1-5 2-1 2-4 2-5 2-7 2-8 2-10 2-12 3-3 3-5 3-6 4-3 4-6 5-3 6-1 6-2 6-4 7-2 7-3 7-5 8-4 8-6 9-6 10-3 10-4 10-6 10-8 11-3 11-4 11-5 11-6 12-1 12-5 12-6 12-8 13-2 13-3 13-4 14-3 14-4 15-4 15-6 15-7 15-8 16-1 16-2 16-3 16-4 16-5 16-6 16-7 16-8; do .venv/bin/python videos/narrate.py videos/far/$n-*/ || break; done
+for n in 0-1 1-2 1-3 1-4 1-5 2-1 2-4 2-5 2-7 2-8 2-10 2-12 3-3 3-5 3-6 4-1 4-3 4-6 5-3 6-1 6-2 6-4 7-2 7-3 7-5 8-4 8-6 9-6 10-3 10-4 10-6 10-8 11-3 11-4 11-5 11-6 12-1 12-5 12-6 12-8 13-2 13-3 13-4 14-3 14-4 15-4 15-6 15-7 15-8 16-1 16-2 16-3 16-4 16-5 16-6 16-7 16-8; do .venv/bin/python videos/narrate.py videos/far/$n-*/ || break; done
 ```
 
 ```bash
 for n in 0-1 5-2 7-2; do .venv/bin/python videos/narrate.py videos/aud/$n-*/ || break; done
 ```
 
-## Never voiced: 358 videos, about 452,000 credits for the 292 outside ISC
+## Never voiced: 351 videos, about 452,000 credits for the 292 outside ISC
 
 A video that has been voiced has a `captions.srt` beside its `script.md`, and one that never was does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
 
@@ -105,14 +106,13 @@ Check a fact in five of these before you voice them: 2.8 (what it says about the
 | 13. A government's statements | 7 of 8 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.8 | 10,700 |
 | 14. A government's transactions | 8 of 8 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8 | 12,000 |
 
-### ISC: 70 videos left for Rob, about 468,000 characters
+### ISC: 62 videos left for Rob, about 415,000 characters
 
-No ElevenLabs credits: see [Voxtral's Rob](#isc-has-another-voice-voxtrals-rob), above. Four of these have Lauren's voice now (2.2, 5.2, 9.3, 9.4).
+No ElevenLabs credits: see [Voxtral's Rob](#isc-has-another-voice-voxtrals-rob), above. Three of these have Lauren's voice now (5.2, 9.3, 9.4).
 
 | Unit | To voice | Videos | Characters |
 |---|---:|---|---:|
-| 2. Availability | 5 of 5 | 2.1, 2.2, 2.3, 2.4, 2.5 | 33,800 |
-| 3. Change management | 5 of 5 | 3.1, 3.2, 3.3, 3.4, 3.5 | 32,600 |
+| 3. Change management | 2 of 5 | 3.2, 3.5 | 12,900 |
 | 4. Data and databases | 4 of 4 | 4.1, 4.2, 4.3, 4.4 | 26,900 |
 | 5. SQL and combined data | 5 of 5 | 5.1, 5.2, 5.3, 5.4, 5.5 | 35,400 |
 | 6. Business processes | 4 of 4 | 6.1, 6.2, 6.3, 6.4 | 28,700 |

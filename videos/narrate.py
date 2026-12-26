@@ -182,6 +182,7 @@ def say(text: str) -> str:
     text = re.sub(r"(\d[\d,]*(?:\.\d+)?)%", lambda m: f"{words(m[1])} percent", text)
     text = re.sub(rf"\b({MONTHS}) (\d{{1,2}})\b(?!,\d)", lambda m: f"{m[1]} {num2words(int(m[2]), to='ordinal')}", text)
     text = re.sub(r"(?<![\d,.])(19|20)(\d\d)(?![\d,]|\.\d)", year, text)
+    text = re.sub(r"\b(\d+)(?:st|nd|rd|th)\b", lambda m: num2words(int(m[1]), to="ordinal"), text)
     text = re.sub(r"\b(\d{1,2}):0(\d)\b", lambda m: f"{words(m[1])} oh {words(m[2])}" if m[2] != "0" else f"{words(m[1])} o'clock", text)
     text = re.sub(r"(\d[\d,]*\d(?:\.\d+)?|\d(?:\.\d+)?)", lambda m: words(m[1]), text)
     return text.replace('"', "")
