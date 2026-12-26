@@ -95,6 +95,7 @@ ROB_SPOKEN = {
 # And these need their sounds, in Mistral's phonetic letters, since no spelling is right every time ("reg." came out as "regular").
 ROB_SOUNDS = {
     "AUD": ["ɔ", "d"], "REG": ["ɹ", "ɛ", "g"], "columnar": ["k", "ə", "l", "ʌ", "m", "n", "ɚ"], "Columnar": ["k", "ə", "l", "ʌ", "m", "n", "ɚ"],
+    "waff": ["w", "æ", "f"],
     "ay": ["eɪ"],  # what is left of "birthday" in ISC 8.3
 }
 # Short forms that start with A. In any other run of letters, such as "A D M Z" for "a DMZ", the A is a word.
@@ -185,8 +186,11 @@ def say(text: str) -> str:
     text = re.sub(r"(?<![\d,.])(19|20)(\d\d)(?![\d,]|\.\d)", year, text)
     text = re.sub(r"\b(\d+)(?:st|nd|rd|th)\b", lambda m: num2words(int(m[1]), to="ordinal"), text)
     text = re.sub(r"\b(\d{1,2}):0(\d)\b", lambda m: f"{words(m[1])} oh {words(m[2])}" if m[2] != "0" else f"{words(m[1])} o'clock", text)
+    # C1 as "C one" and line 2b as "line two B". Section 10A and 3D sound right as they are.
+    text = re.sub(r"\b([A-Z]{1,3})(?=\d)", r"\1 ", text)
+    text = re.sub(r"(?<!Section )\b(\d+)([a-rt-zA-CE-RT-Z])\b", lambda m: f"{m[1]} {m[2].upper()}", text)
     text = re.sub(r"(\d[\d,]*\d(?:\.\d+)?|\d(?:\.\d+)?)", lambda m: words(m[1]), text)
-    return text.replace('"', "")
+    return re.sub(r"(?<=\w)tys\b", "ties", text).replace('"', "")  # the 1990s
 
 
 def rob_says(text: str) -> str:

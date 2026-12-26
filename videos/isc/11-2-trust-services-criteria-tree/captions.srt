@@ -543,89 +543,89 @@ tree belong in the report.
 Stop the video here, and work it out.
 
 120
-00:05:39,718 --> 00:05:41,723
+00:05:39,700 --> 00:05:41,634
 Management wants to cover availability,
 
 121
-00:05:41,723 --> 00:05:44,118
+00:05:41,634 --> 00:05:43,900
 and it doesn't see a need for security.
 
 122
-00:05:44,118 --> 00:05:45,258
+00:05:43,900 --> 00:05:45,200
 The branch is easy.
 
 123
-00:05:45,258 --> 00:05:49,238
+00:05:45,200 --> 00:05:49,160
 It wants availability, so
 leaving out A1 can't be right.
 
 124
-00:05:49,238 --> 00:05:50,778
+00:05:49,260 --> 00:05:50,700
 But can it leave out the trunk?
 
 125
-00:05:50,778 --> 00:05:51,338
+00:05:50,700 --> 00:05:51,240
 No.
 
 126
-00:05:51,338 --> 00:05:54,027
+00:05:51,240 --> 00:05:53,727
 The A1 criteria are never
 used by themselves,
 
 127
-00:05:54,027 --> 00:05:57,058
+00:05:53,727 --> 00:05:56,560
 because they only add
 to the common criteria.
 
 128
-00:05:57,218 --> 00:05:59,218
+00:05:56,720 --> 00:05:58,780
 And does it need all five categories?
 
 129
-00:05:59,218 --> 00:06:01,898
+00:05:58,780 --> 00:06:01,320
 No, only the ones that match its promises.
 
 130
-00:06:01,898 --> 00:06:06,918
+00:06:01,320 --> 00:06:06,300
 So it's the common criteria,
 together with A1.1 to A1.3.
 
 131
-00:06:07,058 --> 00:06:09,754
+00:06:06,300 --> 00:06:08,817
 That means that this report
 covers security, too,
 
 132
-00:06:09,754 --> 00:06:12,258
+00:06:08,817 --> 00:06:11,180
 whether management asked for it or not.
 
 133
-00:06:13,182 --> 00:06:15,382
+00:06:12,043 --> 00:06:14,243
 So when you get a
 promise, find its branch,
 
 134
-00:06:15,382 --> 00:06:17,962
+00:06:14,243 --> 00:06:16,823
 and remember that the trunk comes with it.
 
 135
-00:06:17,962 --> 00:06:20,432
+00:06:16,823 --> 00:06:19,293
 The full chapter is free on cpabear.com,
 
 136
-00:06:20,432 --> 00:06:23,302
+00:06:19,293 --> 00:06:22,163
 with practice questions and a simulation.
 
 137
-00:06:23,302 --> 00:06:26,639
+00:06:22,163 --> 00:06:25,500
 In the next video, we'll look at
 four companies that work for Polar,
 
 138
-00:06:26,639 --> 00:06:29,602
+00:06:25,500 --> 00:06:28,463
 and decide which of them
 belong in that SOC 2 report.
 
 139
-00:06:29,922 --> 00:06:30,802
+00:06:28,783 --> 00:06:29,663
 See you there.

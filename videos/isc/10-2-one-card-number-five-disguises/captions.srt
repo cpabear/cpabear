@@ -565,89 +565,89 @@ thief and once for the refund.
 Stop the video here, and work it out.
 
 128
-00:05:22,198 --> 00:05:24,798
+00:05:22,186 --> 00:05:24,846
 All four of these would hide
 the numbers from a thief.
 
 129
-00:05:24,958 --> 00:05:27,158
+00:05:24,846 --> 00:05:27,026
 But Polar has to send
 money to that account,
 
 130
-00:05:27,158 --> 00:05:28,898
+00:05:27,026 --> 00:05:28,826
 so it needs the whole number back.
 
 131
-00:05:28,998 --> 00:05:31,458
+00:05:28,926 --> 00:05:31,786
 A hash only goes one way, so that's out.
 
 132
-00:05:31,578 --> 00:05:35,958
+00:05:31,986 --> 00:05:36,946
 MD5 has been broken, too, but don't
 let that send you to SHA-256.
 
 133
-00:05:35,958 --> 00:05:38,558
+00:05:36,946 --> 00:05:39,846
 It's a better hash, and it
 still doesn't come back.
 
 134
-00:05:38,738 --> 00:05:41,698
+00:05:40,086 --> 00:05:42,886
 Masking what's stored throws
 the other digits away.
 
 135
-00:05:41,698 --> 00:05:45,018
+00:05:42,886 --> 00:05:46,466
 So it's encryption, and look at
 the second half of that choice.
 
 136
-00:05:45,018 --> 00:05:46,678
+00:05:46,466 --> 00:05:48,146
 The keys are stored separately.
 
 137
-00:05:46,678 --> 00:05:48,118
+00:05:48,146 --> 00:05:49,606
 The hotel didn't do that.
 
 138
-00:05:48,975 --> 00:05:51,402
+00:05:50,471 --> 00:05:52,898
 So the next time a hotel
 charges you for peanuts,
 
 139
-00:05:51,402 --> 00:05:54,035
+00:05:52,898 --> 00:05:55,531
 that's probably a ticket,
 and not your number.
 
 140
-00:05:54,035 --> 00:05:56,439
+00:05:55,531 --> 00:05:57,935
 The full chapter is free on cpabear.com,
 
 141
-00:05:56,439 --> 00:06:00,535
+00:05:57,935 --> 00:06:02,031
 along with practice questions
 and a simulation on all of this.
 
 142
-00:06:00,535 --> 00:06:02,897
+00:06:02,031 --> 00:06:04,393
 In the next video, somebody's
 leaving for a new job,
 
 143
-00:06:02,897 --> 00:06:05,515
+00:06:04,393 --> 00:06:07,011
 and they'd like to take the
 customer list with them.
 
 144
-00:06:05,515 --> 00:06:07,555
+00:06:07,011 --> 00:06:09,051
 There are five ways out of the office.
 
 145
-00:06:07,555 --> 00:06:10,195
+00:06:09,051 --> 00:06:11,691
 We'll see which ones a
 data loss tool can watch.
 
 146
-00:06:10,195 --> 00:06:11,095
+00:06:11,691 --> 00:06:12,591
 See you there.

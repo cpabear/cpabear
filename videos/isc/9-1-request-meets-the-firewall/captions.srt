@@ -336,335 +336,335 @@ It knows who's talking.
 It still doesn't know what they say.
 
 77
-00:03:19,768 --> 00:03:22,408
+00:03:19,816 --> 00:03:22,356
 So Koala needs something
 that opens the envelope.
 
 78
-00:03:22,408 --> 00:03:24,748
+00:03:22,456 --> 00:03:24,656
 Here's the way from the
 internet to the store.
 
 79
-00:03:24,748 --> 00:03:26,808
+00:03:24,656 --> 00:03:26,636
 The network firewall stays where it is.
 
 80
-00:03:26,808 --> 00:03:29,208
+00:03:26,636 --> 00:03:29,036
 It still keeps strangers
 away from the database.
 
 81
-00:03:29,208 --> 00:03:33,328
+00:03:29,136 --> 00:03:33,016
 And in front of the store goes a
 web application firewall, or WAF.
 
 82
-00:03:33,328 --> 00:03:36,968
+00:03:33,176 --> 00:03:36,756
 It reads the whole web request, and
 it looks for the marks of an attack.
 
 83
-00:03:36,968 --> 00:03:40,108
+00:03:36,896 --> 00:03:39,856
 The order number goes through
 both, and on to the store.
 
 84
-00:03:40,108 --> 00:03:43,468
+00:03:39,956 --> 00:03:43,216
 The third one gets past the first
 firewall, the same as before.
 
 85
-00:03:43,468 --> 00:03:45,725
+00:03:43,336 --> 00:03:45,438
 And the WAF sees a
 database command where a
 
 86
-00:03:45,725 --> 00:03:47,788
+00:03:45,438 --> 00:03:47,456
 number should be, and blocks it.
 
 87
-00:03:47,788 --> 00:03:49,128
+00:03:47,456 --> 00:03:48,836
 Does that fix the store?
 
 88
-00:03:49,128 --> 00:03:49,928
+00:03:48,836 --> 00:03:49,736
 Not really.
 
 89
-00:03:49,928 --> 00:03:52,739
+00:03:49,736 --> 00:03:52,584
 The store's own program should
 check what people type,
 
 90
-00:03:52,739 --> 00:03:54,908
+00:03:52,584 --> 00:03:54,796
 and that's called input validation.
 
 91
-00:03:54,908 --> 00:03:56,768
+00:03:54,896 --> 00:03:56,756
 The WAF is a second layer.
 
 92
-00:03:56,768 --> 00:04:00,468
+00:03:56,756 --> 00:04:00,636
 You want both, and you don't take
 one away because you have the other.
 
 93
-00:04:01,327 --> 00:04:02,847
+00:04:01,458 --> 00:04:02,978
 Now say you're testing this.
 
 94
-00:04:02,847 --> 00:04:03,907
+00:04:02,978 --> 00:04:04,038
 What would you see?
 
 95
-00:04:03,907 --> 00:04:07,307
+00:04:04,038 --> 00:04:07,438
 In the network firewall's log,
 the first request was denied.
 
 96
-00:04:07,307 --> 00:04:09,887
+00:04:07,438 --> 00:04:10,018
 The second was permitted,
 and so was the third.
 
 97
-00:04:09,887 --> 00:04:11,647
+00:04:10,018 --> 00:04:11,778
 And every one of those is right.
 
 98
-00:04:11,647 --> 00:04:13,527
+00:04:11,778 --> 00:04:13,658
 It did just what its rules say.
 
 99
-00:04:13,527 --> 00:04:16,879
+00:04:13,658 --> 00:04:17,010
 So if that's all you test, you'll
 write down that the firewall works,
 
 100
-00:04:16,879 --> 00:04:18,807
+00:04:17,010 --> 00:04:18,938
 and the orders can still walk out.
 
 101
-00:04:18,927 --> 00:04:20,767
+00:04:19,058 --> 00:04:20,898
 The other log is where you'd see it.
 
 102
-00:04:20,767 --> 00:04:22,667
+00:04:20,898 --> 00:04:22,798
 One passed, and one blocked.
 
 103
-00:04:22,667 --> 00:04:24,227
+00:04:22,798 --> 00:04:24,358
 And ask one more thing.
 
 104
-00:04:24,227 --> 00:04:26,747
+00:04:24,358 --> 00:04:26,878
 What does this second
 firewall sit in front of?
 
 105
-00:04:26,747 --> 00:04:29,007
+00:04:26,878 --> 00:04:29,138
 It only protects the
 application behind it.
 
 106
-00:04:29,007 --> 00:04:31,094
+00:04:29,138 --> 00:04:31,225
 If Koala has another site for its dealers,
 
 107
-00:04:31,094 --> 00:04:34,067
+00:04:31,225 --> 00:04:34,198
 you need to know who's reading
 the mail for that one.
 
 108
-00:04:35,028 --> 00:04:37,968
+00:04:35,052 --> 00:04:37,772
 The exam describes a
 firewall, and you name it.
 
 109
-00:04:37,968 --> 00:04:39,628
+00:04:37,772 --> 00:04:39,432
 So go by what it looks at.
 
 110
-00:04:39,628 --> 00:04:42,268
+00:04:39,532 --> 00:04:42,272
 Each header, on its own: packet-filtering.
 
 111
-00:04:42,268 --> 00:04:45,288
+00:04:42,272 --> 00:04:45,232
 The header, and whether there's
 a conversation: stateful.
 
 112
-00:04:45,468 --> 00:04:48,579
+00:04:45,232 --> 00:04:48,370
 A proxy, or application-level
 firewall, reads the content,
 
 113
-00:04:48,579 --> 00:04:50,548
+00:04:48,370 --> 00:04:50,352
 and it works as a go-between.
 
 114
-00:04:50,548 --> 00:04:54,008
+00:04:50,352 --> 00:04:53,932
 It makes the call for you, so the
 two sides never talk directly.
 
 115
-00:04:54,108 --> 00:04:55,128
+00:04:53,932 --> 00:04:54,932
 That's slower.
 
 116
-00:04:55,308 --> 00:04:58,324
+00:04:55,052 --> 00:04:58,036
 A next-generation firewall does
 what the stateful one does,
 
 117
-00:04:58,324 --> 00:05:01,488
+00:04:58,036 --> 00:05:01,172
 and it knows which application
 this is, and which user.
 
 118
-00:05:01,648 --> 00:05:04,728
+00:05:01,332 --> 00:05:04,252
 It usually has an intrusion
 prevention system built in.
 
 119
-00:05:04,728 --> 00:05:07,928
+00:05:04,252 --> 00:05:07,272
 And the WAF reads web
 requests to one application.
 
 120
-00:05:08,744 --> 00:05:09,984
+00:05:08,082 --> 00:05:09,322
 So here's what to keep.
 
 121
-00:05:09,984 --> 00:05:12,284
+00:05:09,322 --> 00:05:11,622
 The header is the outside of the envelope.
 
 122
-00:05:12,284 --> 00:05:16,484
+00:05:11,622 --> 00:05:15,822
 The rules go from the top, and the
 last one says no to everything else.
 
 123
-00:05:16,704 --> 00:05:20,564
+00:05:16,042 --> 00:05:19,902
 A stateful firewall also asks
 if anybody wanted this reply.
 
 124
-00:05:20,564 --> 00:05:22,648
+00:05:19,902 --> 00:05:21,987
 And if the attack is in
 the words of the request,
 
 125
-00:05:22,648 --> 00:05:24,344
+00:05:21,987 --> 00:05:23,682
 you need the one that reads them.
 
 126
-00:05:24,344 --> 00:05:26,744
+00:05:23,682 --> 00:05:26,082
 The program should still
 check what people type.
 
 127
-00:05:27,630 --> 00:05:29,030
+00:05:26,969 --> 00:05:28,369
 Here's one from the chapter.
 
 128
-00:05:29,030 --> 00:05:31,917
+00:05:28,369 --> 00:05:31,256
 Polar has a customer portal
 behind a stateful firewall,
 
 129
-00:05:31,917 --> 00:05:35,410
+00:05:31,256 --> 00:05:34,749
 and a security test gets other
 customers' records out of it.
 
 130
-00:05:35,410 --> 00:05:38,790
+00:05:34,749 --> 00:05:38,129
 Before you pick, ask what each
 control would have to read.
 
 131
-00:05:38,790 --> 00:05:40,830
+00:05:38,129 --> 00:05:40,169
 Stop the video here, and work it out.
 
 132
-00:05:49,643 --> 00:05:52,383
+00:05:48,981 --> 00:05:51,721
 From the outside, this
 is ordinary web traffic.
 
 133
-00:05:52,383 --> 00:05:54,243
+00:05:51,721 --> 00:05:53,581
 The attack's in what somebody typed.
 
 134
-00:05:54,243 --> 00:05:56,027
+00:05:53,581 --> 00:05:55,365
 So it's the web application firewall,
 
 135
-00:05:56,027 --> 00:05:59,023
+00:05:55,365 --> 00:05:58,361
 because it's the only one
 here that reads the request.
 
 136
-00:05:59,023 --> 00:06:01,791
+00:05:58,361 --> 00:06:01,130
 Another packet-filtering firewall
 would look at the same headers,
 
 137
-00:06:01,791 --> 00:06:02,823
+00:06:01,130 --> 00:06:02,161
 and see nothing.
 
 138
-00:06:02,823 --> 00:06:06,603
+00:06:02,161 --> 00:06:05,941
 Stricter port rules can't help,
 because the portal needs that port.
 
 139
-00:06:06,603 --> 00:06:09,203
+00:06:05,941 --> 00:06:08,541
 And a host-based firewall
 protects one computer,
 
 140
-00:06:09,203 --> 00:06:11,023
+00:06:08,541 --> 00:06:10,361
 but it goes by rules, too.
 
 141
-00:06:11,023 --> 00:06:13,974
+00:06:10,361 --> 00:06:13,313
 It has to let web requests
 in, and it doesn't read them.
 
 142
-00:06:14,736 --> 00:06:17,550
+00:06:14,074 --> 00:06:16,888
 So when a firewall's on and
 something still gets through,
 
 143
-00:06:17,550 --> 00:06:19,436
+00:06:16,888 --> 00:06:18,774
 ask what it was able to read.
 
 144
-00:06:19,436 --> 00:06:21,772
+00:06:18,774 --> 00:06:21,110
 The full chapter is free on cpabear.com,
 
 145
-00:06:21,772 --> 00:06:24,736
+00:06:21,110 --> 00:06:24,074
 along with practice
 questions on all of this.
 
 146
-00:06:24,916 --> 00:06:27,694
+00:06:24,254 --> 00:06:27,032
 In the next video, somebody
 opens the wrong attachment,
 
 147
-00:06:27,694 --> 00:06:31,116
+00:06:27,032 --> 00:06:30,454
 and we'll see how far one infected
 laptop can get in an office where
 
 148
-00:06:31,116 --> 00:06:33,996
+00:06:30,454 --> 00:06:33,334
 everything's connected,
 and in one where it isn't.
 
 149
-00:06:34,176 --> 00:06:35,036
+00:06:33,514 --> 00:06:34,374
 See you there.
