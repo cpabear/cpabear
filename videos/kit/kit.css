@@ -133,7 +133,7 @@ table.tight th, table.tight td { padding-top: 0.3em; padding-bottom: 0.3em; }
 th { line-height: 1.2; vertical-align: bottom; }
 th:first-child, td:first-child { padding-left: 0; text-align: left; } th:last-child, td:last-child { padding-right: 0; }
 th.l, td.l { text-align: left; }
-td:not(:first-child), .te > span:last-child, svg.line .ax { font-variant-numeric: tabular-nums; } td.l { font-variant-numeric: normal; }
+td:not(:first-child), .te > span:last-child, svg.line .ax { font-variant-numeric: tabular-nums; } td:is(.l, .w) { font-variant-numeric: normal; } /* equal-width figures would widen the hyphen in "long-term" */
 svg.line .unlit .ax { font-variant-numeric: normal; } /* as wide as the words that take their place */
 .te > span:last-child { white-space: nowrap; }
 thead th { border-bottom: 2px solid var(--text); }
@@ -191,7 +191,9 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .tl .tick { width: 4px; border-radius: 2px; background: var(--text); }
 .tl .ahead { background: var(--ahead); } /* the stretch, and the ticks, that the voice has not reached */
 .tl .ev { line-height: 1.25; } .tl .ev b, .tl .ev .sub { display: block; }
-.tl .span { display: grid; place-items: center start; box-sizing: border-box; transform-origin: left center; font-weight: 500; white-space: nowrap; }
+.tl .span { display: flex; align-items: center; box-sizing: border-box; transform-origin: left center; font-weight: 500; white-space: nowrap; }
+.tl .span::before, .tl .span::after { content: ""; flex: 1 1 0; } .tl .span::before { max-width: 26px; } /* a narrow band centers its label */
+.tl .span > span { flex: none; }
 
 /* Decisions: text and lines, with no boxes */
 .flow { display: flex; flex-direction: column; }

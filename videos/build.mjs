@@ -174,7 +174,7 @@ const table = (args, items, start, kind) => {
       let [t, rest] = takeCue(left ? raw.slice(1).trim() : raw);
       if (plain[c]) rest = rest.replaceAll("**", "");
       const inner = `<span${t === null ? "" : `${fx(t)} style="display:inline-block"`}>${pair(rest, { bold: false, time: t ?? times[n], lit, place: c })}</span>`;
-      return `<td${left || !onRight[c] ? ' class="l"' : ""}${indent ? ` style="padding-left:${0.2 + indent * 1.1}em"` : ""}>${rest || kind === "st" ? inner : ""}</td>`;
+      return `<td${left || !onRight[c] ? ' class="l"' : /[a-z]-[a-z]/i.test(rest) ? ' class="w"' : ""}${indent ? ` style="padding-left:${0.2 + indent * 1.1}em"` : ""}>${rest || kind === "st" ? inner : ""}</td>`;
     }).join("");
     return `<tr class="${names.join(" ")}"${fx(times[n], kind === "st" ? "fade" : "left")}>${body}</tr>`;
   });
@@ -555,8 +555,7 @@ const BLOCKS = {
         if (!m) return fail(`${scene.id}: a span should read "span lemon 3..9 Label": ${item.rest}`);
         const row = Number(oo.row ?? 1);
         const from = at(+m[2]) - EDGE.size / 2, w = at(+m[3]) - at(+m[2]) - 4;
-        const inset = Math.min(26, Math.max((w - wideOf(m[4])) / 2, 0)); // a narrow band centers its label
-        html += `<div class="span" style="background:${band(m[1] ?? "gray")};left:${px(from)};width:${px(w)};padding-left:${px(inset)};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
+        html += `<div class="span" style="background:${band(m[1] ?? "gray")};left:${px(from)};width:${px(w)};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
         return;
       }
       const m = /^(-?[\d.]+)\s*(\^)?\s*(.*)$/.exec(item.rest);
