@@ -12,6 +12,7 @@ The video series that teaches the textbook, section by section: FAR first, then 
 | `tools/` | `check.py` builds a draft and lists what to fix in it, `listen.py` transcribes the narration and lists where it differs from the script, `sim.mjs` opens a simulation to take its picture, and `voices.py` saves the recordings to `cpabear/narration` and brings them back |
 | `PRONUNCIATION.md` | How names and acronyms are said (AUD, REG, SOC 2), for any voice. Read it before voicing anything |
 | `narrate.py` | Voices a script, times it, and writes the captions |
+| `align.py` | Finds when each word is said, for a voice that comes without times (ISC's) |
 | `build.mjs` | Lays the screens out to the narration's times, checks them, and writes a [HyperFrames](https://hyperframes.heygen.com/) composition |
 | `render.mjs` | Renders the composition to an MP4 |
 | `kit/` | What every video shares: its look (`kit.css`, in the colors and typefaces of [DESIGN.md](../DESIGN.md)), its motion (`kit.js`), fonts, and pictures |
@@ -30,6 +31,8 @@ mkdir -p ~/.cache/cpabear-videos && curl -L -o ~/.cache/cpabear-videos/gsap.min.
 ```
 
 The voice is [ElevenLabs](https://elevenlabs.io/)'s Eleven v4 Turbo, with the voice Lauren from its voice library (`VOICE` and `MODEL` in `narrate.py`). It needs an API key in the `ELEVENLABS_API_KEY` environment variable, on the Creator plan or higher. Never write the key in a file here. Drafts need no key.
+
+ISC has another voice: [Voxtral](https://docs.mistral.ai/studio/audio/text-to-speech) Mini TTS 3.1 from Mistral, with its preset voice Rob (`ROB` and `ROB_MODEL`). It needs a key in `MISTRAL_API_KEY`. `narrate.py` picks the voice by the video's section, and everything below works the same for both. Mistral does not say when each word is said, so `align.py` finds the words in the audio, with a small speech model that it downloads the first time (about 95 MB). `narrate.py` lists any word that it could hardly hear: listen to those first, since the voice may have left one out. It also counts the characters sent, and stops before they cost $12 in all (`ASK_AT`).
 
 While you write, build a draft. It guesses how long each sentence takes instead of voicing it, so it needs a few seconds and costs nothing:
 

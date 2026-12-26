@@ -10,23 +10,21 @@ In the current design, 503 videos are rendered: 138 with the voice and 365 silen
 | AUD | 98 | 64 | 34 | 3 | 52,000 |
 | REG | 100 | 5 | 95 | None | 146,000 |
 | BAR | 94 | 5 | 89 | None | 139,000 |
-| ISC | 78 | 5 | 73 | None | 107,000 |
+| ISC | 78 | 5 | 73 | 4, with Rob | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **561** | **196** | **365** | **59** | **573,000** |
+| **All** | **561** | **196** | **365** | **63** | **466,000** |
 
 The credits are estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
-## ISC gets another voice: Voxtral's Rob
+## ISC has another voice: Voxtral's Rob
 
-All 78 ISC videos are to be voiced with Mistral's Voxtral Mini TTS 3.1, including the five that have the ElevenLabs voice (2.2, 5.2, 9.3, 9.4, 11.8), so the section has one narrator. The other sections keep Lauren unless this list says otherwise.
+All 78 ISC videos are to have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob, so the section has one narrator. That includes the five that had the ElevenLabs voice. The other sections keep Lauren unless this list says otherwise.
 
-- **Settings.** Model `voxtral-mini-tts-3-1`, preset voice Rob (American English), expressiveness 2 (the default in Mistral's Studio), with realtime off. The key is in `MISTRAL_API_KEY`. The model is in public preview, so it can change without notice: voice the section over a day or two, not weeks.
-- **Request.** `POST https://api.mistral.ai/v1/audio/speech` with `model`, `input` (the words), `voice_id` (Rob is `voice_485`), `expressiveness`, `language` (`en`), and `response_format` (`wav`, `flac`, or `mp3`). It answers with JSON whose `audio_data` is the sound in base64, mono at 24 kHz. This is from [the documentation](https://docs.mistral.ai/studio/audio/text-to-speech) on December 26, 2026, whose examples still name `voxtral-mini-tts-3-0`, and has not been tried. It gives no longest text, no way to carry the tone from one request to the next, and no rule for reading numbers, so keep sending words from `say()`.
-- **Cost.** The section is 1,061 passages and 521,618 characters, the longest 1,266: $6.78 at $13 per million characters, or about $8.50 with a quarter more for retakes. Mistral does not say in an answer what it charged, so count the characters sent.
-- **To write first.** `narrate.py` knows only ElevenLabs. Add Voxtral beside it, for ISC alone, and leave the ElevenLabs settings and the key of its cache (`Voice.file`) as they are, or every recording already paid for would be voiced again. Keep Rob's recordings the same way, in files of their own with the sound at 48 kHz and a start and an end for each character, so that `tools/voices.py` can save them.
-- **Save the recordings.** After each batch, save them to [cpabear/narration](https://github.com/cpabear/narration), as the [README](README.md#keep-the-recordings) says.
-- **Timing.** ElevenLabs returns when each character is said, and the screens and captions depend on it. Mistral's documentation mentions no such times for speech, and its transcription gives none for words. Find them from the audio instead, with faster-whisper's word times matched to the script's words, as `tools/listen.py` does. In two ElevenLabs videos checked that way, half the cues came within 0.1 to 0.13 seconds of ElevenLabs's own times, and the worst was 1.4 seconds off, so look at the cues that match poorly.
-- **Pronunciation.** [PRONUNCIATION.md](PRONUNCIATION.md) says how every name and acronym should sound. The respellings in `SPOKEN` were chosen for Lauren, so try them on Rob before the whole section, with {SOC 2|sock two} and the like from the scripts. Voxtral also takes `phoneme_hints`, a word's sounds from a fixed list.
+- **Done.** Rob's voice is in 11.8. Lauren's is still in 2.2, 5.2, 9.3, and 9.4, and the other 73 are silent.
+- **How.** `narrate.py` picks the voice by the section (`voice_of`). Rob's settings, spellings, and sounds are `ROB_SETTINGS`, `ROB_SPOKEN`, and `ROB_SOUNDS` there, apart from Lauren's. Mistral sends no times with the voice, so [`align.py`](align.py) finds each word in the audio. On ElevenLabs recordings, half the words came within 0.04 seconds of the times it gave, and 19 in 20 within about 0.3.
+- **Cost.** $13 per million characters in December 2026. The section is 1,061 passages and about 521,400 characters, so $6.78, or about $8.50 with a quarter more for retakes. `narrate.py` counts what it sends (in `~/.cache/cpabear-videos/voxtral-characters.txt`) and stops at `ASK_AT`, a little under $12: ask the project's owner before raising it.
+- **Pace.** Rob is quicker than Lauren: 11.8 went from 8.7 to 7.4 minutes with the same words. Look at every screen again once a video is voiced.
+- **The model is a public preview,** so it can change without notice: voice the section over a day or two, not weeks.
 - **Disclosure.** Mistral's terms say its speech may not be passed off as a person's, so say wherever the videos are published that the voice is generated.
 
 ## Voice again: 59 videos, about 13,000 credits
@@ -46,7 +44,7 @@ for n in 0-1 1-2 1-3 1-4 1-5 2-1 2-4 2-5 2-7 2-8 2-10 2-12 3-3 3-5 3-6 4-3 4-6 5
 for n in 0-1 5-2 7-2; do .venv/bin/python videos/narrate.py videos/aud/$n-*/ || break; done
 ```
 
-## Never voiced: 365 videos, about 559,000 credits
+## Never voiced: 365 videos, about 452,000 credits for the 292 outside ISC
 
 A video that has been voiced has a `captions.srt` beside its `script.md`, and one that never was does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
 
@@ -107,23 +105,25 @@ Check a fact in five of these before you voice them: 2.8 (what it says about the
 | 13. A government's statements | 7 of 8 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.8 | 10,700 |
 | 14. A government's transactions | 8 of 8 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8 | 12,000 |
 
-### ISC: 73 videos, about 107,000 credits
+### ISC: 77 videos left for Rob, about 514,000 characters
 
-| Unit | To voice | Videos | Credits |
+No ElevenLabs credits: see [Voxtral's Rob](#isc-has-another-voice-voxtrals-rob), above. Four of these have Lauren's voice now (2.2, 5.2, 9.3, 9.4).
+
+| Unit | To voice | Videos | Characters |
 |---|---:|---|---:|
-| 0. Start here | 1 of 1 | 0.1 | 1,600 |
-| 1. Infrastructure, the cloud, and ERP systems | 6 of 6 | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 | 8,500 |
-| 2. Availability | 4 of 5 | 2.1, 2.3, 2.4, 2.5 | 6,000 |
-| 3. Change management | 5 of 5 | 3.1, 3.2, 3.3, 3.4, 3.5 | 7,200 |
-| 4. Data and databases | 4 of 4 | 4.1, 4.2, 4.3, 4.4 | 5,900 |
-| 5. SQL and combined data | 4 of 5 | 5.1, 5.3, 5.4, 5.5 | 6,200 |
-| 6. Business processes | 4 of 4 | 6.1, 6.2, 6.3, 6.4 | 6,300 |
-| 7. Laws and frameworks | 6 of 6 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6 | 9,300 |
-| 8. Threats and attacks | 5 of 5 | 8.1, 8.2, 8.3, 8.4, 8.5 | 7,600 |
-| 9. Defenses, and how to test them | 8 of 10 | 9.1, 9.2, 9.5, 9.6, 9.7, 9.8, 9.9, 9.10 | 10,800 |
-| 10. Confidentiality, privacy, and incident response | 9 of 9 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9 | 13,000 |
-| 11. Planning a SOC engagement | 8 of 9 | 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.9 | 11,000 |
-| 12. Testing and reporting in a SOC engagement | 9 of 9 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9 | 13,300 |
+| 0. Start here | 1 of 1 | 0.1 | 7,400 |
+| 1. Infrastructure, the cloud, and ERP systems | 6 of 6 | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 | 38,600 |
+| 2. Availability | 5 of 5 | 2.1, 2.2, 2.3, 2.4, 2.5 | 33,800 |
+| 3. Change management | 5 of 5 | 3.1, 3.2, 3.3, 3.4, 3.5 | 32,600 |
+| 4. Data and databases | 4 of 4 | 4.1, 4.2, 4.3, 4.4 | 26,900 |
+| 5. SQL and combined data | 5 of 5 | 5.1, 5.2, 5.3, 5.4, 5.5 | 35,400 |
+| 6. Business processes | 4 of 4 | 6.1, 6.2, 6.3, 6.4 | 28,700 |
+| 7. Laws and frameworks | 6 of 6 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6 | 42,400 |
+| 8. Threats and attacks | 5 of 5 | 8.1, 8.2, 8.3, 8.4, 8.5 | 34,500 |
+| 9. Defenses, and how to test them | 10 of 10 | 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8, 9.9, 9.10 | 64,500 |
+| 10. Confidentiality, privacy, and incident response | 9 of 9 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9 | 59,000 |
+| 11. Planning a SOC engagement | 8 of 9 | 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.9 | 50,200 |
+| 12. Testing and reporting in a SOC engagement | 9 of 9 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9 | 60,300 |
 
 ### TCP: 74 videos, about 116,000 credits
 
@@ -147,7 +147,7 @@ Read the opening of 8.4 once before you voice it. It tells the story of *Bob Jon
 
 ## How to voice them
 
-1. Set up the tools and put the key in `ELEVENLABS_API_KEY`, as the [README](README.md) says, and read [PRONUNCIATION.md](PRONUNCIATION.md).
+1. Set up the tools and put the key in `ELEVENLABS_API_KEY` (for ISC, `MISTRAL_API_KEY`), as the [README](README.md) says, and read [PRONUNCIATION.md](PRONUNCIATION.md).
 2. Make any changes to the words first, since a passage that changes later is paid for again. Pictures can come later: they do not change the voice.
 3. Voice a section, in order (change `aud` to the one you want). `narrate.py` checks before each video that there are enough credits for it, at about twice what is usually charged, and this stops at the first video there are not enough for. Run it again later and it goes on from there:
 
