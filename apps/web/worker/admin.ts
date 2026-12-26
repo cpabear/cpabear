@@ -3,6 +3,7 @@ import {
   ADMIN_PAGE_SIZE,
   TEST_EMAIL_DOMAIN,
   HISTORY,
+  SIGN_IN_METHODS,
   USAGE_DAYS,
   type AdminFilter,
   type AdminHistoryList,
@@ -150,7 +151,7 @@ export async function handleAdminUsers(request: Request, env: Env): Promise<Resp
       methods: (row.methods ?? "")
         .split(",")
         .filter((method): method is SignInMethod =>
-          ["google", "github", "credential"].includes(method),
+          (SIGN_IN_METHODS as readonly string[]).includes(method),
         ),
       questions: row.questions,
       history: row.history,

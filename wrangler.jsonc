@@ -46,8 +46,8 @@
     "AI_DAILY_LIMIT": "10",
     // Hosts that sign-in accepts as the site's own address.
     "AUTH_HOSTS": "cpabear.com",
-    // The production site, which finishes Google and GitHub sign-ins
-    // started on previews, once OAUTH_PROXY_SECRET is set (apps/web/worker/auth.ts).
+    // The production site, which finishes sign-ins with Google, Apple, and
+    // GitHub started on previews, once OAUTH_PROXY_SECRET is set (apps/web/worker/auth.ts).
     "OAUTH_PROXY_URL": "https://cpabear.com",
     // The sender of verification and password reset emails, on the domain
     // onboarded to Cloudflare Email Service.
@@ -68,7 +68,8 @@
   // Secrets are set with `npx wrangler secret put <NAME>`, and for local
   // development in .dev.vars: ANTHROPIC_API_KEY, BETTER_AUTH_SECRET,
   // GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GITHUB_CLIENT_ID,
-  // GITHUB_CLIENT_SECRET, ADMIN_EMAILS, the comma-separated emails of the
+  // GITHUB_CLIENT_SECRET, APPLE_CLIENT_ID, APPLE_TEAM_ID, APPLE_KEY_ID,
+  // APPLE_PRIVATE_KEY, ADMIN_EMAILS, the comma-separated emails of the
   // book's admins, who have no daily limit (see "Ask AI" in AGENTS.md), and
   // OAUTH_PROXY_SECRET, which lets previews sign in through production. They
   // are not listed as required, so the book still deploys without them; Ask
@@ -77,8 +78,8 @@
   // marks noindex. Previews do not inherit bindings or vars, so they are
   // repeated here. Previews share production's database: accounts, chats,
   // and daily counts are the same in both. Their secrets are set with
-  // `npx wrangler preview base-config secret put <NAME>`: the same Google and
-  // GitHub keys as production, and the same OAUTH_PROXY_SECRET.
+  // `npx wrangler preview base-config secret put <NAME>`: the same Google,
+  // Apple, and GitHub keys as production, and the same OAUTH_PROXY_SECRET.
   "preview_urls": true,
   "previews": {
     "d1_databases": [

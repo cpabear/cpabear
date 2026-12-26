@@ -3,7 +3,7 @@ import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import { ArrowRight, LogOut, Mail, Trash2 } from "lucide-react";
 import { forgetChats, signOut } from "@site/src/components/AskAI/store";
-import type { Provider } from "@cpabear/core/ask-ai/protocol";
+import { PROVIDERS, type Provider } from "@cpabear/core/ask-ai/protocol";
 import { auth } from "./api";
 import Shell, { useDashboard } from "./Shell";
 import { HISTORY, type AccountInfo, type SignInMethod } from "@cpabear/core/account/protocol";
@@ -21,22 +21,21 @@ import { Bone, rowsOf, Skeleton, vary } from "./Skeletons";
 
 // /account: the signed-in reader's account, after Dataslope's account page.
 // Who they are, their plan, whether their email is verified, their Ask AI
-// questions and reading history, the ways they sign in (Google, GitHub, and
-// an email and password), with Connect and Disconnect, and Delete account.
+// questions and reading history, the ways they sign in (Google, Apple,
+// GitHub, and an email and password), with Connect and Disconnect, and Delete account.
 
-/** What better-auth's error codes on the address (after connecting Google
- *  or GitHub) mean. */
+/** What better-auth's error codes on the address (after connecting a
+ *  provider) mean. */
 const LINK_ERRORS: Record<string, string> = {
-  email_does_not_match:
-    "That account uses a different email address. Connect one with the same email as this account.",
   account_already_linked_to_different_user:
     "That account is already connected to another CPA Bear account.",
   unable_to_link_account: "That account could not be connected. Try again.",
   access_denied: "Connecting was cancelled.",
+  user_cancelled_authorize: "Connecting was cancelled.",
 };
 
 const METHODS_LEAD =
-  "Connect Google or GitHub to sign in with one click. Each must use the same email as this account. Disconnecting one does not delete your account.";
+  "Connect another account to sign in with one click. It can use a different email from this one. Disconnecting it does not delete your CPA Bear account.";
 
 export default function AccountPage(): React.JSX.Element {
   return (
@@ -113,12 +112,12 @@ function Account(): React.JSX.Element {
   const [notice, setNotice] = useState<{ kind: "ok" | "error"; text: string } | null>(null);
   const [signingOut, setSigningOut] = useState(false);
 
-  // Coming back from Google or GitHub: ?connected=<provider> or ?error=.
+  // Coming back from a provider: ?connected=<provider> or ?error=.
   useEffect(() => {
     const url = new URL(window.location.href);
-    const connected = url.searchParams.get("connected");
+    const connected = PROVIDERS.find((p) => p === url.searchParams.get("connected"));
     const error = url.searchParams.get("error");
-    if (connected === "google" || connected === "github") {
+    if (connected) {
       setNotice({ kind: "ok", text: `${METHOD_NAMES[connected]} is connected.` });
     } else if (error) {
       setNotice({
@@ -126,7 +125,7 @@ function Account(): React.JSX.Element {
         text: LINK_ERRORS[error] ?? "Something went wrong. Try again.",
       });
     }
-    if (connected || error) {
+    if (url.searchParams.has("connected") || error) {
       url.searchParams.delete("connected");
       url.searchParams.delete("error");
       url.searchParams.delete("error_description");
@@ -273,7 +272,7 @@ function SignInMethods({ account }: { account: AccountInfo }): React.JSX.Element
   const usable = account.methods.filter((m) =>
     m.method === "credential" ? account.password : account.providers.includes(m.method),
   ).length;
-  const socials: Provider[] = (["google", "github"] as const).filter(
+  const socials = PROVIDERS.filter(
     (provider) => account.providers.includes(provider) || linked.has(provider),
   );
   const showPassword = account.password || linked.has("credential");

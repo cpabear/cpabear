@@ -1,5 +1,5 @@
 -- Sign-in tables for better-auth (worker/auth.ts): users, their sessions, the
--- Google and GitHub accounts and passwords linked to them, and short-lived
+-- Google, Apple, and GitHub accounts and passwords linked to them, and short-lived
 -- verification values used during sign-in, and the rate limit counts for
 -- sign-in attempts. The user's role, ban fields, and
 -- the session's impersonatedBy come from better-auth's admin plugin; plan is
