@@ -96,6 +96,12 @@ def unvoiced(chapter, recorded):
     return [v["number"] for v in chapter["videos"] if any(f"{chapter['section']}/{v['folder']}/{file.stem}.json" not in recorded for file, _ in voices.spoken(VIDEOS / chapter["section"] / v["folder"]))]
 
 
+def undrawn(chapter):
+    """How many pictures the videos still show a marked place for."""
+    folders = [VIDEOS / chapter["section"] / v["folder"] for v in chapter["videos"]]
+    return sum(not any(p.stem == name for p in f.iterdir()) for f in folders for name in re.findall(r"^(?:\s*- )?(?:@\S+ )?image (?:@\S+ )?(?:\w=\S+ )*([\w-]+)", (f / "script.md").read_text(), re.M))
+
+
 # ------------------------------------------------------------------ GitHub
 def gh(*args):
     """Runs gh, and waits when GitHub's limit on requests, 1,000 an hour for the repository, refuses it."""
@@ -143,7 +149,7 @@ def plan(names, force):
             gh("release", "create", tag(section), "--draft", "--title", title(section), "--target", os.environ.get("GITHUB_SHA", "main"), "--notes", "The videos are on their way.")
     todo.sort(key=lambda job: -sum(v["minutes"] for v in job[0]["videos"]))  # the longest first, so none is left to start last
     tell("chapters", json.dumps([{"key": c["key"], "from": c["made from"], "folders": " ".join(f"{c['section']}/{v['folder']}" for v in c["videos"])} for c, _ in todo]))
-    lines = [f"### Chapters to make: {len(todo)}", "", *(f"- {c['key']}: {why}, {len(c['videos'])} videos" for c, why in todo)]
+    lines = [f"### Chapters to make: {len(todo)}", "", *(f"- {c['key']}: {why}, {len(c['videos'])} videos" + (f", {n} pictures still to come" if (n := undrawn(c)) else "") for c, why in todo)]
     if waiting: lines += ["", f"### Waiting for the voice: {len(waiting)}", "", *(f"- {c['key']}: {', '.join(missing)}" for c, missing in waiting)]
     if to := os.environ.get("GITHUB_STEP_SUMMARY"): Path(to).open("a").write("\n".join(lines) + "\n")
     else: print("\n".join(lines))

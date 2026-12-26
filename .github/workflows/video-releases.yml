@@ -20,7 +20,7 @@ name: Video releases (1080p)
 
 on:
   push:
-    branches: [main, claude/ecstatic-volta-kj35v2]
+    branches: [main]
     paths:
       - "videos/**"
       - "!videos/*.md"
