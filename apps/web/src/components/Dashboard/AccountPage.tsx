@@ -21,8 +21,8 @@ import { Bone, rowsOf, Skeleton, vary } from "./Skeletons";
 
 // /account: the signed-in reader's account, after Dataslope's account page.
 // Who they are, their plan, whether their email is verified, their Ask AI
-// questions and reading history, the ways they sign in (Google, GitHub,
-// Apple, and an email and password), with Connect and Disconnect, and Delete account.
+// questions and reading history, the ways they sign in (Google, Apple,
+// GitHub, and an email and password), with Connect and Disconnect, and Delete account.
 
 /** What better-auth's error codes on the address (after connecting a
  *  provider) mean. */

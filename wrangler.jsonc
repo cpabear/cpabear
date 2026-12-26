@@ -46,8 +46,8 @@
     "AI_DAILY_LIMIT": "10",
     // Hosts that sign-in accepts as the site's own address.
     "AUTH_HOSTS": "cpabear.com",
-    // The production site, which finishes sign-ins with Google, GitHub, and
-    // Apple started on previews, once OAUTH_PROXY_SECRET is set (apps/web/worker/auth.ts).
+    // The production site, which finishes sign-ins with Google, Apple, and
+    // GitHub started on previews, once OAUTH_PROXY_SECRET is set (apps/web/worker/auth.ts).
     "OAUTH_PROXY_URL": "https://cpabear.com",
     // The sender of verification and password reset emails, on the domain
     // onboarded to Cloudflare Email Service.
@@ -79,7 +79,7 @@
   // repeated here. Previews share production's database: accounts, chats,
   // and daily counts are the same in both. Their secrets are set with
   // `npx wrangler preview base-config secret put <NAME>`: the same Google,
-  // GitHub, and Apple keys as production, and the same OAUTH_PROXY_SECRET.
+  // Apple, and GitHub keys as production, and the same OAUTH_PROXY_SECRET.
   "preview_urls": true,
   "previews": {
     "d1_databases": [

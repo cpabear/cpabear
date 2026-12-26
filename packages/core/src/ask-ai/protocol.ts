@@ -12,8 +12,9 @@ export const API = {
   feedback: "/api/ask-ai/feedback",
 } as const;
 
-/** Sign-in providers, in the order the panel offers them. */
-export const PROVIDERS = ["google", "github", "apple"] as const;
+/** Sign-in providers, in the order the site offers them. GitHub is last,
+ *  since this is not a site for developers. */
+export const PROVIDERS = ["google", "apple", "github"] as const;
 export type Provider = (typeof PROVIDERS)[number];
 
 export const LIMITS = {

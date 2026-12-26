@@ -2,7 +2,7 @@ import { betterAuth, type BetterAuthOptions } from "better-auth";
 import { APIError, createAuthMiddleware, getSessionFromCtx } from "better-auth/api";
 import { admin, oAuthProxy } from "better-auth/plugins";
 import { waitUntil } from "cloudflare:workers";
-import type { Provider } from "@cpabear/core/ask-ai/protocol";
+import { PROVIDERS, type Provider } from "@cpabear/core/ask-ai/protocol";
 import { appleKeys, appleOptions } from "./apple";
 import {
   emailConfigured,
@@ -15,7 +15,7 @@ import { hostPatterns, onOwnHost } from "./http";
 import { adminEmails, DEFAULT_PLAN, type Member } from "./plans";
 
 // Sign-in with better-auth, stored in D1. Readers sign in with Google,
-// GitHub, Apple, or an email and password on the sign-in pages
+// Apple, GitHub, or an email and password on the sign-in pages
 // (src/pages/sign-in and its siblings), which call better-auth's routes under
 // /api/auth/ on the same domain, so the session is a first-party cookie.
 //
@@ -62,13 +62,15 @@ export function signInReady(request: Request, env: Env): boolean {
   return Boolean(env.BETTER_AUTH_SECRET) && onOwnHost(request, env);
 }
 
-/** The providers whose client ID and secret are set. */
+/** The providers whose client ID and secret are set, in the order the site
+ *  offers them. */
 export function configuredProviders(env: Env): Provider[] {
-  const providers: Provider[] = [];
-  if (env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET) providers.push("google");
-  if (env.GITHUB_CLIENT_ID && env.GITHUB_CLIENT_SECRET) providers.push("github");
-  if (appleKeys(env)) providers.push("apple");
-  return providers;
+  const ready: Record<Provider, boolean> = {
+    google: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET),
+    apple: appleKeys(env) !== null,
+    github: Boolean(env.GITHUB_CLIENT_ID && env.GITHUB_CLIENT_SECRET),
+  };
+  return PROVIDERS.filter((provider) => ready[provider]);
 }
 
 function createAuth(env: Env) {
