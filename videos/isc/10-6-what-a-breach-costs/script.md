@@ -100,8 +100,8 @@ svg h=330
 <g data-at="p1" data-fx="fade"><icon name="receipt-text" x="300" y="0" size="84" /><text x="300" y="140" text-anchor="middle" font-weight="500">Polar's own bills</text><text x="300" y="190" text-anchor="middle" class="ax">It has to clean up</text></g>
 <g data-at="p2" data-fx="fade"><icon name="building-2" x="840" y="0" size="84" /><text x="840" y="140" text-anchor="middle" font-weight="500">Polar</text></g>
 <g data-at="p3" data-fx="fade"><icon name="scale" x="1380" y="0" size="84" /><text x="1380" y="140" text-anchor="middle" font-weight="500">Somebody else's claim</text><text x="1380" y="190" text-anchor="middle" class="ax">They say it owes them</text></g>
-<path data-at="p1" data-fx="fade" d="M560 42h140m-22 -20l22 20l-22 20" fill="none" stroke="var(--quiet)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-<path data-at="p3" data-fx="fade" d="M1120 42h-140m22 -20l-22 20l22 20" fill="none" stroke="var(--quiet)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<road y="42" from="430" to="745" data-at="p1" />
+<road y="42" from="1250" to="935" data-at="p3" />
 <g data-at="q1" data-fx="fade"><text x="300" y="290" text-anchor="middle" style="fill:var(--green-text)">First-party cover</text></g>
 <g data-at="q3" data-fx="fade"><text x="1380" y="290" text-anchor="middle" style="fill:var(--green-text)">Third-party cover</text></g>
 ```
