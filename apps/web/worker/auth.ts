@@ -3,6 +3,7 @@ import { APIError, createAuthMiddleware, getSessionFromCtx } from "better-auth/a
 import { admin, oAuthProxy } from "better-auth/plugins";
 import { waitUntil } from "cloudflare:workers";
 import type { Provider } from "@cpabear/core/ask-ai/protocol";
+import { appleKeys, appleOptions } from "./apple";
 import {
   emailConfigured,
   resetPasswordMessage,
@@ -14,9 +15,9 @@ import { hostPatterns, onOwnHost } from "./http";
 import { adminEmails, DEFAULT_PLAN, type Member } from "./plans";
 
 // Sign-in with better-auth, stored in D1. Readers sign in with Google,
-// GitHub, or an email and password on the sign-in pages (src/pages/sign-in
-// and its siblings), which call better-auth's routes under /api/auth/ on the
-// same domain, so the session is a first-party cookie.
+// GitHub, Apple, or an email and password on the sign-in pages
+// (src/pages/sign-in and its siblings), which call better-auth's routes under
+// /api/auth/ on the same domain, so the session is a first-party cookie.
 //
 // A password account needs a verified email: better-auth sends a link when
 // the reader signs up (worker/email.ts), and they can sign in once they
@@ -25,12 +26,14 @@ import { adminEmails, DEFAULT_PLAN, type Member } from "./plans";
 // Each OAuth app needs its callback URL registered:
 //   https://cpabear.com/api/auth/callback/google
 //   https://cpabear.com/api/auth/callback/github
-// and, for local development, the same paths on http://localhost:3030.
+//   https://cpabear.com/api/auth/callback/apple
+// and, for local development, the same paths on http://localhost:3030, except
+// Apple's, which allows no localhost.
 //
-// Previews sign in with Google and GitHub through the production site, so
-// their workers.dev addresses need no callback of their own (better-auth's
-// OAuth proxy). A preview sends the reader to Google or GitHub with
-// production's callback; production finishes the sign-in with the provider
+// Previews sign in with these through the production site, so their
+// workers.dev addresses need no callback of their own (better-auth's OAuth
+// proxy). A preview sends the reader to the provider with production's
+// callback; production finishes the sign-in with the provider
 // and sends the reader's profile back to the preview, encrypted with
 // OAUTH_PROXY_SECRET; the preview signs the reader in on its own address.
 // So previews use production's client IDs and secrets, and the proxy is on
@@ -64,6 +67,7 @@ export function configuredProviders(env: Env): Provider[] {
   const providers: Provider[] = [];
   if (env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET) providers.push("google");
   if (env.GITHUB_CLIENT_ID && env.GITHUB_CLIENT_SECRET) providers.push("github");
+  if (appleKeys(env)) providers.push("apple");
   return providers;
 }
 
@@ -84,6 +88,8 @@ function createAuth(env: Env) {
       clientSecret: env.GITHUB_CLIENT_SECRET,
     };
   }
+  const apple = appleKeys(env);
+  if (apple) socialProviders.apple = () => appleOptions(apple);
 
   return betterAuth({
     appName: "CPA Bear Book",
@@ -96,6 +102,16 @@ function createAuth(env: Env) {
     baseURL: { allowedHosts: hostPatterns(env), protocol: "auto" },
     basePath: "/api/auth",
     socialProviders,
+    // Apple sends the reader back with a form posted from its own site, which
+    // better-auth would refuse as another site's request.
+    trustedOrigins: ["https://appleid.apple.com"],
+    account: {
+      accountLinking: {
+        // A signed-in reader may connect an account that uses another email.
+        // With Apple's Hide My Email, it always does.
+        allowDifferentEmails: true,
+      },
+    },
     emailAndPassword: {
       enabled: emailConfigured(env),
       requireEmailVerification: true,
@@ -118,7 +134,7 @@ function createAuth(env: Env) {
         await sendEmail(env, user.email, verifyEmailMessage(url), url);
       },
     },
-    // A failed Google or GitHub sign-in lands on the sign-in page, which
+    // A failed sign-in with a provider lands on the sign-in page, which
     // explains the error code it is given.
     onAPIError: { errorURL: "/sign-in" },
     // Limit attempts per visitor address, counted in D1 so the limits hold
@@ -166,7 +182,7 @@ function createAuth(env: Env) {
         adminRoles: ["admin"],
         bannedUserMessage: "This account has been suspended.",
       }),
-      // Google and GitHub sign-in on previews, through production (see the
+      // Sign-in with the providers on previews, through production (see the
       // top of this file). A request to OAUTH_PROXY_URL itself is never
       // proxied, so production signs readers in directly.
       ...(env.OAUTH_PROXY_SECRET && env.OAUTH_PROXY_URL

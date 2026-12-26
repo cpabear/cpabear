@@ -18,6 +18,16 @@ The site loads all of Archivo (every width and weight, upright and italic) so th
 
 If Archivo is used for anything else by then, add its letters, widths, and weights to the link first.
 
+## Turn on Sign in with Apple
+
+The code is in place (`worker/apple.ts`), but the Apple button shows only once production has its four secrets. Setting them needs an Apple Developer Program membership ($99 a year).
+
+1. In [Certificates, Identifiers & Profiles](https://developer.apple.com/account/resources/identifiers/list), register an App ID with Sign in with Apple on, the one the iOS app will use (such as `com.cpabear.app`). Then register a Services ID (such as `com.cpabear.web`), turn on Sign in with Apple for it, and configure it with that App ID as the primary one, the domain `cpabear.com`, and the return URL `https://cpabear.com/api/auth/callback/apple`. Under Keys, make a key with Sign in with Apple for the same App ID and download its `.p8` file, which Apple offers only once.
+2. Under Services, Sign in with Apple for Email Communication, register `cpabear.com` and `cf-bounce.cpabear.com`, or emails to readers who hide their address will not arrive.
+3. Set the secrets in production, and again with `npx wrangler preview base-config secret put` for previews: `npx wrangler secret put APPLE_CLIENT_ID` (the Services ID), `APPLE_TEAM_ID`, `APPLE_KEY_ID`, and `npx wrangler secret put APPLE_PRIVATE_KEY < AuthKey_XXXXXXXXXX.p8`. Set them in production first: a preview's Apple sign-in finishes there.
+4. On cpabear.com, sign in with Apple twice (the second time, Apple sends no name), once with the email hidden, and connect and disconnect Apple on the account page. None of this can be tried on `localhost`.
+5. Add Apple to "With Google, GitHub, or an email address" in `src/components/Home/Pricing.tsx` and `src/components/Home/Faq.tsx`, and an entry to the changelog. The privacy policy already covers it.
+
 ## Finish the mobile app for a first release
 
 `apps/mobile` has the textbook, practice questions, and flashcards, and is in neither store. "What it does not do yet" and "Before the first release" in [its README](apps/mobile/README.md) list what is left, in an order that works: the license and the price first, since they decide the rest; then the store accounts, updates over the air, and the privacy policy. Saved progress and sign-in come after that, and need changes to the Worker too.

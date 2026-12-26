@@ -18,8 +18,8 @@ import { readUsage } from "./usage";
 // only /api/* here (run_worker_first), for Ask AI, readers' accounts, and data
 // about how people use the site:
 //
-//   /api/auth/*           sign-in with Google, GitHub, or an email and
-//                         password (better-auth), and its admin routes
+//   /api/auth/*           sign-in with Google, GitHub, Apple, or an email
+//                         and password (better-auth), and its admin routes
 //   /api/ask-ai/status    whether Ask AI is set up, the reader, and their
 //                         questions left today
 //   /api/ask-ai/chat      ask a question; the answer streams back

@@ -3,7 +3,7 @@
 // other. Both sides import this file, so keep it free of browser and Worker
 // APIs.
 
-import type { Provider } from "../ask-ai/protocol";
+import { PROVIDERS, type Provider } from "../ask-ai/protocol";
 
 export const DASHBOARD_API = {
   account: "/api/account",
@@ -36,8 +36,9 @@ export function isTestEmail(email: string): boolean {
   return email.toLowerCase().endsWith(`@${TEST_EMAIL_DOMAIN}`);
 }
 
-/** A way to sign in: Google, GitHub, or an email and password. */
-export type SignInMethod = Provider | "credential";
+/** The ways to sign in: the providers, and an email and password. */
+export const SIGN_IN_METHODS = [...PROVIDERS, "credential"] as const;
+export type SignInMethod = (typeof SIGN_IN_METHODS)[number];
 
 export type AccountInfo = {
   user: {
@@ -55,7 +56,7 @@ export type AccountInfo = {
   };
   /** The sign-in methods linked to the account, oldest first. */
   methods: { method: SignInMethod; connectedAt: string }[];
-  /** The Google and GitHub sign-ins this site offers. */
+  /** The providers this site offers for sign-in. */
   providers: Provider[];
   /** Whether readers can sign in with an email and password here. */
   password: boolean;

@@ -13,7 +13,7 @@ export const API = {
 } as const;
 
 /** Sign-in providers, in the order the panel offers them. */
-export const PROVIDERS = ["google", "github"] as const;
+export const PROVIDERS = ["google", "github", "apple"] as const;
 export type Provider = (typeof PROVIDERS)[number];
 
 export const LIMITS = {

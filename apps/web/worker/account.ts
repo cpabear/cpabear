@@ -1,4 +1,8 @@
-import type { AccountInfo, SignInMethod } from "@cpabear/core/account/protocol";
+import {
+  SIGN_IN_METHODS,
+  type AccountInfo,
+  type SignInMethod,
+} from "@cpabear/core/account/protocol";
 import { configuredProviders, currentUser, FRESH_AGE, signInReady } from "./auth";
 import { emailConfigured } from "./email";
 import type { Env } from "./env";
@@ -11,10 +15,10 @@ import { utcDay } from "./usage";
 // signed-in reader: their plan, whether their email is verified, the ways
 // they sign in, their Ask AI questions, their reading history, and whether
 // they can delete the account without signing in again. Changes go through
-// better-auth's own routes under /api/auth/ (linking and unlinking Google
-// and GitHub, deleting the account).
+// better-auth's own routes under /api/auth/ (linking and unlinking a
+// provider, deleting the account).
 
-const METHODS: readonly string[] = ["google", "github", "credential"];
+const METHODS: readonly string[] = SIGN_IN_METHODS;
 
 export async function handleAccount(request: Request, env: Env): Promise<Response> {
   if (!signInReady(request, env)) {

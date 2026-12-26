@@ -6,7 +6,7 @@ wrapperClassName: mdx-wrapper legal-page
 
 # Privacy Policy
 
-Last updated: December 24, 2026
+Last updated: December 26, 2026
 
 This policy covers cpabear.com and the services behind it, such as accounts and Ask AI. "We" is CPA Bear, the project that runs the site. The short version:
 
@@ -44,8 +44,8 @@ Like any website, ours receives your IP address and browser type with each reque
 
 ### If you create an account
 
-- **Your account.** Your name, your email address and whether it is verified, your picture if Google or GitHub gives us one, your plan, the dates your account was created and changed, and, if we ever suspend it, why. When you sign up with an email address, your name is the part of it before the @.
-- **How you sign in.** For Google or GitHub, your account ID there and the sign-in tokens they send us. For a password, only a scrambled (hashed) form of it, which we cannot read back.
+- **Your account.** Your name, your email address and whether it is verified, your picture if Google or GitHub gives us one, your plan, the dates your account was created and changed, and, if we ever suspend it, why. With Apple, you can hide your email address, and we get one that forwards to yours. When you sign up with an email address, or Apple does not give us your name, your name here is the part of the address before the @.
+- **How you sign in.** For Google, GitHub, or Apple, your account ID there and the sign-in tokens they send us, which can include the email address you use there. For a password, only a scrambled (hashed) form of it, which we cannot read back.
 - **Your sessions.** For each browser you sign in from, the time, the IP address, and the browser type. We also count sign-in attempts from each IP address, to stop password guessing. Those counts are kept for a short time and are not tied to an account.
 
 ### Your study data
@@ -83,7 +83,7 @@ These companies handle some of your data so that the site can work:
 
 - **Cloudflare** hosts the site and its database and sends its emails.
 - **Anthropic** runs Claude, the AI model behind Ask AI. When you ask a question, we send Anthropic your question, the chat so far, and the study context described above. We do not send your name or email address, so leave them out of your questions too. Under its [commercial terms](https://www.anthropic.com/legal/commercial-terms), Anthropic may not train its models on what we send. It [says](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) that it deletes this data within 30 days, with exceptions such as content flagged for misuse.
-- **Google and GitHub** sign you in, if you choose them, and learn that you signed in to CPA Bear. Your picture loads from their servers.
+- **Google, GitHub, and Apple** sign you in, if you choose them, and learn that you signed in to CPA Bear. A picture from Google or GitHub loads from their servers. If you hide your email address with Apple, the emails we send you go through Apple.
 - **Google Fonts and jsDelivr** serve the site's typefaces and the styles for its math. Your browser fetches these files from them directly, so they receive your IP address and browser type.
 
 When you pick a suggested question that has a saved answer, nothing goes to Anthropic unless you then ask a question of your own in the same chat.
@@ -111,7 +111,7 @@ From your [account page](/account) and your [history](/account/history), you can
 
 - see your account, your sign-in methods, and your history;
 - remove an entry, clear your history, or pause it;
-- disconnect Google or GitHub;
+- disconnect Google, GitHub, or Apple;
 - delete your account.
 
 With or without an account, you can turn the data about how you use the site on or off in <button type="button" data-privacy-choices="">Privacy choices</button>.
