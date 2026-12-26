@@ -635,7 +635,7 @@ const BLOCKS = {
       if (![x, y, w, tall].every(Number.isFinite)) return fail(`${scene.id}: a ${tag} needs x, y, and width${tag === "column" ? ", and height" : ""}`), "";
       if (!(tag === "bar" ? ["green", "gray", "dark", "hatch"] : ["green", "gray", "dark"]).includes(color)) return fail(`${scene.id}: a ${tag} cannot be "${color}"`), "";
       const cues = Object.entries(a).filter(([k]) => k.startsWith("data-")).map(([k, v]) => ` ${k}="${v}"`).join("");
-      if (tag === "column") return `<foreignObject x="${x}" y="${y}" width="${w}" height="${tall}"${cues}><div style="height:100%;background:${column(color)}"></div></foreignObject>`;
+      if (tag === "column") return `<foreignObject x="${x}" y="${y}" width="${w}" height="${tall}"${cues}><div style="height:calc(100% - 2px);background:${column(color)}"></div></foreignObject>`; // its foot stops just above the line it stands on
       const n = Math.max(1, Number(a.lines ?? Math.round((w - THIN) / APART) + 1));
       const at = (i) => +(x + THIN / 2 + (n > 1 ? (i * (w - THIN)) / (n - 1) : 0)).toFixed(1);
       return `<g class="lines ${color}"${cues}><path d="${Array.from({ length: n }, (_, i) => `M${at(i)} ${y}v${tall}`).join("")}" /></g>`;
