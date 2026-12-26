@@ -571,14 +571,15 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
 }
 
 /**
- * The info button beside the panel's name, with the reminder that answers
- * can be wrong in a popover: it opens on hover with a mouse, and on a click
- * or tap.
+ * The info button beside the panel's name. Its popover says that answers can
+ * be wrong and that some were saved ahead of time: it opens on hover with a
+ * mouse, and on a click or tap.
  */
 function AboutAnswers(): React.JSX.Element {
   return (
     <InfoTip label={`About ${ASK_AI_NAME}'s answers`}>
-      Answers can be wrong. Check them against the chapter.
+      Answers can be wrong. Check them against the chapter. Suggested questions
+      may show a saved answer, written by AI ahead of time.
     </InfoTip>
   );
 }

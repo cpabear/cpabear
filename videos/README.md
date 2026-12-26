@@ -9,7 +9,7 @@ The video series that teaches the textbook, section by section: FAR first, then 
 | `far/plan.md` (and the others) | The plan of each section's series: what every video covers, and what stays in the text |
 | `WRITING.md` | The brief for writing a script, and for checking one |
 | `PROGRESS.md` | Which videos still need the voice, what it takes, and how to do it |
-| `tools/` | `check.py` builds a draft and lists what to fix in it, `listen.py` transcribes the narration and lists where it differs from the script, `sim.mjs` opens a simulation to take its picture, and `voices.py` saves the recordings to `cpabear/narration` and brings them back |
+| `tools/` | `check.py` builds a draft and lists what to fix in it, `listen.py` transcribes the narration and lists where it differs from the script, `sim.mjs` opens a simulation to take its picture, `voices.py` saves the recordings to `cpabear/narration` and brings them back, and `chapters.py` joins a chapter's videos into one and publishes it |
 | `PRONUNCIATION.md` | How names and acronyms are said (AUD, REG, SOC 2), for any voice. Read it before voicing anything |
 | `narrate.py` | Voices a script, times it, and writes the captions |
 | `align.py` | Finds when each word is said, for a voice that comes without times (ISC's) |
@@ -89,6 +89,22 @@ node videos/render.mjs 2-7-the-indirect-method
 ```
 
 `npx hyperframes@0.10.70 preview videos/build/<video>` plays a video in the browser, and its `render` command gives the same pictures, more slowly. HyperFrames sends usage statistics unless `HYPERFRAMES_NO_TELEMETRY=1` is set.
+
+## Publishing them
+
+`.github/workflows/video-releases.yml` puts the videos on this repository's [releases page](https://github.com/cpabear/cpabear/releases) at 1920 by 1080: a release for each exam section (`videos-isc`), holding **one video for each chapter** of the book (`ISC-22-Evaluating-SOC-2-Controls.mp4`) with its captions beside it (`.srt`). `tools/chapters.py` does the work.
+
+- **What a chapter's video is.** Its videos in the series' order, each without its end screen but the last, so nobody hears "see you there" in the middle. The captions are inside too, off until the viewer turns them on, and so are markers for each part. The release's notes list the parts with their times, as a YouTube description takes them.
+- **When one is made.** On a push to `main` that changes something it is made from: a script, its captions, a picture, the kit, or `build.mjs` or `render.mjs`. The rest stay as they are. A change to the kit makes them all again.
+- **Only what is voiced.** A chapter waits until every word in it has a recording in `cpabear/narration`. After you voice, push the recordings there first, then the captions here. Pushed the other way around, the chapter waits for the next run.
+- **A new release is a draft,** which only people who can push here see. Look it over, then press Publish on its page, once. After that, a chapter that changes is replaced there without asking, and the old file stays up until the new one has arrived. A run's summary says which chapters still have pictures to come: those show a marked box in each one's place.
+- **By hand.** Actions, Video releases (1080p), Run workflow. `only` takes sections, chapters, or videos (`isc`, `ISC-22`, `isc/12.1`), and `force` makes them even if nothing has changed. Run it after a change outside `videos/`, since that alone does not start a run: it notices a question's new wording or a new bear by itself, and needs `force` for new icons.
+- **Here.** `python videos/tools/chapters.py make ISC-22` makes the same file in `videos/build/chapters`, and `list` lists the chapters.
+
+It needs one secret, since the recordings are private: a token that can read `cpabear/narration` and nothing else.
+
+1. [Make the token](https://github.com/settings/personal-access-tokens/new). Resource owner: `cpabear`. Repository access: Only select repositories, `cpabear/narration`. Permissions: Contents, Read-only. It stops working on the date you pick, and runs then fail at checkout until there is a new one.
+2. [Save it as a secret of this repository](https://github.com/cpabear/cpabear/settings/secrets/actions/new) named `NARRATION_TOKEN`.
 
 ## What makes a good one
 
