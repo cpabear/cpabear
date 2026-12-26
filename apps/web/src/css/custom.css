@@ -1210,7 +1210,7 @@ button[data-privacy-choices] {
 
 /* The exam view of a practice set (src/components/Practice/settings.ts) fills the
    window in place of the site. Until its code has loaded, the page shows the
-   bar at its top, over its hairline, and the gray behind the question. The
+   bar at its top and the gray behind the question. The
    colors are the exam view's (src/components/Exam). */
 html[data-practice-view="exam"] {
   color-scheme: light;
@@ -1226,12 +1226,7 @@ html[data-practice-view="exam"] {
 }
 
 html[data-practice-view="exam"] body {
-  background: linear-gradient(
-      #ffffff calc(var(--exam-bar) - 1px),
-      #e3e6e8 calc(var(--exam-bar) - 1px) var(--exam-bar),
-      #f1f3f4 var(--exam-bar)
-    )
-    no-repeat #f1f3f4;
+  background: linear-gradient(#ffffff var(--exam-bar), #f1f3f4 var(--exam-bar)) no-repeat #f1f3f4;
 }
 
 /* In the CPA exam's look: the ribbon, the toolbar over its rule, and a gray of
@@ -1278,14 +1273,6 @@ html[data-practice-view="exam"] {
 .exam-frame {
   margin-right: var(--ask-ai-right);
   margin-left: var(--ask-ai-left);
-}
-
-/* Beside the question's card, the panel is a card too, set in from the edge of
-   the window (AskAI/panel.module.css). */
-@media (min-width: 1080px) {
-  html[data-ask-ai-panel="open"]:not([data-exam-look="exam"]) .exam-frame {
-    margin-right: calc(var(--ask-ai-right) + 12px);
-  }
 }
 
 @media (max-width: 1079px) {
