@@ -77,7 +77,7 @@ Start with what they bought. [cell] This one box says tents, 20, and stoves, 50.
 ```screen
 # Second normal form: does it need the whole key?
 svg h=580
-<text x="500" y="40" text-anchor="middle" font-weight="500">InvoiceID</text><text x="1180" y="40" text-anchor="middle" font-weight="500">ProductID</text><g data-at="wh" data-fx="fade"><path d="M590 28H1088" stroke="var(--green)" stroke-width="5" /><text x="840" y="8" text-anchor="middle"></text></g>
+<text x="500" y="40" text-anchor="middle" font-weight="500">InvoiceID</text><text x="1180" y="40" text-anchor="middle" font-weight="500">ProductID</text><g data-at="wh" data-fx="fade"><path d="M604 28H1072" stroke="var(--green)" stroke-width="5" /><text x="840" y="8" text-anchor="middle"></text></g>
 <path data-at="wh+0.5" data-fx="draw" data-d="0.6" d="M840 32V290" fill="none" stroke="var(--green)" stroke-width="5" pathLength="1000" style="stroke-dasharray:1000 1000" /><g data-at="qty" data-fx="fade"><text x="840" y="350" text-anchor="middle">Quantity</text><text x="840" y="400" text-anchor="middle">UnitPrice</text></g>
 <path data-at="pn" data-fx="draw" data-d="0.6" d="M1200 62L1420 290" fill="none" stroke="var(--road)" stroke-width="5" pathLength="1000" style="stroke-dasharray:1000 1000" /><g data-at="pn" data-fx="fade"><text x="1440" y="350" text-anchor="middle">ProductName</text></g>
 <path data-at="cu" data-fx="draw" data-d="0.6" d="M480 62L260 290" fill="none" stroke="var(--road)" stroke-width="5" pathLength="1000" style="stroke-dasharray:1000 1000" /><g data-at="cu" data-fx="fade"><text x="240" y="350" text-anchor="middle">CustomerID</text><text x="240" y="400" text-anchor="middle">CustomerName</text><text x="240" y="450" text-anchor="middle">CreditLimit</text></g>
