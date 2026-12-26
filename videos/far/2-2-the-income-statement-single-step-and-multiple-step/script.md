@@ -155,13 +155,13 @@ So why was the truck in there? Because GAAP says so. [up] If a statement shows o
 ```screen
 # Watch what goes in above gross profit
 svg h=300
-<g data-at="supplier"><icon name="factory" x="165.2" y="10" size="110.4" /><text x="165" y="175" text-anchor="middle" font-weight="500">Supplier</text></g>
-<g data-at="supplier"><icon name="store" x="840.2" y="10" size="110.4" /><text x="840" y="175" text-anchor="middle" font-weight="500">Kodiak</text></g>
-<g data-at="supplier"><icon name="bike" x="1515.2" y="10" size="110.4" /><text x="1515" y="175" text-anchor="middle" font-weight="500">Customer</text></g>
-<g data-at="fin"><path d="M300 80H700M684 66L702 80L684 94" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="501" y="58" text-anchor="middle" font-weight="500">Freight-in</text></g>
-<g data-at="fin2"><text x="501" y="128" text-anchor="middle">Cost of goods sold</text></g>
-<g data-at="fout"><path d="M975 80H1375M1359 66L1377 80L1359 94" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1176" y="58" text-anchor="middle" font-weight="500">Freight-out</text></g>
-<g data-at="fout2"><text x="1176" y="128" text-anchor="middle">Selling expense</text></g>
+<g data-at="supplier"><icon name="factory" x="165" y="32" size="96" /><text x="165" y="180" text-anchor="middle" font-weight="500">Supplier</text></g>
+<g data-at="supplier"><icon name="store" x="840" y="32" size="96" /><text x="840" y="180" text-anchor="middle" font-weight="500">Kodiak</text></g>
+<g data-at="supplier"><icon name="bike" x="1515" y="32" size="96" /><text x="1515" y="180" text-anchor="middle" font-weight="500">Customer</text></g>
+<road y="80" from="256" to="750" data-at="fin" /><g data-at="fin"><text x="502" y="38" text-anchor="middle" font-weight="500">Freight-in</text></g>
+<g data-at="fin2"><text x="502" y="148" text-anchor="middle">Cost of goods sold</text></g>
+<road y="80" from="931" to="1425" data-at="fout" /><g data-at="fout"><text x="1178" y="38" text-anchor="middle" font-weight="500">Freight-out</text></g>
+<g data-at="fout2"><text x="1178" y="148" text-anchor="middle">Selling expense</text></g>
 </svg>
 table Sales, if the question starts from gross |
 - @g1 Gross sales | $615,000
