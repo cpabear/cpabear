@@ -119,6 +119,18 @@ export function RibbonIcon(props: IconProps) {
   );
 }
 
+/** The same ribbon, solid and small, for the corner of a question's number. */
+export function SmallRibbonIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 6 9" width="7" height="10" {...base} {...props}>
+      <path
+        d="M0 1.1A1.1 1.1 0 0 1 1.1 0h3.8A1.1 1.1 0 0 1 6 1.1V9L3 6.7 0 9z"
+        fill="currentColor"
+      />
+    </svg>
+  );
+}
+
 /** The small reminder flag beside a question number: 6 by 12, cut to a notch at the foot. */
 export function FlagIcon(props: IconProps) {
   return (

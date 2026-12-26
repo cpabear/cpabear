@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 
-import { FlagIcon } from "../icons";
+import { FlagIcon, SmallRibbonIcon } from "../icons";
 import type { ExamItem } from "../types";
 
 interface ItemPagerProps {
@@ -9,6 +9,8 @@ interface ItemPagerProps {
   isAttempted: (id: string) => boolean;
   hasReminder: (id: string) => boolean;
   onGoTo: (itemIndex: number) => void;
+  /** In the book's look, a reminder is a ribbon on the number's corner, not a flag after it. */
+  bookLook: boolean;
 }
 
 /** As many numbers as fit in one row. The exam's testlets have no more; a long
@@ -20,7 +22,14 @@ const ONE_ROW = 24;
 const IN_ROWS = 99;
 
 /** The question numbers above the item. On a phone, one row that scrolls sideways. */
-export function ItemPager({ items, itemIndex, isAttempted, hasReminder, onGoTo }: ItemPagerProps) {
+export function ItemPager({
+  items,
+  itemIndex,
+  isAttempted,
+  hasReminder,
+  onGoTo,
+  bookLook,
+}: ItemPagerProps) {
   const list = useRef<HTMLOListElement>(null);
   const layout =
     items.length > IN_ROWS ? " exam-pager--long" : items.length > ONE_ROW ? " exam-pager--rows" : "";
@@ -43,7 +52,6 @@ export function ItemPager({ items, itemIndex, isAttempted, hasReminder, onGoTo }
           const classes = ["exam-pager__link"];
           if (current) classes.push("exam-pager__link--current");
           if (attempted) classes.push("exam-pager__link--attempted");
-          // The book's look lights the number up instead of showing the flag.
           if (reminder) classes.push("exam-pager__link--flagged");
           return (
             <li key={id} className="exam-pager__item">
@@ -59,11 +67,14 @@ export function ItemPager({ items, itemIndex, isAttempted, hasReminder, onGoTo }
                   {attempted ? ", answered" : ", not answered"}
                   {reminder ? ", reminder set" : ""}
                 </span>
+                {bookLook && reminder && <SmallRibbonIcon className="exam-number-mark" />}
               </button>
-              <FlagIcon
-                className="exam-pager__flag"
-                style={{ visibility: reminder ? "visible" : "hidden" }}
-              />
+              {!bookLook && (
+                <FlagIcon
+                  className="exam-pager__flag"
+                  style={{ visibility: reminder ? "visible" : "hidden" }}
+                />
+              )}
             </li>
           );
         })}

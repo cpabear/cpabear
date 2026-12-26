@@ -239,7 +239,7 @@ const topicsFor = (book: boolean): Topic[] => [
         </p>
         <p>
           {book
-            ? "Its number is then highlighted in the row above the question and in the Overview."
+            ? "Its number is then highlighted, with a small bookmark on its corner, in the row above the question and in the Overview."
             : "A flagged question shows a small flag beside its number in the row above the question and in the Overview."}{" "}
           A reminder is only a note to yourself.
         </p>

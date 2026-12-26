@@ -18,11 +18,11 @@
   --book-fill: #f5f7f8;
   --book-shadow: 0 0 0 1px rgb(17 24 39 / 0.05), 0 1px 3px rgb(17 24 39 / 0.09);
 
-  /* A reminder: the bookmark, the fill of its question's number, and the digits
-     of that number while it is the current one, on the ink. */
+  /* A reminder: the bookmark on the card, the small one on the corner of its
+     question's number, which is on the gray, and the fill of that number. */
   --book-mark: #009af1;
-  --book-mark-fill: #b7ddff;
-  --book-mark-on-ink: #8accff;
+  --book-mark-small: #0092e4;
+  --book-mark-fill: #d3ebff;
 
   /* The exam's colors, as this look has them: its teal is the ink, and its
      orange, on what is hovered or open, the book's link color. */
@@ -102,6 +102,10 @@
   text-align: center;
 }
 
+.exam.exam--book :is(.exam-pager__link, .exam-overview__digits) {
+  position: relative;
+}
+
 .exam.exam--book .exam-pager .exam-pager__link--attempted {
   color: #666d7a;
   font-weight: 400;
@@ -115,7 +119,8 @@
   }
 }
 
-/* A number with a reminder takes a pale tint of the bookmark, in place of the flag. */
+/* A number with a reminder takes a pale tint of the bookmark and, over its
+   corner, a small one, in place of the flag. */
 .exam.exam--book .exam-pager .exam-pager__link--flagged {
   background: var(--book-mark-fill);
   color: #1c1e21;
@@ -127,12 +132,26 @@
   font-weight: 500;
 }
 
-.exam.exam--book .exam-pager .exam-pager__link--current.exam-pager__link--flagged {
-  color: var(--book-mark-on-ink);
+/* The small ribbon, here and in the Overview. A line in the color of the page
+   behind sets it off from the number's square. */
+.exam--book .exam-number-mark {
+  position: absolute;
+  top: -2px;
+  right: -3px;
+  overflow: visible;
+  color: var(--book-mark-small);
+  pointer-events: none;
 }
 
-.exam.exam--book .exam-pager__flag {
-  display: none;
+.exam--book .exam-number-mark path {
+  stroke: var(--exam-page);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+
+.exam--book .exam-overview .exam-number-mark path {
+  stroke: #fff;
 }
 
 /* ---- The question card ------------------------------------------------ */
@@ -618,14 +637,6 @@
 .exam.exam--book .exam-overview__row--current .exam-overview__digits {
   background: var(--book-ink);
   color: #fff;
-}
-
-.exam.exam--book .exam-overview__row--current.exam-overview__row--flagged .exam-overview__digits {
-  color: var(--book-mark-on-ink);
-}
-
-.exam.exam--book .exam-overview__flag {
-  display: none;
 }
 
 @media (hover: hover) {
