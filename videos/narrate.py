@@ -95,6 +95,7 @@ ROB_SPOKEN = {
 # And these need their sounds, in Mistral's phonetic letters, since no spelling is right every time ("reg." came out as "regular").
 ROB_SOUNDS = {
     "AUD": ["ɔ", "d"], "REG": ["ɹ", "ɛ", "g"], "columnar": ["k", "ə", "l", "ʌ", "m", "n", "ɚ"], "Columnar": ["k", "ə", "l", "ʌ", "m", "n", "ɚ"],
+    "ay": ["eɪ"],  # what is left of "birthday" in ISC 8.3
 }
 # Short forms that start with A. In any other run of letters, such as "A D M Z" for "a DMZ", the A is a word.
 WITH_A = {"AI", "AP", "AR", "ACL", "AES", "API", "APT", "ATC", "AICPA"}
