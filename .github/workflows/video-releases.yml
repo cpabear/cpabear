@@ -14,9 +14,8 @@ name: Video releases (1080p)
 # A new release is a draft, which only people who can push to this repository
 # see. Publish it once from its page, and later changes go straight to it.
 #
-# The recordings are in a private repository, cpabear/narration. The secret
-# NARRATION_TOKEN is a token that can read it and nothing else. Without it, a
-# run stops after saying so.
+# The recordings are in a public repository of their own, cpabear/narration, so
+# no token of ours is needed to read them.
 
 on:
   push:
@@ -52,16 +51,10 @@ jobs:
   plan:
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    env:
-      TOKEN: ${{ secrets.NARRATION_TOKEN }}
     outputs:
-      chapters: ${{ steps.plan.outputs.chapters || '[]' }}
+      chapters: ${{ steps.plan.outputs.chapters }}
     steps:
-      - name: Look for the token
-        if: env.TOKEN == ''
-        run: echo "There is no NARRATION_TOKEN secret, so nothing was made. videos/README.md says how to add it." | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/checkout@v7
-        if: env.TOKEN != ''
         with:
           sparse-checkout: |
             videos
@@ -69,22 +62,18 @@ jobs:
             apps/web/practice
       # The names of the recordings are enough to plan with.
       - uses: actions/checkout@v7
-        if: env.TOKEN != ''
         with:
           repository: cpabear/narration
-          token: ${{ secrets.NARRATION_TOKEN }}
           path: narration
           filter: blob:none
           sparse-checkout: README.md
           sparse-checkout-cone-mode: false
           persist-credentials: false
       - uses: actions/setup-python@v7
-        if: env.TOKEN != ''
         with:
           python-version: "3.13"
       - name: Plan
         id: plan
-        if: env.TOKEN != ''
         env:
           GH_TOKEN: ${{ github.token }}
           NARRATION: ${{ github.workspace }}/narration
@@ -122,12 +111,11 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: cpabear/narration
-          token: ${{ secrets.NARRATION_TOKEN }}
           path: narration
           filter: blob:none
           sparse-checkout: README.md
           sparse-checkout-cone-mode: false
-          # The token stays for the step below, which fetches only this chapter's recordings.
+          # Only this chapter's recordings come, in a step below.
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The recordings, kept in a private repository of their own so that nobody pays for them twice.
+"""The recordings, kept in a repository of their own so that nobody pays for them twice.
 
 voices.py save <repository> [far] [isc/11-8-...] ...      after voicing: adds the recordings that are missing there
 voices.py restore <repository> far [isc/11-8-...] ...     on a new machine: puts them where narrate.py looks for them
