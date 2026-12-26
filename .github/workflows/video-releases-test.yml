@@ -1,0 +1,54 @@
+name: Video narration test (temporary)
+on:
+  push:
+    branches: [claude/ecstatic-volta-kj35v2]
+    paths: [".github/workflows/video-releases-test.yml"]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      FOLDERS: isc/11-7-system-boundaries
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            videos
+            apps/web/docs
+            apps/web/practice
+            apps/web/static/img
+      - uses: actions/checkout@v7
+        with:
+          repository: cpabear/narration
+          path: narration
+          filter: blob:none
+          sparse-checkout: README.md
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+      - name: Set up the tools
+        run: videos/tools/setup-runner.sh
+      - name: Count the chapters whose recordings are all there
+        env:
+          NARRATION: ${{ github.workspace }}/narration
+        run: |
+          python - <<'P'
+          import sys
+          sys.path[:0] = ["videos", "videos/tools"]
+          import chapters as c
+          from collections import Counter
+          have = set(c.read("git", "-C", c.NARRATION, "ls-tree", "-r", "--name-only", "HEAD").splitlines())
+          print("READY", Counter(x["section"] for x in c.chapters() if not c.unvoiced(x, have)))
+          P
+      - name: Bring back the recordings
+        run: |
+          git -C narration sparse-checkout set --cone $FOLDERS
+          python videos/tools/voices.py restore narration $FOLDERS
+      - name: Render and join
+        run: python videos/tools/chapters.py make ISC-20; git status --short
