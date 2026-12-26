@@ -1,0 +1,663 @@
+1
+00:00:00,655 --> 00:00:03,642
+Bear Co. runs payroll
+for 640 other companies,
+
+2
+00:00:03,642 --> 00:00:06,855
+and on Monday morning
+it has four messages.
+
+3
+00:00:06,855 --> 00:00:09,235
+One's from an auditor,
+whose client uses Bear.
+
+4
+00:00:09,355 --> 00:00:11,415
+One's from a company that might sign up.
+
+5
+00:00:11,415 --> 00:00:13,815
+One's from somebody who's
+just reading the website.
+
+6
+00:00:13,935 --> 00:00:16,170
+And one's from Grizzly,
+a client of Bear's,
+
+7
+00:00:16,170 --> 00:00:18,755
+whose investors have
+been asking questions.
+
+8
+00:00:18,915 --> 00:00:21,935
+All four of them want the
+same thing, a SOC report.
+
+9
+00:00:22,055 --> 00:00:24,035
+And each of them needs a different one.
+
+10
+00:00:24,035 --> 00:00:27,223
+In this video, we'll start with who's
+asking, and what they need to know,
+
+11
+00:00:27,223 --> 00:00:29,475
+and find the right
+report for each of them.
+
+12
+00:00:30,317 --> 00:00:33,697
+In AUD, you sat with a client's
+auditor, and read one of these.
+
+13
+00:00:33,797 --> 00:00:36,712
+Now you're the CPA who goes
+to Bear, does the testing,
+
+14
+00:00:36,712 --> 00:00:38,277
+and writes the report.
+
+15
+00:00:38,417 --> 00:00:39,997
+That's the service auditor.
+
+16
+00:00:39,997 --> 00:00:41,597
+Bear's the service organization.
+
+17
+00:00:41,897 --> 00:00:45,217
+And you do it once, for all 640 clients.
+
+18
+00:00:45,217 --> 00:00:47,837
+The exam calls them user entities.
+
+19
+00:00:47,837 --> 00:00:49,137
+Grizzly's one of them.
+
+20
+00:00:49,137 --> 00:00:51,257
+So let's start with Grizzly's auditor.
+
+21
+00:00:52,164 --> 00:00:53,904
+Here's Grizzly's income statement.
+
+22
+00:00:53,904 --> 00:00:56,724
+Its own people worked out
+the sales, and the rent.
+
+23
+00:00:56,724 --> 00:00:58,664
+But they didn't work out the payroll.
+
+24
+00:00:58,664 --> 00:00:59,464
+Bear did.
+
+25
+00:00:59,624 --> 00:01:03,061
+So Grizzly's auditor wants to know if
+the controls behind that number are
+
+26
+00:01:03,061 --> 00:01:05,524
+any good, and those
+controls aren't at Grizzly.
+
+27
+00:01:05,524 --> 00:01:06,504
+They're at Bear.
+
+28
+00:01:06,644 --> 00:01:08,024
+That's a SOC 1.
+
+29
+00:01:08,024 --> 00:01:11,453
+It covers the controls that matter
+to a customer's financial reporting,
+
+30
+00:01:11,453 --> 00:01:14,124
+and if you open one up,
+this is what's inside.
+
+31
+00:01:14,124 --> 00:01:16,664
+There's a goal, called
+a control objective.
+
+32
+00:01:16,664 --> 00:01:18,564
+"Payroll changes are authorized."
+
+33
+00:01:18,564 --> 00:01:20,864
+Then there's what you
+tested, and what you found.
+
+34
+00:01:20,864 --> 00:01:23,164
+Now, who decided that this was the goal?
+
+35
+00:01:23,164 --> 00:01:24,644
+Bear's own management.
+
+36
+00:01:24,644 --> 00:01:28,020
+And only three groups may read
+the report: Bear, its clients,
+
+37
+00:01:28,020 --> 00:01:30,004
+and those clients' auditors.
+
+38
+00:01:30,004 --> 00:01:32,744
+A company that might sign
+up isn't on that list.
+
+39
+00:01:33,657 --> 00:01:35,717
+So what does that company want to know?
+
+40
+00:01:35,717 --> 00:01:39,037
+It'd be sending Bear the bank account
+of everybody who works there.
+
+41
+00:01:39,037 --> 00:01:40,857
+So, can a stranger get in?
+
+42
+00:01:40,857 --> 00:01:43,017
+Will Bear be up and running on payday?
+
+43
+00:01:43,017 --> 00:01:45,333
+And what will Bear do
+with all those people's
+
+44
+00:01:45,333 --> 00:01:47,897
+details, while it has
+them, and after that?
+
+45
+00:01:48,357 --> 00:01:49,577
+That's a SOC 2.
+
+46
+00:01:49,577 --> 00:01:51,117
+It always covers security,
+
+47
+00:01:51,117 --> 00:01:53,837
+and management can add up
+to four more subjects.
+
+48
+00:01:54,177 --> 00:01:56,517
+Inside, it looks a lot like a SOC 1.
+
+49
+00:01:56,517 --> 00:01:58,977
+There's a goal, a test, and a result.
+
+50
+00:01:59,117 --> 00:02:01,057
+But look at where the goal comes from.
+
+51
+00:02:01,057 --> 00:02:03,577
+In a SOC 1, Bear's management sets it.
+
+52
+00:02:03,697 --> 00:02:07,197
+In a SOC 2, it's one of the
+trust services criteria,
+
+53
+00:02:07,197 --> 00:02:09,437
+and those come from the AICPA.
+
+54
+00:02:09,557 --> 00:02:11,397
+A SOC 2 is restricted, too.
+
+55
+00:02:11,577 --> 00:02:13,417
+But its circle is wider.
+
+56
+00:02:13,417 --> 00:02:15,961
+It takes in people who know
+enough to understand it,
+
+57
+00:02:15,961 --> 00:02:18,857
+and a company that might
+sign up can be one of them.
+
+58
+00:02:19,630 --> 00:02:21,370
+Then there's the person on the website.
+
+59
+00:02:21,370 --> 00:02:25,330
+That could be anybody, so Bear can't
+send them a restricted report.
+
+60
+00:02:25,490 --> 00:02:26,790
+What's in a SOC 2?
+
+61
+00:02:26,790 --> 00:02:30,123
+Your opinion, a written statement
+from Bear's management,
+
+62
+00:02:30,123 --> 00:02:33,050
+called its assertion, a long
+description of the system,
+
+63
+00:02:33,050 --> 00:02:34,730
+and every test you did.
+
+64
+00:02:34,730 --> 00:02:36,950
+Now take out what a
+stranger couldn't follow.
+
+65
+00:02:37,050 --> 00:02:39,170
+Keep the opinion and the assertion.
+
+66
+00:02:39,170 --> 00:02:40,450
+Shorten the description.
+
+67
+00:02:40,450 --> 00:02:41,850
+And leave out the tests.
+
+68
+00:02:41,850 --> 00:02:43,150
+That's a SOC 3.
+
+69
+00:02:43,150 --> 00:02:46,666
+It's about the same subjects as a
+SOC 2, but it's for general use,
+
+70
+00:02:46,666 --> 00:02:48,850
+so Bear can put it on the website.
+
+71
+00:02:49,987 --> 00:02:52,647
+And the last message was from Grizzly.
+
+72
+00:02:52,847 --> 00:02:54,077
+It makes outdoor gear,
+
+73
+00:02:54,077 --> 00:02:57,527
+and its investors want to know
+how it handles cyber risk.
+
+74
+00:02:57,747 --> 00:03:00,117
+Now, all of Bear's reports
+are about one system,
+
+75
+00:03:00,117 --> 00:03:02,307
+the one that it runs for its clients.
+
+76
+00:03:02,307 --> 00:03:04,727
+They don't cover everything
+else that Bear does.
+
+77
+00:03:04,727 --> 00:03:07,807
+But Grizzly doesn't run
+a system for anybody.
+
+78
+00:03:07,807 --> 00:03:10,447
+So what would a SOC 2 even be about?
+
+79
+00:03:10,447 --> 00:03:14,167
+There's a fourth report for this,
+called SOC for Cybersecurity.
+
+80
+00:03:14,167 --> 00:03:16,679
+It looks at how a whole
+company manages cyber risk,
+
+81
+00:03:16,679 --> 00:03:18,907
+and any kind of company can have one.
+
+82
+00:03:18,907 --> 00:03:23,019
+It's for general use, so Grizzly
+can show it to investors, lenders,
+
+83
+00:03:23,019 --> 00:03:24,387
+or anybody else.
+
+84
+00:03:25,356 --> 00:03:29,096
+SOC 1 and SOC 2 reports
+also come in two types.
+
+85
+00:03:29,096 --> 00:03:31,916
+Say that Kodiak processes
+insurance claims,
+
+86
+00:03:31,916 --> 00:03:34,696
+and it started on a new
+system on September 1.
+
+87
+00:03:34,896 --> 00:03:37,616
+Its clients want a report
+by the end of the year.
+
+88
+00:03:37,616 --> 00:03:40,416
+Can you test whether the
+controls worked all year?
+
+89
+00:03:40,716 --> 00:03:42,356
+There isn't any year yet.
+
+90
+00:03:42,356 --> 00:03:45,776
+So the first report is a
+Type 1, as of November 30.
+
+91
+00:03:45,976 --> 00:03:49,756
+It covers the description, and how the
+controls are designed, on that day.
+
+92
+00:03:50,076 --> 00:03:53,476
+Then comes a Type 2, once there
+are six months to look at.
+
+93
+00:03:53,616 --> 00:03:57,136
+It covers those same two things,
+and whether the controls worked.
+
+94
+00:03:57,436 --> 00:03:59,616
+That's what most readers are waiting for.
+
+95
+00:03:59,616 --> 00:04:02,036
+In both of them, management goes first.
+
+96
+00:04:02,036 --> 00:04:05,676
+It signs that assertion, and your
+opinion covers the same points.
+
+97
+00:04:05,896 --> 00:04:09,516
+For a SOC 1, the description
+fairly presents the system.
+
+98
+00:04:09,696 --> 00:04:12,976
+For a SOC 2, it follows
+the description criteria.
+
+99
+00:04:13,216 --> 00:04:17,056
+And a Type 2 adds a line, that
+the controls really worked.
+
+100
+00:04:17,256 --> 00:04:21,076
+If management won't sign, you
+withdraw, where the law lets you.
+
+101
+00:04:21,988 --> 00:04:24,868
+So on Monday afternoon, you
+can answer all four of them.
+
+102
+00:04:25,028 --> 00:04:28,468
+First, is it about a service that
+somebody runs for customers?
+
+103
+00:04:28,468 --> 00:04:30,618
+If it isn't, that's SOC for Cybersecurity,
+
+104
+00:04:30,618 --> 00:04:32,848
+and that's for Grizzly's investors.
+
+105
+00:04:32,848 --> 00:04:36,608
+If it is, are we talking about those
+customers' financial statements?
+
+106
+00:04:36,608 --> 00:04:38,788
+That's a SOC 1, for Grizzly's auditor.
+
+107
+00:04:39,028 --> 00:04:42,128
+If not, does anybody at all
+have to be able to read it?
+
+108
+00:04:42,128 --> 00:04:44,248
+That's a SOC 3, for the website.
+
+109
+00:04:44,348 --> 00:04:46,189
+And if the readers need the details,
+
+110
+00:04:46,189 --> 00:04:48,908
+and know enough to follow
+them, it's a SOC 2.
+
+111
+00:04:48,908 --> 00:04:51,028
+That's for the company that might sign up.
+
+112
+00:04:51,918 --> 00:04:54,258
+And on Tuesday, there are three more.
+
+113
+00:04:54,258 --> 00:04:58,135
+A regulator that oversees payroll
+companies asks how Bear keeps strangers
+
+114
+00:04:58,135 --> 00:04:59,478
+out of its system.
+
+115
+00:04:59,478 --> 00:05:03,178
+An investment fund that might buy
+Bear's shares asks the same thing.
+
+116
+00:05:03,178 --> 00:05:06,818
+And the auditor of another client
+writes, about that client's payroll.
+
+117
+00:05:06,818 --> 00:05:08,998
+Stop the video here, and work it out.
+
+118
+00:05:16,735 --> 00:05:18,298
+The regulator can have the SOC 2,
+
+119
+00:05:18,298 --> 00:05:21,455
+because it knows this business
+well enough to understand it.
+
+120
+00:05:21,655 --> 00:05:23,280
+The fund asked the same question,
+
+121
+00:05:23,280 --> 00:05:26,052
+but it isn't one of the parties
+that report is meant for,
+
+122
+00:05:26,052 --> 00:05:27,455
+so it gets the SOC 3.
+
+123
+00:05:27,655 --> 00:05:29,615
+And the auditor gets the SOC 1.
+
+124
+00:05:29,615 --> 00:05:31,995
+So the subject matters,
+and so does the reader.
+
+125
+00:05:32,857 --> 00:05:33,997
+This one's from the book.
+
+126
+00:05:33,997 --> 00:05:37,553
+It's about Polar, a company with
+accounting software in the cloud,
+
+127
+00:05:37,553 --> 00:05:39,777
+and its sales team wants a report.
+
+128
+00:05:39,777 --> 00:05:41,177
+Ask who's going to read it.
+
+129
+00:05:41,177 --> 00:05:43,177
+Stop the video here, and work it out.
+
+130
+00:05:51,918 --> 00:05:53,158
+Go down the tree.
+
+131
+00:05:53,158 --> 00:05:55,678
+Polar runs a service for customers.
+
+132
+00:05:55,678 --> 00:05:57,898
+Is this about their financial statements?
+
+133
+00:05:57,898 --> 00:05:58,458
+No.
+
+134
+00:05:58,458 --> 00:06:02,238
+It's about security and
+availability, so it isn't a SOC 1.
+
+135
+00:06:02,238 --> 00:06:03,458
+Who's going to read it?
+
+136
+00:06:03,458 --> 00:06:05,358
+Anybody who opens the website.
+
+137
+00:06:05,358 --> 00:06:09,478
+So it can't be a SOC 2, Type
+1, because that's restricted.
+
+138
+00:06:09,478 --> 00:06:10,898
+What about a Type 2?
+
+139
+00:06:10,898 --> 00:06:14,178
+It has a lot more testing in it,
+and that's why people pick it.
+
+140
+00:06:14,178 --> 00:06:16,778
+But testing doesn't change
+who's allowed to read it.
+
+141
+00:06:16,778 --> 00:06:18,098
+It's the SOC 3.
+
+142
+00:06:18,098 --> 00:06:19,758
+That's the one for the public.
+
+143
+00:06:20,670 --> 00:06:23,630
+So before you pick a report,
+ask who's going to open it.
+
+144
+00:06:23,630 --> 00:06:26,100
+The full chapter is free on cpabear.com,
+
+145
+00:06:26,100 --> 00:06:28,970
+with practice questions and a simulation.
+
+146
+00:06:29,310 --> 00:06:33,058
+In the next video, we'll take three
+promises that Polar makes to its
+
+147
+00:06:33,058 --> 00:06:36,970
+customers, and see which criteria
+each one brings into its SOC 2.
+
+148
+00:06:36,970 --> 00:06:37,790
+See you there.
