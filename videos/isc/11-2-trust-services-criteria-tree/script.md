@@ -211,7 +211,7 @@ svg h=700
 <text x="334" y="78" text-anchor="middle" font-weight="500">integrity</text>
 <circle cx="258" cy="120" r="15" fill="var(--green)" /><circle cx="296" cy="112" r="15" fill="var(--green)" /><circle cx="334" cy="108" r="15" fill="var(--green)" /><circle cx="372" cy="112" r="15" fill="var(--green)" /><circle cx="410" cy="120" r="15" fill="var(--green)" />
 <path d="M452 352C452 250 540 230 584 158" fill="none" stroke="var(--green)" stroke-width="11" stroke-linecap="round" />
-<rect data-at="pr" data-fx="sweep" x="482" y="48" width="204" height="15" fill="var(--marker)" />
+<rect data-at="pr" data-fx="sweep" x="457" y="48" width="254" height="15" fill="var(--marker)" />
 <text x="584" y="60" text-anchor="middle" font-weight="500">Confidentiality</text>
 <circle cx="565" cy="110" r="15" fill="var(--green)" /><circle cx="603" cy="110" r="15" fill="var(--green)" />
 <path d="M452 352C452 290 610 290 802 206" fill="none" stroke="var(--ahead)" stroke-width="11" stroke-linecap="round" />
