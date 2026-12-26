@@ -48,11 +48,13 @@ TAIL = 3.0  # after the last word
 LOUDNESS = -16  # LUFS
 CAPTION_LENGTH = 74  # characters in one caption, over two lines
 
-# What the voice should say for names and short forms it would get wrong.
+# What the voice should say for names and short forms it would get wrong. PRONUNCIATION.md says how each should sound.
 SPOKEN = {
     "cpabear.com": "CPA bear dot com", "Co.'s": "Company's", "Co.": "Company", "Inc.'s": "Ink's", "Inc.": "Ink", "U.S.": "U S", "vs.": "versus",
     "GAAP": "gap", "FASB": "fazbee", "GASB": "gazbee", "GAGAS": "gay gas", "GAAS": "gas", "FAR": "far", "CECL": "Cecil", "OPEB": "oh-peb", "APIC": "A pick",
     "PP&E": "P P and E", "MD&A": "M D and A", "R&D": "R and D", "10-K": "ten K", "10-Q": "ten Q", "8-K": "eight K", "M-1": "M one", "M-3": "M three", "5a": "five A", "5c": "five C",
+    # The exam's sections, with FAR above: "awed" is the start of "audit", and the g of REG is hard
+    "AUD": "awed", "REG": "reg", "BAR": "bar", "ISC": "I S C", "TCP": "T C P",
     # AUD
     "ICFR": "I C F R", "SOC": "sock", "SAS": "sass", "SSARS": "sars", "SSAE": "S S A E", "SQMS": "S Q M S", "SEFA": "see-fa", "NOCLAR": "no-clar", "CAM": "cam", "CAMs": "cams", "KAM": "kam",
     "KAMs": "kams", "ERISA": "a-rissa", "AU-C": "A U C", "AR-C": "A R C", "AT-C": "A T C", "RMM": "R M M", "AUP": "A U P", "ERP": "E R P", "AI": "A I", "IT": "I T", "HR": "H R", "ID": "I D",
@@ -64,14 +66,14 @@ SPOKEN = {
     # BAR
     "SOFR": "so-fer", "EBIT": "ee-bit", "EBITDAR": "ee-bit-dar", "WACC": "whack", "NOPAT": "no-pat", "CAPM": "cap-em", "IPR&D": "I P R and D", "NPV": "N P V", "CODM": "C O D M",
     # ISC
-    "NIST": "nist", "COBIT": "co-bit", "HIPAA": "hippa", "SIEM": "sim", "CISO": "see-so", "NULL": "null", "SQL": "S Q L", "I&T": "I and T", "PHI": "P H I", "DMZ": "D M Z",
+    "NIST": "nist", "COBIT": "co-bit", "HIPAA": "hippa", "SIEM": "sim", "CISO": "see-so", "NULL": "null", "SQL": "S Q L", "I&T": "I and T", "PHI": "P H I", "DMZ": "D M Z", "DDoS": "dee-doss", "VLAN": "vee-lan", "VLANs": "vee-lans",
 }
 # Short forms it reads well by itself, as a word (FIFO) or a letter at a time (AOCI).
 KNOWN = set(
     "ABO ACFR AFS AICPA ALS AOCI ARO ASC ASU AVCO CEO CFO CIP COGS COSO CPA DTA DTL EBITDA EPS FICA FIFO FOB FV HTM IFRS IPO IRS LCM LCNRV LIFO LLC LLP MCQ NAV "
     "NCI NFP NOL NRV OCI PBO PCAOB PPS PV ROA ROE ROI ROU RSI SEC TBS TCJA US VIE WIP "
-    "AS AUD DOL GAO GDPR IASB OMB QC SOX WMS LP SSTB AOTC QSST ESBT RUPA OPR AFSP QIP AFR FSA RMD CTI CFC QCD PTET DSUE QSBS TCP REG "
-    "BAR IRR DSO DIO DPO CTA EVA EOQ ERM XBRL ESG SAR CVP SWOT JIT ISC CSF DSS PCI CRM VPN TLS IDS IPS ETL CIO MTBF MFA DLP DFD BPMN RPA RAID CSP HHS EU CIS SP DC PO AIS PIN USB URL PDF CSV".split()
+    "AS DOL GAO GDPR IASB OMB QC SOX WMS LP SSTB AOTC QSST ESBT RUPA OPR AFSP QIP AFR FSA RMD CTI CFC QCD PTET DSUE QSBS "
+    "IRR DSO DIO DPO CTA EVA EOQ ERM XBRL ESG SAR CVP SWOT JIT CSF DSS PCI CRM VPN TLS IDS IPS ETL CIO MTBF MFA DLP DFD BPMN RPA RAID CSP HHS EU CIS SP DC PO AIS PIN USB URL PDF CSV".split()
 )
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 # After a dollar amount and one of these, "a $500 gain" is "a five hundred dollar gain".

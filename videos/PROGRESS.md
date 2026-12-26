@@ -5,12 +5,12 @@ As of December 25, 2026. All 561 scripts are written and checked, and what is le
 | Section | Scripts | Voiced | Never voiced | Voice again | Credits, about |
 |---|---:|---:|---:|---:|---:|
 | FAR | 112 | 112 | None | 56 | 12,000 |
-| AUD | 98 | 64 | 34 | 2 | 52,000 |
+| AUD | 98 | 64 | 34 | 3 | 52,000 |
 | REG | 100 | 5 | 95 | None | 146,000 |
 | BAR | 94 | 5 | 89 | None | 139,000 |
 | ISC | 78 | 5 | 73 | None | 107,000 |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **561** | **196** | **365** | **58** | **572,000** |
+| **All** | **561** | **196** | **365** | **59** | **573,000** |
 
 The credits are estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
@@ -20,27 +20,27 @@ All 78 ISC videos are to be voiced with Mistral's Voxtral Mini TTS 3.1, includin
 
 - **Settings.** Model `voxtral-mini-tts-3-1`, preset voice Rob (American English), expressiveness 2 (the default in Mistral's Studio), with realtime off. The key is in `MISTRAL_API_KEY`. The model is in public preview, so it can change without notice: voice the section over a day or two, not weeks.
 - **Request.** `POST https://api.mistral.ai/v1/audio/speech` with `model`, `input` (the words), `voice_id` (Rob is `voice_485`), `expressiveness`, `language` (`en`), and `response_format` (`wav`, `flac`, or `mp3`). It answers with JSON whose `audio_data` is the sound in base64, mono at 24 kHz. This is from [the documentation](https://docs.mistral.ai/studio/audio/text-to-speech) on December 26, 2026, whose examples still name `voxtral-mini-tts-3-0`, and has not been tried. It gives no longest text, no way to carry the tone from one request to the next, and no rule for reading numbers, so keep sending words from `say()`.
-- **Cost.** The section is 1,061 passages and 521,564 characters, the longest 1,266: $6.78 at $13 per million characters, or about $8.50 with a quarter more for retakes. Mistral does not say in an answer what it charged, so count the characters sent.
+- **Cost.** The section is 1,061 passages and 521,618 characters, the longest 1,266: $6.78 at $13 per million characters, or about $8.50 with a quarter more for retakes. Mistral does not say in an answer what it charged, so count the characters sent.
 - **To write first.** `narrate.py` knows only ElevenLabs. Add Voxtral beside it, for ISC alone, and leave the ElevenLabs settings and the key of its cache (`Voice.file`) as they are, or every recording already paid for would be voiced again.
 - **Timing.** ElevenLabs returns when each character is said, and the screens and captions depend on it. Mistral's documentation mentions no such times for speech, and its transcription gives none for words. Find them from the audio instead, with faster-whisper's word times matched to the script's words, as `tools/listen.py` does. In two ElevenLabs videos checked that way, half the cues came within 0.1 to 0.13 seconds of ElevenLabs's own times, and the worst was 1.4 seconds off, so look at the cues that match poorly.
-- **Pronunciation.** The respellings in `SPOKEN` (such as "sock" for SOC) were chosen for Lauren. Try them on Rob before the whole section: the ISC list, then {SOC 2|sock two} and the like in the scripts. Voxtral also takes `phoneme_hints`, a word's sounds from a fixed list.
+- **Pronunciation.** [PRONUNCIATION.md](PRONUNCIATION.md) says how every name and acronym should sound. The respellings in `SPOKEN` were chosen for Lauren, so try them on Rob before the whole section, with {SOC 2|sock two} and the like from the scripts. Voxtral also takes `phoneme_hints`, a word's sounds from a fixed list.
 - **Disclosure.** Mistral's terms say its speech may not be passed off as a person's, so say wherever the videos are published that the voice is generated.
 
-## Voice again: 58 videos, about 12,500 credits
+## Voice again: 59 videos, about 13,000 credits
 
 The reviews changed words in these after they were voiced, so their recordings and their `captions.srt` say the old ones. Start here: they are cheap, and FAR is finished once they are done.
 
 - **FAR (56):** 0.1, 1.2, 1.3, 1.4, 1.5, 2.1, 2.4, 2.5, 2.7, 2.8, 2.10, 2.12, 3.3, 3.5, 3.6, 4.3, 4.6, 5.3, 6.1, 6.2, 6.4, 7.2, 7.3, 7.5, 8.4, 8.6, 9.6, 10.3, 10.4, 10.6, 10.8, 11.3, 11.4, 11.5, 11.6, 12.1, 12.5, 12.6, 12.8, 13.2, 13.3, 13.4, 14.3, 14.4, 15.4, 15.6, 15.7, 15.8, 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8
-- **AUD (2):** 5.2, 7.2
+- **AUD (3):** 0.1 (the voice spells out "A-U-D"; it is one word), 5.2, 7.2
 
-Only the passages that changed are voiced, which is why it costs so little. That holds where the earlier recordings are kept (`~/.cache/cpabear-videos/voiced`). On a new machine, bring them back first with `tools/voices.py unpack` and the `voices-*.tar` files, which are not in the repository. Without them, these 58 cost about 91,000 credits.
+Only the passages that changed are voiced, which is why it costs so little. That holds where the earlier recordings are kept (`~/.cache/cpabear-videos/voiced`). On a new machine, bring them back first with `tools/voices.py unpack` and the `voices-*.tar` files, which are not in the repository. Without them, these 59 cost about 92,000 credits.
 
 ```bash
 for n in 0-1 1-2 1-3 1-4 1-5 2-1 2-4 2-5 2-7 2-8 2-10 2-12 3-3 3-5 3-6 4-3 4-6 5-3 6-1 6-2 6-4 7-2 7-3 7-5 8-4 8-6 9-6 10-3 10-4 10-6 10-8 11-3 11-4 11-5 11-6 12-1 12-5 12-6 12-8 13-2 13-3 13-4 14-3 14-4 15-4 15-6 15-7 15-8 16-1 16-2 16-3 16-4 16-5 16-6 16-7 16-8; do .venv/bin/python videos/narrate.py videos/far/$n-*/ || break; done
 ```
 
 ```bash
-for n in 5-2 7-2; do .venv/bin/python videos/narrate.py videos/aud/$n-*/ || break; done
+for n in 0-1 5-2 7-2; do .venv/bin/python videos/narrate.py videos/aud/$n-*/ || break; done
 ```
 
 ## Never voiced: 365 videos, about 559,000 credits
@@ -144,7 +144,7 @@ Read the opening of 8.4 once before you voice it. It tells the story of *Bob Jon
 
 ## How to voice them
 
-1. Set up the tools and put the key in `ELEVENLABS_API_KEY`, as the [README](README.md) says.
+1. Set up the tools and put the key in `ELEVENLABS_API_KEY`, as the [README](README.md) says, and read [PRONUNCIATION.md](PRONUNCIATION.md).
 2. Make any changes to the words first, since a passage that changes later is paid for again. Pictures can come later: they do not change the voice.
 3. Voice a section, in order (change `aud` to the one you want). `narrate.py` checks before each video that there are enough credits for it, at about twice what is usually charged, and this stops at the first video there are not enough for. Run it again later and it goes on from there:
 
