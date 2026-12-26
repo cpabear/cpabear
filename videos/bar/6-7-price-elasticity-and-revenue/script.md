@@ -33,7 +33,7 @@ svg h=510
 <rect x="0" y="140" width="540" height="50" fill="var(--tint)" data-at="a1!" data-fx="fade" />
 <rect x="0" y="140" width="540" height="5" fill="var(--green)" data-at="a1!" data-fx="fade" />
 <text x="270" y="178" text-anchor="middle" font-weight="500" data-at="a1!" data-fx="fade">Gained: $18,000</text>
-<rect x="540" y="184" width="64" height="256" fill="var(--ahead)" data-at="a2!" data-fx="fade" />
+<rect x="540" y="190" width="60" height="250" fill="var(--ahead)" data-at="a2!" data-fx="fade" />
 <text x="600" y="492" text-anchor="end" font-weight="500" data-at="a2!" data-fx="fade">Lost: $10,000</text>
 <path d="M0 442H600" stroke="var(--text)" stroke-width="4" data-at="a0" data-fx="fade" />
 <text x="900" y="50" text-anchor="start" font-weight="500" data-at="b0" data-fx="fade">Sunset cruise: $50</text>
@@ -43,7 +43,7 @@ svg h=510
 <rect x="900" y="140" width="420" height="50" fill="var(--tint)" data-at="b1!" data-fx="fade" />
 <rect x="900" y="140" width="420" height="5" fill="var(--green)" data-at="b1!" data-fx="fade" />
 <text x="1110" y="178" text-anchor="middle" font-weight="500" data-at="b1!" data-fx="fade">Gained: $7,000</text>
-<rect x="1320" y="184" width="184" height="256" fill="var(--ahead)" data-at="b2!" data-fx="fade" />
+<rect x="1320" y="190" width="180" height="250" fill="var(--ahead)" data-at="b2!" data-fx="fade" />
 <text x="1500" y="492" text-anchor="end" font-weight="500" data-at="b2!" data-fx="fade">Lost: $15,000</text>
 <path d="M900 442H1500" stroke="var(--text)" stroke-width="4" data-at="b0" data-fx="fade" />
 ```
