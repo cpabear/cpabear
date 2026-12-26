@@ -8,6 +8,7 @@
   --pick-wash: color-mix(in srgb, var(--ifm-font-color-base) 5%, transparent);
   /* Text under the mouse: between the link color and the text color. */
   --pick-hover: color-mix(in srgb, var(--ifm-link-color) 65%, var(--ifm-font-color-base));
+  --pick-shadow: rgb(17 24 39 / 0.06);
   box-sizing: border-box;
   width: 100%;
   max-width: 72rem;
@@ -20,6 +21,7 @@
 
 :global([data-theme="dark"]) .page {
   --pick-quiet: var(--ifm-color-gray-600);
+  --pick-shadow: rgb(0 0 0 / 0.3);
 }
 
 .header {
@@ -334,13 +336,16 @@
     visibility 0s 250ms;
 }
 
+/* A faint shadow along the dock's top edge, over the chapters that scroll
+   under it. It spans the window, not only the page's column: a border image
+   can paint past its box without making the page scroll sideways. */
 .dock::before {
   position: absolute;
   right: 0;
   bottom: 100%;
   left: 0;
-  height: 2rem;
-  background: linear-gradient(to top, var(--cpab-page-background), transparent);
+  height: 0.5rem;
+  border-image: linear-gradient(to top, var(--pick-shadow), transparent) fill 0 / 0 / 0 100vmax;
   content: "";
   pointer-events: none;
 }
@@ -422,9 +427,12 @@
   pointer-events: none;
 }
 
+/* The light around its edge is a square larger than the edge it shows: clipped,
+   it does not make a phone's page scroll sideways as it passes the corner. */
 .start {
   position: relative;
   min-width: 7rem;
+  overflow: clip;
   margin-left: 0.25rem;
   background: var(--cpab-link-accent);
   color: var(--cpab-on-green);
@@ -440,6 +448,11 @@
 @media (max-width: 996px) {
   .page {
     padding: 2rem 1rem 0;
+  }
+
+  /* The name of what is ticked needs the room, and has the count after it. */
+  .startCount {
+    display: none;
   }
 
   .part {
@@ -483,7 +496,7 @@
      before it. */
   .dock {
     flex-wrap: wrap;
-    padding: 0.25rem 0 calc(0.75rem + env(safe-area-inset-bottom, 0px));
+    padding: 0.5rem 0 calc(0.75rem + env(safe-area-inset-bottom, 0px));
   }
 
   .dockText {

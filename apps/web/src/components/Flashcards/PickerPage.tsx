@@ -53,6 +53,7 @@ export default function PickerPage({
   const chapters = picks.flatMap((pick) => pick.chapters);
   const picked = new Set(chapters.map((chapter) => chapter.uid));
   const deck = writePicks(catalog, picked);
+  const cards = plural(countCards(chapters), "card");
 
   // A shuffled order needs a seed, picked once the page is in the browser.
   const [seed, setSeed] = useState<number | null>(null);
@@ -95,7 +96,7 @@ export default function PickerPage({
         />
         <Dock
           name={chapters.length > 0 ? picksName(catalog, picks) : null}
-          detail={plural(countCards(chapters), "card")}
+          detail={cards}
           mark={<Hand cards={chapters.length} />}
           onClear={() => history.replace(pickerUrl(section.id, ""))}
         >
@@ -105,7 +106,10 @@ export default function PickerPage({
             <Switch on={shuffle} onChange={setShuffle} />
           </label>
           <StartButton to={chapters.length > 0 ? start(deck) : null} icon={Layers}>
-            Study
+            <span>
+              Study
+              {chapters.length > 0 ? <span className={styles.startCount}> {cards}</span> : null}
+            </span>
           </StartButton>
         </Dock>
       </main>
