@@ -9,7 +9,7 @@ The video series that teaches the textbook, section by section: FAR first, then 
 | `far/plan.md` (and the others) | The plan of each section's series: what every video covers, and what stays in the text |
 | `WRITING.md` | The brief for writing a script, and for checking one |
 | `PROGRESS.md` | Which videos still need the voice, what it takes, and how to do it |
-| `tools/` | `check.py` builds a draft and lists what to fix in it, `listen.py` transcribes the narration and lists where it differs from the script, `sim.mjs` opens a simulation to take its picture, and `voices.py` makes a small copy of the recordings |
+| `tools/` | `check.py` builds a draft and lists what to fix in it, `listen.py` transcribes the narration and lists where it differs from the script, `sim.mjs` opens a simulation to take its picture, and `voices.py` saves the recordings to `cpabear/narration` and brings them back |
 | `PRONUNCIATION.md` | How names and acronyms are said (AUD, REG, SOC 2), for any voice. Read it before voicing anything |
 | `narrate.py` | Voices a script, times it, and writes the captions |
 | `build.mjs` | Lays the screens out to the narration's times, checks them, and writes a [HyperFrames](https://hyperframes.heygen.com/) composition |
@@ -48,6 +48,36 @@ This voices each scene, then builds the video. A video takes about half a minute
 ```bash
 node videos/build.mjs videos/far/2-7-the-indirect-method --sheet
 ```
+
+### Keep the recordings
+
+Every recording is paid for, and a cloud session's machine does not last, so save them in [cpabear/narration](https://github.com/cpabear/narration), a private repository beside this one. They stay out of this repository because each build of the site downloads all of its history.
+
+**Before you voice or build with sound on a new machine,** clone the sections you need and bring them back. In a cloud session, add the repository to the session first. Unpacked, a section can take over 10 GB, so take only what you need:
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/cpabear/narration ../narration
+```
+
+```bash
+git -C ../narration sparse-checkout set isc
+```
+
+```bash
+.venv/bin/python videos/tools/voices.py restore ../narration isc
+```
+
+**After you voice, and before the session ends,** save what is new, then commit and push it there:
+
+```bash
+.venv/bin/python videos/tools/voices.py save ../narration isc
+```
+
+```bash
+git -C ../narration add --all && git -C ../narration commit -m "ISC 1.1 to 1.5" && git -C ../narration push
+```
+
+Both commands take a section or one video (`isc/11-8-draft-description-marked-up`).
 
 `--sheet` saves contact sheets, pictures of every screen once it is full, in `videos/build/<video>/`. Look at them after every change. With `--early` they also show each screen two seconds after it starts. Then render it:
 

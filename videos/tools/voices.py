@@ -1,42 +1,73 @@
 #!/usr/bin/env python3
-"""voices.py pack <folder>, or voices.py unpack <tar> ...: a small copy of the recordings, to keep or to move to another machine.
+"""The recordings, kept in a private repository of their own so that nobody pays for them twice.
 
-narrate.py keeps every scene it has voiced in ~/.cache/cpabear-videos/voiced, about 7 MB each, and pays again for any that is
-missing. `pack` writes them as Opus, about a thirtieth of the size, with their times, into tar files of up to 150 MB, and skips
-what the folder's tars already hold. `unpack` puts them back, so narrate.py finds them."""
-import io, json, os, subprocess, sys, tarfile
+voices.py save <repository> [far] [isc/11-8-...] ...      after voicing: adds the recordings that are missing there
+voices.py restore <repository> far [isc/11-8-...] ...     on a new machine: puts them where narrate.py looks for them
+voices.py unpack <tar> ...                                the same, from the tar files made before the repository
+
+narrate.py keeps every passage it has voiced in ~/.cache/cpabear-videos/voiced, about 7 MB each, and pays again for any that is
+missing. The repository holds each one as Opus, about a thirtieth of the size, with its words and their times beside it, in a
+folder for each video. Name a section or a video to handle that alone; `save` with no name takes the whole series."""
+import json, os, subprocess, sys, tarfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
-KEPT = Path(os.environ.get("VOICE_CACHE", Path.home() / ".cache/cpabear-videos/voiced")); RATE = 48_000; PART = 150_000_000
+VIDEOS = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(VIDEOS))
+import narrate
+KEPT = narrate.KEPT; RATE = 48_000; SECTIONS = ("far", "aud", "reg", "bar", "isc", "tcp")
 def ffmpeg(*options, data): return subprocess.run(["ffmpeg", "-v", "error", *options], input=data, capture_output=True, check=True).stdout
 def small(file):
+    """A recording as Opus, and its times."""
     with np.load(file) as z: audio, times = z["audio"], {"samples": len(z["audio"]), "starts": z["starts"].tolist(), "ends": z["ends"].tolist()}
-    return file.stem, ffmpeg("-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", "-", "-c:a", "libopus", "-b:a", "64k", "-f", "ogg", "-", data=audio.tobytes()), json.dumps(times).encode()
-def put(tar, name, data): info = tarfile.TarInfo(name); info.size = len(data); tar.addfile(info, io.BytesIO(data))
-def pack(folder):
-    folder.mkdir(parents=True, exist_ok=True); parts = sorted(folder.glob("voices-*.tar")); have = set()
-    for p in parts:
-        with tarfile.open(p) as t: have |= {n[:-5] for n in t.getnames() if n.endswith(".json")}
-    todo = [f for f in sorted(KEPT.glob("*.npz")) if f.stem not in have and "." not in f.stem]; tar, n = None, len(parts); done = 0
-    with ThreadPoolExecutor(3) as pool:
-        for i in range(0, len(todo), 30):
-            for name, sound, times in pool.map(small, todo[i:i + 30]):
-                if tar is None or tar.offset > PART:
-                    if tar: tar.close()
-                    n += 1; tar = tarfile.open(folder / f"voices-{n:02}.tar", "w")
-                put(tar, name + ".ogg", sound); put(tar, name + ".json", times); done += 1
-    if tar: tar.close()
-    print(f"{done} recordings packed, {len(have)} already there")
+    return ffmpeg("-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", "-", "-c:a", "libopus", "-b:a", "64k", "-f", "ogg", "-", data=audio.tobytes()), times
+def put_back(name, sound, times):
+    """Writes a recording where narrate.py looks for it, unless it is there already."""
+    to = KEPT / f"{name}.npz"
+    if to.exists(): return 0
+    audio = np.frombuffer(ffmpeg("-i", "-", "-ar", str(RATE), "-ac", "1", "-f", "f32le", "-", data=sound), np.float32)
+    audio = np.pad(audio, (0, max(0, times["samples"] - len(audio))))[: times["samples"]]
+    KEPT.mkdir(parents=True, exist_ok=True); half = KEPT / f"{name}.part.npz"
+    np.savez(half, audio=audio, starts=times["starts"], ends=times["ends"]); half.replace(to)
+    return 1
+def videos(names):
+    """The folders of the videos named, in the series' order: far, or far/10-1-five-steps-of-revenue."""
+    for name in names:
+        folder = VIDEOS / name.strip("/")
+        if (folder / "script.md").exists(): yield folder
+        elif name.strip("/") in SECTIONS: yield from sorted(d for d in folder.iterdir() if (d / "script.md").exists())
+        else: sys.exit(f"{name}: no such section or video")
+def spoken(folder):
+    """What the voice says in a video: the name of each passage's recording, and its words."""
+    voice = narrate.Voice(True)
+    for scene in narrate.read_script(folder / "script.md"):
+        for kind, run in narrate.passages(scene["parts"]):
+            if kind != "speech": continue
+            words = " ".join(narrate.say(value) for group in run for part, value in group if part == "text")
+            yield voice.file(words), words
+def save(repository, names):
+    todo = []
+    for folder in videos(names or SECTIONS):
+        to = repository / folder.relative_to(VIDEOS)
+        for file, words in spoken(folder):
+            if file.exists() and not (to / f"{file.stem}.json").exists(): todo.append((file, words, to))
+    def one(job):
+        file, words, to = job; sound, times = small(file); to.mkdir(parents=True, exist_ok=True)
+        (to / f"{file.stem}.ogg").write_bytes(sound); (to / f"{file.stem}.json").write_text(json.dumps({"words": words, **times}) + "\n")
+    with ThreadPoolExecutor(3) as pool: list(pool.map(one, todo))
+    print(f"{len(todo)} recordings added, for {len({to for *_, to in todo})} videos. Commit and push them.")
+def restore(repository, names):
+    files = sorted(f for name in names for f in (repository / name.strip("/")).rglob("*.json"))
+    if not files: sys.exit(f"nothing for {', '.join(names)} in {repository}: is that folder in the clone?")
+    with ThreadPoolExecutor(3) as pool: done = sum(pool.map(lambda f: put_back(f.stem, f.with_suffix(".ogg").read_bytes(), json.loads(f.read_text())), files))
+    print(f"{done} recordings put back, {len(files) - done} already there")
 def unpack(path):
-    KEPT.mkdir(parents=True, exist_ok=True); done = 0
     with tarfile.open(path) as t:
-        for name in (n[:-5] for n in t.getnames() if n.endswith(".json")):
-            to = KEPT / f"{Path(name).name}.npz"
-            if to.exists(): continue
-            times = json.load(t.extractfile(name + ".json")); audio = np.frombuffer(ffmpeg("-i", "-", "-ar", str(RATE), "-ac", "1", "-f", "f32le", "-", data=t.extractfile(name + ".ogg").read()), np.float32)
-            audio = np.pad(audio, (0, max(0, times["samples"] - len(audio))))[: times["samples"]]
-            np.savez(to, audio=audio, starts=times["starts"], ends=times["ends"]); done += 1
+        names = [n[:-5] for n in t.getnames() if n.endswith(".json")]
+        done = sum(put_back(Path(n).name, t.extractfile(n + ".ogg").read(), json.load(t.extractfile(n + ".json"))) for n in names)
     print(f"{path}: {done} recordings put back")
-if len(sys.argv) < 3 or sys.argv[1] not in ("pack", "unpack"): sys.exit(__doc__)
-pack(Path(sys.argv[2])) if sys.argv[1] == "pack" else [unpack(a) for a in sys.argv[2:]]
+if __name__ == "__main__":
+    task, rest = (sys.argv[1], sys.argv[2:]) if len(sys.argv) > 1 else ("", [])
+    if task == "save" and rest: save(Path(rest[0]).resolve(), rest[1:])
+    elif task == "restore" and len(rest) > 1: restore(Path(rest[0]).resolve(), rest[1:])
+    elif task == "unpack" and rest: [unpack(a) for a in rest]
+    else: sys.exit(__doc__)

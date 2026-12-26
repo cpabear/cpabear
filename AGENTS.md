@@ -112,7 +112,7 @@ cpabear/
 │   └── web/                  # The site and its Worker (@cpabear/web), below
 ├── packages/
 │   └── core/                 # TypeScript that the site, the Worker, and the apps share (@cpabear/core), below
-├── videos/                   # The video series: each video's script and captions, and the scripts that voice, build, check, and render them with HyperFrames (see its README, its WRITING.md for the brief, its PRONUNCIATION.md for how any text-to-speech voice must say names and acronyms, and its PROGRESS.md for what is left)
+├── videos/                   # The video series: each video's script and captions, and the scripts that voice, build, check, and render them with HyperFrames (see its README, its WRITING.md for the brief, its PRONUNCIATION.md for how any text-to-speech voice must say names and acronyms, and its PROGRESS.md for what is left). The voice recordings are in a private repository, cpabear/narration
 │   ├── far/                  # A folder for each video, by its number in the series (10-1-five-steps-of-revenue), and list.json, the series in order
 │   ├── aud/                  # The AUD series, laid out the same way
 │   ├── reg/                  # The REG series, laid out the same way
