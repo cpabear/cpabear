@@ -44,7 +44,7 @@
       again(glow, t + d + 0.1, Number(board.dataset.endAt), run + Math.sign(run) * 290, 2.8);
     },
     pass: (el, t) => again(el, t, Number(el.closest(".board").dataset.endAt), Number(el.dataset.run), 3.4), // the wave along a road
-    ink: (el, t) => tl.to(el, { color: INK, duration: 0.3 }, t),
+    ink: (el, t) => tl.to(el, { [el instanceof SVGElement ? "fill" : "color"]: INK, duration: 0.3 }, t), // in an svg, on a tspan around the words
     set: (el, t) => { gsap.set(el, { opacity: 0 }); tl.set(el, { opacity: 1 }, t); },
   };
   // One eases up from faint as the other eases down to it, so a part inside a

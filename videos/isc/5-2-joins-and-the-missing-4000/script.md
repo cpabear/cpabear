@@ -35,7 +35,7 @@ svg h=600
 <rect data-at="key" data-fx="sweep" data-hide="1" x="257" y="125.4" width="212.4" height="14.8" fill="var(--marker)" />
 <rect data-at="key" data-fx="sweep" data-hide="1" x="1015" y="125.4" width="212.4" height="14.8" fill="var(--marker)" />
 <g style="font-family:'Source Serif 4',serif">
-<g data-at="inv" data-fx="fade"><text x="40" y="68" font-weight="500">Invoices, open</text><text x="40" y="138" class="ax">InvoiceID</text><text x="262" y="138" class="ax">CustomerID</text><text x="660" y="138" text-anchor="end" class="ax">Amount</text><path class="gr" d="M40 160H660" />
+<g data-at="inv" data-fx="fade"><text x="40" y="68" font-weight="500">Invoices, open</text><text x="40" y="138" class="ax">InvoiceID</text><text x="262" y="138" class="ax"><tspan data-at="key" data-fx="ink" data-hide="1">CustomerID</tspan></text><text x="660" y="138" text-anchor="end" class="ax">Amount</text><path class="gr" d="M40 160H660" />
 <text x="40" y="214">5003</text><text x="262" y="214">101</text><text x="660" y="214" text-anchor="end">$18,000</text>
 <text x="40" y="282">5002</text><text x="262" y="282">102</text><text x="660" y="282" text-anchor="end">45,000</text>
 <text x="40" y="350">5005</text><text x="262" y="350">102</text><text x="660" y="350" text-anchor="end">30,000</text>
@@ -43,7 +43,7 @@ svg h=600
 <text x="40" y="486">5006</text><text x="262" y="486">104</text><text x="660" y="486" text-anchor="end">7,000</text>
 <text x="40" y="554">5007</text><text x="262" y="554">199</text><text x="660" y="554" text-anchor="end">4,000</text>
 </g>
-<g data-at="cus" data-fx="fade"><text x="1020" y="68" font-weight="500">Customers</text><text x="1020" y="138" class="ax">CustomerID</text><text x="1280" y="138" class="ax">CustomerName</text><path class="gr" d="M1020 160H1640" />
+<g data-at="cus" data-fx="fade"><text x="1020" y="68" font-weight="500">Customers</text><text x="1020" y="138" class="ax"><tspan data-at="key" data-fx="ink" data-hide="1">CustomerID</tspan></text><text x="1280" y="138" class="ax">CustomerName</text><path class="gr" d="M1020 160H1640" />
 <text x="1020" y="214">101</text><text x="1280" y="214">Polar Inc.</text>
 <text x="1020" y="282">102</text><text x="1280" y="282">Grizzly Inc.</text>
 <text x="1020" y="350">103</text><text x="1280" y="350">Panda Industries</text>

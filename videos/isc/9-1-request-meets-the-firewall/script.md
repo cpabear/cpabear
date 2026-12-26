@@ -47,7 +47,7 @@ First, what does a firewall look at? When you ask a web site for something, your
 ```screen
 # Each request goes down the list until a rule fits
 svg h=520
-<rect data-at="dd" data-fx="sweep" x="-6" y="469" width="820" height="15" fill="var(--marker)" />
+<rect data-at="dd" data-fx="sweep" x="54" y="469" width="760" height="15" fill="var(--marker)" />
 <text x="60" y="120" class="ax" style="font-size:36px">Action</text>
 <text x="250" y="120" class="ax" style="font-size:36px">From</text>
 <text x="480" y="120" class="ax" style="font-size:36px">To</text>

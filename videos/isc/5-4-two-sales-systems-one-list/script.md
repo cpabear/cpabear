@@ -73,7 +73,7 @@ svg h=430
 <g data-at="x1" data-fx="fade"><icon name="database" x="200" y="84" size="60" /><text x="200" y="264" text-anchor="middle" font-weight="500">Extract</text><text x="200" y="316" class="ax" text-anchor="middle">Copy it out of both</text></g>
 <g data-at="x2" data-fx="fade"><icon name="wrench" x="620" y="84" size="60" /><text x="620" y="264" text-anchor="middle" font-weight="500">Transform</text><text x="620" y="316" class="ax" text-anchor="middle">Same dates and numbers</text></g>
 <g data-at="x3" data-fx="fade"><icon name="warehouse" x="1040" y="84" size="60" /><text x="1040" y="264" text-anchor="middle" font-weight="500">Load</text><text x="1040" y="316" class="ax" text-anchor="middle">Put it in one place</text></g>
-<g data-at="x4" data-fx="fade"><icon name="scale" x="1460" y="84" size="60" /><text x="1460" y="264" text-anchor="middle" font-weight="500">Check</text><text x="1460" y="316" class="ax" text-anchor="middle">Does it still add up?</text></g>
+<g data-at="x4" data-fx="fade"><icon name="scale" x="1460" y="84" size="60" /><text x="1460" y="264" text-anchor="middle" font-weight="500">Check</text><text x="1460" y="316" class="ax" text-anchor="middle"><tspan data-at="x4+1.2" data-fx="ink" data-hide="1">Does it still add up?</tspan></text></g>
 --- @ways
 # There are other ways, and by hand is the riskiest
 table  | <What happens to the data
