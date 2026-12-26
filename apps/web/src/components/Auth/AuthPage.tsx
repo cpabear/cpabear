@@ -60,6 +60,9 @@ const URL_ERRORS: Record<string, string> = {
   state_not_found: "That sign-in expired or was already used. Try again.",
   please_restart_the_process: "That sign-in expired or was already used. Try again.",
   access_denied: "Sign-in was cancelled. Try again when you are ready.",
+  user_cancelled_authorize: "Sign-in was cancelled. Try again when you are ready.",
+  email_not_found:
+    "That account did not share an email address, and yours needs one. Try another way to sign in.",
   account_not_linked:
     "An account already uses this email, and its address is not verified yet. Sign in with your email and password, or reset your password.",
   INVALID_TOKEN: "This link has expired or was already used. Ask for a new one.",
@@ -178,7 +181,7 @@ function SignInForm({ mode }: { mode: Exclude<AuthMode, "reset-password"> }): Re
       if (result?.user) setEmail(result.user.email);
       setStatus(result);
     });
-    // Coming back from Google or GitHub restores the page from the back
+    // Coming back from a provider restores the page from the back
     // forward cache with its buttons still waiting.
     const onPageShow = (event: PageTransitionEvent) => {
       if (event.persisted) setBusy(null);
@@ -264,7 +267,7 @@ function SignInForm({ mode }: { mode: Exclude<AuthMode, "reset-password"> }): Re
         setError(
           result.error.code === "USER_ALREADY_EXISTS" ||
             result.error.code === "USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL"
-            ? "An account already uses this email. Sign in instead, with Google or GitHub if you signed up that way, or reset your password."
+            ? "An account already uses this email. Sign in instead, the way you signed up, or reset your password."
             : result.error.message,
         );
         return;
@@ -325,27 +328,25 @@ function SignInForm({ mode }: { mode: Exclude<AuthMode, "reset-password"> }): Re
     <div className={styles.stack}>
       {showProviders ? (
         <div className={styles.providers}>
-          {status.providers.map((provider) => (
-            <button
-              key={provider}
-              type="button"
-              className={styles.outlineButton}
-              disabled={busy !== null}
-              onClick={() => void startSocial(provider)}
-            >
-              {busy === provider ? (
-                <>
-                  <Spinner />
-                  Redirecting...
-                </>
-              ) : (
-                <>
-                  <ProviderLogo provider={provider} />
-                  {verb} with {PROVIDER_NAMES[provider]}
-                </>
-              )}
-            </button>
-          ))}
+          {/* The parts have room for a name alone, so the label says the rest.
+              While one waits, a spinner takes its logo's place. */}
+          {status.providers.map((provider) => {
+            const name = PROVIDER_NAMES[provider];
+            const action = `${verb} with ${name}`;
+            return (
+              <button
+                key={provider}
+                type="button"
+                className={styles.provider}
+                disabled={busy !== null}
+                aria-label={busy === provider ? `Redirecting to ${name}...` : action}
+                onClick={() => void startSocial(provider)}
+              >
+                {busy === provider ? <Spinner /> : <ProviderLogo provider={provider} />}
+                <span>{status.providers.length === 1 ? action : name}</span>
+              </button>
+            );
+          })}
         </div>
       ) : null}
 

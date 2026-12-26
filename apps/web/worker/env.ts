@@ -12,7 +12,7 @@ export interface Env {
    *  such as "cpabear.com" or "*.*.workers.dev". */
   AUTH_HOSTS: string;
   /** The production site, such as "https://cpabear.com", which finishes
-   *  Google and GitHub sign-ins started on previews (worker/auth.ts). */
+   *  sign-ins with the providers started on previews (worker/auth.ts). */
   OAUTH_PROXY_URL?: string;
 
   /** "on" keeps data about how people use the site (worker/siteData.ts).
@@ -31,12 +31,19 @@ export interface Env {
   GOOGLE_CLIENT_SECRET?: string;
   GITHUB_CLIENT_ID?: string;
   GITHUB_CLIENT_SECRET?: string;
+  /** Sign in with Apple, which is on once all four are set (worker/apple.ts).
+   *  The client ID is the Services ID, and the private key is the whole text
+   *  of the .p8 file. */
+  APPLE_CLIENT_ID?: string;
+  APPLE_TEAM_ID?: string;
+  APPLE_KEY_ID?: string;
+  APPLE_PRIVATE_KEY?: string;
   /** Comma-separated emails of the book's admins, who have no daily limit.
    *  A secret rather than a var, so the addresses stay out of the repo. */
   ADMIN_EMAILS?: string;
   /** A random string of at least 32 characters, the same in production and
    *  in previews, that encrypts sign-ins passed between them. Unset, previews
-   *  sign in with Google and GitHub directly. */
+   *  sign in with the providers directly. */
   OAUTH_PROXY_SECRET?: string;
 
   /** Cloudflare Email Service, for verification and password reset emails

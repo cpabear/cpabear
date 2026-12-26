@@ -1,12 +1,15 @@
 import React from "react";
 import type { Provider } from "@cpabear/core/ask-ai/protocol";
 
-// The Google and GitHub marks for the sign-in buttons. Google's keeps its
-// colors, as Google's branding asks; GitHub's takes the text color.
+// The providers' marks for the sign-in buttons. Google's keeps its colors, as
+// Google's branding asks; GitHub's and Apple's take the text color. Apple's is
+// the artwork from its design resources (Sign in with Apple Logo), which its
+// guidelines ask buttons like these to use.
 
 export const PROVIDER_NAMES: Record<Provider, string> = {
   google: "Google",
   github: "GitHub",
+  apple: "Apple",
 };
 
 export function ProviderLogo({ provider }: { provider: Provider }): React.JSX.Element {
@@ -17,6 +20,16 @@ export function ProviderLogo({ provider }: { provider: Provider }): React.JSX.El
         <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
         <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
         <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
+      </svg>
+    );
+  }
+  if (provider === "apple") {
+    return (
+      <svg viewBox="18 15.5 20 20" aria-hidden="true">
+        <path
+          fill="currentColor"
+          d="M28.223,20.385 C29.055,20.385 30.098,19.805 30.719,19.032 C31.281,18.331 31.691,17.353 31.691,16.374 C31.691,16.242 31.68,16.109 31.656,16 C30.73,16.036 29.617,16.64 28.949,17.449 C28.422,18.065 27.941,19.032 27.941,20.022 C27.941,20.167 27.965,20.312 27.977,20.36 C28.035,20.373 28.129,20.385 28.223,20.385 Z M25.293,35 C26.43,35 26.934,34.215 28.352,34.215 C29.793,34.215 30.109,34.976 31.375,34.976 C32.617,34.976 33.449,33.792 34.234,32.633 C35.113,31.304 35.477,29.999 35.5,29.939 C35.418,29.915 33.039,28.912 33.039,26.098 C33.039,23.658 34.914,22.559 35.02,22.474 C33.777,20.638 31.891,20.59 31.375,20.59 C29.98,20.59 28.844,21.46 28.129,21.46 C27.355,21.46 26.336,20.638 25.129,20.638 C22.832,20.638 20.5,22.595 20.5,26.291 C20.5,28.586 21.367,31.014 22.434,32.584 C23.348,33.913 24.145,35 25.293,35 Z"
+        />
       </svg>
     );
   }
