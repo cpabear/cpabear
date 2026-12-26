@@ -199,7 +199,7 @@ And the last one is about the friend. She said that the asset sale cost her noth
 strip done 4 @same Every dollar is somewhere
 # Follow each price until it is all gone
 svg h=470
-<column x="0" y="52" width="230" height="64" class="gray" data-at="i1" /><text class="ax sm" data-at="i1" x="262" y="98">$773,500 owners' tax</text>
+<path d="M0 400H1680" stroke="var(--text)" stroke-width="3" /><column x="0" y="52" width="230" height="64" class="gray" data-at="i1" /><text class="ax sm" data-at="i1" x="262" y="98">$773,500 owners' tax</text>
 <column x="0" y="122" width="230" height="278" class="green" data-at="i2" /><text class="sm" data-at="i2" x="262" y="274">$3,226,500 kept</text>
 <text x="0" y="456" font-weight="500" data-at="i1">Offer 1</text><text x="262" y="456" font-weight="500" data-at="s1!">$4,000,000</text>
 <column x="860" y="0" width="230" height="46" class="dark" data-at="j1" /><text class="sm" data-at="j1" x="1122" y="36">$588,000 Thistledown's tax</text>

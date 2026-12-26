@@ -133,7 +133,7 @@ table.tight th, table.tight td { padding-top: 0.3em; padding-bottom: 0.3em; }
 th { line-height: 1.2; vertical-align: bottom; }
 th:first-child, td:first-child { padding-left: 0; text-align: left; } th:last-child, td:last-child { padding-right: 0; }
 th.l, td.l { text-align: left; }
-td:not(:first-child), .te > span:last-child, svg.line .ax { font-variant-numeric: tabular-nums; } td:is(.l, .w) { font-variant-numeric: normal; } /* equal-width figures would widen the hyphen in "long-term" */
+td:not(:first-child), .te > span:last-child, svg.line .ax { font-variant-numeric: tabular-nums; } td:is(.l, .w), svg.line .ax.w { font-variant-numeric: normal; } /* equal-width figures would widen the hyphen in "long-term" */
 svg.line .unlit .ax { font-variant-numeric: normal; } /* as wide as the words that take their place */
 .te > span:last-child { white-space: nowrap; }
 thead th { border-bottom: 2px solid var(--text); }

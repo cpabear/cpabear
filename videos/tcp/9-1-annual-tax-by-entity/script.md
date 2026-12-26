@@ -71,6 +71,7 @@ Now make it a pass-through. For this tax, it doesn't matter if it's an LLC or an
 ```screen
 # With no dividend, the second tax waits
 svg h=560
+<path d="M0 426H1680" stroke="var(--text)" stroke-width="3" />
 <column x="0" y="20" width="170" height="84" class="dark" data-at="a1" /><text class="sm" data-at="a1+0.3" x="202" y="74">$31,500 Bear's tax</text>
 <column x="0" y="110" width="170" height="59" class="green" data-at="a2" /><text class="sm" data-at="a2+0.3" x="202" y="152">$22,278 Tara's tax</text>
 <column x="0" y="175" width="170" height="251" class="gray" data-at="a3" /><text class="ax sm" data-at="a3+0.3" x="202" y="313">$96,222 left</text>

@@ -734,7 +734,7 @@ const BLOCKS = {
     const withMarkers = withArrows.replace(/<rect (?=[^>]*data-at)(?=[^>]*var\(--marker\))(?![^>]*data-hide)/g, '<rect data-hide="1" ');
     const withCues = withMarkers.replace(/data-at="(\w+)(!?)([+-][\d.]+)?"/g, (_, cue, hide, off) => `data-t="${seconds(cue, off).toFixed(3)}"${hide ? ' data-hide="1"' : ""}`);
     for (const [, cue] of withCues.matchAll(/data-at="([^"]*)"/g)) fail(`${scene.id}: a drawing cannot use the cue "${cue}"`);
-    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${withCues}</svg>`;
+    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${withCues.replace(/(<text[^>]*class=")(?=ax[^>]*>[^<]*[a-z]-[a-z])/gi, "$1w ")}</svg>`;
   },
   /** The countdown, for a problem in the video's own words: the facts beside it, and [stop] and [pause 8] in the narration. */
   countdown: (args) => countdown(args),
