@@ -371,9 +371,16 @@ function AskButton() {
 }
 
 /** The space beside the card, a link to the card on that side. The buttons
- *  in the dock do the same, so it is left out of the tab order. */
+ *  in the dock do the same, so it is left out of the tab order. With no card
+ *  on that side it is not a link, and under the mouse it says why. */
 function Side({ to, side }: { to: string | null; side: "left" | "right" }) {
-  if (!to) return <span className={styles.side} />;
+  if (!to) {
+    return (
+      <span className={styles.side} data-side={side} data-end="" aria-hidden>
+        <span className={styles.endLabel}>{side === "left" ? "First card" : "Last card"}</span>
+      </span>
+    );
+  }
   const Icon = side === "left" ? ChevronLeft : ChevronRight;
   return (
     <Link

@@ -262,6 +262,37 @@
   transform: translateX(0.3rem);
 }
 
+/* Before the first card and after the last there is nowhere to go, so in place
+   of the chevron and the wash, a quiet label under the mouse says so. It lines
+   up with the dock's edge, and wraps to two lines where the space is narrow. */
+.side[data-end] {
+  cursor: default;
+}
+
+.side[data-end]::before {
+  content: none;
+}
+
+.side[data-end][data-side="left"] {
+  padding: 0 0 0 1.5rem;
+}
+
+.side[data-end][data-side="right"] {
+  padding: 0 1.5rem 0 0;
+  text-align: right;
+}
+
+.endLabel {
+  color: var(--fc-quiet);
+  line-height: 1.4;
+  opacity: 0;
+  transition: opacity 250ms;
+}
+
+.side[data-end]:hover .endLabel {
+  opacity: 1;
+}
+
 .waiting {
   align-self: center;
   margin: 0;
