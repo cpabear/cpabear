@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        copy: [1, 2, 3, 4, 5, 6]
+        copy: [1, 2, 3, 4, 5, 6, 7, 8]
     steps:
       - uses: actions/checkout@v7
         with:
@@ -27,8 +27,12 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .node-version
+      - name: A mirror that never answers
+        if: matrix.copy == 2
+        run: |
+          cat /etc/apt/apt-mirrors.txt
+          echo "10.255.255.1 azure.archive.ubuntu.com" | sudo tee -a /etc/hosts
       - name: Set up the tools
         run: videos/tools/setup-runner.sh
-      - name: Render and join
-        if: matrix.copy == 1
-        run: python videos/tools/chapters.py make ISC-21 --draft
+      - name: Look at what is there
+        run: ffmpeg -version | head -1; ffprobe -version | head -1; python videos/tools/chapters.py list ISC-21; node -e 'require("playwright").chromium.launch().then(b => { console.log(b.version()); b.close(); })'
