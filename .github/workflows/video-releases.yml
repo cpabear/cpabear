@@ -1,0 +1,182 @@
+name: Video releases (1080p)
+
+# Publishes the videos in videos/ at 1920 by 1080 as GitHub releases, one for
+# each exam section (videos-far, videos-isc, ...), holding one video for each
+# chapter of the book, its captions, and the times each part starts. See
+# videos/tools/chapters.py, which does the work, and videos/README.md.
+#
+# plan:  lists the chapters to make: every word in them has been voiced, and
+#        something they are made from has changed since they were last made.
+# make:  a job for each: it renders the chapter's videos, joins them, and
+#        uploads the result in place of the one in the release.
+# notes: writes each release's notes.
+#
+# A new release is a draft, which only people who can push to this repository
+# see. Publish it once from its page, and later changes go straight to it.
+#
+# The recordings are in a private repository, cpabear/narration. NARRATION_KEY
+# is a deploy key that can read it and nothing else. Without it, a run stops
+# after saying so.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "videos/**"
+      - "!videos/*.md"
+      - "!videos/*/*.md"
+      - "!videos/tools/**"
+      - "videos/tools/chapters.py"
+      - ".github/workflows/video-releases.yml"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Only these: sections (isc), chapters (ISC-20), or videos (isc/11.2), separated by spaces. Empty for all"
+        type: string
+        default: ""
+      force:
+        description: "Make them even if nothing has changed"
+        type: boolean
+        default: false
+
+# One run at a time, and none cut short: a second push waits, then plans
+# against what the first one uploaded.
+concurrency:
+  group: video-releases
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      KEY: ${{ secrets.NARRATION_KEY }}
+    outputs:
+      chapters: ${{ steps.plan.outputs.chapters || '[]' }}
+    steps:
+      - name: Look for the key
+        if: env.KEY == ''
+        run: echo "There is no NARRATION_KEY secret, so nothing was made. videos/README.md says how to add it." | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/checkout@v7
+        if: env.KEY != ''
+        with:
+          sparse-checkout: |
+            videos
+            apps/web/docs
+            apps/web/practice
+      # The names of the recordings are enough to plan with.
+      - uses: actions/checkout@v7
+        if: env.KEY != ''
+        with:
+          repository: cpabear/narration
+          ssh-key: ${{ secrets.NARRATION_KEY }}
+          path: narration
+          filter: blob:none
+          sparse-checkout: README.md
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        if: env.KEY != ''
+        with:
+          python-version: "3.13"
+      - name: Plan
+        id: plan
+        if: env.KEY != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NARRATION: ${{ github.workspace }}/narration
+          ONLY: ${{ inputs.only }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          pip install --quiet $(grep -E '^(num2words|numpy|soundfile)' videos/requirements.txt)
+          args=()
+          if [ -n "$ONLY" ]; then args+=("$ONLY"); fi
+          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          python videos/tools/chapters.py plan "${args[@]}"
+
+  make:
+    needs: plan
+    if: needs.plan.outputs.chapters != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 15 # of the 20 jobs the account may run at once, so pull requests' checks do not wait
+      matrix:
+        chapter: ${{ fromJSON(needs.plan.outputs.chapters) }}
+    name: ${{ matrix.chapter.key }}
+    env:
+      CHAPTER: ${{ matrix.chapter.key }}
+      FOLDERS: ${{ matrix.chapter.folders }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            videos
+            apps/web/docs
+            apps/web/practice
+            apps/web/static/img
+      - uses: actions/checkout@v7
+        with:
+          repository: cpabear/narration
+          ssh-key: ${{ secrets.NARRATION_KEY }}
+          path: narration
+          filter: blob:none
+          sparse-checkout: README.md
+          sparse-checkout-cone-mode: false
+          persist-credentials: true
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+      # The site's own packages are not needed, so this takes seconds where npm ci takes a minute.
+      - name: Set up the tools
+        run: videos/tools/setup-runner.sh
+      - name: Bring back the recordings
+        run: |
+          git -C narration sparse-checkout set --cone $FOLDERS
+          python videos/tools/voices.py restore narration $FOLDERS
+      - name: Render and join
+        env:
+          MADE_FROM: ${{ matrix.chapter.from }}
+        run: python videos/tools/chapters.py make "$CHAPTER"
+      - name: Upload to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python videos/tools/chapters.py upload "$CHAPTER"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: made-${{ matrix.chapter.key }}
+          path: videos/build/chapters/*.json
+          retention-days: 1
+
+  notes:
+    needs: [plan, make]
+    # After failed jobs too: the notes say what each release holds, whatever this run managed to add.
+    if: ${{ !cancelled() && needs.plan.outputs.chapters != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: videos
+      - uses: actions/download-artifact@v8
+        continue-on-error: true # when every chapter failed, there are none
+        with:
+          pattern: made-*
+          path: videos/build/chapters
+          merge-multiple: true
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Write the notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pip install --quiet $(grep -E '^(num2words|numpy|soundfile)' videos/requirements.txt)
+          python videos/tools/chapters.py notes
