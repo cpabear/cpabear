@@ -79,7 +79,7 @@ jobs:
         id: plan
         env:
           NARRATION: ${{ github.workspace }}/narration
-          ONLY: isc/3.1 far/2.7 # TRIAL
+          ONLY: ${{ inputs.only }} # TRIAL
           FORCE: ${{ inputs.force }}
         run: |
           pip install --quiet $(grep -E '^(num2words|numpy|soundfile)' videos/requirements.txt)
@@ -95,7 +95,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 6 # see video-releases.yml
+      max-parallel: 18 # TRIAL
       matrix:
         job: ${{ fromJSON(needs.plan.outputs.jobs) }}
     name: ${{ matrix.job.name }}
