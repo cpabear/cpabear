@@ -69,7 +69,7 @@ mark > span { position: relative; }
 .strip b { display: block; margin-top: 20px; color: var(--quiet); }
 .strip span { display: block; color: var(--quiet); }
 .footer { position: absolute; left: 120px; right: 120px; top: 990px; height: 48px; display: flex; align-items: center; justify-content: space-between; font-size: 28px; color: var(--quiet); }
-.footer img { height: 48px; }
+.footer img { height: 48px; } #root > .footer { z-index: 1; } /* over the title card */
 .title { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: #ffffff; }
 .title img { height: 300px; }
 .title h1 { max-width: 1600px; margin-top: 40px; font-size: 112px; letter-spacing: -0.0365em; line-height: 1.08; text-wrap: balance; }

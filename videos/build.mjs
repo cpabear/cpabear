@@ -944,7 +944,7 @@ for (const own of scenes) {
 }
 for (const s of scenes) for (const cue of Object.keys(CUES.scenes[s.id])) if (!["start", "end", "pause", "pauseLength"].includes(cue) && !used.has(`${s.id}.${cue}`)) fail(`${s.id}: [${cue}] is in the narration but nothing on screen uses it`);
 
-const first = CUES.scenes[scenes[0].id], lastScene = CUES.scenes[scenes.at(-1).id];
+const lastScene = CUES.scenes[scenes.at(-1).id];
 let strip = "";
 if (strips && stripHTML.length) {
   const until = CUES.scenes.question?.start ?? lastScene.start;
@@ -959,7 +959,7 @@ if (strips && stripHTML.length) {
     return `<div><div class="way">${i < strips.length - 1 ? dots : ""}${next ? `<i${fx(next, "grow")}></i>` : ""}<em>${i + 1}</em>${begins ? `<em class="on"${fx(begins + reached, "fade")}>${i + 1}</em>` : ""}</div><b${begins ? fx(begins + reached, "ink") : ""}>${inline(label)}</b>${done?.text ? `<span${fx(done.time + 0.15)}>${inline(done.text)}</span>` : ""}</div>`;
   }).join("")}</div>`;
 }
-const footerFrom = first.end, footerTo = lastScene.start;
+// The video's name is there from the first frame, over the title card too, until the end screen, which has a line of its own.
 const html = `<!doctype html>
 <html lang="en">
   <head>
@@ -973,7 +973,7 @@ const html = `<!doctype html>
     <div id="root" data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
       <audio id="voice" src="narration.wav" data-start="0" data-duration="${total}" data-track-index="0"></audio>
       ${strip}
-      <div class="footer"${fx(footerFrom + 0.3, "fade")} data-out="${(footerTo - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
+      <div class="footer" data-out="${(lastScene.start - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
 ${sectionsHTML.join("\n")}
     </div>
     <script src="kit.js"></script>

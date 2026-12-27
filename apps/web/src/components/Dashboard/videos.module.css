@@ -23,6 +23,12 @@
   margin: 1.25rem 0 2rem;
 }
 
+.summaryLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+
 .row {
   display: grid;
   grid-template-columns: 3rem minmax(0, 1fr) auto;
@@ -278,8 +284,17 @@
   margin-top: 3rem;
 }
 
-.slides h2 {
+.slidesHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
   margin-bottom: 0.875rem;
+}
+
+.slidesHead h2 {
+  margin: 0;
 }
 
 .slideGrid {
@@ -338,6 +353,177 @@
 .playerBone {
   background: var(--dash-bone);
   box-shadow: none;
+}
+
+/* The slides of several videos, as wide as the window (/admin/videos/slides) */
+
+.slideGroup {
+  /* Clear of the navbar, for the video an address asks for. */
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1.5rem);
+}
+
+.slideGroup + .slideGroup {
+  margin-top: 4rem;
+}
+
+.slideGroupHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.slideGroupTitle {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+
+.slideGridWide {
+  gap: 2rem 1.5rem;
+}
+
+.wideFoot {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-width: 0;
+  margin-top: 0.5rem;
+}
+
+.wideFoot > :nth-child(2) {
+  margin-right: auto;
+}
+
+.pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.25rem;
+}
+
+.pagesFoot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 3.5rem;
+}
+
+.pageOff {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.pageOf {
+  display: none;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+.pageLinks {
+  display: flex;
+}
+
+.pageLinks li {
+  margin: 0;
+}
+
+.page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  height: 2rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.page[aria-current],
+.page[aria-current]:hover {
+  color: var(--ifm-link-color);
+  font-weight: 600;
+}
+
+/* One slide, as large as the window allows with its title and its links */
+
+.view {
+  --view-room: 8.5rem;
+  width: min(100vw - 3rem, (100dvh - 2rem - var(--view-room)) * 16 / 9 + 2.5rem);
+  padding: 0.75rem 1.25rem;
+}
+
+.viewHead,
+.viewFoot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.viewHead {
+  margin-bottom: 0.5rem;
+}
+
+.viewTitle {
+  margin: 0;
+  overflow: hidden;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.viewPicture {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 0.375rem;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 1px var(--dash-field);
+}
+
+.viewPicture video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+
+.viewPicture video[data-shown] {
+  opacity: 1;
+}
+
+.viewFoot {
+  margin-top: 0.5rem;
+}
+
+.viewFoot .wideFoot {
+  flex: 1;
+  margin: 0;
+}
+
+.viewFoot .wideFoot > :nth-child(2) {
+  margin: 0;
+}
+
+.viewSteps {
+  display: flex;
+  gap: 0.25rem;
+}
+
+@media (min-width: 2200px) {
+  .slideGridWide {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1100px) {
+  .slideGridWide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .done {
@@ -408,6 +594,29 @@
   .slideGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem 0.75rem;
+  }
+
+  .slideGridWide {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .pages {
+    flex: 1;
+    justify-content: space-between;
+  }
+
+  .pageOf {
+    display: block;
+  }
+
+  .pageLinks {
+    display: none;
+  }
+
+  .view {
+    width: calc(100vw - 1rem);
+    padding: 0.5rem 0.75rem;
   }
 
   .slideFoot {

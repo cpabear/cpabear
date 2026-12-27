@@ -36,6 +36,18 @@
   font-family: var(--ifm-font-family-base);
 }
 
+/* A page as wide as the window, with a link back over it in place of the page
+   list */
+.shellFull {
+  display: block;
+  max-width: none;
+  padding: 2rem 2rem 5rem;
+}
+
+.back {
+  margin-bottom: 1.25rem;
+}
+
 /* The page list on the left, like the book's sidebar: quiet gray links,
    the current page in the link color, no backgrounds. */
 .nav {
@@ -102,6 +114,10 @@
   .shell {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
+    padding: 1.25rem 1rem 4rem;
+  }
+
+  .shellFull {
     padding: 1.25rem 1rem 4rem;
   }
 

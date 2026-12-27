@@ -1,8 +1,8 @@
-/* Pictures of a built video's slides, for the grid on the site's review page.
+/* Pictures of a built video's slides, for the grids on the site's review pages.
 
        node videos/tools/slides.mjs 2-7-the-indirect-method [slides]
 
-   Writes slides.webp, one picture of them all, three to a row, each 640 by 360
+   Writes slides.webp, one picture of them all, three to a row, each 960 by 540
    and as full as it gets, and slides.json, with each one's name and the seconds
    at which it starts and at which its picture was taken. A name is the scene's
    ID in script.md, then /2, /3, and so on for the scene's later slides; the
@@ -14,7 +14,7 @@ import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ROW = 3, WIDTH = 640, HEIGHT = 360;
+const ROW = 3, WIDTH = 960, HEIGHT = 540;
 const folder = join(dirname(fileURLToPath(import.meta.url)), "..", "build", process.argv[2]);
 const out = resolve(process.argv[3] ?? join(folder, "slides"));
 const { chromium } = createRequire("/")("playwright");

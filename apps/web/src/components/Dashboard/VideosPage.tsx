@@ -1,8 +1,8 @@
-import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import React, { useLayoutEffect, useMemo, useRef, useState } from "react";
 import clsx from "clsx";
+import Link from "@docusaurus/Link";
 import { useHistory, useLocation } from "@docusaurus/router";
-import { Check, Copy } from "lucide-react";
-import SectionCode from "@site/src/components/SectionCode";
+import { Check, Copy, LayoutGrid } from "lucide-react";
 import {
   VIDEOS_API,
   slideAt,
@@ -15,19 +15,22 @@ import {
   type VideoSlides,
   type VideoStatus,
 } from "@cpabear/core/account/videos";
-import { EXAM_SECTIONS, examSection, type ExamSectionId } from "@cpabear/core/sections";
+import { examSection, type ExamSectionId } from "@cpabear/core/sections";
 import { request } from "./api";
 import Shell from "./Shell";
-import { Message, plural, Spinner, styles, Tabs } from "./shared";
-import { Bone, rowsOf, Skeleton, TabBones, vary } from "./Skeletons";
-import VideoReview, { Status, VideoBones, STATUS_NAMES, videoUrl } from "./VideoReview";
+import { Message, plural, Spinner, styles } from "./shared";
+import { Bone, rowsOf, Skeleton, vary } from "./Skeletons";
+import { slidesOfUrl, slidesUrl } from "./slideAddress";
+import { sectionIn, sectionUrl, shownIn, useVideoList, VideoTabBones, VideoTabs } from "./videoLists";
+import VideoReview, { Status, VideoBones, videoUrl } from "./VideoReview";
 import video from "./videos.module.css";
 
 // /admin/videos: the video series, to watch and mark before it is published,
 // from /api/admin/videos (worker/videos.ts). The address says what is on
 // screen: ?section=isc lists a section's videos, &show=review those with one
-// status, and ?video=isc/3-1-... opens one (VideoReview.tsx). The videos come
-// from the workflow in .github/workflows/video-review.yml.
+// status, and ?video=isc/3-1-... opens one (VideoReview.tsx), with &t=93.5 at a
+// moment in it. Their slides are also on a page of their own (SlidesPage.tsx).
+// The videos come from the workflow in .github/workflows/video-review.yml.
 
 export default function VideosPage(): React.JSX.Element {
   const open = new URLSearchParams(useLocation().search).has("video");
@@ -46,16 +49,6 @@ export default function VideosPage(): React.JSX.Element {
   );
 }
 
-const SHOWN: { value: VideoStatus | null; label: string }[] = [
-  { value: null, label: "All" },
-  { value: "review", label: STATUS_NAMES.review },
-  { value: "changes", label: STATUS_NAMES.changes },
-  { value: "approved", label: STATUS_NAMES.approved },
-];
-
-const sectionUrl = (section: ExamSectionId, show: VideoStatus | null): string =>
-  `/admin/videos?section=${section}${show ? `&show=${show}` : ""}`;
-
 /** "8 h 44 min", or "44 min". */
 function hours(seconds: number): string {
   const minutes = Math.round(seconds / 60);
@@ -65,28 +58,8 @@ function hours(seconds: number): string {
 function Videos(): React.JSX.Element {
   const params = new URLSearchParams(useLocation().search);
   const open = params.get("video");
-  const show = SHOWN.find((s) => s.value === params.get("show"))?.value ?? null;
-  const [list, setList] = useState<AdminVideoList | null>(null);
-  const [error, setError] = useState<string | null>(null);
-
-  const load = useCallback(async () => {
-    const result = await request<AdminVideoList>(VIDEOS_API.list);
-    if (result.ok) {
-      setList(result.data);
-      setError(null);
-    } else setError(result.message);
-  }, []);
-
-  useEffect(() => {
-    void load();
-  }, [load]);
-
-  const update = useCallback((id: string, change: Partial<AdminVideo>) => {
-    setList(
-      (prev) =>
-        prev && { ...prev, videos: prev.videos.map((v) => (v.id === id ? { ...v, ...change } : v)) },
-    );
-  }, []);
+  const show = shownIn(params);
+  const { list, error, load, update } = useVideoList();
 
   // Opening a video starts at the top of the page, and going back to the list
   // returns to the same place in it.
@@ -116,6 +89,7 @@ function Videos(): React.JSX.Element {
         video={current}
         videos={list.videos}
         show={show}
+        from={Number(params.get("t")) || 0}
         backTo={sectionUrl(current.section, show)}
         onChange={(change) => update(current.id, change)}
         onReload={load}
@@ -123,12 +97,7 @@ function Videos(): React.JSX.Element {
     );
   }
 
-  const asked = open?.slice(0, 3) ?? params.get("section");
-  const section =
-    EXAM_SECTIONS.find((s) => s.id === asked)?.id ??
-    // With nothing asked for, the first section that has something to watch.
-    EXAM_SECTIONS.find((s) => list.videos.some((v) => v.section === s.id))?.id ??
-    "far";
+  const section = sectionIn(open?.slice(0, 3) ?? params.get("section"), list.videos);
   return (
     <>
       {open ? (
@@ -151,7 +120,6 @@ function SectionList({
   section: ExamSectionId;
   show: VideoStatus | null;
 }): React.JSX.Element {
-  const history = useHistory();
   const own = useMemo(() => list.videos.filter((v) => v.section === section), [list, section]);
   const shown = show ? own.filter((v) => v.status === show) : own;
   const waiting = list.waiting[section] ?? 0;
@@ -165,35 +133,7 @@ function SectionList({
 
   return (
     <>
-      <div className={clsx(styles.tabs, video.sections)} role="tablist" aria-label="Exam section">
-        {EXAM_SECTIONS.map((s) => (
-          <button
-            key={s.id}
-            type="button"
-            role="tab"
-            aria-selected={s.id === section}
-            aria-label={`${s.name}, ${plural(list.videos.filter((v) => v.section === s.id).length, "video")}`}
-            className={clsx(styles.tab, s.id === section && styles.tabCurrent)}
-            onClick={() => history.push(sectionUrl(s.id, show))}
-          >
-            <SectionCode>{s.code}</SectionCode>{" "}
-            <span className={video.tabCount}>
-              {list.videos.filter((v) => v.section === s.id).length}
-            </span>
-          </button>
-        ))}
-      </div>
-      <div className={video.statuses}>
-        <Tabs
-          label="Status"
-          options={SHOWN.map(({ value, label }) => ({
-            value,
-            label: `${label} ${value ? own.filter((v) => v.status === value).length : own.length}`,
-          }))}
-          value={show}
-          onChange={(value) => history.replace(sectionUrl(section, value))}
-        />
-      </div>
+      <VideoTabs videos={list.videos} section={section} show={show} url={sectionUrl} />
 
       <div className={video.summary}>
         <span className={styles.count}>
@@ -201,7 +141,18 @@ function SectionList({
             ? `${plural(shown.length, "video")}, ${hours(shown.reduce((sum, v) => sum + v.seconds, 0))}`
             : null}
         </span>
-        <CopyNotes section={section} videos={own} />
+        <span className={video.summaryLinks}>
+          <CopyNotes section={section} videos={own} />
+          {shown.length > 0 ? (
+            <Link
+              to={slidesUrl(section, show)}
+              className={clsx(styles.textButton, styles.textButtonLink)}
+            >
+              <LayoutGrid size={14} aria-hidden />
+              See all slides
+            </Link>
+          ) : null}
+        </span>
       </div>
 
       {chapters.map(({ name, videos }) => (
@@ -257,6 +208,14 @@ function VideoRow({
       <span className={video.rowMeta}>
         {v.openNotes > 0 ? <span>{plural(v.openNotes, "note")}</span> : null}
         <Status status={v.status} />
+        <Link
+          to={slidesOfUrl(v.id, show)}
+          className={clsx(styles.textButton, "cpab-tap")}
+          aria-label={`Slides of ${v.number}`}
+        >
+          <LayoutGrid size={13} aria-hidden />
+          Slides
+        </Link>
         <span className={video.length}>{videoTime(v.seconds)}</span>
       </span>
     </li>
@@ -330,12 +289,7 @@ function CopyNotes({
 function ListBones(): React.JSX.Element {
   return (
     <Skeleton label="Loading the videos">
-      <div className={video.sections}>
-        <TabBones widths={rowsOf(6).map(() => "3.25rem")} />
-      </div>
-      <div className={video.statuses}>
-        <TabBones widths={["2.5rem", "5rem", "7rem", "5rem"]} />
-      </div>
+      <VideoTabBones />
       <div className={video.summary}>
         <span className={styles.count}>
           <Bone width="9rem" />
@@ -355,6 +309,7 @@ function ListBones(): React.JSX.Element {
             </span>
             <span className={video.rowMeta}>
               <Bone width="4rem" />
+              <Bone width="3.4rem" />
               <span className={video.length}>
                 <Bone width="2rem" />
               </span>

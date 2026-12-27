@@ -13,6 +13,7 @@ import Link from "@docusaurus/Link";
 import Layout from "@theme/Layout";
 import {
   ChartColumn,
+  ChevronLeft,
   Clapperboard,
   FlaskConical,
   History,
@@ -76,6 +77,7 @@ export default function Shell({
   description,
   wide = false,
   ownHeading = false,
+  back,
   skeleton,
   children,
 }: {
@@ -88,6 +90,9 @@ export default function Shell({
   wide?: boolean;
   /** The page has a heading of its own once the account has loaded. */
   ownHeading?: boolean;
+  /** For a page as wide as the window: the page it belongs to, whose link
+   *  stands over it in place of the list of pages. */
+  back?: { to: string; label: string };
   /** What shows under the heading until the account has loaded. */
   skeleton: ReactNode;
   children: ReactNode;
@@ -185,20 +190,27 @@ export default function Shell({
       <Head>
         <meta name="robots" content="noindex, nofollow" />
       </Head>
-      <div className={styles.shell} data-pagefind-ignore="all">
-        <nav ref={navRef} className={styles.nav} aria-label="Account pages">
-          {nav(PAGES.filter((p) => !p.admin))}
-          {showAdmin ? (
-            <>
-              <p className={styles.navGroup}>Admin</p>
-              {nav(
-                PAGES.filter((p) => p.admin),
-                styles.navAdmin,
-              )}
-            </>
-          ) : null}
-        </nav>
-        <main className={clsx(styles.main, wide && styles.mainWide)}>
+      <div className={clsx(styles.shell, back && styles.shellFull)} data-pagefind-ignore="all">
+        {back ? (
+          <Link to={back.to} className={clsx(styles.textButton, styles.back)}>
+            <ChevronLeft size={15} aria-hidden />
+            {back.label}
+          </Link>
+        ) : (
+          <nav ref={navRef} className={styles.nav} aria-label="Account pages">
+            {nav(PAGES.filter((p) => !p.admin))}
+            {showAdmin ? (
+              <>
+                <p className={styles.navGroup}>Admin</p>
+                {nav(
+                  PAGES.filter((p) => p.admin),
+                  styles.navAdmin,
+                )}
+              </>
+            ) : null}
+          </nav>
+        )}
+        <main className={clsx(styles.main, (wide || back) && styles.mainWide)}>
           {account?.impersonatedBy ? <Impersonating account={account} /> : null}
           {body}
         </main>
