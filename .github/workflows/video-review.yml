@@ -14,7 +14,7 @@ name: Videos to review
 
 on:
   push:
-    branches: [main]
+    branches: [main, claude/ecstatic-volta-kj35v2] # TRIAL
     paths:
       - "videos/**"
       - "!videos/*.md"
@@ -43,6 +43,9 @@ permissions:
   contents: read
   id-token: write
 
+env: # TRIAL
+  SITE: https://145b46f2-cpabear.subwaymatch.workers.dev
+
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -68,11 +71,15 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
+      - name: Reach the live site # TRIAL
+        run: |
+          curl -s -A cpabear-videos -o /dev/null -w 'cpabear.com %{http_code}\n' https://cpabear.com/api/ask-ai/status
+          curl -s -A cpabear-videos -X POST -w ' %{http_code}\n' https://cpabear.com/api/videos/series
       - name: Plan
         id: plan
         env:
           NARRATION: ${{ github.workspace }}/narration
-          ONLY: ${{ inputs.only }}
+          ONLY: isc/3.1 far/2.7 # TRIAL
           FORCE: ${{ inputs.force }}
         run: |
           pip install --quiet $(grep -E '^(num2words|numpy|soundfile)' videos/requirements.txt)
