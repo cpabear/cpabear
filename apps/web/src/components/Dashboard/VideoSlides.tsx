@@ -1,8 +1,12 @@
 import React, { useEffect, useState } from "react";
 import clsx from "clsx";
+import { Check, Copy } from "lucide-react";
 import {
+  slideAt,
+  slideId,
   SLIDES_IN_ROW,
   videoTime,
+  type AdminVideo,
   type VideoSlide,
   type VideoSlides as Slides,
 } from "@cpabear/core/account/videos";
@@ -14,14 +18,17 @@ import video from "./videos.module.css";
 // Every slide of a video in a grid, each as full as it gets, so that all of
 // them can be looked over at once (videos/tools/slides.mjs makes them). A
 // slide shows itself in the player, stopped, ready for a note about it. The
-// time under it plays the video from where the slide starts.
+// time under it plays the video from where the slide starts, and the ID beside
+// the time copies itself, to name the slide in a request for a change.
 
 export default function VideoSlides({
+  video: v,
   file,
   time,
   onShow,
   onPlay,
 }: {
+  video: AdminVideo;
   /** Where the video's files are, up to their endings. */
   file: string;
   /** Where the video is now. */
@@ -45,8 +52,8 @@ export default function VideoSlides({
   // still all there.
   if (slides?.length === 0) return null;
   const rows = Math.ceil((slides?.length ?? 0) / SLIDES_IN_ROW);
-  /** The one the video is on: the last that has started. */
-  const now = (slides?.filter((s) => s.start <= time).length ?? 0) - 1;
+  /** The one the video is on. */
+  const now = slideAt(slides ?? [], time);
   /** Where a slide is in the picture of them all, in percent. */
   const place = (at: number, of: number) => `${of > 1 ? (at / (of - 1)) * 100 : 0}%`;
 
@@ -66,8 +73,8 @@ export default function VideoSlides({
         </Skeleton>
       ) : (
         <ol className={clsx(styles.list, video.slideGrid)}>
-          {slides.map(({ start, full }, i) => (
-            <li key={start} aria-current={i === now || undefined}>
+          {slides.map((slide, i) => (
+            <li key={slide.name} aria-current={slide === now || undefined}>
               <button
                 type="button"
                 className={video.slide}
@@ -78,21 +85,51 @@ export default function VideoSlides({
                   backgroundPosition: `${place(i % SLIDES_IN_ROW, SLIDES_IN_ROW)} ${place(Math.floor(i / SLIDES_IN_ROW), rows)}`,
                   backgroundSize: `${SLIDES_IN_ROW * 100}% ${rows * 100}%`,
                 }}
-                onClick={() => onShow(full)}
+                onClick={() => onShow(slide.full)}
               />
-              <button
-                type="button"
-                className={clsx(styles.textButton, video.time, video.slideTime, "cpab-tap")}
-                aria-label={`Play from ${videoTime(start)}`}
-                title="Play from here"
-                onClick={() => onPlay(start)}
-              >
-                {videoTime(start)}
-              </button>
+              <div className={video.slideFoot}>
+                <button
+                  type="button"
+                  className={clsx(styles.textButton, video.time, "cpab-tap")}
+                  aria-label={`Play from ${videoTime(slide.start)}`}
+                  title="Play from here"
+                  onClick={() => onPlay(slide.start)}
+                >
+                  {videoTime(slide.start)}
+                </button>
+                <SlideId id={slideId(v, slide)} />
+              </div>
             </li>
           ))}
         </ol>
       )}
     </section>
+  );
+}
+
+function SlideId({ id }: { id: string }): React.JSX.Element {
+  const [state, setState] = useState<"ready" | "copied" | "failed">("ready");
+  useEffect(() => {
+    if (state === "ready") return;
+    const timer = window.setTimeout(() => setState("ready"), 1500);
+    return () => window.clearTimeout(timer);
+  }, [state]);
+  const Icon = state === "copied" ? Check : Copy;
+  return (
+    <button
+      type="button"
+      className={clsx(styles.textButton, video.slideId, "cpab-tap")}
+      aria-label={state === "copied" ? `Copied ${id}` : `Copy the ID ${id}`}
+      title="Copy the slide's ID"
+      onClick={() => {
+        navigator.clipboard.writeText(id).then(
+          () => setState("copied"),
+          () => setState("failed"),
+        );
+      }}
+    >
+      <Icon size={12} aria-hidden />
+      {state === "copied" ? "Copied" : state === "failed" ? "Could not copy" : id}
+    </button>
   );
 }

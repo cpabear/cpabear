@@ -4,7 +4,8 @@
 review.py plan [name ...] [--force]        which videos have to be rendered: for .github/workflows/video-review.yml, which runs both
 review.py make                             renders the videos in $TODO, as plan wrote them, and uploads each with pictures of its slides
 
-A name is a section (isc), a chapter (ISC-20), or a video's number (isc/11.2).
+A name is a section (isc), a chapter (ISC-20), or a video's number (isc/11.2). --force makes videos that have not changed too, and
+--slides makes only the pictures of their slides again.
 
 A video goes there once every passage in it has been voiced, and again when something it is made from changes. What was said
 about it stays: it goes back to be reviewed only when its own words, recordings, captions, or pictures changed, not when the look
@@ -45,7 +46,7 @@ def series():
         yield {"id": f"{c['section']}/{v['folder']}", "section": c["section"], "chapter": c, "videos": [v], "next": w if d and d["section"] == c["section"] else None}
 
 
-def plan(names, force):
+def plan(names, force, slides):
     recorded = set(read("git", "-C", NARRATION, "ls-tree", "-r", "--name-only", "HEAD").splitlines())
     blobs = {line.split("\t")[1]: line.split()[2] for line in read("git", "-C", REPO, "ls-tree", "-r", "HEAD", "videos", "apps/web/static/img").splitlines()}
     every, asked = list(series()), chapters.questions()
@@ -59,7 +60,7 @@ def plan(names, force):
         copy = chapters.fingerprint(s, blobs, asked)
         own = [[p, blobs[p]] for p in sorted(blobs) if p.startswith(f"videos/{s['id']}/")] + [f.stem for f, _ in voices.spoken(VIDEOS / s["id"])]
         there = have.get(s["id"], {}); current = there.get("copy") == copy and not force
-        if current and there.get("slides"): continue
+        if current and there.get("slides") and not slides: continue
         todo.append({"id": s["id"], "copy": copy, "content": hashlib.sha256(json.dumps(own).encode()).hexdigest()[:24], "minutes": s["videos"][0]["minutes"] * (QUICK if current else 1), "slides_only": current})
     jobs = []
     for v in todo:  # in order, so that a job's name says what is in it
@@ -67,8 +68,8 @@ def plan(names, force):
         jobs[-1].append(v)
     number = lambda v: re.match(r"\w+/(\d+)-(\d+)", v["id"]).expand(r"\1.\2")
     tell("jobs", json.dumps([{"name": f"{job[0]['id'][:3].upper()} {number(job[0])}" + (f" to {number(job[-1])}" if len(job) > 1 else ""), "folders": " ".join(v["id"] for v in job), "videos": json.dumps(job)} for job in jobs]))
-    slides = sum(v["slides_only"] for v in todo)
-    lines = [f"### Videos to render: {len(todo) - slides}, and {slides} that need only their slides, in {len(jobs)} jobs", "", *(f"- {v['id']}" + (" (slides)" if v["slides_only"] else "") for v in todo), "", f"{len(wanted) - waiting - len(todo)} are on the review page as they are, and {waiting} wait for the voice."]
+    quick = sum(v["slides_only"] for v in todo)
+    lines = [f"### Videos to render: {len(todo) - quick}, and {quick} that need only their slides, in {len(jobs)} jobs", "", *(f"- {v['id']}" + (" (slides)" if v["slides_only"] else "") for v in todo), "", f"{len(wanted) - waiting - len(todo)} are on the review page as they are, and {waiting} wait for the voice."]
     if to := os.environ.get("GITHUB_STEP_SUMMARY"): Path(to).open("a").write("\n".join(lines) + "\n")
     print("\n".join(lines))
 
@@ -91,7 +92,7 @@ def make(v):
 
 if __name__ == "__main__":
     task, rest = (sys.argv[1], [a for a in sys.argv[2:] if not a.startswith("--")]) if len(sys.argv) > 1 else ("", [])
-    if task == "plan": plan([n for a in rest for n in a.replace(",", " ").split()], "--force" in sys.argv)
+    if task == "plan": plan([n for a in rest for n in a.replace(",", " ").split()], "--force" in sys.argv, "--slides" in sys.argv)
     elif task == "make":
         failed = []
         for video in json.loads(os.environ["TODO"]):

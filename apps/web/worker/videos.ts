@@ -251,9 +251,11 @@ async function play(request: Request, bucket: R2Bucket, pathname: string): Promi
   if (!file) return notFound();
   const headers = new Headers({
     "accept-ranges": "bytes",
-    // A copy's address has its hash, so what is there never changes. Only the
-    // admin's own browser may keep it.
-    "cache-control": "private, max-age=604800, immutable",
+    // A copy's address has its hash, so what is there never changes, but its
+    // slides may be made again. Only the admin's own browser may keep it.
+    "cache-control": /^(video|text)/.test(file.type)
+      ? "private, max-age=604800, immutable"
+      : "private, max-age=600",
     "content-type": file.type,
     "x-content-type-options": "nosniff",
   });

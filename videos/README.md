@@ -94,11 +94,11 @@ node videos/render.mjs 2-7-the-indirect-method
 
 Admins of the site watch the videos at [cpabear.com/admin/videos](https://cpabear.com/admin/videos), leave notes at the moments that need work, and approve each one. `.github/workflows/video-review.yml` puts the videos there, one by one rather than by chapter, and `tools/review.py` does the work.
 
-- **The slides.** Under each video is a grid of its screens, each as full as it gets, to look over all at once. `tools/slides.mjs` makes them, as one picture and a list of times. A video that has its copy there but no slides gets them without being rendered again. After a change to how they look, run the workflow with `force`.
+- **The slides.** Under each video is a grid of its screens, each as full as it gets, to look over all at once. `tools/slides.mjs` makes them, as one picture and a list of times. A video that has its copy there but no slides gets them without being rendered again. After a change to how they look, run the workflow with `again` set to `slides`. Each has an ID to copy, such as `isc/3.1/envs/2`: the section, the video's number, the scene's ID in its script, and which of the scene's slides it is, left out for the first. The title card is `isc/3.1/title`.
 - **Which videos.** Each one that has a recording in `cpabear/narration` for every word in it, even while the rest of its chapter waits.
 - **When one is made again.** On a push to `main` that changes something it is made from, as for the releases below. A video whose own script, recordings, captions, or pictures changed goes back to be reviewed, and its notes stay. A change to the kit renders every video again and leaves what was said about them alone.
-- **Fixing what the notes say.** Copy open notes, on the page, gives a section's notes as text, each under its video's folder. Fix the script, voice what changed, and push the recordings, then the captions. The new copy is on the page some minutes later, and then the notes can be marked done.
-- **By hand.** Actions, Videos to review, Run workflow, with the same `only` and `force` as below.
+- **Fixing what the notes say.** Copy open notes, on the page, gives a section's notes as text, each under its video's folder and with its slide's ID. Fix the script, voice what changed, and push the recordings, then the captions. The new copy is on the page some minutes later, and then the notes can be marked done.
+- **By hand.** Actions, Videos to review, Run workflow. `only` works as it does below, and `again` makes the slides, or the videos too, even if nothing has changed.
 - **No keys.** The site takes a video only from that workflow, by a token that GitHub gives each run, and keeps it in a private bucket. So `review.py` cannot upload from your own machine.
 
 ## Publishing them

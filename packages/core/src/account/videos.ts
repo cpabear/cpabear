@@ -87,6 +87,9 @@ export type AdminVideoList = {
 
 /** One screen of a video. */
 export type VideoSlide = {
+  /** Its scene's ID in the video's script, such as "envs", then "envs/2" for
+   *  the scene's second slide. The title card's is "title". */
+  name: string;
   /** Seconds from the start of the video to the start of the slide. */
   start: number;
   /** When it has everything on it, just before the next one. This is the
@@ -96,6 +99,17 @@ export type VideoSlide = {
 
 /** What videos/tools/slides.mjs writes beside the picture of the slides. */
 export type VideoSlides = { slides: VideoSlide[] };
+
+/** What to call a slide anywhere else, such as "isc/3.1/envs/2". AGENTS.md says
+ *  how to find it from that. */
+export const slideId = (
+  video: Pick<SeriesVideo, "section" | "number">,
+  slide: VideoSlide,
+): string => `${video.section}/${video.number}/${slide.name}`;
+
+/** The slide on screen at a moment: the last that has started. */
+export const slideAt = (slides: VideoSlide[], seconds: number): VideoSlide | undefined =>
+  slides.filter((s) => s.start <= seconds).at(-1);
 
 /** The slides in each row of that picture, which are all of one size. */
 export const SLIDES_IN_ROW = 3;

@@ -5,10 +5,14 @@ import { Check, Copy } from "lucide-react";
 import SectionCode from "@site/src/components/SectionCode";
 import {
   VIDEOS_API,
+  slideAt,
+  slideId,
   videoTime,
   type AdminVideo,
   type AdminVideoList,
+  type VideoNote,
   type VideoNoteList,
+  type VideoSlides,
   type VideoStatus,
 } from "@cpabear/core/account/videos";
 import { EXAM_SECTIONS, examSection, type ExamSectionId } from "@cpabear/core/sections";
@@ -259,8 +263,8 @@ function VideoRow({
   );
 }
 
-/** Copies a section's open notes as text, with each video's folder, to hand
- *  to whoever fixes them. */
+/** Copies a section's open notes as text, with each video's folder and the slide
+ *  each note is about, to hand to whoever fixes them. */
 function CopyNotes({
   section,
   videos,
@@ -276,18 +280,23 @@ function CopyNotes({
     setState("busy");
     const result = await request<VideoNoteList>(`${VIDEOS_API.notes}?section=${section}`);
     if (!result.ok) return setState("failed");
-    const text = videos
+    const parts = videos
       .map((v) => ({ v, notes: result.data.notes.filter((n) => n.videoId === v.id) }))
       .filter(({ notes }) => notes.length > 0)
-      .map(
-        ({ v, notes }) =>
-          `${examSection(section).code} ${v.number} ${v.title} (videos/${v.id})\n${notes
-            .map((n) => `- ${videoTime(n.at)}: ${n.body.replace(/\n/g, "\n  ")}`)
-            .join("\n")}`,
-      )
-      .join("\n\n");
+      .map(async ({ v, notes }) => {
+        const slides = await request<VideoSlides>(`${VIDEOS_API.files}${v.id}/${v.copy}.json`);
+        /** The slide a note is about, unless it was written about an earlier
+         *  copy, whose slides came at other times. */
+        const on = (n: VideoNote) => {
+          const slide = slides.ok && n.copy === v.copy ? slideAt(slides.data.slides, n.at) : undefined;
+          return slide ? ` ${slideId(v, slide)}` : "";
+        };
+        return `${examSection(section).code} ${v.number} ${v.title} (videos/${v.id})\n${notes
+          .map((n) => `- ${videoTime(n.at)}${on(n)}: ${n.body.replace(/\n/g, "\n  ")}`)
+          .join("\n")}`;
+      });
     try {
-      await navigator.clipboard.writeText(`${text}\n`);
+      await navigator.clipboard.writeText(`${(await Promise.all(parts)).join("\n\n")}\n`);
       setState("copied");
       window.setTimeout(() => setState("ready"), 2000);
     } catch {

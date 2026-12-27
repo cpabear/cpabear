@@ -345,6 +345,7 @@ export default function VideoReview({
       </section>
 
       <VideoSlides
+        video={v}
         file={file}
         time={time}
         onShow={(seconds) => {
