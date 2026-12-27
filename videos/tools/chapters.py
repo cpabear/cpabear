@@ -31,6 +31,10 @@ NAMES = {"far": "Financial Accounting and Reporting", "aud": "Auditing and Attes
 
 def run(*command, **more): return subprocess.run([str(c) for c in command], check=True, **more)
 def read(*command, **more): return run(*command, capture_output=True, text=True, **more).stdout
+def quietly(*command):
+    """Runs something whose output is worth reading only when it fails."""
+    done = subprocess.run([str(c) for c in command], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    if done.returncode: print(done.stdout, flush=True); done.check_returncode()
 def clock(seconds):
     s = int(seconds); return f"{s // 3600}:{s % 3600 // 60:02}:{s % 60:02}" if s >= 3600 else f"{s // 60}:{s % 60:02}"
 def tag(section): return f"videos-{section}"
@@ -170,7 +174,7 @@ def make(chapter, draft):
     for v in chapter["videos"]:
         folder, name = VIDEOS / section / v["folder"], v["folder"]; build = VIDEOS / "build" / name
         if not draft and (missing := [w for f, w in voices.spoken(folder) if not f.exists()]): sys.exit(f"{section}/{name}: {len(missing)} passages have no recording here")
-        run(sys.executable, VIDEOS / "narrate.py", folder, *(["--draft"] if draft else []), stdout=subprocess.DEVNULL)
+        quietly(sys.executable, VIDEOS / "narrate.py", folder, *(["--draft"] if draft else []))
         times = json.loads((build / "timing.json").read_text())
         last = v is chapter["videos"][-1] or "outro" not in times["scenes"]
         length = round((times["total"] if last else times["scenes"]["outro"]["start"]) * FPS); piece = OUT / f"{name}.mp4"

@@ -14,7 +14,7 @@ import hashlib, json, os, re, subprocess, sys, time, urllib.error, urllib.reques
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import chapters, voices
-from chapters import NARRATION, REPO, VIDEOS, read, run, tell
+from chapters import NARRATION, REPO, VIDEOS, quietly, read, run, tell
 SITE, AUDIENCE = os.environ.get("SITE") or "https://cpabear.com", "cpabear-videos"
 JOB = 30  # planned minutes of video in a job, which takes about half as long, after two minutes of setting up
 
@@ -73,7 +73,7 @@ def plan(names, force):
 def make(v):
     folder, name = VIDEOS / v["id"], v["id"].partition("/")[2]; out = VIDEOS / "build" / f"{name}.mp4"
     if missing := [f for f, _ in voices.spoken(folder) if not f.exists()]: raise RuntimeError(f"{len(missing)} passages have no recording here")
-    run(sys.executable, VIDEOS / "narrate.py", folder, stdout=subprocess.DEVNULL)
+    quietly(sys.executable, VIDEOS / "narrate.py", folder)
     run("node", VIDEOS / "render.mjs", name, out)
     captions = "WEBVTT\n\n" + re.sub(r"(\d\d:\d\d:\d\d),(\d{3})", r"\1.\2", (folder / "captions.srt").read_text())
     seconds = float(read("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out))
