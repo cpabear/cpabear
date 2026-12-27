@@ -22,7 +22,7 @@ const { chromium } = createRequire("/")("playwright");
 const began = Date.now();
 
 const open = async () => {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ args: ["--font-render-hinting=none"] }); // see build.mjs
   const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
   await page.goto(`file://${folder}/index.html`);
   await page.evaluate(async () => {
