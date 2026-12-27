@@ -14,7 +14,7 @@ name: Videos to review
 
 on:
   push:
-    branches: [main, claude/ecstatic-volta-kj35v2] # TRIAL
+    branches: [main]
     paths:
       - "videos/**"
       - "!videos/*.md"
@@ -42,9 +42,6 @@ concurrency:
 permissions:
   contents: read
   id-token: write
-
-env: # TRIAL
-  SITE: https://3ad20649-cpabear.subwaymatch.workers.dev
 
 jobs:
   plan:
@@ -75,7 +72,7 @@ jobs:
         id: plan
         env:
           NARRATION: ${{ github.workspace }}/narration
-          ONLY: ${{ inputs.only }} # TRIAL
+          ONLY: ${{ inputs.only }}
           FORCE: ${{ inputs.force }}
         run: |
           pip install --quiet $(grep -E '^(num2words|numpy|soundfile)' videos/requirements.txt)
@@ -91,7 +88,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 18 # TRIAL
+      max-parallel: 6 # see video-releases.yml
       matrix:
         job: ${{ fromJSON(needs.plan.outputs.jobs) }}
     name: ${{ matrix.job.name }}
