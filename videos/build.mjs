@@ -989,7 +989,8 @@ writeFileSync(page, html);
 
 // ------------------------------------------- fit each board, then check it
 const { chromium } = createRequire("/")("playwright");
-const browser = await chromium.launch();
+// Without the flag, each letter's width depends on the machine's font settings, so text that fits on one runs over on another.
+const browser = await chromium.launch({ args: ["--font-render-hinting=none"] });
 const tab = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
 tab.on("pageerror", (error) => fail(`script error: ${error.message}`));
 const ruler = await browser.newPage({ viewport: { width: 1920, height: 1080 } });

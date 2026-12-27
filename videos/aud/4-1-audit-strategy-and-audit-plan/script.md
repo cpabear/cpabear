@@ -102,7 +102,7 @@ svg h=550
 <text x="920" y="70" font-weight="500">Audit plan</text><path class="gr" d="M920 104H1640" />
 <text class="ax" x="40" y="178">Scope</text><text class="ax" x="255" y="178">Koala</text><text data-at="sco" x="357" y="178">and Cub Toys</text>
 <text class="ax" x="40" y="254">Dates</text><text class="ax" x="255" y="254">Report due March 15</text>
-<text class="ax" x="40" y="330">Focus</text><text class="ax" x="255" y="330">Inventory</text><text class="ax" x="421" y="330">, new system</text><text data-at="foc2" x="633" y="330">, cutoff</text>
+<text class="ax" x="40" y="330">Focus</text><text class="ax" x="255" y="330">Inventory</text><text class="ax" x="421" y="330">, new system</text><text data-at="foc2" x="637" y="330">, cutoff</text>
 <text class="ax" x="40" y="406">Team</text><text class="ax" x="255" y="406">Three people</text><text class="ax" x="474" y="406">, an IT specialist</text>
 <text class="ax" x="920" y="178">Cash</text><text class="ax" x="1160" y="178">Confirm two accounts</text>
 <text class="ax" x="920" y="254">Inventory</text><text class="ax" x="1160" y="254">Count</text><text data-at="cnt" x="1269" y="254">at two warehouses</text>

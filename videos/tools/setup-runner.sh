@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Sets up a GitHub Actions runner to render the videos, for .github/workflows/video-releases.yml.
+# Sets up a GitHub Actions runner to render the videos, for video-releases.yml and
+# video-review.yml in .github/workflows.
 # It takes from npm only what a video needs, not the whole site, and none of what voicing needs.
 set -euo pipefail
 # Each step takes seconds, but GitHub's own mirror of Ubuntu is at times so slow that one takes many minutes.

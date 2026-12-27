@@ -14,7 +14,7 @@ import {
   type SignInMethod,
   type UsageCounts,
 } from "@cpabear/core/account/protocol";
-import { currentUser, signInReady } from "./auth";
+import { currentUser, signInReady, type SessionUser } from "./auth";
 import type { Env } from "./env";
 import { ENTRY_COLUMNS, historyEntry, kindParam, retentionCutoff, type EntryRow } from "./history";
 import { apiError, json } from "./http";
@@ -72,18 +72,18 @@ function containing(text: string): string {
   return `%${text.toLowerCase().replace(/[\\%_]/g, (c) => `\\${c}`)}%`;
 }
 
-/** The answer to someone who may not use the admin pages, or null for an
- *  admin. */
-async function refuse(request: Request, env: Env): Promise<Response | null> {
+/** The admin who sent the request, or the answer to someone who may not use
+ *  the admin pages. */
+export async function adminOrRefusal(request: Request, env: Env): Promise<SessionUser | Response> {
   if (!signInReady(request, env)) {
     return apiError(503, "unavailable", "Sign-in is not set up yet.");
   }
   const user = await currentUser(request, env, { fresh: true });
   if (!user) return apiError(401, "signin", "Sign in to use the admin pages.");
   if (!isAdmin(user, env) || user.impersonatedBy) {
-    return apiError(403, "invalid", "Only admins can see the readers' accounts.");
+    return apiError(403, "invalid", "Only admins can use the admin pages.");
   }
-  return null;
+  return user;
 }
 
 /** A page or an offset in the query: a whole number, from 0. */
@@ -95,8 +95,8 @@ const totalOf = (result: D1Result): number =>
   (result.results[0] as { total: number } | undefined)?.total ?? 0;
 
 export async function handleAdminUsers(request: Request, env: Env): Promise<Response> {
-  const refused = await refuse(request, env);
-  if (refused) return refused;
+  const admin = await adminOrRefusal(request, env);
+  if (admin instanceof Response) return admin;
 
   const params = new URL(request.url).searchParams;
   const q = (params.get("q") ?? "").trim().slice(0, 200);
@@ -167,8 +167,8 @@ export async function handleAdminUsers(request: Request, env: Env): Promise<Resp
 }
 
 export async function handleAdminHistory(request: Request, env: Env): Promise<Response> {
-  const refused = await refuse(request, env);
-  if (refused) return refused;
+  const admin = await adminOrRefusal(request, env);
+  if (admin instanceof Response) return admin;
 
   const params = new URL(request.url).searchParams;
   const reader = params.get("user");
@@ -210,8 +210,8 @@ export async function handleAdminHistory(request: Request, env: Env): Promise<Re
 const DAY = 24 * 60 * 60 * 1000;
 
 export async function handleAdminUsage(request: Request, env: Env): Promise<Response> {
-  const refused = await refuse(request, env);
-  if (refused) return refused;
+  const admin = await adminOrRefusal(request, env);
+  if (admin instanceof Response) return admin;
 
   const params = new URL(request.url).searchParams;
   const days = USAGE_DAYS.find((n) => String(n) === params.get("days")) ?? 30;

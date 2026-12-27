@@ -1,6 +1,6 @@
 // node orphans.mjs <folder>...: lines of text whose last line is one very short word
 import { createRequire } from "node:module"; const { chromium } = createRequire("/")("playwright");
-const dirs = process.argv.slice(2), b = await chromium.launch(), found = [];
+const dirs = process.argv.slice(2), b = await chromium.launch({ args: ["--font-render-hinting=none"] }), found = [];
 await Promise.all([0, 1, 2].map(async (w) => { const p = await b.newPage({ viewport: { width: 1920, height: 1080 } }); await p.addInitScript(() => (window.MEASURING = true));
   for (let i = w; i < dirs.length; i += 3) { await p.goto(`${new URL(`../build/${dirs[i]}/index.html`, import.meta.url)}`); await p.evaluate(() => document.fonts.ready);
     for (const x of await p.evaluate(() => { const out = []; const blocks = [...document.querySelectorAll("#root *")].filter((e) => !e.closest("svg, .stem, .title") && [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim()) && getComputedStyle(e).display !== "inline");

@@ -54,9 +54,9 @@ node videos/build.mjs videos/far/2-7-the-indirect-method --sheet
 
 ### Keep the recordings
 
-Every recording is paid for, and a cloud session's machine does not last, so save them in [cpabear/narration](https://github.com/cpabear/narration), a private repository beside this one. They stay out of this repository because each build of the site downloads all of its history.
+Every recording is paid for, and a cloud session's machine does not last, so save them in [cpabear/narration](https://github.com/cpabear/narration), a public repository beside this one. They stay out of this repository because each build of the site downloads all of its history.
 
-**Before you voice or build with sound on a new machine,** clone the sections you need and bring them back. In a cloud session, add the repository to the session first. Unpacked, a section can take over 10 GB, so take only what you need:
+**Before you voice or build with sound on a new machine,** clone the sections you need and bring them back. In a cloud session, add the repository to the session first, so that you can push to it. Unpacked, a section can take over 10 GB, so take only what you need:
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/cpabear/narration ../narration
@@ -90,6 +90,16 @@ node videos/render.mjs 2-7-the-indirect-method
 
 `npx hyperframes@0.10.70 preview videos/build/<video>` plays a video in the browser, and its `render` command gives the same pictures, more slowly. HyperFrames sends usage statistics unless `HYPERFRAMES_NO_TELEMETRY=1` is set.
 
+## Reviewing them
+
+Admins of the site watch the videos at [cpabear.com/admin/videos](https://cpabear.com/admin/videos), leave notes at the moments that need work, and approve each one. `.github/workflows/video-review.yml` puts the videos there, one by one rather than by chapter, and `tools/review.py` does the work.
+
+- **Which videos.** Each one that has a recording in `cpabear/narration` for every word in it, even while the rest of its chapter waits.
+- **When one is made again.** On a push to `main` that changes something it is made from, as for the releases below. A video whose own script, recordings, captions, or pictures changed goes back to be reviewed, and its notes stay. A change to the kit renders every video again and leaves what was said about them alone.
+- **Fixing what the notes say.** Copy open notes, on the page, gives a section's notes as text, each under its video's folder. Fix the script, voice what changed, and push the recordings, then the captions. The new copy is on the page some minutes later, and then the notes can be marked done.
+- **By hand.** Actions, Videos to review, Run workflow, with the same `only` and `force` as below.
+- **No keys.** The site takes a video only from that workflow, by a token that GitHub gives each run, and keeps it in a private bucket. So `review.py` cannot upload from your own machine.
+
 ## Publishing them
 
 `.github/workflows/video-releases.yml` puts the videos on this repository's [releases page](https://github.com/cpabear/cpabear/releases) at 1920 by 1080: a release for each exam section (`videos-isc`), holding **one video for each chapter** of the book (`ISC-22-Evaluating-SOC-2-Controls.mp4`) with its captions beside it (`.srt`). `tools/chapters.py` does the work.
@@ -100,11 +110,6 @@ node videos/render.mjs 2-7-the-indirect-method
 - **A new release is a draft,** which only people who can push here see. Look it over, then press Publish on its page, once. After that, a chapter that changes is replaced there without asking, and the old file stays up until the new one has arrived. A run's summary says which chapters still have pictures to come: those show a marked box in each one's place.
 - **By hand.** Actions, Video releases (1080p), Run workflow. `only` takes sections, chapters, or videos (`isc`, `ISC-22`, `isc/12.1`), and `force` makes them even if nothing has changed. Run it after a change outside `videos/`, since that alone does not start a run: it notices a question's new wording or a new bear by itself, and needs `force` for new icons.
 - **Here.** `python videos/tools/chapters.py make ISC-22` makes the same file in `videos/build/chapters`, and `list` lists the chapters.
-
-It needs one secret, since the recordings are private: a token that can read `cpabear/narration` and nothing else.
-
-1. [Make the token](https://github.com/settings/personal-access-tokens/new). Resource owner: `cpabear`. Repository access: Only select repositories, `cpabear/narration`. Permissions: Contents, Read-only. It stops working on the date you pick, and runs then fail at checkout until there is a new one.
-2. [Save it as a secret of this repository](https://github.com/cpabear/cpabear/settings/secrets/actions/new) named `NARRATION_TOKEN`.
 
 ## What makes a good one
 
