@@ -59,16 +59,16 @@ $397 million, for just one quarter.
 It had $205 million in cash.
 
 14
-00:00:42,741 --> 00:00:44,119
+00:00:42,741 --> 00:00:43,961
 And it said that, quote,
 
 15
-00:00:44,119 --> 00:00:46,656
+00:00:43,961 --> 00:00:46,582
 "substantial doubt exists
 about the company's
 
 16
-00:00:46,656 --> 00:00:49,261
+00:00:46,582 --> 00:00:49,261
 ability to continue as a going concern."
 
 17
@@ -265,11 +265,11 @@ For trends, look for cash going
 out faster than it comes in.
 
 59
-00:02:48,175 --> 00:02:50,370
+00:02:48,175 --> 00:02:50,374
 For money trouble, a missed loan payment,
 
 60
-00:02:50,370 --> 00:02:54,115
+00:02:50,374 --> 00:02:54,115
 or suppliers that stop giving
 credit, and want cash on delivery.
 
@@ -302,17 +302,17 @@ Plenty of healthy companies
 lose money for a year.
 
 67
-00:03:09,935 --> 00:03:12,260
+00:03:09,935 --> 00:03:12,100
 You put them together,
 and ask one question:
 
 68
-00:03:12,260 --> 00:03:15,722
+00:03:12,100 --> 00:03:15,670
 is it probable that the company
 won't be able to pay what it owes,
 
 69
-00:03:15,722 --> 00:03:17,815
+00:03:15,670 --> 00:03:17,815
 when it's due, in the next year?
 
 70
@@ -448,11 +448,11 @@ she'll pay by October 15.
 And can they do it?
 
 99
-00:04:47,488 --> 00:04:49,201
+00:04:47,488 --> 00:04:49,297
 She has a million dollars in shares,
 
 100
-00:04:49,201 --> 00:04:51,408
+00:04:49,297 --> 00:04:51,408
 and she hasn't pledged them to anybody.
 
 101
@@ -560,11 +560,11 @@ a lot of debt to deal with.
 It had a plan, too.
 
 124
-00:05:58,071 --> 00:06:00,283
+00:05:58,071 --> 00:05:59,980
 There was extra money in its pension plan,
 
 125
-00:06:00,283 --> 00:06:03,871
+00:05:59,980 --> 00:06:03,871
 and it would use that to pay off
 debt, and refinance the rest.
 
@@ -574,16 +574,16 @@ But parts of that plan
 were up to other people.
 
 127
-00:06:06,871 --> 00:06:09,315
+00:06:06,871 --> 00:06:09,391
 So Kodak said that its plans were, quote,
 
 128
-00:06:09,315 --> 00:06:13,620
+00:06:09,391 --> 00:06:13,634
 "not solely within Kodak's control,"
 and that meant they weren't probable
 
 129
-00:06:13,620 --> 00:06:14,951
+00:06:13,634 --> 00:06:14,951
 under U.S. GAAP.
 
 130
@@ -596,11 +596,11 @@ Management believed in the plan,
 and it still didn't count.
 
 132
-00:06:20,851 --> 00:06:22,074
+00:06:20,851 --> 00:06:22,083
 And three months later,
 
 133
-00:06:22,074 --> 00:06:25,071
+00:06:22,083 --> 00:06:25,071
 Kodak reported that the
 problem was fully resolved.
 
@@ -656,12 +656,12 @@ and what the plans are.
 If the plans fix the problem, that's all.
 
 146
-00:06:52,913 --> 00:06:55,136
+00:06:52,913 --> 00:06:55,112
 The note doesn't say
 there's substantial doubt,
 
 147
-00:06:55,136 --> 00:06:56,733
+00:06:55,112 --> 00:06:56,733
 because there isn't any now.
 
 148
@@ -727,12 +727,12 @@ That was one ending.
 There are others, and the exam likes them.
 
 162
-00:07:36,255 --> 00:07:40,281
+00:07:36,255 --> 00:07:40,176
 If the doubt is real, and the note
 doesn't say so, that breaks GAAP,
 
 163
-00:07:40,281 --> 00:07:43,015
+00:07:40,176 --> 00:07:43,015
 and the opinion is qualified or adverse.
 
 164
@@ -745,34 +745,34 @@ away, there's no section.
 But we still check the note.
 
 166
-00:07:47,835 --> 00:07:50,070
+00:07:47,835 --> 00:07:50,016
 If Koala can't stay in business at all,
 
 167
-00:07:50,070 --> 00:07:53,375
+00:07:50,016 --> 00:07:53,375
 but its statements act as
 if it can, that's adverse.
 
 168
-00:07:53,475 --> 00:07:56,538
+00:07:53,475 --> 00:07:56,399
 If we can't get enough evidence,
 it's a limit on our work,
 
 169
-00:07:56,538 --> 00:07:58,815
+00:07:56,399 --> 00:07:58,815
 so it's qualified, or a disclaimer.
 
 170
-00:07:58,815 --> 00:08:01,774
+00:07:58,815 --> 00:08:01,758
 And if there was doubt last
 year, and it's gone this year,
 
 171
-00:08:01,774 --> 00:08:03,579
+00:08:01,758 --> 00:08:03,564
 last year's section isn't repeated,
 
 172
-00:08:03,579 --> 00:08:05,935
+00:08:03,564 --> 00:08:05,935
 even when both years are in the report.
 
 173

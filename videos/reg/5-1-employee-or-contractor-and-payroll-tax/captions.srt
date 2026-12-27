@@ -13,12 +13,12 @@ An employee works under the business's
 control: when, where, and how.
 
 4
-00:00:11,849 --> 00:00:14,477
+00:00:11,849 --> 00:00:14,495
 An independent contractor
 runs a business of their own,
 
 5
-00:00:14,477 --> 00:00:15,509
+00:00:14,495 --> 00:00:15,509
 and promises a result.
 
 6
@@ -51,17 +51,17 @@ Take Uber.
 It treats its drivers as contractors.
 
 13
-00:00:31,369 --> 00:00:35,699
+00:00:31,369 --> 00:00:35,680
 And in its annual report for
 2025, it tells investors, quote,
 
 14
-00:00:35,699 --> 00:00:40,116
+00:00:35,680 --> 00:00:39,909
 "Our business would be adversely
 affected if Drivers were classified as
 
 15
-00:00:40,116 --> 00:00:42,909
+00:00:39,909 --> 00:00:42,909
 employees, workers or quasi-employees."
 
 16
@@ -106,12 +106,12 @@ Follow just $100 of that.
 Say she's an employee.
 
 25
-00:01:07,654 --> 00:01:11,228
+00:01:07,654 --> 00:01:10,798
 Before she ever sees the money,
 Grizzly takes out $7.65,
 
 26
-00:01:11,228 --> 00:01:14,174
+00:01:10,798 --> 00:01:14,174
 for Social Security and Medicare.
 
 27
@@ -228,12 +228,12 @@ you've got the 7.65%.
 The other two aren't shared.
 
 52
-00:02:39,589 --> 00:02:44,793
+00:02:39,589 --> 00:02:44,720
 Once wages pass $200,000, there's
 another 0.9% of Medicare tax,
 
 53
-00:02:44,793 --> 00:02:47,369
+00:02:44,720 --> 00:02:47,369
 and it comes only from the employee.
 
 54
@@ -250,11 +250,11 @@ And the last one is only Grizzly's.
 It's FUTA, for unemployment.
 
 57
-00:02:53,949 --> 00:02:56,231
+00:02:53,949 --> 00:02:56,129
 The rate is 6% of the first $7,000,
 
 58
-00:02:56,231 --> 00:03:02,069
+00:02:56,129 --> 00:03:02,069
 but there's a credit for state
 unemployment tax, so it's usually 0.6%.
 
@@ -324,12 +324,12 @@ That's $14,671.
 The mistake here is to add the 0.9%.
 
 74
-00:03:52,637 --> 00:03:56,234
+00:03:52,637 --> 00:03:57,010
 The wages did pass $200,000,
 but that part is the CEO's,
 
 75
-00:03:56,234 --> 00:03:58,717
+00:03:57,010 --> 00:03:58,717
 and it comes out of the paycheck.
 
 76
@@ -427,12 +427,12 @@ FedEx could set their hours,
 or tell them what route to take.
 
 98
-00:04:48,603 --> 00:04:51,982
+00:04:48,603 --> 00:04:51,924
 But FedEx told them which packages
 to deliver, on which days,
 
 99
-00:04:51,982 --> 00:04:53,423
+00:04:51,924 --> 00:04:53,423
 and at what times.
 
 100
@@ -441,12 +441,12 @@ The truck had to be a
 particular shade of white.
 
 101
-00:04:55,943 --> 00:04:58,844
+00:04:55,943 --> 00:04:58,863
 The driver had to wear a
 uniform, and be clean shaven,
 
 102
-00:04:58,844 --> 00:05:01,143
+00:04:58,863 --> 00:05:01,143
 with hair that was neat and trimmed.
 
 103
@@ -612,12 +612,12 @@ they were contractors,
 and that they'd pay their own taxes.
 
 139
-00:06:39,280 --> 00:06:42,571
+00:06:39,280 --> 00:06:42,361
 But they worked on the same
 teams as Microsoft's employees,
 
 140
-00:06:42,571 --> 00:06:45,440
+00:06:42,361 --> 00:06:45,440
 for the same supervisors,
 and the same hours.
 
@@ -641,12 +641,12 @@ If they were employees, what
 about the employee benefits?
 
 145
-00:06:59,000 --> 00:07:03,219
+00:06:59,000 --> 00:07:03,663
 In 1997, a federal appeals court said
 that they could take part in the
 
 146
-00:07:03,219 --> 00:07:07,660
+00:07:03,663 --> 00:07:07,660
 company's stock purchase plan, going
 back to when they worked there.
 
@@ -659,12 +659,12 @@ One warning for the exam.
 All of this is the test for payroll tax.
 
 149
-00:07:12,740 --> 00:07:15,098
+00:07:12,740 --> 00:07:15,247
 Minimum wage and overtime
 use a separate one,
 
 150
-00:07:15,098 --> 00:07:19,240
+00:07:15,247 --> 00:07:19,240
 which asks if the worker really depends
 on the business to make a living.
 
@@ -763,12 +763,12 @@ agents, and direct sellers,
 who sell things in people's homes.
 
 172
-00:08:15,747 --> 00:08:18,350
+00:08:15,747 --> 00:08:18,506
 They have to be paid by
 the sale, not by the hour,
 
 173
-00:08:18,350 --> 00:08:22,527
+00:08:18,506 --> 00:08:22,527
 and a written contract has to say that
 they won't be treated as employees.
 
@@ -828,12 +828,12 @@ watch for the old number.
 And if Grizzly treats Mia like Owen?
 
 186
-00:08:58,781 --> 00:09:01,992
+00:08:58,781 --> 00:09:01,901
 Then it can owe all the tax that
 it should've withheld and paid,
 
 187
-00:09:01,992 --> 00:09:04,121
+00:09:01,901 --> 00:09:04,121
 with penalties and interest on top.
 
 188

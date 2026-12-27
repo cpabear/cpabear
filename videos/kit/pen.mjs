@@ -1,0 +1,63 @@
+/* The pen that shows where to look: a circle around a figure, a line under words, an arrow to a point on a chart.
+
+   Each stroke is a run of short pieces, a little uneven in its path and its weight, as a felt-tip pen is.
+   kit.js shows them one after another, so the stroke is drawn as the voice says the words. The same words at the
+   same place always give the same stroke. */
+const random = (seed) => {
+  let h = 2166136261;
+  for (const c of String(seed)) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  return () => { h = Math.imul(h ^ (h >>> 15), 2246822507) + 0x6d2b79f5; let t = Math.imul(h ^ (h >>> 13), 3266489909); return ((t ^ (t >>> 16)) >>> 0) / 4294967296; };
+};
+const round = (n) => Math.round(n * 10) / 10;
+/** Pieces along points, thin where the pen lands and lifts. */
+const pieces = (points, weight, wave = 0) => points.slice(1).map(([x, y], i) => {
+  const [a, b] = points[i], u = (i + 0.5) / (points.length - 1), press = Math.min(1, 0.55 + u * 5, 0.5 + (1 - u) * 4);
+  return `<path d="M${round(a)} ${round(b)}L${round(x)} ${round(y)}" stroke-width="${round(weight * press * (1 + 0.14 * Math.sin(u * 7 + wave)))}"/>`;
+}).join("");
+
+/** Around a box: a little more than one turn, whose ends pass each other at the top left. */
+export function circle({ x, y, w, h }, { weight = 5, seed = "", padX = 27, padY = 11 } = {}) {
+  const r = random(`${seed}${round(w)}`), cx = x + w / 2, cy = y + h / 2, a = w / 2 + padX, b = h / 2 + padY;
+  const from = -2.35 - r() * 0.25, turn = Math.PI * 2 + 0.42 + r() * 0.2, tilt = -0.012 - r() * 0.014, [p, q] = [r() * 6, r() * 6], points = [];
+  const square = w > h * 2.2 ? 2.7 : 2.2; // a wide box gets flatter sides, so that the corners of its words stay inside
+  const count = Math.max(44, Math.round((a + b) / 7));
+  for (let i = 0; i <= count; i++) {
+    const u = i / count, t = from + turn * u, c = Math.cos(t), s = Math.sin(t);
+    const k = (1 + 0.018 * Math.sin(t + p) + 0.014 * Math.sin(2 * t + q)) * (1.035 - 0.06 * u) / (Math.abs(c) ** square + Math.abs(s) ** square) ** (1 / square);
+    const dx = a * c * k, dy = b * s * k * (1 + 0.1 * (0.5 - u));
+    points.push([cx + dx - dy * tilt, cy + dy + dx * tilt]);
+  }
+  return pieces(points, weight, p);
+}
+
+/** Under a box, a little past both of its ends. */
+export function underline({ x, y, w, h }, { weight = 5, seed = "", gap = 3 } = {}) {
+  const r = random(`${seed}${round(w)}`), from = [x - 5 - r() * 4, y + h + gap + 1 + r() * 2], to = [x + w + 7 + r() * 5, y + h + gap - 2 - r() * 2], sag = 2 + r() * 2.5, p = r() * 6;
+  const count = Math.max(16, Math.round(w / 14)), points = [];
+  for (let i = 0; i <= count; i++) { const u = i / count; points.push([from[0] + (to[0] - from[0]) * u, from[1] + (to[1] - from[1]) * u + sag * Math.sin(Math.PI * u) + 0.8 * Math.sin(u * 9 + p)]); }
+  return pieces(points, weight, p);
+}
+
+/** Over a box, as a highlighter is drawn across words: slanted ends and edges that are not quite straight. */
+export function highlight({ x, y, w, h }, { seed = "", padX = 6, top = 0.1, foot = 0.06 } = {}) {
+  const r = random(`${seed}${round(w)}`), [p, q] = [r() * 6, r() * 6], left = x - padX, wide = w + padX * 2, slant = 3 + r() * 2, tilt = (r() - 0.7) * 3;
+  const count = Math.max(10, Math.round(w / 22)), over = [], under = [];
+  for (let i = 0; i <= count; i++) {
+    const u = i / count, a = left + wide * u;
+    over.push([a + slant, y + h * top + tilt * u + 1.1 * Math.sin(u * 7 + p)]);
+    under.push([a - slant, y + h * (1 - foot) + tilt * u + 1.1 * Math.sin(u * 6 + q)]);
+  }
+  return over.slice(1).map((b, i) => { const more = i + 2 < over.length ? 1 : 0; return `<path d="M${round(over[i][0])} ${round(over[i][1])}L${round(b[0] + more)} ${round(b[1])}L${round(under[i + 1][0] + more)} ${round(under[i + 1][1])}L${round(under[i][0])} ${round(under[i][1])}Z"/>`; }).join("");
+}
+
+/** From one point to another, bent to one side, with a head at its tip, or at both ends. */
+export function arrow([x1, y1], [x2, y2], { weight = 5, seed = "", bend = 0.16, both = false, head = 24 } = {}) {
+  const r = random(`${seed}${round(x1 + y2)}`), long = Math.hypot(x2 - x1, y2 - y1), mx = (x1 + x2) / 2 - (y2 - y1) * bend, my = (y1 + y2) / 2 + (x2 - x1) * bend, p = r() * 6;
+  const at = (u) => [(1 - u) ** 2 * x1 + 2 * u * (1 - u) * mx + u * u * x2, (1 - u) ** 2 * y1 + 2 * u * (1 - u) * my + u * u * y2 + 0.8 * Math.sin(u * 8 + p)];
+  const count = Math.max(14, Math.round(long / 10)), shaft = Array.from({ length: count + 1 }, (_, i) => at(i / count));
+  const barbs = ([tx, ty], [bx, by]) => { // two short strokes that end at the tip
+    const way = Math.atan2(by - ty, bx - tx), size = Math.min(head, long * 0.4);
+    return [0.5 + r() * 0.08, -0.46 - r() * 0.08].map((turn) => { const end = [tx + size * Math.cos(way + turn), ty + size * Math.sin(way + turn)]; return pieces([0, 1, 2, 3, 4].map((i) => [tx + ((end[0] - tx) * i) / 4, ty + ((end[1] - ty) * i) / 4]), weight); }).join("");
+  };
+  return pieces(shaft, weight, p) + barbs(shaft.at(-1), at(0.86)) + (both ? barbs(shaft[0], at(0.14)) : "");
+}

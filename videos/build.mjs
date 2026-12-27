@@ -10,6 +10,7 @@ import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, readdirSync,
 import { createRequire } from "node:module";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import * as pen from "./kit/pen.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const REPO = dirname(HERE), SITE = join(REPO, "apps/web");
@@ -103,6 +104,18 @@ const pictureFile = (id) => {
   return null;
 };
 const pic = (id) => { const file = pictureFile(id); return file ? `<img class="pic" src="${file}" alt="" />` : `<span class="pic empty">${icon("image")}</span>`; };
+/** A stroke of the pen, to show what the voice is on: ((@cue $400)) marks a figure, and __@cue words__ marks words. The
+    script's "marks" says how each is drawn: circle, underline, highlight, or yellow, which is a yellow highlight. Its
+    place is kept here, and it is drawn there once the board has its size (see kit/pen.mjs). With "svg", it is for a drawing. */
+const [FIGURE, WORDS] = (meta.marks ?? "circle highlight").split(/\s+/);
+for (const shape of [FIGURE, WORDS]) if (!["circle", "underline", "highlight", "yellow"].includes(shape)) fail(`marks: "${shape}" is not circle, underline, highlight, or yellow`);
+const strokes = [];
+const stroke = (shape, t, { svg = false, stay = false, ...how } = {}) => {
+  const tag = svg ? "g" : "svg";
+  const drawnAs = shape === "yellow" ? "highlight" : shape;
+  strokes.push({ shape: drawnAs, svg, ...how });
+  return `<${tag} class="ink ${drawnAs}"${fx(t, "pen", shape === "circle" ? 0.6 : 0.45)}${stay ? " data-stay" : ""} data-stroke="${strokes.length - 1}"></${tag}>`;
+};
 /** Bold, highlights, strikes, colors, icons, pictures, and line breaks. */
 const inline = (text, time = null) => {
   const mark = (tag) => (_, body) => {
@@ -110,9 +123,12 @@ const inline = (text, time = null) => {
     const when = t ?? (time ?? boardStart + 0.35) + 0.5;
     return tag === "mark" ? `<mark><i${fx(when, "grow", 0.45)}></i><span>${rest}</span></mark>` : `<span class="struck">${rest}<i${fx(when, "grow", 0.4)}></i></span>`;
   };
+  const drawn = (shape) => (_, body) => { const [t, rest] = takeCue(body); return `<span class="penned">${stroke(shape, t ?? (time ?? boardStart + 0.35) + 0.5)}${rest}</span>`; };
   return escape(text)
     .replace(/==(.+?)==/g, mark("mark"))
     .replace(/~~(.+?)~~/g, mark("strike"))
+    .replace(/\(\((.+?)\)\)(?!\))/g, drawn(FIGURE))
+    .replace(/__(?=[^_])(.+?)__/g, drawn(WORDS))
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
     .replace(/(?<![a-z]):([a-z][a-z0-9-]+):(?!\w)/g, (_, id) => icon(id))
     .replace(/!\[([\w-]+)\]/g, (_, id) => pic(id))
@@ -162,7 +178,7 @@ const table = (args, items, start, kind) => {
   let heads = args.trim(); // one with no | heads the first column alone
   if (kind === "st") [caption, heads] = args.includes("|") ? [args.slice(0, args.indexOf("|")).trim(), args.slice(args.indexOf("|"))] : [args, ""];
   // A column of amounts lines up on the right, and any other on the left.
-  const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?([%x)]|[FU])?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
+  const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?([%x)]|[FU])?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~|__|\(\(|\)\)|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
   const onRight = Array.from({ length: Math.max(...items.map((i) => cells(i.rest).length)) }, (_, c) => {
     const own = items.map((i) => (cells(i.rest)[c] ?? "").trim()).filter(Boolean);
     return c > 0 && (kind === "st" || (own.length > 0 && own.filter(amount).length * 2 >= own.length));
@@ -203,13 +219,15 @@ const EM = 36, LINE = 44; // the size of the labels on a drawing, and their line
 const GAP = 26; // between an axis and its labels
 const THIN = 6, APART = 18, TALL = 76; // the fine lines of a bar: how wide, how far from one to the next, and how tall
 /** About how wide a text is, for the room that a drawing leaves it. */
-const wideOf = (text) => text.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~/g, "").length * EM * 0.54;
+const wideOf = (text) => text.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~|__|\(\(|\)\)/g, "").length * EM * 0.54;
 /** How many lines a text takes in a width. */
 const linesIn = (text, width) => text.split(/ ;; | \/\/ /).reduce((lines, part) => {
   let room = 0;
   for (const word of part.split(" ")) { const w = wideOf(`${word} `); if (w > room) { lines++; room = width; } room -= w; }
   return lines;
 }, 0);
+/** An amount that a mark may stand on, ((@cue 300)): the amount, and how to write it with its mark. */
+const amountOf = (text) => { const m = /^(\(\((?:@\S+\s+)?)(.*)(\)\))$/.exec(text.trim()) ?? [, "", text, ""]; return { bare: m[2], write: (shown) => `${m[1]}${shown}${m[3]}` }; };
 const money = (n, sign) => `${n < 0 ? "-" : ""}${sign ?? ""}${Math.abs(n).toLocaleString("en-US")}`;
 const HUES = { green: "#00ab4f", gray: "#a7adb5", dark: "#1c1e21" }; // lines and dots
 const FILLS = { green: "#d3ffd9", gray: "#e4e7eb", dark: "#c3c8ce" }; // bars and areas
@@ -402,7 +420,7 @@ const BLOCKS = {
     const data = items.filter((i) => !i.flags.legend).map((i) => ({ ...i, own: cells(i.rest) }));
     const series = legend.map((l, n) => ({ color: l.color ?? ["green", "gray", "dark"][n], label: l.rest }));
     const height = Number(o.h ?? 480);
-    const values = data.map((d) => d.own.slice(1).map((v) => { const [tv, r] = takeCue(v); return { tv, value: Number(r.replace(/[$,%]/g, "")), text: r }; }));
+    const values = data.map((d) => d.own.slice(1).map((v) => { const [tv, r] = takeCue(v); const { bare, write } = amountOf(r), value = Number(bare.replace(/[$,%]/g, "")); return { tv, value, text: write(/[^\d.,-]/.test(bare) ? bare : money(value, sign)) }; }));
     const high = Number(o.max ?? Math.max(...values.map((v) => (stacked ? v.reduce((s, x) => s + x.value, 0) : Math.max(...v.map((x) => x.value))))));
     const slot = width / data.length;
     const room = height - LINE - 8;
@@ -422,9 +440,9 @@ const BLOCKS = {
         const when = v.tv ?? times[n] + s * 0.15;
         const color = d.color && !series[s] ? d.color : series[s]?.color ?? "gray";
         html += `<div class="colbar" style="left:${px(x)};width:${px(w)};top:${px(LINE + 8 + room - base - tall)};height:${px(tall)};background:${column(color)}"${fx(when, "up")}></div>`;
-        if (!quiet && beside[s] && s === series.length - 1) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(room - base - tall + 4)}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
-        else if (!quiet && beside[s]) html += `<div class="val" style="left:${px(x + w + 18)};width:${px((slot - wide) / 2 - 18)};text-align:left;top:${px(Math.min(LINE + 8 + room - base - tall / 2 - LINE / 2, height - LINE - 4))}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
-        else if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall - 2)}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
+        if (!quiet && beside[s] && s === series.length - 1) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(room - base - tall + 4)}"${fx(after(when, 0.35), "fade")}>${inline(v.text)}</div>`;
+        else if (!quiet && beside[s]) html += `<div class="val" style="left:${px(x + w + 18)};width:${px((slot - wide) / 2 - 18)};text-align:left;top:${px(Math.min(LINE + 8 + room - base - tall / 2 - LINE / 2, height - LINE - 4))}"${fx(after(when, 0.35), "fade")}>${inline(v.text)}</div>`;
+        else if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall - 2)}"${fx(after(when, 0.35), "fade")}>${inline(v.text)}</div>`;
         if (stacked) base += tall;
       });
       html += `<div class="lab" style="left:${px(n * slot + 20)};width:${px(slot - 40)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(d.own[0])}</div>`;
@@ -439,12 +457,12 @@ const BLOCKS = {
     let level = 0;
     const bars = items.map((item) => {
       const [label, amount] = cells(item.rest);
-      const value = Number(amount.replace(/[$,+]/g, ""));
+      const { bare, write } = amountOf(amount), value = Number(bare.replace(/[$,+]/g, ""));
       const whole = item.flags.start || item.flags.total;
       const from = whole ? 0 : level;
       if (item.flags.total && Math.abs(level - value) > 0.51) fail(`${scene.id}: the bridge reaches ${level}, not ${value}`);
       level = whole ? value : level + value;
-      return { ...item, label, value, from, to: level, whole };
+      return { ...item, label, value, write, from, to: level, whole };
     });
     const high = Number(o.max ?? Math.max(...bars.flatMap((b) => [b.from, b.to])));
     const low = Number(o.min ?? Math.min(0, ...bars.flatMap((b) => [b.from, b.to])));
@@ -459,7 +477,7 @@ const BLOCKS = {
       const color = b.color ?? (b.whole || b.value < 0 ? "gray" : "green");
       const down = b.to < b.from; // the line goes where the step ends
       html += `<div class="brbar" style="left:${px(n * slot + slot * 0.13)};width:${px(slot * 0.74)};top:${px(upper)};height:${px(tall)};background:${column(color, down)};transform-origin:center ${down ? "top" : "bottom"}"${fx(times[n], "up")}></div>`;
-      html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - LINE - 8)}"${fx(after(times[n], 0.3), "fade")}>${b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`}</div>`;
+      html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - LINE - 8)}"${fx(after(times[n], 0.3), "fade")}>${inline(b.write(b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`))}</div>`;
       html += `<div class="lab" style="left:${px(n * slot + 20)};width:${px(slot - 40)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(b.label)}</div>`;
     });
     return `<div class="plot" style="height:${height + GAP + LINE * Number(o.lines ?? Math.max(...bars.map((b) => linesIn(b.label, slot - 40))))}px;width:${px(width)}">${html}<div class="base" style="top:${px(y(Math.max(low, 0)))}"${fx(t, "fade")}></div></div>`;
@@ -496,12 +514,40 @@ const BLOCKS = {
       return [0, 1, 2, 3, 4, 5, 6, 7, 8].flatMap((k) => (k ? [-k * 4, k * 4] : [0])).find(clear) ?? 0;
     };
     const times = step(items, t + 0.4, 0.5);
+    // (ring@cue), (hl@cue), and (line@cue) put a circle, a highlight, or a line on a label's words.
+    const marked = (flags, i) => (i ? "" : [["ring", FIGURE], ["hl", WORDS], ["line", "underline"]].filter(([flag]) => typeof flags[flag] === "number").map(([flag, shape]) => stroke(shape, flags[flag], { svg: true, stay: flag === "hl" })).join(""));
     items.forEach((item, n) => {
       const [spec, text] = item.rest.split(/\s*;;\s*/);
       const [oo, body] = options(spec);
+      // The pen's notes on a chart: a ring around a point or a date, an arrow from words to a point, a measure between two points, and words alone.
+      const noted = /^(ring|arrow|span|note)\s+(.*)$/.exec(body);
+      if (noted) {
+        const time = times[n], seed = `${scene.id}${n}`, ends = [...noted[2].matchAll(/(-?[\d.]+),(-?[\d.]+)/g)].map((m) => [x(+m[1]) + Number(oo.dx ?? 0), y(+m[2]) + Number(oo.dy ?? 0)]);
+        const draws = (shape, how) => stroke(shape, time, { svg: true, stay: shape === "arrow", seed, ...how });
+        let place = ends[0], anchor = oo.anchor ?? "start", late = 0;
+        if (noted[1] === "ring") {
+          const date = /^date (-?[\d.]+)$/.exec(noted[2]), label = date && ticks.find(([v]) => v === +date[1])?.[1];
+          if (date && !label) return fail(`${scene.id}: the chart has no date at ${date[1]} to put a ring around`);
+          const w = Number(oo.w ?? (date ? wideOf(label) : 70)), h = Number(oo.h ?? (date ? 40 : 56)), [cx, cy] = date ? [x(+date[1]), H - 30] : ends[0];
+          html += draws("circle", { at: [{ x: cx - w / 2, y: cy - h / 2, w, h }], padX: date ? 26 : 12 });
+          if (text) place = [cx + w / 2 + 34, cy + 13];
+        } else if (noted[1] === "arrow") {
+          const [from, to] = ends, left = to[0] < from[0]; // its words stand where it starts, and it points away from them
+          html += draws("arrow", { at: [from, to], bend: Number(oo.bend ?? (left ? 0.16 : -0.16)) });
+          anchor = oo.anchor ?? (left ? "start" : "end");
+          place = [from[0] + (anchor === "start" ? 14 : -14), from[1] + 13];
+                  if (oo.over) [anchor, place] = ["middle", [from[0], from[1] - 20]]; // the words stand over the start of an arrow that points down
+        } else if (noted[1] === "span") {
+          html += draws("arrow", { at: ends, bend: 0, both: true });
+          anchor = oo.anchor ?? "end"; late = 0.2;
+          place = [(ends[0][0] + ends[1][0]) / 2 + (anchor === "start" ? 24 : -24), (ends[0][1] + ends[1][1]) / 2 + 13];
+        }
+        if (text) html += `<g${fx(after(time, late), "fade")}>${text.split(" // ").map((line, i) => `${marked(item.flags, i)}<text x="${place[0]}" y="${place[1] + i * LINE}" text-anchor="${anchor}" font-weight="500"${item.flags.hl ? "" : ' class="clear"'}>${escape(line)}</text>`).join("")}</g>`;
+        return;
+      }
       const kind = /^(line|area|dot|hline|vline)\s*/.exec(body);
       const color = item.color ?? kind?.color ?? "green";
-      if (!kind) return fail(`${scene.id}: a chart item should be a line, area, dot, hline, or vline: ${item.rest}`);
+      if (!kind) return fail(`${scene.id}: a chart item should be a line, area, dot, hline, or vline, or one of the pen's (ring, arrow, span, note): ${item.rest}`);
       const m = new RegExp(`^(${COLORS})\\s+`).exec(body.slice(kind[0].length));
       const hue = m?.[1] ?? color;
       const tail = body.slice(kind[0].length + (m?.[0].length ?? 0)).trim();
@@ -530,7 +576,7 @@ const BLOCKS = {
         at ??= [points[0][0], Y.high]; if (!oo.at) { dx = 16; dy = 30; }
       }
       const by = text && oo.at && kind[1] !== "area" ? nudge(x(at[0]) + dx - (kind[1] === "line" ? 40 : 0), y(at[1]) + dy, text.split(" // "), kind[1] === "line" ? 40 : 0) : 0;
-      if (text) html += `<g${fx(time + later, "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) + by - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + by + i * LINE}" text-anchor="${anchor}" font-weight="500"${kind[1] === "area" || painted ? "" : ' class="clear"'}>${escape(line)}</text>`).join("")}</g>`;
+      if (text) html += `<g${fx(after(time, later), "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) + by - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `${marked(item.flags, i)}<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + by + i * LINE}" text-anchor="${anchor}" font-weight="500"${kind[1] === "area" || painted || item.flags.hl ? "" : ' class="clear"'}>${escape(line)}</text>`).join("")}</g>`;
     });
     return `<svg class="line" viewBox="0 0 ${width} ${H}" width="${width}" height="${H}">${html}</svg>`;
   },
@@ -644,7 +690,8 @@ const BLOCKS = {
     // <arrow x="150" y="26" width="1418" class="green" data-at="fwd" text="Tracing goes forward" />, a band shaped like an
     // arrow, which grows from its start to its tip at its cue. way="back" points it to the left, and x is its left end.
     // size="44" sets the size of its words, and what follows ;; in them is in regular weight.
-    const drawn = raw.replace(/<(bar|column)\b([^>]*?)\/>/g, (_, tag, attrs) => {
+    const marked = raw.replace(/<text\b([^>]*?) (ring|hl|line)="([a-z]\w*)([+-][\d.]+)?"/gi, (_, attrs, how, cue, offset) => `${stroke({ ring: FIGURE, hl: WORDS, line: "underline" }[how], seconds(cue, offset), { svg: true })}<text${attrs}`);
+    const drawn = marked.replace(/<(bar|column)\b([^>]*?)\/>/g, (_, tag, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
       const [x, y, w, tall, color] = [+a.x, +a.y, +a.width, +(a.height ?? TALL), a.class ?? "gray"];
       if (![x, y, w, tall].every(Number.isFinite)) return fail(`${scene.id}: a ${tag} needs x, y, and width${tag === "column" ? ", and height" : ""}`), "";
@@ -662,6 +709,7 @@ const BLOCKS = {
     // around what stands on it (around="840 1200" for two). A darker wave keeps running along it. class="green" draws a
     // green one over it at its cue. curve="250 250 360 250 340 110 480 110", in place of y, from, and to, bends it: where
     // it starts, the two points that pull it, and where it ends, as in an SVG path's C.
+    // <text ring="cue">, <text hl="cue">, and <text line="cue"> mark a figure, mark words, and draw a line under them.
     let arrows = 0, trails = 0, roads = 0;
     const along = (p) => { // small chevrons along a curve, about 25 px apart, each turned the way it runs
       const spot = (t) => [0, 1].map((i) => (1 - t) ** 3 * p[i] + 3 * (1 - t) ** 2 * t * p[2 + i] + 3 * (1 - t) * t ** 2 * p[4 + i] + t ** 3 * p[6 + i]);
@@ -904,7 +952,10 @@ const board = (lines, start, end, last) => {
   const leads = ["big", "text", "note", "list", "eq", "cap", "small"], [before, final] = parts.slice(-2).map(([kind]) => kind);
   const awaited = final && /^(?:(?:<div class="rows[^>]*>)?<div[^>]*? data-t="([\d.]+)"[^>]*? data-hide|<div class="stop"><div class="dial" data-t="([\d.]+)")/.exec(parts.at(-1)[1])?.slice(1).find(Boolean);
   if (final && !leads.includes(before) && !["cap", "small"].includes(final)) parts.splice(-1, 0, ["wave", `<svg class="wave" viewBox="0 0 78.67 8"${fx(awaited ? Number(awaited) : begin, "fade").replace(" data-hide", "")}${awaited ? " data-hide" : ""}><path aria-hidden="true" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" /></svg>`]);
-  const html = parts.map(([, part]) => part).join("");
+  // One mark at a time: a circle or a line goes as the next mark comes. The arrows and labels on a chart stay.
+  let html = parts.map(([, part]) => part).join("");
+  const marks = [...html.matchAll(/ class="ink[^>]*? data-t="([\d.]+)"([^>]*?) data-stroke="(\d+)"/g)].map((m) => ({ t: Number(m[1]), stays: m[2].includes("data-stay"), n: m[3] })).sort((a, b) => a.t - b.t);
+  for (const { t, n } of marks.filter((m) => !m.stays)) { const next = marks.find((m) => m.t > t + 0.9); if (next) html = html.replace(` data-stroke="${n}"`, ` data-out="${(next.t - 0.1).toFixed(3)}" data-stroke="${n}"`); }
   const [ht, title] = head ? takeCue(head.args) : [null, ""];
   const asks = scenes.findIndex((s) => isQuestion(s.id));
   const striped = strips && stripHTML.length && scene.id !== "hook" && start < stripOff && (asks < 0 || scenes.indexOf(scene) < asks);
@@ -1015,7 +1066,7 @@ const html = `<!doctype html>
     <link rel="stylesheet" href="kit.css" />
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
+    <div id="root"${WORDS === "yellow" ? ' class="yellow"' : ""} data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
       <audio id="voice" src="narration.wav" data-start="0" data-duration="${total}" data-track-index="0"></audio>
       ${strip}
       <div class="footer" data-out="${(lastScene.start - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
@@ -1130,6 +1181,18 @@ for (const [id, [k, ok, scene0, wraps, share, why, waved, columns]] of Object.en
 if (partSize < 44) final = final.replace("--size:44px", `--size:${partSize}px`);
 if (nextSize < 44) final = final.replace(/(<div class="next">[\s\S]*?)(?=<div class="footer">)/, (part) => part.replaceAll("font-size:44px", `font-size:${nextSize}px`));
 writeFileSync(page, final);
+if (strokes.length) { // the pen's strokes, now that every word is in its place
+  await ruler.goto(`file://${page}`);
+  await ruler.evaluate(() => document.fonts.ready);
+  const boxes = await ruler.$$eval("[data-stroke]", (all) => all.map((el) => {
+    let words = el.matches("g") ? el.nextElementSibling : el.parentElement;
+    while (words?.matches("g.ink")) words = words.nextElementSibling;
+    const b = !el.matches("g") ? { x: 0, y: 0, width: words.offsetWidth, height: words.offsetHeight } : words?.matches("text") ? words.getBBox() : null;
+    return [Number(el.dataset.stroke), b && { x: b.x, y: b.y, w: b.width, h: b.height }, words?.textContent ?? ""];
+  }));
+  for (const [n, box, words] of boxes) { const { shape, svg, at, ...how } = strokes[n]; final = final.replace(` data-stroke="${n}">`, () => `>${pen[shape](...(at ?? [box]), { seed: words, ...how })}`); }
+  writeFileSync(page, final);
+}
 await tab.goto(`file://${page}`);
 await tab.evaluate(() => document.fonts.ready);
 const boards = await tab.$$eval(".board, .title, .contents", (all) => all.map((b) => ({ id: b.id, scene: b.closest("section").id, start: Number(b.dataset.startAt ?? b.dataset.t), end: Number(b.dataset.endAt ?? Number(b.dataset.out) + 0.28) })));

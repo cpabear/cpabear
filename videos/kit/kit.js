@@ -11,7 +11,7 @@
   const SHAPE = 0.45; // a bar that is still to grow, over which the full one then shows
   const CIRCLE = 0.22; // where a mark will go
   const GRAY = "rgb(96, 103, 112)", INK = "#1c1e21";
-  const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub";
+  const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .ink";
   const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
   /** Moves a part along its path, again and again, for as long as the board is up. */
   const again = (el, t, until, run, d) => {
@@ -45,6 +45,7 @@
     },
     pass: (el, t) => again(el, t, Number(el.closest(".board").dataset.endAt), Number(el.dataset.run), 3.4), // the wave along a road
     ink: (el, t) => tl.to(el, { [el instanceof SVGElement ? "fill" : "color"]: INK, duration: 0.3 }, t), // in an svg, on a tspan around the words
+    pen: (el, t, d) => { const pieces = [...el.children]; gsap.set(pieces, { opacity: 0 }); pieces.forEach((piece, i) => tl.set(piece, { opacity: 1 }, t + ((d || 0.5) * i) / pieces.length)); }, // one piece of the stroke after another
     set: (el, t) => { gsap.set(el, { opacity: 0 }); tl.set(el, { opacity: 1 }, t); },
   };
   // One eases up from faint as the other eases down to it, so a part inside a
@@ -128,6 +129,11 @@
   for (const el of document.querySelectorAll(".lit[data-t], mark > i[data-t]")) {
     const lit = el.matches("mark > i") ? [el.nextElementSibling] : [el, ...el.querySelectorAll("span")];
     for (const part of lit) if (gray(part)) inked.set(part, Number(el.dataset.t) + 0.1);
+  }
+  for (const el of document.querySelectorAll(".ink.highlight[data-t]")) {
+    let words = el.matches("g") ? el.nextElementSibling : el.parentElement;
+    while (words?.matches("g.ink")) words = words.nextElementSibling;
+    if (el.matches("g") ? words?.matches("text") && getComputedStyle(words).fill === GRAY : gray(words)) inked.set(words, Number(el.dataset.t) + 0.1);
   }
   for (const el of waiting) {
     const key = el.matches("text, tspan") ? "fill" : "color", t = wakes(el);
