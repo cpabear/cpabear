@@ -195,7 +195,6 @@
 }
 
 .notes {
-  max-width: 46rem;
   margin-top: 2rem;
 }
 
@@ -257,6 +256,7 @@
 }
 
 .noteText p {
+  max-width: 44rem;
   margin: 0;
   font-size: 0.9375rem;
   line-height: 1.55;
@@ -318,6 +318,22 @@
     width: calc(100% + 2rem);
     margin: 0 -1rem;
     border-radius: 0;
+  }
+
+  /* The box takes the whole width, over the time and the button. */
+  .noteRow {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.6rem 0.75rem;
+  }
+
+  .noteBox {
+    flex: 1 0 100%;
+    order: -1;
+  }
+
+  .moveNote {
+    margin-left: 0;
   }
 
   .note {
