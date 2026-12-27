@@ -161,8 +161,9 @@ def pick(video, choices):
         seen = np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(source), "-vf", "alphaextract", "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True, check=True).stdout, np.uint8).reshape(-1, wide) > 12
         (top, bottom), (left, right) = (np.flatnonzero(seen.any(axis))[[0, -1]] for axis in (1, 0))
         left, top = max(int(left) - 2, 0), max(int(top) - 2, 0)
+        # Some pictures come with a haze over the whole background, too thin to see on its own but not beside the page: that goes to nothing.
         crop = f"{min(int(right) + 3, wide) - left}:{min(int(bottom) + 3, len(seen)) - top}:{left}:{top}"
-        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(source), "-vf", f"crop={crop},scale='if(gt(iw,ih),min({KEEP},iw),-2)':'if(gt(iw,ih),-2,min({KEEP},ih))':flags=lanczos", "-c:v", "libwebp", "-quality", "88", "-pix_fmt", "yuva420p", str(to)], check=True)
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(source), "-vf", f"crop={crop},scale='if(gt(iw,ih),min({KEEP},iw),-2)':'if(gt(iw,ih),-2,min({KEEP},ih))':flags=lanczos,format=rgba,lutrgb=a='if(lt(val,24),0,(val-24)*255/231)'", "-c:v", "libwebp", "-quality", "88", "-pix_fmt", "yuva420p", str(to)], check=True)
         print(to.relative_to(HERE), crop, f"{to.stat().st_size // 1024} KB")
 
 
