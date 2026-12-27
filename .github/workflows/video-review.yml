@@ -28,10 +28,11 @@ on:
         description: "Only these: sections (isc), chapters (ISC-20), or videos (isc/11.2), separated by spaces. Empty for all"
         type: string
         default: ""
-      force:
-        description: "Render them even if nothing has changed"
-        type: boolean
-        default: false
+      again:
+        description: "Make these again even if nothing has changed"
+        type: choice
+        options: [nothing, slides, videos]
+        default: nothing
 
 # One run at a time, and none cut short: a second push waits, then plans
 # against what the first one uploaded.
@@ -73,12 +74,12 @@ jobs:
         env:
           NARRATION: ${{ github.workspace }}/narration
           ONLY: ${{ inputs.only }}
-          FORCE: ${{ inputs.force }}
+          AGAIN: ${{ inputs.again }}
         run: |
           pip install --quiet $(grep -E '^(num2words|numpy|soundfile)' videos/requirements.txt)
           args=()
           if [ -n "$ONLY" ]; then args+=("$ONLY"); fi
-          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          case "$AGAIN" in slides) args+=(--slides) ;; videos) args+=(--force) ;; esac
           python videos/tools/review.py plan "${args[@]}"
 
   make:

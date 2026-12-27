@@ -12,13 +12,15 @@ export const VIDEOS_API = {
   status: "/api/admin/videos/status",
   /** The notes: one video's, or a section's open ones. */
   notes: "/api/admin/videos/notes",
-  /** A video or its captions: files/<id>/<copy>.mp4 or .vtt. */
+  /** A video's files, at files/<id>/<copy> and an ending: the video (.mp4), its
+   *  captions (.vtt), one picture of all its slides (.webp), and the slides'
+   *  times (.json, a VideoSlides). */
   files: "/api/admin/videos/files/",
   // For .github/workflows/video-review.yml, which proves itself with a token
   // from GitHub.
   /** Tells the site every video in the series, and says which copies it has. */
   series: "/api/videos/series",
-  /** Uploads one file: upload/<id>/<copy>.mp4 or .vtt. */
+  /** Uploads one of those files: upload/<id>/<copy>.mp4 and so on. */
   upload: "/api/videos/upload/",
   /** Shows a copy whose files have arrived, in place of the one before. */
   copies: "/api/videos/copies",
@@ -48,8 +50,11 @@ export type SeriesVideo = {
 };
 
 export type SeriesRequest = { videos: SeriesVideo[] };
-/** The copy the site has of each video that has one. */
-export type SeriesResponse = { copies: Record<string, { copy: string; content: string }> };
+/** The copy the site has of each video that has one, and whether its slides
+ *  are there too. */
+export type SeriesResponse = {
+  copies: Record<string, { copy: string; content: string; slides: boolean }>;
+};
 
 export type CopyRequest = {
   id: string;
@@ -79,6 +84,35 @@ export type AdminVideoList = {
   /** How many videos of each section have no copy yet. */
   waiting: Partial<Record<ExamSectionId, number>>;
 };
+
+/** One screen of a video. */
+export type VideoSlide = {
+  /** Its scene's ID in the video's script, such as "envs", then "envs/2" for
+   *  the scene's second slide. The title card's is "title". */
+  name: string;
+  /** Seconds from the start of the video to the start of the slide. */
+  start: number;
+  /** When it has everything on it, just before the next one. This is the
+   *  moment in its picture. */
+  full: number;
+};
+
+/** What videos/tools/slides.mjs writes beside the picture of the slides. */
+export type VideoSlides = { slides: VideoSlide[] };
+
+/** What to call a slide anywhere else, such as "isc/3.1/envs/2". AGENTS.md says
+ *  how to find it from that. */
+export const slideId = (
+  video: Pick<SeriesVideo, "section" | "number">,
+  slide: VideoSlide,
+): string => `${video.section}/${video.number}/${slide.name}`;
+
+/** The slide on screen at a moment: the last that has started. */
+export const slideAt = (slides: VideoSlide[], seconds: number): VideoSlide | undefined =>
+  slides.filter((s) => s.start <= seconds).at(-1);
+
+/** The slides in each row of that picture, which are all of one size. */
+export const SLIDES_IN_ROW = 3;
 
 export type VideoStatusRequest = {
   id: string;

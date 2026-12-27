@@ -138,6 +138,8 @@
   border-radius: 0.5rem;
   background: #ffffff;
   box-shadow: 0 0 0 1px var(--dash-field);
+  /* Clear of the navbar, which comes back as the page scrolls up to it. */
+  scroll-margin: calc(var(--ifm-navbar-height) + 1rem) 0 1rem;
 }
 
 .controls {
@@ -270,6 +272,69 @@
   gap: 0.25rem;
 }
 
+/* The slides, three to a row, or two on a phone */
+
+.slides {
+  margin-top: 3rem;
+}
+
+.slides h2 {
+  margin-bottom: 0.875rem;
+}
+
+.slideGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem 1rem;
+}
+
+.slideGrid li {
+  margin: 0;
+}
+
+.slide {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 0;
+  border-radius: 0.375rem;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 1px var(--dash-field);
+  cursor: pointer;
+}
+
+.slide:hover {
+  box-shadow: 0 0 0 1px var(--ifm-color-emphasis-500);
+}
+
+/* The one on the player */
+.slideGrid [aria-current] .slide {
+  box-shadow: 0 0 0 2px var(--cpab-link-accent);
+}
+
+.slideFoot {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.4rem;
+}
+
+/* A long one breaks rather than reach the next slide. */
+.slideId {
+  flex-shrink: 1;
+  min-width: 0;
+  font-weight: 400;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.slideId svg {
+  flex-shrink: 0;
+}
+
 .playerBone {
   background: var(--dash-bone);
   box-shadow: none;
@@ -338,6 +403,16 @@
 
   .note {
     grid-template-columns: 3.25rem minmax(0, 1fr);
+  }
+
+  .slideGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 0.75rem;
+  }
+
+  .slideFoot {
+    flex-direction: column;
+    gap: 0.1rem;
   }
 
   .noteActions {
