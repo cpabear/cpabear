@@ -1,709 +1,709 @@
 1
-00:00:00,647 --> 00:00:02,807
+00:00:03,047 --> 00:00:05,207
 Two apartments, one above the other.
 
 2
-00:00:02,807 --> 00:00:06,327
+00:00:05,207 --> 00:00:08,727
 One night, there's a fire in each
 kitchen, and nobody hears a thing.
 
 3
-00:00:06,327 --> 00:00:08,687
+00:00:08,727 --> 00:00:11,087
 Downstairs, there was an
 alarm in the kitchen.
 
 4
-00:00:08,687 --> 00:00:12,507
+00:00:11,087 --> 00:00:14,907
 But somebody took the battery out
 in March, and never put it back.
 
 5
-00:00:12,747 --> 00:00:15,267
+00:00:15,147 --> 00:00:17,667
 Upstairs, every alarm works perfectly.
 
 6
-00:00:15,267 --> 00:00:17,047
+00:00:17,667 --> 00:00:19,447
 There just isn't one in the kitchen.
 
 7
-00:00:17,047 --> 00:00:18,247
+00:00:19,447 --> 00:00:20,647
 So what would you fix?
 
 8
-00:00:19,378 --> 00:00:21,138
+00:00:21,778 --> 00:00:23,538
 Downstairs needs a battery.
 
 9
-00:00:21,138 --> 00:00:23,671
+00:00:23,538 --> 00:00:26,071
 Upstairs, you can change
 batteries all year long,
 
 10
-00:00:23,671 --> 00:00:26,098
+00:00:26,071 --> 00:00:28,498
 and the next fire will be just as quiet.
 
 11
-00:00:26,318 --> 00:00:29,697
+00:00:28,718 --> 00:00:32,097
 In this video, we'll take four
 findings from a SOC 2 examination,
 
 12
-00:00:29,697 --> 00:00:33,118
+00:00:32,097 --> 00:00:35,518
 and work out which are a bad
 day, and which are bad design.
 
 13
-00:00:33,935 --> 00:00:37,334
+00:00:36,335 --> 00:00:39,734
 When a test turns something up,
 start by forgetting what happened.
 
 14
-00:00:37,334 --> 00:00:38,194
+00:00:39,734 --> 00:00:40,594
 Ask this.
 
 15
-00:00:38,294 --> 00:00:42,214
+00:00:40,694 --> 00:00:44,614
 If this control worked perfectly,
 every single time, would it be enough?
 
 16
-00:00:42,214 --> 00:00:45,234
+00:00:44,614 --> 00:00:47,634
 If the answer's no, it's the
 apartment with no alarm.
 
 17
-00:00:45,234 --> 00:00:46,874
+00:00:47,634 --> 00:00:49,274
 That's a design deficiency.
 
 18
-00:00:46,874 --> 00:00:50,094
+00:00:49,274 --> 00:00:52,494
 If it's yes, ask whether
 it did work every time.
 
 19
-00:00:50,094 --> 00:00:52,154
+00:00:52,494 --> 00:00:54,554
 If it didn't, that's the missing battery.
 
 20
-00:00:52,154 --> 00:00:53,934
+00:00:54,554 --> 00:00:56,334
 It's an operating deviation.
 
 21
-00:00:53,934 --> 00:00:57,329
+00:00:56,334 --> 00:00:59,729
 And if it did what it was built to
 do, every time, it's neither one,
 
 22
-00:00:57,329 --> 00:00:59,254
+00:00:59,729 --> 00:01:01,654
 even when the result looks odd.
 
 23
-00:00:59,394 --> 00:01:01,234
+00:01:01,794 --> 00:01:03,634
 Now, you've met Polar.
 
 24
-00:01:01,234 --> 00:01:03,174
+00:01:03,634 --> 00:01:05,574
 You marked up its draft description.
 
 25
-00:01:03,174 --> 00:01:06,242
+00:01:05,574 --> 00:01:08,642
 This is another year's examination,
 with the same software,
 
 26
-00:01:06,242 --> 00:01:08,974
+00:01:08,642 --> 00:01:11,374
 and the same auditor,
 Honeycomb and Hollow.
 
 27
-00:01:08,974 --> 00:01:11,234
+00:01:11,374 --> 00:01:13,634
 And here are four things that turned up.
 
 28
-00:01:12,022 --> 00:01:12,882
+00:01:14,422 --> 00:01:15,282
 Number one.
 
 29
-00:01:12,982 --> 00:01:15,402
+00:01:15,382 --> 00:01:17,802
 Polar has a simple rule for its firewall.
 
 30
-00:01:15,622 --> 00:01:19,862
+00:01:18,022 --> 00:01:22,262
 Before anybody adds a new rule, the
 security manager has to approve it.
 
 31
-00:01:20,162 --> 00:01:22,302
+00:01:22,562 --> 00:01:24,702
 300 were added during the year.
 
 32
-00:01:22,402 --> 00:01:26,685
+00:01:24,802 --> 00:01:29,085
 And Polar's own internal audit found
 four that went in with no approval
 
 33
-00:01:26,685 --> 00:01:30,582
+00:01:29,085 --> 00:01:32,982
 at all, all in the same two weeks
 in August, right after an upgrade.
 
 34
-00:01:30,922 --> 00:01:32,722
+00:01:33,322 --> 00:01:35,122
 So ask the first question.
 
 35
-00:01:32,902 --> 00:01:35,566
+00:01:35,302 --> 00:01:37,966
 If the manager approved every
 rule before it went in,
 
 36
-00:01:35,566 --> 00:01:37,082
+00:01:37,966 --> 00:01:39,482
 would that be enough?
 
 37
-00:01:37,082 --> 00:01:37,762
+00:01:39,482 --> 00:01:40,162
 Yes.
 
 38
-00:01:37,882 --> 00:01:39,062
+00:01:40,282 --> 00:01:41,462
 That's a good control.
 
 39
-00:01:39,282 --> 00:01:40,822
+00:01:41,682 --> 00:01:43,222
 Then did it always work?
 
 40
-00:01:40,822 --> 00:01:41,402
+00:01:43,222 --> 00:01:43,802
 No.
 
 41
-00:01:41,682 --> 00:01:43,562
+00:01:44,082 --> 00:01:45,962
 Four times, it was skipped.
 
 42
-00:01:43,682 --> 00:01:46,982
+00:01:46,082 --> 00:01:49,382
 So this is a bad day,
 an operating deviation.
 
 43
-00:01:47,202 --> 00:01:50,182
+00:01:49,602 --> 00:01:52,582
 By the way, those four weren't
 in the auditor's sample.
 
 44
-00:01:50,182 --> 00:01:51,302
+00:01:52,582 --> 00:01:53,702
 They count anyway.
 
 45
-00:01:51,622 --> 00:01:55,742
+00:01:54,022 --> 00:01:58,142
 Once you know that a control failed,
 a clean sample can't undo it.
 
 46
-00:01:56,547 --> 00:01:57,407
+00:01:58,947 --> 00:01:59,807
 Number two.
 
 47
-00:01:57,407 --> 00:01:59,769
+00:01:59,807 --> 00:02:02,169
 When a critical security patch comes out,
 
 48
-00:01:59,769 --> 00:02:02,607
+00:02:02,169 --> 00:02:05,007
 Polar promises to have
 it on within 7 days.
 
 49
-00:02:02,607 --> 00:02:06,407
+00:02:05,007 --> 00:02:08,807
 And it has a patch day, the
 second Tuesday of every month.
 
 50
-00:02:06,407 --> 00:02:10,767
+00:02:08,807 --> 00:02:13,167
 It never missed one all year, and
 a manager signed off every time.
 
 51
-00:02:10,767 --> 00:02:12,607
+00:02:13,167 --> 00:02:15,007
 So where's the finding?
 
 52
-00:02:12,607 --> 00:02:16,487
+00:02:15,007 --> 00:02:18,887
 Say that a patch comes out on the
 Wednesday, one day after patch day.
 
 53
-00:02:16,487 --> 00:02:17,907
+00:02:18,887 --> 00:02:20,307
 Here are the 7 days.
 
 54
-00:02:17,907 --> 00:02:20,127
+00:02:20,307 --> 00:02:22,527
 And here's how long it sits there.
 
 55
-00:02:20,127 --> 00:02:22,127
+00:02:22,527 --> 00:02:24,527
 It goes in after 27.
 
 56
-00:02:22,127 --> 00:02:23,727
+00:02:24,527 --> 00:02:26,127
 So, the first question.
 
 57
-00:02:23,727 --> 00:02:27,107
+00:02:26,127 --> 00:02:29,507
 If every patch day went
 perfectly, would it be enough?
 
 58
-00:02:27,107 --> 00:02:27,707
+00:02:29,507 --> 00:02:30,107
 No.
 
 59
-00:02:27,707 --> 00:02:29,687
+00:02:30,107 --> 00:02:32,087
 Most patches would still be late.
 
 60
-00:02:29,687 --> 00:02:31,387
+00:02:32,087 --> 00:02:33,787
 That's a design deficiency.
 
 61
-00:02:31,387 --> 00:02:33,887
+00:02:33,787 --> 00:02:36,287
 And notice that nobody did anything wrong.
 
 62
-00:02:33,887 --> 00:02:38,287
+00:02:36,287 --> 00:02:40,687
 You can test this control all
 year, and never find one mistake.
 
 63
-00:02:38,287 --> 00:02:40,207
+00:02:40,687 --> 00:02:42,607
 The problem isn't how they do it.
 
 64
-00:02:40,207 --> 00:02:41,427
+00:02:42,607 --> 00:02:43,827
 It's how seldom.
 
 65
-00:02:42,254 --> 00:02:43,934
+00:02:44,654 --> 00:02:46,334
 Number three might sound familiar.
 
 66
-00:02:43,934 --> 00:02:46,558
+00:02:46,334 --> 00:02:48,958
 A bookkeeper at one of
 Polar's customers quit,
 
 67
-00:02:46,558 --> 00:02:48,574
+00:02:48,958 --> 00:02:50,974
 and the old login still works.
 
 68
-00:02:48,574 --> 00:02:49,694
+00:02:50,974 --> 00:02:52,094
 That looks terrible.
 
 69
-00:02:49,694 --> 00:02:50,674
+00:02:52,094 --> 00:02:53,074
 Which one is it?
 
 70
-00:02:51,892 --> 00:02:53,552
+00:02:54,292 --> 00:02:55,952
 Well, whose control is it?
 
 71
-00:02:53,552 --> 00:02:57,332
+00:02:55,952 --> 00:02:59,732
 Polar's description says that customers
 have to remove their own people.
 
 72
-00:02:57,332 --> 00:03:01,112
+00:02:59,732 --> 00:03:03,512
 It's a complementary user entity
 control, the customer's part of the job.
 
 73
-00:03:01,112 --> 00:03:03,592
+00:03:03,512 --> 00:03:05,992
 So did a control at Polar work badly?
 
 74
-00:03:03,592 --> 00:03:04,232
+00:03:05,992 --> 00:03:06,632
 No.
 
 75
-00:03:04,232 --> 00:03:07,378
+00:03:06,632 --> 00:03:09,778
 Polar's controls would be enough,
 if the customer did its part,
 
 76
-00:03:07,378 --> 00:03:09,772
+00:03:09,778 --> 00:03:12,172
 and the report says
 that it counts on that.
 
 77
-00:03:09,772 --> 00:03:12,632
+00:03:12,172 --> 00:03:15,032
 And Polar's controls did
 what they were built to do.
 
 78
-00:03:12,632 --> 00:03:14,872
+00:03:15,032 --> 00:03:17,272
 So for Polar, it's neither one.
 
 79
-00:03:14,872 --> 00:03:18,452
+00:03:17,272 --> 00:03:20,852
 It's the customer's bad day, and
 that customer has some work to do.
 
 80
-00:03:19,239 --> 00:03:21,257
+00:03:21,639 --> 00:03:23,657
 And number four, which is the tricky one.
 
 81
-00:03:21,257 --> 00:03:24,602
+00:03:23,657 --> 00:03:27,002
 When a customer reports something
 that might be a security problem,
 
 82
-00:03:24,602 --> 00:03:27,757
+00:03:27,002 --> 00:03:30,157
 support has one hour to send
 it on to the security team.
 
 83
-00:03:27,917 --> 00:03:30,717
+00:03:30,317 --> 00:03:33,117
 The auditors tested 25 of those tickets.
 
 84
-00:03:30,717 --> 00:03:32,417
+00:03:33,117 --> 00:03:34,817
 23 were on time.
 
 85
-00:03:32,577 --> 00:03:34,637
+00:03:34,977 --> 00:03:37,037
 Two were late, by quite a lot.
 
 86
-00:03:34,957 --> 00:03:37,657
+00:03:37,357 --> 00:03:40,057
 One took three hours,
 and the other took five.
 
 87
-00:03:37,757 --> 00:03:40,537
+00:03:40,157 --> 00:03:42,937
 So, would it be enough,
 if it always worked?
 
 88
-00:03:40,537 --> 00:03:41,137
+00:03:42,937 --> 00:03:43,537
 Sure.
 
 89
-00:03:41,137 --> 00:03:42,217
+00:03:43,537 --> 00:03:44,617
 One hour's fine.
 
 90
-00:03:42,217 --> 00:03:43,377
+00:03:44,617 --> 00:03:45,777
 Did it always work?
 
 91
-00:03:43,377 --> 00:03:44,897
+00:03:45,777 --> 00:03:47,297
 No, twice it didn't.
 
 92
-00:03:44,897 --> 00:03:45,817
+00:03:47,297 --> 00:03:48,217
 A bad day.
 
 93
-00:03:45,817 --> 00:03:47,357
+00:03:48,217 --> 00:03:49,757
 Well, two bad days.
 
 94
-00:03:47,969 --> 00:03:49,689
+00:03:50,369 --> 00:03:52,089
 But we haven't asked why yet.
 
 95
-00:03:49,689 --> 00:03:51,789
+00:03:52,089 --> 00:03:54,189
 So put all 25 on a clock.
 
 96
-00:03:51,789 --> 00:03:54,509
+00:03:54,189 --> 00:03:56,909
 These came in during the day,
 and here are the two late ones.
 
 97
-00:03:54,509 --> 00:03:55,429
+00:03:56,909 --> 00:03:57,829
 What do you see?
 
 98
-00:03:56,328 --> 00:03:58,228
+00:03:58,728 --> 00:04:00,628
 The support manager explains it.
 
 99
-00:03:58,228 --> 00:04:00,588
+00:04:00,628 --> 00:04:02,988
 At night, nobody watches the queue.
 
 100
-00:04:00,588 --> 00:04:02,428
+00:04:02,988 --> 00:04:04,828
 A ticket that comes in at 2 a.m.
 
 101
-00:04:02,428 --> 00:04:04,108
+00:04:04,828 --> 00:04:06,508
 just waits for the morning.
 
 102
-00:04:04,108 --> 00:04:06,568
+00:04:06,508 --> 00:04:08,968
 So this isn't two people who slipped.
 
 103
-00:04:06,568 --> 00:04:09,228
+00:04:08,968 --> 00:04:11,628
 Every ticket that comes
 in at night will be late.
 
 104
-00:04:09,228 --> 00:04:10,908
+00:04:11,628 --> 00:04:13,308
 Now ask the first question again.
 
 105
-00:04:11,268 --> 00:04:15,260
+00:04:13,668 --> 00:04:17,660
 If support does this job perfectly,
 exactly the way it's set up today,
 
 106
-00:04:15,260 --> 00:04:16,728
+00:04:17,660 --> 00:04:19,128
 would it be enough?
 
 107
-00:04:16,888 --> 00:04:17,508
+00:04:19,288 --> 00:04:19,908
 No.
 
 108
-00:04:17,508 --> 00:04:22,328
+00:04:19,908 --> 00:04:24,728
 There was never a chance, because the
 promise is one hour, day and night.
 
 109
-00:04:22,548 --> 00:04:26,668
+00:04:24,948 --> 00:04:29,068
 So these two deviations really
 point to a design deficiency.
 
 110
-00:04:26,668 --> 00:04:30,768
+00:04:29,068 --> 00:04:33,168
 That's why you find the cause of
 every deviation before you sort it.
 
 111
-00:04:30,968 --> 00:04:33,102
+00:04:33,368 --> 00:04:35,502
 Two late tickets looked like two mistakes,
 
 112
-00:04:33,102 --> 00:04:35,388
+00:04:35,502 --> 00:04:37,788
 and they were one missing night shift.
 
 113
-00:04:36,400 --> 00:04:38,120
+00:04:38,800 --> 00:04:40,520
 So who cares which one it is?
 
 114
-00:04:38,120 --> 00:04:40,220
+00:04:40,520 --> 00:04:42,620
 Whoever has to fix it, for a start.
 
 115
-00:04:40,220 --> 00:04:42,400
+00:04:42,620 --> 00:04:44,800
 A new battery doesn't
 help an empty kitchen.
 
 116
-00:04:42,540 --> 00:04:44,080
+00:04:44,940 --> 00:04:46,480
 And it changes the report.
 
 117
-00:04:44,280 --> 00:04:48,500
+00:04:46,680 --> 00:04:50,900
 Say that no other control covers for
 this one, so the criterion isn't met.
 
 118
-00:04:48,720 --> 00:04:51,267
+00:04:51,120 --> 00:04:53,667
 In a Type 2 report, there's
 an opinion on the design,
 
 119
-00:04:51,267 --> 00:04:53,600
+00:04:53,667 --> 00:04:56,000
 and another on how the controls operated.
 
 120
-00:04:53,860 --> 00:04:57,960
+00:04:56,260 --> 00:05:00,360
 A bad day leaves the design alone,
 and changes the opinion on operation.
 
 121
-00:04:58,160 --> 00:05:01,380
+00:05:00,560 --> 00:05:03,780
 Bad design changes the first
 one, and the second one too.
 
 122
-00:05:01,580 --> 00:05:02,480
+00:05:03,980 --> 00:05:04,880
 Why both?
 
 123
-00:05:02,480 --> 00:05:04,786
+00:05:04,880 --> 00:05:07,186
 Because a control that
 isn't enough on its best
 
 124
-00:05:04,786 --> 00:05:07,060
+00:05:07,186 --> 00:05:09,460
 day can't have done the job on any day.
 
 125
-00:05:07,180 --> 00:05:11,060
+00:05:09,580 --> 00:05:13,460
 And in a Type 1 report, nobody
 tests how the controls operated,
 
 126
-00:05:11,060 --> 00:05:14,300
+00:05:13,460 --> 00:05:16,700
 so of the two, only bad
 design can show up there.
 
 127
-00:05:15,229 --> 00:05:16,669
+00:05:17,629 --> 00:05:19,069
 Let's go through them once more.
 
 128
-00:05:16,669 --> 00:05:18,549
+00:05:19,069 --> 00:05:20,949
 Four rules with no approval.
 
 129
-00:05:18,549 --> 00:05:22,329
+00:05:20,949 --> 00:05:24,729
 The control's good, and it was skipped,
 so that's an operating deviation.
 
 130
-00:05:22,329 --> 00:05:24,049
+00:05:24,729 --> 00:05:26,449
 A patch day once a month.
 
 131
-00:05:24,049 --> 00:05:27,349
+00:05:26,449 --> 00:05:29,749
 It was never missed, and it
 can't keep a promise of 7 days,
 
 132
-00:05:27,349 --> 00:05:29,289
+00:05:29,749 --> 00:05:31,689
 so it's a design deficiency.
 
 133
-00:05:29,429 --> 00:05:31,189
+00:05:31,829 --> 00:05:33,589
 The customer's old bookkeeper.
 
 134
-00:05:31,189 --> 00:05:33,609
+00:05:33,589 --> 00:05:36,009
 That's not Polar's
 control, so it's neither.
 
 135
-00:05:33,609 --> 00:05:34,769
+00:05:36,009 --> 00:05:37,169
 And the late tickets.
 
 136
-00:05:34,769 --> 00:05:37,929
+00:05:37,169 --> 00:05:40,329
 They looked like deviations,
 until somebody asked why.
 
 137
-00:05:38,841 --> 00:05:40,234
+00:05:41,241 --> 00:05:42,634
 Here's one from the chapters.
 
 138
-00:05:40,234 --> 00:05:43,114
+00:05:42,634 --> 00:05:45,514
 This time it's Bear, and there
 are four findings again.
 
 139
-00:05:43,114 --> 00:05:44,694
+00:05:45,514 --> 00:05:47,094
 Only one of them is a bad day.
 
 140
-00:05:44,694 --> 00:05:46,654
+00:05:47,094 --> 00:05:49,054
 Stop the video here, and work it out.
 
 141
-00:05:55,523 --> 00:05:57,504
+00:05:57,923 --> 00:05:59,904
 Put the first question to each one.
 
 142
-00:05:57,504 --> 00:06:01,124
+00:05:59,904 --> 00:06:03,524
 A scan that covers the servers, and
 leaves out the network devices?
 
 143
-00:06:01,244 --> 00:06:03,804
+00:06:03,644 --> 00:06:06,204
 Run it perfectly, and it
 still leaves them out.
 
 144
-00:06:03,804 --> 00:06:04,864
+00:06:06,204 --> 00:06:07,264
 That's design.
 
 145
-00:06:04,964 --> 00:06:07,244
+00:06:07,364 --> 00:06:09,644
 No control when somebody changes jobs?
 
 146
-00:06:07,244 --> 00:06:09,424
+00:06:09,644 --> 00:06:11,824
 There's nothing there that
 could have a bad day.
 
 147
-00:06:09,424 --> 00:06:12,184
+00:06:11,824 --> 00:06:14,584
 A missing control is a
 design deficiency too.
 
 148
-00:06:12,184 --> 00:06:14,164
+00:06:14,584 --> 00:06:16,564
 A password with four characters?
 
 149
-00:06:14,164 --> 00:06:17,564
+00:06:16,564 --> 00:06:19,964
 The policy's followed perfectly,
 and the passwords are still weak.
 
 150
-00:06:17,564 --> 00:06:18,604
+00:06:19,964 --> 00:06:21,004
 Design again.
 
 151
-00:06:18,704 --> 00:06:20,104
+00:06:21,104 --> 00:06:22,504
 And the monitoring tool?
 
 152
-00:06:20,104 --> 00:06:22,504
+00:06:22,504 --> 00:06:24,904
 If it had been on all year,
 it would've been enough.
 
 153
-00:06:22,504 --> 00:06:24,684
+00:06:24,904 --> 00:06:27,084
 Somebody switched it off for three weeks.
 
 154
-00:06:24,684 --> 00:06:27,884
+00:06:27,084 --> 00:06:30,284
 So that's the operating
 deviation, and it's the answer.
 
 155
-00:06:28,732 --> 00:06:32,432
+00:06:31,132 --> 00:06:34,832
 So the next time that something
 fails, don't ask who slipped.
 
 156
-00:06:32,432 --> 00:06:34,192
+00:06:34,832 --> 00:06:36,592
 Ask if it could ever have worked.
 
 157
-00:06:34,312 --> 00:06:38,011
+00:06:36,712 --> 00:06:40,411
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 158
-00:06:38,011 --> 00:06:40,312
+00:06:40,411 --> 00:06:42,712
 and more of Polar's findings to sort.
 
 159
-00:06:40,512 --> 00:06:42,740
+00:06:42,912 --> 00:06:45,140
 In the next video, we'll test 25 days,
 
 160
-00:06:42,740 --> 00:06:47,332
+00:06:45,140 --> 00:06:49,732
 find one where nobody did the review,
 and decide whether one is too many.
 
 161
-00:06:47,332 --> 00:06:48,152
+00:06:49,732 --> 00:06:50,552
 See you there.

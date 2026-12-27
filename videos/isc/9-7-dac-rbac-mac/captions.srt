@@ -1,645 +1,645 @@
 1
-00:00:00,661 --> 00:00:04,696
+00:00:03,061 --> 00:00:07,096
 Dev works in sales at Polar Inc.
 On Monday, Dev clicked on a file,
 
 2
-00:00:04,696 --> 00:00:06,201
+00:00:07,096 --> 00:00:08,601
 just to see what it was,
 
 3
-00:00:06,201 --> 00:00:08,981
+00:00:08,601 --> 00:00:11,381
 and found out what everybody
 in the company gets paid.
 
 4
-00:00:09,101 --> 00:00:10,401
+00:00:11,501 --> 00:00:12,801
 Nobody stole a password.
 
 5
-00:00:10,401 --> 00:00:11,541
+00:00:12,801 --> 00:00:13,941
 Nobody broke in.
 
 6
-00:00:11,541 --> 00:00:13,661
+00:00:13,941 --> 00:00:16,061
 And IT didn't make a mistake.
 
 7
-00:00:13,661 --> 00:00:16,821
+00:00:16,061 --> 00:00:19,221
 The system checked whether Dev
 was allowed to open that file,
 
 8
-00:00:16,821 --> 00:00:18,421
+00:00:19,221 --> 00:00:20,821
 and the answer was yes.
 
 9
-00:00:18,521 --> 00:00:20,001
+00:00:20,921 --> 00:00:22,401
 So who said yes?
 
 10
-00:00:20,361 --> 00:00:23,537
+00:00:22,761 --> 00:00:25,937
 In this video, we'll take
 five people and five files,
 
 11
-00:00:23,537 --> 00:00:25,832
+00:00:25,937 --> 00:00:28,232
 and fill in the same grid three times,
 
 12
-00:00:25,832 --> 00:00:28,761
+00:00:28,232 --> 00:00:31,161
 with a different way
 of deciding each time.
 
 13
-00:00:28,761 --> 00:00:30,921
+00:00:31,161 --> 00:00:33,321
 The exam has a name for each one.
 
 14
-00:00:31,658 --> 00:00:35,187
+00:00:34,058 --> 00:00:37,587
 Here are the five people, and
 across the top, five files.
 
 15
-00:00:35,387 --> 00:00:37,410
+00:00:37,787 --> 00:00:39,810
 At Polar today, every file has an owner,
 
 16
-00:00:37,410 --> 00:00:39,567
+00:00:39,810 --> 00:00:41,967
 and the owner decides who gets in.
 
 17
-00:00:39,567 --> 00:00:42,767
+00:00:41,967 --> 00:00:45,167
 Carla runs HR, so payroll's her file.
 
 18
-00:00:42,887 --> 00:00:45,852
+00:00:45,287 --> 00:00:48,252
 She lets Ben see it, because
 he's the controller, and Eve,
 
 19
-00:00:45,852 --> 00:00:47,367
+00:00:48,252 --> 00:00:49,767
 who runs the company.
 
 20
-00:00:47,367 --> 00:00:48,487
+00:00:49,767 --> 00:00:50,887
 That's sensible.
 
 21
-00:00:48,487 --> 00:00:50,968
+00:00:50,887 --> 00:00:53,368
 And in March, Dev had a
 question about a commission,
 
 22
-00:00:50,968 --> 00:00:53,327
+00:00:53,368 --> 00:00:55,727
 so she shared the file for the afternoon.
 
 23
-00:00:53,327 --> 00:00:54,727
+00:00:55,727 --> 00:00:57,127
 She forgot to take it back.
 
 24
-00:00:54,987 --> 00:00:58,307
+00:00:57,387 --> 00:01:00,707
 Now let everybody else do the
 same with their own files.
 
 25
-00:00:58,307 --> 00:01:00,567
+00:01:00,707 --> 00:01:02,967
 Somebody asks, and you say sure.
 
 26
-00:01:00,567 --> 00:01:04,807
+00:01:02,967 --> 00:01:07,207
 That's 19 out of 25, and
 nobody ever decided on 19.
 
 27
-00:01:04,987 --> 00:01:08,367
+00:01:07,387 --> 00:01:10,767
 This is called discretionary
 access control, or DAC.
 
 28
-00:01:08,487 --> 00:01:12,587
+00:01:10,887 --> 00:01:14,987
 It's quick, and it's flexible, so
 it can be fine for a small office.
 
 29
-00:01:12,587 --> 00:01:15,147
+00:01:14,987 --> 00:01:17,547
 But every owner only sees one column.
 
 30
-00:01:15,147 --> 00:01:16,987
+00:01:17,547 --> 00:01:19,387
 Nobody's looking at the whole grid.
 
 31
-00:01:17,872 --> 00:01:19,392
+00:01:20,272 --> 00:01:21,792
 So Polar starts again.
 
 32
-00:01:19,392 --> 00:01:21,492
+00:01:21,792 --> 00:01:23,892
 This time, nobody hands out files.
 
 33
-00:01:21,492 --> 00:01:25,172
+00:01:23,892 --> 00:01:27,572
 They describe the jobs first,
 and each job gets what it needs.
 
 34
-00:01:25,172 --> 00:01:28,352
+00:01:27,572 --> 00:01:30,752
 That's role-based access control, or RBAC.
 
 35
-00:01:28,572 --> 00:01:30,432
+00:01:30,972 --> 00:01:32,832
 An accountant enters journal entries.
 
 36
-00:01:30,432 --> 00:01:33,892
+00:01:32,832 --> 00:01:36,292
 The controller approves them, and
 can look at payroll and contracts.
 
 37
-00:01:34,272 --> 00:01:35,692
+00:01:36,672 --> 00:01:38,092
 HR changes payroll.
 
 38
-00:01:35,792 --> 00:01:38,832
+00:01:38,192 --> 00:01:41,232
 Sales has the customer list,
 and can read the contracts.
 
 39
-00:01:38,932 --> 00:01:42,232
+00:01:41,332 --> 00:01:44,632
 And the chief executive reads the
 contracts, and keeps the minutes.
 
 40
-00:01:42,332 --> 00:01:44,092
+00:01:44,732 --> 00:01:46,492
 That's 9 out of 25.
 
 41
-00:01:44,332 --> 00:01:45,372
+00:01:46,732 --> 00:01:47,772
 Now look at Dev.
 
 42
-00:01:45,472 --> 00:01:48,377
+00:01:47,872 --> 00:01:50,777
 Payroll isn't there, because
 nobody in sales needs it,
 
 43
-00:01:48,377 --> 00:01:50,572
+00:01:50,777 --> 00:01:52,972
 and Dev only gets what sales gets.
 
 44
-00:01:50,732 --> 00:01:52,152
+00:01:53,132 --> 00:01:54,552
 And look at the first column.
 
 45
-00:01:52,332 --> 00:01:54,912
+00:01:54,732 --> 00:01:57,312
 One role enters, and another one approves.
 
 46
-00:01:54,912 --> 00:01:56,931
+00:01:57,312 --> 00:01:59,331
 So the roles keep those two duties apart,
 
 47
-00:01:56,931 --> 00:01:59,012
+00:01:59,331 --> 00:02:01,412
 without anybody having to remember.
 
 48
-00:01:59,212 --> 00:02:01,292
+00:02:01,612 --> 00:02:03,692
 Most business systems work this way.
 
 49
-00:02:02,165 --> 00:02:05,305
+00:02:04,565 --> 00:02:07,705
 But a role is only as good as the
 last time somebody updated it.
 
 50
-00:02:05,465 --> 00:02:06,105
+00:02:07,865 --> 00:02:08,505
 Take Ana.
 
 51
-00:02:06,105 --> 00:02:08,168
+00:02:08,505 --> 00:02:10,568
 When she joins, she gets
 the accounting role,
 
 52
-00:02:08,168 --> 00:02:11,345
+00:02:10,568 --> 00:02:13,745
 because somebody asked for it,
 and somebody else approved it.
 
 53
-00:02:11,345 --> 00:02:13,465
+00:02:13,745 --> 00:02:15,865
 Two years later, she moves to sales.
 
 54
-00:02:13,465 --> 00:02:16,348
+00:02:15,865 --> 00:02:18,748
 She needs the sales role on the
 first day, or she can't work,
 
 55
-00:02:16,348 --> 00:02:17,725
+00:02:18,748 --> 00:02:20,125
 so she'll ask for it.
 
 56
-00:02:17,865 --> 00:02:20,245
+00:02:20,265 --> 00:02:22,645
 Will she ask you to take the old one away?
 
 57
-00:02:20,943 --> 00:02:21,843
+00:02:23,343 --> 00:02:24,243
 Probably not.
 
 58
-00:02:21,843 --> 00:02:23,263
+00:02:24,243 --> 00:02:25,663
 So nobody does.
 
 59
-00:02:23,263 --> 00:02:26,143
+00:02:25,663 --> 00:02:28,543
 Now she can make a sale, and
 enter the journal entry for it.
 
 60
-00:02:26,463 --> 00:02:29,503
+00:02:28,863 --> 00:02:31,903
 That's how people collect
 access, one job at a time.
 
 61
-00:02:29,503 --> 00:02:32,050
+00:02:31,903 --> 00:02:34,450
 So every quarter, each
 manager looks at a list,
 
 62
-00:02:32,050 --> 00:02:34,003
+00:02:34,450 --> 00:02:36,403
 and says who still needs what.
 
 63
-00:02:34,003 --> 00:02:37,083
+00:02:36,403 --> 00:02:39,483
 And when somebody leaves,
 all of it goes, promptly.
 
 64
-00:02:37,972 --> 00:02:39,052
+00:02:40,372 --> 00:02:41,452
 Now the third one.
 
 65
-00:02:39,052 --> 00:02:41,425
+00:02:41,452 --> 00:02:43,825
 Let's say that Polar works
 on a defense contract,
 
 66
-00:02:41,425 --> 00:02:43,912
+00:02:43,825 --> 00:02:46,312
 and it has to follow
 the government's rules.
 
 67
-00:02:44,032 --> 00:02:45,632
+00:02:46,432 --> 00:02:48,032
 Every file gets a label.
 
 68
-00:02:45,632 --> 00:02:48,032
+00:02:48,032 --> 00:02:50,432
 Confidential, secret, or top secret.
 
 69
-00:02:48,312 --> 00:02:51,212
+00:02:50,712 --> 00:02:53,612
 And every person gets a
 clearance, with the same words.
 
 70
-00:02:51,452 --> 00:02:54,132
+00:02:53,852 --> 00:02:56,532
 When you open a file, the
 system compares the two.
 
 71
-00:02:54,132 --> 00:02:57,252
+00:02:56,532 --> 00:02:59,652
 If your clearance is at least as
 high as the label, you're in.
 
 72
-00:02:57,252 --> 00:02:58,652
+00:02:59,652 --> 00:03:01,052
 If not, you're out.
 
 73
-00:02:58,872 --> 00:03:00,012
+00:03:01,272 --> 00:03:02,412
 See the shape it makes?
 
 74
-00:03:00,012 --> 00:03:01,192
+00:03:02,412 --> 00:03:03,592
 It's a staircase.
 
 75
-00:03:01,412 --> 00:03:04,812
+00:03:03,812 --> 00:03:07,212
 Now, can Carla share payroll
 with Dev for the afternoon?
 
 76
-00:03:05,569 --> 00:03:06,269
+00:03:07,969 --> 00:03:08,669
 She can't.
 
 77
-00:03:06,269 --> 00:03:08,169
+00:03:08,669 --> 00:03:10,569
 It's her file, and it doesn't matter.
 
 78
-00:03:08,169 --> 00:03:11,089
+00:03:10,569 --> 00:03:13,489
 She can't change the label,
 and neither can Dev's boss.
 
 79
-00:03:11,089 --> 00:03:13,929
+00:03:13,489 --> 00:03:16,329
 That's mandatory access control, or MAC.
 
 80
-00:03:13,929 --> 00:03:15,689
+00:03:16,329 --> 00:03:18,089
 The central policy decides.
 
 81
-00:03:15,689 --> 00:03:18,405
+00:03:18,089 --> 00:03:20,805
 It's the strictest of the
 three, and for most businesses,
 
 82
-00:03:18,405 --> 00:03:19,789
+00:03:20,805 --> 00:03:22,189
 it would be too much.
 
 83
-00:03:20,664 --> 00:03:21,937
+00:03:23,064 --> 00:03:24,337
 Whichever way you decide,
 
 84
-00:03:21,937 --> 00:03:24,764
+00:03:24,337 --> 00:03:27,164
 there are two questions to
 ask about every square.
 
 85
-00:03:24,764 --> 00:03:27,764
+00:03:27,164 --> 00:03:30,164
 The exam has a name for each,
 and it likes to swap them.
 
 86
-00:03:27,864 --> 00:03:29,724
+00:03:30,264 --> 00:03:32,124
 The first is need to know.
 
 87
-00:03:29,724 --> 00:03:31,464
+00:03:32,124 --> 00:03:33,864
 Which information can you see?
 
 88
-00:03:31,624 --> 00:03:35,664
+00:03:34,024 --> 00:03:38,064
 Say that HR has four people, and
 each one supports a few departments.
 
 89
-00:03:35,664 --> 00:03:38,260
+00:03:38,064 --> 00:03:40,660
 If they can only open the
 files for those departments,
 
 90
-00:03:38,260 --> 00:03:39,604
+00:03:40,660 --> 00:03:42,004
 that's need to know.
 
 91
-00:03:39,784 --> 00:03:41,844
+00:03:42,184 --> 00:03:44,244
 The second is least privilege.
 
 92
-00:03:41,844 --> 00:03:43,104
+00:03:44,244 --> 00:03:45,504
 How much can you do?
 
 93
-00:03:43,104 --> 00:03:46,025
+00:03:45,504 --> 00:03:48,425
 If they can update a file, but
 they can't approve a raise,
 
 94
-00:03:46,025 --> 00:03:47,504
+00:03:48,425 --> 00:03:49,904
 that's least privilege.
 
 95
-00:03:47,504 --> 00:03:50,844
+00:03:49,904 --> 00:03:53,244
 So one picks the square, and the
 other says what's written in it.
 
 96
-00:03:50,844 --> 00:03:53,564
+00:03:53,244 --> 00:03:55,964
 And there's a third word
 to know, allowlisting.
 
 97
-00:03:53,564 --> 00:03:57,332
+00:03:55,964 --> 00:03:59,732
 That's a list of what's approved,
 such as programs or email senders,
 
 98
-00:03:57,332 --> 00:03:59,424
+00:03:59,732 --> 00:04:01,824
 and everything else is blocked.
 
 99
-00:04:00,280 --> 00:04:02,060
+00:04:02,680 --> 00:04:04,460
 How would you check any of this?
 
 100
-00:04:02,060 --> 00:04:03,440
+00:04:04,460 --> 00:04:05,840
 Don't start with the policy.
 
 101
-00:04:03,440 --> 00:04:04,620
+00:04:05,840 --> 00:04:07,020
 Start with the file.
 
 102
-00:04:04,620 --> 00:04:08,480
+00:04:07,020 --> 00:04:10,880
 Behind every file, there's an
 access control list, or ACL.
 
 103
-00:04:08,480 --> 00:04:10,771
+00:04:10,880 --> 00:04:13,171
 It says who can get in,
 and what they can do,
 
 104
-00:04:10,771 --> 00:04:13,660
+00:04:13,171 --> 00:04:16,060
 and the system reads it
 each time somebody clicks.
 
 105
-00:04:13,660 --> 00:04:17,140
+00:04:16,060 --> 00:04:19,540
 So have the system print the one
 for payroll, while you watch.
 
 106
-00:04:17,240 --> 00:04:20,620
+00:04:19,640 --> 00:04:23,020
 Carla, Ben, Dev, Eve, and nobody else.
 
 107
-00:04:20,760 --> 00:04:23,540
+00:04:23,160 --> 00:04:25,940
 Then put it next to the
 roles that Polar approved.
 
 108
-00:04:23,540 --> 00:04:25,520
+00:04:25,940 --> 00:04:27,920
 Carla matches, and Ben matches.
 
 109
-00:04:25,520 --> 00:04:26,360
+00:04:27,920 --> 00:04:28,760
 And Dev?
 
 110
-00:04:26,360 --> 00:04:27,760
+00:04:28,760 --> 00:04:30,160
 Sales has no payroll.
 
 111
-00:04:27,760 --> 00:04:29,760
+00:04:30,160 --> 00:04:32,160
 And neither does the chief executive.
 
 112
-00:04:29,760 --> 00:04:31,040
+00:04:32,160 --> 00:04:33,440
 Maybe Eve should have it.
 
 113
-00:04:31,040 --> 00:04:33,960
+00:04:33,440 --> 00:04:36,360
 But then somebody approves it,
 and it goes into the role.
 
 114
-00:04:33,960 --> 00:04:37,120
+00:04:36,360 --> 00:04:39,520
 Until then, you've got two
 exceptions on one file.
 
 115
-00:04:38,032 --> 00:04:40,872
+00:04:40,432 --> 00:04:43,272
 So when you get one of these,
 find out who's deciding.
 
 116
-00:04:40,872 --> 00:04:43,572
+00:04:43,272 --> 00:04:45,972
 If it's the person who owns
 the file, it's discretionary.
 
 117
-00:04:43,572 --> 00:04:46,032
+00:04:45,972 --> 00:04:48,432
 If it comes with the job, it's role-based.
 
 118
-00:04:46,032 --> 00:04:50,252
+00:04:48,432 --> 00:04:52,652
 If it's a label and a clearance, and
 nobody can change it, it's mandatory.
 
 119
-00:04:50,512 --> 00:04:53,472
+00:04:52,912 --> 00:04:55,872
 Then, which information you
 can see is need to know.
 
 120
-00:04:53,472 --> 00:04:56,152
+00:04:55,872 --> 00:04:58,552
 And how much you can do
 with it is least privilege.
 
 121
-00:04:57,020 --> 00:04:58,300
+00:04:59,420 --> 00:05:00,700
 Here's one from the chapter.
 
 122
-00:04:58,300 --> 00:05:02,513
+00:05:00,700 --> 00:05:04,913
 It's an architecture firm with a shared
 drive, and it wants two answers:
 
 123
-00:05:02,513 --> 00:05:05,720
+00:05:04,913 --> 00:05:08,120
 how access works now, and
 which idea got ignored.
 
 124
-00:05:05,720 --> 00:05:06,960
+00:05:08,120 --> 00:05:09,360
 Take them one at a time.
 
 125
-00:05:06,960 --> 00:05:08,960
+00:05:09,360 --> 00:05:11,360
 Stop the video here, and work it out.
 
 126
-00:05:17,817 --> 00:05:21,317
+00:05:20,217 --> 00:05:23,717
 Each architect decides about their
 own files, so the owner's deciding.
 
 127
-00:05:21,317 --> 00:05:22,677
+00:05:23,717 --> 00:05:25,077
 That's discretionary.
 
 128
-00:05:22,857 --> 00:05:26,777
+00:05:25,257 --> 00:05:29,177
 And everybody can open contracts
 that only the project teams need.
 
 129
-00:05:26,777 --> 00:05:29,597
+00:05:29,177 --> 00:05:31,997
 That's about which information,
 so it's need to know.
 
 130
-00:05:29,597 --> 00:05:31,477
+00:05:31,997 --> 00:05:33,877
 Discretionary, and need to know.
 
 131
-00:05:31,677 --> 00:05:33,478
+00:05:34,077 --> 00:05:35,878
 This one has the first half right,
 
 132
-00:05:33,478 --> 00:05:37,017
+00:05:35,878 --> 00:05:39,417
 but allowlisting is a list of
 approved things, like programs.
 
 133
-00:05:37,237 --> 00:05:39,997
+00:05:39,637 --> 00:05:42,397
 It doesn't say which
 person sees which file.
 
 134
-00:05:39,997 --> 00:05:42,637
+00:05:42,397 --> 00:05:45,037
 With role-based access, it
 would come with the job.
 
 135
-00:05:42,637 --> 00:05:45,715
+00:05:45,037 --> 00:05:48,115
 And for mandatory access, you'd
 need labels and clearances,
 
 136
-00:05:45,715 --> 00:05:48,117
+00:05:48,115 --> 00:05:50,517
 and nobody could give their files away.
 
 137
-00:05:49,055 --> 00:05:49,795
+00:05:51,455 --> 00:05:52,195
 And Dev?
 
 138
-00:05:49,795 --> 00:05:51,359
+00:05:52,195 --> 00:05:53,759
 Somebody at Polar took the file back,
 
 139
-00:05:51,359 --> 00:05:53,735
+00:05:53,759 --> 00:05:56,135
 and then went to look at
 the rest of the column.
 
 140
-00:05:53,855 --> 00:05:56,438
+00:05:56,255 --> 00:05:58,838
 The full chapter is free on cpabear.com,
 
 141
-00:05:56,438 --> 00:05:59,695
+00:05:58,838 --> 00:06:02,095
 along with practice
 questions on all of this.
 
 142
-00:05:59,695 --> 00:06:02,495
+00:06:02,095 --> 00:06:04,895
 All of this works while the
 files stay inside the company.
 
 143
-00:06:02,495 --> 00:06:04,575
+00:06:04,895 --> 00:06:06,975
 In the next video, they're
 on somebody's own phone,
 
 144
-00:06:04,575 --> 00:06:06,415
+00:06:06,975 --> 00:06:08,815
 and the phone's in the back of a taxi.
 
 145
-00:06:06,415 --> 00:06:07,255
+00:06:08,815 --> 00:06:09,655
 See you there.

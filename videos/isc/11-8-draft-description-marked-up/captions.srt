@@ -1,730 +1,730 @@
 1
-00:00:00,613 --> 00:00:02,813
+00:00:03,013 --> 00:00:05,213
 Here's how Polar describes its own system.
 
 2
-00:00:02,813 --> 00:00:04,153
+00:00:05,213 --> 00:00:06,553
 No incidents this year.
 
 3
-00:00:04,153 --> 00:00:05,153
+00:00:06,553 --> 00:00:07,553
 No changes.
 
 4
-00:00:05,153 --> 00:00:06,433
+00:00:07,553 --> 00:00:08,833
 Bank-grade security.
 
 5
-00:00:06,433 --> 00:00:07,593
+00:00:08,833 --> 00:00:09,993
 It all sounds fine.
 
 6
-00:00:07,693 --> 00:00:11,546
+00:00:10,093 --> 00:00:13,946
 Polar sells accounting software
 that 1,850 businesses run on,
 
 7
-00:00:11,546 --> 00:00:14,433
+00:00:13,946 --> 00:00:16,833
 and those customers want a SOC 2 report.
 
 8
-00:00:14,573 --> 00:00:16,497
+00:00:16,973 --> 00:00:18,897
 Before anybody can give them one,
 
 9
-00:00:16,497 --> 00:00:20,973
+00:00:18,897 --> 00:00:23,373
 management has to describe the system
 in writing, and this is its draft.
 
 10
-00:00:21,173 --> 00:00:23,033
+00:00:23,573 --> 00:00:25,433
 Then the auditors went and looked.
 
 11
-00:00:23,213 --> 00:00:26,519
+00:00:25,613 --> 00:00:28,919
 In this video, we'll read Polar's
 draft one line at a time,
 
 12
-00:00:26,519 --> 00:00:30,833
+00:00:28,919 --> 00:00:33,233
 beside what the auditors found, and
 mark every line that has to change.
 
 13
-00:00:31,755 --> 00:00:33,735
+00:00:34,155 --> 00:00:36,135
 AUD showed you how to read a SOC report.
 
 14
-00:00:33,735 --> 00:00:36,575
+00:00:36,135 --> 00:00:38,975
 Here, you're the one who
 examines the system behind it.
 
 15
-00:00:36,575 --> 00:00:38,975
+00:00:38,975 --> 00:00:41,375
 The company's own management
 writes the description,
 
 16
-00:00:38,975 --> 00:00:42,195
+00:00:41,375 --> 00:00:44,595
 and the service auditor, that's
 you, gives an opinion on it.
 
 17
-00:00:42,195 --> 00:00:44,815
+00:00:44,595 --> 00:00:47,215
 So put three questions to every line.
 
 18
-00:00:44,815 --> 00:00:45,995
+00:00:47,215 --> 00:00:48,395
 Can anybody check it?
 
 19
-00:00:45,995 --> 00:00:46,835
+00:00:48,395 --> 00:00:49,235
 Is it true?
 
 20
-00:00:46,835 --> 00:00:48,435
+00:00:49,235 --> 00:00:50,835
 And is anything missing?
 
 21
-00:00:48,635 --> 00:00:52,215
+00:00:51,035 --> 00:00:54,615
 That last one's the hard one, because
 a missing line doesn't look wrong.
 
 22
-00:00:52,455 --> 00:00:56,655
+00:00:54,855 --> 00:00:59,055
 That's why there are nine
 criteria, called DC1 to DC9.
 
 23
-00:00:56,895 --> 00:01:00,575
+00:00:59,295 --> 00:01:02,975
 Three are about the service: what
 it is, what the company promises,
 
 24
-00:01:00,575 --> 00:01:02,295
+00:01:02,975 --> 00:01:04,695
 and what belongs to the system.
 
 25
-00:01:02,475 --> 00:01:04,835
+00:01:04,875 --> 00:01:07,235
 Three are about controls:
 the company's own,
 
 26
-00:01:04,835 --> 00:01:08,135
+00:01:07,235 --> 00:01:10,535
 the ones that customers have to
 do, and the ones at its vendors.
 
 27
-00:01:08,295 --> 00:01:11,395
+00:01:10,695 --> 00:01:13,795
 And three are about what people
 like to leave out: incidents,
 
 28
-00:01:11,395 --> 00:01:14,675
+00:01:13,795 --> 00:01:17,075
 criteria that somebody says
 don't apply, and changes.
 
 29
-00:01:14,815 --> 00:01:16,755
+00:01:17,215 --> 00:01:19,155
 You don't have to memorize
 the numbers today.
 
 30
-00:01:16,755 --> 00:01:18,595
+00:01:19,155 --> 00:01:20,995
 Just watch what each one catches.
 
 31
-00:01:19,456 --> 00:01:20,465
+00:01:21,856 --> 00:01:22,865
 Here's page one.
 
 32
-00:01:20,465 --> 00:01:23,525
+00:01:22,865 --> 00:01:25,925
 It says that Polar provides
 a cloud accounting platform.
 
 33
-00:01:23,725 --> 00:01:27,105
+00:01:26,125 --> 00:01:29,505
 The contracts and the website say
 the same, so that line's fine.
 
 34
-00:01:27,305 --> 00:01:32,145
+00:01:29,705 --> 00:01:34,545
 It promises to be running
 99.95 percent of every month.
 
 35
-00:01:32,145 --> 00:01:36,005
+00:01:34,545 --> 00:01:38,405
 That's a promise to every customer,
 and it has a number that you can test.
 
 36
-00:01:36,105 --> 00:01:36,965
+00:01:38,505 --> 00:01:39,365
 Fine again.
 
 37
-00:01:37,305 --> 00:01:39,025
+00:01:39,705 --> 00:01:41,425
 Now, "bank-grade security."
 
 38
-00:01:39,025 --> 00:01:40,185
+00:01:41,425 --> 00:01:42,585
 What would you test?
 
 39
-00:01:41,427 --> 00:01:42,626
+00:01:43,827 --> 00:01:45,026
 There's nothing to test.
 
 40
-00:01:42,626 --> 00:01:44,571
+00:01:45,026 --> 00:01:46,971
 It's advertising, and a description can't
 
 41
-00:01:44,571 --> 00:01:46,466
+00:01:46,971 --> 00:01:48,866
 have claims that nobody can check.
 
 42
-00:01:46,466 --> 00:01:47,426
+00:01:48,866 --> 00:01:49,826
 So it goes.
 
 43
-00:01:47,566 --> 00:01:48,346
+00:01:49,966 --> 00:01:50,746
 Next line.
 
 44
-00:01:48,746 --> 00:01:51,526
+00:01:51,146 --> 00:01:53,926
 "Our team watches alerts 24 hours a day."
 
 45
-00:01:51,626 --> 00:01:53,846
+00:01:54,026 --> 00:01:56,246
 So the auditors asked for the schedule.
 
 46
-00:01:53,986 --> 00:01:56,108
+00:01:56,386 --> 00:01:58,508
 Polar's own team works weekdays,
 
 47
-00:01:56,108 --> 00:01:59,466
+00:01:58,508 --> 00:02:01,866
 and that covers 50 of
 the 168 hours in a week.
 
 48
-00:01:59,666 --> 00:02:03,826
+00:02:02,066 --> 00:02:06,226
 A company called Sun Bear
 Security covers the other 118.
 
 49
-00:02:03,826 --> 00:02:07,886
+00:02:06,226 --> 00:02:10,286
 That's 70 percent of the time,
 and the draft never mentions it.
 
 50
-00:02:08,166 --> 00:02:10,838
+00:02:10,566 --> 00:02:13,238
 Polar couldn't keep its
 promises without Sun Bear,
 
 51
-00:02:10,838 --> 00:02:12,966
+00:02:13,238 --> 00:02:15,366
 so Sun Bear is part of the story.
 
 52
-00:02:13,066 --> 00:02:14,386
+00:02:15,466 --> 00:02:16,786
 That's DC7.
 
 53
-00:02:14,546 --> 00:02:16,594
+00:02:16,946 --> 00:02:18,994
 Polar has to say what this vendor does,
 
 54
-00:02:16,594 --> 00:02:19,155
+00:02:18,994 --> 00:02:21,555
 which controls it's counting
 on Sun Bear to have,
 
 55
-00:02:19,155 --> 00:02:20,886
+00:02:21,555 --> 00:02:23,286
 and how it checks on them.
 
 56
-00:02:21,006 --> 00:02:22,606
+00:02:23,406 --> 00:02:25,006
 And the last line on the page.
 
 57
-00:02:22,846 --> 00:02:25,386
+00:02:25,246 --> 00:02:27,786
 "Our support tools are
 outside the system."
 
 58
-00:02:25,386 --> 00:02:27,826
+00:02:27,786 --> 00:02:30,226
 But when the auditors
 sat down with support,
 
 59
-00:02:27,826 --> 00:02:31,080
+00:02:30,226 --> 00:02:33,480
 they saw that 24 agents can
 open a customer's ledger,
 
 60
-00:02:31,080 --> 00:02:33,106
+00:02:33,480 --> 00:02:35,506
 once the customer says yes.
 
 61
-00:02:33,306 --> 00:02:36,066
+00:02:35,706 --> 00:02:38,466
 It happened 3,100 times that year.
 
 62
-00:02:36,066 --> 00:02:40,106
+00:02:38,466 --> 00:02:42,506
 If people and tools are needed to
 deliver the service, they're inside.
 
 63
-00:02:40,226 --> 00:02:41,626
+00:02:42,626 --> 00:02:44,026
 That's DC3.
 
 64
-00:02:41,626 --> 00:02:43,354
+00:02:44,026 --> 00:02:45,754
 The billing system can stay out,
 
 65
-00:02:43,354 --> 00:02:46,006
+00:02:45,754 --> 00:02:48,406
 because nobody needs
 it to use the product.
 
 66
-00:02:46,790 --> 00:02:47,683
+00:02:49,190 --> 00:02:50,083
 Page two.
 
 67
-00:02:47,883 --> 00:02:51,523
+00:02:50,283 --> 00:02:53,923
 It starts with, "All changes go
 through our automated pipeline."
 
 68
-00:02:51,523 --> 00:02:52,723
+00:02:53,923 --> 00:02:55,123
 That's true today.
 
 69
-00:02:52,723 --> 00:02:56,263
+00:02:55,123 --> 00:02:58,663
 But the auditors looked
 at all 456 changes.
 
 70
-00:02:56,263 --> 00:03:00,303
+00:02:58,663 --> 00:03:02,703
 The first 146 were approved by
 a board that met every week.
 
 71
-00:03:00,423 --> 00:03:04,803
+00:03:02,823 --> 00:03:07,203
 The other 310 went through the
 pipeline, which started on July 1.
 
 72
-00:03:04,803 --> 00:03:07,163
+00:03:07,203 --> 00:03:09,563
 So the line's wrong for half the year.
 
 73
-00:03:07,323 --> 00:03:10,403
+00:03:09,723 --> 00:03:12,803
 And so is the next one,
 "no significant changes."
 
 74
-00:03:10,703 --> 00:03:13,663
+00:03:13,103 --> 00:03:16,063
 This is a big one, and DC9 asks for it.
 
 75
-00:03:13,763 --> 00:03:16,843
+00:03:16,163 --> 00:03:19,243
 Give the date, and say how
 it worked before and after.
 
 76
-00:03:17,143 --> 00:03:19,743
+00:03:19,543 --> 00:03:22,143
 "Firewall rules are
 reviewed every quarter."
 
 77
-00:03:19,743 --> 00:03:22,703
+00:03:22,143 --> 00:03:25,103
 It's in the policy, and
 nobody has ever done one.
 
 78
-00:03:22,903 --> 00:03:24,243
+00:03:25,303 --> 00:03:26,643
 How would you report that?
 
 79
-00:03:24,343 --> 00:03:25,703
+00:03:26,743 --> 00:03:28,103
 It isn't a deviation.
 
 80
-00:03:25,703 --> 00:03:29,643
+00:03:28,103 --> 00:03:32,043
 A deviation is a control that
 slipped, and this one never started.
 
 81
-00:03:29,643 --> 00:03:32,023
+00:03:32,043 --> 00:03:34,423
 It's a false statement, and it comes out.
 
 82
-00:03:32,363 --> 00:03:35,883
+00:03:34,763 --> 00:03:38,283
 Then you ask whether the rest of the
 controls are good enough without it.
 
 83
-00:03:36,003 --> 00:03:37,843
+00:03:38,403 --> 00:03:40,243
 "No significant incidents."
 
 84
-00:03:37,843 --> 00:03:42,278
+00:03:40,243 --> 00:03:44,678
 On March 10, a database update failed,
 the backup site didn't take over,
 
 85
-00:03:42,278 --> 00:03:44,743
+00:03:44,678 --> 00:03:47,143
 and Polar was down for nine hours.
 
 86
-00:03:44,923 --> 00:03:47,803
+00:03:47,323 --> 00:03:50,203
 Now, March has 744 hours.
 
 87
-00:03:47,983 --> 00:03:51,763
+00:03:50,383 --> 00:03:54,163
 How much downtime does
 99.95 percent allow?
 
 88
-00:03:53,011 --> 00:03:54,571
+00:03:55,411 --> 00:03:56,971
 About 22 minutes.
 
 89
-00:03:54,671 --> 00:03:58,831
+00:03:57,071 --> 00:04:01,231
 Polar was down for 540,
 which is over 24 times that.
 
 90
-00:03:58,831 --> 00:04:01,251
+00:04:01,231 --> 00:04:03,651
 Management said that it
 wasn't a security incident.
 
 91
-00:04:01,631 --> 00:04:03,971
+00:04:04,031 --> 00:04:06,371
 But an incident doesn't
 have to be a break-in.
 
 92
-00:04:04,111 --> 00:04:06,882
+00:04:06,511 --> 00:04:09,282
 DC4 covers this one,
 because a control failed,
 
 93
-00:04:06,882 --> 00:04:09,051
+00:04:09,282 --> 00:04:11,451
 and a main promise was broken.
 
 94
-00:04:09,171 --> 00:04:10,351
+00:04:11,571 --> 00:04:12,751
 Either one is enough.
 
 95
-00:04:10,551 --> 00:04:13,551
+00:04:12,951 --> 00:04:15,951
 So say what happened,
 when, and how bad it was,
 
 96
-00:04:13,551 --> 00:04:15,271
+00:04:15,951 --> 00:04:17,671
 and what Polar did about it.
 
 97
-00:04:15,271 --> 00:04:16,071
+00:04:17,671 --> 00:04:18,471
 Two more.
 
 98
-00:04:16,171 --> 00:04:19,751
+00:04:18,571 --> 00:04:22,151
 Polar tells its customers one
 thing: remove people who leave.
 
 99
-00:04:19,931 --> 00:04:22,411
+00:04:22,331 --> 00:04:24,811
 But 420 customers use their own sign-in,
 
 100
-00:04:22,411 --> 00:04:25,471
+00:04:24,811 --> 00:04:27,871
 so Polar skips its
 password checks for them.
 
 101
-00:04:25,631 --> 00:04:29,731
+00:04:28,031 --> 00:04:32,131
 And 610 have made keys that let
 other software into their books.
 
 102
-00:04:29,891 --> 00:04:33,271
+00:04:32,291 --> 00:04:35,671
 Polar's controls only work if
 those customers do their part.
 
 103
-00:04:33,451 --> 00:04:37,671
+00:04:35,851 --> 00:04:40,071
 So DC6 says to tell them, in the
 description, what they have to do.
 
 104
-00:04:37,871 --> 00:04:41,528
+00:04:40,271 --> 00:04:43,928
 Use strong sign-in, give keys
 only to software that needs them,
 
 105
-00:04:41,528 --> 00:04:43,551
+00:04:43,928 --> 00:04:45,951
 and take back the old ones.
 
 106
-00:04:43,551 --> 00:04:44,751
+00:04:45,951 --> 00:04:47,151
 And the last line.
 
 107
-00:04:44,751 --> 00:04:47,231
+00:04:47,151 --> 00:04:49,631
 "Physical access isn't relevant to us."
 
 108
-00:04:47,231 --> 00:04:48,071
+00:04:49,631 --> 00:04:50,471
 Why not?
 
 109
-00:04:48,071 --> 00:04:50,291
+00:04:50,471 --> 00:04:52,691
 Because Kingfisher runs the buildings.
 
 110
-00:04:50,291 --> 00:04:53,511
+00:04:52,691 --> 00:04:55,911
 But a vendor doing the job
 doesn't make the risk go away.
 
 111
-00:04:53,511 --> 00:04:55,611
+00:04:55,911 --> 00:04:58,011
 Neither does a policy against something,
 
 112
-00:04:55,611 --> 00:04:57,931
+00:04:58,011 --> 00:05:00,331
 and neither does having no control at all.
 
 113
-00:04:57,931 --> 00:04:59,451
+00:05:00,331 --> 00:05:01,851
 That last one's a finding.
 
 114
-00:04:59,451 --> 00:05:02,571
+00:05:01,851 --> 00:05:04,971
 The system has servers, so
 somebody has to guard them.
 
 115
-00:05:02,571 --> 00:05:05,971
+00:05:04,971 --> 00:05:08,371
 Here, that's Kingfisher, and
 the description should say so.
 
 116
-00:05:05,971 --> 00:05:07,211
+00:05:08,371 --> 00:05:09,611
 That's DC8.
 
 117
-00:05:08,093 --> 00:05:11,373
+00:05:10,493 --> 00:05:13,773
 So you give all of this to
 Polar, and ask for corrections.
 
 118
-00:05:11,373 --> 00:05:14,753
+00:05:13,773 --> 00:05:17,153
 When Polar fixes a line, your
 report doesn't mention it.
 
 119
-00:05:14,753 --> 00:05:17,213
+00:05:17,153 --> 00:05:19,613
 Nobody needs to know what the draft said.
 
 120
-00:05:17,213 --> 00:05:20,673
+00:05:19,613 --> 00:05:23,073
 But suppose that Polar fixes
 everything except one.
 
 121
-00:05:20,773 --> 00:05:24,493
+00:05:23,173 --> 00:05:26,893
 It says that support isn't part of
 the product, and it won't move.
 
 122
-00:05:24,753 --> 00:05:28,713
+00:05:27,153 --> 00:05:31,113
 That's material, because 24
 people can see customers' books.
 
 123
-00:05:28,713 --> 00:05:31,253
+00:05:31,113 --> 00:05:33,653
 But it stays in one part
 of the description,
 
 124
-00:05:31,253 --> 00:05:33,793
+00:05:33,653 --> 00:05:36,193
 so the opinion on the
 description is qualified.
 
 125
-00:05:33,893 --> 00:05:37,473
+00:05:36,293 --> 00:05:39,873
 If Polar had refused to mention
 Sun Bear, that would be worse.
 
 126
-00:05:37,473 --> 00:05:41,393
+00:05:39,873 --> 00:05:43,793
 It touches the people, the controls,
 and the vendors all at once,
 
 127
-00:05:41,393 --> 00:05:43,713
+00:05:43,793 --> 00:05:46,113
 so you'd likely give an adverse opinion.
 
 128
-00:05:43,713 --> 00:05:46,633
+00:05:46,113 --> 00:05:49,033
 And if it wouldn't accept
 that physical access applies,
 
 129
-00:05:46,633 --> 00:05:48,753
+00:05:49,033 --> 00:05:51,153
 then a whole criterion is missing.
 
 130
-00:05:48,753 --> 00:05:51,293
+00:05:51,153 --> 00:05:53,693
 You'd disclaim an opinion, or withdraw.
 
 131
-00:05:52,180 --> 00:05:53,320
+00:05:54,580 --> 00:05:55,720
 Let's put it together.
 
 132
-00:05:53,320 --> 00:05:56,700
+00:05:55,720 --> 00:05:59,100
 If nobody can check a line,
 it's advertising, so it goes.
 
 133
-00:05:56,820 --> 00:06:00,220
+00:05:59,220 --> 00:06:02,620
 If a control exists only
 in a policy, it goes too.
 
 134
-00:06:00,440 --> 00:06:02,440
+00:06:02,840 --> 00:06:04,840
 Ask who else the service depends on.
 
 135
-00:06:02,440 --> 00:06:04,672
+00:06:04,840 --> 00:06:07,072
 That's how you find the
 vendors, the customers' part,
 
 136
-00:06:04,672 --> 00:06:05,940
+00:06:07,072 --> 00:06:08,340
 and the support desk.
 
 137
-00:06:06,040 --> 00:06:09,700
+00:06:08,440 --> 00:06:12,100
 Ask what happened during the year,
 and go and look at the logs yourself.
 
 138
-00:06:09,800 --> 00:06:13,720
+00:06:12,200 --> 00:06:16,120
 And if the job was given to somebody
 else, the criterion still applies.
 
 139
-00:06:14,582 --> 00:06:16,002
+00:06:16,982 --> 00:06:18,402
 Here's one from the chapters.
 
 140
-00:06:16,002 --> 00:06:18,822
+00:06:18,402 --> 00:06:21,222
 This time it's Bear,
 and its payroll system.
 
 141
-00:06:18,962 --> 00:06:21,456
+00:06:21,362 --> 00:06:23,856
 Take each line, and put
 the first question to it:
 
 142
-00:06:21,456 --> 00:06:23,102
+00:06:23,856 --> 00:06:25,502
 could anybody check this?
 
 143
-00:06:23,242 --> 00:06:25,242
+00:06:25,642 --> 00:06:27,642
 Stop the video here, and work it out.
 
 144
-00:06:34,057 --> 00:06:37,182
+00:06:36,457 --> 00:06:39,582
 There are three things that spoil
 a description by themselves.
 
 145
-00:06:37,182 --> 00:06:40,962
+00:06:39,582 --> 00:06:43,362
 Parts of the system that don't exist,
 controls that nobody performs,
 
 146
-00:06:40,962 --> 00:06:42,782
+00:06:43,362 --> 00:06:45,182
 and claims that nobody can check.
 
 147
-00:06:42,902 --> 00:06:44,282
+00:06:45,302 --> 00:06:46,682
 Encryption at rest?
 
 148
-00:06:44,282 --> 00:06:47,102
+00:06:46,682 --> 00:06:49,502
 You can look at the settings,
 and see who manages the keys.
 
 149
-00:06:47,362 --> 00:06:48,862
+00:06:49,762 --> 00:06:51,262
 Billing outside the system?
 
 150
-00:06:48,862 --> 00:06:49,762
+00:06:51,262 --> 00:06:52,162
 That's fine.
 
 151
-00:06:49,962 --> 00:06:52,702
+00:06:52,362 --> 00:06:55,102
 Saying it clearly is what DC3 asks for.
 
 152
-00:06:52,862 --> 00:06:55,062
+00:06:55,262 --> 00:06:57,462
 Accounts that lock after five tries?
 
 153
-00:06:55,062 --> 00:06:56,242
+00:06:57,462 --> 00:06:58,642
 Sit down and try it.
 
 154
-00:06:56,242 --> 00:06:58,142
+00:06:58,642 --> 00:07:00,542
 But "the most secure in the industry"?
 
 155
-00:06:58,142 --> 00:06:59,382
+00:07:00,542 --> 00:07:01,782
 There's no test for that.
 
 156
-00:06:59,482 --> 00:07:01,842
+00:07:01,882 --> 00:07:04,242
 That's the answer, and it has to come out.
 
 157
-00:07:02,671 --> 00:07:05,339
+00:07:05,071 --> 00:07:07,739
 So when a description sounds
 perfect, read it again,
 
 158
-00:07:05,339 --> 00:07:07,491
+00:07:07,739 --> 00:07:09,891
 and ask what it isn't telling you.
 
 159
-00:07:07,491 --> 00:07:11,103
+00:07:09,891 --> 00:07:13,503
 The full chapter is free on
 cpabear.com, with Polar's whole draft,
 
 160
-00:07:11,103 --> 00:07:14,091
+00:07:13,503 --> 00:07:16,491
 and a simulation where
 you mark one up yourself.
 
 161
-00:07:14,211 --> 00:07:16,416
+00:07:16,611 --> 00:07:18,816
 In the next video, we'll
 follow three complaints,
 
 162
-00:07:16,416 --> 00:07:18,251
+00:07:18,816 --> 00:07:20,651
 and see where each one should go.
 
 163
-00:07:18,251 --> 00:07:19,051
+00:07:20,651 --> 00:07:21,451
 See you there.

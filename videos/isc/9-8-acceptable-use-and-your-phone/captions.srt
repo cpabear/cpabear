@@ -1,588 +1,588 @@
 1
-00:00:00,623 --> 00:00:04,103
+00:00:03,023 --> 00:00:06,503
 It's Friday night, and Theo has
 just left his phone in a taxi.
 
 2
-00:00:04,103 --> 00:00:04,963
+00:00:06,503 --> 00:00:07,363
 It's his own phone.
 
 3
-00:00:04,963 --> 00:00:06,003
+00:00:07,363 --> 00:00:08,403
 He pays the bill.
 
 4
-00:00:06,143 --> 00:00:08,963
+00:00:08,543 --> 00:00:11,363
 But he's a tour manager
 at Illini Entertainment,
 
 5
-00:00:08,963 --> 00:00:11,238
+00:00:11,363 --> 00:00:13,638
 so his work email is on
 it, with the contracts,
 
 6
-00:00:11,238 --> 00:00:13,723
+00:00:13,638 --> 00:00:16,123
 and what every artist
 on the tour gets paid.
 
 7
-00:00:13,843 --> 00:00:16,523
+00:00:16,243 --> 00:00:18,923
 And so are four years of
 pictures of his kids.
 
 8
-00:00:16,523 --> 00:00:17,543
+00:00:18,923 --> 00:00:19,943
 He calls IT.
 
 9
-00:00:17,723 --> 00:00:20,343
+00:00:20,123 --> 00:00:22,743
 They can send a command that
 erases the whole phone.
 
 10
-00:00:20,343 --> 00:00:21,123
+00:00:22,743 --> 00:00:23,523
 Should they?
 
 11
-00:00:21,806 --> 00:00:23,086
+00:00:24,206 --> 00:00:25,486
 Are they even allowed to?
 
 12
-00:00:23,086 --> 00:00:26,681
+00:00:25,486 --> 00:00:29,081
 In this video, we'll look for the
 answer in the one page that everybody
 
 13
-00:00:26,681 --> 00:00:30,626
+00:00:29,081 --> 00:00:33,026
 signed, find out what it forgot to
 say, and write in the missing lines.
 
 14
-00:00:31,578 --> 00:00:34,258
+00:00:33,978 --> 00:00:36,658
 This is Illini's acceptable use policy.
 
 15
-00:00:34,258 --> 00:00:37,518
+00:00:36,658 --> 00:00:39,918
 That's the page that says how you
 may use the company's technology.
 
 16
-00:00:37,518 --> 00:00:38,978
+00:00:39,918 --> 00:00:41,378
 It has six parts.
 
 17
-00:00:38,978 --> 00:00:41,518
+00:00:41,378 --> 00:00:43,918
 Scope says who it's
 for, and which systems.
 
 18
-00:00:41,518 --> 00:00:44,018
+00:00:43,918 --> 00:00:46,418
 Then there's what you can
 do, and what you can't.
 
 19
-00:00:44,018 --> 00:00:46,498
+00:00:46,418 --> 00:00:48,898
 There's what you have to
 do to keep things safe.
 
 20
-00:00:46,638 --> 00:00:49,358
+00:00:49,038 --> 00:00:51,758
 Monitoring warns you that
 the company may be watching.
 
 21
-00:00:49,358 --> 00:00:51,838
+00:00:51,758 --> 00:00:54,238
 And then there's what
 happens if you break it.
 
 22
-00:00:51,838 --> 00:00:53,538
+00:00:54,238 --> 00:00:55,938
 So where's Friday night?
 
 23
-00:00:54,214 --> 00:00:55,114
+00:00:56,614 --> 00:00:57,514
 Look at the scope.
 
 24
-00:00:55,114 --> 00:00:57,154
+00:00:57,514 --> 00:00:59,554
 It says company computers.
 
 25
-00:00:57,154 --> 00:00:58,754
+00:00:59,554 --> 00:01:01,154
 Theo's phone isn't one.
 
 26
-00:00:58,894 --> 00:01:01,614
+00:01:01,294 --> 00:01:04,014
 Nothing in here says what
 to do when a phone's lost.
 
 27
-00:01:01,614 --> 00:01:04,914
+00:01:04,014 --> 00:01:07,314
 And nobody ever told Theo
 that IT might erase it.
 
 28
-00:01:05,793 --> 00:01:07,233
+00:01:08,193 --> 00:01:09,633
 So here's the phone call.
 
 29
-00:01:07,233 --> 00:01:08,653
+00:01:09,633 --> 00:01:11,053
 Is there a passcode on it?
 
 30
-00:01:08,653 --> 00:01:09,193
+00:01:11,053 --> 00:01:11,593
 No.
 
 31
-00:01:09,193 --> 00:01:10,793
+00:01:11,593 --> 00:01:13,193
 Theo found it annoying.
 
 32
-00:01:10,893 --> 00:01:11,933
+00:01:13,293 --> 00:01:14,333
 Is it encrypted?
 
 33
-00:01:11,933 --> 00:01:13,833
+00:01:14,333 --> 00:01:16,233
 He doesn't know, and neither does IT.
 
 34
-00:01:14,133 --> 00:01:16,613
+00:01:16,533 --> 00:01:19,013
 Can they erase only the company's files?
 
 35
-00:01:16,613 --> 00:01:19,133
+00:01:19,013 --> 00:01:21,533
 That has to be set up ahead
 of time, and it wasn't.
 
 36
-00:01:19,133 --> 00:01:21,053
+00:01:21,533 --> 00:01:23,453
 So it's everything, or nothing.
 
 37
-00:01:21,173 --> 00:01:25,113
+00:01:23,573 --> 00:01:27,513
 If they erase it, they destroy his
 pictures, and he never agreed to that.
 
 38
-00:01:25,113 --> 00:01:28,613
+00:01:27,513 --> 00:01:31,013
 If they don't, the contracts
 ride around town all weekend.
 
 39
-00:01:28,813 --> 00:01:32,913
+00:01:31,213 --> 00:01:35,313
 In the end, they changed his email
 password, so no new mail would show up.
 
 40
-00:01:33,033 --> 00:01:35,433
+00:01:35,433 --> 00:01:37,833
 But whatever was already
 on the phone stayed there.
 
 41
-00:01:35,533 --> 00:01:37,413
+00:01:37,933 --> 00:01:39,813
 Nobody did anything wrong that night.
 
 42
-00:01:37,573 --> 00:01:39,340
+00:01:39,973 --> 00:01:41,740
 The mistake was made months before,
 
 43
-00:01:39,340 --> 00:01:42,431
+00:01:41,740 --> 00:01:44,831
 when everybody started reading
 work email on their own phones,
 
 44
-00:01:42,431 --> 00:01:44,253
+00:01:44,831 --> 00:01:46,653
 and the page stayed the same.
 
 45
-00:01:45,030 --> 00:01:47,461
+00:01:47,430 --> 00:01:49,861
 When people use their
 own devices for work,
 
 46
-00:01:47,461 --> 00:01:50,236
+00:01:49,861 --> 00:01:52,636
 it's called bring your
 own device, or BYOD.
 
 47
-00:01:50,376 --> 00:01:52,836
+00:01:52,776 --> 00:01:55,236
 Let's fix the page, one worry at a time.
 
 48
-00:01:53,016 --> 00:01:54,316
+00:01:55,416 --> 00:01:56,716
 First, the scope.
 
 49
-00:01:54,316 --> 00:01:58,156
+00:01:56,716 --> 00:02:00,556
 If it holds our data, it's covered,
 and it doesn't matter who paid for it.
 
 50
-00:01:58,156 --> 00:02:01,336
+00:02:00,556 --> 00:02:03,736
 Next, the phone could be
 lost, or years out of date.
 
 51
-00:02:01,496 --> 00:02:04,838
+00:02:03,896 --> 00:02:07,238
 So before the first work email,
 you enroll it with the company,
 
 52
-00:02:04,838 --> 00:02:08,024
+00:02:07,238 --> 00:02:10,424
 and the company checks for
 encryption, a six-digit passcode,
 
 53
-00:02:08,024 --> 00:02:10,356
+00:02:10,424 --> 00:02:12,756
 and a recent version of the software.
 
 54
-00:02:10,456 --> 00:02:13,436
+00:02:12,856 --> 00:02:15,836
 The tool for that is called
 mobile device management.
 
 55
-00:02:13,696 --> 00:02:15,136
+00:02:16,096 --> 00:02:17,536
 Then there are the apps.
 
 56
-00:02:15,136 --> 00:02:16,731
+00:02:17,536 --> 00:02:19,131
 Theo's phone is full of them,
 
 57
-00:02:16,731 --> 00:02:19,656
+00:02:19,131 --> 00:02:22,056
 and nobody at Illini has
 checked a single one.
 
 58
-00:02:19,656 --> 00:02:23,396
+00:02:22,056 --> 00:02:25,796
 So work files open only in
 apps that Illini has approved.
 
 59
-00:02:23,536 --> 00:02:27,396
+00:02:25,936 --> 00:02:29,796
 People worry about their privacy,
 so say what the company can't see.
 
 60
-00:02:27,396 --> 00:02:29,992
+00:02:29,796 --> 00:02:32,392
 And if the phone's lost,
 or you leave the company,
 
 61
-00:02:29,992 --> 00:02:31,736
+00:02:32,392 --> 00:02:34,136
 the work side gets erased.
 
 62
-00:02:31,736 --> 00:02:34,756
+00:02:34,136 --> 00:02:37,156
 You agree to that now, and
 not at eleven at night.
 
 63
-00:02:35,592 --> 00:02:37,522
+00:02:37,992 --> 00:02:39,922
 But what does "the work side" mean?
 
 64
-00:02:37,622 --> 00:02:40,102
+00:02:40,022 --> 00:02:42,502
 This is the part that
 would've saved Friday night.
 
 65
-00:02:40,202 --> 00:02:42,970
+00:02:42,602 --> 00:02:45,370
 The company puts its email
 and its files in a container,
 
 66
-00:02:42,970 --> 00:02:45,362
+00:02:45,370 --> 00:02:47,762
 a locked area with a passcode of its own.
 
 67
-00:02:45,522 --> 00:02:48,362
+00:02:47,922 --> 00:02:50,762
 Everything that belongs to
 Theo stays outside of it.
 
 68
-00:02:48,362 --> 00:02:50,182
+00:02:50,762 --> 00:02:52,582
 It's called containerization.
 
 69
-00:02:50,182 --> 00:02:52,922
+00:02:52,582 --> 00:02:55,322
 So now there are two
 ways to erase the phone.
 
 70
-00:02:52,922 --> 00:02:56,142
+00:02:55,322 --> 00:02:58,542
 A full wipe takes everything,
 and that includes the pictures.
 
 71
-00:02:56,142 --> 00:02:58,682
+00:02:58,542 --> 00:03:01,082
 A selective wipe takes only the container.
 
 72
-00:02:58,682 --> 00:03:01,042
+00:03:01,082 --> 00:03:03,442
 And the wall works in both directions.
 
 73
-00:03:01,302 --> 00:03:04,839
+00:03:03,702 --> 00:03:07,239
 Illini manages the work side, and
 it can check the phone's settings,
 
 74
-00:03:04,839 --> 00:03:07,042
+00:03:07,239 --> 00:03:09,442
 but it can't read Theo's messages.
 
 75
-00:03:07,042 --> 00:03:09,282
+00:03:09,442 --> 00:03:11,682
 That's usually what
 gets people to sign up.
 
 76
-00:03:09,422 --> 00:03:12,390
+00:03:11,822 --> 00:03:14,790
 If your staff think you'll read
 their texts, they won't enroll,
 
 77
-00:03:12,390 --> 00:03:15,202
+00:03:14,790 --> 00:03:17,602
 and they'll find some way
 to get their email anyway.
 
 78
-00:03:16,018 --> 00:03:18,118
+00:03:18,418 --> 00:03:20,518
 Let's play it again, with the new page.
 
 79
-00:03:18,218 --> 00:03:20,538
+00:03:20,618 --> 00:03:22,938
 At 11, the phone leaves in the taxi.
 
 80
-00:03:20,538 --> 00:03:23,106
+00:03:22,938 --> 00:03:25,506
 At 11:10, Theo borrows
 a phone and calls IT,
 
 81
-00:03:23,106 --> 00:03:25,218
+00:03:25,506 --> 00:03:27,618
 because the page tells him to.
 
 82
-00:03:25,478 --> 00:03:28,058
+00:03:27,878 --> 00:03:30,458
 At 11:15, the work side's erased.
 
 83
-00:03:28,198 --> 00:03:30,778
+00:03:30,598 --> 00:03:33,178
 That's 15 minutes, and not a weekend.
 
 84
-00:03:30,778 --> 00:03:34,078
+00:03:33,178 --> 00:03:36,478
 Nobody has to argue about it, because
 he agreed to it in the spring.
 
 85
-00:03:34,238 --> 00:03:36,938
+00:03:36,638 --> 00:03:39,338
 And if somebody picks up the
 phone, there's a passcode.
 
 86
-00:03:36,938 --> 00:03:39,118
+00:03:39,338 --> 00:03:41,518
 On Sunday, the driver brings it back.
 
 87
-00:03:39,118 --> 00:03:40,158
+00:03:41,518 --> 00:03:42,558
 So what was lost?
 
 88
-00:03:40,158 --> 00:03:42,498
+00:03:42,558 --> 00:03:44,898
 The contracts, and that was on purpose.
 
 89
-00:03:42,638 --> 00:03:44,498
+00:03:45,038 --> 00:03:46,898
 IT still has them on the server.
 
 90
-00:03:44,498 --> 00:03:46,418
+00:03:46,898 --> 00:03:48,818
 And his pictures are all still there.
 
 91
-00:03:47,244 --> 00:03:49,344
+00:03:49,644 --> 00:03:51,744
 So now Illini has a good policy.
 
 92
-00:03:49,344 --> 00:03:50,504
+00:03:51,744 --> 00:03:52,904
 Is that a control?
 
 93
-00:03:51,205 --> 00:03:52,385
+00:03:53,605 --> 00:03:54,785
 Not by itself.
 
 94
-00:03:52,385 --> 00:03:55,585
+00:03:54,785 --> 00:03:57,985
 Signatures tell you that people
 were told, and that matters.
 
 95
-00:03:55,705 --> 00:03:58,294
+00:03:58,105 --> 00:04:00,694
 If somebody breaks the
 rules, the company can act,
 
 96
-00:03:58,294 --> 00:04:00,165
+00:04:00,694 --> 00:04:02,565
 because the rules were clear.
 
 97
-00:04:00,325 --> 00:04:02,165
+00:04:02,725 --> 00:04:04,565
 But a page can't lock a phone.
 
 98
-00:04:02,165 --> 00:04:04,605
+00:04:04,565 --> 00:04:07,005
 The management tool can, so look in there.
 
 99
-00:04:04,605 --> 00:04:08,445
+00:04:07,005 --> 00:04:10,845
 Does every phone that gets work email
 have a passcode, and encryption?
 
 100
-00:04:08,585 --> 00:04:10,925
+00:04:10,985 --> 00:04:13,325
 And ask about the last
 phone that went missing.
 
 101
-00:04:11,065 --> 00:04:13,645
+00:04:13,465 --> 00:04:16,045
 When was it reported,
 and when was it erased?
 
 102
-00:04:13,785 --> 00:04:16,745
+00:04:16,185 --> 00:04:19,145
 If the answer's three days
 later, you've found something.
 
 103
-00:04:17,497 --> 00:04:21,117
+00:04:19,897 --> 00:04:23,517
 On the exam, you'll get a worry, and
 you'll pick the line that answers it.
 
 104
-00:04:21,237 --> 00:04:25,637
+00:04:23,637 --> 00:04:28,037
 If the phone's lost, it's the passcode,
 encryption, and a remote wipe.
 
 105
-00:04:25,817 --> 00:04:28,837
+00:04:28,217 --> 00:04:31,237
 If work's mixed in with personal
 things, it's a container.
 
 106
-00:04:28,837 --> 00:04:31,377
+00:04:31,237 --> 00:04:33,777
 If the phone's old, set a minimum version.
 
 107
-00:04:31,517 --> 00:04:35,797
+00:04:33,917 --> 00:04:38,197
 If somebody uses an app that nobody
 checked, allow only the approved ones.
 
 108
-00:04:35,797 --> 00:04:37,835
+00:04:38,197 --> 00:04:40,235
 And if people are worried
 about their privacy,
 
 109
-00:04:37,835 --> 00:04:40,317
+00:04:40,235 --> 00:04:42,717
 write down what you can
 see, and what you can't.
 
 110
-00:04:41,192 --> 00:04:42,579
+00:04:43,592 --> 00:04:44,979
 Here's one from the chapter.
 
 111
-00:04:42,579 --> 00:04:45,039
+00:04:44,979 --> 00:04:47,439
 Polar has a problem with phones, too.
 
 112
-00:04:45,279 --> 00:04:48,761
+00:04:47,679 --> 00:04:51,161
 All four choices belong in a good
 policy, so find the worry first,
 
 113
-00:04:48,761 --> 00:04:51,279
+00:04:51,161 --> 00:04:53,679
 and then the line that answers that one.
 
 114
-00:04:51,279 --> 00:04:53,259
+00:04:53,679 --> 00:04:55,659
 Stop the video here, and work it out.
 
 115
-00:05:02,185 --> 00:05:05,665
+00:05:04,585 --> 00:05:08,065
 The documents went into an app,
 and onto somebody else's servers.
 
 116
-00:05:05,665 --> 00:05:08,545
+00:05:08,065 --> 00:05:10,945
 Nobody lost a phone, and
 nobody's phone was old.
 
 117
-00:05:08,765 --> 00:05:12,805
+00:05:11,165 --> 00:05:15,205
 So you want work data to open only
 in the apps that Polar has approved.
 
 118
-00:05:12,905 --> 00:05:15,171
+00:05:15,305 --> 00:05:17,571
 Encryption and a passcode
 are good to have,
 
 119
-00:05:15,171 --> 00:05:17,437
+00:05:17,571 --> 00:05:19,837
 but these people unlocked
 their own phones,
 
 120
-00:05:17,437 --> 00:05:19,485
+00:05:19,837 --> 00:05:21,885
 and copied the files themselves.
 
 121
-00:05:19,485 --> 00:05:22,025
+00:05:21,885 --> 00:05:24,425
 A minimum version fixes old software.
 
 122
-00:05:22,025 --> 00:05:24,850
+00:05:24,425 --> 00:05:27,250
 And telling people what you can
 see is about their privacy,
 
 123
-00:05:24,850 --> 00:05:26,805
+00:05:27,250 --> 00:05:29,205
 and not about where the files go.
 
 124
-00:05:27,738 --> 00:05:31,518
+00:05:30,138 --> 00:05:33,918
 So before you sign the next one, see
 if it says anything about your phone.
 
 125
-00:05:31,518 --> 00:05:33,787
+00:05:33,918 --> 00:05:36,187
 The full chapter is free on cpabear.com,
 
 126
-00:05:33,787 --> 00:05:36,678
+00:05:36,187 --> 00:05:39,078
 along with practice
 questions on all of this.
 
 127
-00:05:36,778 --> 00:05:39,658
+00:05:39,178 --> 00:05:42,058
 A policy only helps if
 people know what it says.
 
 128
-00:05:39,658 --> 00:05:43,240
+00:05:42,058 --> 00:05:45,640
 In the next video, a company tells
 you that 95% of its staff has been
 
 129
-00:05:43,240 --> 00:05:45,678
+00:05:45,640 --> 00:05:48,078
 trained, and we'll check who got counted.
 
 130
-00:05:45,678 --> 00:05:46,538
+00:05:48,078 --> 00:05:48,938
 See you there.

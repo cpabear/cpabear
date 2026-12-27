@@ -1,631 +1,631 @@
 1
-00:00:00,612 --> 00:00:02,412
+00:00:03,012 --> 00:00:04,812
 It's 2:14 in the morning.
 
 2
-00:00:02,412 --> 00:00:05,992
+00:00:04,812 --> 00:00:08,392
 The lights are off at Polar Inc.,
 and they're off at Grizzly Inc. too.
 
 3
-00:00:06,152 --> 00:00:09,452
+00:00:08,552 --> 00:00:11,852
 And an order for 40 tents
 goes from one to the other.
 
 4
-00:00:09,732 --> 00:00:12,723
+00:00:12,132 --> 00:00:15,123
 By 2:15, it's been checked,
 it's been answered,
 
 5
-00:00:12,723 --> 00:00:15,532
+00:00:15,123 --> 00:00:17,932
 and it's in Grizzly's
 system as a sales order.
 
 6
-00:00:15,532 --> 00:00:16,452
+00:00:17,932 --> 00:00:18,852
 Nobody typed it.
 
 7
-00:00:16,452 --> 00:00:17,572
+00:00:18,852 --> 00:00:19,972
 Nobody signed it.
 
 8
-00:00:17,572 --> 00:00:18,772
+00:00:19,972 --> 00:00:21,172
 Nobody was awake.
 
 9
-00:00:18,892 --> 00:00:20,979
+00:00:21,292 --> 00:00:23,379
 A few months later, an
 auditor asks Grizzly
 
 10
-00:00:20,979 --> 00:00:22,992
+00:00:23,379 --> 00:00:25,392
 for the customer's purchase order.
 
 11
-00:00:23,112 --> 00:00:25,352
+00:00:25,512 --> 00:00:27,752
 There isn't one, at least not on paper.
 
 12
-00:00:25,472 --> 00:00:27,732
+00:00:27,872 --> 00:00:30,132
 So how do you know that
 the order was real?
 
 13
-00:00:27,732 --> 00:00:29,932
+00:00:30,132 --> 00:00:32,332
 How do you know that it only came once?
 
 14
-00:00:29,932 --> 00:00:32,452
+00:00:32,332 --> 00:00:34,852
 And how would you ever notice
 one that didn't come at all?
 
 15
-00:00:32,572 --> 00:00:36,016
+00:00:34,972 --> 00:00:38,416
 In this video, we'll look at two
 ways for companies to share records
 
 16
-00:00:36,016 --> 00:00:38,912
+00:00:38,416 --> 00:00:41,312
 without paper, and what
 has to be checked in each.
 
 17
-00:00:39,779 --> 00:00:43,279
+00:00:42,179 --> 00:00:45,679
 The first way is electronic
 data interchange, or EDI.
 
 18
-00:00:43,719 --> 00:00:45,819
+00:00:46,119 --> 00:00:48,219
 Two companies agree on a standard format,
 
 19
-00:00:45,819 --> 00:00:49,619
+00:00:48,219 --> 00:00:52,019
 so that one's computer can read what
 the other one's computer sends.
 
 20
-00:00:49,759 --> 00:00:51,819
+00:00:52,159 --> 00:00:54,219
 Polar's system sends a purchase order.
 
 21
-00:00:51,819 --> 00:00:55,239
+00:00:54,219 --> 00:00:57,639
 Grizzly's sends back an
 acknowledgment, which says, we got it.
 
 22
-00:00:55,239 --> 00:00:57,379
+00:00:57,639 --> 00:00:59,779
 Then a notice when the tents ship.
 
 23
-00:00:57,379 --> 00:00:58,599
+00:00:59,779 --> 00:01:00,999
 Then the invoice.
 
 24
-00:00:58,859 --> 00:01:01,739
+00:01:01,259 --> 00:01:04,139
 And Polar's system sends
 the details of the payment.
 
 25
-00:01:01,879 --> 00:01:06,239
+00:01:04,279 --> 00:01:08,639
 Nobody types any of it again, so it's
 fast, and nobody gets a digit wrong.
 
 26
-00:01:06,599 --> 00:01:08,899
+00:01:08,999 --> 00:01:11,299
 Some companies send it
 straight over the internet.
 
 27
-00:01:09,019 --> 00:01:13,059
+00:01:11,419 --> 00:01:15,459
 Others use a value-added network,
 which works a bit like a post office.
 
 28
-00:01:13,279 --> 00:01:14,807
+00:01:15,679 --> 00:01:17,207
 It takes the message, holds it,
 
 29
-00:01:14,807 --> 00:01:17,499
+00:01:17,207 --> 00:01:19,899
 and passes it along when
 the other side's ready.
 
 30
-00:01:18,313 --> 00:01:19,253
+00:01:20,713 --> 00:01:21,653
 Here's one night.
 
 31
-00:01:19,253 --> 00:01:25,313
+00:01:21,653 --> 00:01:27,713
 Polar sent eight orders,
 numbered 7731 to 7738.
 
 32
-00:01:25,313 --> 00:01:27,053
+00:01:27,713 --> 00:01:29,453
 And here's what Grizzly's system got.
 
 33
-00:01:27,193 --> 00:01:28,333
+00:01:29,593 --> 00:01:30,733
 Three things are wrong.
 
 34
-00:01:28,333 --> 00:01:29,493
+00:01:30,733 --> 00:01:31,893
 See if you can find them.
 
 35
-00:01:32,226 --> 00:01:34,626
+00:01:34,626 --> 00:01:37,026
 First, the last one isn't Polar's.
 
 36
-00:01:34,626 --> 00:01:37,286
+00:01:37,026 --> 00:01:39,686
 It came from somebody that
 Grizzly's never heard of.
 
 37
-00:01:37,286 --> 00:01:39,207
+00:01:39,686 --> 00:01:41,607
 So the system has to check who's sending,
 
 38
-00:01:39,207 --> 00:01:42,626
+00:01:41,607 --> 00:01:45,026
 and compare every order with the
 customer list and the price list.
 
 39
-00:01:42,886 --> 00:01:46,846
+00:01:45,286 --> 00:01:49,246
 Second, 7736 is there twice.
 
 40
-00:01:46,986 --> 00:01:49,966
+00:01:49,386 --> 00:01:52,366
 If Grizzly ships both,
 Polar gets 80 tents.
 
 41
-00:01:50,106 --> 00:01:53,246
+00:01:52,506 --> 00:01:55,646
 So the system turns away a
 number that it already has.
 
 42
-00:01:53,386 --> 00:01:57,386
+00:01:55,786 --> 00:01:59,786
 And third, 7734 isn't there.
 
 43
-00:01:57,486 --> 00:02:00,186
+00:01:59,886 --> 00:02:02,586
 That's the hard one, because
 there's nothing to look at.
 
 44
-00:02:00,346 --> 00:02:03,666
+00:02:02,746 --> 00:02:06,066
 You can check every order that
 came in, and they'd all be fine.
 
 45
-00:02:03,766 --> 00:02:06,846
+00:02:06,166 --> 00:02:09,246
 You find it by comparing what
 was sent with what arrived.
 
 46
-00:02:07,006 --> 00:02:08,306
+00:02:09,406 --> 00:02:10,706
 Polar says eight.
 
 47
-00:02:08,306 --> 00:02:10,106
+00:02:10,706 --> 00:02:12,506
 Grizzly's got seven good ones.
 
 48
-00:02:10,106 --> 00:02:11,406
+00:02:12,506 --> 00:02:13,806
 So one's missing.
 
 49
-00:02:11,406 --> 00:02:14,106
+00:02:13,806 --> 00:02:16,506
 And Polar never got an
 acknowledgment for it, either.
 
 50
-00:02:14,991 --> 00:02:16,431
+00:02:17,391 --> 00:02:18,831
 So what do you show the auditor?
 
 51
-00:02:16,431 --> 00:02:17,551
+00:02:18,831 --> 00:02:19,951
 You show the log.
 
 52
-00:02:17,551 --> 00:02:20,531
+00:02:19,951 --> 00:02:22,931
 It says when the order came
 in, and who it came from.
 
 53
-00:02:20,691 --> 00:02:23,411
+00:02:23,091 --> 00:02:25,811
 It says that the customer
 and the price were checked.
 
 54
-00:02:23,411 --> 00:02:27,071
+00:02:25,811 --> 00:02:29,471
 It says that the answer went back,
 and that a sales order was made.
 
 55
-00:02:27,171 --> 00:02:30,751
+00:02:29,571 --> 00:02:33,151
 It has to log both directions,
 what came in and what went out.
 
 56
-00:02:30,751 --> 00:02:33,151
+00:02:33,151 --> 00:02:35,551
 And some of the protection
 comes earlier than that.
 
 57
-00:02:33,311 --> 00:02:34,486
+00:02:35,711 --> 00:02:36,886
 Before the first order,
 
 58
-00:02:34,486 --> 00:02:37,031
+00:02:36,886 --> 00:02:39,431
 the two companies sign a
 trading partner agreement,
 
 59
-00:02:37,031 --> 00:02:39,331
+00:02:39,431 --> 00:02:41,731
 which says who's responsible for what.
 
 60
-00:02:39,331 --> 00:02:41,211
+00:02:41,731 --> 00:02:43,611
 Each side proves who it is.
 
 61
-00:02:41,211 --> 00:02:42,794
+00:02:43,611 --> 00:02:45,194
 And the messages are encrypted,
 
 62
-00:02:42,794 --> 00:02:46,311
+00:02:45,194 --> 00:02:48,711
 so that nobody can read them or
 quietly change them on the way.
 
 63
-00:02:47,114 --> 00:02:49,534
+00:02:49,514 --> 00:02:51,934
 The other way to share
 records is a blockchain.
 
 64
-00:02:49,634 --> 00:02:51,793
+00:02:52,034 --> 00:02:54,193
 Instead of sending
 messages back and forth,
 
 65
-00:02:51,793 --> 00:02:53,694
+00:02:54,193 --> 00:02:56,094
 the companies share one ledger.
 
 66
-00:02:53,694 --> 00:02:55,294
+00:02:56,094 --> 00:02:57,694
 The entries go into blocks.
 
 67
-00:02:55,534 --> 00:02:57,454
+00:02:57,934 --> 00:02:59,854
 Here are four, for one shipment.
 
 68
-00:02:57,734 --> 00:03:00,974
+00:03:00,134 --> 00:03:03,374
 Each block gets a fingerprint,
 which is made from what's in it.
 
 69
-00:03:01,094 --> 00:03:03,094
+00:03:03,494 --> 00:03:05,494
 The real name for it is a hash.
 
 70
-00:03:03,194 --> 00:03:06,754
+00:03:05,594 --> 00:03:09,154
 And each block also carries the
 fingerprint of the block before.
 
 71
-00:03:06,894 --> 00:03:08,454
+00:03:09,294 --> 00:03:10,854
 That's what makes it a chain.
 
 72
-00:03:08,814 --> 00:03:14,594
+00:03:11,214 --> 00:03:16,994
 So say that somebody goes back to
 block 2, and changes $250 to $205.
 
 73
-00:03:14,594 --> 00:03:17,474
+00:03:16,994 --> 00:03:19,874
 The contents are different, so
 the fingerprint's different.
 
 74
-00:03:17,474 --> 00:03:20,334
+00:03:19,874 --> 00:03:22,734
 But block 3 still has the
 old one written in it.
 
 75
-00:03:20,514 --> 00:03:21,594
+00:03:22,914 --> 00:03:23,994
 They don't match.
 
 76
-00:03:21,834 --> 00:03:24,014
+00:03:24,234 --> 00:03:26,414
 What if they fix block 3 as well?
 
 77
-00:03:24,154 --> 00:03:28,954
+00:03:26,554 --> 00:03:31,354
 Then block 3's own fingerprint changes,
 and now block 4 doesn't match.
 
 78
-00:03:29,214 --> 00:03:31,094
+00:03:31,614 --> 00:03:33,494
 Every fix breaks the next one.
 
 79
-00:03:31,920 --> 00:03:33,460
+00:03:34,320 --> 00:03:35,860
 And there's more in the way.
 
 80
-00:03:33,460 --> 00:03:36,300
+00:03:35,860 --> 00:03:38,700
 Polar has a copy of the whole
 chain, Grizzly has one,
 
 81
-00:03:36,300 --> 00:03:37,880
+00:03:38,700 --> 00:03:40,280
 and so does the shipping company.
 
 82
-00:03:37,880 --> 00:03:39,984
+00:03:40,280 --> 00:03:42,384
 So if Grizzly's doesn't
 match the other two,
 
 83
-00:03:39,984 --> 00:03:42,060
+00:03:42,384 --> 00:03:44,460
 everybody can see which one is odd.
 
 84
-00:03:42,060 --> 00:03:43,980
+00:03:44,460 --> 00:03:46,380
 And how does a new block get in?
 
 85
-00:03:43,980 --> 00:03:46,470
+00:03:46,380 --> 00:03:48,870
 The network has rules for
 agreeing that it's good,
 
 86
-00:03:46,470 --> 00:03:49,000
+00:03:48,870 --> 00:03:51,400
 and that's called the consensus mechanism.
 
 87
-00:03:49,000 --> 00:03:51,520
+00:03:51,400 --> 00:03:53,920
 On a public blockchain,
 anybody can join in.
 
 88
-00:03:51,660 --> 00:03:54,344
+00:03:54,060 --> 00:03:56,744
 On a private one, which is
 also called permissioned,
 
 89
-00:03:54,344 --> 00:03:56,120
+00:03:56,744 --> 00:03:58,520
 only approved members can.
 
 90
-00:03:56,120 --> 00:03:57,880
+00:03:58,520 --> 00:04:00,280
 That would suit these three companies.
 
 91
-00:03:57,880 --> 00:03:59,828
+00:04:00,280 --> 00:04:02,228
 And some of them can run a smart contract,
 
 92
-00:03:59,828 --> 00:04:02,740
+00:04:02,228 --> 00:04:05,140
 which does something by itself
 when a condition is met.
 
 93
-00:04:02,740 --> 00:04:05,220
+00:04:05,140 --> 00:04:07,620
 The shipment's recorded,
 so the payment goes out.
 
 94
-00:04:06,160 --> 00:04:08,420
+00:04:08,560 --> 00:04:10,820
 So is a blockchain always right?
 
 95
-00:04:08,420 --> 00:04:09,000
+00:04:10,820 --> 00:04:11,400
 No.
 
 96
-00:04:09,000 --> 00:04:10,500
+00:04:11,400 --> 00:04:12,900
 It's good at one thing.
 
 97
-00:04:10,500 --> 00:04:13,360
+00:04:12,900 --> 00:04:15,760
 It shows that nobody changed
 an entry after it went in.
 
 98
-00:04:13,600 --> 00:04:17,709
+00:04:16,000 --> 00:04:20,109
 If somebody records 40 tents,
 and there are 38 in the truck,
 
 99
-00:04:17,709 --> 00:04:21,260
+00:04:20,109 --> 00:04:23,660
 then the chain says 40
 forever, in every copy.
 
 100
-00:04:21,260 --> 00:04:23,700
+00:04:23,660 --> 00:04:26,100
 And Grizzly still has to
 keep books of its own.
 
 101
-00:04:23,880 --> 00:04:25,748
+00:04:26,280 --> 00:04:28,148
 So for the exam, treat it like any other
 
 102
-00:04:25,748 --> 00:04:27,880
+00:04:28,148 --> 00:04:30,280
 system that's connected to the ledger.
 
 103
-00:04:28,000 --> 00:04:30,460
+00:04:30,400 --> 00:04:32,860
 Is what comes from it
 complete and accurate?
 
 104
-00:04:30,460 --> 00:04:32,460
+00:04:32,860 --> 00:04:34,860
 Does somebody compare it with the ledger?
 
 105
-00:04:32,620 --> 00:04:34,560
+00:04:35,020 --> 00:04:36,960
 And who holds the private keys?
 
 106
-00:04:34,700 --> 00:04:37,620
+00:04:37,100 --> 00:04:40,020
 A private key is what lets
 you approve a transaction.
 
 107
-00:04:37,620 --> 00:04:39,860
+00:04:40,020 --> 00:04:42,260
 Whoever has the key can sign as you.
 
 108
-00:04:40,659 --> 00:04:41,799
+00:04:43,059 --> 00:04:44,199
 Let's match them up.
 
 109
-00:04:41,799 --> 00:04:44,839
+00:04:44,199 --> 00:04:47,239
 A stranger's order gets stopped
 by checking who sent it.
 
 110
-00:04:44,839 --> 00:04:47,679
+00:04:47,239 --> 00:04:50,079
 The same order twice gets
 stopped by its number.
 
 111
-00:04:47,679 --> 00:04:50,979
+00:04:50,079 --> 00:04:53,379
 An order that never came shows
 up when you compare the counts.
 
 112
-00:04:51,099 --> 00:04:54,299
+00:04:53,499 --> 00:04:56,699
 A block that somebody changed
 doesn't match the next one.
 
 113
-00:04:54,299 --> 00:04:56,719
+00:04:56,699 --> 00:04:59,119
 And a block that was never
 true in the first place?
 
 114
-00:04:56,719 --> 00:04:58,599
+00:04:59,119 --> 00:05:00,999
 You have to go and look at the real thing.
 
 115
-00:04:59,401 --> 00:05:00,801
+00:05:01,801 --> 00:05:03,201
 Here's one from the chapter.
 
 116
-00:05:00,921 --> 00:05:05,341
+00:05:03,321 --> 00:05:07,741
 Bear Co. gets its orders by EDI,
 and the controller has one worry.
 
 117
-00:05:05,481 --> 00:05:08,561
+00:05:07,881 --> 00:05:10,961
 An order could get lost on the
 way, and nobody would know.
 
 118
-00:05:08,981 --> 00:05:11,981
+00:05:11,381 --> 00:05:14,381
 Four controls are listed,
 and all four are good ones.
 
 119
-00:05:11,981 --> 00:05:14,141
+00:05:14,381 --> 00:05:16,541
 Only one of them finds a lost order.
 
 120
-00:05:14,141 --> 00:05:16,141
+00:05:16,541 --> 00:05:18,541
 Stop the video here, and work it out.
 
 121
-00:05:25,107 --> 00:05:26,647
+00:05:27,507 --> 00:05:29,047
 Ask what each one is for.
 
 122
-00:05:26,647 --> 00:05:30,667
+00:05:29,047 --> 00:05:33,067
 Encryption keeps people from reading
 the order or changing it on the way.
 
 123
-00:05:30,667 --> 00:05:33,267
+00:05:33,067 --> 00:05:35,667
 A lost order could be perfectly encrypted.
 
 124
-00:05:33,507 --> 00:05:35,885
+00:05:35,907 --> 00:05:38,285
 Checking each order
 against the customer list
 
 125
-00:05:35,885 --> 00:05:38,147
+00:05:38,285 --> 00:05:40,547
 and the price list finds bad orders.
 
 126
-00:05:38,147 --> 00:05:40,547
+00:05:40,547 --> 00:05:42,947
 But it only works on orders that arrive.
 
 127
-00:05:40,547 --> 00:05:43,327
+00:05:42,947 --> 00:05:45,727
 The agreement says who's
 responsible for what.
 
 128
-00:05:43,327 --> 00:05:47,027
+00:05:45,727 --> 00:05:49,427
 It's a good thing to have, but it
 doesn't find a particular order.
 
 129
-00:05:47,187 --> 00:05:49,567
+00:05:49,587 --> 00:05:51,967
 And the last one compares two numbers.
 
 130
-00:05:49,567 --> 00:05:53,747
+00:05:51,967 --> 00:05:56,147
 The customers say how many they
 sent, and Bear says how many it got.
 
 131
-00:05:53,987 --> 00:05:56,587
+00:05:56,387 --> 00:05:58,987
 If one's missing, Bear's number is lower.
 
 132
-00:05:56,587 --> 00:05:58,227
+00:05:58,987 --> 00:06:00,627
 It's the only one of the four that would
 
 133
-00:05:58,227 --> 00:05:59,987
+00:06:00,627 --> 00:06:02,387
 notice something that isn't there.
 
 134
-00:06:00,768 --> 00:06:04,488
+00:06:03,168 --> 00:06:06,888
 So when there's no paper, look for
 the count, the log, and the keys.
 
 135
-00:06:04,488 --> 00:06:06,686
+00:06:06,888 --> 00:06:09,086
 The full chapter is free on cpabear.com,
 
 136
-00:06:06,686 --> 00:06:10,488
+00:06:09,086 --> 00:06:12,888
 along with practice questions
 and a simulation on all of this.
 
 137
-00:06:10,488 --> 00:06:13,268
+00:06:12,888 --> 00:06:15,668
 In the next video, we'll
 stay inside one company.
 
 138
-00:06:13,268 --> 00:06:16,773
+00:06:15,668 --> 00:06:19,173
 A bad record's about to go in, and
 we'll see which check stops it,
 
 139
-00:06:16,773 --> 00:06:20,428
+00:06:19,173 --> 00:06:22,828
 and then how to notice when one
 goes missing between two steps.
 
 140
-00:06:20,428 --> 00:06:21,308
+00:06:22,828 --> 00:06:23,708
 See you there.
