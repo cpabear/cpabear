@@ -75,6 +75,7 @@ export default function Shell({
   lead,
   description,
   wide = false,
+  ownHeading = false,
   skeleton,
   children,
 }: {
@@ -85,6 +86,8 @@ export default function Shell({
   description: string;
   /** Admin pages take the whole column, for their tables. */
   wide?: boolean;
+  /** The page has a heading of its own once the account has loaded. */
+  ownHeading?: boolean;
   /** What shows under the heading until the account has loaded. */
   skeleton: ReactNode;
   children: ReactNode;
@@ -144,7 +147,7 @@ export default function Shell({
   } else {
     body = (
       <Context.Provider value={{ account: loaded.account, reload }}>
-        {header}
+        {ownHeading ? null : header}
         {children}
       </Context.Provider>
     );

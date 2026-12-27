@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import clsx from "clsx";
 import Link from "@docusaurus/Link";
+import { useHistory } from "@docusaurus/router";
 import { Check, ChevronLeft, ChevronRight, RotateCcw, Trash2 } from "lucide-react";
 import { withCodes } from "@site/src/components/SectionCode";
 import {
@@ -15,7 +16,7 @@ import {
 import { examSection } from "@cpabear/core/sections";
 import { request } from "./api";
 import { formatDate, Message, plural, Spinner, styles } from "./shared";
-import { Bone, Skeleton } from "./Skeletons";
+import { Bone, rowsOf, Skeleton } from "./Skeletons";
 import video from "./videos.module.css";
 
 // One video of /admin/videos: the player, what the admin thinks of it, and
@@ -94,7 +95,13 @@ export default function VideoReview({
     };
   }, [v.id]);
 
-  useEffect(() => setSpeed(savedSpeed()), []);
+  // A video opened from the list or from the one before it plays at once. On a
+  // page that has just loaded, a browser would not let it.
+  const { action } = useHistory();
+  useEffect(() => {
+    setSpeed(savedSpeed());
+    if (action === "PUSH") void player.current?.play().catch(() => {});
+  }, []);
   useEffect(() => {
     if (!player.current) return;
     // The default too, which the player goes back to when it loads.
@@ -173,7 +180,7 @@ export default function VideoReview({
   };
 
   return (
-    <>
+    <div className={video.stage}>
       <nav className={video.around} aria-label="Videos">
         <Link to={backTo} className={clsx(styles.textButton, video.back)}>
           <ChevronLeft size={15} aria-hidden />
@@ -183,9 +190,9 @@ export default function VideoReview({
         <Step video={next} show={show} way="Next" />
       </nav>
 
-      <h2 className={video.title}>
+      <h1 className={video.title}>
         <span className={video.titleNumber}>{v.number}</span> {withCodes(v.title)}
-      </h2>
+      </h1>
       <p className={video.meta}>
         <span>{v.chapter}</span>
         <span>{videoTime(v.seconds)}</span>
@@ -227,6 +234,19 @@ export default function VideoReview({
           </button>
         </Message>
       ) : null}
+
+      <NewNote
+        video={v}
+        player={player}
+        time={time}
+        onAdd={(note) => {
+          setNotes((prev) => [...(prev ?? []), note].sort((a, b) => a.at - b.at || a.id - b.id));
+          onChange({
+            openNotes: open.length + 1,
+            ...(v.status === "changes" ? {} : { status: "changes" as const, statusAt: note.createdAt }),
+          });
+        }}
+      />
 
       <div className={video.controls}>
         <div className={video.speeds} role="group" aria-label="Speed">
@@ -286,27 +306,19 @@ export default function VideoReview({
       {error ? <Message kind="error">{error}</Message> : null}
 
       <section className={video.notes} aria-label="Notes">
-        <h3 className={styles.sectionTitle}>Notes</h3>
-        <NewNote
-          video={v}
-          player={player}
-          time={time}
-          onAdd={(note) => {
-            setNotes((prev) => [...(prev ?? []), note].sort((a, b) => a.at - b.at || a.id - b.id));
-            onChange({
-              openNotes: open.length + 1,
-              ...(v.status === "changes" ? {} : { status: "changes" as const, statusAt: note.createdAt }),
-            });
-          }}
-        />
         {notes === null ? (
           error ? null : (
-            <Skeleton label="Loading the notes" className={styles.spaced}>
+            <Skeleton label="Loading the notes">
               <Bone width="60%" />
             </Skeleton>
           )
         ) : (
           <>
+            {notes.length === 0 ? (
+              <p className={styles.count}>
+                No notes yet. <span className={video.keyHint}>Press N to start one.</span>
+              </p>
+            ) : null}
             <ul className={clsx(styles.list, video.noteList)}>
               {open.map((note) => (
                 <Note key={note.id} note={note} {...noteProps} />
@@ -330,7 +342,7 @@ export default function VideoReview({
           </>
         )}
       </section>
-    </>
+    </div>
   );
 }
 
@@ -421,54 +433,51 @@ function NewNote({
         void add();
       }}
     >
-      <textarea
-        ref={box}
-        className={clsx(styles.input, video.noteBox)}
-        rows={2}
-        maxLength={NOTE_MAX}
-        placeholder="What needs to change here? Press N to start a note."
-        aria-label={`Note at ${videoTime(at)}`}
-        value={text}
-        onFocus={() => {
-          const element = player.current;
-          if (!element || element.paused) return;
-          wasPlaying.current = true;
-          element.pause();
-        }}
-        onChange={(event) => {
-          setText(event.target.value);
-          if (!event.target.value) setKept(null);
-          else if (kept === null) setKept(player.current?.currentTime ?? time);
-        }}
-        onKeyDown={(event) => {
-          if (event.key === "Enter" && (event.metaKey || event.ctrlKey)) {
-            event.preventDefault();
-            void add();
-          }
-        }}
-      />
-      <div className={video.newNoteFoot}>
-        <span className={styles.count}>
-          At <span className={video.time}>{videoTime(at)}</span>
-        </span>
-        {kept !== null && Math.abs(kept - time) >= 1 ? (
-          <button
-            type="button"
-            className={clsx(styles.textButton, styles.textButtonLink)}
-            onClick={() => setKept(time)}
-          >
-            Move to {videoTime(time)}
-          </button>
-        ) : null}
-        <button
-          type="submit"
-          className={clsx(styles.button, video.addNote)}
-          disabled={busy || !text.trim()}
-        >
+      <div className={video.noteRow}>
+        <label className={clsx(styles.count, video.noteAt)} htmlFor="video-note">
+          <span className={styles.srOnly}>Note </span>At{" "}
+          <span className={video.time}>{videoTime(at)}</span>
+        </label>
+        <textarea
+          ref={box}
+          id="video-note"
+          className={clsx(styles.input, video.noteBox)}
+          rows={1}
+          maxLength={NOTE_MAX}
+          placeholder="What needs to change here?"
+          value={text}
+          onFocus={() => {
+            const element = player.current;
+            if (!element || element.paused) return;
+            wasPlaying.current = true;
+            element.pause();
+          }}
+          onChange={(event) => {
+            setText(event.target.value);
+            if (!event.target.value) setKept(null);
+            else if (kept === null) setKept(player.current?.currentTime ?? time);
+          }}
+          onKeyDown={(event) => {
+            if (event.key === "Enter" && (event.metaKey || event.ctrlKey)) {
+              event.preventDefault();
+              void add();
+            }
+          }}
+        />
+        <button type="submit" className={styles.button} disabled={busy || !text.trim()}>
           {busy ? <Spinner /> : null}
           Add note
         </button>
       </div>
+      {kept !== null && Math.abs(kept - time) >= 1 ? (
+        <button
+          type="button"
+          className={clsx(styles.textButton, styles.textButtonLink, video.moveNote)}
+          onClick={() => setKept(time)}
+        >
+          Move the note to {videoTime(time)}
+        </button>
+      ) : null}
       {error ? <Message kind="error">{error}</Message> : null}
     </form>
   );
@@ -532,5 +541,27 @@ function Note({
         </button>
       </span>
     </li>
+  );
+}
+
+/** The page while the list of videos loads. */
+export function VideoBones(): React.JSX.Element {
+  return (
+    <Skeleton label="Loading the video" className={video.stage}>
+      <div className={video.around}>
+        <span className={clsx(styles.textButton, video.back)}>
+          <Bone width="6rem" />
+        </span>
+      </div>
+      <div className={video.title}>
+        <Bone width="20rem" />
+      </div>
+      <p className={video.meta}>
+        {rowsOf(3).map((i) => (
+          <Bone key={i} width="5rem" />
+        ))}
+      </p>
+      <div className={clsx(video.player, video.playerBone)} />
+    </Skeleton>
   );
 }

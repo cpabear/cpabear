@@ -90,6 +90,16 @@ node videos/render.mjs 2-7-the-indirect-method
 
 `npx hyperframes@0.10.70 preview videos/build/<video>` plays a video in the browser, and its `render` command gives the same pictures, more slowly. HyperFrames sends usage statistics unless `HYPERFRAMES_NO_TELEMETRY=1` is set.
 
+## Reviewing them
+
+Admins of the site watch the videos at [cpabear.com/admin/videos](https://cpabear.com/admin/videos), leave notes at the moments that need work, and approve each one. `.github/workflows/video-review.yml` puts the videos there, one by one rather than by chapter, and `tools/review.py` does the work.
+
+- **Which videos.** Each one that has a recording in `cpabear/narration` for every word in it, even while the rest of its chapter waits.
+- **When one is made again.** On a push to `main` that changes something it is made from, as for the releases below. A video whose own script, recordings, captions, or pictures changed goes back to be reviewed, and its notes stay. A change to the kit renders every video again and leaves what was said about them alone.
+- **Fixing what the notes say.** Copy open notes, on the page, gives a section's notes as text, each under its video's folder. Fix the script, voice what changed, and push the recordings, then the captions. The new copy is on the page some minutes later, and then the notes can be marked done.
+- **By hand.** Actions, Videos to review, Run workflow, with the same `only` and `force` as below.
+- **No keys.** The site takes a video only from that workflow, by a token that GitHub gives each run, and keeps it in a private bucket. So `review.py` cannot upload from your own machine.
+
 ## Publishing them
 
 `.github/workflows/video-releases.yml` puts the videos on this repository's [releases page](https://github.com/cpabear/cpabear/releases) at 1920 by 1080: a release for each exam section (`videos-isc`), holding **one video for each chapter** of the book (`ISC-22-Evaluating-SOC-2-Controls.mp4`) with its captions beside it (`.srt`). `tools/chapters.py` does the work.

@@ -16,7 +16,7 @@ import { request } from "./api";
 import Shell from "./Shell";
 import { Message, plural, Spinner, styles, Tabs } from "./shared";
 import { Bone, rowsOf, Skeleton, TabBones, vary } from "./Skeletons";
-import VideoReview, { Status, STATUS_NAMES, videoUrl } from "./VideoReview";
+import VideoReview, { Status, VideoBones, STATUS_NAMES, videoUrl } from "./VideoReview";
 import video from "./videos.module.css";
 
 // /admin/videos: the video series, to watch and mark before it is published,
@@ -26,6 +26,7 @@ import video from "./videos.module.css";
 // from the workflow in .github/workflows/video-review.yml.
 
 export default function VideosPage(): React.JSX.Element {
+  const open = new URLSearchParams(useLocation().search).has("video");
   return (
     <Shell
       page="videos"
@@ -33,6 +34,7 @@ export default function VideosPage(): React.JSX.Element {
       lead="Watch each video before it is published, leave notes at the moments that need work, and approve it once nothing does."
       description="The video series, for the book's admins to review."
       wide
+      ownHeading={open}
       skeleton={<ListBones />}
     >
       <Videos />
@@ -97,7 +99,10 @@ function Videos(): React.JSX.Element {
     return () => window.removeEventListener("scroll", keep);
   }, [open]);
 
-  if (!list) return error ? <Message kind="error">{error}</Message> : <ListBones />;
+  if (!list) {
+    if (error) return <Message kind="error">{error}</Message>;
+    return open ? <VideoBones /> : <ListBones />;
+  }
 
   const current = open ? list.videos.find((v) => v.id === open) : undefined;
   if (current) {
@@ -123,9 +128,10 @@ function Videos(): React.JSX.Element {
   return (
     <>
       {open ? (
-        <Message kind="info">
-          There is no copy of that video to watch. It may have been renamed, or not be voiced yet.
-        </Message>
+        <>
+          <h1 className={video.title}>There is no copy of that video to watch</h1>
+          <p className={video.meta}>It may have been renamed, or not be voiced yet.</p>
+        </>
       ) : null}
       <SectionList list={list} section={section} show={show} />
     </>
@@ -173,15 +179,17 @@ function SectionList({
           </button>
         ))}
       </div>
-      <Tabs
-        label="Status"
-        options={SHOWN.map(({ value, label }) => ({
-          value,
-          label: `${label} ${value ? own.filter((v) => v.status === value).length : own.length}`,
-        }))}
-        value={show}
-        onChange={(value) => history.replace(sectionUrl(section, value))}
-      />
+      <div className={video.statuses}>
+        <Tabs
+          label="Status"
+          options={SHOWN.map(({ value, label }) => ({
+            value,
+            label: `${label} ${value ? own.filter((v) => v.status === value).length : own.length}`,
+          }))}
+          value={show}
+          onChange={(value) => history.replace(sectionUrl(section, value))}
+        />
+      </div>
 
       <div className={video.summary}>
         <span className={styles.count}>
@@ -316,7 +324,9 @@ function ListBones(): React.JSX.Element {
       <div className={video.sections}>
         <TabBones widths={rowsOf(6).map(() => "3.25rem")} />
       </div>
-      <TabBones widths={["2.5rem", "5rem", "7rem", "5rem"]} />
+      <div className={video.statuses}>
+        <TabBones widths={["2.5rem", "5rem", "7rem", "5rem"]} />
+      </div>
       <div className={video.summary}>
         <span className={styles.count}>
           <Bone width="9rem" />
