@@ -11,7 +11,7 @@
   const SHAPE = 0.45; // a bar that is still to grow, over which the full one then shows
   const CIRCLE = 0.22; // where a mark will go
   const GRAY = "rgb(96, 103, 112)", INK = "#1c1e21";
-  const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .title, .title *";
+  const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub";
   const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
   /** Moves a part along its path, again and again, for as long as the board is up. */
   const again = (el, t, until, run, d) => {
