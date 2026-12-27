@@ -29,6 +29,16 @@ You write scripts for CPA Bear's video series: lessons of 7 to 10 minutes for so
 **BAR.** Say in one sentence what FAR covered, then go on from there. 8.3 Under Armour: the SEC's order is about disclosure, and does not say that the revenue broke GAAP. 10.1 Enron is older than today's VIE rules, and the script says so.
 **ISC.** Take the side of the auditor or adviser: what to look for, what the control does, what evidence shows that it works. Explain an attack only as far as a CPA needs to recognize it and choose a control, never as steps that someone could follow. Queries and logs go in `code`, with small tables of invented data.
 
+## The next format (a pilot)
+
+Three videos try another format, which the project's owner asked for: FAR 2.3, AUD 12.3, and REG 5.1. Until it is approved, the other videos keep the rules above. What differs:
+
+- **Begin with the topic.** The hook says what it is, in a sentence or two, and what it is for. Then comes a real company that viewers know, with its own figures. A bear company comes after that, for the numbers to work with.
+- **Real companies wherever one fits,** two to four in a video, each to show one thing: what it looks like, where the line is, or what a mistake costs. Open the company's own filing or the court's opinion first, take the figures from there, and name the source on screen in `small`. Say what a source says and no more. When a filing gives no reason, say so.
+- **No question at the end,** and no "Stop the video". A viewer who only listens cannot weigh four choices, so work the problem out loud instead. The practice questions go in videos of their own.
+- **Go wider with the time that leaves:** the variations the exam asks about (a gain in place of a loss, a sale during the year, the other endings of a report) and the places where the topic shows up next.
+- **Pictures** in place of icons where there is room, and beside the words that open a topic. See Pictures in the README.
+
 ## The voice
 
 - Out loud, to one person. Short sentences, contractions, the plain word before the technical one. 900 to 1,300 words (a simulation up to 1,600). Don't pad, and don't read the screen aloud: the screen has the numbers and names, and the voice says why.

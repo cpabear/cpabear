@@ -1,24 +1,26 @@
 # Where the series stands
 
-As of December 26, 2026. All 561 scripts are written and checked, and what is left is the voice.
+As of December 27, 2026. All 561 scripts are written and checked, and what is left is the voice.
 
-In the current design, 503 videos are rendered: 211 with the voice and 292 silent, with captions. The other 58 (the first 56 FAR videos under "Voice again", and AUD 5.2 and 7.2) are not, since the recordings they have say the old words.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). If it is approved, every other script changes, and so do the counts below.
+
+In the current design, 503 videos are rendered: 213 with the voice and 290 silent, with captions. The other 58 (the first 56 FAR videos under "Voice again", and AUD 5.2 and 7.2) are not, since the recordings they have say the old words.
 
 | Section | Scripts | Voiced | Never voiced | Voice again | Credits, about |
 |---|---:|---:|---:|---:|---:|
 | FAR | 112 | 112 | None | 57 | 12,000 |
-| AUD | 98 | 64 | 34 | 3 | 52,000 |
-| REG | 100 | 5 | 95 | None | 146,000 |
+| AUD | 98 | 65 | 33 | 3 | 50,000 |
+| REG | 100 | 6 | 94 | None | 144,000 |
 | BAR | 94 | 5 | 89 | None | 139,000 |
 | ISC | 78 | 78 | None | None | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **561** | **269** | **292** | **60** | **466,000** |
+| **All** | **561** | **271** | **290** | **60** | **462,000** |
 
 The credits are estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
 ## ISC has another voice: Voxtral's Rob
 
-All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob, so the section has one narrator. That includes the five that once had the ElevenLabs voice. The other sections keep Lauren unless this list says otherwise.
+All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob, so the section has one narrator. That includes the five that once had the ElevenLabs voice. The other sections keep Lauren, except the pilot's three videos, whose scripts say `voice: Rob`.
 
 - **Done.** All 78 are recorded, checked, and rendered.
 - **How.** `narrate.py` picks the voice by the section (`voice_of`). Rob's settings, spellings, and sounds are `ROB_SETTINGS`, `ROB_SPOKEN`, and `ROB_SOUNDS` there, apart from Lauren's. Mistral sends no times with the voice, so [`align.py`](align.py) finds each word in the audio. On ElevenLabs recordings, half the words came within 0.04 seconds of the times it gave, and 19 in 20 within about 0.3.
@@ -45,7 +47,7 @@ for n in 0-1 1-2 1-3 1-4 1-5 2-1 2-4 2-5 2-7 2-8 2-10 2-12 3-3 3-5 3-6 4-1 4-3 4
 for n in 0-1 5-2 7-2; do .venv/bin/python videos/narrate.py videos/aud/$n-*/ || break; done
 ```
 
-## Never voiced: 292 videos, about 452,000 credits
+## Never voiced: 290 videos, about 449,000 credits
 
 A video that has been voiced has a `captions.srt` beside its `script.md`, and one that never was does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
 
@@ -53,18 +55,18 @@ A video that has been voiced has a `captions.srt` beside its `script.md`, and on
 for d in $(ls -dv videos/{far,aud,reg,bar,isc,tcp}/*/); do [ -f "$d/captions.srt" ] || echo "$d"; done
 ```
 
-### AUD: 34 videos, about 51,000 credits
+### AUD: 33 videos, about 50,000 credits
 
 | Unit | To voice | Videos | Credits |
 |---|---:|---|---:|
 | 9. Sampling | 4 of 5 | 9.1, 9.2, 9.3, 9.5 | 6,300 |
 | 10. Cash, investments, revenue, and inventory | 6 of 7 | 10.1, 10.3, 10.4, 10.5, 10.6, 10.7 | 8,700 |
-| 12. Finishing the audit | 7 of 7 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7 | 10,900 |
+| 12. Finishing the audit | 6 of 7 | 12.1, 12.2, 12.4, 12.5, 12.6, 12.7 | 9,300 |
 | 13. The auditor's report | 5 of 6 | 13.2, 13.3, 13.4, 13.5, 13.6 | 7,900 |
 | 14. Other reporting | 4 of 4 | 14.1, 14.2, 14.3, 14.4 | 6,300 |
 | 15. Reviews, attestation, and government audits | 8 of 8 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8 | 11,400 |
 
-### REG: 95 videos, about 146,000 credits
+### REG: 94 videos, about 144,000 credits
 
 Check a fact in five of these before you voice them: 2.8 (what it says about the *Ultramares* case), 5.3 (the $31 million and the quotes), 6.4 and 8.5 (a bill, H.R. 10357, would bring digital assets under the wash sale rule), and 11.4 (whether the 1% floor lowers the 10% limit on a corporation's gifts, which the final instructions for the 2026 Form 1120 should say).
 
@@ -75,7 +77,7 @@ Check a fact in five of these before you voice them: 2.8 (what it says about the
 | 2. Positions, penalties, and the accountant's liability | 9 of 9 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9 | 13,600 |
 | 3. Agency, contracts, and sales of goods | 9 of 10 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.10 | 12,600 |
 | 4. Debtors and creditors | 5 of 5 | 4.1, 4.2, 4.3, 4.4, 4.5 | 8,700 |
-| 5. Federal rules and business structures | 6 of 6 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6 | 8,700 |
+| 5. Federal rules and business structures | 5 of 6 | 5.2, 5.3, 5.4, 5.5, 5.6 | 7,300 |
 | 6. Basis, gains, and losses | 7 of 8 | 6.1, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8 | 10,600 |
 | 7. Depreciation and amortization | 4 of 4 | 7.1, 7.2, 7.3, 7.4 | 7,000 |
 | 8. Income and filing status | 9 of 9 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9 | 14,100 |

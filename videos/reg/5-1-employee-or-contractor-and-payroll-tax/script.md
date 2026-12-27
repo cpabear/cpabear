@@ -24,7 +24,7 @@ small @quote Uber's Form 10-K for 2025
 
 When somebody works for a business, the tax law puts them in one of two groups. [emp] An employee works under the business's control: when, where, and how. [con] An independent contractor runs a business of their own, and promises a result. It matters because of the payroll taxes. For an employee, the business withholds tax from the pay, and adds some tax of its own. For a contractor, it does neither. [uber] That's why companies fight over it. Take Uber. It treats its drivers as contractors. And in its annual report for 2025, it tells investors, [quote] quote, "Our business would be adversely affected if Drivers were classified as employees, workers or quasi-employees." [title] In this video, we'll see who pays each tax, and then how the IRS decides who's an employee. We'll look at two famous cases, FedEx and Microsoft, and at the workers that the law decides for us.
 
-## Follow $100 of her pay (hundred)
+## Where $100 of pay goes (hundred)
 
 ```screen
 # What happens to $100 of Mia's pay?
@@ -53,7 +53,7 @@ text @h5 She deducts ==@h7 half== when she figures her adjusted gross income
 
 Let's start with the money. Mia takes pictures of tents for Grizzly Inc., which sells camping gear, and it pays her $60,000 a year. Follow just $100 of that. [e1] Say she's an employee. Before she ever sees the money, [e2] Grizzly takes out $7.65, for Social Security and Medicare. That's her share, and it's called FICA. [e3] Then Grizzly adds $7.65 of its own, on top of the $100. So each side pays half. [c1] Now make her a contractor. Nobody takes anything out of her pay, [c3] and Grizzly adds nothing. [c2] So Mia pays both halves herself, as self-employment tax. If she has no expenses, it comes to $14.13. Why isn't it exactly double? [half] The rate is double. It's 15.3%. [h1] But you don't use the whole $100. [h2] You use 92.35% of it. [h6] The rest gets left out, to stand in for the employer's half. An employee doesn't pay this tax on the employer's half, so Mia doesn't, either. [h3] Take 15.3% of what's left, [h4] and that's $14.13. [h5] Then she gets one more break. She can deduct [h7] half of the tax when she figures her adjusted gross income.
 
-## Shared, or not (four)
+## Four taxes, and who pays each one (four)
 
 ```screen
 # Two of these taxes are shared, and two are not
@@ -67,7 +67,7 @@ svg h=604
 <g data-at="fut"><text x="0" y="522" font-weight="500">FUTA</text></g><g data-at="fur"><text class="ax" x="0" y="566">0.6% from the employer only</text></g>
 <g data-at="fut" data-fx="sweep"><bar x="640" y="486" width="28" height="52" class="green" /></g><g data-at="fut+0.4"><text x="640" y="582">The first $7,000</text></g>
 --- @year
-# That is where the $4,632 comes from
+# Mia costs $4,632 more as an employee
 table Grizzly's cost for the year | Employee | Contractor
 - @y1 Mia's pay | $60,000 | $60,000
 - @y2 Its share of FICA, 7.65% | 4,590 | 0
@@ -77,7 +77,7 @@ table Grizzly's cost for the year | Employee | Contractor
 
 Now the four taxes, one at a time. The exam likes to ask where each one starts and stops. [ss] Social Security is 6.2% from each side, but only up to a limit. For 2026, that's the first $184,500 of wages. [med] Medicare is 1.45% from each side, and it never stops. Put the two together, and you've got the 7.65%. [ext] The other two aren't shared. Once wages pass $200,000, there's another 0.9% of Medicare tax, and it comes [exr] only from the employee. Grizzly withholds it, but it doesn't match it. [fut] And the last one is only Grizzly's. It's FUTA, for unemployment. The rate is 6% of the first $7,000, but there's a credit for state unemployment tax, so it's usually [fur] 0.6%. Nothing comes out of Mia's pay for it. [year] So here's Grizzly's year. [y1] Mia's $60,000. [y2] Its share of FICA is $4,590. [y3] FUTA is $42. [y4] That's $4,632 more than a contractor would cost.
 
-## A bigger salary (ceo)
+## A salary above the limits (ceo)
 
 ```screen
 # What Grizzly pays on its CEO's $220,000
@@ -119,11 +119,11 @@ So the label is worth money. Which one is Mia? [doc] Grizzly says that's easy. J
 [left 46]
 image van 4:3 w=700
 [right]
-table |
-- @agr The agreement | Nobody at FedEx sets your hours or your route
-- @s1 The work | FedEx picks the packages, the days, and the times
-- @s2 The look | The truck's paint, a uniform, and a clean shave
-- @s3 The day | Loads that fill 9.5 to 11 hours
+big @agr On paper, they set the hours and route
+list tight
+- @s1 But FedEx chose the packages, // the days, and the times
+- @s2 It set the truck's color, // the uniform, and even the hair
+- @s3 Its loads filled 9.5 to 11 hours
 text @hold The court, in 2014: ==@hold2 employees==
 ```
 
@@ -150,11 +150,11 @@ The IRS sorts the evidence into three groups. To see them, meet Owen. He shoots 
 [left 46]
 image team 3:2 w=700
 [right]
-table |
-- @m1 On paper | Contractors, who pay their own taxes
-- @m2 At work | The same teams, bosses, and hours
-- @m3 The IRS, 1990 | Employees, so taxes were due
-- @m4 A court, 1997 | They can join the stock purchase plan
+table tight Freelancers |
+- @m1 On paper | Contractors
+- @m2 At work | Same teams, same hours
+- @m3 The IRS | Employees
+- @m4 A court | In the stock plan, too
 text @flsa Overtime law has a test of its own
 ```
 

@@ -18,21 +18,21 @@ big Going concern
 list plain
 - @what A company that can stay in business, // and pay its debts as they come due
 - @assume Its financial statements **assume** it
-- @ask So somebody has to look ahead, and check: // management first, and then the auditor
+- @ask So somebody has to check: // management first, then the auditor
 --- @we
-# WeWork, 2023
-[left 44]
-image coworking 5:4 w=640
+# When the answer is bad
+[left 46]
+image coworking 5:4 w=690
 [right]
-table |
-- @w1 Net loss, second quarter | $397 million
+table WeWork, 2023 |
+- @w1 Loss for one quarter | $397 million
 - @w2 Cash | $205 million
-- @w3 August 8 | "Substantial doubt"
-- @w4 November 6 | Files for bankruptcy
-small @w1 From WeWork's second quarter results and its filing with the SEC
+- @w3 August 8 | Substantial doubt
+- @w4 November 6 | Bankruptcy
+small @w1 WeWork's results, and its filing with the SEC
 ```
 
-A going concern is [what] a company that can stay in business, and pay its debts as they come due. [assume] Financial statements assume that. It's why a delivery truck is on the balance sheet at its cost, less depreciation, and not at what it would bring in a quick sale. [ask] But sometimes that isn't a safe assumption, so somebody has to look ahead and check. Management does it first, and then the auditor does. [we] Here's what it looks like when the answer is bad. WeWork rents out shared offices, and it was once valued at $40 billion. [w1] In August 2023, it reported a loss of $397 million, for just one quarter. [w2] It had $205 million in cash. [w3] And it said that, quote, "substantial doubt exists about the company's ability to continue as a going concern." [w4] Three months later, it filed for bankruptcy. [title] In this video, we'll see how far ahead you look, which signs matter, and how you decide if a plan is good enough. Then we'll look at what goes in the notes, and in the auditor's report.
+A going concern is [what] a company that can stay in business, and pay its debts as they come due. [assume] Financial statements assume that. It's why a delivery truck is on the balance sheet at its cost, less depreciation, and not at what it would bring in a quick sale. [ask] But sometimes that isn't a safe assumption, so somebody has to look ahead and check. Management does it first, and then the auditor does. [we] Here's what it looks like when the answer is bad. WeWork rents out shared offices, and SoftBank once valued it at $40 billion. [w1] In August 2023, it reported a loss of $397 million, for just one quarter. [w2] It had $205 million in cash. [w3] And it said that, quote, "substantial doubt exists about the company's ability to continue as a going concern." [w4] Three months later, it filed for bankruptcy. [title] In this video, we'll see how far ahead you look, which signs matter, and how you decide if a plan is good enough. Then we'll look at what goes in the notes, and in the auditor's report.
 
 ## Meet Koala Inc. (koala)
 
@@ -144,18 +144,18 @@ Here it is on the chart. [old] This is the cash without her money. [up] And this
 
 ```screen
 # Kodak had a plan, and it still did not count
-[left 42]
-image film 6:5 w=620
+[left 44]
+image film 6:5 w=660
 [right]
 table Kodak, 2025 |
 - @k1 August 11 | Substantial doubt
-- @k2 The plan | Pay off debt with extra pension money
-- @k3 The problem | "Not solely within Kodak's control"
-- @k4 November 6 | "Going Concern Fully Resolved"
-small @k1 From Kodak's second and third quarter results
+- @k2 The plan | Extra pension money
+- @k3 The problem | Not only up to Kodak
+- @k4 November 6 | Fully resolved
+small @k1 Kodak's second and third quarter results
 ```
 
-Here's how strict that word "probable" is, in real life. In August 2025, Kodak, the film and camera company, had $155 million in cash, and a lot of debt to deal with. [k2] It had a plan, too. There was extra money in its pension plan, and it would use that to pay off debt, and refinance the rest. [k3] But parts of that plan were up to other people. So Kodak said that its plans were, quote, "not solely within Kodak's control," and that meant they weren't probable under U.S. GAAP. [k1] It had to report substantial doubt. Management believed in the plan, and it still didn't count. [k4] And three months later, Kodak reported that the problem was fully resolved. So remember what this warning is. It isn't a prediction that the company will fail. WeWork did. Kodak didn't.
+Here's how strict that word "probable" is, in real life. In August 2025, Kodak, the film and camera company, had $155 million in cash, and a lot of debt to deal with. [k2] It had a plan, too. There was extra money in its pension plan, and it would use that to pay off debt, and refinance the rest. [k3] But parts of that plan were up to other people. So Kodak said that its plans were, quote, "not solely within Kodak's control," and that meant they weren't probable under U.S. GAAP. [k1] It had to report substantial doubt. Management believed in the plan, and it still didn't count. [k4] And three months later, Kodak reported that the problem was fully resolved. So remember what this warning is. It isn't a prediction that the company will fail. WeWork ended up in bankruptcy, and Kodak didn't.
 
 ## What the notes have to say (notes)
 

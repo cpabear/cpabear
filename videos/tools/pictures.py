@@ -22,6 +22,7 @@ import argparse
 import base64
 import json
 import os
+import struct
 import subprocess
 import sys
 import time
@@ -29,6 +30,8 @@ import urllib.error
 import urllib.request
 import uuid
 from pathlib import Path
+
+import numpy as np
 
 HERE = Path(__file__).resolve().parent.parent
 SITE = HERE.parent / "apps/web/static/img"
@@ -153,9 +156,12 @@ def pick(video, choices):
     for choice in choices:
         name, n = choice.split("=")
         source, to = WAIT / video / f"{name}-{n}.png", HERE / video / f"{name}.webp"
-        # Trims the clear margin: the box around everything that is more than barely there.
-        box = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-loop", "1", "-t", "0.2", "-i", str(source), "-vf", "alphaextract,cropdetect=limit=12:round=2:reset=0:skip=0", "-f", "null", "-"], capture_output=True, text=True).stderr
-        crop = box.rsplit("crop=", 1)[1].split()[0]
+        # Trims the clear margin: the box around everything that is more than barely there, and two pixels more.
+        wide = struct.unpack(">I", source.read_bytes()[16:20])[0]
+        seen = np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(source), "-vf", "alphaextract", "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True, check=True).stdout, np.uint8).reshape(-1, wide) > 12
+        (top, bottom), (left, right) = (np.flatnonzero(seen.any(axis))[[0, -1]] for axis in (1, 0))
+        left, top = max(int(left) - 2, 0), max(int(top) - 2, 0)
+        crop = f"{min(int(right) + 3, wide) - left}:{min(int(bottom) + 3, len(seen)) - top}:{left}:{top}"
         subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(source), "-vf", f"crop={crop},scale='if(gt(iw,ih),min({KEEP},iw),-2)':'if(gt(iw,ih),-2,min({KEEP},ih))':flags=lanczos", "-c:v", "libwebp", "-quality", "88", "-pix_fmt", "yuva420p", str(to)], check=True)
         print(to.relative_to(HERE), crop, f"{to.stat().st_size // 1024} KB")
 

@@ -1,12 +1,10 @@
 {
-  "handover": { "shape": "wide", "bears": ["brown", "panda"], "shows": "A brown bear carefully hands a small model of a cafe, with a green and white striped awning, to a giant panda, who holds out both arms to take it. The model is about as big as the bear's chest. The two stand facing each other, side on." },
-  "medicines": { "shape": "square", "shows": "A white medicine bottle with a green cap standing beside a foil strip of tablets, with two green and white capsules lying in front." },
-  "devices": { "shape": "square", "shows": "A white heart monitor on a small stand, with a plain green screen that shows one simple white heartbeat line, and a gray stethoscope lying in front of it." },
-  "consumer": { "shape": "square", "shows": "Things from a bathroom shelf: one large tan adhesive bandage standing up at the back, a clear bottle of green mouthwash, and a small white pump bottle of lotion. No brand marks." },
-  "turbine": { "shape": "square", "shows": "A tall white wind turbine with three blades, standing behind a white ring-shaped MRI scanner with a green table that slides into it." },
-  "servers": { "shape": "square", "shows": "A row of three tall charcoal server cabinets in a data center, with rows of small green lights on their fronts." },
-  "supermarket": { "shape": "square", "shows": "A big supermarket building, white with a flat roof and a wide green band over its glass doors, with one shopping cart out in front. No sign." },
-  "tea": { "shape": "square", "shows": "Three plain green boxes of tea stacked in a small pile, with a white cup of tea in front, a tea bag's string hanging over its side." },
-  "cafe": { "shape": "square", "shows": "A small corner cafe, white walls, a green and white striped awning over a large window and a door, with one small round table and two chairs outside. No sign." },
-  "office": { "shape": "square", "shows": "A plain modern office building, about eight floors, light gray with rows of dark windows and a green front door." }
+  "handover": {"shape": "wide", "bears": ["brown", "panda"], "shows": "A brown bear carefully hands a small model of a cafe, with a green and white striped awning, to a giant panda, who holds out both arms to take it. The model is about as big as the bear's chest. The two stand facing each other, side on."},
+  "consumer": {"shape": "square", "shows": "Things from a bathroom shelf: one large tan adhesive bandage standing up at the back, a clear bottle of green mouthwash, and a small white pump bottle of lotion. No brand marks."},
+  "turbine": {"shape": "square", "shows": "A tall white wind turbine with three blades, standing behind a white ring-shaped MRI scanner with a green table that slides into it."},
+  "servers": {"shape": "square", "shows": "A row of three tall charcoal server cabinets in a data center, with rows of small green lights on their fronts."},
+  "supermarket": {"shape": "square", "shows": "A big supermarket building, white with a flat roof and a wide green band over its glass doors, with one shopping cart out in front. No sign."},
+  "tea": {"shape": "square", "shows": "Three plain green boxes of tea stacked in a small pile, with a white cup of tea in front, a tea bag's string hanging over its side."},
+  "cafe": {"shape": "square", "shows": "A small corner cafe, white walls, a green and white striped awning over a large window and a door, with one small round table and two chairs outside. No sign."},
+  "office": {"shape": "square", "shows": "A plain modern office building, about eight floors, light gray with rows of dark windows and a green front door."}
 }

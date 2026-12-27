@@ -81,6 +81,18 @@ The published ones come from Merriam-Webster, which allows others for several of
 
 Some words are said two ways, and the sentence decides. Listen for these: **read** ("reed" or "red"), **live**, **record**, **close**, **minute**, **content**, **contract**, **object**, **project**, **subject**, **permit**, **refuse**, **separate**, **duplicate**, **estimate**, **use**, and **lead**.
 
+## Companies
+
+| Name | Said | From |
+|---|---|---|
+| Kenvue | "KEN-view" | Johnson & Johnson's press release of September 28, 2022 ("ken-view") |
+| Asda | "AZ-duh" | Wikipedia's IPA |
+| Kyndryl | "KIN-drill" | Not confirmed: no page we could read says |
+| GE Vernova, GE, IBM | "G-E ver-NOH-vuh", "G-E", "I-B-M" | Usual |
+| WeWork, Kodak, FedEx, Uber | As anyone says them | Usual |
+
+Voxtral's Rob says all of these well as they are written. For a new name, look for the company's own word on it before it is voiced.
+
 ## Where these were heard
 
 Checked on December 26, 2026, by transcribing parts of public podcasts, then looking at the sound of the words that mattered.
