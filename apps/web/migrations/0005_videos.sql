@@ -15,7 +15,7 @@ create table "video" (
   -- Its place in the whole series, or null once the series no longer has it.
   -- The row stays, so its notes do too.
   "position" integer,
-  -- The copy in the bucket, at <id>/<copy>.mp4 and .vtt, or null when there is
+  -- The copy in the bucket, at <id>/<copy>.mp4 and so on, or null when there is
   -- none yet. copy is a hash of everything it is made from, and content of its
   -- own words, recordings, captions, and pictures.
   "copy" text,

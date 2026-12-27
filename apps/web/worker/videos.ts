@@ -34,12 +34,13 @@ import { apiError, fromOwnSite, json, readJson } from "./http";
 //   PATCH  /api/admin/videos/notes          mark one done, or not done
 //   DELETE /api/admin/videos/notes?id=<id>  delete one
 //   GET    /api/admin/videos/files/...      a video, or the part of it that the
-//                                           player asks for, or its captions
+//                                           player asks for, its captions, or
+//                                           its slides
 //
 // For the workflow that renders them (.github/workflows/video-review.yml and
 // videos/tools/review.py):
 //   POST /api/videos/series      every video in the series, by its list.json
-//   PUT  /api/videos/upload/...  a video or its captions
+//   PUT  /api/videos/upload/...  a video, its captions, or its slides
 //   POST /api/videos/copies      show them in place of the copy before
 
 /* Who may upload: a workflow run can ask GitHub for a token, good for a few
@@ -79,8 +80,14 @@ async function fromWorkflow(request: Request): Promise<boolean> {
 const SECTIONS = new Set<string>(EXAM_SECTIONS.map((s) => s.id));
 const ID = /^[a-z]{3}\/[a-z0-9-]{1,120}$/;
 const HASH = /^[0-9a-f]{24}$/;
-const FILE = /^([a-z]{3}\/[a-z0-9-]{1,120})\/([0-9a-f]{24})\.(mp4|vtt)$/;
-const TYPES = { mp4: "video/mp4", vtt: "text/vtt; charset=utf-8" } as const;
+const FILE = /^([a-z]{3}\/[a-z0-9-]{1,120})\/([0-9a-f]{24})\.(mp4|vtt|webp|json)$/;
+const TYPES = {
+  mp4: "video/mp4",
+  vtt: "text/vtt; charset=utf-8",
+  // One picture of all its slides, and their times
+  webp: "image/webp",
+  json: "application/json",
+} as const;
 /** Cloudflare refuses a larger request before it gets here. A video of 10
  *  minutes is about 20 MB. */
 const UPLOAD_MAX = 100_000_000;
@@ -108,7 +115,7 @@ export async function handleVideos(request: Request, env: Env, pathname: string)
     if (!(await fromWorkflow(request))) {
       return apiError(401, "signin", "Only the workflow that renders the videos can do this.");
     }
-    if (pathname === VIDEOS_API.series && method === "POST") return await setSeries(request, env);
+    if (pathname === VIDEOS_API.series && method === "POST") return await setSeries(request, env, bucket);
     if (pathname === VIDEOS_API.copies && method === "POST") return await showCopy(request, env, bucket);
     if (pathname.startsWith(VIDEOS_API.upload) && method === "PUT") {
       return await upload(request, bucket, pathname);
@@ -136,7 +143,7 @@ export async function handleVideos(request: Request, env: Env, pathname: string)
 
 /* Uploading */
 
-async function setSeries(request: Request, env: Env): Promise<Response> {
+async function setSeries(request: Request, env: Env, bucket: R2Bucket): Promise<Response> {
   const videos = (await readJson<SeriesRequest>(request))?.videos;
   const ok =
     Array.isArray(videos) &&
@@ -165,11 +172,25 @@ async function setSeries(request: Request, env: Env): Promise<Response> {
       `select "id", "copy", "content" from "video" where "position" is not null and "copy" is not null`,
     ),
   ]);
+  const files = await everyFile(bucket);
   const body: SeriesResponse = { copies: {} };
   for (const { id, copy, content } of rows.results as { id: string; copy: string; content: string }[]) {
-    body.copies[id] = { copy, content };
+    const slides = files.has(`${id}/${copy}.webp`) && files.has(`${id}/${copy}.json`);
+    body.copies[id] = { copy, content, slides };
   }
   return json(body);
+}
+
+/** The name of every file in the bucket. It gives a thousand at a time. */
+async function everyFile(bucket: R2Bucket): Promise<Set<string>> {
+  const keys = new Set<string>();
+  let cursor: string | undefined;
+  do {
+    const page = await bucket.list({ cursor });
+    for (const { key } of page.objects) keys.add(key);
+    cursor = page.truncated ? page.cursor : undefined;
+  } while (cursor);
+  return keys;
 }
 
 async function upload(request: Request, bucket: R2Bucket, pathname: string): Promise<Response> {
@@ -187,9 +208,11 @@ async function showCopy(request: Request, env: Env, bucket: R2Bucket): Promise<R
     return invalid();
   }
   const { id, copy, content, seconds } = body;
-  const keep = [`${id}/${copy}.mp4`, `${id}/${copy}.vtt`];
+  const keep = Object.keys(TYPES).map((ending) => `${id}/${copy}.${ending}`);
   const there = await Promise.all(keep.map((key) => bucket.head(key)));
-  if (there.includes(null)) return apiError(409, "invalid", "Upload the video and its captions first.");
+  if (there.includes(null)) {
+    return apiError(409, "invalid", "Upload the video, its captions, and its slides first.");
+  }
   const { meta } = await env.DB.prepare(
     `update "video" set "copy" = ?2, "content" = ?3, "seconds" = ?4, "copied_at" = ?5,
        "status" = iif("content" = ?3, "status", 'review'),

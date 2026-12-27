@@ -17,10 +17,11 @@ import { examSection } from "@cpabear/core/sections";
 import { request } from "./api";
 import { formatDate, Message, plural, Spinner, styles } from "./shared";
 import { Bone, rowsOf, Skeleton } from "./Skeletons";
+import VideoSlides from "./VideoSlides";
 import video from "./videos.module.css";
 
-// One video of /admin/videos: the player, what the admin thinks of it, and
-// notes at moments in it. Typing a note stops the video and keeps the moment
+// One video of /admin/videos: the player, what the admin thinks of it, notes
+// at moments in it, and its slides. Typing a note stops the video and keeps the moment
 // it stopped at; adding it goes on playing.
 
 const SCRIPTS = "https://github.com/cpabear/cpabear/blob/main/videos/";
@@ -342,6 +343,19 @@ export default function VideoReview({
           </>
         )}
       </section>
+
+      <VideoSlides
+        file={file}
+        time={time}
+        onShow={(seconds) => {
+          player.current?.pause();
+          goTo(seconds);
+        }}
+        onPlay={(seconds) => {
+          goTo(seconds);
+          void player.current?.play().catch(() => {});
+        }}
+      />
     </div>
   );
 }

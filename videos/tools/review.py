@@ -2,7 +2,7 @@
 """Puts each video on the site's review page, cpabear.com/admin/videos, where admins watch it before it is published.
 
 review.py plan [name ...] [--force]        which videos have to be rendered: for .github/workflows/video-review.yml, which runs both
-review.py make                             renders the videos in $TODO, as plan wrote them, and uploads each
+review.py make                             renders the videos in $TODO, as plan wrote them, and uploads each with pictures of its slides
 
 A name is a section (isc), a chapter (ISC-20), or a video's number (isc/11.2).
 
@@ -17,6 +17,7 @@ import chapters, voices
 from chapters import NARRATION, REPO, VIDEOS, quietly, read, run, tell
 SITE, AUDIENCE = os.environ.get("SITE") or "https://cpabear.com", "cpabear-videos"
 JOB = 30  # planned minutes of video in a job, which takes about half as long, after two minutes of setting up
+QUICK = 0.15  # how long a video's slides take, beside the video
 
 
 def token():
@@ -57,28 +58,33 @@ def plan(names, force):
         if chapters.unvoiced(s, recorded): waiting += 1; continue
         copy = chapters.fingerprint(s, blobs, asked)
         own = [[p, blobs[p]] for p in sorted(blobs) if p.startswith(f"videos/{s['id']}/")] + [f.stem for f, _ in voices.spoken(VIDEOS / s["id"])]
-        if force or have.get(s["id"], {}).get("copy") != copy:
-            todo.append({"id": s["id"], "copy": copy, "content": hashlib.sha256(json.dumps(own).encode()).hexdigest()[:24], "minutes": s["videos"][0]["minutes"]})
+        there = have.get(s["id"], {}); current = there.get("copy") == copy and not force
+        if current and there.get("slides"): continue
+        todo.append({"id": s["id"], "copy": copy, "content": hashlib.sha256(json.dumps(own).encode()).hexdigest()[:24], "minutes": s["videos"][0]["minutes"] * (QUICK if current else 1), "slides_only": current})
     jobs = []
     for v in todo:  # in order, so that a job's name says what is in it
         if not jobs or sum(w["minutes"] for w in jobs[-1]) + v["minutes"] > JOB or jobs[-1][0]["id"][:3] != v["id"][:3]: jobs.append([])
         jobs[-1].append(v)
     number = lambda v: re.match(r"\w+/(\d+)-(\d+)", v["id"]).expand(r"\1.\2")
     tell("jobs", json.dumps([{"name": f"{job[0]['id'][:3].upper()} {number(job[0])}" + (f" to {number(job[-1])}" if len(job) > 1 else ""), "folders": " ".join(v["id"] for v in job), "videos": json.dumps(job)} for job in jobs]))
-    lines = [f"### Videos to render: {len(todo)}, in {len(jobs)} jobs", "", *(f"- {v['id']}" for v in todo), "", f"{len(wanted) - waiting - len(todo)} are on the review page as they are, and {waiting} wait for the voice."]
+    slides = sum(v["slides_only"] for v in todo)
+    lines = [f"### Videos to render: {len(todo) - slides}, and {slides} that need only their slides, in {len(jobs)} jobs", "", *(f"- {v['id']}" + (" (slides)" if v["slides_only"] else "") for v in todo), "", f"{len(wanted) - waiting - len(todo)} are on the review page as they are, and {waiting} wait for the voice."]
     if to := os.environ.get("GITHUB_STEP_SUMMARY"): Path(to).open("a").write("\n".join(lines) + "\n")
     print("\n".join(lines))
 
 
 def make(v):
-    folder, name = VIDEOS / v["id"], v["id"].partition("/")[2]; out = VIDEOS / "build" / f"{name}.mp4"
+    folder, name = VIDEOS / v["id"], v["id"].partition("/")[2]; out = VIDEOS / "build" / f"{name}.mp4"; to = f"/api/videos/upload/{v['id']}/{v['copy']}"
     if missing := [f for f, _ in voices.spoken(folder) if not f.exists()]: raise RuntimeError(f"{len(missing)} passages have no recording here")
     quietly(sys.executable, VIDEOS / "narrate.py", folder)
+    slides = VIDEOS / "build" / name / "slides"; run("node", VIDEOS / "tools/slides.mjs", name, slides)
+    for ending, kind in (("webp", "image/webp"), ("json", "application/json")): site("PUT", f"{to}.{ending}", slides.with_suffix(f".{ending}").read_bytes(), kind)
+    if v["slides_only"]: print(f"{v['id']}: slides uploaded", flush=True); return
     run("node", VIDEOS / "render.mjs", name, out)
     captions = "WEBVTT\n\n" + re.sub(r"(\d\d:\d\d:\d\d),(\d{3})", r"\1.\2", (folder / "captions.srt").read_text())
     seconds = float(read("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out))
-    site("PUT", f"/api/videos/upload/{v['id']}/{v['copy']}.vtt", captions.encode(), "text/vtt")
-    site("PUT", f"/api/videos/upload/{v['id']}/{v['copy']}.mp4", out.read_bytes(), "video/mp4")
+    site("PUT", f"{to}.vtt", captions.encode(), "text/vtt")
+    site("PUT", f"{to}.mp4", out.read_bytes(), "video/mp4")
     site("POST", "/api/videos/copies", json.dumps({**{k: v[k] for k in ("id", "copy", "content")}, "seconds": round(seconds, 2)}).encode())
     print(f"{v['id']}: {chapters.clock(seconds)}, {out.stat().st_size / 1e6:.0f} MB, uploaded", flush=True); out.unlink()
 
