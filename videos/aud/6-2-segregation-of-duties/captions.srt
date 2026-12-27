@@ -1,749 +1,749 @@
 1
-00:00:00,600 --> 00:00:03,860
+00:00:03,000 --> 00:00:06,260
 Four people work in the
 office at Kodiak Canoes.
 
 2
-00:00:03,860 --> 00:00:07,580
+00:00:06,260 --> 00:00:09,980
 They're all nice, and they've
 all been there for years.
 
 3
-00:00:07,580 --> 00:00:11,400
+00:00:09,980 --> 00:00:13,800
 But one of them could
 take $900 this afternoon,
 
 4
-00:00:11,400 --> 00:00:15,300
+00:00:13,800 --> 00:00:17,700
 and hide it so well that
 nobody would ever know.
 
 5
-00:00:15,300 --> 00:00:17,780
+00:00:17,700 --> 00:00:20,180
 And that has nothing to
 do with who they are.
 
 6
-00:00:17,780 --> 00:00:20,580
+00:00:20,180 --> 00:00:22,980
 It comes from the jobs
 that they've been given.
 
 7
-00:00:20,580 --> 00:00:22,500
+00:00:22,980 --> 00:00:24,900
 Can you see who it is?
 
 8
-00:00:22,500 --> 00:00:27,259
+00:00:24,900 --> 00:00:29,659
 In this video, we'll look at one
 small office the way an auditor does,
 
 9
-00:00:27,259 --> 00:00:30,100
+00:00:29,659 --> 00:00:32,500
 and find the person with too much power.
 
 10
-00:00:30,100 --> 00:00:33,183
+00:00:32,500 --> 00:00:35,583
 Then we'll fix it, without hiring anybody.
 
 11
-00:00:33,883 --> 00:00:38,189
+00:00:36,283 --> 00:00:40,589
 Almost anything that happens
 in a company takes three jobs.
 
 12
-00:00:38,189 --> 00:00:40,269
+00:00:40,589 --> 00:00:42,669
 Somebody says that it can happen.
 
 13
-00:00:40,269 --> 00:00:41,949
+00:00:42,669 --> 00:00:44,349
 That's authorization.
 
 14
-00:00:41,949 --> 00:00:43,549
+00:00:44,349 --> 00:00:45,949
 Somebody writes it down.
 
 15
-00:00:43,549 --> 00:00:45,069
+00:00:45,949 --> 00:00:47,469
 That's recordkeeping.
 
 16
-00:00:45,069 --> 00:00:49,269
+00:00:47,469 --> 00:00:51,669
 And somebody holds the thing
 itself, the cash or the goods.
 
 17
-00:00:49,269 --> 00:00:50,749
+00:00:51,669 --> 00:00:53,149
 That's custody.
 
 18
-00:00:50,749 --> 00:00:54,109
+00:00:53,149 --> 00:00:56,509
 The first letters spell
 ARC, if that helps.
 
 19
-00:00:54,109 --> 00:00:55,829
+00:00:56,509 --> 00:00:58,229
 Why keep them apart?
 
 20
-00:00:55,829 --> 00:00:58,949
+00:00:58,229 --> 00:01:01,349
 Because stealing something
 is only half the job.
 
 21
-00:00:58,949 --> 00:01:01,149
+00:01:01,349 --> 00:01:03,549
 You also have to hide it.
 
 22
-00:01:01,149 --> 00:01:04,437
+00:01:03,549 --> 00:01:06,837
 If the person who can take
 it can't touch the records,
 
 23
-00:01:04,437 --> 00:01:06,549
+00:01:06,837 --> 00:01:08,949
 the records will give them away.
 
 24
-00:01:06,549 --> 00:01:10,423
+00:01:08,949 --> 00:01:12,823
 Then there's a fourth job, and
 that's checking the other three.
 
 25
-00:01:11,123 --> 00:01:13,923
+00:01:13,523 --> 00:01:16,323
 So let's sort Kodiak's jobs.
 
 26
-00:01:13,923 --> 00:01:16,923
+00:01:16,323 --> 00:01:19,323
 This is about the checks
 that customers send in.
 
 27
-00:01:16,923 --> 00:01:21,003
+00:01:19,323 --> 00:01:23,403
 If a customer can't pay,
 Ruby approves the write-off.
 
 28
-00:01:21,003 --> 00:01:22,883
+00:01:23,403 --> 00:01:25,283
 That's authorization.
 
 29
-00:01:22,883 --> 00:01:27,243
+00:01:25,283 --> 00:01:29,643
 When a payment comes in, Fern posts
 it to the customer's account.
 
 30
-00:01:27,243 --> 00:01:28,963
+00:01:29,643 --> 00:01:31,363
 That's recordkeeping.
 
 31
-00:01:28,963 --> 00:01:32,883
+00:01:31,363 --> 00:01:35,283
 Fern also opens the mail, and
 takes the checks to the bank.
 
 32
-00:01:32,883 --> 00:01:34,323
+00:01:35,283 --> 00:01:36,723
 That's custody.
 
 33
-00:01:34,323 --> 00:01:38,003
+00:01:36,723 --> 00:01:40,403
 And at the end of the month, who
 reconciles the bank account?
 
 34
-00:01:38,003 --> 00:01:39,123
+00:01:40,403 --> 00:01:41,523
 Fern does.
 
 35
-00:01:39,123 --> 00:01:40,803
+00:01:41,523 --> 00:01:43,203
 So it's Fern.
 
 36
-00:01:40,803 --> 00:01:45,443
+00:01:43,203 --> 00:01:47,843
 Fern has the cash, the records,
 and the check on both of them.
 
 37
-00:01:45,443 --> 00:01:48,243
+00:01:47,843 --> 00:01:50,643
 Now, that doesn't make Fern a thief.
 
 38
-00:01:48,243 --> 00:01:50,883
+00:01:50,643 --> 00:01:53,283
 An auditor never has to say that.
 
 39
-00:01:50,883 --> 00:01:56,003
+00:01:53,283 --> 00:01:58,403
 The question is, if somebody in
 that chair wanted to, could they?
 
 40
-00:01:56,003 --> 00:01:57,062
+00:01:58,403 --> 00:01:59,462
 Let's try it.
 
 41
-00:01:57,762 --> 00:02:03,729
+00:02:00,162 --> 00:02:06,129
 On Monday, a check comes in
 from Sloth Security, for $900.
 
 42
-00:02:03,729 --> 00:02:07,089
+00:02:06,129 --> 00:02:09,489
 Fern takes it, and doesn't post anything.
 
 43
-00:02:07,089 --> 00:02:11,812
+00:02:09,489 --> 00:02:14,212
 That's a problem, because soon Sloth
 will get a bill that it already
 
 44
-00:02:11,812 --> 00:02:13,649
+00:02:14,212 --> 00:02:16,049
 paid, and it'll call.
 
 45
-00:02:13,889 --> 00:02:18,209
+00:02:16,289 --> 00:02:20,609
 So on Thursday, when Cub
 Entertainment sends in $900,
 
 46
-00:02:18,209 --> 00:02:20,289
+00:02:20,609 --> 00:02:22,689
 Fern posts it to Sloth.
 
 47
-00:02:20,289 --> 00:02:22,209
+00:02:22,689 --> 00:02:24,609
 Now Sloth is happy.
 
 48
-00:02:22,209 --> 00:02:26,129
+00:02:24,609 --> 00:02:28,529
 But Cub is behind, so the
 next payment goes to Cub.
 
 49
-00:02:26,129 --> 00:02:27,809
+00:02:28,529 --> 00:02:30,209
 And it goes on like that.
 
 50
-00:02:27,809 --> 00:02:32,609
+00:02:30,209 --> 00:02:35,009
 Every customer looks a few days late,
 and nobody stays late for long.
 
 51
-00:02:32,609 --> 00:02:36,676
+00:02:35,009 --> 00:02:39,076
 It's called lapping, and it only
 works if the same person handles the
 
 52
-00:02:36,676 --> 00:02:38,354
+00:02:39,076 --> 00:02:40,754
 checks and posts them.
 
 53
-00:02:39,054 --> 00:02:43,934
+00:02:41,454 --> 00:02:46,334
 Say that Fern posts Sloth's payment
 after all, but keeps the check.
 
 54
-00:02:44,094 --> 00:02:48,974
+00:02:46,494 --> 00:02:51,374
 Now the books say that Kodiak has
 $900 more than the bank does.
 
 55
-00:02:49,134 --> 00:02:51,694
+00:02:51,534 --> 00:02:54,094
 Somebody should see that
 at the end of the month.
 
 56
-00:02:51,854 --> 00:02:55,334
+00:02:54,254 --> 00:02:57,734
 The bank says $41,100.
 
 57
-00:02:55,334 --> 00:02:58,254
+00:02:57,734 --> 00:03:00,654
 The books say $42,000.
 
 58
-00:02:58,254 --> 00:03:00,094
+00:03:00,654 --> 00:03:02,494
 And who's comparing them?
 
 59
-00:03:00,094 --> 00:03:01,134
+00:03:02,494 --> 00:03:03,534
 Fern.
 
 60
-00:03:01,134 --> 00:03:04,654
+00:03:03,534 --> 00:03:07,054
 So Fern adds a line for
 a deposit in transit,
 
 61
-00:03:04,654 --> 00:03:08,254
+00:03:07,054 --> 00:03:10,654
 $900 that's supposedly
 on its way to the bank.
 
 62
-00:03:08,254 --> 00:03:11,134
+00:03:10,654 --> 00:03:13,534
 It adds up, and it goes in the file.
 
 63
-00:03:11,134 --> 00:03:14,734
+00:03:13,534 --> 00:03:17,134
 The reconciliation was the one
 thing that could've caught this,
 
 64
-00:03:14,734 --> 00:03:18,453
+00:03:17,134 --> 00:03:20,853
 and we gave it to the person
 that it was supposed to catch.
 
 65
-00:03:19,153 --> 00:03:21,473
+00:03:21,553 --> 00:03:23,873
 Now Ruby's going on vacation.
 
 66
-00:03:21,473 --> 00:03:24,593
+00:03:23,873 --> 00:03:26,993
 "Fern, could you approve the
 write-offs while I'm away?"
 
 67
-00:03:24,593 --> 00:03:26,433
+00:03:26,993 --> 00:03:28,833
 It sounds harmless.
 
 68
-00:03:26,433 --> 00:03:28,513
+00:03:28,833 --> 00:03:30,913
 But look at what it does.
 
 69
-00:03:28,513 --> 00:03:31,073
+00:03:30,913 --> 00:03:33,473
 Sloth owes $900.
 
 70
-00:03:31,073 --> 00:03:33,953
+00:03:33,473 --> 00:03:36,353
 It pays, and Fern keeps the check.
 
 71
-00:03:33,953 --> 00:03:36,143
+00:03:36,353 --> 00:03:38,543
 Then Fern writes the account off,
 
 72
-00:03:36,143 --> 00:03:38,953
+00:03:38,543 --> 00:03:41,353
 and says that Sloth was
 never going to pay.
 
 73
-00:03:38,953 --> 00:03:40,753
+00:03:41,353 --> 00:03:43,153
 The balance is zero.
 
 74
-00:03:40,753 --> 00:03:44,233
+00:03:43,153 --> 00:03:46,633
 Nobody at Kodiak will
 ever ask about it again.
 
 75
-00:03:44,233 --> 00:03:48,353
+00:03:46,633 --> 00:03:50,753
 So custody and authorization
 don't go together, either.
 
 76
-00:03:48,353 --> 00:03:52,539
+00:03:50,753 --> 00:03:54,939
 Anything that lets you explain why
 the cash isn't there is dangerous,
 
 77
-00:03:52,539 --> 00:03:55,151
+00:03:54,939 --> 00:03:57,551
 if you're the one who holds the cash.
 
 78
-00:03:55,851 --> 00:03:57,931
+00:03:58,251 --> 00:04:00,331
 So how do we fix it?
 
 79
-00:03:57,931 --> 00:04:01,611
+00:04:00,331 --> 00:04:04,011
 We don't need a camera, and we
 don't need to hire anybody.
 
 80
-00:04:01,611 --> 00:04:03,851
+00:04:04,011 --> 00:04:06,251
 We just move two jobs.
 
 81
-00:04:03,851 --> 00:04:05,534
+00:04:06,251 --> 00:04:07,934
 Otis posts the payments now,
 
 82
-00:04:05,534 --> 00:04:10,091
+00:04:07,934 --> 00:04:12,491
 working from the slips that come with
 the checks, and never sees a check.
 
 83
-00:04:10,091 --> 00:04:12,201
+00:04:12,491 --> 00:04:14,601
 Walt reconciles the bank account,
 
 84
-00:04:12,201 --> 00:04:15,211
+00:04:14,601 --> 00:04:17,611
 and doesn't touch cash
 or customer accounts.
 
 85
-00:04:15,211 --> 00:04:17,291
+00:04:17,611 --> 00:04:19,691
 Fern still handles the checks.
 
 86
-00:04:17,291 --> 00:04:21,534
+00:04:19,691 --> 00:04:23,934
 But if one goes missing, Otis's
 records won't match the bank,
 
 87
-00:04:21,534 --> 00:04:23,451
+00:04:23,934 --> 00:04:25,851
 and Walt will see it.
 
 88
-00:04:23,451 --> 00:04:25,981
+00:04:25,851 --> 00:04:28,381
 And if the slip goes missing with it, the
 
 89
-00:04:25,981 --> 00:04:28,971
+00:04:28,381 --> 00:04:31,371
 customer gets another
 bill, and it'll call.
 
 90
-00:04:29,211 --> 00:04:30,651
+00:04:31,611 --> 00:04:33,051
 Could it still happen?
 
 91
-00:04:30,811 --> 00:04:33,691
+00:04:33,211 --> 00:04:36,091
 Yes, if two of them work together.
 
 92
-00:04:33,691 --> 00:04:37,531
+00:04:36,091 --> 00:04:39,931
 That's called collusion, and
 no control stops all of it.
 
 93
-00:04:37,531 --> 00:04:39,928
+00:04:39,931 --> 00:04:42,328
 But it's a lot harder to ask somebody to
 
 94
-00:04:39,928 --> 00:04:42,375
+00:04:42,328 --> 00:04:44,775
 steal with you than to do it alone.
 
 95
-00:04:43,075 --> 00:04:45,996
+00:04:45,475 --> 00:04:48,396
 What if Kodiak only had two people?
 
 96
-00:04:45,996 --> 00:04:49,036
+00:04:48,396 --> 00:04:51,436
 You can't split four jobs between them.
 
 97
-00:04:49,036 --> 00:04:51,748
+00:04:51,436 --> 00:04:54,148
 That's true of a lot of small companies,
 
 98
-00:04:51,748 --> 00:04:54,076
+00:04:54,148 --> 00:04:56,476
 and it isn't the end of the story.
 
 99
-00:04:54,076 --> 00:04:57,920
+00:04:56,476 --> 00:05:00,320
 They use compensating controls,
 and in a small company,
 
 100
-00:04:57,920 --> 00:04:59,676
+00:05:00,320 --> 00:05:02,076
 that's usually the owner.
 
 101
-00:04:59,676 --> 00:05:02,156
+00:05:02,076 --> 00:05:04,556
 The owner reviews every bank statement,
 
 102
-00:05:02,156 --> 00:05:05,516
+00:05:04,556 --> 00:05:07,916
 and approves every payment
 before it goes out.
 
 103
-00:05:05,516 --> 00:05:07,836
+00:05:07,916 --> 00:05:10,236
 Does that keep the jobs apart?
 
 104
-00:05:07,836 --> 00:05:08,556
+00:05:10,236 --> 00:05:10,956
 No.
 
 105
-00:05:08,556 --> 00:05:11,756
+00:05:10,956 --> 00:05:14,156
 But somebody who isn't Fern is looking.
 
 106
-00:05:11,756 --> 00:05:15,240
+00:05:14,156 --> 00:05:17,640
 When you audit a small company,
 that's what you ask about.
 
 107
-00:05:15,940 --> 00:05:17,854
+00:05:18,340 --> 00:05:20,254
 One more thing the exam asks about.
 
 108
-00:05:17,854 --> 00:05:20,917
+00:05:20,254 --> 00:05:23,317
 Splitting up the jobs is
 a preventive control.
 
 109
-00:05:20,917 --> 00:05:23,539
+00:05:23,317 --> 00:05:25,939
 It stops a theft before it happens,
 
 110
-00:05:23,539 --> 00:05:26,718
+00:05:25,939 --> 00:05:29,118
 or a mistake before it
 gets into the books.
 
 111
-00:05:26,718 --> 00:05:29,801
+00:05:29,118 --> 00:05:32,201
 Walt's reconciliation is detective.
 
 112
-00:05:29,801 --> 00:05:34,254
+00:05:32,201 --> 00:05:36,654
 It finds it afterward, and it
 only helps if Walt follows up.
 
 113
-00:05:34,254 --> 00:05:36,094
+00:05:36,654 --> 00:05:38,494
 And watch the timing.
 
 114
-00:05:36,094 --> 00:05:40,174
+00:05:38,494 --> 00:05:42,574
 If you review a payment before
 it goes out, that's preventive.
 
 115
-00:05:40,174 --> 00:05:44,121
+00:05:42,574 --> 00:05:46,521
 If you review last month's
 payments, that's detective.
 
 116
-00:05:44,121 --> 00:05:47,934
+00:05:46,521 --> 00:05:50,334
 It's the same person doing
 the same kind of work.
 
 117
-00:05:47,934 --> 00:05:50,639
+00:05:50,334 --> 00:05:53,039
 The only thing that changed is when.
 
 118
-00:05:51,339 --> 00:05:52,675
+00:05:53,739 --> 00:05:55,075
 Now you do one.
 
 119
-00:05:52,675 --> 00:05:55,822
+00:05:55,075 --> 00:05:58,222
 This is the same office,
 but it's the other side,
 
 120
-00:05:55,822 --> 00:05:57,795
+00:05:58,222 --> 00:06:00,195
 where Kodiak buys things.
 
 121
-00:05:58,035 --> 00:06:01,795
+00:06:00,435 --> 00:06:04,195
 Walt approves the orders, and
 receives the goods when they come in.
 
 122
-00:06:01,955 --> 00:06:05,075
+00:06:04,355 --> 00:06:07,475
 Otis records the bills,
 and signs the payments.
 
 123
-00:06:05,315 --> 00:06:07,395
+00:06:07,715 --> 00:06:09,795
 There are two problems here.
 
 124
-00:06:07,555 --> 00:06:11,155
+00:06:09,955 --> 00:06:13,555
 What could go wrong, and
 which jobs would you move?
 
 125
-00:06:11,315 --> 00:06:13,681
+00:06:13,715 --> 00:06:16,081
 Stop the video here, and work it out.
 
 126
-00:06:21,281 --> 00:06:22,284
+00:06:23,681 --> 00:06:24,684
 Look at Walt.
 
 127
-00:06:22,284 --> 00:06:25,164
+00:06:24,684 --> 00:06:27,564
 That's authorization and custody.
 
 128
-00:06:25,324 --> 00:06:29,964
+00:06:27,724 --> 00:06:32,364
 Walt could order a new outboard
 motor, sign for it, and take it home.
 
 129
-00:06:29,964 --> 00:06:33,284
+00:06:32,364 --> 00:06:35,684
 The bill would be real,
 and Kodiak would pay it.
 
 130
-00:06:33,284 --> 00:06:36,364
+00:06:35,684 --> 00:06:38,764
 Otis has recordkeeping, and the cash.
 
 131
-00:06:36,364 --> 00:06:40,204
+00:06:38,764 --> 00:06:42,604
 Otis could record a bill that
 doesn't exist, and pay it.
 
 132
-00:06:40,204 --> 00:06:44,484
+00:06:42,604 --> 00:06:46,884
 So Fern approves the orders,
 and Ruby signs the payments.
 
 133
-00:06:44,484 --> 00:06:47,284
+00:06:46,884 --> 00:06:49,684
 That's one job each, on this side, too.
 
 134
-00:06:47,984 --> 00:06:53,264
+00:06:50,384 --> 00:06:55,664
 So when a question gives you somebody
 with two jobs, ask two things.
 
 135
-00:06:53,264 --> 00:06:55,024
+00:06:55,664 --> 00:06:57,424
 Could this person take it?
 
 136
-00:06:55,024 --> 00:06:56,384
+00:06:57,424 --> 00:06:58,784
 That's custody.
 
 137
-00:06:56,384 --> 00:06:58,864
+00:06:58,784 --> 00:07:01,264
 And could this person hide it?
 
 138
-00:06:58,864 --> 00:07:02,704
+00:07:01,264 --> 00:07:05,104
 That's the records, the
 approvals, or the reconciliation.
 
 139
-00:07:02,944 --> 00:07:06,944
+00:07:05,344 --> 00:07:09,344
 If it's yes to both, one
 of the jobs has to move.
 
 140
-00:07:06,944 --> 00:07:10,891
+00:07:09,344 --> 00:07:13,291
 And if there's nobody to give
 it to, the owner has to look.
 
 141
-00:07:11,591 --> 00:07:15,248
+00:07:13,991 --> 00:07:17,648
 Here's one from the practice
 set, and it's turned around.
 
 142
-00:07:15,488 --> 00:07:18,575
+00:07:17,888 --> 00:07:20,975
 Bear's cashier already handles the checks,
 
 143
-00:07:18,575 --> 00:07:21,408
+00:07:20,975 --> 00:07:23,808
 and Bear wants to add one more job.
 
 144
-00:07:21,408 --> 00:07:26,288
+00:07:23,808 --> 00:07:28,688
 Three of the four would be a bad idea,
 and you want the one that's fine.
 
 145
-00:07:26,288 --> 00:07:28,895
+00:07:28,688 --> 00:07:31,295
 Stop the video here, and work it out.
 
 146
-00:07:37,595 --> 00:07:42,955
+00:07:39,995 --> 00:07:45,355
 The cashier has custody, so ask if
 each new job could hide a theft.
 
 147
-00:07:42,955 --> 00:07:44,315
+00:07:45,355 --> 00:07:46,715
 Posting payments?
 
 148
-00:07:44,315 --> 00:07:45,035
+00:07:46,715 --> 00:07:47,435
 Yes.
 
 149
-00:07:45,035 --> 00:07:48,315
+00:07:47,435 --> 00:07:50,715
 That's lapping, the first
 thing that Fern could do.
 
 150
-00:07:48,315 --> 00:07:49,755
+00:07:50,715 --> 00:07:52,155
 Approving write-offs?
 
 151
-00:07:49,755 --> 00:07:50,475
+00:07:52,155 --> 00:07:52,875
 Yes.
 
 152
-00:07:50,475 --> 00:07:52,955
+00:07:52,875 --> 00:07:55,355
 Keep the check, and write off the account.
 
 153
-00:07:53,115 --> 00:07:54,875
+00:07:55,515 --> 00:07:57,275
 The bank reconciliation?
 
 154
-00:07:54,875 --> 00:07:55,515
+00:07:57,275 --> 00:07:57,915
 Yes.
 
 155
-00:07:55,515 --> 00:07:58,955
+00:07:57,915 --> 00:08:01,355
 That's the deposit in
 transit that never arrives.
 
 156
-00:07:58,955 --> 00:08:02,075
+00:08:01,355 --> 00:08:04,475
 And stamping each check
 "For deposit only"?
 
 157
-00:08:02,075 --> 00:08:05,835
+00:08:04,475 --> 00:08:08,235
 That doesn't record anything,
 and it doesn't approve anything.
 
 158
-00:08:05,835 --> 00:08:08,342
+00:08:08,235 --> 00:08:10,742
 It's just part of taking
 care of the checks,
 
 159
-00:08:08,342 --> 00:08:10,570
+00:08:10,742 --> 00:08:12,970
 and it even makes them harder to steal,
 
 160
-00:08:10,570 --> 00:08:13,978
+00:08:12,970 --> 00:08:16,378
 because a check with that on
 the back is hard to cash.
 
 161
-00:08:14,678 --> 00:08:18,838
+00:08:17,078 --> 00:08:21,238
 So the person with too much
 power isn't always the boss.
 
 162
-00:08:18,838 --> 00:08:21,718
+00:08:21,238 --> 00:08:24,118
 It's whoever can take it and hide it.
 
 163
-00:08:21,878 --> 00:08:24,605
+00:08:24,278 --> 00:08:27,005
 The full chapter is free on cpabear.com,
 
 164
-00:08:24,605 --> 00:08:27,878
+00:08:27,005 --> 00:08:30,278
 along with practice
 questions on all of this.
 
 165
-00:08:27,878 --> 00:08:31,838
+00:08:30,278 --> 00:08:34,238
 In the next video, we'll ask
 the same thing about computers.
 
 166
-00:08:31,838 --> 00:08:35,931
+00:08:34,238 --> 00:08:38,331
 If one person can write a
 program and also put it to work,
 
 167
-00:08:35,931 --> 00:08:37,478
+00:08:38,331 --> 00:08:39,878
 what could go wrong?
 
 168
-00:08:37,478 --> 00:08:38,537
+00:08:39,878 --> 00:08:40,937
 See you there.
