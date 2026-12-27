@@ -13,6 +13,7 @@ import { apiError, json, onOwnHost } from "./http";
 import { isAdmin, planOf, questionLimit } from "./plans";
 import { handleSiteData } from "./siteData";
 import { readUsage } from "./usage";
+import { handleVideos } from "./videos";
 
 // The book's Worker. Static assets serve every page; wrangler.jsonc sends
 // only /api/* here (run_worker_first), for Ask AI, readers' accounts, and data
@@ -29,6 +30,9 @@ import { readUsage } from "./usage";
 //                         (worker/history.ts)
 //   /api/admin/*          the admin pages' readers, history, and Ask AI usage
 //                         (worker/admin.ts)
+//   /api/admin/videos/*   the videos' review page, and /api/videos/*, where
+//                         the workflow that renders them uploads them
+//                         (worker/videos.ts)
 //   /api/site-data        how people use the site, and what they allow
 //                         (worker/siteData.ts)
 //
@@ -89,6 +93,9 @@ export default {
       }
       if (pathname === DASHBOARD_API.adminUsage && request.method === "GET") {
         return await handleAdminUsage(request, env);
+      }
+      if (pathname.startsWith("/api/admin/videos") || pathname.startsWith("/api/videos/")) {
+        return await handleVideos(request, env, pathname);
       }
       if (pathname === DASHBOARD_API.history || pathname === DASHBOARD_API.historySettings) {
         if (!signInReady(request, env)) {

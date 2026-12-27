@@ -3,6 +3,9 @@ export interface Env {
   /** The static build of the book. */
   ASSETS: Fetcher;
   DB: D1Database;
+  /** The videos on their review page (worker/videos.ts). The bucket is
+   *  private: only this Worker reads it. */
+  VIDEOS?: R2Bucket;
 
   /** The Claude model that answers, such as "claude-haiku-5-5". */
   AI_MODEL: string;

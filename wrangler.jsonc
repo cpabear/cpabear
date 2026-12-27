@@ -39,6 +39,9 @@
       "migrations_dir": "apps/web/migrations"
     }
   ],
+  // The videos on the admins' review page (apps/web/worker/videos.ts). The
+  // bucket has no public address: only the Worker reads it.
+  "r2_buckets": [{ "binding": "VIDEOS", "bucket_name": "cpabear-videos" }],
   "vars": {
     // The Claude model that answers Ask AI questions.
     "AI_MODEL": "claude-haiku-5-5",
@@ -76,8 +79,8 @@
   // AI then says it is not available.
   // Pull request previews get their own workers.dev URLs, which Cloudflare
   // marks noindex. Previews do not inherit bindings or vars, so they are
-  // repeated here. Previews share production's database: accounts, chats,
-  // and daily counts are the same in both. Their secrets are set with
+  // repeated here. Previews share production's database and its videos:
+  // accounts, chats, daily counts, and notes are the same in both. Their secrets are set with
   // `npx wrangler preview base-config secret put <NAME>`: the same Google,
   // Apple, and GitHub keys as production, and the same OAUTH_PROXY_SECRET.
   "preview_urls": true,
@@ -90,6 +93,7 @@
         "migrations_dir": "apps/web/migrations"
       }
     ],
+    "r2_buckets": [{ "binding": "VIDEOS", "bucket_name": "cpabear-videos" }],
     "send_email": [{ "name": "EMAIL" }],
     "vars": {
       "AI_MODEL": "claude-haiku-5-5",

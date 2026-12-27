@@ -1,0 +1,128 @@
+name: Videos to review
+
+# Puts each voiced video on the site's review page, cpabear.com/admin/videos,
+# where admins watch it and leave notes before it is published. See
+# videos/tools/review.py, which does the work, and videos/README.md.
+#
+# plan: tells the site which videos are in the series, and lists those whose
+#       copy there is missing or out of date.
+# make: a job for each few of them: it renders each video and uploads it.
+#
+# There is no key to keep. The site takes uploads only from this file on this
+# repository's branches, by a token that GitHub gives each run (id-token), and
+# keeps the videos in a private bucket (apps/web/worker/videos.ts).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "videos/**"
+      - "!videos/*.md"
+      - "!videos/*/*.md"
+      - "!videos/tools/**"
+      - "videos/tools/review.py"
+      - ".github/workflows/video-review.yml"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Only these: sections (isc), chapters (ISC-20), or videos (isc/11.2), separated by spaces. Empty for all"
+        type: string
+        default: ""
+      force:
+        description: "Render them even if nothing has changed"
+        type: boolean
+        default: false
+
+# One run at a time, and none cut short: a second push waits, then plans
+# against what the first one uploaded.
+concurrency:
+  group: video-review
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      jobs: ${{ steps.plan.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            videos
+            apps/web/docs
+            apps/web/practice
+      # The names of the recordings are enough to plan with.
+      - uses: actions/checkout@v7
+        with:
+          repository: cpabear/narration
+          path: narration
+          filter: blob:none
+          sparse-checkout: README.md
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Plan
+        id: plan
+        env:
+          NARRATION: ${{ github.workspace }}/narration
+          ONLY: ${{ inputs.only }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          pip install --quiet $(grep -E '^(num2words|numpy|soundfile)' videos/requirements.txt)
+          args=()
+          if [ -n "$ONLY" ]; then args+=("$ONLY"); fi
+          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          python videos/tools/review.py plan "${args[@]}"
+
+  make:
+    needs: plan
+    if: needs.plan.outputs.jobs != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 6 # see video-releases.yml
+      matrix:
+        job: ${{ fromJSON(needs.plan.outputs.jobs) }}
+    name: ${{ matrix.job.name }}
+    env:
+      FOLDERS: ${{ matrix.job.folders }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            videos
+            apps/web/docs
+            apps/web/practice
+            apps/web/static/img
+      - uses: actions/checkout@v7
+        with:
+          repository: cpabear/narration
+          path: narration
+          filter: blob:none
+          sparse-checkout: README.md
+          sparse-checkout-cone-mode: false
+          # Only these videos' recordings come, in a step below.
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+      - name: Set up the tools
+        run: videos/tools/setup-runner.sh
+      - name: Bring back the recordings
+        run: |
+          git -C narration sparse-checkout set --cone $FOLDERS
+          python videos/tools/voices.py restore narration $FOLDERS
+      - name: Render and upload
+        env:
+          TODO: ${{ matrix.job.videos }}
+        run: python videos/tools/review.py make

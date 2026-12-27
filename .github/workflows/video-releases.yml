@@ -93,7 +93,7 @@ jobs:
     timeout-minutes: 240
     strategy:
       fail-fast: false
-      max-parallel: 15 # of the 20 jobs the account may run at once, so pull requests' checks do not wait
+      max-parallel: 12 # with the 6 of video-review.yml, 18 of the 20 jobs the account may run at once, so pull requests' checks do not wait
       matrix:
         chapter: ${{ fromJSON(needs.plan.outputs.chapters) }}
     name: ${{ matrix.chapter.key }}

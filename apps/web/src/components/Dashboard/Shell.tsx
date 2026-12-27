@@ -11,7 +11,16 @@ import clsx from "clsx";
 import Head from "@docusaurus/Head";
 import Link from "@docusaurus/Link";
 import Layout from "@theme/Layout";
-import { ChartColumn, FlaskConical, History, LogIn, UserRound, Users, VenetianMask } from "lucide-react";
+import {
+  ChartColumn,
+  Clapperboard,
+  FlaskConical,
+  History,
+  LogIn,
+  UserRound,
+  Users,
+  VenetianMask,
+} from "lucide-react";
 import { request, stopImpersonating } from "./api";
 import { DASHBOARD_API, type AccountInfo } from "@cpabear/core/account/protocol";
 import { Message, Spinner, styles } from "./shared";
@@ -30,6 +39,7 @@ export type DashboardPage =
   | "users"
   | "all-history"
   | "usage"
+  | "videos"
   | "test-users";
 
 const PAGES: { key: DashboardPage; label: string; to: string; icon: typeof UserRound; admin?: true }[] = [
@@ -38,6 +48,7 @@ const PAGES: { key: DashboardPage; label: string; to: string; icon: typeof UserR
   { key: "users", label: "Users", to: "/admin", icon: Users, admin: true },
   { key: "all-history", label: "Readers' history", to: "/admin/history", icon: History, admin: true },
   { key: "usage", label: "Ask AI usage", to: "/admin/usage", icon: ChartColumn, admin: true },
+  { key: "videos", label: "Videos", to: "/admin/videos", icon: Clapperboard, admin: true },
   { key: "test-users", label: "Test users", to: "/admin/test-users", icon: FlaskConical, admin: true },
 ];
 

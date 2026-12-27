@@ -1,0 +1,287 @@
+/* The videos' review page (/admin/videos), in the dashboard's look
+   (styles.module.css): text on the page background, with space rather than
+   lines between its parts. */
+
+/* The list */
+
+.sections {
+  margin-bottom: 0.5rem;
+}
+
+.tabCount {
+  margin-left: 0.15rem;
+  font-weight: 400;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  min-height: 1.5rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  margin: 0;
+  padding: 0.7rem 0;
+}
+
+.row + .row {
+  border-top: 1px solid var(--dash-rule);
+}
+
+.number {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.rowTitle {
+  white-space: normal;
+}
+
+.rowMeta {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 1.25rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+.length {
+  min-width: 2.75rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--ifm-color-emphasis-700);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.status[data-status="approved"] {
+  color: var(--cpab-right);
+}
+
+.status[data-status="changes"] {
+  color: var(--cpab-warning);
+}
+
+/* One video */
+
+.around {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.back {
+  margin-right: auto;
+}
+
+.title {
+  margin: 0 0 0.35rem;
+  font-size: 1.375rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+
+.titleNumber {
+  margin-right: 0.25rem;
+  color: var(--ifm-color-emphasis-700);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0 0 1.25rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+}
+
+/* The videos are white, so on the white page the faint line shows where one
+   ends. */
+.player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  box-shadow: 0 0 0 1px var(--dash-field);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-top: 1rem;
+}
+
+.speeds {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+.speedLabel {
+  margin-right: 0.35rem;
+}
+
+.speed {
+  padding: 0.35rem 0.4rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.speed:hover {
+  color: var(--ifm-font-color-base);
+}
+
+.speed[aria-pressed="true"] {
+  color: var(--ifm-link-color);
+  font-weight: 600;
+}
+
+.verdict {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.verdictText {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.notes {
+  max-width: 46rem;
+  margin-top: 2.5rem;
+}
+
+.newNote {
+  margin-top: 0.75rem;
+}
+
+.noteBox {
+  display: block;
+  height: auto;
+  min-height: 4rem;
+  padding: 0.55rem 0.75rem;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.newNoteFoot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin-top: 0.6rem;
+}
+
+.addNote {
+  margin-left: auto;
+}
+
+.time {
+  font-variant-numeric: tabular-nums;
+}
+
+.noteList {
+  margin: 1.25rem 0 0.75rem;
+}
+
+.note {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+  margin: 0;
+  padding: 0.6rem 0;
+}
+
+.note + .note {
+  border-top: 1px solid var(--dash-rule);
+}
+
+.noteText p {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.noteActions {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.done {
+  margin-top: 1.5rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+}
+
+.done summary {
+  width: fit-content;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .row {
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+  }
+
+  .rowMeta {
+    grid-column: 2;
+    justify-content: flex-start;
+  }
+
+  .length {
+    min-width: 0;
+  }
+
+  /* The video reaches the screen's edges. */
+  .player {
+    width: calc(100% + 2rem);
+    margin: 0 -1rem;
+    border-radius: 0;
+  }
+
+  .note {
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+  }
+
+  .noteActions {
+    grid-column: 2;
+  }
+}
