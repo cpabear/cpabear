@@ -14,7 +14,7 @@ name: Videos to review
 
 on:
   push:
-    branches: [main]
+    branches: [main, claude/ecstatic-volta-kj35v2] # TRIAL
     paths:
       - "videos/**"
       - "!videos/*.md"
@@ -42,6 +42,9 @@ concurrency:
 permissions:
   contents: read
   id-token: write
+
+env: # TRIAL
+  SITE: https://3ad20649-cpabear.subwaymatch.workers.dev
 
 jobs:
   plan:
@@ -72,7 +75,7 @@ jobs:
         id: plan
         env:
           NARRATION: ${{ github.workspace }}/narration
-          ONLY: ${{ inputs.only }}
+          ONLY: aud/4.1 isc/11.9 # TRIAL
           FORCE: ${{ inputs.force }}
         run: |
           pip install --quiet $(grep -E '^(num2words|numpy|soundfile)' videos/requirements.txt)
