@@ -198,7 +198,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `note Heading ;; text` | A remark: a trap, a mistake to avoid, a rule of thumb. One a board at most |
 | `list` | `- item`. `list ticks`, `list plain`, and `tight`. `(v)`, `(x)`, or `(!)` in front of an item gives it a mark, `(v@cue)` at a cue. Until then a faint circle keeps its place |
 | `list numbers` | Steps or tests in order, set as a table. When every item has a second part (`- @a Allocate the price ;; A share for each promise`), those stand in a column of their own, so give one to all or to none |
-| `cards` | Two to four columns, each with an icon: `- @a :landmark: Bank ;; Lends $500,000`. `join=+` puts a sign between them. Keep each to a few words A picture can take the icon's place: `- @a ![cafe] A chain of 60 cafes`, with `cards h=330` for how tall they all are. They stand on one line, in full color from the start |
+| `cards` | Two to four columns, each with an icon: `- @a :landmark: Bank ;; Lends $500,000`. `join=+` puts a sign between them. Keep each to a few words. A picture can take the icon's place: `- @a ![cafe] A chain of 60 cafes`, with `cards h=220` for how tall they all are. They stand on one line, in full color from the start |
 | `buckets` | Two or three columns, with a thin line between them, each with a heading and items: `- @a Operating ;; Day to day`, then `  - @b Wages paid` indented two spaces |
 | `table Item \| Year 1 \| Year 2` | A table. The first cell heads the first column. Columns of amounts line up on the right by themselves. `tight` brings the rows closer. Rows: `- @a Cost \| $400 \| @b $300`. Flags: `(total)`, `(double)`, `(label)`, `(quiet)`, `(hl)` or `(hl@cue)` to run a green marker under a row's words |
 | `statement Polar Co. ;; Balance sheet \| Year 2 \| Year 1` | A financial statement, with the same rows. `>` indents a line |
@@ -209,7 +209,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `stack max=2000 Label` | A bar in parts, drawn as a row of fine lines with each part's label under it: `- @a gray 800 $800 ;; Phone`. The number sets its length. `(hatch)` for what is missing. `- (mark) @line 1800 90% line` stands a dashed line at a value. Two stacks with the same `max` compare |
 | `columns h=480 $ stacked` | Column chart: `- (legend) green Cash`, then `- @a Year 1 \| 400 \| 200`. When one part of a stacked column is too short for its amount, that part's amounts all go beside the columns, or over them if it is the top part |
 | `bridge h=460 $` | A running total: `- @a (start) Net income \| 500`, `- @b Depreciation \| +80`, `- @c (total) Cash \| 580`. It fails if it does not add up |
-| `chart h=600 x=0..24 y=0..1800:600 $ xt="0 Day one, 24 Month 24"` | A line chart: `- @a line green 0,720 24,1800 at=4,1500 ;; Revenue`. Also `area`, `dot`, `hline`, and `vline`. A label placed with `at` moves up or down a little by itself if it would touch a line. Without `at`, a label goes at the end of its line, or in the middle of its area; `at` puts it anywhere clear of the lines. Gridlines stop short of a label, except in a chart with an `area`, where a label should sit between two of them |
+| `chart h=600 x=0..24 y=0..1800:600 $ xt="0 Day one, 24 Month 24"` | A line chart: `- @a line green 0,720 24,1800 at=4,1500 ;; Revenue`. Also `area`, `dot`, `hline`, and `vline`. A label placed with `at` moves up or down a little by itself if it would touch a line. Without `at`, a label goes at the end of its line, or in the middle of its area; `at` puts it anywhere clear of the lines. Gridlines stop short of a label, except in a chart with an `area`, where a label should sit between two of them. The pen can point things out on it: see [Marks](#marks) |
 | `timeline 0..12` | `- @a 3 March 31 ;; Paid $500` puts an event at 3, `3 ^` above the line. `- @b span green 3..9 Service` is a bar over it, with a line where the period begins and a fill that gets paler toward its end. Events take a few words each, and `w=300`, after the position, sets how wide one is |
 | `blocks 24 ;; Month 1 \| Month 24` | Equal blocks, one for each month (or day, or year), that fill: `- @a green 3` |
 | `flow` | Questions in order: `- @a Is it probable? ;; note \| No > Disclose it`, and a third part names the way on when it is not Yes or No. Last, `- @b (end) Record it` |
@@ -223,6 +223,28 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `svg h=600` | Anything else, drawn by hand, with `data-at="cue+0.5"` on its parts. `data-at="cue!"` keeps a part out of sight until its cue, as elsewhere. `<wave y="355" data-at="r1" />` sets two parts of a drawing apart, with about 80 clear on each side. Gray words that get the marker turn dark with it: put them in `<tspan data-at="cue" data-fx="ink" data-hide="1">`. Name colors by the kit's variables (`var(--tint)`, `var(--green)`, `var(--text)`, `var(--quiet)`), never by value. Draw an amount with `<bar x="0" y="0" width="600" class="green" />`, a bar of fine lines like the ones in `stack` (`lines="30"` sets how many; `hatch` is what is missing), or `<column x="0" y="0" width="230" height="300" class="gray" />`, which stands up like the ones in `columns`, and put its label beside or under it, never on it. `<trail y="268" stops="c1 150, c2 495, c3 840" />` is a dot at each stop, joined by small chevrons that point the way, all light gray until black runs along it to reach each dot at its cue. Under columns, put it 48 below their feet, and its labels' first line 52 below it, so there is as much room above the line as under it. Its labels take `class="sm"`, with a line for each word (`<tspan x="150" dy="42">`) where they would come close to each other. Use it for steps in an order (dates go in a `timeline`), and never put a dot that waits on a black line. `<road y="80" from="170" to="1510" around="840" data-at="truck" />` is the same chevrons between two places, for something on its way: a darker wave keeps running along them, `around` leaves room for what stands on the road (more than one, with spaces between), and `class="green"` draws a green road over it at its cue. Put it at the middle of the icons, never under them; FAR 4.1 is the model. `<building x="0" y="10" width="700" height="450" />` is a warehouse, a shop, or an office with things in it: one plain gray shape with a roof, no outline, and the same slope at every width. `green="cue"` turns it green at its cue. What is inside keeps one size in every building on the board, and stands on the floor; FAR 10.7 is the model. `<icon name="truck" x="495" y="166" size="52" />` is a lucide icon with its middle at `x` (`class="green"` or `"gray"` colors it). `<picture name="office" x="840" y="290" width="400" height="290" />` is a picture that stands on `y` with its middle at `x`, as large as fits. `<many name="store" count="60" across="10" x="0" y="20" size="36" step="45" green="17 36 52" data-at="cue" />` is many of one icon in rows, of which those numbers (or, as `green="3"`, the first three) turn green at the cue: 3 cafes out of 60. FAR 2.3 has both. Always name an icon this way, never paste its paths. `bicycle` is the one name that isn't lucide's, whose bike has a rider: it is Phosphor's (MIT License), drawn in lucide's style in `build.mjs`. For a direction, `<arrow x="150" y="20" width="1418" class="green" data-at="fwd" text="Tracing goes forward" />` is a band shaped like an arrow: it grows from its start to its tip at its cue, and then a faint deeper color drifts along it until the board ends (`way="back"` points it to the left, `gray` is the other color, `size="44"` sets the size of its words, words after `;;` are in regular weight, `date="December 29"` adds a date after them in deep green, `size="34"` sets the type, `tip="plain"` leaves out the line along the tip, and `data-at="cue!"` keeps the band out of sight until its cue) |
 
 [2.7](far/2-7-the-indirect-method/script.md), [8.4](far/8-4-the-effective-interest-method/script.md), and [10.1](far/10-1-five-steps-of-revenue/script.md) are good ones to start from.
+
+### Marks
+
+A pen marks what the voice is on, as it says it, so a viewer knows where to look. Give the figure or the words a mark, and put its cue in the narration right before they are said:
+
+- `((@loss $397 million))` marks a figure, and `__@doubt Substantial doubt__` marks words. Both work in any text, in a table's cells, and on the amounts of `columns` and `bridge`.
+- `marks: circle highlight` at the top of the script says how the two are drawn: `circle`, `underline`, `highlight` (green), or `yellow` (a yellow highlight). A script without the line gets a circle and a green highlight.
+- In an `svg`, a text takes `ring="cue"` for a figure, `hl="cue"` for words, or `line="cue"` for a line under it.
+- One mark shows at a time: each goes when the next one on the board is drawn, and the last one stays.
+- A circle needs room on every side: use it on a figure that stands alone in its cell or over its column. In the middle of a sentence, or with a second line close under it, use the highlight.
+
+On a `chart`, the pen also writes notes, each at its cue and out of sight until then (`!`):
+
+| Line | What it draws |
+|---|---|
+| `- @a! arrow 8.95,560000 8.14,378000 ;; $340,000` | An arrow from its words to a point. `bend=-0.2` bends it the other way, and `over=1` puts the words above its start |
+| `- @a! span 8,322000 8,-42000 dx=-88 ;; $400,000 owed` | An arrow with two heads that measures a distance, moved sideways by `dx`, with its words on the left (`anchor=start` puts them on the right) |
+| `- @a! ring 8,0` | A circle around a point. `ring date 8` is one around the date at 8, and `w=` and `h=` set its size |
+| `- @a! note 4.4,700000 ;; $70,000 less a month` | Words alone |
+| `- @a (ring@b) dot dark 12,-340000 ;; $340,000 short` | A mark on any label at a cue: `(ring@b)`, `(hl@b)`, or `(line@b)`, before the kind of item it is |
+
+Arrows, measures, and notes stay, so by the end the chart tells the whole story. AUD 12.3, scenes `cash` and `lift`, is the model.
 
 ### Pictures
 
@@ -238,7 +260,8 @@ It needs `OPENAI_API_KEY`, `ffmpeg`, and Playwright. The style and the colors ar
 
 - **Real companies.** Show what the company does (a van, a shared office, a film camera), never its logo, its colors, or its product's packaging.
 - **People** are bears. Mia is the panda and Owen the brown bear in REG 5.1: keep each one the same through a video.
-- **Beside a picture,** give the words 54% of the board or more, and keep a table to two short cells a row, or the text comes out small.
+- **Size.** Leave white space around a picture. Beside words, it is about 500px wide (`image cafe 1:1 w=500` after `[left 38]`), and in `cards` about 200px tall for four and 280px for two.
+- **Beside a picture,** keep a table to two short cells a row, or the text comes out small.
 
 ### What the build checks
 

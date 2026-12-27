@@ -120,7 +120,7 @@ cpabear/
 │   ├── bar/                  # The BAR series, laid out the same way
 │   ├── isc/                  # The ISC series, laid out the same way
 │   ├── tcp/                  # The TCP series, laid out the same way
-│   └── kit/                  # What every video shares: its look, motion, fonts, and pictures
+│   └── kit/                  # What every video shares: its look, motion, fonts, and pictures, and the pen that marks what the voice is on
 ├── reports/, research_notes/ # Reports for the project's owner, and the notes behind them
 ├── TODO.md                   # Work put off on purpose, with the steps to finish it
 ├── DESIGN.md                 # Design reference: the Glacier palette, logo and wordmark, typefaces

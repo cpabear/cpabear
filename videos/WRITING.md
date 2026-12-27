@@ -37,7 +37,8 @@ Three videos try another format, which the project's owner asked for: FAR 2.3, A
 - **Real companies wherever one fits,** two to four in a video, each to show one thing: what it looks like, where the line is, or what a mistake costs. Open the company's own filing or the court's opinion first, take the figures from there, and name the source on screen in `small`. Say what a source says and no more. When a filing gives no reason, say so.
 - **No question at the end,** and no "Stop the video". A viewer who only listens cannot weigh four choices, so work the problem out loud instead. The practice questions go in videos of their own.
 - **Go wider with the time that leaves:** the variations the exam asks about (a gain in place of a loss, a sale during the year, the other endings of a report) and the places where the topic shows up next.
-- **Pictures** in place of icons where there is room, and beside the words that open a topic. See Pictures in the README.
+- **Pictures** in place of icons where there is room, and beside the words that open a topic, with white space around them. See Pictures in the README.
+- **Show where to look.** Mark the figure or the few words that the voice is on, as it says them, on most boards: two to four marks on each, and never two at once. On a chart, name what the voice points out with an arrow, a ring, or a measure, and leave the names there. Mark what carries the point, not every number. See Marks in the README. The three pilot videos each try another style, until one is picked: AUD 12.3 has circles and green highlights, FAR 2.3 circles and yellow highlights, and REG 5.1 underlines.
 
 ## The voice
 
