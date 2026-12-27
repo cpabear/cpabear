@@ -163,7 +163,7 @@ note @two Look both ways ;; This year's, and last year's
 
 The second test is estimates. You can cheat without a fake entry, if you just guess low. Every year, Cub estimates what it'll have to refund on tickets. A low guess makes profit look better. [y1] So you go back, and you compare the guess with what really happened. In Year 1, they expected $400,000, and they paid $480,000. That can happen. Nobody can see the future. [y2] In Year 2, they were low again. [y3] And in Year 3. [pat] It's the pattern that matters. If every guess is reasonable by itself, but they all lean toward more profit, that's bias. [two] So you do two things. You check this year's estimates to see which way they lean, and you look back at last year's.
 
-## Test three: why would anybody do this deal? (deal)
+## Test three: why do this deal? (deal)
 
 ```screen
 # What bothers you about this deal?

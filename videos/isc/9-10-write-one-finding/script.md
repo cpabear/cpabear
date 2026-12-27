@@ -23,7 +23,7 @@ note @n2 Year 2 ;; 26 people never trained
 
 You found 30 people at Polar who'd never had the security training. [n1] So you wrote it up. [f1] "Some people aren't trained." Polar read it, [f2] put all 30 of them in a room on a Friday afternoon, and gave them the course. [f3] Then somebody marked it closed. A year later, you come back, and count again. [n2] There are 26 of them. They're different people, and it's the same problem. Did Polar do anything wrong? [pause 1] Not really. They fixed what you wrote down. So the trouble's in the sentence. [title] In this video, we'll write it again, in five parts, so that the right thing gets fixed. And then we'll decide how serious it is.
 
-## What you found, and what should have been (page)
+## What you found, and what was expected (page)
 
 ```screen
 # Start with two facts that nobody can argue with

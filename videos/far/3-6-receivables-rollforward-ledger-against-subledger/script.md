@@ -103,7 +103,7 @@ note @dup The invoice entered twice ;; Delete it from the subledger. The ledger 
 
 Work on each side by itself, the way you do in a bank reconciliation. [g1] Polar's register shows a $3,000 credit memo that reached the customer's account, but never reached the ledger. [g2] Take it out, and the ledger is at $115,000. [h1] In the subledger, one $2,000 invoice was typed in twice. [h2] Take one out, and that's $115,000, too. [net] Look at what almost happened. The two records were $1,000 apart, but there were $5,000 of mistakes behind it. [entry] Now, which of them needs a journal entry? Only the one that's wrong in the ledger. Debit sales returns and allowances, [e2] and credit accounts receivable, for $3,000. [dup] The other invoice is only wrong in the subledger, so you fix it there. If you made an entry for it, you'd break a number that was right.
 
-## When both records agree, and both are wrong (cutoff)
+## Both records agree, both are wrong (cutoff)
 
 ```screen
 # A sale that neither record has
