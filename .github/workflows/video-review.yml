@@ -44,6 +44,9 @@ permissions:
   contents: read
   id-token: write
 
+env: # for a trial, to be taken out before merging
+  SITE: https://acb9b8d2-cpabear.subwaymatch.workers.dev
+
 jobs:
   plan:
     runs-on: ubuntu-latest
