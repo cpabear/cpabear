@@ -135,7 +135,7 @@ table tight Part 1 | Draft | Corrected
 
 Next, the discount on the bonds. Note 4 says that interest expense includes $4,000 of amortization, and here's the entry behind it. [dr] Debit interest expense, credit the discount. [nocash] There's no cash in that entry. It works just like depreciation, [addb] so add it back. [row] The draft subtracted it. [prem] That's what you do for a premium, and it's easy to flip the two. [ans] The answer is plus $4,000. [inv] Now inventory. Ollerton started the year with $745,000 of it, [i2] and ended with $702,000. [i3] So $43,000 of the goods it sold weren't replaced. They're in cost of goods sold this year, [i4] but Ollerton bought them in an earlier year. They took none of this year's cash, so add the $43,000 back. [irow] The draft has it in parentheses, because inventory went down. [ians] But the sign follows the cash, not the account. Inventory down means plus $43,000.
 
-## A line that is missing, and one that does not belong (liabs)
+## One line missing, and one too many (liabs)
 
 ```screen
 # To find a missing line, start from the balance sheet

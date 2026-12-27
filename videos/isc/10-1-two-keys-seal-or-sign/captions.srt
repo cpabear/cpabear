@@ -1,683 +1,683 @@
 1
-00:00:00,630 --> 00:00:03,430
+00:00:03,030 --> 00:00:05,830
 Moss is selling an old
 ferry, by sealed bid.
 
 2
-00:00:03,550 --> 00:00:06,570
+00:00:05,950 --> 00:00:08,970
 Everybody sends one bid,
 and the highest one wins.
 
 3
-00:00:06,710 --> 00:00:10,590
+00:00:09,110 --> 00:00:12,990
 Wren wants that boat, and
 she'll pay $84,000 for it.
 
 4
-00:00:10,690 --> 00:00:12,510
+00:00:13,090 --> 00:00:14,910
 On paper, she'd know what to do.
 
 5
-00:00:12,610 --> 00:00:15,510
+00:00:15,010 --> 00:00:17,910
 She'd sign the bid, so
 that Moss knows it's hers.
 
 6
-00:00:15,630 --> 00:00:18,970
+00:00:18,030 --> 00:00:21,370
 And she'd seal the envelope, so
 that nobody reads it on the way.
 
 7
-00:00:18,970 --> 00:00:20,910
+00:00:21,370 --> 00:00:23,310
 But this one has to go by email.
 
 8
-00:00:20,910 --> 00:00:24,310
+00:00:23,310 --> 00:00:26,710
 So a rival could read
 it, and bid $100 more.
 
 9
-00:00:24,450 --> 00:00:26,870
+00:00:26,850 --> 00:00:29,270
 Or a rival could send a bid in her name.
 
 10
-00:00:27,010 --> 00:00:28,430
+00:00:29,410 --> 00:00:30,830
 How do you seal an email?
 
 11
-00:00:28,430 --> 00:00:29,730
+00:00:30,830 --> 00:00:32,130
 And how do you sign one?
 
 12
-00:00:29,890 --> 00:00:33,390
+00:00:32,290 --> 00:00:35,790
 It takes two keys, and the
 exam likes to ask which one.
 
 13
-00:00:33,390 --> 00:00:36,790
+00:00:35,790 --> 00:00:39,190
 In this video, you'll see both,
 and a way to keep them apart.
 
 14
-00:00:37,725 --> 00:00:39,165
+00:00:40,125 --> 00:00:41,565
 Start with the simple way.
 
 15
-00:00:39,305 --> 00:00:43,805
+00:00:41,705 --> 00:00:46,205
 Wren locks the bid with a secret key,
 and Moss opens it with the same key.
 
 16
-00:00:43,905 --> 00:00:45,965
+00:00:46,305 --> 00:00:48,365
 The locking is called encryption.
 
 17
-00:00:45,965 --> 00:00:48,084
+00:00:48,365 --> 00:00:50,484
 It turns words you can read into nonsense,
 
 18
-00:00:48,084 --> 00:00:50,405
+00:00:50,484 --> 00:00:52,805
 and you need the key to turn them back.
 
 19
-00:00:50,565 --> 00:00:54,465
+00:00:52,965 --> 00:00:56,865
 With one key that they both share,
 it's called symmetric encryption.
 
 20
-00:00:54,465 --> 00:00:57,605
+00:00:56,865 --> 00:01:00,005
 It's fast, so it's what you'd
 use for a whole database.
 
 21
-00:00:57,605 --> 00:00:59,945
+00:01:00,005 --> 00:01:02,345
 The standard today is AES.
 
 22
-00:01:00,045 --> 00:01:01,285
+00:01:02,445 --> 00:01:03,685
 But there's a problem.
 
 23
-00:01:01,285 --> 00:01:03,285
+00:01:03,685 --> 00:01:05,685
 Moss doesn't have the key yet.
 
 24
-00:01:03,285 --> 00:01:05,585
+00:01:05,685 --> 00:01:07,985
 So Wren has to send that to him, too.
 
 25
-00:01:05,705 --> 00:01:06,285
+00:01:08,105 --> 00:01:08,685
 How?
 
 26
-00:01:06,285 --> 00:01:07,325
+00:01:08,685 --> 00:01:09,725
 By email?
 
 27
-00:01:07,325 --> 00:01:10,612
+00:01:09,725 --> 00:01:13,012
 If the rival's reading her email,
 the rival gets the key as well,
 
 28
-00:01:10,612 --> 00:01:12,725
+00:01:13,012 --> 00:01:15,125
 and then the lock's worth nothing.
 
 29
-00:01:12,725 --> 00:01:14,891
+00:01:15,125 --> 00:01:17,291
 She'd have to get one thing to him safely,
 
 30
-00:01:14,891 --> 00:01:17,205
+00:01:17,291 --> 00:01:19,605
 before she could send anything safely.
 
 31
-00:01:18,098 --> 00:01:19,718
+00:01:20,498 --> 00:01:22,118
 So here's the clever part.
 
 32
-00:01:19,718 --> 00:01:22,818
+00:01:22,118 --> 00:01:25,218
 Everybody gets two keys, and
 they only work as a pair.
 
 33
-00:01:22,958 --> 00:01:26,018
+00:01:25,358 --> 00:01:28,418
 What one of them locks,
 only the other one opens.
 
 34
-00:01:26,018 --> 00:01:28,718
+00:01:28,418 --> 00:01:31,118
 Even the key that locked
 it can't open it again.
 
 35
-00:01:28,718 --> 00:01:30,778
+00:01:31,118 --> 00:01:33,178
 That's asymmetric encryption.
 
 36
-00:01:30,878 --> 00:01:32,598
+00:01:33,278 --> 00:01:34,998
 One of them is the public key.
 
 37
-00:01:32,598 --> 00:01:34,318
+00:01:34,998 --> 00:01:36,718
 Moss puts his on his website.
 
 38
-00:01:34,318 --> 00:01:37,238
+00:01:36,718 --> 00:01:39,638
 Anybody can have it, even
 the rival, and that's fine.
 
 39
-00:01:37,238 --> 00:01:40,438
+00:01:39,638 --> 00:01:42,838
 The other one is his private
 key, and it never leaves him.
 
 40
-00:01:40,438 --> 00:01:42,518
+00:01:42,838 --> 00:01:44,918
 He doesn't lend it, and
 he doesn't email it.
 
 41
-00:01:42,638 --> 00:01:45,918
+00:01:45,038 --> 00:01:48,318
 Wren has a pair of her own,
 so that makes four keys.
 
 42
-00:01:45,918 --> 00:01:47,398
+00:01:48,318 --> 00:01:49,798
 Which one should she use?
 
 43
-00:01:47,398 --> 00:01:48,878
+00:01:49,798 --> 00:01:51,278
 Don't start with the keys.
 
 44
-00:01:48,878 --> 00:01:51,878
+00:01:51,278 --> 00:01:54,278
 Start at the other end, and ask
 what you want to happen there.
 
 45
-00:01:52,703 --> 00:01:53,917
+00:01:55,103 --> 00:01:56,317
 First, the seal.
 
 46
-00:01:53,917 --> 00:01:57,097
+00:01:56,317 --> 00:01:59,497
 Wren wants Moss to be able to
 read the bid, and nobody else.
 
 47
-00:01:57,097 --> 00:01:59,637
+00:01:59,497 --> 00:02:02,037
 So what does Moss have
 that nobody else has?
 
 48
-00:01:59,637 --> 00:02:00,957
+00:02:02,037 --> 00:02:03,357
 His private key.
 
 49
-00:02:00,957 --> 00:02:02,257
+00:02:03,357 --> 00:02:04,657
 That's what should open it.
 
 50
-00:02:02,257 --> 00:02:05,777
+00:02:04,657 --> 00:02:08,177
 And if his private key opens it,
 then his public key has to lock it.
 
 51
-00:02:05,777 --> 00:02:08,377
+00:02:08,177 --> 00:02:10,777
 That one's on his website,
 so Wren can get it.
 
 52
-00:02:08,377 --> 00:02:09,977
+00:02:10,777 --> 00:02:12,377
 Now she sends the bid.
 
 53
-00:02:09,977 --> 00:02:13,137
+00:02:12,377 --> 00:02:15,537
 If the rival gets a copy,
 this is all there is to see.
 
 54
-00:02:13,137 --> 00:02:17,297
+00:02:15,537 --> 00:02:19,697
 The rival has Moss's public key, too,
 but it can't open what it locked.
 
 55
-00:02:17,297 --> 00:02:22,597
+00:02:19,697 --> 00:02:24,997
 Then Moss gets it, he uses his
 private key, and he reads, $84,000.
 
 56
-00:02:23,565 --> 00:02:24,945
+00:02:25,965 --> 00:02:27,345
 Now the signature.
 
 57
-00:02:24,945 --> 00:02:28,325
+00:02:27,345 --> 00:02:30,725
 This time, Moss wants to be sure
 that the bid came from Wren.
 
 58
-00:02:28,485 --> 00:02:31,545
+00:02:30,885 --> 00:02:33,945
 So which key could nobody
 but Wren have used?
 
 59
-00:02:31,545 --> 00:02:32,825
+00:02:33,945 --> 00:02:35,225
 Her own private key.
 
 60
-00:02:32,965 --> 00:02:36,685
+00:02:35,365 --> 00:02:39,085
 She locks the bid with that one, and
 Moss opens it with her public key.
 
 61
-00:02:36,685 --> 00:02:40,905
+00:02:39,085 --> 00:02:43,305
 If it opens, it was locked with her
 private key, and nobody else has that.
 
 62
-00:02:40,905 --> 00:02:42,905
+00:02:43,305 --> 00:02:45,305
 It's called a digital signature.
 
 63
-00:02:42,905 --> 00:02:46,305
+00:02:45,305 --> 00:02:48,705
 It also tells Moss that nobody
 changed the number on the way.
 
 64
-00:02:46,305 --> 00:02:48,385
+00:02:48,705 --> 00:02:50,785
 But what does the rival see now?
 
 65
-00:02:49,677 --> 00:02:50,417
+00:02:52,077 --> 00:02:52,817
 Everything.
 
 66
-00:02:50,417 --> 00:02:54,037
+00:02:52,817 --> 00:02:56,437
 Anybody can have Wren's public
 key, so anybody can open this.
 
 67
-00:02:54,037 --> 00:02:57,197
+00:02:56,437 --> 00:02:59,597
 A signature proves who sent it,
 but it doesn't hide anything.
 
 68
-00:02:57,337 --> 00:02:58,457
+00:02:59,737 --> 00:03:00,857
 So Wren does both.
 
 69
-00:02:58,457 --> 00:03:00,772
+00:03:00,857 --> 00:03:03,172
 She signs the bid with
 her own private key,
 
 70
-00:03:00,772 --> 00:03:03,277
+00:03:03,172 --> 00:03:05,677
 and she seals it with Moss's public key.
 
 71
-00:03:04,099 --> 00:03:04,919
+00:03:06,499 --> 00:03:07,319
 Your turn.
 
 72
-00:03:04,919 --> 00:03:08,199
+00:03:07,319 --> 00:03:10,599
 Wren's bid wins, and now
 Moss has two things to send.
 
 73
-00:03:08,199 --> 00:03:11,545
+00:03:10,599 --> 00:03:13,945
 He wants to post the result on his
 website, so that anybody can read it,
 
 74
-00:03:11,545 --> 00:03:13,019
+00:03:13,945 --> 00:03:15,419
 and nobody can fake it.
 
 75
-00:03:13,019 --> 00:03:15,416
+00:03:15,419 --> 00:03:17,816
 And he wants to send Wren
 his bank account number,
 
 76
-00:03:15,416 --> 00:03:17,159
+00:03:17,816 --> 00:03:19,559
 so that only she can read it.
 
 77
-00:03:17,159 --> 00:03:19,039
+00:03:19,559 --> 00:03:21,439
 Which key does he use for each one?
 
 78
-00:03:19,039 --> 00:03:21,359
+00:03:21,439 --> 00:03:23,759
 Stop the video here, and pick two keys.
 
 79
-00:03:29,157 --> 00:03:30,957
+00:03:31,557 --> 00:03:33,357
 The result is for everybody.
 
 80
-00:03:30,957 --> 00:03:34,637
+00:03:33,357 --> 00:03:37,037
 So it should open with a key that
 everybody can get, his public key.
 
 81
-00:03:34,637 --> 00:03:37,097
+00:03:37,037 --> 00:03:39,497
 That means he locks it
 with his private key.
 
 82
-00:03:37,097 --> 00:03:38,217
+00:03:39,497 --> 00:03:40,617
 It's a signature.
 
 83
-00:03:38,217 --> 00:03:40,077
+00:03:40,617 --> 00:03:42,477
 The account number is only for Wren.
 
 84
-00:03:40,077 --> 00:03:42,237
+00:03:42,477 --> 00:03:44,637
 So it should open with her private key,
 
 85
-00:03:42,237 --> 00:03:44,177
+00:03:44,637 --> 00:03:46,577
 and he locks it with her public key.
 
 86
-00:03:44,317 --> 00:03:46,677
+00:03:46,717 --> 00:03:49,077
 Notice that it isn't
 his own key this time.
 
 87
-00:03:46,677 --> 00:03:49,737
+00:03:49,077 --> 00:03:52,137
 The seal always uses the key
 of the person who gets it.
 
 88
-00:03:50,571 --> 00:03:54,311
+00:03:52,971 --> 00:03:56,711
 If two keys are so clever, why
 does anybody still use one?
 
 89
-00:03:54,311 --> 00:03:55,491
+00:03:56,711 --> 00:03:57,891
 Because of the speed.
 
 90
-00:03:55,671 --> 00:03:57,351
+00:03:58,071 --> 00:03:59,751
 One shared key is fast,
 
 91
-00:03:57,351 --> 00:04:00,451
+00:03:59,751 --> 00:04:02,851
 and a pair of keys is a lot
 more work for the computer.
 
 92
-00:04:00,451 --> 00:04:04,233
+00:04:02,851 --> 00:04:06,633
 So a shared key is for a lot of data,
 and a pair is for small things,
 
 93
-00:04:04,233 --> 00:04:06,171
+00:04:06,633 --> 00:04:08,571
 like a signature, or another key.
 
 94
-00:04:06,351 --> 00:04:08,191
+00:04:08,751 --> 00:04:10,591
 Remember the problem with one key?
 
 95
-00:04:08,191 --> 00:04:10,031
+00:04:10,591 --> 00:04:12,431
 You had to get it to the other person.
 
 96
-00:04:10,171 --> 00:04:12,763
+00:04:12,571 --> 00:04:15,163
 A pair doesn't have that problem,
 but it's got another one,
 
 97
-00:04:12,763 --> 00:04:14,091
+00:04:15,163 --> 00:04:16,491
 and we'll come to it.
 
 98
-00:04:14,091 --> 00:04:16,091
+00:04:16,491 --> 00:04:18,491
 So real systems use both.
 
 99
-00:04:16,091 --> 00:04:18,331
+00:04:18,491 --> 00:04:20,731
 The computer makes a new shared key.
 
 100
-00:04:18,331 --> 00:04:21,931
+00:04:20,731 --> 00:04:24,331
 It seals that key with the other
 side's public key, and sends it.
 
 101
-00:04:21,931 --> 00:04:24,831
+00:04:24,331 --> 00:04:27,231
 That's a tiny message,
 so the slow way is fine.
 
 102
-00:04:24,831 --> 00:04:28,131
+00:04:27,231 --> 00:04:30,531
 And from then on, they use the
 shared key, because it's fast.
 
 103
-00:04:28,231 --> 00:04:30,495
+00:04:30,631 --> 00:04:32,895
 When a web address starts with https,
 
 104
-00:04:30,495 --> 00:04:34,531
+00:04:32,895 --> 00:04:36,931
 your browser and the website
 have agreed on a key like this.
 
 105
-00:04:34,531 --> 00:04:37,311
+00:04:36,931 --> 00:04:39,711
 The rule that they follow is called TLS.
 
 106
-00:04:38,281 --> 00:04:40,381
+00:04:40,681 --> 00:04:42,781
 Now suppose you're the one
 who's checking all this.
 
 107
-00:04:40,381 --> 00:04:42,201
+00:04:42,781 --> 00:04:44,601
 They'll tell you that
 everything's encrypted.
 
 108
-00:04:42,201 --> 00:04:43,161
+00:04:44,601 --> 00:04:45,561
 What do you ask?
 
 109
-00:04:43,361 --> 00:04:45,581
+00:04:45,761 --> 00:04:47,981
 First, whose public key is it?
 
 110
-00:04:45,581 --> 00:04:48,417
+00:04:47,981 --> 00:04:50,817
 If the rival puts up a key
 and says that it's Moss's,
 
 111
-00:04:48,417 --> 00:04:50,761
+00:04:50,817 --> 00:04:53,161
 Wren will seal her bid for the rival.
 
 112
-00:04:50,761 --> 00:04:52,521
+00:04:53,161 --> 00:04:54,921
 That's why there are certificates.
 
 113
-00:04:52,661 --> 00:04:55,078
+00:04:55,061 --> 00:04:57,478
 A certificate authority
 checks who somebody is,
 
 114
-00:04:55,078 --> 00:04:58,601
+00:04:57,478 --> 00:05:01,001
 and then it signs a certificate
 that ties the key to the name.
 
 115
-00:04:58,801 --> 00:05:01,201
+00:05:01,201 --> 00:05:03,601
 Next, who can use the private key?
 
 116
-00:05:01,321 --> 00:05:03,221
+00:05:03,721 --> 00:05:05,621
 If three people in the office share it,
 
 117
-00:05:03,221 --> 00:05:05,901
+00:05:05,621 --> 00:05:08,301
 a signature can't tell
 you which of them signed.
 
 118
-00:05:06,021 --> 00:05:07,461
+00:05:08,421 --> 00:05:09,861
 And where's the key kept?
 
 119
-00:05:07,461 --> 00:05:09,065
+00:05:09,861 --> 00:05:11,465
 If it's stored beside the data,
 
 120
-00:05:09,065 --> 00:05:11,821
+00:05:11,465 --> 00:05:14,221
 then whoever steals the
 data gets the key, too.
 
 121
-00:05:12,670 --> 00:05:14,290
+00:05:15,070 --> 00:05:16,690
 So here's how to keep them apart.
 
 122
-00:05:14,390 --> 00:05:16,686
+00:05:16,790 --> 00:05:19,086
 If only one person should
 be able to read it,
 
 123
-00:05:16,686 --> 00:05:18,783
+00:05:19,086 --> 00:05:21,183
 that person's private key has to open it,
 
 124
-00:05:18,783 --> 00:05:21,030
+00:05:21,183 --> 00:05:23,430
 so you lock it with their public key.
 
 125
-00:05:21,030 --> 00:05:23,240
+00:05:23,430 --> 00:05:25,640
 If everybody should know
 that it came from you,
 
 126
-00:05:23,240 --> 00:05:25,390
+00:05:25,640 --> 00:05:27,790
 you lock it with your own private key.
 
 127
-00:05:25,590 --> 00:05:28,570
+00:05:27,990 --> 00:05:30,970
 One shared key is fast, but
 you've got to get it there.
 
 128
-00:05:28,570 --> 00:05:32,730
+00:05:30,970 --> 00:05:35,130
 And a pair of keys is slower, so it's
 for sending keys, and for signing.
 
 129
-00:05:33,476 --> 00:05:34,796
+00:05:35,876 --> 00:05:37,196
 Here's one from the chapter.
 
 130
-00:05:34,796 --> 00:05:38,036
+00:05:37,196 --> 00:05:40,436
 This time, it's Bear, with
 a price list for Polar.
 
 131
-00:05:38,036 --> 00:05:39,476
+00:05:40,436 --> 00:05:41,876
 There are four keys again.
 
 132
-00:05:39,476 --> 00:05:42,436
+00:05:41,876 --> 00:05:44,836
 Before you look at them, ask
 who should be able to open it.
 
 133
-00:05:42,436 --> 00:05:44,516
+00:05:44,836 --> 00:05:46,916
 Stop the video here, and work it out.
 
 134
-00:05:53,467 --> 00:05:55,807
+00:05:55,867 --> 00:05:58,207
 Bear wants only Polar to read it.
 
 135
-00:05:55,987 --> 00:05:57,367
+00:05:58,387 --> 00:05:59,767
 What does only Polar have?
 
 136
-00:05:57,487 --> 00:05:58,627
+00:05:59,887 --> 00:06:01,027
 Its own private key.
 
 137
-00:05:58,627 --> 00:05:59,867
+00:06:01,027 --> 00:06:02,267
 That has to open it.
 
 138
-00:05:59,987 --> 00:06:03,395
+00:06:02,387 --> 00:06:05,795
 So the key that locks it is its
 partner, Polar's public key,
 
 139
-00:06:03,395 --> 00:06:05,027
+00:06:05,795 --> 00:06:07,427
 and Bear already has that.
 
 140
-00:06:05,407 --> 00:06:07,587
+00:06:07,807 --> 00:06:09,987
 Bear's private key is the signature.
 
 141
-00:06:07,587 --> 00:06:09,908
+00:06:09,987 --> 00:06:12,308
 It would prove that the
 list came from Bear,
 
 142
-00:06:09,908 --> 00:06:13,267
+00:06:12,308 --> 00:06:15,667
 but anybody with Bear's public
 key could read the prices.
 
 143
-00:06:13,267 --> 00:06:15,987
+00:06:15,667 --> 00:06:18,387
 With Bear's public key,
 only Bear could open it,
 
 144
-00:06:15,987 --> 00:06:18,667
+00:06:18,387 --> 00:06:21,067
 so Polar would get a file it can't read.
 
 145
-00:06:18,667 --> 00:06:22,667
+00:06:21,067 --> 00:06:25,067
 And Polar's private key would never
 leave Polar, so Bear doesn't have it.
 
 146
-00:06:23,452 --> 00:06:26,432
+00:06:25,852 --> 00:06:28,832
 So when you see four keys,
 don't look at the keys.
 
 147
-00:06:26,432 --> 00:06:28,332
+00:06:28,832 --> 00:06:30,732
 Look at who should be able to open it.
 
 148
-00:06:28,332 --> 00:06:30,689
+00:06:30,732 --> 00:06:33,089
 The full chapter is free on cpabear.com,
 
 149
-00:06:30,689 --> 00:06:34,652
+00:06:33,089 --> 00:06:37,052
 along with practice questions
 and a simulation on all of this.
 
 150
-00:06:34,912 --> 00:06:38,504
+00:06:37,312 --> 00:06:40,904
 In the next video, a hotel writes
 the same card number five different
 
 151
-00:06:38,504 --> 00:06:40,968
+00:06:40,904 --> 00:06:43,368
 ways, and we'll see which
 of them can be turned
 
 152
-00:06:40,968 --> 00:06:43,172
+00:06:43,368 --> 00:06:45,572
 back into the number, and by whom.
 
 153
-00:06:43,172 --> 00:06:43,992
+00:06:45,572 --> 00:06:46,392
 See you there.

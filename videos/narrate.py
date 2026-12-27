@@ -54,7 +54,7 @@ PRICE = 13  # dollars for a million characters, in December 2026
 ASK_AT = 900_000  # characters sent in all, a little under $12: ask the project's owner before going past it
 SENT = KEPT.parent / "voxtral-characters.txt"  # how many were in each request
 
-LEAD_IN = 0.6  # silence before the first word
+LEAD_IN = 3.0  # silence before the first word, while the title card shows
 SCENE_GAP = 1.1  # between scenes
 TAIL = 3.0  # after the last word
 LOUDNESS = -16  # LUFS
@@ -548,7 +548,7 @@ def main(folder: Path, draft: bool):
 
     # Scenes change in the middle of the gap between them, on a whole frame.
     total = round(np.ceil(len(audio) / RATE / FRAME) * FRAME, 3)
-    edges = [0.0]
+    edges = [round(round((spans[0][1] - 0.45) / FRAME) * FRAME, 3)]  # the title card has the time before this
     for (_, _, end), (_, begin, _) in zip(spans, spans[1:]):
         edges.append(round(round((begin - 0.45) / FRAME) * FRAME, 3))
     edges.append(total)

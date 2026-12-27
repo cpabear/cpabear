@@ -1,672 +1,672 @@
 1
-00:00:00,600 --> 00:00:05,787
+00:00:03,000 --> 00:00:08,187
 Panda Industries borrowed
 $2,400,000 from its bank.
 
 2
-00:00:05,787 --> 00:00:08,827
+00:00:08,187 --> 00:00:11,227
 It doesn't have to pay
 that back until Year 5,
 
 3
-00:00:08,827 --> 00:00:11,867
+00:00:11,227 --> 00:00:14,267
 and it has never been
 late with the interest.
 
 4
-00:00:11,867 --> 00:00:16,507
+00:00:14,267 --> 00:00:18,907
 So on the balance sheet at the end
 of Year 1, that's a long-term loan.
 
 5
-00:00:16,507 --> 00:00:18,027
+00:00:18,907 --> 00:00:20,427
 You'd think so.
 
 6
-00:00:18,027 --> 00:00:20,090
+00:00:20,427 --> 00:00:22,490
 But before this audit is over,
 
 7
-00:00:20,090 --> 00:00:23,151
+00:00:22,490 --> 00:00:25,551
 all of it is going to
 be a current liability,
 
 8
-00:00:23,151 --> 00:00:25,867
+00:00:25,551 --> 00:00:28,267
 because of one line in the contract.
 
 9
-00:00:25,867 --> 00:00:29,907
+00:00:28,267 --> 00:00:32,307
 In this video, we'll read that
 contract the way an auditor does.
 
 10
-00:00:29,907 --> 00:00:32,535
+00:00:32,307 --> 00:00:34,935
 We'll also find a loan
 that Panda didn't mention,
 
 11
-00:00:32,535 --> 00:00:35,458
+00:00:34,935 --> 00:00:37,858
 and see what the two have
 to do with each other.
 
 12
-00:00:36,158 --> 00:00:40,958
+00:00:38,558 --> 00:00:43,358
 A company has thousands of sales,
 but it only has a few loans.
 
 13
-00:00:40,958 --> 00:00:44,678
+00:00:43,358 --> 00:00:47,078
 They're big, and each one
 comes with a contract.
 
 14
-00:00:44,678 --> 00:00:48,558
+00:00:47,078 --> 00:00:50,958
 So we read it, and every line
 gives us something to do.
 
 15
-00:00:48,558 --> 00:00:50,718
+00:00:50,958 --> 00:00:53,118
 This is what Panda borrowed.
 
 16
-00:00:50,718 --> 00:00:52,798
+00:00:53,118 --> 00:00:55,198
 We don't take Panda's word for it.
 
 17
-00:00:52,798 --> 00:00:56,318
+00:00:55,198 --> 00:00:58,718
 We ask the bank, and the
 bank answers us directly.
 
 18
-00:00:56,318 --> 00:00:59,878
+00:00:58,718 --> 00:01:02,278
 With the interest rate, we can
 work out the expense ourselves.
 
 19
-00:00:59,878 --> 00:01:02,598
+00:01:02,278 --> 00:01:04,998
 The due date tells us
 if the loan is current.
 
 20
-00:01:02,598 --> 00:01:06,025
+00:01:04,998 --> 00:01:08,425
 It's due in Year 5, so for now, it isn't.
 
 21
-00:01:06,025 --> 00:01:09,865
+00:01:08,425 --> 00:01:12,265
 The warehouse is collateral,
 and that belongs in the notes.
 
 22
-00:01:09,865 --> 00:01:11,411
+00:01:12,265 --> 00:01:13,811
 And then there's this.
 
 23
-00:01:11,411 --> 00:01:15,758
+00:01:13,811 --> 00:01:18,158
 Panda has to keep its current
 ratio at 1.5, or better.
 
 24
-00:01:15,758 --> 00:01:17,198
+00:01:18,158 --> 00:01:19,598
 That's a covenant.
 
 25
-00:01:17,198 --> 00:01:18,878
+00:01:19,598 --> 00:01:21,278
 It's a promise to the bank.
 
 26
-00:01:18,878 --> 00:01:19,971
+00:01:21,278 --> 00:01:22,371
 Hold on to that one.
 
 27
-00:01:19,971 --> 00:01:21,198
+00:01:22,371 --> 00:01:23,598
 We'll come back to it.
 
 28
-00:01:21,198 --> 00:01:24,131
+00:01:23,598 --> 00:01:26,531
 And somebody on the board
 had to approve this loan,
 
 29
-00:01:24,131 --> 00:01:26,506
+00:01:26,531 --> 00:01:28,906
 so we look for that in the minutes.
 
 30
-00:01:27,206 --> 00:01:28,775
+00:01:29,606 --> 00:01:31,175
 Start with the interest,
 
 31
-00:01:28,775 --> 00:01:32,799
+00:01:31,175 --> 00:01:35,199
 because it can tell you about
 a loan that nobody mentioned.
 
 32
-00:01:32,799 --> 00:01:35,759
+00:01:35,199 --> 00:01:38,159
 Panda gives us a list
 with two loans on it.
 
 33
-00:01:35,759 --> 00:01:41,645
+00:01:38,159 --> 00:01:44,045
 It owed the bank $2,400,000
 all year, so at 5%,
 
 34
-00:01:41,645 --> 00:01:45,359
+00:01:44,045 --> 00:01:47,759
 that's $120,000 of interest.
 
 35
-00:01:45,359 --> 00:01:50,559
+00:01:47,759 --> 00:01:52,959
 There's also a loan for some
 equipment, $800,000, at the same rate.
 
 36
-00:01:50,559 --> 00:01:55,693
+00:01:52,959 --> 00:01:58,093
 But Panda got that one on July
 1, so it's only half a year,
 
 37
-00:01:55,693 --> 00:01:57,599
+00:01:58,093 --> 00:01:59,999
 and that's $20,000.
 
 38
-00:01:57,599 --> 00:02:00,959
+00:01:59,999 --> 00:02:03,359
 We'd expect $140,000.
 
 39
-00:02:00,959 --> 00:02:05,159
+00:02:03,359 --> 00:02:07,559
 Panda recorded $165,000.
 
 40
-00:02:05,159 --> 00:02:08,536
+00:02:07,559 --> 00:02:10,936
 So what's the other $25,000?
 
 41
-00:02:09,636 --> 00:02:15,446
+00:02:12,036 --> 00:02:17,846
 At 5%, that's what you'd pay
 in a year on another $500,000.
 
 42
-00:02:15,446 --> 00:02:18,166
+00:02:17,846 --> 00:02:20,566
 And there's no loan like that on the list.
 
 43
-00:02:18,166 --> 00:02:21,793
+00:02:20,566 --> 00:02:24,193
 If it had gone the other way,
 and the interest was too low,
 
 44
-00:02:21,793 --> 00:02:24,611
+00:02:24,193 --> 00:02:27,011
 we'd ask if Panda forgot to accrue some.
 
 45
-00:02:25,311 --> 00:02:27,124
+00:02:27,711 --> 00:02:29,524
 So we go looking.
 
 46
-00:02:27,124 --> 00:02:30,838
+00:02:29,524 --> 00:02:33,238
 We check the payments for interest
 that went to some other bank,
 
 47
-00:02:30,838 --> 00:02:32,964
+00:02:33,238 --> 00:02:35,364
 and we look in the minutes again.
 
 48
-00:02:32,964 --> 00:02:35,604
+00:02:35,364 --> 00:02:38,004
 And we've already sent our letters.
 
 49
-00:02:35,604 --> 00:02:37,524
+00:02:38,004 --> 00:02:39,924
 Now, who gets one?
 
 50
-00:02:37,524 --> 00:02:40,084
+00:02:39,924 --> 00:02:42,484
 The bank that made the
 big loan, of course,
 
 51
-00:02:40,084 --> 00:02:42,884
+00:02:42,484 --> 00:02:45,284
 and the company that lent
 the money for the equipment.
 
 52
-00:02:43,044 --> 00:02:47,324
+00:02:45,444 --> 00:02:49,724
 But we also write to every other
 bank that Panda used this year,
 
 53
-00:02:47,324 --> 00:02:50,644
+00:02:49,724 --> 00:02:53,044
 even if the books say that it
 doesn't owe that bank anything.
 
 54
-00:02:50,804 --> 00:02:54,324
+00:02:53,204 --> 00:02:56,724
 Panda has its payroll account
 at First Arctic Bank.
 
 55
-00:02:54,324 --> 00:02:56,644
+00:02:56,724 --> 00:02:59,044
 It told us that there's no loan there.
 
 56
-00:02:56,644 --> 00:02:58,804
+00:02:59,044 --> 00:03:01,204
 Then the bank writes back.
 
 57
-00:02:58,804 --> 00:03:00,484
+00:03:01,204 --> 00:03:02,884
 There's the payroll account.
 
 58
-00:03:00,484 --> 00:03:06,564
+00:03:02,884 --> 00:03:08,964
 And there's a loan for
 $500,000, at 5%, due in March.
 
 59
-00:03:06,564 --> 00:03:08,572
+00:03:08,964 --> 00:03:10,972
 Panda bought some trucks with it,
 
 60
-00:03:08,572 --> 00:03:11,764
+00:03:10,972 --> 00:03:14,164
 and never put the trucks
 or the loan on its books.
 
 61
-00:03:11,764 --> 00:03:15,989
+00:03:14,164 --> 00:03:18,389
 But it did record the interest,
 and that's what gave it away.
 
 62
-00:03:16,689 --> 00:03:19,329
+00:03:19,089 --> 00:03:21,729
 Now, let's go back to that promise.
 
 63
-00:03:19,329 --> 00:03:21,729
+00:03:21,729 --> 00:03:24,129
 Panda has already checked it for us.
 
 64
-00:03:21,729 --> 00:03:26,489
+00:03:24,129 --> 00:03:28,889
 It has $3,300,000 of current assets,
 
 65
-00:03:26,489 --> 00:03:29,529
+00:03:28,889 --> 00:03:31,929
 and $2,000,000 of current liabilities.
 
 66
-00:03:29,529 --> 00:03:33,809
+00:03:31,929 --> 00:03:36,209
 That's a ratio of 1.65, so it passes.
 
 67
-00:03:33,809 --> 00:03:36,609
+00:03:36,209 --> 00:03:39,009
 But we don't rely on the client's math.
 
 68
-00:03:36,609 --> 00:03:39,649
+00:03:39,009 --> 00:03:42,049
 We do our own, with the audited numbers.
 
 69
-00:03:39,649 --> 00:03:41,569
+00:03:42,049 --> 00:03:43,969
 The current assets are fine.
 
 70
-00:03:41,569 --> 00:03:44,609
+00:03:43,969 --> 00:03:47,009
 But the loan we just
 found is due in March.
 
 71
-00:03:44,609 --> 00:03:50,449
+00:03:47,009 --> 00:03:52,849
 It's a current liability, so
 there's really $2,500,000 of those.
 
 72
-00:03:50,449 --> 00:03:52,524
+00:03:52,849 --> 00:03:54,924
 What does that do to the ratio?
 
 73
-00:03:54,123 --> 00:03:56,362
+00:03:56,523 --> 00:03:58,762
 It's 1.32.
 
 74
-00:03:56,362 --> 00:03:59,042
+00:03:58,762 --> 00:04:01,442
 The contract says 1.5.
 
 75
-00:03:59,042 --> 00:04:03,049
+00:04:01,442 --> 00:04:05,449
 So Panda broke its promise,
 and it didn't even know.
 
 76
-00:04:03,749 --> 00:04:05,580
+00:04:06,149 --> 00:04:07,980
 Here's why it matters.
 
 77
-00:04:05,580 --> 00:04:09,242
+00:04:07,980 --> 00:04:11,642
 Under this contract, once
 Panda breaks the covenant,
 
 78
-00:04:09,242 --> 00:04:11,900
+00:04:11,642 --> 00:04:14,300
 the bank can demand its money back.
 
 79
-00:04:11,900 --> 00:04:13,900
+00:04:14,300 --> 00:04:16,300
 All of it, right away.
 
 80
-00:04:14,140 --> 00:04:16,780
+00:04:16,540 --> 00:04:19,180
 So look at current liabilities.
 
 81
-00:04:16,780 --> 00:04:19,660
+00:04:19,180 --> 00:04:22,060
 Panda's draft had $2,000,000.
 
 82
-00:04:19,660 --> 00:04:24,300
+00:04:22,060 --> 00:04:26,700
 With the missing loan, it's $2,500,000.
 
 83
-00:04:24,300 --> 00:04:30,780
+00:04:26,700 --> 00:04:33,180
 And now the big loan moves
 over too, and it's $4,900,000.
 
 84
-00:04:30,780 --> 00:04:34,017
+00:04:33,180 --> 00:04:36,417
 It doesn't matter that Panda
 never missed a payment,
 
 85
-00:04:34,017 --> 00:04:36,700
+00:04:36,417 --> 00:04:39,100
 or that the loan isn't due until Year 5.
 
 86
-00:04:36,700 --> 00:04:40,220
+00:04:39,100 --> 00:04:42,620
 If the lender can ask for
 the money now, it's current.
 
 87
-00:04:40,460 --> 00:04:44,220
+00:04:42,860 --> 00:04:46,620
 And if the bank did ask, could Panda pay?
 
 88
-00:04:44,220 --> 00:04:46,355
+00:04:46,620 --> 00:04:48,755
 That's a question about going concern,
 
 89
-00:04:46,355 --> 00:04:48,889
+00:04:48,755 --> 00:04:51,289
 and we'd have to think about that, too.
 
 90
-00:04:49,589 --> 00:04:53,225
+00:04:51,989 --> 00:04:55,625
 Is there any way for Panda to
 keep that loan out of current?
 
 91
-00:04:53,385 --> 00:04:54,505
+00:04:55,785 --> 00:04:56,905
 There are two.
 
 92
-00:04:54,505 --> 00:04:56,345
+00:04:56,905 --> 00:04:58,745
 The first is a waiver.
 
 93
-00:04:56,345 --> 00:04:59,385
+00:04:58,745 --> 00:05:01,785
 The bank gives up its
 right to demand the money.
 
 94
-00:04:59,385 --> 00:05:01,785
+00:05:01,785 --> 00:05:04,185
 But look at how long it lasts.
 
 95
-00:05:01,785 --> 00:05:06,025
+00:05:04,185 --> 00:05:08,425
 You count from the balance sheet date,
 and it has to be more than a year.
 
 96
-00:05:06,185 --> 00:05:09,545
+00:05:08,585 --> 00:05:11,945
 Say that the bank waives
 it until September 30.
 
 97
-00:05:09,545 --> 00:05:15,145
+00:05:11,945 --> 00:05:17,545
 That sounds generous, but it's nine
 months, so the loan is still current.
 
 98
-00:05:15,305 --> 00:05:19,001
+00:05:17,705 --> 00:05:21,401
 If the bank waives it until
 the end of February, Year 3,
 
 99
-00:05:19,001 --> 00:05:23,145
+00:05:21,401 --> 00:05:25,545
 that's fourteen months, and the
 loan can stay where it was.
 
 100
-00:05:23,145 --> 00:05:25,625
+00:05:25,545 --> 00:05:28,025
 The other way is a grace period.
 
 101
-00:05:25,625 --> 00:05:27,644
+00:05:28,025 --> 00:05:30,044
 The contract has to have one,
 
 102
-00:05:27,644 --> 00:05:30,739
+00:05:30,044 --> 00:05:33,139
 and it has to be probable
 that Panda will fix
 
 103
-00:05:30,739 --> 00:05:32,985
+00:05:33,139 --> 00:05:35,385
 the problem before it runs out.
 
 104
-00:05:32,985 --> 00:05:35,998
+00:05:35,385 --> 00:05:38,398
 What doesn't work is
 Panda's plan to do better,
 
 105
-00:05:35,998 --> 00:05:38,783
+00:05:38,398 --> 00:05:41,183
 or a careful explanation in the notes.
 
 106
-00:05:39,483 --> 00:05:41,756
+00:05:41,883 --> 00:05:44,156
 Equity works the same way.
 
 107
-00:05:41,756 --> 00:05:47,036
+00:05:44,156 --> 00:05:49,436
 There are only a few transactions,
 and each one leaves papers behind.
 
 108
-00:05:47,036 --> 00:05:50,076
+00:05:49,436 --> 00:05:52,476
 Say that Panda sold some
 new shares this year.
 
 109
-00:05:50,076 --> 00:05:51,676
+00:05:52,476 --> 00:05:54,076
 Did the board approve that?
 
 110
-00:05:51,676 --> 00:05:53,116
+00:05:54,076 --> 00:05:55,516
 It's in the minutes.
 
 111
-00:05:53,116 --> 00:05:55,676
+00:05:55,516 --> 00:05:58,076
 Was Panda allowed to issue that many?
 
 112
-00:05:55,676 --> 00:05:59,756
+00:05:58,076 --> 00:06:02,156
 The articles of incorporation say
 how many shares are authorized.
 
 113
-00:05:59,756 --> 00:06:01,756
+00:06:02,156 --> 00:06:04,156
 Did the money really come in?
 
 114
-00:06:01,756 --> 00:06:03,916
+00:06:04,156 --> 00:06:06,316
 We trace it to the bank statement.
 
 115
-00:06:03,916 --> 00:06:06,716
+00:06:06,316 --> 00:06:09,116
 And how many shares are outstanding now?
 
 116
-00:06:06,716 --> 00:06:10,956
+00:06:09,116 --> 00:06:13,356
 If Panda uses a transfer agent,
 we ask the agent to tell us.
 
 117
-00:06:10,956 --> 00:06:14,313
+00:06:13,356 --> 00:06:16,713
 It keeps the shareholder records,
 and it isn't part of Panda,
 
 118
-00:06:14,313 --> 00:06:17,258
+00:06:16,713 --> 00:06:19,658
 so that's some of the
 best evidence we can get.
 
 119
-00:06:17,958 --> 00:06:21,284
+00:06:20,358 --> 00:06:23,684
 Read the contract, and test every line.
 
 120
-00:06:21,284 --> 00:06:24,484
+00:06:23,684 --> 00:06:26,884
 Compare the interest with the
 loans that you know about.
 
 121
-00:06:24,484 --> 00:06:27,364
+00:06:26,884 --> 00:06:29,764
 If there's too much, look
 for one that you don't.
 
 122
-00:06:27,524 --> 00:06:30,484
+00:06:29,924 --> 00:06:32,884
 Write to every bank that the company used.
 
 123
-00:06:30,484 --> 00:06:33,364
+00:06:32,884 --> 00:06:35,764
 Work out the covenant
 from the audited numbers.
 
 124
-00:06:33,364 --> 00:06:35,841
+00:06:35,764 --> 00:06:38,241
 And if it's broken, the debt is current,
 
 125
-00:06:35,841 --> 00:06:38,741
+00:06:38,241 --> 00:06:41,141
 unless the bank waives
 it for more than a year,
 
 126
-00:06:38,741 --> 00:06:41,618
+00:06:41,141 --> 00:06:44,018
 or a grace period will probably cover it.
 
 127
-00:06:42,318 --> 00:06:43,848
+00:06:44,718 --> 00:06:46,248
 Here's one from the book.
 
 128
-00:06:43,848 --> 00:06:49,248
+00:06:46,248 --> 00:06:51,648
 Bear Co. used four banks this year,
 and two of them made it loans.
 
 129
-00:06:49,248 --> 00:06:53,168
+00:06:51,648 --> 00:06:55,568
 The auditor wants to know if
 there's a loan that Bear left out.
 
 130
-00:06:53,168 --> 00:06:56,928
+00:06:55,568 --> 00:06:59,328
 For each choice, ask
 where the auditor starts.
 
 131
-00:06:56,928 --> 00:06:59,311
+00:06:59,328 --> 00:07:01,711
 Is it with something that Bear recorded,
 
 132
-00:06:59,311 --> 00:07:01,568
+00:07:01,711 --> 00:07:03,968
 or somewhere outside of the books?
 
 133
-00:07:01,568 --> 00:07:03,991
+00:07:03,968 --> 00:07:06,391
 Stop the video here, and work it out.
 
 134
-00:07:12,691 --> 00:07:14,771
+00:07:15,091 --> 00:07:17,171
 If a loan isn't on the books,
 
 135
-00:07:14,771 --> 00:07:17,891
+00:07:17,171 --> 00:07:20,291
 then nothing that starts
 from the books will find it.
 
 136
-00:07:17,891 --> 00:07:20,451
+00:07:20,291 --> 00:07:22,851
 You have to ask somebody outside.
 
 137
-00:07:20,451 --> 00:07:23,654
+00:07:22,851 --> 00:07:26,054
 So the auditor confirms
 loans with all four banks,
 
 138
-00:07:23,654 --> 00:07:27,571
+00:07:26,054 --> 00:07:29,971
 and that includes the two that
 Bear says it doesn't owe.
 
 139
-00:07:27,811 --> 00:07:31,986
+00:07:30,211 --> 00:07:34,386
 You can agree the list of loans to the
 ledger, and it'll agree perfectly,
 
 140
-00:07:31,986 --> 00:07:34,531
+00:07:34,386 --> 00:07:36,931
 because the loan is missing from both.
 
 141
-00:07:34,771 --> 00:07:38,304
+00:07:37,171 --> 00:07:40,704
 Vouching starts with a loan
 that's already recorded,
 
 142
-00:07:38,304 --> 00:07:40,451
+00:07:40,704 --> 00:07:42,851
 so that only shows it was real.
 
 143
-00:07:40,451 --> 00:07:44,145
+00:07:42,851 --> 00:07:46,545
 And working out the discount on
 Bear's bonds is worth doing,
 
 144
-00:07:44,145 --> 00:07:47,453
+00:07:46,545 --> 00:07:49,853
 but it's a test of the
 bonds that we know about.
 
 145
-00:07:48,153 --> 00:07:52,473
+00:07:50,553 --> 00:07:54,873
 So read the contract, and
 then do the math yourself.
 
 146
-00:07:52,473 --> 00:07:57,173
+00:07:54,873 --> 00:07:59,573
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 147
-00:07:57,173 --> 00:08:02,153
+00:07:59,573 --> 00:08:04,553
 and a simulation where you review a
 memo on a company's debt and equity.
 
 148
-00:08:02,153 --> 00:08:06,324
+00:08:04,553 --> 00:08:08,724
 In the next video, we'll audit a
 number that nobody can look up,
 
 149
-00:08:06,324 --> 00:08:08,393
+00:08:08,724 --> 00:08:10,793
 because it hasn't happened yet.
 
 150
-00:08:08,393 --> 00:08:09,429
+00:08:10,793 --> 00:08:11,829
 See you there.

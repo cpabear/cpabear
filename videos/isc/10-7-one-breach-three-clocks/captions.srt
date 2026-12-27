@@ -1,674 +1,674 @@
 1
-00:00:00,618 --> 00:00:03,238
+00:00:03,018 --> 00:00:05,638
 It's Monday, March 1,
 at 10 in the morning.
 
 2
-00:00:03,238 --> 00:00:05,643
+00:00:05,638 --> 00:00:08,043
 Grizzly Health is a hospital
 system in Illinois,
 
 3
-00:00:05,643 --> 00:00:09,578
+00:00:08,043 --> 00:00:11,978
 and it's just found out that somebody's
 been inside its patient website.
 
 4
-00:00:09,678 --> 00:00:12,938
+00:00:12,078 --> 00:00:15,338
 They could read the
 records of 2,600 patients.
 
 5
-00:00:12,938 --> 00:00:14,735
+00:00:15,338 --> 00:00:17,135
 And on the page where you pay your bill,
 
 6
-00:00:14,735 --> 00:00:17,678
+00:00:17,135 --> 00:00:20,078
 they were copying card numbers
 while people typed them in.
 
 7
-00:00:18,058 --> 00:00:20,658
+00:00:20,458 --> 00:00:23,058
 Everybody in that office
 wants to know one thing.
 
 8
-00:00:20,658 --> 00:00:21,958
+00:00:23,058 --> 00:00:24,358
 Who do we have to tell?
 
 9
-00:00:21,958 --> 00:00:25,298
+00:00:24,358 --> 00:00:27,698
 Do we start calling now, or do we
 wait until we know what happened?
 
 10
-00:00:25,458 --> 00:00:29,510
+00:00:27,858 --> 00:00:31,910
 In this video, we'll find out who has
 to be told, what starts each clock,
 
 11
-00:00:29,510 --> 00:00:31,498
+00:00:31,910 --> 00:00:33,898
 and which one runs out first.
 
 12
-00:00:32,384 --> 00:00:35,744
+00:00:34,784 --> 00:00:38,144
 Before you look at any
 clock, ask whose data it is.
 
 13
-00:00:35,844 --> 00:00:40,484
+00:00:38,244 --> 00:00:42,884
 2,100 of these patients live in
 Illinois, and 380 live in Indiana.
 
 14
-00:00:40,484 --> 00:00:42,524
+00:00:42,884 --> 00:00:44,924
 And there are 120 in Ireland.
 
 15
-00:00:42,644 --> 00:00:45,358
+00:00:45,044 --> 00:00:47,758
 Grizzly's doctors give them
 second opinions by video,
 
 16
-00:00:45,358 --> 00:00:46,864
+00:00:47,758 --> 00:00:49,264
 and they pay in euros.
 
 17
-00:00:46,984 --> 00:00:49,290
+00:00:49,384 --> 00:00:51,690
 All of them are patients
 of a U.S. hospital,
 
 18
-00:00:49,290 --> 00:00:51,444
+00:00:51,690 --> 00:00:53,844
 so HIPAA covers all of the records.
 
 19
-00:00:51,444 --> 00:00:53,318
+00:00:53,844 --> 00:00:55,718
 The ones in Ireland are in Europe, too,
 
 20
-00:00:53,318 --> 00:00:55,384
+00:00:55,718 --> 00:00:57,784
 and Grizzly went there to find them.
 
 21
-00:00:55,384 --> 00:00:58,744
+00:00:57,784 --> 00:01:01,144
 So for those 120, there's also the GDPR.
 
 22
-00:00:58,844 --> 00:01:00,304
+00:01:01,244 --> 00:01:02,704
 Then there are the cards.
 
 23
-00:01:00,304 --> 00:01:05,264
+00:01:02,704 --> 00:01:07,664
 Grizzly signed a contract to take
 cards, so it has to follow PCI DSS.
 
 24
-00:01:05,264 --> 00:01:06,684
+00:01:07,664 --> 00:01:09,084
 That's three sets of rules,
 
 25
-00:01:06,684 --> 00:01:10,024
+00:01:09,084 --> 00:01:12,424
 and each one has its own idea
 of who should hear about it.
 
 26
-00:01:10,840 --> 00:01:12,900
+00:01:13,240 --> 00:01:15,300
 The GDPR's is the short one.
 
 27
-00:01:12,900 --> 00:01:14,600
+00:01:15,300 --> 00:01:17,000
 You have 72 hours.
 
 28
-00:01:14,600 --> 00:01:18,395
+00:01:17,000 --> 00:01:20,795
 That's hours, and not working
 days, so it's Thursday, March 4,
 
 29
-00:01:18,395 --> 00:01:19,980
+00:01:20,795 --> 00:01:22,380
 at 10 in the morning.
 
 30
-00:01:19,980 --> 00:01:21,120
+00:01:22,380 --> 00:01:23,520
 What starts it?
 
 31
-00:01:21,120 --> 00:01:22,840
+00:01:23,520 --> 00:01:25,240
 It isn't when the attack began.
 
 32
-00:01:22,840 --> 00:01:24,540
+00:01:25,240 --> 00:01:26,940
 It's when you become aware of it.
 
 33
-00:01:24,540 --> 00:01:25,780
+00:01:26,940 --> 00:01:28,180
 And who has to be told?
 
 34
-00:01:25,780 --> 00:01:27,480
+00:01:28,180 --> 00:01:29,880
 The supervisory authority.
 
 35
-00:01:27,480 --> 00:01:30,080
+00:01:29,880 --> 00:01:32,480
 In Ireland, that's the Data
 Protection Commission.
 
 36
-00:01:30,260 --> 00:01:33,552
+00:01:32,660 --> 00:01:35,952
 You could skip that only if the
 breach is unlikely to be a risk to
 
 37
-00:01:33,552 --> 00:01:35,880
+00:01:35,952 --> 00:01:38,280
 anybody, and these are health records.
 
 38
-00:01:35,880 --> 00:01:39,217
+00:01:38,280 --> 00:01:41,617
 When the risk to people is high,
 you have to tell them as well,
 
 39
-00:01:39,217 --> 00:01:40,640
+00:01:41,617 --> 00:01:43,040
 without undue delay.
 
 40
-00:01:40,640 --> 00:01:41,964
+00:01:43,040 --> 00:01:44,364
 But what if it's Wednesday night,
 
 41
-00:01:41,964 --> 00:01:43,960
+00:01:44,364 --> 00:01:46,360
 and you still don't know how they got in?
 
 42
-00:01:44,100 --> 00:01:45,774
+00:01:46,500 --> 00:01:48,174
 You tell the authority what you know,
 
 43
-00:01:45,774 --> 00:01:47,980
+00:01:48,174 --> 00:01:50,380
 and you send the rest when you've got it.
 
 44
-00:01:48,080 --> 00:01:49,980
+00:01:50,480 --> 00:01:52,380
 The law lets you do it in pieces.
 
 45
-00:01:49,980 --> 00:01:52,340
+00:01:52,380 --> 00:01:54,740
 It doesn't let you wait
 until you've got them all.
 
 46
-00:01:53,082 --> 00:01:54,062
+00:01:55,482 --> 00:01:56,462
 HIPAA's is longer.
 
 47
-00:01:54,062 --> 00:01:57,102
+00:01:56,462 --> 00:01:59,502
 You have to tell each patient,
 without unreasonable delay,
 
 48
-00:01:57,102 --> 00:02:00,542
+00:01:59,502 --> 00:02:02,942
 and no later than 60 days
 after you discover the breach.
 
 49
-00:02:00,542 --> 00:02:02,422
+00:02:02,942 --> 00:02:04,822
 That's Friday, April 30.
 
 50
-00:02:02,642 --> 00:02:04,642
+00:02:05,042 --> 00:02:07,042
 Is 60 days what you're aiming for?
 
 51
-00:02:04,642 --> 00:02:05,202
+00:02:07,042 --> 00:02:07,602
 No.
 
 52
-00:02:05,202 --> 00:02:06,762
+00:02:07,602 --> 00:02:09,162
 That's the outside limit.
 
 53
-00:02:06,762 --> 00:02:09,219
+00:02:09,162 --> 00:02:11,619
 If you've got everything
 that you need on day 10,
 
 54
-00:02:09,219 --> 00:02:11,142
+00:02:11,619 --> 00:02:13,542
 you send the letters on day 10.
 
 55
-00:02:11,342 --> 00:02:15,542
+00:02:13,742 --> 00:02:17,942
 Then there's the Department of
 Health and Human Services, or HHS.
 
 56
-00:02:15,662 --> 00:02:18,622
+00:02:18,062 --> 00:02:21,022
 This breach has 500 people in it, or more,
 
 57
-00:02:18,622 --> 00:02:21,822
+00:02:21,022 --> 00:02:24,222
 so HHS hears at the same
 time as the patients.
 
 58
-00:02:21,822 --> 00:02:24,882
+00:02:24,222 --> 00:02:27,282
 And then you count again,
 one state at a time.
 
 59
-00:02:24,882 --> 00:02:27,141
+00:02:27,282 --> 00:02:29,541
 If it's more than 500 people in one state,
 
 60
-00:02:27,141 --> 00:02:29,222
+00:02:29,541 --> 00:02:31,622
 you have to tell the news there.
 
 61
-00:02:29,362 --> 00:02:32,102
+00:02:31,762 --> 00:02:34,502
 Illinois has 2,100, so yes.
 
 62
-00:02:32,102 --> 00:02:34,022
+00:02:34,502 --> 00:02:36,422
 Indiana has 380.
 
 63
-00:02:34,022 --> 00:02:38,062
+00:02:36,422 --> 00:02:40,462
 So those patients get their letters,
 but nobody has to call the newspaper.
 
 64
-00:02:38,853 --> 00:02:41,533
+00:02:41,253 --> 00:02:43,933
 What if it had been only 200 patients?
 
 65
-00:02:41,533 --> 00:02:42,733
+00:02:43,933 --> 00:02:45,133
 We've done the big one.
 
 66
-00:02:42,733 --> 00:02:46,573
+00:02:45,133 --> 00:02:48,973
 The patients within 60 days,
 and HHS at the same time.
 
 67
-00:02:46,713 --> 00:02:49,413
+00:02:49,113 --> 00:02:51,813
 For a small one, nothing
 changes for the patients.
 
 68
-00:02:49,413 --> 00:02:51,763
+00:02:51,813 --> 00:02:54,163
 It's still 60 days,
 because it's their record,
 
 69
-00:02:51,763 --> 00:02:54,613
+00:02:54,163 --> 00:02:57,013
 and it doesn't matter how
 many others there were.
 
 70
-00:02:54,993 --> 00:02:58,333
+00:02:57,393 --> 00:03:00,733
 But HHS doesn't want a
 call about each small one.
 
 71
-00:02:58,333 --> 00:03:00,974
+00:03:00,733 --> 00:03:03,374
 You keep a list, and you
 send it within 60 days
 
 72
-00:03:00,974 --> 00:03:03,113
+00:03:03,374 --> 00:03:05,513
 after the end of the calendar year.
 
 73
-00:03:03,313 --> 00:03:06,673
+00:03:05,713 --> 00:03:09,073
 So the number 500 changes
 when you tell the government.
 
 74
-00:03:06,673 --> 00:03:08,993
+00:03:09,073 --> 00:03:11,393
 It doesn't change when
 you tell the patient.
 
 75
-00:03:09,213 --> 00:03:12,273
+00:03:11,613 --> 00:03:14,673
 And all of this is for records
 that somebody could read.
 
 76
-00:03:12,413 --> 00:03:14,812
+00:03:14,813 --> 00:03:17,212
 If they're encrypted,
 and nobody got the key,
 
 77
-00:03:14,812 --> 00:03:17,193
+00:03:17,212 --> 00:03:19,593
 HIPAA doesn't ask you to tell anybody.
 
 78
-00:03:18,004 --> 00:03:18,984
+00:03:20,404 --> 00:03:21,384
 And the cards?
 
 79
-00:03:18,984 --> 00:03:21,453
+00:03:21,384 --> 00:03:23,853
 PCI DSS doesn't set any
 deadline for telling
 
 80
-00:03:21,453 --> 00:03:23,644
+00:03:23,853 --> 00:03:26,044
 the people whose cards they were.
 
 81
-00:03:23,644 --> 00:03:26,644
+00:03:26,044 --> 00:03:29,044
 It isn't a law, and it's
 between Grizzly and its bank.
 
 82
-00:03:26,864 --> 00:03:29,396
+00:03:29,264 --> 00:03:31,796
 What it wants is a plan,
 made before any of this,
 
 83
-00:03:29,396 --> 00:03:31,371
+00:03:31,796 --> 00:03:33,771
 that includes telling the card brands,
 
 84
-00:03:31,371 --> 00:03:34,304
+00:03:33,771 --> 00:03:36,704
 and the bank that handles
 Grizzly's card payments.
 
 85
-00:03:34,404 --> 00:03:37,904
+00:03:36,804 --> 00:03:40,304
 So on Monday, Grizzly opens the
 plan, and it calls the bank.
 
 86
-00:03:37,904 --> 00:03:38,864
+00:03:40,304 --> 00:03:41,264
 How fast?
 
 87
-00:03:38,864 --> 00:03:41,904
+00:03:41,264 --> 00:03:44,304
 As fast as its plan
 says, and its contract.
 
 88
-00:03:42,104 --> 00:03:43,704
+00:03:44,504 --> 00:03:46,104
 And the bank will have a question.
 
 89
-00:03:43,864 --> 00:03:48,024
+00:03:46,264 --> 00:03:50,424
 PCI DSS says that you have to manage
 what runs on your payment page.
 
 90
-00:03:48,024 --> 00:03:50,384
+00:03:50,424 --> 00:03:52,784
 So how did somebody
 else's script get there?
 
 91
-00:03:51,264 --> 00:03:53,424
+00:03:53,664 --> 00:03:55,824
 So here they are, all on the same scale.
 
 92
-00:03:53,424 --> 00:03:55,524
+00:03:55,824 --> 00:03:57,924
 They all start on Monday, at 10.
 
 93
-00:03:55,524 --> 00:03:57,904
+00:03:57,924 --> 00:04:00,304
 The GDPR's clock is this long.
 
 94
-00:03:57,904 --> 00:03:59,224
+00:04:00,304 --> 00:04:01,624
 It's done on Thursday.
 
 95
-00:03:59,224 --> 00:04:00,664
+00:04:01,624 --> 00:04:03,064
 HIPAA's is this long.
 
 96
-00:04:00,664 --> 00:04:03,284
+00:04:03,064 --> 00:04:05,684
 And PCI DSS doesn't give you a number.
 
 97
-00:04:03,284 --> 00:04:06,024
+00:04:05,684 --> 00:04:08,424
 So on Monday, which
 call do you make first?
 
 98
-00:04:06,024 --> 00:04:08,653
+00:04:08,424 --> 00:04:11,053
 If somebody in the room
 says, we've got 60 days,
 
 99
-00:04:08,653 --> 00:04:10,984
+00:04:11,053 --> 00:04:13,384
 they're thinking of the wrong clock.
 
 100
-00:04:11,862 --> 00:04:13,462
+00:04:14,262 --> 00:04:15,862
 Now change one thing.
 
 101
-00:04:13,462 --> 00:04:15,751
+00:04:15,862 --> 00:04:18,151
 Say that a week before, on February 22,
 
 102
-00:04:15,751 --> 00:04:18,040
+00:04:18,151 --> 00:04:20,440
 a clerk in the billing office noticed a
 
 103
-00:04:18,040 --> 00:04:20,422
+00:04:20,440 --> 00:04:22,822
 stranger opening patients' records.
 
 104
-00:04:20,422 --> 00:04:21,602
+00:04:22,822 --> 00:04:24,002
 She told her manager.
 
 105
-00:04:21,822 --> 00:04:23,902
+00:04:24,222 --> 00:04:26,302
 And her manager was on vacation.
 
 106
-00:04:23,902 --> 00:04:27,542
+00:04:26,302 --> 00:04:29,942
 So the privacy office didn't
 hear about it until March 1.
 
 107
-00:04:27,762 --> 00:04:29,322
+00:04:30,162 --> 00:04:31,722
 When does HIPAA's clock start?
 
 108
-00:04:29,322 --> 00:04:31,062
+00:04:31,722 --> 00:04:33,462
 Stop the video, and decide.
 
 109
-00:04:38,827 --> 00:04:41,147
+00:04:41,227 --> 00:04:43,547
 It started on February 22.
 
 110
-00:04:41,147 --> 00:04:45,087
+00:04:43,547 --> 00:04:47,487
 HIPAA says that the hospital knows
 whatever anybody who works there knows.
 
 111
-00:04:45,187 --> 00:04:47,907
+00:04:47,587 --> 00:04:50,307
 The only person who doesn't
 count is the one who did it.
 
 112
-00:04:47,907 --> 00:04:50,987
+00:04:50,307 --> 00:04:53,387
 So the 60 days run out on April 23.
 
 113
-00:04:50,987 --> 00:04:54,067
+00:04:53,387 --> 00:04:56,467
 The privacy office thinks
 that it has until April 30,
 
 114
-00:04:54,067 --> 00:04:55,607
+00:04:56,467 --> 00:04:58,007
 and that's a week too late.
 
 115
-00:04:55,707 --> 00:04:58,122
+00:04:58,107 --> 00:05:00,522
 It also counts from the day
 that you would've known,
 
 116
-00:04:58,122 --> 00:04:59,767
+00:05:00,522 --> 00:05:02,167
 with reasonable diligence.
 
 117
-00:04:59,767 --> 00:05:02,487
+00:05:02,167 --> 00:05:04,887
 So nobody gets extra time for not looking.
 
 118
-00:05:02,487 --> 00:05:06,007
+00:05:04,887 --> 00:05:08,407
 If you're auditing this, don't ask
 when it got to the privacy office.
 
 119
-00:05:06,007 --> 00:05:07,507
+00:05:08,407 --> 00:05:09,907
 Ask who saw it first.
 
 120
-00:05:08,443 --> 00:05:09,783
+00:05:10,843 --> 00:05:12,183
 So here are all three.
 
 121
-00:05:09,783 --> 00:05:12,693
+00:05:12,183 --> 00:05:15,093
 For the GDPR, it's 72 hours
 from when you're aware,
 
 122
-00:05:12,693 --> 00:05:15,223
+00:05:15,093 --> 00:05:17,623
 and it's the authority that you tell.
 
 123
-00:05:15,223 --> 00:05:18,663
+00:05:17,623 --> 00:05:21,063
 People hear without undue delay,
 if the risk to them is high.
 
 124
-00:05:18,803 --> 00:05:20,904
+00:05:21,203 --> 00:05:23,304
 For HIPAA, it's 60 days at the most,
 
 125
-00:05:20,904 --> 00:05:24,143
+00:05:23,304 --> 00:05:26,543
 from when anybody there
 knew or should have known.
 
 126
-00:05:24,503 --> 00:05:27,703
+00:05:26,903 --> 00:05:30,103
 HHS hears at the same
 time, if it's 500 or more.
 
 127
-00:05:27,843 --> 00:05:31,243
+00:05:30,243 --> 00:05:33,643
 And for PCI DSS, it's
 whatever your plan says.
 
 128
-00:05:31,243 --> 00:05:34,283
+00:05:33,643 --> 00:05:36,683
 There are others, like state
 laws, and your insurer.
 
 129
-00:05:34,283 --> 00:05:38,346
+00:05:36,683 --> 00:05:40,746
 But the two that the exam's references
 cover are the GDPR and HIPAA,
 
 130
-00:05:38,346 --> 00:05:39,983
+00:05:40,746 --> 00:05:42,383
 so learn those dates.
 
 131
-00:05:40,881 --> 00:05:42,181
+00:05:43,281 --> 00:05:44,581
 Here's one from the chapter.
 
 132
-00:05:42,181 --> 00:05:44,441
+00:05:44,581 --> 00:05:46,841
 It's a health plan, and
 the date's in March.
 
 133
-00:05:44,441 --> 00:05:47,921
+00:05:46,841 --> 00:05:50,321
 Look at how many people there are, and
 at who the question's asking about.
 
 134
-00:05:48,021 --> 00:05:50,081
+00:05:50,421 --> 00:05:52,481
 Stop the video here, and work it out.
 
 135
-00:05:58,953 --> 00:06:01,733
+00:06:01,353 --> 00:06:04,133
 There are 300 people, so it's a small one.
 
 136
-00:06:01,733 --> 00:06:05,173
+00:06:04,133 --> 00:06:07,573
 And the question's about HHS,
 and not about the patients.
 
 137
-00:06:05,173 --> 00:06:06,463
+00:06:07,573 --> 00:06:08,863
 So it goes on the list,
 
 138
-00:06:06,463 --> 00:06:09,853
+00:06:08,863 --> 00:06:12,253
 and the list goes in within
 60 days after the year ends.
 
 139
-00:06:09,853 --> 00:06:13,213
+00:06:12,253 --> 00:06:15,613
 The one to be careful with is
 60 days after discovering it.
 
 140
-00:06:13,213 --> 00:06:16,053
+00:06:15,613 --> 00:06:18,453
 That's a real deadline, and
 it's for the 300 people.
 
 141
-00:06:16,053 --> 00:06:19,633
+00:06:18,453 --> 00:06:22,033
 It'd be HHS's deadline, too,
 if there were 500 of them.
 
 142
-00:06:19,633 --> 00:06:22,433
+00:06:22,033 --> 00:06:24,833
 The 72 hours is the GDPR's.
 
 143
-00:06:22,433 --> 00:06:25,923
+00:06:24,833 --> 00:06:28,323
 And 30 days comes from rules for
 certain financial companies,
 
 144
-00:06:25,923 --> 00:06:27,393
+00:06:28,323 --> 00:06:29,793
 and not from HIPAA.
 
 145
-00:06:28,296 --> 00:06:32,916
+00:06:30,696 --> 00:06:35,316
 So when somebody says, we've got 60
 days, ask who for, and since when.
 
 146
-00:06:32,916 --> 00:06:35,097
+00:06:35,316 --> 00:06:37,497
 The full chapter is free on cpabear.com,
 
 147
-00:06:35,097 --> 00:06:38,796
+00:06:37,497 --> 00:06:41,196
 along with practice questions
 and a simulation on all of this.
 
 148
-00:06:38,896 --> 00:06:41,796
+00:06:41,296 --> 00:06:44,196
 In the next video, there's an
 attack in the middle of the night,
 
 149
-00:06:41,796 --> 00:06:43,876
+00:06:44,196 --> 00:06:46,276
 and a plan that says what to do about it.
 
 150
-00:06:43,876 --> 00:06:45,856
+00:06:46,276 --> 00:06:48,256
 We'll put the plan's hours
 next to the real ones.
 
 151
-00:06:45,856 --> 00:06:47,016
+00:06:48,256 --> 00:06:49,416
 See you there.

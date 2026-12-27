@@ -1,653 +1,653 @@
 1
-00:00:00,600 --> 00:00:03,514
+00:00:03,000 --> 00:00:05,914
 You check out of a hotel on
 Sunday, and you go home.
 
 2
-00:00:03,514 --> 00:00:07,294
+00:00:05,914 --> 00:00:09,694
 On Tuesday, there's a $9 charge
 on your card, for peanuts.
 
 3
-00:00:07,294 --> 00:00:09,594
+00:00:09,694 --> 00:00:11,994
 All right, you did eat the peanuts.
 
 4
-00:00:09,594 --> 00:00:11,494
+00:00:11,994 --> 00:00:13,894
 But nobody asked you for the card again.
 
 5
-00:00:11,614 --> 00:00:13,814
+00:00:14,014 --> 00:00:16,214
 So they've still got
 your number, somewhere.
 
 6
-00:00:13,814 --> 00:00:14,874
+00:00:16,214 --> 00:00:17,274
 Should that bother you?
 
 7
-00:00:14,874 --> 00:00:16,834
+00:00:17,274 --> 00:00:19,234
 It depends on how they wrote it down.
 
 8
-00:00:16,834 --> 00:00:19,470
+00:00:19,234 --> 00:00:21,870
 There are ways to keep a
 number so that you can use it,
 
 9
-00:00:19,470 --> 00:00:21,094
+00:00:21,870 --> 00:00:23,494
 and so that a thief can't.
 
 10
-00:00:21,194 --> 00:00:24,793
+00:00:23,594 --> 00:00:27,193
 In this video, we'll write one card
 number five ways, and each time,
 
 11
-00:00:24,793 --> 00:00:26,914
+00:00:27,193 --> 00:00:29,314
 we'll ask who could turn it back.
 
 12
-00:00:27,816 --> 00:00:30,676
+00:00:30,216 --> 00:00:33,076
 This is the Sun Bear Hotel,
 and this is your card number.
 
 13
-00:00:30,676 --> 00:00:31,836
+00:00:33,076 --> 00:00:34,236
 Look at who wants it.
 
 14
-00:00:31,836 --> 00:00:33,776
+00:00:34,236 --> 00:00:36,176
 The clerk at the front
 desk wants to know that
 
 15
-00:00:33,776 --> 00:00:35,456
+00:00:36,176 --> 00:00:37,856
 he's looking at the right card.
 
 16
-00:00:35,576 --> 00:00:38,336
+00:00:37,976 --> 00:00:40,736
 The snack tray wants to
 charge you after you've left.
 
 17
-00:00:38,476 --> 00:00:41,902
+00:00:40,876 --> 00:00:44,302
 Every night, the hotel makes a copy
 of everything, and sends it off-site,
 
 18
-00:00:41,902 --> 00:00:43,156
+00:00:44,302 --> 00:00:45,556
 in case of a fire.
 
 19
-00:00:43,156 --> 00:00:45,823
+00:00:45,556 --> 00:00:48,223
 The hotel keeps a list of cards
 that left without paying,
 
 20
-00:00:45,823 --> 00:00:48,016
+00:00:48,223 --> 00:00:50,416
 and it wants to know if yours is on it.
 
 21
-00:00:48,176 --> 00:00:49,633
+00:00:50,576 --> 00:00:52,033
 And there's a new website coming,
 
 22
-00:00:49,633 --> 00:00:52,176
+00:00:52,033 --> 00:00:54,576
 so the programmers want
 something to test it with.
 
 23
-00:00:52,276 --> 00:00:54,896
+00:00:54,676 --> 00:00:57,296
 You could give the real
 number to all five of them.
 
 24
-00:00:54,896 --> 00:00:57,656
+00:00:57,296 --> 00:01:00,056
 But then there are five
 places to steal it from.
 
 25
-00:00:57,656 --> 00:01:01,576
+00:01:00,056 --> 00:01:03,976
 So ask each one, do you need the whole
 number, or will something else do?
 
 26
-00:01:02,418 --> 00:01:03,418
+00:01:04,818 --> 00:01:05,818
 The clerk's easy.
 
 27
-00:01:03,418 --> 00:01:05,818
+00:01:05,818 --> 00:01:08,218
 He looks at your card, and
 he looks at his screen.
 
 28
-00:01:05,958 --> 00:01:08,678
+00:01:08,358 --> 00:01:11,078
 Four digits are enough for
 that, so cover the rest.
 
 29
-00:01:08,678 --> 00:01:10,078
+00:01:11,078 --> 00:01:12,478
 That's called masking.
 
 30
-00:01:10,078 --> 00:01:11,678
+00:01:12,478 --> 00:01:14,078
 But here's the thing to ask.
 
 31
-00:01:11,678 --> 00:01:14,298
+00:01:14,078 --> 00:01:16,698
 Is the number gone, or is it only covered?
 
 32
-00:01:14,298 --> 00:01:16,098
+00:01:16,698 --> 00:01:18,498
 On the screen, it's only covered.
 
 33
-00:01:16,098 --> 00:01:18,123
+00:01:18,498 --> 00:01:20,523
 The hotel's database still has all of it,
 
 34
-00:01:18,123 --> 00:01:20,598
+00:01:20,523 --> 00:01:22,998
 and somebody with more
 rights could see it.
 
 35
-00:01:20,738 --> 00:01:22,638
+00:01:23,138 --> 00:01:25,038
 That's dynamic masking.
 
 36
-00:01:22,638 --> 00:01:24,498
+00:01:25,038 --> 00:01:26,898
 Now look at the receipt from the printer.
 
 37
-00:01:24,498 --> 00:01:26,318
+00:01:26,898 --> 00:01:28,718
 There's nothing behind those X's.
 
 38
-00:01:26,318 --> 00:01:28,378
+00:01:28,718 --> 00:01:30,778
 The other digits were never on the paper.
 
 39
-00:01:28,378 --> 00:01:31,598
+00:01:30,778 --> 00:01:33,998
 That's static masking, and
 nobody can turn it back.
 
 40
-00:01:32,535 --> 00:01:34,155
+00:01:34,935 --> 00:01:36,555
 Next, the programmers.
 
 41
-00:01:34,155 --> 00:01:35,755
+00:01:36,555 --> 00:01:38,155
 They don't care whose card it is.
 
 42
-00:01:35,755 --> 00:01:38,635
+00:01:38,155 --> 00:01:41,035
 They only need something that
 looks like a card number.
 
 43
-00:01:38,635 --> 00:01:40,835
+00:01:41,035 --> 00:01:43,235
 So the hotel mixes up the digits.
 
 44
-00:01:40,835 --> 00:01:43,775
+00:01:43,235 --> 00:01:46,175
 That's scrambling, and you
 generally can't undo it.
 
 45
-00:01:43,775 --> 00:01:46,335
+00:01:46,175 --> 00:01:48,735
 If you're the auditor, this
 is a good place to look.
 
 46
-00:01:46,515 --> 00:01:48,668
+00:01:48,915 --> 00:01:51,068
 Ask for a few rows from the test system,
 
 47
-00:01:48,668 --> 00:01:50,915
+00:01:51,068 --> 00:01:53,315
 and see if they match real guests.
 
 48
-00:01:50,915 --> 00:01:53,375
+00:01:53,315 --> 00:01:55,775
 Then there's the list of
 cards that didn't pay.
 
 49
-00:01:53,375 --> 00:01:55,775
+00:01:55,775 --> 00:01:58,175
 The hotel only has to know
 if your card's on it.
 
 50
-00:01:55,775 --> 00:01:57,455
+00:01:58,175 --> 00:01:59,855
 It doesn't have to read the list.
 
 51
-00:01:57,455 --> 00:02:01,226
+00:01:59,855 --> 00:02:03,626
 So it puts each number through a formula
 that gives back a long string of
 
 52
-00:02:01,226 --> 00:02:02,655
+00:02:03,626 --> 00:02:05,055
 letters and digits.
 
 53
-00:02:02,655 --> 00:02:03,755
+00:02:05,055 --> 00:02:06,155
 That's a hash.
 
 54
-00:02:03,755 --> 00:02:05,945
+00:02:06,155 --> 00:02:08,345
 The same number always
 gives the same hash,
 
 55
-00:02:05,945 --> 00:02:08,835
+00:02:08,345 --> 00:02:11,235
 and you can't go from the
 hash back to the number.
 
 56
-00:02:08,835 --> 00:02:13,055
+00:02:11,235 --> 00:02:15,455
 So when you check in, the hotel hashes
 your card, and looks for a match.
 
 57
-00:02:13,055 --> 00:02:15,220
+00:02:15,455 --> 00:02:17,620
 But there are only so many card numbers,
 
 58
-00:02:15,220 --> 00:02:19,475
+00:02:17,620 --> 00:02:21,875
 so a thief could hash one guess after
 another, and look for a match, too.
 
 59
-00:02:19,475 --> 00:02:22,131
+00:02:21,875 --> 00:02:24,531
 That's why a good system
 mixes something random
 
 60
-00:02:22,131 --> 00:02:24,595
+00:02:24,531 --> 00:02:26,995
 into each number first, called a salt.
 
 61
-00:02:24,595 --> 00:02:26,175
+00:02:26,995 --> 00:02:28,575
 It doesn't stop the guessing.
 
 62
-00:02:26,175 --> 00:02:27,775
+00:02:28,575 --> 00:02:30,175
 It makes it a lot slower.
 
 63
-00:02:28,569 --> 00:02:29,669
+00:02:30,969 --> 00:02:32,069
 Now the peanuts.
 
 64
-00:02:29,669 --> 00:02:33,189
+00:02:32,069 --> 00:02:35,589
 This one's harder, because somebody
 does have to charge the real card.
 
 65
-00:02:33,189 --> 00:02:35,069
+00:02:35,589 --> 00:02:37,469
 But does it have to be the hotel?
 
 66
-00:02:35,069 --> 00:02:36,349
+00:02:37,469 --> 00:02:38,749
 Think about a coat check.
 
 67
-00:02:36,349 --> 00:02:39,289
+00:02:38,749 --> 00:02:41,689
 You hand over your coat, and you
 get a ticket with a number on it.
 
 68
-00:02:39,289 --> 00:02:41,109
+00:02:41,689 --> 00:02:43,509
 The hotel does the same with your card.
 
 69
-00:02:41,109 --> 00:02:42,209
+00:02:43,509 --> 00:02:44,609
 It keeps a token.
 
 70
-00:02:42,209 --> 00:02:45,031
+00:02:44,609 --> 00:02:47,431
 It's a random number, so it
 isn't your card number in code,
 
 71
-00:02:45,031 --> 00:02:46,889
+00:02:47,431 --> 00:02:49,289
 and there's nothing to work out.
 
 72
-00:02:46,889 --> 00:02:49,289
+00:02:49,289 --> 00:02:51,689
 The real one's in a vault
 at the payment company.
 
 73
-00:02:49,389 --> 00:02:53,249
+00:02:51,789 --> 00:02:55,649
 When you eat the peanuts, the
 hotel sends the token, with $9.
 
 74
-00:02:53,249 --> 00:02:56,029
+00:02:55,649 --> 00:02:58,429
 The payment company finds
 your card, and charges it.
 
 75
-00:02:56,029 --> 00:02:57,369
+00:02:58,429 --> 00:02:59,769
 So who can turn it back?
 
 76
-00:02:57,529 --> 00:02:58,629
+00:02:59,929 --> 00:03:01,029
 Only the vault.
 
 77
-00:02:58,629 --> 00:03:01,629
+00:03:01,029 --> 00:03:04,029
 Somebody who steals the ticket
 still doesn't have your coat.
 
 78
-00:03:02,480 --> 00:03:04,500
+00:03:04,880 --> 00:03:06,900
 And the last one is the nightly copy.
 
 79
-00:03:04,600 --> 00:03:08,560
+00:03:07,000 --> 00:03:10,960
 If there's a fire, the hotel needs
 everything back, just as it was.
 
 80
-00:03:08,560 --> 00:03:11,240
+00:03:10,960 --> 00:03:13,640
 So it can't use X's, and
 it can't use a hash.
 
 81
-00:03:11,460 --> 00:03:12,800
+00:03:13,860 --> 00:03:15,200
 It encrypts the copy.
 
 82
-00:03:12,800 --> 00:03:14,880
+00:03:15,200 --> 00:03:17,280
 The number's still in
 there, but it's locked.
 
 83
-00:03:14,880 --> 00:03:16,680
+00:03:17,280 --> 00:03:19,080
 With the key, you get it back.
 
 84
-00:03:16,680 --> 00:03:19,060
+00:03:19,080 --> 00:03:21,460
 And that's true for
 anybody who has the key.
 
 85
-00:03:19,895 --> 00:03:21,055
+00:03:22,295 --> 00:03:23,455
 So let's test it.
 
 86
-00:03:21,055 --> 00:03:23,942
+00:03:23,455 --> 00:03:26,342
 One night, somebody gets
 into the hotel's computers,
 
 87
-00:03:23,942 --> 00:03:25,615
+00:03:26,342 --> 00:03:28,015
 and copies five things.
 
 88
-00:03:25,615 --> 00:03:30,475
+00:03:28,015 --> 00:03:32,875
 The receipts, the test system, the
 list, the tokens, and the nightly copy.
 
 89
-00:03:30,475 --> 00:03:33,755
+00:03:32,875 --> 00:03:36,155
 And whoever set up that copy
 left the key in the same folder.
 
 90
-00:03:33,755 --> 00:03:36,215
+00:03:36,155 --> 00:03:38,615
 Which of the five gives
 the thief a card number?
 
 91
-00:03:36,215 --> 00:03:38,015
+00:03:38,615 --> 00:03:40,415
 Stop the video, and decide.
 
 92
-00:03:45,763 --> 00:03:48,843
+00:03:48,163 --> 00:03:51,243
 The receipts are masked, and
 nobody can turn those back.
 
 93
-00:03:48,843 --> 00:03:50,423
+00:03:51,243 --> 00:03:52,823
 The test numbers are scrambled.
 
 94
-00:03:50,423 --> 00:03:51,283
+00:03:52,823 --> 00:03:53,683
 Nobody.
 
 95
-00:03:51,283 --> 00:03:52,643
+00:03:53,683 --> 00:03:55,043
 The list is hashed.
 
 96
-00:03:52,643 --> 00:03:57,023
+00:03:55,043 --> 00:03:59,423
 Nobody can work backward from that,
 but a thief can guess, and compare.
 
 97
-00:03:57,203 --> 00:03:59,043
+00:03:59,603 --> 00:04:01,443
 It's slow, if there's a salt.
 
 98
-00:03:59,203 --> 00:04:01,790
+00:04:01,603 --> 00:04:04,190
 The tokens can be turned
 back, but only by the vault,
 
 99
-00:04:01,790 --> 00:04:03,863
+00:04:04,190 --> 00:04:06,263
 and the vault isn't at the hotel.
 
 100
-00:04:04,003 --> 00:04:05,863
+00:04:06,403 --> 00:04:08,263
 And the nightly copy's encrypted.
 
 101
-00:04:06,103 --> 00:04:08,783
+00:04:08,503 --> 00:04:11,183
 That sounds like the
 strongest one on the list.
 
 102
-00:04:08,783 --> 00:04:10,843
+00:04:11,183 --> 00:04:13,243
 But the key was right beside it.
 
 103
-00:04:10,843 --> 00:04:13,298
+00:04:13,243 --> 00:04:15,698
 So that's how the thief
 gets every number at once,
 
 104
-00:04:13,298 --> 00:04:15,383
+00:04:15,698 --> 00:04:17,783
 and it wasn't the lock that failed.
 
 105
-00:04:16,342 --> 00:04:18,181
+00:04:18,742 --> 00:04:20,582
 This matters for the rules, too.
 
 106
-00:04:18,181 --> 00:04:20,558
+00:04:20,582 --> 00:04:22,958
 If you take cards, you follow PCI DSS,
 
 107
-00:04:20,558 --> 00:04:23,761
+00:04:22,958 --> 00:04:26,162
 and it covers every system
 that has card data.
 
 108
-00:04:23,761 --> 00:04:27,261
+00:04:26,162 --> 00:04:29,662
 A system that has only tokens, and
 can't trade them in for card numbers,
 
 109
-00:04:27,261 --> 00:04:28,281
+00:04:29,662 --> 00:04:30,682
 doesn't have any.
 
 110
-00:04:28,462 --> 00:04:31,982
+00:04:30,862 --> 00:04:34,382
 Wall it off from the ones that do,
 and it can fall outside the rules.
 
 111
-00:04:31,982 --> 00:04:33,904
+00:04:34,382 --> 00:04:36,304
 But an encrypted number is still a card
 
 112
-00:04:33,904 --> 00:04:36,001
+00:04:36,304 --> 00:04:38,402
 number to anybody who can decrypt it.
 
 113
-00:04:36,001 --> 00:04:37,643
+00:04:38,402 --> 00:04:40,043
 So locking it up is a good idea,
 
 114
-00:04:37,643 --> 00:04:40,281
+00:04:40,043 --> 00:04:42,682
 and it doesn't get the
 hotel out of anything.
 
 115
-00:04:41,133 --> 00:04:42,673
+00:04:43,533 --> 00:04:45,073
 So start with one question.
 
 116
-00:04:42,673 --> 00:04:44,433
+00:04:45,073 --> 00:04:46,833
 Does anybody need the number back?
 
 117
-00:04:44,433 --> 00:04:47,453
+00:04:46,833 --> 00:04:49,853
 If nobody does, mask it, or
 scramble it, or hash it,
 
 118
-00:04:47,453 --> 00:04:50,913
+00:04:49,853 --> 00:04:53,313
 and then there's no key or
 vault for a thief to find.
 
 119
-00:04:50,913 --> 00:04:53,066
+00:04:53,313 --> 00:04:55,466
 If somebody does, then there's a way back,
 
 120
-00:04:53,066 --> 00:04:55,133
+00:04:55,466 --> 00:04:57,533
 and your next question is who holds it.
 
 121
-00:04:55,133 --> 00:04:56,653
+00:04:57,533 --> 00:04:59,053
 For a token, it's the vault.
 
 122
-00:04:56,653 --> 00:04:58,433
+00:04:59,053 --> 00:05:00,833
 For encryption, it's the key.
 
 123
-00:04:58,433 --> 00:05:01,533
+00:05:00,833 --> 00:05:03,933
 That's the thing to check, because
 that's what the thief needs.
 
 124
-00:05:02,426 --> 00:05:03,806
+00:05:04,826 --> 00:05:06,206
 Here's one from the chapter.
 
 125
-00:05:03,806 --> 00:05:07,886
+00:05:06,206 --> 00:05:10,286
 Polar keeps bank account numbers,
 and it uses them to send refunds.
 
 126
-00:05:07,886 --> 00:05:11,386
+00:05:10,286 --> 00:05:13,786
 So read it twice, once for the
 thief and once for the refund.
 
 127
-00:05:11,386 --> 00:05:13,386
+00:05:13,786 --> 00:05:15,786
 Stop the video here, and work it out.
 
 128
-00:05:22,186 --> 00:05:24,846
+00:05:24,586 --> 00:05:27,246
 All four of these would hide
 the numbers from a thief.
 
 129
-00:05:24,846 --> 00:05:27,026
+00:05:27,246 --> 00:05:29,426
 But Polar has to send
 money to that account,
 
 130
-00:05:27,026 --> 00:05:28,826
+00:05:29,426 --> 00:05:31,226
 so it needs the whole number back.
 
 131
-00:05:28,926 --> 00:05:31,786
+00:05:31,326 --> 00:05:34,186
 A hash only goes one way, so that's out.
 
 132
-00:05:31,986 --> 00:05:36,946
+00:05:34,386 --> 00:05:39,346
 MD5 has been broken, too, but don't
 let that send you to SHA-256.
 
 133
-00:05:36,946 --> 00:05:39,846
+00:05:39,346 --> 00:05:42,246
 It's a better hash, and it
 still doesn't come back.
 
 134
-00:05:40,086 --> 00:05:42,886
+00:05:42,486 --> 00:05:45,286
 Masking what's stored throws
 the other digits away.
 
 135
-00:05:42,886 --> 00:05:46,466
+00:05:45,286 --> 00:05:48,866
 So it's encryption, and look at
 the second half of that choice.
 
 136
-00:05:46,466 --> 00:05:48,146
+00:05:48,866 --> 00:05:50,546
 The keys are stored separately.
 
 137
-00:05:48,146 --> 00:05:49,606
+00:05:50,546 --> 00:05:52,006
 The hotel didn't do that.
 
 138
-00:05:50,471 --> 00:05:52,898
+00:05:52,871 --> 00:05:55,298
 So the next time a hotel
 charges you for peanuts,
 
 139
-00:05:52,898 --> 00:05:55,531
+00:05:55,298 --> 00:05:57,931
 that's probably a ticket,
 and not your number.
 
 140
-00:05:55,531 --> 00:05:57,935
+00:05:57,931 --> 00:06:00,335
 The full chapter is free on cpabear.com,
 
 141
-00:05:57,935 --> 00:06:02,031
+00:06:00,335 --> 00:06:04,431
 along with practice questions
 and a simulation on all of this.
 
 142
-00:06:02,031 --> 00:06:04,393
+00:06:04,431 --> 00:06:06,793
 In the next video, somebody's
 leaving for a new job,
 
 143
-00:06:04,393 --> 00:06:07,011
+00:06:06,793 --> 00:06:09,411
 and they'd like to take the
 customer list with them.
 
 144
-00:06:07,011 --> 00:06:09,051
+00:06:09,411 --> 00:06:11,451
 There are five ways out of the office.
 
 145
-00:06:09,051 --> 00:06:11,691
+00:06:11,451 --> 00:06:14,091
 We'll see which ones a
 data loss tool can watch.
 
 146
-00:06:11,691 --> 00:06:12,591
+00:06:14,091 --> 00:06:14,991
 See you there.

@@ -1,662 +1,662 @@
 1
-00:00:00,600 --> 00:00:05,552
+00:00:03,000 --> 00:00:07,952
 You ask a client how it sells a
 bike, and you get back six pages.
 
 2
-00:00:05,552 --> 00:00:07,272
+00:00:07,952 --> 00:00:09,672
 A shop sends an order.
 
 3
-00:00:07,272 --> 00:00:08,632
+00:00:09,672 --> 00:00:11,032
 Somebody types it in.
 
 4
-00:00:08,632 --> 00:00:12,432
+00:00:11,032 --> 00:00:14,832
 The bikes ship, the shop gets a
 bill, and the money comes in.
 
 5
-00:00:12,432 --> 00:00:16,752
+00:00:14,832 --> 00:00:19,152
 It's clear, it's friendly,
 and everything in it is true.
 
 6
-00:00:16,752 --> 00:00:19,392
+00:00:19,152 --> 00:00:21,792
 But there are three holes in this process.
 
 7
-00:00:19,392 --> 00:00:22,992
+00:00:21,792 --> 00:00:25,392
 You could read these pages
 twice, and never see one.
 
 8
-00:00:22,992 --> 00:00:27,269
+00:00:25,392 --> 00:00:29,669
 In this video, we'll take the
 same six pages, and draw them,
 
 9
-00:00:27,269 --> 00:00:28,712
+00:00:29,669 --> 00:00:31,112
 one shape at a time.
 
 10
-00:00:28,712 --> 00:00:32,175
+00:00:31,112 --> 00:00:34,575
 By the time we're done, the
 holes will be hard to miss.
 
 11
-00:00:32,875 --> 00:00:35,191
+00:00:35,275 --> 00:00:37,591
 You only need five shapes.
 
 12
-00:00:35,191 --> 00:00:39,831
+00:00:37,591 --> 00:00:42,231
 A rounded box is where the
 process starts, or where it ends.
 
 13
-00:00:39,831 --> 00:00:45,191
+00:00:42,231 --> 00:00:47,591
 A plain rectangle is a step, something
 that a person or a system does.
 
 14
-00:00:45,191 --> 00:00:46,837
+00:00:47,591 --> 00:00:49,237
 A diamond is a decision,
 
 15
-00:00:46,837 --> 00:00:50,871
+00:00:49,237 --> 00:00:53,271
 so there should always be at
 least two ways out of it.
 
 16
-00:00:50,871 --> 00:00:56,391
+00:00:53,271 --> 00:00:58,791
 A slanted box is a document, or anything
 else that goes in or comes out.
 
 17
-00:00:56,391 --> 00:01:00,511
+00:00:58,791 --> 00:01:02,911
 And a cylinder is a file, a
 place where data is kept.
 
 18
-00:01:00,511 --> 00:01:04,631
+00:01:02,911 --> 00:01:07,031
 In older audit files, you'll see
 a document with a wavy bottom.
 
 19
-00:01:04,631 --> 00:01:06,170
+00:01:07,031 --> 00:01:08,571
 It means the same thing.
 
 20
-00:01:06,870 --> 00:01:11,383
+00:01:09,270 --> 00:01:13,783
 Our client is Black Bear Bikes,
 and it sells to bike shops.
 
 21
-00:01:11,383 --> 00:01:14,343
+00:01:13,783 --> 00:01:16,743
 Let's go down its first
 two pages, and draw.
 
 22
-00:01:14,503 --> 00:01:17,303
+00:01:16,903 --> 00:01:19,703
 It starts when a shop wants some bikes.
 
 23
-00:01:17,303 --> 00:01:19,303
+00:01:19,703 --> 00:01:21,703
 The shop sends an order.
 
 24
-00:01:19,303 --> 00:01:20,743
+00:01:21,703 --> 00:01:23,143
 What shape is that?
 
 25
-00:01:20,743 --> 00:01:23,623
+00:01:23,143 --> 00:01:26,023
 It's a document, so it's slanted.
 
 26
-00:01:23,623 --> 00:01:26,183
+00:01:26,023 --> 00:01:28,583
 Ana, in sales, types it in.
 
 27
-00:01:26,183 --> 00:01:27,463
+00:01:28,583 --> 00:01:29,863
 That's a step.
 
 28
-00:01:27,463 --> 00:01:32,903
+00:01:29,863 --> 00:01:35,303
 Now the order is in the system, and
 that's a file, so it's a cylinder.
 
 29
-00:01:32,903 --> 00:01:36,903
+00:01:35,303 --> 00:01:39,303
 Next, the system asks if the
 shop is within its credit limit.
 
 30
-00:01:36,903 --> 00:01:39,783
+00:01:39,303 --> 00:01:42,183
 That's a question, so it's a diamond.
 
 31
-00:01:39,783 --> 00:01:43,091
+00:01:42,183 --> 00:01:45,491
 And if it is, the
 warehouse ships the bikes.
 
 32
-00:01:43,791 --> 00:01:45,711
+00:01:46,191 --> 00:01:48,111
 Now the next three pages.
 
 33
-00:01:45,711 --> 00:01:50,271
+00:01:48,111 --> 00:01:52,671
 The warehouse prints a shipping
 document, and that goes with the truck.
 
 34
-00:01:50,271 --> 00:01:55,551
+00:01:52,671 --> 00:01:57,951
 Meanwhile, Rosa, in billing, opens
 the order file, and bills the shop.
 
 35
-00:01:55,551 --> 00:01:57,551
+00:01:57,951 --> 00:01:59,951
 So out comes an invoice.
 
 36
-00:01:57,551 --> 00:01:59,031
+00:01:59,951 --> 00:02:01,431
 The shop pays it.
 
 37
-00:01:59,031 --> 00:02:01,951
+00:02:01,431 --> 00:02:04,351
 And all of that gets posted to the ledger.
 
 38
-00:02:01,951 --> 00:02:05,471
+00:02:04,351 --> 00:02:07,871
 That's where we can stop, because
 that's what we're auditing.
 
 39
-00:02:05,471 --> 00:02:10,511
+00:02:07,871 --> 00:02:12,911
 The auditor started from a number,
 sales, and asked how it got there.
 
 40
-00:02:10,511 --> 00:02:14,191
+00:02:12,911 --> 00:02:16,591
 Now here's the whole sale on one screen.
 
 41
-00:02:14,191 --> 00:02:17,591
+00:02:16,591 --> 00:02:19,991
 Before I go on, look at
 it for a few seconds.
 
 42
-00:02:17,591 --> 00:02:19,275
+00:02:19,991 --> 00:02:21,675
 Does anything bother you?
 
 43
-00:02:22,975 --> 00:02:25,516
+00:02:25,375 --> 00:02:27,916
 Hole number one is the diamond.
 
 44
-00:02:25,516 --> 00:02:26,976
+00:02:27,916 --> 00:02:29,376
 The client's pages say,
 
 45
-00:02:26,976 --> 00:02:31,836
+00:02:29,376 --> 00:02:34,236
 "The system checks that the shop is
 within its limit, and then we ship."
 
 46
-00:02:31,836 --> 00:02:33,996
+00:02:34,236 --> 00:02:36,396
 That sounds complete, doesn't it?
 
 47
-00:02:33,996 --> 00:02:38,636
+00:02:36,396 --> 00:02:41,036
 But a diamond needs two ways
 out, and we've only drawn one.
 
 48
-00:02:38,876 --> 00:02:41,036
+00:02:41,276 --> 00:02:43,436
 What happens when the answer is no?
 
 49
-00:02:41,036 --> 00:02:42,716
+00:02:43,436 --> 00:02:45,116
 The pages don't say.
 
 50
-00:02:42,876 --> 00:02:44,556
+00:02:45,276 --> 00:02:46,956
 So you ask Ana.
 
 51
-00:02:44,556 --> 00:02:49,436
+00:02:46,956 --> 00:02:51,836
 And Ana says, "Oh, then I let it
 through, and tell the owner later."
 
 52
-00:02:49,996 --> 00:02:53,356
+00:02:52,396 --> 00:02:55,756
 Now you know something that
 isn't in the six pages.
 
 53
-00:02:53,356 --> 00:02:56,527
+00:02:55,756 --> 00:02:58,927
 Black Bear can sell to a shop
 that's never going to pay,
 
 54
-00:02:56,527 --> 00:02:59,765
+00:02:58,927 --> 00:03:02,165
 and that receivable isn't
 worth what the books say.
 
 55
-00:03:00,465 --> 00:03:03,103
+00:03:02,865 --> 00:03:05,503
 Hole number two is over on the right.
 
 56
-00:03:03,103 --> 00:03:04,863
+00:03:05,503 --> 00:03:07,263
 Look at the shipping document.
 
 57
-00:03:04,863 --> 00:03:08,503
+00:03:07,263 --> 00:03:10,903
 An arrow goes in, and nothing comes out.
 
 58
-00:03:08,503 --> 00:03:10,143
+00:03:10,903 --> 00:03:12,543
 So where does it go?
 
 59
-00:03:10,143 --> 00:03:15,343
+00:03:12,543 --> 00:03:17,743
 You ask, and it turns out that it goes
 into a box by the warehouse door.
 
 60
-00:03:15,343 --> 00:03:16,783
+00:03:17,743 --> 00:03:19,183
 Does that matter?
 
 61
-00:03:16,783 --> 00:03:18,463
+00:03:19,183 --> 00:03:20,863
 Let's try one order.
 
 62
-00:03:18,463 --> 00:03:22,503
+00:03:20,863 --> 00:03:24,903
 A shop orders 12 bikes, at $900 each.
 
 63
-00:03:22,503 --> 00:03:25,717
+00:03:24,903 --> 00:03:28,117
 There are only 10 in the
 warehouse, so 10 go out,
 
 64
-00:03:25,717 --> 00:03:28,023
+00:03:28,117 --> 00:03:30,423
 and the shipping document says so.
 
 65
-00:03:28,023 --> 00:03:30,063
+00:03:30,423 --> 00:03:32,463
 But Rosa never sees it.
 
 66
-00:03:30,063 --> 00:03:33,903
+00:03:32,463 --> 00:03:36,303
 Rosa bills from the order,
 and the order says 12.
 
 67
-00:03:33,903 --> 00:03:39,429
+00:03:36,303 --> 00:03:41,829
 So Black Bear just recorded $1,800 of
 sales for two bikes that are still
 
 68
-00:03:39,429 --> 00:03:41,063
+00:03:41,829 --> 00:03:43,463
 waiting to be built.
 
 69
-00:03:41,063 --> 00:03:44,871
+00:03:43,463 --> 00:03:47,271
 The one piece of paper that
 knew better was in the box.
 
 70
-00:03:45,571 --> 00:03:47,731
+00:03:47,971 --> 00:03:50,131
 You can't see the third
 hole in the shapes.
 
 71
-00:03:47,731 --> 00:03:50,051
+00:03:50,131 --> 00:03:52,451
 You have to write a name next to each one.
 
 72
-00:03:50,051 --> 00:03:52,131
+00:03:52,451 --> 00:03:54,531
 Ana types in the orders.
 
 73
-00:03:52,131 --> 00:03:53,951
+00:03:54,531 --> 00:03:56,351
 Rosa sends the bills.
 
 74
-00:03:53,951 --> 00:03:56,831
+00:03:56,351 --> 00:03:59,231
 Gus runs the warehouse,
 and ships the bikes.
 
 75
-00:03:56,831 --> 00:03:59,645
+00:03:59,231 --> 00:04:02,045
 And one file isn't on our chart yet,
 
 76
-00:03:59,645 --> 00:04:02,851
+00:04:02,045 --> 00:04:05,251
 because the pages only mention it once.
 
 77
-00:04:02,851 --> 00:04:05,411
+00:04:05,251 --> 00:04:07,811
 Who keeps the count of
 what's in the warehouse?
 
 78
-00:04:05,411 --> 00:04:06,611
+00:04:07,811 --> 00:04:09,011
 Gus does.
 
 79
-00:04:06,611 --> 00:04:10,291
+00:04:09,011 --> 00:04:12,691
 So Gus has the bikes, and
 the records of the bikes.
 
 80
-00:04:10,291 --> 00:04:13,570
+00:04:12,691 --> 00:04:15,970
 If one goes missing, Gus
 can lower the count by one,
 
 81
-00:04:13,570 --> 00:04:15,411
+00:04:15,970 --> 00:04:17,811
 and everything agrees.
 
 82
-00:04:15,411 --> 00:04:19,011
+00:04:17,811 --> 00:04:21,411
 We talked about this in the
 video on segregation of duties.
 
 83
-00:04:19,011 --> 00:04:22,400
+00:04:21,411 --> 00:04:24,800
 On a flowchart, you find
 it by reading the names.
 
 84
-00:04:23,100 --> 00:04:24,700
+00:04:25,500 --> 00:04:27,100
 What would fix them?
 
 85
-00:04:24,860 --> 00:04:27,639
+00:04:27,260 --> 00:04:30,039
 When the answer is no, the order stops,
 
 86
-00:04:27,639 --> 00:04:30,380
+00:04:30,039 --> 00:04:32,780
 and somebody other than Ana decides.
 
 87
-00:04:30,380 --> 00:04:32,655
+00:04:32,780 --> 00:04:35,055
 The shipping document goes to Rosa,
 
 88
-00:04:32,655 --> 00:04:35,580
+00:04:35,055 --> 00:04:37,980
 and Rosa bills what
 really left the building.
 
 89
-00:04:35,580 --> 00:04:36,978
+00:04:37,980 --> 00:04:39,378
 And for the third one,
 
 90
-00:04:36,978 --> 00:04:40,300
+00:04:39,378 --> 00:04:42,700
 somebody who isn't in the
 warehouse keeps the count.
 
 91
-00:04:40,300 --> 00:04:44,300
+00:04:42,700 --> 00:04:46,700
 Now, fixing it is the
 client's job, not ours.
 
 92
-00:04:44,300 --> 00:04:47,940
+00:04:46,700 --> 00:04:50,340
 What the chart gives us is a
 list of questions to go and ask.
 
 93
-00:04:47,940 --> 00:04:51,420
+00:04:50,340 --> 00:04:53,820
 And when we do, we don't just
 take people's word for it.
 
 94
-00:04:51,420 --> 00:04:52,905
+00:04:53,820 --> 00:04:55,305
 That's the next video.
 
 95
-00:04:53,605 --> 00:04:54,872
+00:04:56,005 --> 00:04:57,272
 One more way to draw it.
 
 96
-00:04:54,872 --> 00:04:58,559
+00:04:57,272 --> 00:05:00,959
 If a process goes through
 a lot of departments,
 
 97
-00:04:58,559 --> 00:05:00,872
+00:05:00,959 --> 00:05:03,272
 give each one its own lane.
 
 98
-00:05:00,872 --> 00:05:03,432
+00:05:03,272 --> 00:05:05,832
 That's called a process diagram.
 
 99
-00:05:03,432 --> 00:05:05,912
+00:05:05,832 --> 00:05:08,312
 And it's good at showing you something.
 
 100
-00:05:05,912 --> 00:05:10,703
+00:05:08,312 --> 00:05:13,103
 A number can only go wrong when
 somebody creates it, changes it,
 
 101
-00:05:10,703 --> 00:05:12,872
+00:05:13,103 --> 00:05:15,272
 moves it, or adds it up.
 
 102
-00:05:13,032 --> 00:05:17,352
+00:05:15,432 --> 00:05:19,752
 The moves are the easy ones to
 miss, and here you can see them.
 
 103
-00:05:17,512 --> 00:05:19,592
+00:05:19,912 --> 00:05:21,992
 Sales hands it to the warehouse.
 
 104
-00:05:19,592 --> 00:05:21,752
+00:05:21,992 --> 00:05:24,152
 The warehouse hands it to billing.
 
 105
-00:05:21,752 --> 00:05:26,812
+00:05:24,152 --> 00:05:29,212
 Every time the line drops into another
 lane, something could get lost,
 
 106
-00:05:26,812 --> 00:05:29,672
+00:05:29,212 --> 00:05:32,072
 or copied twice, or changed on the way.
 
 107
-00:05:29,672 --> 00:05:33,439
+00:05:32,072 --> 00:05:35,839
 So those are the places where
 you ask, what could go wrong?
 
 108
-00:05:34,139 --> 00:05:35,899
+00:05:36,539 --> 00:05:38,299
 Now you draw one.
 
 109
-00:05:35,899 --> 00:05:40,459
+00:05:38,299 --> 00:05:42,859
 This is page 6, about what
 happens when a bike comes back.
 
 110
-00:05:40,459 --> 00:05:42,539
+00:05:42,859 --> 00:05:44,939
 The warehouse fills out a slip.
 
 111
-00:05:42,539 --> 00:05:44,379
+00:05:44,939 --> 00:05:46,779
 The manager approves it.
 
 112
-00:05:44,379 --> 00:05:48,219
+00:05:46,779 --> 00:05:50,619
 Rosa credits the shop, and that
 goes in the shop's record.
 
 113
-00:05:48,379 --> 00:05:50,379
+00:05:50,779 --> 00:05:52,779
 Which four shapes do you need?
 
 114
-00:05:50,379 --> 00:05:52,219
+00:05:52,779 --> 00:05:54,619
 And what would you ask?
 
 115
-00:05:52,219 --> 00:05:54,831
+00:05:54,619 --> 00:05:57,231
 Stop the video here, and work it out.
 
 116
-00:06:02,431 --> 00:06:06,191
+00:06:04,831 --> 00:06:08,591
 The slip is a document, so it's slanted.
 
 117
-00:06:06,191 --> 00:06:10,031
+00:06:08,591 --> 00:06:12,431
 The approval is a decision,
 so it's a diamond.
 
 118
-00:06:10,031 --> 00:06:13,711
+00:06:12,431 --> 00:06:16,111
 The credit is a step, so it's a rectangle.
 
 119
-00:06:13,711 --> 00:06:17,871
+00:06:16,111 --> 00:06:20,271
 And the shop's record is a
 file, so it's a cylinder.
 
 120
-00:06:17,871 --> 00:06:19,151
+00:06:20,271 --> 00:06:21,551
 And the question?
 
 121
-00:06:19,151 --> 00:06:21,836
+00:06:21,551 --> 00:06:24,236
 What happens if the manager says no?
 
 122
-00:06:22,536 --> 00:06:26,203
+00:06:24,936 --> 00:06:28,603
 So on any flowchart,
 look for three things.
 
 123
-00:06:26,203 --> 00:06:29,003
+00:06:28,603 --> 00:06:31,403
 A decision with only one way out.
 
 124
-00:06:29,003 --> 00:06:31,723
+00:06:31,403 --> 00:06:34,123
 A document that nobody uses.
 
 125
-00:06:31,723 --> 00:06:35,932
+00:06:34,123 --> 00:06:38,332
 And one person who has both
 the goods and the records.
 
 126
-00:06:36,632 --> 00:06:40,119
+00:06:39,032 --> 00:06:42,519
 And here's one from the book,
 about Grizzly's payroll.
 
 127
-00:06:40,119 --> 00:06:42,934
+00:06:42,519 --> 00:06:45,334
 It walks you through the
 process in a sentence,
 
 128
-00:06:42,934 --> 00:06:45,559
+00:06:45,334 --> 00:06:47,959
 and asks you for just one of the shapes.
 
 129
-00:06:45,559 --> 00:06:48,167
+00:06:47,959 --> 00:06:50,567
 Stop the video here, and work it out.
 
 130
-00:06:56,867 --> 00:06:58,600
+00:06:59,267 --> 00:07:01,000
 Let's draw all of it.
 
 131
-00:06:58,600 --> 00:07:02,120
+00:07:01,000 --> 00:07:04,520
 The time sheets go in, so
 they're a parallelogram.
 
 132
-00:07:02,120 --> 00:07:04,680
+00:07:04,520 --> 00:07:07,080
 That's the book's name
 for the slanted box.
 
 133
-00:07:04,680 --> 00:07:06,760
+00:07:07,080 --> 00:07:09,160
 The clerk enters the hours.
 
 134
-00:07:06,760 --> 00:07:09,480
+00:07:09,160 --> 00:07:11,880
 That's a step, and it's a rectangle.
 
 135
-00:07:09,640 --> 00:07:12,040
+00:07:12,040 --> 00:07:14,440
 Then the system looks up a pay rate.
 
 136
-00:07:12,040 --> 00:07:12,840
+00:07:14,440 --> 00:07:15,240
 Where?
 
 137
-00:07:12,840 --> 00:07:14,920
+00:07:15,240 --> 00:07:17,320
 In the employee master file.
 
 138
-00:07:14,920 --> 00:07:18,040
+00:07:17,320 --> 00:07:20,440
 It was there yesterday, and
 it'll be there tomorrow.
 
 139
-00:07:18,040 --> 00:07:21,720
+00:07:20,440 --> 00:07:24,120
 It's a place where data is
 kept, so it's a cylinder.
 
 140
-00:07:21,720 --> 00:07:24,760
+00:07:24,120 --> 00:07:27,160
 And the manager decides
 whether to release the pay.
 
 141
-00:07:24,760 --> 00:07:26,280
+00:07:27,160 --> 00:07:28,680
 That's your diamond.
 
 142
-00:07:26,280 --> 00:07:28,360
+00:07:28,680 --> 00:07:30,760
 All four shapes are in the question.
 
 143
-00:07:28,360 --> 00:07:30,861
+00:07:30,760 --> 00:07:33,261
 You just had to know
 which one they asked for.
 
 144
-00:07:31,561 --> 00:07:36,761
+00:07:33,961 --> 00:07:39,161
 So the six pages were all true, and
 the holes were in what they left out.
 
 145
-00:07:36,761 --> 00:07:39,354
+00:07:39,161 --> 00:07:41,754
 The full chapter is free on cpabear.com,
 
 146
-00:07:39,354 --> 00:07:42,681
+00:07:41,754 --> 00:07:45,081
 along with practice
 questions on all of this.
 
 147
-00:07:42,681 --> 00:07:46,269
+00:07:45,081 --> 00:07:48,669
 In the next video, we'll go and
 see a company, pick one sale,
 
 148
-00:07:46,269 --> 00:07:48,521
+00:07:48,669 --> 00:07:50,921
 and walk it all the way through.
 
 149
-00:07:48,521 --> 00:07:49,605
+00:07:50,921 --> 00:07:52,005
 See you there.

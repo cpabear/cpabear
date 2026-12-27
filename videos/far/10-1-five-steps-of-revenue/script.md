@@ -70,7 +70,7 @@ note @trap Watch the last test on the exam ;; If collection is not probable, the
 
 Step one. Is there a contract? [doc] Not every agreement counts. It has to pass five tests. [t1] Both sides have approved it, and they're committed to it. A signature works, but so does a verbal yes. [t2] You can tell what each side has a right to. [t3] You can tell how and when the customer will pay. [t4] The deal has commercial substance, which means it changes the company's future cash flows. [t5] And it's probable that the company will collect substantially all of the money it's entitled to. [pass] Our customer signed, the terms are clear, and their credit is good. So we have a contract. [trap] Watch that last test on the exam. If collection isn't probable, there's no contract yet. [liab] Any cash that comes in is recorded as a liability, not revenue. It stays there until the deal passes the tests, or until the cash is nonrefundable and the company has nothing left to do.
 
-## Step 2: Identify the performance obligations (step2)
+## Step 2: Identify the obligations (step2)
 
 ```screen
 strip 2

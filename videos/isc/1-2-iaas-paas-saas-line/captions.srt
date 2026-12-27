@@ -1,603 +1,603 @@
 1
-00:00:00,640 --> 00:00:03,580
+00:00:03,040 --> 00:00:05,980
 Somebody breaks into a
 server that Polar Inc. uses.
 
 2
-00:00:03,580 --> 00:00:06,048
+00:00:05,980 --> 00:00:08,448
 They got in through a weakness
 in the operating system,
 
 3
-00:00:06,048 --> 00:00:08,540
+00:00:08,448 --> 00:00:10,940
 and there'd been a patch
 for it for two months.
 
 4
-00:00:08,540 --> 00:00:09,840
+00:00:10,940 --> 00:00:12,240
 Nobody had installed it.
 
 5
-00:00:09,840 --> 00:00:11,917
+00:00:12,240 --> 00:00:14,317
 Polar says that the
 server is in the cloud,
 
 6
-00:00:11,917 --> 00:00:13,860
+00:00:14,317 --> 00:00:16,260
 so that was the provider's job.
 
 7
-00:00:13,860 --> 00:00:16,685
+00:00:16,260 --> 00:00:19,085
 The provider says that it
 only rents out the servers,
 
 8
-00:00:16,685 --> 00:00:18,960
+00:00:19,085 --> 00:00:21,360
 and what runs on them is up to Polar.
 
 9
-00:00:18,960 --> 00:00:20,299
+00:00:21,360 --> 00:00:22,699
 They've got a signed contract,
 
 10
-00:00:20,299 --> 00:00:23,120
+00:00:22,699 --> 00:00:25,520
 and each of them thought that
 the other one was doing it.
 
 11
-00:00:23,120 --> 00:00:24,200
+00:00:25,520 --> 00:00:26,600
 So who's right?
 
 12
-00:00:24,200 --> 00:00:27,373
+00:00:26,600 --> 00:00:29,773
 In this video, we'll draw the line
 between a company and its cloud
 
 13
-00:00:27,373 --> 00:00:30,520
+00:00:29,773 --> 00:00:32,920
 provider, and see how it moves
 with what the company buys.
 
 14
-00:00:31,450 --> 00:00:33,730
+00:00:33,850 --> 00:00:36,130
 These are the six layers
 from the last video.
 
 15
-00:00:33,850 --> 00:00:37,801
+00:00:36,250 --> 00:00:40,201
 When Polar runs a system in its own
 building, that's called on premises,
 
 16
-00:00:37,801 --> 00:00:40,690
+00:00:40,201 --> 00:00:43,090
 and all six of them are
 Polar's to look after.
 
 17
-00:00:40,850 --> 00:00:43,530
+00:00:43,250 --> 00:00:45,930
 Now it rents servers in the cloud instead.
 
 18
-00:00:43,530 --> 00:00:45,710
+00:00:45,930 --> 00:00:48,110
 That's infrastructure as a service.
 
 19
-00:00:45,710 --> 00:00:49,150
+00:00:48,110 --> 00:00:51,550
 The provider has the building, the
 hardware, and the virtualization.
 
 20
-00:00:49,150 --> 00:00:52,640
+00:00:51,550 --> 00:00:55,040
 Polar still has the operating
 system, and everything on top of it.
 
 21
-00:00:52,750 --> 00:00:55,010
+00:00:55,150 --> 00:00:57,410
 Next is platform as a service.
 
 22
-00:00:55,010 --> 00:00:58,245
+00:00:57,410 --> 00:01:00,645
 Here the provider also runs the
 operating system and the middleware,
 
 23
-00:00:58,245 --> 00:00:59,810
+00:01:00,645 --> 00:01:02,210
 with the database in it.
 
 24
-00:00:59,810 --> 00:01:02,930
+00:01:02,210 --> 00:01:05,330
 So Polar brings its own
 application, and its data.
 
 25
-00:01:02,930 --> 00:01:04,930
+00:01:05,330 --> 00:01:07,330
 And then there's software as a service.
 
 26
-00:01:04,930 --> 00:01:07,130
+00:01:07,330 --> 00:01:09,530
 The application is the provider's too.
 
 27
-00:01:07,130 --> 00:01:08,970
+00:01:09,530 --> 00:01:11,370
 You sign in, and you use it.
 
 28
-00:01:08,970 --> 00:01:10,890
+00:01:11,370 --> 00:01:13,290
 So look at the line between them.
 
 29
-00:01:10,890 --> 00:01:13,634
+00:01:13,290 --> 00:01:16,034
 The further to the right you
 go, the higher it climbs,
 
 30
-00:01:13,634 --> 00:01:15,870
+00:01:16,034 --> 00:01:18,270
 and the less there is for Polar to do.
 
 31
-00:01:15,870 --> 00:01:18,090
+00:01:18,270 --> 00:01:20,490
 But it never gets all the way to the top.
 
 32
-00:01:18,974 --> 00:01:19,854
+00:01:21,374 --> 00:01:22,254
 Let's use it.
 
 33
-00:01:19,854 --> 00:01:21,874
+00:01:22,254 --> 00:01:24,274
 Polar has three systems to move.
 
 34
-00:01:21,874 --> 00:01:25,414
+00:01:24,274 --> 00:01:27,814
 For each one, ask how much of
 it Polar really has to control.
 
 35
-00:01:25,514 --> 00:01:27,354
+00:01:27,914 --> 00:01:29,754
 The first is cost accounting.
 
 36
-00:01:27,354 --> 00:01:31,214
+00:01:29,754 --> 00:01:33,614
 It's old, and it only works with an
 old version of one database program.
 
 37
-00:01:31,454 --> 00:01:33,214
+00:01:33,854 --> 00:01:35,614
 The second is a pricing tool.
 
 38
-00:01:33,214 --> 00:01:36,154
+00:01:35,614 --> 00:01:38,554
 Polar's own developers wrote it,
 and they change it every month.
 
 39
-00:01:36,154 --> 00:01:38,334
+00:01:38,554 --> 00:01:40,734
 They'd be happy never
 to see a server again.
 
 40
-00:01:38,614 --> 00:01:40,294
+00:01:41,014 --> 00:01:42,694
 And the third is email.
 
 41
-00:01:40,294 --> 00:01:42,254
+00:01:42,694 --> 00:01:44,654
 Polar needs what everybody needs.
 
 42
-00:01:42,254 --> 00:01:43,914
+00:01:44,654 --> 00:01:46,314
 So which one goes where?
 
 43
-00:01:46,141 --> 00:01:49,021
+00:01:48,541 --> 00:01:51,421
 Cost accounting needs
 infrastructure as a service.
 
 44
-00:01:49,021 --> 00:01:51,376
+00:01:51,421 --> 00:01:53,776
 Polar has to install that
 old database itself,
 
 45
-00:01:51,376 --> 00:01:53,661
+00:01:53,776 --> 00:01:56,061
 so it needs a server that it controls.
 
 46
-00:01:53,661 --> 00:01:55,501
+00:01:56,061 --> 00:01:57,901
 The pricing tool fits a platform.
 
 47
-00:01:55,501 --> 00:01:59,061
+00:01:57,901 --> 00:02:01,461
 The developers bring their code, and
 the provider runs what's under it.
 
 48
-00:01:59,181 --> 00:02:01,561
+00:02:01,581 --> 00:02:03,961
 And email is software as a service.
 
 49
-00:02:01,561 --> 00:02:03,221
+00:02:03,961 --> 00:02:05,621
 Why run any of that yourself?
 
 50
-00:02:03,221 --> 00:02:06,201
+00:02:05,621 --> 00:02:08,601
 You could put all three on
 rented servers, and it'd work.
 
 51
-00:02:06,201 --> 00:02:08,361
+00:02:08,601 --> 00:02:10,761
 You'd just be doing a
 lot more of the work.
 
 52
-00:02:09,276 --> 00:02:10,876
+00:02:11,676 --> 00:02:13,276
 Now we can settle the argument.
 
 53
-00:02:10,876 --> 00:02:14,496
+00:02:13,276 --> 00:02:16,896
 The server that got broken into was
 the one with cost accounting on it.
 
 54
-00:02:14,496 --> 00:02:16,876
+00:02:16,896 --> 00:02:19,276
 So it's infrastructure as a service.
 
 55
-00:02:16,876 --> 00:02:20,198
+00:02:19,276 --> 00:02:22,598
 The patch was for Windows, the
 operating system, and here,
 
 56
-00:02:20,198 --> 00:02:21,736
+00:02:22,598 --> 00:02:24,136
 that's above the line.
 
 57
-00:02:21,736 --> 00:02:23,116
+00:02:24,136 --> 00:02:25,516
 It was Polar's job.
 
 58
-00:02:23,116 --> 00:02:24,556
+00:02:25,516 --> 00:02:26,956
 The provider was right.
 
 59
-00:02:24,556 --> 00:02:27,396
+00:02:26,956 --> 00:02:29,796
 And Polar has to patch
 that old database too.
 
 60
-00:02:27,396 --> 00:02:32,216
+00:02:29,796 --> 00:02:34,616
 Its own program, its data, and
 deciding who gets in are Polar's too.
 
 61
-00:02:32,356 --> 00:02:33,616
+00:02:34,756 --> 00:02:36,016
 What's the provider's?
 
 62
-00:02:33,616 --> 00:02:36,196
+00:02:36,016 --> 00:02:38,596
 The virtualization, and
 everything under it.
 
 63
-00:02:36,296 --> 00:02:38,436
+00:02:38,696 --> 00:02:40,836
 But say that it had been the pricing tool.
 
 64
-00:02:38,436 --> 00:02:39,716
+00:02:40,836 --> 00:02:42,116
 That's on a platform.
 
 65
-00:02:39,856 --> 00:02:43,201
+00:02:42,256 --> 00:02:45,601
 Now the operating system and the
 database are both below the line,
 
 66
-00:02:43,201 --> 00:02:46,196
+00:02:45,601 --> 00:02:48,596
 so that same patch would've
 been the provider's job.
 
 67
-00:02:46,336 --> 00:02:48,956
+00:02:48,736 --> 00:02:51,356
 And if the weakness had
 been in Polar's own code?
 
 68
-00:02:48,956 --> 00:02:50,416
+00:02:51,356 --> 00:02:52,816
 Then it's Polar's again.
 
 69
-00:02:50,416 --> 00:02:52,816
+00:02:52,816 --> 00:02:55,216
 A provider doesn't fix
 code that you wrote.
 
 70
-00:02:52,816 --> 00:02:55,476
+00:02:55,216 --> 00:02:57,876
 So you can't just ask whether
 something's in the cloud.
 
 71
-00:02:55,476 --> 00:02:58,776
+00:02:57,876 --> 00:03:01,176
 You ask what they bought, and
 which layer the problem is on.
 
 72
-00:02:59,634 --> 00:03:03,234
+00:03:02,034 --> 00:03:05,634
 Take the email, where the
 provider does nearly everything.
 
 73
-00:03:03,234 --> 00:03:06,854
+00:03:05,634 --> 00:03:09,254
 It's August, and this is the list of
 people who can read Polar's mail.
 
 74
-00:03:07,154 --> 00:03:10,054
+00:03:09,554 --> 00:03:12,454
 Birch left in May, and
 the account still works.
 
 75
-00:03:10,154 --> 00:03:11,774
+00:03:12,554 --> 00:03:14,174
 Is that the provider's fault?
 
 76
-00:03:11,774 --> 00:03:13,854
+00:03:14,174 --> 00:03:16,254
 It doesn't even know that somebody left.
 
 77
-00:03:14,334 --> 00:03:17,874
+00:03:16,734 --> 00:03:20,274
 So there are three things that stay
 on your side, whatever you buy.
 
 78
-00:03:18,094 --> 00:03:21,274
+00:03:20,494 --> 00:03:23,674
 The first is your data, and
 knowing which of it is sensitive.
 
 79
-00:03:21,514 --> 00:03:23,314
+00:03:23,914 --> 00:03:25,714
 The second is who gets in.
 
 80
-00:03:23,634 --> 00:03:25,554
+00:03:26,034 --> 00:03:27,954
 And the third is the settings.
 
 81
-00:03:25,794 --> 00:03:29,254
+00:03:28,194 --> 00:03:31,654
 If somebody shares a folder of payroll
 files with the whole internet,
 
 82
-00:03:29,254 --> 00:03:31,334
+00:03:31,654 --> 00:03:33,734
 the software did what it was told.
 
 83
-00:03:31,434 --> 00:03:32,894
+00:03:33,834 --> 00:03:35,294
 You can hand over the work.
 
 84
-00:03:32,894 --> 00:03:35,527
+00:03:35,294 --> 00:03:37,927
 You can't hand over being
 responsible for it.
 
 85
-00:03:36,262 --> 00:03:38,030
+00:03:38,662 --> 00:03:40,430
 The provider's side has a list too,
 
 86
-00:03:38,030 --> 00:03:40,442
+00:03:40,430 --> 00:03:42,842
 and it's about the same whatever you buy.
 
 87
-00:03:40,582 --> 00:03:42,762
+00:03:42,982 --> 00:03:45,162
 It patches and protects its own layers.
 
 88
-00:03:42,762 --> 00:03:44,037
+00:03:45,162 --> 00:03:46,437
 It keeps the service running,
 
 89
-00:03:44,037 --> 00:03:47,242
+00:03:46,437 --> 00:03:49,642
 as much of the time as it promised
 in the service level agreement.
 
 90
-00:03:47,362 --> 00:03:50,982
+00:03:49,762 --> 00:03:53,382
 If something happens that affects
 your data, it tells you, and quickly.
 
 91
-00:03:51,082 --> 00:03:55,222
+00:03:53,482 --> 00:03:57,622
 You can't see inside its systems, so
 you might have no other way to know.
 
 92
-00:03:55,222 --> 00:03:58,122
+00:03:57,622 --> 00:04:00,522
 When you leave, it gives your
 data back, or deletes it.
 
 93
-00:03:58,122 --> 00:04:00,088
+00:04:00,522 --> 00:04:02,488
 And it proves that its controls work,
 
 94
-00:04:00,088 --> 00:04:03,362
+00:04:02,488 --> 00:04:05,762
 usually with a SOC report
 from an independent auditor.
 
 95
-00:04:03,362 --> 00:04:05,762
+00:04:05,762 --> 00:04:08,162
 But none of that happens
 because it's nice.
 
 96
-00:04:05,762 --> 00:04:08,162
+00:04:08,162 --> 00:04:10,562
 It happens because it's in the contract.
 
 97
-00:04:08,162 --> 00:04:11,429
+00:04:10,562 --> 00:04:13,829
 So somebody at Polar reads the
 contract before they sign it,
 
 98
-00:04:11,429 --> 00:04:13,382
+00:04:13,829 --> 00:04:15,782
 and keeps checking afterward.
 
 99
-00:04:14,294 --> 00:04:16,734
+00:04:16,694 --> 00:04:19,134
 So here's how to read
 one of these questions.
 
 100
-00:04:16,734 --> 00:04:18,474
+00:04:19,134 --> 00:04:20,874
 First, what did they buy?
 
 101
-00:04:18,474 --> 00:04:21,554
+00:04:20,874 --> 00:04:23,954
 With infrastructure, you still
 patch the operating system.
 
 102
-00:04:21,674 --> 00:04:23,694
+00:04:24,074 --> 00:04:26,094
 With a platform, you bring the code.
 
 103
-00:04:23,694 --> 00:04:25,994
+00:04:26,094 --> 00:04:28,394
 With software, you sign in and use it.
 
 104
-00:04:25,994 --> 00:04:29,794
+00:04:28,394 --> 00:04:32,194
 Whatever you buy, the data, the
 access, and the settings are yours.
 
 105
-00:04:29,794 --> 00:04:33,274
+00:04:32,194 --> 00:04:35,674
 And in any cloud, the building
 and the hardware are theirs.
 
 106
-00:04:33,374 --> 00:04:35,974
+00:04:35,774 --> 00:04:38,374
 Then find the layer that the
 question's asking about,
 
 107
-00:04:35,974 --> 00:04:37,674
+00:04:38,374 --> 00:04:40,074
 and see which side it's on.
 
 108
-00:04:38,514 --> 00:04:39,874
+00:04:40,914 --> 00:04:42,274
 Here's one from the chapter.
 
 109
-00:04:39,874 --> 00:04:42,410
+00:04:42,274 --> 00:04:44,810
 Bear Co. uses accounting
 software as a service,
 
 110
-00:04:42,410 --> 00:04:45,214
+00:04:44,810 --> 00:04:47,614
 and its controller is
 listing who does what.
 
 111
-00:04:45,214 --> 00:04:46,474
+00:04:47,614 --> 00:04:48,874
 Three of these are Bear's.
 
 112
-00:04:46,474 --> 00:04:48,054
+00:04:48,874 --> 00:04:50,454
 You're looking for the provider's.
 
 113
-00:04:48,054 --> 00:04:50,074
+00:04:50,454 --> 00:04:52,474
 Stop the video here, and work it out.
 
 114
-00:04:58,913 --> 00:05:02,333
+00:05:01,313 --> 00:05:04,733
 It's software as a service, so
 the line is nearly at the top.
 
 115
-00:05:02,433 --> 00:05:03,953
+00:05:04,833 --> 00:05:06,353
 What's left on Bear's side?
 
 116
-00:05:03,953 --> 00:05:06,673
+00:05:06,353 --> 00:05:09,073
 Who gets administrator
 rights is about access.
 
 117
-00:05:06,673 --> 00:05:07,713
+00:05:09,073 --> 00:05:10,113
 That's Bear's.
 
 118
-00:05:07,713 --> 00:05:09,233
+00:05:10,113 --> 00:05:11,633
 It would be under any model.
 
 119
-00:05:09,513 --> 00:05:12,273
+00:05:11,913 --> 00:05:14,673
 How sensitive the data
 is, only Bear knows.
 
 120
-00:05:12,273 --> 00:05:13,593
+00:05:14,673 --> 00:05:15,993
 So that's Bear's too.
 
 121
-00:05:14,073 --> 00:05:15,813
+00:05:16,473 --> 00:05:18,213
 The next one has a long name.
 
 122
-00:05:15,813 --> 00:05:19,239
+00:05:18,213 --> 00:05:21,639
 Complementary user entity controls
 are the ones that the provider's
 
 123
-00:05:19,239 --> 00:05:21,453
+00:05:21,639 --> 00:05:23,853
 report expects the customer to have.
 
 124
-00:05:21,573 --> 00:05:23,193
+00:05:23,973 --> 00:05:25,593
 The user entity is Bear.
 
 125
-00:05:23,533 --> 00:05:25,813
+00:05:25,933 --> 00:05:28,213
 And that leaves telling
 Bear about an incident.
 
 126
-00:05:25,913 --> 00:05:30,173
+00:05:28,313 --> 00:05:32,573
 It happens inside the provider's
 systems, so the provider sees it first.
 
 127
-00:05:30,513 --> 00:05:34,293
+00:05:32,913 --> 00:05:36,693
 Bear should make sure that the
 contract says how fast it has to hear.
 
 128
-00:05:35,082 --> 00:05:38,642
+00:05:37,482 --> 00:05:41,042
 So the next time somebody says that
 it's in the cloud, ask which layers.
 
 129
-00:05:38,642 --> 00:05:40,962
+00:05:41,042 --> 00:05:43,362
 The line's in a different place each time.
 
 130
-00:05:40,962 --> 00:05:43,032
+00:05:43,362 --> 00:05:45,432
 The full chapter is free on cpabear.com,
 
 131
-00:05:43,032 --> 00:05:46,582
+00:05:45,432 --> 00:05:48,982
 along with practice questions
 and a simulation on all of this.
 
 132
-00:05:46,582 --> 00:05:49,846
+00:05:48,982 --> 00:05:52,246
 In the next video, we'll see whose
 cloud it is, who else is in it,
 
 133
-00:05:49,846 --> 00:05:52,622
+00:05:52,246 --> 00:05:55,022
 and what a board should
 ask before anything moves.
 
 134
-00:05:52,622 --> 00:05:53,462
+00:05:55,022 --> 00:05:55,862
 See you there.

@@ -1,671 +1,671 @@
 1
-00:00:00,612 --> 00:00:03,218
+00:00:03,012 --> 00:00:05,618
 It's the Saturday after
 Thanksgiving in 2013,
 
 2
-00:00:03,218 --> 00:00:05,812
+00:00:05,618 --> 00:00:08,212
 in the middle of the holiday shopping.
 
 3
-00:00:05,812 --> 00:00:07,872
+00:00:08,212 --> 00:00:10,272
 At Target, an alarm goes off.
 
 4
-00:00:07,872 --> 00:00:10,065
+00:00:10,272 --> 00:00:12,465
 The security software
 has found something on a
 
 5
-00:00:10,065 --> 00:00:11,912
+00:00:12,465 --> 00:00:14,312
 server that shouldn't be there.
 
 6
-00:00:11,912 --> 00:00:13,997
+00:00:14,312 --> 00:00:16,397
 That's according to
 Bloomberg Businessweek,
 
 7
-00:00:13,997 --> 00:00:16,672
+00:00:16,397 --> 00:00:19,072
 and it says that the
 security team didn't react.
 
 8
-00:00:16,772 --> 00:00:20,358
+00:00:19,172 --> 00:00:22,758
 Two days later, customers' card
 numbers reportedly start to leave,
 
 9
-00:00:20,358 --> 00:00:22,632
+00:00:22,758 --> 00:00:25,032
 and it goes on for about two weeks.
 
 10
-00:00:22,632 --> 00:00:26,212
+00:00:25,032 --> 00:00:28,612
 And on December 12, the Justice
 Department gets in touch.
 
 11
-00:00:26,212 --> 00:00:29,652
+00:00:28,612 --> 00:00:32,052
 Target's own people told Congress
 that they didn't know until then.
 
 12
-00:00:29,772 --> 00:00:33,039
+00:00:32,172 --> 00:00:35,439
 In this video, we'll follow that
 attack through its six stages,
 
 13
-00:00:33,039 --> 00:00:35,992
+00:00:35,439 --> 00:00:38,392
 and at each one, we'll ask
 what could've ended it.
 
 14
-00:00:36,774 --> 00:00:38,994
+00:00:39,174 --> 00:00:41,394
 First, how do we know any of this?
 
 15
-00:00:39,154 --> 00:00:41,723
+00:00:41,554 --> 00:00:44,123
 In March 2014, the
 majority staff of a Senate
 
 16
-00:00:41,723 --> 00:00:43,854
+00:00:44,123 --> 00:00:46,254
 committee wrote a report on it.
 
 17
-00:00:43,994 --> 00:00:48,413
+00:00:46,394 --> 00:00:50,813
 About 40 million card accounts were
 exposed, and names, addresses,
 
 18
-00:00:48,413 --> 00:00:51,914
+00:00:50,813 --> 00:00:54,314
 and phone numbers for up
 to 70 million customers.
 
 19
-00:00:51,914 --> 00:00:53,625
+00:00:54,314 --> 00:00:56,025
 The staff worked from news stories,
 
 20
-00:00:53,625 --> 00:00:55,894
+00:00:56,025 --> 00:00:58,294
 and from what security experts had found.
 
 21
-00:00:55,894 --> 00:00:59,274
+00:00:58,294 --> 00:01:01,674
 They say themselves that the whole
 story might not be known yet.
 
 22
-00:00:59,274 --> 00:01:03,654
+00:01:01,674 --> 00:01:06,054
 So you're going to hear "appears" and
 "reportedly" a lot, and you should.
 
 23
-00:01:03,654 --> 00:01:06,734
+00:01:06,054 --> 00:01:09,134
 What they wanted to know is where
 somebody could've stopped it.
 
 24
-00:01:06,734 --> 00:01:08,194
+00:01:09,134 --> 00:01:10,594
 That's our question, too.
 
 25
-00:01:09,047 --> 00:01:13,367
+00:01:11,447 --> 00:01:15,767
 The first stage is reconnaissance,
 which is just gathering information.
 
 26
-00:01:13,367 --> 00:01:16,527
+00:01:15,767 --> 00:01:18,927
 A security reporter named
 Brian Krebs looked into this.
 
 27
-00:01:16,627 --> 00:01:20,008
+00:01:19,027 --> 00:01:22,408
 According to Krebs, the attacker
 may have found out about Target's
 
 28
-00:01:20,008 --> 00:01:22,547
+00:01:22,408 --> 00:01:24,947
 contractors with a simple internet search.
 
 29
-00:01:22,547 --> 00:01:25,446
+00:01:24,947 --> 00:01:27,846
 When Krebs wrote about it,
 there were pages for suppliers,
 
 30
-00:01:25,446 --> 00:01:29,187
+00:01:27,846 --> 00:01:31,587
 and pages about managing the buildings,
 and anybody could open them.
 
 31
-00:01:29,307 --> 00:01:31,447
+00:01:31,707 --> 00:01:33,847
 It's hard to catch somebody
 who's only reading.
 
 32
-00:01:31,447 --> 00:01:34,107
+00:01:33,847 --> 00:01:36,507
 So the best you can do
 is put less out there.
 
 33
-00:01:34,267 --> 00:01:35,850
+00:01:36,667 --> 00:01:38,250
 Stage two is gaining access,
 
 34
-00:01:35,850 --> 00:01:39,047
+00:01:38,250 --> 00:01:41,447
 and they reportedly didn't
 start with Target at all.
 
 35
-00:01:39,047 --> 00:01:42,567
+00:01:41,447 --> 00:01:44,967
 They started with a small heating
 and cooling company in Pennsylvania.
 
 36
-00:01:42,567 --> 00:01:46,327
+00:01:44,967 --> 00:01:48,727
 Reports say that somebody there
 got an email with malware in it.
 
 37
-00:01:46,327 --> 00:01:48,731
+00:01:48,727 --> 00:01:51,131
 That company had a sign-in
 to Target's network,
 
 38
-00:01:48,731 --> 00:01:52,787
+00:01:51,131 --> 00:01:55,187
 for things like sending its bills, and
 the attackers reportedly stole it.
 
 39
-00:01:52,787 --> 00:01:55,327
+00:01:55,187 --> 00:01:57,727
 Now, what would've made
 that sign-in useless?
 
 40
-00:01:56,569 --> 00:02:00,529
+00:01:58,969 --> 00:02:02,929
 Target could've asked for a second
 factor, like a code sent to a phone.
 
 41
-00:02:00,529 --> 00:02:03,453
+00:02:02,929 --> 00:02:05,853
 According to somebody who used
 to manage vendors at Target,
 
 42
-00:02:03,453 --> 00:02:06,289
+00:02:05,853 --> 00:02:08,689
 it rarely asked its low-level
 contractors for one.
 
 43
-00:02:07,142 --> 00:02:09,942
+00:02:09,542 --> 00:02:12,342
 So now they can probably
 sign in where the bills go.
 
 44
-00:02:09,942 --> 00:02:11,882
+00:02:12,342 --> 00:02:14,282
 That's a long way from the cards.
 
 45
-00:02:12,102 --> 00:02:14,642
+00:02:14,502 --> 00:02:17,042
 Stage three is escalation of privileges.
 
 46
-00:02:14,642 --> 00:02:16,129
+00:02:17,042 --> 00:02:18,529
 You start with an ordinary account,
 
 47
-00:02:16,129 --> 00:02:18,262
+00:02:18,529 --> 00:02:20,662
 and you end up with one that can do more.
 
 48
-00:02:18,262 --> 00:02:21,782
+00:02:20,662 --> 00:02:24,182
 And the report says that it's
 unclear exactly how they did it.
 
 49
-00:02:21,782 --> 00:02:23,456
+00:02:24,182 --> 00:02:25,856
 They may have used a default account,
 
 50
-00:02:23,456 --> 00:02:26,362
+00:02:25,856 --> 00:02:28,762
 one that comes with a piece
 of software when you buy it.
 
 51
-00:02:26,362 --> 00:02:28,682
+00:02:28,762 --> 00:02:31,082
 If that's right, then
 there was a simple answer.
 
 52
-00:02:28,782 --> 00:02:32,322
+00:02:31,182 --> 00:02:34,722
 Change the default accounts, or get
 rid of the ones that you don't need.
 
 53
-00:02:32,422 --> 00:02:34,264
+00:02:34,822 --> 00:02:36,664
 You might remember that one from the card
 
 54
-00:02:34,264 --> 00:02:36,242
+00:02:36,664 --> 00:02:38,642
 industry's own list of requirements.
 
 55
-00:02:37,173 --> 00:02:39,433
+00:02:39,573 --> 00:02:41,833
 Stage four is maintaining access.
 
 56
-00:02:39,433 --> 00:02:41,473
+00:02:41,833 --> 00:02:43,873
 It means that they can come back tomorrow.
 
 57
-00:02:41,593 --> 00:02:44,267
+00:02:43,993 --> 00:02:46,667
 Usually, somebody leaves
 a hidden program behind,
 
 58
-00:02:44,267 --> 00:02:46,953
+00:02:46,667 --> 00:02:49,353
 or makes a new account with a boring name.
 
 59
-00:02:46,953 --> 00:02:50,250
+00:02:49,353 --> 00:02:52,650
 So when you find the stolen password
 and change it, you feel better,
 
 60
-00:02:50,250 --> 00:02:51,653
+00:02:52,650 --> 00:02:54,053
 and they're still in.
 
 61
-00:02:51,813 --> 00:02:54,213
+00:02:54,213 --> 00:02:56,613
 We don't know exactly how
 it was done at Target.
 
 62
-00:02:54,213 --> 00:02:56,993
+00:02:56,613 --> 00:02:59,394
 But the report says that they
 had access for over a month,
 
 63
-00:02:56,993 --> 00:02:58,502
+00:02:59,394 --> 00:03:00,902
 and that there was a line open,
 
 64
-00:02:58,502 --> 00:03:02,153
+00:03:00,902 --> 00:03:04,553
 from the internet to the part of the
 network that held the card data.
 
 65
-00:03:02,293 --> 00:03:05,057
+00:03:04,693 --> 00:03:07,457
 So this is where a strong
 firewall could've helped,
 
 66
-00:03:05,057 --> 00:03:08,593
+00:03:07,457 --> 00:03:10,993
 one that doesn't let an inside
 server talk to just anybody.
 
 67
-00:03:09,537 --> 00:03:12,097
+00:03:11,937 --> 00:03:14,497
 Stage five is network exploitation.
 
 68
-00:03:12,097 --> 00:03:15,397
+00:03:14,497 --> 00:03:17,797
 They move through the network to what
 they came for, and they take it.
 
 69
-00:03:15,537 --> 00:03:18,051
+00:03:17,937 --> 00:03:20,451
 Think about where they came
 in, with the bills, and
 
 70
-00:03:18,051 --> 00:03:20,017
+00:03:20,451 --> 00:03:22,417
 where they ended up, with the cards.
 
 71
-00:03:20,137 --> 00:03:23,997
+00:03:22,537 --> 00:03:26,397
 The report says they appear to
 have moved from one to the other.
 
 72
-00:03:23,997 --> 00:03:26,657
+00:03:26,397 --> 00:03:29,057
 It says this suggests that
 Target didn't properly
 
 73
-00:03:26,657 --> 00:03:29,077
+00:03:29,057 --> 00:03:31,477
 keep its most sensitive systems apart.
 
 74
-00:03:29,177 --> 00:03:31,537
+00:03:31,577 --> 00:03:33,937
 So a wall right here might've ended it.
 
 75
-00:03:31,637 --> 00:03:33,137
+00:03:34,037 --> 00:03:35,537
 Now put it on a calendar.
 
 76
-00:03:33,137 --> 00:03:36,937
+00:03:35,537 --> 00:03:39,337
 The New York Times says that they
 got into the network on November 12.
 
 77
-00:03:37,077 --> 00:03:40,697
+00:03:39,477 --> 00:03:43,097
 Three days later, they were
 reportedly on a few of the registers.
 
 78
-00:03:40,697 --> 00:03:44,337
+00:03:43,097 --> 00:03:46,737
 Around the 28th, the antivirus
 software noticed something.
 
 79
-00:03:44,437 --> 00:03:47,165
+00:03:46,837 --> 00:03:49,565
 On the 30th, there was
 another alert, and by then,
 
 80
-00:03:47,165 --> 00:03:49,457
+00:03:49,565 --> 00:03:51,857
 they were on most of the registers.
 
 81
-00:03:49,457 --> 00:03:53,857
+00:03:51,857 --> 00:03:56,257
 And there was more on December 2, the
 day that the data started to leave.
 
 82
-00:03:54,660 --> 00:03:57,400
+00:03:57,060 --> 00:03:59,800
 And here's the day that the
 Justice Department got in touch.
 
 83
-00:03:57,400 --> 00:04:00,140
+00:03:59,800 --> 00:04:02,540
 So how many times did
 somebody have a chance?
 
 84
-00:04:00,140 --> 00:04:03,170
+00:04:02,540 --> 00:04:05,570
 According to Bloomberg, the software
 could've deleted it by itself,
 
 85
-00:04:03,170 --> 00:04:05,040
+00:04:05,570 --> 00:04:07,440
 but the team hadn't allowed that.
 
 86
-00:04:05,180 --> 00:04:08,657
+00:04:07,580 --> 00:04:11,057
 The report says it's possible that
 the team took it for a false alarm,
 
 87
-00:04:08,657 --> 00:04:10,900
+00:04:11,057 --> 00:04:13,300
 if the system went off all the time.
 
 88
-00:04:10,900 --> 00:04:12,020
+00:04:13,300 --> 00:04:14,420
 That happens.
 
 89
-00:04:12,020 --> 00:04:14,720
+00:04:14,420 --> 00:04:17,120
 But then the control you're
 missing isn't another alarm.
 
 90
-00:04:14,720 --> 00:04:16,560
+00:04:17,120 --> 00:04:18,960
 It's a person who has to answer it.
 
 91
-00:04:17,393 --> 00:04:19,513
+00:04:19,793 --> 00:04:21,913
 The last stage is covering tracks.
 
 92
-00:04:19,513 --> 00:04:22,609
+00:04:21,913 --> 00:04:25,009
 The report doesn't say that
 anybody erased a log at Target,
 
 93
-00:04:22,609 --> 00:04:24,093
+00:04:25,009 --> 00:04:26,493
 so let's not pretend.
 
 94
-00:04:24,313 --> 00:04:27,993
+00:04:26,713 --> 00:04:30,393
 Here's a different company, Bear
 Co., to show what it looks like.
 
 95
-00:04:27,993 --> 00:04:30,833
+00:04:30,393 --> 00:04:33,233
 Bear's server keeps a log
 of what happens on it.
 
 96
-00:04:30,933 --> 00:04:33,733
+00:04:33,333 --> 00:04:36,133
 But somebody who controls
 that server can wipe it.
 
 97
-00:04:33,733 --> 00:04:37,459
+00:04:36,133 --> 00:04:39,859
 So each line should also go somewhere
 else, the moment that it's written,
 
 98
-00:04:37,459 --> 00:04:39,773
+00:04:39,859 --> 00:04:42,173
 to a log server that other people run.
 
 99
-00:04:39,973 --> 00:04:41,073
+00:04:42,373 --> 00:04:43,473
 And look at that one.
 
 100
-00:04:42,309 --> 00:04:44,309
+00:04:44,709 --> 00:04:46,709
 It's got one more line than the other.
 
 101
-00:04:44,309 --> 00:04:46,369
+00:04:46,709 --> 00:04:48,769
 It wrote down that the log was cleared.
 
 102
-00:04:46,369 --> 00:04:48,009
+00:04:48,769 --> 00:04:50,409
 So set an alert for that,
 
 103
-00:04:48,009 --> 00:04:51,189
+00:04:50,409 --> 00:04:53,589
 and for any server that suddenly
 stops sending anything.
 
 104
-00:04:51,964 --> 00:04:53,824
+00:04:54,364 --> 00:04:56,224
 Now here's what should bother an auditor.
 
 105
-00:04:53,944 --> 00:04:58,369
+00:04:56,344 --> 00:05:00,769
 In September 2013, Target was
 certified as compliant with the card
 
 106
-00:04:58,369 --> 00:05:00,684
+00:05:00,769 --> 00:05:03,084
 industry's standard, PCI DSS.
 
 107
-00:05:00,844 --> 00:05:03,464
+00:05:03,244 --> 00:05:05,864
 Its chief financial officer
 told the Senate that.
 
 108
-00:05:03,644 --> 00:05:07,016
+00:05:06,044 --> 00:05:09,416
 The same testimony listed what
 they had in place: firewalls,
 
 109
-00:05:07,016 --> 00:05:10,144
+00:05:09,416 --> 00:05:12,544
 malware detection, intrusion
 detection, and more.
 
 110
-00:05:10,144 --> 00:05:11,344
+00:05:12,544 --> 00:05:13,744
 It wasn't enough.
 
 111
-00:05:11,344 --> 00:05:15,164
+00:05:13,744 --> 00:05:17,564
 So if you only ask whether there's
 an alarm, the answer is yes.
 
 112
-00:05:15,304 --> 00:05:17,524
+00:05:17,704 --> 00:05:19,924
 Ask for last month's alerts instead.
 
 113
-00:05:17,524 --> 00:05:20,589
+00:05:19,924 --> 00:05:22,989
 Pick a few of them, and find out
 who looked at each one, when,
 
 114
-00:05:20,589 --> 00:05:21,904
+00:05:22,989 --> 00:05:24,304
 and what they did.
 
 115
-00:05:22,775 --> 00:05:23,895
+00:05:25,175 --> 00:05:26,295
 So here are the six.
 
 116
-00:05:23,895 --> 00:05:26,415
+00:05:26,295 --> 00:05:28,815
 They look around, they get
 in, they get more power,
 
 117
-00:05:26,415 --> 00:05:28,215
+00:05:28,815 --> 00:05:30,615
 and they make sure they can come back.
 
 118
-00:05:28,215 --> 00:05:30,875
+00:05:30,615 --> 00:05:33,275
 They go and get what they
 came for, and they clean up.
 
 119
-00:05:31,115 --> 00:05:33,692
+00:05:33,515 --> 00:05:36,092
 On the exam, you might also
 see the Cyber Kill Chain,
 
 120
-00:05:33,692 --> 00:05:35,175
+00:05:36,092 --> 00:05:37,575
 from Lockheed Martin.
 
 121
-00:05:35,175 --> 00:05:37,095
+00:05:37,575 --> 00:05:39,495
 That's the one that this report used.
 
 122
-00:05:37,095 --> 00:05:40,070
+00:05:39,495 --> 00:05:42,470
 It has seven steps, and building
 the malware is one of them,
 
 123
-00:05:40,070 --> 00:05:41,395
+00:05:42,470 --> 00:05:43,795
 and so is sending it.
 
 124
-00:05:41,395 --> 00:05:43,696
+00:05:43,795 --> 00:05:46,096
 But it's the same story, and either way,
 
 125
-00:05:43,696 --> 00:05:46,495
+00:05:46,096 --> 00:05:48,895
 there are a lot of steps
 before anything's stolen.
 
 126
-00:05:46,495 --> 00:05:48,675
+00:05:48,895 --> 00:05:51,075
 The best line in the report is about that.
 
 127
-00:05:48,675 --> 00:05:51,075
+00:05:51,075 --> 00:05:53,475
 The attacker has to finish every step.
 
 128
-00:05:51,075 --> 00:05:52,735
+00:05:53,475 --> 00:05:55,135
 You only have to stop one.
 
 129
-00:05:53,576 --> 00:05:54,956
+00:05:55,976 --> 00:05:57,356
 Here's one from the chapter.
 
 130
-00:05:54,956 --> 00:05:59,076
+00:05:57,356 --> 00:06:01,476
 It walks through a few stages, and
 then it asks about just one part.
 
 131
-00:05:59,076 --> 00:06:01,096
+00:06:01,476 --> 00:06:03,496
 Stop the video here, and work it out.
 
 132
-00:06:09,969 --> 00:06:12,529
+00:06:12,369 --> 00:06:14,929
 Look at what the new account
 and the hidden program do.
 
 133
-00:06:12,709 --> 00:06:15,769
+00:06:15,109 --> 00:06:18,169
 The help desk changes the
 password, and it doesn't matter.
 
 134
-00:06:15,769 --> 00:06:17,389
+00:06:18,169 --> 00:06:19,789
 That's maintaining access.
 
 135
-00:06:17,389 --> 00:06:20,589
+00:06:19,789 --> 00:06:22,989
 They'd already gained access, with
 the password from the phishing.
 
 136
-00:06:20,589 --> 00:06:21,840
+00:06:22,989 --> 00:06:24,240
 And they'd already escalated,
 
 137
-00:06:21,840 --> 00:06:24,429
+00:06:24,240 --> 00:06:26,829
 when they used the flaw to
 get administrator rights.
 
 138
-00:06:24,429 --> 00:06:27,649
+00:06:26,829 --> 00:06:30,049
 The new account doesn't get them
 anywhere that they couldn't already go.
 
 139
-00:06:27,649 --> 00:06:30,289
+00:06:30,049 --> 00:06:32,689
 So it isn't network exploitation, either.
 
 140
-00:06:30,289 --> 00:06:32,129
+00:06:32,689 --> 00:06:34,529
 It's there so that they can come back.
 
 141
-00:06:33,034 --> 00:06:36,754
+00:06:35,434 --> 00:06:39,154
 So if you ever test an alarm,
 don't only ask whether it rings.
 
 142
-00:06:36,754 --> 00:06:38,554
+00:06:39,154 --> 00:06:40,954
 Ask who's supposed to come.
 
 143
-00:06:38,734 --> 00:06:42,697
+00:06:41,134 --> 00:06:45,097
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 144
-00:06:42,697 --> 00:06:44,974
+00:06:45,097 --> 00:06:47,374
 and a simulation on these stages.
 
 145
-00:06:44,974 --> 00:06:48,914
+00:06:47,374 --> 00:06:51,314
 In the next video, we'll draw a map of
 one company, and every way into it.
 
 146
-00:06:49,034 --> 00:06:51,774
+00:06:51,434 --> 00:06:54,174
 Then we'll put a different
 kind of attacker at each door.
 
 147
-00:06:51,774 --> 00:06:52,614
+00:06:54,174 --> 00:06:55,014
 See you there.

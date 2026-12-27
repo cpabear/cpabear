@@ -88,7 +88,8 @@ export type AdminVideoList = {
 /** One screen of a video. */
 export type VideoSlide = {
   /** Its scene's ID in the video's script, such as "envs", then "envs/2" for
-   *  the scene's second slide. The title card's is "title". */
+   *  the scene's second slide. The title card's is "title", and the list of
+   *  the video's parts is "contents". */
   name: string;
   /** Seconds from the start of the video to the start of the slide. */
   start: number;

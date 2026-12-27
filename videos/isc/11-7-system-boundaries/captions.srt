@@ -1,592 +1,592 @@
 1
-00:00:00,651 --> 00:00:02,551
+00:00:03,051 --> 00:00:04,951
 A bakery signs up with Bear.
 
 2
-00:00:02,551 --> 00:00:06,631
+00:00:04,951 --> 00:00:09,031
 To get it started, a team at Bear
 loads the records of its 30 employees,
 
 3
-00:00:06,631 --> 00:00:09,076
+00:00:09,031 --> 00:00:11,476
 and the file, with everybody's
 bank account in it,
 
 4
-00:00:09,076 --> 00:00:10,771
+00:00:11,476 --> 00:00:13,171
 goes to a different bakery.
 
 5
-00:00:11,011 --> 00:00:12,491
+00:00:13,411 --> 00:00:14,891
 The owner's furious.
 
 6
-00:00:12,731 --> 00:00:16,531
+00:00:15,131 --> 00:00:18,931
 Bear has a SOC 2 report about
 security, with a clean opinion.
 
 7
-00:00:16,751 --> 00:00:19,091
+00:00:19,151 --> 00:00:21,491
 So how did the auditors miss this?
 
 8
-00:00:19,091 --> 00:00:20,302
+00:00:21,491 --> 00:00:22,702
 They never looked there,
 
 9
-00:00:20,302 --> 00:00:22,433
+00:00:22,702 --> 00:00:24,833
 because that team's
 work wasn't part of the
 
 10
-00:00:22,433 --> 00:00:24,431
+00:00:24,833 --> 00:00:26,831
 system that the report was about.
 
 11
-00:00:24,611 --> 00:00:26,631
+00:00:27,011 --> 00:00:29,031
 And nobody had told the bakery that.
 
 12
-00:00:26,951 --> 00:00:30,420
+00:00:29,351 --> 00:00:32,820
 In this video, we'll draw the
 line round Bear's payroll system,
 
 13
-00:00:30,420 --> 00:00:33,531
+00:00:32,820 --> 00:00:35,931
 and put ten things on one
 side of it or the other.
 
 14
-00:00:34,412 --> 00:00:36,872
+00:00:36,812 --> 00:00:39,272
 Management draws this
 line, and you check it.
 
 15
-00:00:36,872 --> 00:00:38,285
+00:00:39,272 --> 00:00:40,685
 So before you look at theirs,
 
 16
-00:00:38,285 --> 00:00:40,992
+00:00:40,685 --> 00:00:43,392
 follow one pay run from
 the beginning to the end.
 
 17
-00:00:41,112 --> 00:00:43,512
+00:00:43,512 --> 00:00:45,912
 An employer's time clocks count the hours.
 
 18
-00:00:43,512 --> 00:00:46,432
+00:00:45,912 --> 00:00:48,832
 Somebody at the employer
 uploads them to Bear's portal.
 
 19
-00:00:46,432 --> 00:00:48,912
+00:00:48,832 --> 00:00:51,312
 The payroll program works
 out what everybody's owed,
 
 20
-00:00:48,912 --> 00:00:51,072
+00:00:51,312 --> 00:00:53,472
 with the pay rates in Bear's database.
 
 21
-00:00:51,172 --> 00:00:54,212
+00:00:53,572 --> 00:00:56,612
 All of that runs on servers
 in Kingfisher's data center.
 
 22
-00:00:54,392 --> 00:00:57,104
+00:00:56,792 --> 00:00:59,504
 Then the program makes a file,
 and sends it to the bank,
 
 23
-00:00:57,104 --> 00:00:58,532
+00:00:59,504 --> 00:01:00,932
 and the bank pays people.
 
 24
-00:00:58,532 --> 00:00:59,772
+00:01:00,932 --> 00:01:02,172
 That's one walkthrough.
 
 25
-00:00:59,772 --> 00:01:01,732
+00:01:02,172 --> 00:01:04,132
 Now you know what it
 takes to pay somebody.
 
 26
-00:01:02,618 --> 00:01:04,378
+00:01:05,018 --> 00:01:06,778
 So where does the line go?
 
 27
-00:01:04,378 --> 00:01:06,898
+00:01:06,778 --> 00:01:09,298
 There's one question to
 ask about each thing.
 
 28
-00:01:06,898 --> 00:01:08,666
+00:01:09,298 --> 00:01:11,066
 Is it needed to provide the service,
 
 29
-00:01:08,666 --> 00:01:11,378
+00:01:11,066 --> 00:01:13,778
 or to keep the promises
 that Bear makes about it?
 
 30
-00:01:11,378 --> 00:01:14,258
+00:01:13,778 --> 00:01:16,658
 The portal, the program,
 and the database are easy.
 
 31
-00:01:14,258 --> 00:01:16,178
+00:01:16,658 --> 00:01:18,578
 Without them, nobody gets paid.
 
 32
-00:01:16,318 --> 00:01:18,598
+00:01:18,718 --> 00:01:20,998
 Now, what about Kingfisher's servers?
 
 33
-00:01:18,698 --> 00:01:22,218
+00:01:21,098 --> 00:01:24,618
 Bear carved Kingfisher out, so you
 might want to put them outside.
 
 34
-00:01:22,378 --> 00:01:23,058
+00:01:24,778 --> 00:01:25,458
 Don't.
 
 35
-00:01:23,158 --> 00:01:25,658
+00:01:25,558 --> 00:01:28,058
 Carving out decides
 whose controls you test.
 
 36
-00:01:25,658 --> 00:01:27,658
+00:01:28,058 --> 00:01:30,058
 It doesn't decide what the system is.
 
 37
-00:01:27,658 --> 00:01:30,451
+00:01:30,058 --> 00:01:32,851
 The payroll runs on those
 servers, so they're inside,
 
 38
-00:01:30,451 --> 00:01:33,138
+00:01:32,851 --> 00:01:35,538
 and the description has
 to say who runs them.
 
 39
-00:01:33,138 --> 00:01:35,578
+00:01:35,538 --> 00:01:37,978
 And the time clocks
 belong to the employers.
 
 40
-00:01:35,718 --> 00:01:39,838
+00:01:38,118 --> 00:01:42,238
 Bear can't pay anybody without the
 hours, but they show up ready to use.
 
 41
-00:01:39,838 --> 00:01:42,498
+00:01:42,238 --> 00:01:44,898
 So the clocks are outside,
 and so is the bank.
 
 42
-00:01:43,359 --> 00:01:45,299
+00:01:45,759 --> 00:01:47,699
 The hard part is what goes across.
 
 43
-00:01:45,299 --> 00:01:46,419
+00:01:47,699 --> 00:01:48,819
 The hours come in.
 
 44
-00:01:46,559 --> 00:01:48,979
+00:01:48,959 --> 00:01:51,379
 Once they're in the portal,
 they're Bear's to look after.
 
 45
-00:01:49,199 --> 00:01:50,559
+00:01:51,599 --> 00:01:52,959
 The bank file goes out.
 
 46
-00:01:50,559 --> 00:01:52,879
+00:01:52,959 --> 00:01:55,279
 Making it and sending it are inside.
 
 47
-00:01:52,879 --> 00:01:55,199
+00:01:55,279 --> 00:01:57,599
 What the bank does with it is outside.
 
 48
-00:01:55,479 --> 00:01:57,139
+00:01:57,879 --> 00:01:59,539
 And here's one that people get wrong.
 
 49
-00:01:57,279 --> 00:01:59,979
+00:01:59,679 --> 00:02:02,379
 Bear has an HR system, for its own staff.
 
 50
-00:01:59,979 --> 00:02:03,599
+00:02:02,379 --> 00:02:05,999
 It has nothing to do with paying the
 bakery's people, so it's outside.
 
 51
-00:02:03,859 --> 00:02:05,739
+00:02:06,259 --> 00:02:08,139
 But say that somebody leaves Bear.
 
 52
-00:02:05,739 --> 00:02:07,934
+00:02:08,139 --> 00:02:10,334
 The HR system sends a notice to IT,
 
 53
-00:02:07,934 --> 00:02:11,199
+00:02:10,334 --> 00:02:13,599
 and that's what tells IT
 to shut off the login.
 
 54
-00:02:11,419 --> 00:02:15,377
+00:02:13,819 --> 00:02:17,777
 If that notice stops, a person who
 doesn't work there any more can still
 
 55
-00:02:15,377 --> 00:02:16,699
+00:02:17,777 --> 00:02:19,099
 open the payroll.
 
 56
-00:02:16,919 --> 00:02:20,039
+00:02:19,319 --> 00:02:22,439
 So the system's outside,
 and the notice is inside.
 
 57
-00:02:20,965 --> 00:02:22,865
+00:02:23,365 --> 00:02:25,265
 Now look at the line that Bear drew.
 
 58
-00:02:22,865 --> 00:02:25,268
+00:02:25,265 --> 00:02:27,668
 This is its draft, and
 these are your notes,
 
 59
-00:02:25,268 --> 00:02:28,285
+00:02:27,668 --> 00:02:30,685
 from the network diagram
 and from walking around.
 
 60
-00:02:28,405 --> 00:02:29,425
+00:02:30,805 --> 00:02:31,825
 What's missing?
 
 61
-00:02:29,425 --> 00:02:33,205
+00:02:31,825 --> 00:02:35,605
 There's a tool that watches for
 break-ins, and looks for weak spots.
 
 62
-00:02:33,205 --> 00:02:36,285
+00:02:35,605 --> 00:02:38,685
 And there's a phone line that
 clients call when something's wrong.
 
 63
-00:02:36,285 --> 00:02:38,065
+00:02:38,685 --> 00:02:40,465
 Bear says that those aren't payroll.
 
 64
-00:02:38,065 --> 00:02:40,545
+00:02:40,465 --> 00:02:42,945
 And it's true, neither one pays anybody.
 
 65
-00:02:40,545 --> 00:02:42,765
+00:02:42,945 --> 00:02:45,165
 But remember the second
 half of the question.
 
 66
-00:02:42,765 --> 00:02:44,545
+00:02:45,165 --> 00:02:46,945
 Bear promises security.
 
 67
-00:02:44,545 --> 00:02:46,765
+00:02:46,945 --> 00:02:49,165
 The tool is how it keeps that promise,
 
 68
-00:02:46,765 --> 00:02:49,885
+00:02:49,165 --> 00:02:52,285
 and the phone line is how it hears
 that something's gone wrong.
 
 69
-00:02:49,885 --> 00:02:51,645
+00:02:52,285 --> 00:02:54,045
 So both of them are inside.
 
 70
-00:02:51,745 --> 00:02:54,985
+00:02:54,145 --> 00:02:57,385
 You tell Bear what you found,
 and Bear changes the draft.
 
 71
-00:02:55,085 --> 00:02:56,165
+00:02:57,485 --> 00:02:58,565
 You don't write it.
 
 72
-00:02:56,165 --> 00:02:58,585
+00:02:58,565 --> 00:03:00,985
 If you did, you'd be
 checking your own work.
 
 73
-00:02:59,519 --> 00:03:00,799
+00:03:01,919 --> 00:03:03,199
 There are three left.
 
 74
-00:03:00,799 --> 00:03:03,279
+00:03:03,199 --> 00:03:05,679
 The billing system sends
 clients their invoices.
 
 75
-00:03:03,279 --> 00:03:06,302
+00:03:05,679 --> 00:03:08,702
 The new-client team loads the
 records when somebody signs up,
 
 76
-00:03:06,302 --> 00:03:08,439
+00:03:08,702 --> 00:03:10,839
 and it has its own tools for that.
 
 77
-00:03:08,439 --> 00:03:10,479
+00:03:10,839 --> 00:03:12,879
 And a company cleans the offices.
 
 78
-00:03:10,619 --> 00:03:12,259
+00:03:13,019 --> 00:03:14,659
 Inside, or outside?
 
 79
-00:03:12,399 --> 00:03:14,339
+00:03:14,799 --> 00:03:16,739
 Stop the video here, and work it out.
 
 80
-00:03:22,231 --> 00:03:23,671
+00:03:24,631 --> 00:03:26,071
 All three are outside.
 
 81
-00:03:23,671 --> 00:03:26,311
+00:03:26,071 --> 00:03:28,711
 Bear can pay people without
 sending an invoice.
 
 82
-00:03:26,311 --> 00:03:29,300
+00:03:28,711 --> 00:03:31,700
 The new-client team is a separate
 team with separate tools,
 
 83
-00:03:29,300 --> 00:03:32,291
+00:03:31,700 --> 00:03:34,691
 and once it's finished, the
 payroll runs without it.
 
 84
-00:03:32,291 --> 00:03:34,551
+00:03:34,691 --> 00:03:36,951
 And the cleaners have
 nothing to do with it.
 
 85
-00:03:34,551 --> 00:03:36,291
+00:03:36,951 --> 00:03:38,691
 But look at the first two again.
 
 86
-00:03:36,431 --> 00:03:38,771
+00:03:38,831 --> 00:03:41,171
 A client could easily think
 that they were covered.
 
 87
-00:03:38,771 --> 00:03:40,811
+00:03:41,171 --> 00:03:43,211
 So for billing, and for new clients,
 
 88
-00:03:40,811 --> 00:03:43,509
+00:03:43,211 --> 00:03:45,909
 the description has to
 say it in so many words:
 
 89
-00:03:43,509 --> 00:03:45,651
+00:03:45,909 --> 00:03:48,051
 this is not part of the system.
 
 90
-00:03:46,426 --> 00:03:48,421
+00:03:48,826 --> 00:03:50,821
 And that's what went wrong for the bakery.
 
 91
-00:03:48,421 --> 00:03:50,481
+00:03:50,821 --> 00:03:52,881
 Bear was allowed to leave that team out.
 
 92
-00:03:50,621 --> 00:03:54,001
+00:03:53,021 --> 00:03:56,401
 The description said what was
 inside, and it never said this.
 
 93
-00:03:54,201 --> 00:03:57,721
+00:03:56,601 --> 00:04:00,121
 Now, a sentence doesn't stop a file
 from going to the wrong place.
 
 94
-00:03:57,721 --> 00:04:01,261
+00:04:00,121 --> 00:04:03,661
 But the owner would have read it, and
 asked, "Then who checks that part?"
 
 95
-00:04:01,481 --> 00:04:04,441
+00:04:03,881 --> 00:04:06,841
 Bear should've written it, and its
 auditors should've asked for it.
 
 96
-00:04:04,601 --> 00:04:07,099
+00:04:07,001 --> 00:04:09,499
 The opinion only covers
 what's inside the line,
 
 97
-00:04:07,099 --> 00:04:09,841
+00:04:09,499 --> 00:04:12,241
 so the reader has to
 know where that line is.
 
 98
-00:04:10,698 --> 00:04:12,978
+00:04:13,098 --> 00:04:15,378
 How do you know that you
 haven't forgotten something?
 
 99
-00:04:12,978 --> 00:04:15,938
+00:04:15,378 --> 00:04:18,338
 For a SOC 2, there are five
 kinds of things to look for.
 
 100
-00:04:15,938 --> 00:04:17,538
+00:04:18,338 --> 00:04:19,938
 We've got all of them already.
 
 101
-00:04:17,858 --> 00:04:20,538
+00:04:20,258 --> 00:04:22,938
 Infrastructure is the
 servers and the network.
 
 102
-00:04:20,538 --> 00:04:22,778
+00:04:22,938 --> 00:04:25,178
 Software is the portal and the program.
 
 103
-00:04:22,778 --> 00:04:26,158
+00:04:25,178 --> 00:04:28,558
 People are the ones who run it,
 watch it, and answer the phone.
 
 104
-00:04:26,158 --> 00:04:27,645
+00:04:28,558 --> 00:04:30,045
 Procedures are what they do,
 
 105
-00:04:27,645 --> 00:04:30,498
+00:04:30,045 --> 00:04:32,898
 like shutting off a login
 when that notice comes.
 
 106
-00:04:30,498 --> 00:04:33,898
+00:04:32,898 --> 00:04:36,298
 And data is the hours, the
 pay rates, and the bank file.
 
 107
-00:04:34,078 --> 00:04:38,118
+00:04:36,478 --> 00:04:40,518
 If the draft only has the first two,
 it's described a pile of computers.
 
 108
-00:04:38,118 --> 00:04:39,818
+00:04:40,518 --> 00:04:42,218
 It hasn't described a system.
 
 109
-00:04:40,545 --> 00:04:41,722
+00:04:42,945 --> 00:04:44,122
 This time, it's Grizzly,
 
 110
-00:04:41,722 --> 00:04:45,277
+00:04:44,122 --> 00:04:47,677
 which stores documents in the cloud
 and promises to keep them safe.
 
 111
-00:04:45,417 --> 00:04:48,217
+00:04:47,817 --> 00:04:50,617
 Ask our one question, and
 don't forget the second half.
 
 112
-00:04:48,217 --> 00:04:50,277
+00:04:50,617 --> 00:04:52,677
 Stop the video here, and work it out.
 
 113
-00:04:59,236 --> 00:05:01,336
+00:05:01,636 --> 00:05:03,736
 The service is storing documents.
 
 114
-00:05:01,336 --> 00:05:02,856
+00:05:03,736 --> 00:05:05,256
 The promise is security.
 
 115
-00:05:02,856 --> 00:05:06,896
+00:05:05,256 --> 00:05:09,296
 The website brings in new customers,
 but nobody's documents depend on it.
 
 116
-00:05:06,996 --> 00:05:09,716
+00:05:09,396 --> 00:05:12,116
 The billing system's
 outside, the same as Bear's.
 
 117
-00:05:09,876 --> 00:05:11,273
+00:05:12,276 --> 00:05:13,673
 Customers see those invoices,
 
 118
-00:05:11,273 --> 00:05:13,740
+00:05:13,673 --> 00:05:16,140
 so the description should
 say that it isn't covered,
 
 119
-00:05:13,740 --> 00:05:15,396
+00:05:16,140 --> 00:05:17,796
 if they might think it was.
 
 120
-00:05:15,556 --> 00:05:18,056
+00:05:17,956 --> 00:05:20,456
 The general ledger is
 for Grizzly's own books.
 
 121
-00:05:18,056 --> 00:05:19,396
+00:05:20,456 --> 00:05:21,796
 That leaves the keys.
 
 122
-00:05:19,576 --> 00:05:21,736
+00:05:21,976 --> 00:05:24,136
 Every document is locked with one.
 
 123
-00:05:21,736 --> 00:05:24,396
+00:05:24,136 --> 00:05:26,796
 If somebody gets the keys,
 they get the documents.
 
 124
-00:05:24,396 --> 00:05:27,476
+00:05:26,796 --> 00:05:29,876
 It's a tool that makes a
 control work, so it's inside.
 
 125
-00:05:28,325 --> 00:05:31,425
+00:05:30,725 --> 00:05:33,825
 So ask if the service needs it,
 then ask if the promise needs it,
 
 126
-00:05:31,425 --> 00:05:33,805
+00:05:33,825 --> 00:05:36,205
 and if a reader could
 get it wrong, say so.
 
 127
-00:05:33,805 --> 00:05:36,255
+00:05:36,205 --> 00:05:38,655
 The full chapter is free on cpabear.com,
 
 128
-00:05:36,255 --> 00:05:39,125
+00:05:38,655 --> 00:05:41,525
 with practice questions and a simulation.
 
 129
-00:05:39,125 --> 00:05:42,230
+00:05:41,525 --> 00:05:44,630
 In the next video, we'll read all
 of Polar's draft description,
 
 130
-00:05:42,230 --> 00:05:45,085
+00:05:44,630 --> 00:05:47,485
 one line at a time, and
 mark up what has to change.
 
 131
-00:05:45,085 --> 00:05:45,925
+00:05:47,485 --> 00:05:48,325
 See you there.

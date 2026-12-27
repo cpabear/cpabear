@@ -94,7 +94,7 @@ node videos/render.mjs 2-7-the-indirect-method
 
 Admins of the site watch the videos at [cpabear.com/admin/videos](https://cpabear.com/admin/videos), leave notes at the moments that need work, and approve each one. `.github/workflows/video-review.yml` puts the videos there, one by one rather than by chapter, and `tools/review.py` does the work.
 
-- **The slides.** Under each video is a grid of its screens, each as full as it gets, to look over all at once. `tools/slides.mjs` makes them, as one picture and a list of times. A video that has its copy there but no slides gets them without being rendered again. After a change to how they look, run the workflow with `again` set to `slides`. Each has an ID to copy, such as `isc/3.1/envs/2`: the section, the video's number, the scene's ID in its script, and which of the scene's slides it is, left out for the first. The title card is `isc/3.1/title`.
+- **The slides.** Under each video is a grid of its screens, each as full as it gets, to look over all at once, and [cpabear.com/admin/videos/slides](https://cpabear.com/admin/videos/slides) has those of a whole section, larger. `tools/slides.mjs` makes them, as one picture and a list of times. A video that has its copy there but no slides gets them without being rendered again. After a change to how they look, run the workflow with `again` set to `slides`. Each has an ID to copy, such as `isc/3.1/envs/2`: the section, the video's number, the scene's ID in its script, and which of the scene's slides it is, left out for the first. The title card is `isc/3.1/title`, and the list of the video's parts is `isc/3.1/contents`.
 - **Which videos.** Each one that has a recording in `cpabear/narration` for every word in it, even while the rest of its chapter waits.
 - **When one is made again.** On a push to `main` that changes something it is made from, as for the releases below. A video whose own script, recordings, captions, or pictures changed goes back to be reviewed, and its notes stay. A change to the kit renders every video again and leaves what was said about them alone.
 - **Fixing what the notes say.** Copy open notes, on the page, gives a section's notes as text, each under its video's folder and with its slide's ID. Fix the script, voice what changed, and push the recordings, then the captions. The new copy is on the page some minutes later, and then the notes can be marked done.
@@ -128,7 +128,7 @@ Admins of the site watch the videos at [cpabear.com/admin/videos](https://cpabea
 
 The shape of most videos, 7 to 10 minutes in all (about 130 words a minute, so 900 to 1,300 words):
 
-1. `hook`: the question, then `[title]` for the title card
+1. `hook`: the question, then `[title]` and a sentence that says what is in the video
 2. Four to seven teaching scenes, 30 to 75 seconds each
 3. `recap`: the whole thing on one screen
 4. `question`, then `answer`
@@ -160,6 +160,9 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 ````
 
 - **Details.** `number` is the video's number in `list.json`. `bear` is the picture on the title card (`bear-<name>.webp` in `apps/web/static/img`; use one that fits the topic). `strip: Contract | Obligations | Price` names steps that stay along the top. ` // ` in `title` says where the title card breaks it. `question:` and `links:` (the line under cpabear.com at the end) replace what the list and the chapter give.
+- **How a video opens.** The title card comes first, from the first frame, for the two and a half seconds before the voice starts. Then the hook. At its `[title]`, the title card comes back at the left, with a numbered list of the video's parts beside it, while the voice says what is in the video. `build.mjs` makes both screens. The parts are the scenes' headings, without the hook, the answer, the recap, and the end screen, and the practice question is the last of them. No heading is read aloud, so changing one needs no new recording.
+- **Headings.** Since viewers read them in that list, a scene's heading names its part in up to about 40 characters, in plain words and sentence case, without giving away an answer they are to work out. The build fails on one that is too long.
+- **The line at the bottom.** The section, the video's number, and its title stand at the bottom left from the first frame to the end screen, with the logo at the right. `build.mjs` adds them, so nothing on a board may reach that low.
 - **The wave.** A board with 200 pixels or more to spare gets the website's short wave before its last part, which sets the takeaway apart from the figure, but not after words that lead into a figure or before a caption. A board with room that gets none, and has two sections side by side, has the wave upright between them in place of the thin line. A wave gets more room around it than a line does. A board never has both. `build.mjs` adds them (`ROOMY`), so a script never asks for one.
 - **Cues.** A word in square brackets, such as `[dr]`, is not spoken. It marks the moment that `@dr` on the screen happens. Put it just before the words it belongs to. Use a name once in a scene. `start`, `end`, and `pause` are taken. `[pause 1.5]` is a silence, in any scene, such as to let the viewer answer first.
 - **Names and acronyms.** The voice should say them as working accountants do: [PRONUNCIATION.md](PRONUNCIATION.md) has the list. When a script brings in a new one, look up how people say it, add it there, and add it to `SPOKEN` or `KNOWN` in `narrate.py`.
@@ -170,7 +173,7 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 
 | ID | What it needs |
 |---|---|
-| `hook` | The question, then `[title]`, where the title card takes over for the last sentence of the scene |
+| `hook` | The question, then `[title]`, where the list of the video's parts takes over for the last sentence of the scene, "In this video..." |
 | `question` | No `screen` block: the question comes from the chapter. Say what it is about in a sentence or two, without reading it aloud, then `[stop]` with "Stop the video here, and work it out." and `[pause 8]` |
 | `answer` | The working on the left, and `answers` on the right |
 | `question2`, `answer2`, ... | More questions, in a video of worked problems. The list names them in order: `"question": ["MCQ-FAR-00548", "MCQ-FAR-00551"]`. An answer may take several boards, with `answers` on the last |

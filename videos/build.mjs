@@ -31,9 +31,9 @@ const next = list[place + 1];
 const CUES = JSON.parse(readFileSync(join(out, "timing.json"), "utf8"));
 const total = CUES.total;
 const scenes = source.split(/^## /m).slice(1).map((block) => {
-  const id = /\((\w+)\)\s*$/.exec(block.split("\n", 1)[0])?.[1];
+  const [, heading, id] = /^(.*?)\s*\((\w+)\)\s*$/.exec(block.split("\n", 1)[0]) ?? [];
   const screen = /```screen\n([\s\S]*?)```/.exec(block)?.[1] ?? "";
-  return { id, screen };
+  return { id, heading, screen };
 });
 
 // ------------------------------------------------------------- cues and text
@@ -888,6 +888,17 @@ function countdown(then) {
   return `<div class="stop"><div class="dial"${fx(stopAt + 0.2, "fade")}><svg viewBox="0 0 250 250"><mask id="ticks-${scene.id}" maskUnits="userSpaceOnUse" x="0" y="0" width="250" height="250"><g stroke="#fff" stroke-width="7">${ticks}</g></mask><g mask="url(#ticks-${scene.id})">${ring("#dadde1")}${ring("#00ab4f", ` pathLength="1000" style="stroke-dasharray:1000 1000"${fx(pause, "undraw", count)}`)}</g></svg>${digits}</div><p${fx(stopAt)}><b>Stop the video</b><span>${inline(then || "Work it out")}</span></p></div>`;
 }
 
+/** What the screen says while "In this video..." is said: the title card with the video's parts beside it. Each scene's
+    heading in script.md names a part. The hook, the answer, the recap, and the end screen are not among them. */
+function contents(from, to) {
+  const asked = scenes.find((s) => isQuestion(s.id));
+  const parts = scenes.filter((s) => !/^(hook|recap|outro|answer\d*)$/.test(s.id) && (!isQuestion(s.id) || s === asked))
+    .map((s) => (!isQuestion(s.id) ? s.heading : askedIDs.length > 1 ? `${askedIDs.length} practice questions` : "A practice question"));
+  const row = Math.min(118, 836 / parts.length); // rows spread over the room they have, never further apart than this
+  const name = whole(inline(meta.title.replaceAll(" // ", " "))).replace(/ (\d+:)/, "&nbsp;$1"); // "Cash flows 1:" stays in one piece
+  return `<div class="contents" data-t="${from.toFixed(3)}" data-fx="fade" data-d="0.3" data-out="${(to - 0.28).toFixed(3)}" style="--row:${row.toFixed(2)}px;--rows:${parts.length};--size:44px"><div><img src="${bear(meta.bear ?? "far")}" alt=""${fx(from + 0.1, "pop")} /><h1${fx(from + 0.2)}>${name}</h1></div><i${fx(from + 0.3, "fade")}></i><ol>${parts.map((part, i) => `<li${fx(from + 0.3 + i * 0.06)}><em>${i + 1}</em><span>${whole(inline(part))}</span></li>`).join("")}</ol></div>`;
+}
+
 const sectionsHTML = [];
 rmSync(join(out, "kit"), { recursive: true, force: true });
 mkdirSync(join(out, "kit"), { recursive: true });
@@ -927,9 +938,7 @@ for (const own of scenes) {
     const titled = scene.id === "hook" ? seconds("title") : null;
     boards.push([lines, from, titled ?? c.end]);
     html = boards.filter(([l]) => l.some((x) => x.trim())).map(([l, a, b], i, all) => board(l, a, b, i === all.length - 1)).join("\n");
-    if (titled) {
-      html += `<div class="title" data-t="${titled.toFixed(3)}" data-fx="fade" data-d="0.3" data-out="${(c.end - 0.28).toFixed(3)}"><img src="${bear(meta.bear ?? "far")}" alt=""${fx(titled + 0.15, "pop")} /><h1${fx(titled + 0.3)}>${whole(inline(meta.title))}</h1>${meta.subtitle ? `<p${fx(titled + 0.5)}>${inline(meta.subtitle)}</p>` : ""}</div>`;
-    }
+    if (titled) html += contents(titled, c.end);
     if (scene.id === "outro") {
       copyFileSync(join(HERE, "kit/bears-building.webp"), join(out, "kit/bears-building.webp"));
       boardCount++;
@@ -942,9 +951,12 @@ for (const own of scenes) {
   }
   sectionsHTML.push(`<section id="${scene.id}" class="clip" data-start="${c.start}" data-duration="${(c.end - c.start).toFixed(3)}">\n${html}\n</section>`);
 }
+// The title card has the time before the first word, and is there from the first frame.
+const opening = CUES.scenes[scenes[0].id].start;
+sectionsHTML.unshift(`<section id="front" class="clip" data-start="0" data-duration="${opening}">\n<div class="title" data-start-at="0" data-end-at="${opening}" data-out="${(opening - 0.28).toFixed(3)}"><img src="${bear(meta.bear ?? "far")}" alt="" /><h1>${whole(inline(meta.title))}</h1>${meta.subtitle ? `<p>${inline(meta.subtitle)}</p>` : ""}</div>\n</section>`);
 for (const s of scenes) for (const cue of Object.keys(CUES.scenes[s.id])) if (!["start", "end", "pause", "pauseLength"].includes(cue) && !used.has(`${s.id}.${cue}`)) fail(`${s.id}: [${cue}] is in the narration but nothing on screen uses it`);
 
-const first = CUES.scenes[scenes[0].id], lastScene = CUES.scenes[scenes.at(-1).id];
+const lastScene = CUES.scenes[scenes.at(-1).id];
 let strip = "";
 if (strips && stripHTML.length) {
   const until = CUES.scenes.question?.start ?? lastScene.start;
@@ -959,7 +971,7 @@ if (strips && stripHTML.length) {
     return `<div><div class="way">${i < strips.length - 1 ? dots : ""}${next ? `<i${fx(next, "grow")}></i>` : ""}<em>${i + 1}</em>${begins ? `<em class="on"${fx(begins + reached, "fade")}>${i + 1}</em>` : ""}</div><b${begins ? fx(begins + reached, "ink") : ""}>${inline(label)}</b>${done?.text ? `<span${fx(done.time + 0.15)}>${inline(done.text)}</span>` : ""}</div>`;
   }).join("")}</div>`;
 }
-const footerFrom = first.end, footerTo = lastScene.start;
+// The video's name is there from the first frame, under the title card too, until the end screen, which has a line of its own.
 const html = `<!doctype html>
 <html lang="en">
   <head>
@@ -973,7 +985,7 @@ const html = `<!doctype html>
     <div id="root" data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
       <audio id="voice" src="narration.wav" data-start="0" data-duration="${total}" data-track-index="0"></audio>
       ${strip}
-      <div class="footer"${fx(footerFrom + 0.3, "fade")} data-out="${(footerTo - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
+      <div class="footer" data-out="${(lastScene.start - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
 ${sectionsHTML.join("\n")}
     </div>
     <script src="kit.js"></script>
@@ -1064,6 +1076,10 @@ const sizes = await ruler.evaluate((ROOMY) => {
 const nextWide = await ruler.$$eval(".outro .next text", (all) => Math.max(0, ...all.map((t) => t.getComputedTextLength())));
 const nextSize = Math.min(44, Math.floor((44 * 1520) / nextWide));
 if (nextSize < 36) fail(`outro: the next video's title is too long for the arrow (${nextSize}px)`);
+// The names of the video's parts are one size, as large as the longest name and the rows allow.
+const [part, partWide, rowTall] = await ruler.$eval(".contents ol", (ol) => { const all = [...ol.querySelectorAll("span")], long = all.reduce((a, b) => (b.offsetWidth > a.offsetWidth ? b : a)); return [long.textContent, long.offsetWidth, ol.firstElementChild.offsetHeight]; });
+const partSize = Math.min(44, Math.floor(rowTall * 0.62), Math.floor((44 * 724) / partWide));
+if (partSize < 36) fail(partWide > 724 * 1.22 ? `the heading "${part}" is too long for the list of the video's parts (${partSize}px); shorten it` : "too many scenes for the list of the video's parts; put two together");
 // How much room each choice's explanation takes, which kit.js opens as it comes.
 const room = await ruler.$$eval(".ans", (all) => all.map((a) => (a.querySelector(".sub")?.getBoundingClientRect().height ?? 0).toFixed(1)));
 let choice = 0;
@@ -1078,11 +1094,12 @@ for (const [id, [k, ok, scene0, wraps, share, why, waved, columns]] of Object.en
   if (columns) final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="qgrid" style="grid-template-columns:)[^"]*`), `$1${columns}`);
   final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1${waved}" style="--k:${k}"`)));
 }
+if (partSize < 44) final = final.replace("--size:44px", `--size:${partSize}px`);
 if (nextSize < 44) final = final.replace(/(<div class="next">[\s\S]*?)(?=<div class="footer">)/, (part) => part.replaceAll("font-size:44px", `font-size:${nextSize}px`));
 writeFileSync(page, final);
 await tab.goto(`file://${page}`);
 await tab.evaluate(() => document.fonts.ready);
-const boards = await tab.$$eval(".board, .title", (all) => all.map((b) => ({ id: b.id, scene: b.closest("section").id, start: Number(b.dataset.startAt ?? b.dataset.t), end: Number(b.dataset.endAt ?? Number(b.dataset.out) + 0.28) })));
+const boards = await tab.$$eval(".board, .title, .contents", (all) => all.map((b) => ({ id: b.id, scene: b.closest("section").id, start: Number(b.dataset.startAt ?? b.dataset.t), end: Number(b.dataset.endAt ?? Number(b.dataset.out) + 0.28) })));
 const show = (time) => tab.evaluate((t) => {
   window.__timelines.main.seek(t, false);
   for (const s of document.querySelectorAll("section.clip")) { const a = Number(s.dataset.start), b = a + Number(s.dataset.duration); s.style.visibility = t >= a && t < b ? "visible" : "hidden"; }
@@ -1103,7 +1120,7 @@ for (const b of boards) {
     }
     const notes = new Set();
     for (const a of seen) {
-      if (a.size < 27.5 && !a.n.parentElement.closest(".strip em, .bx b, sup")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
+      if (a.size < 27.5 && !a.n.parentElement.closest(".strip em, .contents em, .bx b, sup")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
       if (a.r[0] < 40 || a.r[2] > 1885 || a.r[1] < 20 || a.r[3] > 1062) notes.add(`text runs off the screen: "${a.text}"`);
     }
     for (const el of document.querySelectorAll(".picture.empty")) if (visible(el) > 0.5 && el.scrollHeight > el.clientHeight + 1) notes.add(`the words of the image placeholder "${el.querySelector(".q").textContent}" do not fit in it`);

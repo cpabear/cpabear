@@ -35,8 +35,9 @@ export const STATUS_NAMES: Record<VideoStatus, string> = {
   approved: "Approved",
 };
 
-export const videoUrl = (id: string, show: VideoStatus | null): string =>
-  `/admin/videos?video=${id}${show ? `&show=${show}` : ""}`;
+/** A video's address, with a moment in it to start from. */
+export const videoUrl = (id: string, show: VideoStatus | null, at?: number): string =>
+  `/admin/videos?video=${id}${show ? `&show=${show}` : ""}${at ? `&t=${at}` : ""}`;
 
 export function Status({ status }: { status: VideoStatus }): React.JSX.Element {
   return (
@@ -81,6 +82,7 @@ export default function VideoReview({
   video: v,
   videos,
   show,
+  from,
   backTo,
   onChange,
   onReload,
@@ -90,12 +92,14 @@ export default function VideoReview({
   videos: AdminVideo[];
   /** The status the list was narrowed to, which Next keeps to. */
   show: VideoStatus | null;
+  /** Seconds into the video to start at. */
+  from: number;
   backTo: string;
   onChange: (change: Partial<AdminVideo>) => void;
   onReload: () => Promise<void>;
 }): React.JSX.Element {
   const player = useRef<HTMLVideoElement>(null);
-  const [time, setTime] = useState(0);
+  const [time, setTime] = useState(from);
   const [speed, setSpeed] = useState(1);
   const [failed, setFailed] = useState(false);
   const [busy, setBusy] = useState<VideoStatus | null>(null);
@@ -227,7 +231,7 @@ export default function VideoReview({
         controls
         playsInline
         preload="metadata"
-        src={`${file}.mp4`}
+        src={from ? `${file}.mp4#t=${from}` : `${file}.mp4`}
         aria-label={`${v.number} ${v.title}`}
         onTimeUpdate={(event) => setTime(event.currentTarget.currentTime)}
         onSeeked={(event) => setTime(event.currentTarget.currentTime)}
@@ -370,6 +374,7 @@ export default function VideoReview({
       <VideoSlides
         video={v}
         file={file}
+        show={show}
         time={time}
         onShow={(seconds) => {
           player.current?.pause();

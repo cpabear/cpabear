@@ -1,664 +1,664 @@
 1
-00:00:00,684 --> 00:00:04,824
+00:00:03,084 --> 00:00:07,224
 Bear Co. wants a list of its open
 invoices, with each customer's name.
 
 2
-00:00:04,824 --> 00:00:07,944
+00:00:07,224 --> 00:00:10,344
 An analyst writes a query and
 runs it, and this comes back.
 
 3
-00:00:07,944 --> 00:00:09,044
+00:00:10,344 --> 00:00:11,444
 There's no error.
 
 4
-00:00:09,044 --> 00:00:11,684
+00:00:11,444 --> 00:00:14,084
 Every name is right,
 and so is every amount.
 
 5
-00:00:11,824 --> 00:00:15,264
+00:00:14,224 --> 00:00:17,664
 The list adds up to $106,000.
 
 6
-00:00:15,264 --> 00:00:20,804
+00:00:17,664 --> 00:00:23,204
 But go to the invoice table, add up
 what's open, and you get $110,000.
 
 7
-00:00:20,804 --> 00:00:25,144
+00:00:23,204 --> 00:00:27,544
 So $4,000 has dropped out, and
 nothing on the list tells you that.
 
 8
-00:00:25,144 --> 00:00:28,252
+00:00:27,544 --> 00:00:30,652
 In this video, you'll see where
 it went, how to get it back,
 
 9
-00:00:28,252 --> 00:00:30,844
+00:00:30,652 --> 00:00:33,244
 and the check that
 catches this every time.
 
 10
-00:00:31,745 --> 00:00:34,025
+00:00:34,145 --> 00:00:36,425
 Why does the query need two tables?
 
 11
-00:00:34,025 --> 00:00:38,445
+00:00:36,425 --> 00:00:40,845
 The invoice table knows how much, and
 it knows who, but only as a number.
 
 12
-00:00:38,445 --> 00:00:41,585
+00:00:40,845 --> 00:00:43,985
 The customer table knows which
 name goes with that number.
 
 13
-00:00:41,585 --> 00:00:45,225
+00:00:43,985 --> 00:00:47,625
 So the customer's number is in both,
 and that's what ties them together.
 
 14
-00:00:45,225 --> 00:00:46,225
+00:00:47,625 --> 00:00:48,625
 Here's the query.
 
 15
-00:00:46,225 --> 00:00:50,245
+00:00:48,625 --> 00:00:52,645
 It starts with the invoices, and
 calls that table i for short.
 
 16
-00:00:50,245 --> 00:00:53,065
+00:00:52,645 --> 00:00:55,465
 It joins the customers,
 and calls that one c.
 
 17
-00:00:53,305 --> 00:00:56,485
+00:00:55,705 --> 00:00:58,885
 The next line says when
 two rows belong together.
 
 18
-00:00:56,485 --> 00:00:59,225
+00:00:58,885 --> 00:01:01,625
 That's when the customer's
 number is the same in both.
 
 19
-00:00:59,225 --> 00:01:01,702
+00:01:01,625 --> 00:01:04,102
 It keeps the open
 invoices, and it shows the
 
 20
-00:01:01,702 --> 00:01:03,765
+00:01:04,102 --> 00:01:06,165
 number, the name, and the amount.
 
 21
-00:01:03,885 --> 00:01:05,545
+00:01:06,285 --> 00:01:07,945
 Now look at the word inner.
 
 22
-00:01:05,545 --> 00:01:10,125
+00:01:07,945 --> 00:01:12,525
 An inner join gives you a row only
 when it finds a match in both tables.
 
 23
-00:01:10,125 --> 00:01:12,705
+00:01:12,525 --> 00:01:15,105
 And when it doesn't find
 one, it doesn't say so.
 
 24
-00:01:13,529 --> 00:01:15,349
+00:01:15,929 --> 00:01:17,749
 Let's do what the database does.
 
 25
-00:01:15,349 --> 00:01:18,309
+00:01:17,749 --> 00:01:20,709
 Here are the six open invoices,
 in order of customer.
 
 26
-00:01:18,309 --> 00:01:21,769
+00:01:20,709 --> 00:01:24,169
 The first one belongs to
 customer 101, and that's Polar.
 
 27
-00:01:21,769 --> 00:01:24,009
+00:01:24,169 --> 00:01:26,409
 It's a match, so it goes on the list.
 
 28
-00:01:24,009 --> 00:01:26,809
+00:01:26,409 --> 00:01:29,209
 The next one is customer 102, Grizzly.
 
 29
-00:01:26,809 --> 00:01:28,309
+00:01:29,209 --> 00:01:30,709
 And so is the one after that.
 
 30
-00:01:28,649 --> 00:01:30,829
+00:01:31,049 --> 00:01:33,229
 Two invoices can share a customer.
 
 31
-00:01:30,829 --> 00:01:33,569
+00:01:33,229 --> 00:01:35,969
 This one goes to Panda,
 and this one to Kodiak.
 
 32
-00:01:33,969 --> 00:01:35,749
+00:01:36,369 --> 00:01:38,149
 Now look at the last invoice.
 
 33
-00:01:35,749 --> 00:01:39,889
+00:01:38,149 --> 00:01:42,289
 It's for $4,000, and it
 belongs to customer 199.
 
 34
-00:01:39,889 --> 00:01:41,389
+00:01:42,289 --> 00:01:43,789
 Can you find that customer?
 
 35
-00:01:42,543 --> 00:01:43,363
+00:01:44,943 --> 00:01:45,763
 There isn't one.
 
 36
-00:01:43,363 --> 00:01:46,123
+00:01:45,763 --> 00:01:48,523
 So it has no match, and an
 inner join leaves it out.
 
 37
-00:01:46,263 --> 00:01:50,123
+00:01:48,663 --> 00:01:52,523
 Sun Bear Sporting gets left out as
 well, because it has no open invoice.
 
 38
-00:01:50,123 --> 00:01:51,083
+00:01:52,523 --> 00:01:53,483
 That one's fine.
 
 39
-00:01:51,083 --> 00:01:53,983
+00:01:53,483 --> 00:01:56,383
 We asked for invoices, and
 Sun Bear doesn't have any.
 
 40
-00:01:54,835 --> 00:01:56,455
+00:01:57,235 --> 00:01:58,855
 So how would you catch this?
 
 41
-00:01:56,455 --> 00:01:59,635
+00:01:58,855 --> 00:02:02,035
 Go back to the source, and add
 up the open invoices there.
 
 42
-00:01:59,635 --> 00:02:01,995
+00:02:02,035 --> 00:02:04,395
 That's $110,000.
 
 43
-00:02:01,995 --> 00:02:06,635
+00:02:04,395 --> 00:02:09,035
 The join lost this one, and
 $106,000 made it onto the list.
 
 44
-00:02:06,635 --> 00:02:10,675
+00:02:09,035 --> 00:02:13,075
 A total that you add up only to
 compare it is called a control total.
 
 45
-00:02:10,895 --> 00:02:12,755
+00:02:13,295 --> 00:02:15,155
 Do the same with the number of rows.
 
 46
-00:02:12,895 --> 00:02:15,035
+00:02:15,295 --> 00:02:17,435
 Six went in, and five came out.
 
 47
-00:02:15,035 --> 00:02:16,959
+00:02:17,435 --> 00:02:19,359
 It takes a minute, and you do need it,
 
 48
-00:02:16,959 --> 00:02:19,075
+00:02:19,359 --> 00:02:21,475
 because reading the list won't help.
 
 49
-00:02:19,075 --> 00:02:21,035
+00:02:21,475 --> 00:02:23,435
 You can't see a row that isn't there.
 
 50
-00:02:21,035 --> 00:02:23,155
+00:02:23,435 --> 00:02:25,555
 And look at which invoice we lost.
 
 51
-00:02:23,155 --> 00:02:25,355
+00:02:25,555 --> 00:02:27,755
 It's the one that you'd most want to see.
 
 52
-00:02:25,355 --> 00:02:28,575
+00:02:27,755 --> 00:02:30,975
 Bear says that somebody owes it $4,000,
 
 53
-00:02:28,575 --> 00:02:30,895
+00:02:30,975 --> 00:02:33,295
 and it has no record of who that is.
 
 54
-00:02:30,895 --> 00:02:34,695
+00:02:33,295 --> 00:02:37,095
 It could be a typing mistake, or it
 could be a sale that never happened.
 
 55
-00:02:34,695 --> 00:02:36,055
+00:02:37,095 --> 00:02:38,455
 You can't tell from here.
 
 56
-00:02:36,055 --> 00:02:37,615
+00:02:38,455 --> 00:02:40,015
 But you'd certainly ask.
 
 57
-00:02:38,504 --> 00:02:39,644
+00:02:40,904 --> 00:02:42,044
 Now let's get it back.
 
 58
-00:02:39,644 --> 00:02:42,544
+00:02:42,044 --> 00:02:44,944
 We change one word, and
 inner becomes left.
 
 59
-00:02:42,684 --> 00:02:45,049
+00:02:45,084 --> 00:02:47,449
 A left join keeps every
 row of the first table,
 
 60
-00:02:45,049 --> 00:02:47,144
+00:02:47,449 --> 00:02:49,544
 even when it doesn't find a match.
 
 61
-00:02:47,144 --> 00:02:49,224
+00:02:49,544 --> 00:02:51,624
 So all of the invoices come back.
 
 62
-00:02:49,384 --> 00:02:52,984
+00:02:51,784 --> 00:02:55,384
 And where there was no customer
 to find, the name says NULL.
 
 63
-00:02:52,984 --> 00:02:55,624
+00:02:55,384 --> 00:02:58,024
 That's how a database says
 that nothing is there.
 
 64
-00:02:55,784 --> 00:02:59,544
+00:02:58,184 --> 00:03:01,944
 The total is $110,000,
 just like the source.
 
 65
-00:02:59,744 --> 00:03:01,324
+00:03:02,144 --> 00:03:03,724
 We can go one step further,
 
 66
-00:03:01,324 --> 00:03:04,204
+00:03:03,724 --> 00:03:06,604
 and ask for only the rows
 where the customer is null.
 
 67
-00:03:04,344 --> 00:03:06,624
+00:03:06,744 --> 00:03:09,024
 One row comes back, and it's our invoice.
 
 68
-00:03:06,744 --> 00:03:09,464
+00:03:09,144 --> 00:03:11,864
 You'll use this query over
 and over in an audit,
 
 69
-00:03:09,464 --> 00:03:12,884
+00:03:11,864 --> 00:03:15,284
 because it finds whatever is in
 one table and not in the other.
 
 70
-00:03:12,984 --> 00:03:15,944
+00:03:15,384 --> 00:03:18,344
 Payments to a vendor that
 isn't on the approved list.
 
 71
-00:03:15,944 --> 00:03:18,964
+00:03:18,344 --> 00:03:21,364
 Paychecks for somebody who
 isn't in the employee file.
 
 72
-00:03:18,964 --> 00:03:21,124
+00:03:21,364 --> 00:03:23,524
 Or shipments that nobody ever billed.
 
 73
-00:03:21,961 --> 00:03:24,321
+00:03:24,361 --> 00:03:26,721
 But be careful about
 which table comes first.
 
 74
-00:03:24,321 --> 00:03:27,861
+00:03:26,721 --> 00:03:30,261
 Put the invoices first, and
 you keep every invoice.
 
 75
-00:03:27,961 --> 00:03:30,141
+00:03:30,361 --> 00:03:32,541
 That's how we found the
 one with no customer.
 
 76
-00:03:30,141 --> 00:03:32,921
+00:03:32,541 --> 00:03:35,321
 We lost Sun Bear, but we
 weren't looking for a customer.
 
 77
-00:03:33,021 --> 00:03:36,801
+00:03:35,421 --> 00:03:39,201
 Put the customers first, and you
 keep every customer instead.
 
 78
-00:03:36,921 --> 00:03:40,001
+00:03:39,321 --> 00:03:42,401
 Now you find Sun Bear,
 who has no invoices.
 
 79
-00:03:40,001 --> 00:03:42,441
+00:03:42,401 --> 00:03:44,841
 But our $4,000 is gone again.
 
 80
-00:03:42,721 --> 00:03:44,181
+00:03:45,121 --> 00:03:46,581
 And there's a trap in this one.
 
 81
-00:03:44,321 --> 00:03:48,281
+00:03:46,721 --> 00:03:50,681
 Let's take all of Bear's invoices this
 time, and not only the open ones.
 
 82
-00:03:48,281 --> 00:03:49,641
+00:03:50,681 --> 00:03:52,041
 There are eight of them.
 
 83
-00:03:49,641 --> 00:03:52,441
+00:03:52,041 --> 00:03:54,841
 Start from the customers,
 and eight rows come back.
 
 84
-00:03:52,441 --> 00:03:53,941
+00:03:54,841 --> 00:03:56,341
 So the count looks perfect.
 
 85
-00:03:54,081 --> 00:04:03,001
+00:03:56,481 --> 00:04:05,401
 But these rows add up to $127,500,
 and the invoice table says $131,500.
 
 86
-00:04:03,001 --> 00:04:03,921
+00:04:05,401 --> 00:04:06,321
 What happened?
 
 87
-00:04:04,161 --> 00:04:07,091
+00:04:06,561 --> 00:04:09,491
 One of the eight rows is Sun
 Bear, with nothing in it,
 
 88
-00:04:07,091 --> 00:04:09,281
+00:04:09,491 --> 00:04:11,681
 and it hides the row that we lost.
 
 89
-00:04:09,281 --> 00:04:11,261
+00:04:11,681 --> 00:04:13,661
 So check the count and the total.
 
 90
-00:04:11,421 --> 00:04:13,301
+00:04:13,821 --> 00:04:15,701
 One of them can agree by accident.
 
 91
-00:04:14,179 --> 00:04:17,271
+00:04:16,579 --> 00:04:19,671
 There's one more way to lose
 a row, and it's easy to miss.
 
 92
-00:04:17,371 --> 00:04:21,031
+00:04:19,771 --> 00:04:23,431
 Say that you want every customer,
 along with any open invoices.
 
 93
-00:04:21,031 --> 00:04:23,851
+00:04:23,431 --> 00:04:26,251
 So you use a left join,
 with the customers first.
 
 94
-00:04:24,031 --> 00:04:26,431
+00:04:26,431 --> 00:04:28,831
 Then you ask for the open ones at the end.
 
 95
-00:04:26,651 --> 00:04:28,291
+00:04:29,051 --> 00:04:30,691
 And Sun Bear disappears.
 
 96
-00:04:28,291 --> 00:04:33,031
+00:04:30,691 --> 00:04:35,431
 Its status is null, and null isn't
 open, so that last line throws it out.
 
 97
-00:04:33,451 --> 00:04:35,951
+00:04:35,851 --> 00:04:38,351
 You wrote a left join,
 and you got an inner one.
 
 98
-00:04:35,951 --> 00:04:40,111
+00:04:38,351 --> 00:04:42,511
 The fix is to move the condition up,
 into the part that does the matching.
 
 99
-00:04:40,251 --> 00:04:44,491
+00:04:42,651 --> 00:04:46,891
 Now it only decides which invoices
 match, and every customer stays.
 
 100
-00:04:45,387 --> 00:04:47,227
+00:04:47,787 --> 00:04:49,627
 So far, we've been losing rows.
 
 101
-00:04:47,227 --> 00:04:48,807
+00:04:49,627 --> 00:04:51,207
 A join can add them, too.
 
 102
-00:04:48,907 --> 00:04:53,007
+00:04:51,307 --> 00:04:55,407
 Say that Bear keeps a table of contacts,
 and it has two people at Grizzly.
 
 103
-00:04:53,167 --> 00:04:56,980
+00:04:55,567 --> 00:04:59,380
 Join the invoices to that, and every
 Grizzly invoice comes back twice,
 
 104
-00:04:56,980 --> 00:04:58,507
+00:04:59,380 --> 00:05:00,907
 once for each person.
 
 105
-00:04:58,947 --> 00:05:03,127
+00:05:01,347 --> 00:05:05,527
 $75,000 turns into $150,000.
 
 106
-00:05:03,127 --> 00:05:06,967
+00:05:05,527 --> 00:05:09,367
 And it gets worse if you leave out
 the line that says which rows match.
 
 107
-00:05:07,287 --> 00:05:10,587
+00:05:09,687 --> 00:05:12,987
 Then the database pairs every
 invoice with every customer.
 
 108
-00:05:10,587 --> 00:05:13,767
+00:05:12,987 --> 00:05:16,167
 Eight invoices and five
 customers make 40 rows,
 
 109
-00:05:13,767 --> 00:05:16,247
+00:05:16,167 --> 00:05:18,647
 and the total is five times too high.
 
 110
-00:05:16,247 --> 00:05:18,127
+00:05:18,647 --> 00:05:20,527
 That's called a Cartesian product.
 
 111
-00:05:18,407 --> 00:05:19,427
+00:05:20,807 --> 00:05:21,827
 How do you catch it?
 
 112
-00:05:19,427 --> 00:05:20,307
+00:05:21,827 --> 00:05:22,707
 The same way.
 
 113
-00:05:20,307 --> 00:05:22,827
+00:05:22,707 --> 00:05:25,227
 Compare the count and the
 total with the source.
 
 114
-00:05:23,752 --> 00:05:25,932
+00:05:26,152 --> 00:05:28,332
 So here's what to remember for the exam.
 
 115
-00:05:25,932 --> 00:05:28,512
+00:05:28,332 --> 00:05:30,912
 An inner join keeps only what matches.
 
 116
-00:05:28,512 --> 00:05:31,212
+00:05:30,912 --> 00:05:33,612
 A left join keeps everything
 in the first table.
 
 117
-00:05:31,212 --> 00:05:33,119
+00:05:33,612 --> 00:05:35,519
 A right join keeps
 everything in the second,
 
 118
-00:05:33,119 --> 00:05:35,512
+00:05:35,519 --> 00:05:37,912
 so it's the same thing
 with the tables swapped.
 
 119
-00:05:35,512 --> 00:05:38,272
+00:05:37,912 --> 00:05:40,672
 And a full outer join
 keeps everything in both.
 
 120
-00:05:38,272 --> 00:05:39,681
+00:05:40,672 --> 00:05:42,081
 That's good for a reconciliation,
 
 121
-00:05:39,681 --> 00:05:42,112
+00:05:42,081 --> 00:05:44,512
 where something could be
 missing on either side.
 
 122
-00:05:42,112 --> 00:05:43,292
+00:05:44,512 --> 00:05:45,692
 And whichever one you see,
 
 123
-00:05:43,292 --> 00:05:45,792
+00:05:45,692 --> 00:05:48,192
 compare the count and the
 total with the source.
 
 124
-00:05:46,714 --> 00:05:48,014
+00:05:49,114 --> 00:05:50,414
 Here's one from the chapter.
 
 125
-00:05:48,014 --> 00:05:49,574
+00:05:50,414 --> 00:05:51,974
 It uses the same two tables,
 
 126
-00:05:49,574 --> 00:05:54,014
+00:05:51,974 --> 00:05:56,414
 but this time the analyst wants every
 invoice, and not only the open ones.
 
 127
-00:05:54,014 --> 00:05:55,814
+00:05:56,414 --> 00:05:58,214
 The query runs without an error.
 
 128
-00:05:55,954 --> 00:05:58,334
+00:05:58,354 --> 00:06:00,734
 Which check would show you
 that something's missing?
 
 129
-00:05:58,334 --> 00:06:00,254
+00:06:00,734 --> 00:06:02,654
 Stop the video here, and work it out.
 
 130
-00:06:09,123 --> 00:06:12,539
+00:06:11,523 --> 00:06:14,939
 There are eight invoices, and
 an inner join gives back seven,
 
 131
-00:06:12,539 --> 00:06:14,923
+00:06:14,939 --> 00:06:17,323
 since there's still no customer 199.
 
 132
-00:06:15,023 --> 00:06:18,303
+00:06:17,423 --> 00:06:20,703
 The total drops by the same $4,000.
 
 133
-00:06:18,423 --> 00:06:20,461
+00:06:20,823 --> 00:06:22,861
 So the answer is to compare the count and
 
 134
-00:06:20,461 --> 00:06:22,463
+00:06:22,861 --> 00:06:24,863
 the total with the invoice table.
 
 135
-00:06:22,563 --> 00:06:24,603
+00:06:24,963 --> 00:06:27,003
 What about looking for a name that's null?
 
 136
-00:06:24,603 --> 00:06:26,343
+00:06:27,003 --> 00:06:28,743
 You'd need a left join for that.
 
 137
-00:06:26,503 --> 00:06:29,863
+00:06:28,903 --> 00:06:32,263
 An inner join drops the row,
 so there's no blank to find.
 
 138
-00:06:30,123 --> 00:06:33,363
+00:06:32,523 --> 00:06:35,763
 If you run it again, it
 drops the same row again.
 
 139
-00:06:33,503 --> 00:06:36,993
+00:06:35,903 --> 00:06:39,393
 And every name on the list came from
 the customer table in the first
 
 140
-00:06:36,993 --> 00:06:39,163
+00:06:39,393 --> 00:06:41,563
 place, so that check always passes.
 
 141
-00:06:40,018 --> 00:06:43,178
+00:06:42,418 --> 00:06:45,578
 A query can run perfectly and
 still leave something out.
 
 142
-00:06:43,178 --> 00:06:46,818
+00:06:45,578 --> 00:06:49,218
 So before you use the answer, count
 what went in, and count what came out.
 
 143
-00:06:46,938 --> 00:06:49,227
+00:06:49,338 --> 00:06:51,627
 The full chapter is free on cpabear.com,
 
 144
-00:06:49,227 --> 00:06:52,138
+00:06:51,627 --> 00:06:54,538
 along with practice
 questions on all of this.
 
 145
-00:06:52,358 --> 00:06:55,835
+00:06:54,758 --> 00:06:58,235
 In the next video, we'll look at three
 more queries that ran without an
 
 146
-00:06:55,835 --> 00:06:58,078
+00:06:58,235 --> 00:07:00,478
 error, and find out what each one lost.
 
 147
-00:06:58,078 --> 00:06:58,938
+00:07:00,478 --> 00:07:01,338
 See you there.

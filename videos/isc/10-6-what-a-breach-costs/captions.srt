@@ -1,644 +1,644 @@
 1
-00:00:00,635 --> 00:00:03,333
+00:00:03,035 --> 00:00:05,733
 It's budget day at Bear
 Co. Marketing wants money,
 
 2
-00:00:03,333 --> 00:00:05,255
+00:00:05,733 --> 00:00:07,655
 and it can show you a chart.
 
 3
-00:00:05,255 --> 00:00:08,475
+00:00:07,655 --> 00:00:10,875
 The warehouse wants a new roof, and
 you can go and look at the old one.
 
 4
-00:00:08,655 --> 00:00:10,595
+00:00:11,055 --> 00:00:12,995
 Then the head of security stands up.
 
 5
-00:00:10,595 --> 00:00:13,255
+00:00:12,995 --> 00:00:15,655
 She wants $50,000 a year.
 
 6
-00:00:13,255 --> 00:00:15,495
+00:00:15,655 --> 00:00:17,895
 And if it works, nothing happens.
 
 7
-00:00:15,675 --> 00:00:20,495
+00:00:18,075 --> 00:00:22,895
 So the CFO asks, how do I
 know that it's worth $50,000?
 
 8
-00:00:20,495 --> 00:00:23,215
+00:00:22,895 --> 00:00:25,615
 That's a fair question, and
 there's a way to answer it.
 
 9
-00:00:23,215 --> 00:00:26,815
+00:00:25,615 --> 00:00:29,215
 In this video, we'll put a price
 on a breach before it happens.
 
 10
-00:00:26,815 --> 00:00:28,670
+00:00:29,215 --> 00:00:31,070
 Then we'll look at one that did happen,
 
 11
-00:00:28,670 --> 00:00:31,435
+00:00:31,070 --> 00:00:33,835
 and at a bill that the
 insurance company sent back.
 
 12
-00:00:32,376 --> 00:00:34,536
+00:00:34,776 --> 00:00:36,936
 So what does a breach cost?
 
 13
-00:00:34,536 --> 00:00:38,576
+00:00:36,936 --> 00:00:40,976
 Here's a company that lost the
 payment records of 200,000 customers.
 
 14
-00:00:38,576 --> 00:00:40,018
+00:00:40,976 --> 00:00:42,418
 It had to write to all of them,
 
 15
-00:00:40,018 --> 00:00:42,196
+00:00:42,418 --> 00:00:44,596
 and pay for somebody
 to watch their credit.
 
 16
-00:00:42,196 --> 00:00:43,976
+00:00:44,596 --> 00:00:46,376
 That's $2 million.
 
 17
-00:00:43,976 --> 00:00:47,416
+00:00:46,376 --> 00:00:49,816
 It had to find out what happened, and
 that's another million and a half.
 
 18
-00:00:47,416 --> 00:00:51,136
+00:00:49,816 --> 00:00:53,536
 So $3.5 million, only to clean up.
 
 19
-00:00:51,496 --> 00:00:54,356
+00:00:53,896 --> 00:00:56,756
 Then a regulator fined it $3 million.
 
 20
-00:00:54,356 --> 00:00:55,696
+00:00:56,756 --> 00:00:58,096
 You could've guessed all of that.
 
 21
-00:00:55,696 --> 00:00:58,880
+00:00:58,096 --> 00:01:01,280
 But over the next two years,
 people went somewhere else,
 
 22
-00:00:58,880 --> 00:01:01,236
+00:01:01,280 --> 00:01:03,636
 and that cost more than $5 million.
 
 23
-00:01:01,236 --> 00:01:03,176
+00:01:03,636 --> 00:01:05,576
 Nobody sends you a bill for that one.
 
 24
-00:01:03,176 --> 00:01:04,756
+00:01:05,576 --> 00:01:07,156
 And there's more that's hard to see.
 
 25
-00:01:04,756 --> 00:01:08,005
+00:01:07,156 --> 00:01:10,405
 Your systems are down, your people
 aren't doing their own jobs,
 
 26
-00:01:08,005 --> 00:01:10,436
+00:01:10,405 --> 00:01:12,836
 and your insurance costs more next year.
 
 27
-00:01:11,265 --> 00:01:13,405
+00:01:13,665 --> 00:01:15,805
 Now put a price on it before it happens.
 
 28
-00:01:13,405 --> 00:01:15,505
+00:01:15,805 --> 00:01:17,905
 A breach is big, and it's rare.
 
 29
-00:01:15,505 --> 00:01:17,345
+00:01:17,905 --> 00:01:19,745
 So do what you'd do with a roof.
 
 30
-00:01:17,445 --> 00:01:20,466
+00:01:19,845 --> 00:01:22,866
 If a roof costs $20,000,
 and it lasts 20 years,
 
 31
-00:01:20,466 --> 00:01:25,145
+00:01:22,866 --> 00:01:27,545
 it's costing you $1,000 a year, even
 in a year when it doesn't leak.
 
 32
-00:01:25,425 --> 00:01:29,605
+00:01:27,825 --> 00:01:32,005
 Bear says that its customer
 database is worth $4 million.
 
 33
-00:01:29,605 --> 00:01:31,985
+00:01:32,005 --> 00:01:34,385
 It thinks that a breach
 would cost half of that.
 
 34
-00:01:31,985 --> 00:01:34,645
+00:01:34,385 --> 00:01:37,045
 So one breach costs $2 million.
 
 35
-00:01:34,645 --> 00:01:37,125
+00:01:37,045 --> 00:01:39,525
 That's called the single loss expectancy.
 
 36
-00:01:37,125 --> 00:01:38,145
+00:01:39,525 --> 00:01:40,545
 And how often?
 
 37
-00:01:38,145 --> 00:01:42,465
+00:01:40,545 --> 00:01:44,865
 Bear thinks once in 10 years, so
 that's a tenth of a breach each year.
 
 38
-00:01:42,465 --> 00:01:44,325
+00:01:44,865 --> 00:01:46,725
 That comes to $200,000 a year,
 
 39
-00:01:44,325 --> 00:01:47,545
+00:01:46,725 --> 00:01:49,945
 and it's called the
 annualized loss expectancy.
 
 40
-00:01:47,645 --> 00:01:50,085
+00:01:50,045 --> 00:01:52,485
 No year will ever cost exactly that.
 
 41
-00:01:50,085 --> 00:01:52,385
+00:01:52,485 --> 00:01:54,785
 It's an estimate, and the
 parts of it are guesses.
 
 42
-00:01:52,385 --> 00:01:55,925
+00:01:54,785 --> 00:01:58,325
 But now it's in the same
 units as the $50,000.
 
 43
-00:01:56,794 --> 00:02:00,254
+00:01:59,194 --> 00:02:02,654
 So without the control,
 it's $200,000 a year.
 
 44
-00:02:00,254 --> 00:02:02,174
+00:02:02,654 --> 00:02:04,574
 What does the head of
 security want to buy?
 
 45
-00:02:02,174 --> 00:02:03,868
+00:02:04,574 --> 00:02:06,268
 She wants to encrypt the database,
 
 46
-00:02:03,868 --> 00:02:07,074
+00:02:06,268 --> 00:02:09,474
 and she wants a tool that
 watches what leaves the laptops.
 
 47
-00:02:07,194 --> 00:02:10,386
+00:02:09,594 --> 00:02:12,786
 She thinks that a breach would
 then come once in 25 years,
 
 48
-00:02:10,386 --> 00:02:11,814
+00:02:12,786 --> 00:02:14,214
 and not once in 10.
 
 49
-00:02:11,974 --> 00:02:15,074
+00:02:14,374 --> 00:02:17,474
 That takes the loss
 down to $80,000 a year.
 
 50
-00:02:15,074 --> 00:02:17,574
+00:02:17,474 --> 00:02:19,974
 The control costs $50,000.
 
 51
-00:02:17,574 --> 00:02:21,674
+00:02:19,974 --> 00:02:24,074
 And what's left is $70,000 a
 year that Bear is better off.
 
 52
-00:02:21,674 --> 00:02:23,454
+00:02:24,074 --> 00:02:25,854
 That's her answer to the CFO.
 
 53
-00:02:23,454 --> 00:02:24,894
+00:02:25,854 --> 00:02:27,294
 It isn't, trust me.
 
 54
-00:02:25,014 --> 00:02:27,894
+00:02:27,414 --> 00:02:30,294
 It's, spend 50, and save 120.
 
 55
-00:02:28,698 --> 00:02:30,178
+00:02:31,098 --> 00:02:32,578
 Now a salesperson calls.
 
 56
-00:02:30,178 --> 00:02:31,538
+00:02:32,578 --> 00:02:33,938
 He's got a better tool.
 
 57
-00:02:31,538 --> 00:02:35,244
+00:02:33,938 --> 00:02:37,644
 It's $150,000 a year, and with that one,
 
 58
-00:02:35,244 --> 00:02:37,798
+00:02:37,644 --> 00:02:40,198
 a breach comes only once in 50 years.
 
 59
-00:02:37,958 --> 00:02:40,558
+00:02:40,358 --> 00:02:42,958
 One breach still costs $2 million.
 
 60
-00:02:40,558 --> 00:02:41,598
+00:02:42,958 --> 00:02:43,998
 Should Bear buy it?
 
 61
-00:02:41,598 --> 00:02:43,458
+00:02:43,998 --> 00:02:45,858
 Stop the video, and work it out.
 
 62
-00:02:51,192 --> 00:02:53,864
+00:02:53,592 --> 00:02:56,264
 You start from the same $200,000.
 
 63
-00:02:53,864 --> 00:02:59,884
+00:02:56,264 --> 00:03:02,284
 Once in 50 years is 0.02 a year, so
 the loss that's left is $40,000.
 
 64
-00:02:59,884 --> 00:03:01,184
+00:03:02,284 --> 00:03:03,584
 That's half of hers.
 
 65
-00:03:01,184 --> 00:03:03,024
+00:03:03,584 --> 00:03:05,424
 But look at what it costs.
 
 66
-00:03:03,024 --> 00:03:05,024
+00:03:05,424 --> 00:03:07,424
 $150,000.
 
 67
-00:03:05,024 --> 00:03:08,944
+00:03:07,424 --> 00:03:11,344
 Her plan's worth $70,000 a
 year, and his is worth 10.
 
 68
-00:03:09,104 --> 00:03:10,304
+00:03:11,504 --> 00:03:12,704
 It is a better tool.
 
 69
-00:03:10,304 --> 00:03:12,004
+00:03:12,704 --> 00:03:14,404
 It just isn't a better deal.
 
 70
-00:03:12,925 --> 00:03:15,985
+00:03:15,325 --> 00:03:18,385
 Bear's still got a risk of $80,000 a year.
 
 71
-00:03:15,985 --> 00:03:17,445
+00:03:18,385 --> 00:03:19,845
 What can it do with that?
 
 72
-00:03:17,445 --> 00:03:19,045
+00:03:19,845 --> 00:03:21,445
 COSO has five answers.
 
 73
-00:03:19,045 --> 00:03:20,585
+00:03:21,445 --> 00:03:22,985
 It's already reduced the risk.
 
 74
-00:03:20,585 --> 00:03:23,005
+00:03:22,985 --> 00:03:25,405
 It can share it, and
 that's what insurance is.
 
 75
-00:03:23,005 --> 00:03:25,325
+00:03:25,405 --> 00:03:27,725
 Some companies call that transferring it.
 
 76
-00:03:25,325 --> 00:03:26,482
+00:03:27,725 --> 00:03:28,882
 It can accept what's left,
 
 77
-00:03:26,482 --> 00:03:29,325
+00:03:28,882 --> 00:03:31,725
 if that's no more than the
 board is willing to live with.
 
 78
-00:03:29,525 --> 00:03:32,425
+00:03:31,925 --> 00:03:34,825
 It could avoid it, and stop
 keeping the data at all.
 
 79
-00:03:32,565 --> 00:03:34,720
+00:03:34,965 --> 00:03:37,120
 And sometimes a company
 goes the other way,
 
 80
-00:03:34,720 --> 00:03:36,845
+00:03:37,120 --> 00:03:39,245
 and takes on more risk on purpose.
 
 81
-00:03:36,845 --> 00:03:39,825
+00:03:39,245 --> 00:03:42,225
 Say that it starts an app,
 because the sales are worth it.
 
 82
-00:03:39,825 --> 00:03:41,485
+00:03:42,225 --> 00:03:43,885
 That's called pursuing it.
 
 83
-00:03:42,389 --> 00:03:43,849
+00:03:44,789 --> 00:03:46,249
 So say you've shared it.
 
 84
-00:03:43,849 --> 00:03:48,389
+00:03:46,249 --> 00:03:50,789
 Now meet Polar, which bought a cyber
 policy with a limit of $5 million.
 
 85
-00:03:48,529 --> 00:03:50,922
+00:03:50,929 --> 00:03:53,322
 One Monday, there's ransomware
 on its accounting systems,
 
 86
-00:03:50,922 --> 00:03:52,189
+00:03:53,322 --> 00:03:54,589
 and the bills come in.
 
 87
-00:03:52,189 --> 00:03:53,289
+00:03:54,589 --> 00:03:55,689
 There are two kinds.
 
 88
-00:03:53,289 --> 00:03:54,409
+00:03:55,689 --> 00:03:56,809
 Some are Polar's own.
 
 89
-00:03:54,409 --> 00:03:56,463
+00:03:56,809 --> 00:03:58,863
 It pays somebody to
 find out what happened,
 
 90
-00:03:56,463 --> 00:03:58,529
+00:03:58,863 --> 00:04:00,929
 and it loses money while it's closed.
 
 91
-00:03:58,529 --> 00:04:00,029
+00:04:00,929 --> 00:04:02,429
 That's first-party cover.
 
 92
-00:04:00,029 --> 00:04:01,509
+00:04:02,429 --> 00:04:03,909
 And some come from outside.
 
 93
-00:04:01,509 --> 00:04:04,369
+00:04:03,909 --> 00:04:06,769
 Customers sue, or a
 regulator opens a case.
 
 94
-00:04:04,369 --> 00:04:06,029
+00:04:06,769 --> 00:04:08,429
 That's third-party cover.
 
 95
-00:04:06,129 --> 00:04:07,609
+00:04:08,529 --> 00:04:10,009
 Don't ask who it helps.
 
 96
-00:04:07,609 --> 00:04:09,189
+00:04:10,009 --> 00:04:11,589
 Ask who's making the demand.
 
 97
-00:04:10,028 --> 00:04:12,095
+00:04:12,428 --> 00:04:14,495
 Here's what Polar sent to its insurer.
 
 98
-00:04:12,095 --> 00:04:18,075
+00:04:14,495 --> 00:04:20,475
 $250,000 for the investigation, and
 $150,000 for the letters to customers.
 
 99
-00:04:18,075 --> 00:04:21,175
+00:04:20,475 --> 00:04:23,575
 And $800,000 for the
 business that it lost.
 
 100
-00:04:21,175 --> 00:04:23,175
+00:04:23,575 --> 00:04:25,575
 The insurer paid all three.
 
 101
-00:04:23,175 --> 00:04:25,235
+00:04:25,575 --> 00:04:27,635
 Then there's what it cost
 to get the data back.
 
 102
-00:04:25,235 --> 00:04:27,815
+00:04:27,635 --> 00:04:30,215
 Say that's another $400,000.
 
 103
-00:04:27,815 --> 00:04:30,195
+00:04:30,215 --> 00:04:32,595
 The insurer sent that one back.
 
 104
-00:04:30,195 --> 00:04:30,715
+00:04:32,595 --> 00:04:33,115
 Why?
 
 105
-00:04:31,865 --> 00:04:34,994
+00:04:34,265 --> 00:04:37,394
 Because the policy said that Polar
 had to keep offline backups,
 
 106
-00:04:34,994 --> 00:04:36,205
+00:04:37,394 --> 00:04:38,605
 and Polar hadn't.
 
 107
-00:04:36,205 --> 00:04:39,045
+00:04:38,605 --> 00:04:41,445
 So it paid for a policy,
 and it didn't do its half.
 
 108
-00:04:39,245 --> 00:04:41,709
+00:04:41,645 --> 00:04:44,109
 If you're checking a company
 that has one of these,
 
 109
-00:04:41,709 --> 00:04:43,625
+00:04:44,109 --> 00:04:46,025
 read it like a list of controls.
 
 110
-00:04:43,765 --> 00:04:45,125
+00:04:46,165 --> 00:04:47,525
 Does it ask for backups?
 
 111
-00:04:45,125 --> 00:04:46,125
+00:04:47,525 --> 00:04:48,525
 Go and see them.
 
 112
-00:04:46,125 --> 00:04:47,725
+00:04:48,525 --> 00:04:50,125
 Does it want to be told right away?
 
 113
-00:04:47,725 --> 00:04:49,485
+00:04:50,125 --> 00:04:51,885
 See if that's in the response plan.
 
 114
-00:04:49,645 --> 00:04:52,985
+00:04:52,045 --> 00:04:55,385
 And remember that insurance shares
 the bill, and not the blame.
 
 115
-00:04:53,125 --> 00:04:56,085
+00:04:55,525 --> 00:04:58,485
 It's still Polar that has
 to answer to its customers.
 
 116
-00:04:56,957 --> 00:04:58,337
+00:04:59,357 --> 00:05:00,737
 So let's put that together.
 
 117
-00:04:58,337 --> 00:05:00,383
+00:05:00,737 --> 00:05:02,783
 For one breach, take
 what the thing is worth,
 
 118
-00:05:00,383 --> 00:05:02,137
+00:05:02,783 --> 00:05:04,537
 and the share that you'd lose.
 
 119
-00:05:02,137 --> 00:05:05,157
+00:05:04,537 --> 00:05:07,557
 For one year, multiply that
 by how often it happens.
 
 120
-00:05:05,257 --> 00:05:08,857
+00:05:07,657 --> 00:05:11,257
 A control's worth it if it takes
 more off that number than it costs.
 
 121
-00:05:08,857 --> 00:05:11,957
+00:05:11,257 --> 00:05:14,357
 Then in the policy,
 first-party is your own bills,
 
 122
-00:05:11,957 --> 00:05:14,485
+00:05:14,357 --> 00:05:16,885
 and third-party is what
 somebody else wants from you.
 
 123
-00:05:15,185 --> 00:05:16,701
+00:05:17,585 --> 00:05:19,101
 Here's one from the practice set.
 
 124
-00:05:16,701 --> 00:05:21,121
+00:05:19,101 --> 00:05:23,521
 Kodiak lost the records of 8,000
 customers, and it's got four bills.
 
 125
-00:05:21,121 --> 00:05:23,561
+00:05:23,521 --> 00:05:25,961
 For each one, ask who's making the demand.
 
 126
-00:05:23,561 --> 00:05:25,581
+00:05:25,961 --> 00:05:27,981
 Stop the video here, and work it out.
 
 127
-00:05:34,483 --> 00:05:37,443
+00:05:36,883 --> 00:05:39,843
 Three of these are things that
 Kodiak decided to pay for,
 
 128
-00:05:37,443 --> 00:05:39,503
+00:05:39,843 --> 00:05:41,903
 and one is somebody coming after it.
 
 129
-00:05:39,603 --> 00:05:42,203
+00:05:42,003 --> 00:05:44,603
 Credit monitoring is the
 one that gets people.
 
 130
-00:05:42,203 --> 00:05:44,563
+00:05:44,603 --> 00:05:46,963
 It's for the customers,
 so it sounds like theirs.
 
 131
-00:05:44,563 --> 00:05:45,923
+00:05:46,963 --> 00:05:48,323
 But they didn't demand it.
 
 132
-00:05:45,923 --> 00:05:47,183
+00:05:48,323 --> 00:05:49,583
 Kodiak offered it.
 
 133
-00:05:47,183 --> 00:05:49,963
+00:05:49,583 --> 00:05:52,363
 The lawyers are giving Kodiak
 advice, because it asked,
 
 134
-00:05:49,963 --> 00:05:52,423
+00:05:52,363 --> 00:05:54,823
 and Kodiak hired the firm
 that's looking into it.
 
 135
-00:05:52,583 --> 00:05:53,883
+00:05:54,983 --> 00:05:56,283
 Then there's the regulator.
 
 136
-00:05:53,883 --> 00:05:57,523
+00:05:56,283 --> 00:05:59,923
 It opened a case against Kodiak,
 and Kodiak has to defend itself.
 
 137
-00:05:57,523 --> 00:06:00,243
+00:05:59,923 --> 00:06:02,643
 That's a claim from outside,
 so it's third-party.
 
 138
-00:06:01,033 --> 00:06:04,278
+00:06:03,433 --> 00:06:06,678
 So the next time somebody asks for
 money so that nothing happens,
 
 139
-00:06:04,278 --> 00:06:06,153
+00:06:06,678 --> 00:06:08,553
 ask what the nothing is worth.
 
 140
-00:06:06,273 --> 00:06:08,558
+00:06:08,673 --> 00:06:10,958
 The full chapter is free on cpabear.com,
 
 141
-00:06:08,558 --> 00:06:12,413
+00:06:10,958 --> 00:06:14,813
 along with practice questions
 and a simulation on all of this.
 
 142
-00:06:12,753 --> 00:06:15,319
+00:06:15,153 --> 00:06:17,719
 In the next video, it's 10
 o'clock on a Monday morning,
 
 143
-00:06:15,319 --> 00:06:17,933
+00:06:17,719 --> 00:06:20,333
 and a hospital finds out
 that it's been robbed.
 
 144
-00:06:17,933 --> 00:06:19,690
+00:06:20,333 --> 00:06:22,090
 From that minute, three clocks start,
 
 145
-00:06:19,690 --> 00:06:21,833
+00:06:22,090 --> 00:06:24,233
 and they don't run out on the same day.
 
 146
-00:06:21,833 --> 00:06:22,733
+00:06:24,233 --> 00:06:25,133
 See you there.

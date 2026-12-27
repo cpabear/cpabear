@@ -1,656 +1,656 @@
 1
-00:00:00,606 --> 00:00:04,746
+00:00:03,006 --> 00:00:07,146
 It's 4:40 on a Friday, and Fern
 already has one arm in her coat.
 
 2
-00:00:04,746 --> 00:00:06,626
+00:00:07,146 --> 00:00:09,026
 She pays the bills at Kodiak Corp.
 
 3
-00:00:06,806 --> 00:00:08,166
+00:00:09,206 --> 00:00:10,566
 Then an email comes in.
 
 4
-00:00:08,166 --> 00:00:10,746
+00:00:10,566 --> 00:00:13,146
 It's from Dana Brook, the
 chief financial officer.
 
 5
-00:00:10,966 --> 00:00:15,046
+00:00:13,366 --> 00:00:17,446
 Kodiak's buying a building in
 Ohio, the deposit's $86,000,
 
 6
-00:00:15,046 --> 00:00:17,066
+00:00:17,446 --> 00:00:19,466
 and it has to go out before 5.
 
 7
-00:00:17,066 --> 00:00:19,286
+00:00:19,466 --> 00:00:21,686
 Fern's heard people talking about Ohio.
 
 8
-00:00:19,286 --> 00:00:20,986
+00:00:21,686 --> 00:00:23,386
 So would you send the money?
 
 9
-00:00:22,168 --> 00:00:25,408
+00:00:24,568 --> 00:00:27,808
 If you're thinking that it depends
 on the email, that's the trap.
 
 10
-00:00:25,408 --> 00:00:28,428
+00:00:27,808 --> 00:00:30,828
 In this video, we'll find everything
 that's wrong with this one.
 
 11
-00:00:28,428 --> 00:00:30,389
+00:00:30,828 --> 00:00:32,789
 Then we'll take all of those clues away,
 
 12
-00:00:30,389 --> 00:00:32,608
+00:00:32,789 --> 00:00:35,008
 and find the control that still works.
 
 13
-00:00:33,513 --> 00:00:34,513
+00:00:35,913 --> 00:00:36,913
 Here's the whole thing.
 
 14
-00:00:34,513 --> 00:00:37,593
+00:00:36,913 --> 00:00:39,993
 Before I say anything, read
 it, and see what bothers you.
 
 15
-00:00:43,310 --> 00:00:44,490
+00:00:45,710 --> 00:00:46,890
 Start with the address.
 
 16
-00:00:44,490 --> 00:00:45,470
+00:00:46,890 --> 00:00:47,870
 The name's right.
 
 17
-00:00:45,470 --> 00:00:48,909
+00:00:47,870 --> 00:00:51,309
 But everybody at Kodiak has an
 address that ends in kodiak.example,
 
 18
-00:00:48,909 --> 00:00:51,170
+00:00:51,309 --> 00:00:53,570
 and this one ends in something else.
 
 19
-00:00:51,170 --> 00:00:52,470
+00:00:53,570 --> 00:00:54,870
 Then there's the bank account.
 
 20
-00:00:52,470 --> 00:00:54,230
+00:00:54,870 --> 00:00:56,630
 Kodiak has never paid it before.
 
 21
-00:00:54,450 --> 00:00:56,050
+00:00:56,850 --> 00:00:58,450
 Now look at the last three lines.
 
 22
-00:00:56,050 --> 00:00:57,410
+00:00:58,450 --> 00:00:59,810
 It has to be today.
 
 23
-00:00:57,410 --> 00:00:58,530
+00:00:59,810 --> 00:01:00,930
 Don't tell anybody.
 
 24
-00:00:58,530 --> 00:00:59,730
+00:01:00,930 --> 00:01:02,130
 And don't call me.
 
 25
-00:00:59,730 --> 00:01:01,610
+00:01:02,130 --> 00:01:04,010
 None of those is strange by itself.
 
 26
-00:01:01,610 --> 00:01:04,170
+00:01:04,010 --> 00:01:06,570
 Bosses are busy, and
 some deals are secret.
 
 27
-00:01:04,170 --> 00:01:06,210
+00:01:06,570 --> 00:01:08,610
 But think about what would stop this.
 
 28
-00:01:06,210 --> 00:01:09,455
+00:01:08,610 --> 00:01:11,855
 Fern could wait until Monday, or
 ask somebody, or pick up the phone,
 
 29
-00:01:09,455 --> 00:01:11,290
+00:01:11,855 --> 00:01:13,690
 and it'd be over in two minutes.
 
 30
-00:01:11,290 --> 00:01:14,830
+00:01:13,690 --> 00:01:17,230
 Those are the three things that
 the email asks her not to do.
 
 31
-00:01:15,632 --> 00:01:19,216
+00:01:18,032 --> 00:01:21,616
 There's a name for this, and there are
 a few more that sound just like it.
 
 32
-00:01:19,216 --> 00:01:20,836
+00:01:21,616 --> 00:01:23,236
 Phishing is the big net.
 
 33
-00:01:20,836 --> 00:01:23,434
+00:01:23,236 --> 00:01:25,834
 The same message goes out
 to a huge number of people,
 
 34
-00:01:23,434 --> 00:01:25,856
+00:01:25,834 --> 00:01:28,256
 and only a few of them have to believe it.
 
 35
-00:01:26,096 --> 00:01:29,048
+00:01:28,496 --> 00:01:31,448
 Spear phishing goes to one
 person, or one company,
 
 36
-00:01:29,048 --> 00:01:30,956
+00:01:31,448 --> 00:01:33,356
 and it uses real details.
 
 37
-00:01:30,956 --> 00:01:34,616
+00:01:33,356 --> 00:01:37,016
 This one knew Fern's name,
 and it knew about Ohio.
 
 38
-00:01:34,876 --> 00:01:38,416
+00:01:37,276 --> 00:01:40,816
 And whaling is spear phishing that's
 aimed at somebody at the top.
 
 39
-00:01:38,416 --> 00:01:40,656
+00:01:40,816 --> 00:01:43,056
 That's the one that catches
 people on the exam.
 
 40
-00:01:41,036 --> 00:01:43,356
+00:01:43,436 --> 00:01:45,756
 A whaling email goes to the boss.
 
 41
-00:01:43,476 --> 00:01:46,376
+00:01:45,876 --> 00:01:48,776
 Fern's email only says
 that it's from the boss.
 
 42
-00:01:46,376 --> 00:01:47,996
+00:01:48,776 --> 00:01:50,396
 So look at what it wants.
 
 43
-00:01:48,296 --> 00:01:51,576
+00:01:50,696 --> 00:01:53,976
 If a message pretends to be
 an executive or a supplier,
 
 44
-00:01:51,576 --> 00:01:54,636
+00:01:53,976 --> 00:01:57,036
 and it wants money sent,
 or bank details changed,
 
 45
-00:01:54,636 --> 00:01:57,036
+00:01:57,036 --> 00:01:59,436
 that's business email compromise.
 
 46
-00:01:57,036 --> 00:01:58,136
+00:01:59,436 --> 00:02:00,536
 That's Fern's.
 
 47
-00:01:59,055 --> 00:02:00,255
+00:02:01,455 --> 00:02:02,655
 Now let's make it harder.
 
 48
-00:02:00,255 --> 00:02:03,295
+00:02:02,655 --> 00:02:05,695
 Say that somebody's broken
 into Dana's real mailbox.
 
 49
-00:02:03,295 --> 00:02:04,615
+00:02:05,695 --> 00:02:07,015
 So the address is right.
 
 50
-00:02:04,615 --> 00:02:05,859
+00:02:07,015 --> 00:02:08,259
 It even sounds like Dana,
 
 51
-00:02:05,859 --> 00:02:08,715
+00:02:08,259 --> 00:02:11,115
 because they can read
 everything that Dana ever sent.
 
 52
-00:02:08,715 --> 00:02:10,775
+00:02:11,115 --> 00:02:13,175
 There's no rush, and there's no secret.
 
 53
-00:02:10,775 --> 00:02:12,515
+00:02:13,175 --> 00:02:14,915
 It even says that she can call.
 
 54
-00:02:12,515 --> 00:02:13,655
+00:02:14,915 --> 00:02:16,055
 What would you mark now?
 
 55
-00:02:15,382 --> 00:02:16,537
+00:02:17,782 --> 00:02:18,937
 There's nothing to mark.
 
 56
-00:02:16,537 --> 00:02:19,097
+00:02:18,937 --> 00:02:21,497
 But say that Fern has a
 funny feeling about it.
 
 57
-00:02:19,097 --> 00:02:21,577
+00:02:21,497 --> 00:02:23,977
 She writes back, and
 asks, is this really you?
 
 58
-00:02:21,577 --> 00:02:22,617
+00:02:23,977 --> 00:02:25,017
 And who gets that?
 
 59
-00:02:22,617 --> 00:02:24,697
+00:02:25,017 --> 00:02:27,097
 The person who's sitting
 in Dana's mailbox.
 
 60
-00:02:24,797 --> 00:02:26,517
+00:02:27,197 --> 00:02:28,917
 They say, yes, it's me.
 
 61
-00:02:26,517 --> 00:02:27,857
+00:02:28,917 --> 00:02:30,257
 Or she picks up the phone.
 
 62
-00:02:27,857 --> 00:02:29,657
+00:02:30,257 --> 00:02:32,057
 She doesn't use a number from the email.
 
 63
-00:02:29,657 --> 00:02:31,917
+00:02:32,057 --> 00:02:34,317
 She uses the one that Kodiak already had.
 
 64
-00:02:32,117 --> 00:02:35,797
+00:02:34,517 --> 00:02:38,197
 That one rings on Dana's desk,
 and Dana says, what deposit?
 
 65
-00:02:36,560 --> 00:02:38,200
+00:02:38,960 --> 00:02:40,600
 It doesn't have to be an email.
 
 66
-00:02:38,200 --> 00:02:41,740
+00:02:40,600 --> 00:02:44,140
 On Monday, they try again, and
 this time the phone rings.
 
 67
-00:02:41,740 --> 00:02:44,420
+00:02:44,140 --> 00:02:46,820
 That's vishing, which is
 short for voice phishing.
 
 68
-00:02:44,420 --> 00:02:46,600
+00:02:46,820 --> 00:02:49,000
 If it's a text message, it's smishing.
 
 69
-00:02:46,600 --> 00:02:49,467
+00:02:49,000 --> 00:02:51,867
 And the story that goes with
 it, about a building in Ohio,
 
 70
-00:02:49,467 --> 00:02:51,120
+00:02:51,867 --> 00:02:53,520
 is there to win your trust.
 
 71
-00:02:51,120 --> 00:02:53,920
+00:02:53,520 --> 00:02:56,320
 Making up a story like
 that is called pretexting.
 
 72
-00:02:53,920 --> 00:02:55,460
+00:02:56,320 --> 00:02:57,860
 Then there's the video call.
 
 73
-00:02:55,460 --> 00:02:57,480
+00:02:57,860 --> 00:02:59,880
 On Tuesday, Fern joins one.
 
 74
-00:02:57,480 --> 00:03:00,136
+00:02:59,880 --> 00:03:02,536
 Dana's there, with two people
 from the legal department,
 
 75
-00:03:00,136 --> 00:03:02,520
+00:03:02,536 --> 00:03:04,920
 and all three of them
 tell her to go ahead.
 
 76
-00:03:02,520 --> 00:03:03,620
+00:03:04,920 --> 00:03:06,020
 None of them is real.
 
 77
-00:03:03,620 --> 00:03:06,640
+00:03:06,020 --> 00:03:09,040
 They were made by AI, and
 that's called a deepfake.
 
 78
-00:03:06,640 --> 00:03:08,460
+00:03:09,040 --> 00:03:10,860
 Could you train Fern to spot it?
 
 79
-00:03:08,460 --> 00:03:09,040
+00:03:10,860 --> 00:03:11,440
 Maybe.
 
 80
-00:03:09,040 --> 00:03:11,120
+00:03:11,440 --> 00:03:13,520
 But a good one can get past anybody.
 
 81
-00:03:11,120 --> 00:03:12,600
+00:03:13,520 --> 00:03:15,000
 So don't make her look harder.
 
 82
-00:03:12,600 --> 00:03:15,400
+00:03:15,000 --> 00:03:17,800
 The number on file still
 goes to the real Dana.
 
 83
-00:03:16,297 --> 00:03:18,237
+00:03:18,697 --> 00:03:20,637
 So here's what Kodiak should do.
 
 84
-00:03:18,237 --> 00:03:20,840
+00:03:20,637 --> 00:03:23,240
 It stops asking whether
 the message looks real,
 
 85
-00:03:20,840 --> 00:03:23,137
+00:03:23,240 --> 00:03:25,537
 and it asks what the message wants.
 
 86
-00:03:23,357 --> 00:03:26,907
+00:03:25,757 --> 00:03:29,307
 If the money's going to somebody new,
 or the bank account has changed,
 
 87
-00:03:26,907 --> 00:03:30,057
+00:03:29,307 --> 00:03:32,457
 or it's a wire that can't
 wait, it goes down this path.
 
 88
-00:03:30,337 --> 00:03:31,897
+00:03:32,737 --> 00:03:34,297
 It doesn't matter who it's from.
 
 89
-00:03:32,077 --> 00:03:36,057
+00:03:34,477 --> 00:03:38,457
 Somebody calls, at a number that
 Kodiak had before the message came.
 
 90
-00:03:36,297 --> 00:03:38,257
+00:03:38,697 --> 00:03:40,657
 A second person has to approve it.
 
 91
-00:03:38,257 --> 00:03:39,357
+00:03:40,657 --> 00:03:41,757
 And then it can go.
 
 92
-00:03:39,517 --> 00:03:40,937
+00:03:41,917 --> 00:03:43,337
 That takes ten minutes.
 
 93
-00:03:41,137 --> 00:03:44,514
+00:03:43,537 --> 00:03:46,914
 Training still matters, because it's
 how people learn to notice these,
 
 94
-00:03:44,514 --> 00:03:45,817
+00:03:46,914 --> 00:03:48,217
 and to report them.
 
 95
-00:03:45,997 --> 00:03:49,357
+00:03:48,397 --> 00:03:51,757
 But training only works if
 Fern's right every time.
 
 96
-00:03:49,557 --> 00:03:51,597
+00:03:51,957 --> 00:03:53,997
 This works on the day that she isn't.
 
 97
-00:03:52,484 --> 00:03:54,044
+00:03:54,884 --> 00:03:56,444
 Now you're the auditor.
 
 98
-00:03:54,044 --> 00:03:56,444
+00:03:56,444 --> 00:03:58,844
 Kodiak says that it calls back every time.
 
 99
-00:03:56,444 --> 00:03:57,424
+00:03:58,844 --> 00:03:59,824
 How do you check?
 
 100
-00:03:57,424 --> 00:03:58,977
+00:03:59,824 --> 00:04:01,377
 If you ask for a list of the calls,
 
 101
-00:03:58,977 --> 00:04:01,104
+00:04:01,377 --> 00:04:03,504
 you'll get the calls that somebody made.
 
 102
-00:04:01,224 --> 00:04:03,124
+00:04:03,624 --> 00:04:05,524
 So start from the other end.
 
 103
-00:04:03,124 --> 00:04:06,226
+00:04:05,524 --> 00:04:08,626
 Ask the system for every bank
 account that was added or changed,
 
 104
-00:04:06,226 --> 00:04:08,584
+00:04:08,626 --> 00:04:10,984
 and find out what happened with each one.
 
 105
-00:04:08,704 --> 00:04:09,704
+00:04:11,104 --> 00:04:12,104
 Here are four.
 
 106
-00:04:09,704 --> 00:04:11,224
+00:04:12,104 --> 00:04:13,624
 Two of them should bother you.
 
 107
-00:04:11,224 --> 00:04:12,024
+00:04:13,624 --> 00:04:14,424
 Which two?
 
 108
-00:04:16,814 --> 00:04:18,434
+00:04:19,214 --> 00:04:20,834
 Ridge Tools is the easy one.
 
 109
-00:04:18,434 --> 00:04:19,474
+00:04:20,834 --> 00:04:21,874
 Nobody called.
 
 110
-00:04:19,474 --> 00:04:21,474
+00:04:21,874 --> 00:04:23,874
 And the other one is Maple Print.
 
 111
-00:04:21,474 --> 00:04:24,214
+00:04:23,874 --> 00:04:26,614
 Somebody did call, and somebody said yes.
 
 112
-00:04:24,214 --> 00:04:25,814
+00:04:26,614 --> 00:04:28,214
 But the number came out of the email.
 
 113
-00:04:25,814 --> 00:04:28,674
+00:04:28,214 --> 00:04:31,074
 So whoever wrote the email might
 have picked up the phone, too.
 
 114
-00:04:29,554 --> 00:04:32,894
+00:04:31,954 --> 00:04:35,294
 So when you get one of these,
 sort it out in this order.
 
 115
-00:04:32,894 --> 00:04:33,994
+00:04:35,294 --> 00:04:36,394
 Who does it go to?
 
 116
-00:04:33,994 --> 00:04:35,414
+00:04:36,394 --> 00:04:37,814
 Everybody is phishing.
 
 117
-00:04:35,574 --> 00:04:38,694
+00:04:37,974 --> 00:04:41,094
 One person, with real
 details, is spear phishing.
 
 118
-00:04:38,694 --> 00:04:41,274
+00:04:41,094 --> 00:04:43,674
 And if that person's at
 the top, it's whaling.
 
 119
-00:04:41,394 --> 00:04:44,374
+00:04:43,794 --> 00:04:46,774
 Then, who does it pretend to
 be, and what does it want?
 
 120
-00:04:44,514 --> 00:04:49,394
+00:04:46,914 --> 00:04:51,794
 A boss or a supplier who wants money
 moved is business email compromise.
 
 121
-00:04:49,554 --> 00:04:52,461
+00:04:51,954 --> 00:04:54,861
 Then look at how it came,
 because a call, a text,
 
 122
-00:04:52,461 --> 00:04:55,634
+00:04:54,861 --> 00:04:58,034
 and a fake video each
 have a name of their own.
 
 123
-00:04:55,634 --> 00:04:59,534
+00:04:58,034 --> 00:05:01,934
 And for all of them, somebody calls
 a number that you already had.
 
 124
-00:05:00,483 --> 00:05:01,743
+00:05:02,883 --> 00:05:04,143
 Here's one from the chapter.
 
 125
-00:05:01,743 --> 00:05:05,063
+00:05:04,143 --> 00:05:07,463
 It's a different company, and this
 time the email's from a supplier.
 
 126
-00:05:05,063 --> 00:05:08,403
+00:05:07,463 --> 00:05:10,803
 Before you pick anything, work out
 who's sitting in that mailbox.
 
 127
-00:05:08,403 --> 00:05:10,423
+00:05:10,803 --> 00:05:12,823
 Stop the video here, and work it out.
 
 128
-00:05:19,376 --> 00:05:21,190
+00:05:21,776 --> 00:05:23,590
 Somebody's pretending to be a supplier,
 
 129
-00:05:21,190 --> 00:05:23,676
+00:05:23,590 --> 00:05:26,076
 and wants the payments
 to go to a new account.
 
 130
-00:05:23,776 --> 00:05:27,156
+00:05:26,176 --> 00:05:29,556
 So the first half is
 business email compromise.
 
 131
-00:05:27,156 --> 00:05:28,900
+00:05:29,556 --> 00:05:31,300
 And it's the supplier's real mailbox,
 
 132
-00:05:28,900 --> 00:05:31,136
+00:05:31,300 --> 00:05:33,536
 but the attacker's the one who reads it.
 
 133
-00:05:31,356 --> 00:05:34,076
+00:05:33,756 --> 00:05:36,476
 So you call, at a number
 that was already on file.
 
 134
-00:05:34,316 --> 00:05:37,496
+00:05:36,716 --> 00:05:39,896
 If you reply, you're asking the
 attacker whether it's okay.
 
 135
-00:05:37,736 --> 00:05:41,085
+00:05:40,136 --> 00:05:43,485
 The call's right in this one, but
 whaling is aimed at an executive,
 
 136
-00:05:41,085 --> 00:05:42,716
+00:05:43,485 --> 00:05:45,116
 and this went to a clerk.
 
 137
-00:05:43,096 --> 00:05:45,063
+00:05:45,496 --> 00:05:47,463
 And pharming sends you to a fake website,
 
 138
-00:05:45,063 --> 00:05:47,336
+00:05:47,463 --> 00:05:49,736
 even though you typed the right address.
 
 139
-00:05:47,476 --> 00:05:49,316
+00:05:49,876 --> 00:05:51,716
 Nobody went to a website here.
 
 140
-00:05:50,195 --> 00:05:53,915
+00:05:52,595 --> 00:05:56,315
 So when somebody wants money
 moved, don't study the message.
 
 141
-00:05:53,915 --> 00:05:54,915
+00:05:56,315 --> 00:05:57,315
 Pick up the phone.
 
 142
-00:05:54,915 --> 00:05:57,271
+00:05:57,315 --> 00:05:59,671
 The full chapter is free on cpabear.com,
 
 143
-00:05:57,271 --> 00:06:00,255
+00:05:59,671 --> 00:06:02,655
 along with practice
 questions on all of this.
 
 144
-00:06:00,395 --> 00:06:02,995
+00:06:02,795 --> 00:06:05,395
 In the next video, nobody
 asks for anything.
 
 145
-00:06:02,995 --> 00:06:04,693
+00:06:05,395 --> 00:06:07,093
 There's one office with six computers,
 
 146
-00:06:04,693 --> 00:06:06,995
+00:06:07,093 --> 00:06:09,395
 and something on them
 that shouldn't be there.
 
 147
-00:06:06,995 --> 00:06:09,199
+00:06:09,395 --> 00:06:11,599
 We'll see how it got in,
 four different ways,
 
 148
-00:06:09,199 --> 00:06:11,055
+00:06:11,599 --> 00:06:13,455
 and how far it went each time.
 
 149
-00:06:11,055 --> 00:06:11,875
+00:06:13,455 --> 00:06:14,275
 See you there.

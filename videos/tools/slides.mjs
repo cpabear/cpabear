@@ -1,20 +1,21 @@
-/* Pictures of a built video's slides, for the grid on the site's review page.
+/* Pictures of a built video's slides, for the grids on the site's review pages.
 
        node videos/tools/slides.mjs 2-7-the-indirect-method [slides]
 
-   Writes slides.webp, one picture of them all, three to a row, each 640 by 360
+   Writes slides.webp, one picture of them all, three to a row, each 960 by 540
    and as full as it gets, and slides.json, with each one's name and the seconds
    at which it starts and at which its picture was taken. A name is the scene's
    ID in script.md, then /2, /3, and so on for the scene's later slides; the
-   title card's is "title". build.mjs --sheet saves larger pictures, to look at
-   while you write a video. This is a file of its own because a change to
-   build.mjs makes every video again. */
+   title card's is "title", and the list of the video's parts is "contents".
+   build.mjs --sheet saves larger pictures, to look at while you write a video.
+   This is a file of its own because a change to build.mjs makes every video
+   again. */
 import { writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ROW = 3, WIDTH = 640, HEIGHT = 360;
+const ROW = 3, WIDTH = 960, HEIGHT = 540;
 const folder = join(dirname(fileURLToPath(import.meta.url)), "..", "build", process.argv[2]);
 const out = resolve(process.argv[3] ?? join(folder, "slides"));
 const { chromium } = createRequire("/")("playwright");
@@ -25,8 +26,8 @@ await page.goto(`file://${folder}/index.html`);
 const slides = await page.evaluate(async () => {
   await document.fonts.ready;
   await Promise.all([...document.images].map((i) => i.decode().catch(() => {})));
-  return [...document.querySelectorAll(".board, .title")].map((b) => ({
-    name: b.matches(".title") ? "title" : b.closest("section").id,
+  return [...document.querySelectorAll(".board, .title, .contents")].map((b) => ({
+    name: b.matches(".title") ? "title" : b.matches(".contents") ? "contents" : b.closest("section").id,
     start: Number(b.dataset.startAt ?? b.dataset.t),
     full: Number(b.dataset.endAt ?? Number(b.dataset.out) + 0.28) - 0.4,
   })).sort((a, b) => a.start - b.start);

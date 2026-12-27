@@ -1,729 +1,729 @@
 1
-00:00:00,600 --> 00:00:04,280
+00:00:03,000 --> 00:00:06,680
 Tomorrow, you sign the
 audit report for Bear Co.
 
 2
-00:00:04,280 --> 00:00:06,280
+00:00:06,680 --> 00:00:08,680
 You know the parent company well.
 
 3
-00:00:06,280 --> 00:00:08,520
+00:00:08,680 --> 00:00:10,920
 You've been in its office for a month.
 
 4
-00:00:08,680 --> 00:00:12,600
+00:00:11,080 --> 00:00:15,000
 But the other half of the sales
 comes from three subsidiaries.
 
 5
-00:00:12,600 --> 00:00:13,880
+00:00:15,000 --> 00:00:16,280
 One's in Canada.
 
 6
-00:00:13,880 --> 00:00:15,240
+00:00:16,280 --> 00:00:17,640
 One's in Mexico.
 
 7
-00:00:15,240 --> 00:00:18,600
+00:00:17,640 --> 00:00:21,000
 And one's a security company
 that Bear just bought.
 
 8
-00:00:18,600 --> 00:00:20,840
+00:00:21,000 --> 00:00:23,240
 You've never been to any of them.
 
 9
-00:00:20,840 --> 00:00:24,440
+00:00:23,240 --> 00:00:26,840
 Other auditors have, and
 they work for other firms.
 
 10
-00:00:24,440 --> 00:00:27,240
+00:00:26,840 --> 00:00:29,640
 So how do you know that
 they did a good job?
 
 11
-00:00:27,240 --> 00:00:30,200
+00:00:29,640 --> 00:00:32,600
 And if they missed something,
 whose fault is it?
 
 12
-00:00:30,520 --> 00:00:34,955
+00:00:32,920 --> 00:00:37,355
 In this video, you'll learn how to
 run an audit with people from other
 
 13
-00:00:34,955 --> 00:00:39,227
+00:00:37,355 --> 00:00:41,627
 firms, and the one time that you
 can share the responsibility.
 
 14
-00:00:39,927 --> 00:00:42,748
+00:00:42,327 --> 00:00:45,148
 Let's go back a few months,
 and meet everybody.
 
 15
-00:00:42,908 --> 00:00:44,908
+00:00:45,308 --> 00:00:47,308
 Bear Co. is the parent.
 
 16
-00:00:44,908 --> 00:00:48,908
+00:00:47,308 --> 00:00:51,308
 It isn't public, so you're
 under the AICPA's rules.
 
 17
-00:00:48,908 --> 00:00:51,783
+00:00:51,308 --> 00:00:54,183
 One set of statements
 covers all four companies,
 
 18
-00:00:51,783 --> 00:00:53,788
+00:00:54,183 --> 00:00:56,188
 and that's called a group.
 
 19
-00:00:53,788 --> 00:00:56,028
+00:00:56,188 --> 00:00:58,428
 Each piece of it is a component.
 
 20
-00:00:56,188 --> 00:01:01,708
+00:00:58,588 --> 00:01:04,108
 Canada sells boats, Mexico sells
 camping gear, and Sloth puts in alarms.
 
 21
-00:01:01,948 --> 00:01:03,788
+00:01:04,348 --> 00:01:06,188
 You're the group auditor.
 
 22
-00:01:03,788 --> 00:01:06,708
+00:01:06,188 --> 00:01:09,108
 You've asked a firm in
 Toronto to help with Canada,
 
 23
-00:01:06,708 --> 00:01:09,388
+00:01:09,108 --> 00:01:11,788
 and a firm in Monterrey
 to help with Mexico.
 
 24
-00:01:09,628 --> 00:01:11,148
+00:01:12,028 --> 00:01:13,548
 Sloth's different.
 
 25
-00:01:11,148 --> 00:01:14,668
+00:01:13,548 --> 00:01:17,068
 It already had its own auditor
 before Bear bought it.
 
 26
-00:01:14,668 --> 00:01:17,751
+00:01:17,068 --> 00:01:20,151
 Keep that in mind, because
 it'll matter at the end.
 
 27
-00:01:18,451 --> 00:01:22,117
+00:01:20,851 --> 00:01:24,517
 First, what work do you need, and where?
 
 28
-00:01:22,117 --> 00:01:23,877
+00:01:24,517 --> 00:01:26,277
 You could go by size.
 
 29
-00:01:23,877 --> 00:01:25,957
+00:01:26,277 --> 00:01:28,357
 Canada's a lot bigger.
 
 30
-00:01:25,957 --> 00:01:30,357
+00:01:28,357 --> 00:01:32,757
 Mexico is only 8% of sales,
 so why worry about it?
 
 31
-00:01:30,357 --> 00:01:34,130
+00:01:32,757 --> 00:01:36,530
 Well, it switched to a new
 system in June, and in July,
 
 32
-00:01:34,130 --> 00:01:35,877
+00:01:36,530 --> 00:01:38,277
 its controller quit.
 
 33
-00:01:36,037 --> 00:01:37,877
+00:01:38,437 --> 00:01:40,277
 Where do you think the mistakes are?
 
 34
-00:01:38,437 --> 00:01:42,550
+00:01:40,837 --> 00:01:44,950
 So you ask what could be wrong in
 the group's statements, and where,
 
 35
-00:01:42,550 --> 00:01:44,597
+00:01:44,950 --> 00:01:46,997
 and that's where you do the work.
 
 36
-00:01:44,597 --> 00:01:48,277
+00:01:46,997 --> 00:01:50,677
 In Canada, you may only need
 receivables and inventory.
 
 37
-00:01:48,277 --> 00:01:51,477
+00:01:50,677 --> 00:01:53,877
 In Mexico, you do a lot more.
 
 38
-00:01:51,477 --> 00:01:55,877
+00:01:53,877 --> 00:01:58,277
 Size still counts, because a big
 number can hide a big mistake.
 
 39
-00:01:55,877 --> 00:01:58,197
+00:01:58,277 --> 00:02:00,597
 But you start with the risk.
 
 40
-00:01:58,197 --> 00:02:00,342
+00:02:00,597 --> 00:02:02,742
 If your notes tell you to find the
 
 41
-00:02:00,342 --> 00:02:03,077
+00:02:02,742 --> 00:02:05,477
 significant components first, they're old.
 
 42
-00:02:03,077 --> 00:02:05,717
+00:02:05,477 --> 00:02:08,117
 That was the rule until SAS 149,
 
 43
-00:02:05,717 --> 00:02:11,557
+00:02:08,117 --> 00:02:13,957
 which covers audits of periods ending
 on or after December 15, 2026.
 
 44
-00:02:12,258 --> 00:02:15,517
+00:02:14,658 --> 00:02:17,917
 Here's a problem that you
 only get with a group.
 
 45
-00:02:15,517 --> 00:02:19,757
+00:02:17,917 --> 00:02:22,157
 You've decided that mistakes
 of $1 million would matter.
 
 46
-00:02:19,757 --> 00:02:24,357
+00:02:22,157 --> 00:02:26,757
 Now say that there's a $350,000
 mistake at the parent,
 
 47
-00:02:24,357 --> 00:02:26,237
+00:02:26,757 --> 00:02:28,637
 and nobody catches it.
 
 48
-00:02:26,237 --> 00:02:28,504
+00:02:28,637 --> 00:02:30,904
 That's not enough to matter.
 
 49
-00:02:28,504 --> 00:02:30,264
+00:02:30,904 --> 00:02:32,664
 And there's one in Canada.
 
 50
-00:02:30,264 --> 00:02:32,584
+00:02:32,664 --> 00:02:34,984
 The auditor there says, "It's small.
 
 51
-00:02:32,584 --> 00:02:33,597
+00:02:34,984 --> 00:02:35,997
 Let it go."
 
 52
-00:02:33,597 --> 00:02:35,437
+00:02:35,997 --> 00:02:37,837
 And there's one in Mexico.
 
 53
-00:02:35,437 --> 00:02:38,077
+00:02:37,837 --> 00:02:40,477
 Everybody's right about their own piece.
 
 54
-00:02:38,077 --> 00:02:41,037
+00:02:40,477 --> 00:02:43,437
 But added up, they're over the line.
 
 55
-00:02:41,037 --> 00:02:43,597
+00:02:43,437 --> 00:02:45,997
 That's called aggregation risk.
 
 56
-00:02:43,597 --> 00:02:45,277
+00:02:45,997 --> 00:02:47,677
 So what do you do?
 
 57
-00:02:45,277 --> 00:02:48,557
+00:02:47,677 --> 00:02:50,957
 You give each of them a
 lower limit to work with.
 
 58
-00:02:48,557 --> 00:02:52,157
+00:02:50,957 --> 00:02:54,557
 Materiality for the group is $1 million.
 
 59
-00:02:52,157 --> 00:02:57,277
+00:02:54,557 --> 00:02:59,677
 You already work to a lower number,
 $750,000, to leave some room.
 
 60
-00:02:57,277 --> 00:02:59,624
+00:02:59,677 --> 00:03:02,024
 That's performance materiality.
 
 61
-00:02:59,624 --> 00:03:02,877
+00:03:02,024 --> 00:03:05,277
 And for each component, it
 has to be lower than that.
 
 62
-00:03:02,877 --> 00:03:05,437
+00:03:05,277 --> 00:03:07,837
 Let's say $300,000.
 
 63
-00:03:05,437 --> 00:03:10,157
+00:03:07,837 --> 00:03:12,557
 Now nobody can let a $350,000 mistake go.
 
 64
-00:03:10,157 --> 00:03:11,757
+00:03:12,557 --> 00:03:14,157
 And you set that limit.
 
 65
-00:03:11,757 --> 00:03:12,803
+00:03:14,157 --> 00:03:15,203
 They don't.
 
 66
-00:03:13,503 --> 00:03:16,702
+00:03:15,903 --> 00:03:19,102
 So the people in Toronto
 are from another firm.
 
 67
-00:03:16,702 --> 00:03:19,422
+00:03:19,102 --> 00:03:21,822
 But for this audit, they're on your team.
 
 68
-00:03:19,422 --> 00:03:21,822
+00:03:21,822 --> 00:03:24,222
 They're called component auditors.
 
 69
-00:03:21,822 --> 00:03:24,942
+00:03:24,222 --> 00:03:27,342
 You tell them what to do,
 and what limit to use.
 
 70
-00:03:24,942 --> 00:03:29,214
+00:03:27,342 --> 00:03:31,614
 You tell them what you know, too,
 like who Bear's related parties are,
 
 71
-00:03:29,214 --> 00:03:32,622
+00:03:31,614 --> 00:03:35,022
 or if you doubt that a
 company can stay in business.
 
 72
-00:03:32,622 --> 00:03:36,992
+00:03:35,022 --> 00:03:39,392
 And they tell you what they
 find: mistakes, weak controls,
 
 73
-00:03:36,992 --> 00:03:38,942
+00:03:39,392 --> 00:03:41,342
 and any sign of fraud.
 
 74
-00:03:38,942 --> 00:03:42,422
+00:03:41,342 --> 00:03:44,822
 You direct the work, you
 supervise it, and you review it,
 
 75
-00:03:42,422 --> 00:03:45,542
+00:03:44,822 --> 00:03:47,942
 the same as you would with
 somebody down the hall.
 
 76
-00:03:45,542 --> 00:03:48,622
+00:03:47,942 --> 00:03:51,022
 That's why the report doesn't
 say a word about them.
 
 77
-00:03:48,622 --> 00:03:51,902
+00:03:51,022 --> 00:03:54,302
 You wouldn't thank your own staff
 in an audit report, either.
 
 78
-00:03:51,902 --> 00:03:54,245
+00:03:54,302 --> 00:03:56,645
 You're responsible for all of it.
 
 79
-00:03:54,945 --> 00:03:57,472
+00:03:57,345 --> 00:03:59,872
 Before they start, you check on them.
 
 80
-00:03:57,472 --> 00:04:01,072
+00:03:59,872 --> 00:04:03,472
 Are they independent, and
 are they good enough?
 
 81
-00:04:01,072 --> 00:04:02,672
+00:04:03,472 --> 00:04:05,072
 Here's what you find out.
 
 82
-00:04:02,672 --> 00:04:07,739
+00:04:05,072 --> 00:04:10,139
 The firm in Toronto owns shares of
 Bear Co. The firm in Monterrey has
 
 83
-00:04:07,739 --> 00:04:09,952
+00:04:10,139 --> 00:04:12,352
 never audited a store before.
 
 84
-00:04:10,192 --> 00:04:11,952
+00:04:12,592 --> 00:04:14,352
 You can fix one of these.
 
 85
-00:04:11,952 --> 00:04:12,992
+00:04:14,352 --> 00:04:15,392
 Which one?
 
 86
-00:04:12,992 --> 00:04:15,373
+00:04:15,392 --> 00:04:17,773
 Stop the video here, and work it out.
 
 87
-00:04:22,973 --> 00:04:27,611
+00:04:25,373 --> 00:04:30,011
 Toronto isn't independent, and there's
 nothing you can do about that.
 
 88
-00:04:27,611 --> 00:04:32,091
+00:04:30,011 --> 00:04:34,491
 You could read every page of its work,
 and it would still own the shares.
 
 89
-00:04:32,091 --> 00:04:36,091
+00:04:34,491 --> 00:04:38,491
 So you send your own people,
 or you find another firm.
 
 90
-00:04:36,251 --> 00:04:38,491
+00:04:38,651 --> 00:04:40,891
 Monterrey just needs help.
 
 91
-00:04:38,491 --> 00:04:42,011
+00:04:40,891 --> 00:04:44,411
 If you had serious doubts,
 you couldn't use it, either.
 
 92
-00:04:42,011 --> 00:04:44,491
+00:04:44,411 --> 00:04:46,891
 But this is something
 that you can work with.
 
 93
-00:04:44,491 --> 00:04:47,530
+00:04:46,891 --> 00:04:49,930
 You give it clearer
 instructions, you go and visit,
 
 94
-00:04:47,530 --> 00:04:49,683
+00:04:49,930 --> 00:04:52,083
 and you read more of its work.
 
 95
-00:04:50,383 --> 00:04:52,303
+00:04:52,783 --> 00:04:54,703
 Now, Sloth.
 
 96
-00:04:52,303 --> 00:04:54,703
+00:04:54,703 --> 00:04:57,103
 Its auditor isn't on your team.
 
 97
-00:04:54,703 --> 00:04:59,103
+00:04:57,103 --> 00:05:01,503
 It did a full audit of Sloth, and
 it already signed its own report.
 
 98
-00:04:59,103 --> 00:05:01,343
+00:05:01,503 --> 00:05:03,743
 Do you have to do all of that again?
 
 99
-00:05:01,583 --> 00:05:02,703
+00:05:03,983 --> 00:05:05,103
 You don't.
 
 100
-00:05:02,703 --> 00:05:06,703
+00:05:05,103 --> 00:05:09,103
 You can say in your report that
 somebody else audited that part.
 
 101
-00:05:06,703 --> 00:05:08,724
+00:05:09,103 --> 00:05:11,124
 That's called making reference,
 
 102
-00:05:08,724 --> 00:05:11,983
+00:05:11,124 --> 00:05:14,383
 and the other firm is
 a referred-to auditor.
 
 103
-00:05:11,983 --> 00:05:14,303
+00:05:14,383 --> 00:05:16,703
 But you can't do it with just anybody.
 
 104
-00:05:14,303 --> 00:05:19,023
+00:05:16,703 --> 00:05:21,423
 It has to be an audit, under
 GAAS or the PCAOB's standards.
 
 105
-00:05:19,023 --> 00:05:21,103
+00:05:21,423 --> 00:05:23,503
 A review isn't enough.
 
 106
-00:05:21,103 --> 00:05:23,264
+00:05:23,503 --> 00:05:25,664
 The report can't be restricted,
 
 107
-00:05:23,264 --> 00:05:26,543
+00:05:25,664 --> 00:05:28,943
 so one that's only for
 Sloth's bank won't do.
 
 108
-00:05:26,543 --> 00:05:29,743
+00:05:28,943 --> 00:05:32,143
 Sloth should use the same
 accounting rules as the group.
 
 109
-00:05:29,743 --> 00:05:32,463
+00:05:32,143 --> 00:05:34,863
 If it doesn't, there's
 more for you to check.
 
 110
-00:05:32,463 --> 00:05:35,271
+00:05:34,863 --> 00:05:37,671
 And you still make sure that
 the firm's independent,
 
 111
-00:05:35,271 --> 00:05:37,023
+00:05:37,671 --> 00:05:39,423
 and that it's competent.
 
 112
-00:05:37,023 --> 00:05:40,303
+00:05:39,423 --> 00:05:42,703
 If all of that's true,
 you may make reference.
 
 113
-00:05:40,303 --> 00:05:41,877
+00:05:42,703 --> 00:05:44,277
 You never have to.
 
 114
-00:05:42,577 --> 00:05:45,377
+00:05:44,977 --> 00:05:47,777
 So here's what your
 report could look like.
 
 115
-00:05:45,377 --> 00:05:50,417
+00:05:47,777 --> 00:05:52,817
 On the left, everybody's on your
 team, and you don't mention anybody.
 
 116
-00:05:50,417 --> 00:05:53,937
+00:05:52,817 --> 00:05:56,337
 On the right, you refer
 to Sloth's auditor.
 
 117
-00:05:53,937 --> 00:05:56,577
+00:05:56,337 --> 00:05:58,977
 You say that you didn't audit Sloth.
 
 118
-00:05:56,577 --> 00:05:57,950
+00:05:58,977 --> 00:06:00,350
 You say how big it is,
 
 119
-00:05:57,950 --> 00:06:01,537
+00:06:00,350 --> 00:06:03,937
 so that a reader knows how
 much of this isn't yours.
 
 120
-00:06:01,537 --> 00:06:06,257
+00:06:03,937 --> 00:06:08,657
 And you say that for that part, you're
 going by the other firm's report.
 
 121
-00:06:06,577 --> 00:06:11,137
+00:06:08,977 --> 00:06:13,537
 This is the only time in an audit that
 you can divide the responsibility.
 
 122
-00:06:11,137 --> 00:06:12,795
+00:06:13,537 --> 00:06:15,195
 You can't do it with an expert,
 
 123
-00:06:12,795 --> 00:06:16,097
+00:06:15,195 --> 00:06:18,497
 and you can't do it with the
 client's internal auditors.
 
 124
-00:06:16,257 --> 00:06:18,097
+00:06:18,657 --> 00:06:20,497
 Does it mean that something's wrong?
 
 125
-00:06:18,257 --> 00:06:18,977
+00:06:20,657 --> 00:06:21,377
 No.
 
 126
-00:06:18,977 --> 00:06:20,737
+00:06:21,377 --> 00:06:23,137
 It's still a clean opinion.
 
 127
-00:06:20,737 --> 00:06:22,017
+00:06:23,137 --> 00:06:24,417
 You sign it.
 
 128
-00:06:22,017 --> 00:06:25,472
+00:06:24,417 --> 00:06:27,872
 And you don't put the other
 firm's name in, unless it agrees,
 
 129
-00:06:25,472 --> 00:06:27,377
+00:06:27,872 --> 00:06:29,777
 and you include its report.
 
 130
-00:06:27,617 --> 00:06:31,167
+00:06:30,017 --> 00:06:33,567
 For a public company, you'd
 be called the lead auditor,
 
 131
-00:06:31,167 --> 00:06:34,737
+00:06:33,567 --> 00:06:37,137
 and the PCAOB lets you
 refer to another firm, too.
 
 132
-00:06:34,737 --> 00:06:37,235
+00:06:37,137 --> 00:06:39,635
 But there, you have to name it.
 
 133
-00:06:37,935 --> 00:06:41,935
+00:06:40,335 --> 00:06:44,335
 So when you see another
 firm, ask one thing first.
 
 134
-00:06:41,935 --> 00:06:43,375
+00:06:44,335 --> 00:06:45,775
 Is it on your team?
 
 135
-00:06:43,375 --> 00:06:46,255
+00:06:45,775 --> 00:06:48,655
 If it is, it's a component auditor.
 
 136
-00:06:46,255 --> 00:06:47,695
+00:06:48,655 --> 00:06:50,095
 You tell it what to do.
 
 137
-00:06:47,695 --> 00:06:50,815
+00:06:50,095 --> 00:06:53,215
 You leave it out of the
 report, and it's all on you.
 
 138
-00:06:50,975 --> 00:06:53,182
+00:06:53,375 --> 00:06:55,582
 If it isn't, and you make reference,
 
 139
-00:06:53,182 --> 00:06:55,687
+00:06:55,582 --> 00:06:58,087
 you say how much of the group it audited,
 
 140
-00:06:55,687 --> 00:06:58,175
+00:06:58,087 --> 00:07:00,575
 and it's responsible for that part.
 
 141
-00:06:58,175 --> 00:07:01,273
+00:07:00,575 --> 00:07:03,673
 And either way, it has to be independent.
 
 142
-00:07:01,973 --> 00:07:03,486
+00:07:04,373 --> 00:07:05,886
 Here's one from the book.
 
 143
-00:07:03,726 --> 00:07:08,286
+00:07:06,126 --> 00:07:10,686
 Cub Entertainment has a lot more
 places to worry about than Bear does.
 
 144
-00:07:08,286 --> 00:07:12,206
+00:07:10,686 --> 00:07:14,606
 You can't go to all of
 them, so how do you decide?
 
 145
-00:07:12,206 --> 00:07:14,799
+00:07:14,606 --> 00:07:17,199
 Stop the video here, and work it out.
 
 146
-00:07:23,499 --> 00:07:25,379
+00:07:25,899 --> 00:07:27,779
 This is the current standard,
 
 147
-00:07:25,379 --> 00:07:29,019
+00:07:27,779 --> 00:07:31,419
 and it's all about one set
 of statements, the group's.
 
 148
-00:07:29,179 --> 00:07:33,659
+00:07:31,579 --> 00:07:36,059
 So you ask what could be materially
 wrong in those, and where.
 
 149
-00:07:33,659 --> 00:07:36,379
+00:07:36,059 --> 00:07:38,779
 And that's how you decide on the work.
 
 150
-00:07:36,379 --> 00:07:40,577
+00:07:38,779 --> 00:07:42,977
 Finding the significant components,
 and auditing each one in full,
 
 151
-00:07:40,577 --> 00:07:42,059
+00:07:42,977 --> 00:07:44,459
 was the old way.
 
 152
-00:07:42,059 --> 00:07:45,659
+00:07:44,459 --> 00:07:48,059
 It's a very tempting choice if
 you studied from an old book.
 
 153
-00:07:45,979 --> 00:07:49,499
+00:07:48,379 --> 00:07:51,899
 The component auditors don't
 decide what work they do.
 
 154
-00:07:49,499 --> 00:07:52,139
+00:07:51,899 --> 00:07:54,539
 You do, because they're on your team.
 
 155
-00:07:52,139 --> 00:07:56,379
+00:07:54,539 --> 00:07:58,779
 And nothing says that you have
 to audit all 14 of them in full.
 
 156
-00:07:56,379 --> 00:07:58,297
+00:07:58,779 --> 00:08:00,697
 Some may need very little.
 
 157
-00:07:58,997 --> 00:08:02,277
+00:08:01,397 --> 00:08:04,677
 So you can sign for work
 that you didn't do yourself.
 
 158
-00:08:02,277 --> 00:08:04,677
+00:08:04,677 --> 00:08:07,077
 You just have to run it like it's yours.
 
 159
-00:08:04,677 --> 00:08:07,599
+00:08:07,077 --> 00:08:09,999
 The full chapter is free on cpabear.com,
 
 160
-00:08:07,599 --> 00:08:10,917
+00:08:09,999 --> 00:08:13,317
 along with practice
 questions and simulations.
 
 161
-00:08:10,917 --> 00:08:13,639
+00:08:13,317 --> 00:08:16,039
 In the next video, we'll
 start on sampling,
 
 162
-00:08:13,639 --> 00:08:16,997
+00:08:16,039 --> 00:08:19,397
 and look at the four ways
 that a sample can fool you.
 
 163
-00:08:16,997 --> 00:08:18,006
+00:08:19,397 --> 00:08:20,406
 See you there.

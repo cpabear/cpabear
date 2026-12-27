@@ -1,568 +1,568 @@
 1
-00:00:00,600 --> 00:00:03,474
+00:00:03,000 --> 00:00:05,874
 Grizzly Inc. had a terrible year.
 
 2
-00:00:03,474 --> 00:00:06,594
+00:00:05,874 --> 00:00:08,994
 It lost $400,000.
 
 3
-00:00:06,594 --> 00:00:11,874
+00:00:08,994 --> 00:00:14,274
 And because of that loss, it put a
 $100,000 asset on its balance sheet.
 
 4
-00:00:12,034 --> 00:00:16,674
+00:00:14,434 --> 00:00:19,074
 That's because a loss this year can
 lower the taxes of later years.
 
 5
-00:00:16,834 --> 00:00:20,434
+00:00:19,234 --> 00:00:22,834
 But is it really worth $100,000?
 
 6
-00:00:20,594 --> 00:00:22,914
+00:00:22,994 --> 00:00:25,314
 That depends on three things.
 
 7
-00:00:22,914 --> 00:00:25,874
+00:00:25,314 --> 00:00:28,274
 How much of the loss can
 Grizzly use each year?
 
 8
-00:00:25,874 --> 00:00:28,314
+00:00:28,274 --> 00:00:30,714
 Will it ever earn enough to use it?
 
 9
-00:00:28,314 --> 00:00:31,394
+00:00:30,714 --> 00:00:33,794
 And what will the tax
 rate be when it does?
 
 10
-00:00:31,394 --> 00:00:33,701
+00:00:33,794 --> 00:00:36,101
 In this video, we'll take that one asset,
 
 11
-00:00:33,701 --> 00:00:37,067
+00:00:36,101 --> 00:00:39,467
 and look at the three things
 that can make it smaller.
 
 12
-00:00:37,767 --> 00:00:41,303
+00:00:40,167 --> 00:00:43,703
 When a company's deductions
 are more than its income,
 
 13
-00:00:41,303 --> 00:00:44,464
+00:00:43,703 --> 00:00:46,864
 the tax law calls that
 a net operating loss.
 
 14
-00:00:44,464 --> 00:00:49,233
+00:00:46,864 --> 00:00:51,633
 Under today's law, with a few
 exceptions, Grizzly can't carry it back,
 
 15
-00:00:49,233 --> 00:00:51,624
+00:00:51,633 --> 00:00:54,024
 and get a refund for earlier years.
 
 16
-00:00:51,624 --> 00:00:55,824
+00:00:54,024 --> 00:00:58,224
 It can only carry it forward,
 but there's no time limit.
 
 17
-00:00:55,824 --> 00:01:00,464
+00:00:58,224 --> 00:01:02,864
 So the $400,000 will be a
 deduction in some later year.
 
 18
-00:01:00,464 --> 00:01:06,624
+00:01:02,864 --> 00:01:09,024
 The tax rate is 25%, so it
 should save Grizzly $100,000.
 
 19
-00:01:06,624 --> 00:01:10,664
+00:01:09,024 --> 00:01:13,064
 In the books, Grizzly lost $400,000.
 
 20
-00:01:10,664 --> 00:01:13,744
+00:01:13,064 --> 00:01:16,144
 But it records that tax
 benefit right away,
 
 21
-00:01:13,744 --> 00:01:17,584
+00:01:16,144 --> 00:01:19,984
 so its net loss is only $300,000.
 
 22
-00:01:17,584 --> 00:01:21,624
+00:01:19,984 --> 00:01:24,024
 Debit a deferred tax asset,
 and credit the tax benefit.
 
 23
-00:01:21,624 --> 00:01:24,678
+00:01:24,024 --> 00:01:27,078
 It's the same idea as in
 the last two videos: a
 
 24
-00:01:24,678 --> 00:01:27,178
+00:01:27,078 --> 00:01:29,578
 future deduction, times the rate.
 
 25
-00:01:27,878 --> 00:01:30,655
+00:01:30,278 --> 00:01:33,055
 First, how much can it use?
 
 26
-00:01:30,655 --> 00:01:33,415
+00:01:33,055 --> 00:01:35,815
 In Year 2, Grizzly makes money.
 
 27
-00:01:33,415 --> 00:01:39,135
+00:01:35,815 --> 00:01:41,535
 It has $200,000 of taxable
 income, before it uses the loss.
 
 28
-00:01:39,135 --> 00:01:42,855
+00:01:41,535 --> 00:01:45,255
 And it has a $400,000 loss waiting.
 
 29
-00:01:42,855 --> 00:01:45,615
+00:01:45,255 --> 00:01:48,015
 You'd think that wipes out the whole year.
 
 30
-00:01:45,615 --> 00:01:52,455
+00:01:48,015 --> 00:01:54,855
 But the law only lets it cover 80%
 of the income, so that's $160,000.
 
 31
-00:01:52,455 --> 00:01:54,655
+00:01:54,855 --> 00:01:57,055
 The other $40,000 gets taxed,
 
 32
-00:01:54,655 --> 00:01:58,335
+00:01:57,055 --> 00:02:00,735
 even though Grizzly has
 plenty of the loss left.
 
 33
-00:01:58,335 --> 00:02:01,375
+00:02:00,735 --> 00:02:03,775
 So the current tax is $10,000.
 
 34
-00:02:01,375 --> 00:02:07,935
+00:02:03,775 --> 00:02:10,335
 And it used up $160,000 of the
 loss, which was worth $40,000.
 
 35
-00:02:07,935 --> 00:02:10,762
+00:02:10,335 --> 00:02:13,162
 That's deferred tax expense.
 
 36
-00:02:10,762 --> 00:02:17,135
+00:02:13,162 --> 00:02:19,535
 Together, they come to $50,000,
 which is just 25% of $200,000.
 
 37
-00:02:17,135 --> 00:02:18,855
+00:02:19,535 --> 00:02:21,255
 Now look at the asset.
 
 38
-00:02:18,855 --> 00:02:21,895
+00:02:21,255 --> 00:02:24,295
 It started at $100,000.
 
 39
-00:02:21,895 --> 00:02:24,255
+00:02:24,295 --> 00:02:26,655
 $40,000 of it is used up.
 
 40
-00:02:24,255 --> 00:02:30,335
+00:02:26,655 --> 00:02:32,735
 There's $240,000 of the loss
 left, and that's worth $60,000.
 
 41
-00:02:30,335 --> 00:02:32,895
+00:02:32,735 --> 00:02:35,295
 That's the good way to shrink an asset.
 
 42
-00:02:32,895 --> 00:02:35,258
+00:02:35,295 --> 00:02:37,658
 Grizzly got what it was waiting for.
 
 43
-00:02:35,958 --> 00:02:39,638
+00:02:38,358 --> 00:02:42,038
 Go back to the end of Year
 1, for the second question.
 
 44
-00:02:39,638 --> 00:02:43,398
+00:02:42,038 --> 00:02:45,798
 Nobody knows yet whether
 Grizzly will ever make money.
 
 45
-00:02:43,398 --> 00:02:47,518
+00:02:45,798 --> 00:02:49,918
 And if there's no income, there's
 nothing to deduct the loss from.
 
 46
-00:02:47,518 --> 00:02:52,438
+00:02:49,918 --> 00:02:54,838
 So ask how much of the asset is
 more likely than not to be used.
 
 47
-00:02:52,438 --> 00:02:55,638
+00:02:54,838 --> 00:02:58,038
 That means a chance of more than 50%.
 
 48
-00:02:55,878 --> 00:02:58,278
+00:02:58,278 --> 00:03:00,678
 Say that it's $70,000.
 
 49
-00:02:58,438 --> 00:03:02,998
+00:03:00,838 --> 00:03:05,398
 Then the other $30,000 needs
 a valuation allowance.
 
 50
-00:03:02,998 --> 00:03:06,358
+00:03:05,398 --> 00:03:08,758
 Debit tax expense, and
 credit the allowance.
 
 51
-00:03:06,358 --> 00:03:10,478
+00:03:08,758 --> 00:03:12,878
 The balance sheet shows
 the net amount, $70,000.
 
 52
-00:03:10,478 --> 00:03:12,918
+00:03:12,878 --> 00:03:15,318
 To decide, look for income.
 
 53
-00:03:12,918 --> 00:03:17,038
+00:03:15,318 --> 00:03:19,438
 It can come from deferred tax
 liabilities that are going to reverse,
 
 54
-00:03:17,038 --> 00:03:21,798
+00:03:19,438 --> 00:03:24,198
 from later profits, from earlier
 years, if the law allows a carryback,
 
 55
-00:03:21,798 --> 00:03:23,718
+00:03:24,198 --> 00:03:26,118
 or from tax planning.
 
 56
-00:03:23,718 --> 00:03:25,798
+00:03:26,118 --> 00:03:28,198
 Then look at the other side.
 
 57
-00:03:25,798 --> 00:03:30,302
+00:03:28,198 --> 00:03:32,702
 A company that's been losing money
 lately will find it hard to argue that
 
 58
-00:03:30,302 --> 00:03:31,518
+00:03:32,702 --> 00:03:33,918
 everything's fine.
 
 59
-00:03:31,518 --> 00:03:33,958
+00:03:33,918 --> 00:03:36,358
 So will one that expects more losses,
 
 60
-00:03:33,958 --> 00:03:37,318
+00:03:36,358 --> 00:03:39,718
 or one that's let old
 carryforwards expire.
 
 61
-00:03:37,318 --> 00:03:40,118
+00:03:39,718 --> 00:03:42,518
 Grizzly checks this again every period.
 
 62
-00:03:40,118 --> 00:03:44,659
+00:03:42,518 --> 00:03:47,059
 If things get better, the allowance
 comes down, and so does tax expense.
 
 63
-00:03:45,359 --> 00:03:47,615
+00:03:47,759 --> 00:03:50,015
 The third question is the rate.
 
 64
-00:03:47,615 --> 00:03:50,871
+00:03:50,015 --> 00:03:53,271
 Start again from the whole $100,000,
 
 65
-00:03:50,871 --> 00:03:56,375
+00:03:53,271 --> 00:03:58,775
 and suppose that Congress lowers
 the rate from 25% to 20%.
 
 66
-00:03:56,535 --> 00:04:00,455
+00:03:58,935 --> 00:04:02,855
 Grizzly still has the same $400,000 loss.
 
 67
-00:04:00,455 --> 00:04:04,375
+00:04:02,855 --> 00:04:06,775
 But now, it'll only save $80,000.
 
 68
-00:04:04,375 --> 00:04:09,535
+00:04:06,775 --> 00:04:11,935
 $20,000 of the asset is gone,
 and Grizzly didn't do anything.
 
 69
-00:04:09,535 --> 00:04:14,535
+00:04:11,935 --> 00:04:16,935
 So debit tax expense for $20,000,
 and take it off the asset.
 
 70
-00:04:14,695 --> 00:04:16,375
+00:04:17,095 --> 00:04:18,775
 When do you record that?
 
 71
-00:04:16,375 --> 00:04:18,695
+00:04:18,775 --> 00:04:21,095
 Not when somebody proposes the law.
 
 72
-00:04:18,695 --> 00:04:20,855
+00:04:21,095 --> 00:04:23,255
 It has to be enacted.
 
 73
-00:04:20,855 --> 00:04:23,913
+00:04:23,255 --> 00:04:26,313
 In that period, you
 remeasure the whole balance,
 
 74
-00:04:23,913 --> 00:04:27,335
+00:04:26,313 --> 00:04:29,735
 and all of the change goes
 into income tax expense.
 
 75
-00:04:27,335 --> 00:04:29,975
+00:04:29,735 --> 00:04:32,375
 You don't wait for the new rate to start.
 
 76
-00:04:29,975 --> 00:04:34,455
+00:04:32,375 --> 00:04:36,855
 And if it's a deferred tax liability,
 a lower rate is good news.
 
 77
-00:04:34,455 --> 00:04:38,300
+00:04:36,855 --> 00:04:40,700
 Grizzly would owe less later,
 so its expense goes down.
 
 78
-00:04:39,000 --> 00:04:41,960
+00:04:41,400 --> 00:04:44,360
 Sometimes, the new rate starts later.
 
 79
-00:04:42,120 --> 00:04:48,440
+00:04:44,520 --> 00:04:50,840
 Say that the law keeps 25% for Year
 2, and moves to 20% in Year 3.
 
 80
-00:04:48,680 --> 00:04:51,800
+00:04:51,080 --> 00:04:54,200
 Then ask when Grizzly will use the loss.
 
 81
-00:04:51,800 --> 00:04:57,080
+00:04:54,200 --> 00:04:59,480
 If it uses half in Year 2,
 that half is worth $50,000.
 
 82
-00:04:57,080 --> 00:05:01,840
+00:04:59,480 --> 00:05:04,240
 The other half, in Year
 3, is worth only $40,000.
 
 83
-00:05:01,840 --> 00:05:05,160
+00:05:04,240 --> 00:05:07,560
 So the asset is $90,000.
 
 84
-00:05:05,160 --> 00:05:09,080
+00:05:07,560 --> 00:05:11,480
 You match each piece with the
 rate for the year it reverses.
 
 85
-00:05:09,080 --> 00:05:11,120
+00:05:11,480 --> 00:05:13,520
 Watch out for this year's rate.
 
 86
-00:05:11,120 --> 00:05:12,920
+00:05:13,520 --> 00:05:15,320
 It's for current tax.
 
 87
-00:05:12,920 --> 00:05:14,750
+00:05:15,320 --> 00:05:17,150
 Don't use it for the deferred part,
 
 88
-00:05:14,750 --> 00:05:17,997
+00:05:17,150 --> 00:05:20,397
 unless it's still the rate
 when the difference reverses.
 
 89
-00:05:18,697 --> 00:05:20,098
+00:05:21,097 --> 00:05:22,498
 One more trap.
 
 90
-00:05:20,258 --> 00:05:25,378
+00:05:22,658 --> 00:05:27,778
 A tax credit, like the one for
 research, can be carried forward, too.
 
 91
-00:05:25,378 --> 00:05:29,627
+00:05:27,778 --> 00:05:32,027
 A loss of $20,000 is
 worth $5,000 to Grizzly,
 
 92
-00:05:29,627 --> 00:05:33,178
+00:05:32,027 --> 00:05:35,578
 because it only lowers taxable income.
 
 93
-00:05:33,178 --> 00:05:36,258
+00:05:35,578 --> 00:05:38,658
 But a credit comes straight off the tax.
 
 94
-00:05:36,258 --> 00:05:41,378
+00:05:38,658 --> 00:05:43,778
 So a credit of $20,000
 is worth all $20,000.
 
 95
-00:05:41,378 --> 00:05:43,541
+00:05:43,778 --> 00:05:45,941
 Don't multiply it by the rate.
 
 96
-00:05:44,241 --> 00:05:48,401
+00:05:46,641 --> 00:05:50,801
 So there are three ways for a
 deferred tax asset to shrink.
 
 97
-00:05:48,401 --> 00:05:52,641
+00:05:50,801 --> 00:05:55,041
 The company uses it, up to
 80% of a year's income.
 
 98
-00:05:52,641 --> 00:05:57,041
+00:05:55,041 --> 00:05:59,441
 It might not be able to use it,
 so there's a valuation allowance.
 
 99
-00:05:57,041 --> 00:05:59,824
+00:05:59,441 --> 00:06:02,224
 Or the rate falls, and you remeasure the
 
 100
-00:05:59,824 --> 00:06:02,161
+00:06:02,224 --> 00:06:04,561
 whole thing when the law is enacted.
 
 101
-00:06:02,161 --> 00:06:06,671
+00:06:04,561 --> 00:06:09,071
 And every time, the other
 side is income tax expense.
 
 102
-00:06:07,371 --> 00:06:09,447
+00:06:09,771 --> 00:06:11,847
 Now you try one from the book.
 
 103
-00:06:09,447 --> 00:06:14,407
+00:06:11,847 --> 00:06:16,807
 It goes back to the second question,
 whether the asset will ever be used.
 
 104
-00:06:14,407 --> 00:06:17,167
+00:06:16,807 --> 00:06:19,567
 Kodiak has four pieces of evidence.
 
 105
-00:06:17,167 --> 00:06:19,927
+00:06:19,567 --> 00:06:22,327
 Three of them help, and one doesn't.
 
 106
-00:06:19,927 --> 00:06:22,437
+00:06:22,327 --> 00:06:24,837
 Stop the video here, and work it out.
 
 107
-00:06:31,137 --> 00:06:34,946
+00:06:33,537 --> 00:06:37,346
 To use the asset, Kodiak
 needs taxable income.
 
 108
-00:06:34,946 --> 00:06:38,706
+00:06:37,346 --> 00:06:41,106
 So for each one, ask whether
 it helps to find some.
 
 109
-00:06:38,866 --> 00:06:43,074
+00:06:41,266 --> 00:06:45,474
 When taxable differences reverse,
 they bring in taxable income,
 
 110
-00:06:43,074 --> 00:06:45,586
+00:06:45,474 --> 00:06:47,986
 and the deductions can go against it.
 
 111
-00:06:45,586 --> 00:06:46,786
+00:06:47,986 --> 00:06:49,186
 That helps.
 
 112
-00:06:46,786 --> 00:06:50,946
+00:06:49,186 --> 00:06:53,346
 A plan to use the benefit
 before it expires helps, too.
 
 113
-00:06:50,946 --> 00:06:55,906
+00:06:53,346 --> 00:06:58,306
 So does taxable income in earlier
 years, wherever a carryback is allowed.
 
 114
-00:06:55,906 --> 00:06:59,346
+00:06:58,306 --> 00:07:01,746
 But losses in recent years
 point the other way.
 
 115
-00:06:59,346 --> 00:07:01,506
+00:07:01,746 --> 00:07:03,906
 And they're hard to argue with.
 
 116
-00:07:01,506 --> 00:07:04,706
+00:07:03,906 --> 00:07:07,106
 A forecast says that
 Kodiak might make money.
 
 117
-00:07:04,706 --> 00:07:07,866
+00:07:07,106 --> 00:07:10,266
 The losses are something
 that it's already done.
 
 118
-00:07:07,866 --> 00:07:11,340
+00:07:10,266 --> 00:07:13,740
 That's why this kind of evidence
 carries so much weight.
 
 119
-00:07:12,040 --> 00:07:16,457
+00:07:14,440 --> 00:07:18,857
 So a deferred tax asset is worth
 only what you'll really save,
 
 120
-00:07:16,457 --> 00:07:18,840
+00:07:18,857 --> 00:07:21,240
 at the rate you'll really pay.
 
 121
-00:07:18,840 --> 00:07:23,236
+00:07:21,240 --> 00:07:25,636
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 122
-00:07:23,236 --> 00:07:26,200
+00:07:25,636 --> 00:07:28,600
 and a simulation with a rate change in it.
 
 123
-00:07:26,200 --> 00:07:29,400
+00:07:28,600 --> 00:07:31,800
 In the next video, we'll
 ask a harder question.
 
 124
-00:07:29,560 --> 00:07:32,266
+00:07:31,960 --> 00:07:34,666
 What if the IRS doesn't
 agree with a deduction
 
 125
-00:07:32,266 --> 00:07:34,680
+00:07:34,666 --> 00:07:37,080
 that the company has already taken?
 
 126
-00:07:34,840 --> 00:07:35,941
+00:07:37,240 --> 00:07:38,341
 See you there.
