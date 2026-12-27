@@ -448,8 +448,9 @@ class Rob(Voice):
 
 
 def voice_of(folder: Path, draft: bool) -> Voice:
-    """The voice of a video, by its section."""
-    return (Rob if folder.resolve().parent.name == "isc" else Voice)(draft)
+    """The voice of a video: the one its script names (`voice: Rob` or `voice: Lauren`), or its section's."""
+    named = re.search(r"^voice: *(\w+)", (folder / "script.md").read_text(encoding="utf-8").split("\n---", 1)[0], re.M)
+    return {"Rob": Rob, "Lauren": Voice}[named[1] if named else "Rob" if folder.resolve().parent.name == "isc" else "Lauren"](draft)
 
 
 def captions_for(texts, starts, start, end):

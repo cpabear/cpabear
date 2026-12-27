@@ -119,6 +119,9 @@ mark > span { position: relative; }
 .card { flex: 1; min-width: 0; }
 .card .top > .icon { display: block; width: 2.2em; height: 2.2em; margin-bottom: 0.5em; stroke-width: 1.4; }
 .card b, .card .sub { display: block; }
+/* Pictures over the columns stand on one line, however tall each one is */
+.cards.pictures { gap: 2.6em; } .card .top > .pic { display: grid; width: 100%; height: var(--tall); margin-bottom: 0.7em; object-fit: contain; object-position: left bottom; }
+.pic { display: inline-block; height: 2em; vertical-align: middle; } .pic.empty { place-items: center; min-width: 2em; background: var(--track); color: var(--quiet); }
 .headless .card, .joined .card { text-align: center; } .headless .card .icon, .joined .card .icon { margin-left: auto; margin-right: auto; }
 .joint { flex: none; align-self: center; line-height: 1; }
 .joined { gap: 1.2em; }

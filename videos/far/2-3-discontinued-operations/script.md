@@ -3,29 +3,37 @@ number: 2.3
 title: Discontinued operations
 subtitle: One company, and a statement in two parts
 bear: coffee
+voice: Rob
 strip: Does it qualify? | Year's results | Write-down | Net of tax
-question: MCQ-FAR-01028
 links: Income Statement: the chapter, practice questions, and a simulation
 ---
 
-## A drop that is not what it looks like (hook)
+## What a discontinued operation is (hook)
 
 ```screen
-# Koala Inc. earned less this year
-[left 50]
-columns h=520 max=300 $
-- (legend) gray Net income, in thousands
-- @y1 Year 1 | 240
-- @y2 Year 2 | 195
+# A business that the company is letting go
+[left 44]
+image handover 1:1 w=690
 [right]
-big @q Is the business // getting worse?
+big Discontinued operation
 list plain
-- @tea Koala sells tea in stores
-- @cafe It also runs a chain of cafes
-- @sell In Year 2, it put the cafes up for sale
+- @what A part of the company that it has sold, // or is about to sell
+- @where Its results leave the regular numbers, // and get a section of their own
+- @keep So you can see what the company // **is keeping**
+--- @jnj
+# Johnson & Johnson, 2023
+[left 66]
+statement In millions | 2023 | 2022
+- @cont (hl@cont2) Net earnings from continuing operations | $13,326 | $16,370
+- @disc Net earnings from discontinued operations, net of tax | 21,827 | 1,571
+- @net (double) Net earnings | $35,153 | $17,941
+small From Johnson & Johnson's Form 10-K for 2023
+[right]
+image consumer 1:1 w=440
+text @brands Kenvue: Tylenol, // Band-Aid, Listerine
 ```
 
-Koala Inc. sells tea in grocery stores. [y1] In Year 1, it earned $240,000. [y2] In Year 2, it earned $195,000. [q] So is the business getting worse? [tea] The tea is selling fine. [cafe] But Koala also has a chain of cafes, and they lose money. [sell] In October, it put them up for sale. If you want to know what Koala will earn next year, you need to see the tea business without the cafes. [title] In this video, we'll split Koala's income statement in two, and by the end, you'll be able to answer that question.
+A discontinued operation is [what] a part of a company that it has sold, or is about to sell. [where] On the income statement, its results come out of the regular numbers, and go into a section of their own, near the bottom. [keep] That way, you can see what the rest of the company earned. That's the part that will still be there next year. [jnj] Here's a real one. In 2023, Johnson & Johnson let go of its consumer health business. [brands] That's Tylenol, Band-Aid, and Listerine. It's now a separate company, called Kenvue. [net] That year, Johnson & Johnson's net earnings almost doubled, from about $18 billion to $35 billion. It looks like a great year. [disc] But almost $22 billion of it came from the business that was leaving, and nearly all of that was a one-time gain on the split. [cont] What about the part it kept, the medicines and the medical devices? [cont2] That earned $13 billion, down from $16 billion the year before. One statement, and two very different stories. [title] In this video, we'll see what qualifies, and where some companies you know drew the line. Then we'll work through one company's numbers, from the first loss to the finished statement.
 
 ## What qualifies (qualify)
 
@@ -37,17 +45,53 @@ flow
 - @q2 Is selling it a strategic shift? | @q2 No > Continuing
 - @q3 By year-end, is it sold or held for sale? | @q3 No > Continuing, and a note
 - @fin (end) Report it in discontinued operations
---- @ex
-# A big change, not just any change
-table | Component? | Strategic shift? | Report it in
-- @e1 Close 3 of 60 cafes | Yes | No | Continuing operations
-- @e2 Sell the head office building | No | No | Continuing operations
-- @e3 Sell all of the cafes | Yes | Yes | **Discontinued operations**
 ```
 
-You can't call something a discontinued operation just because it's losing money. Three questions decide it. [q1] First, is it a component? That means you can clearly tell its operations and its cash flows apart from the rest of the company. [q2] Second, is getting rid of it a strategic shift, with a major effect? Think of a whole line of business, or a whole region. [q3] And third, by the end of the year, has it been sold, or does it meet the tests for held for sale? There are six of those, and they're in the unit on fixed assets. [fin] Three yeses, and it gets reported separately. [ex] So try a few. [e1] Koala closes 3 of its 60 cafes. That happens all the time. No strategic shift. [e2] It sells its head office building. A building is an asset, not a business. [e3] It sells every cafe it has. That's a whole line of business, so the answer is yes.
+You can't call something a discontinued operation just because it's losing money. Three questions decide it. [q1] First, is it a component? That means you can clearly tell its operations and its cash flows apart from the rest of the company. [q2] Second, is getting rid of it a strategic shift, with a major effect on the company? Think of a whole line of business, a whole region, or a big investment under the equity method. [q3] And third, by the end of the year, has it been sold, or does it meet the tests for held for sale? There are six of those tests. In short, management has committed to a plan, the business is ready to sell and is being marketed at a fair price, and a sale within a year is probable. [fin] If you get three yeses, it's reported separately.
 
-## The date (date)
+## Where real companies drew the line (real)
+
+```screen
+strip 1
+# How big does the change have to be?
+cards h=330
+- @ge ![turbine] General Electric ;; GE HealthCare left in 2023, and GE Vernova in 2024 // ==@ge2 Discontinued==
+- @ibm ![servers] IBM ;; Kyndryl left in 2021 // ==@ibm2 Discontinued==
+- @wm ![supermarket] Walmart ;; It sold Asda, its British supermarkets, in 2021 // ==@wm2 Continuing==
+--- @size
+strip 1
+# A big chain, next to a giant
+stack max=559
+- @rev gray 559 $559 billion ;; Walmart's revenue for the year
+stack max=559
+- @asda green 9.4 $9.4 billion ;; What it agreed to sell Asda for
+note @judge There is no set percentage ;; It is a judgment about the whole company.
+```
+
+The second question is the hard one, so let's look at some companies you know. [ge] General Electric used to be in several big businesses at once. In 2023, it split off its health care business, which makes medical scanners. In 2024, it split off the business that makes power equipment and wind turbines. What's left makes jet engines. [ge2] Both of the businesses that left went into discontinued operations. [ibm] In 2021, IBM split off Kyndryl, the unit that ran computer systems for other companies. [ibm2] Discontinued operations again. [wm] But around the same time, Walmart agreed to sell Asda, one of the big supermarket chains in Britain, for more than $9 billion. [wm2] And Walmart's income statement for that year has no discontinued operations line at all. It put a loss of $5.5 billion on the sale in with its other gains and losses. How can that be? [size] Walmart doesn't spell out its reasoning, but look at the size of the company. [rev] Its revenue that year was $559 billion. [asda] Next to that, a $9 billion sale is a sliver, and Walmart was still selling groceries in the United States and many other countries. [judge] The rules don't give a percentage. It's a judgment about the whole company, and the bigger the company, the bigger the change has to be. On the exam, you'll usually be told. Look for the words "strategic shift", or "major line of business".
+
+## Now try it on Koala Inc. (koala)
+
+```screen
+strip 1
+# Koala Inc. has two businesses
+cards h=400
+- @tea ![tea] Tea, sold in grocery stores
+- @cafe ![cafe] A chain of 60 cafes
+--- @ex
+strip 1
+# Which of these is a strategic shift?
+svg h=560
+<many name="store" count="60" across="10" x="0" y="20" size="36" step="45" green="17 36 52" data-at="e1" /><g data-at="e1"><text x="0" y="352" font-weight="500">Close 3 of the 60 cafes</text></g>
+<picture name="office" x="840" y="290" width="400" height="290" /><g data-at="e2"><text x="650" y="352" font-weight="500">Sell the head office</text></g>
+<many name="store" count="60" across="10" x="1220" y="20" size="36" step="45" green="60" data-at="e3" /><g data-at="e3"><text x="1220" y="352" font-weight="500">Sell all 60 cafes</text></g>
+<text x="0" y="404" class="ax">A component, no shift</text><text x="650" y="404" class="ax">Not a component</text><text x="1220" y="404" class="ax">A component, and a shift</text>
+<g data-at="e1b"><text x="0" y="500" font-weight="500">Continuing</text></g><g data-at="e2b"><text x="650" y="500" font-weight="500">Continuing</text></g><rect x="1208" y="458" width="248" height="58" style="fill:var(--marker)" data-at="e3b" /><g data-at="e3b"><text x="1220" y="500" font-weight="500">Discontinued</text></g>
+```
+
+Now let's use a smaller company, so we can work with the numbers. Koala Inc. has two businesses. [tea] It sells tea in grocery stores, [cafe] and it runs a chain of 60 cafes. [ex] So try the three questions. [e1] Koala closes 3 of its 60 cafes. Each cafe has its own sales and costs, so it can be a component. But closing a few of them happens all the time. There's no strategic shift, [e1b] so it stays in continuing operations. [e2] It sells its head office building. That's an asset, not a business with sales of its own. [e2b] Continuing again. [e3] It sells every cafe it has. That's a whole line of business, about to disappear. [e3b] This one is a discontinued operation, and it's the one we'll follow from here.
+
+## The date that decides (date)
 
 ```screen
 strip done 1 @oct Yes
@@ -145,7 +189,43 @@ columns h=420 max=340 $
 - @c2 Year 2 | 195 | 300
 ```
 
-So here's the bottom of the statement. [s1] The tea earned $400,000 before tax, [s2] and $300,000 after. That's income from continuing operations. [s3] Below it, in a section of its own, come the cafes. [s4] The operating loss, [s5] and the write-down, each net of tax. [s6] And net income is $195,000. Now look at [yr1] the Year 1 column. The cafes weren't for sale back then, but [yr1b] their results were moved down here, too. Every year on the page gets the same split, so you can compare them. [tea] And that answers the question we started with. The part that Koala is keeping went from $270,000 to $300,000. [chart] Net income fell, but the tea business grew. [c2] The whole drop came from cafes that Koala is getting rid of. That's what this section is for.
+So here's the bottom of the statement. [s1] The tea earned $400,000 before tax, [s2] and $300,000 after. That's income from continuing operations. [s3] Below it, in a section of its own, come the cafes. [s4] The operating loss, [s5] and the write-down, each net of tax. [s6] And net income is $195,000. Now look at [yr1] the Year 1 column. The cafes weren't for sale back then, but [yr1b] their results were moved down here, too. Every year on the page gets the same split, so you can compare them. [tea] The part that Koala is keeping went from $270,000 to $300,000. [chart] It's Johnson & Johnson's story turned around. Net income fell, but the business that's staying grew. [c2] The whole drop came from cafes that Koala is getting rid of. You can only see that because of the split.
+
+## Sold during the year, at a gain (gain)
+
+```screen
+strip off
+# Panda Industries sold its toy division on June 30
+blocks 12 ;; January | December
+- @six green 6
+bridge h=330 max=230000 $
+- @ops (start) Six months of income | 80,000
+- @g1 Gain on the sale | +120,000
+- @tx Tax at 25% | -50,000
+- @tot (total) Net of tax | 150,000
+```
+
+The cafes were still waiting for a buyer. What if the business is already gone by year-end? Take Panda Industries. It sold its toy division on June 30, and the sale was a strategic shift. [six] The division's results go in only up to the day it was sold. [ops] In those six months, it earned $80,000 before tax. [g1] Then add the gain. Panda sold the division for $120,000 more than its carrying amount. [tx] That makes $200,000, and at 25%, the tax is $50,000. [tot] So discontinued operations are $150,000, net of tax. It's the same two pieces, the year's results and the disposal. Discontinued operations don't have to be a loss.
+
+## On the balance sheet, and per share (places)
+
+```screen
+# The split shows up in two more places
+[left 50]
+cap The balance sheet
+columns h=350 max=60 $
+- (legend) gray GE's assets of discontinued operations, in billions
+- @ge1 2023 | 47.9
+- @ge2 2024 | 1.8
+[right]
+cap Earnings per share
+table J&J, 2023, diluted |
+- @e1 Continuing operations | $5.20
+- @e2 Discontinued operations | 8.52
+- @e3 (double) Net earnings | $13.72
+```
+
+The income statement isn't the only place with a split. The balance sheet has one, too. What's held for sale gets lines of its own, the assets with the assets, and the liabilities with the liabilities. You don't net them into one number. [ge1] On General Electric's balance sheet, the assets of discontinued operations were $47.9 billion at the end of 2023. [ge2] GE Vernova left in April 2024, and a year later, there was only $1.8 billion. [e1] And for a public company, earnings per share gets split as well. For 2023, Johnson & Johnson earned $5.20 a share from continuing operations, [e2] and another $8.52 from discontinued operations. [e3] Together, that's $13.72. If you were guessing next year's earnings from that, which number would you start with? Not the $13.
 
 ## If the value comes back (recover)
 
@@ -160,7 +240,7 @@ chart h=520 x=0..10 y=560000..760000:40000 $ xt="1 December 31, 8 March 31"
 eq @up Up $110,000, | @gain but the gain stops at [g:**$80,000**]
 ```
 
-One more thing can happen before the sale. [low] Say that Koala still has the cafes in March, and their fair value less costs to sell has gone up, [high] from $620,000 to $730,000. [up] That's $110,000 better. An asset you're keeping never gets written back up. But these are held for sale, so Koala does record a gain, in discontinued operations. [back] There's just one limit. It can only take back what it wrote off. [cap] So the cafes go back to $700,000, and no higher, [gain] and the gain is $80,000.
+One more thing can happen before a sale. [low] Say that Koala still has the cafes in March, and their fair value less costs to sell has gone up, [high] from $620,000 to $730,000. [up] That's $110,000 better. An asset you're keeping never gets written back up. But these are held for sale, so Koala does record a gain, in discontinued operations. [back] There's just one limit. It can only take back what it wrote off. [cap] So the cafes go back to $700,000, and no higher, [gain] and the gain is $80,000.
 
 ## The whole thing on one screen (recap)
 
@@ -170,38 +250,12 @@ recap
 - @r1 Qualify | @r1b A component and a strategic shift
 - @r2 The year's results | @r2b No depreciation once held for sale
 - @r3 Head office costs | @r3b Stay in continuing operations
-- @r4 Write-down | @r4b To fair value less costs to sell
+- @r4 Write-down, or gain or loss | @r4b Fair value less costs to sell
 - @r5 Present | @r5b Below the rest, and net of tax
 - @r6 Earlier years | @r6b Split the same way
 ```
 
-Here it is on one screen. [r1] To qualify, [r1b] it has to be a component, and selling it has to be a strategic shift, all by year-end. [r2] Take the year's results, [r2b] and stop depreciation on the day it's held for sale. [r3] Head office costs [r3b] stay behind. [r4] Write it down [r4b] to fair value less costs to sell. [r5] Then present both pieces [r5b] below continuing operations, net of tax. [r6] And split the earlier years [r6b] the same way.
-
-## Your turn (question)
-
-Now you try one. This question is from the book. Grizzly Inc. is selling its printing division, and there's nothing to compute. You have four costs, and only one of them has to go with the division. Watch the dates, and watch the word "must". [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# What goes with the printing division
-timeline 0..12
-- 0 January 1, Year 2
-- @held 7 August 1 ;; Held for sale
-- 12 December 31, Year 2
-- @dep span gray 0..7 Depreciation
-- @int span green row=2 0..12 Interest on the loan that the sale pays off
-text @head Head office costs stay behind, with the rest of Grizzly
---- @ans
-# Only the loan's interest has to go with it
-answers
-- @x1 Head office costs... ;; The sale does not make them go away
-- @ok Interest on a loan... ;; The loan ends when the division is sold
-- @x2 Depreciation... ;; It stopped on August 1
-- @x3 Interest on corporate bonds... ;; Allowed, but not required
-```
-
-Let's put the costs on a timeline. [held] The division was held for sale on August 1. [dep] So its depreciation runs from January through July, and there it stops. [int] Interest doesn't stop. If a loan has to be paid back when the division is sold, its interest goes with the division, for the whole year. [head] And head office costs will still be there after the sale, so they stay with the rest of Grizzly. [ans] Now go down the list. [x1] Head office costs are out, even though Grizzly used to charge them to the division. [ok] The interest on the loan to be repaid is the answer. [x2] The depreciation is there to test the date. Grizzly has seven months of it, but the choice asks for August to December, and there's none after August 1. [x3] And the bonds have nothing to do with the division. Grizzly is allowed to give it a share of that interest, but it doesn't have to, and the question says "must".
+Here it is on one screen. [r1] To qualify, [r1b] it has to be a component, and selling it has to be a strategic shift, all by year-end. [r2] Take the year's results, [r2b] and stop depreciation on the day it's held for sale. [r3] Head office costs [r3b] stay behind. [r4] If it hasn't been sold, write it down [r4b] to fair value less costs to sell. If it has, use the gain or loss on the sale. [r5] Then present both pieces [r5b] below continuing operations, net of tax. [r6] And split the earlier years [r6b] the same way. The next time you see a company's profit jump, look for this section first.
 
 ## Where to go next (outro)
 

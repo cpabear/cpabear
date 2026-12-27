@@ -1,0 +1,13 @@
+{
+  "telescope": { "shape": "wide", "bears": ["polar"], "shows": "A polar bear stands on a low, rounded grassy hill and looks through a large green telescope on a wooden tripod, pointed up and to the right, far into the distance." },
+  "coworking": { "shape": "square", "shows": "A shared office seen from above and to one side, as a small open room with two low walls: one long wooden desk with six empty green chairs, a few closed gray laptops on it, a tall plant in a white pot, and a hanging lamp." },
+  "store": { "shape": "wide", "bears": ["brown"], "shows": "A small outdoor gear store, open at the front like a stage set, on a small tile. Its shelves are half empty: one green tent, one pair of hiking boots, one backpack. A brown bear in a green apron stands inside and reaches up to switch off the hanging lamp." },
+  "trend": { "shape": "square", "shows": "Four bars of a bar chart standing on a gray slab, each clearly shorter than the one before it from left to right. The first three are gray and the last, shortest one is green." },
+  "loan": { "shape": "square", "shows": "A thick stack of white paper, a loan agreement with a green clip at its top and plain gray lines for the words, beside a small steel alarm clock with a blank white face and two hands." },
+  "strike": { "shape": "square", "bears": ["brown", "panda"], "shows": "A brown bear and a giant panda stand side by side, each holding up a blank picket sign on a wooden stick, one sign green and one white, in front of a closed gray warehouse shutter door. Calm, serious faces." },
+  "truck": { "shape": "square", "shows": "A white delivery truck with a green cab, seen from behind and to one side, driving away. Its back doors are open and the inside is empty." },
+  "bank": { "shape": "square", "shows": "A small classical bank building with four white columns, a triangular gable, wide steps, and a closed green door. No sign." },
+  "sale": { "shape": "square", "shows": "A small empty shop, white with a green awning and a dark, bare window, with a blank green sign on a wooden post in front of it, like a sign for a property that is for sale." },
+  "owner": { "shape": "square", "bears": ["brown"], "shows": "A brown bear in a green cardigan holds out a signed letter, white with plain gray lines and one looping gray signature, in one paw, and hugs a round cloth money bag to its side with the other arm." },
+  "film": { "shape": "square", "shows": "A classic film camera, charcoal and silver with a round lens, beside a small green film canister with a strip of brown film curling out of it. No brand marks." }
+}

@@ -92,7 +92,18 @@ const icon = (id) => {
 const escape = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 // Keeps a line from ending inside a word such as self-insurance, in the title, a T account, and a document.
 const whole = (html) => html.replace(/(?<![\w<"=-])\w+(?:-\w+)+(?![^<]*>)/g, `<span style="white-space:nowrap">$&</span>`);
-/** Bold, highlights, strikes, colors, icons, and line breaks. */
+/** A picture that goes with words or stands in a drawing, by its name: its file, copied beside the page, or null with a note
+    that it is still to come. What it shows is in the folder's pictures.json (see tools/pictures.py). */
+const shows = existsSync(join(folder, "pictures.json")) ? JSON.parse(readFileSync(join(folder, "pictures.json"), "utf8")) : {};
+const pictureFile = (id) => {
+  const file = ["webp", "png", "jpg", "jpeg", "svg"].map((ending) => `${id}.${ending}`).find((f) => existsSync(join(folder, f)));
+  if (file) return copyFileSync(join(folder, file), join(out, file)), file;
+  if (!shows[id]) fail(`there is no picture "${id}" in the folder, and pictures.json does not say what it shows`);
+  console.log(`note: no picture yet for "${id}": ${shows[id]?.shows ?? ""}`);
+  return null;
+};
+const pic = (id) => { const file = pictureFile(id); return file ? `<img class="pic" src="${file}" alt="" />` : `<span class="pic empty">${icon("image")}</span>`; };
+/** Bold, highlights, strikes, colors, icons, pictures, and line breaks. */
 const inline = (text, time = null) => {
   const mark = (tag) => (_, body) => {
     const [t, rest] = takeCue(body);
@@ -104,6 +115,7 @@ const inline = (text, time = null) => {
     .replace(/~~(.+?)~~/g, mark("strike"))
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
     .replace(/(?<![a-z]):([a-z][a-z0-9-]+):(?!\w)/g, (_, id) => icon(id))
+    .replace(/!\[([\w-]+)\]/g, (_, id) => pic(id))
     .replace(/\[(g|q):(.+?)\]/g, '<span class="$1">$2</span>')
     .replace(/ \/\/ /g, "<br />");
 };
@@ -271,11 +283,14 @@ const BLOCKS = {
   },
   cards: (args, items, t) => {
     const times = step(items, t, 0.2);
-    const joint = options(args)[0].join; // what stands between the cards, such as + or =
-    return `<div class="cards${joint ? " joined" : ""}">${items.map((item, n) => {
-      const m = /^:([a-z0-9-]+):\s*/.exec(item.rest);
+    // join: what stands between the cards, such as + or =. h: how tall their pictures are.
+    const { join: joint, h } = options(args)[0];
+    const pictures = items.some((item) => item.rest.startsWith("!["));
+    return `<div class="cards${joint ? " joined" : ""}${pictures ? " pictures" : ""}"${pictures ? ` style="--tall:${Number(h ?? 330)}px"` : ""}>${items.map((item, n) => {
+      const m = /^(?::([a-z0-9-]+):|!\[([\w-]+)\])\s*/.exec(item.rest);
       const body = m ? item.rest.slice(m[0].length) : item.rest;
-      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}">${icon(m[1])}</div>` : ""}${pair(body, { time: times[n] })}</div>`;
+      const seen = m?.[2] && !fx(times[n]).includes("data-hide"); // a picture is in full color from the start, and only its words wait
+      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${seen ? "" : fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}">${m[1] ? icon(m[1]) : pic(m[2])}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>`;
     }).join("")}</div>`;
   },
   buckets: (args, items, t, width) => {
@@ -705,6 +720,22 @@ const BLOCKS = {
       if (![+a.x, +a.y, size].every(Number.isFinite) || !a.name) return fail(`${scene.id}: an icon needs name, x, and y`), "";
       const line = size < 62 ? 3.9 : 4.8, tone = a.class ? `;color:${{ green: "var(--green-text)", gray: "#a4abb3" }[a.class]}` : ""; // lines about as thick at every size
       return icon(a.name).replace("<svg ", `<svg x="${+a.x - size / 2}" y="${a.y}" width="${size}" height="${size}" style="stroke-width:${+(line * 24 / size).toFixed(2)}${tone}"${a["data-at"] ? ` data-at="${a["data-at"]}"` : ""} `);
+    // <picture name="cafe" x="300" y="420" width="260" height="260" />, a picture that stands on y with its middle at x, as large
+    // as fits in its width and height.
+    }).replace(/<picture\b([^>]*?)\/>/g, (_, attrs) => {
+      const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]])), [x, y, w, tall] = [+a.x, +a.y, +a.width, +a.height];
+      if (![x, y, w, tall].every(Number.isFinite) || !a.name) return fail(`${scene.id}: a picture needs name, x, y, width, and height`), "";
+      const file = pictureFile(a.name), cues = Object.entries(a).filter(([k]) => k.startsWith("data-")).map(([k, v]) => ` ${k}="${v}"`).join("");
+      return file ? `<image href="${file}" x="${x - w / 2}" y="${y - tall}" width="${w}" height="${tall}" preserveAspectRatio="xMidYMax meet"${cues} />` : `<g${cues}><rect x="${x - w / 2}" y="${y - tall}" width="${w}" height="${tall}" rx="10" style="fill:var(--track)" />${icon("image").replace("<svg ", `<svg x="${x - 30}" y="${y - tall / 2 - 30}" width="60" height="60" `)}</g>`;
+    // <many name="store" count="60" across="10" x="0" y="0" size="38" step="50" green="3" data-at="e1" />, many of one icon in
+    // rows, gray, of which the first few (or, as green="4 17 38", those numbers) turn green at the cue.
+    }).replace(/<many\b([^>]*?)\/>/g, (_, attrs) => {
+      const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]])), [x, y, count, across, size] = [+a.x, +a.y, +a.count, +a.across, +(a.size ?? 38)], step = +(a.step ?? size * 1.3);
+      if (![x, y, count, across, size, step].every(Number.isFinite) || !a.name || !a["data-at"]) return fail(`${scene.id}: "many" needs name, count, across, x, y, and data-at`), "";
+      const picked = (a.green ?? "").split(/[\s,]+/).filter(Boolean).map(Number), on = new Set(picked.length === 1 ? Array.from({ length: picked[0] }, (_, i) => i + 1) : picked);
+      const one = (n, color) => icon(a.name).replace("<svg ", `<svg x="${+(x + ((n - 1) % across) * step).toFixed(1)}" y="${+(y + Math.floor((n - 1) / across) * step).toFixed(1)}" width="${size}" height="${size}" style="stroke-width:${+(60 / size).toFixed(2)};color:${color}" `);
+      const all = Array.from({ length: count }, (_, i) => i + 1);
+      return `<g>${all.map((n) => one(n, "#a4abb3")).join("")}</g>${on.size ? `<g data-at="${a["data-at"]}" data-fx="fade" data-hide="1">${all.filter((n) => on.has(n)).map((n) => one(n, "var(--green)")).join("")}</g>` : ""}`;
     // <wave y="355" data-at="r1" />, the short wave between two parts of a drawing, at the size it has between two blocks
     }).replace(/<wave y="(\d+)" ([^>]*?)\/>/g, (_, y, attrs) => `<g ${attrs} data-fx="fade"><path aria-hidden="true" transform="translate(0 ${y - 9}) scale(2.237)" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" style="fill:none;stroke:#bcc2c9;stroke-width:1.5;stroke-linecap:round" /></g>`)
     .replace(/<arrow\b([^>]*?)\/>/g, (_, attrs) => {
@@ -825,6 +856,7 @@ const parse = (lines) => {
 
 const strips = meta.strip ? cells(meta.strip) : null;
 const stripHTML = [];
+let stripOff = Infinity; // when "strip off" puts the steps away, for boards about something else
 let boardCount = 0;
 const board = (lines, start, end, last) => {
   boardStart = start;
@@ -832,7 +864,8 @@ const board = (lines, start, end, last) => {
   const head = blocks.find((b) => b.kind === "head");
   const begin = start + 0.35;
   for (const b of blocks.filter((x) => x.kind === "strip")) {
-    // strip 2, and later strip done 2 @cue The result
+    // strip 2, and later strip done 2 @cue The result. strip off puts the steps away from this board on.
+    if (b.args === "off") { stripOff = Math.min(stripOff, start); continue; }
     const m = /^(done )?(\d)\s*(.*)$/.exec(b.args);
     const [time, text] = takeCue(m[3]);
     stripHTML.push({ step: Number(m[2]), done: Boolean(m[1]), time: time ?? begin, begin, text });
@@ -874,7 +907,7 @@ const board = (lines, start, end, last) => {
   const html = parts.map(([, part]) => part).join("");
   const [ht, title] = head ? takeCue(head.args) : [null, ""];
   const asks = scenes.findIndex((s) => isQuestion(s.id));
-  const striped = strips && stripHTML.length && scene.id !== "hook" && (asks < 0 || scenes.indexOf(scene) < asks);
+  const striped = strips && stripHTML.length && scene.id !== "hook" && start < stripOff && (asks < 0 || scenes.indexOf(scene) < asks);
   boardCount++;
   return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : ` data-out="${(end - 0.28).toFixed(3)}"`}>${head ? `<div class="head"${fx(ht ?? begin)}>${inline(title)}</div>` : ""}<div class="body">${html}</div></div>`;
 };
@@ -959,7 +992,7 @@ for (const s of scenes) for (const cue of Object.keys(CUES.scenes[s.id])) if (![
 const lastScene = CUES.scenes[scenes.at(-1).id];
 let strip = "";
 if (strips && stripHTML.length) {
-  const until = CUES.scenes.question?.start ?? lastScene.start;
+  const until = Math.min(stripOff, CUES.scenes.question?.start ?? lastScene.start);
   // A step with only a "done" line starts with that line's board, not when its result is said.
   const starts = strips.map((_, i) => stripHTML.find((s) => s.step === i + 1 && !s.done)?.time ?? stripHTML.find((s) => s.step === i + 1)?.begin);
   const from = Math.min(...stripHTML.map((s) => s.time), ...starts.filter(Boolean));
