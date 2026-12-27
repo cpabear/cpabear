@@ -27,6 +27,7 @@ import video from "./videos.module.css";
 const SCRIPTS = "https://github.com/cpabear/cpabear/blob/main/videos/";
 const SPEEDS = [1, 1.25, 1.5, 1.75, 2];
 const SPEED_KEY = "cpabear-video-speed";
+const VOLUME_KEY = "cpabear-video-volume";
 
 export const STATUS_NAMES: Record<VideoStatus, string> = {
   review: "To review",
@@ -52,6 +53,27 @@ function savedSpeed(): number {
     return SPEEDS.includes(speed) ? speed : 1;
   } catch {
     return 1;
+  }
+}
+
+/** Gives a player the volume last set on one. A browser starts each at full
+ *  volume, and every video here has a player of its own. */
+function restoreVolume(player: HTMLVideoElement): void {
+  try {
+    const { volume, muted } = JSON.parse(window.localStorage.getItem(VOLUME_KEY) ?? "{}");
+    if (typeof volume === "number") player.volume = Math.min(1, Math.max(0, volume));
+    player.muted = muted === true;
+  } catch {
+    // Nothing usable is saved: the player keeps its own.
+  }
+}
+
+/** Keeps a choice in this browser, for the next video and the next visit. */
+function keep(key: string, value: string): void {
+  try {
+    window.localStorage.setItem(key, value);
+  } catch {
+    // Storage is blocked: the choice lasts for this video.
   }
 }
 
@@ -101,6 +123,7 @@ export default function VideoReview({
   const { action } = useHistory();
   useEffect(() => {
     setSpeed(savedSpeed());
+    if (player.current) restoreVolume(player.current);
     if (action === "PUSH") void player.current?.play().catch(() => {});
   }, []);
   useEffect(() => {
@@ -112,11 +135,7 @@ export default function VideoReview({
 
   const pickSpeed = (next: number) => {
     setSpeed(next);
-    try {
-      window.localStorage.setItem(SPEED_KEY, String(next));
-    } catch {
-      // Private browsing: the choice lasts for this page.
-    }
+    keep(SPEED_KEY, String(next));
   };
 
   const goTo = useCallback((seconds: number) => {
@@ -215,6 +234,10 @@ export default function VideoReview({
         onRateChange={(event) => {
           const rate = event.currentTarget.playbackRate;
           if (SPEEDS.includes(rate) && rate !== speed) pickSpeed(rate);
+        }}
+        onVolumeChange={(event) => {
+          const { volume, muted } = event.currentTarget;
+          keep(VOLUME_KEY, JSON.stringify({ volume, muted }));
         }}
         onError={() => setFailed(true)}
       >
