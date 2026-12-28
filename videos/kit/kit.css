@@ -105,7 +105,7 @@ mark > span { position: relative; }
 .note > b { display: block; }
 
 /* Lists */
-.list { --mk: 0.8em; display: flex; flex-direction: column; gap: 0.8em; } /* --mk: a check's or an x's circle, a little taller than a capital letter and centered on it */
+.list { --mk: 0.909em; display: flex; flex-direction: column; gap: 0.8em; } /* --mk: a check's or an x's circle, a quarter taller than a capital letter (40px beside 44px text) and centered on it */
 .list.tight { gap: 0.5em; }
 .li { display: flex; gap: 0.7em; align-items: flex-start; }
 .li > div { flex: 1; min-width: 0; }
