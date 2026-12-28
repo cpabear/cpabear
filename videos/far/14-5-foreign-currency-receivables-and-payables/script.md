@@ -21,32 +21,32 @@ list plain
 - @h3 The bill __@h3b stays the same__
 - @h4 What it is worth in dollars __@h4b* does not__
 --- @net
-# Netflix owes __@ti2 the same €1.3 billion__ every year
+# Netflix owed __@ti2 the same €1.3 billion__ every year
 logo netflix
-table One loan, due in 2027 | Dollars for a euro | In dollars
+table One loan, due in 2027 | Dollars for one euro | In dollars
 - @n1 December 31, 2021 | $1.14 | __@n1b $1.48 billion__
 - @n2 December 31, 2022 | $1.07 | __@n2b* $1.39 billion__
 - @n3 December 31, 2023 | $1.10 | __@n3b* $1.43 billion__
-small Rounded, from Netflix's Forms 10-K for 2022 and 2023; rates worked out from them
+small Rounded, from Netflix's Forms 10-K for 2022 and 2023 // The dollars for one euro are our own division
 --- @gl
-# A gain, then a loss, and __@ti3 nothing paid yet__
+# A gain, then a loss, __@ti3 years before it was due__
 logo netflix
 buckets h=230
 - @g1 ![movie-night] 2022: the euro got weaker
-  - @g1b From $1.14 to $1.07
+  - @g1b €1 went from $1.14 to $1.07
   - @g1c A gain on its euro debt: // __@g1d* $353 million__
 - @g2 ![projector] 2023: the euro got stronger
-  - @g2b From $1.07 to $1.10
+  - @g2b €1 went from $1.07 to $1.10
   - @g2c A loss on its euro debt: // __@g2d=yellow* $176 million__
-small All of its euro notes; from Netflix's Forms 10-K for 2022 and 2023
+small All of its euro notes, from Netflix's Forms 10-K for 2022 and 2023; the rates are our own division
 ```
 
-A foreign currency payable is a bill that you have to pay in [ti1] another country's money. [h1] You owe [h1b] euros, or pounds, or yen. [h2] A receivable is the opposite: [h2b] somebody owes them to you. [h3] The bill [h3b] stays the same, [h4] but exchange rates move, so what it's worth in dollars [h4b] doesn't. And your books are in dollars. [net] Take Netflix. One of its loans is for [ti2] 1.3 billion euros, and that never changes. [n1] At the end of 2021, that was [n1b] $1.48 billion. [n2] A year later, it was [n2b] $1.39 billion, [n3] and a year after that, [n3b] $1.43 billion. [gl] And that shows up in income. [g1] In 2022, the euro got weaker. [g1b] So it would take fewer dollars to pay back all of Netflix's euro debt, [g1c] and that's a gain of [g1d] $353 million. [g2] In 2023, [g2b] the euro got stronger, [g2c] and it had a loss of [g2d] $176 million. [ti3] And this loan isn't even due until 2027. [title] In this video, we'll see [counts] which deals count, and take one bill through its three dates: [record] the day you record it, [yearend] the end of the year, and [settle] the day you pay. Then we'll turn it around [sale] for a sale, borrow in euros [loan] with a loan, and read [quote] a rate that's written upside down. And we'll finish with [other] what goes somewhere else.
+A foreign currency payable is a bill that you have to pay in [ti1] another country's money. [h1] You owe [h1b] euros, or pounds, or yen. [h2] A receivable is the opposite: [h2b] somebody owes them to you. [h3] The bill [h3b] stays the same, [h4] but exchange rates move, so what it's worth in dollars [h4b] doesn't. And your books are in dollars. [net] Take Netflix. One of its loans was for [ti2] 1.3 billion euros, and that never changed. [n1] At the end of 2021, that was [n1b] $1.48 billion. [n2] A year later, it was [n2b] $1.39 billion, [n3] and a year after that, [n3b] $1.43 billion. [gl] And that shows up in income. [g1] In 2022, the euro got weaker. [g1b] So it would take fewer dollars to pay back all of Netflix's euro debt, [g1c] and that's a gain of [g1d] $353 million. [g2] In 2023, [g2b] the euro got stronger, [g2c] and Netflix had a loss of [g2d] $176 million. And [ti3] this loan wasn't due until 2027. [title] In this video, we'll see [counts] which deals count, and take one bill through its three dates: [record] the day you record it, [yearend] the end of the year, and [settle] the day you pay. Then we'll turn it around [sale] for a sale, borrow in euros [loan] with a loan, and read [quote] a rate that's written upside down. And we'll finish with [other] what goes somewhere else.
 
 ## Which deals count? (counts)
 
 ```screen
-# Panda Industries keeps __@ti1 its books in dollars__
+# Panda Industries does __@ti1 its business in dollars__
 [left 38]
 image chocolate-line 1:1 w=480
 [right]
@@ -58,11 +58,11 @@ list plain
 # Look at __@ti2 what gets paid__, not at who is far away
 table For Panda Industries | Foreign currency?
 - @t1 A machine from Germany, paid for in euros | @t1b __@t1c* Yes__
-- @t2 A sale to a shop in London, paid in dollars | @t2b __@t2c=yellow* No__
+- @t2 A sale to a shop in London, paid in dollars ;; The exchange rate is __@t2x the shop's problem__ | @t2b __@t2c=yellow* No__
 - @t3 A loan from a bank in Chicago, repaid in euros | @t3b __@t3c* Yes__
 ```
 
-So which deals does this apply to? [c1] Panda Industries makes chocolate in the U.S. It earns dollars, spends dollars, and [ti1] keeps its books in dollars. [c2] That makes the dollar [c2b] its functional currency. [c3] And any deal that will be paid in some other money is [c3b] a foreign currency transaction. [three] So try these three. [t1] It buys a machine from Germany, and it'll pay in euros. [t1b] [t1c] Yes. [t2] It sells chocolate to a shop in London, and the shop will pay in dollars. [t2b] [t2c] No. Panda knows exactly how many dollars it'll get. It's the shop that has to worry about the exchange rate. [t3] And what about a loan from a bank in Chicago that has to be paid back in euros? [t3b] [t3c] Yes. The bank is American, but the debt is in euros. So [ti2] look at what gets paid, not at who's far away.
+So which deals does this apply to? [c1] Panda Industries makes chocolate in the U.S., and it does most of [ti1] its business in dollars. [c2] That makes the dollar [c2b] its functional currency. [c3] And any deal that will be paid in some other money is [c3b] a foreign currency transaction. [three] So try these three. [t1] It buys a machine from Germany, and it'll pay in euros. [t1b] [t1c] Yes. [t2] It sells chocolate to a shop in London, and the shop will pay in dollars. [t2b] [t2c] No. Panda knows exactly how many dollars it'll get. It's [t2x] the shop that has to worry about the exchange rate. [t3] And what about a loan from a bank in Chicago that has to be paid back in euros? [t3b] [t3c] Yes. The bank is American, but the debt is in euros. So [ti2] look at what gets paid, not at who's far away.
 
 ## Date 1: record it (record)
 
@@ -74,7 +74,7 @@ timeline 0..60 pad=60
 text @o3 November 1: __@o3b=yellow* nothing to record__
 text @o4 December 1: __@o4b* record it__, at that day's rate
 --- @fob
-# Whose day is it? __@tf Read the seller's terms__
+# When is it yours? __@tf Read the seller's terms__
 buckets h=230
 - @f1 ![ship] Free on board (FOB) // shipping point
   - @f1b It is the buyer's __@f1c when it ships__
@@ -97,7 +97,7 @@ journal December 1: €1 is $1.10
 text @j3 From here on, __@j3b* only one of them moves__
 ```
 
-[o1] Panda orders that machine on November 1, when a euro costs $1.08. [o3] And there's [o3b] nothing to record, because [ti1] an order is only a promise. [o2] The machine arrives on December 1, [o4] and that's the day [o4b] to record it. [fob] Why that day? You record it when it becomes yours, so [tf] read the seller's terms. [f1] With {FOB|F O B} shipping point, that's [f1b] the day that [f1c] it ships. [f2] With {FOB|F O B} destination, it's [f2b] the day that [f2c] it arrives, and that's what Panda has. [price] [p1] The price is [p1b] 100,000 euros. [p2] Now you need the spot rate, which is just the exchange rate today. [ti2] On December 1, it's [p2b] $1.10 for a euro. [p3] So multiply, and it's [p3b] $110,000. [ent] [j1] Debit [j1b] equipment, [j2] and credit [j2b] accounts payable, [ti3] both at that rate. Now, watch those two accounts. [j3] Because from here on, [j3b] only one of them moves.
+[o1] Panda orders that machine on November 1, when a euro costs $1.08. [o3] And there's [o3b] nothing to record, because [ti1] an order is only a promise. [o2] The machine arrives on December 1, [o4] and that's the day [o4b] to record it. [fob] Why that day? You record it when it becomes yours, so [tf] read the seller's terms. [f1] With {FOB|F O B} shipping point, that's [f1b] the day that [f1c] it ships. [f2] With {FOB|F O B} destination, it's [f2b] the day that [f2c] it arrives, and that's what Panda has. [price] [p1] The price is [p1b] 100,000 euros. [p2] Now you need the spot rate, which is just that day's exchange rate. [ti2] On December 1, it's [p2b] $1.10 for a euro. [p3] So multiply, and it's [p3b] $110,000. [ent] [j1] Debit [j1b] equipment, [j2] and credit [j2b] accounts payable, [ti3] both at that rate. Now, watch those two accounts. [j3] Because from here on, [j3b] only one of them moves.
 
 ## Date 2: the year ends (yearend)
 
@@ -107,15 +107,15 @@ text @j3 From here on, __@j3b* only one of them moves__
 image bill-balloon 4:3 w=660
 [right]
 list plain
-- @m1 The machine is __@m1b nonmonetary__: // it stays at what it cost
+- @m1 The machine is __@m1b nonmonetary__: // it stays at __@m1c what it cost__
 - @m2 The bill is __@m2b monetary__: // it is a fixed number of euros
 - @m3 So use __@m3b* the rate on December 31__
 --- @bars
 # December 31: a euro is __@ti2 $1.16__
-stack max=116000 The machine, at December 1's $1.10
-- @s1 gray 110000 __@s1b $110,000__ ;; Still
-stack max=116000 The bill: €100,000 at December 31's $1.16
-- @s2 gray 110000 $110,000 ;; At $1.10
+stack max=116000 The machine: still at $1.10 for a euro
+- @s1 gray 110000 __@s1b $110,000__ ;; What it cost
+stack max=116000 The bill: €100,000, now at $1.16 for a euro
+- @s2 gray 110000 $110,000 ;; What it was
 - @s3 green 6000 __@s3b* $6,000__ ;; More
 --- @who
 # Who loses, __@tw and why__?
@@ -138,7 +138,7 @@ table Dollars for a euro | Rate | Use it?
 - @w3 Forward rate on December 31, // for euros on January 30 | $1.17 | @w3b __@w3c=yellow* No__
 ```
 
-Now the year ends, and Panda hasn't paid yet. So go back to those two accounts. [m1] The machine is [m1b] a nonmonetary item, like inventory, or land. It cost $110,000, and it [ti1] stays there. [m2] But the bill is [m2b] a monetary item. It's a fixed number of euros, [m3] so you measure it again [m3b] at today's rate. [bars] On December 31, [ti2] a euro costs $1.16. [s1] The machine is [s1b] still $110,000. [s2] The bill was $110,000, too, [s3] and now it takes [s3b] $6,000 more to pay it. [who] So [tw] who loses here? [v3] The euro got stronger, [v1] so Panda needs more dollars for the same 100,000 euros. That's [v1b] a loss for Panda. [v2] And the seller? Its books are in euros, and it gets the same 100,000 as before, so it has [v2b] no gain at all. [loss] [k1] So debit [k1b] a foreign currency loss, [k2] and credit [k2b] accounts payable. [k3] The loss goes [k3b] in net income, [ti3] even though Panda hasn't paid anything. [k4] It's [k4b] not OCI. [which] And be careful [ti4] which rate you pick. [w1] It's the spot rate on December 31. [w1b] [w1c] [w2] It isn't the rate on the day that Panda pays, [w2b] [w2c] even if you know it by the time the statements go out. [w3] And it isn't the forward rate, [w3b] [w3c] which is a price today for euros that come later.
+Now the year ends, and Panda hasn't paid yet. So go back to those two accounts. [m1] The machine is [m1b] a nonmonetary item, like inventory, or land. It cost [m1c] $110,000, and it [ti1] stays there. [m2] But the bill is [m2b] a monetary item. It's a fixed number of euros, [m3] so you measure it again [m3b] at today's rate. [bars] On December 31, [ti2] a euro costs $1.16. [s1] The machine is [s1b] still $110,000. [s2] The bill was $110,000, too, [s3] and now it takes [s3b] $6,000 more to pay it. [who] So [tw] who loses here? [v3] The euro got stronger, [v1] so Panda needs more dollars for the same 100,000 euros. That's [v1b] a loss for Panda. [v2] And the seller? Its books are in euros, and it gets the same 100,000 as before, so it has [v2b] no gain at all. [loss] [k1] So debit [k1b] a foreign currency loss, [k2] and credit [k2b] accounts payable. [k3] The loss goes [k3b] in net income, [ti3] even though Panda hasn't paid anything. [k4] It's [k4b] not OCI. [which] And be careful [ti4] which rate you pick. [w1] It's the spot rate on December 31. [w1b] [w1c] [w2] It isn't the rate on the day that Panda pays, [w2b] [w2c] even if you know it by the time the statements go out. [w3] And it isn't the forward rate, [w3b] [w3c] which is a price today for euros that come later.
 
 ## Date 3: pay it (settle)
 
@@ -152,7 +152,7 @@ text @j4 The euro got weaker, so the bill took __@j4b* fewer dollars__
 --- @years
 # Each year has __@ti2 its own part__
 chart h=560 x=0..70 y=104000..120000:4000 $ xt="5 December 1, 35 December 31, 65 January 30"
-- @y1 line dark 5,110000 35,116000 at=9,117600 ;; Year 1: $6,000 loss
+- @y1 line dark 5,110000 35,116000 at=9,117600 to=21 ;; Year 1: $6,000 loss
 - @y2 line green 35,116000 65,113000 at=47,118200 ;; Year 2: $3,000 gain
 - @y0 (hl@y0b) dot dark 5,110000 at=8,107000 ;; €1 is $1.10: $110,000
 - @y1 (hl@y1b) dot dark 35,116000 at=29,112000 ;; €1 is $1.16: $116,000
@@ -166,7 +166,7 @@ table The €100,000 bill | Dollars for a euro | Net income
 text @r4 Start from __@r4b* the last balance sheet__, if there was one
 ```
 
-On January 30, the euro is down to $1.13, and [ti1] Panda pays. [j1] Take [j1b] the whole bill off the books. It's there at $116,000. [j2] But buying 100,000 euros only takes [j2b] $113,000 in cash. [j3] So there's [j3b] a $3,000 gain. [j4] Why a gain? The euro got weaker, so the bill took [j4b] fewer dollars than the books said. [years] Here's the whole trip. [y0] It started at [y0b] $110,000. [y1] In Year 1, it went up to [y1b] $116,000, so there's a $6,000 loss. [y2] In Year 2, [y3] it came down to [y3b] $113,000, and that's a $3,000 gain. [ti2] Each year reports its own part. [trap] And that's a trap on the exam. [ti3] What if a question asks for Year 2 alone? [r1] The $6,000 loss was last year's. [r2] So the answer is [r2b] a $3,000 gain. [r3] One of the wrong choices will be the whole trip, [r3b] a $3,000 loss. [r4] So start from [r4b] the last balance sheet, unless the deal came after it.
+On January 30, the euro is down to $1.13, and [ti1] Panda pays. [j1] Take [j1b] the whole bill off the books. It's there at $116,000. [j2] But buying 100,000 euros only takes [j2b] $113,000 in cash. [j3] So there's [j3b] a $3,000 gain. [j4] Why a gain? The euro got weaker, so the bill took [j4b] fewer dollars than the books said. [years] Here's the whole trip. [y0] It started at [y0b] $110,000. [y1] In Year 1, it went up to [y1b] $116,000, so there's a $6,000 loss. [y2] In Year 2, [y3] it came down to [y3b] $113,000, and that's a $3,000 gain. [ti2] Each year reports its own part. [trap] Now, what if a question asks [ti3] for Year 2 alone? [r1] The $6,000 loss was last year's. [r2] So the answer is [r2b] a $3,000 gain. [r3] A wrong choice may be the whole trip, [r3b] a $3,000 loss. [r4] So start from [r4b] the last balance sheet, unless the deal came after it.
 
 ## A sale works the other way (sale)
 
@@ -184,8 +184,8 @@ list plain
 # Only __@ti2 the receivable__ moves
 table £50,000 to collect | Dollars for a pound | Receivable | Net income
 - @b1 November 15, the sale | $1.30 | __@b1b $65,000__ |
-- @b2 December 31 | $1.36 | __@b2b $68,000__ | @b2c __@b2d* $3,000 gain__
-- @b3 January 15, the shop pays | $1.33 | __@b3b $66,500__ | @b3c __@b3d=yellow* $1,500 loss__
+- @b2 December 31 | __@b2a $1.36__ | __@b2b $68,000__ | @b2c __@b2d* $3,000 gain__
+- @b3 January 15, the shop pays | __@b3a $1.33__ | __@b3b $66,500__ | @b3c __@b3d=yellow* $1,500 loss__
 --- @ren
 # On January 15, __@tr the shop pays__
 journal January 15: £1 is $1.33
@@ -194,13 +194,21 @@ journal January 15: £1 is $1.33
 - @y5 Cr __@y5b Accounts receivable__ | 68,000
 text @y6 The pound got weaker, so it brought in __@y6b=yellow* fewer dollars__
 --- @ask
-# Ask: is that __@ti3 more dollars, or fewer__?
+# Ask how many dollars you will __@ti3 get, or pay__
 table If the foreign currency gets | Stronger | Weaker
 - @q1 You will be paid in it | @q1b __@q1c* Gain__ | @q3 Loss
 - @q2 You have to pay in it | @q2b __@q2c=yellow* Loss__ | @q3 Gain
+--- @dol
+# A weaker dollar is __@td a stronger foreign currency__
+buckets h=230
+- @u1 ![london-sweets] A receivable in pounds
+  - @u1b Brings in more dollars: // __@u1c* a gain__
+- @u2 ![choc-crate] A payable in euros
+  - @u2b Takes more dollars: // __@u2c=yellow* a loss__
+small The dollar gets weaker when €1 or £1 costs more dollars
 ```
 
-Now turn it around. [ti1] Panda sells [a1] chocolate to a shop in London, and this time, the shop will pay in pounds: [a1b] 50,000 of them. [a2] On November 15, [a2b] a pound is $1.30, [a3] so Panda records [a3b] $65,000 of sales revenue. [a4] And that number [a4b] never changes. [rows] Only [ti2] the receivable moves. [b1] It starts at [b1b] $65,000. [b2] On December 31, the pound is up to $1.36, so those pounds are worth [b2b] $68,000. [b2c] That's more dollars for Panda, so it has [b2d] a $3,000 gain. [b3] On January 15, the shop pays, and the pound is down to $1.33. Panda gets [b3b] $66,500, [b3c] and that's [b3d] a $1,500 loss. [ren] So on the day that [tr] the shop pays, [y3] debit [y3b] cash for $66,500, [y4] debit [y4b] the loss, [y5] and take [y5b] the whole receivable off, at $68,000. [y6] The pound got weaker, so it brought in [y6b] fewer dollars than the books said. [ask] So you don't have to memorize this. Just ask: [ti3] is that more dollars for me, or fewer? [q1] Say that the pound gets stronger. If somebody's going to pay you pounds, [q1b] you'll get more dollars. [q1c] That's a gain. [q2] If you have to pay in pounds, [q2b] you'll need more dollars. [q2c] That's a loss. [q3] And if the pound gets weaker, both of those flip.
+Now turn it around. [ti1] Panda sells [a1] chocolate to a shop in London, and this time, the shop will pay in pounds: [a1b] 50,000 of them. [a2] On November 15, [a2b] a pound is $1.30, [a3] so Panda records [a3b] $65,000 of sales revenue. [a4] And that number [a4b] never changes. [rows] Only [ti2] the receivable moves. [b1] It starts at [b1b] $65,000. [b2] On December 31, the pound is up to [b2a] $1.36, so those pounds are worth [b2b] $68,000. [b2c] That's more dollars for Panda, so it has [b2d] a $3,000 gain. [b3] On January 15, the shop pays, and the pound is down to [b3a] $1.33. Panda gets [b3b] $66,500, [b3c] and that's [b3d] a $1,500 loss. [ren] So on the day that [tr] the shop pays, [y3] debit [y3b] cash for $66,500, [y4] debit [y4b] the loss, [y5] and take [y5b] the whole receivable off, at $68,000. [y6] The pound got weaker, so it brought in [y6b] fewer dollars than the books said. [ask] So you don't have to memorize this. Just ask: how many dollars will I [ti3] get, or pay? [q1] Say that the pound gets stronger. If somebody's going to pay you pounds, [q1b] you'll get more dollars. [q1c] That's a gain. [q2] If you have to pay in pounds, [q2b] you'll need more dollars. [q2c] That's a loss. [q3] And if the pound gets weaker, both of those flip. [dol] A question may talk about the dollar instead. If the dollar gets weaker, that just means that [td] the other currency got stronger. [u1] So a receivable [u1b] brings in more dollars, [u1c] a gain, [u2] and a payable [u2b] takes more of them, [u2c] a loss.
 
 ## A loan in euros (loan)
 
@@ -210,18 +218,34 @@ Now turn it around. [ti1] Panda sells [a1] chocolate to a shop in London, and th
 image banker 1:1 w=480
 [right]
 list plain
-- @l1 October 1: €1 is $1.10, // so it owes __@l1b $1,100,000__
-- @l2 December 31: €1 is $1.16, // so it owes __@l2b $1,160,000__
-- @l3 A loss of __@l3b=yellow* $60,000__
+- @l0 From a bank in Germany, __@l0b at 6%__
+- @l1 October 1: €1 is $1.10
+- @l1a So it owes __@l1b* $1,100,000__
+--- @more
+# On December 31, it owes __@tm more dollars__
+stack max=1160000 October 1: €1 is $1.10
+- gray 1100000 $1,100,000
+stack max=1160000 December 31: €1 is $1.16
+- @l2 gray 1100000 $1,100,000
+- @l3 green 60000 __@l3b=yellow* $60,000__ ;; Loss
+text @l2 It owes __@l2b $1,160,000__ now
+--- @three
+# Interest builds up __@t3 a little every day__
+timeline 0..60 pad=60
+- @n0 5 October 1 ;; €1 is $1.10
+- @n0 span green 5..55 Three months of interest
+- @n0 55 December 31 ;; €1 is $1.16
+text @n1 €1,000,000 × 6% × 3/12 = __@n2 €15,000__
+text @n3 Interest expense: __@n3b* the average rate__, €1 is $1.11
 --- @int
 # The interest __@ti2 has two rates__
-table €15,000 of interest, at 6% for three months | Dollars for a euro | Amount
+table Interest of €15,000 | Dollars for one euro | Amount
 - @i1 Interest payable, at December 31's rate | $1.16 | __@i1b $17,400__
-- @i2 Less: interest expense, __@i2c at the average rate__, // October 1 to December 31 | $1.11 | __@i2b (16,650)__
+- @i2 Less: interest expense, __@i2c at the average rate__ | $1.11 | __@i2b (16,650)__
 - @i3 (total) Foreign currency transaction loss | | ((@i3b $750))
 ```
 
-A loan works like a bill. That's what Netflix has. Say that on October 1, [ti1] Panda borrows a million euros from a bank in Germany, at 6%. [l1] A euro is $1.10, so it owes [l1b] $1,100,000. [l2] On December 31, at $1.16, it owes [l2b] $1,160,000. [l3] It needs more dollars to pay the same euros, so that's a loss of [l3b] $60,000. [int] A loan also has interest, and [ti2] there are two rates in it. For three months, it's 15,000 euros. [i1] The interest that Panda owes is a payable, so it uses December 31's rate, and that's [i1b] $17,400. [i2] But interest expense built up a little every day, so it uses [i2c] the average rate for those three months. At $1.11, that's [i2b] $16,650. [i3] The other [i3b] $750 is one more foreign currency loss.
+A loan works like a bill. That's what Netflix has. Say that on October 1, [ti1] Panda borrows a million euros [l0] from a bank in Germany, [l0b] at 6%. [l1] A euro is $1.10, [l1a] so it owes [l1b] $1,100,000. [more] [l2] On December 31, at $1.16, it owes [l2b] $1,160,000. It needs [tm] more dollars to pay the same euros, [l3] so that's a loss of [l3b] $60,000. [three] [n0] A loan also has interest, and it builds up [t3] a little every day. [n1] For three months, that's [n2] 15,000 euros. [n3] So the expense uses [n3b] the average rate for those months, $1.11. [int] But the interest that Panda still owes is a payable, so [ti2] it has another rate. [i1] At December 31's $1.16, it's [i1b] $17,400. [i2] Take off the expense, [i2c] at the average rate, [i2b] $16,650. [i3] The other [i3b] $750 is one more foreign currency loss.
 
 ## A rate that's upside down (quote)
 
@@ -271,7 +295,7 @@ list plain
 - @f5 Hedging and translation are in // __@f5b* Business Analysis and Reporting (BAR)__
 ```
 
-Last, don't mix this up with something that sounds the same. [x1] A bill, or a loan, [x1b] in euros is what we've been doing, and the gain or loss is [x1c] in net income. [x2] But say that Panda owns [x2b] a company in France that does its business in euros. Then [ti1] a whole set of books has to be turned into dollars, and that adjustment goes [x2c] in OCI. [fwd] And what if Panda doesn't want to take a chance on the euro? It can [tl] lock in a rate. [f3] That's [f3b] a forward contract, [f4] and using one like that is [f4b] hedging. [f5] Both of these are taught in [f5b] BAR. Here, you only have to know that they're not the same as a bill.
+Last, don't mix this up with something that sounds the same. [x1] A bill, or a loan, [x1b] in euros is what we've been doing, and the gain or loss is [x1c] in net income. [x2] But say that Panda owns [x2b] a company in France that does its business in euros. Then [ti1] a whole set of books has to be turned into dollars, and that adjustment goes [x2c] in OCI. [fwd] And what if Panda doesn't want to take a chance on the euro? It can [tl] lock in a rate. [f3] That's [f3b] a forward contract, [f4] and using one like that is [f4b] hedging. [f5] Both of these are taught in [f5b] BAR.
 
 ## The whole thing on one screen (recap)
 
@@ -282,11 +306,11 @@ recap
 - @r2 :calendar-plus: The day of the deal | @r2b Record it at __@z2* that day's spot rate__
 - @r3 :calendar-check: The end of the year | @r3b Move only __@z3* what is owed__
 - @r4 :hand-coins: The day it is paid | @r4b Use __@z4* that day's rate__
-- @r5 :scale: Gain, or loss? | @r5b More dollars for you, __@z5* or fewer__
+- @r5 :scale: Gain, or loss? | @r5b Ask how many dollars // you will __@z5* get, or pay__
 - @r6 :chart-column: Where it goes | @r6b __@z6* Net income__, each year its own part
 ```
 
-Here's the whole thing on one screen. [r1] A deal counts if it'll be [r1b] [z1] paid in another currency. [r2] On the day of the deal, [r2b] record it at [z2] that day's spot rate. [r3] At the end of the year, [r3b] move only [z3] what's owed. [z0] The machine, and the sales revenue, stay where they are. [r4] On the day it's paid, [r4b] use [z4] that day's rate. [r5] To tell a gain from a loss, [r5b] ask if it's more dollars for you, [z5] or fewer. [r6] And it all goes in [r6b] [z6] net income, each year with its own part.
+Here's the whole thing on one screen. [r1] A deal counts if it'll be [r1b] [z1] paid in another currency. [r2] On the day of the deal, [r2b] record it at [z2] that day's spot rate. [r3] At the end of the year, [r3b] move only [z3] what's owed. [z0] The machine, and the sales revenue, stay where they are. [r4] On the day it's paid, [r4b] use [z4] that day's rate. [r5] To tell a gain from a loss, [r5b] ask how many dollars you'll [z5] get, or pay. [r6] And it all goes in [r6b] [z6] net income, each year with its own part.
 
 ## Where to go next (outro)
 
