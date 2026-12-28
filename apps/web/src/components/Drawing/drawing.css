@@ -19,6 +19,7 @@
   container: drawing / inline-size;
   margin: 3.5em 0; /* clearly apart from the text around it */
   font-family: var(--ifm-font-family-base);
+  text-wrap: pretty; /* no title or label ends in a word alone, as on the slides */
 
   /* The names in the shared rules (kit.css has the slides' values) */
   --text: var(--ifm-font-color-base);
