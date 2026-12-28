@@ -18,7 +18,7 @@ image kayak-shop 1:1 w=520
 big @a Up to ((@a1 20%)) of the profit
 list plain
 - @b QBI is __@b1* qualified business income__
-- @c She does not __@c1b spend anything__ to get it
+- @c You do not __@c1b spend anything__ to get it
 --- @six
 # About __@ti2 one return in six__ takes it
 svg h=250
@@ -51,7 +51,7 @@ buckets h=200
   - @b4 __@b4b Capital gains, dividends__, // and most interest
 --- @sc
 # What if it were __@ti2 an S corporation__?
-table The company pays Isla | | QBI?
+table For 2026 | | QBI?
 - @s1 A salary for her work | $70,000 | __@s1b=yellow No__
 - @s2 Her share of the profit | $50,000 | __@s2b* Yes__
 - @s3 The cash she takes out | $30,000 | __@s3b=yellow No__
@@ -139,7 +139,7 @@ table For 2026 | Single | Joint
 text @t4 A couple with $478,500 is __@t4a $75,000 over the line__, // so they are __@t4b* half of the way__ into the range
 ```
 
-Here's what makes this topic hard. [jo] This is Jonas, a doctor with an office of his own. [j1] He does [j1b] something else, but [ti1] his numbers are the same. [j2] He has the same QBI, [j3] pays the same wages to his workers, [j4] and has the same amount of property. [lo] Now watch their taxable income. [z1] In 2026, for a single person, the limits start above $201,750. [z3] Up to there, [ti4] both of them get [z3b] $24,000, the full 20%. [z6] What they do [z6b] doesn't matter, and neither do the wages. [ch] But if they also have income from somewhere else, [ti2] what they do starts to matter. [z2] Above $276,750, the limits apply in full. [z4] There, Isla still gets a part of her deduction, [z5] and Jonas gets nothing. Between the two lines, it changes a little at a time. [jt] For a married couple who file together, [ti3] both numbers double. [t1] The limits start above [t1b] $403,500, [t2] the range is [t2b] $150,000 wide, [t3] and it ends at [t3b] $553,500. [t4] So a couple with taxable income of $478,500 is [t4a] $75,000 over the line. For a single person, that's the end of the range. For them, it's only [t4b] half of the way.
+Here's what makes this topic hard. [jo] This is Jonas, a doctor with an office of his own. [j1] He does [j1b] something else, but [ti1] his numbers are the same. [j2] He has the same QBI, [j3] pays the same wages to his workers, [j4] and has the same amount of property. [lo] Now watch their taxable income, and say that other income takes it to at least $140,000. [z1] In 2026, for a single person, the limits start above $201,750. [z3] Below that, [ti4] both of them get [z3b] $24,000, the full 20%. [z6] What they do [z6b] doesn't matter, and neither do the wages. [ch] But as their income keeps going up, [ti2] what they do starts to matter. [z2] Above $276,750, the limits apply in full. [z4] There, Isla still gets a part of her deduction, [z5] and Jonas gets nothing. Between the two lines, it changes a little at a time. [jt] For a married couple who file together, [ti3] both numbers double. [t1] The limits start above [t1b] $403,500, [t2] the range is [t2b] $150,000 wide, [t3] and it ends at [t3b] $553,500. [t4] So a couple with taxable income of $478,500 is [t4a] $75,000 over the line. For a single person, that's the end of the range. For them, it's only [t4b] half of the way.
 
 ## Wages and property (wages)
 
@@ -173,7 +173,7 @@ list plain
 - @u3 With no workers and no property, // the limit is __@u3b=yellow $0__
 ```
 
-Start above the range, with Isla. For a business like hers, the rule asks [ti1] two questions. [v1] Does it [v1b] pay workers? [v2] And does it [v2b] own property? [tl] So she has two limits. [a1] The first is 50% of the W-2 wages, which is [a1b] $15,000. [a2] The second is 25% of the wages, [a3] plus 2.5% of what the property cost. [a4] Together, that's [a4b] $12,500. She uses [ti4] the larger one. [a5] So the most that she can deduct is [a5b] $15,000, and not $24,000. [bd] Now change one fact. What if she'd bought [ti2] a bigger workshop, and had $600,000 of property? [b1] The limit on wages alone is still [b1b] $15,000. [b2] But now the second one is [b2b] $22,500. [b3] That's $7,500 for the wages, and $15,000 for the property, so [b3b] she can deduct more. [ub] For this rule, property counts at [ti3] what it cost. [u1] The exam calls it [u1b] {UBIA|U B I A}, [u2] and depreciation [u2b] doesn't lower it. [u3] And if a business has no workers and no property, the limit is [u3b] zero.
+Start above the range, with Isla. For a business like hers, the rule asks [ti1] two questions. [v1] Does it [v1b] pay workers? [v2] And does it [v2b] own property? [tl] So she has two limits. [a1] The first is 50% of the W-2 wages, which is [a1b] $15,000. [a2] The second is 25% of the wages, [a3] plus 2.5% of what the property cost. [a4] Together, that's [a4b] $12,500. She uses [ti4] the larger one. [a5] So the most that she can deduct is [a5b] $15,000, and not $24,000. [bd] Now change one fact. What if she'd bought [ti2] a bigger workshop, and had $600,000 of property? [b1] Before, her limit was [b1b] $15,000. [b2] But now the second one is larger, [b2b] $22,500. [b3] That's $7,500 for the wages, and $15,000 for the property, so [b3b] $22,500 is the most she can deduct. [ub] For this rule, property counts at [ti3] what it cost. [u1] The exam calls it [u1b] {UBIA|U B I A}, [u2] and depreciation [u2b] doesn't lower it. [u3] And if a business has no workers and no property, the limit is [u3b] zero.
 
 ## A business of skill (serv)
 
@@ -192,7 +192,7 @@ cards h=150
 cards h=220
 - @s7 ![insurance] Actuarial work
 - @s8 ![share-price] Brokerage, finance, // and investing
-- @s9 ![signing] Anything that rests on // __@s9b* reputation or skill__
+- @s9 ![signing] A main asset of // __@s9b* reputation or skill__
 --- @ns
 # But these two are __@ti3* not on the list__
 cards h=230
@@ -207,13 +207,13 @@ table Jonas, above the range | Now | With more people
 text @h4 Above the range, wages __@h4b* cannot save__ a service business
 ```
 
-So why does Jonas lose it all? Because what he does is [ti1] on a list. [sb] The exam calls it an SSTB, or [sb1] specified service trade or business. [s1] That means health, [s2] law, [s3] accounting, [s4] performing arts, [s5] athletics, [s6] and consulting. [tw] There's [ti2] a little more. [s7] Actuarial work is on the list, [s8] and so are brokerage, finance, and investing. [s9] It's also any business whose main asset is [s9b] the reputation or skill of its owners or its workers. [ns] The exam likes two that are [ti3] not on the list. [n1] One is [n1b] engineering, [n2] and the other is [n2b] architecture. They're treated like Isla's business. [hi] What if Jonas [ti4] hires more people, [h1] and pays $300,000 of wages? [h2] For Isla, that would be a limit of [h2b] $150,000. [h3] For him, the deduction is still [h3b] zero. [h4] Above the range, wages [h4b] can't save a service business.
+So why does Jonas lose it all? Because what he does is [ti1] on a list. [sb] The exam calls it an SSTB, or [sb1] specified service trade or business. [s1] That means health, [s2] law, [s3] accounting, [s4] performing arts, [s5] athletics, [s6] and consulting. [tw] There's [ti2] a little more. [s7] Actuarial work is on the list, [s8] and so are brokerage, finance, and investing. [s9] It's also a business whose main asset is [s9b] the reputation or skill of its people, such as somebody who's paid to endorse products. [ns] The exam likes two that are [ti3] not on the list. [n1] One is [n1b] engineering, [n2] and the other is [n2b] architecture. They're treated like Isla's business. [hi] What if Jonas [ti4] hires more people, [h1] and pays $300,000 of wages? [h2] For Isla, that would be a limit of [h2b] $150,000. [h3] For him, the deduction is still [h3b] zero. [h4] Above the range, wages [h4b] can't save a service business.
 
 ## In the middle of the range (mid)
 
 ```screen
 # First, __@ti1 how far into the range__ are they?
-stack max=75000 Taxable income of __@f0 $226,750__ for each of them
+stack max=75000 Taxable income of __@f0 $226,750__ for each, before this deduction
 - @f1 green 25000 __@f1b $25,000__ ;; Over $201,750
 - @f2 (hatch) 50000 __@f2b $50,000__ ;; Still to go
 eq @f3 $25,000 ÷ $75,000 | @f4 = ((@f4b one third))
@@ -252,20 +252,20 @@ chart h=500 x=140..340 y=0..30000:10000 $ xt="170 Below, 239.25 In the range, 31
 - @p2 (ring@p2b) dot gray 226.75,14000 at=214,9500 ;; $14,000
 ```
 
-Now for the middle, where questions like to go. Say that both of them have taxable income of [f0] $226,750. First, ask [ti1] how far into the range they are. [f1] They're [f1b] $25,000 over the line, [f2] with [f2b] $50,000 still to go. [f3] The range is $75,000 wide, [f4] so that's [f4b] one third. [is] For Isla, the limit now does one third of its work. [i1] 20% of her QBI is $24,000, [i2] and her limit is $15,000. [i3] The difference is [i3b] $9,000. [i4] She loses [ti2] one third of that, [i4b] $3,000, [i5] and deducts [i5b] $21,000. [jn] Jonas has one more step, and it comes first. He [ti3] counts only a part of everything. In this range, [kd] a service business drops out a little at a time. He's one third of the way in, so [k0] two thirds is left. [k1] That's [k1b] $80,000 of QBI, [k2] [k2b] $20,000 of wages, [k3] and two thirds of the property. [k4] So 20% of his QBI is $16,000, [k5] and 50% of the wages is $10,000, the larger limit again. [jm] Then he takes [ti4] the same steps as Isla. [m1] Start with $16,000. [m2] The difference is $6,000, and he loses one third of it, [m2b] $2,000. [m3] He deducts [m3b] $14,000. [m4] There's still the last check. 20% of their taxable income is [m4a] $45,350, and neither has a gain, so [m4b] nothing changes. [bk] Look at them on the chart. [ti5] They have the same profit and the same income. [p1] But Isla gets [p1b] $21,000, [p2] and Jonas gets [p2b] $14,000.
+Now for the middle, where questions like to go. Say that both of them have taxable income of [f0] $226,750, before this deduction. First, ask [ti1] how far into the range they are. [f1] They're [f1b] $25,000 over the line, [f2] with [f2b] $50,000 still to go. [f3] The range is $75,000 wide, [f4] so that's [f4b] one third. [is] For Isla, the limit now does one third of its work. [i1] 20% of her QBI is $24,000, [i2] and her limit is $15,000. [i3] The difference is [i3b] $9,000. [i4] She loses [ti2] one third of that, [i4b] $3,000, [i5] and deducts [i5b] $21,000. [jn] Jonas has one more step, and it comes first. He [ti3] counts only a part of everything. In this range, [kd] a service business drops out a little at a time. He's one third of the way in, so [k0] two thirds is left. [k1] That's [k1b] $80,000 of QBI, [k2] [k2b] $20,000 of wages, [k3] and two thirds of the property. [k4] So 20% of his QBI is $16,000, [k5] and 50% of the wages is $10,000, the larger limit again. [jm] Then he takes [ti4] the same steps as Isla. [m1] Start with $16,000. [m2] The difference is $6,000, and he loses one third of it, [m2b] $2,000. [m3] He deducts [m3b] $14,000. [m4] There's still the last check. 20% of their taxable income is [m4a] $45,350. Even with Isla's gain taken out, [m4b] nothing changes. [bk] Look at them on the chart. [ti5] They have the same profit and the same income. [p1] But Isla gets [p1b] $21,000, [p2] and Jonas gets [p2b] $14,000.
 
 ## Two smaller rules (more)
 
 ```screen
-# At Public Storage, __@ti1 every dividend__ was this kind
+# At Public Storage, __@ti1 all ordinary dividends__ were this kind
 [left 38]
 image storage-units 1:1 w=480
 [right]
 list plain
 - @r1 It is a __@r1b real estate investment trust__, // or REIT
-- @r2 In 2025, its dividends were all // __@r2b "qualified REIT dividends"__
-- @r3 The owner of the shares // __@r3b* deducts 20% of them__
-small Public Storage, news release, January 14, 2026
+- @r2 For 2025, it reported them as // __@r2b "qualified REIT dividends"__
+- @r3 The owner of the shares can // __@r3b* deduct 20% of the dividends__
+small Public Storage, news release, January 14, 2026, from preliminary results
 --- @rt
 # REIT dividends skip __@ti2 two of the limits__
 table Do the limits apply? | A business | REIT dividends
@@ -274,10 +274,10 @@ table Do the limits apply? | A business | REIT dividends
 - @q3 20% of taxable income | Yes | __@q3b Yes__
 --- @jr
 # So Jonas gets something, __@ti4 even above the range__
+text @y1 From his medical office: __@y1b=yellow $0__
 stack max=2000 His REIT dividends: $2,000
 - @y2 green 400 __@y2b $400__ ;; Deducted, 20%
 - @y2 gray 1600 $1,600 ;; Taxed
-text @y1 From his medical office: __@y1b=yellow $0__
 --- @mn
 # A small business gets __@ti3* at least $400__
 columns h=340 $ bare lines=2
@@ -286,7 +286,7 @@ columns h=340 $ bare lines=2
 text @o3 From 2026, with at least __@o3b $1,000 of QBI__ // from a business that you work in
 ```
 
-Two smaller rules, and you're done. The first one is for investors. [r1] Public Storage, which rents out storage space, is [r1b] a real estate investment trust, or REIT. [r2] The company said that in 2025, [ti1] all of its ordinary dividends were [r2b] qualified REIT dividends. [r3] So somebody who owns its shares can [r3b] deduct 20% of them, at any income. [rt] That's because these dividends [ti2] skip two of the limits. [q1] The service list [q1b] doesn't matter, [q2] and [q2b] neither do wages. [q3] But together with the business part, they still [q3b] stop at 20% of taxable income, less net capital gain. [jr] So say that Jonas gets $2,000 of them, [ti4] far above the range. [y1] His medical office gives him [y1b] nothing, [y2] but the dividends give him [y2b] $400. [mn] The other rule is new in 2026, and it's for very small businesses. [ti3] It's a minimum of $400. [o1] Say you have $1,500 of QBI. 20% of that is only [o1b] $300, [o2] but you get [o2b] $400. [o3] You need at least [o3b] $1,000 of QBI, from a business that you really work in.
+Two smaller rules, and you're done. The first one is for investors. [r1] Public Storage, which rents out storage space, is [r1b] a real estate investment trust, or REIT. [r2] The company said that for 2025, [ti1] all of its ordinary dividends were [r2b] qualified REIT dividends. [r3] So somebody who owns its shares can [r3b] deduct 20% of those dividends, at any income. [rt] That's because these dividends [ti2] skip two of the limits. [q1] The service list [q1b] doesn't matter, [q2] and [q2b] neither do wages. [q3] But together with the business part, they still [q3b] stop at 20% of taxable income, less net capital gain. [jr] So say that Jonas gets $2,000 of them, [ti4] far above the range. [y1] His medical office gives him [y1b] nothing, [y2] but the dividends give him [y2b] $400. [mn] The other rule is new in 2026, and it's for very small businesses. [ti3] It's a minimum of $400. [o1] Say you have $1,500 of QBI. 20% of that is only [o1b] $300, [o2] but you get [o2b] $400. [o3] You need at least [o3b] $1,000 of QBI, from a business that you really work in.
 
 ## Six questions, in order (recap)
 
@@ -305,4 +305,4 @@ So here's the order for the exam. [r1] First, is it QBI? That's [k1] the profit,
 
 ## Where to go next (outro)
 
-Two people can earn the same profit and get very different deductions, so look at what they do, and at how much they earn. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a business in the middle of the range. [next] In the next video, a partner gets a form called a Schedule K-1, and we'll send each number on it to the right place. [date] See you there.
+Two people can earn the same profit and get very different deductions, so look at what they do, and at how much they earn. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a couple in the middle of the range. [next] In the next video, a partner gets a form called a Schedule K-1, and we'll send each number on it to the right place. [date] See you there.
