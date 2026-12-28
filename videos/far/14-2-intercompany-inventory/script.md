@@ -3,170 +3,280 @@ number: 14.2
 title: Consolidation 2: intercompany inventory
 subtitle: When a sale inside the group turns into real profit
 bear: bicycle
+voice: Rob
+spoken: shine
 links: Consolidated Financial Statements: the chapter, practice questions, and simulations
-question: MCQ-FAR-01329
 ---
 
-## A $40,000 profit (hook)
+## A sale inside the group (hook)
 
 ```screen
-# Grizzly Inc. sells to its own subsidiary
-svg h=470
-<ellipse data-at="ring" data-fx="fade" cx="560" cy="235" rx="555" ry="229" style="fill:var(--track)" />
-<text data-at="ring" x="560" y="70" text-anchor="middle" style="fill:var(--quiet)">The group</text>
-<text x="210" y="248" text-anchor="middle" font-weight="500">Grizzly</text>
-<text x="910" y="248" text-anchor="middle" font-weight="500">Cub</text>
-<road y="235" from="330" to="822" data-at="sale" />
-<text data-at="sale" x="575" y="194" text-anchor="middle">Price $100,000</text>
-<text data-at="cost" x="575" y="303" text-anchor="middle">Cost $60,000</text>
-eq @earned How much has the group earned? | @zero! **$0**
+# A sale inside the group __@ti1 is not a sale__
+[left 40]
+image shelf-to-shelf 4:3 w=600
+[right]
+list plain
+- @h1 One company in a group // __@h1b sells goods to another__
+- @h2 The seller __@h2b books a profit__
+- @h3 The group only __@h3b moved the goods__
+- @h4 No profit until __@h4b* an outsider buys them__
+--- @int
+# Intel's chip factories sell __@ti2 mostly to Intel__
+logo intel
+stack max=17.8 The revenue of its own chip factories in 2025: __@i1b $17.8 billion__
+- @i2 gray 17.5 __@i2b Almost all of it__ ;; From the rest of Intel
+- @i3 green 0.3 __@i3b $0.3 billion__ ;; From outside
+small From Intel's Form 10-K for 2025. Its factories are a part of Intel, not a subsidiary
+--- @int2
+# So Intel __@ti3 takes out two things__
+logo intel
+[left 36]
+image chip 1:1 w=460
+[right]
+text @i4 "Intersegment sales and related // __@i5=line gross profit on inventory__ recorded // at the end of the period ... // __@i7=line is eliminated__"
+list plain
+- @i6 The sale, __@i6b* and the profit on the shelf__
+small From Intel's Form 10-K for 2025
 ```
 
-Grizzly Inc. owns 80% of Cub Entertainment. [sale] This year, Grizzly sells some goods to Cub for $100,000. [cost] They cost Grizzly $60,000. So Grizzly books a $40,000 profit. And it did nothing wrong. That entry belongs in its own books. [ring] But now draw a circle around the two of them, and look at them as one company. All that happened is that some goods moved from one shelf to another. [earned] So how much has the group earned? [zero] Nothing. Not until somebody outside the circle buys them. [title] In this video, you'll learn how to take that sale out, how much of the profit has to wait, and who pays for the wait.
+When one company in a group sells goods to another, the group's statements have to [ti1] leave that sale out. [h1] One company [h1b] sells, the other one buys, [h2] and the seller [h2b] books a profit. [h3] But the group has only [h3b] moved the goods from one shelf to another. [h4] It earns nothing until [h4b] somebody outside buys them. [int] This happens on a huge scale. [i1b] In 2025, Intel's own chip factories had $17.8 billion of revenue. [i2] [i2b] Almost all of it came from the rest of [ti2] Intel. [i3] Only about [i3b] $0.3 billion came from outside. [int2] So on the way to its total, Intel [ti3] takes out two things: [i4] the sales inside the company, and [i5] the profit on chips that are still in inventory. [i7] All of that is eliminated. [i6] Those are the two steps that we need: the sale, [i6b] and then the profit on the shelf. [title] In this video, we'll see [group] what a group really earned, and then get there with [sale] one entry for the sale, and [shelf] another one for the profit on the shelf. We'll see [next] that profit come back, and [who] who has to wait for it. Then we'll look at [markup] a trap with percentages, and at [own] the parent's own books.
 
-## What the group really did (group)
+## What did the group really do? (group)
 
 ```screen
-# Only the sale to customers counts
-svg h=360
-<ellipse data-at="start+0.4" data-fx="fade" cx="560" cy="180" rx="555" ry="174" style="fill:var(--track)" />
-<text data-at="start+0.4" x="560" y="60" text-anchor="middle" style="fill:var(--quiet)">The group</text>
-<text x="210" y="193" text-anchor="middle" font-weight="500">Grizzly</text>
-<text x="910" y="193" text-anchor="middle" font-weight="500">Cub</text>
-<road y="180" from="330" to="822" data-at="start+0.6" />
-<text data-at="start+0.6" x="575" y="139" text-anchor="middle">Price $100,000</text>
-<text data-at="start+0.6" x="575" y="248" text-anchor="middle">Cost $60,000</text>
-<text data-at="out" x="1560" y="193" text-anchor="middle" font-weight="500">Customers</text>
-<road y="180" from="1000" to="1436" class="green" data-at="out" />
-<text data-at="out" x="1278" y="139" text-anchor="middle">75% sold</text>
-<text data-at="out" x="1278" y="248" text-anchor="middle">for $120,000</text>
-<text data-at="left" x="910" y="248" text-anchor="middle">25% still here</text>
-table What the group did | Sales | Cost: 75% × $60,000 | Gross profit
-- To customers | @s $120,000 | @c ($45,000) | @p **$75,000**
+# Grizzly Inc. sells toys __@ti1 to its own subsidiary__
+[left 40]
+image park-shop 1:1 w=520
+[right]
+list plain
+- @g1 Grizzly Inc. __@g1b makes toys__
+- @g2 It owns 80% of Cub Entertainment, // __@g2b a theme park with a gift shop__
+- @g3 The toys cost it __@g3b $60,000__
+- @g4 The gift shop pays __@g4b* $100,000__
+--- @road
+# At year-end, __@ti2 a quarter of the toys are left__
+svg h=520
+<building x="0" y="20" width="560" height="270" data-at="r1" /><building x="1020" y="20" width="560" height="270" data-at="r1" />
+<text x="280" y="196" text-anchor="middle" class="ax" data-at="r1">$40,000 of profit?</text>
+<road y="222" from="620" to="960" data-at="r1" />
+<text x="790" y="180" text-anchor="middle" data-at="r1">$100,000</text>
+<g data-at="r2" data-fx="left"><icon name="toy-brick" x="1110" y="222" size="88" class="green" /><icon name="toy-brick" x="1230" y="222" size="88" class="gray" /><icon name="toy-brick" x="1350" y="222" size="88" class="gray" /><icon name="toy-brick" x="1470" y="222" size="88" class="gray" /></g>
+<text x="280" y="366" text-anchor="middle" font-weight="500" data-at="r1">Grizzly Inc.</text>
+<text x="1300" y="366" text-anchor="middle" font-weight="500" data-at="r1">Cub Entertainment's gift shop</text>
+<g data-at="r3"><text x="1300" y="428" text-anchor="middle" hl="r3b">75% sold to visitors, for $120,000</text></g>
+<g data-at="r4"><text x="1300" y="490" text-anchor="middle" hl="r4b*">25% still on the shelf</text></g>
+--- @cst
+# What did the sold toys __@tc cost the group__?
+buckets h=230
+- @x1 ![shopkeeper] What the gift shop paid
+  - @x1b 75% × $100,000 = $75,000
+  - @x1c __@x1d=yellow* Not the group's cost__
+- @x2 ![factory] What it cost to make them
+  - @x2b 75% × $60,000 = $45,000
+  - @x2c __@x2d* The group's cost__
+--- @real
+# Count only __@ti3 what outsiders paid__
+table What the group did | Amount
+- @c1 Sales to visitors | ((@c1b $120,000))
+- @c2 What those toys cost to make | ((@c2b=black (45,000)))
+- @c3 (total) What the group earned | ((@c3b $75,000))
 ```
 
-By the end of the year, some of the goods are gone. [out] Cub has sold 75% of them to its customers, for $120,000. [left] The other 25% are still in Cub's warehouse. Before you make any entries, work out what the group really did. It's a good way to check yourself at the end. [s] It sold goods to outsiders for $120,000. [c] Those goods cost the group 75% of $60,000, and that's $45,000. Not what Cub paid. What Grizzly paid, when the goods first came into the circle. [p] So the group earned $75,000. That's the number we have to land on.
+Here's our deal. [g1] Grizzly Incorporated [g1b] makes toys. [g2] It owns 80% of Cub Entertainment, [g2b] a theme park with a gift shop. [g3] This year, Grizzly makes some toys for [g3b] $60,000, [g4] and [ti1] sells them to Cub for [g4b] $100,000. [road] [r1] So Grizzly books a profit of $40,000, and in its own books, that's correct. [r2] The toys are on Cub's shelves now. [r3] By the end of the year, visitors have bought [r3b] 75% of them, for $120,000. [r4] The other [ti2] [r4b] 25% are still there. [cst] So what did the sold toys [tc] cost the group? [x1] Cub would say what it paid for them: [x1b] 75% of $100,000. [x1c] But that money [x1d] never left the group. [x2] What did leave is what Grizzly spent to make them: [x2b] 75% of $60,000, or $45,000. [x2c] That's [x2d] the group's cost. [real] Now you know what the group really did, before you make any entry. [c1] Outsiders [ti3] paid [c1b] $120,000. [c2] The toys that they bought cost [c2b] $45,000. [c3] So the group earned [c3b] $75,000. That's the number that we have to land on.
 
-## Two steps on the worksheet (steps)
+## Step 1: take out the sale (sale)
 
 ```screen
-# From two income statements to one
-table | Grizzly | Cub | Step 1 | Step 2 | Group
-- Sales | @r $100,000 | @r2 $120,000 | @e1 ($100,000) | | @g $120,000
-- Cost of goods sold | @r (60,000) | @r2 (75,000) | @e1b 100,000 | @e2 (10,000) | @g (45,000)
-- (total)(hl@sum) Gross profit | @r $40,000 | @r2 $45,000 | @e1c $0 | @e2b ($10,000) | @g $75,000
-text @s1 Step 1: take out the **whole sale**
-text @s2 Step 2: take out the profit **still on the shelf**
+# Add the two together, and you get __@ti1=yellow too much__
+table Year 1 | Grizzly Inc. | Cub Entertainment | Added up
+- Sales | @a1 $100,000 | @a2 $120,000 | @a3 __@a3b=yellow $220,000__
+- Cost of goods sold | @a1 (60,000) | @a2 (75,000) | @a3 (135,000)
+- (total) Gross profit | @a1 $40,000 | @a2 $45,000 | @a3 ((@a3c=black $85,000))
+text @a4 The group sold only $120,000, and earned __@a4b* $75,000__
+--- @e1
+# So take out __@ti2 the whole sale__
+journal Step 1, on the worksheet
+- @j1 Dr __@j1b Sales__ | 100,000
+- @j2 Cr __@j2b Cost of goods sold__ | 100,000
+list plain
+- @j3 Sales drop to __@j3b* $120,000__, and that is right
+- @j4 The profit is still __@j4b=yellow* $10,000 too high__
 ```
 
-Here's what the two companies recorded. [r] Grizzly has sales of $100,000, and a cost of $60,000. [r2] Cub has sales of $120,000. Its cost is 75% of what it paid Grizzly, so $75,000. [sum] Add them together, and you'd get $85,000 of profit. That's $10,000 too much. [s1] Step 1: take out the sale between them. All of it. [e1] Sales go down by $100,000, [e1b] and so does cost of goods sold. [e1c] Profit doesn't change yet. [s2] Step 2: take out the profit on the goods that are still in the circle. [e2] That's $10,000, and I'll show you where it comes from in a second. It goes into cost of goods sold, [e2b] so the profit goes down. [g] Now add across. Sales of $120,000, a cost of $45,000, and a profit of $75,000. That's what we said.
+Now look at what the two companies recorded. [a1] Grizzly has sales of $100,000, and a cost of $60,000. [a2] Cub has sales of $120,000, and its cost is 75% of what it paid Grizzly. [a3] Just add them up, and you get [a3b] $220,000 of sales, which is [ti1] far too much. The same toys got counted twice. [a3c] And you get $85,000 of profit. [a4] We want [a4b] $75,000. [e1] So step 1 is to take out [ti2] the whole sale between them. [j1] Debit [j1b] sales for $100,000, because the group never sold those toys to anyone. [j2] And credit [j2b] cost of goods sold for the same amount, because the group never bought them, either. [j3] Now sales are right, at [j3b] $120,000. But both sides moved by the same amount, [j4] so the profit is [j4b] still $10,000 too high.
 
-## The profit on the shelf (shelf)
+## Step 2: the profit on the shelf (shelf)
 
 ```screen
-# What Cub still holds
-stack max=25000 In Cub's books: 25% × $100,000 = $25,000
-- @cost gray 15000 $15,000 ;; What it cost the group
-- @prof green 10000 $10,000 ;; Profit not earned yet
-eq @short The short way: $40,000 × 25% **= $10,000**
---- @entries
-# Two entries, and only on the worksheet
-journal Step 1: the whole sale
-- @a1 Dr Sales | 100,000
-- @a2 Cr Cost of goods sold | 100,000
-journal Step 2: the profit on the shelf
-- @b1 Dr Cost of goods sold | 10,000
-- @b2 Cr Inventory | 10,000
+# There is a profit __@ti1 hiding in the inventory__
+[left 36]
+image toy-shelf 1:1 w=460
+[right]
+stack max=25000 In Cub Entertainment's books: __@s1b $25,000__
+- @s2 gray 15000 __@s2b $15,000__ ;; What they cost to make
+- @s3 green 10000 __@s3b* $10,000__ ;; Grizzly Inc.'s profit
+--- @sh
+# The short way: __@ti2 the profit, times what is left__
+eq @q1 $40,000 | @q2 × 25% | @q3 = ((@q3+0.1 **$10,000**))
+note @q4 Do not multiply by 80% ;; __@q4b All of the $10,000__ has to wait. The parent's share does not matter here
+--- @hm
+# How much has to wait? It depends on __@th what is left__
+columns h=380 max=44000 $
+- @n1 All of the // toys are sold | ((@n1b=black 0))
+- @n2 A quarter // are left | ((@n2b 10,000))
+- @n3 None of them // are sold | ((@n3b=black 40,000))
+--- @e2
+# Then __@ti3 the profit has to wait__
+journal Step 2, on the worksheet
+- @k1 Dr __@k1b* Cost of goods sold__ | 10,000
+- @k2 Cr __@k2b* Inventory__ | 10,000
+text @k3 It fixes __@k3b* the income statement__ and __@k3c* the balance sheet__
+--- @wk
+# Now the group __@ti4 is right__
+table | Grizzly Inc. | Cub // Entertainment | Step 1 | Step 2 | The group
+- Sales | $100,000 | $120,000 | ($100,000) | | @w1 __@w1b $120,000__
+- Cost of goods sold | (60,000) | (75,000) | 100,000 | (10,000) | @w2 __@w2b (45,000)__
+- (total) Gross profit | $40,000 | $45,000 | $0 | ($10,000) | @w3 ((@w3b $75,000))
+--- @bal
+# How much __@tb inventory__ does the group have?
+table On the balance sheet, December 31, Year 1 | Amount
+- @b1 Grizzly Inc.'s toys, at cost | $200,000
+- @b2 Everything on Cub Entertainment's shelves | 90,000
+- @b3 Grizzly Inc.'s profit inside it | __@b3b (10,000)__
+- @b4 (total) The group's inventory | ((@b4b $280,000))
 ```
 
-So where did the $10,000 come from? Look at the shelf. Cub has 25% of the goods left, and it carries them at what it paid: $25,000. [cost] But they cost the group only $15,000. [prof] The other $10,000 is Grizzly's profit, and it's sitting inside Cub's inventory. [short] The short way is to take the whole $40,000 of profit, times the 25% that's left. And all $10,000 has to wait, never just 80% of it. The ownership percentage has nothing to do with this. [entries] Here are the two entries. [a1] Debit sales, [a2] and credit cost of goods sold, for the full $100,000. [b1] Then debit cost of goods sold, [b2] and credit inventory, for the $10,000. That second entry fixes both statements. It lowers the profit, and it takes the inventory down to $15,000, its real cost.
+Where's that extra $10,000? Look at [ti1] the shelf. [s1b] Cub paid $25,000 for the toys that are left. [s2] But they cost [s2b] only $15,000 to make. [s3] The other [s3b] $10,000 is Grizzly's profit, and it's hiding inside Cub's inventory. [sh] There's [ti2] a short way to find it. [q1] Take the profit on the whole sale, [q2] times the part that's still here, [q3] and that's $10,000. [q4] And don't multiply that by 80%. [q4b] All of it has to wait. [hm] The amount depends on [th] what's left. [n1] If visitors had bought every toy, you'd need step 1, [n1b] and nothing more. [n2] With a quarter left, it's [n2b] $10,000. [n3] And if they hadn't bought any, [n3b] the whole $40,000 would wait. [e2] So step 2 is [ti3] another entry. [k1] Debit [k1b] cost of goods sold, because the group can't count that profit yet. [k2] And credit [k2b] inventory, because those toys cost the group $15,000, not $25,000. [k3] So this one entry fixes [k3b] the income statement and [k3c] the balance sheet. [wk] Then add across. [w1] Sales are [w1b] $120,000. [w2] The cost is [w2b] $45,000. [w3] And the profit is [w3b] $75,000, exactly [ti4] what we said. [bal] A question may ask for [tb] the inventory instead. [b1] Say that Grizzly has $200,000 of toys, [b2] and Cub has $90,000 of goods, with ours among them. [b3] Take out [b3b] the $10,000 of profit, [b4] and the group reports [b4b] $280,000.
 
-## The profit comes back (next)
+## When does the profit come back? (next)
 
 ```screen
-# The profit waits, then it comes back
+# The profit __@ti1 waits, and then it comes back__
 timeline 0..4 pad=60
 - @y1 span gray 0..2 Year 1: $10,000 waits
 - @y2 span green 2..4 Year 2: $10,000 is earned
-- @y1 2 December 31 ;; On Cub's shelf
-- @y2 3.4 Sold to customers
+- @y1 2 __@y1b December 31__ ;; On the shelf
+- @y2 3.3 __@y2b* Sold to visitors__
+--- @tab
+# Beginning inventory __@ti2 turns it around__
 table Adjust cost of goods sold | Year 1 | Year 2
-- @t1 Profit in beginning inventory | $0 | @t2 ($10,000)
-- @t1 Profit in ending inventory | 10,000 | @t3 14,000
-- @t1 (total) Net change | $10,000 | @t4 $4,000
+- @t1 Profit in ending inventory | __@t1b $10,000__ | @t3 __@t3b $14,000__
+- @t2 Profit in beginning inventory | 0 | __@t2b* (10,000)__
+- (total) Net change | @t1 $10,000 | @t4 ((@t4b $4,000))
+--- @rem
+# Which way does it go?
+buckets h=230
+- @m1 ![toys] Profit in ending inventory
+  - @m1b It is not earned yet
+  - @m1c __@m1d* Add it__ to cost of goods sold
+- @m2 ![packages] Profit in beginning inventory
+  - @m2b The goods are sold now
+  - @m2c __@m2d* Subtract it__
 ```
 
-That $10,000 isn't gone. [y1] It only has to wait. [y2] In Year 2, Cub sells those goods to its customers, and now the group has earned it. So the adjustment turns around. [t1] In Year 1, the profit in ending inventory raised cost of goods sold by $10,000. [t2] In Year 2, those same goods are the beginning inventory, so the $10,000 lowers cost of goods sold. [t3] And if there's new profit on the shelf at the end of Year 2, say $14,000, that raises it again. [t4] The net change is $4,000. Here's how to remember it. Profit in ending inventory: add. Profit in beginning inventory: subtract.
+That $10,000 isn't lost. [y1] It's [ti1] waiting. [y1b] At the end of Year 1, the toys are still on the shelf. [y2] In Year 2, [y2b] visitors buy them, and now the group really has earned that profit. [tab] So the adjustment turns around. [t1] In Year 1, the profit in ending inventory raised cost of goods sold by [t1b] $10,000. [t2] A year later, those same toys are [ti2] the beginning inventory, so cost of goods sold goes down by [t2b] $10,000. [t3] But Grizzly sends new toys, too. Say that there's [t3b] $14,000 of profit on the shelf at the end of Year 2. That raises it again. [t4] So the net change is [t4b] $4,000. [rem] Here's how to keep it straight. [m1] Profit in ending inventory [m1b] isn't earned yet, [m1c] so [m1d] add it to cost of goods sold. [m2] With profit in beginning inventory, [m2b] the goods are sold by now, [m2c] so [m2d] subtract it.
 
 ## Who gives up the profit? (who)
 
 ```screen
-# The seller's owners give up the profit
-stack max=10000 Downstream: Grizzly sold to Cub
-- @down green 10000 $10,000 ;; All from Grizzly's share
-stack max=10000 Upstream: Cub sold to Grizzly
-- @up green 8000 $8,000 ;; From Grizzly's share, 80%
-- @up2 gray 2000 $2,000 ;; The others, 20%
-small @same The group's net income is $10,000 lower either way
+# Whoever sold the goods __@ti1 has to wait__
+buckets h=230
+- @d1 ![big-to-small] Downstream
+  - @d2 The parent sells __@d2b* to the subsidiary__
+- @u1 ![small-to-big] Upstream
+  - @u2 The subsidiary sells __@u2b* to the parent__
+--- @spl
+# The same __@ti2 $10,000__, split two ways
+stack max=10000 Downstream: Grizzly Inc. sold the toys
+- @p1 green 10000 __@p1b* $10,000__ ;; All of it from Grizzly Inc.'s share
+stack max=10000 Upstream: Cub Entertainment sold them
+- @p2 green 8000 __@p2b* $8,000__ ;; From Grizzly Inc.'s 80%
+- @p3 gray 2000 __@p3b* $2,000__ ;; From the other owners' 20%
+text @p4 Either way, the group's net income __@p4b goes down by $10,000__
+--- @nci
+# An upstream sale changes __@tn the other owners' part__
+table Cub Entertainment sold the goods | Amount
+- @l1 Its income for the year | $80,000
+- @l2 Profit that has to wait | __@l2b (10,000)__
+- @l3 (total) What it earned, for the group | $70,000
+- @l4 The other owners' 20% | ((@l4b $14,000))
+text @l5 After a downstream sale: __@l5b* 20% of the full $80,000__
 ```
 
-Now, who gives up the $10,000? Ask who recorded it. [down] Here, the parent sold to the subsidiary. That's called a downstream sale. The profit was in Grizzly's books, so all $10,000 comes out of Grizzly's share. [up] Turn it around, and say that Cub sold to Grizzly. That's upstream. Now the profit was in Cub's income, and Cub has two sets of owners. Grizzly gives up 80%, or $8,000, [up2] and the noncontrolling interest gives up 20%, or $2,000. [same] The group's net income is the same in both cases. The direction only decides how you split it.
+So the group has to wait for $10,000. But whose $10,000 is it? It depends on [ti1] who sold the goods. [d1] We've had a downstream sale, where [d2] the parent sells [d2b] to the subsidiary. [u1] Turn it around, and it's upstream: [u2] the subsidiary sells [u2b] to the parent. Say that Cub paints wooden animals, and Grizzly buys them for its catalog. [spl] Either way, there's [ti2] $10,000 of profit left on a shelf. [p1] When Grizzly sold the goods, the profit was in Grizzly's books. So [p1b] all of it comes out of Grizzly's share. [p2] When Cub sold them, the profit was in Cub's books, and Cub has other owners, too. So Grizzly gives up [p2b] 80% of it, [p3] and the others give up [p3b] 20%. [p4] The group's total [p4b] goes down by the same $10,000. The direction only decides how you split it. [nci] So only an upstream sale changes [tn] the noncontrolling interest. [l1] Say that Cub's income is $80,000. [l2] Take off [l2b] the profit that has to wait, [l3] and that leaves $70,000. [l4] The other owners get 20% of that, [l4b] $14,000. [l5] In a downstream sale, they'd get [l5b] 20% of the full $80,000.
 
-## Markup or margin? (markup)
+## A percentage of what? (markup)
 
 ```screen
-# 20% of what?
-stack max=60000 A markup of 20% **on cost**
-- @m1 gray 50000 $50,000 cost
-- @m2 green 10000 $10,000 profit
-stack max=60000 A gross margin of 20% **on sales**
-- @g1 gray 48000 $48,000 cost
-- @g2 green 12000 $12,000 profit
-eq @f $60,000 × 20/120 **= $10,000** | @f2 but $60,000 × 20% **= $12,000**
+# A percentage __@ti1 of cost__, or of the price?
+[left 38]
+image toy-tag 1:1 w=480
+[right]
+list plain
+- @k1 The gift shop still has toys // that it bought for __@k1b $60,000__
+- @k2 Grizzly Inc.'s markup is __@k2b 20% of its cost__
+- @k3 Or its gross margin is __@k3b 20% of the price__
+--- @two
+# The same 20%, and __@ti2 two answers__
+stack max=60000 Markup: 20% __@m0 of the cost__
+- @m1 gray 50000 $50,000 ;; Cost
+- @m2 green 10000 __@m2b* $10,000__ ;; Profit
+stack max=60000 Gross margin: 20% __@n0 of the price__
+- @n1 gray 48000 $48,000 ;; Cost
+- @n2 green 12000 __@n2b* $12,000__ ;; Profit
+--- @wd
+# So look for __@ti3 the word__ first
+table What a question says | Multiply what is left by | The profit
+- @f1 A markup of 20% on **cost** | __@f1b* 20/120__ | @f1c $10,000
+- @f2 A gross margin of 20% on **sales** | __@f2b* 20%__ | @f2c $12,000
 ```
 
-One more trap. Sometimes, a question doesn't give you the cost. It gives you a percentage. Cub still holds $60,000 of goods, at the price it paid Grizzly. How much of that is profit? Say that Grizzly adds a markup of 20% on cost. [m1] Then a cost of $50,000 [m2] gets $10,000 on top. [f] So the profit is 20 out of every 120 dollars that Cub paid. But if Grizzly earns a gross margin of 20% on its sales, [g1] the cost is $48,000, [g2] and the profit is $12,000, [f2] a straight 20%. Same percentage, and two different answers. So read what it's a percentage of.
+Sometimes, a question doesn't tell you the cost. It gives you a percentage instead, and then you have to ask: [ti1] a percentage of what? [k1] Say that Cub still has toys that it bought from Grizzly for [k1b] $60,000. How much of that is Grizzly's profit? [k2] That depends. Maybe Grizzly adds a markup of [k2b] 20% to its cost. [k3] Or maybe it earns a gross margin of [k3b] 20% on its price. [two] They sound the same, and they give [ti2] two different answers. [m0] With a markup, the 20% is on the cost. [m1] So $50,000 of cost [m2] gets [m2b] $10,000 on top. That's 20 out of every 120 dollars that Cub paid. [n0] With a gross margin, the 20% is on the price. [n1] So the cost is $48,000, [n2] and the profit is [n2b] $12,000. [wd] So before you multiply, [ti3] look for one word in the question. [f1] If the percentage is on cost, [f1b] multiply by 20 over 120, [f1c] and you get $10,000. [f2] If it's on sales, [f2b] just multiply by 20%, [f2c] and you get $12,000.
+
+## In the parent's own books (own)
+
+```screen
+# The parent may use __@ti1 the equity method__
+[left 36]
+image explains-books 4:3 w=560
+[right]
+list plain
+- @o1 Only in Grizzly Inc.'s __@o1b own books__
+- @o2 It puts __@o2b* 80% of Cub Entertainment's // income__ on one line
+- @o4 The group's statements already have // __@o4b all of it__, line by line
+- @o3 So the worksheet __@o3b* takes that line out__
+--- @twice
+# Leave it in, and the income __@ti2 is counted twice__
+table A year with no sales between them | Right | Wrong
+- @v1 What Grizzly Inc. earned on its own | $300,000 | $300,000
+- @v2 Cub Entertainment's income, all of it | __@v2b 80,000__ | 80,000
+- @v3 Grizzly Inc.'s 80%, on one line | __@v3b* 0__ | @v4 __@v4b=yellow 64,000__
+- @v5 (total) The group's net income | ((@v5b $380,000)) | @v4 $444,000
+--- @mth
+# The parent's method __@ti3 does not change the group__
+table In Grizzly Inc.'s own books | At cost | Equity method
+- @w1 Its income has | @w1 __@w1b Dividends it gets__ | @w2 __@w2b 80% of the income__
+- @w3 The worksheet | @w3 __@w3b* Takes them out__ | @w3 Takes it out
+- @w4 (total) Consolidated net income | $380,000 | @w4 __@w4b* $380,000__
+```
+
+One more thing that a question can put in your way. [o1] In its own books, a parent can use [ti1] [o1b] the equity method for its subsidiary. [o2] Then Grizzly's income has one line for [o2b] its 80% of Cub's income. That's fine in its own books. [o4] But a consolidated statement already has [o4b] all of Cub's revenue and expenses, line by line. [o3] So the worksheet [o3b] takes that one line out. [twice] Say that there's a year with no sales between them. [v1] Grizzly earned $300,000 on its own, [v2] and Cub earned [v2b] $80,000. [v3] Grizzly's one line, 80% of that, [v3b] comes out. [v5] So the group's net income is [v5b] $380,000. [v4] Leave the line in, and you've counted [v4b] $64,000 of it [ti2] twice. [mth] A parent can also keep its investment at cost. [w1] Then its own income has [w1b] the dividends that it gets, [w2] and not [w2b] a share of the income. [w3] The worksheet [w3b] takes those out, too, because that cash never left the group. [w4] So whichever way Grizzly keeps its own books, [ti3] the group reports [w4b] the same $380,000.
 
 ## The whole thing on one screen (recap)
 
 ```screen
 # Take out the sale, then the profit on the shelf
 recap
-- @r1 The sale inside the group | @r1b Out, 100%
-- @r2 Profit in ending inventory | @r2b Adds to cost of goods sold
-- @r3 Profit in beginning inventory | @r3b Lowers cost of goods sold
-- @r4 Downstream | @r4b All from the parent's share
-- @r5 Upstream | @r5b Shared with the other owners
+- @r1 :arrow-left-right: The sale inside the group | @r1b Comes out, __@z1* 100%__
+- @r2 :package: Profit in ending inventory | @r2b __@z2* Adds to__ cost of goods sold
+- @r3 :package-open: Profit in beginning inventory | @r3b __@z3* Lowers__ cost of goods sold
+- @r4 :arrow-down: Downstream | @r4b __@z4* All from__ the parent's share
+- @r5 :arrow-up: Upstream | @r5b __@z5* Shared__ with the other owners
+- @r6 :percent: A percentage | @r6b Of __@z6* cost, or of sales__?
 ```
 
-Here it is on one screen. [r1] The sale inside the group [r1b] comes out, all of it. [r2] Profit that's still in ending inventory [r2b] adds to cost of goods sold. [r3] Profit in beginning inventory [r3b] lowers it, because now it's been earned. [r4] When the parent sold, [r4b] the parent gives up all of the profit. [r5] When the subsidiary sold, [r5b] the other owners share it.
-
-## Your turn (question)
-
-Now you try one from the book. Polar Co. sells goods to its parent, Bear Co., and Bear still has some of them. You want what those goods cost the group. Check what the 20% is a percentage of, and don't use a number just because it's there. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The group carries the goods at $72,000
-[left 56]
-stack max=90 What Bear paid Polar: $90,000
-- @c gray 72 $72,000 ;; Cost to the group
-- @p green 18 $18,000 ;; Profit
-table fit
-- @a1 In Bear's books | $90,000
-- @p Profit, at 20% | (18,000)
-- (double) @c For the group | $72,000
-[right]
-answers
-- @c $72,000
-- @w1 $75,000 ;; Uses a markup on cost
-- @w2 $77,400 ;; Takes out only 70% of it
-- @w3 $90,000 ;; Leaves the profit in
-```
-
-[a1] Bear carries the goods at what it paid Polar, $90,000. [p] Polar earns a gross margin of 20% on its sales. That's a percentage of the price, so take 20% of the $90,000. $18,000 is profit that the group hasn't earned yet. [c] Take it out, and the goods cost the group $72,000. Now the wrong answers. [w1] $75,000 divides by 1.2, and that's for a markup of 20% on cost. [w2] $77,400 takes out only 70% of the profit, because Bear owns 70% of Polar. But all of it has to come out. The percentage only decides who gives it up. [w3] And $90,000 leaves Polar's profit in the inventory. The $300,000 of sales for the year? You didn't need it.
+Here's all of it on one screen. [r1] The sale inside the group [r1b] comes out, [z1] all of it. [r2] The profit that's still in ending inventory [r2b] [z2] adds to cost of goods sold. [r3] The profit in beginning inventory [r3b] [z3] lowers it, because it's been earned by now. [r4] When the parent sold the goods, [r4b] [z4] all of the wait is the parent's. [r5] When the subsidiary sold them, [r5b] [z5] the other owners share it. [r6] And when you see a percentage, [r6b] ask if it's a percentage of [z6] cost, or of sales.
 
 ## Where to go next (outro)
 
-That's intercompany inventory. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation with sales going in both directions. [next] In the next video, the thing they sell each other is a machine, and it stays in the group for years. [date] See you there.
+So if you only remember one thing from this video, a group earns its profit when somebody outside buys, and not a day before. [links] There's a free chapter on cpabear.com, with practice questions, and a simulation where you fill in the worksheet. [next] Toys get sold in a year or two. But what if the parent sells its subsidiary a piece of land, or a machine that will run for years? That's the next video. [date] See you there.
