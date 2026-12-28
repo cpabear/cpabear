@@ -3,154 +3,311 @@ number: 12.3
 title: Guaranteed payments // and self-employment income
 subtitle: Paid first, whatever the year looks like
 bear: coffee
+voice: Rob
+spoken: shine
 links: General Partnership: the chapter, its practice questions, and a simulation
 ---
 
-## A loss, and a bigger tax bill (hook)
+## Pay for somebody who isn't an employee (hook)
 
 ```screen
-[left 44]
-image wilted-shop 4:3 ;; A bear in a garden apron behind a shop counter, holding a pay envelope and looking at shelves of wilted plants
+# A partner's pay is __@ti1 a guaranteed payment__
+cards h=300
+- @em ![pay-stubs] An employee ;; __@em1 A salary__
+- @gp ![partners] A partner ;; __@gp1* A guaranteed payment__
+--- @gs
+# __@gs+0.4 Goldman Sachs__ was a partnership
+logo goldman-sachs
+timeline pad=0 1997.5..2001 h=360
+- @gs1 year green 1997.5..1999.35 A partnership
+- @corp year gray 1999.35..2001 A corporation
+- @corp 1999.35 w=480 __@corp+0.6 May 7, 1999__ ;; It sells 51 million shares
+text @aft From then on, those partners' pay __@aft+0.8 was an expense__
+--- @qt
+# Before that, partners' pay was __@ti2=yellow not an expense__
+logo goldman-sachs
+[left 38]
+image cash 1:1 w=450
 [right]
-# Why does only one of them have income?
-table Cub's bad year |
-- @l Cub Partners | A loss
-- @h Hazel | A loss
-- @f Felix | Income
+big @q1 "accounted for as // __@q2=line distributions__ of partners' capital // rather than as // __@q3=line compensation expense__"
+list plain
+- @con A contrast, __@con+0.5=yellow not an example__
+- @con2 It came out of __@con2+0.4 the profit__
+small Goldman Sachs, Form S-1, 1999
 ```
 
-Picture a bad year at the garden center. Hazel and Felix are equal partners, [l] and Cub Partners loses money. [h] Hazel puts half of the loss on her tax return. That makes sense. [f] But Felix has income, and he pays tax on it. It's the same business, in the same year. So how can one half of a loss be income? [title] It's because Felix gets paid first. In this video, you'll see how that payment changes both of their returns, and which part of it all gets hit with the self-employment tax.
+Some partners work in the business, and they get paid for it. [em] An employee would get [em1] a salary. But a partner isn't an employee. [gp] So this pay has a name of its own, [ti1] [gp1] a guaranteed payment. To see why that matters, look at some partners who had none. [gs] Goldman Sachs [gs1] was a partnership, until May 1999. [corp] Then it became a corporation, and sold 51 million shares. [aft] From then on, those partners' pay was an expense, like anybody's. [qt] But before that, it had limited partners who shared in the profits for their work. And on its books, what it paid them [ti2] wasn't an expense. [q1] It was, quote, "accounted for as [q2] distributions of partners' capital rather than as [q3] compensation expense." [con] So that's a contrast, and not an example. [con2] Their pay came out of the profit. A guaranteed payment is set before anybody looks at the profit. [title] In this video, we'll see [pay] what makes a payment guaranteed. We'll split [good] a good year, and [poor] a poor one, and compare pay with [three] two other amounts. Then comes self-employment tax: [who] who owes it, [work] how to work it out, and [norm] what changes for a limited partner. And we'll finish with [health] health insurance.
 
-## The first slice (slice)
-
-```screen
-# Felix's pay comes off before the split
-stack max=130000 A good year: $130,000 before Cub pays Felix
-- @g green 50000 $50,000 ;; Felix's pay for running the shop
-- @h1 gray 40000 $40,000 ;; Hazel's half
-- @f1 gray 40000 $40,000 ;; Felix's half
-table | Guaranteed payment | Half of $80,000 | Income
-- @h Hazel | $0 | $40,000 | @ht $40,000
-- @f Felix | $50,000 | $40,000 | @ft $90,000
-```
-
-Start with a good year. Cub makes $130,000, before it pays Felix anything. Now, Felix runs the shop, and the partners agreed to pay him $50,000 for that, no matter how the year goes. That's a guaranteed payment. It's for a partner's work, or for the use of a partner's money, and it's set without looking at the partnership's income. [g] So it comes off first. Cub deducts it, like any other cost, and that leaves $80,000 of ordinary business income. [h1] Then they split what's left. Half goes to Hazel, [f1] and half goes to Felix. [h] So Hazel has $40,000 of income. [ht] [f] And Felix has two pieces, [ft] his pay, and his half of the $80,000. That's $90,000.
-
-## Now a bad year (try)
+## What makes it guaranteed (pay)
 
 ```screen
-# What does Felix report this time?
-[left 56]
-table A bad year |
-- @a Income before Cub pays Felix | $20,000
-- @b His guaranteed payment | $50,000
-- @c His share of what is left | Half
+# Two partners, and __@ti1 a maple forest__
+[left 40]
+image syrup-partners 1:1 w=540 | @he Heidi | @no Norman
 [right]
-countdown
+big @bb Black Bear Maple LP
+list plain
+- @mk It makes __@mk+0.2 maple syrup__
+- @eq They split the profit __@eq+0.6 equally__
+--- @no1
+# Norman is __@no2 a limited partner__
+[left 38]
+image hammock 1:1 w=500
+[right]
+big @no3 He put in money
+list plain
+- @no4 He lives __@no4+0.3 a long way away__
+- @no5 He does __@no5+0.3=yellow none of the work__
+--- @run
+# Heidi is paid __@ti2 $60,000 a year__
+[left 38]
+image sap-buckets 1:1 w=500
+[right]
+big @he2 She is __@he2+0.3 the general partner__
+list plain
+- @wk It is for __@wk+0.4 her work__
+- @wk1 In a good year, __@wk2+0.2 and in a poor one__
+- @wk3 Nobody __@wk3+0.2* looks at the profit__ first
+--- @tst
+# Is the payment __@ti3 guaranteed__?
+table Paid to a partner | Guaranteed?
+- @t1 $60,000 a year __@t1+1.4 for work__ | @t1a __@t1a+0.1 Yes__
+- @t2 $6,000 a year __@t2+0.8 for the use of money__ | @t2a __@t2a+0.1 Yes__
+- @t3 __@t3+0.2=yellow Half of the profit__ | @t3a __@t3a+0.1=yellow No__: it is a share
 ```
 
-Now make it a bad year. [a] This time, Cub makes only $20,000 before it pays Felix. [b] He still gets his $50,000, because it's guaranteed. [c] And the two of them split whatever's left. Assume that Felix has plenty of basis, so nothing limits a loss. What's the net amount that Felix reports from Cub? [stop] Stop the video here, and work it out. [pause 8]
+Here are two partners, and [ti1] a forest of maple trees. [he] Heidi [no] and Norman own [bb] Black Bear Maple, [mk] which makes maple syrup, [eq] and they split the profit equally. [no1] Norman is [no2] a limited partner. [no3] He put in money. [no4] But he lives a long way away, [no5] and he does none of the work. [run] Heidi is [he2] the general partner, and she's out there every day with the buckets. So before any split, she's paid [ti2] $60,000 a year. [wk] It's for her work, [wk1] and she gets it in a good year, [wk2] and in a poor one. [wk3] Nobody looks at the profit first. [tst] And that's how you can tell [ti3] if a payment is guaranteed. [t1] A set amount for a partner's work? [t1a] Yes. [t2] A set amount for the use of a partner's money? [t2a] That's a yes, too. [t3] Half of the profit? [t3a] No, that's a share.
 
-## His pay makes the loss (worked)
+## A good year (good)
 
 ```screen
-# Paying Felix $50,000 makes the loss
-stack max=50000
-- @cov gray 20000 $20,000 ;; What Cub made
-- @los (hatch) 30000 $30,000 ;; Cub's loss
-table | Guaranteed payment | Half of the loss | Net
-- @h Hazel | $0 | ($15,000) | @hn ($15,000)
-- @f Felix | $50,000 | ($15,000) | @fn ==$35,000==
-text @w Got $10,000? That treats his pay as a **distribution**.
+# 2026 is __@ti1 a good year__
+[left 38]
+image syrup-stand 1:1 w=500
+[right]
+table Black Bear Maple LP | 2026
+- @a1 Profit before Heidi's pay | ((@a1+0.7=black $160,000))
+- @a2 Her guaranteed payment | ((@a2+0.8=black (60,000)))
+- (total) @a3 Ordinary business income | ((@a3+0.6 $100,000))
+--- @sp
+# Her pay comes first, __@ti2 and then the split__
+stack max=110000 Heidi reports __@h3* $110,000__
+- @h1 green 60000 __@h1+0.6 $60,000__ ;; Pay
+- @h2 gray 50000 __@h2+0.8 $50,000__ ;; Half of $100,000
+stack max=110000 Norman reports __@n2* $50,000__
+- @n1 gray 50000 __@n1+0.6 $50,000__ ;; Half of $100,000
+--- @wo
+# What if she had __@ti3 no pay__?
+table | Heidi | Norman | Together
+- @w1 No pay, just a split | ((@w1+0.8=black $80,000)) | $80,000 | $160,000
+- @w2 Pay first, then a split | ((@w2+0.5 $110,000)) | ((@w2+1.3 $50,000)) | $160,000
+text @w3 The total is the same, but __@w3b* $30,000 moves__ to Heidi
 ```
 
-Cub owes Felix $50,000. [cov] It only made $20,000. [los] So paying him pushes it $30,000 into a loss, and that loss gets split like anything else. [h] Hazel takes $15,000 of it, [hn] and that's all she has. [f] Felix takes $15,000, too, but he also reports the whole $50,000 that he was paid. [fn] So he ends up with $35,000 of ordinary income. [w] If you got $10,000, you split the $20,000 in half, as if Felix were just taking out profits. But he isn't. This is pay, and it's income to him, even when the business has none.
+[ti1] 2026 is a good year. [a1] Black Bear makes $160,000, before it pays Heidi. [a2] Her $60,000 comes off, because the partnership deducts a guaranteed payment like any other cost. [a3] That leaves $100,000 of ordinary business income. [sp] So her pay comes first, [ti2] and then the split. [h1] Heidi reports the $60,000, [h2] and half of what's left, which is $50,000. [h3] That's $110,000, and all of it is ordinary income. [n1] Norman reports his half, $50,000, [n2] and that's all he has. [wo] Now, what if she had [ti3] no pay? [w1] They'd just split the $160,000, and report $80,000 each. [w2] With pay, it's $110,000 and $50,000. [w3] The total is the same both ways. But [w3b] $30,000 moves from Norman to Heidi. In a way, he pays for half of her pay.
 
-## Pay, or taking money out (versus)
+## A poor year (poor)
 
 ```screen
-# The same check can be two different things
-table | Guaranteed payment | Distribution
-- @r1 What it is | Pay for work or capital | A partner's own money
-- @r2 Cub deducts it | @r2a Yes | @r2b No
-- @r3 It is income to the partner | @r3a Yes | @r3b Generally not
-- @r4 The partner's outside basis | @r4a No direct change | @r4b Goes down
+# 2027 is __@ti1=yellow a poor one__
+[left 38]
+image empty-bucket 1:1 w=500
+[right]
+table Black Bear Maple LP | 2027
+- @a1 Profit before Heidi's pay | ((@a1+0.6=black $40,000))
+- @a2 Her guaranteed payment | ((@a2+0.8=black (60,000)))
+- (total) @a3 Ordinary business loss | ((@a3+0.6=black ($20,000)))
+--- @two
+# One business, __@ti2 two very different years__
+svg h=590
+<path d="M0 440H1480" stroke="var(--line)" stroke-width="4" fill="none" />
+<g data-at="h1" data-fx="fade"><column x="120" y="140" width="240" height="296" class="green" /></g><g data-at="h1"><text x="240" y="112" text-anchor="middle" ring="h1+0.9">$60,000</text><text x="390" y="300" class="ax">Heidi's pay</text></g>
+<g data-at="h2" data-fx="fade"><column x="120" y="444" width="240" height="50" class="gray" /></g><g data-at="h2"><text x="390" y="484">-$10,000</text><text x="590" y="484" class="ax">Half of the loss</text></g>
+<g data-at="n1" data-fx="fade"><column x="980" y="444" width="240" height="50" class="gray" /></g><g data-at="n1"><text x="1250" y="484" ring="n1+0.8=black">-$10,000</text></g>
+<g data-at="h3"><text x="120" y="574" font-weight="500" hl="h3+0.6">Heidi reports $50,000</text></g>
+<g data-at="n2"><text x="980" y="574" font-weight="500" hl="n2+0.4=yellow">Norman reports a loss</text></g>
+--- @tr
+# The trap is __@ti3=yellow $20,000__
+table You got, for Heidi | What went wrong
+- @x1 __@x1+0.1=yellow $20,000__ | It splits the $40,000, __@x1b as if pay were a distribution__
+- @x2 __@x2+0.1=yellow $60,000__ | It leaves out __@x2b her half of the loss__
+- @x3 __@x3+0.1* $50,000__ | Her pay, less half of the loss
 ```
 
-So when you see a partner getting cash, find out what it's for. [r1] A guaranteed payment is for the partner's work, or the use of the partner's capital. A distribution is just a partner taking out profits, or capital, that already belong to them. [r2] Cub [r2a] deducts the first one, [r2b] and never the second. [r3] The first one [r3a] is income to the partner. [r3b] The second one generally isn't, because the partner already paid tax on the profits. [r4] And basis works the other way around. [r4a] A guaranteed payment in cash doesn't touch it directly. [r4b] A distribution brings it down.
+[ti1] 2027 is a poor one. The spring comes too early, and the sap stops. [a1] Black Bear makes only $40,000. [a2] But it still owes Heidi $60,000, [a3] and that turns the profit into a $20,000 loss. [two] So here's one business, with [ti2] two very different years. [h1] Heidi reports her $60,000, because it's income to her even when the business has none. [h2] She also takes half of the loss, $10,000. [h3] So she reports $50,000. [n1] Norman takes the other $10,000 of the loss, [n2] and that's his whole year. We'll assume that nothing limits those losses. [tr] The trap is [ti3] $20,000. [x1] That's half of the $40,000, [x1b] as if her pay were just cash coming out of the profit. [x2] And if you got $60,000, you left out [x2b] her half of the loss. [x3] It's $50,000.
 
-## His health insurance counts, too (health)
+## Pay, a share, and cash (three)
 
 ```screen
-# Cub also pays for Felix's health insurance
-svg h=330
-<trail y="176" stops="p1 200, p2 840, p3 1480" />
-<g data-at="p1"><icon name="heart-pulse" x="200" y="62" size="84" /><text x="200" y="250" text-anchor="middle" font-weight="500">Cub pays $9,000</text><text x="200" y="300" text-anchor="middle" class="ax">For Felix's premiums</text></g>
-<g data-at="p2"><icon name="badge-dollar-sign" x="840" y="62" size="84" /><text x="840" y="250" text-anchor="middle" font-weight="500">Guaranteed payment</text><text x="840" y="300" text-anchor="middle" class="ax">Income to Felix</text></g>
-<g data-at="p3"><icon name="receipt-text" x="1480" y="62" size="84" /><text x="1480" y="250" text-anchor="middle" font-weight="500">His own deduction</text><text x="1480" y="300" text-anchor="middle" class="ax">In computing AGI</text></g>
-text @not A partner is ==not an employee==, so this isn't a tax-free benefit
+# Heidi has __@ti1 three numbers__ in 2026
+cards h=280
+- @p0 ![pay-stubs] $60,000 ;; __@p0+0.3 Her pay__
+- @s0 ![coins] $50,000 ;; __@s0+0.4 Her share__
+- @c0 ![wallet] $25,000 ;; __@c0+1.2 Cash taken out__
+--- @rul
+# Each one has __@ti3 its own rules__
+table | Pay | Share of profit | Cash taken out
+- @r1 The partnership deducts it | @p1 __@p1+0.1* Yes__ | @s1 No | @c1 No
+- @r2 It is income to her | @p2 __@p2+0.1 Yes__ | @s2 __@s2+0.1 Yes__ | @c2 __@c2+0.1=yellow Generally not__
+- @r3 Her basis | @p3 __@p3+0.1* No change__ | @s3 Goes up | @c3 Goes down
+- @r4 Qualified business income | @p4 __@p4+0.1=yellow* No__ | @s4 Yes | No
+--- @bas
+# Her basis __@ti2 skips the pay__
+bridge h=400 $
+- @b1 (start) Start of 2026 | 80000
+- @b2 green Share of profit | ((@b2+1 +50000))
+- @b3 Cash taken out | ((@b3+0.6=black -25000))
+- @b4 (total) End of 2026 | ((@b4+0.4 105000))
+text @b5 The $60,000 is __@b5+0.4* not in it__, either way
 ```
 
-Here's one that hides. [p1] Say that Cub also pays $9,000 for Felix's health insurance, because he works there. For an employee, that's a tax-free benefit. [not] But a partner isn't an employee of the partnership. [p2] So the premiums are one more guaranteed payment. Cub deducts the $9,000, and Felix has $9,000 more of income. [p3] Then he can usually deduct it on his own return, as self-employed health insurance, unless he could have joined a subsidized plan through some other job, or through his spouse's.
+In 2026, Heidi has [ti1] three numbers. [p0] There's her pay. [s0] There's her share of the profit. [c0] And she also took out $25,000 of cash, as a distribution. [rul] Each one has [ti3] its own rules. [r1] Black Bear deducts [p1] the pay, [s1] but not the profit, [c1] and not the cash. [r2] For Heidi, [p2] the pay [s2] and the share are both income. [c2] The cash generally isn't, because it's profit that she's already taxed on. [r3] Now her basis, which is her stake in the partnership. [p3] The pay doesn't change it. [s3] The share brings it up, [c3] and the cash brings it down. [r4] And there's a 20% deduction for qualified business income. [s4] The share counts for that. [p4] The pay doesn't. [bas] The basis is where people slip. [b1] Say that she starts the year with $80,000. [b2] Add her share of the profit, [b3] take away the cash, [b4] and she ends with $105,000. [ti2] [b5] The $60,000 isn't in there. It's just pay.
 
-## Who pays the self-employment tax (se)
+## Who owes the other tax (who)
 
 ```screen
-# It depends on the partner, and on the income
-table Is it self-employment income? | General partner | Limited partner
-- @a Pay for work | @a1 Yes | @a2 Yes
-- @b Share of business income | @b1 Yes | @b2 Generally not
-- @c Share of gains and interest | @c1 No | @c2 No
---- @fel
-# Felix's good year, for self-employment tax
-stack max=96000 What Felix has from Cub
-- @s1 green 50000 $50,000 ;; His pay
-- @s2 green 40000 $40,000 ;; His share of the business income
-- @s3 (hatch) 6000 $6,000 ;; Capital gain
-eq @m $90,000 × 92.35% | @m2 = **$83,115**
+# Nobody __@ti1 withholds__ for a partner
+buckets h=200
+- @e1 ![pay-stubs] An employee
+  - @e2 Pays __@e2+0.4 half of the payroll tax__
+  - @e3 The employer __@e3+0.4 pays the other half__
+- @g1 ![partners] A partner
+  - @g2 Pays __@g2+0.2* both halves__
+  - @g3 It is called __@g3+0.5 self-employment tax__
+--- @pw
+# __@pw+0.3 Pay for work__ counts, for any partner
+[left 38]
+image contract 1:1 w=460
+[right]
+table Pay for work | Counts?
+- @f4 The general partner | __@f4+0.3* Yes__
+- @f5 A limited partner | __@f5+0.3* Yes__
+--- @fk
+# Does __@ti2 a partner's share__ count?
+fork
+- @f1 Does it come from the business itself? | @f1n No > Does not count
+- @f2 Is this the general partner? | @f2n No > Generally does not count
+- @f3 (end) It is self-employment income
+--- @out
+# Three things __@ti3 stay out__, even for Heidi
+cards h=280
+- @o1 ![cabin] __@o1+0.1 Rent__ ;; From real estate
+- @o2 ![bank] __@o2+0.1 Interest, dividends__ ;; From investments
+- @o3 ![truck] __@o3+0.1 Gains__ ;; __@o3b=yellow Even recapture__
 ```
 
-Now for the other tax. A partner has no employer to withhold Social Security and Medicare tax, so the partner pays the self-employment tax. But on how much? [a] Pay for work counts, [a1] [a2] for any partner, and that includes those insurance premiums. [b] A share of the business income depends on who's getting it. [b1] For a general partner, it counts, because a general partner is in business. [b2] A limited partner is usually just an investor, so it generally doesn't. [c] And a share of capital gains, interest, or dividends doesn't count for anybody, [c1] [c2] and neither does rent from real estate. [fel] So take Felix, in the good year, before there was any insurance. He's a general partner. [s1] His pay counts, [s2] and so does his half of the business income. [s3] Cub also sold some stock that year, and his $6,000 of that gain stays out. That's $90,000 of self-employment income. [m] Then, just like for a sole proprietor, multiply by 92.35%, [m2] and he pays the tax on $83,115. A loss counts, too. In the bad year, he'd start from $35,000.
+Income tax isn't the only tax here. [e1] An employee [e2] pays half of the Social Security and Medicare tax, [e3] and the employer pays the other half. [g1] But [ti1] nobody withholds anything for a partner. [g2] So a partner pays both halves, [g3] and that's self-employment tax. [pw] Pay for work counts, for any partner: [f4] a general partner, [f5] and a limited one. [fk] But what about [ti2] a partner's share of the profit? [f1] First, does it come from the business itself? [f1n] If it doesn't, it's out. [f2] Second, is this the general partner? [f2n] If it's a limited partner, the share generally doesn't count, because an investor isn't working. [f3] Two times yes, and it's self-employment income. [out] So what isn't the business itself? [ti3] Three things stay out, even for Heidi. [o1] Rent from real estate, such as a cabin in the woods, unless it's run like a hotel. [o2] Interest and dividends. [o3] And gains on property, such as an old truck. [o3b] That includes any recapture that's inside the total on page 1.
+
+## Work it out for both (work)
+
+```screen
+# 2026, __@ti1 side by side__
+table Self-employment income | Heidi, general | Norman, limited
+- @a1 Pay for work | @a1h ((@a1h+0.5 $60,000)) | @a1n $0
+- @a2 Share of profit | @a2h ((@a2h+0.4 50,000)) | @a2n __@a2n+0.4=yellow Not counted__
+- (total) @a3 Self-employment income | ((@a3+0.6 $110,000)) | @a3n ((@a3n+0.3=black $0))
+--- @why
+# The tax is on __@ti2 92.35%__ of it
+stack max=110000 $110,000 × 92.35% = __@a5* $101,585__
+- @w1 green 101585 __@w1+0.5 $101,585__ ;; 92.35%
+- @w2 (hatch) 8415 7.65%
+text @w3 The 7.65% stands in for __@w3+1 an employer's half__
+text @w4 An employee pays __@w4+0.5 no payroll tax__ on that half
+--- @los
+# In 2027, __@ti3 the loss counts, too__
+[left 38]
+image hourglass 1:1 w=430
+[right]
+table Heidi in 2027 | Amount
+- @l1 Pay for work | ((@l1+0.5=black $60,000))
+- @l2 Half of the loss | ((@l2+0.5=black (10,000)))
+- (total) @l3 Self-employment income | ((@l3+0.3 $50,000))
+- @l4 At 92.35% | ((@l4+0.8* $46,175))
+```
+
+So let's work it out for 2026, [ti1] side by side. [a1] Pay for work: [a1h] Heidi has $60,000, [a1n] and Norman has nothing. [a2] The share of the profit: [a2h] Heidi's $50,000 counts. [a2n] Norman's doesn't, because he's a limited partner. [a3] So she has $110,000 of self-employment income, [a3n] and he has none, even though they own the same half. [why] There's one more step. Multiply hers by [ti2] 92.35%, [w1] and she pays the tax on [a5] $101,585. Why not on all of it? [w2] [w3] Because the other 7.65% stands in for an employer's half. [w4] An employee pays no payroll tax on that half, so Heidi doesn't, either. [los] And in 2027, [ti3] her loss counts, too. [l1] She has $60,000 of pay, [l2] less $10,000, her half of the loss. [l3] That's $50,000, [l4] and at 92.35%, it's $46,175.
+
+## When the limited partner gets paid (norm)
+
+```screen
+# Norman __@ti1 paints a new label__
+[left 38]
+image label-painter 1:1 w=500
+[right]
+big @p1 He is paid __@p1+0.2 $4,000__
+list plain
+- @p2 It is __@p2+0.2 for work__ that he did
+- @p3 So it is __@p3+0.4* self-employment income__
+- @p4 He is still __@p4+0.4 a limited partner__
+--- @mon
+# And he leaves __@ti2 extra money__ in
+[left 38]
+image syrup-pan 1:1 w=500
+[right]
+big @m1 He is paid __@m1+0.2 $6,000__ a year
+list plain
+- @m2 It is for __@m2+0.6 the use of his money__
+- @m3 It is __@m3+0.3 ordinary income__
+- @m4 But __@m4+0.5=yellow* not self-employment income__
+--- @nam
+# A limited partner __@ti3=yellow in name only__
+[left 38]
+image gavel 1:1 w=450
+[right]
+big @c1 What if he __@c1+0.6 helps to run it__?
+list plain
+- @c2 Two courts: __@c2+1.2 his share can count__
+- @c3 On the exam: he is __@c3+0.8* an investor__, // unless the facts say otherwise
+```
+
+But a limited partner can be paid, too. [ti1] Norman is good with a brush, so he paints a new label for the bottles. [p1] He's paid $4,000. [p2] That's for work that he really did, [p3] so it's self-employment income, [p4] even though he's a limited partner. [mon] He also leaves [ti2] some extra money in the business, for a bigger pan. [m1] For that, he's paid $6,000 a year. [m2] It's set in advance, and it's for the use of his money, so it's a guaranteed payment. [m3] Black Bear deducts it, and it's ordinary income to him. [m4] But he didn't work for it, so for a limited partner, it isn't self-employment income. [nam] Now, what about a limited partner [ti3] in name only? [c1] Say that Norman moves in, and helps to run the place. [c2] The Tax Court and the Fifth Circuit have both said that a partner like that isn't really a limited partner for this tax, so his share can count. [c3] On the exam, he's an investor, unless the facts say otherwise.
+
+## Heidi's health insurance (health)
+
+```screen
+# The partnership pays for __@ti1 her health insurance__
+[left 38]
+image doctor 1:1 w=480
+[right]
+big @i0 Black Bear Maple LP pays __@i0+0.8 $10,000__
+list plain
+- @i1 For an employee: __@i1+0.6 tax-free__
+- @i2 Heidi is __@i2+0.3=yellow not an employee__
+- @i3 So it is one more __@i3+0.5* guaranteed payment__
+--- @ded
+# She deducts it for __@ti2 one tax, not both__
+table Heidi's own return | Income tax | Self-employment tax
+- @d1 The premiums, as pay | ((@d1+0.6=black $10,000)) | ((@d1+0.9=black $10,000))
+- @d2 Her deduction | @d2a ((@d2a+0.2=black (10,000))) | @d2b __@d2b+0.2=yellow None__
+- (total) @d3 Still taxed | @d3a ((@d3a+0.2 $0)) | @d3b ((@d3b+0.2 $10,000))
+--- @lim
+# The deduction has __@ti3 two limits__
+[left 38]
+image insurance 1:1 w=480
+[right]
+big @l1 Up to __@l1+0.4 what she earns__ // from the partnership
+list plain
+- @l2 Not for a month when // __@l2+0.8=yellow* an employer's plan__ is open to her
+- @l3 At another job, // or __@l3+0.8 her spouse's__
+```
+
+One last kind of pay is easy to miss. [ti1] Say that Black Bear pays for Heidi's health insurance, because of the work that she does. [i0] That's $10,000. [i1] For an employee, it's a tax-free benefit. [i2] But Heidi isn't an employee. [i3] So the premiums are one more guaranteed payment. [ded] Black Bear deducts them, [d1] and she has $10,000 more of income, for both taxes. [d2] Then she can usually deduct the premiums on her own return, as self-employed health insurance. [ti2] That works for one tax, and not for both. [d2a] It comes off her income, [d2b] but not off her self-employment income. [d3] So for income tax, [d3a] there's nothing left. And for self-employment tax, [d3b] she still has $10,000 more. [lim] The deduction has [ti3] two limits. [l1] It can't be more than what she earns from Black Bear. [l2] And it's not for any month when she could join a plan that an employer helps to pay for, [l3] through another job, or through her spouse's.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# When a partner gets paid
+# When __@ti1 a partner gets paid__
 recap
-- @r1 The partnership deducts | @r1b Guaranteed payments
-- @r2 Then the partners split | @r2b Whatever is left, even a loss
-- @r3 The partner reports | @r3b The payment, plus a share
-- @r4 A general partner's SE income | @r4b Pay for work, plus business income
-- @r5 A limited partner's SE income | @r5b Pay for work
-- @r6 Gains, interest, and rent | @r6b Taxed, but not SE income
+- @r1 :hand-coins: The payment | Set __@r1b* before anybody looks at the profit__
+- @r2 :store: The partnership | Deducts it, and __@r2b* splits what is left__
+- @r3 :user: The partner | Has income, __@r3b* even in a loss year__
+- @r4 :hard-hat: General partner | Pays on __@r4b* pay, and on the share__
+- @r5 :sofa: Limited partner | Generally pays __@r5b* only on pay for work__
+- @r6 :heart-pulse: Health insurance | One more __@r6b* guaranteed payment__
 ```
 
-So here's how it goes. [r1] The partnership deducts [r1b] a guaranteed payment, and never a distribution. [r2] Then the partners split [r2b] whatever's left, even if it's a loss. [r3] The partner who got paid reports [r3b] both of them, the payment, and a share of what's left. [r4] For self-employment tax, a general partner counts [r4b] pay for work, plus a share of the business income. [r5] A limited partner generally counts [r5b] only the pay for work. [r6] And gains, interest, and rent from real estate [r6b] are taxed, but they aren't self-employment income.
-
-## Your turn (question)
-
-Now you try one from the book. Ilsa is a 20% partner, and she gets a guaranteed payment and a distribution in the same year. Watch for one thing: is the partnership's income measured before her payment, or after it? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Ilsa has two pieces of income
-[left 56]
-table Ilsa's ordinary income |
-- @a Guaranteed payment | $50,000
-- @b 20% of $100,000 | 20,000
-- @c Distribution | @c0 0
-- (total) @d Ordinary income | $70,000
-[right]
-answers
-- @x1 $20,000 ;; Leaves out her payment
-- @ok $70,000
-- @x2 $80,000 ;; Takes 20% of $150,000
-- @x3 $95,000 ;; Adds the distribution
-```
-
-[a] Ilsa's guaranteed payment is $50,000, and she reports all of it. [b] The partnership's $100,000 is after guaranteed payments, so it's already been deducted. She takes 20% of that, which is $20,000. [c] The distribution is just money coming out, [c0] so it adds nothing. [d] That's $70,000. [ok] [x1] $20,000 is only her share, and leaves out what she was paid. [x2] $80,000 puts the payment back into the partnership's income, and takes 20% of $150,000. That taxes part of her payment twice. [x3] And $95,000 counts the distribution as income. It only brings down her basis.
+So here's what happens when [ti1] a partner gets paid. [r1] A guaranteed payment is set [r1b] before anybody looks at the profit. [r2] The partnership deducts it, [r2b] and the partners split what's left, even if it's a loss. [r3] The partner who's paid has income, [r3b] even in a loss year. [r4] A general partner owes self-employment tax [r4b] on pay for work, and on a share of the business income. [r5] A limited partner generally owes it [r5b] only on pay for work. [r6] And health insurance for a partner is [r6b] one more guaranteed payment.
 
 ## Where to go next (outro)
 
-So a guaranteed payment comes off the top, and it's income to the partner who gets it, good year or bad. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on guaranteed payments and self-employment income. [next] In the next video, we'll follow one partner's outside basis for three years. The second year has a loss that's bigger than her basis, and you'll see what happens to the part that doesn't fit. [date] See you there.
+So when a partner gets a check, ask what it's for, before you ask how much. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on guaranteed payments. [next] In the next video, we'll follow one partner's basis for four years, with a loss that's too big for it, and a payment that is, too. [date] See you there.

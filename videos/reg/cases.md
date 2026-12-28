@@ -1682,6 +1682,14 @@ None. Nothing real is short enough to help here. If a line is wanted, point back
 - Careful: the sentence goes on after the quote, and the list of increases does too (debt, for one), so do not present it as the full list. "Unitholder" is what it calls a partner. The rule for the order (distributions before losses) is the chapter's.
 - Source: https://www.sec.gov/Archives/edgar/data/0001061219/000119312526361233/d150739ds3.htm  (opened, yes)
 
+### The Boston Celtics, a basketball team in a partnership (no logo)
+- What happened: For years, investors could buy units of Boston Celtics Limited Partnership, which owned the basketball team. For its fiscal year 1995 it declared $3.00 of cash a unit. When it planned a reorganization in 1998, it explained the tax rules to the owners of its units.
+- What it shows: each owner's basis moves with cash that comes out and with a share of the debts, and the partnership can't work it out for them.
+- Quotes, exact: "gain is recognized to the partner to the extent that the cash distributed exceeds the adjusted basis" and "any increase in a partner's share of the liabilities of a partnership shall be considered a contribution of money by such partner"
+- For the slide's source line: Boston Celtics Limited Partnership, Form S-4/A, June 1998
+- Careful: use the past tense, and do not say who owns the team now. Say "declared", not "paid". The filing says that it "lacks sufficient information to determine the adjusted basis of each holder", so give no owner's basis or tax. The quotes state the law for a reorganization; the order of the steps is the chapter's.
+- Source: https://www.sec.gov/Archives/edgar/data/0000805009/000095013398002229/0000950133-98-002229.txt, page 52 (the writer opened it); the $3.00: https://www.sec.gov/Archives/edgar/data/0000805009/000091064797000210/0000910647-97-000210.txt (the writer opened it)
+
 ## 12.5 Limited partners: debt, risk, and passive losses
 
 ### Enterprise Products on losses that must wait (logo: enterprise-products)
