@@ -3,182 +3,325 @@ number: 10.5
 title: Step 5: over time or at a point in time
 subtitle: How far along are you, and what do you know today?
 bear: hourglass
+voice: Rob
+spoken: shine
 links: Revenue Recognition: the chapter, practice questions, and simulations
 ---
 
-## The year with no profit (hook)
+## Two ways to keep a promise (hook)
 
 ```screen
-# Where did the profit go?
-svg h=640
-<clipPath id="cl1"><path d="M4 78.0L287.5 10L571 78.0V361H4Z" /></clipPath><building x="4" y="10" width="567" height="351" /><g data-at="y1"><rect clip-path="url(#cl1)" x="4" y="256" width="567" height="105" style="fill:var(--tint)" /></g><path d="M287.5 80V132M261.5 106H313.5" fill="none" style="stroke:#ffffff;stroke-width:11;stroke-linecap:round" />
-<clipPath id="cl2"><path d="M990 78.0L1273.5 10L1557 78.0V361H990Z" /></clipPath><building x="990" y="10" width="567" height="351" /><g data-at="y2"><rect clip-path="url(#cl2)" x="990" y="150" width="567" height="211" style="fill:var(--tint)" /></g><path d="M1273.5 80V132M1247.5 106H1299.5" fill="none" style="stroke:#ffffff;stroke-width:11;stroke-linecap:round" />
-<g data-at="y1"><text x="4" y="438" font-weight="500">Year 1: 30% built</text><text x="4" y="512">Revenue</text><text x="571" y="512" text-anchor="end">$300,000</text></g>
-<g data-at="p1"><text x="4" y="580">Profit</text><text x="571" y="580" text-anchor="end" font-weight="500">$60,000</text></g>
-<g data-at="y2"><text x="990" y="438" font-weight="500">Year 2: 60% built</text><text x="990" y="512">Revenue</text><text x="1557" y="512" text-anchor="end">$300,000</text></g>
-<rect data-at="zero" data-fx="sweep" x="985" y="569" width="109" height="14.7" fill="var(--marker)" /><rect data-at="zero" data-fx="sweep" x="1512" y="569" width="50" height="14.7" fill="var(--marker)" /><g data-at="zero"><text x="990" y="580">Profit</text><text x="1557" y="580" text-anchor="end" font-weight="500">$0</text></g>
+# Revenue comes when __@ti1* the customer gets control__
+cards h=290
+- @h2 ![plane-keys] __@h2b* At a point in time__ ;; All on one day
+- @h3 ![plane-ribs] __@h3b* Over time__ ;; A little as the work goes on
+--- @boe
+# __@ti2 Boeing__ does both
+logo boeing
+stack max=41.5 Commercial airplanes, 2025: __@b1b $41.5 billion__
+- @b1 gray 41.5 __@b1c 100%__ at a point in time ;; When the buyer accepts the finished plane
+stack max=41.5 Defense, 2025: __@b2b $27.2 billion__
+- @b2 green 27.2 __@b2c 99%__ over time ;; As the work is done
+small Boeing's Form 10-K for 2025
+--- @why
+# It is not __@ti3=yellow how long the job takes__
+logo boeing
+buckets h=210
+- @w1 ![plane-ribs] A government
+  - @w1 Gets control __@w1b as the work goes on__
+- @w2 ![plane-keys] An airline
+  - @w2 Gets control __@w2b all on one day__
 ```
 
-Kodiak Partners is building a clinic for a hospital, for $1 million. [y1] In Year 1, it builds 30% of the clinic. It records $300,000 of revenue, [p1] and $60,000 of profit. [y2] In Year 2, it builds another 30%, and it records another $300,000 of revenue. [zero] And the profit for Year 2 is zero. The work is on time, and the contract as a whole will still make money. So where did the profit go? [title] In this video, you'll learn when revenue is spread over time, how to measure progress, and what one new estimate can do to a whole year.
+A company records revenue when [ti1] the customer gets control of what it promised. That's step five, the last of the five steps, and it can happen in two ways. [h2] The customer gets control [h2b] all on one day, at a point in time. [h3] Or a little as the work goes on, [h3b] over time. [boe] [ti2] Boeing does both. [b1] In 2025, its commercial airplanes brought in [b1b] $41.5 billion, and [b1c] all of it was recorded at a point in time, when the buyer accepted a finished plane. [b2] Its defense business brought in [b2b] $27.2 billion, and [b2c] 99% of that was recorded over time. [why] So what decides it isn't [ti3] how long the job takes. It's when control passes. [w1] With a military plane, the government gets control [w1b] as the work goes on. [w2] With a passenger plane, the airline gets it [w2b] all on one day. [title] In this video, we'll see [tests] how to tell which one you have. Then we'll build a clinic, to find [progress second] each year's revenue, and [balance] what goes on the balance sheet. We'll see what happens when the job [loss] loses money, or [cannot] can't be measured. And we'll end with [point accept] sales that happen on one day.
 
 ## Three ways to be over time (tests)
 
 ```screen
-# Pass any one of these, and it is over time
-table | The test | For example
-- @t1 1 | The customer uses it up as you work | Cleaning an office at night
-- @t2 2 | You build on ==@t2b what the customer controls== | @t2b A clinic on the hospital's land
-- @t3 3 | You have no other use for it, **and** you can // demand payment for the work so far | @t3x A machine built to // one customer's design
-text @else None of the three? Then it is **a point in time**.
+# __@ti1* Pass any one__ of these, and it is over time
+cards h=230
+- @t1 ![night-cleaning] The customer // __@t1b uses it up__
+- @t2 ![clinic-third] The customer // already __@t2b controls it__
+- @t3 ![bamboo-saw] __@t3b No other use__, and // __@t3c a right to be paid__
+text @else None of the three? Then it is __@else2* a point in time__.
+--- @fed
+# Test 1: FedEx earns revenue __@ti2 on the road__
+logo fedex
+[left 38]
+image delivery-truck 1:1 w=480
+[right]
+big @fd1 While the package is __@fd1b on its way__
+list plain
+- @fd2 Not on __@fd2b=yellow the day it arrives__
+text @fdq "Our customers __@fdl=line receive the benefit__ of our // services as the goods are transported // from one location to another."
+small FedEx's Form 10-K for fiscal 2026
+--- @kod
+# Test 2: Kodiak Partners builds __@ti3 a clinic__
+[left 38]
+image clinic-third 1:1 w=480
+[right]
+big @kp The price is __@kp2 $1,000,000__
+list plain
+- @kl It stands on __@klb the hospital's own land__
+- @kw So each wall is __@kwb* the hospital's__ // on the day it goes up
+--- @thr
+# Test 3 has __@ti4 two halves__, and you need both
+table A saw, built in your plant | Could somebody // else use it? | A right to be // paid so far? | Revenue
+- @s1 A standard one, // with a deposit paid | __@s1b=yellow Yes__ | | One day
+- @s2 A custom one, // paid for on delivery | No | @s2b __@s2c=yellow No__ | @s2b One day
+- @s3 A custom one, // paid for the work so far | No | @s3b __@s3c Yes__ | @s3d __@s3d+0.2* Over time__
 ```
 
-Step five follows control. Most sales happen at a point in time. You buy a coffee maker, and you walk out with it. But some promises are kept over time, and you only have to pass one of these three tests. [t1] First, does the customer use up the benefit as you work? Cleaning is like that. [t2] Second, are you building on something that the customer already controls? [t2b] That's Kodiak. The clinic is going up on the hospital's land, so every wall belongs to the hospital on the day it goes up. [t3] The third test has two halves, and you need both. You have no other use for what you're making, and you have a right to be paid for the work so far. [t3x] Think of a machine built to one customer's design. If they cancel, you can't sell it to anyone else, but they still owe you for what's done. [else] And if none of the three fits, it's a point in time.
+How do you tell? There are three tests, and you only have to [ti1] pass one. [t1] First, does the customer [t1b] use up the benefit as you work? Cleaning an office is like that. [t2] Second, are you building on something that the customer already [t2b] controls? [t3] And third, is it something you [t3b] have no other use for, with [t3c] a right to be paid for the work so far? [else] If none of them fits, it's [else2] a point in time. [fed] FedEx passes the first test. [fd1] It records revenue while a package is still [fd1b] on [ti2] its way, [fd2] and not on [fd2b] the day it arrives. [fdq] It says that its customers [fdl] receive the benefit as the goods are transported. [kod] The second test is for builders. Kodiak Partners is building [ti3] a clinic, [kp] for [kp2] $1 million. [kl] It's going up on [klb] the hospital's own land, [kw] so each wall is [kwb] the hospital's on the day it goes up. [thr] The third test [ti4] has two halves. Say that you build saws in your own plant. [s1] A standard saw [s1b] could go to anybody, so it's a point in time, even if this customer paid a deposit. [s2] Nobody else wants a custom saw. [s2b] But if the customer pays only on delivery, you [s2c] still fail. [s3] You also need [s3b] a right to be paid [s3c] for the work so far. [s3d] With both, it's over time.
 
-## How far along? (first)
+## How far along is the clinic? (progress)
 
 ```screen
-# Cost shows how far along you are
-[left 38]
-svg h=420
-<clipPath id="cl3"><path d="M20 108.0L303.5 40L587 108.0V391H20Z" /></clipPath><building x="20" y="40" width="567" height="351" /><g data-at="c3"><rect clip-path="url(#cl3)" x="20" y="286" width="567" height="105" style="fill:var(--tint)" /></g><path d="M303.5 110V162M277.5 136H329.5" fill="none" style="stroke:#ffffff;stroke-width:11;stroke-linecap:round" />
-small @out **Output:** what the customer has received
-small @in **Input:** what you have put in
+# Two ways to __@ti1 measure progress__
+buckets h=190
+- @out ![packages] __@out+0.3* Output method__ ;; What the customer has received
+  - @o1 __@o1b Units delivered__
+  - @o2 __@o2b Milestones reached__
+- @inp ![calculator-tape] __@inp+0.3* Input method__ ;; What you have put in
+  - @i1 Most often, __@i1b cost__
+--- @yr1
+# Cost shows __@ti2 how far along you are__
+[left 40]
+svg h=420 w=620
+<clipPath id="cl3"><path d="M10 78L293.5 10L577 78V361H10Z" /></clipPath><building x="10" y="10" width="567" height="351" /><g data-at="c3"><rect clip-path="url(#cl3)" x="10" y="256" width="567" height="105" style="fill:var(--tint)" /></g><path d="M293.5 90V142M267.5 116H319.5" fill="none" style="stroke:#ffffff;stroke-width:11;stroke-linecap:round" />
+<g data-at="c3"><text x="293.5" y="412" text-anchor="middle">30% built</text></g>
 [right]
 table Year 1 |
-- @c1 Costs so far | $240,000
-- @c2 Expected total cost | 800,000
-- (total) @c3 Progress | 30%
-- @rev Revenue: 30% of $1,000,000 | $300,000
+- @c1 Costs so far | ((@c1b $240,000))
+- @c2 Total expected cost | ((@c2b=black 800,000))
+- @c3 (total) Progress | ((@c3b 30%))
+- @rev Revenue, 30% of $1,000,000 | ((@rev2 $300,000))
 - @gp Costs so far | (240,000)
-- (double) @gp+0.8 Profit | $60,000
+- @gp1 (double) Gross profit | ((@gp2 $60,000))
+--- @ent
+# Earned, but __@ti3 not billed yet__
+journal Year 1
+- @e1 Dr __@e1b* Contract asset__ | 300,000
+- @e2 Cr __@e2b Revenue__ | 300,000
+--- @cos
+# The costs go in __@ti4 on their own__
+journal Year 1
+- @x1 Dr __@x1b Construction expense__ | 240,000
+- @x2 Cr __@x2b Cash, materials, or payables__ | 240,000
 ```
 
-The clinic passed the second test, so Kodiak records revenue as it builds. But how much of the clinic is finished? You could use an output method, [out] and measure what the customer has received, such as milestones reached. Or you could use an input method, [in] and measure what you've put in. Most often, that's cost. [c1] Kodiak has spent $240,000 so far. [c2] It expects the whole job to cost $800,000. [c3] So the clinic is 30% done. [rev] 30% of the $1 million price is $300,000 of revenue. [gp] Subtract the $240,000 of cost, and Year 1 shows $60,000 of profit.
+The clinic is over time, so Kodiak records revenue as it builds. But how do you [ti1] measure progress? [out] An output method looks at what the customer has received, such as [o1] [o1b] units delivered [o2] or [o2b] milestones reached. [inp] An input method looks at what you've put in, [i1] and most often, that's [i1b] cost. [yr1] Kodiak uses [ti2] cost. [c1] In Year 1, it spent [c1b] $240,000, [c2] and it expects the whole job to cost [c2b] $800,000. [c3] So the clinic is [c3b] 30% done. [rev] 30% of the $1 million price is [rev2] $300,000 of revenue. [gp] Take away the costs, [gp1] and Year 1 shows [gp2] $60,000 of gross profit. [ent] In the books, [e1] debit [e1b] a contract asset, because Kodiak has done the work but [ti3] hasn't billed for it yet. [e2] And credit [e2b] revenue. [cos] The costs get [ti4] an entry of their own. [x1] Debit [x1b] construction expense, [x2] and credit [x2b] whatever paid for the work: cash, materials, or payables.
 
 ## Then the estimate changes (second)
 
 ```screen
-# In Year 2, measure from the beginning again
-table | Year 1 | Year 2
-- @c Costs so far | $240,000 | $540,000
-- @steel Expected total cost | 800,000 | 900,000
-- @p Progress | 30% | 60%
-- (total) @r Revenue so far | $300,000 | $600,000
-- @l Recorded in earlier years | 0 | (300,000)
-- (double) @y Revenue for the year | $300,000 | $300,000
+# In Year 2, __@ti1* start again from the beginning__
+stack max=900 Year 1's estimate: $800,000
+- @old gray 240 $240,000 ;; Costs so far
+- @old (hatch) 560 $560,000 ;; Still to come
+stack @t max=900 Year 2's estimate: __@tb $900,000__
+- @c green 540 __@cb $540,000__ ;; Costs so far
+- @d (hatch) 360 __@db $360,000__ ;; __@d2=yellow Still to come__
+text @ex The exam often gives you __@ex2 the cost still to come__, not the total
+--- @p
+# So what does __@ti5 Year 2__ get?
+table Year 2 |
+- @p Progress, $540,000 ÷ $900,000 | ((@pb 60%))
+- @r Revenue so far, 60% of $1,000,000 | ((@rb $600,000))
+- @l Recorded in earlier years | ((@lb=black (300,000)))
+- @y (double) Revenue for the year | ((@yb $300,000))
+--- @two
+# Twice as much clinic, and __@ti2=yellow no new profit__
+svg h=610
+<clipPath id="cl1"><path d="M4 78L287.5 10L571 78V361H4Z" /></clipPath><building x="4" y="10" width="567" height="351" /><g data-at="two"><rect clip-path="url(#cl1)" x="4" y="256" width="567" height="105" style="fill:var(--tint)" /></g><path d="M287.5 80V132M261.5 106H313.5" fill="none" style="stroke:#ffffff;stroke-width:11;stroke-linecap:round" />
+<clipPath id="cl2"><path d="M990 78L1273.5 10L1557 78V361H990Z" /></clipPath><building x="990" y="10" width="567" height="351" /><g data-at="two+0.6"><rect clip-path="url(#cl2)" x="990" y="150" width="567" height="211" style="fill:var(--tint)" /></g><path d="M1273.5 80V132M1247.5 106H1299.5" fill="none" style="stroke:#ffffff;stroke-width:11;stroke-linecap:round" />
+<g data-at="two"><text x="4" y="430" font-weight="500">Year 1: 30% built</text><text x="4" y="504">Revenue</text><text x="571" y="504" text-anchor="end">$300,000</text><text x="4" y="572">Gross profit</text><text x="571" y="572" text-anchor="end">$60,000</text></g>
+<g data-at="two+0.6"><text x="990" y="430" font-weight="500">Year 2: 60% built</text><text x="990" y="504">Revenue</text><text x="1557" y="504" text-anchor="end">$300,000</text></g>
+<g data-at="zero"><text x="990" y="572">Gross profit</text><text x="1557" y="572" text-anchor="end" hl="zero2=yellow">$0</text></g>
 --- @why
-# Kodiak already recorded its share of the profit
+# Kodiak Partners __@ti3 already has its share__
 stack @v1 max=200 Year 1: the job should make $200,000
-- @v1a gray 60 $60,000 ;; 30% earned
-- @v1a (hatch) 140
+- @v1a gray 60 __@v1b $60,000__ ;; 30% earned
+- @v1 (hatch) 140
 stack @v2 max=200 Year 2: the job should make only $100,000
-- @v2a green 60 $60,000 ;; 60% earned
-- @v2a (hatch) 40
-note @est A change in estimate ;; The whole effect lands in the current year. Year 1 stays as it was.
+- @v2a green 60 __@v2b $60,000__ ;; 60% earned
+- @v2 (hatch) 40
+note @est A change in estimate ;; The whole effect lands __@e3* in the current year__. Year 1 __@e4 stays as it was__.
+--- @wrn
+# Two ways to get Year 2 __@ti4=yellow wrong__
+table The mistake | It gives | Year 2's revenue
+- @m1 Measure __@m1b=yellow Year 2 alone__ | $300,000 ÷ $900,000 | $333,333
+- @m2 Divide by __@m2b=yellow the old estimate__ | $540,000 ÷ $800,000 | $375,000
 ```
 
-In Year 2, Kodiak spends another $300,000. But the price of steel went up, [steel] so now it expects the whole job to cost $900,000. You don't go back and fix Year 1. You also don't measure Year 2 on its own. You start from the beginning, with what you know today. [c] Costs so far are $540,000. Out of $900,000, [p] that's 60%. [r] So revenue so far should be $600,000. [l] $300,000 of that was recorded in Year 1, [y] and the other $300,000 belongs to Year 2. It cost $300,000 to earn it, so the profit is zero. [why] Here's where it went. [v1] In Year 1, Kodiak expected to make $200,000 on the job. [v1a] It was 30% done, so it recorded $60,000. [v2] In Year 2, it expects to make only $100,000. [v2a] It's 60% done, and 60% of $100,000 is $60,000 again. Kodiak already has that. There's nothing left for Year 2. [est] This is a change in estimate, so the whole effect lands in the current year.
+In Year 2, Kodiak spends another $300,000. But steel costs more now, so the rest of the job will, too. [ti1] Start again from the beginning, with what you know today. A year ago, [old] Kodiak had spent $240,000, and it expected $560,000 more. [t] Now, [c] costs so far are [cb] $540,000. [d] Then there's [d2] the cost still to come, [db] $360,000. [ex] The exam often gives you [ex2] that number, and not the total. Add the two, and the whole job will cost [tb] $900,000. [p] So the clinic is [pb] 60% done, [r] and revenue so far should be [rb] $600,000. [l] Year 1 already recorded [lb] $300,000 of it, [y] so [ti5] Year 2 gets [yb] the other $300,000. [two] Kodiak built just as much as it did in Year 1. But it cost $300,000 to earn that $300,000, [zero] so Year 2 has [zero2] [ti2] no profit at all. [why] Where did it go? [v1] In Year 1, the whole job was going to make $200,000. [v1a] Kodiak was 30% done, so it recorded [v1b] $60,000. [v2] Now the job will make only $100,000. [v2a] It's 60% done, and that's [v2b] $60,000 again, which it [ti3] already has. [est] This is a change in estimate, so the whole effect lands [e3] in the current year, and Year 1 [e4] isn't restated. [wrn] Two [ti4] mistakes to watch for. [m1] One is to measure [m1b] Year 2 on its own. [m2] The other is to divide by [m2b] the old $800,000.
 
 ## What goes on the balance sheet (balance)
 
 ```screen
-# The bills follow their own schedule
-chart h=470 x=0..3 y=0..1000000:500000 $ xt="0 Start, 1 Year 1, 2 Year 2, 3 Year 3" right=40
+# The bills follow __@ti1 a schedule of their own__
+chart h=540 x=0..3 y=0..1000000:500000 $ xt="0 Start, 1 Year 1, 2 Year 2, 3 Year 3" right=40
 - @gapa area gray 0,0 1,300000 1.5,450000 1,200000
 - @gapl area gray 1.5,450000 2,700000 3,1000000 2,600000
 - @rev line green 0,0 1,300000 2,600000 3,1000000 at=0.12,330000 ;; Revenue so far
 - @bill line dark 0,0 1,200000 2,700000 3,1000000 at=1.42,800000 ;; Billed so far
-- @ca vline dark 1 at=1.3,235000 ;; Contract asset // $100,000
-- @cl vline dark 2 at=2.2,300000 ;; Contract liability // $100,000
-buckets
-- @rec Billed, but not collected ;; A receivable
-- @net Two contracts ;; Never net one against the other
+- @ca (hl@gapa+0.8) vline dark 1 at=1.3,235000 ;; Contract asset // $100,000
+- @cl (hl@gapl+0.8) vline dark 2 at=2.2,300000 ;; Contract liability // $100,000
+--- @rc
+# Two gaps, and __@ti2 two different assets__
+table December 31, Year 1 | |
+- @r1 Revenue so far, less billed | $300,000 - $200,000 |
+- @r1b (total) __@r1c* Contract asset__ | | ((@r1d $100,000))
+- @r2 Billed, less collected | $200,000 - $150,000 |
+- @r2b (total) __@r2c* Receivable__ | | ((@r2d $50,000))
+--- @fx
+# FedEx has __@ti3 contract assets__, too
+logo fedex
+[left 38]
+image packages 1:1 w=460
+[right]
+big @f1 __@f1b $760 million__, on May 31, 2026
+list plain
+- @f2 For packages __@f2b still on the road__
+- @f3 It has earned __@f3b part of the trip__
+- @f4 But it __@f4b=yellow cannot bill__ for part of a trip
+small From the notes in FedEx's Form 10-K for fiscal 2026
+--- @net
+# Two contracts: __@ti4=yellow* never net them__
+table December 31, Year 1 | Clinic | School | It reports
+- @n1 Revenue so far | $300,000 | $210,000 |
+- @n1 Billed so far | 200,000 | 250,000 |
+- @n2 (total) Contract asset | $100,000 | | ((@n2b $100,000))
+- @n3 (total) Contract liability | | $40,000 | ((@n3b $40,000))
 ```
 
-The hospital doesn't pay by the percentage. It pays on a schedule in the contract. [rev] Here's Kodiak's revenue, [bill] and here's what it has billed. [ca] At the end of Year 1, Kodiak has earned $300,000, but it has only billed $200,000. [gapa] The other $100,000 is work that it can't bill for yet, so it's a contract asset. [cl] A year later, it has billed $700,000, and earned $600,000. [gapl] Now the bills are ahead of the work, and that's a contract liability. By the end, both lines reach $1 million, and there's nothing left over. Two warnings. [rec] If a bill is sent but not collected, that's an ordinary receivable. [net] And if you have two contracts, don't net the asset on one against the liability on the other.
+The hospital doesn't pay by the percentage. It pays on [ti1] a schedule in the contract. [rev] So here's what Kodiak has earned, [bill] and here's what it has billed. [ca] At the end of Year 1, it has earned $300,000 and billed only $200,000. [gapa] The $100,000 between them is a contract asset, work that it can't bill for yet. [cl] A year later, it has billed $700,000 and earned $600,000. [gapl] Now the bills are ahead of the work, and that's a contract liability. [rc] And what about the cash? Look at Year 1 again. There are [ti2] two gaps here. [r1] The first one, between revenue and bills, [r1b] is [r1c] the contract asset, [r1d] $100,000. [r2] But the hospital has paid only $150,000 of the bills. [r2b] That gap is [r2c] a receivable, [r2d] $50,000, because the hospital owes it now. [fx] FedEx has [ti3] contract assets, too, [f1] about [f1b] $760 million of them in May 2026. [f2] They're for packages [f2b] still on the road. [f3] FedEx has earned [f3b] part of each trip, [f4] but it [f4b] can't bill for part of a trip. [net] One more trap. [n1] Kodiak is building a school, too, and there, the bills are $40,000 ahead. [ti4] Don't net the two. [n2] Report [n2b] $100,000 as an asset, [n3] and [n3b] $40,000 as a liability.
 
 ## When the job will lose money (loss)
 
 ```screen
-# A loss does not wait
-note @job The whole job: $1,000,000 - $1,100,000 = a $100,000 loss ;; @now Record all of it, as soon as you expect it.
-bridge h=370 $
+# __@ti1 The whole job__ will lose $100,000
+[left 38]
+image worried 1:1 w=460
+[right]
+table Year 2's new estimate |
+- @job The price | $1,000,000
+- @job1 Total expected cost | ((@job2=black (1,100,000)))
+- @ls (double) Expected loss | ((@ls2 ($100,000)))
+--- @all
+# __@ti2 A loss__ does not wait
+buckets h=180
+- @pf ![coins] A profit ;; __@pf2 A piece at a time__, as you earn it
+- @lo ![coins-down] An expected loss ;; __@lo2* All of it, now__
+text @con For __@con2 construction and production__ contracts, even one // that records its revenue at a point in time
+--- @br
+# Year 2 reports __@ti3 a $160,000 loss__
+bridge h=410 $
 - @l1 (start) Year 1 profit | 60,000
-- @l2 Take it back | -60,000
-- @l3 The whole loss | -100,000
-- @l4 (total) Both years | -100,000
-eq @y2 Year 2 reports a **$160,000 loss**
---- @cannot
-# No reliable estimate? Then no profit yet
-table A new kind of clinic | Year 1
-- @n1 Costs, which Kodiak expects to recover | $240,000
-- @n2 Revenue | $240,000
-- (total) @n3 Profit | $0
-note @n4 When it can finally make a good estimate ;; It measures progress as usual, and the profit catches up.
+- @l2 Take it back | ((@l2b -60,000))
+- @l3 The whole loss | ((@l3b -100,000))
+- @l4 (total) Both years | ((@l4b=black -100,000))
+note @mis The common mistake ;; To __@mis2=yellow stop at $100,000__, and leave Year 1's profit in the total.
 ```
 
-Now change one number. Say that by the end of Year 2, Kodiak expects the job to cost $1.1 million. [job] The price is only $1 million, so the whole job will lose $100,000. You record profit a piece at a time, as you earn it. A loss on a construction contract is different. [now] The moment you expect it, you record all of it. So after two years, the total has to be a $100,000 loss. [l1] But Year 1 already recorded a $60,000 profit. [l2] So first, Year 2 has to take that back. [l3] Then it records the whole loss. [l4] That gets the total to where it should be, [y2] and Year 2 reports a loss of $160,000. A common mistake is to stop at $100,000. [cannot] There's one more case. Nobody has ever built a clinic like this one, and Kodiak can't make a good estimate of the total cost. It can't say how far along it is, so it can't say how much profit it has earned. [n1] But if it expects to recover its costs, [n2] it records revenue equal to those costs, [n3] and no profit. [n4] Once it can make a good estimate, the profit catches up.
+Now change one number. At the end of Year 2, [job] the price is still $1 million, [job1] but Kodiak expects the job to cost [job2] $1.1 million, and not $900,000. [ls] So [ti1] the whole job will lose [ls2] $100,000. [all] [pf] You record a profit [pf2] a piece at a time, as you earn it. [lo] [ti2] A loss is different. As soon as you expect it, you record [lo2] all of it. [con] That's the rule for [con2] construction and production contracts, whichever way their revenue is recorded. [br] So after two years, the total has to be a $100,000 loss. [l1] But Year 1 already recorded a $60,000 profit. [l2] First, Year 2 [l2b] takes that back. [l3] Then it records [l3b] the whole loss. [l4] Now the total is [l4b] right, and Year 2 reports [ti3] a loss of $160,000. [mis] The common mistake is to [mis2] stop at $100,000.
+
+## When you can't measure progress (cannot)
+
+```screen
+# A clinic that __@ti1 nobody has built before__
+[left 38]
+image vague 1:1 w=460
+[right]
+big @g0 No good estimate of the total cost
+list plain
+- @g1 A full profit would be __@g1b=yellow a guess__
+- @g2 Recording nothing would // __@g2b=yellow hide a year of work__
+- @g3 In between: __@g3b* revenue equal to the costs__, // if it expects to recover them
+--- @n1
+# Year 1 shows the work, but __@ti3 no profit yet__
+statement Kodiak Partners ;; Income Statement | Year 1
+- @n2 Revenue | ((@n2b $240,000))
+- @n1 Construction expense | ((@n1b=black (240,000)))
+- @n3 (total) Gross profit | ((@n3b $0))
+--- @m0
+# In Year 2, the profit __@ti2 catches up__
+table Year 2 |
+- @m0 Progress, $540,000 ÷ $900,000 | ((@m0b 60%))
+- @m1 Revenue so far | ((@m1b $600,000))
+- @m2 Recorded in Year 1 | ((@m2b=black (240,000)))
+- @m3 (total) Revenue for the year | ((@m3b $360,000))
+- @m4 Costs for the year | (300,000)
+- @m5 (double) Gross profit | ((@m5b $60,000))
+```
+
+What if Kodiak can't measure its progress at all? Say that [ti1] nobody has ever built a clinic like this one, [g0] so in Year 1, there's no good estimate of the total cost. [g1] A full profit would be [g1b] a guess. [g2] But recording nothing would [g2b] hide a year of work. [g3] So the rule is in between. If Kodiak expects to recover its costs, it records [g3b] revenue equal to those costs. [n1] In Year 1, it spent [n1b] $240,000, [n2] so it records [n2b] $240,000 of revenue, [n3] and [n3b] [ti3] no profit. [m0] In Year 2, it can finally estimate the total cost, $900,000, so now it's [m0b] 60% done. [m1] Revenue so far is [m1b] $600,000. [m2] Take away [m2b] Year 1's $240,000, [m3] and Year 2 gets [m3b] $360,000. [m4] That cost $300,000, [m5] so the profit is [m5b] $60,000. The profit on both years of work [ti2] catches up in the first year that Kodiak can measure it.
 
 ## All on one day (point)
 
 ```screen
-# At a point in time, look for the handover
-list tight
-- (v@s1) @s1 You have a right to be paid
-- (v@s2) @s2 The customer has legal title
-- (v@s3) @s3 The customer has the goods
-- (v@s4) @s4 The customer has the risks and rewards
-- (v@s5) @s5 The customer has accepted them
---- @three
-# Three deliveries, and nobody has signed yet
-table What is the customer accepting? | When it is revenue
-- @a1 A size that you measured before shipping | @a1r **Delivery** ;; Signing is a formality
-- @a2 How it works in the customer's own plant | @a2r **When they accept it**
-- @a3 A free 45-day trial | @a3r **When they accept it, or the trial ends**
+# Look for the signs that __@ti1 control has passed__
+cards h=165
+- @s1 ![invoice] __@s1b A right // to be paid__
+- @s2 ![deed] __@s2b Legal title__
+- @s3 ![driver] __@s3b Possession__
+- @s4 ![shield] __@s4b Risks and // rewards__
+- @s5 ![stamp] __@s5b Acceptance__
+--- @boq
+# Boeing waits for __@ti2 the last sign__
+logo boeing
+[left 38]
+image plane-keys 1:1 w=500
+[right]
+text @bq Its commercial revenue comes // "at the point in time when the aircraft is // completed and accepted __@bql=line by the customer."__
+small Boeing's Form 10-K for 2025
 ```
 
-What if a promise fails all three tests? Then all of the revenue comes on the day that control moves. These are the signs. [s1] You have a right to be paid. [s2] The customer has legal title, [s3] has the goods, [s4] has the risks and rewards of owning them, [s5] and has accepted them. That last one can be tricky. [three] Say that you deliver three machines in December, and by the end of the year, nobody has signed for any of them. [a1] The first had to be a certain size, and you measured it before it left. [a1r] The signature is a formality, so it's revenue on delivery. [a2] The second has to work in the customer's own plant. You can't know that in advance, [a2r] so wait until the customer accepts it. [a3] The third is on a free trial. [a3r] There's no sale until the customer accepts it, or the trial runs out.
+What if a promise fails all three tests? Then all the revenue comes on the day that [ti1] control passes, and these are the signs of it. [s1] The seller has [s1b] a right to be paid. [s2] The customer has [s2b] legal title. [s3] The customer has [s3b] possession of the goods, [s4] and [s4b] the risks and rewards of owning them. [s5] And the customer has [s5b] accepted them. [boq] [ti2] That last one matters to Boeing. [bq] Its commercial revenue comes when the plane is finished, and [bql] accepted by the customer.
+
+## When nobody has signed yet (accept)
+
+```screen
+# Does a sale __@ti2 wait for a signature__?
+[left 38]
+image signing 1:1 w=460
+[right]
+big @dep It depends on __@dep2* what they are accepting__
+list plain
+- @b1 Bear Co. sells __@b1b equipment for warehouses__
+- @b2 Three deliveries __@b2b in December__
+- @b3 At year-end, __@b3b=yellow nobody has signed__
+--- @a1
+# What is the customer __@ti1 accepting__?
+buckets h=190
+- @a1 ![measure-shelf] Shelves of a certain size
+  - @a1b Bear Co. __@a1c measured them__ // before they shipped
+  - @a1r __@a1s* Revenue on delivery__
+- @a2 ![factory-machine] A machine for their plant
+  - @a2b It has to work __@a2c in that plant__
+  - @a2r __@a2s* When they accept it__
+- @a3 ![robot-picker] A robot on a free trial
+  - @a3b For __@a3c 45 days__
+  - @a3r __@a3s* When they accept it__, // or the trial ends
+```
+
+So do you always have to [ti2] wait for a signature? No. [dep] It depends on [dep2] what the customer is accepting. [b1] Bear Company sells [b1b] equipment for warehouses. [b2] It makes three deliveries [b2b] in December, [b3] and at year-end, [b3b] nobody has signed for any of them. [a1] The first customer [ti1] ordered shelves. They had to be a certain size, [a1b] and Bear [a1c] measured every one before they shipped. [a1r] So the signature is a formality, and that's [a1s] revenue on delivery. [a2] The machine [a2b] has to work [a2c] in the customer's own plant. Bear can't know that in advance, [a2r] so it waits until they [a2s] accept it. [a3] And the robot is [a3b] on [a3c] a 45-day free trial. [a3r] There's no sale until they [a3s] accept it, or the trial runs out.
 
 ## The whole thing on one screen (recap)
 
 ```screen
 # Over time or one day, and how much
 recap
-- @r1 Any one of the three tests | @r1b Over time
-- @r2 Progress | @r2b Costs so far, over the latest total
-- @r3 Revenue this year | @r3b Total so far, less earlier years
-- @r4 A loss is coming | @r4b All of it, now
-- @r5 None of the three tests | @r5b The day control moves
+- @r1 :list-checks: One of the three tests | @r1b __@z1* Over time__
+- @r2 :gauge: Progress | @r2b Costs so far, over __@z2* the latest total__
+- @r3 :calendar-days: Revenue for the year | @r3b The total so far, __@z3* less earlier years__
+- @r4 :receipt: Revenue ahead of the bills | @r4b __@z4* A contract asset__
+- @r5 :trending-down: A loss is coming | @r5b __@z5* All of it, now__
+- @r6 :key-round: None of the three tests | @r6b __@z6* The day control passes__
 ```
 
-Here it is on one screen. [r1] If you pass any one of the three tests, [r1b] revenue is over time. [r2] Your progress [r2b] is costs so far, divided by your latest estimate of the total. [r3] Revenue for the year [r3b] is the total so far, minus what you recorded in earlier years. [r4] If you expect a loss, [r4b] record all of it now. [r5] And if none of the tests fits, [r5b] record it all on the day control moves.
-
-## Your turn (question)
-
-Now you try one from the book. Polar Co. is building a warehouse. Be careful with the second line of the table. It gives you the cost to complete, not the total cost. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Polar: $750,000 for Year 2
-[left 58]
-table tight | Year 1 | Year 2
-- @a1 Costs so far | $800,000 | @b1 $1,560,000
-- @a2 Cost to complete | 1,200,000 | @b2 840,000
-- (total) @a3 Total cost | $2,000,000 | @b3 $2,400,000
-- @a4 Progress | 40% | @b4 65%
-- @a5 Revenue so far | $1,200,000 | @b5 $1,950,000
-eq @ok $1,950,000 - $1,200,000 | **= $750,000**
-[right]
-answers
-- @ok $750,000
-- @w1 $950,000 ;; Year 2's costs on their own
-- @w2 $1,140,000 ;; The old estimate
-- @w3 $1,950,000 ;; Both years together
-```
-
-Start with Year 1. [a1] Polar has spent $800,000, [a2] and it has $1,200,000 to go. [a3] That's $2 million in total, [a4] so it's 40% done, [a5] and revenue is $1,200,000. In Year 2, [b1] costs so far are $1,560,000. [b2] There's $840,000 to go, [b3] so the new total is $2,400,000. [b4] That's 65%, [b5] and 65% of $3 million is $1,950,000. [ok] Take away Year 1's $1,200,000, and Year 2 is $750,000. Now the wrong answers. [w1] $950,000 measures Year 2's costs on their own, and it leaves Year 1 at the old estimate. [w2] $1,140,000 uses the old estimate for both years. [w3] And $1,950,000 is the total so far, so it counts Year 1 twice. The billings weren't needed. They only decide between a contract asset and a contract liability.
+Here's the whole thing. [r1] Pass any one of the three tests, [r1b] and revenue is [z1] over time. [r2] Progress is [r2b] costs so far, divided by [z2] the latest total. [r3] Revenue for the year [r3b] is the total so far, [z3] less what you recorded in earlier years. [r4] If revenue is ahead of the bills, [r4b] you have [z4] a contract asset. [r5] If a loss is coming, [r5b] record [z5] all of it now. [r6] And if none of the tests fits, [r6b] wait for [z6] the day that control passes.
 
 ## Where to go next (outro)
 
-That's step five, and the last of the five steps. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll look at the costs of winning a contract, and which ones you can put on the balance sheet. [date] See you there.
+So the next time you watch a building go up, remember that somebody's revenue may be going up with it, one wall at a time. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll look at what it costs to win a contract, and which of those costs a company can put on its balance sheet. [date] See you there.
