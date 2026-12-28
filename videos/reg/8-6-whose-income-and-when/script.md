@@ -11,7 +11,7 @@ links: Gross Income: the chapter, practice questions, and a simulation
 ## Two questions about any income (hook)
 
 ```screen
-# Income has to go on __@ti1 somebody's return__
+# Income goes on __@ti1 somebody's return__
 buckets h=230
 - @a ![tree] Whose is it?
   - @a2 The person who __@a3* earns it__, or // owns what it comes from
@@ -25,7 +25,7 @@ image old-contract 1:1 w=480
 big @e1 Signed in 1901
 list plain
 - @e2 Whatever either of them earns // __@e2b belongs to both__
-- @e3 For 1920 and 1921, he reported // __@e3b only half__ of what he earned
+- @e3 For 1920 and 1921, he said that // __@e3b only half__ of his pay was his
 small Lucas v. Earl, U.S. Supreme Court, 1930
 --- @ct
 # The Supreme Court __@ti3 taxed him on all of it__
@@ -37,7 +37,7 @@ text @c2 The law will not let fruit be // "attributed to __@c2b=line a different
 text @c3 A contract __@c3b=yellow* cannot change that__
 ```
 
-Income always goes on [ti1] somebody's return, for some year. So there are two questions. [a] The first is, whose is it? [a2] It belongs to the person who [a3] earns it, or who owns what it comes from. [b] The second is, which year? [b2] That's the year when they [b3] could have it. [er] The first one went all the way to the Supreme Court. [e1] In 1901, a lawyer and [ti2] his wife signed a contract. [e2] Whatever either of them earned [e2b] would belong to both. [e3] So for 1920 and 1921, he reported [e3b] only half of what he'd earned. [ct] The Court [ti3] taxed him on all of it. [c1] It said that income is like fruit. [c2] You can't act as if it grew on [c2b] a different tree. [c3] He did the work, and a contract [c3b] couldn't change that. [title] In this video, we'll start with whose. We'll look at [earn] pay, then at [fruit] property, and then at [half] couples in nine states. After that, it's when. We'll start with [car] a car on New Year's Eve, [ready] find the test, and [eve] try it on a few checks. Then we'll see [back] when a refund is income, and add up [year] a whole year.
+Income goes on [ti1] somebody's return, for some year. So there are two questions. [a] The first is, whose is it? [a2] It belongs to the person who [a3] earns it, or who owns what it comes from. [b] The second is, which year? [b2] That's the year when they [b3] could have it. [er] The first one went all the way to the Supreme Court. [e1] In 1901, a lawyer and [ti2] his wife signed a contract. [e2] Whatever either of them earned [e2b] would belong to both. [e3] So for 1920 and 1921, he said that [e3b] only half of his pay was his. [ct] The Court [ti3] taxed him on all of it. [c1] It said that income is like fruit. [c2] You can't act as if it grew on [c2b] a different tree. [c3] He did the work, and a contract [c3b] couldn't change that. [title] In this video, we'll start with whose. We'll look at [earn] pay, then at [fruit] property, and then at [half] couples in nine states. After that, it's when. We'll start with [car] a car on New Year's Eve, [ready] find the test, and [eve] try it on a few checks. Then we'll see [back] when a refund is income, and add up [year] a whole year.
 
 ## Whose? The one who earns it (earn)
 
@@ -137,7 +137,7 @@ buckets h=200
   - @g4 Gives each of them __@g4b* half__, // from the start
 ```
 
-There's one place where a couple's pay really is split. [s1] In [ti1] nine states, it belongs to both of them. They're called community property states. [s2] Three are Arizona, California, and Idaho. [s3] Then there's Louisiana, Nevada, and New Mexico, [s4] and Texas, Washington, and Wisconsin. [s5] It covers [s5b] what the two of them earn while they're married. [am] [amy] Amy's a vet, and she lives in [ti2] Texas. [m1] She earns $90,000, [m2] and her husband earns $50,000. This year, they file two returns. [m3] Together, that's $140,000, [m4] so each of them reports half, [m4b] $70,000. [cm] What if they [ti3] lived somewhere else? [k1] In Texas, Amy reports [k1b] $70,000. [k2] In most states, she'd report [k2b] her own $90,000. [k3] And on a joint return, it's [k3b] $140,000 wherever they live. [wy] So why did that [ti4] contract from 1901 fail? [g3] A contract is only between two people, and it [g3b] doesn't change who earned the pay. [g4] Here, it's the state's own law that gives each of them [g4b] half, from the start.
+There's one place where a couple's pay really is split. [s1] In [ti1] nine states, it usually belongs to both of them. They're called community property states. [s2] Three are Arizona, California, and Idaho. [s3] Then there's Louisiana, Nevada, and New Mexico, [s4] and Texas, Washington, and Wisconsin. [s5] It covers [s5b] what the two of them earn while they're married. [am] [amy] Amy's a vet, and she lives in [ti2] Texas. [m1] She earns $90,000, [m2] and her husband earns $50,000. This year, they file two returns. [m3] Together, that's $140,000, [m4] so each of them reports half, [m4b] $70,000. [cm] What if they lived somewhere else? [k1] In Texas, Amy reports [k1b] $70,000. [k2] In most states, [ti3] it isn't split, so she'd report [k2b] her own $90,000. [k3] And on a joint return, it's [k3b] $140,000 wherever they live. [wy] So why did that [ti4] contract from 1901 fail? [g3] A contract is only between two people, and it [g3b] doesn't change who earned the pay. [g4] Here, it's the state's own law that gives each of them [g4b] half, from the start.
 
 ## When? A car on New Year's Eve (car)
 
@@ -172,7 +172,7 @@ list plain
 small Hornung v. Commissioner, U.S. Tax Court, 1967
 ```
 
-So far, the question was whose. Now ask [ti1] when. [h1] Paul Hornung was a football star. [h2] On [h2b] December 31, 1961, he scored 19 points in a championship game. [h4] That afternoon, a magazine told him that he'd also [h4b] won a car. [h3] But he was in Wisconsin. The car was at a dealership in New York, and it was [h3b] closed. [yr] So was it income [ti2] for 1961? [y1] He won it in December, [y2] and he got it in January. [y5] He argued for [y5b] 1961. [tc] The Tax Court said [y3b] 1962. [y4] What counts, it said, is whether he had [y4b] control over when to take it. [y6] On New Year's Eve, [y6b] he didn't, no matter how much he wanted that car. [y7] So the car's value, [y7b] $3,331.04, was income for 1962.
+So far, the question was whose. Now ask [ti1] when. [h1] Paul Hornung was a football star. [h2] On [h2b] December 31, 1961, he scored 19 points in a championship game. [h4] That afternoon, a magazine told him that he'd also [h4b] won a car. [h3] But he was in Wisconsin. The car was at a dealership in New York, and it was [h3b] closed. [yr] So was it income [ti2] for 1961? [y1] He won it in December, [y2] and he got it in January. [y5] He argued for [y5b] 1961. [tc] The Tax Court said [y3b] 1962. [y4] What counts, it said, is whether he had [y4b] control over when to take it. [y6] On New Year's Eve, [y6b] he didn't have any. [y7] So the car's value, [y7b] $3,331.04, was income for 1962.
 
 ## When? Once she could have it (ready)
 
@@ -240,7 +240,7 @@ buckets h=200
   - @g2 It is __@g2b* next year's__
 ```
 
-Now try that test [ti1] on a few more. [v0] It's December 31, and a check comes in the mail, but her bank has closed. [v1] She can't deposit it [v1b] until January. [v2] But she [v2b] has it, [v3] so it's income [v3b] for 2026. [two] The next two are [ti2] for 2026 as well. [v4] That same day, the bank adds $2,000 of interest to her savings, and [v4b] she leaves it there. It's in her account, so it counts. [v5] And what if a client has her check ready, and [v5b] she asks them to hold it until January? That counts, too, because she could've had it. [bo] But here's one that [ti3] doesn't. [v6] In December, a client agrees to pay her a $5,000 bonus, [v7] and it'll be paid in March. [v8] She can't get it any sooner, so it's [v8b] income for 2027. [df] When you're not sure, ask who made her [ti4] wait. [g1] If she chose to, it's [g1b] still this year's income. [g2] If she had no choice, like that football player, it's [g2b] next year's.
+Now try that test on a few more. [v0] It's December 31, and a check comes in the mail, but [ti1] her bank has closed. [v1] She can't deposit it [v1b] until January. [v2] But she [v2b] has it, [v3] so it's income [v3b] for 2026. [two] The next two are [ti2] for 2026 as well. [v4] That same day, the bank adds $2,000 of interest to her savings, and [v4b] she leaves it there. It's in her account, so it counts. [v5] And what if a client has her check ready, and [v5b] she asks them to hold it until January? That counts, too, because she could've had it. [bo] But here's one that [ti3] doesn't. [v6] In December, a client agrees to pay her a $5,000 bonus, [v7] and it'll be paid in March. [v8] She can't get it any sooner, so it's [v8b] income for 2027. [df] So when she doesn't have the money yet, ask who made her [ti4] wait. [g1] If she chose to, it's [g1b] still this year's income. [g2] If she had no choice, like that football player, it's [g2b] next year's.
 
 ## When a refund is income (back)
 
@@ -265,14 +265,14 @@ columns h=330 $ bare lines=2
 - @u2 green What itemizing added // __@u2b $900__ | 900
 text @u4 Use __@u4b* the smaller one__
 --- @sl
-# Tax over the cap __@ti3=yellow never helped__
+# Tax __@ti3=yellow over the cap__ never helped
 eq @z1 $44,000 paid - $40,400 deducted | @z2 = ((@z2b=black $3,600))
 stack @z3 max=5000 Then a $5,000 refund comes
 - @z4 gray 3600 __@z4b=black $3,600__ ;; Never deducted: not income
 - @z5 green 1400 __@z5b* $1,400__ ;; Income, at most
 ```
 
-Sometimes, money comes back a year later. [ti1] In 2027, Ella gets $1,500 from her state. [x0] It's a refund of tax that she paid for 2026. [x9] So is it income? Ask whether deducting it [x9b] helped her last year. [xs] Look at [ti4] her 2026 return. [x1] If she took the standard deduction, she never deducted the state tax, so [x1b] none of it's income. [x2] If she itemized, and that was $900 better than the standard deduction, [x2b] $900 is income. [x3] And if it was $4,000 better, [x3b] all $1,500 is. [u3] That's called [u3b] the tax benefit rule. [tb] It's income [ti2] only as far as it helped. [u1] So compare the refund, [u1b] $1,500, [u2] with what itemizing added, [u2b] $900, [u4] and use [u4b] the smaller one. [sl] There's one more step if somebody was over [ti3] the cap on state and local taxes. [z1] Say that a couple paid $44,000, but the cap let them deduct only $40,400. [z2] So [z2b] $3,600 never helped. [z3] Then they get $5,000 back. [z4] The first [z4b] $3,600 isn't income, [z5] and at most, [z5b] $1,400 is.
+Sometimes, money comes back a year later. [ti1] In 2027, Ella gets $1,500 from her state. [x0] It's a refund of tax that she paid for 2026. [x9] So is it income? Ask whether deducting it [x9b] helped her last year. [xs] Look at [ti4] her 2026 return. [x1] If she took the standard deduction, she never deducted the state tax, so [x1b] none of it's income. [x2] If she itemized, and that was $900 better than the standard deduction, [x2b] $900 is income. [x3] And if it was $4,000 better, [x3b] all $1,500 is. [u3] That's called [u3b] the tax benefit rule. [tb] It's income [ti2] only as far as it helped. [u1] So compare the refund, [u1b] $1,500, [u2] with what itemizing added, [u2b] $900, [u4] and use [u4b] the smaller one. [sl] There's one more step if somebody was [ti3] over the cap on state and local taxes. [z1] Say that a couple paid $44,000, but the cap let them deduct only $40,400. [z2] So [z2b] $3,600 never helped. [z3] Then they get $5,000 back. [z4] The first [z4b] $3,600 isn't income, [z5] and at most, [z5b] $1,400 is.
 
 ## Ella's whole year (year)
 
@@ -290,18 +290,18 @@ table | Which year? | For 2026
 - @a3 The check that waited | __@a3b 2026__ | 3,000
 - @a4 Interest on December 31 | __@a4b 2026__ | 2,000
 - @a5 The bonus due in March | __@a5b=yellow 2027__ | 0
-- (total) @a9 Her income | | ((@a9b $90,000))
+- (total) @a9 Her gross income | | ((@a9b $90,000))
 --- @ms
 # What if she had __@ti2 gone by the money__?
 bridge h=430 $
 - @j1 (start) What clients // paid her | 77000
 - @j2 Paid to // her brother | +8000
 - @j3 The check, and // the interest | +5000
-- @j4 (total) Her income // for 2026 | ((@j4b 90000))
+- @j4 (total) Gross income // for 2026 | ((@j4b 90000))
 text @j5 Ask __@j2b* whose__, and you find $8,000. Ask __@j3b* when__, and you find $5,000
 ```
 
-Let's put Ella's year together, one question at a time. First, [ti1] whose is it? [a1] Her fees, the check, the interest, and the bonus are all [a1b] hers. [a2] So is the $8,000 that went to her brother, [a2b] because she earned it. [a6] But the dividend is [a6b] her brother's, because he owns the shares. Take that one off her list. [thn] Then, for what's left, [ti3] when is it? [a7] Her clients paid her $77,000, [a8] and they paid her brother $8,000. That's all 2026. [a3] The check that waited is [a3b] 2026, [a4] and so is [a4b] the interest. [a5] But the bonus is [a5b] 2027. [a9] So her income for 2026 is [a9b] $90,000. [ms] What if she'd only [ti2] gone by the money that she'd been handed? [j1] That's $77,000. [j2] She'd miss the $8,000, [j3] and $5,000 more, [j4] and never get to [j4b] $90,000. [j5] The first is a question of [j2b] whose. The second is a question of [j3b] when.
+Let's put Ella's year together, one question at a time. First, [ti1] whose is it? [a1] Her fees, the check, the interest, and the bonus are all [a1b] hers. [a2] So is the $8,000 that went to her brother, [a2b] because she earned it. [a6] But the dividend is [a6b] her brother's, because he owns the shares. Take that one off her list. [thn] Then, for what's left, [ti3] when is it? [a7] Her clients paid her $77,000, [a8] and they paid her brother $8,000. That's all 2026. [a3] The check that waited is [a3b] 2026, [a4] and so is [a4b] the interest. [a5] But the bonus is [a5b] 2027. [a9] So her gross income for 2026 is [a9b] $90,000. [ms] What if she'd only [ti2] gone by the money that she'd been handed? [j1] That's $77,000. [j2] She'd miss the $8,000, [j3] and $5,000 more, [j4] and never get to [j4b] $90,000. [j5] The first is a question of [j2b] whose. The second is a question of [j3b] when.
 
 ## Six things to keep (recap)
 
