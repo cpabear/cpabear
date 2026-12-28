@@ -1,721 +1,721 @@
 1
-00:00:03,000 --> 00:00:07,400
+00:00:05,850 --> 00:00:10,250
 Grizzly Cinemas sold $12
 million of tickets this year.
 
 2
-00:00:07,400 --> 00:00:11,440
+00:00:10,250 --> 00:00:14,290
 It sold $3 million of them
 at its own front door.
 
 3
-00:00:11,440 --> 00:00:15,706
+00:00:14,290 --> 00:00:18,556
 The other $9 million were sold
 online, by another company,
 
 4
-00:00:15,706 --> 00:00:17,120
+00:00:18,556 --> 00:00:19,970
 called Paw Tickets.
 
 5
-00:00:17,120 --> 00:00:19,495
+00:00:19,970 --> 00:00:22,345
 Paw takes the order, takes the money,
 
 6
-00:00:19,495 --> 00:00:22,160
+00:00:22,345 --> 00:00:25,010
 and sends Grizzly a statement every month.
 
 7
-00:00:22,160 --> 00:00:24,013
+00:00:25,010 --> 00:00:26,863
 You're Grizzly's auditor.
 
 8
-00:00:24,013 --> 00:00:26,120
+00:00:26,863 --> 00:00:28,970
 You've never been to Paw's office.
 
 9
-00:00:26,120 --> 00:00:28,707
+00:00:28,970 --> 00:00:31,557
 You can't tell anybody there what to do.
 
 10
-00:00:28,707 --> 00:00:31,760
+00:00:31,557 --> 00:00:34,610
 And it's three quarters
 of the ticket sales.
 
 11
-00:00:31,760 --> 00:00:35,040
+00:00:34,610 --> 00:00:37,890
 So how do you sign your
 name under that number?
 
 12
-00:00:36,590 --> 00:00:40,116
+00:00:39,440 --> 00:00:42,966
 In this video, we'll take the one
 report that makes it possible,
 
 13
-00:00:40,116 --> 00:00:43,066
+00:00:42,966 --> 00:00:45,916
 and the four mistakes
 that people make with it.
 
 14
-00:00:44,616 --> 00:00:47,385
+00:00:47,466 --> 00:00:50,235
 Paw sells tickets for lots of theaters.
 
 15
-00:00:47,385 --> 00:00:50,022
+00:00:50,235 --> 00:00:52,872
 If every one of their auditors showed up,
 
 16
-00:00:50,022 --> 00:00:52,425
+00:00:52,872 --> 00:00:55,275
 nobody there would get any work done.
 
 17
-00:00:52,425 --> 00:00:57,745
+00:00:55,275 --> 00:01:00,595
 So Paw hires its own CPA,
 once, to check its controls.
 
 18
-00:00:57,745 --> 00:00:59,545
+00:01:00,595 --> 00:01:02,395
 That CPA writes a report,
 
 19
-00:00:59,545 --> 00:01:02,905
+00:01:02,395 --> 00:01:05,755
 and Paw gives it to the
 auditors of all its customers.
 
 20
-00:01:02,905 --> 00:01:03,905
+00:01:05,755 --> 00:01:06,755
 That's us.
 
 21
-00:01:03,905 --> 00:01:06,425
+00:01:06,755 --> 00:01:09,275
 And Grizzly is our client.
 
 22
-00:01:06,425 --> 00:01:08,985
+00:01:09,275 --> 00:01:11,835
 The exam has names for everybody.
 
 23
-00:01:08,985 --> 00:01:13,945
+00:01:11,835 --> 00:01:16,795
 Paw is the service organization,
 and its CPA is the service auditor.
 
 24
-00:01:13,945 --> 00:01:18,025
+00:01:16,795 --> 00:01:20,875
 Grizzly is the user entity,
 and we're the user auditor.
 
 25
-00:01:18,025 --> 00:01:23,065
+00:01:20,875 --> 00:01:25,915
 If you mix them up, read it as who
 uses the service, and who gives it.
 
 26
-00:01:23,065 --> 00:01:27,930
+00:01:25,915 --> 00:01:30,780
 Grizzly's a private company,
 so our rules are in AU-C 402.
 
 27
-00:01:29,480 --> 00:01:33,460
+00:01:32,330 --> 00:01:36,310
 We ask Paw for its report,
 and it sends us three.
 
 28
-00:01:33,460 --> 00:01:36,660
+00:01:36,310 --> 00:01:39,510
 SOC 3 is the one that
 it puts on its website.
 
 29
-00:01:36,660 --> 00:01:39,460
+00:01:39,510 --> 00:01:42,310
 It's short, and anybody can read it.
 
 30
-00:01:39,460 --> 00:01:41,620
+00:01:42,310 --> 00:01:44,470
 SOC 2 is long.
 
 31
-00:01:41,620 --> 00:01:44,070
+00:01:44,470 --> 00:01:46,920
 It's about whether the system is secure,
 
 32
-00:01:44,070 --> 00:01:46,660
+00:01:46,920 --> 00:01:49,510
 and it may cover things like privacy, too.
 
 33
-00:01:46,660 --> 00:01:48,020
+00:01:49,510 --> 00:01:50,870
 That's good to know.
 
 34
-00:01:48,020 --> 00:01:51,180
+00:01:50,870 --> 00:01:54,030
 But a system can be
 perfectly safe from hackers,
 
 35
-00:01:51,180 --> 00:01:54,420
+00:01:54,030 --> 00:01:57,270
 and still send Grizzly the
 wrong amount of money.
 
 36
-00:01:54,420 --> 00:01:57,365
+00:01:57,270 --> 00:02:00,215
 SOC 1 is about the
 controls that matter to a
 
 37
-00:01:57,365 --> 00:01:59,540
+00:02:00,215 --> 00:02:02,390
 customer's financial statements.
 
 38
-00:01:59,540 --> 00:02:02,352
+00:02:02,390 --> 00:02:05,202
 Were the right tickets
 sold, at the right price,
 
 39
-00:02:02,352 --> 00:02:04,900
+00:02:05,202 --> 00:02:07,750
 and did the money get
 to the right theater?
 
 40
-00:02:04,900 --> 00:02:06,420
+00:02:07,750 --> 00:02:09,270
 That's our question.
 
 41
-00:02:06,420 --> 00:02:09,518
+00:02:09,270 --> 00:02:12,368
 So for an audit, you want the SOC 1.
 
 42
-00:02:11,068 --> 00:02:14,965
+00:02:13,918 --> 00:02:17,815
 Now look at the front page,
 because it comes in two types.
 
 43
-00:02:14,965 --> 00:02:17,045
+00:02:17,815 --> 00:02:19,895
 A Type 1 is a photo.
 
 44
-00:02:17,045 --> 00:02:18,565
+00:02:19,895 --> 00:02:21,415
 It's about one day.
 
 45
-00:02:18,565 --> 00:02:22,165
+00:02:21,415 --> 00:02:25,015
 It tells you what the controls are,
 and that they're designed well.
 
 46
-00:02:22,165 --> 00:02:24,165
+00:02:25,015 --> 00:02:27,015
 It helps you understand Paw.
 
 47
-00:02:24,325 --> 00:02:29,365
+00:02:27,175 --> 00:02:32,215
 But it doesn't say that any of them
 worked, because nobody tested them.
 
 48
-00:02:29,605 --> 00:02:31,765
+00:02:32,455 --> 00:02:34,615
 A Type 2 is a movie.
 
 49
-00:02:31,765 --> 00:02:34,477
+00:02:34,615 --> 00:02:37,327
 It covers a period, and
 Paw's CPA tested the
 
 50
-00:02:34,477 --> 00:02:36,885
+00:02:37,327 --> 00:02:39,735
 controls all the way through it.
 
 51
-00:02:36,885 --> 00:02:41,205
+00:02:39,735 --> 00:02:44,055
 It says if they really worked,
 and it lists every test.
 
 52
-00:02:41,205 --> 00:02:45,445
+00:02:44,055 --> 00:02:48,295
 If we want to rely on Paw's
 controls, we need the Type 2.
 
 53
-00:02:45,445 --> 00:02:49,605
+00:02:48,295 --> 00:02:52,455
 With a Type 1 alone, we'd have to
 test those controls some other way.
 
 54
-00:02:49,605 --> 00:02:52,834
+00:02:52,455 --> 00:02:55,684
 And Paw's is a Type 2, so that's good.
 
 55
-00:02:54,384 --> 00:02:56,343
+00:02:57,234 --> 00:02:59,193
 So here's the first mistake,
 
 56
-00:02:56,343 --> 00:02:59,624
+00:02:59,193 --> 00:03:02,474
 which is to think that it
 covers the whole year.
 
 57
-00:02:59,624 --> 00:03:04,944
+00:03:02,474 --> 00:03:07,794
 Paw's report runs from October 1 of
 last year, through September 30.
 
 58
-00:03:04,944 --> 00:03:08,464
+00:03:07,794 --> 00:03:11,314
 Grizzly's year runs from
 January through December.
 
 59
-00:03:08,624 --> 00:03:09,824
+00:03:11,474 --> 00:03:12,674
 Do you see it?
 
 60
-00:03:09,824 --> 00:03:14,944
+00:03:12,674 --> 00:03:17,794
 In October, November, and
 December, nobody tested anything.
 
 61
-00:03:14,944 --> 00:03:16,864
+00:03:17,794 --> 00:03:19,714
 That's not strange at all.
 
 62
-00:03:16,864 --> 00:03:18,696
+00:03:19,714 --> 00:03:21,546
 Paw has lots of customers,
 
 63
-00:03:18,696 --> 00:03:22,624
+00:03:21,546 --> 00:03:25,474
 and it can't end its report
 on everybody's year-end.
 
 64
-00:03:24,174 --> 00:03:27,374
+00:03:27,024 --> 00:03:30,224
 But look at what Paw sold
 for Grizzly each month.
 
 65
-00:03:27,374 --> 00:03:31,134
+00:03:30,224 --> 00:03:33,984
 The report covers $6.3 million of it.
 
 66
-00:03:31,134 --> 00:03:36,174
+00:03:33,984 --> 00:03:39,024
 And the last three months are $2.7
 million, because of the holidays.
 
 67
-00:03:36,174 --> 00:03:41,294
+00:03:39,024 --> 00:03:44,144
 So it's a quarter of the year,
 and 30% of the online sales.
 
 68
-00:03:41,294 --> 00:03:44,036
+00:03:44,144 --> 00:03:46,886
 We can't just hope that nothing changed.
 
 69
-00:03:45,586 --> 00:03:49,723
+00:03:48,436 --> 00:03:52,573
 Paw knows about this problem,
 so it sends a bridge letter.
 
 70
-00:03:49,723 --> 00:03:52,043
+00:03:52,573 --> 00:03:54,893
 Some people call it a gap letter.
 
 71
-00:03:52,203 --> 00:03:56,403
+00:03:55,053 --> 00:03:59,253
 It says that there've been no
 significant changes since September 30,
 
 72
-00:03:56,403 --> 00:03:59,563
+00:03:59,253 --> 00:04:02,413
 and that Paw doesn't know
 of any deficiencies.
 
 73
-00:03:59,723 --> 00:04:03,083
+00:04:02,573 --> 00:04:05,933
 That helps, and it's worth asking for.
 
 74
-00:04:03,083 --> 00:04:05,323
+00:04:05,933 --> 00:04:08,173
 But look at who signed it.
 
 75
-00:04:05,323 --> 00:04:07,243
+00:04:08,173 --> 00:04:10,093
 It isn't the CPA.
 
 76
-00:04:07,243 --> 00:04:09,483
+00:04:10,093 --> 00:04:12,333
 It's Paw's own management.
 
 77
-00:04:09,643 --> 00:04:13,723
+00:04:12,493 --> 00:04:16,573
 No CPA has examined it, and
 there's no opinion in it.
 
 78
-00:04:13,723 --> 00:04:17,083
+00:04:16,573 --> 00:04:19,933
 So treat it like any other
 answer to a question.
 
 79
-00:04:17,083 --> 00:04:20,217
+00:04:19,933 --> 00:04:23,067
 It's a good start, and
 it isn't enough alone
 
 80
-00:04:20,217 --> 00:04:23,163
+00:04:23,067 --> 00:04:26,013
 when we're leaning on Paw this much.
 
 81
-00:04:23,163 --> 00:04:25,483
+00:04:26,013 --> 00:04:28,333
 So we go back to Grizzly.
 
 82
-00:04:25,483 --> 00:04:29,123
+00:04:28,333 --> 00:04:31,973
 Every month, somebody there compares
 Paw's statement with the tickets
 
 83
-00:04:29,123 --> 00:04:30,763
+00:04:31,973 --> 00:04:33,613
 that were scanned at the door.
 
 84
-00:04:30,763 --> 00:04:35,403
+00:04:33,613 --> 00:04:38,253
 We test that comparison, for
 October, November, and December.
 
 85
-00:04:35,403 --> 00:04:39,288
+00:04:38,253 --> 00:04:42,138
 If the gap were short, and we
 weren't relying on Paw very much,
 
 86
-00:04:39,288 --> 00:04:43,511
+00:04:42,138 --> 00:04:46,361
 the letter and a look at Grizzly's
 own reviews might be enough.
 
 87
-00:04:45,061 --> 00:04:48,147
+00:04:47,911 --> 00:04:50,997
 The second mistake is
 to stop at the opinion.
 
 88
-00:04:48,147 --> 00:04:49,507
+00:04:50,997 --> 00:04:52,357
 You try this one.
 
 89
-00:04:49,507 --> 00:04:54,907
+00:04:52,357 --> 00:04:57,757
 Paw's CPA gave it an unmodified
 opinion, so it's clean.
 
 90
-00:04:54,907 --> 00:04:57,369
+00:04:57,757 --> 00:05:00,219
 But we want to rely on one control,
 
 91
-00:04:57,369 --> 00:05:00,867
+00:05:00,219 --> 00:05:03,717
 where a second person
 approves every ticket price.
 
 92
-00:05:00,867 --> 00:05:05,627
+00:05:03,717 --> 00:05:08,477
 The CPA tested 40 price changes,
 and 3 weren't approved.
 
 93
-00:05:05,627 --> 00:05:09,787
+00:05:08,477 --> 00:05:12,637
 They were all in July, when the person
 who approves them was on leave.
 
 94
-00:05:09,787 --> 00:05:12,307
+00:05:12,637 --> 00:05:15,157
 So can we rely on that control?
 
 95
-00:05:12,307 --> 00:05:14,790
+00:05:15,157 --> 00:05:17,640
 Stop the video here, and work it out.
 
 96
-00:05:22,390 --> 00:05:26,056
+00:05:25,240 --> 00:05:28,906
 How can the opinion be
 clean, with 3 misses?
 
 97
-00:05:26,056 --> 00:05:31,096
+00:05:28,906 --> 00:05:33,946
 Because Paw's CPA asks if Paw
 met its goal, taken as a whole.
 
 98
-00:05:31,096 --> 00:05:32,136
+00:05:33,946 --> 00:05:34,986
 It did.
 
 99
-00:05:32,136 --> 00:05:34,056
+00:05:34,986 --> 00:05:36,906
 Other controls may have caught it.
 
 100
-00:05:34,056 --> 00:05:36,589
+00:05:36,906 --> 00:05:39,439
 But we need this one control.
 
 101
-00:05:36,589 --> 00:05:39,256
+00:05:39,439 --> 00:05:42,106
 And in July, it wasn't there.
 
 102
-00:05:39,256 --> 00:05:41,816
+00:05:42,106 --> 00:05:44,666
 So we do more work on July.
 
 103
-00:05:41,816 --> 00:05:46,038
+00:05:44,666 --> 00:05:48,888
 We go to Grizzly, and compare the
 prices that Paw charged that month with
 
 104
-00:05:46,038 --> 00:05:48,036
+00:05:48,888 --> 00:05:50,886
 the prices that Grizzly set.
 
 105
-00:05:49,586 --> 00:05:53,627
+00:05:52,436 --> 00:05:56,477
 The third mistake is to skip
 one of the lists in the report.
 
 106
-00:05:53,867 --> 00:05:57,307
+00:05:56,717 --> 00:06:00,157
 Paw built its system for
 customers who do their part.
 
 107
-00:05:57,307 --> 00:06:00,827
+00:06:00,157 --> 00:06:03,677
 Those are called complementary
 user entity controls.
 
 108
-00:06:00,827 --> 00:06:04,347
+00:06:03,677 --> 00:06:07,197
 Every theater should compare the
 statement with its own count.
 
 109
-00:06:04,347 --> 00:06:05,547
+00:06:07,197 --> 00:06:08,397
 Grizzly does.
 
 110
-00:06:05,547 --> 00:06:08,667
+00:06:08,397 --> 00:06:11,517
 It should approve each
 price that Paw sends back.
 
 111
-00:06:08,667 --> 00:06:09,707
+00:06:11,517 --> 00:06:12,557
 It does.
 
 112
-00:06:09,707 --> 00:06:11,066
+00:06:12,557 --> 00:06:13,916
 And when somebody leaves,
 
 113
-00:06:11,066 --> 00:06:14,027
+00:06:13,916 --> 00:06:16,877
 it should take away their
 login to Paw's website.
 
 114
-00:06:14,027 --> 00:06:15,227
+00:06:16,877 --> 00:06:18,077
 It doesn't.
 
 115
-00:06:15,227 --> 00:06:19,867
+00:06:18,077 --> 00:06:22,717
 A manager who left in March can
 still sign in, and change a price.
 
 116
-00:06:19,867 --> 00:06:21,707
+00:06:22,717 --> 00:06:24,557
 Did Paw do anything wrong?
 
 117
-00:06:21,707 --> 00:06:22,507
+00:06:24,557 --> 00:06:25,357
 No.
 
 118
-00:06:22,507 --> 00:06:24,871
+00:06:25,357 --> 00:06:27,721
 Everything in its report could be true,
 
 119
-00:06:24,871 --> 00:06:27,867
+00:06:27,721 --> 00:06:30,717
 and that control still
 wouldn't work at Grizzly.
 
 120
-00:06:27,867 --> 00:06:30,677
+00:06:30,717 --> 00:06:33,527
 So we can't rely on it
 without more testing.
 
 121
-00:06:32,227 --> 00:06:35,146
+00:06:35,077 --> 00:06:37,996
 The last mistake is in our own report.
 
 122
-00:06:35,306 --> 00:06:39,866
+00:06:38,156 --> 00:06:42,716
 Say that everything works out, and
 we give Grizzly a clean opinion.
 
 123
-00:06:39,866 --> 00:06:40,906
+00:06:42,716 --> 00:06:43,756
 We sign it.
 
 124
-00:06:41,146 --> 00:06:44,906
+00:06:43,996 --> 00:06:47,756
 Should we say that Paw's
 CPA did some of the work?
 
 125
-00:06:44,906 --> 00:06:45,786
+00:06:47,756 --> 00:06:48,636
 No.
 
 126
-00:06:45,786 --> 00:06:49,226
+00:06:48,636 --> 00:06:52,076
 Unless a law requires it,
 you don't mention them.
 
 127
-00:06:49,226 --> 00:06:53,146
+00:06:52,076 --> 00:06:55,996
 It'd sound like we're sharing the
 responsibility, and we aren't.
 
 128
-00:06:53,146 --> 00:06:55,974
+00:06:55,996 --> 00:06:58,824
 We decided how much that report was worth.
 
 129
-00:06:57,524 --> 00:07:02,476
+00:07:00,374 --> 00:07:05,326
 So when somebody hands you a
 SOC 1 report, ask four things.
 
 130
-00:07:02,476 --> 00:07:03,996
+00:07:05,326 --> 00:07:06,846
 Is it a Type 2?
 
 131
-00:07:03,996 --> 00:07:07,116
+00:07:06,846 --> 00:07:09,966
 Does it go all the way to
 your client's year-end?
 
 132
-00:07:07,116 --> 00:07:10,716
+00:07:09,966 --> 00:07:13,566
 If it doesn't, get the
 letter, and then get more.
 
 133
-00:07:10,876 --> 00:07:13,996
+00:07:13,726 --> 00:07:16,846
 Were there any misses, in
 a control that you need?
 
 134
-00:07:13,996 --> 00:07:16,715
+00:07:16,846 --> 00:07:19,565
 And does your client do its half?
 
 135
-00:07:18,265 --> 00:07:19,985
+00:07:21,115 --> 00:07:22,835
 This one's from the book,
 
 136
-00:07:19,985 --> 00:07:24,682
+00:07:22,835 --> 00:07:27,532
 and it's about Bear Co. Its payroll
 processor sent a report that stops
 
 137
-00:07:24,682 --> 00:07:29,383
+00:07:27,532 --> 00:07:32,233
 three months early, and a bridge
 letter for the rest of the year.
 
 138
-00:07:29,543 --> 00:07:33,223
+00:07:32,393 --> 00:07:36,073
 The question is what that
 letter is really worth.
 
 139
-00:07:33,383 --> 00:07:35,986
+00:07:36,233 --> 00:07:38,836
 Stop the video here, and work it out.
 
 140
-00:07:44,686 --> 00:07:45,559
+00:07:47,536 --> 00:07:48,409
 Who wrote it?
 
 141
-00:07:45,559 --> 00:07:48,199
+00:07:48,409 --> 00:07:51,049
 The processor's own management.
 
 142
-00:07:48,199 --> 00:07:50,679
+00:07:51,049 --> 00:07:53,529
 And no CPA has looked at it.
 
 143
-00:07:50,679 --> 00:07:54,279
+00:07:53,529 --> 00:07:57,129
 So it can't stretch the
 opinion to December 31.
 
 144
-00:07:54,279 --> 00:07:57,079
+00:07:57,129 --> 00:07:59,929
 The opinion stops where
 the testing stopped.
 
 145
-00:07:57,239 --> 00:08:00,679
+00:08:00,089 --> 00:08:03,529
 Does a CPA have to sign
 it, before you can use it?
 
 146
-00:08:00,679 --> 00:08:01,399
+00:08:03,529 --> 00:08:04,249
 No.
 
 147
-00:08:01,399 --> 00:08:05,159
+00:08:04,249 --> 00:08:08,009
 You can use it the way it is,
 as long as you know what it is.
 
 148
-00:08:05,159 --> 00:08:06,999
+00:08:08,009 --> 00:08:09,849
 It covers three months.
 
 149
-00:08:06,999 --> 00:08:10,839
+00:08:09,849 --> 00:08:13,689
 Does that mean you don't need anything
 else from Bear for those months?
 
 150
-00:08:10,839 --> 00:08:13,959
+00:08:13,689 --> 00:08:16,809
 No, and that's the one
 that catches people.
 
 151
-00:08:13,959 --> 00:08:18,279
+00:08:16,809 --> 00:08:21,129
 It's an answer to a question, so
 you decide what else you need.
 
 152
-00:08:18,439 --> 00:08:22,924
+00:08:21,289 --> 00:08:25,774
 It's management's representation,
 and no CPA has examined it.
 
 153
-00:08:24,474 --> 00:08:27,512
+00:08:27,324 --> 00:08:30,362
 So you can rely on
 somebody else's controls.
 
 154
-00:08:27,512 --> 00:08:30,552
+00:08:30,362 --> 00:08:33,402
 You just have to know
 where their report stops.
 
 155
-00:08:30,552 --> 00:08:33,478
+00:08:33,402 --> 00:08:36,328
 The full chapter is free on cpabear.com,
 
 156
-00:08:33,478 --> 00:08:37,112
+00:08:36,328 --> 00:08:39,962
 along with practice
 questions and a simulation.
 
 157
-00:08:37,112 --> 00:08:41,499
+00:08:39,962 --> 00:08:44,349
 In the next video, we'll have six
 pieces of evidence that all say the
 
 158
-00:08:41,499 --> 00:08:44,872
+00:08:44,349 --> 00:08:47,722
 same thing, and we'll decide
 which one to believe.
 
 159
-00:08:44,872 --> 00:08:45,889
+00:08:47,722 --> 00:08:48,739
 See you there.

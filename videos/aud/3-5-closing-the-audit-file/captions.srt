@@ -1,590 +1,590 @@
 1
-00:00:03,000 --> 00:00:05,898
+00:00:05,850 --> 00:00:08,748
 An audit firm finds out
 which of its audits the
 
 2
-00:00:05,898 --> 00:00:07,950
+00:00:08,748 --> 00:00:10,800
 inspectors are going to look at.
 
 3
-00:00:07,950 --> 00:00:11,790
+00:00:10,800 --> 00:00:14,640
 Those audits are over, and the
 reports went out a while ago.
 
 4
-00:00:11,790 --> 00:00:17,190
+00:00:14,640 --> 00:00:20,040
 So somebody says, let's open those
 files again, and make them look better.
 
 5
-00:00:17,190 --> 00:00:20,230
+00:00:20,040 --> 00:00:23,080
 That really happened, at KPMG.
 
 6
-00:00:20,230 --> 00:00:26,301
+00:00:23,080 --> 00:00:29,151
 In 2019, the SEC charged the firm over
 workpapers that were changed after
 
 7
-00:00:26,301 --> 00:00:28,150
+00:00:29,151 --> 00:00:31,000
 the reports had been issued,
 
 8
-00:00:28,150 --> 00:00:31,830
+00:00:31,000 --> 00:00:34,680
 and over people who shared the
 answers to training exams.
 
 9
-00:00:31,830 --> 00:00:37,670
+00:00:34,680 --> 00:00:40,490
 KPMG admitted the facts, and
 paid a penalty of $50 million.
 
 10
-00:00:39,220 --> 00:00:42,750
+00:00:42,040 --> 00:00:45,620
 In this video, we'll see
 when an audit file closes,
 
 11
-00:00:42,750 --> 00:00:47,290
+00:00:45,620 --> 00:00:50,220
 what you can do before then, and
 what you can never do after.
 
 12
-00:00:48,840 --> 00:00:51,629
+00:00:51,770 --> 00:00:54,559
 Let's go back to Grizzly,
 from the last video.
 
 13
-00:00:51,869 --> 00:00:55,229
+00:00:54,799 --> 00:00:58,159
 The last test is done on February 24.
 
 14
-00:00:55,229 --> 00:00:58,269
+00:00:58,159 --> 00:01:01,199
 The report is dated February 28.
 
 15
-00:00:58,269 --> 00:01:00,429
+00:01:01,199 --> 00:01:03,359
 What has to be true by then?
 
 16
-00:01:00,429 --> 00:01:02,429
+00:01:03,359 --> 00:01:05,359
 You have all of your evidence.
 
 17
-00:01:02,429 --> 00:01:04,669
+00:01:05,359 --> 00:01:07,599
 Somebody has reviewed the workpapers.
 
 18
-00:01:04,669 --> 00:01:07,629
+00:01:07,599 --> 00:01:10,559
 The financial statements are
 finished, notes and all,
 
 19
-00:01:07,629 --> 00:01:10,669
+00:01:10,559 --> 00:01:13,599
 and management has said that
 they're responsible for them.
 
 20
-00:01:10,669 --> 00:01:14,909
+00:01:13,599 --> 00:01:17,839
 So most of the file is done
 before you even date the report.
 
 21
-00:01:15,069 --> 00:01:18,749
+00:01:17,999 --> 00:01:21,679
 Then on March 10, your
 firm lets Grizzly use it.
 
 22
-00:01:18,749 --> 00:01:21,389
+00:01:21,679 --> 00:01:24,319
 That's called the report release date.
 
 23
-00:01:21,389 --> 00:01:25,149
+00:01:24,319 --> 00:01:28,079
 A question will often give you
 both dates, so be careful.
 
 24
-00:01:25,149 --> 00:01:27,247
+00:01:28,079 --> 00:01:30,177
 The clock starts on this one.
 
 25
-00:01:28,797 --> 00:01:30,456
+00:01:31,727 --> 00:01:33,386
 How long do you have?
 
 26
-00:01:30,456 --> 00:01:32,616
+00:01:33,386 --> 00:01:35,546
 It depends on who the client is.
 
 27
-00:01:32,936 --> 00:01:36,536
+00:01:35,866 --> 00:01:39,466
 Say that your firm released
 two reports on March 10.
 
 28
-00:01:36,536 --> 00:01:40,164
+00:01:39,466 --> 00:01:43,094
 One is Grizzly's, and the other
 is for Honey Entertainment,
 
 29
-00:01:40,164 --> 00:01:42,136
+00:01:43,094 --> 00:01:45,066
 which is a public company.
 
 30
-00:01:42,296 --> 00:01:46,376
+00:01:45,226 --> 00:01:49,306
 Grizzly is private, so
 you follow the AICPA.
 
 31
-00:01:46,376 --> 00:01:49,376
+00:01:49,306 --> 00:01:52,306
 You have 60 days to put
 the final file together,
 
 32
-00:01:49,376 --> 00:01:51,896
+00:01:52,306 --> 00:01:54,826
 and that takes you to May 9.
 
 33
-00:01:51,896 --> 00:01:58,416
+00:01:54,826 --> 00:02:01,346
 Honey is public, so you follow the
 PCAOB, and you only have 14 days.
 
 34
-00:01:58,416 --> 00:02:01,456
+00:02:01,346 --> 00:02:04,386
 Its file closes on March 24.
 
 35
-00:02:01,456 --> 00:02:06,336
+00:02:04,386 --> 00:02:09,266
 That last day has a name, the
 documentation completion date.
 
 36
-00:02:06,336 --> 00:02:11,176
+00:02:09,266 --> 00:02:14,106
 And if your notes say 45 days for a
 public company, they're out of date.
 
 37
-00:02:11,176 --> 00:02:13,499
+00:02:14,106 --> 00:02:16,429
 The PCAOB cut it to 14,
 
 38
-00:02:13,499 --> 00:02:19,096
+00:02:16,429 --> 00:02:22,026
 for fiscal years beginning on
 or after December 15, 2024.
 
 39
-00:02:19,096 --> 00:02:22,801
+00:02:22,026 --> 00:02:25,731
 Firms that issued reports
 for 100 or fewer public
 
 40
-00:02:22,801 --> 00:02:25,868
+00:02:25,731 --> 00:02:28,799
 companies in 2024 got one more year.
 
 41
-00:02:27,419 --> 00:02:30,459
+00:02:30,349 --> 00:02:33,389
 So what are you allowed
 to do in those days?
 
 42
-00:02:30,459 --> 00:02:32,379
+00:02:33,389 --> 00:02:35,309
 It's mostly housekeeping.
 
 43
-00:02:32,379 --> 00:02:35,095
+00:02:35,309 --> 00:02:38,025
 You sort the file, you
 add cross-references,
 
 44
-00:02:35,095 --> 00:02:39,178
+00:02:38,025 --> 00:02:42,109
 you sign off on the checklists,
 and you throw out old drafts.
 
 45
-00:02:39,419 --> 00:02:41,338
+00:02:42,349 --> 00:02:44,269
 Now here's a harder one.
 
 46
-00:02:41,338 --> 00:02:44,577
+00:02:44,269 --> 00:02:47,507
 On February 24, the
 senior tested Grizzly's
 
 47
-00:02:44,577 --> 00:02:46,939
+00:02:47,507 --> 00:02:49,869
 last few shipments of the year.
 
 48
-00:02:46,939 --> 00:02:50,659
+00:02:49,869 --> 00:02:53,589
 She talked it over with her manager,
 and they agreed on the result.
 
 49
-00:02:50,659 --> 00:02:53,579
+00:02:53,589 --> 00:02:56,509
 The report was dated, and it was released.
 
 50
-00:02:53,579 --> 00:02:57,579
+00:02:56,509 --> 00:03:00,509
 It's March 15 now, and she
 never wrote the test up.
 
 51
-00:02:57,579 --> 00:02:59,299
+00:03:00,509 --> 00:03:02,229
 Can she do it now?
 
 52
-00:02:59,419 --> 00:03:00,059
+00:03:02,349 --> 00:03:02,989
 Yes.
 
 53
-00:03:00,059 --> 00:03:03,294
+00:03:02,989 --> 00:03:06,224
 She had the evidence, and
 the team had agreed on it,
 
 54
-00:03:03,294 --> 00:03:04,859
+00:03:06,224 --> 00:03:07,789
 before the report date.
 
 55
-00:03:04,859 --> 00:03:06,859
+00:03:07,789 --> 00:03:09,789
 Only the writing is late.
 
 56
-00:03:06,859 --> 00:03:10,459
+00:03:09,789 --> 00:03:13,389
 But what if she decides to
 test ten more shipments?
 
 57
-00:03:10,459 --> 00:03:14,859
+00:03:13,389 --> 00:03:17,789
 That's new work, and you can't file
 it as if it had supported the report.
 
 58
-00:03:14,859 --> 00:03:18,222
+00:03:17,789 --> 00:03:21,152
 If you ever do have to test
 something after the report date,
 
 59
-00:03:18,222 --> 00:03:22,262
+00:03:21,152 --> 00:03:25,192
 because you've learned something
 new, you label it as an addition.
 
 60
-00:03:23,812 --> 00:03:25,492
+00:03:26,742 --> 00:03:28,422
 Now it's July.
 
 61
-00:03:25,492 --> 00:03:27,820
+00:03:28,422 --> 00:03:30,750
 Honey's file closed back in March,
 
 62
-00:03:27,820 --> 00:03:31,092
+00:03:30,750 --> 00:03:34,022
 and the PCAOB's inspectors
 are looking at it.
 
 63
-00:03:31,092 --> 00:03:36,052
+00:03:34,022 --> 00:03:38,982
 They open the page on revenue, and
 they see that you tested 40 sales.
 
 64
-00:03:36,212 --> 00:03:39,572
+00:03:39,142 --> 00:03:42,502
 They can see when it was prepared,
 and when it was reviewed.
 
 65
-00:03:39,812 --> 00:03:43,252
+00:03:42,742 --> 00:03:46,182
 But they can't tell how
 you picked those 40.
 
 66
-00:03:43,252 --> 00:03:44,692
+00:03:46,182 --> 00:03:47,622
 You did it properly.
 
 67
-00:03:44,692 --> 00:03:47,252
+00:03:47,622 --> 00:03:50,182
 You just didn't write it down very well.
 
 68
-00:03:47,252 --> 00:03:49,412
+00:03:50,182 --> 00:03:52,342
 So do you fix the page?
 
 69
-00:03:49,412 --> 00:03:50,212
+00:03:52,342 --> 00:03:53,142
 No.
 
 70
-00:03:50,212 --> 00:03:53,332
+00:03:53,142 --> 00:03:56,262
 That page stays exactly the way it was.
 
 71
-00:03:53,332 --> 00:03:58,292
+00:03:56,262 --> 00:04:01,222
 After the file closes, nothing gets
 deleted, and nothing gets replaced.
 
 72
-00:03:58,292 --> 00:04:01,092
+00:04:01,222 --> 00:04:04,022
 What you can do is add something.
 
 73
-00:04:01,092 --> 00:04:05,332
+00:04:04,022 --> 00:04:08,262
 You write a memo, and it says
 three things: when it was added,
 
 74
-00:04:05,332 --> 00:04:08,772
+00:04:08,262 --> 00:04:11,702
 who wrote it and who reviewed it, and why.
 
 75
-00:04:08,772 --> 00:04:11,332
+00:04:11,702 --> 00:04:14,262
 Put that next to the
 story we started with.
 
 76
-00:04:11,332 --> 00:04:15,165
+00:04:14,262 --> 00:04:18,095
 An honest addition tells
 everybody that it's an addition.
 
 77
-00:04:16,715 --> 00:04:18,795
+00:04:19,645 --> 00:04:21,725
 And then you keep it.
 
 78
-00:04:18,795 --> 00:04:21,351
+00:04:21,725 --> 00:04:24,281
 The years are counted from that same day,
 
 79
-00:04:21,351 --> 00:04:23,359
+00:04:24,281 --> 00:04:26,289
 the day the report was released,
 
 80
-00:04:23,359 --> 00:04:26,395
+00:04:26,289 --> 00:04:29,325
 and not from the day that the file closed.
 
 81
-00:04:26,395 --> 00:04:29,235
+00:04:29,325 --> 00:04:32,165
 For Grizzly, it's at least 5 years,
 
 82
-00:04:29,235 --> 00:04:32,555
+00:04:32,165 --> 00:04:35,485
 so the file stays until March of Year 7.
 
 83
-00:04:32,555 --> 00:04:36,235
+00:04:35,485 --> 00:04:39,165
 For Honey, it's 7, which
 is March of Year 9.
 
 84
-00:04:36,235 --> 00:04:39,195
+00:04:39,165 --> 00:04:42,125
 The firm can keep it for
 longer if it wants to.
 
 85
-00:04:39,195 --> 00:04:42,555
+00:04:42,125 --> 00:04:45,485
 And keeping it means more
 than putting it in a box.
 
 86
-00:04:42,555 --> 00:04:44,259
+00:04:45,485 --> 00:04:47,189
 It has to be confidential,
 
 87
-00:04:44,259 --> 00:04:48,395
+00:04:47,189 --> 00:04:51,325
 and nobody should be able to
 change it without leaving a trace.
 
 88
-00:04:48,395 --> 00:04:52,626
+00:04:51,325 --> 00:04:55,556
 And you have to be able to find
 it and read it, right to the end.
 
 89
-00:04:54,176 --> 00:04:55,099
+00:04:57,106 --> 00:04:58,029
 Try one.
 
 90
-00:04:55,099 --> 00:04:57,979
+00:04:58,029 --> 00:05:00,909
 Your firm has two more clients.
 
 91
-00:04:57,979 --> 00:05:01,099
+00:05:00,909 --> 00:05:04,029
 Cub is private, and Ursa is public.
 
 92
-00:05:01,259 --> 00:05:06,699
+00:05:04,189 --> 00:05:09,629
 Both reports are dated March 27,
 and both were released on April 1.
 
 93
-00:05:06,699 --> 00:05:08,699
+00:05:09,629 --> 00:05:11,629
 Now it's May 1.
 
 94
-00:05:08,699 --> 00:05:11,833
+00:05:11,629 --> 00:05:14,763
 In each file, somebody
 finds an old draft of a
 
 95
-00:05:11,833 --> 00:05:14,139
+00:05:14,763 --> 00:05:17,069
 memo that isn't needed anymore.
 
 96
-00:05:14,139 --> 00:05:15,659
+00:05:17,069 --> 00:05:18,589
 Can you throw them out?
 
 97
-00:05:15,659 --> 00:05:18,069
+00:05:18,589 --> 00:05:20,999
 Stop the video here, and work it out.
 
 98
-00:05:25,669 --> 00:05:27,109
+00:05:28,599 --> 00:05:30,039
 Start with Ursa.
 
 99
-00:05:27,109 --> 00:05:30,641
+00:05:30,039 --> 00:05:33,571
 It's public, so it's 14 days from April 1,
 
 100
-00:05:30,641 --> 00:05:33,669
+00:05:33,571 --> 00:05:36,599
 and the file closed on April 15.
 
 101
-00:05:33,669 --> 00:05:35,349
+00:05:36,599 --> 00:05:38,279
 The draft stays.
 
 102
-00:05:35,349 --> 00:05:38,901
+00:05:38,279 --> 00:05:41,831
 You could have thrown it out in
 April, but now you're too late,
 
 103
-00:05:38,901 --> 00:05:41,189
+00:05:41,831 --> 00:05:44,119
 even though it's no use to anyone.
 
 104
-00:05:41,669 --> 00:05:44,229
+00:05:44,599 --> 00:05:47,159
 For Cub, count 60 days.
 
 105
-00:05:44,229 --> 00:05:50,949
+00:05:47,159 --> 00:05:53,879
 There are 29 left in April, and 31 in
 May, so the file closes on May 31.
 
 106
-00:05:50,949 --> 00:05:53,612
+00:05:53,879 --> 00:05:56,541
 It's still open, and the draft can go.
 
 107
-00:05:55,162 --> 00:05:56,682
+00:05:58,091 --> 00:05:59,611
 So here it is.
 
 108
-00:05:56,842 --> 00:05:59,402
+00:05:59,771 --> 00:06:02,331
 Everything counts from the release date.
 
 109
-00:05:59,402 --> 00:06:03,802
+00:06:02,331 --> 00:06:06,731
 A private company gives you
 60 days, and then 5 years.
 
 110
-00:06:03,802 --> 00:06:08,282
+00:06:06,731 --> 00:06:11,211
 A public company gives you
 14 days, and then 7 years.
 
 111
-00:06:08,282 --> 00:06:11,242
+00:06:11,211 --> 00:06:14,171
 The shorter deadline goes
 with the longer wait.
 
 112
-00:06:11,402 --> 00:06:14,522
+00:06:14,331 --> 00:06:17,451
 Until the file closes, you can tidy it up.
 
 113
-00:06:14,522 --> 00:06:17,722
+00:06:17,451 --> 00:06:20,651
 After that, you never take anything out.
 
 114
-00:06:17,722 --> 00:06:21,218
+00:06:20,651 --> 00:06:24,148
 You add, and you say when, who, and why.
 
 115
-00:06:22,768 --> 00:06:24,928
+00:06:25,698 --> 00:06:27,858
 Now one from the practice set.
 
 116
-00:06:24,928 --> 00:06:28,928
+00:06:27,858 --> 00:06:31,858
 It's about Polar, and it
 gives you two dates in March.
 
 117
-00:06:28,928 --> 00:06:33,648
+00:06:31,858 --> 00:06:36,578
 Work out which kind of company
 Polar is, and which date counts.
 
 118
-00:06:33,808 --> 00:06:36,364
+00:06:36,738 --> 00:06:39,294
 Stop the video here, and work it out.
 
 119
-00:06:45,064 --> 00:06:46,904
+00:06:47,994 --> 00:06:49,834
 Polar is an issuer.
 
 120
-00:06:46,904 --> 00:06:50,424
+00:06:49,834 --> 00:06:53,354
 That's a public company, so it's 14 days.
 
 121
-00:06:50,424 --> 00:06:55,304
+00:06:53,354 --> 00:06:58,234
 The report was dated March 2, but
 Polar could use it from March 9.
 
 122
-00:06:55,304 --> 00:06:56,984
+00:06:58,234 --> 00:06:59,914
 That's the release date.
 
 123
-00:06:56,984 --> 00:07:00,824
+00:06:59,914 --> 00:07:03,754
 14 days after March 9 is March 23.
 
 124
-00:07:00,824 --> 00:07:04,984
+00:07:03,754 --> 00:07:07,914
 If you got March 16, you counted
 from the date on the report.
 
 125
-00:07:05,144 --> 00:07:08,984
+00:07:08,074 --> 00:07:11,914
 April 23 is the old rule, 45 days.
 
 126
-00:07:08,984 --> 00:07:14,004
+00:07:11,914 --> 00:07:16,934
 And May 8 is 60 days, which would
 be right if Polar were private.
 
 127
-00:07:15,554 --> 00:07:20,274
+00:07:18,484 --> 00:07:23,204
 So check the kind of company first,
 and then find the release date.
 
 128
-00:07:20,274 --> 00:07:25,554
+00:07:23,204 --> 00:07:28,484
 The full chapter is free on cpabear.com,
 along with practice questions.
 
 129
-00:07:25,554 --> 00:07:29,171
+00:07:28,484 --> 00:07:32,101
 In the next video, we'll sit
 down with the audit committee,
 
 130
-00:07:29,171 --> 00:07:32,668
+00:07:32,101 --> 00:07:35,598
 and see what the auditor has
 to tell them before, during,
 
 131
-00:07:32,668 --> 00:07:33,954
+00:07:35,598 --> 00:07:36,884
 and after the audit.
 
 132
-00:07:33,954 --> 00:07:34,982
+00:07:36,884 --> 00:07:37,912
 See you there.

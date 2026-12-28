@@ -1,581 +1,581 @@
 1
-00:00:03,000 --> 00:00:06,043
+00:00:05,850 --> 00:00:08,893
 Your firm has audited Grizzly for years.
 
 2
-00:00:06,043 --> 00:00:09,523
+00:00:08,893 --> 00:00:12,373
 It's a private company, and
 you do more than the audit.
 
 3
-00:00:09,523 --> 00:00:10,843
+00:00:12,373 --> 00:00:13,693
 You keep its books.
 
 4
-00:00:10,843 --> 00:00:13,470
+00:00:13,693 --> 00:00:16,320
 You estimate what it owes on its pension.
 
 5
-00:00:13,470 --> 00:00:15,603
+00:00:16,320 --> 00:00:18,453
 You help with its internal audit.
 
 6
-00:00:15,603 --> 00:00:17,843
+00:00:18,453 --> 00:00:20,693
 And you prepare its tax return.
 
 7
-00:00:17,843 --> 00:00:22,696
+00:00:20,693 --> 00:00:25,546
 All of that was allowed, because
 Grizzly's own people made the decisions.
 
 8
-00:00:22,696 --> 00:00:24,563
+00:00:25,546 --> 00:00:27,413
 Then Grizzly goes public.
 
 9
-00:00:24,563 --> 00:00:26,883
+00:00:27,413 --> 00:00:29,733
 Nothing about your work has changed.
 
 10
-00:00:26,883 --> 00:00:31,803
+00:00:29,733 --> 00:00:34,653
 But now that it's a public company,
 three of these four have to stop.
 
 11
-00:00:31,803 --> 00:00:33,763
+00:00:34,653 --> 00:00:36,613
 Which one can you keep?
 
 12
-00:00:35,313 --> 00:00:40,210
+00:00:38,163 --> 00:00:43,060
 In this video, you'll see what the
 SEC and the PCAOB add when the client
 
 13
-00:00:40,210 --> 00:00:42,555
+00:00:43,060 --> 00:00:45,405
 is a public company, and why.
 
 14
-00:00:44,105 --> 00:00:48,871
+00:00:46,955 --> 00:00:51,721
 For a private company, the
 AICPA asks a flexible question.
 
 15
-00:00:49,031 --> 00:00:52,631
+00:00:51,881 --> 00:00:55,481
 Is there a threat, and can
 a safeguard bring it down?
 
 16
-00:00:52,871 --> 00:00:57,671
+00:00:55,721 --> 00:01:00,521
 A public company has thousands of
 owners who will never meet the auditor.
 
 17
-00:00:57,671 --> 00:01:02,471
+00:01:00,521 --> 00:01:05,321
 So for the most serious threats, the
 SEC doesn't ask about safeguards.
 
 18
-00:01:02,471 --> 00:01:04,711
+00:01:05,321 --> 00:01:07,561
 It just says no.
 
 19
-00:01:04,711 --> 00:01:07,911
+00:01:07,561 --> 00:01:10,761
 Behind its rules, there
 are four principles.
 
 20
-00:01:07,911 --> 00:01:10,965
+00:01:10,761 --> 00:01:13,815
 Don't have an interest that
 you share with the client,
 
 21
-00:01:10,965 --> 00:01:12,711
+00:01:13,815 --> 00:01:15,561
 or one that conflicts with it.
 
 22
-00:01:12,711 --> 00:01:14,871
+00:01:15,561 --> 00:01:17,721
 Don't audit your own work.
 
 23
-00:01:14,871 --> 00:01:18,271
+00:01:17,721 --> 00:01:21,121
 Don't act as management,
 or as an employee.
 
 24
-00:01:18,271 --> 00:01:20,791
+00:01:21,121 --> 00:01:23,641
 And don't be the client's advocate.
 
 25
-00:01:20,791 --> 00:01:22,260
+00:01:23,641 --> 00:01:25,110
 If you remember those four,
 
 26
-00:01:22,260 --> 00:01:25,283
+00:01:25,110 --> 00:01:28,133
 you can work out most of
 the list that comes next.
 
 27
-00:01:26,833 --> 00:01:31,349
+00:01:29,683 --> 00:01:34,199
 The Sarbanes-Oxley Act has a list of
 services that you can't sell to a
 
 28
-00:01:31,349 --> 00:01:33,338
+00:01:34,199 --> 00:01:36,188
 public company that you audit.
 
 29
-00:01:33,338 --> 00:01:37,418
+00:01:36,188 --> 00:01:40,268
 Most of them are there because you'd
 end up auditing your own work.
 
 30
-00:01:37,418 --> 00:01:40,698
+00:01:40,268 --> 00:01:43,548
 That's bookkeeping, building
 its financial systems,
 
 31
-00:01:40,698 --> 00:01:44,218
+00:01:43,548 --> 00:01:47,068
 putting a value on what
 it owns, actuarial work,
 
 32
-00:01:44,218 --> 00:01:46,658
+00:01:47,068 --> 00:01:49,508
 and running its internal audit.
 
 33
-00:01:46,658 --> 00:01:49,698
+00:01:49,508 --> 00:01:52,548
 Then there's work that would
 make you part of management,
 
 34
-00:01:49,698 --> 00:01:53,018
+00:01:52,548 --> 00:01:55,868
 like making its decisions,
 or hiring its people.
 
 35
-00:01:53,178 --> 00:01:56,138
+00:01:56,028 --> 00:01:58,988
 And there's work that
 puts you on its side.
 
 36
-00:01:56,138 --> 00:01:59,418
+00:01:58,988 --> 00:02:02,268
 You can't be its broker,
 or its investment banker,
 
 37
-00:01:59,418 --> 00:02:03,018
+00:02:02,268 --> 00:02:05,868
 and you can't be its lawyer,
 or its expert in court.
 
 38
-00:02:03,178 --> 00:02:05,250
+00:02:06,028 --> 00:02:08,100
 The ninth item is a catch-all,
 
 39
-00:02:05,250 --> 00:02:08,858
+00:02:08,100 --> 00:02:11,708
 for anything else that
 the PCAOB decides to ban.
 
 40
-00:02:09,018 --> 00:02:12,298
+00:02:11,868 --> 00:02:15,148
 And you can't fix any of
 these with a safeguard.
 
 41
-00:02:12,298 --> 00:02:16,501
+00:02:15,148 --> 00:02:19,351
 Even if the audit committee says
 yes, the answer is still no.
 
 42
-00:02:18,051 --> 00:02:21,650
+00:02:20,901 --> 00:02:24,500
 So back to Grizzly, and the
 four things that you do.
 
 43
-00:02:21,650 --> 00:02:26,290
+00:02:24,500 --> 00:02:29,140
 The books, the pension, the
 internal audit, and the tax return.
 
 44
-00:02:26,450 --> 00:02:28,130
+00:02:29,300 --> 00:02:30,980
 Which one can you keep?
 
 45
-00:02:28,130 --> 00:02:30,740
+00:02:30,980 --> 00:02:33,590
 Stop the video here, and work it out.
 
 46
-00:02:38,340 --> 00:02:40,228
+00:02:41,190 --> 00:02:43,078
 The books have to go.
 
 47
-00:02:40,228 --> 00:02:42,148
+00:02:43,078 --> 00:02:44,998
 That one's first on the list.
 
 48
-00:02:42,308 --> 00:02:44,675
+00:02:45,158 --> 00:02:47,525
 The pension estimate surprises people,
 
 49
-00:02:44,675 --> 00:02:48,068
+00:02:47,525 --> 00:02:50,918
 because for a private
 company it's usually fine.
 
 50
-00:02:48,068 --> 00:02:51,828
+00:02:50,918 --> 00:02:54,678
 For a public one,
 actuarial work is banned.
 
 51
-00:02:52,068 --> 00:02:56,148
+00:02:54,918 --> 00:02:58,998
 For internal audit, you could do
 some of it when Grizzly was private.
 
 52
-00:02:56,148 --> 00:02:57,908
+00:02:58,998 --> 00:03:00,758
 Now you can't.
 
 53
-00:02:57,908 --> 00:02:59,988
+00:03:00,758 --> 00:03:02,838
 That leaves the tax return.
 
 54
-00:02:59,988 --> 00:03:02,896
+00:03:02,838 --> 00:03:05,746
 Preparing a company's
 taxes isn't on the list,
 
 55
-00:03:02,896 --> 00:03:05,108
+00:03:05,746 --> 00:03:07,958
 and neither is tax planning.
 
 56
-00:03:05,108 --> 00:03:08,805
+00:03:07,958 --> 00:03:11,655
 So you can keep it, but
 you can't just carry on.
 
 57
-00:03:10,355 --> 00:03:14,696
+00:03:13,205 --> 00:03:17,546
 At a public company, the auditor
 doesn't work for the CFO.
 
 58
-00:03:14,696 --> 00:03:19,176
+00:03:17,546 --> 00:03:22,026
 The audit committee hires the firm,
 pays it, and watches over it.
 
 59
-00:03:19,176 --> 00:03:23,520
+00:03:22,026 --> 00:03:26,370
 So the committee has to approve
 every service before it starts,
 
 60
-00:03:23,520 --> 00:03:26,216
+00:03:26,370 --> 00:03:29,066
 and that includes the audit itself.
 
 61
-00:03:26,216 --> 00:03:30,216
+00:03:29,066 --> 00:03:33,066
 For tax work, the PCAOB wants a bit more.
 
 62
-00:03:30,376 --> 00:03:33,336
+00:03:33,226 --> 00:03:36,186
 You describe the work
 and the fee in writing.
 
 63
-00:03:33,336 --> 00:03:36,747
+00:03:36,186 --> 00:03:39,597
 You talk with the committee about
 whether it could affect your
 
 64
-00:03:36,747 --> 00:03:39,016
+00:03:39,597 --> 00:03:41,866
 independence, and you document that.
 
 65
-00:03:39,016 --> 00:03:41,096
+00:03:41,866 --> 00:03:43,946
 Then the committee approves it.
 
 66
-00:03:41,096 --> 00:03:43,576
+00:03:43,946 --> 00:03:46,426
 It can let one of its own members do that.
 
 67
-00:03:43,576 --> 00:03:46,056
+00:03:46,426 --> 00:03:48,906
 It can never hand it to management.
 
 68
-00:03:46,056 --> 00:03:47,976
+00:03:48,906 --> 00:03:50,826
 And then you can start.
 
 69
-00:03:49,526 --> 00:03:51,526
+00:03:52,376 --> 00:03:54,376
 What if something slips through?
 
 70
-00:03:51,686 --> 00:03:53,606
+00:03:54,536 --> 00:03:56,456
 There's a small exception.
 
 71
-00:03:53,606 --> 00:03:57,416
+00:03:56,456 --> 00:04:00,266
 Say that Grizzly paid you
 $1,000,000 in all this year,
 
 72
-00:03:57,416 --> 00:04:01,446
+00:04:00,266 --> 00:04:04,296
 and somebody finds a little
 project that wasn't approved.
 
 73
-00:04:01,446 --> 00:04:04,606
+00:04:04,296 --> 00:04:07,456
 It has to be 5% of that, or less.
 
 74
-00:04:04,606 --> 00:04:10,326
+00:04:07,456 --> 00:04:13,176
 So the limit is $50,000,
 and this one was $40,000.
 
 75
-00:04:10,326 --> 00:04:14,806
+00:04:13,176 --> 00:04:17,656
 When the audit began, nobody had
 realized that it was nonaudit work.
 
 76
-00:04:14,806 --> 00:04:17,061
+00:04:17,656 --> 00:04:19,911
 And you take it to the
 committee right away,
 
 77
-00:04:17,061 --> 00:04:19,866
+00:04:19,911 --> 00:04:22,716
 so they can approve it
 before the audit is done.
 
 78
-00:04:21,416 --> 00:04:23,976
+00:04:24,266 --> 00:04:26,826
 So you do Grizzly's tax return.
 
 79
-00:04:23,976 --> 00:04:26,536
+00:04:26,826 --> 00:04:29,386
 The committee approved
 it, and that's fine.
 
 80
-00:04:26,696 --> 00:04:30,696
+00:04:29,546 --> 00:04:33,546
 Then the CFO comes by with
 a shoebox full of receipts.
 
 81
-00:04:30,856 --> 00:04:33,096
+00:04:33,706 --> 00:04:35,946
 "While you're at it, could you do mine?"
 
 82
-00:04:33,096 --> 00:04:36,856
+00:04:35,946 --> 00:04:39,706
 It's a small job, and it has
 nothing to do with the audit.
 
 83
-00:04:36,856 --> 00:04:39,496
+00:04:39,706 --> 00:04:42,346
 And the PCAOB says no.
 
 84
-00:04:39,656 --> 00:04:42,151
+00:04:42,506 --> 00:04:45,001
 The CFO oversees the financial reporting,
 
 85
-00:04:42,151 --> 00:04:46,056
+00:04:45,001 --> 00:04:48,906
 and you can't do the taxes of
 anybody in that kind of role.
 
 86
-00:04:46,216 --> 00:04:50,936
+00:04:49,066 --> 00:04:53,786
 The same goes for their immediate
 family, so it's no for the husband, too.
 
 87
-00:04:51,176 --> 00:04:53,896
+00:04:54,026 --> 00:04:56,746
 But a director who only sits on the board?
 
 88
-00:04:53,896 --> 00:04:55,416
+00:04:56,746 --> 00:04:58,266
 That's allowed.
 
 89
-00:04:55,416 --> 00:04:58,776
+00:04:58,266 --> 00:05:01,626
 And some tax work is off
 the table for everybody.
 
 90
-00:04:58,776 --> 00:05:01,781
+00:05:01,626 --> 00:05:04,631
 You can't sell the company
 an aggressive tax shelter,
 
 91
-00:05:01,781 --> 00:05:04,963
+00:05:04,631 --> 00:05:07,813
 and you can't take a cut
 of the tax that it saves.
 
 92
-00:05:06,513 --> 00:05:08,577
+00:05:09,363 --> 00:05:11,427
 So here's what changed.
 
 93
-00:05:08,577 --> 00:05:14,977
+00:05:11,427 --> 00:05:17,827
 The AICPA weighs threats against
 safeguards, and the SEC draws hard lines.
 
 94
-00:05:15,137 --> 00:05:18,434
+00:05:17,987 --> 00:05:21,284
 For a private client, you
 can do many extra services,
 
 95
-00:05:18,434 --> 00:05:21,457
+00:05:21,284 --> 00:05:24,307
 as long as management makes the decisions.
 
 96
-00:05:21,457 --> 00:05:26,097
+00:05:24,307 --> 00:05:28,947
 For a public one, there are nine
 kinds that you can't do at all.
 
 97
-00:05:26,097 --> 00:05:30,417
+00:05:28,947 --> 00:05:33,267
 And for the rest, a private company
 doesn't need a committee's approval.
 
 98
-00:05:30,417 --> 00:05:34,017
+00:05:33,267 --> 00:05:36,867
 A public one does, and it comes first.
 
 99
-00:05:34,017 --> 00:05:35,697
+00:05:36,867 --> 00:05:38,547
 There's one more thing.
 
 100
-00:05:35,697 --> 00:05:40,977
+00:05:38,547 --> 00:05:43,827
 The AICPA doesn't make you
 do this, but the PCAOB does.
 
 101
-00:05:40,977 --> 00:05:44,665
+00:05:43,827 --> 00:05:47,515
 Before you take the job, and at
 least once a year after that,
 
 102
-00:05:44,665 --> 00:05:49,008
+00:05:47,515 --> 00:05:51,858
 you tell the audit committee in writing
 about anything that might affect
 
 103
-00:05:49,008 --> 00:05:50,479
+00:05:51,858 --> 00:05:53,329
 your independence.
 
 104
-00:05:52,029 --> 00:05:53,381
+00:05:54,879 --> 00:05:56,231
 Here's one from the book.
 
 105
-00:05:53,381 --> 00:05:57,061
+00:05:56,231 --> 00:05:59,911
 The client is Polar, and it's an issuer.
 
 106
-00:05:57,061 --> 00:05:59,221
+00:05:59,911 --> 00:06:02,071
 That's the word for a public company.
 
 107
-00:05:59,461 --> 00:06:03,861
+00:06:02,311 --> 00:06:06,711
 The audit committee is happy to
 approve anything that the rules allow.
 
 108
-00:06:04,021 --> 00:06:07,941
+00:06:06,871 --> 00:06:10,791
 Go through the list, and ask why
 each service might be on it.
 
 109
-00:06:08,101 --> 00:06:10,785
+00:06:10,951 --> 00:06:13,635
 Stop the video here, and work it out.
 
 110
-00:06:19,485 --> 00:06:21,888
+00:06:22,335 --> 00:06:24,738
 A new ledger system is on the list.
 
 111
-00:06:21,888 --> 00:06:25,968
+00:06:24,738 --> 00:06:28,818
 The firm would build it, and then it
 would audit what comes out of it.
 
 112
-00:06:26,128 --> 00:06:30,288
+00:06:28,978 --> 00:06:33,138
 Valuing the assets that it bought is
 on the list, for the same reason.
 
 113
-00:06:30,288 --> 00:06:33,168
+00:06:33,138 --> 00:06:36,018
 The firm would be auditing its own number.
 
 114
-00:06:33,168 --> 00:06:35,408
+00:06:36,018 --> 00:06:38,258
 And so is internal audit.
 
 115
-00:06:35,408 --> 00:06:38,608
+00:06:38,258 --> 00:06:41,458
 For a private company,
 some of it could work.
 
 116
-00:06:38,608 --> 00:06:40,353
+00:06:41,458 --> 00:06:43,203
 For Polar, none of it does,
 
 117
-00:06:40,353 --> 00:06:43,808
+00:06:43,203 --> 00:06:46,658
 and the committee's approval
 doesn't change that.
 
 118
-00:06:43,968 --> 00:06:47,088
+00:06:46,818 --> 00:06:49,938
 But corporate tax returns
 aren't on the list.
 
 119
-00:06:47,088 --> 00:06:51,184
+00:06:49,938 --> 00:06:54,034
 So the auditor can prepare them,
 once the committee has approved it.
 
 120
-00:06:52,734 --> 00:06:56,559
+00:06:55,584 --> 00:06:59,409
 So when the client's a public
 company, check the list first,
 
 121
-00:06:56,559 --> 00:06:58,651
+00:06:59,409 --> 00:07:01,501
 and then ask the committee.
 
 122
-00:06:58,811 --> 00:07:03,495
+00:07:01,661 --> 00:07:06,345
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 123
-00:07:03,495 --> 00:07:06,251
+00:07:06,345 --> 00:07:09,101
 and a simulation on these services.
 
 124
-00:07:06,251 --> 00:07:10,091
+00:07:09,101 --> 00:07:12,941
 In the next video, it's not
 the work that has to stop.
 
 125
-00:07:10,091 --> 00:07:11,612
+00:07:12,941 --> 00:07:14,461
 It's the person.
 
 126
-00:07:11,612 --> 00:07:14,519
+00:07:14,461 --> 00:07:17,369
 We'll see when a partner
 has to leave the audit,
 
 127
-00:07:14,519 --> 00:07:18,972
+00:07:17,369 --> 00:07:21,821
 and what happens when somebody on the
 team goes to work for the client.
 
 128
-00:07:18,972 --> 00:07:20,030
+00:07:21,821 --> 00:07:22,880
 See you there.

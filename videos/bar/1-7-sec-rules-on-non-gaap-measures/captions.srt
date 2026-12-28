@@ -1,789 +1,789 @@
 1
-00:00:03,000 --> 00:00:06,634
+00:00:05,850 --> 00:00:09,484
 In May 2018, ADT, the
 home security company,
 
 2
-00:00:06,634 --> 00:00:10,105
+00:00:09,484 --> 00:00:12,955
 put out its results for the first quarter.
 
 3
-00:00:10,105 --> 00:00:16,425
+00:00:12,955 --> 00:00:19,275
 The headline gave one number, adjusted
 EBITDA, and said that it was up 7%.
 
 4
-00:00:16,425 --> 00:00:18,985
+00:00:19,275 --> 00:00:21,835
 Next came nine highlights.
 
 5
-00:00:18,985 --> 00:00:20,425
+00:00:21,835 --> 00:00:23,275
 And the net loss?
 
 6
-00:00:20,425 --> 00:00:23,305
+00:00:23,275 --> 00:00:26,155
 You had to read down to
 the second paragraph.
 
 7
-00:00:23,305 --> 00:00:31,465
+00:00:26,155 --> 00:00:34,315
 ADT had lost $157 million, up
 from $141 million a year earlier.
 
 8
-00:00:31,465 --> 00:00:34,025
+00:00:34,315 --> 00:00:36,875
 The sixth paragraph had it, too.
 
 9
-00:00:35,575 --> 00:00:38,855
+00:00:38,425 --> 00:00:41,705
 The SEC found that this broke its rules.
 
 10
-00:00:38,855 --> 00:00:42,142
+00:00:41,705 --> 00:00:44,992
 ADT agreed to pay a $100,000 penalty,
 
 11
-00:00:42,142 --> 00:00:45,895
+00:00:44,992 --> 00:00:48,745
 without admitting or denying the findings.
 
 12
-00:00:45,895 --> 00:00:49,815
+00:00:48,745 --> 00:00:52,665
 Now, the order doesn't say that
 any of those numbers was wrong.
 
 13
-00:00:49,815 --> 00:00:53,575
+00:00:52,665 --> 00:00:56,405
 It says that the net loss
 didn't get equal billing.
 
 14
-00:00:55,125 --> 00:00:58,462
+00:00:57,955 --> 00:01:01,336
 In this video, we'll mark up
 a draft release together,
 
 15
-00:00:58,462 --> 00:01:03,231
+00:01:01,336 --> 00:01:06,161
 one rule at a time, and you'll see
 what the SEC won't let a company say.
 
 16
-00:01:04,781 --> 00:01:08,209
+00:01:07,711 --> 00:01:11,139
 Here's a draft from Polar
 Inc., a public company.
 
 17
-00:01:08,209 --> 00:01:11,129
+00:01:11,139 --> 00:01:14,059
 The same words will go
 in its annual report,
 
 18
-00:01:11,129 --> 00:01:14,369
+00:01:14,059 --> 00:01:17,299
 so we'll hold them to
 all of the SEC's rules.
 
 19
-00:01:14,369 --> 00:01:19,249
+00:01:17,299 --> 00:01:22,179
 Polar says that it had record
 EBITDA, of $39 million.
 
 20
-00:01:19,249 --> 00:01:21,649
+00:01:22,179 --> 00:01:24,579
 It gives a cash flow figure per share.
 
 21
-00:01:21,649 --> 00:01:23,489
+00:01:24,579 --> 00:01:26,419
 It tells you what it left out.
 
 22
-00:01:23,489 --> 00:01:27,649
+00:01:26,419 --> 00:01:30,579
 And at the bottom, there's
 net income, of $9 million.
 
 23
-00:01:27,889 --> 00:01:31,169
+00:01:30,819 --> 00:01:34,099
 Every number here comes
 from Polar's own books.
 
 24
-00:01:31,409 --> 00:01:36,449
+00:01:34,339 --> 00:01:39,379
 But five things on this page break
 a rule, or could mislead somebody.
 
 25
-00:01:36,449 --> 00:01:39,169
+00:01:39,379 --> 00:01:42,099
 And a few things that
 should be on it aren't.
 
 26
-00:01:39,329 --> 00:01:41,891
+00:01:42,259 --> 00:01:44,821
 See how many you can find
 before we get to them.
 
 27
-00:01:43,441 --> 00:01:46,234
+00:01:46,371 --> 00:01:49,164
 Start where ADT went wrong.
 
 28
-00:01:46,394 --> 00:01:51,834
+00:01:49,324 --> 00:01:54,764
 The headline is about EBITDA, and net
 income waits until the last line.
 
 29
-00:01:51,834 --> 00:01:55,274
+00:01:54,764 --> 00:01:58,204
 The rule is equal or greater prominence.
 
 30
-00:01:55,274 --> 00:01:58,554
+00:01:58,204 --> 00:02:01,484
 Polar is allowed to use a
 number that isn't GAAP.
 
 31
-00:01:58,554 --> 00:02:03,434
+00:02:01,484 --> 00:02:06,364
 But the GAAP number that goes with it
 has to be at least as easy to find.
 
 32
-00:02:03,434 --> 00:02:05,674
+00:02:06,364 --> 00:02:08,604
 So which GAAP number is that?
 
 33
-00:02:05,674 --> 00:02:08,474
+00:02:08,604 --> 00:02:11,404
 It's the one that's most
 directly comparable.
 
 34
-00:02:08,474 --> 00:02:10,994
+00:02:11,404 --> 00:02:13,924
 For EBITDA, that's net income.
 
 35
-00:02:10,994 --> 00:02:15,434
+00:02:13,924 --> 00:02:18,364
 It isn't operating income, because
 EBITDA starts from net income.
 
 36
-00:02:15,434 --> 00:02:18,994
+00:02:18,364 --> 00:02:21,924
 For free cash flow, it's
 cash flow from operations.
 
 37
-00:02:18,994 --> 00:02:21,816
+00:02:21,924 --> 00:02:24,746
 So Polar's new headline
 will be about net income,
 
 38
-00:02:21,816 --> 00:02:24,417
+00:02:24,746 --> 00:02:27,347
 and the other number can come after it.
 
 39
-00:02:25,967 --> 00:02:27,885
+00:02:28,897 --> 00:02:30,815
 Next, the name.
 
 40
-00:02:27,885 --> 00:02:31,466
+00:02:30,815 --> 00:02:34,396
 In the last video, we built
 EBITDA from net income,
 
 41
-00:02:31,466 --> 00:02:33,645
+00:02:34,396 --> 00:02:36,575
 so let's do that for Polar.
 
 42
-00:02:33,645 --> 00:02:36,125
+00:02:36,575 --> 00:02:39,055
 $9 million of net income.
 
 43
-00:02:36,125 --> 00:02:39,485
+00:02:39,055 --> 00:02:42,415
 Add back $7 million of taxes and interest,
 
 44
-00:02:39,485 --> 00:02:45,485
+00:02:42,415 --> 00:02:48,415
 and 14 of depreciation and
 amortization, and we're at $30 million.
 
 45
-00:02:45,485 --> 00:02:49,645
+00:02:48,415 --> 00:02:52,575
 There aren't any letters left in
 the name, so we have to stop.
 
 46
-00:02:49,645 --> 00:02:51,965
+00:02:52,575 --> 00:02:54,895
 But Polar kept going.
 
 47
-00:02:51,965 --> 00:02:56,602
+00:02:54,895 --> 00:02:59,532
 It added back a restructuring charge
 and its advertising, got to 39,
 
 48
-00:02:56,602 --> 00:02:59,005
+00:02:59,532 --> 00:03:01,935
 and called that EBITDA.
 
 49
-00:02:59,165 --> 00:03:00,605
+00:03:02,095 --> 00:03:03,535
 It can't.
 
 50
-00:03:00,605 --> 00:03:05,405
+00:03:03,535 --> 00:03:08,335
 If a measure is called EBITDA, it has
 to be exactly what the letters say.
 
 51
-00:03:05,565 --> 00:03:08,845
+00:03:08,495 --> 00:03:11,775
 Polar can make another adjustment
 if it has a good reason.
 
 52
-00:03:08,845 --> 00:03:11,285
+00:03:11,775 --> 00:03:14,215
 But then the measure needs another name,
 
 53
-00:03:11,285 --> 00:03:14,441
+00:03:14,215 --> 00:03:17,371
 and the usual one is adjusted EBITDA.
 
 54
-00:03:15,991 --> 00:03:18,457
+00:03:18,921 --> 00:03:21,387
 We've changed the headline and the name.
 
 55
-00:03:18,457 --> 00:03:20,217
+00:03:21,387 --> 00:03:23,147
 Now look at the next line.
 
 56
-00:03:20,217 --> 00:03:22,377
+00:03:23,147 --> 00:03:25,307
 Free cash flow per share.
 
 57
-00:03:22,537 --> 00:03:25,177
+00:03:25,467 --> 00:03:28,107
 Free cash flow is a liquidity measure.
 
 58
-00:03:25,177 --> 00:03:27,897
+00:03:28,107 --> 00:03:30,827
 It's about cash, not about profit.
 
 59
-00:03:27,897 --> 00:03:30,963
+00:03:30,827 --> 00:03:33,893
 And a liquidity measure
 can't be given per share,
 
 60
-00:03:30,963 --> 00:03:34,857
+00:03:33,893 --> 00:03:37,787
 no matter where Polar puts it
 or how well it explains it.
 
 61
-00:03:35,017 --> 00:03:41,657
+00:03:37,947 --> 00:03:44,587
 $1.10 a share looks a lot like earnings
 per share, and it isn't earnings.
 
 62
-00:03:41,657 --> 00:03:44,057
+00:03:44,587 --> 00:03:46,987
 Adjusted net income is different.
 
 63
-00:03:44,057 --> 00:03:48,217
+00:03:46,987 --> 00:03:51,147
 It's a performance measure, so
 giving it per share can be fine.
 
 64
-00:03:48,217 --> 00:03:52,816
+00:03:51,147 --> 00:03:55,746
 So the per share goes, and Polar
 just gives its free cash flow,
 
 65
-00:03:52,816 --> 00:03:56,657
+00:03:55,746 --> 00:03:59,587
 $11 million, after its
 cash flow from operations.
 
 66
-00:03:58,207 --> 00:04:01,699
+00:04:01,137 --> 00:04:04,629
 Next, there's a phrase
 that you see all the time.
 
 67
-00:04:01,699 --> 00:04:04,499
+00:04:04,629 --> 00:04:07,429
 A one-time restructuring charge.
 
 68
-00:04:04,499 --> 00:04:05,619
+00:04:07,429 --> 00:04:08,549
 Is it, though?
 
 69
-00:04:05,779 --> 00:04:09,579
+00:04:08,709 --> 00:04:12,509
 Polar's $5 million charge is in Year 2.
 
 70
-00:04:09,579 --> 00:04:11,539
+00:04:12,509 --> 00:04:14,469
 So look back two years.
 
 71
-00:04:11,539 --> 00:04:14,899
+00:04:14,469 --> 00:04:17,829
 Polar had a restructuring
 charge in Year 1, too.
 
 72
-00:04:14,899 --> 00:04:16,899
+00:04:17,829 --> 00:04:19,829
 Then look ahead two years.
 
 73
-00:04:16,899 --> 00:04:19,139
+00:04:19,829 --> 00:04:22,069
 Is another one reasonably likely?
 
 74
-00:04:19,299 --> 00:04:21,131
+00:04:22,229 --> 00:04:24,061
 If either answer is yes,
 
 75
-00:04:21,131 --> 00:04:25,674
+00:04:24,061 --> 00:04:28,604
 then in a filing Polar can't
 leave the charge out and call it
 
 76
-00:04:25,674 --> 00:04:28,739
+00:04:28,604 --> 00:04:31,669
 non-recurring, infrequent, or unusual.
 
 77
-00:04:28,739 --> 00:04:31,459
+00:04:31,669 --> 00:04:34,389
 And this is the part that the exam likes.
 
 78
-00:04:31,459 --> 00:04:34,179
+00:04:34,389 --> 00:04:37,109
 The rule is about what you call it.
 
 79
-00:04:34,179 --> 00:04:37,459
+00:04:37,109 --> 00:04:40,389
 Polar can still leave the
 charge out of adjusted EBITDA.
 
 80
-00:04:37,459 --> 00:04:40,647
+00:04:40,389 --> 00:04:43,577
 It just can't tell you
 that it only happens once.
 
 81
-00:04:42,197 --> 00:04:47,231
+00:04:45,127 --> 00:04:50,161
 Now a release can pass all of those
 rules and still be misleading.
 
 82
-00:04:47,231 --> 00:04:49,871
+00:04:50,161 --> 00:04:52,801
 So let's go through what Polar changed.
 
 83
-00:04:49,871 --> 00:04:52,671
+00:04:52,801 --> 00:04:55,601
 The restructuring charge can stay out.
 
 84
-00:04:52,671 --> 00:04:54,791
+00:04:55,601 --> 00:04:57,721
 But look at the advertising.
 
 85
-00:04:54,791 --> 00:04:59,591
+00:04:57,721 --> 00:05:02,521
 Polar pays for that in cash, every
 year, just to run the business.
 
 86
-00:04:59,591 --> 00:05:03,481
+00:05:02,521 --> 00:05:06,411
 The SEC staff says that taking
 out a normal, recurring,
 
 87
-00:05:03,481 --> 00:05:07,298
+00:05:06,411 --> 00:05:10,228
 cash operating expense can
 make a measure misleading.
 
 88
-00:05:07,298 --> 00:05:09,311
+00:05:10,228 --> 00:05:12,241
 So we don't add it back.
 
 89
-00:05:09,311 --> 00:05:12,311
+00:05:12,241 --> 00:05:15,241
 And here's something that
 the release never mentions.
 
 90
-00:05:12,311 --> 00:05:14,666
+00:05:15,241 --> 00:05:17,596
 Polar sold a warehouse this year,
 
 91
-00:05:14,666 --> 00:05:18,151
+00:05:17,596 --> 00:05:21,081
 and there's a $6 million
 gain in its net income.
 
 92
-00:05:18,151 --> 00:05:22,391
+00:05:21,081 --> 00:05:25,321
 So it took out the charge that hurt,
 and it kept the gain that helped.
 
 93
-00:05:22,391 --> 00:05:23,991
+00:05:25,321 --> 00:05:26,921
 That's one-sided.
 
 94
-00:05:23,991 --> 00:05:26,631
+00:05:26,921 --> 00:05:29,561
 If one goes, they both go.
 
 95
-00:05:26,631 --> 00:05:30,124
+00:05:29,561 --> 00:05:33,054
 So adjusted EBITDA isn't $39 million.
 
 96
-00:05:30,124 --> 00:05:31,991
+00:05:33,054 --> 00:05:34,921
 It's 29.
 
 97
-00:05:33,541 --> 00:05:35,248
+00:05:36,471 --> 00:05:38,178
 One more for the exam.
 
 98
-00:05:35,248 --> 00:05:37,363
+00:05:38,178 --> 00:05:40,293
 A company can take an amount out,
 
 99
-00:05:37,363 --> 00:05:40,181
+00:05:40,293 --> 00:05:43,111
 but it shouldn't make
 up its own accounting.
 
 100
-00:05:40,181 --> 00:05:44,181
+00:05:43,111 --> 00:05:47,111
 Say that it sells a three-year
 subscription for $36.
 
 101
-00:05:44,181 --> 00:05:47,141
+00:05:47,111 --> 00:05:50,071
 GAAP spreads the revenue
 over the three years.
 
 102
-00:05:47,141 --> 00:05:51,211
+00:05:50,071 --> 00:05:54,141
 If "adjusted revenue" counts all of
 it on the day that the bill goes out,
 
 103
-00:05:51,211 --> 00:05:53,467
+00:05:54,141 --> 00:05:56,397
 the staff can call that misleading, too,
 
 104
-00:05:53,467 --> 00:05:55,737
+00:05:56,397 --> 00:05:58,667
 no matter how well it's explained.
 
 105
-00:05:57,287 --> 00:05:59,914
+00:06:00,217 --> 00:06:02,844
 Here's the release with everything fixed.
 
 106
-00:05:59,914 --> 00:06:02,873
+00:06:02,844 --> 00:06:05,803
 Net income leads, and free cash flow comes
 
 107
-00:06:02,873 --> 00:06:05,434
+00:06:05,803 --> 00:06:08,364
 after cash flow from operations.
 
 108
-00:06:05,434 --> 00:06:09,514
+00:06:08,364 --> 00:06:12,444
 Then there's the first thing that
 was missing, the reconciliation.
 
 109
-00:06:09,514 --> 00:06:14,394
+00:06:12,444 --> 00:06:17,324
 It starts at net income, $9
 million, and it shows every step.
 
 110
-00:06:14,394 --> 00:06:17,514
+00:06:17,324 --> 00:06:20,444
 Taxes, interest, depreciation.
 
 111
-00:06:17,514 --> 00:06:20,234
+00:06:20,444 --> 00:06:23,164
 The charge comes out,
 and so does the gain.
 
 112
-00:06:20,474 --> 00:06:24,074
+00:06:23,404 --> 00:06:27,004
 Now you can see where the
 $29 million comes from.
 
 113
-00:06:24,074 --> 00:06:26,794
+00:06:27,004 --> 00:06:29,724
 Its name is adjusted EBITDA.
 
 114
-00:06:26,794 --> 00:06:30,074
+00:06:29,724 --> 00:06:33,004
 Nothing is per share, and
 nothing is "one-time."
 
 115
-00:06:30,074 --> 00:06:32,394
+00:06:33,004 --> 00:06:35,324
 And the adjustments go both ways.
 
 116
-00:06:32,394 --> 00:06:35,274
+00:06:35,324 --> 00:06:38,204
 The last thing that was
 missing is the reason.
 
 117
-00:06:35,274 --> 00:06:38,119
+00:06:38,204 --> 00:06:41,049
 In a sentence or two, why
 does management think
 
 118
-00:06:38,119 --> 00:06:40,314
+00:06:41,049 --> 00:06:43,244
 that this number helps investors?
 
 119
-00:06:40,314 --> 00:06:43,978
+00:06:43,244 --> 00:06:46,908
 If Polar can't answer that,
 maybe it shouldn't be in here.
 
 120
-00:06:45,528 --> 00:06:46,371
+00:06:48,458 --> 00:06:49,301
 One more thing.
 
 121
-00:06:46,371 --> 00:06:49,811
+00:06:49,301 --> 00:06:52,741
 Not every rule applies everywhere.
 
 122
-00:06:50,051 --> 00:06:53,183
+00:06:52,981 --> 00:06:56,113
 Say that Polar puts
 adjusted EBITDA on a slide,
 
 123
-00:06:53,183 --> 00:06:55,491
+00:06:56,113 --> 00:06:58,421
 and posts it on its website.
 
 124
-00:06:55,491 --> 00:06:59,091
+00:06:58,421 --> 00:07:02,021
 That's public, so Regulation G applies.
 
 125
-00:06:59,091 --> 00:07:02,382
+00:07:02,021 --> 00:07:05,312
 Polar needs the GAAP number
 and a reconciliation,
 
 126
-00:07:02,382 --> 00:07:04,691
+00:07:05,312 --> 00:07:07,621
 and it can't mislead anybody.
 
 127
-00:07:04,931 --> 00:07:08,451
+00:07:07,861 --> 00:07:11,381
 But the prominence rule
 isn't in Regulation G.
 
 128
-00:07:08,451 --> 00:07:11,891
+00:07:11,381 --> 00:07:14,821
 When it furnishes an earnings
 release on Form 8-K,
 
 129
-00:07:11,891 --> 00:07:15,571
+00:07:14,821 --> 00:07:18,501
 it also needs equal
 prominence and a reason.
 
 130
-00:07:15,571 --> 00:07:19,491
+00:07:18,501 --> 00:07:22,421
 Those come from Item
 10(e) of Regulation S-K.
 
 131
-00:07:19,491 --> 00:07:24,851
+00:07:22,421 --> 00:07:27,781
 And a filing, such as the 10-K,
 has to meet all of Item 10(e).
 
 132
-00:07:24,851 --> 00:07:28,691
+00:07:27,781 --> 00:07:31,621
 That's where the limits on calling
 something non-recurring come in.
 
 133
-00:07:28,851 --> 00:07:31,651
+00:07:31,781 --> 00:07:34,581
 One place is always off limits.
 
 134
-00:07:31,651 --> 00:07:34,003
+00:07:34,581 --> 00:07:36,933
 You can't put a non-GAAP number in the
 
 135
-00:07:34,003 --> 00:07:36,635
+00:07:36,933 --> 00:07:39,565
 financial statements or in the notes.
 
 136
-00:07:38,185 --> 00:07:43,305
+00:07:41,115 --> 00:07:46,235
 So when a question shows you an
 adjusted number, ask five things.
 
 137
-00:07:43,305 --> 00:07:44,905
+00:07:46,235 --> 00:07:47,835
 Where's the GAAP number?
 
 138
-00:07:44,905 --> 00:07:47,865
+00:07:47,835 --> 00:07:50,795
 It has to be at least as easy to find.
 
 139
-00:07:47,865 --> 00:07:49,385
+00:07:50,795 --> 00:07:52,315
 Does the name fit?
 
 140
-00:07:49,385 --> 00:07:52,185
+00:07:52,315 --> 00:07:55,115
 EBITDA is only what the letters say.
 
 141
-00:07:52,185 --> 00:07:53,625
+00:07:55,115 --> 00:07:56,555
 Is it per share?
 
 142
-00:07:53,625 --> 00:07:55,625
+00:07:56,555 --> 00:07:58,555
 Not if it's a liquidity measure.
 
 143
-00:07:55,785 --> 00:07:57,065
+00:07:58,715 --> 00:07:59,995
 What came out?
 
 144
-00:07:57,065 --> 00:07:59,750
+00:07:59,995 --> 00:08:02,680
 Not the normal cash costs of the business,
 
 145
-00:07:59,750 --> 00:08:02,585
+00:08:02,680 --> 00:08:05,515
 and if charges come out, gains do, too.
 
 146
-00:08:02,745 --> 00:08:04,825
+00:08:05,675 --> 00:08:07,755
 And can a reader check it?
 
 147
-00:08:04,825 --> 00:08:07,157
+00:08:07,755 --> 00:08:10,087
 There has to be a reconciliation,
 
 148
-00:08:07,157 --> 00:08:10,781
+00:08:10,087 --> 00:08:13,711
 and in anything that goes
 to the SEC, a reason.
 
 149
-00:08:12,331 --> 00:08:14,403
+00:08:15,261 --> 00:08:17,333
 Now try one from the book.
 
 150
-00:08:14,403 --> 00:08:17,690
+00:08:17,333 --> 00:08:20,620
 Grizzly Industries is
 writing its annual report,
 
 151
-00:08:17,690 --> 00:08:21,123
+00:08:20,620 --> 00:08:24,053
 and it has four ways to
 show a non-GAAP number.
 
 152
-00:08:21,123 --> 00:08:24,523
+00:08:24,053 --> 00:08:27,453
 It's already doing the easy
 parts right for all of them.
 
 153
-00:08:24,523 --> 00:08:26,883
+00:08:27,453 --> 00:08:29,813
 Only one of the four is allowed.
 
 154
-00:08:26,883 --> 00:08:29,324
+00:08:29,813 --> 00:08:32,254
 Stop the video here, and work it out.
 
 155
-00:08:38,024 --> 00:08:43,113
+00:08:40,954 --> 00:08:46,043
 Every one of them has the GAAP number,
 a reconciliation, and a reason.
 
 156
-00:08:43,113 --> 00:08:45,673
+00:08:46,043 --> 00:08:48,603
 So we have to look for something else.
 
 157
-00:08:45,673 --> 00:08:47,193
+00:08:48,603 --> 00:08:50,123
 Is it per share?
 
 158
-00:08:47,193 --> 00:08:49,513
+00:08:50,123 --> 00:08:52,443
 Free cash flow per share is out.
 
 159
-00:08:49,513 --> 00:08:52,653
+00:08:52,443 --> 00:08:55,583
 It comes after operating
 cash flow, which is good,
 
 160
-00:08:52,653 --> 00:08:54,473
+00:08:55,583 --> 00:08:57,403
 but that doesn't save it.
 
 161
-00:08:54,473 --> 00:08:55,913
+00:08:57,403 --> 00:08:58,843
 Does the name fit?
 
 162
-00:08:55,913 --> 00:08:59,862
+00:08:58,843 --> 00:09:02,792
 A measure called EBITDA that also
 leaves out restructuring charges
 
 163
-00:08:59,862 --> 00:09:01,673
+00:09:02,792 --> 00:09:04,603
 doesn't stop at the letters.
 
 164
-00:09:01,673 --> 00:09:03,433
+00:09:04,603 --> 00:09:06,363
 It needs another name.
 
 165
-00:09:03,433 --> 00:09:05,033
+00:09:06,363 --> 00:09:07,963
 And where is it?
 
 166
-00:09:05,033 --> 00:09:09,753
+00:09:07,963 --> 00:09:12,683
 Adjusted net income is fine in
 MD&A, but not in the notes.
 
 167
-00:09:09,753 --> 00:09:14,153
+00:09:12,683 --> 00:09:17,083
 That leaves adjusted EBITDA,
 presented after net income.
 
 168
-00:09:14,153 --> 00:09:17,439
+00:09:17,083 --> 00:09:20,369
 The name is honest, and the
 GAAP number goes first.
 
 169
-00:09:18,989 --> 00:09:22,669
+00:09:21,919 --> 00:09:25,599
 So the SEC doesn't ban adjusted numbers.
 
 170
-00:09:22,669 --> 00:09:25,069
+00:09:25,599 --> 00:09:27,999
 It wants you to see the real one first,
 
 171
-00:09:25,069 --> 00:09:27,629
+00:09:27,999 --> 00:09:30,559
 and to be able to check the other one.
 
 172
-00:09:27,629 --> 00:09:30,337
+00:09:30,559 --> 00:09:33,267
 The full chapter is free on cpabear.com,
 
 173
-00:09:30,337 --> 00:09:33,549
+00:09:33,267 --> 00:09:36,479
 along with practice
 questions on all of this.
 
 174
-00:09:33,549 --> 00:09:38,020
+00:09:36,479 --> 00:09:40,950
 In the next video, we'll look at
 measures with no dollar signs in them,
 
 175
-00:09:38,020 --> 00:09:39,697
+00:09:40,950 --> 00:09:42,627
 such as hours of training,
 
 176
-00:09:39,697 --> 00:09:43,069
+00:09:42,627 --> 00:09:45,999
 and see how a balanced
 scorecard ties them to profit.
 
 177
-00:09:43,069 --> 00:09:44,111
+00:09:45,999 --> 00:09:47,041
 See you there.

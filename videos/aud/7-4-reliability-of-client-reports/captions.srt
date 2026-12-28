@@ -1,645 +1,645 @@
 1
-00:00:03,000 --> 00:00:06,400
+00:00:05,850 --> 00:00:09,250
 The controller at Panda
 Industries hands you a schedule.
 
 2
-00:00:06,400 --> 00:00:07,902
+00:00:09,250 --> 00:00:10,752
 Panda rents 40 stores,
 
 3
-00:00:07,902 --> 00:00:12,735
+00:00:10,752 --> 00:00:15,585
 and the controller says that an AI
 tool read the leases and put the whole
 
 4
-00:00:12,735 --> 00:00:14,840
+00:00:15,585 --> 00:00:17,690
 thing together in four minutes.
 
 5
-00:00:14,840 --> 00:00:17,560
+00:00:17,690 --> 00:00:20,410
 It's neat, and it adds up.
 
 6
-00:00:17,560 --> 00:00:20,840
+00:00:20,410 --> 00:00:23,690
 The lease liability is $9 million.
 
 7
-00:00:20,840 --> 00:00:25,680
+00:00:23,690 --> 00:00:28,530
 You check the general ledger,
 and there it is, $9 million.
 
 8
-00:00:25,680 --> 00:00:27,760
+00:00:28,530 --> 00:00:30,610
 It agrees to the dollar.
 
 9
-00:00:27,760 --> 00:00:30,040
+00:00:30,610 --> 00:00:32,890
 That feels like evidence, doesn't it?
 
 10
-00:00:30,040 --> 00:00:33,520
+00:00:32,890 --> 00:00:36,370
 But then you ask where the
 number in the ledger came from.
 
 11
-00:00:33,520 --> 00:00:36,680
+00:00:36,370 --> 00:00:39,530
 And somebody made that
 entry from this schedule.
 
 12
-00:00:36,680 --> 00:00:38,600
+00:00:39,530 --> 00:00:41,450
 So of course they agree.
 
 13
-00:00:38,600 --> 00:00:42,240
+00:00:41,450 --> 00:00:45,090
 All you've done is check the
 schedule against itself.
 
 14
-00:00:43,790 --> 00:00:47,113
+00:00:46,640 --> 00:00:49,963
 In this video, we'll run four
 checks on this schedule,
 
 15
-00:00:47,113 --> 00:00:49,808
+00:00:49,963 --> 00:00:52,658
 and one of them will change the audit.
 
 16
-00:00:51,358 --> 00:00:54,861
+00:00:54,208 --> 00:00:57,711
 It doesn't matter if a
 report comes from a person,
 
 17
-00:00:54,861 --> 00:00:56,989
+00:00:57,711 --> 00:00:59,839
 a system, or an AI tool.
 
 18
-00:00:56,989 --> 00:00:59,549
+00:00:59,839 --> 00:01:02,399
 You ask the same four questions.
 
 19
-00:00:59,709 --> 00:01:02,749
+00:01:02,559 --> 00:01:05,599
 Is it complete, or is something missing?
 
 20
-00:01:02,749 --> 00:01:06,189
+00:01:05,599 --> 00:01:09,039
 Is it accurate, or is
 something in it wrong?
 
 21
-00:01:06,349 --> 00:01:07,949
+00:01:09,199 --> 00:01:10,799
 Is it authentic?
 
 22
-00:01:07,949 --> 00:01:10,022
+00:01:10,799 --> 00:01:12,872
 Is it really what it claims to be,
 
 23
-00:01:10,022 --> 00:01:12,989
+00:01:12,872 --> 00:01:15,839
 or has somebody made it up, or changed it?
 
 24
-00:01:12,989 --> 00:01:17,469
+00:01:15,839 --> 00:01:20,319
 And could management have
 shaped it, on purpose or not?
 
 25
-00:01:17,629 --> 00:01:21,869
+00:01:20,479 --> 00:01:24,719
 That last one is called
 susceptibility to management bias.
 
 26
-00:01:21,869 --> 00:01:23,809
+00:01:24,719 --> 00:01:26,659
 Let's take them one at a time.
 
 27
-00:01:25,359 --> 00:01:26,870
+00:01:28,209 --> 00:01:29,720
 Start with the count.
 
 28
-00:01:27,030 --> 00:01:30,150
+00:01:29,880 --> 00:01:33,000
 Panda has 40 signed leases on file.
 
 29
-00:01:30,150 --> 00:01:32,470
+00:01:33,000 --> 00:01:35,320
 How many of them did the tool read?
 
 30
-00:01:32,470 --> 00:01:33,910
+00:01:35,320 --> 00:01:36,760
 You don't guess.
 
 31
-00:01:33,910 --> 00:01:36,310
+00:01:36,760 --> 00:01:39,160
 You look at the tool's own log.
 
 32
-00:01:36,310 --> 00:01:38,230
+00:01:39,160 --> 00:01:41,080
 It read 38.
 
 33
-00:01:38,230 --> 00:01:41,664
+00:01:41,080 --> 00:01:44,514
 It couldn't read the other 2,
 because one was a bad scan,
 
 34
-00:01:41,664 --> 00:01:44,630
+00:01:44,514 --> 00:01:47,480
 and one had changes written on it by hand.
 
 35
-00:01:44,630 --> 00:01:46,830
+00:01:47,480 --> 00:01:49,680
 A tool can skip a contract like that,
 
 36
-00:01:46,830 --> 00:01:49,270
+00:01:49,680 --> 00:01:52,120
 and the schedule still looks finished.
 
 37
-00:01:49,270 --> 00:01:52,630
+00:01:52,120 --> 00:01:55,480
 Here, somebody noticed,
 and typed those 2 in.
 
 38
-00:01:52,630 --> 00:01:54,870
+00:01:55,480 --> 00:01:57,720
 So all 40 are there.
 
 39
-00:01:54,870 --> 00:01:58,710
+00:01:57,720 --> 00:02:01,560
 But what about a lease that
 nobody ever put in the folder?
 
 40
-00:01:58,710 --> 00:02:02,790
+00:02:01,560 --> 00:02:05,640
 The tool can't tell you about that
 one, and neither can the count.
 
 41
-00:02:02,790 --> 00:02:05,590
+00:02:05,640 --> 00:02:08,440
 But somebody still has to pay the rent.
 
 42
-00:02:05,590 --> 00:02:10,550
+00:02:08,440 --> 00:02:13,400
 So you look at who Panda pays every
 month, and you find 40 landlords.
 
 43
-00:02:10,550 --> 00:02:12,550
+00:02:13,400 --> 00:02:15,400
 All 40 are on the schedule.
 
 44
-00:02:12,550 --> 00:02:14,126
+00:02:15,400 --> 00:02:16,976
 So nothing's missing.
 
 45
-00:02:15,800 --> 00:02:18,749
+00:02:18,650 --> 00:02:21,599
 Next, did the tool read them right?
 
 46
-00:02:18,749 --> 00:02:20,629
+00:02:21,599 --> 00:02:23,479
 It can misread a number.
 
 47
-00:02:20,629 --> 00:02:24,469
+00:02:23,479 --> 00:02:27,319
 It can even come up with one that
 isn't in the contract at all,
 
 48
-00:02:24,469 --> 00:02:27,109
+00:02:27,319 --> 00:02:29,959
 and it'll look just as neat as the others.
 
 49
-00:02:27,109 --> 00:02:31,229
+00:02:29,959 --> 00:02:34,079
 So you pick a sample, and you
 go back to the signed leases.
 
 50
-00:02:31,229 --> 00:02:33,989
+00:02:34,079 --> 00:02:36,839
 Look at the things that
 drive the liability.
 
 51
-00:02:33,989 --> 00:02:35,282
+00:02:36,839 --> 00:02:38,132
 The rent agrees.
 
 52
-00:02:35,282 --> 00:02:36,869
+00:02:38,132 --> 00:02:39,719
 The first term agrees.
 
 53
-00:02:36,869 --> 00:02:39,389
+00:02:39,719 --> 00:02:42,239
 And the option to renew agrees, too.
 
 54
-00:02:39,389 --> 00:02:43,662
+00:02:42,239 --> 00:02:46,512
 Then you take those terms, and the
 number of years that Panda counted,
 
 55
-00:02:43,662 --> 00:02:46,349
+00:02:46,512 --> 00:02:49,199
 and you work out the liability yourself.
 
 56
-00:02:46,349 --> 00:02:50,029
+00:02:49,199 --> 00:02:52,879
 You check 10 leases, and all 10 are right.
 
 57
-00:02:50,029 --> 00:02:52,429
+00:02:52,879 --> 00:02:55,279
 So far, this is a good schedule.
 
 58
-00:02:52,429 --> 00:02:54,496
+00:02:55,279 --> 00:02:57,346
 A lot of people would stop here.
 
 59
-00:02:56,046 --> 00:02:58,871
+00:02:58,896 --> 00:03:01,721
 But is this really what the tool made?
 
 60
-00:02:58,871 --> 00:03:00,871
+00:03:01,721 --> 00:03:03,721
 You didn't get it from the tool.
 
 61
-00:03:00,871 --> 00:03:02,711
+00:03:03,721 --> 00:03:05,561
 You got it from the controller.
 
 62
-00:03:02,871 --> 00:03:07,431
+00:03:05,721 --> 00:03:10,281
 So ask for the tool's own run log,
 and put the two side by side.
 
 63
-00:03:07,431 --> 00:03:11,271
+00:03:10,281 --> 00:03:14,121
 Here's how many years of rent
 the tool counted for each store.
 
 64
-00:03:11,271 --> 00:03:14,924
+00:03:14,121 --> 00:03:17,774
 The tool was set up to count
 the first term and the option.
 
 65
-00:03:14,924 --> 00:03:17,831
+00:03:17,774 --> 00:03:20,681
 And here's what's on the
 schedule that you were given.
 
 66
-00:03:17,831 --> 00:03:19,431
+00:03:20,681 --> 00:03:22,281
 They're not the same.
 
 67
-00:03:19,431 --> 00:03:22,631
+00:03:22,281 --> 00:03:25,481
 Store 7 went from 10 years to 5.
 
 68
-00:03:22,631 --> 00:03:25,991
+00:03:25,481 --> 00:03:28,841
 So did store 14, and so did 31.
 
 69
-00:03:25,991 --> 00:03:31,551
+00:03:28,841 --> 00:03:34,401
 In all, 12 of the 40 leases were
 changed after the tool was finished.
 
 70
-00:03:31,551 --> 00:03:33,831
+00:03:34,401 --> 00:03:36,681
 Now, that's not a forgery.
 
 71
-00:03:33,831 --> 00:03:37,471
+00:03:36,681 --> 00:03:40,321
 The log shows every change,
 and it shows who made it.
 
 72
-00:03:37,471 --> 00:03:39,111
+00:03:40,321 --> 00:03:41,961
 It was the CFO.
 
 73
-00:03:39,111 --> 00:03:41,351
+00:03:41,961 --> 00:03:44,201
 So you know what you're looking at.
 
 74
-00:03:41,351 --> 00:03:43,806
+00:03:44,201 --> 00:03:46,656
 What you don't know is why.
 
 75
-00:03:45,356 --> 00:03:48,078
+00:03:48,206 --> 00:03:50,928
 Are changes like this always wrong?
 
 76
-00:03:48,078 --> 00:03:48,958
+00:03:50,928 --> 00:03:51,808
 No.
 
 77
-00:03:48,958 --> 00:03:53,918
+00:03:51,808 --> 00:03:56,768
 If Panda really plans to leave
 store 7, then 5 years is right.
 
 78
-00:03:53,918 --> 00:03:56,078
+00:03:56,768 --> 00:03:58,928
 So don't look at one change.
 
 79
-00:03:56,078 --> 00:04:00,118
+00:03:58,928 --> 00:04:02,968
 Look at all 12, and ask
 which way they lean.
 
 80
-00:04:00,118 --> 00:04:03,038
+00:04:02,968 --> 00:04:05,888
 Every one of them takes
 out the option to renew.
 
 81
-00:04:03,038 --> 00:04:05,318
+00:04:05,888 --> 00:04:08,168
 Not one goes the other way.
 
 82
-00:04:05,318 --> 00:04:09,958
+00:04:08,168 --> 00:04:12,808
 If you put those options back,
 the liability isn't $9 million.
 
 83
-00:04:09,958 --> 00:04:12,878
+00:04:12,808 --> 00:04:15,728
 It's about $12.8 million.
 
 84
-00:04:12,878 --> 00:04:18,238
+00:04:15,728 --> 00:04:21,088
 And Panda's bank says that its lease
 liability can't go over $10 million.
 
 85
-00:04:18,238 --> 00:04:23,198
+00:04:21,088 --> 00:04:26,048
 So the CFO could change the schedule,
 and had a good reason to want to.
 
 86
-00:04:23,198 --> 00:04:27,838
+00:04:26,048 --> 00:04:30,688
 That's what you're looking for,
 an opportunity and an incentive.
 
 87
-00:04:27,838 --> 00:04:30,958
+00:04:30,688 --> 00:04:33,808
 That doesn't prove that
 anybody did anything wrong.
 
 88
-00:04:30,958 --> 00:04:34,078
+00:04:33,808 --> 00:04:36,928
 But you can't rely on this
 schedule the way it is.
 
 89
-00:04:34,078 --> 00:04:36,849
+00:04:36,928 --> 00:04:39,699
 You take those 12 leases, one at a time,
 
 90
-00:04:36,849 --> 00:04:40,292
+00:04:39,699 --> 00:04:43,142
 and you ask what shows
 that Panda is leaving.
 
 91
-00:04:41,842 --> 00:04:44,464
+00:04:44,692 --> 00:04:47,314
 It won't always be an AI tool.
 
 92
-00:04:44,464 --> 00:04:48,544
+00:04:47,314 --> 00:04:51,394
 Most reports come from a query,
 and somebody wrote the filter.
 
 93
-00:04:48,704 --> 00:04:50,384
+00:04:51,554 --> 00:04:53,234
 So here's one for you.
 
 94
-00:04:50,544 --> 00:04:55,140
+00:04:53,394 --> 00:04:57,990
 You asked for everything that
 customers owe at the end of Year 2,
 
 95
-00:04:55,140 --> 00:04:56,944
+00:04:57,990 --> 00:04:59,794
 and Panda ran this.
 
 96
-00:04:56,944 --> 00:05:00,784
+00:04:59,794 --> 00:05:03,634
 It pulls each customer and its
 balance from the receivables.
 
 97
-00:05:00,784 --> 00:05:04,464
+00:05:03,634 --> 00:05:07,314
 It takes invoices from
 after January 1, Year 2,
 
 98
-00:05:04,464 --> 00:05:07,024
+00:05:07,314 --> 00:05:09,874
 and customers that are marked active.
 
 99
-00:05:07,264 --> 00:05:08,544
+00:05:10,114 --> 00:05:11,394
 What's missing?
 
 100
-00:05:08,544 --> 00:05:10,913
+00:05:11,394 --> 00:05:13,763
 Stop the video here, and work it out.
 
 101
-00:05:18,513 --> 00:05:19,429
+00:05:21,363 --> 00:05:22,279
 Two things.
 
 102
-00:05:19,429 --> 00:05:22,309
+00:05:22,279 --> 00:05:25,159
 The date leaves out January 1.
 
 103
-00:05:22,309 --> 00:05:25,669
+00:05:25,159 --> 00:05:28,519
 But the bigger problem
 is everything before it.
 
 104
-00:05:25,669 --> 00:05:30,389
+00:05:28,519 --> 00:05:33,239
 If a bill from Year 1 still hasn't
 been paid, it's not on your list.
 
 105
-00:05:30,549 --> 00:05:34,707
+00:05:33,399 --> 00:05:37,557
 And the word active leaves out any
 customer that Panda has marked as
 
 106
-00:05:34,707 --> 00:05:37,669
+00:05:37,557 --> 00:05:40,519
 something else, like one
 that's in a dispute.
 
 107
-00:05:37,669 --> 00:05:40,306
+00:05:40,519 --> 00:05:43,156
 Those are the balances
 that you worry about most,
 
 108
-00:05:40,306 --> 00:05:42,789
+00:05:43,156 --> 00:05:45,639
 and they're the ones that disappeared.
 
 109
-00:05:42,789 --> 00:05:44,869
+00:05:45,639 --> 00:05:47,719
 What's left looks great.
 
 110
-00:05:44,869 --> 00:05:48,153
+00:05:47,719 --> 00:05:51,003
 So whenever you get a report,
 ask to see the filter,
 
 111
-00:05:48,153 --> 00:05:51,837
+00:05:51,003 --> 00:05:54,687
 check what happens at the
 edges, and run it yourself.
 
 112
-00:05:53,387 --> 00:05:55,227
+00:05:56,237 --> 00:05:58,077
 So let's put it together.
 
 113
-00:05:55,387 --> 00:05:56,949
+00:05:58,237 --> 00:05:59,799
 For completeness, count,
 
 114
-00:05:56,949 --> 00:06:00,949
+00:05:59,799 --> 00:06:03,799
 and then compare with something
 that comes from somewhere else,
 
 115
-00:06:00,949 --> 00:06:02,667
+00:06:03,799 --> 00:06:05,517
 like the rent payments.
 
 116
-00:06:02,667 --> 00:06:06,587
+00:06:05,517 --> 00:06:09,437
 For accuracy, go back
 to the original papers.
 
 117
-00:06:06,587 --> 00:06:11,707
+00:06:09,437 --> 00:06:14,557
 For authenticity, get what the
 system really produced, and compare.
 
 118
-00:06:11,707 --> 00:06:14,956
+00:06:14,557 --> 00:06:17,806
 And for bias, look at the
 choices that people made,
 
 119
-00:06:14,956 --> 00:06:16,855
+00:06:17,806 --> 00:06:19,705
 and which way they lean.
 
 120
-00:06:18,405 --> 00:06:19,998
+00:06:21,255 --> 00:06:22,848
 Here's one from the chapter.
 
 121
-00:06:20,118 --> 00:06:22,602
+00:06:22,968 --> 00:06:25,452
 It's a report about journal entries,
 
 122
-00:06:22,602 --> 00:06:25,838
+00:06:25,452 --> 00:06:28,688
 and it comes with a filter
 on the posting date.
 
 123
-00:06:25,838 --> 00:06:28,581
+00:06:28,688 --> 00:06:31,431
 Some entries were dated December 31,
 
 124
-00:06:28,581 --> 00:06:31,758
+00:06:31,431 --> 00:06:34,608
 but they weren't posted until January.
 
 125
-00:06:31,758 --> 00:06:34,440
+00:06:34,608 --> 00:06:37,290
 Ask yourself what that
 filter does to them,
 
 126
-00:06:34,440 --> 00:06:37,278
+00:06:37,290 --> 00:06:40,128
 and which of our four questions that is.
 
 127
-00:06:37,438 --> 00:06:39,890
+00:06:40,288 --> 00:06:42,740
 Stop the video here, and work it out.
 
 128
-00:06:48,590 --> 00:06:53,950
+00:06:51,440 --> 00:06:56,800
 The adjustments are dated December
 31, but they were posted in January,
 
 129
-00:06:53,950 --> 00:06:57,310
+00:06:56,800 --> 00:07:00,160
 so a filter on the posting
 date never picks them up.
 
 130
-00:06:57,310 --> 00:06:59,630
+00:07:00,160 --> 00:07:02,480
 The report isn't complete.
 
 131
-00:06:59,630 --> 00:07:01,860
+00:07:02,480 --> 00:07:04,710
 And year-end adjustments are some of the
 
 132
-00:07:01,860 --> 00:07:04,190
+00:07:04,710 --> 00:07:07,040
 entries that you most want to see.
 
 133
-00:07:04,190 --> 00:07:08,590
+00:07:07,040 --> 00:07:11,440
 It's not accuracy, because nothing
 says that an amount is wrong.
 
 134
-00:07:08,590 --> 00:07:09,988
+00:07:11,440 --> 00:07:12,838
 It's not authenticity,
 
 135
-00:07:09,988 --> 00:07:12,784
+00:07:12,838 --> 00:07:15,634
 because posting adjustments
 in January is how
 
 136
-00:07:12,784 --> 00:07:15,070
+00:07:15,634 --> 00:07:17,920
 most companies close their books.
 
 137
-00:07:15,070 --> 00:07:17,950
+00:07:17,920 --> 00:07:20,800
 And bias is the one to be careful with.
 
 138
-00:07:17,950 --> 00:07:20,701
+00:07:20,800 --> 00:07:23,551
 Yes, somebody at the
 company chose the filter,
 
 139
-00:07:20,701 --> 00:07:23,150
+00:07:23,551 --> 00:07:26,000
 and that could be worth a question.
 
 140
-00:07:23,310 --> 00:07:27,044
+00:07:26,160 --> 00:07:29,894
 But what you know for sure
 is that entries are missing.
 
 141
-00:07:28,594 --> 00:07:34,014
+00:07:31,444 --> 00:07:36,864
 So when a report looks perfect, ask
 where it came from before you use it.
 
 142
-00:07:34,014 --> 00:07:36,779
+00:07:36,864 --> 00:07:39,629
 The full chapter is free on cpabear.com,
 
 143
-00:07:36,779 --> 00:07:40,094
+00:07:39,629 --> 00:07:42,944
 along with practice
 questions on all of this.
 
 144
-00:07:40,094 --> 00:07:43,896
+00:07:42,944 --> 00:07:46,746
 In the next video, we'll ask a
 client for its payroll data,
 
 145
-00:07:43,896 --> 00:07:46,734
+00:07:46,746 --> 00:07:49,584
 and we'll clean it up before it fools us.
 
 146
-00:07:46,734 --> 00:07:47,809
+00:07:49,584 --> 00:07:50,659
 See you there.

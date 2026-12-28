@@ -1,721 +1,721 @@
 1
-00:00:03,000 --> 00:00:06,169
+00:00:05,850 --> 00:00:09,019
 Parmalat was a big Italian dairy company.
 
 2
-00:00:06,169 --> 00:00:10,969
+00:00:09,019 --> 00:00:13,819
 Its 2002 statements included an
 account that belonged to a subsidiary,
 
 3
-00:00:10,969 --> 00:00:15,609
+00:00:13,819 --> 00:00:18,459
 with about $4.9 billion
 in cash and securities.
 
 4
-00:00:15,609 --> 00:00:18,969
+00:00:18,459 --> 00:00:21,819
 It was supposed to be at
 Bank of America in New York.
 
 5
-00:00:18,969 --> 00:00:22,809
+00:00:21,819 --> 00:00:25,659
 And the subsidiary's auditors
 had a confirmation that said so.
 
 6
-00:00:23,049 --> 00:00:27,449
+00:00:25,899 --> 00:00:30,299
 Then in 2003, the SEC sued Parmalat.
 
 7
-00:00:27,449 --> 00:00:30,149
+00:00:30,299 --> 00:00:32,999
 It alleged that the account didn't exist,
 
 8
-00:00:30,149 --> 00:00:33,289
+00:00:32,999 --> 00:00:36,139
 and that the confirmation had been forged.
 
 9
-00:00:33,289 --> 00:00:36,169
+00:00:36,139 --> 00:00:39,019
 So a letter from the bank isn't enough.
 
 10
-00:00:36,169 --> 00:00:38,889
+00:00:39,019 --> 00:00:41,739
 How do you know that it's from the bank?
 
 11
-00:00:40,439 --> 00:00:44,788
+00:00:43,289 --> 00:00:47,638
 In this video, we'll follow one
 request from your desk to a bank and
 
 12
-00:00:44,788 --> 00:00:49,600
+00:00:47,638 --> 00:00:52,450
 back, and find every place where
 somebody else could get a hand on it.
 
 13
-00:00:51,150 --> 00:00:53,823
+00:00:54,000 --> 00:00:56,673
 Your client is Kodiak Partners,
 
 14
-00:00:53,823 --> 00:00:58,447
+00:00:56,673 --> 00:01:01,297
 and it says that it has
 $800,000 at Black Bear Bank.
 
 15
-00:00:58,447 --> 00:01:00,287
+00:01:01,297 --> 00:01:03,137
 You could look at the bank statement.
 
 16
-00:01:00,287 --> 00:01:03,087
+00:01:03,137 --> 00:01:05,937
 That was written by the
 bank, so it's not bad.
 
 17
-00:01:03,247 --> 00:01:07,567
+00:01:06,097 --> 00:01:10,417
 But it went to Kodiak first,
 and Kodiak gave it to you.
 
 18
-00:01:07,727 --> 00:01:09,807
+00:01:10,577 --> 00:01:12,657
 Somebody there could've changed it.
 
 19
-00:01:09,967 --> 00:01:12,447
+00:01:12,817 --> 00:01:15,297
 A confirmation skips that stop.
 
 20
-00:01:12,447 --> 00:01:16,172
+00:01:15,297 --> 00:01:19,022
 It's a written answer that comes
 from somebody outside the company,
 
 21
-00:01:16,172 --> 00:01:17,887
+00:01:19,022 --> 00:01:20,737
 directly to the auditor.
 
 22
-00:01:18,047 --> 00:01:21,007
+00:01:20,897 --> 00:01:23,857
 There are two parts to
 that, and you need both.
 
 23
-00:01:21,007 --> 00:01:25,487
+00:01:23,857 --> 00:01:28,337
 It has to come from outside, and
 it has to come straight to you.
 
 24
-00:01:25,647 --> 00:01:27,389
+00:01:28,497 --> 00:01:30,239
 If it stops at Kodiak on the way,
 
 25
-00:01:27,389 --> 00:01:29,940
+00:01:30,239 --> 00:01:32,790
 you've lost the thing that made it better.
 
 26
-00:01:31,490 --> 00:01:33,170
+00:01:34,340 --> 00:01:36,020
 So let's send one.
 
 27
-00:01:33,330 --> 00:01:38,290
+00:01:36,180 --> 00:01:41,140
 Kodiak's controller is named
 Ash, and Ash is very helpful.
 
 28
-00:01:38,450 --> 00:01:40,370
+00:01:41,300 --> 00:01:43,220
 First, you pick the balance.
 
 29
-00:01:40,370 --> 00:01:43,090
+00:01:43,220 --> 00:01:45,940
 "Oh, you can skip that one," says Ash.
 
 30
-00:01:43,090 --> 00:01:44,530
+00:01:45,940 --> 00:01:47,380
 "It's tiny."
 
 31
-00:01:44,530 --> 00:01:45,490
+00:01:47,380 --> 00:01:48,340
 No.
 
 32
-00:01:45,490 --> 00:01:47,730
+00:01:48,340 --> 00:01:50,580
 You decide what gets confirmed.
 
 33
-00:01:47,730 --> 00:01:49,410
+00:01:50,580 --> 00:01:52,260
 Then you need an address.
 
 34
-00:01:49,410 --> 00:01:50,690
+00:01:52,260 --> 00:01:53,540
 "I have it right here."
 
 35
-00:01:50,690 --> 00:01:53,410
+00:01:53,540 --> 00:01:56,260
 You can take it, but
 you check it yourself.
 
 36
-00:01:53,410 --> 00:01:54,770
+00:01:56,260 --> 00:01:57,620
 We'll come back to that.
 
 37
-00:01:54,770 --> 00:01:56,050
+00:01:57,620 --> 00:01:58,900
 Then you send it.
 
 38
-00:01:56,050 --> 00:01:57,970
+00:01:58,900 --> 00:02:00,820
 "I'm going to the post office anyway."
 
 39
-00:01:57,970 --> 00:01:59,090
+00:02:00,820 --> 00:02:01,940
 No, thank you.
 
 40
-00:01:59,090 --> 00:02:03,810
+00:02:01,940 --> 00:02:06,660
 If Ash mails it, Ash can change
 it, or never mail it at all.
 
 41
-00:02:03,810 --> 00:02:05,570
+00:02:06,660 --> 00:02:08,420
 And then the reply.
 
 42
-00:02:05,570 --> 00:02:06,930
+00:02:08,420 --> 00:02:09,780
 "It came to our office.
 
 43
-00:02:06,930 --> 00:02:07,890
+00:02:09,780 --> 00:02:10,740
 Here you go."
 
 44
-00:02:07,890 --> 00:02:09,170
+00:02:10,740 --> 00:02:12,020
 That one's no good.
 
 45
-00:02:09,170 --> 00:02:10,850
+00:02:12,020 --> 00:02:13,700
 It has to come to you.
 
 46
-00:02:10,850 --> 00:02:13,490
+00:02:13,700 --> 00:02:16,340
 Ash may be completely honest.
 
 47
-00:02:13,490 --> 00:02:16,945
+00:02:16,340 --> 00:02:19,795
 But if you can't rule out
 that somebody got in the way,
 
 48
-00:02:16,945 --> 00:02:18,850
+00:02:19,795 --> 00:02:21,700
 the reply isn't worth much.
 
 49
-00:02:18,850 --> 00:02:22,937
+00:02:21,700 --> 00:02:25,787
 So you keep control, from
 the first step to the last.
 
 50
-00:02:24,487 --> 00:02:26,634
+00:02:27,337 --> 00:02:29,484
 Here's the address that Ash gave you.
 
 51
-00:02:26,634 --> 00:02:27,914
+00:02:29,484 --> 00:02:30,764
 It looks fine.
 
 52
-00:02:28,154 --> 00:02:32,074
+00:02:31,004 --> 00:02:34,924
 So you go to the bank's website,
 and you look for yourself.
 
 53
-00:02:32,074 --> 00:02:34,314
+00:02:34,924 --> 00:02:37,164
 The bank's name is one word.
 
 54
-00:02:34,314 --> 00:02:36,954
+00:02:37,164 --> 00:02:39,804
 Ash's version has a hyphen in the middle.
 
 55
-00:02:37,114 --> 00:02:40,154
+00:02:39,964 --> 00:02:43,004
 Maybe it's an old address, or a typo.
 
 56
-00:02:40,154 --> 00:02:43,914
+00:02:43,004 --> 00:02:46,764
 Or maybe somebody at Kodiak
 set it up last week.
 
 57
-00:02:44,074 --> 00:02:47,274
+00:02:46,924 --> 00:02:50,124
 If you'd written to that one,
 who would've answered you?
 
 58
-00:02:47,514 --> 00:02:51,674
+00:02:50,364 --> 00:02:54,524
 So always check the address somewhere
 that the client doesn't control.
 
 59
-00:02:51,994 --> 00:02:55,274
+00:02:54,844 --> 00:02:58,124
 Now, is there anything
 that the client can do?
 
 60
-00:02:55,434 --> 00:02:56,394
+00:02:58,284 --> 00:02:59,244
 Yes.
 
 61
-00:02:56,394 --> 00:03:00,644
+00:02:59,244 --> 00:03:03,494
 A bank usually won't talk to you
 without its customer's permission,
 
 62
-00:03:00,644 --> 00:03:02,714
+00:03:03,494 --> 00:03:05,564
 so Kodiak signs the request.
 
 63
-00:03:02,714 --> 00:03:04,394
+00:03:05,564 --> 00:03:07,244
 It just doesn't send it.
 
 64
-00:03:04,394 --> 00:03:06,968
+00:03:07,244 --> 00:03:09,818
 And if you use an online service for this,
 
 65
-00:03:06,968 --> 00:03:11,619
+00:03:09,818 --> 00:03:14,469
 as most auditors do with banks, you
 check that service's controls, too.
 
 66
-00:03:13,169 --> 00:03:15,189
+00:03:16,019 --> 00:03:18,039
 Now, the letter itself.
 
 67
-00:03:15,349 --> 00:03:18,069
+00:03:18,199 --> 00:03:20,919
 Say that you're writing
 to Kodiak's customers.
 
 68
-00:03:18,069 --> 00:03:20,149
+00:03:20,919 --> 00:03:22,999
 You have three ways to ask.
 
 69
-00:03:20,149 --> 00:03:23,669
+00:03:22,999 --> 00:03:26,519
 You can leave the amount blank,
 and let the customer fill it in.
 
 70
-00:03:23,829 --> 00:03:27,989
+00:03:26,679 --> 00:03:30,839
 You can write in what Kodiak's
 books say, and ask if they agree.
 
 71
-00:03:28,229 --> 00:03:30,949
+00:03:31,079 --> 00:03:33,799
 Both of those are positive confirmations.
 
 72
-00:03:30,949 --> 00:03:32,949
+00:03:33,799 --> 00:03:35,799
 You want an answer either way.
 
 73
-00:03:33,189 --> 00:03:37,509
+00:03:36,039 --> 00:03:40,359
 Or you can say, write back
 only if this is wrong.
 
 74
-00:03:37,509 --> 00:03:39,589
+00:03:40,359 --> 00:03:42,439
 That's a negative confirmation.
 
 75
-00:03:41,139 --> 00:03:42,579
+00:03:43,989 --> 00:03:45,609
 Which one's best?
 
 76
-00:03:42,579 --> 00:03:43,939
+00:03:45,609 --> 00:03:46,969
 The blank one.
 
 77
-00:03:43,939 --> 00:03:46,339
+00:03:46,969 --> 00:03:49,369
 The customer has to go and look.
 
 78
-00:03:46,339 --> 00:03:50,019
+00:03:49,369 --> 00:03:53,049
 With the filled-in one, a busy
 person might just sign it.
 
 79
-00:03:50,019 --> 00:03:54,499
+00:03:53,049 --> 00:03:57,529
 But a blank one is more work,
 so fewer people send it back.
 
 80
-00:03:54,499 --> 00:03:57,619
+00:03:57,529 --> 00:04:00,649
 And look at what happens
 when nobody answers.
 
 81
-00:03:57,619 --> 00:04:00,099
+00:04:00,649 --> 00:04:03,129
 With a positive one, you follow up.
 
 82
-00:04:00,099 --> 00:04:03,219
+00:04:03,129 --> 00:04:06,249
 With a negative one,
 you treat it as a yes.
 
 83
-00:04:03,219 --> 00:04:05,939
+00:04:06,249 --> 00:04:08,969
 But did the customer check it and agree?
 
 84
-00:04:05,939 --> 00:04:07,699
+00:04:08,969 --> 00:04:10,729
 Or did it go in the trash?
 
 85
-00:04:07,699 --> 00:04:08,905
+00:04:10,729 --> 00:04:11,935
 You can't tell.
 
 86
-00:04:10,455 --> 00:04:13,413
+00:04:13,485 --> 00:04:16,443
 So when can you use negative ones?
 
 87
-00:04:13,413 --> 00:04:18,053
+00:04:16,443 --> 00:04:21,083
 They're cheap, and with thousands
 of tiny balances, they make sense.
 
 88
-00:04:18,213 --> 00:04:20,433
+00:04:21,243 --> 00:04:23,463
 For a company that isn't public,
 
 89
-00:04:20,433 --> 00:04:23,393
+00:04:23,463 --> 00:04:26,423
 they can be your only
 test of the balances,
 
 90
-00:04:23,393 --> 00:04:25,893
+00:04:26,423 --> 00:04:28,923
 but only if four things are true.
 
 91
-00:04:25,893 --> 00:04:29,653
+00:04:28,923 --> 00:04:32,683
 The risk is low, and you've
 tested the controls.
 
 92
-00:04:29,653 --> 00:04:32,853
+00:04:32,683 --> 00:04:35,883
 There are a lot of small
 balances that look alike.
 
 93
-00:04:32,853 --> 00:04:35,173
+00:04:35,883 --> 00:04:38,203
 You don't expect many mistakes.
 
 94
-00:04:35,173 --> 00:04:39,093
+00:04:38,203 --> 00:04:42,123
 And you don't know of any reason
 that people would ignore them.
 
 95
-00:04:39,093 --> 00:04:40,853
+00:04:42,123 --> 00:04:43,883
 It takes all four.
 
 96
-00:04:41,013 --> 00:04:44,076
+00:04:44,043 --> 00:04:47,106
 For a public company,
 the PCAOB doesn't let
 
 97
-00:04:44,076 --> 00:04:46,773
+00:04:47,106 --> 00:04:49,803
 negative ones stand alone at all.
 
 98
-00:04:46,773 --> 00:04:48,918
+00:04:49,803 --> 00:04:51,948
 You have to do something else, too.
 
 99
-00:04:50,468 --> 00:04:52,783
+00:04:53,498 --> 00:04:55,813
 Do you have to confirm at all?
 
 100
-00:04:52,783 --> 00:04:54,623
+00:04:55,813 --> 00:04:57,653
 It depends on the client.
 
 101
-00:04:54,623 --> 00:04:56,383
+00:04:57,653 --> 00:04:59,413
 Start with receivables.
 
 102
-00:04:56,383 --> 00:04:59,677
+00:04:59,413 --> 00:05:02,707
 For a company that isn't
 public, the answer's yes,
 
 103
-00:04:59,677 --> 00:05:01,823
+00:05:02,707 --> 00:05:04,853
 unless you have a reason not to.
 
 104
-00:05:01,823 --> 00:05:03,743
+00:05:04,853 --> 00:05:06,773
 I'll show you those in a second.
 
 105
-00:05:03,743 --> 00:05:08,863
+00:05:06,773 --> 00:05:11,893
 For a public company, you confirm,
 or you use direct access.
 
 106
-00:05:08,863 --> 00:05:11,238
+00:05:11,893 --> 00:05:14,268
 That means that you, not the client,
 
 107
-00:05:11,238 --> 00:05:14,783
+00:05:14,268 --> 00:05:17,813
 go into the bank's or the
 customer's records and look.
 
 108
-00:05:14,783 --> 00:05:19,663
+00:05:17,813 --> 00:05:22,693
 And if neither one is possible for
 the receivables, you do other tests.
 
 109
-00:05:19,663 --> 00:05:20,783
+00:05:22,693 --> 00:05:23,813
 Now cash.
 
 110
-00:05:20,783 --> 00:05:23,263
+00:05:23,813 --> 00:05:26,293
 For a public company, it's the same.
 
 111
-00:05:23,263 --> 00:05:28,063
+00:05:26,293 --> 00:05:31,093
 For the others, there's no rule yet,
 even though almost everybody does it.
 
 112
-00:05:28,063 --> 00:05:35,223
+00:05:31,093 --> 00:05:38,078
 A new standard adds one, for periods
 ending on or after December 15, 2028.
 
 113
-00:05:36,773 --> 00:05:39,493
+00:05:39,628 --> 00:05:42,643
 So when can you skip the receivables?
 
 114
-00:05:39,493 --> 00:05:41,173
+00:05:42,643 --> 00:05:44,323
 When they're immaterial.
 
 115
-00:05:41,173 --> 00:05:45,413
+00:05:44,323 --> 00:05:48,563
 When it wouldn't work, because you
 know that these customers don't reply.
 
 116
-00:05:45,413 --> 00:05:49,653
+00:05:48,563 --> 00:05:52,803
 Or when the risk is low, and your
 other tests take care of it.
 
 117
-00:05:49,653 --> 00:05:52,168
+00:05:52,803 --> 00:05:55,318
 And you have to document your reason.
 
 118
-00:05:53,718 --> 00:05:54,593
+00:05:56,868 --> 00:05:57,743
 Your turn.
 
 119
-00:05:54,593 --> 00:05:59,193
+00:05:57,743 --> 00:06:02,343
 Here are four things that happened
 with Kodiak's confirmations.
 
 120
-00:05:59,193 --> 00:06:01,513
+00:06:02,343 --> 00:06:04,663
 Kodiak signed the request.
 
 121
-00:06:01,513 --> 00:06:04,473
+00:06:04,663 --> 00:06:07,623
 Ash handed the envelope
 to the mail carrier.
 
 122
-00:06:04,473 --> 00:06:08,633
+00:06:07,623 --> 00:06:11,783
 You called the bank to check its
 address, at a number from its website.
 
 123
-00:06:08,633 --> 00:06:12,713
+00:06:11,783 --> 00:06:15,863
 And the bank emailed its answer
 to Ash, who sent it on to you.
 
 124
-00:06:12,953 --> 00:06:15,433
+00:06:16,103 --> 00:06:18,583
 Two of them would make you start over.
 
 125
-00:06:15,433 --> 00:06:16,553
+00:06:18,583 --> 00:06:19,703
 Which two?
 
 126
-00:06:16,553 --> 00:06:18,918
+00:06:19,703 --> 00:06:22,068
 Stop the video here, and work it out.
 
 127
-00:06:26,518 --> 00:06:28,467
+00:06:29,668 --> 00:06:31,617
 The signature is fine.
 
 128
-00:06:28,467 --> 00:06:31,027
+00:06:31,617 --> 00:06:34,177
 The bank needs Kodiak's permission.
 
 129
-00:06:31,027 --> 00:06:34,547
+00:06:34,177 --> 00:06:37,697
 The envelope isn't, even
 if you wrote the letter.
 
 130
-00:06:34,547 --> 00:06:38,307
+00:06:37,697 --> 00:06:41,457
 The phone call is fine, because
 you found the number on your own.
 
 131
-00:06:38,307 --> 00:06:40,467
+00:06:41,457 --> 00:06:43,617
 And the reply isn't.
 
 132
-00:06:40,467 --> 00:06:43,150
+00:06:43,617 --> 00:06:46,300
 It stopped at Kodiak on its way to you.
 
 133
-00:06:44,700 --> 00:06:46,683
+00:06:47,850 --> 00:06:49,833
 So that's the whole trip.
 
 134
-00:06:46,683 --> 00:06:48,283
+00:06:49,833 --> 00:06:51,433
 You choose the balance.
 
 135
-00:06:48,283 --> 00:06:52,203
+00:06:51,433 --> 00:06:55,353
 You check the address, in a place
 that the client can't change.
 
 136
-00:06:52,203 --> 00:06:55,883
+00:06:55,353 --> 00:06:59,033
 You send the request, in the
 form that fits the risk.
 
 137
-00:06:55,883 --> 00:06:58,363
+00:06:59,033 --> 00:07:01,513
 And the reply comes straight back to you.
 
 138
-00:06:58,363 --> 00:07:01,120
+00:07:01,513 --> 00:07:04,270
 The client gives
 permission, and that's all.
 
 139
-00:07:02,670 --> 00:07:03,832
+00:07:05,820 --> 00:07:06,982
 Here's one from the book.
 
 140
-00:07:03,832 --> 00:07:06,792
+00:07:06,982 --> 00:07:09,942
 It's about Grizzly Inc.'s receivables.
 
 141
-00:07:06,792 --> 00:07:10,068
+00:07:09,942 --> 00:07:13,218
 There's a big new customer,
 a strange address,
 
 142
-00:07:10,068 --> 00:07:13,832
+00:07:13,218 --> 00:07:16,982
 and a controller who'd like
 to save you some time.
 
 143
-00:07:13,832 --> 00:07:16,336
+00:07:16,982 --> 00:07:19,486
 Stop the video here, and work it out.
 
 144
-00:07:25,036 --> 00:07:28,899
+00:07:28,186 --> 00:07:32,049
 A big new customer, with
 a post office box in the
 
 145
-00:07:28,899 --> 00:07:31,467
+00:07:32,049 --> 00:07:34,617
 same city as Grizzly's own office.
 
 146
-00:07:31,627 --> 00:07:33,787
+00:07:34,777 --> 00:07:36,937
 Anybody could rent that box.
 
 147
-00:07:33,787 --> 00:07:37,547
+00:07:36,937 --> 00:07:40,697
 And somebody at Grizzly
 wants to mail the requests.
 
 148
-00:07:37,547 --> 00:07:41,368
+00:07:40,697 --> 00:07:44,518
 So you check the address with
 a source outside of Grizzly,
 
 149
-00:07:41,368 --> 00:07:43,067
+00:07:44,518 --> 00:07:46,217
 before anything goes out.
 
 150
-00:07:43,067 --> 00:07:44,929
+00:07:46,217 --> 00:07:48,079
 Grizzly did give permission,
 
 151
-00:07:44,929 --> 00:07:48,027
+00:07:48,079 --> 00:07:51,177
 but that doesn't tell you
 who's at the address.
 
 152
-00:07:48,027 --> 00:07:49,606
+00:07:51,177 --> 00:07:52,756
 If the controller mails it,
 
 153
-00:07:49,606 --> 00:07:52,467
+00:07:52,756 --> 00:07:55,617
 it doesn't matter that you
 wrote it and signed it.
 
 154
-00:07:52,467 --> 00:07:54,147
+00:07:55,617 --> 00:07:57,297
 You've lost control.
 
 155
-00:07:54,147 --> 00:07:56,965
+00:07:57,297 --> 00:08:00,115
 And the sales manager
 works for Grizzly, too,
 
 156
-00:07:56,965 --> 00:07:59,938
+00:08:00,115 --> 00:08:03,088
 so you'd be asking the same company twice.
 
 157
-00:08:01,488 --> 00:08:06,147
+00:08:04,638 --> 00:08:09,297
 So the next time that somebody offers
 to mail it for you, say thank you,
 
 158
-00:08:06,147 --> 00:08:07,888
+00:08:09,297 --> 00:08:11,038
 and mail it yourself.
 
 159
-00:08:08,048 --> 00:08:10,932
+00:08:11,198 --> 00:08:14,082
 The full chapter is free on cpabear.com,
 
 160
-00:08:10,932 --> 00:08:14,448
+00:08:14,082 --> 00:08:17,598
 along with practice
 questions and simulations.
 
 161
-00:08:14,448 --> 00:08:17,408
+00:08:17,598 --> 00:08:20,558
 In the next video, the replies come in.
 
 162
-00:08:17,408 --> 00:08:20,883
+00:08:20,558 --> 00:08:24,033
 Three disagree, one
 customer never answers,
 
 163
-00:08:20,883 --> 00:08:23,728
+00:08:24,033 --> 00:08:26,878
 and one letter comes back unopened.
 
 164
-00:08:23,728 --> 00:08:24,784
+00:08:26,878 --> 00:08:27,934
 See you there.
