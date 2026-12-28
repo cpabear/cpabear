@@ -17,16 +17,16 @@ buckets h=220
   - Somebody wants money
 - @c3 ![fine-notice] __@c3b A fine__
   - The state has not decided yet
-- @c4 ![loan] __@c4b A guarantee__
+- @c4 ![signing] __@c4b A guarantee__
   - A promise to pay another's loan
 text @c5 Readers should know __@c5b* before the money is gone__
 --- @myl
-# Mylan's reports __@ti2=yellow said nothing__ for nearly two years
+# The SEC said Mylan's reports __@ti2=yellow said nothing__
 timeline pad=0 2014.5..2017.2
 - @m1 2014.95 w=420 __@m1b Late 2014__ ;; The Justice Department // is investigating
 - @m2 span gray 2014.95..2016.8 Nothing in the reports
-- @m3 2016.8 w=440 __@m3b October 2016__ ;; Mylan announces // a $465 million settlement
-text @m0 Did Mylan overcharge Medicaid // for __@m0b the EpiPen__?
+- @m3 2016.8 w=440 __@m3b October 2016__ ;; Mylan announces // a __@m3c $465 million__ settlement
+text @m0 Did Mylan __@m0c overcharge Medicaid__ // for __@m0b the EpiPen__?
 small SEC press release 2019-194, September 27, 2019
 --- @sec
 # What did the SEC say __@ti3 was missing__?
@@ -41,7 +41,7 @@ list plain
 small SEC press release 2019-194, September 27, 2019
 ```
 
-A contingency is something that has already happened, and may still cost a company money. [c2] It could be [c2b] a lawsuit, [c3] [c3b] a fine, [c4] or [c4b] a promise to pay somebody else's loan. [ti1] A note tells readers about each one, [c5] [c5b] before the money is gone. [myl] That matters. [m0] Mylan was the company that sold [m0b] the EpiPen. [m1] From [m1b] late 2014, the Justice Department was looking into whether Mylan had overcharged Medicaid for it. [m2] For nearly two years, Mylan's reports [ti2] said nothing about it. [m3] Then, [m3b] in October 2016, Mylan announced a $465 million settlement. [sec] The SEC said that something [ti3] was missing long before that: [s1] [s1b] a note, from the third quarter of 2015, [s2] and [s2b] a recorded loss, from the second quarter of 2016. [s3] In 2019, Mylan agreed to pay [s3b] $30 million to settle with the SEC, [s4] without [s4b] admitting or denying what it said. [title] In this video, we'll work a whole simulation, with a draft note that has mistakes in it. We'll see [view] what's on the screen, [letter] and read what the lawyers say. Then we'll fix the note: [kessock] a lawsuit, [fines] a fine, [ollinger] a former manager, [torrance] a win in court, [primer] a claim that nobody has made, [guarantee] and a guarantee. Last, we'll [entries] correct the books.
+A [ti1] contingency is something that has already happened, and may still cost a company money, or bring some in. [c2] It could be [c2b] a lawsuit, [c3] [c3b] a fine, [c4] or [c4b] a promise to pay somebody else's loan. [c5] A note tells readers about each one, [c5b] before the money is gone. [myl] That matters. [m0] Mylan was the company that sold [m0b] the EpiPen. [m1] From [m1b] late 2014, the Justice Department was looking into whether Mylan had [m0c] overcharged Medicaid for it. [m2] The SEC said that for nearly two years, Mylan's reports [ti2] said nothing about it. [m3] Then, [m3b] in October 2016, Mylan announced a [m3c] $465 million settlement. [sec] The SEC also said what [ti3] was missing: [s1] [s1b] a note, from the third quarter of 2015, [s2] and [s2b] a recorded loss, from the second quarter of 2016. [s3] In 2019, Mylan agreed to pay [s3b] $30 million to settle with the SEC, [s4] without [s4b] admitting or denying what it said. [title] In this video, we'll work a whole simulation, with a draft note that has mistakes in it. We'll see [view] what's on the screen, [letter] and read what the lawyers say. Then we'll fix the note: [kessock] a lawsuit, [fines] a fine, [ollinger] a former manager, [torrance] a win in court, [primer] a claim that nobody has made, [guarantee] and a guarantee. Last, we'll [entries] correct the books.
 
 ## What is on the screen (view)
 
@@ -78,14 +78,14 @@ shot choices.png w=1240
 --- @ent
 # Five entries, and __@all=yellow every one is wrong__
 doc Entries at December 31, Year 2 ;; Loxley Coatings
-- @a Kessock Marine, a customer's lawsuit | __@a2 650,000 loss__
+- @a Kessock Marine, a shipyard's lawsuit | __@a2 650,000 loss__
 - @b Fines from the state | __@b2 250,000 loss__
 - @c Ollinger, a former manager's lawsuit | __@c2 100,000 loss__
 - @d Torrance Mills, an award from a jury | __@d2 600,000 gain__
 - @e Marrow Lane Resins, a guarantee | __@e2 40,000 expense__
 ```
 
-[lox] Loxley Coatings makes [lox2] industrial paint. [who] In this simulation, [ti1] you work there. You're [who2] the assistant controller, and you're checking a draft of Note 12, the one on contingencies. [when] The statements for Year 2 go out [when2] on March 13, Year 3. [shot] Here it is, in our practice exam view. It's linked below the video. [exh] There are three exhibits. [open] Read [ti2] this letter from Loxley's lawyers first. The other two are a memo from the controller, and the entries. [task] Part 1 is the draft. [pass] The underlined passages are the ones to check, and there are [eight] eight. [close] Click one, and you get a list. [orig] Keep the original, [del] delete it, [rest] or [ti3] replace it. Not every passage is wrong. [ent] Part 2 is about the entries behind the note. Loxley recorded five. [a] For Kessock, a customer that sued, [a2] $650,000. [b] For fines, [b2] $250,000. [c] For Ollinger, a former manager, [c2] $100,000. [d] For an award from a jury, a gain of [d2] $600,000. [e] And for a guarantee, [e2] $40,000. [all] Every one of them is wrong.
+[lox] Loxley Coatings makes [lox2] industrial paint. [who] In this simulation, [ti1] you work there. You're [who2] the assistant controller, and you're checking a draft of Note 12, the one on contingencies. [when] The statements for Year 2 go out [when2] on March 13, Year 3. [shot] Here it is, in our practice exam view. It's linked below the video. [exh] There are three exhibits. [open] Read [ti2] this letter from Loxley's lawyers first. The other two are a memo from the controller, and the entries. [task] Part 1 is the draft. [pass] The underlined passages are the ones to check, and there are [eight] eight. [close] Click one, and you get a list. [orig] Keep the original, [del] delete it, [rest] or [ti3] replace it. Not every passage is wrong. [ent] Part 2 is about the entries behind the note. Loxley recorded five. [a] For Kessock, a shipyard that sued, [a2] $650,000. [b] For fines, [b2] $250,000. [c] For Ollinger, a former manager, [c2] $100,000. [d] For an award from a jury, a gain of [d2] $600,000. [e] And for a guarantee, [e2] $40,000. [all] Every one of them is wrong.
 
 ## Two questions for each loss (letter)
 
@@ -116,7 +116,7 @@ table The loss | Likely? | How much?
 --- @oth
 # The other three __@ti4 have rules of their own__
 cards h=230
-- @o1 ![jury] __@o1b Torrance Mills__ ;; A gain, not a loss
+- @o1 ![judge] __@o1b Torrance Mills__ ;; A gain, not a loss
 - @o2 ![primer-rack] __@o2b Primer batch__ ;; Nobody has made a claim
 - @o3 ![vera] __@o3b Marrow Lane Resins__ ;; A guarantee
 ```
@@ -156,7 +156,7 @@ table Part 1 | Draft | Correct
 - @a2 Passage 2 | $500,000 more | __@a2b* Keep it__
 ```
 
-[k0] Kessock is a shipyard. [ti1] It says that Loxley's paint failed on a ship's hull, [k1] and it wants $2,500,000. But that's what Kessock is asking for. [k1b] It's not an estimate. [k2] Loxley's lawyers think that the loss will be [k2b] $400,000 to $900,000. [rng] They also say that no amount in that range [ti2] is better than another. [low] So accrue [low2] the low end, $400,000, [rest] and disclose that it could be $500,000 more. [mid] The draft took the middle, and [midb] no rule allows that. [fx] [p1] So in passage 1, [cut] $650,000 comes out, [fix] and $400,000 goes in, [ti4] the minimum. [a1] That's [a1b] the first answer. [nx] Now [ti3] read the next sentence. [p2] It says that the loss could be [p2b] up to $500,000 more than the accrual. Is that right? [pause 1.5] [k5] It is now. $900,000, [k6] less $400,000, [keep] is [keep2] $500,000. It only looked wrong beside the old number. [a2] So for passage 2, [a2b] keep the original text.
+[k0] Kessock is the shipyard. [ti1] It says that Loxley's paint failed on a ship's hull, [k1] and it wants $2,500,000. But that's what Kessock is asking for. [k1b] It's not an estimate. [k2] Loxley's lawyers think that the loss will be [k2b] $400,000 to $900,000. [rng] They also say that no amount in that range [ti2] is better than another. [low] So accrue [low2] the low end, $400,000, [rest] and disclose that it could be $500,000 more. [mid] The draft took the middle, and [midb] no rule allows that. [fx] [p1] So in passage 1, [cut] $650,000 comes out, [fix] and $400,000 goes in, [ti4] the minimum. [a1] That's [a1b] the first answer. [nx] Now [ti3] read the next sentence. [p2] It says that the loss could be [p2b] up to $500,000 more than the accrual. Is that right? [pause 1.5] [k5] It is now. $900,000, [k6] less $400,000, [keep] is [keep2] $500,000. It only looked wrong beside the old number. [a2] So for passage 2, [a2b] keep the original text.
 
 ## Somebody else's fine (fines)
 
@@ -223,11 +223,11 @@ The third loss is Ollinger, a sales manager. [tl] [o1] Loxley dismissed Ollinger
 [left 38]
 image jury 1:1 w=520
 [right]
-big @t1 Torrance Mills used its patent
+big @t1 Torrance Mills used // Loxley Coatings' patent
 list plain
 - @t2 Torrance Mills __@t2b=yellow has appealed__
 - @t3 The lawyers think that the appeal will fail
-- @t4 Until then, __@t4b nobody gets paid__
+- @t4 Until it is over, __@t4b nobody gets paid__
 --- @lg
 # A gain __@ti2* has to wait longer__ than a loss
 buckets h=200
@@ -247,7 +247,7 @@ list plain
 - (x@no2) Record half of it
 ```
 
-Now some good news. [t1] Torrance used something that Loxley has a patent on, and in February, a jury [ti1] awarded Loxley $600,000. [t2] Torrance [t2b] has appealed. [t3] The lawyers think that the appeal will probably fail, [t4] but until it's over, [t4b] nobody gets paid. [lg] [g1] If this were a probable loss, you'd [g1b] accrue it. [g2] But a gain [ti2] has to wait longer. You don't record it until it's [g2b] realized, and an award that's under appeal isn't. [td] [p5] So for passage 5, [cut] [ti3] the gain and the receivable both come out. [new1] The note says that Torrance appealed, [new2] and that Loxley will wait. [a5] That's [a5b] the answer. Two other choices sound careful. [no1] One defers the gain, [no2] and one records half. But they both keep a receivable that Loxley can't collect yet.
+Now some good news. [t1] Torrance used something that Loxley has a patent on, and in February of Year 3, a jury [ti1] awarded Loxley $600,000. [t2] Torrance [t2b] has appealed. [t3] The lawyers think that the appeal will probably fail, [t4] but until it's over, [t4b] nobody gets paid. [lg] [g1] If this were a probable loss, you'd [g1b] accrue it. [g2] But a gain [ti2] has to wait longer. You don't record it until it's [g2b] realized, and an award that's under appeal isn't. [td] [p5] So for passage 5, [cut] [ti3] the gain and the receivable both come out. [new1] The note says that Torrance appealed, [new2] and that Loxley will wait. [a5] That's [a5b] the answer. Two other choices sound careful. [no1] One defers the gain, [no2] and one records half. But they both keep a receivable that Loxley can't collect yet.
 
 ## The claim that nobody has made (primer)
 
@@ -347,8 +347,8 @@ text @j8 It is $600,000 again, but __@j8b* a different matter__
 # Does the note now __@ti4 match the books__?
 table | The note | The books
 - @n1 Kessock Marine | $400,000 | __@n1b $400,000__
-- @n2 Fines, Ollinger, Torrance Mills | Nothing | __@n2b Nothing__
-- @n3 Marrow Lane Resins | No liability | __@n3b=yellow $40,000__
+- @n2 Fines, Ollinger, Torrance Mills | $0 | __@n2b $0__
+- @n3 Marrow Lane Resins | $0 | __@n3b=yellow $40,000__
 text @n4 The simulation does not ask, but // __@n4b* that entry should be reversed, too__
 --- @inc
 # The total __@ti5=yellow looked almost right__

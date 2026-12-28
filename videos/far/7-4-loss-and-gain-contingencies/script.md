@@ -44,12 +44,12 @@ logo 3m
 columns h=390 $
 - @c1 End of // 2021 | 0
 - @c2 2nd quarter // of 2022 | 1.2
-- @c3 3rd quarter // of 2023 | 4.2
+- @c3 3rd quarter // of 2023 | ((@c3b 4.2))
 text @c4 August 2023: 3M settles for __@c4b $6 billion__
 small Charges in billions, from 3M's Form 10-K for 2023
 ```
 
-When somebody sues a company, it may [ti1] cost a lot, or nothing at all. Nobody knows yet. [co] That's called a [co2] contingency. [h1] Something has [h1b] already happened, [h2] and what it costs [h2b] depends on what comes next. [h3] So does it go [h3b] on the books now? [mm] Look at 3M. It had sold earplugs to the military, [m1] and it faced claims that they [m1b] were defective. At the end of 2021, there were [m4] [m4b] about 240,000 claims on a list at the court, [m5] and 3M had [m5b] already lost some trials. [m6] And how much was on its balance sheet for them? [m6b] [ti2] Nothing. [mq] [mq2] In its notes, [m2] it said that a liability was [m3] "not probable [m3b] and reasonably estimable at this time." [ch] [c1] That was 2021. [c2] In 2022, it recorded a charge of [ti3] $1.2 billion. [c3] And in 2023, it recorded another $4.2 billion, [c4] because it settled for [c4b] $6 billion, to be paid over several years. [title] In this video, we'll see [what] what a contingency is, [tests] the two tests that decide, and [range] which number to record. Then we'll look at [after] news that comes after year-end, [claims] claims that nobody has made yet, [insurance] insurance, and [cleanup] a cleanup that several companies share. At the end, we'll see [gains] why good news has to wait.
+When somebody sues a company, it may [ti1] cost a lot, or nothing at all. Nobody knows yet. [co] That's called a [co2] contingency. [h1] Something has [h1b] already happened, [h2] and what it costs [h2b] depends on what comes next. [h3] So does it go [h3b] on the books now? [mm] Look at 3M. It had sold earplugs to the military, [m1] and it faced claims that they [m1b] were defective. At the end of 2021, there were [m4] [m4b] about 240,000 claims on a list at the court, [m5] and 3M had [m5b] already lost some trials. [m6] And how much [ti2] had it recorded on its balance sheet for them? [m6b] Nothing. [mq] [mq2] In its notes, [m2] it said that a liability was [m3] "not probable [m3b] and reasonably estimable at this time." [ch] [c1] That was 2021. [c2] In 2022, it recorded a charge of [ti3] $1.2 billion. [c3] And in 2023, it recorded another [c3b] $4.2 billion, [c4] because it settled for [c4b] $6 billion, to be paid over several years. [title] In this video, we'll see [what] what a contingency is, [tests] the two tests that decide, and [range] which number to record. Then we'll look at [after] news that comes after year-end, [claims] claims that nobody has made yet, [insurance] insurance, and [cleanup] a cleanup that several companies share. At the end, we'll see [gains] why good news has to wait.
 
 ## What counts as a contingency (what)
 
@@ -155,7 +155,7 @@ text @k3 "...approximately $400 million in aggregate // __@k3b=line beyond recor
 small From Microsoft's Form 10-K for fiscal 2026
 ```
 
-Back to Cub. [lw] Its lawyer says that a loss is [lw2] probable, and [ti1] gives a range. [l1] It could be as little as [l1b] $150,000, [l2] or as much as [l2b] $450,000, [l3] and no amount in there is [l3b] a better estimate than another. So which one do you record? [rg] [lo] The [lo2] [ti2] low end, $150,000. [mi] It's [mi2] not the middle, because nobody said that $300,000 is likely. [hi] [mo] The rest gets disclosed: the loss could be [mo2] up to $300,000 more. [jj] So [j1] debit [j1b] litigation loss, [j2] and credit [j2b] litigation liability, for $150,000. [ti3] The notes have the rest. [j3] And the $2,000,000? That's only what the guest wants. It's [j4] not an estimate. [be] So listen to what the lawyer says. [b1] With no best amount, take the low end. [b2] But if [b2b] $250,000 is the most likely, that's [ti4] a best estimate, so [b2c] record that, [b2d] and disclose up to $200,000 more. [b3] And if it's [b3b] too early to estimate anything, [b3c] record nothing, [b3d] and disclose the case. [ms] Microsoft [ti5] does both at once. [k1] In June of 2026, it had [k1b] $553 million on its books for legal matters. [k2] And in the notes, it said that about [k2b] $400 million more, [k3] [k3b] beyond that, was [k4] reasonably possible.
+Back to Cub. [lw] Its lawyer says that a loss is [lw2] probable, and [ti1] gives a range. [l1] It could be as little as [l1b] $150,000, [l2] or as much as [l2b] $450,000, [l3] and no amount in there is [l3b] a better estimate than another. So which one do you record? [rg] [lo] The [ti2] low end, which is [lo2] $150,000. [mi] It's [mi2] not the middle, because nobody said that $300,000 is likely. [hi] [mo] The rest gets disclosed: the loss could be [mo2] up to $300,000 more. [jj] So [j1] debit [j1b] litigation loss, [j2] and credit [j2b] litigation liability, for $150,000. [ti3] The notes have the rest. [j3] And the $2,000,000? That's only what the guest wants. It's [j4] not an estimate. [be] So listen to what the lawyer says. [b1] With no best amount, take the low end. [b2] But if [b2b] $250,000 is the most likely, that's [ti4] a best estimate, so [b2c] record that, [b2d] and disclose up to $200,000 more. [b3] And if it's [b3b] too early to estimate anything, [b3c] record nothing, [b3d] and disclose the case. [ms] Microsoft [ti5] does both at once. [k1] At the end of June 2026, it had [k1b] $553 million on its books for legal matters. [k2] And in the notes, it said that about [k2b] $400 million more, [k3] [k3b] beyond that, was [k4] reasonably possible.
 
 ## News after year-end (after)
 
@@ -163,7 +163,7 @@ Back to Cub. [lw] Its lawyer says that a loss is [lw2] probable, and [ti1] gives
 # The books stay open __@ti1* until the statements are issued__
 timeline 0..9
 - @t1 1 w=300 November ;; __@t1b The accident__
-- @t2 2.6 ^ w=300 December 31 ;; Year-end
+- @t2 2.6 ^ w=300 __@t2b December 31__ ;; Year-end
 - @t3 4.6 w=320 February 10 ;; __@t3b Settled: $220,000__
 - @t4 6.4 ^ w=320 March 1 ;; __@t4b Issued__
 - @t6 span green 2.6..6.4 __@t6b Use what you learn__
@@ -184,12 +184,12 @@ list plain
 - @r6 Disclose it only if leaving it out // __@r6b would mislead people__
 ```
 
-Year 1 ends, but the statements don't go out right away. [t2] After December 31, [t4] Cub works on them until March 1, when they're [t4b] issued. [t6] Until then, it [t6b] uses anything it learns [t1] about [t1b] the accident, [ti1] because that happened before year-end. [t3] So say that the case [t3b] settles on February 10, for $220,000. [tb] [r1] Then that's the best estimate there is, and [r1b] [r1c] Year 1 gets the whole $220,000. [r2] But if it settles [r2b] in August, the statements are already out. [ti2] That's too late for Year 1, so it stays at $150,000, and the [r2c] $70,000 of extra loss goes in Year 2. [r4] It's [r4b] a change in estimate, and not an error. [r3] And what about [r3b] a new accident, in January? [r5] That happened [r5b] after year-end, [r3a] so Year 1 records [r3c] nothing. [r6] Cub discloses it only if leaving it out [r6b] would mislead people. So don't look at when the claim came in. Look at when the event happened.
+Year 1 ends, but the statements don't go out right away. [t2] After [t2b] December 31, [t4] Cub works on them until March 1, when they're [t4b] issued. [t6] Until then, it [t6b] uses anything it learns [t1] about [t1b] the accident, [ti1] because that happened before year-end. [t3] So say that the case [t3b] settles on February 10, for $220,000. [tb] [r1] Settling [r1b] in February gives you the best estimate there is, so Year 1 gets [r1c] the whole $220,000. [r2] But if it settles [r2b] in August, the statements are already out. [ti2] That's too late for Year 1, so it stays at $150,000, and the [r2c] $70,000 of extra loss goes in Year 2. [r4] It's [r4b] a change in estimate, and not an error. [r3] And what about [r3b] a new accident, in January? [r5] That happened [r5b] after year-end, [r3a] so Year 1 records [r3c] nothing. [r6] Cub discloses it only if leaving it out [r6b] would mislead people. So don't look at when the claim came in. Look at when the event happened.
 
 ## A claim nobody has made (claims)
 
 ```screen
-# A guest is hurt, and __@ti1 has not complained__
+# __@ti1 A guest is hurt__, and has not complained
 [left 40]
 image water-slide 1:1 w=500
 [right]
@@ -200,19 +200,19 @@ list plain
 --- @st
 # Ask one more question __@ti2 before the two tests__
 stairs
-- @s1 Is a claim // __@s1b* probable__? | @s2 No > __@s2b=yellow Nothing__ ;; Not even a note
-- @s3 Is a loss probable // and __@s3b estimable__? | @s4 No > __@s4b Disclose it__ ;; Unless it is remote
+- @s1 Is a claim // __@s1b* probable__? | @s2 No > __@s2b=yellow Nothing__ ;; __@s2c Not even a note__
+- @s3 Is a loss __@s3b probable__ // and __@s3c estimable__? | @s4 No > __@s4b Disclose it__ ;; Unless it is remote
 - @s5 (end) __@s5b* Accrue it__
 ```
 
-Sometimes nobody has sued yet. Say a guest slips on a water slide. [u2] Cub [u2b] knows about it, [u3] but the guest [ti1] [u3b] hasn't said a word. [u1] That's called an [u1b] unasserted claim, [st] and there's [ti2] one more question to ask first. [s1] Is it [s1b] probable that the guest will make a claim? [s2] If it isn't, you do [s2b] nothing. There's not even a note, and that's true even if the guest would win. [s3] But if a claim is probable, it's the usual two tests. [s4] [s4b] Disclose it, or [s5] [s5b] accrue it, [s3b] depending on what you can estimate.
+Sometimes nobody has sued yet. Say [ti1] a guest slips on a water slide, and gets hurt. [u2] Cub [u2b] knows about it, [u3] but the guest [u3b] hasn't said a word. [u1] That's called an [u1b] unasserted claim, [st] and there's [ti2] one more question to ask first. [s1] Is it [s1b] probable that the guest will make a claim? [s2] If it isn't, you do [s2b] nothing. There's [s2c] not even a note, and that's true even if the guest would win. [s3] But if a claim is probable, it's the usual two tests. Is a loss [s3b] probable, and can you [s3c] estimate it? [s4] If not, [s4b] disclose it, unless the loss is remote. [s5] And if both are true, [s5b] accrue it.
 
 ## When insurance pays part of it (insurance)
 
 ```screen
 # The insurance covers __@ti1 everything above $50,000__
 [left 40]
-image insurance 1:1 w=480
+image shield 1:1 w=480
 [right]
 big @i1 Loss recorded: __@i1b $150,000__
 list plain
@@ -248,19 +248,19 @@ table The bankrupt company's __@sb $200,000__ | Share | Pays
 - @q1 Cub Entertainment | __@q2 20 of 80__ | ((@q3b $50,000))
 - @g3 The other two companies | 60 of 80 | $150,000
 --- @tt
-# So it records __@ti5* $250,000__
+# __@ti5 Add it up__, and record $250,000
 bridge h=400 $
 - @g1 Its own share: // 20% of $1,000,000 | ((@g1b=black +200000))
 - @g2 Its part of the // bankrupt share | ((@g2b=black +50000))
 - @q4 (total) Recorded | ((@q5 250000))
 --- @cj
-# It is an expense __@ti3 as soon as it can be estimated__
-journal When the loss is probable
+# Record it once it is __@ti3 probable, and can be estimated__
+journal The cost of the cleanup
 - @y1 Dr __@y1b Environmental remediation expense__ | 250,000
 - @y2 Cr __@y2b Environmental remediation liability__ | 250,000
 ```
 
-Here's one more loss that comes up a lot. Cub and three other companies sent waste [ti1] to the same dump, and by law, they all have to pay for the cleanup. [d1] It'll cost [d1b] $1,000,000. [d2] Cub's share is [d2b] 20%. [d3] But one of the others, with 20%, is [d3b] bankrupt, and it won't pay anything. [sh] So Cub has to pay [ti2] more than its own share. Somebody has to cover the bankrupt company's [sb] $200,000. [q1] The three that are left hold 80% together. Cub holds 20 of that, so it pays [q2] 20 out of 80, which is [q3b] $50,000. [g3] The other two pay the rest. [tt] Now add it up. [g1] Cub's own share is [g1b] $200,000, [g2] and [g2b] $50,000 comes on top. [q4] So Cub records [q5] [ti5] $250,000. [cj] [y1] Debit [y1b] an expense, [y2] and credit [y2b] a liability, when it's probable and [ti3] you can estimate it.
+Here's one more loss that comes up a lot. Cub and three other companies sent waste [ti1] to the same dump, and by law, they all have to pay for the cleanup. [d1] It'll cost [d1b] $1,000,000. [d2] Cub's share is [d2b] 20%. [d3] But one of the others, with 20%, is [d3b] bankrupt, and it won't pay anything. [sh] So Cub has to pay [ti2] more than its own share. Somebody has to cover the bankrupt company's [sb] $200,000. [q1] The three that are left hold 80% together. Cub holds 20 of that, so it pays [q2] 20 out of 80, which is [q3b] $50,000. [g3] The other two pay the rest. [tt] Now [ti5] add it up. [g1] Cub's own share is [g1b] $200,000, [g2] and [g2b] $50,000 comes on top. [q4] So Cub records [q5] $250,000. [cj] [y1] Debit [y1b] an expense, [y2] and credit [y2b] a liability, when it's [ti3] probable and you can estimate it.
 
 ## Good news has to wait (gains)
 
@@ -286,9 +286,9 @@ logo apple
 [left 38]
 image jury 3:2 w=560
 [right]
-big @z1 November 2025: __@z1b Masimo__ wins // a patent case
+big @z1 November 2025: a verdict for // __@z1b Masimo__, in a patent case
 list plain
-- @z2 Masimo's income statement: __@z2b* no gain__
+- @z2 In its 2025 income statement: // __@z2b* no gain from it__
 - @z3 It records a gain when it is // "__@z3b=line realized or realizable__"
 small From Masimo's Form 10-K for 2025
 --- @lg
@@ -298,7 +298,7 @@ table Settled in February of Year 2 | Year 1 | Year 2
 - @f2 Cub Entertainment __@f2b receives__ $300,000 | $0 | ((@f2c $300,000))
 ```
 
-So what about a gain? Cub sues the company that built the ride. [v1] It wants [v1b] $300,000, and the lawyer says it'll [ti1] probably win. [v2] That's a [v2b] gain contingency, [v3] and Cub records [v3b] nothing. A loss goes on the books when it's probable and you can estimate it. [gt] But a gain waits until [ti2] it's realized. [x1] In Year 1, it's only [x1b] probable. [x2] In Year 2, [x2b] a jury agrees, but the other side appeals, so it's still not certain. [x4] Until then, there's a note [x4b] at most. [x3] In Year 3, [x3b] the judgment is final, and that's when Cub records it. [ma] In November 2025, a jury told [ti3] Apple to pay $634 million to [z1] [z1b] Masimo, for infringing a patent. [z2] You [z2b] won't find it in Masimo's income statement for that year. [z3] Its notes say that a gain is recognized when it's [z3b] "realized or realizable." [lg] And one last difference. [f1] If Cub settles a case in February and [f1b] pays, the loss [f1c] goes back to Year 1. [f2] If it settles one in February and [f2b] gets paid, the gain [ti4] doesn't go back. It's [f2c] in Year 2.
+So what about a gain? Cub sues the company that built the ride. [v1] It wants [v1b] $300,000, and the lawyer says it'll [ti1] probably win. [v2] That's a [v2b] gain contingency, [v3] and Cub records [v3b] nothing. A loss goes on the books when it's probable and you can estimate it. [gt] But a gain waits until [ti2] it's realized. [x1] In Year 1, it's only [x1b] probable. [x2] In Year 2, [x2b] a jury agrees, but the other side appeals, so it's still not certain. [x4] All that time, there's a note [x4b] at most. [x3] In Year 3, the appeal is over, [x3b] the judgment is final, and that's when Cub records it. [ma] In November 2025, a jury told [ti3] Apple to pay $634 million to [z1] [z1b] Masimo, for infringing a patent. [z2] You [z2b] won't find it in Masimo's income statement for that year. [z3] Its notes say that a gain is recognized when it's [z3b] "realized or realizable." [lg] And one last difference. [f1] If Cub settles a case in February and [f1b] pays, the loss [f1c] goes back to Year 1. [f2] If it settles one in February and [f2b] gets paid, the gain [ti4] doesn't go back. It's [f2c] in Year 2.
 
 ## The whole thing on one screen (recap)
 
@@ -317,4 +317,4 @@ Here's the whole thing. [o1] If a loss is probable, and you can estimate it, [o1
 
 ## Where to go next (outro)
 
-When you see a lawsuit, don't start with what somebody is asking for. Start with what already happened, and how likely the loss is. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at promises: contracts to buy things, guarantees, warranties, and coupons. [date] See you there.
+When you see a lawsuit, don't start with what somebody is asking for. Start with what already happened, and how likely the loss is. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at promises: contracts to buy things, guarantees, warranties, and free gifts. [date] See you there.

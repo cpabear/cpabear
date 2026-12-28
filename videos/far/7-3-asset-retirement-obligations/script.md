@@ -20,26 +20,26 @@ list plain
 - @d1 The work is __@d1b years away__
 - @d2 The liability is __@d2b* on the books now__
 --- @du
-# Duke Energy __@ti2 owes $9.6 billion__ like this
+# Duke Energy __@ti2 owed $9.6 billion__ like this
 logo duke-energy
-stack max=9625 December 31, 2025, in millions
-- @n1 gray 4668 __@n1b $4,668__ ;; Taking apart nuclear plants
-- @n2 green 4607 __@n2b $4,607__ ;; Closing basins of coal ash
-- @n3 gray 350 $350 ;; Other
-small From Duke Energy's Form 10-K for 2025
+stack max=9625 December 31, 2025
+- @n1 gray 4668 __@n1b $4.67 billion__ ;; Taking apart nuclear plants
+- @n2 green 4607 __@n2b $4.61 billion__ ;; Closing basins of coal ash
+- @n3 gray 350 $0.35 billion ;; Other
+small Rounded, from Duke Energy's Form 10-K for 2025
 --- @ash
-# Why is it a liability __@ti3 before the work starts__?
+# Why is it a liability __@ti3 before the work is done__?
 [left 40]
 image ash-basin 1:1 w=520
 [right]
 big Coal ash is what is left // when __@ash2 coal burns__
 list plain
-- @w1 Nobody has __@w1b sent a bill__
+- @w1 Closing the basins __@w1b takes years__
 - @w2 What makes it __@w2b a debt__?
 - @w3 And __@w3b how much__ is it?
 ```
 
-Some things that a company builds [ti1] have to come down again. Somebody has to pay for that, and it's called an [aro] [aro2] asset retirement obligation. [d1] The work can be [d1b] years away, but [d2] the liability goes [d2b] on the books now. [du] Look at Duke Energy, which makes electricity. At the end of 2025, it [ti2] owed $9.6 billion like this. [n1] Nearly half was for [n1b] taking apart nuclear plants. [n2] And nearly half was for [n2b] closing basins of coal ash. [n3] The rest was small. [ash] Coal ash is what's left when [ash2] coal burns. It sits in those basins, and closing them takes years. [w1] So nobody has [w1b] sent Duke a bill for all of that. [w2] What makes it [w2b] a debt [ti3] already? [w3] And [w3b] how much is it? [title] In this video, we'll see [why] which duties count, and [dayone] put one on the books. Then we'll follow it [years statements settle] to the day the work is done. After that, we'll see what happens [change] when the estimate changes, [chevron] a whole year at Chevron, and [when] what to do if nobody knows the date.
+Some things that a company builds [ti1] have to come down again. Somebody has to pay for that, and it's called an [aro] [aro2] asset retirement obligation. [d1] The work can be [d1b] years away, but [d2] the liability goes [d2b] on the books now. [du] Look at Duke Energy, which makes electricity. At the end of 2025, it [ti2] owed $9.6 billion like this. [n1] Nearly half was for [n1b] taking apart nuclear plants. [n2] And nearly half was for [n2b] closing basins of coal ash. [n3] The rest was small. [ash] Coal ash is what's left when [ash2] coal burns. It sits in those basins, [w1] and closing them [w1b] takes years. So this is the cost of work that [ti3] isn't done yet. [w2] What makes it [w2b] a debt already? [w3] And [w3b] how much is it? [title] In this video, we'll see [why] which duties count, and [dayone] put one on the books. Then we'll follow it [years statements settle] to the day the work is done. After that, we'll see what happens [change] when the estimate changes, [chevron] a whole year at Chevron, and [when] what to do if nobody knows the date.
 
 ## It has to be a legal duty (why)
 
@@ -57,7 +57,7 @@ list plain
 cards h=230
 - @c1 ![law-books] __@c1b A law__ ;; Close the ash basin
 - @c2 ![government] __@c2b A permit__ ;; Remove the dock
-- @c3 ![contract] __@c3b A contract__ ;; Take your machine out // when the lease ends
+- @c3 ![contract] __@c3b A contract__ ;; Take out machines // when the lease ends
 small ARO: asset retirement obligation
 --- @ts
 # Two questions __@ti2 find an ARO__
@@ -145,7 +145,7 @@ list plain
 --- @al
 # Five years __@ti5 use up the whole cost__
 bridge h=390 $
-- @b1 Year 1 | +30000
+- @b1 Year 1 | ((@b1b +30000))
 - @b2 Year 2 | +31000
 - @b3 Year 3 | +32100
 - @b4 Year 4 | +33310
@@ -154,7 +154,7 @@ bridge h=390 $
 text @b7 Accretion of $61,051, and depreciation of $100,000
 ```
 
-Then the years go by, and each year has two entries. First, [ti1] the liability grows, because the payment is getting closer. [a1] In Year 1, it grows by [a2] 10% of $100,000, [a3] which is [a3b] $10,000. [j1] Debit [j1b] accretion expense, [j2] and credit [j2b] the obligation. Now it's $110,000. [a5] So next year, the 10% is more: [a6] $11,000. [dp] Second, the $100,000 that you added to the dock [ti2] gets depreciated, like the rest of it. [p1] Over [p2] five years, [p3] that's [p3b] $20,000 a year. [p4] Debit [p4b] depreciation expense, [p5] and credit accumulated depreciation. [ch] Look at the two together. [l1] The liability goes up, until it's the full $161,051. [l2] [ti3] And the added cost goes down to zero. [tr] Now be careful with accretion. You work it out just like interest, but it [ti4] isn't interest. [tr1] It's an [tr2] operating expense, [tr3] [tr4] not interest expense, [tr5] and it's [tr6] never capitalized as interest. [al] So what does the removal cost each year? [b1] In Year 1, it's $30,000, [b2] and [b3] it goes up a little [b4] every [b5] year. [b6] In all, it's [b6b] $161,051. [b7] That's [ti5] the whole removal, spread over the years that used the dock.
+Then the years go by, and each year has two entries. First, [ti1] the liability grows, because the payment is getting closer. [a1] In Year 1, it grows by [a2] 10% of $100,000, [a3] which is [a3b] $10,000. [j1] Debit [j1b] accretion expense, [j2] and credit [j2b] the obligation. Now it's $110,000. [a5] So next year, the 10% is more: [a6] $11,000. [dp] Second, the $100,000 that you added to the dock [ti2] gets depreciated, like the rest of it. [p1] Over [p2] five years, [p3] that's [p3b] $20,000 a year. [p4] Debit [p4b] depreciation expense, [p5] and credit accumulated depreciation. [ch] Look at the two together. [l1] The liability goes up, until it's the full $161,051. [l2] [ti3] And the added cost goes down to zero. [tr] Now be careful with accretion. You work it out just like interest, but it [ti4] isn't interest. [tr1] It's an [tr2] operating expense, [tr3] [tr4] not interest expense, [tr5] and it's [tr6] never capitalized as interest. [al] So what does the removal cost each year? [b1] In Year 1, it's [b1b] $30,000, [b2] and [b3] it goes up a little [b4] every [b5] year. [b6] In all, it's [b6b] $161,051. [b7] That's [ti5] the whole removal, spread over the years that used the dock.
 
 ## On the statements (statements)
 
@@ -162,8 +162,8 @@ Then the years go by, and each year has two entries. First, [ti1] the liability 
 # The dock is an asset, and __@ti1 its removal is a debt__
 statement Grizzly Inc. ;; From its balance sheet, December 31, Year 1
 - @s1 (label) Asset
-- @s1 > Dock | $600,000
-- @s2 > Less accumulated depreciation | (120,000)
+- @s1 > __@s1b Dock__ | $600,000
+- @s2 > Less __@s2b accumulated depreciation__ | (120,000)
 - @s3 (total) > Dock, net | ((@s3b=black $480,000))
 - @s4 (label) Liability
 - @s4 > __@s4b* Asset retirement obligation__ | ((@s4c $110,000))
@@ -176,12 +176,12 @@ statement Grizzly Inc. ;; From its income statement, Year 1
 text @i3 Without the removal: __@i4 $100,000__ of depreciation, // and __@i5 no accretion__
 ```
 
-Now find it on the statements, at the end of Year 1. [s1] The dock is $600,000, [s2] less $120,000 of depreciation, [s3] so it's at [s3b] $480,000. [s4] And [ti1] its removal is [s4b] a liability, now at [s4c] $110,000. [is] On the income statement, [i0] both costs are [ti2] operating expenses. [i1] There's [i1b] depreciation of $120,000, [i2] and [i2b] accretion of $10,000. [i3] Without the duty to remove the dock, it would be [i4] $100,000 of depreciation, and [i5] no accretion at all.
+Now find it on the statements, at the end of Year 1. [s1] The [s1b] dock is $600,000, [s2] less $120,000 of [s2b] depreciation, [s3] so it's at [s3b] $480,000. [s4] And [ti1] its removal is [s4b] a liability, now at [s4c] $110,000. [is] On the income statement, [i0] both costs are [ti2] operating expenses. [i1] There's [i1b] depreciation of $120,000, [i2] and [i2b] accretion of $10,000. [i3] Without the duty to remove the dock, it would be [i4] $100,000 of depreciation, and [i5] no accretion at all.
 
 ## The day the dock comes out (settle)
 
 ```screen
-# A crew takes the dock out __@ti1 for $160,000__
+# __@ti1 A crew takes the dock out__ for $160,000
 [left 40]
 image dock-crew 1:1 w=520
 [right]
@@ -198,12 +198,12 @@ journal December 31, Year 5
 text @j4 If the crew charges $165,000: __@j5=yellow a loss of $3,949__
 ```
 
-Five years are up, and a crew takes the dock out. [k1] The liability is at [k1b] $161,051. [k2] The crew charges [k2b] [ti1] $160,000. [k3] So the rest is [k3b] a gain, of [k3c] $1,051. [je] In the entry, [j1] debit [j1b] the obligation for all of it, and [ti2] it's gone. [j2] Credit [j2b] cash for what you paid, [j3] and the difference is [j3b] the gain on settlement. [j4] And if the crew had charged $165,000? Then it's [j5] a loss, of $3,949.
+Five years are up, and [ti1] a crew takes the dock out. [k1] The liability is at [k1b] $161,051. [k2] The crew charges [k2b] $160,000. [k3] So the rest is [k3b] a gain, of [k3c] $1,051. [je] In the entry, [j1] debit [j1b] the obligation for all of it, and [ti2] it's gone. [j2] Credit [j2b] cash for what you paid, [j3] and the difference is [j3b] the gain on settlement. [j4] And if the crew had charged $165,000? Then it's [j5] a loss, of $3,949.
 
 ## A new estimate (change)
 
 ```screen
-# After two years, the estimate changes __@ti1 by $20,000__
+# After two years, __@ti1 the estimate changes__ by $20,000
 table The change, with __@ch 3 years left__ | Rate | Factor | Today
 - @u1 __@u1b $20,000 more__ | __@u2* Today's: 8%__ | 0.793832 | ((@u3 $15,877))
 - @v1 __@v1b $20,000 less__ | __@v2* The original: 10%__ | 0.751315 | ((@v3 $15,026))
@@ -234,7 +234,7 @@ list plain
 small From Duke Energy's Form 10-K for 2025
 ```
 
-Estimates change, though. Go back to the end of Year 2, with [ch] three years left. Say Grizzly finds out that the removal will cost [u1] [u1b] [ti1] $20,000 more. Discount the increase at [u2] today's rate, which is now 8%, and it adds [u3] $15,877. [v1] But if it'll cost [v1b] $20,000 less, use [v2] the original rate, 10%. That takes off [v3] $15,026. [wy] Why [ti2] two rates? [y1] An increase is like [y1a] [y1b] a new layer of debt, added today, [y1c] so it gets [y1d] today's rate. [y2] A decrease [y2a] takes back part of [y2b] the old layer, [y2c] so it keeps [y2d] the old rate. That's different from closing a plant, where the first rate stays either way. [bo] And whichever way it goes, [ti3] the dock changes by the same amount. [o1] For the increase, debit [o1b] the dock, [o2] and credit [o2b] the obligation. [o3] Then depreciate the extra over [o4] the three years that are left. [dk] It happens to real companies, too. [dk1] In 2024, Duke Energy raised its estimates by [dk2] about $1 billion. [dk3] That was mainly because of [dk4] [ti4] a new federal rule on coal ash.
+[ti1] Estimates change, though. Go back to the end of Year 2, with [ch] three years left. Say Grizzly finds out that the removal will cost [u1] [u1b] $20,000 more. Discount the increase at [u2] today's rate, which is now 8%, and it adds [u3] $15,877. [v1] But if it'll cost [v1b] $20,000 less, use [v2] the original rate, 10%. That takes off [v3] $15,026. [wy] Why [ti2] two rates? [y1] An increase is like [y1a] [y1b] a new layer of debt, added today, [y1c] so it gets [y1d] today's rate. [y2] A decrease [y2a] takes back part of [y2b] the old layer, [y2c] so it keeps [y2d] the old rate. That's different from closing a plant, where the first rate stays either way. [bo] And whichever way it goes, [ti3] the dock changes by the same amount. [o1] For the increase, debit [o1b] the dock, [o2] and credit [o2b] the obligation. [o3] Then depreciate the extra over [o4] the three years that are left. [dk] It happens to real companies, too. [dk1] In 2024, Duke Energy [ti4] raised its estimates by [dk2] about $1 billion. [dk3] That was mainly because of [dk4] a new federal rule on coal ash.
 
 ## One year at Chevron (chevron)
 
@@ -242,7 +242,7 @@ Estimates change, though. Go back to the end of Year 2, with [ch] three years le
 # Chevron has to __@ti1 close its wells__
 logo chevron
 [left 40]
-image oilfield 1:1 w=500
+image oil-pump 1:1 w=500
 [right]
 big @c1 Start of 2025: __@c1b $12.7 billion__
 list plain
@@ -253,16 +253,16 @@ list plain
 logo chevron
 bridge h=360 $
 - @b1 (start) Start // of 2025 | 12.7
-- @b2 New | +1.9
-- @b3 Settled // or sold | -1.6
+- @b2 New | ((@b2b +1.9))
+- @b3 Settled // or sold | ((@b3b -1.6))
 - @b4 Accretion | ((@b4b +0.6))
-- @b5 Higher // estimates | +1.4
+- @b5 Higher // estimates | ((@b5b +1.4))
 - @b6 (total) End // of 2025 | ((@b6b 15.0))
 text @pc Accretion is about __@pc2 5% of what it owed at the start__
 small In billions, rounded and grouped, from Chevron's Form 10-K for 2025
 ```
 
-You can see all of this in one year at [c1] Chevron. At the start of 2025, it owed [c1b] $12.7 billion. [c2] That's to [ti1] close its [c2b] oil and gas wells, [c3] and take down [c3b] the equipment. [br] Then [ti2] four things happened. [b1] It started at $12.7 billion. [b2] It bought and built more assets, and they came with $1.9 billion of new obligations. [b3] It took off $1.6 billion, because it did some of the work, or sold the asset. [b4] Accretion added [b4b] $0.6 billion, [pc] which is about [pc2] 5% of what it owed at the start. Nobody sent a bill for that. It's only time passing. [b5] And higher estimates added $1.4 billion. [b6] So at the end of the year, it owed [b6b] $15 billion.
+You can see all of this in one year at [c1] Chevron. At the start of 2025, it owed [c1b] $12.7 billion. [c2] That's to [ti1] close its [c2b] oil and gas wells, [c3] and take down [c3b] the equipment. [br] [b1] From there, [ti2] four things moved it. [b2] It bought and built more assets, and they came with [b2b] $1.9 billion of new obligations. [b3] It took off [b3b] $1.6 billion, because it did some of the work, or sold the asset. [b4] Accretion added [b4b] $0.6 billion, [pc] which is about [pc2] 5% of what it owed at the start. Nobody sent a bill for that. It's only time passing. [b5] And higher estimates added [b5b] $1.4 billion. [b6] So at the end of the year, it owed [b6b] $15 billion.
 
 ## When nobody knows the date (when)
 

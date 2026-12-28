@@ -290,7 +290,7 @@ cards h=165
 - @k2 ![pay-window] Employee pay
 - @k3 ![factory-machine] Depreciation
 - @k4 ![software-box] Amortization
-- @k5 ![oilfield] Depletion
+- @k5 ![oil-pump] Depletion
 --- @pu
 # One line on the statement, __@ti2 three in the note__
 table If Kodiak Corp. were public |

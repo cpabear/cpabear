@@ -313,7 +313,7 @@ eq @sold 200,000 tons × $2.90 = $580,000
 --- @cp
 # Oil and gas __@ti3 work the same way__
 [left 38]
-image oilfield 1:1 w=500
+image oil-pump 1:1 w=500
 [right]
 logo conocophillips
 big @cp1 One line on its income statement
