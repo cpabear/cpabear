@@ -14,6 +14,266 @@ What the videos may say about real companies, governments, and charities. Each e
 - **Whose rules.** An issuer's audit follows the PCAOB's standards and a nonissuer's the AICPA's. Each case says which. Don't use one to show a rule that only the other has.
 - **A firm is not its name.** What one team did in one audit says nothing about the firm today: name the firm once, give the year, and go on to the lesson.
 
+## 0.1 How the AUD exam works and how to use this series
+
+### Half of all tries at AUD pass (no logo)
+- What happened: The AICPA publishes how many AUD exams pass. In 2025, 48.21% did. The four quarters of 2025 were close together: 44.30%, 49.05%, 50.03%, and 48.78%. In the first three quarters of 2026, it was 50.03%.
+- What it shows: About one try in two passes. AUD is neither the easiest section nor the hardest.
+- Figures: 2025, whole year: AUD 48.21%, FAR 42.12%, REG 63.12%, BAR 41.94%, ISC 67.79%, TCP 77.65% (on a slide: 48, 42, 63, 42, 68, 78). 2026, three quarters together: AUD 50.03%, FAR 43.54%, REG 66.32%, BAR 43.88%, ISC 68.56%, TCP 79.75%. AUD's quarters in 2026: 47.80%, 49.38%, 52.23%.
+- Quote, exact: the page says that the exam "is not harder or easier to pass at different times".
+- For the slide's source line: AICPA and CIMA, CPA Exam scoring and pass rates, 2025
+- Careful: It is the share of exams taken, retakes included, not the share of people. It is not a "score of 75%": a score runs from 0 to 99, 75 passes, and it isn't a percent correct or a curve. These exams came before the 2027 blueprints. 2026 is not a full year on the page yet. FAR 0.1 uses the same page for FAR, so say the AUD figure first here.
+- Source: https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates (opened, yes)
+
+## 1.1 One audit from start to finish
+
+### Walmart's audit: one firm since 1969 (logos: walmart, ey)
+- What happened: Walmart's fiscal 2026 ended on January 31, 2026. EY signed its report on March 13, 2026. The report says that EY has been Walmart's auditor since 1969, which Walmart says is before it first sold shares to the public. Walmart paid EY $44.7 million in audit fees for that year, and $46.1 million in all.
+- What it shows: The whole road of an audit, from accepting the client to the report, at a company that everyone knows. The year ends, the work goes on for weeks, and the report carries the day the auditor had enough evidence. The audit fee also covers the audit of internal control, the reviews of each quarter, and the audits of subsidiaries that other countries require.
+- Figures: Year-end to report: 41 days (ours). Fees for fiscal 2026 and fiscal 2025, from the 2026 proxy statement: audit fees $44,712,000 and $36,306,000; audit-related $1,335,000 and $1,586,000; tax none and none; all other $24,000 and $24,000; total $46,071,000 and $37,916,000. On a slide, in millions: 44.7 + 1.3 + 0 + 0.0 = 46.1 does not add up to the last digit, so write "$44.7 million audit, $46.1 million in all".
+- Quote, exact: "We have served as the Company's auditor since 1969."
+- For the slide's source line: Walmart, Form 10-K for fiscal 2026 and 2026 proxy statement
+- Careful: Say "EY has been the auditor since 1969", never that the same people have. The proxy speaks of "the mandatory five-year rotation" of the lead partner, which is 2.6's topic. PCAOB standards, and an integrated audit. Walmart says that the rise in fees was "primarily driven by additional audit procedures related to global business lines and Walmart's financial systems and functions modernization". Unit 5.6 uses Walmart for its bribery case: another fact.
+- Source: https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm (opened, yes); https://stock.walmart.com/2026-proxy-statement pages 49 to 51 (opened, yes)
+
+### Apple's fees (logos: apple, ey) - spare
+- What happened: Apple paid EY $24.7 million in audit fees for fiscal 2025, and $34.3 million in all. EY has been its auditor since 2009.
+- What it shows: The same as Walmart's. Apple also buys tax work from its auditor, which Walmart doesn't, so it would serve 2.5 as well.
+- Figures (in thousands, 2025 and 2024): audit 24,703 and 22,381; audit-related 2,274 and 2,418; tax 4,533 and 3,435; all other 2,767 and 2,037; total 34,277 and 30,271.
+- For the slide's source line: Apple, 2026 proxy statement
+- Careful: Units 12 and 13 use the auditor's report on Apple, so keep to the fees.
+- Source: https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm (opened, yes)
+
+## 1.2 Audit, review, compilation, or preparation?
+
+### Microsoft: the quarter is reviewed, the year is audited (logos: microsoft, deloitte)
+- What happened: On July 29, 2026, Deloitte signed its audit report on Microsoft's year that ended June 30, 2026: "In our opinion, the financial statements present fairly". On October 28, 2026, it signed a report on the next quarter, which ended September 30, 2026. That one gives no opinion. It says "we are not aware of any material modifications that should be made".
+- What it shows: The same firm, the same client, three months apart, and two levels of assurance. An audit gives an opinion. A review gives limited assurance, from inquiries and analytical procedures.
+- Figures: none needed beyond the dates.
+- Quote, exact: a review "is substantially less in scope than an audit". From the review report: "Accordingly, we do not express such an opinion."
+- For the slide's source line: Microsoft, 2026 annual report, and Form 10-Q for September 30, 2026
+- Careful: Both are under PCAOB standards (the review under AS 4105), not SSARS. The chapter's review for a private company is a SSARS one, with the same idea and the same words, "not aware of any material modifications". Unit 14.3 has the interim review in full, with Delta. Say "limited assurance" as the chapter does; the report itself doesn't use those words.
+- Source: https://www.microsoft.com/investor/reports/ar26/index.html (opened, yes); https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/MSFT_FY27q1_10Q.docx, the company's own copy of the 10-Q (opened, yes); the filing is at https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm
+
+### New York sets the level by a charity's revenue (no logo)
+- What happened: A charity registered to raise money in New York files a yearly report with the attorney general. If its revenue and support are more than $1 million, a CPA's audit report goes with it. From $250,000 to $1 million, a CPA's review report. Up to $250,000, neither one: its own unaudited report will do.
+- What it shows: Who needs which service. A lower level costs less and gives less assurance, and here a law picks it by size.
+- Figures: over $1,000,000, audit; at least $250,000 and not more than $1,000,000, review; not over $250,000, unaudited.
+- Quote, exact: the review follows "statements on standards for accounting and review services", which is SSARS, by its full name.
+- For the slide's source line: New York Executive Law, section 172-b
+- Careful: Only charities that must register to ask for gifts in New York, not every charity there. After a review, the attorney general may still ask for an audit. The law's own two lines meet at $250,000 exactly, so don't put a charity on the line in an example. Unit 15.2 has this law as its second choice, so use it in one place only. California has a law of this kind too, but its page refused to open, so don't cite it.
+- Source: https://www.nysenate.gov/legislation/laws/EXC/172-B (opened, yes)
+
+## 1.3 Assertions: how one number can be wrong
+
+One case for each kind of mistake. Two are plenty in one video. Luckin first, then Monsanto or Colonial.
+
+### Luckin Coffee sells coffee to nobody: occurrence (logo: luckin-coffee)
+- What happened: The SEC said in December 2020 that Luckin Coffee, a coffee chain from China with shares on Nasdaq, had made up more than $300 million of retail sales, from at least April 2019 through January 2020. It used related parties to create false sales. To hide them, it raised its expenses by more than $190 million, made a fake operations database, and altered accounting and bank records. The scheme came out during the yearly outside audit. Luckin agreed to pay $180 million.
+- What it shows: Occurrence. The sale is in the books, and it never happened.
+- Figures: revenue overstated by about 28% for the period that ended June 30, 2019, and about 45% for the one that ended September 30, 2019. More than $300 million of sales; more than $190 million of expenses; penalty of $180 million.
+- For the slide's source line: SEC, press release on Luckin Coffee, December 16, 2020
+- Careful: "The SEC said" or "alleged". Settled without admitting or denying. The two percentages are for the reported periods, not the year. Don't say that its auditor missed it: the release says it was found in the annual audit. Its shares left Nasdaq on July 13, 2020, and the company is still in business.
+- Source: https://www.sec.gov/newsroom/press-releases/2020-319 (opened, yes)
+
+### Monsanto leaves out what it owes: completeness (logo: monsanto)
+- What happened: In 2009, Monsanto promised its two largest distributors of Roundup, the weed killer, that they would get their full rebates. It left $44.5 million of them out of fiscal 2009 and booked them in fiscal 2010. The SEC said that this raised its 2009 revenue and gross profit by about that much. Another $48 million belonged to 2010 and went into 2011. In 2016, Monsanto agreed to pay $80 million.
+- What it shows: Completeness, of a liability: the rebate is owed, and the year's books don't have it. The cost then lands in the wrong year, so it is a cutoff mistake too. A missing rebate makes profit too high.
+- Figures: $44.5 million (fiscal 2009, which ended August 31, 2009), $48 million (fiscal 2010). Penalty $80 million.
+- For the slide's source line: SEC, order against Monsanto, February 9, 2016
+- Careful: "The SEC found". Settled without admitting or denying. Rebates come off revenue, so say "revenue was too high", not "sales were made up". Monsanto has belonged to Bayer since 2018, so say "Monsanto, which is now part of Bayer" (the last from our own knowledge, not this source).
+- Source: https://www.sec.gov/files/litigation/admin/2016/33-10037.pdf (opened, yes); https://www.sec.gov/newsroom/press-releases/2016-25 (opened, yes)
+
+### Colonial Bank keeps loans that it doesn't own: rights (no logo)
+- What happened: Colonial Bank was one of the 25 largest banks in the United States, and it failed in 2009. The Justice Department said that its books held about $900 million of home loans from one lender when the loans had already been sold to Freddie Mac and other investors. A jury convicted the lender's chairman in 2011, and others pleaded guilty.
+- What it shows: Rights and obligations. The loans were real, and somebody else owned them.
+- Figures: about $900 million of loans already sold; about $500 million more in pools of loans that were fake or worthless by August 2009 (existence and valuation).
+- Quote, exact: the loans were on the books "when in fact the loans had already been sold to Freddie Mac and other investors"
+- For the slide's source line: U.S. Department of Justice, June 30, 2011
+- Careful: Proven at a trial, so "the bank's books held" is fair. Name nobody. It was a fraud by a customer and some of the bank's own people, so don't say "the bank's management". The release was read from a copy that a federal inspector general keeps.
+- Source: https://www.fhfaoig.gov/Content/Files/862%20CRM.pdf (opened, yes)
+
+### Computer Associates keeps the quarter open: cutoff (logo: computer-associates) - spare
+- What happened: The SEC said in 2004 that this software company "routinely kept its books open to record revenue from contracts executed after the quarter ended". It counted more than $3.3 billion of revenue too early, from at least 363 contracts. It agreed to pay $225 million to shareholders.
+- What it shows: Cutoff. The sale is real, and it is in the wrong period.
+- Figures: $2.2 billion in fiscal 2000 and 2001, and more than $1.1 billion in earlier quarters.
+- For the slide's source line: SEC, press release 2004-134, September 22, 2004
+- Careful: "The SEC alleged". `cases-f.md` has this company in full, with its "35-day month", so leave it to that unit and use it here in one line at most.
+- Source: https://www.sec.gov/news/press/2004-134.htm (opened, yes)
+
+## 1.4 Skepticism: the shipment that did not add up
+
+### The bank had "no record of a CD" (logo: bdo)
+- What happened: General Employment Enterprises, a staffing company, said that it had put $2.3 million, nearly all its cash, into a 90-day certificate of deposit. The bank didn't pay it back in October 2009, and a bank employee told BDO that the bank had "no record of a CD". But BDO held a confirmation signed by the bank's own president. Then $2.3 million came in from three companies that had nothing to do with the bank, and management's stories about it didn't agree. BDO wrote to the audit committee to demand an independent investigation, took the letter back days later, and signed a clean opinion in January 2010. The deposit had never existed.
+- What it shows: Both halves of the chapter's idea. A document looked right and was not: the confirmation was false, and signed by the right person. And skepticism isn't only noticing. BDO noticed, asked, and then settled for answers that didn't add up.
+- Figures: $2.3 million, about half of the company's assets. In 2015, BDO agreed to pay about $600,000 of fees and interest, and a penalty of $1.5 million.
+- Quote, exact: BDO "never received rational explanations as to why the $2.3 million went missing"
+- For the slide's source line: SEC, order against BDO USA, September 9, 2015
+- Careful: Here the firm did admit the facts and the violation, which is rare, so "BDO admitted it" is right. The bank's president later pleaded guilty: say "the bank's president", with no name. The fiscal year ended September 30, 2009. The rules were the PCAOB's interim ones (AU 230 and AU 330), which AS 1000 and AS 2310 have replaced since. Don't say that BDO was in on it. BDO is the U.S. firm, and it is a different company from the bank BDO in the Philippines.
+- Source: https://www.sec.gov/newsroom/press-releases/2015-184 (opened, yes); https://www.sec.gov/files/litigation/admin/2015/34-75862.pdf (opened, yes)
+
+### KPMG and Miller Energy's Alaska wells (logo: kpmg) - spare
+- What happened: KPMG gave a clean report to an oil and gas company whose assets in Alaska were, in the SEC's words, "grossly overstated". In 2017 it agreed to pay more than $6.2 million.
+- What it shows: A new client, a bargain that looked too good, and too little doubt.
+- Figures: $4,675,680 of audit fees given back, $558,319 of interest, and a $1 million penalty.
+- For the slide's source line: SEC, press release 2017-142, August 15, 2017
+- Careful: Settled without admitting or denying. KPMG already has four places in these units. The page doesn't give what the company paid for the wells, so don't state a price.
+- Source: https://www.sec.gov/newsroom/press-releases/2017-142 (opened, yes)
+
+Wirecard is not here: FAR 3.2 already uses its missing Philippine bank balances.
+
+## 2.1 The seven threats and what to do about them
+
+### EY lobbies Congress for its own audit clients: advocacy (logo: ey)
+- What happened: EY had a group in Washington that lobbied for its clients, and two of them were audit clients. In the years before 2009, it sent letters to congressional staff that urged them to pass bills one client wanted. It asked them to put a provision into a bill. For the other client, it marked up a draft bill with words that the client had written. In 2014, EY agreed to pay $4.07 million.
+- What it shows: The advocacy threat: the auditor takes the client's side in front of others. It can't argue for a client and judge it too.
+- Figures: $1.24 million of fees given back, $351,925.98 of interest, and a $2.48 million penalty: $4,071,925.98.
+- Quote, exact: "When an auditor acts as an advocate for its audit client, that independence is compromised."
+- For the slide's source line: SEC, order against Ernst & Young, July 14, 2014
+- Careful: "The SEC found". Settled without admitting or denying. The clients aren't named (A and B). The SEC's rule, not the AICPA's, though the threat is the same one. Lobbying as such isn't a crime, so don't call it illegal.
+- Source: https://www.sec.gov/newsroom/press-releases/2014-136 (opened, yes); https://www.sec.gov/files/litigation/admin/2014/34-72602.pdf (opened, yes)
+
+### Enron paid its auditor a million dollars a week: self-interest and undue influence (no logo)
+- What happened: In 2000, Enron paid Arthur Andersen about $52 million. About $25 million was for the audit, and about $27 million was for consulting. A Senate committee's report put it at "$1 million per week".
+- What it shows: The self-interest threat, and the undue influence that comes with it. A firm with that much to lose finds it hard to say no.
+- Figures: $52 million = $25 million + $27 million (all "about").
+- Quote, exact: Enron "paid Andersen about $52 million or $1 million per week for its work"
+- For the slide's source line: U.S. Senate, Permanent Subcommittee on Investigations, July 2002
+- Careful: Unit 3.5 has Andersen and Enron's shredded papers; this is another fact. The report says that the fees raised doubts about independence, not that they caused the audit to fail. Most of that consulting would now be banned for an audit client (2.3 and 2.5).
+- Source: https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/REPORT%20-%20Role%20of%20Board%20of%20Directors%20In%20Enron's%20Collapse%20(July%202002).pdf about page 55 (opened, yes)
+
+## 2.2 Independence 1: who is covered, and what they may own
+
+### Two EY partners got too close (logo: ey)
+- What happened: In 2016, EY agreed to pay $9.3 million over two audits. On one, a senior partner became close friends with the client's CFO: they stayed at each other's homes and took trips "with no valid business purpose". On the other, a partner was in a romantic relationship with a client's finance executive. In both, the SEC said that EY wasn't independent.
+- What it shows: The rules name spouses and close relatives, and they don't stop there. A tie that isn't on any list can still break independence, in fact or in appearance.
+- Figures: $4.975 million (the friendship, January 2012 to March 2015) + $4.366 million (the relationship, March 2012 to June 2014) = $9.341 million (ours); say "$9.3 million".
+- Quote, exact: they "stayed overnight at each other's homes on multiple occasions"
+- For the slide's source line: SEC, press release 2016-187, September 19, 2016
+- Careful: Settled without admitting or denying. SEC rules, not the AICPA's. Name nobody and no client. The SEC also said that EY's own checks "did not specifically inquire about non-familial close personal relationships". The old script's statements about it hold.
+- Source: https://www.sec.gov/newsroom/press-releases/2016-187 (opened, yes)
+
+### KPMG puts $25 million in a client's fund: a direct interest (logo: kpmg)
+- What happened: In May 2000, KPMG put $25 million of its own cash into a money market fund, and it was the fund's auditor. The money stayed until December 2000, and for a while it was about 15% of the fund's net assets. Nobody had checked the firm's list of banned investments. The SEC censured KPMG in 2002.
+- What it shows: A direct financial interest breaks independence at any amount, by accident or not. Here the firm itself owned it.
+- Figures: $25 million, May 5 to December 19, 2000; about 15% of net assets from July to September.
+- Quote, exact: "the firm lacked adequate policies or procedures to prevent or detect this independence problem"
+- For the slide's source line: SEC, press release 2002-4, January 2002
+- Careful: Settled without admitting or denying. A censure, and the release mentions no fine. Someone at the fund's manager found it, not KPMG.
+- Source: https://www.sec.gov/news/press/2002-4.txt (opened, yes); https://www.sec.gov/litigation/admin/34-45272 (opened, yes)
+
+### PwC counts its own shares (logo: pwc) - spare
+- What happened: A review for the SEC in January 2000 counted 8,064 violations of the independence rules at PwC. 1,301 of its 2,698 partners had reported at least one themselves. About 32% were for shares or options in clients.
+- What it shows: How easy the rule is to break when nobody keeps a list.
+- Figures: 8,064 in all; 2,565 for shares or options.
+- For the slide's source line: SEC, press release 2000-4, January 6, 2000
+- Careful: The rules covered more of a firm's people then than they do now (our knowledge, not the page's), so many of these would be fine today. The release calls some of them "excusable mistakes".
+- Source: https://www.sec.gov/news/press/2000-4.txt (opened, yes)
+
+## 2.3 Independence 2: extra services, fees, gifts, and lawsuits
+
+### PwC designs a client's software: a management job (logo: pwc)
+- What happened: In 2014, PwC managed, designed, and set up a software system for a technology company that it audited. The system was for the company's own risk and compliance, and the client let PwC "make those decisions for us". The engagement letter called the work assessments and recommendations. In 2019, PwC agreed to pay about $7.9 million.
+- What it shows: An auditor may advise. It may not decide for the client, or design a system that is part of what it audits. What counts is the work done, not the words in the letter.
+- Figures: $3,830,213 of fees given back + $613,842 of interest + a $3.5 million penalty = $7,944,055 (ours); say "about $7.9 million".
+- Quote, exact: the client let PwC "make those decisions for us"
+- For the slide's source line: SEC, order against PricewaterhouseCoopers, September 23, 2019
+- Careful: Settled without admitting or denying. The client isn't named (Issuer A). SEC and PCAOB rules; the AICPA's rule against management responsibilities is much the same, but its rule on systems is looser for private clients, so follow the chapter there. The same order says that PwC didn't tell 15 clients' audit committees about extra work the way Rule 3525 asks: that part fits 2.5.
+- Source: https://www.sec.gov/newsroom/press-releases/2019-184 (opened, yes); https://www.sec.gov/files/litigation/admin/2019/34-87052.pdf (opened, yes)
+
+### EY takes a share of Cintas's tax savings: a contingent fee (logos: ey, cintas)
+- What happened: Cintas rents out work uniforms, and EY has audited it since 1968. From 2009 to 2018, EY also found tax credits for it, and it billed a share of what it found: about 10% of the federal credits and 15% of the state and local ones. The engagement letters said that it would charge for its time. The SEC said that EY wasn't independent of Cintas in all that time.
+- What it shows: A contingent fee: the auditor earns more when the client gets more. It is banned with an audit client.
+- Figures: 10% and 15%; July 2009 to August 2018.
+- Quote, exact: EY "was not independent of Cintas during that time period"
+- For the slide's source line: SEC, orders of December 10, 2021
+- Careful: These orders were against four people, and not against EY, so don't say "EY was fined", and name none of them. They didn't admit or deny. SEC rules; the AICPA bans contingent fees with audit and review clients too.
+- Source: https://www.sec.gov/enforce/34-93749-s (opened, yes); https://www.sec.gov/files/litigation/admin/2021/34-93749.pdf (opened, yes)
+
+## 2.4 Client secrets, client records, and referral fees
+
+### A Rolex for Herbalife's secrets (logos: kpmg, herbalife, skechers)
+- What happened: A senior KPMG partner told a friend secret news about five audit clients before it was public. The friend made more than $1.2 million on the shares, and paid with "bags of cash and a Rolex". In April 2013, KPMG resigned from Herbalife and Skechers. It took back its audit reports on Herbalife for 2010, 2011, and 2012, though it said that nothing was wrong with the numbers. Another firm audited all three years again, with no material changes, and Herbalife spent about $20.4 million on it. The partner got 14 months in prison.
+- What it shows: Why confidentiality is a rule and not good manners. One leak broke the firm's independence too, and the client paid for it.
+- Figures: five clients; more than $1.2 million of trading profits; at least $50,000 in cash and a $12,000 watch; $20.4 million of costs for the second audit in 2013.
+- Quote, exact: KPMG "had no option but to withdraw its audit reports"
+- For the slide's source line: SEC, press release 2013-58; Herbalife, Form 8-K, April 2013, and Form 10-K for 2013
+- Careful: Say "a KPMG partner", with no name. KPMG itself wasn't accused. The partner pleaded guilty, so "told" and "was paid" are fair. The $20.4 million is "re-audit fees and other related expenses", not the auditor's bill alone. The news stories give other totals for the bribes (about $70,000 in all), so say "cash and a Rolex". The sentence of 14 months, and a fine of $100,000, on April 24, 2014, is from Fox News, since the Justice Department's page did not open. KPMG's reports on Skechers were not checked, so tell the second audit for Herbalife alone.
+- Source: https://www.sec.gov/newsroom/press-releases/2013-2013-58htm (opened, yes); https://www.sec.gov/Archives/edgar/data/0001180262/000129993313000642/htm_47441.htm (opened, yes); https://ir.herbalife.com/news-events/press-releases/detail/396/herbalife-ltd-announces-completion-of-re-audit-for-fiscal (opened, yes); https://www.sec.gov/Archives/edgar/data/0001180262/000119312514057107/d646721d10k.htm (opened, yes); https://www.foxnews.com/us/former-kmpg-partner-who-took-bribes-for-providing-inside-information-gets-14-months-in-prison (opened, yes)
+
+No case for client records or for referral fees. The one lead for fees, the FTC's order of 1990 against the AICPA, would not open at a source we could use.
+
+## 2.5 What the SEC and PCAOB add for public companies
+
+### KPMG keeps a client's books, and lends it a boss (logo: kpmg)
+- What happened: From 2007 to 2011, KPMG did extra work for companies tied to three of its audit clients. It kept their books and ran their payroll. It also hired a retired executive from one of them and lent that person back, to do the same job as before. In 2014, KPMG agreed to pay $8.2 million.
+- What it shows: The SEC's list of banned services. Bookkeeping is on it, and so is acting as the client's management or employee. The rules reach the client's affiliates, not only the client.
+- Figures: $5,266,347 of fees given back + $1,185,002 of interest + a $1,775,000 penalty = $8,226,349 (ours); say "$8.2 million".
+- For the slide's source line: SEC, press release 2014-12, January 24, 2014
+- Careful: "The SEC found". Settled "[w]ithout admitting or denying the findings". The clients aren't named. Don't use it next to 2.4, which is KPMG too.
+- Source: https://www.sec.gov/newsroom/press-releases/2014-12 (opened, yes)
+
+### Walmart's committee says yes first (logos: walmart, ey)
+- What happened: Walmart's audit committee approved everything that EY did for it in fiscal 2026 before the work began. The list is short: $44.7 million of audit fees, $1.3 million of related work, no tax work at all, and $24,000 of anything else.
+- What it shows: Preapproval. At a public company, the audit committee hires the auditor and must agree to each service first, and the fees are public.
+- Figures: see 1.1. Audit fees are about 97% of the total (ours: 44,712 / 46,071).
+- For the slide's source line: Walmart, 2026 proxy statement
+- Careful: Tax services are not banned at a public company: Walmart's auditor simply sold it none. Apple's sold it $4.5 million of tax work in fiscal 2025 (see 1.1), which makes a good pair.
+- Source: https://stock.walmart.com/2026-proxy-statement pages 49 to 51 (opened, yes)
+
+## 2.6 Partner rotation and the cooling-off year
+
+### Procter & Gamble: the same firm since 1890 (logos: procter-gamble, deloitte)
+- What happened: Deloitte's report on Procter & Gamble for the year that ended June 30, 2026, says that it has been the auditor since 1890. The firm can stay. The person in charge can't: the proxy statement says that the lead partner changes, because the SEC requires it, and that the audit committee helps to choose the next one.
+- What it shows: Rotation is for partners, not for firms. Five years on, five years off, and the firm goes on.
+- Figures: 1890 to 2026 is 136 years (ours). At five years each, that would be more than 27 lead partners, but the rule is much younger than the audit, so don't say it.
+- Quote, exact: "We have served as the Company's auditor since 1890."
+- For the slide's source line: Procter & Gamble, Form 10-K for fiscal 2026 and 2026 proxy statement
+- Careful: Say "a firm that is now part of Deloitte" only if you have a source; ours says "we". The same committee "will periodically consider whether there should be a rotation" of the firm: it is their choice, and no U.S. rule asks for it.
+- Source: https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm (opened, yes); https://s204.q4cdn.com/332108499/files/content_files/ADA-2026-Proxy-Statement.pdf about page 87 (opened, yes)
+
+### Seven years in a row, in two different jobs (no logo)
+- What happened: At a small firm, Blue & Co., one partner was the quality reviewer of three audits for 2013 and 2014, and then the lead partner for 2015 to 2019. That made 2018 and 2019 the sixth and seventh years in a row. In 2023, the PCAOB censured the firm and fined it $75,000.
+- What it shows: The two jobs share one clock. Time as the quality reviewer counts toward the five years as lead.
+- Figures: 2 + 5 = 7 years (ours). $75,000.
+- For the slide's source line: PCAOB, order against Blue & Co., August 8, 2023
+- Careful: Settled without admitting or denying. The audits were of employees' savings plans that file with the SEC, so the SEC's rule applied. The firm reported itself, and the PCAOB says that the fine would have been larger otherwise. Name no partner.
+- Source: https://assets.pcaobus.org/pcaob-dev/docs/default-source/enforcement/decisions/documents/105-2023-018-blues.pdf (opened, yes)
+
+### The new CFO who cost a company its auditor (no logo)
+- What happened: In August 2004, part of a small public company, CGI Holding, hired a former partner of its audit firm as its CFO. On August 30, the firm wrote that "due to this hiring" it had to stop being the auditor for "the required cooling off period of one year".
+- What it shows: The cooling-off year. The person takes the job, and the firm loses the client.
+- Quote, exact: "the required cooling off period of one year"
+- For the slide's source line: CGI Holding, Form 8-K, August 31, 2004
+- Careful: An obscure company, but its own filing says exactly what the rule does. Name nobody. It isn't a penalty, and nobody broke a rule: the firm stepped down in time.
+- Source: https://www.sec.gov/Archives/edgar/data/0000829323/000082932304000048/cgi8k0831.txt (opened, yes)
+
+## 2.7 One auditor, four rulebooks: AICPA, SEC, GAO, and DOL
+
+### Home Depot's savings plan: two rulebooks at once (logos: home-depot, kpmg)
+- What happened: Home Depot's workers save for retirement in a plan with $15.7 billion in it. KPMG audits the plan, and it audits Home Depot too. Its report on the plan for 2025 says that it must be independent under the SEC's and the PCAOB's rules. The plan also falls under the Department of Labor's law for such plans, ERISA, and the report covers a schedule that the department asks for.
+- What it shows: The client decides which rulebooks apply, and more than one can apply at once. The auditor has to pass all of them.
+- Figures: net assets available for benefits $15,730 million on December 31, 2025; say "$15.7 billion". KPMG has audited the plan since 1997 and Home Depot since 1979.
+- For the slide's source line: The Home Depot FutureBuilder, Form 11-K for 2025
+- Careful: The plan files with the SEC because workers can hold Home Depot shares in it; most plans don't, and then the SEC's rules stay out. The report names the SEC and the PCAOB for independence, and the Department of Labor for the schedule: that DOL's independence rule applies as well is the chapter's point, not the report's words. Don't name the plan's rules as broken: this is a clean case.
+- Source: https://www.sec.gov/Archives/edgar/data/354950/000162828026045225/hd-20251231.htm (opened, yes); https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm (opened, yes)
+
+### One share was too many: the Labor Department's old rule (no logo)
+- What happened: Until 2022, a firm couldn't audit a retirement plan if one partner had held a single share of the employer at any time in the year under audit, even before anybody thought of hiring the firm. In September 2022, the Department of Labor changed that. A new auditor may take the job if the shares of a public company are sold before it signs up and starts work.
+- What it shows: DOL looks at the employer's shares, not only the plan, and it had its own clock.
+- Quote, exact: ineligible "if even one partner of the firm held a single share of the publicly traded stock of the sponsor at any time during 2020, the year under audit"
+- For the slide's source line: U.S. Department of Labor, Interpretive Bulletin 2022-01
+- Careful: The exception is for a new engagement and for publicly traded shares. Shares held during the engagement still break independence, and so does keeping the plan's books. The quote is DOL's example of the old rule of 1975.
+- Source: https://www.govinfo.gov/content/pkg/FR-2022-09-06/html/2022-18898.htm (opened, yes)
+
+### New York's comptroller checks the subway's owner (no logo) - optional, for GAO
+- What happened: New York State's comptroller audited the MTA, which runs New York City's subway and buses, on its change to electric buses (report of August 2026). The same office also approves some of the MTA's contracts. So the report says that these duties "could be considered management functions" under government auditing standards, and why the office still judged itself independent.
+- What it shows: GAGAS looks at the audit organization itself, and at where it sits in the government. That is the structural threat. The report has to deal with it in the open.
+- Quote, exact: "In our professional judgment, these duties do not affect our ability to conduct this independent audit"
+- For the slide's source line: Office of the New York State Comptroller, Report 2024-S-37, August 2026
+- Careful: A performance audit, not one of financial statements. The office found that it was independent: don't suggest that it wasn't. Name no official.
+- Source: https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-24s37.pdf about page 22 (opened, yes)
+
 ## 3.1 Should we take this client?
 
 ### Super Micro's auditor walks out (logo: supermicro)
@@ -204,15 +464,8 @@ What the videos may say about real companies, governments, and charities. Each e
 
 ## 4.4 Sarbanes-Oxley: who signs, who watches, who tests
 
-### NVIDIA's chief executive signs (logo: nvidia)
-- What happened: On February 25, 2026, the chief executive of NVIDIA signed a page attached to its annual report. It begins "I" and "certify that". It says that the signer has reviewed the report, that it contains no untrue statement of a material fact, and that the statements fairly present the company. The chief financial officer signs one like it. In the same report, management concludes that internal control over financial reporting was effective, and the auditor has audited that too.
-- What it shows: Section 302 is the officers' certification, Section 404(a) management's report on internal control, and Section 404(b) the auditor's opinion on it. One filing has all three.
-- Quote, exact, from the certification: "this report does not contain any untrue statement of a material fact"
-- Quote, exact, item 5(b): "any fraud, whether or not material, that involves management or other employees who have a significant role in the registrant's internal control over financial reporting" (what the signers say they have disclosed to the auditors and the audit committee)
-- Quote, exact, from Item 9A: "our management concluded that our internal control over financial reporting was effective as of January 25, 2026"
-- For the slide's source line: NVIDIA, 10-K for fiscal 2026, Exhibit 31.1 and Item 9A
-- Careful: fiscal 2026 ended January 25, 2026. The first quotation opens with "Based on my knowledge,": keep that in the voice. Say "the chief executive", not the name. The auditor is PricewaterhouseCoopers. NVIDIA is a large accelerated filer, so 404(b) applies, and the cover page's box for the auditor's attestation is checked. The second quotation is the standard wording that every company uses.
-- Source: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-2026xex311.htm, .../nvda-20260125.htm, and .../R1.htm (all opened, yes)
+### NVIDIA's chief executive signs: do not use
+- What happened: we had taken NVIDIA's 10-K for fiscal 2026 as one filing with all three (Section 302, Section 404(a), and Section 404(b)). On December 4, 2026, NVIDIA told the SEC that its conclusion that internal control was effective "should no longer be relied upon" (see 13.6). Show the three with made-up Koala Co., or with Costco's 10-K if its Item 9A is opened first.
 
 ### Costco's audit committee (logo: costco) - one line each for Sections 301 and 407
 - What happened: Costco's proxy statement of 2026 says that every member of its audit committee is independent, and that all of them are "audit committee financial experts". The law asks a company to say whether it has one. The committee also keeps a way for employees to report accounting worries without giving their names.
@@ -696,6 +949,716 @@ A pair: one case for each direction.
 - Careful: settled without admitting or denying: say "the SEC found". The findings do not rest on intent, so do not say "fraud". The order names two managers, who settled too: say "a manager". It accuses no auditor. "A fifth of a cent" is the order's $0.002. A simulation: two or three sentences.
 - Why not Rollins: 4.5 has it (one penny, and materiality). It fits here too, as a callback in one line: in both, the last entries of the close were worth a penny.
 - Source: https://www.sec.gov/files/litigation/admin/2020/33-10854.pdf (opened, yes)
+
+## 8.1 Testing a control: how, when, and how often
+
+### What the inspectors keep finding (no logo)
+- What happened: Every year, the PCAOB's staff opens the files of public company audits. In 2025 it looked at 143 firms and parts of 780 audits. Many of those audits include an opinion on internal control. In 2023, 30% of the ones it reviewed had at least one problem in the work on controls. In 2025, 14% did. Year after year, the largest group of those problems is the testing of review controls, where somebody looks something over and signs it.
+- What it shows: the chapter's point about management review controls. A signature shows that somebody looked at the report. It does not show that the review would catch a mistake, so the auditor has to test more than the sign-off.
+- Figures: share of the staff's comments on internal control work that were about testing review controls: 46% in 2023, 49% in 2024, 51% in 2025 ("about half"). Integrated audits with at least one deficiency in the control work: 30%, 27%, 14%. In a table for 2025, by share of comments: testing controls with a review element 51%; choosing which controls to test 35%; choosing controls over the accuracy and completeness of information 23%; testing other controls 20%.
+- For the slide's source line: PCAOB staff, Staff Update on 2025 Inspections, October 2026
+- Careful: PCAOB, integrated audits of issuers (AS 2201), not the AICPA's rules. These are the staff's views, and the 2025 results are estimates until the reports are final. The four shares add up to more than 100%, because one comment can cover several areas: never draw them as a pie or a stack. 51% is a share of the comments, not of the audits. Last year's edition computed its shares another way, so don't mix figures from the two. Name no firm.
+- Source: https://assets.pcaobus.org/pcaob-dev/docs/default-source/documents/staff-update-2025-inspections-public-audits-spotlight.pdf (opened, yes; Figure 6 is on page 11)
+
+### Six months, and one question (no logo)
+- What happened: In 2012 the PCAOB reported on how eight U.S. firms had audited internal control, from its 2010 inspections. In one audit, the team tested controls at an interim date, six months before year-end. To cover those six months, it only asked questions, even about the higher-risk controls and the ones where the reviewer had changed. The PCAOB said that this was not enough.
+- What it shows: two of this video's rules at once. Inquiry alone is never enough to show that a control works, and an interim test needs more evidence for the rest of the year.
+- Figures: 6 months. If there is room: in 46 of the 309 integrated audits inspected (15%), the firm did not have enough evidence for its opinion on internal control, and in 39 of those 46 it did not have enough for the financial statements either.
+- Quote, exact: "Inquiry alone does not provide sufficient evidence to support a conclusion about the effectiveness of a control."
+- Newer, same point, exact: "The engagement team tested operating effectiveness as of an interim date and did not perform any procedures, including inquiries, during the period from the interim testing until year-end." (PCAOB staff, Staff Update on 2024 Inspection Activities, March 2025)
+- For the slide's source line: PCAOB Release No. 2012-006, December 10, 2012
+- Careful: PCAOB, under AS No. 5, which is AS 2201 now, with the same rule. The report names no firm, so say "one audit team". It also says that a deficiency in the audit does not mean that the company's statements were wrong or its controls weak: don't imply that they were.
+- Source: https://pcaobus.org/Inspections/Documents/12102012_Release_2012_06.pdf (opened, yes)
+- Source, March 2025: https://assets.pcaobus.org/pcaob-dev/docs/default-source/documents/staff-update-2024-inspection-activities-spotlight.pdf (opened, yes)
+
+## 8.2 Substantive analytical procedures: expect a number first
+
+### Domino's advertising money, worked out from pizza sales (logo: dominos)
+- What happened: Every Domino's store in the United States has to pay 6% of its sales into an advertising fund. Domino's also reports how much its stores sold. So anyone can work out about what the advertising fees from franchisees should be, before looking at the income statement. In fiscal 2025, U.S. stores sold $9,952.9 million. The stores that Domino's owns itself sold $375.2 million of that. Domino's recorded $559.5 million of advertising fees from franchisees.
+- What it shows: the whole procedure in one line. Take data that is independent of the account, work out an expected amount, compare it with the books, and ask about the difference.
+- Figures, all fiscal 2025, in millions:
+
+| Step | Amount | |
+|---|---:|---|
+| Sales of U.S. stores | $9,952.9 | the filing |
+| Less stores that Domino's owns | 375.2 | the filing |
+| Sales of U.S. franchisees | $9,577.7 | ours |
+| Expected fees, at 6% | $574.7 | ours |
+| Recorded: U.S. franchise advertising | $559.5 | the filing |
+| Difference | $15.2 | ours, 2.6% of the expected amount |
+
+- The explanation: the filing itself gives one. The 6% is "subject, in certain instances, to lower rates based on certain incentives and waivers". An auditor would then check it: ask for the list of waivers, and see if they add up to about $15 million.
+- To round: keep one decimal, or the difference won't tie out ($575 less $559 is $16, not $15). In words: "about $575 million expected, about $559 million on the books, less than 3% apart".
+- Second step, if there is time (a difference that needs a reason): franchisees generally pay a royalty of 5.5% too. That gives $526.8 million (ours). The books show $677.1 million for "U.S. franchise royalties and fees", $150.3 million more. Is something wrong? Not by itself: that line includes technology fees as well, which the filing gives as $0.375 for each digital order in fiscal 2025. The expectation left something out. It shows why the auditor looks into the difference before calling it a misstatement.
+- Quote, exact: "Each Domino's store located in the U.S. is obligated to contribute 6.0% of its sales to DNAF"
+- For the slide's source line: Domino's Pizza, Form 10-K for fiscal 2025, income statement and revenue note
+- Careful: this is our expectation, not the one that Domino's auditor used: say "you could". The sales of all stores are a statistic that Domino's publishes, not its own revenue. Use the captions as printed: "U.S. franchise advertising", "U.S. Company-owned stores". The income statement is in thousands (559,494; 375,153; 677,114) and the table of store sales is in millions. Don't use fiscal 2024 for the same test: the gap is wider then (546.4 expected, 509.9 recorded, ours). DNAF is the not-for-profit fund that spends the money: don't put the letters on a slide.
+- Source: https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm (opened, yes; filed February 23, 2026). Income statement: https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/R4.htm and revenue note: https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/R13.htm (both opened, yes)
+
+### WorldCom: no surprise was the warning (logo: worldcom) - only if 8.6 does not use WorldCom
+- What happened: In 2000 and 2001 the telephone business was in trouble, but WorldCom's largest cost stayed at about 42% of its revenue. Its auditor looked for changes from one period to the next and found almost none, so it did no more work. In 2003 a committee of WorldCom's board said that it should have asked how that could be.
+- What it shows: an expectation has to come from what is going on outside the company. If all you ask is whether the number moved, books that somebody has smoothed will always pass.
+- Figures: 42%.
+- Quote, exact: "Instead of wondering how this could be, Andersen appeared to have been comforted by the absence of variances."
+- For the slide's source line: WorldCom, Report of the Special Investigative Committee, March 31, 2003
+- Careful: these are the committee's words, not a court's, so say "a committee of its own board said". Old, before the PCAOB. Leave how the costs were moved to unit 10. Name no executive.
+- Source: https://www.sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm (opened, yes; pages 236 and 237 of the report)
+
+## 8.3 Ratios that point to trouble, at the start and at the end
+
+### Sunbeam's best year (logo: sunbeam)
+- What happened: Sunbeam made blenders, toasters, and grills. For 1997 it reported sales up 19% and earnings of $109 million, after a loss of $228 million the year before. But its receivables were up 38%, and its inventory was up 58%. With all that profit, its operations still used up $8 million of cash. In 1998 it restated the year, and the earnings fell to $38 million.
+- What it shows: receivables and inventory should grow about as fast as sales. When they grow two and three times as fast, plan more work on whether the sales are real and the inventory is worth what the books say. All of it was on the face of the statements, for anyone to divide.
+- Figures, all from the original Form 10-K for 1997, in millions (the filing is in thousands):
+
+| | 1996 | 1997 | Change (ours) |
+|---|---:|---:|---:|
+| Net sales | $984.2 | $1,168.2 | up 19% |
+| Receivables, net | 213.4 | 295.6 | up 38% |
+| Inventories | 162.3 | 256.2 | up 58% |
+
+- Days' sales in receivables, as the video teaches it: 79 days, then 92 (ours, with all sales and year-end receivables).
+- Gross margin, the video's second ratio: 17.9% in 1996 without that year's special charges, then 28.3% in 1997, both as the company printed them. Don't work out 1996's margin from the statements: it comes to 8.5%, because the cost of sales has large one-time charges in it.
+- Net earnings (loss): $(228.3) million in 1996, $109.4 million in 1997, restated to $38.3 million. Cash used in operating activities in 1997: $8.2 million.
+- One more, if there is room: receivables would have looked worse. In December 1997 Sunbeam sold $59 million of them for cash, which took them off the balance sheet. The operating cash figure includes that $59 million.
+- Quote, exact, the company's own reason for the cash: "higher accounts receivable due to increased sales in 1997"
+- For the slide's source line: Sunbeam Corporation, Form 10-K for 1997, filed March 6, 1998
+- Careful: a ratio tells you where to look. It does not prove a fraud, and Sunbeam's order does not talk about these ratios: the arithmetic is ours. If the script says what turned out to be wrong, say "the SEC found". The SEC's order of May 15, 2001, was settled "without admitting or denying" and says: "Sunbeam's restated 1997 income was approximately one-half of the amount previously reported." The order measures income another way ($189 million for 1997), so don't put that sentence beside $109 million and $38 million, which are net earnings. How the sales were made (bill and hold) belongs to 10.4: leave it there. The company's press release at the time gave 22% for the growth in sales, on another basis: use 19%. After the restatement, inventory was higher ($304.9 million), since goods that had not really been sold came back: don't say that inventory was overstated by the difference. Name no executive. The Sunbeam brand belongs to Newell Brands now, which had no part in this.
+- Source, original: https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-000413.txt (opened, yes)
+- Source, restated: https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-002145.txt (opened, yes; Form 10-K/A filed November 12, 1998)
+- Source, the order: https://www.sec.gov/litigation/admin/33-7976 (opened, yes)
+
+## 8.4 Confirmations 1: keep control of the request
+
+### The auditor mailed it to the client's own mailbox (no logo)
+- What happened: Peregrine Financial Group was an American futures broker that held its customers' money. In the audit for 2011, its auditor asked the bank to confirm the balance. But the auditor let Peregrine's own accounting staff prepare the request and say where to send it. It went to a post office box that Peregrine's chief executive secretly controlled. The chief executive forged a bank employee's signature on the form, and confirmed the false balance. In July 2012 it came out. The company said that it held more than $220 million of its customers' money, and it held about $5.1 million.
+- What it shows: why the auditor keeps control of a confirmation. The auditor picks the address, checks it, sends the request, and gets the answer directly.
+- Figures: over $220 million claimed, about $5.1 million there, July 2012. The certified statements for 2011 were overstated by more than $215 million.
+- Quote, exact: "relied on Peregrine's accounting staff to prepare the confirmation request and identify the proper recipient"
+- Quote, exact: "a post office box that was secretly controlled by" (the release gives a name there: end the quotation before it)
+- For the slide's source line: CFTC, release 6675-13, August 26, 2013
+- Careful: say "the CFTC found" for the auditor's part. The amounts of $220 million and $5.1 million are from the CFTC's complaint of July 10, 2012 ("the CFTC said"). The CFTC barred the auditor from practicing before it, and the auditor gave up the fee for the 2011 audit. The release says that the case was filed and settled, and says nothing about admitting. Name nobody: "its chief executive", "its auditor". The auditor was one person working alone, so say no more about them than this. Say nothing about what happened to the chief executive personally. The release covers the 2011 audit: don't say that it happened every year. It doesn't say where the company was, so leave the state out. A private company's audit, under GAAS, so the AICPA's rules fit. It was a year-end bank confirmation. An audit under the PCAOB's rules today would follow the new AS 2310.
+- Source, the auditor: https://www.cftc.gov/PressRoom/PressReleases/6675-13 (opened, yes)
+- Source, the complaint: https://www.cftc.gov/PressRoom/PressReleases/6300-12 (opened, yes)
+
+### Parmalat's four billion euros (logo: parmalat)
+- What happened: Parmalat is an Italian dairy company, known for its milk. At the end of 2002, 3.95 billion euros of its cash and securities, about $4.9 billion, was supposed to be in an account at Bank of America in New York, in the name of a subsidiary. The subsidiary's auditors relied on a confirmation that seemed to come from the bank. In December 2003 it came out that there was no such account, and that the confirmation was a forgery.
+- What it shows: a confirmation is only as good as the path that it takes. It can look right and still not come from the bank.
+- Figures: 3.95 billion euros, "almost 4 billion euros"; about $4.9 billion.
+- Quote, exact: "The accounts and assets did not exist and the purported confirmation had been forged."
+- For the slide's source line: SEC v. Parmalat Finanziaria S.p.A., complaint, December 29, 2003
+- Careful: this is a complaint, so "the SEC said" or "the SEC alleged". The complaint adds that Parmalat acknowledged, in a press release of December 19, 2003, that its assets had been overstated by at least that much. The complaint does not say how the confirmation reached the auditors, so don't claim that the auditors let the client mail it: that is Peregrine's case. This was not an audit under U.S. standards: use it for the idea, not for a rule. Bank of America did nothing wrong here, and its name should be said plainly as the bank whose confirmation was forged. The company still exists, under other owners: say "in 2003". Name no auditor.
+- Source: https://www.sec.gov/litigation/complaints/comp18527.htm (opened, yes; paragraphs 12 and 16)
+
+## 8.5 Confirmations 2: what the replies tell you
+
+### Longtop: the replies were back, and the auditor went to the bank anyway (no logo)
+- What happened: Longtop Financial Technologies was a Chinese software company, listed in New York. In 2011 its auditor, Deloitte's firm in China, already had the banks' written replies. It decided to visit some of the banks to follow up. There it learned that a bank had no record of certain transactions, and that replies it had received earlier were said to be false. It started a second round of confirmations on May 17, 2011. Within hours, company officials stepped in, and it was stopped. The company even called banks to say that the firm was not its auditor. Five days later, the auditor resigned.
+- What it shows: a reply is not the end of the work. If there is doubt about where it came from, check it with the bank directly. And when a reply turns out to be false, it is no longer about one balance: the auditor asks what else can't be trusted.
+- Figures: May 17, 2011 (second round stopped); May 22, 2011 (resigned); year ended March 31, 2011.
+- Quote, exact: "confirmation replies previously received were said to be false"
+- Quote, exact, one of the reasons for resigning: "the deliberate interference by the management in our audit process"
+- Quote, exact, from the list of what happened during the second round: "calls to banks by the Company asserting that Deloitte was not their auditor"
+- For the slide's source line: Longtop's auditor, resignation letter, May 22, 2011, in the company's Form 6-K
+- Careful: this is the auditor's letter, not a court's finding, so "the auditor wrote". The letter also reports undisclosed loans and says that the auditor's earlier reports should no longer be relied on. Say "its auditor" on a slide: the firm is Deloitte Touche Tohmatsu CPA Ltd. in China, not the U.S. firm, and other units have Deloitte. Name no officer. PCAOB standards, since it was listed in New York, but the older ones: AS 2310 was rewritten, for fiscal years ending on or after June 15, 2025.
+- Source: https://www.sec.gov/Archives/edgar/data/1412494/000095012311052882/d82501exv99w2.htm (opened, yes)
+
+## 8.6 Internal auditors and specialists: how much can you lean on them?
+
+### ExxonMobil's oil, and the experts who count it (logo: exxonmobil)
+- What happened: Nobody can see how much oil is under the ground. ExxonMobil's own geologists and engineers estimate it, and the estimate decides how fast the company writes off its wells. For 2025 that was $21.4 billion of depreciation and depletion, on $228.2 billion of property. Its auditor's report says how it used those experts' work. It looked at their qualifications and at their relationship with the company. Then it evaluated their methods and assumptions, tested the data that they had used, and evaluated their findings.
+- What it shows: the chapter's list, in a real report. Before you rely on a specialist: is this person good enough, and how close to the client? Then the methods, the assumptions, the data, and the findings.
+- Figures: $228.2 billion ("consolidated upstream property, plant, and equipment (PP&E), net balance") and $21.4 billion ("depreciation and depletion expense"), at and for the year ended December 31, 2025.
+- Quote, exact: "the specialists' qualifications were understood and the Corporation's relationship with the specialists was assessed"
+- For the slide's source line: ExxonMobil, Form 10-K for 2025, auditor's report, February 18, 2026
+- Careful: these are the company's own experts, so they are management's specialists, not the auditor's. Say so, since the exam asks which is which. The passage is in a critical audit matter, in a PCAOB report on an issuer. That is why a specialist is mentioned in a clean report at all: under the AICPA's rules an unmodified report does not refer to the auditor's specialist, and under the PCAOB's it may, when that helps to explain a critical audit matter. Unit 12 teaches critical audit matters: give the name and move on. FAR's videos use ExxonMobil for its income statement, a different fact. The auditor is PwC: no need to say it.
+- Source: https://investor.exxonmobil.com/sec-filings/annual-reports/content/0000034088-26-000045/0000034088-26-000045.pdf (opened, yes)
+
+### WorldCom: who the internal auditors worked for (logo: worldcom) - only if 8.2 does not use WorldCom
+- What happened: WorldCom's fraud was found by its own internal auditors, in June 2002. The chief financial officer had asked them to put off their audit. They went ahead anyway. But it had taken a long time, and a committee of the board later said why it was hard: internal audit reported mostly to that same chief financial officer, and until 2002 its work generally left out financial reporting.
+- What it shows: the first thing you ask about an internal audit function, objectivity. Whom does it report to? One that answers to the chief financial officer can't easily look into the chief financial officer's work, so you can lean on it less. One that reports to the audit committee is in a better place.
+- Figures: June 2002.
+- Quote, exact: "it reported in most respects to" the chief financial officer (the report gives a name there: leave it out, and end the quotation before it)
+- Quote, exact: "its duties generally did not include financial reporting matters"
+- For the slide's source line: WorldCom, Report of the Special Investigative Committee, March 31, 2003
+- Careful: say "a committee of its board said". Keep to who found it and whom they reported to: what they found in the property accounts is unit 10's. Name no one, the internal auditors included. The competence of these internal auditors was not the problem, so don't suggest it.
+- Source: https://www.sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm (opened, yes; pages 13, 23, 31, 124, and 125 of the report)
+
+## 8.7 Group audits: who does the work, and who signs
+
+Use the two together: the same question, two answers. Both are public companies, so both are under the PCAOB's rules, and the video teaches the AICPA's. The idea is the same. The words differ (lead auditor for group auditor), and so does one rule: for an issuer, the report names the other firm.
+
+### Newmont's report names a second firm (logo: newmont)
+- What happened: Newmont calls itself the world's leading gold company. EY audits it. But Newmont also owns 38.5% of Nevada Gold Mines, and another firm, PwC, audits that. So for 2025 EY's report says that it did not audit the Nevada mines, how big they are, and that for them, its opinion rests on PwC's report alone.
+- What it shows: making reference, which divides the responsibility. The report says who audited the part and how large it is. The opinion is still clean.
+- Figures: Nevada Gold Mines is 13% of Newmont's assets at December 31, 2025, and 16% of its sales in 2025.
+- Quote, exact: "We did not audit the financial statements of Nevada Gold Mines LLC, a 38.5% owned investment which is proportionately consolidated"
+- Quote, exact: "is based solely on the report of PricewaterhouseCoopers LLP"
+- For the slide's source line: Newmont, Form 10-K for 2025, auditor's report, February 19, 2026
+- Careful: an issuer, under the PCAOB's AS 1206, which has the report name the other firm. Under the AICPA's rules it is not named unless it agrees and its report is presented too. PwC's own report is in Newmont's filing as well. Newmont owns 38.5% and puts its share of the mines in its statements line by line ("proportionately consolidated"): don't call the mines a subsidiary. Say "the Nevada mines". EY and PwC are here for something ordinary and proper: nothing in this case is a failure.
+- Source: https://s24.q4cdn.com/382246808/files/doc_earnings/2025/q4/filing/Q4-2025-10-K.pdf (opened, yes; pages 124 and 126 of the file)
+
+### Booking's report says nothing, and a form tells you (logo: booking)
+- What happened: Booking Holdings is an American company, and its best-known business, Booking.com, has its headquarters in the Netherlands. Deloitte's U.S. firm signs its audit report. The report for 2025 mentions no other auditor. But the firm also had to file a form with the PCAOB, and that form says that Deloitte's Dutch firm did between 40% and 50% of the hours.
+- What it shows: the other way. The Dutch auditors worked under the firm that signed, so it takes responsibility for all of the work, and the report does not mention them.
+- Figures: Netherlands, 40% to less than 50% of total audit hours; Thailand, 5% to less than 10%; one more firm, less than 5%.
+- For the slide's source line: PCAOB, Form AP for Booking Holdings, filed March 6, 2026
+- Careful: the form gives ranges, so say "between 40 and 50 percent", not "nearly half" with a number. "Total audit hours" is the form's measure. Form AP is the PCAOB's, for issuers only: a nonissuer's reader has no such form. Firms in one network are still separate firms, which is why they count as other auditors. In the forms for 2023 and 2024 the Dutch share was 50% to less than 60%. Say nothing about whether that is too much: nobody said that it was. The logo is Booking.com's, the brand that people know.
+- Source, the form: https://pcaobus.org/resources/auditorsearch, read in the PCAOB's own data file, https://assets.pcaobus.org/firm-filings/FirmFilings.zip (opened, yes; form 148971)
+- Source, the report: https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm (opened, yes; Deloitte & Touche LLP, Stamford, Connecticut, February 18, 2026)
+
+Berkshire Hathaway, the lead in the plan, is weaker: its form shows five other firms, each under 5% of the hours.
+
+## 9.1 Sampling: four ways a sample can mislead you
+
+### Medicare checks 37,551 claims, and speaks for all of them (no logo)
+- What happened: Medicare pays more than $460 billion a year in claims from doctors and hospitals. Nobody can check them all. So each year the government draws a random sample, asks for the medical records, and works out how much should not have been paid. For fiscal 2026 it reviewed 37,551 claims, and its estimate was 7.32%. It also says how far off that could be: 95% confident that the true rate is between 6.8% and 7.8%.
+- What it shows: sampling risk. A sample gives an estimate, and another sample would give a slightly different one. A good sampler says how large the gap could be.
+- Figures: 37,551 claims reviewed; 7.32% ("about 7%"); $33.96 billion ("about $34 billion") of $464.11 billion; range 6.8% to 7.8%.
+- For the slide's source line: CMS, 2026 Medicare Fee-for-Service Supplemental Improper Payment Data
+- Careful: improper is not the same as fraud. Two thirds of it is missing or incomplete paperwork (54.2% "insufficient documentation" and 14.6% "no documentation", table A3; the sum, 68.8%, is ours), and it counts payments that were too low as well. It is a government program's estimate, not an audit of financial statements. It is a two-sided range, and the exam's tables give an upper limit only: don't call 7.8% "the upper deviation rate". The claims were submitted from July 1, 2024, to June 30, 2025. 50,366 claims were sampled and 37,551 reviewed: use the second figure, or both with their labels. It is traditional Medicare ("fee-for-service"), not Medicare Advantage.
+- Source: https://www.cms.gov/files/document/2026-medicare-fee-service-supplemental-improper-payment-data.pdf (opened, yes; Table A1) and https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/CERT/AdditionalData (opened, yes)
+
+### One sentence on sampling risk, from the government's auditor (no logo) - optional
+- Quote, exact, from a GAO report whose case is in 9.2 and 9.3: "our sample is only one of a large number of samples that we might have drawn"
+- For the slide's source line: GAO-08-333, March 2008
+- Source: under 9.2 (opened, yes)
+
+No real case fits the four outcomes themselves (overreliance and the rest) by name: an auditor whose sample misled them by bad luck has done nothing wrong, so no regulator writes it up. The enforcement cases are nonsampling risk: the item was wrong, and the auditor missed it. Don't use one as an example of sampling risk.
+
+## 9.2 Attribute sampling 1: how many items to test
+
+### 96 out of 16 million, and 96 out of 600,000 (no logo)
+- What happened: Many U.S. government workers can buy things with a government credit card. In 2008 the GAO, the auditor of the federal government, tested whether the purchases were approved and whether somebody else had received the goods. It drew one sample from over 16 million purchases, and tested 96. It drew another from over 600,000 larger purchases, and tested 96 again. Both samples were about equally precise: within 10 points, at 95% confidence.
+- What it shows: the size of the population hardly matters. One group was more than 25 times as large as the other, and the sample was the same.
+- Figures: 96 and 96; over 16 million (all purchases over $50, almost $14 billion) and over 600,000 (those over $2,500, nearly $6 billion); July 1, 2005, to June 30, 2006. "More than 25 times" is ours.
+- For the slide's source line: GAO-08-333, Governmentwide Purchase Cards, March 2008
+- Careful: this is the real version of the script's Polar and Grizzly, so it can go right after them. The report does not say why it chose 96: the point about the population is ours, and it is the chapter's rule. The 96 does not come from the exam's table for tests of controls, since GAO was estimating a rate, so don't look for it there. The card program's limits have changed since. The results are in 9.3: don't give them away here.
+- Source: https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-333/html/GAOREPORTS-GAO-08-333.htm (opened, yes)
+
+### The table that real auditors use (no logo) - optional
+- What happened: The auditors of federal agencies have a manual that anyone can read. At 90% confidence, with a tolerable rate of 5% and no deviations expected, it says to test 45 items. If one of the 45 fails, the auditor can't rely on the control as much as planned, and if more than one fails, not at all. To allow for one failure, you test 78 from the start. For two, 105.
+- What it shows: the auditor decides on the size, and on how many failures to accept, before opening anything.
+- Figures: 45 (accept 0), 78 (accept 1), 105 (accept 2), 132 (accept 3), 158 (accept 4).
+- For the slide's source line: GAO and CIGIE, Financial Audit Manual, June 2026, figure 450.1
+- Careful: 90% confidence, while most of the script's table is at 95%. The 45 is the same as the chapter's. For 95% the manual has 58 where the chapter has 59: a difference in rounding, so don't show the manual's. The table is for populations over 5,000.
+- Source: https://www.gao.gov/assets/2026-06/GAO-26-108577%2C%20Financial%20Audit%20Manual%2C%20Volume%201%2C%20June%202026.docx (opened, yes)
+
+## 9.3 Attribute sampling 2: did the control pass?
+
+### The government's credit cards fail the test (no logo)
+- What happened: In 2008 the GAO tested 96 purchases on government credit cards. For each one it asked two things: was it approved, and did somebody other than the buyer receive the goods? From the sample, it estimated that 41% of all the purchases failed at least one of the two. It was 95% confident that the true rate was between 31% and 51%. It said that both controls were ineffective.
+- What it shows: you don't stop at the sample's rate, you ask how bad it could really be. Here even the best case was 31%, and no auditor would rely on a control that fails that often. It also shows two attributes tested with one sample, each with a rate of its own.
+- Figures:
+
+| All purchases over $50 | Estimated failure rate | 95% range |
+|---|---:|---:|
+| Approved | 15% | 8% to 23% |
+| Received by somebody else | 34% | 25% to 44% |
+| Failed at least one | 41% | 31% to 51% |
+
+- To say why they don't add up: 15 and 34 are more than 41, because some purchases failed both.
+- Quote, exact: "both controls were ineffective"
+- For the slide's source line: GAO-08-333, Governmentwide Purchase Cards, March 2008, table 1
+- Careful: the range is two-sided, and the exam's upper deviation rate is one-sided, so call it "the range", not "the upper deviation rate". A purchase with no paper showing approval counted as a failure, which is the chapter's rule, but it does not mean that the purchase was improper. The report has examples of fraud: leave them out, since they were not found by this sample. GAO set no tolerable rate, so "no auditor would rely on it" is ours. It is 2005 and 2006 data: say "in 2008". A newer GAO report on small purchases found less to worry about (GAO-17-276, February 2017: 22% without complete documents), so don't say that it is still like this.
+- Source: https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-333/html/GAOREPORTS-GAO-08-333.htm (opened, yes)
+- Source, the newer report: https://www.gao.gov/products/GAO-17-276 (opened, yes)
+
+## 9.4 Monetary unit sampling: every dollar gets a number
+
+No real case fits. Auditors use the method all the time, but their working papers are not public, and after several searches I found no published audit that shows a monetary unit sample with its results. Better none than a forced one.
+
+### If the video wants something real: the government auditors' own manual (no logo) - optional, one line
+- What happened: The manual for audits of federal agencies uses this method for balances, and says when. Its example has an interval of $300,000 and two misstatements. One is $50,000 too high, in an item of $500,000. That item is larger than the interval, so it counts as $50,000. The other is only $100, but in an item of $1,000. That is 10% wrong, so it counts as 10% of the whole interval, $30,000.
+- What it shows: the video's own surprise. The $100 mistake counts for more than half as much as the $50,000 one.
+- Figures: $50,000 and $30,000, together $80,000 of projected misstatement.
+- Quote, exact, on when to use it: "MUS works best in populations where the total misstatement is not large and where the objective is to test for overstatement of a population."
+- For the slide's source line: GAO and CIGIE, Financial Audit Manual, June 2026, section 480
+- Careful: this is an example in a manual, not an audit that happened. Say "the manual's example". The script already works the same two kinds of item, so this is a repeat with larger numbers: use the quotation, or skip it.
+- Source: https://www.gao.gov/assets/2026-06/GAO-26-108577%2C%20Financial%20Audit%20Manual%2C%20Volume%201%2C%20June%202026.docx (opened, yes)
+
+## 9.5 Ratio, difference, and mean: project the error three ways
+
+### Humana: 200 patients, and a bill for $197.7 million (logo: humana)
+- What happened: Medicare pays insurers such as Humana more for sicker members. In 2021 government auditors checked one Humana contract with 255,518 members. They drew 200 members at random, in three groups, from the lowest health risk scores to the highest, and looked at their medical records. In the sample, Humana had been overpaid by $249,279. From that, the auditors estimated $269 million for the whole contract, and asked for $197.7 million back, the low end of their range.
+- What it shows: difference estimation, with real money. Find the average error for an item in the sample, and multiply by the number of items. It also shows stratification: each group is projected on its own, and then they are added up.
+- Figures, from the report's tables (the last column is ours):
+
+| Group | Members | Sampled | Error in the sample | Projected |
+|---|---:|---:|---:|---:|
+| 1 | 85,165 | 50 | $12,096 | $20.6 million |
+| 2 | 85,208 | 50 | 54,461 | 92.8 million |
+| 3 | 85,145 | 100 | 182,722 | 155.6 million |
+| Total | 255,518 | 200 | $249,279 | $269.0 million |
+
+- One line worked out, for a slide: group 3, $182,722 divided by 100 is $1,827 a member. Times 85,145 members is about $155.6 million.
+- The report's own figures: estimate $268,992,933; range $197,720,651 to $340,265,214, at 90% confidence. Our total comes within $1,000 of it.
+- For the slide's source line: HHS Office of Inspector General, audit A-07-16-01165, April 2021
+- Careful: this is a compliance audit of payments, not an audit of financial statements, and the error is in the payments, not in Humana's books. The report doesn't use the words "difference estimation": that is our name for what its arithmetic does. Humana "disagreed with our findings and with both of our recommendations", and it questioned the sampling method too: say so in a few words. It is an estimate of overpayments, not a finding of fraud. The office lists its recommendations as open, so don't say that Humana paid it. Payment year 2015. An auditor of statements would compare the projected amount with tolerable misstatement, not ask for the low end.
+- Source: https://oig.hhs.gov/documents/audit/8733/A-07-16-01165-Complete%20Report.pdf (opened, yes; tables 2 and 3 in Appendix C)
+
+### Medicare's 7.32%, a ratio (no logo) - only if 9.1 has already shown it
+- What happened: The Medicare estimate in 9.1 is a ratio estimate. The government takes the dollars that should not have been paid in the sample, divides by the dollars paid, and applies that share to everything that was paid: 7.32% of $464.11 billion is about $34 billion.
+- What it shows: ratio estimation. The share of the dollars that is wrong in the sample is taken as the share that is wrong in the whole.
+- Figures: 7.32% x $464.11 billion = $33.97 billion (ours); the report prints $33.96 billion, from an unrounded rate. On a slide, "about $34 billion".
+- Quote, exact: "National level estimation reduces to a better-known estimator known as the separate ratio estimator."
+- For the slide's source line: CMS, 2026 Medicare Fee-for-Service Supplemental Improper Payment Data, Appendix N
+- Careful: it is done group by group and then weighted, so "divides and applies" is a simplification. The video's ratio is the audited amount over the book amount (0.95, say), and this one is the error over the book amount: 7.32% wrong is a ratio of 0.9268 right. Say which one it is.
+- Source: https://www.cms.gov/files/document/2026-medicare-fee-service-supplemental-improper-payment-data.pdf (opened, yes)
+
+## 10.1 Lapping and kiting: money that is in two places
+
+### Interlogic Outsourcing and KeyBank: a kite of more than $100 million (logo: keybank)
+- What happened: A payroll company in Elkhart, Indiana, had accounts at several banks. It wrote checks on its account at one bank and put them into its account at KeyBank. It covered those with checks from a third bank, and covered the third bank with wires from KeyBank. The scheme began in 2014. In July 2019 the checks came back unpaid, and KeyBank said it was out about $122 million. The owner pleaded guilty, and in November 2023 was sentenced to eight years in prison and ordered to pay back more than $150 million.
+- What it shows: Kiting. For the few days that a check takes to clear, the same money is in two banks. Each new check hides the last one.
+- Figures: about $122 million of wires went out on July 8, 2019, against checks written on July 3 and July 5 (KeyBank's lawsuit). KeyCorp told investors on July 16, 2019 that it could lose up to $90 million after tax. Restitution to the banks: more than $150 million. Do not add these up: they measure different things.
+- Quote, exact: "essentially gave himself a $150 million loan" (the U.S. Attorney, in both news reports; the whole sentence says it was "without getting the banks' approval to give him that loan")
+- For the slide's source line: WVPE, November 3, 2023; KeyCorp, Form 8-K, July 16, 2019
+- Careful: the victims here are banks. The chapter's kiting is about cash counted twice at year-end, so say that this is the same trick, run every week for years, and that an auditor's schedule of bank transfers looks for it over the days around year-end. WVPE gives the scheme as 2014 to 2017, but it fell apart in July 2019: say "it began in 2014". Do not name the owner. KeyBank's $122 million is what its lawsuit claimed. The logo is KeyBank's, the bank that lost the money, not the company that did it: make that clear on the slide. KeyBank did nothing wrong.
+- Source: https://www.wvpe.org/wvpe-news/2023-11-03/elkhart-business-owner-to-serve-eight-years-in-prison-for-fraud (opened, yes); https://www.insideindianabusiness.com/articles/elkhart-business-owner-ordered-to-pay-150m-to-bank-fraud-victims (opened, yes); https://www.bankingdive.com/news/KeyCorp-SEC-fraud-wire-transfer/558946/ (opened, yes); https://www.sec.gov/Archives/edgar/data/91576/000009157619000023/a8-k.htm (opened, yes)
+
+### E.F. Hutton: a famous name and 2,000 counts (no logo)
+- What happened: E.F. Hutton was one of the largest stock brokers in America. From the middle of 1980 to the middle of 1982, it wrote checks for more than it had in its bank accounts, over and over, and used the banks' money for free until the checks cleared. In May 1985, it pleaded guilty to 2,000 counts of mail and wire fraud. It paid $2.75 million in fines and legal costs.
+- What it shows: The time a check takes to clear (the float) is worth money. That is the gap that a kite lives in.
+- Figures: 2,000 counts; $2.75 million (fines and legal costs together).
+- Quote, exact: "systematically overdrawing checking accounts"
+- For the slide's source line: The Christian Science Monitor, September 6, 1985
+- Careful: this was free borrowing from banks, not a balance sheet with too much cash, so use it for the float and not for the year-end misstatement. The firm was the third largest by number of brokers, and no longer exists as it was.
+- Source: https://www.csmonitor.com/1985/0906/ahutton.html (opened, yes)
+
+No real lapping case fits. The ones that turned up are small theft cases known only from Justice Department releases, whose site turns automated requests away. Keep lapping with the book's own company.
+
+## 10.2 Simulation: a bank reconciliation and four transfers
+
+### Patisserie Valerie: deposits "in transit" with no date (logo: patisserie-valerie, new)
+- What happened: Patisserie Valerie was a chain of cake shops in Britain. Its auditor was Grant Thornton UK. For three years, the bank reconciliations had millions of pounds of deposits that were on the books and not yet at the bank. In 2016, one account had 543,261 pounds in it, by the bank's own letter, and 10.6 million pounds of reconciling items. More than 300 of the deposits were dated after year-end. The auditor didn't follow them up. In September 2021, Britain's regulator fined the firm 2.34 million pounds.
+- What it shows: A deposit in transit has to be dated before year-end, and has to reach the bank soon after. That is what the date column and the cutoff bank statement are for.
+- Figures: thousands of pounds, reconciling items against all the cash at year-end: 2015: 3,018 and 6,094; 2016: 17,312 and 13,273; 2017: 11,110 and 21,526. In 2016 the reconciling items were larger than the cash. On one account in 2016, 310 deposits were dated October 3, 2016, and year-end was September 30. In 2017, 615 deposits had no posting date at all. The fine was 4 million pounds before two reductions.
+- Quote, exact: "no reconciliation can be audited properly without checking the transaction date to see that it was before year end"
+- For the slide's source line: UK Financial Reporting Council, decision on Grant Thornton UK LLP, September 2021
+- Careful: British standards on auditing, not AICPA or PCAOB ones. The firm admitted the failures. The regulator's decision is about the audit, and says that it makes no finding on who committed fraud, so say "the deposits weren't followed up", never "the deposits were fake". It names the partner: say "the firm". The logo is from the chain's own site today, under new owners. One short case, near the outstanding deposits.
+- Source: https://www.frc.org.uk/documents/1405/Grant_Thornton_Patisserie_Valerie_Final_Report.pdf (opened, yes; the quote is in paragraph 5.94.2); https://www.frc.org.uk/news-and-events/news/2021/09/sanctions-against-grant-thornton-uk-llp-and-david-newstead/ (opened, yes)
+
+## 10.3 Investments: test a price nobody quotes
+
+### The Infinity Q fund: the "independent" price that the manager typed in (no logo)
+- What happened: The Infinity Q Diversified Alpha Fund owned swaps that nobody quotes a price for. It told investors, and its auditor, that a pricing service of Bloomberg's valued them independently. In fact, the investment chief of the fund's manager was putting wrong numbers into the service's model. EisnerAmper gave the fund's August 2020 statements a clean report. Four months later the fund stopped paying investors out. It had been overvalued by hundreds of millions of dollars. In March 2026, the SEC sanctioned the audit firm.
+- What it shows: A price from a pricing service is only as good as what goes into it. The auditor has to know who puts in the inputs, and check the inputs against the contracts.
+- Figures: clean report October 29, 2020; redemptions stopped February 2021; SEC order March 6, 2026. "Hundreds of millions" is as exact as the order needs to be on a slide.
+- What the auditor missed, by the order: it did not agree the terms of the swaps to the term sheets; its own specialist's model had a limit in it that management's model left out, and it used management's; and to compare with later sales, it got the prices from the same person who had set the values.
+- For the slide's source line: SEC, order against EisnerAmper LLP, March 6, 2026
+- Careful: settled without admitting or denying. The order is about the audit, and the fund manager's fraud is a separate criminal case (guilty plea, prison): name nobody. Bloomberg did nothing wrong: say "a pricing service". The order cites AS 2502 and AS 2503, which AS 2501 has replaced. "Level 3" is in the order. No usable logo: the only file found for the firm is 34 pixels tall.
+- Source: https://www.sec.gov/files/litigation/admin/2026/34-104936.pdf (opened, yes)
+
+### Madoff: $2.5 billion of shares, and less than $18 million at the depository (no logo)
+- What happened: Bernard Madoff's firm sent its customers statements that listed shares of the largest companies in America. The shares were never bought. One fund's statement for January 2005 showed about $2.5 billion of them. That same day, the depository that keeps nearly everyone's shares had less than $18 million in the firm's account. For 17 years, one small accounting firm gave clean reports. The SEC said that it did nothing to confirm that the shares existed.
+- What it shows: Existence comes before price. Confirm the shares with whoever holds them, and not with whoever reports them.
+- Figures: about $2.5 billion and less than $18 million, both for January 31, 2005. That is less than 1% (ours). The audits: 1991 to 2008.
+- Quote, exact: "A simple inquiry to one of several third parties could have immediately revealed the fact that Madoff was not trading in the volume he was claiming."
+- For the slide's source line: SEC Office of Inspector General, Report OIG-509, August 31, 2009
+- Careful: the quote and the two amounts are from a report on what the SEC's own examiners missed, not on the auditor. The charge against the audit firm is a separate one, "did not perform procedures to confirm that the securities ... even existed" (SEC, March 18, 2009); it agreed to a partial judgment in November 2009 without admitting or denying. Name Madoff (convicted, and the name of the case), and nobody else. No jokes: people lost their savings.
+- Source: https://www.sec.gov/files/oig-509-exec-summary.pdf (opened, yes); https://www.sec.gov/litigation/litreleases/lr-20959 (opened, yes); https://www.sec.gov/enforcement-litigation/litigation-releases/lr-21274 (opened, yes)
+
+## 10.4 Revenue: the risk you presume is there
+
+### Computer Associates: the 35-day month (logo: computer-associates, new)
+- What happened: Computer Associates was one of the largest software companies in the world. When a quarter ended and sales were short, it kept the quarter open. Contracts signed in the days after were dated the last day of the quarter. Some employees called it the "35-day month". Before the contracts went to the auditor, staff took off the time stamps from the fax machine. The SEC said that it moved more than $3.3 billion of sales into the wrong quarter this way. In 2004 it paid $225 million to its shareholders.
+- What it shows: Cutoff, and why revenue is a presumed fraud risk. The date typed on a contract is not evidence of the day it was signed. The fax stamp was.
+- Figures: more than $3.3 billion from at least 363 contracts, January 1998 to September 2000. The four quarters of fiscal 2000 were too high by about 25%, 53%, 46%, and 22%. When the practice mostly stopped, the share price fell more than 43% in a day.
+- Quote, exact: "35-day month"
+- For the slide's source line: SEC, complaint against Computer Associates International, Inc., September 22, 2004
+- Careful: say "the SEC said" or "the SEC alleged". The sales were real, and too early, so the total over the years is right and each quarter is wrong. Executives went to prison: name nobody. The company was later called CA, and is part of Broadcom now. The logo is the one from its last years under this name.
+- Source: https://www.sec.gov/news/press/2004-134.htm (opened, yes); https://www.sec.gov/litigation/litreleases/lr-18891 (opened, yes, and the complaint it links to); https://www.sec.gov/litigation/complaints/comp18665a.htm (opened, yes)
+
+### Sunbeam: grills sold, and still in the warehouse (logo: sunbeam)
+- What happened: Sunbeam made grills, blankets, and mixers. In 1997 it needed a big year. It told stores that they could buy now, pay later, and leave the goods with Sunbeam until they wanted them. Sunbeam paid for the storage, the shipping, and the insurance, and the stores could send the goods back. It booked them all as sales. In the second quarter alone, that was $14 million of sales and more than $6 million of profit. It later cut its 1997 profit from $189 million to $93 million.
+- What it shows: Bill and hold. The customer has to have asked for it, and has to be really on the hook. If the seller keeps the goods and the risk, nothing has been sold.
+- Figures: second quarter of 1997: $14 million of sales, over $6 million of income. Fourth quarter: $29 million of sales, $4.5 million of income. Income for 1997: $189 million first, $93 million restated, a cut of $96 million (ours); the SEC put at least $62 million of the first figure down to fraud.
+- Quote, exact: "In summation, these transactions were little more than projected orders disguised as sales."
+- For the slide's source line: SEC, order against Sunbeam Corporation, May 15, 2001
+- Careful: settled without admitting or denying. The rules then were older than ASC 606, but the point holds in both. Another set of notes in this series uses Sunbeam's ratios: tell only the bill and hold here. Name nobody. The Sunbeam brand is alive, under another owner: say "back then".
+- Source: https://www.sec.gov/litigation/admin/33-7976 (opened, yes)
+
+## 10.5 The inventory count: watch, test, and tie it out
+
+### MiniScribe: 26,000 bricks (no logo)
+- What happened: MiniScribe made disk drives in Colorado. In January 1987, its count came up millions of dollars short. People at the company broke into the auditors' trunks after hours and changed the auditors' own count sheets. That December it was short again. So they bought 26,000 bricks, wrapped them on pallets that weighed about as much as pallets of disk drives, and put them on trailers. On the books, the bricks were about $4 million of inventory on its way to customers.
+- What it shows: Two things. Keep control of your own test counts, because they are your evidence. And a pallet that weighs right isn't a pallet of disk drives, so open some boxes.
+- Figures: 26,000 bricks; about $4,000,000. The 1987 inventory was too high by about $15 million (17%), and profit by about $22 million (70%). The hole in January 1987 was $2 to $4 million.
+- Quote, exact: "broke into the auditors' work trunks at Miniscribe after business hours and altered the test count"
+- For the slide's source line: United States v. Wiles, U.S. Court of Appeals, Tenth Circuit, 1996
+- Careful: the court upheld the securities fraud convictions and sent back one count over a jury instruction, so say "a court found" only of the facts above, and name nobody. The bricks were booked as goods in transit, not counted on the floor, so an observer at the plant would not have seen them. The opinion calls December 18, 1987 a Saturday, and it was a Friday: leave the weekday out. Bricks on a wrapped pallet would make a good picture.
+- Source: https://law.resource.org/pub/us/case/reporter/F3/102/102.F3d.1043.94-1592.95-1022.html (opened, yes)
+
+### McKesson & Robbins: why auditors go and look (no logo)
+- What happened: McKesson & Robbins sold drugs and chemicals. In 1938 it came out that about $20 million of its inventory and receivables did not exist. The auditor hadn't gone to look at the goods, or written to the customers. In 1938, nobody said that it had to, and it said that management had told it not to do some of that. After this case, the profession made auditors do both.
+- What it shows: Why the auditor attends the count, and confirms receivables, at all.
+- Figures: about $20 million, inventory and receivables together. In 1938 that was "an enormous sum" (the speech).
+- Quote, exact: "principally because they failed to test inventories or confirm receivables"
+- For the slide's source line: PCAOB, speech on the history of auditing, November 8, 2007
+- Careful: the $20 million is both accounts together, not the inventory alone. It is a board member's speech, not a ruling; the SEC's own report is Accounting Series Release No. 19, December 5, 1940. The company is the ancestor of today's McKesson, which had nothing to do with it, so do not use its logo. The auditor was Price Waterhouse, part of PwC now: "its auditor" is enough, with no logo. That management told it not to is what the auditor said in its own defense. One short beat, best at the start.
+- Source: https://pcaobus.org/news-events/speeches/speech-detail/independent-oversight-of-the-auditing-profession-lessons-from-u-s-history_32 (opened, yes)
+
+## 10.6 Inventory you cannot see: warehouses, consignments, and goods in transit
+
+### Trafigura: half a billion dollars of nickel that was not nickel (logo: trafigura, new)
+- What happened: Trafigura is one of the largest traders of metal and oil in the world. It bought 107 cargoes of nickel, at sea in containers, and paid about $500 million. It had the shipping papers for every one, and they all said nickel. In November 2022, somebody opened some containers in the port of Rotterdam. They held what looked like carbon steel. What was really in the cargoes sold for just under $10 million.
+- What it shows: A document says who owns the goods. It doesn't say what's in the box. When the goods matter this much, somebody has to look.
+- Figures: about US$500 million paid; just under US$10 million, about 2% of the price, for what was there. Trafigura took a charge of US$577 million in the first half of 2023, its estimate of the most it could lose: use the $500 million, which is what it paid.
+- Quote, exact: "victim of fraud on a grand scale" (the judge, about Trafigura)
+- For the slide's source line: Trafigura v Gupta, High Court of England and Wales, January 30, 2026
+- Careful: a civil judgment, in England. Say "a court found that it was the victim of a fraud", and do not name the seller. Trafigura is the victim, and the judge cleared its staff. A bank that had lent against one cargo asked for the inspections: say "a bank". The case is about a buyer, not an auditor, so the link to the audit is ours: goods in transit, a document from the other side, and a reason to inspect.
+- Source: https://www.judiciary.uk/wp-content/uploads/2026/01/Trafigura-v-Gupta-and-others.pdf (opened, yes); https://www.trafigura.com/news-and-insights/press-releases/2023/statement-re-legal-action/ (opened, yes)
+
+### The London Metal Exchange: bags that did not weigh enough (no logo)
+- What happened: The London Metal Exchange lets people trade nickel that sits in approved warehouses. In March 2023, it found that nine lots in one warehouse weren't the metal that the papers promised. The weight of the bags gave it away. It had every bag of nickel in its warehouses checked, and found no more.
+- What it shows: Goods at a warehouse. A receipt is good evidence, and it is still worth an inspection when something is off.
+- Figures: nine warrants (receipts) out of 6,337, or 0.14% of the exchange's nickel.
+- Quote, exact: "the weight of the bags"
+- For the slide's source line: London Metal Exchange, Notice 23/044, March 17, 2023
+- Careful: the exchange did not say what was in the bags. News reports say stones, and name a bank as the owner: those were not checked, so leave both out. It is not known to be a fraud. The exchange's website turns automated requests away, so there is no logo.
+- Source: https://www.lme.com/-/media/Files/News/Notices/2023/03/WAREHOUSING-23-044-INVALIDATION-OF-NINE-NICKEL-WARRANTS-AND-ASIAN-HOURS-NICKEL-TRADING-POSTPONEMENT.pdf (opened, yes); Notice 23/048, March 23, 2023 (opened, yes)
+
+The salad oil scandal of 1963 fits the video, but the sources that could be opened disagree about the amounts, so it is not here. Trafigura is the same story, with a court's findings behind it.
+
+## 10.7 Property and equipment: work the rollforward
+
+### WorldCom: the two rollforwards that did not agree (logo: worldcom)
+- What happened: WorldCom was a giant phone company. In 2001 it began to take rent that it paid to other phone companies and book it as equipment under construction. Its auditor, Arthur Andersen, had a rollforward for that account. For the first nine months of 2001, it showed $2.7 billion moving out of construction in progress. The company's own rollforward showed $5.6 billion. That's $2.9 billion apart. Investigators found no sign that anyone asked why.
+- What it shows: The video's whole point. A rollforward has to agree with the ledger and with itself, and a difference has to be run down. Then vouch the additions: there was no paper behind these.
+- Figures: transfers out, nine months to September 30, 2001: $2.7 billion in the auditor's papers, $5.6 billion in the company's, difference $2.9 billion. Costs booked as assets, by quarter, first quarter of 2001 to first quarter of 2002: $544M, $560M, $743M, $841M, $818M, in all $3,506M (ours; the report says about $3.5 billion).
+- Quote, exact: "a difference of $2.9 billion"
+- For the slide's source line: WorldCom, Report of the Special Investigative Committee, March 31, 2003
+- Careful: FAR tells what the rent was and why it is an expense. Here, tell only the two rollforwards and the missing support. The investigators found no evidence that the auditor knew, and its people declined to talk to them. The auditor picked "only a handful" of construction projects to test. The first restatement, in June 2002, was $3.8 billion, because it covered more. Name nobody. It is a report by the company's own board, not a court.
+- Source: https://sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm (opened, yes, in part: the chapters on capital expenditures and on Andersen; the rollforwards are on page 243, the construction projects on page 229)
+
+## 11.1 The search for unrecorded liabilities
+
+### Diamond Foods: a check in August for last year's walnuts (no logo)
+- What happened: Diamond Foods sold walnuts, popcorn, and chips. Its year ended on July 31, 2010. In August, it mailed its walnut growers a check for the crop they had already delivered. About $20 million of that wasn't on the books at year-end. The company said that it was an advance on next year's crop. But the paper that came with the check said "Final Payment 2009 Crop". And some of the checks went to growers who weren't going to sell it any walnuts next year.
+- What it shows: The search. Look at what the company paid after year-end, pull the paper behind it, and ask what the payment was for.
+- Figures: the extra payment was $20 million, about 10 cents a pound. The SEC said it made 2010 earnings $10.5 million too high. The next year it did it again, at 30 cents a pound, and earnings were $23.6 million too high. More than $400,000 of the first check went to growers with no contract for the next crop. Shares fell from about $90 in September 2011 to $17 in November 2012.
+- Quote, exact: "Final Payment 2009 Crop"
+- For the slide's source line: SEC, complaint against Diamond Foods, Inc., January 9, 2014
+- Careful: say "the SEC said". The company settled for $5 million without admitting or denying. The SEC also said that the finance chief told the auditors that the payment was an advance: say "the company", and do not say that the auditor missed it. Growing seasons are easy to mix up: the 2009 crop is picked in the fall of 2009 and belongs to the year ended July 31, 2010. The $20 million is the payment, and the $10.5 million is what the SEC said it did to earnings: do not subtract one from the other. The $10.5 million may also hold the change in the guess that 11.4 tells. The company's site turns automated requests away, and no other source had its logo.
+- Source: https://sec.gov/litigation/complaints/2014/comp-pr2014-4-diamond.pdf (opened, yes; paragraphs 3, 4, 28 to 35, 40 to 43); https://www.sec.gov/news/press-release/2014-4 (opened, yes)
+
+Livent, the theater company whose bills were "literally erased" from its books, also fits (https://www.sec.gov/litigation/admin/34-40938, opened, yes), but the notes for 7.2 tell it (tracing), so here it can be one line at most.
+
+## 11.2 Debt and equity: read the contract, then test the covenant
+
+### Tupperware: $710 million, all of it due now (logo: tupperware, new)
+- What happened: Tupperware owed about $700 million, nearly all of it to its banks. At the end of 2021, only $9 million of that was current. The contract had a limit on how much debt it could have next to its earnings. At the end of 2022, it was still inside the limit. But the limit was about to get tighter, and Tupperware could see that it wouldn't make it. So on the balance sheet, all of its bank debt became current. The $9 million was now $709.8 million.
+- What it shows: One line in a loan contract can move a whole loan to current liabilities, and raise the question of going concern.
+- Figures: $ in millions: current portion $9.0 at December 25, 2021 and $709.8 at December 31, 2022; total debt $712.2 and $712.9. Debt to earnings (the contract's net leverage ratio): 4.73 against a limit of 5.25 at the end of 2022; the limit fell to 4.25 the next quarter, and to 3.75 after that.
+- Quote, exact: "classified as a current obligation as of December 31, 2022"
+- For the slide's source line: Tupperware Brands, Form 10-K for 2022, filed October 13, 2023
+- Careful: at December 31, 2022 the covenant was not yet broken. The company expected to break it, and later in 2023 it did, and got waivers and a new deal with its banks (August 2, 2023). So do not say "it broke its promise, so the loan moved", which is the chapter's simple case. Say "it could see that it was going to". The contract's ratio is defined in the contract: "debt next to earnings" is enough. The logo is the older one, with the starburst; the brand has a new green one.
+- Source: https://www.sec.gov/Archives/edgar/data/1008654/000100865423000079/R26.htm (the debt note; opened, yes); https://www.sec.gov/Archives/edgar/data/1008654/000100865423000079/tup-20221231.htm (opened, yes, in part)
+
+### Americanas: R$14 billion that was not called debt (logo: americanas, new)
+- What happened: Americanas is one of the best known chains of stores in Brazil. Banks paid its suppliers, and Americanas owed the money to the banks, with interest. It didn't show any of that as debt. In 2023 it said that its books had been falsified for years. When it did 2021 over, its debt went from 12 billion reais to 27.6 billion.
+- What it shows: The loan that nobody mentioned. The lender knows about it, so ask every bank, in a letter that comes straight back to you. And look at the interest.
+- Figures: millions of reais, December 31, 2021: total debt 11,965 as first reported, 15,602 of corrections, 27,567 corrected. Of that, supplier finance 0 became 14,171. Long-term debt of 11,288 became 0: all of the debt moved to current. Rounded: 12.0 + 15.6 = 27.6 billion.
+- Quote (Portuguese; the translation is ours): "os contratos de risco sacado e de capital de giro não eram devidamente registrados como endividamento" ("the supplier finance and working capital contracts were not properly recorded as debt")
+- For the slide's source line: Americanas S.A., restated financial statements for 2021 and 2022, November 2023
+- Careful: Brazil, and international accounting standards. The company blames former officers, and cases against people are still open: name nobody, and say "the company said". News reports disagree about what the banks' letters told the auditors: leave that out, and make the point about bank letters as our own. The amounts are in reais, not dollars: check how the voice says it.
+- Source: https://api.mziq.com/mzfilemanager/v2/d/347dba24-05d2-479e-a775-2ea8677c50f2/a0a24676-9552-a96e-80b1-b5c6a7a90e46?origin=1 (opened, yes; the company's own file, page 1); https://agenciabrasil.ebc.com.br/geral/noticia/2023-06/fraude-na-americanas-lucro-ficticio-foi-de-r-253-bilhoes/ (opened, yes)
+
+## 11.3 Accounting estimates 1: three ways to test a guess
+
+### Ford: $17 billion for repairs that have not happened (logo: ford)
+- What happened: When Ford sells a car, it has to guess what the repairs under warranty will cost. At the end of 2025, the guess for all the cars out there was $17.2 billion. Its auditor, PwC, calls this a critical audit matter, which is one of the hardest parts of the audit. The report says what it did. It tested the controls over the guess. It compared how often cars come back, and what each repair costs, with Ford's own history. And it brought in specialists to look at the model.
+- What it shows: The second way, testing management's process: the data, the method, and the assumptions. Bear Co.'s heaters are the same problem with fewer zeros, down to the two assumptions, how many and how much.
+- Figures: $17,190 million at December 31, 2025, $14,032 million a year before. The two assumptions, in the auditor's words: "the frequency and average cost of claims".
+- Quote, exact: "a high degree of auditor judgment, subjectivity, and effort"
+- For the slide's source line: Ford Motor Company, Form 10-K for 2025, report of the independent auditor
+- Careful: the critical audit matter is about the part for the United States, which is most but not all of the $17,190 million: say "most of it is in the United States" or leave the split out. The amount is net of what suppliers are expected to pay back, and includes recalls. FAR 7.5 shows this account's rollforward, so do not repeat that table; this is about the audit. Unit 13 teaches what a critical audit matter is (with other companies), so one sentence is enough here. PCAOB standards (AS 2501). Nothing was wrong with it: say so.
+- Source: https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm (opened, in part); the audit report and Note 24 were read in a copy of the same filing, https://pdf.dfcfw.com/pdf/H2_AN202603271820805582_1.pdf (opened, yes; report pages 109 and 110, note page 170)
+
+### Miller Energy: bought for less than $5 million, worth half a billion (logo: kpmg)
+- What happened: Miller Energy was an oil and gas company. It bought some oil and gas properties in Alaska for less than $5 million. Then it reported that they were worth about half a billion. KPMG was its auditor, and signed off. In 2017 KPMG paid more than $6.2 million to settle with the SEC, and that included every dollar of its audit fees.
+- What it shows: Evidence that argues with the estimate. The company had just paid a price for these, and it was a hundred times lower. That doesn't settle it, since a bargain can happen, but the auditor has to get an answer.
+- Figures: less than $5 million, and about half a billion; about 100 times (ours). KPMG: $4,675,680 of fees, $558,319 of interest, and a $1 million penalty, in all $6,233,999 (ours).
+- Quote, exact: "grossly overstated values for key oil and gas assets"
+- For the slide's source line: SEC, press release 2017-142, August 15, 2017
+- Careful: KPMG settled without admitting or denying. The SEC also said that some assets were counted twice in the value. Fair value in a purchase of a business, so it also touches 10.3. Use it only if the video has room after the three ways; it fits 11.4's scene about the minutes too ("the evidence says something else"). Name nobody.
+- Source: https://www.sec.gov/news/press-release/2017-142 (opened, yes)
+
+## 11.4 Accounting estimates 2: outside the range, and always the same way
+
+### Diamond Foods again: the guess that was always just low enough (no logo)
+- What happened: Diamond Foods bought walnuts in the fall and didn't settle the price until the next summer. So every quarter, it had to guess what the walnuts would cost. Its books said 82 cents a pound. In February 2010, while it was closing the quarter that ended January 31, it changed the guess to 72 cents. Analysts expected 47 cents a share, and it reported 48. Other buyers were paying about 87 cents a pound. The next year it met or beat the analysts' number every single quarter.
+- What it shows: An estimate that moves at the end of the period by just enough, and always in the direction that helps. That is a sign of management bias, and here the SEC called it fraud.
+- Figures: 82 to 72 cents a pound; earnings $0.48 a share against $0.47 expected (second quarter of fiscal 2010). For the year, $1.91 a share, against $1.84 to $1.88 expected; the SEC said that 2010's was overstated by more than 65%, and 2011's ($2.61) by more than 89%.
+- For the slide's source line: SEC, complaint against Diamond Foods, Inc., January 9, 2014
+- Careful: the same company as in 11.1, with a different fact, so the two can point to each other ("remember the walnuts?"). If 11.1 drops it, this one can stand alone. The overstatement for the year mixes the guess with the late check of 11.1. Settled for $5 million without admitting or denying. Say "the company", not the finance chief. The 87 cents is what other buyers paid for the 2009 crop.
+- Source: https://sec.gov/litigation/complaints/2014/comp-pr2014-4-diamond.pdf (opened, yes; paragraphs 19, 24 to 29, 35, 37, 49)
+
+### Microsoft: money put away for a bad year (logo: microsoft)
+- What happened: From 1995 to 1998, Microsoft kept between $200 million and $900 million in reserves that nothing backed up. A reserve is an expense today, so these made its profit look smaller than it was. In 2002, the SEC ordered it to stop breaking the rules on books and reports.
+- What it shows: Too much is wrong, too. An extra reserve can be let out later, in a year that needs it.
+- Figures: "approximately $200 million and $900 million", at the end of the periods from fiscal 1995 to fiscal 1998.
+- Quote, exact: "These corporate reserves were not determined from factually based formulas, analysis or statistics"
+- For the slide's source line: SEC, order against Microsoft Corporation, June 3, 2002
+- Careful: settled without admitting or denying. The SEC did not say that Microsoft used the reserves to smooth its profit, only that it kept them without support and did not disclose them, so "can be let out later" is our point and not the order's.
+- Source: https://www.sec.gov/litigation/admin/34-46017 (opened, yes)
+
+### Rollins: it did it again (logo: rollins), a spare
+- What happened: 4.5 may tell how Rollins, which owns Orkin, cut its reserve for termite claims in 2016 and turned 14 cents a share into 15. In the second quarter of 2017, it was heading for 24 cents, and analysts expected 25. It cut reserves again, and came to 24.62, which rounds to 25. Its staff had a spreadsheet that worked out how much to change the reserves to move earnings by a cent.
+- What it shows: One time could be a coincidence. Twice, the same way, by a penny, is a pattern.
+- Figures: second quarter of 2017: $0.2462, reported as $0.25; $0.24 without the cuts.
+- Quote, exact: "something in that cookie jar for quarters like this"
+- For the slide's source line: SEC, order against Rollins, Inc., April 18, 2022
+- Careful: settled for $8 million, without admitting or denying. The notes for 4.5 have the 2016 quarter: use this only as a callback, or not at all. Name nobody.
+- Source: https://www.sec.gov/files/litigation/admin/2022/33-11052.pdf (opened, yes)
+
+## 11.5 What the lawyer's letter really says
+
+### Healthcare Services Group: the letter said one thing, and the books another (logo: healthcare-services-group, new)
+- What happened: Healthcare Services Group cleans and cooks for health care facilities. Its workers sued it over their pay. Every quarter, its lawyers wrote to its auditor. In June 2015, the company agreed to the outline of a deal to pay up to $8 million. The lawyers' letters told the auditor that there were settlement talks. The company told the auditor that nothing much had changed. It recorded nothing, and reported 23 cents a share, a record, just what analysts expected. With the settlement in, it would've been 17.
+- What it shows: Read the lawyer's letter against what management says. When they don't match, that's the finding. And a loss that is probable and can be estimated goes on the books now, not when the check is written.
+- Figures: up to $8 million, June 17, 2015. Second quarter of 2015: $0.23 reported, $0.17 with the accrual. Third quarter: $0.24 reported, $0.18 with it. It recorded the cost in the fourth quarter. The SEC's penalty: $6 million.
+- For the slide's source line: SEC, order against Healthcare Services Group, Inc., August 24, 2021
+- Careful: settled without admitting or denying. The order is against the company and two people there, not against the auditor: say what the letters said and what the auditor's papers recorded (paragraphs 36 and 37), and do not judge the auditor. Name nobody. The company is an issuer, so AS 2505 is the standard here, and the video's Kodiak is not.
+- Source: https://www.sec.gov/files/litigation/admin/2021/33-10967.pdf (opened, yes)
+
+### CrowdStrike and Delta: "it is not possible to estimate" (logos: crowdstrike, new, and delta)
+- What happened: In July 2024, a bad update from CrowdStrike crashed computers around the world, and Delta canceled flights for days. Delta sued that October. Two years later, the case was still going. CrowdStrike's report says that it's reasonably possible that it will lose money on this, and that it can't say how much. So it's in the notes, and there's nothing on the balance sheet for it.
+- What it shows: What "reasonably possible" looks like in a real note. The company says it can't estimate the loss. A lawyer who says the same isn't limiting our audit. We check that the note says it.
+- Figures: filed October 25, 2024; the note is at October 31, 2026. Delta "is seeking unspecified monetary damages": give no amount.
+- Quote, exact: "it is not possible to estimate the amount of any loss"
+- For the slide's source line: CrowdStrike Holdings, Form 10-Q for October 31, 2026, Note 11
+- Careful: the case is open, so do not say who is right, and check for news before the video is recorded. The sentence covers all of the lawsuits from the outage, not Delta's alone. In May 2025 the court let part of Delta's case go on, and threw part out. "Canceled flights for days" is common knowledge and not in the note: keep it that short. We have not seen any lawyer's letter: say what one could say, not what it did.
+- Source: https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/R18.htm (opened, yes)
+
+### RPM: the company's own lawyer knew (no logo), one line at most
+- What happened: RPM makes Rust-Oleum paint. The government was looking into whether it had overcharged on contracts. The SEC said that the company's top lawyer knew how that was going, and didn't tell the other executives or the audit committee, so nothing was recorded or disclosed on time. RPM had to correct three quarters of fiscal 2013. In December 2020 it agreed to pay $2 million.
+- What it shows: Why a letter from the company's own lawyer doesn't take the place of one from the outside firm.
+- For the slide's source line: SEC, Litigation Release 24994, December 2020
+- Careful: settled without admitting or denying. Say "its own lawyer", with no name and no title. The link to letters from outside lawyers is ours.
+- Source: https://www.sec.gov/litigation/litreleases/lr-24994 (opened, yes)
+
+## 11.6 Related parties: find the deal behind the deal
+
+### Adelphia: the family's debt that the company had to pay (logo: adelphia, new)
+- What happened: Adelphia was one of the largest cable companies in America, and one family ran it. The family had other companies of its own, and some of them borrowed money together with Adelphia. If they didn't pay, Adelphia had to. At the end of 2000, that was $1.6 billion, and the notes didn't say so. Deloitte was the auditor. It had read the loan agreements. It asked for a better note in six drafts of the annual report, management said no, and Deloitte dropped it. In March 2002 the company told everybody. The debt was $2.3 billion by then.
+- What it shows: The auditor found the related party. Finding it isn't enough. If the note is wrong and management won't fix it, that's a departure from GAAP, and the opinion has to change.
+- Figures: $1.6 billion at December 31, 2000; about $2.3 billion at December 31, 2001 (told on March 27, 2002). Deloitte paid $50 million: a $25 million penalty and $25 million to a fund for investors. The family had five of the nine seats on the board, and about 63 companies.
+- Quote, exact: "in at least six drafts"
+- For the slide's source line: SEC, order against Deloitte & Touche LLP, April 26, 2005
+- Careful: Deloitte settled without admitting or denying. The auditor had rated the client's risk "much greater than normal", which is a good detail for a slide. Say "the founding family", with no name, and "Deloitte" with no partner. Unit 0 or 2 may use Deloitte for something else. The standards then were AICPA ones, before AS 2410. Adelphia is gone; its logo is the one from its last years.
+- Source: https://www.sec.gov/litigation/admin/34-51606.pdf (opened, yes); https://www.sec.gov/litigation/litreleases/lr-17627 (opened, yes)
+
+### Skechers: the bosses' relatives on the payroll (logo: skechers)
+- What happened: Skechers makes shoes. For four years, it left some family ties out of what it told its shareholders. Relatives of its executives worked for it, and one earned $486,790 in a year. A consultant who shared a home with an executive earned $210,000 a year. In 2024 it paid $1.25 million to the SEC.
+- What it shows: How ordinary a related party can be. It isn't always a secret company. It can be somebody's brother or sister with a job.
+- Figures: 2018 and 2019: $210,000 a year to the consultant. 2020: $213,645 to an in-law. 2021: $155,419 to an in-law and $486,790 to a brother or sister. Penalty: $1,250,000.
+- For the slide's source line: SEC, order against Skechers U.S.A., Inc., March 7, 2024
+- Careful: settled without admitting or denying. The rule is the SEC's for the yearly letter to shareholders (deals over $120,000 with executives' families), not GAAP's note and not the auditor's standard. The pay was not said to be too high. Name nobody, and do not guess who is who. A short second beat, beside Leo.
+- Source: https://www.sec.gov/files/litigation/admin/2024/34-99693.pdf (opened, yes)
+
+## 12.1 After year-end: adjust, disclose, or leave it out?
+
+### Starbucks: a year's profit, gone after year-end (logo: starbucks)
+- What happened: Starbucks' fiscal 2013 ended on September 29, 2013. On October 30, it announced its results: net earnings of $1,721.4 million, or $2.26 a share. Then, on November 12, an arbitrator ordered it to pay Kraft $2.2 billion, plus interest and attorneys' fees, in a fight over packaged coffee. Kraft had asked for the arbitration in November 2010. Starbucks put the whole charge, $2,784.1 million, in fiscal 2013, and its annual report of November 18 shows net earnings of $8.3 million, or $0.01 a share.
+- What it shows: A Type 1 event. The award came after year-end, but the dispute was there long before September 29. So the numbers change, not just the notes.
+- Figures, $ millions, consolidated statements of earnings, fiscal 2013: "Litigation charge" 2,784.1; "Operating income/(loss)" (325.4); "Net earnings attributable to Starbucks" 8.3; diluted EPS $0.01. Before the award (press release of October 30): operating income 2,458.7; net earnings 1,721.4; EPS $2.26. It adds up: 2,458.7 - 2,784.1 = (325.4). The charge is 2,227.5 of damages + 556.6 of estimated interest and fees = 2,784.1. After tax it is 1,713.1, and 1,721.4 - 1,713.1 = 8.3. On a slide: "$1.7 billion" and "$8.3 million".
+- Quote, exact, from the 10-K: "reflects the accrual we recorded as a result of the conclusion of the arbitration with Kraft"
+- For the slide's source line: Starbucks, press release of October 30, 2013, and Form 10-K for fiscal 2013
+- Careful: The first numbers were in a press release, not in issued statements, so nothing was restated. The statements were issued on November 18, six days after the award. That is why it is a subsequent event at all. The filings give the accounting; the label "Type 1" is ours. Starbucks is an issuer (PCAOB standards), but this rule is GAAP and is the same for a nonissuer. It was a contract dispute: nobody was accused of a crime. FAR and REG use Starbucks for other facts.
+- Source: https://www.sec.gov/Archives/edgar/data/829224/000082922413000041/sbux-111213x8xk.htm (8-K), .../000082922413000041/sbux-111213xex992.htm (before and after), .../000082922413000039/sbux-9292013xexhibit991.htm (October 30), .../000082922413000044/R2.htm (statement of earnings), R4.htm (balance sheet), R23.htm (the note), and sbux-9292013x10k.htm in the same folder (all opened, yes)
+
+### Las Vegas Sands: the casinos close in February (logo: las-vegas-sands)
+- What happened: Las Vegas Sands runs casinos in Macao. On February 4, 2020, the Macao government suspended casino operations from the next day, because of the coronavirus. On February 7, the company filed its annual report for 2019. The 2019 numbers didn't change. A note says that the effect "will be material", but that nobody can estimate it yet.
+- What it shows: A Type 2 event, and what its note has to say: what happened, and an estimate of the effect or a statement that no estimate can be made.
+- Quote, exact: "will be material, but cannot be reasonably estimated at this time"
+- For the slide's source line: Las Vegas Sands, Form 10-K for 2019, Note 1
+- Careful: The words are in Note 1 (Organization and Business of Company), not in a note called "subsequent events". Say "The filing says that the outbreak was identified in early January 2020", and don't get into when the virus first appeared. No joke here: it's the start of the pandemic. The note doesn't say how long the casinos stayed closed. "Type 2" is our label.
+- Source: https://www.sec.gov/Archives/edgar/data/1300514/000130051420000011/R10.htm and .../0001300514-20-000011-index.htm (filing date) (opened, yes)
+
+## 12.2 Facts that surface after the report is signed
+
+### WK Kellogg: the cereal maker's report gets a second date (logo: wk-kellogg)
+- What happened: WK Kellogg, the cereal company, filed its 2024 annual report in February 2025, with a clean report from its auditor, dated February 25. That summer, while it was closing its books for the second quarter, it found that it had counted certain manufacturing expenses twice. Cost of goods sold for 2024 was too high by $11 million. On July 31, it told investors that the 2024 statements "should no longer be relied upon". On August 7, it filed restated statements, and the auditor's report came with two dates.
+- What it shows: The whole path of the video. The error was already there on the report date, and it would have changed the report. So management told the people who were relying on the statements, restated them, and the auditor reissued its report, dual dated: the second date covers only the restatement (and the matter in management's report on internal control that goes with it).
+- Figures, $ millions, year ended December 28, 2024, from Note 1 of the amended report ("As Reported", "Adjustment", "As Restated"): cost of goods sold 1,915, (11), 1,904; operating profit 109, 11, 120; net income 72, 9, 81. Net income rose by one eighth (ours: 9 / 72 = 12.5%).
+- Quote, exact, the report's date lines: "February 25, 2025, except for the effects of the restatement and revision discussed in Note 1 to the consolidated financial statements and the matter described in the penultimate paragraph of Management's Annual Report on Internal Control over Financial Reporting, as to which the date is August 7, 2025" (for a slide: "February 25, 2025, except for ... as to which the date is August 7, 2025")
+- For the slide's source line: WK Kellogg Co, Form 8-K, item 4.02, July 31, 2025, and Form 10-K/A for 2024
+- Careful: The error made profit look too small, not too large. It was a mistake, not a fraud, and it involved no cash. WK Kellogg is an issuer, so PCAOB standards apply (AS 2905 and AS 3110). Dual dating works the same way under the AICPA's. The company found the error itself: nobody phoned the auditor. Don't say that the auditor missed it through bad work: no source does. Say "PwC" or "its auditor". The company was Kellogg's North American cereal business until a split in 2023; Kellanova is the other half.
+- Source: https://www.sec.gov/Archives/edgar/data/1959348/000119312525170500/d14409d8k.htm (8-K), https://www.sec.gov/Archives/edgar/data/1959348/000162828025038568/klg-20241228.htm (10-K/A: report and Note 1), and .../klg-2024q4aexx2301.htm (consent, with both dates) (all opened, yes)
+
+### Norfolk Southern: 6 hours and 30 minutes after the filing (logo: norfolk-southern)
+- What happened: On February 3, 2023, at 2:24 p.m., the SEC received Norfolk Southern's annual report for 2022, with its auditor's clean report of the same day. At about 8:54 that evening, one of its trains came off the tracks in East Palestine, Ohio. The first charge for it, $387 million, is in the first quarter of 2023.
+- What it shows: The first of the two tests. The derailment did not exist on the report date, and the statements were already out. So the auditor had no duty to do anything about the 2022 report, and the 2022 numbers stayed as they were.
+- Figures: 38 railcars derailed. 2:24 p.m. to 8:54 p.m. is 6 hours and 30 minutes (ours). First quarter of 2023: income from railway operations of $711 million, "including a $387 million charge".
+- For the slide's source line: SEC, filing index, February 3, 2023; NTSB, report RIR-24-05
+- Careful: People had to leave their homes, and the cleanup took years: keep the tone sober, and don't call the timing lucky. The times are both Eastern (the SEC's clock is in Washington). That the auditor had no duty is our reading of the rule: no source discusses it. PCAOB standards. Later charges were much larger, so say "the first charge".
+- Source: https://www.sec.gov/Archives/edgar/data/702165/000070216523000010/0000702165-23-000010-index.html (time), .../nsc-20221231.htm (auditor's report), https://www.sec.gov/Archives/edgar/data/702165/000155278123000242/e23230_ex99-1.htm (charge), https://www.ntsb.gov/investigations/AccidentReports/Reports/RIR2405%20CORRECTED.pdf (all opened, yes)
+
+## 12.4 The representation letter: what management must put in writing
+
+### Dell: a letter that said everything was recorded (logo: dell)
+- What happened: Dell kept what the SEC called "cookie jar" reserves: extra liabilities that it could let go in a bad quarter to lift its profit. In February 2003, a senior accounting officer signed the representation letter to the auditor. It said that no material accounts were left out of the records, and that there were no significant deficiencies in internal control. The SEC's complaint says: "These representations were false." In 2007, Dell restated fiscal 2003 through 2006.
+- What it shows: The letter is necessary, but it's not enough. It is management's word, and it doesn't replace evidence about the accounts.
+- Figures: Dell paid a penalty of $100 million in 2010.
+- Quote, exact, from the letter as the complaint quotes it: "[t]here are no material . . . accounts that have not been properly recorded in the accounting records underlying the consolidated financial statements" (the bracket and the dots are the complaint's)
+- For the slide's source line: SEC, complaint of August 27, 2010, about Dell's accounting
+- Careful: These are the SEC's allegations. Dell and the officer settled without admitting or denying them, so say "the SEC said". Don't name the officer, and don't give the job title on a slide ("a senior accounting officer" is enough). The penalty also covered something else, payments from Intel that Dell hadn't explained to investors, so don't tie the $100 million to the letter. The letter is from before the PCAOB had standards of its own. The auditor (PwC) was not accused in these papers.
+- Source: https://www.sec.gov/files/litigation/complaints/2010/comp21634-davis.pdf (paragraphs 18, 35, and 50; the restatement is in 80 to 84), https://www.sec.gov/enforcement-litigation/litigation-releases/lr-21634, and https://www.sec.gov/enforcement-litigation/litigation-releases/lr-21599 (all opened, yes)
+
+## 12.5 Add up the errors: the summary of misstatements
+
+### Fannie Mae: 4.3 percent, and a bonus (logo: fannie-mae)
+- What happened: At the end of 1998, Fannie Mae's own systems said that it needed $439 million more expense. It recorded $240 million, and left out $199 million. That was 4.3% of its earnings before taxes. Earnings per share came to $3.2309, and the top bonus needed $3.23. With the full expense, the SEC said, it would have been $3.10, too low for any bonus. The auditor listed the $199 million as an audit difference and still gave a clean opinion.
+- What it shows: Size is only the start. An error under 5% of pretax income can be material because of what it does, and reaching a bonus target is on the chapter's own list of qualitative factors.
+- Figures, 1998: 439 - 240 = 199 ($ millions). EPS: minimum bonus $3.13, target $3.18, maximum $3.23; reported $3.2309; with the full expense $3.10. The bonus pool at the maximum: $27.1 million.
+- For the slide's source line: SEC, complaint against Fannie Mae, May 23, 2006
+- Careful: Fannie Mae settled without admitting or denying it, so say "the SEC said". About the auditor, stay with the report that Fannie Mae's board ordered from a law firm: it says that KPMG would note an audit difference of about $199 million, and it saw no evidence that KPMG had looked at qualitative aspects, such as the bonus goals. It adds that the audit committee heard of the difference a year later, in February 2000. Don't say that KPMG broke a rule: the SEC's guidance on qualitative materiality (SAB 99) came out in August 1999, after this audit. Name no executive. Two smaller entries also helped to reach the target; the last one, for $3.9 million, moved EPS from $3.2285 to $3.2309. That is a good second beat, if there's time.
+- Source: https://www.sec.gov/files/litigation/complaints/2006/comp19710.pdf (a scan; paragraphs 18 to 25 read), https://www.sec.gov/news/press/2006/2006-80.htm, and https://www.sec.gov/Archives/edgar/data/0000310522/000095013306000889/w17889exv99w2.txt (the law firm's report, in Fannie Mae's 8-K of 2006; only parts of it were read) (opened, yes)
+
+## 12.6 Simulation: uncorrected misstatements and a loan covenant
+
+One short case at most, before the simulation or in the recap.
+
+### Kraft Heinz: too small to matter, and restated all the same (logo: kraft-heinz)
+- What happened: In 2019, Kraft Heinz found that employees in its procurement area had recorded supplier rebates and costs at the wrong time for several years. In 2017, the error was $69 million, and net income was $11 billion. The company said that no single year was off by a "quantitatively material" amount. It restated anyway.
+- What it shows: The last question of the simulation. First add up the errors, then ask what kind they are.
+- Figures, $ millions, preliminary, from the 8-K: 2017 net income 10,990, misstated by (69), corrected 10,921. That is about 0.6% (ours). 2016: 3,642, (20), 3,622. The errors in cost of products sold: 25 (2015), 26 (2016), 100 (2017), 30 (2018), together 181 (ours).
+- Quote, exact: "due to the qualitative nature of the matters identified in the investigation, including the number of years over which the misconduct occurred"
+- For the slide's source line: Kraft Heinz, Form 8-K, item 4.02, May 6, 2019
+- Careful: The company says that it found misconduct by "several employees in the procurement area", and none by senior management. The amounts are the estimates of May 2019, and the restated report came a month later: say "about". The SEC found in 2021 that the company had failed to keep proper controls over procurement. Kraft Heinz settled for $62 million without admitting or denying the findings. Its decision was about statements that it had already issued, but the materiality question is the same.
+- Source: https://www.sec.gov/Archives/edgar/data/1637459/000163745919000033/may2019form8-k.htm and https://www.sec.gov/newsroom/press-releases/2021-174 (opened, yes)
+
+## 12.7 How bad is this control problem?
+
+### Macy's: a small error, a material weakness (logo: macys)
+- What happened: In November 2024, Macy's found that one employee had hidden about $151 million of delivery expenses, over about three years, with false entries and falsified papers. Management decided that the errors were not material to any year. But it called the weak control a material weakness: the controls over those manual entries hadn't been designed with the thought that an employee might go around them.
+- What it shows: A material weakness is about what could happen, not only about what did. You rate the control by how likely it is that a misstatement gets through, and how big it could be. The error that you found is only a clue.
+- Figures: about $151 million, from the fourth quarter of 2021 through the third quarter of 2024.
+- Quote, exact: "the design of the controls did not consider the potential for employee circumvention of these controls"
+- For the slide's source line: Macy's, Form 8-K, December 11, 2024
+- Careful: Say "one employee", nothing more. The company said that the entries were made on purpose, and that cash and payments to vendors were not affected. FAR 13.2 tells how Macy's corrected its old statements: here, stay with the control. Macy's is an issuer, so the SEC's and the PCAOB's definitions apply. They match the chapter's.
+- Source: https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm (items 2.02 and 8.01) (opened, yes)
+
+## 13.1 Build the auditor's report
+
+### Wikipedia's auditor's report: the same parts, in the same order (logo: wikipedia)
+- What happened: The Wikimedia Foundation, the nonprofit behind Wikipedia, has an auditor's report of two pages for the year that ended on June 30, 2026. The title says "Independent Auditor's Report". It's addressed to the board of trustees. Then come the opinion, the basis for it, what management is responsible for, and what the auditor is responsible for. At the end are the firm's signature and the date: October 5, 2026.
+- What it shows: A real report in the AICPA's form, which is the one that the video builds. You can check off every part.
+- Figures: the headings, in order: "Opinion"; "Basis for Opinion"; "Other Matter"; "Responsibilities of Management for the Financial Statements"; "Auditor's Responsibilities for the Audit of the Financial Statements". From year-end to the report: 97 days (ours).
+- Quote, exact: "present fairly, in all material respects"
+- For the slide's source line: Wikimedia Foundation, financial statements for the year ended June 30, 2026
+- Careful: The auditor is BDO, new that year. The "Other Matter" says that somebody else audited the year before: skip it here, or say that 13.5 comes back to it. The city, Seattle, is on the letterhead, not above the date. The report has no key audit matters, which are optional, and no opinion on internal control. The logo in the folder is Wikipedia's; the entity is the Wikimedia Foundation.
+- Source: https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf (opened, yes; the report is on pages 3 and 4)
+
+### A college, a bank's deadline, and a report that came too soon (no logo)
+- What happened: On November 30, 2015, the College of New Rochelle, in New York, needed its audited statements for its bank that same day. KPMG's team still had open questions. It issued a clean report that afternoon. The SEC found that about a third of the workpapers showed no sign that they had been prepared or reviewed. The college's net assets were overstated by $33.8 million, because its controller had hidden bills and taxes. A year later, KPMG withdrew its opinion.
+- What it shows: Why the date is the last thing on the report. It can't be earlier than the day when the auditor has enough evidence, and that includes the review of the workpapers.
+- Quote, exact, from the SEC's order: "dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence on which to base the auditor's opinion"
+- For the slide's source line: SEC, administrative order of February 23, 2021 (Release No. 34-91185)
+- Careful: Say "the SEC found". Two auditors settled without admitting or denying the findings. The order is about them, not about the firm, so name nobody, and don't say that the SEC charged KPMG. The controller pleaded guilty to a crime: leave the person out, or say "the controller". The order applies AICPA standards, as in the video. The college closed in 2019. If a video in unit 3 already uses this audit for its workpapers, keep only the date here.
+- Source: https://www.sec.gov/files/litigation/admin/2021/34-91185.pdf (paragraphs 11 and 17 to 27) and https://www.sec.gov/newsroom/press-releases/2021-32 (opened, yes)
+
+### Apple's report, for one line of contrast (logo: apple)
+- What happened: Ernst & Young's report on Apple's fiscal 2026 is dated November 3, 2026, in San Jose, California, and says that the firm has been Apple's auditor since 2009.
+- What it shows: The PCAOB's form differs. The title is "Report of Independent Registered Public Accounting Firm". It's addressed to the shareholders and the board. There are no sections of their own for the responsibilities of management and the auditor: a few sentences in "Basis for Opinion" cover both. It adds a critical audit matter and the auditor's tenure.
+- For the slide's source line: Apple, Form 10-K for fiscal 2026, pages 54 and 55
+- Careful: 13.2 is all about this report, so give it one sentence here ("Next time, we read Apple's"), or leave it out.
+- Source: https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf (opened, yes)
+
+## 13.2 The public company report and its critical audit matters
+
+### Apple: the figures in the old script are right (logo: apple)
+- What happened: The old script is built on Ernst & Young's report on Apple's fiscal 2026. All of it checks out against the filing: page 54, the year that ended on September 26, 2026, Note 8, $22.5 billion of gross unrecognized tax benefits, "since 2009", San Jose, and November 3, 2026.
+- Figures: Of the $22.5 billion, $10.6 billion would change Apple's effective tax rate if it were recognized. Uncertain tax positions are the only critical audit matter. The report on the statements is on pages 54 and 55, and the separate report on internal control, also clean, is on page 56.
+- For the slide's source line: Apple, Form 10-K for fiscal 2026, page 54
+- Careful: Keep "gross". It isn't $22.5 billion of unpaid taxes.
+- Source: https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf (opened, yes)
+
+### Tesla: how many cars will come back for repairs? (logo: tesla)
+- What happened: Tesla gives a warranty on every car. At the end of 2025, it had $8.6 billion set aside for repairs that it hadn't made yet. Nobody knows what will break, how often, and what it will cost. So its auditor, PwC, made it a critical audit matter. PwC tested the controls and the records of past claims. Then its specialists worked out an estimate of their own and compared it with Tesla's.
+- What it shows: The four things that a CAM has to say, on a subject that everybody understands: what it is, why it was hard, what the auditor did, and where in the statements to look (Note 2).
+- Figures: "total accrued warranty", $8,607 million at December 31, 2025, up from $6,716 million a year before.
+- Quote, exact: "a high degree of auditor judgment, subjectivity, and effort"; and, for what it did: "comparing the independent estimate to management's estimate"
+- For the slide's source line: Tesla, Form 10-K for 2025, page 47
+- Careful: The $8.6 billion "primarily relates to the automotive segment", so it isn't all cars. The matter is about "certain Tesla vehicle models", which the report doesn't name. It's one of two CAMs. The other is a stock award for the chief executive: say "one of two", and leave it there. The opinion is clean, and a CAM doesn't mean that anything is wrong with the reserve. FAR has Ford's warranty account, so no rollforward here.
+- Source: https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf (opened, yes; pages 46 to 48)
+
+## 13.3 Which opinion? Material, pervasive, or neither
+
+### The Pentagon: no opinion, year after year (no logo)
+- What happened: The Defense Department's inspector general audits the whole department once a year. For fiscal 2025, for the eighth year in a row, it gave no opinion. The department couldn't provide enough reliable evidence. Of the 21 parts of the department that got an opinion of their own that year, 11 were clean, 1 was qualified, and 9 were disclaimers.
+- What it shows: A disclaimer isn't "the statements are wrong". It's "we couldn't find out", about too much of the statements to work around.
+- Figures, fiscal 2025, by share of the department's assets: unmodified 42%, qualified 9.1%, disclaimer 47.2%, no opinion that year 1.7%. They add up to 100%.
+- Quote, exact: "could not provide sufficient reliable evidence to demonstrate that the statements were fairly presented"
+- For the slide's source line: Department of War, Office of Inspector General, report DOWIG2-2026-081, May 2026
+- Careful: The department's reports now say "Department of War", and most viewers know it as the Defense Department: say one and show the other. In November 2026 came the ninth disclaimer in a row, for fiscal 2026, on assets of more than $4.8 trillion, and the fund for retirees' health care, the qualified one, got its first clean opinion. That comes from CFO.com (November 18, 2026): the official report (DOWIG-2027-032) refused our requests, so check it before a slide says "nine". AICPA standards plus the Yellow Book. Don't make it a story about politics, or say that money was "lost": the reports say that it couldn't be supported.
+- Source: https://www.oversight.gov/sites/default/files/documents/reports/2026-05/DOWIG2-2026-081%20SECURE.pdf (opened, yes; pages 2, 3, and the conclusion) and https://www.cfo.com/news/pentagon-fails-agency-wide-audit-for-9th-consecutive-year/875036/ (opened, yes)
+
+### Atlantic City: wrong for GAAP, right for New Jersey (no logo)
+- What happened: Atlantic City's auditor gave two opinions on the same 2024 statements. Under U.S. GAAP, they "do not present fairly". Under the rules that New Jersey sets for its cities, they do.
+- What it shows: A real adverse opinion. The difference from GAAP runs through every statement, so it's material and pervasive. "Except for" can't fix it.
+- Quote, exact: "do not present fairly, in accordance with accounting principles generally accepted in the United States of America"
+- For the slide's source line: City of Atlantic City, report of audit, 2024
+- Careful: The adverse opinion comes from the state's accounting rules, not from the city's troubles, and many New Jersey towns have the same one. Under the AICPA's standards. The effects are "not reasonably determinable" but "presumed to be material", the report says. Public companies are no help here: the SEC doesn't accept statements with a qualified or adverse opinion for a GAAP problem. The notes for 14.4 (group h) offer the same report as a spare: use it in one of the two.
+- Source: https://www.acnj.gov/_Content/pdf/budgets/Audit-2024.pdf (opened, yes; pages 1 to 4 of Part 1, dated October 30, 2025)
+
+## 13.4 Simulation: write a qualified report
+
+One short case at most.
+
+### California: one problem, three kinds of opinion (no logo)
+- What happened: For the year that ended on June 30, 2024, California's unemployment agency couldn't support its records of the benefits that it had paid. The State Auditor gave no opinion on the unemployment fund itself. On the larger group of statements that the fund is part of, the opinion was qualified. On everything else, it was clean. A year later, the agency had fixed enough of it that all the opinions were clean.
+- What it shows: The same missing evidence is pervasive for the small unit and only material for the large one. So you ask "how far does it reach?" for each set of statements.
+- Figures: the fund was 37% of the group's cash and pooled investments, 98% of what it owed to other governments, and 100% of its unemployment expenses.
+- Quote, exact: "Disclaimer of opinion for Unemployment Programs Fund, Qualified opinion for Business-Type Activities, and Unmodified opinions for all other opinion units"
+- For the slide's source line: California State Auditor, report 2024-001.1, September 2025
+- Careful: The auditor also found real misstatements in the fund ($768 million and $580 million), so say "mostly" if you say that evidence was the problem. "Business-Type Activities" is a government term: say "the larger group". Under the AICPA's standards and the Yellow Book. The report is about bookkeeping: nothing in the part that we read is about fraud by claimants. No politics.
+- Source: https://www.auditor.ca.gov/wp-content/uploads/2025/09/2024-001.1-Report_faea2a.pdf (page 1 and the summary of results) and https://www.auditor.ca.gov/wp-content/uploads/2026/05/2025-001.1-Final.pdf (the year after, finding 2025-3) (opened, yes)
+
+## 13.5 Emphasis of matter or other matter?
+
+### New York's subway: fine numbers, but look at Note 1 (no logo)
+- What happened: The MTA runs New York's subways and buses. Its auditor's report for 2025 is clean. After the basis for the opinion comes a short section, "Emphasis of Matters". It points to Note 1 and says that the MTA needs a lot of money from the city and from the states of New York and Connecticut, and depends on taxes that go up and down with the economy.
+- What it shows: An emphasis-of-matter paragraph. The matter is in the statements already, and it's fundamental to understanding them. The last sentence says that the opinion doesn't change.
+- Quote, exact: "The MTA requires significant subsidies from, and has material transactions with, the City of New York, the State of New York, and the State of Connecticut, and depends on certain tax revenues that are economically sensitive." And: "Our opinions are not modified with respect to this matter."
+- For the slide's source line: MTA, Annual Comprehensive Financial Report for 2025, page 13
+- Careful: It is not a going concern paragraph, and it's not a warning: say "please look at this". The report says "Matters" and "opinions" in the plural, because it covers more than one set of statements. The auditor is Deloitte & Touche. The report is dated June 30, 2026, under the AICPA's standards. The MTA is a public agency, so it needs no logo.
+- Source: https://www.mta.info/document/212771 (opened, yes)
+
+### Wikipedia changed auditors (logo: wikipedia)
+- What happened: BDO audited the Wikimedia Foundation for the first time for the year that ended on June 30, 2026. The statements show two years, and another firm had audited the first one. So the report has one sentence under "Other Matter": who audited 2025, when, and what they said.
+- What it shows: An other-matter paragraph. It's about the audit, not about anything in the statements. It gives what the chapter asks for: other auditors, the date of their report, and the type of opinion.
+- Quote, exact (the whole paragraph): "The 2025 consolidated financial statements of the Foundation were audited by other auditors, whose report dated September 30, 2025 expressed an unmodified opinion on those statements."
+- For the slide's source line: Wikimedia Foundation, financial statements for the year ended June 30, 2026, page 3
+- Careful: It is short enough to show whole. The paragraph doesn't name the firm before (KPMG), and it doesn't have to. AICPA standards: in an issuer's filing, the old report is usually printed again.
+- Source: https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf (opened, yes)
+
+## 13.6 Reporting on internal control: one weakness is enough
+
+### WK Kellogg: a clean opinion and an adverse one, on the same page (logo: wk-kellogg)
+- What happened: In February 2025, WK Kellogg's auditor said that the 2024 statements were fine, and that internal control was effective. (The new report says so: "Management and we previously concluded that the Company maintained effective internal control over financial reporting".) Then the company found its error (see 12.2). The report of August 2025 still says that the statements, now corrected, "present fairly". But on internal control, it says the opposite of the first one: the company "did not maintain" effective control, because of one material weakness.
+- What it shows: Two audits, two opinions. One material weakness is enough for an adverse opinion on internal control, and the opinion on the statements can still be clean.
+- Quote, exact: "the Company did not maintain, in all material respects, effective internal control over financial reporting as of December 28, 2024"; and, on how the two fit: "our opinion regarding the effectiveness of the Company's internal control over financial reporting does not affect our opinion on those consolidated financial statements"
+- For the slide's source line: PwC's report in WK Kellogg Co's Form 10-K/A for 2024, dated August 7, 2025
+- Careful: The weakness was in "controls over an inventory variance related account". It is a combined report, one report with both opinions, as many companies have. Give the date as "August 2025": the report keeps February 25 for the rest. If 12.2 tells the story, 13.6 needs only one sentence of it.
+- Source: https://www.sec.gov/Archives/edgar/data/1959348/000162828025038568/klg-20241228.htm (opened, yes)
+
+### Macy's: one day decides (logo: macys)
+- What happened: In the fall of 2024, Macy's found a material weakness (see 12.7). In December, it said that its report on internal control for the year before, and KPMG's opinion on it, "should no longer be relied upon". It put in new controls and tested them. On February 1, 2025, the last day of the year, they worked. So KPMG's next opinion on internal control was clean.
+- What it shows: The opinion is as of one day, the last day of the fiscal year. A weakness that is fixed, tested, and working by then doesn't lead to an adverse opinion.
+- Quote, exact, from the annual report: "Management assessed the effectiveness of these control changes as of February 1, 2025, and has concluded the material weakness in its internal control over financial reporting has been remediated."
+- For the slide's source line: Macy's, Form 10-K for fiscal 2024, Item 9A
+- Careful: The withdrawn opinion was about February 3, 2024, and only the part on internal control: the statements for that year were not withdrawn. Don't say that every weakness found in the fall can be fixed by January.
+- Source: https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm, https://www.sec.gov/Archives/edgar/data/794367/000162828025014315/m-20250201.htm (KPMG's report), and https://www.sec.gov/Archives/edgar/data/794367/000110465925030593/tm258688d2_ars.pdf (Item 9A, page 70 of the annual report) (all opened, yes)
+
+### NVIDIA, December 2026: very current, and best left out for now (logo: nvidia)
+- What happened: On December 4, 2026, NVIDIA said that it had found material weaknesses in internal control. Its own conclusion for January 25, 2026, and PwC's report, as far as it covers internal control, "should no longer be relied upon". The weaknesses "did not result in a misstatement" of its statements.
+- What it shows: The two opinions come apart: the one on internal control falls, and the one on the statements stands.
+- For the slide's source line: NVIDIA, Form 12b-25, December 4, 2026
+- Careful: We would not use it. The filing ties the weaknesses to an investigation of living people that is still open, and viewers will look it up. WK Kellogg and Macy's teach the same thing. If the project's owner wants it, keep to the three sentences above, and give no reasons.
+- Source: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm (opened, yes)
 
 ## 14.1 Two years, one report: comparatives and consistency
 
