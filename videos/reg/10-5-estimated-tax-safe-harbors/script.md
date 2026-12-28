@@ -82,7 +82,7 @@ timeline 0..15 pad=0
 - @d2 5.5 ^ __@d2b June 15__
 - @d3 8.5 __@d3b Sept. 15__
 - @d4 12.5 ^ __@d4b* January 15__
-text @d5 The last one is __@d5b* in the next year__
+text @d5 The last one is __@d5b* in the next year__, 2027
 --- @p0
 # But they are __@ti2=yellow not every three months__
 columns h=330
@@ -94,7 +94,7 @@ columns h=330
 text @p5 The second one is due __@p5b=yellow* only two months__ after the first
 ```
 
-When are the four payments due? For 2026, [ti1] [d0] the first one is due on [d1] [d1b] April 15, [d2] the second on [d2b] June 15, [d3] and the third on [d3b] September 15. [d4] And the fourth is due on [d4b] January 15. [d5] Be careful with that one, because it's [d5b] in the next year, 2027. [p0] People call these quarterly payments, but they're [ti2] not three months apart. [p1] The first one covers [p1b] three months, January to March. [p2] The second covers only [p2b] two, April and May. [p5] So it's due just [p5b] two months after the first, and that's an easy one to miss. [p3] The third covers [p3b] three months, June to August, [p4] and the last one covers [p4b] four.
+When are the four payments due? For 2026, [ti1] [d0] the first one is due on [d1] [d1b] April 15, [d2] the second on [d2b] June 15, [d3] and the third on [d3b] September 15. [d4] And the fourth is due on [d4b] January 15. [d5] Be careful with that one, because it's [d5b] in the next year, 2027. [p0] People call these quarterly payments, but they [ti2] don't come every three months. [p1] The first one covers [p1b] three months, January to March. [p2] The second covers only [p2b] two, April and May. [p5] So it's due just [p5b] two months after the first, and that's an easy one to miss. [p3] The third covers [p3b] three months, June to August, [p4] and the last one covers [p4b] four.
 
 ## How much is enough? (enough)
 
@@ -134,10 +134,10 @@ image hotel-candles 1:1 w=500
 [right]
 table Her tax for 2026 | Enough
 - @j1 $30,000 | ((@j1b=black $24,000))
-- @j2 $70,000 | ((@j2b $24,000))
+- @j2 ((@j2a=black $70,000)) | ((@j2b $24,000))
 ```
 
-How much does Sadie have to send? Start with the tax that she [ti1] expects for 2026. [n0] It's $30,000. [n1] That's [n1b] $12,000 of income tax, [n2] and [n2b] $18,000 of self-employment tax. [n3] For this rule, tax means [n3b] all of it, with the two extra taxes on high incomes, too. [r0] Now, there are two safe harbors, and she can use [ti2] the smaller one. [r1] The first is [r1b] [r1x] 90% of this year's tax. [r1c] For her, that's [r1d] $27,000. [r2] The second is [r2b] [r2x] 100% of last year's tax. [r2c] In 2025, her tax was [r2d] $24,000, so that's the smaller one. [q0] Divide it by four, and she sends [ti3] $6,000 on each date: [q1] [q1b] April, [q2] [q2b] June, [q3] [q3b] September, [q4] and [q4b] January. [l0] But she [ti4] still owes the rest. [l1] She's paid [l1b] $24,000, [l2] and the last [l2b] $6,000 is due with her return, in April 2027. [l3] A safe harbor keeps the penalty away, but it [l3b] doesn't lower the tax. [j0] So why is last year's tax so useful? Because it's [ti5] a number that she already knows. [j1] If this year goes as she expects, [j1b] $24,000 is enough. [j2] And if a hotel orders 5,000 boxes of candles, and her tax goes up to $70,000, [j2b] $24,000 is still enough.
+How much does Sadie have to send? Start with the tax that she [ti1] expects for 2026. [n0] It's $30,000. [n1] That's [n1b] $12,000 of income tax, [n2] and [n2b] $18,000 of self-employment tax. [n3] For this rule, tax means [n3b] all of it, with the two extra taxes on high incomes, too. [r0] Now, there are two safe harbors, and she can use [ti2] the smaller one. [r1] The first is [r1b] [r1x] 90% of this year's tax. [r1c] For her, that's [r1d] $27,000. [r2] The second is [r2b] [r2x] 100% of last year's tax. [r2c] In 2025, her tax was [r2d] $24,000, so that's the smaller one. [q0] Divide it by four, and she sends [ti3] $6,000 on each date: [q1] [q1b] April, [q2] [q2b] June, [q3] [q3b] September, [q4] and [q4b] January. [l0] Now there's no penalty, but she [ti4] still owes the rest. [l1] She's paid [l1b] $24,000, [l2] and the last [l2b] $6,000 is due with her return, in April 2027. [l3] A safe harbor keeps the penalty away, but it [l3b] doesn't lower the tax. [j0] So why is last year's tax so useful? Because it's [ti5] a number that she already knows. [j1] If this year goes as she expects, [j1b] $24,000 is enough. [j2] And if a hotel orders 5,000 boxes of candles, and her tax goes up to [j2a] $70,000, [j2b] $24,000 is still enough.
 
 ## If last year's income was higher (higher)
 
@@ -152,18 +152,15 @@ list plain
 small AGI: adjusted gross income
 --- @g1
 # What if Sadie's 2025 AGI __@ti4 was $170,000__?
-[left 50]
-columns h=360 $ lines=2
+columns h=330 $
 - @g1 gray 100% of $24,000 | ((@g1b=black 24000))
 - @g2 green 110% of $24,000 | ((@g2b 26400))
-[right]
-eq @g4 $26,400 ÷ 4
-eq @g5 = ((@g5b $6,600))
-text @g5 on each date
+- @g7 gray 90% of $30,000 | ((@g7b=black 27000))
+eq @g4 $26,400 ÷ 4 | @g5 = ((@g5b $6,600)) | @g5 on each date
 --- @y0
 # Look at __@ti2=yellow last year's AGI__, not this year's
 table AGI for 2025 | AGI for 2026 | Last year's tax, at
-- @y1 $98,000 | $170,000 | ((@y1b=black 100%))
+- @y1 ((@y1c=black $98,000)) | $170,000 | ((@y1b=black 100%))
 - @y2 $170,000 | $98,000 | ((@y2b 110%))
 --- @k0
 # In a bad year, use __@ti3 this year's tax__
@@ -176,7 +173,7 @@ table Her 2026 tax falls to $20,000 |
 - (total) @k3 On each date | ((@k3b $4,500))
 ```
 
-People with more income have a higher number. [g0] It depends on [g0b] last year's adjusted gross income, or AGI. If that was above [g0c] $150,000, [ti1] 100% becomes 110%. [g3] For a married person who files a separate return, the limit is [g3b] $75,000. [g1] So what if Sadie's AGI for 2025 [ti4] was $170,000? Then it isn't [g1b] $24,000. [g2] It's [g2b] $26,400, [g4] and divided by four, [g5] that's [g5b] $6,600 on each date. [y0] Be careful which year you look at. It's [ti2] last year's AGI, and not this year's. [y1] If she made $98,000 last year, and $170,000 this year, she still uses [y1b] 100%. [y2] The other way around, it's [y2b] 110%. [k0] And what if this is a bad year? Then she can use [ti3] this year's tax. [k1] If it falls to $20,000, 90% of that is [k1b] $18,000. [k2] That's less than [k2b] $24,000, [k3] so now she sends only [k3b] $4,500 each time.
+People with more income have a higher number. [g0] It depends on [g0b] last year's adjusted gross income, or AGI. If that was above [g0c] $150,000, [ti1] 100% becomes 110%. [g3] For a married person who files a separate return, the limit is [g3b] $75,000. [g1] So what if Sadie's AGI for 2025 [ti4] was $170,000? Then it isn't [g1b] $24,000. [g2] It's [g2b] $26,400. [g7] That's still less than the 90%, [g7b] $27,000, so she uses it. [g4] Divided by four, [g5] it's [g5b] $6,600 on each date. [y0] Be careful which year you look at. It's [ti2] last year's AGI, and not this year's. [y1] If it was [y1c] $98,000 last year, and $170,000 this year, she still uses [y1b] 100%. [y2] The other way around, it's [y2b] 110%. [k0] And what if this is a bad year? Then she can use [ti3] this year's tax. [k1] If it falls to $20,000, 90% of that is [k1b] $18,000. [k2] That's less than [k2b] $24,000, [k3] so now she sends only [k3b] $4,500 each time.
 
 ## A year that goes wrong (year)
 
@@ -192,7 +189,7 @@ list plain
 - @m4 January 15: she pays __@m4b $6,000__
 --- @c0
 # She paid it all, but __@ti2 one date was short__
-table By this date | She needs | She has paid | Short by
+table __@c0b By this date__ | She needs | She has paid | Short by
 - @c1 April 15 | $6,000 | $6,000 | __@c1b $0__
 - @c2 June 15 | 12,000 | 6,000 | ((@c2b $6,000))
 - @c3 September 15 | 18,000 | 18,000 | __@c3b $0__
@@ -205,14 +202,15 @@ timeline 0..15 pad=0
 - @e1 span dark 5.5..8.5 Short by $6,000
 - @e1 5.5 June 15
 - @e1 8.5 Sept. 15
-eq @e2 $6,000 × 7% × 3 ÷ 12 | @e3 = ((@e3b $105))
+text @e2 Let's assume a rate of __@e2r 7% a year__
+eq @e2b $6,000 × 7% × 3 ÷ 12 | @e3 = ((@e3b $105))
 --- @e4
-# Two things about __@ti5 that rate__
+# Two things to know about __@ti5 this penalty__
 [left 38]
 image bank 1:1 w=460
 [right]
 list plain
-- @e4 The federal short-term rate, // __@e4b* plus 3 points__
+- @e4 Its rate: the federal // short-term rate, __@e4b* plus 3 points__
 - @e5 It works like interest, // but __@e5b=yellow she cannot deduct it__
 --- @f0
 # What if she pays it all __@ti4=yellow in January__?
@@ -225,7 +223,7 @@ columns h=330 $ lines=2
 text @f5 A big payment at the end __@f5b=yellow* does not fix__ the dates before it
 ```
 
-Now let's follow Sadie through the year. [m1] In April, she pays [m1b] $6,000. Then, in June, [ti1] her wax melter breaks, [m2] and she has to buy a new one, so she pays [m2b] nothing. [m3] By September, she's caught up, and she pays [m3b] $12,000. [m4] In January, she pays the last [m4b] $6,000. [c0] That's $24,000, so is she safe? Not completely, because [ti2] one date was short. Each date gets a test of its own. [c1] In April, she needed $6,000, and she'd paid it, so she was short by [c1b] nothing. [c2] By June, she needed $12,000, and she'd paid only half. She was short by [c2b] $6,000. [c3] By September, she was [c3b] fine again, [c4] and in January, [c4b] too. [e0] So she owes a penalty, but only for that gap. It [ti3] works like interest. [e1] She was short by $6,000 for three months. [e2] Say that the rate is 7% a year. [e3] Then it's about [e3b] $105. [e4] Where does [ti5] that rate come from? It's the federal short-term rate, [e4b] plus 3 points. [e5] And she [e5b] can't deduct what she pays. [f0] What if she waits, and pays all $24,000 [ti4] in January? [f1] Then she's short by [f1b] $6,000 in April, [f2] [f2b] $12,000 in June, [f3] and [f3b] $18,000 in September. [f4] In January, she's even. [f5] But a big payment at the end [f5b] doesn't fix the dates before it.
+Now let's follow Sadie through the year. [m1] In April, she pays [m1b] $6,000. Then, in June, [ti1] her wax melter breaks, [m2] and she has to buy a new one, so she pays [m2b] nothing. [m3] By September, she's caught up, and she pays [m3b] $12,000. [m4] In January, she pays the last [m4b] $6,000. [c0] That's $24,000, so is she safe? Not completely, because [ti2] one date was short. [c0b] Each date gets a test of its own. [c1] In April, she needed $6,000, and she'd paid it, so she was short by [c1b] nothing. [c2] By June, she needed $12,000, and she'd paid only half. She was short by [c2b] $6,000. [c3] By September, she was [c3b] fine again, [c4] and in January, [c4b] too. [e0] So she owes a penalty, but only for that gap. It [ti3] works like interest. [e1] She was short by $6,000 for three months. [e2] The real rate changes, so let's assume [e2r] 7% a year. [e2b] For three months, [e3] that's about [e3b] $105. [e4] There are two things to know about [ti5] this penalty. Its rate is the federal short-term rate, [e4b] plus 3 points. [e5] And she [e5b] can't deduct what she pays. [f0] What if she waits, and pays all $24,000 [ti4] in January? [f1] Then she's short by [f1b] $6,000 in April, [f2] [f2b] $12,000 in June, [f3] and [f3b] $18,000 in September. [f4] In January, she's even. [f5] But a big payment at the end [f5b] doesn't fix the dates before it.
 
 ## Why tax from a job is different (job)
 
@@ -269,16 +267,16 @@ fork
 - @x2 Did they owe __@x2b any tax for last year__? | @x2n No > __@x2c No penalty__
 - @x6 (end) They __@x6b need a safe harbor__
 --- @x3
-# If not, __@ti2 which safe harbor__?
+# If they need one, __@ti2 which one__?
 fork
 - @x3 Was last year's return for __@x3b a full 12 months__? | @x3n No > __@x3c* Only the 90%__
 - @x4 Was last year's AGI __@x4b above $150,000__? | @x4n No > The 90%, or __@x4c* 100%__
 - @x5 (end) The 90%, or __@x5b* 110%__
 ```
 
-So let's put the rules in order, as you'd use them on the exam. First, could there be [ti1] no penalty at all? [x1] After withholding and refundable credits, does the person still owe [x1b] $1,000 or more? [x1n] If not, there's [x1c] no penalty. [x2] Did they owe [x2b] any tax for last year? [x2n] A citizen or resident who owed nothing for a full year has [x2c] no penalty, either. [x6] Everybody else [x6b] needs a safe harbor to stay out of it. [x3] So [ti2] which one? Was last year's return for [x3b] a full 12 months? [x3n] If it wasn't, there's nothing to compare with, and they can use [x3c] only the 90%. [x4] And was last year's AGI [x4b] above $150,000? [x4n] If not, it's the smaller of 90% of this year's tax, and [x4c] 100% of last year's. [x5] If so, it's the smaller of 90%, and [x5b] 110%.
+So let's put the rules in order, as you'd use them on the exam. First, could there be [ti1] no penalty at all? [x1] After withholding and credits, does the person still owe [x1b] $1,000 or more? [x1n] If not, there's [x1c] no penalty. [x2] Did they owe [x2b] any tax for last year? [x2n] A citizen or resident who owed nothing for a full year has [x2c] no penalty, either. [x6] Everybody else [x6b] needs a safe harbor to stay out of it. [x3] And if they need one, [ti2] which one is it? Was last year's return for [x3b] a full 12 months? [x3n] If it wasn't, there's nothing to compare with, and they can use [x3c] only the 90%. [x4] And was last year's AGI [x4b] above $150,000? [x4n] If not, it's the smaller of 90% of this year's tax, and [x4c] 100% of last year's. [x5] If so, it's the smaller of 90%, and [x5b] 110%.
 
-## Farmers have one date (farm)
+## Special dates for farmers (farm)
 
 ```screen
 # Wyatt's income comes __@ti1 at the harvest__
@@ -317,14 +315,14 @@ Some people get most of their money at one time of the year. This is [wy] Wyatt.
 # When you see __@ti1 estimated tax__
 recap
 - @t1 :calendar-days: Four dates | __@t1b* April, June, September, January__
-- @t2 :shield-check: Pay the smaller | __@t2b* 90% of this year__, or 100% of last
+- @t2 :shield-check: Pay the smaller | __@t2b* 90% of this year__, or __@t2c* 100% of last__
 - @t3 :trending-up: A high AGI last year | 100% __@t3b* becomes 110%__
 - @t4 :calendar-x: Each date has its own test | __@t4b* A late payment__ does not fix it
 - @t5 :briefcase: Tax from a job | Counts __@t5b* evenly over the year__
 - @t6 :tractor: Farmers and fishermen | __@t6b* January 15 or March 1__
 ```
 
-So here's what to look for when you see [ti1] estimated tax. [t1] There are four dates: [t1b] April, June, September, and the January after. [t2] Pay the smaller of [t2b] 90% of this year's tax, and 100% of last year's. [t3] If last year's AGI was above $150,000, that 100% [t3b] becomes 110%. [t4] Each date has its own test, so [t4b] a late payment doesn't fix the ones before it. [t5] Tax from a job counts [t5b] evenly over the year. [t6] And farmers and fishermen have [t6b] January 15, or March 1.
+So here's what to look for when you see [ti1] estimated tax. [t1] There are four dates: [t1b] April, June, September, and the January after. [t2] Pay the smaller of [t2b] 90% of this year's tax, and [t2c] 100% of last year's. [t3] If last year's AGI was above $150,000, that 100% [t3b] becomes 110%. [t4] Each date has its own test, so [t4b] a late payment doesn't fix the ones before it. [t5] Tax from a job counts [t5b] evenly over the year. [t6] And farmers and fishermen have [t6b] January 15, or March 1.
 
 ## Where to go next (outro)
 

@@ -1,74 +1,10 @@
 {
-  "wrestling-ring": {
-    "shape": "square",
-    "shows": "An empty wrestling ring on a tile, seen from a little above and to one side: a square light gray mat on a raised platform with a green cloth skirt around it, four charcoal corner posts, and three white ropes on each side. Two bright spotlights on tall stands shine down on the mat. No bears, no logos, and no words."
-  },
-  "archie": {
-    "shape": "square",
-    "heads": [
-      [
-        0.3,
-        0.05
-      ]
-    ],
-    "bears": [
-      "brown"
-    ],
-    "shows": "A grown brown bear in a green flight jacket and a white scarf stands on the left, with one paw resting on a big empty wicker basket of a hot air balloon that comes up to its chest. The balloon itself is not in the picture. The bear has nothing on its head, and nothing stands behind or above it. No words."
-  },
-  "bella": {
-    "shape": "square",
-    "heads": [
-      [
-        0.5,
-        0.05
-      ]
-    ],
-    "bears": [
-      "panda"
-    ],
-    "shows": "A grown giant panda in a gray knitted sweater and a green scarf stands and holds one large white stock certificate with a green border and plain gray lines in front of its chest with both paws, and smiles. Nothing stands behind or above its head. No words."
-  },
-  "fiona": {
-    "shape": "square",
-    "heads": [
-      [
-        0.35,
-        0.05
-      ]
-    ],
-    "bears": [
-      "polar"
-    ],
-    "shows": "A grown polar bear in a thick green winter coat and a gray scarf stands on a tile of deep snow and waves with one paw. To its right, farther back and lower than its head, are a very small log cabin with snow on its roof and one snowy pine tree. The bear has nothing on its head. No flag and no words."
-  },
-  "one-basket": {
-    "shape": "square",
-    "bears": [
-      "brown"
-    ],
-    "young": true,
-    "shows": "One wide wicker basket of a hot air balloon stands on a tile of grass, and three brown bears of one family stand in it side by side and look at us: an old brown bear with small round glasses and a gray cardigan, a grown brown bear in a green sweater, and a small brown bear child with a green scarf, who looks over the edge. The balloon itself is not in the picture. No words."
-  },
-  "equal-shares": {
-    "shape": "square",
-    "shows": "Two white stock certificates of the same size, each with a green border and plain gray lines, stand upright side by side on a tile. In front of each lies the same small stack of exactly three silver coins. A round green voting paddle on a short wooden stick leans on the left certificate only. No words and no numbers."
-  },
-  "unequal-shares": {
-    "shape": "square",
-    "shows": "Two stock certificates stand upright side by side on a tile. The left one is large, with a wide green border, and in front of it stands a tall stack of ten silver coins. The right one is smaller, with a thin gray border, and in front of it lies one single silver coin. No words and no numbers."
-  },
-  "bella-refuses": {
-    "shape": "square",
-    "heads": [
-      [
-        0.62,
-        0.06
-      ]
-    ],
-    "bears": [
-      "panda"
-    ],
-    "shows": "A grown giant panda in a gray knitted sweater and a green scarf sits at a small wooden table with its arms crossed, and turns its head away from a white form with plain gray lines and a green pen that lie on the table in front of it. Nothing stands behind or above its head. No words."
-  }
+  "wrestling-ring": {"shape": "square", "shows": "An empty wrestling ring on a tile, seen from a little above and to one side: a square light gray mat on a raised platform with a green cloth skirt around it, four charcoal corner posts, and three white ropes on each side. Two bright spotlights on tall stands shine down on the mat. No bears, no logos, and no words."},
+  "archie": {"shape": "square", "heads": [[0.29, 0.04]], "bears": ["brown"], "shows": "A grown brown bear in a green flight jacket and a white scarf stands on the left, with one paw resting on a big empty wicker basket of a hot air balloon that comes up to its chest. The balloon itself is not in the picture. The bear has nothing on its head, and nothing stands behind or above it. No words."},
+  "bella": {"shape": "square", "heads": [[0.5, 0.05]], "bears": ["panda"], "shows": "A grown giant panda in a gray knitted sweater and a green scarf stands and holds one large white stock certificate with a green border and plain gray lines in front of its chest with both paws, and smiles. Nothing stands behind or above its head. No words."},
+  "fiona": {"shape": "square", "heads": [[0.46, 0.02]], "bears": ["polar"], "shows": "A grown polar bear in a thick green winter coat and a gray scarf stands on a tile of deep snow and waves with one paw. To its right, farther back and lower than its head, are a very small log cabin with snow on its roof and one snowy pine tree. The bear has nothing on its head. No flag and no words."},
+  "one-basket": {"shape": "square", "bears": ["brown"], "young": true, "shows": "One wide wicker basket of a hot air balloon stands on a tile of grass, and three brown bears of one family stand in it side by side and look at us: an old brown bear with small round glasses and a gray cardigan, a grown brown bear in a green sweater, and a small brown bear child with a green scarf, who looks over the edge. The balloon itself is not in the picture. No words."},
+  "equal-shares": {"shape": "square", "shows": "Two white stock certificates of the same size, each with a green border and plain gray lines, stand upright side by side on a tile. In front of each lies the same small stack of exactly three silver coins. A round green voting paddle on a short wooden stick leans on the left certificate only. No words and no numbers."},
+  "unequal-shares": {"shape": "square", "shows": "Two stock certificates stand upright side by side on a tile. The left one is large, with a wide green border, and in front of it stands a tall stack of ten silver coins. The right one is smaller, with a thin gray border, and in front of it lies one single silver coin. No words and no numbers."},
+  "bella-refuses": {"shape": "square", "heads": [[0.64, 0.05]], "bears": ["panda"], "shows": "A grown giant panda in a gray knitted sweater and a green scarf sits at a small wooden table with its arms crossed, and turns its head away from a white form with plain gray lines and a green pen that lie on the table in front of it. Nothing stands behind or above its head. No words."}
 }

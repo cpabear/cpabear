@@ -28,7 +28,7 @@ text @one One reason: its lines have __@one2* never been raised__
 small IRS, line item estimates, tax years 2013, 2017, and 2023
 ```
 
-On a high income, you can owe [ti1] two more taxes, on top of the regular income tax. [h1] One is on [h1b] your pay, [h1c] at [h1d] 0.9%. [h2] The other is on [h2b] your investment income, [h2c] at [h2d] 3.8%. They sound small, [yrs] but the second one reaches [ti2] more and more people. It began in 2013. [y13] That year, about [y13b] 3.1 million returns paid it. [y17] By 2017, it was [y17b] 4.5 million. [y23] And in 2023, it was about [y23b] 8.1 million. [one] One reason is that the lines where it starts have [one2] never been raised. Good years for stocks and higher interest rates pushed the number up, too. [title] In this video, we'll see [kinds] what each tax is on, and [line] where it starts. Then we'll work out both of them for one couple, [couple withheld self] first on their pay, [smaller change] and then on their investments. At the end, we'll look at [cases] a house, and at somebody with two different lines.
+On a high income, you can owe [ti1] two more taxes. They're called surtaxes, because they come on top of the regular income tax. [h1] One is on [h1b] your pay, [h1c] at [h1d] 0.9%. [h2] The other is on [h2b] your investment income, [h2c] at [h2d] 3.8%. They sound small, [yrs] but the second one reaches [ti2] more and more people. It began in 2013. [y13] That year, about [y13b] 3.1 million returns paid it. [y17] By 2017, it was [y17b] 4.5 million. [y23] And in 2023, it was about [y23b] 8.1 million. [one] One reason is that the lines where it starts have [one2] never been raised. Good years for stocks and higher interest rates pushed the number up, too. [title] In this video, we'll see [kinds] what each tax is on, and [line] where it starts. Then we'll work out both of them for one couple, [couple withheld self] first on their pay, [smaller change] and then on their investments. At the end, we'll look at [cases] a house, and at somebody with two different lines.
 
 ## What each tax is on (kinds)
 
@@ -135,7 +135,7 @@ Now let's work out both taxes for one couple. This is [lo] Lola, [ol] and this i
 ```screen
 # An employer looks only at __@ti1 what it pays you__
 stack @r0 max=230000 What an employer pays one person
-- @r0 (hatch) 200000 $200,000 ;; It takes out __@r0b nothing__
+- @r0 (hatch) 200000 $200,000 ;; It takes out __@r0b none of this tax__
 - @r1 green 30000 More ;; It takes out __@r1b* 0.9%__
 text @r2 It makes no difference __@r2b* how you file__
 --- @w0
@@ -143,10 +143,10 @@ text @r2 It makes no difference __@r2b* how you file__
 buckets h=250
 - @w1 ![lola] Lola's employer
   - @w1 Pays her __@w1c $170,000__
-  - @w1d Takes out __@w3b=yellow nothing__
+  - @w1d Takes out __@w3b=yellow none of this tax__
 - @w2 ![oliver] Oliver's employer
   - @w2 Pays him __@w2c $130,000__
-  - @w2d Takes out __@w3c=yellow nothing__
+  - @w2d Takes out __@w3c=yellow none of this tax__
 --- @e0
 # Your employer __@ti2 does not match it__
 table | From your pay | From your employer
@@ -165,7 +165,7 @@ table Yara, on a joint return |
 - (total) @g4 Credit on the return | ((@g4b $270))
 ```
 
-Did that $450 come out of their pay during the year? An employer looks only at [ti1] what it pays you itself. [r0] Up to $200,000, it takes out [r0b] nothing. [r1] Above that, it has to take out [r1b] the 0.9%. [r2] And it doesn't matter [r2b] how you file. [w0] [w1] So Lola's employer pays her [w1c] $170,000, [w1d] and takes out [w3b] nothing. [w2] Oliver's pays him [w2c] $130,000, [w2d] and it also takes out [w3c] nothing. So [ti4] nobody took it out. [e0] [e1] For the regular Medicare tax, you pay [e1b] 1.45%, and your employer pays [e1c] another 1.45%. [e2] The 0.9% comes only [e2b] from you. Your employer [ti2] doesn't match it, so it adds [e2c] nothing. [e3] You settle it on [e3b] Form 8959, with the return. [g0] An employer can also take out [ti3] too much. [g1] Yara earns [g1b] $230,000, and her husband has no pay. [g2] Her employer has to take out [g2b] $270, for the part above $200,000. [g3] But on a joint return, they're under the line, so the tax is [g3b] zero. [g4] The $270 is [g4b] a credit on their return.
+Did that $450 come out of their pay during the year? An employer looks only at [ti1] what it pays you itself. [r0] Up to $200,000, it takes out [r0b] none of this tax. [r1] Above that, it has to take out [r1b] the 0.9%. [r2] And it doesn't matter [r2b] how you file. [w0] [w1] So Lola's employer pays her [w1c] $170,000, [w1d] and takes out [w3b] none of it. [w2] Oliver's pays him [w2c] $130,000, [w2d] and it takes out [w3c] none of it, either. So [ti4] nobody took it out. [e0] [e1] For the regular Medicare tax, you pay [e1b] 1.45%, and your employer pays [e1c] another 1.45%. [e2] The 0.9% comes only [e2b] from you. Your employer [ti2] doesn't match it, so it adds [e2c] nothing. [e3] You settle it on [e3b] Form 8959, with the return. [g0] An employer can also take out [ti3] too much. [g1] Yara earns [g1b] $230,000, and her husband has no pay. [g2] Her employer has to take out [g2b] $270, for the part above $200,000. [g3] But on a joint return, they're under the line, so the tax is [g3b] zero. [g4] The $270 is [g4b] a credit on their return.
 
 ## If you work for yourself (self)
 
@@ -261,11 +261,12 @@ columns h=360 $
 - @p3 gray Investment income | ((@p3b=black 40000))
 - @p4 green AGI above the line | ((@p4b 10000))
 [right]
+text @p4a Their AGI: __@p4c $260,000__
 text @p5 The smaller one: __@p5a $10,000__
 eq @p8 $10,000 × 3.8%
 eq @p9 = ((@p9b $380))
 --- @i0
-# Then they take __@ti2 $25,000 out of an IRA__
+# Then they take __@ti2 $25,000 out of a traditional IRA__
 [left 38]
 image piggybank 1:1 w=440
 [right]
@@ -278,11 +279,11 @@ table | Before | After
 # So ask __@ti3* two questions__ about any income
 table | Is it investment income? | Is it in AGI?
 - @q1 A dividend | __@q1b Yes__ | __@q1c Yes__
-- @q2 Money from an IRA | __@q2b=yellow No__ | __@q2c Yes__
+- @q2 Money from a traditional IRA | __@q2b=yellow No__ | __@q2c Yes__
 - @q3 Interest from a city | __@q3b=yellow No__ | __@q3c=yellow No__
 ```
 
-Now change one fact. Say that Oliver [ti1] works less. [p0] [p1] He earns [p1b] $50,000, [p2] so together, they earn [p2b] $220,000. That's under the line, [p6] and the first tax is [p6b] zero. [p7] What about the second one? [p3] Their investment income is [p3b] still $40,000. [p4] But their AGI is now $260,000, and that's only [p4b] $10,000 above the line. This time, [ti4] the other amount is smaller. [p5] So the tax is on [p5a] $10,000, [p8] [p9] and it's [p9b] $380. [i0] Then they take [ti2] $25,000 out of an IRA. That money isn't investment income, [i1] so that amount is [i1b] still $40,000. [i2] But the money is in their AGI, so now they're [i2b] $35,000 above the line. [i3] That's still [i3b] the smaller one, [i4] and the tax goes up to [i4b] $1,330. [q0] So ask [ti3] two questions about any income. Is it investment income, and is it in AGI? [q1] A dividend is [q1b] [q1c] both. [q2] Money from an IRA isn't [q2b] investment income, but it is [q2c] in AGI. [q3] And interest from a city is [q3b] [q3c] neither one.
+Now change one fact. Say that Oliver [ti1] works less. [p0] [p1] He earns [p1b] $50,000, [p2] so together, they earn [p2b] $220,000. That's under the line, [p6] and the first tax is [p6b] zero. [p7] What about the second one? [p3] Their investment income is [p3b] still $40,000. [p4a] But their AGI is now [p4c] $260,000, [p4] and that's only [p4b] $10,000 above the line. This time, [ti4] the other amount is smaller. [p5] So the tax is on [p5a] $10,000, [p8] [p9] and it's [p9b] $380. [i0] Then they take [ti2] $25,000 out of a traditional IRA. That money isn't investment income, [i1] so that amount is [i1b] still $40,000. [i2] But the money is in their AGI, so now they're [i2b] $35,000 above the line. [i3] That's still [i3b] the smaller one, [i4] and the tax goes up to [i4b] $1,330. [q0] So for any income, ask [ti3] two questions. Is it investment income, and is it in AGI? [q1] A dividend is [q1b] [q1c] both. [q2] Money from a traditional IRA isn't [q2b] investment income, but it is [q2c] in AGI. [q3] And interest from a city is [q3b] [q3c] neither one.
 
 ## A house, and two different lines (cases)
 
@@ -291,7 +292,7 @@ Now change one fact. Say that Oliver [ti1] works less. [p0] [p1] He earns [p1b] 
 [left 34]
 image house 1:1 w=440
 [right]
-stack @u1 max=620000 Their gain: $620,000
+stack @u1 max=620000 Their gain: __@u1b $620,000__
 - @u2 (hatch) 500000 __@u2b $500,000__ ;; Excluded
 - @u3 green 120000 __@u3b $120,000__ ;; Taxed
 list plain
@@ -323,11 +324,11 @@ image share-price 1:1 w=420
 table The 3.8% |
 - @f4 Her AGI | ((@f4b=black $265,000))
 - @f5 Her line for it | ((@f5b=black (250,000)))
-- (total) @f6 Above it: under $45,000 | ((@f6b=black $15,000))
+- (total) @f6 Above it (less than $45,000) | ((@f6b=black $15,000))
 - @f8 The tax | ((@f8b $570))
 ```
 
-Now say that Lola and Oliver [ti1] sell their home. [u1] They've lived there for years, and their gain is $620,000. [u2] On a joint return, they can exclude [u2b] $500,000 of it, [u3] so [u3b] $120,000 is taxed. [u4] The part that's excluded isn't investment income, and it [u4b] isn't in AGI. [u5] The part that's taxed is in [u5b] both. [z0] A vacation home is different, because it has [ti2] no exclusion. [z1] The gain on it is [z1b] investment income, [z2] and that means [z2b] all of it. [f0] Now back to Rose, with her two lines. Say that [ti3] her pay is [f1] [f1b] $220,000. [f2] For the first tax, her line is [f2b] $200,000, [f3] so she's over by [f3b] $20,000. [f7] That costs her [f7b] $180. [j0] And she has [ti4] $45,000 from her investments, [f4] so her AGI is [f4b] $265,000. [f5] For the second tax, her line is [f5b] $250,000, [f6] and she's over by [f6b] $15,000. That's less than her $45,000, [f8] so the tax is on that, and it's [f8b] $570.
+Now say that Lola and Oliver [ti1] sell their home. [u1] They've owned it and lived in it for years, and their gain is [u1b] $620,000. [u2] On a joint return, they can exclude [u2b] $500,000 of it, [u3] so [u3b] $120,000 is taxed. [u4] The part that's excluded isn't investment income, and it [u4b] isn't in AGI. [u5] The part that's taxed is in [u5b] both. [z0] A vacation home is different, because it has [ti2] no exclusion. [z1] The gain on it is [z1b] investment income, [z2] and that means [z2b] all of it. [f0] Now back to Rose, with her two lines. Say that [ti3] her pay is [f1] [f1b] $220,000. [f2] For the first tax, her line is [f2b] $200,000, [f3] so she's over by [f3b] $20,000. [f7] That costs her [f7b] $180. [j0] And she has [ti4] $45,000 from her investments, [f4] so her AGI is [f4b] $265,000. [f5] For the second tax, her line is [f5b] $250,000, [f6] and she's over by [f6b] $15,000. That's less than her $45,000, [f8] so the tax is on that, and it's [f8b] $570.
 
 ## Both taxes on one screen (recap)
 
@@ -339,10 +340,10 @@ recap
 - @r5 :flag: The lines | __@r5b* $250,000__, __@r5c* $125,000__, or __@r5d* $200,000__
 - @r6 :users: A joint return | __@r6b* Add both people's pay__
 - @r7 :scale: How much at 3.8%? | __@r7b* The smaller__ of two amounts
-- @r8 :piggy-bank: Money from an IRA | __@r8b* Not taxed at 3.8%__, but in AGI
+- @r8 :piggy-bank: A traditional IRA | __@r8b* Not taxed at 3.8%__, but in AGI
 ```
 
-So here are [ti1] the two taxes. [r3] The 0.9% is on pay: [r3b] wages, and income from self-employment. [r4] The 3.8% is on [r4b] investment income. [r5] The lines are [r5b] $250,000 on a joint return, [r5c] $125,000 on a separate one, and [r5d] $200,000 for a single person. [r6] On a joint return, [r6b] add both people's pay. [r7] The 3.8% is on [r7b] the smaller of your investment income, and your modified AGI above the line. [r8] And money from an IRA is [r8b] not taxed at 3.8%, but it can still raise the tax.
+So here are [ti1] the two taxes. [r3] The 0.9% is on pay: [r3b] wages, and income from self-employment. [r4] The 3.8% is on [r4b] investment income. [r5] The lines are [r5b] $250,000 on a joint return, [r5c] $125,000 on a separate one, and [r5d] $200,000 for a single person. [r6] On a joint return, [r6b] add both people's pay. [r7] The 3.8% is on [r7b] the smaller of your investment income, and your modified AGI above the line. [r8] And money from a traditional IRA is [r8b] not taxed at 3.8%, but it can still raise the tax.
 
 ## Where to go next (outro)
 

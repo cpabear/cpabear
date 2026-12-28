@@ -33,13 +33,13 @@ small IRS Data Book, 2025, Table 3-9
 # A wrong box is __@ti3 a different kind of mistake__
 buckets h=220
 - @m1 ![tax-return] The return
-  - @m1b $91,500, from __@m1c=yellow the wrong box__
+  - @m1b Wages, from __@m1c=yellow the wrong box__
 - @m2 ![w2] The IRS's copy of the form
-  - @m2b $84,300, from the right one
+  - @m2b Wages, from __@m2c the right box__
 text @m3 The IRS __@m3b* matches__ one with the other
 ```
 
-To review a tax return, you [ti1] trace every number on it back to a paper. [h1] Which [h1b] paper did it come from? [h2] Is it from [h2b] the right box? [h3] And is there something that [h3b] the paper doesn't say? The IRS looks for mistakes, too. [irs] In fiscal year 2025, [ntc] it sent about [ntc2] 952,000 notices about [ti2] math errors on 2024 returns. That's its name for mistakes that it can fix without an audit. [i1] The largest group, [i1b] 26%, was in income. [i2] Then came figuring the tax, at [i2b] 24%, [i3] [i3b] the child tax credit, [i4] [i4b] and the standard or itemized deduction. [mat] But today's draft has [ti3] a different kind of mistake. The math is fine. [m1] A number is from [m1c] the wrong box. [m1b] [m2] The IRS has [m2b] its own copy of each form, [m3] and it finds those by [m3b] matching. You want to find them first. [title] In this video, we'll work a whole simulation. We'll see [view] what's on the screen, and [plan] which line to start with. Then we'll check [wages interest dividends gain] the income, one paper at a time, and work out [agi deductions] the totals. At the end, we'll see [mismatch] what to do when the paper itself is wrong.
+To review a tax return, you [ti1] trace every number on it back to a paper. [h1] Which [h1b] paper did it come from? [h2] Is it from [h2b] the right box? [h3] And is there something that [h3b] the paper doesn't say? The IRS looks for mistakes, too. [irs] In fiscal year 2025, [ntc] it sent about [ntc2] 952,000 notices about [ti2] math errors on 2024 returns. That's its name for mistakes that it can fix without an audit. [i1] The largest group, [i1b] 26%, was in income. [i2] Then came figuring the tax, at [i2b] 24%, [i3] [i3b] the child tax credit, [i4] [i4b] and the standard or itemized deduction. [mat] But today's draft starts with [ti3] a different kind of mistake. The math is fine, [m1] [m1b] but the wages are from [m1c] the wrong box. [m2] [m2b] The IRS has its own copy of each form, with [m2c] the right box, [m3] and it finds those by [m3b] matching. You want to find them first. [title] In this video, we'll work a whole simulation. We'll see [view] what's on the screen, and [plan] which line to start with. Then we'll check [wages interest dividends gain] the income, one paper at a time, and work out [agi deductions] the totals. At the end, we'll see [mismatch] what to do when the paper itself is wrong.
 
 ## What is on the screen (view)
 
@@ -75,7 +75,7 @@ cards h=230
 - @e3 ![notes] __@e3b* The client notes__ ;; What the forms // __@e3c do not know__
 ```
 
-[fe] This is [ti1] Ferelith Tideswell. [f1] She's single, with [f1b] no dependents. [f2] A seasonal preparer has drafted her [f2b] 2026 return, [f3] and [f3b] you review it before it's filed. [shot] Here's the simulation, in our practice exam view. It's linked below the video. [exh] There are [ti2] three exhibits along the top. [open] Click one, and it opens beside the task. In part 1, you check five lines. [colb] Column B is for the amount that belongs there. [colc] In column C, you pick what's wrong from a list, and one choice is that [zero] nothing is. Part 2 asks for four totals. [ex] What's [ti3] in the exhibits? [e1] The [e1b] draft has Form 1040 and Schedule A. [e2] The [e2b] documents are a W-2, and three kinds of 1099. The task says that they're correct. [e3] And the [e3b] notes, from a meeting with Ferelith, have what the forms [e3c] don't know. Read those first.
+[fe] This is [ti1] Ferelith Tideswell. [f1] She's single, with [f1b] no dependents. [f2] A seasonal preparer has drafted her [f2b] 2026 return, [f3] and [f3b] you review it before it's filed. [shot] Here's the simulation, in our practice exam view. It's linked below the video. [exh] There are [ti2] three exhibits along the top. [open] Click one, and it opens beside the task. In part 1, you check five lines. [colb] Column B is for the amount that belongs there. [colc] In column C, you pick the problem from a list, [zero] if there is one. If there isn't, you pick no error. Part 2 asks for four more amounts. [ex] So what will you find [ti3] in the exhibits? [e1] The [e1b] draft has Form 1040 and Schedule A. [e2] The [e2b] documents are a W-2, and three kinds of 1099. The task says that they're correct. [e3] And the [e3b] notes, from a meeting with Ferelith, have what the forms [e3c] don't know. Read those first.
 
 ## Which line do you start with? (plan)
 
@@ -98,7 +98,7 @@ list numbers
 - @s4 __@s4b* Correct it__, or write down why it was right
 ```
 
-So which line do you start with? Start [ti1] at the top. [p1] Fix the [p1b] income first, [p2] and then the [p2b] adjustments. [p3] That gives you adjusted gross income, or [p3b] AGI. [p4] Leave the [p4b] deductions for later, [p6] because some of them [p6b] depend on AGI. If you did them first, you'd have to do them twice. [p5] And [p5b] taxable income comes last. [s0] Then take [ti2] four steps for each line. [s1] [s1b] Find the amount on the draft. [s2] [s2b] Trace it to a form, and to a box on that form. [s3] [s3b] Decide what it is. It could be income, an adjustment, a deduction, or none of these. [s4] Then [s4b] correct it. And if it was right, write down why.
+So which line do you start with? Start [ti1] at the top. [p1] Fix the [p1b] income first, [p2] and then the [p2b] adjustments. [p3] That gives you adjusted gross income, or [p3b] AGI. [p4] Leave the [p4b] deductions for later, [p6] because some of them [p6b] depend on AGI. If you did them first, you'd have to do them twice. [p5] And [p5b] taxable income comes last. [s0] Then, for each line, take [ti2] four steps. [s1] [s1b] Find the amount on the draft. [s2] [s2b] Trace it to a form, and to a box on that form. [s3] [s3b] Decide what it is. It could be income, an adjustment, a deduction, or none of these. [s4] Then [s4b] correct it. And if it was right, write down why.
 
 ## Which box has her wages? (wages)
 
@@ -117,7 +117,7 @@ stack @d0 max=91500 Box 5, her Medicare wages: $91,500
 - @d2 (hatch) 7200 __@d2b $7,200__ ;; 401(k)
 text @d3 Money for a 401(k): Medicare tax now, __@d3b* but no income tax yet__
 --- @v0
-# And the __@ti3 two other codes__?
+# What about __@ti3 the two other codes__?
 [left 38]
 image notes 1:1 w=460
 [right]
@@ -134,7 +134,7 @@ table Your answer | Wages
 - @a2 Column C, the problem | __@a2b A box that includes // 401(k) deferrals__
 ```
 
-Let's start with her wages. The draft has [ti1] $91,500. Open her W-2, and look for it. [w1] Box 1 says [w1b] $84,300. The $91,500 is in [w2b] boxes 3 and 5, for Social Security and Medicare. Now look at code D, [w3b] $7,200. That's what she put in her 401(k). [d0] And that's [ti2] why box 5 is higher. [d1] Box 1 is [d1b] $84,300. [d2] Add the [d2b] $7,200, and you have box 5. [d3] She pays Medicare tax on that money now, [d3b] but no income tax yet. [v0] What about the [ti3] two other codes? [v1] Code V is income from a stock option. It's [v1b] already in box 1, so don't add it again, but we'll need it later. [v2] Code {DD|D D} is the cost of her health coverage, and [v2b] it isn't income. [a0] So it's a real number from [ti4] the wrong box. [a1] Line 1a is [a1b] $84,300, [a2] and the problem is [a2b] the 401(k) deferrals.
+Let's start with her wages. The draft has [ti1] $91,500. Open her W-2, and look for it. [w1] Box 1 says [w1b] $84,300. The $91,500 is in [w2b] boxes 3 and 5, for Social Security and Medicare. Now look at code D, [w3b] $7,200. That's what she put in her 401(k). [d0] And that's [ti2] why box 5 is higher. [d1] Box 1 is [d1b] $84,300. [d2] Add the [d2b] $7,200, and you have box 5. [d3] She pays Medicare tax on that money now, [d3b] but no income tax yet. [v0] What about [ti3] the two other codes? [v1] Code V is income from a stock option. It's [v1b] already in box 1, so don't add it again, but we'll need it later. [v2] And the last code is the cost of her health coverage, [v2b] which isn't income. [a0] So it's a real number from [ti4] the wrong box. [a1] Line 1a is [a1b] $84,300, [a2] and the problem is [a2b] the 401(k) deferrals.
 
 ## Two lines of interest (interest)
 
@@ -151,7 +151,7 @@ text @n2 Line 2a: $640, and __@n2b no error__
 image coin-jar 1:1 w=480
 [right]
 eq @c1 $1,780 | @c1b - $310 | @c2 = ((@c2b=black $1,470))
-text @c3 She took savings out __@c3b before the date__, // and the bank charged her for it
+text @c3 She took savings out __@c3b too early__, // and the bank charged her for it
 --- @o0
 # It belongs __@ti3* on a line of its own__
 buckets h=210
@@ -163,7 +163,7 @@ buckets h=210
 text @o3 She can deduct it __@o3b even if she does not itemize__
 ```
 
-Next, the interest. [n1] Box 8 has [n1b] $640 of tax-exempt interest. The draft shows it on line 2a, and doesn't add it to her income. [n2] That's [ti1] already right, so enter $640, and pick [n2b] no error. A review can also find that. The other line is taxable interest, from [n3b] box 1. [c0] The bank says [c1] $1,780. The draft took off [ti2] a penalty, [c1b] $310, [c2] and has [c2b] $1,470. [c3] Ferelith took money out of a certificate of deposit [c3b] before its date, and the bank charged her. [o0] She can deduct that, but it goes [ti3] on a line of its own. [o1] Line 2b gets all of the interest, [o1b] $1,780, so it agrees with the bank's form. [o2] And the [o2b] $310 is an adjustment on Schedule 1, [o3] so she gets it [o3b] even if she doesn't itemize. So in column C, the problem is an amount that belongs on [o9] Schedule 1.
+Next, the interest. [n1] Box 8 has [n1b] $640 of tax-exempt interest. The draft shows it on line 2a, and doesn't add it to her income. [n2] That's [ti1] already right, so enter $640, and pick [n2b] no error. A review can also find that. The other line is taxable interest, from [n3b] box 1. [c0] The bank says [c1] $1,780. The draft took off [ti2] a penalty, [c1b] $310, [c2] and has [c2b] $1,470. [c3] Ferelith took money out of a certificate of deposit [c3b] too early, and the bank charged her for it. [o0] She can deduct that, but it goes [ti3] on a line of its own. [o1] Line 2b gets all of the interest, [o1b] $1,780, so it agrees with the bank's form. [o2] And the [o2b] $310 is an adjustment on Schedule 1, [o3] so she gets it [o3b] even if she doesn't itemize. So in column C, the problem is an amount that belongs on [o9] Schedule 1.
 
 ## A dividend that isn't one (dividends)
 
@@ -228,7 +228,7 @@ The last line in part 1 is her capital gain. [ti1] In November, she sold shares 
 ## Add the lines up again (agi)
 
 ```screen
-# Part 2: __@ti1 her AGI__
+# Part 2: line 10, and __@ti1 her AGI__
 table After your corrections | Amount
 - @t1 Wages | ((@t1b=black 84,300))
 - @t1 Taxable interest | ((@t2b=black 1,780))
@@ -252,7 +252,7 @@ table | Draft | Correct
 - (total) @x3 In her AGI | ((@x3b $1,470)) | ((@x3c $1,470))
 ```
 
-Part 2 asks for four totals. Start with [ti1] her AGI. [t1] Add up the right amounts: [t1b] wages, [t2b] interest, [t3b] dividends, [t4b] and the gain. [t6] Then take off line 10, the adjustments. That's [t6b] the $310 penalty, and nothing else. [t7] So her AGI is [t7b] $90,400. [u0] The draft was [ti2] $12,760 too high. [u1] It started at [u1b] $103,160. [u2] Take off [u2b] $7,200 for the wages, [u3] [u3b] $5,200 for the gain, [u4] and [u4b] $360 for the dividends. [u5] And that's [u5b] all of it. But wasn't the interest wrong, too? [x0] It was, but those two mistakes [ti3] hid each other. [x1] The interest was [x1b] too low by $310, [x2] and the adjustments left out [x2b] the same $310. [x3] So AGI was right about [x3b] [x3c] that part, and two of its lines were still wrong.
+Part 2 asks for four amounts. The first two are line 10, for adjustments, and [ti1] her AGI. [t1] Add up the right amounts: [t1b] wages, [t2b] interest, [t3b] dividends, [t4b] and the gain. [t6] Then take off line 10. That's [t6b] the $310 penalty, and nothing else. [t7] So her AGI is [t7b] $90,400. [u0] The draft was [ti2] $12,760 too high. [u1] It started at [u1b] $103,160. [u2] Take off [u2b] $7,200 for the wages, [u3] [u3b] $5,200 for the gain, [u4] and [u4b] $360 for the dividends. [u5] And that's [u5b] all of it. But wasn't the interest wrong, too? [x0] It was, but those two mistakes [ti3] hid each other. [x1] The interest was [x1b] too low by $310, [x2] and the adjustments left out [x2b] the same $310. [x3] So AGI was right about [x3b] [x3c] that part, and two of its lines were still wrong.
 
 ## Now the deductions (deductions)
 
@@ -266,8 +266,8 @@ text @y4 The draft stopped at $10,000. The limit here is __@y4b* $40,400__
 --- @z0
 # Two of them __@ti2* need her AGI__
 table | She paid | Only above | She can deduct
-- @z1 Gifts to charity | $2,300 | @z2 0.5% of AGI: ((@z2b=black $452)) | ((@z3b $1,848))
-- @z4 Medical bills | 1,900 | @z5 7.5% of AGI: ((@z5b=black $6,780)) | ((@z6b=black 0))
+- @z1 Gifts to charity | ((@z1b=black $2,300)) | @z2 0.5% of AGI: ((@z2b=black $452)) | ((@z3b $1,848))
+- @z4 Medical bills | ((@z4b=black 1,900)) | @z5 7.5% of AGI: ((@z5b=black $6,780)) | ((@z6b=black 0))
 --- @l0
 # So __@ti3 itemize__, and finish
 [left 50]
@@ -280,15 +280,15 @@ doc Schedule A ;; Line 12e
 image receipts 1:1 w=330
 text @l4 The standard deduction // would be __@l4b=black $16,100__
 --- @m0
-# Her taxable income is __@ti4 $67,232__
-eq @m0+0.3 $90,400 - $23,168 | @ti4 = ((@ti4+0.6 $67,232))
+# Line 15: her taxable income is __@ti4 $67,232__
+eq @m0+0.3 AGI of __@m0b $90,400__ | @m0c - $23,168 | @ti4 = ((@ti4+0.6 $67,232))
 columns h=290 $
 - @m1 gray Draft | ((@m1b=black 81440))
 - @m2 green Correct | ((@m2b 67232))
 text @m3 The draft was too high by __@m3b* $14,208__
 ```
 
-Now you can do the deductions. Start with state and local taxes. [y0] [y1] Her W-2 shows [y1b] $4,900, [y2] and the notes add [y2b] $1,200 that she paid in April, [y3] and [y3b] $5,800 on her home. [y4] The draft stopped at $10,000, which is [ti1] an old limit. The simulation gives you the new one, [y4b] $40,400, so she can deduct it all. [z0] The next two [ti2] need her AGI. [z1] She gave $2,300 to charity, but only the part above 0.5% of AGI counts. [z2] That's [z2b] $452, so she can deduct [z3b] $1,848. [z4] Her medical bills are $1,900, [z5] and 7.5% of AGI is [z5b] $6,780. So she gets [z6b] nothing for those. [l0] [l1] Add her [l2b] mortgage interest, [l3] and Schedule A comes to [l3b] $23,168. [l4] The standard deduction is [l4b] $16,100, so she should [ti3] itemize. [m0] Take the $23,168 off $90,400, and her taxable income is [ti4] $67,232. [m1] The draft had [m1b] $81,440. [m2] [m2b] [m3] So it was too high by [m3b] $14,208.
+Now you can do the deductions. Start with state and local taxes. [y0] [y1] Her W-2 shows [y1b] $4,900, [y2] and the notes add [y2b] $1,200 that she paid in April, [y3] and [y3b] $5,800 on her home. [y4] The draft stopped at $10,000, which is [ti1] an old limit. The simulation gives you the new one, [y4b] $40,400, so she can deduct it all. [z0] The next two [ti2] need her AGI. [z1] She gave [z1b] $2,300 to charity, but only the part above 0.5% of AGI counts. [z2] That's [z2b] $452, so she can deduct [z3b] $1,848. [z4] Her medical bills are [z4b] $1,900, [z5] and 7.5% of AGI is [z5b] $6,780. So she gets [z6b] nothing for those. [l0] Now finish the deductions. [l1] Add her [l2b] mortgage interest, [l3] and Schedule A comes to [l3b] $23,168. [l4] The standard deduction is [l4b] $16,100, so she should [ti3] itemize. [m0] Start with her AGI, [m0b] $90,400. Take off [m0c] the $23,168, and her taxable income is [ti4] $67,232. [m1] The draft had [m1b] $81,440. [m2] [m2b] [m3] So it was too high by [m3b] $14,208.
 
 ## When the paper is the problem (mismatch)
 
@@ -297,12 +297,13 @@ Now you can do the deductions. Start with state and local taxes. [y0] [y1] Her W
 cards h=230
 - @k4 ![marked-return] __@k4b The form is wrong__ ;; Ask for // a corrected one
 - @k5 ![two-savers] __@k5b It is not all hers__ ;; Show it, // then take it off
-- @k6 ![cash] __@k6b There is no form__ ;; Report it anyway
+- @k6 ![cash] __@k6b There is no form__ ;; __@k6c Report it anyway__
 --- @f0
 # Somebody else's interest, __@ti2 on her form__
 [left 40]
 image two-savers 1:1 w=500
 [right]
+text @f0s Our own example: // they __@f0t share an account__
 table Schedule B |
 - @f4 __@f4c Interest on the form__ | ((@f4b=black $1,000))
 - @f5 Nominee Distribution | ((@f5b=black (600)))
@@ -317,7 +318,7 @@ list plain
 - @o5 Report the right amount, // and __@o5b* keep the proof__
 ```
 
-Here, the task says that the documents are correct. But on the exam, [ti1] the paper can be the problem, too. There are three cases. [k4] First, [k4b] the form is wrong. Then your client asks the payer for a corrected one. [k5] Second, some of the income [k5b] isn't hers. [k6] And third, [k6b] there's no form at all, for cash, for example. It's still income, so report it anyway. [f0] Let's look at the second one. Say that Ferelith and her father share a savings account, and the bank puts all of the interest [ti2] on her form. [f4] It's [f4b] $1,000, but part of it is his. She reports [f4c] the whole amount, [f5] and then takes off [f5b] his $600, as a nominee distribution. [f6] She's taxed on [f6b] $400, and she gives him a Form 1099 for the rest. [o9] What if the bank's form is wrong, and the new one doesn't come in time? You still never [ti3] leave a form off the return, [o4] because the IRS [o4b] has a copy. [o5] Report the right amount, and [o5b] keep the proof in the file.
+In this simulation, the documents are correct. But on the exam, [ti1] the paper can be the problem, too. There are three cases. [k4] First, [k4b] the form is wrong. Then your client asks the payer for a corrected one. [k5] Second, some of the income [k5b] isn't hers. [k6] And third, [k6b] there's no form at all, for cash, for example. It's still income, so [k6c] report it anyway. [f0] Let's look at the second one. [f0s] This isn't in the simulation, but say that Ferelith and her father [f0t] share a savings account, and the bank puts all of the interest [ti2] on her form. [f4] It's [f4b] $1,000, but $600 of it is his. She reports [f4c] the whole amount, [f5] and then takes off [f5b] his $600, as a nominee distribution. [f6] So she's taxed on [f6b] $400, and she gives him a Form 1099 for his part. [o9] What if the bank's form is wrong, and the new one doesn't come in time? You still never [ti3] leave a form off the return, [o4] because the IRS [o4b] has a copy. [o5] Report the right amount, and [o5b] keep the proof in the file.
 
 ## Six habits for a review (recap)
 
@@ -336,4 +337,4 @@ Here are [ti1] six habits to take with you. [r5] Read the notes, because they ha
 
 ## Where to go next (outro)
 
-Every number in that draft came from somewhere, and that's what made it hard to see. So always ask where it came from. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter on reviewing a Form 1040. [next] That's the last of our videos on individuals. Next, we'll look at corporations, and at why their taxable income isn't the same as the income on their books. [date] See you there.
+Every number in that draft came from somewhere, and that's what made the mistakes hard to see. So always ask where it came from. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter on reviewing a Form 1040. [next] That's the last of our videos on individuals. Next, we'll look at corporations, and at why their taxable income isn't the same as the income on their books. [date] See you there.

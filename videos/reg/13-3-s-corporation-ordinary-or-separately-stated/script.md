@@ -37,7 +37,7 @@ stack @p2 max=224000 In an S corporation
 - @p3 green 144000 $144,000 ;; __@p3b Not her share of the profit__
 ```
 
-An S corporation reports its year on {Form 1120-S|Form eleven-twenty S}, and that form keeps [ti1] some items apart. [obi] The everyday business becomes one total, called [obi2] ordinary business income. [sep] The rest is [sep2] separately stated, so each item gets a line of its own. [ret] Why? Because the owners pay the tax, and [ret2] their returns can treat those items differently. [hel] Take Helen, who gets [ti2] $224,000 from Salmon, an S corporation. [he] [run] She runs the company, and [run2] owns 60% of it. [pay] $80,000 is [pay2] her pay, [shr] and $144,000 is [shr2] her share of the profit. [cmp] So what does she pay [ti3] payroll taxes on? [p1] If Salmon were a general partnership, [p1b] all of it would count for self-employment tax. [p2] In an S corporation, it's only on [p2b] the $80,000 of pay, [p3] and [p3b] not on her share. [title] In this video, we'll build [total] the one total first, and look at [boss] an owner's pay. Then we'll see [apart] what stands on its own, and [why] why. After that come [never] costs that nobody deducts, [split] each owner's share, [tax] the few taxes that the corporation pays itself, [draft] and a draft return with three mistakes in it.
+An S corporation reports its year on {Form 1120-S|Form eleven-twenty S}, and that form keeps [ti1] some items apart. [obi] The everyday business becomes one total, called [obi2] ordinary business income. [sep] The rest is [sep2] separately stated, so each item gets a line of its own. [ret] Why? Because the owners pay the tax, and [ret2] their returns can treat those items differently. [hel] Take Helen, who gets [ti2] $224,000 from Salmon, an S corporation. [he] [run] She runs the company, and [run2] owns 60% of it. [pay] $80,000 is [pay2] her pay, [shr] and $144,000 is [shr2] her share of the profit. [cmp] So what does she pay [ti3] payroll taxes on? [p1] If Salmon were a general partnership, [p1b] all of it would count for self-employment tax, the payroll tax of people who work for themselves. [p2] In an S corporation, it's only on [p2b] the $80,000 of pay, [p3] and [p3b] not on her share. [title] In this video, we'll build [total] the one total first, and look at [boss] an owner's pay. Then we'll see [apart] what stands on its own, and [why] why. After that come [never] costs that nobody deducts, [split] each owner's share, [tax] the few taxes that the corporation pays itself, [draft] and a draft return with three mistakes in it.
 
 ## What goes into the one total? (total)
 
@@ -99,7 +99,7 @@ list plain
 - @bac And then payroll taxes // __@bac2 are due on them__
 ```
 
-Look at Helen's pay again. In an S corporation, [ti1] a shareholder can be an employee, and a partner can't. [a1] A partner's pay is called a guaranteed payment. [a1b] A shareholder's pay is just [a1c] wages. [a2] The business deducts it [a2b] either way. [a3] But a partner finds it on a Schedule K-1, [a3b] and Helen gets [a3c] a W-2, like everybody else who works there. [a4] The partner pays self-employment tax. [a4b] Helen's wages have [a4c] payroll taxes taken out. [prf] And the share of the profit [ti2] differs, too. [g1] [g1b] A general partner's share of the business income is [g1c] self-employment income. [g2] [g2b] A shareholder's share [g2c] isn't. That's a big reason why some owners choose an S corporation. [rea] But it only works if the pay [ti3] is reasonable. [nop] If Helen worked all year for [nop2] no pay, and just took cash out, [irs] the IRS could treat [irs2] those distributions as wages, [bac] with [bac2] payroll taxes to pay.
+Look at Helen's pay again. An S corporation can have [ti1] a shareholder as an employee. A partnership can't do that with a partner. [a1] A partner's pay is called a guaranteed payment. [a1b] A shareholder's pay is just [a1c] wages. [a2] The business deducts it [a2b] either way. [a3] But a partner finds it on a Schedule K-1, [a3b] and Helen gets [a3c] a W-2, like everybody else who works there. [a4] The partner pays self-employment tax. [a4b] Helen's wages have [a4c] payroll taxes taken out. [prf] And the share of the profit [ti2] differs, too. [g1] [g1b] A general partner's share of the business income is [g1c] self-employment income. [g2] [g2b] A shareholder's share [g2c] isn't. That's a big reason why some owners choose an S corporation. [rea] But it only works if the pay [ti3] is reasonable. [nop] If Helen worked all year for [nop2] no pay, and just took cash out, [irs] the IRS could treat [irs2] those distributions as wages, [bac] with [bac2] payroll taxes to pay.
 
 ## What stands on its own? (apart)
 
@@ -148,7 +148,7 @@ cards h=230
 - @q3 ![rental] Net rent from // real estate ;; __@q3b Passive loss rules__
 ```
 
-Now for the items that stand on their own. Salmon has some extra cash, and [iv] Ivan looks after it. He bought shares in a Canadian company. [d1] It paid a dividend of [d1b] $5,000, [d2] but Canada kept [d2b] $750 as tax, [d3] so $4,250 came in. [d4] On the return, that's [ti1] two lines: [d4b] $5,000 of dividends, and [d4c] $750 of foreign tax. [lot] Next, the company sold [ti2] an empty lot next door, where it used to park its vans. [l1] It got [l1b] $70,000 for land that [l2] cost [l2b] $40,000, [l3] so it has a gain of [l3b] $30,000. [l4] Business property held for more than a year gives you [l4b] a Section 1231 gain, and that's a line of its own. [inv] And there are three more things [ti4] that Ivan did. [i1] He sold some shares at a loss, after only a few months, and that's [i1b] a short-term capital loss. [i2] He borrowed money for the company to buy shares, so it pays [i2b] investment interest. [i3] And he bought a city's bonds, which pay [i3b] tax-exempt interest. [glb] So here's the whole year. [big] There's one big globe, with [big2] $240,000 of ordinary income, and [ti3] six small ones. [g1] [g1b] The gain on the lot. [g2] [g2b] The dividend, [g3] and [g3b] the foreign tax. [g4] [g4b] The loss on the shares. [g5] [g5b] The interest that it paid. [g6] And [g6b] the interest from the city's bonds. [mor] Salmon doesn't have these, but [mor2] three more get a line of their own. [q1] Gifts to charity, because [q1b] each person's income sets a limit. [q2] Section 179, [q2b] because each owner has limits on it, too. [q3] And rent from real estate, because of [q3b] the passive loss rules.
+Now for the items that stand on their own. Salmon has some extra cash, and [iv] Ivan looks after it. He bought shares in a Canadian company. [d1] It paid a dividend of [d1b] $5,000, [d2] but Canada kept [d2b] $750 as tax, [d3] so $4,250 came in. [d4] On the return, that's [ti1] two lines: [d4b] $5,000 of dividends, and [d4c] $750 of foreign tax. [lot] Next, the company sold [ti2] an empty lot next door, where it parked its vans. [l1] It got [l1b] $70,000 for land that [l2] cost [l2b] $40,000, [l3] so it has a gain of [l3b] $30,000. [l4] Business property held for more than a year gives you [l4b] a Section 1231 gain, and that's a line of its own. [inv] And there are three more things [ti4] that Ivan did. [i1] He sold some shares at a loss, after only a few months, and that's [i1b] a short-term capital loss. [i2] He borrowed money for the company to buy shares, so it pays [i2b] investment interest. [i3] And he bought a city's bonds, which pay [i3b] tax-exempt interest. [glb] So here's the year so far. [big] There's one big globe, with [big2] $240,000 of ordinary income, and [ti3] six small ones. [g1] [g1b] The gain on the lot. [g2] [g2b] The dividend, [g3] and [g3b] the foreign tax. [g4] [g4b] The loss on the shares. [g5] [g5b] The interest that it paid. [g6] And [g6b] the interest from the city's bonds. [mor] Salmon doesn't have these, but [mor2] three more get a line of their own. [q1] Gifts to charity, because [q1b] each person's income sets a limit. [q2] Section 179, [q2b] because each owner has limits on it, too. [q3] And rent from real estate, because of [q3b] the passive loss rules.
 
 ## Why keep them apart? (why)
 
@@ -174,7 +174,7 @@ What would go wrong if you put them all in the total? Follow the same line onto 
 ## Costs that nobody deducts (never)
 
 ```screen
-# A penalty __@ti1=yellow helps nobody__
+# This penalty __@ti1=yellow is not deducted__
 [left 38]
 image too-late 1:1 w=460
 [right]
@@ -202,7 +202,7 @@ table Paid out in 2027 | To Helen | To Ivan
 text @c2 They come __@c2b out of the profit__, // so they cannot __@c2c=yellow make it smaller__
 ```
 
-Some costs don't help anybody. [n1] Salmon [n1b] paid its payroll taxes late, and got a $1,000 penalty. [n2] A penalty [ti1] is never deducted, so it's not [n2b] in the total. [n3] It's listed as [n3b] a nondeductible expense, [n4] because the money's gone, and that [n4b] lowers each owner's basis. [n5] And half of a business meal [ti3] isn't deducted, either. [m1] Say that a lunch [m1b] with customers was $600. [m2] Then [m2b] $300 is in the total, with the other costs, [m3] and $300 is [m3b] a nondeductible expense. [cas] And then there's the cash that the owners took out: [c1] [c1b] $60,000 for Helen, and [c1c] $40,000 for Ivan. That [ti2] isn't a cost of the business. [c2] It comes [c2b] out of the profit, so it can't [c2c] make the profit smaller.
+There are also costs that nobody can deduct. [n1] Salmon [n1b] paid its payroll taxes late, and got a $1,000 penalty. [n2] A penalty like that [ti1] isn't deducted, so it's not [n2b] in the total. [n3] It's listed as [n3b] a nondeductible expense, [n4] because the money's gone, and that [n4b] lowers each owner's basis. [n5] And half of a business meal [ti3] isn't deducted, either. [m1] Say that a lunch [m1b] with customers was $600. [m2] Then [m2b] $300 is in the total, with the other costs, [m3] and $300 is [m3b] a nondeductible expense. [cas] And then there's the cash that the owners took out: [c1] [c1b] $60,000 for Helen, and [c1c] $40,000 for Ivan. That [ti2] isn't a cost of the business. [c2] It comes [c2b] out of the profit, so it can't [c2c] make the profit smaller.
 
 ## Each owner's share (split)
 
@@ -279,7 +279,7 @@ list plain
 - @sal Salmon Inc. never was one, // so it __@sal2* pays neither tax__
 ```
 
-The corporation itself [ti1] usually pays no federal income tax. But two taxes can still reach a company that used to be a C corporation. [ho] Take Den, a printing company that [ho1] was a C corporation for years. [ho2] It turned into an S corporation on [ho3] January 1, 2025, [ho4] and that day, its land was already worth [ho5] more than it cost. [big] In 2028, it sells the land for $130,000. [b1] The land cost $60,000. [b2] It was worth [b2b] $40,000 more than that when Den changed, and [ti2] that part would have been taxed in a C corporation. [b4] So Den pays [b4b] the built-in gains tax on it. [b3] The last [b3b] $30,000 came later, so this tax leaves it alone. [b5] And after [b5b] five years as an S corporation, this tax is gone. [pas] The other one is for [ti3] passive income. [pa] It's a tax on [pa2] excess net passive income, [pb] and it's only for a company that still has [pb2] earnings and profits from its years as a C corporation. [sal] Salmon never was one, so it [sal2] pays neither tax.
+The corporation itself [ti1] usually pays no federal income tax. But two taxes can still reach a company that used to be a C corporation. [ho] Take Den, a printing company that [ho1] was a C corporation for years. [ho2] It turned into an S corporation on [ho3] January 1, 2025, [ho4] and that day, its land was already worth [ho5] more than it cost. [big] In 2028, it sells the land for $130,000. [b1] The land cost $60,000. [b2] It was worth [b2b] $40,000 more than that when Den changed, and [ti2] that old gain is still taxed. [b4] Den pays [b4b] the built-in gains tax on it. [b3] The last [b3b] $30,000 came later, so this tax leaves it alone. [b5] And after [b5b] five years as an S corporation, this tax is gone. [pas] The other one is for [ti3] passive income. [pa] It's a tax on [pa2] excess net passive income, [pb] and it's only for a company that still has [pb2] earnings and profits from its years as a C corporation. [sal] Salmon never was one, so it [sal2] pays neither tax.
 
 ## Three mistakes in a draft (draft)
 
@@ -288,10 +288,10 @@ The corporation itself [ti1] usually pays no federal income tax. But two taxes c
 [left 64]
 doc Draft of page 1 ;; Salmon Inc., 2027
 - @e1 Sales | $750,000
-- @e2 Costs, __@e2c with Helen's pay__ | (510,000)
-- @e3 __@e3b=yellow Loss on shares__ | (8,000)
-- @e4 __@e4b=yellow Penalty__ | (1,000)
-- @e5 __@e5b=yellow Salary: cash paid to Helen__ | ((@e5c (60,000)))
+- @e1+0.3 Costs, __@e2c with Helen's pay__ | (510,000)
+- @e1+0.6 __@e3b=yellow Loss on shares__ | (8,000)
+- @e1+0.9 __@e4b=yellow Penalty__ | (1,000)
+- @e1+1.2 __@e5b=yellow Salary: cash paid to Helen__ | ((@e5c (60,000)))
 - (total) @e6 Ordinary business income | ((@e6b=black $171,000))
 [right]
 image marked-return 1:1 w=400
@@ -299,7 +299,7 @@ image marked-return 1:1 w=400
 # Each one has __@ti3 a place to go__
 cards h=250
 - @f3 ![share-drop] The loss ;; __@f3b* A line of its own__
-- @f4 ![bills] The penalty ;; __@f4b=yellow* Never deducted__
+- @f4 ![bills] The penalty ;; __@f4b=yellow* Not deducted__
 - @f5 ![wallet] The "salary" ;; __@f5b* A distribution__
 --- @fin
 # Put them back, and __@ti2 it is $240,000__
@@ -309,7 +309,7 @@ columns h=380 $
 text @x3 8,000 + 1,000 + 60,000 = __@x3b $69,000__ too low
 ```
 
-Last, let's review somebody's draft. The ordinary income in it is [e1] [e2] [e6] [e6b] $171,000, and we know that it should be $240,000. So [ti1] which three lines don't belong? [e3] [e3b] The loss on the shares, [e4] [e4b] the penalty, [e5] and this one is easy to miss: [e5b] a second salary for Helen. [e2c] Her real pay is already in the costs. This is [e5c] the $60,000 of cash that she took out. [fx] So where does [ti3] each one go? [f3] A capital loss has a limit on each owner's return, so it gets [f3b] a line of its own. [f4] The penalty is [f4b] never deducted. [f5] And that salary was really [f5b] a distribution. [fin] Put all three back, [x1] and [x1b] $171,000 [x2] becomes [x2b] [ti2] $240,000. [x3] So the draft was [x3b] $69,000 too low. Look for those three mistakes in any draft.
+Last, let's review somebody's draft. [e1] The ordinary income in it is [e6] [e6b] $171,000, and we know that it should be $240,000. So [ti1] which three lines don't belong? [pause 1] [e3b] The loss on the shares, [e4b] the penalty, and this one is easy to miss: [e5b] a second salary for Helen. [e2c] Her real pay is already in the costs. This is [e5c] the $60,000 of cash that she took out. [fx] So where does [ti3] each one go? [f3] A capital loss has a limit on each owner's return, so it gets [f3b] a line of its own. [f4] The penalty is [f4b] not deducted. [f5] And that salary was really [f5b] a distribution. [fin] Put all three back, [x1] and [x1b] $171,000 [x2] becomes [x2b] [ti2] $240,000. [x3] So the draft was [x3b] $69,000 too low. Look for those three mistakes in any draft.
 
 ## The whole thing on one screen (recap)
 

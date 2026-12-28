@@ -42,7 +42,7 @@ list plain
 small Gillette v. Franchise Tax Board, // California Supreme Court, 2015
 ```
 
-When a corporation works in more than one state, each state taxes [ti1] a slice of its business income. [fo] A formula [fo2] sets the size of that slice. [new] So if a state changes the formula, you get [new2] a new slice, even if the company does nothing at all. [gil] That's what happened to Gillette, the razor company. In 1993, California [ti2] changed its formula, and started counting sales [twi] twice. [old] Gillette and five other companies wanted to use [old2] the old formula. [ask] Together, the six of them asked for refunds of about [ask2] $34 million. [no] In 2015, the California Supreme Court said no. The state [ti3] could use its new formula. [smf] [smf2] The same facts, [dif] but [dif2] a different formula, and so a different tax. [title] In this video, we'll work one company's formula by hand: [prop] its property and its payroll, [sales] and its sales. Then we'll [more] try two newer formulas on the same facts, and [ret] take the answer to the state tax return.
+When a corporation works in more than one state, each state taxes [ti1] a slice of its business income. [fo] A formula [fo2] sets the size of that slice. [new] So if a state changes the formula, you get [new2] a new slice, even if nothing about the company changed. [gil] That's what happened to Gillette, the razor company. In 1993, California [ti2] changed its formula, and started counting sales [twi] twice. [old] Gillette and five other companies wanted to use [old2] the old formula. [ask] Together, the six of them asked for refunds of about [ask2] $34 million. [no] In 2015, the California Supreme Court said no. The state [ti3] could use its new formula. [smf] [smf2] The same facts, [dif] but [dif2] a different formula, and so a different tax. [title] In this video, we'll work one company's formula by hand: [prop] its property and its payroll, [sales] and its sales. Then we'll [more] try two newer formulas on the same facts, and [ret] take the answer to the state tax return.
 
 ## Three fractions (old)
 
@@ -52,17 +52,17 @@ cards h=290
 - @c1 ![ski-factory] __@c1b Property__ ;; What it owns // and rents
 - @c2 ![ski-maker] __@c2b Payroll__ ;; What it pays // its employees
 - @c3 ![ski-shop] __@c3b Sales__ ;; What it sells // to customers
-text @frc Each one: how much is __@frc2* in the state__, out of the whole
+text @frc Each one: how much is __@frc2* in the state__, out of the whole. __@fac That is a factor.__
 --- @pol
 # Polar Inc. __@ti2 makes skis__
-svg h=580
+svg h=640
 <g data-at="p1"><picture name="ski-factory" x="210" y="360" width="350" height="340" /><text x="210" y="436" text-anchor="middle" hl="p1b">State A</text><text class="ax" x="210" y="486" text-anchor="middle">Its own factory</text></g>
 <g data-at="p2"><picture name="ski-warehouse" x="780" y="360" width="350" height="340" /><text x="780" y="436" text-anchor="middle" hl="p2b">State B</text><text class="ax" x="780" y="486" text-anchor="middle">A rented warehouse</text></g>
-<g data-at="p3"><picture name="salesperson" x="1350" y="360" width="350" height="320" /><text x="1350" y="436" text-anchor="middle" hl="p3b">State C</text><text class="ax" x="1350" y="486" text-anchor="middle">Only a salesperson</text></g>
-<text x="0" y="568" data-at="inc" hl="inc2">Business income this year: $1,000,000</text>
+<g data-at="p3"><picture name="salesperson" x="1350" y="360" width="350" height="320" /><text x="1350" y="436" text-anchor="middle" hl="p3b">State C</text><text class="ax" x="1350" y="486" text-anchor="middle">A salesperson visits</text></g>
+<text x="0" y="624" data-at="inc" hl="inc2">Business income this year: $1,000,000</text>
 ```
 
-The old formula looks at [ti1] three things. [c1] [c1b] Property is what the company owns and rents. [c2] [c2b] Payroll is what it pays its employees. [c3] And [c3b] sales are what it sells to customers. [frc] For each one, ask how much of it is [frc2] in the state, out of the whole company. So you get three fractions, and you take their average. [pol] Let's do that for Polar, which [ti2] makes skis. [p1] In [p1b] State A, it owns its factory. [p2] In [p2b] State B, it rents a warehouse. [p3] And in [p3b] State C, it only has a salesperson, who asks stores for orders. [inc] This year, it has [inc2] $1 million of business income to share out.
+The old formula looks at [ti1] three things. [c1] [c1b] Property is what the company owns and rents. [c2] [c2b] Payroll is what it pays its employees. [c3] And [c3b] sales are what it sells to customers. [frc] For each one, ask how much of it is [frc2] in the state, out of the whole company. So you get three fractions, called [fac] factors, and you take their average. [pol] Let's do that for Polar, which [ti2] makes skis. [p1] In [p1b] State A, it owns its factory. [p2] In [p2b] State B, it rents a warehouse. [p3] And in [p3b] State C, it has no office and no staff. A salesperson from State A just visits, and asks stores for orders. [inc] This year, it has [inc2] $1 million of business income to share out.
 
 ## Property and payroll (prop)
 
@@ -97,14 +97,14 @@ text @pc State C has __@pc2=yellow no property__
 [left 38]
 image ski-maker 1:1 w=500
 [right]
-big State B: $300,000 of $2,000,000 // is __@pb2* 15%__
+big State B: $300,000 of $2,000,000 // is __@pb2* 15%__. State A: __@pa2 85%__
 list
 - (x@w1) @w1 Not where they __@w1b=yellow live__
 - (x@w2) @w2 Not where the check __@w2b=yellow comes from__
 - (x@w3) @w3 No __@w3b=yellow contractors__
 ```
 
-Start with the property that Polar owns. Use [ti1] what it cost, and take the average for the year. [o1] On January 1, that's [o1b] $2.8 million, [o2] and on December 31, [o2b] $3.2 million, [o3] so the average is [o3b] $3 million. [o4] Use the cost [o4b] before any depreciation. [rent] For the property it rents, take one year of rent, and multiply by [ti2] eight. [r1] The rent is $125,000, [r2] so that's [r3] $1 million. [r4] The warehouse counts as if Polar [r4b] had bought it for that. [tot] Together, that makes [tot2] $4 million of property. [pa] State A has 75% of it, [pb] and State B has [shb2] 25%. [pc] State C has [pc2] none, because Polar owns and rents nothing there. [pay] Payroll is counted [ti3] where people work. State B has $300,000 out of $2 million, so that's [pb2] 15%. [w1] It doesn't matter where they [w1b] live, [w2] or which office [w2b] the check comes from. [w3] And only employees count, so leave out [w3b] contractors.
+Start with the property that Polar owns. Use [ti1] what it cost, and take the average for the year. [o1] On January 1, that's [o1b] $2.8 million, [o2] and on December 31, [o2b] $3.2 million, [o3] so the average is [o3b] $3 million. [o4] Use the cost [o4b] before any depreciation. [rent] For the property it rents, take one year of rent, and multiply by [ti2] eight. [r1] The rent is $125,000, [r2] so that's [r3] $1 million. [r4] The warehouse counts as if Polar [r4b] had bought it for that. [tot] Together, that makes [tot2] $4 million of property. [pa] State A has 75% of it, [pb] and State B has [shb2] 25%. [pc] State C has [pc2] none, because Polar owns and rents nothing there. [pay] Payroll is counted [ti3] where people work. State B has $300,000 out of $2 million, so that's [pb2] 15%, and State A has [pa2] the other 85%. [w1] It doesn't matter where they [w1b] live, [w2] or which office [w2b] the check comes from. [w3] And only employees count, so leave out [w3b] contractors.
 
 ## Where a sale counts (sales)
 
@@ -144,11 +144,12 @@ Now the sales. Goods count in the state [ti1] where they arrive, not where they 
 
 ```screen
 # State C __@ti1=yellow cannot tax the income__
-svg h=580
-<g data-at="k1"><picture name="ski-factory" x="220" y="380" width="370" height="350" /><text x="220" y="456" text-anchor="middle">State A</text><text class="ax" x="220" y="506" text-anchor="middle">Ships the skis</text></g>
-<g data-at="k1"><picture name="shops" x="1330" y="380" width="380" height="330" /><text x="1330" y="456" text-anchor="middle">State C</text></g><g data-at="k2"><text class="ax" x="1330" y="506" text-anchor="middle" hl="k2b=yellow">Federal law protects Polar Inc.</text></g>
-<road y="150" from="450" to="1100" data-at="k1" /><text x="775" y="108" text-anchor="middle" data-at="k1" hl="k1b">$500,000 of skis</text>
-<road y="320" from="1100" to="450" class="green" data-at="k3" /><text x="775" y="278" text-anchor="middle" data-at="k3" hl="k3b">Thrown back</text>
+svg h=480
+<g data-at="k1"><picture name="ski-factory" x="220" y="340" width="330" height="310" /><text x="220" y="412" text-anchor="middle">State A</text><text class="ax" x="220" y="462" text-anchor="middle">Ships the skis</text></g>
+<g data-at="k0"><picture name="shops" x="1330" y="340" width="350" height="300" /><text x="1330" y="412" text-anchor="middle">State C</text></g><g data-at="k2"><text class="ax" x="1330" y="462" text-anchor="middle" hl="k2b=yellow">Federal law protects Polar Inc.</text></g>
+<road y="130" from="450" to="1100" data-at="k1" /><text x="775" y="88" text-anchor="middle" data-at="k1" hl="k1b">$500,000 of skis</text>
+<road y="290" from="1100" to="450" class="green" data-at="k3" /><text x="775" y="248" text-anchor="middle" data-at="k3" hl="k3b">Thrown back</text>
+text @k4 If the sale stays in State C, __@k4b=yellow nobody taxes that part__
 --- @thr
 # State A's part of the sales __@ti2 goes up__
 eq @a1 $2,000,000 + $500,000 | @a2 = ((@a3=black $2,500,000))
@@ -159,7 +160,7 @@ list plain
 - @a9 Only if the question says that // the state __@a9b=yellow* has a throwback rule__
 ```
 
-There's one problem with those sales. In State C, Polar only asks for orders, so a federal law protects it. State C [ti1] can't tax the income. [k1] So who counts [k1b] that $500,000? [k2] If it's left [k2b] in State C, nobody taxes that part. [k3] That's why some states have a throwback rule. The sale is [k3b] thrown back to the state that the skis were shipped from. Here, that's State A. [thr] So State A's part [ti2] goes up. [a1] Add the $500,000 to its own sales, [a2] and it has [a3] $2.5 million. [a4] Out of $5 million, [a5] that's [a6] 50%. [a7] Before, it was only [a7b] 40%. [a8] The whole company's sales [a8b] stay the same, so you only change the top of the fraction. [a9] And do this only if the question says that the state [a9b] has the rule.
+There's one problem with those sales. In [k0] State C, Polar only asks for orders, so [k2] a federal law [k2b] protects it. State C [ti1] can't tax the income. [k1] So who counts [k1b] that $500,000? [k4] If it's left in State C, [k4b] nobody taxes that part. That's why some states have a throwback rule. Say State A is one of them. [k3] The sale is [k3b] thrown back to the state that the skis were shipped from. Here, that's State A. [thr] So State A's part [ti2] goes up. [a1] Add the $500,000 to its own sales, [a2] and it has [a3] $2.5 million. [a4] Out of $5 million, [a5] that's [a6] 50%. [a7] Before, it was only [a7b] 40%. [a8] The whole company's sales [a8b] stay the same, so you only change the top of the fraction. [a9] And do this only if the question says that the state [a9b] has the rule.
 
 ## The average (avg)
 
@@ -237,9 +238,9 @@ image region 1:1 w=500
 [right]
 big It used __@t1c sales alone__
 list plain
-- @t1d Of 45 others with an income tax, // __@t1e 44 used three factors__
+- @t1d Of 45 others with a corporate // income tax, __@t1e 44 used three factors__
 - @t1f A company sued, and the // Supreme Court __@t1g* ruled for Iowa__
-small Moorman v. Bair, U.S. Supreme Court, 1978 // (the count is from a dissent)
+small Moorman v. Bair, U.S. Supreme Court, 1978 // (the count is from a justice who disagreed)
 --- @tod
 # Now it is what __@ti3 most states__ do
 columns h=330
@@ -250,7 +251,7 @@ columns h=330
 small Tax Foundation, 2026. D.C. uses sales alone, too.
 ```
 
-But look at State A. [f0] With sales alone, it would tax $500,000, [f0b] not $700,000. Why would a state [ti1] want less? [fz] Say Polar builds [fz2] a second factory there. [f1] With three factors, State A's share of the income [f1b] goes up. So by building there, Polar makes its own tax there bigger. [f2] With sales alone, the share [f2b] stays the same. [f3] That gives companies a reason to [f3b] build and hire in the state. [now] Using only sales used to be rare. In 1978, Iowa [ti2] was the exception. It used [t1c] sales alone, [t1d] while [t1e] 44 of the 45 other states with a corporate income tax used three factors. [t1f] A company sued over it, and the Supreme Court [t1g] ruled for Iowa. [tod] Now it's [ti3] most states. [t2] For 2026, the Tax Foundation counts [t2b] 37 states that use sales alone. [t3] Only [t3b] six still use three equal factors, [t4] and in [t4b] two, sales are half of the formula, which is the same as counting them twice.
+But look at State A. [f0] With sales alone, it would tax $500,000, [f0b] not $700,000. Why would a state [ti1] want less? [fz] Say Polar builds [fz2] a second factory there. [f1] With three factors, State A's share of the income [f1b] goes up. So by building there, Polar makes its own tax there bigger. [f2] With sales alone, the share [f2b] stays the same. [f3] That gives companies a reason to [f3b] build and hire in the state. [now] Using only sales used to be rare. In 1978, Iowa [ti2] was the exception. It used [t1c] sales alone, [t1d] and by one justice's count, [t1e] 44 of the 45 other states with a corporate income tax used three factors. [t1f] A company sued over it, and the Supreme Court [t1g] ruled for Iowa. [tod] Now it's [ti3] most states. [t2] For 2026, the Tax Foundation counts [t2b] 37 states that use sales alone. [t3] Only [t3b] six still use three equal factors, [t4] and in [t4b] two, sales are half of the formula, which is the same as counting them twice.
 
 ## The state tax return (ret)
 
@@ -285,7 +286,7 @@ list plain
 - @u8 It is __@u8b=yellow never shared__, so add it __@u8c last__
 ```
 
-So where does that $1 million come from? Let's do Polar's return in State A, its home state. Start with [ti0] the federal return. [q0] The income there is [q0b] $970,000. [qa] But a state doesn't follow every federal rule, so there are [qa2] some things to add back, and some to take off. [tbl] [q1] [q2] Add back the state income taxes that it [q2b] deducted. [q3] Add the interest on [q3b] other states' bonds, which the federal return leaves out. [q4] Take off the interest on [q4b] U.S. bonds, because a state's income tax leaves it out. [q5] Then take off the interest that's [q5b] nonbusiness income. [q6] That leaves [q6b] $1 million of [ti1] business income. [fin] Say State A uses sales alone. [u1] Its [ti2] part is 50%, [u2] so that's [u3] $500,000. [u7] And the nonbusiness interest [u7b] goes to the company's home state. [u8] It's [u8b] never shared, so add all of it [u8c] last. [u4] That's $30,000 more, [u5] and State A taxes [u6] $530,000.
+So where does that $1 million come from? Let's do Polar's return in State A, its home state. Start with [ti0] the federal return. [q0] The income there is [q0b] $970,000. [qa] But a state doesn't follow every federal rule, so there are [qa2] some things to add back, and some to take off. [tbl] [q1] [q2] Add back the state income taxes that it [q2b] deducted. [q3] Add the interest on [q3b] other states' bonds, which the federal return leaves out. [q4] Take off the interest on [q4b] U.S. bonds, because a state income tax can't include it. [q5] Then take off the interest that's [q5b] nonbusiness income. [q6] That leaves [q6b] $1 million of [ti1] business income. [fin] Say State A uses sales alone. [u1] Its [ti2] part is 50%, [u2] so that's [u3] $500,000. [u7] And the nonbusiness interest [u7b] goes to the company's home state. [u8] It's [u8b] never shared, so add all of it [u8c] last. [u4] That's $30,000 more, [u5] and State A taxes [u6] $530,000.
 
 ## Groups, and partnerships (extra)
 
@@ -301,7 +302,7 @@ eq @z4 $300,000 + $1,700,000 | @z5 = ((@z6=black $2,000,000)) | @z4 The whole gr
 eq @z7 $2,000,000 × 25% | @z8 = ((@z9 $500,000)) | @z7 State A's part
 list plain
 - @za Without it, State A // would tax __@zb=yellow only $300,000__
-- @zc This is for a group that // works as __@zd* one business__
+- @zc Only for a group that works // as one: __@zd* a unitary business__
 --- @pt
 # A partnership can __@ti2 pay the tax itself__
 [left 38]
@@ -309,13 +310,13 @@ image partners 1:1 w=500
 [right]
 big $600,000 of income, two equal partners
 list plain
-- @y1 The partnership pays // __@y1b $30,000__ of state income tax
+- @y1 It pays the state __@y1b $30,000__: // a __@y1c* pass-through entity tax__
 - @y2 It __@y2b* deducts the tax__, // so each K-1 shows __@y2c $285,000__
 - @y4 The state usually gives // the partners __@y4b a credit__
 - @y3 Their own deduction // for state taxes __@y3b=yellow has a cap__
 ```
 
-Two short things to finish. [z1] Say one company makes goods in State A, [z2] and its sister company sells them from a state with no income tax. [z1b] They set the prices, so the first one shows a profit of only $300,000, [z2b] and the sister shows [z2c] $1.7 million. But really, they work as [ti1] one business. [z3] So some states use combined reporting, which [ti3] adds them up first. [z4] The whole group made [z5] [z6] $2 million. [z7] If State A's part of the group is 25%, [z8] it taxes [z9] $500,000. [za] Without it, State A would tax [zb] only $300,000. [zc] And this is only for a group that works as [zd] one business. [pt] The second is about a partnership, or an S corporation. It can often choose to [ti2] pay the state tax itself. [y1] Here, it pays [y1b] $30,000. [y2] [y2b] It deducts that, so each partner's K-1 shows [y2c] $285,000 in place of $300,000. [y4] And the state usually gives the partners [y4b] a credit for that tax. [y3] Why bother? If the partners paid, their own deduction for state taxes [y3b] has a cap. The partnership's doesn't.
+Two short things to finish. [z1] Say one company makes goods in State A, [z2] and its sister company sells them from a state with no income tax. [z1b] They set the prices, so the first one shows a profit of only $300,000, [z2b] and the sister shows [z2c] $1.7 million. But really, they work as [ti1] one business. [z3] So some states use combined reporting, which [ti3] adds them up first. [z4] The whole group made [z5] [z6] $2 million. [z7] If State A's part of the group is 25%, [z8] it taxes [z9] $500,000. [za] Without it, State A would tax [zb] only $300,000. [zc] And this is only for a group that really works as one. The rule calls that [zd] a unitary business. [pt] The second is about a partnership, or an S corporation. It can often choose to [ti2] pay the state tax itself. [y1] Here, it pays [y1b] $30,000. That's called [y1c] a pass-through entity tax. [y2] [y2b] It deducts that, so each partner's K-1 shows [y2c] $285,000 in place of $300,000. [y4] And the state usually gives the partners [y4b] a credit for that tax. [y3] Why bother? If the partners paid, their own deduction for state taxes [y3b] has a cap. The partnership's doesn't.
 
 ## All of it on one screen (recap)
 
@@ -325,7 +326,7 @@ recap
 - @r1 :factory: Property | @r1b __@r1c* Average cost__, or __@r1d* 8 × a year's rent__
 - @r2 :users: Payroll | @r2b __@r2c* Where people work__
 - @r3 :package: Sales | @r3b __@r3c* Where the goods arrive__
-- @r4 :undo-2: No state can tax the sale | @r4b __@r4c=yellow* Throw it back__, if there is a rule
+- @r4 :undo-2: That state cannot tax it | @r4b __@r4c=yellow* Throw it back__, if there is a rule
 - @r5 :calculator: Sales count twice | @r5b __@r5c* Divide by four__
 - @r6 :pie-chart: Sales alone | @r6b __@r6c* Most states__ now
 ```
@@ -334,4 +335,4 @@ Here's the whole thing. [r1] Property counts at [r1b] [r1c] its average cost, or
 
 ## The end of the series (outro)
 
-And that's the last video in the REG series. We started with who's allowed to talk to the IRS for a client, and we've ended with a corporation's tax in another state. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you do this yourself. [date] If there's a topic that you're still not sure about, go back to its video, and then do its questions. Good luck on the exam.
+And that's the last video in the REG series. We started with who's allowed to talk to the IRS for a client, and we've ended with a corporation's tax in another state. That's a lot of law, one topic at a time. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you do this yourself. If there's a topic that you're still not sure about, go back to its video, and then do its questions. [date] Thank you for studying with us, and good luck on the exam.

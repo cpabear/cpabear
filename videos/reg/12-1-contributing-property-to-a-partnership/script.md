@@ -34,11 +34,11 @@ stack max=100 Verizon Wireless, after July 2000
 - @s1 green 55 __@s1b 55%__ ;; Verizon
 - @s2 gray 45 __@s2b=black 45%__ ;; Vodafone
 text @s4 GTE's wireless business __@s4b went in, too__
-text @s3 What went in: __@s3b* businesses, not only money__
+text @s3 Partners can put in __@s3b* a business, not only money__
 small Cellco Partnership (Verizon Wireless), Form 10-K for 2002
 ```
 
-This video is about what happens when a partner [ti1] puts property into a partnership. It comes down to three questions. [a] Is anybody taxed when the property goes in? [b] What's the basis after that? [c] And what if there's a loan on it? [v0] Sometimes, the property is a whole business. In 2000, [ti2] Verizon Wireless, the phone company, was legally a [q] general partnership. [v1] That April, [v1b] Vodafone put in its U.S. wireless business. [v2] And Bell Atlantic, which is Verizon today, put in [v2b] wireless interests of its own. [s0] [s4] In July, the wireless business of {GTE|G T E} [s4b] went in, too. After that, [ti3] each partner had a share. [s1] Verizon had [s1b] 55%, [s2] and Vodafone had [s2b] 45%. [s3] So partners don't only put in money. They put in [s3b] what they have, and they get a share for it. [title] In this video, we'll see [swap] why that usually isn't a sale, [two] why there are two bases after it, [wait] where the gain goes, and [uses] what a partner's basis is for. Then we'll [debt hand more] put a loan on the property, and work it out by hand. And last, [work] a partner puts in work, and that one is taxed.
+This video is about what happens when a partner [ti1] puts property into a partnership. It comes down to three questions. [a] Is anybody taxed when the property goes in? [b] What's the basis after that? [c] And what if there's a loan on it? [v0] Sometimes, the property is a whole business. In 2000, [ti2] Verizon Wireless, the phone company, was legally a [q] general partnership. [v1] That April, [v1b] Vodafone put in its U.S. wireless business. [v2] And Bell Atlantic, which is Verizon today, put in [v2b] wireless interests of its own. [s0] [s4] In July, the wireless business of {GTE|G T E} [s4b] went in, too. After that, [ti3] each partner had a share. [s1] Verizon had [s1b] 55%, [s2] and Vodafone had [s2b] 45%. [s3] So partners don't only put in money. They can put in [s3b] a whole business, and get a share for it. [title] In this video, we'll see [swap] why that usually isn't a sale, [two] why there are two bases after it, [wait] where the gain goes, and [uses] what a partner's basis is for. Then we'll [debt hand more] put a loan on the property, and work it out by hand. And last, [work] a partner puts in work, and that one is taxed.
 
 ## Why it is not a sale (swap)
 
@@ -58,20 +58,25 @@ image forest-lot 1:1 w=480
 table | Julia's land | Howard's cash
 - @n1 Worth today | $150,000 | $150,000
 - @n2 Basis | ((@n2b $60,000)) | @n2c 150,000
-- (total) @n3 Gain, never taxed | $90,000 | $0
+- (total) @n3 Gain, not taxed yet | $90,000 | $0
 --- @x0
 # What is the difference between __@ti3 a sale and this__?
 buckets h=210
-- @x1 ![sale] She sells the land
+- @x1 ![cash] She sells the land
   - @x1b She is out, with cash
   - @x1c $90,000 of gain, __@x1d=yellow taxed now__
 - @x2 ![stake] She puts it in
   - @x2b She is still in, with a share
   - @x3 __@x3b* No gain and no loss__, for // the partner or the partnership
-text @x4 If her land had lost value, she could __@x4b=yellow not take the loss now, either__
+--- @x4
+# __@x4b=yellow* A loss has to wait__, too
+stack max=60000 If the land had lost value, with a basis of $60,000
+- @x5 gray 40000 $40,000 ;; What it is worth
+- @x6 (hatch) 20000 __@x6b $20,000__ ;; The loss
+text @x7 It is __@x7b* not deducted__ when the land goes in
 ```
 
-This is Koala Partners, and it's going to open [ti1] a tree house hotel. [jl] Julia puts in [jlb] the land, a piece of forest. [hw] Howard puts in [hwb] cash. [hf] And each of them owns [hfb] half. [n0] Now look at what they put in. [n1] The land is worth $150,000, and Howard puts in the same amount. [n2] But Julia bought that land years ago, and her basis is only [n2b] $60,000. [n2c] Howard's basis is just his cash. [n3] So her land has [ti2] a gain of $90,000, and nobody has ever taxed it. [x0] Is it taxed now? Compare it [ti3] with a sale. [x1] If Julia sold the land, [x1b] she'd be out. She'd have cash, [x1c] and the $90,000 would be [x1d] taxed now. [x2] But she didn't sell it. [x2b] She's still in, only now she owns a share. [x3] So the general rule is [x3b] no gain and no loss, for the partner or for the partnership. [x4] And that works both ways. If her land had lost value, she couldn't [x4b] take the loss now, either.
+This is Koala Partners, and it's going to open [ti1] a tree house hotel. [jl] Julia puts in [jlb] the land, a piece of forest. [hw] Howard puts in [hwb] cash. [hf] And each of them owns [hfb] half. [n0] Now look at what they put in. [n1] The land is worth $150,000, and Howard puts in the same amount. [n2] But Julia bought that land years ago, and her basis is only [n2b] $60,000. [n2c] Howard's basis is just his cash. [n3] So her land has [ti2] a gain of $90,000, and nobody has taxed it yet. [x0] Is it taxed now? Compare it [ti3] with a sale. [x1] If Julia sold the land, [x1b] she'd be out. She'd have cash, [x1c] and the $90,000 would be [x1d] taxed now. [x2] But she didn't sell it. [x2b] She's still in, only now she owns a share. [x3] So the general rule is [x3b] no gain and no loss, for the partner or for the partnership. [x4] And that works both ways. Say that the land had lost value, [x5] and it's worth only $40,000. [x6] That's a loss of [x6b] $20,000, and [x4b] it has to wait, too. [x7] Julia [x7b] can't deduct it when the land goes in.
 
 ## Two bases for the same land (two)
 
@@ -82,13 +87,13 @@ cards h=230
 - @i4 ![forest-lot] __@i4b The land__ ;; Koala Partners // owns it now
 --- @o0
 # One basis is __@ti1 outside__, and one is __@ti2 inside__
-svg h=470
-<g data-at="o1"><text x="0" y="36" font-weight="500" hl="o1b">Outside basis</text><text class="ax" x="0" y="82" >Each partner's basis in a share</text></g>
-<g data-at="o2"><icon name="user" x="46" y="146" size="92" /><text x="124" y="188" font-weight="500">Julia's share</text><text x="124" y="238" hl="o2b">$60,000</text></g>
-<g data-at="o3"><icon name="user" x="46" y="326" size="92" /><text x="124" y="368" font-weight="500">Howard's share</text><text x="124" y="418" hl="o3b">$150,000</text></g>
-<g data-at="i1"><rect x="640" y="108" width="900" height="350" rx="18" style="fill:none;stroke:var(--line);stroke-width:3" /><text x="640" y="36" font-weight="500" hl="i1b">Inside basis</text><text class="ax" x="640" y="82">Koala Partners' basis in what it owns</text></g>
-<g data-at="i2"><picture name="farmland" x="850" y="318" width="260" height="190" /><text x="850" y="372" text-anchor="middle" font-weight="500">The land</text><text x="850" y="422" text-anchor="middle" hl="i2b">$60,000</text></g>
-<g data-at="i3"><picture name="cash" x="1310" y="318" width="260" height="190" /><text x="1310" y="372" text-anchor="middle" font-weight="500">The cash</text><text x="1310" y="422" text-anchor="middle" hl="i3b">$150,000</text></g>
+svg h=560
+<g data-at="o1"><text x="0" y="36" font-weight="500" hl="o1b">Outside basis</text><text class="ax" x="0" y="82">Each partner's basis in a share</text></g>
+<g data-at="o2"><picture name="julia" x="80" y="300" width="160" height="180" /><text x="190" y="210" font-weight="500">Julia's share</text><text x="190" y="260" hl="o2b">$60,000</text></g>
+<g data-at="o3"><picture name="howard" x="80" y="530" width="160" height="180" /><text x="190" y="440" font-weight="500">Howard's share</text><text x="190" y="490" hl="o3b">$150,000</text></g>
+<g data-at="i1"><building x="660" y="124" width="880" height="424" /><text x="660" y="36" font-weight="500" hl="i1b">Inside basis</text><text class="ax" x="660" y="82">Koala Partners' basis in what it owns</text></g>
+<g data-at="i2"><picture name="forest-lot" x="880" y="420" width="260" height="180" /><text x="880" y="470" text-anchor="middle" font-weight="500">The land</text><text x="880" y="520" text-anchor="middle" hl="i2b">$60,000</text></g>
+<g data-at="i3"><picture name="cash" x="1320" y="420" width="240" height="170" /><text x="1320" y="470" text-anchor="middle" font-weight="500">The cash</text><text x="1320" y="520" text-anchor="middle" hl="i3b">$150,000</text></g>
 --- @t0
 # With no debt, __@ti3 the two sides match__
 table | Outside: the shares | Inside: the property
@@ -109,22 +114,31 @@ stack max=150000 The land is worth $150,000
 - @w2 green 90000 __@w2b $90,000__ ;; The gain that waits
 text @w3 A low basis is how the tax law __@w3b* remembers it__
 --- @y0
+# When the land is sold, __@y2b the gain is taxed__
+[left 38]
+image forest-lot 1:1 w=480
+[right]
+table The partnership sells the land | Amount
+- @y1 Price | $150,000
+- @y2 Basis | (60,000)
+- (total) @y2b Gain | $90,000
+--- @y3
 # The value of the land is __@ti2=yellow not the basis__
-table If it sells for $150,000 | Carryover basis | Value as basis
-- @y1 Price | $150,000 | @y3 $150,000
-- @y2 Basis | (60,000) | @y3 ((@y3b=black (150,000)))
-- (total) @y2+0.5 Gain | $90,000 | @y3+0.5 $0
+table If it sells for $150,000 | The right basis | The value as basis
+- @y3 Price | $150,000 | $150,000
+- @y3 Basis | (60,000) | @y3b ((@y3b=black (150,000)))
+- (total) @y3 Gain | $90,000 | @y3c $0
 text @y4 With the value as the basis, __@y4b=yellow the gain would disappear__
 --- @h0
 # The partnership takes over __@ti3 Julia's years, too__
 timeline 2017.4..2030 pad=60
-- @h1 2018.3 March 2018 ;; Julia bought it
+- @h1 2018.2 March 2018 ;; Julia bought it
 - @h2 2026.4 May 2026 ;; She put it in
-- @h3 span green 2018.3..2030 The partnership's holding period
+- @h3 span green 2018.2..2030 The partnership's holding period
 text @h4 It __@h4b* starts in 2018__, and not when she put it in
 ```
 
-So what happened to Julia's gain? [w1] The basis is still $60,000, [w2] and the land is worth [w2b] $90,000 more than that. So the gain isn't gone. [ti1] It waits. [w3] The low basis is how the tax law [w3b] remembers it. [y0] Say that the partnership sells the land one day, [y1] for $150,000. [y2] Take off the basis of $60,000, and the $90,000 is taxed then. [y3] But suppose that somebody had used the value of the land, [y3b] $150,000. Then there's no gain at all, [y4] and that $90,000 [y4b] would disappear. So [ti2] the value is the most tempting wrong answer here. [h0] The partnership takes over one more thing, [ti3] Julia's time. [h1] She bought the land in March 2018, [h2] and gave it to the partnership in May 2026. [h3] For the partnership, the holding period [h4] still [h4b] starts in 2018.
+So what happened to Julia's gain? [w1] The basis is still $60,000, [w2] and the land is worth [w2b] $90,000 more than that. So the gain isn't gone. [ti1] It waits. [w3] The low basis is how the tax law [w3b] remembers it. [y0] Say that the partnership sells the land one day, [y1] for $150,000. [y2] Take off the basis of $60,000, and [y2b] the $90,000 is taxed then. [y3] But suppose that somebody had used the land's value as the basis, [y3b] $150,000. [y3c] Then there's no gain at all, [y4] and that $90,000 [y4b] would disappear. So [ti2] the value is the most tempting wrong answer here. [h0] The partnership takes over one more thing, [ti3] Julia's time. [h1] She bought the land in March 2018, [h2] and gave it to the partnership in May 2026. [h3] For the partnership, the holding period [h4] still [h4b] starts in 2018.
 
 ## What a partner's basis is for (uses)
 
@@ -167,36 +181,36 @@ Now change one fact. Julia's land has [ti1] a mortgage on it, and the partnershi
 ## Working it by hand (hand)
 
 ```screen
-# Julia's outside basis is __@ti1 $35,000__
+# What is Julia's __@ti0 outside basis__?
 bridge h=430 min=0 $
 - @j1 (start) Basis of her land | ((@j1b=black 60000))
 - @j2 The loan leaves her | ((@j2b=black -50000))
 - @j3 Half comes back | ((@j3b +25000))
-- @j4 (total) Outside basis | 35000
+- @j4! (total) Outside basis | ((@ti1+0.2 35000))
 --- @k0
-# Howard's outside basis is __@ti2 $125,000__
+# And what is __@ti9 Howard's__?
 [left 38]
 image howard 1:1 w=500 | @k0 Howard
 [right]
 table Howard | Amount
 - @k1 The cash he put in | $100,000
 - @k2 Half of the loan | ((@k2b 25,000))
-- (total) @k3 Outside basis | $125,000
+- (total) @k3! Outside basis | ((@ti2 $125,000))
 text @k4 He never signed it, but __@k4b* he shares it now__
 --- @l0
 # And inside, __@ti3 nothing moves__
-svg h=470
-<g data-at="l0"><text x="0" y="36" font-weight="500">Outside basis</text><text class="ax" x="0" y="82">After the mortgage</text><icon name="user" x="46" y="146" size="92" /><text x="124" y="188" font-weight="500">Julia's share</text><text x="124" y="238" hl="l4">$35,000</text><icon name="user" x="46" y="326" size="92" /><text x="124" y="368" font-weight="500">Howard's share</text><text x="124" y="418" hl="l4+0.8">$125,000</text></g>
-<g data-at="l0"><rect x="640" y="108" width="900" height="350" rx="18" style="fill:none;stroke:var(--line);stroke-width:3" /><text x="640" y="36" font-weight="500">Inside basis</text><text class="ax" x="640" y="82">After the mortgage</text></g>
-<g data-at="l1"><picture name="farmland" x="850" y="318" width="260" height="190" /><text x="850" y="372" text-anchor="middle" font-weight="500">The land</text><text x="850" y="422" text-anchor="middle" ring="l2b">$60,000</text></g>
-<g data-at="l5"><picture name="cash" x="1310" y="318" width="260" height="190" /><text x="1310" y="372" text-anchor="middle" font-weight="500">The cash</text><text x="1310" y="422" text-anchor="middle">$100,000</text></g>
+svg h=560
+<g data-at="l0"><text x="0" y="36" font-weight="500">Outside basis</text><text class="ax" x="0" y="82">After the mortgage</text><picture name="julia" x="80" y="300" width="160" height="180" /><text x="190" y="210" font-weight="500">Julia's share</text><text x="190" y="260" hl="l4">$35,000</text><picture name="howard" x="80" y="530" width="160" height="180" /><text x="190" y="440" font-weight="500">Howard's share</text><text x="190" y="490" hl="l4+0.8">$125,000</text></g>
+<g data-at="l0"><building x="660" y="124" width="880" height="424" /><text x="660" y="36" font-weight="500">Inside basis</text><text class="ax" x="660" y="82">After the mortgage</text></g>
+<g data-at="l1"><picture name="forest-lot" x="880" y="420" width="260" height="180" /><text x="880" y="470" text-anchor="middle" font-weight="500">The land</text><text x="880" y="520" text-anchor="middle" hl="l2b">$60,000</text></g>
+<g data-at="l5"><picture name="cash" x="1320" y="420" width="240" height="170" /><text x="1320" y="470" text-anchor="middle" font-weight="500">The cash</text><text x="1320" y="520" text-anchor="middle">$100,000</text></g>
 --- @ck
 # Do the two sides __@ti5 still match__?
 table After the mortgage | Outside: the shares | Inside: the property
 - @q1 Julia, and her land | $35,000 | $60,000
 - @q2 Howard, and his cash | 125,000 | 100,000
-- (total) @q3 Total basis | ((@q3b $160,000)) | ((@q3c $160,000))
-text @q4 The lines are different, and __@q4b* the totals are the same__
+- (total) @q3 Total basis | @q3b! ((@q3b+0.2 $160,000)) | @q3c! ((@q3c+0.2 $160,000))
+text @q4! The lines are different, and __@q4b* the totals are the same__
 --- @m0
 # Three wrong answers __@ti4=yellow for Julia__
 table Answer | How somebody gets there | What it forgot
@@ -205,7 +219,7 @@ table Answer | How somebody gets there | What it forgot
 - @m3 $125,000 | $150,000 - $50,000 + $25,000 | __@m3b=yellow* Her basis: this is the value__
 ```
 
-So let's work out Julia's basis by hand. [j1] Start with her basis in the land, [j1b] $60,000. [j2] The whole loan leaves her, so take off [j2b] $50,000. [j3] But she owns half of the partnership that now owes it, so half comes back. Add [j3b] $25,000. [j4] Her outside basis is [ti1] $35,000. [k0] Now do Howard. [k1] He put in $100,000 of cash. [k2] He had no loan, and now he has half of one, so add [k2b] $25,000. [k3] His outside basis is [ti2] $125,000. [k4] It feels strange, because it was Julia's loan. But [k4b] he shares it now. [l0] And what about the inside? The mortgage changed [l4] both partners' bases. [l1] But the partnership's basis in the land was $60,000 without the mortgage, and with it, it's still [l2b] $60,000. So inside, [ti3] nothing moves. [l5] And Howard's cash is just his cash. [ck] Now look at both sides again. Do they [ti5] still match? [q1] Line by line, they don't, [q2] because the partners now share the loan. [q3] But the totals do. The outside is [q3b] $160,000, and so is [q3c] the inside. [q4] That's [q4b] a good way to check your work. [m0] On a question like this, watch out for three wrong answers [ti4] for Julia. [m1] $10,000 takes off the loan, and forgets that [m1b] half comes back. [m2] $60,000 [m2b] forgets the loan. [m3] And $125,000 does all the steps, but it starts with [m3b] the value of the land.
+So let's work out Julia's [ti0] outside basis by hand. [j1] Start with her basis in the land, [j1b] $60,000. [j2] The whole loan leaves her, so take off [j2b] $50,000. [j3] But she owns half of the partnership that now owes it, so half comes back. Add [j3b] $25,000. [j4] Her outside basis is [ti1] $35,000. [k0] Now do [ti9] Howard's. [k1] He put in $100,000 of cash. [k2] He had no loan, and now he has half of one, so add [k2b] $25,000. [k3] His outside basis is [ti2] $125,000. [k4] It feels strange, because it was Julia's loan. But [k4b] he shares it now. [l0] And what about the inside? The mortgage changed [l4] both partners' bases. [l1] But the partnership's basis in the land was $60,000 without the mortgage, and with it, it's still [l2b] $60,000. So inside, [ti3] nothing moves. [l5] And Howard's cash is just his cash. [ck] Now look at both sides again. Do they [ti5] still match? [q1] Line by line, they don't, [q2] because the partners now share the loan. [q3] But the totals do. The outside is [q3b] $160,000, and so is [q3c] the inside. [q4] That's [q4b] a good way to check your work. [m0] On a question like this, watch out for three wrong answers [ti4] for Julia. [m1] $10,000 takes off the loan, and forgets that [m1b] half comes back. [m2] $60,000 [m2b] forgets the loan. [m3] And $125,000 does all the steps, but it starts with [m3b] the value of the land.
 
 ## More debt, and too much debt (more)
 
@@ -230,6 +244,7 @@ text @b4 When a loan is paid back, __@b4b=yellow* both go down__
 [left 38]
 image pinned-loan 1:1 w=480
 [right]
+text @c6 Howard puts in $20,000: __@c6b still half each__
 eq @c1 $60,000 | @c2 - $130,000 | @c3 + $65,000
 eq @c4 **= -$5,000**
 text @c5 But basis __@c5b=yellow* never goes below zero__
@@ -241,7 +256,7 @@ stack max=65000 The loan that she got rid of, less her half: __@f1 $65,000__
 text @f4 Inside, the land __@f4b* still has a basis of $60,000__
 ```
 
-Debt keeps moving after that. Koala Partners [ti4] borrows $80,000 [b1] from a bank, to build [b1b] the tree houses. [b2] Each partner shares half of the new loan, and that's [b2b] $40,000. [n0] Look at what that does. Both bases [ti1] go up. [b3] Julia's goes from $35,000 to $75,000. [b5] Howard's goes from $125,000 to $165,000. [b4] And when the partnership pays a loan back, [b4b] both go down. [c0] But now go back to the start, and make the mortgage on the land [ti2] a lot bigger, $130,000. [c1] Julia has her $60,000. [c2] Take off $130,000, [c3] and add back her half, $65,000. [c4] That would be $5,000 below zero, [c5] and basis [c5b] never goes below zero. [f0] So look at it this way. She got rid of a loan of $130,000, and took back half, so it's as if she got [f1] $65,000 of cash. [f2] The first $60,000 uses up her basis. [f3] The last [f3b] $5,000 is [ti3] a gain, and it's taxed now. [f4] And the inside basis? [f4b] It's still $60,000.
+Debt keeps moving after that. Koala Partners [ti4] borrows $80,000 [b1] from a bank, to build [b1b] the tree houses. [b2] Each partner shares half of the new loan, and that's [b2b] $40,000. [n0] Look at what that does. Both bases [ti1] go up. [b3] Julia's goes from $35,000 to $75,000. [b5] Howard's goes from $125,000 to $165,000. [b4] And when the partnership pays a loan back, [b4b] both go down. [c0] But now go back to the start, and make the mortgage on the land [ti2] a lot bigger, $130,000. [c6] Howard puts in only $20,000 this time, so it's [c6b] still half each. [c1] Julia has her $60,000. [c2] Take off $130,000, [c3] and add back her half, $65,000. [c4] That would be $5,000 below zero, [c5] and basis [c5b] never goes below zero. [f0] So look at it this way. She got rid of a loan of $130,000, and took back half, so it's as if she got [f1] $65,000 of cash. [f2] The first $60,000 uses up her basis, down to zero. [f3] The last [f3b] $5,000 is [ti3] a gain, and it's taxed now. [f4] And the inside basis? [f4b] It's still $60,000.
 
 ## When a partner puts in work (work)
 
@@ -261,17 +276,25 @@ table | Julia | Gloria
 - @r1 Puts in | Land | @r1b __@r1c=yellow Work__
 - @r2 Income today | @r2 $0 | @r2b ((@r2c $20,000))
 - @r3 What kind | @r3 None | @r3 __@r3b=yellow* Ordinary income__
-text @r4 It is __@r4b* as if she was paid in cash__
+--- @r4
+# It is __@r4b as if she was paid in cash__
+[left 38]
+image cash 1:1 w=460
+[right]
+big @v1 When does she have // __@v1b that income__?
+list plain
+- @v0 When her share is __@v0b* fully vested__
+- @v5 Then nobody can __@v5b take it back__
 --- @vv
 # What is __@ti4 Gloria's outside basis__?
 [left 38]
 image gloria 1:1 w=500
 [right]
-big @v1 It starts when her share // is __@v1b* fully vested__
 table Gloria's outside basis | Amount
 - @v2 Her ordinary income | $20,000
 - @v3 10% of the mortgage | ((@v3b 5,000))
-- (total) @v4 Outside basis | $25,000
+- (total) @v4! Outside basis | $25,000
+text @v3 With 10% of the partnership, // she __@v3c* shares 10% of its debt__
 --- @p0
 # What kind of share __@ti3 did she get__?
 buckets h=200
@@ -280,10 +303,10 @@ buckets h=200
   - @p1d Taxed now, __@p1e=yellow* at its value__
 - @p2 ![coins] A profits interest
   - @p2b A share of __@p2c future profits only__
-  - @p2d Generally __@p2e* not taxed yet__
+  - @p2d Generally __@p2e* not taxed now__
 ```
 
-The last partner is Gloria. [gl] She designs [ti1] and builds the tree houses, and she doesn't ask for cash. She gets a share. [g2] Go back to the $50,000 mortgage, before the bank loan. [g3] What the partnership has is worth $200,000. [g4] Gloria gets 10% of it, so her share is worth [g4b] $20,000. [r0] Is she taxed? Everything until now was a rule for property, and work is [ti2] not property. [r1] Julia put in land, [r2] so she has no income. [r1b] Gloria put in [r1c] work, [r2b] so she has [r2c] $20,000 of [r3] [r3b] ordinary income. [r4] It's as if the partnership had [r4b] paid her in cash. [vv] She has that income [v1] when the share is [v1b] fully vested, which means that nobody can take it back. And [ti4] her outside basis? [v2] It starts with that $20,000, [v3] and then she adds her share of the mortgage, [v3b] $5,000. [v4] So it's $25,000. [p0] One more question, though. What kind of share [ti3] did she get? [p1] [p1b] A share of [p1c] what's there today is a capital interest, [p1d] and that's [p1e] taxed at its value. [p2] [p2b] A share of only [p2c] the future profits is a profits interest, [p2d] and that's generally [p2e] not taxed when she gets it.
+The last partner is Gloria. [gl] She designs [ti1] and builds the tree houses, and she doesn't ask for cash. She gets a share. [g2] Go back to the $50,000 mortgage, before the bank loan. [g3] What the partnership has is worth $200,000. [g4] Gloria gets 10% of it, so her share is worth [g4b] $20,000. [r0] Is she taxed? Everything until now was a rule for property, and work is [ti2] not property. [r1] Julia put in land, [r2] so she has no income. [r1b] Gloria put in [r1c] work, [r2b] so she has [r2c] $20,000 of [r3] [r3b] ordinary income. [r4] It's as if the partnership had [r4b] paid her in cash. [v1] And when does she have [v1b] that income? [v0] When the share is [v0b] fully vested, [v5] which means that nobody can [v5b] take it back. [vv] So what's [ti4] her outside basis? [v2] It starts with that $20,000. [v3] And with 10% of the partnership, she now [v3c] shares 10% of its debt. So she adds [v3b] $5,000 of the mortgage. [v4] That makes $25,000. [p0] One more question, though. What kind of share [ti3] did she get? [p1] Hers is a capital interest, [p1b] a share of [p1c] what's there today. [p1d] That's [p1e] taxed at its value. [p2] A profits interest is different. [p2b] It's a share of [p2c] future profits only, [p2d] and it's generally [p2e] not taxed when a partner gets it.
 
 ## The rules on one screen (recap)
 
@@ -295,7 +318,7 @@ recap
 - @z3 :trees: Inside basis | __@z3b* The old basis__, and the old holding period
 - @z4 :banknote: Debt | Moves a partner's basis __@z4b* like cash__
 - @z5 :circle-alert: Too much debt | Basis stops at $0, and __@z5b=yellow* the rest is gain__
-- @z6 :hammer: Work for a share | __@z6b=yellow* Ordinary income__, at its value
+- @z6 :hammer: Work for a capital interest | __@z6b=yellow* Ordinary income__, at its value
 ```
 
 So here it is, [ti1] step by step. [z1] When property goes in for a share, there's generally [z1b] no gain and no loss. [z2] The partner's outside basis is the old basis, less the loan that left, [z2b] plus a share of the partnership's debts. [z3] The inside basis is [z3b] the old basis, and the old holding period comes with it. [z4] Debt moves a partner's basis [z4b] like cash. [z5] If too much debt leaves, the basis stops at zero, and [z5b] the rest is a gain. [z6] And work for a capital interest is [z6b] ordinary income.

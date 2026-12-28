@@ -39,7 +39,7 @@ list plain
 small Wisconsin Department of Revenue v. Wrigley, // U.S. Supreme Court, 1992
 ```
 
-Nexus is [ti1] enough of a tie between a business and a state. [can] With a tie, the state [can2] can tax the business, even one based somewhere else. [cannot] Without one, [cannot2] it can't. Here's how little it can take. [wr] In the 1970s, Wrigley, the gum company, sold gum in Wisconsin [ti2] from its office in Chicago. [none] It had [none2] no buildings in the state. [ask] Its salespeople went from store to store, and [ask2] asked for orders. [chi] Chicago [chi2] approved them, [shp] and [shp2] the gum was shipped from outside Wisconsin. [stl] But while the salespeople were in a store, they did one more thing. If the gum on the shelf [ti3] was stale, [stl2] they swapped it for fresh gum, for free. [ct] In 1992, the Supreme Court said that Wisconsin [ct2] could tax Wrigley's income. [old] And that stale gum was [old2] one of the reasons. [title] In this video, we'll see [tie] what makes a tie, [wayfair] how Wayfair changed the rule for sales tax, and [shield] which law protects a seller from income tax. Then we'll [trips] send a company across a state line, and [gum] find out why the gum mattered.
+Nexus is [ti1] enough of a tie between a business and a state. [can] With a tie, the state [can2] can tax the business, even one based somewhere else. [cannot] Without one, [cannot2] it can't. And sometimes, one small thing decides it. [wr] In the 1970s, Wrigley, the gum company, sold gum in Wisconsin [ti2] from its office in Chicago. [none] It had [none2] no buildings in the state. [ask] Its salespeople went from store to store, and [ask2] asked for orders. [chi] Chicago [chi2] approved them, [shp] and [shp2] the gum was shipped from outside Wisconsin. [stl] But the salespeople also did something else. If the gum on a store's shelf [ti3] was stale, [stl2] they swapped it for fresh gum, for free. [ct] In 1992, the Supreme Court said that Wisconsin [ct2] could tax Wrigley's income. [old] And that stale gum was [old2] one of the reasons. [title] In this video, we'll see [tie] what makes a tie, [wayfair] how Wayfair changed the rule for sales tax, and [shield] which law protects a seller from income tax. Then we'll [trips] send a company across a state line, and [gum] find out why the gum mattered.
 
 ## What makes a tie (tie)
 
@@ -94,7 +94,7 @@ logo wayfair
 [left 38]
 image laptop 1:1 w=470
 [right]
-big "[O]ne of the best things about // buying through Wayfair is that we // __@ad2=line do not have to charge sales tax__."
+big "One of the best things about // buying through Wayfair is that we // __@ad2=line do not have to charge sales tax__."
 text @old The old rule: a state __@old2 needed a seller // to be there__
 small Wayfair's advertising, quoted in // South Dakota v. Wayfair, 2018
 --- @law
@@ -174,15 +174,15 @@ svg h=600
 <path data-at="work" d="M690 20c-14 24 14 48 0 72s14 48 0 72s14 48 0 72s14 48 0 72s14 48 0 72s14 48 0 72s14 48 0 72s14 48 0 72" fill="none" stroke="var(--quiet)" stroke-width="3" />
 <text class="ax" x="740" y="44" data-at="work">State B</text>
 <road y="180" from="370" to="940" around="690" data-at="r1" />
-<g data-at="r1"><picture name="canoe-repair" x="1070" y="300" width="250" height="240" /><text x="1230" y="172" hl="r1b">Repairs a canoe</text></g><g data-at="r1c"><text class="ax" x="1230" y="222" hl="r1d=yellow">A service</text></g>
+<g data-at="r1"><picture name="canoe-repair" x="1070" y="300" width="250" height="240" /><text x="1230" y="172" hl="r1b">Repairs canoes</text></g><g data-at="r1c"><text class="ax" x="1230" y="222" hl="r1d=yellow">A service</text></g>
 <road y="450" from="370" to="940" around="690" data-at="r2" />
 <g data-at="r2"><picture name="canoe-rack" x="1070" y="570" width="250" height="240" /><text x="1230" y="442" hl="r2b">Stores canoes</text></g><g data-at="r2c"><text class="ax" x="1230" y="492" hl="r2d=yellow">Filled inside the state</text></g>
 --- @lose
-# One repair, and __@ti4 the protection is gone__
+# With repairs, __@ti4 the protection is gone__
 stack max=100 All of Kodiak Inc.'s business income
 - @shr green 30 __@shr2* State B's share__
 - @shr+0.6 gray 70 The rest
-text @onl Not only __@onl2=yellow what the repair earned__
+text @onl Not only __@onl2=yellow what the repairs earned__
 --- @move
 # One employee __@ti5 moves to State C__
 [left 38]
@@ -195,7 +195,7 @@ list plain
 - @tax2 So State C can tax its share, too
 ```
 
-Let's try it on a company. [kod] Kodiak [ti1] makes canoes in State A, and it sells them to summer camps in State B. [over] This year, it sells [over2] $700,000 there, [lin] and State B's line is [lin2] $500,000. [so] So [so2] there's a tie, from the sales alone. Does the federal law protect Kodiak? [safe] It depends on what Kodiak does there. [m1] It sends [m1b] a salesperson, to ask the camps for orders. That's protected. [m2] The orders are approved in State A, and [m2b] a shipping company brings the canoes. Still protected. [m3] It pays for [m3b] radio ads in State B. That's fine, too, because an ad is one more way [ti2] to ask for orders. [work] Now it does [ti3] something else. [r1] It sends somebody to [r1b] repair a canoe. [r1c] That isn't asking for an order. It's [r1d] a service. [r2] Or it [r2b] keeps some canoes in State B, to deliver them faster. [r2c] Now the orders are filled [r2d] from inside the state. [lose] Either one, and [ti4] the protection is gone. And State B taxes [shr] [shr2] its share of all of Kodiak's business income, [onl] not only [onl2] what the repair earned. [move] Now an easy one to miss. Somebody who designs canoes for Kodiak [ti5] moves to State C, [hom] and [hom2] works from home. That's an employee in the state, so there's [hom3] a tie. [des] And designing canoes [des2] isn't asking for orders, so the federal law doesn't help. [tax2] State C can tax Kodiak, too.
+Let's try it on a company. [kod] Kodiak [ti1] makes canoes in State A, and it sells them to summer camps in State B. [over] This year, it sells [over2] $700,000 there, [lin] and State B's line is [lin2] $500,000. [so] So [so2] there's a tie, from the sales alone. Does the federal law protect Kodiak? [safe] It depends on what Kodiak does there. [m1] It sends [m1b] a salesperson, to ask the camps for orders. That's protected. [m2] The orders are approved in State A, and [m2b] a shipping company brings the canoes. Still protected. [m3] It pays for [m3b] radio ads in State B. That's fine, too, because an ad is one more way [ti2] to ask for orders. [work] Now it does [ti3] something else. [r1] It sends people to [r1b] repair canoes. [r1c] That isn't asking for an order. It's [r1d] a service. [r2] Or it [r2b] keeps some canoes in State B, to deliver them faster. [r2c] Now the orders are filled [r2d] from inside the state. [lose] Either one, and [ti4] the protection is gone. And State B taxes [shr] [shr2] its share of all of Kodiak's business income, [onl] not only [onl2] what the repairs earned. [move] Now an easy one to miss. Somebody who designs canoes for Kodiak [ti5] moves to State C, [hom] and [hom2] works from home. That's an employee in the state, so there's [hom3] a tie. [des] And designing canoes [des2] isn't asking for orders, so the federal law doesn't help. [tax2] State C can tax Kodiak, too.
 
 ## Why the gum mattered (gum)
 
@@ -208,7 +208,7 @@ image law-scale 1:1 w=460
 big @qq Would the company want it done // __@qq2* even without a sales force__?
 list plain
 - @no No: it is only __@no2 part of asking // for orders__, so it is protected
-- @yes Yes: it is __@yes2=yellow a job of its own__, // and it is not
+- @yes Yes: it is __@yes2=yellow a job of its own__, // so it is not protected
 --- @jobs
 # What Wrigley's people did in Wisconsin
 logo wrigley
@@ -223,14 +223,14 @@ table The job | Done even without a sales force?
 logo wrigley
 buckets
 - @sm Wrigley's own count
-  - @sm2 Gum sold from the cars was // ((@pct 0.00007%)) of its sales there
+  - @sm2 Gum sold from the cars: only // __@pct several hundred dollars__ a year
 - @tog The Court
   - @tog2 It took __@three* the three jobs together__
   - @tog3 Together, they were __@enough* enough__
 small Wisconsin Department of Revenue v. Wrigley, U.S. Supreme Court, 1992
 ```
 
-So why did a little gum matter? The Court looked at each thing that Wrigley's people did there, and asked [ti1] one question. You can use it on the exam. [qq] Would the company want this done [qq2] even if it had no sales force? [no] If the answer's no, it's only [no2] part of asking for orders, and it's protected. [yes] If it's yes, it's [yes2] a job of its own, and it isn't. [jobs] So take Wrigley's list. [g1] A company car and [g1c] free samples [g1b] are only there to get orders, so they're protected. [g2] So is [g2c] training the salespeople. [g2b] [g3] But a gum company doesn't want [g3c] stale gum on the shelf, whoever takes it off. [g3b] That's [g3d] a job of its own. [g4] The salespeople also [g4c] sold a little gum from their cars. [g4b] [g4d] That wasn't protected, [g5] and neither was [g5c] storing gum in the state [g5b] for [g5d] those two jobs. [small] Wrigley said that it was all [ti2] too small to matter. [sm] [sm2] By its own count, the gum sold from the cars was [pct] less than one ten-thousandth of 1% of its sales there. [tog] But the Court [tog2] took [three] the three jobs together, [tog3] and together, they were [enough] enough.
+So why did a little gum matter? The Court looked at each thing that Wrigley's people did there, and asked [ti1] one question. You can use it on the exam. [qq] Would the company want this done [qq2] even if it had no sales force? [no] If the answer's no, it's only [no2] part of asking for orders, and it's protected. [yes] If it's yes, it's [yes2] a job of its own, and it's not protected. [jobs] So take Wrigley's list. [g1] A company car and [g1c] free samples [g1b] are only there to get orders, so they're protected. [g2] So is [g2c] training the salespeople. [g2b] [g3] But a gum company doesn't want [g3c] stale gum on the shelf, whoever takes it off. [g3b] That's [g3d] a job of its own. [g4] The salespeople also [g4c] sold a little gum from their cars. [g4b] [g4d] That wasn't protected, [g5] and neither was [g5c] storing gum in the state [g5b] for [g5d] those two jobs. [small] Wrigley said that it was all [ti2] too small to matter. [sm] [sm2] By its own count, the gum sold from the cars came to only [pct] several hundred dollars a year. [tog] But the Court [tog2] took [three] the three jobs together, [tog3] and together, they were [enough] enough.
 
 ## One company, two answers (both)
 

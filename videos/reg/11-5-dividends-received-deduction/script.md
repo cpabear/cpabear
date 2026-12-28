@@ -42,11 +42,11 @@ logo berkshire-hathaway | @ko coca-cola
 columns h=330 max=26
 - @ko green Coca-Cola | ((@kob 9.3%))
 - @ax green American Express | ((@axb 22.1%))
-text @b3 One of them is __@b3b on the other side of a line__
+text @b3 They are __@b3b on different sides of a line__
 small Berkshire Hathaway, 2025 shareholder letter: shares owned at the end of 2025
 ```
 
-When a corporation gets a dividend from another corporation, it can usually deduct part of it. That's called [ti1] the dividends-received deduction. [h1] So one corporation [h1b] owns stock in another. [h2] It gets [h2b] a dividend. [h3] And on its tax return, it [h3b] deducts part of it, or even all of it. [h4] It's also called [h4b] the DRD. [ch] Why does it exist? Because without it, one profit is taxed [ti2] again and again. [c1] Say that a dairy earns [c1b] $100. It pays 21% in tax, [c2] which leaves [c2b] $79. That goes to its owner, another corporation. After 21% again, [c3] there's [c3b] about $62. [c4] And if a third corporation owns that one, [c4b] about $49 is left. [c5] And [ti4] no person has any of it yet. In the end, a dividend goes [c5a] to people, [c5b] and [c5c] they pay tax on it, too. [c6] So the deduction cuts [c6b] the tax in between. [bk] How much can you deduct? It depends on how much of the company you own. Take Berkshire Hathaway, and [ti3] two of the companies that it owns part of. At the end of 2025, [ko] it owned [kob] 9.3% of Coca-Cola, [ax] and [axb] 22.1% of American Express. [b3] And those two are [b3b] on different sides of a line. [title] In this video, we'll go through [rows] the three percentages, and see [saves] what one of them saves. Then we'll meet [limit] a limit, and [order] the income that it uses. We'll run [years] three different years, and see [picture] the strange thing that happens in between. After that come [hold] the days that you have to own the stock, and [other] dividends that don't count.
+When a corporation gets a dividend from another corporation, it can usually deduct part of it. That's called [ti1] the dividends-received deduction. [h1] So one corporation [h1b] owns stock in another. [h2] It gets [h2b] a dividend. [h3] And on its tax return, it [h3b] deducts part of it, or even all of it. [h4] It's also called [h4b] the DRD. [ch] Why does it exist? Because without it, one profit is taxed [ti2] again and again. [c1] Say that a dairy earns [c1b] $100. It pays 21% in tax, [c2] which leaves [c2b] $79. That goes to its owner, another corporation. After 21% again, [c3] there's [c3b] about $62. [c4] And if a third corporation owns that one, [c4b] about $49 is left. [c5] And [ti4] no person has any of it yet. In the end, a dividend goes [c5a] to people, [c5b] and [c5c] they pay tax on it, too. [c6] So the deduction cuts [c6b] the tax in between. [bk] How much can you deduct? It depends on how much of the company you own. Take Berkshire Hathaway, and two of the companies that [ti3] it owns part of. At the end of 2025, [ko] it owned [kob] 9.3% of Coca-Cola, [ax] and [axb] 22.1% of American Express. [b3] And those two are [b3b] on different sides of a line. [title] In this video, we'll go through [rows] the three percentages, and see [saves] what one of them saves. Then we'll meet [limit] a limit, and [order] the income that it uses. We'll run [years] three different years, and see [picture] the strange thing that happens in between. After that come [hold] the days that you have to own the stock, and [other] dividends that don't count.
 
 ## How much do you own? (rows)
 
@@ -79,7 +79,7 @@ small Berkshire Hathaway, 2025 shareholder letter
 image insurance 1:1 w=460
 [right]
 logo berkshire-hathaway
-text Many of Berkshire's insurance companies // hold stock like this
+text It holds these shares through // other companies, many of them insurers
 text @bnb Insurers have __@bnc extra rules__
 --- @pd
 # Panda Industries __@ti3 makes chocolate__
@@ -100,12 +100,12 @@ list plain
 - @p4 Panda Industries deducts __@p2c* all $10,000__
 ```
 
-There are [ti1] three rows. [r1] If you own less than 20% of the corporation, you deduct [r1b] 50% of the dividend. [r2] From 20% up to less than 80%, it's [r2b] 65%. [r3] And at 80% or more, when the two are in one affiliated group, it's [r3b] 100%. So the dividend isn't taxed at all. [r4] In each row, the dividend has to come from [r4b] a domestic corporation. [ed] The exam likes [ti4] the two edges. [d1] At 19%, you deduct half. [d2] At exactly 20%, it's [d2b] 65%. 79% is still in that row, [d4] and at exactly 80%, inside one group, it's [d4b] all of it. [d5] So at the edge, you're [d5b] in the higher row. [bt] Now look at [ti2] what the table gives for Berkshire's dividends in 2025. [k1] Coca-Cola paid it $816 million. 9.3% is in the [k2] 50% row, so that's [k3] $408 million. [a1] American Express paid it $479 million. 22.1% is in the [a2] 65% row, and that's [a3] about $311 million. [bn] What it really deducted [ti5] can differ. Many of its insurance companies hold stock like this, [bnb] and insurers have [bnc] extra rules. [pd] Now for our own example. This is Panda Industries, and [ti3] it makes chocolate. [p1] It owns [p1b] 30% of Kodiak, the dairy that sells it milk. So that's [p1c] 65%. [p2] It also owns [p2b] 90% of Cub. [p3] Cub prints its boxes, and pays it a dividend of [p3b] $10,000. They're in one group, [p4] so Panda deducts [p2c] all of it, and [ti6] there's no tax on it at all.
+There are [ti1] three rows. [r1] If you own less than 20% of the corporation, you deduct [r1b] 50% of the dividend. [r2] From 20% up to less than 80%, it's [r2b] 65%. [r3] And at 80% or more, when the two are in one affiliated group, it's [r3b] 100%. So the dividend isn't taxed at all. [r4] In each row, the dividend has to come from [r4b] a domestic corporation. [ed] The exam likes [ti4] the two edges. [d1] At 19%, you deduct half. [d2] At exactly 20%, it's [d2b] 65%. 79% is still in that row, [d4] and at exactly 80%, inside one group, it's [d4b] all of it. [d5] So at the edge, you're [d5b] in the higher row. [bt] Now look at [ti2] what the table gives for Berkshire's dividends in 2025. [k1] Coca-Cola paid it $816 million. 9.3% is in the [k2] 50% row, so that's [k3] $408 million. [a1] American Express paid it $479 million. 22.1% is in the [a2] 65% row, and that's [a3] about $311 million. [bn] What it really deducted [ti5] can differ. Berkshire holds these shares through other companies, many of them insurers, [bnb] and insurers have [bnc] extra rules. [pd] Now for our own example. This is Panda Industries, and [ti3] it makes chocolate. [p1] It owns [p1b] 30% of Kodiak, the dairy that sells it milk. So that's [p1c] 65%. [p2] It also owns [p2b] 90% of Cub. [p3] Cub prints its boxes, and pays it a dividend of [p3b] $10,000. They're in one group, [p4] so Panda deducts [p2c] all of it, and [ti6] there's no tax on it at all.
 
 ## What does 65% save? (saves)
 
 ```screen
-# Kodiak Corp. pays Panda Industries __@ti1 $80,000__
+# Kodiak Corp. __@ti1 pays Panda Industries__ $80,000
 [left 40]
 image milk-dividend 1:1 w=520
 [right]
@@ -114,7 +114,7 @@ table The dividend | 2026
 - @s2 The deduction, 65% | ((@s2b (52,000)))
 - (total) @s3 What is taxed | ((@s3b $28,000))
 --- @tx
-# The tax drops to __@ti2 7.35%__ of the dividend
+# The tax __@ti2 drops__ to 7.35% of the dividend
 columns h=330 max=17000 $
 - @x1 gray Tax with no deduction | ((@x1b=black 16800))
 - @x2 green Tax on what is left | ((@x2b 5880))
@@ -130,12 +130,12 @@ list plain
 - @o3 So it is __@o3b* a permanent difference__
 ```
 
-So what does that save? In 2026, Kodiak pays Panda [s1] a dividend of [s1b] [ti1] $80,000. [s2] The deduction is 65% of that, [s2b] $52,000. [s3] So only [s3b] $28,000 is taxed. [tx] At 21%, the tax on the whole dividend would have been [x1] [x1b] $16,800. [x2] Now it's [x2b] $5,880. [x3] Divide that by the dividend, [x4] and Panda pays [x4b] [ti2] 7.35%, not 21%. [bo] This deduction is only [ti3] on the tax return. [o1] On the books, there's [o1b] no such thing. [o2] And that gap never turns around in a later year, [o3] so it's [o3b] a permanent difference.
+So what does that save? In 2026, Kodiak [ti1] pays Panda [s1] a dividend of [s1b] $80,000. [s2] The deduction is 65% of that, [s2b] $52,000. [s3] So only [s3b] $28,000 is taxed. [tx] At 21%, the tax on the whole dividend would have been [x1] [x1b] $16,800. [x2] With it, the tax [ti2] drops all the way to [x2b] $5,880. [x3] Divide that by the dividend, [x4] and Panda pays [x4b] 7.35%, not 21%. [bo] This deduction is only [ti3] on the tax return. [o1] On the books, there's [o1b] no such thing. [o2] And that gap never turns around in a later year, [o3] so it's [o3b] a permanent difference.
 
 ## The limit, and when it goes away (limit)
 
 ```screen
-# A bad year can __@ti1=yellow cut the deduction__
+# A weak year can __@ti1=yellow cut the deduction__
 [left 38]
 image trend 1:1 w=460
 [right]
@@ -144,25 +144,25 @@ list plain
 - @m2 So a year with __@m2b little income__ // gets a smaller deduction
 - @m3 But there is __@m3b* one way out__
 --- @fk
-# Two questions __@ti2 decide the amount__
+# __@ti2 Two questions__ decide the amount
 fork
 - @f1 Is the full deduction __@f1b more than the limit__? | @f1n No > __@f1c Deduct it in full__
 - @f2 Would it leave __@f2b income, not a loss__? | @f2n No > __@f2c* Deduct it in full__
 - @f3 (end) __@f3b=yellow Deduct only the limit__
 --- @lm
-# Each row is limited by __@ti3 its own percentage__
+# The limit uses __@ti3 the row's own percentage__
 table You own | The limit
 - @l1 Less than 20% | __@l1b 50% of taxable income__
 - @l2 20%, up to less than 80% | __@l2b 65% of taxable income__
 - @l3 80% or more, in one affiliated group | __@l3b* No limit__
 ```
 
-But there's a limit. In [ti1] a bad year, the deduction can shrink. [m1] At 65%, it can't be more than [m1b] 65% of the corporation's taxable income. [m2] So a year with [m2b] very little income gets a smaller deduction. [m3] But there's [m3b] one way out. [fk] Here's how it works. [ti2] Ask two questions. [f1] First, is the full deduction [f1b] more than the limit? [f1n] If it isn't, you [f1c] deduct it in full, and you're done. [f2] If it is, take the full deduction anyway, just to see what happens. Would it leave [f2b] some income, and not a loss? [f2n] If it makes a loss, the limit goes away. You [f2c] deduct it in full. [f3] If there's still income, you [f3b] deduct only the limit. [lm] And [ti3] each row uses its own percentage. [l1] For the 50% row, the limit is [l1b] 50% of taxable income. [l2] For the 65% row, it's [l2b] 65%. [l3] And inside a group, there's [l3b] no limit at all.
+But there's a limit. In a weak year, the deduction can [ti1] shrink. [m1] At 65%, it can't be more than [m1b] 65% of the corporation's taxable income. [m2] So a year with [m2b] very little income gets a smaller deduction. [m3] But there's [m3b] one way out. [fk] Here's how it works. Ask [ti2] two questions. [f1] First, is the full deduction [f1b] more than the limit? [f1n] If it isn't, you [f1c] deduct it in full, and you're done. [f2] If it is, take the full deduction anyway, just to see what happens. Would it leave [f2b] some income, and not a loss? [f2n] If it makes a loss, the limit goes away. You [f2c] deduct it in full. [f3] If there's still income, you [f3b] deduct only the limit. [lm] And the limit uses [ti3] the row's own percentage. [l1] For the 50% row, the limit is [l1b] 50% of taxable income. [l2] For the 65% row, it's [l2b] 65%. [l3] And inside a group, there's [l3b] no limit at all.
 
 ## Which income goes in the limit? (order)
 
 ```screen
-# The limit uses income __@ti1 partway down__
+# The limit uses income __@ti1 partway down the return__
 [left 38]
 image ladder 1:1 w=460
 [right]
@@ -178,7 +178,7 @@ table Panda Industries | No gift | A gift
 - (total) @g4 The limit, 65% | ((@g4a=black $49,400)) | ((@g4b $46,800))
 ```
 
-Which income goes in that limit? It's a number [ti1] partway down the return. [i1] The expenses are already off, and so is [i3b] the deduction for a gift to charity. [j1] Two things aren't off yet. One is [j2b] the dividends-received deduction itself. The other is [j3b] a loss from another year, either an old operating loss, or a capital loss that's carried back. [gg] So [ti2] a gift can lower the limit. [g1] Say that Panda has $76,000 of income before both deductions. [g4a] With no gift, the limit is $49,400. [g2] But if it deducts a gift of [g2b] $4,000, [g3] the income for the limit is [g3b] $72,000, [g4] and 65% of that is [g4b] $46,800.
+Which income goes in that limit? It's a number [ti1] partway down the return. [i1] The expenses are already off, and so is [i3b] the deduction for a gift to charity. [j1] Two things aren't off yet. One is [j2b] the dividends-received deduction itself. The other is [j3b] a loss from another year, either an old operating loss, or a capital loss that's carried back. [gg] So a gift can [ti2] lower the limit. [g1] Say that Panda has $76,000 of income before both deductions. With no gift, the limit is [g4a] $49,400. [g2] But if it deducts a gift of [g2b] $4,000, [g3] the income for the limit is [g3b] $72,000, [g4] and 65% of that is [g4b] $46,800.
 
 ## Three years with the same dividend (years)
 
@@ -193,7 +193,7 @@ list plain
 - @z3 Panda Industries gives // __@z3b nothing to charity__
 - @z4 Only its __@z4b* chocolate business__ changes
 --- @aa
-# A good year: __@ti1 the full deduction__
+# __@ti1 A good year__: the full deduction
 stack max=130000 Income before the DRD: $120,000
 - @a1 green 40000 __@a1b $40,000__ ;; Chocolate
 - @a2 gray 80000 __@a3b=black $80,000__ ;; The dividend
@@ -222,7 +222,7 @@ table Panda Industries | Bad year
 text @c6 The limit would be 65% of $50,000, or __@c6b $32,500__
 ```
 
-Let's run [ti0] three years. [z1] The dividend is [z1b] $80,000 each time, [z2] so the full deduction is [z2b] $52,000. [z3] Panda gives [z3b] nothing to charity. [z4] Only the money from its [z4b] chocolate changes. [aa] Start with a good year. [a1] The chocolate makes [a1b] $40,000, [a2] and the dividend is [a3b] $80,000. That's $120,000 of income. [a4] The limit is 65% of that, [a4a] [a4b] $78,000. [a5] The deduction is less, so Panda [ti1] [a5b] deducts all $52,000. [bb] Now a weak year. [b1] The chocolate loses [b1b] $10,000, so with the dividend, there's [b3b] $70,000. [b6] The limit is 65% of that, [b6b] $45,500. [b7] The full deduction is [b7b] $52,000, so it's [ti2] over the limit. [bt2] Now for the second question. What if Panda [ti5] tried the full deduction? [b4] Take off [b4b] $52,000, [b5] and it would still have [b5b] $18,000 of income. [b8] There's no loss, so [b8b] the limit stays. Panda deducts [b4c] $45,500, and it's taxed on [b5c] $24,500. [cc] And now a bad year. [c1] The chocolate loses [c1b] $30,000, [c2] so with the dividend, there's $50,000. [c6] The limit would be [c6b] $32,500. [c4] But try the full [c4b] $52,000. [c5] It makes [c5b] a loss of $2,000. So [ti3] the limit goes away, and Panda deducts all of it.
+Let's run [ti0] three years. [z1] The dividend is [z1b] $80,000 each time, [z2] so the full deduction is [z2b] $52,000. [z3] Panda gives [z3b] nothing to charity. [z4] Only the money from its [z4b] chocolate changes. [aa] Start with [ti1] a good year. [a1] The chocolate makes [a1b] $40,000, [a2] and the dividend is [a3b] $80,000. That's $120,000 of income. [a4] The limit is 65% of that, [a4a] [a4b] $78,000. [a5] The deduction is less, so Panda [a5b] deducts all $52,000. [bb] Now a weak year. [b1] The chocolate loses [b1b] $10,000, so with the dividend, there's [b3b] $70,000. [b6] The limit is 65% of that, [b6b] $45,500. [b7] The full deduction is [b7b] $52,000, so it's [ti2] over the limit. [bt2] Now for the second question. What if Panda [ti5] tried the full deduction? [b4] Take off [b4b] $52,000, [b5] and it would still have [b5b] $18,000 of income. [b8] There's no loss, so [b8b] the limit stays. Panda deducts [b4c] $45,500, and it's taxed on [b5c] $24,500. [cc] And now a bad year. [c1] The chocolate loses [c1b] $30,000, [c2] so with the dividend, there's $50,000. [c6] The limit would be [c6b] $32,500. [c4] But try the full [c4b] $52,000. [c5] It makes [c5b] a loss of $2,000. So [ti3] the limit goes away, and Panda deducts all of it.
 
 ## Why a worse year can deduct more (picture)
 
@@ -243,14 +243,14 @@ chart h=540 x=0..130000 y=0..60000:20000 $ xt="0 0, 52000 $52K, 80000 $80K, 1200
 - @g5 dot dark 120000,52000 at=108000,41000 ;; Good year
 small @gp Income before the DRD, along the bottom
 --- @one
-# One dollar can cost __@ti3=yellow $18,200__
+# One more dollar can cut the DRD by __@ti3=yellow $18,200__
 table Income before the DRD | $51,999 | $52,000
 - @n1 The full deduction makes a loss? | ((@n1b Yes)) | ((@n1c No))
 - @n2 So the deduction is | ((@n2b=black $52,000)) | ((@n2c $33,800))
 text @n3 On the exam, __@n3b* try the full amount__ before you use the limit
 ```
 
-Look at those [ti1] next to each other. [d1] The good year deducts [d1b] $52,000. [d2] The weak year, [d2b] $45,500. [d3] And the bad year is back to [d3b] $52,000. [d4] The dividend was the same [d4b] all three times. [gp] Here's every year at once. The income before the deduction runs from left to right. [g1] On the left, the full deduction makes a loss, so there's no limit. [g3] That's [g3b] the bad year. [g2] Then, at $52,000, the deduction [ti2] drops, because now there's no loss. It climbs back as the income grows. [g4] The [g4b] weak year is on that slope. [g5] The good year is far to the right. From $80,000 on, the limit doesn't matter. [one] So [ti3] one dollar can change a lot. [n1] At $51,999, the full deduction [n1b] makes a loss, [n2] and Panda deducts [n2b] $52,000. At exactly $52,000, [n1c] it doesn't, and the deduction is [n2c] $33,800. [n3] So on the exam, [n3b] try the full amount before you use the limit.
+Look at those next to each other. [d1] The good year deducts [d1b] $52,000. [d2] The weak year, [d2b] $45,500. [d3] And the bad year is back to [d3b] $52,000. So a worse year got [ti1] a bigger deduction. [d4] And the dividend was the same [d4b] all three times. [gp] Here's every year at once. The income before the deduction runs from left to right. [g1] On the left, the full deduction makes a loss, so there's no limit. [g3] That's [g3b] the bad year. [g2] Then, at $52,000, the deduction [ti2] drops, because now there's no loss. It climbs back as the income grows. [g4] The [g4b] weak year is on that slope. [g5] The good year is far to the right. From $80,000 on, the limit doesn't matter. [one] So one more dollar can cut the deduction by [ti3] $18,200. [n1] At $51,999, the full deduction [n1b] makes a loss, [n2] and Panda deducts [n2b] $52,000. At exactly $52,000, [n1c] it doesn't, and the deduction is [n2c] $33,800. [n3] So on the exam, [n3b] try the full amount before you use the limit.
 
 ## How long do you own the stock? (hold)
 
@@ -265,8 +265,9 @@ text @q5 If you do not, the whole dividend __@q5b=yellow is taxed__
 # The days have to be __@ti3 near the dividend__
 timeline pad=0 0..91 h=440
 - @q0 span gray 0..91 __@q0b 91 days__
-- @q1 45 w=420 __@q1b The ex-dividend date__ ;; Buy later, and you get no dividend
+- @q1 45 w=420 __@q1b The ex-dividend date__ ;; Buy on it or later, and you get no dividend
 - @q2 0 w=300 45 days before
+- @q2b 91 w=300 45 days after
 text @q3 For some preferred stock, it is __@q3b more than 90 of 181 days__
 --- @by
 # Buy it, take the dividend, __@ti2 and sell it__
@@ -279,7 +280,7 @@ list plain
 - @y3 That is not more than 45, // so __@y3b=yellow it deducts nothing__
 ```
 
-There's one more test, and it's about time. [ti1] How long is long enough? [q4] You have to own the stock for [q4b] more than 45 days. [q5] If you don't, there's no deduction, and the whole dividend [q5b] is taxed. [wn] But not just any 45. The days have to be [ti3] near the dividend. [q0] You count them inside a window of [q0b] 91 days. [q1] It's built around [q1b] the ex-dividend date. If you buy the stock on that day or later, you don't get the dividend. [q2] The window starts 45 days before it. [q3] For some preferred stock, the test is [q3b] more than 90 days out of 181. [by] The rule is there to stop a trick. You buy the stock, take the dividend, and [ti2] sell it again. [y1] Say that Panda buys some stock 10 days before the date, [y2] and sells it 20 days after. It owned the stock for [y2b] about 30 days. [y3] That isn't more than 45, so [y3b] it deducts nothing.
+There's one more test, and it's about time. [ti1] How long is long enough? [q4] You have to own the stock for [q4b] more than 45 days. [q5] If you don't, there's no deduction, and the whole dividend [q5b] is taxed. [wn] But not just any 45. The days have to be [ti3] near the dividend. [q0] You count them inside a window of [q0b] 91 days. [q1] It's built around [q1b] the ex-dividend date. If you buy the stock on that day or later, you don't get the dividend. [q2] The window starts 45 days before it, [q2b] and ends 45 days after. [q3] For some preferred stock, the test is [q3b] more than 90 days out of 181. [by] The rule is there to stop a trick. You buy the stock, take the dividend, and [ti2] sell it again. That's a dividend with almost no tax, and a capital loss on the sale. [y1] Say that Panda buys some stock 10 days before the date, [y2] and sells it 20 days after. It owned the stock for [y2b] about 30 days. [y3] That isn't more than 45, so [y3b] it deducts nothing.
 
 ## Dividends that do not count (other)
 
@@ -297,10 +298,10 @@ buckets h=200
   - @u2 So there is __@u2b=yellow no deduction__
 - @u3 ![share-price] A stock fund
   - @u3 It receives __@u3b dividends__
-  - @u4 So the part from // __@u4b* domestic corporations__ counts
+  - @u4 Only the part from dividends // __@u4b* that qualify__ counts
 ```
 
-Last, some dividends [ti1] don't get this deduction. [e1] One is a dividend from a real estate investment trust. [e1b] It usually pays no tax itself, so nothing's been taxed twice. [e2] A tax-exempt corporation is the same, such as a farmers' cooperative. [e2b] There's no deduction. [e3] And a dividend from a foreign corporation [e3b] isn't in these three rows. [mf] What about a mutual fund? It [ti2] passes along what it received. [u1] A bond fund receives [u1b] interest. [u2] So even though it calls its payment a dividend, there's [u2b] no deduction. [u3] A stock fund receives [u3b] dividends. [u4] So the part that came from [u4b] domestic corporations counts.
+Last, some dividends [ti1] don't get this deduction. [e1] One is a dividend from a real estate investment trust. You get [e1b] no deduction, because the trust deducts what it pays out, and so it isn't taxed on it. [e2] The same goes for a corporation that's exempt from tax, as some farmers' cooperatives are. [e2b] No deduction. [e3] And a dividend from a foreign corporation [e3b] isn't in these three rows. [mf] What about a mutual fund? It [ti2] passes along what it received. [u1] A bond fund receives [u1b] interest. [u2] So even though it calls its payment a dividend, there's [u2b] no deduction. [u3] A stock fund receives [u3b] dividends. [u4] But only the part from dividends [u4b] that qualify counts.
 
 ## The steps for a dividend (recap)
 

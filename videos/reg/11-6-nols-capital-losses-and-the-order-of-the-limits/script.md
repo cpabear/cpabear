@@ -91,7 +91,7 @@ table Grizzly Inc., 2026 | Amount
 - (total) @t5 Taxable income | ((@t5b $16,000))
 ```
 
-So [ti1] the year of the loss decides its rules. Look at losses from before 2018, and losses from after 2017. [p1] The older ones could go back two years. The newer ones [p1b] can't, [p4] with [p4b] a few narrow exceptions. [p2] Going forward, the older ones last for 20 years, and the newer ones [p2b] don't end. [p3] But here's the price. An older loss can take off all of your income. A newer one can only take off [p3b] 80% of it. [ln] So the older ones [ti6] can expire. [ln1] A loss from [ln1b] 2015 [ln2] has [ln2b] 20 years, [ln3] so the last year for it is [ln3b] 2035. [ln4] A loss from [ln4b] 2024 doesn't end. [br] Now meet our company. Bear makes umbrellas. [b1] 2024 was [b1b] a dry year, and Bear [ti2] lost $300,000. [b2] In 2025, [b2b] it rained, and Bear had $200,000 of income. [c5] So how much of the old loss could it use? [c1] 80% of the income, which is [c1b] $160,000. [c2] It still [ti3] paid tax on the other [c2b] $40,000. [c3] And that leaves [c4] [c4b] $140,000 of the loss. Keep that number for 2026. [gz] First, though, what if a company has [ti4] both kinds? Take Grizzly, [g0] with [g0b] $100,000 of income. [g1] It has [g1b] $20,000 left from 2015, [g2] and [g2b] $300,000 from 2022. [g3] [gt] The older one goes first, and it comes off [ti5] in full. [t1] So start with [t1b] $100,000, [t2] and take off [t2b] $20,000. [t3] That leaves [t3b] $80,000. [t4] The newer loss gets 80% of that, not 80% of the whole, so it's [t4b] $64,000. [t5] And Grizzly is taxed on [t5b] $16,000.
+So the year of the loss [ti1] decides its rules. Look at losses from before 2018, and losses from after 2017. [p1] The older ones could go back two years. The newer ones [p1b] can't, [p4] with [p4b] a few narrow exceptions. [p2] Going forward, the older ones last for 20 years, and the newer ones [p2b] don't end. [p3] But here's the price. An older loss can take off all of your income. A newer one can only take off [p3b] 80% of it. [ln] So the older ones [ti6] can expire. [ln1] A loss from [ln1b] 2015 [ln2] has [ln2b] 20 years, [ln3] so the last year for it is [ln3b] 2035. [ln4] A loss from [ln4b] 2024 doesn't end. [br] Now meet our company. Bear makes umbrellas. [b1] 2024 was [b1b] a dry year, and Bear [ti2] lost $300,000. [b2] In 2025, [b2b] it rained, and Bear had $200,000 of income. [c5] So how much of the old loss could it use? [c1] 80% of the income, which is [c1b] $160,000. [c2] It still [ti3] paid tax on the other [c2b] $40,000. [c3] And that leaves [c4] [c4b] $140,000 of the loss. Keep that number for 2026. [gz] First, though, what if a company has [ti4] both kinds? Take Grizzly, [g0] with [g0b] $100,000 of income. [g1] It has [g1b] $20,000 left from 2015, [g2] and [g2b] $300,000 from 2022. [g3] Which one goes first? [gt] The older one does, and it comes off [ti5] in full. [t1] So start with [t1b] $100,000, [t2] and take off [t2b] $20,000. [t3] That leaves [t3b] $80,000. [t4] The newer loss gets 80% of that, not 80% of the whole, so it's [t4b] $64,000. [t5] And Grizzly is taxed on [t5b] $16,000.
 
 ## A capital loss is different (capital)
 
@@ -103,16 +103,16 @@ buckets h=200
   - @k1c Comes off income
 - @k2 ![share-drop] A net capital loss
   - @k2 From __@k2b selling stock__, for example
-  - @k3 Comes off __@k3b=yellow capital gains only__
-  - @k4 Not even __@k4b=yellow $3,000__ of other income
+  - @k3 Comes off capital gains only
+  - @k4 Not even __@k4b=yellow $3,000__ // against other income
 --- @az
 # Amazon had __@ti2 billions of income__, and still had these
 logo amazon
 svg h=400
 <g data-at="z2" data-fx="sweep"><bar x="0" y="0" width="1520" class="gray" /></g><g data-at="z2"><text x="0" y="128" ring="z2b=black">$11.2 billion</text></g><g data-at="z2"><text class="ax" x="0" y="194">U.S. income before income taxes, 2018</text></g>
-<g data-at="z1"><bar x="0" y="256" width="35" class="green" /><text x="70" y="300" ring="z1b">$261 million</text></g><g data-at="z1"><text class="ax" x="70" y="364">Capital losses, still waiting</text></g>
-text @z3 The losses wait __@z3b* for a capital gain__
-small Amazon, Form 10-K for 2018: federal capital loss carryforwards
+<g data-at="z1"><bar x="0" y="256" width="35" class="green" /><text x="70" y="300" ring="z1b">$261 million</text></g><g data-at="z1"><text class="ax" x="70" y="364">Capital losses, carried forward</text></g>
+text @z3 The tax rule: only __@z3b* a capital gain__ can use them
+small Both amounts: Amazon, Form 10-K for 2018 (the losses are federal)
 --- @bc
 # Bear Co. sold some stock __@ti3 at a loss__
 table Bear Co., 2026 | Amount
@@ -134,7 +134,7 @@ timeline pad=0 2023..2032 h=430
 text @y4 When it is carried, it is always __@y4b* a short-term loss__
 ```
 
-Now for a loss of a different kind. [k1] An operating loss comes from [k1b] running the business, [k1c] and it comes off income. [k2] A capital loss comes from selling something like [k2b] stock. [k3] And a corporation can only use it against [ti1] [k3b] capital gains. [k4] A person can take up to $3,000 of it against other income. A corporation [k4b] can't take even that. [az] Here's how that can look. In 2018, Amazon had [ti2] [z2] [z2b] $11.2 billion of income in the United States, before taxes. [z1] And it was still holding [z1b] about $261 million of capital losses. [z3] Under the rule, they wait [z3b] for a capital gain. [bc] Now back to Bear. In 2026, it [ti3] sold some stock at a loss. [e2] It had [e2b] $10,000 of capital gains, [e1] and [e1b] $35,000 of capital losses. [e3] That's a net capital loss of [e3b] $25,000, [e4] and this year, it deducts [e4b] none of it. [tl] So where does the [y0] [y0b] $25,000 go? [y1] First, it has to go [ti4] back three years, to the earliest one first. [y2] Bear had gains of [y2b] $15,000 in 2023, and none in 2024 or 2025. [y3] The [y3b] $10,000 that's left goes forward for five years. [y4] And once it's carried, it's always [y4b] a short-term loss.
+Now for a loss of a different kind. [k1] An operating loss comes from [k1b] running the business, [k1c] and it comes off income. [k2] A capital loss comes from selling something like [k2b] stock. [k3] And a corporation can only use it against [ti1] capital gains. [k4] A person can take up to $3,000 of it against other income. A corporation [k4b] can't take even that. [az] Here's how that can look. In 2018, Amazon had [ti2] billions of dollars of income: [z2] [z2b] $11.2 billion in the United States, before taxes. [z1] And it was still holding [z1b] about $261 million of capital losses. [z3] Under the rule that we just saw, they have to wait for [z3b] a capital gain. [bc] Now back to Bear. In 2026, it sold some stock [ti3] at a loss. [e2] It had [e2b] $10,000 of capital gains, [e1] and [e1b] $35,000 of capital losses. [e3] That's a net capital loss of [e3b] $25,000, [e4] and this year, it deducts [e4b] none of it. [tl] So where does the [y0] [y0b] $25,000 go? [y1] First, it has to go [ti4] back three years, to the earliest one first. [y2] Bear had gains of [y2b] $15,000 in 2023, and none in 2024 or 2025. [y3] The [y3b] $10,000 that's left goes forward for five years. [y4] And once it's carried, it's always [y4b] a short-term loss.
 
 ## Step one: the income (first)
 
@@ -171,7 +171,7 @@ bridge h=360 $
 - @g3 (total) For the gift | ((@g3b 200000))
 text @g4 The old loss comes out __@g4b* only to measure the gift__
 --- @h0
-# So it deducts __@ti2 $18,000__ of the gift
+# It deducts __@ti2 everything between__ the floor and the cap
 strip done 2 @h4 $18,000 off
 table Bear Co.'s gift of $30,000 | Amount
 - @h1 The cap, 10% of $200,000 | ((@h1b=black $20,000))
@@ -179,7 +179,7 @@ table Bear Co.'s gift of $30,000 | Amount
 - (total) @h4 What it deducts | ((@h4b $18,000))
 text @h5 The gift went over the cap, so __@h5b* $12,000 carries forward__
 --- @lg
-# Now the income is __@ti3 $322,000__
+# Now go back to __@ti3 the whole income__
 [left 40]
 image library-gift 1:1 w=520
 [right]
@@ -187,7 +187,7 @@ eq @l1 $340,000 - $18,000 | @l2 = ((@l2b $322,000))
 text @l3 The old loss is __@l3b not off yet__
 ```
 
-Step two is the gift. It has a floor of 1%, and a cap of 10%. But 1% and 10% of which income? [ti1] A smaller one. [g1] Take the [g1b] $340,000, [g2] and take out the old loss, [g2b] $140,000. [g3] That leaves [g3b] $200,000 for the gift. [g4] We're not deducting the old loss yet. It comes out [g4b] only to measure the gift. [h0] [h1] So the cap is [h1b] $20,000, [h2] and the floor is [h2b] $2,000. [h4] Bear gave more than the cap, so it deducts everything between them, [ti2] [h4b] $18,000. [h5] The other [h5b] $12,000 carries forward. [lg] Now go back to the whole income. [l1] $340,000, less $18,000, [l2] is [ti3] [l2b] $322,000. [l3] The old loss is [l3b] still in there.
+Step two is the gift. It has a floor of 1%, and a cap of 10%. But 1% and 10% of which income? [ti1] A smaller one. [g1] Take the [g1b] $340,000, [g2] and take out the old loss, [g2b] $140,000. [g3] That leaves [g3b] $200,000 for the gift. [g4] We're not deducting the old loss yet. It comes out [g4b] only to measure the gift. [h0] [h1] So the cap is [h1b] $20,000, [h2] and the floor is [h2b] $2,000. [h4] Bear gave more than the cap, so it deducts [ti2] everything between them, and that's [h4b] $18,000. [h5] The other [h5b] $12,000 carries forward. [lg] Now go back to [ti3] the whole income. [l1] $340,000, less $18,000, [l2] is [l2b] $322,000. [l3] The old loss [l3b] isn't off yet.
 
 ## Step three: the dividends (drd)
 
@@ -223,11 +223,11 @@ table Bear Co.'s loss from 2024 | Amount
 - (total) @n3 What it deducts | ((@n3b $140,000))
 strip done 4 @n3 $140,000 off
 --- @wh
-# From $340,000 __@ti2 down to $162,000__
+# Here is __@ti2 the whole year__
 bridge h=400 $
 - @w1 (start) Income | ((@w1b=black 340000))
 - @w2 Gift | ((@w2b=black -18000))
-- @w3 Dividends | ((@w3b=black -20000))
+- @w3 DRD | ((@w3b=black -20000))
 - @w4 Old loss | ((@w4b=black -140000))
 - @w5 (total) Taxable income | ((@w5b 162000))
 eq @w6 21% × $162,000 | @w7 = ((@w7b $34,020)) of tax
@@ -257,12 +257,12 @@ list plain
 - @v3 So they are __@v3b solved together__, // by tax software
 ```
 
-Step four is the old loss, and it's [ti1] last. [n1] It can take off 80% of what's left, and that's [n1b] $241,600. [n2] But Bear only has [n2b] $140,000, [n3] so it uses [n3b] all of it. [wh] Here's the whole year. [w1] Bear started with [w1b] $340,000. [w2] The gift took off [w2b] $18,000, [w3] the dividends took off [w3b] $20,000, [w4] and the old loss took off [w4b] $140,000. [w5] [ti2] Its taxable income is [w5b] $162,000. [w6] At 21%, the tax is [w7] [w7b] $34,020. [cy] What does Bear [ti5] take into 2027? [cy1] It has [cy1b] $12,000 of the gift, [cy2] and [cy2b] $10,000 of the capital loss. [cy3] There's [cy3b] nothing left of the old loss. [bg] The 80% limit didn't matter this time. But what if the old loss were [ti3] $400,000? To keep it simple, say that there's no gift. [x1] After the dividends, Bear has [x1b] $320,000. [x2] The old loss can take off 80% of that, [x2b] $256,000, [x3] and Bear is taxed on [x3b] $64,000. [x4] The other [x4b] $144,000 waits. [sw] And with a gift as well, [ti4] each one needs the other. [v1] The gift's limit depends on [v1b] the old loss that you deduct. [v2] And the 80% limit depends on [v2b] the gift. [v3] So they're [v3b] solved together, and that's a job for tax software.
+Step four is the old loss, and it's [ti1] last. [n1] It can take off up to 80% of what's left, and that's [n1b] $241,600. [n2] But Bear only has [n2b] $140,000, [n3] so it uses [n3b] all of it. [wh] Here's [ti2] the whole year. [w1] Bear started with [w1b] $340,000. [w2] The gift took off [w2b] $18,000, [w3] the DRD took off [w3b] $20,000, [w4] and the old loss took off [w4b] $140,000. [w5] Its taxable income is [w5b] $162,000. [w6] At 21%, the tax is [w7] [w7b] $34,020. [cy] What does Bear [ti5] take into 2027? [cy1] It has [cy1b] $12,000 of the gift, [cy2] and [cy2b] $10,000 of the capital loss. [cy3] There's [cy3b] nothing left of the old loss. [bg] The 80% limit didn't matter this time. But what if the old loss were [ti3] $400,000? To keep it simple, say that there's no gift. [x1] After the dividends, Bear has [x1b] $320,000. [x2] The old loss can take off 80% of that, [x2b] $256,000, [x3] and Bear is taxed on [x3b] $64,000. [x4] The other [x4b] $144,000 waits. [sw] And with a gift as well, [ti4] each one needs the other. [v1] The gift's limit depends on [v1b] the old loss that you deduct. [v2] And the 80% limit depends on [v2b] the gift. [v3] So they're [v3b] solved together, and that's a job for tax software.
 
 ## What the wrong order does (wrong)
 
 ```screen
-# Some things only work __@ti1 in the right order__
+# What does __@ti1 the wrong order__ do?
 [left 40]
 image sock-on-shoe 1:1 w=520
 [right]
@@ -276,9 +276,9 @@ table Bear Co. | Right | Wrong
 - (total) @r1e Taxable income | $162,000 | ((@r1b $153,400))
 text @r1f That is __@r1g=yellow $8,600 too low__
 --- @r2
-# Two: the dividends come off __@ti3=yellow too early__
+# Two: the DRD comes off __@ti3=yellow too early__
 [left 38]
-image scissors 1:1 w=460
+image shares 1:1 w=460
 [right]
 list plain
 - @r2a The gift is measured on __@r2b $180,000__
@@ -294,7 +294,7 @@ text @r3e Taxable income is $190,000, which is __@r3f=yellow $28,000 too high__
 text @r4 The 80% is a share of __@r4b* the income__, not of the loss
 ```
 
-So what does the wrong order do? [ti1] It's like putting on your shoes before your socks. [o0] The right answer was [o0b] $162,000. [o1] Now let's make [o1b] three mistakes, one at a time. [ms] First, measure the gift on [r1] [r1a] the whole $340,000. That's [ti2] too much income, [r1c] so the gift comes out at [r1d] $26,600. [r1e] Then taxable income is [r1b] $153,400, [r1f] and that's [r1g] $8,600 too low. [r2] Second, take the dividends off [ti3] too early. [r2a] Now the gift is measured on only [r2b] $180,000, [r2c] so it's [r2d] $16,200. [r2e] And taxable income is [r2f] $163,800, [r2g] which is [r2h] $1,800 too high. [r3] And third, take [ti4] 80% of the wrong thing. [r3a] 80% of the old loss is [r3b] $112,000. [r3c] [r3e] That leaves out $28,000, so taxable income is [r3f] $28,000 too high. [r4] The 80% is a share of [r4b] the income, not of the loss. On the exam, any of those could be a wrong choice.
+So what does [ti1] the wrong order do? Your socks go on before your shoes, and here the order matters, too. [o0] The right answer was [o0b] $162,000. [o1] Now let's make [o1b] three mistakes, one at a time. [ms] First, measure the gift on [r1] [r1a] the whole $340,000. That's [ti2] too much income, [r1c] so the gift comes out at [r1d] $26,600. [r1e] Then taxable income is [r1b] $153,400, [r1f] and that's [r1g] $8,600 too low. [r2] Second, take the DRD off [ti3] too early. [r2a] Now the gift is measured on only [r2b] $180,000, [r2c] so it's [r2d] $16,200. [r2e] And taxable income is [r2f] $163,800, [r2g] which is [r2h] $1,800 too high. [r3] And third, take [ti4] 80% of the wrong thing. [r3a] 80% of the old loss is [r3b] $112,000. [r3c] [r3e] That leaves out $28,000, so taxable income is [r3f] $28,000 too high. [r4] The 80% is a share of [r4b] the income, not of the loss. On the exam, any of those could be a wrong choice.
 
 ## A year that ends in a new loss (lossyear)
 
@@ -308,38 +308,38 @@ table Bear Co., 2027 | Amount
 - @q1 Its umbrella business | ((@q1b=black (90,000)))
 - (total) @q3 Before the gift and the DRD | ((@q3b $(30,000)))
 --- @nl
-# The new loss is __@ti2 $60,000__
+# How big is __@ti2 the new NOL__?
 bridge h=400 min=-90000 $
 - @j0 (start) Before the DRD | ((@j0b=black -30000))
 - @j1 The DRD, in full | ((@j1b=black -30000))
-- @j2 (total) New NOL | ((@j2b -60000))
+- @j2! (total) New NOL | ((@j2b -60000))
 text @j3 The DRD makes the loss bigger, so __@j3b* it has no limit__
 --- @no
 # Two things __@ti3=yellow never make an NOL bigger__
 buckets h=200
 - @a1 ![donation-jar] A gift
-  - @a1 10% of a loss is __@a1b nothing__
+  - @a1 With a loss, the cap is __@a1b zero__
   - @a2 So it __@a2b* carries forward__
 - @a3 ![share-drop] A net capital loss
   - @a3 Only against __@a3b capital gains__
-  - @a4 So it has __@a4b* its own back and forward__
+  - @a4 Goes back and forward // __@a4b* by its own rules__
 ```
 
-One more year. In 2027, it's [ti1] dry again. [q2] Bear receives [q2b] $60,000 of dividends, [q1] but its umbrellas lose [q1b] $90,000. [q3] So before the gift and the dividend deduction, it has [q3b] a loss of $30,000. [nl] How big is the new NOL? [j0] Start with [j0b] that $30,000. [j1] Half of the dividends is another [j1b] $30,000, [j3] and because the year ends in a loss, that deduction [j3b] has no limit. [j2] So [ti2] the new NOL is [j2b] $60,000. [no] But [ti3] two things never make it bigger. [a1] One is a gift. The cap is 10% of income, and with a loss, that's [a1b] nothing. [a2] So the whole gift [a2b] carries forward. [a3] The other is a capital loss. It only comes off [a3b] capital gains, [a4] so it goes back and forward [a4b] by its own rules.
+One more year. In 2027, it's [ti1] dry again. [q2] Bear receives [q2b] $60,000 of dividends, [q1] but its umbrellas lose [q1b] $90,000. [q3] So before the gift and the dividend deduction, it has [q3b] a loss of $30,000. [nl] How big is [ti2] the new NOL? [j0] Start with [j0b] that $30,000. [j1] Half of the dividends is another [j1b] $30,000, [j3] and because the year ends in a loss, that deduction [j3b] has no limit. [j2] So the new NOL is [j2b] $60,000. [no] But [ti3] two things never make it bigger. [a1] One is a gift. The cap is 10% of income, and with a loss, that's [a1b] zero. [a2] So the whole gift [a2b] carries forward. [a3] The other is a capital loss. It only comes off [a3b] capital gains, [a4] so it goes back and forward [a4b] by its own rules.
 
 ## The order to remember (recap)
 
 ```screen
-# Four steps, __@ti1* top to bottom__
+# The order, __@ti1* top to bottom__
 recap
-- @i1 :list: 1. Income | @i1b __@i1c Before__ the gift, the DRD, // and the old loss
-- @i2 :gift: 2. The gift | @i2b Measured __@i2c* after an old loss__
-- @i3 :chart-pie: 3. The dividends | @i3b Limited __@i3c* after the gift__
-- @i4 :hourglass: 4. The old loss | @i4b Up to __@i4c* 80% of what is left__
+- @i1 :list: Income | @i1b __@i1c Before__ the gift, the DRD, // and the old loss
+- @i2 :gift: The gift | @i2b Measured __@i2c* after an old loss__
+- @i3 :chart-pie: The dividends | @i3b Limited __@i3c* after the gift__
+- @i4 :hourglass: The old loss | @i4b Up to __@i4c* 80% of what is left__
 - @i5 :trending-down: A capital loss | @i5b Back 3, forward 5, // __@i5c* only against gains__
 ```
 
-So here's the order. [i1] Start with the income [i1b] [i1c] before the gift, the dividends, and the old loss come off. [i2] Then the gift, [i2b] and you measure it [i2c] after an old loss comes out. [i3] Then the dividends, [i3b] with a limit that's worked out [i3c] after the gift. [i4] And last, the old loss, [i4b] up to [i4c] 80% of what's left, if it's from after 2017. [i5] A capital loss stays apart. [i5b] It goes back three years, then forward five, and it's [i5c] only for gains. [ti1] Top to bottom, every time.
+So here's the order. [i1] Start with the income [i1b] [i1c] before the gift, the DRD, and the old loss come off. [i2] Then the gift, [i2b] and you measure it [i2c] after an old loss comes out. [i3] Then the dividends, [i3b] with a limit that's worked out [i3c] after the gift. [i4] And last, the old loss, [i4b] up to [i4c] 80% of what's left, if it's from after 2017. [i5] A capital loss stays apart. [i5b] It goes back three years, then forward five, and it's [i5c] only for gains. [ti1] Top to bottom, every time.
 
 ## Where to go next (outro)
 

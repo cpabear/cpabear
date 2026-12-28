@@ -14,7 +14,7 @@ spoken: shine
 [left 38]
 image ledger 1:1 w=480
 [right]
-big @own For somebody who owns stock // in __@own2 an S corporation__
+big @own What you put into an S corporation, // and __@own2 left in it__
 list plain
 - @up It goes __@up2* up__ with income
 - @dn It goes __@dn2* down__ with cash taken out, // and with losses
@@ -30,10 +30,10 @@ image worried 1:1 w=480
 [right]
 big @g1 Tax years __@g1b 2003 and 2004__
 text @g3 "calculating and tracking basis // was __@g4=line one of the biggest challenges__ // for shareholders"
-small @gao+0.6 Government Accountability Office (GAO), // report on S corporations, December 2009
+small @gao+0.6 What IRS officials and others told the // Government Accountability Office (GAO), December 2009
 ```
 
-If you own stock in an S corporation, your stock basis is [ti1] a running total. [own] It's what you have in [own2] that stock today. [up] It goes [up2] up with income, [dn] and it comes [dn2] down with the cash that you take out, and with losses. [two] And it answers [ti2] two questions. [qc] When the corporation [qc2] pays you cash, how much of it is [qc3] tax free? [ql] And when it has [ql2] a loss, how much of your share can you [ql3] deduct? [gao] It sounds easy, but owners [ti3] get it wrong. The Government Accountability Office looked at S corporations for [g1] tax years [g1b] 2003 and 2004. Some shareholders had made mistakes in their basis when they took losses. [g3] It wrote that, quote, "calculating and tracking basis was [g4] one of the biggest challenges for shareholders." [title] So in this video, we'll do it step by step. We'll see [what] what basis is, and [steps] the four steps of every year. We'll take one owner through [year] a good year, and [sell] sell her stock at the end of it. Then we'll have a bad year, [orders] in two different orders, and see [short] what happens when there isn't enough basis, [over] or too much cash.
+If you own stock in an S corporation, your stock basis is [ti1] a running total. [own] It's what you put into the corporation, and what you [own2] left in it. [up] It goes [up2] up with income, [dn] and it comes [dn2] down with the cash that you take out, and with losses. [two] And it answers [ti2] two questions. [qc] When the corporation [qc2] pays you cash, how much of it is [qc3] tax free? [ql] And when it has [ql2] a loss, how much of your share can you [ql3] deduct? [gao] It sounds easy, but owners [ti3] get it wrong. The Government Accountability Office looked at S corporations for [g1] tax years [g1b] 2003 and 2004. Some shareholders had made mistakes in their basis when they took losses. [g3] And IRS officials and others told it that, quote, "calculating and tracking basis was [g4] one of the biggest challenges for shareholders." [title] So in this video, we'll do it step by step. We'll see [what] what basis is, and [steps] the four steps of every year. We'll take one owner through [year] a good year, and [sell] sell her stock at the end of it. Then we'll have a bad year, [orders] in two different orders, and see [short] what happens when there isn't enough basis, [over] or too much cash.
 
 ## Money that has been taxed already (what)
 
@@ -72,10 +72,10 @@ list plain
 ```screen
 # Every year, it goes __@ti1* in this order__
 cards h=210
-- @s1 ![harvest] __@s1b 1. Income__ ;; Adds
-- @s2 ![cash] __@s2b 2. Distributions__ ;; Subtract
-- @s3 ![truck-fine] __@s3b 3. Nondeductible // expenses__ ;; Subtract
-- @s4 ![frost] __@s4b 4. Losses and // deductions__ ;; Subtract
+- @s1 ![harvest] 1. Add // __@s1b income__
+- @s2 ![cash] 2. Subtract // __@s2b distributions__
+- @s3 ![truck-fine] 3. Subtract // __@s3b nondeductible // expenses__
+- @s4 ![frost] 4. Subtract // __@s4b losses and // deductions__
 --- @first
 # Step 1 takes in __@tj every kind of income__
 [left 38]
@@ -120,7 +120,7 @@ list plain
 - @no These are __@no2=yellow not in order__
 - @wh What is her __@wh2 basis__ // at the end of the year?
 --- @br
-# Paula ends the year with __@ti2 $30,000__
+# Now put them __@ti2* in order__
 bridge h=470 $
 - @a0 (start) Jan 1 | ((@a0b=black 40000))
 - @a1 1. Income | ((@a1b +30000))
@@ -128,7 +128,7 @@ bridge h=470 $
 - @a3 2. Cash out | ((@a3b -35000))
 - @a4 3. Fines | ((@a4b -2000))
 - @a5 4. Gifts | ((@a5b -5000))
-- @a6 (total) Dec 31 | ((@a6b 30000))
+- @a6! (total) Dec 31 | ((@a6b 30000))
 --- @sal
 # Her __@ti3=yellow salary__ is not in there
 [left 38]
@@ -140,7 +140,7 @@ list plain
 - @w3 Kodiak Corp. __@w3b already deducted it__, // before the $30,000 of income
 ```
 
-So let's try it. [ti1] 2026 is a good year for apples. [k1] Paula's K-1 shows [k1b] $30,000 of business income. [k2] Kodiak gave money to charity, [k3] and it earned some interest on a city's bonds, which is tax-exempt. [k4] It paid fines, for a truck that carried too much weight. [k5] And it paid Paula cash. [no] A K-1 [no2] doesn't put these in our order, so we have to. [wh] What's her [wh2] basis at the end? [br] [a0] Start with [a0b] $40,000. [a1] Step one, add [a1b] $30,000 of income, [a2] and [a2b] $2,000 of interest. That's $72,000. [a3] Step two, take out [a3b] $35,000 of cash. It's all covered, so none of it is taxed. [a4] Step three, [a4b] $2,000 of fines. [a5] And step four, [a5b] $5,000 of gifts, because a gift is a deduction that passes through to her. [a6] Paula ends the year with [ti2] [a6b] $30,000. [sal] And here's a number that exam questions like to add: [ti3] her salary. [w1] Kodiak paid her $50,000 for running the orchard. [w2] But that's [w2b] pay for her work, and it's taxed on a W-2. [w3] Kodiak [w3b] already deducted it, so it's not part of her basis.
+So let's try it. [ti1] 2026 is a good year for apples. [k1] Paula's K-1 shows [k1b] $30,000 of business income. [k2] Kodiak gave money to charity, [k3] and it earned some interest on a city's bonds, which is tax-exempt. [k4] It paid fines, for a truck that carried too much weight. [k5] And it paid Paula cash. [no] A K-1 [no2] doesn't put these in our order, so we have to. [wh] What's her [wh2] basis at the end? [br] Put them [ti2] in order. [a0] Start with [a0b] $40,000. [a1] Step one, add [a1b] $30,000 of income, [a2] and [a2b] $2,000 of interest. That's $72,000. [a3] Step two, take out [a3b] $35,000 of cash. It's all covered, so none of it is taxed. [a4] Step three, [a4b] $2,000 of fines. [a5] And step four, [a5b] $5,000 of gifts, because a gift is a deduction that passes through to her. [a6] So Paula ends the year with [a6b] $30,000. [sal] And here's a number that exam questions like to add: [ti3] her salary. [w1] Kodiak paid her $50,000 for running the orchard. [w2] But that's [w2b] pay for her work, and she gets a W-2 for it. [w3] Kodiak [w3b] already deducted it to get to the $30,000 of income, so leave it out of her basis.
 
 ## If she sold her stock that day (sell)
 
@@ -208,7 +208,7 @@ table Where the $8,000 falls | The law's order | The wrong order
 - @e6 Cash that is taxed | 0 | ((@e6b=black $8,000))
 text @e7 The law's order __@e7b* protects her cash__
 --- @wait
-# What happens to the $8,000 loss? __@ti4* It waits.__
+# The $8,000 loss __@ti4* waits__
 [left 38]
 image waiting-cloud 1:1 w=500
 [right]
@@ -217,9 +217,10 @@ list plain
 - @v1 It has __@v1b no time limit__
 - @v2 It waits until she has __@v2b more basis__
 - @v3 But only while she __@v3b=yellow* owns the stock__
+- @v4 Two __@v4b more limits__ come after basis: // at-risk, and passive activity
 ```
 
-Next spring, a late [ti1] frost kills the blossoms, and there are hardly any apples. [o1] Paula starts 2027 with [o1b] $30,000 of basis. [o2] Her share of the loss is [o2b] $20,000. [o3] And during the year, she took out [o3b] $18,000 in cash. [o4] Together, that's [o4b] $8,000 more than her basis. So here's where the order matters. [law] By law, [ti2] the cash goes first. [l1] It uses [l1b] $18,000, and it's all tax free. [l2] That leaves $12,000 of basis, so she can deduct [l2b] $12,000 of the loss. [l3] The other [l3b] $8,000 of the loss waits. [l4] And she pays [l4b] no tax on the cash. [oth] Now do it in the wrong order, and let [ti3] the loss go first. [m1] It uses [m1b] $20,000. [m2] Only [m2b] $10,000 of the cash is covered, [m3] and the other [m3b] $8,000 is taxed. [m4] That's [m4b] a capital gain that she shouldn't have. On the exam, expect to see it among the choices. [ei] She's $8,000 short [tk] either way. [e5] In the law's order, that falls on [e5b] the loss, and a loss can wait. [e6] In the wrong order, it falls on [e6b] her cash, and that's taxed right away. [e7] So the law's order [e7b] protects her cash. [wait] So what happens to that $8,000 loss? [ti4] It waits. [v0] It's called a suspended loss. [v1] There's [v1b] no time limit. [v2] When she has [v2b] more basis, she can use it, [v3] as long as she still [v3b] owns the stock.
+But let's say that Paula keeps her stock. The next spring, a late [ti1] frost kills the blossoms, and there are hardly any apples. [o1] Paula starts 2027 with [o1b] $30,000 of basis. [o2] Her share of the loss is [o2b] $20,000. [o3] And during the year, she took out [o3b] $18,000 in cash. [o4] Together, that's [o4b] $8,000 more than her basis. So here's where the order matters. [law] By law, [ti2] the cash goes first. [l1] It uses [l1b] $18,000, and it's all tax free. [l2] That leaves $12,000 of basis, so she can deduct [l2b] $12,000 of the loss. [l3] The other [l3b] $8,000 of the loss waits. [l4] And she pays [l4b] no tax on the cash. [oth] Now do it in the wrong order, and let [ti3] the loss go first. [m1] It uses [m1b] $20,000. [m2] Only [m2b] $10,000 of the cash is covered, [m3] and the other [m3b] $8,000 is taxed. [m4] That's [m4b] a capital gain that she shouldn't have. On the exam, expect to see it among the choices. [ei] She's $8,000 short [tk] either way. [e5] In the law's order, that falls on [e5b] the loss, and a loss can wait. [e6] In the wrong order, it falls on [e6b] her cash, and that's taxed right away. [e7] So the law's order [e7b] protects her cash. [wait] So what happens to that $8,000 loss? [ti4] It waits. [v0] It's called a suspended loss. [v1] There's [v1b] no time limit. [v2] When she has [v2b] more basis, she can use it, [v3] as long as she still [v3b] owns the stock. [v4] And basis is only the first limit on a loss. The at-risk and passive activity rules [v4b] come after it.
 
 ## When there isn't enough basis (short)
 
@@ -255,13 +256,21 @@ table Paula's share |
 stack @h0 max=20000 Business loss: $20,000
 - @h1 green 10000 __@h1b $10,000__ ;; Deducted
 - @h3 (hatch) 10000 $10,000 ;; Waits
-stack @h0 max=20000 Capital loss: $4,000
+stack @h0 max=4000 Capital loss: $4,000
 - @h2 green 2000 __@h2b $2,000__ ;; Deducted
 - @h3+0.3 (hatch) 2000 $2,000 ;; Waits
-text @h4 The $2,000 is __@h4b* still a capital loss__ when she uses it
+--- @h4
+# Each loss __@ti4 keeps its kind__
+[left 38]
+image waiting-cloud 1:1 w=480
+[right]
+table What still waits |
+- @h5 Business loss | ((@h5b=black $10,000))
+- @h6 Capital loss | ((@h6b=black 2,000))
+text @h7 The $2,000 is __@h7b* still a capital loss__ // when she uses it
 ```
 
-Let's stay in that bad year, and change one fact. Say that Kodiak also paid [tf] a fine, [y1] and Paula's share is [y1b] $4,000. [y2] After the cash, she has [y2b] $12,000 of basis. [y3] The fine is [y3b] step three, [y4] and the loss is [y4b] step four. [nn] So start with [n1] the $12,000. [n2] The fine takes [n2b] $4,000 before the loss gets its turn. [n3] So she can deduct only [n3b] $8,000 of the loss, not [n3a] $12,000, [n4] and [n4b] $12,000 waits. The fine [ti1] took the loss's place. [kinds] Now take the fine away, and say that there are [ti2] two kinds of loss. [r1] There's the $20,000 from the orchard, [r2] and a $4,000 [r2b] capital loss, because Kodiak sold some shares that had gone down. [r3] That's [r3b] $24,000 of losses, [r4] and [r4b] $12,000 of basis. Which one goes first? [half] Neither one. They share the basis [ti3] in proportion. It covers [h0] half of the total, so it covers half of each. [h1] She deducts [h1b] $10,000 of the business loss, [h2] and [h2b] $2,000 of the capital loss. [h3] The other halves wait. [h4] And each one keeps its kind, so the $2,000 is [h4b] still a capital loss when she uses it.
+Let's stay in that bad year, and change one fact. Say that Kodiak also paid [tf] a fine, [y1] and Paula's share is [y1b] $4,000. [y2] After the cash, she has [y2b] $12,000 of basis. [y3] The fine is [y3b] step three, [y4] and the loss is [y4b] step four. [nn] So start with [n1] the $12,000. [n2] The fine takes [n2b] $4,000 before the loss gets its turn. [n3] So she can deduct only [n3b] $8,000 of the loss, not [n3a] $12,000, [n4] and [n4b] $12,000 waits. The fine [ti1] took the loss's place. [kinds] Now take the fine away, and say that there are [ti2] two kinds of loss. [r1] There's the $20,000 from the orchard, [r2] and a $4,000 [r2b] capital loss, because Kodiak sold shares in another company for less than it paid. [r3] That's [r3b] $24,000 of losses, [r4] and [r4b] $12,000 of basis. Which one goes first? [half] Neither one. They share the basis [ti3] in proportion. It covers [h0] half of the total, so it covers half of each. [h1] She deducts [h1b] $10,000 of the business loss, [h2] and [h2b] $2,000 of the capital loss. [h3] The other halves wait. [h4] And each one [ti4] keeps its kind. [h5] The [h5b] $10,000 that waits is a business loss. [h6] And the [h6b] $2,000 is a capital loss. [h7] It's [h7b] still a capital loss when she uses it, even years later.
 
 ## More cash than basis (over)
 
@@ -281,7 +290,11 @@ stack @c0 max=16000 Paula takes out __@c0b $16,000__
 - @c2 dark 6000 __@c2b $6,000__ ;; __@c2c Capital gain__
 list plain
 - @still Her old $8,000 loss is __@still2=yellow* still waiting__
-- @was This is for a corporation that was // __@was2* never a C corporation__
+--- @was
+# What if Kodiak Corp. was once a C corporation?
+table Kodiak Corp. was | What the cash can be
+- @wa1 __@wa2 Always an S corporation__ | Tax free, then __@wa3* a capital gain__
+- @wb1 __@wb2 Once a C corporation__ | Some can be __@wb3=yellow* a dividend__, too
 --- @gone
 # If she sells, __@ti2=yellow the loss is gone__
 [left 38]
@@ -294,22 +307,22 @@ list plain
 - @e3 It moves only with stock that goes to // __@e3b a husband or wife__, or to a former one // in __@e3c a divorce__
 ```
 
-So can cash from Kodiak ever be taxed? Yes. Paula used up all of her basis in 2027, so [in] she starts 2028 [ti1] at [inb] zero. [in2] Her share of the income is [in3] $10,000. That goes in first, [in4] so she has [in5] $10,000 of basis for the cash. [cash] But then she takes out [tm] more than that: [c0] [c0b] $16,000. [c1] The first [c1b] $10,000 is tax free. [c2] The other [c2b] $6,000 is [c2c] a capital gain. [still] And her old $8,000 loss is [still2] still waiting, because the cash used up the new basis. [was] All of this is for a corporation that was [was2] never a C corporation. One that used to be can have a dividend in there, too. [gone] Now say that she gives up, and sells all of her stock. Then the [e0] waiting loss [ti2] is gone. [e1] [e1b] It doesn't go to the buyer, [e2] and it [e2b] doesn't make her gain any smaller. [e3] There's one exception. If the stock goes to [e3b] a husband or wife, or to a former one in [e3c] a divorce, the loss goes with it.
+So can cash from Kodiak ever be taxed? Yes. Go back to the frost, with no fine and no shares. Paula used up all of her basis, so [in] she starts 2028 [ti1] at [inb] zero. [in2] Her share of the income is [in3] $10,000. That goes in first, [in4] so she has [in5] $10,000 of basis for the cash. [cash] But then she takes out [tm] more than that: [c0] [c0b] $16,000. [c1] The first [c1b] $10,000 is tax free. [c2] The other [c2b] $6,000 is [c2c] a capital gain. [still] And her old $8,000 loss is [still2] still waiting, because the cash used up the new basis. [was] [wa1] All of this works because Kodiak was [wa2] always an S corporation. The cash is tax free, and then it's [wa3] a capital gain. [wb1] If it had [wb2] once been a C corporation, some of the cash could be [wb3] a dividend, too. There's a video on that. [gone] Now say that she gives up, and sells all of her stock. Then the [e0] waiting loss [ti2] is gone. [e1] [e1b] It doesn't go to the buyer, [e2] and it [e2b] doesn't make her gain any smaller. [e3] There's one exception. If the stock goes to [e3b] a husband or wife, or to a former one in [e3c] a divorce, the loss goes with it.
 
 ## The whole thing on one screen (recap)
 
 ```screen
 # One year of stock basis
 recap
-- @r1 :apple: 1. Add all income | Even __@r1b* tax-exempt interest__
-- @r2 :banknote: 2. Subtract distributions | Past zero, __@r2b=yellow* a capital gain__
-- @r3 :ban: 3. Subtract what nobody can deduct | __@r3b* Fines__, and half of meals
-- @r4 :snowflake: 4. Subtract losses and deductions | Past zero, __@r4b* they wait__
-- @r5 :landmark: The corporation's bank loan | Not in __@r5b=yellow* a shareholder's basis__
+- @r1 :apple: Add all income | Even __@r1b* tax-exempt interest__
+- @r2 :banknote: Subtract distributions | Past zero, __@r2b=yellow* a capital gain__
+- @r3 :ban: Subtract what nobody can deduct | __@r3b* Fines__, and half of meals
+- @r4 :snowflake: Subtract losses and deductions | Past zero, __@r4b* they wait__
+- @r5 :landmark: The corporation's bank loan | Not in __@r5b=yellow* stock basis__
 - @r6 :key-round: She sells all of her stock | A waiting loss __@r6b=yellow* is gone__
 ```
 
-Here's one year on one screen. [r1] First, add all of the income, [r1b] even tax-exempt interest. [r2] Then subtract the distributions. Past zero, they're [r2b] a capital gain. [r3] Then subtract what nobody can deduct, such as [r3b] fines. [r4] And last, the losses and deductions. Past zero, [r4b] they wait. [r5] The corporation's bank loan isn't in [r5b] a shareholder's basis. [r6] And if she sells all of her stock, a waiting loss [r6b] is gone.
+Here's one year on one screen. [r1] First, add all of the income, [r1b] even tax-exempt interest. [r2] Then subtract the distributions. Past zero, they're [r2b] a capital gain. [r3] Then subtract what nobody can deduct, such as [r3b] fines. [r4] And last, the losses and deductions. Past zero, [r4b] they wait. [r5] The corporation's bank loan isn't in her [r5b] stock basis. [r6] And if she sells all of her stock, a waiting loss [r6b] is gone.
 
 ## Where to go next (outro)
 

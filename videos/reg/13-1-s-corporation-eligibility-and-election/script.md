@@ -41,7 +41,7 @@ list plain
 small World Wrestling Federation Entertainment // (now WWE), Form 10-K, 2000
 ```
 
-[sc] An S corporation is a corporation whose income is taxed [ti1] on its owners' returns. [law] Under state law, it's [law2] an ordinary corporation, so its owners aren't liable for its debts. [tax] But it usually pays no federal income tax itself. The profit goes [tax2] on the owners' returns, and they pay the tax. [nam] It's named after [nam2] Subchapter S, the part of the tax law that allows it. [cnt] And it isn't rare. [ti2] Most corporations in the United States are S corporations. For 2023, the IRS counted [sev] about 7 million returns from active corporations. [cs] About [cs2] 5.4 million of those were from S corporations. [thr] That's more than [thr2] three out of four. [wwf] Even a famous company [ti3] can be one. The World Wrestling Federation was an S corporation [unt] until October 1999. [one] It was big, but it had [one2] one stockholder. [quo] So, in its own words, it was [q1] "not subject to federal taxes at the corporate level." [pub] Then it [pub2] sold shares to the public, and that ended. So what counts is the owners, not the size. [title] In this video, we'll see [why] what the owners get. Then we'll ask about [kind] the corporation, [who trusts] its owners, [many] how many there are, and [stock] its stock. After that, we'll [form] elect on time, and see [sign] who has to sign.
+[sc] An S corporation is a corporation whose income is taxed [ti1] on its owners' returns. [law] Under state law, it's [law2] an ordinary corporation, so its owners usually aren't liable for its debts. [tax] But it usually pays no federal income tax itself. The profit goes [tax2] on the owners' returns, and they pay the tax. [nam] It's named after [nam2] Subchapter S, the part of the tax law that allows it. [cnt] And it isn't rare. [ti2] Most corporations in the United States are S corporations. For 2023, the IRS counted [sev] about 7 million returns from active corporations. [cs] About [cs2] 5.4 million of those were from S corporations. [thr] That's more than [thr2] three out of four. [wwf] Even a famous company [ti3] can be one. The World Wrestling Federation was an S corporation [unt] until October 1999. [one] It was big, but it had [one2] one stockholder. [quo] So, in its own words, it was [q1] "not subject to federal taxes at the corporate level." [pub] Then it [pub2] sold shares to the public, and that ended. So what counts is the owners, not the size. [title] In this video, we'll see [why] what the owners get. Then we'll ask about [kind] the corporation, [who trusts] its owners, [many] how many there are, and [stock] its stock. After that, we'll [form] elect on time, and see [sign] who has to sign.
 
 ## What the owners get out of it (why)
 
@@ -95,12 +95,12 @@ list plain
 --- @bad
 # And __@ti3 some kinds cannot elect__
 cards h=260
-- @k1 ![insurance] __@k1b=yellow* Insurance companies__
-- @k2 ![bank] __@k2b=yellow* Some banks__ ;; On the reserve method // for bad debts
-- @k3 ![ship] __@k3b=yellow* A DISC__ ;; Domestic international // sales corporation
+- @k1 ![insurance] __@k1b=yellow* Insurance // companies__
+- @k2 ![bank] __@k2b=yellow* Some banks__ ;; Reserve method // for bad debts
+- @k3 ![ship] __@k3b=yellow* A DISC__ ;; Domestic // international // sales corporation
 ```
 
-So can Polar do it? Ask four questions, and [ti1] every answer has to be yes. [q1] Is it a U.S. corporation, and [q1b] the right kind? [q2] Can [q2b] every owner hold the stock? [q3] Are there [q3b] 100 shareholders or fewer? [q4] And is there only [q4b] one class of stock? [no] With one no, it [no2] stays a C corporation. [dom] Let's start with the corporation. It [ti2] has to be domestic, [dm] which means [dm2] formed under federal or state law. [oh] Polar was [oh2] formed in Ohio, so that's a yes. [bad] It also has to be the right kind, because [ti3] a few can't elect. [k1] [k1b] An insurance company can't. [k2] A bank can't, if it uses [k2b] the reserve method for bad debts. [k3] And a special kind of corporation called [k3b] a {DISC|disc} can't, either.
+So can Polar do it? Ask four questions, and [ti1] every answer has to be yes. [q1] Is it a U.S. corporation, and [q1b] the right kind? [q2] Can [q2b] every owner hold the stock? [q3] Are there [q3b] 100 shareholders or fewer? [q4] And is there only [q4b] one class of stock? [no] With one no, it [no2] stays a C corporation. [dom] Let's start with the corporation. It [ti2] has to be domestic, [dm] which means [dm2] formed under federal or state law. [oh] Polar was [oh2] formed in Ohio, so that's a yes. [bad] It also has to be the right kind, because [ti3] some kinds can't elect. [k1] [k1b] An insurance company can't. [k2] A bank can't, if it uses [k2b] the reserve method for bad debts. [k3] And a special kind of corporation called [k3b] a {DISC|disc} can't, either.
 
 ## Who can own the stock? (who)
 
@@ -122,12 +122,12 @@ cards h=240
 --- @list
 # Can each of __@ti3 Polar Inc.'s owners__ hold it?
 table Owner | Owns | Can they?
-- @a1 Archie, a U.S. citizen | 60% | @a1+0.5 Yes
-- @a2 Bella, a U.S. resident | 20% | @a2+0.5 Yes
-- @a3 The estate of Clive, who died | 10% | @a3+0.5 Yes
-- @a4 A children's charity | 5% | @a4+0.5 Yes
-- @a5 Cub Partners, a partnership | 4% | @a5b __@a5b+0.1=yellow* No__
-- @a6 Fiona, who lives in Canada | 1% | @a6b __@a6b+0.1=yellow* No__
+- @a1 Archie, a U.S. citizen | 60% | @a1y! Yes
+- @a2 Bella, a U.S. resident | 20% | @a2y! Yes
+- @a3 The estate of Clive, who died | 10% | @a3y! Yes
+- @a4 A children's charity | 5% | @a4y! Yes
+- @a5 Cub Partners, a partnership | 4% | @a5b! __@a5b+0.2=yellow* No__
+- @a6 Fiona, a nonresident alien | 1% | @a6b! __@a6b+0.2=yellow* No__
 --- @fio
 # Even __@ti4 1% is enough__ to stop it
 [left 38]
@@ -135,17 +135,17 @@ image fiona 1:1 w=500 | @fi2 Fiona
 [right]
 big @oo One "no" stops it // __@oo2* for every owner__
 list plain
-- @buy In December 2026, Archie // __@buy2 buys them both out__
+- @buy In December 2026, Archie buys // __@buy2 her shares and the partnership's__
 ```
 
-Second question: can every owner hold the stock? These [ti1] can. [w1] [w1b] A U.S. citizen, [w2] or somebody who isn't a citizen, but is [w2b] a U.S. resident. [w3] [w3b] The estate of an owner who died. [w4] [w4b] A 501(c)(3) charity. [w5] [w5b] The trust of a qualified retirement plan. [w6] And [w6b] certain other trusts, which we'll get to. [nots] These [ti2] can't. [n1] [n1b] A partnership, even if every partner is a U.S. citizen. [n2] [n2b] Another corporation. [n3] And [n3b] a nonresident alien, who's neither a citizen nor a resident. [list] Now read [ti3] Polar's list of owners. [a1] Archie is a citizen, so yes. [a2] Bella is a resident, yes. [a3] Clive died, and his estate has his shares, yes. [a4] The charity, yes. [a5] But Cub Partners is a partnership, [a5b] so that's a no. [a6] And Fiona isn't a citizen, and she lives in Canada. [a6b] No. [fio] [fi2] Fiona owns [ti4] just 1%. [oo] But one owner like that stops the election [oo2] for everybody. [buy] So in December 2026, Archie [buy2] buys her shares, and the partnership's, too.
+Second question: can every owner hold the stock? These [ti1] can. [w1] [w1b] A U.S. citizen, [w2] or somebody who isn't a citizen, but is [w2b] a U.S. resident. [w3] [w3b] The estate of an owner who died. [w4] [w4b] A 501(c)(3) charity. [w5] [w5b] The trust of a qualified retirement plan. [w6] And [w6b] certain other trusts, which we'll get to. [nots] These [ti2] can't. [n1] [n1b] A partnership, even if every partner is a U.S. citizen. [n2] [n2b] Another corporation. [n3] And [n3b] a nonresident alien, who's neither a citizen nor a resident. [list] Now read [ti3] Polar's list of owners. [a1] Archie is a citizen, so [a1y] yes. [a2] Bella is a resident, [a2y] yes. [a3] Clive died, and his estate has his shares, [a3y] yes. [a4] The charity, [a4y] yes. [a5] But Cub Partners is a partnership, [a5b] so that's a no. [a6] And Fiona, who lives in Canada, is a nonresident alien. [a6b] No. [fio] [fi2] Fiona owns [ti4] just 1%. [oo] But one owner like that stops the election [oo2] for everybody. [buy] So in December 2026, Archie buys [buy2] her shares, and the partnership's, too.
 
 ## When a trust owns the stock (trusts)
 
 ```screen
 # For a trust, ask __@ti1 who counts__ as the shareholder
 cards h=250
-- @t1 ![signing] A grantor trust, // such as __@t1b a living trust__ ;; __@t1c* The person who set it up__
+- @t1 ![signing] A grantor trust, // such as __@t1b a revocable // living trust__ ;; __@t1c* The person who set it up__
 - @t2 ![will] A trust that gets the stock // __@t2b under a will__ ;; __@t2c* The estate__, but only for 2 years
 --- @vs
 # Two trusts are __@ti2 made for S corporations__
@@ -155,14 +155,13 @@ table | Qualified subchapter // S trust (QSST) | Electing small business // trus
 - @v3 Who elects | @v3 __@v3b The beneficiary__ | @v3c __@v3d The trustee__
 - @v4 Who pays the tax | @v4 __@v4b* The beneficiary__ | @v4c __@v4d* The trust__, at its top rate
 --- @ira
-# __@ti3=yellow An IRA__ cannot own the stock
-[left 38]
-image piggybank 1:1 w=440
-[right]
-big @ira2 Not even if __@ira3 its owner could__
+# Two __@ti3 special cases__
+cards h=250
+- @nr ![passport] A nonresident alien ;; An ESBT __@nr2* could pay one__, // since 2018
+- @ira2 ![piggybank] An IRA ;; __@ira3=yellow* Generally cannot__ // own the stock
 ```
 
-What about a trust? Only a few kinds can own the stock, and for each one, the law says [ti1] who counts as the shareholder. [t1] In a grantor trust, such as [t1b] a living trust, it's [t1c] the person who set it up. [t2] When a trust gets the stock [t2b] under a will, it's [t2c] the estate, but only for two years. [vs] Then there are two that [ti2] exist for S corporations. They're the {QSST|Q S S T} and the {ESBT|E S B T}. [t3] The first has just [t3c] one income beneficiary, a U.S. citizen or resident, and that's who counts. [t4] In the second, you count [t4c] each person that it could pay now. [v2] The first [v2b] pays out all of its income. [v2c] The second can [v2d] keep it. [v3] [v3b] The beneficiary elects for the first, [v3c] and [v3d] the trustee for the second. [v4] And [v4b] the beneficiary is taxed in the first, [v4c] while the second [v4d] pays the tax itself, at the highest rate for trusts. [ira] And [ti3] an IRA can't own the stock at all, [ira2] even if [ira3] its owner could.
+What about a trust? Only a few kinds can own the stock, and for each one, the law says [ti1] who counts as the shareholder. [t1] In a grantor trust, such as [t1b] a revocable living trust, it's [t1c] the person who set it up. [t2] When a trust gets the stock [t2b] under a will, it's [t2c] the estate, but only for two years. [vs] Then there are two that [ti2] exist for S corporations. They're the {QSST|Q S S T} and the {ESBT|E S B T}. [t3] The first has just [t3c] one income beneficiary, a U.S. citizen or resident, and that's who counts. [t4] In the second, you count [t4c] each person that it could pay now. [v2] The first [v2b] pays out all of its income. [v2c] The second can [v2d] keep it. [v3] [v3b] The beneficiary elects for the first, [v3c] and [v3d] the trustee for the second. [v4] And [v4b] the beneficiary is taxed in the first, [v4c] while the second [v4d] pays the tax itself, at the highest rate for trusts. [ira] And there are [ti3] two special cases. [nr] Since 2018, the people that an ESBT could pay [nr2] can include a nonresident alien, who still can't own the stock directly. [ira2] And an IRA [ira3] generally can't own it, even if the person behind it could.
 
 ## How many shareholders? (many)
 
@@ -178,14 +177,14 @@ list plain
 --- @cus
 # Polar Inc. sells shares to __@ti2 its customers__
 table The list of owners | Names | Count as
-- @x1 Owners who are not related | 95 | ((@x1b=black 95))
-- @x2 Archie's family | 8 | ((@x2b 1))
-- @x3 A QSST, with one beneficiary | 1 | ((@x3b=black 1))
-- @x4 An ESBT that could pay any of 3 people | 1 | ((@x4b 3))
-- (total) @x5 Total, when __@lim=yellow* 100 is the limit__ | ((@x5b=black 105)) | ((@x5c 100))
+- @x1 Owners who are not related | 95 | @x1b! ((@x1b+0.2=black 95))
+- @x2 Archie's family | 8 | @x2b! ((@x2b+0.2 1))
+- @x3 A QSST, with one beneficiary | 1 | @x3b! ((@x3b+0.2=black 1))
+- @x4 An ESBT that could pay 3 unrelated people | 1 | @x4b! ((@x4b+0.2 3))
+- (total) @x5 Total, when __@lim=yellow* 100 is the limit__ | @x5b! ((@x5b+0.2=black 105)) | @x5c! ((@x5c+0.2 100))
 ```
 
-Third question: how many? The limit is 100, but [ti1] one family counts as one. So this basket holds three bears, and one shareholder. [anc] You start with [anc2] one ancestor, [gen] go down as far as [gen2] six generations, [spo] and add [spo2] the spouses. [cus] Say that Polar grows, and sells shares to [ti2] its customers. Does it still pass? [x1] There are [x1b] 95 owners who aren't related. [x2] Archie's family has eight names on the list, and counts as [x2b] one. [x3] The first trust has one income beneficiary, so [x3b] one. [x4] But this trust is one name on the list, and it could pay any of three people, so it counts as [x4b] three. [x5] That's [x5b] 105 names, and [x5c] exactly 100 shareholders. [lim] So Polar still passes, but one more would be too many.
+Third question: how many? The limit is 100, but [ti1] one family counts as one. So this basket holds three bears, and one shareholder. [anc] You start with [anc2] one ancestor, [gen] go down as far as [gen2] six generations, [spo] and add [spo2] the spouses. [cus] Say that Polar grows, and sells shares to [ti2] its customers. Does it still pass? [pause 1] [x1] There are [x1b] 95 owners who aren't related. [x2] Archie's family has eight names on the list, and counts as [x2b] one. [x3] The first trust has one income beneficiary, so [x3b] one. [x4] But this trust is one name on the list, and it could pay any of three unrelated people, so it counts as [x4b] three. [x5] That's [x5b] 105 names, and [x5c] exactly 100 shareholders. [lim] So Polar still passes, but one more would be too many.
 
 ## One class of stock (stock)
 
@@ -214,7 +213,7 @@ image loan 1:1 w=460
 big @l1 It can be __@l1b=yellow* a second class__, if
 list plain
 - @l2 It is __@l2b really an investment__
-- @l3 And a main purpose is to change // __@l3b who shares in the money__, // or to __@l3c get around the owner rules__
+- @l3 And a main purpose is to change // __@l3b who shares in the money__, // or to __@l3c avoid the rules on owners__
 text @l4 Lent __@l4b in proportion to the stock__? No problem
 --- @all
 # The right kind of corporation, and __@ti3 three more yeses__
@@ -233,7 +232,7 @@ list plain
 - @brk If one answer turns to "no", // __@brk2 the election ends__
 ```
 
-And the fourth question is about the stock. There can be only one class, and a class is about [ti1] the money, not the votes. [e1] So [e1b] this is one class. [e2] Some shares vote, and [e2b] some don't, [e3] but they all have a right to [e3b] the same money, year by year, and if the company closes. [p1] But if a company also has preferred stock, [p1b] that's a second class. [p2] The preferred [p2b] gets paid first, [p3] and the common gets [p3b] what's left. [loan] There's also a version that's harder to see. An owner puts in more money, and calls it [ti2] a loan. [l1] That can be [l1b] a second class, [l2] if it's [l2b] really an investment, [l3] and a main purpose is to change [l3b] who shares in the money, or to [l3c] get around the rules on owners. [l4] But if they all lend [l4b] in proportion to their stock, it's fine. [all] Now go back to Polar, after Archie's purchase. It's the right kind of corporation, so it needs [ti3] three more yeses. [r2] It has four owners, and [r2b] every one of them can hold the stock. [r3] Four is [r3b] far fewer than 100. [r4] And there's [r4b] only common stock. [r5] So [r5b] Polar can elect. [day] But it has to pass [day2] every day. [day3] These aren't questions [day4] for the first day only. [brk] If one of the answers ever turns to no, [brk2] the election ends.
+And the fourth question is about the stock. There can be only one class, and a class is about [ti1] the money, not the votes. [e1] So [e1b] this is one class. [e2] Some shares vote, and [e2b] some don't, [e3] but they all have a right to [e3b] the same money, year by year, and if the company closes. [p1] But if a company also has preferred stock, [p1b] that's a second class. [p2] The preferred [p2b] gets paid first, [p3] and the common gets [p3b] what's left. [loan] There's also a version that's harder to see. An owner puts in more money, and calls it [ti2] a loan. [l1] That can be [l1b] a second class, [l2] if it's [l2b] really an investment, [l3] and a main purpose is to change [l3b] who shares in the money, or to [l3c] avoid the rules on owners. [l4] But if they all lend [l4b] in proportion to their stock, it's fine. [all] Now go back to Polar, after Archie's purchase. It's the right kind of corporation, so it needs [ti3] three more yeses. [r2] It has four owners, and [r2b] every one of them can hold the stock. [r3] Four is [r3b] far fewer than 100. [r4] And there's [r4b] only common stock. [r5] So [r5b] Polar can elect. [day] But it has to pass [day2] every day. [day3] These aren't questions [day4] for the first day only. [brk] If one of the answers ever turns to no, [brk2] the election ends.
 
 ## File it on time (form)
 
@@ -257,14 +256,14 @@ list plain
 # A new corporation has __@ti2 its own clock__
 timeline -8..108 pad=0
 - @inc 0 w=300 April 6 ;; Grizzly Inc. // is incorporated
-- @sh 27 w=300 __@sh2* May 1__ ;; Its first // shareholders
-- @op 60 w=300 June 12 ;; It opens
+- @sh 25 w=300 __@sh2* May 1__ ;; Its first // shareholders // and assets
+- @op 67 w=300 June 12 ;; It opens
 - @due 100 w=300 __@due2* July 15__ ;; The last day // to file
-- @win span green 27..100 __@win2 2 months and 15 days__
+- @win span green 25..100 __@win2 2 months and 15 days__
 text @frs Start from the first of: __@fr1 shareholders__, __@fr2 assets__, or __@fr3 business__
 ```
 
-Now the calendar. The election is made on [ti1] {Form 2553|Form twenty-five fifty-three}. Polar uses the calendar year, and it wants to be an S corporation [early] for [early2] all of 2027. It has 2 months and 15 days from the start of the year, [mar] so that's [mar2] March 15. [prv] An election can also be filed early, [prv2] at any time in the year before. [rel] After March 15, the election [rel2] waits a year. [late] So it would only count [late2] from 2028, [rea] unless the IRS accepts a good reason, called [rea2] reasonable cause. [new] A brand-new corporation has [ti2] a clock of its own. [inc] Say that Grizzly is incorporated on April 6, [sh] has its first shareholders on [sh2] May 1, [op] and opens on June 12. When does the clock start? [frs] On the first day that it has [fr1] shareholders, [fr2] has assets, or [fr3] does business. Here, that's May 1. [win] Count [win2] 2 months and 15 days, [due] and it has until [due2] July 15.
+Now the calendar. The election is made on [ti1] {Form 2553|Form twenty-five fifty-three}. Polar uses the calendar year, and it wants to be an S corporation [early] for [early2] all of 2027. It has 2 months and 15 days from the start of the year, [mar] so that's [mar2] March 15. [prv] An election can also be filed early, [prv2] at any time in the year before. [rel] After March 15, the election [rel2] waits a year. [late] So it would only count [late2] from 2028, [rea] unless the IRS accepts a good reason, called [rea2] reasonable cause. [new] A brand-new corporation has [ti2] a clock of its own. [inc] Say that Grizzly is incorporated on April 6, [sh] has its first shareholders and assets on [sh2] May 1, [op] and opens on June 12. When does the clock start? [frs] On the first day that it has [fr1] shareholders, [fr2] has assets, or [fr3] does business. Here, that's May 1. [win] Count [win2] 2 months and 15 days, [due] and it has until [due2] July 15.
 
 ## Who has to sign? (sign)
 
@@ -280,9 +279,9 @@ doc Form 2553: Polar Inc. ;; Filed February 20, 2027
 cap @wh Who has to sign
 list
 - @wh2 Every owner // __@wh3 on the day it is filed__
-- @wh4 And anyone who sold // __@wh5=yellow* earlier that year__
+- @wh4! And anyone who sold // __@wh5=yellow* earlier that year__
 --- @ref
-# One past owner can __@ti2 hold it up for a year__
+# One past owner can __@ti2 delay it for a year__
 [left 38]
 image bella-refuses 1:1 w=500 | @be Bella
 [right]
@@ -300,7 +299,7 @@ text @why It has to pass __@why2* from the first day of the year__
 small @frd And until January 12, Fiona was an owner
 ```
 
-And who signs? [ti1] Every shareholder. [s1] Archie, [s2] the estate, [s3] and the charity. [wh] [wh2] That's everyone who owns stock [wh3] on the day it's filed. [s4] But say that Bella [s4b] sold her shares to Archie in January, [s5] and hasn't signed. Does she have to? [wh4] Yes. When the election is for this year, so does everybody who sold [wh5] earlier this year. [ref] The election goes back to January 1, [was] and that day, [be] Bella [was2] was still an owner. If she refuses, she [ti2] can hold it up for a year. [if] Polar becomes an S corporation on [if2] January 1, 2028. [jan] Now change one more fact. What if Archie had waited, and [ti3] Fiona sold in January, too? [fs] She sells on [fs2] January 12, [ff] and the form is filed on time. Even if everybody signs, [nog] Polar is [nog2] a C corporation for all of 2027, [yes] and an S corporation [yes2] from 2028. [why] It has to pass [why2] from the first day of the year, and for a few days in January, it had [frd] an owner who couldn't own the stock.
+And who signs? [ti1] Every shareholder. [s1] Archie, [s2] the estate, [s3] and the charity. [wh] [wh2] That's everyone who owns stock [wh3] on the day it's filed. [s4] But say that Bella [s4b] sold her shares to Archie in January, [s5] and hasn't signed. Does she have to? [pause 1] [wh4] Yes. When the election is for this year, so does everybody who sold [wh5] earlier this year. [ref] The election goes back to January 1, [was] and that day, [be] Bella [was2] was still an owner. If she refuses, she can [ti2] delay it for a year. [if] Polar becomes an S corporation on [if2] January 1, 2028. [jan] Now change one more fact. What if Archie had waited, and [ti3] Fiona sold in January, too? [fs] She sells on [fs2] January 12, [ff] and the form is filed on time. Even if everybody signs, [nog] Polar is [nog2] a C corporation for all of 2027, [yes] and an S corporation [yes2] from 2028. [why] It has to pass [why2] from the first day of the year, and for a few days in January, it had [frd] an owner who couldn't own the stock.
 
 ## The whole thing on one screen (recap)
 

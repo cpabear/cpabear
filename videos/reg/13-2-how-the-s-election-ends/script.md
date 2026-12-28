@@ -17,7 +17,7 @@ image scissors 1:1 w=430
 [right]
 big @aft After that, it is __@aft2=yellow* a C corporation__
 list plain
-- @pay It pays __@pay2 its own income tax__ again
+- @pay It pays __@pay2 its own income tax__
 - @que So the question is __@que2* when__
 --- @dom
 # Domino's had one for __@ti2 almost two years__
@@ -32,7 +32,7 @@ timeline pad=0 0..36
 - @yes span green 6..29.7 An S corporation
 small Domino's, Inc., Form 10-K for 1999
 --- @sale
-# On that day, investors __@ti3 bought in__
+# On that day, investors __@ti3 bought most of it__
 logo dominos
 [left 38]
 image pizza 1:1 w=480
@@ -50,11 +50,11 @@ image shares 1:1 w=460
 big @quo "The Company __@q1=line reverted to "C" Corporation__ // status on December 21, 1998."
 list plain
 - @fi1 Partnerships and corporations // __@fi3=yellow cannot own the stock__
-- @fi2 And there can be __@fi4 one class__ of it
-small Domino's, Inc., Form 10-K for 1999
+- @fi2 And there can be __@fi4 only one class__ of it
+small The quotation: Domino's, Inc., Form 10-K for 1999
 ```
 
-An S election lets a corporation pass its income on to its owners. But it lasts only [ti1] until something ends it. [aft] After that, it's [aft2] a C corporation, [pay] and it pays [pay2] its own income tax again. [que] So the exam wants to know [que2] when. [dom] Take Domino's, the pizza company. [el] It elected on [el2] December 30, 1996, [yes] and it was an S corporation for [ti2] almost two years. [en] Then, on [en2] December 21, 1998, that ended. What happened? [sale] That day, investors [ti3] bought most of the company. [s1] They paid [s1b] about $229 million for about 93% of its parent's common stock. [s2] And they got [s2b] about $101 million of preferred stock, too. [fit] The new owners and the preferred stock [fit2] didn't fit the rules for an S corporation. [fi1] Partnerships and corporations [fi3] can't own the stock, [fi2] and there can be [fi4] only one class of it. [quo] So, quote, "The Company [q1] reverted to 'C' Corporation status on December 21, 1998." That same day. [title] In this video, we'll go through [ways] the three ways that an election ends: [broke] the company breaks a rule, [vote] the owners vote to end it, [passive] or it has too much passive income. We'll find the date each time. Then we'll [split] cut a year in two, and see [wait] how long the company has to wait before it can elect again.
+An S election lets a corporation pass its income on to its owners. But it lasts only [ti1] until something ends it. [aft] After that, it's [aft2] a C corporation, [pay] and it pays [pay2] its own income tax. [que] So the exam wants to know [que2] when. [dom] Take Domino's, the pizza company. [el] It elected on [el2] December 30, 1996, [yes] and it was an S corporation for [ti2] almost two years. [en] Then, on [en2] December 21, 1998, that ended. What happened? [sale] That day, investors [ti3] bought most of the company. [s1] They paid [s1b] about $229 million for about 93% of its parent's common stock. [s2] And they got [s2b] about $101 million of preferred stock, too. [fit] As we read it, the new owners and the preferred stock [fit2] didn't fit the rules for an S corporation. [fi1] Partnerships and corporations [fi3] can't own the stock, [fi2] and there can be [fi4] only one class of it. [quo] And its annual report says, quote, "The Company [q1] reverted to 'C' Corporation status on December 21, 1998." That same day. [title] In this video, we'll go through [ways] the three ways that an election ends: [broke] the company breaks a rule, [vote] the owners decide to end it, [passive] or it has too much passive income. We'll find the date each time. Then we'll [split] cut a year in two, and see [wait] how long the company has to wait before it can elect again.
 
 ## Three ways to end it (ways)
 
@@ -62,7 +62,7 @@ An S election lets a corporation pass its income on to its owners. But it lasts 
 # There are __@ti1 three ways__ to end it
 cards h=250
 - @w1 ![torn-contract] It breaks a rule ;; __@w1b* By accident__, // or on purpose
-- @w2 ![board] The owners vote ;; They __@w2b* revoke__ // the election
+- @w2 ![board] The owners // decide to end it ;; They __@w2b* revoke__ // the election
 - @w3 ![coins] Too much // passive income ;; __@w3b* Three years in a row__
 --- @kod
 # Kodiak Inc. runs __@ti2 a trampoline park__
@@ -76,7 +76,7 @@ list plain
 - @own Three owners: // __@own2 Donna, Gavin, and Lionel__
 ```
 
-There are [ti1] three ways to end it. [w1] The company can break one of the rules for S corporations, and that often happens [w1b] by accident. [w2] The owners can decide that they don't want it anymore, and [w2b] revoke it. [w3] Or it can have too much passive income, for [w3b] three years in a row, though that one only catches some companies. [kod] We'll follow Kodiak, which runs [ti2] a trampoline park. [sin] It's been an S corporation [sin2] since 2019, [yr] and it uses the calendar year. [inc] In 2027, it earns [inc2] $500,000. [own] It has three owners: [do] Donna, who runs the park, [own2] and Gavin and Lionel.
+There are [ti1] three ways to end it. [w1] The company can break one of the rules for S corporations, and that often happens [w1b] by accident. [w2] The owners can decide that they don't want it anymore, and [w2b] revoke it. [w3] Or it can have too much passive income, for [w3b] three years in a row, though that can only happen to some companies. [kod] We'll follow Kodiak, which runs [ti2] a trampoline park. [sin] It's been an S corporation [sin2] since 2019, [yr] and it uses the calendar year. [inc] In 2027, it earns [inc2] $500,000. [own] It has three owners: [do] Donna, who runs the park, [own2] and Gavin and Lionel.
 
 ## It breaks a rule (broke)
 
@@ -111,14 +111,14 @@ list plain
 # Each of these __@ti3 would end it, too__
 cards h=220
 - @o1 ![office] A corporation // __@o1b=yellow buys a share__
-- @o2 ![passport] An owner is // __@o2b=yellow a nonresident__
+- @o2 ![passport] An owner is // __@o2b=yellow a nonresident // alien__
 - @o3 ![waiting-line] There is // __@o3b=yellow a 101st owner__
 - @o4 ![shares] It issues // __@o4b=yellow preferred stock__
 ```
 
-Start with the broken rule. [ga] Gavin needs some cash, so he sells [ti1] a few of his shares. [may] It's May 27, 2027, [two] and he sells just [two2] 2% of the company. [cub] But the buyer is [cub2] a partnership, [not] and a partnership [not2] can't own stock in an S corporation. [cut] So the election ends [ti2] that same day. [s] Kodiak was [s2] an S corporation up to there, [c] and it's [c2] a C corporation for the rest of the year. [d] The C corporation's year starts on [d2] May 27, the day of the sale. [last] So the S corporation's last day is [last2] the day before, May 26. [sml] And it ends for [sml2] every owner. [onl] It doesn't matter that it was [onl2] only 2%, [acc] or that Gavin [acc2] didn't mean to end anything. [los] Donna and Lionel didn't sell a share, and they [los2] lose the election, too. [oth] Other things [ti3] would end it on the day that they happen. [o1] A corporation [o1b] buys one share. [o2] An owner moves away, and becomes [o2b] a nonresident alien. [o3] An estate gives its shares to several people, and one of them is [o3b] shareholder number 101. [o4] Or the company issues [o4b] preferred stock.
+Start with the broken rule. [ga] Gavin needs some cash, so he sells [ti1] a few of his shares. [may] It's May 27, 2027, [two] and he sells just [two2] 2% of the company. [cub] But the buyer is [cub2] a partnership, [not] and a partnership [not2] can't own stock in an S corporation. [cut] So the election ends [ti2] that same day. [s] Kodiak was [s2] an S corporation up to there, [c] and it's [c2] a C corporation for the rest of the year. [d] The C corporation's year starts on [d2] May 27, the day of the sale. [last] So the S corporation's last day is [last2] the day before, May 26. [sml] And it ends for [sml2] every owner. [onl] It doesn't matter that it was [onl2] only 2%, [acc] or that Gavin [acc2] didn't mean to end anything. [los] Donna and Lionel didn't sell a share, and they [los2] lose the election, too. [oth] Other things [ti3] would end it on the day that they happen. [o1] A corporation [o1b] buys one share. [o2] An owner who isn't a citizen moves away, and becomes [o2b] a nonresident alien. [o3] An estate gives its shares to several people, and one of them is [o3b] shareholder number 101. [o4] Or the company issues [o4b] preferred stock.
 
-## The owners vote to end it (vote)
+## The owners decide to end it (vote)
 
 ```screen
 # Now say that __@ti1 nobody sold a share__
@@ -158,9 +158,9 @@ buckets h=210
   - @g2 __@g2b* More than half__ of the shares
 ```
 
-The second way is on purpose. Say that [ti1] nobody sold any shares, and Donna wants to end the election. [a1] She has [a1b] 350 shares, and each one has a vote. [a2] Gavin has [a2b] 250, and they vote, too. [li] Lionel has [a3] 400 shares with [a3b] no vote at all. [a4] That's [a4b] 1,000 shares. Can Donna do it alone? She has [dv] most of the votes, but a revocation doesn't go by votes. [half] It takes [ti2] more than half of the shares, voting and nonvoting together. [p2] Here, that's more than 500. [p1] Donna has [p1b] only 350, so she can't do it alone. [p3] If Lionel agrees, [p4] his [p4b] 400 shares count, too. [sum] That makes [sum2] 750, and it's enough. [p5] And read carefully, because [p5b] exactly half isn't enough. [eq] When there are two owners, with [eq2] 50% each, [eq3] neither one can end it alone. [eq4] They have to [eq5] do it together. [sta] So starting is harder than [ti3] stopping. [g1] To elect, [g1b] every shareholder has to consent. [g2] To revoke, it's only [g2b] more than half of the shares.
+The second way is on purpose. Say that [ti1] nobody sold any shares, and Donna wants to end the election. [a1] She has [a1b] 350 shares, and each one has a vote. [a2] Gavin has [a2b] 250, and they vote, too. [li] Lionel has [a3] 400 shares with [a3b] no vote at all. [a4] That's [a4b] 1,000 shares. Can Donna do it alone? [pause 1] She has [dv] most of the votes, but a revocation doesn't go by votes. [half] It takes [ti2] more than half of the shares, voting and nonvoting together. [p2] Here, that's more than 500. [p1] Donna has [p1b] only 350, so she can't do it alone. [p3] If Lionel agrees, [p4] his [p4b] 400 shares count, too. [sum] That makes [sum2] 750, and it's enough. [p5] And read carefully, because [p5b] exactly half isn't enough. [eq] When there are two owners, with [eq2] 50% each, [eq3] neither one can end it alone. [eq4] They have to [eq5] do it together. [sta] So starting is harder than [ti3] stopping. [g1] To elect, [g1b] every shareholder has to consent. [g2] To revoke, it's only [g2b] more than half of the shares.
 
-## When does the vote count? (date)
+## When does a revocation start? (date)
 
 ```screen
 # With no date in it, look for __@ti1 March 15__
@@ -182,12 +182,12 @@ text @fut It has to be __@fut2=yellow a date in the future__
 --- @all
 # Three revocations, and __@ti3 three dates__
 table Kodiak Inc. files on | The date in it | The election ends
-- @t1 February 26, 2027 | None | @t1b __@t1c* January 1, 2027__
-- @t2 April 9, 2027 | None | @t2b __@t2c* January 1, 2028__
-- @t3 April 9, 2027 | July 1, 2027 | @t3b __@t3c* July 1, 2027__
+- @t1 February 26, 2027 | None | @t1b! __@t1c* January 1, 2027__
+- @t2 April 9, 2027 | None | @t2b! __@t2c* January 1, 2028__
+- @t3 April 9, 2027 | July 1, 2027 | @t3b! __@t3c* July 1, 2027__
 ```
 
-When does a revocation take effect? If it doesn't name a date, look for [ti1] [m] [m2] March 15. That's the 15th day of [m3] the third month. [e1] If it's filed [e1b] by then, it goes back to January 1, and Kodiak is a C corporation for all of 2027. [e2] If it's filed [e2b] any later, it starts with the next year, 2028. [nam] But the owners can also [ti2] name a date. [f] Say that they file it on April 9, [j] and it says [j2] July 1. [k1] Then Kodiak stays an S corporation through June, [k2] and it's a C corporation from July 1. [fut] Only [fut2] a date in the future works, so they can't pick one that has passed. [all] Let's put [ti3] all three together. [t1] Filed on February 26, with no date in it. [t1b] That's in time, so it ends on [t1c] January 1 of the same year. [t2] Filed on April 9, with no date. [t2b] Too late, so it's [t2c] January 1, 2028. [t3] And filed on April 9, with July 1 in it? [t3b] It ends on [t3c] July 1.
+When does a revocation take effect? If it doesn't name a date, look for [ti1] [m] [m2] March 15. That's the 15th day of [m3] the third month. [e1] If it's filed [e1b] by then, it goes back to January 1, and Kodiak is a C corporation for all of 2027. [e2] If it's filed [e2b] any later, it starts with the next year, 2028. [nam] But the owners can also [ti2] name a date. [f] Say that they file it on April 9, [j] and it says [j2] July 1. [k1] Then Kodiak stays an S corporation through June, [k2] and it's a C corporation from July 1. [fut] Only [fut2] a date in the future works, so they can't pick one that has passed. [all] Let's put [ti3] all three together. [t1] Filed on February 26, with no date in it. [t1b] That's in time, so it ends on [t1c] January 1 of the same year. [t2] Filed on April 9, with no date. [t2b] Too late, so it's [t2c] January 1, 2028. [t3] And filed on April 9, with July 1 in it? [pause 1] [t3b] It ends on [t3c] July 1.
 
 ## Too much passive income (passive)
 
@@ -202,7 +202,7 @@ list plain
 - @ep It still has __@ep2=yellow* accumulated // earnings and profits (E&P)__
 - @ep3 Old profits that it __@ep4 never paid out__
 --- @what
-# Four kinds of __@wh2* passive investment income__
+# Look for __@wh2* passive investment income__
 cards h=220
 - @y1 ![rental] Rent
 - @y2 ![bank] Interest
@@ -263,7 +263,7 @@ stack @d1 max=500000 So the income is split the same way
 table | By the day | Closing the books
 - @k1 The S part | $200,000 | ((@k1b $320,000))
 - @k2 The C part | 300,000 | ((@k2b=black 180,000))
-- (total) @k3 Kodiak Inc.'s tax, at 21% | ((@k3b=black $63,000)) | ((@k3c $37,800))
+- @k3 Kodiak Inc.'s tax: 21% of the C part | ((@k3b=black $63,000)) | ((@k3c $37,800))
 --- @choose
 # When do they __@ti3 close the books__?
 buckets h=200
@@ -300,10 +300,10 @@ list plain
 - @i1 If nobody __@i1b meant to end it__
 - @i2 And they __@i2b fix it quickly__
 - @i3 Gavin __@i3b buys the shares back__
-text @rev A vote to revoke __@rev2=yellow is not an accident__
+text @rev A revocation __@rev2=yellow is not an accident__
 ```
 
-Can Kodiak just elect again? [y1] Not right away. Once an election ends, a corporation generally [ti1] has to wait for five tax years, [iu] unless the IRS agrees [iu2] to let it back in sooner. [f1] Kodiak is a C corporation from May 2027, so its [f1b] five tax years are 2027 to 2031. [f2] The first year that a new election could cover is [f2b] 2032. That's a long wait for a sale of 2%. [wai] But this one was [ti2] an accident, and there's a rule for that. [irs] The IRS can [irs2] waive it, and let the election go on, [i1] if nobody [i1b] meant to end it, [i2] and they [i2b] fix it quickly. [i3] So [ga2] Gavin should [i3b] buy the shares back from the partnership right away, and Kodiak should ask the IRS. [rev] That won't help after a vote, because a vote [rev2] isn't an accident.
+Can Kodiak just elect again? [y1] Not right away. Once an election ends, a corporation generally [ti1] has to wait for five tax years, [iu] unless the IRS agrees [iu2] to let it back in sooner. [f1] Kodiak is a C corporation from May 2027, so its [f1b] five tax years are 2027 to 2031. [f2] The first year that a new election could cover is [f2b] 2032. That's a long wait for a sale of 2%. [wai] But this one was [ti2] an accident, and there's a rule for that. [irs] The IRS can [irs2] waive it, and let the election go on, [i1] if nobody [i1b] meant to end it, [i2] and they [i2b] fix it quickly. [i3] So [ga2] Gavin should [i3b] buy the shares back from the partnership right away, and Kodiak should ask the IRS. [rev] That won't help after a revocation, because a revocation [rev2] isn't an accident.
 
 ## The whole thing on one screen (recap)
 
@@ -311,14 +311,14 @@ Can Kodiak just elect again? [y1] Not right away. Once an election ends, a corpo
 # When does it __@ti1 end__?
 recap
 - @r1 :ban: It breaks a rule | __@r1b* That same day__
-- @r2 :vote: The owners vote | __@r2b* More than half__ of the shares
+- @r2 :vote: The owners revoke it | __@r2b* More than half__ of the shares
 - @r3 :calendar: Its date | January 1, __@r3b* this year or next__, or the date in it
 - @r4 :coins: Passive income | After __@r4b* three years__, for a former C corporation
 - @r5 :scissors: A year cut in two | __@r5b* By the day__, or close the books
 - @r6 :hourglass: To elect again | Wait __@r6b* five tax years__
 ```
 
-So [ti1] when does it end? [r1] If the company breaks a rule, [r1b] that same day. [r2] If the owners vote, they need [r2b] more than half of the shares, [r3] and it starts on January 1 [r3b] of this year or the next one, or on a later date that they name. [r4] Passive income ends it after [r4b] three years in a row, but only for a company with profits from its time as a C corporation. [r5] When a year is cut in two, split it [r5b] by the day, unless they close the books. [r6] And to elect again, it usually waits [r6b] five tax years.
+So [ti1] when does it end? [r1] If the company breaks a rule, [r1b] that same day. [r2] If the owners revoke it, that takes [r2b] more than half of the shares, [r3] and it starts on January 1 [r3b] of this year or the next one, or on a later date that they name. [r4] Passive income ends it after [r4b] three years in a row, but only for a company with profits from its time as a C corporation. [r5] When a year is cut in two, split it [r5b] by the day, unless they close the books. [r6] And to elect again, it usually waits [r6b] five tax years.
 
 ## Where to go next (outro)
 

@@ -1,36 +1,8 @@
 {
-  "pizza": {
-    "shape": "square",
-    "shows": "One open flat white pizza box with a green lid stands on a tile, and in it lies a whole round pizza with cheese, tomato slices, and green basil leaves, cut into eight pieces, with one piece pulled a little out. No logo and no words."
-  },
-  "donna": {
-    "shape": "square",
-    "heads": [[0.32, 0.05]],
-    "bears": ["polar"],
-    "shows": "A grown polar bear in a green tracksuit with a whistle on a cord around its neck stands on the left and smiles, and next to it stands a big round trampoline with a black mat, a green padded edge, and short gray legs, as high as the bear's waist. Nothing stands behind or above the bear's head. No words."
-  },
-  "gavin-sells": {
-    "shape": "square",
-    "heads": [[0.27, 0.08]],
-    "bears": ["brown", "panda"],
-    "shows": "A grown brown bear in a gray hoodie on the left hands one small white stock certificate with a green border to a grown giant panda in a charcoal suit and a green tie on the right, who takes it with one paw and holds a brown briefcase in the other. They stand on a plain tile. Nothing stands behind or above their heads. No words."
-  },
-  "lionel": {
-    "shape": "square",
-    "heads": [[0.5, 0.06]],
-    "bears": ["panda"],
-    "shows": "A grown giant panda in a green knitted vest sits on the green padded edge of a low round trampoline with a black mat, and holds a thick stack of white stock certificates with gray borders on its lap with both paws. Nothing stands behind or above its head. No words."
-  },
-  "jump-winter": {
-    "shape": "square",
-    "bears": ["brown", "panda"],
-    "young": true,
-    "shows": "A room of a trampoline park, cut open to show the inside, on a tile with snow around it: a brown bear child and a giant panda child in green socks jump high over two big square trampolines with black mats and green padded edges, and through a wide window behind them snow falls on a white pine tree. No words."
-  },
-  "give-back": {
-    "shape": "square",
-    "heads": [[0.27, 0.08]],
-    "bears": ["brown", "panda"],
-    "shows": "A grown brown bear in a gray hoodie on the left, looking sorry, holds out a neat stack of plain green banknotes with one paw and takes back one small white stock certificate with a green border with the other, from a grown giant panda in a charcoal suit and a green tie on the right. They stand on a plain tile. Nothing stands behind or above their heads. No words."
-  }
+  "pizza": {"shape": "square", "shows": "One open flat white pizza box with a green lid stands on a tile, and in it lies a whole round pizza with cheese, tomato slices, and green basil leaves, cut into eight pieces, with one piece pulled a little out. No logo and no words."},
+  "donna": {"shape": "square", "heads": [[0.31, 0.01]], "bears": ["polar"], "shows": "A grown polar bear in a green tracksuit with a whistle on a cord around its neck stands on the left and smiles, and next to it stands a big round trampoline with a black mat, a green padded edge, and short gray legs, as high as the bear's waist. Nothing stands behind or above the bear's head. No words."},
+  "gavin-sells": {"shape": "square", "heads": [[0.25, 0.03]], "bears": ["brown", "panda"], "shows": "A grown brown bear in a gray hoodie on the left hands one small white stock certificate with a green border to a grown giant panda in a charcoal suit and a green tie on the right, who takes it with one paw and holds a brown briefcase in the other. They stand on a plain tile. Nothing stands behind or above their heads. No words."},
+  "lionel": {"shape": "square", "heads": [[0.58, 0.03]], "bears": ["panda"], "shows": "A grown giant panda in a green knitted vest sits on the green padded edge of a low round trampoline with a black mat, and holds a thick stack of white stock certificates with gray borders on its lap with both paws. Nothing stands behind or above its head. No words."},
+  "jump-winter": {"shape": "square", "bears": ["brown", "panda"], "young": true, "shows": "A room of a trampoline park, cut open to show the inside, on a tile with snow around it: a brown bear child and a giant panda child in green socks jump high over two big square trampolines with black mats and green padded edges, and through a wide window behind them snow falls on a white pine tree. No words."},
+  "give-back": {"shape": "square", "heads": [[0.25, 0.03]], "bears": ["brown", "panda"], "shows": "A grown brown bear in a gray hoodie on the left, looking sorry, holds out a neat stack of plain green banknotes with one paw and takes back one small white stock certificate with a green border with the other, from a grown giant panda in a charcoal suit and a green tie on the right. They stand on a plain tile. Nothing stands behind or above their heads. No words."}
 }

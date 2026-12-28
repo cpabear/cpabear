@@ -116,11 +116,11 @@ text @a4 Held four years, as an investment: // __@a4b* a long-term capital gain_
 --- @b0
 # It belongs __@ti2 on Schedule K__
 strip 1
+text @b4 The owners __@b4b* use their own rates__, and their own gains and losses
 table | Draft | Correct
 - @b1 Page 1, line 5: other income | $14,000 | ((@b1b=black 0))
 - @b2 Schedule K, line 8a: long-term gain | 0 | ((@b2b $14,000))
 - (total) @b3 Ordinary business income | $200,000 | ((@b3b $186,000))
-text @b4 The owners __@b4b* use their own rates__, and their own gains and losses
 strip done 1 @b3+1 -$14,000
 --- @c0
 # Message 2: __@ti3 a gift__ in other deductions
@@ -136,7 +136,7 @@ list plain
 # Without that deduction, page 1 __@ti4 goes up__
 strip 2
 table | Draft | Correct
-- @d1 Page 1, line 20: other deductions | $6,000 | ((@d1b=black 0))
+- @d1 Page 1: the gift in line 20 | $6,000 | ((@d1b=black 0))
 - @d2 Schedule K, line 12a: cash gifts | 0 | ((@d2b $6,000))
 - (total) @d3 Ordinary business income | $186,000 | ((@d3b $192,000))
 text @d4 The gain made page 1 __@d4b=yellow* too high__, and the gift made it __@d4c=yellow* too low__
@@ -228,7 +228,7 @@ list plain
 strip done 4 @l3+1 No change
 ```
 
-Message 4 says that officers have [ti1] no pay. [ja] The return shows [jab] distributions to the owners, but nothing on line 7, which is for officers. The IRS would ask about that, too, [jb] because Silas is an officer, and [jbb] he works there. [j0] So Wendy checks the payroll, and he has a W-2 for [j0b] $80,000. [jt] It was only [ti5] on the wrong line. [j1] She puts [j1b] $80,000 on line 7, [j2] and leaves [j2b] $130,000 on line 8. [j3] Together, they're [j3b] still $210,000, so income doesn't change. [k0] But look for what comes with it. Now [ti2] a form is missing. [k1] It's Form {1125-E|eleven twenty-five E}, [k2] and it's needed when total receipts are [k2b] $500,000 or more. [k3] Grizzly's sales are [k3b] $800,000, so she adds it. [l0] Now change one fact. What if Silas had [ti3] no W-2 at all? [l1] You [l1b] can't add wages to a return if nobody paid them. [l2] And the IRS can treat [l2b] his distributions as wages. [l3] So that isn't something to fix in the software. Wendy would have to [l3b] call the client.
+Message 4 says that officers have [ti1] no pay. [ja] The return shows [jab] distributions to the owners, but nothing on line 7, which is for officers. The IRS could ask about that, too, [jb] because Silas is an officer, and [jbb] he works there. [j0] So Wendy checks the payroll, and he has a W-2 for [j0b] $80,000. [jt] It was only [ti5] on the wrong line. [j1] She puts [j1b] $80,000 on line 7, [j2] and leaves [j2b] $130,000 on line 8. [j3] Together, they're [j3b] still $210,000, so income doesn't change. [k0] But look for what comes with it. Now [ti2] a form is missing. [k1] It's Form {1125-E|eleven twenty-five E}, [k2] and it's needed when total receipts are [k2b] $500,000 or more. [k3] Grizzly's sales are [k3b] $800,000, so she adds it. [l0] Now change one fact. What if Silas had [ti3] no W-2 at all? [l1] You [l1b] can't add wages to a return if nobody paid them. [l2] And the IRS can treat [l2b] his distributions as wages. [l3] So that isn't something to fix in the software. Wendy would have to [l3b] call the client.
 
 ## Two totals, $3,000 apart (mone)
 
@@ -368,4 +368,4 @@ Here's [ti1] what each message taught us. [ra] A capital gain goes on its own li
 
 ## Where to go next (outro)
 
-So when the software sends you a message, don't ask how to make it go away. Ask what it's found. [links] The chapter is free on cpabear.com. It has a whole return with seven messages for you to clear, and there's a simulation, too. [next] That's the last of our videos on S corporations. The next one is about organizations that usually don't pay income tax at all, and which gifts to them you can deduct. [date] See you there.
+So when the software sends you a message, don't ask how to make it go away. Ask what it found. [links] The chapter is free on cpabear.com. It has a whole return with seven messages for you to clear, and there's a simulation, too. [next] That's the last of our videos on S corporations. The next one is about organizations that usually don't pay income tax at all, and which gifts to them you can deduct. [date] See you there.
