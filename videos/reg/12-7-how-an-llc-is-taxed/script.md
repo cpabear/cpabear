@@ -41,26 +41,27 @@ logo chrysler
 [left 38]
 image car 1:1 w=460
 [right]
-big @s1 Most of its U.S. subsidiaries // were __@s1b LLCs, too__
+big @s2 Chrysler Group LLC // __@s2b held 100%__ of each
 list plain
-- @s2 Chrysler Group LLC // was __@s2b the only owner__
+- @s1 Nearly all were __@s1b LLCs, too__
 - @s3 For federal tax, they were "__@s3b=line disregarded__"
+text @s4 One carmaker, and // __@s4b* two of the four answers__
 small Chrysler Group LLC, Form 10-K for 2013
 ```
 
-A limited liability company, or LLC, is a business that [ti1] a state creates. [a1] [a2] Its owners are called [a2b] members, [a3] and they generally [a3b] don't owe its debts. [four] But [a4] there's [a4b] no federal income tax return that's just for LLCs. So [ti2] tax law treats each one as something that it already knows: [k1] part of its owner, [k2] a partnership, [k3] an S corporation, [k4] or a C corporation. And that decides who files, and who pays. [ch] Look at [ti3] Chrysler. In 2013, the carmaker was an LLC, [c1] with two owners. [c2] Fiat had [c2b] 58.5%, [c3] and a trust for retired workers' health care had [c3b] 41.5%. [c4] Two owners, so it was [c4b] taxed as a partnership. [sub] And below it were smaller companies. [s1] Most of the ones in the United States were [s1b] LLCs, too, [s2] and Chrysler was [s2b] [ti4] the only owner. [s3] So for federal tax, they were [s3b] disregarded, like parts of Chrysler. One company had two of the four answers. [title] In this video, we'll [sort] sort an LLC with two questions. Then we'll follow a small one with [one] one owner, with [two] two, and after [elect] an election. We'll see [limits] who can't choose, and for how long, and [back] why it costs so much to go back. And at the end, we'll see [owners] what changes for the owners, and [same] what stays the same.
+[a1] A limited liability company, or LLC, is a business that [ti1] a state creates. [a2] Its owners are called [a2b] members, [a3] and they generally [a3b] don't owe its debts. [four] But [a4] there's [a4b] no federal income tax return that's just for LLCs. So [ti2] tax law treats each one as something that it already knows: [k1] part of its owner, [k2] a partnership, [k3] an S corporation, [k4] or a C corporation. And that decides who files, and who pays. [ch] Look at [ti3] Chrysler. In 2013, it was an LLC, [c1] with two owners. [c2] Fiat had [c2b] 58.5%, [c3] and a trust for retired workers' health care had [c3b] 41.5%. [c4] Two owners, so it was [c4b] taxed as a partnership. [sub] Below it were smaller U.S. companies that [ti4] had one owner. [s2] Chrysler [s2b] held 100% of each. [s1] Nearly all of those were [s1b] LLCs, too, [s3] so for federal tax, they were [s3b] disregarded, like parts of Chrysler. [s4] So one carmaker had [s4b] two of the four answers. [title] In this video, we'll [sort] sort an LLC with two questions. Then we'll follow a small one with [one] one owner, with [two] two, and after [elect] an election. We'll see [limits] who can't choose, and for how long, and [back] why it costs so much to go back. And at the end, we'll see [owners] what changes for the owners, and [same] what stays the same.
 
 ## Two questions sort them all (sort)
 
 ```screen
-# An LLC gets __@ti1 two questions__
+# Tax law asks an LLC __@ti1 two questions__
 [left 38]
 image sorter 1:1 w=500
 [right]
 list numbers
 - @q01 Did it __@q01b choose__ how to be taxed?
 - @q02 If not, __@q02b how many owners__ does it have?
-text @q03 Doing nothing __@q03b* is an answer, too__
+text @q03 Filing nothing __@q03b* is an answer, too__
 --- @st
 # No form? Then __@ti2 count the members__
 stairs
@@ -70,7 +71,7 @@ stairs
 small For an LLC formed in the United States
 ```
 
-Tax law asks [ti1] two questions about an LLC. [q01] Did it [q01b] choose how it wants to be taxed? [q02] And if not, [q02b] how many owners does it have? [q03] Many small ones never file anything about it, and [q03b] that's an answer, too. It's called the default. [st] So go down the steps. [q1] First, does this LLC keep the default? [q1n] If it doesn't, it has filed a form, and it's taxed as a corporation. [q2] If it does, [ti2] count the members. Are there two or more? [q2n] If there's only one, the LLC is disregarded. [q3] And if there are two or more, it's a partnership.
+Tax law asks an LLC [ti1] two questions. [q01] Did it [q01b] choose how it wants to be taxed? [q02] And if not, [q02b] how many owners does it have? [q03] If it files nothing, [q03b] that's an answer, too. It's called the default. [st] So go down the steps. [q1] First, does this LLC keep the default? [q1n] If it doesn't, it has filed a form, and it's taxed as a corporation. [q2] If it does, [ti2] count the members. Are there two or more? [q2n] If there's only one, the LLC is disregarded. [q3] And if there are two or more, it's a partnership.
 
 ## One member: the return looks through it (one)
 
@@ -97,7 +98,7 @@ text @k4 She owes __@k4b* self-employment tax__ on it, too
 table The only member is | The profit goes on
 - @w1 A person with a business | __@w1b Schedule C__ of their return
 - @w2 A person with a rental, or a farm | __@w2b Schedule E, or Schedule F__
-- @w3 A corporation | __@w3b* Its own Form 1120__, like a division
+- @w3 A corporation | __@w3b* The corporation's Form 1120__
 --- @ign
 # The LLC is __@ti4 not ignored__ for everything
 buckets h=230
@@ -163,7 +164,7 @@ table She sold 40% of each asset | Amount
 - (total) @g7 Her taxable gain | ((@g7b $40,000))
 ```
 
-In 2026, [n1] [ti1] Stan joins, on July 1, [j1] and gets [j1b] 40%. [j2] Now there are [j2b] two members. [j3] So the LLC is [j3b] a partnership, from that same day. [j4] And they file [j4b] no form to change it. It happens by itself. [yr] So 2026 has [ti2] two answers. [y1] The first half of the year is on Laura's own return, [y3] [y3b] and from July 1, [y2] the second half goes on a Form 1065. [k] The picture changes, too. [m1] Now the LLC [m1b] does file a return, a Form 1065, but it doesn't pay the income tax. [m2] 60% of the profit goes to [ti3] Laura's return, [m2b] on a K-1, [m3] and 40% goes to Stan's, [m3b] on another one. [how] It also matters how Stan comes in. [h1] Say that the business is worth [h1b] $150,000. He can [ti4] pay the LLC. [h2] He puts in [h2b] $100,000, and that makes 250,000. [h3] He owns 40% of that, and [h3b] nobody has a gain. [pay] Or he can [ti5] pay Laura. [h4] He gives her $60,000, and it goes [h4b] straight to her. [h5] For that, he gets 40% of [h5b] what she already has. [h6] And then she's [h6b] sold something. [gn] What did [ti6] Laura sell? In tax law, 40% of each thing in the business. [g5] Stan paid [g5b] $60,000. [g6] Her basis in everything was 50,000, and 40% of that is [g6b] $20,000. [g7] So she has [g7b] $40,000 of gain. He gets 40% both ways, and only one is taxed.
+In 2026, [n1] [ti1] Stan joins, on July 1, [j1] and gets [j1b] 40%. [j2] Now there are [j2b] two members. [j3] So the LLC is [j3b] a partnership, from that same day. [j4] And they file [j4b] no form to change it. It happens by itself. [yr] So 2026 has [ti2] two answers. [y1] The first half of the year is on Laura's own return, [y3] [y3b] and from July 1, [y2] the rest goes on a Form 1065. [k] [m1] Now the LLC [m1b] does file a return, a Form 1065, but it doesn't pay the income tax. [m2] 60% of the profit goes to [ti3] Laura's return, [m2b] on a K-1, [m3] and 40% goes to Stan's, [m3b] on another one. [how] It also matters how Stan comes in. [h1] Say that the business is worth [h1b] $150,000. He can [ti4] pay the LLC. [h2] He puts in [h2b] $100,000, and that makes 250,000. [h3] He owns 40% of that, and [h3b] nobody has a gain. [pay] Or he can [ti5] pay Laura. [h4] He gives her $60,000, and it goes [h4b] straight to her. [h5] For that, he gets 40% of [h5b] what she already has. [h6] And then she's [h6b] sold something. [gn] What did [ti6] Laura sell? In tax law, 40% of each thing in the business. [g5] Stan paid [g5b] $60,000. [g6] Her basis in everything was 50,000, and 40% of that is [g6b] $20,000. [g7] So she has [g7b] $40,000 of gain. He gets 40% both ways, and only one is taxed.
 
 ## An LLC can choose to be a corporation (elect)
 
@@ -174,7 +175,8 @@ buckets h=230
   - @f2 The LLC is taxed as // __@f2b* a C corporation__
 - @f3 ![stamp] __@f3b Form 2553__
   - @f4 The LLC is taxed as // __@f4b* an S corporation__
-  - @f5 It needs // __@f5b no Form 8832__
+  - @f5 It needs __@f5b no Form 8832__
+text @f6 For the state, it is __@f6b* still an LLC__
 --- @c
 # As a C corporation, it __@ti2=yellow pays its own tax__
 svg h=640
@@ -202,16 +204,16 @@ list plain
 - @t3 After an election, it is // __@t3b* still a corporation__
 ```
 
-An LLC doesn't have to keep the default. It can choose, and there are [ti1] two forms for that. [f1] [f1b] With Form 8832, [f2] it's taxed as [f2b] a C corporation. [f3] [f3b] With Form 2553, [f4] it's taxed as [f4b] an S corporation. [f5] That one does both jobs, so there's [f5b] no need for the other form. The state still sees an LLC. Only the tax changes. [c] As a C corporation, [p1] it files a Form 1120, and [p1b] [ti2] pays its own tax. [p2] And when it pays dividends, Laura and Stan [p3b] are taxed on them, too. So that profit is taxed twice. [s] As an S corporation, it generally [ti3] doesn't pay income tax. [r1] It files [r1b] a Form 1120-S, [r2] and the profit goes to Laura and Stan [r2b] on K-1s. [ct] And after an election, the number of members [ti4] doesn't matter. [t1] Say that Stan leaves. [t2] With the default, the LLC would go back to being [t2b] disregarded. [t3] But once it's chosen to be a corporation, it's [t3b] still a corporation, with one member or with ten.
+An LLC doesn't have to keep the default. It can choose, and there are [ti1] two forms for that. [f1] [f1b] With Form 8832, [f2] it's taxed as [f2b] a C corporation. [f3] [f3b] With Form 2553, [f4] it's taxed as [f4b] an S corporation. [f5] That one does both jobs, so there's [f5b] no need for the other form. [f6] For the state, it's [f6b] still an LLC. Only the tax changes. [c] As a C corporation, [p1] it files [p1b] a Form 1120, and [ti2] pays its own tax, at 21%. [p2] And when it pays dividends, Laura and Stan [p3b] are taxed on them, too. So that profit is taxed twice. [s] As an S corporation, it generally [ti3] doesn't pay income tax. [r1] It files [r1b] a Form 1120-S, [r2] and the profit goes to Laura and Stan [r2b] on K-1s. [ct] And after an election, the number of members [ti4] doesn't matter. [t1] Say that Stan leaves. [t2] With the default, the LLC would go back to being [t2b] disregarded. [t3] But once it's chosen to be a corporation, it's [t3b] still a corporation, with one member or with ten.
 
 ## Who cannot choose, and for how long (limits)
 
 ```screen
 # To be an S corporation, check __@ti1 the members__
 table If this is one of the members | S corporation?
-- @x1 A U.S. citizen, or a resident | ((@x1b Yes))
-- @x2 A corporation | ((@x2b=black No))
-- @x3 A partnership, or an LLC taxed as one | ((@x3b=black No))
+- @x1 A U.S. citizen, or a resident | __@x1b Yes__
+- @x2 A corporation | __@x2b=yellow No__
+- @x3 A partnership, or an LLC taxed as one | __@x3b=yellow No__
 --- @ag
 # Then check __@ti2 the agreement__
 [left 38]
@@ -226,16 +228,16 @@ text @x6 If it breaks a rule later, // the LLC becomes __@x6b=yellow* a C corpor
 timeline pad=0 2026.6..2033
 - @z1 2027 w=360 __@z1b January 1, 2027__ ;; The election starts
 - @z2 span gray 2027..2032 __@z2b* 60 months__
-- @z3 2032 w=360 __@z3b January 1, 2032__ ;; It can choose again
+- @z3 2032 w=360 __@z3b January 1, 2032__ ;; A new choice can start
 text @z4 An election from the LLC's very first day // __@z4b does not start the 60 months__
 ```
 
-But not every LLC can be an S corporation. First, look at [ti1] the members, because they have to pass the same tests as shareholders. [x1] A U.S. citizen or resident? [x1b] Yes. [x2] A corporation? [x2b] No. [x3] And a partnership, or another LLC that's taxed as one? [x3b] No again. [ag] Then read [ti2] the agreement. [x4] In many LLCs, one member gets paid before the others, and [x4b] that's a no. An S corporation can have only one class of stock. [x5] But if only one member votes, [x5b] that's fine. [x6] And what if it breaks one of these rules later? It doesn't become a partnership. It's [x6b] a C corporation from then on. [sx] The next limit is time. After an LLC changes by election, it generally can't change again for [ti3] 60 months. [z1] If the election starts on [z1b] January 1, 2027, [z2] count [z2b] 60 months, [z3] and it can choose again on [z3b] January 1, 2032. [z4] But if it chose from its very first day, that wasn't a change, so [z4b] the 60 months don't start.
+But not every LLC can be an S corporation. First, look at [ti1] the members, because they have to pass the same tests as shareholders. [x1] A U.S. citizen or resident? [x1b] Yes. [x2] A corporation? [x2b] No. [x3] And a partnership, or another LLC that's taxed as one? [x3b] No again. [ag] Then read [ti2] the agreement. [x4] In many LLCs, one member gets paid before the others, and [x4b] that's a no. An S corporation can have only one class of stock. [x5] But if only one member votes, [x5b] that's fine. [x6] And what if it breaks one of these rules later? It doesn't become a partnership. It's [x6b] a C corporation from then on. [sx] The next limit is time. After an LLC changes by election, it generally can't change again for [ti3] 60 months. [z1] If the election starts on [z1b] January 1, 2027, [z2] count [z2b] 60 months, [z3] and a new choice can start on [z3b] January 1, 2032. [z4] But if it chose from its very first day, that wasn't a change, so [z4b] the 60 months don't start.
 
 ## Going back is the expensive part (back)
 
 ```screen
-# It is easy to go in, and __@ti1=yellow hard to come out__
+# It is easy to go in, and __@ti1=yellow costly to come out__
 [left 38]
 image one-way-gate 1:1 w=500
 [right]
@@ -259,12 +261,12 @@ list numbers
 text @v6 So think hard // __@v6b* before the election__
 ```
 
-Going into a corporation and coming out of one [ti1] aren't the same. [b1] When a partnership chooses to be a corporation, there's generally [b1b] no tax on the change. [b2] But coming out is treated [b2b] like closing the corporation down. [lq] Say that the track has been a C corporation for years, and now it elects to be a partnership again. The law acts as if [ti2] everything in it were sold. [v1] The assets are worth [v1b] $250,000, [v2] and their basis is [v2b] 150,000. [v3] So the corporation is taxed on [v3b] $100,000 of gain, though nobody bought anything. [two2] So nothing moved, except on paper, and [ti3] there are two taxes. [v4] The corporation pays on [v4b] the $100,000. [v5] And Laura and Stan pay on [v5b] their own gain, if what they get is more than their basis. [v6] So think hard [v6b] before the election, not after.
+It's easy to go into a corporation, and [ti1] costly to come out. [b1] When a partnership chooses to be a corporation, there's generally [b1b] no tax on the change. [b2] But coming out is treated [b2b] like closing the corporation down. [lq] Say that the track has been a C corporation for six years, and now it elects to be a partnership again. The law acts as if [ti2] everything in it were sold. [v1] The assets are worth [v1b] $250,000, [v2] and their basis is [v2b] 150,000. [v3] So the corporation is taxed on [v3b] $100,000 of gain, though nobody bought anything. [two2] So nothing moved, except on paper, and [ti3] there are two taxes. [v4] The corporation pays on [v4b] the $100,000. [v5] And Laura and Stan pay on [v5b] their own gain, if what they get is more than their basis. [v6] So think hard [v6b] before the election, not after.
 
 ## What changes for the owners (owners)
 
 ```screen
-# The class decides __@ti1 how they are paid__
+# The tax class decides __@ti1 how they are paid__
 table The LLC is taxed as | The profit | Pay for a member's work
 - @u1 Disregarded | Taxed __@u1b once__ | __@u1c Not wages__
 - @u2 A partnership | Taxed __@u2b once__ | __@u2c Guaranteed payments__
@@ -274,9 +276,10 @@ table The LLC is taxed as | The profit | Pay for a member's work
 # It also decides __@ti2 self-employment tax__
 stack @e1 max=80 Disregarded: Laura's $80,000
 - @e1 dark 80 $80,000 of profit ;; __@e1b=yellow* Self-employment tax__
-stack @e2 max=80 As an S corporation, if she had the same $80,000
-- @e2 dark 50 $50,000 of wages ;; __@e2b Payroll taxes__
+stack @e2 max=80 An example, as an S corporation: the same $80,000
+- @e2 dark 50 __@e2a $50,000__ of wages ;; __@e2b Payroll taxes__
 - @e3 green 30 $30,000 of profit ;; __@e3b* Neither of those taxes__
+small Our own numbers, before the company's part of the payroll taxes
 --- @lo
 # Then the LLC __@ti3 borrows $50,000__
 [left 38]
@@ -286,7 +289,7 @@ big @l3 It comes from a bank
 list plain
 - @l4 No member __@l4b guarantees it__
 - @l5 Stan had put in __@l5b $100,000__
-text @l6 So what is __@l6b Stan's basis__?
+text @l6 Before any profit or loss, // what is __@l6b Stan's basis__?
 --- @ln
 # The loan counts __@ti4 in only one of these__
 columns h=400 $ stacked max=130000
@@ -296,7 +299,7 @@ columns h=400 $ stacked max=130000
 - @l2 As an // S corporation | ((@l2b=black 100000))
 ```
 
-So what changes for the owners? First, [ti1] how they're paid. [u1] In a disregarded LLC, the profit is taxed [u1b] once, and what Laura takes out [u1c] isn't wages. [u2] In a partnership, it's also [u2b] once, and pay for a member's work is [u2c] a guaranteed payment. [u3] In an S corporation, it's [u3b] once again, but a member who works there gets [u3c] wages. [u4] And in a C corporation, there are [u4c] wages, too, and dividends make it [u4b] twice. [se] Second, there's [ti2] self-employment tax. [e1] Take Laura's $80,000, back when she was the only member. She owed [e1b] self-employment tax on that profit. [e2] As an S corporation, say that it pays her $50,000 of wages, a fair amount for her work. Those have [e2b] payroll taxes. [e3] But the $30,000 of profit that's left has [e3b] neither of those taxes. [lo] And third, their basis changes. Say that the LLC [ti3] borrows $50,000 [l3] from a bank. [l4] Neither member [l4b] guarantees it. [l5] Stan had put in [l5b] $100,000. [l6] So what's [l6b] his basis now? [ln] [l1] In a partnership, 40% of the loan is his, and [l1b] that adds $20,000. [l2] In an S corporation, the same loan adds nothing, and he has [l2b] only his $100,000. So it helps him [ti4] in only one of them, and that matters in a year with a loss.
+So what changes for the owners? First, [ti1] how they're paid. [u1] In a disregarded LLC, the profit is taxed [u1b] once, and what Laura takes out [u1c] isn't wages. [u2] In a partnership, it's also [u2b] once, and pay for a member's work is [u2c] a guaranteed payment. [u3] In an S corporation, it's [u3b] once again, but a member who works there gets [u3c] wages. [u4] And in a C corporation, there are [u4c] wages, too, and dividends make it [u4b] twice. [se] Second, there's [ti2] self-employment tax. [e1] Take Laura's $80,000, back when she was the only member. She owed [e1b] self-employment tax on that profit. [e2] Now an example, as an S corporation. Say that it pays her [e2a] $50,000 of wages, a reasonable amount for her work. Those have [e2b] payroll taxes. [e3] The other $30,000 is profit, and it has [e3b] neither of those taxes. [lo] And third, their basis changes. Say that the LLC [ti3] borrows $50,000 [l3] from a bank. [l4] Neither member [l4b] guarantees it. [l5] Stan had put in [l5b] $100,000. [l6] Before any profit or loss, what's [l6b] his basis? [ln] [l1] In a partnership, 40% of the loan is his, and [l1b] that adds $20,000. [l2] In an S corporation, the same loan adds nothing, and he has [l2b] only his $100,000. So it helps him [ti4] in only one of them, and that matters in a year with a loss.
 
 ## What stays the same (same)
 
@@ -325,17 +328,17 @@ And here's what doesn't change. One night, [ti1] a pile of spare tires at the tr
 ## An LLC on one screen (recap)
 
 ```screen
-# Find the class first, and __@ti1 the rest follows__
+# Find the tax class first, and __@ti1 the rest follows__
 recap
 - @r1 :map-pin: State law | Creates an LLC, and __@r1b* protects its members__
 - @r2 :user: One member | __@r2b* Disregarded__, on the owner's return
 - @r3 :users: Two or more | __@r3b* A partnership__, with a K-1 for each
-- @r4 :file-pen-line: An election | Form 8832 for a C corporation, // __@r4b Form 2553__ for an S corporation
+- @r4 :file-pen-line: An election | __@r4a Form 8832__ for a C corporation, // __@r4b Form 2553__ for an S corporation
 - @r5 :calendar-clock: After a change | Generally __@r5b* 60 months__ until the next one
 - @r6 :door-open: Coming out | Taxed as if // __@r6b=yellow* everything were sold__
 ```
 
-Here's the whole thing. [r1] State law creates an LLC, and [r1b] protects its members. [r2] With one member, it's [r2b] disregarded, on the owner's return. [r3] With two or more, it's [r3b] a partnership. [r4] Or it can choose, with Form 8832 for a C corporation, or [r4b] 2553 for an S corporation. [r5] After a change by election, it's generally [r5b] 60 months until the next one. [r6] And coming out of a corporation is taxed as if [r6b] everything were sold. So find the class first, and [ti1] the rest follows.
+Here's the whole thing. [r1] State law creates an LLC, and [r1b] protects its members. [r2] With one member, it's [r2b] disregarded, on the owner's return. [r3] With two or more, it's [r3b] a partnership. [r4] Or it can choose, with [r4a] Form 8832 for a C corporation, or [r4b] 2553 for an S corporation. [r5] After a change by election, it's generally [r5b] 60 months until the next one. [r6] And coming out of a corporation is taxed as if [r6b] everything were sold. So find the tax class first, and [ti1] the rest follows.
 
 ## Where to go next (outro)
 

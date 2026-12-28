@@ -21,7 +21,7 @@ list plain
 - @a3 You __@a3b* find what is wrong__, and fix it
 text @a4 Each partner's own return // __@a4b copies from it__
 --- @wn
-# This draft has __@ti2=yellow nine wrong numbers__
+# You __@ti2 fix nine numbers__ in this draft
 [left 38]
 image exhibits 1:1 w=500
 [right]
@@ -31,7 +31,7 @@ list plain
 - @w3 The other __@w3b=yellow* seven are up to you__
 ```
 
-When a tax return is drafted, somebody has to review it. That means you [ti1] check it against the facts. [a1] Form 1065 is the return of a partnership. [a2] One person drafts it, [a3] and another one [a3b] finds what's wrong, and fixes it. [a4] And it matters more than once, because each partner's own return [a4b] copies from it. [wn] Here's a draft with [ti2] nine wrong numbers. [w1] The software checked it, and printed [w1b] three messages. [w2] They mention [w2b] two of the nine. [w3] The other [w3b] seven are up to you. [title] In this video, we'll work the whole simulation. We'll see [view] what's on the screen, and start with [lorna] the software's warning. Then we'll move [health] a partner's insurance, clean up [page1] page 1, and see [total] what the total was hiding. After that comes [se] the self-employment line, and [hana] one partner's K-1. And at the end, we'll [messages] answer all three messages.
+When a tax return is drafted, somebody has to review it. That means you [ti1] check it against the facts. [a1] Form 1065 is the return of a partnership. [a2] One person drafts it, [a3] and another one [a3b] finds what's wrong, and fixes it. [a4] And it matters more than once, because each partner's own return [a4b] copies from it. [wn] In this simulation, you [ti2] fix nine numbers in a draft. [w1] The software checked it, and printed [w1b] three messages. [w2] They mention [w2b] two of the nine. [w3] The other [w3b] seven are up to you. [title] In this video, we'll work the whole simulation. We'll see [view] what's on the screen, and start with [lorna] the software's warning. Then we'll move [health] a partner's insurance, clean up [page1] page 1, and see [total] what the total was hiding. After that comes [se] the self-employment line, and [hana] one partner's K-1. And at the end, we'll [messages] answer all three messages.
 
 ## What is on the screen (view)
 
@@ -56,11 +56,12 @@ cards h=290
 shot exam-view.png
 - @exh (until@open) box 38,400,1912,208 ;; 1
 - @open (until@colb) box 2008,228,940,1018 ;; 1
-- @colb box 1314,1076,520,620 ;; 2
+- @colb (until@first) box 1314,1076,520,620 ;; 2
+- @first box 1314,1076,520,86 ;; 2
 [right]
 list numbers
 - @exh Exhibits ;; Each opens beside the task
-- @colb Your answers ;; __@zero 0__ is an answer
+- @colb Your answers ;; The first one // __@firstb waits__
 [full]
 small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
 --- @ex
@@ -71,7 +72,7 @@ cards h=230
 - @e3 ![contract] __@e3+0.2 The agreement__ ;; __@e3b* What__ is it, really?
 ```
 
-The client is [cl] Hollowstone Surveying LP. It measures land. [cl2] LP stands for [cl2b] limited partnership. [cl3] Somebody drafted its return [cl3b] for 2026, and [ti4] you review it. [par] It has [ti1] three partners. [han] Hana Brekke is a general partner with 45%, and she [han2] works there full time. [ste] Stefan Vrabel has 45%, too, and [ste2] so does he. [lor] Lorna Abernethy is [lor3] a limited partner with 10%. She [lor2] put in $100,000, and she doesn't help run it. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] At the top are [ti2] three exhibits, [open] and each one opens beside the task. [colb] You type the correct amounts in this column. [zero] Zero can be an answer, too. [ex] The exhibits go together. For each amount, ask [ti3] two questions. [e1] The draft shows what the preparer did with it. [e2] The ledger says [e2b] how much it is. [e3] And the partnership agreement says [e3b] what it really is.
+The client is [cl] Hollowstone Surveying LP. It measures land. [cl2] LP stands for [cl2b] limited partnership. [cl3] Somebody drafted its return [cl3b] for 2026, and [ti4] you review it. [par] It has [ti1] three partners. [han] Hana Brekke is a general partner with 45%, and she [han2] works there full time. [ste] Stefan Vrabel also has 45%, and he [ste2] works full time, too. [lor] Lorna Abernethy is [lor3] a limited partner with 10%. She [lor2] put in $100,000, and she doesn't help run it. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] At the top are [ti2] three exhibits, [open] and each one opens beside the task. [colb] You type the correct amounts in this column. [first] The first one is the total of page 1. It depends on other lines, so [firstb] we'll come back to it. [ex] The exhibits go together. For each amount, ask [ti3] two questions. [e1] The draft shows what the preparer did with it. [e2] The ledger says [e2b] how much it is. [e3] And the partnership agreement says [e3b] what it really is.
 
 ## Start with the warning (lorna)
 
@@ -97,7 +98,7 @@ text @ag5 Each one is owed __@ag5b* whether or not there is income__
 # So is it __@ti2 a distribution__?
 buckets h=230
 - @d1 ![coins] A distribution
-  - @d2 The partners __@d2b decide__ // when, and how much
+  - @d2 The general partners // __@d2b decide__ when, // and how much
 - @g1 ![cash] __@g1b* A guaranteed payment__
   - @g2 It is owed // __@g2b even with no income__
   - @g3 Lorna's is for the use // __@g3b* of her capital__
@@ -109,7 +110,7 @@ table Schedule K | Draft | Correct
 text @l3 Page 1 deducts it, so // income __@l3b* goes down by $6,000__
 ```
 
-Start with the software's warning, because it's about [ti1] $6,000, and that's an easy amount to find. [n1] It's on the line for distributions. [n2] The draft says [n2b] $156,000, [n3] and the ledger says [n3b] $150,000. [n0] The $6,000 went to Lorna. [n4] The preparer called it [n4b] a distribution of her capital, and added it in. [ag] But what does [ti4] the agreement say? It promises four things. [ag1] Hana gets [ag1b] $72,000 a year for her services. [ag2] Stefan gets [ag2b] $48,000 for his. [ag3] The partnership pays for [ag3b] Hana's health insurance. [ag4] And Lorna gets [ag4b] 6% a year on the $100,000 that she put in. That's our $6,000. [ag5] And each one is owed [ag5b] whether or not there's income. [is] So is Lorna's payment [ti2] a distribution? [d1] With a distribution, [d2] the partners [d2b] decide when to pay it, and how much. [g1] [g1b] A guaranteed payment is different. [g2] It's owed [g2b] even with no income. So that's what this is, [g3] and it's for the use [g3b] of her capital. [la] That fixes two answers. [l1] Distributions go from [l1a] 156,000 [l1b] down to $150,000. [l2] And guaranteed payments for capital go from [l2a] zero [l2b] to $6,000. But follow it one step more, because [ti3] a third line moves. [l3] A guaranteed payment is a deduction on page 1, so the income [l3b] goes down by $6,000.
+Start with the software's warning, because it's about [ti1] $6,000, and that's an easy amount to find. [n1] It's on the line for distributions. [n2] The draft says [n2b] $156,000, [n3] and the ledger says [n3b] $150,000. [n0] The $6,000 went to Lorna. [n4] The preparer called it [n4b] a distribution of her capital, and added it in. [ag] But what does [ti4] the agreement say? It promises four things. [ag1] Hana gets [ag1b] $72,000 a year for her services. [ag2] Stefan gets [ag2b] $48,000 for his. [ag3] The partnership pays for [ag3b] Hana's health insurance. [ag4] And Lorna gets [ag4b] 6% a year on the $100,000 that she put in. That's our $6,000. [ag5] And each one is owed [ag5b] whether or not there's income. [is] So is Lorna's payment [ti2] a distribution? [d1] With a distribution, [d2] the general partners [d2b] decide when to pay it, and how much. [g1] [g1b] A guaranteed payment is different. [g2] It's owed [g2b] even with no income. So that's what this is, [g3] and it's for the use [g3b] of her capital. [la] That fixes two answers. [l1] Distributions go from [l1a] 156,000 [l1b] down to $150,000. [l2] And guaranteed payments for capital go from [l2a] zero [l2b] to $6,000. And [ti3] a third line moves, too. [l3] A guaranteed payment is a deduction on page 1, so the income [l3b] goes down by $6,000.
 
 ## Insurance on the wrong line (health)
 
@@ -167,7 +168,7 @@ image survey-truck 1:1 w=500
 [right]
 list plain
 - @t1 They used it in the business // for __@t1b four years__, and sold it at a loss
-- @t2 That is __@t2b* a Section 1231 loss__
+- @t2 That is __@t2b* a Section 1231 loss__, // on line 10 of Schedule K
 - @t3 Each partner adds it to // __@t3b their own Section 1231 gains and losses__
 --- @gif
 # The partners __@ti5 share the gift__
@@ -180,14 +181,14 @@ list plain
 - @gi3 Lorna: __@gi3b $500__
 text @gi4 Each one deducts it // __@gi4b* on their own return__
 --- @ka
-# Where do they __@ti4 go__?
+# Which lines do __@ti4 we fill in__?
 table Schedule K | Draft | Correct
 - @k1 Line 13a, cash contributions | $0 | ((@k1b $5,000))
 - @k2 Line 18c, nondeductible expenses | 0 | ((@k2b 6,500))
 text @k3 Half of the meals, $4,000, // and __@k3b the fine, $2,500__
 ```
 
-Page 1 is only for the ordinary income of the business, and the draft has things there that don't belong. [o1] Line 7 has $12,200 of income on [ti1] the wrong page. [o2] It's [o2b] $3,200 of interest, [o3] and [o3b] a $9,000 gain on stock. [o4] Those go on Schedule K, because each partner's own return [o4b] taxes them in its own way. [q] Next, there's line 21. [q0] The draft has $19,500 there, and [ti2] only $4,000 of it stays. [q1] That's [q1b] half of the client meals. [q2] The other [q2b] half isn't deductible. [q3] Neither is [q3b] the fine, for an expired license. [q4] The gift [q4b] to charity goes to the partners, [q5] and so does the loss on [q5b] a survey truck. [tr] Why does [ti3] the truck leave? [t1] They used it in the business for [t1b] four years, and sold it at a loss. [t2] That makes it [t2b] a Section 1231 loss, [t3] and each partner puts it together with [t3b] their own Section 1231 gains and losses. [gif] It's the same with [ti5] the gift. [gi1] A partnership [gi1b] doesn't deduct one. [gi2] Hana and Stefan each get 45% of it, [gi2b] $2,250, [gi3] and Lorna gets [gi3b] $500. [gi4] Each of them can deduct it [gi4b] on their own return, if they itemize. [ka] So where does it all [ti4] go? The truck goes on line 10 of Schedule K, which isn't one of our nine. [k1] The gift is on line 13a, [k1b] $5,000. [k2] And line 18c has the nondeductible costs, [k2b] $6,500. [k3] That's half of the meals, and [k3b] the fine. Nobody deducts them, but they do lower each partner's basis.
+Page 1 is only for the ordinary income of the business, and the draft has things there that don't belong. [o1] Line 7 has $12,200 of income on [ti1] the wrong page. [o2] It's [o2b] $3,200 of interest, [o3] and [o3b] a $9,000 gain on stock. [o4] Those go on Schedule K, because each partner's own return [o4b] taxes them in its own way. [q] Next, there's line 21. [q0] The draft has $19,500 there, and [ti2] only $4,000 of it stays. [q1] That's [q1b] half of the client meals. [q2] The other [q2b] half isn't deductible. [q3] Neither is [q3b] the fine, for an expired license. [q4] The gift [q4b] to charity goes to the partners, [q5] and so does the loss on [q5b] a survey truck. [tr] Why does [ti3] the truck leave? [t1] They used it in the business for [t1b] four years, and sold it at a loss. [t2] That makes it [t2b] a Section 1231 loss, on line 10 of Schedule K. [t3] Each partner puts it together with [t3b] their own Section 1231 gains and losses. [gif] It's the same with [ti5] the gift. [gi1] A partnership [gi1b] doesn't deduct one. [gi2] Hana and Stefan each get 45% of it, [gi2b] $2,250, [gi3] and Lorna gets [gi3b] $500. [gi4] Each of them can deduct it [gi4b] on their own return, within limits of their own. [ka] So which lines do [ti4] we fill in? [k1] The gift is on line 13a, [k1b] $5,000. [k2] And line 18c has the nondeductible costs, [k2b] $6,500. [k3] That's half of the meals, and [k3b] the fine. Nobody deducts them, but they do lower each partner's basis.
 
 ## What the total was hiding (total)
 
@@ -220,7 +221,7 @@ svg h=520
 text @v5 Check __@v5b* each line__, and not only the total
 ```
 
-Now do [ti1] page 1 again, from the top. [c1] Receipts, [c1b] 1,240,000. [c2] Take off [c2b] the wages, [c3] [c3b] the guaranteed payments, [c4] [c4b] rent and depreciation, [c5] and [c5b] half of the meals. [c6] Ordinary business income is [c6b] $582,000. [off] [of1] The draft had [of1b] $584,700, [of2] and the right answer is [of2b] 582,000. So after all of that, it was off by [ti3] only $2,700. [of3] If you'd checked the total first, it would've looked [of3b] almost right. [hid] Why so close? Because the mistakes [ti2] hid each other. [v1] Line 7 was too high, and fixing it takes off [v1b] $12,200. [v2] Line 21 was too high as well, and that's a deduction, so fixing it adds [v2b] $15,500. [v3] And Lorna's payment was missing. It takes off [v3b] $6,000. [v4] Put them together, and you get [v4b] from 584,700 to 582,000. [v5] So check [v5b] each line, and not only the total.
+Now do [ti1] page 1 again, from the top. [c1] Receipts, [c1b] 1,240,000. [c2] Take off [c2b] the wages, [c3] [c3b] the guaranteed payments, [c4] [c4b] rent and depreciation, [c5] and [c5b] half of the meals. [c6] Ordinary business income is [c6b] $582,000, the first answer on the list. [off] [of1] The draft had [of1b] $584,700, [of2] and the right answer is [of2b] 582,000. So it was off by [ti3] only $2,700. [of3] If you'd checked the total first, it would've looked [of3b] almost right. [hid] Why so close? Because the mistakes [ti2] hid each other. [v1] Line 7 was too high, and fixing it takes off [v1b] $12,200. [v2] Line 21 was too high as well, and that's a deduction, so fixing it adds [v2b] $15,500. [v3] And Lorna's payment was missing. It takes off [v3b] $6,000. [v4] Put them together, and you get [v4b] from 584,700 to 582,000. [v5] So check [v5b] each line, and not only the total.
 
 ## Who pays self-employment tax? (se)
 
@@ -258,8 +259,8 @@ image lorna-maps 1:1 w=500
 [right]
 table Her $6,000 is for | Capital | Work
 - @z1 Its line | __@z1a 4b__ | __@z1b* 4a__
-- @z2 In line 14a? | __@z2a No__ | __@z2b* Yes__
-- @z3 Off page 1? | __@z3a Yes__ | __@z3b Yes__
+- @z2 On line 14a? | __@z2a No__ | __@z2b* Yes__
+- @z3 Is it deducted? | __@z3a Yes__ | __@z3b Yes__
 ```
 
 The second message says that line 14a includes [ti1] a limited partner. [f0] That's the line for self-employment income. [f01] The preparer left Lorna in, because [f01b] the partnership's business is surveying. [f02] But the kind of business [f02b] isn't the test. [ft] Here, the test is [ti4] the kind of partner. [f1] For general partners like Hana and Stefan, [f1a] their share of the income counts, [f1b] and so does pay for their services. [f2] For a limited partner, the share of income generally [f2a] doesn't count. [f2b] Only pay for services does. [f3] And Lorna's $6,000 is for [f3b] her capital, not for any work. [g] So take [m0] the $582,000, [m1] and keep [m1b] Hana's 45%, [m2] and [m2b] Stefan's. [m3] [m3b] Lorna's part [ti2] comes out. [ln] [x1] That leaves [x1b] $523,800. [x2] Add line 4a, [ti5] the pay for services, [x2b] $134,000. [x3] And line 14a is [x3b] $657,800. The draft had [x4b] 704,700. [wh] Now change one fact. What if Lorna drew the maps, and the $6,000 were [ti3] for that work? [z1] Then it wouldn't be [z1a] on line 4b. It would be [z1b] on 4a, with the pay for services. [z2] And it wouldn't be [z2a] left out of line 14a. It would be [z2b] in there, even for a limited partner. [z3] Page 1 deducts it [z3a] either way, [z3b] so the total wouldn't tell you.
@@ -277,10 +278,11 @@ list plain
 - @b12 That is __@b1b* $261,900__
 --- @bx
 # Her insurance __@ti3 belongs in box 14A__
-stack @b3 max=347.9 Hana's self-employment income: $347,900
+stack @b3 max=347.9 Hana's self-employment income
 - @b3 green 261.9 __@b3b $261,900__ ;; Her share // of the income
 - @b4 green 72 __@b4b $72,000__ ;; Her pay
 - @b5 green 14 __@b5b $14,000__ ;; Insurance
+text @bs In all: __@bsb* $347,900__
 --- @bt
 # On the wrong line, it __@ti4=yellow left $14,000 out__
 table Hana's Schedule K-1 | Draft | Correct
@@ -295,7 +297,7 @@ table Self-employment | Share of income | For services | Box 14A
 - (total) @r4 Line 14a | $523,800 | $134,000 | __@r4b* $657,800__
 ```
 
-The last two answers are on [ti1] Hana's K-1. [kh] A K-1 tells each partner what to put on their own return. [b1] Box 1 is her share of ordinary business income. [b11] It's 45% of the 582,000. [b12] That's [b1b] $261,900. [bx] Then there's box 14A, her self-employment income. [b3] It starts with [b3b] the same 261,900. [b4] Add [b4b] her pay, $72,000. [b5] And add [b5b] the insurance, 14,000, because [ti3] that belongs here, too. [bt] So compare both boxes. [b6] In box 1, the draft had [b6a] 263,115, [b6b] a little too much. [b7] In box 14A, it had [b7a] 335,115, [b7b] and that's too little. The insurance was on the wrong line, so it [ti4] left $14,000 out of what she pays self-employment tax on. [pr] Then prove it. The partners have to [ti2] add up to the return. [r1] Hana has [r1b] 347,900. [r2] Stefan has the same share of income, and pay of 48,000, so [r2b] 309,900. [r3] Lorna [r3b] has nothing. [r4] Together, that's [r4b] $657,800, and it's exactly line 14a.
+The last two answers are on [ti1] Hana's K-1. [kh] A K-1 tells each partner what to put on their own return. [b1] Box 1 is her share of ordinary business income. [b11] It's 45% of the 582,000. [b12] That's [b1b] $261,900. [bx] Then there's box 14A, her self-employment income. [b3] It starts with [b3b] the same 261,900. [b4] Add [b4b] her pay, $72,000. [b5] And add [b5b] the insurance, 14,000, because [ti3] that belongs here, too. [bs] In all, that's [bsb] $347,900. [bt] So compare both boxes. [b6] In box 1, the draft had [b6a] 263,115, [b6b] a little too much. [b7] In box 14A, it had [b7a] 335,115, [b7b] and that's too little. The insurance was on the wrong line, so it [ti4] left $14,000 out of what she pays self-employment tax on. [pr] Then prove it. The partners have to [ti2] add up to the return. [r1] Hana has [r1b] 347,900. [r2] Stefan has the same share of income, and pay of 48,000, so [r2b] 309,900. [r3] Lorna [r3b] has none. [r4] Together, that's [r4b] $657,800, and it's exactly line 14a.
 
 ## Three messages, three endings (messages)
 
@@ -315,6 +317,7 @@ list plain
 - @y5 __@y5b Schedule L__: the balance sheet
 - @y6 __@y6b Schedule M-1__: books to return
 - @y7 __@y7b Schedule M-2__: the partners' capital
+text @y8 Read each message // __@y8b* before you change anything__
 --- @no
 # Do not __@ti2=yellow* type over the answer__
 [left 38]
@@ -326,7 +329,7 @@ list plain
 - @u3 __@u3b* Fix what was entered__, and run it again
 ```
 
-So what happens to [ti1] each message? [y1] For the first, you [y1b] move Lorna's $6,000, and the warning goes away by itself. [y2] For the second, you [y2b] take her share out. [y3] And the third says that receipts are over $250,000. [y3b] Nothing's wrong there. [inf] It's [ti3] only information. [y4] A partnership of that size has to fill in three more parts. [y5] [y5b] Schedule L is its balance sheet. [y6] [y6b] Schedule {M-1|M one} goes from the books to the return. [y7] And [y7b] Schedule {M-2|M two} follows the partners' capital. So read each message before you change anything. [no] And don't just [ti2] type over the answer. [u1] You could type 150,000 on line 19a, and [u1b] the warning would go away. [u2] But Lorna's $6,000 would be [u2b] nowhere on the return. [u3] So [u3b] fix what was entered, and run it again.
+So what happens to [ti1] each message? [y1] For the first, you [y1b] move Lorna's $6,000, and the warning goes away by itself. [y2] For the second, you [y2b] take her share out. [y3] And the third says that receipts are over $250,000. [y3b] Nothing's wrong there. [inf] It's [ti3] only information. [y4] A partnership of that size has to fill in three more parts. [y5] [y5b] Schedule L is its balance sheet. [y6] [y6b] Schedule {M-1|M one} goes from the books to the return. [y7] And [y7b] Schedule {M-2|M two} follows the partners' capital. [y8] So read each message [y8b] before you change anything. [no] And don't just [ti2] type over the answer. [u1] You could type 150,000 on line 19a, and [u1b] the warning would go away. [u2] But Lorna's $6,000 would be [u2b] nowhere on the return. [u3] So [u3b] fix what was entered, and run it again.
 
 ## Six habits for a review (recap)
 

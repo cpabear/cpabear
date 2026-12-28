@@ -22,8 +22,8 @@ image basketball-hoop 1:1 w=500
 [right]
 big @c1 A partnership held the team
 list plain
-- @c2 Its units traded on __@c2+0.9 the New York Stock Exchange__
-- @c3 In fiscal 1995, it declared // __@c3+1.6* $3.00 a unit__ in cash
+- @c2 Its units traded on __@c2m the New York Stock Exchange__
+- @c3 In fiscal 1995, it declared // __@c3m* $3.00 a unit__ in cash
 small Boston Celtics Limited Partnership, 1997 Form 10-K
 --- @qt
 # Is that cash __@ti3 taxed__?
@@ -32,11 +32,11 @@ image cash 1:1 w=450
 [right]
 big @q1 "gain is recognized to the partner // to the extent that the cash // distributed exceeds // __@q2=line the adjusted basis__"
 list plain
-- @q3 And the partnership __@q3+1.3=yellow* could not tell you // what your basis was__
+- @q3 And the partnership __@q3m=yellow* could not tell you // what your basis was__
 small Boston Celtics Limited Partnership, Form S-4/A, 1998
 ```
 
-A partner's [ti1] outside basis is a running balance, like the one in a bank account. It goes up, it goes down, and it stops at zero. [b1] It tells you how much cash [b1b] can come out of the partnership with no tax on it. [b2] And it sets a limit on the loss [b2b] that you can deduct. [bc] In the 1990s, you could buy into [ti2] the Boston Celtics. [c1] A partnership held the team, [c2] and its units traded on the New York Stock Exchange. [c3] In fiscal 1995, it declared $3.00 a unit for its owners, in cash. [qt] So is that cash [ti3] taxed? One of its filings gives the rule. [q1] Quote, "gain is recognized to the partner to the extent that the cash distributed exceeds [q2] the adjusted basis." So it's taxed only when it's more than your basis. [q3] And the partnership said that it couldn't tell what each owner's basis was. That's your job. [title] In this video, we'll see [base] what moves the balance, and [debt] why a loan counts. Then we'll follow one partner through [one] a year that builds it up, [two] a loss that's too big for it, and [three] the year when that loss fits. We'll look at [gates] the limits that come after basis, and at [four] cash that goes past zero. And we'll [all] put all four years in one picture.
+A partner's [ti1] outside basis is a running balance, like the one in a bank account. It goes up, it goes down, and it stops at zero. [b1] It tells you how much cash [b1b] can come out of the partnership with no tax on it. [b2] And it sets a limit on the loss [b2b] that you can deduct. [bc] In the 1990s, you could buy into [ti2] the Boston Celtics. [c1] A partnership held the team, [c2] and its units traded on [c2m] the New York Stock Exchange. [c3] In fiscal 1995, it declared [c3m] $3.00 a unit for its owners, in cash. [qt] So is that cash [ti3] taxed? One of its filings gives the rule. [q1] Quote, "gain is recognized to the partner to the extent that the cash distributed exceeds [q2] the adjusted basis." So the cash is taxed only when it's more than your basis. [q3] And the partnership said that it [q3m] couldn't tell what each owner's basis was. That's your job. [title] In this video, we'll see [base] what moves the balance, and [debt] why a loan counts. Then we'll follow one partner through [one] a year that builds it up, [two] a loss that's too big for it, and [three] the year when that loss fits. We'll look at [gates] the limits that come after basis, and at [four] cash that goes past zero. And we'll [all] put all four years in one picture.
 
 ## What moves the balance (base)
 
@@ -48,8 +48,8 @@ image park-partners 1:1 w=540 | @ju Judy | @ir Ira
 big @bp Brown Bear Partners
 list plain
 - @bp1 Both are __@bp1+0.4 general partners__
-- @bp2 They own __@bp2+0.3 half each__
-- @bp3 We will keep __@bp3+0.2* Judy's basis__
+- @bp2 They own __@bp2m half each__
+- @bp3 We will keep __@bp3m* Judy's basis__
 --- @ltr
 # The word to remember is __@ti2 BASE__
 table tight | What it is | For example
@@ -60,13 +60,13 @@ table tight | What it is | For example
 --- @ord
 # And the steps go __@ti3 in this order__
 cards h=220
-- @o1 ![coins] 1. Add ;; __@o1+0.4 Money in__
-- @o2 ![cash] 2. Cash ;; __@o2+0.4 Money out__
-- @o3 ![receipts] 3. Costs ;; __@o3+1 No deduction__
+- @o1 ![coins] 1. Add ;; Money in, // __@o1b more debt__
+- @o2 ![cash] 2. Cash ;; Money out, // __@o2b less debt__
+- @o3 ![receipts] 3. Costs ;; __@o3m No deduction__
 - @o4 ![share-drop] 4. Loss ;; __@o4+0.3* Goes last__
 ```
 
-Meet two partners, with [ti1] a small water park. [ju] Judy [ir] and Ira own [bp] Brown Bear Partners. [bp1] They're both general partners, [bp2] and they own half each. [bp3] We'll keep Judy's basis for four years. [ltr] The word to remember is [ti2] base. [l1] B is the beginning, which is where last year ended. [l2] A is for add: money that she puts in, her share of the income, [l2b] and more debt. [l3] S is for subtract: money that she takes out, her share of the losses, [l3b] and less debt. [l4] And E is the ending, which is [l4b] never below zero. [ord] Inside a year, the steps go [ti3] in this order. [o1] First, add everything that comes in. [o2] Then take away the cash that comes out. [o3] Then take away any costs that nobody can deduct. [o4] And a loss goes last. It gets whatever is left.
+Meet two partners, with [ti1] a small water park. [ju] Judy [ir] and Ira own [bp] Brown Bear Partners. [bp1] They're both general partners, [bp2] and they own [bp2m] half each. [bp3] We'll keep [bp3m] Judy's basis for four years. [ltr] The word to remember is [ti2] base. [l1] B is the beginning, which is where last year ended. [l2] A is for add: money that she puts in, her share of the income, [l2b] and more debt. [l3] S is for subtract: money that she takes out, her share of the losses, [l3b] and less debt. [l4] And E is the ending, which is [l4b] never below zero. [ord] Inside a year, the steps go [ti3] in this order. [o1] First, add everything that comes in, [o1b] and any new debt. [o2] Then take away the cash that comes out, [o2b] and any debt that's gone. [o3] Then take away any costs that [o3m] nobody can deduct. [o4] And a loss goes last. It gets whatever is left.
 
 ## Why a loan counts (debt)
 
@@ -75,34 +75,39 @@ Meet two partners, with [ti1] a small water park. [ju] Judy [ir] and Ira own [bp
 [left 38]
 image water-slide 1:1 w=500
 [right]
-big @d1 Judy's half is __@d1+0.5 $10,000__
+big @d1 Judy's half is __@d1m $10,000__
 list plain
 - @d2 She has not __@d2+0.4 paid anything__
-- @d3 Her basis still __@d3+0.4* goes up__
+- @d3 Her basis still __@d3m* goes up__
 --- @law
 # The same filing __@ti2 gives this rule__, too
 [left 38]
-image loan 1:1 w=460
+image law-books 1:1 w=460
 [right]
 big @q1 "__@q1+0.5=line any increase__ in a partner's share // of the liabilities of a partnership // shall be considered // __@q2=line a contribution of money__ // by such partner"
 small Boston Celtics Limited Partnership, Form S-4/A, 1998
+--- @kin
+# __@ti5 Both kinds of loan__ count
+table Kind of loan | If the park cannot pay | In basis?
+- @k1 __@k1+0.2 Recourse__ | @k1b __@k1b+0.1 A partner has to__ | @k3 __@k3+0.2* Yes__
+- @k2 __@k2+0.2 Nonrecourse__ | @k2b __@k2b+0.1 No partner has to__ | @k3b __@k3b* Yes__
 --- @way
-# It works __@ti3 both ways__
+# Debt works __@ti3 both ways__
 buckets h=200
-- @w1 ![loan] The debt goes up
-  - @w2 Like cash that __@w2+0.4 she put in__
-  - @w3 Basis __@w3+0.2 goes up__
+- @w1 ![banker] The debt goes up
+  - @w2 Like cash that __@w2m she put in__
+  - @w3 Basis __@w3m goes up__
 - @w4 ![bank] The debt goes down
-  - @w5 Like cash that __@w5+0.4 she took out__
-  - @w6 Basis __@w6+0.2=yellow goes down__
+  - @w5 Like cash that __@w5m she took out__
+  - @w6 Basis __@w6m=yellow goes down__
 --- @sco
 # An S corporation is __@ti4=yellow different__
 table The business borrows $20,000 | Added to a half owner's basis
 - @s1 A partnership | ((@s1+0.8 $10,000))
-- @s2 An S corporation | ((@s2+0.8=black $0))
+- @s2 An S corporation | ((@s2m=black $0))
 ```
 
-The A that surprises people is debt. In 2026, the park [ti1] borrows $20,000, to build a slide. [d1] Judy's half of that is $10,000. [d2] She hasn't paid anything. [d3] But her basis goes up. [law] That filing from the Celtics [ti2] has this rule, too. [q1] Quote, "any increase in a partner's share of the liabilities of a partnership shall be considered [q2] a contribution of money by such partner." So it's as if she'd borrowed the money herself, and put it in. [way] And it works [ti3] both ways. [w1] When the debt goes up, [w2] it's like cash that she put in, [w3] and her basis goes up. [w4] When the park pays the loan back, [w5] it's like cash that she took out, [w6] and her basis goes down. [sco] An S corporation is [ti4] different. [s1] In a partnership, half of the loan is in her basis. [s2] In an S corporation, the company's own debt never adds to a shareholder's basis.
+The part that surprises people is debt. In 2026, the park [ti1] borrows $20,000, to build a slide. [d1] Judy's half of that is [d1m] $10,000. [d2] She hasn't paid anything. [d3] But her basis [d3m] goes up. [law] That filing from the Celtics [ti2] has this rule, too. [q1] Quote, "any increase in a partner's share of the liabilities of a partnership shall be considered [q2] a contribution of money by such partner." [kin] And [ti5] both kinds of loan count. [k1] With a recourse loan, if the park can't pay, [k1b] a partner has to. [k2] With a nonrecourse loan, [k2b] no partner has to. [k3] A share of either one [k3b] is in a partner's basis. [way] Debt works [ti3] both ways. [w1] When the debt goes up, [w2] it's like cash that [w2m] she put in, [w3] and her basis [w3m] goes up. [w4] When the park pays the loan back, [w5] it's like cash that [w5m] she took out, [w6] and her basis [w6m] goes down. [sco] An S corporation is [ti4] different. [s1] In a partnership, half of the loan is in her basis. [s2] In an S corporation, the company's own debt [s2m] never adds to a shareholder's basis.
 
 ## 2026: a year that builds it up (one)
 
@@ -113,8 +118,8 @@ image sunny-park 1:1 w=500
 [right]
 table Judy's basis | 2026
 - @a1 Cash that she put in | ((@a1+0.8=black $30,000))
-- @a2 Share of the income | ((@a2+0.8=black 20,000))
-- @a3 Tax-exempt interest | ((@a3+0.6=black 2,000))
+- @a2 Share of the income | ((@a2m=black 20,000))
+- @a3 Tax-exempt interest | ((@a3m=black 2,000))
 - @a4 Share of the loan | ((@a4+0.6=black 10,000))
 - (total) @a5 Before anything comes out | ((@a5+0.5 $62,000))
 --- @out
@@ -123,11 +128,11 @@ bridge h=440 $
 - @out (start) So far | 62000
 - @c2 Cash to Judy | ((@c2+0.8=black -10000))
 - @c3 Half the meals | ((@c3b+0.2=black -2000))
-- @c4 (total) End of 2026 | ((@c4+0.4* 50000))
+- @c4 (total) End of 2026 | ((@c4m* 50000))
 text @c5 Her __@c5+0.2 $10,000 of cash is not taxed__: her basis covers it
 ```
 
-So here's 2026, and [ti1] it's a good first year. [a1] Judy puts in $30,000 of her own money. [a2] Her share of the income is $20,000. [a3] She also adds $2,000 of tax-exempt interest. It's not taxed, but it's still money that belongs to her. [a4] And there's her $10,000 of the loan. [a5] That makes $62,000. [out] Then something [ti2] comes out. [c2] She takes out $10,000 in cash. [c3] And half of the park's meals with customers can't be deducted. Her share of that is [c3b] $2,000. It's no use on her return, but the money is gone. [c4] So she ends 2026 with $50,000. [c5] And the cash that she took isn't taxed, because her basis covers it.
+So here's 2026, and [ti1] it's a good first year. [a1] Judy puts in $30,000 of her own money. [a2] Her share of the income is [a2m] $20,000. [a3] She also adds her [a3m] $2,000 share of tax-exempt interest. It's not taxed, but it's still money that belongs to her. [a4] And there's her $10,000 of the loan. [a5] That makes $62,000. [out] Then something [ti2] comes out. [c2] She takes out $10,000 in cash. [c3] And half of the park's meals with customers can't be deducted. Her share of that is [c3b] $2,000. It's no use on her return, but the money is gone. [c4] So she ends 2026 with [c4m] $50,000. [c5] And the cash that she took isn't taxed, because her basis covers it.
 
 ## 2027: a loss that is too big (two)
 
@@ -136,38 +141,38 @@ So here's 2026, and [ti1] it's a good first year. [a1] Judy puts in $30,000 of h
 [left 38]
 image rainy-park 1:1 w=500
 [right]
-big @r1 The park loses __@r1+0.3 $120,000__
+big @r1 The park loses __@r1m $120,000__
 list plain
-- @r2 Judy's half is __@r2+0.4 $60,000__
-- @r3 It borrows more: her share __@r3+1 is $5,000__
-- @r4 And she still takes out __@r4+0.6 $15,000__
+- @r2 Judy's half is __@r2m $60,000__
+- @r3 It borrows more: her share __@r3m is $5,000__
+- @r4 And she still takes out __@r4m $15,000__
 --- @room
 # How much __@ti2 room__ does the loss have?
 bridge h=440 $
-- @m1 (start) Start of 2027 | ((@m1+0.3=black 50000))
+- @m1 (start) Start of 2027 | ((@m1m=black 50000))
 - @m2 green More debt | ((@m2+0.6 +5000))
 - @m3 Cash to Judy | ((@m3+0.6=black -15000))
-- @m4 (total) Left for the loss | ((@m4+0.4* 40000))
+- @m4! (total) Left for the loss | ((@m4+0.4* 40000))
 --- @spl
 # So the loss is __@ti3 cut in two__
 stack max=60000 Judy's share of the loss is __@x0 $60,000__
 - @x1 green 40000 __@x1+0.5 $40,000__ ;; She deducts it in 2027
 - @x2 (hatch) 20000 __@x2+0.4=yellow $20,000__ ;; It waits
-text @x3 Her basis is now __@x3+0.4* $0__
+text @x3 Her basis is now __@x3m* $0__
 --- @wr
 # What if the loss __@ti4=yellow went first__?
 table | Loss first | Cash first
-- @y1 Loss that she deducts | @y1a ((@y1a+0.2=black $55,000)) | @y1b ((@y1b+0.2 $40,000))
+- @y1 Loss that she deducts | @y1a ((@y1am=black $55,000)) | @y1b ((@y1b+0.2 $40,000))
 - @y2 Taxed on the cash | @y2a ((@y2a+0.2=black $15,000)) | @y2b ((@y2b+0.2 $0))
-text @y3 She cannot choose: __@y3+1* cash first, then the loss__
+text @y3 She cannot choose: __@y3m* cash first, then the loss__
 --- @lv
 # What if she __@ti5 leaves the cash in__?
 table | Takes $15,000 | Leaves it in
-- @v1 Loss that she deducts | $40,000 | ((@v1+1 $55,000))
-- @v2 Loss that waits | $20,000 | ((@v2+0.4 $5,000))
+- @v1 Loss that she deducts | $40,000 | @v1b! ((@v1b+0.2 $55,000))
+- @v2 Loss that waits | $20,000 | @v2! ((@v2+0.4 $5,000))
 ```
 
-2027 is [ti1] a rainy summer. [r1] The park loses $120,000, [r2] and Judy's half of that is $60,000. [r3] It borrows a little more, so her share of the debt goes up by $5,000. [r4] And she still takes out $15,000 in cash. [room] So how much [ti2] room does the loss have? [m1] She starts with $50,000. [m2] Add the new debt. [m3] Take away the cash. [m4] That leaves $40,000. [spl] So the loss is [ti3] cut in two. [x0] Out of $60,000, [x1] she deducts $40,000 this year. [x2] The other $20,000 has to wait. [x3] And her basis is zero. [wr] What if the loss [ti4] went first? [y1] She'd have $55,000 of basis, so [y1a] she'd deduct $55,000, [y1b] and not $40,000. [y2] But then there'd be nothing left to cover the cash, [y2a] so all $15,000 of it would be a gain. [y2b] The right way, there's none. [y3] She doesn't get to choose. It's cash first, and then the loss. [lv] But she could have [ti5] left the cash in the park. [v1] Then she'd have deducted $55,000 this year, [v2] and only $5,000 would wait.
+2027 is [ti1] a rainy summer. [r1] The park loses [r1m] $120,000, [r2] and Judy's half of that is [r2m] $60,000. [r3] It borrows a little more, so her share of the debt goes up by [r3m] $5,000. [r4] And she still takes out [r4m] $15,000 in cash. [room] So how much [ti2] room does the loss have? [m1] She starts with [m1m] $50,000. [m2] Add the new debt. [m3] Take away the cash. [m4] That leaves $40,000. [spl] So the loss is [ti3] cut in two. [x0] Out of $60,000, [x1] she deducts $40,000 this year. [x2] The other $20,000 has to wait. [x3] And her basis is [x3m] zero. [wr] What if the loss [ti4] went first? [y1] She'd have $55,000 of basis, so [y1a] she'd deduct [y1am] $55,000, [y1b] and not $40,000. [y2] But then there'd be nothing left to cover the cash, [y2a] so all $15,000 of it would be a gain. [y2b] The right way, there's none. [y3] She doesn't get to choose. It's [y3m] cash first, and then the loss. [lv] But she could have [ti5] left the cash in the park. [v1] Then she'd have deducted [v1b] $55,000 this year, [v2] and only $5,000 would wait.
 
 ## 2028: the old loss fits (three)
 
@@ -178,31 +183,31 @@ image waiting-suitcase 1:1 w=500
 [right]
 big @e0 Any of these can let it in
 list plain
-- @e1 A share of __@e1+0.2 new income__
+- @e1 A share of __@e1m new income__
 - @e2 More __@e2+0.2 money put in__
-- @e3 A bigger __@e3+0.3 share of the debt__
-- @e4 It can wait __@e4+0.4* for years__
+- @e3 A bigger __@e3m share of the debt__
+- @e4 It can wait __@e4m* for years__
 --- @br
 # In 2028, __@ti2 there is room__
 bridge h=440 $
 - @g1 (start) Start of 2028 | 0
-- @g2 green Share of income | ((@g2+0.6 +35000))
-- @g3 Loan paid down | ((@g3+1.5=black -5000))
-- @g4 The old loss | ((@g4+0.6 -20000))
-- @g5 (total) End of 2028 | ((@g5+0.3* 10000))
+- @g2 green Share of income | ((@g2m +35000))
+- @g3 Loan paid down | ((@g3m=black -5000))
+- @g4 The old loss | ((@g4m -20000))
+- @g5 (total) End of 2028 | ((@g5m* 10000))
 --- @tx
-# So she is taxed __@ti3 on $15,000__
+# What does that do to __@ti3 her taxes__?
 stack max=35000 Her share of the income is __@t1 $35,000__
-- @t3 green 15000 __@t3+0.3 $15,000__ ;; Taxed in 2028
+- @t3! green 15000 __@t3m $15,000__ ;; Taxed in 2028
 - @t2 (hatch) 20000 $20,000 ;; The loss from 2027
 ```
 
-Now, what happens to [ti1] the $20,000? It waits until she has basis again. [e0] Any of these can let it in: [e1] a share of new income, [e2] more money that she puts in, [e3] or a bigger share of the debt. [e4] And it can wait for years. There's no deadline. [br] In 2028, [ti2] there's room. [g1] She starts with nothing. [g2] The sun comes back, and her share of the income is $35,000. [g3] The park pays back some of the loan, so her share of the debt drops by $5,000. That comes off, just like cash. [g4] So there's $30,000, and the old loss fits. All $20,000 of it goes in. [g5] And she ends the year with $10,000. [tx] What does that do to her taxes? [t1] She has $35,000 of income, [t2] less the $20,000 that waited. [ti3] [t3] So she's taxed on only $15,000.
+Now, what happens to [ti1] the $20,000? It waits until she has basis again. [e0] Any of these can let it in: [e1] a share of [e1m] new income, [e2] more money that she puts in, [e3] or a bigger [e3m] share of the debt. [e4] And it can wait [e4m] for years. There's no deadline. [br] In 2028, [ti2] there's room. [g1] She starts with nothing. [g2] The sun comes back, and her share of the income is [g2m] $35,000. [g3] The park pays back some of the loan, so her share of the debt drops by [g3m] $5,000. That comes off, just like cash. [g4] So there's $30,000, and the old loss fits. All [g4m] $20,000 of it goes in. [g5] And she ends the year with [g5m] $10,000. [tx] What does that do to [ti3] her taxes? [t1] She has $35,000 of income, [t2] less the $20,000 that waited. [t3] So she's taxed on only [t3m] $15,000.
 
 ## What comes after basis (gates)
 
 ```screen
-# Basis is only __@ti1 the first gate__
+# After basis, there are __@ti1 three more gates__
 [left 38]
 image three-gates 1:1 w=500
 [right]
@@ -210,8 +215,8 @@ big @k0 Then a loss needs to clear
 list plain
 - @k1 The __@k1+0.1 at-risk__ limit
 - @k2 The __@k2+0.1 passive activity__ limit
-- @k3 The __@k3+0.1 excess business loss__ limit
-- @k4 We will say that Judy __@k4+0.5* clears all three__
+- @k3 The __@k3m excess business loss__ limit
+- @k4 Judy __@k4m clears all three__: she __@k5 works there__, // and its loans are __@k6 recourse__
 --- @sell
 # Can she still use __@ti2 the loss that waits__?
 fork
@@ -220,7 +225,7 @@ fork
 - @f3 (end) She takes it to the next limit
 ```
 
-Be careful, though. Basis is only [ti1] the first gate. [k0] A loss that gets through it has three more, in this order: [k1] the at-risk limit, [k2] the passive activity limit, [k3] and the limit on excess business losses. [k4] We'll say that Judy clears all three. She works at the park all year, and she's on the hook for its loans. [sell] Now, what if she'd sold her share while [ti2] the loss was still waiting? [f1] First question. Does she still have her share of the park? If she sold it at the end of 2027, with no basis, [f1n] the $20,000 is gone for good. She can't deduct it on her last return. [f2] If she kept it, does she have basis again? [f2n] If not, the loss keeps waiting. [f3] And if she does, it goes on to the next limit.
+Be careful, though. After basis, there are [ti1] three more gates. [k0] A loss goes through them in this order: [k1] the at-risk limit, [k2] the passive activity limit, [k3] and the limit on [k3m] excess business losses. [k4] We'll say that Judy [k4m] clears all three. [k5] She works at the park all year, and its loans are [k6] recourse, so she and Ira would have to pay them if the park couldn't. [sell] Now, what if she'd sold her share while [ti2] the loss was still waiting? [f1] First question. Does she still have her share of the park? If she sold it at the end of 2027, with no basis, [f1n] the $20,000 is gone for good. She can't deduct it on her last return. [f2] If she kept it, does she have basis again? [f2n] If not, the loss keeps waiting. [f3] And if she does, it goes on to the next limit.
 
 ## 2029: cash that goes past zero (four)
 
@@ -230,24 +235,24 @@ Be careful, though. Basis is only [ti1] the first gate. [k0] A loss that gets th
 image judy-cash 1:1 w=500
 [right]
 table Judy's basis | 2029
-- @h1 Start of the year | ((@h1+0.6=black $10,000))
-- @h2 Share of the income | ((@h2+0.8=black 5,000))
+- @h1 Start of the year | ((@h1m=black $10,000))
+- @h2 Share of the income | ((@h2m=black 5,000))
 - (total) @h3 What she has | ((@h3+0.3 $15,000))
-- @h4 Less debt | ((@h4+0.8=black (10,000)))
-- @h5 Cash that she takes | ((@h5+0.6=black (13,000)))
+- @h4 Less debt | ((@h4m=black (10,000)))
+- @h5 Cash that she takes | ((@h5m=black (13,000)))
 --- @past
 # More comes out __@ti2=yellow than she has__
 stack max=23000 Basis
 - @p1 green 15000 __@p1+0.4 $15,000__
 stack max=23000 Money out: __@p4 $23,000__
-- @p2 gray 10000 __@p2+0.4 $10,000__ ;; Debt that is gone
-- @p3 dark 13000 __@p3+0.4 $13,000__ ;; Cash
-text @p5 $15,000 is __@p5+0.6 not taxed__, and the __@p6+0.3* $8,000 past zero is a gain__
+- @p2 gray 10000 __@p2m $10,000__ ;; Debt that is gone
+- @p3 dark 13000 __@p3m $13,000__ ;; Cash
+text @p5! $15,000 is __@p5m not taxed__, and the __@p6+0.3* $8,000 past zero is a gain__
 --- @mis
 # If you got __@ti3 something else__
 table You got | What went wrong
-- @u1 __@u1+0.1=yellow No gain__ | It leaves out __@u1b the debt__
-- @u2 __@u2+0.1=yellow $13,000__ | It leaves out __@u2b this year's income__
+- @u1 __@u1m=yellow No gain__ | It leaves out __@u1b the debt__
+- @u2 __@u2m=yellow $13,000__ | It leaves out __@u2b this year's income__
 --- @prop
 # Only __@ti4 cash__ can do that
 [left 38]
@@ -255,17 +260,17 @@ image van 1:1 w=480
 [right]
 big @v1 What if she takes a van?
 list plain
-- @v2 There is generally __@v2+0.6* no gain__
-- @v3 Her basis in the van __@v3+0.6 stops at // what she has left__
+- @v2 There is generally __@v2m* no gain__
+- @v3 Her basis in the van __@v3m stops at // what she has left__
 ```
 
-In 2029, the park does fine, and [ti1] it pays off the loan. [h1] Judy starts with $10,000, [h2] and her share of the income is $5,000. [h3] So she has $15,000. [h4] The loan is gone, and her half was $10,000. That counts as cash to her. [h5] And she takes out another $13,000 of real cash. [past] So [ti2] more comes out than she has. [p1] She has $15,000. [p2] The debt takes $10,000 of it, [p3] and the cash is $13,000 more. [p4] That's $23,000. [p5] The first $15,000 isn't taxed. [p6] The $8,000 past zero is a gain, and her basis stops there, at zero. [mis] What if you got [ti3] something else? [u1] If you got no gain, you looked at the $13,000 of cash, [u1b] and forgot the debt. [u2] If you got $13,000, you forgot to add [u2b] this year's income first. [prop] And [ti4] only cash can do that. [v1] What if she takes an old van out of the park, and no cash? [v2] There's generally no gain. [v3] Her basis in the van just can't be more than what she has left in the partnership.
+In 2029, the park does fine, and [ti1] it pays off the loan. [h1] Judy starts with [h1m] $10,000, [h2] and her share of the income is [h2m] $5,000. [h3] So she has $15,000. [h4] The loan is gone, and her half was [h4m] $10,000. That counts as cash to her. [h5] And she takes out another [h5m] $13,000 of real cash. [past] So [ti2] more comes out than she has. [p1] She has $15,000. [p2] The debt takes [p2m] $10,000 of it, [p3] and the cash is [p3m] $13,000 more. [p4] That's $23,000. [p5] The first $15,000 [p5m] isn't taxed. [p6] The $8,000 past zero is a gain, and her basis stops there, at zero. [mis] What if you got [ti3] something else? [u1] If you got [u1m] no gain, you looked at the $13,000 of cash, [u1b] and forgot the debt. [u2] If you got [u2m] $13,000, you forgot to add [u2b] this year's income first. [prop] And [ti4] only cash can do that, or debt that counts as cash. [v1] What if she takes an old van out of the park, and no cash? [v2] There's generally [v2m] no gain. [v3] Her basis in the van just [v3m] can't be more than what she has left in the partnership.
 
 ## Four years in one picture (all)
 
 ```screen
 # Up, down, __@ti1 and never below zero__
-svg h=585
+svg h=600
 <path d="M0 445H1500" stroke="var(--line)" stroke-width="4" fill="none" />
 <g data-at="y1+0.3" data-fx="fade"><column x="20" y="246" width="76" height="195" class="green" /></g>
 <g data-at="y1+0.8" data-fx="fade"><column x="106" y="116" width="76" height="325" class="green" /></g>
@@ -273,17 +278,17 @@ svg h=585
 <g data-at="y1+1.8" data-fx="fade"><column x="278" y="38" width="76" height="403" class="green" /></g>
 <g data-at="y1+2.3" data-fx="fade"><column x="364" y="103" width="76" height="338" class="gray" /></g>
 <g data-at="y1+2.8" data-fx="fade"><column x="450" y="116" width="76" height="325" class="gray" /></g>
-<g data-at="y1"><text x="20" y="505" class="ax">2026</text></g><g data-at="y1b"><text x="20" y="557" font-weight="500" ring="y1b+0.3=black">$50,000</text></g>
+<g data-at="y1"><text x="20" y="500" class="ax">2026</text></g><g data-at="y1b"><text x="20" y="572" font-weight="500" ring="y1bm=black">$50,000</text></g>
 <g data-at="y2+0.3" data-fx="fade"><column x="596" y="83" width="76" height="358" class="green" /></g>
 <g data-at="y2+0.8" data-fx="fade"><column x="682" y="181" width="76" height="260" class="gray" /></g>
-<g data-at="y2"><text x="596" y="505" class="ax">2027</text></g><g data-at="y2b"><text x="596" y="557" font-weight="500" ring="y2b+0.3=black">$0</text></g>
+<g data-at="y2"><text x="596" y="500" class="ax">2027</text></g><g data-at="y2b"><text x="596" y="572" font-weight="500" ring="y2bm=black">$0</text></g>
 <g data-at="y3+0.3" data-fx="fade"><column x="914" y="213" width="76" height="228" class="green" /></g>
 <g data-at="y3+0.8" data-fx="fade"><column x="1000" y="246" width="76" height="195" class="gray" /></g>
 <g data-at="y3+1.3" data-fx="fade"><column x="1086" y="376" width="76" height="65" class="gray" /></g>
-<g data-at="y3"><text x="914" y="505" class="ax">2028</text></g><g data-at="y3b"><text x="914" y="557" font-weight="500" ring="y3b+0.3=black">$10,000</text></g>
+<g data-at="y3"><text x="914" y="500" class="ax">2028</text></g><g data-at="y3b"><text x="914" y="572" font-weight="500" ring="y3b+0.3=black">$10,000</text></g>
 <g data-at="y4+0.3" data-fx="fade"><column x="1232" y="343" width="76" height="98" class="green" /></g>
 <g data-at="y4+0.8" data-fx="fade"><column x="1318" y="409" width="76" height="32" class="gray" /></g>
-<g data-at="y4"><text x="1232" y="505" class="ax">2029</text></g><g data-at="y4b"><text x="1232" y="557" font-weight="500" ring="y4b+0.3=black">$0</text></g>
+<g data-at="y4"><text x="1232" y="500" class="ax">2029</text></g><g data-at="y4b"><text x="1232" y="572" font-weight="500" ring="y4b+0.3=black">$0</text></g>
 <g data-at="y2c"><text x="790" y="110" hl="y2c+0.5=yellow">$20,000 waits</text></g><pointer from="812 130" to="806 429" class="dark" data-at="y2c+0.6" bend="0.12" />
 <g data-at="y4c"><text x="1180" y="220" hl="y4c+0.5">$8,000 of gain</text></g><pointer from="1444 240" to="1442 429" class="green" data-at="y4c+0.6" bend="-0.12" />
 --- @tab
@@ -298,7 +303,7 @@ table tight Judy's basis | 2026 | 2027 | 2028 | 2029
 - (total) @z6 Ending | $50,000 | $0 | $10,000 | $0
 ```
 
-Here are all four years [ti1] in one picture. Every step is a new balance. [y1] 2026 goes up as she puts in money, earns some, and takes on debt. It comes down a little, [y1b] and ends at $50,000. [y2] In 2027, there's a bit more debt, then the cash, and then the loss. [y2b] It stops at zero, [y2c] and $20,000 has to wait. [y3] In 2028, the income brings it up, the loan takes some, and the old loss takes the rest, [y3b] down to $10,000. [y4] In 2029, there's a little more income, and then the debt and the cash go right past zero. [y4b] It stops there, [y4c] and $8,000 is a gain. [tab] And here it is [ti2] in numbers. [z1] Each year begins where the last one ended. [z2] Add first. [z3] Then the money that comes out. [z4] Then the costs that nobody can deduct, [z5] and then the loss that fits. [z3b] In 2029, too much comes out, [z7] so the extra is taxed as a gain, [z6] and she ends at zero.
+Here are all four years in one picture: up, down, [ti1] and never below zero. Each bar is a new balance. [y1] 2026 goes up as she puts in money, earns some, and takes on debt. It comes down a little, [y1b] and ends at [y1bm] $50,000. [y2] In 2027, there's a bit more debt, then the cash, and then the loss. [y2b] It stops at [y2bm] zero, [y2c] and $20,000 has to wait. [y3] In 2028, the income brings it up, the loan takes some back, and the old loss takes more, [y3b] down to $10,000. [y4] In 2029, there's a little more income, and then the debt and the cash go right past zero. [y4b] It stops there, [y4c] and $8,000 is a gain. [tab] And here it is [ti2] in numbers. [z1] Each year begins where the last one ended. [z2] Add first. [z3] Then the money that comes out. [z4] Then the costs that nobody can deduct, [z5] and then the loss that fits. [z3b] In 2029, too much comes out, [z7] so the extra is taxed as a gain, [z6] and she ends at zero.
 
 ## The whole thing on one screen (recap)
 

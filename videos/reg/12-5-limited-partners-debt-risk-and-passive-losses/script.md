@@ -5,6 +5,7 @@ subtitle: One loss, two loans, and the part that has to wait
 bear: lantern
 voice: Rob
 spoken: shine
+links: Limited Partnership: the chapter, its practice questions, and a simulation
 ---
 
 ## An owner who stays out of it (hook)
@@ -63,7 +64,7 @@ stack @own2 max=100 Cash that they put in: $100,000
 text @kp4 The rest of the price __@kp4b is borrowed__
 ```
 
-[wal] Walter and [rac] Rachel buy [ti1] an old fire station. Walter's the general partner. He [run] runs the place, and he can owe its debts himself. Rachel's the limited partner. She [rad] hosts a radio show, and she leaves the building to Walter. [kp] They rent it to [ti2] four artists. [kp1] The owner on paper is Kodiak Partners LP, [kp5] and LP stands for [kp5b] limited partnership. [kp6] The artists use the rooms [kp6b] as studios. [own] [own2] The two partners put in $100,000. [kp2] Walter put in [kp2b] $40,000, which is 40%, [kp3] and Rachel put in [kp3b] $60,000. That's 60%, and they [ti3] share everything this way, profits and losses. [kp4] Of course, $100,000 doesn't buy a fire station. So the partnership [kp4b] borrowed the rest.
+[wal] Walter and [rac] Rachel buy [ti1] an old fire station. Walter's the general partner. He [run] runs the place, and he can owe its debts himself. Rachel's the limited partner. She [rad] hosts a radio show, and she leaves the building to Walter. [kp] They rent it to [ti2] four artists. [kp1] The owner on paper is Kodiak Partners LP, [kp5] and LP stands for [kp5b] limited partnership. [kp6] The artists use the rooms [kp6b] as studios. [own] [own2] The two partners put in $100,000. [kp2] Walter put in [kp2b] $40,000, which is 40%, [kp3] and Rachel put in [kp3b] $60,000. That's 60%, and they [ti3] share everything this way, profits and losses. [kp4] That doesn't buy a fire station, so the partnership [kp4b] borrowed the rest.
 
 ## Which loans are hers? (loans)
 
@@ -73,6 +74,7 @@ buckets h=230
 - @rec ![builder] __@recb* Recourse__ loan
   - @rec1 The lender can make // __@rec1b a partner__ pay
   - @rec2 It belongs to // __@rec2b whoever would pay it__
+  - @rec3 Usually __@rec3b the general partner__
 - @non ![bank] __@nonb* Nonrecourse__ loan
   - @non1 The lender can take // __@non1b only the property__
   - @non2 All of the partners // __@non2b share it__
@@ -93,19 +95,19 @@ svg h=640
 <g data-at="mo"><picture name="rachel" x="1090" y="595" width="220" height="240" /><text x="1230" y="474" font-weight="500">Rachel</text></g><text class="ax" x="1230" y="524" data-at="mor" hl="mo6">60%: $180,000</text>
 ```
 
-For each loan, ask one question. If the business can't pay, [ti1] who has to? [rec] With [recb] a recourse loan, [rec1] the lender can make [rec1b] a partner pay. [rec2] So the loan belongs to [rec2b] whoever would pay it. In a limited partnership, that's usually the general partner. [non] With [nonb] a nonrecourse loan, [non1] the lender can take [non1b] only the property behind it, [non2] so all of the partners [non2b] share it, the way they share profits. Kodiak Partners has one of each. [rf] First, it borrowed $50,000 to fix the roof, and that loan is [rfk] recourse. [rfw] If the partnership can't pay, the lender will ask Walter [rfa] for all of it. [rfr] It can't ask Rachel [rfn] for anything. So the roof loan is [ti2] all Walter's. [mo] Then there's the mortgage, $300,000, and that one's [mok] nonrecourse. The bank can take the building, and nothing else. So it belongs to [ti3] both of them. [mow] Walter's 40% is [mo4] $120,000. [mor] And Rachel's 60% is [mo6] $180,000. She'll never have to pay it, but it counts for her.
+For each loan, ask one question. If the business can't pay, [ti1] who has to? [rec] With [recb] a recourse loan, [rec1] the lender can make [rec1b] a partner pay. [rec2] So the loan belongs to [rec2b] whoever would pay it. In a limited partnership, [rec3] that's usually [rec3b] the general partner. [non] With [nonb] a nonrecourse loan, [non1] the lender can take [non1b] only the property behind it, [non2] so all of the partners [non2b] share it, the way they share profits. Kodiak Partners has one of each. [rf] First, it borrowed $50,000 to fix the roof, and that loan is [rfk] recourse. [rfw] If the partnership can't pay, the lender will ask Walter [rfa] for all of it. [rfr] It can't ask Rachel [rfn] for anything. So the roof loan is [ti2] all Walter's. [mo] Then there's the mortgage, $300,000, and that one's [mok] nonrecourse. The bank can take the building, and nothing else. So it belongs to [ti3] both of them. [mow] Walter's 40% is [mo4] $120,000. [mor] And Rachel's 60% is [mo6] $180,000. She'll never have to pay it, but it counts for her.
 
 ## What the loans do to her basis (basis)
 
 ```screen
-# Rachel's __@ti1 basis__
+# __@ti1 Each partner's basis__
 table Outside basis | Walter | Rachel
 - @c Cash | __@c1 $40,000__ | __@c2 $60,000__
 - @r Share of the roof loan | __@r1 50,000__ | __@r2 0__
 - @m Share of the mortgage | __@m1 120,000__ | __@m2 180,000__
 - (total) @t Basis | __@t1 $210,000__ | ((@t2 $240,000))
 --- @mst
-# Most of it is __@ti4* a loan she will not pay__
+# Most of it is __@ti4* a loan she will not have to pay__
 stack @mst max=240 Rachel's basis: $240,000
 - @ms1 green 60 __@ms1b $60,000__ ;; Cash she put in
 - @ms2 gray 180 __@ms2b $180,000__ ;; Her share of the mortgage
@@ -128,7 +130,7 @@ list plain
 - @ls4 $90,000 is under $240,000, // so __@ls4b* all of it passes__
 ```
 
-Those shares go into [ti1] each partner's basis. That's what a partner has in the business, for tax. [c] Start with the cash, [c1] 40,000 for Walter, and [c2] 60,000 for Rachel. [r] Add the roof loan. That's [r1] 50,000 for him, and [r2] nothing for her. [m] Then the mortgage, [m1] 120,000, and [m2] 180,000. [t] So Walter's basis is [t1] $210,000, and Rachel's is [t2] $240,000. [mst] Look at what's in there. [ms1] She put in [ms1b] only $60,000. [ms2] The other [ms2b] $180,000 is [ti4] a loan that she won't have to pay herself. [dn] It works the other way, too. When a loan is paid, her basis [ti2] goes down. [dn1] Say she has [dn1b] 240,000, and the partnership pays the bank $50,000. [dn2] Her 60% of that is [dn2b] $30,000, [dn3] so she's down to [dn3b] $210,000. [dn4] The law treats that as [dn4b] cash paid to her. But let's say it hasn't happened yet. [ls] In 2026, two studios are empty, the wiring has to be replaced, and the year goes [ti3] badly. [ls1] Kodiak Partners loses [ls1b] $150,000. [ls2] Rachel's 60% is [ls2b] $90,000. [ls3] The first limit is [ls3b] her basis, [ls4] and that's far more, so [ls4b] all of it passes.
+Those shares go into [ti1] each partner's basis. That's what a partner has in the business, for tax. [c] Start with the cash, [c1] 40,000 for Walter, and [c2] 60,000 for Rachel. [r] Add the roof loan. That's [r1] 50,000 for him, and [r2] nothing for her. [m] Then the mortgage, [m1] 120,000, and [m2] 180,000. [t] So Walter's basis is [t1] $210,000, and Rachel's is [t2] $240,000. [mst] [ms1] But she put in [ms1b] only $60,000. [ms2] The other [ms2b] $180,000 is [ti4] a loan that she won't have to pay herself. [dn] It works the other way, too. When a loan is paid, her basis [ti2] goes down. [dn1] Say she has [dn1b] 240,000, and the partnership pays the bank $50,000. [dn2] Her 60% of that is [dn2b] $30,000, [dn3] so she's down to [dn3b] $210,000. [dn4] The law treats that as [dn4b] cash paid to her. But let's say it hasn't happened yet. [ls] In 2026, two studios are empty, the wiring needs repairs, and the year goes [ti3] badly. [ls1] Kodiak Partners loses [ls1b] $150,000. [ls2] Rachel's 60% is [ls2b] $90,000. [ls3] The first limit is [ls3b] her basis, [ls4] and that's far more, so [ls4b] all of it passes.
 
 ## Basis is not the same as at risk (risk)
 
@@ -148,7 +150,7 @@ list numbers
 - @q2 It came from __@q2b* a commercial lender__, // like a bank, or from a government
 - @q3 The real estate __@q3b secures it__
 - @q4 It cannot be turned // into __@q4b a share of the business__
-small Qualified nonrecourse financing
+text @q5 __@q5b* Qualified nonrecourse financing__
 --- @sl
 # What if __@ti3 the seller__ made the loan?
 [left 38]
@@ -171,7 +173,7 @@ stack @t2 max=240 The seller's loan
 text @t4 With the seller's loan, __@t4b=yellow* $30,000 stops here__
 ```
 
-The second limit is the amount at risk. That's what she [ti1] could really lose. [k1] Her own cash counts [k1a] in both places, [k1b] because it could all be gone. [k2] A loan that she'd have to pay herself counts [k2a] in both, [k2b] too. [k3] But an ordinary nonrecourse loan is [k3a] in her basis, and [k3b] not at risk. Nobody can ask her for that money. [qn] Real estate has an exception, though. A bank's mortgage on the building usually [ti2] does count, on four conditions. [q1] It was borrowed to [q1b] hold real estate. [q2] It came from [q2b] a commercial lender, or from a government. [q3] The real estate [q3b] secures it. [q4] And the loan can't be turned into [q4b] a share of the business. The name for that is qualified nonrecourse financing. [sl] Now change one thing. What if it was [ti3] the seller who made the loan? [sl1] The old owner lets them pay later, [sl1b] the same $300,000, for the same building. [sl2] It's still nonrecourse, so Rachel's [sl2b] basis is the same. [sl3] But a loan from the seller [sl3b] doesn't qualify. [two] So the same loss has [ti4] two answers. [t0] With the bank's loan, [t0b] the mortgage is at risk, too, [t1] so her loss fits. [t2] With the seller's loan, she has [t2b] only her 60,000, [t3] and the loss goes past it. [t4] $30,000 [t4b] stops right there.
+The second limit is the amount at risk. That's what she [ti1] could really lose. [k1] Her own cash counts [k1a] in both places, [k1b] because it could all be gone. [k2] A loan that she'd have to pay herself counts [k2a] in both, [k2b] too. [k3] But an ordinary nonrecourse loan is [k3a] in her basis, and [k3b] not at risk. Nobody can ask her for that money. [qn] Real estate has an exception, though. A bank's mortgage on the building usually [ti2] does count, on four conditions. [q1] It was borrowed to [q1b] hold real estate. [q2] It came from [q2b] a commercial lender, or from a government. [q3] The real estate [q3b] secures it. [q4] And the loan can't be turned into [q4b] a share of the business. [q5] The name for that is [q5b] qualified nonrecourse financing. [sl] Now change one thing. What if it was [ti3] the seller who made the loan? [sl1] The old owner lets them pay later, [sl1b] the same $300,000, for the same building. [sl2] It's still nonrecourse, so Rachel's [sl2b] basis is the same. [sl3] But a loan from the seller [sl3b] doesn't qualify. [two] So the same loss has [ti4] two answers. [t0] With the bank's loan, [t0b] the mortgage is at risk, too, [t1] so her loss fits. [t2] With the seller's loan, she has [t2b] only her 60,000, [t3] and the loss goes past it. [t4] $30,000 [t4b] stops right there.
 
 ## Then the passive rule (passive)
 
@@ -220,7 +222,7 @@ Say it's the bank's loan, so all $90,000 has passed twice. Now comes the third l
 ## The break she cannot use (allow)
 
 ```screen
-# Some landlords can use __@ti1 $25,000__ more
+# Some landlords get a __@ti1 $25,000 break__
 [left 38]
 image keys 1:1 w=460
 [right]
@@ -228,7 +230,7 @@ big @l0 A rental loss, against __@l0b* a salary__
 list plain
 - @l1 They own __@l1b at least 10%__
 - @l2 They __@l2b help to run it__, // like choosing the tenants
-- @l3 Their modified AGI is __@l3b under $150,000__
+- @l3 It shrinks over __@l3a $100,000__ of modified AGI, // and is gone __@l3b at $150,000__
 --- @wr
 # Walter can use it, and __@ti2=yellow Rachel cannot__
 cards h=300
@@ -236,7 +238,7 @@ cards h=300
 - @wr2 ![rachel] Rachel ;; Owns 60%, as a limited partner. // __@wr2b=yellow* $0__
 ```
 
-There's a break for people who rent out a building. [l0] Each year, they can take up to [ti1] $25,000 of a rental loss [l0b] against other income, like a salary. [l1] They have to own [l1b] at least 10%, [l2] and [l2b] help run it, by choosing the tenants, for example. [l3] And the break shrinks once modified AGI is over $100,000, and it's gone at [l3b] $150,000. [wr] So who can use it here? [wr1] Walter owns 40%, and he picks the artists. If his income is low enough, he can use [wr1b] up to $25,000. [wr2] Rachel owns more than he does. But a limited partner's interest [ti2] doesn't count for this, whatever her income is, and however much she helps. She gets [wr2b] nothing.
+There's a break for people who rent out a building. [l0] Each year, they can take up to [ti1] $25,000 of a rental loss [l0b] against other income, like a salary. [l1] They have to own [l1b] at least 10%, [l2] and [l2b] help run it, by choosing the tenants, for example. [l3] And the break shrinks once modified AGI is over [l3a] $100,000, and it's gone at [l3b] $150,000. [wr] So who can use it here? [wr1] Walter owns 40%, and he picks the artists. If his income is low enough, he can use [wr1b] up to $25,000. [wr2] Rachel owns more than he does. But a limited partner's interest [ti2] doesn't count for this, whatever her income is, and however much she helps. She gets [wr2b] nothing.
 
 ## What if she worked there? (hours)
 
@@ -253,8 +255,8 @@ list plain
 --- @sm
 # The same hours, and __@ti2 different answers__
 table Over 100 hours, and nobody works more | Is the loss passive?
-- @m5 Walter, general partner | ((@m5b No))
-- @m6 Rachel, limited partner | ((@m6b=black Yes))
+- @m5 Walter, general partner | __@m5b No__
+- @m6 Rachel, limited partner | __@m6b=yellow Yes__
 text @m7 She __@m7b=yellow cannot use that test__
 --- @th
 # A limited partner has __@ti3* three tests__, not seven
@@ -283,15 +285,15 @@ columns h=360 $
 - @y1 2026 | ((@y1b=black 75000))
 - @y2 2027 | ((@y2b=black 55000))
 - @y3 2028 | ((@y3b 0))
-text @y4 In 2027, $20,000 of passive income // __@y4b* uses up $20,000 of the loss__
+text @y4 In 2027, __@y4c $20,000 of passive income__ // __@y4b* uses up $20,000 of the loss__
 --- @sel
 # It has to be __@ti3 the right kind of sale__
 [left 38]
 image contract 1:1 w=460
 [right]
 list plain
-- @sel1 She sells __@sel1b* her whole interest__
-- @sel2 The buyer is __@sel2b not a relative__
+- @sel1 She sells __@sel1b* her whole interest__, // and the sale is taxable
+- @sel2 The buyer is __@sel2b not related to her__
 - @sel3 Then the rest comes off, // even __@sel3b against her salary__
 --- @eq
 # Enterprise Products __@ti2 says the same__
@@ -304,14 +306,14 @@ text @e2 After a sale of __@e2b* the entire investment__
 small Enterprise Products, Form S-3, 2026
 ```
 
-Let's go back to the rented studios, and [ti1] the $75,000. [y1] At the end of 2026, [y1b] all of it is waiting. In 2027, the studios are full, and Rachel's share of the profit is $20,000. [y4] That's passive income, so it [y4b] uses up $20,000 of the old loss, [y2] and [y2b] $55,000 is left. In 2028, she sells, [y3] and there's [y3b] nothing left. [sel] But it has to be [ti3] the right kind of sale. [sel1] She sells [sel1b] her whole interest, not a part of it. [sel2] And the buyer [sel2b] isn't a relative. [sel3] Then the last $55,000 comes off, even [sel3b] against her salary. [eq] Enterprise Products [ti2] tells its investors the same thing. [e1] A loss that waited [e1b] may be deducted in full, [e2] after a sale of [e2b] the entire investment. So a passive loss isn't lost. It waits.
+Let's go back to the rented studios, and [ti1] the $75,000. [y1] At the end of 2026, [y1b] all of it is waiting. [y4] In 2027, the ferry only breaks even. But the studios are full, and Rachel's share of the profit is [y4c] $20,000. That's passive income, so it [y4b] uses up $20,000 of the old loss, [y2] and [y2b] $55,000 is left. In 2028, she sells, [y3] and there's [y3b] nothing left. [sel] But it has to be [ti3] the right kind of sale. [sel1] She sells [sel1b] her whole interest, in a taxable sale. [sel2] And the buyer [sel2b] isn't related to her. [sel3] Then the last $55,000 comes off, even [sel3b] against her salary. [eq] Enterprise Products [ti2] tells its investors the same thing. [e1] A loss that waited [e1b] may be deducted in full, [e2] after a sale of [e2b] the entire investment. So a passive loss isn't lost. It waits.
 
 ## The limited partner on one screen (recap)
 
 ```screen
 # One limited partner, __@ti1 one loss__
 recap
-- @r1 :shield: Limited partner | Usually loses __@r1b* only what she put in__
+- @r1 :shield: Limited partner | Can usually lose __@r1b* only what she put in__
 - @r2 :user-check: Recourse loan | Goes to __@r2b* whoever would pay it__
 - @r3 :landmark: Nonrecourse loan | __@r3b* Shared by all__, the way they share profits
 - @r4 :triangle-alert: At risk | A bank's mortgage counts, // and a __@r4b=yellow* seller's loan does not__
@@ -319,8 +321,8 @@ recap
 - @r6 :key-round: The $25,000 break | __@r6b=yellow* Not for a limited partner__
 ```
 
-Here's [ti1] the whole thing. [r1] A limited partner usually loses [r1b] only what she put in. [r2] A recourse loan goes to [r2b] whoever would pay it, usually the general partner. [r3] A nonrecourse loan is [r3b] shared by all of them. [r4] A bank's mortgage on real estate is at risk, too, but [r4b] a loan from the seller isn't. [r5] A passive loss offsets [r5b] only passive income, until she sells it all. [r6] And the $25,000 break [r6b] isn't for her.
+Here's [ti1] the whole thing. [r1] A limited partner can usually lose [r1b] only what she put in. [r2] A recourse loan goes to [r2b] whoever would pay it, usually the general partner. [r3] A nonrecourse loan is [r3b] shared by all of them. [r4] A bank's mortgage on real estate is at risk, too, but [r4b] a loan from the seller isn't. [r5] A passive loss offsets [r5b] only passive income, until she sells it all. [r6] And the $25,000 break [r6b] isn't for her.
 
 ## Where to go next (outro)
 
-So when you see a limited partner, look at each loan first, and ask who'd have to pay it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a rented warehouse and three partners. [next] In the next video, we'll review a draft Form 1065, with a partnership agreement, a ledger, and a few warnings from the software. [date] See you there.
+So when you see a limited partner, look at each loan first, and ask who'd have to pay it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a rented warehouse and three partners. [next] In the next video, we'll review a draft Form 1065, with a partnership agreement, a ledger, and a few messages from the software. [date] See you there.
