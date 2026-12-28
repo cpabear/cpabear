@@ -139,7 +139,7 @@
       enter[fx](el, t, d);
       continue;
     }
-    if (!above && (fx === "draw" || el.matches(".lines, .colbar, .brbar, .axis, .tl .span"))) {
+    if (!above && (fx === "draw" || el.matches(".lines, .colbar, .brbar, .axis"))) {
       const copy = el.cloneNode(true);
       for (const part of [copy, ...copy.querySelectorAll("*")]) for (const name of ["data-t", "data-fx", "data-d", "id"]) part.removeAttribute(name);
       if (fx === "draw") copy.style.strokeDasharray = "none";
@@ -151,6 +151,7 @@
       enter[fx](el, t, d);
       continue;
     }
+    if (above && el.matches(".tl .span > span")) continue; // a band's label darkens with its band
     faint.set(el, t);
     if (above && faint.get(above) >= t - 0.01) continue; // it wakes with the part it is in
     if (above) {
