@@ -30,8 +30,8 @@ image consumer 1:1 w=460
 big @health Its consumer health business
 list plain
 - @brands Tylenol, Band-Aid, and Listerine
-- @apart A separate company now
-- @kv {kenvue}
+- @apart ((@apart+0.4 A separate company now))
+- @kv __@kv=from {kenvue}__
 --- @net
 # That year, its net earnings almost doubled
 logo johnson-johnson

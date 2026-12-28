@@ -146,8 +146,9 @@ const HEAVY = { asda: 0.7, ibm: 0.76 };
       __@cue=yellow words__ the yellow highlighter: a trap, a limit, or a "no", which people get wrong
       __@cue=line words__   a green underline: words quoted exactly
       __@cue=arrow words__  an arrow at the row: the line to look at, such as a total
+      __@cue=from {logo}__  an arrow from the circle before it to this: who or what the circled words are about
     Its place is kept here, and it is drawn there once the board has its size (see kit/pen.mjs). With "svg", it is for a drawing. */
-const PENS = { circle: "circle", black: "circle", highlight: "highlight", yellow: "highlight", line: "underline", arrow: "pointer" };
+const PENS = { circle: "circle", black: "circle", highlight: "highlight", yellow: "highlight", line: "underline", arrow: "pointer", from: "link" };
 const strokes = [];
 const stroke = (style, t, { svg = false, stay = false, shape = PENS[style], ...how } = {}) => {
   if (!shape) return fail(`${scene.id}: the pen has no style "${style}" (it has ${Object.keys(PENS).join(", ")})`), "";
@@ -1079,10 +1080,10 @@ const board = (lines, start, end, last) => {
   const leads = ["big", "text", "note", "list", "eq", "cap", "small"], [before, final] = parts.slice(-2).map(([kind]) => kind);
   const awaited = final && /^(?:(?:<div class="rows[^>]*>)?<div[^>]*? data-t="([\d.]+)"[^>]*? data-hide|<div class="stop"><div class="dial" data-t="([\d.]+)")/.exec(parts.at(-1)[1])?.slice(1).find(Boolean);
   if (final && !leads.includes(before) && !["cap", "small"].includes(final)) parts.splice(-1, 0, ["wave", `<svg class="wave" viewBox="0 0 78.67 8"${fx(awaited ? Number(awaited) : begin, "fade").replace(" data-hide", "")}${awaited ? " data-hide" : ""}><path aria-hidden="true" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" /></svg>`]);
-  // One mark at a time: a circle or a line goes as the next mark comes. The arrows and labels on a chart stay.
+  // One mark at a time: a circle or a line goes as the next mark comes. The arrows and labels on a chart stay, and so does a circle that an arrow leaves from.
   let html = parts.map(([, part]) => part).join("");
-  const marks = [...html.matchAll(/ class="ink[^>]*? data-t="([\d.]+)"([^>]*?) data-stroke="(\d+)"/g)].map((m) => ({ t: Number(m[1]), stays: m[2].includes("data-stay"), n: m[3] })).sort((a, b) => a.t - b.t);
-  for (const { t, n } of marks.filter((m) => !m.stays)) { const next = marks.find((m) => m.t > t + 0.9); if (next) html = html.replace(` data-stroke="${n}"`, ` data-out="${(next.t - 0.1).toFixed(3)}" data-stroke="${n}"`); }
+  const marks = [...html.matchAll(/ class="ink[^>]*? data-t="([\d.]+)"([^>]*?) data-stroke="(\d+)"/g)].map((m) => ({ t: Number(m[1]), stays: m[2].includes("data-stay"), n: m[3], joins: m[0].startsWith(' class="ink link') })).sort((a, b) => a.t - b.t);
+  for (const { t, n } of marks.filter((m) => !m.stays)) { const next = marks.find((m) => m.t > t + 0.9 && !m.joins); if (next) html = html.replace(` data-stroke="${n}"`, ` data-out="${(next.t - 0.1).toFixed(3)}" data-stroke="${n}"`); }
   const [ht, title] = head ? takeCue(head.args) : [null, ""];
   const asks = scenes.findIndex((s) => isQuestion(s.id));
   const striped = strips && stripHTML.length && scene.id !== "hook" && start < stripOff && (asks < 0 || scenes.indexOf(scene) < asks);
@@ -1365,9 +1366,20 @@ if (strokes.length) { // the pen's strokes, now that every word is in its place
     let words = el.matches("g") ? el.nextElementSibling : el.parentElement;
     while (words?.matches("g.ink")) words = words.nextElementSibling;
     const b = !el.matches("g") ? { x: 0, y: 0, width: words.offsetWidth, height: words.offsetHeight } : words?.matches("text") ? words.getBBox() : null;
-    return [Number(el.dataset.stroke), b && { x: b.x, y: b.y, w: b.width, h: b.height }, words?.textContent ?? ""];
+    let around = null; // an arrow leaves from the circle before it on the board
+    if (el.matches(".link")) {
+      const circle = [...el.closest(".board").querySelectorAll("svg.ink")].filter((c) => c.matches(".circle") && c.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING).at(-1)?.parentElement.getBoundingClientRect(), here = words.getBoundingClientRect();
+      if (circle) around = { x: circle.x - here.x, y: circle.y - here.y, w: circle.width, h: circle.height };
+    }
+    return [Number(el.dataset.stroke), b && { x: b.x, y: b.y, w: b.width, h: b.height }, words?.textContent ?? "", around];
   }));
-  for (const [n, box, words] of boxes) { const { shape, svg, at, ...how } = strokes[n]; final = final.replace(` data-stroke="${n}">`, () => `>${pen[shape](...(at ?? [box]), { seed: words, ...how })}`); }
+  for (const [n, box, words, around] of boxes) {
+    const { shape, svg, at, ...how } = strokes[n];
+    if (around) how.around = around;
+    const drawn = shape === "link" && !around ? null : pen[shape](...(at ?? [box]), { seed: words, ...how });
+    if (drawn === null) fail("a mark with =from needs a circle before it on the board, which reaches farther to the right than what it points at");
+    final = final.replace(` data-stroke="${n}">`, () => `>${drawn ?? ""}`);
+  }
   writeFileSync(page, final);
 }
 await tab.goto(`file://${page}`);

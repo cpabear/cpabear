@@ -243,11 +243,12 @@ A pen marks what the voice is on, as it says it, so a viewer knows where to look
 | `__@trap=yellow no income tax__` | A yellow highlight | A trap, a limit, or a "no", which people get wrong |
 | `__@quote=line going concern__` | A green underline | Words quoted exactly, from a filing or a report |
 | `__@total=arrow Total__` | A green arrow beside the row | The line to look at, such as a total |
+| `__@kv=from {kenvue}__` | A green arrow from the circle before it to this, on a line below | Who or what the circled words are about, such as the company's logo |
 
 - **One meaning each,** in every video, so a viewer learns them without being told. Never pick a style for variety.
 - They work in any text, in a table's cells, and on the amounts of `columns` and `bridge`. In an `svg`, a text takes `ring="cue"` for a figure, `hl="cue"` for words, or `line="cue"` for a line under it.
-- One mark shows at a time: each goes when the next one on the board is drawn, and the last one stays.
-- A circle needs room on every side: use it on a figure that stands alone in its cell or over its column. In the middle of a sentence, or with a second line close under it, use the highlight.
+- One mark shows at a time: each goes when the next one on the board is drawn, and the last one stays. A circle with an arrow from it stays with its arrow.
+- A circle needs room on every side: use it on a figure that stands alone in its cell or over its column. In the middle of a sentence, or with a second line close under it, use the highlight. For an arrow from words to a logo, circle their whole line, so that it cuts through no word: `- @apart ((@apart+0.4 A separate company now))`, then `- @kv __@kv=from {kenvue}__` (FAR 2.3, Johnson & Johnson).
 
 On a `chart`, the pen also writes notes, each at its cue and out of sight until then (`!`):
 
@@ -292,7 +293,7 @@ A slide about a real company shows its logo, so a viewer knows at a glance who i
 - **At the head of a card.** `- @g1 ![scanner] {ge-healthcare} ;; Health care, 2023` heads a card with a logo in place of a name, for a slide about several companies.
 - **One height for logos that share a mark.** GE's circle is in three companies' logos, so it has to be one size in all of them: `cards h=240 logos=58`, or `logo h=54 general-electric | @ge2 ge-vernova`.
 - **Among words.** `{kodak}` puts a logo in place of the name, in a table's heading, a card, or a line of a list, where one slide compares companies: `table | {kodak} | {wework}`. The voice has to say the name, or the slide has to have it in words too.
-- **Small, and as it is.** The kit sets the size of any other logo, so that a long logo and a square one take about the same room. A logo that is nothing but heavy capitals, such as Asda's or IBM's, looks too big at that size beside another: `HEAVY` in `build.mjs` says how much smaller it is. Never recolor, crop, animate, or draw on one, and never put one in a generated picture.
+- **Small, and as it is.** The kit sets the size of any other logo, so that a long logo and a square one take about the same room. A logo that is nothing but heavy capitals, such as Asda's or IBM's, looks too big at that size beside another: `HEAVY` in `build.mjs` says how much smaller it is. Never recolor, crop, animate, or draw on one, and never put one in a generated picture. The one exception is `cut=`, which turns the logo of a business that left gray.
 - **Only to name the company,** on slides that say what its own filing or a court said. Never on a slide about a made-up company, on the title card, or on the end screen, where it could look like a sponsor.
 
 ### What the build checks

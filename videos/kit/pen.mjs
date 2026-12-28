@@ -67,5 +67,13 @@ export function arrow([x1, y1], [x2, y2], { weight = 5, seed = "", bend = 0.16, 
   return pieces(shaft, weight, p) + barbs([...shaft].reverse()) + (both ? barbs(shaft) : "");
 }
 
+/** From the circle around some words to the end of a line below it, such as a logo: it leaves the circle at its lower right
+    and comes in level from the right, or is null where there is no room. "around" is the box of the circle's words. */
+export function link({ x, y, w, h }, { around, gap = 20, padX = 27, padY = 11, ...how } = {}) {
+  const from = [around.x + around.w / 2 + (around.w / 2 + padX) * 0.55, around.y + around.h + padY + 2], to = [x + w + gap, y + h / 2];
+  if (from[0] - to[0] < 60) return null; // no room for it
+  return arrow(from, to, { bend: (to[1] - from[1]) / (2 * (to[0] - from[0])), ...how });
+}
+
 /** An arrow at the start of a line, from the space before it. */
 export const pointer = ({ x, y, h }, { gap = 18, long = 74, ...how } = {}) => arrow([x - gap - long, y + h / 2 + 5], [x - gap, y + h / 2 + 1], { head: 22, bend: -0.05, ...how });
