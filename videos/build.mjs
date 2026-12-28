@@ -131,12 +131,15 @@ const inline = (text, time = null) => {
     const when = t ?? (time ?? boardStart + 0.35) + 0.5;
     return tag === "mark" ? `<mark><i${fx(when, "grow", 0.45)}></i><span>${rest}</span></mark>` : `<span class="struck">${rest}<i${fx(when, "grow", 0.4)}></i></span>`;
   };
-  const drawn = (shape) => (_, body) => { const [t, rest, style] = takeCue(body); return `<span class="penned">${stroke(style ?? shape, t ?? (time ?? boardStart + 0.35) + 0.5)}${rest}</span>`; };
+  const drawn = (shape) => (_, body, after = "") => { // a highlighter runs a little past its words, so it takes in a comma or a question mark that follows them rather than cut into it
+    const [t, rest, style] = takeCue(body), whole = PENS[style ?? shape] === "highlight";
+    return `<span class="penned">${stroke(style ?? shape, t ?? (time ?? boardStart + 0.35) + 0.5)}${rest}${whole ? after : ""}</span>${whole ? "" : after}`;
+  };
   return escape(text)
     .replace(/==(.+?)==/g, mark("mark"))
     .replace(/~~(.+?)~~/g, mark("strike"))
-    .replace(/\(\((.+?)\)\)(?!\))/g, drawn("circle"))
-    .replace(/__(?=[^_])(.+?)__/g, drawn("highlight"))
+    .replace(/\(\((.+?)\)\)(?!\))()/g, drawn("circle"))
+    .replace(/__(?=[^_])(.+?)__([,.;:?!]*)/g, drawn("highlight"))
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
     .replace(/(?<![a-z]):([a-z][a-z0-9-]+):(?!\w)/g, (_, id) => icon(id))
     .replace(/!\[([\w-]+)\]/g, (_, id) => pic(id))
@@ -663,27 +666,28 @@ const BLOCKS = {
     });
     return `<div class="tl" style="height:${axis + 41 + lines.down}px;width:${px(width)}">${html}</div>`;
   },
-  // Questions with a yes or a no, in order. "stairs" climbs a step for each yes, and "fork" is a line that goes on for each
+  // Questions with a yes or a no, in order. "stairs" goes down a step for each yes, and "fork" is a line that goes on for each
   // yes, with a branch for each no. Both take the lines of a flow: - @q1 Is it probable? | @n1 No > Disclose it   and at the
   // end   - @fin (end) Accrue it. (no) in front of a question says that the story leaves there, so nothing past it lights up.
   stairs: (args, items, t, width) => {
-    const { steps, left } = asks(items, t), n = steps.length, gap = 6, w = (width - gap * (n - 1)) / n, L = 45, DISC = 68;
-    const rise = Number(options(args)[0].rise ?? (n > 3 ? 104 : 130));
-    const lines = (s) => s.words.split(/\s*;;\s*/).reduce((sum, part) => sum + linesIn(part, s.end ? w - 24 : w - 30), 0);
-    const top = Math.max(...steps.map((s, i) => lines(s) * L + 18 + (s.end ? 0 : DISC) - (n - 1 - i) * rise)), tall = top + (n - 1) * rise + 180;
+    const { steps, left } = asks(items, t), n = steps.length, gap = 6, w = (width - gap * (n - 1)) / n, L = 45, DISC = 62, IN = 50, FADE = 180, FLOOR = 96;
+    const rise = Number(options(args)[0].rise ?? (n > 3 ? 124 : 150));
+    const room = (i) => w - (i ? IN : 0) - 12, lines = (s, i) => s.words.split(/\s*;;\s*/).reduce((sum, part) => sum + linesIn(part, room(i)), 0);
+    const top = Math.max(...steps.map((s, i) => lines(s, i) * L + 14 + (s.end ? 0 : DISC) - i * rise)), tall = top + (n - 1) * rise + FLOOR;
     const fill = (edge, body) => `linear-gradient(${edge}, ${edge}) top / 100% 4px no-repeat, linear-gradient(to bottom, ${body}, #ffffff)`;
+    const drop = (yes) => `<svg width="24" height="${rise}"><path d="M12 5V${rise - 16}M3 ${rise - 25}L12 ${rise - 16}L21 ${rise - 25}" /><text x="12" y="${rise / 2 + 7}">${yes}</text></svg>`; // from the end of one step to the start of the next
     return `<div class="stairs" style="width:${px(width)};height:${px(tall)}">${steps.map((s, i) => {
-      const x = i * (w + gap), y = top + (n - 1 - i) * rise, lit = i <= left, at = `left:${px(x)};top:${px(y)};width:${px(w)};height:180px`;
+      const x = i * (w + gap), y = top + i * rise, lit = i <= left, at = `left:${px(x)};top:${px(y)};width:${px(w)};height:${s.end ? FLOOR : FADE}px`;
       return `<div class="tread" style="${at};background:${fill("var(--ahead)", "#f1f3f5")}"></div>`
         + (lit ? `<div class="tread" data-hide="1" style="${at};background:${fill(EDGE[s.end ? "green" : "gray"], s.end ? BODY.green : "#e1e4e8")}"${fx(s.time, "sweep", 0.8)}></div>` : "")
-        + `<div class="ask" style="left:${px(x)};bottom:${px(tall - y + 14)};width:${px(s.end ? w - 24 : w - 92)}">${s.end ? "" : numbered(i, lit && s.time)}${askedWords(s, lit)}</div>`
-        + (s.no ? `<div class="no" style="left:${px(x + 22)};top:${px(y + 22)};width:${px(w - 40)}"${fx(s.when)}>${s.no}: ${pair(s.result.rest, { bold: false })}</div>` : "")
-        + (s.end ? "" : [["", 0], ...(i < left ? [[" on", 1]] : [])].map(([on, up]) => `<div class="yes${on}"${up ? ' aria-hidden="true" data-hide="1"' : ""} style="left:${px(x + w - 92)};top:${px(y - rise + 16)};height:${px(rise - 30)}"${up ? fx(steps[i + 1].time - 0.25, "bob") : ""}><span>${s.yes}</span><svg width="24" height="${rise - 30}"><path d="M12 ${rise - 32}V4M3 13L12 3L21 13" /></svg></div>`).join(""));
+        + `<div class="ask" style="left:${px(x + (i ? IN : 0))};bottom:${px(tall - y + 10)};width:${px(room(i))}">${s.end ? "" : numbered(i, lit && s.time)}${askedWords(s, lit)}</div>`
+        + (s.no ? `<div class="no" style="left:${px(x + 22)};top:${px(y + 20)};width:${px(w - 80)}"${fx(s.when)}>${s.no}: ${pair(s.result.rest, { bold: false })}</div>` : "")
+        + (s.end ? "" : [["", 0], ...(i < left ? [[" on", 1]] : [])].map(([on, goes]) => `<div class="yes${on}"${goes ? ' aria-hidden="true" data-hide="1"' : ""} style="left:${px(x + w + gap / 2 - 50)};top:${px(y)};height:${px(rise)}"${goes ? fx(steps[i + 1].time - 0.25, "bob") : ""}>${drop(s.yes)}</div>`).join(""));
     }).join("")}</div>`;
   },
   fork: (args, items, t, width) => {
     const { steps, left } = asks(items, t), o = options(args)[0], R = 31, L = 57, branch = Number(o.branch ?? 860);
-    let y = R; const rows = steps.map((s) => { const at = y, no = at + Math.max(86, (s.words.split(/\s*;;\s*/).length - 1) * L + 80); y = no + 116; return { ...s, at, no: s.no && no, word: s.no }; });
+    let y = R; const rows = steps.map((s) => { const at = y, no = at + Math.max(86, (s.words.split(/\s*;;\s*/).length - 1) * L + 80); y = no + 128; return { ...s, at, no: s.no && no, word: s.no }; });
     const last = rows.at(-1), tall = last.at + R + 4, line = (from, to) => `top:${px(from)};height:${px(to - from)}`;
     const reached = Math.min(left, rows.length - 1);
     return `<div class="fork" style="width:${px(width)};height:${px(tall)}"><div class="thread" style="${line(R, last.at)}"></div>`
@@ -693,7 +697,7 @@ const BLOCKS = {
         const lit = i <= left, out = `M0 0V${s.no - s.at - 50}Q0 ${s.no - s.at} 50 ${s.no - s.at}H${branch}`, tip = `M${branch - 11} ${s.no - s.at - 11}l11 11l-11 11`;
         return (s.no ? `<svg class="branch" style="top:${px(s.at)}" width="${branch + 40}" height="${s.no - s.at + 20}"><path d="${out}${tip}" /></svg><svg class="branch on" data-hide="1" style="top:${px(s.at)}" width="${branch + 40}" height="${s.no - s.at + 20}"${fx(s.when, "sweep", 0.8)}><path d="${out}${tip}" /></svg>`
           + `<div class="way${i === left ? " goes" : ""}" style="left:${branch - 70}px;top:${px(s.no - 58)}"${fx(s.when, "fade")}>${s.word}</div><div class="out${i === left ? " goes" : ""}" style="left:${branch + 66}px;top:${px(s.no - L / 2)};width:${px(width - branch - 66)}"${fx(s.result.time ?? s.when + 0.3)}>${pair(s.result.rest, { bold: false })}</div>`
-          + `<div class="way${i < left ? " goes" : ""}" style="left:58px;top:${px(s.no + 14)}"${i < left ? fx(rows[i + 1].time - 0.25, "fade") : ""}>${s.yes}</div>` : "")
+          + `<div class="way on-line${i < left ? " goes" : ""}" style="top:${px((s.no + rows[i + 1].at - R) / 2 - 22)}"${i < left ? fx(rows[i + 1].time - 0.25, "fade") : ""}><svg width="62" height="45"><text x="31" y="33">${s.yes}</text></svg></div>` : "")
           + `<div class="stop-at" style="top:${px(s.at - R)}">${s.end ? `<em>${icon("check")}</em>${lit ? `<em class="on end" data-hide="1"${fx(s.time, "pop")}>${icon("check")}</em>` : ""}` : numbered(i, lit && s.time)}</div>`
           + `<div class="ask" style="top:${px(s.at - L / 2)};width:${px(width - 100)}">${askedWords(s, lit)}</div>`;
       }).join("") + `</div>`;

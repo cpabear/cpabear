@@ -11,7 +11,7 @@
   const SHAPE = 0.45; // a bar that is still to grow, over which the full one then shows
   const CIRCLE = 0.22; // where a mark will go
   const GRAY = "rgb(96, 103, 112)", INK = "#1c1e21";
-  const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .ink, .turn, .yes";
+  const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .ink, .turn, .yes, .way";
   const STYLE = document.getElementById("root").dataset.spoken ?? ""; // how the line that the voice is on lights up
   const WAKES = /read/.test(STYLE) ? 0.01 : 0.45; // how long a part takes to turn black
   const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
@@ -50,8 +50,8 @@
     down: (el, t, d) => tl.fromTo(el, { scaleY: 0 }, { scaleY: 1, duration: d || 0.6, ease: "power1.inOut" }, t),
     bob: (el, t) => { // an arrow that goes on pointing the way, a little
       const until = Number(el.closest(".board").dataset.endAt);
-      tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "none" }, t);
-      for (let at = t + 0.5, up = true; at < until; at += 1.1, up = !up) tl.fromTo(el.querySelector("path"), { y: up ? 0 : -7 }, { y: up ? -7 : 0, duration: 1.1, ease: "sine.inOut", immediateRender: false }, at);
+      tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "none" }, t).set(el.previousElementSibling, { opacity: 0 }, t + 0.4); // the gray one must not show beside it
+      for (let at = t + 0.5, out = true; at < until; at += 1.1, out = !out) tl.fromTo(el.querySelector("path"), { y: out ? 0 : 6 }, { y: out ? 6 : 0, duration: 1.1, ease: "sine.inOut", immediateRender: false }, at);
     },
     fall: (el, t) => { for (let at = t; at < Number(el.closest(".board").dataset.endAt); at += 3.4) tl.fromTo(el.firstElementChild, { y: 0 }, { y: Number(el.dataset.run), duration: 2.6, ease: "sine.inOut", immediateRender: false }, at); }, // a light that goes on down a line
     ink: (el, t) => tl.to(el, { [el instanceof SVGElement ? "fill" : "color"]: INK, duration: 0.3 }, t), // in an svg, on a tspan around the words
