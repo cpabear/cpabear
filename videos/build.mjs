@@ -19,6 +19,7 @@ import { itemOf, takeCue } from "../packages/core/src/drawing/cues.ts";
 import { icon } from "../packages/core/src/drawing/icons.ts";
 import { inline } from "../packages/core/src/drawing/inline.ts";
 import { logoOf, logoTall } from "../packages/core/src/drawing/pictures.ts";
+import { insideOf, webpShape } from "../packages/core/src/drawing/sources.ts";
 import { ink } from "../packages/core/src/drawing/strokes.ts";
 import { cells, escape, options, px, whole } from "../packages/core/src/drawing/text.ts";
 
@@ -76,27 +77,14 @@ const fx = (time, effect = "rise", duration) => ` data-t="${time.toFixed(3)}"${e
 const icons = join(REPO, "node_modules/lucide-react/dist/esm/icons");
 /** What is inside the svg of a lucide icon, or null when there is none by that name. */
 const lucide = (id) => {
-  const path = join(icons, `${id}.mjs`);
-  if (!existsSync(path)) return null;
-  const file = readFileSync(path, "utf8"), renamed = /^export \{ default \} from '\.\/([\w-]+)\.mjs'/.exec(file);
-  if (renamed) return lucide(renamed[1]); // an older name
-  const body = /node: (\[[\s\S]*?\n  \]|\[.*\]),?\n/.exec(file);
-  const node = Function(`return ${body ? body[1] : "[]"}`)();
-  if (!node.length) fail(`could not read the icon "${id}"`);
-  return node.map(([tag, { key, ...a }]) => `<${tag} ${Object.entries(a).map(([k, v]) => `${k}="${v}"`).join(" ")} />`).join("");
+  const path = join(icons, `${id}.mjs`), read = existsSync(path) ? insideOf(readFileSync(path, "utf8")) : null;
+  if (!read && existsSync(path)) fail(`could not read the icon "${id}"`);
+  return read?.renamed ? lucide(read.renamed) : (read?.inside ?? null); // some names are older ones, which pass on another icon
 };
 /** Pictures, by their names. What each shows is in the folder's pictures.json (see tools/pictures.py). */
 const SHARED = join(HERE, "pictures"); // the pictures that every video may use: one in the video's own folder by the same name wins
 const shows = Object.assign({}, ...[SHARED, folder].map((d) => join(d, "pictures.json")).filter(existsSync).map((f) => JSON.parse(readFileSync(f, "utf8"))));
 const pictureAt = (id) => [folder, SHARED].flatMap((d) => ["webp", "png", "jpg", "jpeg", "svg"].map((ending) => join(d, `${id}.${ending}`))).find(existsSync);
-/** How wide a WebP picture is for its height, from the start of its file. It is the format of the videos' own pictures. */
-const webpShape = (bytes) => {
-  const kind = bytes.toString("latin1", 12, 16);
-  if (kind === "VP8X") return (1 + bytes.readUIntLE(24, 3)) / (1 + bytes.readUIntLE(27, 3));
-  if (kind === "VP8 ") return (bytes.readUInt16LE(26) & 0x3fff) / (bytes.readUInt16LE(28) & 0x3fff);
-  const bits = bytes.readUInt32LE(21); // VP8L
-  return (1 + (bits & 0x3fff)) / (1 + ((bits >> 14) & 0x3fff));
-};
 /** What the drawings need from this page, which packages/core/src/drawing/page.ts describes. The files are copied beside the page. */
 const strokes = [];
 const slide = {

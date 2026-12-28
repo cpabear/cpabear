@@ -45,6 +45,7 @@ HERE = Path(__file__).resolve().parent.parent
 SITE = HERE.parent / "apps/web/static/img"
 WAIT = HERE / "build/pictures"
 BATCHES = WAIT / "batches.json"
+ASKED = WAIT / "asked.json"  # every picture sent for, so none is paid for twice by accident
 MODEL = "gpt-image-2.6-flare"
 SIZES = {"square": "1024x1024", "wide": "1536x1024", "tall": "1024x1536"}
 KEEP = 960  # pixels along a kept picture's longer side: a video is 1920 wide
@@ -95,11 +96,15 @@ def inline(path):
 
 def send(videos, only, count):
     lines = []
+    asked = json.loads(ASKED.read_text()) if ASKED.exists() else []
     for video in videos:
         folder = HERE / video
         wanted = json.loads((folder / "pictures.json").read_text())
         for name in only or [n for n in wanted if not any((d / f"{n}.webp").exists() for d in (folder, HERE / "pictures"))]:
             if name not in wanted:
+                continue
+            if not only and f"{video}:{name}" in asked:
+                print(f"{video} {name}: asked for before. Name it with --only to ask again.")
                 continue
             one = wanted[name]
             bears = one.get("bears", [])
@@ -118,6 +123,7 @@ def send(videos, only, count):
     WAIT.mkdir(parents=True, exist_ok=True)
     waiting = json.loads(BATCHES.read_text()) if BATCHES.exists() else []
     BATCHES.write_text(json.dumps([*waiting, batch["id"]]))
+    ASKED.write_text(json.dumps(sorted({*asked, *(json.loads(line)["custom_id"] for line in lines)})))
     print(f"Asked for {len(lines)} pictures{f', {count} of each' if count > 1 else ''}: {batch['id']}")
 
 
@@ -128,6 +134,8 @@ def collect():
         while (batch := json.loads(api("GET", f"/batches/{name}")))["status"] not in ("completed", "failed", "expired", "cancelled"):
             print(name, batch["status"], batch.get("request_counts"), flush=True)
             time.sleep(20)
+        if name not in json.loads(BATCHES.read_text()):
+            continue  # another collect, started earlier, has its pictures
         print(name, batch["status"], batch.get("request_counts"), batch.get("errors") or "")
         spent = {"in": 0, "text": 0, "out": 0}
         for kind in ("output_file_id", "error_file_id"):

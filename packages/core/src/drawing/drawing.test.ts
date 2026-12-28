@@ -4,6 +4,7 @@ import { BLOCKS } from "./blocks.ts";
 import { itemOf } from "./cues.ts";
 import { inline } from "./inline.ts";
 import type { Clock, Page } from "./page.ts";
+import { still } from "./still.ts";
 import { ink, stroke } from "./strokes.ts";
 
 /** A page that has one icon, one picture with a head in it, and one logo. */
@@ -153,5 +154,28 @@ describe("a drawing on a page with a voice", () => {
     const { page } = pageOf(clockOf()), mark = stroke(page, "circle", 3, { svg: true, stay: true, shape: "arrow", seed: "a", at: [[0, 0], [90, 60]] });
     expect(mark).toBe('<g class="ink arrow" data-t="3" data-fx="pen" data-d="0.45" data-stay data-stroke="0"></g>');
     expect(ink(page.strokes[0])).toMatch(/^<path d="M0 /);
+  });
+});
+
+describe("a drawing fitted to a page of the book", () => {
+  const STEPS = `stairs
+- Is it a component? | No > Continuing
+- (end) Discontinued`;
+
+  it("counts lengths in the page's unit outside an svg, and leaves what is in one alone", () => {
+    expect(still('<div style="width:72px;top:0px"><svg width="24" height="124"><path d="M0 0" style="stroke-width:3px" /></svg></div>')).toBe(
+      '<div style="width:calc(72 * var(--u));top:0"><svg style="width:calc(24 * var(--u));height:calc(124 * var(--u))" viewBox="0 0 24 124"><path d="M0 0" style="stroke-width:3px" /></svg></div>',
+    );
+    expect(still('<svg class="icon" viewBox="0 0 24 24"><path d="M1 1" /></svg><i style="left:5px"></i>')).toContain('<i style="left:calc(5 * var(--u))">');
+  });
+
+  it("names every color, so a dark page can change it", () => {
+    for (const drawing of [TABLE, CHART, STEPS, "stack max=10\n- green 4 A\n- (hatch) 6 B", "timeline 0..10\n- 0 Now\n- year gray 0..5 Year 1\n- span green 5..10 Later"]) {
+      const { page, problems } = pageOf(), html = still(draw(page, drawing));
+      expect(html.replace(/var\(--[a-z-]+, #[0-9a-f]+\)/g, "")).not.toMatch(/#[0-9a-f]{3,6}\b/i);
+      expect(html.replace(/<svg[\s\S]*?<\/svg>/g, "")).not.toMatch(/\dpx/);
+      expect(problems).toEqual([]);
+    }
+    expect(() => still('<i style="background:#123456"></i>')).toThrow("#123456");
   });
 });

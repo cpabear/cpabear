@@ -68,7 +68,7 @@ export const stairs: Block = (page, args, all, t, width) => {
 
 export const fork: Block = (page, args, items, t, width) => {
   const { fx, hide, moves } = timesOf(page), { steps, left } = asks(page, items, t), o = options(args)[0], R = 31, L = 57, branch = Number(o.branch ?? 860);
-  let y = R; const rows = steps.map((s) => { const at = y, no = at + Math.max(86, (s.words.split(/\s*;;\s*/).length - 1) * L + 80); y = no + 128; return { ...s, at, no: s.no ? no : 0, word: s.no }; });
+  let y = R; const rows = steps.map((s) => { const at = y, no = at + Math.max(86, (linesIn(s.words, width - 100) - 1) * L + 80); y = no + 128; return { ...s, at, no: s.no ? no : 0, word: s.no }; });
   const last = rows.at(-1)!, tall = last.at + R + 4, line = (from: number, to: number) => `top:${px(from)};height:${px(to - from)}`;
   const reached = Math.min(left, rows.length - 1);
   return `<div class="fork" style="width:${px(width)};height:${px(tall)}"><div class="thread" style="${line(R, last.at)}"></div>`

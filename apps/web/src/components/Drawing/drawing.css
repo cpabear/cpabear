@@ -1,0 +1,426 @@
+/* Drawings in the chapters: charts, diagrams, and rows of pictures, which
+   plugins/remark-drawings.ts draws at build time with the code that draws the
+   videos' slides (packages/core/src/drawing).
+
+   A drawing is laid out in pixels of a slide, whose labels are 36 of them
+   tall. --u is how large such a pixel is here: 36 of them make 15px beside
+   the 18px of the text, growing and shrinking with the reader's text size,
+   and fewer when the column is too narrow for the whole drawing. It is made
+   of rem and of the column's width, never em, so it is the same length in
+   every part of a drawing. The rules below follow videos/kit/kit.css, whose
+   sizes they repeat in this unit. */
+
+.cpab-drawing {
+  container: drawing / inline-size;
+  margin: 2.25em 0;
+  font-family: var(--ifm-font-family-base);
+
+  --text: var(--ifm-font-color-base);
+  --page: #fff; /* Infima's background is clear on a light page */
+  --quiet: #606770;
+  --line: #dadde1;
+  --track: #ebedf0;
+  --ahead: #cdd2d7;
+  --green-text: var(--cpab-right);
+}
+
+/* The colors that a drawing names in itself, each written there with its
+   value for a light page (see still.ts in packages/core/src/drawing) */
+[data-theme="dark"] .cpab-drawing {
+  --quiet: #a3a8af;
+  --line: #3a3d41;
+  --track: #2c2f33;
+  --ahead: #51565c;
+  --page: var(--ifm-background-color);
+  --green: var(--cpab-right-accent);
+  --green-edge: #35b265;
+  --tint: #17482a;
+  --tint-pale: #12331f;
+  --dark-edge: #c3c8ce;
+  --dark-body: #5b6067;
+  --gray-edge: #8a919b;
+  --gray-body: #44484d;
+  --gray-tread: #3a3e43;
+  --gray-fill: #33373b;
+  --gray-pale: #26292c;
+  --tread-pale: #26292c;
+  --road: #7d848d;
+  --wave: #5b6067;
+  --year: #303438;
+  --year-pale: #232629;
+  --track-pale: #232629;
+}
+
+.cpab-drawing .drawn {
+  --wide: 1800;
+  --u: min(
+    var(--cpab-text-base) * var(--cpab-text-scale) * 0.0232,
+    100cqw / var(--wide)
+  );
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(72 * var(--u)) calc(120 * var(--u));
+  width: calc(var(--wide) * var(--u));
+  margin: 0 auto;
+  color: var(--text);
+  font-size: calc(36 * var(--u));
+  line-height: 1.35;
+}
+
+.cpab-drawing .phone {
+  --wide: 820;
+}
+
+/* A column of 36em has room for the wide drawing with labels of 13px or more
+   (at the default text size). */
+.cpab-drawing .wide {
+  display: none;
+}
+
+@container drawing (min-width: 36em) {
+  .cpab-drawing .wide {
+    display: flex;
+  }
+
+  .cpab-drawing .phone {
+    display: none;
+  }
+}
+
+.cpab-drawing figcaption {
+  --wide: 1800;
+
+  max-width: calc(
+    var(--cpab-text-base) * var(--cpab-text-scale) * 0.0232 * var(--wide)
+  );
+  margin: 0 auto 1.25em;
+  font-size: 0.945em;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cpab-drawing-text {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.cpab-drawing .part {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1em;
+}
+
+.cpab-drawing svg {
+  display: block;
+  overflow: visible;
+  max-width: none;
+  font-size: 36px; /* in the svg's own units, which grow with it */
+}
+
+.cpab-drawing b,
+.cpab-drawing .cap,
+.cpab-drawing .big,
+.cpab-drawing .turn {
+  font-weight: 500;
+}
+
+.cpab-drawing i,
+.cpab-drawing em {
+  font-style: normal;
+}
+
+.cpab-drawing .sub {
+  color: var(--quiet);
+  font-weight: 400;
+}
+
+.cpab-drawing :is(.big, .bucket) .sub {
+  display: block;
+}
+
+.cpab-drawing .cap .sub {
+  margin-left: 0.5em;
+}
+
+/* Marks on words: the green highlighter for the ones that matter, the yellow
+   one for a trap or a "no" */
+.cpab-drawing .penned {
+  margin: 0 -0.12em;
+  padding: 0.08em 0.12em;
+  color: var(--text);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.cpab-drawing .penned.highlight {
+  background: var(--tint, #ccfdd3);
+}
+
+.cpab-drawing .penned.yellow {
+  background: var(--cpab-highlight);
+  color: var(--cpab-highlight-text);
+}
+
+.cpab-drawing .penned.underline {
+  border-bottom: calc(4 * var(--u)) solid var(--cpab-right-accent);
+}
+
+/* Lucide's icons, and numbers in circles */
+.cpab-drawing .icon {
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cpab-drawing .num {
+  position: relative;
+  display: block;
+  width: calc(52 * var(--u));
+  height: calc(52 * var(--u));
+  margin-bottom: calc(10 * var(--u));
+}
+
+.cpab-drawing .num em,
+.cpab-drawing .stop-at em {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--track);
+  color: var(--quiet);
+  font-size: calc(28 * var(--u));
+  font-weight: 500;
+  line-height: 1;
+}
+
+.cpab-drawing .num em.on {
+  background: var(--text);
+  color: var(--page);
+}
+
+/* Decisions: stairs that go down a step for each yes, and, on a phone, a line
+   with a branch for each no */
+.cpab-drawing .stairs,
+.cpab-drawing .fork,
+.cpab-drawing .tl,
+.cpab-drawing .plot {
+  position: relative;
+}
+
+.cpab-drawing :is(.stairs, .fork, .tl, .plot) > * {
+  position: absolute;
+}
+
+.cpab-drawing :is(.stairs, .fork) {
+  line-height: calc(45 * var(--u));
+}
+
+.cpab-drawing .fork {
+  line-height: calc(57 * var(--u));
+}
+
+.cpab-drawing :is(.stairs, .fork) .sub {
+  display: block;
+}
+
+.cpab-drawing :is(.stairs .no, .fork .out, .fork .way) {
+  color: var(--quiet);
+}
+
+.cpab-drawing .yes {
+  z-index: 1;
+  display: grid;
+  width: calc(100 * var(--u));
+  place-items: center;
+  color: var(--cpab-right-accent);
+}
+
+.cpab-drawing :is(.yes, .way) text {
+  fill: currentColor;
+  stroke: var(--page);
+  stroke-width: 16px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  text-anchor: middle;
+}
+
+.cpab-drawing :is(.yes, .branch) path {
+  fill: none;
+  stroke: var(--ahead);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cpab-drawing .yes path {
+  stroke: currentColor;
+}
+
+.cpab-drawing .thread {
+  z-index: 1;
+  left: calc(28 * var(--u));
+  width: calc(7 * var(--u));
+  background: var(--ahead);
+}
+
+.cpab-drawing .thread.lit-on {
+  background: var(--cpab-right-accent);
+}
+
+.cpab-drawing .branch {
+  left: calc(31.5 * var(--u));
+}
+
+.cpab-drawing .branch.on path {
+  stroke: var(--road, #8d949e);
+}
+
+.cpab-drawing .stop-at {
+  z-index: 2;
+}
+
+.cpab-drawing .stop-at,
+.cpab-drawing .stop-at .num {
+  width: calc(62 * var(--u));
+  height: calc(62 * var(--u));
+  margin: 0;
+}
+
+.cpab-drawing .stop-at em {
+  font-size: calc(30 * var(--u));
+}
+
+.cpab-drawing .stop-at em.end {
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
+
+.cpab-drawing .stop-at .icon {
+  width: calc(36 * var(--u));
+  height: calc(36 * var(--u));
+  stroke-width: 2.6;
+}
+
+.cpab-drawing .fork .ask {
+  left: calc(100 * var(--u));
+}
+
+.cpab-drawing .way.on-line {
+  z-index: 2;
+  left: 0;
+  color: var(--cpab-right-accent);
+}
+
+/* Timelines */
+.cpab-drawing .tl .axis {
+  right: 0;
+  left: 0;
+  height: calc(4 * var(--u));
+  background: var(--text);
+}
+
+.cpab-drawing .tl .tick {
+  width: round(calc(4 * var(--u)), 1px); /* or some come out thicker than others */
+  border-radius: calc(2 * var(--u));
+  background: var(--text);
+}
+
+.cpab-drawing .tl .ev {
+  line-height: 1.25;
+}
+
+.cpab-drawing .tl .ev :is(b, .sub) {
+  display: block;
+}
+
+.cpab-drawing .tl .span {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.cpab-drawing .tl .span::before,
+.cpab-drawing .tl .span::after {
+  flex: 1 1 0;
+  content: "";
+}
+
+.cpab-drawing .tl .span::before {
+  max-width: calc(26 * var(--u));
+}
+
+.cpab-drawing .tl .year {
+  padding-left: calc(24 * var(--u));
+}
+
+.cpab-drawing .tl .year::before {
+  content: none;
+}
+
+/* Charts */
+.cpab-drawing svg.line text {
+  fill: var(--text);
+}
+
+.cpab-drawing svg.line .ax {
+  fill: var(--quiet);
+  font-variant-numeric: tabular-nums;
+}
+
+.cpab-drawing svg.line .gr {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 2;
+}
+
+.cpab-drawing svg.line .clear {
+  stroke: var(--page);
+  stroke-width: 12px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+
+.cpab-drawing .ink {
+  fill: none;
+  stroke: var(--cpab-right-accent);
+  stroke-linecap: round;
+}
+
+/* The small sign on what is closed, in a grid of pictures */
+.cpab-drawing .shut {
+  fill: none;
+  stroke: var(--cpab-wrong-accent);
+  stroke-linecap: round;
+}
+
+/* Two or more columns of words */
+.cpab-drawing .buckets {
+  display: grid;
+  gap: calc(100 * var(--u));
+}
+
+/* One under the other on a phone */
+.cpab-drawing .phone .buckets {
+  grid-template-columns: 1fr !important;
+  gap: calc(44 * var(--u));
+}
+
+.cpab-drawing .bucket {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
+}

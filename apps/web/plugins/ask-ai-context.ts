@@ -1,6 +1,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { FoundQuestion } from "./question-ids";
+import { drawingText } from "./remark-drawings";
 import type {
   AskAiChoice,
   AskAiPage,
@@ -102,20 +103,29 @@ export function cleanLines(
 ): string {
   const out: string[] = [];
   let fence: string | null = null;
+  // The lines of a drawing, of which the model gets the title and what it shows.
+  let drawing: string[] | null = null;
   let inQuestion = false;
   for (const line of lines) {
     const fenceMatch = /^\s{0,3}(`{3,}|~{3,})/.exec(line);
     if (fenceMatch && !inQuestion) {
       const marker = fenceMatch[1];
-      if (fence === null) fence = marker;
-      else if (marker[0] === fence[0] && marker.length >= fence.length) {
+      if (fence === null) {
+        fence = marker;
+        if (/^\s*[`~]+drawing\s*$/.test(line)) drawing = [];
+      } else if (marker[0] === fence[0] && marker.length >= fence.length) {
         fence = null;
+        if (drawing) {
+          out.push(drawingText(drawing.join("\n")));
+          drawing = null;
+          continue;
+        }
       }
-      out.push(line);
+      if (!drawing) out.push(line);
       continue;
     }
     if (fence !== null) {
-      out.push(line);
+      (drawing ?? out).push(line);
       continue;
     }
     const open = MCQ_OPEN.exec(line);

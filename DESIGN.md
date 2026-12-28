@@ -132,6 +132,20 @@ Mermaid diagrams use transparent nodes with 1px borders in the text color. To ma
 
 For example: `style X fill:#b4efbf,stroke:#333`.
 
+#### Drawings in chapters
+
+The charts and diagrams of `drawing` fences have the colors of the videos' slides on a light page and these on a dark one. The code that draws them writes a color as a name with its light value (`packages/core/src/drawing/still.ts`), and `src/components/Drawing/drawing.css` gives the name its dark value.
+
+| Use | Light | Dark |
+|---|---|---|
+| Lines and arrows that count | `#00ab4f` | the right accent |
+| Areas and bars that count | `#d3ffd9` | `#17482a` |
+| Behind words to notice | `#ccfdd3` | `#17482a` |
+| Edge of a gray bar or step | `#8a919b` | `#8a919b` |
+| Body of a gray bar | `#d5d9de` | `#44484d` |
+| Quiet labels | `#606770` | `#a3a8af` |
+| Rules and grid lines | `#dadde1` | `#3a3d41` |
+
 #### Home page
 
 The home page reads its colors from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, and the link color for links. `--land-ink-4`, a step quieter than `--land-ink-3`, is for captions such as the beam diagram's chapter counts. The page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover.
@@ -223,6 +237,7 @@ A few rules of use go with the numbers:
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - `src/components/PatternBand/styles.module.css`: the pattern band palettes.
 - `src/components/Home/shared.tsx` (`usePalette`): the link and right accents and the line color in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
+- `packages/core/src/drawing/colors.ts` and `src/components/Drawing/drawing.css`: the colors of the drawings in chapters.
 - `worker/email.ts`: the light-mode link color, for the link in sign-in email.
 - `src/pages/brand/index.tsx`: the main colors in both modes, which the brand guidelines (`/brand`) show side by side and copy. Its stylesheet repeats the page and text colors for the light and dark panels, and the link accent for the clear space lines.
 - `apps/mobile/src/theme.ts`: the colors and typefaces of the mobile app, where CSS variables do not reach. Its right and wrong rows are the fills mixed as on the site, worked out ahead of time. The app's splash screen and Android icon repeat the page colors in `apps/mobile/app.json`.
