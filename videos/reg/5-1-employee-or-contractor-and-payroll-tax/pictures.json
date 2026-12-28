@@ -9,5 +9,9 @@
   "driver": { "shape": "square", "bears": ["panda"], "shows": "A giant panda in a green cap carries a wooden crate of bread loaves in both arms, with a white laundry bag tied at the top standing on the ground beside it." },
   "home": { "shape": "square", "bears": ["polar"], "shows": "A polar bear sits at a small wooden table at home and sews a green cloth on a white sewing machine, with a neat stack of finished green shirts beside it." },
   "realtor": { "shape": "square", "bears": ["brown"], "shows": "A brown bear in a green blazer holds up one large silver door key, in front of a small white house with a green roof." },
-  "seller": { "shape": "square", "bears": ["panda"], "shows": "A giant panda stands behind a small living room coffee table and shows a green food container with a lid, with four more plain green and white containers of different sizes on the table." }
+  "seller": { "shape": "square", "bears": ["panda"], "shows": "A giant panda stands behind a small living room coffee table and shows a green food container with a lid, with four more plain green and white containers of different sizes on the table." },
+  "boss": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a charcoal suit jacket and a green tie sits behind a big wooden desk with a gray laptop and a small potted plant on it, its paws folded on the desk."},
+  "gavel": {"shape": "square", "shows": "A wooden judge's gavel resting on its round wooden block, in front of two thick closed law books, one green and one gray, with plain covers."},
+  "dog": {"shape": "square", "shows": "A friendly grown brown dog with a green collar, standing side on with its four legs clearly apart and its long tail held up."},
+  "contract": {"shape": "square", "shows": "A white contract of two pages with plain gray lines and two looping gray signatures side by side at its foot, lying on a tile, with a green pen beside it."}
 }

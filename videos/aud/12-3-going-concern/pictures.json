@@ -9,5 +9,11 @@
   "bank": { "shape": "square", "shows": "A small classical bank building with four white columns, a triangular gable, wide steps, and a closed green door. No sign." },
   "sale": { "shape": "square", "shows": "A small empty shop, white with a green awning and a dark, bare window, with a blank green sign on a wooden post in front of it, like a sign for a property that is for sale." },
   "owner": { "shape": "square", "bears": ["brown"], "shows": "A brown bear in a green cardigan holds out a signed letter, white with plain gray lines and one looping gray signature, in one paw, and hugs a round cloth money bag to its side with the other arm." },
-  "film": { "shape": "square", "shows": "A classic film camera, charcoal and silver with a round lens, beside a small green film canister with a strip of brown film curling out of it. No brand marks." }
+  "film": { "shape": "square", "shows": "A classic film camera, charcoal and silver with a round lens, beside a small green film canister with a strip of brown film curling out of it. No brand marks." },
+  "opening": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a green apron rolls up the gray shutter of a small shop in the morning, with one arm raised. Behind the half-open shutter are shelves full of neat green, white, and gray boxes."},
+  "plan": {"shape": "square", "shows": "A green clipboard standing upright on a tile, holding a white page with three plain gray lines, each with a small green check mark in front of it, and a charcoal pen leaning on it."},
+  "letter": {"shape": "square", "shows": "A white letter with plain gray lines and one looping gray signature at its foot, lying on an open green envelope, with a charcoal pen beside it."},
+  "board": {"shape": "square", "bears": ["brown", "panda", "polar"], "shows": "Three bears sit around one side of a round wooden meeting table: a brown bear in a green jacket, a giant panda, and a polar bear in a gray jacket. Each has one white sheet of paper in front of it, and they listen."},
+  "notes": {"shape": "square", "shows": "A thick booklet with a plain green cover standing half open on a tile, its white pages showing, with three gray paper tabs sticking out of its side."},
+  "report": {"shape": "square", "shows": "One white page standing upright on a tile, with plain gray lines, one looping gray signature at its foot, and a round green seal in its corner."}
 }

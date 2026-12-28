@@ -1,10 +1,25 @@
 {
   "handover": {"shape": "wide", "bears": ["brown", "panda"], "shows": "A brown bear carefully hands a small model of a cafe, with a green and white striped awning, to a giant panda, who holds out both arms to take it. The model is about as big as the bear's chest. The two stand facing each other, side on."},
   "consumer": {"shape": "square", "shows": "Things from a bathroom shelf: one large tan adhesive bandage standing up at the back, a clear bottle of green mouthwash, and a small white pump bottle of lotion. No brand marks."},
-  "turbine": {"shape": "square", "shows": "A tall white wind turbine with three blades, standing behind a white ring-shaped MRI scanner with a green table that slides into it."},
   "servers": {"shape": "square", "shows": "A row of three tall charcoal server cabinets in a data center, with rows of small green lights on their fronts."},
   "supermarket": {"shape": "square", "shows": "A big supermarket building, white with a flat roof and a wide green band over its glass doors, with one shopping cart out in front. No sign."},
   "tea": {"shape": "square", "shows": "Three plain green boxes of tea stacked in a small pile, with a white cup of tea in front, a tea bag's string hanging over its side."},
   "cafe": {"shape": "square", "shows": "A small corner cafe, white walls, a green and white striped awning over a large window and a door, with one small round table and two chairs outside. No sign."},
-  "office": {"shape": "square", "shows": "A plain modern office building, about eight floors, light gray with rows of dark windows and a green front door."}
+  "office": {"shape": "square", "shows": "A plain modern office building, about eight floors, light gray with rows of dark windows and a green front door."},
+  "scanner": {"shape": "square", "shows": "A white ring-shaped MRI scanner with a green table that slides into it, seen from one side."},
+  "windmills": {"shape": "square", "shows": "Two tall white wind turbines with three blades each, one a little behind the other, standing on a small tile of green grass."},
+  "jetengine": {"shape": "square", "shows": "One large jet engine from an airplane, light gray with a ring of charcoal fan blades at its front and a green band around its casing, resting on a low gray stand."},
+  "toys": {"shape": "square", "shows": "A small open wooden toy box with a green toy train engine, a white ball, and a brown wooden horse in it, and two plain blocks on the ground in front."},
+  "register": {"shape": "square", "shows": "An old cash register, light gray with a green front and blank keys, its drawer open to show a few plain green banknotes and gray coins."},
+  "marked": {"shape": "square", "shows": "A small corner cafe, white walls, a green and white striped awning over a large window and a door, with one large blank tan price tag tied to its roof by a string and hanging down in front of it. No sign."},
+  "ledger": {"shape": "square", "shows": "A thick accounting book, open flat, with ruled pages that are otherwise blank, a green cover, and a charcoal pen lying across one page."},
+  "offer": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a gray jacket holds out a neat stack of plain green banknotes in both paws, as if to pay for something."},
+  "shops": {"shape": "square", "shows": "A row of three small matching cafes side by side on one tile, each white with a green and white striped awning. No signs."},
+  "region": {"shape": "square", "shows": "A folded paper map standing open on a tile, white and light gray with one whole region of it filled in green, and one round green map pin standing in that region. No words on the map."},
+  "stake": {"shape": "square", "shows": "A thick round disc like a pie chart lying on a tile, light gray, with one wide green slice pulled a little out of it."},
+  "plan": {"shape": "square", "shows": "A green clipboard standing upright on a tile, holding a white page with three plain gray lines, each with a small green check mark in front of it, and a charcoal pen leaning on it."},
+  "keys": {"shape": "square", "shows": "One large silver door key on a ring with a blank green tag, standing in front of a small white shop door with a green frame."},
+  "megaphone": {"shape": "square", "shows": "A white megaphone with a green rim and a charcoal handle, resting on a tile and pointed up and to the right."},
+  "calendar": {"shape": "square", "shows": "A desk calendar standing on a tile, white with a green top bar and two rings, its page a plain grid of empty gray squares, with one square filled in green."},
+  "exam": {"shape": "square", "bears": ["panda"], "shows": "A giant panda sits at a small white desk in front of a gray computer screen that shows only four plain gray lines with a round button in front of each, one of them green. One paw is on a gray mouse."}
 }
