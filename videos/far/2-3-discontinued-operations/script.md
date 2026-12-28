@@ -86,7 +86,7 @@ stairs
 - @fn (end) Discontinued // operations
 --- @six
 # Held for sale: __@ti3 all six tests__ must be met
-cards h=180
+cards h=165
 - @t1 ![plan] __@t1+0.4 Committed__ to // a plan to sell
 - @t2 ![keys] __@t2+0.3 Ready to sell__ // as it is
 - @t3 ![megaphone] Marketed at // __@t3+0.4 a fair price__
