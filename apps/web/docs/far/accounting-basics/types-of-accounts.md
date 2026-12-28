@@ -22,9 +22,26 @@ Dr. Cash[a] 1,000
     Cr. Sales Revenue[r] 1,000
 ```
 
+The words mean only left and right. A **debit** (Dr.) is an amount on the left side of an account, and a **credit** (Cr.) is an amount on the right side. An asset goes up on the left. Suppose Grizzly Inc. opens a coffee truck. Its owners pay \$10,000 for stock, a bank lends it \$6,000, and it pays \$8,000 for the truck. Drawn as a T, its Cash account has the money that came in on the left and the money that went out on the right:
+
+```drawing
+# Grizzly Inc. has $8,000 of cash left
+text: Grizzly Inc.'s Cash account, drawn as a T. The debits, on the left, are $10,000 from the stock and $6,000 from the loan. The credit, on the right, is the $8,000 paid for the truck. The balance is $8,000, on the left.
+slide: far/1.1/entries/3
+tacct Cash
+- left **Debits** |
+- left Stock | 10,000
+- left Loan | 6,000
+- right **Credits** |
+- right Truck | 8,000
+- left (total) Balance | 8,000
+```
+
 ### Contra-Assets {/* #contra-assets */}
 
 A **contra-asset** account has a credit balance, the opposite of an asset, and reduces the carrying amount of a related asset. **Accumulated Depreciation** holds the total depreciation recorded to date on an asset such as Equipment. The **Allowance for Credit Losses** (often called the allowance for doubtful accounts) holds the estimated amount of Accounts Receivable that the company does not expect to collect. Keeping these amounts in separate accounts lets the balance sheet show both the original amount and the reduction.
+
+Wells Fargo's balance sheet does this on a large scale. At the end of 2025, its loans came to about \$986 billion. On the next line the bank subtracts an allowance for loan losses of about \$14 billion, the part it does not expect to collect, and it reports net loans of about \$972 billion ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/R5.htm)).
 
 ### Liabilities {/* #liabilities */}
 
@@ -99,6 +116,20 @@ $$
 
 Each total is measured net of its contra accounts: assets after accumulated depreciation and the allowance for credit losses, liabilities after any discount, and equity after treasury stock. Every transaction keeps the equation in balance, because every journal entry has equal debits and credits. Borrowing \$10,000 from a bank raises assets and liabilities by \$10,000; paying a supplier lowers both; buying equipment for cash swaps one asset for another and changes no total.
 
+Go back to Grizzly Inc.'s coffee truck. Its cash and its truck are \$16,000 of assets, and the other side of the equation says where they came from:
+
+```drawing
+# What Grizzly Inc. has equals where it came from
+text: Two bars of the same length, $16,000. The first is Grizzly Inc.'s assets: $8,000 of cash and the $8,000 truck. The second is where they came from: $6,000 from the bank, a liability, and $10,000 from the owners, which is equity.
+slide: far/1.1/money/2
+stack max=16000 Assets: what it has
+- gray 8000 $8,000 ;; Cash
+- gray 8000 $8,000 ;; The truck
+stack max=16000 Liabilities and equity: where it came from
+- gray 6000 $6,000 ;; Liability: the bank's loan
+- green 10000 $10,000 ;; Equity: the owners' stock
+```
+
 Because equity is what is left after liabilities, it changes for only two kinds of reasons: transactions with owners and the company's income. Issuing stock or receiving an owner's contribution increases equity; dividends, withdrawals, and purchases of treasury stock decrease it. Everything else that changes equity is income: net income, plus other comprehensive income for the companies that have it. So for a company with no other comprehensive income, the change in equity reveals net income:
 
 $$
@@ -106,6 +137,17 @@ $$
 $$
 
 During the year, Kodiak Partners' assets rose \$90,000 and its liabilities rose \$30,000, so its equity rose \$60,000. The partners contributed \$20,000 and withdrew \$35,000. Net income was \$60,000 - \$20,000 + \$35,000 = \$75,000: the income had to cover the withdrawals as well as the growth in equity that the contributions did not supply.
+
+```drawing
+# Net income is the piece that fills the gap
+text: The change in Kodiak Partners' equity, a step at a time. Contributions add $20,000, net income adds $75,000, and withdrawals take out $35,000, which leaves equity up by $60,000.
+slide: far/1.1/back/3
+bridge h=360 $
+- gray Owners // put in | +20000
+- Net // income | +75000
+- Owners // took out | -35000
+- (total) Rise in // equity | 60000
+```
 
 <MultipleChoice id="MCQ-FAR-00882">
 
@@ -216,6 +258,20 @@ Dr. Available-for-Sale Debt Securities[a] 4,000
     Cr. Unrealized Holding Gain, OCI[oci] 4,000
 ```
 
+Both gains end up in equity, but they get there by two routes:
+
+```drawing
+# Two unrealized gains, two routes into equity
+text: Two routes into equity. The $3,000 gain on listed shares goes to net income, and then to retained earnings. The $4,000 gain on available-for-sale debt securities goes to other comprehensive income, and then to accumulated other comprehensive income.
+buckets h=180
+- ![share-price] Listed shares: $3,000
+  - In __net income__
+  - Then in retained earnings
+- ![bond] Available-for-sale debt: $4,000
+  - In __OCI__
+  - Then in AOCI
+```
+
 When Bear sells the debt securities, the gain accumulated in AOCI is moved into net income as a **reclassification adjustment**, so it is reported in net income once and never counted twice in comprehensive income.
 
 <MultipleChoice id="MCQ-FAR-00885">
@@ -251,6 +307,17 @@ Revenue, expense, gain, and loss accounts measure one year's performance, so eac
 Balance sheet accounts, including contra accounts such as accumulated depreciation and treasury stock, are **permanent** (or real) accounts. Their balances carry into the next year.
 
 Polar Co. ends the year with revenues of \$300,000, expenses of \$240,000, a \$10,000 loss, and dividends of \$25,000. Closing moves \$50,000 of net income into retained earnings and \$25,000 of dividends out of it, so retained earnings that began the year at \$120,000 end it at \$145,000.
+
+```drawing
+# Income goes in on the right, and dividends come out on the left
+text: Polar Co.'s Retained Earnings account, drawn as a T. The credits, on the right, are the $120,000 beginning balance and $50,000 of net income. The debit, on the left, is $25,000 of dividends. The ending balance is $145,000, on the right.
+slide: far/1.1/close/3
+tacct Polar Co.'s retained earnings
+- left Dividends | 25,000
+- right Beginning | 120,000
+- right Net income | 50,000
+- right (total) Ending | 145,000
+```
 
 <MultipleChoice id="MCQ-FAR-00886">
 
@@ -288,11 +355,54 @@ Each account type has a **normal balance**: the side (debit or credit) that incr
 | Gain | Credit | Income statement |
 | Loss | Debit | Income statement |
 
+You do not have to memorize the table, because the accounting equation explains it. Assets are on the left of the equals sign, so they go up on the left, with a debit. Liabilities and equity are on the right of it, so they go up on the right, with a credit. Revenues and gains make equity larger, so they go up on the same side as equity. Expenses and losses make it smaller, so they go up on the other side. And a contra account goes up on the opposite side from the account it reduces.
+
+```drawing
+# Which side makes each account go up
+text: Five accounts drawn as T's, laid out as the accounting equation. Assets go up with a debit and down with a credit. Liabilities and equity go up with a credit and down with a debit. Under equity, revenues and gains go up with a credit, and expenses and losses go up with a debit.
+slide: far/1.1/income/2
+svg h=430
+<g><text x="200" y="36" text-anchor="middle" font-weight="500">Assets</text><line x1="0" y1="62" x2="400" y2="62" style="stroke:var(--text);stroke-width:4" /><line x1="200" y1="62" x2="200" y2="190" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="96" y="108" text-anchor="middle">Debit</text><text x="96" y="164" text-anchor="middle" style="fill:var(--green-text);font-weight:500">Up</text><text class="ax" x="304" y="108" text-anchor="middle">Credit</text><text x="304" y="164" text-anchor="middle">Down</text></g>
+<g><text x="840" y="36" text-anchor="middle" font-weight="500">Liabilities</text><line x1="640" y1="62" x2="1040" y2="62" style="stroke:var(--text);stroke-width:4" /><line x1="840" y1="62" x2="840" y2="190" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="736" y="108" text-anchor="middle">Debit</text><text x="736" y="164" text-anchor="middle">Down</text><text class="ax" x="944" y="108" text-anchor="middle">Credit</text><text x="944" y="164" text-anchor="middle" style="fill:var(--green-text);font-weight:500">Up</text></g>
+<g><text x="1480" y="36" text-anchor="middle" font-weight="500">Equity</text><line x1="1280" y1="62" x2="1680" y2="62" style="stroke:var(--text);stroke-width:4" /><line x1="1480" y1="62" x2="1480" y2="190" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="1376" y="108" text-anchor="middle">Debit</text><text x="1376" y="164" text-anchor="middle">Down</text><text class="ax" x="1584" y="108" text-anchor="middle">Credit</text><text x="1584" y="164" text-anchor="middle" style="fill:var(--green-text);font-weight:500">Up</text></g>
+<text x="520" y="40" text-anchor="middle" style="font-size:1.3em">=</text><text x="1160" y="40" text-anchor="middle" style="font-size:1.3em">+</text>
+<path d="M1584 190V236M1376 190V212H960V236" style="stroke:var(--quiet);stroke-width:3;fill:none" />
+<g><text x="960" y="272" text-anchor="middle" font-weight="500">Expenses, losses</text><line x1="760" y1="298" x2="1160" y2="298" style="stroke:var(--text);stroke-width:4" /><line x1="960" y1="298" x2="960" y2="426" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="856" y="344" text-anchor="middle">Debit</text><text x="856" y="400" text-anchor="middle" style="fill:var(--green-text);font-weight:500">Up</text><text class="ax" x="1064" y="344" text-anchor="middle">Credit</text><text x="1064" y="400" text-anchor="middle">Down</text></g>
+<g><text x="1480" y="272" text-anchor="middle" font-weight="500">Revenues, gains</text><line x1="1280" y1="298" x2="1680" y2="298" style="stroke:var(--text);stroke-width:4" /><line x1="1480" y1="298" x2="1480" y2="426" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="1376" y="344" text-anchor="middle">Debit</text><text x="1376" y="400" text-anchor="middle">Down</text><text class="ax" x="1584" y="344" text-anchor="middle">Credit</text><text x="1584" y="400" text-anchor="middle" style="fill:var(--green-text);font-weight:500">Up</text></g>
+[phone]
+svg w=760 h=690
+<g><text x="170" y="36" text-anchor="middle" font-weight="500">Assets</text><line x1="0" y1="62" x2="340" y2="62" style="stroke:var(--text);stroke-width:4" /><line x1="170" y1="62" x2="170" y2="190" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="81" y="108" text-anchor="middle">Debit</text><text x="81" y="164" text-anchor="middle" style="fill:var(--green-text);font-weight:500">Up</text><text class="ax" x="259" y="108" text-anchor="middle">Credit</text><text x="259" y="164" text-anchor="middle">Down</text></g>
+<text x="380" y="40" text-anchor="middle" style="font-size:1.3em">=</text>
+<g><text x="170" y="286" text-anchor="middle" font-weight="500">Liabilities</text><line x1="0" y1="312" x2="340" y2="312" style="stroke:var(--text);stroke-width:4" /><line x1="170" y1="312" x2="170" y2="440" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="81" y="358" text-anchor="middle">Debit</text><text x="81" y="414" text-anchor="middle">Down</text><text class="ax" x="259" y="358" text-anchor="middle">Credit</text><text x="259" y="414" text-anchor="middle" style="fill:var(--green-text);font-weight:500">Up</text></g>
+<g><text x="590" y="286" text-anchor="middle" font-weight="500">Equity</text><line x1="420" y1="312" x2="760" y2="312" style="stroke:var(--text);stroke-width:4" /><line x1="590" y1="312" x2="590" y2="440" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="501" y="358" text-anchor="middle">Debit</text><text x="501" y="414" text-anchor="middle">Down</text><text class="ax" x="679" y="358" text-anchor="middle">Credit</text><text x="679" y="414" text-anchor="middle" style="fill:var(--green-text);font-weight:500">Up</text></g>
+<text x="380" y="290" text-anchor="middle" style="font-size:1.3em">+</text>
+<path d="M679 440V490M501 440V466H170V490" style="stroke:var(--quiet);stroke-width:3;fill:none" />
+<g><text x="170" y="526" text-anchor="middle" font-weight="500">Expenses, losses</text><line x1="0" y1="552" x2="340" y2="552" style="stroke:var(--text);stroke-width:4" /><line x1="170" y1="552" x2="170" y2="680" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="81" y="598" text-anchor="middle">Debit</text><text x="81" y="654" text-anchor="middle" style="fill:var(--green-text);font-weight:500">Up</text><text class="ax" x="259" y="598" text-anchor="middle">Credit</text><text x="259" y="654" text-anchor="middle">Down</text></g>
+<g><text x="590" y="526" text-anchor="middle" font-weight="500">Revenues, gains</text><line x1="420" y1="552" x2="760" y2="552" style="stroke:var(--text);stroke-width:4" /><line x1="590" y1="552" x2="590" y2="680" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="501" y="598" text-anchor="middle">Debit</text><text x="501" y="654" text-anchor="middle">Down</text><text class="ax" x="679" y="598" text-anchor="middle">Credit</text><text x="679" y="654" text-anchor="middle" style="fill:var(--green-text);font-weight:500">Up</text></g>
+```
+
 :::tip[Remember DEALER]
 
 **D**ividends (and drawings), **E**xpenses, and **A**ssets normally have debit balances. **L**iabilities, **E**quity, and **R**evenues normally have credit balances. Losses behave like expenses, and gains behave like revenues.
 
 :::
+
+The sides also explain your own bank statement. When you deposit \$100, the cash in your account goes up, so your books debit it. Yet the bank says that it *credited* your account. Both are right, because the statement comes from the bank's books, where your \$100 is money that it owes you:
+
+```drawing
+# The same $100, on two sets of books
+text: Two sets of books for one deposit of $100. In yours, it is cash you have, an asset, which goes up with a debit. In the bank's, it is money it owes you, a liability, which goes up with a credit.
+slide: far/1.1/bank
+buckets h=190
+- ![wallet] In your books
+  - Cash you have: an asset
+  - It goes up with __a debit__
+- ![bank] In the bank's books
+  - Money it owes you: a liability
+  - It goes up with __a credit__
+```
+
+Deposits are the largest thing Wells Fargo owes. They were about \$1.43 trillion of its \$1.97 trillion of liabilities at the end of 2025 ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/R5.htm)).
 
 This classification is the foundation for the rest of FAR. Once you know the type of every account in an entry, you know how each one increases and decreases and where it appears in the financial statements. That lets you reason through journal entries instead of memorizing them.
 

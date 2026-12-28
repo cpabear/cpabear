@@ -23,6 +23,16 @@ Two further chapters address presentation (Chapter 7) and notes to financial sta
 
 Concepts Statements are **not** authoritative GAAP (generally accepted accounting principles). The FASB has also removed references to them from the Codification itself (ASU 2024-02), which underlines that they guide standard setting rather than govern individual transactions. When no Codification topic addresses a transaction, an entity first looks for guidance on similar transactions within authoritative GAAP, and only then considers nonauthoritative sources such as the Concepts Statements, widely followed industry practice, and textbooks (ASC 105-10-05-2). Even then, a Concepts Statement helps the entity reason; it does not become GAAP. The Concepts Statements are still testable: the FAR blueprint lists the FASB Concepts Statements among its references.
 
+```drawing
+# Where to look for an answer, in order
+text: Three places to look, in order. If authoritative GAAP has a rule on the transaction, follow it. If not, and it has a rule on similar transactions, apply that one. If it has neither, consider nonauthoritative sources, such as the Concepts Statements, industry practice, and textbooks.
+slide: far/1.4/what/2
+stairs
+- Does GAAP // cover it? | Yes > Follow it | No
+- Does it cover // something similar? | Yes > Apply that one | No
+- (end) Nonauthoritative // sources
+```
+
 <MultipleChoice id="MCQ-FAR-00013">
 
 Grizzly Inc. enters into a transaction that U.S. GAAP does not address, and the FASB's authoritative guidance includes nothing on similar transactions. Grizzly's controller turns to the FASB's Concepts Statements for help. Which of the following statements about the Concepts Statements is correct?
@@ -80,6 +90,17 @@ Second, the reports are **not designed to show the value of the reporting entity
 Third, the reports rest to a large extent on **estimates, judgments, and models** rather than exact depictions. Information can be useful even though it is an estimate, as long as it is faithfully represented.
 
 For example, Panda Industries reports total stockholders' equity of \$4,000,000 at a date when the market value of its shares is \$10,000,000. Panda's statements can be entirely correct. The \$6,000,000 difference reflects investors' own estimates of Panda's value, which the statements help them make but were never meant to report.
+
+```drawing
+# Panda's equity on the books is not its market value
+text: Two bars on one scale. Panda's stockholders' equity on the balance sheet is $4,000,000. The market value of its shares is $10,000,000, which is $6,000,000 more.
+slide: far/1.4/who/3
+stack max=10000000 Stockholders' equity on the balance sheet
+- gray 4000000 $4,000,000
+stack max=10000000 Market value of the shares
+- gray 4000000 $4,000,000
+- green 6000000 $6,000,000 ;; What investors see beyond the books
+```
 
 <MultipleChoice id="MCQ-FAR-00015">
 
@@ -149,6 +170,8 @@ An omission or misstatement is material if, in light of the surrounding circumst
 
 Information **faithfully represents** an economic phenomenon when it is **complete** (it includes everything a user needs to understand the phenomenon), **neutral** (it is free from bias in selection or presentation), and **free from error** (the description has no errors or omissions). Free from error does not mean perfectly precise. An estimate can be free from error if it is clearly described as an estimate and the process used to make it was applied without error.
 
+An SEC case shows why "complete" is on the list. In 2021, the [SEC found](https://www.sec.gov/news/press-release/2021-78) that, from the third quarter of 2015 through the end of 2016, Under Armour had asked customers to take orders early that they had wanted in the next quarter. It had moved about \$408 million of orders forward this way over six quarters. It kept telling investors why its sales were growing, and it did not tell them about this. The SEC found that leaving it out was misleading, and Under Armour paid \$9 million without admitting or denying the findings. The SEC's order made [no finding](https://www.sec.gov/files/litigation/admin/2021/33-10940.pdf) that the revenue was recorded wrongly. The problem was what a reader was not told.
+
 "Faithful representation" replaced the older term "reliability" when Chapter 3 was issued in 2010. Expect the newer term on the exam.
 
 <MultipleChoice id="MCQ-FAR-00017">
@@ -175,6 +198,28 @@ Older study materials often present **conservatism** (also called prudence) as a
 That does not make every GAAP rule symmetrical. Some standards treat gains and losses differently on purpose. A loss contingency is accrued when a loss is probable and can be reasonably estimated, but a gain contingency is usually not recognized until it is realized, and inventory is written down below cost but never written up above it. Those are choices the FASB made in specific standards. They are not a general license for preparers to lean toward the lower number.
 
 For example, suppose Grizzly Inc.'s best estimate of its warranty obligation at year-end is \$100,000. If its controller records \$150,000 "to be safe," this year's income is understated by \$50,000, and a later year's income will be overstated by the same amount when the excess turns out not to be needed. Neutral reporting records the best estimate.
+
+Say that Grizzly's income would be \$200,000 in each of the two years with the best estimate. With the extra \$50,000, it reports \$150,000 and then \$250,000. Income seems to grow by two thirds, though nothing about the business changed:
+
+```drawing
+# Playing it safe only moves income to a later year
+text: Grizzly's income in two years. With the best estimate, it is $200,000 in both years. With $50,000 too much warranty expense in the first year, it is $150,000 and then $250,000. The two years add up to $400,000 either way.
+slide: far/1.4/padding/3
+columns h=280 $
+- (legend) gray With the best estimate
+- (legend) green With $50,000 extra
+- This year | 200,000 | 150,000
+- A later year | 200,000 | 250,000
+[phone]
+text With the best estimate
+columns h=230 max=250000 $
+- This year | 200,000
+- A later year | 200,000
+text With $50,000 extra
+columns h=230 max=250000 $
+- green This year | 150,000
+- green A later year | 250,000
+```
 
 <MultipleChoice id="MCQ-FAR-00018">
 
@@ -229,6 +274,21 @@ Because consistency serves comparability, GAAP does not let an entity switch met
 
 For example, Polar Co. has costed its inventory under first-in, first-out (FIFO) every year since it began operations, so its own statements are consistent from year to year. Grizzly Inc., a competitor, uses the weighted-average method for similar inventory. A reader comparing the two companies' cost of goods sold has to allow for that difference, which is why each discloses its inventory method in its accounting policies note.
 
+```drawing
+# Consistent is not the same as comparable
+text: Two comparisons. Within one company, Polar uses FIFO every year, so it is consistent. Between two companies, Polar uses FIFO and Grizzly uses weighted average, which makes them harder to compare, so each names its method in its notes.
+slide: far/1.4/better/3
+buckets h=190
+- ![three-folders] One company, every year
+  - Polar: always FIFO
+  - This is __consistent__
+- ![two-forms] Two companies, side by side
+  - Polar: FIFO. Grizzly: weighted average
+  - They are __harder to compare__
+```
+
+Two chocolate makers give a reader the same work. For about 72% of its inventories at the end of 2025, Hershey assumed that the newest costs are sold first ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/R10.htm)). Mondelez, the maker of Oreo and Toblerone, uses the average cost ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/R10.htm)). GAAP allows both. When the price of cocoa jumps, though, the two methods give a different cost for the same bar, so a reader checks the notes before comparing the two companies.
+
 <MultipleChoice id="MCQ-FAR-00020">
 
 Panda Industries has depreciated its delivery vehicles on the straight-line method since it was formed, and it discloses that policy each year. Kodiak Corp., a competitor of similar size, depreciates similar vehicles on the double-declining-balance method. Under the FASB's conceptual framework, which of the following statements is correct?
@@ -255,6 +315,24 @@ The benefits of reporting financial information should justify the costs of prov
 ## Elements of Financial Statements {/* #elements-of-financial-statements */}
 
 The framework defines **ten elements**, the building blocks of every financial statement. Since December 2021 the definitions have appeared in Chapter 4, which replaced SFAC No. 6.
+
+```drawing
+# Ten elements, in three groups
+text: The ten elements. Three are on the balance sheet: assets, liabilities, and equity. Four are on the income statement: revenues, expenses, gains, and losses. The other three are comprehensive income, investments by owners, and distributions to owners.
+slide: far/1.4/elements
+buckets h=170
+- ![assets] Balance sheet
+  - Assets
+  - Liabilities
+  - Equity
+- ![register] Income statement
+  - Revenues and expenses
+  - Gains and losses
+- ![shareholders] Other elements
+  - Comprehensive income
+  - Investments by owners
+  - Distributions to owners
+```
 
 ### Balance Sheet Elements {/* #balance-sheet-elements */}
 
@@ -392,6 +470,17 @@ Chapter 5, issued in August 2023, sets out **three recognition criteria**. An it
 
 All three criteria are subject to the cost constraint and to materiality.
 
+```drawing
+# It takes three yeses to be recognized
+text: Three questions in order. Is it an element? Can it be measured, with a relevant attribute? Can it be shown faithfully? If the answer to any of them is no, the item is not recognized. If all three are yes, it is.
+slide: far/1.4/record
+stairs
+- Is it // an element? | No > Not recognized
+- Can you // measure it? | No > Not recognized
+- Can you show // it faithfully? | No > Not recognized
+- (end) Recognized
+```
+
 The older SFAC No. 5 list had four criteria, with relevance as a separate one. Chapter 5 drops relevance as a separate test, because an item that meets the three criteria is already relevant. If your study materials list four recognition criteria, they are out of date.
 
 **Derecognition** is the reverse: removing an asset, liability, or equity item from the statements. It occurs when an item no longer meets any one of the three recognition criteria. For example, a receivable that has been collected no longer meets the definition of an asset.
@@ -430,6 +519,33 @@ From these prices come two measurement systems. Both record entry prices when an
 | **At later reporting dates** | Cost is allocated over the benefit or obligation period, for example through depreciation, amortization, or interest accretion | The item is remeasured to its current exit price |
 | **Most relevant when** | The entity's exit price is unique to it (for example, inventory or equipment used with other assets) | Entities would realize the same price for the item (for example, a commodity or a traded security) |
 | **GAAP examples** | PP&E at depreciated cost; inventory at cost; bonds payable at amortized cost | Trading debt securities and equity securities at fair value |
+
+Say that Bear Co. pays \$50,000 for a machine that it will use for five years, with no salvage value, and \$50,000 for shares of a listed company. The machine's cost is spread over its years of use, whatever such machines sell for. The shares are remeasured to their price at each year-end, up or down:
+
+```drawing
+# The same $50,000 cost, measured in two ways
+text: The carrying amounts of a machine and of listed shares that each cost $50,000. The machine goes down by $10,000 a year, to $40,000, $30,000, and $20,000. The shares follow their price, to $56,000, $47,000, and $61,000.
+columns h=300
+- (legend) gray The machine: an entry price
+- (legend) green The shares: an exit price
+- Cost | 50,000 | 50,000
+- End of // Year 1 | 40,000 | 56,000
+- End of // Year 2 | 30,000 | 47,000
+- End of // Year 3 | 20,000 | 61,000
+[phone]
+text The machine: an entry price
+columns h=230 max=61000
+- Cost | 50,000
+- Year 1 | 40,000
+- Year 2 | 30,000
+- Year 3 | 20,000
+text The shares: an exit price
+columns h=230 max=61000
+- green Cost | 50,000
+- green Year 1 | 56,000
+- green Year 2 | 47,000
+- green Year 3 | 61,000
+```
 
 Both systems rest on a common premise: an asset should not be reported above what is recoverable through use or sale, and a liability should not be reported below what it would take to settle it. That premise explains the write-downs you will see in later chapters, such as inventory written down to net realizable value and impaired long-lived assets.
 
@@ -523,6 +639,21 @@ The monetary unit assumption treats the dollar as a stable unit of measure. That
 ASC 205-40 gives the going concern evaluation a defined threshold and a defined horizon. **Substantial doubt** exists when conditions and events, considered in the aggregate, indicate that it is **probable** that the entity will be unable to meet its obligations as they become due within **one year after the date the financial statements are issued** (or available to be issued). Probable means likely to occur, as in the contingencies guidance. Management makes this evaluation for every annual and interim reporting period.
 
 The horizon runs from the issuance date, not from the balance sheet date. Suppose Bear Co.'s December 31, Year 1, statements are issued on March 15, Year 2. Management looks ahead through March 15, Year 3, so a \$2,000,000 loan that matures on February 28, Year 3, falls inside the period even though it is due more than a year after the balance sheet date.
+
+```drawing
+# The year starts when the statements are issued
+text: A line from Year 1 to Year 3. The balance sheet date is December 31, Year 1. The statements are issued on March 15, Year 2, and the year that management looks at runs from there to March 15, Year 3. The $2,000,000 loan is due on February 28, Year 3, inside that year.
+slide: far/1.4/assume/2
+timeline pad=0 0..20
+- year gray 0..2 Year 1
+- year gray 2..14 Year 2
+- year gray 14..20 Year 3
+- 1.999 December 31 ;; Year-end
+- 4.5 ^ March 15 ;; Statements are issued
+- 16 w=420 February 28 ;; The $2,000,000 loan is due
+- 16.5 ^ w=490 March 15 ;; The last day that counts
+- span green 4.5..16.5 The year that management looks at
+```
 
 Management's plans count only if two things are both probable: that the plans will be **effectively implemented** within that period, and that, once implemented, they will **mitigate** the conditions. Generally, a plan must have been approved before the statements are issued to be considered probable of being implemented, so a hoped-for stock offering with no approval and no committed investors does not count. When the plans fail either test, the doubt is not alleviated, and the notes must state that there is substantial doubt about the entity's ability to continue as a going concern.
 
