@@ -4,6 +4,19 @@ import sys, re, json, subprocess, os
 V = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/"
 BAD = {"\u2014": "em dash", "\u2013": "en dash", "\u2192": "arrow", "\u2190": "arrow", "\u2191": "arrow", "\u2193": "arrow", "\u21d2": "arrow", "\u2713": "check mark", "\u2705": "check mark", "\u2717": "cross mark",
        "\u2026": "ellipsis character", "\u2212": "Unicode minus", "\u2018": "curly quote", "\u2019": "curly quote", "\u201c": "curly quote", "\u201d": "curly quote", "\u2022": "bullet", "\u00a0": "non-breaking space", "\u200b": "zero-width space"}
+KNOWN = {"CPA", "GAAP", "IRS", "SEC", "CEO", "CFO"}  # a candidate knows these without seeing them
+def unseen(text):
+    """The acronyms that the voice says while the slide on screen does not show them."""
+    found = []
+    for scene in re.split(r"\n(?=## )", text):
+        name, screen = re.match(r"## .*\((\w+)\)", scene), re.search(r"```screen\n(.*?)```", scene, re.S)
+        if not name or not screen: continue
+        boards = re.split(r"^---(?: @(\S+))?.*\n", screen[1], flags=re.M); turns = dict(zip(boards[1::2], boards[2::2])); board = boards[0]
+        strip = " ".join(re.findall(r"^strip .*(?:\n- .*)*", screen[1], re.M))
+        for part in re.split(r"(\[[^\]]+\])", scene[screen.end():]):
+            if part.startswith("["): board = next((turns[cue] for cue in part[1:-1].split() if cue in turns), board); continue
+            found += [f"{word} is said and not shown: {name[1]}: {part.strip()[:80]!r}" for word in re.findall(r"\b[A-Z]{3,}\b", part) if word not in KNOWN and word not in board + strip]
+    return found
 def one(name):
     sec, folder = name.strip("/").split("/"); path = f"{V}{sec}/{folder}/script.md"; text = open(path).read(); fix, look = [], []
     entry = next((e for e in json.load(open(f"{V}{sec}/list.json")) if e["folder"] == folder), None)
@@ -27,6 +40,7 @@ def one(name):
     if images > 1: look.append(f"{images} image placeholders: one is usually enough")
     if sec in ("far", "bar", "isc", "aud"):
         for y in sorted(set(re.findall(r"(?<![\d$,.-])(?:19|20)\d\d(?![\d,]|\.\d|%)", re.sub(r"https?:\S+|\d+-\d+-\S+", "", text.split("---", 2)[2])))): look.append(f"calendar year {y}: only for a real case, or a rule's own date in the chapter")
+    if d.get("spoken"): look += unseen(text)
     kinds = re.findall(r"^(stack|columns|bridge|chart|timeline|blocks|flow|tree|tacct|journal|doc|svg|shot|statement|code|table|list|cards|buckets|recap|eq|note|countdown)\b", text, re.M)
     drawn = sorted({k for k in kinds if k in ("stack", "columns", "bridge", "chart", "timeline", "blocks", "flow", "tree", "tacct", "journal", "doc", "svg", "shot", "statement", "code")})
     if len(drawn) < 2: look.append(f"only {drawn or 'tables and lists'} for pictures: is there a drawing that shows the idea?")
