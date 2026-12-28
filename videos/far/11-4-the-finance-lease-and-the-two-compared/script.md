@@ -33,18 +33,22 @@ small @k1 At the end of 2025, from Delta Air Lines' Form 10-K
 
 A finance lease is a lease that's treated [h1] like a purchase. [h2] It's as if you borrowed the money, [h2b] and bought the asset with it. So you record [h3] interest [h3b] on what you owe, [h4] and amortization [h4b] of what you use. [k0] A company can have both kinds at once. At the end of 2025, Delta leased [k1] 122 of its planes. [k2] For [k2b] 102 of them, the lease was an operating lease, [k3] with one cost on the income statement. [k4] For the other [k4b] 20, it was a finance lease, [k5] with [k5b] two. [title] In this video, we'll [loan amort] take one truck through a finance lease, [life] and see how many years to use. Then we'll [chart] put both kinds of lease on one chart, [cash] follow the cash, [sheet notes] and read the balance sheet and the note. At the end, we'll set [compare] the two side by side, because that's how the exam likes to ask.
 
-## As if Panda bought the truck (loan)
+## As if you bought the truck (loan)
 
 ```screen
-# The two trucks __@a1 differ in one promise__
+# Truck 7 has __@a0 the same rent as truck 8__
 [left 38]
 image contract 1:1 w=460
 [right]
 table The lease | Truck 8 | Truck 7
 - @a2 Rent, for 5 years | $20,000 | $20,000
 - @a3 Worth today, at 6% | $84,247 | $84,247
-- @a4 Value guaranteed | None | __@a4b $10,000__
-text @a6 Panda Industries expects // to owe __@a6b* nothing on the guarantee__
+--- @d0
+# The two trucks __@a1 differ in one promise__
+table What Panda Industries promised | Truck 8 | Truck 7
+- @a4 Value guaranteed at the end | $0 | __@a4b $10,000__
+- @a6 What it expects to owe on that | $0 | __@a6b $0__
+- @a7 (total) The lease liability | $84,247 | ((@a7+0.8 $84,247))
 --- @x0
 # The promise takes truck 7 __@x1 over the 90% line__
 stack max=100000 Truck 7 is worth $100,000 today
@@ -70,7 +74,7 @@ journal December 31, Year 1
 eq @c3 $84,247 × 6% = | @c3+0.6 $5,055
 ```
 
-In the last video, Panda Industries rented truck 8 from Kodiak Corporation. Now here's its twin, truck 7. [a2] The rent is the same $20,000 a year, for five years, [a3] and at 6%, it's worth the same $84,247. The two [a1] differ in one promise. [a4] With truck 7, Panda guarantees that [a4b] $10,000 of its value will be left at the end. [a6] It doesn't expect to [a6b] pay anything for that, so the liability is the same. [x0] But it matters for the kind of lease. The truck itself is worth $100,000. [x2] The rent alone is 84% of that. [x3] The guarantee is worth $7,473 today, and it takes the lease [x1] over [x4] the 90% line. [a5] So truck 8 is an operating lease, and truck 7 is [a5b] a finance lease. [b0] That makes truck 7 [b1] a loan and a truck. [b2] The lease liability [b3] works like a loan, [b4] so it has [b4b] interest. [b5] And the right-of-use asset [b6] works like a truck that Panda owns, [b7] so it has [b7b] amortization. [c0] Start with the payment, at the end of Year 1. Like any loan payment, it's [c1] part interest, and part debt. [c2] Debit interest expense, for a year of borrowing. [c3] That's 6% of $84,247, or $5,055. [c4] Debit the lease liability for the rest, because Panda owes less now. [c5] And credit cash for the whole $20,000.
+In the last video, Panda Industries rented truck 8 from Kodiak Corporation. Now here's truck 7, with [a0] the same rent: [a2] $20,000 a year, for five years. [a3] At 6%, that's worth the same $84,247. [d0] But the two trucks [a1] differ in one promise. [a4] Panda guarantees that at the end, truck 7 will be worth [a4b] at least $10,000. [a6] It doesn't expect to [a6b] pay anything for that, [a7] so the two liabilities are the same. [x0] But the promise matters for the kind of lease. The truck itself is worth $100,000. [x2] The rent alone is 84% of that. [x3] The guarantee is worth $7,473 today, and it takes the lease [x1] over [x4] the 90% line. [a5] So truck 8 is an operating lease, and truck 7 is [a5b] a finance lease. [b0] That makes truck 7 [b1] a loan and a truck. [b2] The lease liability [b3] works like a loan, [b4] so it has [b4b] interest. [b5] And the right-of-use asset [b6] works like a truck that Panda owns, [b7] so it has [b7b] amortization. [c0] Start with the payment, at the end of Year 1. Like any loan payment, it's [c1] part interest, and part debt. [c2] Debit interest expense, for a year of borrowing. [c3] That's 6% of $84,247, or $5,055. [c4] Debit the lease liability for the rest, because Panda owes less now. [c5] And credit cash for the whole $20,000.
 
 ## The asset gets its own cost (amort)
 
@@ -90,7 +94,7 @@ eq @d3 $84,247 ÷ 5 years = | @d3b ((@d3b+0.4 $16,849))
 journal December 31, Year 1
 - @e2 Dr __@e2+0.2 Amortization expense__ | 16,849
 - @e3 Cr __@e3+0.2 Right-of-use asset__ | 16,849
-text @e4 In an operating lease, this was a plug. // Here, it is __@e5* simply straight-line__.
+text @e4 In an operating lease, it depends on the interest. // Here, it is __@e5* simply straight-line__
 --- @f0
 # Truck 7 __@f1 costs more in Year 1__
 stack max=22000 Truck 8: operating lease
@@ -99,9 +103,15 @@ stack max=22000 Truck 7: finance lease
 - @f3 green 5055 $5,055 ;; Interest
 - @f4 green 16849 $16,849 ;; Amortization
 eq @f5 $5,055 + $16,849 = | @f6 ((@f6+0.4 $21,904))
+--- @s0
+# Only __@s1* the asset__ makes the difference
+table Behind the cost of Year 1 | Truck 8 | Truck 7
+- @s2 Interest on the liability | $5,055 | __@s2+1 $5,055__
+- @s3 Off the asset | __@s4 14,945__ | __@s5 16,849__
+- @s6 (total) The cost | $20,000 | ((@s6+0.6 $21,904))
 ```
 
-Next, the asset. It goes down [d1] by the same amount each year. [d2] It starts at $84,247. [d3] Divide that by five years, [d3b] and it's $16,849 a year. [d4] So the asset comes down in even steps, [d5] until nothing is left. [e0] That needs [e1] a second entry. [e2] Debit amortization expense, because a year of the truck is used up, [e3] and credit the asset. [e4] In an operating lease, you had to work this number out from the interest. Here, it's [e5] simply straight-line. [f0] Now compare the two trucks in Year 1. [f2] Truck 8 costs $20,000. [f3] Truck 7 has $5,055 of interest, [f4] and $16,849 of amortization. [f5] Together, [f6] that's $21,904. So the same rent [f1] costs more in Year 1.
+Next, the asset. It goes down [d1] by the same amount each year. [d2] It starts at $84,247. [d3] Divide that by five years, [d3b] and it's $16,849 a year. [d4] So the asset comes down in even steps, [d5] until nothing is left. [e0] That needs [e1] a second entry. [e2] Debit amortization expense, because a year of the truck is used up, [e3] and credit the asset. [e4] In an operating lease, you had to work this number out from the interest. Here, it's [e5] simply straight-line. [f0] Now compare the two trucks in Year 1. [f2] Truck 8 costs $20,000. [f3] Truck 7 has $5,055 of interest, [f4] and $16,849 of amortization. [f5] Together, [f6] that's $21,904. So the same rent [f1] costs more in Year 1. [s0] Why? Both trucks have the same liability, [s2] so the interest is the same, too. It's [s1] the asset that makes the difference. [s3] For truck 8, only [s4] $14,945 comes off, to keep the cost at $20,000. [s5] For truck 7, it's an even fifth of the asset. [s6] So its cost is higher.
 
 ## Five years, or ten? (life)
 
@@ -118,7 +128,10 @@ buckets h=230
 [left 38]
 image keys 1:1 w=460
 [right]
-big @i1b Worth much more by then, // so it is __@i1c reasonably certain__ to buy
+big @i1b The truck will be worth // much more than that
+text @i1c So it is __@i1d* reasonably certain to buy__
+--- @p0
+# So the price __@p1* goes into the lease payments__
 table Worth today, at 6% | Amount
 - @i2 Five payments of $20,000 | $84,247
 - @i3 $6,000, at the end of Year 5 | __@i3+0.6 4,484__
@@ -134,15 +147,15 @@ table $88,731, spread over | Each year
 text @j6 The same goes for a lease // that __@j7* passes the title__ at the end
 ```
 
-Why five years? Truck 7 has ten years of life left. So ask who has the truck [g1] when the lease ends. [g2] If it goes back to Kodiak, then five years is all that Panda gets. [g3] Use [g3b] the lease term, [g4] or the useful life, if that's shorter. [g5] But if Panda keeps the truck, it'll use it for all ten years. [g6] So use [g6b] its useful life. [i0] Say that the lease lets Panda buy the truck at the end [i1] for only $6,000. [i1b] It'll be worth much more than that, so Panda is [i1c] reasonably certain to buy. Then the price goes into the lease payments. [i2] The rent is worth $84,247 today, [i3] and the $6,000 is worth $4,484. [i4] So the asset starts at $88,731. [j0] And now the years [j1] aren't the lease's. [j2] Five years would give you [j3] $17,746 a year, and that's wrong. [j4] Ten years gives you [j5] $8,873. [j6] It's the same when the lease [j7] passes the title to Panda at the end.
+Why five years? Truck 7 has ten years of life left. So ask who has the truck [g1] when the lease ends. [g2] If it goes back to Kodiak, then five years is all that Panda gets. [g3] Use [g3b] the lease term, [g4] or the useful life, if that's shorter. [g5] But if Panda keeps the truck, it'll use it for all ten years. [g6] So use [g6b] its useful life. [i0] Say that the lease lets Panda buy the truck at the end [i1] for only $6,000. [i1b] It'll be worth much more than that, [i1c] so Panda is [i1d] reasonably certain to buy. [p0] Then the price [p1] goes into the lease payments. [i2] The rent is worth $84,247 today, [i3] and the $6,000 is worth $4,484. [i4] So the asset starts at $88,731. [j0] And now the years [j1] aren't the lease's. [j2] Five years would give you [j3] $17,746 a year, and that's wrong. [j4] Ten years gives you [j5] $8,873. [j6] It's the same when the lease [j7] passes the title to Panda at the end.
 
 ## Both leases on one chart (chart)
 
 ```screen
 # The finance lease __@l1 costs more early__, __@l2* and less later__
 chart h=540 x=1..5 y=16000..24000:2000 $ xt="1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5"
-- @l3 line dark 1,20000 5,20000 at=1.7,18900 dur=1.2 ;; Truck 8, operating
-- @l4 line green 1,21904 2,21007 3,20057 4,19050 5,17982 at=2.7,22300 dur=2 ;; Truck 7, finance
+- @l3 line dark 1,20000 5,20000 at=4,21600 dur=1.2 ;; Truck 8, operating
+- @l4 line green 1,21904 2,21007 3,20057 4,19050 5,17982 at=2.5,22500 to=2.05 dur=2 ;; Truck 7, finance
 - @l5! ring 1,21904
 - @l6! ring 5,17982
 --- @fr0
@@ -191,14 +204,14 @@ text @oc5 It is not saved. It is __@oc6* in financing__.
 --- @o0
 # Delta's leases __@o1 split the same way__
 logo delta
-table Cash paid in 2025, in millions | Operating activities | Financing activities
-- @o2 Operating leases | __@o2+0.5 $981__ |
-- @o3 Finance leases | __@o3+0.5 36__ | @o4 __@o4+0.4* $114__
+table Cash paid in 2025 | Operating activities | Financing activities
+- @o2 Operating leases | __@o2+0.5 $981 million__ |
+- @o3 Finance leases | __@o3+0.5 $36 million__ | @o4 __@o4+0.4* $114 million__
 small @o1 For all of its leases, airports and ground equipment included. // From Delta Air Lines' Form 10-K for 2025
 --- @p0
 # On day one, __@p1 no cash moved__
 [left 38]
-image signing 1:1 w=480
+image delivery-truck 1:1 w=500
 [right]
 list ticks
 - (x@p2) @p2 Investing activities ;; Nothing was paid for the truck
@@ -215,10 +228,12 @@ Now follow the cash. Panda pays $20,000 for each truck, but it goes [n1] in diff
 [left 38]
 image calendar 1:1 w=460
 [right]
-table Truck 7, end of Year 1 | Amount
+big Truck 7: it owes __@q0a $69,302__
+table At the end of Year 1 | Amount
 - @q2 The payment in Year 2 | $20,000
 - @q3 Interest for Year 2 | __@q3+0.5 (4,158)__
 - @q4 (total) Current portion | ((@q4+0.5 $15,842))
+text @q5 It is __@q6* the principal in the next payment__
 --- @r0
 # The rest __@r1 is noncurrent__
 stack max=69302 Truck 7's lease liability at the end of Year 1
@@ -227,7 +242,7 @@ stack max=69302 Truck 7's lease liability at the end of Year 1
 eq $15,842 + $53,460 = | @r4 ((@r4+0.4 $69,302))
 text @r5 An operating lease liability __@r6* is split the same way__
 --- @s0
-# The two kinds __@s1 never share a line__
+# One balance sheet, __@s1 both kinds of lease__
 statement Panda Industries ;; Its two trucks, December 31 | Year 1
 - (label) Assets
 - @s2 > __@s2+0.3 Operating lease right-of-use asset__ | $69,302
@@ -235,9 +250,16 @@ statement Panda Industries ;; Its two trucks, December 31 | Year 1
 - (label) Liabilities, current and noncurrent
 - @s4 > __@s4+0.3 Operating lease liability__ | $69,302
 - @s5 > __@s5+0.3 Finance lease liability__ | $69,302
+--- @k0
+# The two kinds __@k1* never share a line__
+[left 38]
+image three-folders 1:1 w=480
+[right]
+big @k2 Each on __@k2b a line of its own__
+text @k3 Or in with other items, // and __@k4 the notes say where__
 ```
 
-Next, the balance sheet. At the end of Year 1, Panda owes $69,302 on truck 7. How much of that is current? [q2] The next payment is $20,000, but [q1] not all of it counts. [q3] $4,158 is interest for Year 2, and Year 2 hasn't happened yet. [q4] So the current portion is $15,842, the principal in the next payment. [r0] The rest [r1] is noncurrent. [r2] $15,842 [r3] and $53,460 [r4] make up the whole liability. [r5] For an operating lease, [r6] you split it the same way. [s0] And when a company has both, the two kinds [s1] never share a line. [s2] After Year 1, the operating lease asset is $69,302. [s3] The finance lease asset is lower, at $67,398, because more of it was amortized. [s4] But the liabilities [s5] are the same, because both work like a loan. Panda shows each kind apart, or says in the notes where to find it.
+Next, the balance sheet. At the end of Year 1, Panda owes [q0a] $69,302 on truck 7. How much of that is current? [q2] The next payment is $20,000, but [q1] not all of it counts. [q3] $4,158 is interest for Year 2, and Year 2 hasn't happened yet. [q4] So the current portion is $15,842. [q5] That's [q6] the principal in the next payment. [r0] The rest [r1] is noncurrent. [r2] $15,842 [r3] and $53,460 [r4] make up the whole liability. [r5] For an operating lease, [r6] you split it the same way. [s0] Now put [s1] both trucks on the balance sheet. [s2] After Year 1, the operating lease asset is $69,302. [s3] The finance lease asset is lower, at $67,398, because more of it was amortized. [s4] But the liabilities [s5] are the same, because both work like a loan. [k0] And the two kinds of lease [k1] never share a line. [k2] Panda can give each one [k2b] a line of its own. [k3] Or it can put them in with other items, [k4] and say in the notes where they are.
 
 ## What the note adds (notes)
 
@@ -293,19 +315,12 @@ image scale 1:1 w=480
 big @w2 An operating lease, // __@w2b compared with a finance lease__
 list plain
 - @w3 Expense in Year 1: __@w3b lower__
+- @w6 Expense in Year 5: __@w6b higher__
 - @w4 Operating cash paid: __@w4b higher__
 - @w5 Expense in all: __@w5b* the same__
---- @yr0
-# And check __@yr1=yellow which year it is__
-columns h=370 $
-- (legend) gray Truck 8, operating
-- (legend) green Truck 7, finance
-- @yr2 Year 1 | 20000 | 21904
-- @yr3 Year 5 | 20000 | 17982
-text @yr4 In the last years, the finance lease // has __@yr5* the lower expense__
 ```
 
-So here's one rent, with [v1] two sets of numbers. [v2] In Year 1, the finance lease has [v2b] the higher expense. [v3] But the operating lease takes [v3b] more cash out of operating activities, [v4] because it has [v4b] nothing in financing. [v5] It ends the year with [v5b] the bigger asset, [v6] and the liabilities match. [w0] When a question compares the two, check [w1] which one comes first. Say that it asks about [w2] an operating lease, [w2b] compared with a finance lease. [w3] Then the expense in Year 1 is [w3b] lower, [w4] and the operating cash paid is [w4b] higher. Turn the question around, and both answers turn around, too. [w5] But over the whole lease, the expense is [w5b] the same either way. [yr0] And check [yr1] which year it is. [yr2] In Year 1, the finance lease has the higher expense. [yr3] By Year 5, it's the other way around, [yr4] and the finance lease has [yr5] the lower one.
+So here's one rent, with [v1] two sets of numbers. [v2] In Year 1, the finance lease has [v2b] the higher expense. [v3] But the operating lease takes [v3b] more cash out of operating activities, [v4] because it has [v4b] nothing in financing. [v5] It ends the year with [v5b] the bigger asset, [v6] and the liabilities match. [w0] When a question compares the two, check [w1] which one comes first. Say that it asks about [w2] an operating lease, [w2b] compared with a finance lease. [w3] Then the expense in Year 1 is [w3b] lower, [w6] but by Year 5, it's [w6b] higher. [w4] The operating cash paid is [w4b] higher every year. Turn the question around, and all three answers turn around, too. [w5] But over the whole lease, the expense is [w5b] the same either way.
 
 ## The whole thing on one screen (recap)
 

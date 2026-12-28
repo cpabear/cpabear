@@ -28,43 +28,51 @@ image stadium-seats 1:1 w=500
 big @k2 Home games at Madison Square Garden
 list plain
 - @k3 A lease __@k3b through June 30, 2055__
-- @k4 The cost in fiscal 2024: $67.6 million
-- @k5 In fiscal 2025: __@k5b the same__
-- @k6 In fiscal 2026: __@k6b* the same__
+- @k1 The rent: 3% more every year
 --- @m0
-# The rent and the cost __@m1 are two different lines__
+# But its cost __@m1 did not move__
 logo new-york-knicks
-chart h=470 x=2021..2055 y=0..120:40 $ xt="2021 2021, 2026 2026, 2055 2055"
-- @m2 line dark 2021,39.2 2026,45.4 2031,52.7 2036,61.1 2041,70.8 2046,82.1 2051,95.1 2055,107.1 at=2032,104 ;; Rent, 3% more a year
-- @m3 line green 2021,67.6 2055,67.6 at=2040,38 ;; Cost, $67.6 million
-- @m4 dot dark 2026,45.4 at=2026.6,23 ;; About $45 million
-- @m5! ring 2026,67.6
-small @m2 In millions. The cost is from Madison Square Garden Sports Corp.'s Form 10-K for fiscal 2026. // The rent is our estimate: about $39 million in fiscal 2021, plus 3% a year.
+[left 56]
+columns h=400
+- (legend) green Lease cost, in millions of dollars
+- @m2 Fiscal // 2024 | ((@m2+0.6 67.6))
+- @m3 Fiscal // 2025 | ((@m3+0.6 67.6))
+- @m4 Fiscal // 2026 | ((@m4+0.6 67.6))
+[right]
+text @m5 All of the rent, // __@m6* spread over all of the years__
+small @m2 From Madison Square Garden // Sports Corp.'s Form 10-K // for fiscal 2026
 ```
 
-An operating lease puts [h1] one flat cost on the income statement. [h2] It's the same amount [h2b] every year, [h3] even when [h3b] the rent goes up, [h4] and even in a year with [h4b] no rent at all. [k0] Take the company that owned the Knicks and the Rangers. [k2] For their home games, it rented Madison Square Garden, [k3] under a lease [k3b] through June 2055. The rent [k1] goes up 3% every year. [k4] But in fiscal 2024, its cost was $67.6 million. [k5] In 2025, it was [k5b] $67.6 million again. [k6] And in 2026, [k6b] the same. [m0] So the rent and the cost [m1] are two different lines. [m2] By our math, the rent for fiscal 2026 was [m4] about $45 million. [m3] The cost was [m5] $67.6 million, because it spreads all of the rent over all of the years. [title] In this video, we'll [flat] find that flat cost, [year1 plug] follow one truck through five years, [extra] and add what else goes in. Then we'll [rise] raise the rent, [sheet] read the statements, [impair] and see what happens when the asset loses its value.
+An operating lease puts [h1] one flat cost on the income statement. [h2] It's the same amount [h2b] every year, [h3] even when [h3b] the rent goes up, [h4] and even in a year with [h4b] no rent at all. [k0] Take the company that owned the Knicks and the Rangers. [k2] For their home games, it rented Madison Square Garden, [k3] under a lease [k3b] through June 2055. The rent [k1] goes up 3% every year. [m0] But the cost on its income statement [m1] didn't move. [m2] In fiscal 2024, it was $67.6 million. [m3] In 2025, it was $67.6 million again. [m4] And in 2026, the same. [m5] That's because the cost takes all of the rent, [m6] and spreads it evenly over all of the years. [title] In this video, we'll [flat] find that flat cost, [year1 plug] follow one truck through five years, [extra] and add what else goes in. Then we'll [rise] raise the rent, [sheet] read the statements, [impair] and see what happens when the asset loses its value.
 
 ## One truck, five years (flat)
 
 ```screen
-# Truck 8 is __@a1 an operating lease__
+# Panda Industries rents __@a1 truck 8__
 [left 38]
 image delivery-truck 1:1 w=500
 [right]
-big @a2 Kodiak Corp. rents it to Panda Industries
+big @a2 A five-year lease from Kodiak Corp.
 list plain
-- @a3 __@a3b $20,000__ at the end of each year, // for 5 years
+- @a3 __@a3b $20,000__ at the end of each year
 - @a4 At 6%, that is worth __@a4b $84,247 today__
-- @a5 It meets __@a5b* none of the five tests__
+- @a6 The liability and the asset // __@a6b* both start there__
+--- @c0
+# Why is it __@c1 an operating lease__?
+stack max=100000 Truck 8 is worth $100,000
+- @c2 gray 84247 $84,247 ;; The payments, in today's money
+- (mark) @c3 90000 90%
+text @c4 Panda Industries guarantees nothing, // so it meets __@c5* none of the five tests__
 --- @b0
 # Spread __@b1 the whole rent over the whole lease__
 blocks 5 ;; Year 1 | Year 5
 - @b2 green 5
 eq @b3 $100,000 ÷ 5 years = | @b4 ((@b4+0.4 $20,000))
 text @b5 The exam calls it __@b6* a straight-line cost__
+text @b7 For truck 8, it is __@b8 the same as the rent__
 ```
 
-Panda Industries makes bamboo chairs, and it rents truck 8 from Kodiak Corporation. [a2] The terms are simple: [a3] [a3b] $20,000 at the end of each year, for five years. [a4] At 6%, those payments are worth [a4b] $84,247 today. So that's where both the lease liability and the right-of-use asset start. [a5] The lease meets [a5b] none of the five tests, so it's [a1] an operating lease. [b0] Now find the cost. Take [b1] the whole rent, and spread it over the whole lease. [b3] That's $100,000, over [b2] five years, [b4] or $20,000 a year. [b5] The exam calls that [b6] a straight-line cost. Here, it's the same as the rent, because the rent never changes. Later on, it will.
+Panda Industries makes bamboo chairs, and it rents [a1] truck 8 [a2] from Kodiak Corporation for five years. [a3] The rent is [a3b] $20,000 at the end of each year. [a4] At 6%, those payments are worth [a4b] $84,247 today. [a6] The lease liability and the right-of-use asset [a6b] both start there. [c0] Why is this [c1] an operating lease? [c2] The payments are worth 84% of the truck, [c3] and the line is at 90%. It was a guarantee that took truck 7 over that line. [c4] For truck 8, Panda guarantees nothing. So the lease meets [c5] none of the five tests. [b0] Now find the cost. Take [b1] the whole rent, and spread it over the whole lease. [b3] That's $100,000, over [b2] five years, [b4] or $20,000 a year. [b5] The exam calls that [b6] a straight-line cost. [b7] For truck 8, it's [b8] the same as the rent, because the rent never changes.
 
 ## The first year, in two entries (year1)
 
@@ -130,14 +138,14 @@ table tight At year-end | Interest | Off the asset | Cost | Liability and asset
 - @s4 Year 5 | 1,132 | 18,868 | 20,000 | __@s5 0__
 ```
 
-Look at the order of that. In an operating lease, you fix the cost first, and [f1] the rest follows. [f2] The cost is $20,000, and the interest takes $5,055 of it. [f3] The other $14,945 comes off the asset. [f4] So the asset takes [f5] whatever the interest leaves. [fx] A common mistake is [fx1] dividing the asset by five. [fx2] $84,247, over five years, [fx3] is $16,849 a year. [fx4] That's how it works for [fx5] a finance lease, and we'll do that in the next video. [fx6] For an operating lease, always start with the cost, [fx7] and take away the interest. [g0] Here are all five years. [g2] In Year 1, the interest is at its highest. [g3] Then Panda owes less each year, so the interest shrinks, and more comes off the asset. [g4] By Year 5, almost all of it does. [g1] But the total is $20,000 every time. [s0] In a schedule, [s2] both balances are $69,302 after Year 1. [s3] They go down together, since the rent is level, [s4] and at the end of Year 5, [s5] nothing is left, so [s1] both are zero.
+Look at the order of that. In an operating lease, you fix the cost first, and [f1] the rest follows. [f2] The cost is $20,000, and the interest takes $5,055 of it. [f3] The other $14,945 comes off the asset. [f4] So the asset takes [f5] whatever the interest leaves. [fx] A common mistake is [fx1] dividing the asset by five. [fx2] $84,247, over five years, [fx3] is $16,849 a year. [fx4] That's right for [fx5] a finance lease. [fx6] For an operating lease, always start with the cost, [fx7] and take away the interest. [g0] Here are all five years. [g2] In Year 1, the interest is at its highest. [g3] Then Panda owes less each year, so the interest shrinks, and more comes off the asset. [g4] By Year 5, almost all of it does. [g1] But the total is $20,000 every time. [s0] In a schedule, [s2] both balances are $69,302 after Year 1. [s3] They go down together, since the rent is level, [s4] and at the end of Year 5, [s5] nothing is left, so [s1] both are zero.
 
 ## What else goes in the cost? (extra)
 
 ```screen
 # A broker's fee __@i1 is spread, too__
 [left 38]
-image signing 1:1 w=480
+image contract 1:1 w=480
 [right]
 big @i2 $5,000 to get the lease
 eq @i3 ($100,000 + $5,000) ÷ 5 = | @i4 ((@i4+0.4 $21,000))
@@ -175,8 +183,13 @@ image truck-steps 1:1 w=500
 [right]
 big @p2 From $10,000 in Year 1 // __@p3 to $30,000 in Year 5__
 list plain
-- @p4 In all, still $100,000
-- @p5 So the cost is __@p5b* still $20,000 a year__
+- @p4 In all, it is __@p4b* still $100,000__
+--- @s0
+# The rent climbs, and __@s1* the cost stays flat__
+chart h=500 x=0.7..5 y=0..40000:10000 $ xt="1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5"
+- @s2 line dark 1,10000 5,30000 at=3.6,35500 to=4.5 dur=1.5 ;; Rent paid
+- @s3 line green 1,20000 5,20000 at=4.1,9000 to=4.4 dur=1.5 ;; Cost
+- @s4! ring 1,20000
 --- @q0
 # In Year 1, the cost __@q1 is more than the rent__
 table Truck 9 in Year 1 | Liability | Asset
@@ -213,7 +226,7 @@ table At the end of Year 1 | Amount
 - @w15 (total) Right-of-use asset | ((@w15+0.5 $71,900))
 ```
 
-Now meet truck 9. Its rent [p1] goes up each year, [p2] from $10,000 in Year 1 [p3] to $30,000 in Year 5. [p4] In all, it's still $100,000, [p5] so the cost is [p5b] still $20,000 a year. [q0] But in Year 1, the cost [q1] is more than the rent. [q2] Both balances start at $81,796. [q3] On the liability, interest adds $4,908, [q4] and Panda pays only $10,000. [q5] The asset loses $20,000 less the interest. [q6] So the liability ends at $76,704, [q7] and the asset at $66,704. [r0] The gap is $10,000, and it's called [r1] accrued rent: a cost that Panda has recorded, and hasn't paid yet. [r2] Here's the liability over five years, [r3] and here's the asset below it. [r4] After Year 1, they're $10,000 apart. Later the rent catches up, [r5] and they meet at zero. [u0] If the rent goes down, it's [u1] the opposite. [u2] When it goes up, [u3] the cost runs ahead of the cash, so there's [u3b] accrued rent, [u4] and the asset is [u4b] below the liability. [u5] When it goes down, [u6] the cash runs ahead, so there's [u6b] prepaid rent, [u7] and the asset is [u7b] above. [w10] That gives you a shortcut on the exam: find the asset [w11] from the liability. [w12] Say the rent on a van starts at $30,000, and the cost is $20,000 a year. [w13] After Year 1, Panda still owes $61,900. [w14] It's paid $10,000 ahead of the cost. [w15] So the asset is $71,900.
+Now meet truck 9. Its rent [p1] goes up each year, [p2] from $10,000 in Year 1 [p3] to $30,000 in Year 5. [p4] In all, it's [p4b] still $100,000. [s0] So the rent [s2] climbs, [s3] and the cost [s1] stays flat, at $20,000 a year. [s4] At first, that's more than the rent. Later, it's less. [q0] Take Year 1, when the cost [q1] is more than the rent. [q2] Both balances start at $81,796. [q3] On the liability, interest adds $4,908, [q4] and Panda pays only $10,000. [q5] The asset loses $20,000 less the interest. [q6] So the liability ends at $76,704, [q7] and the asset at $66,704. [r0] The gap is $10,000, and it's called [r1] accrued rent: a cost that Panda has recorded, and hasn't paid yet. [r2] Here's the liability over five years, [r3] and here's the asset below it. [r4] After Year 1, they're $10,000 apart. At the end, [r5] they meet at zero. [u0] If the rent goes down, it's [u1] the opposite. [u2] When it goes up, [u3] the cost runs ahead of the cash, so there's [u3b] accrued rent, [u4] and the asset is [u4b] below the liability. [u5] When it goes down, [u6] the cash runs ahead, so there's [u6b] prepaid rent, [u7] and the asset is [u7b] above. [w10] That gives you a shortcut on the exam: find the asset [w11] from the liability. [w12] Say the rent on a van starts at $30,000, and the cost is $20,000 a year. [w13] After Year 1, Panda still owes $61,900. [w14] It's paid $10,000 ahead of the cost. [w15] So the asset is $71,900.
 
 ## Where it all lands (sheet)
 
@@ -233,9 +246,15 @@ list ticks
 - (x@w2) @w2 Interest expense ;; It is inside the lease expense
 - (x@w3) @w3 Amortization expense ;; So is that
 - (x@w4) @w4 A financing cash flow ;; All of the rent is in operating activities
+--- @y0
+# A choice that splits the cost __@y1=yellow is usually wrong__
+table A choice for Year 1 of truck 8 | Right?
+- @y2 $20,000 of lease expense | __@y2+0.8 Yes__
+- @y3 $5,055 of interest, // and $14,945 of amortization | __@y3+2=yellow No__
+text @y4 One time, it really has two parts: // __@y5* after a write-down__
 ```
 
-So where does truck 8 land at the end of Year 1? It's on [v1] all three statements. [v2] The asset [v3] and the liability are on the balance sheet, at $69,302. [v4] The income statement has one line, $20,000 of lease expense. [v5] And the statement of cash flows shows all $20,000 in operating activities. [w0] Now notice three things that [w1] aren't there. [w2] There's no interest expense. [w3] There's no amortization expense. [w4] And nothing is in financing activities. When a choice in a question splits an operating lease's cost in two, it's usually wrong. There's one time when it's half right, and that's next.
+So where does truck 8 land at the end of Year 1? Leave out the broker and the miles. It's on [v1] all three statements. [v2] The asset [v3] and the liability are on the balance sheet, at $69,302. [v4] The income statement has one line, $20,000 of lease expense. [v5] And the statement of cash flows shows all $20,000 in operating activities. [w0] Now notice three things that [w1] aren't there. [w2] There's no interest expense. [w3] There's no amortization expense. [w4] And nothing is in financing activities. [y0] So when a choice in a question splits the cost in two, [y1] it's usually wrong. [y2] Truck 8 has $20,000 of lease expense, [y3] and not two smaller costs. [y4] There's one time when the cost really is made of two parts, [y5] after a write-down, and that's next.
 
 ## When the asset loses its value (impair)
 
@@ -310,4 +329,4 @@ Here's the whole thing. [r1] The cost is [r1b] all of the rent, [z1r] spread eve
 
 ## Where to go next (outro)
 
-So the next time a landlord offers you a low first year, remember that an operating lease would record the same cost in every one of them. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll take the same truck as a finance lease, and put the two side by side. [date] See you there.
+So the next time a landlord offers you a low first year, remember that an operating lease would record the same cost in every one of them. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll take truck 7, which has the same rent but is a finance lease, and put the two side by side. [date] See you there.
