@@ -118,7 +118,7 @@ Admins of the site watch the videos at [cpabear.com/admin/videos](https://cpabea
 ## What makes a good one
 
 - **One idea a video,** and one company or contract that carries it from start to finish, with round numbers.
-- **Open with the topic:** what it is and what it is for, then a real company that shows it. (Videos in the format before December 2026 open with a question the viewer cannot answer yet.)
+- **Open with the topic:** what it is and what it is for, then, where one helps, a real company that shows it. (Videos in the format before December 2026 open with a question the viewer cannot answer yet.)
 - **Say it the way a good teacher would,** out loud, to one person. Short sentences, contractions, plain words before the technical ones. Never read a slide aloud: the screen shows the numbers and the names, and the voice says why.
 - **Show the numbers move.** Nearly every screen has a picture of the idea: a timeline, a bar that splits, a bridge, a T account, a schedule that fills in, a document with the clue marked. A list of sentences is the last choice.
 - **Keep every screen plain.** One size of text under the heading, so what matters less is gray, not smaller. Only the labels on a drawing are a step down. No filled or outlined boxes around text. Leave room around everything: when a screen is full, cut words or split it in two.

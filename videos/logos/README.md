@@ -8,32 +8,59 @@ The logos of the real companies that the videos talk about. A slide shows one, s
 |---|---|---|
 | `3m.svg` | 3M | logotyp.us |
 | `aarp.svg` | AARP | aarp.org |
+| `adm.svg` | ADM (Archer-Daniels-Midland) | Wikimedia Commons |
+| `adp.svg` | ADP | logotyp.us |
+| `airbnb.svg` | Airbnb | logotyp.us |
+| `allstate.svg` | Allstate | logotyp.us |
 | `amazon.svg` | Amazon | logotyp.us |
+| `amc.svg` | AMC Theatres (AMC Entertainment) | Wikimedia Commons |
 | `american-airlines.svg` | American Airlines | logotyp.us |
+| `american-heart-association.svg` | American Heart Association | logotyp.us |
 | `apple.svg` | Apple | The SVG Logos set (gilbarbara/logos) |
 | `asda.svg` | Asda | The Simple Icons set, in the color it gives for the company |
 | `att.svg` | AT&T | logotyp.us |
+| `bank-of-america.svg` | Bank of America | logotyp.us |
+| `bed-bath-beyond.svg` | Bed Bath & Beyond | logotyp.us |
 | `berkshire-hathaway.svg` | Berkshire Hathaway | logotyp.us |
 | `boeing.svg` | Boeing | logotyp.us |
+| `bristol-myers-squibb.svg` | Bristol Myers Squibb | companieslogo.com |
+| `brown-forman.svg` | Brown-Forman | brown-forman.com |
+| `carvana.svg` | Carvana | logotyp.us |
+| `caterpillar.svg` | Caterpillar | logotyp.us |
+| `charles-schwab.svg` | Charles Schwab | logotyp.us |
 | `charter.svg` | Charter Communications | logotyp.us |
+| `chevron.svg` | Chevron | logotyp.us |
+| `chipotle.svg` | Chipotle Mexican Grill | logotyp.us |
 | `chrysler.svg` | Chrysler (Stellantis) | logotyp.us |
+| `cisco.svg` | Cisco | logotyp.us |
+| `citigroup.svg` | Citi (Citigroup) | logotyp.us |
 | `coca-cola.svg` | The Coca-Cola Company | logotyp.us |
 | `coinbase.svg` | Coinbase | The Simple Icons set, in the color it gives for the company |
 | `con-edison.svg` | Con Edison | Wikimedia Commons |
+| `conocophillips.svg` | ConocoPhillips | logotyp.us |
+| `costco.svg` | Costco | logotyp.us |
 | `credit-karma.svg` | Credit Karma (Intuit) | logotyp.us |
 | `csx.svg` | CSX | logotyp.us |
+| `cvs-health.svg` | CVS Health | cvshealth.com |
 | `deloitte.svg` | Deloitte | logotyp.us |
 | `delta.svg` | Delta Air Lines | Wikimedia Commons |
+| `dicks-sporting-goods.svg` | Dick's Sporting Goods | worldvectorlogo.com |
 | `disney.svg` | The Walt Disney Company | logotyp.us |
 | `dominos.svg` | Domino's Pizza | logotyp.us |
+| `dropbox.svg` | Dropbox | companieslogo.com |
+| `duke-energy.svg` | Duke Energy | logotyp.us |
+| `dynegy.svg` | Dynegy (Vistra) | worldvectorlogo.com (matches the one on Wikipedia) |
 | `energy-transfer.svg` | Energy Transfer | energytransfer.com |
 | `enterprise-products.svg` | Enterprise Products Partners | enterpriseproducts.com |
 | `etsy.svg` | Etsy | logotyp.us |
 | `exelon.svg` | Exelon | exeloncorp.com |
+| `exxonmobil.svg` | ExxonMobil | logotyp.us |
 | `ey.svg` | EY | logotyp.us |
 | `facebook.svg` | Facebook (Meta) | logotyp.us |
 | `fedex.svg` | FedEx | logotyp.us, without the word "Corporation" under it |
+| `feeding-america.svg` | Feeding America | logotyp.us |
 | `ford.svg` | Ford | The Simple Icons set, in the color it gives for the company |
+| `gamestop.svg` | GameStop | logotyp.us |
 | `gap.svg` | Gap | logotyp.us |
 | `ge-healthcare.webp` | GE HealthCare | gehealthcare.com |
 | `ge-vernova.svg` | GE Vernova | gevernova.com |
@@ -41,51 +68,105 @@ The logos of the real companies that the videos talk about. A slide shows one, s
 | `general-motors.svg` | General Motors | The Simple Icons set, in the color it gives for the company |
 | `gillette.svg` | Gillette (Procter & Gamble) | logotyp.us |
 | `goldman-sachs.svg` | Goldman Sachs | logotyp.us |
+| `goodyear.svg` | Goodyear | logotyp.us |
 | `google.svg` | Google | The SVG Logos set (gilbarbara/logos) |
+| `groupon.svg` | Groupon | companieslogo.com |
 | `h-r-block.svg` | H&R Block | logotyp.us |
+| `hca-healthcare.svg` | HCA Healthcare | companieslogo.com |
+| `hershey.svg` | The Hershey Company | thehersheycompany.com (its white logo, in the colors of the site's color version) |
+| `hertz.svg` | Hertz | logotyp.us |
+| `home-depot.svg` | The Home Depot | logotyp.us |
 | `ibm.svg` | IBM | The SVG Logos set (gilbarbara/logos) |
+| `intel.svg` | Intel | logotyp.us |
 | `intuit.svg` | Intuit | The Simple Icons set, in the color it gives for the company |
+| `irobot.svg` | iRobot | logotyp.us |
 | `jim-beam.svg` | Jim Beam (Suntory Global Spirits) | jimbeam.com |
+| `john-deere.svg` | John Deere (Deere & Company) | logotyp.us |
 | `johnson-johnson.svg` | Johnson & Johnson | logotyp.us (the logo since September 2023) |
 | `jpmorgan-chase.svg` | JPMorganChase | jpmorganchase.com |
+| `kay-jewelers.svg` | Kay Jewelers (Signet Jewelers) | kay.com |
 | `kenvue.svg` | Kenvue | kenvue.com |
 | `kodak.svg` | Eastman Kodak | The Simple Icons set, in the color it gives for the company |
 | `kpmg.svg` | KPMG | logotyp.us |
+| `kroger.svg` | Kroger | logotyp.us |
 | `kyndryl.svg` | Kyndryl | Wikimedia Commons |
 | `lehman-brothers.svg` | Lehman Brothers | Wikimedia Commons |
 | `lexisnexis.svg` | LexisNexis (RELX) | logotyp.us |
+| `lockheed-martin.svg` | Lockheed Martin | logotyp.us |
+| `los-angeles-dodgers.svg` | Los Angeles Dodgers | logotyp.us |
+| `lululemon.svg` | lululemon | logotyp.us |
+| `lyft.svg` | Lyft | logotyp.us |
+| `macys.svg` | Macy's | logotyp.us |
 | `mailchimp.svg` | Mailchimp (Intuit) | logotyp.us |
+| `marriott.svg` | Marriott International | logotyp.us |
+| `mattel.svg` | Mattel | logotyp.us |
 | `mcdonalds.svg` | McDonald's | logotyp.us |
+| `meta.svg` | Meta | The SVG Logos set (gilbarbara/logos) |
+| `mgm-resorts.svg` | MGM Resorts International | companieslogo.com |
 | `microsoft.svg` | Microsoft | The SVG Logos set (gilbarbara/logos) |
+| `moma.svg` | The Museum of Modern Art | logotyp.us |
+| `mondelez.svg` | Mondelez International | logotyp.us |
+| `morgan-stanley.svg` | Morgan Stanley | logotyp.us |
 | `nestle.svg` | Nestle | logotyp.us |
 | `netflix.svg` | Netflix | logotyp.us |
 | `new-england-patriots.svg` | New England Patriots | logotyp.us |
+| `new-york-knicks.svg` | New York Knicks | logotyp.us |
+| `newell-brands.svg` | Newell Brands | newellbrands.com |
 | `nfl.svg` | National Football League | logotyp.us |
+| `nike.svg` | Nike | logotyp.us |
 | `nvidia.svg` | NVIDIA | The SVG Logos set (gilbarbara/logos) |
 | `olive-garden.svg` | Olive Garden (Darden Restaurants) | darden.com |
+| `oracle.svg` | Oracle | The SVG Logos set (gilbarbara/logos) |
+| `palantir.svg` | Palantir | The Simple Icons set, in the color it gives for the company |
 | `papa-johns.svg` | Papa Johns | Wikimedia Commons |
 | `peloton.svg` | Peloton | logotyp.us |
 | `pepsi.svg` | Pepsi (PepsiCo) | logotyp.us (the logo before the one of 2023) |
+| `planet-fitness.svg` | Planet Fitness | companieslogo.com |
+| `powerball.svg` | Powerball (Multi-State Lottery Association) | logotyp.us (the Texas version, without the words "Texas" and "Power Play") |
+| `ppg.svg` | PPG | ppg.com, without the white edge around it |
+| `procter-gamble.webp` | Procter & Gamble | us.pg.com |
+| `publix.svg` | Publix | logotyp.us |
 | `pwc.svg` | PwC | pwc.com (the logo since 2025) |
+| `ralph-lauren.svg` | Ralph Lauren | Wikimedia Commons |
+| `royal-caribbean-group.svg` | Royal Caribbean Group | royalcaribbeangroup.com |
+| `salesforce.svg` | Salesforce | The SVG Logos set (gilbarbara/logos) |
 | `samsung.svg` | Samsung | The Simple Icons set, in the color it gives for the company |
 | `sears.svg` | Sears | logotyp.us |
+| `sherwin-williams.svg` | Sherwin-Williams | Wikimedia Commons |
 | `siemens.svg` | Siemens | logotyp.us |
 | `skechers.svg` | Skechers | skechers.com |
+| `snapchat.svg` | Snapchat (Snap Inc.) | logotyp.us |
 | `softbank.svg` | SoftBank Group | group.softbank |
+| `southwest-airlines.svg` | Southwest Airlines | logotyp.us |
+| `spacex.svg` | SpaceX | logotyp.us |
+| `spirit-airlines.svg` | Spirit Airlines | logotyp.us |
 | `starbucks.svg` | Starbucks | logotyp.us |
+| `svb.svg` | Silicon Valley Bank (SVB Financial Group) | logotyp.us |
+| `t-mobile.svg` | T-Mobile | The Simple Icons set, in the company's magenta |
 | `target.svg` | Target | logotyp.us |
+| `tesla.svg` | Tesla | logotyp.us |
 | `texaco.svg` | Texaco | logotyp.us |
+| `tjx.svg` | TJX | logotyp.us |
+| `tootsie-roll.webp` | Tootsie Roll Industries | tootsie.com |
+| `travelers.svg` | Travelers | travelers.com |
 | `ty.webp` | Ty | ty.com |
 | `tyson-foods.svg` | Tyson Foods | logotyp.us |
 | `uber.svg` | Uber | The Simple Icons set, in the color it gives for the company |
+| `under-armour.svg` | Under Armour | logotyp.us |
+| `union-pacific.svg` | Union Pacific | up.com |
 | `valero.svg` | Valero Energy | valero.com |
 | `verizon.svg` | Verizon | Wikimedia Commons (the logo since 2024) |
 | `volkswagen.svg` | Volkswagen | The Simple Icons set, in the color it gives for the company |
 | `walgreens.svg` | Walgreens | logotyp.us |
 | `walmart.svg` | Walmart | logotyp.us |
 | `wayfair.svg` | Wayfair | logotyp.us |
+| `wd-40.webp` | WD-40 Company | wd40.com |
+| `wells-fargo.webp` | Wells Fargo | wellsfargo.com |
 | `wework.svg` | WeWork | logotyp.us |
+| `whirlpool.svg` | Whirlpool Corporation | Wikimedia Commons |
+| `wikipedia.svg` | Wikipedia (Wikimedia Foundation) | logotyp.us |
 | `wm.svg` | WM (Waste Management) | logotyp.us |
+| `worldcom.svg` | WorldCom (Verizon) | worldvectorlogo.com |
 | `wrigley.svg` | Wrigley (Mars) | worldvectorlogo.com |
 | `wwe.svg` | WWE | logotyp.us |
 
