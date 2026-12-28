@@ -92,7 +92,7 @@ text @u3 Where it provides the ride itself, __@u3b the whole fare__
 small Uber's results for the fourth quarter of 2025, and its Form 10-K for 2025
 ```
 
-So why did Groupon change its revenue? [q] It said that it was [ti1] acting as [ql] an agent of the merchant. [qa] The restaurant [qa2] makes the meal, [qb] and Groupon only [qb2] finds the customer. That was before today's rule, but the question is still the same. [rule] Do you [ti2] control the goods or the service before the customer does? [r2] If you do, you're the principal, and your revenue is [r2b] the whole price. [r3] If you only arrange the sale for somebody else, you're an agent, and your revenue is [r3b] just your fee. [signs] Back to Grizzly. Its website also has bikes from another maker, Kodiak Partners, and it sells them [ti3] two ways. Some are only listed there. Others, Grizzly buys first. How do you know who's in control? [s1] Ask who has to [s1b] deliver the bike, [s2] who loses money if [s2b] nobody buys it, [s3] and who [s3b] sets the price. For the listed bikes, it's always Kodiak, [s4] so Grizzly is [s4b] the agent. [s5] For the ones that it bought, Grizzly is [s5b] the principal. [inc] The customer pays $1,000 both times. [i1] But the agent keeps a 20% commission, so its revenue is [i1b] $200. [i2] The principal has [i2b] [ti4] $1,000 of revenue, [i3] and the [i3b] $700 that it paid for the bike is a cost. [i4] The profits are close, but the revenue is five times as big. [en] And watch the cash. [e1] For a listed bike, Grizzly [e1b] collects the whole $1,000. [e2] But it [e2b] owes $800 of that to Kodiak, [e3] so only $200 is [e3b] revenue. [ti5] Collecting the money doesn't make it your sale. [ub] Uber does both. [u1] In 2025, people booked [u1b] $193.5 billion on it, [u2] and its revenue was [u2b] $52 billion. It says that it doesn't control [ti6] most of the trips, so it records [u2c] only what it keeps. [u3] But in some places, it provides the ride itself, and there, it records [u3b] the whole fare.
+So why did Groupon change its revenue? [q] It said that it was [ti1] acting as [ql] an agent of the merchant. [qa] The restaurant [qa2] makes the meal, [qb] and Groupon only [qb2] finds the customer. That was before today's standard, which asks one question. [rule] Do you [ti2] control the goods or the service before the customer does? [r2] If you do, you're the principal, and your revenue is [r2b] the whole price. [r3] If you only arrange the sale for somebody else, you're an agent, and your revenue is [r3b] just your fee. [signs] Back to Grizzly. Its website also has bikes from another maker, Kodiak Partners, and it sells them [ti3] two ways. Some are only listed there. Others, Grizzly buys first. How do you know who's in control? [s1] Ask who has to [s1b] deliver the bike, [s2] who loses money if [s2b] nobody buys it, [s3] and who [s3b] sets the price. For the listed bikes, it's always Kodiak, [s4] so Grizzly is [s4b] the agent. [s5] For the ones that it bought, Grizzly is [s5b] the principal. [inc] The customer pays $1,000 both times. [i1] But the agent keeps a 20% commission, so its revenue is [i1b] $200. [i2] The principal has [i2b] [ti4] $1,000 of revenue, [i3] and the [i3b] $700 that it paid for the bike is a cost. [i4] The profits are close, but the revenue is five times as big. [en] And watch the cash. [e1] For a listed bike, Grizzly [e1b] collects the whole $1,000. [e2] But it [e2b] owes $800 of that to Kodiak, [e3] so only $200 is [e3b] revenue. [ti5] Collecting the money doesn't make it your sale. [ub] Uber can be either one. [u1] In 2025, people booked [u1b] $193.5 billion on it, [u2] and its revenue was [u2b] $52 billion. It says that it doesn't control [ti6] most of the trips, so it records [u2c] only what it keeps. [u3] But in some places, it provides the ride itself, and there, it records [u3b] the whole fare.
 
 ## In somebody else's shop (consign)
 
@@ -139,7 +139,7 @@ So why aren't the bikes in the shop sold? [c1] Because the shop [c1b] doesn't co
 ## Shipped, but not sold (bristol)
 
 ```screen
-# Bristol Myers Squibb __@ti1 shipped early__
+# Bristol Myers Squibb __@ti1 shipped early__, the SEC said
 logo bristol-myers-squibb
 [left 38]
 image medicine 1:1 w=460
@@ -148,7 +148,7 @@ big @m0 To two wholesalers, in 2000 and 2001
 list plain
 - @m1 More medicine __@m1b=yellow than they needed yet__
 - @m2 It paid their cost of __@m2b holding it__
-- @m3 It __@m3b promised them a return__ until they sold it
+- @m3 It __@m3b guaranteed a return__ on their money
 - @m4 And it recorded __@m4b=yellow a sale on shipment__
 --- @sec
 # The SEC said this was __@ti2* like consignment__
@@ -163,7 +163,7 @@ text @n5 If you still carry the risk, delivery __@n5b* is not a sale__
 small SEC press release 2004-105. The rules were older than ASC 606.
 ```
 
-This can happen without a shop, or the word consignment. [m0] In 2000 and 2001, Bristol Myers Squibb [ti1] sent its two biggest wholesalers [m1] more medicine than they [m1b] needed yet. [m2] To get them to take it, it covered their cost of [m2b] holding it, [m3] and it [m3b] promised them a return until they sold it. [m4] And it recorded all of that as [m4b] sales when it shipped. [sec] [m5] The SEC said that these deals were [ti2] like consignment, [n1] and that [n1b] $1.5 billion of revenue had been recorded improperly. [n2] In [n2b] 2003, the company restated its results. [n3] In [n3b] 2004, it paid $150 million to settle, [n4] [n4b] without admitting or denying what the SEC said. The rules were older then, but the answer is the same today. [n5] If you still carry the risk, delivery [n5b] isn't a sale.
+This can happen without a shop, or the word consignment. [m0] The SEC said that in 2000 and 2001, Bristol Myers Squibb [ti1] sent its two biggest wholesalers [m1] more medicine than they [m1b] needed yet. [m2] To get them to take it, it covered their cost of [m2b] holding it, [m3] and it [m3b] guaranteed them a return on their money until they sold it. [m4] And it recorded all of that as [m4b] sales when it shipped. [sec] [m5] To the SEC, these deals were [ti2] like consignment, [n1] and [n1b] $1.5 billion of revenue had been recorded improperly. [n2] In [n2b] 2003, the company restated its results. [n3] In [n3b] 2004, it paid $150 million to settle, [n4] [n4b] without admitting or denying what the SEC said. The rules were older then, but the answer is the same today. [n5] If you still carry the risk, delivery [n5b] isn't a sale.
 
 ## Sold, but still in your warehouse (hold)
 
@@ -196,13 +196,13 @@ table What if... | Is it still a sale now?
 - @x3 The rental company has not paid yet | __@x3b* Yes__, payment is not a test
 --- @stg
 # Holding them may be __@ti4 a promise of its own__
-stack max=20 The $20,000 price
+stack max=20 The $20,000 price, split by __@stp standalone prices__
 - @st1 green 19 __@st1b $19,000__ ;; The bikes: revenue now
 - @st2 (hatch) 1 __@st2b $1,000__ ;; Storage
 text @st3 Four months of storage: __@st3b $250 a month__
 ```
 
-Now the 20 bikes in Grizzly's own warehouse. [d1] They [ti1] already have a buyer, a rental company that agreed to pay [d1b] $20,000. [d2] But its new building [d2b] isn't finished, [d3] so it asked Grizzly [d3b] to hold the bikes for now. [d4] That's called [d4b] bill-and-hold, and it's a sale today only if it passes [tst] [ti2] all four tests. [t1] There's [t1b] a real reason to hold the goods, like a customer with no room for them. [t2] The bikes are [t2b] set aside for this customer. [t3] They're [t3b] ready to go today. [t4] And Grizzly [t4b] can't use them, or sell them to anyone else. [t5] It passes all four, so it records [t5b] $20,000 of revenue in December. [ch] On the exam, look for [ti3] the fact that breaks one. [x1] If the bikes still need their brakes, [x1b] they aren't ready. [x2] If Grizzly may send them to another buyer, [x2b] it still controls them. [x3] But what if the rental company hasn't paid yet? [x3b] It's still a sale. Payment isn't one of the four. [stg] And holding the goods may be [ti4] a separate promise, with a part of the price. Say that's $1,000, for four months of storage. [st1] Then [st1b] $19,000 is revenue now, [st2] and [st2b] the storage is revenue [st3] as the time goes by, [st3b] $250 a month.
+Now the 20 bikes in Grizzly's own warehouse. [d1] They [ti1] already have a buyer, a rental company that agreed to pay [d1b] $20,000. [d2] But its new building [d2b] isn't finished, [d3] so it asked Grizzly [d3b] to hold the bikes for now. [d4] That's called [d4b] bill-and-hold, and it's a sale today only if it passes [tst] [ti2] all four tests. [t1] There's [t1b] a real reason to hold the goods, like a customer with no room for them. [t2] The bikes are [t2b] set aside for this customer. [t3] They're [t3b] ready to go today. [t4] And Grizzly [t4b] can't use them, or sell them to anyone else. [t5] It passes all four, so it records [t5b] $20,000 of revenue in December. [ch] On the exam, look for [ti3] the fact that breaks one. [x1] If the bikes still need their brakes, [x1b] they aren't ready. [x2] If Grizzly may send them to another buyer, [x2b] it still controls them. [x3] But what if the rental company hasn't paid yet? [x3b] It's still a sale. Payment isn't one of the four. [stg] And holding the goods may be [ti4] a separate promise, with a part of the price. Say that [stp] the standalone prices are [st1] $19,000 for the bikes, [st2] and [st2b] $1,000 for four months of storage. Then [st1b] $19,000 is revenue now, and the storage is revenue [st3] as the time goes by, [st3b] $250 a month.
 
 ## A promise to buy them back (buyback)
 
@@ -225,7 +225,7 @@ stack max=55 It buys them back for __@k1b $55,000__
 - @k1 gray 50 $50,000 ;; Borrowed
 - @k2 green 5 __@k2b $5,000__ ;; Interest: __@k3* a loan__
 --- @j0
-# The loan __@ti3 on day one__
+# The exam calls it __@ti3 a financing arrangement__
 journal Grizzly Inc., day one
 - @o1 Dr __@o1b Cash__ | 50,000
 - @o2 Cr __@o2b Financing liability__ | 50,000
@@ -238,7 +238,7 @@ journal Grizzly Inc., one year later
 - @o6 Cr __@o6b Cash__ | 55,000
 ```
 
-One more kind of deal. [a1] A dealer pays Grizzly [a1b] $50,000 for 50 bikes. [a2] But the contract says that in a year, Grizzly [ti1] has to [a2b] buy them all back. [a3] The dealer has to give the bikes back, so it [a3b] never really controls them, [a4] and this [a4b] isn't a sale. [two] So what is it? [ti2] Compare the two prices. [l1] Say that Grizzly buys the bikes back for [l1b] $40,000. [l2] Then the dealer has paid [l2b] $10,000 to use them for a year. [l3] That's a lease. [k1] Now say that Grizzly pays [k1b] $55,000. [k2] Then it borrowed $50,000, and it's paying back [k2b] $5,000 more. [k3] That's a loan. The exam calls it a financing arrangement. [j0] In the books, [ti3] on day one, [o1] debit [o1b] cash, [o2] and credit [o2b] a liability, not revenue. [o3] The bikes [o3b] stay in Grizzly's inventory. [j9] And [ti4] a year later, [o4] the extra $5,000 is [o4b] interest expense, [o5] and the [o5b] liability goes away, [o6] when Grizzly pays the [o6b] $55,000.
+One more kind of deal. [a1] A dealer pays Grizzly [a1b] $50,000 for 50 bikes. [a2] But the contract says that in a year, Grizzly [ti1] has to [a2b] buy them all back. [a3] The dealer has to give the bikes back, so it [a3b] never really controls them, [a4] and this [a4b] isn't a sale. [two] So what is it? [ti2] Compare the two prices. [l1] Say that Grizzly buys the bikes back for [l1b] $40,000. [l2] Then the dealer has paid [l2b] $10,000 to use them for a year. [l3] That's a lease. [k1] Now say that Grizzly pays [k1b] $55,000. [k2] Then it borrowed $50,000, and it's paying back [k2b] $5,000 more. [k3] That's a loan. [j0] The exam calls it [ti3] a financing arrangement. In the books, on day one, [o1] debit [o1b] cash, [o2] and credit [o2b] a liability, not revenue. [o3] The bikes [o3b] stay in Grizzly's inventory. [j9] And [ti4] a year later, [o4] the extra $5,000 is [o4b] interest expense, [o5] and the [o5b] liability goes away, [o6] when Grizzly pays the [o6b] $55,000.
 
 ## When the customer can choose (put)
 

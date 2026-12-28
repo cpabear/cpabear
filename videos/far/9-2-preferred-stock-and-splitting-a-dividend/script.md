@@ -30,7 +30,7 @@ list plain
 - @b2 6% × $5 billion = __@b2b* $300 million a year__
 small Bank of America's Form 8-K, August 25, 2011
 --- @chg
-# Then __@ti3 one word changed__
+# Then __@ti3 the terms changed__
 logo bank-of-america | berkshire-hathaway
 timeline 2010.5..2014.8 pad=200
 - @b4 2011 w=560 __@b4b 2011: cumulative__ ;; Skipped dividends add up
@@ -39,7 +39,7 @@ big @b5 So what is that word __@b5b* worth__?
 small Bank of America's Forms 8-K, August 25, 2011, and May 7, 2014
 ```
 
-Preferred stock is stock that usually [ti1] gets paid first. [h1] When there's a dividend, the preferred holders get theirs [h1b] before the common holders get anything. [h2] If the company closes, they're [h2b] ahead of common there, too. [h3] In exchange, they usually [h3b] don't get to vote. [bof] It can be a very big deal. In 2011, Berkshire Hathaway [ti2] paid $5 billion [b1] for preferred stock of [b1b] Bank of America, with warrants to buy common stock. The dividend was 6%, [b2] and that's [b2b] $300 million a year. [chg] Then, three years later, [ti3] one word changed. [b4] The stock had been [b4b] cumulative, which means that skipped dividends add up. [b3] In 2014, it became [b3b] noncumulative. [b5] So what's that word [b5b] worth? [title] In this video, we'll see [rate] what a rate like 6% means, and what happens when a company [skip] skips a year, or [short] pays only a part. We'll ask if [owed] it owes what it skipped, and [word] go back to Bank of America. Then we'll look at stock that [share] comes back for more, stock that [convert] turns into common, and stock that [redeem] isn't even equity.
+Preferred stock is stock that usually [ti1] gets paid first. [h1] When there's a dividend, the preferred holders get theirs [h1b] before the common holders get anything. [h2] If the company closes, they're [h2b] ahead of common there, too. [h3] In exchange, they usually [h3b] don't get to vote. [bof] The amounts can be very large. In 2011, Berkshire Hathaway [ti2] paid $5 billion [b1] for preferred stock of [b1b] Bank of America, with warrants to buy common stock. The dividend was 6%, [b2] and that's [b2b] $300 million a year. [chg] Then, three years later, [ti3] one word changed. [b4] The stock had been [b4b] cumulative, which means that skipped dividends add up. [b3] In 2014, it became [b3b] noncumulative. [b5] So what's that word [b5b] worth? [title] In this video, we'll see [rate] what a rate like 6% means, and what happens when a company [skip] skips a year, or [short] pays only a part. We'll ask if [owed] it owes what it skipped, and [word] go back to Bank of America. Then we'll look at stock that [share] comes back for more, stock that [convert] turns into common, and stock that [redeem] isn't even equity.
 
 ## What does 8% mean? (rate)
 
@@ -55,12 +55,12 @@ table 8% preferred stock |
 - (total) @r4 Dividend for a year, at 8% | ((@r4b $40,000))
 --- @par
 # The 8% is __@ti2 a percentage of par__
-table If buyers paid $55 a share | Right | Wrong
+table If buyers paid __@p0 $55 a share__ | Right | Wrong
 - @p1 8% of what? | __@p1b* $50 of par__ | @p2 __@p2b=yellow The $55 price__
 - @p1 A year's dividend for one share | $4.00 | @p2 $4.40
 - (total) @p1 For all 10,000 | ((@p3 $40,000)) | @p2 $44,000
 --- @sold
-# The extra $5 goes to __@ti4 paid-in capital__
+# __@ti4 The extra $5__ goes to paid-in capital
 journal Sells 10,000 preferred shares at $55
 - @i1 Dr __@i1b Cash__ | 550,000
 - @i2 Cr __@i2b Preferred stock__, $50 par | 500,000
@@ -76,12 +76,12 @@ buckets h=190
   - @c4 Comes out of __@c4b* retained earnings__
 ```
 
-Kodiak Corp. makes bicycles, and to raise money, [ti1] it sells 8% preferred stock. [r1] There are 10,000 shares, [r2] with a par value of [r2b] $50 each, [r3] so the total par is $500,000. [r4] 8% of that is [r4b] $40,000 a year. [par] It's [ti2] a percentage of par, and not of the price. [p1] Even if the buyers paid $55, the dividend is 8% of [p1b] the $50 of par, or $4 a share. [p2] If you use [p2b] the price, you get $4.40, and that's wrong. [p3] For every share, it's still $40,000. [sold] So where does the extra $5 go? [i1] Debit [i1b] cash for all $550,000. [i2] Credit [i2b] preferred stock for the par, [i3] and the rest goes to [i3b] [ti4] additional paid-in capital, or APIC, the same way as with common stock. [decl] That sounds a lot like interest, but there's a big difference. [c1] With a bond, the company owes interest [c1b] every year, [c2] and it's [c2b] an expense. [c3] It owes a preferred dividend only [c3b] once it's declared, so [ti3] the board can skip a year. [c4] And a dividend isn't an expense. It comes out of [c4b] retained earnings.
+Kodiak Corp. makes bicycles, and to raise money, [ti1] it sells 8% preferred stock. [r1] There are 10,000 shares, [r2] with a par value of [r2b] $50 each, [r3] so the total par is $500,000. [r4] 8% of that is [r4b] $40,000 a year. [par] It's [ti2] a percentage of par, and not of the price. [p1] Even if the buyers paid [p0] $55, the dividend is 8% of [p1b] the $50 of par, or $4 a share. [p2] If you use [p2b] the price, you get $4.40, and that's wrong. For all 10,000 shares, it's still [p3] $40,000. [sold] So where does [ti4] the extra $5 go? [i1] Debit [i1b] cash for all $550,000. [i2] Credit [i2b] preferred stock for the par, [i3] and the rest goes to [i3b] additional paid-in capital, or APIC, the same way as with common stock. [decl] That sounds a lot like interest, but there's a big difference. [c1] With a bond, the company owes interest [c1b] every year, [c2] and it's [c2b] an expense. [c3] It owes a preferred dividend only [c3b] once it's declared, so [ti3] the board can skip a year. [c4] And a dividend isn't an expense. It comes out of [c4b] retained earnings.
 
 ## Two years with no dividend (skip)
 
 ```screen
-# Kodiak Corp. skips Year 1 __@ti1 and Year 2__
+# Kodiak Corp. __@ti1 skips Year 1 and Year 2__
 timeline 0..36 pad=40
 - @t1 year gray 0..12 Year 1
 - @t2 year gray 12..24 Year 2
@@ -89,7 +89,7 @@ timeline 0..36 pad=40
 - @t1 6 w=420 __@t1b=yellow Nothing__ ;; $40,000 behind
 - @t2 18 w=420 __@t2b=yellow Nothing__ ;; $80,000 behind
 - @t3 30 w=420 __@t3b $150,000 declared__ ;; Who gets it?
-note @t4 Cumulative ;; Skipped dividends add up. The $80,000 is called __@t4b* dividends in arrears__.
+note @t4 __@t4a Cumulative__ ;; Skipped dividends add up. The $80,000 is called __@t4b* dividends in arrears__.
 --- @pour
 # So the $150,000 goes through __@ti2 three buckets__
 svg h=590
@@ -128,7 +128,7 @@ cards h=230
 text @m3 $12.00 is __@m3b three years__ at $4.00 a year
 ```
 
-Now say that business is bad. In Year 1, the board declares [t1] [t1b] nothing, [t2] and in Year 2, [ti1] [t2b] nothing again. [t3] In Year 3, it declares [t3b] $150,000, for preferred and common together. Who gets it? [t4] If the preferred stock is cumulative, the years it missed add up. Those two years, or $80,000, are called [t4b] dividends in arrears. [pour] So think of [ti2] three buckets, and [u0] pour the money in from the left. [u1] The arrears fill up first, with [u1b] $80,000. [u2] Next comes this year's preferred dividend, [u2b] $40,000. [u3] Only then does common get anything, and it's the last [u3b] $30,000. [dj] So the board's decision [ti4] creates a liability. [j1] Debit [j1b] retained earnings. [j2] Credit dividends payable, [j2b] $120,000 to preferred, [j3] and [j3b] $30,000 to common. [non] What if the stock is [ti3] noncumulative? [n1] Then the two years that it missed [n1b] are gone. [n2] Preferred gets [n2b] $40,000 for this year, [n3] and common gets the other [n3b] $110,000. [n4] It's the same $150,000, [n5] and that one word moved [n5b] $80,000 of it. [each] A question might ask what [ti5] one share gets. Go back to the cumulative stock. [m1] $120,000, over 10,000 preferred shares, is [m1b] $12 each. [m2] $30,000, over 150,000 common shares, is only [m2b] 20 cents. [m3] And $12 makes sense, because it's [m3b] three years at $4 a year.
+Now say that business is bad, and Kodiak [ti1] skips two dividends. In Year 1, the board declares [t1] [t1b] nothing, [t2] and in Year 2, [t2b] nothing again. [t3] In Year 3, it declares [t3b] $150,000, for preferred and common together. Who gets it? [t4] If the preferred stock is [t4a] cumulative, the years it missed add up. Those two years, or $80,000, are called [t4b] dividends in arrears. [pour] So think of [ti2] three buckets, and [u0] pour the money in from the left. [u1] The arrears fill up first, with [u1b] $80,000. [u2] Next comes this year's preferred dividend, [u2b] $40,000. [u3] Only then does common get anything, and it's the last [u3b] $30,000. [dj] So the board's decision [ti4] creates a liability. [j1] Debit [j1b] retained earnings. [j2] Credit dividends payable, [j2b] $120,000 to preferred, [j3] and [j3b] $30,000 to common. [non] What if the stock is [ti3] noncumulative? [n1] Then the two years that it missed [n1b] are gone. [n2] Preferred gets [n2b] $40,000 for this year, [n3] and common gets the other [n3b] $110,000. [n4] It's the same $150,000, [n5] and that one word moved [n5b] $80,000 of it. [each] A question might ask what [ti5] one share gets. Go back to the cumulative stock. [m1] $120,000, over 10,000 preferred shares, is [m1b] $12 each. [m2] $30,000, over 150,000 common shares, is only [m2b] 20 cents. [m3] And $12 makes sense, because it's [m3b] three years at $4 a year.
 
 ## What if there isn't enough? (short)
 
@@ -177,24 +177,24 @@ table Balance sheet |
 - @e1 Dividends payable | ((@e1b=black $0))
 [right]
 doc Notes to the financial statements ;; Kodiak Corp.
-- @e2 Preferred dividends in arrears | $80,000
+- @e2 Preferred dividends in arrears | __@e2b $80,000__
 - @e3 For each preferred share | $8.00
 --- @bv
 # What is left for __@ti3 the common stock__?
 table Kodiak Corp., end of Year 2 |
-- @g1 Total equity | $2,680,000
-- @g2 The preferred stock, at par | (500,000)
+- @g1 Total equity | ((@g1b=black $2,680,000))
+- @g2 The preferred stock, at par ;; Or at its call price, if it has one | ((@g2b=black (500,000)))
 - @g3 Its arrears | ((@g3b=black (80,000)))
-- (total) @g4 Belongs to common | $2,100,000
+- (total) @g4 Belongs to common | ((@g4b=black $2,100,000))
 - @g5 Book value per share, for 150,000 shares | ((@g5b $14.00))
 ```
 
-So at the end of Year 2, does Kodiak owe that $80,000? You'd think so, but arrears are [ti1] not a liability. [o1] The board [o1b] hasn't declared them, [o2] so the holders [o2b] can't demand the money yet. [o3] They do go [o3b] in the notes, because anybody who's thinking of buying the common stock would want to know. [look] So [ti2] look in two places. [e1] On the balance sheet, dividends payable is [e1b] zero. [e2] In the notes, there's $80,000 of arrears, [e3] or $8 for each preferred share. [bv] The arrears matter in one more place, and that's [ti3] book value per share. [g1] Start with total equity, [g2] take off the preferred stock, [g3] and take off [g3b] its arrears, too. [g4] The $2,100,000 that's left belongs to the common holders. [g5] Over 150,000 shares, that's [g5b] $14 each.
+So at the end of Year 2, does Kodiak owe that $80,000? You'd think so, but arrears are [ti1] not a liability. [o1] The board [o1b] hasn't declared them, [o2] so the holders [o2b] can't demand the money yet. [o3] They do go [o3b] in the notes, because anybody who's thinking of buying the common stock would want to know. [look] So [ti2] look in two places. [e1] On the balance sheet, dividends payable is [e1b] zero. [e2] In the notes, there's [e2b] $80,000 of arrears, [e3] or $8 for each preferred share. [bv] The arrears matter in one more place, and that's [ti3] book value per share. [g1] Start with [g1b] total equity, [g2] and take off the preferred stock. Here that's [g2b] par, but if the stock has a call price, use that. [g3] Then take off [g3b] its arrears, too. [g4] The [g4b] $2,100,000 that's left belongs to the common holders. [g5] Over 150,000 shares, that's [g5b] $14 each.
 
 ## What Berkshire's word was worth (word)
 
 ```screen
-# In 2014, __@ti1 one word changed__
+# In 2014, the stock became __@ti1 noncumulative__
 logo bank-of-america | berkshire-hathaway
 big @q1 2011: "6% __@q1b=line Cumulative__ Perpetual // Preferred Stock, Series T"
 big @q2 2014: "dividends are __@q2b=line non-cumulative__ and will be paid // only when, as and __@q2c=line if declared__ by the Company's // Board of Directors"
@@ -242,11 +242,11 @@ columns h=300 $ max=230000
 - (legend) gray Preferred
 - (legend) green Common
 - @l1 Does not participate | ((@l1b=black 40000)) | ((@l1c 200000))
-- @l2 Fully participates | 60000 | 180000
+- @l2 Fully participates | ((@l2b=black 60000)) | 180000
 - @l3 Participates up to 10% | ((@l3b=black 50000)) | 190000
 ```
 
-Some preferred stock [ti1] participates, which means that it comes back for more. Say there are no arrears, and Kodiak declares [s0] $240,000. [s1] Preferred gets its 8% first, [s1b] $40,000. [s2] Then common gets the same 8%, on its own par of $1,500,000. That's [s2b] $120,000. [s3] There's still [s3b] $80,000 left, [split] and the two of them share it [ti2] by total par. [m1] Preferred has [m1b] 25% of the par, [m2] and common has [m2b] 75%. [m3] So preferred gets another [m3b] $20,000, [m4] and common gets [m4b] $60,000. [check] There's a quick way to check. [k1] Take the 8%, [k2] add the share of the rest, [k3] and you get [k3b] $60,000 and [k3c] $180,000. [k4] Divide each one by its total par, and [ti3] both come out at [k4b] [k4c] 12%. [plain] But most preferred stock [ti4] doesn't participate. [l1] Then it stops at [l1b] $40,000, and common gets [l1c] all of the other $200,000, [l2] so read the question for that word. [l3] It can also participate up to a limit. If the limit is 10% of par, preferred stops at [l3b] $50,000.
+Some preferred stock [ti1] participates. After its own dividend, it comes back for more. Say there are no arrears, and Kodiak declares [s0] $240,000. [s1] Preferred gets its 8% first, [s1b] $40,000. [s2] Then common gets the same 8%, on its own par of $1,500,000. That's [s2b] $120,000. [s3] There's still [s3b] $80,000 left, [split] and the two of them share it [ti2] by total par. [m1] Preferred has [m1b] 25% of the par, [m2] and common has [m2b] 75%. [m3] So preferred gets another [m3b] $20,000, [m4] and common gets [m4b] $60,000. [check] There's a quick way to check. [k1] Take the 8%, [k2] add the share of the rest, [k3] and you get [k3b] $60,000 and [k3c] $180,000. [k4] Divide each one by its total par, and [ti3] both come out at [k4b] [k4c] 12%. [plain] But most preferred stock [ti4] doesn't participate. [l1] Then it stops at [l1b] $40,000, and common gets [l1c] all of the other $200,000, [l2] and not [l2b] $60,000, so read the question for that word. [l3] It can also participate up to a limit. If the limit is 10% of par, preferred stops at [l3b] $50,000.
 
 ## Stock that turns into common (convert)
 
@@ -256,8 +256,8 @@ Some preferred stock [ti1] participates, which means that it comes back for more
 image preferred-to-common 1:1 w=500
 [right]
 table What the 1,000 shares are carried at |
-- @f1 Par, at $50 | $50,000
-- @f2 APIC, at $5 | 5,000
+- @f1 Par, at $50 | ((@f1b=black $50,000))
+- @f2 APIC, at $5 | ((@f2b=black 5,000))
 - (total) @f3 Carrying amount | ((@f3b $55,000))
 --- @cj
 # The $55,000 moves, and __@ti2 there is no gain or loss__
@@ -267,7 +267,7 @@ journal The holders convert
 - @g2 Cr __@g2b Common stock__, $10 par | 40,000
 - @g3 Cr __@g3b APIC, common__ | 15,000
 --- @mkt
-# What if the new shares are __@ti3 worth $72,000__?
+# What if __@ti3 the new shares__ are worth $72,000?
 stack max=72000 4,000 common shares at $18
 - @i1 (hatch) 72000 __@i1b=yellow $72,000__ ;; Market value: not used
 stack max=72000 What Kodiak Corp. records
@@ -275,7 +275,7 @@ stack max=72000 What Kodiak Corp. records
 text @i3 Equity becomes equity, so __@i3b* the total does not change__
 ```
 
-Convertible preferred stock can turn into common. Say that holders turn in 1,000 preferred shares, and each one [ti1] becomes four common shares. [f1] Those 1,000 have $50,000 of par, [f2] and because they sold for $55 each, $5,000 of APIC. [f3] So they're carried at [f3b] $55,000. [cj] Debit [g1] [g1b] [g1c] both of those, to take them off the books. [g2] Credit [g2b] common stock for its par, 4,000 shares at $10. [g3] The rest goes to [g3b] APIC, and [ti2] there's no gain or loss. [mkt] But what if the common is trading at $18? [i1] Then the new shares are [ti3] worth [i1b] $72,000. Kodiak doesn't use that. [i2] It records [i2b] $55,000, what the old shares were carried at. [i3] Equity turned into equity, so [i3b] the total stays the same.
+Convertible preferred stock can turn into common. Say that holders turn in 1,000 preferred shares, and each one [ti1] becomes four common shares. [f1] Those 1,000 have [f1b] $50,000 of par, [f2] and because they sold for $55 each, [f2b] $5,000 of APIC. [f3] So they're carried at [f3b] $55,000. [cj] Debit [g1] [g1b] [g1c] both of those, to take them off the books. [g2] Credit [g2b] common stock for its par, 4,000 shares at $10. [g3] The rest goes to [g3b] APIC, and [ti2] there's no gain or loss. [mkt] But what if the common is trading at $18? [i1] Then [ti3] the new shares are worth [i1b] $72,000. Kodiak doesn't use that. [i2] It records [i2b] $55,000, what the old shares were carried at. [i3] Equity turned into equity, so [i3b] the total stays the same.
 
 ## Is it really equity? (redeem)
 
@@ -289,7 +289,7 @@ list plain
 - @y2 So Kodiak Corp. __@y2b cannot avoid paying__
 - @y3 That makes it __@y3b=yellow* a liability__
 --- @inc
-# Then the $40,000 a year is __@ti2 interest__
+# Then __@ti2 the $40,000 a year__ is interest
 buckets h=200
 - @z4 ![unequal-shares] When the stock is equity
   - @z4 The $40,000 is __@z4b a dividend__
@@ -301,7 +301,7 @@ buckets h=200
 # If there is no set date, ask __@ti3 who can decide__
 table Who can start a buyback? | Where it goes
 - @a1 Kodiak Corp. only (callable) | __@a1b Equity__
-- @a2 The holder, or an outside event | @a2b Equity, or __@a2c=yellow temporary equity__ // for an SEC registrant
+- @a2 __@a2a The holder, or an outside event__ | __@a2b Equity__, or __@a2c=yellow temporary equity__ // for an SEC registrant
 - @a3 Nobody: the date is set | __@a3b=yellow A liability__
 --- @temp
 # Temporary equity sits __@ti4 between the two__
@@ -319,7 +319,7 @@ flow
 - @e3 (end) A liability
 ```
 
-Last, some preferred stock [ti1] isn't equity at all. [y1] Say Kodiak must redeem it, or buy it back, [y1b] on a set date. [y2] Then it [y2b] can't avoid paying, [y3] and that's [y3b] a liability. [inc] So the yearly payment changes its name, too. [z4] When the stock is equity, the $40,000 is [z4b] a dividend, [z5] and income [z5b] doesn't change. [z1] When it's a liability, the same $40,000 is [ti2] [z1b] interest expense, [z3] so income before tax is [z3b] $40,000 lower. [who] If there's no set date, ask [ti3] who can decide. [a1] When only the company can, the stock is callable, and it [a1b] stays in equity. [a2] When the holder can demand cash, or when some outside event can force it, [a2b] a company that doesn't file with the SEC keeps it in equity. One that does puts it in [a2c] temporary equity. [a3] And with a set date, it's [a3b] a liability. [temp] Temporary equity [ti4] has a place of its own on the balance sheet. [d1] It comes after liabilities, [d3] and before stockholders' equity, [d2] [d2b] on a line by itself. [d4] [d5] It's still equity, so its dividends [d5b] reduce retained earnings. [flip] And it can move. [e1] While the holder only has the choice, the buyback isn't certain. [e2] Once the holder asks for the cash, [ti5] it's certain, [e3] and those shares become a liability.
+Last, some preferred stock [ti1] isn't equity at all. [y1] Say Kodiak must redeem it, or buy it back, [y1b] on a set date. [y2] Then it [y2b] can't avoid paying, [y3] and that's [y3b] a liability. [inc] So [ti2] the yearly payment changes its name, too. [z4] When the stock is equity, the $40,000 is [z4b] a dividend, [z5] and income [z5b] doesn't change. [z1] When it's a liability, the same $40,000 is [z1b] interest expense, [z3] so income before tax is [z3b] $40,000 lower. [who] If there's no set date, ask [ti3] who can decide. [a1] When only the company can, the stock is callable, and it [a1b] stays in equity. [a2] When [a2a] the holder can demand cash, or when some outside event can force it, [a2b] a company that doesn't file with the SEC keeps it in equity. One that does puts it in [a2c] temporary equity. [a3] And with a set date, it's [a3b] a liability. [temp] Temporary equity [ti4] has a place of its own on the balance sheet. [d1] It comes after liabilities, [d3] and before stockholders' equity, [d2] [d2b] on a line by itself. [d4] [d5] It's still equity, so its dividends [d5b] reduce retained earnings. [flip] And it can move. [e1] While the holder only has the choice, the buyback isn't certain. [e2] Once the holder asks for the cash, [ti5] it's certain, [e3] and those shares become a liability.
 
 ## Preferred stock on one screen (recap)
 

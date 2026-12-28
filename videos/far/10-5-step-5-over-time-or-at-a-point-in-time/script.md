@@ -68,11 +68,11 @@ list plain
 # Test 3 has __@ti4 two halves__, and you need both
 table A saw, built in your plant | Could somebody // else use it? | A right to be // paid so far? | Revenue
 - @s1 A standard one, // with a deposit paid | __@s1b=yellow Yes__ | | One day
-- @s2 A custom one, // paid for on delivery | No | @s2b __@s2c=yellow No__ | @s2b One day
+- @s2 A custom one, // nothing owed until delivery | No | @s2b __@s2c=yellow No__ | @s2b One day
 - @s3 A custom one, // paid for the work so far | No | @s3b __@s3c Yes__ | @s3d __@s3d+0.2* Over time__
 ```
 
-How do you tell? There are three tests, and you only have to [ti1] pass one. [t1] First, does the customer [t1b] use up the benefit as you work? Cleaning an office is like that. [t2] Second, are you building on something that the customer already [t2b] controls? [t3] And third, is it something you [t3b] have no other use for, with [t3c] a right to be paid for the work so far? [else] If none of them fits, it's [else2] a point in time. [fed] FedEx passes the first test. [fd1] It records revenue while a package is still [fd1b] on [ti2] its way, [fd2] and not on [fd2b] the day it arrives. [fdq] It says that its customers [fdl] receive the benefit as the goods are transported. [kod] The second test is for builders. Kodiak Partners is building [ti3] a clinic, [kp] for [kp2] $1 million. [kl] It's going up on [klb] the hospital's own land, [kw] so each wall is [kwb] the hospital's on the day it goes up. [thr] The third test [ti4] has two halves. Say that you build saws in your own plant. [s1] A standard saw [s1b] could go to anybody, so it's a point in time, even if this customer paid a deposit. [s2] Nobody else wants a custom saw. [s2b] But if the customer pays only on delivery, you [s2c] still fail. [s3] You also need [s3b] a right to be paid [s3c] for the work so far. [s3d] With both, it's over time.
+How do you tell? There are three tests, and you only have to [ti1] pass one. [t1] First, does the customer [t1b] use up the benefit as you work? Cleaning an office is like that. [t2] Second, are you building on something that the customer already [t2b] controls? [t3] And third, is it something you [t3b] have no other use for, with [t3c] a right to be paid for the work so far? [else] If none of them fits, it's [else2] a point in time. [fed] FedEx passes the first test. [fd1] It records revenue while a package is still [fd1b] on [ti2] its way, [fd2] and not on [fd2b] the day it arrives. [fdq] It says that its customers [fdl] receive the benefit as the goods are transported. [kod] The second test is for builders. Kodiak Partners is building [ti3] a clinic, [kp] for [kp2] $1 million. [kl] It's going up on [klb] the hospital's own land, [kw] so each wall is [kwb] the hospital's on the day it goes up. [thr] The third test [ti4] has two halves. Say that you build saws in your own plant. [s1] A standard saw [s1b] could go to anybody, so it's a point in time, even if this customer paid a deposit. [s2] Nobody else wants a custom saw. [s2b] But if the customer owes you nothing until delivery, you [s2c] still fail. [s3] You also need [s3b] a right to be paid [s3c] for the work so far, even if they cancel. [s3d] With both, it's over time.
 
 ## How far along is the clinic? (progress)
 
@@ -115,10 +115,17 @@ The clinic is over time, so Kodiak records revenue as it builds. But how do you 
 ## Then the estimate changes (second)
 
 ```screen
+# In Year 2, __@ti6=yellow steel costs more__
+[left 38]
+image ski-build 1:1 w=480
+[right]
+big @sp Kodiak Partners spends another __@spb $300,000__
+text @sp2 The rest of the job __@sp2b=yellow will cost more__, too
+--- @agn
 # In Year 2, __@ti1* start again from the beginning__
 stack max=900 Year 1's estimate: $800,000
 - @old gray 240 $240,000 ;; Costs so far
-- @old (hatch) 560 $560,000 ;; Still to come
+- @old2 (hatch) 560 $560,000 ;; Still to come
 stack @t max=900 Year 2's estimate: __@tb $900,000__
 - @c green 540 __@cb $540,000__ ;; Costs so far
 - @d (hatch) 360 __@db $360,000__ ;; __@d2=yellow Still to come__
@@ -146,15 +153,15 @@ stack @v1 max=200 Year 1: the job should make $200,000
 stack @v2 max=200 Year 2: the job should make only $100,000
 - @v2a green 60 __@v2b $60,000__ ;; 60% earned
 - @v2 (hatch) 40
-note @est A change in estimate ;; The whole effect lands __@e3* in the current year__. Year 1 __@e4 stays as it was__.
+note @est A change in estimate: __@e2 a cumulative catch-up__ ;; The whole effect lands __@e3* in the current year__. Year 1 __@e4 stays as it was__.
 --- @wrn
 # Two ways to get Year 2 __@ti4=yellow wrong__
-table The mistake | It gives | Year 2's revenue
-- @m1 Measure __@m1b=yellow Year 2 alone__ | $300,000 ÷ $900,000 | $333,333
-- @m2 Divide by __@m2b=yellow the old estimate__ | $540,000 ÷ $800,000 | $375,000
+table The mistake | The math | Year 2's revenue
+- @m1 Measure __@m1b=yellow Year 2 alone__ | 33.3% of the price | $333,333
+- @m2 Divide by __@m2b=yellow the old estimate__ | 67.5% of the price, // less $300,000 | $375,000
 ```
 
-In Year 2, Kodiak spends another $300,000. But steel costs more now, so the rest of the job will, too. [ti1] Start again from the beginning, with what you know today. A year ago, [old] Kodiak had spent $240,000, and it expected $560,000 more. [t] Now, [c] costs so far are [cb] $540,000. [d] Then there's [d2] the cost still to come, [db] $360,000. [ex] The exam often gives you [ex2] that number, and not the total. Add the two, and the whole job will cost [tb] $900,000. [p] So the clinic is [pb] 60% done, [r] and revenue so far should be [rb] $600,000. [l] Year 1 already recorded [lb] $300,000 of it, [y] so [ti5] Year 2 gets [yb] the other $300,000. [two] Kodiak built just as much as it did in Year 1. But it cost $300,000 to earn that $300,000, [zero] so Year 2 has [zero2] [ti2] no profit at all. [why] Where did it go? [v1] In Year 1, the whole job was going to make $200,000. [v1a] Kodiak was 30% done, so it recorded [v1b] $60,000. [v2] Now the job will make only $100,000. [v2a] It's 60% done, and that's [v2b] $60,000 again, which it [ti3] already has. [est] This is a change in estimate, so the whole effect lands [e3] in the current year, and Year 1 [e4] isn't restated. [wrn] Two [ti4] mistakes to watch for. [m1] One is to measure [m1b] Year 2 on its own. [m2] The other is to divide by [m2b] the old $800,000.
+In Year 2, Kodiak [sp] spends another [spb] $300,000. But steel [ti6] costs more now, [sp2] so the rest of the job [sp2b] will, too. [agn] [ti1] Start again from the beginning, with what you know today. A year ago, [old] Kodiak had spent $240,000, and it expected [old2] $560,000 more. [t] Now, [c] costs so far are [cb] $540,000. [d] Then there's [d2] the cost still to come, [db] $360,000. [ex] The exam often gives you [ex2] that number, and not the total. Add the two, and the whole job will cost [tb] $900,000. [p] So the clinic is [pb] 60% done, [r] and revenue so far should be [rb] $600,000. [l] Year 1 already recorded [lb] $300,000 of it, [y] so [ti5] Year 2 gets [yb] the other $300,000. [two] Kodiak built just as much as it did in Year 1. But it cost $300,000 to earn that $300,000, [zero] so Year 2 has [zero2] [ti2] no profit at all. [why] Where did it go? [v1] In Year 1, the whole job was going to make $200,000. [v1a] Kodiak was 30% done, so it recorded [v1b] $60,000. [v2] Now the job will make only $100,000. [v2a] It's 60% done, and that's [v2b] $60,000 again, which it [ti3] already has. [est] This is a change in estimate, and it gets [e2] a cumulative catch-up. The whole effect lands [e3] in the current year, and Year 1 [e4] isn't restated. [wrn] Two [ti4] mistakes to watch for. [m1] One is to measure [m1b] Year 2 on its own. [m2] The other is to divide by [m2b] the old $800,000.
 
 ## What goes on the balance sheet (balance)
 
@@ -277,7 +284,7 @@ text @bq Its commercial revenue comes // "at the point in time when the aircraft
 small Boeing's Form 10-K for 2025
 ```
 
-What if a promise fails all three tests? Then all the revenue comes on the day that [ti1] control passes, and these are the signs of it. [s1] The seller has [s1b] a right to be paid. [s2] The customer has [s2b] legal title. [s3] The customer has [s3b] possession of the goods, [s4] and [s4b] the risks and rewards of owning them. [s5] And the customer has [s5b] accepted them. [boq] [ti2] That last one matters to Boeing. [bq] Its commercial revenue comes when the plane is finished, and [bql] accepted by the customer.
+What if a promise fails all three tests? Then all the revenue comes on the day that [ti1] control passes, and these are the signs of it. [s1] The seller has [s1b] a right to be paid. [s2] The customer has [s2b] legal title. [s3] The customer has [s3b] possession of the goods, [s4] and [s4b] the risks and rewards of owning them. [s5] And the customer has [s5b] accepted them. They're signs, so you may not see all five. [boq] [ti2] The last one matters to Boeing. [bq] Its commercial revenue comes when the plane is finished, and [bql] accepted by the customer.
 
 ## When nobody has signed yet (accept)
 

@@ -54,6 +54,7 @@ table It sells stock |
 - (total) @s4 Cash received | ((@s4b $200,000))
 --- @two
 # Par goes to one account, and __@ti2 the rest goes to another__
+text @c0 Par is a legal amount, and __@c0b=yellow not what a share is worth__
 stack max=200000 10,000 shares at $20: $200,000
 - @c1 gray 50000 __@c1b $50,000__ ;; Common stock: par
 - @c2 green 150000 __@c2b $150,000__ ;; APIC: everything above par
@@ -84,7 +85,7 @@ list plain
 - @l3 So it __@l3b=yellow* records nothing__
 ```
 
-This is Bear Co., which makes kayaks, and [ti1] it needs cash. [s1] So it sells 10,000 new shares [s2] for [s2b] $20 each. [s3] Each one also has a par value, of [s3b] $5. [s4] In all, that brings in [s4b] $200,000. [two] Now, what's par? It's a legal amount, written in the company's charter. It has nothing to do with what the stock is worth. [c1] But it decides the split. $5 a share, or [c1b] $50,000, goes in common stock. [c2] The other [c2b] $150,000 goes in [ti2] APIC. [c3] There's [c3b] no revenue and no gain, because this money came from the owners. [jr] So the entry has [ti3] two credits. [d1] Debit [d1b] cash, because it came in. [d2] Credit [d2b] common stock for the par, [d3] and credit [d3b] APIC for the rest. [bal] Look at the balance sheet, before and after. [o1] [o1b] Cash goes up [o1c] by $200,000. [o2] So does equity, with $50,000 more [o2b] in common stock [o3] and $150,000 more [o3b] in APIC. [o5] The total goes from $1,450,000 to [o5b] $1,650,000, so [ti5] both sides grow. [o4] And [o4b] retained earnings doesn't move, because selling stock isn't a way to earn income. [later] A month later, the stock is trading [ti4] at $35. What does Bear record? [l1] Those sales are from [l1b] one owner to another. [l2] Bear [l2b] doesn't get any of that money, [l3] so it [l3b] records nothing.
+This is Bear Co., which makes kayaks, and [ti1] it needs cash. [s1] So it sells 10,000 new shares [s2] for [s2b] $20 each. [s3] Each one also has a par value, of [s3b] $5. [s4] In all, that brings in [s4b] $200,000. [two] Now, what's par? [c0] It's a legal amount, written in the company's charter. It has [c0b] nothing to do with what the stock is worth. [c1] But it decides the split. $5 a share, or [c1b] $50,000, goes in common stock. [c2] The other [c2b] $150,000 goes in [ti2] APIC. [c3] There's [c3b] no revenue and no gain, because this money came from the owners. [jr] So the entry has [ti3] two credits. [d1] Debit [d1b] cash, because it came in. [d2] Credit [d2b] common stock for the par, [d3] and credit [d3b] APIC for the rest. [bal] Look at the balance sheet, before and after. [o1] [o1b] Cash goes up [o1c] by $200,000. [o2] So does equity, with $50,000 more [o2b] in common stock [o3] and $150,000 more [o3b] in APIC. [o5] The total goes from $1,450,000 to [o5b] $1,650,000, so [ti5] both sides grow. [o4] And [o4b] retained earnings doesn't move, because selling stock isn't a way to earn income. [later] A month later, the stock is trading [ti4] at $35. What does Bear record? [l1] Those sales are from [l1b] one owner to another. [l2] Bear [l2b] doesn't get any of that money, [l3] so it [l3b] records nothing.
 
 ## What if there's no par? (kinds)
 
@@ -109,7 +110,7 @@ text @t3 In thousands, that rounds to __@t3b* $6__
 small Our math, from Airbnb's Forms 10-K for 2020 and 2021
 ```
 
-Some stock doesn't have a par value, so let's sell the same shares two more ways. [k1] With a par of $5, [k1b] $50,000 went in common stock. [k2] Now say that there's no par, but there is a stated value. That [ti1] works just like par. At $4 a share, [k2b] $40,000 goes in common stock. [nopar] And what if there's no par, and no stated value? [k3] Then [ti3] there's nothing to split, so [k3b] all of it goes in common stock. [k4] The line moves, but [k4b] total equity doesn't. [tiny] That's what happened at Airbnb. Its par value is [ti2] a hundredth of a cent. [t1] Take 55 million shares, times [t1b] that tiny amount, [t2] and you get [t2b] $5,500. [t3] The statement rounds to thousands, so it says [t3b] 6.
+Some stock doesn't have a par value, so let's sell the same shares two more ways. [k1] With a par of $5, [k1b] $50,000 went in common stock. [k2] Now say that there's no par, but there is a stated value. That [ti1] works just like par. At $4 a share, [k2b] $40,000 goes in common stock. [nopar] And what if there's no par, and no stated value? [k3] Then [ti3] there's nothing to split, so [k3b] all of it goes in common stock. [k4] The line moves, but [k4b] total equity doesn't. [tiny] Now you can see what happened at Airbnb. Its par value is [ti2] a hundredth of a cent. [t1] Take 55 million shares, times [t1b] that tiny amount, [t2] and you get [t2b] $5,500. [t3] The statement rounds to thousands, so it says [t3b] 6.
 
 ## Selling stock costs money (fees)
 
@@ -132,11 +133,11 @@ journal Sells 10,000 shares, after $25,000 of costs
 # What if Bear Co. __@ti3 expensed it__?
 table | Right | Wrong
 - @w1 Income before tax | No effect | __@w1b=yellow $25,000 too low__
-- @w2 APIC from this sale | $125,000 | @w2+0.4 $150,000
+- @w2 APIC from this sale | $125,000 | ((@w2b=black $150,000))
 text @w3 The bill for the yearly audit is different: // __@w3b that one is an expense__, stock sale or not
 ```
 
-Selling stock isn't free. Say the bankers and lawyers [ti1] take $25,000, [f1] so Bear keeps only [f1b] $175,000. [f2] That's a cost of [f2b] raising money from owners. It didn't help to sell any kayaks. [f3] So it comes out of [f3b] APIC, and not out of income. [fj] Do the entry again. [j1] Cash is [j1b] 175,000. [j2] Common stock is [j2b] still 50,000, because par doesn't change. [j3] So APIC [ti2] starts at [j3b] 125,000. [wrong] What if Bear [ti3] expensed those costs by mistake? [w1] Its income would be [w1b] $25,000 too low, [w2] and APIC would be too high by the same amount. [w3] Watch out for the bill for the yearly audit. Bear pays for an audit whether or not it sells stock, so [w3b] that one is an expense.
+Selling stock isn't free. Say the bankers and lawyers [ti1] take $25,000, [f1] so Bear keeps only [f1b] $175,000. [f2] That's a cost of [f2b] raising money from owners. It didn't help to sell any kayaks. [f3] So it comes out of [f3b] APIC, and not out of income. [fj] Do the entry again. [j1] Cash is [j1b] 175,000. [j2] Common stock is [j2b] still 50,000, because par doesn't change. [j3] So APIC [ti2] starts at [j3b] 125,000. [wrong] What if Bear [ti3] expensed those costs by mistake? [w1] Its income would be [w1b] $25,000 too low, [w2] and APIC would be [w2b] too high by the same amount. [w3] Watch out for the bill for the yearly audit. Bear pays for an audit whether or not it sells stock, so [w3b] that one is an expense.
 
 ## Two kinds of stock, one price (package)
 
@@ -146,9 +147,9 @@ Selling stock isn't free. Say the bankers and lawyers [ti1] take $25,000, [f1] s
 image stock-bundle 1:1 w=480
 [right]
 table By themselves | Fair value | Share
-- @p1 4,000 common at $30 | $120,000 | @p1b ((@p1c 60%))
-- @p2 1,000 preferred at $80 | 80,000 | @p2b ((@p2c=black 40%))
-- (total) @p3 Together | $200,000 | 100%
+- @p1 4,000 common at $30 | ((@p1a=black $120,000)) | @p1b ((@p1c 60%))
+- @p2 1,000 preferred at $80 | ((@p2a=black 80,000)) | @p2b ((@p2c=black 40%))
+- (total) @p3 Together | ((@p3a=black $200,000)) | 100%
 --- @prop
 # But the buyers paid only __@ti2 $180,000__
 stack max=180000 Both prices are known
@@ -163,7 +164,7 @@ stack max=180000 Only the common's price is known
 note @q6 The incremental method ;; The other kind gets __@q6b* the remainder__
 --- @pj
 # Then each kind __@ti4 splits into par and APIC__
-journal Both kinds, by the proportional method
+journal Both kinds, by __@n4b the proportional method__
 - @n4 Dr Cash | 180,000
 - @n5 Cr Preferred stock, $50 par | ((@n5b=black 50,000))
 - @n5 Cr APIC, preferred | __@n5c 22,000__
@@ -171,7 +172,7 @@ journal Both kinds, by the proportional method
 - @n6 Cr APIC, common | __@n6c 88,000__
 ```
 
-Sometimes a company sells common and preferred stock [ti1] together, for one price. [p1] Say 4,000 shares of common, which now trades at $30, are worth $120,000. [p2] And 1,000 shares of preferred, at $80, are worth $80,000. [p3] Together, that's $200,000, so the common is [p1b] [p1c] 60% of it, and the preferred is [p2b] [p2c] 40%. [prop] But the buyers paid only [ti2] $180,000 for the whole package. [q1] So give the common 60% of that, which is [q1b] $108,000, [q2] and the preferred 40%, or [q2b] $72,000. [q5] That's the proportional method, because it follows [q5b] the fair values. [inc] What if [ti3] only the common has a known price? [q3] Then it gets [q3b] all $120,000 of its fair value, [q4] and the preferred gets the [q4b] $60,000 that's left. [q6] That's the incremental method. One kind gets its fair value, and the other gets [q6b] the remainder. [pj] Whichever one you use, you're not done. [ti4] Each kind still splits into par and APIC. [n4] Take the proportional method. [n5] The preferred has a par of $50, so $50,000 of its 72,000 [n5b] is par, and [n5c] 22,000 is APIC. [n6] The common has $20,000 [n6b] of par, and [n6c] 88,000 of APIC.
+Sometimes a company sells common and preferred stock [ti1] together, for one price. [p1] Say 4,000 shares of common, which now trades at $30, are worth [p1a] $120,000. [p2] And 1,000 shares of preferred, at $80, are worth [p2a] $80,000. [p3] Together, that's [p3a] $200,000, so the common is [p1b] [p1c] 60% of it, and the preferred is [p2b] [p2c] 40%. [prop] But the buyers paid only [ti2] $180,000 for the whole package. [q1] So give the common 60% of that, which is [q1b] $108,000, [q2] and the preferred 40%, or [q2b] $72,000. [q5] That's the proportional method, because it follows [q5b] the fair values. [inc] What if [ti3] only the common has a known price? [q3] Then it gets [q3b] all $120,000 of its fair value, [q4] and the preferred gets the [q4b] $60,000 that's left. [q6] That's the incremental method. One kind gets its fair value, and the other gets [q6b] the remainder. [pj] Whichever one you use, you're not done. [ti4] Each kind still splits into par and APIC. [n4] Take [n4b] the proportional method. [n5] The preferred has a par of $50, so $50,000 of its 72,000 [n5b] is par, and [n5c] 22,000 is APIC. [n6] The common has $20,000 [n6b] of par, and [n6c] 88,000 of APIC.
 
 ## Paying for a building with stock (swap)
 
@@ -220,7 +221,7 @@ image shares-for-lawyer 1:1 w=480
 table What is the work worth? |
 - @g1 The lawyer's bill | __@g1b=yellow $14,000__
 - @g2 500 shares at $30 | ((@g2b $15,000))
-note @g3 Stock for services ;; Use the fair value of __@g3b* the shares__, // on the grant date
+note @g3 __@g3a Stock for services__ ;; Use the fair value of __@g3b* the shares__, // on the grant date
 --- @gj
 # So the expense is __@ti2 $15,000__
 journal Pays for legal work in stock
@@ -229,7 +230,7 @@ journal Pays for legal work in stock
 - @i3 Cr APIC | __@i3b 12,500__
 ```
 
-Next, Bear pays a lawyer with stock. [g1] The bill is [g1b] $14,000, and the lawyer agrees to [ti1] take 500 shares. [g2] At $30 each, those are worth [g2b] $15,000. This time, you don't get to choose. [g3] When a company pays somebody who isn't an employee in stock, it uses the fair value of [g3b] the shares, on the grant date. [gj] So the expense is [ti2] $15,000, and not $14,000. [i1] Debit [i1b] legal expense, because Bear used the work. [i2] The par on 500 shares is [i2b] $2,500, [i3] and the other [i3b] $12,500 is APIC.
+Next, Bear pays a lawyer with stock. [g1] The bill is [g1b] $14,000, and the lawyer agrees to [ti1] take 500 shares. [g2] At $30 each, those are worth [g2b] $15,000. This time, you don't get to choose. [g3] When a company [g3a] pays somebody who isn't an employee in stock, it uses the fair value of [g3b] the shares, on the grant date. [gj] So the expense is [ti2] $15,000, and not $14,000. [i1] Debit [i1b] legal expense, because Bear used the work. [i2] The par on 500 shares is [i2b] $2,500, [i3] and the other [i3b] $12,500 is APIC.
 
 ## A promise to buy shares (promise)
 
@@ -280,7 +281,7 @@ An investor can also promise to pay later. That's called a stock subscription. S
 image stake 1:1 w=440
 [right]
 table 25,000 new shares go to others | Before | After
-- One owner's shares | 10,000 | 10,000
+- @y7 One owner's shares | ((@y7a=black 10,000)) | 10,000
 - @y7 All the shares | 100,000 | @y8 125,000
 - (total) @y7 The owner's part | ((@y7b=black 10%)) | @y8 ((@y8b 8%))
 text @y9 A __@y9b* preemptive right__ lets owners keep their percentage
@@ -289,13 +290,13 @@ text @y9 A __@y9b* preemptive right__ lets owners keep their percentage
 [left 38]
 image first-ticket 1:1 w=480
 [right]
-table 10,000 rights to buy at $25 | What Bear Co. records
+table __@u0 10,000 rights__ to buy at $25 | What Bear Co. records
 - @u1 Hands them out | __@u1b=yellow Only a memo__
 - @u2 8,000 are used | @u2+0.4 __@u2b $200,000__ of stock, // like any other sale
 - @u3 2,000 expire | @u3+0.4 __@u3b Nothing__
 ```
 
-Why would an owner care who gets the new shares? [y7] Say that somebody has 10,000 of a company's 100,000 shares, or [y7b] 10%. [y8] If 25,000 new shares go to other people, that's only [y8b] 8%. So [ti3] it shrinks. [y9] Some companies give owners [y9b] a preemptive right, which lets them keep their percentage. [offer] A company can also hand out stock rights, so [ti1] its own holders can buy new shares at a set price. Say Bear hands out 10,000 of them, at $25. [u1] Nobody has paid yet, so that takes [u1b] only a memo. [u2] If 8,000 of them get used, it's an ordinary sale at $25, for [u2b] $200,000. [u3] And if the last 2,000 expire, there's [u3b] nothing to record.
+Why would an owner care who gets the new shares? [y7] Say that somebody has [y7a] 10,000 of a company's 100,000 shares, or [y7b] 10%. [y8] If 25,000 new shares go to other people, that's only [y8b] 8%. So [ti3] it shrinks. [y9] Some companies give owners [y9b] a preemptive right, which lets them keep their percentage. [offer] A company can also hand out stock rights, so [ti1] its own holders can buy new shares at a set price. Say Bear hands out [u0] 10,000 of them, at $25. [u1] Nobody has paid yet, so that takes [u1b] only a memo. [u2] If 8,000 of them get used, it's an ordinary sale at $25, for [u2b] $200,000. [u3] And if the last 2,000 expire, there's [u3b] nothing to record.
 
 ## Three ways to count shares (counts)
 

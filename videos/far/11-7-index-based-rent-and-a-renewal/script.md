@@ -27,7 +27,7 @@ image blast-freezer 1:1 w=500
 big @f1 Halden Cold Chain // installs $1,400,000 of freezers
 list plain
 - @f2 They __@f2+0.6=yellow can't be moved__ without a big cost
-- @f3 So it will __@f3+0.8* renew its lease__
+- @f3 So now it __@f3+0.6* expects to renew__
 --- @tw
 # The debt nearly __@ti3 doubles in a day__
 columns h=400 $
@@ -298,7 +298,7 @@ text @z3 The liability __@z3+0.4* isn't measured again__
 image realtor 1:1 w=480
 [right]
 table Day one | Amount
-- @z4 Lease liability at the start | $1,339,532
+- @z4 Five payments, as before | $1,339,532
 - @z5 Commission to sign the lease | 12,000
 - (total) @z6 Right-of-use asset | ((@z6+0.8 $1,351,532))
 --- @lg
@@ -319,7 +319,7 @@ eq @o5 11 months + 6 months = ((@o5b=black 17 months))
 text @o6 Over 12, so __@o6+0.7=yellow record the lease__
 ```
 
-Now, what if there were [ti1] no freezers? Then the plan to leave after Year 5 wouldn't change, and only the index would move. [z1] The planned cost would still be $300,000, [z2] and the other $18,000 would be an expense of Year 3. [z3] The liability isn't measured again. [cm] What if Halden [ti2] paid a commission of $12,000 to get the lease? [z4] The liability would stay the same, [z5] and you'd add the $12,000 [z6] to the asset. It would be $1,351,532. [lg] And what if it paid for [ti3] legal advice before it signed? [z7] That's an expense. [z8] You pay a commission only if you sign, [z9] but you pay for advice with or without a lease. [mo] Last, what if the forklifts [ti4] stayed longer? If the extension were reasonably certain, [o5] it would be 11 months, plus six, [o5b] or 17. [o6] That's over 12, so Halden would record that lease, too.
+Now, what if there were [ti1] no freezers? Then the plan to leave after Year 5 wouldn't change, and only the index would move. [z1] The planned cost would still be $300,000, [z2] and the other $18,000 would be an expense of Year 3. [z3] The liability isn't measured again. [cm] What if Halden [ti2] paid a commission of $12,000 to get the lease? [z4] The five payments would stay the same, [z5] and you'd add the $12,000 [z6] to the asset. It would be $1,351,532. [lg] And what if it paid for [ti3] legal advice before it signed? [z7] That's an expense. [z8] You pay a commission only if you sign, [z9] but you pay for advice with or without a lease. [mo] Last, what if the forklifts [ti4] stayed longer? If the extension were reasonably certain, [o5] it would be 11 months, plus six, [o5b] or 17. [o6] That's over 12, so Halden would record that lease, too.
 
 ## Six habits for a lease that changes (recap)
 

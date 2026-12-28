@@ -20,14 +20,14 @@ text @q An expense today, or __@q2* an asset__ that you spread over the years?
 # __@ti2 Salesforce__ keeps its commissions as an asset
 logo salesforce
 bridge h=430 max=7.5 $
-- @s0 (start) Start of the year | 4.5
-- @s1 New commissions | ((@s1b +2.8))
-- @s2 Became an expense | ((@s2b=black -2.2))
-- @s3 (total) End of the year | ((@s3b 5.1))
+- @s0 (start) Start of the year | ((@s0b=black 4.45))
+- @s1 New commissions | ((@s1b +2.81))
+- @s2 Became an expense | ((@s2b=black -2.20))
+- @s3 (total) End of the year | ((@s3b 5.06))
 small In billions. Salesforce's Form 10-K for fiscal 2026
 ```
 
-When a company wins a new contract, it often has [ti1] to spend money before it earns any. [h1] It pays the salesperson [h1b] a commission. [h2] And it spends money [h2b] getting ready to do the work. [q] So is that an expense today, or is it [q2] an asset that you spread over the years ahead? The answer can move a lot of profit from one year to another. Look at [sf] [ti2] Salesforce, which sells software by subscription. [s0] It started its 2026 fiscal year with $4.5 billion of sales commissions on its balance sheet. [s1] During the year, it added [s1b] $2.8 billion, [s2] and [s2b] $2.2 billion became an expense. [s3] So at the end, about [s3b] $5.1 billion was still waiting to be one. [title] In this video, we'll see what happens to [obtain] the cost of winning a contract, and [fulfill] the cost of getting ready for it. Then we'll work out [years] how many years to use, and [books] put it all in the books. We'll look at [wrong] three mistakes, [shortcut] one shortcut, and [impair] what happens when a customer is in trouble.
+When a company wins a new contract, it often has [ti1] to spend money before it earns any. [h1] It pays the salesperson [h1b] a commission. [h2] And it spends money [h2b] getting ready to do the work. [q] So is that an expense today, or is it [q2] an asset that you spread over the years ahead? The answer can move a lot of profit from one year to another. Look at [sf] [ti2] Salesforce, which sells software by subscription. [s0] It started its 2026 fiscal year with [s0b] $4.45 billion of sales commissions on its balance sheet. [s1] During the year, it added [s1b] $2.81 billion, [s2] and [s2b] $2.2 billion became an expense. [s3] So at the end, about [s3b] $5.06 billion was still waiting to be one. [title] In this video, we'll see what happens to [obtain] the cost of winning a contract, and [fulfill] the cost of getting ready for it. Then we'll work out [years] how many years to use, and [books] put it all in the books. We'll look at [wrong] three mistakes, [shortcut] one shortcut, and [impair] what happens when a customer is in trouble.
 
 ## What if you had lost? (obtain)
 
@@ -194,9 +194,19 @@ columns h=430 $
 - @dn3 Year 3 | 48000
 - @dn3+0.4 Year 4 | 32000
 - @dn3+0.8 Year 5 | 16000
+- @dn4 Year 6 | ((@dn4b=black 0))
+--- @vs
+# These costs are not __@ti5=yellow a contract asset__
+buckets h=200
+- @v1 ![builder] A contract asset
+  - @v1b Work done, and __@v1c not billed yet__
+  - @v1d It turns __@v1e* into cash__
+- @v2 ![receipts] The costs of a contract
+  - @v2b Money that is __@v2c already spent__
+  - @v2d It turns __@v2e=yellow into an expense__
 ```
 
-Let's put Year 1 in the books. First, [ti1] Bear spends the money. [e1] Debit [e1b] contract acquisition costs for the commission. [e2] Debit [e2b] contract fulfillment costs for the setup. Those are both assets. [e3] The bid goes straight to [e3b] an expense, [e4] and [e4b] the cash goes out. [am] The customer gets the same service all six years, so at the end of the year, [ti2] one sixth of each asset becomes an expense. [m1] That's [m1b] $6,000 of the commission, [m2] and [m2b] $10,000 of the setup. The credits go straight to [m3] [m3b] the two [m4] [m4b] assets. [wh] So after one year, where did [ti3] the $108,000 go? [w1] [w1b] $28,000 is on the income statement. [w3] That's the $12,000 bid, and [w4] one year of the assets. [w2] The other [w2b] $80,000 is still on the balance sheet. [dn] And from there, the asset goes down [ti4] by $16,000 a year. [dn1] It's [dn1b] $80,000 after Year 1, [dn2] [dn2b] $64,000 after Year 2, [dn3] and at the end of Year 6, there's nothing left.
+Let's put Year 1 in the books. First, [ti1] Bear spends the money. [e1] Debit [e1b] contract acquisition costs for the commission. [e2] Debit [e2b] contract fulfillment costs for the setup. Those are both assets. [e3] The bid goes straight to [e3b] an expense, [e4] and [e4b] the cash goes out. [am] The customer gets the same service all six years, so at the end of the year, [ti2] one sixth of each asset becomes an expense. [m1] That's [m1b] $6,000 of the commission, [m2] and [m2b] $10,000 of the setup. The credits go straight to [m3] [m3b] the two [m4] [m4b] assets. [wh] So after one year, where did [ti3] the $108,000 go? [w1] [w1b] $28,000 is on the income statement. [w3] That's the $12,000 bid, and [w4] one year of the assets. [w2] The other [w2b] $80,000 is still on the balance sheet. [dn] And from there, the asset goes down [ti4] by $16,000 a year. [dn1] It's [dn1b] $80,000 after Year 1, [dn2] [dn2b] $64,000 after Year 2, [dn3] and at the end of Year 6, there's [dn4] [dn4b] nothing left. [vs] And don't mix up the names. These costs aren't [ti5] a contract asset. [v1] That's [v1b] work you've done, [v1c] but can't bill for yet, [v1d] so it turns [v1e] into cash. [v2] These costs are [v2b] money that you've [v2c] already spent, [v2d] so they turn [v2e] into an expense.
 
 ## Three ways to get it wrong (wrong)
 
@@ -211,11 +221,11 @@ columns h=430 $
 # What each one does to __@ti2 Year 1's profit__
 table The mistake | Expense | Profit is
 - @f1 Expense all $108,000 | $108,000 | __@f1b=yellow $80,000 too low__
-- @f2 Forget the renewal, $96,000 ÷ 3 | 44,000 | __@f2b=yellow $16,000 too low__
+- @f2 Forget the renewal, $32,000 + $12,000 | 44,000 | __@f2b=yellow $16,000 too low__
 - @f3 Make the bid an asset, $108,000 ÷ 6 | 18,000 | __@f3b=yellow $10,000 too high__
 ```
 
-There are [ti1] three easy ways to get this wrong. [r1] Year 1's expense should be [r1b] $28,000. [r2] Say that somebody expenses the whole [r2b] $108,000. [r3] Somebody else remembers the assets, but uses three years, so the expense is [r3b] $44,000. [r4] And a third person makes the bid an asset, too, and gets [r4b] $18,000. [fx] So what happens to [ti2] the profit? [f1] The first one makes it [f1b] $80,000 too low. [f2] The second makes it [f2b] $16,000 too low. [f3] And the third makes it [f3b] $10,000 too high. In every one of them, the later years are wrong, too.
+There are [ti1] three easy ways to get this wrong. [r1] Year 1's expense should be [r1b] $28,000. [r2] Say that somebody expenses the whole [r2b] $108,000. [r3] Somebody else remembers the assets, but uses three years. That's $32,000, and with the bid, [r3b] $44,000. [r4] And a third person makes the bid an asset, too, and gets [r4b] $18,000. [fx] So what happens to [ti2] the profit? [f1] The first one makes it [f1b] $80,000 too low. [f2] The second makes it [f2b] $16,000 too low. [f3] And the third makes it [f3b] $10,000 too high. In every one of them, the later years are wrong, too.
 
 ## One shortcut (shortcut)
 
@@ -269,7 +279,7 @@ journal December 31, Year 2
 text @n3 $40,000 is left for __@n3b four more years__: __@n4* $10,000 a year__
 ```
 
-Now go to the end of Year 2. The big customer is in trouble, and it [ti1] cuts its staff. [i0] There are fewer people to pay, [i01] so there's [i01b] less work for Bear, [i02] and [i02b] less money coming in. [i03] Can Bear still [i03b] recover the asset? [i1] It expects to collect another [i1b] $200,000 from this customer. [i2] But doing that work will cost [i2b] $160,000. [i3] So only [i3b] $40,000 is left [ti3] to cover the asset. [i4] The books still say [i4b] $64,000. [i5] The difference is an impairment loss of [i5b] $24,000. [en] In the books, [n1] debit [n1b] the loss, [n2] and credit [n2b] the contract costs. And what if the customer hires everybody back next year? Under US GAAP, you [ti2] never write the asset back up. [n3] The $40,000 that's left goes over [n3b] the last four years, [n4] $10,000 a year.
+Now go to the end of Year 2. The big customer is in trouble, and it [ti1] cuts its staff. [i0] There are fewer people to pay, [i01] so there's [i01b] less work for Bear, [i02] and [i02b] less money coming in. [i03] Can Bear still [i03b] recover the asset? [i1] It expects to collect another [i1b] $200,000 from this customer. [i2] But doing that work will cost [i2b] $160,000. [i3] So only [i3b] $40,000 is left [ti3] to cover the asset. [i4] The books still say [i4b] $64,000. [i5] The difference is an impairment loss of [i5b] $24,000. [en] In the books, [n1] debit [n1b] the loss, [n2] and credit [n2b] the contract costs. And what if the customer hires everybody back next year? Under U.S. GAAP, you [ti2] never write the asset back up. [n3] The $40,000 that's left goes over [n3b] the last four years, [n4] $10,000 a year.
 
 ## The whole thing on one screen (recap)
 

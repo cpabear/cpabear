@@ -23,15 +23,15 @@ list plain
 --- @ap
 # Apple began __@ti2 as a partnership__
 logo apple
-stack max=100 The shares in the agreement of April 1, 1976
+stack max=100 Three partners split the company, April 1, 1976
 - @jo gray 45 __@jo1 45%__ ;; Steve Jobs
 - @wo gray 45 __@wo1 45%__ ;; Steve Wozniak
 - @wa green 10 __@wa1 10%__ ;; Ronald Wayne
 text @so The split is whatever __@so1* the partners agree on__
-small Christie's, lot 242, January 23, 2026
+small Christie's, lot 242, January 23, 2026, and Sotheby's, lot 241, December 13, 2011
 ```
 
-A partnership is [pt] a business with [tw] two or more owners, who run it together [tw1] for profit. [no] It has [no1] no shares of stock. Instead, [ca] each owner has [ca1] a capital account. It's [ti1] an account of their own, and it shows how much of the business is theirs. [ap] Apple began [ti2] as a partnership. On April 1, 1976, three people signed an agreement. [jo] Steve Jobs had [jo1] 45%, [wo] and so did [wo1] Steve Wozniak. [wa] Ronald Wayne had [wa1] 10%. [so] The shares don't have to be equal. The split is whatever [so1] the partners agree on. [title] In this video, we'll look at [capital] those accounts, and at what happens when [formation bonus] partners put in cash, a building, or a skill. Then we'll divide a year's income [agreement layers] by the agreement, first in a good year, and then in [short] a bad one. After that come [loan] loans from partners, [twists] two changes that the exam likes, and [close] closing the year.
+A partnership is [pt] a business with [tw] two or more owners, who run it together [tw1] for profit. [no] It has [no1] no shares of stock. Instead, [ca] each owner has [ca1] a capital account. It's [ti1] an account of their own, and it shows how much of the business is theirs. [ap] Apple began [ti2] as a partnership. On April 1, 1976, three people signed an agreement. [jo] Steve Jobs had [jo1] 45% of the company, [wo] and so did [wo1] Steve Wozniak. [wa] Ronald Wayne had [wa1] 10%. [so] The split doesn't have to be equal. It's whatever [so1] the partners agree on. [title] In this video, we'll look at [capital] those accounts, and at what happens when [formation bonus] partners put in cash, a building, or a skill. Then we'll divide a year's income [agreement layers] by the agreement, first in a good year, and then in [short] a bad one. After that come [loan] loans from partners, [twists] two changes that the exam likes, and [close] closing the year.
 
 ## One account for each owner (capital)
 
@@ -65,11 +65,11 @@ list plain
 # Who has to pay __@ti4 the debts__?
 table The owners | Liability for the debts | Their accounts
 - @l1 General partners | __@l1b=yellow Unlimited__ | Capital accounts
-- @l2 Owners of an LLC | Limited | __@l2b* The same__
+- @l2 Members of an LLC | Limited | __@l2b* The same__
 small @l2 An LLC is a limited liability company. This one is taxed as a partnership.
 ```
 
-Let's follow a small one. [ma] Marco and [ta] Tara [ti1] own a bakery together, [den] called Den Partners. [ma1] Two owners, so it has [ma2] two capital accounts. [mv] What moves [ti2] a capital account? [up] It goes [up1] up with [u1] what the partner [u1b] puts in, and [u2] with a share of [u2b] the income. [dn] It goes [dn1] down with [d1] what the partner [d1b] takes out, and [d2] with a share of [d2b] any loss. [vs] There's another difference from a regular corporation. [t1] A partnership files a tax return, but it pays [t1b] no federal income tax. [t2] The income passes through, and [t2b] the partners pay [ti3] the tax. [t3] So the partnership has [t3b] no income tax expense. [lia] And what if the business can't pay [ti4] its debts? [l1] A general partner has [l1b] unlimited liability. [l2] The owners of an LLC don't. But if the LLC is taxed as a partnership, its accounts and its entries are [l2b] the same.
+Let's follow a small one. [ma] Marco and [ta] Tara [ti1] own a bakery together, [den] called Den Partners. [ma1] Two owners, so it has [ma2] two capital accounts. [mv] What moves [ti2] a capital account? [up] It goes [up1] up with [u1] what the partner [u1b] puts in, and [u2] with a share of [u2b] the income. [dn] It goes [dn1] down with [d1] what the partner [d1b] takes out, and [d2] with a share of [d2b] any loss. [vs] There's another difference from a regular corporation. [t1] A partnership files a tax return, but it pays [t1b] no federal income tax. [t2] The income passes through, and [t2b] the partners pay [ti3] the tax. [t3] So the partnership has [t3b] no income tax expense. [lia] And what if the business can't pay [ti4] its debts? [l1] A general partner has [l1b] unlimited liability. [l2] The owners of an LLC, who are called members, don't. But if the LLC is taxed as a partnership, its accounts and its entries are [l2b] the same.
 
 ## Putting in cash, or a building (formation)
 
@@ -232,17 +232,10 @@ table Layer | Marco | Tara | Total
 - @a1 Interest, 10% | 20,000 | 10,000 | 30,000
 - @a2 The rest, 60:40 | ((@a3 (12,000))) | ((@a4 (8,000))) | ((@a2b (20,000)))
 - @a5 (double) Share of income | ((@a5b $28,000)) | ((@a6 $62,000)) | $90,000
---- @w
-# Do not __@ti3=yellow* cut the allowances__
-[left 38]
-image scissors 1:1 w=420
-[right]
-list plain
-- @w1 Salary and interest // are given out __@w1b* in full__
-- @w2 __@w2b The last layer__ // makes it fit
+text @a1 Salary and interest are given out __@w1* in full__, every time
 ```
 
-Now the version that catches people. Say that the bakery earns only [n1] [n1b] $90,000. [n2] The salaries and the interest add up to [n2b] $110,000, so there's [ti1] not enough. [n3] The bakery is [n3b] $20,000 short. What do you do? [sch] [a1] You still give out the salaries and the interest, as if nothing had happened. [a2] Then the last layer is [ti2] negative, [a2b] negative $20,000. Split it 60 to 40, like any other remainder. [a3] Marco loses $12,000 of it, and [a4] Tara loses $8,000. [a5] So Marco ends up with [a5b] $28,000, and Tara with [a6] $62,000. [w] The mistake is to stop early, and [ti3] cut the allowances down to $90,000. [w1] They're given out [w1b] in full, every time. [w2] It's [w2b] the last layer that makes the total fit.
+Now the version that catches people. Say that the bakery earns only [n1] [n1b] $90,000. [n2] The salaries and the interest add up to [n2b] $110,000, so there's [ti1] not enough. [n3] The bakery is [n3b] $20,000 short. What do you do? [sch] The mistake is to cut the allowances down to $90,000. [a1] Give out the salaries and the interest [w1] in full, as if nothing had happened. [a2] Then the last layer is [ti2] negative, [a2b] negative $20,000. Split it 60 to 40, like any other remainder. [a3] Marco loses $12,000 of it, and [a4] Tara loses $8,000. [a5] So Marco ends up with [a5b] $28,000, and Tara with [a6] $62,000. The last layer makes the total fit.
 
 ## Interest that is an expense (loan)
 
@@ -271,24 +264,9 @@ statement Den Partners ;; The bottom of the income statement | Year 1
 - @n2 __@n2b Interest expense__, 5% of $60,000 | (3,000)
 - @n3 (double) Net income | ((@n3b $140,000))
 text @n4 No __@n4b=yellow* salary allowances__ here
---- @gs
-# Goldman Sachs __@ti4 was a partnership__ until 1999
-logo goldman-sachs
-columns h=430 max=3 $
-- (legend) gray Net earnings for 1998, in billions
-- @g1 As a partnership | ((@g1b 2.4))
-- @g2 As if a corporation | ((@g2b=black 1.3))
-small Goldman Sachs' prospectus, May 3, 1999
---- @wh
-# Two reasons __@ti5 for the difference__
-logo goldman-sachs
-cards h=250
-- @y1 ![wallet] What the partners took home // was __@y1b* not an expense__
-- @y2 ![tax-return] The partners paid // __@y2b* their own income tax__
-small @y1 There were others, too
 ```
 
-We've been saying salary and interest, as if they were [ti1] costs. [k1] In this agreement, they're not. [k1b] They're only steps in [k1c] dividing net income, [k1d] so neither one is [k1e] an expense. [k2] A loan from a partner [ti2] is different. [k2a] Say that in January, Marco also lends the bakery [k2b] $60,000, at 5%. [k3] His loan is [k3b] a liability, not capital, [k4] and the interest is [k4b] an expense. [is] On the income statement, [n1] the bakery has $143,000 before that interest. [n2] Take off [n2b] $3,000 for Marco's loan, [n3] and net income is [n3b] $140,000. [ti3] That's the number you divide. [n4] And you won't find the [n4b] salary allowances anywhere on this page. [gs] That can make a partnership's net income look big. Goldman Sachs [ti4] was a partnership until May 1999. [g1] For 1998, it reported [g1b] $2.4 billion. [g2] It also estimated the same year as if it had been a corporation, and got [g2b] $1.3 billion. [wh] You already know two of the reasons [ti5] for the difference. [y1] What the partners took home [y1b] hadn't been an expense. [y2] And the partners paid [y2b] income tax on their shares themselves.
+We've been saying salary and interest, as if they were [ti1] costs. [k1] In this agreement, they're not. [k1b] They're only steps in [k1c] dividing net income, [k1d] so neither one is [k1e] an expense. [k2] A loan from a partner [ti2] is different. [k2a] Say that in January, Marco also lends the bakery [k2b] $60,000, at 5%. [k3] His loan is [k3b] a liability, not capital, [k4] and the interest is [k4b] an expense. [is] On the income statement, [n1] the bakery has $143,000 before that interest. [n2] Take off [n2b] $3,000 for Marco's loan, [n3] and net income is [n3b] $140,000. [ti3] That's the number you divide. [n4] And you won't find the [n4b] salary allowances anywhere on this page.
 
 ## Two changes the exam likes (twists)
 
@@ -316,9 +294,10 @@ eq @f $140,000 × 0.25 ÷ 1.25 | @f2 = __@f3* $28,000__
 stack max=140 Net income of $140,000
 - @rest gray 112 __@rest1 $112,000__ ;; Net income after the bonus
 - @bb green 28 __@bb1 $28,000__ ;; Tara's bonus, 25% of $112,000
+text @nx The bonus is __@nx1=yellow* not an expense__
 ```
 
-Two other terms come up a lot. The first is interest on [ti1] the average balance, instead of the balance on January 1. [a] Say that Marco has [a1] $200,000 in the business until [b0] [b0b] July 1, and then he puts in $40,000 more. [b] That makes [b1] $240,000. [w] Weight each balance by its months, [w2] and the average is [w3] $220,000. [x] At 10%, [x2] his interest is [x3] $22,000. [bon] The second is a bonus for the partner who runs the business. Say that Tara [ti2] gets one: [bo1] 25% of net income [bo2] after the bonus. [wr] So it isn't just 25% of $140,000. That would be measured [wr1] before the bonus. [f0] [f] Multiply by 0.25, and then divide by [ti3] one plus the rate, 1.25. [f2] The bonus is [f3] $28,000. [rest] Check it. [rest1] $112,000 is left after the bonus, [bb] and 25% of that is [bb1] $28,000. The rest of net income goes through the other layers, as usual.
+Two other terms come up a lot. The first is interest on [ti1] the average balance, instead of the balance on January 1. [a] Say that Marco has [a1] $200,000 in the business until [b0] [b0b] July 1, and then he puts in $40,000 more. [b] That makes [b1] $240,000. [w] Each balance counts for its share of the year, 6 months out of 12, [w2] and the average is [w3] $220,000. [x] At 10%, [x2] his interest is [x3] $22,000. [bon] The second is a bonus for the partner who runs the business. Say that Tara [ti2] gets one: [bo1] 25% of net income [bo2] after the bonus. [wr] So it isn't just 25% of $140,000. That would be measured [wr1] before the bonus. [f0] [f] Multiply by 0.25, and then divide by [ti3] one plus the rate, 1.25. [f2] The bonus is [f3] $28,000. [rest] Check it. [rest1] $112,000 is left after the bonus, [bb] and 25% of that is [bb1] $28,000. [nx] It's one more step in dividing the income, [nx1] not an expense. The rest goes through the other layers.
 
 ## Closing the year (close)
 
@@ -372,4 +351,4 @@ Here it is, from the first day to the last. [r1] When a partner puts something i
 
 ## Where to go next (outro)
 
-So when you see a partnership, don't look for shares of stock. Read the agreement, and follow each partner's account. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, a new partner joins the bakery, another one leaves, and in the end, the whole partnership shuts down. [date] See you there.
+So when you see a partnership, don't look for shares of stock. Read the agreement, and follow each partner's account. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, a new partner joins the bakery, a partner leaves, and in the end, the whole business closes. [date] See you there.

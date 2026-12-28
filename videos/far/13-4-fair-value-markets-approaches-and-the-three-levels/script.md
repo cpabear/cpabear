@@ -1,173 +1,302 @@
 ---
 number: 13.4
 title: Fair value: markets, approaches, and the three levels
-subtitle: Whose price counts, in which market, and how sure you can be
+subtitle: Whose price counts, and how sure the number is
 bear: painting
+voice: Rob
+spoken: shine
 links: Fair Value Measurement: the chapter, practice questions, and simulations
 ---
 
-## What is a barrel worth? (hook)
+## What fair value is (hook)
 
 ```screen
-# What is this barrel of honey worth?
-columns h=430 $
-- @dump gray Dump it tonight | 60
-- @sell gray Sell it the usual way | 110
-- @buy gray Buy another one | 118
-- @use gray Use it ourselves | 125
-text @ans! Start with **the usual way: $110**
-```
-
-It's December 31, and Bear Co. has a warehouse full of honey that it has to measure at fair value. So what's one barrel worth? [dump] If Bear had to get rid of it tonight, it could get $60. [sell] If it took its time, and sold the honey the way it always does, $110. [buy] To buy another barrel just like it, Bear would pay $118. [use] And if Bear used it in its own candy, it figures the barrel is worth $125. Four honest numbers, and only one of them is a fair value. [ans] It's the $110, or at least, that's where you start. [title] In this video, you'll learn whose price counts, in which market, and how sure you can be about it.
-
-## Three words that rule out the rest (means)
-
-```screen
-# Fair value is what others would pay you
-text @def The price to **sell** an asset, in an **orderly** sale, // between **market participants**
-table The price | Per barrel | <Why not?
-- @p1 To buy another one | $118 | < Not a selling price
-- @p2 To dump it tonight | 60 | < Not orderly
-- @p3 To use it ourselves | 125 | < Only Bear's value
-- @p4 (hl@p4) **To sell it the usual way** | **110** | <
-```
-
-[def] Here's the definition, a little shortened. Fair value is the price to sell an asset, in an orderly sale, between market participants, on the day you measure it. Each part throws out one of our numbers. [p1] It's a selling price, so what Bear would pay for a new barrel is out. [p2] The sale is orderly. It has had a normal amount of time on the market. So the price for dumping it tonight is out. [p3] And it's a price between market participants: buyers and sellers who know the market, and have nothing to do with Bear. What Bear plans to do with the honey doesn't matter to them. So that's out, too. [p4] That leaves the $110. It works for a debt, too: it's the price you'd pay to hand the debt to somebody else, not to pay it off.
-
-## Which market? (market)
-
-```screen
-# If there is a principal market, stop there
-[left 50]
-cap Barrels sold a year
-columns h=400
-- @vn green North | 90,000
-- @vs gray South | 30,000
+# Fair value is __@ti1 a price__
+[left 40]
+image market-stall 1:1 w=480
 [right]
-table In the North | Per barrel
-- @q Quoted price | $110
-- @tr Transport | (10)
-- @fv1 (total) Fair value | $100
-small @cm The commission does not come off
---- @none
-# No principal market? Then find the best one
-stack max=110 North: $110 a barrel
-- @northkeep gray 75 $75 ;; Bear keeps
-- @north+3.2 gray 25 $25 ;; Commission
-- @north+1.6 gray 10 $10 ;; Transport
-stack max=110 South: $100 a barrel
-- @southkeep green 80 $80 ;; Bear keeps
-- @south+3.2 gray 5 $5
-- @south+1.6 gray 15 $15 ;; Transport
-eq @fv Fair value: $100 - $15 of transport **= $85,** | not $80
-```
-
-But a barrel of honey can sell in more than one place. So which market do you use? Look for the principal market first. [vn] That's the one with the most volume and activity. In the North, 90,000 barrels are sold in a year. [vs] In the South, it's 30,000. So the North is the principal market, and that's the end of the search. You use its price, even if Bear could do better somewhere else. [q] The price there is $110. [tr] It costs $10 to move a barrel there, and you take that off. Where the honey sits is part of what it is. [fv1] So the fair value is $100. [cm] There's a sales commission, too, but don't take that off. It belongs to the sale, not to the honey. [none] Now say that neither market is the main one. Then you need the most advantageous market. That's where Bear would keep the most, after all of its costs. [north] In the North, it's $110, less $10 of transport, less a $25 commission. [northkeep] Bear keeps $75. [south] In the South, it's only $100, less $15, less a $5 commission. [southkeep] Bear keeps $80. So the South wins, even with a lower price. But watch the last step. The commission helped you choose the market, and now its job is done. [fv] The fair value is $100, less the $15 of transport. That's $85, not $80.
-
-## Bear's plans don't count (plans)
-
-```screen
-# Bear's own plans do not count
-[left 50]
-cap What the land would sell for
-columns h=380 $
-- @wh gray As a warehouse | 800,000
-- @homes green As home sites | 1,200,000
-text @hb Its **highest and best use**
+list plain
+- @a1 What you would get // __@a1b* if you sold it today__
+- @a2 __@a2b Not__ what you paid
+- @a3 __@a3b Not__ what it is worth to you
+--- @goo
+# Alphabet owns __@ti2 part of SpaceX__
+logo google
+[left 40]
+image rocket 1:1 w=480
 [right]
-cap @sh Listed shares
-eq @sh+0.6 50,000 × $40 | @sh2 **= $2,000,000**
-list x
-- @block No discount for a big block
-- @lock None for a lock-up // that Bear agreed to
+list plain
+- @g1 SpaceX was private: // __@g1b=yellow no market price__
+- @g2 Then it __@g2b went public__
+- @g3 June 30, 2026: __@g3b* $94.1 billion__, // at the market's price
+small Alphabet is Google's parent company. Alphabet's Form 10-Q for the second quarter of 2026.
 ```
 
-The same idea answers two other questions. Take the land under Bear's warehouse. [wh] As a warehouse, it would sell for $800,000. [homes] But the zoning allows homes, and builders would pay $1.2 million, even after the cost of clearing it. Bear plans to keep the warehouse. It doesn't matter. The fair value is $1.2 million. [hb] That's called the highest and best use. It has to be physically possible, legal, and financially feasible, and it's only for nonfinancial assets, like land. [sh] Now some shares. Bear holds 50,000 of them, and they closed at $40. [sh2] That's $2 million. [block] You can't take a discount just because the block is so big that selling it would push the price down. [lock] And you can't take one just because Bear signed an agreement not to sell for 180 days. Those facts are about Bear. They aren't about the shares.
+Fair value sounds like an opinion, but it's [ti1] a price. [a1] It's what you'd get [a1b] if you sold something today. [a2] It's [a2b] not what you paid for it. [a3] And it's [a3b] not what it's worth to you. [goo] Sometimes anybody can look up that price, and sometimes nobody can. Google's parent company, Alphabet, has seen both. It owns [ti2] part of SpaceX. [g1] For years, SpaceX was a private company, so there was [g1b] no market price for its shares. [g2] Then it [g2b] went public. [g3] And at the end of June 2026, Alphabet reported [g3b] $94.1 billion of SpaceX shares, at the price in the market. [title] In this video, we'll see [means] what the definition says, and [first] when the price you paid isn't fair value. Then, [market] which market's price do you use, and [plans] do your own plans count? After that, [ways] three ways to get a number, and [levels] three levels that say how sure it is. Last, [debt] the fair value of a debt.
 
-## Three ways to get to a number (approaches)
+## The price to sell (means)
 
 ```screen
-# Three approaches to one bottling machine
-table What it looks at | <The numbers | Fair value
-- @mk **Market** ;; What similar machines sell for | < | $52,000
-- @co **Cost** ;; What it takes to replace it | < $90,000 - $30,000 - $10,000 | @co2 50,000
-- @in **Income** ;; What it will bring in, in today's money | < $12,500 × 3.99271 | @in2 49,909
-text @avg Do not just average them. Choose the amount that **represents it best**.
-small @chg A new technique is a change in estimate, so do not restate
+# One barrel has __@ti1 four prices__
+[left 36]
+image syrup-barrels 1:1 w=440
+[right]
+columns h=390 $ max=125
+- @b1 gray Sold today, in a rush | ((@b1b=black 60))
+- @b2 green Sold in the market | ((@b2b 100))
+- @b3 gray Bought | ((@b3b=black 118))
+- @b4 gray Used in its own candy | ((@b4b=black 125))
+text @b5 Fair value: __@b5b* $100__
+--- @def
+# Three parts of __@ti2 the definition__
+buckets h=200
+- @d1 ![signpost] __@d1b Exit price__
+  - @d2 To sell, __@d2b* not to buy__
+- @d3 ![calendar] __@d3b Orderly__
+  - @d4 There is __@d4b* no rush__
+- @d5 ![two-clients] __@d5b Market participants__
+  - @d6 What __@d6b* other buyers__ would think
 ```
 
-Honey has a price that you can look up. A used bottling machine doesn't. So there are three approaches. [mk] The market approach looks at what similar machines sell for. Say that's $52,000. [co] The cost approach asks what it would take to replace it. A new one is $90,000. Take off $30,000 for wear, and $10,000 because newer machines do more. [co2] That's $50,000. [in] The income approach asks how much cash it'll bring in, and discounts that to today. $12,500 a year for five years, at the 8% that the market would use, [in2] comes to $49,909. They won't match exactly, and they don't have to. [avg] But you don't just average them. You choose the amount in that range that represents fair value best. [chg] And if you change to a new technique next year because it gives you a better answer, that's a change in estimate. You don't go back and restate.
+Bear Co. makes maple syrup, and it has one barrel left at year-end. That barrel has [ti1] four prices. [b1] If Bear had to sell it today, in a rush, it would get [b1b] $60. [b2] If it took the normal time, it would get [b2b] $100. [b3] To buy one like it, Bear would pay [b3b] $118. [b4] And in its own candy, the syrup would be worth [b4b] $125. [b5] Fair value is [b5b] $100. [def] Why that one? Look at [ti2] the definition. [d1] It's [d1b] an exit price, [d2] so it's the price to sell, [d2b] not to buy. [d3] The sale is [d3b] orderly, [d4] which means there's [d4b] no rush. [d5] And it's what [d5b] market participants would use. [d6] Those are [d6b] other buyers and sellers, who know the market and don't have to trade. So Bear's plan for candy doesn't count.
 
-## The three levels (levels)
+## When you paid a different price (first)
 
 ```screen
-# How sure can you be?
+# The price paid is __@ti1 usually fair value__, but maybe not here
+cards h=230
+- @f1 ![handover] A __@f1b related__ party
+- @f2 ![quick-sale] A __@f2b forced__ seller
+- @f3 ![contract] __@f3b More__ in the deal
+- @f4 ![signpost] Another __@f4b market__
+--- @bon
+# Bear Co. buys a bond from __@ti2 a seller in trouble__
+[left 38]
+image bond 1:1 w=450
+[right]
+stack max=50000 What the bond is worth
+- @h1 gray 45000 __@h1b $45,000__ ;; Paid
+- @h2 green 5000 __@h2b* $5,000__ ;; Gain
+text @h3 Fair value is still // __@h3b* what an orderly sale would bring__
+```
+
+When you buy something, what you paid is [ti1] usually its fair value. But there are four times when it may not be. [f1] You bought it from [f1b] a related party. [f2] Or the seller [f2b] was forced to sell. [f3] Or the price covers [f3b] something else, too, like the cost of making the deal. [f4] Or you bought it in [f4b] a different market from the one where you'd sell it. [bon] Say that Bear buys a bond from [ti2] a seller in trouble, who needs cash that day. [h1] It pays [h1b] $45,000. In an orderly sale, the bond would bring $50,000. [h3] So its fair value is [h3b] $50,000, whatever Bear paid. [h2] If the bond has to be reported at fair value, the other [h2b] $5,000 is a gain in earnings, on the first day.
+
+## Which market's price? (market)
+
+```screen
+# The syrup trades in __@ti1 two markets__
+table One barrel | North | South
+- @p1 Price | $110 | $100
+- @p2 Moving it there | (10) | (15)
+- @p3 Commission | (25) | (5)
+- @p4 (total) What Bear Co. keeps | ((@p4b=black $75)) | ((@p4c=black $80))
+--- @big
+# Use __@ti2 the principal market__ first
+columns h=400 max=90000
+- @v1 green North: barrels sold in a year | 90000
+- @v2 gray South: barrels sold in a year | 30000
+text @v3 The most trading, __@v3b=yellow* even if another market pays you more__
+--- @nor
+# In the North, a barrel is worth __@ti3 $100__
+bridge h=440 $
+- @n1 (start) Price | 110
+- @n2 Moving it | -10
+- @n3 (total) Fair value | ((@n3b 100))
+text @n4 The $25 commission __@n4b=yellow* does not come off__
+--- @non
+# What if there is __@ti4 no principal market__?
+[left 40]
+image signpost 1:1 w=460
+[right]
+list plain
+- @o1 Then use the __@o1b* most advantageous__ one
+- @o2 After all the costs: // $75 in the North, __@o2b $80 in the South__
+- @o3 Fair value: $100 - $15 = __@o3b* $85__
+- @o4 __@o4b=yellow Not $80__
+```
+
+Now, which price? Bear can sell its syrup in [ti1] two markets. [p1] A barrel brings $110 in the North, and $100 in the South. [p2] It costs $10 or $15 to move it there. [p3] And the commission is $25, or $5. [p4] So Bear keeps [p4b] $75 in the North, and [p4c] $80 in the South. [big] The South looks better. But first, ask if there's [ti2] a principal market. That's the one with the most trading. [v1] The North sells 90,000 barrels a year, [v2] and the South sells 30,000. [v3] So use the North, [v3b] even though the South would leave Bear with more. [nor] [n1] Start with the North's price, $110. [n2] Take off the $10 to move it, because where the barrel is belongs to the barrel. [n3] That's [n3b] [ti3] $100, the number we started with. [n4] But the commission [n4b] doesn't come off. It's a cost of the sale, and it says nothing about the syrup. [non] Now change one fact. Say that [ti4] neither one is the principal market. [o1] Then use the [o1b] most advantageous market, where Bear keeps the most. [o2] Here, all the costs count, so it's [o2b] the South. [o3] But once you've picked it, fair value is $100 minus $15, or [o3b] $85. [o4] It's [o4b] not $80. The commission helps you pick the market, and then you leave it out.
+
+## Do your own plans count? (plans)
+
+```screen
+# Land is worth __@ti1 its best use__
+buckets h=250
+- @l1 ![warehouse] Bear Co. keeps a warehouse on it
+  - @l2 Worth __@l2b $800,000__
+- @l3 ![home-sites] Others would build homes
+  - @l4 Worth __@l4b* $1,200,000__
+--- @hig
+# This is the __@ti3 highest and best use__
+[left 40]
+image home-sites 1:1 w=490
+[right]
+list ticks
+- (v@l5) @l5 It is physically __@l5b possible__
+- (v@l6) @l6 It is __@l6b legal__
+- (v@l7) @l7 It is __@l7b worth the money__
+text @l8 Only for land, buildings, equipment, // and other __@l8b* nonfinancial__ assets
+--- @blo
+# Shares: __@ti2 price times quantity__
+[left 40]
+image shares 1:1 w=460
+[right]
+eq @s1 50,000 shares × $40 | @s2 = __@s2b* **$2,000,000**__
+list plain
+- @s3 Too many to sell at once? // __@s3b=yellow No discount__
+- @s4 Bear Co. promised not to sell yet? // __@s4b=yellow No discount__
+```
+
+Bear's plans didn't count for the syrup. They don't count for land, either. [l1] Bear has a warehouse on some land. [l2] As a warehouse site, it's worth [l2b] $800,000. [l3] But other buyers would build homes there, [l4] and pay [l4b] $1,200,000. So [ti1] its best use sets the fair value, even if Bear never moves. [hig] That's called [ti3] the highest and best use. [l5] It has to be physically [l5b] possible. [l6] It has to be [l6b] legal, so a town that doesn't allow homes there changes the answer. [l7] And it has to be [l7b] worth the money. [l8] This is only for [l8b] nonfinancial assets, like land, buildings, and equipment. [blo] For shares, it's simpler: [ti2] price times quantity. [s1] Bear has 50,000 shares of a listed company, at $40. [s2] That's [s2b] $2 million. [s3] What if that's too many to sell at once? [s3b] No discount, because that's about Bear, not about the shares. [s4] What if Bear signed a promise not to sell for 180 days? [s4b] No discount for that, either.
+
+## Three ways to get a number (ways)
+
+```screen
+# If nobody quotes a price, there are __@ti1 three approaches__
+buckets h=210
+- @w1 ![exchange] __@w1b Market__
+  - @w2 What do __@w2b* similar ones__ sell for?
+- @w3 ![syrup-filler] __@w3b Cost__
+  - @w4 What would it cost // __@w4b* to replace__?
+- @w5 ![cash] __@w5b Income__
+  - @w6 What will it __@w6b* bring in__, // in today's money?
+--- @cos
+# Bear Co.'s bottling machine, by __@ti2 the cost approach__
+bridge h=440 $
+- @c1 (start) A new one | 90000
+- @c2 Worn out | -30000
+- @c3 Out of date | -10000
+- @c4 (total) Fair value | ((@c4b 50000))
+--- @thr
+# Three approaches, __@ti3 three answers__
+table One bottling machine | How | Result
+- @x1 Market | Similar machines were just sold | $52,000
+- @x2 Cost | $90,000 - $30,000 - $10,000 | $50,000
+- @x3 Income | $12,500 a year for 5 years, at 8% | __@x3b $49,909__
+--- @pic
+# Which one __@ti4 do you use__?
+[left 38]
+image syrup-filler 1:1 w=470
+[right]
+list plain
+- @x4 __@x4b=yellow* Not__ a simple average
+- @x5 The number that __@x5b* fits the machine best__
+- @x6 A new approach next year? // __@x6b A change in estimate__
+```
+
+What if nobody quotes a price? Then there are [ti1] three approaches. [w1] The [w1b] market approach asks what [w2] [w2b] similar ones sell for. [w3] The [w3b] cost approach asks what it would cost [w4] [w4b] to replace, in the shape it's in. [w5] And the [w5b] income approach asks what it will [w6] [w6b] bring in, in today's money. [cos] Take Bear's bottling machine, and start with [ti2] the cost approach. [c1] A new one is $90,000. [c2] This one is partly worn out, so take off $30,000. [c3] It's also out of date, so take off $10,000. [c4] That leaves [c4b] $50,000. [thr] The other two give [ti3] different answers. [x1] Similar machines were just sold for $52,000. [x2] The cost approach said $50,000. [x3] And if it brings in $12,500 a year for five years, that's worth [x3b] $49,909 today, at 8%. [pic] So which one [ti4] do you use? [x4] It's [x4b] not a simple average. [x5] Look at how good the data is, and pick the number in that range that [x5b] fits the machine best. [x6] And if a different approach works better next year, that's [x6b] a change in estimate, so it only goes forward.
+
+## Three levels (levels)
+
+```screen
+# The level says __@ti1 where the inputs come from__
 svg h=470
-<g data-at="one"><path d="M330 0L330 0L440 150L220 150Z" style="fill:var(--tint)" /><text x="330" y="116" text-anchor="middle" font-weight="500">1</text><text x="740" y="74" font-weight="500">Level 1: the price itself</text><text x="740" y="122">Quoted for the identical item, in an active market</text></g>
-<g data-at="two"><path d="M216 156L444 156L550 300L110 300Z" style="fill:var(--track)" /><text x="330" y="266" text-anchor="middle" font-weight="500">2</text><text x="740" y="224" font-weight="500">Level 2: something else you can look up</text><text x="740" y="272">A similar item, a quiet market, or a yield curve</text></g>
-<g data-at="three"><path d="M106 306L554 306L660 450L0 450Z" style="fill:var(--line)" /><text x="330" y="416" text-anchor="middle" font-weight="500">3</text><text x="740" y="374" font-weight="500">Level 3: the company's own assumptions</text><text x="740" y="422">Its forecasts, which nobody else can check</text></g>
+<g data-at="one"><path d="M330 0L330 0L440 150L220 150Z" style="fill:var(--tint)" /><text x="330" y="116" text-anchor="middle" font-weight="500">1</text><text x="740" y="74" font-weight="500" hl="oneb">Level 1: the quoted price</text><text x="740" y="122">For the identical item, in an active market</text></g>
+<g data-at="two"><path d="M216 156L444 156L550 300L110 300Z" style="fill:var(--track)" /><text x="330" y="266" text-anchor="middle" font-weight="500">2</text><text x="740" y="224" font-weight="500" hl="twob">Level 2: other market data</text><text x="740" y="272">Similar items, quiet markets, interest rates</text></g>
+<g data-at="three"><path d="M106 306L554 306L660 450L0 450Z" style="fill:var(--line)" /><text x="330" y="416" text-anchor="middle" font-weight="500">3</text><text x="740" y="374" font-weight="500" hl="threeb">Level 3: your own assumptions</text><text x="740" y="422">Forecasts that nobody can look up</text></g>
+--- @tra
+# Travelers has bonds __@ti2 at all three levels__
+logo travelers
+table December 31, 2025 | Fair value | Level
+- @t1 U.S. Treasury bonds | $3.9 billion | __@t1b All Level 1__
+- @t2 Bonds of states and cities | $31.4 billion | __@t2b All Level 2__
+- @t3 A few corporate and other bonds | $0.3 billion | __@t3b* Level 3__
+small Some of its bonds. Travelers' Form 10-K for 2025.
 --- @mix
-# The weakest input that matters sets the level
-table Bear discounts the cash flows from a license | Level
-- @i1 Treasury yield curve | 2
-- @i2 Credit spread seen in the market | 2
-- @i3 (hl@low) Bear's own sales forecast | 3
-text @whole The whole measurement is **Level 3**
-small @minor If the forecast hardly changed the answer, it would be Level 2
+# The __@ti3 lowest level that matters__ wins
+table What Bear Co. used to value a license | Level
+- @i1 Interest rates on Treasury bonds | 2
+- @i2 A credit spread from the market | 2
+- @i3 Bear Co.'s own sales forecast | ((@i3b=black 3))
+- @i4 (total) The whole number | ((@i4b 3))
+--- @spa
+# SpaceX's shares moved __@ti4 to Level 1__
+logo google
+[left 38]
+image rocket 1:1 w=450
+[right]
+list plain
+- @r7 While it was private: // __@r7b Level 2 or Level 3__
+- @r8 Now, a market quotes the price: // __@r8b* Level 1__
+- @r9 Even with "short-term restrictions // __@r9b=line on the ability to sell__"
+small Alphabet's Form 10-Q for the second quarter of 2026
+--- @nav
+# A hedge fund may have __@ti5 no level at all__
+[left 38]
+image locked-files 1:1 w=440
+[right]
+list plain
+- @q1 Nobody quotes __@q1b a price for the fund__
+- @q2 So you may use its __@q2b* net asset value (NAV)__ per share
+- @q3 Then it is __@q3b=yellow outside the three levels__
 ```
 
-Now, a reader wants to know how solid that number is. So every fair value gets a level, and the level is about the inputs. [one] Level 1 is the best you can have: a quoted price, for the identical item, in an active market, with no adjustments. [two] Level 2 is anything else that you can observe. The price of a similar item. The price of the same item in a market that isn't active. Or interest rates and yield curves. [three] And Level 3 is what nobody outside can see: the company's own assumptions about what the market would use. [mix] Most models mix them. Say that Bear values a license by discounting its cash flows. [i1] It uses the Treasury yield curve, [i2] and a credit spread that anybody can look up. Those are both Level 2. [i3] But the cash flows come from Bear's own sales forecast, and that's Level 3. [low] So what's the whole thing? Take the lowest level among the inputs that are significant. [whole] The forecast is significant, so it's all Level 3. [minor] If it hardly made a difference, the measurement would stay in Level 2. So don't let the approach fool you. A discounted cash flow can be either one. Look at what went into it.
+So how sure is the number? That's what the three levels are for. They tell you [ti1] where the inputs came from. [one] Level 1 is [oneb] the quoted price, for the identical item, in an active market. You use it as it is. [two] Level 2 is [twob] other data from the market. It could be the price of a similar item, or a market that isn't active, or interest rates. [three] Level 3 is [threeb] your own assumptions, like a forecast. That one needs the most disclosure. [tra] Travelers, the insurance company, has bonds [ti2] at all three. [t1] Its U.S. Treasury bonds are [t1b] all Level 1, because they trade all day. [t2] Its bonds from states and cities are [t2b] all Level 2. Most of those don't trade often, so they're priced from similar ones. [t3] And a few of its other bonds are [t3b] Level 3. That doesn't mean they're bad. [mix] But what if you mix them? Bear values a license from its future cash flows. [i1] It uses Treasury rates, [i2] and a credit spread from the market. Those are both Level 2. [i3] But the cash flows are its own forecast, and that's [i3b] Level 3. The forecast matters a lot, [i4] so [i4b] the whole number is Level 3. [ti3] The lowest level that's significant wins. So the approach doesn't set the level. The inputs do. [spa] That's why Alphabet's SpaceX shares moved. [r7] While SpaceX was private, shares like that were in [r7b] Level 2 or Level 3. [r8] Now a market quotes the price, so they're in [ti4] [r8b] Level 1. [r9] And that's true even though most of them had, quote, "short-term restrictions [r9b] on the ability to sell." [nav] One group has [ti5] no level. [q1] Some funds, like hedge funds, have [q1b] no quoted price. [q2] You may use the fund's [q2b] net asset value per share instead, [q3] and then it stays [q3b] outside the three levels.
 
-## Name the level (sort)
+## The fair value of a debt (debt)
 
 ```screen
-# Which level?
-table Measured at fair value | Level
-- @s1 Listed shares, at the closing price | @m1! **1**
-- @s2 An interest rate swap, from a yield curve | @m2! **2**
-- @s3 A private company, from Bear's own forecast | @m3! **3**
-- @s4 A hedge fund, at net asset value per share | @m4! **None**
+# For a debt, __@ti1 look at the other side__
+[left 40]
+image bond-sale 1:1 w=490
+[right]
+list plain
+- @j1 What you would pay someone // __@j1b to take the debt over__
+- @j2 That __@j2b hardly ever happens__
+- @j3 So ask what the holder // __@j3b* could sell it for__
+--- @own
+# Bear Co.'s bonds __@ti4 trade at 96__
+[left 38]
+image bond 1:1 w=450
+[right]
+list plain
+- @k1 Bear Co. owes __@k1b $1,000,000__ on its bonds
+- @k2 Investors pay __@k2b 96%__ of that
+- @k3 Fair value: __@k3b* $960,000__
+- @k4 To pay them off early: 102%. // __@k4b=yellow Not used__
+--- @opt
+# A company can choose __@ti2 the fair value option__
+[left 40]
+image loan 1:1 w=460
+[right]
+list plain
+- @m3 For __@m3b one item__ at a time
+- @m5 Usually __@m5b* on the first day__
+- @m4 __@m4b=yellow* No going back__
+--- @ent
+# Bear Co.'s $400,000 note is now __@ti5 worth $385,000__
+journal At year-end
+- @m1 Dr __@m1b Notes payable__ | 15,000
+- @m2 Cr __@m2b Unrealized gain__ | 15,000
+text @m6 On the balance sheet: __@m6b* $385,000__
+--- @oci
+# __@ti3 Why__ did the note lose value?
+buckets h=210
+- @u1 ![share-price] Interest rates went up
+  - @u2 The gain is in __@u2b* net income__
+- @u3 ![covered-eyes] Bear Co.'s own credit got worse
+  - @u4 Other comprehensive income (OCI)
+  - @u5 __@u5b=yellow* Not net income__
 ```
 
-Try these. Say the level before I do. [s1] Shares, at their closing price on the New York Stock Exchange. [pause 1.5] [m1] Level 1. [s2] An interest rate swap, valued with a yield curve. [pause 1.5] [m2] Level 2. You can look up the curve. [s3] A private company, valued with Bear's own forecast. [pause 1.5] [m3] Level 3. [s4] And a share of a hedge fund, at the fund's net asset value per share. [pause 1.5] [m4] That's a trick question. When you use net asset value as the shortcut, it isn't in any level.
+Debts have a fair value, too. [j1] It's what you'd pay somebody [j1b] to take the debt over. [j2] That [j2b] hardly ever happens. So [ti1] look at the other side. [j3] What could the person who holds it [j3b] sell it for? [own] [k1] Bear owes [k1b] $1 million on its bonds. [k2] Investors [ti4] trade them [k2b] at 96% of that, [k3] so the fair value is [k3b] $960,000. [k4] Bear would have to pay 102% to retire them early, but that's [k4b] not used here. [opt] Most debts aren't reported at fair value. But a company can choose to, with [ti2] the fair value option. [m3] It chooses for [m3b] one item at a time, [m5] usually [m5b] on the day it first records it. [m4] And there's [m4b] no going back. [ent] Bear chose it for a $400,000 note. At year-end, the note is [ti5] worth $385,000. [m1] Debit [m1b] the note, because it's worth less now. [m2] And credit [m2b] a gain, because Bear owes less, at today's value. [m6] The balance sheet shows [m6b] $385,000. [oci] Now ask [ti3] why the value dropped. [u1] If market interest rates went up, [u2] the gain is in [u2b] net income. [u3] But what if Bear's own credit got worse? Then it would have a gain because it's in trouble. [u4] So that part goes in OCI, other comprehensive income, [u5] and [u5b] not in net income.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Fair value in four steps
+# Fair value
 recap
-- @r1 What price? | @r1b To sell, in an orderly sale
-- @r2 Which market? | @r2b The principal one, // or else the most advantageous
-- @r3 Which costs come off? | @r3b Transport, never the commission
-- @r4 Which level? | @r4b The lowest significant input
+- @r1 :tag: The price | To sell, in an __@r1b* orderly__ sale
+- @r2 :map-pin: The market | The __@r2b* principal__ one, if there is one
+- @r3 :truck: The costs | Moving it, but __@r3b=yellow* not a commission__
+- @r4 :house: Land and equipment | Their __@r4b* best use__
+- @r5 :layers: The level | The __@r5b* lowest input__ that matters
+- @r6 :trending-down: Your own credit | __@r6b* OCI__
 ```
 
-Here's the whole thing. [r1] What price is it? [r1b] The one to sell, in an orderly sale, to people who have nothing to do with you. [r2] Which market? [r2b] The principal one. If there isn't one, take the most advantageous. [r3] Which costs come off? [r3b] Transport. Never the commission. [r4] And which level? [r4b] The level of the lowest input that's significant.
-
-## Your turn (question)
-
-Now you try one from the book. Polar Co. has 1,000 units of a commodity, and two markets to choose from. Before you touch the costs, decide which market counts. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Polar Co.: $48,000
-[left 48]
-table Per unit | Market X
-- @a1 Quoted price | $50
-- @a2 Transport | (2)
-- @a3 (total) Fair value | $48
-eq @a4 1,000 × $48 **= $48,000**
-[right]
-answers
-- @w1 $45,000 ;; Takes off the commission, too
-- @w2 $47,000 ;; Takes off the wrong cost
-- @a4 $48,000
-- @w3 $55,000 ;; Uses Market Y
-```
-
-Start with the market. X has the most volume and activity, so it's the principal market, and Y is out, even though its price is higher. [a1] The price in X is $50. [a2] Take off the $2 to get the goods there. [a3] That's $48 a unit, [a4] and $48,000 for all 1,000. Now the wrong answers. [w1] $45,000 takes off the transaction costs as well. Those belong to the sale. [w2] $47,000 has the two costs mixed up. It takes off the $3 of transaction costs, and leaves the transport in. [w3] And $55,000 goes to Market Y. Polar would keep more there, $51 a unit against $45. But when there's a principal market, you don't get to shop around.
+Here it is on one screen. [r1] Fair value is the price to sell, in an [r1b] orderly sale. [r2] Use the [r2b] principal market. If there isn't one, use the most advantageous market. [r3] Take off the cost of moving it, but [r3b] not a commission. [r4] Land, buildings, and equipment are measured at their [r4b] best use. [r5] The level is the [r5b] lowest input that's significant. [r6] And with the fair value option on a debt, a change that comes from your own credit goes to [r6b] OCI.
 
 ## Where to go next (outro)
 
-That's fair value. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on the approaches, the levels, and the best use of an asset. [next] In the next video, one company buys another, and two sets of books have to become one. [date] See you there.
+So fair value isn't what you paid, and it isn't what you think. It's what the market would pay you, in an orderly sale, today. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you pick the market, and name the level. [next] In the next video, one company buys another, and two sets of books have to become one. [date] See you there.

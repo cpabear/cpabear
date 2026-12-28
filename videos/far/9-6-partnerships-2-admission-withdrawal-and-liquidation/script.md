@@ -118,7 +118,7 @@ It can go the other way, too. Say that the bakery really [ti1] needs Leo. [b1] H
 eq @i $100,000 ÷ 20% | @i2 = __@i3* $500,000__
 stack @rec max=500 The whole partnership, at Leo's price
 - @rec gray 400 __@rec1 $400,000__ ;; On the books, with Leo's cash
-- @gw green 100 __@gw1* $100,000__ ;; Goodwill, for Marco and Tara
+- @gw green 100 __@gw1* $100,000__ ;; Goodwill, for Marco and Tara, 60:40
 --- @cmp
 # The same deal, __@ti2 two methods__
 table Capital | Bonus | Goodwill
@@ -136,7 +136,7 @@ stack @e3 max=400 The whole partnership, at the old partners' share
 text @ex On the exam: use __@ex1* the method that the question names__
 ```
 
-There's a second method, with goodwill. Go back to Leo paying [ti0] $100,000 for 20%. If that's the price of 20%, what's [ti1] all of it worth? [i] Divide, [i2] and you get [i3] $500,000. [rec] The books show only [rec1] $400,000, with his cash. [gw] So record the other [gw1] $100,000 as goodwill, for the old partners. [cmp] Compare [ti2] the two methods. [g1] With goodwill, Marco ends up with [g1b] $240,000, [g2] and Tara with [g2b] $160,000. [g3] Leo has exactly [g3b] what he paid. [g4] And the total is [g4b] higher. The bonus method only moves capital around, while this one adds an asset. [low] What if he pays less than his share is worth? Then start with [ti3] the old partners. [lp] Say that he pays [lp1] $60,000 for 25%. [e1] Their $300,000 is the other 75%, [e2] so the whole thing is worth [e2b] $400,000. [e3] The books show [e3b] $360,000. [e4] The missing [e4b] $40,000 is goodwill, and it's Leo's. [ex] On the exam, use [ex1] the method that the question names.
+There's a second method, with goodwill. Go back to Leo paying [ti0] $100,000 for 20%. If that's the price of 20%, what's [ti1] all of it worth? [i] Divide, [i2] and you get [i3] $500,000. [rec] The books show only [rec1] $400,000, with his cash. [gw] So record the other [gw1] $100,000 as goodwill, and split it between the old partners, by the profit ratio. [cmp] Compare [ti2] the two methods. [g1] With goodwill, Marco ends up with [g1b] $240,000, [g2] and Tara with [g2b] $160,000. [g3] Leo has exactly [g3b] what he paid. [g4] And the total is [g4b] higher. The bonus method only moves capital around, while this one adds an asset. [low] What if he pays less than his share is worth? Then start with [ti3] the old partners. [lp] Say that he pays [lp1] $60,000 for 25%. [e1] Their $300,000 is the other 75%, [e2] so the whole thing is worth [e2b] $400,000. [e3] The books show [e3b] $360,000. [e4] The missing [e4b] $40,000 is goodwill, and it's Leo's. [ex] On the exam, use [ex1] the method that the question names.
 
 ## Update the old values first (revalue)
 
@@ -157,7 +157,7 @@ table Capital | Before | Gain | After
 text @th Then bring Leo in, __@th1* with the new balances__
 ```
 
-Before anybody joins, look for assets that are worth [ti1] more than the books say, or less. [v1] Say that the building is worth [v1b] $270,000 today, [v2] and it's on the books at $220,000. [v3] That's a gain of [v3b] $50,000. [who] It happened before Leo got here, so it [ti2] isn't his. Write up the building first, and split the gain by the old profit ratio. [g1] Marco gets [g1b] $30,000, for a balance of [g1c] $210,000, [g2] and Tara gets [g2b] $20,000, for [g2c] $140,000. [th] Then bring Leo in, [th1] with the new balances.
+Before anybody joins, look for assets that are worth [ti1] more than the books say, or less. [v1] Say that the building is worth [v1b] $270,000 today, [v2] and it's on the books at $220,000. [v3] That's a gain of [v3b] $50,000. [who] It happened before Leo got here, so it [ti2] isn't his. So the partners often agree to write up the building first, and split the gain by the old profit ratio. [g1] Marco gets [g1b] $30,000, for a balance of [g1c] $210,000, [g2] and Tara gets [g2b] $20,000, for [g2c] $140,000. [th] Then bring Leo in, [th1] with the new balances.
 
 ## When a partner leaves (leave)
 
@@ -191,6 +191,7 @@ journal Leo leaves
 - @d2 Dr __@d2b=yellow Marco, capital__ | 10,000
 - @d3 Dr __@d3b=yellow Tara, capital__ | 6,000
 - @d4 Cr __@d4b Cash__ | 66,000
+text @ls If he took less than $50,000: a bonus __@ls1* to Marco and Tara__
 --- @gm
 # Or __@ti5 record goodwill__ first
 eq @x1 $16,000 ÷ 20% | @x2 = __@x2b* $80,000 of goodwill__
@@ -200,7 +201,7 @@ table | Capital | Goodwill | After
 - @y2 Leo, 20% | 50,000 | __@y2b 16,000__ | ((@y2c $66,000))
 ```
 
-A few years later, there are [ti1] three partners. [a1] Marco has $200,000 of capital, and [a1b] 50% of profits and losses. [a2] Tara has $130,000, and [a2b] 30%. [a3] Leo has $50,000, and [a3b] 20%. [go] Now Leo wants [ti2] to leave. [b1] The others agree to pay him [b1b] $66,000. [b2] [b3] That's [b3b] $16,000 more than his capital, so it's a bonus. [sp] And [ti3] the partners who stay pay for it. Leave Leo's 20% out, and their ratio is 50 to 30, or [sp1] 5 to 3. [m1] Marco gives up [m1b] $10,000, [t1] and Tara gives up [t1b] $6,000. [je] In the entry, [d1] debit [d1b] Leo's capital for all of it, so his account [ti4] goes to zero. [d2] Debit [d2b] Marco and [d3] [d3b] Tara for the bonus. [d4] And credit [d4b] cash. If he took less than $50,000, the bonus would go to the two who stay. [gm] With the other method, you [ti5] record goodwill first. [x1] The extra $16,000 is Leo's 20% of it, [x2] so all of it is [x2b] $80,000. [y1] Everybody gets a share. [y2] Leo's is [y2b] $16,000, and that brings his capital to [y2c] $66,000, which is what he's paid.
+A few years later, there are [ti1] three partners. [a1] Marco has $200,000 of capital, and [a1b] 50% of profits and losses. [a2] Tara has $130,000, and [a2b] 30%. [a3] Leo has $50,000, and [a3b] 20%. [go] Now Leo wants [ti2] to leave. [b1] The others agree to pay him [b1b] $66,000. [b2] [b3] That's [b3b] $16,000 more than his capital, so it's a bonus. [sp] And [ti3] the partners who stay pay for it. Leave Leo's 20% out, and their ratio is 50 to 30, or [sp1] 5 to 3. [m1] Marco gives up [m1b] $10,000, [t1] and Tara gives up [t1b] $6,000. [je] In the entry, [d1] debit [d1b] Leo's capital for all of it, so his account [ti4] goes to zero. [d2] Debit [d2b] Marco and [d3] [d3b] Tara for the bonus. [d4] And credit [d4b] cash. [ls] If he took less than $50,000, the bonus would go [ls1] to the two who stay. [gm] With the other method, you [ti5] record goodwill first. [x1] The extra $16,000 is Leo's 20% of it, [x2] so all of it is [x2b] $80,000. [y1] Everybody gets a share. [y2] Leo's is [y2b] $16,000, and that brings his capital to [y2c] $66,000, which is what he's paid.
 
 ## Closing the business (close)
 
@@ -221,6 +222,14 @@ list plain
 - @dw3 It had __@dw3b paid back capital__ // to partners who left
 - @dw4 The court: that was // __@dw4b* not paying a debt__
 small @dw4 In re Dewey & LeBoeuf LLP, U.S. Bankruptcy Court, // Southern District of New York, 2012 and 2014
+--- @bk
+# What the bakery has __@ti6 before the sale__
+stack max=480 On the books: $480,000
+- @o1 gray 460 __@o1b $460,000__ ;; Things to sell
+- @o2 gray 20 $20,000 ;; Cash
+stack @o3 max=480 Who has a claim on it
+- @o3 gray 100 __@o3b $100,000__ ;; Creditors
+- @o4 green 380 __@o4b* $380,000__ ;; The partners' capital
 --- @go
 # The bakery's things sell __@ti3 for $260,000__
 table | Amount
@@ -244,7 +253,7 @@ buckets h=220
   - @x3 Not __@x3b=yellow 50:30:20 again__
 ```
 
-Now say that Leo stays, and all three decide to close the bakery. That's a liquidation, and it has [ti1] four steps. [s1] First, [s1b] sell the assets. [s2] Then divide [s2b] the gain or loss. [s3] Pay [s3b] the creditors. [s4] And [s4b] the partners come last. [dw] This order matters. [dw1] Dewey and LeBoeuf was a big New York law firm, and a partnership. [dw2] It went bankrupt in May 2012. [dw3] Before that, it had [dw3b] paid back capital to partners who left. [dw4] A court held that this [dw4b] wasn't paying a debt. It was handing out equity, and [ti2] creditors come first. [go] Back to the bakery. It has $20,000 of cash, [a1] $460,000 of other assets, and $100,000 of debts. [a2] The other assets sell for only [ti3] [a2b] $260,000. [a3] After the creditors are paid, [a4] there's [a4b] $180,000 for the partners. [sch] Who gets what? Make a schedule for [ti4] each partner. [r1] Start with the capital accounts. [r2] The sale lost [r2b] $200,000, and that's divided 50, 30, 20. [r3] What's left in each account is [r3b] the cash: [r3c] $100,000 for Marco, [r3d] $70,000 for Tara, and [r3e] $10,000 for Leo. [trap] So there are [ti5] two different splits. [x1] [x1b] Gains and losses go by [x1c] the profit ratio. [x2] [x2b] But the last of the cash goes by [x2c] the capital balances. [x3] The classic mistake is to split it [x3b] 50, 30, 20 again.
+Now say that Leo stays, and all three decide to close the bakery. That's a liquidation, and it has [ti1] four steps. [s1] First, [s1b] sell the assets. [s2] Then divide [s2b] the gain or loss. [s3] Pay [s3b] the creditors. [s4] And [s4b] the partners come last. [dw] This order matters. [dw1] Dewey and {LeBoeuf|luh-BUFF} was a big New York law firm, and a partnership. [dw2] It went bankrupt in May 2012. [dw3] Before that, it had [dw3b] paid back capital to partners who left. [dw4] A court held that this [dw4b] wasn't paying a debt. It was handing out equity, and [ti2] creditors come first. [bk] Back to the bakery, [ti6] before the sale. [o1] It has [o1b] $460,000 of things to sell, [o2] and $20,000 of cash. [o3] It owes [o3b] $100,000 to creditors, [o4] and the other [o4b] $380,000 is the partners' capital. [go] [a1] Now the things sell for [ti3] only [a2] [a2b] $260,000. [a3] After the creditors are paid, [a4] there's [a4b] $180,000 for the partners. [sch] Who gets what? Make a schedule for [ti4] each partner. [r1] Start with the capital accounts. [r2] The sale lost [r2b] $200,000, and that's divided 50, 30, 20. [r3] What's left in each account is [r3b] the cash: [r3c] $100,000 for Marco, [r3d] $70,000 for Tara, and [r3e] $10,000 for Leo. [trap] So there are [ti5] two different splits. [x1] [x1b] Gains and losses go by [x1c] the profit ratio. [x2] [x2b] But the last of the cash goes by [x2c] the capital balances. [x3] The classic mistake is to split it [x3b] 50, 30, 20 again.
 
 ## When an account goes below zero (below)
 
@@ -277,7 +286,7 @@ svg h=560
 image empty-pockets 1:1 w=480
 [right]
 list plain
-- @y1 If he can pay, he __@y1b puts it in__, // and nobody else loses
+- @y1 If he can pay, he __@y1b puts it in__, // and the others lose no more
 - @n1 If he can't, the others // __@n1b=yellow* cover it, 5 to 3__
 --- @cov
 # If __@ti3=yellow Leo cannot pay__
@@ -287,7 +296,7 @@ table | Marco | Tara | Leo | Total
 - @r3 (double) Cash | ((@r3b $50,000)) | ((@r3c $40,000)) | $0 | $90,000
 ```
 
-What if the sale goes even worse, and it brings in [ti1] only $170,000? The loss is $290,000. [loss] Marco still has $55,000 left, [tl] and Tara has $43,000. [ll] But Leo's share of the loss is $58,000, and he had only $50,000. [neg] His account goes below zero. That's called a capital deficiency, [ask] and it means that Leo owes the partnership [ti2] $8,000. [y1] If he can pay, he [y1b] puts it in, and nobody else loses anything. [n1] If he can't, the other two [n1b] cover it, 5 to 3. [cov] So if [ti3] Leo can't pay, [r1] start with what each account has after the loss. [r2] Marco takes [r2b] $5,000 of Leo's $8,000, and Tara takes [r2c] $3,000. [r3] There's $90,000 of cash after the creditors. Marco gets [r3b] $50,000 of it, and Tara gets [r3c] $40,000.
+What if the sale goes even worse, and it brings in [ti1] only $170,000? The loss is $290,000. [loss] Marco still has $55,000 left, [tl] and Tara has $43,000. [ll] But Leo's share of the loss is $58,000, and he had only $50,000. [neg] His account goes below zero. That's called a capital deficiency, [ask] and it means that Leo owes the partnership [ti2] $8,000. [y1] If he can pay, he [y1b] puts it in, and the others don't lose any more. [n1] If he can't, the other two [n1b] cover it, 5 to 3. [cov] So if [ti3] Leo can't pay, [r1] start with what each account has after the loss. [r2] Marco takes [r2b] $5,000 of Leo's $8,000, and Tara takes [r2c] $3,000. [r3] There's $90,000 of cash after the creditors. Marco gets [r3b] $50,000 of it, and Tara gets [r3c] $40,000.
 
 ## Paying partners a little at a time (parts)
 
@@ -299,7 +308,7 @@ image hourglass 1:1 w=440
 list plain
 - @a1 First sale: __@a1b $170,000__, // with __@a1c no gain or loss__
 - @a2 Creditors paid, so there is // __@a2b* $90,000 of cash__
-- @a3 Not sold yet: __@a3b=yellow $290,000__
+- @a3 Not sold yet: // __@a3b=yellow $290,000__, on the books
 --- @wo
 # To pay partners now, __@ti2* assume the worst__
 cards h=300
@@ -314,7 +323,7 @@ table | Marco | Tara | Leo | Total
 - @r4 (double) Safe to pay now | ((@r4b* $50,000)) | ((@r4c* $40,000)) | ((@r4d=black $0)) | $90,000
 ```
 
-A real closing can [ti1] take months, and the partners would like some cash before the end. Say that the first sale brings in [a1] [a1b] $170,000 for things that were on the books at $170,000. There's [a1c] no gain or loss. [a2] The creditors are paid, and [a2b] $90,000 of cash is left. [a3] Things that cost [a3b] $290,000 aren't sold yet. How much can each partner have now? [wo] [ti2] Assume the worst. [w1] Everything that isn't sold yet [w1b] brings in nothing, [w2] and a partner who goes below zero [w2b] can't pay. [sch] [r1] You know this schedule already. [r2] It's a loss of [r2b] $290,000, [r3] and Marco and Tara cover for Leo. [r4] So it's safe to pay Marco [r4b] $50,000, and Tara [r4c] $40,000. Leo gets [r4d] nothing for now. These are called [ti3] safe payments, because nobody will have to give the money back. After every sale, do it again.
+A real closing can [ti1] take months, and the partners would like some cash before the end. Say that the first sale brings in [a1] [a1b] $170,000 for things that were on the books at $170,000. There's [a1c] no gain or loss. [a2] The creditors are paid, and [a2b] $90,000 of cash is left. [a3] Things on the books at [a3b] $290,000 aren't sold yet. How much can each partner have now? [wo] [ti2] Assume the worst. [w1] Everything that isn't sold yet [w1b] brings in nothing, [w2] and a partner who goes below zero [w2b] can't pay. [sch] [r1] You know this schedule already. [r2] It's a loss of [r2b] $290,000, [r3] and Marco and Tara cover for Leo. [r4] So it's safe to pay Marco [r4b] $50,000, and Tara [r4c] $40,000. Leo gets [r4d] nothing for now. These are called [ti3] safe payments, because nobody will have to give the money back. After every sale, do it again.
 
 ## Who gains, and who gives (recap)
 

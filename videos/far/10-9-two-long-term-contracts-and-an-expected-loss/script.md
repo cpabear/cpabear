@@ -65,7 +65,7 @@ shot exam-view.png
 list numbers
 - @exh Exhibits ;; Each opens beside the task
 - @open Costs and billings ;; __@cum=yellow Totals to date__, // not one year
-- @cells Part 1 ;; Revenue and // gross profit
+- @cells Part 1 ;; __@col Carraway__: plant // __@col2 Dunholme__: airport
 [full]
 small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
 --- @parts
@@ -76,7 +76,7 @@ cards h=230
 - @p4 ![magnifier] Part 4 ;; What new facts change: // __@p5* read it first__
 ```
 
-Gillmoor Environmental Systems has [ti1] two big jobs. [a1] It's rebuilding a water treatment plant [a1b] for the Carraway Water District. [a2] The price is $8,000,000, and a bonus. [a3] And it's cleaning fuel out of the soil under an airport, [a3b] for the Dunholme Airport Authority. [a4] That's $5,000,000, and a bonus. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] There are [ti2] four exhibits along the top: the contracts, the costs, a memo, and the accounting policies. [open] The cost report says "cumulative," so its Year 2 columns are [cum] totals to date, and not one year. [cells] Part 1 asks for revenue and gross profit. [parts] Scroll down, and there are three [ti3] more parts. [p2] Part 2 is the entry for the expected loss. [p3] Part 3 is three lines of the balance sheet. [p4] Part 4 asks what each new fact changes. [p5] Read it first, because part 1 depends on it.
+Gillmoor Environmental Systems has [ti1] two big jobs. [a1] It's rebuilding a water treatment plant [a1b] for the Carraway Water District. [a2] The price is $8,000,000, and a bonus. [a3] And it's cleaning fuel out of the soil under an airport, [a3b] for the Dunholme Airport Authority. [a4] That's $5,000,000, and a bonus. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] There are [ti2] four exhibits along the top: the contracts, the costs, a memo, and the accounting policies. [open] The cost report says "cumulative," so its Year 2 columns are [cum] totals to date, and not one year. [cells] Part 1 asks for revenue and gross profit. [col] The Carraway column is the water plant, [col2] and Dunholme is the airport. [parts] Scroll down, and there are three [ti3] more parts. [p2] Part 2 is the entry for the expected loss. [p3] Part 3 is three lines of the balance sheet. [p4] Part 4 asks what each new fact changes. [p5] Read it first, because part 1 depends on it.
 
 ## Set the price first (price)
 
@@ -219,7 +219,7 @@ table Gross profit | Water plant | Airport
 - @ck4 It should be | __@ck4+0.8 70% of $1,600,000__ | __@ck6 the whole loss__
 ```
 
-Next is gross profit. For the water plant, use only [ti1] one year's costs. [m1] The revenue is $3,620,000. [m2b] Costs to date are $4,900,000, less Year 1's $1,950,000, [m2] so Year 2's costs are [m2c] $2,950,000. [m3] The gross profit is $670,000. [lo] The airport job is different, because it costs [ti2] more than its price. [l1] The price is $5,000,000. [l2] The total cost is $5,200,000, [l3] so the whole job will lose [l3b] $200,000. [l4] When you expect a loss, you record all of it now, even though 60% of the work is done. [tb] So how far does [ti3] Year 2 have to go? [n1] Year 1 reported a profit of $100,000. [n2] Take that back, [n3] and add the whole loss. [n4] Year 2 is a loss of $300,000. [n5] If your answer was $200,000, [n5b] you forgot to take back Year 1's profit. [ck] Check it. Do the two years [ti4] add up? [ck1] The water plant made $450,000 in Year 1, [ck2] and $670,000 in Year 2. [ck3] That's $1,120,000, [ck4] and 70% of the whole profit, $1,600,000, is the same. [ck5] The airport is at a loss of $200,000, [ck6] which is the whole loss.
+Next is gross profit. For the water plant, use only [ti1] one year's costs. [m1] The revenue is $3,620,000. [m2b] Costs to date are $4,900,000, less Year 1's $1,950,000, [m2] so Year 2's costs are [m2c] $2,950,000. [m3] The gross profit is $670,000. [lo] The airport job is different, because it costs [ti2] more than its price. [l1] The price is $5,000,000. [l2] The total cost is $5,200,000, [l3] so the whole job will lose [l3b] $200,000. [l4] When you expect a loss, you record all of it now, even though only 60% of the work is done. [tb] So how far does [ti3] Year 2 have to go? [n1] Year 1 reported a profit of $100,000. [n2] Take that back, [n3] and add the whole loss. [n4] Year 2 is a loss of $300,000. [n5] If your answer was $200,000, [n5b] you forgot to take back Year 1's profit. [ck] Check it. Do the two years [ti4] add up? [ck1] The water plant made $450,000 in Year 1, [ck2] and $670,000 in Year 2. [ck3] That's $1,120,000, [ck4] and 70% of the whole profit, $1,600,000, is the same. [ck5] The airport is at a loss of $200,000, [ck6] which is the whole loss.
 
 ## The entry for the loss (entry)
 
@@ -293,8 +293,8 @@ Part 3 is the balance sheet. A receivable is what you've billed, but [ti1] not c
 ```screen
 # Was __@ti1 Year 1 wrong__?
 table New fact in Year 2 | Year 1 | Year 2
-- @z1 The bonus is probable | __@z1b No change__ | __@z1c All of it__
-- @z2 The fuel is deeper | __@z2b No change__ | __@z2c All of it__
+- @z1 The bonus is probable | __@z1b No change__ | __@z1c The effect to date__
+- @z2 The fuel is deeper | __@z2b No change__ | __@z2c The effect to date__
 - @z3 The engineer says 75% | __@z3b=yellow No effect__ | __@z3c=yellow No effect__
 --- @cu
 # Year 2 __@ti2 catches up__ on the bonus
@@ -303,7 +303,7 @@ stack max=420000 In Year 2's revenue: 70% × $600,000 = __@s0 $420,000__
 - @s2 gray 240000 $240,000 ;; For Year 2's work
 ```
 
-Part 4 asks what each new fact changes. Was [ti1] Year 1 wrong? [z1] The bonus became probable in Year 2. [z1b] Year 1 was right, with what people knew then, so it doesn't change. [z1c] The whole effect goes in Year 2. [z2] The deeper fuel is the same: [z2b] a new estimate, not an error. [z2c] So Year 2 takes all of it. [z3] And the engineer's 75% [z3b] has no effect [z3c] on either year. [cu] That's why Year 2 [ti2] catches up. 70% of the bonus is in its revenue, [s0] or $420,000. [s1] $180,000 of that is for work from Year 1, [s2] and the rest is for Year 2.
+Part 4 asks what each new fact changes. Was [ti1] Year 1 wrong? [z1] The bonus became probable in Year 2. [z1b] Year 1 was right, with what people knew then, so it doesn't change. [z1c] The whole effect to date goes in Year 2. [z2] The deeper fuel is the same: [z2b] a new estimate, not an error. [z2c] So Year 2 takes all of it. [z3] And the engineer's 75% [z3b] has no effect [z3c] on either year. [cu] That's why Year 2 [ti2] catches up. 70% of the bonus is in its revenue, [s0] or $420,000. [s1] $180,000 of that is for work from Year 1, [s2] and the rest is for Year 2.
 
 ## What if the facts were different? (ifs)
 
@@ -331,7 +331,7 @@ list plain
 - @i8 So there's __@i8+0.5=yellow no entry__
 ```
 
-Now, what if the bonus were [ti1] still uncertain? You'd use the old price. [i1] The water plant's gross profit for Year 2 would be [i1b] $250,000, [i2] and not [i2b] $670,000. [i3] The difference is the $420,000 of bonus. [wp] And what if the deeper fuel cost less, and the airport [ti2] still made a profit? Say that the total cost is $4,800,000, so 65% is done. [i4] Year 2's revenue would be [i4b] 65% of the price, less Year 1's $1,000,000, or [i4c] $2,250,000. [i5] Its costs are $2,220,000, [i6] so it makes only $30,000. [i7] But the whole job would still make $200,000. There's no loss to expect, [i8] so there's no entry. A bad year isn't always [i9] a bad contract.
+Now, what if the bonus were [ti1] still uncertain? You'd use the old price. [i1] The water plant's gross profit for Year 2 would be [i1b] $250,000, [i2] and not [i2b] $670,000. [i3] The difference is the $420,000 of bonus. [wp] And what if the deeper fuel cost less, and the airport job [ti2] still made a profit? Say that the total cost is $4,800,000, so 65% is done. [i4] Year 2's revenue would be [i4b] 65% of the price, less Year 1's $1,000,000, or [i4c] $2,250,000. [i5] Its costs are $2,220,000, [i6] so it makes only $30,000. [i7] But the whole job would still make $200,000. There's no loss to expect, [i8] so there's no entry. A bad year isn't always [i9] a bad contract.
 
 ## Six habits for a long contract (recap)
 

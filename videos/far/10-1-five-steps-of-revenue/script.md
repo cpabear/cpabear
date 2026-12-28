@@ -72,7 +72,7 @@ One idea sits behind all five. [w] The revenue standard is ASC 606, and it says 
 strip 1
 # Polar Co. has an offer: __@ti1 a free phone__
 [left 38]
-image phone-sale 1:1 w=480
+image phone-sale 1:1 w=480 | @pol Polar Co. | @nora Nora
 [right]
 big @nora Nora signs up in the store
 list plain
@@ -103,7 +103,7 @@ list plain
 - @b4 Or when the work is over, and // __@b4b the cash is nonrefundable__
 ```
 
-Polar Company sells phones and wireless service, and it has an offer: [ti1] a free phone. [nora] Nora signs up in the store. [ad] She gets the phone, and two years of [ad2] wireless service, [pay] and she'll pay [pay2] $75 at the end of each month. [sg] It all starts on [sg2] October 1, Year 1. [tst] Step one. Is there a contract? The deal has to pass [ti2] five tests. [t1] Both sides [t1b] approved it, and they're committed to it. It doesn't have to be in writing. A spoken yes counts. [t2] You can tell what [t2b] rights each side has. [t3] And you can tell [t3b] how and when the customer pays. [mny] The last two are [ti4] about the money. [t4] The deal has [t4b] commercial substance, so it really changes the company's cash flows. [t5] And it's [t5b] probable that the company will collect substantially all of the price. [ok] Nora's credit is good, so [okb] this deal is a contract. [bad] But what if Nora [ti3] probably couldn't pay? [b1] Then there's [b1b] no contract yet. [b2] If she sends in $75 anyway, it's [b2b] a liability, not revenue. [b3] It turns into revenue once the deal [b3b] passes all five tests. [b4] Or once Polar has nothing left to do, and [b4b] the cash is nonrefundable.
+[pol] Polar Company sells phones and wireless service, and it has an offer: [ti1] a free phone. [nora] Nora signs up in the store. [ad] She gets the phone, and two years of [ad2] wireless service, [pay] and she'll pay [pay2] $75 at the end of each month. [sg] It all starts on [sg2] October 1, Year 1. [tst] Step one. Is there a contract? The deal has to pass [ti2] five tests. [t1] Both sides [t1b] approved it, and they're committed to it. It doesn't have to be in writing. A spoken yes counts. [t2] You can tell what [t2b] rights each side has. [t3] And you can tell [t3b] how and when the customer pays. [mny] The last two are [ti4] about the money. [t4] The deal has [t4b] commercial substance, so it really changes the company's cash flows. [t5] And it's [t5b] probable that the company will collect substantially all of the price. [ok] Nora's credit is good, so [okb] this deal is a contract. [bad] But what if Nora [ti3] probably couldn't pay? [b1] Then there's [b1b] no contract yet. [b2] If she sends in $75 anyway, it's [b2b] a liability, not revenue. [b3] It turns into revenue once the deal [b3b] passes all five tests. [b4] Or once Polar has nothing left to do, and [b4b] the cash is nonrefundable.
 
 ## Step 2: what was promised? (second)
 
@@ -123,7 +123,7 @@ list numbers
 table | The phone | The service
 - @p1 Useful on its own? | @p1a Yes, __@p1b on any network__ | @p1c Yes, __@p1d with any phone__
 - @p2 Separate in the contract? | @p2a Yes | @p2a Yes
-- @two (total) Performance obligations | ((@two+0.4 1)) | ((@two+0.8 1))
+- @two (total) Performance obligations | ((@tw1 1)) | ((@tw2 1))
 --- @war
 # The warranty is __@ti2=yellow not a third promise__
 [left 38]
@@ -135,7 +135,7 @@ list plain
 - @wc So it is __@wcb* a cost__: accrue it // on the day of the sale
 ```
 
-Step two. [ti1] How many promises did Polar make? A promise stands on its own when it's [dis] distinct, and that takes two yeses. [d1] First, can the customer use it [d1b] on its own, or with things that are easy to get? [d2] Second, is it separate [d2b] from the other promises, or only a part of something bigger? [tab] Try it. [p1] [p1a] This phone works [p1b] on any network. [p1c] And the service works [p1d] with any phone. [p2] Now, is Polar building the two of them into one new thing? [p2a] No, so they're separate. They both [ti3] pass. [two] That makes two performance obligations, the phone and the service. [war] Now, what about [wa] the one-year warranty in the box? [wb] It only says that the phone [wbb] works as it should. That's [ti2] not a third promise. [wc] It's [wcb] a cost, and Polar accrues it on the day of the sale.
+Step two. [ti1] How many promises did Polar make? A promise stands on its own when it's [dis] distinct, and that takes two yeses. [d1] First, can the customer use it [d1b] on its own, or with things that are easy to get? [d2] Second, is it separate [d2b] from the other promises, or only a part of something bigger? [tab] Try it. [p1] [p1a] This phone works [p1b] on any network. [p1c] And the service works [p1d] with any phone. [p2] Now, is Polar building the two of them into one new thing? [p2a] No, so they're separate. They both [ti3] pass. [two] That makes two performance obligations, [tw1] the phone and [tw2] the service. [war] Now, what about [wa] the one-year warranty in the box? [wb] It only says that the phone [wbb] works as it should. That's [ti2] not a third promise. [wc] It's [wcb] a cost, and Polar accrues it on the day of the sale.
 
 ## Step 3: what is the price? (third)
 
@@ -156,9 +156,10 @@ table | Part of the price?
 - @pm Her 24 payments | __@pmb Yes__
 - @tax Sales tax ;; Polar Co. collects it __@txb for the state__ | __@txc=yellow No__
 - @int Interest, if she is really borrowing ;; Here, __@inb too small to matter__ | __@inc=yellow No__
+text @bns Bonuses and rebates __@bnb make this step harder__
 ```
 
-Step three. What's the price? [m] Nora will pay $75 a month, for 24 months. [tot] That's $1,800. The ad says that the phone is free, but the word "free" [ti1] changes nothing. [fr] She isn't paying [frb] zero for the phone. [al] She's paying [alb] $1,800 for everything. [inn] Now look at what else could be [ti2] on her bill. [pm] Her payments are [pmb] in the price. [tax] Sales tax isn't. Polar only collects that [txb] for the state, [txc] so leave it out. [int] And because she pays over two years, some of the price could really be interest. We'll say that it's [inb] too small to matter, [inc] so there's nothing to take out. Bonuses and rebates make this step harder, and they get a video of their own.
+Step three. What's the price? [m] Nora will pay $75 a month, for 24 months. [tot] That's $1,800. The ad says that the phone is free, but the word "free" [ti1] changes nothing. [fr] She isn't paying [frb] zero for the phone. [al] She's paying [alb] $1,800 for everything. [inn] Now look at what else could be [ti2] on her bill. [pm] Her payments are [pmb] in the price. [tax] Sales tax isn't. Polar only collects that [txb] for the state, [txc] so leave it out. [int] And because she pays over two years, some of the price could really be interest. We'll say that it's [inb] too small to matter, [inc] so there's nothing to take out. [bns] Bonuses and rebates [bnb] make this step harder, and they get a video of their own.
 
 ## Step 4: who gets how much? (fourth)
 
@@ -221,6 +222,7 @@ Step five. When is it revenue? When Nora [ti1] gets control. [p] She gets contro
 ```screen
 strip off
 # On day one, Polar Co. __@ti1 has earned $720__
+text @wt It gets paid only if it __@wtb goes on to provide the service__
 journal October 1, Year 1
 - @e1 Dr __@e1b* Contract asset__ | 720
 - @e2 Cr __@e2b Equipment revenue__ | 720
@@ -258,7 +260,7 @@ tacct Contract asset
 image coin-jar 1:1 w=400
 ```
 
-Now record it. On October 1, Polar [ti1] has earned $720. But it can't collect that yet, because it gets paid only if it goes on to provide the service. [e1] So debit [e1b] a contract asset, [e2] and credit [e2b] equipment revenue. [cg] The phone is gone, too, and it had cost Polar $500. [c1] So debit [c1b] cost of goods sold, [c2] and credit [c2b] inventory. It [ti5] isn't Polar's anymore. [why] Why is the $720 [ti2] not a receivable? [w1] With a receivable, only [w1b] time has to pass, [w1c] and then the customer owes the money. [w2] With a contract asset, [w2b] something else has to happen first. [w2c] Here, Polar still owes Nora [w2d] the service. [mon] So each month, her payment [ti3] does two jobs. [m1] [m1b] $75 of cash comes in. [m2] $45 of it is [m2b] this month's service. [m3] The other $30 [m3b] brings down the contract asset. [run] [k1] It started at [k1b] $720. [k2] And $30 a month, for 24 months, is [k2b] $720. [k3] So it [ti4] runs down to [k3b] zero.
+Now record it. On October 1, Polar [ti1] has earned $720. But it can't collect that yet, because [wt] it gets paid only if it [wtb] goes on to provide the service. [e1] So debit [e1b] a contract asset, [e2] and credit [e2b] equipment revenue. [cg] The phone is gone, too, and it had cost Polar $500. [c1] So debit [c1b] cost of goods sold, [c2] and credit [c2b] inventory. It [ti5] isn't Polar's anymore. [why] Why is the $720 [ti2] not a receivable? [w1] With a receivable, only [w1b] time has to pass, [w1c] and then the customer owes the money. [w2] With a contract asset, [w2b] something else has to happen first. [w2c] Here, Polar still owes Nora [w2d] the service. [mon] So each month, her payment [ti3] does two jobs. [m1] [m1b] $75 of cash comes in. [m2] $45 of it is [m2b] this month's service. [m3] The other $30 [m3b] brings down the contract asset. [run] [k1] It started at [k1b] $720. [k2] And $30 a month, for 24 months, is [k2b] $720. [k3] So it [ti4] runs down to [k3b] zero.
 
 ## Where it lands on the statements (lands)
 
@@ -314,24 +316,25 @@ table December 31, Year 1 | She pays monthly | She pays first
 - @q2 Revenue for Year 1 | ((@q2b $855)) | ((@q2c $855))
 - @q3a __@q3b Contract asset__ | ((@q3c $630)) | $0
 - @q4a __@q4b Contract liability__ | $0 | ((@q4c $945))
+text @q5 $945 is $1,080, less __@q5b* three months of service__
 ```
 
-Now change one fact. Nora [ti1] pays the whole $1,800 on day one. [p1] Debit cash for [p1b] all of it. [p2] The phone is still [p2b] $720 of revenue, because she has it. [p3] The other $1,080 is for service that Polar still owes her, and that's [p3b] a contract liability. [mis] The usual mistake is to record it all, because the money is there. But cash in hand is [ti2] not revenue yet. [n1] Polar has earned [n1b] $720. [n2] It hasn't earned [n2b] the other $1,080. [n3] So revenue on day one would be [n3b] $1,080 too high. [cpr] Compare the two at the end of Year 1. [q1] The cash is very different. [q2] But revenue is [q2b] $855 [q2c] both times. It's [ti3] the same revenue. Only the balance sheet changes. [q3a] When Nora pays monthly, there's [q3b] a contract asset, [q3c] $630. [q4a] When she pays first, there's [q4b] a contract liability, [q4c] $945. That's the $1,080, less three months of service.
+Now change one fact. Nora [ti1] pays the whole $1,800 on day one. [p1] Debit cash for [p1b] all of it. [p2] The phone is still [p2b] $720 of revenue, because she has it. [p3] The other $1,080 is for service that Polar still owes her, and that's [p3b] a contract liability. [mis] The usual mistake is to record it all, because the money is there. But cash in hand is [ti2] not revenue yet. [n1] Polar has earned [n1b] $720. [n2] It hasn't earned [n2b] the other $1,080. [n3] So revenue on day one would be [n3b] $1,080 too high. [cpr] Compare the two at the end of Year 1. [q1] The cash is very different. [q2] But revenue is [q2b] $855 [q2c] both times. It's [ti3] the same revenue. Only the balance sheet changes. [q3a] When Nora pays monthly, there's [q3b] a contract asset, [q3c] $630. [q4a] When she pays first, there's [q4b] a contract liability, [q4c] $945. That's [q5] the $1,080, less [q5b] three months of service.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Five steps, and one contract
+# Five steps, and then the balance sheet
 recap
 - @r1 :handshake: Identify the contract | @r1b Pass all __@z1* five tests__
 - @r2 :list-checks: Identify the obligations | @r2b Count the __@z2* distinct__ promises
 - @r3 :tag: Determine the price | @r3b What you __@z3* expect to be entitled to__
 - @r4 :chart-pie: Allocate the price | @r4b By __@z4* standalone selling prices__
 - @r5 :calendar-check: Recognize revenue | @r5b When the customer __@z5* gets control__
-- @r6 :scale: Revenue ahead of the cash | @r6b __@z6* A contract asset__
+- @r6 :scale: Revenue first, or cash first | @r6b __@z6* A contract asset__, or __@z7* a liability__
 ```
 
-Here's the whole thing. [r1] One, the deal has to [r1b] pass all [z1] five tests. [r2] Two, [r2b] count the promises that are [z2] distinct. [r3] Three, the price is [r3b] what you [z3] expect to be entitled to. [r4] Four, split it [r4b] by [z4] standalone selling prices. [r5] Five, record each share [r5b] when the customer [z5] gets control. [r6] And if the revenue comes before the cash, [r6b] you've got [z6] a contract asset. If the cash comes first, it's a contract liability.
+Here's the whole thing. [r1] One, the deal has to [r1b] pass all [z1] five tests. [r2] Two, [r2b] count the promises that are [z2] distinct. [r3] Three, the price is [r3b] what you [z3] expect to be entitled to. [r4] Four, split it [r4b] by [z4] standalone selling prices. [r5] Five, record each share [r5b] when the customer [z5] gets control. [r6] And if the revenue comes before the cash, [r6b] you've got [z6] a contract asset. If the cash comes first, it's [z7] a contract liability.
 
 ## Where to go next (outro)
 

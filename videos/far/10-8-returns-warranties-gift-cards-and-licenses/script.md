@@ -31,7 +31,7 @@ list plain
 small Starbucks' Form 10-K for fiscal 2026
 ```
 
-This video is about sales where the customer has paid, but [ti1] the company isn't finished. [h1] The goods may come back. [h2] A gift card isn't used yet. [h3] Somebody pays to join a gym, and the training comes later. [h4] Or a brand is licensed for years. So how much is revenue today? [sb] Take Starbucks. When you put money [ti2] on its card, you haven't bought any coffee yet, so it isn't revenue. [b1] In its 2026 fiscal year, [b2] about $15.1 billion went in through cards and rewards. [b3] At the end of the year, Starbucks still owed $1.7 billion. [b4] And some of that will never be spent. [title] In this video, we'll find the revenue when [returns] goods can come back, [extras] a warranty or points come with a sale, [cards keep] a gift card isn't all used, [fees] a customer pays to join, and [licenses royalty] a patent or a brand is licensed.
+This video is about sales that look done, but [ti1] the company isn't finished. [h1] The goods may come back. [h2] A gift card isn't used yet. [h3] Somebody pays to join a gym, and the training comes later. [h4] Or a brand is licensed for years. So how much is revenue today? [sb] Take Starbucks. When you put money [ti2] on its card, you haven't bought any coffee yet, so it isn't revenue. [b1] In its 2026 fiscal year, [b2] about $15.1 billion went in through cards and rewards. [b3] At the end of the year, Starbucks still owed $1.7 billion. [b4] And some of that will never be spent. [title] In this video, we'll find the revenue when [returns] goods can come back, [extras] a warranty or points come with a sale, [cards keep] a gift card isn't all used, [fees] a customer pays to join, and [licenses royalty] a patent or a brand is licensed.
 
 ## Some of the goods will come back (returns)
 
@@ -82,10 +82,10 @@ Polar Co. makes wireless speakers. [r0] It sells 100 of them for $200 each, and 
 ```screen
 # Is the warranty __@ti1 a second promise__?
 buckets h=190
-- @w1 ![warranty-fix] Standard warranty
+- @w1 ![warranty-fix] Standard: assurance-type
   - @w1b It only says // __@w1b+0.5 the speaker works__
   - @w2 __@w2+0.3=yellow No__: accrue its cost // at the sale
-- @w3 ![calendar] Extended warranty
+- @w3 ![calendar] Extended: service-type
   - @w3b Customers __@w3b+0.5 buy it separately__
   - @w4 __@w4+0.3 Yes__: spread its revenue // over the coverage
 --- @m0
@@ -114,7 +114,7 @@ table A $400 sale, with points | Alone | Share | Revenue
 text @q6 The $80 waits until the points are __@q6+0.8 used or expire__
 ```
 
-Now, is a warranty [ti1] a second promise? [w1] A standard warranty [w1b] only says that the speaker works. [w2] That's not a separate promise, so Polar accrues the expected cost at the sale. [w3] An extended warranty does more, [w3b] and customers buy it separately. [w4] That is a separate promise, so its revenue is spread over the coverage. [m0] Say that 50 customers each pay $48 for two years of it. [m0b] That's $2,400, and it's [ti2] earned month by month: [m1] $100 a month. [m2] If they buy it on October 1, Year 1 gets $300. [m3] The other $2,100 is still [m4] a contract liability. [p0] What about [ti3] points? [p1] They're a separate promise only if they give the customer a material right. [p2] That's a benefit the customer wouldn't get without this sale. [p3] If everybody gets the same discount, it isn't one. [q0] So say that a customer buys $400 of speakers and gets points. [q1] Alone, the speakers sell for $400. [q2] The points are worth $100, after leaving out the ones that will never be used. [ti4] Split the price [q3] in that proportion, 80 to 20. [q4] $320 is revenue now, [q5] and $80 is for later. [q6] It becomes revenue when the points are used, or when they expire.
+Now, is a warranty [ti1] a second promise? [w1] A standard warranty, called assurance-type, [w1b] only says that the speaker works. [w2] That's not a separate promise, so Polar accrues the expected cost at the sale. [w3] An extended warranty, called service-type, does more, [w3b] and customers buy it separately. [w4] That is a separate promise, so its revenue is spread over the coverage. [m0] Say that 50 customers each pay $48 for two years of it. [m0b] That's $2,400, and it's [ti2] earned month by month: [m1] $100 a month. [m2] If they buy it on October 1, Year 1 gets $300. [m3] The other $2,100 is still [m4] a contract liability. [p0] What about [ti3] points? [p1] They're a separate promise only if they give the customer a material right. [p2] That's a benefit the customer wouldn't get without this sale. [p3] If everybody gets the same discount, it isn't one. [q0] So say that a customer buys $400 of speakers and gets points. [q1] Alone, the speakers sell for $400. [q2] The points are worth $100, after leaving out the ones that will never be used. [ti4] Split the price [q3] in that proportion, 80 to 20. [q4] $320 is revenue now, [q5] and $80 is for later. [q6] It becomes revenue when the points are used, or when they expire.
 
 ## A gift card that isn't all used (cards)
 
@@ -310,7 +310,7 @@ recap
 - @y5 :undo-2: Goods can come back | @y5b What you __@y5b+0.5 expect to keep__
 - @y6 :shield-check: Extended warranty | @y6b __@y6b+0.4 Over the coverage__
 - @y7 :gift: Unused gift cards | @y7b __@y7b+0.4* As the others are used__
-- @y8 :user-plus: A joining fee | @y8b __@y8b+0.4 Over the time they stay__
+- @y8 :user-plus: A joining fee | @y8b __@y8b+0.4 Over the contract__, // or the time they stay
 - @y9 :cog: A patent or a film | @y9b __@y9b+0.4 At once__
 - @ya :award: A brand | @yb __@yb+0.4 Over the license__, plus royalties // as the customer sells
 ```
