@@ -27,7 +27,7 @@ image safe 1:1 w=460
 [right]
 list plain
 - @u1 It lost money __@u1b for years__
-- @u2 So it set most of the asset aside, // in a __@u2b* valuation allowance__
+- @u2 It set nearly all of its U.S. asset // aside, in a __@u2b* valuation allowance__
 - @u3 By 2024, it had __@u3b steady profits__
 - @u4 It released __@u4b $6.4 billion__ of it
 small From Uber's Form 10-K for 2024: // federal and state, together.
@@ -41,7 +41,7 @@ table In billions | 2024
 small Rounded, from Uber's Form 10-K for 2024. A few smaller lines are left out.
 ```
 
-A deferred tax asset is [ti1] tax that a company expects to save in a later year. [a1] But will it really save it? [a2] For that, it needs [a2b] enough income later. [a3] And the [a3b] tax rate can change. [ub] Look at Uber. [u1] It lost money [u1b] for years, so there was [ti2] a lot of doubt. [u2] It set most of its deferred tax assets aside, with what's called [u2b] a valuation allowance. [u3] By 2024, it was making [u3b] steady profits in the United States, [u4] and it released [u4b] $6.4 billion of that allowance. [ur] [u5] That year, its income before taxes was [u5b] $4.1 billion. [u6] Its income tax wasn't an expense at all, but a benefit, [u6b] of $5.8 billion. [u7] So its net income was [u7b] $9.9 billion. Less doubt meant [ti3] less tax expense, and no cash came in for it. [title] In this video, we'll follow one deferred tax asset for two years. We'll see how [loss] a loss creates it, [forward] how long it lasts, and [doubt] when to doubt it. We'll record [allow] the allowance, [use] use up some of the loss, and [release] take the allowance back. Then [rate] the tax rate changes, [citi] as it did for Citigroup. And we'll finish with [credit] tax credits.
+A deferred tax asset is [ti1] tax that a company expects to save in a later year. [a1] But will it really save it? [a2] For that, it needs [a2b] enough income later. [a3] And the [a3b] tax rate can change. [ub] Look at Uber. [u1] It lost money [u1b] for years, so there was [ti2] a lot of doubt. [u2] It set nearly all of its deferred tax assets in the United States aside, with what's called [u2b] a valuation allowance. [u3] By 2024, it was making [u3b] steady profits there, [u4] and it released [u4b] $6.4 billion of that allowance. [ur] [u5] That year, its income before taxes was [u5b] $4.1 billion. [u6] Its income tax wasn't an expense at all, but a benefit, [u6b] of $5.8 billion. [u7] So its net income was [u7b] $9.9 billion. Less doubt meant [ti3] less tax expense, and no cash came in for it. [title] In this video, we'll follow one deferred tax asset for two years. We'll see how [loss] a loss creates it, [forward] how long it lasts, and [doubt] when to doubt it. We'll record [allow] the allowance, [use] use up some of the loss, and [release] take the allowance back. Then [rate] the tax rate changes, [citi] as it did for Citigroup. And we'll finish with [credit] tax credits.
 
 ## A loss creates an asset (loss)
 
@@ -94,8 +94,8 @@ image evidence-scale 1:1 w=500
 [right]
 big @e1 That means ((@e1b more than 50%))
 list plain
-- @e2 Likely to use it? __@e2b Keep the asset__
-- @e3 Not likely? Set that part aside, // in a __@e3b* valuation allowance__
+- @e2 More likely to be used? __@e2b Keep it__
+- @e3 More likely to go unused? // Set it aside, in a __@e3b* valuation allowance__
 --- @ag
 # Some things __@ti2 count against it__
 cards h=250
@@ -111,7 +111,7 @@ cards h=190
 - @g4 ![signpost] __@g4+0.2 Planning__ ;; A step to // __@g4b use it in time__
 ```
 
-Now, will Grizzly ever use that loss? The test is [ti1] more likely than not, [e1] and that just means [e1b] more than 50%. [e2] If it's likely to use the asset, [e2b] it keeps it. [e3] If some part isn't likely to be used, it sets that part aside, in [e3b] a valuation allowance. [ag] So what [ti2] counts against it? [f1] Most of all, losses in the last few years, because those are facts, and they're [f1b] hard to overcome. [f2] Then, more losses that it expects soon. [f3] And a history of other carryforwards that ran out of time. [so] On the other side, four things can [ti3] use up the asset. [g1] The first is income in later years. [g2] The second is deferred tax liabilities, because when they reverse, they add taxable income. [g3] The third is income in earlier years, but only if the law lets the loss go back. [g4] And the fourth is tax planning, which means a step that helps the company [g4b] use the asset in time.
+Now, will Grizzly ever use that loss? The test is [ti1] more likely than not, [e1] and that just means [e1b] more than 50%. [e2] If Grizzly is more likely than not to use the asset, [e2b] it keeps all of it. [e3] If it's more likely than not that some part will go unused, it sets that part aside, in [e3b] a valuation allowance. [ag] So what [ti2] counts against it? [f1] Most of all, losses in the last few years, because those are facts, and they're [f1b] hard to overcome. [f2] Then, more losses that it expects soon. [f3] And a history of other carryforwards that ran out of time. [so] On the other side, four things can [ti3] use up the asset. [g1] The first is income in later years. [g2] The second is deferred tax liabilities, because when they reverse, they add taxable income. [g3] The third is income in earlier years, but only if the law lets the loss go back. [g4] And the fourth is tax planning, which means a step that helps the company [g4b] use the asset in time.
 
 ## Record the allowance (allow)
 
@@ -275,10 +275,10 @@ table Panda Industries, Year 2 | Amount
 - @x3 Tax credit | $20,000
 - @x4 Used on this year's tax | @x4b (12,000)
 - @x5 (double) Deferred tax asset | ((@x5b $8,000))
-text @x6 It still needs an allowance __@x6b* if there is doubt__
+text @x6 It gets the same test: __@x6b* more likely than not__
 ```
 
-One more kind of carryforward is a tax credit. [x1] A loss of $20,000 lowers the income, so at 25%, it saves [x1b] $5,000. [x2] But a credit of $20,000 lowers the tax itself, so it saves [x2b] all $20,000. [ti1] There's no rate to multiply by. [xc] [x3] Say that Panda Industries has a credit of $20,000, [x4] but this year, it can use only [x4b] $12,000. [x5] It carries the other [x5b] $8,000 forward, and all of that [ti2] is a deferred tax asset. [x6] It still needs an allowance [x6b] if there's doubt that Panda will use it.
+One more kind of carryforward is a tax credit. [x1] A loss of $20,000 lowers the income, so at 25%, it saves [x1b] $5,000. [x2] But a credit of $20,000 lowers the tax itself, so it saves [x2b] all $20,000. [ti1] There's no rate to multiply by. [xc] [x3] Say that Panda Industries has a credit of $20,000, [x4] but this year, it can use only [x4b] $12,000. [x5] It carries the other [x5b] $8,000 forward, and all of that [ti2] is a deferred tax asset. [x6] And it gets the same test. If it's [x6b] more likely than not to go unused, it needs an allowance.
 
 ## On one screen (recap)
 
@@ -287,13 +287,13 @@ One more kind of carryforward is a tax credit. [x1] A loss of $20,000 lowers the
 recap
 - @y1 :cloud-rain: A loss | @y1b Loss × enacted rate = __@y1c* deferred tax asset__
 - @y2 :chart-pie: Use it | @y2b At most __@y2c* 80% of a year's income__
-- @y3 :circle-question-mark: Doubt it | @y3b Allowance for the part __@y3c* not likely to be used__
+- @y3 :circle-question-mark: Doubt it | @y3b Allowance for the part __@y3c* more likely to go unused__
 - @y4 :undo-2: Doubt gone | @y4b Take it back, and __@y4c* tax expense goes down__
 - @y5 :percent: New rate | @y5b Change it __@y5c* when the law is enacted__
 - @y6 :ticket: A credit | @y6b __@y6c* Full amount__, with no rate
 ```
 
-Let's put it on one screen. [y1] A loss, times the enacted rate, [y1b] gives you [y1c] a deferred tax asset. There are three ways [ti1] to shrink it. [y2] You can use it, [y2b] for at most [y2c] 80% of a year's income. [y3] You can doubt it, [y3b] and set up an allowance for the part that's [y3c] not likely to be used. [y4] If the doubt goes away, [y4b] take the allowance back, and [y4c] tax expense goes down. [y5] And the rate can fall. [y5b] Change the balance [y5c] when the law is enacted, and not before. [y6] Last, a credit counts [y6b] at [y6c] its full amount.
+Let's put it on one screen. [y1] A loss, times the enacted rate, [y1b] gives you [y1c] a deferred tax asset. There are three ways [ti1] to shrink it. [y2] You can use it, [y2b] for at most [y2c] 80% of a year's income. [y3] You can doubt it, [y3b] and set up an allowance for the part that's [y3c] more likely than not to go unused. [y4] If the doubt goes away, [y4b] take the allowance back, and [y4c] tax expense goes down. [y5] And the rate can fall. [y5b] Change the balance [y5c] when the law is enacted, and not before. [y6] Last, a credit counts [y6b] at [y6c] its full amount.
 
 ## Where to go next (outro)
 

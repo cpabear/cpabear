@@ -26,7 +26,7 @@ image freight-train 1:1 w=500
 big @up1 It is a railroad
 list plain
 - @up2 The books spread the cost // __@up2b over many years__
-- @up3 The tax return // __@up3b* deducts it sooner__
+- @up3 The tax return generally // __@up3b* deducts it sooner__
 --- @am
 # Most of the liability is __@ti3 from its property__
 logo union-pacific
@@ -227,7 +227,7 @@ Now an asset. Kodiak sells drums on credit, and it knows that [ti1] some custome
 # In Year 2, the allowance __@ti1 goes up and down__
 tacct Allowance for credit losses
 - @w1 right Start of Year 2 | $40,000
-- @w2 right New estimate | @w2b 30,000
+- @w2 right Credit loss expense | @w2b 30,000
 - @w3 left Written off | @w3b 20,000
 - @w4 right (total) End of Year 2 | ((@w4b $50,000))
 --- @df
@@ -272,9 +272,18 @@ buckets h=200
 - @u2 ![tax-return] __@u2+0.2 The tax basis is higher__
   - @u2b More deductions left: // __@u2c* an asset__
 text @u3 The drums: $15,000 × 21% = __@u3b a $3,150 asset__
+--- @ow
+# For something you owe, __@ti4 it is the other way around__
+[left 38]
+image drum-shop 1:1 w=460
+[right]
+table Free repairs that it owes | Amount
+- @ow1 Book basis | ((@ow1b $10,000))
+- @ow2 Tax basis | ((@ow2b=black $0))
+text @ow3 The book basis is higher, but the // deduction comes later: __@ow3b* an asset__
 ```
 
-The last case surprises people. [o1] Kodiak's warehouse has drums that cost [o1b] $100,000, and some of them are [ti1] out of date. [o2] So the books took off [o2b] $10,000. [o3] The tax law [o3b] waits until the drums are sold or scrapped. [iv] Put the books and the tax return side by side. [i1] The cost is the same. [i2] Only the books take off the $10,000, [i2b] and the return doesn't. [i3] And the tax law makes a company add [i3b] $5,000 of other costs, like storage, that the books already expensed. [i4] So the book basis is [i4a] $90,000, and the tax basis is [i4b] $105,000. This time, the tax basis [ti3] is higher. [ru] So for anything a company owns, ask [ti2] which basis is higher. [u1] The machine's book basis was higher. The return had [u1b] fewer deductions left, and that was [u1c] a liability. [u2] The drums' tax basis is higher. There are [u2b] more deductions left, and that's [u2c] an asset. [u3] It's $15,000 times 21%, or [u3b] $3,150.
+The last case surprises people. [o1] Kodiak's warehouse has drums that cost [o1b] $100,000, and some of them are [ti1] out of date. [o2] So the books took off [o2b] $10,000. [o3] The tax law [o3b] waits until the drums are sold or scrapped. [iv] Put the books and the tax return side by side. [i1] The cost is the same. [i2] Only the books take off the $10,000, [i2b] and the return doesn't. [i3] And the tax law makes larger businesses add some costs, like storage, that the books already expensed. Here, that's [i3b] $5,000. [i4] So the book basis is [i4a] $90,000, and the tax basis is [i4b] $105,000. This time, the tax basis [ti3] is higher. [ru] So for anything a company owns, ask [ti2] which basis is higher. [u1] The machine's book basis was higher. The return had [u1b] fewer deductions left, and that was [u1c] a liability. [u2] The drums' tax basis is higher. There are [u2b] more deductions left, and that's [u2c] an asset. [u3] It's $15,000 times 21%, or [u3b] $3,150. [ow] For something that a company owes, [ti4] it's the other way around. Say that Kodiak has promised $10,000 of free repairs. [ow1] The books have a liability of [ow1b] $10,000, [ow2] and the tax return has [ow2b] nothing yet. [ow3] So the book basis is higher, but the deduction is still to come, and that's [ow3b] an asset.
 
 ## On one screen (recap)
 

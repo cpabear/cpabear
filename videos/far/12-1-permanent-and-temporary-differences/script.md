@@ -108,7 +108,7 @@ buckets h=250
 # Two kinds of __@ti2 expense that is never deducted__
 buckets h=250
 - @fp ![mower-fine] Fines and penalties
-  - @fp1 __@fp1+0.2 Any amount__
+  - @fp1 Paid to __@fp1+0.4 a government__
 - @pr ![check] Life insurance premiums
   - @pr1 For __@pr1+0.4 the same kind of policy__
 --- @who
@@ -122,7 +122,7 @@ list plain
 - @wh4 The payout: __@wh4b normally not taxed__
 ```
 
-The list of permanent ones is short, and it's worth knowing by heart. Two of them are [ti1] income that's never taxed. [mu] The first is interest on municipal bonds, [mu1] which are bonds of [mu2] cities and states. [lf] The second is life insurance, [lf1] when the policy pays the company [lf2] because an officer died. [ex] The other two are [ti2] expenses that are never deducted. [fp] Fines and penalties, [fp1] whatever the amount. [pr] And the premiums [pr1] for that same life insurance. [who] So with life insurance, check [ti3] who the policy pays. [wh1] These rules are for a policy that pays [wh2] the company itself. [wh3] It doesn't deduct [wh3b] the premiums, [wh4] and it normally isn't taxed on [wh4b] the payout.
+There aren't many permanent ones, and four of them are worth knowing by heart. Two are [ti1] income that's never taxed. [mu] The first is interest on municipal bonds, [mu1] which are bonds of [mu2] cities and states. [lf] The second is life insurance, [lf1] when the policy pays the company [lf2] because an officer died. [ex] The other two are [ti2] expenses that are never deducted. [fp] Fines and penalties, [fp1] when they're paid to a government. [pr] And the premiums [pr1] for that same life insurance. [who] So with life insurance, check [ti3] who the policy pays. [wh1] These rules are for a policy that pays [wh2] the company itself. [wh3] It doesn't deduct [wh3b] the premiums, [wh4] and it normally isn't taxed on [wh4b] the payout.
 
 ## From book income to taxable income (walk)
 
@@ -234,9 +234,9 @@ A temporary difference leaves a deferred tax. To see which side it goes on, ask 
 ```screen
 # An installment sale is __@ti0 paid over several years__
 [left 38]
-image golf-mower 1:1 w=500
+image farmland 1:1 w=500
 [right]
-big @gc Mowers for a golf course
+big @gc Land that it does not need
 list plain
 - @gc2 The profit: __@gc2+0.6 $9,000__
 - @gc3 The payments: __@gc4 over three years__
@@ -265,7 +265,7 @@ buckets h=230
 text @e3 Expense now, deduction later: __@e3b* both are assets__
 ```
 
-Here are three more that the exam likes. The first is [ti0] an installment sale. [gc] In Year 1, Grizzly sells mowers to a golf course, [gc2] at a profit of $9,000. [gc3] The golf course pays [gc4] over three years. [ins] [i1] The books count the whole profit [i1b] in Year 1. [i2] The return counts it [ti1] as the cash comes in, $3,000 a year, [i2a] [i2b] so [i3] at the end of Year 1, [i3b] $6,000 is still to be taxed. That's [i3c] a liability. [re] The second is the one that people miss. In December, somebody [re1] pays Grizzly early, $12,000 to rent space in its warehouse for all of Year 2. [q1] The return taxes that [ti2] [q1b] right away. [q2] The books wait until [q2b] Year 2, when it's earned. On the books, rent that's paid early is a liability. [q3] But its deferred tax is [q3b] an asset, because the tax is already paid, and it won't be paid again in Year 2. [es] The third is anything that the books [ti3] estimate. [e1] Some customers may not pay, [e1b] and the return waits until a specific account [e1c] is written off. [e2] Some mowers are out of date, [e2b] and the return waits until they're [e2c] sold or scrapped. [e3] It's an expense now, and a deduction later, so [e3b] both are assets.
+Here are three more that the exam likes. The first is [ti0] an installment sale. [gc] In Year 1, Grizzly sells a piece of land that it doesn't need, [gc2] at a profit of $9,000. [gc3] The buyer pays [gc4] over three years. [ins] [i1] The books count the whole profit [i1b] in Year 1. [i2] The return counts it [ti1] as the cash comes in, $3,000 a year, [i2a] [i2b] so [i3] at the end of Year 1, [i3b] $6,000 is still to be taxed. That's [i3c] a liability. [re] The second is the one that people miss. In December, somebody [re1] pays Grizzly early, $12,000 to rent space in its warehouse for all of Year 2. [q1] The return taxes that [ti2] [q1b] right away. [q2] The books wait until [q2b] Year 2, when it's earned. On the books, rent that's paid early is a liability. [q3] But its deferred tax is [q3b] an asset, because the tax is already paid, and it won't be paid again in Year 2. [es] The third is anything that the books [ti3] estimate. [e1] Some customers may not pay, [e1b] and the return waits until a specific account [e1c] is written off. [e2] Some mowers are out of date, [e2b] and the return waits until they're [e2c] sold or scrapped. [e3] It's an expense now, and a deduction later, so [e3b] both are assets.
 
 ## On one screen (recap)
 

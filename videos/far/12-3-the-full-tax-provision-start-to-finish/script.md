@@ -130,7 +130,7 @@ image ledger 1:1 w=460
 [right]
 big @o1 At the start of Year 3, and at the end
 list plain
-- @o2 Work out __@o2b both amounts__ of each one
+- @o2 Work out __@o2b each deferred tax__ at both dates
 - @o3 Then look at __@o3b* the change__
 --- @li
 # The machine: the liability __@ti1 goes up by $8,400__
@@ -156,7 +156,7 @@ eq @n1 $8,400 | @n2 - $3,150 | @n3 = ((@n3+0.4 $5,250))
 text @n4 The change in the liability, less the change in the asset, // is __@n4b* the deferred tax expense__
 ```
 
-Some exam questions give you [ti0] only the balances, [o1] at the start of the year, and at the end. [o2] So work out [o2b] both amounts of each one, [o3] and then look at [o3b] the change. [li] Start with the machine, and its liability. [b1] When Year 3 began, the depreciation gap was already [b1a] $60,000. At 21%, that's a liability of [b1b] $12,600. [b2] This year added $40,000, so now it's [b2a] $100,000, and the liability is [b2b] $21,000. [b3] So the liability [ti1] goes up by [b3b] $8,400. [as] Do the same for the warranty. [s1] Bear owed customers [s1a] $20,000 of repairs, so it had an asset of [s1b] $4,200. [s2] Now it's [s2a] $35,000, and [s2b] $7,350. [s3] So the asset [ti2] goes up by [s3b] $3,150. [ne] Now put them together. [n1] Take $8,400 for the liability, [n2] minus $3,150 [ti3] for the asset, [n3] and you're back at $5,250. [n4] So the change in the liability, less the change in the asset, is [n4b] the deferred tax expense.
+Some exam questions give you [ti0] only the balances, [o1] at the start of the year, and at the end. [o2] So work out [o2b] each deferred tax at both dates, [o3] and then look at [o3b] the change. [li] Start with the machine, and its liability. [b1] When Year 3 began, the depreciation gap was already [b1a] $60,000. At 21%, that's a liability of [b1b] $12,600. [b2] This year added $40,000, so now it's [b2a] $100,000, and the liability is [b2b] $21,000. [b3] So the liability [ti1] goes up by [b3b] $8,400. [as] Do the same for the warranty. [s1] Bear owed customers [s1a] $20,000 of repairs, so it had an asset of [s1b] $4,200. [s2] Now it's [s2a] $35,000, and [s2b] $7,350. [s3] So the asset [ti2] goes up by [s3b] $3,150. [ne] Now put them together. [n1] Take $8,400 for the liability, [n2] minus $3,150 [ti3] for the asset, [n3] and you're back at $5,250. [n4] So the change in the liability, less the change in the asset, is [n4b] the deferred tax expense.
 
 ## One entry, four lines (entry)
 
@@ -181,7 +181,7 @@ table The expense | Amount
 
 All of that goes into one entry, with four lines. [e1] Credit income taxes payable, because Bear owes the government $74,550 for this year. [e2] Credit the deferred tax liability, because it went up by $8,400. [e3] Debit the deferred tax asset, because it went up by $3,150. [e4] Now, the expense [ti1] goes in last. Debit income tax expense for whatever makes the entry balance. [fd] So if a question gives you three of the lines, you can always find [ti2] the missing one. [e5] Take the tax payable, [e6] add the change in the liability, [e7] and subtract the change in the asset. [e8] That's [e8b] $79,800, again.
 
-## What does Bear still owe? (paid)
+## What does Bear Co. still owe? (paid)
 
 ```screen
 # Bear Co. paid __@ti0 four times__ during the year
@@ -295,7 +295,7 @@ buckets h=200
   - @h3b Shown __@h3c* net of tax__
 ```
 
-One last thing. Let's go back to 21%, and say that Bear also closed [ti1] its canoe rentals this year. [k1] They lost $50,000 before tax. [k2] That loss saves [k2b] $10,500 of tax. But the saving doesn't go into the $79,800. [k3] It stays with the loss, which becomes [k3b] $39,500. [bt] On the income statement, that gets [ti3] a line of its own. [y1] First, there's the $320,200 that we had before. [y2] Then the loss, [y2b] net of tax, [y3] and that leaves net income of [y3b] $280,700. [af] A gain that skips net income [ti4] works the same way. Say that Bear's available-for-sale bonds went up in value [z1] by [z1b] $30,000. [z2] The deferred tax on that is [z2b] $6,300. It's never in income tax expense. [z3] Other comprehensive income just shows [z3b] $23,700. [fl] The name for all of this is intraperiod tax allocation. [h1] Continuing operations keep [h1b] their own tax, [h1c] $79,800. [h2] Discontinued operations [h2b] are shown [h2c] net of theirs. [h3] And so are the items [h3b] in other comprehensive income, [h3c] net of theirs. Everything carries [ti2] its own tax.
+One last thing. Let's go back to 21%, and say that Bear also closed [ti1] its canoe rentals this year. [k1] They lost $50,000 before tax. [k2] That loss saves [k2b] $10,500 of tax. But the saving doesn't go into the $79,800. [k3] It stays with the loss, which becomes [k3b] $39,500. [bt] On the income statement, that gets [ti3] a line of its own. [y1] First, there's the $320,200 that we had before. [y2] Then the loss, [y2b] net of tax, [y3] and that leaves net income of [y3b] $280,700. [af] A gain that skips net income [ti4] works the same way. Say that Bear's available-for-sale bonds went up in value [z1] by [z1b] $30,000. [z2] The deferred tax on that is [z2b] $6,300. It doesn't go into income tax expense. [z3] Other comprehensive income just shows [z3b] $23,700. [fl] The name for all of this is intraperiod tax allocation. [h1] Continuing operations keep [h1b] their own tax, [h1c] $79,800. [h2] Discontinued operations [h2b] are shown [h2c] net of theirs. [h3] And so are the items [h3b] in other comprehensive income, [h3c] net of theirs. Everything carries [ti2] its own tax.
 
 ## On one screen (recap)
 
