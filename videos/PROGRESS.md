@@ -1,33 +1,24 @@
 # Where the series stands
 
-As of December 28, 2026. All 561 scripts are written and checked, and what is left is the voice.
+As of December 28, 2026. All 561 scripts are written and checked. What is left is the voice, and the new format for the four sections that do not have it yet.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG and FAR. **All 100 REG scripts are in it now,** each checked by a second reader and with its pictures, and 99 of them wait for Rob: the owner asked for no voice yet. **FAR is being rewritten now,** unit by unit: a script with `voice: Rob` at its top is rewritten, and [FAR's rewrite](#fars-rewrite), below, says which ones a second reader has checked. The other sections wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG and FAR. **All 100 REG scripts and all 112 FAR scripts are in it now,** each checked by a second reader and with its pictures, and 210 of them wait for Rob: the owner asked for no voice yet. The other sections wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
-**Don't record FAR with the old voice.** Its recordings by Lauren go with the old scripts, so the 57 under "Voice again" would be paid for twice.
+**FAR's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
-In the current design, 503 videos are rendered: 213 with the voice and 290 silent, with captions. REG's 99 rewritten videos have not been rendered since, so theirs show the old scripts. The other 58 (the first 56 FAR videos under "Voice again", and AUD 5.2 and 7.2) are not, since the recordings they have say the old words.
+In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 210 rewritten videos have only been built and checked since, so the renders of those show the old scripts.
 
-| Section | Scripts | Voiced | Never voiced | Voice again | Credits, about |
+| Section | Scripts | Voiced | To voice | A few passages again | Credits, about |
 |---|---:|---:|---:|---:|---:|
-| FAR | 112 | 112 | None | 57 | 12,000 |
+| FAR | 112 | 1 | 111 | None | None (Rob: $14) |
 | AUD | 98 | 65 | 33 | 3 | 50,000 |
 | REG | 100 | 1 | 99 | None | None (Rob: $12) |
 | BAR | 94 | 5 | 89 | None | 139,000 |
 | ISC | 78 | 78 | None | None | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **561** | **266** | **295** | **60** | **318,000** |
+| **All** | **561** | **155** | **406** | **3** | **306,000** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
-
-## FAR's rewrite
-
-| | Videos |
-|---|---|
-| Rewritten | All 112, with 2.3, the pilot |
-| Checked by a second reader | All 112 |
-
-Nothing in it is recorded, but 2.3. Record a video only when it is in the second row.
 
 ## When a video moves to the new format
 
@@ -60,31 +51,49 @@ All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob
 - **The model is a public preview,** so it can change without notice. The section was voiced in one afternoon (December 26, 2026), so listen to a passage recorded later beside the ones around it.
 - **Disclosure.** Mistral's terms say its speech may not be passed off as a person's, so say wherever the videos are published that the voice is generated.
 
-## Voice again: 60 videos, about 13,000 credits
+## Voice again: 3 videos, about 1,000 credits
 
-The reviews changed words in these after they were voiced, so their recordings and their `captions.srt` say the old ones. Start here: they are cheap, and FAR is finished once they are done.
+The reviews changed words in these after they were voiced, so their recordings and their `captions.srt` say the old ones: AUD 0.1 (the voice spells out "A-U-D"; it is one word), 5.2, and 7.2. They wait for AUD's rewrite, if the owner wants one.
 
-- **FAR (56):** 0.1, 1.2, 1.3, 1.4, 1.5, 2.1, 2.4, 2.5, 2.7, 2.8, 2.10, 2.12, 3.3, 3.5, 3.6, 4.3, 4.6, 5.3, 6.1, 6.2, 6.4, 7.2, 7.3, 7.5, 8.4, 8.6, 9.6, 10.3, 10.4, 10.6, 10.8, 11.3, 11.4, 11.5, 11.6, 12.1, 12.5, 12.6, 12.8, 13.2, 13.3, 13.4, 14.3, 14.4, 15.4, 15.6, 15.7, 15.8, 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8
-- **FAR 4.1:** its words did not change, but the voice says "the thirty-onest" for "the 31st", which `narrate.py` used to spell that way. It is rendered with the slip.
-- **AUD (3):** 0.1 (the voice spells out "A-U-D"; it is one word), 5.2, 7.2
-
-Only the passages that changed are voiced, which is why it costs so little. That holds where the earlier recordings are kept (`~/.cache/cpabear-videos/voiced`). On a new machine, bring them back first from [cpabear/narration](https://github.com/cpabear/narration), as the [README](README.md#keep-the-recordings) says. Without them, these 60 cost about 94,000 credits.
-
-```bash
-for n in 0-1 1-2 1-3 1-4 1-5 2-1 2-4 2-5 2-7 2-8 2-10 2-12 3-3 3-5 3-6 4-1 4-3 4-6 5-3 6-1 6-2 6-4 7-2 7-3 7-5 8-4 8-6 9-6 10-3 10-4 10-6 10-8 11-3 11-4 11-5 11-6 12-1 12-5 12-6 12-8 13-2 13-3 13-4 14-3 14-4 15-4 15-6 15-7 15-8 16-1 16-2 16-3 16-4 16-5 16-6 16-7 16-8; do .venv/bin/python videos/narrate.py videos/far/$n-*/ || break; done
-```
+Only the passages that changed are voiced, which is why it costs so little. That holds where the earlier recordings are kept (`~/.cache/cpabear-videos/voiced`). On a new machine, bring them back first from [cpabear/narration](https://github.com/cpabear/narration), as the [README](README.md#keep-the-recordings) says.
 
 ```bash
 for n in 0-1 5-2 7-2; do .venv/bin/python videos/narrate.py videos/aud/$n-*/ || break; done
 ```
 
-## Never voiced: 295 videos, about 305,000 credits and $12
+## To voice: 406 videos, about 305,000 credits and $26
 
-A video that has been voiced has a `captions.srt` beside its `script.md`, and one that never was does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
+A video whose present words are voiced has a `captions.srt` beside its `script.md`, and one that waits does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
 
 ```bash
 for d in $(ls -dv videos/{far,aud,reg,bar,isc,tcp}/*/); do [ -f "$d/captions.srt" ] || echo "$d"; done
 ```
+
+### FAR: 111 videos with Rob, about 1,045,000 characters, or $14
+
+These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. That is before any retakes, and it passes `ASK_AT`, so ask the project's owner before raising it.
+
+One of them tells a story that isn't over, so look it up again before you voice it: 7.4 (Masimo and Apple: both sides appealed in July 2026, and the video says that Masimo has recorded no gain).
+
+| Unit | To voice | Videos | Characters |
+|---|---:|---|---:|
+| 0. Start here | 1 of 1 | 0.1 | 9,600 |
+| 1. Foundations | 5 of 5 | 1.1, 1.2, 1.3, 1.4, 1.5 | 45,600 |
+| 2. The financial statements | 11 of 12 | 2.1, 2.2, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 2.10, 2.11, 2.12 | 103,100 |
+| 3. Cash and receivables | 6 of 6 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 | 55,800 |
+| 4. Inventory | 6 of 6 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6 | 55,500 |
+| 5. Property, plant, and equipment | 6 of 6 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6 | 57,200 |
+| 6. Investments and intangible assets | 7 of 7 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7 | 63,600 |
+| 7. Current liabilities, warranties, and contingencies | 7 of 7 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7 | 66,300 |
+| 8. Notes and bonds payable | 7 of 7 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7 | 67,400 |
+| 9. Equity and partnerships | 6 of 6 | 9.1, 9.2, 9.3, 9.4, 9.5, 9.6 | 57,200 |
+| 10. Revenue | 9 of 9 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9 | 84,600 |
+| 11. Leases | 7 of 7 | 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7 | 68,700 |
+| 12. Income taxes | 8 of 8 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8 | 76,200 |
+| 13. Accounting changes, subsequent events, and fair value | 4 of 4 | 13.1, 13.2, 13.3, 13.4 | 38,000 |
+| 14. Consolidation and foreign currency | 5 of 5 | 14.1, 14.2, 14.3, 14.4, 14.5 | 48,200 |
+| 15. Not-for-profits and governments | 8 of 8 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8 | 73,700 |
+| 16. Public companies, other bases, and ratios | 8 of 8 | 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8 | 74,900 |
 
 ### AUD: 33 videos, about 50,000 credits
 
