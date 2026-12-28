@@ -191,7 +191,7 @@ const inline = (text, time = null) => {
     .replace(/(?<![a-z]):([a-z][a-z0-9-]+):(?!\w)/g, (_, id) => icon(id))
     .replace(/!\[([\w-]+)\]/g, (_, id) => pic(id))
     .replace(/\{([a-z][\w-]*)\}/g, (_, name) => { const logo = logoOf(name); return `<img class="company" src="${logo.src}" alt="" style="--h:${logoTall(logo, 4.6, 0.7, 1.35).toFixed(3)}em" />`; })
-    .replace(/\[(g|q):(.+?)\]/g, '<span class="$1">$2</span>')
+    .replace(/\[(g|q|unit):(.+?)\]/g, '<span class="$1">$2</span>')
     .replace(/ (?=(?:Inc|Co|Corp)\.|LLP\b|LLC\b|LP\b)/g, "&nbsp;") // a company's name stays on one line
     .replace(/ \/\/ /g, "<br />");
 };
@@ -238,7 +238,7 @@ const table = (args, items, start, kind) => {
   let heads = args.trim(); // one with no | heads the first column alone
   if (kind === "st") [caption, heads] = args.includes("|") ? [args.slice(0, args.indexOf("|")).trim(), args.slice(args.indexOf("|"))] : [args, ""];
   // A column of amounts lines up on the right, and any other on the left.
-  const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?(%?\)|[%x]|[FU])?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?(=[a-z]+)?!?\*?|\*\*|==|~~|__|\(\(|\)\)|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
+  const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?(%?\)|[%x]|[FU]|(?:b|m|tr)illion\)?)?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?(=[a-z]+)?!?\*?|\*\*|==|~~|__|\(\(|\)\)|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
   const onRight = Array.from({ length: Math.max(...items.map((i) => cells(i.rest).length)) }, (_, c) => {
     const own = items.map((i) => (cells(i.rest)[c] ?? "").trim()).filter(Boolean);
     return c > 0 && (kind === "st" || (own.length > 0 && own.filter(amount).length * 2 >= own.length));
@@ -261,6 +261,7 @@ const table = (args, items, start, kind) => {
       const left = raw.startsWith("<");
       let [t, rest] = takeCue(left ? raw.slice(1).trim() : raw);
       if (plain[c]) rest = rest.replaceAll("**", "");
+      if (c > 0 && amount(rest)) rest = rest.replace(/ ((?:b|m|tr)illion)\b/, " [unit:$1]"); // the number is what to read, so its unit is quiet
       const inner = `<span${t === null ? "" : `${fx(t)} style="display:inline-block"`}>${pair(rest, { bold: false, time: t ?? times[n], lit, place: c })}</span>`;
       return `<td${left || !onRight[c] ? ' class="l"' : /[a-z]-[a-z]/i.test(rest) ? ' class="w"' : ""}${indent ? ` style="padding-left:${0.2 + indent * 1.1}em"` : ""}>${rest || kind === "st" ? inner : ""}</td>`;
     }).join("");

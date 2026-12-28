@@ -96,7 +96,7 @@ Pictures are the owner's favorite part, and they keep a tired viewer watching. *
 ## Real companies on a slide
 
 - **The logo** goes on each board about the company: `logo uber` on the line under the title (see Companies' logos in the README). `videos/logos/` has the files. Courts, agencies, and universities have none.
-- **Round a real company's figures,** as the voice says them: "$13 billion" on the slide, never "13,326" under "In millions". Write "billion" or "million" out in each cell, and "Rounded, from ..." in the source line. Pick a rounding at which a table still adds up. Keep an exact figure only where the exact one is the point, such as a share price or an amount in a court's order.
+- **Round a real company's figures,** as the voice says them: "$13 billion" on the slide, never "13,326" under "In millions". Write "billion" or "million" out in each cell (a table shows the word in gray, so the number stands out), and "Rounded, from ..." in the source line. Pick a rounding at which a table still adds up. Keep an exact figure only where the exact one is the point, such as a share price or an amount in a court's order.
 - **Give the year:** of the sale, the filing, or the case ("In California, 2000 to 2007").
 - **Say where a quote and a figure are from:** the filing or release and its date, or the court and the year, in a `small` line: "WeWork's Form 10-Q for the second quarter of 2023, filed August 8, 2023". A quote is word for word.
 
