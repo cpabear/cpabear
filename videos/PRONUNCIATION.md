@@ -28,6 +28,8 @@ How sure each one is: **Heard** means real people said it that way in the record
 |---|---|---|
 | SOC 1, SOC 2, SOC 3 | "sock one", "sock two", "sock three" | Published (TechTarget) |
 | SIEM | "sim" ("seam" is less common) | Published (Splunk) |
+| NASBA | "NAS-buh", with a soft s | Heard (two podcast speakers) |
+| DIF | "diff" | Heard (one tax attorney's podcast) |
 | CISO | "SEE-so" | Heard. Some people say "SISS-oh" or the letters |
 | COBIT | "KOH-bit", like COVID with a b | Heard |
 | HIPAA | "HIP-uh" | Published (Wikipedia) |
@@ -55,7 +57,7 @@ How sure each one is: **Heard** means real people said it that way in the record
 
 ## Said by its letters
 
-IT, HR, ID, AI, SEC, IRS, CPA, AICPA, PCAOB, SQL, ERP, EDI, ETL, ELT, API, AES, TLS, ACL, XSS, DMZ, EDR, MFA, DLP, APT, USB, RPO, RTO, MTD, MTTR, MTBF, SLA, QA, BPMN, RPA, OLTP, GDPR, PCI DSS, HHS, PHI, CIS, CUEC, CSOC, TSB, CI/CD ("C-I-C-D"), AOCI, OCI, PBO, NOL, AGI, QBI.
+IT, HR, ID, AI, SEC, IRS, CPA, AICPA, PCAOB, UAA, SQL, ERP, EDI, ETL, ELT, API, AES, TLS, ACL, XSS, DMZ, EDR, MFA, DLP, APT, USB, RPO, RTO, MTD, MTTR, MTBF, SLA, QA, BPMN, RPA, OLTP, GDPR, PCI DSS, HHS, PHI, CIS, CUEC, CSOC, TSB, CI/CD ("C-I-C-D"), AOCI, OCI, PBO, NOL, AGI, QBI.
 
 - Say them evenly and quickly, as one unit, with the stress on the last letter: "R-P-O", not three separate words.
 - **SQL** is "S-Q-L" or "sequel", and both are published (Wikipedia). The series says "S-Q-L" throughout.

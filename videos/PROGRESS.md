@@ -2,7 +2,7 @@
 
 As of December 28, 2026. All 561 scripts are written and checked, and what is left is the voice.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). If it is approved, every other script changes, and so do the counts below.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG alone, whose other 99 scripts are being rewritten now, with their pictures and without any voice: a REG script with `voice: Rob` at its top is done. The other sections wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
 In the current design, 503 videos are rendered: 213 with the voice and 290 silent, with captions. The other 58 (the first 56 FAR videos under "Voice again", and AUD 5.2 and 7.2) are not, since the recordings they have say the old words.
 

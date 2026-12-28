@@ -66,9 +66,9 @@ No published IRS Office of Professional Responsibility case about failing to tel
 
 ## 1.3 Preparer penalties
 ### The meals that were free (no logo)
-- What happened: A CPA who specialized in tax returns for ship crews deducted the cost of their meals. Their employers had given them the meals for free. In 2000, the Tax Court ruled against two of the CPA's clients. The CPA stopped for ocean crews for a while, then claimed it again, and claimed it for tugboat and barge crews too. In 2009, a federal appeals court upheld an order that barred the CPA for good from preparing returns with that deduction, and made the CPA tell the clients that the advice was wrong.
+- What happened: A CPA who specialized in tax returns for ship crews deducted the cost of their meals. Their employers had given them the meals for free. In 2000, the Tax Court ruled against two of the CPA's clients. The CPA stopped for ocean crews for a while, then claimed it again, and claimed it for tugboat and barge crews too. In 2009, a federal appeals court upheld an order of 2007 that barred the CPA for good from preparing returns with that deduction, and made the CPA tell the clients that the advice was wrong.
 - What it shows: An unreasonable position. The court found that it had less than a one in three chance of being upheld, that the good-faith defense failed, and that a court can order a preparer to stop.
-- Quote, exact: "claiming this additional meal deduction [when meals are provided] is considered double dipping" (the CPA's own words)
+- Quote, exact: "claiming this additional meal deduction [when meals are provided] is considered double dipping" (the CPA's own words, written in a trade magazine)
 - For the slide's source line: United States v. Kapp, federal appeals court in California, 2009
 - Careful: Say "a CPA", not the name; the name may stand only in the source line as the case's title. The case is a court order to stop, not a penalty of a certain amount. "One in three" was the standard for those years. Today's is the chapter's: substantial authority, or a reasonable basis if disclosed.
 - Source: https://static.case.law/f3d/564/cases/1103-01.json (564 F.3d 1103, 9th Cir., May 4, 2009; opened, yes)
@@ -323,7 +323,7 @@ Dropped: Willie Nelson and Price Waterhouse. The sources disagree on the amount 
 - Source: https://static.case.law/f3d/569/cases/0626-01.json (569 F.3d 626; opened, yes)
 
 ### H&R Block and the ad trackers (logo: h-r-block)
-- What happened: Los Angeles County sued H&R Block. It said that tracking tools on the company's website, such as Meta's, sent customers' tax information to advertising companies without their consent. In July 2026, H&R Block settled for $515,000, most of it for customers who had used the site between November 2019 and November 2022.
+- What happened: Los Angeles County settled with H&R Block (the release calls it a "pre-litigation settlement", so do not say that the county sued). The county said that tracking tools on the company's website, such as Meta's, sent customers' tax information to advertising companies without their consent. In July 2026, H&R Block settled for $515,000, most of it for customers who had used the site between November 2019 and November 2022.
 - What it shows: A client's information is confidential, and the test is consent.
 - Figures: $515,000, with $367,540 of it for customers.
 - For the slide's source line: Los Angeles County, July 23, 2026
