@@ -32,7 +32,7 @@ def format_of(text, talk, entry, folder, sec, boards_end):
     if len(plain) > len(boards) * 0.5: look.append(f"{len(plain)} of {len(boards)} titles have no mark: does the voice say any of them? " + "; ".join(plain[:4]))
     if not re.search(r"@\w+(?:[+][\d.]+)?(?:=\w+)?\*", text): look.append("no mark is kept with a star: which words should a viewer leave with?")
     for scene, s in screens:
-        for m in re.finditer(rf"\b(?:{BEARS})\b(?!'s \w+ (?:Inc|Co|Corp)\b)(?=[ ',.?|_)]|$)(?! (?:[A-Z]\w+ )?(?:Inc|Co|Corp|LLC|LLP|LP|Industries|Bear|&|and Sons|Partners|Bank|Foods|Cafe|County|Holdings|Trust|Foundation)\b)", s, re.M): look.append(f"a company goes by its full name on a slide: {scene}: ...{s[max(0, m.start() - 25):m.end() + 18]!r}")
+        for m in re.finditer(rf"\b(?:{BEARS})\b(?!'s \w+ (?:Inc|Co|Corp)\b)(?=[ ',.?|_)]|$)(?! (?:[A-Z]\w+ )?(?:Inc|Co|Corp|LLC|LLP|LP|Industries|Bear|&|and Sons|Partners|Bank|Foods|Cafe|County|Holdings|Trust|Foundation|Entertainment)\b)", s, re.M): look.append(f"a company goes by its full name on a slide: {scene}: ...{s[max(0, m.start() - 25):m.end() + 18]!r}")
     here = f"{V}{sec}/{folder}/pictures.json"; own = json.load(open(here)) if os.path.exists(here) else {}
     used = {n.split()[0] for f in re.findall(r"!\[([^\]]+)\]|^(?:\s*- )?image (?:@\S+ )?([\w-]+)|\b(?:name|picture)=\"([\w-]+)\"|\bcut=([\w-]+)", text, re.M) for n in f if n}
     for n in sorted(set(own) - used): fix.append(f"pictures.json describes {n!r}, which no slide shows")
