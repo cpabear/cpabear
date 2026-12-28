@@ -180,802 +180,802 @@ If you get three yeses,
 it's reported separately.
 
 40
-00:02:01,489 --> 00:02:03,073
+00:02:01,069 --> 00:02:02,653
 The second question is the hard one,
 
 41
-00:02:03,073 --> 00:02:05,229
+00:02:02,653 --> 00:02:04,809
 so let's look at some companies you know.
 
 42
-00:02:05,469 --> 00:02:09,089
+00:02:05,049 --> 00:02:08,669
 General Electric used to be in
 several big businesses at once.
 
 43
-00:02:09,189 --> 00:02:12,513
+00:02:08,769 --> 00:02:12,093
 In 2023, it split off its
 health care business,
 
 44
-00:02:12,513 --> 00:02:14,289
+00:02:12,093 --> 00:02:13,869
 which makes medical scanners.
 
 45
-00:02:14,289 --> 00:02:17,329
+00:02:13,869 --> 00:02:16,909
 In 2024, it split off
 the business that makes
 
 46
-00:02:17,329 --> 00:02:19,669
+00:02:16,909 --> 00:02:19,249
 power equipment and wind turbines.
 
 47
-00:02:19,669 --> 00:02:21,929
+00:02:19,249 --> 00:02:21,509
 What's left makes jet engines.
 
 48
-00:02:22,089 --> 00:02:25,889
+00:02:21,669 --> 00:02:25,469
 Both of the businesses that left
 went into discontinued operations.
 
 49
-00:02:26,029 --> 00:02:29,099
+00:02:25,609 --> 00:02:28,679
 In 2021, IBM split off Kyndryl,
 
 50
-00:02:29,099 --> 00:02:32,289
+00:02:28,679 --> 00:02:31,869
 the unit that ran computer
 systems for other companies.
 
 51
-00:02:32,289 --> 00:02:34,209
+00:02:31,869 --> 00:02:33,789
 Discontinued operations again.
 
 52
-00:02:34,329 --> 00:02:37,340
+00:02:33,909 --> 00:02:36,920
 But around the same time,
 Walmart agreed to sell Asda,
 
 53
-00:02:37,340 --> 00:02:42,209
+00:02:36,920 --> 00:02:41,789
 one of the big supermarket chains in
 Britain, for more than $9 billion.
 
 54
-00:02:42,209 --> 00:02:45,651
+00:02:41,789 --> 00:02:45,231
 And Walmart's income statement
 for that year has no discontinued
 
 55
-00:02:45,651 --> 00:02:47,269
+00:02:45,231 --> 00:02:46,849
 operations line at all.
 
 56
-00:02:47,429 --> 00:02:50,667
+00:02:47,009 --> 00:02:50,247
 It put a loss of $5.5
 billion on the sale in
 
 57
-00:02:50,667 --> 00:02:53,369
+00:02:50,247 --> 00:02:52,949
 with its other gains and losses.
 
 58
-00:02:53,469 --> 00:02:54,469
+00:02:53,049 --> 00:02:54,049
 How can that be?
 
 59
-00:02:56,019 --> 00:02:57,787
+00:02:55,599 --> 00:02:57,367
 Walmart doesn't spell out its reasoning,
 
 60
-00:02:57,787 --> 00:02:59,739
+00:02:57,367 --> 00:02:59,319
 but look at the size of the company.
 
 61
-00:02:59,859 --> 00:03:03,759
+00:02:59,439 --> 00:03:03,339
 Its revenue that year was $559 billion.
 
 62
-00:03:03,939 --> 00:03:06,879
+00:03:03,519 --> 00:03:06,459
 Next to that, a $9
 billion sale is a sliver,
 
 63
-00:03:06,879 --> 00:03:11,177
+00:03:06,459 --> 00:03:10,757
 and Walmart was still selling groceries
 in the United States and many
 
 64
-00:03:11,177 --> 00:03:12,559
+00:03:10,757 --> 00:03:12,139
 other countries.
 
 65
-00:03:12,679 --> 00:03:14,599
+00:03:12,259 --> 00:03:14,179
 The rules don't give a percentage.
 
 66
-00:03:14,599 --> 00:03:17,911
+00:03:14,179 --> 00:03:17,491
 It's a judgment about the whole
 company, and the bigger the company,
 
 67
-00:03:17,911 --> 00:03:19,899
+00:03:17,491 --> 00:03:19,479
 the bigger the change has to be.
 
 68
-00:03:20,099 --> 00:03:22,379
+00:03:19,679 --> 00:03:21,959
 On the exam, you'll usually be told.
 
 69
-00:03:22,499 --> 00:03:26,759
+00:03:22,079 --> 00:03:26,339
 Look for the words "strategic
 shift", or "major line of business".
 
 70
-00:03:28,382 --> 00:03:31,702
+00:03:27,962 --> 00:03:31,282
 Now let's use a smaller company,
 so we can work with the numbers.
 
 71
-00:03:31,862 --> 00:03:34,102
+00:03:31,442 --> 00:03:33,682
 Koala Inc. has two businesses.
 
 72
-00:03:34,102 --> 00:03:38,482
+00:03:33,682 --> 00:03:38,062
 It sells tea in grocery stores,
 and it runs a chain of 60 cafes.
 
 73
-00:03:40,032 --> 00:03:41,852
+00:03:39,612 --> 00:03:41,432
 So try the three questions.
 
 74
-00:03:41,952 --> 00:03:44,812
+00:03:41,532 --> 00:03:44,392
 Koala closes 3 of its 60 cafes.
 
 75
-00:03:44,932 --> 00:03:49,132
+00:03:44,512 --> 00:03:48,712
 Each cafe has its own sales and
 costs, so it can be a component.
 
 76
-00:03:49,132 --> 00:03:52,072
+00:03:48,712 --> 00:03:51,652
 But closing a few of them
 happens all the time.
 
 77
-00:03:52,072 --> 00:03:56,372
+00:03:51,652 --> 00:03:55,952
 There's no strategic shift, so it
 stays in continuing operations.
 
 78
-00:03:56,372 --> 00:03:58,272
+00:03:55,952 --> 00:03:57,852
 It sells its head office building.
 
 79
-00:03:58,272 --> 00:04:01,532
+00:03:57,852 --> 00:04:01,112
 That's an asset, not a business
 with sales of its own.
 
 80
-00:04:01,652 --> 00:04:02,892
+00:04:01,232 --> 00:04:02,472
 Continuing again.
 
 81
-00:04:02,992 --> 00:04:05,152
+00:04:02,572 --> 00:04:04,732
 It sells every cafe it has.
 
 82
-00:04:05,152 --> 00:04:08,312
+00:04:04,732 --> 00:04:07,892
 That's a whole line of
 business, about to disappear.
 
 83
-00:04:08,452 --> 00:04:10,332
+00:04:08,032 --> 00:04:09,912
 This one is a discontinued operation,
 
 84
-00:04:10,332 --> 00:04:12,712
+00:04:09,912 --> 00:04:12,292
 and it's the one we'll follow from here.
 
 85
-00:04:14,310 --> 00:04:17,610
+00:04:13,890 --> 00:04:17,190
 The third question has a trap
 in it, so look at the dates.
 
 86
-00:04:17,710 --> 00:04:21,530
+00:04:17,290 --> 00:04:21,110
 Koala's cafes met the
 held-for-sale tests on October 1.
 
 87
-00:04:21,530 --> 00:04:22,905
+00:04:21,110 --> 00:04:22,485
 That's before year-end,
 
 88
-00:04:22,905 --> 00:04:25,799
+00:04:22,485 --> 00:04:25,379
 so they're discontinued operations
 in the Year 2 statements,
 
 89
-00:04:25,799 --> 00:04:28,050
+00:04:25,379 --> 00:04:27,630
 even though they haven't been sold yet.
 
 90
-00:04:28,330 --> 00:04:30,850
+00:04:27,910 --> 00:04:30,430
 Those statements come out on March 15.
 
 91
-00:04:30,950 --> 00:04:34,630
+00:04:30,530 --> 00:04:34,210
 Now, what if the cafes had
 met the tests on February 10?
 
 92
-00:04:34,630 --> 00:04:37,870
+00:04:34,210 --> 00:04:37,450
 That's after year-end, but before
 the statements are issued.
 
 93
-00:04:38,170 --> 00:04:40,750
+00:04:37,750 --> 00:04:40,330
 Then for Year 2, nothing gets split off.
 
 94
-00:04:40,950 --> 00:04:43,463
+00:04:40,530 --> 00:04:43,043
 The cafes stay in continuing operations,
 
 95
-00:04:43,463 --> 00:04:45,930
+00:04:43,043 --> 00:04:45,510
 and a note describes
 the plan to sell them.
 
 96
-00:04:45,930 --> 00:04:49,290
+00:04:45,510 --> 00:04:48,870
 What counts is how things stood
 on the last day of the year.
 
 97
-00:04:50,938 --> 00:04:53,298
+00:04:50,518 --> 00:04:52,878
 The discontinued part has two pieces.
 
 98
-00:04:53,298 --> 00:04:56,842
+00:04:52,878 --> 00:04:56,422
 The first is what the cafes
 earned or lost during the year,
 
 99
-00:04:56,842 --> 00:04:58,778
+00:04:56,422 --> 00:04:58,358
 and three costs need care.
 
 100
-00:04:58,898 --> 00:05:00,378
+00:04:58,478 --> 00:04:59,958
 One is depreciation.
 
 101
-00:05:00,538 --> 00:05:03,238
+00:05:00,118 --> 00:05:02,818
 It stops on the day the
 cafes are held for sale.
 
 102
-00:05:03,238 --> 00:05:07,871
+00:05:02,818 --> 00:05:07,451
 They normally have $48,000 a year,
 but Koala records only nine months,
 
 103
-00:05:07,871 --> 00:05:09,598
+00:05:07,451 --> 00:05:09,178
 January through September.
 
 104
-00:05:09,598 --> 00:05:11,798
+00:05:09,178 --> 00:05:11,378
 That's $36,000.
 
 105
-00:05:11,898 --> 00:05:14,518
+00:05:11,478 --> 00:05:14,098
 The interest on what the
 cafes owe keeps going.
 
 106
-00:05:16,068 --> 00:05:17,748
+00:05:15,648 --> 00:05:17,328
 Now put the pieces together.
 
 107
-00:05:17,748 --> 00:05:23,208
+00:05:17,328 --> 00:05:22,788
 The cafes brought in $500,000,
 and spent $510,000 to run.
 
 108
-00:05:23,368 --> 00:05:26,708
+00:05:22,948 --> 00:05:26,288
 Nine months of depreciation, $36,000.
 
 109
-00:05:26,888 --> 00:05:28,388
+00:05:26,468 --> 00:05:27,968
 Second, interest.
 
 110
-00:05:28,388 --> 00:05:31,118
+00:05:27,968 --> 00:05:30,698
 This loan has to be paid back
 when the cafes are sold,
 
 111
-00:05:31,118 --> 00:05:33,088
+00:05:30,698 --> 00:05:32,668
 so its interest goes with them.
 
 112
-00:05:33,088 --> 00:05:35,808
+00:05:32,668 --> 00:05:35,388
 The same is true of a loan
 that the buyer will take over.
 
 113
-00:05:35,808 --> 00:05:38,168
+00:05:35,388 --> 00:05:37,748
 That's a loss of $60,000.
 
 114
-00:05:38,168 --> 00:05:40,368
+00:05:37,748 --> 00:05:39,948
 And third, head office costs.
 
 115
-00:05:40,368 --> 00:05:44,588
+00:05:39,948 --> 00:05:44,168
 Koala has always charged the
 cafes $25,000 for those.
 
 116
-00:05:44,588 --> 00:05:45,508
+00:05:44,168 --> 00:05:45,088
 Leave it out.
 
 117
-00:05:45,508 --> 00:05:48,330
+00:05:45,088 --> 00:05:47,910
 Selling the cafes won't make
 the head office any cheaper,
 
 118
-00:05:48,330 --> 00:05:50,288
+00:05:47,910 --> 00:05:49,868
 so that cost stays with the tea.
 
 119
-00:05:51,867 --> 00:05:53,807
+00:05:51,447 --> 00:05:53,387
 The second piece is the write-down.
 
 120
-00:05:53,807 --> 00:05:57,692
+00:05:53,387 --> 00:05:57,272
 Something that's held for sale is
 carried at the lower of two numbers:
 
 121
-00:05:57,692 --> 00:06:01,287
+00:05:57,272 --> 00:06:00,867
 its carrying amount, or its
 fair value less costs to sell.
 
 122
-00:06:01,287 --> 00:06:04,787
+00:06:00,867 --> 00:06:04,367
 Koala's cafes are carried at $700,000.
 
 123
-00:06:04,787 --> 00:06:08,387
+00:06:04,367 --> 00:06:07,967
 A buyer would probably pay $640,000.
 
 124
-00:06:08,387 --> 00:06:11,927
+00:06:07,967 --> 00:06:11,507
 But it'll cost Koala about
 $20,000 to sell them.
 
 125
-00:06:11,927 --> 00:06:18,027
+00:06:11,507 --> 00:06:17,607
 So Koala can expect to keep
 $620,000, not $640,000.
 
 126
-00:06:18,027 --> 00:06:20,907
+00:06:17,607 --> 00:06:20,487
 The rest is a loss, $80,000.
 
 127
-00:06:20,907 --> 00:06:22,921
+00:06:20,487 --> 00:06:22,501
 Forgetting the costs to sell is one of the
 
 128
-00:06:22,921 --> 00:06:25,087
+00:06:22,501 --> 00:06:24,667
 most common mistakes on this topic.
 
 129
-00:06:26,637 --> 00:06:27,677
+00:06:26,217 --> 00:06:27,257
 Here's the entry.
 
 130
-00:06:27,777 --> 00:06:31,297
+00:06:27,357 --> 00:06:30,877
 Debit an impairment loss,
 in discontinued operations,
 
 131
-00:06:31,297 --> 00:06:33,997
+00:06:30,877 --> 00:06:33,577
 and credit the net assets of the cafes.
 
 132
-00:06:33,997 --> 00:06:35,857
+00:06:33,577 --> 00:06:35,437
 If the cafes had already been sold,
 
 133
-00:06:35,857 --> 00:06:38,897
+00:06:35,437 --> 00:06:38,477
 the gain or loss on the
 sale would take this place.
 
 134
-00:06:40,470 --> 00:06:41,390
+00:06:40,050 --> 00:06:40,970
 Now the tax.
 
 135
-00:06:41,570 --> 00:06:46,610
+00:06:41,150 --> 00:06:46,190
 Everything in this section is reported
 net of tax, at Koala's 25% rate.
 
 136
-00:06:46,610 --> 00:06:51,610
+00:06:46,190 --> 00:06:51,190
 The $60,000 operating loss
 saves Koala $15,000 of tax,
 
 137
-00:06:51,610 --> 00:06:54,610
+00:06:51,190 --> 00:06:54,190
 so it costs $45,000 after tax.
 
 138
-00:06:54,770 --> 00:07:00,510
+00:06:54,350 --> 00:07:00,090
 The $80,000 write-down saves
 $20,000, and that leaves $60,000.
 
 139
-00:07:00,510 --> 00:07:06,610
+00:07:00,090 --> 00:07:06,190
 Together, that's $140,000
 before tax, and $105,000 after.
 
 140
-00:07:06,610 --> 00:07:07,530
+00:07:06,190 --> 00:07:07,110
 Why bother?
 
 141
-00:07:07,530 --> 00:07:11,242
+00:07:07,110 --> 00:07:10,822
 Because if the tax savings from the
 cafes were mixed in with the regular
 
 142
-00:07:11,242 --> 00:07:13,581
+00:07:10,822 --> 00:07:13,161
 tax line, the tea business
 would look like it
 
 143
-00:07:13,581 --> 00:07:15,710
+00:07:13,161 --> 00:07:15,290
 pays less tax than it really does.
 
 144
-00:07:15,710 --> 00:07:19,270
+00:07:15,290 --> 00:07:18,850
 Keeping each piece with its own
 tax keeps the two halves clean.
 
 145
-00:07:20,840 --> 00:07:23,020
+00:07:20,420 --> 00:07:22,600
 So here's the bottom of the statement.
 
 146
-00:07:23,140 --> 00:07:28,780
+00:07:22,720 --> 00:07:28,360
 The tea earned $400,000 before
 tax, and $300,000 after.
 
 147
-00:07:28,880 --> 00:07:31,400
+00:07:28,460 --> 00:07:30,980
 That's income from continuing operations.
 
 148
-00:07:31,600 --> 00:07:34,780
+00:07:31,180 --> 00:07:34,360
 Below it, in a section of
 its own, come the cafes.
 
 149
-00:07:34,960 --> 00:07:38,480
+00:07:34,540 --> 00:07:38,060
 The operating loss, and the
 write-down, each net of tax.
 
 150
-00:07:38,880 --> 00:07:42,400
+00:07:38,460 --> 00:07:41,980
 And net income is $195,000.
 
 151
-00:07:42,660 --> 00:07:44,560
+00:07:42,240 --> 00:07:44,140
 Now look at the Year 1 column.
 
 152
-00:07:44,800 --> 00:07:46,989
+00:07:44,380 --> 00:07:46,569
 The cafes weren't for sale back then,
 
 153
-00:07:46,989 --> 00:07:49,440
+00:07:46,569 --> 00:07:49,020
 but their results were
 moved down here, too.
 
 154
-00:07:49,820 --> 00:07:53,760
+00:07:49,400 --> 00:07:53,340
 Every year on the page gets the same
 split, so you can compare them.
 
 155
-00:07:53,940 --> 00:08:00,080
+00:07:53,520 --> 00:07:59,660
 The part that Koala is keeping
 went from $270,000 to $300,000.
 
 156
-00:08:01,630 --> 00:08:04,330
+00:08:01,210 --> 00:08:03,910
 It's Johnson & Johnson's
 story turned around.
 
 157
-00:08:04,590 --> 00:08:08,090
+00:08:04,170 --> 00:08:07,670
 Net income fell, but the
 business that's staying grew.
 
 158
-00:08:08,330 --> 00:08:11,910
+00:08:07,910 --> 00:08:11,490
 The whole drop came from cafes
 that Koala is getting rid of.
 
 159
-00:08:12,010 --> 00:08:14,410
+00:08:11,590 --> 00:08:13,990
 You can only see that
 because of the split.
 
 160
-00:08:15,981 --> 00:08:18,361
+00:08:15,561 --> 00:08:17,941
 The cafes were still waiting for a buyer.
 
 161
-00:08:18,361 --> 00:08:20,961
+00:08:17,941 --> 00:08:20,541
 What if the business is
 already gone by year-end?
 
 162
-00:08:20,961 --> 00:08:22,681
+00:08:20,541 --> 00:08:22,261
 Take Panda Industries.
 
 163
-00:08:22,681 --> 00:08:27,581
+00:08:22,261 --> 00:08:27,161
 It sold its toy division on June 30,
 and the sale was a strategic shift.
 
 164
-00:08:27,701 --> 00:08:31,161
+00:08:27,281 --> 00:08:30,741
 The division's results go in
 only up to the day it was sold.
 
 165
-00:08:31,421 --> 00:08:34,901
+00:08:31,001 --> 00:08:34,481
 In those six months, it
 earned $80,000 before tax.
 
 166
-00:08:35,061 --> 00:08:36,121
+00:08:34,641 --> 00:08:35,701
 Then add the gain.
 
 167
-00:08:36,221 --> 00:08:41,061
+00:08:35,801 --> 00:08:40,641
 Panda sold the division for $120,000
 more than its carrying amount.
 
 168
-00:08:41,061 --> 00:08:47,141
+00:08:40,641 --> 00:08:46,721
 That makes $200,000, and at
 25%, the tax is $50,000.
 
 169
-00:08:47,141 --> 00:08:51,981
+00:08:46,721 --> 00:08:51,561
 So discontinued operations
 are $150,000, net of tax.
 
 170
-00:08:52,081 --> 00:08:55,981
+00:08:51,661 --> 00:08:55,561
 It's the same two pieces, the
 year's results and the disposal.
 
 171
-00:08:55,981 --> 00:08:58,861
+00:08:55,561 --> 00:08:58,441
 Discontinued operations
 don't have to be a loss.
 
 172
-00:09:00,430 --> 00:09:03,450
+00:09:00,010 --> 00:09:03,030
 The income statement isn't
 the only place with a split.
 
 173
-00:09:03,450 --> 00:09:05,190
+00:09:03,030 --> 00:09:04,770
 The balance sheet has one, too.
 
 174
-00:09:05,190 --> 00:09:08,771
+00:09:04,770 --> 00:09:08,351
 What's held for sale gets lines of
 its own, the assets with the assets,
 
 175
-00:09:08,771 --> 00:09:11,150
+00:09:08,351 --> 00:09:10,730
 and the liabilities with the liabilities.
 
 176
-00:09:11,150 --> 00:09:13,350
+00:09:10,730 --> 00:09:12,930
 You don't net them into one number.
 
 177
-00:09:13,490 --> 00:09:15,395
+00:09:13,070 --> 00:09:14,975
 On General Electric's balance sheet,
 
 178
-00:09:15,395 --> 00:09:17,610
+00:09:14,975 --> 00:09:17,190
 the assets of discontinued operations were
 
 179
-00:09:17,610 --> 00:09:21,710
+00:09:17,190 --> 00:09:21,290
 $47.9 billion at the end of 2023.
 
 180
-00:09:21,710 --> 00:09:26,362
+00:09:21,290 --> 00:09:25,942
 GE Vernova left in April 2024,
 and by the end of that year,
 
 181
-00:09:26,362 --> 00:09:29,030
+00:09:25,942 --> 00:09:28,610
 only $1.8 billion was left.
 
 182
-00:09:29,150 --> 00:09:32,870
+00:09:28,730 --> 00:09:32,450
 And for a public company, earnings
 per share gets split as well.
 
 183
-00:09:32,870 --> 00:09:38,391
+00:09:32,450 --> 00:09:37,971
 For 2023, Johnson & Johnson earned
 $5.20 a share from continuing
 
 184
-00:09:38,391 --> 00:09:43,510
+00:09:37,971 --> 00:09:43,090
 operations, and another $8.52
 from discontinued operations.
 
 185
-00:09:43,510 --> 00:09:47,010
+00:09:43,090 --> 00:09:46,590
 Together, that's $13.72.
 
 186
-00:09:47,010 --> 00:09:49,410
+00:09:46,590 --> 00:09:48,990
 If you were guessing next
 year's earnings from that,
 
 187
-00:09:49,410 --> 00:09:51,010
+00:09:48,990 --> 00:09:50,590
 which number would you start with?
 
 188
-00:09:51,150 --> 00:09:52,690
+00:09:50,730 --> 00:09:52,270
 Not the $13.
 
 189
-00:09:54,474 --> 00:09:56,894
+00:09:54,054 --> 00:09:56,474
 One more thing can happen before a sale.
 
 190
-00:09:56,894 --> 00:09:59,566
+00:09:56,474 --> 00:09:59,146
 Say that Koala still
 has the cafes in March,
 
 191
-00:09:59,566 --> 00:10:02,714
+00:09:59,146 --> 00:10:02,294
 and their fair value less
 costs to sell has gone up,
 
 192
-00:10:02,714 --> 00:10:07,114
+00:10:02,294 --> 00:10:06,694
 from $620,000 to $730,000.
 
 193
-00:10:07,114 --> 00:10:09,574
+00:10:06,694 --> 00:10:09,154
 That's $110,000 better.
 
 194
-00:10:09,574 --> 00:10:12,374
+00:10:09,154 --> 00:10:11,954
 An asset you're keeping
 never gets written back up.
 
 195
-00:10:12,614 --> 00:10:15,848
+00:10:12,194 --> 00:10:15,428
 But these are held for sale,
 so Koala does record a gain,
 
 196
-00:10:15,848 --> 00:10:17,774
+00:10:15,428 --> 00:10:17,354
 in discontinued operations.
 
 197
-00:10:17,774 --> 00:10:19,114
+00:10:17,354 --> 00:10:18,694
 There's just one limit.
 
 198
-00:10:19,114 --> 00:10:21,314
+00:10:18,694 --> 00:10:20,894
 It can only take back what it wrote off.
 
 199
-00:10:21,514 --> 00:10:28,054
+00:10:21,094 --> 00:10:27,634
 So the cafes go back to $700,000, and
 no higher, and the gain is $80,000.
 
 200
-00:10:29,811 --> 00:10:31,411
+00:10:29,391 --> 00:10:30,991
 Here it is on one screen.
 
 201
-00:10:31,411 --> 00:10:33,442
+00:10:30,991 --> 00:10:33,022
 To qualify, it has to be a component,
 
 202
-00:10:33,442 --> 00:10:37,391
+00:10:33,022 --> 00:10:36,971
 and selling it has to be a
 strategic shift, all by year-end.
 
 203
-00:10:37,391 --> 00:10:38,531
+00:10:36,971 --> 00:10:38,111
 Take the year's results,
 
 204
-00:10:38,531 --> 00:10:41,371
+00:10:38,111 --> 00:10:40,951
 and stop depreciation on
 the day it's held for sale.
 
 205
-00:10:41,371 --> 00:10:43,231
+00:10:40,951 --> 00:10:42,811
 Head office costs stay behind.
 
 206
-00:10:43,331 --> 00:10:47,571
+00:10:42,911 --> 00:10:47,151
 If it hasn't been sold, write it down
 to fair value less costs to sell.
 
 207
-00:10:47,571 --> 00:10:50,771
+00:10:47,151 --> 00:10:50,351
 If it has, use the gain
 or loss on the sale.
 
 208
-00:10:50,771 --> 00:10:54,991
+00:10:50,351 --> 00:10:54,571
 Then present both pieces below
 continuing operations, net of tax.
 
 209
-00:10:54,991 --> 00:10:57,171
+00:10:54,571 --> 00:10:56,751
 And split the earlier years the same way.
 
 210
-00:10:57,291 --> 00:10:59,622
+00:10:56,871 --> 00:10:59,202
 The next time you see a
 company's profit jump,
 
 211
-00:10:59,622 --> 00:11:01,411
+00:10:59,202 --> 00:11:00,991
 look for this section first.
 
 212
-00:11:03,035 --> 00:11:04,975
+00:11:02,615 --> 00:11:04,555
 That's discontinued operations.
 
 213
-00:11:04,975 --> 00:11:07,314
+00:11:04,555 --> 00:11:06,894
 The full chapter is free on cpabear.com,
 
 214
-00:11:07,314 --> 00:11:11,195
+00:11:06,894 --> 00:11:10,775
 along with practice questions
 and a simulation on this topic.
 
 215
-00:11:11,295 --> 00:11:14,409
+00:11:10,875 --> 00:11:13,989
 In the next video, we'll look at
 gains and losses that skip the income
 
 216
-00:11:14,409 --> 00:11:16,655
+00:11:13,989 --> 00:11:16,235
 statement altogether,
 at least for a while.
 
 217
-00:11:16,655 --> 00:11:17,455
+00:11:16,235 --> 00:11:17,035
 See you there.

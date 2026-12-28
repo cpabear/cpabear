@@ -143,13 +143,14 @@ chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 Nov
 - @left (ring@sixty) dot green 12,60000 at=10.2,300000 ;; $60,000 left
 --- @but
 # What if her shares were already pledged?
-flow
-- @w1 Does she __@w5 mean it__? ;; A signed letter | @w1+0.6 No > It does not count | Yes
-- @w2 Can she __@w6 do it__? | @w3 No > __@w7=yellow It does not count__ | Yes
-- @w4 (end) Koala makes it through the year
+fork
+- @w1 Does she __@w5 mean it__? ;; A signed letter | @w1+0.6 No > It does not count
+- @w2 (no) Can she __@w6 do it__? ;; Another lender has her shares | @w3 No > __@w7=yellow It does not count__
+- (end) Koala makes it through the year
+text @w4 Either way, get management's plans __@w8 in writing__
 ```
 
-Here it is on the chart. [old] This is the cash [ow] without her money. [up] And this is the cash with it. In October, [jump] it jumps, in November, [paid] the loan is paid, [left] and at the end of our year, there's still [sixty] $60,000. So her plan takes the doubt away. It's thin, but probable is the test, not comfortable. [but] Now change one fact. Say that her shares were already pledged for another loan. [w1] She still [w5] means it. [w2] But she can't [w6] sell those shares, [w3] so her letter [w7] doesn't count, and the substantial doubt is back. [w4] A promise only helps when there's money behind it. Whatever we decide, we get management's plans in writing, in the representation letter, and we tell the board what we found.
+Here it is on the chart. [old] This is the cash [ow] without her money. [up] And this is the cash with it. In October, [jump] it jumps, in November, [paid] the loan is paid, [left] and at the end of our year, there's still [sixty] $60,000. So her plan takes the doubt away. It's thin, but probable is the test, not comfortable. [but] Now change one fact. Say that her shares were already pledged for another loan. [w1] She still [w5] means it. [w2] But she can't [w6] sell those shares, [w3] so her letter [w7] doesn't count, and the substantial doubt is back. A promise only helps when there's money behind it. [w4] Whatever we decide, we get management's plans [w8] in writing, in the representation letter, and we tell the board what we found.
 
 ## Kodak, and the word "probable" (kodak)
 

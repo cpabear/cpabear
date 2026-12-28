@@ -264,6 +264,22 @@ const band = (color) => `linear-gradient(${EDGE[color]}, ${EDGE[color]}) left / 
 const block = (color) => `linear-gradient(${EDGE[color] ?? "#a7adb5"}, ${EDGE[color] ?? "#a7adb5"}) top / 100% ${EDGE.size - 1}px no-repeat, linear-gradient(to bottom, ${BODY[color] ?? "#e4e7eb"}, ${color === "track" ? "#f8f9fa" : PALE[color]})`;
 const column = (color, down = false) => `linear-gradient(${EDGE[color]}, ${EDGE[color]}) ${down ? "bottom" : "top"} / 100% ${EDGE.size}px no-repeat, linear-gradient(to ${down ? "top" : "bottom"}, ${BODY[color]}, #ffffff)`;
 
+/** The questions of a "stairs" or a "fork", and how many of them the story passes. */
+const asks = (items, t) => {
+  const times = step(items, t, 0.4);
+  const steps = items.map((item, i) => {
+    const [words, side, onward] = cells(item.rest), end = Boolean(item.flags.end), [ts, answer] = takeCue(side ?? ""), m = /^(.+?)\s*>\s*(.*)$/.exec(answer), result = m && take(m[2]);
+    if (!end && !m) fail(`${scene.id}: a question needs an answer that leads away, such as "| No > Disclose it": ${item.rest}`);
+    return { words, end, time: times[i], no: m?.[1], yes: onward ?? (/^yes/i.test(m?.[1] ?? "") ? "No" : "Yes"), result, when: ts ?? result?.time ?? times[i] + 0.9 };
+  });
+  if (!steps.at(-1)?.end || steps.filter((s) => s.end).length !== 1) fail(`${scene.id}: the last line says where every yes leads: - @cue (end) Accrue it`);
+  const stops = items.findIndex((item) => item.flags.no);
+  return { steps, left: stops < 0 ? steps.length : stops };
+};
+const numbered = (i, time) => `<span class="num"><em>${i + 1}</em>${time === false ? "" : `<em class="on" aria-hidden="true" data-hide="1"${fx(time, "fade")}>${i + 1}</em>`}</span>`;
+/** A question, or the place where every yes leads, which turns green as the voice gets there. */
+const askedWords = (s, lit) => (s.end ? `<div class="turn"${lit ? fx(s.time, "turn") : ""}>${pair(s.words, { bold: false })}</div>` : `<div class="q-is"${fx(s.time)}>${pair(s.words, { bold: false })}</div>`);
+
 const BLOCKS = {
   image: (args, items, t, width) => image(args, t, width),
   big: (args, items, t) => `<div class="big"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
@@ -646,6 +662,41 @@ const BLOCKS = {
       html += `<div class="ev" style="left:${px(left)};width:${w}px;text-align:${align};${m[2] ? `bottom:${lines.down + 41 + rows * (bar + 10) + clear}px` : `top:${axis + 38}px`}"${fx(times[n])}>${pair(body, { time: times[n] })}</div>`;
     });
     return `<div class="tl" style="height:${axis + 41 + lines.down}px;width:${px(width)}">${html}</div>`;
+  },
+  // Questions with a yes or a no, in order. "stairs" climbs a step for each yes, and "fork" is a line that goes on for each
+  // yes, with a branch for each no. Both take the lines of a flow: - @q1 Is it probable? | @n1 No > Disclose it   and at the
+  // end   - @fin (end) Accrue it. (no) in front of a question says that the story leaves there, so nothing past it lights up.
+  stairs: (args, items, t, width) => {
+    const { steps, left } = asks(items, t), n = steps.length, gap = 6, w = (width - gap * (n - 1)) / n, L = 45, DISC = 68;
+    const rise = Number(options(args)[0].rise ?? (n > 3 ? 104 : 130));
+    const lines = (s) => s.words.split(/\s*;;\s*/).reduce((sum, part) => sum + linesIn(part, s.end ? w - 24 : w - 30), 0);
+    const top = Math.max(...steps.map((s, i) => lines(s) * L + 18 + (s.end ? 0 : DISC) - (n - 1 - i) * rise)), tall = top + (n - 1) * rise + 180;
+    const fill = (edge, body) => `linear-gradient(${edge}, ${edge}) top / 100% 4px no-repeat, linear-gradient(to bottom, ${body}, #ffffff)`;
+    return `<div class="stairs" style="width:${px(width)};height:${px(tall)}">${steps.map((s, i) => {
+      const x = i * (w + gap), y = top + (n - 1 - i) * rise, lit = i <= left, at = `left:${px(x)};top:${px(y)};width:${px(w)};height:180px`;
+      return `<div class="tread" style="${at};background:${fill("var(--ahead)", "#f1f3f5")}"></div>`
+        + (lit ? `<div class="tread" data-hide="1" style="${at};background:${fill(EDGE[s.end ? "green" : "gray"], s.end ? BODY.green : "#e1e4e8")}"${fx(s.time, "sweep", 0.8)}></div>` : "")
+        + `<div class="ask" style="left:${px(x)};bottom:${px(tall - y + 14)};width:${px(s.end ? w - 24 : w - 92)}">${s.end ? "" : numbered(i, lit && s.time)}${askedWords(s, lit)}</div>`
+        + (s.no ? `<div class="no" style="left:${px(x + 22)};top:${px(y + 22)};width:${px(w - 40)}"${fx(s.when)}>${s.no}: ${pair(s.result.rest, { bold: false })}</div>` : "")
+        + (s.end ? "" : [["", 0], ...(i < left ? [[" on", 1]] : [])].map(([on, up]) => `<div class="yes${on}"${up ? ' aria-hidden="true" data-hide="1"' : ""} style="left:${px(x + w - 92)};top:${px(y - rise + 16)};height:${px(rise - 30)}"${up ? fx(steps[i + 1].time - 0.25, "bob") : ""}><span>${s.yes}</span><svg width="24" height="${rise - 30}"><path d="M12 ${rise - 32}V4M3 13L12 3L21 13" /></svg></div>`).join(""));
+    }).join("")}</div>`;
+  },
+  fork: (args, items, t, width) => {
+    const { steps, left } = asks(items, t), o = options(args)[0], R = 31, L = 57, branch = Number(o.branch ?? 860);
+    let y = R; const rows = steps.map((s) => { const at = y, no = at + Math.max(86, (s.words.split(/\s*;;\s*/).length - 1) * L + 80); y = no + 116; return { ...s, at, no: s.no && no, word: s.no }; });
+    const last = rows.at(-1), tall = last.at + R + 4, line = (from, to) => `top:${px(from)};height:${px(to - from)}`;
+    const reached = Math.min(left, rows.length - 1);
+    return `<div class="fork" style="width:${px(width)};height:${px(tall)}"><div class="thread" style="${line(R, last.at)}"></div>`
+      + rows.slice(0, reached).map((s, i) => `<div class="thread lit-on" data-hide="1" style="${line(s.at, rows[i + 1].at)}"${fx(rows[i + 1].time - 0.45, "down", 0.6)}></div>`).join("")
+      + `<div class="thread glint" data-hide="1" style="${line(R, rows[reached].at)}" data-run="${rows[reached].at - R + 140}"${fx(rows[reached].time + 0.4, "fall")}><i></i></div>`
+      + rows.map((s, i) => {
+        const lit = i <= left, out = `M0 0V${s.no - s.at - 50}Q0 ${s.no - s.at} 50 ${s.no - s.at}H${branch}`, tip = `M${branch - 11} ${s.no - s.at - 11}l11 11l-11 11`;
+        return (s.no ? `<svg class="branch" style="top:${px(s.at)}" width="${branch + 40}" height="${s.no - s.at + 20}"><path d="${out}${tip}" /></svg><svg class="branch on" data-hide="1" style="top:${px(s.at)}" width="${branch + 40}" height="${s.no - s.at + 20}"${fx(s.when, "sweep", 0.8)}><path d="${out}${tip}" /></svg>`
+          + `<div class="way${i === left ? " goes" : ""}" style="left:${branch - 70}px;top:${px(s.no - 58)}"${fx(s.when, "fade")}>${s.word}</div><div class="out${i === left ? " goes" : ""}" style="left:${branch + 66}px;top:${px(s.no - L / 2)};width:${px(width - branch - 66)}"${fx(s.result.time ?? s.when + 0.3)}>${pair(s.result.rest, { bold: false })}</div>`
+          + `<div class="way${i < left ? " goes" : ""}" style="left:58px;top:${px(s.no + 14)}"${i < left ? fx(rows[i + 1].time - 0.25, "fade") : ""}>${s.yes}</div>` : "")
+          + `<div class="stop-at" style="top:${px(s.at - R)}">${s.end ? `<em>${icon("check")}</em>${lit ? `<em class="on end" data-hide="1"${fx(s.time, "pop")}>${icon("check")}</em>` : ""}` : numbered(i, lit && s.time)}</div>`
+          + `<div class="ask" style="top:${px(s.at - L / 2)};width:${px(width - 100)}">${askedWords(s, lit)}</div>`;
+      }).join("") + `</div>`;
   },
   flow: (args, items, t) => {
     // - @q1 Is it probable? ;; note | No > Disclose it ;; note | Yes   and at the end   - (end) Accrue it
@@ -1156,7 +1207,7 @@ const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS]) => {
     const spare = () => { const at = own.map((el) => el.getBoundingClientRect()); return own.length ? body.clientHeight - (Math.max(...at.map((r) => r.bottom)) - Math.min(...at.map((r) => r.top))) : 0; };
     const reach = () => { // how far right the board's text goes, without what stands in a drawing or along a line
       let right = 0; const words = document.createTreeWalker(body, NodeFilter.SHOW_TEXT);
-      while (words.nextNode()) if (words.currentNode.data.trim() && !words.currentNode.parentElement.closest("svg, .tl, .plot, .months, .stk, .legend")) { const r = document.createRange(); r.selectNodeContents(words.currentNode); for (const q of r.getClientRects()) right = Math.max(right, q.right); }
+      while (words.nextNode()) if (words.currentNode.data.trim() && !words.currentNode.parentElement.closest("svg, .tl, .plot, .months, .stk, .legend, .stairs, .fork")) { const r = document.createRange(); r.selectNodeContents(words.currentNode); for (const q of r.getClientRects()) right = Math.max(right, q.right); }
       return right;
     };
     let open = 0;
@@ -1243,7 +1294,7 @@ for (const b of boards) {
     const walker = document.createTreeWalker(document.querySelector("#root"), NodeFilter.SHOW_TEXT);
     for (let n; (n = walker.nextNode()); ) {
       const text = n.textContent.trim();
-      if (!text || visible(n.parentElement) < 0.5) continue;
+      if (!text || visible(n.parentElement) < 0.5 || n.parentElement.closest(".stairs [aria-hidden], .fork [aria-hidden]")) continue; // a part that is lit lies over its gray copy
       const range = document.createRange(); range.selectNodeContents(n);
       for (const r of range.getClientRects()) if (r.width > 1) seen.push({ text: text.slice(0, 40), r: [r.left, r.top, r.right, r.bottom], size: parseFloat(getComputedStyle(n.parentElement).fontSize) * (n.parentElement.closest("svg")?.getScreenCTM?.()?.a ?? 1), n });
     }

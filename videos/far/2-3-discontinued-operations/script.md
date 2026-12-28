@@ -41,14 +41,14 @@ A discontinued operation is [what] a part of a company that it has [b1] sold, or
 ```screen
 strip 1
 # Three questions decide what gets split off
-flow
-- @q1 Is it a __@q1c component__ of the company? | @q1 No > Continuing
-- @q2 Is selling it a __@q2c strategic shift__? | @q2 No > Continuing
-- @q3 __@q3y By year-end__, is it sold or __@q3c held for sale__? | @q3 No > Continuing, and a note
-- @fin (end) Report it in __@fn discontinued operations__
+stairs
+- @q1 Is it a __@q1c component__ // of the company? | @q1+1.2 No > Continuing
+- @q2 Is selling it // a __@q2c strategic shift__? | @q2+1.2 No > Continuing
+- @q3 __@q3y By year-end__, sold // or __@q3c held for sale__? | @q3+1.2 No > Continuing, and a note
+- @fn (end) Discontinued // operations
 ```
 
-You can't call something a discontinued operation just because it's losing money. Three questions decide it. [q1] First, is it [q1c] a component? That means you can clearly tell its operations and its cash flows apart from the rest of the company. [q2] Second, is getting rid of it [q2c] a strategic shift, with a major effect on the company? Think of a whole line of business, a whole region, or a big investment under the equity method. [q3] And third, [q3y] by the end of the year, has it been sold, or does it meet the tests for [q3c] held for sale? There are six of those tests. In short, management has committed to a plan, the business is ready to sell and is being marketed at a fair price, and a sale within a year is probable. [fin] If you get three yeses, it's [fn] reported separately.
+You can't call something a discontinued operation just because it's losing money. Three questions decide it. [q1] First, is it [q1c] a component? That means you can clearly tell its operations and its cash flows apart from the rest of the company. [q2] Second, is getting rid of it [q2c] a strategic shift, with a major effect on the company? Think of a whole line of business, a whole region, or a big investment under the equity method. [q3] And third, [q3y] by the end of the year, has it been sold, or does it meet the tests for [q3c] held for sale? There are six of those tests. In short, management has committed to a plan, the business is ready to sell and is being marketed at a fair price, and a sale within a year is probable. [fn] If you get three yeses, it's reported separately.
 
 ## Where real companies drew the line (real)
 

@@ -215,6 +215,8 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `chart h=600 x=0..24 y=0..1800:600 $ xt="0 Day one, 24 Month 24"` | A line chart: `- @a line green 0,720 24,1800 at=4,1500 ;; Revenue`. Also `area`, `dot`, `hline`, and `vline`. A label placed with `at` moves up or down a little by itself if it would touch a line. Without `at`, a label goes at the end of its line, or in the middle of its area; `at` puts it anywhere clear of the lines. Gridlines stop short of a label, except in a chart with an `area`, where a label should sit between two of them. The pen can point things out on it: see [Marks](#marks) |
 | `timeline 0..12` | `- @a 3 March 31 ;; Paid $500` puts an event at 3, `3 ^` above the line. `- @b span green 3..9 Service` is a bar over it, with a line where the period begins and a fill that gets paler toward its end. Events take a few words each, and `w=300`, after the position, sets how wide one is |
 | `blocks 24 ;; Month 1 \| Month 24` | Equal blocks, one for each month (or day, or year), that fill: `- @a green 3` |
+| `stairs` | Two or three short questions with a yes or a no. Each yes climbs a step, and the top turns green: `- @q1 Is it a component // of the company? \| @q1+1.2 No > Continuing`, and at the end `- @q4 (end) Discontinued // operations`. A question has two lines of about 18 characters. FAR 2.3, scene `qualify`, is the model |
+| `fork` | The same lines as a path that goes down, with a branch for each no. It has room for longer questions, or a fact under each (`;;`), and for four of them. `(no)` in front of a question says that the case leaves there, so nothing past it lights up. AUD 12.3, scene `lift`, is the model |
 | `flow` | Questions in order: `- @a Is it probable? ;; note \| No > Disclose it`, and a third part names the way on when it is not Yes or No. Last, `- @b (end) Record it` |
 | `tree` | `- @a Investments`, with branches indented two spaces a level |
 | `recap` | Numbered lines with results: `- @a Expense \| @a Carrying value × market rate` |
@@ -259,7 +261,7 @@ Arrows, measures, and notes stay, so by the end the chart tells the whole story.
 
 ### The line that the voice is on
 
-`spoken: shine` at the top of a script lights up each line, cell, or label while the voice is on it: a soft light passes over its words once, from left to right, at its cue. It takes the cues that are already there, so there is nothing more to write. Words under a highlight keep their black. `kit/kit.js` has the other styles that were tried (`green`, `magic`, `read`, `greenread`, `aurora`, `sheen`, and `lift`).
+`spoken: shine` at the top of a script lights up each line, cell, or label while the voice is on it: a light passes over its words from left to right, again and again until the voice moves on. It is a deep green on black words and black on gray ones, never pale, so the words stay easy to read. It takes the cues that are already there, so there is nothing more to write. Words under a highlight keep their black. `kit/kit.js` has the other styles that were tried (`green`, `magic`, `read`, `greenread`, `aurora`, `sheen`, and `lift`).
 
 ### Pictures
 

@@ -11,7 +11,7 @@
   const SHAPE = 0.45; // a bar that is still to grow, over which the full one then shows
   const CIRCLE = 0.22; // where a mark will go
   const GRAY = "rgb(96, 103, 112)", INK = "#1c1e21";
-  const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .ink";
+  const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .ink, .turn, .yes";
   const STYLE = document.getElementById("root").dataset.spoken ?? ""; // how the line that the voice is on lights up
   const WAKES = /read/.test(STYLE) ? 0.01 : 0.45; // how long a part takes to turn black
   const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
@@ -46,6 +46,14 @@
       again(glow, t + d + 0.1, Number(board.dataset.endAt), run + Math.sign(run) * 290, 2.8);
     },
     pass: (el, t) => again(el, t, Number(el.closest(".board").dataset.endAt), Number(el.dataset.run), 3.4), // the wave along a road
+    turn: (el, t) => tl.to(el, { color: "#007f38", duration: 0.4 }, t), // the place that every yes leads to
+    down: (el, t, d) => tl.fromTo(el, { scaleY: 0 }, { scaleY: 1, duration: d || 0.6, ease: "power1.inOut" }, t),
+    bob: (el, t) => { // an arrow that goes on pointing the way, a little
+      const until = Number(el.closest(".board").dataset.endAt);
+      tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "none" }, t);
+      for (let at = t + 0.5, up = true; at < until; at += 1.1, up = !up) tl.fromTo(el.querySelector("path"), { y: up ? 0 : -7 }, { y: up ? -7 : 0, duration: 1.1, ease: "sine.inOut", immediateRender: false }, at);
+    },
+    fall: (el, t) => { for (let at = t; at < Number(el.closest(".board").dataset.endAt); at += 3.4) tl.fromTo(el.firstElementChild, { y: 0 }, { y: Number(el.dataset.run), duration: 2.6, ease: "sine.inOut", immediateRender: false }, at); }, // a light that goes on down a line
     ink: (el, t) => tl.to(el, { [el instanceof SVGElement ? "fill" : "color"]: INK, duration: 0.3 }, t), // in an svg, on a tspan around the words
     pen: (el, t, d) => { const pieces = [...el.children]; gsap.set(pieces, { opacity: 0 }); pieces.forEach((piece, i) => tl.set(piece, { opacity: 1 }, t + ((d || 0.5) * i) / pieces.length)); }, // one piece of the stroke after another
     set: (el, t) => { gsap.set(el, { opacity: 0 }); tl.set(el, { opacity: 1 }, t); },
@@ -63,7 +71,7 @@
       for (const word of text.textContent.split(/(\s+)/)) {
         if (!word.trim()) { text.before(word); continue; }
         const span = document.createElement("span");
-        span.className = `say ${STYLE}`; span.textContent = word;
+        span.className = `say ${STYLE}`; span.textContent = word; if (quiet.has(parent)) span.style.setProperty("--light", INK);
         text.before(span); words.push(span);
         const under = parent.closest(".penned")?.querySelector(":scope > .ink.highlight") ?? (parent.closest(".lit") && parent.closest(".lit[data-t]"));
         if (under) span.over = [Number(under.dataset.t), Number(under.dataset.out ?? 1e9)];
@@ -76,7 +84,7 @@
     words.forEach((word, i) => { const from = /read/.test(STYLE) ? read : at[i].x - left + 0.6 * (at[i].y - top); word.style.setProperty("--from", `${from.toFixed(1)}px`); long = Math.max(long, from + at[i].w); read += at[i].w + 12; });
     Object.assign(line, { words, at, long, shapes: shapes.map((text) => {
       const box = text.getBBox(), base = fills.get(text), id = `say-${++grads}`, svg = text.closest("svg");
-      const stops = { read: [INK, UNREAD], greenread: [INK, "#00ab4f", UNREAD], green: [base, "#00c45a", base], magic: ["#73777d", INK, "#73777d"] }[STYLE] ?? [base, "#a9b0b8", base];
+      const stops = { read: [INK, UNREAD], greenread: [INK, "#00ab4f", UNREAD], green: [base, "#00c45a", base], magic: ["#73777d", INK, "#73777d"] }[STYLE] ?? [base, base === GRAY ? INK : "#007f38", base];
       svg.insertAdjacentHTML("afterbegin", `<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="-9999" x2="-9998" y1="0" y2="0">${stops.map((c, i) => `<stop offset="${i / (stops.length - 1)}" stop-color="${c}" />`).join("")}</linearGradient>`);
       const inks = []; for (let e = text.previousElementSibling; e?.matches("g.ink"); e = e.previousElementSibling) inks.push(e);
       const under = inks.find((e) => e.matches(".highlight"));
@@ -85,6 +93,7 @@
   };
   const UNREAD = "#73777d";
   let grads = 0;
+  const quiet = new Set([...document.querySelectorAll(".board *")].filter((el) => getComputedStyle(el).color === GRAY)); // gray words get a dark light, and black ones a green one
   const fills = new Map([...document.querySelectorAll(".board svg text")].map((el) => [el, getComputedStyle(el).fill]));
   const light = (line, t, until) => {
     const { words, shapes, at, long } = line, from = t + 0.3, wide = 170;

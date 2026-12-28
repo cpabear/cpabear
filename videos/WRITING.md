@@ -51,7 +51,7 @@ Three videos try another format, which the project's owner asked for: FAR 2.3, A
 
 - **Little text.** "It's hard to read a lot of text on the video." Two or three blocks on a board, short lines, no sentence that the voice also reads out. When a board is full, cut words first, then make it two boards.
 - **Room.** Leave space around everything. On a drawn paper, keep at least 28px above and 36px below each pair of skeleton lines. Labels must never come close to each other, to a line, or to an arrow.
-- **Show the idea with a drawing,** and vary them: a timeline, a bar in parts (`stack`), a `bridge`, a T account, a schedule that fills in, a `doc` with the clue marked, a `flow` of yes and no, a `tree`, a `trail` of steps, a chart, an `svg`. Tables are fine and lists are the last choice. Not three boards of lists or `cards` in one video.
+- **Show the idea with a drawing,** and vary them: a timeline, a bar in parts (`stack`), a `bridge`, a T account, a schedule that fills in, a `doc` with the clue marked, questions with a yes or a no (`stairs` for two or three short ones, `fork` for longer ones or a case that stops partway; `flow` is the older design), a `tree`, a `trail` of steps, a chart, an `svg`. Tables are fine and lists are the last choice. Not three boards of lists or `cards` in one video.
 - **Two parts to a line reads best as a table** (`list numbers`, `table`, `recap`).
 - **No boxes, borders, cards, or fills around text, and never a dashed rectangle.** An outline appears only over a screenshot (`shot`).
 - **Black, gray, and one green.** Green marks the one thing a board is about, or nothing at all. In `svg`, name colors by the kit's variables, never by value.

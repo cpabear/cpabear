@@ -531,12 +531,12 @@ A promise only helps when
 there's money behind it.
 
 118
-00:05:49,123 --> 00:05:52,051
+00:05:49,123 --> 00:05:52,033
 Whatever we decide, we get
 management's plans in writing,
 
 119
-00:05:52,051 --> 00:05:55,783
+00:05:52,033 --> 00:05:55,783
 in the representation letter, and
 we tell the board what we found.
 
