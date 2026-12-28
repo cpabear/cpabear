@@ -29,6 +29,19 @@ Whether an intangible is recognized depends mainly on how it was obtained:
 
 The logic for expensing internally developed intangibles is that their costs are hard to separate from the cost of running the business. Under ASC 350-30, costs of developing, maintaining, or restoring intangibles that are not specifically identifiable, that have indeterminate lives, or that are inherent in a continuing business are expensed as incurred. That is why internally generated **goodwill**, **brands**, and **customer lists** are never capitalized under U.S. generally accepted accounting principles (GAAP). The direct costs of obtaining legal protection for an internally developed intangible, such as the legal and registration fees for a patent, are capitalized. So are the legal costs of successfully defending a patent; if the defense fails, the costs are expensed and the patent is written off.
 
+Suppose Bear Co. pays an inventor \$120,000 for a patent and \$5,000 in legal fees to register it. Cub Co. spends \$120,000 in its own lab on a similar invention and \$5,000 in legal fees to patent it. Each has spent \$125,000 and owns a patent, but Bear reports an asset of \$125,000 and Cub one of \$5,000:
+
+```drawing
+# The same $125,000, but not the same asset
+text: Two bars of $125,000. All of what Bear Co. paid, $120,000 to the inventor and $5,000 of legal fees, is an asset. Of what Cub Co. spent, the $120,000 of lab work is an expense, and only the $5,000 of legal fees is an asset.
+slide: far/6.6/source/2
+stack max=125000 Bear Co. bought its patent
+- green 125000 $125,000 ;; Asset: the price and the legal fees
+stack max=125000 Cub Co. developed its own
+- (hatch) 120000 $120,000 ;; Expense: the lab work
+- green 5000 $5,000 ;; Asset: legal fees
+```
+
 <MultipleChoice id="MCQ-FAR-00288">
 
 Panda Industries incurred each of the following costs in Year 2. Which of them should Panda capitalize as an intangible asset?
@@ -197,6 +210,25 @@ Dr. Impairment loss[lo]               35,000
     Cr. Accumulated amortization (patent)[ca]  35,000
 ```
 
+```drawing
+# Cash flows decide if there is a loss, and fair value decides how much
+text: Three columns for Grizzly's patent. The carrying amount is $80,000, the undiscounted cash flows are $60,000, and the fair value is $45,000. The cash flows are below the carrying amount, so there is a loss, and it is $80,000 less $45,000, or $35,000.
+slide: far/6.6/fail
+columns h=400 $
+- gray Carrying amount | 80000
+- dark Undiscounted // cash flows | 60000
+- green Fair value | 45000
+eq $80,000 - $45,000 | = **a loss of $35,000**
+[phone]
+stack max=80000 Carrying amount
+- gray 80000 $80,000
+stack max=80000 Undiscounted cash flows
+- dark 60000 $60,000
+stack max=80000 Fair value
+- green 45000 $45,000
+eq $80,000 - $45,000 | = **a loss of $35,000**
+```
+
 The \$45,000 becomes the new cost basis and is amortized over the remaining useful life. Under U.S. GAAP, impairment losses on intangibles held for use are **never reversed**.
 
 <MultipleChoice id="MCQ-FAR-00294">
@@ -236,6 +268,23 @@ At December 31, Year 4, the carrying amount is \$50,000 (\$90,000 less four year
 ## Indefinite-Lived Intangibles and Goodwill {/* #indefinite-lived-intangibles-and-goodwill */}
 
 An intangible has an **indefinite** life when no legal, regulatory, contractual, competitive, or economic factor limits the period over which it will generate cash flows. Examples include a trademark the entity intends and is able to renew indefinitely and a broadcast license that can be renewed at little cost. Indefinite-lived intangibles are **not amortized**. Instead, they are tested for impairment **at least annually**, and more often if a triggering event occurs, by comparing carrying amount with fair value (after an optional qualitative assessment). Each period the entity also reassesses whether the life is still indefinite; if it has become finite, the entity tests the asset for impairment and then amortizes it over its remaining useful life. An impairment loss alone does not make the life finite: an impaired trademark is written down to fair value and keeps being tested, not amortized, unless something now limits its life.
+
+Disney reports both kinds. At October 3, 2026, it had about \$9.7 billion of character and franchise intangibles, copyrights, and trademarks with finite lives, of which it had amortized about \$4.5 billion. It also had about \$1.8 billion of [intangibles with indefinite lives](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R116.htm), which it does not amortize: the ESPN, Pixar, and Marvel trademarks and its FCC television licenses. Disney bought Pixar and Marvel, so their names are on its balance sheet. Under the rule for internally developed intangibles, a name that a company creates itself, such as Mickey Mouse, is not.
+
+An indefinite-lived intangible skips the recoverability test, so the same numbers can lead to a different answer. Suppose that a patent and a trademark with an indefinite life each have a carrying amount of \$80,000, expected undiscounted cash flows of \$90,000, and a fair value of \$70,000:
+
+```drawing
+# The same numbers, with and without a loss
+text: Two assets, each with a carrying amount of $80,000, undiscounted cash flows of $90,000, and a fair value of $70,000. The patent has a finite life, so its cash flows are compared first, and because they cover the carrying amount, there is no loss. The trademark has an indefinite life, so its carrying amount is compared with fair value at once, and the loss is $10,000.
+slide: far/6.6/test/3
+buckets h=190
+- ![umbrella-patent] Patent, finite life
+  - Cash flows of $90,000 // cover the $80,000
+  - __No loss__
+- ![paw-umbrella] Trademark, indefinite life
+  - Go straight to fair value: // $80,000 - $70,000
+  - __A $10,000 loss__
+```
 
 **Goodwill** arises only in a **business combination**, when the price paid exceeds the fair value of the identifiable net assets acquired:
 
@@ -277,6 +326,8 @@ Dr. Training and data conversion expense[x]  8,000
 ```
 
 Over a five-year useful life, annual amortization is \$15,000 (\$75,000 ÷ 5).
+
+The impairment test matters when a system does not work out. In 2013, Avon Products tried a new system for handling its orders in Canada, where it caused significant disruption to the business. That December, Avon stopped the rollout and [wrote off](https://www.sec.gov/Archives/edgar/data/8868/000000886813000082/a1220138-k.htm) about \$117 million of capitalized internal-use software, before tax.
 
 Software a company **develops** itself, whether for internal use or for sale to customers, follows separate capitalization rules (ASC 350-40 and ASC 985-20) that are tested in BAR; see [Internally Developed Software](../../bar/technical-accounting-assets-and-revenue/internally-developed-software.md).
 
@@ -327,6 +378,16 @@ Many companies no longer install software at all. They pay a vendor a subscripti
 - If the customer has the contractual right to take possession of the software at any time without significant penalty, **and** it is feasible for the customer to run the software on its own hardware (or a third party's), the arrangement includes a **software license**. The customer accounts for the license as purchased internal-use software, as above.
 - Otherwise, the arrangement is a **service contract**. The subscription fees are expensed as the service is received.
 
+```drawing
+# Is it a software license or a service?
+text: Two questions, in order. Can the customer take possession of the software at any time without significant penalty? If not, it is a service contract. Is it feasible to run the software on its own or a third party's hardware? If not, it is a service contract. With two yes answers, the arrangement includes a software license.
+slide: far/6.7/own/2
+stairs
+- Can you take it, // without penalty? | No > Service contract
+- Could you run it // somewhere else? | No > Service contract
+- (end) Software // license
+```
+
 Even in a service contract, the customer often pays significant **implementation costs** to configure and integrate the hosted software. Under ASU 2018-15, the customer applies the internal-use software stage model to those costs:
 
 | Stage | Treatment |
@@ -337,7 +398,19 @@ Even in a service contract, the customer often pays significant **implementation
 
 Capitalized implementation costs are **not** an intangible asset. They are presented in the same balance sheet line as prepaid hosting fees, amortized on a straight-line basis over the term of the hosting arrangement (including renewals the customer is reasonably certain to exercise), and the amortization is presented in the same income statement line as the hosting fees. Amortization begins when the hosted software, or a module of it, is ready for its intended use and runs to the end of that term. They are tested for impairment under the same long-lived asset model as purchased software.
 
-Kodiak Partners signs a three-year hosting arrangement that is a service contract. It spends \$6,000 evaluating vendors, \$36,000 configuring and testing the hosted software, and \$4,000 training staff. Kodiak expenses the \$10,000 of evaluation and training costs and capitalizes \$36,000:
+Kodiak Partners signs a three-year hosting arrangement that is a service contract. It spends \$6,000 evaluating vendors, \$36,000 configuring and testing the hosted software, and \$4,000 training staff:
+
+```drawing
+# Only the middle stage creates an asset
+text: The three stages of Kodiak's project. Evaluating vendors, $6,000, is an expense. Configuring and testing the software, $36,000, is an asset. Training the staff, $4,000, is an expense.
+slide: far/6.7/stages/2
+cards h=230
+- ![magnifier] Evaluate vendors ;; $6,000: expense
+- ![system-setup] Configure and test ;; $36,000: __asset__
+- ![staff-class] Train the staff ;; $4,000: expense
+```
+
+Kodiak expenses the \$10,000 of evaluation and training costs and capitalizes \$36,000:
 
 ```journal
 Dr. Prepaid hosting implementation costs[a] 36,000
@@ -350,6 +423,35 @@ Each year it amortizes \$12,000 (\$36,000 ÷ 3) to the same expense line as its 
 Dr. Hosting service expense[x]          12,000
     Cr. Prepaid hosting implementation costs[a] 12,000
 ```
+
+The \$12,000 assumes that the software is ready on the first day and that the term is three years. Suppose instead that the arrangement begins on January 1, Year 1, that the software is ready on September 1, and that Kodiak is reasonably certain to renew for a fourth year. The \$36,000 is then spread over the 40 months from September 1, Year 1, to the end of Year 4. That is \$900 a month, or \$3,600 for Year 1:
+
+```drawing
+# From the day it is ready to the end of the renewal
+text: A timeline of four years. The arrangement begins on January 1, Year 1. The software is ready on September 1, Year 1. The three-year contract ends after Year 3, and the renewal ends after Year 4. The costs are amortized over the 40 months from September 1, Year 1, to the end of Year 4.
+slide: far/6.7/term
+timeline 0..48 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- year gray 24..36 Year 3
+- year gray 36..48 Year 4
+- 8 w=300 September 1 ;; Ready to use
+- 36 w=300 Contract ends
+- 48 w=300 Renewal ends
+- span green 8..48 40 months
+[phone]
+timeline 0..48 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- year gray 24..36 Year 3
+- year gray 36..48 Year 4
+- 8 September 1 ;; Ready to use
+- 35.9 Contract ends
+- 47.9 Renewal ends
+- span green 8..48 40 months
+```
+
+WD-40 Company's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/105132/000010513226000091/R15.htm) has such an asset. At August 31, 2026, the company had capitalized about \$18.4 million of implementation costs for its cloud software and had amortized about \$5.6 million of them. It reports the costs in other assets, not in intangible assets, and amortizes them over the noncancellable term of the arrangement plus any renewals that are reasonably certain.
 
 :::note[Coming change: ASU 2025-06]
 
@@ -456,6 +558,16 @@ Dr. Discount on note payable[cl]       6,879
 
 Over a 20-year franchise term, annual amortization is \$2,156 (\$43,121 ÷ 20). The \$6,879 discount is recognized as interest expense over the four years of the note.
 
+```drawing
+# The $50,000 fee is part franchise and part interest
+text: A bar of the $50,000 initial fee in three parts. The $10,000 paid at signing and the $33,121 present value of the next four payments are the cost of the franchise, $43,121, which is amortized over 20 years. The other $6,879 is interest expense over four years.
+slide: far/6.6/pay/2
+stack max=50000 The $50,000 initial fee
+- dark 10000 $10,000 ;; Paid at signing
+- green 33121 $33,121 ;; Present value of // the next four payments
+- (hatch) 6879 $6,879 ;; Interest
+```
+
 <MultipleChoice id="MCQ-FAR-00302">
 
 On January 1, Year 1, Kodiak Corp. bought a 10-year franchise for an initial fee of \$60,000. It paid \$20,000 at signing and signed a non-interest-bearing note for the rest, payable in four annual installments of \$10,000 beginning December 31, Year 1. The appropriate interest rate is 8%. Kodiak also pays the franchisor a continuing fee of 3% of sales, which came to \$15,000 for Year 1. Present value factors at 8% for four periods are:
@@ -521,6 +633,31 @@ The costs of **producing** advertising, such as filming a television commercial 
 
 Polar Co. expenses production costs the first time the advertising takes place. In November, Year 1, it pays \$45,000 to produce a commercial and \$60,000 for airtime: \$20,000 for December, Year 1, and \$40,000 for January and February, Year 2. The commercial first airs in December. Polar's Year 1 advertising expense is \$65,000: the \$45,000 of production costs, because the commercial first ran in December, and the \$20,000 of airtime used. The \$40,000 of airtime for January and February is prepaid advertising at December 31, Year 1.
 
+```drawing
+# Airtime after December 31 belongs to Year 2
+text: A timeline from November of Year 1 to February of Year 2. The commercial first airs in December, when its $45,000 of production costs is expensed. The $20,000 of airtime for December is also a Year 1 expense. The $40,000 of airtime for January and February is prepaid at December 31 and becomes an expense of Year 2.
+slide: far/6.6/sort/4
+timeline pad=0 0..4
+- year gray 0..1 November
+- year gray 1..2 December
+- year gray 2..3 January
+- year gray 3..4 February
+- 1 w=380 First airs ;; Production: $45,000
+- 2 w=380 December 31 ;; End of Year 1
+- span green 1..2 Airtime: $20,000
+- span gray 2..4 Airtime: $40,000, prepaid
+[phone]
+timeline pad=0 0..4
+- year gray 0..1 November
+- year gray 1..2 December
+- year gray 2..3 January
+- year gray 3..4 February
+- 1.1 First airs ;; Production: $45,000
+- 1.95 December 31 ;; End of Year 1
+- span green 1..2 Airtime: $20,000
+- span gray 2..4 Airtime: $40,000, prepaid
+```
+
 <MultipleChoice id="MCQ-FAR-00304">
 
 Kodiak Corp. expenses advertising production costs the first time the advertising takes place. In November, Year 1, it paid \$36,000 to produce a series of print advertisements, which first appeared in magazines on February 1, Year 2, and will run for 12 months. Kodiak expects the campaign to increase its sales for three years. What amount of the production costs should Kodiak report as expense in Year 2?
@@ -573,6 +710,8 @@ Dec 31
 Dr. Crypto assets[a] 25,000
     Cr. Unrealized gain on crypto assets[g] 25,000
 ```
+
+Before ASC 350-60, a crypto asset was carried at cost less impairment, so its carrying amount could go down but not up. Strategy, the company formerly named MicroStrategy, shows the difference. At December 31, 2024, its bitcoin was on the balance sheet at about \$23.9 billion. When it [adopted the new standard](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/R12.htm) the next day, the same bitcoin went to its fair value, about \$41.8 billion, and the increase, net of tax, went to opening equity rather than income. When the price fell in 2025, an unrealized loss of about \$5.4 billion went through net income.
 
 Crypto assets measured at fair value are presented separately from other intangibles on the balance sheet, and their remeasurement gains and losses are presented separately from changes in other intangibles in the income statement. A crypto asset that does **not** meet all six conditions, such as a non-fungible token (NFT), follows the general intangible asset guidance: it is carried at cost less impairment.
 

@@ -18,6 +18,32 @@ This page builds on [Contingencies](./contingencies-and-commitments.md), which c
 
 A **commitment** is a promise to act in the future, such as a contract to buy inventory, a non-cancelable purchase obligation, or a signed construction contract. Because neither party has performed yet, an unexecuted commitment is generally **not recorded**. Significant commitments, such as contracts to acquire plant and equipment, unconditional purchase obligations, and long-term supply contracts, are **disclosed** in the notes. Disclose what remains to be paid, not the original contract price: amounts already paid are on the books.
 
+Southwest Airlines had promised to buy a lot of airplanes. At December 31, 2025, it had firm orders with Boeing through 2031 that would cost it \$14.8 billion, and its notes gave the amount for each year ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/R49.htm)). The airplanes had not come yet, so the \$14.8 billion was a commitment and not a liability.
+
+```drawing
+# Southwest's note says how much, and when
+text: Columns of what Southwest had promised to pay for airplanes at December 31, 2025, in billions of dollars: $4.2 in 2026, $2.7 in 2027, $2.7 in 2028, $2.5 in 2029, $1.5 in 2030, and $1.2 in 2031, or $14.8 in all.
+slide: far/7.5/commit/3
+columns h=320 $
+- 2026 | 4.2
+- 2027 | 2.7
+- 2028 | 2.7
+- 2029 | 2.5
+- 2030 | 1.5
+- 2031 | 1.2
+small In billions
+[phone]
+svg w=820 h=380
+<g><column x="19" y="56" width="98" height="260" class="gray" /><text x="68" y="42" text-anchor="middle" font-weight="500">$4.2</text><text x="68" y="366" text-anchor="middle">2026</text></g>
+<g><column x="156" y="149" width="98" height="167" class="gray" /><text x="205" y="135" text-anchor="middle" font-weight="500">$2.7</text><text x="205" y="366" text-anchor="middle">2027</text></g>
+<g><column x="293" y="149" width="98" height="167" class="gray" /><text x="342" y="135" text-anchor="middle" font-weight="500">$2.7</text><text x="342" y="366" text-anchor="middle">2028</text></g>
+<g><column x="429" y="161" width="98" height="155" class="gray" /><text x="478" y="147" text-anchor="middle" font-weight="500">$2.5</text><text x="478" y="366" text-anchor="middle">2029</text></g>
+<g><column x="566" y="223" width="98" height="93" class="gray" /><text x="615" y="209" text-anchor="middle" font-weight="500">$1.5</text><text x="615" y="366" text-anchor="middle">2030</text></g>
+<g><column x="703" y="242" width="98" height="74" class="gray" /><text x="752" y="228" text-anchor="middle" font-weight="500">$1.2</text><text x="752" y="366" text-anchor="middle">2031</text></g>
+<path d="M0 317.5H820" stroke="var(--text)" stroke-width="3" />
+small In billions
+```
+
 <MultipleChoice id="MCQ-FAR-00391">
 
 On November 1, Year 1, Bear Co. signed a noncancelable \$4,000,000 contract for a new warehouse to be built in Year 2 and paid a \$600,000 deposit, which it recorded as construction in progress. The contractor had not begun work by December 31, Year 1. What amounts should Bear report as a liability for the contract and disclose as its remaining commitment, respectively, at December 31, Year 1?
@@ -85,6 +111,17 @@ There is one important exception to not recording commitments. When the market p
 
 The loss is recognized only to the extent it is not protected. When firm, noncancelable sales contracts will recover the cost of some of the committed goods, those goods have lost no value to the buyer, and only the unprotected quantity is written down.
 
+```drawing
+# When a purchase commitment brings a loss before delivery
+text: Three questions, in order. Is the contract firm and noncancelable? Is the market price below the contract price? Are some of the goods not covered by firm sales contracts? If the answer to any of them is no, there is no loss to record. With three yes answers, the buyer records the loss on the goods that are not covered.
+slide: far/7.5/drop/4
+stairs
+- Is it firm and // noncancelable? | No > No loss
+- Is the market price // below the contract? | No > No loss, and no gain
+- Are some goods // not covered by // firm sales? | No > No loss
+- (end) Record the loss // on those goods
+```
+
 <MultipleChoice id="MCQ-FAR-00394">
 
 In October, Year 1, Panda Industries signed a noncancelable contract to buy 10,000 units of a raw material at \$20 a unit, for delivery in March, Year 2. At December 31, Year 1, the market price of the material had fallen to \$16 a unit. Panda has a firm, noncancelable contract to sell finished goods that will use 4,000 of the units, at a price that recovers the full \$20 contract cost of the material plus a normal profit. The other 6,000 units are not covered by any sales contract. What amount of loss should Panda recognize on the purchase commitment in its Year 1 income statement?
@@ -140,6 +177,19 @@ Everything is then measured as of the commencement date: the lease term, the lea
 
 On November 1, Year 1, Polar Co. signs a four-year lease of a warehouse, with \$50,000 due at the start of each year beginning on the commencement date, March 1, Year 2. Polar's incremental borrowing rate is 5% when it signs and 6% on March 1. At December 31, Year 1, Polar records nothing and discloses the lease. On March 1, Year 2, it measures the liability at 6%, using the present value factor for an annuity due of four payments, 3.673012: \$50,000 × 3.673012 = \$183,651. The 5% rate in effect at signing plays no part.
 
+```drawing
+# The lease goes on the books when Polar gets the warehouse
+text: A timeline. Polar signs the lease on November 1, Year 1, when its rate is 5%. At December 31, Year 1, it has recorded nothing and discloses the lease. On March 1, Year 2, the commencement date, it gets the warehouse and records a liability of $183,651, measured at 6%.
+timeline pad=0 -1..6
+- year gray -1..2 Year 1
+- year gray 2..6 Year 2
+- 0 w=380 November 1 ;; Polar signs; // its rate is 5%
+- 1.99 w=380 December 31 ;; Disclosed, // not recorded
+- 4 w=380 March 1 ;; Commencement: // $183,651, at 6%
+- span gray 0..4 Only a commitment
+- span green 4..6 On the books
+```
+
 <MultipleChoice id="MCQ-FAR-00396">
 
 On November 15, Year 1, Bear Co. signed a noncancelable seven-year lease for retail space that the landlord is still finishing. The landlord will make the space available on April 1, Year 2, when the lease term and Bear's \$80,000 annual payments begin. The lease creates significant rights and obligations for Bear. How should Bear report the lease in its December 31, Year 1, financial statements?
@@ -190,6 +240,19 @@ Product warranties and premium offers create estimated liabilities that are accr
 ### Warranties {/* #warranties */}
 
 Revenue recognition (ASC 606) sorts warranties into two kinds. An **assurance-type warranty** promises only that the product works as intended, so its expected cost is accrued as an expense at the time of sale. A **service-type warranty** is sold separately or provides a service beyond that assurance. It is a separate performance obligation, so part of the price is deferred and recognized as revenue over the coverage period. The [Revenue Recognition](../special-topics-and-transactions/revenue-recognition.md) chapter lists the indicators that separate the two.
+
+```drawing
+# Does it come with the product, or is it something more?
+text: Two kinds of warranty. An assurance-type warranty comes with the product and only promises that it works, so its cost is an expense at the sale. A service-type warranty is bought separately or gives more than that, so it brings revenue over the years that it covers.
+slide: far/7.5/warranty
+buckets h=210
+- ![kettle-repair] Assurance-type
+  - It only promises that the product works
+  - An expense, __at the sale__
+- ![card] Service-type
+  - Sold separately, or promises more
+  - Revenue, __over the coverage period__
+```
 
 <Tabs>
 <TabItem value="expense" label="Assurance-Type Warranty (Accrual)" default>
@@ -314,6 +377,31 @@ Bear Co.'s warranty liability at January 1, Year 2, is \$50,000, all for Year 1 
 
 The ending balance is the \$18,000 still expected on Year 1 sales plus the \$45,000 still expected on Year 2 sales (\$70,000 - \$25,000).
 
+Ford's note has the same lines. It accrues the expected cost of its warranties and recalls when it sells a vehicle. During 2025, it added about \$6.7 billion for the vehicles that it sold that year and another \$2.3 billion because the ones it had sold before were costing more than it had expected. The amounts are from its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/R134.htm), rounded:
+
+```drawing
+# Ford's older vehicles have a line of their own
+text: A running total of Ford's warranty liability in 2025, in billions of dollars. It starts at $14.0 billion. Payments take off $5.7 billion, warranties issued in the year add $6.7 billion, higher estimates for older vehicles add $2.3 billion, and other changes take off $0.1 billion. It ends at $17.2 billion.
+slide: far/7.5/change/3
+svg h=502
+<g><column x="37" y="119" width="207" height="261" class="gray" /><text x="140" y="101" text-anchor="middle" font-weight="500">$14.0</text><text x="140" y="438" text-anchor="middle">Start</text></g>
+<g><g transform="translate(0 345) scale(1 -1)"><column x="317" y="119" width="207" height="107" class="gray" /></g><text x="420" y="101" text-anchor="middle" font-weight="500">-$5.7</text><text x="420" y="438" text-anchor="middle">Paid</text></g>
+<g><column x="597" y="101" width="207" height="125" class="green" /><text x="700" y="83" text-anchor="middle" font-weight="500">+$6.7</text><text x="700" y="438" text-anchor="middle">New</text><text x="700" y="481" text-anchor="middle">sales</text></g>
+<g><column x="877" y="58" width="207" height="43" class="green" /><text x="980" y="40" text-anchor="middle" font-weight="500">+$2.3</text><text x="980" y="438" text-anchor="middle">Older</text><text x="980" y="481" text-anchor="middle">vehicles</text></g>
+<g><g transform="translate(0 121) scale(1 -1)"><column x="1157" y="58" width="207" height="5" class="gray" /></g><text x="1260" y="40" text-anchor="middle" font-weight="500">-$0.1</text><text x="1260" y="438" text-anchor="middle">Other</text></g>
+<g><column x="1437" y="60" width="207" height="320" class="gray" /><text x="1540" y="42" text-anchor="middle" font-weight="500">$17.2</text><text x="1540" y="438" text-anchor="middle">End</text></g>
+<path d="M0 381.5H1680" stroke="var(--text)" stroke-width="3" />
+small In billions
+[phone]
+table In billions | Amount
+- Start | $14.0
+- Paid | (5.7)
+- New sales | 6.7
+- Older vehicles | 2.3
+- Other | (0.1)
+- (double) End | $17.2
+```
+
 <MultipleChoice id="MCQ-FAR-00400">
 
 Polar Co. sells space heaters with a two-year assurance-type warranty. Its warranty liability at January 1, Year 2, was \$60,000, all for Year 1 sales. Polar sold 10,000 heaters for \$150 each in Year 2 and expects 3% of them to need repairs at an average cost of \$100 per claim. During Year 2, Polar paid \$50,000 of claims: \$35,000 on Year 1 sales and \$15,000 on Year 2 sales. At December 31, Year 2, claims data shows that the remaining claims on Year 1 sales will cost \$40,000. What amount should Polar report as warranty expense for Year 2?
@@ -359,6 +447,14 @@ At the sale
 Dr. Cash[a] 9,600
     Cr. Sales revenue[r] 8,640
     Cr. Unearned service revenue[l] 960
+```
+
+```drawing
+# The $9,600 becomes revenue at two speeds
+text: A bar of the $9,600 price. Panda recognizes $8,640 for the generator at the sale, and $480 for the maintenance in each of the next two years.
+stack max=9600
+- green 8640 $8,640 ;; The generator: at the sale
+- gray 960 $960 ;; Maintenance: // $480 a year
 ```
 
 <MultipleChoice id="MCQ-FAR-00402">
@@ -434,6 +530,15 @@ Dr. Premium expense[x] 8,000
 ```
 
 Total Year 1 premium expense is \$24,000 (\$16,000 + \$8,000), which equals the estimate.
+
+```drawing
+# Some of the toys are still owed
+text: A bar of the $24,000 of premium expense in Year 1. The 8,000 toys already sent cost $16,000. The 4,000 toys still expected to be redeemed cost $8,000, which is the liability at December 31.
+slide: far/7.5/gifts/2
+stack max=24000 Premium expense in Year 1: $24,000
+- gray 16000 $16,000 ;; 8,000 toys already sent
+- green 8000 $8,000 ;; 4,000 toys still owed
+```
 
 This cost-accrual approach is the traditional way to account for premiums, and older questions use it. Under ASC 606, a promise of free goods that a company's own customers earn by buying from it is often a **material right** instead: part of the sale price is deferred as a contract liability and recognized as revenue when the premiums are redeemed, as shown in [Customer Options and Gift Cards](../special-topics-and-transactions/revenue-recognition.md#customer-options-and-gift-cards). Follow the method the question describes.
 
@@ -722,6 +827,17 @@ Dr. Warranty expense[x] 25,000
 Dec 31, 2026
 Dr. Environmental remediation expense[x] 750,000
     Cr. Environmental remediation liability[l] 750,000
+```
+
+```drawing
+# The notice is new, but the contamination is not
+text: A timeline, not to scale. Grizzly ran the plant from 2005 to 2019. Its year ends on December 31, 2026. The notice comes on January 18, 2027, and the statements are available to be issued on March 12, 2027. The notice arrives before that day, about something that happened years before the year-end, so the loss belongs in 2026.
+slide: far/7.7/ollinger
+timeline pad=0 0..12
+- span green 0.3..3.6 The plant: 2005 to 2019
+- 5.2 w=380 December 31, 2026 ;; The year ends
+- 7.8 w=380 January 18, 2027 ;; The notice arrives
+- 10.5 w=420 March 12, 2027 ;; The statements are // available to be issued
 ```
 
 **9. Jury award (document 8): disclose only.** A verdict under appeal is not realized, however confident counsel is. The draft's receivable and gain are reversed, and the note describes the award without implying that it will be collected:

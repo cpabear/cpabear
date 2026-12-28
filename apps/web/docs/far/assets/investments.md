@@ -15,12 +15,14 @@ A **financial instrument** is cash, an ownership interest in an entity, or a con
 
 A **debt security** represents a creditor relationship, such as a government bond, a corporate bond, or commercial paper. Under Accounting Standards Codification (ASC) 320, a debt security is classified when it is acquired into one of three categories, based on management's intent and ability:
 
-```mermaid
-graph TD
-    A[Debt security acquired] --> B{Management intent}
-    B -->|Buy and sell for<br/>short-term profit| C[Trading]
-    B -->|Hold, but<br/>may sell| D[Available-for-sale]
-    B -->|Positive intent and<br/>ability to hold| E[Held-to-maturity]
+```drawing
+# The plan on the day of purchase decides the category
+text: Three plans for a debt security, and the category that each one leads to. To buy and sell for a short-term profit is trading. To hold it, but maybe sell it, is available-for-sale. With the positive intent and ability to hold it until it matures, it is held-to-maturity.
+slide: far/6.1/debt
+cards h=230
+- ![quick-sale] Trading ;; Buy and sell for // a short-term profit
+- ![bond-maybe] Available-for-sale ;; Hold for now, // but may sell
+- ![bond-wait] Held-to-maturity ;; Positive intent and ability // to hold it to maturity
 ```
 
 | Feature                 | Trading    | Available-for-sale (AFS) | Held-to-maturity (HTM) |
@@ -106,7 +108,39 @@ The investment is now reported at its \$92,000 fair value: \$100,000 of amortize
 
 One case skips the allowance. If Polar **intends to sell** the security, or **more likely than not will be required to sell** it before its amortized cost is recovered, the entire \$8,000 excess of amortized cost over fair value is recognized in net income, and the amortized cost basis is written down to \$92,000.
 
+```drawing
+# The same $8,000 decline, under two plans
+text: Two bars of the $8,000 by which the bonds fell. If Polar can wait for them to recover, the $5,000 credit loss goes to net income and the other $3,000 goes to OCI. If Polar intends to sell them, all $8,000 goes to net income.
+slide: far/6.2/limits/3
+stack max=8000 Polar can wait for the bonds to recover
+- dark 5000 $5,000 ;; Credit loss: // net income
+- gray 3000 $3,000 ;; The rest: OCI
+stack max=8000 Polar intends to sell the bonds
+- dark 8000 $8,000 ;; All of it: net income
+```
+
 When an AFS security is sold, the realized gain or loss (proceeds minus amortized cost) goes to net income. The unrealized gain or loss already recorded in OCI for that security is removed with a **reclassification adjustment**, so it is not counted twice in comprehensive income. The [Statement of Comprehensive Income](../financial-statement-presentation/comprehensive-income.md) chapter works through the entries.
+
+Silicon Valley Bank shows how much can wait in OCI. At the end of 2022, its parent, SVB Financial Group, had AFS securities that had cost about \$28.6 billion and had a fair value of about \$26.1 billion. The balance sheet showed the fair value, but because the bank had not sold the securities, the drop went to OCI. The company's [Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/R6.htm) reported a profit and, beside it, a comprehensive loss:
+
+```drawing
+# Net income did not show the loss
+text: SVB Financial Group's 2022, in billions, rounded. Net income of $1.6 billion, less an other comprehensive loss of $1.9 billion, is a comprehensive loss of $0.3 billion.
+slide: far/6.2/hook/3
+bridge h=380 $
+- (start) Net income | 1.6
+- OCI | -1.9
+- (total) Comprehensive // loss | -0.3
+small SVB Financial Group, 2022, in billions, rounded
+[phone]
+bridge h=380 $
+- (start) Net income | 1.6
+- OCI | -1.9
+- (total) Together | -0.3
+small SVB Financial Group, 2022, in billions, rounded
+```
+
+On March 8, 2023, SVB [said](https://www.sec.gov/Archives/edgar/data/719739/000119312523064680/d430920dex991.htm) that it had sold substantially all of its AFS securities, at a loss of about \$1.8 billion after tax. Once they were sold, the loss had to go to net income. Two days later, the bank was closed.
 
 <MultipleChoice id="MCQ-FAR-00264">
 
@@ -191,6 +225,23 @@ Dr. Investment in HTM securities[a]       713
 
 After the first year, the carrying amount is \$96,613 (\$95,900 + \$713), and it reaches the \$100,000 face amount at maturity.
 
+A premium works the other way. Had the market rate been 5%, Grizzly would have paid \$104,329 for the same bond. It would have received more cash each year than it earned, and amortizing the premium would have brought the carrying amount down to \$100,000:
+
+```drawing
+# At either price, the bond ends at $100,000
+text: A line chart of amortized cost over five years. Bought at a discount for $95,900, the bond goes up to $96,613 after one year and to $100,000 at the end of Year 5. Bought at a premium for $104,329, it comes down to $100,000 over the same five years.
+slide: far/6.3/premium/3
+chart h=520 x=0..5 y=94000..106000:4000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5"
+- line gray 0,104329 1,103545 2,102722 3,101858 4,100951 5,100000 at=1.4,105000 ;; Bought for $104,329
+- line green 0,95900 1,96613 2,97376 3,98192 4,99065 5,100000 at=1.9,95500 ;; Bought for $95,900
+- dot dark 5,100000 at=4.45,102200 ;; $100,000
+[phone]
+chart h=520 x=0..5 y=94000..106000:4000 $ xt="1 Year 1, 3 Year 3, 5 Year 5" right=40
+- line gray 0,104329 1,103545 2,102722 3,101858 4,100951 5,100000 at=1.4,105000 ;; Bought for $104,329
+- line green 0,95900 1,96613 2,97376 3,98192 4,99065 5,100000 at=1.9,95500 ;; Bought for $95,900
+- dot dark 5,100000
+```
+
 HTM securities are financial assets at amortized cost, so they follow the **current expected credit loss (CECL)** model in ASC 326-20. An allowance for **lifetime expected credit losses** is recorded from the date of purchase and adjusted at each reporting date, as with trade receivables. Expected losses may be zero for securities such as U.S. Treasuries. If Grizzly estimates lifetime expected credit losses of \$1,200 on its bond at year-end:
 
 ```journal
@@ -199,6 +250,8 @@ Dr. Credit loss expense[x]               1,200
 ```
 
 The bond is then reported at \$95,413, its amortized cost of \$96,613 less the allowance.
+
+The allowance covers expected credit losses only, not a drop in the bond's market price. At the end of 2022, the [balance sheet](https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/R3.htm) of Silicon Valley Bank's parent had \$91.3 billion of HTM securities at amortized cost, and gave their fair value, \$76.2 billion, in parentheses on the same line. The allowance on them was only \$6 million, because the gap of about \$15 billion was not about borrowers who could not pay. It was in neither net income nor equity, and the company's whole equity was \$16.3 billion.
 
 Because the HTM category depends on intent, selling or transferring an HTM security before maturity is a serious matter. Outside narrow exceptions (such as a significant deterioration in the issuer's credit), a sale calls into question the entity's intent to hold its other HTM securities, which can "taint" the entire portfolio and force it into AFS.
 
@@ -252,6 +305,15 @@ Suppose Grizzly had classified the \$100,000, 6% bond from the HTM example, boug
 ```journal
 Dr. Investment in AFS securities[a]        1,387
     Cr. Unrealized gain on AFS (OCI)[oci]       1,387
+```
+
+```drawing
+# Only part of the $2,100 rise is an OCI gain
+text: A bar of the $2,100 by which the bond's fair value of $98,000 is above its $95,900 purchase price. The first $713 is discount amortization, already in interest income. The other $1,387 is the unrealized gain in OCI.
+slide: far/6.2/discount/2
+stack max=2100 From $95,900 to $98,000
+- gray 713 $713 ;; Discount amortization: // interest income
+- green 1387 $1,387 ;; Unrealized gain: // OCI
 ```
 
 The bond is reported at its \$98,000 fair value. The next year, interest income is again based on amortized cost (\$96,613 × 7%), and OCI records only the change in the gap between fair value and the new amortized cost.
@@ -366,6 +428,19 @@ Dr. Cash[a]                           37,000
     Cr. Gain on sale of investments[g]      3,000
 ```
 
+Over the two years, net income includes the whole \$7,000 rise from \$30,000 to \$37,000, each part of it once:
+
+```drawing
+# The gain on the sale counts from $34,000, not from cost
+text: A bar of the $7,000 by which the securities went up. The first $4,000, from $30,000 to $34,000, was in the first year's net income. The other $3,000, from $34,000 to $37,000, is the gain on the sale.
+slide: far/6.4/listed/4
+stack max=7000 From $30,000 to $37,000
+- gray 4000 $4,000 ;; In net income // at year-end
+- green 3000 $3,000 ;; In net income // at the sale
+```
+
+With a large portfolio of stocks, these changes can outweigh everything else a company earns. Berkshire Hathaway reported about \$78.5 billion of investment and derivative gains for 2021 and net earnings of about \$89.8 billion. For 2022, the same line was a loss of about \$67.9 billion, and the company [reported](https://www.sec.gov/Archives/edgar/data/1067983/000095017023004451/R4.htm) a net loss of about \$22.8 billion. The changes count whether or not the stocks are sold.
+
 <MultipleChoice id="MCQ-FAR-00271">
 
 During Year 2, Bear Co. bought the following investments, all of which it still held at December 31, Year 2. Bear bought each bond at its par amount, none of the bonds has a credit loss, and Bear has no significant influence over any issuer.
@@ -402,6 +477,29 @@ $$
 
 At each reporting date, the entity makes a qualitative assessment of whether the security is impaired. If it is, the security is written down to fair value, and the loss goes to net income.
 
+Suppose Koala Co. pays \$20,000 for 1,000 shares of Burrow Labs, a private company, and elects the measurement alternative:
+
+- **Year 1:** No Burrow shares change hands, and nothing suggests an impairment, so the investment stays at **\$20,000**.
+- **Year 2:** A new investor buys identical shares for \$32 each in an orderly transaction. Koala raises its investment to 1,000 × \$32 = **\$32,000** and recognizes a \$12,000 gain in net income.
+- **Year 3:** Burrow loses its biggest customer, and the fair value of Koala's shares is \$14,000. Koala writes them down to **\$14,000** and recognizes an \$18,000 impairment loss in net income.
+
+```drawing
+# The carrying amount moves only when something happens
+text: A line chart of Koala's investment in Burrow Labs over three years. It stays at its $20,000 cost until new shares sell in Year 2, when it goes up to $32,000. It stays there until the impairment in Year 3, when it drops to $14,000.
+slide: far/6.4/impair/4
+chart h=500 x=0..4 y=0..40000:10000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3"
+- line green 0,20000 1.5,20000 1.5,32000 3,32000 3,14000 3.9,14000
+- note 0.4,24000 ;; Cost: $20,000
+- note 1.85,36000 ;; New shares sell: $32,000
+- note 3.1,9500 ;; Impaired: $14,000
+[phone]
+chart h=500 x=0..4 y=0..40000:10000 $ xt="1 Year 1, 2 Year 2, 3 Year 3"
+- line green 0,20000 1.5,20000 1.5,32000 3,32000 3,14000 4,14000
+- note 0.3,24000 ;; Cost
+- note 1.65,36000 ;; New shares sell
+- note 2.55,8500 ;; Impaired
+```
+
 <MultipleChoice id="MCQ-FAR-00272">
 
 In Year 1, Kodiak Corp. paid \$400,000 for 10,000 shares of Cub Entertainment, a private company, and elected to measure the shares under the measurement alternative; it carried them at that cost at December 31, Year 1. Kodiak has no significant influence over Cub. In June, Year 2, Cub sold 50,000 identical shares to a new investor for \$46 per share in an orderly transaction. In December, Year 2, Kodiak received a \$5,000 cash dividend from Cub. At December 31, Year 2, Kodiak's qualitative assessment found no indication of impairment, and Kodiak's own discounted cash flow model valued its shares at \$480,000. What amount should Kodiak report as its investment in Cub in its December 31, Year 2, balance sheet?
@@ -424,6 +522,24 @@ Under the measurement alternative, the carrying amount is cost, plus or minus ob
 When an investor holds enough voting stock to have **significant influence** over the investee's operating and financial policies, but not control, fair value no longer tells the whole story. The investor applies the **equity method** under ASC 323.
 
 Ownership of **20% to 50%** of the voting stock creates a **rebuttable presumption** of significant influence. The presumption can be overcome by evidence such as the investee's successful opposition to the investor's influence, and significant influence can exist below 20%. Indicators include representation on the board of directors, participation in policy-making, material transactions between the two companies, interchange of managerial personnel, and technological dependency. An investor that qualifies for the equity method may instead elect the fair value option.
+
+An investor with control, usually through more than 50% of the voting stock, goes a step further and consolidates the investee, as the [Consolidated Financial Statements](../special-topics-and-transactions/consolidated-financial-statements.md) chapter explains:
+
+```drawing
+# The percentage is where you start
+text: A scale of the voting stock owned, from 0% to 100%. Below 20%, an investor usually uses fair value. From 20% to 50%, it is presumed to have significant influence and uses the equity method. Above 50%, it usually has control and consolidates.
+slide: far/6.5/say/2
+timeline 0..100 pad=60
+- span gray 0..20 Fair value
+- span green 20..50 Equity method
+- span gray 50..100 Consolidate
+- 0 0%
+- 20 20%
+- 50 50%
+- 100 100%
+```
+
+The Coca-Cola Company owns part of many of the companies that bottle its drinks. At the end of 2025, it owned 28% of Coca-Cola FEMSA, 22% of Coca-Cola HBC, and 18% of Coca-Cola Europacific Partners, and [it used the equity method](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R15.htm) for all three, although the last stake is below 20%.
 
 ### Core Mechanics {/* #core-mechanics */}
 
@@ -454,7 +570,22 @@ Dr. Cash[a]                           15,000
     Cr. Investment in Sloth Security[a]   15,000
 ```
 
-The ending carrying amount is \$645,000 (\$600,000 + \$60,000 - \$15,000). If the investee reports losses, the investor records its share until the investment reaches zero and then generally stops, unless it has guaranteed the investee's obligations or committed to provide more support.
+The ending carrying amount is \$645,000 (\$600,000 + \$60,000 - \$15,000).
+
+```drawing
+# Profits go in, and dividends come out
+text: A T account of Panda's investment in Sloth Security. On the left, the cost of $600,000 and 30% of net income, $60,000. On the right, 30% of dividends, $15,000. The balance at year-end is $645,000.
+slide: far/6.5/core/5
+tacct Investment in Sloth Security
+- left Cost | 600,000
+- left 30% of net income | 60,000
+- right 30% of dividends | 15,000
+- left (total) Year-end | 645,000
+```
+
+So the investor's income and the cash it receives can be far apart. In 2025, Coca-Cola's share of the profits of its equity method companies added about \$2.0 billion to its income, but the [dividends it received from them](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R15.htm) were only about \$1.0 billion.
+
+If the investee reports losses, the investor records its share until the investment reaches zero and then generally stops, unless it has guaranteed the investee's obligations or committed to provide more support.
 
 While the equity method is suspended, the investor keeps track of its share of the losses it has not recognized. If the investee later reports net income, the investor resumes recognizing its share only after that share equals the losses it did not recognize. Suppose Panda's investment had been reduced to zero with \$30,000 of its share of Sloth's losses unrecognized, and Sloth then earned \$200,000. Panda's \$60,000 share would first absorb the \$30,000, so Panda would recognize \$30,000 of equity method income that year.
 

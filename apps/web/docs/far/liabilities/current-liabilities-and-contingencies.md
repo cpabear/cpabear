@@ -46,6 +46,21 @@ A **refundable deposit** is different, because the company expects to give the m
 
 On September 1, Year 1, Cub Entertainment sells 1,000 two-year passes for \$480 each, covering September 1, Year 1, through August 31, Year 3. The \$480,000 is earned at \$20,000 a month. At December 31, Year 1, Cub has earned \$80,000 for four months. Of the \$400,000 still unearned, \$240,000 covers the next 12 months and is current, and \$160,000 covers the last eight months and is noncurrent.
 
+```drawing
+# After four months, Cub has earned $80,000 and owes $400,000
+text: A timeline of the 24 months of the passes, from September 1, Year 1, to August 31, Year 3. The 4 months before December 31, Year 1, are $80,000 that Cub has earned. The next 12 months are $240,000, a current liability. The last 8 months are $160,000, a noncurrent liability.
+slide: far/2.1/assets/4
+timeline 0..24 pad=0
+- year gray 0..4 Year 1
+- year gray 4..16 Year 2
+- year gray 16..24 Year 3
+- 3.98 w=420 December 31, Year 1 ;; The balance sheet date
+- 15.98 w=420 December 31, Year 2 ;; One year later
+- span gray 0..4 $80,000
+- span green 4..16 Current: $240,000
+- span gray 16..24 Noncurrent: $160,000
+```
+
 <MultipleChoice id="MCQ-FAR-00314">
 
 On January 1, Year 1, Polar Co. sold 2,000 three-year subscriptions to its trade journal for \$360 each, covering Year 1 through Year 3. Polar delivers an issue every month, and its operating cycle is shorter than one year. What amounts should Polar report as current and noncurrent unearned subscription revenue, respectively, in its December 31, Year 1, balance sheet?
@@ -91,6 +106,17 @@ Two classification rules come up often. The first lets a short-term obligation b
 Two details of the refinancing rule are tested often. First, the amount excluded from current liabilities cannot exceed the amount actually refinanced: the proceeds of the new long-term debt or equity, or the amount available under the financing agreement. Any excess stays current. Second, the refinancing must replace the short-term obligation. If the company pays the obligation with current assets and only afterward borrows long-term to rebuild its cash, the obligation stays current, because it was settled with current assets.
 
 Polar Co. owes a \$500,000 note due February 15, Year 3, and issues its Year 2 statements on March 10, Year 3. On February 1, Year 3, it issues \$400,000 of five-year notes to refinance the note and pays the remaining \$100,000 from its own cash. At December 31, Year 2, Polar reports \$400,000 of the note as noncurrent and \$100,000 as current. Had Polar instead paid the whole note from cash on February 15 and issued the five-year notes on February 20, all \$500,000 would be current.
+
+```drawing
+# The order of the two steps decides it
+text: Two bars of Polar Co.'s $500,000 note at December 31, Year 2. If Polar issues $400,000 of long-term notes and then pays the old note, $400,000 is noncurrent and $100,000 is current. If it pays the whole note from cash and borrows afterward, all $500,000 is current.
+slide: far/2.1/refi/3
+stack max=500000 Polar borrows $400,000 first, and then pays the note
+- gray 400000 $400,000 ;; Noncurrent
+- green 100000 $100,000 ;; Current
+stack max=500000 Polar pays the note from cash, and then borrows
+- green 500000 $500,000 ;; Current
+```
 
 <MultipleChoice id="MCQ-FAR-00316">
 
@@ -529,6 +555,81 @@ Dr. Wages expense[x] 42,000
     Cr. Cash[a] 140,000
 ```
 
+```drawing
+# Seven of the ten working days are in the old year
+text: A calendar of the pay period, two weeks of five working days. December 23 to 27 and December 30 and 31 are in the old year, seven days in all, for $98,000 of wages. January 1, 2, and 3 are in the new year, three days, for $42,000.
+slide: far/7.1/wages
+svg h=330
+<g>
+<text class="ax" x="168" y="34" text-anchor="middle">Mon</text>
+<text class="ax" x="504" y="34" text-anchor="middle">Tue</text>
+<text class="ax" x="840" y="34" text-anchor="middle">Wed</text>
+<text class="ax" x="1176" y="34" text-anchor="middle">Thu</text>
+<text class="ax" x="1512" y="34" text-anchor="middle">Fri</text>
+</g>
+<rect x="4" y="60" width="328" height="122" rx="8" fill="var(--tint)" />
+<rect x="340" y="60" width="328" height="122" rx="8" fill="var(--tint)" />
+<rect x="676" y="60" width="328" height="122" rx="8" fill="var(--tint)" />
+<rect x="1012" y="60" width="328" height="122" rx="8" fill="var(--tint)" />
+<rect x="1348" y="60" width="328" height="122" rx="8" fill="var(--tint)" />
+<rect x="4" y="194" width="328" height="122" rx="8" fill="var(--tint)" />
+<rect x="340" y="194" width="328" height="122" rx="8" fill="var(--tint)" />
+<rect x="676" y="194" width="328" height="122" rx="8" fill="var(--track)" />
+<rect x="1012" y="194" width="328" height="122" rx="8" fill="var(--track)" />
+<rect x="1348" y="194" width="328" height="122" rx="8" fill="var(--track)" />
+<g>
+<text x="168" y="134" text-anchor="middle" font-weight="500">Dec 23</text>
+<text x="504" y="134" text-anchor="middle" font-weight="500">24</text>
+<text x="840" y="134" text-anchor="middle" font-weight="500">25</text>
+<text x="1176" y="134" text-anchor="middle" font-weight="500">26</text>
+<text x="1512" y="134" text-anchor="middle" font-weight="500">27</text>
+<text x="168" y="268" text-anchor="middle" font-weight="500">30</text>
+<text x="504" y="268" text-anchor="middle" font-weight="500">31</text>
+<text x="840" y="268" text-anchor="middle" font-weight="500">Jan 1</text>
+<text x="1176" y="268" text-anchor="middle" font-weight="500">2</text>
+<text x="1512" y="268" text-anchor="middle" font-weight="500">3</text>
+</g>
+<path d="M1676 188H672V320" fill="none" stroke="var(--text)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+buckets
+- The old year ;; 7 days: $98,000
+- The new year ;; 3 days: $42,000
+[phone]
+svg h=290
+<g>
+<text class="ax" x="82" y="34" text-anchor="middle">Mon</text>
+<text class="ax" x="246" y="34" text-anchor="middle">Tue</text>
+<text class="ax" x="410" y="34" text-anchor="middle">Wed</text>
+<text class="ax" x="574" y="34" text-anchor="middle">Thu</text>
+<text class="ax" x="738" y="34" text-anchor="middle">Fri</text>
+</g>
+<rect x="4" y="56" width="156" height="106" rx="8" fill="var(--tint)" />
+<rect x="168" y="56" width="156" height="106" rx="8" fill="var(--tint)" />
+<rect x="332" y="56" width="156" height="106" rx="8" fill="var(--tint)" />
+<rect x="496" y="56" width="156" height="106" rx="8" fill="var(--tint)" />
+<rect x="660" y="56" width="156" height="106" rx="8" fill="var(--tint)" />
+<rect x="4" y="174" width="156" height="106" rx="8" fill="var(--tint)" />
+<rect x="168" y="174" width="156" height="106" rx="8" fill="var(--tint)" />
+<rect x="332" y="174" width="156" height="106" rx="8" fill="var(--track)" />
+<rect x="496" y="174" width="156" height="106" rx="8" fill="var(--track)" />
+<rect x="660" y="174" width="156" height="106" rx="8" fill="var(--track)" />
+<g>
+<text x="82" y="123" text-anchor="middle" font-weight="500">Dec 23</text>
+<text x="246" y="123" text-anchor="middle" font-weight="500">24</text>
+<text x="410" y="123" text-anchor="middle" font-weight="500">25</text>
+<text x="574" y="123" text-anchor="middle" font-weight="500">26</text>
+<text x="738" y="123" text-anchor="middle" font-weight="500">27</text>
+<text x="82" y="241" text-anchor="middle" font-weight="500">30</text>
+<text x="246" y="241" text-anchor="middle" font-weight="500">31</text>
+<text x="410" y="241" text-anchor="middle" font-weight="500">Jan 1</text>
+<text x="574" y="241" text-anchor="middle" font-weight="500">2</text>
+<text x="738" y="241" text-anchor="middle" font-weight="500">3</text>
+</g>
+<path d="M814 168H328V284" fill="none" stroke="var(--text)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+list plain
+- The old year: 7 days, $98,000
+- The new year: 3 days, $42,000
+```
+
 **Bonuses** are accrued in the year employees earn them. Polar Co. pays its managers a bonus of 5% of income before the bonus and income taxes. Income before both items is \$800,000, so Polar accrues a \$40,000 bonus at year-end (debit bonus expense, credit bonus payable). Read the bonus formula carefully. If the bonus were 5% of income **after** deducting the bonus, it would solve the equation B = 0.05 × (\$800,000 - B), which gives a bonus of \$38,095.
 
 Some plans also deduct income taxes. Because the bonus is deductible, the tax depends on the bonus, so two equations are solved together: B = rate × (Income - B - T) and T = tax rate × (Income - B). Substituting the second into the first leaves one equation in B.
@@ -681,6 +782,17 @@ Dr. Payroll tax expense[x] 20,500
 
 Notice that the withholdings create liabilities but no extra expense. They are part of the \$200,000 of wages already expensed. Only the employer's own taxes (its matching share of FICA, plus FUTA and SUTA) create payroll tax expense.
 
+```drawing
+# What one month of payroll costs Sloth Security
+text: Two bars. Wages expense is $200,000: $146,700 paid to the employees, and $53,300 withheld from their pay. Payroll tax expense is $20,500, the employer's own taxes.
+slide: far/7.1/payroll
+stack max=200000 Wages expense: $200,000
+- gray 146700 $146,700 ;; Paid to the employees
+- dark 53300 $53,300 ;; Withheld from their pay
+stack max=200000 Payroll tax expense: $20,500
+- green 20500 $20,500 ;; The employer's own taxes
+```
+
 Most payroll taxes stop for the year once an employee's wages pass a **wage base**. FUTA applies only to the first \$7,000 of each employee's annual wages, and each state sets its own SUTA base, so by late in the year most employers owe little or no unemployment tax. Social Security has a much higher base that is adjusted each year, and Medicare has none.
 
 <MultipleChoice id="MCQ-FAR-00331">
@@ -809,6 +921,17 @@ A company that **self-insures** has chosen to bear its own risk instead of buyin
 
 Once a loss event has occurred, the ordinary [loss contingency](./contingencies-and-commitments.md#loss-contingencies) rules apply. Claims for events that happened before the balance sheet date are accrued when the loss is probable and reasonably estimable. That includes claims **incurred but not reported (IBNR)**, where the event has happened but no claim has been filed yet.
 
+```drawing
+# Has the loss already happened?
+text: Two costs of a company that insures itself. Medical care that its employees have already had is owed at year-end, even if no claim has come in. The damage from next year's storm is not, however likely a storm is.
+slide: far/7.1/rule/2
+buckets h=220
+- ![bandaged-paw] Medical care already given
+  - __Owed__, even if no claim has come in
+- ![storm-later] Next year's storm
+  - __=yellow Not owed__, however likely it is
+```
+
 Sloth Security self-insures its employees' medical costs. At December 31, employees have submitted \$40,000 of claims that Sloth has not yet paid. Based on its claims history, Sloth estimates another \$15,000 of claims for medical care employees have already received but not yet submitted. Sloth reports a self-insurance liability of \$55,000:
 
 ```journal
@@ -816,6 +939,8 @@ Dec 31
 Dr. Employee medical claims expense[x] 55,000
     Cr. Self-insurance liability[l] 55,000
 ```
+
+FedEx insures itself for risks such as workers' compensation and vehicle accidents. At May 31, 2026, it [owed about \$2.0 billion](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/R63.htm) for claims that it expected to pay within a year, and another \$4.4 billion after that. According to its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/R35.htm), the estimate "includes incurred-but-not-reported claims," like the \$15,000 in Sloth's.
 
 :::caution[Exam trap]
 
@@ -866,6 +991,20 @@ Dr. Restructuring expense[x] 500,000
 
 Change one fact: suppose the employees must keep working until March 15 of the next year, four months after the announcement and beyond the 60-day minimum retention period, to receive the package. Grizzly then recognizes the \$500,000 ratably over those four months, \$125,000 a month, so its December 31 liability is \$187,500 for the month and a half of service already rendered.
 
+```drawing
+# The cost builds up while the employees keep working
+text: A timeline. The employees are told on November 15. The minimum retention period of 60 days ends in mid-January, but they have to work until March 15, so the $500,000 is recorded over four months. On December 31, after a month and a half, the liability is $187,500. On March 15 it is $500,000.
+slide: far/7.2/told/3
+timeline pad=0 -1..5
+- year gray -1..1.5 This year
+- year gray 1.5..5 Next year
+- 0 w=330 November 15 ;; They are told
+- 1.49 w=330 December 31 ;; $187,500 recorded
+- 4 w=330 March 15 ;; $500,000 recorded
+- span gray 0..2 60-day minimum
+- span row=2 green 0..4 They have to work: $125,000 a month
+```
+
 Grizzly Inc. also has a non-cancelable maintenance contract for the plant with 24 months remaining at \$10,000 per month. After the plant closes on December 31 (the cease-use date), the contract provides no economic benefit. At that date Grizzly recognizes a liability at fair value (generally the present value of the remaining payments), reduced by any amounts it expects to recover:
 
 $$
@@ -873,6 +1012,8 @@ $$
 $$
 
 Leases are handled differently. Under ASC 842, a lessee already reports a liability for an operating lease. When it stops using leased property, it tests the right-of-use asset for impairment instead of recording a separate ASC 420 liability.
+
+Meta's restructuring charges for 2022, about \$4.6 billion, were three different costs. About \$1.0 billion was for severance and other personnel costs, after it announced in November that it would lay off about 11,000 employees. Another \$2.3 billion was for offices that it was giving up, and \$1.3 billion was for data center projects that it canceled or redesigned. Most of those two were write-downs of assets, not new liabilities. The liability for the layoff was \$772 million at the end of 2022 ([Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/1326801/000132680123000013/R11.htm)) and zero at the end of 2023 ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/R50.htm)).
 
 <MultipleChoice id="MCQ-FAR-00337">
 
@@ -992,7 +1133,60 @@ Dr. Depreciation expense[x] 77,951
 
 By the end of the asset's life, accretion has grown the liability to the full \$5,000,000 estimated removal cost, and the ARC is fully depreciated. When the platform is removed, any difference between the liability and the actual settlement cost is a **gain or loss on settlement**.
 
+```drawing
+# The liability grows while the added cost is used up
+text: A line chart over 20 years. Both lines start at $1,559,024. The liability grows by 6% a year, faster and faster, to $5,000,000 at the end of Year 20. The asset retirement cost falls by $77,951 a year, in a straight line, to zero.
+slide: far/7.3/years/3
+chart h=560 x=0..20 y=0..5000:1000 $ xt="0 Day one, 5 Year 5, 10 Year 10, 15 Year 15, 20 Year 20"
+- line green 0,1559 1,1653 2,1752 3,1857 4,1968 5,2086 6,2212 7,2344 8,2485 9,2634 10,2792 11,2959 12,3137 13,3325 14,3525 15,3736 16,3960 17,4198 18,4450 19,4717 20,5000 at=2,3600 ;; The liability: up to $5,000,000
+- line dark 0,1559 20,0 at=2.2,430 ;; The added cost: down to $0
+small In thousands of dollars
+[phone]
+chart h=560 x=0..20 y=0..5000:1000 $ xt="1 Day one, 10 Year 10, 20 Year 20"
+- line green 0,1559 1,1653 2,1752 3,1857 4,1968 5,2086 6,2212 7,2344 8,2485 9,2634 10,2792 11,2959 12,3137 13,3325 14,3525 15,3736 16,3960 17,4198 18,4450 19,4717 20,5000 at=3,3500 ;; The liability
+- line dark 0,1559 20,0 at=0.6,420 ;; The added cost
+small In thousands of dollars
+```
+
 Two more rules are worth remembering. Accretion is classified as an **operating expense**, not interest expense, so it is never capitalized as interest. And when the estimate of the future cost changes, the liability and the asset retirement cost are adjusted together: an increase is discounted at the **current** credit-adjusted risk-free rate, and a decrease at the **original** rate used when the obligation was first recognized.
+
+```drawing
+# Why the two rates differ
+text: Two groups. When the estimate goes up, the increase is a new layer of debt, so it is discounted at today's rate. When the estimate goes down, the decrease takes back part of the old layer, so it is discounted at the original rate.
+slide: far/7.3/change/2
+buckets h=220
+- ![coin-sprout] The estimate goes up
+  - A new layer of debt
+  - __Today's rate__
+- ![scissors] The estimate goes down
+  - Part of the old layer comes off
+  - __The original rate__
+```
+
+Chevron owes the cost of closing its oil and gas wells and taking down the equipment, and one year of that liability has nearly every step in it. During 2025, it grew from about \$12.7 billion to \$15.0 billion. Assets that Chevron bought or built brought new obligations, accretion added to the old ones, and Chevron raised its estimates. In the other direction, it finished some of the work and sold some of the assets. The amounts are from its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R34.htm), rounded, and we grouped some of them:
+
+```drawing
+# Chevron's asset retirement obligations in 2025
+text: A running total in billions of dollars. Chevron starts 2025 with $12.7 billion. New obligations add $1.9 billion, accretion adds $0.6 billion, and higher estimates add $1.4 billion. Work that it finished and assets that it sold take off $1.6 billion. It ends the year with $15.0 billion.
+slide: far/7.3/chevron/2
+svg h=482
+<g><column x="37" y="104" width="207" height="256" class="gray" /><text x="140" y="86" text-anchor="middle" font-weight="500">$12.7</text><text x="140" y="418" text-anchor="middle">Start</text></g>
+<g><column x="317" y="66" width="207" height="38" class="green" /><text x="420" y="48" text-anchor="middle" font-weight="500">+$1.9</text><text x="420" y="418" text-anchor="middle">New</text><text x="420" y="461" text-anchor="middle">obligations</text></g>
+<g><g transform="translate(0 164) scale(1 -1)"><column x="597" y="66" width="207" height="32" class="gray" /></g><text x="700" y="48" text-anchor="middle" font-weight="500">-$1.6</text><text x="700" y="418" text-anchor="middle">Settled</text><text x="700" y="461" text-anchor="middle">or sold</text></g>
+<g><column x="877" y="86" width="207" height="12" class="green" /><text x="980" y="68" text-anchor="middle" font-weight="500">+$0.6</text><text x="980" y="418" text-anchor="middle">Accretion</text></g>
+<g><column x="1157" y="58" width="207" height="28" class="green" /><text x="1260" y="40" text-anchor="middle" font-weight="500">+$1.4</text><text x="1260" y="418" text-anchor="middle">Higher</text><text x="1260" y="461" text-anchor="middle">estimates</text></g>
+<g><column x="1437" y="58" width="207" height="302" class="gray" /><text x="1540" y="40" text-anchor="middle" font-weight="500">$15.0</text><text x="1540" y="418" text-anchor="middle">End</text></g>
+<path d="M0 361.5H1680" stroke="var(--text)" stroke-width="3" />
+small In billions
+[phone]
+table In billions | Amount
+- Start | $12.7
+- New obligations | 1.9
+- Settled or sold | (1.6)
+- Accretion | 0.6
+- Higher estimates | 1.4
+- (double) End | $15.0
+```
 
 <MultipleChoice id="MCQ-FAR-00340">
 
@@ -1056,6 +1250,8 @@ From Year 5 on, accretion is computed on the reduced liability, and depreciation
 Some retirement obligations are certain to exist but uncertain in timing or method. A building with asbestos is the classic case: the law requires special handling of the asbestos whenever the building is renovated or demolished, but the owner may not know when that will be. ASC 410-20 calls this a **conditional asset retirement obligation**. The condition is about when and how the company will settle, not whether it must, because the legal duty already exists. So the company recognizes the liability at fair value when it is incurred if the fair value can be reasonably estimated. Uncertainty about timing is built into the measurement, usually by weighting each possible settlement date by its probability in an expected present value, rather than being a reason to wait.
 
 When the company lacks the information to estimate fair value, for example because it cannot estimate the range of possible settlement dates, it recognizes no liability yet. It discloses the obligation and the reasons its fair value cannot be reasonably estimated, and it recognizes the liability in the first period in which a reasonable estimate can be made.
+
+Chevron's [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R34.htm) gives this reason for having recorded no significant AROs on its downstream assets: "indeterminate settlement dates for the asset retirements prevent estimation of the fair value of the associated ARO."
 
 Grizzly Inc. owns a warehouse whose asbestos will cost \$100,000 to remove. It estimates a 60% chance that it will demolish the warehouse in 10 years and a 40% chance that it will do so in 20 years. At its 6% credit-adjusted risk-free rate, the present value factors are 0.558395 for 10 periods and 0.311805 for 20 periods, so the obligation is \$100,000 × (0.6 × 0.558395 + 0.4 × 0.311805) = \$45,976.
 
