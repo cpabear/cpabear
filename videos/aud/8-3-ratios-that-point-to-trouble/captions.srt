@@ -26,605 +26,605 @@ customers owe has more than doubled.
 You haven't tested anything yet,
 
 7
-00:00:23,517 --> 00:00:26,898
+00:00:23,517 --> 00:00:27,244
 and you already know where to
 spend the next three weeks.
 
 8
-00:00:26,898 --> 00:00:29,761
+00:00:28,794 --> 00:00:31,657
 In this video, you'll learn
 to read three ratios,
 
 9
-00:00:29,761 --> 00:00:32,567
+00:00:31,657 --> 00:00:34,463
 which way each one moves
 when something's wrong,
 
 10
-00:00:32,567 --> 00:00:35,659
+00:00:34,463 --> 00:00:37,555
 and why you look at them
 again at the very end.
 
 11
-00:00:36,358 --> 00:00:40,376
+00:00:39,105 --> 00:00:43,122
 In the last video, we used
 analytical procedures as evidence,
 
 12
-00:00:40,376 --> 00:00:42,325
+00:00:43,122 --> 00:00:45,071
 in the middle of the audit.
 
 13
-00:00:42,325 --> 00:00:43,605
+00:00:45,071 --> 00:00:46,351
 That's optional.
 
 14
-00:00:43,605 --> 00:00:46,405
+00:00:46,351 --> 00:00:49,151
 But there are two times
 when they're required.
 
 15
-00:00:46,405 --> 00:00:48,645
+00:00:49,151 --> 00:00:51,391
 The first is when you plan.
 
 16
-00:00:48,645 --> 00:00:51,472
+00:00:51,391 --> 00:00:54,218
 You take the big numbers
 for the year, and you ask,
 
 17
-00:00:51,472 --> 00:00:53,285
+00:00:54,218 --> 00:00:56,031
 where could this be wrong?
 
 18
-00:00:53,445 --> 00:00:55,445
+00:00:56,191 --> 00:00:58,191
 Then you do your testing.
 
 19
-00:00:55,445 --> 00:01:00,158
+00:00:58,191 --> 00:01:02,904
 And near the end, you step back and
 ask, now that I know this company,
 
 20
-00:01:00,158 --> 00:01:02,085
+00:01:02,904 --> 00:01:04,831
 does it all make sense?
 
 21
-00:01:02,085 --> 00:01:06,165
+00:01:04,831 --> 00:01:08,911
 The numbers at the start aren't
 exact, and they don't have to be.
 
 22
-00:01:06,165 --> 00:01:08,931
+00:01:08,911 --> 00:01:11,677
 They only need to point you
 in the right direction.
 
 23
-00:01:09,631 --> 00:01:11,551
+00:01:13,227 --> 00:01:15,147
 You learned the formulas in FAR.
 
 24
-00:01:11,551 --> 00:01:14,671
+00:01:15,147 --> 00:01:18,267
 Here, we'll use them to look for trouble.
 
 25
-00:01:14,671 --> 00:01:18,111
+00:01:18,267 --> 00:01:21,707
 The first one is days'
 sales in receivables.
 
 26
-00:01:18,111 --> 00:01:20,751
+00:01:21,707 --> 00:01:24,347
 How long does it take
 for customers to pay?
 
 27
-00:01:20,751 --> 00:01:23,496
+00:01:24,347 --> 00:01:27,092
 Take the credit sales, and divide by 365,
 
 28
-00:01:23,496 --> 00:01:26,591
+00:01:27,092 --> 00:01:30,187
 to see what Polar sells in a day.
 
 29
-00:01:26,591 --> 00:01:29,711
+00:01:30,187 --> 00:01:33,307
 In Year 1, that's $10,000.
 
 30
-00:01:29,711 --> 00:01:32,911
+00:01:33,307 --> 00:01:36,507
 Then, how many days are
 sitting in receivables?
 
 31
-00:01:32,911 --> 00:01:36,191
+00:01:36,507 --> 00:01:39,787
 $300,000 is 30 days' worth.
 
 32
-00:01:36,191 --> 00:01:37,871
+00:01:39,787 --> 00:01:41,467
 Now you do Year 2.
 
 33
-00:01:37,871 --> 00:01:40,168
+00:01:41,467 --> 00:01:43,764
 Stop the video here, and work it out.
 
 34
-00:01:47,768 --> 00:01:54,808
+00:01:51,364 --> 00:01:58,404
 $684,000, at $12,000 a day, is 57 days.
 
 35
-00:01:54,808 --> 00:01:59,248
+00:01:58,404 --> 00:02:02,844
 The customers are the same, and
 they still have 30 days to pay.
 
 36
-00:01:59,248 --> 00:02:01,955
+00:02:02,844 --> 00:02:05,551
 So either they've stopped paying on time,
 
 37
-00:02:01,955 --> 00:02:04,996
+00:02:05,551 --> 00:02:08,592
 or some of those receivables aren't real.
 
 38
-00:02:05,696 --> 00:02:08,635
+00:02:10,142 --> 00:02:13,081
 The second ratio is gross margin.
 
 39
-00:02:08,795 --> 00:02:15,315
+00:02:13,241 --> 00:02:19,761
 In Year 1, out of every $100 of sales,
 $60 went to the cost of the coats,
 
 40
-00:02:15,315 --> 00:02:17,275
+00:02:19,761 --> 00:02:21,721
 and $40 was left.
 
 41
-00:02:17,275 --> 00:02:18,955
+00:02:21,721 --> 00:02:23,401
 That's 40%.
 
 42
-00:02:19,115 --> 00:02:22,075
+00:02:23,561 --> 00:02:26,521
 In Year 2, it's 45%.
 
 43
-00:02:22,075 --> 00:02:23,995
+00:02:26,521 --> 00:02:28,441
 That sounds like good news.
 
 44
-00:02:23,995 --> 00:02:29,115
+00:02:28,441 --> 00:02:33,561
 But Polar didn't raise its prices,
 and wool didn't get any cheaper.
 
 45
-00:02:29,115 --> 00:02:32,475
+00:02:33,561 --> 00:02:36,921
 So how do you make more
 money on the same coat?
 
 46
-00:02:32,715 --> 00:02:36,755
+00:02:37,161 --> 00:02:41,201
 Well, somebody could record a
 sale when nothing was shipped.
 
 47
-00:02:36,755 --> 00:02:41,470
+00:02:41,201 --> 00:02:45,916
 That adds to revenue, and there's no
 coat, so it doesn't add any cost.
 
 48
-00:02:42,170 --> 00:02:45,334
+00:02:47,466 --> 00:02:50,630
 The third one is inventory turnover.
 
 49
-00:02:45,494 --> 00:02:48,854
+00:02:50,790 --> 00:02:54,150
 How many times did Polar
 sell through its stock?
 
 50
-00:02:48,854 --> 00:02:53,174
+00:02:54,150 --> 00:02:58,470
 Take the cost of goods sold, and
 divide it by the average inventory.
 
 51
-00:02:53,334 --> 00:02:56,294
+00:02:58,630 --> 00:03:01,590
 It's 6 times, in both years.
 
 52
-00:02:56,294 --> 00:02:57,894
+00:03:01,590 --> 00:03:03,190
 That's a clue, too.
 
 53
-00:02:57,894 --> 00:03:00,515
+00:03:03,190 --> 00:03:05,811
 If somebody had overstated the inventory,
 
 54
-00:03:00,515 --> 00:03:02,854
+00:03:05,811 --> 00:03:08,150
 this probably would've gone down.
 
 55
-00:03:02,854 --> 00:03:04,854
+00:03:08,150 --> 00:03:10,150
 So don't start in the warehouse.
 
 56
-00:03:04,854 --> 00:03:07,705
+00:03:10,150 --> 00:03:13,001
 Go to sales, and to receivables.
 
 57
-00:03:08,405 --> 00:03:10,565
+00:03:14,551 --> 00:03:16,711
 This is the part to practice.
 
 58
-00:03:10,565 --> 00:03:13,805
+00:03:16,711 --> 00:03:19,951
 The exam won't ask you if a ratio is bad.
 
 59
-00:03:13,805 --> 00:03:16,645
+00:03:19,951 --> 00:03:22,791
 It'll ask you what could have caused it.
 
 60
-00:03:16,645 --> 00:03:21,405
+00:03:22,791 --> 00:03:27,551
 So take one mistake at a time,
 and ask which way it would push.
 
 61
-00:03:21,525 --> 00:03:23,365
+00:03:27,671 --> 00:03:29,511
 Fake credit sales.
 
 62
-00:03:23,365 --> 00:03:27,045
+00:03:29,511 --> 00:03:33,191
 Nobody's ever going to pay those,
 so they sit in receivables,
 
 63
-00:03:27,045 --> 00:03:29,045
+00:03:33,191 --> 00:03:35,191
 and the days go up.
 
 64
-00:03:29,045 --> 00:03:32,245
+00:03:35,191 --> 00:03:38,391
 It's the same with real
 customers who can't pay.
 
 65
-00:03:32,245 --> 00:03:33,205
+00:03:38,391 --> 00:03:39,351
 Up.
 
 66
-00:03:33,205 --> 00:03:38,725
+00:03:39,351 --> 00:03:44,871
 Now think of old coats that nobody
 wants, still on the books at full cost.
 
 67
-00:03:38,725 --> 00:03:43,685
+00:03:44,871 --> 00:03:49,831
 That's too much inventory for what
 you're selling, so turnover goes down.
 
 68
-00:03:43,685 --> 00:03:47,765
+00:03:49,831 --> 00:03:53,911
 And if somebody counted a shelf
 twice, it goes down, too.
 
 69
-00:03:47,765 --> 00:03:52,004
+00:03:53,911 --> 00:03:58,150
 In both of those, there's extra
 inventory in the bottom of the fraction,
 
 70
-00:03:52,004 --> 00:03:54,089
+00:03:58,150 --> 00:04:00,235
 and nothing extra in the top.
 
 71
-00:03:54,789 --> 00:03:57,990
+00:04:01,785 --> 00:04:04,986
 With revenue, you have to go further.
 
 72
-00:03:57,990 --> 00:04:01,488
+00:04:04,986 --> 00:04:08,484
 You already presume that
 there's a risk of fraud in it,
 
 73
-00:04:01,488 --> 00:04:05,750
+00:04:08,484 --> 00:04:12,746
 so your planning has to include
 analytical procedures on revenue.
 
 74
-00:04:05,750 --> 00:04:07,710
+00:04:12,746 --> 00:04:14,706
 So look at it by month.
 
 75
-00:04:07,710 --> 00:04:11,470
+00:04:14,706 --> 00:04:18,466
 Most months are around $330,000.
 
 76
-00:04:11,470 --> 00:04:15,950
+00:04:18,466 --> 00:04:22,946
 Then December comes in at $750,000.
 
 77
-00:04:15,950 --> 00:04:18,830
+00:04:22,946 --> 00:04:26,186
 You'd never see that in
 the total for the year.
 
 78
-00:04:18,830 --> 00:04:20,350
+00:04:27,736 --> 00:04:29,256
 Here's another good one.
 
 79
-00:04:20,350 --> 00:04:24,110
+00:04:29,256 --> 00:04:33,016
 Polar's factory can make
 21,000 coats a year.
 
 80
-00:04:24,110 --> 00:04:29,950
+00:04:33,016 --> 00:04:38,856
 But at $200 each, its
 sales add up to 21,900.
 
 81
-00:04:29,950 --> 00:04:34,030
+00:04:38,856 --> 00:04:42,936
 It doesn't buy coats from anybody,
 and its stock didn't go down.
 
 82
-00:04:34,030 --> 00:04:36,697
+00:04:42,936 --> 00:04:45,603
 So where did those coats come from?
 
 83
-00:04:36,697 --> 00:04:38,190
+00:04:45,603 --> 00:04:47,096
 And look at January.
 
 84
-00:04:38,190 --> 00:04:39,784
+00:04:47,096 --> 00:04:48,690
 If a lot of coats come back,
 
 85
-00:04:39,784 --> 00:04:43,922
+00:04:48,690 --> 00:04:52,828
 maybe there was a side agreement
 that let the customers return them.
 
 86
-00:04:44,622 --> 00:04:47,534
+00:04:54,378 --> 00:04:57,290
 Does any of this prove
 that something's wrong?
 
 87
-00:04:47,694 --> 00:04:48,574
+00:04:57,450 --> 00:04:58,330
 No.
 
 88
-00:04:48,574 --> 00:04:50,574
+00:04:58,330 --> 00:05:00,330
 A ratio is a clue.
 
 89
-00:04:50,574 --> 00:04:53,374
+00:05:00,330 --> 00:05:03,130
 It tells you which risk to worry about.
 
 90
-00:04:53,374 --> 00:04:58,334
+00:05:03,130 --> 00:05:08,090
 Here, it's whether the sales happened,
 and whether the receivables exist.
 
 91
-00:04:58,334 --> 00:05:00,654
+00:05:08,090 --> 00:05:10,410
 And then you go and test that.
 
 92
-00:05:00,654 --> 00:05:03,374
+00:05:10,410 --> 00:05:13,130
 You confirm the receivables
 with the customers.
 
 93
-00:05:03,374 --> 00:05:06,654
+00:05:13,130 --> 00:05:16,410
 You look for the shipping papers
 behind the December sales.
 
 94
-00:05:06,654 --> 00:05:12,094
+00:05:16,410 --> 00:05:21,850
 At Polar, $365,000 of them don't have any.
 
 95
-00:05:12,094 --> 00:05:13,854
+00:05:21,850 --> 00:05:23,610
 Nothing was ever shipped.
 
 96
-00:05:14,014 --> 00:05:18,082
+00:05:23,770 --> 00:05:27,838
 So Polar takes them out of
 sales, and out of receivables.
 
 97
-00:05:18,782 --> 00:05:22,188
+00:05:29,388 --> 00:05:32,794
 Three weeks go by, and you're nearly done.
 
 98
-00:05:22,188 --> 00:05:24,508
+00:05:32,794 --> 00:05:35,114
 Now you do the overall review.
 
 99
-00:05:24,508 --> 00:05:29,068
+00:05:35,114 --> 00:05:39,674
 It's the same ratios, but this time,
 the numbers have been audited.
 
 100
-00:05:29,068 --> 00:05:32,428
+00:05:39,674 --> 00:05:43,034
 Sales are $4,015,000.
 
 101
-00:05:32,428 --> 00:05:35,148
+00:05:43,034 --> 00:05:45,754
 Customers are paying in 29 days.
 
 102
-00:05:35,148 --> 00:05:38,668
+00:05:45,754 --> 00:05:49,274
 And the gross margin is back to 40%.
 
 103
-00:05:38,668 --> 00:05:41,148
+00:05:49,274 --> 00:05:51,834
 That's a company that makes sense.
 
 104
-00:05:41,148 --> 00:05:44,268
+00:05:53,384 --> 00:05:56,504
 But what if something still looks strange?
 
 105
-00:05:44,508 --> 00:05:50,668
+00:05:56,744 --> 00:06:02,904
 Say that Polar's warranty cost used
 to be 2% of sales, and now it's 1%.
 
 106
-00:05:50,828 --> 00:05:53,628
+00:06:03,064 --> 00:06:05,864
 Did anything that you tested explain that?
 
 107
-00:05:53,788 --> 00:05:55,548
+00:06:06,024 --> 00:06:07,784
 If so, fine.
 
 108
-00:05:55,548 --> 00:05:59,788
+00:06:07,784 --> 00:06:12,024
 If not, you've just found
 a risk that nobody saw.
 
 109
-00:05:59,788 --> 00:06:01,708
+00:06:12,024 --> 00:06:13,944
 You don't sign the report.
 
 110
-00:06:01,708 --> 00:06:05,708
+00:06:13,944 --> 00:06:17,944
 You go back, change your risk
 assessment, and do more work.
 
 111
-00:06:05,708 --> 00:06:08,428
+00:06:17,944 --> 00:06:20,664
 And ask yourself if it could be fraud.
 
 112
-00:06:08,428 --> 00:06:10,631
+00:06:20,664 --> 00:06:22,867
 That's what this last look is for.
 
 113
-00:06:11,331 --> 00:06:13,394
+00:06:24,417 --> 00:06:26,480
 So here's what to remember.
 
 114
-00:06:13,554 --> 00:06:17,684
+00:06:26,640 --> 00:06:30,770
 If the days in receivables go
 up, ask if the sales are real,
 
 115
-00:06:17,684 --> 00:06:20,114
+00:06:30,770 --> 00:06:33,200
 and if the customers will pay.
 
 116
-00:06:20,354 --> 00:06:25,066
+00:06:33,440 --> 00:06:38,152
 If inventory turnover goes down,
 ask if the stock is really there,
 
 117
-00:06:25,066 --> 00:06:27,154
+00:06:38,152 --> 00:06:40,240
 and if anybody wants it.
 
 118
-00:06:27,314 --> 00:06:32,434
+00:06:40,400 --> 00:06:45,520
 If the gross margin moves and nothing
 in the business did, find out why.
 
 119
-00:06:32,594 --> 00:06:36,980
+00:06:45,680 --> 00:06:50,066
 And you look at the start, and
 at the end, in every audit.
 
 120
-00:06:37,680 --> 00:06:39,500
+00:06:51,616 --> 00:06:53,436
 Here's one from the book.
 
 121
-00:06:39,500 --> 00:06:42,540
+00:06:53,436 --> 00:06:56,476
 Bear Co.'s inventory turnover went down,
 
 122
-00:06:42,540 --> 00:06:46,380
+00:06:56,476 --> 00:07:00,316
 and you have to say which
 mistake would do that.
 
 123
-00:06:46,380 --> 00:06:51,340
+00:07:00,316 --> 00:07:05,276
 Take the choices one at a time,
 and ask which way each one pushes.
 
 124
-00:06:51,340 --> 00:06:53,711
+00:07:05,276 --> 00:07:07,647
 Stop the video here, and work it out.
 
 125
-00:07:02,411 --> 00:07:05,996
+00:07:16,347 --> 00:07:19,932
 The turnover went from 8 times to 5.
 
 126
-00:07:05,996 --> 00:07:09,916
+00:07:19,932 --> 00:07:23,852
 It's the cost of goods sold,
 divided by the average inventory.
 
 127
-00:07:10,076 --> 00:07:14,316
+00:07:24,012 --> 00:07:28,252
 Sales were flat, so something
 made the inventory too big.
 
 128
-00:07:14,316 --> 00:07:18,556
+00:07:28,252 --> 00:07:32,492
 That's obsolete goods that should
 have been written down, and weren't.
 
 129
-00:07:18,556 --> 00:07:21,516
+00:07:32,492 --> 00:07:35,452
 What if damaged goods
 got written off twice?
 
 130
-00:07:21,516 --> 00:07:25,436
+00:07:35,452 --> 00:07:39,372
 Then inventory's too small,
 and the cost is too high.
 
 131
-00:07:25,436 --> 00:07:26,956
+00:07:39,372 --> 00:07:40,892
 That pushes it up.
 
 132
-00:07:26,956 --> 00:07:30,796
+00:07:40,892 --> 00:07:44,732
 Freight-out in the cost of goods
 sold makes the top number bigger.
 
 133
-00:07:30,796 --> 00:07:32,076
+00:07:44,732 --> 00:07:46,012
 That's up, too.
 
 134
-00:07:32,076 --> 00:07:34,956
+00:07:46,012 --> 00:07:48,892
 And the wrong selling prices change sales.
 
 135
-00:07:34,956 --> 00:07:38,948
+00:07:48,892 --> 00:07:52,884
 Sales isn't anywhere in this
 ratio, so nothing would happen.
 
 136
-00:07:39,648 --> 00:07:43,115
+00:07:54,434 --> 00:07:57,901
 So don't ask if a ratio is good or bad.
 
 137
-00:07:43,115 --> 00:07:45,155
+00:07:57,901 --> 00:07:59,941
 Ask what could have pushed it.
 
 138
-00:07:45,155 --> 00:07:48,001
+00:07:59,941 --> 00:08:02,787
 The full chapter is free on cpabear.com,
 
 139
-00:07:48,001 --> 00:07:51,235
+00:08:02,787 --> 00:08:06,021
 along with practice
 questions and simulations.
 
 140
-00:07:51,235 --> 00:07:55,893
+00:08:06,021 --> 00:08:10,679
 In the next video, we'll ask somebody
 outside the company if a balance is
 
 141
-00:07:55,893 --> 00:07:58,995
+00:08:10,679 --> 00:08:13,781
 real, and make sure that
 nobody gets in the way.
 
 142
-00:07:58,995 --> 00:08:00,003
+00:08:13,781 --> 00:08:14,789
 See you there.

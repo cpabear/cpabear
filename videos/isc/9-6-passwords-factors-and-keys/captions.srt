@@ -38,612 +38,612 @@ had been switched off
 for about six months.
 
 9
-00:00:29,360 --> 00:00:33,205
+00:00:30,710 --> 00:00:34,555
 In this video, we'll look at how
 passwords fail, what you can add to one,
 
 10
-00:00:33,205 --> 00:00:35,320
+00:00:34,555 --> 00:00:36,670
 and which kind of proof holds up.
 
 11
-00:00:35,320 --> 00:00:37,300
+00:00:36,670 --> 00:00:38,650
 Then we'll come back to the SEC.
 
 12
-00:00:38,174 --> 00:00:39,674
+00:00:40,205 --> 00:00:41,705
 We'll work with Grizzly.
 
 13
-00:00:39,674 --> 00:00:42,634
+00:00:41,705 --> 00:00:44,665
 It has 2,000 accounts, and
 here are seven of them.
 
 14
-00:00:42,634 --> 00:00:45,949
+00:00:44,665 --> 00:00:47,981
 If somebody gets a password wrong
 five times within half an hour,
 
 15
-00:00:45,949 --> 00:00:47,254
+00:00:47,981 --> 00:00:49,285
 the account locks.
 
 16
-00:00:47,454 --> 00:00:48,974
+00:00:49,485 --> 00:00:51,005
 Now somebody's guessing.
 
 17
-00:00:48,974 --> 00:00:50,994
+00:00:51,005 --> 00:00:53,025
 The guesses come in on one account.
 
 18
-00:00:51,234 --> 00:00:54,394
+00:00:53,265 --> 00:00:56,425
 One, two, three, four, five.
 
 19
-00:00:54,394 --> 00:00:55,434
+00:00:56,425 --> 00:00:57,465
 And it's locked.
 
 20
-00:00:55,434 --> 00:00:59,074
+00:00:57,465 --> 00:01:01,105
 If the guesses are ordinary words,
 that's a dictionary attack.
 
 21
-00:00:59,074 --> 00:01:02,394
+00:01:01,105 --> 00:01:04,425
 If they're every possible
 combination, that's brute force.
 
 22
-00:01:02,514 --> 00:01:05,971
+00:01:04,545 --> 00:01:08,002
 Against a sign-in page, they look
 the same: a lot of failures,
 
 23
-00:01:05,971 --> 00:01:07,374
+00:01:08,002 --> 00:01:09,405
 all on one account.
 
 24
-00:01:07,374 --> 00:01:09,034
+00:01:09,405 --> 00:01:11,065
 And the lock stops both.
 
 25
-00:01:10,018 --> 00:01:11,598
+00:01:12,700 --> 00:01:14,280
 Now look at a different night.
 
 26
-00:01:11,598 --> 00:01:13,507
+00:01:14,280 --> 00:01:16,188
 Every account has one wrong guess,
 
 27
-00:01:13,507 --> 00:01:16,578
+00:01:16,188 --> 00:01:19,260
 and it's the same common
 password on all of them.
 
 28
-00:01:16,718 --> 00:01:18,858
+00:01:19,400 --> 00:01:21,540
 A while later, every account has two.
 
 29
-00:01:18,858 --> 00:01:21,898
+00:01:21,540 --> 00:01:24,580
 But nobody ever gets to
 five, so nothing locks.
 
 30
-00:01:21,898 --> 00:01:26,578
+00:01:24,580 --> 00:01:29,260
 And with 2,000 people, somebody probably
 did pick a password that common.
 
 31
-00:01:26,738 --> 00:01:28,778
+00:01:29,420 --> 00:01:31,460
 This is called password spraying.
 
 32
-00:01:29,038 --> 00:01:31,438
+00:01:31,720 --> 00:01:34,120
 So could Grizzly fix
 it with a lower limit?
 
 33
-00:01:31,438 --> 00:01:32,538
+00:01:34,120 --> 00:01:35,220
 Say, three?
 
 34
-00:01:33,854 --> 00:01:34,334
+00:01:36,535 --> 00:01:37,015
 No.
 
 35
-00:01:34,334 --> 00:01:36,054
+00:01:37,015 --> 00:01:38,735
 It never gets to three, either.
 
 36
-00:01:36,054 --> 00:01:38,068
+00:01:38,735 --> 00:01:40,749
 The lock counts guesses at one account,
 
 37
-00:01:38,068 --> 00:01:40,634
+00:01:40,749 --> 00:01:43,315
 and this attack doesn't
 make many of those.
 
 38
-00:01:41,468 --> 00:01:44,967
+00:01:44,865 --> 00:01:48,365
 You're not going to be the attacker,
 so look at it from the other side.
 
 39
-00:01:44,967 --> 00:01:46,028
+00:01:48,365 --> 00:01:49,425
 What's in the log?
 
 40
-00:01:46,247 --> 00:01:49,768
+00:01:49,645 --> 00:01:53,165
 With brute force, it's a pile
 of failures on one account.
 
 41
-00:01:49,768 --> 00:01:52,245
+00:01:53,165 --> 00:01:55,642
 With spraying, each
 account has one or two,
 
 42
-00:01:52,245 --> 00:01:54,988
+00:01:55,642 --> 00:01:58,385
 and that looks like
 somebody's Monday morning.
 
 43
-00:01:55,107 --> 00:01:57,727
+00:01:58,505 --> 00:02:01,125
 You only see it when you add up everybody.
 
 44
-00:01:57,727 --> 00:01:59,848
+00:02:01,125 --> 00:02:03,245
 So one failure is nothing.
 
 45
-00:01:59,848 --> 00:02:03,554
+00:02:03,245 --> 00:02:06,951
 But 1,800 accounts with one
 failure each, in one night,
 
 46
-00:02:03,554 --> 00:02:05,867
+00:02:06,951 --> 00:02:09,265
 from the same few addresses?
 
 47
-00:02:05,867 --> 00:02:07,028
+00:02:09,265 --> 00:02:10,425
 That's an attack.
 
 48
-00:02:07,408 --> 00:02:09,544
+00:02:10,805 --> 00:02:12,941
 Grizzly can also screen new passwords,
 
 49
-00:02:09,544 --> 00:02:12,628
+00:02:12,941 --> 00:02:16,025
 and refuse any that are
 on a list of common ones.
 
 50
-00:02:12,848 --> 00:02:15,043
+00:02:16,245 --> 00:02:18,440
 And don't make people
 change theirs every month,
 
 51
-00:02:15,043 --> 00:02:17,728
+00:02:18,440 --> 00:02:21,125
 because a lot of them just
 add a number at the end.
 
 52
-00:02:18,047 --> 00:02:20,308
+00:02:21,445 --> 00:02:23,705
 The last one is credential stuffing.
 
 53
-00:02:20,448 --> 00:02:22,668
+00:02:23,845 --> 00:02:26,065
 Here, the password isn't a guess.
 
 54
-00:02:22,668 --> 00:02:25,435
+00:02:26,065 --> 00:02:28,832
 It's the right one, stolen
 from some other site,
 
 55
-00:02:25,435 --> 00:02:27,868
+00:02:28,832 --> 00:02:31,265
 where the same person used it twice.
 
 56
-00:02:28,108 --> 00:02:31,748
+00:02:31,505 --> 00:02:35,145
 No limit on guesses will help
 much if the first try is right.
 
 57
-00:02:31,868 --> 00:02:34,208
+00:02:35,265 --> 00:02:37,605
 You need something besides a password.
 
 58
-00:02:35,110 --> 00:02:37,930
+00:02:39,159 --> 00:02:41,979
 There are three kinds of proof,
 and they're called factors.
 
 59
-00:02:37,930 --> 00:02:40,370
+00:02:41,979 --> 00:02:44,419
 The first is something you
 know, like a password.
 
 60
-00:02:40,370 --> 00:02:43,830
+00:02:44,419 --> 00:02:47,879
 The second is something you have,
 like your phone, or a card.
 
 61
-00:02:43,830 --> 00:02:46,830
+00:02:47,879 --> 00:02:50,879
 The third is something you
 are, like your fingerprint.
 
 62
-00:02:47,050 --> 00:02:49,910
+00:02:51,099 --> 00:02:53,959
 Say that Grizzly's laptops
 ask for two of them.
 
 63
-00:02:49,910 --> 00:02:51,500
+00:02:53,959 --> 00:02:55,548
 The password is something you know,
 
 64
-00:02:51,500 --> 00:02:53,710
+00:02:55,548 --> 00:02:57,759
 and the fingerprint is something you are.
 
 65
-00:02:53,830 --> 00:02:56,970
+00:02:57,879 --> 00:03:01,019
 A thief who has only the
 password gets nothing.
 
 66
-00:02:56,970 --> 00:02:59,569
+00:03:01,019 --> 00:03:03,617
 That's multi-factor
 authentication, or MFA,
 
 67
-00:02:59,569 --> 00:03:02,450
+00:03:03,617 --> 00:03:06,499
 and the word that matters is "different".
 
 68
-00:03:02,450 --> 00:03:05,130
+00:03:06,499 --> 00:03:09,179
 Two things that you know
 aren't two factors.
 
 69
-00:03:05,130 --> 00:03:08,850
+00:03:09,179 --> 00:03:12,899
 They're one factor, twice,
 and one trick can get both.
 
 70
-00:03:09,851 --> 00:03:12,071
+00:03:14,499 --> 00:03:16,719
 So Grizzly adds a second factor.
 
 71
-00:03:12,071 --> 00:03:13,151
+00:03:16,719 --> 00:03:17,799
 Is that the end of it?
 
 72
-00:03:13,151 --> 00:03:14,451
+00:03:17,799 --> 00:03:19,099
 It depends which one.
 
 73
-00:03:14,451 --> 00:03:16,774
+00:03:19,099 --> 00:03:21,422
 A code in a text message
 goes to a phone number,
 
 74
-00:03:16,774 --> 00:03:18,691
+00:03:21,422 --> 00:03:23,339
 and a phone number can be moved.
 
 75
-00:03:18,811 --> 00:03:22,551
+00:03:23,459 --> 00:03:27,199
 An attacker talks the phone company
 into it, and that's a SIM swap.
 
 76
-00:03:22,751 --> 00:03:24,071
+00:03:27,399 --> 00:03:28,719
 What does the victim see?
 
 77
-00:03:24,071 --> 00:03:27,211
+00:03:28,719 --> 00:03:31,859
 Their phone loses its signal,
 while it's still in their hand.
 
 78
-00:03:27,451 --> 00:03:29,571
+00:03:32,099 --> 00:03:34,219
 A code from an app stays on the phone.
 
 79
-00:03:29,571 --> 00:03:30,471
+00:03:34,219 --> 00:03:35,119
 That's better.
 
 80
-00:03:30,471 --> 00:03:33,089
+00:03:35,119 --> 00:03:37,738
 But if a fake page asks
 for it, you'll type it in,
 
 81
-00:03:33,089 --> 00:03:36,211
+00:03:37,738 --> 00:03:40,859
 and somebody can use it on
 the real page, right away.
 
 82
-00:03:36,411 --> 00:03:38,091
+00:03:41,059 --> 00:03:42,739
 A push asks if it's you.
 
 83
-00:03:38,091 --> 00:03:42,051
+00:03:42,739 --> 00:03:46,699
 And it asks again, and again, until
 you're tired, and you tap yes.
 
 84
-00:03:42,191 --> 00:03:45,371
+00:03:46,839 --> 00:03:50,019
 It helps if you have to type a
 number that's on the sign-in screen.
 
 85
-00:03:45,491 --> 00:03:48,431
+00:03:50,139 --> 00:03:53,079
 The strongest is a security
 key, or a passkey.
 
 86
-00:03:48,431 --> 00:03:50,091
+00:03:53,079 --> 00:03:54,739
 It's tied to the real site.
 
 87
-00:03:50,091 --> 00:03:53,171
+00:03:54,739 --> 00:03:57,819
 You can be fooled by a fake
 page, but the key can't.
 
 88
-00:03:53,171 --> 00:03:55,291
+00:03:57,819 --> 00:03:59,939
 That's why it's called phishing-resistant.
 
 89
-00:03:56,188 --> 00:03:57,368
+00:04:01,546 --> 00:04:02,726
 Here's why that matters.
 
 90
-00:03:57,368 --> 00:03:58,868
+00:04:02,726 --> 00:04:04,226
 These are two addresses.
 
 91
-00:03:58,868 --> 00:04:01,168
+00:04:04,226 --> 00:04:06,526
 One belongs to Grizzly, and one doesn't.
 
 92
-00:04:01,168 --> 00:04:02,248
+00:04:06,526 --> 00:04:07,606
 Can you tell which?
 
 93
-00:04:04,005 --> 00:04:04,965
+00:04:09,363 --> 00:04:10,323
 It's the first.
 
 94
-00:04:04,965 --> 00:04:07,569
+00:04:10,323 --> 00:04:12,927
 In the second one, somebody
 changed a dot to a hyphen,
 
 95
-00:04:07,569 --> 00:04:09,705
+00:04:12,927 --> 00:04:15,063
 and that makes it a different site.
 
 96
-00:04:09,705 --> 00:04:13,705
+00:04:15,063 --> 00:04:19,063
 On a busy day, most of us would see
 the logo, and type in the code.
 
 97
-00:04:13,705 --> 00:04:15,505
+00:04:19,063 --> 00:04:20,863
 A key doesn't look at the logo.
 
 98
-00:04:15,505 --> 00:04:18,388
+00:04:20,863 --> 00:04:23,746
 It was set up with the first
 address, so on the second one,
 
 99
-00:04:18,388 --> 00:04:19,845
+00:04:23,746 --> 00:04:25,203
 it has nothing to say.
 
 100
-00:04:19,845 --> 00:04:22,465
+00:04:25,203 --> 00:04:27,823
 The person can be wrong,
 and it still holds.
 
 101
-00:04:22,465 --> 00:04:26,146
+00:04:27,823 --> 00:04:31,504
 So if the question asks for the
 best protection against phishing,
 
 102
-00:04:26,146 --> 00:04:29,445
+00:04:31,504 --> 00:04:34,803
 look for a security key, a
 passkey, or a smart card.
 
 103
-00:04:30,318 --> 00:04:31,918
+00:04:36,401 --> 00:04:38,001
 Now back to the SEC.
 
 104
-00:04:32,098 --> 00:04:36,618
+00:04:38,181 --> 00:04:42,701
 In July 2023, its staff was having
 trouble getting into the account.
 
 105
-00:04:36,618 --> 00:04:41,338
+00:04:42,701 --> 00:04:47,421
 So they asked X to switch off the
 multi-factor authentication, and X did.
 
 106
-00:04:41,338 --> 00:04:44,598
+00:04:47,421 --> 00:04:50,681
 And it stayed off until the
 account was taken over in January.
 
 107
-00:04:44,878 --> 00:04:46,638
+00:04:50,961 --> 00:04:52,701
 Then the staff turned it back on.
 
 108
-00:04:46,638 --> 00:04:49,718
+00:04:54,251 --> 00:04:57,331
 You don't need to be an engineer
 to catch that at your own client.
 
 109
-00:04:49,818 --> 00:04:52,388
+00:04:57,431 --> 00:05:00,001
 Ask for a list of the accounts
 that have it switched off,
 
 110
-00:04:52,388 --> 00:04:53,718
+00:05:00,001 --> 00:05:01,331
 and who agreed to it.
 
 111
-00:04:53,838 --> 00:04:56,058
+00:05:01,451 --> 00:05:03,671
 Ask if there's a date
 when it goes back on.
 
 112
-00:04:56,158 --> 00:04:58,438
+00:05:03,771 --> 00:05:06,051
 And ask what can reset the password.
 
 113
-00:04:58,558 --> 00:04:59,860
+00:05:06,171 --> 00:05:07,473
 If a phone number can do it,
 
 114
-00:04:59,860 --> 00:05:02,638
+00:05:07,473 --> 00:05:10,251
 then the account is only as
 safe as the phone number.
 
 115
-00:05:03,473 --> 00:05:04,793
+00:05:11,814 --> 00:05:13,134
 Here's what to take with you.
 
 116
-00:05:04,793 --> 00:05:07,553
+00:05:13,134 --> 00:05:15,894
 Many guesses at one account,
 and the lock works.
 
 117
-00:05:07,673 --> 00:05:11,541
+00:05:16,014 --> 00:05:19,882
 One guess at many accounts, and it
 doesn't, so count across all of them,
 
 118
-00:05:11,541 --> 00:05:13,213
+00:05:19,882 --> 00:05:21,554
 and add a second factor.
 
 119
-00:05:13,213 --> 00:05:16,472
+00:05:21,554 --> 00:05:24,813
 Two factors means two different
 kinds: something you know,
 
 120
-00:05:16,472 --> 00:05:18,673
+00:05:24,813 --> 00:05:27,014
 something you have, or something you are.
 
 121
-00:05:18,813 --> 00:05:21,133
+00:05:27,154 --> 00:05:29,474
 Against a fake page, you want a key.
 
 122
-00:05:21,233 --> 00:05:23,793
+00:05:29,574 --> 00:05:32,134
 And in an audit, ask who
 has it switched off.
 
 123
-00:05:24,664 --> 00:05:25,952
+00:05:33,684 --> 00:05:34,972
 Here's one from the chapter.
 
 124
-00:05:25,952 --> 00:05:29,517
+00:05:34,972 --> 00:05:38,537
 Kingfisher wants multi-factor
 authentication for its treasury system,
 
 125
-00:05:29,517 --> 00:05:31,812
+00:05:38,537 --> 00:05:40,832
 and you get four pairs to choose from.
 
 126
-00:05:31,812 --> 00:05:34,432
+00:05:40,832 --> 00:05:43,452
 For each half of a pair,
 say which kind it is.
 
 127
-00:05:34,432 --> 00:05:36,472
+00:05:43,452 --> 00:05:45,492
 Stop the video here, and work it out.
 
 128
-00:05:45,297 --> 00:05:47,197
+00:05:54,317 --> 00:05:56,217
 A smart card is something you have.
 
 129
-00:05:47,197 --> 00:05:49,137
+00:05:56,217 --> 00:05:58,157
 A PIN is something you know.
 
 130
-00:05:49,137 --> 00:05:51,557
+00:05:58,157 --> 00:06:00,577
 That's two different
 kinds, so that's the one.
 
 131
-00:05:51,857 --> 00:05:54,617
+00:06:00,877 --> 00:06:03,637
 A password and a PIN are
 both something you know.
 
 132
-00:05:54,617 --> 00:05:56,876
+00:06:03,637 --> 00:06:05,896
 The fingerprint and the
 face look very modern,
 
 133
-00:05:56,876 --> 00:06:00,497
+00:06:05,896 --> 00:06:09,517
 and they're still one kind, because
 they're both something you are.
 
 134
-00:06:00,637 --> 00:06:03,919
+00:06:09,657 --> 00:06:12,939
 And the answer to a security question
 is really one more password,
 
 135
-00:06:03,919 --> 00:06:06,377
+00:06:12,939 --> 00:06:15,397
 and somebody who knows you might guess it.
 
 136
-00:06:07,268 --> 00:06:09,648
+00:06:17,003 --> 00:06:19,383
 So the next time a system
 asks you for two things,
 
 137
-00:06:09,648 --> 00:06:12,008
+00:06:19,383 --> 00:06:21,743
 check whether they're two different kinds.
 
 138
-00:06:12,008 --> 00:06:14,268
+00:06:21,743 --> 00:06:24,002
 The full chapter is free on cpabear.com,
 
 139
-00:06:14,268 --> 00:06:17,208
+00:06:24,002 --> 00:06:26,943
 along with practice
 questions on all of this.
 
 140
-00:06:17,208 --> 00:06:19,188
+00:06:26,943 --> 00:06:28,923
 Once you're in, there's another question.
 
 141
-00:06:19,188 --> 00:06:20,188
+00:06:28,923 --> 00:06:29,923
 What can you open?
 
 142
-00:06:20,328 --> 00:06:23,292
+00:06:30,063 --> 00:06:33,027
 In the next video, we'll take
 five people and five files,
 
 143
-00:06:23,292 --> 00:06:26,228
+00:06:33,027 --> 00:06:35,963
 and decide who gets what,
 in three different ways.
 
 144
-00:06:26,228 --> 00:06:27,108
+00:06:35,963 --> 00:06:36,843
 See you there.

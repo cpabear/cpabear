@@ -38,664 +38,664 @@ So why did only $35,000 of
 it go into the warehouse?
 
 10
-00:00:32,722 --> 00:00:35,973
+00:00:34,112 --> 00:00:37,363
 In this video, you'll find
 that number in three steps,
 
 11
-00:00:35,973 --> 00:00:39,624
+00:00:37,363 --> 00:00:41,014
 and you'll see the traps that
 the exam sets on the way.
 
 12
-00:00:40,324 --> 00:00:43,731
+00:00:42,564 --> 00:00:45,971
 Usually, interest is just an expense.
 
 13
-00:00:43,731 --> 00:00:46,371
+00:00:45,971 --> 00:00:48,611
 But remember the rule from the last video.
 
 14
-00:00:46,371 --> 00:00:50,451
+00:00:48,611 --> 00:00:52,691
 The cost of an asset is everything
 it takes to get it ready.
 
 15
-00:00:50,451 --> 00:00:52,743
+00:00:52,691 --> 00:00:54,983
 When a company builds something itself,
 
 16
-00:00:52,743 --> 00:00:56,411
+00:00:54,983 --> 00:00:58,651
 its money is tied up for months
 before it can use the building,
 
 17
-00:00:56,411 --> 00:00:58,851
+00:00:58,651 --> 00:01:01,091
 and the interest keeps running.
 
 18
-00:00:58,851 --> 00:01:02,011
+00:01:01,091 --> 00:01:04,251
 So that interest is part of the cost.
 
 19
-00:01:02,011 --> 00:01:03,491
+00:01:04,251 --> 00:01:05,731
 Not all of it, though.
 
 20
-00:01:03,491 --> 00:01:05,258
+00:01:05,731 --> 00:01:07,498
 Only the avoidable interest:
 
 21
-00:01:05,258 --> 00:01:08,062
+00:01:07,498 --> 00:01:10,302
 the interest that Kodiak
 wouldn't have had if
 
 22
-00:01:08,062 --> 00:01:10,011
+00:01:10,302 --> 00:01:12,531
 it hadn't built the warehouse.
 
 23
-00:01:10,011 --> 00:01:13,771
+00:01:14,081 --> 00:01:17,841
 This works for an asset that a
 company builds for its own use.
 
 24
-00:01:13,771 --> 00:01:16,646
+00:01:17,841 --> 00:01:20,716
 It also works for one big project that's
 
 25
-00:01:16,646 --> 00:01:19,291
+00:01:20,716 --> 00:01:23,361
 built to sell or lease, like a ship.
 
 26
-00:01:19,291 --> 00:01:22,936
+00:01:23,361 --> 00:01:27,006
 It doesn't work for goods that
 a company makes all the time,
 
 27
-00:01:22,936 --> 00:01:24,291
+00:01:27,006 --> 00:01:28,361
 in large quantities.
 
 28
-00:01:24,291 --> 00:01:28,848
+00:01:28,361 --> 00:01:32,918
 And it doesn't work for anything
 that's already in use, or ready to be.
 
 29
-00:01:29,548 --> 00:01:30,348
+00:01:34,468 --> 00:01:35,268
 Step one.
 
 30
-00:01:30,348 --> 00:01:32,828
+00:01:35,268 --> 00:01:37,748
 How much money was tied up?
 
 31
-00:01:33,068 --> 00:01:39,788
+00:01:37,988 --> 00:01:44,708
 Kodiak paid $600,000 in all, but
 it didn't pay it all on January 1.
 
 32
-00:01:39,788 --> 00:01:46,268
+00:01:44,708 --> 00:01:51,188
 It paid $200,000 on January 1, so
 that money was out for all 12 months.
 
 33
-00:01:46,268 --> 00:01:48,108
+00:01:51,188 --> 00:01:53,028
 It counts in full.
 
 34
-00:01:48,108 --> 00:01:51,628
+00:01:53,028 --> 00:01:56,548
 It paid $300,000 on July 1.
 
 35
-00:01:51,628 --> 00:01:57,388
+00:01:56,548 --> 00:02:02,308
 That was out for six months, so
 it counts for half, $150,000.
 
 36
-00:01:57,388 --> 00:02:01,748
+00:02:02,308 --> 00:02:06,668
 And it paid the last
 $100,000 on October 1.
 
 37
-00:02:01,748 --> 00:02:06,028
+00:02:06,668 --> 00:02:10,948
 Three months out of
 twelve, so that's $25,000.
 
 38
-00:02:06,028 --> 00:02:10,748
+00:02:10,948 --> 00:02:15,988
 Add them up, and you get $375,000.
 
 39
-00:02:10,748 --> 00:02:12,588
+00:02:17,538 --> 00:02:19,378
 Here's another way to see it.
 
 40
-00:02:12,588 --> 00:02:16,268
+00:02:19,378 --> 00:02:23,058
 This line is everything that
 Kodiak had spent so far.
 
 41
-00:02:16,268 --> 00:02:18,468
+00:02:23,058 --> 00:02:25,258
 It climbs like stairs.
 
 42
-00:02:18,468 --> 00:02:24,308
+00:02:25,258 --> 00:02:31,098
 And $375,000 is the average height
 of those stairs over the year.
 
 43
-00:02:24,308 --> 00:02:28,988
+00:02:31,098 --> 00:02:35,778
 The exam calls this the weighted-average
 accumulated expenditures.
 
 44
-00:02:28,988 --> 00:02:34,668
+00:02:35,778 --> 00:02:41,458
 It's a long name for a simple idea:
 how much was tied up, on average.
 
 45
-00:02:34,668 --> 00:02:36,709
+00:02:41,458 --> 00:02:43,498
 If you use the full $600,000,
 
 46
-00:02:36,709 --> 00:02:41,257
+00:02:43,498 --> 00:02:48,047
 you'll charge interest on money
 that Kodiak hadn't spent yet.
 
 47
-00:02:41,957 --> 00:02:43,149
+00:02:49,597 --> 00:02:50,789
 Step two.
 
 48
-00:02:43,309 --> 00:02:45,229
+00:02:50,949 --> 00:02:52,869
 What did that money cost?
 
 49
-00:02:45,389 --> 00:02:52,109
+00:02:53,029 --> 00:02:59,749
 Kodiak borrowed $250,000 at 10%
 just to build this warehouse.
 
 50
-00:02:52,109 --> 00:02:54,109
+00:02:59,749 --> 00:03:01,749
 That loan goes first.
 
 51
-00:02:54,109 --> 00:02:59,949
+00:03:01,749 --> 00:03:07,589
 $250,000, times 10%, is $25,000.
 
 52
-00:03:00,109 --> 00:03:07,269
+00:03:07,749 --> 00:03:14,909
 But the loan only covers
 $250,000 of the $375,000.
 
 53
-00:03:07,269 --> 00:03:10,984
+00:03:14,909 --> 00:03:18,624
 The other $125,000 had to
 come from somewhere else,
 
 54
-00:03:10,984 --> 00:03:15,789
+00:03:18,624 --> 00:03:23,429
 and Kodiak could have used that
 money to pay down its other debt.
 
 55
-00:03:15,789 --> 00:03:18,349
+00:03:23,429 --> 00:03:26,309
 So what rate goes on that part?
 
 56
-00:03:18,349 --> 00:03:22,989
+00:03:27,859 --> 00:03:32,499
 For that, use the average rate on
 everything else that Kodiak owes.
 
 57
-00:03:22,989 --> 00:03:29,269
+00:03:32,499 --> 00:03:38,779
 It has a $600,000 note at 6%,
 which costs $36,000 a year,
 
 58
-00:03:29,269 --> 00:03:35,429
+00:03:38,779 --> 00:03:44,939
 and $400,000 of bonds at
 11%, which cost $44,000.
 
 59
-00:03:35,429 --> 00:03:41,869
+00:03:44,939 --> 00:03:51,379
 That's $80,000 of interest on a
 million dollars, so the average is 8%.
 
 60
-00:03:41,869 --> 00:03:43,229
+00:03:51,379 --> 00:03:52,739
 Be careful here.
 
 61
-00:03:43,229 --> 00:03:48,024
+00:03:52,739 --> 00:03:57,534
 The simple average of 6 and 11 is
 8 and a half, and that's wrong,
 
 62
-00:03:48,024 --> 00:03:51,309
+00:03:57,534 --> 00:04:00,819
 because the two debts
 aren't the same size.
 
 63
-00:03:51,309 --> 00:03:58,104
+00:04:00,819 --> 00:04:07,614
 So we have $25,000 from the
 loan, plus $125,000 times 8%,
 
 64
-00:03:58,104 --> 00:04:00,549
+00:04:07,614 --> 00:04:10,059
 which is $10,000.
 
 65
-00:04:00,549 --> 00:04:04,279
+00:04:10,059 --> 00:04:13,788
 The avoidable interest is $35,000.
 
 66
-00:04:04,979 --> 00:04:07,370
+00:04:15,338 --> 00:04:17,730
 Step three is just a check.
 
 67
-00:04:07,370 --> 00:04:11,610
+00:04:17,730 --> 00:04:21,970
 A company can't capitalize more
 interest than it actually had.
 
 68
-00:04:11,770 --> 00:04:15,459
+00:04:22,130 --> 00:04:25,819
 Kodiak had $25,000 on
 the construction loan,
 
 69
-00:04:15,459 --> 00:04:18,650
+00:04:25,819 --> 00:04:29,010
 and $80,000 on the rest of its debt.
 
 70
-00:04:18,650 --> 00:04:21,410
+00:04:29,010 --> 00:04:31,770
 That's $105,000.
 
 71
-00:04:21,410 --> 00:04:26,570
+00:04:31,770 --> 00:04:36,930
 $35,000 is less than that, so all
 of it goes into the warehouse,
 
 72
-00:04:26,570 --> 00:04:30,890
+00:04:36,930 --> 00:04:41,250
 and the other $70,000 is
 ordinary interest expense.
 
 73
-00:04:30,890 --> 00:04:32,330
+00:04:41,250 --> 00:04:42,690
 Here's the entry.
 
 74
-00:04:32,330 --> 00:04:36,490
+00:04:42,690 --> 00:04:46,850
 Debit the building under
 construction for $35,000.
 
 75
-00:04:36,490 --> 00:04:38,970
+00:04:46,850 --> 00:04:49,330
 Debit interest expense for the rest.
 
 76
-00:04:38,970 --> 00:04:43,610
+00:04:49,330 --> 00:04:53,970
 And credit interest payable
 for the whole $105,000.
 
 77
-00:04:44,170 --> 00:04:45,850
+00:04:55,520 --> 00:04:57,200
 When would the cap matter?
 
 78
-00:04:45,850 --> 00:04:48,881
+00:04:57,200 --> 00:05:00,231
 When a company spends so
 much that its average
 
 79
-00:04:48,881 --> 00:04:51,050
+00:05:00,231 --> 00:05:02,400
 spending is bigger than its debt.
 
 80
-00:04:51,050 --> 00:04:52,410
+00:05:02,400 --> 00:05:03,760
 Kodiak was fine.
 
 81
-00:04:52,410 --> 00:04:57,770
+00:05:03,760 --> 00:05:09,120
 It was well under the cap, so
 it capitalized all $35,000.
 
 82
-00:04:57,770 --> 00:05:00,441
+00:05:09,120 --> 00:05:11,790
 But say that it spent much more,
 
 83
-00:05:00,441 --> 00:05:04,810
+00:05:11,790 --> 00:05:16,160
 and the math gave you $120,000
 of avoidable interest.
 
 84
-00:05:04,810 --> 00:05:08,810
+00:05:16,160 --> 00:05:20,160
 If its actual interest was still $105,000,
 
 85
-00:05:08,810 --> 00:05:13,130
+00:05:20,160 --> 00:05:24,480
 then $105,000 is all it can capitalize.
 
 86
-00:05:13,130 --> 00:05:15,963
+00:05:24,480 --> 00:05:27,313
 Always compare the two,
 and take the lower one.
 
 87
-00:05:16,663 --> 00:05:20,481
+00:05:28,863 --> 00:05:32,681
 One more thing decides
 the answer: the dates.
 
 88
-00:05:20,481 --> 00:05:24,321
+00:05:32,681 --> 00:05:36,521
 Capitalizing starts when
 three things are all true.
 
 89
-00:05:24,321 --> 00:05:27,681
+00:05:36,521 --> 00:05:39,881
 The company has spent money,
 the work is under way,
 
 90
-00:05:27,681 --> 00:05:29,841
+00:05:39,881 --> 00:05:42,041
 and interest is adding up.
 
 91
-00:05:29,841 --> 00:05:32,721
+00:05:42,041 --> 00:05:44,921
 For Kodiak, that's January 1.
 
 92
-00:05:32,881 --> 00:05:35,921
+00:05:45,081 --> 00:05:48,121
 And it ends when the
 asset is ready to use.
 
 93
-00:05:36,401 --> 00:05:40,081
+00:05:48,601 --> 00:05:52,281
 Say that the warehouse was
 finished on October 31,
 
 94
-00:05:40,081 --> 00:05:43,761
+00:05:52,281 --> 00:05:55,961
 but Kodiak didn't move
 in until December 1.
 
 95
-00:05:43,761 --> 00:05:45,601
+00:05:55,961 --> 00:05:57,801
 Which date counts?
 
 96
-00:05:45,761 --> 00:05:47,361
+00:05:57,961 --> 00:05:59,561
 October 31.
 
 97
-00:05:47,361 --> 00:05:51,631
+00:05:59,561 --> 00:06:03,831
 The interest up to that day goes
 into the warehouse, and after that,
 
 98
-00:05:51,631 --> 00:05:55,161
+00:06:03,831 --> 00:06:07,361
 it's an expense, even though
 the building is empty.
 
 99
-00:05:55,161 --> 00:05:57,841
+00:06:07,361 --> 00:06:10,041
 What about a two-week strike in July?
 
 100
-00:05:57,841 --> 00:05:59,361
+00:06:10,041 --> 00:06:11,561
 It doesn't matter.
 
 101
-00:05:59,361 --> 00:06:04,001
+00:06:11,561 --> 00:06:16,201
 Short breaks, and delays that come
 from outside, don't stop the clock.
 
 102
-00:06:04,001 --> 00:06:07,553
+00:06:16,201 --> 00:06:19,753
 But if the company itself decides
 to put the project on hold,
 
 103
-00:06:07,553 --> 00:06:10,474
+00:06:19,753 --> 00:06:22,674
 the clock stops until
 the work starts again.
 
 104
-00:06:11,174 --> 00:06:13,780
+00:06:24,224 --> 00:06:26,830
 Two traps before you try one.
 
 105
-00:06:13,780 --> 00:06:18,186
+00:06:26,830 --> 00:06:31,236
 On January 1, Kodiak borrowed $250,000,
 
 106
-00:06:18,186 --> 00:06:22,660
+00:06:31,236 --> 00:06:35,710
 but it only needed $200,000 that day.
 
 107
-00:06:22,820 --> 00:06:27,460
+00:06:35,870 --> 00:06:40,510
 It invested the rest until
 July, and earned $1,000.
 
 108
-00:06:27,460 --> 00:06:31,460
+00:06:40,510 --> 00:06:44,510
 It's tempting to subtract
 that from the $35,000.
 
 109
-00:06:31,620 --> 00:06:32,580
+00:06:44,670 --> 00:06:45,630
 Don't.
 
 110
-00:06:32,580 --> 00:06:35,660
+00:06:45,630 --> 00:06:48,710
 Under U.S. GAAP, it's investment income,
 
 111
-00:06:35,660 --> 00:06:40,340
+00:06:48,710 --> 00:06:53,390
 and Kodiak still capitalizes
 the full $35,000.
 
 112
-00:06:40,820 --> 00:06:43,300
+00:06:53,870 --> 00:06:56,350
 The second trap is land.
 
 113
-00:06:43,300 --> 00:06:46,415
+00:06:56,350 --> 00:06:59,465
 While a company is getting
 land ready to build on,
 
 114
-00:06:46,415 --> 00:06:49,220
+00:06:59,465 --> 00:07:02,270
 the money it spent on the land counts too.
 
 115
-00:06:49,220 --> 00:06:52,536
+00:07:02,270 --> 00:07:05,586
 But the interest goes into
 the cost of the building,
 
 116
-00:06:52,536 --> 00:06:54,340
+00:07:05,586 --> 00:07:07,390
 not the cost of the land.
 
 117
-00:06:54,340 --> 00:06:57,391
+00:07:07,390 --> 00:07:10,441
 So it gets depreciated
 along with the building.
 
 118
-00:06:58,091 --> 00:06:59,689
+00:07:11,991 --> 00:07:13,589
 Here it is on one screen.
 
 119
-00:06:59,689 --> 00:07:04,809
+00:07:13,589 --> 00:07:18,709
 Average the spending, by weighting each
 payment for the months it was out.
 
 120
-00:07:04,809 --> 00:07:08,969
+00:07:18,709 --> 00:07:22,869
 Put the construction loan's rate
 on as much as that loan covers.
 
 121
-00:07:08,969 --> 00:07:12,889
+00:07:22,869 --> 00:07:26,789
 Put the average rate on the
 other debt on whatever is left.
 
 122
-00:07:12,889 --> 00:07:16,809
+00:07:26,789 --> 00:07:30,709
 Check the cap: never more
 than the actual interest.
 
 123
-00:07:16,809 --> 00:07:20,991
+00:07:30,709 --> 00:07:34,891
 And stop when the asset is ready,
 not when somebody moves in.
 
 124
-00:07:21,691 --> 00:07:23,771
+00:07:36,519 --> 00:07:38,599
 Now you try one from the book.
 
 125
-00:07:23,771 --> 00:07:26,091
+00:07:38,599 --> 00:07:40,919
 You won't need a calculator for this one.
 
 126
-00:07:26,411 --> 00:07:29,685
+00:07:41,239 --> 00:07:44,514
 Work stops on Bear Co.'s
 warehouse four times,
 
 127
-00:07:29,685 --> 00:07:33,291
+00:07:44,514 --> 00:07:48,119
 but the clock on the
 interest stops only once.
 
 128
-00:07:33,531 --> 00:07:37,771
+00:07:48,359 --> 00:07:52,599
 Look at how long each break
 is, and at who decided on it.
 
 129
-00:07:37,771 --> 00:07:40,114
+00:07:52,599 --> 00:07:54,942
 Stop the video here, and work it out.
 
 130
-00:07:48,814 --> 00:07:50,868
+00:08:03,642 --> 00:08:05,696
 Take the four breaks in order.
 
 131
-00:07:50,868 --> 00:07:54,628
+00:08:05,696 --> 00:08:09,456
 A city inspector stops
 the work for three weeks.
 
 132
-00:07:54,628 --> 00:07:58,748
+00:08:09,456 --> 00:08:13,576
 That comes from outside, and
 Bear can't do anything about it.
 
 133
-00:07:58,748 --> 00:08:01,988
+00:08:13,576 --> 00:08:16,816
 So the interest keeps
 going into the warehouse.
 
 134
-00:08:01,988 --> 00:08:05,508
+00:08:16,816 --> 00:08:20,336
 Then the concrete has
 to dry for two weeks.
 
 135
-00:08:05,508 --> 00:08:09,588
+00:08:20,336 --> 00:08:24,416
 Nobody's working, but you can't
 put up a frame until it's hard.
 
 136
-00:08:09,588 --> 00:08:13,348
+00:08:24,416 --> 00:08:28,176
 That's part of building a
 warehouse, so nothing changes.
 
 137
-00:08:13,348 --> 00:08:17,348
+00:08:28,176 --> 00:08:32,176
 The holiday is one week, and
 a short break doesn't count.
 
 138
-00:08:17,348 --> 00:08:21,508
+00:08:32,176 --> 00:08:36,336
 The last one is four months,
 and nobody made Bear do it.
 
 139
-00:08:21,508 --> 00:08:24,068
+00:08:36,336 --> 00:08:38,896
 It decided to wait for cheaper steel.
 
 140
-00:08:24,068 --> 00:08:28,708
+00:08:38,896 --> 00:08:43,536
 So the clock stops, and those four
 months of interest are an expense.
 
 141
-00:08:28,708 --> 00:08:31,108
+00:08:43,536 --> 00:08:46,256
 It starts again when the work does.
 
 142
-00:08:31,108 --> 00:08:32,868
+00:08:47,806 --> 00:08:49,566
 Here are the choices again.
 
 143
-00:08:32,868 --> 00:08:35,588
+00:08:49,566 --> 00:08:52,286
 The inspector is an outside delay.
 
 144
-00:08:35,588 --> 00:08:37,988
+00:08:52,286 --> 00:08:54,686
 The concrete is part of the job.
 
 145
-00:08:37,988 --> 00:08:40,708
+00:08:54,686 --> 00:08:57,406
 The holiday is too short to matter.
 
 146
-00:08:40,708 --> 00:08:45,108
+00:08:57,406 --> 00:09:01,806
 And the long wait for steel is the
 one that Bear chose for itself.
 
 147
-00:08:45,108 --> 00:08:47,588
+00:09:01,806 --> 00:09:04,286
 Waiting might even be a smart move.
 
 148
-00:08:47,588 --> 00:08:51,964
+00:09:04,286 --> 00:09:08,662
 But while the project's on hold,
 nothing is getting the warehouse ready.
 
 149
-00:08:52,664 --> 00:08:54,978
+00:09:10,212 --> 00:09:12,526
 That's capitalized interest.
 
 150
-00:08:54,978 --> 00:08:59,732
+00:09:12,526 --> 00:09:17,280
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 151
-00:08:59,732 --> 00:09:04,898
+00:09:17,280 --> 00:09:22,446
 and a simulation where you build a
 bottling line and work out all of this.
 
 152
-00:09:04,898 --> 00:09:08,694
+00:09:22,446 --> 00:09:26,242
 In the next video, the
 asset is finally in use,
 
 153
-00:09:08,694 --> 00:09:11,938
+00:09:26,242 --> 00:09:29,486
 so its cost starts to turn into expense.
 
 154
-00:09:11,938 --> 00:09:15,778
+00:09:29,486 --> 00:09:33,326
 There's more than one way to do that,
 and we'll put them side by side.
 
 155
-00:09:15,778 --> 00:09:16,764
+00:09:33,326 --> 00:09:34,312
 See you there.

@@ -31,708 +31,708 @@ That's $288,000.
 Or maybe all of it, $360,000.
 
 8
-00:00:29,560 --> 00:00:36,120
+00:00:29,560 --> 00:00:36,440
 The answer is $460,000, more
 than Cub's own books show.
 
 9
-00:00:36,120 --> 00:00:40,643
+00:00:37,990 --> 00:00:42,513
 In this video, you'll learn when one
 company has to consolidate another,
 
 10
-00:00:40,643 --> 00:00:45,256
+00:00:42,513 --> 00:00:47,126
 and how the worksheet gets you to
 that number, one column at a time.
 
 11
-00:00:45,956 --> 00:00:49,382
+00:00:48,676 --> 00:00:52,102
 First, when do you have to do this at all?
 
 12
-00:00:49,382 --> 00:00:53,302
+00:00:52,102 --> 00:00:56,022
 It usually comes down to how much
 of the voting stock you own.
 
 13
-00:00:53,302 --> 00:00:57,862
+00:00:56,022 --> 00:01:00,582
 Below 20%, you normally report
 the shares at fair value.
 
 14
-00:00:57,862 --> 00:01:02,732
+00:01:00,582 --> 00:01:05,452
 From 20 to 50%, you're presumed
 to have significant influence,
 
 15
-00:01:02,732 --> 00:01:04,822
+00:01:05,452 --> 00:01:07,542
 so it's the equity method.
 
 16
-00:01:04,822 --> 00:01:08,022
+00:01:07,542 --> 00:01:10,742
 And above 50%, you consolidate.
 
 17
-00:01:08,022 --> 00:01:12,742
+00:01:10,742 --> 00:01:15,462
 That's because more than half of the
 votes is presumed to mean control.
 
 18
-00:01:12,742 --> 00:01:15,382
+00:01:15,462 --> 00:01:18,102
 Control is the word that matters.
 
 19
-00:01:15,382 --> 00:01:16,822
+00:01:18,102 --> 00:01:19,902
 So test it.
 
 20
-00:01:16,822 --> 00:01:19,942
+00:01:21,452 --> 00:01:24,572
 Say that Grizzly owns most
 of a company's stock.
 
 21
-00:01:19,942 --> 00:01:22,769
+00:01:24,572 --> 00:01:27,399
 Does it consolidate in
 each of these cases?
 
 22
-00:01:22,769 --> 00:01:25,939
+00:01:27,399 --> 00:01:30,569
 The company is in a completely
 different business.
 
 23
-00:01:27,039 --> 00:01:27,839
+00:01:31,669 --> 00:01:32,469
 Yes.
 
 24
-00:01:27,839 --> 00:01:30,399
+00:01:32,469 --> 00:01:35,029
 Grizzly plans to sell it next year.
 
 25
-00:01:30,399 --> 00:01:31,119
+00:01:35,029 --> 00:01:35,749
 Yes.
 
 26
-00:01:31,119 --> 00:01:33,679
+00:01:35,749 --> 00:01:38,309
 Until then, it still has control.
 
 27
-00:01:33,679 --> 00:01:38,559
+00:01:38,309 --> 00:01:43,189
 The company is in reorganization,
 and a bankruptcy court is in charge.
 
 28
-00:01:38,559 --> 00:01:39,279
+00:01:43,189 --> 00:01:43,909
 No.
 
 29
-00:01:39,279 --> 00:01:42,159
+00:01:43,909 --> 00:01:46,789
 The court has control, not Grizzly.
 
 30
-00:01:42,159 --> 00:01:46,736
+00:01:46,789 --> 00:01:51,366
 Or a foreign government has put such
 severe limits on it that there's
 
 31
-00:01:46,736 --> 00:01:49,359
+00:01:51,366 --> 00:01:53,989
 real doubt about who's in control.
 
 32
-00:01:49,519 --> 00:01:51,006
+00:01:54,149 --> 00:01:55,636
 No, again.
 
 33
-00:01:51,706 --> 00:01:54,346
+00:01:57,399 --> 00:02:00,039
 Back to Cub, on the day of the deal.
 
 34
-00:01:54,346 --> 00:01:57,386
+00:02:00,039 --> 00:02:03,079
 Its other assets are
 worth what the books say.
 
 35
-00:01:57,386 --> 00:02:05,266
+00:02:03,079 --> 00:02:10,959
 Its equipment is on the books at
 $360,000, but it's worth $460,000.
 
 36
-00:02:05,266 --> 00:02:08,106
+00:02:10,959 --> 00:02:13,799
 It owes $100,000.
 
 37
-00:02:08,106 --> 00:02:12,466
+00:02:13,799 --> 00:02:18,159
 So Cub's books show
 $400,000 of net assets,
 
 38
-00:02:12,466 --> 00:02:16,026
+00:02:18,159 --> 00:02:21,719
 and at fair value, it's $500,000.
 
 39
-00:02:16,026 --> 00:02:19,953
+00:02:21,719 --> 00:02:25,646
 When you buy a company, you bring
 in what it has at fair value,
 
 40
-00:02:19,953 --> 00:02:22,426
+00:02:25,646 --> 00:02:28,119
 as if you'd bought each thing that day.
 
 41
-00:02:22,426 --> 00:02:26,546
+00:02:28,119 --> 00:02:32,239
 That extra $100,000 is called the step-up.
 
 42
-00:02:26,546 --> 00:02:28,746
+00:02:32,239 --> 00:02:34,359
 And there's our answer from the start.
 
 43
-00:02:28,746 --> 00:02:30,186
+00:02:35,909 --> 00:02:37,349
 Now the price.
 
 44
-00:02:30,186 --> 00:02:35,626
+00:02:37,349 --> 00:02:42,789
 Grizzly pays $480,000
 in cash for 80% of Cub.
 
 45
-00:02:35,626 --> 00:02:38,474
+00:02:42,789 --> 00:02:45,637
 Other people still own the rest,
 
 46
-00:02:38,474 --> 00:02:42,306
+00:02:45,637 --> 00:02:49,469
 and their 20% has a
 fair value of $120,000.
 
 47
-00:02:42,306 --> 00:02:44,666
+00:02:49,469 --> 00:02:51,829
 That's the noncontrolling interest.
 
 48
-00:02:44,666 --> 00:02:48,586
+00:02:51,829 --> 00:02:55,749
 So all of Cub is worth $600,000.
 
 49
-00:02:48,586 --> 00:02:49,866
+00:02:55,749 --> 00:02:57,029
 What's inside it?
 
 50
-00:02:49,866 --> 00:02:55,386
+00:02:57,029 --> 00:03:02,549
 $400,000 of net assets in the
 books, the $100,000 step-up,
 
 51
-00:02:55,386 --> 00:02:59,266
+00:03:02,549 --> 00:03:06,429
 and another $100,000 that
 nobody can point to.
 
 52
-00:02:59,266 --> 00:03:00,826
+00:03:06,429 --> 00:03:07,989
 That's goodwill.
 
 53
-00:03:00,826 --> 00:03:03,920
+00:03:07,989 --> 00:03:11,084
 To compute it, take what
 all of Cub is worth,
 
 54
-00:03:03,920 --> 00:03:06,826
+00:03:11,084 --> 00:03:13,989
 and subtract its net assets at fair value.
 
 55
-00:03:06,826 --> 00:03:10,106
+00:03:13,989 --> 00:03:17,269
 And notice that nothing
 got cut down to 80%.
 
 56
-00:03:10,106 --> 00:03:14,309
+00:03:17,269 --> 00:03:21,472
 Grizzly controls all of
 Cub, so all of Cub goes in.
 
 57
-00:03:15,009 --> 00:03:20,032
+00:03:23,022 --> 00:03:28,045
 In its own books, Grizzly has
 one line for all of this:
 
 58
-00:03:20,032 --> 00:03:22,405
+00:03:28,045 --> 00:03:30,419
 a $480,000 investment.
 
 59
-00:03:22,645 --> 00:03:26,165
+00:03:30,659 --> 00:03:34,179
 The worksheet swaps that
 line for what it stands for.
 
 60
-00:03:26,165 --> 00:03:30,085
+00:03:34,179 --> 00:03:38,099
 The entry has a memory aid, CAR IN BIG.
 
 61
-00:03:30,085 --> 00:03:31,845
+00:03:38,099 --> 00:03:39,859
 C, A, R.
 
 62
-00:03:32,005 --> 00:03:35,706
+00:03:40,019 --> 00:03:43,719
 Debit Cub's common stock, its
 additional paid-in capital,
 
 63
-00:03:35,706 --> 00:03:37,605
+00:03:43,719 --> 00:03:45,619
 and its retained earnings.
 
 64
-00:03:37,605 --> 00:03:40,919
+00:03:45,619 --> 00:03:48,932
 That takes out all
 $400,000 of Cub's equity,
 
 65
-00:03:40,919 --> 00:03:44,405
+00:03:48,932 --> 00:03:52,419
 because a group can't
 own shares in itself.
 
 66
-00:03:44,405 --> 00:03:45,205
+00:03:52,419 --> 00:03:53,219
 I.
 
 67
-00:03:45,205 --> 00:03:46,885
+00:03:53,219 --> 00:03:54,899
 Credit the investment.
 
 68
-00:03:47,045 --> 00:03:47,845
+00:03:55,059 --> 00:03:55,859
 N.
 
 69
-00:03:47,845 --> 00:03:51,525
+00:03:55,859 --> 00:03:59,539
 Credit the noncontrolling
 interest, at its fair value.
 
 70
-00:03:51,685 --> 00:03:53,685
+00:03:59,699 --> 00:04:01,699
 B is for book value.
 
 71
-00:03:53,685 --> 00:03:55,605
+00:04:01,699 --> 00:04:03,619
 Bring it up to fair value.
 
 72
-00:03:55,605 --> 00:03:59,205
+00:04:03,619 --> 00:04:07,219
 Here, that's the step-up,
 so debit the equipment.
 
 73
-00:03:59,365 --> 00:04:01,659
+00:04:07,379 --> 00:04:09,672
 I is for identifiable intangibles,
 
 74
-00:04:01,659 --> 00:04:05,205
+00:04:09,672 --> 00:04:13,219
 such as a customer list
 that Cub never recorded.
 
 75
-00:04:05,205 --> 00:04:06,645
+00:04:13,219 --> 00:04:14,659
 There aren't any here.
 
 76
-00:04:06,645 --> 00:04:07,685
+00:04:14,659 --> 00:04:15,699
 And G.
 
 77
-00:04:07,685 --> 00:04:09,285
+00:04:15,699 --> 00:04:17,299
 Debit goodwill.
 
 78
-00:04:09,285 --> 00:04:14,427
+00:04:17,299 --> 00:04:22,440
 Both sides come to
 $600,000: all of Cub, once.
 
 79
-00:04:15,127 --> 00:04:16,487
+00:04:23,990 --> 00:04:25,350
 Now put the entry to work.
 
 80
-00:04:16,487 --> 00:04:19,127
+00:04:25,350 --> 00:04:27,990
 A worksheet has four columns.
 
 81
-00:04:19,127 --> 00:04:22,970
+00:04:27,990 --> 00:04:31,833
 The first is Grizzly,
 straight from its own books,
 
 82
-00:04:22,970 --> 00:04:25,727
+00:04:31,833 --> 00:04:34,590
 with the $480,000 investment in it.
 
 83
-00:04:25,727 --> 00:04:30,194
+00:04:34,590 --> 00:04:39,057
 The second is Cub, straight from
 its books, at the old amounts.
 
 84
-00:04:30,194 --> 00:04:32,647
+00:04:39,057 --> 00:04:41,510
 The third is for eliminations.
 
 85
-00:04:32,647 --> 00:04:36,327
+00:04:41,510 --> 00:04:45,190
 Equipment goes up by the $100,000 step-up.
 
 86
-00:04:36,327 --> 00:04:38,114
+00:04:45,190 --> 00:04:46,977
 The investment comes out.
 
 87
-00:04:38,114 --> 00:04:40,087
+00:04:46,977 --> 00:04:48,950
 And goodwill goes in.
 
 88
-00:04:40,087 --> 00:04:43,007
+00:04:48,950 --> 00:04:51,870
 Then add across, and that's the group.
 
 89
-00:04:43,007 --> 00:04:44,843
+00:04:51,870 --> 00:04:53,706
 Look at the equipment.
 
 90
-00:04:44,843 --> 00:04:50,647
+00:04:53,706 --> 00:04:59,510
 Grizzly's $900,000 stays at its old
 amount, because nobody bought Grizzly.
 
 91
-00:04:50,647 --> 00:04:54,327
+00:04:59,510 --> 00:05:03,510
 Cub's comes in at $460,000.
 
 92
-00:04:54,327 --> 00:04:56,387
+00:05:05,060 --> 00:05:07,120
 The other side works the same way.
 
 93
-00:04:56,387 --> 00:04:58,754
+00:05:07,120 --> 00:05:09,487
 Bring in both companies.
 
 94
-00:04:58,754 --> 00:05:00,727
+00:05:09,487 --> 00:05:11,460
 Take out all of Cub's equity.
 
 95
-00:05:00,727 --> 00:05:03,397
+00:05:11,460 --> 00:05:14,130
 And put in the noncontrolling interest.
 
 96
-00:05:03,397 --> 00:05:04,487
+00:05:14,130 --> 00:05:15,220
 It's part of equity.
 
 97
-00:05:04,487 --> 00:05:06,110
+00:05:15,220 --> 00:05:16,843
 It isn't a liability.
 
 98
-00:05:06,110 --> 00:05:08,727
+00:05:16,843 --> 00:05:19,460
 Add across, and the two sides agree.
 
 99
-00:05:08,727 --> 00:05:11,142
+00:05:19,460 --> 00:05:21,875
 So the group's equity is Grizzly's own,
 
 100
-00:05:11,142 --> 00:05:13,271
+00:05:21,875 --> 00:05:24,004
 plus one line for the other owners.
 
 101
-00:05:13,271 --> 00:05:16,007
+00:05:24,004 --> 00:05:26,740
 Cub's old retained earnings are gone.
 
 102
-00:05:16,007 --> 00:05:20,649
+00:05:26,740 --> 00:05:31,382
 Cub earned those for its former
 owners, not for this group.
 
 103
-00:05:21,349 --> 00:05:24,009
+00:05:32,932 --> 00:05:35,593
 By the end of the year,
 there's more to take out,
 
 104
-00:05:24,009 --> 00:05:27,654
+00:05:35,593 --> 00:05:39,238
 because the two companies have been
 doing business with each other.
 
 105
-00:05:27,654 --> 00:05:30,734
+00:05:39,238 --> 00:05:42,318
 Grizzly lent Cub $50,000.
 
 106
-00:05:30,734 --> 00:05:34,334
+00:05:42,318 --> 00:05:45,918
 Grizzly has a receivable,
 and Cub has a payable.
 
 107
-00:05:34,334 --> 00:05:38,934
+00:05:45,918 --> 00:05:50,518
 But put them together, and it's one
 company that owes money to itself.
 
 108
-00:05:38,934 --> 00:05:40,694
+00:05:50,518 --> 00:05:52,278
 So both come out.
 
 109
-00:05:40,694 --> 00:05:45,168
+00:05:52,278 --> 00:05:56,752
 The same goes for the interest:
 $2,000 of revenue on one side,
 
 110
-00:05:45,168 --> 00:05:48,134
+00:05:56,752 --> 00:05:59,718
 and $2,000 of expense on the other.
 
 111
-00:05:48,134 --> 00:05:48,934
+00:05:59,718 --> 00:06:00,518
 Out.
 
 112
-00:05:49,094 --> 00:05:53,254
+00:06:00,678 --> 00:06:04,838
 Net income doesn't change, since
 you take the same amount from both.
 
 113
-00:05:53,254 --> 00:05:57,574
+00:06:04,838 --> 00:06:09,158
 And Cub still owes Grizzly
 $30,000 for some goods.
 
 114
-00:05:57,574 --> 00:05:58,374
+00:06:09,158 --> 00:06:09,958
 Out.
 
 115
-00:05:58,614 --> 00:06:00,054
+00:06:10,198 --> 00:06:11,638
 Here's the trap.
 
 116
-00:06:00,054 --> 00:06:03,814
+00:06:11,638 --> 00:06:15,398
 You take out all of it, not 80% of it.
 
 117
-00:06:03,814 --> 00:06:07,334
+00:06:15,398 --> 00:06:18,918
 Nobody owes 80% of a debt to themselves.
 
 118
-00:06:07,334 --> 00:06:09,334
+00:06:18,918 --> 00:06:20,918
 And remember where you're working.
 
 119
-00:06:09,334 --> 00:06:11,974
+00:06:20,918 --> 00:06:23,558
 These entries are only in the worksheet.
 
 120
-00:06:11,974 --> 00:06:14,125
+00:06:23,558 --> 00:06:25,708
 Neither company ever posts them,
 
 121
-00:06:14,125 --> 00:06:18,109
+00:06:25,708 --> 00:06:29,692
 so next year you start over
 from the two sets of books.
 
 122
-00:06:18,809 --> 00:06:21,323
+00:06:31,242 --> 00:06:33,756
 And the step-up doesn't just sit there.
 
 123
-00:06:21,483 --> 00:06:24,443
+00:06:33,916 --> 00:06:36,876
 Say that Cub's equipment
 has 10 years left.
 
 124
-00:06:24,443 --> 00:06:29,578
+00:06:36,876 --> 00:06:42,011
 Then the group has $10,000 of
 depreciation a year that Cub's own books
 
 125
-00:06:29,578 --> 00:06:33,883
+00:06:42,011 --> 00:06:46,316
 don't show, because Cub is
 still using the old amount.
 
 126
-00:06:34,043 --> 00:06:38,723
+00:06:46,476 --> 00:06:51,156
 So after a year, there's
 $90,000 of the step-up left,
 
 127
-00:06:38,723 --> 00:06:41,723
+00:06:51,156 --> 00:06:54,156
 and after two, $80,000.
 
 128
-00:06:41,723 --> 00:06:46,963
+00:06:54,156 --> 00:06:59,396
 Each year's worksheet has to catch up
 on all of it, not only this year's.
 
 129
-00:06:47,083 --> 00:06:48,763
+00:06:59,516 --> 00:07:01,196
 Goodwill is different.
 
 130
-00:06:48,763 --> 00:06:52,043
+00:07:01,196 --> 00:07:04,476
 A public company like
 Grizzly doesn't amortize it.
 
 131
-00:06:52,043 --> 00:06:54,203
+00:07:04,476 --> 00:07:06,636
 It tests it for impairment.
 
 132
-00:06:54,203 --> 00:06:56,800
+00:07:06,636 --> 00:07:09,233
 And if part of the step-up
 had been for land,
 
 133
-00:06:56,800 --> 00:06:59,289
+00:07:09,233 --> 00:07:11,722
 that part would never be depreciated.
 
 134
-00:06:59,989 --> 00:07:02,226
+00:07:13,272 --> 00:07:15,509
 Here it is on one screen.
 
 135
-00:07:02,226 --> 00:07:03,986
+00:07:15,509 --> 00:07:17,269
 When do you consolidate?
 
 136
-00:07:03,986 --> 00:07:08,386
+00:07:17,269 --> 00:07:21,669
 When you have control, and that's
 usually more than half of the votes.
 
 137
-00:07:08,386 --> 00:07:10,866
+00:07:21,669 --> 00:07:24,149
 How much of the subsidiary goes in?
 
 138
-00:07:10,866 --> 00:07:14,706
+00:07:24,149 --> 00:07:27,989
 All of it, starting from fair
 value on the day you bought it.
 
 139
-00:07:14,706 --> 00:07:17,826
+00:07:27,989 --> 00:07:31,109
 The other owners get one line, in equity.
 
 140
-00:07:17,826 --> 00:07:21,666
+00:07:31,109 --> 00:07:34,949
 The investment comes out, and
 what it stands for goes in.
 
 141
-00:07:21,666 --> 00:07:25,356
+00:07:34,949 --> 00:07:38,639
 And whatever the two owe each
 other comes out, all of it.
 
 142
-00:07:26,056 --> 00:07:27,803
+00:07:40,189 --> 00:07:41,937
 Now you try one from the book.
 
 143
-00:07:27,803 --> 00:07:34,443
+00:07:41,937 --> 00:07:48,577
 Bear Co. owns 70% of Polar Co.,
 and it owes Polar some money.
 
 144
-00:07:34,603 --> 00:07:36,843
+00:07:48,737 --> 00:07:50,977
 You want the group's accounts payable.
 
 145
-00:07:37,083 --> 00:07:39,540
+00:07:51,217 --> 00:07:53,673
 Stop the video here, and work it out.
 
 146
-00:07:48,240 --> 00:07:49,360
+00:08:02,373 --> 00:08:03,493
 Use the worksheet.
 
 147
-00:07:49,360 --> 00:07:53,880
+00:08:03,493 --> 00:08:08,013
 Bear's payables are $250,000.
 
 148
-00:07:53,880 --> 00:07:57,920
+00:08:08,013 --> 00:08:12,053
 Add all of Polar's, $120,000.
 
 149
-00:07:57,920 --> 00:08:02,080
+00:08:12,053 --> 00:08:16,213
 Bear owns 70%, but the
 whole amount goes in.
 
 150
-00:08:02,080 --> 00:08:06,360
+00:08:16,213 --> 00:08:20,493
 Then take out the $30,000
 that Bear owes Polar.
 
 151
-00:08:06,360 --> 00:08:07,440
+00:08:20,493 --> 00:08:21,573
 All of it.
 
 152
-00:08:07,440 --> 00:08:11,600
+00:08:21,573 --> 00:08:25,733
 The group owes $340,000 to outsiders.
 
 153
-00:08:12,240 --> 00:08:14,160
+00:08:26,373 --> 00:08:28,293
 Now the wrong answers.
 
 154
-00:08:14,160 --> 00:08:19,840
+00:08:28,293 --> 00:08:33,973
 $304,000 brings in only
 70% of Polar's payables.
 
 155
-00:08:19,840 --> 00:08:22,720
+00:08:33,973 --> 00:08:36,853
 The other owners don't get
 a part of each account.
 
 156
-00:08:22,720 --> 00:08:25,120
+00:08:36,853 --> 00:08:39,253
 They get one line in equity.
 
 157
-00:08:25,120 --> 00:08:31,680
+00:08:39,253 --> 00:08:45,813
 $349,000 takes out only
 70% of the $30,000.
 
 158
-00:08:31,680 --> 00:08:35,345
+00:08:45,813 --> 00:08:49,478
 And $370,000 just adds the two together,
 
 159
-00:08:35,345 --> 00:08:39,040
+00:08:49,478 --> 00:08:53,173
 so the group still owes money to itself.
 
 160
-00:08:39,040 --> 00:08:41,391
+00:08:53,173 --> 00:08:55,524
 You never needed the 70%.
 
 161
-00:08:42,091 --> 00:08:43,203
+00:08:57,074 --> 00:08:58,187
 That's the worksheet.
 
 162
-00:08:43,203 --> 00:08:45,977
+00:08:58,187 --> 00:09:00,960
 The full chapter is free on cpabear.com,
 
 163
-00:08:45,977 --> 00:08:50,441
+00:09:00,960 --> 00:09:05,425
 along with practice questions and
 a simulation where you make the
 
 164
-00:08:50,441 --> 00:08:52,883
+00:09:05,425 --> 00:09:07,867
 elimination entries yourself.
 
 165
-00:08:52,883 --> 00:08:56,969
+00:09:07,867 --> 00:09:11,952
 In the next video, the parent
 sells goods to its own subsidiary,
 
 166
-00:08:56,969 --> 00:08:58,563
+00:09:11,952 --> 00:09:13,547
 and books a profit.
 
 167
-00:08:58,563 --> 00:08:59,683
+00:09:13,547 --> 00:09:14,667
 Is it real?
 
 168
-00:08:59,683 --> 00:09:00,766
+00:09:14,667 --> 00:09:15,749
 See you there.

@@ -47,697 +47,697 @@ and not one thing on this
 screen tells you that.
 
 12
-00:00:24,995 --> 00:00:27,185
+00:00:26,305 --> 00:00:28,495
 In this video, we'll take
 two controls at Polar
 
 13
-00:00:27,185 --> 00:00:29,455
+00:00:28,495 --> 00:00:30,765
 from the test all the way to the opinion.
 
 14
-00:00:29,455 --> 00:00:31,274
+00:00:30,765 --> 00:00:32,584
 One passed its test, and one failed it,
 
 15
-00:00:31,274 --> 00:00:33,355
+00:00:32,584 --> 00:00:34,665
 and it won't end the way you'd think.
 
 16
-00:00:34,204 --> 00:00:36,361
+00:00:36,215 --> 00:00:38,373
 Polar makes a promise about those files.
 
 17
-00:00:36,361 --> 00:00:38,655
+00:00:38,373 --> 00:00:40,667
 A customer's bank
 transactions will be in the
 
 18
-00:00:38,655 --> 00:00:40,581
+00:00:40,667 --> 00:00:42,593
 ledger by six the next morning.
 
 19
-00:00:40,581 --> 00:00:42,061
+00:00:42,593 --> 00:00:44,073
 And there's a control for it.
 
 20
-00:00:42,221 --> 00:00:45,498
+00:00:44,233 --> 00:00:47,510
 Each file has a list of
 transactions, and on its last line,
 
 21
-00:00:45,498 --> 00:00:48,188
+00:00:47,510 --> 00:00:50,200
 called the trailer, the bank
 writes how many there are,
 
 22
-00:00:48,188 --> 00:00:49,741
+00:00:50,200 --> 00:00:51,753
 and what they add up to.
 
 23
-00:00:49,901 --> 00:00:51,356
+00:00:51,913 --> 00:00:53,368
 When Polar loads the file,
 
 24
-00:00:51,356 --> 00:00:54,221
+00:00:53,368 --> 00:00:56,233
 it compares that line with
 what it actually loaded.
 
 25
-00:00:54,221 --> 00:00:56,741
+00:00:56,233 --> 00:00:58,753
 If they don't agree, the
 file goes into a queue,
 
 26
-00:00:56,741 --> 00:00:59,701
+00:00:58,753 --> 00:01:01,713
 and an analyst has one
 business day to sort it out.
 
 27
-00:00:59,821 --> 00:01:01,161
+00:01:01,833 --> 00:01:03,173
 So you test it.
 
 28
-00:01:01,301 --> 00:01:03,821
+00:01:03,313 --> 00:01:05,833
 120 files went into the queue that year.
 
 29
-00:01:04,041 --> 00:01:08,641
+00:01:06,053 --> 00:01:10,653
 You pick 25 at random, and somebody
 dealt with every one of them on time.
 
 30
-00:01:08,641 --> 00:01:12,381
+00:01:10,653 --> 00:01:14,393
 You check the program, too, and
 nobody changed it all year.
 
 31
-00:01:12,381 --> 00:01:13,561
+00:01:14,393 --> 00:01:15,573
 No exceptions.
 
 32
-00:01:13,561 --> 00:01:15,901
+00:01:15,573 --> 00:01:17,913
 It's a good control, and it did its job.
 
 33
-00:01:16,812 --> 00:01:19,112
+00:01:19,530 --> 00:01:21,830
 But a sample isn't your only evidence.
 
 34
-00:01:19,112 --> 00:01:21,328
+00:01:21,830 --> 00:01:24,046
 You also read Polar's log of incidents,
 
 35
-00:01:21,328 --> 00:01:23,832
+00:01:24,046 --> 00:01:26,550
 and that's where you find February 18.
 
 36
-00:01:24,212 --> 00:01:25,772
+00:01:26,930 --> 00:01:28,490
 Think about what the check does.
 
 37
-00:01:25,772 --> 00:01:28,312
+00:01:28,490 --> 00:01:31,030
 A file arrives, and the
 check looks inside it.
 
 38
-00:01:28,432 --> 00:01:31,992
+00:01:31,150 --> 00:01:34,710
 39 files, 39 checks, and they all pass.
 
 39
-00:01:32,212 --> 00:01:35,772
+00:01:34,930 --> 00:01:38,490
 The 40th file can't fail the
 check, because it isn't there.
 
 40
-00:01:35,772 --> 00:01:37,512
+00:01:38,490 --> 00:01:40,230
 Does anything count to 40?
 
 41
-00:01:37,512 --> 00:01:40,312
+00:01:40,230 --> 00:01:43,030
 You ask the data manager,
 and the answer's no.
 
 42
-00:01:40,632 --> 00:01:43,652
+00:01:43,350 --> 00:01:46,370
 Nothing at Polar knows
 how many files to expect.
 
 43
-00:01:43,812 --> 00:01:45,372
+00:01:47,920 --> 00:01:49,480
 And it wasn't just once.
 
 44
-00:01:45,372 --> 00:01:49,372
+00:01:49,480 --> 00:01:53,480
 In February, one bank had an
 outage, and no file went out.
 
 45
-00:01:49,632 --> 00:01:52,472
+00:01:53,740 --> 00:01:56,580
 Customers started to
 complain four days later.
 
 46
-00:01:52,652 --> 00:01:56,212
+00:01:56,760 --> 00:02:00,320
 In July, another bank changed
 the address that it sends to,
 
 47
-00:01:56,212 --> 00:01:58,512
+00:02:00,320 --> 00:02:02,620
 and that time it took six days.
 
 48
-00:01:58,812 --> 00:02:03,052
+00:02:02,920 --> 00:02:07,160
 In all, 455 customers had a
 day missing from their books,
 
 49
-00:02:03,052 --> 00:02:06,032
+00:02:07,160 --> 00:02:10,140
 and they told Polar, instead
 of the other way round.
 
 50
-00:02:06,252 --> 00:02:10,812
+00:02:10,360 --> 00:02:14,920
 So for 273 days, nothing
 watched for a missing file.
 
 51
-00:02:10,812 --> 00:02:14,332
+00:02:14,920 --> 00:02:18,440
 On October 1, Polar added
 an alert that does.
 
 52
-00:02:15,263 --> 00:02:17,883
+00:02:20,028 --> 00:02:22,648
 So is it a bad day, or bad design?
 
 53
-00:02:17,883 --> 00:02:19,003
+00:02:22,648 --> 00:02:23,768
 Did the check work?
 
 54
-00:02:19,123 --> 00:02:20,503
+00:02:23,888 --> 00:02:25,268
 Yes, every night.
 
 55
-00:02:20,503 --> 00:02:22,358
+00:02:25,268 --> 00:02:27,124
 And if it works perfectly, forever,
 
 56
-00:02:22,358 --> 00:02:24,883
+00:02:27,124 --> 00:02:29,648
 would it ever see a file that didn't come?
 
 57
-00:02:24,883 --> 00:02:25,403
+00:02:29,648 --> 00:02:30,168
 No.
 
 58
-00:02:25,403 --> 00:02:27,323
+00:02:30,168 --> 00:02:32,088
 So that's a design deficiency.
 
 59
-00:02:27,323 --> 00:02:28,923
+00:02:32,088 --> 00:02:33,688
 There's a control missing.
 
 60
-00:02:28,923 --> 00:02:31,383
+00:02:33,688 --> 00:02:36,148
 Now, management has an answer to that.
 
 61
-00:02:31,383 --> 00:02:34,243
+00:02:36,148 --> 00:02:39,008
 Customers are supposed to compare
 their books with the bank.
 
 62
-00:02:34,243 --> 00:02:36,683
+00:02:39,008 --> 00:02:41,448
 It's right there in the
 description, once a month.
 
 63
-00:02:36,683 --> 00:02:38,403
+00:02:41,448 --> 00:02:43,168
 Does that save the design?
 
 64
-00:02:39,250 --> 00:02:40,390
+00:02:44,015 --> 00:02:45,155
 Look at the promise.
 
 65
-00:02:40,390 --> 00:02:42,310
+00:02:45,155 --> 00:02:47,075
 It's six o'clock the next morning.
 
 66
-00:02:42,310 --> 00:02:44,890
+00:02:47,075 --> 00:02:49,655
 A check that comes a month
 later can't keep it.
 
 67
-00:02:45,050 --> 00:02:46,410
+00:02:51,205 --> 00:02:52,565
 So here's how it ends.
 
 68
-00:02:46,410 --> 00:02:47,725
+00:02:52,565 --> 00:02:53,880
 The criterion is PI1.2,
 
 69
-00:02:47,725 --> 00:02:50,684
+00:02:53,880 --> 00:02:56,840
 which is about inputs that
 are complete and accurate,
 
 70
-00:02:50,684 --> 00:02:52,986
+00:02:56,840 --> 00:02:59,142
 and for nine months, there was nothing to
 
 71
-00:02:52,986 --> 00:02:55,250
+00:02:59,142 --> 00:03:01,405
 make sure that they were complete.
 
 72
-00:02:55,390 --> 00:02:57,510
+00:03:01,545 --> 00:03:03,665
 The import check's result still says,
 
 73
-00:02:57,510 --> 00:03:01,370
+00:03:03,665 --> 00:03:07,525
 "No exceptions noted," because
 it did what it was built to do.
 
 74
-00:03:01,510 --> 00:03:05,510
+00:03:07,665 --> 00:03:11,665
 But the opinion on the design is
 qualified, for that one criterion.
 
 75
-00:03:05,510 --> 00:03:09,370
+00:03:11,665 --> 00:03:15,525
 And in a Type 2 report, so is the
 opinion on how the controls operated.
 
 76
-00:03:09,570 --> 00:03:10,750
+00:03:15,725 --> 00:03:16,905
 Why not adverse?
 
 77
-00:03:10,870 --> 00:03:14,190
+00:03:17,025 --> 00:03:20,345
 Because the problem stays
 inside one criterion.
 
 78
-00:03:14,190 --> 00:03:16,450
+00:03:20,345 --> 00:03:22,605
 And the description
 isn't finished, either.
 
 79
-00:03:16,450 --> 00:03:19,150
+00:03:22,605 --> 00:03:25,305
 It needs both incidents,
 and the new alert.
 
 80
-00:03:19,998 --> 00:03:21,208
+00:03:26,855 --> 00:03:28,065
 What would've caught it?
 
 81
-00:03:21,208 --> 00:03:23,488
+00:03:28,065 --> 00:03:30,345
 One good control is to number the files.
 
 82
-00:03:23,488 --> 00:03:25,108
+00:03:30,345 --> 00:03:31,965
 Each bank counts its own.
 
 83
-00:03:25,108 --> 00:03:29,488
+00:03:31,965 --> 00:03:36,345
 So if 142 comes in right
 after 140, there's a gap,
 
 84
-00:03:29,488 --> 00:03:33,548
+00:03:36,345 --> 00:03:40,405
 and 142 waits until somebody finds 141.
 
 85
-00:03:33,648 --> 00:03:35,968
+00:03:40,505 --> 00:03:42,825
 It works on a file that comes twice, too.
 
 86
-00:03:35,968 --> 00:03:37,855
+00:03:42,825 --> 00:03:44,712
 The second 140 gets rejected,
 
 87
-00:03:37,855 --> 00:03:41,148
+00:03:44,712 --> 00:03:48,005
 so nobody's transactions
 are posted two times.
 
 88
-00:03:41,248 --> 00:03:43,168
+00:03:48,105 --> 00:03:50,025
 But there's something it can't see.
 
 89
-00:03:43,328 --> 00:03:46,448
+00:03:50,185 --> 00:03:53,305
 Say that a bank just stops
 sending, like the one in July.
 
 90
-00:03:46,548 --> 00:03:50,148
+00:03:53,405 --> 00:03:57,005
 No next file ever comes, so
 there's no gap to notice.
 
 91
-00:03:50,248 --> 00:03:53,606
+00:03:57,105 --> 00:04:00,463
 That's why you also need a schedule
 that says when each file's due,
 
 92
-00:03:53,606 --> 00:03:55,448
+00:04:00,463 --> 00:04:02,305
 and an alert when it's late.
 
 93
-00:03:55,448 --> 00:03:57,728
+00:04:02,305 --> 00:04:04,585
 The alert that Polar added does that part.
 
 94
-00:03:58,629 --> 00:04:00,109
+00:04:06,192 --> 00:04:07,672
 Now the second control.
 
 95
-00:04:00,109 --> 00:04:03,829
+00:04:07,672 --> 00:04:11,392
 This one's about availability, and
 there are three criteria for that.
 
 96
-00:04:03,829 --> 00:04:06,549
+00:04:11,392 --> 00:04:14,112
 A1.1 asks if there's enough capacity.
 
 97
-00:04:06,649 --> 00:04:10,549
+00:04:14,212 --> 00:04:18,112
 A1.2 asks if there are backups,
 and somewhere to recover.
 
 98
-00:04:10,549 --> 00:04:13,589
+00:04:18,112 --> 00:04:21,152
 And A1.3 asks if anybody tried it.
 
 99
-00:04:13,589 --> 00:04:15,131
+00:04:21,152 --> 00:04:22,694
 Did you test the recovery plan,
 
 100
-00:04:15,131 --> 00:04:17,829
+00:04:22,694 --> 00:04:25,392
 and can you really restore
 from those backups?
 
 101
-00:04:17,829 --> 00:04:21,109
+00:04:25,392 --> 00:04:28,672
 For that, Polar restores a
 database every quarter, checks it,
 
 102
-00:04:21,109 --> 00:04:23,329
+00:04:28,672 --> 00:04:30,812
 and the director signs the record.
 
 103
-00:04:23,329 --> 00:04:24,729
+00:04:32,362 --> 00:04:33,762
 You pick two quarters.
 
 104
-00:04:24,729 --> 00:04:26,709
+00:04:33,762 --> 00:04:35,742
 The first one's there, and it's signed.
 
 105
-00:04:26,709 --> 00:04:28,309
+00:04:35,742 --> 00:04:37,342
 And the second one isn't.
 
 106
-00:04:28,309 --> 00:04:29,869
+00:04:37,342 --> 00:04:38,902
 There's no record at all.
 
 107
-00:04:29,869 --> 00:04:32,609
+00:04:38,902 --> 00:04:41,642
 So you look at the other
 two, and they're both fine.
 
 108
-00:04:32,769 --> 00:04:34,149
+00:04:41,802 --> 00:04:43,182
 One missing in four.
 
 109
-00:04:34,249 --> 00:04:34,989
+00:04:43,282 --> 00:04:44,022
 Why?
 
 110
-00:04:34,989 --> 00:04:37,709
+00:04:44,022 --> 00:04:46,742
 That spring, they were
 moving to a new backup tool.
 
 111
-00:04:37,709 --> 00:04:41,108
+00:04:46,742 --> 00:04:50,141
 They'd already done a bigger test in
 May, so the team counted that one,
 
 112
-00:04:41,108 --> 00:04:42,769
+00:04:50,141 --> 00:04:51,802
 and nobody wrote it down.
 
 113
-00:04:42,769 --> 00:04:45,869
+00:04:51,802 --> 00:04:54,902
 The control's good, and one
 quarter, it wasn't done.
 
 114
-00:04:45,869 --> 00:04:47,689
+00:04:54,902 --> 00:04:56,722
 That's an operating deviation.
 
 115
-00:04:47,689 --> 00:04:50,789
+00:04:56,722 --> 00:04:59,822
 And for a quarterly control,
 one miss is too many.
 
 116
-00:04:50,909 --> 00:04:53,429
+00:04:59,942 --> 00:05:02,462
 So this control did not
 operate effectively.
 
 117
-00:04:54,318 --> 00:04:56,418
+00:05:04,042 --> 00:05:06,142
 Is the criterion met anyway?
 
 118
-00:04:56,618 --> 00:05:00,318
+00:05:06,342 --> 00:05:10,042
 You look at every control that Polar
 has for it, and there's a second one.
 
 119
-00:05:00,638 --> 00:05:03,538
+00:05:10,362 --> 00:05:13,262
 Once a year, Polar runs a full exercise.
 
 120
-00:05:03,838 --> 00:05:08,278
+00:05:13,562 --> 00:05:18,002
 On May 17, it restored all six of
 its databases from the backups.
 
 121
-00:05:08,278 --> 00:05:10,498
+00:05:18,002 --> 00:05:20,222
 It took three hours and ten minutes.
 
 122
-00:05:10,498 --> 00:05:13,978
+00:05:20,222 --> 00:05:23,702
 The promise is four hours, so
 it had 50 minutes to spare.
 
 123
-00:05:13,978 --> 00:05:15,058
+00:05:23,702 --> 00:05:24,782
 Can that count?
 
 124
-00:05:15,058 --> 00:05:18,778
+00:05:24,782 --> 00:05:28,502
 It's in the description, you tested
 it by itself, and it worked.
 
 125
-00:05:18,778 --> 00:05:22,318
+00:05:28,502 --> 00:05:32,042
 And it came in time, in the very
 quarter with the missing test.
 
 126
-00:05:22,318 --> 00:05:26,518
+00:05:32,042 --> 00:05:36,342
 So recovery was tested in every
 quarter, and A1.3 is met.
 
 127
-00:05:26,518 --> 00:05:28,118
+00:05:37,892 --> 00:05:39,492
 The report still says it.
 
 128
-00:05:28,118 --> 00:05:29,298
+00:05:39,492 --> 00:05:40,672
 "Exception noted.
 
 129
-00:05:29,298 --> 00:05:33,418
+00:05:40,672 --> 00:05:44,792
 For one of the four quarters tested,
 no restore test was performed."
 
 130
-00:05:33,418 --> 00:05:35,298
+00:05:44,792 --> 00:05:46,672
 And the opinion is unmodified.
 
 131
-00:05:35,298 --> 00:05:37,438
+00:05:46,672 --> 00:05:48,812
 But the result doesn't explain it away.
 
 132
-00:05:37,438 --> 00:05:39,918
+00:05:48,812 --> 00:05:51,292
 It doesn't say that the
 exercise made up for it.
 
 133
-00:05:39,918 --> 00:05:43,218
+00:05:51,292 --> 00:05:54,592
 That the criterion was met
 only shows in the opinion.
 
 134
-00:05:43,991 --> 00:05:45,511
+00:05:56,142 --> 00:05:57,661
 Put the two side by side.
 
 135
-00:05:45,511 --> 00:05:47,591
+00:05:57,661 --> 00:05:59,741
 The import check had a clean test.
 
 136
-00:05:47,591 --> 00:05:49,371
+00:05:59,741 --> 00:06:01,521
 The restore had one missing.
 
 137
-00:05:49,371 --> 00:05:51,771
+00:06:01,521 --> 00:06:03,921
 One's bad design, and
 the other's a bad day.
 
 138
-00:05:51,891 --> 00:05:53,691
+00:06:04,041 --> 00:06:05,841
 Then the question that decides it.
 
 139
-00:05:53,691 --> 00:05:56,271
+00:06:05,841 --> 00:06:08,421
 Did anything else do the job, in time?
 
 140
-00:05:56,271 --> 00:05:58,011
+00:06:08,421 --> 00:06:10,161
 For the bank files, no.
 
 141
-00:05:58,011 --> 00:05:59,591
+00:06:10,161 --> 00:06:11,741
 For the restore, yes.
 
 142
-00:05:59,831 --> 00:06:02,551
+00:06:11,981 --> 00:06:14,701
 So the clean test ended
 in a qualified opinion,
 
 143
-00:06:02,551 --> 00:06:04,851
+00:06:14,701 --> 00:06:17,001
 and the failed test ended in a clean one.
 
 144
-00:06:04,851 --> 00:06:07,131
+00:06:17,001 --> 00:06:19,281
 You don't get the opinion
 from the test results.
 
 145
-00:06:07,131 --> 00:06:10,111
+00:06:19,281 --> 00:06:22,261
 You get it by asking whether
 the criterion was met.
 
 146
-00:06:10,929 --> 00:06:12,189
+00:06:23,830 --> 00:06:25,090
 Here's one from the chapters.
 
 147
-00:06:12,189 --> 00:06:15,729
+00:06:25,090 --> 00:06:28,630
 This time it's Bear, and it keeps
 an eye on how full its servers are.
 
 148
-00:06:15,729 --> 00:06:18,489
+00:06:28,630 --> 00:06:31,390
 You only have to say which
 criterion that's about.
 
 149
-00:06:18,489 --> 00:06:20,489
+00:06:31,390 --> 00:06:33,390
 Stop the video here, and work it out.
 
 150
-00:06:29,347 --> 00:06:30,347
+00:06:42,249 --> 00:06:43,249
 What are they doing?
 
 151
-00:06:30,347 --> 00:06:33,927
+00:06:43,249 --> 00:06:46,829
 Every month, they compare how much
 they're using with the forecast,
 
 152
-00:06:33,927 --> 00:06:37,167
+00:06:46,829 --> 00:06:50,069
 and when it passes 75
 percent, they add more.
 
 153
-00:06:37,327 --> 00:06:39,036
+00:06:50,229 --> 00:06:51,937
 Processing integrity is tempting,
 
 154
-00:06:39,036 --> 00:06:41,647
+00:06:51,937 --> 00:06:54,549
 because a full server
 makes everything late.
 
 155
-00:06:41,767 --> 00:06:45,470
+00:06:54,669 --> 00:06:58,371
 But that's another category, and it
 asks if the work came out complete,
 
 156
-00:06:45,470 --> 00:06:46,907
+00:06:58,371 --> 00:06:59,809
 right, and on time.
 
 157
-00:06:46,907 --> 00:06:50,407
+00:06:59,809 --> 00:07:03,309
 A1.2 is about backups,
 and somewhere to recover,
 
 158
-00:06:50,407 --> 00:06:52,027
+00:07:03,309 --> 00:07:04,929
 and nothing's failed here.
 
 159
-00:06:52,207 --> 00:06:56,207
+00:07:05,109 --> 00:07:09,109
 A1.3 is trying out the recovery,
 and nobody's doing that.
 
 160
-00:06:56,207 --> 00:06:58,607
+00:07:09,109 --> 00:07:11,509
 They want to have the
 room before they need it.
 
 161
-00:06:58,607 --> 00:07:01,967
+00:07:11,509 --> 00:07:14,869
 So it's A1.1, managing capacity.
 
 162
-00:07:02,781 --> 00:07:06,601
+00:07:16,463 --> 00:07:20,283
 So a clean test can hide a hole, and
 a failed one can still end well.
 
 163
-00:07:06,701 --> 00:07:09,321
+00:07:20,383 --> 00:07:23,003
 Always ask what the
 control never looks at.
 
 164
-00:07:09,321 --> 00:07:13,165
+00:07:23,003 --> 00:07:26,847
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 165
-00:07:13,165 --> 00:07:16,341
+00:07:26,847 --> 00:07:30,023
 and a simulation where you
 sort findings like these.
 
 166
-00:07:16,521 --> 00:07:21,341
+00:07:30,203 --> 00:07:35,023
 In the next video, 25 people leave
 Polar, and one month goes very wrong.
 
 167
-00:07:21,341 --> 00:07:22,221
+00:07:35,023 --> 00:07:35,903
 See you there.

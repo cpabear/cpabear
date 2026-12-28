@@ -35,624 +35,624 @@ and you find a photo of a door.
 It's Kingfisher's door.
 
 9
-00:00:23,313 --> 00:00:26,133
+00:00:23,313 --> 00:00:26,533
 Last year, your own firm
 designed the locks on it.
 
 10
-00:00:26,133 --> 00:00:29,321
+00:00:28,083 --> 00:00:31,271
 In this video, we'll find out if
 your firm can still take this job,
 
 11
-00:00:29,321 --> 00:00:32,253
+00:00:31,271 --> 00:00:34,203
 and what it has to think
 about before the work starts.
 
 12
-00:00:33,169 --> 00:00:34,409
+00:00:35,815 --> 00:00:37,055
 Start with who's who.
 
 13
-00:00:34,409 --> 00:00:35,429
+00:00:37,055 --> 00:00:38,075
 You're on the left.
 
 14
-00:00:35,429 --> 00:00:36,569
+00:00:38,075 --> 00:00:39,215
 Bear's your client.
 
 15
-00:00:36,569 --> 00:00:40,909
+00:00:39,215 --> 00:00:43,555
 Kingfisher works for Bear, and
 the 640 employers buy from it.
 
 16
-00:00:40,909 --> 00:00:44,589
+00:00:43,555 --> 00:00:47,235
 Now draw a line to everybody that
 you have to be independent of.
 
 17
-00:00:44,589 --> 00:00:46,009
+00:00:47,235 --> 00:00:48,655
 Bear, always.
 
 18
-00:00:46,009 --> 00:00:48,169
+00:00:48,655 --> 00:00:50,815
 You're giving an opinion on its controls.
 
 19
-00:00:48,169 --> 00:00:49,149
+00:00:50,815 --> 00:00:51,795
 The employers?
 
 20
-00:00:49,149 --> 00:00:49,729
+00:00:51,795 --> 00:00:52,375
 No.
 
 21
-00:00:50,009 --> 00:00:53,033
+00:00:52,655 --> 00:00:55,679
 If you audit one of them, or a
 partner owns some of its stock,
 
 22
-00:00:53,033 --> 00:00:54,669
+00:00:55,679 --> 00:00:57,315
 that doesn't stop you here.
 
 23
-00:00:54,669 --> 00:00:56,269
+00:00:57,315 --> 00:00:58,915
 You aren't reporting on them.
 
 24
-00:00:56,269 --> 00:00:57,229
+00:00:58,915 --> 00:00:59,875
 And Kingfisher?
 
 25
-00:00:57,229 --> 00:00:58,489
+00:00:59,875 --> 00:01:01,135
 That one depends.
 
 26
-00:00:58,809 --> 00:01:00,657
+00:01:01,455 --> 00:01:03,303
 If Bear uses the inclusive method,
 
 27
-00:01:00,657 --> 00:01:03,033
+00:01:03,303 --> 00:01:05,679
 Kingfisher's controls
 are inside the report,
 
 28
-00:01:03,033 --> 00:01:05,069
+00:01:05,679 --> 00:01:07,715
 and you need a line to it, too.
 
 29
-00:01:05,069 --> 00:01:06,969
+00:01:07,715 --> 00:01:09,615
 If it's carved out, you don't.
 
 30
-00:01:07,873 --> 00:01:09,573
+00:01:11,227 --> 00:01:12,927
 So here's what the photo does.
 
 31
-00:01:09,573 --> 00:01:11,293
+00:01:12,927 --> 00:01:14,647
 Your firm designed those locks.
 
 32
-00:01:11,293 --> 00:01:13,062
+00:01:14,647 --> 00:01:16,416
 If Kingfisher is inside the report,
 
 33
-00:01:13,062 --> 00:01:16,293
+00:01:16,416 --> 00:01:19,647
 somebody has to test whether
 the locks were designed well.
 
 34
-00:01:16,293 --> 00:01:18,433
+00:01:19,647 --> 00:01:21,787
 That's you, grading your own homework.
 
 35
-00:01:18,433 --> 00:01:20,693
+00:01:21,787 --> 00:01:24,047
 You can't, so you turn the job down.
 
 36
-00:01:20,953 --> 00:01:22,853
+00:01:24,307 --> 00:01:26,207
 But say that Kingfisher's carved out.
 
 37
-00:01:22,993 --> 00:01:26,453
+00:01:26,347 --> 00:01:29,807
 Then its locks aren't in your report,
 and nobody's asking you about them.
 
 38
-00:01:26,593 --> 00:01:28,553
+00:01:29,947 --> 00:01:31,907
 So the old job doesn't stop you.
 
 39
-00:01:28,553 --> 00:01:29,993
+00:01:31,907 --> 00:01:33,347
 Just remember who picks.
 
 40
-00:01:29,993 --> 00:01:32,333
+00:01:33,347 --> 00:01:35,687
 It's Bear's management
 that picks the method.
 
 41
-00:01:32,333 --> 00:01:35,593
+00:01:35,687 --> 00:01:38,947
 You look at what they picked, and
 then you see if you can take the job.
 
 42
-00:01:36,426 --> 00:01:38,886
+00:01:40,548 --> 00:01:43,008
 Now, that line to Bear is always there.
 
 43
-00:01:38,886 --> 00:01:40,026
+00:01:43,008 --> 00:01:44,148
 So what could cut it?
 
 44
-00:01:40,206 --> 00:01:42,606
+00:01:44,328 --> 00:01:46,728
 Think about what your firm
 might have done for Bear.
 
 45
-00:01:42,726 --> 00:01:44,606
+00:01:46,848 --> 00:01:48,728
 It set up Bear's user logins.
 
 46
-00:01:44,606 --> 00:01:47,546
+00:01:48,728 --> 00:01:51,668
 You'd be checking your own work,
 and that's a self-review threat.
 
 47
-00:01:47,706 --> 00:01:50,026
+00:01:51,828 --> 00:01:54,148
 It approves Bear's program changes.
 
 48
-00:01:50,026 --> 00:01:51,946
+00:01:54,148 --> 00:01:56,068
 Then you're doing part of Bear's job.
 
 49
-00:01:51,946 --> 00:01:53,906
+00:01:56,068 --> 00:01:58,028
 That's management participation.
 
 50
-00:01:53,906 --> 00:01:55,726
+00:01:58,028 --> 00:01:59,848
 It recommends Bear in its ads.
 
 51
-00:01:55,726 --> 00:01:58,226
+00:01:59,848 --> 00:02:02,348
 You're on Bear's side
 now, and that's advocacy.
 
 52
-00:01:58,326 --> 00:02:00,976
+00:02:02,448 --> 00:02:05,097
 Or the partner and Bear's
 owner are old friends,
 
 53
-00:02:00,976 --> 00:02:03,026
+00:02:05,097 --> 00:02:07,148
 and it's hard to doubt a friend.
 
 54
-00:02:03,026 --> 00:02:04,326
+00:02:07,148 --> 00:02:08,448
 That's familiarity.
 
 55
-00:02:04,486 --> 00:02:07,106
+00:02:08,608 --> 00:02:11,228
 The hardest line runs
 round management's job.
 
 56
-00:02:07,286 --> 00:02:11,786
+00:02:11,408 --> 00:02:15,908
 If your firm decides on Bear's controls,
 or designs them, or runs them,
 
 57
-00:02:11,786 --> 00:02:15,046
+00:02:15,908 --> 00:02:19,168
 it isn't independent, and there's
 no safeguard that fixes it.
 
 58
-00:02:15,942 --> 00:02:17,262
+00:02:20,814 --> 00:02:22,134
 Say that you're independent.
 
 59
-00:02:17,262 --> 00:02:18,442
+00:02:22,134 --> 00:02:23,314
 You still aren't done.
 
 60
-00:02:18,562 --> 00:02:20,602
+00:02:23,434 --> 00:02:25,474
 The next day, there's a second email.
 
 61
-00:02:20,762 --> 00:02:23,542
+00:02:25,634 --> 00:02:28,414
 Bear would like you to cover
 only the paper paychecks.
 
 62
-00:02:23,662 --> 00:02:26,122
+00:02:28,534 --> 00:02:30,994
 Most of these employers
 pay by direct deposit.
 
 63
-00:02:26,122 --> 00:02:29,832
+00:02:30,994 --> 00:02:34,704
 So a report on paper checks would
 tell their auditors almost nothing,
 
 64
-00:02:29,832 --> 00:02:33,942
+00:02:34,704 --> 00:02:38,814
 and you don't take a job that's so
 narrow that it's no use to anybody.
 
 65
-00:02:34,502 --> 00:02:38,302
+00:02:39,374 --> 00:02:43,174
 And its database team is busy, so
 please don't ask them for anything.
 
 66
-00:02:38,302 --> 00:02:40,182
+00:02:43,174 --> 00:02:45,054
 But they're the ones with the evidence.
 
 67
-00:02:40,302 --> 00:02:42,542
+00:02:45,174 --> 00:02:47,414
 Management has to give
 you all the information,
 
 68
-00:02:42,542 --> 00:02:45,042
+00:02:47,414 --> 00:02:49,914
 and let you talk to the
 people that you need.
 
 69
-00:02:45,382 --> 00:02:50,202
+00:02:50,254 --> 00:02:55,074
 So you explain what's missing, and
 you say no, unless Bear fixes both.
 
 70
-00:02:51,160 --> 00:02:52,680
+00:02:56,721 --> 00:02:58,241
 Bear gives in on both.
 
 71
-00:02:52,680 --> 00:02:55,020
+00:02:58,241 --> 00:03:00,581
 So here's what has to be
 true before you sign.
 
 72
-00:02:55,120 --> 00:02:59,040
+00:03:00,681 --> 00:03:04,601
 On your side, your team knows enough
 about payroll systems and IT.
 
 73
-00:02:59,140 --> 00:03:02,000
+00:03:04,701 --> 00:03:07,561
 The criteria are suitable,
 and the readers can get them.
 
 74
-00:03:02,160 --> 00:03:03,860
+00:03:07,721 --> 00:03:09,421
 You expect to get enough evidence.
 
 75
-00:03:03,860 --> 00:03:05,300
+00:03:09,421 --> 00:03:10,861
 And the scope's wide enough.
 
 76
-00:03:05,460 --> 00:03:08,640
+00:03:11,021 --> 00:03:14,201
 On the other side, Bear's
 management accepts its part.
 
 77
-00:03:08,640 --> 00:03:11,340
+00:03:14,201 --> 00:03:16,901
 It writes the description,
 and it signs an assertion.
 
 78
-00:03:11,340 --> 00:03:13,680
+00:03:16,901 --> 00:03:19,241
 If it won't sign one,
 there's no engagement.
 
 79
-00:03:13,680 --> 00:03:16,440
+00:03:19,241 --> 00:03:22,001
 In a SOC 1, it sets the
 control objectives,
 
 80
-00:03:16,440 --> 00:03:18,600
+00:03:22,001 --> 00:03:24,161
 and it designs the
 controls that meet them.
 
 81
-00:03:18,600 --> 00:03:22,320
+00:03:24,161 --> 00:03:27,881
 It gives you access to everything,
 and at the end, it signs a letter.
 
 82
-00:03:22,320 --> 00:03:23,900
+00:03:27,881 --> 00:03:29,461
 We'll read that letter next time.
 
 83
-00:03:24,717 --> 00:03:26,677
+00:03:31,023 --> 00:03:32,983
 You sign, and you start to plan.
 
 84
-00:03:26,677 --> 00:03:28,337
+00:03:32,983 --> 00:03:34,643
 What would be bad enough to matter?
 
 85
-00:03:28,497 --> 00:03:29,797
+00:03:34,803 --> 00:03:36,103
 Picture two findings.
 
 86
-00:03:29,797 --> 00:03:33,537
+00:03:36,103 --> 00:03:39,843
 In two pay runs out of 25, the
 review was signed a day late.
 
 87
-00:03:33,537 --> 00:03:35,117
+00:03:39,843 --> 00:03:41,423
 The supervisor was sick.
 
 88
-00:03:35,257 --> 00:03:37,617
+00:03:41,563 --> 00:03:43,923
 In another one, nobody reviewed it at all.
 
 89
-00:03:37,617 --> 00:03:39,372
+00:03:43,923 --> 00:03:45,678
 And that's because a clerk skipped it,
 
 90
-00:03:39,372 --> 00:03:41,437
+00:03:45,678 --> 00:03:47,743
 to hide a raise that nobody approved.
 
 91
-00:03:41,557 --> 00:03:42,877
+00:03:47,863 --> 00:03:49,183
 Which one worries you more?
 
 92
-00:03:43,677 --> 00:03:45,797
+00:03:49,983 --> 00:03:52,103
 The second, and it's the smaller number.
 
 93
-00:03:45,797 --> 00:03:47,617
+00:03:52,103 --> 00:03:53,923
 Materiality works like that here.
 
 94
-00:03:47,617 --> 00:03:51,457
+00:03:53,923 --> 00:03:57,763
 You aren't asking what's material to
 one employer's financial statements.
 
 95
-00:03:51,457 --> 00:03:54,946
+00:03:57,763 --> 00:04:01,252
 You're asking what matters about
 Bear's description, and its controls,
 
 96
-00:03:54,946 --> 00:03:57,017
+00:04:01,252 --> 00:04:03,323
 to the people who read the report.
 
 97
-00:03:57,137 --> 00:03:59,017
+00:04:03,443 --> 00:04:05,323
 And a lot of that can't be counted.
 
 98
-00:03:59,157 --> 00:04:03,291
+00:04:05,463 --> 00:04:09,597
 In a SOC 2, one administrator's login
 that's left on might be material,
 
 99
-00:04:03,291 --> 00:04:05,357
+00:04:09,597 --> 00:04:11,663
 with no dollars in it at all.
 
 100
-00:04:06,175 --> 00:04:07,795
+00:04:13,239 --> 00:04:14,859
 And where do you look hardest?
 
 101
-00:04:07,795 --> 00:04:10,155
+00:04:14,859 --> 00:04:17,218
 You look where something's
 likely to go wrong.
 
 102
-00:04:10,155 --> 00:04:11,955
+00:04:17,218 --> 00:04:19,019
 Every dot here is a test.
 
 103
-00:04:11,955 --> 00:04:15,235
+00:04:19,019 --> 00:04:22,298
 In May, Bear moved its
 payroll to a new database.
 
 104
-00:04:15,235 --> 00:04:16,955
+00:04:22,298 --> 00:04:24,018
 A big change is a risk,
 
 105
-00:04:16,955 --> 00:04:20,046
+00:04:24,018 --> 00:04:27,109
 so you do more tests of who
 can get into the database,
 
 106
-00:04:20,046 --> 00:04:22,055
+00:04:27,109 --> 00:04:29,118
 before the move and after it.
 
 107
-00:04:22,055 --> 00:04:23,371
+00:04:29,118 --> 00:04:30,434
 The backups didn't change,
 
 108
-00:04:23,371 --> 00:04:26,315
+00:04:30,434 --> 00:04:33,379
 and Bear's internal auditors
 tested them this year.
 
 109
-00:04:26,315 --> 00:04:28,055
+00:04:33,379 --> 00:04:35,118
 You still do your own tests.
 
 110
-00:04:28,055 --> 00:04:31,455
+00:04:35,118 --> 00:04:38,518
 But you may take their work into
 account when you decide how many.
 
 111
-00:04:31,455 --> 00:04:34,028
+00:04:38,518 --> 00:04:41,091
 You'd also look at what went
 wrong in last year's report,
 
 112
-00:04:34,028 --> 00:04:35,935
+00:04:41,091 --> 00:04:42,998
 and at where somebody could cheat.
 
 113
-00:04:36,806 --> 00:04:38,726
+00:04:44,575 --> 00:04:46,495
 Try three more, with a new client.
 
 114
-00:04:38,906 --> 00:04:41,846
+00:04:46,675 --> 00:04:49,615
 You audit the financial statements
 of one of its customers.
 
 115
-00:04:41,846 --> 00:04:44,206
+00:04:49,615 --> 00:04:51,975
 Your staff run its backups every night.
 
 116
-00:04:44,206 --> 00:04:46,726
+00:04:51,975 --> 00:04:54,495
 Or its management won't sign an assertion.
 
 117
-00:04:46,866 --> 00:04:48,846
+00:04:54,635 --> 00:04:56,615
 Which one still lets you say yes?
 
 118
-00:04:48,846 --> 00:04:50,826
+00:04:56,615 --> 00:04:58,595
 Stop the video here, and work it out.
 
 119
-00:04:58,612 --> 00:05:00,072
+00:05:06,381 --> 00:05:07,841
 Auditing a customer is fine.
 
 120
-00:05:00,072 --> 00:05:02,652
+00:05:07,841 --> 00:05:10,421
 You don't have to be
 independent of the customers.
 
 121
-00:05:02,652 --> 00:05:04,292
+00:05:10,421 --> 00:05:12,061
 Running the backups isn't.
 
 122
-00:05:04,292 --> 00:05:06,892
+00:05:12,061 --> 00:05:14,661
 That's one of its controls,
 and your own staff do it.
 
 123
-00:05:06,892 --> 00:05:09,191
+00:05:14,661 --> 00:05:16,959
 And without an assertion,
 there's no engagement,
 
 124
-00:05:09,191 --> 00:05:11,232
+00:05:16,959 --> 00:05:19,001
 even if everything else is perfect.
 
 125
-00:05:12,039 --> 00:05:14,168
+00:05:20,551 --> 00:05:22,681
 Here's Polar again, with
 four things that you
 
 126
-00:05:14,168 --> 00:05:16,004
+00:05:22,681 --> 00:05:24,516
 might find in the firm's files.
 
 127
-00:05:16,004 --> 00:05:17,124
+00:05:24,516 --> 00:05:25,636
 All four are trouble.
 
 128
-00:05:17,124 --> 00:05:19,244
+00:05:25,636 --> 00:05:27,756
 You're looking for one threat by name.
 
 129
-00:05:19,244 --> 00:05:21,224
+00:05:27,756 --> 00:05:29,736
 Stop the video here, and work it out.
 
 130
-00:05:30,095 --> 00:05:32,655
+00:05:38,608 --> 00:05:41,168
 For each one, ask what
 your firm is to Polar.
 
 131
-00:05:32,655 --> 00:05:35,264
+00:05:41,168 --> 00:05:43,776
 If it designed the process,
 it's checking its own work,
 
 132
-00:05:35,264 --> 00:05:36,815
+00:05:43,776 --> 00:05:45,328
 and that's self-review.
 
 133
-00:05:36,815 --> 00:05:40,061
+00:05:45,328 --> 00:05:48,573
 If it goes over the alerts every
 week, it's doing Polar's job,
 
 134
-00:05:40,061 --> 00:05:42,315
+00:05:48,573 --> 00:05:50,828
 and that's management participation.
 
 135
-00:05:42,455 --> 00:05:46,375
+00:05:50,968 --> 00:05:54,888
 If it promotes the software, it's a
 salesperson, and that's advocacy.
 
 136
-00:05:46,375 --> 00:05:49,686
+00:05:54,888 --> 00:05:58,198
 And if the partner's worked
 closely with the CFO for 11 years,
 
 137
-00:05:49,686 --> 00:05:51,715
+00:05:58,198 --> 00:06:00,228
 they know each other very well.
 
 138
-00:05:51,855 --> 00:05:54,815
+00:06:00,368 --> 00:06:03,328
 After that long, it's easy to
 take somebody's word for it.
 
 139
-00:05:54,815 --> 00:05:56,235
+00:06:03,328 --> 00:06:04,748
 That's familiarity.
 
 140
-00:05:56,235 --> 00:05:59,795
+00:06:04,748 --> 00:06:08,308
 And the 1,850 customers and
 the fee in the question?
 
 141
-00:05:59,795 --> 00:06:01,395
+00:06:08,308 --> 00:06:09,908
 You don't need either of them.
 
 142
-00:06:02,260 --> 00:06:05,138
+00:06:11,528 --> 00:06:14,405
 So before you say yes, find
 out who's inside the report,
 
 143
-00:06:05,138 --> 00:06:06,900
+00:06:14,405 --> 00:06:16,168
 and look in your own files.
 
 144
-00:06:07,020 --> 00:06:09,410
+00:06:16,288 --> 00:06:18,678
 The full chapter is free on cpabear.com,
 
 145
-00:06:09,410 --> 00:06:12,200
+00:06:18,678 --> 00:06:21,468
 with practice questions and a simulation.
 
 146
-00:06:12,320 --> 00:06:15,258
+00:06:21,588 --> 00:06:24,525
 In the next video, the year is
 over, and the testing's done,
 
 147
-00:06:15,258 --> 00:06:17,720
+00:06:24,525 --> 00:06:26,988
 and then somebody tells you something new.
 
 148
-00:06:17,720 --> 00:06:19,160
+00:06:26,988 --> 00:06:28,428
 We'll see what you have to do about it.
 
 149
-00:06:19,160 --> 00:06:19,980
+00:06:28,428 --> 00:06:29,248
 See you there.

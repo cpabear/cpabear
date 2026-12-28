@@ -39,582 +39,582 @@ So what did the machine cost?
 What does Polar owe at year-end?
 
 10
-00:00:38,993 --> 00:00:41,126
+00:00:38,993 --> 00:00:41,486
 And where does the difference go?
 
 11
-00:00:41,126 --> 00:00:45,095
+00:00:43,036 --> 00:00:47,005
 In this video, you'll follow one
 purchase through its three dates,
 
 12
-00:00:45,095 --> 00:00:47,331
+00:00:47,005 --> 00:00:49,241
 then turn it around for a sale.
 
 13
-00:00:48,031 --> 00:00:51,626
+00:00:50,791 --> 00:00:54,386
 First, which transactions
 does this apply to?
 
 14
-00:00:51,786 --> 00:00:53,651
+00:00:54,546 --> 00:00:56,411
 Polar keeps its books in dollars,
 
 15
-00:00:53,651 --> 00:00:57,946
+00:00:56,411 --> 00:01:00,706
 because that's the currency of the
 place where it mostly does business.
 
 16
-00:00:58,106 --> 00:01:00,986
+00:01:00,866 --> 00:01:03,746
 That's called its functional currency.
 
 17
-00:01:00,986 --> 00:01:03,702
+00:01:03,746 --> 00:01:06,462
 A foreign currency
 transaction is one that will
 
 18
-00:01:03,702 --> 00:01:06,026
+00:01:06,462 --> 00:01:08,786
 be settled in some other currency.
 
 19
-00:01:06,266 --> 00:01:07,946
+00:01:09,026 --> 00:01:10,706
 So try three.
 
 20
-00:01:07,946 --> 00:01:11,306
+00:01:10,706 --> 00:01:14,066
 The machine from Germany,
 paid for in euros.
 
 21
-00:01:11,306 --> 00:01:12,346
+00:01:14,066 --> 00:01:15,106
 Yes.
 
 22
-00:01:12,346 --> 00:01:16,587
+00:01:15,106 --> 00:01:19,347
 What about a sale to a customer
 in London, who'll pay in dollars?
 
 23
-00:01:17,687 --> 00:01:18,145
+00:01:20,447 --> 00:01:20,905
 No.
 
 24
-00:01:18,145 --> 00:01:21,745
+00:01:20,905 --> 00:01:24,505
 Polar knows exactly how
 many dollars it'll get.
 
 25
-00:01:21,745 --> 00:01:24,865
+00:01:24,505 --> 00:01:27,625
 The customer has the exchange
 rate to worry about.
 
 26
-00:01:24,865 --> 00:01:29,345
+00:01:27,625 --> 00:01:32,105
 And a loan from a bank in Chicago
 that has to be repaid in euros?
 
 27
-00:01:29,345 --> 00:01:30,145
+00:01:32,105 --> 00:01:32,905
 Yes.
 
 28
-00:01:30,145 --> 00:01:33,665
+00:01:32,905 --> 00:01:36,425
 The bank is American, but
 the debt is in euros.
 
 29
-00:01:33,665 --> 00:01:36,225
+00:01:36,425 --> 00:01:38,985
 So don't look at where the other side is.
 
 30
-00:01:36,225 --> 00:01:37,853
+00:01:38,985 --> 00:01:40,613
 Look at what gets paid.
 
 31
-00:01:38,553 --> 00:01:41,650
+00:01:42,163 --> 00:01:45,260
 Polar orders the machine on November 1.
 
 32
-00:01:41,650 --> 00:01:43,490
+00:01:45,260 --> 00:01:47,100
 Nothing gets recorded yet.
 
 33
-00:01:43,490 --> 00:01:45,810
+00:01:47,100 --> 00:01:49,420
 An order is only a promise.
 
 34
-00:01:45,970 --> 00:01:50,930
+00:01:49,580 --> 00:01:54,540
 The machine arrives on December 1,
 and that's when it becomes Polar's.
 
 35
-00:01:50,930 --> 00:01:54,050
+00:01:54,540 --> 00:01:57,660
 So December 1 is the transaction date.
 
 36
-00:01:54,290 --> 00:01:59,110
+00:01:57,900 --> 00:02:02,720
 Take the spot rate, which is just
 the exchange rate on that day:
 
 37
-00:01:59,110 --> 00:02:00,850
+00:02:02,720 --> 00:02:04,460
 $1.10 for a euro.
 
 38
-00:02:00,850 --> 00:02:04,610
+00:02:04,460 --> 00:02:08,220
 Multiply, and it's $110,000.
 
 39
-00:02:04,610 --> 00:02:08,050
+00:02:08,220 --> 00:02:11,660
 Debit equipment, and
 credit accounts payable.
 
 40
-00:02:08,050 --> 00:02:11,170
+00:02:11,660 --> 00:02:14,780
 Now, look at those two
 accounts, because from here on,
 
 41
-00:02:11,170 --> 00:02:12,818
+00:02:14,780 --> 00:02:16,428
 they go separate ways.
 
 42
-00:02:13,518 --> 00:02:19,258
+00:02:17,978 --> 00:02:23,718
 Now it's December 31,
 and a euro costs $1.16.
 
 43
-00:02:19,258 --> 00:02:22,938
+00:02:23,718 --> 00:02:27,398
 The machine stays at $110,000.
 
 44
-00:02:22,938 --> 00:02:27,258
+00:02:27,398 --> 00:02:31,718
 It's a nonmonetary item,
 like inventory or land.
 
 45
-00:02:27,258 --> 00:02:30,458
+00:02:31,718 --> 00:02:34,918
 Its cost was settled on
 the day that Polar got it.
 
 46
-00:02:30,458 --> 00:02:33,338
+00:02:34,918 --> 00:02:37,798
 But the debt is a monetary item.
 
 47
-00:02:33,338 --> 00:02:41,298
+00:02:37,798 --> 00:02:45,758
 Polar still owes 100,000 euros, and
 now it takes $116,000 to pay them.
 
 48
-00:02:41,298 --> 00:02:43,658
+00:02:45,758 --> 00:02:48,238
 That's $6,000 more.
 
 49
-00:02:43,658 --> 00:02:45,418
+00:02:49,788 --> 00:02:51,548
 So write it down.
 
 50
-00:02:45,418 --> 00:02:48,538
+00:02:51,548 --> 00:02:54,668
 Debit a loss, and credit accounts payable.
 
 51
-00:02:48,538 --> 00:02:51,179
+00:02:54,668 --> 00:02:57,309
 The loss goes in net income, this year,
 
 52
-00:02:51,179 --> 00:02:54,218
+00:02:57,309 --> 00:03:00,348
 even though Polar hasn't
 paid anything yet.
 
 53
-00:02:54,218 --> 00:02:56,778
+00:03:00,348 --> 00:03:02,908
 It isn't other comprehensive income.
 
 54
-00:02:56,778 --> 00:02:59,938
+00:03:02,908 --> 00:03:06,068
 And use the spot rate on December 31.
 
 55
-00:02:59,938 --> 00:03:02,130
+00:03:06,068 --> 00:03:08,260
 Not the rate on the day that Polar pays,
 
 56
-00:03:02,130 --> 00:03:05,098
+00:03:08,260 --> 00:03:11,228
 even if you know it by the
 time the statements go out.
 
 57
-00:03:05,098 --> 00:03:06,539
+00:03:11,228 --> 00:03:12,669
 And not the forward rate,
 
 58
-00:03:06,539 --> 00:03:09,655
+00:03:12,669 --> 00:03:15,785
 which is a price for euros
 to be delivered later.
 
 59
-00:03:10,355 --> 00:03:13,468
+00:03:17,335 --> 00:03:20,448
 On January 30, Polar pays.
 
 60
-00:03:13,468 --> 00:03:17,348
+00:03:20,448 --> 00:03:24,328
 The euro has come down to $1.13.
 
 61
-00:03:17,348 --> 00:03:19,348
+00:03:24,328 --> 00:03:26,328
 Take the whole debt off the books.
 
 62
-00:03:19,348 --> 00:03:22,828
+00:03:26,328 --> 00:03:29,808
 It's there at $116,000.
 
 63
-00:03:22,828 --> 00:03:26,708
+00:03:29,808 --> 00:03:33,688
 The euros cost only $113,000.
 
 64
-00:03:26,708 --> 00:03:29,868
+00:03:33,688 --> 00:03:37,168
 So the other $3,000 is a gain.
 
 65
-00:03:29,868 --> 00:03:32,068
+00:03:38,718 --> 00:03:40,918
 Now look at both years together.
 
 66
-00:03:32,068 --> 00:03:35,388
+00:03:40,918 --> 00:03:44,238
 Polar recorded $110,000.
 
 67
-00:03:35,388 --> 00:03:38,828
+00:03:44,238 --> 00:03:47,678
 In Year 1, there was a $6,000 loss.
 
 68
-00:03:38,828 --> 00:03:42,188
+00:03:47,678 --> 00:03:51,038
 In Year 2, there's a $3,000 gain.
 
 69
-00:03:42,188 --> 00:03:45,628
+00:03:51,038 --> 00:03:54,478
 And it paid $113,000.
 
 70
-00:03:45,628 --> 00:03:49,468
+00:03:54,478 --> 00:03:58,318
 From start to finish,
 that's a $3,000 loss.
 
 71
-00:03:49,468 --> 00:03:51,468
+00:03:58,318 --> 00:04:00,318
 Here's what the exam likes to do.
 
 72
-00:03:51,468 --> 00:03:53,437
+00:04:00,318 --> 00:04:02,287
 It asks for Year 2 alone,
 
 73
-00:03:53,437 --> 00:03:58,708
+00:04:02,287 --> 00:04:07,558
 and one of the wrong answers is the
 $3,000 loss for the whole thing.
 
 74
-00:03:58,708 --> 00:04:02,100
+00:04:07,558 --> 00:04:10,950
 So start from the later date:
 the day of the transaction,
 
 75
-00:04:02,100 --> 00:04:05,541
+00:04:10,950 --> 00:04:14,391
 or the last balance sheet,
 whichever is more recent.
 
 76
-00:04:06,241 --> 00:04:07,966
+00:04:15,941 --> 00:04:17,666
 Now turn it around.
 
 77
-00:04:07,966 --> 00:04:12,846
+00:04:17,666 --> 00:04:22,546
 Polar sells some goods to a customer
 in London for 50,000 pounds.
 
 78
-00:04:12,846 --> 00:04:19,966
+00:04:22,546 --> 00:04:29,666
 The rate is $1.30, so it records
 sales revenue of $65,000.
 
 79
-00:04:19,966 --> 00:04:22,366
+00:04:29,666 --> 00:04:32,066
 That number never changes again.
 
 80
-00:04:22,366 --> 00:04:24,606
+00:04:32,066 --> 00:04:34,306
 Only the receivable moves.
 
 81
-00:04:24,606 --> 00:04:28,834
+00:04:34,306 --> 00:04:38,534
 At year-end, the pound is up to $1.36,
 
 82
-00:04:28,834 --> 00:04:32,926
+00:04:38,534 --> 00:04:42,626
 so the receivable goes up to $68,000.
 
 83
-00:04:32,926 --> 00:04:35,486
+00:04:42,626 --> 00:04:45,186
 That's a $3,000 gain.
 
 84
-00:04:35,486 --> 00:04:39,566
+00:04:45,186 --> 00:04:49,266
 Then the pound slips to $1.33.
 
 85
-00:04:39,566 --> 00:04:46,286
+00:04:49,266 --> 00:04:56,306
 Polar collects $66,500,
 and it has a $1,500 loss.
 
 86
-00:04:46,286 --> 00:04:47,944
+00:04:57,856 --> 00:04:59,514
 So when the rate moves,
 
 87
-00:04:47,944 --> 00:04:51,886
+00:04:59,514 --> 00:05:03,456
 a receivable and a payable
 go in opposite directions.
 
 88
-00:04:51,886 --> 00:04:53,566
+00:05:03,456 --> 00:05:05,136
 You don't need to memorize that.
 
 89
-00:04:53,566 --> 00:04:57,086
+00:05:05,136 --> 00:05:08,656
 Just ask: is that more dollars, or fewer?
 
 90
-00:04:57,246 --> 00:05:01,126
+00:05:08,816 --> 00:05:12,696
 If the pound gets stronger, and
 somebody's going to pay you pounds,
 
 91
-00:05:01,126 --> 00:05:02,926
+00:05:12,696 --> 00:05:14,496
 that's more dollars for you.
 
 92
-00:05:02,926 --> 00:05:03,966
+00:05:14,496 --> 00:05:15,536
 A gain.
 
 93
-00:05:04,126 --> 00:05:07,806
+00:05:15,696 --> 00:05:19,376
 If you owe pounds, it
 takes more dollars to pay.
 
 94
-00:05:07,806 --> 00:05:09,006
+00:05:19,376 --> 00:05:20,576
 A loss.
 
 95
-00:05:09,006 --> 00:05:12,331
+00:05:20,576 --> 00:05:23,901
 And if the pound gets
 weaker, both of those flip.
 
 96
-00:05:13,031 --> 00:05:16,431
+00:05:26,386 --> 00:05:29,786
 One more trap is in how
 the rate is written.
 
 97
-00:05:16,431 --> 00:05:19,831
+00:05:29,786 --> 00:05:33,186
 So far, it's been dollars for one euro.
 
 98
-00:05:19,831 --> 00:05:22,871
+00:05:33,186 --> 00:05:36,226
 That's a direct quote, and you multiply.
 
 99
-00:05:22,871 --> 00:05:28,231
+00:05:36,226 --> 00:05:41,586
 But a rate can also go the other
 way, such as yen for one dollar.
 
 100
-00:05:28,231 --> 00:05:31,911
+00:05:41,586 --> 00:05:45,266
 That's an indirect quote, and you divide.
 
 101
-00:05:31,911 --> 00:05:35,511
+00:05:45,266 --> 00:05:48,866
 Say that Polar owes 4.8 million yen.
 
 102
-00:05:35,511 --> 00:05:40,551
+00:05:48,866 --> 00:05:53,906
 At 150 yen to the dollar, that's $32,000.
 
 103
-00:05:40,551 --> 00:05:44,391
+00:05:53,906 --> 00:05:57,746
 By year-end, the rate has gone up to 160.
 
 104
-00:05:44,391 --> 00:05:46,871
+00:05:57,746 --> 00:06:00,226
 It looks as if the yen got stronger.
 
 105
-00:05:46,871 --> 00:05:48,471
+00:06:00,226 --> 00:06:01,826
 It's the opposite.
 
 106
-00:05:48,471 --> 00:05:52,951
+00:06:01,826 --> 00:06:06,306
 If a dollar buys more yen,
 each yen is worth less.
 
 107
-00:05:52,951 --> 00:05:59,180
+00:06:06,306 --> 00:06:12,535
 So the debt goes down, to $30,000,
 and Polar has a $2,000 gain.
 
 108
-00:05:59,880 --> 00:06:01,557
+00:06:14,085 --> 00:06:15,761
 Here it is on one screen.
 
 109
-00:06:01,557 --> 00:06:05,957
+00:06:15,761 --> 00:06:20,161
 On the day of the transaction,
 record both sides at the spot rate.
 
 110
-00:06:05,957 --> 00:06:09,077
+00:06:20,161 --> 00:06:23,281
 At year-end, leave the machine alone.
 
 111
-00:06:09,077 --> 00:06:13,797
+00:06:23,281 --> 00:06:28,001
 Move the debt to the new spot rate,
 and put the difference in net income.
 
 112
-00:06:13,797 --> 00:06:16,477
+00:06:28,001 --> 00:06:30,681
 When you pay, use that day's rate,
 
 113
-00:06:16,477 --> 00:06:20,197
+00:06:30,681 --> 00:06:34,401
 and whatever changed since
 year-end is in net income, too.
 
 114
-00:06:20,357 --> 00:06:23,397
+00:06:34,561 --> 00:06:37,601
 A receivable goes through
 the same three dates.
 
 115
-00:06:23,397 --> 00:06:26,235
+00:06:37,601 --> 00:06:40,440
 Only the gains and losses switch sides.
 
 116
-00:06:26,935 --> 00:06:28,851
+00:06:41,990 --> 00:06:43,906
 Now you try one from the book.
 
 117
-00:06:29,091 --> 00:06:33,980
+00:06:44,146 --> 00:06:49,035
 Bear Co. has a receivable in
 euros and a payable in euros,
 
 118
-00:06:33,980 --> 00:06:36,131
+00:06:49,035 --> 00:06:51,186
 and the euro gets weaker.
 
 119
-00:06:36,131 --> 00:06:39,571
+00:06:51,186 --> 00:06:54,626
 There aren't any amounts, so
 make some up if it helps.
 
 120
-00:06:39,571 --> 00:06:42,059
+00:06:54,626 --> 00:06:57,114
 Stop the video here, and work it out.
 
 121
-00:06:50,759 --> 00:06:52,031
+00:07:05,814 --> 00:07:07,086
 Let's make up some numbers.
 
 122
-00:06:52,031 --> 00:06:57,263
+00:07:07,086 --> 00:07:12,318
 Say that both of them
 are for 100,000 euros,
 
 123
-00:06:57,263 --> 00:07:02,071
+00:07:12,318 --> 00:07:17,126
 and a euro goes from $1.20 down to $1.10.
 
 124
-00:07:02,071 --> 00:07:06,031
+00:07:17,126 --> 00:07:21,086
 The receivable was worth $120,000.
 
 125
-00:07:06,031 --> 00:07:09,391
+00:07:21,086 --> 00:07:24,446
 Now it's worth $110,000.
 
 126
-00:07:09,391 --> 00:07:13,871
+00:07:24,446 --> 00:07:28,926
 Bear is going to get fewer
 dollars, so that's a loss.
 
 127
-00:07:13,871 --> 00:07:20,751
+00:07:28,926 --> 00:07:35,806
 The payable starts at $120,000,
 too, and it goes down to $110,000.
 
 128
-00:07:20,751 --> 00:07:25,351
+00:07:35,806 --> 00:07:40,406
 But this time, Bear pays fewer
 dollars, and that's a gain.
 
 129
-00:07:25,351 --> 00:07:28,031
+00:07:40,406 --> 00:07:43,086
 So it's a loss, and then a gain.
 
 130
-00:07:28,591 --> 00:07:30,271
+00:07:43,646 --> 00:07:45,326
 Now the wrong answers.
 
 131
-00:07:30,271 --> 00:07:33,391
+00:07:45,326 --> 00:07:48,446
 A loss on both has the payable wrong.
 
 132
-00:07:33,391 --> 00:07:36,591
+00:07:48,446 --> 00:07:51,646
 A gain on both has the receivable wrong.
 
 133
-00:07:36,591 --> 00:07:39,077
+00:07:51,646 --> 00:07:54,132
 If the two are in the same currency,
 
 134
-00:07:39,077 --> 00:07:41,711
+00:07:54,132 --> 00:07:56,766
 they always go in opposite directions.
 
 135
-00:07:41,711 --> 00:07:45,787
+00:07:56,766 --> 00:08:00,842
 And the last one is what you'd get
 if the euro had become stronger.
 
 136
-00:07:46,487 --> 00:07:48,449
+00:08:02,392 --> 00:08:04,354
 That's foreign currency.
 
 137
-00:07:48,449 --> 00:07:51,270
+00:08:04,354 --> 00:08:07,175
 The full chapter is free on cpabear.com,
 
 138
-00:07:51,270 --> 00:07:56,155
+00:08:07,175 --> 00:08:12,060
 along with practice questions and a
 simulation with a purchase in yen,
 
 139
-00:07:56,155 --> 00:07:59,009
+00:08:12,060 --> 00:08:14,914
 a sale in pounds, and a loan in euros.
 
 140
-00:07:59,009 --> 00:08:03,243
+00:08:14,914 --> 00:08:19,148
 In the next video, the company isn't
 trying to make a profit at all,
 
 141
-00:08:03,243 --> 00:08:05,569
+00:08:19,148 --> 00:08:21,474
 and its statements look different.
 
 142
-00:08:05,569 --> 00:08:06,646
+00:08:21,474 --> 00:08:22,551
 See you there.

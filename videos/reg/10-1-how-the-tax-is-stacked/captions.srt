@@ -25,563 +25,563 @@ higher bracket, the friend says,
 and she'll take home less.
 
 7
-00:00:26,151 --> 00:00:27,551
+00:00:26,151 --> 00:00:27,831
 Is that right?
 
 8
-00:00:27,551 --> 00:00:31,231
+00:00:29,381 --> 00:00:33,061
 It isn't, and in this
 video, you'll see why.
 
 9
-00:00:31,231 --> 00:00:32,939
+00:00:33,061 --> 00:00:34,769
 Then we'll add some stock,
 
 10
-00:00:32,939 --> 00:00:36,819
+00:00:34,769 --> 00:00:38,649
 and you'll see why a long-term
 gain always goes on top.
 
 11
-00:00:37,519 --> 00:00:41,097
+00:00:40,199 --> 00:00:43,777
 First, make sure that you
 start from the right number.
 
 12
-00:00:41,257 --> 00:00:43,497
+00:00:43,937 --> 00:00:46,177
 Say that Ivy takes the raise.
 
 13
-00:00:43,497 --> 00:00:48,217
+00:00:46,177 --> 00:00:50,897
 Her adjusted gross income is $68,100.
 
 14
-00:00:48,217 --> 00:00:55,577
+00:00:50,897 --> 00:00:58,257
 In 2026, the standard deduction for
 somebody who's single is $16,100.
 
 15
-00:00:55,737 --> 00:01:00,537
+00:00:58,417 --> 00:01:03,217
 Take that away, and her
 taxable income is $52,000.
 
 16
-00:01:00,697 --> 00:01:03,337
+00:01:03,377 --> 00:01:06,017
 That's the number that
 goes through the brackets.
 
 17
-00:01:03,337 --> 00:01:07,955
+00:01:06,017 --> 00:01:10,635
 A question may give you both, so
 be careful which one you use.
 
 18
-00:01:08,655 --> 00:01:14,707
+00:01:12,185 --> 00:01:18,237
 Now think of that $52,000 as
 layers, with the lowest rate first.
 
 19
-00:01:14,707 --> 00:01:19,347
+00:01:18,237 --> 00:01:22,877
 The first $12,400 is taxed at 10%.
 
 20
-00:01:19,347 --> 00:01:22,947
+00:01:22,877 --> 00:01:26,477
 Everybody gets that layer, no
 matter how much they make.
 
 21
-00:01:22,947 --> 00:01:30,507
+00:01:26,477 --> 00:01:34,037
 The next $38,000 takes her up to
 $50,400, and it's taxed at 12%.
 
 22
-00:01:30,507 --> 00:01:34,827
+00:01:34,037 --> 00:01:38,357
 That leaves only $1,600
 in the 22% bracket.
 
 23
-00:01:34,827 --> 00:01:37,827
+00:01:38,357 --> 00:01:41,357
 It's that thin green slice at the end.
 
 24
-00:01:37,827 --> 00:01:40,947
+00:01:41,357 --> 00:01:44,477
 So work out the tax on each layer.
 
 25
-00:01:40,947 --> 00:01:43,747
+00:01:44,477 --> 00:01:47,277
 $1,240.
 
 26
-00:01:43,747 --> 00:01:46,467
+00:01:47,277 --> 00:01:49,997
 $4,560.
 
 27
-00:01:46,467 --> 00:01:49,307
+00:01:49,997 --> 00:01:52,837
 And $352.
 
 28
-00:01:49,307 --> 00:01:53,507
+00:01:52,837 --> 00:01:57,037
 The total is $6,152.
 
 29
-00:01:53,507 --> 00:01:59,227
+00:01:57,037 --> 00:02:02,757
 The brackets go on, all the way up
 to 37%, and they all work this way.
 
 30
-00:01:59,227 --> 00:02:02,914
+00:02:02,757 --> 00:02:06,444
 The amounts change every year, so
 the exam will give them to you.
 
 31
-00:02:03,614 --> 00:02:06,172
+00:02:07,994 --> 00:02:10,552
 So what about the friend's advice?
 
 32
-00:02:06,172 --> 00:02:11,452
+00:02:10,552 --> 00:02:15,832
 With the raise, Ivy's tax is $6,152.
 
 33
-00:02:11,452 --> 00:02:15,772
+00:02:15,832 --> 00:02:20,152
 Without it, it's $5,752.
 
 34
-00:02:15,772 --> 00:02:22,252
+00:02:20,152 --> 00:02:26,632
 So the raise costs her $400 of tax,
 and she keeps the other $1,600.
 
 35
-00:02:22,252 --> 00:02:25,532
+00:02:26,632 --> 00:02:29,912
 A higher bracket taxes
 only what's inside it.
 
 36
-00:02:25,532 --> 00:02:28,492
+00:02:29,912 --> 00:02:32,872
 It never reaches back
 down to the income below.
 
 37
-00:02:28,652 --> 00:02:33,292
+00:02:34,422 --> 00:02:39,062
 That gives you two rates, so read the
 question to see which one it wants.
 
 38
-00:02:33,292 --> 00:02:36,572
+00:02:39,062 --> 00:02:42,342
 The marginal rate is the
 tax on her next dollar.
 
 39
-00:02:36,572 --> 00:02:39,292
+00:02:42,342 --> 00:02:45,062
 For Ivy, that's 22%.
 
 40
-00:02:39,292 --> 00:02:43,452
+00:02:45,062 --> 00:02:49,222
 The average rate is her whole
 tax, over her whole income.
 
 41
-00:02:43,452 --> 00:02:45,852
+00:02:49,222 --> 00:02:51,622
 That's just 11.8%.
 
 42
-00:02:45,852 --> 00:02:49,692
+00:02:51,622 --> 00:02:55,462
 It's lower, because most of her
 income is in the lower layers.
 
 43
-00:02:49,692 --> 00:02:51,932
+00:02:55,462 --> 00:02:57,702
 And here's the mistake to avoid.
 
 44
-00:02:51,932 --> 00:02:54,589
+00:02:57,702 --> 00:03:00,359
 If you take 22% of all $52,000,
 
 45
-00:02:54,589 --> 00:02:58,560
+00:03:00,359 --> 00:03:04,330
 you've made the same
 mistake as the friend.
 
 46
-00:02:59,260 --> 00:03:01,715
+00:03:05,880 --> 00:03:08,335
 Now meet Ivy's brother, Max.
 
 47
-00:03:01,715 --> 00:03:03,235
+00:03:08,335 --> 00:03:09,855
 He's single, too.
 
 48
-00:03:03,235 --> 00:03:08,835
+00:03:09,855 --> 00:03:15,455
 He has $39,450 of taxable
 income from his job.
 
 49
-00:03:08,835 --> 00:03:10,675
+00:03:15,455 --> 00:03:17,295
 That's ordinary income.
 
 50
-00:03:10,675 --> 00:03:14,353
+00:03:17,295 --> 00:03:20,973
 And he sold some stock
 that he'd held for years,
 
 51
-00:03:14,353 --> 00:03:16,995
+00:03:20,973 --> 00:03:23,615
 for a long-term gain of $20,000.
 
 52
-00:03:16,995 --> 00:03:19,875
+00:03:23,615 --> 00:03:26,495
 Long-term gain has lower rates of its own.
 
 53
-00:03:19,875 --> 00:03:21,555
+00:03:26,495 --> 00:03:28,175
 But where does it go?
 
 54
-00:03:21,555 --> 00:03:23,475
+00:03:28,175 --> 00:03:30,095
 Always on top.
 
 55
-00:03:23,475 --> 00:03:25,366
+00:03:30,095 --> 00:03:31,986
 The ordinary income goes in first,
 
 56
-00:03:25,366 --> 00:03:28,115
+00:03:31,986 --> 00:03:34,735
 and it fills the brackets from the bottom.
 
 57
-00:03:28,115 --> 00:03:30,595
+00:03:34,735 --> 00:03:37,215
 Then the gain sits on top of it.
 
 58
-00:03:30,755 --> 00:03:32,435
+00:03:37,375 --> 00:03:39,055
 Now draw a line.
 
 59
-00:03:32,435 --> 00:03:40,355
+00:03:39,055 --> 00:03:46,975
 In 2026, for somebody who's single,
 it's at $49,450 of taxable income.
 
 60
-00:03:40,355 --> 00:03:44,675
+00:03:46,975 --> 00:03:51,295
 The part of the gain below
 the line is taxed at 0%.
 
 61
-00:03:44,675 --> 00:03:46,755
+00:03:51,295 --> 00:03:53,375
 That's right, zero.
 
 62
-00:03:46,755 --> 00:03:50,115
+00:03:53,375 --> 00:03:56,735
 The part above it is taxed at 15%.
 
 63
-00:03:50,115 --> 00:03:51,315
+00:03:56,735 --> 00:03:57,935
 And watch out.
 
 64
-00:03:51,315 --> 00:03:54,595
+00:03:57,935 --> 00:04:01,215
 This line isn't where
 the 12% bracket ends.
 
 65
-00:03:54,595 --> 00:03:57,635
+00:04:01,215 --> 00:04:04,255
 That's at $50,400.
 
 66
-00:03:57,635 --> 00:04:01,597
+00:04:04,255 --> 00:04:08,217
 They're two different schedules,
 and it's easy to mix them up.
 
 67
-00:04:02,297 --> 00:04:04,457
+00:04:09,767 --> 00:04:11,927
 So what does Max owe?
 
 68
-00:04:04,457 --> 00:04:12,537
+00:04:11,927 --> 00:04:20,007
 He has $39,450 of ordinary income,
 and $20,000 of long-term gain.
 
 69
-00:04:12,537 --> 00:04:17,177
+00:04:20,007 --> 00:04:24,647
 Here are the two brackets that you
 need, and here's the line for the gain.
 
 70
-00:04:17,177 --> 00:04:19,826
+00:04:24,647 --> 00:04:27,296
 Stop the video here, and work it out.
 
 71
-00:04:28,526 --> 00:04:29,883
+00:04:35,996 --> 00:04:37,354
 Start with the pile.
 
 72
-00:04:29,883 --> 00:04:35,883
+00:04:37,354 --> 00:04:43,354
 The ordinary income
 takes Max up to $39,450.
 
 73
-00:04:35,883 --> 00:04:44,203
+00:04:43,354 --> 00:04:51,674
 The line is at $49,450, so there's
 room for $10,000 of the gain at 0%.
 
 74
-00:04:44,203 --> 00:04:48,844
+00:04:51,674 --> 00:04:56,314
 The other $10,000 is
 above the line, at 15%.
 
 75
-00:04:48,844 --> 00:04:50,684
+00:04:56,314 --> 00:04:58,154
 Now add up the tax.
 
 76
-00:04:50,684 --> 00:04:54,364
+00:04:58,154 --> 00:05:01,834
 $1,240 on the first layer.
 
 77
-00:04:54,364 --> 00:05:03,964
+00:05:01,834 --> 00:05:11,434
 The rest of his ordinary income is
 $27,050, and at 12%, that's $3,246.
 
 78
-00:05:03,964 --> 00:05:07,203
+00:05:11,434 --> 00:05:14,674
 $1,500 on the top half of the gain.
 
 79
-00:05:07,203 --> 00:05:11,444
+00:05:14,674 --> 00:05:19,274
 The total is $5,986.
 
 80
-00:05:11,444 --> 00:05:14,203
+00:05:20,824 --> 00:05:23,584
 If you got something
 else, look for it here.
 
 81
-00:05:14,203 --> 00:05:19,564
+00:05:23,584 --> 00:05:28,944
 $4,486 taxes the whole gain at zero.
 
 82
-00:05:19,564 --> 00:05:22,924
+00:05:28,944 --> 00:05:32,304
 That's what happens if you put the
 gain at the bottom of the pile.
 
 83
-00:05:22,924 --> 00:05:28,804
+00:05:32,304 --> 00:05:38,184
 $7,486 forgets that there's
 any room below the line.
 
 84
-00:05:28,804 --> 00:05:33,850
+00:05:38,184 --> 00:05:43,230
 And $7,791 runs the gain
 through the ordinary brackets,
 
 85
-00:05:33,850 --> 00:05:36,404
+00:05:43,230 --> 00:05:45,784
 as if it came from his job.
 
 86
-00:05:36,404 --> 00:05:40,790
+00:05:45,784 --> 00:05:50,170
 That one would be right if Max had
 held the stock for one year or less.
 
 87
-00:05:40,790 --> 00:05:43,804
+00:05:50,170 --> 00:05:53,184
 A short-term gain gets no special rate.
 
 88
-00:05:43,804 --> 00:05:48,005
+00:05:53,184 --> 00:05:57,385
 So waiting saved him $1,805.
 
 89
-00:05:48,705 --> 00:05:51,985
+00:05:58,935 --> 00:06:02,215
 So always read what kind of gain it is.
 
 90
-00:05:51,985 --> 00:05:55,345
+00:06:02,215 --> 00:06:05,575
 Qualified dividends work
 just like long-term gain.
 
 91
-00:05:55,345 --> 00:06:02,465
+00:06:05,575 --> 00:06:12,695
 They go on top, at 0%, 15%, or,
 for very high incomes, 20%.
 
 92
-00:06:02,625 --> 00:06:04,644
+00:06:12,855 --> 00:06:14,874
 When you sell real estate,
 
 93
-00:06:04,644 --> 00:06:10,305
+00:06:14,874 --> 00:06:20,535
 the gain that comes from past depreciation
 is taxed at no more than 25%.
 
 94
-00:06:10,305 --> 00:06:15,705
+00:06:20,535 --> 00:06:25,935
 Collectibles, such as art and
 coins, have a top rate of 28%.
 
 95
-00:06:15,705 --> 00:06:19,265
+00:06:25,935 --> 00:06:29,495
 And a short-term gain is
 taxed at ordinary rates.
 
 96
-00:06:19,425 --> 00:06:24,065
+00:06:29,655 --> 00:06:34,295
 If there's a short-term loss, take
 it off the long-term gain first.
 
 97
-00:06:24,065 --> 00:06:28,795
+00:06:34,295 --> 00:06:39,025
 What's left is the net capital
 gain, and that's what goes on top.
 
 98
-00:06:29,495 --> 00:06:31,479
+00:06:40,575 --> 00:06:42,559
 Here's the order to work in.
 
 99
-00:06:31,479 --> 00:06:35,879
+00:06:42,559 --> 00:06:46,959
 Start with taxable income,
 not adjusted gross income.
 
 100
-00:06:35,879 --> 00:06:38,079
+00:06:46,959 --> 00:06:49,159
 Put in the ordinary income first,
 
 101
-00:06:38,079 --> 00:06:40,679
+00:06:49,159 --> 00:06:51,759
 and let it fill the
 brackets from the bottom.
 
 102
-00:06:40,679 --> 00:06:45,719
+00:06:51,759 --> 00:06:56,799
 Tax each layer at its own rate, and
 never all of it at the top rate.
 
 103
-00:06:45,879 --> 00:06:50,679
+00:06:56,959 --> 00:07:01,759
 Then put the long-term gain on top,
 along with any qualified dividends.
 
 104
-00:06:50,679 --> 00:06:53,410
+00:07:01,759 --> 00:07:04,490
 Find the line, and split the gain there.
 
 105
-00:06:54,110 --> 00:06:56,182
+00:07:06,040 --> 00:07:08,112
 Now you try one from the book.
 
 106
-00:06:56,422 --> 00:07:00,582
+00:07:08,352 --> 00:07:12,512
 Nate is single, and all of
 his income is ordinary.
 
 107
-00:07:00,742 --> 00:07:02,497
+00:07:12,672 --> 00:07:14,427
 The question gives you the brackets,
 
 108
-00:07:02,497 --> 00:07:05,302
+00:07:14,427 --> 00:07:17,232
 and they're the same ones
 that you've been using.
 
 109
-00:07:05,302 --> 00:07:07,462
+00:07:17,232 --> 00:07:19,392
 Just be careful where you start.
 
 110
-00:07:07,462 --> 00:07:10,069
+00:07:19,392 --> 00:07:21,999
 Stop the video here, and work it out.
 
 111
-00:07:18,769 --> 00:07:22,881
+00:07:30,699 --> 00:07:34,811
 Start with taxable
 income, which is $80,000.
 
 112
-00:07:22,881 --> 00:07:25,961
+00:07:34,811 --> 00:07:37,891
 The standard deduction
 is already out of it.
 
 113
-00:07:25,961 --> 00:07:34,161
+00:07:37,891 --> 00:07:46,091
 The first $12,400 is taxed
 at 10%, so that's $1,240.
 
 114
-00:07:34,161 --> 00:07:38,401
+00:07:46,091 --> 00:07:50,331
 The next $38,000 fills the 12% bracket.
 
 115
-00:07:38,401 --> 00:07:41,681
+00:07:50,331 --> 00:07:53,611
 That's $4,560.
 
 116
-00:07:41,681 --> 00:07:49,721
+00:07:53,611 --> 00:08:01,651
 And the last $29,600 is in
 the 22% bracket, for $6,512.
 
 117
-00:07:49,721 --> 00:07:54,441
+00:08:01,651 --> 00:08:06,371
 Add them up, and you get $12,312.
 
 118
-00:07:54,441 --> 00:07:56,201
+00:08:06,371 --> 00:08:08,131
 Now the wrong answers.
 
 119
-00:07:56,441 --> 00:08:02,921
+00:08:08,371 --> 00:08:14,851
 $12,560 skips the first
 layer, and taxes it at 12%.
 
 120
-00:08:02,921 --> 00:08:10,961
+00:08:14,851 --> 00:08:22,891
 $15,854 starts from the $96,100,
 before the standard deduction.
 
 121
-00:08:10,961 --> 00:08:15,241
+00:08:22,891 --> 00:08:27,171
 And $17,600 is the friend's mistake again.
 
 122
-00:08:15,241 --> 00:08:18,441
+00:08:27,171 --> 00:08:30,371
 It takes 22% of everything.
 
 123
-00:08:18,441 --> 00:08:25,099
+00:08:30,371 --> 00:08:37,029
 Nate's marginal rate is 22%, but
 his average rate is only 15.4%.
 
 124
-00:08:25,799 --> 00:08:31,239
+00:08:38,579 --> 00:08:44,019
 So the tax is a pile, and the only
 thing that changes is what's on top.
 
 125
-00:08:31,239 --> 00:08:33,479
+00:08:44,019 --> 00:08:46,259
 And Ivy should take the raise.
 
 126
-00:08:33,639 --> 00:08:36,232
+00:08:46,419 --> 00:08:49,012
 The full chapter is free on cpabear.com,
 
 127
-00:08:36,232 --> 00:08:39,399
+00:08:49,012 --> 00:08:52,179
 along with practice
 questions on all of this.
 
 128
-00:08:39,399 --> 00:08:41,719
+00:08:52,179 --> 00:08:54,499
 That's the tax before credits.
 
 129
-00:08:41,719 --> 00:08:45,884
+00:08:54,499 --> 00:08:58,664
 In the next video, we'll take credits
 off it, for children, for college,
 
 130
-00:08:45,884 --> 00:08:49,879
+00:08:58,664 --> 00:09:02,659
 and for child care, and see which
 ones can give you money back.
 
 131
-00:08:49,879 --> 00:08:50,945
+00:09:02,659 --> 00:09:03,725
 See you there.

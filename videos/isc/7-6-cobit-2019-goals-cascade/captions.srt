@@ -45,653 +45,653 @@ She could pick whoever shouts the loudest,
 and that's how a lot of companies do it.
 
 12
-00:00:26,818 --> 00:00:29,107
+00:00:28,008 --> 00:00:30,297
 In this video, we'll look
 at a framework where
 
 13
-00:00:29,107 --> 00:00:31,438
+00:00:30,297 --> 00:00:32,628
 the answer doesn't start in IT at all.
 
 14
-00:00:31,438 --> 00:00:33,476
+00:00:32,628 --> 00:00:34,666
 It starts with the board of directors,
 
 15
-00:00:33,476 --> 00:00:37,378
+00:00:34,666 --> 00:00:38,568
 and we'll follow one goal from
 there, all the way down to one desk.
 
 16
-00:00:38,293 --> 00:00:40,973
+00:00:40,160 --> 00:00:42,840
 The framework's called COBIT 2019.
 
 17
-00:00:40,973 --> 00:00:43,173
+00:00:42,840 --> 00:00:45,040
 It comes from an
 organization called ISACA,
 
 18
-00:00:43,173 --> 00:00:45,223
+00:00:45,040 --> 00:00:47,090
 and it's about how a company governs and
 
 19
-00:00:45,223 --> 00:00:47,573
+00:00:47,090 --> 00:00:49,440
 manages its information and technology.
 
 20
-00:00:47,673 --> 00:00:50,173
+00:00:49,540 --> 00:00:52,040
 It starts by pulling
 those two words apart.
 
 21
-00:00:50,493 --> 00:00:53,953
+00:00:52,360 --> 00:00:55,820
 Governing is one job, and
 it's usually the board's.
 
 22
-00:00:53,953 --> 00:00:55,473
+00:00:55,820 --> 00:00:57,340
 The board evaluates.
 
 23
-00:00:55,593 --> 00:00:59,773
+00:00:57,460 --> 00:01:01,640
 What do the owners, the customers,
 and the regulators need from us?
 
 24
-00:00:59,773 --> 00:01:00,873
+00:01:01,640 --> 00:01:02,740
 It directs.
 
 25
-00:01:00,993 --> 00:01:03,293
+00:01:02,860 --> 00:01:05,160
 This matters most, and this can wait.
 
 26
-00:01:03,393 --> 00:01:04,713
+00:01:05,260 --> 00:01:06,580
 And it monitors.
 
 27
-00:01:04,713 --> 00:01:05,753
+00:01:06,580 --> 00:01:07,620
 Did it happen?
 
 28
-00:01:05,993 --> 00:01:07,793
+00:01:07,860 --> 00:01:09,660
 Managing is a different job.
 
 29
-00:01:07,993 --> 00:01:12,813
+00:01:09,860 --> 00:01:14,680
 Management plans the work, builds
 things, runs them, and monitors them.
 
 30
-00:01:12,813 --> 00:01:15,843
+00:01:14,680 --> 00:01:17,710
 COBIT sorts its objectives
 into five domains.
 
 31
-00:01:16,073 --> 00:01:20,893
+00:01:17,940 --> 00:01:22,760
 The board has one, called EDM,
 for Evaluate, Direct and Monitor.
 
 32
-00:01:21,113 --> 00:01:24,413
+00:01:22,980 --> 00:01:26,280
 And management has the other
 four, one for each of these.
 
 33
-00:01:24,533 --> 00:01:26,513
+00:01:26,400 --> 00:01:28,380
 The chapter has their full names.
 
 34
-00:01:27,421 --> 00:01:29,061
+00:01:29,960 --> 00:01:31,600
 Let's see if you can tell them apart.
 
 35
-00:01:29,061 --> 00:01:32,361
+00:01:31,600 --> 00:01:34,900
 How much risk is Bear willing to
 take with its customers' data?
 
 36
-00:01:33,587 --> 00:01:34,429
+00:01:36,126 --> 00:01:36,968
 That's the board.
 
 37
-00:01:34,429 --> 00:01:35,769
+00:01:36,968 --> 00:01:38,308
 It sets the direction.
 
 38
-00:01:35,769 --> 00:01:37,609
+00:01:38,308 --> 00:01:40,148
 Which backup software do we buy?
 
 39
-00:01:38,840 --> 00:01:39,840
+00:01:41,379 --> 00:01:42,379
 That's management.
 
 40
-00:01:39,840 --> 00:01:42,660
+00:01:42,379 --> 00:01:45,199
 If the board's picking software,
 something's gone wrong.
 
 41
-00:01:42,660 --> 00:01:44,780
+00:01:45,199 --> 00:01:47,319
 Did we meet the goals we set for the year?
 
 42
-00:01:45,945 --> 00:01:46,705
+00:01:48,484 --> 00:01:49,244
 The board.
 
 43
-00:01:46,705 --> 00:01:48,605
+00:01:49,244 --> 00:01:51,144
 And did last night's backup finish?
 
 44
-00:01:50,200 --> 00:01:51,100
+00:01:52,740 --> 00:01:53,640
 Management.
 
 45
-00:01:51,100 --> 00:01:54,200
+00:01:53,640 --> 00:01:56,740
 Did you see that the last
 two are both about checking?
 
 46
-00:01:54,200 --> 00:01:55,240
+00:01:56,740 --> 00:01:57,780
 That's the trap.
 
 47
-00:01:55,240 --> 00:01:57,300
+00:01:57,780 --> 00:01:59,840
 The word monitor is on both sides.
 
 48
-00:01:57,300 --> 00:02:00,320
+00:01:59,840 --> 00:02:02,860
 The board checks whether the company
 went where it was told to go.
 
 49
-00:02:00,320 --> 00:02:02,760
+00:02:02,860 --> 00:02:05,300
 Management checks whether
 the work's getting done.
 
 50
-00:02:03,559 --> 00:02:04,699
+00:02:06,896 --> 00:02:08,036
 So the board directs.
 
 51
-00:02:04,699 --> 00:02:06,319
+00:02:08,036 --> 00:02:09,656
 But what does it actually say?
 
 52
-00:02:06,319 --> 00:02:09,559
+00:02:09,656 --> 00:02:12,896
 Boards say things like, "grow,
 and don't break the law."
 
 53
-00:02:09,559 --> 00:02:12,279
+00:02:12,896 --> 00:02:15,616
 That's fine, but you can't
 hand it to somebody in IT.
 
 54
-00:02:12,279 --> 00:02:15,939
+00:02:15,616 --> 00:02:19,276
 COBIT has a way of turning it into
 work, called the goals cascade.
 
 55
-00:02:15,939 --> 00:02:18,064
+00:02:19,276 --> 00:02:21,401
 It starts with what people
 need from the company,
 
 56
-00:02:18,064 --> 00:02:20,479
+00:02:21,401 --> 00:02:23,816
 and what's changing around
 it, like a new law.
 
 57
-00:02:20,479 --> 00:02:22,799
+00:02:23,816 --> 00:02:26,136
 That becomes a goal for
 the whole business.
 
 58
-00:02:22,799 --> 00:02:25,399
+00:02:26,136 --> 00:02:28,736
 COBIT has 13 of these to choose from.
 
 59
-00:02:25,399 --> 00:02:28,659
+00:02:28,736 --> 00:02:31,996
 Then that becomes a goal for
 information and technology.
 
 60
-00:02:28,659 --> 00:02:32,139
+00:02:31,996 --> 00:02:35,476
 It's called an alignment goal, because
 it lines up with the one above it.
 
 61
-00:02:32,139 --> 00:02:34,079
+00:02:35,476 --> 00:02:37,416
 There are 13 of those, too.
 
 62
-00:02:34,079 --> 00:02:38,199
+00:02:37,416 --> 00:02:41,536
 And that tells you which of COBIT's
 40 objectives to work on first.
 
 63
-00:02:38,199 --> 00:02:39,799
+00:02:41,536 --> 00:02:43,136
 Don't skip the third step.
 
 64
-00:02:39,799 --> 00:02:42,979
+00:02:43,136 --> 00:02:46,316
 People like to go from a business
 goal straight to a project.
 
 65
-00:02:43,881 --> 00:02:44,848
+00:02:47,866 --> 00:02:48,833
 Here's Bear's.
 
 66
-00:02:44,848 --> 00:02:48,978
+00:02:48,833 --> 00:02:52,963
 Its owners and its regulators need it
 to follow a growing pile of rules,
 
 67
-00:02:48,978 --> 00:02:51,548
+00:02:52,963 --> 00:02:55,533
 on privacy and on financial reporting.
 
 68
-00:02:51,548 --> 00:02:54,348
+00:02:55,533 --> 00:02:58,333
 So the board picks one
 goal as the top one.
 
 69
-00:02:54,488 --> 00:02:57,488
+00:02:58,473 --> 00:03:01,473
 Compliance with external
 laws and regulations.
 
 70
-00:02:57,728 --> 00:03:00,548
+00:03:01,713 --> 00:03:04,533
 Notice that there's nothing
 about computers in it.
 
 71
-00:03:00,548 --> 00:03:02,428
+00:03:04,533 --> 00:03:06,413
 Now for information and technology.
 
 72
-00:03:02,428 --> 00:03:03,834
+00:03:06,413 --> 00:03:07,819
 Its own systems have to comply,
 
 73
-00:03:03,834 --> 00:03:06,608
+00:03:07,819 --> 00:03:10,593
 and they have to help the
 rest of the business comply.
 
 74
-00:03:06,788 --> 00:03:09,815
+00:03:10,773 --> 00:03:13,800
 And that points to an objective
 with a very long name,
 
 75
-00:03:09,815 --> 00:03:12,828
+00:03:13,800 --> 00:03:16,813
 Managed Compliance With
 External Requirements.
 
 76
-00:03:12,828 --> 00:03:16,868
+00:03:16,813 --> 00:03:20,853
 COBIT gives each one a
 code, and this is MEA03.
 
 77
-00:03:16,868 --> 00:03:20,691
+00:03:20,853 --> 00:03:24,676
 So on Monday morning, somebody named
 Marco starts a list of every rule
 
 78
-00:03:20,691 --> 00:03:24,328
+00:03:24,676 --> 00:03:28,313
 that applies to Bear's systems,
 and checks it once a month.
 
 79
-00:03:24,328 --> 00:03:26,108
+00:03:28,313 --> 00:03:30,093
 COBIT doesn't know about Marco.
 
 80
-00:03:26,228 --> 00:03:28,068
+00:03:30,213 --> 00:03:32,053
 That last step is up to Bear.
 
 81
-00:03:28,921 --> 00:03:31,941
+00:03:33,637 --> 00:03:36,657
 And now you can go back to that
 pile, and read it from the bottom.
 
 82
-00:03:32,181 --> 00:03:34,141
+00:03:36,897 --> 00:03:38,857
 Take the list that Legal asked for.
 
 83
-00:03:34,141 --> 00:03:37,099
+00:03:38,857 --> 00:03:41,814
 It's compliance work, it serves
 the goal for technology,
 
 84
-00:03:37,099 --> 00:03:40,041
+00:03:41,814 --> 00:03:44,757
 and that serves what the
 board said matters most.
 
 85
-00:03:40,041 --> 00:03:41,721
+00:03:44,757 --> 00:03:46,437
 It goes all the way to the top.
 
 86
-00:03:41,721 --> 00:03:42,961
+00:03:46,437 --> 00:03:47,677
 So that one's first.
 
 87
-00:03:43,161 --> 00:03:44,681
+00:03:47,877 --> 00:03:49,397
 Now Marketing's chatbot.
 
 88
-00:03:44,781 --> 00:03:46,081
+00:03:49,497 --> 00:03:50,797
 Which goal is it for?
 
 89
-00:03:46,261 --> 00:03:48,221
+00:03:50,977 --> 00:03:52,937
 Nobody can say, so it can wait.
 
 90
-00:03:48,401 --> 00:03:50,061
+00:03:53,117 --> 00:03:54,777
 It might be a good idea.
 
 91
-00:03:50,061 --> 00:03:52,719
+00:03:54,777 --> 00:03:57,435
 If the board thinks so, it
 can make growth a top goal,
 
 92
-00:03:52,719 --> 00:03:55,101
+00:03:57,435 --> 00:03:59,817
 and then the chatbot has somewhere to go.
 
 93
-00:03:55,281 --> 00:03:57,309
+00:03:59,997 --> 00:04:02,025
 And if Marketing asks why it's waiting,
 
 94
-00:03:57,309 --> 00:04:00,701
+00:04:02,025 --> 00:04:05,417
 the IT manager has a reason
 that isn't "because I said so."
 
 95
-00:04:01,520 --> 00:04:04,000
+00:04:06,968 --> 00:04:09,448
 That's five frameworks in three videos.
 
 96
-00:04:04,000 --> 00:04:05,020
+00:04:09,448 --> 00:04:10,468
 They aren't rivals.
 
 97
-00:04:05,020 --> 00:04:06,860
+00:04:10,468 --> 00:04:12,308
 They work on different floors.
 
 98
-00:04:07,020 --> 00:04:08,947
+00:04:12,468 --> 00:04:14,396
 At the top, COBIT is about governance,
 
 99
-00:04:08,947 --> 00:04:12,660
+00:04:14,396 --> 00:04:18,108
 which is how the whole company runs
 its information and technology.
 
 100
-00:04:12,800 --> 00:04:16,340
+00:04:18,248 --> 00:04:21,788
 Under that are the Cybersecurity
 Framework and the Privacy Framework.
 
 101
-00:04:16,580 --> 00:04:19,140
+00:04:22,028 --> 00:04:24,588
 They're about outcomes,
 or what should be true.
 
 102
-00:04:19,140 --> 00:04:23,840
+00:04:24,588 --> 00:04:29,288
 And at the bottom, you've got
 SP 800-53 and the CIS Controls.
 
 103
-00:04:23,960 --> 00:04:25,800
+00:04:29,408 --> 00:04:31,248
 Those are the controls you put in.
 
 104
-00:04:25,800 --> 00:04:30,220
+00:04:31,248 --> 00:04:35,668
 So at Bear, the board says that
 following the privacy rules comes first.
 
 105
-00:04:30,220 --> 00:04:33,260
+00:04:35,668 --> 00:04:38,708
 The security officer turns
 that into a Target Profile.
 
 106
-00:04:33,260 --> 00:04:35,900
+00:04:38,708 --> 00:04:41,348
 And then somebody sets
 the lock to five tries.
 
 107
-00:04:36,824 --> 00:04:38,564
+00:04:42,958 --> 00:04:44,698
 So which one do you open?
 
 108
-00:04:38,564 --> 00:04:42,164
+00:04:44,698 --> 00:04:48,298
 The board wants to settle who sets
 the priorities for technology.
 
 109
-00:04:43,405 --> 00:04:44,025
+00:04:49,540 --> 00:04:50,160
 COBIT.
 
 110
-00:04:44,025 --> 00:04:47,705
+00:04:50,160 --> 00:04:53,840
 The security officer wants to write
 down what her program should achieve.
 
 111
-00:04:48,983 --> 00:04:50,719
+00:04:55,117 --> 00:04:56,853
 The Cybersecurity Framework.
 
 112
-00:04:50,719 --> 00:04:54,299
+00:04:56,853 --> 00:05:00,433
 A small shop has nothing yet, and
 wants to know what to do first.
 
 113
-00:04:55,592 --> 00:04:57,052
+00:05:01,727 --> 00:05:03,187
 The CIS Controls.
 
 114
-00:04:57,052 --> 00:05:01,072
+00:05:03,187 --> 00:05:07,207
 And a company runs a system for a
 federal agency, and needs its controls.
 
 115
-00:05:02,356 --> 00:05:04,596
+00:05:08,490 --> 00:05:10,730
 That's SP 800-53.
 
 116
-00:05:04,716 --> 00:05:05,496
+00:05:10,850 --> 00:05:11,630
 One warning.
 
 117
-00:05:05,496 --> 00:05:07,871
+00:05:11,630 --> 00:05:14,005
 There's a newer COBIT, COBIT 7,
 
 118
-00:05:07,871 --> 00:05:13,116
+00:05:14,005 --> 00:05:19,250
 but the 2027 blueprint still cites
 COBIT 2019, so study that one.
 
 119
-00:05:13,116 --> 00:05:15,715
+00:05:19,250 --> 00:05:21,849
 The chapter has its
 principles, its components,
 
 120
-00:05:15,715 --> 00:05:17,876
+00:05:21,849 --> 00:05:24,010
 and its design factors, in tables.
 
 121
-00:05:17,876 --> 00:05:18,976
+00:05:24,010 --> 00:05:25,110
 They're worth a read.
 
 122
-00:05:19,816 --> 00:05:21,016
+00:05:26,679 --> 00:05:27,879
 So here's what to keep.
 
 123
-00:05:21,016 --> 00:05:23,936
+00:05:27,879 --> 00:05:30,799
 The board evaluates,
 directs, and monitors.
 
 124
-00:05:23,936 --> 00:05:27,176
+00:05:30,799 --> 00:05:34,039
 Management plans, builds,
 runs, and monitors.
 
 125
-00:05:27,176 --> 00:05:29,997
+00:05:34,039 --> 00:05:36,860
 The cascade goes from
 needs, to enterprise goals,
 
 126
-00:05:29,997 --> 00:05:32,356
+00:05:36,860 --> 00:05:39,219
 to alignment goals, to objectives.
 
 127
-00:05:32,356 --> 00:05:33,976
+00:05:39,219 --> 00:05:40,839
 And COBIT is about governance,
 
 128
-00:05:33,976 --> 00:05:36,275
+00:05:40,839 --> 00:05:43,138
 the two NIST frameworks
 are about outcomes,
 
 129
-00:05:36,275 --> 00:05:38,556
+00:05:43,138 --> 00:05:45,419
 and the last two are about controls.
 
 130
-00:05:39,427 --> 00:05:40,857
+00:05:46,969 --> 00:05:48,399
 Here's one from the chapter.
 
 131
-00:05:40,857 --> 00:05:43,657
+00:05:48,399 --> 00:05:51,199
 Polar Inc.'s board has
 picked its top goal.
 
 132
-00:05:43,657 --> 00:05:46,018
+00:05:51,199 --> 00:05:53,560
 Find the step that Polar is standing on,
 
 133
-00:05:46,018 --> 00:05:48,877
+00:05:53,560 --> 00:05:56,419
 and then take one step down, and only one.
 
 134
-00:05:48,877 --> 00:05:50,897
+00:05:56,419 --> 00:05:58,439
 Stop the video here, and work it out.
 
 135
-00:05:59,730 --> 00:06:01,065
+00:06:07,271 --> 00:06:08,607
 Here are the four steps.
 
 136
-00:06:01,065 --> 00:06:04,745
+00:06:08,607 --> 00:06:12,287
 Needs, enterprise goals,
 alignment goals, and objectives.
 
 137
-00:06:04,745 --> 00:06:07,015
+00:06:12,287 --> 00:06:14,557
 The board ranked managed
 business risk first,
 
 138
-00:06:07,015 --> 00:06:10,425
+00:06:14,557 --> 00:06:17,967
 and that's an enterprise goal,
 so Polar's on the second step.
 
 139
-00:06:10,625 --> 00:06:12,825
+00:06:18,167 --> 00:06:20,367
 The next one down is alignment goals.
 
 140
-00:06:12,825 --> 00:06:16,245
+00:06:20,367 --> 00:06:23,787
 Business risk becomes the risk
 from information and technology.
 
 141
-00:06:16,385 --> 00:06:19,955
+00:06:23,927 --> 00:06:27,497
 Drivers and needs come before
 that, so it's already been there.
 
 142
-00:06:20,225 --> 00:06:24,425
+00:06:27,767 --> 00:06:31,967
 Focus areas are topics that you can
 use COBIT for, like cloud computing.
 
 143
-00:06:24,425 --> 00:06:26,065
+00:06:31,967 --> 00:06:33,607
 They aren't on the stairs at all.
 
 144
-00:06:26,065 --> 00:06:28,673
+00:06:33,607 --> 00:06:36,214
 And components are what you
 need to meet an objective,
 
 145
-00:06:28,673 --> 00:06:30,265
+00:06:36,214 --> 00:06:37,807
 like processes and people.
 
 146
-00:06:30,265 --> 00:06:33,105
+00:06:37,807 --> 00:06:40,647
 They matter, but you don't
 know which ones you need yet.
 
 147
-00:06:33,980 --> 00:06:37,410
+00:06:42,252 --> 00:06:45,682
 So when everything on your desk says
 urgent, follow it back up the page,
 
 148
-00:06:37,410 --> 00:06:39,220
+00:06:45,682 --> 00:06:47,492
 and see if it gets to the top.
 
 149
-00:06:39,400 --> 00:06:41,774
+00:06:47,672 --> 00:06:50,046
 The full chapter is free on cpabear.com,
 
 150
-00:06:41,774 --> 00:06:44,860
+00:06:50,046 --> 00:06:53,132
 along with practice
 questions on all of this.
 
 151
-00:06:44,860 --> 00:06:46,740
+00:06:53,132 --> 00:06:55,012
 That's the last of the frameworks.
 
 152
-00:06:46,740 --> 00:06:49,580
+00:06:55,012 --> 00:06:57,852
 In the next video, we'll meet the
 people they're meant to keep out.
 
 153
-00:06:50,140 --> 00:06:52,760
+00:06:58,412 --> 00:07:01,032
 An email comes in from the
 chief financial officer.
 
 154
-00:06:52,760 --> 00:06:56,020
+00:07:01,032 --> 00:07:04,292
 It wants a payment sent this
 afternoon, and please don't call.
 
 155
-00:06:56,020 --> 00:06:58,220
+00:07:04,292 --> 00:07:06,492
 The chief financial
 officer didn't write it.
 
 156
-00:06:58,220 --> 00:06:59,040
+00:07:06,492 --> 00:07:07,312
 See you there.

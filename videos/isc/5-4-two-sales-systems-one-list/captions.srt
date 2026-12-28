@@ -40,640 +40,640 @@ So one of Panda's best
 customers is missing,
 
 10
-00:00:29,528 --> 00:00:33,172
+00:00:29,528 --> 00:00:33,112
 because in Panda's computers,
 it's two smaller ones.
 
 11
-00:00:33,172 --> 00:00:35,545
+00:00:34,662 --> 00:00:37,035
 In this video, we'll put
 the two systems together,
 
 12
-00:00:35,545 --> 00:00:37,992
+00:00:37,035 --> 00:00:39,482
 and check that nothing
 falls out on the way.
 
 13
-00:00:38,834 --> 00:00:40,214
+00:00:41,112 --> 00:00:42,492
 Here's what Panda has.
 
 14
-00:00:40,214 --> 00:00:44,656
+00:00:42,492 --> 00:00:46,934
 The online store has 640 customers,
 and the wholesale business,
 
 15
-00:00:44,656 --> 00:00:46,654
+00:00:46,934 --> 00:00:48,932
 in the ERP system, has 360.
 
 16
-00:00:46,654 --> 00:00:48,714
+00:00:48,932 --> 00:00:50,992
 That's 1,000 records.
 
 17
-00:00:48,714 --> 00:00:51,014
+00:00:50,992 --> 00:00:53,292
 So how many customers does Panda have?
 
 18
-00:00:52,468 --> 00:00:55,788
+00:00:54,746 --> 00:00:58,066
 Not 1,000, because 40
 of them buy from both.
 
 19
-00:00:55,908 --> 00:01:00,848
+00:00:58,186 --> 00:01:03,126
 Each list has those 40 in it, so
 there are really 960 customers.
 
 20
-00:01:00,848 --> 00:01:03,948
+00:01:03,126 --> 00:01:06,226
 And nothing in either system
 tells you which 40 they are.
 
 21
-00:01:03,948 --> 00:01:06,428
+00:01:06,226 --> 00:01:08,706
 You have to work that out
 before you add anything up.
 
 22
-00:01:07,364 --> 00:01:08,664
+00:01:10,309 --> 00:01:11,609
 Why is that hard?
 
 23
-00:01:08,804 --> 00:01:11,784
+00:01:11,749 --> 00:01:14,729
 Look at how each system
 writes down the same cafe.
 
 24
-00:01:11,784 --> 00:01:16,344
+00:01:14,729 --> 00:01:19,289
 The store calls it S 2204, and it
 puts the month first in a date.
 
 25
-00:01:16,344 --> 00:01:21,144
+00:01:19,289 --> 00:01:24,089
 The ERP system calls it 10873,
 and it puts the year first.
 
 26
-00:01:21,264 --> 00:01:25,364
+00:01:24,209 --> 00:01:28,309
 So an analyst picks one way of doing
 things, and changes the other to fit.
 
 27
-00:01:25,524 --> 00:01:27,664
+00:01:29,859 --> 00:01:31,999
 Here, the store's data changes.
 
 28
-00:01:27,824 --> 00:01:29,624
+00:01:32,159 --> 00:01:33,959
 Every date gets turned around.
 
 29
-00:01:29,824 --> 00:01:32,984
+00:01:34,159 --> 00:01:37,319
 And every customer needs
 the ERP system's number.
 
 30
-00:01:32,984 --> 00:01:35,864
+00:01:37,319 --> 00:01:40,199
 For that, the analyst
 builds a mapping table.
 
 31
-00:01:35,964 --> 00:01:38,319
+00:01:40,299 --> 00:01:42,655
 Each row has a store customer on one side,
 
 32
-00:01:38,319 --> 00:01:41,404
+00:01:42,655 --> 00:01:45,739
 and that same customer's
 ERP number on the other.
 
 33
-00:01:41,684 --> 00:01:44,764
+00:01:46,019 --> 00:01:49,099
 A customer that only buys
 online needs a row, too.
 
 34
-00:01:45,004 --> 00:01:46,404
+00:01:49,339 --> 00:01:50,739
 There's Cedar Cafe.
 
 35
-00:01:46,404 --> 00:01:48,332
+00:01:50,739 --> 00:01:52,668
 Now its two halves have one number,
 
 36
-00:01:48,332 --> 00:01:51,304
+00:01:52,668 --> 00:01:55,639
 and all 40 of those
 customers will show up once.
 
 37
-00:01:51,544 --> 00:01:54,264
+00:01:55,879 --> 00:01:58,599
 The one thing that shouldn't
 change is the amount.
 
 38
-00:01:55,179 --> 00:01:57,579
+00:02:00,205 --> 00:02:02,605
 This work has a name that
 you'll see on the exam.
 
 39
-00:01:57,579 --> 00:02:01,539
+00:02:02,605 --> 00:02:06,565
 You extract the data, which means
 that you copy it out of both systems.
 
 40
-00:02:01,539 --> 00:02:04,959
+00:02:06,565 --> 00:02:09,985
 You transform it, and that's the
 dates and the customer numbers.
 
 41
-00:02:04,959 --> 00:02:06,879
+00:02:09,985 --> 00:02:11,905
 And you load it into one place.
 
 42
-00:02:06,999 --> 00:02:10,379
+00:02:12,025 --> 00:02:15,405
 Extract, transform, load, or ETL.
 
 43
-00:02:10,519 --> 00:02:13,039
+00:02:15,545 --> 00:02:18,065
 Then there's one more
 step that people skip.
 
 44
-00:02:13,039 --> 00:02:15,859
+00:02:18,065 --> 00:02:21,285
 You go back and check it
 against where it came from.
 
 45
-00:02:15,859 --> 00:02:19,139
+00:02:22,835 --> 00:02:26,115
 ETL is the most common way,
 but it isn't the only one.
 
 46
-00:02:19,359 --> 00:02:21,929
+00:02:26,335 --> 00:02:28,904
 With data virtualization,
 the data stays where it is,
 
 47
-00:02:21,929 --> 00:02:23,879
+00:02:28,904 --> 00:02:30,855
 and you just see it all together.
 
 48
-00:02:23,879 --> 00:02:28,039
+00:02:30,855 --> 00:02:35,015
 With an API, the systems pass data
 to each other as things happen.
 
 49
-00:02:28,039 --> 00:02:30,778
+00:02:35,015 --> 00:02:37,753
 And you can always copy it
 by hand into a spreadsheet,
 
 50
-00:02:30,778 --> 00:02:33,059
+00:02:37,753 --> 00:02:40,035
 which has the most risk of a mistake.
 
 51
-00:02:33,059 --> 00:02:36,379
+00:02:40,035 --> 00:02:43,355
 Whichever one you use, that
 last check is the same.
 
 52
-00:02:37,186 --> 00:02:38,586
+00:02:44,958 --> 00:02:46,358
 So let's do the check.
 
 53
-00:02:38,586 --> 00:02:42,586
+00:02:46,358 --> 00:02:50,358
 The general ledger says that
 Panda sold $10,000,000 last year.
 
 54
-00:02:42,586 --> 00:02:45,406
+00:02:50,358 --> 00:02:53,178
 The ERP system has $7,000,000 of that,
 
 55
-00:02:45,406 --> 00:02:47,646
+00:02:53,178 --> 00:02:55,418
 and the online store has the other three.
 
 56
-00:02:47,646 --> 00:02:51,226
+00:02:55,418 --> 00:02:58,998
 So when you put them together,
 it should come to the same ten.
 
 57
-00:02:51,746 --> 00:02:54,966
+00:02:59,518 --> 00:03:02,738
 And it comes to $9,800,000.
 
 58
-00:02:55,066 --> 00:02:57,146
+00:03:02,838 --> 00:03:04,918
 Look how small that is on the screen.
 
 59
-00:02:57,146 --> 00:03:00,746
+00:03:04,918 --> 00:03:08,518
 It's 2 percent, and nobody would
 ever notice it in a report.
 
 60
-00:03:01,006 --> 00:03:04,464
+00:03:08,778 --> 00:03:12,235
 But those sales belong to somebody,
 and for each of those customers,
 
 61
-00:03:04,464 --> 00:03:05,866
+00:03:12,235 --> 00:03:13,638
 the number is wrong.
 
 62
-00:03:05,966 --> 00:03:07,766
+00:03:13,738 --> 00:03:15,538
 So don't use any of it yet.
 
 63
-00:03:07,866 --> 00:03:09,826
+00:03:17,088 --> 00:03:19,048
 First find out what's missing.
 
 64
-00:03:09,826 --> 00:03:13,346
+00:03:19,048 --> 00:03:22,568
 The store's own records
 still have all $3,000,000.
 
 65
-00:03:13,486 --> 00:03:16,346
+00:03:22,708 --> 00:03:25,568
 We turned the dates around,
 we matched up the customers,
 
 66
-00:03:16,346 --> 00:03:19,306
+00:03:25,568 --> 00:03:28,528
 and only $2,800,000 came out.
 
 67
-00:03:19,306 --> 00:03:20,866
+00:03:28,528 --> 00:03:30,088
 So where would you look?
 
 68
-00:03:23,775 --> 00:03:25,595
+00:03:32,997 --> 00:03:34,817
 Look at the mapping table first.
 
 69
-00:03:25,595 --> 00:03:28,245
+00:03:34,817 --> 00:03:37,467
 The store's sales were matched
 to it with an inner join,
 
 70
-00:03:28,245 --> 00:03:31,315
+00:03:37,467 --> 00:03:40,537
 and you know what that does
 with a row that has no match.
 
 71
-00:03:31,315 --> 00:03:33,255
+00:03:40,537 --> 00:03:42,477
 It drops it, and it doesn't tell you.
 
 72
-00:03:33,355 --> 00:03:35,215
+00:03:42,577 --> 00:03:44,437
 So let's ask for those rows.
 
 73
-00:03:35,215 --> 00:03:37,015
+00:03:44,437 --> 00:03:46,237
 Start with the store's sales.
 
 74
-00:03:37,015 --> 00:03:39,375
+00:03:46,237 --> 00:03:48,597
 A left join keeps every one of them.
 
 75
-00:03:39,375 --> 00:03:42,895
+00:03:48,597 --> 00:03:52,117
 And then we ask for the ones where
 the mapping table has nothing.
 
 76
-00:03:42,895 --> 00:03:44,515
+00:03:52,117 --> 00:03:53,737
 Four customers come back.
 
 77
-00:03:44,515 --> 00:03:45,575
+00:03:53,737 --> 00:03:54,797
 Look at their numbers.
 
 78
-00:03:45,575 --> 00:03:47,255
+00:03:54,797 --> 00:03:56,477
 They're the last four to sign up,
 
 79
-00:03:47,255 --> 00:03:50,235
+00:03:56,477 --> 00:03:59,457
 and somebody built the mapping
 table before they did.
 
 80
-00:03:50,235 --> 00:03:54,015
+00:03:59,457 --> 00:04:03,237
 Their sales come to $200,000,
 which is all of it.
 
 81
-00:03:54,015 --> 00:03:57,055
+00:04:03,237 --> 00:04:06,277
 So you add those four to the
 table, you run it again,
 
 82
-00:03:57,055 --> 00:03:59,675
+00:04:06,277 --> 00:04:08,897
 and now the total is $10,000,000.
 
 83
-00:03:59,675 --> 00:04:01,626
+00:04:08,897 --> 00:04:10,848
 Then you can bring in the product costs,
 
 84
-00:04:01,626 --> 00:04:04,215
+00:04:10,848 --> 00:04:13,437
 and see how much Panda
 makes on each customer.
 
 85
-00:04:05,003 --> 00:04:08,543
+00:04:15,002 --> 00:04:18,542
 When two systems don't agree,
 there are five places to look.
 
 86
-00:04:08,543 --> 00:04:09,823
+00:04:18,542 --> 00:04:19,822
 We've seen two of them.
 
 87
-00:04:10,103 --> 00:04:12,583
+00:04:20,102 --> 00:04:22,582
 One is the format, like the dates.
 
 88
-00:04:12,583 --> 00:04:15,503
+00:04:22,582 --> 00:04:25,502
 Another is duplicates,
 like our 40 customers.
 
 89
-00:04:15,683 --> 00:04:17,483
+00:04:25,682 --> 00:04:27,482
 The data itself could be poor.
 
 90
-00:04:17,483 --> 00:04:21,263
+00:04:27,482 --> 00:04:31,262
 Or the timing's off, because the two
 lists were pulled on different days.
 
 91
-00:04:21,523 --> 00:04:23,703
+00:04:31,522 --> 00:04:33,702
 And the last one is the sneakiest.
 
 92
-00:04:23,843 --> 00:04:26,003
+00:04:33,842 --> 00:04:36,002
 Both systems have something called a sale,
 
 93
-00:04:26,003 --> 00:04:28,463
+00:04:36,002 --> 00:04:38,462
 but they don't mean the same thing by it.
 
 94
-00:04:28,663 --> 00:04:32,423
+00:04:38,662 --> 00:04:42,422
 Say that the store counts what the
 customer paid, with the sales tax.
 
 95
-00:04:32,603 --> 00:04:35,723
+00:04:42,602 --> 00:04:45,722
 The ledger doesn't, because
 the tax isn't Panda's money.
 
 96
-00:04:35,863 --> 00:04:39,703
+00:04:45,862 --> 00:04:49,702
 So now the total comes out too high,
 and nobody typed anything wrong.
 
 97
-00:04:40,466 --> 00:04:44,366
+00:04:51,261 --> 00:04:55,161
 Putting two systems together also
 shows you how good the data was.
 
 98
-00:04:44,466 --> 00:04:48,186
+00:04:55,261 --> 00:04:58,981
 Here's one customer record, and I've
 put something wrong on every line.
 
 99
-00:04:48,406 --> 00:04:51,946
+00:04:59,201 --> 00:05:02,741
 This customer is in the system a
 second time, under another number.
 
 100
-00:04:52,186 --> 00:04:53,526
+00:05:02,981 --> 00:05:04,321
 That's uniqueness.
 
 101
-00:04:53,666 --> 00:04:57,426
+00:05:04,461 --> 00:05:08,221
 The ZIP code is letters, so it doesn't
 follow the rule for a ZIP code.
 
 102
-00:04:57,426 --> 00:04:58,646
+00:05:08,221 --> 00:05:09,441
 That's validity.
 
 103
-00:04:58,646 --> 00:05:00,526
+00:05:09,441 --> 00:05:11,321
 The tax ID is blank.
 
 104
-00:05:00,526 --> 00:05:01,886
+00:05:11,321 --> 00:05:12,681
 That's completeness.
 
 105
-00:05:01,886 --> 00:05:04,906
+00:05:12,681 --> 00:05:15,701
 It's active here, and
 closed in the other system.
 
 106
-00:05:04,906 --> 00:05:06,246
+00:05:15,701 --> 00:05:17,041
 That's consistency.
 
 107
-00:05:06,506 --> 00:05:10,446
+00:05:17,301 --> 00:05:21,241
 The balance is from last Friday,
 and people use it every day.
 
 108
-00:05:10,446 --> 00:05:11,886
+00:05:21,241 --> 00:05:22,681
 That's timeliness.
 
 109
-00:05:11,886 --> 00:05:15,706
+00:05:22,681 --> 00:05:26,501
 And the terms say 30 days,
 but the contract says 60.
 
 110
-00:05:15,706 --> 00:05:16,946
+00:05:26,501 --> 00:05:27,741
 That's accuracy.
 
 111
-00:05:17,266 --> 00:05:19,206
+00:05:29,291 --> 00:05:31,231
 Two of those are easy to mix up.
 
 112
-00:05:19,466 --> 00:05:21,846
+00:05:31,491 --> 00:05:33,871
 Valid means that it follows the rules.
 
 113
-00:05:21,946 --> 00:05:23,886
+00:05:33,971 --> 00:05:35,911
 Accurate means that it's true.
 
 114
-00:05:23,886 --> 00:05:28,466
+00:05:35,911 --> 00:05:40,491
 A shipping date of February 30 isn't
 valid, because there's no such day.
 
 115
-00:05:28,586 --> 00:05:32,526
+00:05:40,611 --> 00:05:44,551
 February 3 is a perfectly good
 date, so the computer takes it.
 
 116
-00:05:32,526 --> 00:05:34,666
+00:05:44,551 --> 00:05:46,691
 But the truck left on the 13th.
 
 117
-00:05:34,666 --> 00:05:36,726
+00:05:46,691 --> 00:05:48,751
 So it's valid, and it's wrong.
 
 118
-00:05:36,926 --> 00:05:38,746
+00:05:48,951 --> 00:05:50,771
 Only the 13th is both.
 
 119
-00:05:38,846 --> 00:05:41,622
+00:05:50,871 --> 00:05:53,647
 And if both systems say the
 3rd, they're consistent,
 
 120
-00:05:41,622 --> 00:05:43,226
+00:05:53,647 --> 00:05:55,251
 and they're both wrong.
 
 121
-00:05:44,159 --> 00:05:48,339
+00:05:56,938 --> 00:06:01,118
 So before anybody uses the combined
 data, get the formats to match.
 
 122
-00:05:48,339 --> 00:05:51,319
+00:06:01,118 --> 00:06:04,098
 Make sure that every customer
 has a row in the mapping table.
 
 123
-00:05:51,499 --> 00:05:54,359
+00:06:04,278 --> 00:06:07,138
 And check that the total still
 agrees with the general ledger.
 
 124
-00:05:54,459 --> 00:05:56,559
+00:06:07,238 --> 00:06:09,338
 If it's too low, something was dropped.
 
 125
-00:05:56,559 --> 00:05:58,974
+00:06:09,338 --> 00:06:11,752
 If it's too high, something
 was counted twice,
 
 126
-00:05:58,974 --> 00:06:01,479
+00:06:11,752 --> 00:06:14,258
 or the two systems mean different things.
 
 127
-00:06:01,579 --> 00:06:05,139
+00:06:14,358 --> 00:06:17,918
 And remember that valid only
 means that it follows the rules.
 
 128
-00:06:06,013 --> 00:06:09,573
+00:06:19,495 --> 00:06:23,055
 Here's one about a single number
 that somebody typed into a system.
 
 129
-00:06:09,573 --> 00:06:11,633
+00:06:23,055 --> 00:06:25,115
 The system checked it, and let it through.
 
 130
-00:06:11,753 --> 00:06:15,153
+00:06:25,235 --> 00:06:28,635
 Ask yourself what the check was
 looking at, and what it couldn't know.
 
 131
-00:06:15,153 --> 00:06:17,153
+00:06:28,635 --> 00:06:30,635
 Stop the video here, and work it out.
 
 132
-00:06:26,034 --> 00:06:29,031
+00:06:39,516 --> 00:06:42,513
 The credit manager approved $8,000.
 
 133
-00:06:29,031 --> 00:06:31,371
+00:06:42,513 --> 00:06:44,853
 The clerk typed in $80,000.
 
 134
-00:06:31,371 --> 00:06:35,071
+00:06:44,853 --> 00:06:48,553
 So the number in the system isn't
 the real one, and that's accuracy.
 
 135
-00:06:35,191 --> 00:06:36,991
+00:06:48,673 --> 00:06:50,473
 Validity is the tempting one.
 
 136
-00:06:37,111 --> 00:06:41,419
+00:06:50,593 --> 00:06:54,901
 But the system takes anything
 from $1,000 to $100,000,
 
 137
-00:06:41,419 --> 00:06:44,011
+00:06:54,901 --> 00:06:57,493
 and $80,000 is in that range.
 
 138
-00:06:44,011 --> 00:06:45,091
+00:06:57,493 --> 00:06:58,573
 It's valid.
 
 139
-00:06:45,091 --> 00:06:47,411
+00:06:58,573 --> 00:07:00,893
 That's exactly why the
 check let it through.
 
 140
-00:06:47,511 --> 00:06:50,051
+00:07:00,993 --> 00:07:03,533
 Nothing's missing, so
 it isn't completeness.
 
 141
-00:06:50,051 --> 00:06:53,391
+00:07:03,533 --> 00:07:06,873
 And the limit was only recorded
 once, so it isn't uniqueness.
 
 142
-00:06:53,711 --> 00:06:57,512
+00:07:07,193 --> 00:07:10,994
 To catch this one, somebody has to
 compare what's in the system with what
 
 143
-00:06:57,512 --> 00:06:58,991
+00:07:10,994 --> 00:07:12,473
 the manager approved.
 
 144
-00:06:59,944 --> 00:07:04,224
+00:07:14,122 --> 00:07:18,402
 So when somebody puts two systems
 together for you, ask one thing first.
 
 145
-00:07:04,224 --> 00:07:06,544
+00:07:18,402 --> 00:07:20,722
 Does it still add up to
 what the ledger says?
 
 146
-00:07:06,544 --> 00:07:08,708
+00:07:20,722 --> 00:07:22,886
 The full chapter is free on cpabear.com,
 
 147
-00:07:08,708 --> 00:07:11,484
+00:07:22,886 --> 00:07:25,662
 along with practice
 questions on all of this.
 
 148
-00:07:11,584 --> 00:07:14,804
+00:07:25,762 --> 00:07:28,982
 In the next video, we'll work
 through a whole simulation together.
 
 149
-00:07:14,804 --> 00:07:18,064
+00:07:28,982 --> 00:07:32,242
 You'll get eight questions and
 eleven queries, and match them up.
 
 150
-00:07:18,064 --> 00:07:18,924
+00:07:32,242 --> 00:07:33,102
 See you there.

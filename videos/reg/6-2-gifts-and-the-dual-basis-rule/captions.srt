@@ -39,562 +39,562 @@ It's neither.
 Leo reports nothing at all.
 
 10
-00:00:35,369 --> 00:00:39,920
+00:00:36,759 --> 00:00:41,310
 In this video, you'll see why a gift
 can have two numbers for its basis,
 
 11
-00:00:39,920 --> 00:00:42,377
+00:00:41,310 --> 00:00:43,767
 and how to know which one to use.
 
 12
-00:00:43,077 --> 00:00:44,350
+00:00:45,317 --> 00:00:46,590
 Start with the easy one.
 
 13
-00:00:44,350 --> 00:00:47,550
+00:00:46,590 --> 00:00:49,790
 His aunt gives him some Panda stock, too.
 
 14
-00:00:47,550 --> 00:00:52,110
+00:00:49,790 --> 00:00:54,350
 She paid $20,000 for it,
 but this one went up.
 
 15
-00:00:52,110 --> 00:00:55,950
+00:00:54,350 --> 00:00:58,190
 On the day of the gift,
 it was worth $30,000.
 
 16
-00:00:55,950 --> 00:01:00,030
+00:00:58,190 --> 00:01:02,270
 Later, Leo sells it for $34,000.
 
 17
-00:01:00,030 --> 00:01:02,030
+00:01:02,270 --> 00:01:04,270
 So what's his basis?
 
 18
-00:01:02,190 --> 00:01:05,190
+00:01:04,430 --> 00:01:07,430
 When a gift is worth at
 least the donor's basis,
 
 19
-00:01:05,190 --> 00:01:07,390
+00:01:07,430 --> 00:01:09,630
 you just keep the donor's basis.
 
 20
-00:01:07,390 --> 00:01:11,710
+00:01:09,630 --> 00:01:13,950
 For Leo, that's $20,000,
 the same as his aunt's.
 
 21
-00:01:11,710 --> 00:01:14,190
+00:01:13,950 --> 00:01:16,430
 It's called a carryover basis.
 
 22
-00:01:14,350 --> 00:01:17,950
+00:01:16,590 --> 00:01:20,190
 So he has a gain of $14,000.
 
 23
-00:01:17,950 --> 00:01:19,630
+00:01:20,190 --> 00:01:21,870
 Look at where it came from.
 
 24
-00:01:19,630 --> 00:01:23,677
+00:01:21,870 --> 00:01:25,917
 $10,000 of it happened before
 Leo ever owned the stock,
 
 25
-00:01:23,677 --> 00:01:26,270
+00:01:25,917 --> 00:01:28,510
 and he still pays the tax on it.
 
 26
-00:01:26,270 --> 00:01:30,030
+00:01:28,510 --> 00:01:32,270
 And along with her basis,
 he gets her holding period.
 
 27
-00:01:30,030 --> 00:01:33,979
+00:01:32,270 --> 00:01:36,219
 His aunt had the stock for
 years, so the gain is long-term,
 
 28
-00:01:33,979 --> 00:01:36,683
+00:01:36,219 --> 00:01:38,923
 even if Leo sells it the next week.
 
 29
-00:01:37,383 --> 00:01:41,623
+00:01:40,473 --> 00:01:44,713
 There's one thing that can raise
 that basis, and it's gift tax.
 
 30
-00:01:41,623 --> 00:01:46,589
+00:01:44,713 --> 00:01:49,679
 Say that somebody gives away
 land that's worth $100,000,
 
 31
-00:01:46,589 --> 00:01:50,636
+00:01:49,679 --> 00:01:53,726
 and assume that the
 taxable gift is $80,000.
 
 32
-00:01:50,636 --> 00:01:57,090
+00:01:53,726 --> 00:02:00,180
 The donor's basis is $40,000,
 so the land grew by $60,000.
 
 33
-00:01:57,090 --> 00:02:00,930
+00:02:00,180 --> 00:02:04,020
 And the donor pays $16,000 of gift tax.
 
 34
-00:02:00,930 --> 00:02:04,223
+00:02:04,020 --> 00:02:07,313
 You don't add all of
 that tax to the basis.
 
 35
-00:02:04,223 --> 00:02:07,570
+00:02:07,313 --> 00:02:10,660
 You add only the part that
 belongs to the growth.
 
 36
-00:02:07,570 --> 00:02:15,223
+00:02:10,660 --> 00:02:18,313
 $60,000 is 75% of the taxable
 gift, so take 75% of the tax.
 
 37
-00:02:15,223 --> 00:02:17,383
+00:02:18,313 --> 00:02:20,473
 That's $12,000.
 
 38
-00:02:17,383 --> 00:02:22,451
+00:02:20,473 --> 00:02:25,541
 Add it to the donor's basis,
 and the new basis is $52,000.
 
 39
-00:02:23,151 --> 00:02:25,151
+00:02:27,091 --> 00:02:29,091
 Now the Kodiak stock.
 
 40
-00:02:25,151 --> 00:02:31,391
+00:02:29,091 --> 00:02:35,331
 His aunt paid $20,000, and it's worth
 $14,000 when she gives it to Leo.
 
 41
-00:02:31,551 --> 00:02:35,871
+00:02:35,491 --> 00:02:39,811
 So there's a loss of $6,000
 in it that she never took.
 
 42
-00:02:36,031 --> 00:02:37,803
+00:02:39,971 --> 00:02:41,743
 If Leo just kept her basis,
 
 43
-00:02:37,803 --> 00:02:41,311
+00:02:41,743 --> 00:02:45,251
 he could sell the stock and
 take that loss himself.
 
 44
-00:02:41,311 --> 00:02:43,711
+00:02:45,251 --> 00:02:47,651
 The tax law doesn't let you do that.
 
 45
-00:02:43,711 --> 00:02:46,751
+00:02:47,651 --> 00:02:50,931
 You can't give somebody else your loss.
 
 46
-00:02:46,751 --> 00:02:50,771
+00:02:52,481 --> 00:02:56,501
 So when a gift is worth less than
 the donor's basis, you wait,
 
 47
-00:02:50,771 --> 00:02:52,751
+00:02:56,501 --> 00:02:58,481
 and see what it sells for.
 
 48
-00:02:52,751 --> 00:02:55,391
+00:02:58,481 --> 00:03:01,121
 Picture every price on one line.
 
 49
-00:02:55,391 --> 00:02:59,871
+00:03:01,121 --> 00:03:05,601
 Here's the value on the day of the
 gift, and here's his aunt's basis.
 
 50
-00:02:59,871 --> 00:03:03,991
+00:03:05,601 --> 00:03:09,721
 If Leo sells for more than
 $20,000, he has a gain,
 
 51
-00:03:03,991 --> 00:03:06,271
+00:03:09,721 --> 00:03:12,001
 and he uses his aunt's basis.
 
 52
-00:03:06,271 --> 00:03:10,231
+00:03:12,001 --> 00:03:15,961
 If he sells for less than
 $14,000, he has a loss,
 
 53
-00:03:10,231 --> 00:03:13,151
+00:03:15,961 --> 00:03:18,881
 and he uses the value
 on the day of the gift.
 
 54
-00:03:13,151 --> 00:03:18,511
+00:03:18,881 --> 00:03:24,241
 And in between, neither number works,
 so there's no gain, and no loss.
 
 55
-00:03:18,511 --> 00:03:20,777
+00:03:24,241 --> 00:03:26,507
 That's the dual basis rule.
 
 56
-00:03:21,477 --> 00:03:23,629
+00:03:28,057 --> 00:03:30,209
 Let's try it with three prices.
 
 57
-00:03:23,629 --> 00:03:28,509
+00:03:30,209 --> 00:03:35,089
 The numbers are the same,
 $20,000 and $14,000.
 
 58
-00:03:28,669 --> 00:03:33,709
+00:03:35,249 --> 00:03:40,289
 What does Leo report if he
 sells the stock for $23,000?
 
 59
-00:03:33,709 --> 00:03:36,189
+00:03:40,289 --> 00:03:42,769
 What about $11,000?
 
 60
-00:03:36,349 --> 00:03:39,549
+00:03:42,929 --> 00:03:46,129
 And what about $17,000?
 
 61
-00:03:39,709 --> 00:03:42,296
+00:03:46,289 --> 00:03:48,876
 Stop the video here, and work it out.
 
 62
-00:03:50,996 --> 00:03:56,424
+00:03:57,576 --> 00:04:03,004
 $23,000 is above his aunt's
 basis, so it's a gain.
 
 63
-00:03:56,424 --> 00:04:01,224
+00:04:03,004 --> 00:04:07,804
 Use her $20,000, and the gain is $3,000.
 
 64
-00:04:01,224 --> 00:04:06,984
+00:04:07,804 --> 00:04:13,564
 $11,000 is below the value on the
 day of the gift, so it's a loss.
 
 65
-00:04:06,984 --> 00:04:11,704
+00:04:13,564 --> 00:04:18,284
 Use the $14,000, and the loss is $3,000.
 
 66
-00:04:11,704 --> 00:04:15,624
+00:04:18,284 --> 00:04:22,204
 Leo gets to take only what the
 stock lost while he owned it.
 
 67
-00:04:15,624 --> 00:04:20,904
+00:04:22,204 --> 00:04:27,404
 And $17,000 is in between,
 so he reports nothing.
 
 68
-00:04:20,904 --> 00:04:22,344
+00:04:28,954 --> 00:04:30,394
 Do you want to see why?
 
 69
-00:04:22,344 --> 00:04:23,864
+00:04:30,394 --> 00:04:31,914
 Try it both ways.
 
 70
-00:04:23,864 --> 00:04:27,704
+00:04:31,914 --> 00:04:35,754
 Use his aunt's $20,000,
 and you get a loss.
 
 71
-00:04:27,704 --> 00:04:31,784
+00:04:35,754 --> 00:04:39,834
 But for a loss, you have to use $14,000.
 
 72
-00:04:31,784 --> 00:04:35,784
+00:04:39,834 --> 00:04:43,834
 So use $14,000, and now it's a gain.
 
 73
-00:04:35,784 --> 00:04:39,504
+00:04:43,834 --> 00:04:47,554
 But for a gain, you have to use $20,000.
 
 74
-00:04:39,504 --> 00:04:43,635
+00:04:47,554 --> 00:04:51,685
 You'd go around in circles,
 so the answer is zero.
 
 75
-00:04:44,335 --> 00:04:47,215
+00:04:53,235 --> 00:04:56,115
 The exam likes to ask one more thing.
 
 76
-00:04:47,215 --> 00:04:50,095
+00:04:56,115 --> 00:04:58,995
 Is it long-term, or short-term?
 
 77
-00:04:50,255 --> 00:04:56,095
+00:04:59,155 --> 00:05:04,995
 It's long-term after more than one
 year, so when does Leo's time start?
 
 78
-00:04:56,095 --> 00:04:58,815
+00:05:04,995 --> 00:05:07,715
 The holding period follows the basis.
 
 79
-00:04:58,815 --> 00:05:01,455
+00:05:07,715 --> 00:05:10,355
 His aunt bought the stock in Year 1.
 
 80
-00:05:01,455 --> 00:05:06,069
+00:05:10,355 --> 00:05:14,969
 She gave it to him in October of
 Year 9, and he sells it in March,
 
 81
-00:05:06,069 --> 00:05:07,695
+00:05:14,969 --> 00:05:16,595
 five months later.
 
 82
-00:05:07,695 --> 00:05:12,815
+00:05:16,595 --> 00:05:21,715
 If he has a gain, he's using her
 basis, so he gets her years, too.
 
 83
-00:05:12,815 --> 00:05:14,735
+00:05:21,715 --> 00:05:23,635
 It's a long-term gain.
 
 84
-00:05:14,735 --> 00:05:19,185
+00:05:23,635 --> 00:05:28,085
 If he has a loss, he's using the
 value on the day of the gift,
 
 85
-00:05:19,185 --> 00:05:21,495
+00:05:28,085 --> 00:05:30,395
 so his time starts on that day.
 
 86
-00:05:21,495 --> 00:05:23,440
+00:05:30,395 --> 00:05:32,340
 Five months is short-term.
 
 87
-00:05:24,140 --> 00:05:26,090
+00:05:33,890 --> 00:05:35,840
 And here's the exception.
 
 88
-00:05:26,090 --> 00:05:28,570
+00:05:35,840 --> 00:05:38,320
 None of this works between spouses.
 
 89
-00:05:29,130 --> 00:05:35,770
+00:05:38,880 --> 00:05:45,520
 Ben has some stock with a basis of
 $50,000, and it's worth $35,000.
 
 90
-00:05:35,770 --> 00:05:40,890
+00:05:45,520 --> 00:05:50,640
 Suppose that he gives it away,
 and it's sold later for $32,000.
 
 91
-00:05:40,890 --> 00:05:42,250
+00:05:50,640 --> 00:05:52,000
 What's the basis?
 
 92
-00:05:42,730 --> 00:05:46,650
+00:05:52,480 --> 00:05:56,400
 If Ben gave it to his son,
 that's an ordinary gift.
 
 93
-00:05:46,650 --> 00:05:52,530
+00:05:56,400 --> 00:06:02,280
 For a loss, the son uses the value
 on the day of the gift, $35,000.
 
 94
-00:05:52,530 --> 00:05:55,530
+00:06:02,280 --> 00:06:05,280
 So he has a loss of $3,000.
 
 95
-00:05:55,850 --> 00:05:59,778
+00:06:05,600 --> 00:06:09,528
 But if it goes to Ben's
 wife, she takes his $50,000,
 
 96
-00:05:59,778 --> 00:06:02,010
+00:06:09,528 --> 00:06:11,760
 whatever the stock is worth.
 
 97
-00:06:02,010 --> 00:06:06,330
+00:06:11,760 --> 00:06:16,080
 So she gets the whole loss, $18,000.
 
 98
-00:06:06,330 --> 00:06:09,106
+00:06:16,080 --> 00:06:18,856
 That's true even if she pays him for it,
 
 99
-00:06:09,106 --> 00:06:12,890
+00:06:18,856 --> 00:06:22,640
 and Ben has no gain or loss
 when he hands it over.
 
 100
-00:06:12,890 --> 00:06:17,501
+00:06:22,640 --> 00:06:27,251
 It's the same for a former spouse, when
 the transfer is part of a divorce.
 
 101
-00:06:18,201 --> 00:06:19,953
+00:06:28,801 --> 00:06:30,553
 Here it is on one screen.
 
 102
-00:06:19,953 --> 00:06:24,464
+00:06:30,553 --> 00:06:35,064
 If the gift is worth at least the
 donor's basis, keep that basis,
 
 103
-00:06:24,464 --> 00:06:28,513
+00:06:35,064 --> 00:06:39,113
 and add some of the gift
 tax, if the donor paid any.
 
 104
-00:06:28,513 --> 00:06:31,313
+00:06:39,113 --> 00:06:41,913
 If it's worth less, look at the sale.
 
 105
-00:06:31,313 --> 00:06:35,313
+00:06:41,913 --> 00:06:45,913
 Sold above the donor's basis,
 use the donor's basis.
 
 106
-00:06:35,313 --> 00:06:39,553
+00:06:45,913 --> 00:06:50,153
 Sold below the value on the day
 of the gift, use that value.
 
 107
-00:06:39,553 --> 00:06:42,513
+00:06:50,153 --> 00:06:53,113
 Sold in between, there's
 nothing to report.
 
 108
-00:06:42,513 --> 00:06:46,433
+00:06:53,113 --> 00:06:57,033
 And from a spouse, it's
 always the spouse's basis.
 
 109
-00:06:46,433 --> 00:06:49,721
+00:06:57,033 --> 00:07:00,321
 Then let the holding
 period follow the basis.
 
 110
-00:06:50,421 --> 00:06:52,410
+00:07:01,871 --> 00:07:03,860
 Now you try one from the book.
 
 111
-00:06:52,410 --> 00:06:57,370
+00:07:03,860 --> 00:07:08,820
 Sarah gets some stock from her uncle,
 and sells it a few months later.
 
 112
-00:06:57,370 --> 00:07:00,426
+00:07:08,820 --> 00:07:11,876
 You need two things:
 the amount of her gain,
 
 113
-00:07:00,426 --> 00:07:03,610
+00:07:11,876 --> 00:07:15,060
 and whether it's long-term or short-term.
 
 114
-00:07:03,770 --> 00:07:06,221
+00:07:15,220 --> 00:07:17,671
 Stop the video here, and work it out.
 
 115
-00:07:14,921 --> 00:07:19,163
+00:07:26,371 --> 00:07:30,613
 The stock was worth $32,000
 on the day of the gift,
 
 116
-00:07:19,163 --> 00:07:22,803
+00:07:30,613 --> 00:07:34,253
 and that's less than her uncle's $50,000.
 
 117
-00:07:22,803 --> 00:07:26,323
+00:07:34,253 --> 00:07:37,773
 So there are two numbers,
 and you look at the price.
 
 118
-00:07:26,323 --> 00:07:29,443
+00:07:37,773 --> 00:07:40,893
 She sold for $56,000.
 
 119
-00:07:29,443 --> 00:07:35,043
+00:07:40,893 --> 00:07:46,493
 That's above both of them, so it's a
 gain, and she uses her uncle's basis.
 
 120
-00:07:35,043 --> 00:07:40,443
+00:07:46,493 --> 00:07:51,893
 $56,000 less $50,000 is $6,000.
 
 121
-00:07:40,443 --> 00:07:45,723
+00:07:51,893 --> 00:07:57,173
 And with his basis, she gets his
 holding period, which started in 2019.
 
 122
-00:07:45,723 --> 00:07:50,163
+00:07:57,173 --> 00:08:01,613
 So it's long-term, even though she
 had the stock for only five months.
 
 123
-00:07:50,163 --> 00:07:52,307
+00:08:01,613 --> 00:08:03,757
 The second answer gets the amount,
 
 124
-00:07:52,307 --> 00:07:55,363
+00:08:03,757 --> 00:08:06,813
 but it starts her time
 on the day of the gift.
 
 125
-00:07:55,363 --> 00:08:01,523
+00:08:06,813 --> 00:08:12,973
 $24,000 uses the value on the day of
 the gift, and that's only for a loss.
 
 126
-00:08:01,523 --> 00:08:06,763
+00:08:12,973 --> 00:08:18,213
 And the last one uses both of the rules
 for a loss, on a sale with a gain.
 
 127
-00:08:07,463 --> 00:08:11,992
+00:08:19,763 --> 00:08:24,292
 So before you subtract anything,
 ask what the gift was worth,
 
 128
-00:08:11,992 --> 00:08:14,663
+00:08:24,292 --> 00:08:26,963
 and then ask what it sold for.
 
 129
-00:08:14,663 --> 00:08:19,326
+00:08:26,963 --> 00:08:31,626
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 130
-00:08:19,326 --> 00:08:23,063
+00:08:31,626 --> 00:08:35,363
 and a simulation with gifts
 from an aunt and an uncle.
 
 131
-00:08:23,063 --> 00:08:26,999
+00:08:35,363 --> 00:08:39,299
 In the next video, the property
 comes from somebody who died,
 
 132
-00:08:26,999 --> 00:08:29,143
+00:08:39,299 --> 00:08:41,443
 and all of these rules change.
 
 133
-00:08:29,143 --> 00:08:30,222
+00:08:41,443 --> 00:08:42,522
 See you there.

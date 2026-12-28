@@ -46,627 +46,627 @@ and it's been counting
 the $4,000 ever since.
 
 12
-00:00:32,387 --> 00:00:35,396
+00:00:33,777 --> 00:00:36,786
 In this video, you'll see what
 ties one table to another,
 
 13
-00:00:35,396 --> 00:00:37,507
+00:00:36,786 --> 00:00:38,897
 and why nothing stopped this one.
 
 14
-00:00:38,374 --> 00:00:40,414
+00:00:40,479 --> 00:00:42,519
 Let's start with how
 it's supposed to work.
 
 15
-00:00:40,534 --> 00:00:44,274
+00:00:42,639 --> 00:00:46,379
 A table holds one kind of thing,
 and this one is customers.
 
 16
-00:00:44,494 --> 00:00:47,454
+00:00:46,599 --> 00:00:49,559
 Each row is one customer,
 and that's called a record.
 
 17
-00:00:47,594 --> 00:00:50,974
+00:00:49,699 --> 00:00:53,079
 Each column is one fact about
 them, and that's a field.
 
 18
-00:00:51,194 --> 00:00:55,614
+00:00:53,299 --> 00:00:57,719
 Now, the database needs a way to
 point at one row and nobody else's.
 
 19
-00:00:55,614 --> 00:00:57,054
+00:00:57,719 --> 00:00:59,159
 You can't use the name.
 
 20
-00:00:57,194 --> 00:01:00,954
+00:00:59,299 --> 00:01:03,059
 Two stores could have the same name,
 and a store can change its name.
 
 21
-00:01:00,954 --> 00:01:03,114
+00:01:03,059 --> 00:01:05,219
 So every customer gets a number.
 
 22
-00:01:03,114 --> 00:01:05,734
+00:01:05,219 --> 00:01:07,839
 It's never blank, and
 it's never used twice.
 
 23
-00:01:05,734 --> 00:01:07,194
+00:01:07,839 --> 00:01:09,299
 That's the primary key.
 
 24
-00:01:07,454 --> 00:01:09,314
+00:01:10,849 --> 00:01:12,709
 What if one was used twice?
 
 25
-00:01:09,314 --> 00:01:12,594
+00:01:12,709 --> 00:01:15,989
 Say there are two invoices numbered 5003.
 
 26
-00:01:12,594 --> 00:01:17,334
+00:01:15,989 --> 00:01:20,729
 A payment for $2,000 comes
 in, and all it says is 5003.
 
 27
-00:01:17,334 --> 00:01:18,754
+00:01:20,729 --> 00:01:22,149
 Which one do you take it off?
 
 28
-00:01:18,854 --> 00:01:21,454
+00:01:22,249 --> 00:01:24,849
 You can't tell, and
 neither can the database.
 
 29
-00:01:22,333 --> 00:01:23,773
+00:01:26,453 --> 00:01:27,893
 Now look at the invoices.
 
 30
-00:01:23,773 --> 00:01:25,733
+00:01:27,893 --> 00:01:29,853
 Here are five of Bear's eight.
 
 31
-00:01:25,733 --> 00:01:28,733
+00:01:29,853 --> 00:01:32,853
 Each one has its own number,
 and that's its primary key.
 
 32
-00:01:28,733 --> 00:01:30,973
+00:01:32,853 --> 00:01:35,093
 But it has a customer's number, too.
 
 33
-00:01:30,973 --> 00:01:33,393
+00:01:35,093 --> 00:01:37,513
 It doesn't have the
 customer's name or address.
 
 34
-00:01:33,393 --> 00:01:35,933
+00:01:37,513 --> 00:01:40,053
 It just says, go look in the other table.
 
 35
-00:01:36,073 --> 00:01:38,013
+00:01:40,193 --> 00:01:42,133
 That's called a foreign key.
 
 36
-00:01:38,013 --> 00:01:41,233
+00:01:42,133 --> 00:01:45,353
 It's the primary key of one
 table, sitting in another.
 
 37
-00:01:41,233 --> 00:01:44,413
+00:01:45,353 --> 00:01:48,533
 So invoice 5001 goes to Polar.
 
 38
-00:01:44,413 --> 00:01:46,533
+00:01:48,533 --> 00:01:50,653
 5002 goes to Grizzly.
 
 39
-00:01:46,533 --> 00:01:49,033
+00:01:50,653 --> 00:01:53,153
 And 5003 goes back to Polar.
 
 40
-00:01:49,133 --> 00:01:52,513
+00:01:53,253 --> 00:01:56,633
 So Polar's number is in here
 twice, and that's fine.
 
 41
-00:01:52,513 --> 00:01:56,093
+00:01:56,633 --> 00:02:00,213
 A primary key can't repeat,
 but a foreign key can.
 
 42
-00:01:56,413 --> 00:02:00,573
+00:02:00,533 --> 00:02:04,693
 One customer has many invoices,
 so that's called one-to-many.
 
 43
-00:02:00,573 --> 00:02:02,133
+00:02:04,693 --> 00:02:06,253
 This one goes to Kodiak.
 
 44
-00:02:02,133 --> 00:02:06,253
+00:02:06,253 --> 00:02:10,373
 And 5007 goes to 199, and
 there's nobody there.
 
 45
-00:02:06,253 --> 00:02:07,733
+00:02:10,373 --> 00:02:11,873
 That's called an orphan.
 
 46
-00:02:07,733 --> 00:02:09,273
+00:02:13,623 --> 00:02:15,163
 And look at what it costs you.
 
 47
-00:02:09,273 --> 00:02:11,833
+00:02:15,163 --> 00:02:17,723
 There's no credit limit to
 check the sale against.
 
 48
-00:02:11,833 --> 00:02:13,593
+00:02:17,723 --> 00:02:19,483
 There's no address for the bill.
 
 49
-00:02:13,593 --> 00:02:16,810
+00:02:19,483 --> 00:02:22,700
 And if a report puts the customer's
 name next to each invoice,
 
 50
-00:02:16,810 --> 00:02:18,793
+00:02:22,700 --> 00:02:24,683
 this one can drop right off it.
 
 51
-00:02:19,599 --> 00:02:21,879
+00:02:26,293 --> 00:02:28,573
 Sometimes one number isn't enough.
 
 52
-00:02:21,879 --> 00:02:24,199
+00:02:28,573 --> 00:02:30,893
 An invoice can have
 several products on it.
 
 53
-00:02:24,199 --> 00:02:26,659
+00:02:30,893 --> 00:02:33,353
 And a product can be on many invoices.
 
 54
-00:02:26,659 --> 00:02:28,139
+00:02:33,353 --> 00:02:34,833
 That's many-to-many.
 
 55
-00:02:28,139 --> 00:02:31,199
+00:02:34,833 --> 00:02:37,893
 So where do you write down
 that Polar bought 20 tents?
 
 56
-00:02:31,199 --> 00:02:35,359
+00:02:37,893 --> 00:02:42,053
 You add a table in between, with a
 row for each product on each invoice.
 
 57
-00:02:35,459 --> 00:02:36,699
+00:02:42,153 --> 00:02:43,393
 Look at the first number.
 
 58
-00:02:36,819 --> 00:02:41,859
+00:02:43,513 --> 00:02:48,553
 5001 is there twice, because that
 invoice has tents and stoves.
 
 59
-00:02:41,859 --> 00:02:44,979
+00:02:48,553 --> 00:02:51,673
 And tents are there twice,
 because two invoices have them.
 
 60
-00:02:45,179 --> 00:02:47,119
+00:02:51,873 --> 00:02:53,813
 So neither one can be the key.
 
 61
-00:02:47,239 --> 00:02:51,239
+00:02:53,933 --> 00:02:57,933
 But there's only one row
 for tents on invoice 5001.
 
 62
-00:02:51,239 --> 00:02:55,459
+00:02:57,933 --> 00:03:02,153
 When it takes two or more fields to
 name a row, that's a composite key.
 
 63
-00:02:55,459 --> 00:02:58,999
+00:03:02,153 --> 00:03:05,693
 And a table that sits between
 two others is a junction table.
 
 64
-00:02:59,841 --> 00:03:02,961
+00:03:07,245 --> 00:03:10,365
 Give the database a few rules,
 and it can turn things away.
 
 65
-00:03:03,081 --> 00:03:07,001
+00:03:10,485 --> 00:03:14,405
 Try to save a second invoice
 5003, and it says no.
 
 66
-00:03:07,001 --> 00:03:08,201
+00:03:14,405 --> 00:03:15,605
 There's one already.
 
 67
-00:03:08,201 --> 00:03:09,881
+00:03:15,605 --> 00:03:17,285
 That's entity integrity.
 
 68
-00:03:10,101 --> 00:03:13,941
+00:03:17,505 --> 00:03:21,345
 Try to save an invoice for
 customer 199, and it says no.
 
 69
-00:03:13,941 --> 00:03:15,001
+00:03:21,345 --> 00:03:22,405
 There's nobody there.
 
 70
-00:03:15,001 --> 00:03:16,881
+00:03:22,405 --> 00:03:24,285
 That's referential integrity.
 
 71
-00:03:16,881 --> 00:03:18,961
+00:03:24,285 --> 00:03:26,365
 It's the one that should've
 caught our invoice.
 
 72
-00:03:18,961 --> 00:03:22,527
+00:03:26,365 --> 00:03:29,931
 And if somebody types Pd instead
 of the word paid, it says no,
 
 73
-00:03:22,527 --> 00:03:24,701
+00:03:29,931 --> 00:03:32,105
 because that's not on the list.
 
 74
-00:03:24,701 --> 00:03:26,401
+00:03:32,105 --> 00:03:33,805
 That's domain integrity.
 
 75
-00:03:26,601 --> 00:03:28,661
+00:03:34,005 --> 00:03:36,065
 Now, what if the customer's
 just left empty?
 
 76
-00:03:28,661 --> 00:03:31,361
+00:03:36,065 --> 00:03:38,765
 That's called null, and
 it's up to the company.
 
 77
-00:03:31,361 --> 00:03:34,401
+00:03:38,765 --> 00:03:41,805
 Some sales don't need a
 customer, so you can allow it.
 
 78
-00:03:34,401 --> 00:03:36,681
+00:03:41,805 --> 00:03:44,085
 A null doesn't point to the wrong place.
 
 79
-00:03:36,681 --> 00:03:38,241
+00:03:44,085 --> 00:03:45,645
 It doesn't point anywhere.
 
 80
-00:03:39,202 --> 00:03:41,702
+00:03:47,254 --> 00:03:49,754
 So how did 5007 get in?
 
 81
-00:03:41,922 --> 00:03:43,042
+00:03:49,974 --> 00:03:51,094
 Bear has that rule.
 
 82
-00:03:43,042 --> 00:03:44,902
+00:03:51,094 --> 00:03:52,954
 If you're typing an invoice on the screen,
 
 83
-00:03:44,902 --> 00:03:47,442
+00:03:52,954 --> 00:03:55,494
 and you put in 199, it stops you.
 
 84
-00:03:47,622 --> 00:03:50,562
+00:03:55,674 --> 00:03:58,614
 But say that 5007 came in from a file.
 
 85
-00:03:50,562 --> 00:03:53,582
+00:03:58,614 --> 00:04:01,634
 Somebody turned the rule off,
 so the file would load faster.
 
 86
-00:03:53,682 --> 00:03:56,882
+00:04:01,734 --> 00:04:04,874
 Then they turned it back on, and
 nobody looked at what got in.
 
 87
-00:03:56,882 --> 00:04:00,142
+00:04:06,424 --> 00:04:09,684
 So if you're the auditor, it's not
 enough to see that there's a rule.
 
 88
-00:04:00,142 --> 00:04:03,142
+00:04:09,684 --> 00:04:12,684
 You ask if it's turned on,
 and if it's ever been off.
 
 89
-00:04:03,142 --> 00:04:04,742
+00:04:12,684 --> 00:04:14,284
 And then you test the rows.
 
 90
-00:04:04,742 --> 00:04:08,282
+00:04:14,284 --> 00:04:17,824
 Is there any invoice whose customer
 isn't in the customer table?
 
 91
-00:04:08,282 --> 00:04:09,842
+00:04:17,824 --> 00:04:19,384
 Bear has eight invoices.
 
 92
-00:04:09,842 --> 00:04:12,591
+00:04:19,384 --> 00:04:22,132
 Seven of them pass, and you've
 already met the other one.
 
 93
-00:04:13,318 --> 00:04:14,938
+00:04:23,709 --> 00:04:25,329
 There's another way to make an orphan.
 
 94
-00:04:15,177 --> 00:04:17,138
+00:04:25,569 --> 00:04:27,529
 Somebody could delete the customer.
 
 95
-00:04:17,358 --> 00:04:23,758
+00:04:27,749 --> 00:04:34,149
 Polar has two invoices, for $30,000,
 and it still owes $18,000 of that.
 
 96
-00:04:24,018 --> 00:04:26,997
+00:04:34,409 --> 00:04:37,389
 So if you delete Polar, what
 should happen to those two?
 
 97
-00:04:27,278 --> 00:04:29,157
+00:04:38,939 --> 00:04:40,819
 You get to decide that ahead of time.
 
 98
-00:04:29,318 --> 00:04:31,677
+00:04:40,979 --> 00:04:43,339
 The database could delete
 the invoices, too.
 
 99
-00:04:31,858 --> 00:04:33,948
+00:04:43,519 --> 00:04:45,610
 But then $30,000 of sales is gone,
 
 100
-00:04:33,948 --> 00:04:36,857
+00:04:45,610 --> 00:04:48,519
 and nobody can see that it was ever there.
 
 101
-00:04:37,138 --> 00:04:39,377
+00:04:48,799 --> 00:04:51,039
 It could leave them,
 with the customer blank.
 
 102
-00:04:39,518 --> 00:04:43,638
+00:04:51,179 --> 00:04:55,299
 But then somebody owes you
 $18,000, and you don't know who.
 
 103
-00:04:44,097 --> 00:04:45,578
+00:04:55,759 --> 00:04:57,239
 Or it could refuse.
 
 104
-00:04:45,818 --> 00:04:47,198
+00:04:57,479 --> 00:04:58,859
 That's the one you want.
 
 105
-00:04:47,398 --> 00:04:49,798
+00:04:59,059 --> 00:05:01,459
 You don't delete a
 customer who has invoices.
 
 106
-00:04:49,798 --> 00:04:53,057
+00:05:01,459 --> 00:05:04,719
 You mark them inactive, and
 the history stays where it is.
 
 107
-00:04:53,947 --> 00:04:56,227
+00:05:06,285 --> 00:05:08,565
 And here's something that
 a good key won't catch.
 
 108
-00:04:56,227 --> 00:04:58,667
+00:05:08,565 --> 00:05:11,005
 This is Polar, customer 101.
 
 109
-00:04:58,667 --> 00:05:01,747
+00:05:11,005 --> 00:05:14,085
 Now say that somebody
 sets it up again, as 106.
 
 110
-00:05:01,887 --> 00:05:05,887
+00:05:14,225 --> 00:05:18,225
 Neither number's blank, and neither
 one repeats, so the database is happy.
 
 111
-00:05:05,887 --> 00:05:09,307
+00:05:18,225 --> 00:05:21,645
 But now Polar can owe you twice
 as much as you meant to allow.
 
 112
-00:05:09,307 --> 00:05:10,788
+00:05:21,645 --> 00:05:23,127
 The system made those numbers up,
 
 113
-00:05:10,788 --> 00:05:13,327
+00:05:23,127 --> 00:05:25,665
 so they can't tell you that
 it's the same company.
 
 114
-00:05:13,327 --> 00:05:14,687
+00:05:25,665 --> 00:05:27,025
 That's a surrogate key.
 
 115
-00:05:14,687 --> 00:05:17,507
+00:05:27,025 --> 00:05:29,845
 The tax ID can, because
 it comes from outside.
 
 116
-00:05:17,507 --> 00:05:18,927
+00:05:29,845 --> 00:05:31,265
 That's a natural key.
 
 117
-00:05:18,927 --> 00:05:21,867
+00:05:31,265 --> 00:05:34,205
 And since you could've used it as
 the key, it's an alternate key.
 
 118
-00:05:21,867 --> 00:05:23,607
+00:05:34,205 --> 00:05:35,945
 So you add one more rule.
 
 119
-00:05:23,607 --> 00:05:26,287
+00:05:35,945 --> 00:05:38,625
 No two customers can have the same tax ID.
 
 120
-00:05:27,212 --> 00:05:28,712
+00:05:40,218 --> 00:05:41,718
 So here's what to look for.
 
 121
-00:05:28,712 --> 00:05:31,972
+00:05:41,718 --> 00:05:44,978
 A primary key names one
 row, so it can't repeat.
 
 122
-00:05:31,972 --> 00:05:34,645
+00:05:44,978 --> 00:05:47,652
 A foreign key points to
 a row in another table,
 
 123
-00:05:34,645 --> 00:05:36,772
+00:05:47,652 --> 00:05:49,778
 and it can repeat all it wants.
 
 124
-00:05:36,872 --> 00:05:39,712
+00:05:49,878 --> 00:05:52,718
 Sometimes it takes more than
 one field to name a row.
 
 125
-00:05:39,712 --> 00:05:42,272
+00:05:52,718 --> 00:05:55,278
 And an orphan points to
 somebody who isn't there.
 
 126
-00:05:42,272 --> 00:05:44,232
+00:05:55,278 --> 00:05:57,238
 To find one, don't read the rule.
 
 127
-00:05:44,232 --> 00:05:45,372
+00:05:57,238 --> 00:05:58,378
 Test the rows.
 
 128
-00:05:46,268 --> 00:05:47,988
+00:05:59,964 --> 00:06:01,684
 Now you try one, from the chapter.
 
 129
-00:05:47,988 --> 00:05:49,818
+00:06:01,684 --> 00:06:03,513
 This time, it's Polar's own orders,
 
 130
-00:05:49,818 --> 00:05:53,368
+00:06:03,513 --> 00:06:07,064
 and Polar has decided that some
 of them don't need a customer.
 
 131
-00:05:53,568 --> 00:05:55,268
+00:06:07,264 --> 00:06:08,964
 One thing on the list breaks the rule.
 
 132
-00:05:55,268 --> 00:05:57,348
+00:06:08,964 --> 00:06:11,044
 Stop the video here, and work it out.
 
 133
-00:06:06,302 --> 00:06:09,242
+00:06:19,998 --> 00:06:22,938
 Follow each number, and see if
 there's somebody at the end of it.
 
 134
-00:06:09,242 --> 00:06:13,622
+00:06:22,938 --> 00:06:27,318
 An order whose customer number matches
 no customer record is an orphan.
 
 135
-00:06:13,622 --> 00:06:14,742
+00:06:27,318 --> 00:06:28,438
 That's your answer.
 
 136
-00:06:14,742 --> 00:06:16,962
+00:06:28,438 --> 00:06:30,658
 The customer with no orders is fine.
 
 137
-00:06:16,962 --> 00:06:18,762
+00:06:30,658 --> 00:06:32,458
 The rule only goes one way.
 
 138
-00:06:18,922 --> 00:06:22,502
+00:06:32,618 --> 00:06:36,198
 An order needs its customer, but
 a customer doesn't need an order.
 
 139
-00:06:22,682 --> 00:06:26,622
+00:06:36,378 --> 00:06:40,318
 The walk-in sale has a null there,
 and Polar has decided to allow that.
 
 140
-00:06:26,822 --> 00:06:28,762
+00:06:40,518 --> 00:06:42,458
 It isn't pointing to the wrong customer.
 
 141
-00:06:28,762 --> 00:06:30,102
+00:06:42,458 --> 00:06:43,798
 It isn't pointing at all.
 
 142
-00:06:30,262 --> 00:06:32,902
+00:06:43,958 --> 00:06:46,598
 And 40 orders with the
 same customer number?
 
 143
-00:06:32,902 --> 00:06:34,462
+00:06:46,598 --> 00:06:48,158
 That's just a good customer.
 
 144
-00:06:35,326 --> 00:06:38,348
+00:06:49,765 --> 00:06:52,787
 So the primary key names the row,
 the foreign key points to it,
 
 145
-00:06:38,348 --> 00:06:40,866
+00:06:52,787 --> 00:06:55,305
 and somebody has to
 check that it got there.
 
 146
-00:06:40,866 --> 00:06:43,221
+00:06:55,305 --> 00:06:57,660
 The full chapter is free on cpabear.com,
 
 147
-00:06:43,221 --> 00:06:46,266
+00:06:57,660 --> 00:07:00,705
 along with practice
 questions on all of this.
 
 148
-00:06:46,266 --> 00:06:49,733
+00:07:00,705 --> 00:07:04,173
 In the next video, we'll go back to
 the spreadsheet that Bear used before
 
 149
-00:06:49,733 --> 00:06:53,226
+00:07:04,173 --> 00:07:07,665
 it had tables, where one customer
 has two different credit limits.
 
 150
-00:06:53,226 --> 00:06:54,026
+00:07:07,665 --> 00:07:08,465
 See you there.

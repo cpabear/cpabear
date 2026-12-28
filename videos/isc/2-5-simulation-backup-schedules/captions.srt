@@ -31,638 +31,638 @@ You're the IT auditor, and there's
 a third schedule on the table, too.
 
 8
-00:00:22,373 --> 00:00:24,033
+00:00:23,763 --> 00:00:25,423
 Let's work the whole simulation.
 
 9
-00:00:24,033 --> 00:00:26,238
+00:00:25,423 --> 00:00:27,628
 We'll lose the database
 on a Saturday night,
 
 10
-00:00:26,238 --> 00:00:28,247
+00:00:27,628 --> 00:00:29,637
 see which schedule is safe on any night,
 
 11
-00:00:28,247 --> 00:00:30,853
+00:00:29,637 --> 00:00:32,243
 and then let ransomware
 into the server room.
 
 12
-00:00:31,653 --> 00:00:35,133
+00:00:33,821 --> 00:00:37,301
 Here it is in our practice exam view,
 and the link's below the video.
 
 13
-00:00:35,133 --> 00:00:36,513
+00:00:37,301 --> 00:00:38,681
 There are three exhibits.
 
 14
-00:00:36,513 --> 00:00:38,815
+00:00:38,681 --> 00:00:40,983
 Click one, and it opens beside the task,
 
 15
-00:00:38,815 --> 00:00:41,573
+00:00:40,983 --> 00:00:43,741
 so you can read and type at the same time.
 
 16
-00:00:41,753 --> 00:00:43,199
+00:00:43,921 --> 00:00:45,366
 Part 1 wants six numbers,
 
 17
-00:00:43,199 --> 00:00:46,873
+00:00:45,366 --> 00:00:49,041
 three for today's schedule and
 three for the proposed one.
 
 18
-00:00:46,873 --> 00:00:51,033
+00:00:49,041 --> 00:00:53,201
 Parts 2 and 3 are below that, and
 you pick those answers from lists.
 
 19
-00:00:51,934 --> 00:00:53,914
+00:00:54,777 --> 00:00:56,757
 The first exhibit has the objectives.
 
 20
-00:00:53,914 --> 00:00:57,396
+00:00:56,757 --> 00:01:00,239
 There are three systems in it,
 and you only want OrderHub:
 
 21
-00:00:57,396 --> 00:01:00,334
+00:01:00,239 --> 00:01:03,177
 two hours for the RPO,
 and six for the RTO.
 
 22
-00:01:00,534 --> 00:01:04,774
+00:01:03,377 --> 00:01:07,617
 The answers are in minutes,
 so make that 120, and 360.
 
 23
-00:01:04,874 --> 00:01:06,794
+00:01:07,717 --> 00:01:09,637
 The second one has the schedules.
 
 24
-00:01:06,794 --> 00:01:08,847
+00:01:09,637 --> 00:01:11,690
 Read the paragraph under
 the table as well,
 
 25
-00:01:08,847 --> 00:01:12,494
+00:01:11,690 --> 00:01:15,337
 because it says that the backups are
 copied to the cloud once a night.
 
 26
-00:01:12,494 --> 00:01:14,154
+00:01:15,337 --> 00:01:16,997
 You'll want that in part 3.
 
 27
-00:01:14,154 --> 00:01:17,354
+00:01:16,997 --> 00:01:20,197
 The third is a restore test, and
 that's where the speeds are.
 
 28
-00:01:18,169 --> 00:01:19,369
+00:01:21,772 --> 00:01:22,972
 Now try it yourself.
 
 29
-00:01:19,369 --> 00:01:20,769
+00:01:22,972 --> 00:01:24,372
 Open it from the link below.
 
 30
-00:01:20,769 --> 00:01:22,409
+00:01:24,372 --> 00:01:26,012
 Give it about 18 minutes,
 
 31
-00:01:22,409 --> 00:01:25,529
+00:01:26,012 --> 00:01:29,132
 and finish all three parts
 before you look at the answers.
 
 32
-00:01:25,529 --> 00:01:27,989
+00:01:29,132 --> 00:01:31,592
 Stop the video here, and
 come back when you're done.
 
 33
-00:01:36,817 --> 00:01:37,937
+00:01:40,419 --> 00:01:41,539
 Good, you're back.
 
 34
-00:01:38,037 --> 00:01:41,257
+00:01:41,639 --> 00:01:44,859
 It's 11:50 on a Saturday
 night, and OrderHub's gone.
 
 35
-00:01:41,257 --> 00:01:43,037
+00:01:44,859 --> 00:01:46,639
 How many backup sets do you need?
 
 36
-00:01:43,217 --> 00:01:45,777
+00:01:46,819 --> 00:01:49,379
 Today, there's a full backup on Sunday,
 
 37
-00:01:45,777 --> 00:01:48,557
+00:01:49,379 --> 00:01:52,159
 and an incremental on each
 of the other six days.
 
 38
-00:01:48,677 --> 00:01:51,934
+00:01:52,279 --> 00:01:55,537
 An incremental only has what
 changed since the backup before it,
 
 39
-00:01:51,934 --> 00:01:53,357
+00:01:55,537 --> 00:01:56,959
 so you need every one.
 
 40
-00:01:53,357 --> 00:01:54,357
+00:01:56,959 --> 00:01:57,959
 That's seven.
 
 41
-00:01:54,357 --> 00:01:57,357
+00:01:57,959 --> 00:02:00,959
 The proposed schedule starts
 from the same full backup.
 
 42
-00:01:57,477 --> 00:01:59,267
+00:02:01,079 --> 00:02:02,869
 Then there's Saturday's differential,
 
 43
-00:01:59,267 --> 00:02:02,257
+00:02:02,869 --> 00:02:05,859
 and that has everything since
 Sunday, all in one piece.
 
 44
-00:02:02,357 --> 00:02:05,088
+00:02:05,959 --> 00:02:08,690
 After that, there's an
 incremental every two hours,
 
 45
-00:02:05,088 --> 00:02:08,397
+00:02:08,690 --> 00:02:11,999
 from 3 in the morning until 11
 at night, and that's 11 of them.
 
 46
-00:02:08,397 --> 00:02:09,737
+00:02:11,999 --> 00:02:13,339
 So it's 13.
 
 47
-00:02:10,604 --> 00:02:12,984
+00:02:15,319 --> 00:02:17,699
 Now, how many minutes of orders are gone?
 
 48
-00:02:12,984 --> 00:02:16,004
+00:02:17,699 --> 00:02:20,719
 Go back from 11:50 to the last backup.
 
 49
-00:02:16,004 --> 00:02:18,144
+00:02:20,719 --> 00:02:22,859
 Today, that ran at 1 in the morning.
 
 50
-00:02:18,144 --> 00:02:21,044
+00:02:22,859 --> 00:02:25,759
 So you've lost 22 hours and 50 minutes.
 
 51
-00:02:21,044 --> 00:02:24,304
+00:02:25,759 --> 00:02:29,019
 Turn that into minutes, and it's 1,370.
 
 52
-00:02:24,304 --> 00:02:26,944
+00:02:29,019 --> 00:02:31,659
 With the proposed schedule,
 the last one ran at 11,
 
 53
-00:02:26,944 --> 00:02:28,464
+00:02:31,659 --> 00:02:33,179
 so it's only 50 minutes.
 
 54
-00:02:28,464 --> 00:02:30,704
+00:02:33,179 --> 00:02:35,419
 For the data, it isn't even close.
 
 55
-00:02:31,581 --> 00:02:33,828
+00:02:36,969 --> 00:02:39,217
 The last row is the time
 to put it all back,
 
 56
-00:02:33,828 --> 00:02:36,876
+00:02:39,217 --> 00:02:42,264
 and the restore test gives
 you three pieces for that.
 
 57
-00:02:36,976 --> 00:02:38,136
+00:02:42,364 --> 00:02:43,524
 Start with the data.
 
 58
-00:02:38,136 --> 00:02:40,656
+00:02:43,524 --> 00:02:46,044
 The full backup is 600 gigabytes.
 
 59
-00:02:40,776 --> 00:02:43,943
+00:02:46,164 --> 00:02:49,332
 OrderHub changes by 2 an
 hour, so that's 48 a day,
 
 60
-00:02:43,943 --> 00:02:45,558
+00:02:49,332 --> 00:02:50,946
 and 288 for the six days,
 
 61
-00:02:45,558 --> 00:02:49,436
+00:02:50,946 --> 00:02:54,824
 whether it's in six incrementals
 or in one differential.
 
 62
-00:02:49,676 --> 00:02:54,276
+00:02:55,064 --> 00:02:59,664
 The proposed schedule also has 11
 small ones, with 4 gigabytes in each.
 
 63
-00:02:54,276 --> 00:03:00,116
+00:02:59,664 --> 00:03:05,504
 So today, you'd read 888 gigabytes,
 and with the proposed schedule, 932.
 
 64
-00:03:00,276 --> 00:03:04,656
+00:03:07,054 --> 00:03:11,434
 At 4 a minute, that's 222 minutes, or 233.
 
 65
-00:03:04,756 --> 00:03:05,756
+00:03:11,534 --> 00:03:12,534
 Almost the same.
 
 66
-00:03:05,756 --> 00:03:08,516
+00:03:12,534 --> 00:03:15,294
 But every set takes another
 10 minutes to load.
 
 67
-00:03:08,516 --> 00:03:10,116
+00:03:15,294 --> 00:03:16,894
 Seven sets take 70.
 
 68
-00:03:10,116 --> 00:03:12,056
+00:03:16,894 --> 00:03:18,834
 Thirteen take 130.
 
 69
-00:03:12,056 --> 00:03:16,656
+00:03:18,834 --> 00:03:23,434
 Then there's a half-hour check, and
 today's schedule takes 322 minutes,
 
 70
-00:03:16,656 --> 00:03:19,176
+00:03:23,434 --> 00:03:25,954
 while the new one takes 393.
 
 71
-00:03:19,176 --> 00:03:22,976
+00:03:25,954 --> 00:03:29,754
 So the schedule with more backups
 is the slower one to restore.
 
 72
-00:03:23,764 --> 00:03:25,812
+00:03:31,304 --> 00:03:33,352
 Part 2 asks a different question.
 
 73
-00:03:25,812 --> 00:03:29,972
+00:03:33,352 --> 00:03:37,512
 Which objectives does each schedule
 meet, whenever the failure comes?
 
 74
-00:03:29,972 --> 00:03:31,712
+00:03:37,512 --> 00:03:39,252
 So don't use the 50 minutes.
 
 75
-00:03:31,712 --> 00:03:32,772
+00:03:39,252 --> 00:03:40,312
 That was one night.
 
 76
-00:03:32,772 --> 00:03:34,032
+00:03:40,312 --> 00:03:41,572
 Think of the worst one.
 
 77
-00:03:34,252 --> 00:03:37,027
+00:03:41,792 --> 00:03:44,567
 Today, if it fails just
 before 1 in the morning,
 
 78
-00:03:37,027 --> 00:03:40,032
+00:03:44,567 --> 00:03:47,572
 almost 24 hours are gone,
 and the limit's two.
 
 79
-00:03:40,272 --> 00:03:41,412
+00:03:47,812 --> 00:03:48,952
 What about the time?
 
 80
-00:03:41,552 --> 00:03:44,012
+00:03:49,092 --> 00:03:51,552
 The limit is 360 minutes.
 
 81
-00:03:44,012 --> 00:03:48,792
+00:03:51,552 --> 00:03:56,332
 The end of the week is the slowest
 it gets, with 322, so that's inside.
 
 82
-00:03:48,792 --> 00:03:50,532
+00:03:56,332 --> 00:03:58,072
 It meets the RTO only.
 
 83
-00:03:50,752 --> 00:03:52,052
+00:03:58,292 --> 00:03:59,592
 Now the proposed one.
 
 84
-00:03:52,052 --> 00:03:55,772
+00:03:59,592 --> 00:04:03,312
 There's always a backup from the
 last two hours, so the data's fine.
 
 85
-00:03:55,772 --> 00:04:00,152
+00:04:03,312 --> 00:04:07,692
 But late on Saturday, it takes
 393 minutes, and that's over.
 
 86
-00:04:00,152 --> 00:04:02,052
+00:04:07,692 --> 00:04:09,592
 So it meets the RPO only.
 
 87
-00:04:02,172 --> 00:04:05,432
+00:04:09,712 --> 00:04:12,972
 The IT manager fixed one
 problem, and made another.
 
 88
-00:04:06,242 --> 00:04:08,522
+00:04:14,560 --> 00:04:16,840
 That leaves the security
 manager's revision.
 
 89
-00:04:08,522 --> 00:04:12,102
+00:04:16,840 --> 00:04:20,420
 It has four differentials a day,
 with incrementals between them.
 
 90
-00:04:12,102 --> 00:04:15,622
+00:04:20,420 --> 00:04:23,940
 There's still a backup every
 two hours, so the RPO's fine.
 
 91
-00:04:15,842 --> 00:04:17,902
+00:04:24,160 --> 00:04:26,220
 And when it fails, what do you need?
 
 92
-00:04:18,082 --> 00:04:20,645
+00:04:26,400 --> 00:04:28,962
 Sunday's full backup,
 the last differential,
 
 93
-00:04:20,645 --> 00:04:23,302
+00:04:28,962 --> 00:04:31,620
 and at most two incrementals after that.
 
 94
-00:04:23,302 --> 00:04:25,122
+00:04:31,620 --> 00:04:33,440
 Four sets, and never more.
 
 95
-00:04:25,242 --> 00:04:30,802
+00:04:33,560 --> 00:04:39,120
 The amount of data's the same as
 before, 932, so that's 233 minutes.
 
 96
-00:04:30,802 --> 00:04:34,742
+00:04:39,120 --> 00:04:43,060
 But now it's four sets, for
 40 minutes, and the check.
 
 97
-00:04:34,742 --> 00:04:38,482
+00:04:43,060 --> 00:04:46,800
 That's 303, and it's the only
 schedule that meets both.
 
 98
-00:04:38,622 --> 00:04:41,802
+00:04:46,940 --> 00:04:50,120
 Notice that it doesn't have more
 backups than the proposed one.
 
 99
-00:04:41,802 --> 00:04:43,442
+00:04:50,120 --> 00:04:51,760
 It's 12 a day either way.
 
 100
-00:04:43,442 --> 00:04:45,742
+00:04:51,760 --> 00:04:54,060
 It just has fewer pieces to put together.
 
 101
-00:04:46,538 --> 00:04:50,258
+00:04:55,627 --> 00:04:59,347
 Part 3 goes back to the proposed
 schedule, on a Thursday.
 
 102
-00:04:50,258 --> 00:04:53,194
+00:04:59,347 --> 00:05:02,283
 At 4:30 in the afternoon,
 ransomware locks OrderHub,
 
 103
-00:04:53,194 --> 00:04:56,198
+00:05:02,283 --> 00:05:05,287
 and the backup appliance
 in the same room, too.
 
 104
-00:04:56,458 --> 00:04:57,558
+00:05:05,547 --> 00:05:06,647
 So what's left?
 
 105
-00:04:57,558 --> 00:04:58,978
+00:05:06,647 --> 00:05:08,067
 Only what's in the cloud.
 
 106
-00:04:58,978 --> 00:05:01,438
+00:05:08,067 --> 00:05:10,527
 The last copy went there
 at 2 in the morning,
 
 107
-00:05:01,438 --> 00:05:03,808
+00:05:10,527 --> 00:05:12,897
 and it took the 1 o'clock
 differential with it.
 
 108
-00:05:03,978 --> 00:05:06,238
+00:05:13,067 --> 00:05:15,327
 Sunday's full backup is up there, too.
 
 109
-00:05:06,558 --> 00:05:08,914
+00:05:15,647 --> 00:05:18,004
 Everything from 3 in
 the morning on was only
 
 110
-00:05:08,914 --> 00:05:10,938
+00:05:18,004 --> 00:05:20,027
 on the appliance, so it's gone.
 
 111
-00:05:11,158 --> 00:05:14,828
+00:05:20,247 --> 00:05:23,917
 That means IT can go back to
 Thursday, at 1 in the morning.
 
 112
-00:05:15,118 --> 00:05:17,984
+00:05:24,207 --> 00:05:27,073
 If you picked 3 in the
 afternoon, that backup did run,
 
 113
-00:05:17,984 --> 00:05:19,478
+00:05:27,073 --> 00:05:28,567
 but it's locked, too.
 
 114
-00:05:19,738 --> 00:05:23,078
+00:05:28,827 --> 00:05:32,167
 And with a limit of two hours,
 they've lost more than 15.
 
 115
-00:05:23,940 --> 00:05:28,000
+00:05:33,765 --> 00:05:37,825
 So which change would meet the RPO,
 even when the appliance is lost?
 
 116
-00:05:28,200 --> 00:05:31,500
+00:05:38,025 --> 00:05:41,325
 A second disk in the same appliance
 gets locked with the first.
 
 117
-00:05:31,600 --> 00:05:34,848
+00:05:41,425 --> 00:05:44,674
 A full backup every night still
 goes to the cloud once a night,
 
 118
-00:05:34,848 --> 00:05:36,800
+00:05:44,674 --> 00:05:46,625
 so you could be a day behind.
 
 119
-00:05:36,800 --> 00:05:39,300
+00:05:46,625 --> 00:05:49,125
 Encryption keeps people
 from reading a backup.
 
 120
-00:05:39,300 --> 00:05:40,600
+00:05:49,125 --> 00:05:50,425
 It doesn't give you another one.
 
 121
-00:05:40,600 --> 00:05:43,660
+00:05:50,425 --> 00:05:53,485
 But if each backup goes to the
 cloud as soon as it finishes,
 
 122
-00:05:43,660 --> 00:05:46,220
+00:05:53,485 --> 00:05:56,045
 you're never more than
 about two hours behind.
 
 123
-00:05:46,340 --> 00:05:50,380
+00:05:56,165 --> 00:06:00,205
 The revised schedule needs this, too,
 since it uses the same nightly copy.
 
 124
-00:05:51,243 --> 00:05:52,863
+00:06:01,858 --> 00:06:03,478
 That's every answer.
 
 125
-00:05:52,863 --> 00:05:56,323
+00:06:03,478 --> 00:06:06,938
 But there's something in the last
 exhibit that nobody asked you about.
 
 126
-00:05:56,323 --> 00:06:00,383
+00:06:06,938 --> 00:06:10,998
 The test restored two sets, a full
 backup and Monday's incremental.
 
 127
-00:06:00,383 --> 00:06:04,043
+00:06:10,998 --> 00:06:14,658
 Today's schedule can need seven,
 and the test never tried that.
 
 128
-00:06:04,043 --> 00:06:06,663
+00:06:14,658 --> 00:06:17,278
 And since then, the test
 server's gone to another team.
 
 129
-00:06:06,663 --> 00:06:08,903
+00:06:17,278 --> 00:06:19,518
 So what will the next test run on?
 
 130
-00:06:08,903 --> 00:06:11,932
+00:06:19,518 --> 00:06:22,547
 I'd put both of those in the
 report, and I'd ask for a new test,
 
 131
-00:06:11,932 --> 00:06:13,963
+00:06:22,547 --> 00:06:24,578
 with the schedule that they choose.
 
 132
-00:06:14,859 --> 00:06:16,579
+00:06:26,157 --> 00:06:27,877
 Here's what to keep for the next one.
 
 133
-00:06:16,579 --> 00:06:19,499
+00:06:27,877 --> 00:06:30,797
 List the sets you need before
 you calculate anything.
 
 134
-00:06:19,619 --> 00:06:21,899
+00:06:30,917 --> 00:06:33,197
 It was seven, 13, and four.
 
 135
-00:06:22,139 --> 00:06:25,919
+00:06:33,437 --> 00:06:37,217
 For the lost data, go back to the
 last backup you can still use,
 
 136
-00:06:25,919 --> 00:06:28,759
+00:06:37,217 --> 00:06:40,057
 and to judge a schedule,
 take the worst moment.
 
 137
-00:06:28,759 --> 00:06:32,659
+00:06:40,057 --> 00:06:43,957
 For the time, add up the data, and
 then add the minutes for each set,
 
 138
-00:06:32,659 --> 00:06:35,199
+00:06:43,957 --> 00:06:46,497
 because that's what sank
 the proposed schedule.
 
 139
-00:06:35,339 --> 00:06:36,659
+00:06:46,637 --> 00:06:47,957
 And ask where the copies are,
 
 140
-00:06:36,659 --> 00:06:39,619
+00:06:47,957 --> 00:06:50,917
 because a backup next to the
 server can go down with it.
 
 141
-00:06:40,456 --> 00:06:43,436
+00:06:52,510 --> 00:06:55,490
 So 12 backups a day weren't
 better by themselves.
 
 142
-00:06:43,436 --> 00:06:46,576
+00:06:55,490 --> 00:06:58,630
 What mattered was how many you
 need at once, and where they are.
 
 143
-00:06:46,676 --> 00:06:51,038
+00:06:58,730 --> 00:07:03,093
 This simulation's free on cpabear.com,
 along with others on availability,
 
 144
-00:06:51,038 --> 00:06:52,736
+00:07:03,093 --> 00:07:04,790
 and the full chapter.
 
 145
-00:06:52,736 --> 00:06:55,428
+00:07:04,790 --> 00:07:07,483
 In the next video, we'll
 start on change management,
 
 146
-00:06:55,428 --> 00:06:58,836
+00:07:07,483 --> 00:07:10,890
 with four kinds of tests, and
 the bug that each one catches.
 
 147
-00:06:58,836 --> 00:06:59,656
+00:07:10,890 --> 00:07:11,710
 See you there.

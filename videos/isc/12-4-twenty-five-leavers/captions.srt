@@ -38,604 +38,604 @@ And was anything wrong?
 Yes, and it's going to change the opinion.
 
 10
-00:00:21,849 --> 00:00:24,419
+00:00:23,279 --> 00:00:25,849
 In this video, we'll test
 25 people who left Polar,
 
 11
-00:00:24,419 --> 00:00:28,329
+00:00:25,849 --> 00:00:29,759
 put them on a calendar, and find out
 what the late ones have in common.
 
 12
-00:00:29,221 --> 00:00:31,741
+00:00:31,409 --> 00:00:33,929
 Polar promises that when somebody leaves,
 
 13
-00:00:31,741 --> 00:00:34,221
+00:00:33,929 --> 00:00:36,409
 their access is off within 24 hours.
 
 14
-00:00:34,221 --> 00:00:35,021
+00:00:36,409 --> 00:00:37,209
 Here's how.
 
 15
-00:00:35,021 --> 00:00:37,781
+00:00:37,209 --> 00:00:39,969
 Somebody in HR records
 that a person has left.
 
 16
-00:00:37,781 --> 00:00:40,144
+00:00:39,969 --> 00:00:42,332
 A program called the connector sees that,
 
 17
-00:00:40,144 --> 00:00:44,101
+00:00:42,332 --> 00:00:46,289
 and passes it on to the identity
 system, which turns the login off.
 
 18
-00:00:44,101 --> 00:00:46,081
+00:00:46,289 --> 00:00:48,269
 Nobody has to remember anything.
 
 19
-00:00:46,081 --> 00:00:49,530
+00:00:48,269 --> 00:00:51,718
 And every day, an alert tells the
 identity team whether the connector
 
 20
-00:00:49,530 --> 00:00:51,901
+00:00:51,718 --> 00:00:54,089
 worked, so they can fix it the same day.
 
 21
-00:00:52,041 --> 00:00:55,481
+00:00:54,229 --> 00:00:57,669
 Before you pick your sample, you
 make sure that the list is complete.
 
 22
-00:00:55,641 --> 00:00:59,601
+00:00:57,829 --> 00:01:01,789
 HR has 210 people who left, and
 you check that against payroll.
 
 23
-00:00:59,601 --> 00:01:00,821
+00:01:01,789 --> 00:01:03,009
 It's the same number.
 
 24
-00:01:00,821 --> 00:01:02,812
+00:01:03,009 --> 00:01:05,000
 Then you pick 25, and for each one,
 
 25
-00:01:02,812 --> 00:01:06,641
+00:01:05,000 --> 00:01:08,829
 you compare the day they left
 with the day the login went off.
 
 26
-00:01:07,526 --> 00:01:09,866
+00:01:10,387 --> 00:01:12,727
 Here's the whole year, from left to right.
 
 27
-00:01:10,026 --> 00:01:12,886
+00:01:12,887 --> 00:01:15,747
 The higher the dot, the
 longer the login stayed on.
 
 28
-00:01:13,006 --> 00:01:17,106
+00:01:15,867 --> 00:01:19,967
 21 of the 25 are down on the
 floor, turned off within a day.
 
 29
-00:01:17,306 --> 00:01:18,746
+00:01:20,167 --> 00:01:21,607
 That's how it should look.
 
 30
-00:01:18,746 --> 00:01:20,106
+00:01:21,607 --> 00:01:22,967
 And here are the other four.
 
 31
-00:01:20,106 --> 00:01:21,606
+00:01:22,967 --> 00:01:24,467
 That's 16 percent.
 
 32
-00:01:21,706 --> 00:01:26,221
+00:01:24,567 --> 00:01:29,082
 In 12.2, we said that one failure
 in 25 might be all right,
 
 33
-00:01:26,221 --> 00:01:28,126
+00:01:29,082 --> 00:01:30,987
 if you test 15 more.
 
 34
-00:01:28,286 --> 00:01:29,666
+00:01:31,147 --> 00:01:32,527
 Four isn't one.
 
 35
-00:01:29,666 --> 00:01:31,186
+00:01:32,527 --> 00:01:34,047
 But let's say that you're tempted.
 
 36
-00:01:31,186 --> 00:01:32,746
+00:01:34,047 --> 00:01:35,607
 Would 15 more help?
 
 37
-00:01:33,746 --> 00:01:35,546
+00:01:36,607 --> 00:01:38,407
 Look at where these four are sitting.
 
 38
-00:01:35,546 --> 00:01:37,426
+00:01:38,407 --> 00:01:40,287
 They're not spread over the year.
 
 39
-00:01:37,426 --> 00:01:39,886
+00:01:40,287 --> 00:01:42,747
 They're all in the same
 two weeks of February.
 
 40
-00:01:39,886 --> 00:01:41,677
+00:01:42,747 --> 00:01:44,538
 When late ones sit together like that,
 
 41
-00:01:41,677 --> 00:01:44,786
+00:01:44,538 --> 00:01:47,647
 they usually have a cause in
 common, so go and look for it.
 
 42
-00:01:45,733 --> 00:01:47,773
+00:01:49,203 --> 00:01:51,243
 Let's look at those two weeks up close.
 
 43
-00:01:47,773 --> 00:01:52,593
+00:01:51,243 --> 00:01:56,063
 The first one left on February 11,
 and the login stayed on for 17 days.
 
 44
-00:01:52,713 --> 00:01:56,353
+00:01:56,183 --> 00:01:59,823
 The next one left on the
 14th, and it took 14 days.
 
 45
-00:01:56,353 --> 00:01:58,973
+00:01:59,823 --> 00:02:02,443
 The one who left on the 19th, nine days.
 
 46
-00:01:58,973 --> 00:02:01,033
+00:02:02,443 --> 00:02:04,503
 And the 24th, four days.
 
 47
-00:02:01,033 --> 00:02:01,993
+00:02:04,503 --> 00:02:05,463
 Do you see it?
 
 48
-00:02:02,093 --> 00:02:04,453
+00:02:05,563 --> 00:02:07,923
 Work out the day that each login went off.
 
 49
-00:02:06,212 --> 00:02:09,581
+00:02:09,683 --> 00:02:13,052
 They're all on one line, and
 they all end on February 28.
 
 50
-00:02:09,581 --> 00:02:11,221
+00:02:13,052 --> 00:02:14,692
 They left on four different days,
 
 51
-00:02:11,221 --> 00:02:13,901
+00:02:14,692 --> 00:02:17,372
 and all four logins went
 off on the same one.
 
 52
-00:02:14,021 --> 00:02:15,781
+00:02:17,492 --> 00:02:19,252
 Nobody was slow four times.
 
 53
-00:02:15,781 --> 00:02:18,981
+00:02:19,252 --> 00:02:22,452
 Something was broken, and on
 the 28th, somebody fixed it.
 
 54
-00:02:19,767 --> 00:02:21,567
+00:02:24,051 --> 00:02:25,851
 So you ask what happened that month.
 
 55
-00:02:21,847 --> 00:02:24,947
+00:02:26,131 --> 00:02:29,231
 On February 10, HR's system was upgraded,
 
 56
-00:02:24,947 --> 00:02:27,807
+00:02:29,231 --> 00:02:32,091
 and the upgrade changed the
 way that it writes a date.
 
 57
-00:02:27,807 --> 00:02:30,047
+00:02:32,091 --> 00:02:34,331
 The connector couldn't
 read the new format.
 
 58
-00:02:30,047 --> 00:02:33,827
+00:02:34,331 --> 00:02:38,111
 So it rejected every single
 person who left, for 18 days,
 
 59
-00:02:33,827 --> 00:02:35,147
+00:02:38,111 --> 00:02:39,431
 until IT fixed it.
 
 60
-00:02:35,307 --> 00:02:36,127
+00:02:39,591 --> 00:02:40,411
 But wait.
 
 61
-00:02:36,327 --> 00:02:38,627
+00:02:40,611 --> 00:02:42,911
 Wasn't there an alert for exactly this?
 
 62
-00:02:38,807 --> 00:02:41,087
+00:02:43,091 --> 00:02:45,371
 There was, and it went out every day.
 
 63
-00:02:41,087 --> 00:02:43,357
+00:02:45,371 --> 00:02:47,641
 But back in January, Polar
 had moved its email,
 
 64
-00:02:43,357 --> 00:02:46,027
+00:02:47,641 --> 00:02:50,311
 and the mailing list for
 that alert got deleted.
 
 65
-00:02:46,307 --> 00:02:47,847
+00:02:50,591 --> 00:02:52,131
 Nobody was on the other end.
 
 66
-00:02:47,947 --> 00:02:49,387
+00:02:52,231 --> 00:02:53,671
 You've met both of these.
 
 67
-00:02:49,387 --> 00:02:53,007
+00:02:53,671 --> 00:02:57,291
 In 3.5, a change to a setting
 switched off a control.
 
 68
-00:02:53,007 --> 00:02:56,027
+00:02:57,291 --> 00:03:00,311
 And at Equifax, the warning
 went to an old list.
 
 69
-00:02:56,941 --> 00:02:59,661
+00:03:01,933 --> 00:03:04,653
 Now you know that the cause is systematic.
 
 70
-00:02:59,661 --> 00:03:02,041
+00:03:04,653 --> 00:03:07,033
 It hit everybody who left
 while it was broken.
 
 71
-00:03:02,141 --> 00:03:04,661
+00:03:07,133 --> 00:03:09,653
 So you don't draw 15 more at random.
 
 72
-00:03:04,661 --> 00:03:06,821
+00:03:09,653 --> 00:03:11,813
 You get the whole list from those days.
 
 73
-00:03:06,821 --> 00:03:09,741
+00:03:11,813 --> 00:03:14,733
 There were 18 people,
 and all 18 were late.
 
 74
-00:03:09,741 --> 00:03:11,601
+00:03:14,733 --> 00:03:16,593
 It took two to 18 days.
 
 75
-00:03:11,601 --> 00:03:15,841
+00:03:16,593 --> 00:03:20,833
 That's 18 out of the year's
 210, or 8.6 percent.
 
 76
-00:03:15,841 --> 00:03:18,681
+00:03:20,833 --> 00:03:23,673
 And three of them had privileged
 access to production.
 
 77
-00:03:18,681 --> 00:03:20,421
+00:03:23,673 --> 00:03:25,413
 They could've changed almost anything.
 
 78
-00:03:20,421 --> 00:03:22,141
+00:03:25,413 --> 00:03:27,133
 You check the sign-in logs, too.
 
 79
-00:03:22,141 --> 00:03:25,601
+00:03:27,133 --> 00:03:30,593
 Not one of those 18 logins was
 used after the person left.
 
 80
-00:03:26,658 --> 00:03:28,318
+00:03:32,221 --> 00:03:33,881
 So put it through the questions.
 
 81
-00:03:28,318 --> 00:03:31,079
+00:03:33,881 --> 00:03:36,642
 If the connector always worked,
 and somebody read the alert,
 
 82
-00:03:31,079 --> 00:03:32,378
+00:03:36,642 --> 00:03:37,941
 would it be enough?
 
 83
-00:03:32,378 --> 00:03:32,938
+00:03:37,941 --> 00:03:38,501
 Yes.
 
 84
-00:03:32,938 --> 00:03:34,118
+00:03:38,501 --> 00:03:39,681
 The design's good.
 
 85
-00:03:34,118 --> 00:03:35,238
+00:03:39,681 --> 00:03:40,801
 Did it always work?
 
 86
-00:03:35,238 --> 00:03:35,818
+00:03:40,801 --> 00:03:41,381
 No.
 
 87
-00:03:35,818 --> 00:03:38,758
+00:03:41,381 --> 00:03:44,321
 That's an operating
 deviation, 18 times over.
 
 88
-00:03:39,058 --> 00:03:40,878
+00:03:44,621 --> 00:03:46,441
 And is the criterion still met?
 
 89
-00:03:40,878 --> 00:03:44,018
+00:03:46,441 --> 00:03:49,581
 For that, something else has to
 turn those logins off in time.
 
 90
-00:03:44,358 --> 00:03:45,458
+00:03:49,921 --> 00:03:51,021
 What about the laptop?
 
 91
-00:03:45,458 --> 00:03:46,458
+00:03:51,021 --> 00:03:52,021
 They gave it back.
 
 92
-00:03:46,558 --> 00:03:50,718
+00:03:52,121 --> 00:03:56,281
 But Polar's sign-in uses an app on your
 own phone, and you take that home.
 
 93
-00:03:50,838 --> 00:03:53,318
+00:03:56,401 --> 00:03:58,881
 What about the review that
 managers do every quarter?
 
 94
-00:03:53,318 --> 00:03:56,358
+00:03:58,881 --> 00:04:01,921
 That's far too slow for
 a promise of 24 hours.
 
 95
-00:03:56,358 --> 00:03:58,018
+00:04:01,921 --> 00:04:03,581
 And nobody used the logins.
 
 96
-00:03:58,018 --> 00:03:59,098
+00:04:03,581 --> 00:04:04,661
 Doesn't that count?
 
 97
-00:03:59,865 --> 00:04:00,305
+00:04:05,428 --> 00:04:05,868
 No.
 
 98
-00:04:00,305 --> 00:04:02,525
+00:04:05,868 --> 00:04:08,088
 That's good luck, and
 luck isn't a control.
 
 99
-00:04:02,525 --> 00:04:04,125
+00:04:08,088 --> 00:04:09,688
 So the criterion isn't met.
 
 100
-00:04:04,985 --> 00:04:10,366
+00:04:11,238 --> 00:04:16,619
 The criterion's CC6.2, about giving
 people logins and taking them away.
 
 101
-00:04:10,366 --> 00:04:14,426
+00:04:16,619 --> 00:04:20,679
 So the opinion on how the controls
 operated is qualified for that one.
 
 102
-00:04:14,426 --> 00:04:17,066
+00:04:20,679 --> 00:04:23,319
 The opinion on the design isn't touched.
 
 103
-00:04:17,066 --> 00:04:20,606
+00:04:23,319 --> 00:04:26,859
 And here's the paragraph that explains
 it, right before the opinion.
 
 104
-00:04:20,606 --> 00:04:22,266
+00:04:26,859 --> 00:04:28,519
 Look at how much it tells the reader.
 
 105
-00:04:22,266 --> 00:04:23,326
+00:04:28,519 --> 00:04:29,579
 How many people.
 
 106
-00:04:23,326 --> 00:04:25,206
+00:04:29,579 --> 00:04:31,459
 Which ones could do the most damage.
 
 107
-00:04:25,206 --> 00:04:26,286
+00:04:31,459 --> 00:04:32,539
 How long it took.
 
 108
-00:04:26,286 --> 00:04:27,586
+00:04:32,539 --> 00:04:33,839
 And then what it means.
 
 109
-00:04:27,586 --> 00:04:30,706
+00:04:33,839 --> 00:04:36,959
 Controls weren't operating
 effectively throughout the period.
 
 110
-00:04:30,906 --> 00:04:32,366
+00:04:37,159 --> 00:04:38,619
 Notice what isn't in there.
 
 111
-00:04:32,366 --> 00:04:35,466
+00:04:38,619 --> 00:04:41,719
 It doesn't say that nobody got
 in, to make it sound better.
 
 112
-00:04:36,257 --> 00:04:37,757
+00:04:43,299 --> 00:04:44,799
 So let's go back over it.
 
 113
-00:04:37,757 --> 00:04:41,597
+00:04:44,799 --> 00:04:48,639
 Four late ones in 25, and on a
 calendar, they sit together.
 
 114
-00:04:41,597 --> 00:04:44,917
+00:04:48,639 --> 00:04:51,959
 That's your hint that it's systematic,
 and it won't always be a month.
 
 115
-00:04:44,917 --> 00:04:46,197
+00:04:51,959 --> 00:04:53,239
 Then find the cause.
 
 116
-00:04:46,197 --> 00:04:48,057
+00:04:53,239 --> 00:04:55,099
 Get every item that it touched,
 
 117
-00:04:48,057 --> 00:04:50,837
+00:04:55,099 --> 00:04:57,879
 and ask if any other control
 did the job in time.
 
 118
-00:04:50,837 --> 00:04:52,337
+00:04:57,879 --> 00:04:59,379
 Here, nothing did.
 
 119
-00:04:52,337 --> 00:04:54,877
+00:04:59,379 --> 00:05:01,919
 And whether anybody got
 hurt isn't the test.
 
 120
-00:04:55,735 --> 00:04:57,235
+00:05:03,472 --> 00:05:04,972
 Here's one from the chapters.
 
 121
-00:04:57,235 --> 00:05:01,915
+00:05:04,972 --> 00:05:09,652
 It's Bear's help desk, and three tickets
 out of 25 have something missing.
 
 122
-00:05:01,915 --> 00:05:04,675
+00:05:09,652 --> 00:05:12,412
 Which fact would tell you that
 they have the same cause?
 
 123
-00:05:04,815 --> 00:05:06,855
+00:05:12,552 --> 00:05:14,592
 Stop the video here, and work it out.
 
 124
-00:05:15,593 --> 00:05:17,867
+00:05:23,330 --> 00:05:25,603
 You're looking for a systematic cause,
 
 125
-00:05:17,867 --> 00:05:20,227
+00:05:25,603 --> 00:05:27,963
 so you want something that
 the three have in common.
 
 126
-00:05:20,227 --> 00:05:23,167
+00:05:27,963 --> 00:05:30,903
 The same month, the same
 person, or the same place.
 
 127
-00:05:23,467 --> 00:05:25,787
+00:05:31,203 --> 00:05:33,523
 Different technicians,
 in different months?
 
 128
-00:05:25,787 --> 00:05:26,907
+00:05:33,523 --> 00:05:34,643
 That's the opposite.
 
 129
-00:05:26,907 --> 00:05:28,507
+00:05:34,643 --> 00:05:36,243
 They have nothing in common.
 
 130
-00:05:28,507 --> 00:05:29,927
+00:05:36,243 --> 00:05:37,663
 They said that they forgot?
 
 131
-00:05:29,927 --> 00:05:33,667
+00:05:37,663 --> 00:05:41,403
 Forgetting is a one-time slip, and
 you only have their word for it.
 
 132
-00:05:33,667 --> 00:05:35,647
+00:05:41,403 --> 00:05:43,383
 And Bear has fixed the form since then.
 
 133
-00:05:36,027 --> 00:05:38,827
+00:05:43,763 --> 00:05:46,563
 That's nice, but it doesn't
 tell you what went wrong.
 
 134
-00:05:38,947 --> 00:05:40,547
+00:05:46,683 --> 00:05:48,283
 All three from the same office?
 
 135
-00:05:40,547 --> 00:05:43,827
+00:05:48,283 --> 00:05:51,563
 That's a place, and maybe
 nobody there was ever trained.
 
 136
-00:05:43,827 --> 00:05:44,927
+00:05:51,563 --> 00:05:52,663
 That's the answer.
 
 137
-00:05:45,067 --> 00:05:46,447
+00:05:52,803 --> 00:05:54,183
 And what would you do next?
 
 138
-00:05:46,447 --> 00:05:48,667
+00:05:54,183 --> 00:05:56,403
 Get every reset that office did.
 
 139
-00:05:49,546 --> 00:05:52,986
+00:05:58,004 --> 00:06:01,444
 So before you count failures,
 look at when they happened.
 
 140
-00:05:52,986 --> 00:05:57,052
+00:06:01,444 --> 00:06:05,510
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 141
-00:05:57,052 --> 00:06:01,126
+00:06:05,510 --> 00:06:09,584
 and a simulation where you test
 who got access, and who lost it.
 
 142
-00:06:01,126 --> 00:06:03,422
+00:06:09,584 --> 00:06:11,880
 In the next video, 25
 customers leave Polar,
 
 143
-00:06:03,422 --> 00:06:05,946
+00:06:11,880 --> 00:06:14,404
 and their data is
 supposed to go with them.
 
 144
-00:06:05,946 --> 00:06:07,106
+00:06:14,404 --> 00:06:15,564
 We'll look for it anyway.
 
 145
-00:06:07,106 --> 00:06:07,906
+00:06:15,564 --> 00:06:16,364
 See you there.

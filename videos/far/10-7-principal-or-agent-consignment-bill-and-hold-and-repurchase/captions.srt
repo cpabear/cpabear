@@ -36,560 +36,560 @@ That sounds backward, until you
 stop asking where the bikes are,
 
 9
-00:00:31,543 --> 00:00:34,397
+00:00:31,543 --> 00:00:34,477
 and start asking who controls them.
 
 10
-00:00:34,397 --> 00:00:39,067
+00:00:36,027 --> 00:00:40,697
 In this video, we'll use that one
 question for four kinds of deals:
 
 11
-00:00:39,067 --> 00:00:42,777
+00:00:40,697 --> 00:00:44,407
 selling for someone else,
 consignment, bill-and-hold,
 
 12
-00:00:42,777 --> 00:00:45,787
+00:00:44,407 --> 00:00:47,417
 and a sale with a promise to buy back.
 
 13
-00:00:46,487 --> 00:00:50,052
+00:00:48,967 --> 00:00:52,532
 Grizzly's website sells
 two kinds of bikes,
 
 14
-00:00:50,052 --> 00:00:52,887
+00:00:52,532 --> 00:00:55,367
 and both cost the customer $1,000.
 
 15
-00:00:52,887 --> 00:00:55,407
+00:00:55,367 --> 00:00:57,887
 The first kind belongs to Kodiak.
 
 16
-00:00:55,407 --> 00:00:59,689
+00:00:57,887 --> 00:01:02,169
 Grizzly lists the bike on its
 website, and when somebody buys it,
 
 17
-00:00:59,689 --> 00:01:00,767
+00:01:02,169 --> 00:01:03,247
 Kodiak ships it.
 
 18
-00:01:00,767 --> 00:01:02,807
+00:01:03,247 --> 00:01:05,287
 Grizzly never has it.
 
 19
-00:01:02,807 --> 00:01:05,207
+00:01:05,287 --> 00:01:07,687
 So Grizzly is an agent.
 
 20
-00:01:05,207 --> 00:01:08,407
+00:01:07,687 --> 00:01:10,887
 All it does is find a
 buyer for someone else.
 
 21
-00:01:08,407 --> 00:01:11,861
+00:01:10,887 --> 00:01:14,341
 The second kind, Grizzly
 buys from Kodiak first,
 
 22
-00:01:11,861 --> 00:01:14,594
+00:01:14,341 --> 00:01:17,074
 and then sells from its own warehouse.
 
 23
-00:01:14,594 --> 00:01:18,113
+00:01:17,074 --> 00:01:20,593
 It controls that bike
 before the customer does,
 
 24
-00:01:18,113 --> 00:01:20,247
+00:01:20,593 --> 00:01:23,047
 so Grizzly is the principal.
 
 25
-00:01:20,247 --> 00:01:22,647
+00:01:24,597 --> 00:01:26,997
 What does control look like?
 
 26
-00:01:22,647 --> 00:01:24,487
+00:01:26,997 --> 00:01:28,837
 There are three signs.
 
 27
-00:01:24,487 --> 00:01:27,687
+00:01:28,837 --> 00:01:32,037
 Who's responsible for getting
 the bike to the customer?
 
 28
-00:01:27,687 --> 00:01:30,247
+00:01:32,037 --> 00:01:34,597
 Who's stuck with it if it doesn't sell?
 
 29
-00:01:30,247 --> 00:01:32,567
+00:01:34,597 --> 00:01:36,917
 And who sets the price?
 
 30
-00:01:32,567 --> 00:01:36,834
+00:01:36,917 --> 00:01:41,184
 For the listed bike, the answer
 is Kodiak all three times.
 
 31
-00:01:36,834 --> 00:01:39,047
+00:01:41,184 --> 00:01:43,397
 For the other one, it's Grizzly.
 
 32
-00:01:39,047 --> 00:01:40,807
+00:01:43,397 --> 00:01:45,157
 Now look at the revenue.
 
 33
-00:01:40,807 --> 00:01:46,327
+00:01:45,157 --> 00:01:50,677
 The agent keeps a 20% commission,
 so its revenue is $200.
 
 34
-00:01:46,327 --> 00:01:49,607
+00:01:50,677 --> 00:01:53,957
 The other $800 was never Grizzly's.
 
 35
-00:01:49,607 --> 00:01:55,367
+00:01:53,957 --> 00:01:59,717
 The principal reports the full
 $1,000, and a cost of $700.
 
 36
-00:01:55,367 --> 00:01:57,847
+00:01:59,717 --> 00:02:02,197
 On the exam, that's the trap.
 
 37
-00:01:57,847 --> 00:02:03,605
+00:02:02,197 --> 00:02:07,955
 The customer pays the same price both
 times, but revenue is $200 in one,
 
 38
-00:02:03,605 --> 00:02:05,898
+00:02:07,955 --> 00:02:10,248
 and $1,000 in the other.
 
 39
-00:02:06,598 --> 00:02:08,681
+00:02:11,798 --> 00:02:13,881
 Now back to the shop across town.
 
 40
-00:02:08,681 --> 00:02:11,281
+00:02:13,881 --> 00:02:16,481
 Grizzly sent it 10 bikes.
 
 41
-00:02:11,281 --> 00:02:14,785
+00:02:16,481 --> 00:02:19,985
 The shop doesn't owe anything
 for them until one is sold,
 
 42
-00:02:14,785 --> 00:02:17,361
+00:02:19,985 --> 00:02:22,561
 and it can send them back at any time.
 
 43
-00:02:17,361 --> 00:02:19,441
+00:02:22,561 --> 00:02:24,641
 So who controls them?
 
 44
-00:02:19,441 --> 00:02:20,881
+00:02:24,641 --> 00:02:26,081
 Grizzly does.
 
 45
-00:02:20,881 --> 00:02:25,361
+00:02:26,081 --> 00:02:30,561
 That's a consignment, and dropping
 off the bikes isn't a sale.
 
 46
-00:02:25,361 --> 00:02:29,201
+00:02:30,561 --> 00:02:34,401
 Grizzly has to wait until the
 shop sells one to a customer.
 
 47
-00:02:29,201 --> 00:02:32,481
+00:02:34,401 --> 00:02:37,681
 By the end of January,
 the shop has sold 6,
 
 48
-00:02:32,481 --> 00:02:36,481
+00:02:37,681 --> 00:02:41,681
 so now Grizzly has $6,000 of revenue.
 
 49
-00:02:36,481 --> 00:02:40,481
+00:02:41,681 --> 00:02:45,681
 The shop kept 10% of that, or $600.
 
 50
-00:02:40,481 --> 00:02:42,721
+00:02:45,681 --> 00:02:47,921
 Don't subtract it from the revenue.
 
 51
-00:02:42,721 --> 00:02:46,744
+00:02:47,921 --> 00:02:51,944
 Grizzly is the principal here,
 so it reports the full price,
 
 52
-00:02:46,744 --> 00:02:49,201
+00:02:51,944 --> 00:02:54,401
 and the commission is an expense.
 
 53
-00:02:49,201 --> 00:02:54,241
+00:02:54,401 --> 00:02:59,441
 The other 4 bikes are still in Grizzly's
 inventory, with no revenue yet.
 
 54
-00:02:54,241 --> 00:02:58,321
+00:02:59,441 --> 00:03:03,521
 And back on December 31,
 that was true of all 10.
 
 55
-00:02:58,321 --> 00:03:00,949
+00:03:03,521 --> 00:03:06,149
 The shop was still waiting for buyers.
 
 56
-00:03:01,649 --> 00:03:02,841
+00:03:07,699 --> 00:03:08,891
 And here's the opposite.
 
 57
-00:03:02,841 --> 00:03:07,801
+00:03:08,891 --> 00:03:13,851
 A rental company orders
 20 bikes for $20,000.
 
 58
-00:03:07,801 --> 00:03:10,555
+00:03:13,851 --> 00:03:16,605
 Grizzly builds them and sends the bill,
 
 59
-00:03:10,555 --> 00:03:13,361
+00:03:16,605 --> 00:03:19,411
 but it keeps them in its own warehouse.
 
 60
-00:03:13,361 --> 00:03:15,921
+00:03:19,411 --> 00:03:21,971
 That's called bill-and-hold.
 
 61
-00:03:15,921 --> 00:03:20,605
+00:03:21,971 --> 00:03:26,655
 The rental company can have control
 even though it doesn't have the
 
 62
-00:03:20,605 --> 00:03:24,841
+00:03:26,655 --> 00:03:30,891
 bikes, but there are four tests,
 and you need all of them.
 
 63
-00:03:24,841 --> 00:03:27,961
+00:03:30,891 --> 00:03:34,011
 First, there has to be a real reason.
 
 64
-00:03:27,961 --> 00:03:32,281
+00:03:34,011 --> 00:03:38,331
 Here, the customer asked, because
 its new building isn't finished.
 
 65
-00:03:32,281 --> 00:03:36,361
+00:03:38,331 --> 00:03:42,411
 Second, the bikes are set
 aside as the customer's.
 
 66
-00:03:36,361 --> 00:03:39,481
+00:03:42,411 --> 00:03:45,531
 Third, they're ready to go today.
 
 67
-00:03:39,481 --> 00:03:43,020
+00:03:45,531 --> 00:03:49,070
 And fourth, Grizzly can't
 use them for anything else,
 
 68
-00:03:43,020 --> 00:03:45,001
+00:03:49,070 --> 00:03:51,051
 or send them to someone else.
 
 69
-00:03:45,001 --> 00:03:50,121
+00:03:51,051 --> 00:03:56,171
 Pass all four, and Grizzly
 records $20,000 of revenue now.
 
 70
-00:03:50,121 --> 00:03:53,134
+00:03:56,171 --> 00:03:59,184
 Miss one, and it waits for delivery.
 
 71
-00:03:53,134 --> 00:03:56,334
+00:03:59,184 --> 00:04:02,384
 Whether the customer has
 paid isn't on this list.
 
 72
-00:03:56,334 --> 00:03:58,421
+00:04:02,384 --> 00:04:04,471
 That's a favorite wrong answer.
 
 73
-00:03:59,121 --> 00:04:00,801
+00:04:06,021 --> 00:04:07,701
 One more kind of deal.
 
 74
-00:04:01,041 --> 00:04:05,007
+00:04:07,941 --> 00:04:11,908
 Grizzly sells 50 bikes
 to a dealer for $50,000,
 
 75
-00:04:05,007 --> 00:04:08,641
+00:04:11,908 --> 00:04:15,541
 and it promises to buy
 them back in a year.
 
 76
-00:04:08,641 --> 00:04:12,982
+00:04:15,541 --> 00:04:19,882
 The dealer has the bikes, but it can't
 really do what it wants with them,
 
 77
-00:04:12,982 --> 00:04:15,001
+00:04:19,882 --> 00:04:21,901
 because they have to come back.
 
 78
-00:04:15,001 --> 00:04:18,721
+00:04:21,901 --> 00:04:25,621
 So it never gets control,
 and there's no sale.
 
 79
-00:04:18,721 --> 00:04:20,161
+00:04:25,621 --> 00:04:27,061
 What is it, then?
 
 80
-00:04:20,161 --> 00:04:22,081
+00:04:27,061 --> 00:04:28,981
 Compare the two prices.
 
 81
-00:04:22,081 --> 00:04:25,681
+00:04:28,981 --> 00:04:32,581
 Say that Grizzly pays
 $40,000 to get them back.
 
 82
-00:04:25,681 --> 00:04:30,001
+00:04:32,581 --> 00:04:36,901
 The dealer had the bikes for
 a year, and it cost $10,000.
 
 83
-00:04:30,001 --> 00:04:32,961
+00:04:36,901 --> 00:04:39,861
 That's rent, so it's a lease.
 
 84
-00:04:32,961 --> 00:04:36,641
+00:04:39,861 --> 00:04:43,541
 Now say that Grizzly pays $55,000.
 
 85
-00:04:36,641 --> 00:04:41,721
+00:04:43,541 --> 00:04:48,621
 It got $50,000 today, and it gives
 back more than that in a year.
 
 86
-00:04:41,721 --> 00:04:46,041
+00:04:48,621 --> 00:04:52,941
 That's a loan, and the
 extra $5,000 is interest.
 
 87
-00:04:46,041 --> 00:04:48,561
+00:04:52,941 --> 00:04:55,461
 So it's a financing arrangement.
 
 88
-00:04:48,561 --> 00:04:53,761
+00:04:55,461 --> 00:05:01,021
 The bikes stay on Grizzly's books,
 and the $50,000 is a liability.
 
 89
-00:04:53,761 --> 00:04:56,321
+00:05:02,571 --> 00:05:05,131
 It also matters whose choice it is.
 
 90
-00:04:56,321 --> 00:05:00,054
+00:05:05,131 --> 00:05:08,864
 If Grizzly must buy the bikes
 back, that's a forward.
 
 91
-00:05:00,054 --> 00:05:03,064
+00:05:08,864 --> 00:05:11,874
 If it may buy them back,
 that's a call option,
 
 92
-00:05:03,064 --> 00:05:04,961
+00:05:11,874 --> 00:05:13,771
 and the answers are the same.
 
 93
-00:05:04,961 --> 00:05:07,764
+00:05:13,771 --> 00:05:16,574
 Either way, Grizzly can
 get the bikes back,
 
 94
-00:05:07,764 --> 00:05:10,161
+00:05:16,574 --> 00:05:18,971
 so the customer doesn't control them.
 
 95
-00:05:10,161 --> 00:05:14,081
+00:05:18,971 --> 00:05:22,891
 A put option is different, because
 it's the customer's choice.
 
 96
-00:05:14,081 --> 00:05:17,201
+00:05:22,891 --> 00:05:26,011
 So ask if the customer
 is likely to use it.
 
 97
-00:05:17,201 --> 00:05:20,961
+00:05:26,011 --> 00:05:29,771
 If they have a strong reason to,
 you get the same two answers.
 
 98
-00:05:20,961 --> 00:05:23,579
+00:05:29,771 --> 00:05:32,389
 If not, it's a sale
 with a right of return,
 
 99
-00:05:23,579 --> 00:05:26,300
+00:05:32,389 --> 00:05:35,110
 and that's coming up in the next video.
 
 100
-00:05:27,000 --> 00:05:28,667
+00:05:36,660 --> 00:05:38,327
 Here it is on one screen.
 
 101
-00:05:28,667 --> 00:05:33,947
+00:05:38,327 --> 00:05:43,607
 If you're selling for someone else,
 your revenue is only the commission.
 
 102
-00:05:33,947 --> 00:05:37,307
+00:05:43,607 --> 00:05:46,967
 If you controlled it first,
 it's the full price.
 
 103
-00:05:37,307 --> 00:05:40,667
+00:05:46,967 --> 00:05:50,327
 On consignment, wait
 until the shop sells it.
 
 104
-00:05:40,667 --> 00:05:45,227
+00:05:50,327 --> 00:05:54,887
 With bill-and-hold, record it
 now, if it passes all four tests.
 
 105
-00:05:45,227 --> 00:05:50,427
+00:05:54,887 --> 00:06:00,087
 And if you must, or may, buy
 it back, there's no sale.
 
 106
-00:05:50,427 --> 00:05:52,440
+00:06:00,087 --> 00:06:02,100
 It's a lease or a loan.
 
 107
-00:05:53,140 --> 00:05:55,380
+00:06:03,650 --> 00:06:05,890
 Now you try one from the book.
 
 108
-00:05:55,380 --> 00:05:57,890
+00:06:05,890 --> 00:06:08,401
 Panda Industries sells equipment online,
 
 109
-00:05:57,890 --> 00:06:01,780
+00:06:08,401 --> 00:06:12,290
 and a supplier ships some of
 it straight to the customer.
 
 110
-00:06:02,020 --> 00:06:05,380
+00:06:12,530 --> 00:06:15,890
 Look for the fact that
 shows Panda is in control.
 
 111
-00:06:05,380 --> 00:06:07,854
+00:06:15,890 --> 00:06:18,364
 Stop the video here, and work it out.
 
 112
-00:06:16,554 --> 00:06:19,208
+00:06:27,064 --> 00:06:29,718
 Panda is the principal if it controls the
 
 113
-00:06:19,208 --> 00:06:21,740
+00:06:29,718 --> 00:06:32,250
 equipment before the customer does.
 
 114
-00:06:21,740 --> 00:06:24,140
+00:06:32,250 --> 00:06:34,650
 So go back to the three signs.
 
 115
-00:06:24,140 --> 00:06:26,780
+00:06:34,650 --> 00:06:37,290
 Does it have to get the
 goods to the customer?
 
 116
-00:06:26,780 --> 00:06:29,420
+00:06:37,290 --> 00:06:39,930
 Is it stuck with them if they don't sell?
 
 117
-00:06:29,420 --> 00:06:31,500
+00:06:39,930 --> 00:06:42,010
 And does it set the price?
 
 118
-00:06:31,740 --> 00:06:35,687
+00:06:42,250 --> 00:06:46,197
 One of the choices says that
 Panda alone sets the prices,
 
 119
-00:06:35,687 --> 00:06:38,140
+00:06:46,197 --> 00:06:48,650
 and that's a sign of control.
 
 120
-00:06:38,140 --> 00:06:39,980
+00:06:48,650 --> 00:06:50,490
 Now the wrong answers.
 
 121
-00:06:39,980 --> 00:06:43,020
+00:06:50,490 --> 00:06:53,530
 Collecting the full
 price tells you nothing.
 
 122
-00:06:43,020 --> 00:06:45,398
+00:06:53,530 --> 00:06:55,908
 An agent often takes the customer's money,
 
 123
-00:06:45,398 --> 00:06:47,980
+00:06:55,908 --> 00:06:58,490
 and then sends the supplier its share.
 
 124
-00:06:47,980 --> 00:06:53,380
+00:06:58,490 --> 00:07:03,890
 A fixed 12% of each sale is a commission,
 and that's how you pay an agent.
 
 125
-00:06:53,380 --> 00:06:56,267
+00:07:03,890 --> 00:07:06,777
 And if the supplier handles
 the returns and repairs,
 
 126
-00:06:56,267 --> 00:06:59,340
+00:07:06,777 --> 00:07:09,850
 the supplier is the one who
 answers to the customer.
 
 127
-00:06:59,340 --> 00:07:01,869
+00:07:09,850 --> 00:07:12,379
 That makes Panda look like an agent, too.
 
 128
-00:07:02,569 --> 00:07:04,721
+00:07:13,929 --> 00:07:16,081
 That's who controls the goods.
 
 129
-00:07:04,721 --> 00:07:07,567
+00:07:16,081 --> 00:07:18,927
 The full chapter is free on cpabear.com,
 
 130
-00:07:07,567 --> 00:07:11,041
+00:07:18,927 --> 00:07:22,401
 along with practice
 questions and simulations.
 
 131
-00:07:11,041 --> 00:07:15,895
+00:07:22,401 --> 00:07:27,255
 In the next video, we'll look at
 what you still owe after a sale:
 
 132
-00:07:15,895 --> 00:07:20,241
+00:07:27,255 --> 00:07:31,601
 returns, warranties, and gift
 cards that nobody ever uses.
 
 133
-00:07:20,241 --> 00:07:21,257
+00:07:31,601 --> 00:07:32,617
 See you there.

@@ -30,642 +30,642 @@ Or the $5 on the certificate?
 It uses both.
 
 8
-00:00:23,240 --> 00:00:25,320
+00:00:23,240 --> 00:00:25,640
 They just go in different places.
 
 9
-00:00:25,320 --> 00:00:28,449
+00:00:27,190 --> 00:00:30,319
 In this video, you'll
 learn how to split them,
 
 10
-00:00:28,449 --> 00:00:33,310
+00:00:30,319 --> 00:00:35,180
 whether Bear gets cash for its stock,
 or a building, or a lawyer's time,
 
 11
-00:00:33,310 --> 00:00:35,374
+00:00:35,180 --> 00:00:37,244
 or only a promise to pay.
 
 12
-00:00:36,074 --> 00:00:37,324
+00:00:38,794 --> 00:00:40,044
 Take that one share.
 
 13
-00:00:37,324 --> 00:00:40,044
+00:00:40,044 --> 00:00:42,764
 $5 of it is par.
 
 14
-00:00:40,044 --> 00:00:42,124
+00:00:42,764 --> 00:00:44,844
 Par is just a legal amount.
 
 15
-00:00:42,124 --> 00:00:45,004
+00:00:44,844 --> 00:00:47,724
 It has nothing to do with
 what the stock is worth.
 
 16
-00:00:45,004 --> 00:00:47,964
+00:00:47,724 --> 00:00:50,684
 It goes in an account called common stock.
 
 17
-00:00:47,964 --> 00:00:53,004
+00:00:50,684 --> 00:00:55,724
 The other $15 is additional
 paid-in capital, or APIC.
 
 18
-00:00:53,164 --> 00:00:55,644
+00:00:55,884 --> 00:00:58,364
 Now sell 10,000 of them.
 
 19
-00:00:55,644 --> 00:00:58,684
+00:00:58,364 --> 00:01:01,404
 Debit cash for $200,000.
 
 20
-00:00:58,684 --> 00:01:05,124
+00:01:01,404 --> 00:01:07,844
 Credit common stock for the par,
 $5 times 10,000, which is $50,000.
 
 21
-00:01:05,124 --> 00:01:09,804
+00:01:07,844 --> 00:01:12,524
 And credit APIC for the rest, $150,000.
 
 22
-00:01:09,804 --> 00:01:11,315
+00:01:12,524 --> 00:01:14,035
 Hold on to that picture,
 
 23
-00:01:11,315 --> 00:01:15,164
+00:01:14,035 --> 00:01:18,004
 because every kind of stock
 issue ends with the same split.
 
 24
-00:01:15,164 --> 00:01:17,644
+00:01:19,554 --> 00:01:22,034
 And what does par really change?
 
 25
-00:01:17,644 --> 00:01:19,684
+00:01:22,034 --> 00:01:24,074
 Only where the line falls.
 
 26
-00:01:19,684 --> 00:01:23,804
+00:01:24,074 --> 00:01:28,194
 Some stock has no par, but
 it does have a stated value.
 
 27
-00:01:23,804 --> 00:01:25,724
+00:01:28,194 --> 00:01:30,114
 Treat that just like par.
 
 28
-00:01:25,724 --> 00:01:30,164
+00:01:30,114 --> 00:01:34,554
 And if there's no par and no stated
 value, there's nothing to split.
 
 29
-00:01:30,164 --> 00:01:32,444
+00:01:34,554 --> 00:01:36,834
 It all goes to common stock.
 
 30
-00:01:32,444 --> 00:01:34,764
+00:01:36,834 --> 00:01:39,154
 The total never changes, though.
 
 31
-00:01:34,764 --> 00:01:40,954
+00:01:39,154 --> 00:01:45,344
 Bear received $200,000, so its
 equity goes up by $200,000.
 
 32
-00:01:41,654 --> 00:01:44,096
+00:01:46,894 --> 00:01:49,336
 Selling stock isn't free.
 
 33
-00:01:44,096 --> 00:01:48,496
+00:01:49,336 --> 00:01:53,736
 Say that the underwriters and
 the lawyers take $25,000.
 
 34
-00:01:48,496 --> 00:01:54,576
+00:01:53,736 --> 00:01:59,816
 That part never reaches Bear,
 so it keeps only $175,000.
 
 35
-00:01:54,576 --> 00:01:59,856
+00:01:59,816 --> 00:02:05,096
 You might want to call that $25,000
 an expense, but it isn't one.
 
 36
-00:01:59,856 --> 00:02:02,825
+00:02:05,096 --> 00:02:08,065
 It's a cost of raising
 money from the owners,
 
 37
-00:02:02,825 --> 00:02:05,936
+00:02:08,065 --> 00:02:11,176
 so it comes out of what the owners put in.
 
 38
-00:02:05,936 --> 00:02:09,536
+00:02:11,176 --> 00:02:14,776
 APIC started at $150,000.
 
 39
-00:02:09,536 --> 00:02:14,776
+00:02:14,776 --> 00:02:20,296
 Debit it for the fees, and
 it ends up at $125,000.
 
 40
-00:02:14,776 --> 00:02:18,416
+00:02:21,846 --> 00:02:25,486
 That's the rule for the direct
 costs of selling the stock.
 
 41
-00:02:18,416 --> 00:02:22,496
+00:02:25,486 --> 00:02:29,566
 The exam might put the bill for the
 annual audit right next to them.
 
 42
-00:02:22,496 --> 00:02:23,856
+00:02:29,566 --> 00:02:30,926
 Leave that one out.
 
 43
-00:02:23,856 --> 00:02:28,016
+00:02:30,926 --> 00:02:35,086
 Bear needs an audit every year,
 with or without a stock sale,
 
 44
-00:02:28,016 --> 00:02:30,294
+00:02:35,086 --> 00:02:37,364
 so it's an ordinary expense.
 
 45
-00:02:30,994 --> 00:02:35,874
+00:02:38,914 --> 00:02:43,794
 Sometimes a company sells two kinds
 of stock together, for one price.
 
 46
-00:02:36,034 --> 00:02:42,299
+00:02:43,954 --> 00:02:50,218
 Say Bear sells 4,000 shares of common
 and 1,000 shares of preferred,
 
 47
-00:02:42,299 --> 00:02:44,514
+00:02:50,218 --> 00:02:52,434
 for $180,000 in all.
 
 48
-00:02:44,674 --> 00:02:47,314
+00:02:52,594 --> 00:02:55,234
 How much of that belongs to each one?
 
 49
-00:02:47,314 --> 00:02:49,634
+00:02:55,234 --> 00:02:57,554
 Look at what they'd sell for separately.
 
 50
-00:02:49,794 --> 00:02:56,074
+00:02:57,714 --> 00:03:03,994
 By now, the common trades
 at $30, so that's $120,000.
 
 51
-00:02:56,074 --> 00:03:01,274
+00:03:03,994 --> 00:03:09,194
 The preferred trades at
 $80, so that's $80,000.
 
 52
-00:03:01,274 --> 00:03:07,074
+00:03:09,194 --> 00:03:14,994
 Together, they'd be worth $200,000,
 and the common is 60% of it.
 
 53
-00:03:07,074 --> 00:03:13,954
+00:03:14,994 --> 00:03:21,874
 So give the common 60% of the
 $180,000, and the preferred 40%.
 
 54
-00:03:13,954 --> 00:03:16,194
+00:03:21,874 --> 00:03:24,114
 That's the proportional method.
 
 55
-00:03:16,194 --> 00:03:21,634
+00:03:24,114 --> 00:03:29,554
 After that, split each one into
 par and APIC, the same as before.
 
 56
-00:03:21,634 --> 00:03:25,314
+00:03:29,554 --> 00:03:33,234
 And what if only the
 common has a market price?
 
 57
-00:03:25,314 --> 00:03:27,714
+00:03:33,234 --> 00:03:35,634
 Then you use the incremental method.
 
 58
-00:03:27,714 --> 00:03:30,531
+00:03:35,634 --> 00:03:38,451
 The common gets its full $120,000,
 
 59
-00:03:30,531 --> 00:03:35,519
+00:03:38,451 --> 00:03:43,439
 and the preferred gets whatever's
 left, which is $60,000.
 
 60
-00:03:36,219 --> 00:03:38,219
+00:03:44,989 --> 00:03:46,989
 Now take the cash away.
 
 61
-00:03:38,219 --> 00:03:42,939
+00:03:46,989 --> 00:03:51,709
 Bear wants a building, and it pays
 with 5,000 shares of its stock.
 
 62
-00:03:42,939 --> 00:03:44,939
+00:03:51,709 --> 00:03:53,709
 What does it put in the books?
 
 63
-00:03:44,939 --> 00:03:49,899
+00:03:53,709 --> 00:03:58,669
 An appraiser says that the
 building is worth $140,000.
 
 64
-00:03:49,899 --> 00:03:55,099
+00:03:58,669 --> 00:04:03,869
 But Bear's stock trades every
 day, and right now, it's at $30.
 
 65
-00:03:55,339 --> 00:04:01,499
+00:04:04,109 --> 00:04:10,269
 5,000 shares, at $30 each, is $150,000.
 
 66
-00:04:01,499 --> 00:04:03,579
+00:04:10,269 --> 00:04:12,349
 So we have two answers.
 
 67
-00:04:03,579 --> 00:04:05,099
+00:04:12,349 --> 00:04:13,869
 Which one wins?
 
 68
-00:04:05,099 --> 00:04:09,314
+00:04:13,869 --> 00:04:18,084
 The rule for property is to use
 the fair value of what you give,
 
 69
-00:04:09,314 --> 00:04:13,419
+00:04:18,084 --> 00:04:22,189
 or of what you get, whichever
 is more readily determinable.
 
 70
-00:04:13,419 --> 00:04:15,899
+00:04:22,189 --> 00:04:24,669
 That just means easier to find.
 
 71
-00:04:15,899 --> 00:04:18,699
+00:04:24,669 --> 00:04:27,469
 An appraisal is one person's opinion.
 
 72
-00:04:18,699 --> 00:04:22,619
+00:04:27,469 --> 00:04:31,389
 A price in an active market
 is what people really pay.
 
 73
-00:04:22,619 --> 00:04:25,019
+00:04:31,389 --> 00:04:33,789
 So here, the stock wins.
 
 74
-00:04:25,019 --> 00:04:29,019
+00:04:33,789 --> 00:04:37,789
 If Bear's stock didn't trade anywhere,
 you'd turn to the appraisal.
 
 75
-00:04:29,179 --> 00:04:31,507
+00:04:39,339 --> 00:04:41,667
 Debit the building for $150,000,
 
 76
-00:04:31,507 --> 00:04:34,859
+00:04:41,667 --> 00:04:45,019
 and split the credit
 the way you always do.
 
 77
-00:04:34,859 --> 00:04:40,019
+00:04:45,019 --> 00:04:50,179
 $5 of par, on 5,000 shares, is $25,000.
 
 78
-00:04:40,019 --> 00:04:43,703
+00:04:50,179 --> 00:04:53,863
 And the other $125,000 is APIC.
 
 79
-00:04:44,403 --> 00:04:47,515
+00:04:55,413 --> 00:04:58,525
 Next, Bear needs to pay its lawyer.
 
 80
-00:04:47,515 --> 00:04:53,995
+00:04:58,525 --> 00:05:05,005
 The bill is $14,000, and the lawyer
 agrees to take 500 shares instead.
 
 81
-00:04:53,995 --> 00:04:59,675
+00:05:05,005 --> 00:05:10,685
 At $30 each, those shares
 are worth $15,000.
 
 82
-00:04:59,675 --> 00:05:04,715
+00:05:10,685 --> 00:05:15,725
 So here are two numbers again, but
 this time, you don't get to choose.
 
 83
-00:05:04,715 --> 00:05:08,311
+00:05:15,725 --> 00:05:19,321
 Paying for work with stock
 is a share-based payment,
 
 84
-00:05:08,311 --> 00:05:10,235
+00:05:19,321 --> 00:05:21,245
 and that has its own rule.
 
 85
-00:05:10,235 --> 00:05:13,846
+00:05:21,245 --> 00:05:24,856
 When someone who isn't an
 employee gets paid in stock,
 
 86
-00:05:13,846 --> 00:05:17,275
+00:05:24,856 --> 00:05:28,285
 use the fair value of the
 shares on the grant date.
 
 87
-00:05:17,275 --> 00:05:23,595
+00:05:28,285 --> 00:05:34,605
 So the legal expense is $15,000,
 and not the $14,000 on the bill.
 
 88
-00:05:23,595 --> 00:05:29,006
+00:05:34,605 --> 00:05:40,016
 The par on 500 shares is
 $2,500, and the rest is APIC.
 
 89
-00:05:29,706 --> 00:05:34,026
+00:05:41,575 --> 00:05:45,895
 Last, what if all that
 Bear gets is a promise?
 
 90
-00:05:34,026 --> 00:05:38,417
+00:05:45,895 --> 00:05:50,286
 An investor signs a contract
 to buy 2,000 shares at $30,
 
 91
-00:05:38,417 --> 00:05:40,306
+00:05:50,286 --> 00:05:52,175
 and pay in installments.
 
 92
-00:05:40,306 --> 00:05:42,666
+00:05:52,175 --> 00:05:54,535
 It's called a stock subscription.
 
 93
-00:05:42,666 --> 00:05:46,106
+00:05:54,535 --> 00:05:57,975
 On the day of the signing,
 no money changes hands.
 
 94
-00:05:46,106 --> 00:05:50,186
+00:05:57,975 --> 00:06:02,055
 Later, the investor pays half,
 and then the other half.
 
 95
-00:05:50,186 --> 00:05:53,146
+00:06:02,055 --> 00:06:05,015
 Only then does Bear issue the shares.
 
 96
-00:05:53,146 --> 00:05:58,586
+00:06:05,015 --> 00:06:10,455
 On day one, debit subscriptions
 receivable for the full $60,000.
 
 97
-00:05:58,586 --> 00:06:01,626
+00:06:10,455 --> 00:06:13,495
 The par goes to common stock subscribed.
 
 98
-00:06:01,626 --> 00:06:05,026
+00:06:13,495 --> 00:06:16,895
 That account holds the place
 until the shares are issued.
 
 99
-00:06:05,026 --> 00:06:08,946
+00:06:16,895 --> 00:06:21,095
 And APIC gets its $50,000 right away.
 
 100
-00:06:08,946 --> 00:06:10,906
+00:06:22,645 --> 00:06:24,605
 Now, here's the trap.
 
 101
-00:06:10,906 --> 00:06:15,706
+00:06:24,605 --> 00:06:29,405
 That receivable looks like an
 asset, but it generally isn't one.
 
 102
-00:06:15,706 --> 00:06:18,146
+00:06:29,405 --> 00:06:31,845
 It's subtracted from equity.
 
 103
-00:06:18,146 --> 00:06:25,893
+00:06:31,845 --> 00:06:39,592
 So on day one, you add $10,000 and
 $50,000, and you take off $60,000.
 
 104
-00:06:25,893 --> 00:06:27,306
+00:06:39,592 --> 00:06:41,005
 That's zero.
 
 105
-00:06:27,306 --> 00:06:30,826
+00:06:41,005 --> 00:06:44,525
 It should be, because Bear
 hasn't collected anything yet.
 
 106
-00:06:30,826 --> 00:06:36,015
+00:06:44,525 --> 00:06:49,714
 When half the money comes in,
 the receivable drops to $30,000,
 
 107
-00:06:36,015 --> 00:06:38,293
+00:06:49,714 --> 00:06:51,992
 so equity is up by $30,000.
 
 108
-00:06:38,293 --> 00:06:41,546
+00:06:51,992 --> 00:06:55,245
 And when the rest comes in,
 the receivable is gone.
 
 109
-00:06:41,546 --> 00:06:45,057
+00:06:55,245 --> 00:06:58,756
 The $10,000 moves over to common stock,
 
 110
-00:06:45,057 --> 00:06:48,346
+00:06:58,756 --> 00:07:02,045
 and equity is up by the full $60,000.
 
 111
-00:06:48,346 --> 00:06:50,026
+00:07:02,045 --> 00:07:03,725
 There's one exception.
 
 112
-00:06:50,026 --> 00:06:54,246
+00:07:03,725 --> 00:07:07,945
 If there's substantial evidence
 that the investor will pay within a
 
 113
-00:06:54,246 --> 00:06:56,959
+00:07:07,945 --> 00:07:10,658
 reasonably short time, it can be an asset.
 
 114
-00:06:56,959 --> 00:07:00,203
+00:07:10,658 --> 00:07:13,902
 But public companies generally
 don't get that choice.
 
 115
-00:07:00,903 --> 00:07:03,534
+00:07:15,452 --> 00:07:18,083
 Here's everything on one screen.
 
 116
-00:07:03,534 --> 00:07:08,174
+00:07:18,083 --> 00:07:22,723
 For cash, par goes to common
 stock, and the rest to APIC.
 
 117
-00:07:08,174 --> 00:07:11,454
+00:07:22,723 --> 00:07:26,003
 The fees for selling the
 stock come out of APIC.
 
 118
-00:07:11,454 --> 00:07:15,896
+00:07:26,003 --> 00:07:30,445
 For property, use the fair value
 that's easier to determine,
 
 119
-00:07:15,896 --> 00:07:17,174
+00:07:30,445 --> 00:07:31,723
 yours or theirs.
 
 120
-00:07:17,174 --> 00:07:20,334
+00:07:31,723 --> 00:07:34,883
 For services from someone
 who isn't an employee,
 
 121
-00:07:20,334 --> 00:07:22,854
+00:07:34,883 --> 00:07:37,403
 use the fair value of the shares.
 
 122
-00:07:22,854 --> 00:07:26,961
+00:07:37,403 --> 00:07:41,510
 And for a promise to pay, keep the
 receivable out of your assets,
 
 123
-00:07:26,961 --> 00:07:30,303
+00:07:41,510 --> 00:07:44,852
 and subtract it from equity
 until the cash arrives.
 
 124
-00:07:31,003 --> 00:07:33,156
+00:07:46,402 --> 00:07:48,555
 Now you try one from the book.
 
 125
-00:07:33,156 --> 00:07:37,116
+00:07:48,555 --> 00:07:52,515
 Grizzly Inc. gives up some of
 its stock for a piece of land.
 
 126
-00:07:37,116 --> 00:07:40,217
+00:07:52,515 --> 00:07:55,616
 You'll see a few different
 values for that land,
 
 127
-00:07:40,217 --> 00:07:42,196
+00:07:55,616 --> 00:07:57,595
 and you only need one of them.
 
 128
-00:07:42,196 --> 00:07:44,540
+00:07:57,595 --> 00:07:59,939
 Stop the video here, and work it out.
 
 129
-00:07:53,240 --> 00:07:56,677
+00:08:08,639 --> 00:08:12,076
 Look for the fair value
 that's easiest to determine.
 
 130
-00:07:56,677 --> 00:07:59,077
+00:08:12,076 --> 00:08:14,476
 The land has only an appraisal.
 
 131
-00:07:59,077 --> 00:08:03,077
+00:08:14,476 --> 00:08:18,476
 But the stock trades
 actively, at $45 a share.
 
 132
-00:08:03,237 --> 00:08:10,757
+00:08:18,636 --> 00:08:26,156
 8,000 shares, times $45, is
 $360,000, so that's the answer.
 
 133
-00:08:10,757 --> 00:08:15,077
+00:08:26,156 --> 00:08:30,476
 The land goes on the books at $360,000.
 
 134
-00:08:15,077 --> 00:08:19,957
+00:08:30,476 --> 00:08:35,356
 $10 of par on each share makes
 $80,000 of common stock,
 
 135
-00:08:19,957 --> 00:08:23,797
+00:08:35,356 --> 00:08:39,196
 and the other $280,000 is APIC.
 
 136
-00:08:23,797 --> 00:08:25,957
+00:08:39,196 --> 00:08:41,356
 Now the wrong answers.
 
 137
-00:08:25,957 --> 00:08:29,157
+00:08:41,356 --> 00:08:44,556
 $80,000 is only the par.
 
 138
-00:08:29,157 --> 00:08:31,317
+00:08:44,556 --> 00:08:46,716
 Par tells you how to split the credit.
 
 139
-00:08:31,317 --> 00:08:34,037
+00:08:46,716 --> 00:08:49,436
 It doesn't tell you
 what the land is worth.
 
 140
-00:08:34,037 --> 00:08:37,397
+00:08:49,436 --> 00:08:52,796
 $300,000 is what the seller paid for it.
 
 141
-00:08:37,397 --> 00:08:40,997
+00:08:52,796 --> 00:08:56,396
 That was the seller's cost,
 and it isn't Grizzly's.
 
 142
-00:08:40,997 --> 00:08:44,597
+00:08:56,396 --> 00:08:59,996
 And $340,000 is the appraisal.
 
 143
-00:08:44,597 --> 00:08:48,792
+00:08:59,996 --> 00:09:04,191
 It's a fair guess, but a price
 from an active market beats it.
 
 144
-00:08:49,492 --> 00:08:51,412
+00:09:05,741 --> 00:09:07,661
 That's issuing stock.
 
 145
-00:08:51,412 --> 00:08:54,296
+00:09:07,661 --> 00:09:10,545
 The full chapter is free on cpabear.com,
 
 146
-00:08:54,296 --> 00:08:57,812
+00:09:10,545 --> 00:09:14,061
 along with practice
 questions and simulations.
 
 147
-00:08:57,812 --> 00:09:00,901
+00:09:14,061 --> 00:09:17,150
 In the next video, we'll
 look at preferred stock,
 
 148
-00:09:00,901 --> 00:09:04,132
+00:09:17,150 --> 00:09:20,381
 and at who gets paid first
 when there's a dividend.
 
 149
-00:09:04,132 --> 00:09:05,130
+00:09:20,381 --> 00:09:21,379
 See you there.

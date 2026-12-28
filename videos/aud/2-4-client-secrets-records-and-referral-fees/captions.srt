@@ -33,588 +33,588 @@ If you ran that firm, you'd be tempted.
 No money, no papers.
 
 9
-00:00:25,177 --> 00:00:27,217
+00:00:25,177 --> 00:00:27,537
 So can you do that?
 
 10
-00:00:27,217 --> 00:00:31,756
+00:00:29,087 --> 00:00:33,626
 In this video, we'll follow the firm
 and the bakery through four awkward
 
 11
-00:00:31,756 --> 00:00:33,310
+00:00:33,626 --> 00:00:35,180
 moments, and by the end,
 
 12
-00:00:33,310 --> 00:00:37,005
+00:00:35,180 --> 00:00:38,875
 you'll know exactly which
 folders you can hold on to.
 
 13
-00:00:37,705 --> 00:00:40,825
+00:00:40,425 --> 00:00:43,545
 Go back a year, while
 Ruth's still a client.
 
 14
-00:00:40,825 --> 00:00:42,105
+00:00:43,545 --> 00:00:44,825
 The phone rings.
 
 15
-00:00:42,105 --> 00:00:45,625
+00:00:44,825 --> 00:00:48,345
 It's a bigger bakery, and
 it wants to buy hers.
 
 16
-00:00:45,625 --> 00:00:48,145
+00:00:48,345 --> 00:00:50,865
 Could you just tell them
 what she makes in a month?
 
 17
-00:00:48,145 --> 00:00:51,385
+00:00:50,865 --> 00:00:54,105
 They're friendly, and
 it might even help her.
 
 18
-00:00:51,385 --> 00:00:53,065
+00:00:54,105 --> 00:00:55,785
 So here's the rule.
 
 19
-00:00:53,065 --> 00:00:56,185
+00:00:55,785 --> 00:00:58,905
 You need the client's specific consent.
 
 20
-00:00:56,185 --> 00:00:59,945
+00:00:58,905 --> 00:01:02,665
 Ruth has to say yes to this,
 not to you in general.
 
 21
-00:00:59,945 --> 00:01:04,025
+00:01:02,665 --> 00:01:06,745
 If she does, share what she
 agreed to, and nothing more.
 
 22
-00:01:04,265 --> 00:01:07,865
+00:01:06,985 --> 00:01:10,585
 Without her consent, there
 are a few exceptions.
 
 23
-00:01:07,865 --> 00:01:12,025
+00:01:10,585 --> 00:01:14,745
 One is the law, like a valid
 subpoena that can be enforced.
 
 24
-00:01:12,025 --> 00:01:13,705
+00:01:14,745 --> 00:01:16,425
 Then you comply.
 
 25
-00:01:13,705 --> 00:01:17,872
+00:01:16,425 --> 00:01:20,592
 Another is when somebody is
 checking on you: a peer reviewer,
 
 26
-00:01:17,872 --> 00:01:22,505
+00:01:20,592 --> 00:01:25,225
 a state board of accountancy, the
 AICPA, or your state society.
 
 27
-00:01:22,505 --> 00:01:24,265
+00:01:25,225 --> 00:01:26,985
 You can cooperate with them.
 
 28
-00:01:24,425 --> 00:01:28,825
+00:01:27,145 --> 00:01:31,545
 And her secrets are never a reason
 to break the professional standards.
 
 29
-00:01:29,065 --> 00:01:32,345
+00:01:31,785 --> 00:01:35,065
 But a friendly buyer isn't on that list.
 
 30
-00:01:32,505 --> 00:01:35,097
+00:01:35,225 --> 00:01:37,817
 So you say that you can't
 talk about a client,
 
 31
-00:01:35,097 --> 00:01:37,648
+00:01:37,817 --> 00:01:40,368
 and you let Ruth know that they called.
 
 32
-00:01:38,348 --> 00:01:40,936
+00:01:41,918 --> 00:01:44,506
 The next month, Theo's in a hurry.
 
 33
-00:01:40,936 --> 00:01:45,256
+00:01:44,506 --> 00:01:48,826
 He's on the firm's staff, and he
 has a long sales report from Cub.
 
 34
-00:01:45,256 --> 00:01:47,016
+00:01:48,826 --> 00:01:50,586
 He'd like a quick summary.
 
 35
-00:01:47,016 --> 00:01:51,576
+00:01:50,586 --> 00:01:55,146
 So he opens a free chatbot, and
 he's about to paste it all in.
 
 36
-00:01:51,576 --> 00:01:53,016
+00:01:55,146 --> 00:01:56,586
 Is that a problem?
 
 37
-00:01:53,256 --> 00:01:55,176
+00:01:56,826 --> 00:01:58,746
 Read the chatbot's terms.
 
 38
-00:01:55,176 --> 00:01:58,214
+00:01:58,746 --> 00:02:01,784
 They say that the company
 behind it can keep
 
 39
-00:01:58,214 --> 00:02:00,536
+00:02:01,784 --> 00:02:04,106
 whatever you type, and use it.
 
 40
-00:02:00,536 --> 00:02:04,336
+00:02:04,106 --> 00:02:07,906
 So Theo would be handing
 Ruth's numbers to a stranger.
 
 41
-00:02:04,336 --> 00:02:07,376
+00:02:07,906 --> 00:02:11,226
 It's the same as telling
 that buyer on the phone.
 
 42
-00:02:07,376 --> 00:02:10,376
+00:02:12,776 --> 00:02:15,776
 That doesn't mean that he can't use AI.
 
 43
-00:02:10,376 --> 00:02:14,536
+00:02:15,776 --> 00:02:19,936
 First, the firm should tell the
 client that it uses an outside tool.
 
 44
-00:02:14,536 --> 00:02:18,776
+00:02:19,936 --> 00:02:24,176
 And then it needs one of two
 things before any data goes in.
 
 45
-00:02:18,776 --> 00:02:22,653
+00:02:24,176 --> 00:02:28,053
 One is a contract that makes the
 provider keep it confidential,
 
 46
-00:02:22,653 --> 00:02:25,216
+00:02:28,053 --> 00:02:30,616
 and good reason to believe that it can.
 
 47
-00:02:25,216 --> 00:02:28,456
+00:02:30,616 --> 00:02:33,856
 Or Ruth gives her specific consent.
 
 48
-00:02:28,456 --> 00:02:33,256
+00:02:33,856 --> 00:02:38,656
 The firm has a tool like that, under
 a contract, and Theo uses that one.
 
 49
-00:02:33,256 --> 00:02:37,831
+00:02:38,656 --> 00:02:43,231
 And then he checks the summary
 himself, because it's still his work.
 
 50
-00:02:38,531 --> 00:02:41,620
+00:02:44,781 --> 00:02:47,870
 Then two people offer the firm money.
 
 51
-00:02:41,620 --> 00:02:46,580
+00:02:47,870 --> 00:02:52,830
 An insurance broker says, get
 Ruth to buy her policy from us,
 
 52
-00:02:46,580 --> 00:02:48,740
+00:02:52,830 --> 00:02:54,990
 and we'll send you $900.
 
 53
-00:02:48,740 --> 00:02:53,845
+00:02:54,990 --> 00:03:00,095
 And another CPA firm says, send
 her to us for her sales tax,
 
 54
-00:02:53,845 --> 00:02:56,100
+00:03:00,095 --> 00:03:02,350
 and we'll send you $1,500.
 
 55
-00:02:56,100 --> 00:02:58,500
+00:03:02,350 --> 00:03:04,750
 They look the same, don't they?
 
 56
-00:02:58,500 --> 00:02:59,820
+00:03:04,750 --> 00:03:06,070
 They aren't.
 
 57
-00:02:59,820 --> 00:03:01,900
+00:03:06,070 --> 00:03:08,150
 The first is a commission.
 
 58
-00:03:01,900 --> 00:03:06,100
+00:03:08,150 --> 00:03:12,350
 You're being paid to recommend
 something that somebody else sells.
 
 59
-00:03:06,100 --> 00:03:09,860
+00:03:12,350 --> 00:03:16,110
 For a client that you audit
 or review, it isn't allowed,
 
 60
-00:03:09,860 --> 00:03:13,020
+00:03:16,110 --> 00:03:19,270
 and telling her about it
 doesn't make it all right.
 
 61
-00:03:13,020 --> 00:03:15,015
+00:03:19,270 --> 00:03:21,265
 The second is a referral fee,
 
 62
-00:03:15,015 --> 00:03:18,420
+00:03:21,265 --> 00:03:24,670
 because you're recommending
 the services of a CPA.
 
 63
-00:03:18,420 --> 00:03:22,305
+00:03:24,670 --> 00:03:28,555
 That's allowed with any client,
 even one that you audit,
 
 64
-00:03:22,305 --> 00:03:24,140
+00:03:28,555 --> 00:03:30,390
 as long as you tell her.
 
 65
-00:03:24,140 --> 00:03:26,220
+00:03:30,390 --> 00:03:32,470
 So ask what you're recommending.
 
 66
-00:03:26,220 --> 00:03:29,500
+00:03:32,470 --> 00:03:35,750
 If it's a CPA's services,
 you tell the client.
 
 67
-00:03:29,500 --> 00:03:33,754
+00:03:35,750 --> 00:03:40,004
 If it's anything else, and you audit
 that client, you turn it down.
 
 68
-00:03:34,454 --> 00:03:36,675
+00:03:41,554 --> 00:03:43,775
 Now we're back where we started.
 
 69
-00:03:36,675 --> 00:03:39,955
+00:03:43,775 --> 00:03:47,055
 Ruth is leaving, and she wants everything.
 
 70
-00:03:40,195 --> 00:03:42,915
+00:03:47,295 --> 00:03:50,015
 Don't sort the papers by what she owes.
 
 71
-00:03:42,915 --> 00:03:45,875
+00:03:50,015 --> 00:03:52,975
 Sort them by who made them, and for whom.
 
 72
-00:03:46,035 --> 00:03:48,035
+00:03:53,135 --> 00:03:55,135
 Some of them, she gave to you.
 
 73
-00:03:48,035 --> 00:03:52,595
+00:03:55,135 --> 00:03:59,695
 Those are hers, and they go
 back, whether she's paid or not.
 
 74
-00:03:52,595 --> 00:03:56,755
+00:03:59,695 --> 00:04:03,855
 Some of them, you made for her, because
 that's what she hired you to do.
 
 75
-00:03:56,755 --> 00:04:01,155
+00:04:03,855 --> 00:04:08,255
 She gets those too, but you can wait
 until she's paid you for that work.
 
 76
-00:04:01,155 --> 00:04:03,715
+00:04:08,255 --> 00:04:10,815
 It has to be that same work.
 
 77
-00:04:03,715 --> 00:04:07,955
+00:04:10,815 --> 00:04:15,055
 The same goes for adjusting entries
 that never made it into her books.
 
 78
-00:04:07,955 --> 00:04:11,795
+00:04:15,055 --> 00:04:18,895
 And some of them, you made
 for yourself, to do your job.
 
 79
-00:04:11,795 --> 00:04:13,875
+00:04:18,895 --> 00:04:20,975
 Those are your working papers.
 
 80
-00:04:13,875 --> 00:04:17,272
+00:04:20,975 --> 00:04:24,372
 They belong to the firm, and you
 don't have to hand them over.
 
 81
-00:04:17,972 --> 00:04:20,052
+00:04:25,922 --> 00:04:28,002
 So let's open the cabinet.
 
 82
-00:04:20,052 --> 00:04:24,532
+00:04:28,002 --> 00:04:32,482
 The $6,000 is for keeping her
 ledger, and nothing else.
 
 83
-00:04:24,532 --> 00:04:26,852
+00:04:32,482 --> 00:04:34,802
 There are bank statements
 that she sent you.
 
 84
-00:04:26,852 --> 00:04:29,332
+00:04:34,802 --> 00:04:37,282
 There's the general
 ledger that you prepared.
 
 85
-00:04:29,332 --> 00:04:31,252
+00:04:37,282 --> 00:04:39,202
 There's last year's tax return.
 
 86
-00:04:31,252 --> 00:04:34,692
+00:04:39,202 --> 00:04:42,642
 You prepared that, too, and
 she paid for it in April.
 
 87
-00:04:34,692 --> 00:04:36,692
+00:04:42,642 --> 00:04:44,642
 And there's your audit file.
 
 88
-00:04:36,932 --> 00:04:40,772
+00:04:44,882 --> 00:04:48,722
 Which of these can you hold
 until you get the $6,000?
 
 89
-00:04:40,932 --> 00:04:43,565
+00:04:48,882 --> 00:04:51,515
 Stop the video here, and work it out.
 
 90
-00:04:51,165 --> 00:04:54,924
+00:04:59,115 --> 00:05:02,874
 The bank statements came
 from her, so they go back.
 
 91
-00:04:54,924 --> 00:04:58,724
+00:05:02,874 --> 00:05:06,674
 You made the tax return, but
 she's paid for that work.
 
 92
-00:04:58,724 --> 00:05:00,524
+00:05:06,674 --> 00:05:08,474
 So she gets it now.
 
 93
-00:05:00,524 --> 00:05:04,924
+00:05:08,474 --> 00:05:12,874
 The audit file is yours, and
 paying the bill won't change that.
 
 94
-00:05:04,924 --> 00:05:06,524
+00:05:12,874 --> 00:05:14,474
 That leaves the ledger.
 
 95
-00:05:06,524 --> 00:05:09,924
+00:05:14,474 --> 00:05:17,874
 You made it for her, and
 she still owes you for it.
 
 96
-00:05:09,924 --> 00:05:11,772
+00:05:17,874 --> 00:05:19,722
 So that one can wait.
 
 97
-00:05:12,472 --> 00:05:14,362
+00:05:21,272 --> 00:05:23,162
 And you can't sit on it.
 
 98
-00:05:14,362 --> 00:05:16,522
+00:05:23,162 --> 00:05:25,322
 She asks on September 3.
 
 99
-00:05:16,522 --> 00:05:20,618
+00:05:25,322 --> 00:05:29,418
 You answer as soon as practicable,
 and no later than 45 days,
 
 100
-00:05:20,618 --> 00:05:24,122
+00:05:29,418 --> 00:05:32,922
 unless something truly
 unusual gets in the way.
 
 101
-00:05:24,122 --> 00:05:26,122
+00:05:32,922 --> 00:05:34,922
 That's October 18.
 
 102
-00:05:26,282 --> 00:05:30,171
+00:05:35,082 --> 00:05:38,971
 You can charge a reasonable fee for
 the time that it takes to find the
 
 103
-00:05:30,171 --> 00:05:31,362
+00:05:38,971 --> 00:05:40,162
 papers and copy them.
 
 104
-00:05:31,362 --> 00:05:35,137
+00:05:40,162 --> 00:05:43,937
 But if you keep her bank statements
 to make her pay the bill,
 
 105
-00:05:35,137 --> 00:05:36,882
+00:05:43,937 --> 00:05:45,682
 that's an act discreditable.
 
 106
-00:05:36,882 --> 00:05:40,639
+00:05:45,682 --> 00:05:49,439
 That's what the Code calls something
 that shames the whole profession.
 
 107
-00:05:41,339 --> 00:05:44,939
+00:05:50,989 --> 00:05:54,589
 So that's one bakery, and four moments.
 
 108
-00:05:44,939 --> 00:05:47,019
+00:05:54,589 --> 00:05:56,669
 A stranger asks about her.
 
 109
-00:05:47,019 --> 00:05:50,699
+00:05:56,669 --> 00:06:00,349
 You need her consent, or a real exception.
 
 110
-00:05:50,699 --> 00:05:52,579
+00:06:00,349 --> 00:06:02,229
 A tool wants her data.
 
 111
-00:05:52,579 --> 00:05:57,979
+00:06:02,229 --> 00:06:07,629
 The provider is a stranger too, so
 get a contract, or her consent.
 
 112
-00:05:57,979 --> 00:05:59,899
+00:06:07,629 --> 00:06:09,549
 Somebody offers you money.
 
 113
-00:05:59,899 --> 00:06:05,139
+00:06:09,549 --> 00:06:14,789
 For an audit client, only take it
 for a CPA's services, and tell her.
 
 114
-00:06:05,139 --> 00:06:09,532
+00:06:14,789 --> 00:06:19,182
 And when she leaves without paying,
 what she gave you still goes back.
 
 115
-00:06:10,232 --> 00:06:11,425
+00:06:20,732 --> 00:06:21,925
 Here's one from the book.
 
 116
-00:06:11,425 --> 00:06:16,225
+00:06:21,925 --> 00:06:26,725
 The client is Bear, and Bear
 hasn't agreed to anything.
 
 117
-00:06:16,385 --> 00:06:19,345
+00:06:26,885 --> 00:06:29,845
 Four different people want
 to see something about it.
 
 118
-00:06:19,345 --> 00:06:22,065
+00:06:29,845 --> 00:06:32,565
 Three of them are on
 the list of exceptions.
 
 119
-00:06:22,225 --> 00:06:24,849
+00:06:32,725 --> 00:06:35,349
 Stop the video here, and work it out.
 
 120
-00:06:33,549 --> 00:06:36,749
+00:06:44,049 --> 00:06:47,249
 Go down the list, and
 look for the exception.
 
 121
-00:06:36,909 --> 00:06:41,589
+00:06:47,409 --> 00:06:52,089
 A subpoena is the law, and this
 one is valid and enforceable.
 
 122
-00:06:41,589 --> 00:06:42,989
+00:06:52,089 --> 00:06:53,489
 So that's fine.
 
 123
-00:06:42,989 --> 00:06:47,229
+00:06:53,489 --> 00:06:57,729
 A peer reviewer is checking on
 the firm, so that's fine, too.
 
 124
-00:06:47,229 --> 00:06:50,669
+00:06:57,729 --> 00:07:01,169
 And so is the state board,
 when it asks about the audit.
 
 125
-00:06:50,669 --> 00:06:51,949
+00:07:01,169 --> 00:07:02,449
 But the bank?
 
 126
-00:06:52,109 --> 00:06:53,709
+00:07:02,609 --> 00:07:04,209
 It feels harmless.
 
 127
-00:06:53,709 --> 00:06:57,709
+00:07:04,209 --> 00:07:08,209
 It's Bear's own bank, and
 Bear probably wants the loan.
 
 128
-00:06:57,949 --> 00:07:01,629
+00:07:08,449 --> 00:07:12,129
 But there's no exception for
 a bank that asks nicely.
 
 129
-00:07:01,629 --> 00:07:04,280
+00:07:12,129 --> 00:07:14,779
 The firm has to ask Bear first.
 
 130
-00:07:04,980 --> 00:07:08,580
+00:07:16,329 --> 00:07:19,929
 So with a client's papers,
 ask who made them.
 
 131
-00:07:08,580 --> 00:07:11,860
+00:07:19,929 --> 00:07:23,209
 And with a client's
 secrets, ask the client.
 
 132
-00:07:11,860 --> 00:07:16,797
+00:07:23,209 --> 00:07:28,147
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 133
-00:07:16,797 --> 00:07:20,500
+00:07:28,147 --> 00:07:31,849
 and a simulation on fees,
 records, and secrets.
 
 134
-00:07:20,500 --> 00:07:24,260
+00:07:31,849 --> 00:07:35,609
 In the next video, a
 private client goes public.
 
 135
-00:07:24,260 --> 00:07:27,583
+00:07:35,609 --> 00:07:38,933
 The firm hasn't changed, and
 the work hasn't changed,
 
 136
-00:07:27,583 --> 00:07:30,260
+00:07:38,933 --> 00:07:41,609
 but some of it isn't allowed anymore.
 
 137
-00:07:30,420 --> 00:07:31,531
+00:07:41,769 --> 00:07:42,881
 See you there.

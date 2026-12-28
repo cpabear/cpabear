@@ -1112,7 +1112,7 @@ await ruler.evaluate(() => document.fonts.ready);
 await ruler.addStyleTag({ content: ".hl, mark > i { display: none !important; } .lit { margin: 0 !important; padding: 0 !important; }" }); // a highlight reaches past its text on purpose
 const ROOMY = 200; // a board with this many pixels to spare gets a wave as its separator
 // Text is easier to read when it stops well short of the right edge, so a board with the height for it wraps its text early (see "open" in kit.css).
-const OPEN = [260, 220, 180, 140], SPARE = 36, GROWS = 70; // how much to leave at the right, the most first; what has to be left over below; and how much taller the board may get, about a line (none for a table's rows and for cards)
+const OPEN = meta.spoken ? [260, 220, 180, 140] : [], SPARE = 36, GROWS = 70; // how much to leave at the right, the most first; what has to be left over below; and how much taller the board may get, about a line (none for a table's rows and for cards)
 const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS]) => {
   const result = {};
   const crowds = (el) => el.nextElementSibling && el.getBoundingClientRect().right > el.nextElementSibling.getBoundingClientRect().left - 20; // a bar's label runs into the next
@@ -1194,8 +1194,9 @@ const nextSize = Math.min(44, Math.floor((44 * 1520) / nextWide));
 if (nextSize < 36) fail(`outro: the next video's title is too long for the arrow (${nextSize}px)`);
 // The names of the video's parts are one size, as large as the longest name and the rows allow.
 const [part, partWide, rowTall] = await ruler.$eval(".contents ol", (ol) => { const all = [...ol.querySelectorAll("span")], long = all.reduce((a, b) => (b.offsetWidth > a.offsetWidth ? b : a)); return [long.textContent, long.offsetWidth, ol.firstElementChild.offsetHeight]; });
-const partSize = Math.min(44, Math.floor(rowTall * 0.62), Math.floor((44 * 688) / partWide));
-if (partSize < 36) fail(partWide > 724 * 1.22 ? `the heading "${part}" is too long for the list of the video's parts (${partSize}px); shorten it` : "too many scenes for the list of the video's parts; put two together");
+const byWidth = Math.max(Math.floor((44 * 688) / partWide), Math.min(36, Math.floor((44 * 760) / partWide))); // a long one may take some of the room at the right
+const partSize = Math.min(44, Math.floor(rowTall * 0.62), byWidth);
+if (partSize < 36) fail(byWidth < 36 ? `the heading "${part}" is too long for the list of the video's parts (${partSize}px); shorten it` : "too many scenes for the list of the video's parts; put two together");
 // How much room each choice's explanation takes, which kit.js opens as it comes.
 const room = await ruler.$$eval(".ans", (all) => all.map((a) => (a.querySelector(".sub")?.getBoundingClientRect().height ?? 0).toFixed(1)));
 let choice = 0;

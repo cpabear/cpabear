@@ -43,624 +43,624 @@ one that isn't a favor.
 We're going to sue you.
 
 11
-00:00:32,278 --> 00:00:34,603
+00:00:33,588 --> 00:00:35,913
 In this video, we'll answer all six,
 
 12
-00:00:34,603 --> 00:00:38,082
+00:00:35,913 --> 00:00:39,392
 and you'll see where the
 line is on each of them.
 
 13
-00:00:38,782 --> 00:00:41,757
+00:00:40,942 --> 00:00:43,917
 Keeping the books is a nonattest service,
 
 14
-00:00:41,757 --> 00:00:45,166
+00:00:43,917 --> 00:00:47,326
 which means that it isn't
 an audit or a review.
 
 15
-00:00:45,166 --> 00:00:48,406
+00:00:47,326 --> 00:00:50,566
 A firm can do a lot of
 those for a private client.
 
 16
-00:00:48,406 --> 00:00:51,086
+00:00:50,566 --> 00:00:53,246
 What matters is who decides.
 
 17
-00:00:51,086 --> 00:00:53,646
+00:00:53,246 --> 00:00:55,806
 The firm can suggest a journal entry.
 
 18
-00:00:53,646 --> 00:00:56,606
+00:00:55,806 --> 00:00:58,766
 But somebody at Panda has to approve it.
 
 19
-00:00:56,606 --> 00:00:58,606
+00:00:58,766 --> 00:01:00,766
 Then the firm can post it.
 
 20
-00:00:58,606 --> 00:01:01,686
+00:01:00,766 --> 00:01:03,846
 And Panda answers for its own books.
 
 21
-00:01:01,686 --> 00:01:05,886
+00:01:03,846 --> 00:01:08,206
 So the firm does the work, and
 Panda makes the decisions.
 
 22
-00:01:05,886 --> 00:01:09,766
+00:01:09,756 --> 00:01:13,636
 Before any of that starts, a
 few things have to be true.
 
 23
-00:01:09,766 --> 00:01:12,926
+00:01:13,636 --> 00:01:16,796
 Panda agrees to make the
 management decisions.
 
 24
-00:01:12,926 --> 00:01:16,897
+00:01:16,796 --> 00:01:20,767
 It picks somebody to oversee the
 work, a person with the skill,
 
 25
-00:01:16,897 --> 00:01:19,086
+00:01:20,767 --> 00:01:22,956
 knowledge, or experience to do it.
 
 26
-00:01:19,086 --> 00:01:22,686
+00:01:22,956 --> 00:01:26,556
 And Panda takes responsibility
 for how it turns out.
 
 27
-00:01:22,686 --> 00:01:26,126
+00:01:26,556 --> 00:01:29,996
 The firm should put all
 of that in writing first.
 
 28
-00:01:26,126 --> 00:01:28,526
+00:01:29,996 --> 00:01:32,396
 So the books are a yes.
 
 29
-00:01:28,526 --> 00:01:29,806
+00:01:32,396 --> 00:01:33,676
 And the checks?
 
 30
-00:01:29,806 --> 00:01:31,086
+00:01:33,676 --> 00:01:34,956
 That's a no.
 
 31
-00:01:31,086 --> 00:01:35,166
+00:01:34,956 --> 00:01:39,036
 If you sign the checks, you
 decide where Panda's money goes.
 
 32
-00:01:35,166 --> 00:01:38,829
+00:01:39,036 --> 00:01:42,699
 That's management's job, even
 if it's only for the summer.
 
 33
-00:01:39,529 --> 00:01:40,788
+00:01:44,249 --> 00:01:45,508
 Now, the brand.
 
 34
-00:01:40,788 --> 00:01:42,888
+00:01:45,508 --> 00:01:47,608
 Panda bought another company,
 
 35
-00:01:42,888 --> 00:01:46,388
+00:01:47,608 --> 00:01:51,108
 and it needs a value for
 that company's brand.
 
 36
-00:01:46,388 --> 00:01:47,748
+00:01:51,108 --> 00:01:52,468
 Here's the trouble.
 
 37
-00:01:47,748 --> 00:01:50,468
+00:01:52,468 --> 00:01:55,188
 If the firm comes up with
 the number in the fall,
 
 38
-00:01:50,468 --> 00:01:53,668
+00:01:55,188 --> 00:01:58,388
 it has to audit its own
 number in the winter.
 
 39
-00:01:53,668 --> 00:01:57,908
+00:01:58,388 --> 00:02:02,628
 That's self-review, and nobody
 likes to find their own mistakes.
 
 40
-00:01:58,148 --> 00:02:01,348
+00:02:04,178 --> 00:02:07,378
 So the Code has a rule with two tests.
 
 41
-00:02:01,348 --> 00:02:04,068
+00:02:07,378 --> 00:02:10,098
 Is the result material to the statements?
 
 42
-00:02:04,068 --> 00:02:07,508
+00:02:10,098 --> 00:02:13,538
 And does it take a lot of
 judgment to get there?
 
 43
-00:02:07,668 --> 00:02:13,028
+00:02:13,698 --> 00:02:19,058
 If it's yes to both, independence is
 impaired, and a safeguard won't help.
 
 44
-00:02:13,268 --> 00:02:14,788
+00:02:19,298 --> 00:02:20,818
 So take the brand.
 
 45
-00:02:14,788 --> 00:02:19,588
+00:02:20,818 --> 00:02:25,618
 It's material, and two experts could
 come up with very different numbers.
 
 46
-00:02:19,588 --> 00:02:20,788
+00:02:25,618 --> 00:02:26,818
 That's a no.
 
 47
-00:02:21,108 --> 00:02:23,428
+00:02:27,138 --> 00:02:29,458
 What about a small trademark?
 
 48
-00:02:23,428 --> 00:02:28,708
+00:02:29,458 --> 00:02:34,738
 It takes just as much judgment, but
 it isn't material, so it's allowed.
 
 49
-00:02:28,708 --> 00:02:32,388
+00:02:34,738 --> 00:02:38,418
 And then there's the pension,
 which surprises people.
 
 50
-00:02:32,388 --> 00:02:34,868
+00:02:38,418 --> 00:02:40,898
 The liability is huge.
 
 51
-00:02:34,868 --> 00:02:37,340
+00:02:40,898 --> 00:02:43,370
 But actuaries use established methods,
 
 52
-00:02:37,340 --> 00:02:39,828
+00:02:43,370 --> 00:02:45,858
 and they come out close to each other.
 
 53
-00:02:39,828 --> 00:02:44,683
+00:02:45,858 --> 00:02:50,713
 So the firm can do that one, as long
 as Panda still makes the decisions.
 
 54
-00:02:45,383 --> 00:02:46,974
+00:02:52,263 --> 00:02:53,854
 Message number four.
 
 55
-00:02:47,214 --> 00:02:49,877
+00:02:54,094 --> 00:02:56,757
 If a client doesn't pay for a long time,
 
 56
-00:02:49,877 --> 00:02:53,134
+00:02:56,757 --> 00:03:00,014
 it starts to look like
 you've lent it money.
 
 57
-00:02:53,134 --> 00:02:57,534
+00:03:00,014 --> 00:03:04,414
 So the Code looks at two things on
 the day that the new report goes out.
 
 58
-00:02:57,694 --> 00:03:00,734
+00:03:04,574 --> 00:03:07,614
 Are the unpaid fees
 significant to the firm?
 
 59
-00:03:00,734 --> 00:03:04,414
+00:03:07,614 --> 00:03:11,294
 And were they for work done
 more than a year before?
 
 60
-00:03:04,574 --> 00:03:08,254
+00:03:11,454 --> 00:03:15,134
 If it's both, the threat
 isn't at an acceptable level.
 
 61
-00:03:08,654 --> 00:03:13,214
+00:03:15,534 --> 00:03:20,094
 Panda has three unpaid bills,
 and they're all significant.
 
 62
-00:03:13,214 --> 00:03:16,054
+00:03:20,094 --> 00:03:22,934
 There's last year's audit, a tax return,
 
 63
-00:03:16,054 --> 00:03:18,654
+00:03:22,934 --> 00:03:25,534
 and some early work on this year's audit.
 
 64
-00:03:18,814 --> 00:03:22,494
+00:03:25,694 --> 00:03:29,374
 The new report is dated March 15, Year 3.
 
 65
-00:03:22,494 --> 00:03:24,334
+00:03:29,374 --> 00:03:31,214
 Which of them are too old?
 
 66
-00:03:24,334 --> 00:03:26,804
+00:03:31,214 --> 00:03:33,684
 Stop the video here, and work it out.
 
 67
-00:03:34,404 --> 00:03:40,004
+00:03:41,284 --> 00:03:46,884
 Start at the report, and go back
 one year, to March 15, Year 2.
 
 68
-00:03:40,004 --> 00:03:42,404
+00:03:46,884 --> 00:03:49,284
 Anything before that is too old.
 
 69
-00:03:42,564 --> 00:03:47,124
+00:03:49,444 --> 00:03:54,004
 That's the audit work from
 February, so it's $40,000.
 
 70
-00:03:47,124 --> 00:03:50,644
+00:03:54,004 --> 00:03:57,524
 The tax return and the early
 work are less than a year old.
 
 71
-00:03:50,644 --> 00:03:52,644
+00:03:57,524 --> 00:03:59,524
 You'd use judgment on those.
 
 72
-00:03:52,644 --> 00:03:55,657
+00:03:59,524 --> 00:04:02,537
 And notice that you go by
 when the work was done,
 
 73
-00:03:55,657 --> 00:03:57,764
+00:04:02,537 --> 00:04:04,644
 not when the bill was sent.
 
 74
-00:03:57,764 --> 00:04:00,884
+00:04:04,644 --> 00:04:07,764
 So Ben can pay enough
 before the report goes out.
 
 75
-00:04:00,884 --> 00:04:03,300
+00:04:07,764 --> 00:04:10,180
 Or they can agree on a payment schedule,
 
 76
-00:04:03,300 --> 00:04:07,354
+00:04:10,180 --> 00:04:14,234
 or have the work reviewed by
 somebody who hasn't served Panda.
 
 77
-00:04:08,054 --> 00:04:09,414
+00:04:15,784 --> 00:04:17,144
 Then there's the bicycle.
 
 78
-00:04:09,414 --> 00:04:12,814
+00:04:17,144 --> 00:04:20,544
 Eli's on the audit team,
 and this is a gift.
 
 79
-00:04:12,814 --> 00:04:17,997
+00:04:20,544 --> 00:04:25,727
 A gift is all right only if its
 value is clearly insignificant,
 
 80
-00:04:17,997 --> 00:04:19,814
+00:04:25,727 --> 00:04:27,544
 and that means trivial.
 
 81
-00:04:19,814 --> 00:04:23,414
+00:04:27,544 --> 00:04:31,144
 A pen, or an umbrella
 with Panda's name on it.
 
 82
-00:04:23,414 --> 00:04:27,094
+00:04:31,144 --> 00:04:34,824
 And you measure it by what it
 means to the person who gets it.
 
 83
-00:04:27,094 --> 00:04:31,854
+00:04:34,824 --> 00:04:39,584
 A new bicycle isn't trivial
 to Eli, so it goes back.
 
 84
-00:04:31,854 --> 00:04:36,406
+00:04:39,584 --> 00:04:44,136
 But say that Ben takes the team to
 dinner after the inventory count.
 
 85
-00:04:36,406 --> 00:04:39,894
+00:04:44,136 --> 00:04:47,624
 That's entertainment,
 and the test is gentler.
 
 86
-00:04:39,894 --> 00:04:42,134
+00:04:47,624 --> 00:04:49,864
 Is it reasonable?
 
 87
-00:04:42,134 --> 00:04:45,776
+00:04:49,864 --> 00:04:53,506
 You look at what it is, what it
 costs, how often it happens,
 
 88
-00:04:45,776 --> 00:04:50,534
+00:04:53,506 --> 00:04:58,264
 what the occasion is, and whether
 somebody from the client is there, too.
 
 89
-00:04:50,934 --> 00:04:53,769
+00:04:58,664 --> 00:05:01,499
 One dinner after a long day is fine.
 
 90
-00:04:54,469 --> 00:04:55,944
+00:05:03,049 --> 00:05:04,524
 And now the last one.
 
 91
-00:04:55,944 --> 00:04:59,144
+00:05:04,524 --> 00:05:07,724
 Ben says that he's going to sue.
 
 92
-00:04:59,144 --> 00:05:00,504
+00:05:07,724 --> 00:05:09,084
 Does that end it?
 
 93
-00:05:00,904 --> 00:05:03,704
+00:05:09,484 --> 00:05:12,284
 First, are you on opposite sides?
 
 94
-00:05:03,944 --> 00:05:08,264
+00:05:12,524 --> 00:05:16,844
 Sometimes the shareholders sue the
 company and its auditor together.
 
 95
-00:05:08,264 --> 00:05:10,119
+00:05:16,844 --> 00:05:18,699
 Then you're on the same side,
 
 96
-00:05:10,119 --> 00:05:13,464
+00:05:18,699 --> 00:05:22,044
 and that doesn't impair
 independence by itself.
 
 97
-00:05:13,464 --> 00:05:15,784
+00:05:22,044 --> 00:05:24,364
 Second, what's it about?
 
 98
-00:05:15,784 --> 00:05:18,984
+00:05:24,364 --> 00:05:27,564
 If it's a small fight over
 the bill for some tax work,
 
 99
-00:05:18,984 --> 00:05:20,904
+00:05:27,564 --> 00:05:29,484
 that's ordinarily fine.
 
 100
-00:05:20,904 --> 00:05:24,104
+00:05:29,484 --> 00:05:32,684
 If it's about the audit, keep going.
 
 101
-00:05:24,104 --> 00:05:26,584
+00:05:32,684 --> 00:05:35,164
 Third, has it been filed?
 
 102
-00:05:26,584 --> 00:05:30,424
+00:05:35,164 --> 00:05:39,004
 If it hasn't, does the firm
 think that it probably will be?
 
 103
-00:05:30,424 --> 00:05:33,464
+00:05:39,004 --> 00:05:42,044
 If not, there's no lawsuit
 to worry about yet.
 
 104
-00:05:33,864 --> 00:05:38,664
+00:05:42,444 --> 00:05:47,244
 But Ben says that the audit was
 careless, and he's hired a law firm.
 
 105
-00:05:38,664 --> 00:05:40,584
+00:05:47,244 --> 00:05:49,164
 The firm believes him.
 
 106
-00:05:40,584 --> 00:05:45,304
+00:05:49,164 --> 00:05:53,884
 So independence is impaired,
 before anybody has filed anything.
 
 107
-00:05:45,544 --> 00:05:47,864
+00:05:54,124 --> 00:05:56,444
 And it works the other way, too.
 
 108
-00:05:47,864 --> 00:05:50,810
+00:05:56,444 --> 00:05:59,390
 If the firm sues Panda's
 management for fraud,
 
 109
-00:05:50,810 --> 00:05:53,028
+00:05:59,390 --> 00:06:01,608
 it isn't independent anymore.
 
 110
-00:05:53,728 --> 00:05:56,208
+00:06:03,158 --> 00:06:05,638
 So here's what Maya writes back.
 
 111
-00:05:56,208 --> 00:05:57,248
+00:06:05,638 --> 00:06:06,678
 The books?
 
 112
-00:05:57,248 --> 00:06:00,048
+00:06:06,678 --> 00:06:09,478
 Yes, if Panda makes the decisions.
 
 113
-00:06:00,048 --> 00:06:01,168
+00:06:09,478 --> 00:06:10,598
 The checks?
 
 114
-00:06:01,168 --> 00:06:01,968
+00:06:10,598 --> 00:06:11,398
 No.
 
 115
-00:06:01,968 --> 00:06:03,168
+00:06:11,398 --> 00:06:12,598
 The brand?
 
 116
-00:06:03,168 --> 00:06:07,408
+00:06:12,598 --> 00:06:16,838
 No, because it's material, and
 it takes a lot of judgment.
 
 117
-00:06:07,568 --> 00:06:08,768
+00:06:16,998 --> 00:06:18,198
 The old bill?
 
 118
-00:06:08,768 --> 00:06:10,768
+00:06:18,198 --> 00:06:20,198
 Deal with it before the report.
 
 119
-00:06:10,928 --> 00:06:12,128
+00:06:20,358 --> 00:06:21,558
 The bicycle?
 
 120
-00:06:12,128 --> 00:06:14,848
+00:06:21,558 --> 00:06:24,278
 No, thank you, but dinner was nice.
 
 121
-00:06:14,848 --> 00:06:17,528
+00:06:24,278 --> 00:06:26,958
 And if you're really going
 to sue over the audit,
 
 122
-00:06:17,528 --> 00:06:19,615
+00:06:26,958 --> 00:06:29,045
 then we can't be your auditor.
 
 123
-00:06:20,315 --> 00:06:21,875
+00:06:30,595 --> 00:06:32,155
 Here's one from the book.
 
 124
-00:06:22,115 --> 00:06:25,715
+00:06:32,395 --> 00:06:35,995
 The firm keeps the books for
 its audit client, Kodiak.
 
 125
-00:06:25,715 --> 00:06:29,549
+00:06:35,995 --> 00:06:39,829
 Kodiak's controller knows
 accounting, and oversees the work,
 
 126
-00:06:29,549 --> 00:06:31,395
+00:06:39,829 --> 00:06:41,675
 so all of that is fine.
 
 127
-00:06:31,635 --> 00:06:34,435
+00:06:41,915 --> 00:06:44,715
 Then the firm does one more thing.
 
 128
-00:06:34,675 --> 00:06:38,435
+00:06:44,955 --> 00:06:48,715
 For each choice, ask who's
 making the decision.
 
 129
-00:06:38,435 --> 00:06:40,820
+00:06:48,715 --> 00:06:51,100
 Stop the video here, and work it out.
 
 130
-00:06:49,520 --> 00:06:52,258
+00:06:59,800 --> 00:07:02,538
 When the firm suggests an adjusting entry,
 
 131
-00:06:52,258 --> 00:06:54,480
+00:07:02,538 --> 00:07:04,760
 the controller still approves it.
 
 132
-00:06:54,480 --> 00:06:56,200
+00:07:04,760 --> 00:07:06,480
 So that one's fine.
 
 133
-00:06:56,200 --> 00:06:59,331
+00:07:06,480 --> 00:07:09,611
 When it recommends better
 controls, that's advice,
 
 134
-00:06:59,331 --> 00:07:01,880
+00:07:09,611 --> 00:07:12,160
 and Kodiak can take it or leave it.
 
 135
-00:07:01,880 --> 00:07:03,240
+00:07:12,160 --> 00:07:13,520
 That's fine, too.
 
 136
-00:07:03,240 --> 00:07:05,853
+00:07:13,520 --> 00:07:16,133
 And posting an entry
 that the controller has
 
 137
-00:07:05,853 --> 00:07:08,440
+00:07:16,133 --> 00:07:18,720
 already approved is just bookkeeping.
 
 138
-00:07:08,600 --> 00:07:10,680
+00:07:18,880 --> 00:07:20,960
 But look at the invoices.
 
 139
-00:07:10,680 --> 00:07:14,920
+00:07:20,960 --> 00:07:25,200
 The controller's on vacation, and
 the firm approves the payments.
 
 140
-00:07:15,080 --> 00:07:19,720
+00:07:25,360 --> 00:07:30,000
 Now the firm is making the decision,
 and that impairs its independence.
 
 141
-00:07:19,880 --> 00:07:23,478
+00:07:30,160 --> 00:07:33,758
 It's only for a little while,
 and it's meant as a favor,
 
 142
-00:07:23,478 --> 00:07:25,962
+00:07:33,758 --> 00:07:36,242
 but that doesn't change anything.
 
 143
-00:07:26,662 --> 00:07:31,782
+00:07:37,792 --> 00:07:42,912
 So when a client asks for something,
 don't ask how big the favor is.
 
 144
-00:07:31,782 --> 00:07:34,022
+00:07:42,912 --> 00:07:45,152
 Ask whose job it is.
 
 145
-00:07:34,262 --> 00:07:36,989
+00:07:45,392 --> 00:07:48,119
 The full chapter is free on cpabear.com,
 
 146
-00:07:36,989 --> 00:07:40,262
+00:07:48,119 --> 00:07:51,392
 along with practice
 questions on all of this.
 
 147
-00:07:40,262 --> 00:07:43,539
+00:07:51,392 --> 00:07:54,669
 In the next video, a client
 fires its accountant,
 
 148
-00:07:43,539 --> 00:07:45,942
+00:07:54,669 --> 00:07:57,072
 and wants all of its papers back.
 
 149
-00:07:45,942 --> 00:07:47,862
+00:07:57,072 --> 00:07:58,992
 It also hasn't paid.
 
 150
-00:07:47,862 --> 00:07:48,972
+00:07:58,992 --> 00:08:00,102
 See you there.
