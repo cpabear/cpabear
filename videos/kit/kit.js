@@ -94,15 +94,17 @@
   let grads = 0;
   const quiet = new Set([...document.querySelectorAll(".board *")].filter((el) => getComputedStyle(el).color === GRAY)); // a black light passes over gray words, and a gray one over black words
   const fills = new Map([...document.querySelectorAll(".board svg text")].map((el) => [el, getComputedStyle(el).fill]));
-  const light = (line, t, until) => {
-    const { words, shapes, long } = line, from = t + 0.3, wide = 170, whole = Math.max(0.9, (long + wide * 2) / 1150);
+  // The light is behind its words only while it passes: drawn twice, their edges would look bolder.
+  const SHOWN = { webkitTextFillColor: "transparent", backgroundSize: "100% 100%" }, PLAIN = { webkitTextFillColor: "currentColor", backgroundSize: "0% 100%" };
+  const light = (line, t, until, wait = 0.3) => {
+    const { words, shapes, long } = line, from = t + wait, wide = 170, whole = Math.max(0.9, (long + wide * 2) / 1150);
     if (until - from < whole * 0.6) return; // too short a stay for the light to cross the line
     const seconds = Math.min(whole, until - from);
     const fill = (on) => {
-      if (!on) { if (words.length) tl.set(words, { webkitTextFillColor: "currentColor" }, until); for (const { text, base } of shapes) tl.set(text, { fill: base }, until); return; }
+      if (!on) { if (words.length) tl.set(words, PLAIN, until); for (const { text, base } of shapes) tl.set(text, { fill: base }, until); return; }
       const lit = (over) => over && over[0] < until && over[1] > from, free = words.filter((w) => !lit(w.over));
-      if (free.length) tl.set(free, { webkitTextFillColor: "transparent" }, from);
-      for (const w of words) if (lit(w.over) && w.over[0] > from + 0.3) { tl.set(w, { webkitTextFillColor: "transparent" }, from); tl.set(w, { webkitTextFillColor: "currentColor" }, w.over[0]); }
+      if (free.length) tl.set(free, SHOWN, from);
+      for (const w of words) if (lit(w.over) && w.over[0] > from + 0.3) { tl.set(w, SHOWN, from); tl.set(w, PLAIN, w.over[0]); }
       for (const { text, base, id, over } of shapes) if (!lit(over)) tl.set(text, { fill: `url(#${id})` }, from); else if (over[0] > from + 0.3) { tl.set(text, { fill: `url(#${id})` }, from); tl.set(text, { fill: base }, over[0]); }
     };
     fill(true);
@@ -210,6 +212,21 @@
       const at = from + (d * (i + 0.5)) / rows.length - 0.12;
       tl.fromTo(row.firstElementChild, { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.8)" }, at);
       tl.fromTo(row.lastElementChild, { x: -16, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power2.out" }, at + 0.06);
+    });
+    // The parts that the voice names: the number turns green and grows a little, and the light passes over the words.
+    const lights = JSON.parse(list.dataset.lights ?? "[]");
+    lights.forEach(([t, places], n) => {
+      const ends = lights[n + 1]?.[0] ?? until;
+      for (const place of places) {
+        const number = rows[place].firstElementChild, words = rows[place].lastElementChild, halo = places.includes(place - 1) || places.includes(place + 1) ? 6 : 9; // two lit numbers in a row leave each other room
+        const off = { backgroundColor: "#ebedf0", color: "#8d949e", boxShadow: "0 0 0 0px #ccfdd3" }, on = { backgroundColor: "#00ab4f", color: "#ffffff", boxShadow: `0 0 0 ${halo}px #ccfdd3` };
+        tl.fromTo(number, off, { ...on, duration: 0.25, ease: "power2.out", immediateRender: false }, t);
+        tl.fromTo(number, { scale: 1 }, { scale: 1.1, duration: 0.35, ease: "back.out(2.5)", immediateRender: false }, t);
+        if (ends < until) tl.fromTo(number, { ...on, scale: 1.1 }, { ...off, scale: 1, duration: 0.3, ease: "power2.inOut", immediateRender: false }, ends);
+        const line = { texts: [] }, walk = document.createTreeWalker(words, NodeFilter.SHOW_TEXT);
+        while (walk.nextNode()) if (walk.currentNode.textContent.trim()) line.texts.push(walk.currentNode);
+        prepare(line); light(line, t, ends, 0.1);
+      }
     });
   }
   // The line that the voice is on: a light passes over its words, once.

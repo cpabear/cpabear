@@ -34,7 +34,8 @@ const total = CUES.total;
 const scenes = source.split(/^## /m).slice(1).map((block) => {
   const [, heading, id] = /^(.*?)\s*\((\w+)\)\s*$/.exec(block.split("\n", 1)[0]) ?? [];
   const screen = /```screen\n([\s\S]*?)```/.exec(block)?.[1] ?? "";
-  return { id, heading, screen };
+  const said = [...block.replace(/```screen\n[\s\S]*?```/, "").matchAll(/\[([^\]]+)\]/g)].map((m) => m[1].split(" ")).filter(([cue]) => cue !== "pause"); // its cues, in order
+  return { id, heading, screen, said };
 });
 
 // ------------------------------------------------------------- cues and text
@@ -53,6 +54,10 @@ const seconds = (cue, offset = 0) => {
   return time + Number(offset);
 };
 const CUE = /^@([a-z]\w*)([+-][\d.]+)?(?:=([a-z]+))?(!)?\s*/i;
+/** A slide stays a moment into the next one's time and then goes quickly, as the next words begin. The next one's
+    heading comes 0.35 seconds into that time, so the two never show at once. */
+const GONE = 0.2;
+const leaves = (end) => ` data-out="${(end + GONE - 0.12).toFixed(3)}" data-outd="0.12"`;
 const kept = new Set(); // the times of cues marked with !, whose parts do not show before them
 /** Takes a leading @cue off a text. The third part is the pen's style, when the cue has one: @cue=yellow. */
 const takeCue = (text) => {
@@ -271,6 +276,7 @@ const image = (args, t, width) => {
 const EDGE = { size: 5, green: "#4cc983", gray: "#8a919b", dark: "#5c636e" };
 const BODY = { green: "#d3ffd9", gray: "#d5d9de", dark: "#c3c8ce" };
 /** A period on a timeline is a column on its side: the line is where it begins, and the fill fades to PALE, never to nothing, so its end shows. */
+const DRIFT = 340; // the width of the light that passes along it, as in kit.css
 const PALE = { green: "#ecffef", gray: "#eff1f3", dark: "#e4e7eb" };
 const band = (color) => `linear-gradient(${EDGE[color]}, ${EDGE[color]}) left / ${EDGE.size}px 100% no-repeat, linear-gradient(to right, ${BODY[color]}, ${PALE[color]})`;
 /** A block for one month (or day, or year) is a short column. One not reached yet is paler. */
@@ -661,7 +667,7 @@ const BLOCKS = {
         if (!m) return fail(`${scene.id}: a span should read "span lemon 3..9 Label": ${item.rest}`);
         const row = Number(oo.row ?? 1);
         const from = at(+m[2]) - EDGE.size / 2, w = at(+m[3]) - at(+m[2]) - 4;
-        html += `<div class="span" style="background:${band(m[1] ?? "gray")};left:${px(from)};width:${px(w)};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
+        html += `<div class="span" style="background:${band(m[1] ?? "gray")};left:${px(from)};width:${px(w)};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><i class="drift ${m[1] ?? "gray"}"><i data-run="${Math.round(w) + DRIFT}" data-hide="1"${fx(times[n] + 0.4, "pass")}></i></i><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
         return;
       }
       const m = /^(-?[\d.]+)\s*(\^)?\s*(.*)$/.exec(item.rest);
@@ -1042,7 +1048,7 @@ const board = (lines, start, end, last) => {
   const asks = scenes.findIndex((s) => isQuestion(s.id));
   const striped = strips && stripHTML.length && scene.id !== "hook" && start < stripOff && (asks < 0 || scenes.indexOf(scene) < asks);
   boardCount++;
-  return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : ` data-out="${(end - 0.28).toFixed(3)}"`}>${head ? `<div class="head"${fx(ht ?? begin)}>${inline(title)}</div>` : ""}<div class="body">${html}</div></div>`;
+  return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : `${leaves(end)}`}>${head ? `<div class="head"${fx(ht ?? begin)}>${inline(title)}</div>` : ""}<div class="body">${html}</div></div>`;
 };
 
 /** The dial that counts down while the viewer works: from [stop], through [pause 8]. */
@@ -1055,17 +1061,23 @@ function countdown(then) {
 }
 
 /** What the screen says while "In this video..." is said: the title card with the video's parts beside it. Each scene's
-    heading in script.md names a part. The hook, the answer, the recap, and the end screen are not among them. */
+    heading in script.md names a part. The hook, the answer, the recap, and the end screen are not among them. A cue
+    after [title] names the parts that the voice is about to mention, by their IDs, and their numbers light up. */
 function contents(from, to) {
-  const asked = scenes.find((s) => isQuestion(s.id));
-  const parts = scenes.filter((s) => !/^(hook|recap|outro|answer\d*)$/.test(s.id) && (!isQuestion(s.id) || s === asked))
+  const asked = scenes.find((s) => isQuestion(s.id)), listed = scenes.filter((s) => !/^(hook|recap|outro|answer\d*)$/.test(s.id) && (!isQuestion(s.id) || s === asked));
+  const lights = scene.said.slice(scene.said.findIndex(([cue]) => cue === "title") + 1).map((ids) => [seconds(ids[0]), ids.map((id) => {
+    const place = listed.findIndex((s) => s.id === id);
+    if (place < 0) fail(`${scene.id}: after [title], a cue names parts of the video by their IDs, and [${ids.join(" ")}] has "${id}"`);
+    return place;
+  })]);
+  const parts = listed
     .map((s) => (!isQuestion(s.id) ? s.heading : askedIDs.length > 1 ? `${askedIDs.length} practice questions` : "A practice question"));
   const row = Math.min(118, 836 / parts.length); // rows spread over the room they have, never further apart than this
   // The wave between the two halves, from the top of the first number to the bottom of the last, and two waves more at each end to move in
   const tall = row * (parts.length - 1) + Math.min(58, row * 0.72), turn = tall / Math.round(tall / 34.3), waves = Math.round(tall / turn) + 4;
   const wave = `<svg class="ripple" width="18" height="${tall.toFixed(1)}" data-turn="${turn.toFixed(3)}"><path d="M9 ${(-2 * turn).toFixed(2)}q-14.6 ${(turn / 4).toFixed(3)} 0 ${(turn / 2).toFixed(3)}${`t0 ${(turn / 2).toFixed(3)}`.repeat(waves * 2 - 1)}" /></svg>`;
   const name = whole(inline(meta.title.replaceAll(" // ", " "))).replace(/ (\d+:)/, "&nbsp;$1"); // "Cash flows 1:" stays in one piece
-  return `<div class="contents" data-t="${from.toFixed(3)}" data-fx="fade" data-d="0.3" data-out="${(to - 0.28).toFixed(3)}" style="--row:${row.toFixed(2)}px;--rows:${parts.length};--size:44px"><div><img src="${bear(meta.bear ?? "far")}" alt=""${fx(from + 0.1, "pop")} /><h1${fx(from + 0.2)}>${name}</h1></div>${wave}<ol>${parts.map((part, i) => `<li><em>${i + 1}</em><span>${whole(inline(part))}</span></li>`).join("")}</ol></div>`;
+  return `<div class="contents" data-end-at="${to}" data-t="${(from + GONE).toFixed(3)}" data-fx="fade" data-d="0.3"${leaves(to)}${lights.length ? ` data-lights="${JSON.stringify(lights)}"` : ""} style="--row:${row.toFixed(2)}px;--rows:${parts.length};--size:44px"><div><img src="${bear(meta.bear ?? "far")}" alt=""${fx(from + 0.1, "pop")} /><h1${fx(from + 0.2)}>${name}</h1></div>${wave}<ol>${parts.map((part, i) => `<li><em>${i + 1}</em><span>${whole(inline(part))}</span></li>`).join("")}</ol></div>`;
 }
 
 const sectionsHTML = [];
@@ -1086,7 +1098,7 @@ for (const own of scenes) {
     boardStart = c.start;
     if (c.pause === undefined) fail(`${scene.id}: the narration needs [pause 8] after [stop]`);
     boardCount++;
-    html = `<div class="board" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}" data-out="${(c.end - 0.28).toFixed(3)}"><div class="qlabel"${fx(c.start + 0.35, "fade")}><b>${askedIDs.length > 1 ? `Question ${Number(scene.id.slice(8) || 1)} of ${askedIDs.length}` : "Practice question"}</b><span>${q.id}</span></div>
+    html = `<div class="board" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}"${leaves(c.end)}><div class="qlabel"${fx(c.start + 0.35, "fade")}><b>${askedIDs.length > 1 ? `Question ${Number(scene.id.slice(8) || 1)} of ${askedIDs.length}` : "Practice question"}</b><span>${q.id}</span></div>
       <div class="qgrid" style="grid-template-columns:${long || beside > 780 ? "1fr 1fr" : `1fr ${beside}px`}"><div class="stem"${fx(c.start + 0.45)}>${q.stem}</div><div class="qright"><div class="choices${long ? "" : " short"}"${fx(c.start + 0.7)}>${q.choices.map((x, n) => `<div>${letter(n)}<span>${x.html}</span></div>`).join("")}</div>
       ${countdown()}</div></div></div>`;
   } else {
@@ -1118,11 +1130,11 @@ for (const own of scenes) {
       html = `<div class="board outro" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}"><img class="logo" src="kit/cpa-bear-wordmark.webp" alt=""${fx(c.start + 0.3, "fade")} /><img class="art" src="kit/bears-building.webp" alt=""${fx(c.start + 0.5, "pop")} /><div class="links"${fx(seconds("links"))}><b>${inline(chapter)}</b>${there ? `<span>${inline(there[0].toUpperCase() + there.slice(1))}</span>` : ""}</div>${arrow ? `<div class="next">${arrow}</div>` : ""}<div class="footer"><span${fx(c.start + 0.5, "fade")}>Follows the CPA Exam Blueprints</span><b${fx(seconds("links"))}>${icon("globe")}cpabear.com</b></div></div>`;
     }
   }
-  sectionsHTML.push(`<section id="${scene.id}" class="clip" data-start="${c.start}" data-duration="${(c.end - c.start).toFixed(3)}">\n${html}\n</section>`);
+  sectionsHTML.push(`<section id="${scene.id}" class="clip" data-start="${c.start}" data-duration="${(Math.min(c.end + GONE, total) - c.start).toFixed(3)}">\n${html}\n</section>`);
 }
 // The title card has the time before the first word, and is there from the first frame.
 const opening = CUES.scenes[scenes[0].id].start;
-sectionsHTML.unshift(`<section id="front" class="clip" data-start="0" data-duration="${opening}">\n<div class="title" data-start-at="0" data-end-at="${opening}" data-out="${(opening - 0.28).toFixed(3)}"><img src="${bear(meta.bear ?? "far")}" alt="" /><h1>${whole(inline(meta.title))}</h1>${meta.subtitle ? `<p>${inline(meta.subtitle)}</p>` : ""}</div>\n</section>`);
+sectionsHTML.unshift(`<section id="front" class="clip" data-start="0" data-duration="${opening + GONE}">\n<div class="title" data-start-at="0" data-end-at="${opening}"${leaves(opening)}><img src="${bear(meta.bear ?? "far")}" alt="" /><h1>${whole(inline(meta.title))}</h1>${meta.subtitle ? `<p>${inline(meta.subtitle)}</p>` : ""}</div>\n</section>`);
 for (const s of scenes) for (const cue of Object.keys(CUES.scenes[s.id])) if (!["start", "end", "pause", "pauseLength"].includes(cue) && !used.has(`${s.id}.${cue}`)) fail(`${s.id}: [${cue}] is in the narration but nothing on screen uses it`);
 
 const lastScene = CUES.scenes[scenes.at(-1).id];
@@ -1135,7 +1147,7 @@ if (strips && stripHTML.length) {
   // Dots run from one circle to the next, and a straight black line covers them as the next step begins.
   const run = 1720 / strips.length - 60, gaps = Math.round((run - 8) / 18);
   const dots = `<svg width="${run.toFixed(1)}" height="8">${Array.from({ length: gaps + 1 }, (_, n) => `<circle cx="${(4 + (n * (run - 8)) / gaps).toFixed(1)}" cy="4" r="4" />`).join("")}</svg>`;
-  strip = `<div class="strip" style="grid-template-columns:repeat(${strips.length},1fr)"${fx(from - 0.3)} data-out="${(until - 0.28).toFixed(3)}">${strips.map((label, i) => {
+  strip = `<div class="strip" style="grid-template-columns:repeat(${strips.length},1fr)"${fx(from - 0.3)}${leaves(until)}>${strips.map((label, i) => {
     const done = stripHTML.find((s) => s.step === i + 1 && s.done), begins = starts[i], next = starts[i + 1], reached = i ? 0.45 : 0;
     return `<div><div class="way">${i < strips.length - 1 ? dots : ""}${next ? `<i${fx(next, "grow")}></i>` : ""}<em>${i + 1}</em>${begins ? `<em class="on"${fx(begins + reached, "fade")}>${i + 1}</em>` : ""}</div><b${begins ? fx(begins + reached, "ink") : ""}>${inline(label)}</b>${done?.text ? `<span${fx(done.time + 0.15)}>${inline(done.text)}</span>` : ""}</div>`;
   }).join("")}</div>`;
@@ -1154,7 +1166,7 @@ const html = `<!doctype html>
     <div id="root"${meta.spoken ? ` data-spoken="${meta.spoken}"` : ""} data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
       <audio id="voice" src="narration.wav" data-start="0" data-duration="${total}" data-track-index="0"></audio>
       ${strip}
-      <div class="footer" data-out="${(lastScene.start - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
+      <div class="footer"${leaves(lastScene.start)}><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
 ${sectionsHTML.join("\n")}
     </div>
     <script src="kit.js"></script>
@@ -1196,7 +1208,7 @@ const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS]) => {
         const stop = body.querySelector(".stop").getBoundingClientRect(), choices = body.querySelector(".choices").getBoundingClientRect(), stem = body.querySelector(".stem");
         return choices.bottom < stop.top - 24 && stem.scrollWidth < stem.clientWidth + 2 && stem.lastElementChild.getBoundingClientRect().bottom < edge.bottom + 2;
       }
-      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows)")) {
+      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows, .drift *)")) {
         const r = el.getBoundingClientRect();
         if (r.width && (r.right > edge.right + 3 || r.left < edge.left - 14 || r.bottom > edge.bottom + 2)) return false;
         if (el.matches(".under > div") && crowds(el)) return false;
@@ -1248,7 +1260,7 @@ const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS]) => {
     if (k < bottom) { // say what does not fit
       const edge = body.getBoundingClientRect();
       if (body.scrollHeight > body.clientHeight + 1) why.push(`${body.scrollHeight - body.clientHeight}px too tall`);
-      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows)")) {
+      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows, .drift *)")) {
         const r = el.getBoundingClientRect();
         if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".under > div") && crowds(el)) || (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }
@@ -1297,7 +1309,7 @@ if (strokes.length) { // the pen's strokes, now that every word is in its place
 }
 await tab.goto(`file://${page}`);
 await tab.evaluate(() => document.fonts.ready);
-const boards = await tab.$$eval(".board, .title, .contents", (all) => all.map((b) => ({ id: b.id, scene: b.closest("section").id, start: Number(b.dataset.startAt ?? b.dataset.t), end: Number(b.dataset.endAt ?? Number(b.dataset.out) + 0.28) })));
+const boards = await tab.$$eval(".board, .title, .contents", (all) => all.map((b) => ({ id: b.id, scene: b.closest("section").id, start: Number(b.dataset.startAt ?? b.dataset.t), end: Number(b.dataset.endAt) })));
 const show = (time) => tab.evaluate((t) => {
   window.__timelines.main.seek(t, false);
   for (const s of document.querySelectorAll("section.clip")) { const a = Number(s.dataset.start), b = a + Number(s.dataset.duration); s.style.visibility = t >= a && t < b ? "visible" : "hidden"; }

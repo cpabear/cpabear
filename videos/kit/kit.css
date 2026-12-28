@@ -120,7 +120,7 @@ mark > span { position: relative; }
 .penned { position: relative; display: inline-block; white-space: nowrap; isolation: isolate; } .ink { fill: none; stroke: var(--green); stroke-linecap: round; } svg.ink { position: absolute; left: 0; top: 0; z-index: -1; width: 1px; height: 1px; overflow: visible; }
 .ink.highlight { fill: var(--marker); stroke: none; } .ink.yellow { fill: #fffb7c; } .ink.black { stroke: var(--text); }
 /* The words that the voice is on (see kit.js): a light passes through them */
-.say { --at: -400px; --here: calc(var(--at) - var(--from)); background: linear-gradient(90deg, currentColor calc(var(--here) - 170px), var(--light) var(--here), currentColor calc(var(--here) + 170px)); -webkit-background-clip: text; background-clip: text; }
+.say { --at: -400px; --here: calc(var(--at) - var(--from)); background: linear-gradient(90deg, currentColor calc(var(--here) - 170px), var(--light) var(--here), currentColor calc(var(--here) + 170px)) no-repeat; background-size: 0% 100%; -webkit-background-clip: text; background-clip: text; }
 .dot { flex: none; width: 0.3em; height: 0.3em; margin: 0.53em 0.1em 0 0.1em; border-radius: 50%; background: var(--text); } .list:has(.mk) .dot { margin-left: 0.47em; margin-right: 0.48em; }
 
 /* Columns of text: cards and buckets */
@@ -212,7 +212,9 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .tl .ev { font-size: calc(32em / 36); line-height: 1.25; } .tl .ev b, .tl .ev .sub { display: block; }
 .tl .span { display: flex; align-items: center; box-sizing: border-box; transform-origin: left center; font-weight: 500; white-space: nowrap; }
 .tl .span::before, .tl .span::after { content: ""; flex: 1 1 0; } .tl .span::before { max-width: 26px; } /* a narrow band centers its label */
-.tl .span > span { flex: none; }
+.tl .span > span { flex: none; position: relative; }
+.tl .drift { position: absolute; inset: 0; overflow: hidden; } .tl .drift i { position: absolute; left: -340px; top: 0; bottom: 0; width: 340px; opacity: 0; background: linear-gradient(to right, transparent, color-mix(in srgb, var(--glow) 34%, transparent) 60%, transparent); } /* a slightly deeper color goes along the band, the way time does */
+.tl .drift.green { --glow: #74e096; } .tl .drift:is(.gray, .dark) { --glow: #a3abb0; }
 
 /* Decisions: text and lines, with no boxes. Stairs go down a step for each yes, and a fork is a line with a branch for each no. */
 .stairs, .fork { position: relative; } .stairs > *, .fork > * { position: absolute; } .stairs { line-height: 45px; } .fork { line-height: 57px; }
