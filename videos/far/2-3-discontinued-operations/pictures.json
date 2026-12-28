@@ -21,5 +21,6 @@
   "keys": {"shape": "square", "shows": "One large silver door key on a ring with a blank green tag, standing in front of a small white shop door with a green frame."},
   "megaphone": {"shape": "square", "shows": "A white megaphone with a green rim and a charcoal handle, resting on a tile and pointed up and to the right."},
   "calendar": {"shape": "square", "shows": "A desk calendar standing on a tile, white with a green top bar and two rings, its page a plain grid of empty gray squares, with one square filled in green."},
-  "exam": {"shape": "square", "bears": ["panda"], "shows": "A giant panda sits at a small white desk in front of a gray computer screen that shows only four plain gray lines with a round button in front of each, one of them green. One paw is on a gray mouse."}
+  "exam": {"shape": "square", "bears": ["panda"], "shows": "A giant panda sits at a small white desk in front of a gray computer screen that shows only four plain gray lines with a round button in front of each, one of them green. One paw is on a gray mouse."},
+  "scissors": {"shape": "square", "shows": "One pair of scissors on its own, floating upright with no tile under it: the two silver blades point straight down and are open a little, and the two round handles, in green, are at the top. It is the same on its left and its right, seen from the front."}
 }
