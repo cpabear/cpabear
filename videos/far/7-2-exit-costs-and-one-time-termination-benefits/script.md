@@ -1,152 +1,340 @@
 ---
 number: 7.2
 title: Exit costs and // one-time termination benefits
-subtitle: Closing a plant, one cost at a time
+subtitle: Closing a factory, one cost at a time
 bear: biplane
-question: MCQ-FAR-00313
+voice: Rob
+spoken: shine
 links: Current Liabilities: the chapter, practice questions, and simulations
 ---
 
-## The day the board votes (hook)
+## What it costs to leave (hook)
 
 ```screen
-# Polar approves a $500,000 plan
-[left 55]
-doc Closing the Lakeside plant ;; Approved October 1, Year 1
-- @p1 Workers who leave early | $100,000
-- @p2 Workers who stay | 300,000
+# Closing a business __@ti1 costs money__
+[left 38]
+image old-bike-factory 1:1 w=490
+[right]
+big @ex __@ex2 Exit costs__
+list plain
+- @e1 __@e1b Pay__ for workers who lose their jobs
+- @e2 __@e2b Contracts__ to get out of
+- @e3 __@e3b Machines__ to move
+text @e4 When does each one __@e4b* become a liability__?
+--- @me
+# In 2022, Meta __@ti2 cut about 11,000 jobs__
+logo meta
+[left 38]
+image leaving 1:1 w=460
+[right]
+text "In November 2022, we announced // a layoff of __@ti2+0.4=line approximately 11,000__ // of our employees..."
+big @me2 It recorded __@me3 $4.6 billion__ // of restructuring charges
+small From Meta's Forms 10-K for 2022 and 2023
+--- @m1
+# The $4.6 billion was __@m4* three different costs__
+logo meta
+cards h=230
+- @m1 ![dark-office] __@m1b $2.3 billion__ ;; For offices that // it was giving up
+- @m2 ![servers] __@m2b $1.3 billion__ ;; For data centers, // canceled or redesigned
+- @m3 ![three-workers] __@m3b $1.0 billion__ ;; For severance and other // personnel costs
+small Restructuring charges, rounded, from Meta's Form 10-K for 2022
+```
+
+When a company closes a plant, or gets out of a business, [ti1] it costs money. [ex] These are called [ex2] exit costs. [e1] There's [e1b] pay for the workers who lose their jobs. [e2] There are [e2b] contracts to get out of, [e3] and [e3b] machines to move. [e4] And for each one, there's the same question: when does it [e4b] become a liability? [me] Look at Meta, the company behind Facebook. In 2022, it announced a layoff of [ti2] about 11,000 people. [me2] That year, it recorded [me3] $4.6 billion of restructuring charges. [m1] The biggest part, [m1b] $2.3 billion, was for offices that it was giving up. [m2] Another [m2b] $1.3 billion was for data centers that it canceled or redesigned. [m3] And only [m3b] $1 billion was for the workers. That's one restructuring, and [m4] three very different costs. [title] In this video, we'll see [rule] why a plan isn't a debt, and [told numbers] when to record the workers' pay. Then we'll look at [practice] pay that isn't one-time, [contracts] at contracts and moving, and at [changes] what happens to the liability later. At the end, we'll add up [yearend] what the company owes on December 31.
+
+## A plan is not a debt yet (rule)
+
+```screen
+# The board votes to __@ti1 close the old factory__
+[left 38]
+image board 1:1 w=490
+[right]
+big @bk Polar Inc. __@bk2 makes bikes__
+list plain
+- @vote __@vote2 October 1, Year 1:__ // the board approves a plan
+- @wrk The work moves to a newer factory
+--- @doc
+# The plan costs __@p6c $500,000__
+doc Closing the old factory ;; Approved October 1, Year 1
+- @p1 Packers, who __@p1b leave first__ | $100,000
+- @p2 Machine operators, who __@p2b stay__ | 300,000
 - @p3 Supply contract | 25,000
 - @p4 Maintenance contract | 25,000
 - @p5 Moving the machines | 50,000
-- @p6 (total) Expected cost | $500,000
+- @p6 (total) Expected cost | ((@p6b=black $500,000))
+--- @ask
+# What does Polar Inc. record __@ask1 on October 1__?
+[left 38]
+image ledger 1:1 w=480
 [right]
-text @ask On October 1, Polar records:
-big @zero! $0
-```
-
-On October 1, Polar's board votes to close a plant. The plan has five costs in it. [p1] Pay for workers who leave early, [p2] pay for the ones who stay to the end, [p3] a contract to cancel, [p4] some maintenance to keep paying for, [p5] and machines to move. [p6] All together, $500,000. It's approved, it's signed, and it's going to happen. [ask] So how much does Polar put on its books that day? [zero] Nothing. Not one dollar. [title] In this video, you'll learn the date that each of these costs goes on the books, and by the end, you'll have the December 31 balance worked out.
-
-## A plan is only an intention (rule)
-
-```screen
-# The plan is not what Polar owes
-text @each ASC 420: each cost waits until it is **incurred**
-table A cost of closing | It becomes a liability when...
-- @r1 One-time termination benefits | the workers are told
-- @r2 Contracts | they are canceled, or stop being useful
-- @r3 Moving and everything else | the work is done
-small @fv Measure each one at fair value
-```
-
-Why nothing? Because a plan is only an intention. The board could meet again next week and change its mind, and Polar wouldn't owe anyone a thing. [each] So ASC 420 doesn't ask when the plan was approved. It takes the costs one at a time, and asks when each one is incurred. [r1] For one-time termination benefits, that starts when the workers are told. [r2] For a contract, it's when Polar cancels it, or when it stops being any use. [r3] And for everything else, like moving machines, it's when the work gets done. [fv] Whatever the date, the liability goes on at fair value. Let's take them in turn.
-
-## Workers: do they have to stay? (workers)
-
-```screen
-# Are they earning it by staying?
-timeline 0..6 pad=150
-- @oct 0 Oct 1 ;; Plan approved
-- @told 1 Nov 1 ;; Workers told
-- @told+2 3 Dec 31
-- @close 6 Mar 31 ;; Plant closes
-- @min span gray 1..3 60 days
-- @pack span row=2 gray 1..2.5 Packers
-- @ops span row=3 green 1..6 Machine operators
-list
-- @minis The **minimum retention period**: the legal notice, or 60 days if no law sets one
-- @inside Leave within it: record it **all on the day they are told**
-- @outside Stay past it: record it **month by month**, as they work
-```
-
-Start with the workers. [oct] The board voted on October 1, [told] but Polar doesn't tell its people until November 1. That's the first date that counts. Then ask one question. Do they have to stay to get the money? Everybody stays a little while, so the rule draws a line. [min] It's called the minimum retention period. [minis] It can't be longer than the notice the law makes Polar give, or if no law sets one, 60 days. [pack] Polar has packers who leave on December 15. That's inside the 60 days. [inside] They don't have to do anything more to earn the money, so Polar records all of it on November 1. [close] [ops] But the machine operators only get paid if they stay until the plant closes, on March 31. That's well past 60 days. [outside] They're earning the money by staying, so Polar records it a month at a time, while they work.
-
-## Putting numbers on it (numbers)
-
-```screen
-# The same news, two different entries
-table | Packers | Machine operators
-- @t1 Total benefits | $100,000 | @t1b $300,000
-- @t2 Recorded over | One day | @t2b 5 months
-- @t3 On November 1 | $100,000 | @t3b $0
-- @t4 (total) (hl@t4) Liability on December 31 | $100,000 | @t4b $120,000
-journal November 1, for the packers
-- @j1 Dr Restructuring expense | 100,000
-- @j2 Cr Restructuring liability | 100,000
-```
-
-Now the numbers. [t1] The packers get $100,000. [t2] It all goes on in one day, [t3] on November 1. [j1] Debit restructuring expense, [j2] and credit restructuring liability. They haven't left yet, and they haven't been paid. It doesn't matter. They've been told. [t1b] The operators get $300,000, and Polar measures that on November 1 too. [t2b] But it's spread over the five months from November to March, so that's $60,000 a month. [t3b] On November 1 there's nothing yet. [t4] By December 31, the packers' $100,000 is still there, [t4b] and two months of the operators' money has built up. That's $120,000.
-
-## Is it really one-time? (onetime)
-
-```screen
-# First, check that it is one-time
-flow
-- @f1 Is it a one-time benefit? ;; @prac Not if it is an established practice | @f1n No > Accrue it once it is // probable and estimable ;; ASC 712 | Yes
-- @f2 Must they stay past the // minimum retention period? | @f2n No > Record it all // the day they are told | Yes
-- @f3 (end) Record it over the time they must work
-```
-
-There's a question that comes before all of this. [f1] Is it a one-time benefit? ASC 420 is only for those. But say Polar has always given two weeks' pay for each year of service when it closes a plant, and its people know it. [prac] That's an established practice, so it's not one-time. [f1n] A different standard takes over, ASC 712. Polar accrues it as soon as it's probable and it can be estimated, even if nobody has been told. So if a question says "for many years" or "under its severance plan", stop looking for the day they were told. [f2] If it is one-time, ask whether they have to stay past the minimum retention period. [f2n] If not, it all goes on the day they're told. [f3] If so, spread it over the time they have to work.
-
-## Contracts and moving costs (others)
-
-```screen
-# Two contracts, two different dates
-timeline 0..8 pad=120
-- 0 Oct 1 ;; Plan // approved
-- @cancel 2 Dec 1 ;; Supply contract // canceled
-- @cease 6 Mar 31 ;; Plant // closes
-- @move 7.4 May ;; Machines // moved
-- @useful span gray 0..6 Maintenance is still useful
-- @waste span green 6..8 No use now
-list
-- @pen Supply contract: the $25,000 penalty, **on December 1**
-- @fv Maintenance: the fair value left to pay, less recoveries, **on March 31**
-- @go Moving: the cost, **when the work is done**
-small @lease A lease adds no exit liability: test its right-of-use asset for impairment instead
-```
-
-Now the contracts. [cancel] On December 1, Polar cancels its supply contract, and the penalty is $25,000. [pen] The liability goes on that day, even if the check goes out in January. [useful] The maintenance contract is trickier. Polar can't get out of it, and it has to keep paying for a while after the plant closes. But until March 31, the plant is running, and Polar is getting something for its money. So it's an ordinary expense until then. [cease] On March 31, the plant closes. That's called the cease-use date. [waste] From here on, the payments buy nothing, so that's when the liability goes on. [fv] It's the fair value of the payments that are left, less anything Polar expects to get back. [lease] A lease doesn't work this way. Its liability is already on the balance sheet, so Polar tests the right-of-use asset for impairment instead. [move] And moving the machines? [go] Polar owes for that when the machines are moved, in May, and not before.
-
-## What is on the books at year-end (recap)
-
-```screen
-# December 31: which of the five are in?
-table fit Cost | Plan | By December 31 | Liability
-- @r1 Packers | $100,000 | @r1 Told November 1 | @r1! $100,000
-- @r2 Machine operators | 300,000 | @r2 Worked 2 of 5 months | @r2! 120,000
-- @r3 Supply contract | 25,000 | @r3 Canceled December 1 | @r3! 25,000
-- @r4 Maintenance | 25,000 | @r4 Still useful | @r4! 0
-- @r5 Moving | 50,000 | @r5 Not moved | @r5! 0
-- @rt (double) (hl@rt) Total | $500,000 | | @rt! $245,000
-```
-
-So let's go back to that plan, and fill in December 31. Try it yourself first. Which of the five are on the books, and for how much? [pause 2.5] [r1] The packers, all $100,000, because they were told on November 1. [r2] The operators, $120,000, for two months out of five. [r3] The supply contract, $25,000, because Polar canceled it in December. [r4] The maintenance contract, nothing, because the plant's still using it. [r5] And the move, nothing, because nobody's moved anything. [rt] That's $245,000 out of a $500,000 plan. The other $255,000 waits for Year 2.
-
-## Your turn (question)
-
-Now you try one from the book. This time, there's nothing to compute. A company has four costs or payments around year-end, and only one of them is a liability. For each one, ask what's already happened. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only the cash creates a debt by year-end
-[left 46]
-table fit What creates the debt | When
-- @a1 Telling the workers, or // canceling a contract | Not yet
-- @a2 Overhauling the trucks | Year 2
-- @a3 The manager's work | Year 2
-- @ok (hl@ok) Taking the customers' cash | December
+big @zero! __@zero+0.4* Nothing__
+list plain
+- @zero1 No expense, and __@zero2 no liability__
+--- @why
+# A plan is __@int* only an intention__
+[left 38]
+image signpost 1:1 w=460
 [right]
-answers
-- @x1 A plan, approved by the board... ;; Only an intention
-- @x2 Overhaul costs... ;; Polar can still avoid them
-- @x3 A manager's Year 2 salary... ;; Not earned yet
-- @ok Cash received in December...
+big @chg The board __@chg2 can still change its mind__
+list plain
+- @each Each cost waits until it is __@inc* incurred__
+- @fv Then it is a liability, at __@fv2 fair value__
+--- @tab
+# Each cost is incurred __@ti3 on a day of its own__
+table A cost of closing | It becomes a liability when
+- @r1 One-time pay for workers | __@r1b* They are told__
+- @r2 A contract | It is __@r2b* canceled__, // or it __@r2c* stops being useful__
+- @r3 Moving, and the rest | __@r3b* The work is done__
 ```
 
-Ask the same thing about all four. What's happened by December 31? The first one is like the plant that opened this video, on the day the plan was approved. [x1] The board said yes, [a1] but nobody's told the workers, and nobody's canceled a contract. So it's only an intention, and Polar owes nothing. [x2] Polar expects to overhaul its trucks, [a2] but that work is in Year 2. It could sell the trucks instead, and never pay for it. [x3] The manager has signed a contract, [a3] but the salary is for work in Year 2, and none of it's been done. [ok] That leaves the cash. Customers paid in December, and they don't have their scooters yet. Polar has to deliver them, or give the money back. So it has a liability on December 31, and it's called unearned revenue.
+[bk] Polar Inc. [bk2] makes bikes. [vote] On [vote2] October 1 of Year 1, its board votes to [ti1] close an old factory, [wrk] and move the work to a newer one. [doc] The plan has five costs. [p1] Pay for the packers, who [p1b] leave first. [p2] Pay for the machine operators, who [p2b] stay to the end. [p3] A supply contract, which Polar can cancel. [p4] A maintenance contract, which it can't, [p5] and machines to move. [p6] In all, that's [p6b] [p6c] $500,000. [ask] It's approved. So how much does Polar record [ask1] on October 1? [zero] Nothing. [zero1] There's no expense, and [zero2] no liability. [why] A plan is [int] only an intention. [chg] The board [chg2] can still change its mind. [each] So each cost waits until it's [inc] incurred. [fv] Then Polar records a liability for it, at [fv2] fair value. [tab] And [ti3] that day is different for each cost. [r1] One-time pay for workers starts on the day [r1b] they're told. [r2] A contract counts when [r2b] it's canceled, or when it [r2c] stops being useful. [r3] And everything else, such as moving, counts when [r3b] the work is done.
+
+## When the workers are told (told)
+
+```screen
+# The workers hear about it __@ti1 on November 1__
+[left 40]
+image staff-news 1:1 w=520
+[right]
+list plain
+- @oct October 1: the board votes
+- @nov __@nov2* November 1:__ the workers are told
+text @cnt This is __@cnt2 the day that counts__
+--- @ask
+# Do they have to stay __@ask2 to get the money__?
+[left 38]
+image calendar 1:1 w=460
+[right]
+big @min The __@min2* minimum retention period__
+list plain
+- @leg No longer than __@leg2 the notice // that the law requires__
+- @six If no law sets one, // no longer than __@six2* 60 days__
+--- @tl
+# One group stays __@ti3 past the 60 days__
+timeline 0..6 pad=0
+- @tl year gray 0..3 Year 1
+- @tl year gray 3..6 Year 2
+- @tl 1 w=300 November 1 ;; Workers told
+- @pk 2.5 ^ w=330 __@pk1 December 15__ ;; Packers leave
+- @op 6 w=330 __@op1 March 31__ ;; Factory closes
+- @tl2 span gray 1..3 __@tl3 60 days__
+- @op2 span row=2 green 1..6 The operators have to stay
+--- @two
+# So the two groups get __@ti4 two answers__
+buckets h=230
+- @a1 ![bike-packer] Packers: inside the 60 days
+  - @a1a Record __@a1b* all of it // on the day they are told__
+- @a2 ![bike-line] Operators: past the 60 days
+  - @a2a Record it __@a2b* month by month__, // as they work
+```
+
+Start with the workers. [oct] The board voted in October, [nov] but the workers hear about it [nov2] [ti1] on November 1. [cnt] For their pay, this is [cnt2] the day that counts. [ask] Then ask one question. Do they have to stay [ask2] to get the money? Everybody stays for a little while, so the rule draws a line. [min] It's called the [min2] minimum retention period. [leg] It can't be longer than [leg2] the notice that the law makes Polar give. [six] And if no law sets one, it can't be longer than [six2] 60 days. [tl] That's how it is here, [tl2] so count [tl3] 60 days from November 1. [pk] The packers leave on [pk1] December 15, inside the line. [op] But the operators only get the money if they stay until the factory closes, on [op1] March 31. [op2] That's long [ti3] past the 60 days. [two] So there are [ti4] two answers. [a1] The packers don't have to stay past the line, [a1a] so Polar records [a1b] all of their money on the day they're told. [a2] The operators earn theirs by staying, [a2a] so Polar records it [a2b] month by month, as they work.
+
+## Two groups, two entries (numbers)
+
+```screen
+# The packers: __@ti1 all $100,000 at once__
+journal November 1, Year 1
+- @j1 Dr __@j1b Restructuring expense__ | 100,000
+- @j2 Cr __@j2b Restructuring liability__ | 100,000
+text @jn They will be paid __@jn2 in January__
+--- @oj
+# The operators: __@ti2 $60,000 a month__
+eq @div $300,000 ÷ __@fiv 5 months__ | @six0 = ((@six1 $60,000))
+journal November 30, and each month until March
+- @o1 Dr __@o1b Restructuring expense__ | 60,000
+- @o2 Cr __@o2b Restructuring liability__ | 60,000
+text @meas Measured __@meas2 on November 1__, recorded as they work
+--- @col
+# What Polar Inc. owes its workers
+columns h=420 $ stacked
+- (legend) gray Packers
+- (legend) green Machine operators
+- @c1 November 1 | 100000
+- @c2 November 30 | 100000 | 60000
+- @c3 December 31 | 100000 | 120000
+text @c4 On December 31: __@c5* $220,000__
+--- @trap
+# Count from __@ti4* the day they were told__
+table The operators, on December 31 | Months | Liability
+- @w1 From November 1 | __@w1a 2 of 5__ | ((@w1b $120,000))
+- @w2 From October 1, the vote | __@w2a=yellow 3 of 6__ | __@w2b=yellow $150,000__
+```
+
+Now the numbers. The packers get [ti1] $100,000, all at once. [j1] On November 1, debit [j1b] restructuring expense, because the cost is incurred. [j2] Credit [j2b] a liability, because nobody has been paid. [jn] That won't happen [jn2] until January. [oj] The operators get $300,000. [meas] Polar measures that [meas2] on November 1 as well, but it doesn't record it yet. [div] From November through March is [fiv] five months, [six0] so it's [six1] [ti2] $60,000 a month. [o1] At the end of November, debit [o1b] the expense, [o2] and credit [o2b] the liability. Then do it again each month, until the factory closes. [col] So here's what Polar owes its workers. [c1] On November 1, it's $100,000. [c2] At the end of the month, it's $160,000. [c3] [c4] And on December 31, it's [c5] $220,000. [trap] Be careful where you start to count. [w1] The operators were told on November 1, so it's [w1a] two months out of five, [w1b] or $120,000. [w2] If you count from the vote, you get [w2a] three months out of six. That's [w2b] $150,000, and it's wrong. Always start from [ti4] the day they were told.
+
+## When the pay is not one-time (practice)
+
+```screen
+# Polar Inc. has closed __@old1 factories before__
+[left 38]
+image three-workers 1:1 w=500
+[right]
+big @old2 Each time, the workers got // __@old3 two weeks' pay for every year__
+list plain
+- @old4 They all __@old5 know about it__
+- @old6 It is __@old7* an established practice__
+--- @is
+# Is this pay __@ti1 really one-time__?
+buckets h=210
+- @ot ![letter] One-time ;; __@ot1 ASC 420__
+  - @ot2 Offered __@ot3 for this closing only__
+  - @ot4 Starts __@ot5 when they are told__
+- @pr ![dusty-files] A plan, or a practice ;; __@pr1 ASC 712__
+  - @pr2 __@pr3 The same deal__ // each time a factory closes
+  - @pr4 When it is __@pr5* probable__, // and __@pr6* can be estimated__
+--- @cmp
+# A practice __@ti2 does not wait for the news__
+table __@cm1 $400,000__ for the workers | One-time | A practice
+- @x1 October 1: the board votes | $0 | ((@x1b $400,000))
+- @x2 November 1: they are told | $100,000 | $400,000
+- @x3 December 31 | ((@x3b=black $220,000)) | ((@x3c $400,000))
+--- @wd
+# The words tell you __@ti3 which rule to use__
+[left 38]
+image magnifier 1:1 w=460
+[right]
+list plain
+- @wd1 "For __@wd1b many years__..."
+- @wd2 "Under __@wd2b its severance plan__..."
+- @wd3 "An __@wd3b established practice__..."
+text @wd4 All three: __@wd5=yellow* do not look for the day // they were told__
+```
+
+Now change the story. Polar has closed [old1] factories before, [old2] and each time, the workers got [old3] two weeks' pay for every year they worked. [old4] They all [old5] know about it. [old6] So this is [old7] an established practice. [is] That matters, because everything so far was for [ti1] one-time pay. [ot] That's under [ot1] ASC 420. [ot2] It's offered [ot3] for this closing only, [ot4] so it starts [ot5] when they're told. [pr] A practice is under [pr1] ASC 712, and so is a regular severance plan. [pr2] It's [pr3] the same deal each time. [pr4] So Polar records the money when it's [pr5] probable, and it [pr6] can be estimated. [cmp] It [ti2] doesn't wait for the news. Suppose that all [cm1] $400,000 of the workers' pay came from a practice like that. [x1] On October 1, it's already probable, so Polar records [x1b] $400,000 on the day of the vote. [x2] Telling the workers changes nothing. [x3] And at year-end, one-time pay would be [x3b] $220,000, but the practice is still at [x3c] $400,000. [wd] So look for [ti3] the words. [wd1] A question may say "for [wd1b] many years," [wd2] or "under [wd2b] its severance plan," [wd3] or "an [wd3b] established practice." [wd4] If it does, [wd5] forget about the day they were told.
+
+## Contracts, machines, and leases (contracts)
+
+```screen
+# The supply contract is __@ti1 canceled in December__
+[left 38]
+image torn-contract 1:1 w=480
+[right]
+big @sup December 1: a __@pen $25,000 penalty__
+list plain
+- @pen1 The liability goes on __@pen2* that day__
+- @pen3 Even if it is paid __@pen4 in January__
+--- @mt
+# Some costs go on __@ti2 for nothing__
+[left 40]
+image idle-machine 1:1 w=520
+[right]
+big @mt0 The maintenance contract // __@mt1=yellow cannot be canceled__
+list plain
+- @use While the factory runs: // __@use2 an ordinary expense__
+- @cease When it closes: __@cease2* a liability__
+text @cd March 31 is __@cd2* the cease-use date__
+--- @pv
+# One payment is left, and it is __@ti3 two years away__
+timeline 0..2.6
+- @pv 0 w=420 March 31, Year 2 ;; __@pv3* Record $25,000__
+- @pv1 2 w=420 March 31, Year 4 ;; __@pv1b Pay $30,250__
+- @pv2 span green 0..2 Discounted at 10%
+text @rec Less anything Polar Inc. expects __@rec2 to get back__
+small @rate 10% is its credit-adjusted risk-free rate
+--- @mv
+# Moving counts __@ti4 when the machines move__
+[left 38]
+image machine-move 1:1 w=500
+[right]
+big @mv1 $50,000, in __@mv2* May of Year 2__
+list plain
+- @mv3 Not when the board votes
+- @mv4 Not when __@mv5=yellow the factory closes__
+--- @ls
+# A lease is __@ti5=yellow not an exit liability__
+logo @ls5 meta
+[left 38]
+image office 1:1 w=440
+[right]
+big @ls1 It is __@ls2 already on the balance sheet__
+list plain
+- @ls3 Test the right-of-use asset // __@ls4* for impairment__
+- @ls5 Meta's offices: mostly __@ls6 a write-down__, // not a new debt
+```
+
+Now the contracts. [sup] On December 1, Polar [ti1] cancels the supply contract, and agrees to a [pen] $25,000 penalty. [pen1] The liability goes on [pen2] that day, [pen3] even if the check goes out [pen4] in January. [mt] The maintenance contract is harder. [mt0] Polar [mt1] can't cancel it. [use] While the factory's running, it gets something for the money, so the cost is [use2] an ordinary expense. [cease] But when the factory closes, somebody still comes to look after the machines, and it's all [ti2] for nothing. That's when it becomes [cease2] a liability. [cd] March 31 is called [cd2] the cease-use date. [pv] How much is it? [pv1] There's one payment left, [pv1b] $30,250, and it's [ti3] two years away. [pv2] Discount it at 10%, [pv3] and you get $25,000. [rate] That's Polar's own rate, adjusted for its credit. [rec] And if it expects [rec2] to get some of that back, it takes it off. [mv] Moving is easy. [mv1] It counts [ti4] when the machines move, [mv2] in May. [mv3] The vote doesn't matter, [mv4] and neither does [mv5] the closing. [ls] And [ti5] one thing isn't in this group at all: a lease. [ls1] Its liability is [ls2] already on the balance sheet. [ls3] So when Polar stops using a leased building, it tests the right-of-use asset [ls4] for impairment. [ls5] Meta's offices were like that. Most of the $2.3 billion was [ls6] a write-down of what it had, and not a new debt.
+
+## After it is on the books (changes)
+
+```screen
+# Three things __@th move the liability__
+cards h=280
+- @t1 ![hourglass] __@t1b Time__
+- @t2 ![vague] __@t2b A new estimate__
+- @t3 ![cash] __@t3b A payment__
+--- @ac
+# The liability __@ti1 grows as time passes__
+columns h=400 $
+- (legend) green Maintenance contract
+- @ac0 March 31, // Year 2 | 25000
+- @ac1 March 31, // Year 3 | 27500
+- @ac3 March 31, // Year 4 | 30250
+text @ac2 The growth is __@ac2b* accretion expense__, and __@ac4=yellow* not interest__
+--- @rv
+# The estimate goes up, and __@ti2* the rate stays__
+table One year later, the payment rises by $1,100 | Rate | Added
+- @rv1 The rate from the first day | __@rv1b* 10%__ | ((@rv2 $1,000))
+- @rv3 Today's rate | __@rv3b=yellow 8%__ | $1,019
+text @rv4 The cost goes __@rv5 on the same line__ as before
+--- @mb
+# Meta's severance: __@ti3 from $975 million to zero__
+logo meta
+bridge h=390 $
+- @b1 (start) Recorded // in 2022 | ((@b1b 975))
+- @b2 Paid // in 2022 | -203
+- @b3 (total) End of // 2022 | ((@b3b 772))
+- @b4 Paid // in 2023 | -737
+- @b5 Adjustments | -35
+- @b6 (total) End of // 2023 | ((@b6b 0))
+small In millions, from Meta's Forms 10-K, 2022 and 2023. Adjustments include currency.
+```
+
+Once it's on the books, three things can [th] move the liability. [t1] Time [t1b] passes, [t2] the estimate [t2b] changes, [t3] and it [t3b] gets paid. [ac] First, [ti1] time. [ac0] Take the maintenance contract, at $25,000. [ac1] It grows by 10% in a year, to $27,500, [ac2] and the $2,500 is called [ac2b] accretion expense. [ac3] By the day it's paid, it's the full $30,250. [ac4] Accretion isn't interest, so it's never capitalized as interest. [rv] Second, the estimate. Say that one year later, the payment goes up by $1,100. [rv1] Discount that at the rate from the first day, [rv1b] 10%, and the liability goes up by [rv2] $1,000. [rv3] Today's rate may be [rv3b] different, but for exit costs [ti2] the rate stays the same, whether the estimate goes up or down. [rv4] And the cost goes [rv5] on the same line as the first one did. [mb] And third, the payments. Here's Meta's [ti3] liability for severance. [b1] In 2022, it recorded [b1b] $975 million for severance and other personnel costs. [b2] It paid $203 million that year, [b3] so it still owed [b3b] $772 million. [b4] In 2023, it paid another $737 million. [b5] It adjusted the last $35 million, [b6] and [b6b] the liability was gone.
+
+## What is owed on December 31 (yearend)
+
+```screen
+# On December 31, __@ti1 three of the five__ are in
+table tight Cost | Plan | By December 31 | Liability
+- @r1 Packers | $100,000 | __@r1b Told__ | @r1 $100,000
+- @r2 Machine operators | 300,000 | __@r2b Worked 2 of 5 months__ | @r2 120,000
+- @r3 Supply contract | 25,000 | __@r3b Canceled__ | @r3 25,000
+- @r4 Maintenance | 25,000 | __@r4b=yellow Still useful__ | @r4 0
+- @r5 Moving | 50,000 | __@r5b=yellow Not moved__ | @r5 0
+- @rt (double) __@rt=arrow Total__ | $500,000 | | ((@rt2 $245,000))
+--- @st
+# Both statements show __@ti2 $245,000__
+statement Polar Inc. ;; From its statements, Year 1
+- (label) Income statement
+- @s1 > __@s1b Restructuring expense__ | $245,000
+- (label) Balance sheet, December 31
+- @s2 > __@s2b Restructuring liability__ | $245,000
+text @s3 The other __@s4 $255,000__ belongs to Year 2
+--- @er
+# What if Polar Inc. records __@ti3 the whole plan at once__?
+table Income before tax | Year 1 | Year 2
+- @er1 The mistake | __@er2=yellow $255,000 too low__ | @er3 __@er4=yellow $255,000 too high__
+text @er5 The total is right, and __@er6* both years are wrong__
+```
+
+So what does Polar owe on December 31? [r1] The packers were [r1b] told, so all $100,000 is in. [r2] The operators have worked [r2b] two months out of five. That's $120,000. [r3] The supply contract was [r3b] canceled, for $25,000. [r4] The maintenance contract is [r4b] still useful, so it's zero. [r5] And the machines [r5b] haven't moved. [ti1] Three of the five are in, [rt] and the total is [rt2] $245,000. [st] Now find it on [ti2] the statements. [s1] The income statement has [s1b] restructuring expense, [s2] and the balance sheet has [s2b] a restructuring liability. They're the same number, because nothing has been paid yet. [s3] The other [s4] $255,000 belongs to Year 2. [er] And what if Polar had recorded [ti3] the whole plan on the day of the vote? [er1] Then Year 1's income is [er2] $255,000 too low, [er3] and Year 2's is [er4] $255,000 too high. [er5] Over the two years, the total comes out right, but [er6] both years are wrong.
+
+## The whole thing on one screen (recap)
+
+```screen
+# When does each cost go on the books?
+recap
+- @z1 :file-text: The plan | @z1b __@z1c=yellow* Never on that day__ by itself
+- @z2 :megaphone: One-time pay, leaving soon | @z2b All of it, __@z2c* the day they are told__
+- @z3 :calendar-days: One-time pay, if they must stay | @z3b __@z3c* Month by month__
+- @z4 :repeat: Pay under a plan or practice | @z4b __@z4c* Probable and estimable__
+- @z5 :file-x: A contract | @z5b __@z5c* Canceled__, or __@z5d* no longer used__
+- @z6 :truck: Moving | @z6b When __@z6c* the work is done__
+```
+
+Here's the whole thing. [z1] A plan [z1b] [z1c] never puts a liability on the books by itself. [z2] One-time pay goes on [z2b] [z2c] the day the workers are told. [z3] If they have to stay past the minimum retention period, it goes on [z3b] [z3c] month by month. [z4] If the pay comes from a plan or a practice, record it when it's [z4b] [z4c] probable, and you can estimate it. [z5] A contract goes on when it's [z5b] [z5c] canceled, or when you [z5d] stop using what it pays for. [z6] And moving goes on when [z6b] [z6c] the work is done.
 
 ## Where to go next (outro)
 
-So don't look for the day the board voted. Look for the day each cost was incurred. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation that includes a plant closure. [next] In the next video, a company has to take something apart years from now, and it puts the cost on the books today. [date] See you there.
+So don't look for the day of the vote. Look for the day that each cost was incurred. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that includes a plant closure. [next] In the next video, a company has to take something apart years from now, and it puts the cost on its books today. [date] See you there.

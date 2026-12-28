@@ -38,10 +38,13 @@ const upright = (page: Page, items: Item[]): string => {
   const where = (v: number, end: boolean): number => {
     const own = events.find((e) => e.from === v);
     if (own) return own.mid;
-    const before = placed.filter((r) => r.from <= v).at(-1), after = events.find((e) => e.from > v);
+    const here = placed.find((r) => r.from === v); // a year begins at the top of its band, and so does a period with no event at its start
+    if (here) return here.at;
+    const before = placed.filter((r) => r.from < v).at(-1), next = placed.find((r) => r.from > v && r.kind !== "span");
     if (!before) return 0;
-    const from = before.from === v ? before.at : before.mid + ROW * 0.6;
-    return after ? (before.from === v && !end ? from : from + ((after.mid - from) * (v - before.from)) / (after.from - before.from)) : end ? tall : from;
+    const from = before.mid + ROW * 0.6;
+    if (!next) return end ? tall : from;
+    return from + (((next.kind === "year" ? next.at : next.mid) - from) * (v - before.from)) / (next.from - before.from);
   };
   const bar = (color: Color, x: number, wide: number, a: number, b: number, edge = true): string => `<div style="left:${px(x)};width:${px(wide)};top:${px(a)};height:${px(Math.max(b - a, 20))};background:${edge ? `linear-gradient(${EDGE[color]}, ${EDGE[color]}) top / 100% ${EDGE.size}px no-repeat, ` : ""}linear-gradient(to bottom, ${BODY[color]}, ${PALE[color]})"></div>`;
   const years = placed.filter((r) => r.kind === "year");

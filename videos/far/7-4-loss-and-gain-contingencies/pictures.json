@@ -1,0 +1,6 @@
+{
+  "ear-plugs": {"shape": "square", "shows": "A small, open, plain gray metal tin on a tile holds two pairs of soft green foam earplugs, and one more pair lies in front of it. No bears, no logos, no numbers, and no words."},
+  "hurt-guest": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a green sweater with its right arm in a white sling and one small bandage on its forehead stands with an unhappy face on a tile. Far behind it, low and small, is one simple curve of a green roller coaster track on gray supports. Nothing stands behind or above the panda's head. No words."},
+  "dump-drums": {"shape": "square", "shows": "A piece of an old waste dump: a tile of brown earth with a low wire fence at its back, seven dented gray steel drums, two of them lying on their sides with a dark puddle in front of them, and one green excavator with its bucket raised beside them. The whole excavator fits inside the picture with empty space around it. No bears, no signs, and no words."},
+  "ride-builder": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a white hard hat and green work overalls kneels beside one green roller coaster car on a short piece of gray track in a workshop and tightens a bolt on its wheel with a large steel wrench. An open gray toolbox stands on the floor. No words and no numbers."}
+}

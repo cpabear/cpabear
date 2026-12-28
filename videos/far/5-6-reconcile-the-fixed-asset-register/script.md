@@ -3,252 +3,397 @@ number: 5.6
 title: Simulation: reconcile // the fixed asset register
 subtitle: Two records of the same machines, $56,000 apart
 bear: checklist
-strip: Cost | Balances | Entries | Proof
-links: This simulation, another on a draft balance sheet, and the chapter
+voice: Rob
+spoken: shine
+links: This simulation, more like it, and the chapter
 ---
 
-## Can we write it off? (hook)
+## Two records of the same machines (hook)
 
 ```screen
-table Machinery and equipment | Ledger | Register | Difference
-- @cost Cost | 2,683,000 | 2,580,000 | @costd 103,000
-- @ad Accumulated depreciation | (1,090,500) | (1,043,500) | @add (47,000)
-- (total) @net Net | 1,592,500 | 1,536,500 | @netd 56,000
-note @plan The staff accountant's plan ;; Charge the $56,000 to miscellaneous expense.
+# What is __@ti1 a fixed asset register__?
+[left 46]
+image machine-tags 4:3 w=600
+[right]
+big @r1 A list of every machine
+list plain
+- @r2 Each one's __@r2+0.4 cost__ and __@r2+1.2 depreciation__
+- @r3 The ledger has __@r3+0.6 only the totals__
+- @r4 The two __@r4+0.4* have to agree__
+--- @gov
+# When __@ti2=yellow the list is wrong__
+[left 38]
+image warehouse 1:1 w=480
+[right]
+big @g1 U.S. Department of Defense
+list plain
+- @g1b __@g1b+0.4 26 million__ spare parts
+- @g1c For its F-35 fighter jets
+--- @g2
+# What did __@g2+0.6 the auditors__ say?
+[left 38]
+image dusty-files 1:1 w=480
+[right]
+big @g2b The records // "__@g2b+0.6=line are inaccurate and incomplete__"
+text @g3 So the parts __@g3+0.8=yellow can't go__ // on the financial statements
+small U.S. Government Accountability Office, // GAO-27-108713, November 2026
 ```
 
-Farrowgate Packaging keeps two records of its machines. The general ledger has the totals. The fixed asset register lists every machine, and works out its depreciation. [net] They should agree. [netd] They're $56,000 apart. [plan] The staff accountant can't explain it, and wants to charge it to miscellaneous expense. That sounds easy, until you look at what's underneath. [cost] Cost alone [costd] is off by $103,000. [ad] Accumulated depreciation [add] is off by $47,000. The $56,000 is only what's left after one hides part of the other. [title] In this simulation, we'll find out what happened to each machine, and which of the two records got it wrong.
+[ti1] What is a fixed asset register? [r1] It's a list of every machine that a company owns, [r2] with its cost and its depreciation. [r3] The general ledger has only the totals, [r4] and the two have to agree. [gov] What happens when [ti2] the list is wrong? [g1] The U.S. Department of Defense owns [g1b] about 26 million spare parts [g1c] for its F-35 fighter jets. [g2] In 2026, government auditors said that the records of them [g2b] "are inaccurate and incomplete," [g3] and that this keeps the parts off its financial statements. A company's machines are the same idea. [title] In this video, two records of the same machines are $56,000 apart. We'll see [view] what's on the screen, and follow [press cutter wrapper] four differences back to their documents. Then we'll [agree] bring both records to the same cost, [roll entries] correct the depreciation, and write the entries. At the end, [explain] we'll explain the $56,000, [adds] and look at new machines that a review can miss.
 
 ## What is on the screen (view)
 
 ```screen
-# Two records, and the documents behind them
+# __@ti1 Farrowgate Packaging__ has two records
+[left 38]
+image packages 1:1 w=480
+[right]
+big @a1 Cartons and shrink film
+table Net of depreciation | Amount
+- @a2 General ledger | $1,592,500
+- @a3 Fixed asset register | 1,536,500
+- (total) @a4 Difference | ((@a4+0.4=black $56,000))
+--- @plan
+# Can you just __@ti2=yellow write it off__?
+[left 38]
+image shrug 1:1 w=500
+[right]
+big The staff accountant's plan
+list plain
+- @p1 Charge $56,000 to __@p1+0.8 miscellaneous expense__
+- @p2 The records would agree
+- @p3 __@p3+0.3=yellow Nobody would know__ // what was wrong
+--- @shot
+# There are __@ti3 four exhibits__ and two records
 [left 68]
 shot exam-view.png
 - @exh (until@open) box 36,400,1916,206 ;; 1
-- @open (until@task) box 2008,228,940,1404 ;; 1
-- @task (until@cells) box 160,640,1640,520 ;; 2
-- @cells box 834,1334,1000,344 ;; 3
+- @open (until@colb) box 2008,230,940,1400 ;; 1
+- @colb (until@colc) box 833,1186,500,494 ;; 2
+- @colc box 1333,1186,500,494 ;; 3
 [right]
 list numbers
-- @exh Four exhibits ;; Two records, the documents, an email
-- @task Three parts ;; Scroll down for the others
-- @cells Answer cells ;; Two for each machine
+- @exh Exhibits ;; Each opens beside the task
+- @colb Column B ;; What to change // in the ledger
+- @colc Column C ;; What to change // in the register
 [full]
 small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
---- @close
-# Each machine gets two answers
-shot part-1.png w=1440
-- @colb (until@colc) box 716,8,500,494
-- @colc box 1216,8,500,494
-text @zero If a record is already right, enter a **zero**.
+--- @who
+# Which record do you __@ti4 believe__?
+cards h=220
+- @w1 ![ledger] The ledger ;; __@w1+0.3=yellow Not always right__
+- @w2 ![checklist] The register ;; __@w2+0.3=yellow Not always right__
+- @w3 ![invoice] The documents ;; __@w3+0.4* These decide__
 ```
 
-Here's the simulation, in our practice exam view. It's linked below the video. [exh] There are four exhibits: the ledger, the register, the source documents, and the staff accountant's email. [open] Each one opens beside the task. [task] The task has three parts, so scroll down. [cells] And here are the answer cells. [close] This is part 1. There are four machines, and two answers for each. [colb] Column B corrects the ledger, [colc] and column C corrects the register. [zero] If a record is already right, enter a zero.
+[ti1] Farrowgate Packaging [a1] makes cartons and shrink film. [a2] After depreciation, its ledger has $1,592,500 of machinery, [a3] and its register has $1,536,500. [a4] That's $56,000 apart. [plan] The staff accountant couldn't explain it. [p1] The plan is to charge the $56,000 to miscellaneous expense. [ti2] Can you just write it off? [p2] The records would agree, [p3] but nobody would know what was wrong. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] There are [ti3] four exhibits along the top. [open] Click one, and it opens beside the task. [colb] Column B is what to change in the ledger, [colc] and column C is what to change in the register. If a record is right, enter a zero. [who] So which record do you [ti4] believe? [w1] Not the ledger, [w2] and not the register. Either one can be wrong. [w3] The invoice, the work order, or the bill of sale decides.
 
-## Start from the documents (plan)
-
-```screen
-# Read all three parts before you open an exhibit
-table Part | What it asks for | Watch for
-- @p1 1 | Corrections to **cost**, in each record | Which record is wrong
-- @p2 2 | Three corrected balances | An error that spreads
-- @p3 3 | Entries, if any, for three machines | "If any"
---- @how
-# The document decides which record is wrong
-flow
-- @q1 What does the document say?
-- @q2 Does the ledger match it? | @q2n No > Fix it with an entry | Then
-- @q3 Does the register match it? | @q3n No > Fix the register itself
-```
-
-Read all three parts before you open an exhibit. [p1] Part 1 is only about cost, but for both records. [p2] Part 2 wants three balances after the corrections. [p3] And part 3 wants journal entries, if any. Those two words are a warning. One of them may not need an entry at all. [how] Then go one machine at a time, [q1] and start with its document. Don't start with the ledger, and don't start with the register. Either one could be wrong. [q2] Check the ledger against the document. If it's wrong, [q2n] fix it with an entry. [q3] Then check the register. If that's wrong, [q3n] fix the register itself. Every machine in part 1 goes through those same three questions.
-
-## Your turn first (try)
+## The new press, and the conveyors (press)
 
 ```screen
-# Try it before we work it
-[left 58]
-list numbers
-- @go Open the simulation linked below the video
-- @time Give yourself about 20 minutes
-- @no Fill in every cell before you open **Show Correct Answer**
+# What does __@ti1 a new press__ cost?
+[left 40]
+image press 1:1 w=500
 [right]
-countdown Come back when you're done
-```
-
-Now it's your turn. [go] Open the simulation from the link below, [time] and give yourself about 20 minutes. [no] Fill in every cell before you look at the correct answers. [stop] Stop the video here, and come back when you're done. [pause 8]
-
-## What belongs in the cost? (belongs)
-
-```screen
-strip 1
-# The press: what it took to get it ready
-[left 48]
-doc Laminating press
-- @inv Invoice | $300,000
-- @fre Freight | $12,000
-- @ins Installation | $24,000
-- ~~@svcx Service contract~~ | ~~@svcx $15,000~~
+table Laminating press, April 1 | Amount
+- @c1 Invoice | $300,000
+- @c2 Freight | 12,000
+- @c3 Installation | 24,000
+- (total) @c4 Cost | ((@c4+0.4 $336,000))
+--- @c5
+# The service contract __@c5b=yellow stays out__
+[left 38]
+image contract 1:1 w=480
 [right]
-table Press | Ledger | Register
-- Cost now | @l0 336,000 | @g0 300,000
-- @r1 Correction | @l1! 0 | @g1! **36,000**
---- @con
-# The conveyors: what it took to keep them running
-doc Work order, June
-- @srv Yearly servicing | $18,000
-- @nor Back to normal working order, ==@cap no capacity added==
-table Conveyors | Ledger | Register
-- @r2 Correction | @l2! **(18,000)** | @g2! 0
+big @c5+0.6 $15,000, for the next three years
+list plain
+- @c5b It doesn't get the press ready
+- @c5c It stays in __@c5c+0.4 prepaid expenses__
+--- @c6
+# The register has __@ti2=yellow only the invoice__
+stack max=336000 In the ledger
+- @c7 green 336000 __@c7+0.4 $336,000__
+stack max=336000 In the register
+- @c8 gray 300000 $300,000
+- @c9 (hatch) 36000 __@c9+0.4* $36,000__ ;; Missing
+table Answer | Ledger | Register
+- @d1 Laminating press | ((@d1+0.5=black 0)) | ((@d1+1.4 36,000))
+--- @cv
+# Were the conveyors __@ti3 improved__?
+[left 38]
+image warranty-fix 1:1 w=480
+[right]
+big @v1 $18,000 of servicing, in June
+list plain
+- @v2 Clean the rollers, replace worn belts
+- @v3 __@v3+0.4=yellow No__ longer life, and __@v3+1.4=yellow no__ added capacity
+- @v4 So it's __@v4+0.3* an expense__
+--- @v5
+# One change __@v5+0.5 in each record__
+table Change to the cost | Ledger | Register
+- @v5+0.2 Laminating press | 0 | 36,000
+- @v5+0.2 Conveyors | ((@v6 -18,000)) | ((@v7=black 0))
 ```
 
-Welcome back. The first two machines ask the same question: what belongs in the cost? Start with the press. [inv] The invoice is $300,000. [fre] Freight is $12,000, [ins] and installation is $24,000. Farrowgate had to pay all three before it could use the press, so all three are part of the cost. [svcx] The service contract isn't. It's in prepaid expenses already, so skip it. [l0] The cost is $336,000, and the ledger has that. [g0] The register has only the invoice. [r1] So in part 1, [l1] a zero for the ledger, [g1] and plus $36,000 for the register. [con] Now the conveyors. [srv] Somebody serviced them in June, for $18,000. [nor] The work order says that it put them back in normal working order, [cap] and it added no capacity. That's a repair, so it's an expense. [r2] The ledger put it in machinery, [l2] so take out $18,000. [g2] The register never had it, so that's a zero.
+The first difference is [ti1] a new laminating press. [c1] The invoice is $300,000. [c2] It cost $12,000 to ship it, [c3] and $24,000 to install it. All of that gets it ready to use, [c4] so it cost $336,000. [c5] There's also a $15,000 service contract for the next three years. [c5b] It doesn't get the press ready, [c5c] so it stays in prepaid expenses. [c6] Now compare the two records. [c7] The ledger has $336,000, and it's right. [c8] The register has [ti2] only the invoice, [c9] so it's missing $36,000. [d1] The ledger's answer is zero, and the register's is $36,000. [cv] Next are the conveyors. [v1] In June, the ledger added $18,000 of work on them to machinery. Were they [ti3] improved? [v2] The work order says to clean the rollers and replace worn belts. [v3] The conveyors won't last longer, and they can't carry more. [v4] So it's normal servicing, and that's an expense. [v5] Put the two together. [v6] The ledger has to take $18,000 of servicing out. [v7] The register never had it, so its answer is zero.
 
-## A sale recorded for the wrong amount (cutter)
+## The machine that was sold (cutter)
 
 ```screen
-# A sale takes out the whole cost, not the cash
-stack max=120 The die cutter's cost: $120,000
-- @took gray 26 $26,000 ;; Taken out
-- @left green 94 $94,000 ;; Still in the ledger
-table Die cutter | Ledger | Register
-- @r3 Correction | @l3! **(94,000)** | @g3! 0
---- @wrap
-# The wrapper is gone, but the register still has it
-table In the register at year-end | Cost | Accumulated depreciation | Net
-- @w1 Shrink wrapper | @w1 45,000 | @w1 (45,000) | @w0 0
-table Shrink wrapper | Ledger | Register
-- @r4 Correction | @l4! 0 | @g4! **(45,000)**
+# The die cutter was __@ti1 sold in August__
+[left 40]
+image die-cutter 1:1 w=500
+[right]
+big @k1 It cost $120,000
+list plain
+- @k2 Sold for __@k2+0.4 $26,000__ in cash
+- @k3 The ledger took out __@k3+0.6=yellow only the cash__
+- @k4 A sale takes out __@k4+0.4* the whole cost__
+--- @s0
+# How much is __@ti2 still in the ledger__?
+stack max=120000 The die cutter's cost: $120,000
+- @s1 gray 26000 $26,000 ;; Taken out
+- @s2 green 94000 __@s2+0.5* $94,000__ ;; Still there
+table Answer | Ledger | Register
+- @s3 Die cutter | ((@s3+0.5 -94,000)) | ((@s3+2.4=black 0))
+--- @ls
+# What was its __@ti3 carrying amount__?
+bridge h=400 $
+- @l1 (start) Cost | 120000
+- @l2 By January 1 | -84000
+- @l3 Through August | -8000
+- @l4 (total) Carrying amount | ((@l4+0.5=black 28000))
+--- @l5
+# Was there __@ti4 a gain or a loss__?
+[left 40]
+image cash 1:1 w=500
+[right]
+table Die cutter, August 31 | Amount
+- @l5b Cash | $26,000
+- @l5c Carrying amount | (28,000)
+- (total) @l6 Loss | ((@l6+0.5 $2,000))
 ```
 
-The die cutter was sold on August 31, for $26,000 in cash. The August entry debited cash, and credited machinery for the same amount, [took] $26,000. But the machine cost $120,000, and the whole machine is gone. [left] So $94,000 of it is still in the ledger. [r3] Take that out, [l3] minus $94,000. [g3] The register removed the full $120,000, so it needs a zero. [wrap] The shrink wrapper is the other way around. It was scrapped in November. The ledger took it out, and nobody told the register. [w1] So the register still has $45,000 of cost, and $45,000 of accumulated depreciation. [w0] Look at the net. It's zero. That's why you'd never find this one by comparing net amounts. [r4] The ledger is right, [l4] so a zero there, [g4] and minus $45,000 in the register.
+The third difference is a die cutter that was [ti1] sold in August. [k1] It had cost $120,000, [k2] and the company got $26,000 in cash. [k3] The ledger took $26,000 out of machinery, and nothing more. [k4] But when you sell a machine, its whole cost comes out. [s0] So how much is [ti2] still in the ledger? [s1] Of the $120,000, only $26,000 is gone. [s2] That leaves $94,000 for a machine that the company doesn't own. [s3] The ledger's answer is negative $94,000. The register took out all of it, so its answer is zero. [ls] Next, what was its [ti3] carrying amount? [l1] Begin with the cost. [l2] By January 1, it had $84,000 of depreciation. [l3] The company depreciates through the month of a sale, so add eight months, $8,000. [l4] The carrying amount is $28,000. [l5] So was there [ti4] a gain or a loss? [l5b] It sold for $26,000, [l5c] which is less than $28,000. [l6] That's a $2,000 loss, and the ledger doesn't have it yet.
 
-## Do they agree now? (agree)
+## The machine that was scrapped (wrapper)
 
 ```screen
-strip done 1 @e1 Both at $2,571,000
-# Part 1 is right only if the two records agree
-table tight Cost | Ledger | Register
-- @s1 As recorded | 2,683,000 | 2,580,000
-- @a1 Laminating press | 0 | 36,000
-- @a2 Conveyors | (18,000) | 0
-- @a3 Die cutter | (94,000) | 0
-- @a4 Shrink wrapper | 0 | (45,000)
-- (total) (hl@e1+0.5) @e1 Corrected | 2,571,000 | 2,571,000
+# The shrink wrapper is __@ti1 gone, too__
+[left 40]
+image wrapper-scrap 1:1 w=500
+[right]
+big @b1 Scrapped in November, for nothing
+list plain
+- @b2 The ledger __@b2+0.4 took it out__
+- @b3 The register __@b3+0.4=yellow still lists it__
+table Answer | Ledger | Register
+- @b4 Shrink wrapper | ((@b4+0.5=black 0)) | ((@b4+1.6 -45,000))
+--- @nt
+# A net amount __@ti2=yellow hides this one__
+table Left in the register | Amount
+- @n1 Cost | $45,000
+- @n2 Accumulated depreciation | (45,000)
+- (total) @n3 Net | ((@n3+0.4=black $0))
+note @n4 Compare two amounts, not one ;; Match the cost, and __@n5+0.3* match the depreciation__.
 ```
 
-Before you go on, test part 1. [s1] Start with what each record says, [a1] and put in the corrections. [a2] The ledger loses the servicing [a3] and the rest of the die cutter. The register gains the freight and installation, [a4] and loses the wrapper. [e1] They both land on $2,571,000. That's your check, and it's also the first answer in part 2.
+The last difference is a shrink wrapper, and it's [ti1] gone, too. [b1] It was fully depreciated, and the company scrapped it in November for nothing. [b2] The ledger took it out. [b3] But the register still lists it. [b4] So the ledger's answer is zero, and the register's is negative $45,000. [nt] This one is easy to miss. [n1] The register has $45,000 of cost [n2] and $45,000 of accumulated depreciation, [n3] and the net is zero. [ti2] So if you compare only the net amounts, you never see it. [n4] Always compare the cost, [n5] and then the depreciation.
 
-## The error that spreads (spread)
+## Do the two agree now? (agree)
 
 ```screen
-strip 2
-# The ledger's cost is right. Is its depreciation?
-svg h=150 w=1720
-<g font-size="42" fill="var(--text)">
-<g data-at="c1"><text x="0" y="44" font-weight="500">Cost, in the register</text><text x="0" y="104">$300,000</text></g>
-<g data-at="c2"><path d="M452 44H560M546 32L562 44L546 56" stroke="var(--text)" stroke-width="3" fill="none" /><text x="600" y="44" font-weight="500">Its depreciation</text><text x="600" y="104">$22,500</text></g>
-<path data-at="c4" d="M962 44H1070M1056 32L1072 44L1056 56" stroke="var(--text)" stroke-width="3" fill="none" /><g data-at="c3"><text x="1110" y="44" font-weight="500">The ledger's depreciation</text><text data-at="c3v" x="1110" y="104">$235,500 for all machines</text></g>
-</g>
-table tight Press, over 10 years | A full year | 9 months
-- @d2 On the right cost, $336,000 | @d2 33,600 | @d2b 25,200
-- @d1 On the register's $300,000 | @d1 30,000 | @d1b 22,500
-- (total) @d3! Missing | | @d3 2,700
-- (hl@d4v+0.4) @d4! The year's expense: 235,500 + 2,700 | | @d4v **238,200**
+# There were two mistakes __@ti1 in each record__
+buckets h=190
+- @e0 ![ledger] The ledger was wrong
+  - @e0b A repair is still in it
+  - @e0c So is __@e0c+0.6 a machine that was sold__
+- @e00 ![checklist] The register was wrong
+  - @e00b The press is __@e00b+0.6 too low__
+  - @e00c The wrapper is still there
+--- @e1
+# Do they __@e1+0.5 agree on the cost__?
+table Cost | Ledger | Register
+- @e1 In the records now | @e1a $2,683,000 | @e1b $2,580,000
+- @e2 Laminating press | 0 | __@e2+0.6 36,000__
+- @e3 Conveyors | __@e3+0.4 (18,000)__ | 0
+- @e4 Die cutter | __@e4+0.4 (94,000)__ | 0
+- @e5 Shrink wrapper | 0 | __@e5+0.6 (45,000)__
+- (total) @e6 Correct cost | ((@e6+0.5 $2,571,000)) | ((@e6+1.2 $2,571,000))
+--- @forc
+# Never __@ti2=yellow force__ one to match the other
+[left 42]
+image tug 4:3 w=560
+[right]
+big @f1 Neither total was right
+list plain
+- @f2 Copy the ledger: __@f2+0.6=yellow $112,000 too high__
+- @f3 Copy the register: __@f3+0.6=yellow $9,000 too high__
 ```
 
-Next is depreciation expense. [c3] The ledger shows [c3v] $235,500 for the year, and the ledger has the right cost for the press. So is its depreciation right? [pause 1.5] No. [c1] The register has the wrong cost. [c2] The register is also what works out the depreciation. [c4] And the ledger just records what the register says. So the register's mistake got into the ledger, too. [d2] On the right cost, over 10 years, that's $33,600 a year. The press went into service on April 1, [d2b] so nine months is $25,200. [d1] On the register's cost, [d1b] it was only $22,500. [d3] So the year is short by $2,700. [d4] Add that to what was recorded, and the expense is [d4v] $238,200. The conveyors don't change it, because the register never had that servicing.
+Now put the four together. There were [ti1] two mistakes in each record. [e0] The ledger still had [e0b] a repair, [e0c] and a machine that was sold. [e00] In the register, [e00b] the press was too low, [e00c] and the wrapper was still there. [e1] Now correct the cost. [e1a] The ledger has $2,683,000, [e1b] and the register has $2,580,000. [e2] The press adds $36,000 to the register. [e3] The conveyors take $18,000 out of the ledger, [e4] and the die cutter takes out $94,000. [e5] The shrink wrapper takes $45,000 out of the register. [e6] Both records come to $2,571,000, and that's the first answer of Part 2. [forc] So never [ti2] force one record to match the other. [f1] Here, neither total was right. [f2] The ledger was $112,000 too high, [f3] and the register was $9,000 too high.
 
-## Roll it forward (roll)
+## A wrong cost makes wrong depreciation (roll)
 
 ```screen
-strip done 2 @fin Three balances
-# Build the balance from what really happened
-[left 62]
+# The ledger gets its depreciation __@ti1 from the register__
+buckets h=190
+- @g4 ![checklist] In the register
+  - @g5 The press's cost is __@g5+0.7=yellow too low__
+  - @g6 So its depreciation is, too
+- @g7 ![ledger] In the ledger
+  - @g8 The cost is right
+  - @g9 The depreciation is __@g9+0.5=yellow too low__
+--- @dp
+# How much is __@ti2 missing__?
+columns h=330 $
+- @h1 gray From the invoice | ((@h1+1.4=black 22500))
+- @h2 green From the full cost | ((@h2+1.4 25200))
+eq @h3 $36,000 ÷ 10 × 9/12 = ((@h3+0.8 $2,700))
+small Straight-line over 10 years, for nine months of Year 2
+--- @ad
+# Correct __@ti3 the year's expense__
+[left 38]
+image calculator-tape 1:1 w=480
+[right]
+table Depreciation expense | Amount
+- @i1 In the ledger | $235,500
+- @i1b Missing on the press | 2,700
+- (total) @i2 Correct expense | ((@i2+0.4 $238,200))
+--- @i3
+# Then __@i3+0.5 accumulated depreciation__
 tacct Accumulated depreciation
-- @beg right Beginning | 900,000
-- @exp right Expense | 238,200
-- @cut left Die cutter | 92,000
-- @wra left Wrapper | 45,000
-- @fin right (total) Ending | 1,001,200
+- @i3 right Beginning | 900,000
+- @i4 right Expense | 238,200
+- @i5 left Die cutter | 92,000
+- @i6 left Wrapper | 45,000
+- @i7 right (total) Ending | ((@i7+0.5 1,001,200))
+```
+
+There's one more mistake. The register works out the depreciation, and [ti1] the ledger copies it. [g4] In the register, [g5] the press's cost was $36,000 too low, [g6] so its depreciation was too low as well. [g7] In the ledger, [g8] the press's cost was right all along, [g9] but the depreciation is still wrong. [dp] How much is [ti2] missing? [h1] The register took $22,500 for the nine months from April. [h2] With the full cost, it's $25,200. [h3] So $2,700 is missing. [ad] Now correct [ti3] the year's expense. [i1] The ledger has $235,500. [i1b] Add the $2,700, [i2] and the answer is $238,200. [i3] Then accumulated depreciation. It was $900,000 at the beginning. [i4] Add the year's expense. [i5] Take out $92,000 for the die cutter, [i6] and $45,000 for the wrapper. [i7] The answer is $1,001,200.
+
+## The entries the ledger needs (entries)
+
+```screen
+# Take out __@ti1 the rest of the die cutter__
+journal December 31, Year 2
+- @j1 Dr Accumulated depreciation | 92,000
+- @j2 Dr Loss on sale of equipment | 2,000
+- @j3 Cr Machinery and equipment | 94,000
+text @j4 The $26,000 of cash was __@j4+0.6 recorded in August__
+--- @je
+# Catch up __@ti2 the press's depreciation__
+journal December 31, Year 2
+- @j5 Dr Depreciation expense | 2,700
+- @j6 Cr Accumulated depreciation | 2,700
+text @j7 The ledger's cost is right, // so __@j7+0.8 machinery stays__
+--- @wr
+# What about __@ti3 the shrink wrapper__?
+[left 40]
+image wrapper-scrap 1:1 w=480
 [right]
-table Die cutter | Amount
-- @c1 January 1 | 84,000
-- @c2 To August 31 | 8,000
-- (total) @c3 Taken out | 92,000
+big @j8 __@j8+0.4* No entry__
+list plain
+- @j9 The ledger was right
+- @jj Only __@jj+0.4 the register__ has to change
+- @jk The conveyors do need one: // $18,000 to __@jl repairs expense__
 ```
 
-The third balance is accumulated depreciation. Don't patch the old number. Roll it forward. [beg] It was $900,000 in January, and the two records agreed then. [exp] Add the year's expense, the corrected one, $238,200. [cut] Now take out what belonged to the machines that are gone. For the die cutter, [c1] that's $84,000 from January, [c2] plus eight months of this year, $8,000. [c3] So $92,000. People forget the eight months. [wra] And for the wrapper, $45,000. [fin] That leaves $1,001,200.
+Part 3 asks for entries in the ledger. First, take out [ti1] the rest of the die cutter. [j1] Debit accumulated depreciation, $92,000, since the machine is gone. [j2] Debit the loss, $2,000. [j3] And credit machinery for the $94,000 that was left. [j4] The August entry already has the cash. [je] Next, [ti2] the press. [j5] Debit depreciation expense, $2,700, [j6] and credit accumulated depreciation. [j7] The ledger had the right cost, so machinery stays as it is. [wr] And [ti3] the shrink wrapper? [j8] No entry. [j9] The ledger was right, [jj] and only the register has to change. [jk] Part 3 doesn't ask about the conveyors, but the ledger needs that entry, too. [jl] The $18,000 moves from machinery to repairs expense.
 
-## Finish the sale (entries)
+## What was the $56,000? (explain)
 
 ```screen
-strip 3
-# Record what is missing, not the whole sale again
-table Die cutter | The whole sale | Recorded | Still to record
-- @e1 Dr Cash | 26,000 | @k1 26,000 | @m1! 0
-- @e2 Dr Accumulated depreciation | 92,000 | @k2 0 | @m2! 92,000
-- @e3 Dr Loss on sale | 2,000 | @k2 0 | @m3! 2,000
-- @e4 Cr Machinery and equipment | 120,000 | @k1 26,000 | @m4! 94,000
---- @two
-strip done 3 @no Two entries, one "none"
-# Only a wrong ledger gets an entry
-[left 60]
-journal Laminating press
-- @p1 Dr Depreciation expense | 2,700
-- @p2 Cr Accumulated depreciation | 2,700
+# Now you can __@ti1 explain it__
+stack max=56000 The difference: __@q0 $56,000__
+- @q1 green 36000 __@q1+0.4 $36,000__ ;; The press: // the register was wrong
+- @q2 dark 18000 __@q2+0.4 $18,000__ ;; The conveyors: // the ledger was wrong
+- @q3 gray 2000 $2,000 ;; Loss
+text @q4 The wrapper isn't in it, because __@q4+1=yellow its net was zero__
+--- @inc
+# What is __@ti2 the right charge__ to income?
+table Expenses and losses | Amount
+- @m1 Repairs on the conveyors | $18,000
+- @m2 Loss on the die cutter | 2,000
+- @m3 More depreciation on the press | 2,700
+- (total) @m4 Income goes down by | ((@m4+0.4 $22,700))
+--- @m5
+# The plan would __@m5+0.6=yellow charge too much__
+[left 40]
+image press 1:1 w=500
 [right]
-cap @wr Shrink wrapper
-list
-- @no ==@no No entry required==
-- @why Only the register was wrong
-[full]
-text @conv The conveyors need an entry too, but part 3 does not ask for it.
+big @m5b $56,000 - $22,700 = __@m5b+0.5=yellow $33,300__
+list plain
+- @m6 It's freight and installation
+- @m7 On a press that // the company __@m7+0.6* still uses__
 ```
 
-Part 3 is the entries. For the die cutter, think of the whole sale first. [e1] Cash of $26,000. [e2] Take out the $92,000 of accumulated depreciation, [e4] and the $120,000 of cost. The machine was on the books at $28,000, and it sold for $26,000, [e3] so there's a loss of $2,000. [k1] In August, only the cash was recorded, with a credit to machinery. [k2] The rest was left out. So the entry is just the difference. [m1] No more cash. [m2] Debit accumulated depreciation, $92,000. [m3] Debit the loss, $2,000. [m4] And credit machinery, $94,000, the same $94,000 as in part 1. [two] Now the press. The ledger's cost is right, so it's easy to say that there's no entry. But its depreciation is short. [p1] Debit depreciation expense, [p2] and credit accumulated depreciation, for $2,700. [wr] And the wrapper? [no] No entry required. [why] The ledger was right all along. You fix the register, and a register doesn't take journal entries. [conv] The conveyors do need an entry, to move the $18,000 to repairs. Part 3 just doesn't ask for it.
+So [q0] what was the $56,000? Now you can [ti1] explain it. [q1] $36,000 was the press, where the register was wrong. [q2] $18,000 was the conveyors, where the ledger was wrong. [q3] The last $2,000 is the loss on the die cutter. [q4] The wrapper isn't in there, because its net was zero. [inc] And what's [ti2] the right charge to income? [m1] $18,000 of repairs, [m2] the $2,000 loss, [m3] and $2,700 more depreciation. [m4] That's $22,700. [m5] The plan would charge $56,000, [m5b] so it's $33,300 too much. [m6] That's freight and installation [m7] on a press that the company still uses.
 
-## Prove it (check)
+## New machines that a review can miss (adds)
 
 ```screen
-strip 4
-strip done 4 @x3 Both at $1,569,800
-# Two records, one answer
-table tight Accumulated depreciation | Ledger | Register
-- @x0 As recorded | 1,090,500 | 1,043,500
-- @x1 Machines that are gone | (92,000) | (45,000)
-- @x2 More depreciation on the press | 2,700 | 2,700
-- (total) @x4 Corrected | 1,001,200 | 1,001,200
-- (hl@x3+0.5) @x3 **Net, on cost of 2,571,000** | **1,569,800** | **1,569,800**
---- @what
-# So what was the $56,000?
-stack max=56 Difference in the net amounts: ==@bury $56,000==
-- @y1 gray 36 $36,000 ;; Press
-- @y2 gray 18 $18,000 ;; Conveyors
-- @y3 green 2 $2,000 ;; Die cutter
-list
-- @z1 The wrapper was never in it: its net is zero
-- @z2 The missing depreciation was not either: both records were short
-- @z3 The right charge to income is **$22,700**
+# Test additions __@ti1* from both sides__
+buckets h=210
+- @t1 ![magnifier] From additions to invoices
+  - @t2 Finds repairs // __@t2+0.6 recorded as assets__
+- @t3 ![receipts] From repairs expense
+  - @t4 Finds an asset's costs // __@t4+0.6 recorded as repairs__
+--- @u0
+# The depreciation __@ti2 comes along__
+table If the register had the $18,000, too | Amount
+- @u1 Repairs expense | $18,000
+- @u2 Depreciation since June, reversed | (1,050)
+- (total) @u3 Income goes down by | ((@u3+0.4 $16,950))
+eq @u4 $18,000 ÷ 10 × 7/12 = $1,050
+--- @cp
+# What if a machine __@ti3 isn't finished__?
+[left 40]
+image half-line 1:1 w=520
+[right]
+big @y1 Construction in progress
+list plain
+- @y2 Its costs __@y2+0.3 collect here__
+- @y3 __@y3+0.2=yellow No depreciation__ yet
+- @y4 In use? Move it to equipment, // and __@y4+1.6* start depreciation__
+--- @tm
+# Which date __@ti4 counts__?
+timeline pad=0 6..14
+- @tm+0.2 year gray 6..12 Year 2
+- @tm+0.2 year gray 12..14 Year 3
+- @o1 9 __@o1+0.3* October 1__ ;; The line is in use
+- @o2 11.5 ^ __@o2+0.3 December 15__ ;; The last invoice is paid
+- @o3 span green 9..12 __@o3+0.4 Three months__
+eq @o4 $90,000 ÷ 10 × 3/12 = ((@o4+0.8 $2,250))
+--- @o5
+# This one is __@o5+0.6=yellow easy to miss__
+[left 38]
+image calendar 1:1 w=480
+[right]
+big Left in construction in progress
+list plain
+- @o5b The total cost __@o5b+0.4 looks right__
+- @o5c The depreciation is __@o5c+0.4=yellow missing__
+- @o6 Ask when each project // was __@o6+0.8* first used__
 ```
 
-Now prove it. You've already matched the cost, so do the same with accumulated depreciation. [x0] Start with what each record says. [x1] The ledger still has to lose the die cutter, and the register still has to lose the wrapper. [x2] They both need the $2,700. [x4] And they both come to $1,001,200. [x3] So the machinery is $1,569,800, in either record. [what] Now you can answer the staff accountant. What was the $56,000? [y1] $36,000 that the register was missing on the press. [y2] $18,000 of servicing in the ledger. [y3] And $2,000 left over from the die cutter. [z1] The wrapper was never in it. [z2] Neither was the missing depreciation, because both records had the same mistake. [bury] So charging off the $56,000 would have buried three mistakes, and left two that nobody knew about. [z3] What really belongs in this year's income is $22,700: the repairs, the loss, and the extra depreciation.
+Mistakes in new additions are common, so test them [ti1] from both sides. [t1] Take each addition, and look at its invoice. [t2] That finds repairs that were recorded as assets, like the conveyors. [t3] Then go through repairs expense, and look for large items. [t4] That finds costs that belong in an asset, like freight or installation. [u0] And [ti2] the depreciation comes along. Say that the register also had the $18,000, since June. [u1] You'd move it to repairs expense, [u2] and reverse seven months of depreciation, [u4] which is $1,050. [u3] So income would go down by $16,950. [cp] What if a new machine [ti3] isn't finished? [y1] It's construction in progress. [y2] Its costs collect there, [y3] with no depreciation. [y4] When the company begins to use it, it moves to equipment, and depreciation starts. [tm] Which date [ti4] counts? [o1] Say that a $90,000 line was first used on October 1, [o2] and the last invoice was paid in December. [o3] The first use counts, so it gets three months, [o4] or $2,250. [o5] What if somebody forgets to move it? [o5b] The total cost still looks right, [o5c] but there's no depreciation. [o6] So ask when each project was first used.
 
-## The habits to keep (recap)
+## Six habits for a reconciliation (recap)
 
 ```screen
-# Five habits for any reconciliation
+# __@ti1 Six habits__ for the register
 recap
-- @r1 Read every part first | @r1 "If any" is a clue
-- @r2 Compare the gross amounts | @r2 The net hid the wrapper
-- @r3 Let the document decide | @r3 Then fix the record that is wrong
-- @r4 Ask where an error goes next | @r4 Cost, then depreciation
-- @r5 Prove the total | @land Both at $1,569,800
+- @z1 :file-check: Let the document decide | @z1b __@z1b+0.2 Either record__ can be wrong
+- @z2 :truck: Count every cost to get it ready | @z2b __@z2b+0.2 Freight and installation__, too
+- @z3 :hand-coins: On a sale, take out the whole cost | @z3b __@z3b+0.2* Not the cash received__
+- @z4 :scale: Compare cost, then depreciation | @z4b A net can __@z4b+0.2* hide mistakes__
+- @z5 :refresh-cw: Correct a cost? | @z5b __@z5b+0.2 Correct its depreciation__
+- @z6 :search-check: Explain every dollar | @z6b __@z6b+0.2* Never write it off__ first
 ```
 
-Here's what to take with you. [r1] Read every part first. "If any" was a clue. [r2] Compare the gross amounts, because a net amount can hide a whole machine. [r3] Let the document decide, and then fix the record that's wrong. [r4] When you find an error, ask where it goes next. A wrong cost turned into wrong depreciation. [r5] And prove the total. [land] Both records land on the same number, and there's a document behind every step. That's how you close a gap. Not with an entry to miscellaneous expense.
+Here are [ti1] six habits to take with you. [z1] Let the document decide, [z1b] because either record can be wrong. [z2] Count every cost to get a machine ready, [z2b] with its freight and its installation. [z3] When a machine is sold, take out its whole cost, [z3b] and not only the cash you received. [z4] Compare the cost, and then the depreciation, [z4b] because a net amount can hide a mistake. [z5] When you correct a cost, [z5b] correct its depreciation. [z6] And explain every dollar. [z6b] Don't write it off because you can't find it.
 
 ## Where to go next (outro)
 
-That's the last of the videos on property, plant, and equipment. [links] The simulation is free on cpabear.com, with another one on a draft balance sheet, and the full chapter. [next] In the next video, we'll move on to investments, and start with a map: which method goes with which investment. [date] See you there.
+When two records disagree, go to the document, and fix the record that's wrong. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter on reconciling. [next] In the next video, we'll begin with investments, and see which method each kind uses. [date] See you there.
