@@ -3,208 +3,310 @@ number: 4.3
 title: Who gets the collateral: // priority and default
 subtitle: Two lenders, one machine, and not enough money
 bear: coins
+voice: Rob
+spoken: shine
 ---
 
-## First, and still second (hook)
+## Two lenders, one machine (hook)
 
 ```screen
-# Two lenders have a claim on one machine
-timeline 0..41 pad=110
-- @k1 0 ^ January 10 ;; Kodiak lends
-- @b1 22 February 1 ;; The bank files
-- @k2 31 ^ February 10 ;; Kodiak files
-- @b2 41 February 20 ;; The bank lends
-table | Kodiak | The bank
-- @k1 Panda owes | @k1 $25,000 | @o $30,000
-text @s After the costs, the sale leaves **$45,000** for both
-```
-
-Panda Industries has a machine that cuts bamboo, and two lenders have a claim on it. [k1] Kodiak lends Panda $25,000 on January 10, and Panda signs the machine over as collateral. [b1] On February 1, Panda signs an agreement with a bank, too, and the bank files right away. [k2] Kodiak files on February 10. [b2] And on February 20, the bank finally lends its money. [o] $30,000. Then Panda stops paying everybody. [s] The machine is sold, and after the costs, there's $45,000 for both of them. That isn't enough. So who gets paid first? Kodiak lent first. It was even perfected first. And it still comes in second. [title] In this video, you'll see why, and then we'll pour out the money from the sale, a dollar at a time.
-
-## First to file or perfect (first)
-
-```screen
-# The earlier of two dates is what counts
-table | Kodiak | The bank
-- @a It attached on | January 10 | February 20
-- @f It was filed on | February 10 | February 1
-- @p It was perfected on | @p1 February 10 | @p2 February 20
-- (total) @w First to file or perfect | @w1! February 10 | @w2! ==@w2+0.5 February 1==
---- @why
-# Why does a form beat a real loan?
-[left 46]
-image empty-drawer 4:3 ;; A banker, a polar bear, at a records office, looking into an empty file drawer
+# Two lenders, and __@one=yellow one machine__
+[left 48]
+image tug 3:2 w=660
 [right]
-table The date | Who is on file
-- @n1 January 10 | Nobody
-- (hl@look+0.5) @look February 1 | The bank
-- @n3 February 10 | Kodiak, too
+list plain
+- @cl Both have a claim // on __@cl+0.6 the same property__
+- @ne There is __@ne+0.4=yellow not enough__ for both
+- @wh Who gets paid __@wh+0.4* first__?
+--- @sr
+# Sears had __@ti2 two lines of lenders__
+logo sears
+[left 38]
+image shops 1:1 w=500
+[right]
+list plain
+- @s1 Bankrupt in __@s1+0.4 October 2018__
+- @s2 It owed them // about __@s2+0.7* $2.7 billion__
+- @s3 Collateral for both: mostly // __@s3+0.9 the goods in its stores__
+--- @wo
+# What was left __@ti3 for the second line__?
+stack @wo max=2.15 The collateral: __@wo2 about $2.15 billion__
+- @c1 gray 1.96 __@c1+0.6 $1.96 billion__ ;; The claims ahead
+- @c2 green 0.19 __@c2+0.5* $0.19 billion__ ;; The second line
+text @alr It had __@alr+0.4=yellow already gotten more__ than that, so it got no more
+small In re Sears Holdings Corp., federal appeals court in New York, 2022
 ```
 
-Both of these interests are perfected, so here's the rule. The first one to file or to perfect wins. That's two dates for each lender, and you use the earlier one. [a] Kodiak's interest attached on January 10, when it lent the money. The bank's had to wait for its loan, on February 20. [f] Kodiak filed on February 10, and the bank filed on February 1. [p] So Kodiak was perfected [p1] on February 10. The bank couldn't be perfected before it lent, [p2] so that's February 20. [w] Now take the earlier date for each one. For Kodiak, [w1] it's February 10. For the bank, [w2] it's February 1, the day it filed. So the bank is first. [why] Why should a form beat a real loan? Because anybody can look up a form. [n1] In January, Kodiak had a claim on the machine, and it hadn't told anybody. [look] When the bank looked, on February 1, there was nothing there, so it filed. [n3] By the time Kodiak did, it was second.
+Two lenders have a claim on [one] the same machine. [cl] Both of them did the paperwork. [ne] But when it's sold, there won't be enough money for both. [wh] So who gets paid first? It's a big question. [sr] Take Sears. When it went bankrupt, it had [ti2] two lines of lenders. [s1] That was in October 2018. [s2] It owed the two of them about $2.7 billion, [s3] and for both, the collateral was mostly the goods in its stores. [wo] A judge put the value of it at [wo2] about $2.15 billion. [c1] The claims ahead took $1.96 billion of that. [c2] So for [ti3] the second line, it was worth only about $190 million. [alr] And it had already gotten more than that, so it got no more. That's what it means to come second. [title] In this video, [first change] we'll put two lenders in order, and then change the facts. We'll see [seller] how a seller can jump ahead of both, [buyer] and who can buy the goods free of every claim. Then the borrower stops paying. We'll look at [take] how the machine is taken, [money] who gets the money, [keep] and what else can happen to it.
+
+## Kodiak or the bank? (first)
+
+```screen
+# Panda Industries __@ti1 owes two lenders__
+[left 40]
+image bamboo-saw 1:1 w=510
+[right]
+list plain
+- @ma Its machine cuts bamboo // for __@ma+0.8 chairs__
+- @k0 Kodiak Corp. lent it __@k0+0.7 $25,000__
+- @b0 A bank lent it __@b0+0.4 $30,000__
+- @bo The machine is collateral // for __@bo+0.8* both loans__
+--- @dt
+# Look at __@ti2 the dates__
+timeline 3..58 pad=40
+- @d1 10 w=250 Jan 10 ;; Kodiak Corp. lends
+- @d2 32 w=220 Feb 1 ;; __@bf+0.2* The bank files__
+- @d3 41 w=230 Feb 10 ;; Kodiak Corp. // files, too
+- @d4 51 w=220 Feb 20 ;; The bank lends
+--- @both
+# Now both lenders __@ti3 are perfected__
+table | Lent | Filed | Perfected
+- @r0 Kodiak Corp. | __@r0+0.8 Jan 10__ | @r1 Feb 10 | @r1b __@r1b+0.6 Feb 10__
+- @r2 The bank | @r2 Feb 20 | @r2b ((@r2b+0.6 Feb 1)) | @r2 Feb 20
+--- @ru
+# The first to __@ru2* file or perfect__ wins
+[left 38]
+image banker 1:1 w=500 | @g0 The bank
+[right]
+list plain
+- @g1 The bank: __@g1+0.7* February 1__
+- @g2 Kodiak Corp.: __@g2+0.5 February 10__
+- @g3 It lent its money first, // but it __@g3+1.2=yellow filed later__
+```
+
+[ti1] Panda Industries has two lenders. [ma] It makes bamboo chairs, and it has a machine that cuts the bamboo. [k0] It owes $25,000 to Kodiak, [b0] and $30,000 to a bank. [bo] And the same machine is the collateral for both. [dt] Now look at [ti2] the dates. [d1] On January 10, Kodiak lends its money, and Panda signs. [d2] On February 1, Panda signs an agreement with the bank, and [bf] the bank files right away, before it has lent or promised a dollar. [d3] On February 10, Kodiak files, too. [d4] And on February 20, the bank finally pays out its loan. [both] Now both of them [ti3] are perfected. So who's first? [r0] Kodiak lent first. [r1] It filed on February 10, [r1b] and it was perfected that same day. [r2] The bank wasn't perfected until February 20, when it paid out the loan. [r2b] But it filed on February 1. [ru] When both are perfected, the first one to [ru2] file or perfect wins, whichever comes earlier. [g0] For the bank, [g1] that's February 1. [g2] For Kodiak, it's February 10. So the bank is first. [g3] Kodiak lent its money weeks before, but it left the filing for later.
 
 ## Change the facts (change)
 
 ```screen
-# What if somebody never files?
-table | First in line | Why
-- @c1 Both of them file | The bank | It filed first
-- @c2 Only Kodiak files | @c2b! Kodiak | @c2b! Perfected beats unperfected
-- @c3 Neither one files | @c3b! Kodiak | @c3b! First to attach
+# Did they __@ti1 both perfect__?
+stairs
+- @q1 Did either of them // perfect? | @q1b No > The first // to attach
+- @q2 Did both // of them perfect? | @q2b No > The one // that did
+- @q3 (end) The first to file // or perfect
+--- @fx
+# One machine, __@ti2 three answers__
+table | The bank | Kodiak Corp. | Who is first?
+- @t1 Both file | Feb 1 | Feb 10 | The bank
+- @t2 The bank does not | __@t2+0.8=yellow Never__ | Feb 10 | @t2b __@t2b* Kodiak Corp.__
+- @t3 Nobody files | Never | __@t3+0.8=yellow Never__ | @t3b __@t3b* Kodiak Corp.__
+text @wy It attached first, on __@wy+0.6 January 10__
 ```
 
-[c1] That was with both of them on file. Let's change it. [c2] Say that the bank never filed, and Kodiak did. Now one is perfected, and the other isn't. [c2b] Perfected always beats unperfected, so it's Kodiak. [c3] And what if neither one ever filed? [pause 1] [c3b] Then you go by who attached first, and that's Kodiak, too, on January 10. That's the only time when attachment decides it. So look at who's perfected before you look at any dates.
+That was the case where [ti1] both of them perfected. The exam likes to change that, so ask two questions. [q1] Did either of them perfect? [q1b] If not, it's the first one whose claim attached. [q2] Did they both perfect? [q2b] If only one did, that one wins. Perfected beats unperfected, whatever the dates are. [q3] And if they both did, it's the first to file or perfect, as we just saw. [fx] Let's try that on [ti2] our two lenders. [t1] When both file, the bank is first. [t2] Now say that the bank forgets to file. [t2b] Then only Kodiak is perfected, so Kodiak wins. [t3] And if nobody files? [t3b] It's Kodiak again. [wy] Its claim attached on January 10, before the bank had an agreement at all.
 
-## Cutting in line (pmsi)
-
-```screen
-# The seller of something new can go first
-timeline 0..30 pad=90
-- @m1 0 June 3 ;; Panda gets the saw
-- @m2 15 June 18 ;; Sloth files
-- @m3 20 June 23
-- @m4 span green 0..20 20 days for equipment
-table What Sloth sold | It beats the bank if
-- @e Equipment | It is perfected within 20 days
-- @i Inventory | It is perfected, and has told the bank, by delivery
-```
-
-There's one way to cut in line. Say that Panda needs a new saw, and Sloth Tools sells it one on credit. [m1] It arrives on June 3, and Sloth keeps a claim on it for the price. That's a purchase money security interest. The bank's agreement covers all of the equipment that Panda ever gets, and the bank filed back in February. So the bank should win, right? Not here. [m4] For equipment, Sloth has 20 days after delivery to get perfected. [m2] It files on June 18, [e] so it goes ahead of the bank. That's fair, because without Sloth's credit, there'd be no saw. [m3] If it waits past June 23, it loses that. [i] And if Panda were going to resell the saws, they'd be inventory, and it's harder. By the time they arrive, Sloth would have to be perfected, and it'd have to have told the bank.
-
-## Can a lender take it from a buyer? (buyers)
+## The seller who jumps ahead (seller)
 
 ```screen
-# Some buyers take the goods free and clear
-svg h=626
-<g data-at="r1"><text x="0" y="32" font-weight="500">Bought from the store</text></g>
-<g data-at="r1" data-fx="fade"><icon name="store" x="70" y="92" size="140" /><icon name="house" x="1610" y="92" size="140" /><text x="70" y="272" text-anchor="middle">Store</text><text x="1610" y="272" text-anchor="middle">Ben</text></g>
-<road y="162" from="170" to="1510" around="840" data-at="r1" />
-<g data-at="r1+0.4" data-fx="left"><icon name="sofa" x="840" y="92" size="140" /></g>
-<g data-at="k1"><text x="1680" y="32" text-anchor="end">Ben keeps it</text></g>
-<g data-at="r2"><text x="0" y="372" font-weight="500">Bought from Ben</text></g>
-<g data-at="r2" data-fx="fade"><icon name="house" x="70" y="432" size="140" /><icon name="house-heart" x="1610" y="432" size="140" /><text x="70" y="612" text-anchor="middle">Ben</text><text x="1610" y="612" text-anchor="middle">Ava</text></g>
-<road y="502" from="170" to="1510" around="840" data-at="r2" />
-<g data-at="r2+0.4" data-fx="left"><icon name="sofa" x="840" y="432" size="140" /></g>
-<g data-at="k2"><text x="1680" y="372" text-anchor="end">Ava keeps it, if nothing was filed</text></g>
-```
-
-Lenders also lose to some buyers. [r1] Ben buys a sofa from a store, and the store's bank has a perfected claim on everything in there. Can the bank take Ben's sofa? [k1] No. He's a buyer in the ordinary course of business, so he takes it free of the store's lender, even if it filed. You couldn't shop any other way. [r2] Now Ben, who bought that sofa on credit, sells it to his neighbor, Ava. The store still has a claim on it, and as you saw last time, it's perfected with no filing. [k2] If Ava buys it for her own home, and doesn't know about the claim, she keeps it. The store could have stopped that, but only by filing.
-
-## From default to sale (default)
-
-```screen
-# The lender can act without going to court
-svg h=400
-<trail y="188" stops="c1 150, c2 495, c3 840, c4 1185, c5 1530" />
-<g data-at="c1"><icon name="calendar-x" x="150" y="104" size="46" /><text class="sm" x="150" y="252" text-anchor="middle" font-weight="500">Default</text><text class="sm ax" x="150" y="298" text-anchor="middle">Panda stops<tspan x="150" dy="42">paying</tspan></text></g>
-<g data-at="c2"><icon name="truck" x="495" y="104" size="46" /><text class="sm" x="495" y="252" text-anchor="middle" font-weight="500">Repossess</text><text class="sm ax" x="495" y="298" text-anchor="middle">No breach of<tspan x="495" dy="42">the peace</tspan></text></g>
-<g data-at="c3"><icon name="mail" x="840" y="104" size="46" /><text class="sm" x="840" y="252" text-anchor="middle" font-weight="500">Notice</text><text class="sm ax" x="840" y="298" text-anchor="middle">Reasonable,<tspan x="840" dy="42">to Panda</tspan></text></g>
-<g data-at="c4"><icon name="gavel" x="1185" y="104" size="46" /><text class="sm" x="1185" y="252" text-anchor="middle" font-weight="500">Sale</text><text class="sm ax" x="1185" y="298" text-anchor="middle">Commercially<tspan x="1185" dy="42">reasonable</tspan></text></g>
-<g data-at="c5"><icon name="banknote" x="1530" y="104" size="46" /><text class="sm" x="1530" y="252" text-anchor="middle" font-weight="500">Payout</text><text class="sm ax" x="1530" y="298" text-anchor="middle">In a set<tspan x="1530" dy="42">order</tspan></text></g>
-```
-
-Now back to the machine. [c1] Panda is in default. [c2] The bank can go and get the machine. It doesn't need a court, as long as it can do it without a breach of the peace. No threats, and no fights. [c3] It gives Panda reasonable notice, [c4] and then it sells the machine in a commercially reasonable way, like an auction that it really advertised. [c5] And then the money goes out, in a set order.
-
-## Pour out the money (pour)
-
-```screen
-# The machine sells for $50,000
-stack @sale max=50000 Who gets the $50,000
-- @p1 gray 5000 $5,000 ;; Costs
-- @p2 green 30000 $30,000 ;; The bank
-- @p3 gray 15000 $15,000 ;; Kodiak
-text @dem Kodiak has to **ask for it**, in a signed demand
-text @q3 Kodiak is still owed $25,000 - $15,000 = ==@q4 $10,000==
-```
-
-[sale] The machine sells for $50,000. [p1] The first $5,000 pays for getting it back, and for selling it. [p2] The bank is next, with its $30,000, and it's paid in full. [p3] That leaves $15,000, and it goes to Kodiak. [dem] But only if Kodiak asks. A lender that's second in line has to send a signed demand before the money goes out. [q3] Kodiak was owed $25,000. [q4] So Panda still owes it $10,000, and that's called a deficiency. Selling the machine doesn't wipe out the rest of the debt.
-
-## Try a better price (try)
-
-```screen
-# What if it sells for $63,000?
-[left 58]
-table tight In this order | Amount
-- @t1 Costs of the sale | $5,000
-- @t2 The bank | $30,000
-- @t3 Kodiak, which sent its demand | $25,000
-- @t4 Panda | ?
+# Panda Industries buys __@ti1 a second machine__
+[left 40]
+image delivery-truck 1:1 w=500
 [right]
-countdown
+list plain
+- @n1 The seller __@n1+0.4 gives it credit__
+- @n2 And keeps a claim on it, // a __@n2b* purchase-money security interest__
+- @n3 The bank's claim __@n3+0.9=yellow covers it too__
+- @n4 And the bank filed // __@n4+0.6=yellow months ago__
+--- @tw
+# The seller has __@ti2* 20 days__
+timeline 0..30 pad=40
+- @x1 5 w=300 June 3 ;; The machine arrives
+- @x2 20 w=240 June 18 ;; The seller files
+- @x3 25 w=240 June 23 ;; __@x3+0.8 The last day__
+- @x4 span green 5..25 20 days
+text @x5 The seller is first // on this machine, __@x5+0.9* ahead of the bank__
+--- @iv
+# Goods to sell have __@ti3=yellow a stricter rule__
+buckets h=210
+- @e1 ![factory-machine] A machine to use
+  - @e2 File within __@e2+0.4* 20 days__ // after it arrives
+- @v1 ![packages] Lamps to sell
+  - @v2 Be perfected __@v2+0.3* when they arrive__
+  - @v3 And tell the earlier lender // __@v3+0.8* before that__
+```
+
+There's one kind of lender who can jump ahead of an earlier one. In May, Panda orders [ti1] a second machine. [n1] The seller gives it credit, [n2] and keeps a claim on that machine. That's a [n2b] purchase-money security interest. [n3] But the bank's agreement covers every machine that Panda ever gets, [n4] and the bank filed months ago. So does the bank come first here, too? [tw] It doesn't, if the seller is quick. It has [ti2] 20 days. [x1] The machine arrives on June 3. [x4] Count 20 days, [x3] and the last day is June 23. [x2] The seller files on June 18, [x5] so on this one machine, it's ahead of the bank. Without its credit, there'd be no machine. [iv] But if the goods are there [ti3] to be sold, the rule is stricter. [e1] For a machine that Panda uses, [e2] the seller has 20 days. [v1] Say that Panda's store also sells lamps, and buys them on credit. [v2] Then the lamp maker has to be perfected already when the lamps arrive. [v3] And before that, it has to give notice to the bank.
+
+## Who can buy the goods free (buyer)
+
+```screen
+# Molly buys a chair __@ti1 in the store__
+[left 44]
+image chair-shop 1:1 w=520 up=84 | @li Molly
+[right]
+list plain
+- @c1 The bank has a claim on // __@c1+0.7 every chair__ in the store
+- @c2 It even __@c2+0.4 filed__
+- @c3 The chair is Molly's, // __@c3+0.4* free of the bank's claim__
+--- @why
+# A store's customers __@why2 do not ask about lenders__
+[left 44]
+image waiting-line 1:1 w=520
+[right]
+big @oc A buyer in // __@oc+0.2* the ordinary course of business__
+list plain
+- @oc2 The store __@oc2+0.3 sells such goods__
+- @oc3 The buyer __@oc3+0.3* takes them free__
+--- @cou
+# Then she sells her couch __@ti2 to a neighbor__
+[left 48]
+image couch-neighbor 3:2 w=660 | @l2 Molly | @no Noah
+[right]
+list plain
+- @u1 She bought it on credit
+- @u2 The couch store has // a claim, __@u2+0.6=yellow and did not file__
 --- @ans
-# Panda gets what nobody else is owed
-bridge h=440 $
-- @a1 (start) Sale | 63000
-- @a2 Costs | -5000
-- @a3 The bank | -30000
-- @a4 Kodiak | -25000
-- @a5 (total) Panda | 3000
-text @a6 That is the ==@a6 surplus==
-```
-
-Your turn. Say that the machine sells for $63,000. [t1] The costs are the same, [t2] and the bank is owed the same, [t3] and so is Kodiak, which did send its demand. [t4] What does Panda get? [stop] Stop the video here, and work it out. [pause 8] [ans] Start with [a1] $63,000. [a2] Take out the costs, [a3] and then the bank. [a4] This time there's enough for Kodiak's whole $25,000. [a5] And $3,000 is left, so it goes to Panda. [a6] That's the surplus. The bank can't keep it. It gets what it's owed, and nothing more.
-
-## Buying it back (redeem)
-
-```screen
-# Until the sale, Panda can redeem the machine
-[left 56]
-table To get it back | Amount
-- @r1 The whole loan, now due | $30,000
-- @r2 The bank's costs so far | 1,500
-- (total) @r3 Panda pays | $31,500
+# Can the store take the couch __@u3b from Noah__?
+fork
+- @a1 Did he buy it for his own home? | No > The store can take it
+- @a2 Was the claim news to him? | No > The store can take it
+- @a5 Was nothing filed? | @a4 No > The store can take it
+- @a3 (end) The couch is Noah's, __@a3b* free of the claim__
+--- @fi
+# Why file, __@fi2=yellow if it is automatic__?
+[left 38]
+image postbox 1:1 w=480
 [right]
-note @r4 Only until the sale ;; After that, it's too late
-[full]
-text @r0 The $2,000 that it missed isn't enough
---- @keep
-# Can the lender just keep the collateral?
-table The lender wants to keep it | Can it?
-- @k1 For the whole debt | @k1b! Yes, unless the debtor objects in 20 days
-- @k2 For part of the debt | @k2b! Only if the debtor agrees
-- @k3 Consumer goods, 60% paid | @k3b! No, it has to sell within 90 days
+list plain
+- @fi3 The buyer might __@fi3+0.7 sell the couch__
+- @fi4 A filing keeps the claim // __@fi4+0.7* good against the neighbor__
 ```
 
-What if Panda wants its machine back? Until it's sold, Panda can redeem it. [r0] Say it missed $2,000 of payments. Is that enough? Usually not. A loan agreement often lets the bank call the whole loan when you miss a payment. [r1] If it did, all $30,000 is due. [r2] Add what the bank has spent so far, $1,500 on the repossession. [r3] So Panda pays $31,500. [r4] And once the machine is sold, it's too late. [keep] One more question. Can a lender skip the sale, and keep the thing? [k1] It can offer to keep it and cancel the whole debt. [k1b] That works, unless the debtor objects within 20 days. [k2] If it wants to keep it and still collect the rest, [k2b] the debtor has to agree. [k3] And for consumer goods that are 60% paid for, [k3b] it can't keep them. It has to sell within 90 days, because a sale protects the buyer, who may have some money coming back.
+What about the people who buy Panda's chairs? [li] Molly walks [ti1] into its store, and buys one. [c1] The bank has a claim on everything that Panda sells, too. [c2] It's even perfected. Does Molly have to worry about that? [c3] No. The chair is hers, free of the bank's claim. [why] When you go shopping, you [why2] don't ask who lent the store its money. [oc] So the law protects a buyer in the ordinary course of business. [oc2] If a store sells that kind of thing, [oc3] its customers take it free. [cou] Now, with a new chair at home, [l2] Molly sells her old couch [ti2] to her neighbor, [no] Noah. [u1] She had bought it on credit, and still owes the store. [u2] So the store has a claim on it, and because it's consumer goods, that was perfected without any filing. [ans] If she stops paying, can the store take the couch [u3b] from Noah? This time, he didn't buy from a store. [a1] But he bought it for his own home, [a2] and he didn't know about the claim. [a5] And the store never filed. [a3] So he's [a3b] free of it, too. [a4] If the store had filed, it could still take the couch. [fi] So why would a seller file, [fi2] when its claim is perfected automatically? [fi3] Because the buyer might sell the thing. [fi4] A filing keeps the claim good, even against the neighbor.
 
-## All of it on one screen (recap)
+## Taking the machine (take)
 
 ```screen
-# First the line, then the money
+# Panda Industries __@ti1=yellow stops paying__
+[left 38]
+image truck 1:1 w=490
+[right]
+list
+- (v@p1) @p1 The bank can __@p1+0.4 take the machine__
+- (v@p2) @p2 Without __@p2+0.4 going to court__
+- (x@p3) @p3 But not if it means // __@p3+0.6=yellow* a breach of the peace__
+--- @fo
+# A tow truck comes __@ti2 at 4:30 in the morning__
+logo ford
+[left 48]
+image night-tow 3:2 w=660
+[right]
+list plain
+- @f1 Arkansas, 1977: // the payments __@f1+1.6 were late__
+- @f2 The owner came out, // and __@f2+1.2 called to the men__
+- @f3 They were polite, // handed over __@f3+0.9 her things__, and left
+--- @qu
+# Was that __@ti3 a breach of the peace__?
+[left 38]
+image gavel 1:1 w=480
+[right]
+big @qa The court __@qa+0.4* said no__, // two judges to one
+text @qb She "did not __@qb+0.8=line raise an objection__ to the taking."
+small Williams v. Ford Motor Credit Co., federal appeals court, 1982
+--- @say
+# What if Panda Industries __@ti4=yellow says no__?
+buckets h=210
+- @y1 ![factory] The manager opens the gate
+  - @y1 The crew __@y1+1.4* can take the machine__
+- @y2 ![courthouse] The manager says, "Go away"
+  - @y3 The crew __@y3+0.2=yellow has to stop__
+  - @y4 The bank __@y4+0.2* has to go to court__
+```
+
+In the fall, Panda [ti1] stops paying. [p1] The bank is first in line, so it can take the machine. [p2] It doesn't even have to go to court, [p3] as long as there's no breach of the peace. That means no force, and no threats. What does it look like? [fo] Here's a real one. A tow truck came for a car [ti2] at 4:30 in the morning. [f1] The lender was Ford's credit company, and the payments were late. [f2] The car's owner heard the noise, came out, and called to the men. [f3] They were polite. They handed over the things that she had in the car, and drove away with it. [qu] So was that [ti3] a breach of the peace? [qa] The court said no, two judges to one. [qb] As the court saw it, nobody had made a threat, and she hadn't objected. [say] So what should the bank do if somebody at Panda [ti4] does object? [y1] If the manager opens the gate, the crew can take the machine. [y2] But if the manager says, "Go away," [y3] they have to stop, [y4] and the bank has to go to court.
+
+## Where the money goes (money)
+
+```screen
+# The bank __@ti1 sells the machine__
+[left 48]
+image auction 3:2 w=660
+[right]
+list plain
+- @m1 First, it gives // Panda Industries __@m1+0.5 notice__
+- @m2 Everything about the sale has // to be __@m2+0.8* commercially reasonable__
+- @m3 It sells for __@m3+0.4* $50,000__
+--- @wh
+# Who gets paid, __@ti2 in order__?
+stack @wh max=50 Sold for $50,000
+- @w1 gray 5 __@w1+0.8 $5,000__ ;; Costs
+- @w2 green 30 __@w2+0.6* $30,000__ ;; The bank, in full
+- @w3 gray 15 __@w3+0.4 $15,000__ ;; Kodiak Corp.
+--- @w4
+# Kodiak Corp. __@w4b=yellow has to ask for it__
+[left 38]
+image letter 1:1 w=480
+[right]
+list plain
+- @w5 It sends the bank // __@w5+0.6* a signed demand__
+- @w6 The bank has to get it // __@w6+0.5* before the money is paid out__
+--- @de
+# Kodiak Corp. is __@ti3=yellow still owed money__
+[left 38]
+image bills 1:1 w=480
+[right]
+eq @dq $25,000 - $15,000 = ((@dqb $10,000))
+big @dn This is __@dn+0.3* a deficiency__
+text @dp Panda Industries __@dp+0.4 still owes it__
+--- @su
+# What if it sells for __@ti4 $63,000__?
+bridge h=430 $
+- @su (start) The sale | 63000
+- @z1 Costs | -5000
+- @z2 The bank | -30000
+- @z3 Kodiak Corp. | -25000
+- @z4 (total) A surplus | ((@z4+0.6 3000))
+text @z5 Panda Industries gets __@z5+0.4* the surplus__
+```
+
+Now the bank has the machine, and it wants [ti1] to sell it. [m1] First, it tells Panda about the sale, early enough for Panda to do something. [m2] And everything about the sale has to be commercially reasonable: how it's advertised, when, and where. [m3] The machine sells for $50,000. [wh] So who gets paid, and [ti2] in what order? [w1] First come the costs of taking it and selling it, $5,000. [w2] Then the bank gets its $30,000, in full. [w3] That leaves $15,000, and it goes to Kodiak, the second in line. [w4] But Kodiak [w4b] has to ask. [w5] It has to send the bank a signed demand, [w6] and the bank has to get it before the money is paid out. [de] And Kodiak is [ti3] still short. [dq] It was owed $25,000, and it got $15,000, so [dqb] $10,000 is missing. [dn] That's called a deficiency, [dp] and Panda still owes it. [su] What if the machine had sold for [ti4] $63,000? [z1] Again, $5,000 for the costs, [z2] and $30,000 for the bank. [z3] This time, Kodiak gets all of its $25,000. [z4] And there's $3,000 left. [z5] That's a surplus, and it goes back to Panda. From a sale, a lender can't keep more than it's owed.
+
+## Two ways to skip the sale (keep)
+
+```screen
+# Panda Industries wants __@ti1 its machine back__
+[left 40]
+image bamboo-saw 1:1 w=500
+[right]
+list plain
+- @r1 It had missed only __@r1+0.8 $2,000__
+- @r2 But it has to pay // the __@r2+0.5=yellow whole loan__, and the costs
+eq @r3 $30,000 + $1,500 = ((@r3b $31,500))
+text @r4 And it has to pay __@r4+0.4* before the sale__
+--- @kp
+# Can the bank __@ti2 keep the machine__?
+buckets h=210
+- @k1 ![check] As full payment
+  - @k2 The debt is gone
+  - @k3 Panda Industries has __@k3+0.4* 20 days__ // to object
+- @k4 ![calendar] As part of the payment
+  - @k5 It still owes the rest
+  - @k6 Only if Panda Industries __@k6+0.3* agrees__
+--- @lc
+# What if it is __@ti3 Molly's couch__?
+stack @lc max=100 The price: $1,000
+- @l1 green 65 __@l1+0.4 $650__ ;; Paid
+- @l2 (hatch) 35 $350 ;; Not paid
+text @l3 She has paid __@l3+0.3 60% or more__, so the store has to // __@l4* sell it within 90 days__ after taking it
+```
+
+There are two ways to end this without a sale. The first is that Panda gets [ti1] its machine back. [r1] It had missed only $2,000 of payments. [r2] But that's not enough now. It has to pay off the whole loan, and the bank's costs. [r3] Say that the costs are $1,500 so far. That's [r3b] $31,500. [r4] And it has to do that before the machine is sold. [kp] The second way is that the bank [ti2] keeps the machine. [k1] It can offer to take it as full payment, [k2] so the debt is gone. [k3] Then Panda has 20 days to object. If it does, the bank has to sell. [k4] Or the bank can take it as part of the payment, [k5] and Panda still owes the rest. [k6] That works only if Panda agrees to it. [lc] And what if it's [ti3] Molly's couch, before she sold it? It cost $1,000, [l1] and she has paid $650, [l2] so she still owes $350. [l3] With consumer goods, once 60% has been paid, the store can't just keep it. [l4] It has to sell it within 90 days, because some of that money might be hers.
+
+## The whole thing on one screen (recap)
+
+```screen
+# Who is first, and who gets what?
 recap
-- @r1 Who is first? | @r1b Perfected, then first to file or perfect
-- @r2 Seller of a new thing | @r2b 20 days, or notice for inventory
-- @r3 Buyer from a store | @r3b Keeps it
-- @r4 The money goes to | @r4b Costs, lenders, then the debtor
-- @r5 To redeem | @r5b The whole debt, plus costs
+- @c1 :flag: Only one perfected | __@c1b* That one__ is first
+- @c2 :calendar: Both perfected | The first to __@c2b* file or perfect__
+- @c3 :truck: A seller on credit | __@c3b* 20 days__ for a machine
+- @c4 :shopping-bag: A buyer in a store | __@c4b* Free__ of the lender's claim
+- @c5 :hand-coins: Money from the sale | Costs, first lender, __@c5b* second, borrower__
+- @c6 :receipt: Too little, or too much | __@c6b* The borrower__ owes it, or gets it
 ```
 
-So you work in two steps. First the line, and then the money. [r1] Who's first? [r1b] A perfected lender, and between two of those, the first to file or perfect. [r2] Somebody who sold the debtor a new thing on credit can go ahead, [r2b] if it's quick, or, for inventory, if it gives notice, too. [r3] Somebody who buys from a store [r3b] keeps what they bought. [r4] Then the money pays [r4b] the costs, the lenders in order, and the debtor last. [r5] And to redeem, [r5b] it's the whole debt, plus the costs.
-
-## One from the book (question)
-
-Here's one from the practice set. Grizzly's equipment has been repossessed, and it wants it back before the sale. You'll get more numbers than you need, so decide which ones belong. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Grizzly has to pay all of it
-[left 52]
-table
-- @a The loan, all of it due | $40,000
-- @b Repossession | 2,500
-- @c Advertising the sale | 1,000
-- (total) @d To redeem | $43,500
-[right]
-answers
-- @x1 $9,500 ;; Only the missed payments, plus costs
-- @x2 $40,000 ;; Leaves out the costs
-- @ok $43,500
-- @x3 $55,000 ;; What the equipment is worth
-```
-
-The bank called the whole loan, [a] so all $40,000 is due. [b] Add the $2,500 that it cost to repossess the equipment, [c] and the $1,000 for the advertising. [d] That's $43,500, [ok] and that's what it takes. [x1] If you got $9,500, you used the missed payments. They stopped mattering when the bank called the loan. [x2] $40,000 forgets what the bank has already spent. [x3] And $55,000 is what the equipment is worth. That's why Grizzly wants it back, but it isn't what Grizzly owes.
+Here's the whole thing. [c1] If only one lender is perfected, [c1b] that one is first. [c2] If both are, it's the first to [c2b] file or perfect. [c3] A seller who gives credit for a new machine has [c3b] 20 days to file, and jumps ahead. [c4] Somebody who buys in a store takes the goods [c4b] free. [c5] The money from the sale pays the costs, then the first lender, [c5b] then the second, and then the borrower. [c6] And if it's too little, [c6b] the borrower still owes the rest.
 
 ## Where to go next (outro)
 
-So before you follow the money, get the line right. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with one debtor and four lenders. [next] In the next video, there's hardly anything to sell. Somebody can't pay anyone, and we'll see what bankruptcy lets them keep. [date] See you there.
+So it isn't about who lent first. It's about who filed first. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with one borrower and four lenders. [next] In the next video, a borrower can't pay anybody, and files for bankruptcy. We'll see what the borrower keeps, and which debts go away. [date] See you there.

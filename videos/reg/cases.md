@@ -456,6 +456,13 @@ No Section 7216 prosecution could be confirmed from a primary source.
 - Careful: This was an early ruling: the case could go on, and Facebook had not lost. The facts are what the families claimed, so say "according to the lawsuit". The parents could not undo the purchases as their own. It is California's law. Do not name the children or the parents.
 - Source: https://static.case.law/f-supp-2d/905/cases/0989-01.json (905 F. Supp. 2d 989; opened, yes)
 
+### The farm sold on a restaurant check (no logo)
+- What happened: In December 1952, over drinks at a restaurant in Virginia, two owners signed a paper on the back of a guest check to sell their farm for $50,000. Later they said that it was a joke. In 1954, Virginia's highest court said that the sale held, because the buyer had good reason to take it as serious.
+- What it shows: A contract goes by what the words and acts look like from outside, and not by a secret thought. For land, a few signed lines are writing enough.
+- For the slide's source line: Lucy v. Zehmer, Virginia's highest court, 1954
+- Careful: The court found that the seller wasn't too drunk to know what he was doing. Do not name the people aloud.
+- Source: https://static.case.law/va/196/cases/0493-01.json (196 Va. 493; opened, yes)
+
 ### An electronic signature counts, the E-SIGN Act (no logo)
 - What happened: In 2000, Congress passed the E-SIGN Act. A contract or a signature cannot be refused just because it is electronic.
 - What it shows: When a contract has to be in writing and signed, an email or a click can do it.
@@ -639,6 +646,14 @@ No famous company's guarantee was a clean fit, so this is an official rule, form
 - For the slide's source line: In re Motors Liquidation Co., federal appeals court in New York, 2015
 - Careful: One line at most, as a callback to 4.2.
 - Source: as in 4.2 (opened, yes)
+
+### Ford's credit company and the tow truck at 4:30 in the morning (logo: ford)
+- What happened: In 1975, a man bought a Ford Mustang on credit, with the title in his name and his wife's, and the loan went to Ford Motor Credit Company. After a divorce, the wife kept the car, and the court ordered her former husband to make the payments. He fell behind, and he signed a paper that let the lender take the car. On December 1, 1977, at about 4:30 in the morning, a noise woke her at home in Van Buren, Arkansas. A tow truck was taking the car. She went out and called to the two men, and they stopped. One of them handed her the personal things that were in the car, and they drove off with it. She said later that he was polite and made no threats. She sued, and a jury gave her $5,000, but the trial judge set that aside. In 1982, a federal appeals court agreed with the judge, two to one.
+- What it shows: After a default, a lender can take the collateral without going to court, but only without a breach of the peace. Here nobody was threatened, and the majority saw no objection from the owner, so there was no breach. If the owner objects, the crew has to stop.
+- Quote, exact: "did not raise an objection to the taking" (the whole sentence starts with her name: "... did not raise an objection to the taking, and the repossession was accomplished without any incident which might tend to provoke violence.")
+- For the slide's source line: Williams v. Ford Motor Credit Co., federal appeals court, 1982
+- Careful: It was close. A jury had found for the owner, and the third judge would have kept its verdict: in the dissent, she did all that she could to stop them short of using force, and a crew that is found and confronted should go away and use the courts. The majority did not praise the lender either: its side deserved "something less than commendation for the taking during the night time sleeping hours". So say that the vote was two to one, and do not make it a model of how to take a car. Do not say that the owner had missed payments: her former husband had. Say "the payments were late". She is a private person, so do not name her aloud. The lender was Ford's credit company, not the carmaker, and a towing company did the work. The court applied Arkansas law.
+- Source: https://static.case.law/f2d/674/cases/0717-01.json (674 F.2d 717; opened, yes)
 
 Left out on purpose: Sports Authority (565 B.R. 292), where suppliers and lenders fought over goods on consignment. It is close to the inventory PMSI rule, but it turned on an exception (the lender knew about the goods), which would confuse the simple rule.
 

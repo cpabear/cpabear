@@ -326,6 +326,11 @@
   color: var(--cpab-right-accent);
 }
 
+/* Green is for "yes", so a "no" that goes on is in the text color. */
+.cpab-drawing :is(.yes.not text, .way.on-line.not) {
+  color: var(--text);
+}
+
 /* Timelines */
 .cpab-drawing .tl .axis {
   right: 0;

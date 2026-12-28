@@ -245,7 +245,7 @@ Now for the big exception. Otis also leaves Ruby his IRA, [ira] his individual r
 ```screen
 # Otis owned a cabin __@ti1 with his wife__
 [left 40]
-image cabin-couple 1:1 w=410 | @oti Otis | @pearl Pearl
+image cabin-couple 1:1 w=500 up=60 | @oti Otis | @pearl Pearl
 [right]
 list plain
 - @co They paid __@co2 $160,000__

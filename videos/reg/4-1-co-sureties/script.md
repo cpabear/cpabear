@@ -3,205 +3,319 @@ number: 4.1
 title: Co-sureties: // who pays how much
 subtitle: One debt, three signatures, and one phone call
 bear: high-five
+voice: Rob
+spoken: shine
 ---
 
-## The bank calls one of them (hook)
+## Three signatures on one debt (hook)
 
 ```screen
-[left 44]
-image three-signatures 4:3 ;; Three bears taking turns to sign one loan paper at a banker's desk, while a koala waits for the money
+# A __@su* surety__ promises to pay somebody else's debt
+[left 40]
+image three-signers 1:1 w=520
 [right]
-# Three companies signed for Koala
-table They signed, too | For up to
-- @g Grizzly Inc. | $100,000
-- @k Kodiak Corp. | $60,000
-- @p Panda Industries | $40,000
-text @left Koala still owes **$80,000**
-text @ask The bank asks Grizzly for ==@all all of it==
+big @two Two or more, for the same debt: // __@co* co-sureties__
+list plain
+- @dec __@dec+0.2 Who pays__ the lender?
+- @hm And __@hm+0.2 how much__?
+--- @sba
+# Small business owners __@ti2 often have to do it__
+[left 38]
+image openday 1:1 w=480
+[right]
+big @ag The __@ag2 Small Business // Administration__ (SBA)
+list plain
+- @bk Backs loans that // __@bk+0.6 banks make__ to small businesses
+- @num About __@n56 56,000 loans__ in a year, // in its main program
+small SBA results, year to September 30, 2026
+--- @rul
+# Its rule is about __@ti3 the owners__
+[left 38]
+image government 1:1 w=470
+[right]
+big @own Own __@own2* 20% or more__?
+text @q "Holders of at least a 20 percent ownership interest __@gen=line generally must guarantee__ the loan."
+small SBA rule, 13 CFR 120.160
 ```
 
-Koala Inc. borrows $100,000 from a bank. The bank isn't sure about Koala, so three other companies sign for the loan, too. [g] Grizzly promises to pay up to $100,000. [k] Kodiak promises up to $60,000, [p] and Panda, up to $40,000. Koala pays back $20,000, and then it runs out of money. [left] So there's $80,000 left. The next morning, the bank makes one phone call. [ask] It calls Grizzly, and it wants [all] all $80,000. Can it do that? And is Grizzly stuck with the whole bill? The first answer is yes, and the second one is no. [title] In this video, you'll see why, and you'll learn to work out what each of them really pays.
+A [su] surety is somebody who promises to pay another person's debt. [two] When two or more of them sign for the same debt, they're [co] co-sureties. And then there are two questions. [dec] Who pays the lender? [hm] And how much does each one bear in the end? [sba] For small businesses, [ti2] this happens all the time. [ag] A government agency, the [ag2] Small Business Administration, [bk] backs loans that banks make to them. [num] In its last fiscal year, its main program approved about [n56] 56,000 loans. [rul] And it has a rule about [ti3] the owners. [own] If you own [own2] at least 20% of the business, [q] [gen] you generally have to guarantee the loan. [title] In this video, [sign] three owners sign for one loan, and the business stops paying. We'll see [call limits] who the bank can ask, and for how much, [shares back] what each owner bears in the end, and [koala] what they can get from the borrower. Then the bank [release] lets one of them go. And at the end, [excuses] we'll see which reasons not to pay really work.
 
-## No need to ask Koala first (surety)
+## Three owners sign for one loan (sign)
 
 ```screen
-# The bank can go straight to a surety
-svg h=626
-<g data-at="r1"><text x="0" y="32" font-weight="500">Grizzly is a surety</text></g>
-<g data-at="r1" data-fx="fade"><icon name="landmark" x="70" y="92" size="140" /><icon name="building" x="1610" y="92" size="140" /><text x="70" y="272" text-anchor="middle">Bank</text><text x="1610" y="272" text-anchor="middle">Grizzly</text></g>
-<road y="162" from="170" to="1510" around="840" data-at="r1" />
-<road y="162" from="170" to="1510" around="840" class="green" data-at="go" />
-<g data-at="r1+0.4" data-fx="left"><icon name="mail" x="840" y="102" size="120" /></g>
-<g data-at="r1+0.4"><text x="840" y="272" text-anchor="middle">Pay $80,000</text></g>
-<g data-at="r2"><text x="0" y="372" font-weight="500">If it were a guarantor of collection</text></g>
-<g data-at="r2" data-fx="fade"><icon name="landmark" x="70" y="432" size="140" /><text x="70" y="612" text-anchor="middle">Bank</text></g>
-<g data-at="first" data-fx="fade"><icon name="store" x="840" y="432" size="140" /><text x="840" y="612" text-anchor="middle">Koala, first</text></g>
-<g data-at="then" data-fx="fade"><icon name="building" x="1610" y="432" size="140" /><text x="1610" y="612" text-anchor="middle">Grizzly</text></g>
-<road y="502" from="170" to="1510" around="840" data-at="first" />
+# Koala Inc. borrows __@hund $100,000__
+[left 40]
+image theater 1:1 w=520
+[right]
+list plain
+- @koa Runs __@koa+0.6 a small movie theater__
+- @need Needs __@need+0.6 new seats__, // and a bigger screen
+--- @ow
+# Its __@ti2 three owners__ sign for the loan
+[left 48]
+image shareholders 3:2 w=640 | @an Anna | @br Bruno | @cl Cleo
+[right]
+big @th Each one owns // __@th+0.3 a third__ of Koala Inc.
+--- @amt
+# They do not sign for __@amt+0.5=yellow the same amount__
+cards h=290
+- @a1 ![anna] __@a1+0.1 Anna__ ;; Up to __@a2* $100,000__
+- @b1 ![bruno] __@b1+0.1 Bruno__ ;; Up to __@b2* $60,000__
+- @c1 ![cleo] __@c1+0.1 Cleo__ ;; Up to __@c2* $40,000__
+--- @wri
+# The promise has to be __@wr2* in writing__
+[left 38]
+image contract 1:1 w=460
+[right]
+big @mp The exception: // __@mp2* the main purpose rule__
+list plain
+- @pop A company that sells popcorn // promises __@pop+1.6 by phone__
+- @pop2 Mostly to __@pop2+0.3 help itself__
+- @pop3 So its spoken promise __@pop3+0.4 counts__
 ```
 
-Start with what Grizzly signed. [r1] It's a surety, and a surety is primarily liable. That means that it's Grizzly's debt, too, and as soon as Koala defaults, [go] the bank can go straight to Grizzly. It doesn't have to sue Koala first, and it doesn't even have to tell Grizzly about the default. [r2] The exam likes to put somebody else next to it, called a guarantor of collection. That's a softer promise. The bank has to try to collect [first] from Koala, and fail, [then] before it can turn to the guarantor. So read the promise first. These three are all sureties for the same debt, and that makes them co-sureties.
+Koala Inc. [koa] runs a small movie theater. [need] It needs new seats, and a bigger screen, so it borrows [hund] $100,000 from a bank. The bank isn't sure that Koala can pay it back. [ow] So it turns to [ti2] the three owners, [an] Anna, [br] Bruno, [cl] and Cleo. [th] Each of them owns a third of the company. [amt] They all sign, but not for the same amount. [a1] Anna promises to pay up to [a2] $100,000. [b1] Bruno promises up to [b2] $60,000, [c1] and Cleo, up to [c2] $40,000. [wri] And they really do have to sign. A promise to pay somebody else's debt has to be [wr2] in writing. [mp] There's one exception, called [mp2] the main purpose rule. [pop] Say that Koala buys its popcorn from another company, and that company tells the bank by phone, "If Koala doesn't pay, we will." [pop2] It does that mostly to help itself, because Koala is its biggest customer. [pop3] Then the spoken promise counts.
 
-## Two different questions (two)
+## Who gets the first call? (call)
 
 ```screen
-# How much can the bank ask each one for?
-table Co-surety | Its limit | The bank can collect
-- @g Grizzly | $100,000 | @g1 $80,000
-- @k Kodiak | $60,000 | @k1 $60,000
-- @p Panda | $40,000 | @p1 $40,000
-note @but Only $80,000 is owed ;; @pick The bank picks who pays it
+# Then Koala Inc. __@stp=yellow stops paying__
+[left 34]
+image theater 1:1 w=430
+[right]
+stack @loan max=100 The loan: $100,000
+- @pd gray 20 __@pd+0.5 $20,000__ ;; Paid back
+- @lf green 80 __@lf2* $80,000__ ;; Still owed
+--- @ph
+# The bank makes __@ti2 one phone call__
+[left 38]
+image phonecall 1:1 w=500 | @ann Anna
+[right]
+big @all Can it ask her for __@all2 all $80,000__?
+list
+- (v@pri) @pri Yes: she is __@pr2* primarily liable__
+- (v@nos) @nos No need to __@ns2 sue Koala Inc.__ first
+- (v@nn) @nn No need to __@nn2 tell Anna__ // about the default
+--- @sbf
+# A real form says it __@ti3 plainly__
+[left 38]
+image form 1:1 w=460
+[right]
+text @sq "Lender is __@sq2=line not required to seek payment__ // from any other source before // __@sq3=line demanding payment from Guarantor__."
+small Small Business Administration, Form 148
+--- @prom
+# __@ti4 Three names__ for the promise
+table Who signed | When the bank can ask
+- @p1 __@p1+0.2 Surety__ | @p1b __@p1b+0.2* As soon as__ the borrower defaults
+- @p2 __@p2+0.4 Guarantor of payment__ | @p2b __@p2b+0.1* As soon as__ the borrower defaults
+- @p3 __@p3b Guarantor of collection__ | @p4 Only after it __@p4+0.4=yellow* tries to collect, // and fails__
 ```
 
-Now keep two questions apart. The first one is between the bank and the sureties. How much can the bank ask for? The whole debt, up to each one's limit. [g] Grizzly promised up to $100,000, and there's $80,000 left, [g1] so the bank can ask it for all $80,000. [k] If it called Kodiak, [k1] it'd have to stop at $60,000. [p] And with Panda, [p1] it's $40,000. [but] The bank can't collect more than the $80,000 in the end. But [pick] it gets to pick who pays, and nobody can say, "Wait, I only owe my share." The second question is between the sureties. Once somebody has paid, who bears it?
+[loan] For two years, Koala pays, and the loan goes down by [pd] $20,000. Then it [stp] stops. [lf] So there's [lf2] $80,000 left. [ph] The next morning, the bank makes [ti2] one phone call. It calls [ann] Anna, [all] and it asks for [all2] all of it. Can it do that? [pri] Yes. A surety is [pr2] primarily liable. That means that it's her debt, too, and the bank can ask for it as soon as Koala defaults. [nos] The bank doesn't have to [ns2] sue Koala first. [nn] It doesn't even have to [nn2] tell Anna that Koala missed a payment. [sbf] The Small Business Administration has a form for this, and it says so [ti3] plainly. [sq] Quote, "Lender is [sq2] not required to seek payment from any other source before [sq3] demanding payment from Guarantor." [prom] But read what somebody signed, because the exam uses [ti4] three names. [p1] A surety is liable [p1b] right away. [p2] So is a guarantor of payment. [p2b] There's no difference in the timing. [p3] But a [p3b] guarantor of collection makes a weaker promise. [p4] The bank has to try to collect from the borrower first, and fail.
+
+## How much the bank can ask for (limits)
+
+```screen
+# The whole debt, __@ti1 up to each one's limit__
+svg h=620
+<g data-at="ln"><path d="M1120 54V610" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="4 10" stroke-linecap="round" /><text x="1120" y="32" text-anchor="middle" hl="ln+0.4">Still owed: $80,000</text></g>
+<g data-at="la"><picture name="anna" x="80" y="214" width="150" height="140" /></g>
+<g data-at="la" data-fx="sweep"><bar x="210" y="84" width="898" height="56" class="green" /></g>
+<g data-at="la"><bar x="1134" y="84" width="212" height="56" class="hatch" /></g>
+<g data-at="la+0.4"><text x="210" y="192" hl="la+1.2">Anna: $80,000</text></g><g data-at="lah"><text class="ax" x="1138" y="192">Of her $100,000</text></g>
+<g data-at="lb"><picture name="bruno" x="80" y="410" width="150" height="140" /></g>
+<g data-at="lb" data-fx="sweep"><bar x="210" y="280" width="672" height="56" class="green" /></g>
+<g data-at="lb+0.4"><text x="210" y="388" hl="lb2">Bruno: $60,000</text></g>
+<g data-at="lc"><picture name="cleo" x="80" y="606" width="150" height="140" /></g>
+<g data-at="lc" data-fx="sweep"><bar x="210" y="476" width="444" height="56" class="green" /></g>
+<g data-at="lc+0.4"><text x="210" y="584" hl="lc2">Cleo: $40,000</text></g>
+--- @pick
+# Keep __@ti2 two questions__ apart
+buckets h=210
+- @pick ![bank] The bank and the owners
+  - @pick2 The bank __@pick2+0.2* picks who pays__
+  - @tot But no more than // __@tot2 $80,000 in all__
+- @own ![shareholders] The three owners
+  - @own1 They settle it __@own1+0.4 later__
+  - @own2 By __@own2+0.3* each one's share__
+```
+
+So how much can the bank ask each one for? [ti1] The whole debt, but only up to the limit that they signed for. [ln] Koala still owes $80,000. [la] So that's the most that it can get from Anna, [lah] even though she signed for $100,000. [lb] If it calls Bruno, it has to stop at [lb2] $60,000. [lc] And with Cleo, it's [lc2] $40,000. [pick] Now keep [ti2] two questions apart. The first one is between the bank and the owners. [pick2] The bank picks who pays, and nobody can say, "I only owe my share." [tot] It just can't collect more than [tot2] $80,000 in all. [own] The second question is between the owners. [own1] It comes later, [own2] and that's where the shares matter.
 
 ## Each one's share (shares)
 
 ```screen
-# They share it in proportion to what they promised
-stack @lim max=200000 They promised up to $200,000
-- @l1 green 100000 $100,000 ;; Grizzly: 50%
-- @l2 gray 60000 $60,000 ;; Kodiak: 30%
-- @l3 gray 40000 $40,000 ;; Panda: 20%
-stack @owe max=80000 They have to cover $80,000
-- @o1 green 40000 $40,000 ;; Grizzly: 50%
-- @o2 gray 24000 $24,000 ;; Kodiak: 30%
-- @o3 gray 16000 $16,000 ;; Panda: 20%
+# Is it __@ti1 a third each__?
+[left 48]
+image shareholders 3:2 w=640
+[right]
+list
+- (v@t0) @t0 Each one __@t0+0.2 owns a third__
+- (x@t1) @t1 But they did not // __@t1+0.5=yellow promise the same amount__
+--- @lim
+# Divide each limit by __@ti2* all the limits__
+stack @lim max=200 They promised __@lm2 $200,000__ in all
+- @l1 green 100 __@l1b 50%__ ;; Anna: $100,000
+- @l2 gray 60 __@l2b 30%__ ;; Bruno: $60,000
+- @l3 gray 40 __@l3b 20%__ ;; Cleo: $40,000
+stack @owe max=80 __@ow2* What is still owed__: $80,000
+- @o1 green 40 __@o1b $40,000__ ;; Anna: 50%
+- @o2 gray 24 __@o2b $24,000__ ;; Bruno: 30%
+- @o3 gray 16 __@o3b $16,000__ ;; Cleo: 20%
+--- @trap
+# __@ti3=yellow Two mistakes__ with Anna's share
+table What you do | You get
+- @m1 Split $80,000 __@m1+0.6=yellow evenly__ | ((@m1b=black $26,667))
+- @m2 Take 50% of __@m2+0.8=yellow the first loan__, $100,000 | ((@m2b=black 50,000))
+- (total) @m3 Take 50% of __@m3+0.6 what is still owed__ | ((@m3b $40,000))
 ```
 
-You might think that it's a third each. It isn't. They didn't promise the same amount, so they don't share the same amount. [lim] Add up what they promised. It comes to $200,000. [l1] $100,000 of that is Grizzly's, so its share is 50%. [l2] Kodiak's is 30%, [l3] and Panda's is 20%. [owe] Now use those percentages on what's in default. Not on the $100,000 loan, because Koala already paid some of that back. It's the $80,000 that's left. [o1] Grizzly's share is $40,000, [o2] Kodiak's is $24,000, [o3] and Panda's is $16,000.
+So what is Anna's share? You might think it's [ti1] a third each. [t0] They do each own a third of the company. [t1] But they didn't promise the same amount, so they don't bear the same amount. [lim] Add up the three limits. It comes to [lm2] $200,000. Now divide each limit by [ti2] that total. [l1] Anna's share is [l1b] 50%. [l2] Bruno's is [l2b] 30%, [l3] and Cleo's is [l3b] 20%. [owe] Then take those shares of [ow2] what's still owed. [o1] Anna bears [o1b] $40,000, [o2] Bruno bears [o2b] $24,000, [o3] and Cleo bears [o3b] $16,000. [trap] The exam's wrong answers often come from [ti3] two mistakes. [m1] One is to split the $80,000 evenly, [m1b] which gives you $26,667. [m2] The other is to use the loan that they started with, [m2b] and get $50,000. But $20,000 of that was already paid back. [m3] It's 50% of what's still owed, [m3b] so it's $40,000.
 
-## Grizzly gets some of it back (contribution)
+## Getting the rest back (back)
 
 ```screen
-# Grizzly paid it all, but it doesn't bear it all
-bridge h=440 $
-- @paid (start) Grizzly pays | 80000
-- @kod From Kodiak | -24000
-- @pan From Panda | -16000
-- @own (total) Its own share | 40000
-text @name The right to collect from the others is ==@name2 contribution==
+# Anna paid __@ti1 more than her share__
+bridge h=430 $
+- @pa (start) Anna pays | ((@pa+0.5=black 80000))
+- @fb From Bruno | ((@fb2 -24000))
+- @fc From Cleo | ((@fc2 -16000))
+- @ow (total) Her share | ((@ow2 40000))
+--- @nm
+# This right is called __@nm2* contribution__
+[left 48]
+image settle-up 3:2 w=640
+[right]
+list plain
+- @nm3 Only between __@nm3+0.3* co-sureties__
+- @nm4 Only for what somebody paid // __@nm4+0.6* above a share__
+--- @alt
+# What if the bank calls __@al2 Cleo__ first?
+table | Paid the bank | Share | Too much
+- @al3 Cleo | @al3 ((@al3+0.6=black $40,000)) | @c1 $16,000 | @c1 ((@c1b $24,000))
+- @al4 Anna | @al4 40,000 | @a1 40,000 | @a1 ((@a1b=black 0))
+- @al5 Bruno | @al5 0 | @b1 24,000 | @b1 ((@b1b (24,000)))
+- (total) Total | @al4 $80,000 | @b1 $80,000 | @b1 $0
 ```
 
-So let's say that Grizzly pays. [paid] It writes the bank a check for all $80,000, and the bank is done. But that's more than Grizzly's share, so it can go to the other two for the rest. [kod] It collects $24,000 from Kodiak, [pan] and $16,000 from Panda. [own] And it ends up with $40,000, its own share. [name] That right has a name, and you'll need it. [name2] It's called contribution, and it only works between co-sureties.
+Say that Anna pays the bank [pa] all $80,000. That's [ti1] more than her share, so she can go to the other two. [fb] She collects [fb2] $24,000 from Bruno, [fc] and [fc2] $16,000 from Cleo. [ow] And that leaves her with [ow2] $40,000, her own share. [nm] The right to do that is called [nm2] contribution. [nm3] It works only between co-sureties, [nm4] and only for what somebody paid above their share. [alt] Now change one fact, and say that the bank calls [al2] Cleo first. [al3] It takes her whole limit, $40,000, [al4] and gets the other $40,000 from Anna. [al5] Nobody calls Bruno. Who gets something back? [a1] Not Anna. She paid [a1b] exactly her share. [c1] But Cleo's share is $16,000, so she paid [c1b] $24,000 too much. [b1] And Bruno's share is $24,000, and he hasn't paid any of it. So [b1b] he owes all of it to Cleo.
 
-## Four rights (rights)
+## Three rights against Koala Inc. (koala)
 
 ```screen
-# Grizzly has rights against Koala, too
+# Has Anna __@ti1 paid the bank__ yet?
 timeline 0..10 pad=40
-- @def 0 Koala defaults
-- @pay 3.4 Grizzly pays
-- @exo span row=4 gray 0..3.4 Exoneration
-- @rei span row=3 gray 3.4..10 Reimbursement: get the money back
-- @sub span row=2 gray 3.4..10 Subrogation: take over the bank's rights
-- @con span row=1 green 3.4..10 Contribution: collect from the co-sureties
-text @go The first three are against **Koala**
-```
-
-There are three other rights, and those are against Koala. The names sound alike, so go by the timing. [def] Koala has defaulted, and Grizzly hasn't paid yet. [exo] So it can ask a court to make Koala pay its own debt. That's exoneration. [pay] Then Grizzly pays, and the other rights open up. [rei] With reimbursement, it can get its money back from Koala, if Koala has any. [sub] With subrogation, it steps into the bank's shoes. If the bank had a claim on Koala's truck, now Grizzly has it. [con] And contribution is the one that you just saw. [go] The first three are against Koala, and only that last one is against the co-sureties.
-
-## The bank lets one go (release)
-
-```screen
-# What if the bank lets Kodiak go?
-stack @owe max=80000 The bank releases Kodiak, and $80,000 is still owed
-- @g gray 40000 $40,000 ;; Grizzly's share
-- @p gray 16000 $16,000 ;; Panda's share
-- @k (hatch) 24000 $24,000 ;; Kodiak's share, released
-table The most that Grizzly can owe | Amount
-- @t1 In default | $80,000
-- @t2 Kodiak's share | (24,000)
-- (total) @t3 The bank can collect | $56,000
-```
-
-Now change one fact. [owe] Before any of this, Kodiak asks the bank to let it out of the deal, and the bank says yes. It never asks the other two. What can it collect from Grizzly now? [t1] $80,000 is still in default. [k] But Grizzly was counting on $24,000 of it from Kodiak, and the bank just gave that away. So the law makes the bank take that part of the loss. [t2] Take Kodiak's share off, not its $60,000 limit, [t3] and the most that the bank can collect is $56,000. See how fair that is? [p] Grizzly pays $56,000, gets $16,000 back from Panda, [g] and still ends up with $40,000. It's the same as before. If Grizzly and Panda had agreed to the release, nothing would come off.
-
-## Which excuses work? (defenses)
-
-```screen
-# If Grizzly were the only surety, what would it owe?
-table What happened | Grizzly owes
-- @d1 Koala files for bankruptcy | @a1! $80,000
-- @d2 The bank never told Grizzly about the default | @a2! $80,000
-- @d3 The bank gives up $30,000 of collateral | @a3! $50,000
-- @d4 The bank and Koala change the loan | @a4! $0
-note @rule Ask who caused it ;; The bank's own actions can help a surety. Koala's troubles can't.
-```
-
-Grizzly may also try to get out of paying. Let's make it the only surety, and go through four excuses. [d1] "Koala is bankrupt." [a1] That doesn't help. It's the very risk that Grizzly signed up for. [d2] "Nobody told me about the default." [a2] Nobody had to. [d3] Now say that the bank had a claim on $30,000 of Koala's equipment, and gave it up without asking. That does help. Grizzly could have taken that equipment, [a3] so $30,000 comes off. [d4] And what if the bank raises Koala's interest rate, and adds a year to the loan, without asking? That isn't the loan that Grizzly promised to pay. If it signed without being paid for it, [a4] it's released completely. A paid surety gets out only if the change makes its risk materially bigger. [rule] So ask who caused the problem.
-
-## Try one (try)
-
-```screen
-# Two sureties, and two questions
-[left 60]
-table tight
-- @d Sloth Security still owes | $60,000
-- @a Ava signed for up to | $90,000
-- @b Ben signed for up to | $30,000
-list numbers
-- @q1 Ava pays it all. What does Ben owe her?
-- @q2 What if the bank had released Ben?
+- @bef 0 Koala Inc. defaults
+- @aft 4.8 Anna pays
+- @ex span gray row=1 0..4.8 __@exo* Exoneration__: make the company pay
+- @rb span green row=1 4.8..10 __@rei* Reimbursement__: get the money back
+- @sub span green row=2 4.8..10 __@sb2* Subrogation__: take the bank's place
+text @dif These three are against Koala Inc. Contribution is against __@df2 the other owners__.
+--- @prj
+# The bank's claim __@nw2 is now Anna's__
+[left 40]
+image projector 1:1 w=520
 [right]
-countdown
+big @pj2 The bank had a claim on // Koala Inc.'s __@pj2+0.9 projector__
+list plain
+- @now Anna pays the bank __@now+0.9* in full__
+- @why So she can collect // __@why2 from the projector__
 ```
 
-Your turn. [d] Sloth Security is in default, and it owes $60,000. [a] Ava signed for up to $90,000, [b] and Ben signed for up to $30,000. [q1] First, Ava pays the whole $60,000. How much can she get from Ben? [q2] Then go back, and say that the bank had released Ben without asking Ava. What's the most that it could collect from her? [stop] Stop the video here, and work it out. [pause 8]
+Anna also has three rights against Koala, and the names sound alike. So start with one question. [ti1] Has she paid the bank yet? [bef] Koala has defaulted, and she hasn't paid. [ex] Then she can ask a court to make Koala pay its own debt. [exo] That's exoneration. [aft] Once she pays, she has two more. [rb] She can get her money back from Koala, if it has any. [rei] That's reimbursement. [sub] And the last one is [sb2] subrogation, which means that she takes the bank's place. [dif] All three are against Koala. Contribution is the one against [df2] the other owners. [prj] And here's why it helps to take the bank's place. [pj2] Say that the bank had a claim on Koala's projector. [now] Once Anna has paid the bank in full, that claim [nw2] is hers. [why] So if Koala has no cash, she can still collect [why2] from the projector.
 
-## Ben's quarter (tried)
+## The bank lets one of them go (release)
 
 ```screen
-# Ben's share is one quarter
-stack @lim max=120000 They promised up to $120,000
-- @l1 gray 90000 $90,000 ;; Ava: 75%
-- @l2 green 30000 $30,000 ;; Ben: 25%
-stack @owe max=60000 They have to cover $60,000
-- @o1 gray 45000 $45,000 ;; Ava: 75%
-- @o2 green 15000 $15,000 ;; Ben: 25%
+# What if the bank __@ti1 lets Bruno go__?
+[left 40]
+image let-go 1:1 w=520
+[right]
+list plain
+- @ask Bruno asks to be __@ask+0.4 released__
+- @yes The bank __@yes+0.4 says yes__
+- @noc Nobody asks // __@noc+0.7=yellow* Anna or Cleo__
+--- @def
+# Who loses __@ti2 Bruno's share__?
+stack @def max=80 Koala Inc. still owes $80,000
+- @def gray 40 $40,000 ;; Anna's share
+- @def gray 16 $16,000 ;; Cleo's share
+- @b (hatch) 24 __@b2 $24,000__ ;; Bruno's share
+text @gv The bank gave it away, // so __@gv2* the bank loses it__
+--- @t1
+# Take off __@ti3* his share__, and not his limit
+table What the bank can collect from Anna | With his share | With his limit
+- @t1 Still owed | $80,000 | @w1 $80,000
+- @t2 Bruno | ((@t2b (24,000))) | @w1 ((@w1b=black (60,000)))
+- (total) @t3 The most she owes | ((@t3b $56,000)) | @w1 __@w2=yellow $20,000__
+--- @fair
+# Anna still bears __@ti4 the same $40,000__
+bridge h=400 $
+- @f1 (start) Anna pays | ((@f1b=black 56000))
+- @f2 From Cleo | ((@f2b -16000))
+- @f3 (total) Her share | ((@f3b 40000))
+text @con If the others __@cn2=yellow agree to the release__, nothing comes off
 ```
 
-[lim] Together, they promised up to $120,000. [l1] Ava's part of that is 75%, [l2] and Ben's is 25%. [owe] So of the $60,000, [o2] Ben's share is $15,000, and that's what Ava can get from him. And if the bank had let him go? Then that $15,000 is gone for the bank, too. [o1] The most it could collect from Ava is $45,000. It's the same split both times. Only the question changed.
+Now go back to before anybody paid. [ti1] What if the bank lets Bruno go? [ask] He asks to be released from his promise, [yes] and the bank says yes. [noc] But nobody asks Anna or Cleo. Then Koala defaults, and the bank calls Anna. [def] Koala still owes $80,000. [b] But $24,000 of that was [b2] Bruno's share, and Anna could have gotten it back from him. So [ti2] who loses it? [gv] The bank gave it away, so [gv2] the bank loses it. [t1] Start with $80,000, [t2] take off Bruno's [t2b] $24,000, [t3] and the most that it can collect from Anna is [t3b] $56,000. Be careful to use [ti3] his share. [w1] If you take off his [w1b] whole limit, $60,000, you get [w2] $20,000, and that's wrong. [fair] Now look at where that leaves Anna. [f1] She pays [f1b] $56,000, [f2] gets [f2b] $16,000 back from Cleo, [f3] and still bears [f3b] $40,000. [ti4] It's the same as before. [con] But if Anna and Cleo [cn2] had agreed to the release, nothing would come off.
 
-## All of it on one screen (recap)
+## Reasons not to pay (excuses)
 
 ```screen
-# One debt, step by step
+# Can Anna __@no1 refuse to pay__?
+[left 38]
+image anna 1:1 w=500
+[right]
+list plain
+- @al1 Say that __@al1+0.4 she signed alone__
+- @al2 And Koala Inc. still owes __@al2+0.5 $80,000__
+--- @bad
+# The borrower's troubles __@ti1=yellow do not help Anna__
+cards h=240
+- @x1 ![closed-office] It is __@x1b bankrupt__ ;; That is why the // bank wanted Anna
+- @x2 ![student] The borrower // is __@x2b a child__ ;; That excuse is only // for the borrower
+- @x3 ![worried] It __@x3b lied to Anna__ ;; Unless __@x3c the bank knew__
+--- @good
+# These __@ti2 do help__ her
+cards h=240
+- @y1 ![check] The debt // is __@y1b* already paid__
+- @y2 ![banker] The bank // __@y2b* lied to her__, // or threatened her
+- @y3 ![torn-contract] The bank // __@y3b* let Koala Inc. go__ ;; And did not keep its // rights against Anna
+--- @pro
+# The bank __@ti3 gives up the projector__
+[left 40]
+image projector 1:1 w=500
+[right]
+big @p30 It was worth __@p30+0.4 $30,000__
+eq @p50 $80,000 - $30,000 = ((@p5b $50,000))
+text @p6 Anna owes less, // by __@p6+0.4* what the collateral was worth__
+--- @chg
+# The bank and Koala Inc. __@ti4 change the loan__
+buckets h=210
+- @up ![anna] Nobody paid her to sign
+  - @up2 The change is __@up2+0.3 material__
+  - @up3 She is __@up3+0.2* released completely__
+- @fee ![insurance] A company that signs for a fee
+  - @fe2 It is released only if // __@fe2+0.9* its risk is materially bigger__
+```
+
+What if Anna doesn't want [no1] to pay at all? [al1] To keep it simple, say that she signed alone, [al2] and that Koala still owes $80,000. Which reasons work? [bad] The borrower's own troubles [ti1] don't help her. [x1] Koala is [x1b] bankrupt. But that's the very reason why the bank wanted Anna. [x2] Or say that the borrower was [x2b] a child, too young to be bound by a contract. That excuse is personal, so only the borrower can use it. [x3] And if Koala [x3b] lied to get her to sign, that's between the two of them, unless [x3c] the bank knew. [good] What [ti2] does help is something about the debt, or something that the bank did. [y1] The debt is [y1b] already paid. [y2] The bank [y2b] lied to her, or threatened her. [y3] Or the bank [y3b] let Koala go, and didn't say that it was keeping its rights against her. [pro] Now say that the bank [ti3] gives up its claim on the projector, without asking her. [p30] The projector was worth $30,000. She could've collected from it, [p6] so that much comes off, [p50] and she owes [p5b] $50,000. [chg] And last, the bank and Koala [ti4] change the loan. They raise the interest rate, and add a year. [up] Nobody asks Anna, [up2] and the change is material. That isn't the loan that she signed for. [up3] So she's released completely, because nobody paid her to sign. [fee] A company that signs for a fee has it harder. [fe2] It's released only if the change makes its risk materially bigger.
+
+## The whole thing on one screen (recap)
+
+```screen
+# Who pays, and how much?
 recap
-- @r1 The bank can collect | @r1b The whole debt, up to a limit
-- @r2 A co-surety's share | @r2b Its limit ÷ all the limits
-- @r3 A share of what? | @r3b What is in default
-- @r4 Paid more than a share | @r4b Contribution from the others
-- @r5 One was released | @r5b Take that one's share off
+- @r1 :phone: Who the bank can ask | __@r1b* Any of them__, up to a limit
+- @r2 :chart-pie: A share | One limit ÷ __@r2b* all the limits__
+- @r3 :receipt: A share of what? | __@r3b* What is still owed__
+- @r4 :hand-coins: Paid above a share | __@r4b* Contribution__ from the others
+- @r5 :user-minus: One let go, without asking | Take off __@r5b* that one's share__
+- @r6 :shield: Reasons that work | Mostly __@r6b* what the bank did__
 ```
 
-So here's the order to work in. [r1] The bank can go after any one of them, [r1b] for the whole debt, up to that one's limit. [r2] To find a share, [r2b] divide one limit by all of the limits. [r3] Then use that on the amount in default, [r3b] and not on the original loan. [r4] If somebody paid more than their share, [r4b] they get the rest from the others. [r5] And if the bank released somebody without asking, [r5b] take that one's share off.
-
-## One from the book (question)
-
-Here's one from the book. There are three co-sureties again, and the borrower paid part of its loan before it stopped. Watch which amount you take a share of, and whose share the question asks for. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Surety B's share is one quarter
-[left 50]
-table
-- @a All of the limits | $400,000
-- @b Surety B's limit | $100,000
-- @c Surety B's share | 25%
-- @d Paid on the default | $120,000
-- (total) @e B owes A | $30,000
-[right]
-answers
-- @ok $30,000
-- @x1 $40,000 ;; Splits it evenly
-- @x2 $50,000 ;; Uses the $200,000 loan
-- @x3 $60,000 ;; Adds Surety C's share
-```
-
-[a] The limits add up to $400,000, [b] and $100,000 of that is Surety B's. [c] So B's share is 25%. [d] A share of what? The $120,000 that Surety A paid. [e] That's $30,000. [ok] And if you got something else, here's why. [x1] $40,000 is a third of $120,000, but they didn't promise the same amount, so it isn't a third each. [x2] $50,000 is 25% of the whole loan, and $80,000 of that was already paid back. [x3] $60,000 is everything that Surety A can recover, but half of it comes from Surety C.
+Here's the whole thing. [r1] The bank can ask [r1b] any of them for the whole debt, up to that one's limit. [r2] To find a share, divide one limit by [r2b] all the limits. [r3] Then use it on [r3b] what's still owed, not on the first loan. [r4] Whoever paid too much gets [r4b] contribution from the others. [r5] If the bank let somebody go without asking, take off [r5b] that one's share. [r6] And a good reason not to pay is mostly about [r6b] what the bank did, not about the borrower's troubles.
 
 ## Where to go next (outro)
 
-So the bank can call anybody it likes. Who really pays gets settled afterward, by the shares. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with three co-sureties, and one of them released. [next] In the next video, the lender wants more than a promise. It wants a claim on the borrower's property, and we'll see what it has to do to get one. [date] See you there.
+So the bank can call anybody who signed. Who really pays gets settled afterward, by the shares. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with three co-sureties, and one of them released. [next] In the next video, the lender wants more than a promise. It wants a claim on the borrower's property, and we'll see what it takes to get one. [date] See you there.

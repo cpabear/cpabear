@@ -32,6 +32,8 @@ const asks = (page: Page, items: Item[], t: number): { steps: Question[]; left: 
   const stops = items.findIndex((item) => item.flags.no);
   return { steps, left: stops < 0 ? steps.length : stops };
 };
+/** Green is for "yes", so a "no" that goes on is black, on the same green line. */
+const tone = (word: string) => (/^yes/i.test(word) ? "" : " not");
 /** A question, or the place where every yes leads, which turns green as the voice gets there. */
 const askedWords = (page: Page, s: Pick<Question, "words" | "end" | "time">, lit: boolean): string => {
   const { fx, moves } = timesOf(page), green = moves ? fx(s.time, "turn") : ' style="color:var(--green-text)"';
@@ -62,7 +64,7 @@ export const stairs: Block = (page, args, all, t, width) => {
       + (lit ? `<div class="tread"${hide} style="${at};background:${fill(EDGE[s.end ? "green" : "gray"], s.end ? BODY.green : "#e1e4e8")}"${fx(s.time, "sweep", 0.8)}></div>` : "")
       + `<div class="ask" style="left:${px(x + (i ? IN : 0))};bottom:${px(tall - y + 10)};width:${px(room(i))}">${s.end ? "" : numbered(page, i, lit && s.time)}${askedWords(page, s, lit)}</div>`
       + (s.no ? `<div class="no" style="left:${px(x + 22)};top:${px(y + 20)};width:${px(w - 80)}"${fx(s.when)}>${s.no}: ${pair(page, s.result!.rest, { bold: false })}</div>` : "")
-      + (s.end ? said.join("") : ways.map(([on, goes]) => `<div class="yes${on}"${goes && moves ? ` aria-hidden="true"${hide}` : ""} style="left:${px(x + w + gap / 2 - 50)};top:${px(y)};height:${px(rise)}"${goes ? fx((steps[i + 1] ?? s).time - 0.25, "bob") : ""}>${drop(s.yes)}</div>`).join(""));
+      + (s.end ? said.join("") : ways.map(([on, goes]) => `<div class="yes${on}${tone(s.yes)}"${goes && moves ? ` aria-hidden="true"${hide}` : ""} style="left:${px(x + w + gap / 2 - 50)};top:${px(y)};height:${px(rise)}"${goes ? fx((steps[i + 1] ?? s).time - 0.25, "bob") : ""}>${drop(s.yes)}</div>`).join(""));
   }).join("")}</div>`;
 };
 
@@ -81,7 +83,7 @@ export const fork: Block = (page, args, items, t, width) => {
         // Where the answer is no, the story leaves: one line runs from the question's circle to the arrow's tip.
         + (leaves ? `<svg class="branch taken"${hide} ${size}${fx(s.when, "leave", 1.1)}><path d="${out.replace("M0 0", `M0 ${R}`)}" pathLength="1000"${moves ? "" : ' style="opacity:1"'} /><path d="${tip}" /></svg>` : `<svg class="branch on"${hide} ${size}${fx(s.when, "sweep", 0.8)}><path d="${out}${tip}" /></svg>`)
         + (moves || !leaves ? `<div class="way" ${end}">${s.word}</div>` : "") + (leaves ? `<div class="way goes"${moves ? ` aria-hidden="true"${hide}` : ""} ${end}"${fx(s.when + 0.6, "fade")}>${s.word}</div>` : "") + `<div class="out${leaves ? " goes" : ""}" style="left:${branch + 66}px;top:${px(s.no - L / 2)};width:${px(width - branch - 66)}"${fx(s.result!.time ?? s.when + 0.3)}>${pair(page, s.result!.rest, { bold: false })}</div>`
-        + (i < left && i < rows.length - 1 ? (moves ? [false, true] : [true]) : [false]).map((on) => `<div class="way on-line${on ? " goes" : ""}" style="top:${px((s.no + (rows[i + 1] ?? s).at - R) / 2 - 22)}"${on && moves ? ` aria-hidden="true"${hide}${fx(rows[i + 1].time - 0.25, "fade")}` : ""}><svg width="62" height="45"><text x="31" y="33">${s.yes}</text></svg></div>`).join("") : "")
+        + (i < left && i < rows.length - 1 ? (moves ? [false, true] : [true]) : [false]).map((on) => `<div class="way on-line${on ? " goes" : ""}${tone(s.yes)}" style="top:${px((s.no + (rows[i + 1] ?? s).at - R) / 2 - 22)}"${on && moves ? ` aria-hidden="true"${hide}${fx(rows[i + 1].time - 0.25, "fade")}` : ""}><svg width="62" height="45"><text x="31" y="33">${s.yes}</text></svg></div>`).join("") : "")
         + `<div class="stop-at" style="top:${px(s.at - R)}">${s.end ? `${moves || !lit ? `<em>${icon(page, "check")}</em>` : ""}${lit ? `<em class="on end"${hide}${fx(s.time, "pop")}>${icon(page, "check")}</em>` : ""}` : numbered(page, i, lit && s.time)}</div>`
         + `<div class="ask" style="top:${px(s.at - L / 2)};width:${px(width - 100)}">${askedWords(page, s, lit)}</div>`;
     }).join("") + `</div>`;
