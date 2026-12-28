@@ -17,5 +17,5 @@ export const options = (text: string): [Record<string, string | undefined>, stri
 export const attributes = (attrs: string): Record<string, string | undefined> => Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
 
 /** An amount that a mark may stand on, ((@cue 300)): the amount, and how to write it with its mark. */
-export const amountOf = (text: string): { bare: string; write: (shown: string) => string } => { const m = /^(\(\((?:@\S+\s+)?)(.*)(\)\))$/.exec(text.trim()) ?? [, "", text, ""]; return { bare: m[2]!, write: (shown) => `${m[1]}${shown}${m[3]}` }; };
+export const amountOf = (text: string): { bare: string; write: (shown: string) => string } => { const m = /^(\(\((?:@\S+\s+)?|__(?:@\S+\s+)?)(.*)(\)\)|__)$/.exec(text.trim()) ?? [, "", text, ""]; return { bare: m[2]!, write: (shown) => `${m[1]}${shown}${m[3]}` }; };
 export const money = (n: number, sign?: string): string => `${n < 0 ? "-" : ""}${sign ?? ""}${Math.abs(n).toLocaleString("en-US")}`;

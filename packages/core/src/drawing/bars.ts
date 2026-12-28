@@ -49,7 +49,7 @@ export const columns: Block = (page, args, items, t, width) => {
   const data = items.filter((i) => !i.flags.legend).map((i) => ({ ...i, own: cells(i.rest) }));
   const series = legend.map((l, n) => ({ color: l.color ?? (["green", "gray", "dark"] as Color[])[n], label: l.rest }));
   const height = Number(o.h ?? 480);
-  const values = data.map((d) => d.own.slice(1).map((v) => { const [tv, r] = takeCue(page, v); const { bare, write } = amountOf(r), value = Number(bare.replace(/[$,%]/g, "")); return { tv, value, text: write(/[^\d.,-]/.test(bare) ? bare : money(value, sign)) }; }));
+  const values = data.map((d) => d.own.slice(1).map((v) => { const [tv, r] = takeCue(page, v); const { bare, write } = amountOf(r), value = Number(bare.replace(/[$,%]|\s+(million|billion|trillion)$/g, "")); return { tv, value, text: write(/[^\d.,-]/.test(bare) ? bare : money(value, sign)) }; }));
   const high = Number(o.max ?? Math.max(...values.map((v) => (stacked ? v.reduce((s, x) => s + x.value, 0) : Math.max(...v.map((x) => x.value))))));
   const slot = width / data.length;
   const room = height - LINE - 8;
