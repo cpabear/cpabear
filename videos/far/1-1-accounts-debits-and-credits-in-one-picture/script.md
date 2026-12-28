@@ -178,7 +178,7 @@ buckets h=200
 --- @stm
 # Your statement comes from __@ti3* the bank's books__
 [left 38]
-image teller 1:1 w=480
+image deposit 1:1 w=480
 [right]
 list plain
 - @c1 The bank credits your account: // __@c1b it owes you more__

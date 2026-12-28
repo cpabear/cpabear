@@ -90,7 +90,7 @@ cards h=280
 - @wg ![drugstore] {walgreens} ;; __@wg2 $24 billion__ on the balance sheet, // __@wg3 in one day__
 ```
 
-The rules are easier to remember with [ti1] companies you know. [pb] In 2025, a Powerball ticket won [pb1] $1.8 billion, but the money comes over 29 years. So [pb2] what's it worth today? [bh] In 2022, Berkshire Hathaway lost [bh1] about $23 billion, because its investments went down. Does a company [bh2] have to sell a stock to have a loss on it? [two] [sb] People put money on Starbucks cards, and some of it [sb2] never gets spent. When does Starbucks get to count it as revenue? [wg] And in 2019, Walgreens put [wg2] $24 billion that it owed on its balance sheet, [wg3] in one day. Where was it the day before? By the end of the series, you'll be able to [ti2] answer all four.
+The rules are easier to remember with [ti1] companies you know. [pb] In 2025, a Powerball ticket won [pb1] $1.8 billion, but that's the total over 29 years. So [pb2] what's it worth today? [bh] In 2022, Berkshire Hathaway lost [bh1] about $23 billion, because its investments went down. Does a company [bh2] have to sell a stock to have a loss on it? [two] [sb] People put money on Starbucks cards, and some of it [sb2] never gets spent. When does Starbucks get to count it as revenue? [wg] And in 2019, Walgreens put [wg2] $24 billion that it owed on its balance sheet, [wg3] in one day. Where was it the day before? By the end of the series, you'll be able to [ti2] answer all four.
 
 ## Where the rules come from (rules)
 
