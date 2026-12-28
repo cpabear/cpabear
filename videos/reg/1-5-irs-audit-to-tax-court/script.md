@@ -40,7 +40,7 @@ cards h=200
 - @p2 ![w2] __@p2w Matching__ ;; A form and the // return differ
 - @p3 ![partners] __@p3w Partners__ ;; One is being // audited already
 - @p4 ![vague] __@p4w Chance__ ;; Picked // at random
-text @p5 The score: __@p5w DIF__, or Discriminant Information Function
+text @p5 The score: __@p5w DIF__, or Discriminant Function System
 --- @kin
 # Then __@ti2 there are three kinds__ of audit
 table | Where it happens | What it looks at

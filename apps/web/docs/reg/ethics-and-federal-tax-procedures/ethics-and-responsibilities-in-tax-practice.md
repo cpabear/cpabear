@@ -19,6 +19,8 @@ This chapter starts with Circular 230: who may practice, what duties practitione
 
 **Practice before the IRS** covers every matter connected with a presentation to the IRS: preparing and filing documents, corresponding with the IRS, giving written advice that could affect a filing, and representing a client at conferences, hearings, and meetings. Circular 230 (31 C.F.R. Part 10) says who may do this and sets the standards they must meet.
 
+Preparing a tax return is not, by itself, practice before the IRS. In *Loving v. IRS* (2014), a federal appeals court held that the law on practice does not let the IRS regulate people who only prepare returns, so the IRS could not require them to pass a test and take yearly courses. They still need a PTIN to prepare returns for pay, and the preparer penalties later in this chapter still apply to them.
+
 | Practitioner | How Authorized | Representation Rights |
 |---|---|---|
 | **CPAs** | Licensed by a state board of accountancy | Unlimited: any client, any matter |

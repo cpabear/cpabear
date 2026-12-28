@@ -332,7 +332,7 @@ Chapter 7: who gets no discharge at all?
 
 - A **corporation or partnership**; only individuals can receive one
 - A debtor who **concealed or destroyed property**, made fraudulent transfers, or cannot explain a loss of assets
-- A debtor who received a Chapter 7 discharge within the prior **8 years**
+- A debtor who got a Chapter 7 discharge in a case **filed within 8 years** before this one
 
 ## taxes-that-survive-discharge
 title: Income taxes in bankruptcy

@@ -21,7 +21,7 @@ The IRS uses several methods to choose returns for examination:
 
 | Method | Description |
 |---|---|
-| **Discriminant Information Function (DIF) scoring** | Statistical models score each return on the likelihood of errors; higher scores are more likely to be selected |
+| **Discriminant Function System (DIF) scoring** | Statistical models score each return on the likelihood of errors; higher scores are more likely to be selected |
 | **Information matching** | IRS systems match W-2s, 1099s, and K-1s against filed returns to find discrepancies |
 | **Related examinations** | A return may be selected because a related party, such as a business partner, is already under audit |
 | **Random selection** | The National Research Program examines randomly chosen returns to measure compliance |

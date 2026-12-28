@@ -478,7 +478,7 @@ Losses suspended for lack of basis are **lost** if the partner sells or otherwis
 
 > **Example:** Jamie's outside basis in Grizzly Partners is \$15,000, and her share of the year's ordinary loss is \$22,000. She deducts \$15,000, reducing her basis to zero, and the remaining \$7,000 is suspended. If she sells her interest next year without restoring basis, the \$7,000 is never deductible.
 
-Order matters within the year. Outside basis is first increased by the year's income items and any increase in the partner's share of liabilities, then reduced by distributions, including deemed distributions from a decrease in liabilities. Losses are deductible only against the basis that remains, so a distribution taken during a loss year can push part of the loss into the suspended carryforward.
+Order matters within the year. Outside basis is first increased by the year's income items and any increase in the partner's share of liabilities, then reduced by distributions, including deemed distributions from a decrease in liabilities, and by the partner's share of nondeductible expenses, such as fines (Reg. §1.704-1(d)(2)). Losses come last. They are deductible only against the basis that remains, so a distribution or a nondeductible expense in a loss year can push part of the loss into the suspended carryforward.
 
 A loss that passes the basis test must then clear the at-risk limit (§465), the passive activity limit (§469), and the excess business loss limit (§461(l)), in that order. See [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
 

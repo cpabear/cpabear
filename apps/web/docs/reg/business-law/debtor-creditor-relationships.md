@@ -530,7 +530,7 @@ A **discharge** releases the debtor from personal liability for most debts that 
 - **Fines and penalties** owed to a government
 - Debts the debtor failed to list in the bankruptcy schedules
 
-A court may also **deny** a discharge entirely, for example if the debtor concealed or destroyed property, made fraudulent transfers, failed to explain a loss of assets, or received a Chapter 7 discharge within the prior **8 years**.
+Some conduct costs the debtor the whole discharge. If the trustee or a creditor objects and proves one of the grounds in the Bankruptcy Code, the court must **deny** the discharge entirely. The grounds include concealing or destroying property, making fraudulent transfers, and failing to explain a loss of assets. A debtor also gets no discharge after an earlier Chapter 7 discharge in a case filed within **8 years** before the new one. The 8 years run from filing to filing, not from the date of the earlier discharge.
 
 <MultipleChoice id="MCQ-REG-00161">
 

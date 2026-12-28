@@ -26,7 +26,7 @@ May own S corp stock: partnership, estate, C corp, resident alien, charity?
 
 **The estate, the resident alien, and the charity** (a Section 501(c)(3) organization).
 
-Partnerships, corporations, and nonresident aliens can never own the stock directly. Certain trusts can, but an IRA cannot.
+Partnerships, corporations, and nonresident aliens can never own the stock directly. Certain trusts can, but an IRA cannot buy it.
 
 ## one-class-of-stock
 title: Second class of stock
@@ -44,16 +44,17 @@ What creates a second class is a difference in economic rights, such as a prefer
 title: Trusts as shareholders
 section: trusts-as-shareholders
 
-Trusts that may own S corp stock: four kinds
+Trusts that may own S corp stock: five kinds
 
 ???
 
-1. **Grantor trust**, such as a revocable living trust
+1. **Grantor trust**, such as a revocable living trust, and for 2 years after the grantor's death
 2. **Trust that receives the stock under a will**, for 2 years
 3. **Qualified subchapter S trust (QSST)**, with one income beneficiary
 4. **Electing small business trust (ESBT)**
+5. **Voting trust**
 
-An IRA cannot own the stock.
+An IRA cannot buy the stock.
 
 ## counting-shareholders
 title: Counting to 100 shareholders
