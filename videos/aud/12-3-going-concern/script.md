@@ -97,7 +97,7 @@ timeline 0..14.6 pad=130
 - @dec 12 w=230 __@x1 December 31__ ;; Year 2
 - @mar 14.5 __@mar+0.2 March 15__ ;; Year 3
 - @gs span green 2.5..14.5 Koala: one year from here
-- @is span gray row=2 0..12 PCAOB: no more than one year from the balance sheet
+- @is span gray row=2 0..12 PCAOB: no more than __@w1y one year__ from __@bsd the balance sheet__
 note @gaap Under GAAP, a public company's management counts __@x5 the way Koala's does__ ;; Only its auditor's period is shorter
 --- @short
 # What if management stops at December?
@@ -112,7 +112,7 @@ list plain
 - @no If it says no, we may __@lck lack evidence__: __@qual a qualified opinion, or a disclaimer__
 ```
 
-First, how far do you look ahead? Nobody can promise that a company will last forever, so there's [oyr] a limit. [ye] The balance sheet date is [x3] December 31, Year 1. [av] Koala's statements will be available to be issued on [x4] March 15. [gs] Its management looks one year ahead from there, and so do we, [mar] to March 15 of Year 3. [is] For a public company, the PCAOB starts the auditor's clock at the balance sheet date, and it stops within one year. [dec] That's [x1] December 31, Year 2. [gaap] But the company's own management [x5] still uses the longer period, because that's GAAP. [short] And what if Koala's management only looked as far as [stop] December? [go] Then we ask it to keep going, to [x2] March 15. [us] We don't do it for them. [no] If it says no, we may [lck] not have enough evidence, and that can lead to [qual] a qualified opinion, or a disclaimer.
+First, how far do you look ahead? Nobody can promise that a company will last forever, so there's [oyr] a limit. [ye] The balance sheet date is [x3] December 31, Year 1. [av] Koala's statements will be available to be issued on [x4] March 15. [gs] Its management looks one year ahead from there, and so do we, [mar] to March 15 of Year 3. [is] For a public company, the PCAOB starts the auditor's clock at [bsd] the balance sheet date, and it stops within [w1y] one year. [dec] That's [x1] December 31, Year 2. [gaap] But the company's own management [x5] still uses the longer period, because that's GAAP. [short] And what if Koala's management only looked as far as [stop] December? [go] Then we ask it to keep going, to [x2] March 15. [us] We don't do it for them. [no] If it says no, we may [lck] not have enough evidence, and that can lead to [qual] a qualified opinion, or a disclaimer.
 
 ## The warning signs (signs)
 
@@ -215,7 +215,7 @@ text @thin It is thin, but the test is __@prb probable__, not comfortable
 # What if her shares were __@plg already pledged__?
 fork
 - @w1 Does she __@w5 mean it__? ;; A signed letter | @w1+0.6 No > It does not count
-- @w2 (no) Can she __@w6 do it__? ;; Another lender has her shares | @w3 No > __@w7=yellow It does not count__
+- @w2 (no) Can she __@w6 do it__? ;; Another lender has __@bkm her shares__ | @w3 No > __@w7=yellow It does not count__
 - (end) Koala makes it through the year
 --- @w4
 # Whatever we decide, two more steps
@@ -224,7 +224,7 @@ cards h=250
 - @brd ![board talk] Tell the board ;; __@brd+0.8 What we found__
 ```
 
-Here it is on the chart. [old] This is the cash [ow] without her money. [up] And this is the cash with it. In October, [jump] it jumps, in November, [paid] the loan is paid, [left] and at the end of our year, there's still [sixty] $60,000. So her plan takes the doubt away. [thin] It's thin, but [prb] probable is the test, not comfortable. [but] Now change one fact. Say that her shares were [plg] already pledged for another loan. [w1] She still [w5] means it. [w2] But she can't [w6] sell those shares, [w3] so her letter [w7] doesn't count, and the substantial doubt is back. A promise only helps when there's money behind it. [w4] Whatever we decide, we get management's plans [w8] in writing, in the representation letter, [brd] and we tell the board what we found.
+Here it is on the chart. [old] This is the cash [ow] without her money. [up] And this is the cash with it. In October, [jump] it jumps, in November, [paid] the loan is paid, [left] and at the end of our year, there's still [sixty] $60,000. So her plan takes the doubt away. [thin] It's thin, but [prb] probable is the test, not comfortable. [but] Now change one fact. Say that her shares were [plg] already pledged for another loan. [w1] She still [w5] means it. [w2] But she can't [w6] sell those shares, [w3] so her letter [w7] doesn't count, and the substantial doubt is back. A promise only helps when there's [bkm] money behind it. [w4] Whatever we decide, we get management's plans [w8] in writing, in the representation letter, [brd] and we tell the board what we found.
 
 ## Kodak, and the word "probable" (kodak)
 
@@ -336,14 +336,14 @@ That was one ending. There are others, and the exam likes them. [e2] If the doub
 # From the signs to the report
 recap
 - @r1 The signs | Weigh them __@z1 together__
-- @r2 The period | __@z2 A year__ from the date they are available
+- @r2 The period | __@z2 A year__ from the date they are available, // or, for a public company, __@bs2 the balance sheet__
 - @r3 The doubt | It __@z3 probably__ cannot pay its debts
 - @r4 The plans | __@z4 Likely to happen__, and __@z5 enough__
 - @r5 The notes | The cause and the plans, __@z6 either way__
 - @r6 The report | __@z7 A clean opinion__, and __@z8 one more section__
 ```
 
-So, for a company like Koala. [r1] Weigh the signs [z1] together. [r2] Look [z2] one year ahead from the day that the statements are available. For a public company, the auditor's year starts at the balance sheet. [r3] There's substantial doubt if it's [z3] probable that the company can't pay its debts as they come due. [r4] A plan only counts if it's [z4] likely to happen, and [z5] likely to be enough. [r5] The notes explain the cause and the plans, [z6] either way. [r6] And if the doubt is still there, and the notes say so, the opinion [z7] stays clean, with [z8] one more section.
+So, for a company like Koala. [r1] Weigh the signs [z1] together. [r2] Look [z2] one year ahead from the day that the statements are available. For a public company, the auditor's year starts at [bs2] the balance sheet. [r3] There's substantial doubt if it's [z3] probable that the company can't pay its debts as they come due. [r4] A plan only counts if it's [z4] likely to happen, and [z5] likely to be enough. [r5] The notes explain the cause and the plans, [z6] either way. [r6] And if the doubt is still there, and the notes say so, the opinion [z7] stays clean, with [z8] one more section.
 
 ## Where to go next (outro)
 

@@ -328,10 +328,10 @@ columns h=350 max=340 $
 - (legend) green Income from continuing operations
 - @chart Year 1 | 240 | 270
 - @c3 Year 2 | ((@c3+0.5=black 195)) | ((@c4 300))
-text @drop The whole drop came from __@drop+0.8 the cafes__, and only the split shows it
+text @drop The whole drop came from __@drop+0.8 the cafes__, and only __@spl the split__ shows it
 ```
 
-So here's the bottom of the statement. [s1] The tea earned [tm] $400,000 before tax, [s2] and [i1] $300,000 after. That's income from [ico] continuing operations. [s3] Below it, in [sec] a section of its own, come the cafes. [s4] The operating loss, [s5] and the write-down, each net of tax. [s6] And net income is [c1a] $195,000. Now look at [yr1] the Year 1 column. The cafes weren't for sale back then, but [yr1b] their results were [i5] moved down here, too. Every year on the page gets the same split, so you can compare them. [tea] The part that Koala is keeping went from [i3] $270,000 to $300,000. [chart] It's Johnson & Johnson's story turned around. [c3] Net income fell, but the business [c4] that's staying grew. [drop] The whole drop came from cafes that Koala is getting rid of. You can only see that because of the split.
+So here's the bottom of the statement. [s1] The tea earned [tm] $400,000 before tax, [s2] and [i1] $300,000 after. That's income from [ico] continuing operations. [s3] Below it, in [sec] a section of its own, come the cafes. [s4] The operating loss, [s5] and the write-down, each net of tax. [s6] And net income is [c1a] $195,000. Now look at [yr1] the Year 1 column. The cafes weren't for sale back then, but [yr1b] their results were [i5] moved down here, too. Every year on the page gets the same split, so you can compare them. [tea] The part that Koala is keeping went from [i3] $270,000 to $300,000. [chart] It's Johnson & Johnson's story turned around. [c3] Net income fell, but the business [c4] that's staying grew. [drop] The whole drop came from cafes that Koala is getting rid of. You can only see that because of [spl] the split.
 
 ## Sold during the year, at a gain (gain)
 

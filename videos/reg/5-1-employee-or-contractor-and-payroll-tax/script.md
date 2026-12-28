@@ -109,17 +109,17 @@ big @pay Grizzly's CEO
 list plain
 - @pay Earns __@p220 $220,000__ in 2026
 - @much What does Grizzly pay // in __@much+0.6 payroll tax__ on it?
---- @w1
+--- @w0
 # What Grizzly pays on its CEO's $220,000
 table Grizzly pays | On wages of | Tax
 - @w1 Social Security, __@p62 6.2%__ | ((@w1a $184,500)) | $11,439
 - @w2 Medicare, __@p14 1.45%__ | ((@w2a 220,000)) | 3,190
 - @w3 FUTA, 0.6% | 7,000 | ((@w3a 42))
 - (total) @w4 Grizzly's tax | | ((@w4a $14,671))
-note @w5 The __@w5a=yellow extra 0.9%__ is not here ;; It is $180, on the last $20,000, and __@w6 it comes out of the CEO's own pay__.
+note @w5 The __@w5a=yellow extra 0.9%__ is not here ;; It is $180, on __@l20 the last $20,000__, and __@w6 it comes out of the CEO's own pay__.
 ```
 
-Now try bigger numbers, where the limits matter. [pay] Grizzly's CEO earns [p220] $220,000 in 2026. [much] How much payroll tax does Grizzly pay on that one salary? Take the taxes one at a time. [w1] Social Security stops at the limit, so it's [p62] 6.2% of [w1a] $184,500. [w2] Medicare doesn't stop, so it's [p14] 1.45% of all [w2a] $220,000. [w3] And FUTA is the same [w3a] $42. [w4] That's [w4a] $14,671. [w5] The mistake here is to add [w5a] the 0.9%. The wages did pass $200,000, but that part is the CEO's, and [w6] it comes out of the paycheck.
+Now try bigger numbers, where the limits matter. [pay] Grizzly's CEO earns [p220] $220,000 in 2026. [much] How much payroll tax does Grizzly pay on that one salary? [w0] Take the taxes one at a time. [w1] Social Security stops at the limit, so it's [p62] 6.2% of [w1a] $184,500. [w2] Medicare doesn't stop, so it's [p14] 1.45% of all [w2a] $220,000. [w3] And FUTA is the same [w3a] $42. [w4] That's [w4a] $14,671. [w5] The mistake here is to add [w5a] the 0.9%. [l20] The wages did pass $200,000, but that part is the CEO's, and [w6] it comes out of the paycheck.
 
 ## Who controls how the work is done (facts)
 
@@ -305,11 +305,11 @@ image contract 1:1 w=460
 [right]
 list numbers
 - @l2 Pay __@l2+0.2 by the sale__, not by the hour
-- @l3 __@l3+0.2 A written contract__ that says // __@l4 not an employee__
+- @l3 A __@l3+0.2 written__ __@cdm contract__ that says // __@l4 not an employee__
 text @self Then they are __@self+0.6 self-employed__, // __@tr even if the business trains them__
 ```
 
-For a few kinds of work, you don't run the test at all, [cong] because Congress [ald] already decided. [first] The first group is called statutory employees, [four] and there are four. [a1] Full-time [lia] life insurance agents. [a2] Full-time [tsp] traveling salespeople, who take orders from businesses. [a3] Drivers who deliver food, laundry, or drinks [mlk] other than milk, on commission. [a4] And people who [whm] work at home, with your materials, and make things [l6] the way you want them. [own] They have to do the work themselves, [keep] and keep doing it, [mon] without much of their own money in it, apart from a car or a truck. [a5] For them, the business withholds Social Security and Medicare, and pays its half. That's [a6] FICA. [l1] But it doesn't withhold income tax. [box] They get a W-2 with a special box checked, [sc] and they deduct their expenses on Schedule C. [non] The second group goes the other way. They're statutory nonemployees, and there are only two. [b1] Licensed real estate agents, [b2] and direct sellers, who sell things [l7] in people's homes. [b3] They have to be paid [l2] by the sale, not by the hour, [l3] and a written contract has to say that they [l4] won't be treated as employees. [self] Then they're self-employed, [tr] even if the business trains them and tells them when to show up. This is the one place where the contract does matter.
+For a few kinds of work, you don't run the test at all, [cong] because Congress [ald] already decided. [first] The first group is called statutory employees, [four] and there are four. [a1] Full-time [lia] life insurance agents. [a2] Full-time [tsp] traveling salespeople, who take orders from businesses. [a3] Drivers who deliver food, laundry, or drinks [mlk] other than milk, on commission. [a4] And people who [whm] work at home, with your materials, and make things [l6] the way you want them. [own] They have to do the work themselves, [keep] and keep doing it, [mon] without much of their own money in it, apart from a car or a truck. [a5] For them, the business withholds Social Security and Medicare, and pays its half. That's [a6] FICA. [l1] But it doesn't withhold income tax. [box] They get a W-2 with a special box checked, [sc] and they deduct their expenses on Schedule C. [non] The second group goes the other way. They're statutory nonemployees, and there are only two. [b1] Licensed real estate agents, [b2] and direct sellers, who sell things [l7] in people's homes. [b3] They have to be paid [l2] by the sale, not by the hour, [l3] and a written contract has to say that they [l4] won't be treated as employees. [self] Then they're self-employed, [tr] even if the business trains them and tells them when to show up. This is the one place where [cdm] the contract does matter.
 
 ## What Grizzly has to do (duties)
 
@@ -323,11 +323,11 @@ buckets
 - @c For Owen, a contractor
   - @c1 Withhold __@t4 nothing__
   - @c2 Pay __@t5 no payroll tax__
-  - @c3 Report it on __@t6 Form 1099-NEC__, // from __@lim=yellow $2,000__ up
+  - @c3 Report it on __@t6 Form 1099-NEC__, // from __@lim $2,000__ up, not __@old=yellow $600__
 text @w Get it wrong, and Grizzly can owe __@omt the missed tax__, __@l5=yellow plus penalties and interest__
 ```
 
-That decides what Grizzly has to do. [e] For Mia, [e1] it withholds [t1] income tax and FICA. [e2] It pays [t2] its own share of FICA, and the FUTA. [e3] And after the year ends, she gets a [t3] Form W-2. [c] For Owen, [c1] it withholds [t4] nothing, [c2] and it pays [t5] no payroll tax. [c3] It just reports what it paid him, on [t6] Form {1099-NEC|ten ninety-nine N E C}, if that's [lim] $2,000 or more in 2026. It used to be $600, so watch for the old number. [w] And if Grizzly treats Mia like Owen? Then it can owe [omt] all the tax that it should've withheld and paid, with [l5] penalties and interest on top.
+That decides what Grizzly has to do. [e] For Mia, [e1] it withholds [t1] income tax and FICA. [e2] It pays [t2] its own share of FICA, and the FUTA. [e3] And after the year ends, she gets a [t3] Form W-2. [c] For Owen, [c1] it withholds [t4] nothing, [c2] and it pays [t5] no payroll tax. [c3] It just reports what it paid him, on [t6] Form {1099-NEC|ten ninety-nine N E C}, if that's [lim] $2,000 or more in 2026. It used to be [old] $600, so watch for the old number. [w] And if Grizzly treats Mia like Owen? Then it can owe [omt] all the tax that it should've withheld and paid, with [l5] penalties and interest on top.
 
 ## The whole thing on one screen (recap)
 
