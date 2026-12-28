@@ -52,6 +52,14 @@ statement Income statements ;; Year 2 | Panda Industries | Polar Inc.
 - (total) @s3 Gross profit | 1,000,000 | 1,000,000
 - @s4 Other expenses, with interest and tax | (800,000) | (800,000)
 - (double) @s5 Net income | __@s5b $200,000__ | __@s5c $200,000__
+--- @fm
+# Two margins compare it __@ti4 with sales__
+[left 38]
+image layer-cake 1:1 w=460
+[right]
+list plain
+- @fm1 __@fm1+0.3* Gross margin__ // Gross profit ÷ net sales
+- @fm2 __@fm2+0.3* Net margin__ // Net income ÷ net sales
 --- @dol
 # Look at __@ti3 one dollar of sales__
 stack max=100 Panda Industries: gross margin __@g1 50%__, net margin __@n1 10%__
@@ -64,7 +72,7 @@ stack max=100 Polar Inc.: gross margin __@g2 20%__, net margin __@n2 4%__
 - @n2 green 4 4 cents
 ```
 
-Panda Industries [p1] makes [p1b] guitars, by hand. Polar Inc. [p2] runs [p2b] supermarkets. [p3] This year, each one made [p3b] $200,000. So which one [ti1] is the better business? [is] They earn that money [ti2] in very different ways. [s1] Panda sold [s1b] $2,000,000 of guitars, and Polar sold [s1c] $5,000,000 of food. [s2] Take off what the goods cost, [s3] and the gross profit is $1,000,000 for both. [s4] The other expenses, with interest and tax, are the same, too, [s5] so each one is left with [s5b] [s5c] $200,000. [dol] Now look at [ti3] one dollar of sales. At Panda, the wood and the work cost 50 cents, so its gross margin is [g1] 50%. [o1] Everything else takes 40, and ten cents are left. That's a net margin of [n1] 10%. At Polar, the food takes 80 cents, so its gross margin is [g2] 20%. [o2] After everything else, only four cents are left, [n2] so its net margin is 4%.
+Panda Industries [p1] makes [p1b] guitars, by hand. Polar Inc. [p2] runs [p2b] supermarkets. [p3] This year, each one made [p3b] $200,000. So which one [ti1] is the better business? [is] They earn that money [ti2] in very different ways. [s1] Panda sold [s1b] $2,000,000 of guitars, and Polar sold [s1c] $5,000,000 of food. [s2] Take off what the goods cost, [s3] and the gross profit is $1,000,000 for both. [s4] The other expenses, with interest and tax, are the same, too, [s5] so each one is left with [s5b] [s5c] $200,000. [fm] To compare them, divide by [ti4] sales. [fm1] Gross margin is gross profit over net sales, [fm2] and net margin is net income over net sales. [dol] So look at [ti3] one dollar of sales. At Panda, the wood and the work cost 50 cents, so its gross margin is [g1] 50%. [o1] Everything else takes 40, and ten cents are left. That's a net margin of [n1] 10%. At Polar, the food takes 80 cents, so its gross margin is [g2] 20%. [o2] After everything else, only four cents are left, [n2] so its net margin is 4%.
 
 ## The same return on assets (assets)
 
@@ -123,9 +131,9 @@ So far, it's a tie. Now, who [ti1] paid for those assets? [a1] At Panda, [a1b] h
 # Return on equity __@ti1 has three parts__
 tree
 - @e0 Return on equity ;; Net income ÷ average equity
-  - @e1 __@e1b Net margin__ ;; How much it keeps
-  - @e2 __@e2b Asset turnover__ ;; How much it sells
-  - @e3 __@e3b* Equity multiplier__ ;; How much it owes
+  - @e1 __@e1b Net margin__ ;; Net income ÷ // net sales
+  - @e2 __@e2b Asset turnover__ ;; Net sales ÷ // average assets
+  - @e3 __@e3b* Equity multiplier__ ;; Average assets ÷ // average equity
 text @e4 Multiply them. This is __@e4b DuPont analysis__.
 --- @tw
 # The whole difference is __@ti2=yellow* what Polar Inc. owes__
@@ -151,7 +159,7 @@ table Panda Industries | Before | After
 - (total) @m4 Return on equity | ((@m4b=black 20%)) | ((@m4c 40%))
 ```
 
-Now for the owners. [e0] Return on equity [ti1] has three parts. [e1] [e1b] Net margin is how much the company keeps from each sale. [e2] [e2b] Asset turnover is how much it sells. [e3] And [e3b] the equity multiplier is how much of its assets somebody else paid for. [e4] Multiply the three, and you have the return. It's called [e4b] DuPont analysis. [tw] [f1] For Panda, that's 10%, times 1, [f1b] times 2, [f1c] or 20%. [f2] For Polar, it's 4%, times 2.5, [f2b] times 4, [f2c] or 40%. That's twice as much. But remember, [f3] the return on assets was [f3b] the same. So the whole difference is [ti2] what Polar owes. [bb] You can see it if Panda [ti3] borrows, too. [k1] Say that it borrows [k1b] $500,000, [k2] and buys back [k2b] its own shares. [k3] The guitars and the sales [k3b] don't change. [aft] [m1] The assets are the same, [m2] but the equity is [m2b] only half as big. [m3] So before the new interest, [m4] the return goes from [m4b] 20% to [m4c] 40%. And Panda didn't sell [ti4] one more guitar.
+Now for the owners. [e0] Return on equity [ti1] has three parts. [e1] [e1b] Net margin is how much the company keeps from each sale. [e2] [e2b] Asset turnover is how much it sells. [e3] And [e3b] the equity multiplier goes up with what it owes. [e4] Multiply the three, and you have the return. It's called [e4b] DuPont analysis. [tw] [f1] For Panda, that's 10%, times 1, [f1b] times 2, [f1c] or 20%. [f2] For Polar, it's 4%, times 2.5, [f2b] times 4, [f2c] or 40%. That's twice as much. But remember, [f3] the return on assets was [f3b] the same. So the whole difference is [ti2] what Polar owes. [bb] You can see it if Panda [ti3] borrows, too. [k1] Say that it borrows [k1b] $500,000, [k2] and buys back [k2b] its own shares. [k3] The guitars and the sales [k3b] don't change. [aft] [m1] The assets are the same, [m2] but the equity is [m2b] only half as big. [m3] So before the new interest, [m4] the return goes from [m4b] 20% to [m4c] 40%. And Panda didn't sell [ti4] one more guitar.
 
 ## Can it carry the debt (interest)
 
@@ -183,7 +191,7 @@ text @j3 EBIT is not __@j3b=yellow net income__
 --- @ebb
 # EBITDA adds back __@ti5 two more costs__
 bridge h=350 $
-- @ebb+0.3 (start) Net income | 200,000
+- @ebb+0.3 (start) Polar Inc.'s // net income | 200,000
 - @l5 Tax and // interest | +160,000
 - @l3 __@l3b Depreciation and // amortization__ | +40,000
 - @l6 (total) EBITDA | 400,000
@@ -197,7 +205,7 @@ stack max=4 Panda Industries: $600,000 of debt ÷ $400,000
 stack max=4 Polar Inc.: $1,200,000 of debt ÷ $400,000
 - @l2 gray 3 __@l2b=yellow 3.0__
 - (mark) @lm 3 Limit: 3.0
-text @l4 Debt ÷ EBITDA. Here, debt means only what __@l4b* it pays interest on__
+text @l4 Year-end debt ÷ EBITDA. Here, debt is only what __@l4b* it pays interest on__
 --- @risk
 # More return, __@ti6=yellow* and more risk__
 table | Panda Industries | Polar Inc.
@@ -206,7 +214,7 @@ table | Panda Industries | Polar Inc.
 - @n3 Debt-to-EBITDA | 1.5 | __@n3b=yellow 3.0__
 ```
 
-So is Polar the better one, with its 40%? Its owners get paid last, [ti1] after the interest. [h1] First come [h1b] the lenders, [h2] then [h2b] the government, [h3] and [h3b] the owners get what's left. [tie] So can each company pay [ti4] its interest? [i1] Start with net income, and add back [i2] the income tax [i3] and the interest. Polar owes more, so it pays more: [i3b] $90,000. [i4] That gives you EBIT, earnings before interest and taxes. [i4b] [i4c] Divide it by the interest, [i5] and you get times interest earned. Panda could pay its interest [i5b] ten times, and Polar [i5c] four. [bad] So what if a bad year [ti2] cuts EBIT in half? [j1] Then Panda is at [j1b] five, [j2] but Polar is at [j2b] two. [j3] On the exam, a common mistake is to divide [j3b] net income by the interest. [ebb] Lenders also use EBITDA, which adds back [ti5] two more costs. For Polar, start with net income, [l5] add the tax and the interest, and that's EBIT again. [l3] Then add [l3b] depreciation and amortization, [l6] and you have $400,000. [l7] It's [l7b] not a GAAP number, but it's close to the cash that a business earns. [l8] Panda's is $400,000, too, [l8b] so they're the same. [ebd] Now compare the debt with it. Lenders often [ti3] set a limit for that. [l4] And here, debt means only what [l4b] the company pays interest on at year-end. [l1] For Panda, debt to EBITDA is [l1b] 1.5. [l2] For Polar, it's [l2b] 3. [lm] So if the limit in its loan agreement is 3, it has no room to borrow more. [risk] So who's better? [n1] Polar's owners earn [n1b] twice as much, [n2] but it could pay its interest only [n2b] four times, [n3] and it owes [n3b] three years of EBITDA. More return, [ti6] and more risk.
+So is Polar the better one, with its 40%? Its owners get paid last, [ti1] after the interest. [h1] First come [h1b] the lenders, [h2] then [h2b] the government, [h3] and [h3b] the owners get what's left. [tie] So can each company pay [ti4] its interest? [i1] Start with net income, and add back [i2] the income tax [i3] and the interest. Polar owes more, so it pays more: [i3b] $90,000. [i4] That gives you EBIT, earnings before interest and taxes. [i4b] [i4c] Divide it by the interest, [i5] and you get times interest earned. Panda could pay its interest [i5b] ten times, and Polar [i5c] four. [bad] So what if a bad year [ti2] cuts EBIT in half? [j1] Then Panda is at [j1b] five, [j2] but Polar is at [j2b] two. [j3] On the exam, a common mistake is to divide [j3b] net income by the interest. [ebb] Lenders also use EBITDA, which adds back [ti5] two more costs. For Polar, start with net income, [l5] add the tax and the interest, and that's EBIT again. [l3] Then add [l3b] depreciation and amortization, [l6] and you have $400,000. [l7] It's [l7b] not a GAAP number, but it's close to the cash that operations earn before interest and tax. [l8] Panda has more depreciation, so its EBITDA is [l8b] the same. [ebd] Now compare the debt with it. Lenders often [ti3] set a limit for that. [l4] And here, debt means only what [l4b] the company pays interest on, including the part that's due within a year. [l1] For Panda, debt to EBITDA is [l1b] 1.5. [l2] For Polar, it's [l2b] 3. [lm] So if the limit in its loan agreement is 3, it has no room to borrow more. [risk] So who's better? [n1] Polar's owners earn [n1b] twice as much, [n2] but it could pay its interest only [n2b] four times, [n3] and it owes [n3b] three years of EBITDA. More return, [ti6] and more risk.
 
 ## When a ratio stops working (negative)
 
@@ -230,7 +238,7 @@ list plain
 - (x@w2) Debt-to-equity
 - (v@w3) Debt-to-assets: __@w3b about 1.27__
 text @w4 It still __@w4b* earned $2.5 billion__ that year
-small Rounded, from Starbucks' Form 10-K. We worked out the 1.27.
+small Rounded, from Starbucks' Form 10-K. // We worked out the 1.27.
 ```
 
 What if the owners' part gets smaller and smaller? Look at Starbucks. In September 2026, [q1] it had [q1b] $28.4 billion of assets, [q2] and [q2b] $36.1 billion of liabilities. [q3] So its equity was [ti1] below zero, by [q3b] about $7.7 billion. Those liabilities aren't all loans. They include [q4] store leases, for example. [use] But if you divide by a number below zero, the answer means nothing. So which ratios [ti2] still work? [w1] Not return on equity, [w2] and not debt-to-equity. [w3] But debt-to-assets does. We worked it out, and it's [w3b] about 1.27. Does that mean the company was losing money? No. [w4] It [w4b] earned about $2.5 billion that year.
@@ -262,7 +270,7 @@ buckets h=60
   - @x3 Both are added back
   - @x4 EBITDA: __@x4+0.3* $400,000__
 - @y1 Operating lease
-  - @y2 One __@y2b lease cost__, about $115,000 a year
+  - @y2 One __@y2b lease cost__, // about $115,000 a year
   - @y3 It is __@y3b=yellow not added back__
   - @y4 EBITDA: __@y4+0.3=yellow* $285,000__
 ```
@@ -278,7 +286,7 @@ image share-price 1:1 w=480
 [right]
 list plain
 - @z1 It earned __@z1b $2.00__ a share
-- @z5 $32 ÷ $2.00 = __@z5b* 16 times__
+- @z5 Price ÷ earnings per share // = $32 ÷ $2.00 = __@z5b* 16 times__
 - @z6 This is the price-to-earnings ratio, // or __@z6b P/E__
 --- @div
 # It paid out __@ti3 a part of its earnings__
@@ -306,7 +314,7 @@ list
 - (x@pp7) Common dividends // __@pp7b=yellow They go to the same owners__
 ```
 
-Last, some investors start with the price. One share of Polar [ti1] costs $32. [z1] It earned [z1b] $2 a share, [z5] so investors pay [z5b] 16 times its earnings. [z6] That's the price-to-earnings ratio, or [z6b] P/E. A high one usually means that they expect growth. [div] Polar also paid [ti3] a part of its earnings to them, [z2] a dividend of [z2b] 80 cents, [z7] and kept the rest. [z3] Compare that with the earnings, and the payout ratio is [z3b] 40%. [z4] Compare it with the price, and the dividend yield is [z4b] 2.5%. [pf] And if a company has preferred stock, [ti2] that's paid first. Say that $100,000 of Polar's equity were 8% preferred stock. [pp1] From net income, [pp2] take off [pp2b] $8,000 of preferred dividends, [pp3] and divide what's left [pp4] by the common equity, [pp4b] $400,000. [pp5] The return on common equity is [pp5b] 48%. [wh] So which dividends [ti4] come off? [pp6] The preferred ones, because [pp6b] they go to somebody else. [pp7] But not the common ones. [pp7b] They go to the same owners whose return you're measuring.
+Last, some investors start with the price. One share of Polar [ti1] costs $32. [z1] It earned [z1b] $2 a share, [z5] so investors pay [z5b] 16 times its earnings. [z6] That's the price-to-earnings ratio, or [z6b] P/E. A high one usually means that they expect growth. [div] Polar also paid [ti3] a part of its earnings to them, [z2] a dividend of [z2b] 80 cents, [z7] and kept the rest. [z3] Compare that with the earnings, and the payout ratio is [z3b] 40%. [z4] Compare it with the price, and the dividend yield is [z4b] 2.5%. [pf] And if a company has preferred stock, [ti2] that's paid first. Say that $100,000 of Polar's equity is 8% preferred stock. [pp1] From net income, [pp2] take off [pp2b] $8,000 of preferred dividends, [pp3] and divide what's left [pp4] by the common equity, [pp4b] $400,000. [pp5] The return on common equity is [pp5b] 48%. [wh] So which dividends [ti4] come off? [pp6] The preferred ones, because [pp6b] they go to somebody else. [pp7] But not the common ones. [pp7b] They go to the same owners whose return you're measuring.
 
 ## The whole thing on one screen (recap)
 
@@ -325,4 +333,4 @@ Here's the whole thing. [rr1] Net margin is [rr1b] [rr1c] what's left of each sa
 
 ## Where to go next (outro)
 
-So Polar earns twice as much for its owners, but on their assets, both companies earn the same 10%. [links] The full chapter is free on cpabear.com, along with practice questions. [next] The next video is the last one. We'll compare a budget with what really happened, and then use all of these ratios on one company. [date] See you there.
+So Polar earns twice as much for its owners, but on their assets, both companies earn the same 10%. [links] The full chapter is free on cpabear.com, along with practice questions. [next] The next video is the last one. We'll compare a budget with what really happened, and then use these ratios on one company. [date] See you there.

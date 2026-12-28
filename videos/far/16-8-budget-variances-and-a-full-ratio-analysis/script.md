@@ -92,14 +92,14 @@ You can draw that as a walk from the plan to the result. [b0] Start with the bud
 ## One cost that nobody planned (planned)
 
 ```screen
-# Netflix's income __@ti1 fell in one place__
+# Netflix's income __@ti1 fell short in one place__
 logo netflix
 bridge h=420 $
-- @w0 (start) Forecast | 3,625
-- @w1 Brazil, // about | __@w1b=yellow -619__
-- @w2 Everything // else, about | __@w2b +242__
-- @w3 (total) Actual | 3,248
-small Operating income, in millions, July to September 2025. "Everything else" is our own calculation.
+- @w0 (start) Forecast | 3.63
+- @w1 Brazil, // about | __@w1b=yellow -0.62__
+- @w2 Everything // else, about | __@w2b +0.24__
+- @w3 (total) Actual | 3.25
+small Operating income, in billions, from Netflix's letters. We worked out "everything else".
 --- @qt
 # Without it, Netflix __@ti2 would have beaten its forecast__
 logo netflix
@@ -111,7 +111,7 @@ small Netflix, letter to shareholders, October 21, 2025
 text @qt3 One total, __@qt4* two different stories__
 ```
 
-So what happened at Netflix? Do the same walk. [w0] Start with the forecast. [w1] There was a tax dispute in Brazil, and it cost [w1b] about $619 million. That wasn't in the forecast. [w2] Everything else together was [w2b] about $242 million better than planned. We worked that out. [w3] So Netflix's income [ti1] fell in one place, [qt] and Netflix says so itself. [qt1] Without this expense, it [ti2] [qt2] would have done better than its forecast for the operating margin. [qt3] One total hid [qt4] two very different stories, and the walk shows you both.
+So what happened at Netflix? Do the same walk. [w0] Start with the forecast. [w1] There was a tax dispute in Brazil, and it cost [w1b] about $620 million. That wasn't in the forecast. [w2] Everything else together was [w2b] about $240 million better than planned. We worked that out. [w3] So Netflix's income [ti1] fell short in one place, [qt] and Netflix says so itself. [qt1] Without this expense, it [ti2] [qt2] would have done better than its forecast for the operating margin. [qt3] One total hid [qt4] two very different stories, and the walk shows you both.
 
 ## More sales cost more (volume)
 
@@ -154,7 +154,7 @@ list plain
 - @y3 But only because // __@y3b=yellow it sold fewer umbrellas__
 ```
 
-Back to Grizzly. [pc1] Its sales were [pc1b] 10% over the budget, [pc2] but its cost of goods sold was [pc2b] about 19% over. So the costs went up [ti5] faster than the sales. [more] Now, is all of that $115,000 bad news? No, because more umbrellas [ti1] cost more to make. [c1] In the budget, the goods cost [c1b] 60 cents for each dollar of sales. [c2] Grizzly sold [c2b] $100,000 more than it planned, [c3] so you'd expect [c3b] $60,000 of extra cost. [sp] [d1] That part comes with [d1b] the extra sales, so about half of it [ti2] is normal. [d2] The other [d2b] $55,000 isn't, [d3] and that's [d3b] where you look for a reason. [gm] You can see it in the gross margin, too. [g1] The plan was [g1b] 40%, [g2] and Grizzly got [g2b] 35%, so each sale [ti3] left less. [g3] And 5% of the actual sales is that [g3b] $55,000 again. [dry] Now turn it around. [y1] Say that the summer is dry, and it sells only $900,000. [y2] Then the goods cost $540,000, and the variance is [y2b] $60,000, favorable. [ti4] Is that good? No. [y3] It's only because [y3b] it sold fewer umbrellas.
+Back to Grizzly. [pc1] Its sales were [pc1b] 10% over the budget, [pc2] but its cost of goods sold was [pc2b] about 19% over. So the costs went up [ti5] faster than the sales. [more] Now, is all of that $115,000 bad news? No, because more umbrellas [ti1] cost more to make. [c1] In the budget, the goods cost [c1b] 60 cents for each dollar of sales. [c2] Grizzly sold [c2b] $100,000 more than it planned, [c3] so you'd expect [c3b] $60,000 of extra cost. [sp] [d1] That part comes with [d1b] the extra sales, so about half of it [ti2] is normal. [d2] The other [d2b] $55,000 isn't, [d3] and that's [d3b] where you look for a reason. [gm] You can see it in the gross margin, too. [g1] The plan was [g1b] 40%, [g2] and Grizzly got [g2b] 35%, so each sale [ti3] left less profit. [g3] And 5% of the actual sales is that [g3b] $55,000 again. [dry] Now turn it around. [y1] Say that the summer is dry, and it sells only $900,000. [y2] Then the goods cost $540,000, and the variance is [y2b] $60,000, favorable. [ti4] Is that good? No. [y3] It's only because [y3b] it sold fewer umbrellas.
 
 ## What a variance can't tell you (careful)
 
@@ -200,8 +200,8 @@ statement Grizzly Inc. ;; December 31 | Year 2 | Year 1
 --- @qk
 # Now it needs __@ti2=yellow* to sell umbrellas first__
 table Grizzly Inc. | Year 1 | Year 2
-- @h1 Current ratio ;; $306,000 ÷ $170,000 | ((@h1b=black 2.00)) | ((@h1c 1.80))
-- @h2 Quick ratio ;; $140,000 ÷ $170,000 | ((@h2b=black 1.03)) | ((@h2c=yellow 0.82))
+- @h1 Current ratio ;; Year 2: $306,000 ÷ $170,000 | ((@h1b=black 2.00)) | ((@h1c 1.80))
+- @h2 Quick ratio ;; Year 2: $140,000 ÷ $170,000 | ((@h2b=black 1.03)) | ((@h2c=yellow 0.82))
 text @h3 The quick ratio leaves out __@h3b inventory and prepaid expenses__
 --- @inv
 # Its umbrellas __@ti3 wait longer__
@@ -233,30 +233,30 @@ columns h=420 lines=1
 --- @lv
 # Only one of the three __@ti2 changed__
 table Grizzly Inc. | Year 1 | Year 2
-- @l1 __@l6* Net margin__ ;; $88,000 ÷ $1,100,000 | ((@l1b=black 10%)) | ((@l1c=yellow 8%))
-- @l2 × Asset turnover ;; $1,100,000 ÷ $880,000 | 1.25 | __@l2b 1.25__
-- @l3 × Equity multiplier ;; $880,000 ÷ $440,000 | 2.0 | __@l3b 2.0__
+- @l1 __@l6* Net margin__ ;; Year 2: $88,000 ÷ $1,100,000 of net sales | ((@l1b=black 10%)) | ((@l1c=yellow 8%))
+- @l2 × Asset turnover ;; Year 2: $1,100,000 ÷ $880,000 of average assets | 1.25 | __@l2b 1.25__
+- @l3 × Equity multiplier ;; Year 2: $880,000 ÷ $440,000 of average equity | 2.0 | __@l3b 2.0__
 - (total) @l4 Return on equity | 25% | ((@l4b=black 20%))
 --- @ti
 # It can still __@ti3 pay its interest__
-stack max=10 Grizzly Inc., Year 1: times interest earned
+stack max=10 Grizzly Inc., Year 1: operating income ÷ interest
 - @m1 gray 9.3 __@m1b 9.3__
-stack max=10 Grizzly Inc., Year 2: $130,000 ÷ $20,000
+stack max=10 Year 2: $130,000 ÷ $20,000
 - @m2 green 6.5 __@m2b 6.5__
-- (mark) @m4 6 Limit: 6.0
+- (mark) @m4 6 At least 6.0
 text @m3 There is __@m3b=yellow less room__ for a bad year
 ```
 
-And what about its owners? [k1] Their return on equity [ti1] went down, [k1b] from 25% [k2] to [k2b] 20%. Three things make that number, so which one [lv] [ti2] changed? [l1] The net margin was [l1b] 10%, and now it's [l1c] 8%. [l2] The asset turnover is [l2b] the same, 1.25. [l3] And the equity multiplier is [l3b] the same, 2. [l4] So the return didn't go [l4b] to 20% because Grizzly sold too little, or because it owes too much. It fell because of [l6] the margin: each sale leaves less. [ti] Can it still [ti3] pay its interest? Yes. [m1] Last year, it could pay it [m1b] 9.3 times, [m2] and now it's [m2b] 6.5. But say that its loan sets [m4] a limit of 6. If its operating income falls by another $10,000, Grizzly is at the limit, so there's [m3] [m3b] much less room for a bad year.
+And what about its owners? [k1] Their return on equity [ti1] went down, [k1b] from 25% [k2] to [k2b] 20%. Three things make that number, so which one [lv] [ti2] changed? [l1] The net margin was [l1b] 10%, and now it's [l1c] 8%. [l2] The asset turnover is [l2b] the same, 1.25. [l3] And the equity multiplier is [l3b] the same, 2. [l4] So the return went down [l4b] to 20% for one reason, [l6] the margin: each sale leaves less. Its sales and its debt aren't the problem. [ti] Can it still [ti3] pay its interest? Yes. [m1] Last year, it could pay it [m1b] 9.3 times, [m2] and now it's [m2b] 6.5. But say that its loan asks for [m4] at least 6. If its operating income falls by another $10,000, Grizzly is down to 6, so there's [m3] [m3b] much less room for a bad year.
 
 ## What to tell the board (tell)
 
 ```screen
 # Now __@ti1 put the clues together__
 cards h=250
-- @p1 ![trend] __@p1b Margin__ ;; 35%, not 40%
+- @p1 ![trend] __@p1b Gross margin__ ;; 35%, not 40%
 - @p2 ![umbrella-stock] __@p2b Inventory__ ;; 73 days, not 61
-- @p3 ![signpost] __@p3b Turnover, multiplier__ ;; No change
+- @p3 ![signpost] __@p3b Asset turnover, // equity multiplier__ ;; No change
 --- @rp
 # Say __@ti2 what you know__
 doc Report to the board ;; Grizzly Inc., Year 2
@@ -288,7 +288,7 @@ image test-center 1:1 w=500
 list numbers
 - @v1 Work out __@v1b the number__
 - @v2 Say if it is __@v2b favorable__
-- @v3 Choose the reading __@v3b* that the numbers support__
+- @v3 Choose the explanation // __@v3b* that the numbers support__
 --- @ch
 # Which one do __@ti6 the numbers support__?
 list
@@ -297,7 +297,7 @@ list
 - (v@ch3) Each sale __@ch3b* left less than planned__
 ```
 
-The board wants to know what happened, so [ti1] put the clues together. [p1] The [p1b] gross margin is 35%, not 40. [p2] The [p2b] inventory waits 73 days, not 61. [p3] And [p3b] the turnover and the multiplier didn't change. [rp] In your report, say [ti2] what you know. [u1] Sales beat the budget by $100,000, [u2] but operating income was [u2b] $20,000 under it. [u3] The goods cost [u3b] $55,000 more than the extra sales explain. [u4] And umbrellas wait [u4b] about 12 days longer. [one] But why? Look at one umbrella. [o3] In the plan, it sells for $20, [o4] and costs $12, [o5] so $8 are left, [o6] or 40%. If the cost goes up [o4b] to $13, the margin is [o6b] 35%. And if the price goes down [o3b] to $18.50, it's [o6c] about 35%, too. Two different reasons [ti5] look the same. [dk] So in your report, say [ti3] what you don't know. [x1] Did Grizzly [x1b] lower its prices, [x2] or did cloth and work [x2b] cost more? [x3] The ratios [x3b] can't tell you that, so somebody has to ask. [ex] On the exam, [ti4] it works the same way. [v1] You work out [v1b] the number, [v2] you say if it's [v2b] favorable, [v3] and you choose the explanation [v3b] that the numbers support. [ch] For Grizzly, which one do [ti6] the numbers support? [ch1] Did the managers do [ch1b] a bad job? They may have, but no number here says so. [ch2] Did it [ch2b] borrow too much? No, the multiplier didn't change. [ch3] Each sale [ch3b] left less than planned. That one is right, because you can point to it.
+The board wants to know what happened, so [ti1] put the clues together. [p1] The [p1b] gross margin is 35%, not 40. [p2] The [p2b] inventory waits 73 days, not 61. [p3] And [p3b] the asset turnover and the equity multiplier didn't change. [rp] In your report, say [ti2] what you know. [u1] Sales beat the budget by $100,000, [u2] but operating income was [u2b] $20,000 under it. [u3] The goods cost [u3b] $55,000 more than the extra sales explain. [u4] And umbrellas wait [u4b] about 12 days longer. [one] But why? Look at one umbrella. [o3] In the plan, it sells for $20, [o4] and costs $12, [o5] so $8 are left, [o6] or 40%. If the cost goes up [o4b] to $13, the margin is [o6b] 35%. And if the price goes down [o3b] to $18.50, it's [o6c] about 35%, too. Two different reasons [ti5] look the same. [dk] So in your report, say [ti3] what you don't know. [x1] Did Grizzly [x1b] lower its prices, [x2] or did cloth and work [x2b] cost more? [x3] The ratios [x3b] can't tell you that, so somebody has to ask. [ex] On the exam, [ti4] it works the same way. [v1] You work out [v1b] the number, [v2] you say if it's [v2b] favorable, [v3] and you choose the explanation [v3b] that the numbers support. [ch] For Grizzly, which one do [ti6] the numbers support? [ch1] Did the managers do [ch1b] a bad job? They may have, but no number here says so. [ch2] Did it [ch2b] borrow too much? No, the multiplier didn't change. [ch3] Each sale [ch3b] left less than planned. That one is right, because you can point to it.
 
 ## The whole thing on one screen (recap)
 
@@ -316,4 +316,4 @@ Here's the whole thing. [z1] A variance is favorable [z1b] if it made [z1c] inco
 
 ## The end of the series (outro)
 
-And that's the last video in the FAR series. We started with debits and credits, and we've ended with a whole company on one page. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you do this for another company. Is there a topic that you're still not sure about? Go back to the list of videos, and watch that one again. Then do its chapter's questions and simulations. And when you're ready for your next section, it has its own videos, too. [date] Thank you for studying with us, and good luck on the exam.
+And that's the last video in the FAR series. We started with debits and credits, and we've ended with a whole company on one page. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you do this for another company. If there's a topic that you're still not sure about, go back to its video, and then do its questions. When you're ready for your next section, it has its own videos, too. [date] Thank you for studying with us, and good luck on the exam.

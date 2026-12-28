@@ -25,7 +25,7 @@ logo costco | @sig kay-jewelers
 columns h=420 lines=1
 - (legend) green Days in inventory, about
 - @cos1 Costco | ((@cos2=black 26))
-- @sig Signet, a jeweler | ((@sig2 172))
+- @sig Signet, which owns Kay | ((@sig2 172))
 small We worked these out from Costco's and Signet's Forms 10-K for fiscal 2026
 --- @why
 # A good number __@ti3* depends on the business__
@@ -35,7 +35,7 @@ cards h=290
 text @cmp Compare a company with __@cmp2* others like it__
 ```
 
-A ratio takes two numbers from a company's statements, and [ti1] compares them. The ones in this video ask two questions. [liq] [liq2] Liquidity ratios ask if a company can pay its bills. [act] [act2] Activity ratios ask how fast its money comes back. [cos] Here's one of those. How long do goods [ti2] wait before somebody buys them? We worked it out for two real companies. [cos1] At Costco, it's about [cos2] 26 days. [sig] At Signet, the company that owns the jewelry stores Kay, {Zales|Zails}, and Jared, it's about [sig2] 172. [why] Does that mean Signet is badly run? No. A good number [ti3] depends on the business. [fd] Food [fd2] can't wait, [dm] and diamonds [dm2] can. [cmp] So compare a company with [cmp2] others like it. [title] In this video, we'll check if one company [liquid push] can pay its bills. Then we'll count the days that its money is gone: [collect] first its customers, then [stock] its goods and its suppliers. We'll [cycle shorter] put those together, and finish with [plant] the rest of its assets, and [lifo] a choice that changes the ratios.
+A ratio takes two numbers from a company's statements, and [ti1] compares them. The ones in this video ask two questions. [liq] [liq2] Liquidity ratios ask if a company can pay its bills. [act] [act2] Activity ratios ask how fast its money comes back. [cos] For example, how long do goods [ti2] wait before somebody buys them? We worked it out for two real companies. [cos1] At Costco, it's about [cos2] 26 days. [sig] At Signet, the company that owns the jewelry stores Kay, {Zales|Zails}, and Jared, it's about [sig2] 172. [why] Does that mean Signet is badly run? No. A good number [ti3] depends on the business. [fd] Food [fd2] can't wait, [dm] and diamonds [dm2] can. [cmp] So compare a company with [cmp2] others like it. [title] In this video, we'll check if one company [liquid push] can pay its bills. Then we'll count the days that its money is gone: [collect] first its customers, then [stock] its goods and its suppliers. We'll [cycle shorter] put those together, and finish with [plant] the rest of its assets, and [lifo] a choice that changes the ratios.
 
 ## Three ratios, each one stricter (liquid)
 
@@ -66,11 +66,11 @@ eq @r1 Current ratio: $1,200,000 ÷ $600,000 | @r1n = ((@r1n+0.2 2.00))
 # But it __@ti6=yellow* has to sell the chairs first__
 svg h=560
 <text x="0" y="64" data-at="bar">Current ratio</text><text x="0" y="106" class="ax" data-at="bar">Everything</text>
-<bar x="460" y="22" width="820" class="gray" data-at="bar" /><text x="1330" y="76" data-at="bar+0.3">2.00</text>
+<bar x="460" y="22" width="820" class="gray" data-at="bar" /><text x="460" y="140" class="ax" data-at="bar">$1,200,000</text><text x="1330" y="76" data-at="bar+0.3">2.00</text>
 <text x="0" y="234" data-at="r2">Quick ratio</text><text x="0" y="276" class="ax" data-at="r2" hl="r2b">No inventory, no prepaids</text>
-<bar x="460" y="192" width="369" class="gray" data-at="r2" /><text x="1330" y="246" data-at="r2n" ring="r2n+0.2">0.90</text>
+<bar x="460" y="192" width="369" class="gray" data-at="r2" /><text x="460" y="310" class="ax" data-at="r2l">$540,000</text><text x="1330" y="246" data-at="r2n" ring="r2n+0.2">0.90</text>
 <text x="0" y="404" data-at="r3">Cash ratio</text><text x="0" y="446" class="ax" data-at="r3" hl="r3b">No receivables, either</text>
-<bar x="460" y="362" width="62" class="gray" data-at="r3" /><text x="1330" y="416" data-at="r3n" ring="r3n+0.2">0.15</text>
+<bar x="460" y="362" width="62" class="gray" data-at="r3" /><text x="460" y="480" class="ax" data-at="r3">$90,000</text><text x="1330" y="416" data-at="r3n" ring="r3n+0.2">0.15</text>
 <g data-at="bar+0.6"><path d="M870 0V500" fill="none" style="stroke:var(--text)" stroke-width="3" stroke-dasharray="10 9" /><text x="870" y="548" text-anchor="middle">Current liabilities, $600,000</text></g>
 --- @hi
 # Is higher __@ti3 always better__?
@@ -81,7 +81,7 @@ buckets h=230
   - @hi2 Money may sit there // and __@hi2b=yellow earn very little__
 ```
 
-Let's follow one company. Panda Industries makes bamboo chairs, and it sells them to shops. It [ti1] made money this year, [ni] [ni2] $220,000. [su] But its suppliers want to be paid, and [su2] it's short of cash. [has] So what does it have that it could [ti2] use? [c1] There's [c1b] $90,000 of cash and securities. [c2] Shops owe it [c2b] $450,000, net of the allowance. [c3] It has [c3b] $600,000 of inventory, [c4] and [c4b] $60,000 of prepaid expenses, such as insurance. [cur] Its current assets add up to [r0b] $1,200,000. [r0] Its current liabilities are [r0c] $600,000. [r1] Divide the two, and the current ratio is [r1n] 2.00. That's two dollars for every dollar of bills, so [ti5] it looks safe. [bar] But Panda [ti6] has to sell the chairs first, and prepaid insurance doesn't pay any bills. [r2] So the quick ratio [r2b] leaves both of them out, and it's [r2n] 0.90. Below one is a warning. Panda can't cover its bills unless it sells some chairs. [r3] The cash ratio is the strictest. It [r3b] leaves out the receivables, too, and it's only [r3n] 0.15. [hi] So is higher [ti3] always better? [lo1] If it's too low, [lo2] the company may [lo2b] not cover its bills. [hi1] But if it's very high, [hi2] money may sit there and [hi2b] earn very little.
+Panda Industries makes bamboo chairs, and it sells them to shops. It [ti1] made money this year, [ni] [ni2] $220,000. [su] But its suppliers want to be paid, and [su2] it's short of cash. [has] What could it [ti2] use to pay them? [c1] There's [c1b] $90,000 of cash and securities. [c2] Shops owe it [c2b] $450,000, net of the allowance. [c3] It has [c3b] $600,000 of inventory, [c4] and [c4b] $60,000 of prepaid expenses, such as insurance. [cur] Its current assets add up to [r0b] $1,200,000. [r0] Its current liabilities are [r0c] $600,000. [r1] Divide the two, and the current ratio is [r1n] 2.00. That's two dollars for every dollar of bills, so [ti5] it looks safe. [bar] But Panda [ti6] has to sell the chairs first, and prepaid insurance doesn't pay any bills. [r2] So the quick ratio [r2b] leaves both of them out. It counts only [r2l] $540,000, so it's [r2n] 0.90. Below one is a warning. Panda can't cover its bills unless it sells some chairs. [r3] The cash ratio is the strictest. It [r3b] leaves out the receivables, too, and it's only [r3n] 0.15. [hi] So is higher [ti3] always better? [lo1] If it's too low, [lo2] the company may [lo2b] not cover its bills. [hi1] But if it's very high, [hi2] money may sit there and [hi2b] earn very little.
 
 ## A ratio that one payment can raise (push)
 
@@ -113,7 +113,7 @@ stack max=600 Current liabilities __@x0* at year-end__: $600,000
 eq @x3 Operating cash flow ratio: | @x3 $300,000 ÷ $600,000 | @x4 = ((@x4+0.2 0.50))
 ```
 
-The exam likes this one. On December 31, Panda [ti1] pays its suppliers [p0] some of what it owes them, [p0b] $60,000. [p6] What does that do to [p6b] the current ratio? [pay] [p1] Current assets go down [p1b] by $60,000, [p2] and current liabilities do, too, [p2b] by the same amount. [p5] Working capital is the first minus the second, so it's [p5b] still $600,000. [p3] But the ratio was [p3b] 2.00, and now it's $1,140,000 over $540,000, or [p4] about 2.11. [ti4] It went up. [bel] That's because it [b1] started above one. [b1b] Take the same amount off both sides, and it rises. [b2] Say that Panda had only half a million of current assets. Then the ratio starts [b2b] at 0.83, and the same payment takes it to [b2c] 0.81. [ti2] It goes the other way, [b2d] down. [b3] And borrowing cash for a few months [b3b] does the reverse. [ocf] So one payment can move a balance. Another ratio looks at [ti3] the cash that came in during the year. [x1] Panda's operations brought in [x1b] $300,000. [x3] Divide that by its current liabilities [x0] at year-end, not the average, [x4] and you get 0.50. [x2] A whole year of cash leaves half of the bills [x2b] not covered.
+The exam likes this one. On December 31, Panda [ti1] pays its suppliers [p0] some of what it owes them, [p0b] $60,000. [p6] What does that do to [p6b] the current ratio? [pay] [p1] Current assets go down [p1b] by $60,000, [p2] and current liabilities do, too, [p2b] by the same amount. [p5] Working capital is the first minus the second, so it's [p5b] still $600,000. [p3] But the ratio was [p3b] 2.00, and now it's $1,140,000 over $540,000, or [p4] about 2.11. [ti4] It went up. [bel] That's because it [b1] started above one. [b1b] Take the same amount off both sides, and it rises. [b2] Say that Panda had only half a million of current assets. Then the ratio starts [b2b] at 0.83, and the same payment takes it to [b2c] 0.81. [ti2] It goes the other way, [b2d] down. [b3] And borrowing cash for a few months [b3b] does the reverse. [ocf] Another ratio looks at [ti3] the cash that came in during the year. [x1] Panda's operations brought in [x1b] $300,000. [x3] Divide that by its current liabilities [x0] at year-end, not the average, [x4] and you get 0.50. [x2] A whole year of cash leaves half of the bills [x2b] not covered.
 
 ## How long customers take to pay (collect)
 
@@ -132,6 +132,7 @@ blocks 40 ;; $10,000 for each day | 40 days
 - @d1+0.5 green 40
 eq @d2 $400,000 ÷ $10,000 a day | @d3 = ((@d3+0.2 40 days))
 text @d4 __@d4b* Days sales outstanding__, or DSO
+text @d5 If it goes up, shops are __@d5b=yellow paying more slowly__
 --- @turn
 # Turnover __@ti3 gets you there, too__
 table | Panda Industries | Result
@@ -149,7 +150,7 @@ text @o4 Sales come __@o4b* all year__, and a balance is __@o4c* only one day__
 text @o5 Use the average, __@o5b* unless the question gives you something else__
 ```
 
-Why is Panda short of cash? Start with its customers. The shops take the chairs now, and [ti1] pay later. [s1] Panda sold [s1b] $3,650,000 on credit this year. [s2] Divide by 365, and that's [s2b] $10,000 a day. [s3] On average, the shops owed it [s3b] $400,000. [d1] [d2] At $10,000 a day, that's [ti2] [d3] 40 days of sales that haven't been paid for. [d4] It's called [d4b] days sales outstanding, or DSO. [turn] Turnover [ti3] gets you there, too. [t1] For [t1b] receivable turnover, divide net credit sales by the average net receivables. [t2] The shops pay a little over nine times a year. [t3] For [t3b] the days, divide 365 by that, [t4] and it's 40 again. [cr] Cash sales [cr2] stay out, because nobody ever owed that money. [avg] And why [ti4] the average? [o1] On January 1, the shops owed $350,000, [o2] and on December 31, $450,000. [o4] Sales come in [o4b] all year, but a balance is [o4c] only one day. [o3] So [o5] to compare the two, use the average, $400,000, [o5b] unless the question gives you something else.
+Why is Panda short of cash? Start with its customers. The shops take the chairs now, and [ti1] pay later. [s1] Panda sold [s1b] $3,650,000 on credit this year. [s2] Divide by 365, and that's [s2b] $10,000 a day. [s3] On average, the shops owed it [s3b] $400,000. [d1] [d2] At $10,000 a day, that's [ti2] [d3] 40 days of sales that haven't been paid for. [d4] It's called [d4b] days sales outstanding, or DSO. [d5] If it goes up, the shops are [d5b] paying more slowly. [turn] Turnover [ti3] gets you there, too. [t1] For [t1b] receivable turnover, divide net credit sales by the average net receivables. [t2] The shops pay a little over nine times a year. [t3] For [t3b] the days, divide 365 by that, [t4] and it's 40 again. [cr] Cash sales [cr2] stay out, unless net sales are all that a question gives you. [avg] And why [ti4] the average? [o1] On January 1, the shops owed $350,000, [o2] and on December 31, $450,000. [o4] Sales come in [o4b] all year, but a balance is [o4c] only one day. [o3] So [o5] to compare the two, use the average, $400,000, [o5b] unless the question gives you something else.
 
 ## How long the goods wait (stock)
 
@@ -168,13 +169,13 @@ columns h=300 $ lines=1
 - @i0 gray December 31 | 600000
 - @i1 green Average | ((@i1b 540000))
 eq @i2 $540,000 ÷ $6,000 a day | @i2b = ((@i2b+0.2 90 days))
-text @i3 __@i3b* Inventory turnover__: __@i3c about 4 times__ a year
+text @i3 __@i3b* Inventory turnover__: cost of goods sold ÷ average inventory // = __@i3c about 4 times__ a year. If it falls, goods may __@i4=yellow be getting old__
 --- @trap
 # Don't divide by __@ti2=yellow* sales__
 table Average inventory, $540,000 | In one day | Days
 - @w1 Cost, over __@w1b cost__ | $6,000 | ((@w1c 90))
 - @w2 Cost, over __@w2b=yellow selling price__ | $10,000 | ((@w2c=black 54))
-text @w3 The second one makes the chairs // look __@w3b=yellow faster than they are__
+text @w3 With the second one, the chairs seem // to __@w3b=yellow sell faster than they do__
 --- @sup
 # How long do __@ti3 its suppliers__ wait?
 [left 38]
@@ -193,7 +194,7 @@ table | The balance | Divided by
 text @g4 The exam may call some of these __@g4b* liquidity ratios__, too
 ```
 
-Now the goods. How long do the chairs wait before a shop buys them? It works the same way, but goods are counted [ti1] at cost. [c1] Panda's cost of goods sold was [c1b] $2,190,000. [c2] That's [c2b] $6,000 a day. [inv] Inventory went from $480,000 [i0] to $600,000, [i1] so the average is [i1b] $540,000. [i2] At $6,000 a day, the chairs [ti4] wait [i2b] 90 days. [i3] [i3b] Inventory turnover is the cost of goods sold over the average inventory, [i3c] about four times a year. [trap] Be careful not to divide by [ti2] sales here. [w1] Inventory is on the books at cost, so compare it with [w1b] cost, and you get [w1c] 90. [w2] If you compare it with [w2b] the selling price, you get [w2c] 54. [w3] That makes the chairs look [w3b] faster than they are. [sup] And [ti3] its suppliers wait, too. [p0] That's [p0b] days payables outstanding, or DPO. [p1] Panda owes them $180,000 [p1b] at the end of the year. [p2] At $6,000 a day, that's [p2b] 30 days. [bal] So [ti5] which balance do you use? [g1] For customers, average receivables, over [g1b] sales a day. [g2] For the goods, average inventory, over [g2b] cost a day. [g3] But for suppliers, it's [g3b] the ending payables, unless a question gives you the average. [g4] And the exam may call some of these [g4b] liquidity ratios, too.
+Now, how long do the chairs wait for a buyer? It works the same way, but goods are counted [ti1] at cost. [c1] Panda's cost of goods sold was [c1b] $2,190,000. [c2] That's [c2b] $6,000 a day. [inv] Inventory went from $480,000 [i0] to $600,000, [i1] so the average is [i1b] $540,000. [i2] At $6,000 a day, the chairs [ti4] wait [i2b] 90 days. [i3] [i3b] Inventory turnover is the cost of goods sold over the average inventory, [i3c] about four times a year. If that falls, some goods may [i4] be getting old. [trap] Be careful not to divide by [ti2] sales here. [w1] Inventory is on the books at cost, so compare it with [w1b] cost, and you get [w1c] 90. [w2] If you compare it with [w2b] the selling price, you get [w2c] 54. [w3] Then the chairs seem to [w3b] sell faster than they do. [sup] And [ti3] its suppliers wait, too. [p0] That's [p0b] days payables outstanding, or DPO. [p1] Panda owes them $180,000 [p1b] at the end of the year. [p2] At $6,000 a day, that's [p2b] 30 days. [bal] So [ti5] which balance do you use? [g1] For customers, average receivables, over [g1b] sales a day. [g2] For the goods, average inventory, over [g2b] cost a day. [g3] But for suppliers, it's [g3b] the ending payables, unless a question gives you the average. [g4] And the exam may call some of these [g4b] liquidity ratios, too.
 
 ## The days its cash is gone (cycle)
 
@@ -256,11 +257,11 @@ timeline 0..125 pad=150
 - @a3 125 About day 125 ;; Pays
 - @a4 span green 69..125 It has the cash
 eq @a5 Cash conversion cycle: | @a5 about ((@a6 minus 56 days))
-text @a7 Its payables __@a7b=yellow include more than goods__, so 125 is too high
+text @a7 Its payables __@a7b=yellow include more than goods__, so 125 is __@a8=yellow too high__
 small We worked it out from Amazon's Form 10-K for 2025
 ```
 
-Here are four things Panda could do. Which one [ti1] would help? [o1] It could give the shops 60 days to pay. [o1n] That's longer. [o2] It could keep more chairs, to be safe. [o2n] Longer, too. [o3] It could pay its suppliers early, to get a discount. The discount may be worth it, but the cash leaves sooner, [o3n] so the cycle is longer. [o4] Or it could take 45 days to pay them, not 30. [o4n] That one makes it shorter. [o5] But if it pays too late, its suppliers [o5b] may not like it. [amz] Now look at Amazon. It [ti2] collects before it pays. [q1] Its annual report says that it wants to collect from customers [q2] before its payments to vendors and [q3] sellers are due. [neg] We worked out the days from its 2025 statements. [a0] Say that the goods come in on day 0. [a1] They sell on about day 37, [a2] and the customer's money is there by about day 69. [a3] But the bill isn't paid until about day 125. [a4] So Amazon has the cash first, [a5] and its cycle is about [a6] minus 56 days. That's [ti3] below zero. [a7] Its payables [a7b] include more than goods, so 125 is too high. It's the minus sign that matters.
+Panda could do four things. Which one [ti1] would help? [o1] It could give the shops 60 days to pay. They may buy more, [o1n] but the cycle is longer. [o2] It could keep more chairs, to be safe. [o2n] Longer, too. [o3] It could pay its suppliers early, to get a discount. That may be worth it, but the cash leaves sooner, [o3n] so it's longer. [o4] Or it could take 45 days to pay them, not 30. [o4n] That one makes it shorter. [o5] But if it pays too late, its suppliers [o5b] may not like it. [amz] Now look at Amazon. It [ti2] collects before it pays. [q1] Its annual report says that it wants to collect from customers [q2] before its payments to vendors and [q3] sellers are due. [neg] We worked out the days from its 2025 statements. [a0] Say that the goods come in on day 0. [a1] They sell on about day 37, [a2] and the customer's money is there by about day 69. [a3] But the bill isn't paid until about day 125. [a4] So Amazon has the cash first, [a5] and its cycle is about [a6] minus 56 days. That's [ti3] below zero. [a7] Its payables [a7b] include more than goods, so 125 is [a8] too high. It's the minus sign that matters.
 
 ## How hard the other assets work (plant)
 
@@ -286,7 +287,7 @@ list plain
 - @u5 If it is low, // __@u5b=yellow some machines may not be used__
 ```
 
-Turnover works for [ti1] all of a company's assets, too. [v1] Total asset turnover asks how much a company sells for each dollar of assets. [v2] So this time, use [v2b] sales. [v3] Panda's assets were $1,825,000 on average, [v4] and it sold two dollars of chairs for each dollar of them. [u0] [u1] Fixed asset turnover does that with [ti2] [u2] only the property and equipment. [u3] Panda has an average of $730,000 of those, so it's [u4] five. [u5] If that number is low, the company may have machines [u5b] that nobody is using.
+Turnover works for [ti1] all of a company's assets, too. [v1] Total asset turnover asks how much it sells for each dollar of them. [v2] So this time, use [v2b] sales. [v3] Panda's assets were $1,825,000 on average, [v4] and it sold two dollars of chairs for each dollar of them. [u0] [u1] Fixed asset turnover does that with [ti2] [u2] only the property and equipment. [u3] Panda has an average of $730,000 of those, so it's [u4] five. [u5] If that number is low, the company may have machines [u5b] that nobody is using.
 
 ## When the inventory method differs (lifo)
 
@@ -322,7 +323,7 @@ list plain
 - @z3 Before you compare two companies, // __@z3b* check the method__
 ```
 
-One more thing can change a ratio, even if the business is the same. Say that bamboo [l1] [ti4] costs more [l2] every month. [l3] LIFO treats the newest load as [l3b] the first one sold, so what's left [l1b] in inventory is January's. [look] That means [ti1] old costs in inventory, and new ones in cost of goods sold. [m1] So cost of goods sold is [m1b] higher, [m2] and inventory is [m2b] lower. [m3] Turnover divides one by the other, so it looks [m3b] higher, [m4] and the current ratio looks [m4b] lower. [bear] To compare a LIFO company with the others, [ti2] go back to FIFO. Bear Co. makes chairs, too. [n3] On LIFO, its turnover is [n3b] 6. [n0] Its LIFO reserve, the difference between the two methods, went from [n0b] $40,000 to [n0c] $60,000. [n1] For cost of goods sold, [n1b] subtract [n1c] the increase, $20,000, [n1d] [n2] and for the average inventory, [n2b] add [n2c] the average reserve, $50,000. [n2d] [n3c] Now it's [n3d] 4. So Bear isn't selling faster. It only counts differently. [cst] Remember Costco? It [ti3] uses LIFO in the United States. [z1] On FIFO, its inventory [z1b] could look larger, [z2] and its 26 days [z2b] could look longer. [z3] So before you compare two companies, [z3b] check the method.
+One more thing can change a ratio, even if the business is the same. Say that bamboo [l1] [ti4] costs more [l2] every month. [l3] LIFO treats the newest load as [l3b] the first one sold, so what's left [l1b] in inventory is January's. [look] So LIFO leaves [ti1] old costs in inventory. [m1] Cost of goods sold is [m1b] higher, [m2] and inventory is [m2b] lower. [m3] Turnover divides one by the other, so it looks [m3b] higher, [m4] and the current ratio looks [m4b] lower. [bear] To compare a LIFO company with the others, [ti2] go back to FIFO. Bear Co. makes chairs, too. [n3] On LIFO, its turnover is [n3b] 6. [n0] Its LIFO reserve, the difference in inventory between the two methods, went from [n0b] $40,000 to [n0c] $60,000. [n1] For cost of goods sold, [n1b] subtract [n1c] the increase, $20,000, [n1d] [n2] and for the average inventory, [n2b] add [n2c] the average reserve, $50,000. [n2d] [n3c] Now it's [n3d] 4. So Bear isn't selling faster. It only counts differently. [cst] Remember Costco? It [ti3] uses LIFO in the United States. [z1] On FIFO, its inventory [z1b] could look larger, [z2] and its 26 days [z2b] could look longer. [z3] So before you compare two companies, [z3b] check the method.
 
 ## The whole thing on one screen (recap)
 
