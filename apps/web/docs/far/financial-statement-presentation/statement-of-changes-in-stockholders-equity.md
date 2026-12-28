@@ -40,6 +40,25 @@ The share and dollar columns can move independently. A stock split changes the n
 
 Bear Co. begins the year with 50,000 shares issued and outstanding. It splits its stock two for one in March (100,000 shares), issues 10,000 shares for cash in June (110,000 shares), and buys 4,000 shares of treasury stock in October. At year-end, 110,000 shares are issued and 106,000 are outstanding, and the share column shows each change on the same row as its dollar amounts.
 
+```drawing
+# Bear's shares outstanding, from January to December
+text: A running total of shares. Bear starts with 50,000. The two-for-one split in March adds 50,000, which makes 100,000. The issuance in June adds 10,000, which makes 110,000. The treasury stock bought in October takes away 4,000, so 106,000 are outstanding at December 31.
+slide: far/2.5/shares
+bridge h=380
+- (start) January 1 | 50000
+- Split // in March | +50000
+- Issued // in June | +10000
+- Bought back // in October | -4000
+- (total) December 31 | 106000
+[phone]
+columns h=340
+- (legend) gray Shares outstanding after each change
+- Jan. 1 | 50000
+- March | 100000
+- June | 110000
+- Oct. | 106000
+```
+
 <MultipleChoice id="MCQ-FAR-00132">
 
 At January 1, Year 2, Kodiak Corp. had 80,000 shares of \$1 par common stock issued, of which 5,000 were held in treasury. During Year 2, Kodiak had the following transactions in its common stock:
@@ -94,6 +113,21 @@ Most transactions affect one or two columns, and knowing which ones is most of t
 
 Two timing points cause many errors. Retained earnings is reduced when a dividend is **declared**, not when it is paid; payment only affects cash and dividends payable. And a prior period adjustment changes the **beginning** balance of retained earnings, net of tax, rather than flowing through current-period net income. The journal entries for all of these transactions are in the stockholders' equity chapter.
 
+Suppose that Grizzly Inc. declares a \$60,000 cash dividend on December 10, Year 2, and pays it on January 15, Year 3. The Year 2 statement shows the whole \$60,000, although no cash has left yet:
+
+```drawing
+# The declaration counts, not the payment
+text: A timeline. On December 10, Year 2, Grizzly declares the dividend, and retained earnings falls. Year-end is December 31. On January 15, Year 3, it pays, and cash falls. The Year 2 statement of changes in equity shows a $60,000 decrease. The Year 2 statement of cash flows shows nothing yet.
+slide: far/2.5/dividends
+timeline 0..52 pad=170
+- 8 w=460 Declared, December 10 ;; Retained earnings falls
+- 29 ^ December 31 ;; Year-end
+- 44 w=460 Paid, January 15 ;; Cash falls
+buckets
+- Changes in equity, Year 2 ;; __A $60,000 decrease__
+- Cash flows, Year 2 ;; Nothing yet
+```
+
 <MultipleChoice id="MCQ-FAR-00133">
 
 On June 1, Year 2, when its \$1 par common stock had a market price of \$25 per share, Bear Co. declared and distributed a 5% stock dividend on its 100,000 outstanding shares. What was the effect of the stock dividend on Bear's retained earnings and on its total stockholders' equity, respectively?
@@ -116,6 +150,15 @@ A 5% stock dividend is a small stock dividend, recorded at fair value: 5,000 new
 Several transactions move amounts between columns without changing total equity, and one that looks similar does change it. Converting **preferred stock** into common stock moves the preferred stock's carrying amount, its par value plus any APIC from issuing it, into the common stock and APIC columns, so total equity is unchanged. **Retiring treasury stock** removes the shares' cost from the treasury stock column and takes the same amount out of common stock at par and out of APIC or retained earnings for the rest, so again the total does not move. Converting **bonds** into common stock is different, because a liability becomes equity. When bonds convert on their original terms, their carrying amount, including any unamortized discount or premium, is credited to common stock and APIC, no gain or loss is recognized, and total equity rises by that carrying amount. Neither conversion appears in the statement of cash flows; both are disclosed as noncash financing activities.
 
 Grizzly Inc. converts bonds with a face amount of \$200,000 and an unamortized discount of \$6,000 into 8,000 shares of \$1 par common stock. Its common stock column rises by \$8,000 and its APIC column by \$186,000, so total equity increases by \$194,000. If Grizzly instead converted preferred stock carried at \$194,000 into the same shares, the same \$194,000 would move into common stock and APIC, but the preferred stock column would fall by the same amount, leaving total equity unchanged.
+
+```drawing
+# Only one of these conversions adds to total equity
+text: Two pictures. When preferred stock becomes common stock, $194,000 moves within equity, and the total stays the same. When bonds become common stock, a debt of $194,000 becomes equity, and the total goes up.
+slide: far/2.5/swaps
+cards h=220
+- ![equal-shares] $194,000 of preferred stock // becomes common ;; Total equity stays the same
+- ![bond] $194,000 of bonds // becomes common ;; __Total equity goes up__
+```
 
 <MultipleChoice id="MCQ-FAR-00134">
 
@@ -172,6 +215,38 @@ Grizzly Inc. reports the following for the year:
 | **Dec. 31 balance** | **\$100,000** | **\$30,000** | **\$345,000** | **\$557,000** | **\$14,000** | **(\$40,000)** | **\$1,006,000** |
 
 Each column foots to the ending balance on the balance sheet, and the Total column must equal both the sum of the ending balances across the bottom row and the beginning total plus every row. Checking both directions is the fastest way to catch a posting error.
+
+The Total column also tells the story of the year. Grizzly's equity rose by \$203,000, almost all of it from what the company earned, because the \$73,000 of dividends and treasury stock nearly equaled the \$75,000 that the new shares brought in:
+
+```drawing
+# What raised Grizzly's equity
+text: A running total of Grizzly's total equity. It starts at $803,000. Net income and OCI add $201,000, and new common stock adds $75,000. Dividends of $48,000 and treasury stock of $25,000 take away $73,000. It ends at $1,006,000.
+slide: far/2.5/foot
+bridge h=400 min=700000 $
+- (start) January 1 | 803000
+- Net income // and OCI | +201000
+- Stock // issued | +75000
+- Dividends and // treasury stock | -73000
+- (total) December 31 | 1006000
+[phone]
+stack max=1006000 January 1
+- gray 803000 $803,000 ;; Total equity
+stack max=1006000 December 31
+- gray 805000 $805,000 ;; After the owners' transactions: // $803,000 + $75,000 - $73,000
+- green 201000 $201,000 ;; Net income and OCI
+```
+
+A real company can earn a great deal and add little to its equity. In fiscal 2026, Ralph Lauren earned \$941 million, but its equity rose by only about \$253 million, to \$2.84 billion. It added \$627 million to treasury stock, including shares withheld for its employees' taxes, and it declared \$221 million of dividends, while stock-based compensation and OCI added about \$160 million ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1037038/000162828026037074/R8.htm)). By our arithmetic, the shares and the dividends together took about 90 cents of every dollar that it earned:
+
+```drawing
+# What Ralph Lauren did with its net income, fiscal 2026
+text: A bar of net income of $941 million in three parts. $627 million went to buying back shares, $221 million to dividends, and the last $93 million stayed in the company.
+slide: far/2.5/real/2
+stack max=941 Net income: $941 million
+- green 627 $627 million ;; Shares bought back
+- dark 221 $221 million ;; Dividends declared
+- (hatch) 93 $93 million ;; Left over
+```
 
 <MultipleChoice id="MCQ-FAR-00136">
 
@@ -253,6 +328,19 @@ The stock split changes only the par value and the number of shares, so it has n
 Two kinds of change usually explain an adjusted opening balance of retained earnings: correcting an error in statements already issued (a prior period adjustment) and changing to a new accounting principle, which is generally applied retrospectively. A third, a change in reporting entity, is rarer: every period presented is restated for the new group of companies, opening balances included. A change in accounting estimate, such as a new useful life or a revised warranty rate, never adjusts an opening balance; it is accounted for prospectively, in the net income of the current and future periods. A change in depreciation method is treated the same way, as a change in estimate effected by a change in principle.
 
 When the statements are comparative, the adjustment is made to the opening balance of the **earliest period presented**, for the effect on all the periods before it. The effect on each period presented is corrected within that period, by restating its net income, so no second adjustment appears at the start of the later year. Suppose Kodiak Corp. presents Year 2 and Year 3 statements and discovers in Year 3 that it understated depreciation by \$40,000 in Year 1 and by \$20,000 in Year 2; its tax rate is 25%. Its retained earnings column shows a \$30,000 reduction (\$40,000 × 75%) of the January 1, Year 2, balance, and Year 2 net income is restated down by \$15,000. The January 1, Year 3, balance is simply the restated December 31, Year 2, balance. Had Kodiak presented Year 3 alone, its opening adjustment would have been \$45,000, the cumulative effect of both years.
+
+```drawing
+# When Year 2 and Year 3 are shown, only one opening balance is adjusted
+text: A timeline of three years. Year 1, with its $40,000 error, is not shown in the statements, so the January 1, Year 2, balance falls by $30,000. Year 2 is shown, so its net income falls by $15,000. The January 1, Year 3, balance needs no adjustment of its own.
+slide: far/2.5/fix/3
+timeline 0..36 pad=0
+- year gray 0..12 Year 1: not shown
+- year green 12..24 Year 2
+- year green 24..36 Year 3
+- 12 w=560 January 1, Year 2 ;; Opening balance: down $30,000
+- 18 ^ w=460 Year 2 net income ;; Down $15,000
+- 24 w=420 January 1, Year 3 ;; No second adjustment
+```
 
 <MultipleChoice id="MCQ-FAR-00138">
 

@@ -36,9 +36,22 @@ OCI includes gains and losses that U.S. generally accepted accounting principles
 
 **Foreign currency translation adjustments.** When a foreign subsidiary's statements are **translated** from its functional currency into the parent's reporting currency, the resulting translation adjustment goes to OCI. Do not confuse translation with **remeasurement**, which is used when the subsidiary's functional currency is the parent's currency, or with foreign currency **transaction** gains and losses on receivables and payables. Both of those go to net income.
 
+Translation can swing a long way in both directions. Coca-Cola does business around the world and reports in dollars. In 2024, translation adjustments took away \$2.9 billion, and in 2025 they gave back \$2.9 billion, both net of tax. Neither amount is in its consolidated net income, which was \$10.6 billion in 2024 and \$13.1 billion in 2025. Both are in OCI ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R4.htm)).
+
 **Instrument-specific credit risk.** When an entity elects the **fair value option** for a financial liability, the part of the change in fair value caused by a change in its own credit risk is reported in OCI rather than net income (ASC 825).
 
 Just as important is what is **not** in OCI. Equity securities with readily determinable fair values are measured at fair value through **net income** under ASC 321, so their fair value changes never touch OCI. Unrealized gains and losses on trading debt securities also go to net income.
+
+```drawing
+# Of these four changes, two go to OCI
+text: Four pictures. A rise in the price of stock that a company holds goes to net income. A rise in the price of an AFS bond goes to OCI. A change in the dollar cost of a bill to pay in yen goes to net income. The translation of a French subsidiary's books goes to OCI.
+slide: far/2.4/fool/2
+cards h=200
+- ![shares] Stock goes up ;; Net income
+- ![bond] AFS bond goes up ;; __OCI__
+- ![invoice] A bill in yen changes ;; Net income
+- ![french-ski-shop] A French subsidiary // is translated ;; __OCI__
+```
 
 <MultipleChoice id="MCQ-FAR-00068">
 
@@ -97,6 +110,15 @@ OCI items have tax effects, just like items in net income. At a 25% rate, Bear a
 ```journal
 Dr. OCI (tax effect)[oci]          3,750
     Cr. Deferred tax liability[l]      3,750
+```
+
+```drawing
+# A quarter of the gain is deferred tax
+text: A bar of the $15,000 unrealized gain in two parts. $11,250 is added to equity, and $3,750 is a deferred tax liability.
+slide: far/2.4/bond/2
+stack max=15000 Bear's $15,000 unrealized gain
+- green 11250 $11,250 ;; Added to equity, in AOCI
+- (hatch) 3750 $3,750 ;; Deferred tax liability
 ```
 
 <MultipleChoice id="MCQ-FAR-00070">
@@ -162,7 +184,34 @@ Grizzly records equity in earnings of 25% × \$400,000 = \$100,000 in net income
 
 ## Accumulated Other Comprehensive Income {/* #accumulated-other-comprehensive-income */}
 
-Each period's OCI flows into **accumulated other comprehensive income (AOCI)**, a separate component of stockholders' equity, in the same way that net income flows into retained earnings. AOCI decreases when items are reclassified into net income. Companies track AOCI by component, and the notes show a rollforward like this one for Polar Co.:
+Each period's OCI flows into **accumulated other comprehensive income (AOCI)**, a separate component of stockholders' equity, in the same way that net income flows into retained earnings. AOCI decreases when items are reclassified into net income.
+
+```drawing
+# There are two paths into equity
+text: Two paths side by side. This year's net income goes into retained earnings, which holds every year so far. This year's OCI goes into accumulated OCI, or AOCI, which does the same.
+slide: far/2.4/paths
+svg h=410
+<g><text class="ax" x="190" y="36">This year</text></g>
+<g><text class="ax" x="1010" y="36">Every year so far, in equity</text></g>
+<g><picture name="register" x="75" y="210" width="150" height="150" /><text x="190" y="152" font-weight="500">Net income</text></g>
+<road y="139" from="560" to="960" />
+<g><text x="1010" y="152" font-weight="500">Retained earnings</text></g>
+<g><picture name="waiting-coins" x="75" y="400" width="150" height="150" /><text x="190" y="342" font-weight="500">OCI</text></g>
+<road y="329" from="560" to="960" class="green" />
+<g><text x="1010" y="342" font-weight="500">Accumulated OCI (AOCI)</text></g>
+[phone]
+svg h=490
+<g><text class="ax" x="0" y="36">This year</text></g>
+<g><text class="ax" x="470" y="36">Every year so far</text></g>
+<g><picture name="register" x="65" y="190" width="130" height="130" /><text x="0" y="236" font-weight="500">Net income</text></g>
+<road y="130" from="190" to="420" />
+<g><text x="470" y="142" font-weight="500">Retained earnings</text></g>
+<g><picture name="waiting-coins" x="65" y="430" width="130" height="130" /><text x="0" y="476" font-weight="500">OCI</text></g>
+<road y="370" from="190" to="420" class="green" />
+<g><text x="470" y="382" font-weight="500">AOCI</text></g>
+```
+
+Companies track AOCI by component, and the notes show a rollforward like this one for Polar Co.:
 
 | Component | Beginning AOCI | Current OCI | Reclassification | Ending AOCI |
 |---|---:|---:|---:|---:|
@@ -220,6 +269,26 @@ The definition gives a quick way to find comprehensive income, or to check it: s
 | Add: cash dividends declared | 50,000 |
 | **Comprehensive income** | **\$230,000** |
 
+The same amounts take equity from its opening balance to its closing one, and comprehensive income is the step that the owners had no part in:
+
+```drawing
+# What moved Polar's equity in Year 2
+text: A running total of Polar's equity in Year 2. It starts at $900,000. Stock issued adds $100,000, and treasury stock and dividends take away $80,000. Comprehensive income adds the other $230,000, and equity ends at $1,150,000.
+slide: far/2.4/statement/3
+bridge h=400 min=800000 $
+- (start) gray January 1 | 900000
+- gray Stock // issued | +100000
+- Treasury stock // and dividends | -80000
+- Comprehensive // income | +230000
+- (total) December 31 | 1150000
+[phone]
+stack max=1150000 January 1
+- gray 900000 $900,000 ;; Total equity
+stack max=1150000 December 31
+- gray 920000 $920,000 ;; After the owners' transactions: // $900,000 + $100,000 - $80,000
+- green 230000 $230,000 ;; Comprehensive income
+```
+
 If Polar's net income was \$210,000, its OCI was \$20,000. A stock dividend or stock split does not enter the calculation, because it moves amounts between equity accounts without changing total equity. Two other kinds of entries change equity without being part of the current period's comprehensive income: the correction of an error in a prior period and the cumulative effect of a change in accounting principle both adjust beginning retained earnings, so they would be removed as well.
 
 <MultipleChoice id="MCQ-FAR-00073">
@@ -268,6 +337,8 @@ GAAP allows two formats. Under either one, OCI must appear in a **statement of c
 | **Comprehensive income** | **\$253,000** |
 
 **Two separate but consecutive statements** consist of a traditional income statement that ends with net income, followed immediately by a statement of comprehensive income that begins with net income and adds the OCI items. For Cub, the second statement would start at net income of \$250,000 and end at the same \$253,000. Bear Co.'s [statements of comprehensive income](./sample-financial-statements.md#statements-of-comprehensive-income) in the Sample Financial Statements chapter use this format, with a reclassification adjustment, and so do Apple's.
+
+lululemon uses the single statement. For fiscal 2025, it runs from net revenue to net income of \$1.58 billion, and then goes on to comprehensive income of \$1.77 billion ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/R5.htm)).
 
 Either way, each OCI component can be shown **net of tax**, as above, or **before tax**, with a single line for the aggregate tax effect. The tax effect of each component must be shown on the face of the statement or disclosed in the notes. Cub's OCI presented before tax looks like this:
 
@@ -387,6 +458,28 @@ Dr. OCI (reclassification adjustment)[oci]     10,000
 
 For the year, net income includes the \$10,000 gain and OCI includes a \$10,000 reduction, so comprehensive income is unaffected by the sale: the gain was already in comprehensive income in the year the value rose. AOCI for these securities returns to zero. Companies disclose the amounts reclassified out of AOCI, by component and by the income statement line affected, either on the face of the statement or in the notes.
 
+```drawing
+# The adjustment keeps the gain from counting twice
+text: A running total of Kodiak's comprehensive income over the two years. In the year the value rose, OCI adds $10,000. In the year of the sale, net income adds $10,000, and the reclassification adjustment in OCI takes away $10,000. Both years together come to $10,000.
+slide: far/2.4/back/5
+bridge h=380 $
+- (start) green Year it rose: // OCI | 10000
+- Year of sale: // net income | +10000
+- Year of sale: // OCI | -10000
+- (total) Both years // together | 10000
+[phone]
+stack max=20000 The year it rose
+- green 10000 $10,000 ;; OCI
+stack max=20000 The year of the sale
+- green 10000 +$10,000 ;; Net income
+- (hatch) 10000 -$10,000 ;; OCI: the reclassification adjustment
+eq Both years together: **$10,000**
+```
+
+Securities are not the only items that leave AOCI. Over the years, Procter & Gamble's currency losses in Argentina built up there. In fiscal 2025, the company substantially liquidated its operations in Argentina, which released the losses into net income as a charge of \$752 million, with no cash paid for it ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/80424/000008042425000076/R21.htm)). Taxes aside, OCI rose by the same amount, so the charge left comprehensive income unchanged.
+
+This table compares net income with comprehensive income:
+
 | Feature                      | Net Income | Comprehensive Income                 |
 | ---------------------------- | ---------- | ------------------------------------ |
 | Includes operating results   | Yes        | Yes                                  |
@@ -438,6 +531,31 @@ Dr. Pension expense[x]                              12,000
 ```
 
 Polar's Year 2 pension OCI is a loss of \$8,000: the \$20,000 actuarial loss, less the \$12,000 reclassification adjustment. The pension amounts in AOCI go from a \$60,000 debit balance to \$68,000 (\$60,000 - \$12,000 + \$20,000).
+
+If Polar goes on amortizing \$12,000 a year, the last of the prior service cost leaves AOCI in Year 6:
+
+```drawing
+# The prior service cost leaves AOCI a part at a time
+text: Six columns, one for the balance at the end of each year, before tax. The prior service cost in AOCI is $60,000 at the end of Year 1, then $48,000, $36,000, $24,000, and $12,000, and nothing at the end of Year 6.
+slide: far/2.4/pension/2
+columns h=340 max=60000 $
+- (legend) gray Prior service cost left in AOCI at year-end
+- Year 1 | 60000
+- Year 2 | 48000
+- Year 3 | 36000
+- Year 4 | 24000
+- Year 5 | 12000
+- Year 6 | 0
+[phone]
+columns h=340 max=60 $
+- (legend) gray Prior service cost left in AOCI // at year-end, in thousands
+- Year 1 | 60
+- Year 2 | 48
+- Year 3 | 36
+- Year 4 | 24
+- Year 5 | 12
+- Year 6 | 0
+```
 
 <MultipleChoice id="MCQ-FAR-00078">
 

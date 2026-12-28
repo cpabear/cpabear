@@ -50,7 +50,18 @@ The statement explains the change in cash, cash equivalents, and restricted cash
 
 **Cash flows from operating activities** come from the entity's principal revenue-producing activities. They generally involve the items that make up net income and the changes in current assets and current liabilities. Inflows include cash received from customers and interest and dividends received. Outflows include cash paid to suppliers and employees, interest, income taxes, and other operating expenses.
 
-Operating is also the default category: a cash flow that is not an investing or financing activity is operating.
+Operating is also the default category: a cash flow that is not an investing or financing activity is operating. So ask about the other two sections first:
+
+```drawing
+# Two questions, and the rest is operating
+text: Two questions, in order. Is the cash for a long-term asset, a loan to someone else, or an investment that is not held for trading? If so, it is investing. Is it for the company's own stock, its dividends, or its own debt? If so, it is financing. If both answers are no, it is operating. Interest, paid or received, and dividends received are operating too.
+slide: far/2.6/buckets/2
+flow
+- Long-term assets, loans to others, // or investments not for trading? | Yes > Investing
+- Its own stock, its dividends, // or its own debt? | Yes > Financing
+- (end) __Operating__
+small Interest, paid or received, and dividends received are operating
+```
 
 <MultipleChoice id="MCQ-FAR-00109">
 
@@ -76,6 +87,8 @@ Operating activities are the entity's principal revenue-producing activities, an
 ### Financing Activities {/* #financing-activities */}
 
 **Cash flows from financing activities** come from obtaining resources from **owners** and **creditors**, returning resources to owners, and repaying amounts borrowed. Inflows include proceeds from issuing stock, bonds, and notes, and from bank borrowings. Outflows include repurchasing stock (treasury stock), paying dividends, repaying debt principal, and paying the principal portion of finance lease payments. Two details trip people up. Dividends are reported when **paid**, so dividends declared are adjusted for the change in dividends payable. And a finance lease payment is split: the principal portion is financing, while the interest portion is operating, like other interest paid.
+
+The section matters because readers take operating cash flow as money that the business earned. In 2001, the energy company Dynegy reported \$300 million from a deal that it called Project Alpha as operating cash flow, which raised that year's figure by 37%. The SEC found that the \$300 million was really a loan, and money that a company borrows is financing. The change in total cash was the same either way, but a loan has to be paid back. In September 2002, Dynegy settled the SEC's case and paid \$3 million, without admitting or denying the findings ([SEC Litigation Release No. 17744](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-17744)).
 
 <MultipleChoice id="MCQ-FAR-00110">
 
@@ -198,6 +211,16 @@ The same logic covers receivables turned into cash before they are due. When an 
 
 During Year 2, Bear Co. collects \$45,000 of principal on a two-year note that a dealer signed for equipment Bear manufactures and sells: operating. It also collects \$20,000 of principal on a loan it made to a supplier: investing. And it sells \$50,000 of trade receivables to a factor without recourse for \$48,000, in a transfer accounted for as a sale: \$48,000 operating.
 
+```drawing
+# Where each receivable came from decides the section
+text: Three receivables that brought Bear Co. cash in Year 2. The $45,000 on a dealer's note for equipment that Bear sold is operating. The $20,000 on a loan to a supplier is investing. The $48,000 from a factor for trade receivables is operating.
+slide: far/2.6/loans
+cards h=220
+- ![factory-machine] A dealer's note // for equipment ;; $45,000: operating
+- ![handshake] A loan // to a supplier ;; __$20,000: investing__
+- ![invoice] Receivables sold // to a factor ;; $48,000: operating
+```
+
 <MultipleChoice id="MCQ-FAR-00113">
 
 Panda Industries had the following cash inflows during Year 2:
@@ -231,6 +254,19 @@ An investor that uses the equity method includes its share of the investee's ear
 A distribution is either a return **on** the investment, an operating inflow, or a return **of** the investment, an investing inflow. The investor elects one of two approaches as an accounting policy. Under the **cumulative earnings approach**, distributions are operating unless the investor's cumulative distributions received, less distributions classified as returns of investment in earlier periods, exceed its cumulative equity in earnings. When they do, the current distribution, up to that excess, is a return of investment and is investing. Under the **nature of the distribution approach**, the investor classifies each distribution by the nature of the investee activity that generated it, when it has the information to do so, and otherwise uses the cumulative earnings approach for that investee.
 
 Suppose Bear's equity in Polar's earnings was \$40,000 in Year 1 and \$20,000 in Year 2, and Bear received distributions of \$30,000 in Year 1 and \$45,000 in Year 2. Under the cumulative earnings approach, the Year 1 distribution is operating. In Year 2, cumulative distributions of \$75,000 exceed cumulative earnings of \$60,000 by \$15,000, so \$15,000 of the Year 2 distribution is investing and the other \$30,000 is operating.
+
+```drawing
+# The distributions go past the earnings
+text: Two bars with the same scale. Bear's share of Polar's earnings is $40,000 in Year 1 and $20,000 in Year 2, or $60,000. Its distributions are $30,000 in Year 1 and $45,000 in Year 2, or $75,000. Of the Year 2 distribution, $30,000 falls within the $60,000 and is operating, and the $15,000 past it is investing.
+slide: far/2.6/loans/4
+stack max=75000 Bear's share of the earnings so far: $60,000
+- gray 40000 $40,000 ;; Year 1
+- gray 20000 $20,000 ;; Year 2
+stack max=75000 Its distributions so far: $75,000
+- gray 30000 $30,000 ;; Year 1: // operating
+- green 30000 $30,000 ;; Year 2: // operating
+- dark 15000 $15,000 ;; __Year 2: // investing__
+```
 
 <MultipleChoice id="MCQ-FAR-00114">
 
@@ -310,6 +346,40 @@ Bear Co. reports net income of \$180,000 for the year, along with the following:
 
 Depreciation is not a source of cash. It is added back only because it was subtracted to arrive at net income without using any cash.
 
+The gain surprises more people. Suppose that Bear's equipment had a carrying amount of \$30,000 and sold for \$42,000. All \$42,000 is an investing inflow, and the \$12,000 gain is part of it. Net income holds the same \$12,000, so Bear subtracts it in operating activities. Otherwise, the statement would count that cash twice.
+
+```drawing
+# The $12,000 gain is already in investing
+text: A bar of the $42,000 that Bear Co. received for its equipment, all of it in investing. The first $30,000 is the equipment's carrying amount. The other $12,000 is the gain, which is also in net income and so comes out of operating.
+slide: far/2.7/gains/3
+stack max=42000 $42,000 from the sale, all in investing
+- gray 30000 $30,000 ;; Carrying amount
+- green 12000 $12,000 ;; The gain, also // in net income
+```
+
+The adjustments can turn a profit into a cash outflow. In 2019, Netflix had net income of about \$1.9 billion, yet its operating activities used about \$2.9 billion of cash ([Form 10-K for 2019](https://www.sec.gov/Archives/edgar/data/1065280/000106528020000040/R5.htm)). The cost of its shows reaches the income statement a piece at a time, as amortization, which was \$9.2 billion that year. But it paid \$14.6 billion for shows in the same year, and Netflix reports those payments in operating activities:
+
+```drawing
+# Netflix paid for its shows before it expensed them
+text: Netflix's 2019 net income of $1.9 billion, plus $9.2 billion of amortization of its shows, less $14.6 billion paid for shows, plus $0.6 billion for everything else, comes to negative $2.9 billion of cash from operating activities.
+slide: far/2.7/real/2
+bridge h=380 max=12 min=-4 $
+- (start) Net income | 1.9
+- Shows, // amortized | +9.2
+- Shows, // paid for | -14.6
+- Everything // else | +0.6
+- (total) Operating // cash | -2.9
+small In billions of dollars, rounded. "Everything else" is our sum.
+[phone]
+table Netflix | 2019
+- Net income | $1.9
+- Shows, amortized | +9.2
+- Shows, paid for | -14.6
+- Everything else | +0.6
+- (total) Operating cash | -$2.9
+small In billions of dollars, rounded. "Everything else" is our sum.
+```
+
 <MultipleChoice id="MCQ-FAR-00116">
 
 Grizzly Inc. reported net income of \$400,000 for Year 2. The following information also relates to Year 2:
@@ -355,6 +425,17 @@ The dividends paid appear in the financing section, not here.
 The working capital adjustments cover operating assets and liabilities only. When an entity buys equipment on credit, the amount it owes the equipment vendor is not an operating liability, so the change in that payable does not belong in the operating section, even when the entity records it in accounts payable. No cash moves at the purchase, and an unpaid purchase at year-end is a noncash investing activity, disclosed if significant. When the entity pays the vendor at the purchase or soon after it, the payment is an investing outflow, the purchase of equipment. When the seller instead finances the purchase over a longer term, the later principal payments are financing outflows, repayments of debt, just as they are on a mortgage note given to the seller of a building.
 
 Panda Industries reports net income of \$300,000, depreciation of \$50,000, and a \$70,000 increase in accounts payable for the year. Of the year-end payables, \$40,000 is owed for a machine bought in December and paid for in January. Only the \$30,000 increase in amounts owed to suppliers of inventory and services is an operating adjustment, so net cash provided by operating activities is \$380,000, not \$420,000. The machine produces no investing outflow this year; the \$40,000 paid in January is an investing outflow of the next year.
+
+```drawing
+# Only the suppliers' part is operating
+text: A bar of the $70,000 increase in Panda's accounts payable. The $30,000 owed to suppliers of inventory and services is added in operating activities. The $40,000 owed for the machine is left out.
+slide: far/2.7/machine/2
+stack max=70000 Accounts payable, up $70,000
+- green 30000 $30,000 ;; Suppliers: add it
+- (hatch) 40000 $40,000 ;; The machine: leave it out
+```
+
+Tesla shows what that looks like in practice. At the foot of its [2025 statement of cash flows](https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf), it discloses about \$1.9 billion of property and equipment that was still in its liabilities, because it had not paid for it yet. The \$8.5 billion of purchases in its investing section leaves that amount out.
 
 <MultipleChoice id="MCQ-FAR-00117">
 
@@ -410,7 +491,29 @@ $$
 \text{Cash paid for operating expenses} = \text{Operating expenses (excluding noncash items)} + \Delta\text{Prepaids} - \Delta\text{Accrued liabilities}
 $$
 
+The supplier formula is two steps in one: cost of goods sold and inventory give what the entity bought, and then accounts payable gives how much of that it paid for. Suppose that Panda's cost of goods sold was \$565,000, its inventory rose from \$60,000 to \$90,000, and its accounts payable rose from \$40,000 to \$55,000. It bought \$595,000 of goods and paid \$580,000, the amount in the table above:
+
+```drawing
+# What Panda bought, and then what it paid
+text: Two T accounts. Inventory starts at $60,000 and ends at $90,000 after $565,000 of goods were sold, so Panda bought $595,000. Accounts payable starts at $40,000, goes up by the same $595,000, and ends at $55,000, so Panda paid $580,000.
+slide: far/2.9/supp/3
+[left 50]
+tacct Inventory
+- left Start | 60,000
+- left __Bought__ | 595,000
+- right Sold | 565,000
+- left (total) End | 90,000
+[right]
+tacct Accounts payable
+- right Start | 40,000
+- right Bought | 595,000
+- left __Paid__ | 580,000
+- right (total) End | 55,000
+```
+
 Net cash from operations is the same under both methods. An entity that uses the direct method must also present a **reconciliation** of net income to cash from operations, which is essentially the indirect method, in a separate schedule.
+
+CVS Health is one of the few companies that use the direct method. The operating section of its [statement of cash flows for 2025](https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/R7.htm) starts with about \$389 billion of cash receipts from customers, not with net income. Then it lists what the company paid for inventory and prescriptions, for insurance benefits, to other suppliers and employees, for interest, and for income taxes, and ends with about \$10.6 billion from operations. Right below, it reconciles net income to the same \$10.6 billion.
 
 <MultipleChoice id="MCQ-FAR-00118">
 
@@ -501,6 +604,28 @@ Cash received from customers = revenue - increase in accounts receivable + incre
 | **Cash and cash equivalents, end of year** | **\$180,000** |
 
 Notice that the \$5,000 loss on the equipment is added back in operating activities while the \$15,000 of proceeds appears in investing. Cash flows are generally reported **gross**: the purchase and the sale of equipment are separate lines, not netted. For a complete statement with two years side by side and its supplemental disclosures, see Bear Co.'s [statements of cash flows](./sample-financial-statements.md#statements-of-cash-flows) in the Sample Financial Statements chapter.
+
+However many lines it has, the statement comes down to three totals, which explain the whole change in cash:
+
+```drawing
+# Three totals take Polar's cash from $84,000 to $180,000
+text: Polar Co.'s cash of $84,000 at the beginning of the year, plus $301,000 from operating activities, less $155,000 used in investing and $50,000 used in financing, comes to $180,000 at the end of the year.
+slide: far/2.6/whole/2
+bridge h=400 $
+- (start) Beginning // of year | 84000
+- Operating | +301000
+- Investing | -155000
+- Financing | -50000
+- (total) End // of year | 180000
+[phone]
+stack max=385000 What Polar had, and what came in
+- gray 84000 $84,000 ;; Beginning of year
+- green 301000 $301,000 ;; Operating
+stack max=385000 What went out, and what is left
+- gray 155000 $155,000 ;; Investing
+- dark 50000 $50,000 ;; Financing
+- (hatch) 180000 $180,000 ;; End of year
+```
 
 <MultipleChoice id="MCQ-FAR-00120">
 

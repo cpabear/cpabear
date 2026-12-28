@@ -238,6 +238,26 @@ Balance, December 31, Year 2 | $210,000 | $1,190,000 | $1,966,000 | $16,500 | $(
 
 Read across a row to see what one event did to each component: the stock issue added \$10,000 at par to common stock and the other \$390,000 to additional paid-in capital. Read down a column to see the roll-forward of one balance. The Net income and Other comprehensive income rows come straight from the two statements before this one, and the Year 2 balances are the equity lines on the balance sheet. The dividend is \$1.20 on the 205,000 shares outstanding when it was declared: 210,000 issued less 5,000 in the treasury. Treasury shares receive no dividends.
 
+The Year 2 rows of the retained earnings column, read down, have net income going in and dividends coming out:
+
+```drawing
+# Retained earnings, from one year-end to the next
+text: Bear Co.'s retained earnings of $1,621,000 at the end of Year 1, plus net income of $591,000, less dividends of $246,000, comes to $1,966,000 at the end of Year 2.
+slide: far/1.3/income/2
+bridge h=380 $
+- (start) End of Year 1 | 1621000
+- Net income | +591000
+- Dividends | -246000
+- (total) End of Year 2 | 1966000
+[phone]
+stack max=2212000 What there was
+- gray 1621000 $1,621,000 ;; End of Year 1
+- green 591000 $591,000 ;; Net income
+stack max=2212000 Where it went
+- dark 246000 $246,000 ;; Dividends
+- gray 1966000 $1,966,000 ;; Still there at the end of Year 2
+```
+
 <MultipleChoice id="MCQ-FAR-00980">
 
 At December 31, Year 1, Bear Co. had retained earnings of \$1,621,000 and 200,000 shares of common stock issued and outstanding. In Year 2, Bear reported net income of \$591,000 and other comprehensive income of \$1,500, issued 10,000 new shares, and bought back 5,000 shares, which it holds as treasury stock at a cost of \$225,000. In December, Year 2, after these share transactions, Bear declared and paid a cash dividend of \$1.20 per share. What amount should Bear report as retained earnings in its December 31, Year 2, balance sheet?
@@ -465,13 +485,68 @@ The statements are built from one set of accounts, so they have to agree with ea
 
 **Flows from one statement to the next.** Net income from the income statement is the first line of the statement of comprehensive income, the net income row of the retained earnings column, and the first line of operating activities. OCI goes to the AOCI column. The ending balances in the statement of changes in equity are the equity lines on the balance sheet, and the ending cash on the statement of cash flows is the cash on the balance sheet.
 
-```mermaid
-flowchart LR
-  IS[Income statement] -- Net income --> CI[Statement of<br/>comprehensive income]
-  CI -- Net income and OCI --> SE[Statement of changes<br/>in stockholders' equity]
-  SE -- Ending equity --> BS[Balance sheet]
-  IS -- Net income --> CF[Statement of<br/>cash flows]
-  CF -- Ending cash --> BS
+```drawing
+# Bear's numbers show up on more than one statement
+text: Five statements for Bear Co. in Year 2, with arrows from one to the next. Net income of $591,000 goes from the income statement to the statement of comprehensive income and the statement of cash flows. Net income and other comprehensive income of $1,500 go on to the statement of changes in equity. Its ending equity of $3,157,500 goes to the balance sheet, where it includes retained earnings of $1,966,000 and accumulated other comprehensive income of $16,500. Ending cash of $636,000 goes from the statement of cash flows to the balance sheet.
+slide: far/1.3/income
+svg w=1800 h=528
+<path d="M552 186H585V90H618M606 82L618 90L606 98" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M1182 90H1248M1236 82L1248 90L1236 98" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M1182 138H1248M1236 130L1248 138L1236 146" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M480 212V282M472 270L480 282L488 270" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M1740 212V282M1732 270L1740 282L1748 270" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M552 466H900V370H1248M1236 362L1248 370L1236 378" style="fill:none;stroke:var(--green);stroke-width:4" />
+<g><text x="0" y="34" font-weight="500">Income statement</text><line x1="0" y1="52" x2="540" y2="52" style="stroke:var(--text);stroke-width:3" /></g>
+<text x="0" y="100">Income before taxes</text><text x="540" y="100" text-anchor="end">788,000</text>
+<text x="0" y="148">Income tax expense</text><text x="540" y="148" text-anchor="end">(197,000)</text>
+<text x="0" y="196">Net income</text><text x="540" y="196" text-anchor="end">591,000</text>
+<g><text x="630" y="34" font-weight="500">Comprehensive income</text><line x1="630" y1="52" x2="1170" y2="52" style="stroke:var(--text);stroke-width:3" /></g>
+<text x="630" y="100">Net income</text><text x="1170" y="100" text-anchor="end">591,000</text>
+<text x="630" y="148">OCI</text><text x="1170" y="148" text-anchor="end">1,500</text>
+<text x="630" y="196">Total</text><text x="1170" y="196" text-anchor="end">592,500</text>
+<g><text x="1260" y="34" font-weight="500">Changes in equity</text><line x1="1260" y1="52" x2="1800" y2="52" style="stroke:var(--text);stroke-width:3" /></g>
+<text x="1260" y="100">Net income</text><text x="1800" y="100" text-anchor="end">591,000</text>
+<text x="1260" y="148">OCI</text><text x="1800" y="148" text-anchor="end">1,500</text>
+<text x="1260" y="196">Ending equity</text><text x="1800" y="196" text-anchor="end">3,157,500</text>
+<g><text x="0" y="314" font-weight="500">Cash flows</text><line x1="0" y1="332" x2="540" y2="332" style="stroke:var(--text);stroke-width:3" /></g>
+<text x="0" y="380">Net income</text><text x="540" y="380" text-anchor="end">591,000</text>
+<text x="0" y="428">Change in cash</text><text x="540" y="428" text-anchor="end">256,000</text>
+<text x="0" y="476">Ending cash</text><text x="540" y="476" text-anchor="end">636,000</text>
+<g><text x="1260" y="314" font-weight="500">Balance sheet</text><line x1="1260" y1="332" x2="1800" y2="332" style="stroke:var(--text);stroke-width:3" /></g>
+<text x="1260" y="380">Cash</text><text x="1800" y="380" text-anchor="end">636,000</text>
+<text x="1260" y="428">Retained earnings</text><text x="1800" y="428" text-anchor="end">1,966,000</text>
+<text x="1260" y="476">AOCI</text><text x="1800" y="476" text-anchor="end">16,500</text>
+<text x="1260" y="524">Total equity</text><text x="1800" y="524" text-anchor="end">3,157,500</text>
+small OCI is other comprehensive income, and AOCI is its running total
+[phone]
+svg h=823
+<path d="M373 186H387V90H402M390 82L402 90L390 98" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M315 212V282M307 270L315 282L323 270" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M770 212V282M762 270L770 282L778 270" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M315 492V562M307 550L315 562L323 550" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M770 492V562M762 550L770 562L778 550" style="fill:none;stroke:var(--green);stroke-width:4" />
+<g><text x="0" y="34" font-weight="500">Income statement</text><line x1="0" y1="52" x2="365" y2="52" style="stroke:var(--text);stroke-width:3" /></g>
+<text x="0" y="100">Before taxes</text><text x="365" y="100" text-anchor="end">788,000</text>
+<text x="0" y="148">Tax</text><text x="365" y="148" text-anchor="end">(197,000)</text>
+<text x="0" y="196">Net income</text><text x="365" y="196" text-anchor="end">591,000</text>
+<g><text x="410" y="34" font-weight="500">Comprehensive income</text><line x1="410" y1="52" x2="820" y2="52" style="stroke:var(--text);stroke-width:3" /></g>
+<text x="410" y="100">Net income</text><text x="820" y="100" text-anchor="end">591,000</text>
+<text x="410" y="148">OCI</text><text x="820" y="148" text-anchor="end">1,500</text>
+<text x="410" y="196">Total</text><text x="820" y="196" text-anchor="end">592,500</text>
+<g><text x="0" y="314" font-weight="500">Cash flows</text><line x1="0" y1="332" x2="365" y2="332" style="stroke:var(--text);stroke-width:3" /></g>
+<text x="0" y="380">Net income</text><text x="365" y="380" text-anchor="end">591,000</text>
+<text x="0" y="428">Net change</text><text x="365" y="428" text-anchor="end">256,000</text>
+<text x="0" y="476">Ending cash</text><text x="365" y="476" text-anchor="end">636,000</text>
+<g><text x="410" y="314" font-weight="500">Changes in equity</text><line x1="410" y1="332" x2="820" y2="332" style="stroke:var(--text);stroke-width:3" /></g>
+<text x="410" y="380">Net income</text><text x="820" y="380" text-anchor="end">591,000</text>
+<text x="410" y="428">OCI</text><text x="820" y="428" text-anchor="end">1,500</text>
+<text x="410" y="476">Ending equity</text><text x="820" y="476" text-anchor="end">3,157,500</text>
+<g><text x="0" y="594" font-weight="500">Balance sheet</text><line x1="0" y1="612" x2="820" y2="612" style="stroke:var(--text);stroke-width:3" /></g>
+<text x="0" y="660">Cash</text><text x="820" y="660" text-anchor="end">636,000</text>
+<text x="0" y="708">Retained earnings</text><text x="820" y="708" text-anchor="end">1,966,000</text>
+<text x="0" y="756">AOCI</text><text x="820" y="756" text-anchor="end">16,500</text>
+<text x="0" y="804">Total equity</text><text x="820" y="804" text-anchor="end">3,157,500</text>
+small OCI is other comprehensive income, and AOCI is its running total
 ```
 
 **Roll-forwards.** Every balance sheet account moves from its beginning balance to its ending balance through the year's activity, and that activity shows up somewhere else in the set. Bear's Year 2 roll-forwards:
@@ -492,11 +567,25 @@ The AFS securities sold had a carrying amount of \$110,000, their fair value at 
 
 **Working capital in the indirect method.** Each change in a current operating asset or liability on the balance sheet appears in operating activities: accounts receivable, net, rose \$74,000 (from \$575,000 to \$649,000), so \$74,000 of sales were not yet collected and are subtracted; accounts payable rose \$60,000, so \$60,000 of purchases had not been paid and the increase is added. The same changes, run the other way, give the direct method's figures. For example, Bear collected \$5,890,000 from customers: the \$600,000 of gross receivables at the start of the year, plus sales of \$6,000,000, less \$30,000 written off, less the \$680,000 still owed at year-end.
 
+```drawing
+# The account shows what Bear collected
+text: A T account of Bear Co.'s accounts receivable before the allowance. It starts at $600,000, goes up by sales of $6,000,000, and goes down by $30,000 written off and $5,890,000 collected, to end at $680,000.
+slide: far/2.7/accounts/2
+tacct Accounts receivable, before the allowance
+- left Start | 600,000
+- left Sales | 6,000,000
+- right Written off | 30,000
+- right __Collected__ | 5,890,000
+- left (total) End | 680,000
+```
+
 :::tip[When a set will not tie]
 
 Work from the balance sheet. If assets do not equal liabilities plus equity, roll forward retained earnings and AOCI first, since most errors in a set land there. If the statement of cash flows does not end at the balance sheet's cash, compare each balance sheet change with its line in the statement: an account that changed with no line to explain it, or a noncash item reported as cash, is usually the cause.
 
 :::
+
+A set can also tie and still be wrong. In March 2020, Spirit Airlines said that its 2019 statement of cash flows had \$142.1 million in the wrong section. When it was corrected, cash provided by operating activities went from \$409.2 million to \$551.3 million, and cash used in investing activities from \$314.8 million to \$456.9 million. The decrease in cash was \$25.8 million both times, so the bottom line gave no sign of the error ([Form 10-K/A for 2019](https://s204.q4cdn.com/112592003/files/doc_financials/2019/ar/2019-Form-10-KA.pdf), Note 22). A total that agrees proves the total, not the lines above it.
 
 <MultipleChoice id="MCQ-FAR-00985">
 
