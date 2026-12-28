@@ -3,154 +3,329 @@ number: 12.5
 title: Uncertain tax positions
 subtitle: When the IRS might say no
 bear: sitting-cross-legged
+voice: Rob
+spoken: shine
 links: Accounting for Income Taxes: the chapter, practice questions, and simulations
 ---
 
-## A deduction that might not last (hook)
+## Will the IRS allow it? (hook)
 
 ```screen
-# Panda saved $100,000. How much can it count?
-table On its Year 1 tax return |
-- @d Tax saved by one deduction | $100,000
-- @i Is Panda sure it will hold up? | No
-buckets
-- @a All of it? ;; It is on the return
-- @n None of it? ;; Wait for the IRS
-- @s Some of it? ;; But how much?
-```
-
-Panda Industries takes a deduction on its federal tax return, [d] and it saves $100,000 of tax. The rules on this one aren't clear. [i] Panda thinks that it's right, but if the IRS ever looks, it might disagree. So how much of that $100,000 can Panda count in this year's financial statements? [a] All of it, since that's what the return says? [n] None of it, until the IRS makes up its mind? [s] Or something in between? [title] In this video, you'll learn the two steps that answer that question. They're short, but the order matters, and the second one has a table that's easy to read the wrong way.
-
-## Step one: would it stand up? (recognize)
-
-```screen
-# Step 1: would it probably stand up?
-flow
-- @g Is there more than a 50% chance // that the position is sustained? ;; @mer On its technical merits | @no No > Count none of it
-- @yes (end) Go to Step 2, and measure
-note @t Assume that the IRS will look ;; And that it knows everything Panda knows
-```
-
-The first step is a yes or no question. [g] Is it more likely than not, meaning over 50%, that Panda's position would be sustained if the tax authority, which here is the IRS, examined it? [mer] And that's judged on its technical merits. What do the law and the rulings say? [no] If the answer's no, Panda can't count any of the benefit, and it stops right here. [yes] If the answer's yes, it goes on to the second step. Now here's the trap. Panda can't say that it'll probably never be audited. [t] It has to assume that the IRS will look, and that it'll know everything. The chance of getting caught isn't part of the test.
-
-## Step two: add up the chances (measure)
-
-```screen
-# Step 2: add up the chances, from the top
-table Panda keeps | Chance | Added up
-- @r1 $100,000 | 40% | @c1 40%
-- @r2 70,000 | 20% | @c2 **60%**
-- @r3 30,000 | 15% | @c3 75%
-- @r4 0 | 25% | @c4 100%
-eq @k Stop at the first one over 50%: | @k2 **$70,000**
-```
-
-Say that Panda passes the first step. Now, how much does it count? It makes a list of how things could end, with the biggest benefit on top. [r1] There's a 40% chance that it keeps the whole $100,000. [r2] A 20% chance that they settle, and it keeps $70,000. [r3] 15% for $30,000, [r4] and a 25% chance that it gets nothing. Then add up the chances, going down. [c1] 40%. [c2] 60%. [k] And stop, because that's the first one over 50%. [k2] So Panda counts $70,000. The rule says it like this: the largest amount that has more than a 50% chance, added up, of being realized. [c3] You don't even need [c4] the rest of the table.
-
-## Why it works that way (line)
-
-```screen
-# The chance of keeping at least $70,000 is 60%
-stack max=100 Every way that it could end
-- @p1 green 40 40% ;; Keeps $100,000
-- @p2 green 20 20% ;; $70,000
-- @p3 gray 15 15% ;; $30,000
-- @p4 gray 25 25% ;; Nothing
-- (mark) @m 50 50%
-table Two answers that look right |
-- @x1 The most likely one: 40% | $100,000
-- @x2 The average of all four | $58,500
-```
-
-Why add them up? Here are the same chances, side by side. [p1] If Panda keeps the whole $100,000, then it has also kept at least $70,000. [p2] So the chance of keeping at least $70,000 is both of these together, 60%. [m] That gets it over the line. The first one couldn't do that by itself. [p3] The other two [p4] don't matter. Two wrong answers are easy to fall for here. [x1] One is to pick the single most likely result. That's $100,000, but it only has a 40% chance. [x2] The other is to take the average, weighted by the chances. That comes to $58,500. It sounds reasonable, and it isn't the rule.
-
-## The entry (entry)
-
-```screen
-# What Panda cannot count is a liability
-table
-- @a1 Claimed on the return | $100,000
-- @a2 Counted in the books | (70,000)
-- @a3 (total) Liability | $30,000
-journal December 31, Year 1
-- @j1 Dr Income tax expense | 30,000
-- @j2 Cr Liability for unrecognized tax benefits | 30,000
---- @f1
-# If it fails Step 1, the liability is all of it
-table | Passes Step 1 | Fails Step 1
-- Claimed on the return | $100,000 | @f1 $100,000
-- Counted in the books | (70,000) | @f2 0
-- (total) Liability | $30,000 | @f3 $100,000
-```
-
-Now record it. [a1] The return claimed $100,000. [a2] The books can count only $70,000. [a3] So there's $30,000 that Panda might have to give back. [j1] Debit income tax expense, [j2] and credit a liability for unrecognized tax benefits. That's a long name, but it says what it is: a benefit that Panda took, and hasn't recognized. [f1] And what if it had failed the first step? [f2] Then it counts nothing. [f3] The liability is the full $100,000, and you never look at the table of chances at all.
-
-## What happens later (later)
-
-```screen
-# New information counts when it arrives
-timeline 0..12
-- @y1 1.5 Year 1 ;; Liability of $30,000
-- @y2 6 Year 2 or 3 ;; Settled, or a new ruling
-- @y4 10.5 Year 4 ;; The time limit runs out
-journal In Year 4
-- @j3 Dr Liability for unrecognized tax benefits | 30,000
-- @j4 Cr Income tax expense | 30,000
-note @no Never go back and change Year 1
-```
-
-Panda looks at this again every time it reports. [y1] It starts with the $30,000 liability, and while it waits, it accrues any interest and penalties. [y2] It might settle with the IRS. Or a court might rule on a case like this one, and change the odds. [y4] Or the statute of limitations runs out, which means that it's too late for the IRS to challenge it. Say that's what happens, in Year 4. [j3] Take the liability off, [j4] and tax expense goes down by $30,000. [no] In every case, the change goes in the period when it happens. Panda never restates Year 1, even if the news comes in January, before the Year 1 statements are issued.
-
-## On the balance sheet (sheet)
-
-```screen
-# Deferred taxes are always noncurrent
-table | Federal | State
-- @b1 Deferred tax liability | $50,000 |
-- @b2 Deferred tax asset | (20,000) | @b3 $10,000
-- @b4 (total) Reported | $30,000 liability | @b5 $10,000 asset
-note @b6 Net them within one tax jurisdiction ;; Never one government against another
-```
-
-Before we leave income taxes, one last thing. Where do deferred taxes go on the balance sheet? They're always noncurrent, even if they reverse next year. And you net them. [b1] Say that Panda has a $50,000 federal deferred tax liability, [b2] and a $20,000 federal asset. [b4] It reports one number, a $30,000 liability. [b3] But if it also has a $10,000 asset from its state taxes, [b5] that one stays separate. [b6] You only net the balances that belong to the same tax jurisdiction. Saving on your state taxes won't lower your federal bill.
-
-## The two steps (recap)
-
-```screen
-# Two steps, and one liability
-recap
-- @s1 Is it over 50% on its merits? | @s1b If not, count nothing
-- @s2 Add the chances from the top | @s2b Stop when over 50%
-- @s3 Claimed - counted | @s3b Liability
-- @s4 New information | @s4b In the period it arrives
-```
-
-So here are the steps. [s1] Would it stand up, on its merits? [s1b] If not, count nothing. [s2] If so, add up the chances from the top, [s2b] and stop at the first amount that's over 50%. [s3] What you claimed, minus what you counted, [s3b] is the liability. [s4] And if something changes later, [s4b] record it then.
-
-## Your turn (question)
-
-Now you try one from the book. Polar has already passed the first step, so you can go straight to the table. Look carefully at which amount the question is asking for. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Polar's liability is $20,000
-[left 54]
-table Polar keeps | Chance | Added up
-- @w1 $50,000 | 45% | 45%
-- @w2 30,000 | 15% | **60%**
-- @w3 0 | 40% | 100%
-eq @ok $50,000 - $30,000 **= $20,000**
+# Some tax savings __@ti1 may not last__
+buckets h=230
+- @re ![tax-return] __@re+0.2 On the tax return__
+  - @re2 Claim __@re3 the whole saving__
+- @bo ![ledger] __@bo+0.2 On the books__
+  - @bo2 Count only the part // that __@bo3* is likely to last__
+--- @ms
+# The IRS wants __@ti2 more tax from Microsoft__
+logo microsoft
+[left 38]
+image audit 1:1 w=460
 [right]
-answers
-- @ok $20,000
-- @x1 $23,000 ;; Uses the average
-- @x2 $30,000 ;; What it counts
-- @x3 $50,000 ;; As if it failed Step 1
+big @m1 In 2023: __@m1b $28.9 billion__
+list plain
+- @m2 For tax years __@m2b 2004 to 2013__
+- @m3 It is __@m3b=yellow* only a proposal__
+- @m4 Microsoft __@m4b contests it__
+small From Microsoft's Form 10-K for fiscal 2026. // Penalties and interest would come on top.
+--- @un
+# Meanwhile, Microsoft __@ti3 can't count it all__
+logo microsoft
+[left 38]
+image safe 1:1 w=460
+[right]
+big @u1 June 2026: __@u1b $25.8 billion__
+list plain
+- @u2 Tax savings that it __@u2b* does not count yet__
+- @u3 For __@u3b all of its uncertain positions__, // not only this one
+small Rounded, from Microsoft's Form 10-K for fiscal 2026.
 ```
 
-Add from the top. [w1] $50,000 has a 45% chance. That's close, but it isn't over half. [w2] Add the 15%, and you're at 60%. So Polar counts $30,000. [w3] You don't need the last row. [ok] It claimed $50,000, and it can count $30,000, so the liability is $20,000. Now the wrong ones. [x1] $23,000 comes from the weighted average, which is $27,000. [x2] $30,000 is the benefit that Polar counts, not the part that it can't. [x3] And $50,000 would be right only if Polar had failed the first step.
+An uncertain tax position is a deduction, or anything else [re] on a tax return, that the IRS might not agree with. So the tax that it saves [ti1] may not last. On the return, a company can [re2] claim [re3] the whole saving. [bo] But on its books, [bo2] it counts only the part that [bo3] is likely to last. So how much is that? [ms] Even the largest companies have to answer this. [m1] In 2023, the IRS told [ti2] Microsoft that it wants [m1b] $28.9 billion more tax, plus penalties and interest, [m2] for the tax years [m2b] 2004 to 2013. [m3] That's [m3b] only a proposal. [m4] Microsoft disagrees, and it [m4b] contests it. [un] But Microsoft can't wait for the answer before it closes its books. [u1] In June 2026, it reported [u1b] $25.8 billion of tax savings [u2] that it [u2b] doesn't count yet. [u3] That's for [u3b] all of its uncertain positions together, [ti3] and not only this one. [title] In this video, we'll follow [party] one deduction for a kite festival. We'll ask [first] whether it would hold up, and [second] how much of it to count. We'll make [books] the entry, [odds] change the chances, and [interest] add interest. Then we'll see [ends] three ways for it to end, and [worse] what to do when the news is bad.
+
+## A kite festival, and a deduction (party)
+
+```screen
+# Panda Industries __@ti1 makes kites__
+[left 38]
+image kite-festival 1:1 w=520
+[right]
+big @f1 Year 1: it holds __@f1b a kite festival__
+list plain
+- @f2 It deducts everything // __@f2b as advertising__
+- @f3 That saves __@f3b $100,000__ of tax
+--- @ex
+# An examiner could __@ti2 see a party__
+[left 38]
+image kite-examiner 1:1 w=520
+[right]
+big @e1 Was it all advertising?
+list plain
+- @e2 The kites: __@e2b probably__
+- @e3 The boat trip and the dinner: // __@e3b=yellow maybe not__
+- @e4 Then the company would // __@e4b pay some tax back__
+--- @qu
+# The books __@ti3 need a number today__
+table Panda Industries, Year 1 | Tax saving
+- @q1 On the tax return | ((@q1b=black $100,000))
+- @q2 On the books | @q2b ((@q2b+0.2 How much?))
+text @q3 Two steps give you the answer, __@q3b* in this order__
+```
+
+Panda Industries [ti1] makes kites. [f1] In Year 1, it holds [f1b] a huge kite festival on a beach. [f2] On its tax return, it deducts all of the costs [f2b] as advertising, [f3] and that saves it [f3b] $100,000 of tax. [ex] But an examiner from the IRS might look at the same festival, and [ti2] see a party. [e1] Was it all advertising? [e2] The kites and the prizes, [e2b] probably. [e3] The boat trip and the dinner for the managers, [e3b] maybe not. [e4] If the IRS says no to those, Panda would have to [e4b] pay some of the tax back. [qu] That could take years, but the books for Year 1 [ti3] need a number today. [q1] The return shows a saving of [q1b] $100,000. [q2] So on the books, [q2b] how much of that can Panda count? [q3] Two steps give you the answer, and you take them [q3b] in this order.
+
+## Step 1: would it hold up? (first)
+
+```screen
+# Step 1 __@ti1 is a yes or no question__
+stairs
+- @s1 Is it likely to // hold up? | @s1n No > Count nothing
+- @s2 (end) Go to step 2
+text @s3 Likely means __@s3b* more likely than not: over 50%__
+--- @me
+# Judge the position on __@ti2 its technical merits__
+[left 38]
+image law-books 1:1 w=460
+[right]
+big @g1 What decides it?
+list plain
+- @g2 What __@g2b the tax law__ says
+- @g3 What __@g3b the facts__ show
+- @g4 If the IRS examined it, would it // __@g4b* be sustained__?
+--- @lu
+# Assume that __@ti3 the IRS will look__
+[left 38]
+image dusty-files 1:1 w=460
+[right]
+list plain
+- @l1 "They check very few returns" // __@l1b=yellow* does not count__
+- @l2 Assume that they __@l2b examine this one__
+- @l3 And that they __@l3b know all the facts__
+--- @pa
+# Panda Industries __@ti4 passes step 1__
+[left 38]
+image preparer 1:1 w=460
+[right]
+list plain
+- @l4 Its advisers read // the law and the facts
+- @l5 It would __@l5b* probably hold up__
+```
+
+Step 1 [ti1] is a yes or no question. [s1] Is the deduction likely to hold up? [s3] Likely has an exact meaning here. It's [s3b] more likely than not, so the chance is over 50%. [s1n] If the answer is no, you count nothing, and you stop. [s2] If it's yes, you go to step 2. [me] And what do you judge? The rule says [ti2] the technical merits. [g1] That means [g2] what [g2b] the tax law says, [g3] and what [g3b] the facts show. [g4] So if the IRS examined it, would the position [g4b] be sustained? [lu] Now, here's a mistake that people make. [l1] Somebody at Panda says, they check very few returns, so nobody will ever ask. [l1b] That doesn't count. [l2] You have to [ti3] assume that the IRS will [l2b] examine this return, [l3] and that it will [l3b] know everything that you know. [pa] So Panda asks its tax advisers. [l4] They read the law and the facts, and they think that the deduction [l5] would [l5b] probably hold up. So the answer is yes, and it [ti4] passes step 1.
+
+## Step 2: how much would it keep? (second)
+
+```screen
+# Imagine that they __@ti0 settle__
+[left 38]
+image handshake 1:1 w=460
+[right]
+table Tax saving it keeps | Chance
+- @o1 $100,000 | ((@o1b=black 40%))
+- @o2 70,000 | ((@o2b=black 20%))
+- @o3 30,000 | ((@o3b=black 15%))
+- @o4 0 | ((@o4b=black 25%))
+--- @ad
+# Add up the chances, __@ti1 from the top__
+table Tax saving it keeps | Chance | This much, or more
+- @c1 $100,000 | 40% | @c1a ((@c1b=black 40%))
+- @c2 70,000 | 20% | @c2a ((@c2b 60%))
+- @c4 30,000 | 15% | 75%
+- @c5 0 | 25% | 100%
+text @c3 Stop at the first one that is __@c3b* over 50%__
+--- @ba
+# The answer is __@ti2 where the bar passes the middle__
+stack max=100 Every way it could end
+- @b1 gray 40 40% ;; Keeps // $100,000
+- @b2 green 20 20% ;; __@b2b* $70,000__
+- @b3 gray 15 15% ;; $30,000
+- @b4 gray 25 25% ;; Nothing
+- (mark) @mid 50 50%
+text @b5 It is the largest amount that is __@b6* more than 50% likely__
+--- @tr
+# Two other answers __@ti3=yellow look right__
+table Answer | Why people pick it | Why it is wrong
+- @x1 $100,000 | @x1b The highest chance, 40% | @x1c __@x1d=yellow 40% is not over 50%__
+- @x2 $58,500 | @x2b The average | @x2c __@x2d=yellow The rule has no average__
+```
+
+In step 2, imagine that Panda and the IRS [ti0] settle. How much of the saving would Panda keep? [o1] There's a [o1b] 40% chance that it keeps all $100,000. [o2] There's a [o2b] 20% chance that it keeps $70,000, [o3] [o3b] 15% for $30,000, [o4] and [o4b] 25% for nothing. [ad] Now add up the chances, [ti1] from the top. [c1] The chance of $100,000 is [c1a] [c1b] 40%. That's not enough. [c2] The chance of $70,000 or more is 40 plus 20, so it's [c2a] [c2b] 60%. [c3] That's the first one [c3b] over 50%, so you stop there. [c4] You never need [c5] the last two lines. [ba] Here's the same thing as a bar, with the best ending at the left. [b1] The first 40% isn't enough. [mid] The middle of the bar [ti2] is in the next part, [b2] so that's the answer. Panda counts [b2b] $70,000. [b3] [b4] [b5] The rule calls it the largest amount that's [b6] more than 50% likely, when you add up the chances. [tr] Two other answers [ti3] look right on the exam. [x1] One is $100,000, [x1b] because no other line has a higher chance. [x1c] But [x1d] 40% isn't over 50%. [x2] The other is $58,500, [x2b] which is the average of all four. [x2c] The rule [x2d] doesn't use an average.
+
+## The entry, and the statements (books)
+
+```screen
+# Record __@ti1 the part that you can't count__
+eq @j0 $100,000 | @j01 - $70,000 | @j02 = ((@j02+0.4 $30,000))
+journal End of Year 1
+- @j2 Dr __@j2+0.3* Income tax expense__ | 30,000
+- @j1 Cr Liability for __@j1b* unrecognized tax benefits__ | 30,000
+--- @is
+# The expense is __@ti2 higher than the tax return__
+statement Panda Industries ;; Income statement, Year 1 | Amount
+- @i1 Tax on the return | $500,000
+- @i2 Tax saving __@i2b not counted__ | 30,000
+- @i3 (double) Income tax expense | ((@i3b $530,000))
+--- @bs
+# The liability is __@ti3 tax it may have to pay__
+[left 38]
+image kite-examiner 1:1 w=460
+[right]
+list plain
+- @k1 It is about __@k1b the Year 1 return__
+- @k2 It is not __@k2b=yellow a deferred tax liability__
+- @k3 Nothing __@k3b reverses__ in a later year
+```
+
+So [j0] the return took $100,000, [j01] the books count $70,000, [j02] and $30,000 is left. [j1] Credit a liability, because Panda may have to pay that much to the IRS. Its name is long, [j1b] but it says what it is: a liability for unrecognized tax benefits. [j2] Debit income tax expense, because the books [ti1] can't count that saving yet. [is] Here's what that does to the income statement. [i1] Say that the tax on the return is $500,000. [i2] Add the $30,000 that Panda [i2b] can't count, [i3] and the expense is [i3b] $530,000. So it's [ti2] higher than the tax on the return. [bs] On the balance sheet, the $30,000 is [ti3] tax that Panda may have to pay, [k1] and it's about [k1b] the return for Year 1. [k2] So don't mix it up with [k2b] a deferred tax liability. That one comes from a difference between the books and the return that turns around later, and [k3] here, nothing [k3b] reverses.
+
+## What if the chances change? (odds)
+
+```screen
+# At 55%, __@ti1 you count it all__
+stack max=100 The first case
+- @a1 green 55 55% ;; __@a1b* Keeps $100,000__
+- @a2 gray 45 45% ;; Keeps less
+- (mark) @a3 50 50%
+text @a4 The liability is __@a4b $0__
+--- @ev
+# Exactly 50% __@ti2=yellow is not enough__
+stack max=100 The second case
+- @v1 gray 40 40% ;; Keeps // $100,000
+- @v2 gray 10 10% ;; $70,000
+- @v3 green 25 25% ;; __@v3b* $30,000__
+- @v4 gray 25 25% ;; Nothing
+- (mark) @v5 50 50%
+text @v6 The liability is __@v6b $70,000__
+--- @fa
+# If step 1 fails, __@ti3 you count nothing__
+table Chance to hold up: 40% | Tax saving counted | Liability
+- @n1 40% of $100,000? | @n1b __@n1c=yellow Not allowed__ | 
+- @n2 None of it | $0 | ((@n2b $100,000))
+text @n3 There is __@n3b* no step 2__
+```
+
+Now change the chances. [a1] In the first case, there's a 55% chance that Panda keeps it all. [a3] That's already past the middle, so you stop at the first line, and [ti1] count [a1b] the whole $100,000. [a2] It doesn't matter that there's still some doubt. [a4] The liability is [a4b] zero. [ev] In the second case, [v1] the top line is 40% again, [v2] but the next one is only 10%. Together, that's [v5] exactly 50%. And that [ti2] isn't enough, because the rule says more than 50%. [v3] So go down one more line, and count [v3b] $30,000. [v4] You don't need the last one. [v6] The liability is [v6b] $70,000. [fa] In the third case, the position fails step 1. Say that it has only a 40% chance to hold up. [n1] Then you might want to count 40% of the $100,000. [n1b] [n1c] No. [n2] You [ti3] count nothing, and the liability is the full [n2b] $100,000. [n3] There's [n3b] no step 2.
+
+## Interest and penalties (interest)
+
+```screen
+# If the IRS wins, __@ti1 it wants more than the tax__
+cards h=230
+- @p1 ![calendar] __@p1+0.2 Interest__ ;; The tax // __@p1b comes late__
+- @p2 ![fine-notice] __@p2+0.2 Penalties__ ;; If __@p2b the law // adds one__
+--- @po
+# Each company __@ti2 picks one place__ for them
+buckets
+- @h1 In one company
+  - @h1b __@h1c* Income tax expense__
+- @h2 In another
+  - @h2b __@h2c* Interest and other expense__
+text @h3 Then it makes __@h3b the same choice every year__
+--- @am
+# Interest __@ti3 adds up while you wait__
+tacct Interest payable
+- @h4 right Year 2 | $2,000
+- @h5 right Year 3 | $2,000
+- @h6 right Year 4 | $2,000
+- @h7 right (total) End of Year 4 | ((@h7b $6,000))
+```
+
+If the IRS wins, [ti1] it wants more than the tax. [p1] It wants interest, because the money [p1b] comes late, [p2] and there may be [p2b] a penalty. So Panda accrues those too, on the part that it didn't count. [po] And where do they go on the income statement? The company [ti2] picks one of two places. [h1] It can put them in [h1b] [h1c] income tax expense, [h2] or it can put them in [h2b] [h2c] interest and other expense. [h3] That's an accounting policy, so it has to make [h3b] the same choice every year. [am] Panda puts its interest in income tax expense. [h4] Say that it's $2,000 for Year 2, [h5] $2,000 for Year 3, [h6] and $2,000 for Year 4. [h7] So while Panda waits, the interest [ti3] adds up to [h7b] $6,000.
+
+## Three ways for it to end (ends)
+
+```screen
+# The liability stays until __@ti1 one of these happens__
+cards h=230
+- @w1 ![gavel] __@w1+0.2 Better news__ ;; A court allows // the same deduction
+- @w2 ![handshake] __@w2+0.2 It is settled__ ;; With the IRS, // or in court
+- @w3 ![case-closed] __@w3+0.2 Time runs out__ ;; The __@w3b* statute of // limitations__ ends
+--- @tm
+# For Panda Industries, __@ti2 time runs out in Year 5__
+timeline pad=0 0..5
+- @t0 year gray 0..1 Year 1
+- @t01 year gray 1..2 Year 2
+- @t02 year gray 2..3 Year 3
+- @t03 year gray 3..4 Year 4
+- @t04 year green 4..5 Year 5
+- @t1 0.5 The festival
+- @t2 1.6 Return filed
+- @t3 4.6 __@t3b No more time__ // to examine it
+- @t4 span green 1.6..4.6 The IRS can still look
+--- @te
+# So the liability __@ti3 goes away__
+journal Year 5
+- @y1 Dr __@y1+0.3 Liability for unrecognized tax benefits__ | 30,000
+- @y2 Dr __@y2+0.3 Interest payable__ | 6,000
+- @y3 Cr __@y3+0.3* Income tax expense__ | 36,000
+--- @no
+# Do not go back __@ti5=yellow and fix Year 1__
+[left 38]
+image calendar 1:1 w=460
+[right]
+list plain
+- @y4 It lowers the expense __@y4b* of Year 5__
+- @y5 Year 1 used what // the company __@y5b knew then__
+- @y6 So it was __@y6b not an error__
+--- @se
+# What if it __@ti4 settles in Year 3__?
+[left 38]
+image handshake 1:1 w=460
+[right]
+table Leaving out the interest | Amount
+- @z1 The liability | $30,000
+- @z2 Paid to the IRS | @z2b (20,000)
+- @z3 (double) Lower tax expense, Year 3 | ((@z3b $10,000))
+```
+
+That $30,000 stays on the balance sheet until [ti1] one of three things happens. [w1] First, new information can raise the chances. A court might allow the same deduction for another company. [w2] Second, Panda and the IRS can settle it. [w3] And third, time can run out. The IRS has only so long to examine a return, and that limit is called [w3b] the statute of limitations. [tm] Let's see that one. [t0] The festival was [t1] in Year 1, [t01] and Panda filed the return [t2] in Year 2. [t4] For three years, [t02] the IRS could [t03] still look, and it never did. [t04] In Year 5, [t3] [t3b] [ti2] the time runs out. [te] Now nobody can take the saving away, so the liability [ti3] goes away. [y1] Debit it for $30,000, because Panda won't pay that. [y2] Debit the interest, $6,000, because there's no late tax. [y3] And credit income tax expense for $36,000. [no] [y4] All of that goes into the expense [y4b] of Year 5. You don't [ti5] go back and fix Year 1. [y5] It used what Panda [y5b] knew at the time, [y6] so it [y6b] wasn't an error. [se] What if they [ti4] settle in Year 3? [z1] Take the $30,000 liability. [z2] Panda agrees to pay [z2b] $20,000 of it. [z3] It keeps the other [z3b] $10,000, and that lowers the tax expense of Year 3.
+
+## When the news is bad (worse)
+
+```screen
+# Another company __@ti1 loses in court__
+[left 38]
+image other-company 1:1 w=500
+[right]
+big @d1 In Year 2: the same deduction
+list plain
+- @d2 The court __@d2b=yellow does not allow it__
+- @d3 Panda Industries' chance is now // __@d3b* 50% or less__
+--- @dn
+# So Panda Industries has to __@ti2 take it all back__
+table The $100,000 | End of Year 1 | After the ruling
+- @d4 Tax saving counted | $70,000 | @d4b __@d4c $0__
+- @d5 Liability | 30,000 | @d5b ((@d5c $100,000))
+text @d6 Year 2's tax expense __@d6b* goes up by $70,000__
+--- @wh
+# Even early news __@ti3 belongs to Year 2__
+timeline pad=0 0..2
+- @v01 year gray 0..1 Year 1
+- @v02 year green 1..2 Year 2
+- @r1 1 ^ December 31 ;; Books close
+- @r2 1.25 __@r2b The ruling__
+- @r3 1.6 ^ Year 1 statements // are issued
+text @r4 Use what you know __@r4b* at the balance sheet date__
+```
+
+It can go the other way, too. [d1] Say that in Year 2, another company took the same deduction, and [ti1] it loses in court. [d2] The court [d2b] doesn't allow it. [d3] So now, the chance that Panda's deduction would hold up is [d3b] 50% or less. It fails step 1. [dn] Panda had counted $70,000 of the saving, and it has to [ti2] take all of that back. [d4] It now counts [d4b] [d4c] nothing, [d5] and the liability goes from $30,000 to [d5b] [d5c] $100,000. [d6] The extra $70,000 [d6b] goes into Year 2's tax expense. [wh] And what about the date? [v01] The books for Year 1 close [r1] on December 31. [v02] [r2] The court [r2b] rules in February, [r3] and the Year 1 statements only come out in March. You might want to change Year 1, but [ti3] the ruling belongs to Year 2. [r4] For a tax position, you use what you know [r4b] at the balance sheet date.
+
+## On one screen (recap)
+
+```screen
+# Two steps, __@ti1 then watch for changes__
+recap
+- @k01 :scale: Step 1 | @k01b More likely than not __@k01c* to hold up?__
+- @k02 :chart-pie: Step 2 | @k02b The largest amount __@k02c* over 50% likely__
+- @k03 :pencil: The rest | @k03b A __@k03c* liability__, and tax expense
+- @k04 :percent: Interest | @k04b Accrue it, and __@k04c* keep one policy__
+- @k05 :hourglass: The end | @k05b Better news, a settlement, or __@k05c* no more time__
+- @k06 :calendar: Any change | @k06b In __@k06c* the year it happens__
+```
+
+Here it is on one screen. There are two steps, [ti1] and then you watch for changes. [k01] In step 1, ask whether the position is [k01b] more likely than not [k01c] to hold up, and assume that the IRS looks. [k02] In step 2, [k02b] count the largest amount that's [k02c] over 50% likely. [k03] The rest is [k03b] [k03c] a liability, and it goes into tax expense. [k04] Accrue any interest and penalties, [k04b] and [k04c] keep one policy for them. [k05] The liability goes away with [k05b] better news, a settlement, or when [k05c] time runs out. [k06] And any change [k06b] goes into [k06c] the year it happens.
 
 ## Where to go next (outro)
 
-Two steps, one table, and you stop at the first number over 50%. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that takes you through a valuation allowance and an uncertain position. [next] Those are the main rules for income taxes. In the next video, we'll put them to work on four short problems. [date] See you there.
+So on the exam, do step 1 before you look at any table of chances. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll answer four tax questions about one company and one year. [date] See you there.
