@@ -27,7 +27,7 @@ logo johnson-johnson
 [left 38]
 image consumer 1:1 w=460
 [right]
-big @health Its __@chb consumer health business__
+big @health Its __@chb consumer health business__, // in 2023
 list plain
 - @brands __@tyl Tylenol, Band-Aid, and Listerine__
 - @apart ((@apart+0.4 A separate company now))
@@ -131,14 +131,14 @@ image supermarket 1:1 w=460
 [right]
 big @asd Asda, its __@brit British supermarkets__
 list plain
-- @nine9 Sold for __@g4 more than $9 billion__
+- @nine9 Sold in 2021, for __@g4 more than $9 billion__
 - @wm2 __@wm3=yellow No line__ for discontinued operations
 - @loss A loss of __@l5 $5.5 billion__, in with // its __@oth other gains and losses__
 --- @size
 # A big chain, next to a giant
 logo walmart | @asda asda
 stack max=559
-- @rev gray 559 __@h1 $559 billion__ ;; Walmart's revenue for the year
+- @rev gray 559 __@h1 $559 billion__ ;; Walmart's revenue for fiscal 2021
 stack max=559
 - @asda green 9.4 __@h2 $9.4 billion__ ;; What it agreed to sell Asda for: __@sli a sliver__
 text @stl It still sold groceries at home, and __@moc in many other countries__
@@ -176,7 +176,7 @@ cards h=280
 # Koala closes 3 of its 60 cafes
 [left 46]
 svg h=430
-<many picture="shop" count="60" across="10" x="0" y="6" size="60" step="67" gone="17 36 52" data-at="e1" />
+<many picture="shop" count="60" across="10" x="0" y="8" size="54" step="68" gone="17 36 52" data-at="e1" />
 [right]
 list
 - (v@own+0.4) @own __@c1 A component__: __@osc its own__ // sales and costs
@@ -194,7 +194,7 @@ big @e2b ((@e2b+0.1 Continuing operations))
 # Koala sells all 60 cafes
 [left 46]
 svg h=430
-<many picture="shop" count="60" across="10" x="0" y="6" size="60" step="67" gone="60" data-at="c3" />
+<many picture="shop" count="60" across="10" x="0" y="8" size="54" step="68" gone="60" data-at="c3" />
 [right]
 list
 - (v@c3) @c3 __@c3+0.3 A component__

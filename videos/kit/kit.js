@@ -9,6 +9,7 @@
   if (window.MEASURING) return; // build.mjs sizes the boards with everything in its final place
   const FAINT = 0.62; // black text at this strength is #737476, 4.7:1 on white
   const SHAPE = 0.45; // a bar that is still to grow, over which the full one then shows
+  const SOON = 0.25; // a part whose time comes this soon after its board's comes in at once. Any other is there in gray from the start, so no line is missing
   const CIRCLE = 0.22; // where a mark will go
   const GRAY = "rgb(96, 103, 112)", INK = "#1c1e21";
   const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .ink, .turn, .yes, .way";
@@ -60,6 +61,23 @@
       gsap.set(el, { transformOrigin: "50% 100%" });
       tl.fromTo(el, { y: 0 }, { y: -16, duration: 0.2, ease: "power2.out", immediateRender: false }, at).to(el, { y: 0, duration: 0.22, ease: "power2.in" }, at + 0.2);
       tl.to(el, { scaleY: 0.975, duration: 0.08, ease: "power1.out" }, at + 0.42).to(el, { scaleY: 1, duration: 0.24, ease: "power2.out" }, at + 0.5);
+    },
+    // A pale circle that shows behind the picture of the column that the voice is on, at its top right, once the picture has landed.
+    // It leaves as the voice goes on to another column or another part of the board, and is back when the voice is.
+    halo: (el, t) => {
+      const card = el.closest(".card"), board = el.closest(".board"), image = el.nextElementSibling, start = Number(board.dataset.startAt) + 0.5, end = Number(board.dataset.endAt), shape = Number(el.dataset.shape);
+      const tall = image.clientHeight - parseFloat(getComputedStyle(image).paddingTop), wide = Math.min(image.clientWidth, tall * shape), high = wide / shape, size = 0.74 * Math.min(wide, high);
+      Object.assign(el.style, { width: `${size}px`, height: `${size}px`, left: `${wide * 0.76 - size / 2}px`, top: `${image.clientHeight - high * 0.7 - size / 2}px` });
+      gsap.set(el, { opacity: 0 });
+      const turns = new Map(); // when the voice comes to something on the board, and in which column, or null for more than one or none
+      for (const part of board.querySelectorAll(".body [data-say]")) { const at = Number(part.dataset.t), on = part.closest(".card"); if (at >= Number(card.parentElement.querySelector(".halo").dataset.t)) turns.set(at, turns.has(at) && turns.get(at) !== on ? null : on); }
+      const order = [...turns].sort(([a], [b]) => a - b).filter(([, on], i, all) => !i || all[i - 1][1] !== on);
+      order.forEach(([at, on], i) => {
+        const from = Math.max(at, start) + (at === t ? 0.4 : 0.1), until = i + 1 < order.length ? order[i + 1][0] : end;
+        if (on !== card || until - from < 0.7) return;
+        tl.fromTo(el, { opacity: 0, scale: 0.6, x: -size * 0.16, y: size * 0.16 }, { opacity: 1, scale: 1, x: 0, y: 0, duration: 0.5, ease: "power2.out", immediateRender: false }, from);
+        if (i + 1 < order.length) tl.to(el, { opacity: 0, duration: 0.25, ease: "none" }, until);
+      });
     },
     // Speech bubbles that take turns over the heads in a picture, for as long as the board is up. The dots in them ripple.
     talk: (el, t) => {
@@ -165,7 +183,7 @@
     const board = el.closest(".board");
     const start = board ? Number(board.dataset.startAt) + 0.35 : 0;
     const solid = el.parentElement.closest("[data-solid]"); // grows over a faint copy of itself
-    if (!board || t < start + 1.1 || "hide" in el.dataset || solid || el.matches(SECRET)) { enter[fx](el, t, d); continue; }
+    if (!board || t < start + SOON || "hide" in el.dataset || solid || el.matches(SECRET)) { enter[fx](el, t, d); continue; }
     let above = el.parentElement.closest("[data-t]");
     while (above && !faint.has(above)) above = above.parentElement.closest("[data-t]");
     if (fx === "flow") { // an arrow stands in light gray until its turn
@@ -192,7 +210,7 @@
     if (above && faint.get(above) >= t - 0.01) continue; // it wakes with the part it is in
     if (above) {
       tl.fromTo(el, { opacity: 1 }, { opacity: FAINT, duration: 0.45, ease: rest }, faint.get(above));
-    } else tl.fromTo(el, { opacity: 0 }, { opacity: FAINT, duration: 0.5, ease: "none" }, start);
+    } else tl.fromTo(el, { opacity: 0 }, { opacity: FAINT, duration: Math.min(0.5, t - start), ease: "none" }, start);
     tl.fromTo(el, { opacity: FAINT }, { opacity: 1, duration: 0.45, ease: wake, immediateRender: false }, Math.max(t, above ? faint.get(above) + 0.45 : t));
   }
   // Until its mark comes, a line shows a faint circle where the mark will go. It is plain, so it does not say which mark.

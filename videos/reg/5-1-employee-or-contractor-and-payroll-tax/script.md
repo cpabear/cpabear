@@ -46,22 +46,23 @@ list plain
 - @just We will follow just __@just+0.6 $100__ of it
 --- @e1
 # What happens to $100 of Mia's pay?
-svg h=600
+svg h=644
 <g data-at="e1"><text x="0" y="32" font-weight="500" hl="n1">As an employee</text></g>
 <g data-at="e1" data-fx="sweep"><bar x="0" y="62" width="1320" class="gray" /></g>
 <g data-at="e1+0.4"><text x="0" y="190">$92.35</text><text class="ax" x="0" y="247">Left, before income tax</text></g>
 <g data-at="e2" data-fx="fade"><bar x="1337" y="62" width="107" class="dark" /></g>
 <g data-at="e2+0.3"><text x="1445" y="190" text-anchor="end" ring="p1">$7.65</text><text class="ax" x="1445" y="247" text-anchor="end">Taken from Mia's pay</text></g>
 <g data-at="ssm"><text x="1178" y="190" text-anchor="end">Social Security and Medicare</text></g><g data-at="fica"><text x="1290" y="190" text-anchor="end" hl="fica+0.5">(FICA)</text></g>
+<g data-at="fica+0.3"><text class="ax" x="1445" y="304" text-anchor="end">FICA is the Federal Insurance Contributions Act</text></g>
 <g data-at="e3" data-fx="fade"><bar x="1473" y="62" width="107" class="green" /></g>
 <g data-at="e3+0.3"><text x="1580" y="32" text-anchor="end" hl="p2">Grizzly adds $7.65</text></g>
-<g data-at="c1"><text x="0" y="372" font-weight="500" hl="n2">As a contractor</text></g>
-<g data-at="c1" data-fx="sweep"><bar x="0" y="402" width="1224" class="gray" /></g>
-<g data-at="c1+0.4"><text x="0" y="530">$85.87</text><text class="ax" x="0" y="587">Left, before income tax</text></g>
-<g data-at="c2" data-fx="fade"><bar x="1241" y="402" width="203" class="dark" /></g>
-<g data-at="c2+0.3"><text x="1445" y="530" text-anchor="end" ring="p4">$14.13</text><text class="ax" x="1445" y="587" text-anchor="end">Mia pays both halves</text></g>
-<g data-at="setax"><text x="1270" y="530" text-anchor="end" hl="setax+0.3">Self-employment tax</text></g>
-<g data-at="c3"><text x="1580" y="372" text-anchor="end" hl="p3">Grizzly adds $0</text></g>
+<g data-at="c1"><text x="0" y="416" font-weight="500" hl="n2">As a contractor</text></g>
+<g data-at="c1" data-fx="sweep"><bar x="0" y="446" width="1224" class="gray" /></g>
+<g data-at="c1+0.4"><text x="0" y="574">$85.87</text><text class="ax" x="0" y="631">Left, before income tax</text></g>
+<g data-at="c2" data-fx="fade"><bar x="1241" y="446" width="203" class="dark" /></g>
+<g data-at="c2+0.3"><text x="1445" y="574" text-anchor="end" ring="p4">$14.13</text><text class="ax" x="1445" y="631" text-anchor="end">Mia pays both halves</text></g>
+<g data-at="setax"><text x="1270" y="574" text-anchor="end" hl="setax+0.3">Self-employment tax</text></g>
+<g data-at="c3"><text x="1580" y="416" text-anchor="end" hl="p3">Grizzly adds $0</text></g>
 --- @half
 # The rate is __@r15 15.3%__, but not on all of it
 stack @h1 max=100 The __@whl $100__ that Mia earns
@@ -78,15 +79,22 @@ Let's start with the money. [mi] Mia [pot] takes pictures of tents for Grizzly I
 
 ```screen
 # Two of these taxes are shared, and two are not
-svg h=604
+svg h=626
 <g data-at="ss"><text x="0" y="36" font-weight="500">Social Security</text><text class="ax" x="0" y="80" hl="f1">6.2% from each side</text></g>
 <g data-at="ss" data-fx="sweep"><bar x="602" y="0" width="694" height="52" class="gray" /></g><g data-at="ss+0.4"><text x="602" y="96" hl="s1">The first $184,500, in 2026</text></g>
 <g data-at="med"><text x="0" y="198" font-weight="500">Medicare</text><text class="ax" x="0" y="242" hl="f2">1.45% from each side</text></g>
 <g data-at="med" data-fx="sweep"><bar x="602" y="162" width="978" height="52" class="gray" /></g><g data-at="med+0.4"><text x="602" y="258" hl="s2">Every dollar</text></g>
 <g data-at="ext"><text x="0" y="360" font-weight="500">Additional Medicare</text></g><g data-at="exr"><text class="ax" x="0" y="404" hl="s4=yellow">0.9% from the employee only</text></g>
 <g data-at="ext" data-fx="sweep"><bar x="1354" y="324" width="226" height="52" class="green" /></g><g data-at="ext+0.4"><text x="1580" y="420" text-anchor="end" hl="s3">Over $200,000</text></g>
-<g data-at="fut"><text x="0" y="522" font-weight="500" hl="ftx">FUTA</text></g><g data-at="fur"><text class="ax" x="0" y="566" hl="s6">0.6% from the employer only</text></g>
-<g data-at="fut" data-fx="sweep"><bar x="602" y="486" width="26" height="52" class="green" /></g><g data-at="fut+0.4"><text x="602" y="582" hl="s5">The first $7,000</text></g>
+<g data-at="fut"><text x="0" y="522" font-weight="500" hl="ftx">FUTA</text><text class="ax" x="0" y="566" hl="unm">Federal Unemployment Tax Act</text><text class="ax" x="0" y="610" hl="eon">0.6% from the employer only</text></g>
+<g data-at="fut" data-fx="sweep"><bar x="602" y="486" width="26" height="52" class="green" /></g><g data-at="fut+0.4"><text x="602" y="582">The first $7,000</text></g>
+--- @frate
+# FUTA is usually 0.6%
+table On __@s5 the first $7,000__ of a worker's wages | Rate
+- @frate The federal rate | ((@six=black 6.0%))
+- @crd Less a credit for __@sut state unemployment tax__ | (5.4%)
+- (total) @fur What Grizzly pays | ((@s6 0.6%))
+text @non Nothing comes out of __@mpy Mia's pay__
 --- @year
 # Mia costs __@s7 $4,632 more__ as an employee
 table Grizzly's cost for the year | Employee | Contractor
@@ -96,7 +104,7 @@ table Grizzly's cost for the year | Employee | Contractor
 - (total) @y4 __@y4+0.15=arrow Total__ | ((@tha $64,632)) | ((@tha+0.4=black $60,000))
 ```
 
-Now the four taxes, one at a time. The exam likes to ask where each one starts and stops. [ss] Social Security is [f1] 6.2% from each side, but only up to a limit. For 2026, that's [s1] the first $184,500 of wages. [med] Medicare is [f2] 1.45% from each side, and it [s2] never stops. Put the two together, and you've got the 7.65%. [ext] The other two aren't shared. Once wages pass [s3] $200,000, there's another 0.9% of Medicare tax, and it comes [exr] [s4] only from the employee. Grizzly withholds it, but it doesn't match it. [fut] And the last one is only Grizzly's. It's [ftx] FUTA, for unemployment. The rate is 6% of the first [s5] $7,000, but there's a credit for state unemployment tax, so it's usually [fur] [s6] 0.6%. Nothing comes out of Mia's pay for it. [year] So here's Grizzly's year. [y1] Mia's [y60] $60,000. [y2] Its share of FICA is [s8] $4,590. [y3] FUTA is [s9] $42. [y4] That's [s7] $4,632 more [tha] than a contractor would cost.
+Now the four taxes, one at a time. The exam likes to ask where each one starts and stops. [ss] Social Security is [f1] 6.2% from each side, but only up to a limit. For 2026, that's [s1] the first $184,500 of wages. [med] Medicare is [f2] 1.45% from each side, and it [s2] never stops. Put the two together, and you've got the 7.65%. [ext] The other two aren't shared. Once wages pass [s3] $200,000, there's another 0.9% of Medicare tax, and it comes [exr] [s4] only from the employee. Grizzly withholds it, but it doesn't match it. [fut] And the last one is [eon] only Grizzly's. It's [ftx] FUTA, for [unm] unemployment. [frate] The rate is [six] 6% of the first [s5] $7,000, but there's [crd] a credit for [sut] state unemployment tax, so it's usually [fur] [s6] 0.6%. [non] Nothing comes out of [mpy] Mia's pay for it. [year] So here's Grizzly's year. [y1] Mia's [y60] $60,000. [y2] Its share of FICA is [s8] $4,590. [y3] FUTA is [s9] $42. [y4] That's [s7] $4,632 more [tha] than a contractor would cost.
 
 ## A salary above the limits (ceo)
 
@@ -159,7 +167,7 @@ logo fedex
 [left 38]
 image van 4:3 w=520
 [right]
-big @drv About __@n23 2,300 full-time drivers__ // in California
+big @drv About __@n23 2,300 full-time drivers__ // in California, 2000 to 2007
 list plain
 - @call They were __@call+0.4 called contractors__
 - @agr And on paper, nobody could set // __@d8 their hours__, or their route
@@ -176,7 +184,7 @@ buckets
   - @d4 __@d4 A uniform__, and a clean shave
   - @d5 __@d5 Hair__ neat and trimmed
 - @s3 The day
-  - @s3 Loads planned to fill // __@d6 9.5 to 11 hours__
+  - @s3 A load that fills // __@d6 9.5 to 11 hours__
 --- @hold
 # The court looked past the label
 logo fedex

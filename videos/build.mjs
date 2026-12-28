@@ -232,7 +232,7 @@ const table = (args, items, start, kind) => {
   let heads = args.trim(); // one with no | heads the first column alone
   if (kind === "st") [caption, heads] = args.includes("|") ? [args.slice(0, args.indexOf("|")).trim(), args.slice(args.indexOf("|"))] : [args, ""];
   // A column of amounts lines up on the right, and any other on the left.
-  const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?([%x)]|[FU])?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~|__|\(\(|\)\)|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
+  const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?(%?\)|[%x]|[FU])?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?(=[a-z]+)?!?|\*\*|==|~~|__|\(\(|\)\)|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
   const onRight = Array.from({ length: Math.max(...items.map((i) => cells(i.rest).length)) }, (_, c) => {
     const own = items.map((i) => (cells(i.rest)[c] ?? "").trim()).filter(Boolean);
     return c > 0 && (kind === "st" || (own.length > 0 && own.filter(amount).length * 2 >= own.length));
@@ -392,7 +392,7 @@ const BLOCKS = {
       const m = /^(?::([a-z0-9-]+):|!\[([\w-]+)( talk)?\])\s*/.exec(item.rest);
       const body = m ? item.rest.slice(m[0].length) : item.rest;
       const seen = m?.[2] && !fx(times[n]).includes("data-hide"); // a picture is in full color from the start, and only its words wait
-      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${cut ? ` style="--wide:${px(tall * (1 - less(n)) * shapes[n])}"` : ""}${seen ? "" : fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}"${m[2] && several && item.time != null ? ` data-hide="1"${fx(times[n], "hop")}` : ""}>${m[1] ? icon(m[1]) : pic(m[2], less(n))}${m[3] ? talk(m[2], tall * (1 - less(n)), times[n]) : ""}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${heads[n] ? headed(body, heads[n]) : pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>${cut && n < last ? cutOff(n) : ""}`;
+      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${cut ? ` style="--wide:${px(tall * (1 - less(n)) * shapes[n])}"` : ""}${seen ? "" : fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}"${m[2] && several && item.time != null ? ` data-hide="1"${fx(times[n], "hop")}` : ""}>${m[2] && several && item.time != null ? `<i class="halo" data-hide="1" data-shape="${shapes[n].toFixed(3)}"${fx(times[n], "halo")}></i>` : ""}${m[1] ? icon(m[1]) : pic(m[2], less(n))}${m[3] ? talk(m[2], tall * (1 - less(n)), times[n]) : ""}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${heads[n] ? headed(body, heads[n]) : pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>${cut && n < last ? cutOff(n) : ""}`;
     }).join("")}</div>`;
     function headed(body, { src, tall }) {
       const [name, ...rest] = body.split(/\s*;;\s*/), [time] = takeCue(name);
