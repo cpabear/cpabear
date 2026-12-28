@@ -1356,6 +1356,14 @@ No company fits.
 - Careful: estimates, of forms to individuals. Someone may get both kinds, so do not add the people.
 - Source: https://www.irs.gov/pub/irs-pdf/p5385.pdf (opened, yes)
 
+### Cedar Fair, amusement parks in a partnership (logo: none)
+- What happened: Cedar Fair ran amusement parks, such as Cedar Point, as a partnership whose units traded on an exchange. For 2023 it paid $1.20 of cash a unit. Its tax booklet told the owners that this cash was not a dividend, and that they would each get a Schedule K-1.
+- What it shows: a partnership's owner is taxed on a share of the income, and not on the cash as a dividend.
+- Quote, exact: "For tax purposes it is a partnership, not a corporation, and cash distributions are not treated as dividends."
+- For the slide's source line: Cedar Fair, tax booklet for 2023
+- Careful: units, not shares. It paid a tax on gross income, so do not say that it paid no tax. Do not use it for losses. It became part of Six Flags in July 2024.
+- Source: https://www.sec.gov/Archives/edgar/data/811532/000081153224000035/fun-20231231.htm (the writer opened it); the 2024 booklet has the same words: https://s204.q4cdn.com/155295784/files/doc_downloads/2025/03/2024-Cedar-Fair-L-P-Tax-Instruction-Booklet.pdf (the writer opened it)
+
 ## 9.8 Four hurdles for a loss
 
 ### A guarantee is not basis (no logo)
