@@ -12,8 +12,8 @@ spoken: shine
 ```screen
 # The tax law puts workers in two groups
 cards h=320
-- @emp ![mia] Employee ;; The business __@h1 controls how__ the work is done
-- @con ![owen] Independent contractor ;; __@h0 Runs a business__, and promises __@h2 a result__
+- @emp ![mia] Employee ;; The business // __@h1 controls how__ the work is done
+- @con ![owen] Independent contractor ;; __@h0 Runs a business__, // and promises __@h2 a result__
 --- @matters
 # It matters because of the payroll taxes
 table What the business does | Employee | Contractor
@@ -64,11 +64,12 @@ svg h=600
 stack @h1 max=100 The $100 that Mia earns
 - @h2 gray 92.35 __@p5 $92.35__ ;; Taxed at 15.3%
 - @h6 (hatch) 7.65 $7.65 ;; __@p6=yellow Left out__
+text @both An employee pays no tax on that half, so __@both2 Mia does not, either__
 eq @h3 $92.35 × __@p8 15.3%__ | @h4 = ((@p7 **$14.13**))
 text @h5 She deducts __@h7 half__ when she figures her adjusted gross income
 ```
 
-Let's start with the money. [mi] Mia takes pictures of tents for Grizzly Inc., which sells camping gear, [sixty] and it pays her [s60] $60,000 a year. [just] Follow just $100 of that. [e1] Say she's [n1] an employee. Before she ever sees the money, [e2] Grizzly takes out [p1] $7.65, for Social Security and Medicare. That's her share, and it's called FICA. [e3] Then Grizzly adds [p2] $7.65 of its own, on top of the $100. So each side pays half. [c1] Now make her [n2] a contractor. Nobody takes anything out of her pay, [c3] and Grizzly [p3] adds nothing. [c2] So Mia pays both halves herself, as self-employment tax. If she has no expenses, it comes to [p4] $14.13. Why isn't it exactly double? [half] The rate is double. It's 15.3%. [h1] But you don't use the whole $100. [h2] You use [p5] 92.35% of it. [h6] The rest gets [p6] left out, to stand in for the employer's half. An employee doesn't pay this tax on the employer's half, so Mia doesn't, either. [h3] Take [p8] 15.3% of what's left, [h4] and that's [p7] $14.13. [h5] Then she gets one more break. She can deduct [h7] half of the tax when she figures her adjusted gross income.
+Let's start with the money. [mi] Mia takes pictures of tents for Grizzly Inc., which sells camping gear, [sixty] and it pays her [s60] $60,000 a year. [just] Follow just $100 of that. [e1] Say she's [n1] an employee. Before she ever sees the money, [e2] Grizzly takes out [p1] $7.65, for Social Security and Medicare. That's her share, and it's called FICA. [e3] Then Grizzly adds [p2] $7.65 of its own, on top of the $100. So each side pays half. [c1] Now make her [n2] a contractor. Nobody takes anything out of her pay, [c3] and Grizzly [p3] adds nothing. [c2] So Mia pays both halves herself, as self-employment tax. If she has no expenses, it comes to [p4] $14.13. Why isn't it exactly double? [half] The rate is double. It's 15.3%. [h1] But you don't use the whole $100. [h2] You use [p5] 92.35% of it. [h6] The rest gets [p6] left out, to stand in for the employer's half. [both] An employee doesn't pay this tax on the employer's half, [both2] so Mia doesn't, either. [h3] Take [p8] 15.3% of what's left, [h4] and that's [p7] $14.13. [h5] Then she gets one more break. She can deduct [h7] half of the tax when she figures her adjusted gross income.
 
 ## Four taxes, and who pays each one (four)
 
@@ -129,8 +130,8 @@ doc Agreement ;; Grizzly Inc. and Mia
 [right]
 cap @real What __@g0 really happens__
 list
-- @f1 She works __@g1 9 to 5__, in Grizzly's studio
-- @f2 Grizzly __@g2 taught her how__ to light a tent
+- @f1 She works __@g1 9 to 5__, // in Grizzly's studio
+- @f2 Grizzly __@g2 taught her how__ // to light a tent
 - @f3 She uses __@g3 Grizzly's cameras__
 - @f4 There is __@g4 no end date__
 --- @q
@@ -249,7 +250,7 @@ buckets
 - @pt For payroll tax
   - @pt Who controls __@pt+0.6 how the work is done__?
 - @mw For minimum wage and overtime
-  - @dep Does the worker depend on the // business __@dep2 to make a living__?
+  - @dep Does the worker depend on // the business __@dep2 to make a living__?
 ```
 
 And getting it wrong can cost more than tax. Around 1990, Microsoft had freelancers [m1] who had signed agreements. The agreements said that they were [c2f] contractors, [owntax] and that they'd pay their own taxes. [m2] But they worked on the [c2a] same teams as Microsoft's employees, for the same supervisors, and the [c2b] same hours. [m3] The IRS audited, and decided that [emp4] many of them were [c2c] employees. [wh] So Microsoft should have been withholding tax all along. [m4] Then the workers went to court. [ben] If they were employees, what about the employee benefits? [spp] In 1997, a federal appeals court said that they could take part in the company's [c2d] stock purchase plan, going back to when they worked there. [flsa] One warning for the exam. [pt] All of this is the test for payroll tax. [mw] Minimum wage and overtime use a separate one, which asks [dep] if the worker really depends on the business [dep2] to make a living.
@@ -257,6 +258,15 @@ And getting it wrong can cost more than tax. Around 1990, Microsoft had freelanc
 ## When the law has already decided (statute)
 
 ```screen
+# Sometimes there is no test to run
+[left 38]
+image gavel 1:1 w=470
+[right]
+big @cong Congress already decided
+list plain
+- @first The first group: // __@first+0.8 statutory employees__
+- @four There are __@four+0.3 four kinds__
+--- @a1
 # Statutory employees: the test does not matter
 cards h=230
 - @a1 ![insurance] Life insurance agent ;; Full time
@@ -288,10 +298,10 @@ image contract 1:1 w=460
 list numbers
 - @l2 Pay __@l2+0.2 by the sale__, not by the hour
 - @l3 __@l3+0.2 A written contract__ that says // __@l4 not an employee__
-text @self Then they are __@self+0.6 self-employed__, // even if the business trains them
+text @self Then they are __@self+0.6 self-employed__, // __@tr even if the business trains them__
 ```
 
-For a few kinds of work, you don't run the test at all, because Congress already decided. The first group is called statutory employees, and there are four. [a1] Full-time life insurance agents. [a2] Full-time traveling salespeople, who take orders from businesses. [a3] Drivers who deliver food, laundry, or drinks other than milk, on commission. [a4] And people who work at home, with your materials, and make things [l6] the way you want them. [own] They have to do the work themselves, [keep] and keep doing it, [mon] without much of their own money in it, apart from a car or a truck. [a5] For them, the business withholds Social Security and Medicare, and pays its half. That's [a6] FICA. [l1] But it doesn't withhold income tax. [box] They get a W-2 with a special box checked, [sc] and they deduct their expenses on Schedule C. [non] The second group goes the other way. They're statutory nonemployees, and there are only two. [b1] Licensed real estate agents, [b2] and direct sellers, who sell things [l7] in people's homes. [b3] They have to be paid [l2] by the sale, not by the hour, [l3] and a written contract has to say that they [l4] won't be treated as employees. [self] Then they're self-employed, even if the business trains them and tells them when to show up. This is the one place where the contract does matter.
+For a few kinds of work, you don't run the test at all, [cong] because Congress already decided. [first] The first group is called statutory employees, [four] and there are four. [a1] Full-time life insurance agents. [a2] Full-time traveling salespeople, who take orders from businesses. [a3] Drivers who deliver food, laundry, or drinks other than milk, on commission. [a4] And people who work at home, with your materials, and make things [l6] the way you want them. [own] They have to do the work themselves, [keep] and keep doing it, [mon] without much of their own money in it, apart from a car or a truck. [a5] For them, the business withholds Social Security and Medicare, and pays its half. That's [a6] FICA. [l1] But it doesn't withhold income tax. [box] They get a W-2 with a special box checked, [sc] and they deduct their expenses on Schedule C. [non] The second group goes the other way. They're statutory nonemployees, and there are only two. [b1] Licensed real estate agents, [b2] and direct sellers, who sell things [l7] in people's homes. [b3] They have to be paid [l2] by the sale, not by the hour, [l3] and a written contract has to say that they [l4] won't be treated as employees. [self] Then they're self-employed, [tr] even if the business trains them and tells them when to show up. This is the one place where the contract does matter.
 
 ## What Grizzly has to do (duties)
 

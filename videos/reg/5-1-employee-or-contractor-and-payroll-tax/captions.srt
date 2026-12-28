@@ -172,12 +172,12 @@ The rest gets left out, to stand
 in for the employer's half.
 
 40
-00:02:05,158 --> 00:02:08,221
+00:02:05,158 --> 00:02:08,238
 An employee doesn't pay this
 tax on the employer's half,
 
 41
-00:02:08,221 --> 00:02:09,858
+00:02:08,238 --> 00:02:09,858
 so Mia doesn't, either.
 
 42
@@ -669,12 +669,12 @@ which asks if the worker really depends
 on the business to make a living.
 
 151
-00:07:51,860 --> 00:07:54,465
+00:07:51,860 --> 00:07:54,580
 For a few kinds of work, you
 don't run the test at all,
 
 152
-00:07:54,465 --> 00:07:56,400
+00:07:54,580 --> 00:07:56,400
 because Congress already decided.
 
 153
@@ -683,224 +683,224 @@ The first group is called statutory
 employees, and there are four.
 
 154
-00:08:00,720 --> 00:08:02,740
+00:08:02,550 --> 00:08:04,570
 Full-time life insurance agents.
 
 155
-00:08:02,940 --> 00:08:06,600
+00:08:04,770 --> 00:08:08,430
 Full-time traveling salespeople,
 who take orders from businesses.
 
 156
-00:08:06,880 --> 00:08:08,952
+00:08:08,710 --> 00:08:10,782
 Drivers who deliver food, laundry,
 
 157
-00:08:08,952 --> 00:08:11,820
+00:08:10,782 --> 00:08:13,650
 or drinks other than milk, on commission.
 
 158
-00:08:11,820 --> 00:08:14,290
+00:08:13,650 --> 00:08:16,120
 And people who work at
 home, with your materials,
 
 159
-00:08:14,290 --> 00:08:16,340
+00:08:16,120 --> 00:08:18,170
 and make things the way you want them.
 
 160
-00:08:18,330 --> 00:08:21,150
+00:08:20,160 --> 00:08:22,980
 They have to do the work
 themselves, and keep doing it,
 
 161
-00:08:21,150 --> 00:08:24,650
+00:08:22,980 --> 00:08:26,480
 without much of their own money in
 it, apart from a car or a truck.
 
 162
-00:08:24,870 --> 00:08:28,246
+00:08:26,700 --> 00:08:30,076
 For them, the business withholds
 Social Security and Medicare,
 
 163
-00:08:28,246 --> 00:08:29,610
+00:08:30,076 --> 00:08:31,440
 and pays its half.
 
 164
-00:08:29,710 --> 00:08:30,710
+00:08:31,540 --> 00:08:32,540
 That's FICA.
 
 165
-00:08:30,870 --> 00:08:32,810
+00:08:32,700 --> 00:08:34,640
 But it doesn't withhold income tax.
 
 166
-00:08:33,030 --> 00:08:35,990
+00:08:34,860 --> 00:08:37,820
 They get a W-2 with a special box checked,
 
 167
-00:08:35,990 --> 00:08:38,450
+00:08:37,820 --> 00:08:40,280
 and they deduct their
 expenses on Schedule C.
 
 168
-00:08:40,000 --> 00:08:41,860
+00:08:41,830 --> 00:08:43,690
 The second group goes the other way.
 
 169
-00:08:41,860 --> 00:08:45,400
+00:08:43,690 --> 00:08:47,230
 They're statutory nonemployees,
 and there are only two.
 
 170
-00:08:45,540 --> 00:08:48,400
+00:08:47,370 --> 00:08:50,230
 Licensed real estate
 agents, and direct sellers,
 
 171
-00:08:48,400 --> 00:08:50,460
+00:08:50,230 --> 00:08:52,290
 who sell things in people's homes.
 
 172
-00:08:52,530 --> 00:08:55,410
+00:08:54,360 --> 00:08:57,240
 They have to be paid by
 the sale, not by the hour,
 
 173
-00:08:55,410 --> 00:08:59,310
+00:08:57,240 --> 00:09:01,140
 and a written contract has to say that
 they won't be treated as employees.
 
 174
-00:08:59,450 --> 00:09:00,874
+00:09:01,280 --> 00:09:03,280
 Then they're self-employed,
 
 175
-00:09:00,874 --> 00:09:04,530
+00:09:03,280 --> 00:09:06,360
 even if the business trains them
 and tells them when to show up.
 
 176
-00:09:04,650 --> 00:09:07,750
+00:09:06,480 --> 00:09:09,580
 This is the one place where
 the contract does matter.
 
 177
-00:09:09,352 --> 00:09:11,552
+00:09:11,182 --> 00:09:13,382
 That decides what Grizzly has to do.
 
 178
-00:09:11,552 --> 00:09:14,332
+00:09:13,382 --> 00:09:16,162
 For Mia, it withholds income tax and FICA.
 
 179
-00:09:14,332 --> 00:09:16,712
+00:09:16,162 --> 00:09:18,542
 It pays its own share
 of FICA, and the FUTA.
 
 180
-00:09:16,712 --> 00:09:19,672
+00:09:18,542 --> 00:09:21,502
 And after the year ends,
 she gets a Form W-2.
 
 181
-00:09:19,792 --> 00:09:23,412
+00:09:21,622 --> 00:09:25,242
 For Owen, it withholds nothing,
 and it pays no payroll tax.
 
 182
-00:09:23,572 --> 00:09:26,748
+00:09:25,402 --> 00:09:28,578
 It just reports what it
 paid him, on Form 1099-NEC,
 
 183
-00:09:26,748 --> 00:09:30,452
+00:09:28,578 --> 00:09:32,282
 if that's $2,000 or more in 2026.
 
 184
-00:09:30,632 --> 00:09:34,132
+00:09:32,462 --> 00:09:35,962
 It used to be $600, so
 watch for the old number.
 
 185
-00:09:34,132 --> 00:09:36,352
+00:09:35,962 --> 00:09:38,182
 And if Grizzly treats Mia like Owen?
 
 186
-00:09:36,352 --> 00:09:39,472
+00:09:38,182 --> 00:09:41,302
 Then it can owe all the tax that
 it should've withheld and paid,
 
 187
-00:09:39,472 --> 00:09:41,692
+00:09:41,302 --> 00:09:43,522
 with penalties and interest on top.
 
 188
-00:09:43,243 --> 00:09:44,403
+00:09:45,073 --> 00:09:46,233
 Here's the whole thing.
 
 189
-00:09:44,403 --> 00:09:46,003
+00:09:46,233 --> 00:09:47,833
 Both sides pay FICA.
 
 190
-00:09:46,003 --> 00:09:51,323
+00:09:47,833 --> 00:09:53,153
 Only the employee pays the extra 0.9%,
 and only the employer pays FUTA.
 
 191
-00:09:51,323 --> 00:09:55,103
+00:09:53,153 --> 00:09:56,933
 A contractor pays self-employment
 tax, and the business pays nothing.
 
 192
-00:09:55,103 --> 00:09:57,623
+00:09:56,933 --> 00:09:59,453
 And to know which one you've
 got, don't read the label.
 
 193
-00:09:57,623 --> 00:09:59,823
+00:09:59,453 --> 00:10:01,653
 Ask who controls how the work is done.
 
 194
-00:09:59,823 --> 00:10:03,063
+00:10:01,653 --> 00:10:04,893
 And for six kinds of work,
 the law has already answered.
 
 195
-00:10:04,671 --> 00:10:08,209
+00:10:06,501 --> 00:10:10,039
 So the next time you see a delivery
 van, or get into somebody's car,
 
 196
-00:10:08,209 --> 00:10:10,671
+00:10:10,039 --> 00:10:12,501
 ask who controls how that work gets done.
 
 197
-00:10:10,671 --> 00:10:12,271
+00:10:12,501 --> 00:10:14,101
 Then you'll know who pays the tax.
 
 198
-00:10:12,391 --> 00:10:16,220
+00:10:14,221 --> 00:10:18,050
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 199
-00:10:16,220 --> 00:10:19,651
+00:10:18,050 --> 00:10:21,481
 and a simulation where you
 sort out the workers yourself.
 
 200
-00:10:19,831 --> 00:10:22,914
+00:10:21,661 --> 00:10:24,744
 In the next video, we'll count
 employees, part-timers and all,
 
 201
-00:10:22,914 --> 00:10:25,671
+00:10:24,744 --> 00:10:27,501
 to see if a company has
 to offer health coverage.
 
 202
-00:10:25,671 --> 00:10:26,571
+00:10:27,501 --> 00:10:28,401
 See you there.

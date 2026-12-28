@@ -53,7 +53,7 @@ stack max=397
 - @w2 green 205 __@m2 $205 million__ ;; Cash
 --- @w3
 # Three months later, it was bankrupt
-text @m3 "...__@m3=line substantial doubt__ exists about the Company's ability to continue as a going concern."
+text @m3 "...__@m3=line substantial doubt__ exists about the Company's // ability to continue as a going concern."
 timeline 0..12
 - @w3 2 w=360 August 8 ;; It gives the warning
 - @w4 10 w=360 __@w4+0.2 November 6__ ;; It files for __@m4 bankruptcy__
@@ -79,7 +79,7 @@ table Koala Inc. |
 - @cash Cash on __@k0 March 15__ | ((@k1 $900,000))
 - @loss Lost each month | ((@k2 $70,000))
 - @loan A loan to pay back in __@k4 November__ | ((@k3 $400,000))
-text @say The numbers are right, and it __@sy=yellow might not live__ through the year
+text @say The numbers are right, and Koala __@sy=yellow might not live__ through the year
 ```
 
 We'll follow one company from start to finish. Koala Inc. [tents] sells tents and hiking boots, [priv] and it isn't a public company. [num] We're its auditors, and every number checks out. [cash] Today is [k0] March 15, and it has [k1] $900,000 in the bank. But look a little longer. [loss] It loses about [k2] $70,000 a month. [loan] And in [k4] November, it has to pay back a loan of [k3] $400,000. [say] So the numbers are right, and the company still [sy] might not live through the year.
@@ -200,13 +200,14 @@ A plan only helps if it passes two tests. [pt1] It has to be probable that the p
 
 ```screen
 # Her money keeps the line above zero
-chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 November 15, 12 March 15"
+chart h=560 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 November 15, 12 March 15"
 - @old hline gray 0
 - @old (hl@ow) line gray 0,900000 8,340000 8,-60000 12,-340000 ;; Without her money
 - @up line green 0,900000 7,410000 7,810000 8,740000 8,340000 12,60000 dur=3
 - @jump! arrow 5.5,905000 7,810000 ;; Her $400,000
 - @paid! arrow 9.1,690000 8,560000 ;; The loan is paid
 - @left (ring@sixty) dot green 12,60000 at=10.2,300000 ;; $60,000 left
+text @thin It is thin, but the test is __@prb probable__, not comfortable
 --- @but
 # What if her shares were already pledged?
 fork
@@ -220,7 +221,7 @@ cards h=250
 - @brd ![board] Tell the board ;; __@brd+0.8 What we found__
 ```
 
-Here it is on the chart. [old] This is the cash [ow] without her money. [up] And this is the cash with it. In October, [jump] it jumps, in November, [paid] the loan is paid, [left] and at the end of our year, there's still [sixty] $60,000. So her plan takes the doubt away. It's thin, but probable is the test, not comfortable. [but] Now change one fact. Say that her shares were already pledged for another loan. [w1] She still [w5] means it. [w2] But she can't [w6] sell those shares, [w3] so her letter [w7] doesn't count, and the substantial doubt is back. A promise only helps when there's money behind it. [w4] Whatever we decide, we get management's plans [w8] in writing, in the representation letter, [brd] and we tell the board what we found.
+Here it is on the chart. [old] This is the cash [ow] without her money. [up] And this is the cash with it. In October, [jump] it jumps, in November, [paid] the loan is paid, [left] and at the end of our year, there's still [sixty] $60,000. So her plan takes the doubt away. [thin] It's thin, but [prb] probable is the test, not comfortable. [but] Now change one fact. Say that her shares were already pledged for another loan. [w1] She still [w5] means it. [w2] But she can't [w6] sell those shares, [w3] so her letter [w7] doesn't count, and the substantial doubt is back. A promise only helps when there's money behind it. [w4] Whatever we decide, we get management's plans [w8] in writing, in the representation letter, [brd] and we tell the board what we found.
 
 ## Kodak, and the word "probable" (kodak)
 
@@ -305,7 +306,7 @@ Then comes the auditor's report. Say that the doubt is still there. [clean] Here
 table What we conclude | Our report
 - @e2 Doubt, and __@j2 the note does not say so__ | __@u2 Qualified or adverse__
 - @e3 The plans __@j3 take the doubt away__ | Unmodified, and __@u3=yellow no section__
-- @e4 It __@j4 cannot stay in business__, but its statements say it can | __@u4 Adverse__
+- @e4 It __@j4 cannot stay in business__, // but its statements say it can | __@u4 Adverse__
 --- @e5
 # No evidence, or no more doubt
 table What we conclude | Our report
@@ -317,7 +318,7 @@ table What we conclude | Our report
 image sale 1:1 w=460
 [right]
 big @liq It stops using the // going concern basis
-text @lb Now its statements show __@j8 what it // expects to collect and pay__ as it shuts down
+text @lb Now its statements show what it // __@j8 expects to collect and pay__ // as it shuts down
 small @lb This is the liquidation basis of accounting
 ```
 

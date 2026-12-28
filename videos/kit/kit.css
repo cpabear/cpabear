@@ -229,7 +229,7 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .num em.on { background: var(--text); color: #fff; } .stop-at em.end { background: var(--green); color: #fff; } .stop-at .icon { width: 36px; height: 36px; stroke-width: 2.6; }
 .stairs .no, .fork .out, .fork .way, .turn { color: var(--quiet); } .turn { font-weight: 500; }
 .yes { width: 100px; z-index: 1; display: grid; place-items: center; color: var(--quiet); } .yes svg { overflow: visible; } .way.on-line { left: 0.5px; z-index: 2; } .way svg { display: block; overflow: visible; } .yes text, .way text { text-anchor: middle; fill: currentColor; stroke: #fff; stroke-width: 16px; stroke-linejoin: round; paint-order: stroke; } .yes path, .branch path { fill: none; stroke: var(--ahead); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
-.yes.on { color: var(--green); } .yes.on path { stroke: var(--green); } .fork .goes { color: var(--text); }
+.yes.on { color: var(--green); } .yes.on path { stroke: var(--green); } .fork .goes { color: var(--text); } .fork .on-line.goes { color: var(--green); }
 .thread { left: 28px; width: 7px; background: var(--ahead); transform-origin: center top; } .thread.lit-on { background: var(--green); } .glint { overflow: hidden; background: none; } .glint i { position: absolute; left: 0; top: -140px; width: 7px; height: 140px; background: linear-gradient(to bottom, transparent, rgb(255 255 255 / 60%), transparent); }
 .thread { z-index: 1; } .stop-at { z-index: 2; } .branch { left: 31.5px; overflow: visible; } .branch.on path { stroke: #8d949e; } .fork .ask { left: 100px; }
 .flow { display: flex; flex-direction: column; padding-top: 0.6em; } /* room under the heading for the first "Yes", which stands above its arrow */

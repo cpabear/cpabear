@@ -369,11 +369,7 @@ chart h=520 x=0..10 y=560000..760000:40000 $ xt="1 December 31, 8 March 31"
 - @low line dark 1,620000 8,730000 at=2.3,602000 ;; Fair value less costs to sell
 - @low dot dark 1,620000
 - @high dot dark 8,730000
-- @cap dot green 8,700000
 - @tenn! span 8,623000 8,727000 dx=66 anchor=start ;; $110,000 better
-- @lim! ring 8,700000 w=44 h=44
-- @back8! span 8,623000 8,697000 dx=-66 ;; $80,000 gain
-eq @up Up $110,000, | @gain but the gain stops at [g:**$80,000**]
 --- @kept
 # Can the value go back up?
 cards h=260
