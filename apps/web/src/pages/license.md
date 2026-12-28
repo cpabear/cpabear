@@ -66,7 +66,7 @@ The [full legal text of CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc
 
 **Other companies' names and logos.** The book and its videos name real companies when they teach from those companies' own filings or from court cases, and the videos show their logos beside the name. Names and logos belong to their owners and are not licensed for reuse. They do not mean that a company sponsors or endorses CPA Bear.
 
-**The videos' music.** The music that opens the videos is in the repository only so that the videos can be made. It is not licensed for any other use.
+**The videos' music.** The music for the videos is in the repository only so that the videos can be made. It is not licensed for any other use.
 
 **Quoted and third-party material.** The book quotes and paraphrases standards, statutes, regulations, and the AICPA's CPA Exam Blueprints. That material belongs to its publishers and keeps its own terms, and so do documents by others kept in the repository for reference, such as the blueprint PDF.
 
