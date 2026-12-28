@@ -149,7 +149,7 @@
   "signpost": {"shape": "square", "shows": "A wooden signpost with two plain empty wooden arrow boards that point left and right, on a tile of grass with a path that splits in two."},
   "ladder": {"shape": "square", "shows": "A plain wooden ladder with six rungs that leans on a white wall, on a tile."},
   "wall": {"shape": "square", "shows": "A low sturdy brick wall in light gray, seen from one side, with a small bundle of green banknotes on one side of it and a small white house with a green roof on the other, on a tile."},
-  "tree": {"shape": "square", "shows": "One very simple tree with a short brown trunk and a smooth round green crown, like a single ball, with exactly two big plain green apples on it, well apart, and three more big apples lying on the grass under it, on a small tile. No leaves drawn one by one, no bushes, and no rocks."},
+  "tree": {"shape": "square", "shows": "One very simple tree with a short brown trunk and a smooth round plain green crown, like a single ball, with nothing on it: no apples, fruit, or flowers in the tree. Three big plain green apples lie on the grass under it. On a small tile. No leaves drawn one by one, no bushes, and no rocks."},
   "broken-pipe": {"shape": "square", "shows": "A gray water pipe under a white kitchen sink that is cracked, with a small puddle on the floor and a wooden bucket beside it."},
   "burned": {"shape": "square", "shows": "Four brown cardboard boxes on a wooden pallet, with scorched black corners and gray ash around them, on a tile. No flames and no smoke."},
   "house-storm": {"shape": "square", "shows": "A small white house with a hole in its green roof and a broken tree branch lying across it, on a tile of grass."},
