@@ -24,6 +24,11 @@ describe("section codes", () => {
     expect(splitCodes("TCP/IP, TCP 443, and TCP port 22")).toBeNull();
   });
 
+  it("leaves the ISC License alone", () => {
+    expect(splitCodes("lucide-react (ISC License)")).toBeNull();
+    expect(splitCodes("under the ISC license")).toBeNull();
+  });
+
   it("marks HTML's text and not its tags", () => {
     expect(markCodes('How to Study <em title="FAR">FAR</em>')).toBe(
       'How to Study <em title="FAR"><span class="cpab-code">FAR</span></em>',
