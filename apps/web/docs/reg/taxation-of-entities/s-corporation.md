@@ -264,8 +264,8 @@ text: A timeline of 2027. Sun Bear Co. is an S corporation until May 26 and has 
 slide: reg/13.2/broke/2
 timeline pad=0 0..12
 - year gray 0..12 2027
-- span green 0..4.85 S: 146 days, $200,000
-- span gray 4.85..12 C: 219 days, $300,000
+- span green 0..4.85 S corporation: 146 days, $200,000
+- span gray 4.85..12 C corporation: 219 days, $300,000
 - 4.85 w=420 May 27 ;; A partnership buys 2%
 ```
 

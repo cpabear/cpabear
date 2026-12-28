@@ -107,9 +107,9 @@ When several sureties guarantee the same debt, each bears a share in proportion 
 text: Two bars. The promises add up to $240,000: 50% from Surety A, 33⅓% from Surety B, and 16⅔% from Surety C. The $120,000 loan is borne in the same shares: $60,000 by A, $40,000 by B, and $20,000 by C.
 slide: reg/4.1/shares/2
 stack max=240 What they promised: $240,000
-- green 120 50% ;; A: $120,000
-- gray 80 33⅓% ;; B: $80,000
-- gray 40 16⅔% ;; C: $40,000
+- green 120 50% ;; A promised $120,000
+- gray 80 33⅓% ;; B promised $80,000
+- gray 40 16⅔% ;; C promised $40,000
 stack max=120 What is owed: $120,000
 - green 60 $60,000 ;; A bears 50%
 - gray 40 $40,000 ;; B bears 33⅓%
