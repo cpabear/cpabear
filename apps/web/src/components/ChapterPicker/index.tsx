@@ -1,8 +1,8 @@
-import React, { useEffect, useRef, type ReactNode } from "react";
+import React, { useEffect, useId, useRef, type ReactNode } from "react";
 import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import useBaseUrl from "@docusaurus/useBaseUrl";
-import { ArrowRight, Check, Minus, X, type LucideIcon } from "lucide-react";
+import { ArrowRight, Check, Minus, X, Zap, type LucideIcon } from "lucide-react";
 import { BorderBeam } from "@site/src/components/magicui/border-beam";
 import SectionCode, { withCodes } from "@site/src/components/SectionCode";
 import { EXAM_SECTIONS, examSection } from "@cpabear/core/sections";
@@ -12,7 +12,8 @@ import styles from "./styles.module.css";
 // An index of the book to pick chapters from, shared by the flashcards page
 // (/flashcards) and the practice pages (/practice/<section>). The reader ticks
 // a whole exam section, a part of the book, or any chapters, and a dock at the
-// foot of the window starts them.
+// foot of the window starts them. Quick start, under the title, starts the
+// section at once, with nothing to tick.
 
 export { styles as pickerStyles };
 
@@ -22,19 +23,36 @@ export function PageHead({
   section,
   title,
   lead,
+  quickStart,
 }: {
   /** The set of bears the page shows, a folder in static/img. */
   bears: "practice" | "flashcards";
   section: string;
   title: string;
   lead?: ReactNode;
+  /** What Quick start opens, and what that is, in a few words. */
+  quickStart: { to: string; detail: string };
 }): React.JSX.Element {
+  const detailId = useId();
   const bear = useBaseUrl(`/img/${bears}/bear-${section}.webp`);
   return (
     <header className={styles.header}>
       <div>
         <h1 className={styles.title}>{withCodes(title)}</h1>
         {lead ? <p className={styles.lead}>{lead}</p> : null}
+        <div className={styles.quick}>
+          <Link
+            to={quickStart.to}
+            className={clsx(styles.button, styles.start, styles.quickButton)}
+            aria-describedby={detailId}
+          >
+            <Zap size={16} aria-hidden />
+            Quick start
+          </Link>
+          <span id={detailId} className={styles.quickDetail}>
+            {withCodes(quickStart.detail)}
+          </span>
+        </div>
       </div>
       <img key={section} className={styles.bear} src={bear} alt="" width={112} height={112} />
     </header>
