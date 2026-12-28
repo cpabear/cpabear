@@ -107,7 +107,17 @@ const pictureFile = (id) => {
   console.log(`note: no picture yet for "${id}": ${shows[id]?.shows ?? ""}`);
   return null;
 };
-const pic = (id) => { const file = pictureFile(id); return file ? `<img class="pic" src="${file}" alt="" />` : `<span class="pic empty">${icon("image")}</span>`; };
+const pic = (id, less = 0) => { const file = pictureFile(id); return file ? `<img class="pic" src="${file}" alt=""${less ? ` style="--less:${less.toFixed(3)}"` : ""} />` : `<span class="pic empty">${icon("image")}</span>`; };
+/** How wide a picture is for its height. Reads the size at the start of a WebP file, the format of the videos' own pictures. */
+const shapeOf = (id) => {
+  const file = join(folder, `${id}.webp`);
+  if (!existsSync(file)) return 1;
+  const bytes = readFileSync(file), kind = bytes.toString("latin1", 12, 16);
+  if (kind === "VP8X") return (1 + bytes.readUIntLE(24, 3)) / (1 + bytes.readUIntLE(27, 3));
+  if (kind === "VP8 ") return (bytes.readUInt16LE(26) & 0x3fff) / (bytes.readUInt16LE(28) & 0x3fff);
+  const bits = bytes.readUInt32LE(21); // VP8L
+  return (1 + (bits & 0x3fff)) / (1 + ((bits >> 14) & 0x3fff));
+};
 /** A stroke of the pen, to show what the voice is on. Each kind means one thing, the same in every video:
       ((@cue $400))         a green circle: the figure that the voice says
       ((@cue=black $300))   a black circle: a figure to compare it with, such as last year's
@@ -331,11 +341,15 @@ const BLOCKS = {
     // join: what stands between the cards, such as + or =. h: how tall their pictures are.
     const { join: joint, h } = options(args)[0];
     const pictures = items.some((item) => item.rest.startsWith("!["));
+    // At one height, a wide picture looks far bigger than a narrow one beside it. So the narrowest gets the whole height, and
+    // the others as much less as gives them all about the same area.
+    const shapes = items.map((item) => { const name = /^!\[([\w-]+)\]/.exec(item.rest)?.[1]; return name ? shapeOf(name) : Infinity; });
+    const less = (n) => 1 - Math.max(0.65, Math.sqrt(Math.min(...shapes) / shapes[n]));
     return `<div class="cards${joint ? " joined" : ""}${pictures ? " pictures" : ""}"${pictures ? ` style="--tall:${Number(h ?? 330)}px"` : ""}>${items.map((item, n) => {
       const m = /^(?::([a-z0-9-]+):|!\[([\w-]+)\])\s*/.exec(item.rest);
       const body = m ? item.rest.slice(m[0].length) : item.rest;
       const seen = m?.[2] && !fx(times[n]).includes("data-hide"); // a picture is in full color from the start, and only its words wait
-      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${seen ? "" : fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}">${m[1] ? icon(m[1]) : pic(m[2])}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>`;
+      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${seen ? "" : fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}">${m[1] ? icon(m[1]) : pic(m[2], less(n))}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>`;
     }).join("")}</div>`;
   },
   buckets: (args, items, t, width) => {

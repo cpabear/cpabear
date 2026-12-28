@@ -279,7 +279,7 @@ It needs `OPENAI_API_KEY`, `ffmpeg`, and Playwright. The style and the colors ar
 - **Use one again.** Before describing a common thing, such as a clipboard, a calendar, a bank, or an office, look for it in the other videos (`ls videos/*/*/*.webp`), and copy the file and its entry in `pictures.json`. `send` skips a picture that is there.
 - **Real companies.** Show what the company does (a van, a shared office, a film camera), never its logo, its colors, or its product's packaging.
 - **People** are bears. Mia is the panda and Owen the brown bear in REG 5.1: keep each one the same through a video.
-- **Size.** Leave white space around a picture. Beside words, it is about 500px wide (`image cafe 1:1 w=500` after `[left 38]`), and in `cards` about 200px tall for four and 280px for two.
+- **Size.** Leave white space around a picture. Beside words, it is about 500px wide (`image cafe 1:1 w=500` after `[left 38]`), and in `cards` about 200px tall for four and 280px for two. In `cards`, a wide picture is drawn less tall than a narrow one beside it, so they look about the same size: `h=` is the height of the narrowest.
 - **Beside a picture,** keep a table to two short cells a row, or the text comes out small.
 
 ### What the build checks

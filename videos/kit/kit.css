@@ -118,7 +118,7 @@ mark > span { position: relative; }
 .rows .n { color: var(--quiet); } .rows .sub { display: block; }
 /* The pen: a circle around words or a line under them (see pen.mjs), behind the words it marks */
 .penned { position: relative; display: inline-block; white-space: nowrap; isolation: isolate; } .ink { fill: none; stroke: var(--green); stroke-linecap: round; } svg.ink { position: absolute; left: 0; top: 0; z-index: -1; width: 1px; height: 1px; overflow: visible; }
-.ink.highlight { fill: var(--marker); stroke: none; } .ink.yellow { fill: #fef925; } .ink.black { stroke: var(--text); }
+.ink.highlight { fill: var(--marker); stroke: none; } .ink.yellow { fill: #fffa94; } .ink.black { stroke: var(--text); }
 /* The words that the voice is on (see kit.js): a light passes through them */
 .say { --at: -400px; --mix: 0%; --here: calc(var(--at) - var(--from)); --light: var(--green-text); background: linear-gradient(90deg, currentColor calc(var(--here) - 170px), var(--light) var(--here), currentColor calc(var(--here) + 170px)); -webkit-background-clip: text; background-clip: text; }
 .say.green { --light: #00c45a; }
@@ -136,7 +136,7 @@ mark > span { position: relative; }
 .card .top > .icon { display: block; width: 2.2em; height: 2.2em; margin-bottom: 0.5em; stroke-width: 1.4; }
 .card b, .card .sub { display: block; }
 /* Pictures over the columns stand on one line, however tall each one is */
-.cards.pictures { gap: 2.6em; } .card .top > .pic { display: grid; width: 100%; height: var(--tall); margin-bottom: 1.15em; object-fit: contain; object-position: left bottom; }
+.cards.pictures { gap: 2.6em; } .card .top > .pic { display: grid; width: 100%; height: var(--tall); padding-top: calc(var(--tall) * var(--less, 0)); margin-bottom: 1.15em; object-fit: contain; object-position: left bottom; }
 .pic { display: inline-block; height: 2em; vertical-align: middle; } .pic.empty { place-items: center; min-width: 2em; background: var(--track); color: var(--quiet); }
 .headless .card, .joined .card { text-align: center; } .headless .card .icon, .joined .card .icon { margin-left: auto; margin-right: auto; }
 .joint { flex: none; align-self: center; line-height: 1; }
