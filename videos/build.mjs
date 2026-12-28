@@ -339,7 +339,7 @@ const BLOCKS = {
     return `<div class="rows recap${wide ? " wide" : ""}">${items.map((item, n) => {
       const [label, result] = cells(item.rest);
       const [time, rest] = takeCue(result ?? "");
-      return `<div${fx(item.time ?? t + n * 0.12)}><span class="n">${n + 1}</span><span>${pair(label, { bold: false })}</span>${wide ? "" : `<span class="res"${fx(time ?? t + 0.4 + n * 0.12, "left")}>${inline(rest, time)}</span>`}</div>`;
+      return `<div${fx(item.time ?? t + n * 0.12)}><span class="n">${n + 1}</span><span>${pair(label, { bold: false })}</span>${wide ? "" : `<span class="res"${time === null && item.time !== null ? "" : fx(time ?? t + 0.4 + n * 0.12, "left")}>${inline(rest, time)}</span>`}</div>`;
     }).join("")}</div>`;
   },
   cards: (args, items, t) => {
