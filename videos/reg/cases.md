@@ -1289,6 +1289,13 @@ No company fits.
 - Careful: only returns that itemize are in these counts. Most homeowners with a mortgage do not itemize.
 - Source: https://www.irs.gov/pub/irs-pdf/p4801.pdf (opened, yes)
 
+### Charles Schwab lends for investing (logo: none)
+- What happened: Schwab's customers owed it $83.8 billion of margin loans at the end of 2024, and $112.3 billion at the end of 2025.
+- What it shows: people borrow to buy investments, and the interest on such a loan is investment interest. It is deductible up to net investment income.
+- For the slide's source line: Charles Schwab, Form 10-K for 2025
+- Careful: not every margin loan buys investments, and the total may include loans for advisers' long and short strategies. Say "margin loans", not "investment interest".
+- Source: https://content.schwab.com/web/retail/public/about-schwab/SEC_Form10k_2025.pdf (the writer opened it)
+
 ## 9.5 Charitable gifts and casualty losses
 
 ### A real gift, and no deduction (no logo)
@@ -1323,6 +1330,13 @@ No company fits.
 - Careful: the average hides a wide spread, so it is better left out. A few very large deductions pull it up.
 - Source: https://www.irs.gov/pub/irs-pdf/p4801.pdf (opened, yes)
 - No company or court case is simple enough for this one.
+
+### Public Storage, a REIT whose dividends count (logo: none)
+- What happened: Public Storage said that all of the ordinary dividends it paid in 2025 were qualified REIT dividends.
+- What it shows: a person who owns shares of a REIT can take the 20% deduction on such dividends, with no business and no wage limit.
+- For the slide's source line: Public Storage, news release, January 14, 2026
+- Careful: the release rests on preliminary results. Give no amount per share.
+- Source: https://s1.q4cdn.com/588671402/files/doc_news/2026/01/20260114-PSA-Announces-Tax-Treatment-of-2025-Dividends.pdf (the writer opened it)
 
 ## 9.7 Where K-1 items go
 

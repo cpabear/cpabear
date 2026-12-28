@@ -1,0 +1,8 @@
+{
+  "kayak-shop": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a green apron stands in a small open workshop and sands the side of a long wooden kayak that lies on two wooden stands. A finished green kayak leans against the wall behind it."},
+  "kayak-team": {"shape": "square", "bears": ["brown", "panda", "polar"], "shows": "Three bears in green aprons, a brown bear, a giant panda, and a polar bear, carry one long green kayak together on their shoulders, one behind the other, seen from the side."},
+  "kayak-mold": {"shape": "square", "shows": "A large gray press machine with rounded edges stands on a tile, and a long green plastic kayak comes halfway out of its open front."},
+  "race-winner": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a plain green running shirt and white shorts runs through a white finish ribbon with both arms up."},
+  "model-tower": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a gray sweater and small round glasses bends over a white table and puts a small green roof on a white cardboard model of a tall building. A long wooden ruler and a pencil lie on the table."},
+  "storage-units": {"shape": "square", "shows": "A long, low, light gray storage building with four closed green roll-up doors side by side and one open one. In the open one stand brown cardboard boxes, a gray armchair, and a floor lamp. On a tile."}
+}
