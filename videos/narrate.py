@@ -61,6 +61,7 @@ SCENE_GAP = 1.1  # between scenes, at least
 # after the last thing that came onto it. The next slide is there this long before its first word.
 READ, SEEN, AHEAD = 1.5, 2.8, 0.45
 TAIL = 3.0  # after the last word
+OPENING, OPENS_AT = Path(__file__).parent / "kit/opening.flac", 0.3  # the short sound under every title card, at the level it is heard, and when it begins: as the bear jumps
 STILL = 0.003  # the level of a pause in a recording
 LOUDNESS = -16  # LUFS
 CAPTION_LENGTH = 74  # characters in one caption, over two lines
@@ -531,6 +532,16 @@ def save(audio, path: Path):
     raw.unlink()
 
 
+def open_with_sound(path: Path):
+    """Puts the opening sound under the title card, before the voice begins. The voice stays exactly as it is."""
+    voice, _ = sf.read(path, dtype="float32")
+    sound, rate = sf.read(OPENING, dtype="float32")
+    begins = int(OPENS_AT * RATE)
+    assert rate == RATE and sound.ndim == 1 and begins + len(sound) < (LEAD_IN - 0.3) * RATE, "opening.flac has to be mono, at 48 kHz, and over before the voice begins"
+    voice[begins : begins + len(sound)] += sound
+    sf.write(path, voice, RATE)
+
+
 def main(folder: Path, draft: bool):
     folder = folder.resolve()
     scenes = read_script(folder / "script.md")
@@ -608,6 +619,8 @@ def main(folder: Path, draft: bool):
 
     audio = np.concatenate(track)
     save(audio, out / "narration.wav")
+    if OPENING.exists():
+        open_with_sound(out / "narration.wav")
 
     # Scenes change in the middle of the gap between them, on a whole frame.
     total = round(np.ceil(len(audio) / RATE / FRAME) * FRAME, 3)
