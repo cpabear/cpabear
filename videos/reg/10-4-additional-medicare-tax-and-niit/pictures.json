@@ -1,0 +1,31 @@
+{
+  "laundromat": {
+    "shape": "square",
+    "shows": "A small laundromat with its front wall cut away, on a tile: a row of four white washing machines with round glass doors, a green bench, and a gray laundry basket on wheels with folded white towels in it. Nobody is there. No sign and no words."
+  },
+  "lola": {
+    "shape": "square",
+    "heads": [[0.4, 0.04]],
+    "bears": ["brown"],
+    "shows": "A grown brown bear in a green vet's coat with a simple gray stethoscope around its neck stands behind a low white examination table and gently holds the paw of a small calm gray rabbit that sits on the table. Nothing stands behind the bear's head."
+  },
+  "oliver": {
+    "shape": "square",
+    "heads": [[0.35, 0.05]],
+    "bears": ["panda"],
+    "shows": "A grown giant panda in a white dentist's coat stands beside an empty green dentist's chair and holds up a large white model of a tooth in one paw. A small round gray stool stands in front of the chair. Nothing stands behind the panda's head."
+  },
+  "vince": {
+    "shape": "square",
+    "heads": [[0.4, 0.05]],
+    "bears": ["polar"],
+    "shows": "A grown polar bear in a gray apron stands behind a long white surfboard with one green stripe, which lies flat on two low wooden stands, and smooths its edge with a wooden block. A few curls of wood lie on the floor, and nothing stands behind the bear's head."
+  },
+  "rose": {
+    "shape": "square",
+    "heads": [[0.36, 0.05]],
+    "bears": ["brown"],
+    "young": true,
+    "shows": "A grown brown bear in a long gray cardigan and a small brown bear cub in a green sweater sit side by side on a green sofa and look at an open photo album on the grown bear's lap. The cub is much smaller. Nothing stands behind their heads."
+  }
+}
