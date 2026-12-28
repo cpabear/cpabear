@@ -3,157 +3,326 @@ number: 8.2
 title: Notes payable // at present value
 subtitle: Where the interest hides, and how it comes out
 bear: piggy
+voice: Rob
+spoken: shine
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations
 ---
 
-## A truck at 0% (hook)
+## What a note payable is (hook)
 
 ```screen
-# A truck, and a loan at 0%
-[left 46]
-doc Heavy truck ;; Two ways to pay
-- @cash Cash today | $100,000
-- @later Or one payment in two years | $121,000
-- @zero Interest | 0%
+# A note payable is __@ti1 a written promise__ to pay
+[left 38]
+image signing 1:1 w=500
 [right]
-big @q What does Polar owe // on day one?
+big A company signs one when it
 list plain
-- @no ~~@no2 $121,000~~
-- @yes! **$100,000**
-```
-
-A dealer has a truck for sale. [cash] Pay $100,000 in cash. [later] Or sign a note, and pay $121,000 in two years, [zero] at 0% interest. Polar takes the truck and signs the note. [q] So how much does it owe on day one? [no] The note says $121,000. [no2] But that isn't what goes on the balance sheet. [yes] Polar owes $100,000. [title] In this video, you'll see where the other $21,000 goes, and you'll learn the one rule that runs every note payable, including the loans with equal payments that show up on the exam.
-
-## Nobody lends for free (free)
-
-```screen
-# The other $21,000 is interest
-stack max=121 The face of the note: $121,000
-- @worth gray 100 $100,000 ;; What the truck costs today
-- @extra green 21 $21,000 ;; Interest
-journal Polar signs the note
-- @j1 Dr Truck | 100,000
-- @j2 Dr Discount on notes payable | 21,000
-- @j3 Cr Notes payable | 121,000
-```
-
-Nobody lends money for free. [worth] Anyone with cash could've bought this truck for $100,000, so that's what it's worth. [extra] Polar will pay $21,000 more, only because it pays later. That's interest, whatever the ad calls it. [j1] So the truck goes on the books at $100,000. [j3] The note goes on at its face, $121,000. [j2] And the $21,000 in between is a discount. It's a contra-liability, so it's subtracted from the note. Polar's balance sheet shows $100,000 of debt.
-
-## What if there is no cash price? (which)
-
-```screen
-# Use a known value first, and a rate last
-flow
-- @c1 Is the truck's fair value, or the note's market value, known? | @c1y Yes > Use the clearer one ;; Usually a cash price
-- @c2 (end) Impute an interest rate ;; Close to what an independent lender would charge Polar
-eq @pv $121,000 × 0.826446 | @pv2 **= $100,000** | @rate [q:10%, two years]
-note @list A list price does not count ;; It is what the seller asks, not what buyers pay.
---- @kinds
-# Does the note pay the market rate?
-table The note pays | Record it at
-- @k1 The market rate | @k1a Its face amount
-- @k2 No interest, or far too little | @k2a The value of what Polar got, // or the note's present value
-```
-
-Here, the cash price made it easy. What if you don't have one? [c1] First, look for a value that you can see: what the truck is worth, or what the note itself would sell for. [c1y] Use whichever one is clearer. [list] Just don't use a list price. That's what the seller is asking, not what buyers really pay. [c2] If you can't find either one, then you impute an interest rate. That means you use the rate that an independent lender would charge Polar. [pv] Say that's 10%. The factor for two years is about 0.83, [pv2] and the note is worth the same $100,000. [rate] So the rate is the last resort, not the first. [kinds] Does every note need this? No. [k1] If a note pays the market rate, its present value is [k1a] its face amount, and there's nothing to adjust. [k2] It's when a note pays no interest, or an unreasonably low rate, [k2a] that the face amount is the wrong number.
-
-## The balance climbs to the face (climb)
-
-```screen
-# The debt grows, and no cash moves
-[left 44]
-bridge h=430 max=130 $
-- @b1 (start) Start | 100
-- @b2 Year 1 | +10
-- @b3 Year 2 | +11
-- @b4 (total) Due | 121
-small @b1 In thousands of dollars
+- @bor __@bor+0.2 Borrows__ from a bank
+- @buy Buys now, and // __@buy+0.8 pays later__
+text @int A long note usually // __@int2* has interest in it__
+--- @tm
+# Interest, even when __@none=yellow nobody states a rate__
+logo t-mobile
+[left 38]
+image phone-buyer 1:1 w=480
 [right]
-journal Year 1 interest
-- @e1 Dr Interest expense | 10,000
-- @e2 Cr Discount on notes payable | 10,000
+text A phone, paid for // __@tm2 in monthly installments__
+text @tq "there is __@tq2=line no stated rate of interest__ // on the receivables"
+small T-Mobile's Form 10-K for 2025
+--- @owe
+# T-Mobile __@ti2* takes the interest out__
+logo t-mobile
+table Phone plans, at the end of 2025 |
+- @owe What the customers owe | ((@o863 $8.63 billion))
+- @dis Less interest not earned yet | ((@d057 (0.57 billion)))
+- @net (total) Receivables | ((@n806 $8.06 billion))
+small T-Mobile's Form 10-K for 2025, before its allowance for credit losses
 ```
 
-Now the interest. Here's the one rule. Interest expense is the balance at the start of the year, times the rate. [b1] Polar starts with $100,000. [b2] At 10%, that's $10,000 for Year 1. [e1] Debit interest expense. [e2] But Polar doesn't pay anything yet, so the credit doesn't go to cash. It goes to the discount. The discount gets smaller, and the debt gets bigger. It's $110,000 now. [b3] In Year 2, take 10% of that. $11,000. Notice that it's more than last year, because Polar owes more. [b4] And that brings the note to $121,000, exactly what Polar has to pay.
+A note payable is [ti1] a written promise to pay somebody later. A company signs one when it [bor] borrows from a bank, [buy] or when it buys something now, and pays for it later. [int] And a note that runs for years usually [int2] has interest in it, even when it says that it doesn't. [tm] T-Mobile's customers sign something like that. They pay for a phone [tm2] in monthly installments, and T-Mobile says, quote, [tq] "there is [tq2] no stated rate of interest on the receivables." [none] So is there no interest? [owe] At the end of 2025, its customers owed [o863] $8.63 billion on those plans. [dis] T-Mobile took out [d057] $0.57 billion of that as interest that it hadn't earned yet, [net] and that left [n806] $8.06 billion. So the lender [ti2] takes the interest out, and a company that signs a note like that does the same thing. [title] In this video, we'll record [truck] a note that seems to have no interest, watch [grow] the interest build up, and find it [sheet] on the statements. We'll see what to do when [which] there's no cash price, or [low] the rate is too low. Then we'll pay a loan back [equal] in equal payments, [current] split it on the balance sheet, and see [error] what a mistake does to income.
 
-## Equal payments (equal)
+## A truck with no interest (truck)
 
 ```screen
-# Equal payments, but not equal parts
-eq @pay $331,000 at 10% | @each [q:three payments of $133,100]
+# __@ti1 Polar Co.__ makes ice cream
+[left 38]
+image ice-cream 1:1 w=500
+[right]
+big @frz It needs // __@frz+0.5 a freezer truck__
+text @two The dealer gives it two ways to pay
+--- @cash
+# What does Polar Co. __@q owe on day one__?
+[left 50]
+image truck-deal 4:3 w=640
+[right]
+list plain
+- @cash Cash today: __@c100 $100,000__
+- @later A note due in two years: // __@c121 $121,000__
+- @zero Interest: __@zero+0.4=yellow 0%__
+--- @free
+# The other $21,000 __@ti2* is interest__
+stack max=121000 The note
+- @worth green 100000 __@worth2 $100,000__ ;; What the truck costs today
+- @extra gray 21000 __@extra2 $21,000__ ;; The price of paying later
+--- @hid
+# It is __@hid2 inside the note__
+[left 38]
+image under-the-note 1:1 w=500
+[right]
+big @hid The dealer calls it 0%
+list plain
+- @hid2 The interest is // __@hid3 in the $121,000__
+--- @j0
+# The truck goes in __@ti3 at its cash price__
+journal Polar Co. signs the note
+- @j1 Dr __@j1+0.3 Truck__ | 100,000
+- @j2 Dr __@j2+0.3* Discount on notes payable__ | 21,000
+- @j3 Cr __@j3+0.3 Notes payable__ | 121,000
+--- @con
+# The discount is __@con2* a contra-liability__
+statement Polar Co. ;; Balance sheet | Day one
+- @con3 __@con3+0.2 Notes payable__ | $121,000
+- @con4 __@con4+0.2 Less unamortized discount__ | (21,000)
+- @con5 (double) __@con5+0.2 Notes payable, net__ | $100,000
+```
+
+[ti1] Polar Co. makes ice cream, and it needs [frz] a freezer truck. [two] The dealer gives it two ways to pay. [cash] It can pay [c100] $100,000 in cash today. [later] Or it can sign a note, and pay [c121] $121,000 in two years, [zero] at 0% interest. Polar signs the note. So what does it [q] owe on day one? [free] Anybody with cash could buy this truck for $100,000, [worth] so [worth2] that's what it costs. [extra] Polar will pay [extra2] $21,000 more, only because it pays later. That's [ti2] interest. [hid] The dealer calls it 0%, but it's [hid2] inside the note. It's in [hid3] the $121,000. [j0] Here's the entry. [j1] Debit the truck [ti3] at its cash price. [j3] Credit notes payable for $121,000, because that's the amount on the note. [j2] And the $21,000 in between is a debit, to discount on notes payable. [con] That's [con2] a contra-liability, so it's subtracted from the debt. [con3] The note says $121,000. [con4] Take off the discount, [con5] and Polar owes $100,000.
+
+## How the interest comes out (grow)
+
+```screen
+# The rule: __@ti1* what you owe at the start, times the rate__
+bridge h=330 max=122000 min=90000 $
+- @b1 (start) Day one | 100000
+- @b2 Year 1 | ((@k1 +10000))
+- @b3 Year 2 | ((@k2 +11000))
+- @b4 (total) When it is due | ((@k3 121000))
+list plain tight
+- @m1 Year 1: __@m1+0.3 10% of $100,000__
+- @m2 Year 2: 10% of __@m2b $110,000__
+small @b1 The columns start at $90,000
+--- @j0
+# An expense, but __@nc=yellow no cash yet__
+journal December 31, Year 1
+- @e1 Dr __@e1+0.3 Interest expense__ | 10,000
+- @e2 Cr __@e2+0.3 Discount on notes payable__ | 10,000
+--- @back
+# In Year 2, 10% of __@m3* a larger amount__
+bridge h=330 max=122000 min=90000 $
+- @b1 (start) Day one | 100000
+- @b2 Year 1 | ((@k1 +10000))
+- @b3 Year 2 | ((@k2 +11000))
+- @b4 (total) When it is due | ((@k3 121000))
+list plain tight
+- @m1 Year 1: __@m1+0.3 10% of $100,000__
+- @m2 Year 2: 10% of __@m2b $110,000__
+small @b1 The columns start at $90,000
+--- @ta
+# The discount __@ti2 goes down__, so the debt goes up
+[left 56]
+tacct Discount on notes payable
+- @t2 left Day one | 21,000
+- @t3 right Year 1 | ((@t3+0.3 10,000))
+- @t4 right Year 2 | ((@t4+0.3 11,000))
+- @t5 left (total) Left | ((@t5+0.2 0))
+[right]
+list plain
+- @t1 The note itself // __@t1b stays at $121,000__
+- @t6 The debt, net: // from $100,000 __@t7* to $121,000__
+--- @pay
+# Then Polar Co. __@pay2 pays the note__
+journal December 31, Year 2
+- @p1 Dr __@p1+0.3 Notes payable__ | 121,000
+- @p2 Cr __@p2+0.3 Cash__ | 121,000
+```
+
+Now watch the interest come out. The rule is simple. [ti1] Take what you owe at the start of the year, and multiply it by the rate. The rate here is 10%. [b1] Polar starts at $100,000, [m1] so Year 1's interest is [b2] [k1] $10,000. [j0] Debit [e1] interest expense. But Polar [nc] doesn't pay anything yet, [e2] so the credit goes to the discount, and not to cash. [back] Now Polar [m3] owes more, so Year 2's interest is higher. [m2] It's 10% of [m2b] $110,000, [b3] and that's [k2] $11,000. [b4] That brings the note to [k3] $121,000, exactly what Polar has to pay. [ta] Look at the discount account. [t2] It starts at $21,000. [t3] Year 1 takes out $10,000, [t4] Year 2 takes out $11,000, [t5] and there's nothing left. [t1] The note itself [t1b] stays at $121,000 the whole time. So when the discount [ti2] goes down, [t6] what Polar owes [t7] goes up. [pay] On the last day, Polar [pay2] pays the note. [p1] Debit notes payable, [p2] and credit cash.
+
+## Where it lands on the statements (sheet)
+
+```screen
+# The end of Year 1: __@ti1 what Polar Co. owes__
+statement Polar Co. ;; Balance sheet, December 31 | Year 1
+- @s1 __@s1+0.2 Notes payable__ | $121,000
+- @s2 __@s2+0.2 Less unamortized discount__ | (11,000)
+- @s3 (double) __@s3+0.2 Notes payable, net__ | $110,000
+text @cur Due within a year now, so it is __@cur2* a current liability__
+--- @is
+# The interest goes __@is3* below operating income__
+statement Polar Co. ;; Income statement | Year 1
+- @is Operating income | $60,000
+- @is2 __@is2+0.2 Interest expense__ | (10,000)
+- @is4 (double) Income before taxes | $50,000
+--- @cf
+# On the statement of cash flows, __@cf2=yellow no cash moved__
+buckets h=200
+- @tr ![cheap-truck] The new truck
+  - @tr2 __@tr2+0.2=yellow Not__ in investing
+  - @cf3 __@cf3b* Disclosed__ as a noncash activity
+- @add ![coin-jar] The $10,000 of interest
+  - @add It lowered __@add1 net income__
+  - @add2 The indirect method // __@add2b* adds it back__
+```
+
+So where does all of this show up? Go to the end of Year 1, and start with [ti1] what Polar owes. [s1] The note is still $121,000. [s2] The discount is down to $11,000, [s3] so the balance sheet shows $110,000. [cur] And it's due within a year now, so it's [cur2] a current liability. [is] On the income statement, the $10,000 is [is2] interest expense. It's a cost of borrowing, and not of making ice cream, so it goes [is3] below operating income. [is4] That brings Polar's $60,000 down to $50,000. [cf] On the statement of cash flows, [cf2] no cash moved in Year 1. [tr] So the new truck [tr2] isn't in investing. [cf3] Polar [cf3b] discloses it, as a noncash investing and financing activity. [add] And the $10,000 of interest lowered [add1] net income, but it used no cash, [add2] so the indirect method [add2b] adds it back.
+
+## When there is no cash price (which)
+
+```screen
+# Look for __@val a value__ first, and a rate last
+stairs
+- @q1 Is the rate zero, // or far too low? | @n1 No > Face amount
+- @q2 Is the value // hard to find? | @n2 No > The clearer value
+- @imp (end) Impute a rate
+--- @lp
+# Which value can you use?
+[left 38]
+image price-list 1:1 w=480
+[right]
+list ticks
+- (v@ca) What it sells for __@ca+0.3 in cash__
+- (v@mv) What the note // __@mv+0.3 itself would sell for__
+- (x@lp2) The seller's __@lp2+0.3=yellow list price__
+--- @only
+# Look for a value first, and __@last* a rate last__
+stairs
+- @q1 Is the rate zero, // or far too low? | @n1 No > Face amount
+- @q2 Is the value // hard to find? | @n2 No > The clearer value
+- @imp (end) Impute a rate
+--- @ind
+# Impute: use the rate __@ind2* a lender would charge__
+[left 38]
+image banker 1:1 w=480
+[right]
+big @pv __@pv+0.3 10%__, for two years
+eq @pv2 $121,000 × __@pv2+0.3 0.826446__
+eq @pv3 = __@pv3+0.3 $100,000__
+text @gs Goods and services, too: __@gs+0.4* the same steps__
+```
+
+The cash price made that easy, but a note doesn't always come with one. [q1] First, is the rate zero, or far too low? If it isn't, the note pays about what the market charges, [n1] and the face amount is right. [q2] If it is, look for [val] a value. Is that hard to find? [n2] If it's not, use the clearer one. [lp] What counts as a value? [ca] What the truck sells for in cash, [mv] or what the note itself would sell for. [lp2] A list price doesn't count. That's what the seller asks, and buyers may pay less. [only] Only when you can't find either one [imp] do you impute a rate. So the rate comes [last] last. [ind] To impute a rate, use one that's close to what [ind2] an independent lender would charge this borrower. [pv] Say that's 10%. [pv2] The factor for two years is about 0.83, [pv3] and there's the $100,000 again. The same steps work when a company pays for [gs] goods or services with a note.
+
+## When the rate is far too low (low)
+
+```screen
+# This note pays __@three=yellow 3%__, and a bank would want __@ten 10%__
+[left 36]
+image ice-cream-machine 1:1 w=440
+[right]
+big @mac Machines, for a __@hun $100,000__ note
+list plain
+- @due Due in __@due+0.3 three years__
+- @int It pays __@int2 $3,000 a year__
+- @nov No cash price, and no market value
+--- @tb
+# Discount both parts __@mk* at 10%__
+table What Polar Co. will pay | Factor at 10% | Worth today
+- @p1 __@p1+0.2 $100,000 at the end__ | 0.751315 | ((@v1 $75,131))
+- @p2 __@p2+0.2 $3,000 a year__ | 2.486852 | ((@v2 7,461))
+- @p3 (double) __@p3+0.2=arrow The machines, and the debt__ | | ((@v3 $82,592))
+--- @j0
+# Two rates, and __@ti2* two jobs__
+journal December 31, Year 1
+- @e1 Dr __@e1+0.3 Interest expense__ | 8,259
+- @e2 Cr __@e2+0.3 Cash__ | 3,000
+- @e3 Cr __@e3+0.3 Discount on notes payable__ | 5,259
+list plain tight
+- @x1 The expense: __@x1b 10%__ of $82,592
+- @x2 The cash: __@x2b 3%__ of $100,000
+```
+
+Now a note that does pay interest, but not enough. [mac] Polar buys some machines with a [hun] $100,000 note. [due] It's due in three years, [int] and it pays [three] 3%, which is [int2] $3,000 a year. A bank would want [ten] 10%, [nov] and nobody can tell you the cash price. So find the present value. [tb] There are two parts, and you discount both of them [mk] at 10%. [p1] The $100,000 comes at the end, and it's worth [v1] $75,131 today. [p2] The interest is an annuity, and it's worth [v2] $7,461. [p3] Together, that's [v3] $82,592, for the machines, and for the debt. [j0] At the end of the year, each rate has [ti2] its own job. [x1] The expense is [x1b] 10% of $82,592, [e1] so debit $8,259. [x2] The cash is [x2b] 3% of the face amount, [e2] $3,000. [e3] And the rest, $5,259, comes out of the discount.
+
+## Paying it back in equal payments (equal)
+
+```screen
+# __@ti1* An installment note__: a little at a time
+[left 52]
+image payment-parts 4:3 w=660
+[right]
+list plain
+- @bo Borrow __@b331 $331,000__ // at 10%
+- @pay Pay __@p133 $133,100__ // each year, for three years
+- @in What is inside each one // __@in2* changes__
+--- @tb
+# Interest first, and __@ti2* the rest is principal__
+table tight Year | Balance at start | Interest at 10% | Principal | Balance at end
+- @r1 1 | ((@r1+0.3 $331,000)) | @i1 ((@i1+0.3 $33,100)) | @b1 ((@b1+0.3 $100,000)) | @e1 ((@e1+0.3 $231,000))
+- @r2 2 | 231,000 | @i2 ((@i2+0.3 23,100)) | @b2 ((@b2+0.3 110,000)) | @b2+1 121,000
+- @r3 3 | 121,000 | @i3 ((@i3+0.3 12,100)) | @b3 ((@b3+0.3 121,000)) | @e3 0
+small @r1 Each payment is $133,100
+--- @bars
+# The payment is the same, and __@ti3 the interest gets smaller__
 svg h=500
-<g data-at="y1"><text x="0" y="52" font-weight="500">Year 1</text><bar x="190" y="0" width="360" class="green" /><text x="190" y="122">$33,100 interest</text><bar x="574" y="0" width="1086" /><text x="574" y="122">$100,000 principal</text></g>
-<g data-at="y2"><text x="0" y="232" font-weight="500">Year 2</text><bar x="190" y="180" width="251" class="green" /><text x="190" y="302">$23,100</text><bar x="465" y="180" width="1195" /><text x="465" y="302">$110,000</text></g>
-<g data-at="y3"><text x="0" y="412" font-weight="500">Year 3</text><bar x="190" y="360" width="131" class="green" /><text x="190" y="482">$12,100</text><bar x="345" y="360" width="1315" /><text x="345" y="482">$121,000</text></g>
+<g data-at="bars"><text x="0" y="52" font-weight="500">Year 1</text><bar x="190" y="0" width="340" class="green" /><text x="190" y="122" hl="g1">$33,100 interest</text><bar x="554" y="0" width="1026" class="gray" /><text x="554" y="122">$100,000 principal</text></g>
+<g data-at="g2"><text x="0" y="232" font-weight="500">Year 2</text><bar x="190" y="180" width="237" class="green" /><text x="190" y="302" hl="g2+0.2">$23,100</text><bar x="451" y="180" width="1129" class="gray" /><text x="451" y="302">$110,000</text></g>
+<g data-at="g3"><text x="0" y="412" font-weight="500">Year 3</text><bar x="190" y="360" width="124" class="green" /><text x="190" y="482" hl="g3+0.2">$12,100</text><bar x="338" y="360" width="1242" class="gray" /><text x="338" y="482">$121,000</text></g>
+--- @j0
+# The entry has __@ti4 both parts__
+journal December 31, Year 1
+- @j1 Dr __@j1+0.3 Interest expense__ | 33,100
+- @j2 Dr __@j2+0.3 Notes payable__ | 100,000
+- @j3 Cr __@j3+0.3 Cash__ | 133,100
 ```
 
-Most loans don't work like that. You pay them back a little at a time, like a car loan. That's an installment note. [pay] Say that Polar also borrows $331,000 from its bank, at 10%. [each] It'll pay the bank $133,100 at the end of each year, for three years. The payments are all the same, but what's inside them changes. [y1] In Year 1, $33,100 of the payment is interest, and the rest is principal. [y2] In Year 2, the interest is smaller. [y3] And by Year 3, it's only $12,100. Why? Because each payment brings down what Polar owes, and there's less to charge interest on.
+Most loans get paid back a little at a time, like a car loan. That's [ti1] an installment note. [bo] Polar borrows [b331] $331,000 from its bank, at 10%. [pay] It'll pay [p133] $133,100 at the end of each year, for three years. The payments are equal, [in] but what's inside them [in2] changes. [tb] In Year 1, [r1] Polar starts with $331,000, [i1] and 10% of that is $33,100 of interest. That comes out of the payment first, [b1] and the rest, $100,000, [ti2] is principal. [e1] So now it owes $231,000. [r2] In Year 2, [i2] the interest is $23,100, [b2] and $110,000 pays down the debt. [r3] In Year 3, [i3] it's $12,100, [b3] and the last $121,000 [e3] brings it to zero. [bars] You can see what happens. [g1] The interest starts high. [g2] Then Polar owes less, [g3] so there's [ti3] less interest each year. [j0] The Year 1 entry has [ti4] both parts. [j1] Debit interest expense, [j2] debit notes payable for the principal, [j3] and credit cash for the whole payment.
 
-## The same rule, year by year (schedule)
+## How much of it is current? (current)
 
 ```screen
-# Interest first, and the rest is principal
-table Year | Balance at start | Payment | Interest (10%) | Principal | Balance at end
-- @r1 1 | $331,000 | @r1p $133,100 | @r1i $33,100 | @r1b $100,000 | @r1e $231,000
-- @r2 2 | 231,000 | @r2p 133,100 | @r2i 23,100 | @r2b 110,000 | @r2e 121,000
-- @r3 3 | 121,000 | @r3p 133,100 | @r3i 12,100 | @r3b 121,000 | @r3e 0
-note @trap Do not take the whole payment off the balance ;; Only the principal part pays down the debt.
+# Only __@ti1* next year's principal__ is current
+stack max=231000 Still owed at the end of Year 1: __@o231 $231,000__
+- @cur green 110000 __@c110 $110,000__ ;; Current
+- @non gray 121000 __@c121 $121,000__ ;; Noncurrent
+stack max=231000 The next payment: __@p133 $133,100__
+- @whole gray 110000 $110,000 ;; Principal
+- @part (hatch) 23100 __@p23=yellow $23,100__ ;; __@y2=yellow Interest for Year 2__
+--- @mkt
+# What if __@mkt+0.3 market rates go down__ later?
+[left 38]
+image trend 1:1 w=460
+[right]
+big @mkt2 This note __@mkt3* does not change__
+text @orig Polar Co. keeps using __@orig2 10%__, // the rate on the day it borrowed
 ```
 
-Here's how you get those numbers, and it's the same rule. [r1] Start with the balance, $331,000. [r1i] Times 10%, the interest is $33,100. [r1p] Polar pays $133,100, [r1b] so what's left, $100,000, is principal. [r1e] Take that off, and Polar owes $231,000. [r2] Year 2 starts there. [r2i] 10% is $23,100. [r2p] The payment is the same, [r2b] so more of it is principal, [r2e] and $121,000 is left. [r3] In Year 3, [r3i] the interest is $12,100, [r3p] and the last payment [r3b] pays off everything else, [r3e] down to zero. [trap] The mistake to avoid is taking the whole payment off the balance. Interest comes out first, and only the rest pays down the debt.
+At the end of Year 1, Polar owes [o231] $231,000. How much of that is current? It's what Polar will pay off in the next year. [whole] The next payment is [p133] $133,100. [part] But [p23] $23,100 of it is interest for Year 2, and [y2] Year 2 hasn't started. Polar can't owe interest that hasn't built up yet. [cur] So the current part is [ti1] next year's principal, [c110] $110,000. [non] The other [c121] $121,000 is noncurrent. [mkt] And what if market rates go down later? [mkt2] For this note, [mkt3] nothing changes. [orig] Polar keeps using [orig2] 10%, the market rate on the day that it borrowed.
 
-## How much is current? (current)
+## What the usual mistakes do (error)
 
 ```screen
-# Only next year's principal is current
-stack max=231 Still owed on December 31, Year 1: $231,000
-- @cur green 110 $110,000 ;; Current: Year 2's principal
-- @non gray 121 $121,000 ;; Noncurrent
-list
-- @whole (x) The whole $133,100 payment
-- @why Its $23,100 of interest is for Year 2, so it is not a liability yet
+# Mistake 1: the truck goes in __@ti1=yellow at $121,000__
+table Polar Co., Year 1 | Right | Wrong
+- @d1 __@d1+0.2 Depreciation__, over ten years | $10,000 | ((@d2 $12,100))
+- @i1 __@i1+0.2 Interest expense__ | 10,000 | ((@i2 0))
+- @t1 (total) __@t1+0.2=arrow Expenses__ | $20,000 | ((@t2 $12,100))
+text @hi Year 1's income is __@hi2=yellow* $7,900 too high__
+--- @wh
+# Mistake 2: the whole payment comes __@ti2=yellow off the balance__
+table The bank loan | Right | Wrong
+- @w1 __@w1+0.2 What comes off__ in Year 1 | $100,000 | ((@w2 $133,100))
+- @w3 __@w3+0.2 The balance__ after it | $231,000 | $197,900
+- @w4 __@w4+0.2 Year 2's interest__ | $23,100 | ((@w5 $19,790))
+text @w6 Year 2's expense is __@w7=yellow* $3,310 too low__
 ```
 
-One more thing that the exam asks about. At the end of Year 1, Polar owes $231,000. How much of that is a current liability? It's what Polar will pay off within the next year. [whole] You might say $133,100, the next payment. [why] But $23,100 of that is interest for Year 2, and Year 2 hasn't happened yet. You can't owe interest that hasn't built up. [cur] So the current part is $110,000, the principal in the next payment, [non] and the other $121,000 is noncurrent.
+Two mistakes are common. In the first, somebody puts the truck on the books [ti1] at $121,000, and forgets the interest. Say that the truck lasts ten years. [d1] Depreciation should be $10,000 a year, [d2] and now it's $12,100. [i1] Interest should be $10,000, [i2] and it's zero. [t1] So the expenses should be $20,000, [t2] and they're only $12,100. [hi] That makes Year 1's income [hi2] $7,900 too high. [wh] The second mistake is with the bank loan. Somebody takes the whole payment [ti2] off the balance. [w1] Only $100,000 should come off, [w2] not $133,100. [w3] That leaves the balance too low, [w4] so Year 2's interest is too low, too. [w5] It's $19,790, [w6] and that's [w7] $3,310 less than it should be.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# One rule for every note
+# __@ti1 One rule__ for every note
 recap
-- @r1 Day one | @r1 Present value, not always the face
-- @r2 Interest expense | @r2 Balance at the start × rate
-- @r3 Noninterest-bearing note | @r3b The balance climbs to the face
-- @r4 Installment note | @r4b The balance falls to zero
-- @r5 Current portion | @r5b Next year's principal
+- @r1 :calendar-check: Day one | @r1b __@z1* Present value__, not always the face
+- @r2 :percent: Each year | @r2b __@z2* What you owe at the start__, times the rate
+- @r3 :sprout: Little or no interest | @r3b The debt __@z3 goes up__ to the face
+- @r4 :wallet: Equal payments | @r4b The debt __@z4 goes down__ to zero
+- @r5 :clock: Current part | @r5b __@z5 Next year's principal__
+- @r6 :search: No cash price | @r6b __@z6 Impute a rate__, but only last
 ```
 
-Here it is on one screen. [r1] On day one, a note goes on the books at its present value, and that's not always its face. [r2] Every year, interest is the balance at the start, times the rate. [r3] With a noninterest-bearing note, [r3b] nothing is paid along the way, so the balance climbs to the face. [r4] With an installment note, [r4b] each payment covers the interest and some principal, so the balance falls to zero. [r5] And the current portion is [r5b] the principal due in the next year.
-
-## Your turn (question)
-
-Now you try one from the book. Kodiak borrows $405,800, and pays it back in three equal installments. The question asks for the interest in Year 2, so you'll need Year 1 first. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Year 2 starts with a smaller balance
-[left 54]
-table | Year 1 | Year 2
-- @a1 Balance at start | $405,800 | @a5 $280,800
-- @a2 Interest (8%) | 32,464 | @ok **$22,464**
-- @a3 Principal | 125,000 |
-- @a4 (total) Balance at end | $280,800 |
-[right]
-answers
-- @x1 $19,867 ;; Takes the whole payment off the balance
-- @x2 $22,197 ;; Spreads the interest evenly
-- @ok $22,464
-- @x3 $32,464 ;; Year 1's interest
-```
-
-Start with Year 1. [a1] The balance is $405,800, [a2] and 8% of that is $32,464 of interest. [a3] The payment is $157,464, so the rest of it, $125,000, is principal. [a4] That leaves $280,800. [a5] Year 2 starts there. [ok] 8% of $280,800 is $22,464. Now the wrong answers. [x1] $19,867 takes the whole first payment off the balance, as if none of it were interest. [x2] $22,197 adds up all of the interest, and divides it by three. But interest follows the balance, so it's never the same two years in a row. [x3] And $32,464 is the interest for Year 1. The ten-year life of the equipment is only there to distract you. It's for depreciation, not for the loan.
+Here it is on one screen. [r1] On day one, a note goes in [r1b] at [z1] its present value, and that's not always its face. [r2] After that, there's [ti1] one rule for every note. Interest is [r2b] [z2] what you owe at the start, times the rate. [r3] With little or no interest to pay, [r3b] the debt [z3] goes up to the face. [r4] With equal payments, [r4b] it [z4] goes down to zero. [r5] The current part is [r5b] [z5] next year's principal. [r6] And if there's no cash price, and no market value for the note, [r6b] [z6] impute a rate.
 
 ## Where to go next (outro)
 
-That's notes payable. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation with three notes to work through. [next] In the next video, we'll move from notes to bonds, and find out why investors might pay less than what's printed on them. [date] See you there.
+So the next time you see 0% interest, ask what the price would be in cash. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with three notes to work through. [next] In the next video, we'll move from notes to bonds, and find out why investors might pay less than the amount printed on them. [date] See you there.

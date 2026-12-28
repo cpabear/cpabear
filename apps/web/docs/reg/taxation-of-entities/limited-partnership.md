@@ -28,6 +28,32 @@ As with any partnership, contributing cash or property is generally tax free, an
 
 Every partner's outside basis includes a share of partnership liabilities, but the two kinds of debt are shared differently. **Recourse** debt is allocated to the partners who bear the economic risk of loss, which usually means the general partners, because limited partners are not personally liable. **Nonrecourse** debt, which no partner is personally liable for, is generally shared by all partners, including limited partners, in proportion to their profit shares.
 
+Suppose that Walter, a general partner, and Rachel, a limited partner, buy an old fire station and rent it out as artists' studios. Walter puts in \$40,000 for a 40% interest, and Rachel puts in \$60,000 for a 60% interest. Their partnership owes \$50,000 on a recourse loan for the roof and \$300,000 on a nonrecourse mortgage. The roof loan is all Walter's, because only he would have to repay it. They share the mortgage 40% and 60%. Walter's outside basis is \$40,000 + \$50,000 + \$120,000 = \$210,000, and Rachel's is \$60,000 + \$180,000 = \$240,000.
+
+```drawing
+# Only one of the two loans is shared
+text: Two loans on the left and two partners on the right. The $50,000 recourse roof loan goes only to Walter, the general partner. The $300,000 nonrecourse mortgage goes to both: 40%, or $120,000, to Walter, and 60%, or $180,000, to Rachel, the limited partner.
+slide: reg/12.5/loans/3
+svg h=700
+<g><picture name="builder" x="180" y="225" width="250" height="215" /><text x="180" y="277" text-anchor="middle" font-weight="500">Roof loan: $50,000</text><text class="ax" x="180" y="323" text-anchor="middle">Recourse</text></g>
+<g><picture name="bank" x="180" y="590" width="250" height="195" /><text x="180" y="642" text-anchor="middle" font-weight="500">Mortgage: $300,000</text><text class="ax" x="180" y="688" text-anchor="middle">Nonrecourse</text></g>
+<road y="110" from="380" to="980" />
+<road curve="380 470 620 470 640 190 980 190" class="green" />
+<road y="520" from="380" to="980" class="green" />
+<g><picture name="walter" x="1110" y="255" width="220" height="240" /><text x="1250" y="104" font-weight="500">Walter, general partner</text></g><text class="ax" x="1250" y="154">All of the roof loan: $50,000</text><text class="ax" x="1250" y="204">40% of the mortgage: $120,000</text>
+<g><picture name="rachel" x="1110" y="640" width="220" height="240" /><text x="1250" y="514" font-weight="500">Rachel, limited partner</text></g><text class="ax" x="1250" y="564">60% of the mortgage: $180,000</text>
+[phone]
+svg h=820 w=820
+<g><picture name="builder" x="150" y="190" width="220" height="185" /><text x="0" y="244" font-weight="500">Roof loan</text><text x="0" y="290">$50,000</text><text class="ax" x="0" y="336">Recourse</text></g>
+<road y="110" from="300" to="450" />
+<g><picture name="walter" x="540" y="200" width="150" height="180" /><text x="640" y="104" font-weight="500">Walter</text><text x="640" y="154">$50,000</text></g>
+<g><picture name="bank" x="150" y="650" width="220" height="175" /><text x="0" y="714" font-weight="500">Mortgage</text><text x="0" y="760">$300,000</text><text class="ax" x="0" y="806">Nonrecourse</text></g>
+<road curve="300 560 380 560 370 490 450 490" class="green" />
+<road curve="300 600 390 600 380 690 450 690" class="green" />
+<g><picture name="walter" x="540" y="580" width="150" height="180" /><text x="640" y="484" font-weight="500">Walter</text><text x="640" y="534">$120,000</text></g>
+<g><picture name="rachel" x="540" y="800" width="150" height="180" /><text x="640" y="704" font-weight="500">Rachel</text><text x="640" y="754">$180,000</text></g>
+```
+
 <MultipleChoice id="MCQ-REG-00719">
 
 Kodiak Partners LP has one general partner, Bear Co., with a 10% interest in profits and losses, and one limited partner, Pat, with a 90% interest. Kodiak owes \$100,000 on a recourse bank loan, which Pat has not guaranteed, and \$200,000 on a nonrecourse mortgage on its building. Kodiak shares nonrecourse liabilities in proportion to profit shares. What amount, if any, of Kodiak's liabilities is included in Pat's outside basis?
@@ -52,6 +78,18 @@ A share of nonrecourse debt adds to a limited partner's basis, but it does not a
 The exception matters for limited partnerships, because so many of them hold real estate. **Qualified nonrecourse financing** counts as at risk: nonrecourse debt borrowed for the activity of holding real property, from a commercial lender or a government, secured by that real property, and not convertible into an equity interest. A loan from the seller of the property does not qualify. So a limited partner's share of a bank mortgage on the partnership's building is usually at risk, while a share of a nonrecourse equipment loan or of seller financing is not.
 
 > **Example:** Pat contributed \$50,000 of cash to Kodiak Partners LP and has a \$180,000 share of its nonrecourse mortgage, so Pat's basis is \$230,000. If the mortgage is a bank loan secured by Kodiak's building, it is qualified nonrecourse financing, and Pat's amount at risk is also \$230,000. If it were a note to the seller of the building, Pat would have only \$50,000 at risk, and losses beyond that would be suspended until Pat's amount at risk grew.
+
+```drawing
+# The same basis, and two amounts at risk
+text: Two bars of Pat's $230,000 basis. With a bank's mortgage, the $50,000 of cash and the $180,000 share of the loan are both at risk. With a note to the seller, only the $50,000 of cash is at risk.
+slide: reg/12.5/risk/4
+stack max=230000 The mortgage is from a bank
+- green 50000 $50,000 ;; Cash
+- green 180000 $180,000 ;; Share of the loan, at risk
+stack max=230000 The note is to the seller
+- green 50000 $50,000 ;; Cash
+- (hatch) 180000 $180,000 ;; Share of the loan, not at risk
+```
 
 <MultipleChoice id="MCQ-REG-00720">
 
@@ -84,6 +122,21 @@ A limited partner's share of losses is generally **passive**, because a limited 
 
 > **Example:** Kodiak Partners LP allocates a \$20,000 ordinary loss to Pat, a limited partner who does not work in the business. Pat has enough basis and amount at risk to absorb it, but the loss is passive. If Pat has no passive income, the \$20,000 is suspended and carries forward.
 
+Suppose that Kodiak then breaks even. The next year, Pat has \$6,000 of passive income from another partnership, so \$6,000 of the loss comes off, and \$14,000 keeps waiting. The year after that, Pat sells the whole interest in Kodiak to an unrelated buyer in a taxable sale. The last \$14,000 is then deductible in full, even against wages.
+
+```drawing
+# Pat's loss waits until it can be used
+text: Three columns for the part of Pat's loss that is still suspended at the end of each year. In the year of the loss, $20,000. In the next year, after $6,000 of passive income, $14,000. In the year when Pat sells the interest, $0.
+slide: reg/12.5/later
+columns h=340 $
+- (legend) gray Pat's suspended loss at the end of the year
+- Year of the loss | 20000
+- A year with $6,000 of // passive income | 14000
+- Year of the sale | 0
+```
+
+Enterprise Products, a pipeline partnership whose units trade on the New York Stock Exchange, tells its owners the same in a [2026 registration statement](https://www.sec.gov/Archives/edgar/data/0001061219/000119312526361233/d150739ds3.htm). Losses that they could not use "may be deducted in full" once they sell their entire investment to somebody unrelated in a taxable sale. Until then, the rule for a partnership that trades on an exchange is stricter: its passive losses can offset only later income from that same partnership, and not passive income from anywhere else.
+
 <MultipleChoice id="MCQ-REG-00721">
 
 Kodiak Partners LP is not a personal service activity. Riley, one of its limited partners, took no part in its business before 2026. Which of the following, if true, would show that Riley materially participated in the business in 2026, so that Riley's share of Kodiak's loss is not passive?
@@ -107,6 +160,16 @@ A limited partner's K-1 often shows more than an ordinary loss. Interest, divide
 
 > **Example:** Kodiak Partners LP allocates Pat a \$20,000 ordinary loss and \$6,000 of interest income from the bonds it holds. Pat has no other passive income. Pat reports the \$6,000 of interest as income and may deduct none of the loss, so the whole \$20,000 is suspended. Netting the two would have let Pat deduct \$6,000 of passive loss against portfolio income.
 
+```drawing
+# What can absorb a passive loss?
+text: Three kinds of income. Wages cannot absorb a passive loss, and interest and dividends cannot. A share of income from a business that the partner does not work in can.
+slide: reg/9.8/passive/2
+cards h=220
+- ![pay-stubs] Wages ;; No
+- ![shares] Interest and dividends ;; No
+- ![bakery] A business that the // partner does not work in ;; __Yes__
+```
+
 <MultipleChoice id="MCQ-REG-00722">
 
 Pat is a limited partner in Kodiak Partners LP and does not work in its business. Pat's 2026 Schedule K-1 shows a \$15,000 share of ordinary business loss, a \$4,000 share of interest income, and a \$3,000 share of qualified dividends. Pat also has \$5,000 of net income from a rental house, which is passive income, and \$110,000 of wages. Pat has enough basis and amount at risk in Kodiak. What amount of Pat's share of the Kodiak loss is suspended under the passive activity rules for 2026?
@@ -129,6 +192,18 @@ Pat does not materially participate in Kodiak, so the \$15,000 loss is passive. 
 Rental activities are generally passive however much the owner works in them, but the Code softens that rule for small landlords. An individual who owns at least 10% of a rental real estate activity and **actively participates** in it, for example by approving tenants and setting rents, may deduct up to \$25,000 of rental losses a year against nonpassive income such as wages. The allowance phases out as modified AGI rises from \$100,000 to \$150,000. These amounts are fixed by statute.
 
 A limited partner cannot use the allowance. The Code treats no interest as a limited partner as one in which the partner actively participates (§469(i)(6)(C)), whatever the partner's income or involvement, so a limited partner's share of a rental real estate loss offsets only passive income. A general partner who owns at least 10% and takes part in management decisions can qualify.
+
+```drawing
+# Can a partner use the $25,000 allowance?
+text: Three questions, in order, about a partner's share of a rental real estate loss. Is it a general partner's interest? Does the partner own at least 10% and help make the decisions? Is modified AGI under $150,000? A no to any of them means no allowance. With three yes answers, up to $25,000 is deductible against nonpassive income.
+slide: reg/12.5/allow/2
+fork
+- Is it a general partner's interest? | No > No allowance
+- Does the partner own at least 10%, // and help make the decisions? | No > No allowance
+- Is modified AGI under $150,000? | No > No allowance
+- (end) Up to $25,000
+small It shrinks as modified AGI goes over $100,000
+```
 
 > **Example:** Sun Bear Partners LP owns an apartment building and allocates a \$12,000 rental loss to Dana, a limited partner whose modified AGI is \$80,000 and who has no passive income. Had Dana owned a 20% interest in the building directly and approved its tenants, she could have deducted all \$12,000 against her wages. As a limited partner, she deducts nothing, and the loss is suspended.
 

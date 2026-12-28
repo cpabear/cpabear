@@ -1,0 +1,24 @@
+{
+  "bamboo-bond": {
+    "shape": "square",
+    "bears": ["panda"],
+    "heads": [[0.5, 0.05]],
+    "shows": "A giant panda in a green apron stands facing the viewer beside one finished light brown bamboo armchair, and holds up one large white bond certificate with a green border, plain gray lines, and a round green seal in front of its chest with both paws. Nothing is above or behind its head. No words and no numbers."
+  },
+  "wait-out-rain": {
+    "shape": "square",
+    "bears": ["panda"],
+    "shows": "A giant panda in a green apron sits calmly on a small wooden bench under one large open green umbrella and waits, with one small gray rain cloud and a few thin gray raindrops beside the umbrella. The whole scene fits inside the picture with empty space around it. No words."
+  },
+  "sold-bond": {
+    "shape": "square",
+    "bears": ["panda", "polar"],
+    "heads": [[0.27, 0.05], [0.74, 0.05]],
+    "shows": "On the left, a giant panda in a green apron hands over one large white bond certificate with a green border and a round green seal. On the right, a polar bear in a charcoal suit jacket and a green tie takes it with one paw and holds out a thick bundle of plain green banknotes with the other. They stand facing each other, side on, with nothing above or behind their heads. No words and no numbers."
+  },
+  "move-drawer": {
+    "shape": "square",
+    "bears": ["panda"],
+    "shows": "A giant panda in a green apron stands beside a low wooden cabinet with two open drawers, a gray one on the left and a green one on the right, and moves one white bond certificate with a green border from the gray drawer to the green one. No words, labels, or numbers."
+  }
+}

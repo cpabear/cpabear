@@ -24,7 +24,19 @@ For REG, the partnership rules come down to three skills: computing ordinary bus
 
 When a partner contributes cash or property in exchange for a partnership interest, neither the partner nor the partnership generally recognizes gain or loss (§721).
 
+The property can be a whole business. Verizon Wireless, the phone company, was legally a general partnership named Cellco Partnership. In April 2000, Vodafone put its U.S. wireless business into it, and Bell Atlantic, now Verizon, put in wireless interests of its own. GTE's wireless business went in that July, and after that Verizon owned 55% and Vodafone 45%, according to the partnership's [2002 Form 10-K](https://www.sec.gov/Archives/edgar/data/0001175215/000095010303000788/mar2003_10k.txt). In general, partners who contribute a business this way recognize no gain, and its old basis carries over.
+
 The rule covers contributions of **property**, not services. A partner who receives a capital interest in exchange for services, rather than for cash or property, recognizes **ordinary income** equal to the fair market value of the interest when it is fully vested, as if the partnership had paid the partner in cash. (A profits interest, a share only of future profits, is generally not taxed when received.)
+
+```drawing
+# Of three ways in, only one is taxed today
+text: Three ways to get a partnership interest. For property, there is generally no gain or loss. For services, a capital interest is ordinary income at its value, and a profits interest is generally not taxed when received.
+slide: reg/12.1/work/5
+cards h=220
+- ![farmland] Property ;; Generally no gain or loss
+- ![stake] Services, for a // capital interest ;; __=yellow Ordinary income__
+- ![coins] Services, for a // profits interest ;; Generally not taxed yet
+```
 
 <MultipleChoice id="MCQ-REG-00692">
 
@@ -54,6 +66,17 @@ A partner's **outside basis** (tax basis in the partnership interest) starts wit
 
 > **Example:** Jordan contributes equipment with an adjusted basis of \$60,000 and a fair market value of \$90,000 to Grizzly Partners for a one-third interest. The equipment is subject to a \$30,000 loan that the partnership assumes, and the partnership has no other debt. Jordan's basis starts at the \$60,000 basis of the equipment, falls by the \$30,000 of debt he is relieved of, and rises by his one-third share of the partnership's new \$30,000 liability, \$10,000: \$60,000 - \$30,000 + \$10,000 = **\$40,000**. The net decrease in his debt, \$20,000, is a deemed cash distribution. Because it does not exceed his basis, he recognizes no gain; if it did, the excess would be gain.
 
+```drawing
+# Debt moves Jordan's basis like cash
+text: From the equipment's basis of $60,000, less $30,000 for the loan that the partnership takes over, plus $10,000 for Jordan's third of that loan, to an outside basis of $40,000.
+slide: reg/12.1/hand
+bridge h=400 min=0 $
+- (start) Old basis | 60000
+- His loan leaves him | -30000
+- A third comes back | +10000
+- (total) Outside basis | 40000
+```
+
 <MultipleChoice id="MCQ-REG-00693">
 
 Morgan contributes a building to Polar Partners, a general partnership, for a 25% interest in capital and profits. The building has an adjusted basis of \$20,000 and a fair market value of \$100,000, and it is subject to a \$60,000 mortgage that the partnership assumes. Polar Partners has no other liabilities, and Morgan's share of its liabilities is 25%. What are Morgan's basis in his partnership interest and the gain he recognizes on the contribution, respectively?
@@ -74,6 +97,29 @@ Morgan's basis starts at the building's \$20,000 adjusted basis. He is relieved 
 ### Inside basis {/* #inside-basis */}
 
 The partnership's **inside basis** in contributed property is the partner's **carryover basis**, and the partner's holding period carries over as well.
+
+Suppose that Julia and Howard form Koala Partners to open a tree house hotel, and each owns half. Julia contributes forest land that is worth \$150,000 and has an adjusted basis of \$60,000. Howard contributes \$150,000 of cash. Julia's outside basis is \$60,000, and so is the partnership's inside basis in the land. Her \$90,000 of gain is not taxed now, but it has not disappeared. If Koala Partners sells the land for \$150,000, it has a \$90,000 gain, and all of it is taxed to Julia, because the land gained that value before she put it in.
+
+```drawing
+# One basis is outside, and one is inside
+text: On the left, each partner's outside basis: $60,000 for Julia's interest and $150,000 for Howard's. On the right, the partnership's inside basis: $60,000 in the land and $150,000 in the cash. Each side adds up to $210,000.
+slide: reg/12.1/two/2
+svg h=560
+<g><text x="0" y="36" font-weight="500">Outside basis</text><text class="ax" x="0" y="82">Each partner's basis in an interest</text></g>
+<g><picture name="julia" x="80" y="300" width="160" height="180" /><text x="190" y="210" font-weight="500">Julia's interest</text><text x="190" y="260">$60,000</text></g>
+<g><picture name="howard" x="80" y="530" width="160" height="180" /><text x="190" y="440" font-weight="500">Howard's interest</text><text x="190" y="490">$150,000</text></g>
+<g><building x="660" y="124" width="880" height="424" /><text x="660" y="36" font-weight="500">Inside basis</text><text class="ax" x="660" y="82">Koala Partners' basis in what it owns</text></g>
+<g><picture name="forest-lot" x="880" y="420" width="260" height="180" /><text x="880" y="470" text-anchor="middle" font-weight="500">The land</text><text x="880" y="520" text-anchor="middle">$60,000</text></g>
+<g><picture name="cash" x="1320" y="420" width="240" height="170" /><text x="1320" y="470" text-anchor="middle" font-weight="500">The cash</text><text x="1320" y="520" text-anchor="middle">$150,000</text></g>
+[phone]
+svg h=960 w=820
+<g><text x="0" y="36" font-weight="500">Outside basis: the partners' interests</text></g>
+<g><picture name="julia" x="90" y="250" width="170" height="180" /><text x="200" y="154" font-weight="500">Julia</text><text x="200" y="204">$60,000</text></g>
+<g><picture name="howard" x="500" y="250" width="170" height="180" /><text x="610" y="154" font-weight="500">Howard</text><text x="610" y="204">$150,000</text></g>
+<g><text x="0" y="380" font-weight="500">Inside basis: what the partnership owns</text><building x="0" y="420" width="820" height="520" /></g>
+<g><picture name="forest-lot" x="210" y="790" width="260" height="180" /><text x="210" y="850" text-anchor="middle" font-weight="500">The land</text><text x="210" y="900" text-anchor="middle">$60,000</text></g>
+<g><picture name="cash" x="610" y="790" width="240" height="170" /><text x="610" y="850" text-anchor="middle" font-weight="500">The cash</text><text x="610" y="900" text-anchor="middle">$150,000</text></g>
+```
 
 These basis rules matter because outside basis decides how much loss a partner can deduct, whether a distribution is taxable, and the gain or loss when the partner sells the interest.
 
@@ -101,6 +147,8 @@ Because the contribution is tax free under §721, Grizzly's inside basis in the 
 ### How Form 1065 works {/* #how-form-1065-works */}
 
 The partnership files **Form 1065** to report its income, deductions, gains, losses, and credits. Schedule K summarizes the partnership-level totals, and each partner receives a **Schedule K-1** showing his or her share. Each partner then reports those items on his or her own return.
+
+Even a very large partnership may pay almost no income tax itself. Enterprise Products, a pipeline company whose units trade on the New York Stock Exchange, is a partnership. In 2025, it earned \$5.9 billion before income taxes and recorded only \$23 million of income tax ([2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/R5.htm)). Its [2026 registration statement](https://www.sec.gov/Archives/edgar/data/0001061219/000119312526361233/d150739ds3.htm) gives the reason: "A partnership is not a taxable entity and incurs no federal income tax liability." Each owner reports a share of the income instead, whether or not any cash comes with it.
 
 :::info
 
@@ -146,7 +194,38 @@ Form 1065 is due by the 15th day of the 3rd month after the end of the partnersh
 
 > **Example:** Grizzly Partners, a general partnership with two equal partners, Jamie and Sarah, has \$600,000 of sales, \$250,000 of cost of goods sold, \$70,000 of employee wages, a \$60,000 guaranteed payment to Jamie for managing the business, \$20,000 of depreciation, \$30,000 of long-term capital gain, and \$10,000 of charitable contributions. Ordinary business income is \$600,000 - \$250,000 - \$70,000 - \$60,000 - \$20,000 = **\$200,000**. Each partner's K-1 shows \$100,000 of ordinary income, \$15,000 of long-term capital gain, and \$5,000 of charitable contributions, and Jamie's also shows the \$60,000 guaranteed payment. The contributions are separately stated because each partner's deduction depends on his or her own AGI.
 
+```drawing
+# Where Grizzly's amounts go on Form 1065
+text: Two parts of Grizzly Partners' Form 1065. Page 1: sales of $600,000, less cost of goods sold of $250,000, wages of $70,000, the guaranteed payment of $60,000, and depreciation of $20,000, is ordinary business income of $200,000. Schedule K: ordinary business income of $200,000, the guaranteed payment of $60,000, long-term capital gain of $30,000, and charitable contributions of $10,000.
+slide: reg/12.2/deal/2
+[left 50]
+doc Page 1 ;; Netted into one total
+- Sales | $600,000
+- Cost of goods sold | (250,000)
+- Wages | (70,000)
+- Guaranteed payment | (60,000)
+- Depreciation | (20,000)
+- (total) Ordinary business income | $200,000
+[right]
+doc Schedule K ;; Each on its own line
+- Ordinary business income | $200,000
+- Guaranteed payment | 60,000
+- Long-term capital gain | 30,000
+- Charitable contributions | 10,000
+```
+
 When you review a draft Form 1065, check that nothing with its own partner-level limit or rate (capital gains and losses, charitable contributions, portfolio income, §179 expense) has been netted into ordinary business income, that nondeductible items have not been deducted, and that guaranteed payments are both deducted on page 1 and reported on the receiving partner's K-1. Distributions to partners are never deducted. To practice finding these errors in a draft return and its diagnostic messages, see the [Review Exercise: Forms 1120-S and 1065](./reviewing-forms-1120-s-and-1065.md).
+
+```drawing
+# Where does an amount on the draft belong?
+text: Three questions, in order. Is it income or an expense? If not, it is not deducted, like a distribution. Does it count for tax? If not, it is listed on Schedule K, for the partners' bases. Does every partner treat it the same way? If not, it is separately stated. With three yes answers, it goes on page 1.
+slide: reg/12.2/ask
+fork
+- Is it income or an expense? | No > Not deducted, like a distribution
+- Does it count for tax? | No > On Schedule K, for basis
+- Does every partner treat it the same way? | No > Separately stated
+- (end) Page 1
+```
 
 <MultipleChoice id="MCQ-REG-00696">
 
@@ -228,6 +307,15 @@ When a partnership sells equipment it has used in its business for more than a y
 
 > **Example:** Grizzly Partners sells equipment for \$56,000. It cost \$50,000, and Grizzly has deducted \$30,000 of depreciation, so its adjusted basis is \$20,000 and the gain is \$36,000. The first \$30,000 of gain, equal to the depreciation, is §1245 recapture and is included in ordinary business income. The other \$6,000, the excess of the price over the original cost, is §1231 gain, separately stated on Schedule K and split between Jamie and Sarah on their K-1s.
 
+```drawing
+# The gain splits at what the equipment cost
+text: A bar in two parts. Of the $36,000 of gain, the $30,000 up to the $50,000 cost is Section 1245 recapture, which goes on page 1, and the $6,000 above the cost is Section 1231 gain, which goes on Schedule K.
+slide: reg/12.2/pairs/3
+stack max=36000 $56,000 - $20,000 = $36,000 of gain
+- gray 30000 $30,000, up to the $50,000 cost ;; Section 1245 recapture: page 1
+- green 6000 $6,000 ;; Section 1231: // Schedule K
+```
+
 <MultipleChoice id="MCQ-REG-00698">
 
 Black Bear Partners, a calendar-year general partnership, has \$90,000 of ordinary business income for 2026 before considering the sale of a machine it had used in its business for four years. The machine cost \$40,000, Black Bear had deducted \$25,000 of depreciation on it, and Black Bear sold it in 2026 for \$44,000. Black Bear also earned \$3,000 of interest on a business savings account. What amount should Black Bear report as ordinary business income on its 2026 Form 1065?
@@ -260,11 +348,26 @@ A **guaranteed payment** is a payment to a partner for services or for the use o
 
 > **Example:** Jamie receives the \$60,000 guaranteed payment from Grizzly Partners for management services. Grizzly Partners deducts the \$60,000. Jamie reports \$60,000 of ordinary income, and it is self-employment income to her, even if Grizzly Partners has a loss for the year.
 
+The payment comes out before the partners split anything. Without it, Grizzly's ordinary business income would have been \$260,000, and Jamie and Sarah would each have reported \$130,000. With it, they split \$200,000, and \$30,000 of the income has moved from Sarah to Jamie.
+
+```drawing
+# Jamie's payment comes out first
+text: Two bars on one scale. Jamie's ordinary income is $160,000: the $60,000 guaranteed payment and $100,000, half of the $200,000 that is left. Sarah's is $100,000, the other half.
+slide: reg/12.3/good/2
+stack max=160000 Jamie's ordinary income: $160,000
+- green 60000 $60,000 ;; Guaranteed payment
+- gray 100000 $100,000 ;; Half of $200,000
+stack max=160000 Sarah's ordinary income: $100,000
+- gray 100000 $100,000 ;; Half of $200,000
+```
+
 :::tip[Guaranteed Payments vs. Distributions]
 
 Guaranteed payments are compensation: deductible by the partnership and income to the partner. A **distribution** is a withdrawal of the partner's share of profits or capital: it is not deductible, is not separately taxed (the partner was already taxed on the income), and reduces outside basis. Expect a question that tests the difference.
 
 :::
+
+Goldman Sachs shows the distribution side of that difference. It was a partnership until May 7, 1999, when it became a corporation and sold shares to the public. Until then, on its books, what it paid the limited partners who shared in its profits was "accounted for as distributions of partners' capital rather than as compensation expense" ([1999 Form S-1](https://www.sec.gov/Archives/edgar/data/0000886982/000095012399009951/0000950123-99-009951.txt)). Those were distributions, not guaranteed payments, so they did not reduce the firm's income. Once it was a corporation, the same people's pay became an expense.
 
 <MultipleChoice id="MCQ-REG-00699">
 
@@ -480,6 +583,20 @@ Losses suspended for lack of basis are **lost** if the partner sells or otherwis
 
 Order matters within the year. Outside basis is first increased by the year's income items and any increase in the partner's share of liabilities, then reduced by distributions, including deemed distributions from a decrease in liabilities, and by the partner's share of nondeductible expenses, such as fines (Reg. §1.704-1(d)(2)). Losses come last. They are deductible only against the basis that remains, so a distribution or a nondeductible expense in a loss year can push part of the loss into the suspended carryforward.
 
+In the example, suppose that Jamie had also taken a \$5,000 cash distribution during the year. It would have used up \$5,000 of her \$15,000 of basis first. She could then have deducted only \$10,000 of the loss, and \$12,000 would have been suspended.
+
+```drawing
+# A distribution crowds out part of the loss
+text: Two bars for Jamie's $22,000 share of the loss. With no distribution, she deducts $15,000 and $7,000 is suspended. With a $5,000 distribution, she deducts $10,000 and $12,000 is suspended.
+slide: reg/12.4/two/5
+stack max=22000 With no distribution
+- green 15000 $15,000 ;; Deducted
+- (hatch) 7000 $7,000 ;; Suspended
+stack max=22000 With a $5,000 distribution
+- green 10000 $10,000 ;; Deducted
+- (hatch) 12000 $12,000 ;; Suspended
+```
+
 A loss that passes the basis test must then clear the at-risk limit (§465), the passive activity limit (§469), and the excess business loss limit (§461(l)), in that order. See [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
 
 <MultipleChoice id="MCQ-REG-00706">
@@ -597,6 +714,22 @@ A domestic LLC with two or more members is taxed as a partnership by default. It
 ### Nonliquidating (current) distributions {/* #nonliquidating-current-distributions */}
 
 A current distribution is generally tax free. The partner recognizes gain only if **cash** distributed, including a deemed cash distribution from a decrease in the partner's share of liabilities, exceeds outside basis. Distributed property generally takes the partnership's basis, limited to the partner's remaining outside basis, and reduces outside basis by that amount.
+
+A deemed distribution is easy to miss. Say that Pat's outside basis, after the year's income, is \$15,000, which includes a \$10,000 share of a partnership loan. The partnership pays off the loan, and Pat also receives \$13,000 of cash. The \$10,000 decrease in Pat's share of liabilities counts as cash too, so Pat's distributions are \$23,000. The first \$15,000 uses up Pat's basis and is not taxed. The other \$8,000 is gain.
+
+```drawing
+# More comes out than Pat's basis can cover
+text: Two bars of the same $23,000. The first shows what counts as cash: $10,000 of debt that is gone and $13,000 of cash. The second shows how it is taxed: $15,000 is covered by basis and not taxed, and $8,000 is gain.
+slide: reg/12.4/four/2
+stack max=23000 What counts as cash: $23,000
+- gray 10000 $10,000 ;; Debt that is gone
+- gray 13000 $13,000 ;; Cash
+stack max=23000 How it is taxed
+- gray 15000 $15,000 ;; Covered by basis, not taxed
+- green 8000 $8,000 ;; Gain
+```
+
+Partners have to keep track of their own basis to apply this rule. For years, investors could buy units of Boston Celtics Limited Partnership, which owned the basketball team, and for its fiscal year 1995 it [declared \$3.00 of cash a unit](https://www.sec.gov/Archives/edgar/data/0000805009/000091064797000210/0000910647-97-000210.txt). When it planned a reorganization in 1998, its [filing with the SEC](https://www.sec.gov/Archives/edgar/data/0000805009/000095013398002229/0000950133-98-002229.txt) told the owners of its units that "gain is recognized to the partner to the extent that the cash distributed exceeds the adjusted basis." It also said that it did not have enough information to determine each owner's basis.
 
 <MultipleChoice id="MCQ-REG-00710">
 

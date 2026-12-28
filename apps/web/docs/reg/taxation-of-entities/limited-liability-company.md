@@ -27,6 +27,27 @@ Under the "check-the-box" regulations (Reg. §301.7701-3), a domestic LLC that m
 
 A disregarded entity is ignored only for federal income tax. When the single member is a corporation or a partnership, the LLC's income and deductions go straight onto the owner's own return, as if the LLC were a division of the owner. The LLC still exists under state law, so it keeps its liability protection, and it is treated as a separate entity for some employment and excise taxes.
 
+In 2013, the carmaker Chrysler was an example of both defaults. Chrysler Group LLC had two members at the end of that year: Fiat, with 58.5%, and a trust for retired workers' health care, with 41.5%. So it was taxed as a partnership. Nearly all of the U.S. subsidiaries that it owned alone were LLCs too, and for federal tax they were disregarded, according to its 2013 Form 10-K (the notes on [ownership](https://www.sec.gov/Archives/edgar/data/1513153/000119312514086806/R9.htm) and on [income taxes](https://www.sec.gov/Archives/edgar/data/1513153/000119312514086806/R21.htm)).
+
+```drawing
+# Both default rules in one company, in 2013
+text: Three stages, from owners to subsidiaries, at the end of 2013. Fiat, with 58.5%, and a health care trust, with 41.5%, owned Chrysler Group LLC. It had two members, so it was taxed as a partnership. It owned LLCs of its own, each with one member, so they were disregarded.
+slide: reg/12.7/hook/3
+svg h=370
+<g><icon name="building-2" x="60" y="40" size="80" /><text x="130" y="72" font-weight="500">Fiat</text><text class="ax" x="130" y="120">58.5%</text></g>
+<g><icon name="heart-pulse" x="60" y="230" size="80" /><text x="130" y="262" font-weight="500">Health care trust</text><text class="ax" x="130" y="310">41.5%</text></g>
+<road curve="300 80 480 80 500 120 680 120" class="green" />
+<road curve="500 260 600 260 560 170 680 170" class="green" />
+<g><icon name="car" x="830" y="80" size="110" /><text x="830" y="250" text-anchor="middle" font-weight="500">Chrysler Group LLC</text><text class="ax" x="830" y="298" text-anchor="middle">Two members</text><text x="830" y="352" text-anchor="middle">A partnership</text></g>
+<road y="140" from="980" to="1370" class="green" />
+<g><icon name="factory" x="1520" y="80" size="110" /><text x="1520" y="250" text-anchor="middle" font-weight="500">LLCs that it owned alone</text><text class="ax" x="1520" y="298" text-anchor="middle">One member each</text><text x="1520" y="352" text-anchor="middle">Disregarded</text></g>
+[phone]
+tree
+- Fiat, 58.5%, and a trust, 41.5%
+  - Chrysler Group LLC ;; Two members: a partnership
+    - LLCs that it owned alone ;; One member each: disregarded
+```
+
 <MultipleChoice id="MCQ-REG-00729">
 
 Bear Co., a calendar-year C corporation, forms Cub Logistics LLC, a domestic LLC, with Bear as its only member. Cub never files Form 8832 or Form 2553, and in its first year it earns \$200,000 of net income from trucking services. How is Cub's income reported for federal income tax purposes?
@@ -50,9 +71,33 @@ Because the default classification turns on the number of members, it changes by
 
 How the new member comes in decides whether anyone is taxed on the change (Rev. Rul. 99-5). If the new member contributes cash or property to the LLC, the original owner is treated as contributing all of the LLC's assets to a new partnership, and the new member as contributing the cash or property, so neither recognizes gain or loss under §721. If the new member instead buys part of the owner's interest, the owner is treated as selling that share of each LLC asset, a taxable sale, before both contribute their shares to the partnership.
 
+```drawing
+# Who gets the new member's money?
+text: Two ways to join an LLC that had one owner. If the money goes into the LLC, both are treated as contributing to a new partnership, with no gain or loss. If it goes to the original owner, the owner is treated as selling a share of each asset, which is taxable.
+slide: reg/12.7/two/5
+buckets h=200
+- ![shop] The LLC
+  - Both contribute to a new partnership
+  - __No gain or loss__
+- ![owner] The original owner
+  - The owner sells a share of each asset
+  - __=yellow A taxable sale__
+```
+
 Elected classification works differently. An LLC that has elected to be taxed as a corporation stays a corporation however many members it has, so a corporate LLC that drops to one member does not become disregarded.
 
 > **Example:** Cub Logistics LLC, owned by Bear Co. alone, is disregarded. On July 1, 2026, Polar Inc. contributes \$300,000 of cash to Cub for a 40% interest. From July 1, Cub is a partnership and files Form 1065 for the rest of 2026, while its results before July 1 stay on Bear's Form 1120. Neither Bear nor Polar recognizes gain on the change.
+
+```drawing
+# Cub changes in the middle of its year
+text: A timeline of 2026. Through June 30, Cub's results go on Bear's Form 1120. Polar joins on July 1, and from then on Cub files its own Form 1065.
+slide: reg/12.7/two/2
+timeline 0..12 pad=0
+- year gray 0..12 2026
+- 6 w=300 July 1 ;; Polar joins
+- span gray 0..6 On Bear's Form 1120
+- span green 6..12 On Cub's Form 1065
+```
 
 <MultipleChoice id="MCQ-REG-00730">
 
@@ -94,6 +139,29 @@ An LLC that wants a different result can elect it:
 
 - **Corporate classification.** The LLC files **Form 8832** to be taxed as a C corporation. It then files Form 1120 and pays corporate tax, and its members are shareholders for tax purposes.
 - **S corporation status.** An LLC that meets the S corporation requirements (domestic, no more than 100 eligible shareholders, one class of stock) can file **Form 2553**. Filing Form 2553 is treated as also electing corporate classification, so no separate Form 8832 is needed.
+
+Together with the defaults, that gives a domestic LLC four ways to be taxed.
+
+```drawing
+# What an LLC files decides how it is taxed
+text: A tree for a domestic LLC. With no election, one member makes it disregarded, on the owner's return, and two or more make it a partnership, with Form 1065. Form 8832 makes it a C corporation, with Form 1120. Form 2553 makes it an S corporation, with Form 1120-S.
+slide: reg/12.7/elect
+tree
+- A domestic LLC
+  - No election
+    - One member ;; Disregarded: the owner's return
+    - Two or more ;; Partnership: Form 1065
+  - Files Form 8832
+    - C corporation ;; Form 1120
+  - Files Form 2553
+    - S corporation ;; Form 1120-S
+[phone]
+table The LLC files | It is taxed as
+- Nothing, with one member | Disregarded
+- Nothing, with two or more | A partnership
+- Form 8832 | A C corporation
+- Form 2553 | An S corporation
+```
 
 After an LLC changes its classification by election, it generally cannot change again for 60 months. An election that takes effect on the date the LLC is formed is not a change, so it does not start the 60 months.
 
@@ -206,6 +274,17 @@ Always identify how the LLC is taxed before analyzing basis, distributions, or o
 - **S corporation:** use the S corporation rules. Member-employees receive W-2 wages subject to payroll taxes, and their share of the remaining income is not self-employment income.
 
 > **Example:** Two members each contribute \$30,000 to an LLC, which borrows \$80,000 from a bank that neither member guarantees. Taxed as a partnership, the LLC's debt is nonrecourse to the members and is shared between them, so each member's outside basis is \$30,000 + \$40,000 = \$70,000. Taxed as an S corporation, the same LLC gives each member a stock basis of only \$30,000, because entity-level debt never adds to a shareholder's basis.
+
+```drawing
+# The loan adds to basis only in a partnership
+text: Two columns for one member's basis. Taxed as a partnership, it is $70,000: $30,000 of cash and $40,000, half of the LLC's loan. Taxed as an S corporation, it is only the $30,000 of cash.
+slide: reg/12.7/owners/4
+columns h=360 $ stacked
+- (legend) gray Cash contributed
+- (legend) green Half of the LLC's loan
+- Taxed as a // partnership | 30000 | 40000
+- Taxed as an // S corporation | 30000
+```
 
 <MultipleChoice id="MCQ-REG-00736">
 
