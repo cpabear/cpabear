@@ -1,208 +1,361 @@
 ---
 number: 11.7
 title: Pay, bad debts, // and the interest limit
-subtitle: Three real expenses that the return cuts down
+subtitle: Three real expenses that the return can limit
 bear: scale
+voice: Rob
+spoken: shine
+strip: Pay | Bad debts | Interest
 ---
 
-## A 21% tax that takes more than half (hook)
+## Three limits, and one income (hook)
 
 ```screen
-# How does 21% take more than half?
-stack max=370000 Polar's income before tax: $370,000
-- @tax green 210000 $210,000 ;; Federal income tax
-- @left gray 160000 $160,000 ;; What Polar keeps
-text @why It is 21% of ==@why+3 $1,000,000==
-```
-
-Polar Inc. made $370,000 this year, before tax. The corporate tax rate is 21%. [tax] And Polar's tax bill is $210,000. [left] That's more than half of everything it made. Nobody made a mistake. [why] The rate really is 21%, but it isn't 21% of $370,000. On the tax return, Polar has a million dollars of income. [title] In this video, you'll find the rest of that million, in three expenses that Polar really had, and that the return won't take in full.
-
-## Three lines on the income statement (lines)
-
-```screen
-[left 56]
-doc Polar Inc. ;; 2026, in thousands
-- @s Sales | $40,000
-- @s Cost of goods sold | (30,000)
-- (hl@pay) @s The CEO's pay | (1,500)
-- @s Other operating expenses | (6,950)
-- (hl@bad) @s Bad debt expense | (80)
-- @s Depreciation | (400)
-- (hl@int) @s Interest expense | (700)
-- @s (total) Income before tax | $370
+# __@ti1 Three real expenses__ that the return can limit
+cards h=230
+- @p ![boss] __@p+0.2 Pay__ ;; For the people // at the top
+- @b ![invoice] __@b+0.2 Bad debts__ ;; Customers who // do not pay
+- @i ![loan] __@i+0.2 Interest__ ;; On the money // it borrowed
+--- @n0
+# Netflix, and __@ti2 the limit on pay__
+logo netflix
+[left 38]
+image movie-night 1:1 w=500
 [right]
-# Where will the return say no?
+big @n1 A public company can deduct // __@n1b $1 million a year__ for each top person
 list plain
-- @pay2 Pay ;; There is a ceiling
-- @bad2 Bad debts ;; No estimates
-- @int2 Interest ;; Only so much a year
+- @n2 A bonus for performance __@n2b used to be free of the limit__
+- @n3 So Netflix __@n3b built its bonus plan around that__
+--- @d0
+# Then the law __@ti3 changed, in December 2017__
+logo netflix
+table Pay for a top person | Until 2017 | From 2018 on
+- @d1 Salary | @d1 Limited | @d1 Limited
+- @d2 Bonus for performance | @d2 __@d2b Not limited__ | @d3 __@d3b=yellow* Limited__
+text @d4 Netflix: all __@d4b cash pay for 2018__ would be __@d4c* salary__
+text @d5 It could pay the same, but __@d5b=yellow not deduct more__
+small Netflix, Form 8-K, December 2017
 ```
 
-[s] Here's Polar's income statement for 2026. It's a public company, and these are in thousands. Most of the lines go straight onto the return. The depreciation even happens to be the same on both. Three of them don't. [pay] The first is what it paid its chief executive. [pay2] For a public company, there's a ceiling on that. [bad] The second is bad debts. [bad2] The books can estimate them, and the return can't. [int] And the third is interest. [int2] There's only so much of it that you can deduct in one year. Let's take them one at a time.
+When a corporation figures its taxable income, [ti1] three of its expenses can be completely real, and still not count in full. [p] One is pay, for the people at the top. [b] One is bad debts, the customers who don't pay. [i] And one is interest, on the money that it borrowed. Each has a limit of its own. [n0] Take Netflix, the streaming company, and [ti2] the limit on pay. [n1] A public company can deduct [n1b] $1 million a year for each of its top people. [n2] A bonus tied to performance [n2b] used to be free of that limit, [n3] so Netflix [n3b] built its bonus plan around it. [d0] Then, in December 2017, [ti3] a new law came. [d1] Salary had always been limited. [d2] Those bonuses [d2b] had not, [d3] and now [d3b] they were. [d4] The same month, Netflix said that [d4b] all cash pay for its top executives in 2018 would be [d4c] salary. [d5] It could still pay them as much as it liked. It just couldn't [d5b] deduct more by calling it a bonus. [title] In this video, we'll meet [lines] a company that has all three expenses. We'll look at [pay bonus] its pay, [bad stock] its bad debts, and [limit wait] its interest, and then [total] put them all on one return.
 
-## The first million (pay)
+## Meet a company with all three (lines)
 
 ```screen
-[left 44]
-image chief-pay 4:3 ;; A chief executive bear at a long boardroom table, reaching for a tall stack of coins, while an examiner holds a ruler up beside it
+# Grizzly Inc. builds __@ti1 ski lifts__
+[left 38]
+image ski-lift 1:1 w=500
 [right]
-# Only the first $1 million of pay
-table The CEO's pay | Amount
-- @a Paid | $1,500,000
-- @b Deducted | 1,000,000
-- (total) @c Never deducted | $500,000
---- @who
-# Whose pay has the ceiling?
-table A public company | Covered
-- @w1 The CEO and the CFO | Yes
-- @w2 The three other highest-paid officers | Yes
-- @w3 Anyone covered in a year after 2016 | Yes, for good
-- @w4 The next five highest-paid employees ;; Expected on the exam from July 1, 2027 | After 2026
+big @g1 A __@g1b public company__
+table 2026, before tax | Income
+- @g2 On its books | ((@g2b $660,000))
+- @g3 On its tax return | ((@g3b $1,700,000))
+--- @doc
+# The gap is in __@ti2 three lines__
+doc Grizzly Inc. ;; Income statement for 2026, in thousands
+- @doc Sales | $48,000
+- @doc Cost of goods sold | (36,000)
+- (hl@pay) @doc The CEO's pay | (1,800)
+- @doc Other operating expenses | (7,950)
+- (hl@bad) @doc Bad debt expense | (90)
+- @doc+0.3 Depreciation | (400)
+- (hl@int) @doc+0.3 Interest expense | (1,100)
+- (total) @doc+0.3 Income before tax | $660
 ```
 
-[a] Polar's CEO got $1.5 million. For certain people, a public company can deduct only the first million a year, for each of them. [b] So a million comes off, [c] and the other $500,000 never does. Not this year, and not later. [who] So who are these people? [w1] The chief executive and the chief financial officer, [w2] and the three other officers who are paid the most. [w3] And once you're on the list, you never get off it. If Polar's old CEO retires and still gets paid, that pay has the same ceiling. [w4] For tax years that start after 2026, the ceiling also covers the next five highest-paid employees, and those five can change every year. That's new, so don't expect the exam to ask about it before July 1, 2027. The whole rule is only for public companies. But at any company, pay has to be reasonable for the work. If an owner takes a huge salary, the part that's too high is treated as a dividend, and a corporation can't deduct a dividend.
+This is Grizzly Inc. [ti1] It builds ski lifts, and [g1] it's [g1b] a public company. [g2] Its books say that it made [g2b] $660,000 before tax in 2026. [g3] Its tax return will say [g3b] $1.7 million. [doc] Here's its income statement. Most of it goes straight onto the return. Even the depreciation is the same on both. So [ti2] the whole gap is in three lines: [pay] what it paid its CEO, [bad] its bad debts, [int] and its interest.
 
-## When a bonus counts (bonus)
-
-```screen
-# A bonus has to be paid by March 15
-timeline 0..140 pad=150
-- @y 20 December 31 ;; The bonus is accrued
-- @m 94 March 15 ;; The last day to pay
-- @sp span green 20..94 Deducted for 2026
-- @late span gray 94..140 Deducted for 2027
-text @own If a cash-method owner of **more than half** the stock gets it, wait until they report it
-```
-
-There's a question of when, too. [y] Say that Polar's books show a bonus on December 31, but the money goes out later. Polar can still deduct it for 2026, [sp] if it pays within two and a half months. [m] For a calendar year, that's March 15. [late] If it pays any later than that, the deduction waits for the year when it pays. [own] And if the bonus is for somebody who owns more than half of the stock, and uses the cash method, March 15 doesn't help. The corporation waits until that person has the income.
-
-## Real losses, not estimates (bad)
+## The first $1 million of pay (pay)
 
 ```screen
-# The return only looks at the write-offs
-[left 58]
-tacct Allowance
-- @o right Start | 60,000
-- @x right Expense | 80,000
-- (hl@only) @w left Write-offs | 50,000
-- @e right (total) End | 90,000
+strip 1
+# The return takes __@ti1 the first $1 million__
+[left 38]
+image pay-pile 1:1 w=480
 [right]
-table Bad debts | Amount
-- @k1 On the books | $80,000
-- @k2 On the return | 50,000
-- (total) @k3 Not deducted yet | $30,000
-```
-
-Next, bad debts. [o] On the books, Polar keeps an allowance. That's a guess about which customers won't pay. [x] This year, it added $80,000 to the guess, [k1] and that's the expense. [w] During the year, some customers really did go under, and Polar wrote off $50,000. [e] The rest is still a guess. The return doesn't take guesses. [only] It looks at one line, the accounts that went bad this year. [k2] So Polar deducts $50,000, [k3] and the other $30,000 waits until somebody actually doesn't pay. If an account is only partly bad, you can deduct the part that you charge off. But be careful with stock. If Polar owned shares in a company that failed, that isn't a bad debt. It's usually a capital loss, on the last day of the year.
-
-## Income for the interest limit (ati)
-
-```screen
-# The limit is 30% of this income
-table Polar, 2026 | Amount
-- @a Gross profit | $10,000,000
-- @b The CEO's pay, as deducted | (1,000,000)
-- @c Other operating expenses | (6,950,000)
-- @d Bad debts, as deducted | (50,000)
-- @e Depreciation and interest | Left out
-- (total) @g Adjusted taxable income | $2,000,000
-```
-
-The last one is interest. A corporation can deduct interest up to 30% of its income, plus any interest that it earned. But it's a special kind of income, so let's build it. [a] Polar's gross profit is $10 million. [b] Take off the CEO's pay, but only the million that the return allows. [c] Take off the other operating expenses, [d] and the $50,000 of bad debts. [e] Now stop. Depreciation stays out of this. A few years ago, you had to take it off. For 2025 and later, you don't. And the interest stays out, too, because that's what we're testing. [g] That leaves $2 million.
-
-## What happens to the rest (cut)
-
-```screen
-# The rest of the interest is not lost
-stack max=700000 Polar's interest: $700,000
-- @a green 600000 $600,000 ;; Deducted in 2026
-- @b gray 100000 $100,000 ;; Next year
-[left 50]
-note @c No time limit ;; It carries forward until there is room
+table For 2026 | Paid | Deducted
+- @c1 Salary | $1,000,000 | @c3 $1,000,000
+- @c2 Bonus | 800,000 | @c4 0
+- (total) @c4+0.3 Total | $1,800,000 | $1,000,000
+text @c4+0.3 The other $800,000: __@c4b=yellow* never deducted__
+--- @w0
+# Whose pay __@ti2 has this limit__?
+strip 1
+svg h=290
+<g data-at="w2"><icon name="user" x="120" y="14" size="104" /><text x="120" y="176" text-anchor="middle" hl="w2+0.2">CEO</text><text class="ax" x="120" y="226" text-anchor="middle">Chief executive</text><text class="ax" x="120" y="268" text-anchor="middle">officer</text></g>
+<g data-at="w3"><icon name="user" x="480" y="14" size="104" /><text x="480" y="176" text-anchor="middle" hl="w3+0.2">CFO</text><text class="ax" x="480" y="226" text-anchor="middle">Chief financial</text><text class="ax" x="480" y="268" text-anchor="middle">officer</text></g>
+<g data-at="w4"><icon name="user" x="850" y="14" size="104" /><icon name="user" x="980" y="14" size="104" /><icon name="user" x="1110" y="14" size="104" /><text x="980" y="176" text-anchor="middle" hl="w4+0.2">Three more officers</text><text class="ax" x="980" y="226" text-anchor="middle">The ones who are</text><text class="ax" x="980" y="268" text-anchor="middle">paid the most</text></g>
+text @w1 Only at a __@w1b* publicly held corporation__, and $1 million for each of them
+--- @fz
+# Once on the list, __@ti3 always on the list__
+strip 1
+[left 38]
+image retired 1:1 w=500 | @fz Fritz
 [right]
-note @d Small companies skip all of this ;; Receipts average $32 million or less
+big @f1 The CEO until 2022
+list plain
+- @f2 On the list in any year __@f2b after 2016__: // on it for good
+- @f3 Pay from any company // in __@f3b the same group__ counts, from 2026
+--- @nx
+# After 2026, __@ti4 five more__ join them
+strip 1
+svg h=184
+<g data-at="nx"><icon name="user" x="60" y="14" size="92" class="gray" /><icon name="user" x="175" y="14" size="92" class="gray" /><icon name="user" x="290" y="14" size="92" class="gray" /><icon name="user" x="405" y="14" size="92" class="gray" /><icon name="user" x="520" y="14" size="92" class="gray" /><text class="ax" x="290" y="164" text-anchor="middle">On the list now</text></g>
+<g data-at="nx+0.8"><icon name="user" x="830" y="14" size="92" class="green" /><icon name="user" x="945" y="14" size="92" class="green" /><icon name="user" x="1060" y="14" size="92" class="green" /><icon name="user" x="1175" y="14" size="92" class="green" /><icon name="user" x="1290" y="14" size="92" class="green" /><text class="ax" x="1060" y="164" text-anchor="middle">The next five highest-paid employees</text></g>
+list plain
+- @x1 Those five are __@x1b picked again each year__
+- @x2 Expected on the exam __@x2b from July 1, 2027__
 ```
 
-[a] 30% of $2 million is $600,000. Polar earned no interest of its own, so that's the limit. [b] It paid $700,000, so $100,000 is too much. [c] But it isn't gone. It carries forward to next year, and the year after that, for as long as it takes. [d] And a small company doesn't have to do any of this. If its gross receipts for the three years before this one average $32 million or less, there's no limit on its interest. That's the number for 2026. Polar is too big for that.
+Start with pay. [c1] Grizzly paid its CEO a salary of $1 million, [c2] and a bonus of $800,000. Both count. [c3] The return takes [ti1] the first million. [c4] The other $800,000 is [c4b] never deducted, this year or later. [w0] But this isn't for everybody. [ti2] So whose pay has this limit? [w1] This is only for [w1b] a publicly held corporation, and for a few of its people. [w2] The CEO, [w3] the chief financial officer, or CFO, [w4] and the three other officers who are paid the most. [fz] And this is Fritz. [f1] He was Grizzly's CEO until 2022, and he's retired. [f2] But whoever was on the list in any year [f2b] after 2016 [ti3] stays on it for good. So if Grizzly still pays Fritz, that has the same limit. [f3] And since 2026, pay from every company [f3b] in the same controlled group counts together. [nx] For tax years that begin after 2026, there's [ti4] a longer list. The next five highest-paid employees join it, [x1] but those five are [x1b] picked again each year. [x2] Expect that part on the exam only [x2b] from July 1, 2027.
 
-## The rest of the million (bridge)
+## Two rules for any corporation (bonus)
 
 ```screen
-# From $370,000 to $1,000,000
-bridge h=500 min=0 max=1000000 $
-- @a (start) Before tax | 370,000
-- @b The CEO's pay | +500,000
-- @c Bad debts | +30,000
-- @d Interest | +100,000
-- @e (total) Taxable income | 1,000,000
-text @gone Only the pay is ==@gone+1 gone for good==
+strip 1
+# Pay has to be __@ti1 reasonable for the work__
+[left 38]
+image builder 1:1 w=500 | @la Lana
+[right]
+big @la+0.5 Bruin Inc. builds houses, // and Lana __@e0 owns all of it__
+list plain
+- @e4 What is __@e4b her work worth__?
+--- @e5
+# So part of it is __@ti4=yellow not pay at all__
+strip 1
+stack max=400000 What Bruin Inc. pays Lana: __@e5+0.7 $400,000__
+- @e1 green 250000 __@e1b $250,000__ ;; Reasonable: // it is pay
+- @e2 (hatch) 150000 __@e2c=black $150,000__ ;; Too much: // it is a dividend
+text @e3 A corporation __@e3b* cannot deduct a dividend__
+--- @b0
+# A bonus has to be __@ti2 paid in time__
+strip 1
+timeline -50..140 pad=60
+- @b0 year gray -50..0 2026
+- @b0 year gray 0..140 2027
+- @bd 0 December 31 ;; On the books
+- @bm 74 __@bm+0.2* March 15__ ;; The last day
+- @bs span green 0..74 Deducted for 2026
+- @bl span gray 74..140 Deducted in 2027
+text @bh The limit is __@bhb 2½ months__ after the year ends
+--- @t0
+# Three bonuses on Bruin Inc.'s books __@ti3 on December 31__
+strip 1
+table For 2026 | Paid in 2027 | Deducted in
+- @t1 Sales manager | @t1b __@t1c March 1__ | @t1d ((@t1d+0.2 2026))
+- @t2 Site manager | @t2b __@t2c=yellow April 20__ | @t2d ((@t2d+0.2=black 2027))
+- @t3 Lana | @t3b __@t3c February 5__ | @t3d ((@t3d+0.2=black 2027))
+text @t4 Lana owns __@t4b* more than half__, and __@t4c uses the cash method__
 ```
 
-So let's put it together. [a] Polar's books say $370,000. [b] Add back the $500,000 of pay, [c] the $30,000 of bad debts, [d] and the $100,000 of interest. [gone] The pay is gone for good. The other two will come off in some other year. [e] And there's the million dollars. 21% of that is $210,000. So the rate was never the problem.
+Two more rules hold for any corporation, public or not. [la] This is Lana. Her company, Bruin Inc., builds houses, and she [e0] owns all of it. Her pay has to be [ti1] reasonable for the work that she does. [e4] So what would somebody else get [e4b] for the same work? [e5] Say that Bruin pays her $400,000, [e1] and the IRS finds that [e1b] $250,000 is reasonable. [e2] The other [e2c] $150,000 is [ti4] treated as a dividend, [e3] and a corporation [e3b] can't deduct a dividend. [b0] The second rule is about time. [bd] Say that a corporation on the accrual method puts a bonus on its books on December 31. [bs] It can deduct that for 2026 [ti2] if it pays [bh] within [bhb] two and a half months. [bm] That's March 15. [bl] If it pays later, the deduction waits for 2027. [t0] So here are three bonuses that Bruin owed [ti3] on December 31. [t1] The sales manager is paid [t1b] [t1c] on March 1, [t1d] so it's 2026. [t2] The site manager is paid [t2b] [t2c] on April 20. [t2d] That's too late, so it's 2027. [t3] And Lana is paid [t3b] [t3c] on February 5. That's in time, [t3d] and it's still 2027. Why? [t4] She owns [t4b] more than half of the stock, and she [t4c] uses the cash method. So Bruin waits until the year when she has the income.
 
-## You do 2027 (try)
+## Bad debts: no estimates (bad)
 
 ```screen
-# How much interest can Polar deduct in 2027?
+strip 2
+strip done 1 @k0 $800,000 is gone
+# The books __@ti1 estimate__, and the return does not
 [left 60]
-table
-- @a Interest paid in 2027 | $620,000
-- @b Interest carried in from 2026 | $100,000
-- @c Interest it earned | $20,000
-- @d Adjusted taxable income | $2,100,000
+tacct Grizzly Inc.'s allowance
+- @a0 right Start | 60,000
+- (hl@a1+0.3) @a1 right Expense | 90,000
+- (hl@w1) @a3 left Written off | 50,000
+- @a3+0.5 right (total) End | 100,000
 [right]
-countdown
---- @go
-# The old interest gets in line, too
-table Polar, 2027 | Amount
-- @g2 Interest it earned | $20,000
-- @g3 30% of $2,100,000 | 630,000
-- (total) @g4 The limit | $650,000
-- @g1 Interest to deduct, old and new | $720,000
-- @g5 Carried to 2028 | $70,000
+list plain
+- @a2 The books guess who __@a2b will not pay__
+- @w0 The return only takes // what __@w0b* went bad this year__
+--- @h0
+# Two customers __@ti2 could not pay__
+strip 2
+buckets h=220
+- @h1 ![closed-hill] A ski hill went bankrupt
+  - @h2 It owed __@h2b $40,000__
+  - @h3 All of it is gone: __@h3b* deduct it all__
+- @h4 ![phonecall] A hotel can pay only part
+  - @h5 It owes __@h5b $25,000__
+  - @h6 Charge off $10,000: __@h6b* deduct that part__
+--- @s0
+# So the return takes __@ti3 $50,000, not $90,000__
+strip 2
+stack max=90000 Bad debt expense on the books: __@s0+0.6 $90,000__
+- @s1 green 50000 __@s1+0.3 $50,000__ ;; Deducted in 2026
+- @s2 (hatch) 40000 __@s2+0.3 $40,000__ ;; Waits
+text @s3 It is deducted __@s3b* when a customer really does not pay__
 ```
 
-Now you do the next year. [a] In 2027, Polar pays $620,000 of interest. [b] It has the $100,000 from last year. [c] This time, it also earned $20,000 of interest, [d] and its income for the limit is $2.1 million. How much can it deduct, and how much carries over? [stop] Stop the video here, and work it out. [pause 8] [go] Find the limit first. [g2] Start with the interest that it earned, $20,000. [g3] Then add 30% of its income, $630,000. [g4] So there's room for $650,000. Now put the old interest and the new interest together. [g1] That's $720,000. Polar deducts $650,000 of it, [g5] and the other $70,000 waits for 2028. If you left out the old $100,000, that's the mistake the exam is hoping for.
+[k0] Next, bad debts. [a0] On its books, Grizzly keeps an allowance. [a2] That's a guess about which customers [a2b] won't pay. [a1] This year, it added $90,000 to [ti1] that guess, and that's the expense on the books. [a3] It also wrote off $50,000. [w0] The return doesn't take a guess. [w1] It looks at this one line, what [w0b] really went bad this year. [h0] So who really didn't pay? [ti2] Two customers. [h1] After a winter with no snow, a ski hill went bankrupt. [h2] It owed Grizzly [h2b] $40,000. [h3] That's worthless, so Grizzly [h3b] deducts all of it. [h4] And a hotel says that it can't pay everything. [h5] It owes [h5b] $25,000, and Grizzly still expects to collect $15,000. [h6] It charges off the other $10,000, and it can [h6b] deduct that part. [s0] So the books have $90,000, [s1] and the return takes [ti3] $50,000. [s2] The other $40,000 waits, [s3] and Grizzly deducts it [s3b] when somebody really doesn't pay.
 
-## On one screen (recap)
+## When it is stock that went bad (stock)
 
 ```screen
-# Three expenses, and what is left of each
-table | The return takes | And the rest
-- @a A top officer's pay | The first $1 million | Never
-- @b A year-end bonus | If paid by March 15 | When it is paid
-- @c Bad debts | Real write-offs | When they go bad
-- @d Interest | 30% of income ;; Plus interest earned | Carries forward
-text @e Depreciation does **not** lower the income for the interest limit
+strip 2
+# Worthless __@ti1=yellow stock is not a bad debt__
+buckets h=220
+- @u1 ![invoice] The ski hill's bill, $40,000
+  - @u2 __@u2b* An ordinary deduction__
+- @u3 ![shares] Its stock, $30,000
+  - @u4 __@u4b* A capital loss__
+--- @ua
+# How does the loss on __@ti3 worthless stock__ work?
+strip 2
+[left 38]
+image share-drop 1:1 w=480
+[right]
+list plain
+- @u7 As if sold __@u7b for nothing__, // on __@u4c the last day of the year__
+- @u5 It only counts __@u5b against capital gains__
+- @u6 Worth even a little? // __@u6c=yellow* No deduction yet__
+--- @v0
+# There is one exception: __@ti2 a real subsidiary__
+strip 2
+stairs
+- @v1 Does it own // at least 80%? | No > A capital loss
+- @v2 Is over 90% from // real business? | No > A capital loss
+- @v3 (end) An ordinary // loss
 ```
 
-Here it is on one screen. [a] For a top officer at a public company, it's the first million of pay, and the rest is never deducted. [b] A bonus counts for this year if it's paid by March 15. [c] For bad debts, it's what really went bad, not the estimate. [d] And interest is good for 30% of income, plus the interest earned, and the rest carries forward. [e] Just leave the depreciation out of that income.
+Now [ti1] be careful. A bad debt is a loan, or a bill that somebody owes. [u1] Suppose that Grizzly had that $40,000 bill from the ski hill, [u3] and also $30,000 of its stock, as an investment. [u2] The bill is still [u2b] an ordinary deduction. [u4] The stock is [u4b] a capital loss. [ua] And how does that work? [ti3] Worthless stock counts [u7] as if Grizzly had sold it [u7b] for nothing, on [u4c] the last day of the year. [u5] And a corporation can use that loss only [u5b] against capital gains. [u6] If the stock is still worth even a little, there's [u6c] nothing to deduct yet. [v0] There's one exception, and that's [ti2] a subsidiary that runs a real business. [v1] Does Grizzly own at least 80% of it? [v2] And does more than 90% of its gross receipts come from real business, not from things like interest and rent? [v3] Then the whole loss is ordinary, and Grizzly deducts it in full.
 
-## Your turn (question)
-
-Now you try one from the book. Panda has interest from this year, and some left over from last year. The question asks for what goes to next year, not for the deduction. And watch what it says about depreciation. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
+## Interest: 30% of a special income (limit)
 
 ```screen
-# Panda has room for $300,000
-[left 54]
-table Panda, 2026 | Amount
-- @a This year's interest | $200,000
-- @b Carried in from 2025 | 150,000
-- (total) @c All of its interest | $350,000
-- @d 30% of $1,000,000 | $300,000
-- @e Carried to 2027 | $50,000
+strip 3
+strip done 2 @l0 $40,000 waits
+# How much interest fits __@ti1 in one year__?
+[left 38]
+image bank 1:1 w=480
 [right]
-answers
-- @x1 $0 ;; Leaves out the old interest
-- @ok $50,000
-- @x2 $110,000 ;; Takes off depreciation
-- @x3 $150,000 ;; Never uses the old interest
+big @f1 The __@f1b* interest that it earned__
+big @f2 plus __@f2b* 30% of its ATI__
+small @f3 ATI is __@f3b adjusted taxable income__
+--- @o0
+# What is __@ti2 left out of ATI__?
+strip 3
+cards h=200
+- @o1 ![loan] __@o1b Interest__ ;; Paid and earned
+- @o2 ![factory-machine] __@o2b=yellow* Depreciation__ ;; And amortization // and depletion
+- @o3 ![filing-pile] __@o3b Old losses__ ;; Net operating losses // (NOLs)
+--- @t0
+# Grizzly Inc.'s ATI is __@ti3 $3 million__
+strip 3
+table 2026 | Amount
+- @m1 Gross profit | $12,000,000
+- @m2 The CEO's pay, as deducted | ((@m2c (1,000,000)))
+- @m3 Other operating expenses | (7,950,000)
+- @m4 Bad debts, as deducted | ((@m4c (50,000)))
+- @m5 Depreciation and interest | __@m5b=yellow Left out__
+- (total) @m6 Adjusted taxable income | $3,000,000
+--- @x0
+# Do not __@ti4=yellow take off the depreciation__
+strip 3
+cap The most interest that Grizzly Inc. could deduct
+columns h=300 $
+- @x4 gray The 2022 to 2024 rule | ((@x4b=black 780000))
+- @x3 green The rule from 2025 on | ((@x3b 900000))
+text @x1 ATI is now figured __@x1b* before depreciation__
 ```
 
-[a] Panda has $200,000 of interest from this year, [b] and $150,000 from last year. [c] That's $350,000 in line. [d] The limit is 30% of $1 million, which is $300,000. The million is already before depreciation, so use it as it is. [e] That leaves $50,000 [ok] for 2027. Now the wrong ones. [x1] Zero tests only this year's interest, and forgets what was already waiting. [x2] $110,000 takes the depreciation off first. That was the rule for a few years, and it isn't now. [x3] And $150,000 deducts only the new interest, and leaves the old interest sitting there. But there's room for another $100,000 of it.
+[l0] The last one is interest. Grizzly borrowed to build its factory, and [ti1] each year, only so much interest fits. [f1] A corporation can deduct [f1b] as much as the interest that it earned, [f2] plus [f2b] 30% of its {ATI|A T I}. [f3] That's [f3b] adjusted taxable income: its taxable income, before a few things. [o0] So here's what gets [ti2] left out. [o1] [o1b] Interest is out, because that's what we're testing. [o2] [o2b] Depreciation is out, with amortization and depletion. [o3] And so are [o3b] net operating losses from other years. [t0] So let's build it. [m1] Grizzly's gross profit is $12 million. [m2] Take off the CEO's pay, but only [m2c] the million that the return allows. [m3] Take off the other operating expenses, [m4] and the bad debts, again only [m4c] what the return allows. [m5] [m5b] Leave out the depreciation and the interest. [m6] That's [ti3] $3 million. [x0] The common mistake is to [ti4] take off the depreciation, too. [x4] That gives a limit of only [x4b] $780,000. It was the rule for 2022 through 2024. [x1] From 2025 on, it's figured [x1b] before depreciation, [x3] so Grizzly's limit is [x3b] $900,000.
+
+## The interest that waits (wait)
+
+```screen
+strip 3
+# What does not fit is __@ti1 not lost__
+[left 38]
+image waiting-bill 1:1 w=460
+[right]
+table Grizzly Inc., 2026 | Interest
+- @r1 Paid | ((@r1b=black $1,100,000))
+- @r2 Deducted | (900,000)
+- (total) @r3 Waits for 2027 | $200,000
+text @r4 With __@r4b* no time limit__
+--- @am
+# AMC, the theater chain, has __@ti2 a lot waiting__
+strip 3
+[left 38]
+image cinema 1:1 w=500
+[right]
+table Interest it could not deduct | Its tax value
+- @am1 At the end of 2024 | ((@am1b=black $663 million))
+- @am2 At the end of 2025 | ((@am2b $785 million))
+text @am3 That is __@am3b the tax it might save__, // not the interest itself
+small AMC Entertainment, Form 10-K for 2025, rounded
+--- @y0
+# In 2027, __@ti3 the old interest counts, too__
+strip 3
+stack max=1150000 Grizzly Inc.'s interest for 2027: __@y3 $1,150,000__
+- @y1 gray 950000 $950,000 ;; Paid in 2027
+- @y2 green 200000 __@y2b $200,000__ ;; Waiting // from 2026
+text @y9 It is treated as __@y9b* interest of the new year__
+--- @yl
+# The 2027 limit is __@ti5 $1,020,000__
+strip 3
+table Grizzly Inc., 2027 | Amount
+- @y4 Interest it earned | $30,000
+- @y5 30% of its ATI, $3,300,000 | 990,000
+- (total) @y6 The limit | $1,020,000
+- @y7 __@y7b* Waits for 2028__ | $130,000
+text @y8 Forget the old $200,000, and __@y8b=yellow everything seems to fit__
+--- @sm
+# A small company has __@ti4 no interest limit__
+strip 3
+[left 38]
+image opening 1:1 w=480
+[right]
+big @sm1 Gross receipts of // __@sm1b* $32 million or less__, for 2026
+list plain
+- @sm2 The average of __@sm2b the three years before__
+- @sm3 Grizzly Inc. sells __@sm3b=yellow far more than that__
+```
+
+Grizzly earned no interest in 2026, so $900,000 is the limit. [r1] It paid [r1b] $1.1 million. [r2] It deducts the $900,000, [r3] and $200,000 doesn't fit. But it's [ti1] not lost. [r4] It carries forward, with [r4b] no time limit. [am] {AMC|A M C}, the movie theater chain, borrows heavily, and it has [ti2] a lot of interest waiting. [am1] On its books, the tax value of that interest was [am1b] $663 million at the end of 2024, [am2] and [am2b] $785 million a year later. [am3] That's [am3b] the tax it might save one day, and it may never use it all. [y0] Now watch how Grizzly uses its [ti3] old interest. [y1] In 2027, it pays $950,000. [y2] Add the [y2b] $200,000 from last year, [y9] because it's treated as [y9b] interest of the new year. That's [y3] $1,150,000 to deduct. [yl] Now the limit. [y4] This time, Grizzly also earned $30,000 of interest. [y5] 30% of its {ATI|A T I} is $990,000, [y6] so the limit is [ti5] $1,020,000. [y7] And $130,000 [y7b] waits for 2028. [y8] If you forget the old $200,000, [y8b] you'd think that everything fits. [sm] And one group of companies has [ti4] no limit at all: the small ones. [sm1] For 2026, that means gross receipts of [sm1b] $32 million or less, [sm2] on average, over [sm2b] the three years before. [sm3] Grizzly [sm3b] sells far more than that.
+
+## All three on one return (total)
+
+```screen
+strip done 3 @z0 $200,000 waits
+# __@ti1 From $660,000__ to $1,700,000
+bridge h=430 min=0 max=1700000 $
+- @z1 (start) On the books | ((@z1+0.4=black 660000))
+- @z2 The CEO's pay | ((@z2+0.5 +800000))
+- @z3 Bad debts | ((@z3+0.5 +40000))
+- @z4 Interest | ((@z4+0.5 +200000))
+- @z5 (total) Taxable income | ((@z5+0.5 1700000))
+--- @q0
+# A 21% tax took __@ti2 more than half__
+stack max=660000 What the books show, before tax: $660,000
+- @q1 green 357000 __@q1b $357,000__ ;; The tax: 21% of $1,700,000
+- @q2 gray 303000 $303,000 ;; What is left
+text @q3 The rate is 21%, __@q3b of taxable income__
+--- @j0
+# Which of them __@ti3 will come back__?
+table Added to income in 2026 | Later | The difference is
+- @j1 Pay, $800,000 | @j1 __@j1b=yellow Never deducted__ | @j1c __@j1c+0.2* Permanent__
+- @j2 Bad debts, $40,000 | @j2 __@j2b When they go bad__ | @j2c __@j2c+0.2* Temporary__
+- @j3 Interest, $200,000 | @j3 __@j3b When it fits__ | @j3c __@j3c+0.2* Temporary__
+```
+
+[z0] So put all three together. [z1] Start with the books. [z2] Add back $800,000 of pay, [z3] $40,000 of bad debts, [z4] and $200,000 of interest. [z5] That's $1.7 million of taxable income, [ti1] up from $660,000. [q0] [q1] At 21%, the tax is [q1b] $357,000. [q2] That's [ti2] more than half of what the books show, [q3] because the rate is 21% [q3b] of taxable income, not of book income. [j0] And one last question. Which of them [ti3] will come back? [j1] The pay [j1b] never will, [j1c] so it's a permanent difference. [j2] The bad debts are deducted [j2b] when they really go bad, [j2c] so that's temporary. [j3] And the interest waits until [j3b] it fits, [j3c] so that's temporary, too.
+
+## The three limits on one screen (recap)
+
+```screen
+strip off
+# What does the return __@ti1 take, and when__?
+recap
+- @r1 :crown: Top pay at a public company | __@r1b* The first $1 million__ for each person
+- @r2 :calendar-check: A bonus owed at year end | If it is paid by __@r2b* March 15__
+- @r3 :receipt-text: Bad debts | What __@r3b* really went bad__, not the estimate
+- @r4 :trending-down: Worthless stock | Usually __@r4b=yellow* a capital loss__
+- @r5 :landmark: Interest | What it earned, plus __@r5b* 30% of ATI__
+- @r6 :hourglass: Interest that does not fit | Waits, with __@r6b* no time limit__
+```
+
+Here's what the return [ti1] takes. [r1] For a top person at a public company, it's [r1b] the first million of pay. [r2] For a bonus owed at the end of the year, it has to be paid by [r2b] March 15, for a calendar year. [r3] For bad debts, it's what [r3b] really went bad. [r4] Worthless stock is usually [r4b] a capital loss. [r5] For interest, it's what the company earned, plus [r5b] 30% of {ATI|A T I}, before depreciation. [r6] And the interest that doesn't fit waits, with [r6b] no time limit.
 
 ## Where to go next (outro)
 
-So an expense can be completely real, and the return can still say never, or not yet. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll take the 21% tax, subtract the credits, and see what's still due after four payments. [date] See you there.
+So an expense can be completely real, and the return can still say "never," or "not yet." [links] The full chapter is free on cpabear.com, along with practice questions on all three limits. [next] In the next video, we'll take taxable income to the tax: 21%, less the credits, and less the payments during the year. [date] See you there.
