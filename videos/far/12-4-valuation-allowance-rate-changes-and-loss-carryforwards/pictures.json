@@ -1,0 +1,17 @@
+{
+  "loss-bridge": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater walks to the right over a short wooden bridge and carries a large round gray sack on its back with both paws. The bridge starts on a small gray tile with a dark rain cloud over its far edge, and ends on a small green tile with a round yellow sun over its far edge. Nothing is right above the bear's head. No words and no numbers."
+  },
+  "evidence-scale": {
+    "shape": "square",
+    "shows": "A brass balance scale with two pans on a wooden base, clearly tipped. The left pan hangs low and holds three heavy round gray stones. The right pan is up high and holds one small green leaf. It stands on a tile. No words and no numbers."
+  },
+  "covered-jar": {
+    "shape": "square",
+    "shows": "One tall clear glass jar filled to the top with silver coins stands on a green tile. A thick knitted gray cover is pulled down over the top third of the jar and hides the coins there, and the lower two thirds of the jar are clear, with the coins in plain view. No words and no numbers."
+  }
+}
