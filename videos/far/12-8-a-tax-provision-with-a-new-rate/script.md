@@ -15,10 +15,10 @@ links: This simulation, more like it, and the chapter
 [left 38]
 image calculator-tape 1:1 w=480
 [right]
-big @a1 How a company finds its tax expense
+big @a1 Income tax expense for the year
 list plain
-- @a2 The tax __@a2b on this year's return__
-- @a3 The deferred taxes __@a3b at year-end__
+- @a2 Current: the tax __@a2b on this year's return__
+- @a3 Deferred: __@a3b the change__ in deferred taxes
 - @a4 Each part has __@a4b* its own rate__
 --- @ne
 # Nebraska's tax rate __@ti2 goes down in steps__
@@ -28,23 +28,11 @@ columns h=300 %
 - @n3 green 2025 | 5.20%
 - @n4 green 2026 | 4.55%
 - @n5 green 2027 | ((@n5b 3.99%))
-text @n6 The law was passed __@n6b* in 2023__
+text @n6 End of 2023: for what reverses __@n6a in 2027__, __@n6b* use 3.99%__
 small Nebraska Revised Statute 77-2734.02. In 2023 and 2024, on income over $100,000.
---- @up
-# Union Pacific __@ti3 did not wait for 2027__
-logo union-pacific
-[left 38]
-image freight-train 1:1 w=480
-[right]
-big @u1 A railroad, based in Nebraska
-list plain
-- @u2 In 2023, four states // changed their tax laws
-- @u3 Deferred tax expense for 2023: // __@u3b $114 million less__
-- @u4 Most of the new rates // __@u4b* had not started__
-small Rounded, from Union Pacific's Form 10-K for 2023
 ```
 
-A tax provision [ti1] is the work that a company does [a1] to find its income tax expense for the year. [a2] It needs the tax [a2b] on this year's return, [a3] and the deferred taxes [a3b] at year-end. [a4] And each part can have [a4b] its own rate. Here's a real example. [ne] In 2023, Nebraska passed a law that lowers its tax rate, [ti2] one step at a time. [n1] It was [n1b] 7.25% that year. [n2] Then it goes down [n3] each year, [n4] [n5] until it's [n5b] 3.99% in 2027. [n6] But all of that was already the law [n6b] in 2023. [up] Union Pacific [u1] is a railroad that's based in Nebraska, and [ti3] it didn't wait for 2027. [u2] In 2023, Nebraska and three other states changed their tax laws. [u3] For all four, it took [u3b] $114 million off that year's deferred tax expense. [u4] And most of the new rates [u4b] hadn't even started. [title] In this video, we'll work through a whole simulation about a new tax rate. We'll see [view] what's on the screen, and [rates] give each rate its job. Then [taxable] we'll go from the books to the tax return, [current] find this year's tax, [balances] and find the deferred taxes at year-end. After that, [change] we'll see how much they changed, [entry] write the entry, and [check] check the answer in another way.
+The tax provision [ti1] is another name for [a1] income tax expense, and it has two parts. [a2] The current part is the tax [a2b] on this year's return. [a3] The deferred part is [a3b] the change in the deferred taxes. [a4] And each part can have [a4b] its own rate. Here's a real example. [ne] In 2023, Nebraska passed a law that lowers its tax rate for companies, [ti2] one step at a time. [n1] It was [n1b] 7.25% that year. [n2] Then it goes down [n3] each year, [n4] [n5] until it's [n5b] 3.99% in 2027. [n6] All of that was already the law at the end of 2023. So for a difference that reverses [n6a] in 2027, a company there already [n6b] used 3.99%. [title] In this video, we'll work through a whole simulation about a new tax rate. We'll see [view] what's on the screen, and [rates] give each rate its job. Then [taxable] we'll go from the books to the tax return, [current] find this year's tax, [balances] and find the deferred taxes at year-end. After that, [change] we'll see how much they changed, [entry] write the entry, and [check] check the answer in another way.
 
 ## What is on the screen (view)
 
@@ -187,10 +175,10 @@ table Differences | Start of Year 2 | Change | End of Year 2
 --- @which
 # Which one is __@ti2 a liability__?
 buckets h=190
-- @p1 ![ledger] __@p1+0.2 Deducted early__
+- @p1 ![ledger] __@p1+0.2 Less tax now__
   - @p2 Depreciation
   - @p3 More tax later: __@p3b=yellow* a liability__
-- @p4 ![hourglass] __@p4+0.2 Taxed early__
+- @p4 ![hourglass] __@p4+0.2 More tax now__
   - @p5 Warranties and rent
   - @p6 Less tax later: __@p6b* an asset__
 --- @bal
@@ -208,7 +196,7 @@ image telescope 1:1 w=460
 big @q5 __@q5b* No__
 list plain
 - @q6 The tax director expects __@q6b enough income__
-- @q7 So Calloway will use __@q7b all $40,000__
+- @q7 So the company will use __@q7b all $40,000__
 --- @bad
 # Did you get __@ti4=yellow a different liability__?
 table The liability | You probably used
@@ -217,7 +205,7 @@ table The liability | You probably used
 - @r3 $75,600 | __@r3b=yellow 18%__, from the bill
 ```
 
-Now the deferred taxes. For these, you need [ti1] the whole difference at year-end, and not only this year's part. [o1] Depreciation began the year at $300,000. [o1b] This year added $120,000, [o1c] so it's $420,000. [o2] Warranties began at $80,000, [o2b] and went up by $30,000, [o2c] to $110,000. [o3] The rent is new, [o3b] [o3c] so it's just $50,000. [which] Next, which one is [ti2] a liability? [p1] [p2] Depreciation was deducted early, [p3] so there's more tax to pay later. That's [p3b] a liability. [p4] [p5] The warranties and the rent were taxed early, [p6] so there's less tax later. That's [p6b] an asset. [bal] Now multiply all of them by [ti3] 25%. [q1] The liability is [q1b] $105,000. [q2] Warranties are worth $27,500, [q3] and rent $12,500. [q4] So the asset is [q4b] $40,000. [va] Does it need [ti5] an allowance? [q5] [q5b] No. [q6] The tax director expects [q6b] enough income in the years to come, [q7] so Calloway will use [q7b] all of it. [bad] If you got [ti4] a different number for the liability, here's what happened. [r1] $93,000 means that you used 25% [r1b] only for this year's part, and left the old part at 21%. [r2] $88,200 means [r2b] 21% for all of it. [r3] And $75,600 means that [r3b] you used the bill.
+Now the deferred taxes. For these, you need [ti1] the whole difference at year-end, and not only this year's part. [o1] Depreciation began the year at $300,000. [o1b] This year added $120,000, [o1c] so it's $420,000. [o2] Warranties began at $80,000, [o2b] and went up by $30,000, [o2c] to $110,000. [o3] The rent is new, [o3b] [o3c] so it's just $50,000. [which] Next, which one is [ti2] a liability? [p1] What lowers the tax now is [p2] the extra depreciation. [p3] So there's more tax later, and that's [p3b] a liability. [p4] What raises the tax now is [p5] the warranties and the rent. [p6] So there's less tax later, and that's [p6b] an asset. [bal] Now multiply all of them by [ti3] 25%. [q1] The liability is [q1b] $105,000. [q2] Warranties are worth $27,500, [q3] and rent $12,500. [q4] So the asset is [q4b] $40,000. [va] Does it need [ti5] an allowance? [q5] [q5b] No. [q6] The tax director expects [q6b] enough income in the years to come, [q7] so Calloway will use [q7b] all of it. [bad] If you got [ti4] a different number for the liability, here's what happened. [r1] $93,000 means that you used 25% [r1b] only for this year's part, and left the old part at 21%. [r2] $88,200 means [r2b] 21% for all of it. [r3] And $75,600 means that [r3b] you used the bill.
 
 ## How much did they change? (change)
 
@@ -315,20 +303,22 @@ table Year 2 | Amount
 - @y4 (double) Income tax expense | ((@y4b $257,150))
 --- @jan
 # What if the law came __@ti2 two months later__?
-timeline pad=0 0..2
-- @z1 year gray 0..1 Year 2
-- @z2 year green 1..2 Year 3
-- @z3 0.86 __@z3b=black November__ ;; In the simulation
-- @z4 1.4 ^ __@z4b* January__ ;; What if?
+timeline pad=0 0..6
+- @z1 year gray 0..3 Year 2
+- @z2 year green 3..6 Year 3
+- @z3 1.6 __@z3b=black November__ ;; In the simulation
+- @z4 3.6 ^ __@z4b* January__ ;; What if?
 --- @jt
 # Then Year 2 __@ti4 uses the old law__
-table Year 2 | Law in November | Law in January
+table Year 2 | In the simulation | Law in January
 - @z5 Deferred taxes at | 25% | @z5b __@z5b+0.3 21%__
-- @z6 Income tax expense | $257,150 | ((@z6b $246,750))
-text @z7 The new rate goes into __@z7b* Year 3's expense__
+- @z6 Income tax expense | ((@z6a $257,150)) | ((@z6b=black $246,750))
+list plain
+- @z7 The new rate goes into __@z7b* Year 3's expense__
+- @z8 If it is large, Year 2's notes __@z8b tell the reader__
 ```
 
-Can you check that tax expense in another way? Start with the income that's taxed [ti0] in any year, now or later. [ya] Take $1.2 million, [yb] less the bond interest, [yc] plus the fines. [yd] That's [yd2] $1,175,000. [se] [y1] At 21%, the tax is $246,750. [y2] Add $8,800, for the new rate on the old differences. [y3] This year's differences cost four points more, too, and that's $1,600. [y4] You get [y4b] the same number, [ti1] so it makes sense. Now, one more question. [jan] What if the law came [ti2] two months later? [z1] [z3] In the simulation, it was enacted [z3b] in November. [z2] [z4] Say that it was enacted [z4b] in January instead. [jt] Then Year 2 [ti4] uses the old law. [z5] At the end of the year, the rate is still [z5b] 21% for every later year, too. [z6] So tax expense is only [z6b] $246,750. [z7] And the whole effect of the new rate goes into [z7b] Year 3's expense. So the date in the email matters a lot.
+Can you check that tax expense in another way? Start with the income that's taxed [ti0] in any year, now or later. [ya] Take $1.2 million, [yb] less the bond interest, [yc] plus the fines. [yd] That's [yd2] $1,175,000. [se] [y1] At 21%, the tax is $246,750. [y2] Add $8,800, for the new rate on the old differences. [y3] This year's differences cost four points more, too, and that's $1,600. [y4] You get [y4b] the same number, [ti1] so it makes sense. Now, one more question. [jan] What if the law came [ti2] two months later? [z1] [z3] In the simulation, it was enacted [z3b] in November. [z2] [z4] Say that it was enacted [z4b] in January instead. [jt] Then Year 2 [ti4] uses the old law. [z5] At the end of the year, the rate is still [z5b] 21% for every later year, too. [z6] So tax expense would be only [z6b] $246,750, and not [z6a] the simulation's $257,150. [z7] The whole effect of the new rate would go into [z7b] Year 3's expense. [z8] And if it's large, Year 2's notes [z8b] would tell the reader about it. So the date in the email matters a lot.
 
 ## On one screen (recap)
 

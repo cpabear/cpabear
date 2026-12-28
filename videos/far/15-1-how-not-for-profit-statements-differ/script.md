@@ -11,12 +11,12 @@ links: Not-for-Profit Accounting: the chapter, practice questions, and simulatio
 ## No owners, and gifts with a tag (hook)
 
 ```screen
-# A not-for-profit __@h6 has no owners__
+# A __@h1 not-for-profit__ __@h6 has no owners__
 cards h=260
 - @h2 ![animal-rescue] __@h2+0.1 Charities__
 - @h3 ![painting] __@h3+0.1 Museums__
-- @h4 ![university] __@h4+0.2 Private colleges__
-- @h5 ![hospital] __@h5+0.3 Many hospitals__
+- @h4 ![university] __@h4+0.2 Private // colleges__
+- @h5 ![hospital] __@h5+0.3 Many // hospitals__
 --- @h7
 # But it has __@h8* donors__
 [left 40]
@@ -41,7 +41,7 @@ text @w3 This is not called equity. It is __@w3b* net assets__.
 small June 30, 2026, rounded, from the Wikimedia Foundation's audited financial statements
 ```
 
-This video is about the financial statements of not-for-profits. That's [h2] charities, [h3] museums, [h4] private colleges, and [h5] many hospitals. Their statements look different from a company's, for two reasons. [h6] They have no owners. [h7] And much of their money comes from [h8] donors, who can say [h9] what a gift is for. [h10] One of them might say, this is [h10b] only for the cats. [j0] So think of [ti2] two jars. [j1] One has no tag. The charity can use that money for [j2] [j2b] anything it does. [j3] The other has a donor's tag tied to it. [j4] That money is only for [j4b] what the tag says. [w0] The nonprofit behind Wikipedia [ti3] has both. In June 2026, it had [w0b] $329 million left, after what it owed. [w1] Almost all of that, [w1b] $326 million, had no tag. [w2] The other [w2b] $3 million did. [w3] And it doesn't call the total equity. It's called [w3b] net assets. [title] In this video, we'll see [readers] who reads these statements, [names] what they're called, and [equity] what's different at the bottom. Then, [classes] who can tie a tag, [liquidity] whether a shelter can pay its staff, [activities gains] and where the year's results go. We'll end with [expenses] expenses, which get sorted twice.
+This video is about the financial statements of [h1] not-for-profits. That's [h2] charities, [h3] museums, [h4] private colleges, and [h5] many hospitals. Their statements look different from a company's, for two reasons. [h6] They have no owners. [h7] And much of their money comes from [h8] donors, who can say [h9] what a gift is for. [h10] One of them might say, this is [h10b] only for the cats. [j0] So think of [ti2] two jars. [j1] One has no tag. The charity can use that money for [j2] [j2b] anything it does. [j3] The other has a donor's tag tied to it. [j4] That money is only for [j4b] what the tag says. [w0] The nonprofit behind Wikipedia [ti3] has both. In June 2026, it had [w0b] $329 million left, after what it owed. [w1] Almost all of that, [w1b] $326 million, had no tag. [w2] The other [w2b] $3 million did. [w3] And it doesn't call the total equity. It's called [w3b] net assets. [title] In this video, we'll see [readers] who reads these statements, [names] what they're called, and [equity] what's different at the bottom. Then, [classes] who can tie a tag, [liquidity] whether a shelter can pay its staff, [activities gains] and where the year's results go. We'll end with [expenses] expenses, which get sorted twice.
 
 ## Who reads them, and what stays the same (readers)
 
@@ -145,7 +145,7 @@ Now put two of them side by side. [k1] [k1b] Kodiak Kennels is a business. Peopl
 # There are __@ti1 only two classes__
 buckets h=210
 - @wo ![jar-plain] __@wob* Without donor restrictions__
-  - @un Undesignated
+  - @un __@unb Undesignated__
   - @bd __@bdb Board-designated__
 - @wi ![jar-tagged] __@wib* With donor restrictions__
   - @pt For __@ptb a purpose, or a time__
@@ -160,7 +160,7 @@ list plain
 - @e2 Keep __@e2b the gift itself__
 - @e3 Spend only __@e3b what it earns__
 --- @v0
-# The board's note __@ti3 can come off__
+# The board's __@nt note__ __@ti3 can come off__
 [left 38]
 image jar-note 1:1 w=480
 [right]
@@ -183,10 +183,10 @@ stack max=100 The nonprofit behind Wikipedia
 stack max=100 American Heart Association
 - @r2 gray 43 43% ;; Without
 - @r2 green 57 __@r2b 57%__ ;; With donor restrictions
-small Net assets on June 30, 2026, from each organization's audited financial statements
+small Our percentages, from the net assets in their audited statements of June 30, 2026
 ```
 
-There are [ti1] only two classes. [wo] Net assets [wob] without donor restrictions, [wi] and [wib] with them. [pt] A donor's tag can name [ptb] a purpose or a time, such as vet care next year. [pe] Or it can say to keep the gift [peb] forever. [e0] [ti2] That one is [e1] called [e1b] an endowment. [e2] The shelter keeps [e2b] the gift itself, [e3] and spends only [e3b] what it earns. [un] In the other jar, most of the money is just undesignated. [bd] But some of it can be [bdb] board-designated. [v0] Say that the shelter's board votes [v1] to set aside [v1b] $20,000 for a new van. That's a note on the jar, and not a tag, because the board [ti3] can take it off. [v2] It can [v2b] change its mind at any time. [v3] So the money stays [v3b] without donor restrictions, however formal the vote was. [q0] Ask who said it: [ti4] a donor, or the board? [q1] A gift for [q1b] next year's vet care. [a1] A donor said so: with. [q2] A gift to [q2b] invest and never spend. [a2] With. [q3] Money that [q3b] the board wants to save for ten years. [a3] Without. The board isn't a donor. [r0] And [ti5] the mix can be anything. [r1] For the nonprofit behind Wikipedia, only [r1b] 1% has a donor's tag. [r2] For the American Heart Association, it's more than half, [r2b] 57%.
+There are [ti1] only two classes. [wo] Net assets [wob] without donor restrictions, [wi] and [wib] with them. [un] In the first jar, most of the money is just [unb] undesignated. [bd] But some of it can be [bdb] board-designated. We'll come back to that. [pt] In the other jar, a donor's tag can name [ptb] a purpose or a time, such as vet care next year. [pe] Or it can say to keep the gift [peb] forever. [e0] [ti2] That one is [e1] called [e1b] an endowment. [e2] The shelter keeps [e2b] the gift itself, [e3] and spends only [e3b] what it earns. [v0] Now, back to the board. Say that it votes [v1] to set aside [v1b] $20,000 for a new van. That's [nt] a note on the jar, and not a tag, because the board [ti3] can take it off. [v2] It can [v2b] change its mind at any time. [v3] So the money stays [v3b] without donor restrictions, however formal the vote was. [q0] Ask who said it: [ti4] a donor, or the board? [q1] A gift for [q1b] next year's vet care. [a1] A donor said so: with. [q2] A gift to [q2b] invest and never spend. [a2] With. [q3] Money that [q3b] the board wants to save for ten years. [a3] Without. The board isn't a donor. [r0] And [ti5] the mix can be anything. [r1] For the nonprofit behind Wikipedia, only [r1b] 1% has a donor's tag. [r2] For the American Heart Association, it's more than half, [r2b] 57%.
 
 ## Can the shelter make payroll? (liquidity)
 
@@ -198,7 +198,7 @@ image payday-jars 1:1 w=520
 big @p1 Cash in the bank: __@p1b $90,000__
 list plain
 - @p2 Friday's payroll: __@p2b $40,000__
-- @p3 The gift for the cat wing: __@p3b $65,000__
+- @p3 The gift for __@p3c the cat wing__: __@p3b $65,000__
 --- @s0
 # Not with __@ti2 what it can use__
 stack max=90000 Cash in the bank
@@ -216,10 +216,10 @@ doc Bear Haven ;; Note 2: Liquidity
 [right]
 list plain
 - @n4 __@n4b* The numbers:__ what it can use // for its general spending // within a year
-- @n5 __@n5b* The words:__ how it manages // its cash to pay its bills
+- @n5 __@n5b* The words:__ how it manages // its cash __@n5c to pay its bills__
 ```
 
-So here's a question for the shelter. [p1] It has [p1b] $90,000 in the bank. [p2] [ti1] Friday is payday, and that takes [p2b] $40,000. Can it pay everyone? [p3] Well, [p3b] $65,000 of that cash has a donor's tag on it, for the cat wing. [s0] [s2] Take that out, because it's [s2b] only for the cats. [s1] That leaves [s1b] $25,000 for everything else, [s3] and payroll is [s3b] $40,000. So no, [ti2] not with what it can use today. [n0] The statement of financial position doesn't say that by itself. So a not-for-profit adds [ti3] a note about its liquidity, which means how easily it can pay its bills. [n1] It starts with the cash, [n2] takes out what donors have tied up, [n3] and shows what's [n3b] available within one year. [n4] Those are [n4b] the numbers. [n5] The note also needs [n5b] the words: how the shelter manages its cash, so that the bills get paid.
+So here's a question for the shelter. [p1] It has [p1b] $90,000 in the bank. [p2] [ti1] Friday is payday, and that takes [p2b] $40,000. Can it pay everyone? [p3] Well, [p3b] $65,000 of that cash has a donor's tag on it, for [p3c] the cat wing. [s0] [s2] Take that out, because it's [s2b] only for the cats. [s1] That leaves [s1b] $25,000 for everything else, [s3] and payroll is [s3b] $40,000. So no, [ti2] not with what it can use today. [n0] The statement of financial position doesn't say that by itself. So a not-for-profit adds [ti3] a note about its liquidity, which means how easily it can pay its bills. [n1] It starts with the cash, [n2] takes out what donors have tied up, [n3] and shows what's [n3b] available within one year. [n4] Those are [n4b] the numbers. [n5] The note also needs [n5b] the words: how the shelter manages its cash, [n5c] so that the bills get paid.
 
 ## The bottom line has a new name (activities)
 
@@ -241,7 +241,7 @@ bridge h=420 $
 - @bg (start) January 1 | 215,000
 - @mv Change in // net assets | ((@mv+0.6 +85,000))
 - @en (total) December 31 | ((@en+0.6 300,000))
-text @en2 The statement of financial position says __@en2b* the same $300,000__
+text @en2 The __@en3 statement of financial position__ says __@en2b* the same $300,000__
 --- @t0
 # One day, __@ti2 the tag comes off__
 svg h=500
@@ -254,7 +254,7 @@ svg h=500
 <text x="1350" y="410" text-anchor="middle" hl="t2b">Without donor</text><text x="1350" y="458" text-anchor="middle">restrictions</text>
 ```
 
-Now for the year's results. [i1] An income statement ends with [i1b] net income. [i2] A statement of activities ends with [i2b] [ti5] the change in net assets. [col] It has [ti1] a column for each jar. [r1] Gifts with no tag were [r1b] $300,000, [r1c] and the cat wing gift goes in the second column. [r2] People who adopt a pet pay a fee, and that goes [r2b] in the first. [ex] The expenses go [exb] in the first column, too, always. [ch] So at the bottom, [chb] the net assets went up by $20,000 without restrictions, [ch2] and by $65,000 with them. [ch3] That's $85,000 in all. [mt] [bg] The shelter began the year with $215,000 of net assets. [mv] Add the $85,000, [en] and it ends with $300,000. [en2] That's [en2b] the same $300,000 we saw on its statement of financial position. The two statements [ti4] have to meet there. [t0] That $65,000 stays [t0b] in the second jar for now. [t1] But when [t1b] the cat wing opens, [ti2] the tag comes off. [t2] The amount moves to [t2b] the first jar. We'll do that entry in the next video.
+Now for the year's results. [i1] An income statement ends with [i1b] net income. [i2] A statement of activities ends with [i2b] [ti5] the change in net assets. [col] It has [ti1] a column for each jar. [r1] Gifts with no tag were [r1b] $300,000, [r1c] and the cat wing gift goes in the second column. [r2] People who adopt a pet pay a fee, and that goes [r2b] in the first. [ex] The expenses go [exb] in the first column, too, always. [ch] So at the bottom, [chb] the net assets went up by $20,000 without restrictions, [ch2] and by $65,000 with them. [ch3] That's $85,000 in all. [mt] [bg] The shelter began the year with $215,000 of net assets. [mv] Add the $85,000, [en] and it ends with $300,000. [en2] That's [en2b] the same $300,000 we saw on its [en3] statement of financial position. The two statements [ti4] have to meet there. [t0] That $65,000 stays [t0b] in the second jar for now. [t1] But when [t1b] the cat wing opens, [ti2] the tag comes off. [t2] The amount moves to [t2b] the first jar. We'll see more of that in the next video.
 
 ## A gain with nowhere to wait (gains)
 
@@ -278,7 +278,7 @@ buckets h=200
 text @o5 A not-for-profit has __@o5b=yellow* no other comprehensive income__
 ```
 
-One line from the for-profit videos is missing here. [o0] Say that you buy a bond for $50,000. [oa] By December 31, it's worth $5,000 more, but [ti1] nobody has sold it. [ow] Where does [ti2] that gain go? [o1] If the kennel owns that bond, and it's available for sale, [o2] the gain waits in [o2b] other comprehensive income. [o3] If the shelter owns it, there's nowhere to wait. [o5] A not-for-profit has [o5b] no other comprehensive income. [o4] So the gain goes right into the [o4b] statement of activities, whether the bond is sold or not.
+A company's statements have one line that's missing here. [o0] Say that you buy a bond for $50,000. [oa] By December 31, it's worth $5,000 more, but [ti1] nobody has sold it. [ow] Where does [ti2] that gain go? [o1] If the kennel owns that bond, and it's available for sale, [o2] the gain waits in [o2b] other comprehensive income. [o3] If the shelter owns it, there's nowhere to wait. [o5] A not-for-profit has [o5b] no other comprehensive income. [o4] So the gain goes right into the [o4b] statement of activities, whether the bond is sold or not.
 
 ## Every expense, sorted twice (expenses)
 
@@ -304,7 +304,7 @@ cards h=200
 text @l4 The rule is for __@l4b* every not-for-profit__, not only __@l4c=yellow health and welfare charities__
 ```
 
-The last difference is in the expenses. Each one gets [ti1] two labels. [x1] Take the vet's pay. What kind of cost is it? [x1b] Salaries. [x1c] What was it for? Caring for animals. [x2] The bookkeeper's pay is [x2b] a salary, too, [x2c] but it's for running the office. [x3] And stamps for letters that ask for gifts? [x3b] That's postage, [x3c] for raising money. [x4] The kind of cost is called [x4b] its [x4c] nature. [x5] What it was for is [x5b] its function. [f0] Function has [ti2] three groups. [f1] [f1b] Program services are the mission itself. [f2] [f2b] Management and general keeps the place running. [f3] And [f3b] fundraising asks for the money. [l0] A not-for-profit has to show both labels together, [ti3] in one place, and it can choose which. [l1] [l1b] On the statement of activities, [l2] [l2b] on a separate statement, [l3] [l3b] or in the notes. [l4] That's [l4b] every not-for-profit. Only [l4c] health and welfare charities is an old rule, so watch out for it in an answer.
+The last difference is in the expenses. Each one gets [ti1] two labels. [x1] Take the vet's pay. What kind of cost is it? [x1b] Salaries. [x1c] What was it for? Caring for animals. [x2] The bookkeeper's pay is [x2b] a salary, too, [x2c] but it's for running the office. [x3] And stamps for letters that ask for gifts? [x3b] That's postage, [x3c] for raising money. [x4] The kind of cost is called [x4b] its [x4c] nature. [x5] What it was for is [x5b] its function. [f0] Function has [ti2] three groups. [f1] [f1b] Program services are the mission itself. [f2] [f2b] Management and general keeps the place running. [f3] And [f3b] fundraising asks for the money. [l0] A not-for-profit has to show both labels together, [ti3] in one place, and it can choose which. [l1] [l1b] On the statement of activities, [l2] [l2b] on a separate statement, [l3] [l3b] or in the notes. [l4] That's the rule for [l4b] every not-for-profit. An older rule covered only [l4c] health and welfare charities, so don't let an answer tell you that.
 
 ## Side by side (recap)
 

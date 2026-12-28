@@ -37,12 +37,12 @@ image safe 1:1 w=460
 [right]
 big @u1 June 2026: __@u1b $25.8 billion__
 list plain
-- @u2 Tax savings that it __@u2b* does not count yet__
+- @u2 Tax savings that it __@u2b* did not count yet__
 - @u3 For __@u3b all of its uncertain positions__, // not only this one
 small Rounded, from Microsoft's Form 10-K for fiscal 2026.
 ```
 
-An uncertain tax position is a deduction, or anything else [re] on a tax return, that the IRS might not agree with. So the tax that it saves [ti1] may not last. On the return, a company can [re2] claim [re3] the whole saving. [bo] But on its books, [bo2] it counts only the part that [bo3] is likely to last. So how much is that? [ms] Even the largest companies have to answer this. [m1] In 2023, the IRS told [ti2] Microsoft that it wants [m1b] $28.9 billion more tax, plus penalties and interest, [m2] for the tax years [m2b] 2004 to 2013. [m3] That's [m3b] only a proposal. [m4] Microsoft disagrees, and it [m4b] contests it. [un] But Microsoft can't wait for the answer before it closes its books. [u1] In June 2026, it reported [u1b] $25.8 billion of tax savings [u2] that it [u2b] doesn't count yet. [u3] That's for [u3b] all of its uncertain positions together, [ti3] and not only this one. [title] In this video, we'll follow [party] one deduction for a kite festival. We'll ask [first] whether it would hold up, and [second] how much of it to count. We'll make [books] the entry, [odds] change the chances, and [interest] add interest. Then we'll see [ends] three ways for it to end, and [worse] what to do when the news is bad.
+An uncertain tax position is a deduction, or anything else [re] on a tax return, that the IRS might not agree with. So the tax that it saves [ti1] may not last. On the return, a company can [re2] claim [re3] the whole saving. [bo] But on its books, [bo2] it counts only the part that [bo3] is likely to last. So how much is that? [ms] Even the largest companies have to answer this. [m1] In 2023, the IRS told [ti2] Microsoft that it wants [m1b] $28.9 billion more tax, plus penalties and interest, [m2] for the tax years [m2b] 2004 to 2013. [m3] That's [m3b] only a proposal. [m4] Microsoft disagrees, and it [m4b] contests it. [un] But Microsoft can't wait for the answer before it closes its books. [u1] At the end of June 2026, it had [u1b] $25.8 billion of tax savings [u2] that it [u2b] didn't count yet. [u3] That's for [u3b] all of its uncertain positions together, [ti3] and not only this one. [title] In this video, we'll follow [party] one deduction for a kite festival. We'll ask [first] whether it would hold up, and [second] how much of it to count. We'll make [books] the entry, [odds] change the chances, and [interest] add interest. Then we'll see [ends] three ways for it to end, and [worse] what to do when the news is bad.
 
 ## A kite festival, and a deduction (party)
 
@@ -70,10 +70,11 @@ list plain
 table Panda Industries, Year 1 | Tax saving
 - @q1 On the tax return | ((@q1b=black $100,000))
 - @q2 On the books | @q2b ((@q2b+0.2 How much?))
-text @q3 Two steps give you the answer, __@q3b* in this order__
+text @q3 Step 1 is __@q3b* recognition__, and step 2 is __@q3c* measurement__
+text @q4 In a question, "recognize" means __@q4b count it on the books__
 ```
 
-Panda Industries [ti1] makes kites. [f1] In Year 1, it holds [f1b] a huge kite festival on a beach. [f2] On its tax return, it deducts all of the costs [f2b] as advertising, [f3] and that saves it [f3b] $100,000 of tax. [ex] But an examiner from the IRS might look at the same festival, and [ti2] see a party. [e1] Was it all advertising? [e2] The kites and the prizes, [e2b] probably. [e3] The boat trip and the dinner for the managers, [e3b] maybe not. [e4] If the IRS says no to those, Panda would have to [e4b] pay some of the tax back. [qu] That could take years, but the books for Year 1 [ti3] need a number today. [q1] The return shows a saving of [q1b] $100,000. [q2] So on the books, [q2b] how much of that can Panda count? [q3] Two steps give you the answer, and you take them [q3b] in this order.
+Panda Industries [ti1] makes kites. [f1] In Year 1, it holds [f1b] a huge kite festival on a beach. [f2] On its tax return, it deducts all of the costs [f2b] as advertising, [f3] and that saves it [f3b] $100,000 of tax. [ex] But an examiner from the IRS might look at the same festival, and [ti2] see a party. [e1] Was it all advertising? [e2] The kites and the prizes, [e2b] probably. [e3] The boat trip and the dinner for the managers, [e3b] maybe not. [e4] If the IRS says no to those, Panda would have to [e4b] pay some of the tax back. [qu] That could take years, but the books for Year 1 [ti3] need a number today. [q1] The return shows a saving of [q1b] $100,000. [q2] So on the books, [q2b] how much of that can Panda count? [q3] Two steps give you the answer, always in this order. The rule calls them [q3b] recognition, and [q3c] measurement. [q4] And when a question says recognize, it means [q4b] count it on the books.
 
 ## Step 1: would it hold up? (first)
 
@@ -300,12 +301,12 @@ table The $100,000 | End of Year 1 | After the ruling
 text @d6 Year 2's tax expense __@d6b* goes up by $70,000__
 --- @wh
 # Even early news __@ti3 belongs to Year 2__
-timeline pad=0 0..2
-- @v01 year gray 0..1 Year 1
-- @v02 year green 1..2 Year 2
-- @r1 1 ^ December 31 ;; Books close
-- @r2 1.25 __@r2b The ruling__
-- @r3 1.6 ^ Year 1 statements // are issued
+timeline pad=0 0..6
+- @v01 year gray 0..2 Year 1
+- @v02 year green 2..6 Year 2
+- @r1 2 ^ December 31 ;; Books close
+- @r2 3.5 __@r2b The ruling__ ;; February
+- @r3 4.5 ^ Year 1 statements // are issued ;; March
 text @r4 Use what you know __@r4b* at the balance sheet date__
 ```
 
@@ -316,15 +317,15 @@ It can go the other way, too. [d1] Say that in Year 2, another company took the 
 ```screen
 # Two steps, __@ti1 then watch for changes__
 recap
-- @k01 :scale: Step 1 | @k01b More likely than not __@k01c* to hold up?__
-- @k02 :chart-pie: Step 2 | @k02b The largest amount __@k02c* over 50% likely__
+- @k01 :scale: Recognition | @k01b More likely than not __@k01c* to hold up?__
+- @k02 :chart-pie: Measurement | @k02b The largest amount __@k02c* over 50% likely__
 - @k03 :pencil: The rest | @k03b A __@k03c* liability__, and tax expense
 - @k04 :percent: Interest | @k04b Accrue it, and __@k04c* keep one policy__
 - @k05 :hourglass: The end | @k05b Better news, a settlement, or __@k05c* no more time__
 - @k06 :calendar: Any change | @k06b In __@k06c* the year it happens__
 ```
 
-Here it is on one screen. There are two steps, [ti1] and then you watch for changes. [k01] In step 1, ask whether the position is [k01b] more likely than not [k01c] to hold up, and assume that the IRS looks. [k02] In step 2, [k02b] count the largest amount that's [k02c] over 50% likely. [k03] The rest is [k03b] [k03c] a liability, and it goes into tax expense. [k04] Accrue any interest and penalties, [k04b] and [k04c] keep one policy for them. [k05] The liability goes away with [k05b] better news, a settlement, or when [k05c] time runs out. [k06] And any change [k06b] goes into [k06c] the year it happens.
+Here it is on one screen. There are two steps, [ti1] and then you watch for changes. [k01] Step 1 is recognition. Ask whether the position is [k01b] more likely than not [k01c] to hold up, and assume that the IRS looks. [k02] Step 2 is measurement. [k02b] Count the largest amount that's [k02c] over 50% likely. [k03] The rest is [k03b] [k03c] a liability, and it goes into tax expense. [k04] Accrue any interest and penalties, [k04b] and [k04c] keep one policy for them. [k05] The liability goes away with [k05b] better news, a settlement, or when [k05c] time runs out. [k06] And any change [k06b] goes into [k06c] the year it happens.
 
 ## Where to go next (outro)
 

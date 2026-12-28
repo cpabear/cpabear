@@ -33,7 +33,7 @@ text @n5 And __@n5b* both numbers are right__
 small Net income is rounded. From NVIDIA's Forms 10-K // for fiscal 2024 and fiscal 2026.
 ```
 
-Earnings per share, or EPS, tells you what [ti1] one share of a company's common stock earned in a year. [d1] Think of a pizza. [d2] The whole pizza is [d2b] the profit that belongs to the common shareholders. [d3] You cut it into one slice for each [d3b] common share. [d4] And EPS is [d4b] the size of one slice. [nv] Now look at {NVIDIA|en-VID-ee-uh}, which designs computer chips. [n1] In its fiscal 2024, it earned about $29.8 billion. [n2] Its annual report said that was [n2b] $12.05 a share. [n3] Two years later, it reported [ti2] the same year again, with the same profit. [n4] But now it was [n4b] $1.21 a share. [n5] Nobody made a mistake. [n5b] Both numbers are right, and by the end of this video, you'll know why. [title] In this video, we'll see why [halves] the easy answer is wrong, and we'll fix [top] the top, and then [bottom] the bottom. We'll [eps] put them together, and see what happens [loss] when there's a loss. Then comes [split] a stock split, [prior] which changes last year, too, and [dates] two more dates that the exam likes.
+Earnings per share, or EPS, tells you what [ti1] one share of a company's common stock earned in a year. [d1] Think of a pizza. [d2] The whole pizza is [d2b] the profit that belongs to the common shareholders. [d3] You cut it into one slice for each [d3b] common share. [d4] And EPS is [d4b] the size of one slice. [nv] Now look at {NVIDIA|en-VID-ee-uh}, which designs computer chips. [n1] In its fiscal 2024, it earned about $29.8 billion. [n2] Its annual report said that was [n2b] $12.05 a share. [n3] Two years later, it reported [ti2] the same year again, with the same profit. [n4] But now it was [n4b] $1.21 a share. [n5] Nobody made a mistake. [n5b] Both numbers are right, and soon you'll know why. [title] In this video, we'll see why [halves] the easy answer is wrong, and we'll fix [top] the top, and then [bottom] the bottom. We'll [eps] put them together, and see what happens [loss] when there's a loss. Then comes [split] a stock split, [prior] which changes last year, too, and [dates] two more dates that the exam likes.
 
 ## The easy answer is wrong twice (halves)
 
@@ -71,8 +71,19 @@ text @p7 The green part is __@p7b the preferred dividend__
 # It depends on __@ti2 the kind of preferred stock__
 table Subtract for Year 2 | If it is declared | If it is skipped
 - @c1 __@c1b* Cumulative__ | @c2 $50,000 | @c3 ((@c3b $50,000))
+--- @c7
+# A cumulative dividend __@c7b* is still owed__
+[left 38]
+image slice-first 1:1 w=480
+[right]
+list plain
+- @c7 The board can skip it this year
+- @c9 But the preferred shareholders // get it __@c9b* before the common ones // get anything__
+--- @c4
+# It depends on the kind of preferred stock
+table Subtract for Year 2 | If it is declared | If it is skipped
+- @c1 Cumulative | @c2 $50,000 | @c3 $50,000
 - @c4 __@c4b* Noncumulative__ | @c5 $50,000 | @c6 ((@c6b=black $0))
-text @c7 Cumulative: a dividend that is skipped // __@c7b is still owed__
 --- @two
 # __@ti4=yellow Two years skipped__, but __@ti3 one year subtracted__
 stack max=100 Owed to the preferred shareholders: __@a0 $100,000__
@@ -81,7 +92,7 @@ stack max=100 Owed to the preferred shareholders: __@a0 $100,000__
 eq @a3 $800,000 - $50,000 | @a4 = __@a4b $750,000__
 ```
 
-Start with the top. [ti1] Preferred shareholders take the first slice. [p1] Kodiak has 10,000 shares of preferred stock, with a par value of $100, [p2] and it pays 5%. [p3] That's [p3b] $50,000 a year. [p4] Take that [p7] [p7b] off the profit, [p5] and [p5b] $750,000 is left. It has a long name: [p6] income available to common shareholders. [c0] But which dividends do you take off? It depends on [ti2] the kind of preferred stock. [c1] Say that it's [c1b] cumulative. [c2] If the board declares the dividend, you subtract it. [c3] And if the board skips it, [c3b] you still subtract it. [c7] The company [c7b] still owes that money, and it has to pay it before the common shareholders get anything. [c4] With [c4b] noncumulative stock, a dividend that's skipped is gone for good. [c5] So subtract it if it's declared. [c6] If it's skipped, subtract [c6b] nothing. [two] Here's how the exam makes that harder. Kodiak's preferred stock is cumulative. [ti4] Say that it skipped the dividend in Year 1 and in Year 2. [a0] Now it owes $100,000. How much comes off for Year 2? [ti3] Only one year. [a1] The first $50,000 [a1b] already came off in Year 1. [a2] The second $50,000 [a2b] comes off now. [a3] So the top is [a4] still [a4b] $750,000.
+Start with the top. [ti1] Preferred shareholders take the first slice. [p1] Kodiak has 10,000 shares of preferred stock, with a par value of $100, [p2] and it pays 5%. [p3] That's [p3b] $50,000 a year. [p4] Take that [p7] [p7b] off the profit, [p5] and [p5b] $750,000 is left. It has a long name: [p6] income available to common shareholders. [c0] But which dividends do you take off? It depends on [ti2] the kind of preferred stock. [c1] Say that it's [c1b] cumulative. [c2] If the board declares the dividend, you subtract it. [c3] And if the board skips it, [c3b] you still subtract it. [c7] The company [c7b] still owes that money, [c9] and it has to pay it [c9b] before the common shareholders get anything. [c4] With [c4b] noncumulative stock, a dividend that's skipped is gone for good. [c5] So subtract it if it's declared. [c6] If it's skipped, subtract [c6b] nothing. [two] Here's how the exam makes that harder. Kodiak's preferred stock is cumulative. [ti4] Say that it skipped the dividend in Year 1 and in Year 2. [a0] Now it owes $100,000. How much comes off for Year 2? [ti3] Only one year. [a1] The first $50,000 [a1b] already came off in Year 1. [a2] The second $50,000 [a2b] comes off now. [a3] So the top is [a4] still [a4b] $750,000.
 
 ## The bottom: shares over the year (bottom)
 
@@ -158,7 +169,7 @@ svg h=600
 <g data-at="m4"><column x="1190" y="79.0" width="210" height="381.0" class="gray" /><text x="1295" y="516" text-anchor="middle">Both</text><text x="1295" y="558" text-anchor="middle">mistakes</text><text x="1295" y="55" text-anchor="middle" font-weight="500" ring="m4b=black">$6.67</text></g>
 ```
 
-Now put the halves together. [e1] $750,000, [e2] divided by 125,000 shares, [e3] is [e3b] $6. So [ti1] that's what each common share earned. [st] It goes at the bottom of the income statement, [f1] right under net income. [f2] There, [f3] it's called [ti3] basic EPS, [f3b] $6. [f4] And a public company [f4b] has to show it. [mi] And look at what the mistakes do. [m1] The right answer is [m1b] $6. [m2] Forget the preferred dividend, and you get [m2b] $6.40. [m3] Divide by the shares on December 31, and it's [m3b] $6.25. [m4] Do both, and you're back at [m4b] $6.67. Here, [ti2] they all make Kodiak look better than it was, and on the exam, any of them can be a wrong answer.
+Now put the halves together. [e1] $750,000, [e2] divided by 125,000 shares, [e3] is [e3b] $6. So [ti1] that's what each common share earned. [st] It goes at the bottom of the income statement, [f1] right under net income. [f2] There, [f3] it's called [ti3] basic EPS, [f3b] $6. [f4] And a public company [f4b] has to show it. [mi] And look at what the mistakes do. [m1] The right answer is [m1b] $6. [m2] Forget the preferred dividend, and you get [m2b] $6.40. [m3] Divide by the shares on December 31, and it's [m3b] $6.25. [m4] Do both, and you're back at [m4b] $6.67. On the exam, any of these can be a wrong answer, and here, [ti2] they're all too high.
 
 ## When there is a loss (loss)
 
@@ -180,7 +191,7 @@ buckets h=250
   - @u8 A profit of __@u8c $1,000,000__
 --- @wl
 # Which line takes __@ti4 the dividend__?
-table Kodiak Corp. | Amount | Preferred | Per share
+table Kodiak Corp. | Amount | Preferred | __@g7 Per share__
 - @g1 Continuing operations | ($200,000) | @g3 __@g3b* ($50,000)__ | @g3c ((@g3d=black ($2.00)))
 - @g2 Discontinued operations | 1,000,000 | @g4 __@g4b=yellow* None__ | @g4c ((@g4d=black 8.00))
 - (total) @g5 Net income | $800,000 | @g6 __@g6b* ($50,000)__ | @g6c ((@g6d $6.00))
@@ -194,7 +205,7 @@ buckets h=190
   - @h2 __@h2b* Discontinued operations__
 ```
 
-But what if [ti1] Kodiak had lost $200,000 instead? [l1] The common shareholders bear that loss. [l2] And the preferred dividend still comes first, so they bear [l2b] that, too. [l3] Together, that's $250,000, [l4] or a loss of [l4b] $2 a share. [l5] A common mistake is to take the dividend off the loss, as if it helped. That gives you [l5b] $1.20. [rs] Now go back to the $800,000 of net income, and say that Kodiak also had [ti2] a chain of restaurants, and sold it. [u5] The frozen pizza, which it keeps, [u6] is its [u6b] continuing operations, and it [u6c] lost $200,000. [u7] The restaurants [u8] are [u8b] discontinued operations, and after tax, they [u8c] made $1,000,000. [wl] [g1] [g2] So which line takes [ti4] the preferred dividend? [g3] It comes off [g3b] continuing operations, [g3c] and that's the same loss of [g3d] $2. [g4] Discontinued operations [g4b] take no dividend. [g4c] Just divide by the shares, and it's [g4d] $8. [g5] And net income [g6] [g6b] does take the dividend, [g6c] so it's still [g6d] $6. Check it down the column: minus 2, plus 8, is 6. [fa] So [ti3] where do they go? [h1] EPS for [h1b] continuing operations [h3] and for [h3b] net income has to be on the income statement itself. [h2] The number for [h2b] discontinued operations can go there, or in the notes.
+But what if [ti1] Kodiak had lost $200,000 instead? [l1] The common shareholders bear that loss. [l2] And the preferred dividend still comes first, so they bear [l2b] that, too. [l3] Together, that's $250,000, [l4] or a loss of [l4b] $2 a share. [l5] A common mistake is to take the dividend off the loss, as if it helped. That gives you [l5b] $1.20. [rs] Now go back to the $800,000 of net income, and say that Kodiak also had [ti2] a chain of restaurants, and sold it. [u5] The frozen pizza, which it keeps, [u6] is its [u6b] continuing operations, and it [u6c] lost $200,000. [u7] The restaurants [u8] are [u8b] discontinued operations, and after tax, they [u8c] made $1,000,000. [wl] [g1] [g2] So which line takes [ti4] the preferred dividend? [g3] It comes off [g3b] continuing operations, [g3c] and that's the same loss of [g3d] $2. [g4] Discontinued operations [g4b] take no dividend. [g4c] Just divide by the shares, and it's [g4d] $8. [g5] And net income [g6] [g6b] does take the dividend, [g6c] so it's still [g6d] $6. Check it [g7] down the column: minus 2, plus 8, is 6. [fa] So [ti3] where do they go? [h1] EPS for [h1b] continuing operations [h3] and for [h3b] net income has to be on the income statement itself. [h2] The number for [h2b] discontinued operations can go there, or in the notes.
 
 ## A split: the same pizza, more slices (split)
 
@@ -203,10 +214,11 @@ But what if [ti1] Kodiak had lost $200,000 instead? [l1] The common shareholders
 [left 44]
 image four-eight 3:2 w=640
 [right]
-table 2-for-1 | Before | After
+table __@tw 2-for-1__ | Before | After
 - @t1 One owner's shares | 1 | ((@t1b=black 2))
 - @t2 EPS | $6.00 | ((@t2b=black $3.00))
 - (total) @t3 The owner's part | $6.00 | ((@t3b $6.00))
+text @t4 Do the new shares count for __@t4b one month__?
 --- @mo
 # __@ti2 Did money come in?__
 buckets h=200
@@ -224,7 +236,7 @@ chart h=540 x=0..12 y=0..300000:100000 xt="0 January 1, 3 April 1, 9 October 1, 
 eq @u3 $750,000 | @u4 ÷ 250,000 shares | @u5 = __@u5b* $3.00__
 ```
 
-I've left something out. [ti1] On December 1, Kodiak also split its stock, two for one. That's like taking the same pizza, and cutting every slice in half. [t1] If you had one share, now you have [t1b] two. [t2] Each one earns [t2b] $3, not $6. [t3] So your part is [t3b] the same as before. Do the new shares count for one month, because they came in December? [mo] Use the reason from before. [ti2] Did money come in? [o1] When Kodiak sold shares, the money came in [o1b] on April 1, [o2] so they count [o2b] from that day. [o3] In a split, [o3b] nobody pays anything. [o4] So the new shares count [o4b] from the start, as if they'd always been there. [re] Here's the count [u1] as it happened, with a jump in December. [u2] And here it is restated. Take [ti3] every count from before the split, and double it, back to January 1. [u3] So the top is still $750,000, [u4] and the average is 250,000 shares. [u5] That's [u5b] $3 a share.
+I've left something out. On December 1, Kodiak also [ti1] split its stock, [tw] two for one. That's like taking the same pizza, and cutting every slice in half. [t1] If you had one share, now you have [t1b] two. [t2] Each one earns [t2b] $3, not $6. [t3] So your part is [t3b] the same as before. [t4] Do the new shares count for [t4b] one month, because they came in December? [mo] Use the reason from before. [ti2] Did money come in? [o1] When Kodiak sold shares, the money came in [o1b] on April 1, [o2] so they count [o2b] from that day. [o3] In a split, [o3b] nobody pays anything. [o4] So the new shares count [o4b] from the start, as if they'd always been there. [re] Here's the count [u1] as it happened, with a jump in December. [u2] And here it is restated. Take [ti3] every count from before the split, and double it, back to January 1. [u3] So the top is still $750,000, [u4] and the average is 250,000 shares. [u5] That's [u5b] $3 a share.
 
 ## Why last year changes, too (prior)
 
@@ -233,8 +245,9 @@ I've left something out. [ti1] On December 1, Kodiak also split its stock, two f
 [left 62]
 svg h=560
 <rect x="0" y="430" width="870" height="3" style="fill:var(--text)" />
-<g data-at="x1"><column x="90" y="63.3" width="230" height="366.7" class="gray" /><text x="205" y="486" text-anchor="middle">Year 1,</text><text x="205" y="528" text-anchor="middle">as reported</text><text x="205" y="39.3" text-anchor="middle" font-weight="500" ring="x1b=black">$5.50</text></g>
+<g data-at="x1"><column x="90" y="63.3" width="230" height="366.7" class="gray" /><text x="205" y="486" text-anchor="middle">Year 1, as reported</text><text x="205" y="39.3" text-anchor="middle" font-weight="500" ring="x1b=black">$5.50</text></g>
 <g data-at="x2"><column x="550" y="230.0" width="230" height="200.0" class="green" /><text x="665" y="486" text-anchor="middle">Year 2</text><text x="665" y="206" text-anchor="middle" font-weight="500" ring="x2b">$3.00</text></g>
+<g data-at="x5"><text x="205" y="534" text-anchor="middle" hl="x5">Big slices</text></g><g data-at="x6"><text x="665" y="534" text-anchor="middle" hl="x6">Small slices</text></g>
 [right]
 text @x3 It looks like // __@x3b=yellow a terrible year__
 text @x4 But Kodiak Corp. // __@x4b* earned more__
@@ -244,18 +257,19 @@ table Year 1 | As reported | Restated
 - @z1 For common shareholders | $550,000 | $550,000
 - @z2 Shares | 100,000 | ((@z2b=black 200,000))
 - (total) @z3 EPS | $5.50 | ((@z3b $2.75))
-text @z4 From $2.75 to $3.00, it was __@z4b* a good year__
+text @z4 From $2.75 to $3.00, it was __@z4b a good year__
+text @z5 Go back to __@z5b* the start of the earliest year shown__
 --- @nw
 # That is __@ti3 what NVIDIA did__
 logo nvidia
 table Its fiscal 2024 | Before the split | After it
-- @v1 Shares, on average | 2.47 billion | ((@v1b=black 24.7 billion))
+- @v1 Shares, on average | ((@v1a=black 2.47 billion)) | ((@v1b=black 24.7 billion))
 - @v2 Basic EPS | $12.05 | ((@v2b $1.21))
 text @v3 "...have been retrospectively adjusted // __@v3b=line to reflect the Stock Split__."
 small NVIDIA's Forms 10-K for fiscal 2024 and fiscal 2026. Share counts are rounded.
 ```
 
-But the annual report shows two years, side by side. [x1] Put Year 1 [ti1] beside it, at the [x1b] $5.50 that Kodiak first reported, [x2] and then [x2b] $3. [x3] It looks like [x3b] a terrible year. [x4] But Kodiak [x4b] earned more. The first number is for big slices, and the second one is for small ones. [yy] So go back, and [ti2] restate Year 1, too. [z1] The profit for the common shareholders doesn't change. [z2] The shares double, [z2b] to 200,000, [z3] and EPS becomes [z3b] $2.75. [z4] Now you can see that it was [z4b] a good year. The rule is to go back to the start of the earliest year in the report. [nw] And that's [ti3] what {NVIDIA|en-VID-ee-uh} did. In June 2024, it split its stock ten for one. [v1] So in its next reports, the average for that older year went from about 2.5 billion shares [v1b] to about 25 billion. [v2] Ten times the shares, so a tenth of the EPS: [v2b] $1.21. [v3] Its report says that the amounts "have been retrospectively adjusted [v3b] to reflect the Stock Split."
+But the annual report shows two years, side by side. [x1] Put Year 1 [ti1] beside it, at the [x1b] $5.50 that Kodiak first reported, [x2] and then [x2b] $3. [x3] It looks like [x3b] a terrible year. [x4] But Kodiak [x4b] earned more. The first number is for [x5] big slices, and the second one is for [x6] small ones. [yy] So go back, and [ti2] restate Year 1, too. [z1] The profit for the common shareholders doesn't change. [z2] The shares double, [z2b] to 200,000, [z3] and EPS becomes [z3b] $2.75. [z4] Now you can see that it was [z4b] a good year. [z5] The rule is to go back to [z5b] the start of the earliest year in the report. [nw] And that's [ti3] what {NVIDIA|en-VID-ee-uh} did. In June 2024, it split its stock ten for one. [v1] So in its next reports, the average for that older year went from [v1a] about 2.5 billion shares [v1b] to about 25 billion. [v2] Ten times the shares, so a tenth of the EPS: [v2b] $1.21. [v3] Its report says that the amounts "have been retrospectively adjusted [v3b] to reflect the Stock Split."
 
 ## A stock dividend, and a late split (dates)
 
@@ -271,7 +285,7 @@ list plain
 --- @sd
 # The dividend comes __@ti3 on July 1__
 svg h=590
-<g data-at="sd"><path class="gr" d="M0 56H960M0 44V68M80 50V62M160 50V62M240 44V68M320 50V62M400 50V62M480 44V68M560 50V62M640 50V62M720 44V68M800 50V62M880 50V62M960 44V68" /><text class="ax" x="0" y="26">January 1</text><text class="ax" x="240" y="26">April 1</text><text class="ax" x="480" y="26" hl="ju">July 1</text><text class="ax" x="720" y="26">October 1</text><text class="ax" x="1150" y="26" text-anchor="middle">Months</text><text class="ax" x="1500" y="26" text-anchor="end">Counts as</text></g>
+<g data-at="sd"><path class="gr" d="M0 56H960M0 44V68M80 50V62M160 50V62M240 44V68M320 50V62M400 50V62M480 44V68M560 50V62M640 50V62M720 44V68M800 50V62M880 50V62M960 44V68" /><text class="ax" x="0" y="26">January 1</text><text class="ax" x="240" y="26">April 1</text><text class="ax" x="480" y="26" hl="ju">July 1</text><text class="ax" x="720" y="26" hl="oc">October 1</text><text class="ax" x="1150" y="26" text-anchor="middle">Months</text><text class="ax" x="1500" y="26" text-anchor="end">Counts as</text></g>
 <g data-at="b1"><text x="0" y="130" hl="b1b">100,000 × 1.1 = 110,000</text></g><g data-at="b1" data-fx="sweep"><bar x="0" y="150" width="960" height="52" class="gray" /></g>
 <g data-at="b1c"><text x="1150" y="192" text-anchor="middle">12 of 12</text><text x="1500" y="192" text-anchor="end" ring="b1c=black">110,000</text></g>
 <g data-at="b2"><text x="240" y="272" hl="b2b">40,000 × 1.1 = 44,000</text></g><g data-at="b2" data-fx="sweep"><bar x="240" y="292" width="720" height="52" class="green" /></g>
@@ -290,7 +304,7 @@ timeline 0..6 pad=150
 text @i4 It comes before they are issued, so __@i4b* restate anyway__
 ```
 
-The exam has two more ways to ask about this. Say that it wasn't a split, but [ti1] a 10% stock dividend. [h5] For every 10 shares you have, you get [h5b] one more. [h6] Again, [h6b] no money comes in, [h7] so go back to the start, and [h7b] multiply by 1.1. [sd] Put the dividend [ti3] on [ju] July 1. [b1] The first 100,000 shares become [b1b] 110,000, [b1c] for the whole year. [b2] April's shares came before the dividend, so multiply those, too. [b2b] 44,000, for nine months, [b2c] is 33,000. [b3] But the shares from October were bought back after the dividend. They're already new shares, so [b3b] leave them alone. [b3c] Take off 5,000. [b4] The average is [b4b] 138,000. [la] And what if the split comes [ti2] after the year is over? [i1] The year ends on [i1b] December 31. [i2] Kodiak splits its stock on [i2b] February 10, [i3] and its statements come out on [i3b] March 1. [i4] The split came before the statements were issued, so [i4b] restate them anyway. By the time anybody reads them, they'll own the new shares.
+The exam has two more ways to ask about this. Say that it wasn't a split, but [ti1] a 10% stock dividend. [h5] For every 10 shares you have, you get [h5b] one more. [h6] Again, [h6b] no money comes in, [h7] so go back to the start, and [h7b] multiply by 1.1. [sd] Put the dividend [ti3] on [ju] July 1. [b1] The first 100,000 shares become [b1b] 110,000, [b1c] for the whole year. [b2] April's shares came before the dividend, so multiply those, too. [b2b] 44,000, for nine months, [b2c] is 33,000. [b3] But the shares from October were bought back [oc] after the dividend. They're already new shares, so [b3b] leave them alone. [b3c] Take off 5,000. [b4] The average is [b4b] 138,000. [la] And what if the split comes [ti2] after the year is over? [i1] The year ends on [i1b] December 31. [i2] Kodiak splits its stock on [i2b] February 10, [i3] and its statements come out on [i3b] March 1. [i4] The split came before the statements were issued, so [i4b] restate them anyway. Their readers will already own the new shares.
 
 ## The whole thing on one screen (recap)
 

@@ -48,10 +48,10 @@ cards h=190
 - @f2 ![tax-return] __@f2b* Income tax__ ;; The tax return's rules
 - @f3 ![insurance] __@f3b Regulatory__ ;; Rules for insurers
 - @f4 ![contract] __@f4b Contractual__ ;; A loan agreement
-small @f5 An older name for most of them: other comprehensive bases of accounting (OCBOA)
+small @f5 An older name for most of them: __@f5b other comprehensive bases of accounting__ (OCBOA)
 ```
 
-This is Cub Entertainment, and it runs [ti1] a small movie theater. [c1] Two friends [c1b] own it, [c2] and one bank [c2b] lent it money. [c3] Who else reads its statements? [c3b] Nobody. So full GAAP may cost more than it's worth. [fw] What it can use instead is called a special purpose framework. That just means [ti2] a basis other than GAAP. [f1] There's [f1b] the cash basis, or a modified version of it. [f2] There's [f2b] the income tax basis, which follows the tax return. [f3] There are the rules of [f3b] a regulator, like the state that watches over an insurance company. [f4] And there are rules that are written into [f4b] a contract. [f5] You may also see an older name, other comprehensive bases of accounting.
+This is Cub Entertainment, and it runs [ti1] a small movie theater. [c1] Two friends [c1b] own it, [c2] and one bank [c2b] lent it money. [c3] Who else reads its statements? [c3b] Nobody. So full GAAP may cost more than it's worth. [fw] What it can use instead is called a special purpose framework. That just means [ti2] a basis other than GAAP. [f1] There's [f1b] the cash basis, or a modified version of it. [f2] There's [f2b] the income tax basis, which follows the tax return. [f3] There are the rules of [f3b] a regulator, like the state that watches over an insurance company. [f4] And there are rules that are written into [f4b] a contract. [f5] You may also see an older name, [f5b] other comprehensive bases of accounting.
 
 ## Year 1, on the cash basis (cash)
 
@@ -82,7 +82,7 @@ Let's do Cub's first year. On the pure cash basis, you just [ti1] follow the cas
 ## Fix what cash gets wrong (modified)
 
 ```screen
-# The modified cash basis __@ti1* spreads the cost__
+# The __@ti4 modified cash basis__ __@ti1* spreads the cost__
 stack @s0 max=50 Cash basis: the expense
 - @s1 gray 50 __@s1b=black $50,000__ ;; Year 1
 stack @m0 max=50 Modified cash basis: the expense
@@ -103,8 +103,9 @@ table Cub Entertainment, Year 1 | Cash basis | Modified
 # Where did __@ti3 the loan and the speakers__ go?
 [left 36]
 image ledger 1:1 w=420
+text @k0 In the bank on January 1: // __@k0b $20,000__
 [right]
-statement Cub Entertainment ;; Modified cash basis, December 31, Year 1 | Year 1
+statement Cub Entertainment ;; Modified cash basis | December 31, // Year 1
 - @k1 Cash | $60,000
 - @k2 Sound system, net | __@k2b* 40,000__
 - (total) @k3 Total assets | $100,000
@@ -113,7 +114,7 @@ statement Cub Entertainment ;; Modified cash basis, December 31, Year 1 | Year 1
 - (total) @k6 Liabilities and equity | $100,000
 ```
 
-The modified cash basis starts with cash, and fixes the worst of that. Take the sound system. [s0] On the cash basis, Year 1 gets [s1] the whole [s1b] $50,000. [m0] Now treat it the way GAAP does, and [ti1] spread the cost over its five years. [m1] That's [m1b] $10,000 in Year 1, [m2] and the same in Year 2, [m3] Year 3, [m4] Year 4, [m5] and Year 5. [cmp] So here's Year 1 [ti2] again. [t1] The customers' money [t2] and the wages and rent stay as they are. [t3] The loan [t3b] isn't revenue anymore. [t4] The sound system costs [t4b] 10,000. [t5] And the answer goes from [t5c] $40,000 [t5b] to $50,000. [bs] And where did [ti3] the loan and the speakers go? They're here. Cub began the year with $20,000 in the bank, so it ends with [k1] $60,000. [k2] The sound system is an asset, [k2b] $40,000 after depreciation. [k3] That's $100,000 in all. [k4] The loan is [k4b] a liability, [k5] and the rest is the owners' equity. [k6] It balances.
+The [ti4] modified cash basis starts with cash, and fixes the worst of that. Take the sound system. [s0] On the cash basis, Year 1 gets [s1] the whole [s1b] $50,000. [m0] Now treat it the way GAAP does, and [ti1] spread the cost over its five years. [m1] That's [m1b] $10,000 in Year 1, [m2] and the same in Year 2, [m3] Year 3, [m4] Year 4, [m5] and Year 5. [cmp] So here's Year 1 [ti2] again. [t1] The customers' money [t2] and the wages and rent stay as they are. [t3] The loan [t3b] isn't revenue anymore. [t4] The sound system costs [t4b] 10,000. [t5] And the answer goes from [t5c] $40,000 [t5b] to $50,000. [bs] And where did [ti3] the loan and the speakers go? They're here. [k0] Cub began the year with [k0b] $20,000 in the bank, so it ends with [k1] $60,000. [k2] The sound system is an asset, [k2b] $40,000 after depreciation. [k3] That's $100,000 in all. [k4] The loan is [k4b] a liability, [k5] and the rest is the owners' equity. [k6] It balances.
 
 ## Which changes are allowed? (support)
 
@@ -153,7 +154,7 @@ doc Cub Entertainment ;; Year 1
 - @d3 Excess | $50,000
 text @d4 "Income statement" __@d4b* tells the reader: this is GAAP__
 --- @bt
-# Not a "balance sheet"
+# Not a "balance sheet": __@ti2 name the basis__
 table Basis | Its title
 - @u1 Cash | __@u1b* Statement of assets and liabilities // arising from cash transactions__
 - @u2 Modified cash | Statement of assets, liabilities, and // equity __@u2b* (modified cash basis)__
@@ -166,7 +167,7 @@ table Basis | Its title
 - @v3 Income tax | Statement of revenues and expenses // __@v3b* (income tax basis)__
 ```
 
-Now Cub's accountant prints the page. [d0] Look at it. [d1] The revenue is right, [d2] the expenses are right, [d3] and the total is right. So [ti1] what's wrong? [d0b] The title. [d4] A plain title like "Income statement" [d4b] tells the reader that this is GAAP, and it isn't. So the title has to say which basis you used. [bt] What do we call it, then? On the pure cash basis, [u1] it's a statement of assets and liabilities [u1b] arising from cash transactions. [u2] On the modified cash basis, it's assets, liabilities, and equity, [u2b] with the basis in the title. [u3] And the tax basis [u3b] does the same. [it] The other statement works the same way. [v1] For cash, it's [v1b] cash receipts and disbursements. [v2] For modified cash, it's revenues and expenses, [v2b] and again, you name the basis. [v3] And so does [v3b] the tax basis. If an answer choice has a plain GAAP title, it's a trap.
+Now Cub's accountant prints the page. [d0] Look at it. [d1] The revenue is right, [d2] the expenses are right, [d3] and the total is right. So [ti1] what's wrong? [d0b] The title. [d4] A plain title like "Income statement" [d4b] tells the reader that this is GAAP, and it isn't. [bt] So the title has to [ti2] say which basis you used. Take the balance sheet. On the pure cash basis, [u1] it's a statement of assets and liabilities [u1b] arising from cash transactions. [u2] On the modified cash basis, it's assets, liabilities, and equity, [u2b] with the basis in the title. [u3] And the tax basis [u3b] does the same. [it] The other statement works the same way. [v1] For cash, it's [v1b] cash receipts and disbursements. [v2] For modified cash, it's revenues and expenses, [v2b] and again, you name the basis. [v3] And so does [v3b] the tax basis. If an answer choice has a plain GAAP title, it's a trap.
 
 ## What has to come with them? (notes)
 
@@ -202,7 +203,7 @@ image oil-pump 1:1 w=460
 table Sabine Royalty Trust, 2025 |
 - @r1 Royalty income | $77 million
 - @r2 To pass on to its investors | $73 million
-small @r0 Sabine Royalty Trust, Form 10-K for 2025, // financial statements and Note 2
+small @r0 Rounded, from Sabine Royalty Trust's Form 10-K // for 2025, financial statements and Note 2
 --- @rd
 # Its statements __@ti2* don't sound like GAAP__
 doc Sabine Royalty Trust ;; Annual report for 2025
@@ -221,18 +222,26 @@ cards h=230
 image ticker 1:1 w=440
 [right]
 list plain
+- @e0 It trades on the __@e0b New York Stock Exchange__
 - @e1 U.S. public companies __@e1b must use GAAP__
 - @e2 The SEC lets __@e2b royalty trusts__ // use this basis
 - @e3 Most users are __@e3b* small private businesses__
-small Securities and Exchange Commission (SEC)
 ```
 
-Here's a real one. Sabine Royalty Trust [ti1] owns oil and gas royalties. It collects the money, and passes it on to its investors. [r0] In 2025, [r1] about $77 million came in, [r2] and about $73 million of it was theirs. [rd] Look at [ti2] what its statements are called. [o1] It has assets, liabilities, and [o1b] trust corpus. Corpus is just its word for equity. [o2] Instead of net income, it has [o2b] distributable income. [o3] And Note 2 says that it's on the [o3b] "modified cash basis of accounting." [o6] And there's no statement [o6b] of cash flows. [rw] So when does it [ti4] count a royalty? [o4] Not when the oil comes out of the ground. [o5] It waits until the money arrives, [o5b] and that's its income. [re] But here's the strange part. This trust trades on the New York Stock Exchange. So please remember that it's [ti3] a rare exception. [e1] Public companies in the U.S. [e1b] have to use GAAP. [e2] The SEC lets [e2b] royalty trusts use this basis instead. [e3] Most of the time, you'll see it at [e3b] a small private business, like Cub.
+Here's a real one. Sabine Royalty Trust [ti1] owns oil and gas royalties. It collects the money, and passes it on to its investors. [r0] In 2025, [r1] about $77 million came in, [r2] and about $73 million of it was theirs. [rd] Look at [ti2] what its statements are called. [o1] It has assets, liabilities, and [o1b] trust corpus. Corpus is just its word for equity. [o2] Instead of net income, it has [o2b] distributable income. [o3] And Note 2 says that it's on the [o3b] "modified cash basis of accounting." [o6] And there's no statement [o6b] of cash flows. [rw] So when does it [ti4] count a royalty? [o4] Not when the oil comes out of the ground. [o5] It waits until the money arrives, [o5b] and that's its income. [re] But here's the strange part. [e0] This trust trades on [e0b] the New York Stock Exchange. So please remember that it's [ti3] a rare exception. [e1] Public companies in the U.S. [e1b] have to use GAAP. [e2] The SEC lets [e2b] royalty trusts use this basis instead. [e3] Most of the time, you'll see it at [e3b] a small private business, like Cub.
 
 ## Or follow the tax return (tax)
 
 ```screen
-# The income tax basis __@ti1* follows the tax return__
+# The bank may want __@ti6 the tax return's numbers__
+[left 38]
+image tax-return 1:1 w=480
+[right]
+big @x0 The income tax basis
+list plain
+- @ti1 Follow __@x0b* whatever the return does__
+--- @x9
+# What is different __@ti7 from GAAP__?
 table | GAAP | Income tax basis
 - @x1 Depreciation | Useful life | __@x1b* Tax methods and lives__
 - @x2 Credit losses | Expected losses | __@x2b* When written off__
@@ -251,8 +260,8 @@ buckets h=200
 image party-row 1:1 w=480
 [right]
 table Year 2 | GAAP | On the return
-- @h1 Depreciation | $10,000 | $25,000
-- @h2 Credit losses | $6,000 | $2,000
+- @h1 Depreciation | $10,000 | ((@h1b=black $25,000))
+- @h2 Credit losses | $6,000 | ((@h2b=black $2,000))
 --- @br
 # From GAAP __@ti3 to the income tax basis__
 bridge h=430 max=110 $
@@ -272,12 +281,12 @@ list plain
 - @j3 The tax on this year's return: // __@j3b still an expense__
 ```
 
-What if the bank only wants to see the same numbers as the tax return? Then Cub can use the income tax basis. You [ti1] follow whatever the return does. [x1] Depreciation uses [x1b] the tax methods and lives. [x2] There's no allowance for credit losses. You count a loss [x2b] when you write off the account. [x3] A warranty counts [x3b] when you pay for the repair. [x4] Deferred taxes come from a gap between the books and the return. Here, there's no gap, so there are [x4b] none. [me] A return can use one of [ti5] two methods. [x5] On the cash method, the statements [x5b] look a lot [x5c] like modified cash. [x6] On the accrual method, [x6b] they look [x6c] more like GAAP. Say that Cub uses that one. [cr] Now let's try it with Year 2. Offices rent the theater for parties, and get a bill, and [ti2] some of them may never pay it. [h1] Depreciation is $10,000 under GAAP, and $25,000 on the return. [h2] Credit losses are $6,000 under GAAP, but only $2,000 was written off. [br] So start with [i1] GAAP pretax income, $90,000. [i2] There's 15,000 more depreciation, so [ti3] take it off. [i3] And there's 4,000 less in credit losses, so put it back. [i4] That's [i4b] $79,000. [st] And some things [ti4] still get reported, even though they never change the tax. [j1] Cub earned $1,000 of tax-free interest on a city's bond. [j1b] Leave it in. [j2] The same goes for a fine that it can't deduct. [j2b] Leave it in. The statements have to show everything that happened. [j3] And if Cub pays income tax, the tax on this year's return is [j3b] still an expense. It's only the deferred part that goes away.
+What if the bank only wants to see [ti6] the same numbers as the tax return? [x0] Then Cub can use the income tax basis. [ti1] You follow [x0b] whatever the return does. [x9] So what's different [ti7] from GAAP? [x1] Depreciation uses [x1b] the tax methods and lives. [x2] There's no allowance for credit losses. You count a loss [x2b] when you write off the account. [x3] A warranty counts [x3b] when you pay for the repair. [x4] Deferred taxes come from a gap between the books and the return. Here, there's no gap, so there are [x4b] none. [me] A return can use one of [ti5] two methods. [x5] On the cash method, the statements [x5b] look a lot [x5c] like modified cash. [x6] On the accrual method, [x6b] they look [x6c] more like GAAP. Say that Cub uses that one. [cr] Now let's try it with Year 2. Offices rent the theater for parties, and get a bill, and [ti2] some of them may never pay it. [h1] Depreciation is $10,000 under GAAP, and [h1b] $25,000 on the return. [h2] Credit losses are $6,000 under GAAP, but only [h2b] $2,000 was written off. [br] So start with [i1] GAAP pretax income, $90,000. [i2] There's 15,000 more depreciation, so [ti3] take it off. [i3] And there's 4,000 less in credit losses, so put it back. [i4] That's [i4b] $79,000. [st] And some things [ti4] still get reported, even though they never change the tax. [j1] Cub earned $1,000 of tax-free interest on a city's bond. [j1b] Leave it in. [j2] The same goes for a fine that it can't deduct. [j2b] Leave it in. The statements have to show everything that happened. [j3] And if Cub pays income tax, the tax on this year's return is [j3b] still an expense. It's only the deferred part that goes away.
 
 ## Rent comes early, a lawsuit late (timing)
 
 ```screen
-# In December, a neighbor __@ti1 pays rent early__
+# __@ti5 In December__, a neighbor __@ti1 pays rent early__
 [left 38]
 image parking-lot 1:1 w=440
 [right]
@@ -310,7 +319,7 @@ table Income tax basis, compared with GAAP | Year 2 | Year 3 | Both years
 - (total) @w7 Difference | +$16,000 | -$16,000 | __@w7b* $0__
 ```
 
-Two more differences are only about timing. In December of Year 2, the office next door [ti1] pays Cub early: $6,000, to park there from January to June. [l1] Under GAAP, none of that is revenue yet. It's all earned in Year 3. [l2] But on the tax basis, it's [l2b] revenue now. [l3] Advance rent counts [l3b] when the cash comes in, even if you use the accrual method. [law] A lawsuit goes the other way. [ti2] A guest slips on some popcorn, and sues. Cub will probably lose $10,000. [z1] GAAP records that loss in Year 2, because it's probable and Cub can estimate it. [z2] The tax basis [z2b] waits until Year 3. [z3] It counts the loss [z3b] when Cub pays it, and it uses the amount that Cub really paid. [all] So what does that do to [ti3] Year 2? [m6] We were at $79,000. [m7] Add the 6,000 of rent, [m8] and add back the 10,000 that GAAP took off. [m9] That makes [m9b] $95,000. [tu] And in Year 3, both of them [ti4] turn around. [w5] GAAP counts the rent, [w6] and the tax basis takes the lawsuit. [w7] So over the two years, there's [w7b] no difference at all. It's only a question of when.
+Two more differences are only about timing. [ti5] In December of Year 2, the office next door [ti1] pays Cub early: $6,000, to use its parking lot from January to June. [l1] Under GAAP, none of that is revenue yet. It's all earned in Year 3. [l2] But on the tax basis, it's [l2b] revenue now. [l3] Advance rent counts [l3b] when the cash comes in, even if you use the accrual method. [law] A lawsuit goes the other way. [ti2] A guest slips on some popcorn, and sues. Cub will probably lose $10,000. [z1] GAAP records that loss in Year 2, because it's probable and Cub can estimate it. [z2] The tax basis [z2b] waits until Year 3. [z3] It counts the loss [z3b] when Cub pays it, and it uses the amount that Cub really paid. [all] So what does that do to [ti3] Year 2? [m6] We were at $79,000. [m7] Add the 6,000 of rent, [m8] and add back the 10,000 that GAAP took off. [m9] That makes [m9b] $95,000. [tu] And in Year 3, both of them [ti4] turn around. [w5] GAAP counts the rent, [w6] and the tax basis takes the lawsuit. [w7] So over the two years, there's [w7b] no difference at all. It's only a question of when.
 
 ## The whole thing on one screen (recap)
 
@@ -329,4 +338,4 @@ Here's the whole thing. [l4] The cash basis is [l4b] only cash in and cash out. 
 
 ## Where to go next (outro)
 
-So a small business can keep its statements simple, as long as it tells the reader what they are. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll look at a company that's making money, and still can't pay its suppliers on time. [date] See you there.
+So a small business can keep its statements simple, as long as it tells the reader what they are. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll use ratios to ask two questions about a company: can it pay its bills, and how fast does its cash come back? [date] See you there.

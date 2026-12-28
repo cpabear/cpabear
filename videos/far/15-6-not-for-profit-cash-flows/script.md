@@ -31,12 +31,12 @@ table July 2025 to June 2026 |
 small Rounded, from The Museum of Modern Art's consolidated statement of cash flows, year ended June 30, 2026
 ```
 
-A not-for-profit's statement of cash flows has [ti1] the same three sections as a company's: [h1] operating, [h2] investing, and [h3] financing. [h4] What's new is the gifts. Cash from a donor can be operating or financing, and it depends on [h4b] what the donor said. [mo] Here's a real one, from [m0] the Museum of Modern Art, in New York. In the year that ended in June 2026, [m1] donors gave it [m1b] $11.4 million in cash that it can use only for [m1c] buildings, or for its [m1d] permanent endowment, which is money that it invests and keeps. [m2] Those gifts were revenue, but the museum [m2b] takes them out of its operating cash. [m3] It reports them [ti2] [m3b] in financing. [title] In this video, we'll follow [checks] two checks for the same library, and learn [rule] the rule that sorts them, and [why] the reason behind it. Then we'll go from [netassets] net assets to operating cash, [take] take out what doesn't belong, [lands] see the whole statement, [direct] do it a second way, go [later] one year forward, and look at [stock] gifts of stock.
+A not-for-profit's statement of cash flows has [ti1] the same three sections as a company's: [h1] operating, [h2] investing, and [h3] financing. [h4] What's new is the gifts. Cash from a donor can be operating or financing, and it depends on [h4b] what the donor said. [mo] Here's a real one, from [m0] the Museum of Modern Art, in New York. In the year that ended in June 2026, [m1] donors gave it [m1b] $11.4 million in cash that it can use only for [m1c] buildings, or for its [m1d] permanent endowment, which is money that it invests and keeps. [m2] Those gifts were revenue, but the museum [m2b] takes them out of its operating cash. [m3] It reports them [ti2] [m3b] in financing. [title] In this video, we'll follow [checks] two checks for the same library, and learn [rule] the rule that sorts them, and [why] a way to remember it. Then we'll go from [netassets] net assets to operating cash, [take] take out what doesn't belong, [lands] see the whole statement, [direct] do it a second way, go [later] one year forward, and look at [stock] gifts of stock.
 
 ## Two checks for one library (checks)
 
 ```screen
-# Kodiak College is __@ti1 private__
+# Kodiak College is __@ti1 a private not-for-profit__
 [left 38]
 image university 1:1 w=500
 [right]
@@ -64,7 +64,7 @@ list plain
 - @c4 And __@c4b* two different sections__
 ```
 
-Kodiak College is [ti1] a private college. [k1] It stands in a town called Bear City, but the city [k1b] doesn't run it. [k2] So it follows [k2b] the rules for not-for-profits. [k3] A public university would follow [k3b] the rules for governments, which are the next topic in this series. [two] One day, the college gets two checks [ti2] in the mail, for $400,000 each. [c1] The first donor writes: [c1b] this is for your new library. [c2] The second one writes: [c2b] use it as you like. [vo] That night, the college's board meets, and it has [ti3] plans for the second one. [c3] It votes to spend it [c3b] on the library, too. [c5] So here are two checks for the same [c5b] amount, on the same [c5c] day, [c6] for the same [c6b] building. [c4] And yet, on the statement of cash flows, they end up in [c4b] two different sections.
+Kodiak College is [ti1] a private, not-for-profit college. [k1] It stands in a town called Bear City, but the city [k1b] doesn't run it. [k2] So it follows [k2b] the rules for not-for-profits. [k3] A public university would follow [k3b] the rules for governments, which are the next topic in this series. [two] One day, the college gets two checks [ti2] in the mail, for $400,000 each. [c1] The first donor writes: [c1b] this is for your new library. [c2] The second one writes: [c2b] use it as you like. [vo] That night, the college's board meets, and it has [ti3] plans for the second one. [c3] It votes to spend it [c3b] on the library, too. [c5] So here are two checks for the same [c5b] amount, on the same [c5c] day, [c6] for the same [c6b] building. [c4] And yet, on the statement of cash flows, they end up in [c4b] two different sections.
 
 ## Two questions for a gift of cash (rule)
 
@@ -87,17 +87,20 @@ fork
 - @q2 Is it for the long term? | @q2n No > __@q2n+0.5 Operating__
 - @q3 (end) __@q3b* Financing__
 --- @four
+# The same library, and __@ti5 two answers__
+cards h=250
+- @g1 ![new-library] "For the library," // says the donor ;; __@g1b* Financing__
+- @g2 ![board] "For the library," // says the board ;; __@g2b* Operating__
+--- @two2
 # Restricted does not always mean __@ti2=yellow financing__
-cards h=190
-- @g1 ![new-library] The library, // says the donor ;; __@g1b Financing__
-- @g2 ![board] The library, // says the board ;; __@g2b Operating__
-- @g3 ![tutoring] This year's // tutoring ;; __@g3b=yellow* Operating__
-- @g4 ![coin-sprout] An endowment, // kept forever ;; __@g4b Financing__
+cards h=250
+- @g3 ![tutoring] __@g3c Only for this year's // tutoring__ ;; __@g3b=yellow* Operating__
+- @g4 ![coin-sprout] An endowment, // kept forever ;; __@g4b* Financing__
 ```
 
-To [ti1] sort a gift of cash, ask two questions. [q1] First, did [q1b] the donor restrict it? [q1n] If not, it's operating. [q2] If so, is it for [q2b] the long term? [lt] So what counts as [ti3] the long term? [o1] A building does, [o2] and so does equipment, or anything else that the college will use for years. [o3] Adding to an endowment does, too. [bk] If the gift isn't for one of those, [q2n] it's still operating. [q3] And if both answers are yes, [ti4] it's [q3b] financing. [four] Try it on four gifts. [g1] One is for the library, because the donor said so. That's a building, so it's [g1b] financing. [g2] One is for anything, and the board picks the library. The board isn't a donor, so it's [g2b] operating. [g3] One is only for this year's tutoring. A donor did restrict it, but tutoring isn't a building or an endowment, so it's [g3b] operating. That's the one people miss: restricted doesn't always mean [ti2] financing. [g4] And one has to be kept forever, as an endowment. That's [g4b] financing.
+To [ti1] sort a gift of cash, ask two questions. [q1] First, did [q1b] the donor restrict it? [q1n] If not, it's operating. [q2] If so, is it for [q2b] the long term? [lt] So what counts as [ti3] the long term? [o1] A building does, [o2] and so does equipment, or anything else that the college will use for years. [o3] Adding to an endowment does, too. [bk] If the gift isn't for one of those, [q2n] it's still operating. [q3] And if both answers are yes, [ti4] it's [q3b] financing. [four] Try it on four gifts. [g1] One is for the library, because the donor said so. That's a building, so it's [g1b] financing. [g2] One is for anything, and the board picks the library. The board isn't a donor, so it's [g2b] operating. The building is the same, but there are [ti5] two answers. [two2] [g3] One is [g3c] only for this year's tutoring. A donor did restrict it, but tutoring isn't a building or an endowment, so it's [g3b] operating. That's the one people miss: restricted doesn't always mean [ti2] financing. [g4] And one has to be kept forever, as an endowment. That's [g4b] financing.
 
-## Why a gift can be financing (why)
+## A way to remember the rule (why)
 
 ```screen
 # Who __@ti1 pays for the long term__?
@@ -107,8 +110,8 @@ buckets h=150
   - @b3 __@b3+0.3 Stockholders__
 - @n1 ![university] A not-for-profit
   - @n2 __@n2+0.3 Lenders__
-  - @n4 __@n4+0.6* Donors__, for buildings // and endowments
-text @n5 Their gifts go __@n5b where stock would go__
+  - @n4 __@n4+0.6 Donors__, for buildings // and endowments
+text @n5 A way to remember it: their gifts // go __@n5b* where the stockholders' cash would go__
 --- @bld
 # Paying the builder is __@ti2 investing__
 [left 38]
@@ -119,7 +122,7 @@ list plain
 - @l2 Cash goes out to the builder: // __@l2b* investing__
 ```
 
-Why would a gift ever be financing? Think about [ti1] who pays for a new building. [b1] In a business, the money can come from [b2] lenders, [b3] or from stockholders, and both of those are in the financing section. [n1] A not-for-profit has [n2] lenders, too, but it doesn't have stockholders. [n4] The donors who pay for its buildings, and add to its endowment, take that place. [n5] So their cash goes [n5b] where the stockholders' cash would go. [bld] And remember that there are two sides to a building. [l1] The donor's cash comes in, and that's [l1b] financing. [l2] Then the college pays the builder, and that cash going out is [l2b] [ti2] investing, whichever check it came from.
+A gift in financing may sound strange, so here's a way to remember it. Think about [ti1] who pays for a new building. [b1] In a business, the money can come from [b2] lenders, [b3] or from stockholders, and both are in the financing section. [n1] A not-for-profit has [n2] lenders, too, but no stockholders. [n4] Donors can pay for its buildings, and add to its endowment. [n5] So picture their cash [n5b] where the stockholders' cash would go. [bld] There are two sides to a building, though. [l1] The donor's cash comes in, and that's [l1b] financing. [l2] Then the college pays the builder, and that cash going out is [l2b] [ti2] investing, whichever check it came from.
 
 ## Start with the change in net assets (netassets)
 
@@ -131,7 +134,15 @@ image ledger 1:1 w=460
 table It starts with |
 - @a1 A business | __@a1b Net income__
 - @a2 A not-for-profit | __@a2b* The change in // total net assets__
-text @a3 Total means __@a3b both classes__, // with and without donor restrictions
+--- @inn
+# So __@ti5 both checks__ are in it
+[left 38]
+image two-checks 1:1 w=500
+[right]
+table Net assets, Year 1 | In it
+- @a4 With donor // restrictions | __@a4b The first check__
+- @a5 Without donor // restrictions | __@a5b The second check__
+- (total) @a6 The change in total | ((@a6b $900,000))
 --- @br
 # The first steps are __@ti2 the same as a company's__
 bridge h=400 $
@@ -142,17 +153,31 @@ bridge h=400 $
 - @b5 (total) So far | ((@b5b 1,000,000))
 ```
 
-Now let's find the college's operating cash. A not-for-profit can use the direct method or the indirect method. We'll do [ti0] the indirect one first. [a1] A company starts with [a1b] net income. [a2] A not-for-profit doesn't have any, so [ti1] it starts with [a2b] the change in total net assets. [a3] Total means [a3b] both classes together. [br] At Kodiak College, net assets went up by [b1] $900,000, and both of those checks are in that number. The next steps are [ti2] ones that you know. [b2] Add back $120,000 of depreciation, because it didn't use any cash. [b3] Receivables went up by $30,000. That's revenue it hasn't collected, so take it out. [b4] Payables went up by $10,000. Those are bills that it hasn't paid yet, so add them back. [b5] So far, that's [b5b] $1,000,000.
+Now let's find the college's operating cash. A not-for-profit can use the direct method or the indirect method. We'll do [ti0] the indirect one first. [a1] A company starts with [a1b] net income. [a2] A not-for-profit doesn't have any, so [ti1] it starts with [a2b] the change in total net assets. [inn] Total means both classes together, so [ti5] both checks are in it. [a4] The first is [a4b] with donor restrictions, [a5] and the second is [a5b] without. [a6] At Kodiak College, total net assets went up by [a6b] $900,000. [br] [b1] Start there. The next steps are [ti2] ones that you know. [b2] Add back $120,000 of depreciation, because it didn't use any cash. [b3] Receivables went up by $30,000. That's revenue it hasn't collected, so take it out. [b4] Payables went up by $10,000. Those are bills that it hasn't paid yet, so add them back. [b5] So far, that's [b5b] $1,000,000.
 
 ## Then take out what is not operating cash (take)
 
 ```screen
 # Three things __@ti1=yellow do not belong__ here
+bridge h=340 $
+- @t0 (start) So far | 1,000,000
+- @t1 The first check | ((@t1b=black -400,000))
+- @t2 Gain on // investments | -50,000
+- @t3 Donated // equipment | -60,000
+- @t4 (total) Operating // cash | 490,000
+text The first check belongs in financing: // do not __@t1c=yellow* count it twice__
+--- @nc
+# Two of them __@ti4=yellow brought in no cash__
+cards h=250
+- @t5 ![share-price] __@t5+0.3 $50,000__ ;; Investments went up, // and nobody sold them
+- @t6 ![gift-microscope] __@t6+0.3 $60,000__ ;; A company gave // __@t7 lab equipment__
+--- @ops
+# What is left is operating cash
 bridge h=420 $
 - @t0 (start) So far | 1,000,000
 - @t1 The first check | -400,000
-- @t2 Gain on // investments | -50,000
-- @t3 Donated // equipment | -60,000
+- @t2 Gain on // investments | ((@t2b=black -50,000))
+- @t3 Donated // equipment | ((@t3b=black -60,000))
 - @t4 (total) Operating // cash | ((@t4b 490,000))
 --- @sec
 # The second check __@ti2 stays in__
@@ -173,7 +198,7 @@ table Sold for __@r0 $220,000__ |
 text @r3 A loss? __@r3b Add it back__
 ```
 
-But that's too high, because three things in it [ti1] aren't operating cash. [t0] [t1] The first check, for $400,000, is cash, but it belongs in financing. If you leave it here, you count it twice. [t2] Then, the college's investments went up by $50,000. It didn't sell any of them, so no cash came in. [t3] And a company gave the college $60,000 of lab equipment. That was revenue too, but it wasn't cash. [t4] That leaves [t4b] $490,000 of operating cash. [sec] Notice what we did with those two checks. [v1] [v1b] We subtracted the one that a donor gave [v1c] for the library. [v2] The one that was [v2c] for anything [v2b] [ti2] stays in. [rg] And [ti3] what if the college had sold some investments? Say they sold for [r0] $220,000, with a gain of $20,000. [r1] All of the cash from the sale is investing, [r1b] $220,000. [r2] The gain is part of that, so take it [r2b] out of operating, or you'd count it twice. [r3] With a loss, you'd [r3b] add it back.
+But that's too high, because three things in it [ti1] aren't operating cash. [t0] [t1] The first check, for [t1b] $400,000, is cash, but it belongs in financing. If you leave it here, [t1c] you count it twice. [nc] The other two [ti4] brought in no cash at all. [t5] The college's investments went up by $50,000, but it didn't sell any of them. [t6] And a company gave the college $60,000 of [t7] lab equipment. That was revenue, too. [ops] So take out [t2] [t2b] the gain, [t3] and [t3b] the equipment, [t4] and that leaves [t4b] $490,000 of operating cash. [sec] Notice what we did with those two checks. [v1] [v1b] We subtracted the one that a donor gave [v1c] for the library. [v2] The one that was [v2c] for anything [v2b] [ti2] stays in. [rg] And [ti3] what if the college had sold some investments? Say they sold for [r0] $220,000, with a gain of $20,000. [r1] All of the cash from the sale is investing, [r1b] $220,000. [r2] The gain is part of that, so take it [r2b] out of operating, or you'd count it twice. [r3] With a loss, you'd [r3b] add it back.
 
 ## Where everything ends up (lands)
 
@@ -207,26 +232,34 @@ Here's the whole statement. [s1] Operating is $490,000, [s1b] with the second ch
 ## The direct method (direct)
 
 ```screen
+# Two ways __@ti0 to the same number__
+buckets h=170
+- @x1 ![ledger] The indirect method
+  - @x1c Starts __@x1c+0.4 from net assets__
+  - @x1d Takes out what // does not belong
+- @x2 ![cash] The direct method
+  - @x2b Starts __@x2b+0.4 from zero__
+  - @x2c __@x2c+0.4* Lists the operating cash__
+--- @li
 # The direct method __@ti1 lists the cash itself__
 table Cash from operating activities, Year 1 |
 - @d1 From students | $2,700,000
 - @d2 From gifts without donor restrictions: // __@d2b the second check__ | 400,000
 - @d3 Paid to staff and suppliers | (2,610,000)
 - (total) @d4 Net cash from operating activities | ((@d4b $490,000))
-text @d5 The first check __@d5b=yellow is not on this list__
 --- @both
 # The other two sections __@ti2 do not change__
-buckets h=170
-- @x1 ![cash] The direct method
-  - @x1b Lists __@x1b+0.4 the cash__
-  - @x2 $490,000
-- @x1 ![ledger] The indirect method
-  - @x1c Starts __@x1c+0.4 from net assets__
-  - @x2 $490,000
-text @x3 Investing and financing are __@x3b* the same__ either way
+[left 38]
+image two-checks 1:1 w=500
+[right]
+big The first check
+list plain
+- @d5 It is __@d5b=yellow* not on that list__
+- @d6 So there is __@d6b nothing to take out__
+- @x3 It is in financing, __@x3b* either way__
 ```
 
-What about the direct method? It doesn't start with net assets at all. It [ti1] lists the operating cash itself. [d1] The college collected $2,700,000 from students. [d2] It got $400,000 of gifts that it can use as it likes. That's [d2b] the second check. [d3] And it paid $2,610,000 to staff and suppliers. [d4] That's [d4b] the same $490,000. [d5] The first check [d5b] isn't on this list. It's only in financing, so there's nothing to take out. [both] The two methods only differ in [x1] how you get to operating cash. One lists [x1b] the cash, and the other starts [x1c] from net assets. [x2] The total is the same, [x3] and investing and financing [ti2] don't change [x3b] at all.
+There's a second way to get [ti0] to the $490,000. [x1] The indirect method starts [x1c] from net assets, [x1d] and takes out what doesn't belong. [x2] The direct method starts [x2b] from zero, [x2c] and lists the operating cash. [li] So here's [ti1] the cash itself. [d1] The college collected $2,700,000 from students. [d2] It got $400,000 of gifts that it can use as it likes. That's [d2b] the second check. [d3] And it paid $2,610,000 to staff and suppliers. [d4] That's [d4b] the same $490,000. [both] What about the first check? [d5] It [d5b] isn't on that list, [d6] so there's [d6b] nothing to take out. [x3] It's in financing [x3b] either way. The two methods only differ in operating. Investing and financing [ti2] don't change at all.
 
 ## One year later, the library opens (later)
 
@@ -255,10 +288,18 @@ timeline 0..24 pad=0
 - @w7b 22 w=250 Library opens
 - @w5 year gray 0..12 Year 1
 - @w7 year gray 12..24 Year 2
-text @w9 In Year 2, depreciation on the library // __@w9b is added back__ in operating
+--- @dep
+# The open library has __@w9 depreciation__
+[left 38]
+image new-library 1:1 w=480
+[right]
+big An expense, with no cash in it
+list plain
+- @w9c In the indirect method, // __@w9b* add it back__
+- @w9d In the direct method, // __@w9e it is not on the list__
 ```
 
-Go one year forward. In Year 2, [ti1] the library opens. [y1] The donor's $400,000 paid for a building that's now [y1b] in use, [y2] so the restriction [y2b] has been met. [mv] On the statement of activities, $400,000 moves [z1] out of one class of net assets, [z2] and into the other. [z3] The total doesn't change, [z3b] and [ti2] no cash comes in. [z4] So on [z4b] the statement of cash flows, the release doesn't show up at all. [y2p] And look at the timing. [w5] The gift was [w5b] financing in Year 1, when the cash came in. [w6] The builder got $650,000 that year, which was [w6b] investing. [w7] Then the builder finished in Year 2, and got the last $150,000. That's [w8] investing in Year 2, [w7b] just before the library opened. So the two sides of one building can be [ti3] in different years. [w9] And now that the library is open, it has depreciation, which [w9b] gets added back.
+Go one year forward. In Year 2, [ti1] the library opens. [y1] The donor's $400,000 paid for a building that's now [y1b] in use, [y2] so the restriction [y2b] has been met. [mv] On the statement of activities, $400,000 moves [z1] out of one class of net assets, [z2] and into the other. [z3] The total doesn't change, [z3b] and [ti2] no cash comes in. [z4] So on [z4b] the statement of cash flows, the release doesn't show up at all. [y2p] And look at the timing. [w5] The gift was [w5b] financing in Year 1, when the cash came in. [w6] The builder got $650,000 that year, which was [w6b] investing. [w7] Then the builder finished in Year 2, and got the last $150,000. That's [w8] investing in Year 2, [w7b] just before the library opened. So the two sides of one building can be [ti3] in different years. [dep] And now that the library is open, it has [w9] depreciation. No cash goes out for that. [w9c] So in the indirect method, [w9b] you add it back, [w9d] and in the direct method, [w9e] it isn't on the list.
 
 ## Gifts of stock, and income that stays in (stock)
 
@@ -272,13 +313,13 @@ table The college sells it |
 - @g2 Later, as an investment | __@g2b Investing__
 text @g3 Like cash only if the college // __@g3b=yellow put no limits of its own__ on selling
 --- @ms
-# MoMA sold donated securities, __@ti2 for buildings and endowment__
+# At MoMA, donated securities __@ti2 became cash__
 logo moma
 [left 38]
 image shares 1:1 w=460
 [right]
 big @m4 $3.5 million, __@m4b in financing__
-text @m5 Donors restricted them __@m5b for the long term__
+text @m5 Donors gave them for buildings // and __@m5b permanent endowment__
 small Rounded, from The Museum of Modern Art's consolidated statement of cash flows, year ended June 30, 2026
 --- @cr
 # Donated crypto __@ti4 works the same way__
@@ -299,7 +340,7 @@ table __@i0 $30,000__ of dividends |
 - @i2 The donor says to add them // __@i2c to the endowment__ | __@i2b* Financing__
 ```
 
-Sometimes a donor gives stock, and the college sells it. Then it [ti1] depends on when. [g1] If it sells the stock nearly immediately, it's [g1b] as if the donor had given cash. So you'd ask the same two questions. [g3] That only works if the college [g3b] put no limits of its own on the sale. [g2] But if it keeps the stock as an investment, and sells it later, the cash is [g2b] investing. [ms] The Museum of Modern Art did this, too. [m4] It got $3.5 million from selling securities that donors gave it [ti2] for buildings and permanent endowment, [m4b] and that's in financing, [m5] because of [m5b] the donors' restriction. [cr] What if somebody gives crypto? If the college turns it into cash nearly immediately, it [ti4] works the same way. [m6] It's [m6b] operating, [m7] unless the donor restricted it for the long term. Then it's [m7b] financing. [dv] Last, think about [ti3] the income on an endowment. Say that it earns [i0] $30,000 of dividends. [i1] If the college can spend them, they're [i1b] operating, as they'd be for a company. [i2] But a donor may say that the income has to go back [i2c] into the endowment. That's a restriction for the long term, so those dividends are [i2b] financing.
+Sometimes a donor gives stock, and the college sells it. Then it [ti1] depends on when. [g1] If it sells the stock nearly immediately, it's [g1b] as if the donor had given cash. So you'd ask the same two questions. [g3] That only works if the college [g3b] put no limits of its own on the sale. [g2] But if it keeps the stock as an investment, and sells it later, the cash is [g2b] investing. [ms] At the Museum of Modern Art, [m4] $3.5 million of cash [ti2] came from selling securities that donors gave it. That's [m4b] in financing, like a gift of cash, [m5] because the donors gave them only for buildings and [m5b] permanent endowment. [cr] What if somebody gives crypto? If the college turns it into cash nearly immediately, it [ti4] works the same way. [m6] It's [m6b] operating, [m7] unless the donor restricted it for the long term. Then it's [m7b] financing. [dv] Last, think about [ti3] the income on an endowment. Say that it earns [i0] $30,000 of dividends. [i1] If the college can spend them, they're [i1b] operating, as they'd be for a company. [i2] But a donor may say that the income has to go back [i2c] into the endowment. That's a restriction for the long term, so those dividends are [i2b] financing.
 
 ## Who restricted it, and for what? (recap)
 
@@ -310,7 +351,7 @@ recap
 - @r2 :book-open: For this year's programs | @r2b __@r2b+0.2 Operating__
 - @r3 :landmark: For a building or an endowment | @r3b __@r3b+0.2 Financing__
 - @r4 :list-minus: Indirect method | @r4b __@r4b+0.2 Subtract__ the financing gifts
-- @r5 :microscope: Gifts that are not cash | @r5b Subtract, and __@r5b+0.6 disclose__
+- @r5 :microscope: Donated equipment | @r5b Subtract, and __@r5b+0.6 disclose__
 - @r6 :trending-up: Stock kept, and sold later | @r6b __@r6b+0.2 Investing__
 ```
 

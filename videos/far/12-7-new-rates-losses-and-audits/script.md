@@ -11,7 +11,7 @@ links: Accounting for Income Taxes: the chapter, practice questions, and simulat
 ## The year it happens (hook)
 
 ```screen
-# Four things can __@ti1 change a deferred tax__
+# Four things can __@ti1 change tax expense__
 cards h=190
 - @a1 ![government] __@a1+0.2 A new rate__
 - @a2 ![small-harvest] __@a2+0.2 A bad year__
@@ -19,9 +19,9 @@ cards h=190
 - @a4 ![audit] __@a4+0.2 An audit__
 text @a5 Each one goes into tax expense // __@a5b* in the year that it happens__
 --- @be
-# Berkshire Hathaway's __@ti2 liability fell__
+# Berkshire Hathaway's __@ti2 liabilities fell__
 logo berkshire-hathaway
-stack max=35.6 Deferred taxes it no longer owed, in billions: __@b1 $35.6__
+stack max=35.6 Cut in its deferred tax liabilities, in billions: __@b1 $35.6__
 - @b2 green 29.6 __@b2b $29.6__ ;; Lower tax expense in 2017
 - @b3 gray 6.0 __@b3b $6.0__ ;; For customers of its utilities
 small Rounded, from Berkshire Hathaway's Form 10-K for 2017. The federal rate went from 35% to 21%.
@@ -31,11 +31,11 @@ logo berkshire-hathaway
 timeline pad=0 0..2
 - @b01 year green 0..1 2017
 - @b02 year gray 1..2 2018
-- @b4 0.8 __@b4b* The law is enacted__ ;; In December
+- @b4 0.95 __@b4b* The law is enacted__ ;; In December
 - @b5 1 ^ The new rate starts ;; January 1
 ```
 
-A deferred tax is about a later year, and plans for later years [ti1] can change. [a1] The government can set a new tax rate. [a2] The company can have a bad year. [a3] It can start to doubt that it'll use an asset. [a4] Or the IRS can look at an old return. The rule is the same for all of them. [a5] Each change goes into tax expense [a5b] in the year that it happens. [be] Look at Berkshire Hathaway, the company that Warren Buffett built. In 2017, a new law cut the tax rate, and [ti2] its deferred tax liabilities fell by [b1] $35.6 billion. [b3] About [b3b] $6 billion of that was set aside for the customers of its utilities. [b2] The other [b2b] $29.6 billion lowered its tax expense. [bw] And look at the dates. [b01] [b4] The law was enacted [b4b] in December 2017. [b02] [b5] The new rate only started in 2018. But the whole change [ti3] was in the 2017 statements. [title] In this video, we'll follow one company for five years, and answer four questions out loud. First, [rate] the tax rate goes up, [mix] and then we make that harder. Next, [loss] it has a very bad year, [use] and uses the loss. Then [doubt] a doubt gets smaller, [audit] and time runs out for the IRS. At the end, we'll put [total] one whole year together, and [sheet] see what can be netted.
+Part of a year's tax expense is about other years, and that part [ti1] can change. [a1] The government can set a new tax rate. [a2] The company can have a bad year. [a3] It can start to doubt that it'll use an asset. [a4] Or the time for an audit can run out. The rule is the same for all of them. [a5] Each change goes into tax expense [a5b] in the year that it happens. [be] Look at Berkshire Hathaway, which had very large deferred tax liabilities. In 2017, a new law cut the tax rate, and [ti2] those liabilities fell by about [b1] $35.6 billion. [b3] About [b3b] $6 billion of that was set aside for the customers of its utilities. [b2] The other [b2b] $29.6 billion lowered its tax expense. [bw] And look at the dates. [b01] [b4] The law was enacted [b4b] in December 2017. [b02] [b5] The new rate only started in 2018. But the whole change [ti3] was in the 2017 statements. [title] In this video, we'll follow one company for five years, and answer four questions out loud. First, [rate] the tax rate goes up, [mix] and then we make that harder. Next, [loss] it has a very bad year, [use] and uses the loss. Then [doubt] a doubt gets smaller, [audit] and time runs out for the IRS. At the end, we'll put [total] one whole year together, and [sheet] see what can be netted.
 
 ## Question 1: the rate goes up (rate)
 
@@ -44,7 +44,7 @@ A deferred tax is about a later year, and plans for later years [ti1] can change
 [left 38]
 image broken-kites 1:1 w=500
 [right]
-big @c1 Year 1: __@c1b $200,000__ of repairs to come
+big @c1 Year 1: a __@c0* warranty__ of __@c1b $200,000__
 list plain
 - @c2 On the books: __@c2b an expense now__
 - @c3 On the return: __@c3b* a deduction later__
@@ -70,7 +70,7 @@ journal End of Year 1
 text @f3 Tax on the Year 1 return: __@f3b still 21%__
 ```
 
-Panda Industries makes kites, and when one breaks, [ti1] it repairs it for free. [c1] At the end of Year 1, it expects [c1b] $200,000 of repairs. [c2] On its books, that's [c2b] an expense already. [c3] On its tax return, it'll be [c3b] a deduction later, when it does the work. So Panda has a deferred tax asset. [la] [d0] The tax rate for Year 1 is 21%. [d1] That summer, someone proposes a higher rate, and Panda does nothing. [d2] But [ti2] in November, the law [d2b] is enacted, [d00] and it sets the rate at [d0b] 25%, starting in Year 2. So here's the first question. [d3] What does that do to [d3b] Year 1's tax expense? [re] [e1] Before the law, the asset was 21% of $200,000. That's [e1b] $42,000. [e2] The repairs will be deducted in later years, so now they'll save 25%, or [e2b] $50,000. [e3] So the asset is worth [ti3] [e3b] $8,000 more. [en] [f1] Debit the asset, because each repair will save more tax. [f2] Credit income tax expense, and that lowers it [ti4] in Year 1, when the law was enacted. [f3] Don't touch the tax on the Year 1 return. That's [f3b] still at 21%.
+Panda Industries makes kites, and when one breaks, [ti1] it repairs it for free. [c1] That's [c0] a warranty, and at the end of Year 1, it expects [c1b] $200,000 of repairs. [c2] On its books, that's [c2b] an expense already. [c3] On its tax return, it'll be [c3b] a deduction later, when it does the work. So Panda has a deferred tax asset. [la] [d0] The tax rate for Year 1 is 21%. [d1] That summer, someone proposes a higher rate, and Panda does nothing. [d2] But [ti2] in November, the law [d2b] is enacted, [d00] and it sets the rate at [d0b] 25%, starting in Year 2. So here's the first question. [d3] What does that do to [d3b] Year 1's tax expense? [re] [e1] Before the law, the asset was 21% of $200,000. That's [e1b] $42,000. [e2] The repairs will be deducted in later years, so now they'll save 25%, or [e2b] $50,000. [e3] So the asset is worth [ti3] [e3b] $8,000 more. [en] [f1] Debit the asset, because each repair will save more tax. [f2] Credit income tax expense, and that lowers it [ti4] in Year 1, when the law was enacted. [f3] Don't touch the tax on the Year 1 return. That's [f3b] still at 21%.
 
 ## The same law, two harder versions (mix)
 
@@ -100,7 +100,7 @@ table Asset, end of Year 1 | Repairs | Enacted rate | Tax saved
 text @i4 It was $42,000, so tax expense goes down by __@i4b* $4,800__
 ```
 
-Now make it harder. What if Panda had a liability instead? [g1] We just saw the asset. A deduction in a later year [g2] saves $8,000 more, [g3] so tax expense [g3b] goes down. [g4] But say that Panda had $200,000 of income that will be taxed later. [g5] Then a higher rate [ti1] costs it $8,000 more, [g6] and tax expense [g6b] goes up. So a higher rate isn't always bad news, and a lower rate isn't always good news. [sc] Here's another version. [h5] The law is still [h5b] enacted in Year 1, but the 25% starts [ti2] only in Year 3. [h1] [h3] Panda will do [h3b] $80,000 of the repairs in Year 2, [h2] [h4] and [h4b] $120,000 in Year 3. [st] So you give each year [ti3] its own rate. [i1] The first part saves 21%, or [i1b] $16,800. [i2] The second part saves 25%, or [i2b] $30,000. [i3] Together, the asset is [i3b] $46,800. [i4] It was $42,000, so tax expense goes down by only [i4b] $4,800.
+Now make it harder. What if Panda had a liability instead? [g1] With the asset, a deduction in a later year [g2] saves $8,000 more, [g3] so tax expense [g3b] goes down. [g4] But say that Panda had $200,000 of income that will be taxed later. [g5] Then a higher rate [ti1] costs it $8,000 more, [g6] and tax expense [g6b] goes up. So a higher rate isn't always bad news, and a lower rate isn't always good news. [sc] Here's another version. [h5] The law is still [h5b] enacted in Year 1, but the 25% starts [ti2] only in Year 3. [h1] [h3] Panda will do [h3b] $80,000 of the repairs in Year 2, [h2] [h4] and [h4b] $120,000 in Year 3. [st] So you give each year [ti3] its own rate. [i1] The first part saves 21%, or [i1b] $16,800. [i2] The second part saves 25%, or [i2b] $30,000. [i3] Together, the asset is [i3b] $46,800. [i4] It was $42,000, so tax expense goes down by only [i4b] $4,800.
 
 ## Question 2: a very bad year (loss)
 
@@ -112,7 +112,7 @@ image no-wind 1:1 w=500
 big @j1 Panda Industries loses __@j1b $300,000__
 list plain
 - @j2 For taxes: __@j2b* a net operating loss__
-- @j3 It can lower __@j3b the tax of later years__
+- @j3 Not back to Year 1, // only __@j3b* forward to later years__
 --- @j0
 # The loss creates __@ti2 a $75,000 asset__
 eq @k1 $300,000 | @k1+0.4 × 25% | @k2 = ((@k2+0.4 $75,000))
@@ -121,7 +121,7 @@ journal End of Year 2
 - @k4 Cr __@k4+0.3* Income tax benefit__ | 75,000
 ```
 
-In Year 2, [ti1] there's almost no wind, and nobody buys a kite. [j1] On its tax return, Panda loses [j1b] $300,000. [j2] That's [j2b] a net operating loss, [j3] and it can lower [j3b] the tax of later years, with no time limit. [j0] The rate in those years is 25%, [k1] [k2] so the loss can save [ti2] $75,000. [k3] Debit a deferred tax asset for that, because Panda expects to use it all. [k4] And credit an income tax benefit, so that the bad year looks a little less bad.
+In Year 2, [ti1] there's almost no wind, and nobody buys a kite. [j1] On its tax return, Panda loses [j1b] $300,000. [j2] That's [j2b] a net operating loss. [j3] It can't go back to Year 1, but it can go [j3b] forward to later years, with no time limit. [j0] The rate in those years is 25%, [k1] [k2] so the loss can save [ti2] $75,000. [k3] Debit a deferred tax asset for that, because Panda expects to use it all. [k4] And credit an income tax benefit, so that the bad year looks a little less bad.
 
 ## Use it in Year 3 and Year 4 (use)
 
@@ -163,7 +163,7 @@ table Tax for the year, at 25% | Year 3 | Year 4
 - @o4 (double) Tax expense | ((@o4a=black $50,000)) | ((@o4b $100,000))
 ```
 
-In Year 3, the wind [ti1] comes back. [l1] Before the loss, Panda earns [l1b] $200,000. So the second question is this. [l2] What's the asset [l2b] at the end of Year 3? [l3] Remember that a loss can cover only [l3b] 80% of a year's income. [y3] [m1] Panda starts with $300,000 of loss. [m2] It can use 80% of $200,000, which is $160,000, and that takes [m2b] $40,000 off the asset. [m3] It has $140,000 of loss left, so the asset [ti2] is [m3b] $35,000. [nl] Some people forget the limit, and use [m4] all $200,000. [m5] [m6] Then $100,000 is left, [m7] [m8] and the asset is [m8b] $25,000. That's too low, so look for [m9] [m9b] the 80% limit first. [y4] Now go one more year. In Year 4, Panda earns [n0] $400,000. [n2] The limit is 80% of that, $320,000. [n1] But it only has [n1b] $140,000 of loss left, so this time [ti3] the limit doesn't matter. It uses all of it, [n3] and [n3b] $260,000 is still taxed. [y5] So you always compare what's left with the limit, and use [ti4] the smaller one. [o1] In Year 4, that leaves $260,000 of income, [o2] and the current tax on it is [o2b] $65,000. [o3] The rest of the asset is used up, and that adds [o3b] $35,000. [o4] So the expense is [o4b] $100,000, and in Year 3 it was [o4a] $50,000. Both are 25% of the income before the loss.
+In Year 3, the wind [ti1] comes back. [l1] Before the loss, Panda earns [l1b] $200,000. So the second question is this. [l2] What's the asset [l2b] at the end of Year 3? [l3] Remember that a loss can cover only [l3b] 80% of a year's income. [y3] [m1] Panda starts with $300,000 of loss. [m2] It can use 80% of $200,000, which is $160,000, and that takes [m2b] $40,000 off the asset. [m3] It has $140,000 of loss left, so the asset [ti2] is [m3b] $35,000. [nl] Some people forget the limit, and use [m4] all $200,000. [m5] [m6] Then $100,000 is left, [m7] [m8] and the asset is [m8b] $25,000. That's too low, so look for [m9] [m9b] the 80% limit first. [y4] In Year 4, Panda earns [n0] $400,000. [n2] The limit is 80% of that, $320,000. [n1] But it only has [n1b] $140,000 of loss left, so this time [ti3] the limit doesn't matter. It uses all of it, [n3] and [n3b] $260,000 is still taxed. [y5] So you always compare what's left with the limit, and use [ti4] the smaller one. [o1] In Year 4, that leaves $260,000 of income, [o2] and the current tax on it is [o2b] $65,000. [o3] The rest of the asset is used up, and that adds [o3b] $35,000. [o4] So the expense is [o4b] $100,000, and in Year 3 it was [o4a] $50,000. Both are 25% of the income before the loss.
 
 ## Question 3: a doubt gets smaller (doubt)
 
@@ -246,7 +246,7 @@ list plain
 small Rounded, from Travelers' Form 10-K for 2025.
 ```
 
-The last question goes back to an old return. [s1] In Year 1, Panda took a deduction that saved $40,000 of tax, but the IRS [ti1] might not agree with it. So it counted only [s1b] $25,000, [s2] and it's had a liability for the other [s2b] $15,000 since then. [tl] [t0] [t00] It filed that return [t1] in Year 2, [t01] and the IRS [t3] could look at it for three years. [t02] Nobody ever did. [t03] In Year 5, [t2] [t2b] the time runs out, [ti2] and the IRS can't look any more. [tj] So the liability goes away, too. [t4] Debit it for $15,000, because Panda won't have to pay it. [t5] And credit income tax expense, [ti5] in Year 5. [t6] Year 1 [t6b] isn't restated. [tv] The same thing happened [ti3] at Travelers, the insurance company. [v1] Early in 2023, it recorded a tax benefit of [v1b] $211 million, [v2] because the time ran out for [v2b] one tax question. [v3] So its effective tax rate for the year was only [v3b] 11%. [v4] A year later, without it, the rate was [v4b] 19%.
+The last question goes back to an old return. [s1] In Year 1, Panda took a deduction that saved $40,000 of tax, but the IRS [ti1] might not agree with it. So it counted only [s1b] $25,000, [s2] and it's had a liability for the other [s2b] $15,000 since then. [tl] [t0] [t00] It filed that return [t1] in Year 2, [t01] and the IRS [t3] could look at it for three years. [t02] Nobody ever did. [t03] In Year 5, [t2] [t2b] the time runs out, [ti2] and the IRS can't look any more. [tj] So the liability goes away, too. [t4] Debit it for $15,000, because Panda won't have to pay it. We're leaving out the interest here. [t5] And credit income tax expense, [ti5] in Year 5. [t6] Year 1 [t6b] isn't restated. [tv] The same thing happened [ti3] at Travelers, the insurance company. [v1] Early in 2023, it recorded a tax benefit of [v1b] $211 million, [v2] because the time ran out for [v2b] one tax question. [v3] That helped to bring its effective tax rate for the year down to [v3b] 11%. [v4] A year later, without it, the rate was [v4b] 19%.
 
 ## Put Year 5 together (total)
 

@@ -27,7 +27,7 @@ big @wi1 Volunteers do __@wi1b most of the work__ on Wikipedia
 text @wi2 "The value of this contributed time // is __@wi2b=line not reflected__ in the accompanying // consolidated financial statements"
 small Wikimedia Foundation, audited financial statements, year ended June 30, 2026, Note 1
 --- @wl
-# But its lawyers' time __@ti3 is in there__
+# But lawyers' time __@ti3 is in there__
 logo wikipedia
 [left 34]
 image lawyer 1:1 w=440
@@ -45,8 +45,8 @@ A gift to a charity isn't always [ti1] money. People give [a1] [a1b] their time.
 ```screen
 # Two gifts of time to __@ti1 Polar Food Bank__
 cards h=270
-- @g1 ![food-volunteers] 10,000 hours // of sorting food ;; __@g1b=yellow* No entry__
-- @g2 ![two-partners] 10 hours // of wiring a freezer room ;; __@g2b* $900 of revenue__
+- @g1 ![food-volunteers] __@g1a 10,000 hours__ // of sorting food ;; __@g1b=yellow* No entry__
+- @g2 ![two-partners] __@g2a 10 hours__ // of wiring a freezer room ;; __@g2b* $900 of revenue__
 --- @wa
 # There are __@ti2 only two ways in__
 cards h=270
@@ -61,6 +61,7 @@ list numbers
 - @s1 It takes __@s1b special skills__
 - @s2 The person __@s2b has those skills__
 - @s3 The charity would __@s3b have to buy it__, // if nobody gave it
+text @s4 For Wikipedia, __@s4a the lawyers' time__ passed. // The volunteers' time __@s4b=yellow did not__.
 --- @tr
 # The same lawyer, __@ti3 two answers__
 [left 32]
@@ -85,10 +86,10 @@ journal Services given to Polar Food Bank
 - @e1 Dr __@e1b Freezer room__ | 900
 - @e2 Dr __@e2b Legal expense__ | 1,500
 - @e3 Cr __@e3b* Contribution revenue__ | 2,400
-text @e4 If a question gives you the volunteers' hours and a rate, __@e4b=yellow leave them out__
+text @e4 If a question gives you the volunteers' hours __@e5 and a rate__, __@e4b=yellow leave them out__
 ```
 
-Here are two gifts of time to [ti1] Polar Food Bank. [g1] Volunteers spent 10,000 hours sorting cans and bread. [g2] Two electricians spent ten hours wiring a new freezer room, a job that would cost $900. [g1b] For the 10,000 hours, there's no entry. [g2b] For the ten hours, there's $900 of revenue. [wa] Time gets in the books in [ti2] only two ways. [w1] One is work on [w1b] a nonfinancial asset, such as a building. The gift creates it, or [w2b] makes it better. That's the freezer room. [w3] The other is [w3b] skilled work [w3c] that the charity would have to pay for. [sk] That one has a longer test, and it has to pass [ti5] all three parts. [s1] The work needs [s1b] special skills. [s2] The person doing it [s2b] has them. [s3] And without the gift, the charity would have to [s3b] buy it. [tr] So say that a lawyer, who charges $300 an hour, comes in to help. [t1] The lawyer spends five hours [t1b] reading a lease. [t1c] That counts, at $1,500. [t2] Then they spend five hours [t2b] sorting food. [t2c] No entry. [ti3] It's the same lawyer, [t3] but it's [t3b] the work that has to take skill. [bs] And what about a volunteer [ti6] with no training, [bs1] who builds a storage room? [bs2] The charity has [bs2b] a new asset, so that counts. [bs3] The first way in [bs3b] doesn't ask about skill. [en] When time counts, use [ti4] fair value, and record both sides. [e1] The wiring is part of [e1b] the freezer room, an asset. [e2] The lease review is [e2b] an expense. [e3] And together, they're $2,400 of [e3b] contribution revenue. [e4] The exam likes to give you the volunteers' hours, and a rate to multiply them by. [e4b] Leave them out.
+Here are two gifts of time to [ti1] Polar Food Bank. [g1] Volunteers spent [g1a] 10,000 hours sorting cans and bread. [g2] Two electricians spent [g2a] ten hours wiring a new freezer room, a job that would cost $900. [g1b] For the 10,000 hours, there's no entry. [g2b] For the ten hours, there's $900 of revenue. [wa] Time gets in the books in [ti2] only two ways. [w1] One is work on [w1b] a nonfinancial asset, such as a building. The gift creates it, or [w2b] makes it better. That's the freezer room. [w3] The other is [w3b] skilled work [w3c] that the charity would have to pay for. [sk] That one has a longer test, and it has to pass [ti5] all three parts. [s1] The work needs [s1b] special skills. [s2] The person doing it [s2b] has them. [s3] And without the gift, the charity would have to [s3b] buy it. [s4] That's why [s4a] the lawyers' time is in Wikipedia's books, and the volunteers' time [s4b] isn't. [tr] So say that a lawyer, who charges $300 an hour, comes in to help. [t1] The lawyer spends five hours [t1b] reading a lease. [t1c] That counts, at $1,500. [t2] Then they spend five hours [t2b] sorting food. [t2c] No entry. [ti3] It's the same lawyer, [t3] but it's [t3b] the work that has to take skill. [bs] And what about a volunteer [ti6] with no training, [bs1] who builds a storage room? [bs2] The charity has [bs2b] a new asset, so that counts. [bs3] The first way in [bs3b] doesn't ask about skill. [en] When time counts, use [ti4] fair value, and record both sides. [e1] The wiring is part of [e1b] the freezer room, an asset. [e2] The lease review is [e2b] an expense. [e3] And together, they're $2,400 of [e3b] contribution revenue. [e4] A question may give you the volunteers' hours, and a rate [e5] to multiply them by. [e4b] Leave them out.
 
 ## How much is a truck of food worth? (food)
 
@@ -97,7 +98,7 @@ Here are two gifts of time to [ti1] Polar Food Bank. [g1] Volunteers spent 10,00
 [left 36]
 image donated-food 1:1 w=480
 [right]
-journal Donated food, at fair value
+journal A truck of donated food
 - @f1 Dr __@f1b Inventory__ | 10,000
 - @f2 Cr __@f2b* Contribution revenue__ | 10,000
 --- @fo
@@ -117,7 +118,7 @@ stack max=5.33 Its revenue for the year: $5.3 billion
 - @fa2 green 4.67 __@fa2b $4.7 billion__ ;; Donated food
 - @fa3 gray 0.66 The rest
 text @fa4 It __@fa4b=yellow never sees__ most of that food
-small Feeding America, audited financial statements, year ended June 30, 2026
+small Feeding America, audited financial statements, year ended June 30, 2026, Notes 2 and 6
 ```
 
 Next, things. Somebody gives the food bank a truck of food. What's it worth? [ti1] Its fair value, which is about what it would cost to buy. [f1] If that's $10,000, debit [f1b] inventory, [f2] and credit [f2b] contribution revenue. [fo] [fo1] The food sits [fo1b] in inventory until families come for it. [fo2] Then it [ti3] becomes [fo2b] a program expense. [f3] And if it goes out as soon as it comes in, [f3b] it can go straight to expense. But nobody can look up the price of every can. [fa] Feeding America, a network of food banks, [ti2] does it by the pound. [fa1] In the year to June 2026, it used [fa1b] $1.92 for each one. [fa2] It had about [fa2b] $4.7 billion of donated food, [fa3] out of $5.3 billion of revenue. [fa4] And here's a strange thing: it [fa4b] never sees most of that food. We'll come back to that.
@@ -125,7 +126,7 @@ Next, things. Somebody gives the food bank a truck of food. What's it worth? [ti
 ## A warehouse for nothing (space)
 
 ```screen
-# What is a free warehouse __@ti1 worth__?
+# What is __@r0 a free warehouse__ __@ti1 worth__?
 [left 34]
 image warehouse 1:1 w=440
 [right]
@@ -154,7 +155,7 @@ table In the notes, by category |
 - @l6 (total) Gifts in kind | ((@l6b $72,400))
 ```
 
-Then there's a place to use. A company lets the food bank have a warehouse for a year, for free. What's that [ti1] worth? [r1] The same space rents for [r1b] $60,000 a year. [r2] It costs the owner only [r2b] $25,000 a year, but that doesn't matter. [r3] The gift is [r3b] the rent that the food bank doesn't have to pay. [rj] [j1] So debit [j1b] rent expense for $60,000, [j2] and credit [j2b] contribution revenue. It may look odd to have rent expense when [ti2] nobody paid any rent. [j3] And net assets [j3b] don't change. But now the reader sees [j3c] what it really takes to run the food bank. [ln] Gifts that aren't money are called gifts in kind, and they get [ti3] their own line on the statement. [l1] Cash goes on one line, [l2] and [l2b] gifts in kind go on another. Here, they come to [l2c] $72,400. [l3] The notes then show what they were: the warehouse, [l4] the food, [l5] and the electricians and the lawyer. [l6] The two [l6b] have to match.
+Then there's a place to use. A company lets the food bank have [r0] a warehouse for a year, for free. What's that [ti1] worth? [r1] The same space rents for [r1b] $60,000 a year. [r2] It costs the owner only [r2b] $25,000 a year, but that doesn't matter. [r3] The gift is [r3b] the rent that the food bank doesn't have to pay. [rj] [j1] So debit [j1b] rent expense for $60,000, [j2] and credit [j2b] contribution revenue. It may look odd to have rent expense when [ti2] nobody paid any rent. [j3] And net assets [j3b] don't change. But now the reader sees [j3c] what it really takes to run the food bank. [ln] Gifts that aren't money are called gifts in kind, and they get [ti3] their own line on the statement. [l1] Cash goes on one line, [l2] and [l2b] gifts in kind go on another. Here, they come to [l2c] $72,400. [l3] The notes then show what they were: the warehouse, [l4] the food, [l5] and the electricians and the lawyer. [l6] The two [l6b] have to match.
 
 ## The most famous dash in New York (art)
 
@@ -175,18 +176,25 @@ cards h=210
 - @c2 ![shield] Taken care of ;; __@c2b Protected__, and // never pledged // for a loan
 - @c3 ![new-chest] Sold only for the art ;; The money __@c3b buys other // pieces__, or cares for // the ones it has
 --- @ch
+# If the museum __@c4 leaves its collection off__
+logo moma
+table A painting is | What happens
+- @c4a Donated | __@c4b* No asset, and no revenue__
+- @c6 Bought | __@c6b* Net assets go down__
+text @c9 MoMA spent about __@c9b $20 million__ on art in the year
+small The Museum of Modern Art (MoMA), audited financial statements, year ended June 30, 2026
+--- @c7
 # It is __@ti3 a choice__, not a rule
-buckets h=170
-- @c4 ![painting] Leave it off
-  - @c4a A painting is donated: // __@c4b* no asset, and no revenue__
-  - @c6 A painting is bought: // __@c6b net assets go down__
-- @c7 ![ledger] Or record it
-  - @c7b An asset, and revenue, // at __@c7c fair value__
-text @c8 Either way, do it __@c8b every time__, and say so __@c8c in the notes__
-small The Museum of Modern Art (MoMA) spent about $20 million on art in the year ended June 30, 2026
+[left 36]
+image ledger 1:1 w=460
+[right]
+big @c7a Or it can __@c7d record its art__
+list plain
+- @c7b An asset, and revenue, at __@c7c* fair value__
+- @c8 Either way, do it __@c8b every time__, // and say so __@c8c in the notes__
 ```
 
-Now, art. The Museum of Modern Art, in New York, owns The Starry Night, by Van Gogh. What's it [ti1] worth on the books? [m1] On the balance sheet, the line for the museum's collections has [m1b] a dash. Nothing. [m2] The museum has $2.8 billion of assets, and none of that is art. [m3] A museum [ti2] can choose to leave its collection off the books if three things are true. [c1] The collection is there for the public to [c1b] see, study, or learn from. [c2] It's [c2b] protected, and it isn't collateral for a loan. [c3] And if the museum sells a piece, the money [c3b] buys other pieces, or cares for the ones it has. [ch] It's still [ti3] a choice. [c4] If the museum leaves its collection off, [c4a] a donated painting is [c4b] no asset, and no revenue. [c6] When it buys one, [c6b] its net assets go down. MoMA spent about $20 million on art in that year, and that's what happened. [c7] Or a museum can record its art, [c7b] at [c7c] fair value. [c8] It just has to do the same thing [c8b] every time, and say so [c8c] in the notes.
+Now, art. The Museum of Modern Art, in New York, owns The Starry Night, by Van Gogh. What's it [ti1] worth on the books? [m1] On the balance sheet, the line for the museum's collections has [m1b] a dash. Nothing. [m2] The museum has $2.8 billion of assets, and none of that is art. [m3] A museum [ti2] can choose to leave its collection off the books if three things are true. [c1] The collection is there for the public to [c1b] see, study, or learn from. [c2] It's [c2b] protected, and it isn't collateral for a loan. [c3] And if the museum sells a piece, the money [c3b] buys other pieces, or cares for the ones it has. [ch] So what if it [c4] leaves its collection off? [c4a] A donated painting is [c4b] no asset, and no revenue. [c6] When it buys one, [c6b] its net assets go down. [c9] MoMA spent about [c9b] $20 million on art in the year to June 2026, and that's what happened. [c7] But that's [ti3] a choice. [c7a] A museum can also [c7d] record its art, [c7b] at [c7c] fair value. [c8] It just has to do the same thing [c8b] every time, and say so [c8c] in the notes.
 
 ## Somebody else's gift (pass)
 
@@ -215,7 +223,7 @@ image hospital 1:1 w=480
 big @ir1 A hospital and its own foundation
 list numbers
 - @ir2 One can __@ir2b* influence__ how the other is run
-- @ir3 One has __@ir3b* an ongoing economic interest__ // in the other's net assets
+- @ir3 One has __@ir3b* an ongoing economic interest__ // in the other's __@ir3c net assets__
 text @ir4 It takes __@ir4b both__
 --- @qs
 # Two questions decide __@ti2 whose gift it is__
@@ -227,7 +235,7 @@ fork
 # Which jar? __@ti3=yellow Neither__
 cards h=230
 - @k1 ![jar-plain] Without donor restrictions ;; No: the food bank // __@k1b cannot spend it__
-- @k2 ![jar-tagged] With donor restrictions ;; No: the tag is on // __@k2b the shelter's gift__
+- @k2 ![jar-tagged] With donor restrictions ;; No: this gift // __@k2b is the shelter's__
 text @k3 The food bank debits cash, and credits __@k3b* a liability to Koala Shelter__
 --- @fv
 # Feeding America's contracts __@ti4 give it that power__
@@ -242,7 +250,7 @@ list plain
 small Feeding America, audited financial statements, year ended June 30, 2026, Note 2
 ```
 
-Here's the last kind. [p1] [p1b] Panda Industries sends $50,000 [p2] to [p2b] Polar Food Bank, with a letter. It says, please pass this on [ti1] [p3] to [p3b] Koala Shelter. So is it revenue for the food bank? Ask two questions. [vp] First, may the food bank send that money [ti5] somewhere else? [vp1] The letter could say, you may give it to another charity, [vp1b] if you think that's best. [vp2] It has to come from the donor, [vp3] and it's called [vp3b] variance power. [ir] Second, are the two charities [ti6] financially interrelated? [ir1] Think of a hospital, and a foundation that raises money only for that hospital. [ir2] One can [ir2b] influence how the other is run, [ir3] and one has [ir3b] an ongoing economic interest in the other's net assets. What the foundation raises, the hospital will get. [ir4] It takes [ir4b] both. [qs] Those two decide [ti2] whose gift it is. [q1] [q1c] With variance power, it's the food bank's own revenue. [q2] [q2c] If they're interrelated, it's the food bank's, too. [q3] But Panda's letter doesn't give it any power, and the two aren't connected. So the food bank is [q3b] only an agent. [wj] Then [ti3] which jar does the $50,000 go in? [k1] It can't be this one, because the food bank [k1b] can't spend the money. [k2] The one with a tag looks right, and it's a favorite wrong answer. But the tag is on [k2b] the shelter's gift. [k3] The money isn't net assets at all. It's [k3b] a liability to the shelter. [fv] And Feeding America? [v1] Its national donors send most of the food [v1b] straight to local food banks. [v2] But its contracts give it [ti4] variance power, [v2b] so it could send that food somewhere else. [v3] That's why it all counts as [v3b] its revenue, and then [v3c] its expense.
+Here's the last kind. [p1] [p1b] Panda Industries sends $50,000 [p2] to [p2b] Polar Food Bank, with a letter. It says, please pass this on [ti1] [p3] to [p3b] Koala Shelter. So is it revenue for the food bank? Ask two questions. [vp] First, may the food bank send that money [ti5] somewhere else? [vp1] The letter could say, you may give it to another charity, [vp1b] if you think that's best. [vp2] It has to come from the donor, [vp3] and it's called [vp3b] variance power. [ir] Second, are the two charities [ti6] financially interrelated? [ir1] Think of a hospital, and a foundation that raises money only for that hospital. [ir2] One can [ir2b] influence how the other is run, [ir3] and one has [ir3b] an ongoing economic interest in the other's [ir3c] net assets. What the foundation raises, the hospital will get. [ir4] It takes [ir4b] both. [qs] Those two decide [ti2] whose gift it is. [q1] [q1c] With variance power, it's the food bank's own revenue. [q2] [q2c] If they're interrelated, it's the food bank's, too. [q3] But Panda's letter doesn't give it any power, and the two aren't connected. So the food bank is [q3b] only an agent. [wj] Then [ti3] which jar does the $50,000 go in? [k1] It can't be this one, because the food bank [k1b] can't spend the money. [k2] The one with a tag looks right, and it's an easy mistake. But a tag goes on your own gift, and this one [k2b] is the shelter's. [k3] The money isn't net assets at all. It's [k3b] a liability to the shelter. [fv] And Feeding America? [v1] Its national donors send most of the food [v1b] straight to local food banks. [v2] But its contracts give it [ti4] variance power, [v2b] so it could send that food somewhere else. [v3] That's why it all counts as [v3b] its revenue, and then [v3c] its expense.
 
 ## Both sides of the gift (sides)
 
@@ -277,7 +285,7 @@ So what does the shelter record? [ti1] It's a mirror. [y0] The food bank has [y1
 ## Does it count? (recap)
 
 ```screen
-# Six gifts that are not cash
+# Six gifts, and what to record
 recap
 - @z1 :hand-helping: Ordinary volunteers | @z1b __@z1c=yellow* No entry__
 - @z2 :wrench: Skilled work, or work on an asset | @z2b Revenue, at __@z2c* fair value__

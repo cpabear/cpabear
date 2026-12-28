@@ -245,6 +245,7 @@ image violin-shop 3:2 w=600
 [right]
 big @u1 Koala Corp. makes violins
 list plain
+- @u01 Polar Co. uses __@u01b* the equity method__
 - @u2 It earned __@u2b $200,000__ in Year 2
 - @u3 It paid dividends of __@u3b $40,000__
 --- @bo
@@ -268,7 +269,7 @@ text @w5 That is __@w5b* a deferred tax liability__
 image check 1:1 w=460
 [right]
 eq @w6 $60,000 | @w6+0.4 × 21% | @w7 = __@w7b=yellow $12,600__
-text @w8 The $12,000 of dividends is taxed // __@w8b* in this year already__
+text @w8 The $12,000 of dividends // __@w8b* is taxed this year already__
 --- @sa
 # The tax moves, and __@ti4 the total stays__
 table If Koala Corp. is in the $500,000 | Before | Now
@@ -277,7 +278,7 @@ table If Koala Corp. is in the $500,000 | Before | Now
 - @y3 (double) Tax expense | $100,800 | ((@y3b $100,800))
 ```
 
-For the last question, we change one fact. Say that part of Polar's income comes from [ti1] another company. It owns 30% of [u1] Koala, which makes violins, and it uses the equity method. [u2] In Year 2, Koala earned [u2b] $200,000, [u3] and paid out [u3b] $40,000 of that in dividends. So what deferred tax does Polar need? [bo] The books and the return [ti2] count different things. [v1] On the books, the equity method takes [v2] 30% of Koala's income, [v2b] $60,000. [v3] The return takes only [v4] the dividends that Polar received, [v4b] $12,000. [ke] [w1] So $48,000 is on the books, [w2] but not taxed yet. Most of the money is still at Koala. It'll be taxed [ti3] when Koala pays it out. [w3] 21% of $48,000 [w4] is $10,080, [w5] and that's [w5b] a deferred tax liability. [fg] Some people [ti5] forget the dividends. [w6] They take 21% of the whole $60,000, [w7] and get [w7b] $12,600. That's too much, because [w8] the $12,000 is on [w8b] this year's return already. [sa] Now, what does this do to Polar's year? Keep its income at $500,000, with Koala's $60,000 inside it. [y1] The current tax goes down to [y1b] $73,920. [y2] The deferred tax goes up by the same $10,080, to [y2b] $26,880. [y3] So the tax [ti4] moves to a later year, and the total is still [y3b] $100,800.
+For the last question, we change one fact. Say that part of Polar's income comes from [ti1] another company. It owns 30% of [u1] Koala, which makes violins, [u01] and it counts that with [u01b] the equity method. [u2] In Year 2, Koala earned [u2b] $200,000, [u3] and paid out [u3b] $40,000 of that in dividends. So what deferred tax does Polar need? [bo] The books and the return [ti2] count different things. [v1] On the books, the equity method takes [v2] 30% of Koala's income, [v2b] $60,000. [v3] The return takes only [v4] the dividends that Polar received, [v4b] $12,000. [ke] [w1] So $48,000 is on the books, [w2] but not taxed yet. Most of the money is still at Koala. It'll be taxed [ti3] when Koala pays it out. [w3] 21% of $48,000 [w4] is $10,080, [w5] and that's [w5b] a deferred tax liability. [fg] Some people [ti5] forget the dividends. [w6] They take 21% of the whole $60,000, [w7] and get [w7b] $12,600. That's too much, because [w8] the $12,000 is on [w8b] this year's return already. [sa] Now, what does this do to Polar's year? Keep its income at $500,000, with Koala's $60,000 inside it. [y1] The current tax goes down to [y1b] $73,920. [y2] The deferred tax goes up by the same $10,080, to [y2b] $26,880. [y3] So the tax [ti4] moves to a later year, and the total is still [y3b] $100,800.
 
 ## Two facts that change the answer (twist)
 
@@ -308,7 +309,7 @@ recap
 - @c1 :wallet: Still owed | @c1b Current tax, __@c1c* less what is paid__
 - @c2 :piggy-bank: Saved later | @c2b What is not deducted yet, __@c2c* times the rate__
 - @c3 :receipt-text: Tax expense | @c3b Current tax, __@c3c* plus or minus the changes__
-- @c4 :percent: Effective rate | @c4b Only __@c4c* permanent differences__ move it
+- @c4 :percent: Effective rate | @c4b It moves with __@c4c* permanent differences__
 - @c5 :handshake: Part of a company | @c5b Share of income, __@c5c* less dividends received__
 ```
 
