@@ -58,7 +58,7 @@ timeline 0..10 pad=130
 --- @who
 # Something happens on __@ti4 February 25__
 buckets h=250
-- @c3 ![exchange] Files with the SEC
+- @c3 ![shareholders] Files with the SEC
   - @c7 Its statements __@c7b are not issued yet__
   - @c8 It __@c8b* has to deal with it__
 - @c9 ![office] Most others
@@ -85,7 +85,7 @@ text @e2 SEC filers __@e2b do not need__ // to give the date
 text @e3 State and local governments: // __@e3b* give it, too__
 ```
 
-A subsequent event happens after the year ends, but before the statements are out. When is that, exactly? [ti1] It depends on who the company is. [c1] Say the year ends on December 31. [c2] On February 20, the statements are available to be issued. [c4] On March 1, they're issued. [c5] A company that files with the SEC has to look [c5b] until the day they're issued. [c6] Most others stop once they're available. [who] So say that something happens on [ti4] February 25. [c3] A company that files with the SEC [c7] [c7b] hasn't issued its statements yet, [c8] so it [c8b] has to deal with this. [c9] The other one [c10] stopped looking [c10b] on February 20, [c11] so [c11b] it doesn't. [ava] Now, what does [ti2] available to be issued mean? [d1] The statements are [d1b] complete, [d2] they [d2b] follow GAAP, [d3] and everyone who has to approve them [d3b] has done it. [dat] Most companies have to [ti3] give the date in a note. [e1] They looked through [e1b] February 20, and that's when the statements were available. [e2] SEC filers [e2b] don't need to, because everybody can see when they filed. [e3] State and local governments work like most others, so they [e3b] give the date, too.
+A subsequent event happens after the year ends, but before the statements are out. When is that, exactly? [ti1] It depends on who the company is. [c1] Say the year ends on December 31. [c2] On February 20, the statements are available to be issued. [c4] On March 1, they're issued. [c5] A company that files with the SEC has to look [c5b] until the day they're issued. [c6] Most others stop once they're available. [who] So say that something happens on [ti4] February 25. [c3] A company that files with the SEC [c7] [c7b] hasn't issued its statements yet, [c8] so it [c8b] has to deal with this. [c9] The other one [c10] stopped looking [c10b] on February 20, [c11] so [c11b] it doesn't. [ava] Now, what does [ti2] available to be issued mean? [d1] The statements are [d1b] complete, [d2] they [d2b] follow GAAP, [d3] and everyone who has to approve them [d3b] has done it. [dat] Most companies have to [ti3] give the date in a note. [e1] They looked through [e1b] February 20, and that's when the statements were available. [e2] SEC filers [e2b] don't need to. The day they filed is public anyway. [e3] State and local governments work like most others, so they [e3b] give the date, too.
 
 ## Two shops, two answers (test)
 
@@ -286,13 +286,13 @@ What about dividends? [b2] Say that the board [b2b] declares a cash dividend on 
 ## If the statements are issued again (again)
 
 ```screen
-# The second time, do not look for __@ti1 new events__
+# The second time, __@ti1 do not record new events__
 timeline 0..10 pad=150
 - @f1 0 w=340 December 31 ;; The year ends
 - @f2 4 w=340 March 1 ;; Issued
 - @f3 10 w=340 September 1 ;; Issued again
-- @f4 span row=1 green 0..4 __@f4b* Look here__
-- @f5 span row=1 gray 4..10 __@f5b=yellow Not here__
+- @f4 span row=1 green 0..4 __@f4b* Record these events__
+- @f5 span row=1 gray 4..10 __@f5b=yellow Not these__
 text @f6 Unless __@f6b* GAAP or a regulator requires it__
 --- @rev
 # Revised statements have __@ti2 two dates__
@@ -304,7 +304,7 @@ list plain
 - @r8 If the company is not an SEC filer, // it gives __@r8b* both dates__
 ```
 
-Last, a company can issue the same statements again. Maybe they go into a new filing. [f1] Say the year ended in December, [f2] the statements came out on March 1, [f3] and they come out again in September. [f4] For recognized events, [f4b] look here, up to the first time. [f5] After that, [ti1] don't record new events, [f5b] from the months in between, [f6] unless [f6b] GAAP or a regulator requires it. [rev] Statements that get revised count as issued again, too. [r7] That's when a company [r7b] fixes an error, or takes a new method back to old years. [r8] If it isn't an SEC filer, it gives [r8b] both dates: [ti2] how far it looked the first time, and how far it looked for the revised ones.
+Last, a company can issue the same statements again. Maybe they go into a new filing. [f1] Say the year ended in December, [f2] the statements came out on March 1, [f3] and they come out again in September. [f4] You still record events [f4b] from before the first time. [f5] After that, [ti1] don't record new events, [f5b] from the months in between, [f6] unless [f6b] GAAP or a regulator requires it. [rev] Statements that get revised count as issued again, too. [r7] That's when a company [r7b] fixes an error, or takes a new method back to old years. [r8] If it isn't an SEC filer, it gives [r8b] both dates: [ti2] how far it looked the first time, and how far it looked for the revised ones.
 
 ## The whole thing on one screen (recap)
 

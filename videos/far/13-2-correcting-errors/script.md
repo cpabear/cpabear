@@ -13,7 +13,7 @@ links: Accounting Changes and Error Corrections: the chapter, practice questions
 ```screen
 # An error: the statements were wrong __@ti1 from the start__
 [left 40]
-image covered-eyes 1:1 w=480
+image worried 1:1 w=480
 [right]
 list plain
 - @a1 Wrong __@a1b* on the day they were issued__
@@ -25,8 +25,8 @@ logo hertz
 [left 40]
 image smallcar 1:1 w=470
 [right]
-big @h1 It "restated its financial results"
-text @h2 for __@h2b=line 2012, 2013, and prior periods__
+big @h1 It "restated its financial results
+text @h2 for __@h2b=line 2012, 2013, and prior periods__"
 small SEC order against Hertz, December 31, 2018
 --- @old
 # The old income __@ti3 was too high__
@@ -226,9 +226,10 @@ journal January 1, Year 3
 - @q2 Cr __@q2b Accumulated depreciation__ | 20,000
 - @q3 Cr __@q3b Deferred income taxes__ | 7,500
 - @q4 Cr __@q4b Retained earnings__ | 22,500
+text @q5 Year 3 records __@q5b its own $10,000__
 ```
 
-Panda bought a machine that bends bamboo. [n1] It cost [n1b] $50,000 on the first day of Year 1, [n2] and it should last [n2b] five years. [n3] But somebody charged all of it to [n3b] repairs expense, [ti1] so it was never on the books as an asset. [n4] Two years later, someone notices. [cmp] [p1] Year 1 took $50,000 of expense, and it should've been $10,000, so income was [p1b] $40,000 too low. [p2] Year 2 took nothing, so its income was [p2b] $10,000 too high. [ti2] They go in two directions, [p3] and together, that's [p3b] $30,000 too low. [wor] So where does [ti4] the $50,000 belong now? [u1] Two years are used up, and that's [u1b] $20,000. [u2] The other [u2b] $30,000 is still an asset. And it's also the income that went missing. [u3] The tax on it is [u3b] $7,500, [u4] which leaves [u4b] $22,500 for retained earnings. [fix] Now put the machine back. [q1] Debit [q1b] the machine for its full cost. [q2] Credit [q2b] accumulated depreciation, because it should be [ti3] two years old by now. [q3] Credit [q3b] deferred taxes, because the tax return was right again. [q4] And credit [q4b] retained earnings, because past income was too low. From here on, Year 3 takes its own $10,000.
+Panda bought a machine that bends bamboo. [n1] It cost [n1b] $50,000 on the first day of Year 1, [n2] and it should last [n2b] five years. [n3] But somebody charged all of it to [n3b] repairs expense, [ti1] so it was never on the books as an asset. [n4] Two years later, someone notices. [cmp] [p1] Year 1 took $50,000 of expense, and it should've been $10,000, so income was [p1b] $40,000 too low. [p2] Year 2 took nothing, so its income was [p2b] $10,000 too high. [ti2] They go in two directions, [p3] and together, that's [p3b] $30,000 too low. [wor] So where does [ti4] the $50,000 belong now? [u1] Two years are used up, and that's [u1b] $20,000. [u2] The other [u2b] $30,000 is still an asset. And it's also the income that went missing. [u3] The tax on it is [u3b] $7,500, [u4] which leaves [u4b] $22,500 for retained earnings. [fix] Now put the machine back. [q1] Debit [q1b] the machine for its full cost. [q2] Credit [q2b] accumulated depreciation, because it should be [ti3] two years old by now. [q3] Credit [q3b] deferred taxes, because here, too, the tax return was right. [q4] And credit [q4b] retained earnings, because past income was too low. [q5] From here on, it's normal. Year 3 records [q5b] its own $10,000.
 
 ## A mistake that is found early (early)
 
@@ -286,7 +287,7 @@ buckets h=200
 small Macy's Form 8-K of December 11, 2024
 ```
 
-Here's a real one, with three years side by side. [v1] In [v1b] November 2024, Macy's found out that [v2] about [v2b] $151 million of [ti1] delivery expense was missing from its books. It went back about three years. [v3] One employee had, quote, "intentionally made [v3b] erroneous accounting accrual entries." So expenses were too low, and so was a liability. [rev] Look at how Macy's showed it. [ti2] Each year gets its own correction, net of tax. [x1] For fiscal 2021, net income went down by $11 million. [x2] For 2022, by $31 million. [x3] And 2023 went from [x3b] $105 million to [x3c] $45 million. [wrd] What do you call this? It depends on whether it's material. [x4] If the error is material to an old year, [x5] those statements are [x5b] restated. That's what we've been doing. [x6] If it isn't material to any one year, [x7] the company can correct the old years [x7b] in its next filings. [x8] Macy's decided that it was [x8b] this one, and called it [ti3] a revision.
+Here's a real one, with three years side by side. [v1] In [v1b] November 2024, Macy's found out that [v2] about [v2b] $151 million of [ti1] delivery expense was missing from its books. It went back about three years. [v3] It said that one employee had, quote, "intentionally made [v3b] erroneous accounting accrual entries." So expenses were too low, and so was a liability. [rev] Look at how Macy's showed it. [ti2] Each year gets its own correction, net of tax. [x1] For fiscal 2021, net income went down by $11 million. [x2] For 2022, by $31 million. [x3] And 2023 went from [x3b] $105 million to [x3c] $45 million. [wrd] What do you call this? It depends on whether it's material. [x4] If the error is material to an old year, [x5] those statements are [x5b] restated. That's what we've been doing. [x6] If it isn't material to any one year, [x7] the company can correct the old years [x7b] in its next filings. [x8] Macy's decided that it was [x8b] this one, and called it [ti3] a revision.
 
 ## What the note has to say (notes)
 

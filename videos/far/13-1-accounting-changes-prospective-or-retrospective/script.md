@@ -197,7 +197,7 @@ timeline 0..3 pad=0
 text @v5 Use the start of __@v5b* the earliest year shown__, __@v6=yellow* not the day of the change__
 ```
 
-Now the lumber. It goes from FIFO to weighted average, [ti1] from one accepted method to another. [q1] So it's a change in [q1b] accounting principle. [q2] A company can choose one only if the new method is [q2b] preferable. [q3] If a new standard requires the change, it follows [q3b] the steps in that standard. [wrl] Whirlpool [ti2] had to give its reasons. [r1] One was that FIFO, quote, "provides better [r1b] comparability with our peers." [inv] So go back. What would the lumber have cost under the new method? [ti3] Less. [i1] At the end of Year 1, [i1b] $20,000 less. [i2] At the end of Year 2, [i2b] $30,000 less. [spl] Now put each part in [ti4] the year it belongs to. [v2] The new report shows Year 2 next to Year 3. [v1] It doesn't show Year 1, so there's no income statement to change. [v3] That first [v3b] $20,000 goes into retained earnings, at the start of Year 2. [v4] The difference grew by [v4b] $10,000 during Year 2, so that goes into Year 2's cost of goods sold. [v5] The exam likes to test that first date. It's the start of [v5b] the earliest year in the report, [v6] not the day of the change.
+Now the lumber. It goes from FIFO to weighted average, [ti1] from one accepted method to another. [q1] So it's a change in [q1b] accounting principle. [q2] A company can choose one only if the new method is [q2b] preferable. [q3] If a new standard requires the change, the company follows [q3b] the steps in that standard. [wrl] Whirlpool [ti2] had to give its reasons. [r1] One was that FIFO, quote, "provides better [r1b] comparability with our peers." [inv] So go back. What would the lumber have cost under the new method? [ti3] Less. [i1] At the end of Year 1, [i1b] $20,000 less. [i2] At the end of Year 2, [i2b] $30,000 less. [spl] Now put each part in [ti4] the year it belongs to. [v2] The new report shows Year 2 next to Year 3. [v1] It doesn't show Year 1, so there's no income statement to change. [v3] That first [v3b] $20,000 goes into retained earnings, at the start of Year 2. [v4] The difference grew by [v4b] $10,000 during Year 2, so that goes into Year 2's cost of goods sold. [v5] The exam likes to test that first date. It's the start of [v5b] the earliest year in the report, [v6] not the day of the change.
 
 ## Into the statements (show)
 
@@ -216,7 +216,7 @@ statement Grizzly Inc. ;; Year 2 | First reported | Restated
 - @u2 __@u2+0.2 Income tax expense__ | (20,000) | (17,500)
 - @u3 (double) __@u3b Net income__ | $60,000 | ((@u3c $52,500))
 - @u4 __@u4b Retained earnings, January 1__ | $400,000 | ((@u4c $385,000))
-- @u5 (total) Retained earnings, December 31 | $460,000 | ((@u5c $437,500))
+- @u5 (total) Retained earnings, December 31 | ((@u5d=black $460,000)) | ((@u5c $437,500))
 --- @jou
 # One entry brings __@ti3 the books__ up to date
 journal January 1, Year 3
@@ -230,10 +230,11 @@ logo whirlpool
 stack max=114 Inventory: $114 million higher
 - @y1 gray 28 __@y1b $28 million__ ;; Deferred income taxes
 - @y2 green 86 __@y2b $86 million__ ;; Into retained earnings
+text @y3 From the years __@y3b before 2019__
 small At December 31, 2020. Whirlpool's Form 10-Q for the first quarter of 2021.
 ```
 
-Both amounts are [ti1] net of tax. [t1] At 25%, [t1b] $5,000 of the first part is tax, [t2] so [t2b] $15,000 comes out of retained earnings. [t3] Take the tax out of the second part, too, [t4] and Year 2's net income drops by [t4b] $7,500. [sta] So this is Year 2 [ti2] as if Grizzly had always used weighted average. [u1] [u1b] Income before taxes is $10,000 lower. [u2] The tax expense is lower, too, [u3] and [u3b] net income goes from $60,000 to [u3c] $52,500. [u4] And [u4b] retained earnings start the year at [u4c] $385,000, not $400,000. [u5] So they end it at [u5c] $437,500, which is $22,500 less. [jou] That's also what [ti3] the books need on January 1, Year 3. [x1] Debit [x1b] retained earnings for the $22,500, because it's all from past years. [x2] Debit [x2b] deferred taxes for the tax, [x3] and credit [x3b] inventory for the $30,000. [x4] None of it [x4b] goes in Year 3's income. [wh2] Whirlpool [ti4] did the same math, going up. Its inventory rose by $114 million. [y1] Of that, [y1b] $28 million was tax, [y2] and about [y2b] $86 million went into retained earnings. It came from the years before 2019.
+Both amounts are [ti1] net of tax. [t1] At 25%, [t1b] $5,000 of the first part is tax, [t2] so [t2b] $15,000 comes out of retained earnings. [t3] Take the tax out of the second part, too, [t4] and Year 2's net income drops by [t4b] $7,500. [sta] So this is Year 2 [ti2] as if Grizzly had always used weighted average. [u1] [u1b] Income before taxes is $10,000 lower. [u2] The tax expense is lower, too, [u3] and [u3b] net income goes from $60,000 to [u3c] $52,500. [u4] And [u4b] retained earnings start the year at [u4c] $385,000, not $400,000. [u5] So they end it at [u5c] $437,500, not [u5d] $460,000. That's $22,500 less. [jou] That's also what [ti3] the books need on January 1, Year 3. [x1] Debit [x1b] retained earnings for the $22,500, because it's all from past years. [x2] Debit [x2b] deferred taxes for the tax, [x3] and credit [x3b] inventory for the $30,000. [x4] None of it [x4b] goes in Year 3's income. [wh2] Whirlpool [ti4] did the same math, going up. Its inventory rose by $114 million. [y1] Of that, [y1b] $28 million was tax, [y2] and about [y2b] $86 million went into retained earnings. [y3] It came from the years [y3b] before 2019.
 
 ## When you can't go back (limits)
 
