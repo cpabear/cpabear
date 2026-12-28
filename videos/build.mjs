@@ -879,8 +879,15 @@ const BLOCKS = {
     // <arrow x="150" y="26" width="1418" class="green" data-at="fwd" text="Tracing goes forward" />, a band shaped like an
     // arrow, which grows from its start to its tip at its cue. way="back" points it to the left, and x is its left end.
     // size="44" sets the size of its words, and what follows ;; in them is in regular weight.
+    // <pointer from="1420 20" to="1526 62" class="green" data-at="e3+0.4" bend="-0.3" />, the pen's arrow from some words
+    // to what they are about, in its color: green, gray, or dark.
     const marked = raw.replace(/<text\b([^>]*?) (ring|hl|line)="([a-z]\w*)([+-][\d.]+)?(?:=([a-z]+))?(\*)?"/gi, (_, attrs, how, cue, offset, style, stay) => `${stroke(style ?? { ring: "circle", hl: "highlight", line: "line" }[how], seconds(cue, offset), { svg: true, stay: Boolean(stay) || how === "line" })}<text${attrs}`);
-    const drawn = marked.replace(/<(bar|column)\b([^>]*?)\/>/g, (_, tag, attrs) => {
+    const pointed = marked.replace(/<pointer\b([^>]*?)\/>/g, (_, attrs) => {
+      const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]])), [from, to] = [a.from, a.to].map((point) => (point ?? "").split(/[ ,]+/).map(Number)), color = a.class ?? "green", cue = /^(\w+?)([+-][\d.]+)?$/.exec(a["data-at"] ?? "");
+      if (!cue || ![from, to].every((point) => point.length === 2 && point.every(Number.isFinite)) || !HUES[color]) return fail(`${scene.id}: a pointer needs from="x y", to="x y", data-at, and green, gray, or dark for its class`), "";
+      return stroke("circle", seconds(cue[1], cue[2]), { svg: true, stay: true, shape: "arrow", color: HUES[color], seed: `${scene.id}${a.from}`, at: [from, to], bend: Number(a.bend ?? 0.2) });
+    });
+    const drawn = pointed.replace(/<(bar|column)\b([^>]*?)\/>/g, (_, tag, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
       const [x, y, w, tall, color] = [+a.x, +a.y, +a.width, +(a.height ?? TALL), a.class ?? "gray"];
       if (![x, y, w, tall].every(Number.isFinite)) return fail(`${scene.id}: a ${tag} needs x, y, and width${tag === "column" ? ", and height" : ""}`), "";

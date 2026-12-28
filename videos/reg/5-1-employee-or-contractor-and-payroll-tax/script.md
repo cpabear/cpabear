@@ -46,23 +46,29 @@ list plain
 - @just We will follow just __@just+0.6 $100__ of it
 --- @e1
 # What happens to $100 of Mia's pay?
-svg h=644
+svg h=640
 <g data-at="e1"><text x="0" y="32" font-weight="500" hl="n1">As an employee</text></g>
-<g data-at="e1" data-fx="sweep"><bar x="0" y="62" width="1320" class="gray" /></g>
-<g data-at="e1+0.4"><text x="0" y="190">$92.35</text><text class="ax" x="0" y="247">Left, before income tax</text></g>
-<g data-at="e2" data-fx="fade"><bar x="1337" y="62" width="107" class="dark" /></g>
-<g data-at="e2+0.3"><text x="1445" y="190" text-anchor="end" ring="p1">$7.65</text><text class="ax" x="1445" y="247" text-anchor="end">Taken from Mia's pay</text></g>
-<g data-at="ssm"><text x="1178" y="190" text-anchor="end">Social Security and Medicare</text></g><g data-at="fica"><text x="1290" y="190" text-anchor="end" hl="fica+0.5">(FICA)</text></g>
-<g data-at="fica+0.3"><text class="ax" x="1445" y="304" text-anchor="end">FICA is the Federal Insurance Contributions Act</text></g>
-<g data-at="e3" data-fx="fade"><bar x="1473" y="62" width="107" class="green" /></g>
-<g data-at="e3+0.3"><text x="1580" y="32" text-anchor="end" hl="p2">Grizzly Inc. adds $7.65</text></g>
-<g data-at="c1"><text x="0" y="416" font-weight="500" hl="n2">As a contractor</text></g>
-<g data-at="c1" data-fx="sweep"><bar x="0" y="446" width="1224" class="gray" /></g>
-<g data-at="c1+0.4"><text x="0" y="574">$85.87</text><text class="ax" x="0" y="631">Left, before income tax</text></g>
-<g data-at="c2" data-fx="fade"><bar x="1241" y="446" width="203" class="dark" /></g>
-<g data-at="c2+0.3"><text x="1445" y="574" text-anchor="end" ring="p4">$14.13</text><text class="ax" x="1445" y="631" text-anchor="end">Mia pays both halves</text></g>
-<g data-at="setax"><text x="1270" y="574" text-anchor="end" hl="setax+0.3">Self-employment tax</text></g>
-<g data-at="c3"><text x="1580" y="416" text-anchor="end" hl="p3">Grizzly Inc. adds $0</text></g>
+<g data-at="e1" data-fx="sweep"><bar x="0" y="74" width="1320" class="gray" /></g>
+<g data-at="e1+0.4"><text x="0" y="212">Mia keeps $92.35</text><text class="ax" x="0" y="264">Before income tax</text></g>
+<pointer from="318 200" to="420 162" class="gray" data-at="e1+0.6" bend="0.24" />
+<g data-at="e2" data-fx="fade"><bar x="1337" y="74" width="107" class="dark" /></g>
+<g data-at="e2+0.3"><text x="1270" y="212" text-anchor="end" hl="p1">Mia pays $7.65</text></g>
+<pointer from="1290 200" to="1391 162" class="dark" data-at="e2+0.5" bend="0.24" />
+<g data-at="ssm"><text class="ax" x="1157" y="264" text-anchor="end">For Social Security and Medicare</text></g><g data-at="fica"><text class="ax" x="1270" y="264" text-anchor="end" hl="fica+0.5">(FICA)</text></g>
+<g data-at="e3" data-fx="fade"><bar x="1473" y="74" width="107" class="green" /></g>
+<g data-at="e3+0.3"><text x="1400" y="32" text-anchor="end" hl="p2">Grizzly Inc. adds $7.65</text></g>
+<pointer from="1424 20" to="1527 62" class="green" data-at="e3+0.5" bend="-0.3" />
+<g data-at="c1"><text x="0" y="400" font-weight="500" hl="n2">As a contractor</text></g>
+<g data-at="c1" data-fx="sweep"><bar x="0" y="442" width="1224" class="gray" /></g>
+<g data-at="c1+0.4"><text x="0" y="580">Mia keeps $85.87</text><text class="ax" x="0" y="632">Before income tax</text></g>
+<pointer from="318 568" to="420 530" class="gray" data-at="c1+0.6" bend="0.24" />
+<g data-at="c3" data-fx="fade"><bar x="1473" y="442" width="107" class="hatch" /></g>
+<g data-at="c3+0.3"><text x="1400" y="400" text-anchor="end" hl="p3">Grizzly Inc. adds $0</text></g>
+<pointer from="1424 388" to="1527 430" class="gray" data-at="c3+0.5" bend="-0.3" />
+<g data-at="c2" data-fx="fade"><bar x="1241" y="442" width="203" class="dark" /></g>
+<g data-at="c2+0.3"><text x="1222" y="580" text-anchor="end" hl="p4">Mia pays $14.13</text></g>
+<pointer from="1242 568" to="1343 530" class="dark" data-at="c2+0.5" bend="0.24" />
+<g data-at="setax"><text class="ax" x="1222" y="632" text-anchor="end" hl="setax+0.3">Both halves, as self-employment tax</text></g>
 --- @half
 # The rate is __@r15 15.3%__, but not on all of it
 stack @h1 max=100 The __@whl $100__ that Mia earns
