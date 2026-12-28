@@ -730,7 +730,9 @@ const BLOCKS = {
   // Questions with a yes or a no, in order. "stairs" goes down a step for each yes, and "fork" is a line that goes on for each
   // yes, with a branch for each no. Both take the lines of a flow: - @q1 Is it probable? | @n1 No > Disclose it   and at the
   // end   - @fin (end) Accrue it. (no) in front of a question says that the story leaves there, so nothing past it lights up.
-  stairs: (args, items, t, width) => {
+  // Stairs take a last line   - @sep (note) Reported separately   which the pen writes over the last step, with an arrow down to it.
+  stairs: (args, all, t, width) => {
+    const items = all.filter((item) => !item.flags.note), notes = all.filter((item) => item.flags.note);
     const { steps, left } = asks(items, t), n = steps.length, gap = 6, w = (width - gap * (n - 1)) / n, L = 45, DISC = 62, IN = 50, FADE = 180, FLOOR = 96;
     const rise = Number(options(args)[0].rise ?? (n > 3 ? 124 : 150));
     const room = (i) => w - (i ? IN : 0) - 12, lines = (s, i) => s.words.split(/\s*;;\s*/).reduce((sum, part) => sum + linesIn(part, room(i)), 0);
@@ -739,11 +741,15 @@ const BLOCKS = {
     const drop = (yes) => `<svg width="24" height="${rise}"><path d="M12 5V${rise - 16}M3 ${rise - 25}L12 ${rise - 16}L21 ${rise - 25}" /><text x="12" y="${rise / 2 + 7}">${yes}</text></svg>`; // from the end of one step to the start of the next
     return `<div class="stairs" style="width:${px(width)};height:${px(tall)}">${steps.map((s, i) => {
       const x = i * (w + gap), y = top + i * rise, lit = i <= left, at = `left:${px(x)};top:${px(y)};width:${px(w)};height:${s.end ? FLOOR : FADE}px`;
+      const said = notes.map((note) => { // over the words of the last step, and lined up with them
+        const rows = note.rest.split(" // "), over = y - 10 - lines(s, i) * L, x1 = x + IN;
+        return `<svg class="noted" width="${px(width)}" height="${px(tall)}">${stroke("circle", note.time ?? s.time + 1, { svg: true, stay: true, shape: "arrow", seed: note.rest, at: [[x1 + 132, over - 104], [x1 + 104, over - 8]], bend: -0.2 })}<g${fx(note.time ?? s.time + 1, "fade")}>${rows.map((row, r) => `<text x="${x1}" y="${over - 126 - (rows.length - 1 - r) * L}">${escape(row)}</text>`).join("")}</g></svg>`;
+      });
       return `<div class="tread" style="${at};background:${fill("var(--ahead)", "#f1f3f5")}"></div>`
         + (lit ? `<div class="tread" data-hide="1" style="${at};background:${fill(EDGE[s.end ? "green" : "gray"], s.end ? BODY.green : "#e1e4e8")}"${fx(s.time, "sweep", 0.8)}></div>` : "")
         + `<div class="ask" style="left:${px(x + (i ? IN : 0))};bottom:${px(tall - y + 10)};width:${px(room(i))}">${s.end ? "" : numbered(i, lit && s.time)}${askedWords(s, lit)}</div>`
         + (s.no ? `<div class="no" style="left:${px(x + 22)};top:${px(y + 20)};width:${px(w - 80)}"${fx(s.when)}>${s.no}: ${pair(s.result.rest, { bold: false })}</div>` : "")
-        + (s.end ? "" : [["", 0], ...(i < left ? [[" on", 1]] : [])].map(([on, goes]) => `<div class="yes${on}"${goes ? ' aria-hidden="true" data-hide="1"' : ""} style="left:${px(x + w + gap / 2 - 50)};top:${px(y)};height:${px(rise)}"${goes ? fx(steps[i + 1].time - 0.25, "bob") : ""}>${drop(s.yes)}</div>`).join(""));
+        + (s.end ? said.join("") : [["", 0], ...(i < left ? [[" on", 1]] : [])].map(([on, goes]) => `<div class="yes${on}"${goes ? ' aria-hidden="true" data-hide="1"' : ""} style="left:${px(x + w + gap / 2 - 50)};top:${px(y)};height:${px(rise)}"${goes ? fx(steps[i + 1].time - 0.25, "bob") : ""}>${drop(s.yes)}</div>`).join(""));
     }).join("")}</div>`;
   },
   fork: (args, items, t, width) => {

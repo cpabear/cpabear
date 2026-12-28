@@ -99,9 +99,10 @@ stairs
 - @q2 Is selling it // a strategic shift? | @q2+1.2 No > Continuing
 - @q3 By year-end, sold // or held for sale? | @q3+1.2 No > Continuing, and a note
 - @fn (end) Discontinued // operations
+- @sep (note) Reported separately
 ```
 
-You can't call something a discontinued operation just because it's losing money. Three questions decide it. [q1] First, is it [q1c] a component? [comp] That means you can clearly tell [opr] its operations and [cfl] its cash flows apart from the rest of the company. [q2] Second, is getting rid of it [q2c] a strategic shift, with a major effect on the company? [shift] Think of [line] a whole line of business, [region] a whole region, or [equity] a big investment under the equity method. [q3] And third, [q3y] by the end of the year, has it been sold, or does it meet the tests for [q3c] held for sale? [six] There are six of those tests. In short, [t1] management has committed to a plan, [t2] the business is ready to sell and [t3] is being marketed at a fair price, and [t4] a sale within a year is [more] probable. [fn] If you get three yeses, it's reported separately.
+You can't call something a discontinued operation just because it's losing money. Three questions decide it. [q1] First, is it [q1c] a component? [comp] That means you can clearly tell [opr] its operations and [cfl] its cash flows apart from the rest of the company. [q2] Second, is getting rid of it [q2c] a strategic shift, with a major effect on the company? [shift] Think of [line] a whole line of business, [region] a whole region, or [equity] a big investment under the equity method. [q3] And third, [q3y] by the end of the year, has it been sold, or does it meet the tests for [q3c] held for sale? [six] There are six of those tests. In short, [t1] management has committed to a plan, [t2] the business is ready to sell and [t3] is being marketed at a fair price, and [t4] a sale within a year is [more] probable. [fn] If you get three yeses, [sep] it's reported separately.
 
 ## Where real companies drew the line (real)
 
