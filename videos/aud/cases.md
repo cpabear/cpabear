@@ -693,7 +693,7 @@ Koss, from 5.4, is a third one if a script wants to look back. The SEC said that
 - What it shows: An application control that was there and still didn't work. The screen warned but gave no amount, and its normal setting was to pay. And three people who share the same wrong idea are one check, not three. A limit check, or a total compared with what was expected ($7.8 million), would have stopped it.
 - Figures: $7.8 million of interest meant to go out; about $894 million of principal sent by mistake. That's more than 100 times as much (ours).
 - Quote, exact: "Account used is Wire Account and Funds will be sent out of the bank. Do you want to continue?"
-- For the slide's source line: In re Citibank August 11, 2020 Wire Transfers, federal court in New York, February 16, 2021
+- For the slide's source line: In re Citibank August 11, 2020 Wire Transfers, federal appeals court in New York, September 8, 2022 (it retells every fact used here, and it threw out the ruling of February 16, 2021)
 - Careful: The $894 million was the bank's own money, not Revlon's. In 2021, the court let the lenders keep what they hadn't given back, about $500 million. In September 2022, an appeals court threw that ruling out. So if you tell the ending, tell the second one, or stop at the mistake. Name none of the three people. That a limit check would have stopped it is ours; the court doesn't say so. The boxes were named "FRONT", "FUND", and "PRINCIPAL"; only "PRINCIPAL" was set. Say "Citibank".
 - Source: https://www.nysd.uscourts.gov/sites/default/files/2021-02/20cv6539%20Citibank%20Opinion.pdf (opened, yes; pages 10 to 15); the appeal: https://www.govinfo.gov/content/pkg/USCOURTS-ca2-21-00487/pdf/USCOURTS-ca2-21-00487-0.pdf (opened, yes)
 
