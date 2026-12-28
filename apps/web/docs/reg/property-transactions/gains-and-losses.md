@@ -173,6 +173,8 @@ A **digital asset** is a digital representation of value recorded on a cryptogra
 - **Exchange** one digital asset for another
 - **Use** a digital asset to pay for goods or services
 
+The third one is easy to miss. In May 2010, a member of an online bitcoin forum offered 10,000 bitcoins for a couple of large pizzas, and soon [reported that the trade was done](https://bitcointalk.org/index.php?topic=137.0). Under today's rule, a trade like that is a sale of the coins: the buyer's gain or loss is what the pizzas are worth, less what the coins cost.
+
 Buying a digital asset with dollars, simply holding it, and moving it between one's own wallets or accounts are **not** taxable events. Exchanges of digital assets do not qualify for like-kind treatment, because §1031 applies only to real property. Digital assets received as **payment** for services or as mining or staking rewards are ordinary income at their FMV when received; that amount becomes their basis.
 
 **Reporting.** Brokers, such as custodial trading platforms, report sales of digital assets on **Form 1099-DA**. They report **gross proceeds** for sales on or after January 1, 2025, and also report **basis** for sales on or after January 1, 2026 of assets acquired in the account on or after that date. The taxpayer reports each sale on **Form 8949**, which has separate boxes for digital asset transactions (whether or not a Form 1099-DA was received), and carries the totals to **Schedule D**. Form 1040 also asks every filer whether they received or disposed of any digital asset during the year.
@@ -254,6 +256,17 @@ Because long-term gains are taxed at different rates, an individual cannot simpl
 >
 > The \$50,000 short-term loss first offsets the entire \$40,000 collectibles gain, which would otherwise be taxed at up to 28%. The remaining \$10,000 offsets the long-term gain, leaving \$25,000 - \$10,000 = \$15,000. The taxpayer reports a **net long-term capital gain of \$15,000**, taxed at the 0%, 15%, or 20% rate.
 
+```drawing
+# The loss cancels the gain with the highest rate first
+text: A bar of $65,000 of long-term gains. The $50,000 short-term loss cancels all $40,000 of the gain on the guitars, which would be taxed at up to 28%, and then $10,000 of the gain on the funds. The last $15,000 of the gain on the funds is taxed at 0%, 15%, or 20%.
+slide: reg/6.6/rates/3
+stack max=65000 The long-term gains: $65,000
+- (hatch) 40000 $40,000 ;; Guitars, up to 28%
+- (hatch) 10000 $10,000 ;; Funds
+- green 15000 $15,000 ;; Funds, up to 20%
+small Dotted: canceled by the loss. Green: taxed
+```
+
 :::caution[Common Pitfall]
 
 Do not apply the \$3,000 loss deduction until all netting is finished, and do not offset the 0/15/20% group before the 28% group. A net short-term loss always absorbs the most heavily taxed gains first.
@@ -289,6 +302,8 @@ Netting within each group gives a net short-term gain of \$8,000, a 28% group ga
 ### The \$3,000 Loss Limit and Carryforwards {/* #the-3000-loss-limit-and-carryforwards */}
 
 If losses exceed gains after netting, an individual may deduct up to **\$3,000** of the net capital loss against ordinary income each year (**\$1,500** if married filing separately). This amount is fixed by statute. Any unused loss carries forward **indefinitely** and keeps its character as short-term or long-term.
+
+The \$3,000 has not moved since 1978. The [Tax Reform Act of 1976](https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg1520.pdf) raised the limit from \$1,000 to \$2,000 for 1977 and to \$3,000 for every year after that. In November 2026, [consumer prices](https://fred.stlouisfed.org/series/CPIAUCSL) were about five times their average for 1978, so \$3,000 bought about a fifth of what it had then. A large loss can take a very long time to use: an investor with a \$60,000 net loss and no later gains needs 20 years to deduct all of it.
 
 > **Example:** Jamie has \$2,000 of short-term capital gain and \$12,000 of long-term capital loss. Her net capital loss is \$10,000, all long-term. She deducts \$3,000 against ordinary income this year and carries forward a \$7,000 long-term capital loss.
 
@@ -326,6 +341,17 @@ The rule is that the \$3,000 deduction comes out of the **net short-term capital
 
 > **Example:** Avery has a net short-term capital loss of \$2,000 and a net long-term capital loss of \$7,000, a net capital loss of \$9,000. The \$3,000 deduction uses all \$2,000 of the short-term loss and \$1,000 of the long-term loss. Avery carries forward a \$6,000 long-term capital loss and no short-term loss.
 
+```drawing
+# The $3,000 uses up the short-term loss first
+text: Two bars. All $2,000 of Avery's net short-term loss is deducted. Of the $7,000 net long-term loss, $1,000 is deducted, and $6,000 is carried forward and stays long-term.
+slide: reg/6.6/second/2
+stack max=7000 Net short-term loss: $2,000
+- green 2000 $2,000 ;; Deducted first
+stack max=7000 Net long-term loss: $7,000
+- green 1000 $1,000 ;; Deducted
+- (hatch) 6000 $6,000 ;; Carried forward, still long-term
+```
+
 <MultipleChoice id="MCQ-REG-00297">
 
 Quinn, who is single, has the following capital gains and losses for the current year and no carryforwards from earlier years:
@@ -361,6 +387,20 @@ C corporations follow different rules: their capital gains get no preferential r
 When stock or a bond held as a capital asset becomes **wholly worthless**, nothing is sold, but §165(g) treats the security as sold for \$0 on the **last day of the tax year** in which it became worthless. The loss is a capital loss, and that deemed sale date, not the day the company failed, ends the holding period, so it can make the loss long-term. A security that has only fallen in value gives no deduction until it is sold or becomes wholly worthless.
 
 > **Example:** Nina paid \$10,000 for Grizzly Inc. bonds on September 1, 2025. In May 2026, Grizzly is liquidated and the bonds become worthless. They are treated as sold on December 31, 2026, so Nina has a \$10,000 long-term capital loss.
+
+```drawing
+# December 31 ends the holding period, not the day the company failed
+text: A timeline. Nina buys the bonds on September 1, 2025. Grizzly is liquidated in May 2026, about 8 months later. The bonds count as sold for $0 on December 31, 2026, 16 months after she bought them, so the loss is long-term.
+slide: reg/6.6/nosale/4
+timeline 0..18 pad=0
+- 2 September 1 ;; Nina buys
+- 10.4 May ;; The bonds are worthless
+- 18 December 31 ;; Counts as sold, for $0
+- span gray row=2 2..10.4 About 8 months
+- span green 2..18 16 months: long-term
+- year gray 0..6 2025
+- year gray 6..18 2026
+```
 
 **Section 1244** makes an exception for losses on small business stock. An individual who bought stock **directly from** a small business corporation, for money or property, may treat a loss on selling the stock, or on its becoming worthless, as an **ordinary loss** of up to **\$50,000** a year (**\$100,000** on a joint return). Any loss above that amount is a capital loss. The corporation qualifies if it received no more than \$1 million for its stock and most of its receipts come from an active business rather than from rents, royalties, dividends, and interest. Only the original owner gets the ordinary loss, so stock bought from another shareholder or on an exchange does not qualify, and neither does stock received for services.
 
@@ -406,7 +446,24 @@ Leo's loss is \$150,000 - \$20,000 = \$130,000. Because he bought the stock dire
 
 An individual who sells a **principal residence** may exclude up to **\$250,000** of gain (**\$500,000** on a joint return) if the taxpayer **owned** the home and **used** it as a principal residence for at least **2 of the 5 years** before the sale. The two years of ownership and use need not be the same years or consecutive. For the \$500,000 joint exclusion, either spouse may meet the ownership test, but both must meet the use test. The exclusion is available only once every **2 years**.
 
+A tenant who lives in a house for 2 years, then buys it, moves out, and sells it 2 years later passes both tests, even though the years of use came before the years of ownership.
+
+```drawing
+# The two years can be different years
+text: A timeline of the 5 years before the sale. The seller lives in the house as a tenant for 2 of them, from the end of year 1 to the end of year 3, then buys it, moves out, and owns it for the last 2.
+slide: reg/6.7/tests/4
+timeline 0..5 pad=110
+- 0 5 years before
+- 1 Rents it ;; Moves in
+- 3 Buys it ;; Moves out
+- 5 Sells it
+- span green 1..3 Lived there: 2 years
+- span gray 3..5 Owned it: 2 years
+```
+
 > **Example:** Alex and Morgan, who file jointly, bought their home 7 years ago for \$350,000 and have lived in it ever since. They sell it for \$900,000, realizing a \$550,000 gain. They exclude **\$500,000** and report a **\$50,000** long-term capital gain.
+
+The \$250,000 and \$500,000 limits have been the same since [Congress set them in 1997](https://www.law.cornell.edu/uscode/text/26/121). In May of that year, the [median price of a new house](https://fred.stlouisfed.org/series/MSPNHSUS) was \$141,000. In November 2026, it was [about \$412,000](https://www.census.gov/construction/nrs/pdf/newressales_202611.pdf). The limits apply to the gain and not to the price, but as prices rise and the limits stay put, more owners who have been in one home for a long time have a gain that the exclusion does not cover.
 
 A taxpayer who fails the 2-year tests because of a **change in place of employment**, **health**, or **unforeseen circumstances** may claim a **partial exclusion**:
 
@@ -462,6 +519,18 @@ Time after the owner moves out does not count if it falls within the 5 years bef
 
 > **Example:** Hana and Theo, who file jointly, bought a beach house on January 1, 2019, and used it as a vacation home through 2022. They moved in on January 1, 2023, and sold it on December 31, 2026, at a \$400,000 gain. Four of their 8 years of ownership were nonqualified use, so 4/8 × \$400,000 = \$200,000 of the gain is taxed. They exclude the other \$200,000.
 
+```drawing
+# The years before it was their home are taxed
+text: A timeline of the 8 years that Hana and Theo owned the house. For the first 4, from January 2019, it was a vacation home. From January 2023 until the sale in December 2026, it was their home. So 4 of 8 years, or half of the gain, is taxed.
+slide: reg/6.7/before/2
+timeline 0..8 pad=110
+- 0 January 2019 ;; They buy it
+- 4 January 2023 ;; They move in
+- 8 December 2026 ;; They sell it
+- span dark 0..4 Vacations: 4 years
+- span green 4..8 Their home: 4 years
+```
+
 <MultipleChoice id="MCQ-REG-00302">
 
 Logan, who is single, bought a home in 2020 and has lived in it as his principal residence ever since. From 2021 through 2025, he used a bedroom, 10% of the home's floor space, exclusively and regularly as the office for his consulting business and claimed \$20,000 of depreciation on it. In 2026, he sells the home. His realized gain, computed with a basis reduced by the depreciation, is \$150,000. He has never excluded gain on the sale of another home. What amount of gain must Logan recognize on the sale?
@@ -512,6 +581,18 @@ A **wash sale** occurs when a taxpayer sells stock or securities at a loss and b
 > - Her basis in the new shares is \$4,500 + \$3,000 = **\$7,500**.
 > - Her holding period for the new shares includes the time she held the old ones.
 
+```drawing
+# The window is 30 days on each side
+text: A timeline from October 11 to December 10. Sarah sells on November 10 and buys on November 25, inside the 30 days before and after the sale.
+slide: reg/6.4/window/3
+timeline 0..60 pad=120
+- 0 October 11
+- 30 November 10 ;; She sells
+- 45 November 25 ;; She buys
+- 60 December 10
+- span green 0..60 Buy in here, and the loss is disallowed
+```
+
 <MultipleChoice id="MCQ-REG-00304">
 
 Morgan had the following stock transactions in the current year. Morgan bought the Polar shares he sold on November 10 several years ago.
@@ -548,12 +629,66 @@ A loss on a sale or exchange between **related parties** is disallowed. Related 
 - An individual and a corporation in which the individual owns, directly or indirectly, more than 50% of the stock
 - Other relationships listed in §267(b), such as a trust's grantor and its fiduciary
 
+```drawing
+# Up, down, and to the side, but no farther
+text: A family tree around the seller. In green, the seller's related parties: parents and grandparents, brothers and sisters, a spouse, and children and grandchildren. In gray, the relatives who do not count: aunts and uncles, nieces and nephews, and in-laws.
+slide: reg/6.8/family/2
+svg h=460
+<path d="M960 104V205M960 285V390M600 285V390M1010 245H1240M1335 245H1570M600 205V155H960M355 60H915" fill="none" stroke="var(--line)" stroke-width="4" />
+<g><icon name="user" x="960" y="217" size="56" /><text x="916" y="259" text-anchor="end" font-weight="500">The seller</text></g>
+<g><icon name="users" x="960" y="32" size="56" class="green" /><text x="1020" y="74">Parents, grandparents</text></g>
+<g><icon name="users" x="960" y="402" size="56" class="green" /><text x="1020" y="444">Children, grandchildren</text></g>
+<g><icon name="user" x="600" y="217" size="56" class="green" /><text x="560" y="259" text-anchor="end">Brothers, sisters</text></g>
+<g><icon name="user" x="1288" y="217" size="56" class="green" /><text x="1288" y="325" text-anchor="middle">Spouse</text></g>
+<g><icon name="user" x="1620" y="217" size="56" class="gray" /><text class="ax" x="1620" y="325" text-anchor="middle">In-laws</text></g>
+<g><icon name="user" x="310" y="32" size="56" class="gray" /><text class="ax" x="270" y="74" text-anchor="end">Aunts, uncles</text></g>
+<g><icon name="user" x="600" y="402" size="56" class="gray" /><text class="ax" x="560" y="444" text-anchor="end">Nieces, nephews</text></g>
+small Green: a related party. Gray: not one
+[phone]
+svg w=820 h=615
+<path d="M480 100V228M480 310V445M140 408V445M522 270H695M140 226V165H480" fill="none" stroke="var(--line)" stroke-width="4" />
+<g><icon name="users" x="480" y="28" size="56" class="green" /><text x="524" y="56">Parents,</text><text x="524" y="100">grandparents</text></g>
+<g><icon name="user" x="480" y="242" size="56" /><text x="436" y="284" text-anchor="end" font-weight="500">The seller</text></g>
+<g><icon name="user" x="140" y="242" size="56" class="green" /><text x="0" y="345" class="clear">Brothers,</text><text x="0" y="389" class="clear">sisters</text></g>
+<g><icon name="user" x="740" y="242" size="56" class="green" /><text x="740" y="345" text-anchor="middle">Spouse</text></g>
+<g><icon name="users" x="480" y="457" size="56" class="green" /><text x="524" y="485">Children,</text><text x="524" y="529">grandchildren</text></g>
+<g><icon name="user" x="140" y="457" size="56" class="gray" /><text class="ax" x="0" y="560">Nieces,</text><text class="ax" x="0" y="604">nephews</text></g>
+small Green: a related party. Gray: not one. Aunts, uncles, cousins, and in-laws are not, either
+```
+
+The rule holds even when the two family members never deal with each other. In 1940 and 1941, a man who managed his wife's investments as well as his own told his broker, several times, to sell a stock for one of them and, at the same time, to buy the same number of its shares for the other. Both orders went through the stock exchange, at the market price, so the shares were sold to strangers and bought from strangers. In [*McWilliams v. Commissioner*](https://static.case.law/us/331/html/0694-01.html) (1947), the Supreme Court disallowed the losses. It called the rule "an absolute prohibition," and the exchange in the middle made no difference.
+
 The buyer takes a cost basis. If the buyer later sells to an unrelated party at a **gain**, the buyer may use the seller's disallowed loss to reduce that gain, but not below zero. The disallowed loss never creates or increases a loss for the buyer.
 
 > **Example:** Marcus sells land to his daughter Priya for \$60,000. His adjusted basis was \$80,000, so he has a \$20,000 loss, which is **disallowed**.
 >
 > - If Priya later sells the land to an unrelated buyer for \$90,000, her realized gain is \$30,000. She offsets it with Marcus's \$20,000 disallowed loss and reports a **\$10,000 gain**.
 > - If she sells for \$65,000 instead, her \$5,000 gain is offset by \$5,000 of the disallowed loss, so she reports **no gain**. The other \$15,000 is lost permanently.
+
+```drawing
+# Priya's result depends on two numbers
+text: A line of prices in three zones. Below $60,000, what Priya paid, she has a loss of her own. Between $60,000 and $80,000, her father's basis, she has no gain or loss, as at $65,000. Above $80,000, she has a gain: at $90,000, a gain of $10,000.
+slide: reg/6.8/prices/4
+svg h=465
+<g><text x="900" y="36" text-anchor="middle" font-weight="500">$65,000</text></g><pointer from="900 62" to="900 128" class="gray" bend="0" />
+<g><text x="1510" y="36" text-anchor="middle" font-weight="500">$90,000</text></g><pointer from="1510 62" to="1510 128" class="green" bend="0" />
+<bar x="0" y="150" width="580" class="dark" /><bar x="634" y="150" width="532" class="hatch" /><bar x="1220" y="150" width="580" class="green" />
+<g><text x="607" y="282" text-anchor="middle" font-weight="500">$60,000</text><text class="ax" x="607" y="334" text-anchor="middle">Priya paid</text></g>
+<g><text x="1193" y="282" text-anchor="middle" font-weight="500">$80,000</text><text class="ax" x="1193" y="334" text-anchor="middle">Marcus's basis</text></g>
+<g><text x="0" y="450" font-weight="500">Only her own loss</text></g>
+<g><text x="634" y="450" font-weight="500">No gain, no loss</text></g>
+<g><text x="1220" y="450" font-weight="500">A $10,000 gain</text></g>
+[phone]
+svg w=820 h=460
+<g><text x="410" y="36" text-anchor="middle" font-weight="500">$65,000</text></g><pointer from="410 62" to="410 128" class="gray" bend="0" />
+<g><text x="700" y="36" text-anchor="middle" font-weight="500">$90,000</text></g><pointer from="700 62" to="700 128" class="green" bend="0" />
+<bar x="0" y="150" width="240" class="dark" /><bar x="290" y="150" width="240" class="hatch" /><bar x="580" y="150" width="240" class="green" />
+<g><text x="265" y="282" text-anchor="middle" font-weight="500">$60,000</text><text class="ax" x="265" y="330" text-anchor="middle">Priya paid</text></g>
+<g><text x="555" y="282" text-anchor="middle" font-weight="500">$80,000</text><text class="ax" x="555" y="330" text-anchor="middle">Marcus's basis</text></g>
+<g><text x="0" y="440" font-weight="500">Her own loss</text></g>
+<g><text x="410" y="440" text-anchor="middle" font-weight="500">Nothing</text></g>
+<g><text x="820" y="440" text-anchor="end" font-weight="500">$10,000 gain</text></g>
+```
 
 TCP tests related-party transactions in more depth, including constructive ownership and imputed interest. See [Related Party Transactions](../../tcp/property-transactions/related-party-transactions.md).
 

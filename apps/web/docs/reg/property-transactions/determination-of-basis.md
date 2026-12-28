@@ -22,6 +22,20 @@ When a taxpayer buys property, basis is its **cost**: the purchase price plus th
 
 When a taxpayer buys land and a building together, the cost must be **allocated** between them in proportion to their fair market values, because the building can be depreciated and the land cannot.
 
+Suppose Polar Co. pays \$260,000, fees included, for a small store and the land under it. An appraiser values the building at \$150,000 and the land at \$100,000. The building is 60% of the \$250,000 total value, so it takes 60% of what Polar paid, \$156,000, and the land takes the other \$104,000.
+
+```drawing
+# The cost is split the way the values are
+text: Two bars. The appraised values are $100,000 for the land, or 40%, and $150,000 for the building, or 60%. The $260,000 that Polar Co. paid is split by the same percentages: $104,000 to the land and $156,000 to the building.
+slide: reg/6.1/split/2
+stack max=250000 What they are worth: $250,000
+- gray 100000 40% ;; Land, $100,000
+- gray 150000 60% ;; Building, $150,000
+stack max=260000 What Polar Co. paid: $260,000
+- green 104000 $104,000 ;; Land
+- green 156000 $156,000 ;; Building
+```
+
 <MultipleChoice id="MCQ-REG-00264">
 
 Bear Co. buys an office building and its land. It pays the seller \$500,000 in cash and assumes the seller's \$300,000 mortgage on the property. Bear also pays \$20,000 of legal fees, recording fees, and transfer taxes connected with the purchase. At the purchase date, an appraisal values the land at \$200,000 and the building at \$800,000. The seller's adjusted basis in the property was \$350,000. What is Bear's basis in the building?
@@ -102,6 +116,8 @@ A **stock split** or a **nontaxable stock dividend** gives a shareholder more sh
 
 Either way, the holding period of the new shares includes the time the shareholder held the old ones. A stock dividend is taxable, with a basis equal to the fair market value included in income, only in special cases, such as when shareholders could have chosen cash instead.
 
+NVIDIA's 10-for-1 split in June 2024 shows how little a split changes. Its shareholders received nine more shares for each one they owned, and the [form that NVIDIA filed with the IRS](https://s201.q4cdn.com/141608511/files/doc_downloads/form_8937/Form-8937-06-07-24-stock-split.pdf) says that "each shareholder's total basis and proportionate interest in the Company remained the same." Each share now has 10% of the old basis, so a share bought for \$500, for example, became ten shares with a basis of \$50 each.
+
 > **Example:** Jamie bought 100 shares of Polar Co. common stock for \$6,000, or \$60 a share. Polar declares a 20% stock dividend in common stock, and she receives 20 new shares. Her basis is still \$6,000, now spread over 120 shares, or \$50 a share. If she sells the 20 new shares a month later, her basis in them is \$1,000, and her gain or loss is long-term if she has held the original shares for more than a year.
 
 <MultipleChoice id="MCQ-REG-00267">
@@ -173,6 +189,18 @@ $$\text{Basis Increase} = \text{Gift Tax Paid} \times \frac{\text{FMV} - \text{D
 
 The taxable gift is the FMV minus the annual exclusion. For example, a donor gives land with a basis of \$40,000 and an FMV of \$100,000. Assume the taxable gift is \$80,000 and the donor pays \$16,000 of gift tax. The increase is \$16,000 × \$60,000 ÷ \$80,000 = \$12,000, so the donee's basis is \$40,000 + \$12,000 = **\$52,000**.
 
+```drawing
+# Only the tax on the growth is added
+text: Two bars. Of the $80,000 taxable gift, $60,000 is growth while the donor owned the land, and $20,000 is the rest. The $16,000 of gift tax is split the same way: $12,000 is added to the donee's basis, and $4,000 is not.
+slide: reg/6.2/tax/3
+stack max=80000 The taxable gift: $80,000
+- green 60000 $60,000 ;; Growth while the donor owned it
+- gray 20000 $20,000 ;; The rest
+stack max=16000 The gift tax: $16,000
+- green 12000 $12,000 ;; Added to the donee's basis
+- gray 4000 $4,000 ;; Not added
+```
+
 <MultipleChoice id="MCQ-REG-00269">
 
 In 2026, Taylor received land as a gift from her father. His adjusted basis in the land was \$60,000, and its fair market value at the date of the gift was \$160,000. After the \$19,000 annual exclusion, the taxable gift was \$141,000, and her father, who had used his entire basic exclusion amount on earlier gifts, paid \$56,400 of gift tax. In 2027, Taylor sells the land to an unrelated buyer for \$150,000. What is Taylor's recognized gain or loss on the sale?
@@ -205,6 +233,33 @@ If the FMV at the date of the gift is **less than** the donor's adjusted basis, 
 > - If Sarah sells for \$12,000, she uses the donor's basis: \$12,000 - \$10,000 = **\$2,000 gain**.
 > - If Sarah sells for \$5,000, she uses the FMV at the gift date: \$5,000 - \$7,000 = **\$2,000 loss**.
 > - If Sarah sells for \$8,500, the price falls between \$7,000 and \$10,000, so there is **no gain or loss**.
+
+```drawing
+# Sarah's price decides which basis she uses
+text: A line of prices in three zones. Below $7,000, the value at the gift, Sarah has a loss: at $5,000, a loss of $2,000. Between $7,000 and $10,000, she has no gain or loss, as at $8,500. Above $10,000, her uncle's basis, she has a gain: at $12,000, a gain of $2,000.
+slide: reg/6.2/sales
+svg h=520
+<g><text x="290" y="36" text-anchor="middle" font-weight="500">$5,000</text></g><pointer from="290 62" to="290 128" class="dark" bend="0" />
+<g><text x="900" y="36" text-anchor="middle" font-weight="500">$8,500</text></g><pointer from="900 62" to="900 128" class="gray" bend="0" />
+<g><text x="1510" y="36" text-anchor="middle" font-weight="500">$12,000</text></g><pointer from="1510 62" to="1510 128" class="green" bend="0" />
+<bar x="0" y="150" width="580" class="dark" /><bar x="634" y="150" width="532" class="hatch" /><bar x="1220" y="150" width="580" class="green" />
+<g><text x="607" y="282" text-anchor="middle" font-weight="500">$7,000</text><text class="ax" x="607" y="334" text-anchor="middle">Value at the gift</text></g>
+<g><text x="1193" y="282" text-anchor="middle" font-weight="500">$10,000</text><text class="ax" x="1193" y="334" text-anchor="middle">Her uncle's basis</text></g>
+<g><text x="0" y="450" font-weight="500">A $2,000 loss</text><text class="ax" x="0" y="502">$5,000 - $7,000</text></g>
+<g><text x="634" y="450" font-weight="500">No gain, no loss</text></g>
+<g><text x="1220" y="450" font-weight="500">A $2,000 gain</text><text class="ax" x="1220" y="502">$12,000 - $10,000</text></g>
+[phone]
+svg w=820 h=460
+<g><text x="120" y="36" text-anchor="middle" font-weight="500">$5,000</text></g><pointer from="120 62" to="120 128" class="dark" bend="0" />
+<g><text x="410" y="36" text-anchor="middle" font-weight="500">$8,500</text></g><pointer from="410 62" to="410 128" class="gray" bend="0" />
+<g><text x="700" y="36" text-anchor="middle" font-weight="500">$12,000</text></g><pointer from="700 62" to="700 128" class="green" bend="0" />
+<bar x="0" y="150" width="240" class="dark" /><bar x="290" y="150" width="240" class="hatch" /><bar x="580" y="150" width="240" class="green" />
+<g><text x="265" y="282" text-anchor="middle" font-weight="500">$7,000</text><text class="ax" x="265" y="330" text-anchor="middle">Value at the gift</text></g>
+<g><text x="555" y="282" text-anchor="middle" font-weight="500">$10,000</text><text class="ax" x="555" y="330" text-anchor="middle">Uncle's basis</text></g>
+<g><text x="0" y="440" font-weight="500">$2,000 loss</text></g>
+<g><text x="410" y="440" text-anchor="middle" font-weight="500">Nothing</text></g>
+<g><text x="820" y="440" text-anchor="end" font-weight="500">$2,000 gain</text></g>
+```
 
 The holding period follows the basis used. When the donor's basis is used, the donor's holding period tacks on. When the FMV at the gift date is used to compute a loss, the holding period starts on the date of the gift.
 
@@ -258,6 +313,22 @@ The basis of property acquired from a decedent is generally its **FMV at the dat
 
 - **Step-up:** if the decedent bought property for \$10,000 and it was worth \$50,000 at death, the heir's basis is \$50,000. The \$40,000 of appreciation is never taxed as income.
 - **Step-down:** if the property was worth only \$8,000 at death, the heir's basis is \$8,000. The \$2,000 decline is never deductible by anyone.
+
+Take the property in the first case, bought for \$10,000 and worth \$50,000 when the owner dies. If the heir then sells it for \$55,000, the gain is \$5,000. If the owner had given it away while alive instead, the donee would have kept the \$10,000 basis, and the same sale would produce a gain of \$45,000.
+
+```drawing
+# The same property, inherited or given
+text: Two bars, each a sale for $55,000. An heir's basis is $50,000, so the gain is $5,000. A donee's basis is the $10,000 that the owner paid, so the gain is $45,000.
+slide: reg/6.3/step/3
+stack max=55000 Inherited, and sold for $55,000
+- gray 50000 $50,000 ;; Basis: value at death
+- green 5000 $5,000 ;; Gain
+stack max=55000 Received as a gift, and sold for $55,000
+- gray 10000 $10,000 ;; Owner's basis
+- green 45000 $45,000 ;; Gain
+```
+
+After a few decades, the untaxed gain can be very large. Apple first sold its stock to the public on December 12, 1980, for \$22.00 a share, and after [five splits](https://investor.apple.com/faq/default.aspx), one of those shares had become 224 by 2026. Say that somebody bought 100 shares that day for \$2,200 and never sold. In September 2026, [Apple paid about \$330 a share](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm) for its own stock, and at that price, the 22,400 shares were worth about \$7.4 million. A sale then would have made nearly all of that a taxable gain. Had the owner died then instead, an heir would have started with a basis of about \$7.4 million, and the gain up to that day would never be taxed as income.
 
 <MultipleChoice id="MCQ-REG-00272">
 
@@ -344,6 +415,18 @@ When a married couple owns property as **joint tenants with right of survivorshi
 
 **Community property** gets a better result. In the community property states, such as California, Texas, and Arizona, both halves of a couple's community property take a basis equal to the fair market value at the first spouse's death, as long as at least half of the property's value is included in that spouse's estate. If Robin and Sam's land had been community property, Robin's basis would be the full \$600,000.
 
+```drawing
+# One half steps up, or both
+text: Three columns, each in two halves. The land cost $200,000, or $100,000 for each half. After Sam's death, when it is worth $600,000, joint owners have a basis of $400,000: Robin's half at $100,000 and Sam's half at $300,000. For community property, both halves are at $300,000, for $600,000.
+slide: reg/6.3/pair/4
+columns h=400 $ stacked
+- (legend) gray Robin's half
+- (legend) green Sam's half
+- What they paid | 100000 | 100000
+- Joint tenants | 100000 | 300000
+- Community property | 300000 | 300000
+```
+
 <MultipleChoice id="MCQ-REG-00275">
 
 In 2016, Chris and his wife, Pat, bought land as an investment for \$300,000 and took title as joint tenants with right of survivorship. Chris provided all of the purchase money. Pat died in 2026, when the land was worth \$500,000, and the executor did not elect the alternate valuation date. They did not live in a community property state. What is Chris's basis in the land after Pat's death?
@@ -389,6 +472,8 @@ $$\text{Basis of Replacement Shares} = \text{Cost of Replacement Shares} + \text
 > **Example:** Sarah sells 100 shares of Grizzly Inc. for \$4,000. Her basis was \$7,000, so she has a \$3,000 loss. Fifteen days later she buys 100 shares of Grizzly Inc. for \$4,500. The loss is disallowed, and her basis in the new shares is \$4,500 + \$3,000 = **\$7,500**.
 
 If the taxpayer buys back **fewer** shares than were sold, only the loss on the number of shares bought back is disallowed and added to their basis; the loss on the rest is recognized. The 61-day window also runs across year-end, so a sale in December and a purchase in January can be a wash sale.
+
+If Sarah had bought back only 25 of her 100 shares, 25% of her \$3,000 loss, or \$750, would be disallowed and added to the basis of those 25 shares. She would deduct the other \$2,250 now.
 
 <MultipleChoice id="MCQ-REG-00277">
 
@@ -456,6 +541,17 @@ If the sale price falls between the two figures, there is no gain or loss.
 > - If he instead sells for \$200,000, his loss basis is \$250,000 - \$30,000 = \$220,000, and his loss is \$200,000 - \$220,000 = **(\$20,000)**.
 > - A sale for any price between \$220,000 and \$270,000 produces no gain or loss.
 
+Two bases are needed because the building lost \$50,000 while it was Marcus's home, and that is a personal loss. With his gain basis of \$270,000, a sale for \$200,000 would look like a loss of \$70,000, but only \$20,000 of it came after he converted the home to a rental.
+
+```drawing
+# Only the rental's part of the loss counts
+text: A bar of $70,000, the difference between Marcus's gain basis of $270,000 and his price of $200,000. He deducts the $20,000 lost while it was a rental. Nobody deducts the $50,000 lost while it was his home.
+slide: reg/6.4/sell/4
+stack max=70000 $270,000 - $200,000 = $70,000
+- green 20000 $20,000 ;; Lost as a rental: deducted
+- (hatch) 50000 $50,000 ;; Lost while it was his home: never deducted
+```
+
 <MultipleChoice id="MCQ-REG-00279">
 
 In 2019, Jamie bought a home for \$360,000, of which \$60,000 was for the land. She lived in it until October 1, 2026, when she converted it to a rental. At that date, the home's fair market value was \$310,000, of which \$90,000 was for the land. She made no improvements. Computing depreciation directly rather than from the IRS tables, what is Jamie's 2026 depreciation deduction for the rental?
@@ -499,6 +595,29 @@ When the price exceeds the total value of the identifiable assets, each of them 
 
 > **Example:** Polar Co. pays \$900,000 for the assets of a retail business. Their fair market values are cash \$20,000, receivables \$80,000, inventory \$150,000, equipment \$250,000, a customer list \$100,000, and a covenant not to compete \$50,000, a total of \$650,000. Each asset's basis is its fair market value, and goodwill takes the residual: \$900,000 - \$650,000 = **\$250,000**, amortized over 15 years.
 
+```drawing
+# Goodwill is what the other assets leave
+text: From the $900,000 that Polar Co. paid, take $100,000 for cash and receivables, $150,000 for inventory, $250,000 for equipment, and $150,000 for the customer list and the covenant. The $250,000 left is goodwill.
+slide: reg/6.5/left
+bridge h=440 $
+- (start) What Polar // paid | 900000
+- Cash and // receivables | -100000
+- Inventory | -150000
+- Equipment | -250000
+- List and // covenant | -150000
+- (total) green Goodwill | 250000
+[phone]
+table | What Polar Co. paid
+- The price | $900,000
+- Cash and receivables | (100,000)
+- Inventory | (150,000)
+- Equipment | (250,000)
+- List and covenant | (150,000)
+- (total) Goodwill | $250,000
+```
+
+Goodwill can be most of the price. When Intuit bought Mailchimp in 2021 for \$12.0 billion, \$8.1 billion of that was goodwill, and Intuit's [2022 annual report](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-22-000028/0000896878-22-000028.pdf) says that substantially all of it is deductible for income tax. The same report says that the \$3.9 billion of goodwill from its 2020 purchase of Credit Karma is not deductible. Whether a buyer can amortize goodwill for tax depends on how the deal is set up: in a purchase of a business's assets, like Polar's, the goodwill gets a basis of its own.
+
 <MultipleChoice id="MCQ-REG-00280">
 
 Bear Co. pays \$1,200,000 for all of the assets of a competing bakery. At the purchase date, the assets' fair market values are:
@@ -541,6 +660,27 @@ Each category is treated separately, under the same three-step rule:
 1. The taxpayer may deduct **up to \$5,000** in the year the business begins.
 2. The \$5,000 is reduced dollar for dollar by the amount by which the category's total costs exceed **\$50,000**, so it disappears at \$55,000.
 3. The rest is amortized ratably over **180 months**, beginning with the month the business begins.
+
+A business with \$52,000 of start-up costs, for example, is \$2,000 over the limit, so it may deduct only \$3,000 of them right away.
+
+```drawing
+# The $5,000 shrinks above $50,000
+text: A line of what may be deducted right away, by the total cost of the category. It is $5,000 for costs up to $50,000, then falls dollar for dollar, to $3,000 at $52,000 and to zero at $55,000.
+slide: reg/6.5/five/2
+chart h=520 x=40..60 y=0..6000:2000 $ xt="40 $40, 45 $45, 50 $50, 55 $55, 60 $60 thousand" right=170
+- line green 40,5000 50,5000
+- line green 50,5000 55,0
+- line gray 55,0 60,0
+- dot green 52,3000 at=53,3500 ;; $3,000, if the costs are $52,000
+small What may be deducted right away, by the category's total costs
+[phone]
+chart h=520 x=45..60 y=0..6000:2000 $ xt="45 $45, 50 $50, 55 $55 thousand" right=30
+- line green 45,5000 50,5000
+- line green 50,5000 55,0
+- line gray 55,0 60,0
+- dot green 52,3000 at=53,3500 ;; $3,000 at $52,000
+small What may be deducted right away, by the category's total costs
+```
 
 Costs of issuing or selling stock or partnership interests, such as underwriting commissions, are neither organizational nor start-up costs and are never deductible.
 

@@ -68,6 +68,22 @@ Tax software raises two kinds of messages. **Validation checks** test whether th
 
 Work every message the same way: find the asset and amount, trace them to the source document, apply the rule, then correct the input that caused the problem (the date, class, business-use percentage, or election) and rerun the schedule. If the item is right as reported, leave it and write a workpaper note explaining why. Never override a computed deduction or suppress a message to make it go away. Remember too that some errors raise no message, because software cannot read a mileage log or a purchase agreement; steps 1 to 7 are what find them. And fix Section 179 **last**, because the business income limit depends on every other deduction.
 
+A schedule can also add up perfectly and still be wrong, because of what somebody put into it. In March 2002, the SEC [sued six former officers of Waste Management](https://www.sec.gov/newsroom/press-releases/2002-44-waste-management-founder-five-other-former-top-officers-sued-massive-fraud) over its financial statements for 1992 to 1997. Among other things, the SEC said that they had "avoided depreciation expenses on their garbage trucks by both assigning unsupported and inflated salvage values and extending their useful lives." The company had already corrected its profits in 1998, by about \$1.7 billion, for this and other items. A tax schedule is not open to those two changes, because MACRS sets the years and ignores salvage value. The rest of what goes into it still comes from a person.
+
+```drawing
+# What the law sets, and what people enter
+text: Two lists. The law sets the recovery period for each class, and there is no salvage value. Somebody enters the dates, the classes, the business-use percentages, and the elections.
+slide: reg/7.4/hook/4
+buckets h=220
+- ![law-books] The law sets
+  - The years for each class
+  - No salvage value
+- ![exhibits] Somebody enters
+  - Dates and classes
+  - Business use
+  - Elections
+```
+
 <MultipleChoice id="MCQ-REG-00342">
 
 Tax software flags a 2026 addition on Polar Co.'s depreciation schedule: \$90,000 classed as land, with no recovery period. The contractor's invoice shows that the amount was paid in 2026 for paving a customer parking lot, installing curbs, and fencing the lot, on land Polar has owned since 2015. Polar did not elect out of bonus depreciation for any class of property. How should the reviewer resolve the message?
@@ -109,6 +125,17 @@ Some errors began before the current year: an asset that was never entered, a wr
 The error does not protect basis. Basis is reduced by the depreciation **allowed or allowable**: the amount claimed, but never less than the amount the taxpayer was entitled to claim. An asset left off the schedule still loses basis every year, so if it is sold before the missed depreciation is recovered, the taxpayer is taxed on a gain computed as if the depreciation had been taken, without ever having deducted it.
 
 > **Example:** Panda Industries placed a \$60,000 machine in service in 2024 and depreciated it correctly that year, but left it off its 2025 return. Only one return is wrong, so Panda can amend its 2025 return to claim the missing depreciation. If the machine had been missing from both its 2024 and 2025 returns, Panda would instead file Form 3115 with its 2026 return and deduct the depreciation allowable for both years as a negative §481(a) adjustment in 2026.
+
+```drawing
+# How many returns have the mistake?
+text: Panda's machine in two cases. If only the 2025 return left it out, Panda amends the 2025 return. If the 2024 and 2025 returns both left it out, Panda files Form 3115 with its 2026 return.
+slide: reg/7.4/older
+buckets h=220
+- ![tax-return] Only 2025
+  - Amend the 2025 return
+- ![filing-pile] Both 2024 and 2025
+  - File Form 3115 with the 2026 return
+```
 
 <MultipleChoice id="MCQ-REG-00344">
 
@@ -476,6 +503,24 @@ An asset sold, scrapped, or retired during the year still gets depreciation for 
 | Mid-month | Midpoint of the month of disposition | Full months before the month of disposition, plus half a month, divided by 12 |
 
 An asset keeps the convention it was placed in service under. Equipment that went in under the mid-quarter convention uses the mid-quarter rule in the year it is sold, whatever convention that year's additions use. A schedule that still shows a full year's depreciation for an asset sold during the year, as in [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md#exercise-kodiak-coffee-inc), overstates the deduction. If the gain on the sale is figured from the schedule's adjusted basis, the gain is overstated by the same amount, because the extra depreciation lowers basis.
+
+```drawing
+# Under mid-quarter, a later sale keeps more of the year
+text: Four bars, one for a sale in each quarter, across the four quarters of the year. Each is green from January 1 to the middle of the quarter of the sale. A sale in the first quarter keeps 12.5% of the year's depreciation, one in the second quarter 37.5%, one in the third 62.5%, and one in the last 87.5%.
+svg h=624
+<g><text class="ax" x="684" y="36" text-anchor="middle">Jan to Mar</text><text class="ax" x="931" y="36" text-anchor="middle">Apr to Jun</text><text class="ax" x="1179" y="36" text-anchor="middle">Jul to Sep</text><text class="ax" x="1426" y="36" text-anchor="middle">Oct to Dec</text></g>
+<g><text x="0" y="126" font-weight="500">Sold in the first quarter</text></g><bar x="560" y="86" width="115" class="green" /><bar x="693" y="86" width="857" class="hatch" /><g><text x="1800" y="126" text-anchor="end" font-weight="500">12.5%</text></g>
+<g><text x="0" y="280" font-weight="500">Sold in the second quarter</text></g><bar x="560" y="240" width="362" class="green" /><bar x="940" y="240" width="610" class="hatch" /><g><text x="1800" y="280" text-anchor="end" font-weight="500">37.5%</text></g>
+<g><text x="0" y="434" font-weight="500">Sold in the third quarter</text></g><bar x="560" y="394" width="610" class="green" /><bar x="1188" y="394" width="362" class="hatch" /><g><text x="1800" y="434" text-anchor="end" font-weight="500">62.5%</text></g>
+<g><text x="0" y="588" font-weight="500">Sold in the last quarter</text></g><bar x="560" y="548" width="857" class="green" /><bar x="1435" y="548" width="115" class="hatch" /><g><text x="1800" y="588" text-anchor="end" font-weight="500">87.5%</text></g>
+[phone]
+svg w=820 h=805
+<g><text class="ax" x="102" y="36" text-anchor="middle">Jan-Mar</text><text class="ax" x="308" y="36" text-anchor="middle">Apr-Jun</text><text class="ax" x="512" y="36" text-anchor="middle">Jul-Sep</text><text class="ax" x="718" y="36" text-anchor="middle">Oct-Dec</text></g>
+<g><text x="0" y="120" font-weight="500">Sold in the first quarter</text><text x="820" y="120" text-anchor="end" font-weight="500">12.5%</text></g><bar x="0" y="144" width="94" class="green" /><bar x="110" y="144" width="710" class="hatch" />
+<g><text x="0" y="310" font-weight="500">Sold in the second quarter</text><text x="820" y="310" text-anchor="end" font-weight="500">37.5%</text></g><bar x="0" y="334" width="300" class="green" /><bar x="316" y="334" width="504" class="hatch" />
+<g><text x="0" y="500" font-weight="500">Sold in the third quarter</text><text x="820" y="500" text-anchor="end" font-weight="500">62.5%</text></g><bar x="0" y="524" width="504" class="green" /><bar x="520" y="524" width="300" class="hatch" />
+<g><text x="0" y="690" font-weight="500">Sold in the last quarter</text><text x="820" y="690" text-anchor="end" font-weight="500">87.5%</text></g><bar x="0" y="714" width="710" class="green" /><bar x="726" y="714" width="94" class="hatch" />
+```
 
 > **Example:** Polar Co. sells a 7-year machine in its fourth recovery year. It was placed in service under the half-year convention, and a full fourth year's depreciation would be \$10,000. Polar deducts \$10,000 × 50% = \$5,000. Had the machine been placed in service under the mid-quarter convention and sold in October, Polar would deduct 87.5% of the full fourth year's amount under the mid-quarter table.
 
