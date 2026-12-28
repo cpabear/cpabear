@@ -680,8 +680,10 @@ const BLOCKS = {
         html += `<path d="M${x(points[0][0])} ${y(Y.high)}V${y(Y.low)}" stroke="${HUES[hue]}" stroke-width="5" stroke-dasharray="16 12"${fx(time, "fade")} />`;
         at ??= [points[0][0], Y.high]; if (!oo.at) { dx = 16; dy = 30; }
       }
-      const by = text && oo.at && kind[1] !== "area" ? nudge(x(at[0]) + dx - (kind[1] === "line" ? 40 : 0), y(at[1]) + dy, text.split(" // "), kind[1] === "line" ? 40 : 0) : 0;
-      if (text) html += `<g${fx(after(time, later), "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) + by - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `${marked(item.flags, i)}<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + by + i * LINE}" text-anchor="${anchor}" font-weight="500"${kind[1] === "area" || painted || item.flags.hl ? "" : ' class="clear"'}>${escape(line)}</text>`).join("")}</g>`;
+      // With more than one line, a small square in the line's color goes before a label placed with at=. (A dash there reads as a minus sign.)
+      const key = kind[1] === "line" && oo.at && drawn.length > 1 ? 34 : 0;
+      const by = text && oo.at && kind[1] !== "area" ? nudge(x(at[0]) + dx - key, y(at[1]) + dy, text.split(" // "), key) : 0;
+      if (text) html += `<g${fx(after(time, later), "fade")}>${key ? `<rect x="${x(at[0]) + dx - key}" y="${y(at[1]) + dy + by - 23}" width="20" height="20" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `${marked(item.flags, i)}<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + by + i * LINE}" text-anchor="${anchor}" font-weight="500"${kind[1] === "area" || painted || item.flags.hl ? "" : ' class="clear"'}>${escape(line)}</text>`).join("")}</g>`;
     });
     return `<svg class="line" viewBox="0 0 ${width} ${H}" width="${width}" height="${H}">${html}</svg>`;
   },

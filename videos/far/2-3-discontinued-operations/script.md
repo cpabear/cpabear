@@ -406,7 +406,7 @@ The income statement isn't the only place with a split. [bs] [ti1] The balance s
 # __@ti1 By March__, the cafes are __@ti2 worth more__
 chart h=520 x=0..10 y=560000..760000:40000 $ xt="1 December 31, 8 March 31"
 - @back hline dark 700000 at=0.3,722000 ;; Carrying amount before the write-down
-- @low line dark 1,620000 8,730000 at=2.3,602000 ;; Fair value less costs to sell
+- @low line dark 1,620000 8,730000 at=2.7,620000 ;; Fair value less costs to sell
 - @low dot dark 1,620000
 - @high dot dark 8,730000
 - @tenn! span 8,623000 8,727000 dx=66 anchor=start ;; $110,000 better
@@ -419,7 +419,7 @@ cards h=260
 # A recovery can only __@und undo the loss__
 chart h=520 x=0..10 y=560000..760000:40000 $ xt="1 December 31, 8 March 31"
 - @back hline dark 700000 at=0.3,722000 ;; Carrying amount before the write-down
-- @low line dark 1,620000 8,730000 at=2.3,602000 ;; Fair value less costs to sell
+- @low line dark 1,620000 8,730000 at=2.7,620000 ;; Fair value less costs to sell
 - @low dot dark 1,620000
 - @high dot dark 8,730000
 - @cap dot green 8,700000
