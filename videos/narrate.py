@@ -534,8 +534,8 @@ def save(audio, path: Path):
 
 
 def open_with_music(path: Path, slide: float):
-    """Puts the opening music under the title card. It drops as the first slide comes, stays well under the first words, and
-    fades out in about three seconds. The voice sounds as it did."""
+    """Puts the opening music under the title card. It fades out as the first slide comes, and is gone as the voice begins.
+    The voice sounds as it did."""
     decode = ["ffmpeg", "-nostdin", "-v", "error", "-ss", str(QUIET_START), "-i", str(OPENING), "-ar", str(RATE), "-ac", "2", "-f", "f32le", "-"]
     music = np.frombuffer(subprocess.run(decode, capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
     heard = path.with_name("opening.wav")
@@ -545,7 +545,7 @@ def open_with_music(path: Path, slide: float):
     loudness = float(re.findall(r"I:\s+(-[\d.]+) LUFS", said)[-1])
     at = np.arange(len(music)) / RATE
     ease = lambda a, b: 0.5 + 0.5 * np.cos(np.pi * np.clip((at - a) / (b - a), 0, 1))
-    curve = np.minimum(at / 0.01, 1) * (0.22 + 0.78 * ease(slide - 0.05, LEAD_IN + 0.1)) * ease(LEAD_IN + 0.6, LEAD_IN + 3.2)
+    curve = np.minimum(at / 0.01, 1) * ease(slide - 0.45, LEAD_IN + 0.05)
     voice, _ = sf.read(path, dtype="float32")
     both = np.repeat(voice[:, None], 2, axis=1) * np.float32(0.5**0.5)  # as loud from two channels as it was from one
     length = min(len(both), len(music))
