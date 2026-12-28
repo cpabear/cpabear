@@ -16,7 +16,7 @@ import { stroke } from "./strokes.ts";
 import { attributes, options } from "./text.ts";
 
 type Attributes = ReturnType<typeof attributes>;
-/** Draws a tag from its attributes. "n" counts the tags of its kind in the drawing, from 1, for the IDs of its masks and gradients. */
+/** Draws a tag from its attributes. "n" counts the tags of its kind in this place, from 1, for the IDs of its masks and gradients. */
 type Tag = (page: Page, a: Attributes, n: number) => string;
 
 const wrong = (page: Page, message: string): string => (page.fail(`${page.id}: ${message}`), "");
@@ -197,13 +197,21 @@ const TAGS: [name: string, draw: Tag, ids?: (a: Attributes) => number][] = [
   ["building", buildingTag], ["icon", iconTag], ["picture", pictureTag], ["many", manyTag], ["arrow", arrowTag],
 ];
 
+/** How many tags of a kind each place on a page has. Two drawings in one scene of a video share its ID, so the second
+    counts on from the first: with an ID twice on the page, its road or arrow would lose its color as the first is put away. */
+const counted = new WeakMap<Page, Map<string, number>>();
+
 export const svg: Block = (page, args, items, t, width, raw) => {
   const { seconds, moves } = timesOf(page);
   // <text ring="cue">, <text hl="cue">, and <text line="cue"> mark a figure, mark words, and draw a line under them.
   let drawing = raw.replace(/<text\b([^>]*?) (ring|hl|line)="([a-z]\w*)([+-][\d.]+)?(?:=([a-z]+))?(\*)?"/gi, (_, attrs: string, how: "ring" | "hl" | "line", cue: string, offset?: string, style?: string, stay?: string) => `${stroke(page, style ?? { ring: "circle", hl: "highlight", line: "line" }[how], seconds(cue, offset), { svg: true, stay: Boolean(stay) || how === "line" })}<text${attrs}`);
+  const counts = counted.get(page) ?? new Map<string, number>();
+  counted.set(page, counts);
   for (const [name, draw, ids = () => 1] of TAGS) {
-    let next = 1;
+    const kind = `${page.id} ${name}`;
+    let next = counts.get(kind) ?? 1;
     drawing = drawing.replace(new RegExp(`<${name}\\b([^>]*?)/>`, "g"), (_, attrs: string) => { const a = attributes(attrs), drawn = draw(page, a, next); if (drawn) next += ids(a); return drawn; });
+    counts.set(kind, next);
   }
   // <wave y="355" data-at="r1" />, the short wave between two parts of a drawing, at the size it has between two blocks
   drawing = drawing.replace(/<wave y="(\d+)" ([^>]*?)\/>/g, (_, y: string, attrs: string) => `<g ${attrs} data-fx="fade"><path aria-hidden="true" transform="translate(0 ${+y - 9}) scale(2.237)" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" style="fill:none;stroke:#bcc2c9;stroke-width:1.5;stroke-linecap:round" /></g>`);

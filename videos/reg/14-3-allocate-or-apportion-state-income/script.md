@@ -35,7 +35,7 @@ buckets h=160
 - @ill ![statehouse] Illinois
   - @ill2 It gets __@ill3 a share__, too
   - @ill4 A bill for about __@ill5* $4 million__
-text @back __@cons Under the Constitution__, the wrong test, so it was __@back2=yellow sent back__
+text @back The state courts used the wrong test __@cons under the Constitution__, // so the case was __@back2=yellow sent back__
 small MeadWestvaco v. Illinois Department of Revenue, U.S. Supreme Court, 2008
 ```
 

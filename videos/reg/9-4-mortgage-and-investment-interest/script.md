@@ -98,7 +98,7 @@ eq @e1 $54,000 × __@e1b ($750,000 ÷ $900,000)__ | @i1 = $45,000
 --- @nb
 # The neighbor deducts __@ti3 all of it__
 [left 40]
-image twin-houses 1:1 w=520 | @nb1 Nate
+image twin-houses 1:1 w=520 up=170 | @nb1 Nate
 [right]
 table | Clara and Boris | Nate
 - @n1 Loan | $900,000 | $900,000

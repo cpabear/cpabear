@@ -229,7 +229,7 @@ Now for the other half, which is damage. In January 2025, there were [ti1] wildf
 ```screen
 # In 2027, a flood __@ti1 damages Greg's home__
 [left 40]
-image flooded-home 1:1 w=520 | @gr Greg
+image flooded-home 1:1 w=520 up=60 | @gr Greg
 [right]
 table A declared disaster |
 - @i1 Worth before the flood | $280,000

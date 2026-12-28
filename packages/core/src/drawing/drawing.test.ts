@@ -99,6 +99,12 @@ describe("a drawing on a page with no voice", () => {
     expect(problems).toEqual([]);
   });
 
+  it("gives the parts of two drawings in one place IDs of their own", () => {
+    const { page } = pageOf(), arrow = 'svg h=200\n<arrow x="0" y="0" width="400" class="green" text="Go" />';
+    const ids = [draw(page, arrow), draw(page, arrow)].flatMap((html) => [...html.matchAll(/ id="([^"]+)"/g)].map(([, id]) => id));
+    expect(ids).toEqual(["revenue-arrow-1-fill", "revenue-arrow-2-fill"]);
+  });
+
   it("says what it cannot draw", () => {
     const { page, problems, notes } = pageOf();
     draw(page, "text :nothing: and {nobody} and __@t2=zebra this__");
