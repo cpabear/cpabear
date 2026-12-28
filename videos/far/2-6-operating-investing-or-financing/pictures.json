@@ -1,6 +1,5 @@
 {
   "three-buckets": {"shape": "square", "shows": "Three matching round metal buckets with handles stand side by side on a tile, one light gray, one white, and one green, and each is about half full of plain silver coins. No words or numbers."},
-  "coin-move": {"shape": "square", "bears": ["brown"], "heads": [[0.45, 0.04]], "shows": "A brown bear in a green vest stands behind a low wooden table and moves a small stack of plain silver coins with one paw from an open gray cash box at the left into a small open charcoal safe at the right. No words or numbers."},
   "film-studio": {"shape": "square", "shows": "A film studio building: one large light gray hall with a rounded roof and a tall green sliding door that stands open, with a charcoal film camera on a tripod and one empty green folding chair in front of it, on a tile. No sign and no words."},
   "movie-party": {"shape": "square", "bears": ["brown", "panda", "polar"], "shows": "Three friends sit side by side in three green movie theater seats, a brown bear, a giant panda, and a polar bear, each in a small round green party hat. The bear in the middle holds one big gray and white striped bucket of popcorn. No screen and no words."}
 }
