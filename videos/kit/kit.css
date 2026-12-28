@@ -37,7 +37,7 @@ em, i { font-style: normal; }
 /* The room that is left goes a third above and two thirds below, and nothing is ever cut off at the top. */
 .body::before { content: ""; flex: 1 0 0; margin-bottom: -1.5em; } .body::after { content: ""; flex: 2 0 0; margin-top: -1.5em; } .headless .body::after { flex-grow: 1; }
 /* Companies' logos: small, at the right end of the title's line, or among words in place of a name. */
-.company { height: var(--h); width: auto; } .logos { position: absolute; right: 0; top: 0; height: 69px; display: flex; align-items: center; gap: 48px; } :not(.logos) > .company { vertical-align: middle; position: relative; top: -0.06em; }
+.company { height: var(--h); width: auto; } .logos { position: absolute; right: 0; top: 0; height: 69px; display: flex; align-items: center; gap: 48px; } .over { display: flex; align-items: center; gap: 48px; margin-bottom: 20px; } :not(.logos, .mark, .over) > .company { vertical-align: middle; position: relative; top: -0.06em; } .mark { display: flex; align-items: center; height: var(--line); margin-bottom: 14px; }
 .wave { display: none; width: 176px; height: 18px; overflow: visible; fill: none; stroke: #bcc2c9; stroke-width: 1.5; stroke-linecap: round; } .waved > .wave { display: block; margin: 0.4em 0; }
 /* The same wave upright and thinner, in place of the thin line between two sections. A wave needs more room around it than a line: here the sections move apart, and it stands a little nearer the first, whose lines rarely fill their width. */
 .upright .row.alike, .upright .buckets:has(> :nth-child(2):last-child) { column-gap: 180px; }
@@ -149,7 +149,7 @@ mark > span { position: relative; }
 /* Rules sit on the cells: a collapsed table paints them itself, so they would not fade with their row. */
 table { border-collapse: separate; border-spacing: 0; width: auto; min-width: 66%; max-width: 100%; } .col table, .jr table { width: 100%; } .jr table { max-width: 1300px; }
 table.fit { min-width: 0; width: auto; }
-th, td { padding: 0.5em 0.7em; text-align: right; vertical-align: top; }
+th, td { padding: 0.5em calc(var(--gap, 1.4em) / 2); text-align: right; vertical-align: top; } /* build.mjs sets a wider gap where the page has room for it */
 table.tight th, table.tight td { padding-top: 0.3em; padding-bottom: 0.3em; }
 th { line-height: 1.2; vertical-align: bottom; }
 th:first-child, td:first-child { padding-left: 0; text-align: left; } th:last-child, td:last-child { padding-right: 0; }

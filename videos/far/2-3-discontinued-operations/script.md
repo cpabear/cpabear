@@ -91,11 +91,10 @@ You can't call something a discontinued operation just because it's losing money
 ```screen
 strip 1
 # General Electric kept only its jet engines
-logo general-electric
-cards h=240
-- @ge ![scanner] Health care ;; @g1 {ge-healthcare} ;; Split off in 2023
-- ![windmills] Power ;; @g2 {ge-vernova} ;; Split off in 2024
-- @jet ![jetengine] Jet engines ;; What is left
+cards h=240 logos=58
+- @g1 ![scanner] {ge-healthcare} ;; Health care, 2023
+- @g2 ![windmills] {ge-vernova} ;; Power, 2024
+- @ge ![jetengine] {general-electric} ;; @jet Jet engines, kept
 text @ge2 The two that left went into __@ge2+0.8 discontinued operations__
 --- @ibm
 # IBM split off Kyndryl
@@ -349,7 +348,7 @@ buckets
 text @both Two lines, and __@both+0.4=yellow never one net amount__
 --- @ge1
 # General Electric, before and after Vernova left
-logo general-electric | @ge2 ge-vernova
+logo h=54 general-electric | @ge2 ge-vernova
 [left 38]
 image windmills 1:1 w=440
 [right]

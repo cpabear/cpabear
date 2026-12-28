@@ -42,7 +42,6 @@ logo @we wework | @forty softbank
 [left 38]
 image coworking 5:4 w=500
 [right]
-big @we WeWork
 list plain
 - @rent It rents out shared offices
 - @forty SoftBank once valued it // at __@f2 $40 billion__
@@ -234,7 +233,7 @@ logo kodak
 [left 38]
 image film 6:5 w=480
 [right]
-big @ko Kodak, August 2025
+big @ko August 2025
 list plain
 - @kc __@kc+0.2 $155 million__ in cash
 - @kd A lot of debt to deal with

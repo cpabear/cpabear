@@ -359,19 +359,26 @@ const BLOCKS = {
   },
   cards: (args, items, t) => {
     const times = step(items, t, 0.2);
-    // join: what stands between the cards, such as + or =. h: how tall their pictures are.
-    const { join: joint, h } = options(args)[0];
+    // join: what stands between the cards, such as + or =. h: how tall their pictures are. logos: one height for the logos that head them.
+    const { join: joint, h, logos } = options(args)[0];
     const pictures = items.some((item) => item.rest.startsWith("!["));
     // At one height, a wide picture looks far bigger than a narrow one beside it. So the narrowest gets the whole height, and
     // the others as much less as gives them all about the same area.
     const shapes = items.map((item) => { const name = /^!\[([\w-]+)\]/.exec(item.rest)?.[1]; return name ? shapeOf(name) : Infinity; });
     const less = (n) => 1 - Math.max(0.65, Math.sqrt(Math.min(...shapes) / shapes[n]));
+    // A card may be headed by a logo in place of a name. They share one line, as tall as the tallest, so the words under them line up.
+    const heads = items.map((item) => { const m = /^(?:!\[[\w-]+\]\s*)?(?:@(\S+)\s+)?\{([a-z][\w-]*)\}\s*(?:;;|$)/.exec(item.rest); if (!m) return null; const { src, shape } = logoOf(m[2]); return { src, tall: Number(logos ?? logoTall(shape, 10500, 36, 66)) }; });
+    const line = Math.max(0, ...heads.map((head) => head?.tall ?? 0));
     return `<div class="cards${joint ? " joined" : ""}${pictures ? " pictures" : ""}"${pictures ? ` style="--tall:${Number(h ?? 330)}px"` : ""}>${items.map((item, n) => {
       const m = /^(?::([a-z0-9-]+):|!\[([\w-]+)\])\s*/.exec(item.rest);
       const body = m ? item.rest.slice(m[0].length) : item.rest;
       const seen = m?.[2] && !fx(times[n]).includes("data-hide"); // a picture is in full color from the start, and only its words wait
-      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${seen ? "" : fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}">${m[1] ? icon(m[1]) : pic(m[2], less(n))}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>`;
+      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${seen ? "" : fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}">${m[1] ? icon(m[1]) : pic(m[2], less(n))}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${heads[n] ? headed(body, heads[n]) : pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>`;
     }).join("")}</div>`;
+    function headed(body, { src, tall }) {
+      const [name, ...rest] = body.split(/\s*;;\s*/), [time] = takeCue(name);
+      return `<span class="mark" style="--line:${line}px"><img class="company" src="${src}" alt=""${time === null ? "" : fx(time, "fade")} style="--h:${tall.toFixed(1)}px" /></span>${pair(["", ...rest].join(" ;; "))}`;
+    }
   },
   buckets: (args, items, t, width) => {
     const groups = [];
@@ -1022,14 +1029,18 @@ const board = (lines, start, end, last) => {
     const [time, text] = takeCue(m[3]);
     stripHTML.push({ step: Number(m[2]), done: Boolean(m[1]), time: time ?? begin, begin, text });
   }
-  // logo @we wework | @forty softbank: small logos at the right end of the title's line, each from its cue.
-  const logos = blocks.filter((x) => x.kind === "logo").flatMap((b) => cells(b.args)).map((part) => {
-    const [time, name] = takeCue(part), { src, shape } = logoOf(name.trim()), tall = logoTall(shape, 8200, 30, 66);
-    return { wide: tall * shape, html: `<img class="company" src="${src}" alt=""${time === null ? "" : fx(time, "fade")} style="--h:${tall.toFixed(1)}px" />` };
-  });
+  // logo @we wework | @forty softbank: small logos, each from its cue. h=52 gives them one height, for logos that share a mark.
+  // They stand close over the words that they belong to: those beside a picture, or those a board opens with. A board of
+  // anything else, such as a chart or a table, has them at the right end of the title's line.
+  const inside = blocks.filter((b) => b.kind && !["head", "strip", "logo"].includes(b.kind)), left = inside.filter((b) => b.area === "left");
+  const led = left.length === 1 && left[0].kind === "image" ? inside.find((b) => b.area === "right") : ["big", "text"].includes(inside[0]?.kind) ? inside[0] : undefined;
+  const logos = blocks.filter((x) => x.kind === "logo").flatMap((b) => { const [o, rest] = options(b.args); return cells(rest).map((part) => [part, o.h]); }).map(([part, h]) => {
+    const [time, name] = takeCue(part), { src, shape } = logoOf(name.trim()), tall = h ? Number(h) : logoTall(shape, 8200, 30, 66);
+    return { wide: tall * shape, html: `<img class="company" src="${src}" alt=""${time === null ? (led ? fx(begin, "fade") : "") : fx(time, "fade")} style="--h:${tall.toFixed(1)}px" />` };
+  }), logoRow = logos.map((l) => l.html).join("");
   const drawn = (list, width) => list.map((b) => {
-    const [time, args] = takeCue(b.args);
-    return BLOCKS[b.kind](args, b.items, time ?? begin + (head ? 0.15 : 0), width, b.raw);
+    const [time, args] = takeCue(b.args), block = BLOCKS[b.kind](args, b.items, time ?? begin + (head ? 0.15 : 0), width, b.raw);
+    return logos.length && b === led ? `<div class="led"><div class="over">${logoRow}</div>${block}</div>` : block;
   }).join("\n");
   const parts = []; // the board from top to bottom, each part with its kind
   let row = null;
@@ -1069,7 +1080,7 @@ const board = (lines, start, end, last) => {
   const asks = scenes.findIndex((s) => isQuestion(s.id));
   const striped = strips && stripHTML.length && scene.id !== "hook" && start < stripOff && (asks < 0 || scenes.indexOf(scene) < asks);
   boardCount++;
-  return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : `${leaves(end)}`}>${head ? `<div class="head"${fx(ht ?? begin)}${logos.length ? ` style="padding-right:${Math.round(logos.reduce((sum, l) => sum + l.wide + LOGO_GAP, 20))}px"` : ""}>${inline(title)}${logos.length ? `<span class="logos">${logos.map((l) => l.html).join("")}</span>` : ""}</div>` : ""}<div class="body">${html}</div></div>`;
+  return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : `${leaves(end)}`}>${head ? `<div class="head"${fx(ht ?? begin)}${logos.length && !led ? ` style="padding-right:${Math.round(logos.reduce((sum, l) => sum + l.wide + LOGO_GAP, 20))}px"` : ""}>${inline(title)}${logos.length && !led ? `<span class="logos">${logoRow}</span>` : ""}</div>` : ""}<div class="body">${html}</div></div>`;
 };
 
 /** The dial that counts down while the viewer works: from [stop], through [pause 8]. */
@@ -1228,7 +1239,8 @@ await ruler.addStyleTag({ content: ".hl, mark > i { display: none !important; } 
 const ROOMY = 200; // a board with this many pixels to spare gets a wave as its separator
 // Text is easier to read when it stops well short of the right edge, so a board with the height for it wraps its text early (see "open" in kit.css).
 const OPEN = meta.spoken ? [260, 220, 180, 140] : [], SPARE = 36, GROWS = 70; // how much to leave at the right, the most first; what has to be left over below; and how much taller the board may get, about a line (none for a table's rows and for cards)
-const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS]) => {
+const GAPS = (process.env.GAPS ?? "2.4em,2em").split(","); // the space between a table's columns, the most first; 1.4em (kit.css) where none of these fits
+const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS, GAPS]) => {
   const result = {};
   const crowds = (el) => el.nextElementSibling && el.getBoundingClientRect().right > el.nextElementSibling.getBoundingClientRect().left - 20; // a bar's label runs into the next
   for (const box of document.querySelectorAll(".board")) {
@@ -1282,6 +1294,16 @@ const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS]) => {
       if (fits() && rows.every((el, i) => el.offsetHeight <= were[i] + 4) && spare() >= Math.max(before - GROWS, Math.min(SPARE, before)) && reach() <= 1800 - room + 2) { open = less; break; }
       body.classList.remove("open");
     }
+    // A table's columns stand well apart where the page has the width: no line may wrap for it, and the room at the right stays.
+    let gap = "";
+    if (!asked && k >= bottom && body.querySelector("table")) {
+      const rows = [...body.querySelectorAll("tr")], were = rows.map((el) => el.offsetHeight), most = Math.max(1800 - (OPEN.at(-1) ?? 0), reach());
+      for (const wide of GAPS) {
+        body.style.setProperty("--gap", wide);
+        if (fits() && rows.every((el, i) => el.offsetHeight <= were[i] + 1) && reach() <= most + 1) { gap = wide; break; }
+        body.style.removeProperty("--gap");
+      }
+    }
     const roomy = own.length > 0 && spare() >= ROOMY;
     // One wave to a board: across it above the last part, or else upright between two sections side by side.
     let waved = !roomy ? "" : own.length < body.children.length ? " waved" : [...body.querySelectorAll(".row.alike, .buckets")].some((el) => el.children.length === 2) ? " upright" : "";
@@ -1299,10 +1321,10 @@ const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS]) => {
         if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".under > div") && crowds(el)) || (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }
     }
-    result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; "), waved, columns, open];
+    result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; "), waved, columns, open, gap];
   }
   return result;
-}, [ROOMY, OPEN, SPARE, GROWS]);
+}, [ROOMY, OPEN, SPARE, GROWS, GAPS]);
 // The name of the next video stays on one line, short of the arrow's tip.
 const nextWide = await ruler.$$eval(".outro .next text", (all) => Math.max(0, ...all.map((t) => t.getComputedTextLength())));
 const nextSize = Math.min(44, Math.floor((44 * 1520) / nextWide));
@@ -1317,14 +1339,14 @@ const room = await ruler.$$eval(".ans", (all) => all.map((a) => (a.querySelector
 let choice = 0;
 let final = html.replace(/<div class="ans\b(?!wers)/g, (m) => `${m.replace("<div", `<div data-room="${room[choice++]}"`)}`);
 const startOf = Object.fromEntries([...html.matchAll(/id="(b\d+)" data-start-at="([\d.]+)" data-end-at="([\d.]+)"/g)].map((m) => [m[1], [Number(m[2]), Number(m[3])]]));
-for (const [id, [k, ok, scene0, wraps, share, why, waved, columns, open]] of Object.entries(sizes)) {
+for (const [id, [k, ok, scene0, wraps, share, why, waved, columns, open, gap]] of Object.entries(sizes)) {
   const where = `${scene0} (${startOf[id].map((t) => t.toFixed(0)).join("-")} s)`;
   if (!ok) fail(`${where}: too much for one screen even at the smallest size; split it or cut it (${why})`);
   if (ok && k < 1 && share < 1 && id !== `b${boardCount}`) console.log(`note: ${where}: small text (${Math.round(44 * k)}px); with fewer words, or a second board, it would match the others`);
   if (wraps) fail(`${where}: the heading runs onto a second line; shorten it`);
   if (share < 0.34 && startOf[id][1] - startOf[id][0] > 9) fail(`${where}: a mostly empty screen for ${(startOf[id][1] - startOf[id][0]).toFixed(0)} seconds; add to it, or put it on the board before or after`);
   if (columns) final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="qgrid" style="grid-template-columns:)[^"]*`), `$1${columns}`);
-  final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1${waved}${open ? " open" : ""}" style="--k:${k}${open ? `;--open:${open}px` : ""}"`)));
+  final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1${waved}${open ? " open" : ""}" style="--k:${k}${open ? `;--open:${open}px` : ""}${gap ? `;--gap:${gap}` : ""}"`)));
 }
 if (partSize < 44) final = final.replace("--size:44px", `--size:${partSize}px`);
 if (nextSize < 44) final = final.replace(/(<div class="next">[\s\S]*?)(?=<div class="footer">)/, (part) => part.replaceAll("font-size:44px", `font-size:${nextSize}px`));
