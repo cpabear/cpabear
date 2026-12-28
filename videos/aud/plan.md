@@ -109,7 +109,7 @@ Real case for 2.2: Ernst & Young, 2016: the firm agreed to pay \$4.975 million a
 
 Real cases:
 
-- **3.5:** KPMG, 2019: former personnel oversaw a program to review and revise certain audit workpapers after the reports had been issued, to make inspection findings less likely. The firm paid a \$50 million penalty ([SEC](https://www.sec.gov/newsroom/press-releases/2019-95)).
+- **3.5:** KPMG, 2019: former personnel oversaw a program to review and revise certain audit workpapers after the reports had been issued, to make inspection findings less likely. The firm paid a \$50 million penalty, which also covered cheating on training exams ([SEC](https://www.sec.gov/newsroom/press-releases/2019-95)).
 - **3.7:** BF Borgers, 2024: staff copied workpapers from earlier engagements and changed only the dates, documented planning meetings that never took place, and did not obtain the required engagement quality reviews, in work behind more than 1,500 SEC filings ([SEC](https://www.sec.gov/news/press-release/2024-51)).
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |

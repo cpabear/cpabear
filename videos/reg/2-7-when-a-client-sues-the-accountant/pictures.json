@@ -1,4 +1,3 @@
 {
-  "edith": {"shape": "square", "heads": [[0.4, 0.08]], "bears": ["polar"], "shows": "A polar bear with small round glasses and a green cardigan sits at a wooden desk and looks worried at a big desk calendar that stands beside a tall stack of brown folders. A single white tax form with plain gray lines sticks out from under a white coffee cup on the desk. The calendar page is a plain grid with no numbers."},
-  "pocket": {"shape": "square", "heads": [[0.5, 0.04]], "bears": ["panda"], "shows": "A giant panda in a gray vest sits at a small wooden desk with an open green accounting book, looks over its shoulder, and slips a bundle of plain green banknotes into its vest pocket."}
+  "edith": {"shape": "square", "heads": [[0.4, 0.08]], "bears": ["polar"], "shows": "A polar bear with small round glasses and a green cardigan sits at a wooden desk and looks worried at a big desk calendar that stands beside a tall stack of brown folders. A single white tax form with plain gray lines sticks out from under a white coffee cup on the desk. The calendar page is a plain grid with no numbers."}
 }

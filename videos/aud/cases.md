@@ -337,11 +337,11 @@ No case for client records or for referral fees. The one lead for fees, the FTC'
 ## 3.5 Closing the audit file: 60 days or 14
 
 ### KPMG changes its papers after the reports (logo: kpmg)
-- What happened: KPMG had "a high rate of audit deficiency findings" in the PCAOB's inspections. People at the firm got hold of confidential lists of which audits the PCAOB would inspect next. They ran a program to review and revise the workpapers of those audits after the reports had been issued, to have fewer deficiencies found. In June 2019, KPMG paid a $50 million penalty and admitted the facts.
+- What happened: KPMG had "a high rate of audit deficiency findings" in the PCAOB's inspections. People at the firm got hold of confidential lists of which audits the PCAOB would inspect next. They ran a program to review and revise the workpapers of those audits after the reports had been issued, to have fewer deficiencies found. In June 2019, KPMG paid a $50 million penalty and admitted the facts. The one penalty was for two things: the changed workpapers, and audit staff who had cheated on the firm's internal training exams by sharing answers and changing the score needed to pass.
 - What it shows: after the documentation completion date nothing may be deleted or discarded, and an addition must say when it was made, by whom, and why. A file that is quietly improved before an inspection is an altered file.
-- Figures: $50 million; June 17, 2019.
+- Figures: $50 million, for both; June 17, 2019.
 - For the slide's source line: SEC press release 2019-95, June 17, 2019
-- Careful: here KPMG did admit the facts in the SEC's order, which is unusual, so "KPMG admitted" is right. Keep to the firm, and name nobody. Unit 2 tells the stolen lists as an ethics case: here, tell the changed papers.
+- Careful: here KPMG did admit the facts in the SEC's order, which is unusual, so "KPMG admitted" is right. Never say that the $50 million was for the workpapers alone. Keep to the firm, and name nobody. Unit 2 tells the stolen lists as an ethics case: here, tell the changed papers.
 - Source: https://www.sec.gov/newsroom/press-releases/2019-95 (opened, yes)
 
 ### Arthur Andersen shreds Enron's papers (no logo)
@@ -376,7 +376,7 @@ No case for client records or for referral fees. The one lead for fees, the FTC'
 - What it shows: the other end of the communication. For an issuer, investors can read that it took place.
 - Figures: KPMG's fees for fiscal 2026: audit $12,959,000, audit-related $882,000, tax $806,000, total $14,647,000. On a slide in millions: 13.0, 0.9, 0.8, total 14.6 (the rounded parts add to 14.7, so show the total from the filing with "rounded", or show thousands).
 - Quote, exact: "We received the written disclosures and the letter from the independent auditors required by the PCAOB"
-- For the slide's source line: Costco Wholesale, proxy statement, audit committee report, October 12, 2026
+- For the slide's source line: Costco Wholesale, proxy statement, December 9, 2026 (the audit committee's report in it is dated October 12, 2026)
 - Careful: fiscal 2026 ended August 30, 2026. The committee's report calls KPMG "the independent auditors". Name no committee member.
 - Source: https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000176/cost-20261209.htm (opened, yes)
 
@@ -387,8 +387,8 @@ No case for client records or for referral fees. The one lead for fees, the FTC'
 
 ### BF Borgers and 1,500 filings (no logo)
 - What happened: BF Borgers audited hundreds of small public companies. In May 2024 the SEC said that its failures reached more than 1,500 filings, from January 2021 through June 2023. The staff copied workpapers from the prior year and changed only the dates. They wrote up planning meetings that never took place. The required engagement quality reviews were missing. The firm paid $12 million and was barred for good from auditing public companies.
-- What it shows: this is not one bad audit. When most of a firm's audits fail, the system that should have caught them is missing.
-- Figures: more than 1,500 filings; 369 clients, of which at least 75 percent had audits that did not follow PCAOB standards; false statements in audit reports in more than 500 filings; $12 million for the firm.
+- What it shows: this is not one bad audit. When the work behind most of the filings fails, the system that should have caught them is missing.
+- Figures: more than 1,500 filings; 369 clients, and at least 75 percent of their filings (not of the clients) used audits and reviews that did not follow PCAOB standards; false statements in audit reports in more than 500 filings; $12 million for the firm.
 - Quote, exact, from an SEC official: "one of the largest wholesale failures by gatekeepers in our financial markets"
 - For the slide's source line: SEC press release 2024-51, May 3, 2024
 - Careful: settled without admitting or denying. The firm's owner paid a further $2 million: say "the firm and its owner" at most, never the name. The audits were before QC 1000, so do not say that QC 1000 was broken.
@@ -808,7 +808,7 @@ Three short cases, one for each answer in the title. Each takes one slide.
 - Figures: more than 8,000 employees; 13 people, 8 of them with both. Another one, if it fits better: more than 1,200 managers in the departments could start a hire, which is a job for human resources.
 - Quote, exact: "We did not identify any ghost employees"
 - For the slide's source line: City of Atlanta, City Auditor's Office, Ghost Employees, June 2026
-- Careful: a performance audit by the city's own auditor, not a financial statement audit. Always say that it found no ghosts. Other approvals still stood behind the 1,200. This is a simulation: one of the two figures, in one or two sentences.
+- Careful: the auditor said that these rights "could be incompatible", and that some of the access "might be appropriately limited" some other way. So say that one person could do both jobs, never that anybody did. It is a performance audit by the city's own auditor, not a financial statement audit. Always say that it found no ghosts. Other approvals still stood behind the 1,200. This is a simulation: one of the two figures, in one or two sentences.
 - Source: https://www.atlaudit.org/uploads/3/9/5/8/39584481/26.03_ghost_employees_final_06.04.2026_1__2_.pdf (opened, yes)
 
 ## 6.10 SOC 1 reports: relying on someone else's controls
