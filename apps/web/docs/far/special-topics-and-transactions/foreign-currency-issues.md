@@ -11,6 +11,16 @@ When a U.S. company sells to a customer in London and agrees to be paid in pound
 
 Every entity has a **functional currency**, the currency of the primary economic environment in which it operates. For a U.S. company, that is usually the U.S. dollar (USD). A **foreign currency transaction** is a transaction **denominated** (to be settled) in a currency other than the functional currency, such as a sale invoiced in pounds or a purchase payable in yen. What matters is the currency of settlement, not where the customer is: a sale to a British customer invoiced in dollars is not a foreign currency transaction for a U.S. company, because its receivable is fixed in dollars and the customer bears the exchange risk. The same test applies to borrowing and lending: a loan that must be repaid in euros is a foreign currency transaction for a U.S. company, even if the lender is a U.S. bank.
 
+```drawing
+# Is it a foreign currency transaction? Look at the money
+text: Three pictures. A sale to a customer in London who pays in pounds is a foreign currency transaction for a U.S. company. A sale to a customer in London who pays in dollars is not. A loan from a U.S. bank that is repaid in euros is one.
+slide: far/14.5/counts/2
+cards h=210
+- ![london-sweets] A London customer // pays in pounds ;; Yes
+- ![cash] A London customer // pays in dollars ;; __=yellow No__
+- ![banker] A U.S. bank // is repaid in euros ;; Yes
+```
+
 The accounting follows three dates:
 
 1. **Transaction date:** record the transaction at the **spot rate**, the exchange rate on that date.
@@ -44,6 +54,17 @@ The accounting is the same with either quote, but the arithmetic differs. To con
 
 Bear Co. owes a supplier ¥3,000,000, recorded when the rate was 150 yen per dollar, at ¥3,000,000 ÷ 150 = \$20,000. At year-end the rate is 160 yen per dollar. The yen has weakened, so the payable falls to ¥3,000,000 ÷ 160 = \$18,750, and Bear reports a \$1,250 transaction gain.
 
+```drawing
+# The quote goes up, and Bear owes fewer dollars
+text: Two bars for the same debt of ¥3,000,000. At 150 yen for a dollar, it is $20,000. At 160 yen for a dollar, it is $18,750, so $1,250 is a gain.
+slide: far/14.5/quote/2
+stack max=20000 ¥3,000,000 at ¥150 for a dollar
+- gray 20000 $20,000
+stack max=20000 ¥3,000,000 at ¥160 for a dollar
+- gray 18750 $18,750
+- (hatch) 1250 $1,250 ;; Gain
+```
+
 <MultipleChoice id="MCQ-FAR-00660">
 
 On December 1, Year 1, Kodiak Corp., whose functional currency is the U.S. dollar, bought supplies from a supplier in Mexico for 600,000 pesos, payable in pesos on January 31, Year 2. Kodiak had used half of the supplies by December 31. Kodiak's bank quotes exchange rates in pesos per dollar:
@@ -74,6 +95,17 @@ The rates are indirect quotes, pesos per dollar, so Kodiak divides to convert. I
 The transaction date is the date on which the transaction is recorded under GAAP, which is not always the date the deal is struck. Placing an order or signing a purchase contract creates only an unrecognized firm commitment. Nothing is recorded, and a change in the rate before the transaction date simply changes the dollar amount eventually recorded (locking that amount in with a forward contract is hedging, covered in BAR). A purchase of goods is recorded when title and control pass to the buyer: for goods shipped FOB shipping point, usually when they are shipped, and for goods shipped FOB destination, when they arrive. The asset and the payable are both measured at the spot rate on that date. From then on, the payable is remeasured and the asset stays at that dollar cost.
 
 Bear Co. orders a machine from a manufacturer in Germany on November 1 for €100,000, when the spot rate is \$1.08/€. The machine is shipped FOB destination and arrives on December 1, when the rate is \$1.10/€, and Bear pays on January 15. Bear records nothing on November 1. On December 1 it records the machine and the payable at €100,000 × \$1.10 = \$110,000. The machine stays at \$110,000 however the euro moves before Bear pays; only the payable changes.
+
+```drawing
+# The order is not recorded, and the arrival is
+text: A timeline. On November 1, Bear orders the machine at a rate of $1.08 and records nothing. On December 1, the machine arrives at a rate of $1.10, and Bear records $110,000. On January 15, Bear pays. From December 1 on, the payable moves with the rate.
+slide: far/14.5/record
+timeline 0..87 pad=20
+- 6 w=440 November 1, at $1.08 ;; Orders it: // records nothing
+- 36 w=440 December 1, at $1.10 ;; The machine arrives: // records $110,000
+- 81 w=260 January 15 ;; Pays
+- span green 36..81 Only the payable moves
+```
 
 <MultipleChoice id="MCQ-FAR-00661">
 
@@ -205,6 +237,25 @@ Dr. Foreign currency loss[lo]   7,000
 
 Over the life of the transaction, Bear Co. recognized a \$5,000 gain in the first year and a \$7,000 loss in the second, a net loss of \$2,000. That equals the difference between the \$130,000 recorded at the sale and the \$128,000 actually collected.
 
+```drawing
+# Each year has its own part of the change
+text: A line chart of the £100,000 receivable in dollars. It is $130,000 on November 1, at $1.30 for a pound. It rises to $135,000 on December 31, at $1.35, a gain of $5,000 for the first year. It falls to $128,000 on February 1, at $1.28, a loss of $7,000 for the second year.
+slide: far/14.5/settle/2
+chart h=600 x=0..100 y=120000..140000:5000 $ xt="5 November 1, 60 December 31, 92 February 1"
+- line green 5,130000 60,135000 at=18,137500 ;; Year 1: $5,000 gain
+- line dark 60,135000 92,128000 at=78,137500 ;; Year 2: $7,000 loss
+- dot dark 5,130000 at=5,128100 ;; At $1.30: $130,000
+- dot dark 60,135000 at=46,131300 ;; At $1.35: $135,000
+- dot dark 92,128000 at=76,126300 ;; At $1.28: $128,000
+[phone]
+chart h=560 x=0..100 y=120000..140000:5000 $ xt="5 Nov 1, 58 Dec 31, 92 Feb 1"
+- line green 5,130000 60,135000 at=3,138500 ;; $5,000 gain
+- line dark 60,135000 92,128000 at=58,138500 ;; $7,000 loss
+- dot dark 5,130000 at=5,127600 ;; $130,000
+- dot dark 60,135000 at=36,131500 ;; $135,000
+- dot dark 92,128000 at=65,126200 ;; $128,000
+```
+
 <MultipleChoice id="MCQ-FAR-00664">
 
 On November 1, Year 1, Bear Co., whose functional currency is the U.S. dollar, sold goods to a customer in the United Kingdom for £200,000, payable in pounds. Bear collected £80,000 on December 1, Year 1, and the rest on February 1, Year 2. Spot rates for the pound were:
@@ -261,6 +312,21 @@ Dr. Accounts payable[l] 72,000
 
 The inventory stays at its original \$70,000 cost throughout.
 
+```drawing
+# The payable moves, and the inventory does not
+text: A line chart. The payable of ¥10,000,000 is $70,000 on December 1, $72,000 on December 31, a loss of $2,000, and $69,000 on January 30, a gain of $3,000. The inventory stays at $70,000 the whole time.
+slide: far/14.5/yearend
+chart h=600 x=0..66 y=67000..74000:1000 $ xt="4 December 1, 34 December 31, 62 January 30"
+- line gray 4,70000 62,70000 at=12,68600 ;; Inventory: $70,000
+- line dark 4,70000 34,72000 at=11,72800 ;; Payable: $2,000 loss
+- line green 34,72000 62,69000 at=48,72800 ;; Payable: $3,000 gain
+[phone]
+chart h=560 x=0..66 y=67000..75000:2000 $ xt="4 Dec 1, 34 Dec 31, 62 Jan 30"
+- line gray 4,70000 62,70000 at=2,68600 ;; Inventory
+- line dark 4,70000 34,72000 at=2,73600 ;; $2,000 loss
+- line green 34,72000 62,69000 at=38,73600 ;; $3,000 gain
+```
+
 <MultipleChoice id="MCQ-FAR-00665">
 
 On December 10, Year 1, Panda Industries, whose functional currency is the U.S. dollar, bought inventory from a supplier in the United Kingdom for £300,000, payable in pounds on February 10, Year 2. The spot rate was \$1.25 per pound on December 10 and \$1.29 per pound on December 31, Year 1. At year-end, Panda still held all of the inventory, and its net realizable value was well above cost. What amounts should Panda report for the inventory and for the accounts payable, respectively, in its December 31, Year 1, balance sheet?
@@ -308,6 +374,18 @@ Dr. Foreign currency loss[lo] 60,000
 ```
 
 Bear reports interest expense of \$16,800 and a transaction loss of \$60,600 for the year.
+
+```drawing
+# Three rates in one loan
+text: A timeline from October 1 to December 31. On October 1, a euro is $1.10, and Bear owes $1,100,000. Interest expense builds up over the three months at the average rate of $1.12. On December 31, a euro is $1.16, and Bear owes $1,160,000 and $17,400 of interest.
+slide: far/14.5/loan/3
+timeline 0..60 pad=60
+- 6 w=440 October 1, at $1.10 ;; Owes $1,100,000
+- span green 6..52 Interest expense: the average rate, $1.12
+- 52 w=440 December 31, at $1.16 ;; Owes $1,160,000 // and $17,400 of interest
+```
+
+Netflix borrowed like this too: €1.3 billion of notes due in May 2027. The euros never change, but the same notes were about \$1.39 billion at the end of 2022 and \$1.43 billion at the end of 2023. On all of its euro notes together, Netflix had a remeasurement [gain of \$353 million in 2022](https://www.sec.gov/Archives/edgar/data/1065280/000106528023000035/R14.htm), when the euro weakened, and a [loss of \$176 million in 2023](https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/R15.htm), when it strengthened. Both went to net income years before the 2027 notes were due.
 
 <MultipleChoice id="MCQ-FAR-00666">
 
