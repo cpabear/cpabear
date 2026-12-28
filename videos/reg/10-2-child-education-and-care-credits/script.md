@@ -121,7 +121,7 @@ table One child, and no tax to pay | Amount
 text @lo5 Irma and Harry earn enough for __@lo5b the whole $1,700__
 ```
 
-Now meet our family. [ir] This is Irma, [ha] and Harry, and they have [ti1] three children. [co] This one is Cody. [jn] They file [jnb] a joint return for 2026. [ag] Their adjusted gross income is [agb] $73,000, [tx] and before any credits, their tax is [txb] $4,400. [kids] Start with the children, and ask how old each one is [ti2] on December 31. [c2] The [c2b] child tax credit [c9] is for a child [c9b] under 17, and Cody's 9. [c4] He and one of his parents need [c4b] a Social Security number. [c3] For 2026, it's [c3b] $2,200. [tw] The twins are 19, so they're [ti5] too old for it. [t2] But there's a smaller one, the [t2b] credit for other dependents. [t4] The twins are [t4b] still dependents, [t3] so it's [t3b] $500 for each of them. [bk] Now ask how much [ti3] can come back. [b1] For Cody, it's [b1b] up to $1,700. [b2] For the twins, it's [b2b] nothing. [b3] So they have [b3b] $3,200 of credits, and part of that is refundable. [low] A parent who earns very little may [ti4] get less. What comes back can't be more than [lo1] 15% of the earned income over $2,500. [lo2] Say that a parent with one child earned [lo2b] $12,500, and has no tax to pay. [lo3] That's [lo3b] $10,000 over it, [lo4] so [lo4b] $1,500 comes back, not $1,700. [lo5] Irma and Harry earn enough to get [lo5b] all of it.
+Now meet our family. [ir] This is Irma, [ha] and Harry, and they have [ti1] three children. [co] This one is Cody. [jn] They file [jnb] a joint return for 2026. [ag] Their adjusted gross income is [agb] $73,000, [tx] and before any credits, their tax is [txb] $4,400. [kids] Start with the children, and ask how old each one is [ti2] on December 31. [c2] The [c2b] child tax credit [c9] is for a child [c9b] under 17, and Cody's 9. [c4] He and one of his parents need [c4b] a Social Security number. [c3] For 2026, it's [c3b] $2,200. [tw] The twins are 19, so they're [ti5] too old for it. [t2] But there's a smaller one, the [t2b] credit for other dependents. [t4] The twins are [t4b] still dependents, [t3] so it's [t3b] $500 for each of them. [bk] Now ask how much [ti3] can come back. [b1] For Cody, it's [b1b] up to $1,700. [b2] For the twins, it's [b2b] nothing. [b3] So they have [b3b] $3,200 of credits, and part of that is refundable. [low] A parent who earns very little may [ti4] get less. What comes back can't be more than [lo1] 15% of the earned income over $2,500. [lo2] Say that a parent with one child earned [lo2b] $12,500, and has no tax to pay. [lo3] That's [lo3b] $10,000 above $2,500, [lo4] so [lo4b] $1,500 comes back, not $1,700. [lo5] Irma and Harry earn enough to get [lo5b] all of it.
 
 ## A high income shrinks it (shrink)
 
@@ -281,17 +281,17 @@ stack @en max=9250 Their credits: $9,250
 - @k3 (hatch) 1150 __@k3b=yellow $1,150__ ;; Lost
 text @k4 The tax __@k4b withheld from their pay__ comes back, too
 --- @lc
-# One more credit may be __@ti4=yellow worth nothing__
+# What does __@ti4 one more credit__ add?
 [left 38]
 image evening-class 1:1 w=500
 [right]
 list plain
 - @l1 Harry's class for his job: __@l1b $3,000__
 - @l2 Lifetime learning credit: __@l2b $600__
-- @l3 They get back __@l3b=yellow* nothing more__
+- @l3! They get back __@l3b=yellow* nothing more__
 ```
 
-So what do they get back? First, split the credits [ti1] into two parts. [z1] All [z1b] $1,050 of the care credit stops at zero. [z2] For college, [z2b] $3,000 stops there, and [z2c] $2,000 can come back. [z3] For the children, it's [z3b] $1,500, and [z3c] $1,700. [z4] So [z4b] $5,550 can only cut the tax, and [z4c] $3,700 can come back. [wf] Now take them off [ti2] the tax. [w0] It starts at [w0b] $4,400. [s1] The care credit takes off [s1b] $1,050. [s2] College takes off [s2b] $3,000. [s3] Now there's just $350 of tax left, so the credits for the children can use only [s3b] $350. [zz] The tax is zero. Now only the refundable parts count. [p1] There's [p1b] $1,700 for Cody, [p2] and [p2b] $2,000 for college. [en] So where did [ti3] all $9,250 of their credits go? [k1] [k1b] $4,400 paid the tax. [k2] [k2b] $3,700 comes back. [k3] And [k3b] $1,150 is lost. [k4] Whatever tax was [k4b] withheld from their pay comes back, too. [lc] Now change one fact. [l1] Harry takes an evening class for his job, and it costs [l1b] $3,000. [l2] At 20%, that's a lifetime learning credit of [l2b] $600. [l3] So how much more do they get back? [l3b] Nothing. There's no tax left to take it off, so to them, it's [ti4] worth nothing.
+So what do they get back? First, split the credits [ti1] into two parts. [z1] All [z1b] $1,050 of the care credit stops at zero. [z2] For college, [z2b] $3,000 stops there, and [z2c] $2,000 can come back. [z3] For the children, it's [z3b] $1,500, and [z3c] $1,700. [z4] So [z4b] $5,550 can only cut the tax, and [z4c] $3,700 can come back. [wf] Now take them off [ti2] the tax. [w0] It starts at [w0b] $4,400. [s1] The care credit takes off [s1b] $1,050. [s2] College takes off [s2b] $3,000. [s3] Now there's just $350 of tax left, so the credits for the children can use only [s3b] $350. [zz] The tax is zero. Now only the refundable parts count. [p1] There's [p1b] $1,700 for Cody, [p2] and [p2b] $2,000 for college. [en] So where did [ti3] all $9,250 of their credits go? [k1] [k1b] $4,400 paid the tax. [k2] [k2b] $3,700 comes back. [k3] And [k3b] $1,150 is lost. [k4] Whatever tax was [k4b] withheld from their pay comes back, too. [lc] Now add [ti4] one more credit. [l1] Harry takes an evening class for his job, and it costs [l1b] $3,000. [l2] At 20%, that's a lifetime learning credit of [l2b] $600. So how much more do they get back? [l3] [l3b] Nothing. There's no tax left to take it off, so it's worth nothing.
 
 ## Other credits to know (others)
 
@@ -325,7 +325,7 @@ buckets
   - @i7 Lifetime learning
 ```
 
-There are two more credits that [ti1] can pay out. [v1] The [v1b] earned income credit is for people who work and don't earn much, and all of it [v2] can come back. But with too much [v3] investment income, they lose the whole credit. [u1] The [u1b] adoption credit is split. [u2] Up to $5,120 comes back in 2026, and the rest carries forward for [u3] up to five years. [xx] And watch the dates, because the energy credits [ti2] have ended. [x4] The ones for work on a home, such as solar panels, ended after [x4b] 2025. [x5] For clean vehicles, it was [x5b] September 30, 2025. [x6] For a charger at home, it was [x6b] June 30, 2026. [x7] And with solar panels, what counts is when they were [x7b] installed, not when they were paid for. [so] So sort the credits by [ti3] what can come back. [i1] [i1b] All of the earned income credit. [i2] [i2b] Part of the child tax credit, [i3] the American opportunity credit, [i4] and the adoption credit. [i5] And [i5b] none of the credit for other dependents, [i6] the one for care, [i7] or lifetime learning.
+Two more credits [ti1] can pay out, too. [v1] The [v1b] earned income credit is for people who work and don't earn much, and all of it [v2] can come back. But with too much [v3] investment income, they lose the whole credit. [u1] The [u1b] adoption credit is split. [u2] Up to $5,120 comes back in 2026, and the rest carries forward for [u3] up to five years. [xx] And watch the dates, because the energy credits [ti2] have ended. [x4] The ones for work on a home, such as solar panels, ended after [x4b] 2025. [x5] For clean vehicles, it was [x5b] September 30, 2025. [x6] For a charger at home, it was [x6b] June 30, 2026. [x7] And with solar panels, what counts is when they were [x7b] installed, not when they were paid for. [so] So sort the credits by [ti3] what can come back. [i1] [i1b] All of the earned income credit. [i2] [i2b] Part of the child tax credit, [i3] the American opportunity credit, [i4] and the adoption credit. [i5] And [i5b] none of the credit for other dependents, [i6] the one for care, [i7] or lifetime learning.
 
 ## The credits on one screen (recap)
 
@@ -344,4 +344,4 @@ Let's go from the tax [ti1] to the money back. [r1] A credit comes off the tax, 
 
 ## Where to go next (outro)
 
-So before you count on a credit, ask whether it stops at zero. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on one family's credits. [next] In the next video, somebody works for herself, and pays two taxes on the same profit. We'll go from her sales to both of them. [date] See you there.
+So before you count on a credit, ask whether it stops at zero. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on one family's credits. [next] In the next video, somebody works for herself, and pays two taxes on the same profit. We'll work out her profit, and then the second tax. [date] See you there.

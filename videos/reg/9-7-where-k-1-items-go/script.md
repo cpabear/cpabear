@@ -27,7 +27,7 @@ big @cf Cedar Point, __@kn Knott's Berry Farm__, // and other amusement parks
 list plain
 - @nys Traded on the __@nysb New York Stock Exchange__
 - @ptn But __@ptnb* a partnership__, until July 2024
-small Cedar Fair, L.P., Form 10-K for 2023
+small Cedar Fair, L.P., Form 10-K for 2023, // and tax instruction booklet for 2024
 --- @bk
 # Its booklet said __@ti3 where each number goes__
 table On Cedar Fair's K-1 | On your return
@@ -46,7 +46,7 @@ small Cedar Fair, L.P., 2023 tax instruction booklet, and Form 10-K for 2023
 # Not every business __@ti1 sends one__
 table The business | It files | Its owner uses
 - @w1 One owner, __@w1b no corporation__ | @w1c __@w1d=yellow* No return of its own__ | @w1e __@w1f Schedule C__
-- @w2 __@w2b A partnership__, or an LLC // with two or more owners | @w2c __@w2d Form 1065__ | @w2e __@w2f* A K-1__
+- @w2 __@w2b A partnership__, like most LLCs // with two or more owners | @w2c __@w2d Form 1065__ | @w2e __@w2f* A K-1__
 - @w3 __@w3b An S corporation__ | @w3c __@w3d Form 1120-S__ | @w3e __@w3f* A K-1__
 --- @cnt
 # Millions of people __@ti4 get one__
@@ -74,7 +74,7 @@ buckets h=200
 text @s3 Both are taxed on it, __@s3b* paid out or not__
 ```
 
-So who sends one? [w1] If a business has one owner, and it [w1b] isn't a corporation, [w1c] it has [w1d] no return of its own. That includes most LLCs with one owner. [w1e] It all goes on the owner's [w1f] Schedule C. [ti1] [w2] [w2b] A partnership, or an LLC with two or more owners, [w2c] files [w2d] Form 1065, [w2e] and [w2f] each owner gets a K-1. [w3] So does [w3b] an S corporation, [w3c] on [w3d] {Form 1120-S|Form eleven twenty S}. [w3e] Its shareholders get [w3f] a K-1, too. [cnt] And [ti4] a lot of people get one. For 2023, [n1] [n1b] partnerships sent about [n1c] 24.5 million of them, to about [n1d] 12.1 million people. [n2] And [n2b] S corporations sent about [n2c] 8.8 million, to about [n2d] 7.3 million people. [ing] Now, [in] meet Ingrid. [kp] [ti2] Kodiak Partners runs an ice rink. She's [gpb] a general partner with [kpb] 25% of it, and she's the manager. [cas] In 2026, it paid her [casb] $54,000 in cash. [tax] But her K-1 adds [taxb] $67,000 to her income. That isn't a mistake. [shr] She's taxed on her share, not on [ti3] the cash. [s1] In a partnership, the share is whatever [s1b] the agreement says. [s2] In an S corporation, it has to go by [s2b] the shares you owned, and [s2c] for how many days. [s3] Either way, you're taxed on it, [s3b] paid out or not.
+So who [ti1] sends one? [w1] If a business has one owner, and it [w1b] isn't a corporation, [w1c] it has [w1d] no return of its own. That includes most LLCs with one owner. [w1e] It all goes on the owner's [w1f] Schedule C. [w2] [w2b] A partnership, like most LLCs with two or more owners, [w2c] files [w2d] Form 1065, [w2e] and [w2f] each owner gets a K-1. [w3] So does [w3b] an S corporation, [w3c] on [w3d] {Form 1120-S|Form eleven twenty S}. [w3e] Its shareholders get [w3f] a K-1, too. [cnt] And [ti4] a lot of people get one. For 2023, [n1] [n1b] partnerships sent about [n1c] 24.5 million of them, to about [n1d] 12.1 million people. [n2] And [n2b] S corporations sent about [n2c] 8.8 million, to about [n2d] 7.3 million people. [ing] Now, [in] meet Ingrid. [kp] [ti2] Kodiak Partners runs an ice rink. She's [gpb] a general partner with [kpb] 25% of it, and she's the manager. [cas] In 2026, it paid her [casb] $54,000 in cash. [tax] But her K-1 adds [taxb] $67,000 to her income. That isn't a mistake. [shr] She's taxed on her share, not on [ti3] the cash. [s1] In a partnership, the share is whatever [s1b] the agreement says. [s2] In an S corporation, it has to go by [s2b] the shares you owned, and [s2c] for how many days. [s3] Either way, you're taxed on it, [s3b] paid out or not.
 
 ## Why there are so many lines (why)
 
@@ -130,7 +130,7 @@ svg h=580
 <text x="44" y="334" hl="d3">Interest</text><text x="640" y="334" text-anchor="end">500</text>
 <text x="750" y="334" hl="d4">Charitable contributions</text><text x="1346" y="334" text-anchor="end">3,000</text>
 <text x="44" y="416" hl="d3">Qualified dividends</text><text x="640" y="416" text-anchor="end">1,500</text>
-<text x="750" y="416">Tax-exempt interest</text><text x="1346" y="416" text-anchor="end">1,000</text>
+<text x="750" y="416" hl="d3">Tax-exempt interest</text><text x="1346" y="416" text-anchor="end">1,000</text>
 <text x="44" y="498" hl="d3">Long-term capital gain</text><text x="640" y="498" text-anchor="end">4,000</text>
 <text x="750" y="498" hl="d5">Distributions</text><text x="1346" y="498" text-anchor="end">30,000</text></g>
 --- @r0
@@ -175,7 +175,7 @@ buckets h=190
 --- @oth
 # And some lines are only __@ti5 information__
 table Also on many K-1s | You need it for
-- @j1 __@j1b Qualified business income__ | @j1c The 20% deduction, __@j1d on Form 8995__
+- @j1 __@j1b Qualified business income__ | @j1c The 20% deduction, __@j1d on Form 8995__ or 8995-A
 - @j2 __@j2b Foreign taxes__ that it paid | @j2c A credit, __@j2d on Form 1116__
 - @j3 __@j3b Self-employment earnings__ | @j3c Self-employment tax, __@j3d on Schedule SE__
 ```
@@ -281,10 +281,11 @@ list plain
 - @a3 Then __@a3b payroll tax__ is owed on them
 --- @not
 # Even for Ingrid, __@ti4 not every line counts__
-table Ingrid in 2027 | Self-employment income
+table Ingrid in 2027 | Amount
 - @n1 Guaranteed payment for her work | ((@n1b=black $24,000))
 - @n2 Her share of the ordinary loss | ((@n2b=black (4,000)))
-- (total) @n3 Before the 92.35% step | ((@n3b $20,000))
+- (total) @n3 Self-employment income | ((@n3b $20,000))
+small @n3b The tax is then figured on 92.35% of it
 note @n4 Left out ;; __@n4b=yellow Interest, dividends, and gains__, and __@n5 rent from real estate__
 ```
 

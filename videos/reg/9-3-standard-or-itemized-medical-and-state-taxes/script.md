@@ -11,7 +11,7 @@ links: Adjustments and Deductions: the chapter, practice questions, and a simula
 ## One number, or your own list (hook)
 
 ```screen
-# After AGI, __@ti1 one more amount__ comes off
+# After AGI, __@ti1 one of two amounts__ comes off
 [left 42]
 image stack-or-block 1:1 w=500
 [right]
@@ -25,10 +25,11 @@ columns h=340 bare lines=2
 - @f1 gray 2017 // __@f1b 31%__ | 31
 - @f2 gray 2018 // __@f2b 11%__ | 11
 - @f3 green 2023 // __@f3b 9%__ | 9
+text @nl From 2018: __@nlb a larger standard deduction__, and a cap on state taxes
 small IRS, Publication 4801, tax years 2017, 2018, and 2023
 ```
 
-After adjusted gross income, or AGI, almost everybody gets to take off [ti1] one more amount. [std] It can be [std2] the standard deduction, and that's one number from the law. [itm] Or you can [itm2] itemize, and that means you add up certain costs of your own. [lar] You'd take whichever is [lar2] larger. [fig] So how many people [ti2] itemize? [f1] For 2017, it was about [f1b] 31% of returns. Then a new law made the standard deduction much larger, and it put a cap on state taxes. [f2] For 2018, it was about [f2b] 11%, [f3] and for 2023, about [f3b] 9%. [title] In this video, we'll start with [number] the number to beat. Then we'll build one family's list. We'll see [care] which medical costs count, [floor] and how much of them is lost. We'll add [taxes] their state and local taxes, [cap] and the cap on those, [shrink] which shrinks for people with high incomes. [both] And then we'll work out the family's return both ways.
+After adjusted gross income, or AGI, almost everybody gets to take off [ti1] one of two amounts. [std] It can be [std2] the standard deduction, and that's one number from the law. [itm] Or you can [itm2] itemize, and that means you add up certain costs of your own. [lar] You'd take whichever is [lar2] larger. [fig] So how many people [ti2] itemize? [f1] For 2017, it was about [f1b] 31% of returns. [nl] Then a new law made [nlb] the standard deduction much larger, and it put a cap on state taxes. [f2] For 2018, it was about [f2b] 11%, [f3] and for 2023, about [f3b] 9%. [title] In this video, we'll start with [number] the number to beat. Then we'll build one family's list. We'll see [care] which medical costs count, [floor] and how much of them is lost. We'll add [taxes] their state and local taxes, [cap] and the cap on those, [shrink] which shrinks for people with high incomes. [both] And then we'll work out the family's return both ways.
 
 ## The number to beat (number)
 
@@ -50,13 +51,14 @@ table Single, 70, and blind |
 - (total) @o4 Total | ((@o4b $20,200))
 small @o5 On a married person's return, each one adds $1,650.
 --- @dep
-# A dependent's is __@ti3=yellow smaller__
+# A dependent's is __@ti3=yellow usually smaller__
 [left 40]
 image student 1:1 w=460
 [right]
 table A student a parent can claim | 2026
 - @d1 No pay from work | ((@d1b $1,350))
-- @d2 $3,000 of pay, __@d2a plus $450__ | ((@d2b $3,450))
+- @d2 __@d2c $3,000 of pay__, __@d2a plus $450__ | ((@d2b $3,450))
+- @dm At most, the regular one | __@dmb $16,100__
 text @d3 Interest __@d3b=yellow does not raise it__
 --- @zero
 # Three people get __@ti4=yellow* none at all__
@@ -66,7 +68,7 @@ cards h=210
 - @z3 ![calendar] Has a short // year, after // __@z3b changing it__
 ```
 
-First, the number to beat. Here's [ti1] 2026. [n1] For a single person, or somebody who's married and files separately, it's [n1b] $16,100. [n2] For a head of household, it's [n2b] $24,150, [n3] and on a joint return, it's [n3b] $32,200. [old] It grows [ti2] at 65, or if you're blind. [o1] Take a single person who's 70 and blind. [o2] They add [o2b] $2,050 for their age, [o3] and [o3b] $2,050 more for being blind, [o4] so they get [o4b] $20,200. [o5] For a married person, each of those is $1,650. [dep] It's [ti3] smaller if somebody can claim you as a dependent. [d1] With no pay from work, it's [d1b] $1,350. [d2] With pay, it's that pay [d2a] plus $450. So a student who earned $3,000 gets [d2b] $3,450. [d3] Interest on their savings [d3b] doesn't raise it. [zero] And three people get [ti4] none at all. [z1] One is married and files separately, and [z1b] the spouse itemizes. [z2] One is [z2b] a nonresident alien. [z3] And one files for a short year, because they [z3b] changed their tax year.
+First, the number to beat. Here's [ti1] 2026. [n1] For a single person, or somebody who's married and files separately, it's [n1b] $16,100. [n2] For a head of household, it's [n2b] $24,150, [n3] and on a joint return, it's [n3b] $32,200. [old] It grows [ti2] at 65, or if you're blind. [o1] Take a single person who's 70 and blind. [o2] They add [o2b] $2,050 for their age, [o3] and [o3b] $2,050 more for being blind, [o4] so they get [o4b] $20,200. [o5] For a married person, each of those is $1,650. [dep] It's [ti3] usually smaller if somebody can claim you as a dependent. [d1] With no pay from work, it's [d1b] $1,350. [d2] With pay, it's that pay [d2a] plus $450, if that's more. So a student who earned [d2c] $3,000 gets [d2b] $3,450. [dm] It never goes above [dmb] the regular amount. [d3] Interest on their savings [d3b] doesn't raise it. [zero] And three people get [ti4] none at all. [z1] One is married and files separately, and [z1b] the spouse itemizes. [z2] One is [z2b] a nonresident alien. [z3] And one files for a short year, because they [z3b] changed their tax year.
 
 ## Which medical costs count? (care)
 
@@ -99,7 +101,7 @@ buckets h=210
 - @h1 ![ramp] Elsa's ramp: $2,700
   - @h2 It adds __@h2b nothing__ to the value
   - @h3 __@h3b* All $2,700__ counts
-- @h4 ![ladder] An elevator: $30,000
+- @h4 ![builder] An elevator: $30,000
   - @h5 It adds __@h5b $18,000__ to the value
   - @h6 __@h6b* $12,000__ counts
 --- @stay
@@ -114,7 +116,7 @@ table Six nights, at $120 a night |
 text @s4 Their meals __@s4b=yellow do not count__
 ```
 
-[el] Elsa and [ra] Ralph are married, and they file a joint return. [ag] Their AGI for 2026 is [ag2] $110,000. [br] In February, their daughter broke her leg on a ski trip, so it was [ti1] an expensive year. [br2] The insurance paid most of the bills, and they [br3] paid the rest. So which costs [yes] [ti2] count? [y1] [y1b] Doctors, dentists, and hospitals. [y2] Medicine, if it's [y2b] prescribed, and insulin. [y3] Getting to the care, [y3b] for the patient, and for a parent who has to go along. [y4] And health insurance that they [y4b] paid for with money after tax. [no] Some costs [ti3] don't. [x1] That's [x1b] a gym, [x2] [x2b] most cosmetic surgery, [x3] and medicine [x3b] without a prescription. [x4] And you can't count what [x4b] an HSA, a health savings account, or the insurance paid. [home] For work on a house, [ti4] look at its value. [h1] They built a ramp to the front door for $2,700. [h2] A ramp usually adds [h2b] nothing to the value, [h3] so [h3b] all of it counts. [h4] But say somebody puts in an elevator for $30,000, [h5] and the house is worth [h5b] $18,000 more. [h6] Then only the difference counts, [h6b] $12,000. [stay] And Elsa stayed near the hospital with her daughter. The room was $120 a night, but there's [ti5] a limit. [s1] It's [s1b] $50 a night for each person. [s2] For two people, that's $100, [s3] and for six nights, it's [s3b] $600. [s4] Their meals [s4b] don't count.
+[el] Elsa and [ra] Ralph are married, and they file a joint return. [ag] Their AGI for 2026 is [ag2] $110,000. [br] In February, their daughter broke her leg on a ski trip, so it was [ti1] an expensive year. [br2] The insurance paid most of the bills, and they [br3] paid the rest. So which costs [yes] [ti2] count? [y1] [y1b] Doctors, dentists, and hospitals. [y2] Medicine, if it's [y2b] prescribed, and insulin. [y3] Getting to the care, [y3b] for the patient, and for a parent who has to go along. [y4] And health insurance that they [y4b] paid for with money after tax. [no] Some costs [ti3] don't. [x1] That's [x1b] a gym, [x2] [x2b] most cosmetic surgery, [x3] and medicine [x3b] without a prescription. [x4] And you can't count what came out of [x4b] an HSA, a health savings account, or what the insurance paid. [home] For work on a house, [ti4] look at its value. [h1] They built a ramp to the front door for $2,700. [h2] A ramp usually adds [h2b] nothing to the value, [h3] so [h3b] all of it counts. [h4] But say somebody puts in an elevator for $30,000, [h5] and the house is worth [h5b] $18,000 more. [h6] Then only the difference counts, [h6b] $12,000. [stay] And Elsa stayed near the hospital with her daughter. The room was $120 a night, but there's [ti5] a limit. [s1] It's [s1b] $50 a night for each person. [s2] For two people, that's $100, [s3] and for six nights, it's [s3b] $600. [s4] Their meals [s4b] don't count.
 
 ## The floor under medical costs (floor)
 
@@ -134,13 +136,13 @@ stack @c2 max=19600 Their medical costs: $19,600
 - @c4 green 11350 __@c4b* $11,350__ ;; Itemized deduction
 --- @real
 # The floor __@ti3 on 3.8 million returns__
-stack @r1 max=118 They listed $118.0 billion of medical costs
-- @r2 (hatch) 28.8 __@r2b=yellow $28.8 billion__ ;; Under the floor
-- @r3 green 89.2 __@r3b $89.2 billion__ ;; Deducted
-small IRS, Publication 4801, tax year 2023, estimates, for returns with costs above the floor
+stack @r1 max=118 They listed __@r1b $118 billion__ of medical costs
+- @r2 (hatch) 29 __@r2b=yellow $29 billion__ ;; Under the floor
+- @r3 green 89 __@r3b $89 billion__ ;; Deducted
+small Rounded, from IRS, Publication 4801, tax year 2023, estimates, for returns that deducted them
 ```
 
-[a1] Now [ti1] add them up. They paid $14,500 to the hospital and the surgeon, [a2] $1,800 for prescriptions, [a3] $2,700 for the ramp, [a4] and $600 for the room. [a5] That's [a5b] $19,600. [cut] But they can't deduct all of that, because medical costs have a floor. The first [ti2] 7.5% of AGI is lost. [c1] For them, 7.5% of $110,000 [c1b] is [c1c] $8,250. [c2] So out of $19,600, [c3] the first [c3b] $8,250 does nothing, [c4] and they deduct [c4b] $11,350. [real] For 2023, about [ti3] 3.8 million returns had costs above the floor. [r1] They listed $118 billion, [r2] and about [r2b] $29 billion of that was under it. [r3] The other [r3b] $89 billion was deducted.
+[a1] Now [ti1] add them up. They paid $14,500 to the hospital and the surgeon, [a2] $1,800 for prescriptions, [a3] $2,700 for the ramp, [a4] and $600 for the room. [a5] That's [a5b] $19,600. [cut] But they can't deduct all of that, because medical costs have a floor. The first [ti2] 7.5% of AGI is lost. [c1] For them, 7.5% of $110,000 [c1b] is [c1c] $8,250. [c2] So out of $19,600, [c3] the first [c3b] $8,250 does nothing, [c4] and they deduct [c4b] $11,350. [real] For 2023, about [ti3] 3.8 million returns deducted medical costs. [r1] They listed [r1b] $118 billion, [r2] and about [r2b] $29 billion of that was under it. [r3] The other [r3b] $89 billion was deducted.
 
 ## Which taxes count? (taxes)
 
@@ -197,10 +199,10 @@ stack @fc2 max=100 State and local taxes
 - @fc2 (hatch) 40 __@fc2b=yellow Lost__ ;; Over the cap
 --- @old23
 # For 2023, a cap __@ti1=yellow cut off most of it__
-stack @q1 max=331.8 They listed $331.8 billion of state and local taxes
-- @q2 green 121.1 __@q2b $121.1 billion__ ;; Deducted
-- @q3 (hatch) 210.7 __@q3b=yellow $210.7 billion__ ;; Over the cap of that time
-small IRS, Publication 4801, tax year 2023, estimates
+stack @q1 max=332 They listed __@q1b $332 billion__ of state and local taxes
+- @q2 green 121 __@q2b $121 billion__ ;; Deducted
+- @q3 (hatch) 211 __@q3b=yellow $211 billion__ ;; Over the cap of that time
+small Rounded, from IRS, Publication 4801, tax year 2023, estimates
 --- @now
 # Now the cap __@ti2* is higher__
 columns h=330 $ bare lines=2
@@ -211,7 +213,7 @@ columns h=330 $ bare lines=2
 text @k5 Elsa and Ralph: $13,200, so __@k5b* all of it counts__
 ```
 
-The medical costs had a floor, and these taxes [ti3] have a cap. [fc1] A floor [fc1b] cuts off the bottom, [fc2] and a cap [fc2b] cuts off the top. [old23] How much can that be? [q1] For 2023, people who itemized listed about $332 billion of state and local taxes. [q2] But they could only deduct about [q2b] $121 billion. [q3] The cap of that time [ti1] cut off [q3b] the rest. [now] Now the cap [ti2] is higher. [k1] It was [k1b] $10,000 through 2024. [k2] For 2025, it went up to [k2b] $40,000, [k3] and for 2026, it's [k3b] $40,400. It grows by 1% a year through 2029. [k4] Then in 2030, it goes back to [k4b] $10,000. [k5] Elsa and Ralph have $13,200, so [k5b] all of it counts.
+The medical costs had a floor, and these taxes [ti3] have a cap. [fc1] A floor [fc1b] cuts off the bottom, [fc2] and a cap [fc2b] cuts off the top. [old23] How much can that be? [q1] For 2023, people who itemized listed about [q1b] $332 billion of state and local taxes. [q2] But they could only deduct about [q2b] $121 billion. [q3] The cap of that time [ti1] cut off most of it, [q3b] about $211 billion. [now] Now the cap [ti2] is higher. [k1] It was [k1b] $10,000 through 2024. [k2] For 2025, it went up to [k2b] $40,000, [k3] and for 2026, it's [k3b] $40,400. It grows by 1% a year through 2029. [k4] Then in 2030, it goes back to [k4b] $10,000. [k5] Elsa and Ralph have $13,200, so [k5b] all of it counts.
 
 ## When a high income shrinks the cap (shrink)
 
@@ -274,7 +276,7 @@ table Elsa and Ralph, 2026 |
 - @b3 Mortgage interest | __@b3b 8,900__
 - (total) @b4 Itemized deductions | ((@b4b $33,450))
 --- @bar
-# Yes, but __@ti4 only just__
+# Does it beat __@ti4 the standard deduction__?
 stack @br0 max=36000 Their list: $33,450
 - @br1 green 11350 $11,350 ;; Medical
 - @br2 gray 13200 $13,200 ;; Taxes
@@ -286,7 +288,7 @@ text @br5 It is over the line __@br5b* because of the leg__
 table | Standard | Itemized
 - @g1 AGI | $110,000 | $110,000
 - @g2 Deduction | __@g2b (32,200)__ | __@g2c (33,450)__
-- (total) @g3 Taxable income | $77,800 | ((@g3b $76,550))
+- (total) @g3 Taxable income | ((@g3a=black $77,800)) | @g3c ((@g3b $76,550))
 text @g4 They __@g4b* itemize__
 --- @wo
 # What if __@ti3 nobody broke a leg__?
@@ -298,7 +300,7 @@ text @u5 Medical costs of $2,000 are __@u5b=yellow* all under the floor__
 text @u6 They take __@u6b* the standard deduction__
 ```
 
-So now Elsa and Ralph can do their return both ways. On a joint return, the number to beat is [ti1] $32,200. [b1] Their medical costs above the floor are [b1b] $11,350. [b2] Their state and local taxes are [b2b] $13,200. [b3] And they paid [b3b] $8,900 of interest on their mortgage, which all counts. [b4] The list comes to [b4b] $33,450. [bar] [br0] So does it beat the standard deduction? [br1] Here are the medical costs, [br2] the taxes, [br3x] and the interest. [br4] And here's the line to beat. The list gets over it, but [ti4] only just, [br5] and only [br5b] because of the leg. [win] [g1] So itemizing wins, [ti2] by $1,250. [g2] With [g2b] the standard deduction, taxable income is $77,800. [g2c] With the list, [g3] it's [g3b] $76,550. [g4] So they [g4b] itemize. [wo] But what if [ti3] nobody had broken a leg? [u1] They'd still have [u2] the state and local taxes, [u3] and the interest, and that's $22,100. [u4] The number to beat is still $32,200. [u5] And with normal medical costs, say $2,000, [u5b] nothing gets above the floor. [u6] So in that kind of year, they'd take [u6b] the standard deduction.
+So now Elsa and Ralph can do their return both ways. On a joint return, the number to beat is [ti1] $32,200. [b1] Their medical costs above the floor are [b1b] $11,350. [b2] Their state and local taxes are [b2b] $13,200. [b3] And they paid [b3b] $8,900 of interest on their mortgage, which all counts. [b4] The list comes to [b4b] $33,450. [bar] [br0] So does it beat [ti4] the standard deduction? [br1] Here are the medical costs, [br2] the taxes, [br3x] and the interest. [br4] And here's the line to beat. The list gets over it, but not by much, [br5] and only [br5b] because of the leg. [win] [g1] So itemizing wins, [ti2] by $1,250. [g2] With [g2b] the standard deduction, [g3] taxable income is [g3a] $77,800. [g3c] With [g2c] the list, it's [g3b] $76,550. [g4] So they [g4b] itemize. [wo] But what if [ti3] nobody had broken a leg? [u1] They'd still have [u2] the state and local taxes, [u3] and the interest, and that's $22,100. [u4] The number to beat is still $32,200. [u5] And with normal medical costs, say $2,000, [u5b] nothing gets above the floor. [u6] So they'd take [u6b] the standard deduction.
 
 ## Before you choose (recap)
 

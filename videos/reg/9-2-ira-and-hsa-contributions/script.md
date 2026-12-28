@@ -154,6 +154,7 @@ table For 2026 | The limit
 - @who1 Under age 50 | ((@who1b $7,500))
 - @who2 Age 50 or older | ((@who2b $8,600))
 text @per It is not __@per2=yellow for each account__
+small IRS, Notice 2025-67
 --- @one
 # Both of his IRAs __@ti1* share one jar__
 [left 60]
@@ -183,7 +184,7 @@ list plain
 - @rh1 Up to a point: __@rh1b all the room__ that is left
 - @rh2 Above it: __@rh2b less room__
 - @rh3 Higher still: __@rh3b=yellow* no Roth__ at all
-text @rh4 The question gives you the range
+text @rh4 The question __@rh4b gives you the range__
 --- @co
 # Cora's husband has __@ti2 no pay__
 [left 40]
@@ -195,7 +196,7 @@ table On a joint return |
 - @c3 Each puts in an IRA | ((@c3b $7,500))
 text @c4 He can use __@c4b* her pay__
 --- @cap
-# But two IRAs cannot hold __@ti3* more than they earned__
+# But they cannot put in __@ti3* more than they earned__
 stack @s0 max=15000 They put in $15,000
 - @s1 green 7500 __@s1b $7,500__ ;; Cora
 - @s2 green 4500 __@s2b $4,500__ ;; Her husband
@@ -204,7 +205,7 @@ stack @s0 max=15000 They put in $15,000
 text @s4 The interest __@s4b=yellow* is not pay__
 ```
 
-Now the IRAs. [who1] For 2026, the limit is [who1b] $7,500. [who2] From age 50, it's $1,100 more, [who2b] or $8,600. And that's [ti5] for each person, [per] not [per2] for each account. [one] So a traditional IRA and a Roth IRA [ti1] share one jar. [jarb] Lars's holds [hold2x] $7,500. [lt] He put $5,000 in his traditional IRA, and [lt2] $3,500 in his Roth. [trad] The traditional one goes in first, so all [trad2] $5,000 fits. [roth] That leaves room for [roth2] $2,500 in the Roth, [over] and the last [over2] $1,000 is too much. [rh] For a Roth, [ti4] income matters, too. [rh1] Up to a point, you can use [rh1b] all the room that's left. [rh2] Above that, there's [rh2b] less and less, [rh3] and then you can't put in [rh3b] anything. [rh4] The range changes each year, so a question will give it to you. Lars is below it. [co] Next, meet Cora. She works part time in a flower shop, and her husband has [ti2] no pay at all. [c1] She earned [c1b] $12,000, [c2] and they have some interest. [c3] Each of them puts [c3b] $7,500 in an IRA. [c4] May he? Yes. On a joint return, he can use [c4b] her pay. [cap] But together, they can't put in [ti3] more than they earned. [s0] They put in $15,000, [line] and she earned $12,000. [s1] So Cora's [s1b] $7,500 fits, [s2] and [s2b] $4,500 of her husband's. [s3] The other [s3b] $3,000 is too much. [s4] And the interest doesn't help, because it [s4b] isn't pay.
+Now the IRAs. [who1] For 2026, the limit is [who1b] $7,500. [who2] From age 50, it's $1,100 more, [who2b] or $8,600. And that's [ti5] for each person, [per] not [per2] for each account. [one] So a traditional IRA and a Roth IRA [ti1] share one jar. [jarb] Lars's holds [hold2x] $7,500. [lt] He put $5,000 in his traditional IRA, and [lt2] $3,500 in his Roth. [trad] The traditional one goes in first, so all [trad2] $5,000 fits. [roth] That leaves room for [roth2] $2,500 in the Roth, [over] and the last [over2] $1,000 is too much. [rh] For a Roth, [ti4] income matters, too. [rh1] Up to a point, you can use [rh1b] all the room that's left. [rh2] Above that, there's [rh2b] less and less, [rh3] and then you can't put in [rh3b] anything. [rh4] The range changes each year, so a question will [rh4b] give it to you. Lars is below it. [co] Next, meet Cora. She works part time in a flower shop, and her husband has [ti2] no pay at all. [c1] She earned [c1b] $12,000, [c2] and they have some interest. [c3] Each of them puts [c3b] $7,500 in an IRA. [c4] May he? Yes. On a joint return, he can use [c4b] her pay. [cap] But together, they can't put in [ti3] more than they earned. [s0] They put in $15,000, [line] and she earned $12,000. [s1] So Cora's [s1b] $7,500 fits, [s2] and [s2b] $4,500 of her husband's. [s3] The other [s3b] $3,000 is too much. [s4] And the interest doesn't help, because it [s4b] isn't pay.
 
 ## Is it deductible? (deduct)
 
@@ -230,7 +231,7 @@ chart h=520 x=75..97 y=0..7500:2500 $ xt="81 $81 thousand, 91 $91 thousand"
 - @p2 line green 81,7500 91,0 dur=1.6
 - @p3 line green 91,0 97,0 at=93,1900 to=94.5 ;; Nothing
 - @dot dot dark 87,3000 at=88,3600 ;; Lars, $87,000
-small Up: the most he can deduct. Across: modified AGI. For a single person, 2026.
+small Up: the most he can deduct. Across: modified AGI. Single, 2026: IRS, Notice 2025-67.
 --- @stp
 # Lars keeps __@ti6 40%__ of it
 [left 40]
@@ -262,7 +263,7 @@ list plain
 - @tr4 A traditional IRA, but __@tr4b=yellow* no deduction__
 ```
 
-So the money fits. [ti1] Is it deductible? [d1] For an HSA, [d1b] yes, for what you put in yourself. [d2] For a Roth IRA, [d2b] never. [d3] And for a traditional IRA, [d3b] it depends. [d4] Do you, or your spouse, have [d4b] a retirement plan at work? If so, a high income can take the deduction away. [whose] So ask [ti4] whose plan it is. [z1] With no plan, for either spouse, [z1b] you can deduct all of it at any income. [z2] For a single person with a plan, the deduction [z2b] shrinks between these two numbers. [z3] On a joint return, [z3b] they're higher, [z4] and if only your spouse has the plan, [z4b] they're much higher. You don't have to memorize them. [ch] Lars is single, and he has a 401(k) plan at work, so his deduction [ti2] can phase out. [p1] With an AGI up to $81,000, he could deduct $7,500. [p2] Then it shrinks, [p3] and from $91,000, there's nothing. [dot] Lars's modified AGI is $87,000, so he's on the way down. [stp] How far? [e1] He's [e1b] $6,000 over the start, [e2] and the range is $10,000 wide. [e2b] So he loses [e2c] 60%, and he keeps [ti6] 40%. [e3] And 40% of $7,500 [e3b] is [e3c] $3,000. [non] But he put in $5,000. So what's [ti3] the other $2,000? [nn1] He deducts [nn1b] $3,000. [nn2] The [nn2b] $2,000 isn't deducted, [nn3] but it isn't [nn3b] too much, either. It fit in the jar. [nn4] So it's his [nn4b] basis, and it won't be taxed again when it comes out. [tr] There's also a new kind of traditional IRA, [ti5] for a child. [tr1] It's called a Trump account, and it started in July 2026. [tr2] The child has to be [tr2b] under 18, [tr3] the limit is [tr3b] $5,000 a year, [tr4] and there's [tr4b] no deduction.
+So the money fits. [ti1] Is it deductible? [d1] For an HSA, [d1b] yes, for what you put in yourself. [d2] For a Roth IRA, [d2b] never. [d3] And for a traditional IRA, [d3b] it depends. [d4] Do you, or your spouse, have [d4b] a retirement plan at work? If so, a high income can take the deduction away. [whose] So ask [ti4] whose plan it is. [z1] If nobody has one, [z1b] you can deduct all of it, at any income. [z2] For a single person with a plan, the deduction [z2b] shrinks between these two numbers. [z3] On a joint return, [z3b] they're higher, [z4] and if only your spouse has the plan, [z4b] they're much higher. You don't have to memorize them. [ch] Lars is single, and he has a 401(k) plan at work, so his deduction [ti2] can phase out. [p1] Up to a modified AGI of $81,000, he could deduct $7,500. [p2] Then it shrinks, [p3] and from $91,000, there's nothing. [dot] Lars's is $87,000, so he's on the way down. [stp] How far? [e1] He's [e1b] $6,000 over the start, [e2] and the range is $10,000 wide. [e2b] So he loses [e2c] 60%, and he keeps [ti6] 40%. [e3] And 40% of $7,500 [e3b] is [e3c] $3,000. [non] But he put in $5,000. So what's [ti3] the other $2,000? [nn1] He deducts [nn1b] $3,000. [nn2] The [nn2b] $2,000 isn't deducted, [nn3] but it isn't [nn3b] too much, either. It fit in the jar. [nn4] So it's his [nn4b] basis, and it won't be taxed again when it comes out. [tr] There's also a new kind of traditional IRA, [ti5] for a child. [tr1] It's called a Trump account, and it started in July 2026. [tr2] The child has to be [tr2b] under 18, [tr3] the limit is [tr3b] $5,000 a year, [tr4] and there's [tr4b] no deduction.
 
 ## What if it's too much? (spill)
 
@@ -344,7 +345,7 @@ Last, what's taxed [ti1] when it comes out? [o1] From an HSA, medical costs are 
 # Before you deduct a contribution
 recap
 - @r1 :user-check: Who may put money in? | IRA: __@k1* pay__. HSA: __@k2* the right plan__
-- @r2 :milk: How much fits in an HSA? | Your employer's money __@k3* counts__
+- @r2 :stethoscope: How much fits in an HSA? | Your employer's money __@k3* counts__
 - @r3 :users-round: How much fits in an IRA? | One limit, __@k4* traditional first__
 - @r4 :trending-down: Is it deductible? | A plan at work: it may __@k5* phase out__
 - @r5 :triangle-alert: Is it too much? | Take it out, or pay __@k6=yellow* 6% a year__

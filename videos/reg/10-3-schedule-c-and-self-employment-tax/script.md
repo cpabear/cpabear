@@ -30,14 +30,14 @@ list plain
 small Etsy, Form 10-K for 2025. Its survey is from October 2024, in six countries.
 --- @us
 # Only __@ti3 what is left__ is taxed
-stack @us max=2000 Businesses with one owner, 2023: $2 trillion came in
+stack @us max=2000 Sole proprietorships, 2023: __@u1 $2 trillion__ came in
 - @u2 gray 1623 __@u2b Expenses__ ;; Most of it
 - @u3 green 377 __@u3b $377 billion__ ;; Profit, after losses
 text @u4 They are on more than __@u4b 30 million__ tax returns
 small Rounded, from IRS Publication 4801, tax year 2023
 ```
 
-When you work for yourself, [ti1] one profit is taxed twice. [h1] First comes [h1b] the income tax, [h1c] on the profit and [h1d] everything else you earn. [h2] Then comes [h2b] the self-employment tax, [h2c] which pays for [h2d] Social Security and Medicare. [et] Many people work [ti2] on their own. Take Etsy, where people sell what they make. [e1] At the end of 2025, it had [e1b] 5.6 million active sellers. [e2] In its latest survey, in six countries, [e2b] 89% of sellers were businesses of one, [e3] and [e3b] 97% ran their shop from home. [us] In the United States, [u4] more than [u4b] 30 million returns for 2023 had a business with one owner. About $2 trillion came in. [u2] Most of it went to [u2b] expenses, [u3] and [u3b] $377 billion was left. Only [ti3] what's left is taxed. [title] In this video, we'll [income] count what comes in, [costs] take off what the business spent, [own] leave out the owner's own bills, and [home] deduct a room at home. Then we'll [profit] fill in Schedule C, [se] work out the self-employment tax, [half] deduct half of it, and [job] change a few facts.
+When you work for yourself, [ti1] one profit is taxed twice. [h1] First comes [h1b] the income tax, [h1c] on the profit and [h1d] everything else you earn. [h2] Then comes [h2b] the self-employment tax, [h2c] which pays for [h2d] Social Security and Medicare. [et] Many people work [ti2] on their own. Take Etsy, where many people sell what they make. [e1] At the end of 2025, it had [e1b] 5.6 million active sellers. [e2] In its latest survey, in six countries, [e2b] 89% of sellers were businesses of one, [e3] and [e3b] 97% ran their shop from home. [us] In the United States, [u4] more than [u4b] 30 million returns for 2023 had a sole proprietorship, a business that one person owns. About [u1] $2 trillion came in. [u2] Most of it went to [u2b] expenses, [u3] and [u3b] $377 billion was left. Only [ti3] what's left is taxed. [title] In this video, we'll [income] count what comes in, [costs] take off what the business spent, [own] leave out the owner's own bills, and [home] deduct a room at home. Then we'll [profit] fill in Schedule C, [se] work out the self-employment tax, [half] deduct half of it, and [job] change a few facts.
 
 ## What comes in (income)
 
@@ -96,7 +96,7 @@ buckets h=230
 --- @mm
 # How much counts depends on __@ti3 who eats, and why__
 columns h=400 max=100
-- @m7 gray Lunch with // a client | 50%
+- @m7 gray Lunch with // a client | ((@m7b=black 50%))
 - @m5 green Holiday party // for all employees | ((@m5b 100%))
 - @m6 gray Lunch at work, for the // employer's convenience | __@m6b=yellow 0%__
 small The 0% for meals at work starts in 2026
@@ -111,12 +111,12 @@ table Gifts to 20 shop owners | Amount
 - (total) @g3 For all 20 | ((@g3b $500))
 ```
 
-Now take off the costs. Each one has to be [ti1] ordinary and necessary for the business. [c1] Clay, glaze, boxes, and ads are easy. They were [c1b] $12,000. [c2] Her helper's wages were [c2b] $6,000, [c3] and wages count as long as they're [c3b] reasonable. [ml] But a meal counts for only [ti2] half. [m1] [m1b] Lunch with a client is 50%, and so is a meal on a business trip. [m2] Karen paid $1,000 for client lunches, so she deducts [m2b] $500. [m3] [m3b] Entertainment is zero. [m4] She gave a client concert tickets for $400, and that gets her [m4b] nothing. [mm] So look at [ti3] who eats, and why. [m7] With a client, it's half. [m5] But a holiday party for all of the employees is [m5b] 100%. [m6] And meals at work, for the employer's own convenience, are [m6b] zero, starting in 2026. [gf] And a gift counts only [ti4] up to $25 a person for the year. [g1] Karen gave 20 shop owners a bowl that cost [g1b] $40. [g2] Only [g2b] $25 of each one counts, [g3] so that's [g3b] $500.
+Now take off the costs. Each one has to be [ti1] ordinary and necessary for the business. [c1] Clay, glaze, boxes, and ads are easy. They were [c1b] $12,000. [c2] Her helper's wages were [c2b] $6,000, [c3] and wages count as long as they're [c3b] reasonable. [ml] But a meal counts for only [ti2] half. [m1] [m1b] Lunch with a client is 50%, and so is a meal on a business trip. [m2] Karen paid $1,000 for client lunches, so she deducts [m2b] $500. [m3] [m3b] Entertainment is zero. [m4] She gave a client concert tickets for $400, and that gets her [m4b] nothing. [mm] So look at [ti3] who eats, and why. [m7] With a client, it's [m7b] half. [m5] But a holiday party for all of the employees is [m5b] 100%. [m6] And meals at work, for the employer's own convenience, are [m6b] zero, starting in 2026. [gf] And a gift counts only [ti4] up to $25 a person for the year. [g1] Karen gave each of 20 shop owners a bowl that cost her [g1b] $40. [g2] Only [g2b] $25 of each one counts, [g3] so that's [g3b] $500.
 
 ## Her own bills stay off it (own)
 
 ```screen
-# The business account paid these, too
+# The business account __@ti1 paid these, too__
 [left 34]
 image wallet 1:1 w=420
 [right]
@@ -137,7 +137,7 @@ list plain
 - @q3 It does not cut // __@q3b=yellow her self-employment tax__
 ```
 
-The business account paid some other bills, too, but none of these go on Schedule C. [w1] Her federal income tax isn't [w1b] a business expense. [w2] Neither is [w2b] a fine that she pays to the city, even if she was making a delivery. [w3] Neither is [w3b] insurance on her life that would pay her husband. [w4] And her own health insurance [w4b] doesn't go there, either. [w5] It [w5b] doesn't matter which account paid. [hi] But health insurance is deducted [ti2] in another place. [q1] It goes on [q1b] Schedule 1, as an adjustment to income. [q2] So it cuts [q2b] her income tax. [q3] It doesn't cut [q3b] her self-employment tax, because that starts from the profit on Schedule C.
+The business account [ti1] paid some other bills, too, but none of these go on Schedule C. [w1] Her federal income tax isn't [w1b] a business expense. [w2] Neither is [w2b] a fine that she pays to the city, even if she was making a delivery. [w3] Neither is [w3b] insurance on her life that would pay her husband. [w4] And her own health insurance [w4b] doesn't go there, either. [w5] It [w5b] doesn't matter which account paid. [hi] But health insurance is deducted [ti2] in another place. [q1] It goes on [q1b] Schedule 1, as an adjustment to income. [q2] So it cuts [q2b] her income tax. [q3] It doesn't cut [q3b] her self-employment tax, because that starts from the profit on Schedule C.
 
 ## A room at home (home)
 
@@ -146,7 +146,7 @@ The business account paid some other bills, too, but none of these go on Schedul
 stairs
 - @s1 Is the space used // __@s1b only for business__? | @s1c No > No deduction
 - @s2 And used __@s2b regularly__? | @s2c No > No deduction
-- @s3 Is it her __@s3b main place // of business__? | @s3c Another way > Meets clients there
+- @s3 Is it her __@s3b main place // of business__? | @s3c Or > Sees clients, // separate building
 - @s4 (end) A home office // deduction
 --- @tm
 # Then she chooses __@ti2 one of two methods__
@@ -269,7 +269,7 @@ table Self-employment tax | Amount
 - (total) @g3 Too low by | ((@g3b $565))
 ```
 
-An employer deducts its half of these taxes. So Karen [ti1] takes half of hers off her income. [b1] Start with [b1b] $40,000. [b2] Half of the tax is [b2b] $2,826. [b3] Take off her health insurance, [b3b] $4,000. [b4] If that's the only income on her return, her adjusted gross income is [b4b] $33,174. [wr] But the half doesn't change [ti2] the self-employment tax itself. [x1] It goes on [x1b] Schedule 1, not on Schedule C. [x2] So that tax is [x2b] still $5,652. [x3] And [x3b] the QBI deduction doesn't cut it, either. That one is only for the income tax. [wq] And what if she put her health insurance [ti3] on Schedule C by mistake? [g1] The right tax is [g1b] $5,652. [g2] With $4,000 less profit, it comes to [g2b] $5,087. [g3] So she would pay [g3b] $565 too little.
+An employer deducts its half of these taxes. So Karen [ti1] takes half of hers off her income. [b1] Start with [b1b] $40,000. [b2] Half of the tax is [b2b] $2,826. [b3] Take off her health insurance, [b3b] $4,000. [b4] If that's the only income on her return, her adjusted gross income is [b4b] $33,174. [wr] But the half doesn't change [ti2] the self-employment tax itself. [x1] It goes on [x1b] Schedule 1, not on Schedule C. [x2] So that tax is [x2b] still $5,652. [x3] And [x3b] the QBI deduction doesn't cut it, either. That one is only for the income tax. [wq] And what if she put her health insurance [ti3] on Schedule C by mistake? [g1] The right tax is [g1b] $5,652. [g2] With $4,000 less profit, it comes to [g2b] $5,087. [g3] So that tax would be [g3b] $565 too low.
 
 ## Change a few facts (job)
 

@@ -99,10 +99,10 @@ stack max=500000 Percy's $500,000
 - @s2 (hatch) 80000 $80,000 ;; __@s2b=yellow Stops__
 list plain
 - @s3 It waits, for years if it has to, until he has __@s3b* more basis__
-- @s4 If he sells his interest before that, it is __@s4b=yellow* lost__
+- @s4 If he __@s4c sells his interest__ before that, it is __@s4b=yellow* lost__
 ```
 
-The first hurdle is basis, and it's what he's [ti1] put into the business. [b1] That's his [b1b] cash, less what [b1c] he took out. [b2] It goes up with his share of [b2b] the income. [b3] And in a partnership, it also counts [b3b] his share of all the debts. [c0] So let's add it up. [c1] Percy put in [c1b] $270,000, [c2] and took out [c2b] $20,000 during the year. [c6] That comes off [c6b] before the loss does. [c3] There's a bank loan, and his share is [c3b] $110,000. [c4] There's also a loan on the fish tanks, and his share of that is [c4b] $60,000. [c5] That makes [ti2] $420,000. [s0] The loss is $500,000, and basis can't go below zero. [s1] So $420,000 of it [s1b] passes. [s2] The other [ti3] $80,000 [s2b] stops here. [s3] It waits until he has [s3b] more basis, from new cash, or income, or a bigger share of the debts. [s4] But if he sells his interest before that happens, the $80,000 is [s4b] lost.
+The first hurdle is basis, and it's what he's [ti1] put into the business. [b1] That's his [b1b] cash, less what [b1c] he took out. [b2] It goes up with his share of [b2b] the income. [b3] And in a partnership, it also counts [b3b] his share of all the debts. [c0] So let's add it up. [c1] Percy put in [c1b] $270,000, [c2] and took out [c2b] $20,000 during the year. [c6] That comes off [c6b] before the loss does. [c3] There's a bank loan, and his share is [c3b] $110,000. [c4] There's also a loan on the fish tanks, and his share of that is [c4b] $60,000. [c5] That makes [ti2] $420,000. [s0] The loss is $500,000, and basis can't go below zero. [s1] So $420,000 of it [s1b] passes. [s2] The other [ti3] $80,000 [s2b] stops here. [s3] It waits until he has [s3b] more basis, from new cash, or income, or a bigger share of the debts. [s4] But if he [s4c] sells his interest before that happens, the $80,000 is [s4b] lost.
 
 ## What if it were an S corporation? (scorp)
 
@@ -112,7 +112,7 @@ buckets h=200
 - @d1 ![partners] In a partnership
   - @d1 A share of __@d1b* all its debts__ counts
 - @d2 ![shareholders] In an S corporation
-  - @d2 Its debts __@d2b=yellow* do not count__
+  - @d2 What it borrows from others // __@d2b=yellow* does not count__
   - @d3 Not even with __@d3b=yellow a guarantee__
 --- @e0
 # The same loss, and __@ti2 $250,000__ stops
@@ -131,7 +131,7 @@ table With $40,000 | Basis goes up by
 - @f2 A bank lends it, and // Percy __@f2b guarantees it__ | ((@f2c=black $0))
 ```
 
-Let's stay at this hurdle, and change one fact. Say that the aquarium is [ti1] an S corporation. [d1] In a partnership, a share of [d1b] all the debts counts. [d2] But a corporation's debts [d2b] don't count for its shareholders, [d3] and [d3b] a guarantee doesn't change that, as those owners found out. [e0] So do the numbers again. [e1] Percy has the same [e1b] $250,000 of cash in it. [e2] The two loans gave him [e2b] $170,000 before, and now they give him [e2c] nothing. [e3] His basis was [e3b] $420,000, and now it's [e3c] $250,000. [e4] So instead of [e4b] $80,000, [ti2] $250,000 of the same loss has to wait. [f0] How could he [ti3] get more basis? [f1] If Percy [f1b] lends the corporation $40,000 of his own money, his basis goes up by [f1c] $40,000. [f2] If a bank lends it, and he [f2b] guarantees the loan, it goes up by [f2c] nothing.
+Let's stay at this hurdle, and change one fact. Say that the aquarium is [ti1] an S corporation. [d1] In a partnership, a share of [d1b] all the debts counts. [d2] But what a corporation borrows from others [d2b] doesn't count for its shareholders, [d3] and [d3b] a guarantee doesn't change that, as those owners found out. [e0] So do the numbers again. [e1] Percy has the same [e1b] $250,000 of cash in it. [e2] The two loans gave him [e2b] $170,000 before, and now they give him [e2c] nothing. [e3] His basis was [e3b] $420,000, and now it's [e3c] $250,000. [e4] So instead of [e4b] $80,000, [ti2] $250,000 of the same loss has to wait. [f0] How could he [ti3] get more basis? [f1] If Percy [f1b] lends the corporation $40,000 of his own money, his basis goes up by [f1c] $40,000. [f2] If a bank lends it, and he [f2b] guarantees the loan, it goes up by [f2c] nothing.
 
 ## Hurdle two: at risk (risk)
 
@@ -158,14 +158,14 @@ text @h5 It waits until he has __@h5b* more at risk__
 [left 38]
 image apartments 1:1 w=460
 [right]
-big @i1 Qualified nonrecourse financing
+big @i1 __@i1b Qualified nonrecourse financing__
 list plain
-- @i2 For __@i2b real estate__, and secured by it
+- @i2 For real estate, and __@i2b secured by it__
 - @i3 From a bank, or __@i3b a lender like one__
 - @i4 It is at risk, __@i4b* even if no owner // has to repay it__
 ```
 
-Back to the partnership, and on to the second hurdle. At risk means [ti1] what he could really lose. And here, the two loans aren't the same. [g1] If the aquarium can't pay the bank loan, the bank [g1b] can come to Percy. [g2] So his $110,000 is [g2b] at risk. [g3] The loan on the fish tanks is a nonrecourse loan. If it isn't paid, the bank can [g3b] only take the tanks. [g4] So his $60,000 is part of his basis, but it's [g4b] not at risk. [h0] So $420,000 of the loss got past the first hurdle. Now look at what's at risk. [h1] He has [h1b] $250,000 of cash at risk, [h2] and [h2b] $110,000 of debt. [h3] So [ti2] $360,000 [h3b] passes, [h4] and $60,000 [h4b] stops. [h5] It waits until he has [h5b] more at risk. [i0] There's one exception to know, and it's for [ti3] real estate. [i1] Say that a business owns an apartment building, with a loan [i2] that's [i2b] secured by it. [i3] If the loan is from a bank, or [i3b] a lender like one, [i4] it generally counts as at risk, [i4b] even if no owner has to repay it.
+Back to the partnership, and on to the second hurdle. At risk means [ti1] what he could really lose. And here, the two loans aren't the same. [g1] If the aquarium can't pay the bank loan, the bank [g1b] can come to Percy. [g2] So his $110,000 is [g2b] at risk. [g3] The loan on the fish tanks is a nonrecourse loan. If it isn't paid, the bank can [g3b] only take the tanks. [g4] So his $60,000 is part of his basis, but it's [g4b] not at risk. [h0] So $420,000 of the loss got past the first hurdle. Now look at what's at risk. [h1] He has [h1b] $250,000 of cash at risk, [h2] and [h2b] $110,000 of debt. [h3] So [ti2] $360,000 [h3b] passes, [h4] and $60,000 [h4b] stops. [h5] It waits until he has [h5b] more at risk. [i0] There's one exception to know, and it's for [ti3] real estate. [i1] It's called [i1b] qualified nonrecourse financing. [i2] Say that a business owns an apartment building, with a loan that's [i2b] secured by it. [i3] If the loan is from a bank, or [i3b] a lender like one, [i4] it generally counts as at risk, [i4b] even if no owner has to repay it.
 
 ## Hurdle three: passive losses (passive)
 
@@ -187,7 +187,7 @@ cards h=230
 - @k2 ![plane] __@k2b His salary__ ;; $300,000 ;; @k2c __@k2c=yellow No__
 - @k3 ![shares] __@k3b Dividends__ ;; $10,000 ;; @k3c __@k3c=yellow No__
 --- @m0
-# So most of it __@ti3 stops here__
+# So __@ti3 most of it__ stops here
 strip 3
 stack max=500000 The $360,000 that got here
 - @m2 (hatch) 335000 $335,000 ;; __@m2b=yellow Stops__
@@ -208,7 +208,7 @@ list plain
 - @o4 All __@o4b $360,000__ goes on
 ```
 
-Now $360,000 is at the third hurdle, and the question is [ti1] whether he works there. [j1] The rules call that material participation. [j2] There are seven ways to have it, and the one you'll see most is [j2b] more than 500 hours in the year. [j3] Percy is busy [j3b] flying planes. [j4] So for him, the loss is [j4b] passive. [k0] And a passive loss can only be used against [ti2] passive income. [k1] He owns [k1b] a share of a bakery, and he doesn't work there, either. So its $25,000 of income [k1c] counts. [k2] [k2b] His salary [k2c] doesn't, [k3] and [k3b] his dividends [k3c] don't. [m0] So he can [m1] [m1b] use $25,000 of the loss this year. [m2] The other $335,000 [ti3] [m2b] stops here. [m3] It waits for [m3b] more passive income, [m4] or for the year when he [m4b] sells his whole interest. [o0] Now change one fact again. What if [ti4] he worked there? [o1] Say that on his free days, he spent [o1b] 600 hours at the aquarium. [o2] That's [o2b] more than 500, [o3] so the loss is [o3b] not passive. [o4] Nothing stops at this hurdle, and [o4b] all $360,000 goes on to the last one.
+Now $360,000 is at the third hurdle, and the question is [ti1] whether he works there. [j1] The rules call that material participation. [j2] There are seven ways to have it, and the one you'll see most is [j2b] more than 500 hours in the year. [j3] Percy is busy [j3b] flying planes. [j4] So for him, the loss is [j4b] passive. [k0] And a passive loss can only be used against [ti2] passive income. [k1] He owns [k1b] a share of a bakery, and he doesn't work there, either. So its $25,000 of income [k1c] counts. [k2] [k2b] His salary [k2c] doesn't, [k3] and [k3b] his dividends [k3c] don't. [m0] So he can [m1] [m1b] use $25,000 of the loss this year. [m2] The other [ti3] $335,000 [m2b] stops here. [m3] It waits for [m3b] more passive income, [m4] or for the year when he [m4b] sells his whole interest. [o0] Now change one fact again. What if [ti4] he worked there? [o1] Say that on his free days, he spent [o1b] 600 hours at the aquarium. [o2] That's [o2b] more than 500, [o3] so the loss is [o3b] not passive. [o4] Nothing stops at this hurdle, and [o4b] all $360,000 goes on to the last one.
 
 ## Hurdle four: too big for one year (excess)
 
@@ -228,7 +228,7 @@ strip 4
 cards h=240
 - @r4 ![percy] One person ;; ((@r4b $256,000)) ;; for 2026
 - @r5 ![couple] A joint return ;; ((@r4c $512,000)) ;; for 2026
-text @r6 It __@r6b changes every year__
+text @r6 It is __@r6b adjusted for inflation__ each year
 --- @t0
 # Percy has __@ti2 $79,000__ too much
 strip 4
@@ -248,17 +248,17 @@ stack max=500000 If Percy does not work there
 stack max=500000 If he works there
 - @u4 (hatch) 80000 $80,000 ;; Basis
 - @u4 (hatch) 60000 $60,000 ;; At risk
-- @u5 (hatch) 79000 $79,000 ;; Too big
+- @u5 (hatch) 79000 $79,000 ;; __@u5b=yellow Too big__
 - @u6 green 281000 __@u6b $281,000__ ;; Used
 --- @v0
-# Few people __@ti4 get this far__
+# The last hurdle __@ti4 stops few people__
 table For 2023, about | How many
 - @v1 Forms for __@v1b passive losses__, Form 8582 | ((@v1c 8.1 million))
 - @v2 Returns with __@v2b an excess business loss__ | ((@v2c 46,000))
 small IRS, Publication 4801, tax year 2023. // A Form 8582 does not always mean that a loss had to wait.
 ```
 
-At the last hurdle, you count [ti1] all of his businesses together. [r1] It's called the excess business loss rule. [r2] Take all of his business losses, and subtract [r2b] his business income. [r3] His salary [r3b] doesn't count as business income here. [lim] Then compare the net loss with the most that counts [ti5] in one year. [r4] For 2026, that's [r4b] $256,000 for a single person, [r5] and [r4c] $512,000 for a married couple on a joint return. [r6] The amount [r6b] changes every year. [t0] So if Percy works at the aquarium, [t1] he has a loss of [t1b] $360,000, [t2] and [t2b] $25,000 of income from the bakery. [t3] That's a net loss of [t3b] $335,000. [t4] He can use [t4b] $256,000 of that against his salary and his dividends. [t5] The other [ti2] $79,000 is too much for one year. [u0] Now put the two years side by side. It's the same loss, with [ti3] very different results. [u1] If he doesn't work there, [u2] most of the loss is passive, [u3] and he uses [u3b] $25,000 of it. [u4] If he does, [u5] $79,000 is too big for this year. [u6] He uses $25,000 against the bakery's income, and $256,000 against the rest. That's [u6b] $281,000. [v0] In real life, [ti4] few people get this far. [v1] For 2023, people filed about [v1b] [v1c] 8.1 million forms for passive losses. [v2] Only about [v2c] 46,000 returns had [v2b] an excess business loss.
+At the last hurdle, you count [ti1] all of his businesses together. [r1] It's called the excess business loss rule. [r2] Take all of his business losses, and subtract [r2b] his business income. [r3] His salary [r3b] doesn't count as business income here. [lim] Then compare the net loss with the most that counts [ti5] in one year. [r4] For 2026, that's [r4b] $256,000 for a single person, [r5] and [r4c] $512,000 for a married couple on a joint return. [r6] The amount is [r6b] adjusted for inflation each year. [t0] So if Percy works at the aquarium, [t1] he has a loss of [t1b] $360,000, [t2] and [t2b] $25,000 of income from the bakery. [t3] That's a net loss of [t3b] $335,000. [t4] He can use [t4b] $256,000 of that against his salary and his dividends. [t5] The other [ti2] $79,000 is too much for one year. [u0] Now put the two cases side by side. It's the same loss, with [ti3] very different results. [u1] If he doesn't work there, [u2] most of the loss is passive, [u3] and he uses [u3b] $25,000 of it. [u4] If he does, [u5] $79,000 is [u5b] too big for this year. [u6] He uses $25,000 against the bakery's income, and $256,000 against the rest. That's [u6b] $281,000. [v0] In real life, the last hurdle [ti4] stops few people. [v1] For 2023, people filed about [v1c] 8.1 million forms for [v1b] passive losses. [v2] Only about [v2c] 46,000 returns had [v2b] an excess business loss.
 
 ## What happens to the part that's left (nol)
 
@@ -317,14 +317,14 @@ So what happens to that $79,000? [w1] It becomes part of [ti1] a net operating l
 # Which hurdle stopped it?
 recap
 - @ra :piggy-bank: Basis | What you put in, and for a partner, // __@rab* a share of the debts__
-- @rb :building-2: An S corporation | Its debts __@rbb=yellow* do not count__, guaranteed or not
+- @rb :building-2: An S corporation | What it borrows from others __@rbb=yellow* does not count__, // guaranteed or not
 - @rc :shield-alert: At risk | Most __@rcb=yellow* nonrecourse loans__ do not count
 - @rd :clock: Passive | Only against __@rdb* passive income__, until you sell
 - @re :gauge: Too big | The most is __@reb* $256,000__ if you are single, in 2026
 - @rf :calendar-plus: What is left | An NOL, for up to __@rfb* 80%__ of a later year's income
 ```
 
-Here's the whole thing. [ra] Basis is what you put in, and for a partner, [rab] a share of the debts. [rb] An S corporation's debts [rbb] don't count, guaranteed or not. [rc] At risk is what you could really lose, so most [rcb] nonrecourse loans don't count. [rd] A passive loss can be used only against [rdb] passive income, until you sell the whole interest. [re] What's left can be too big for one year. For 2026, the most is [reb] $256,000 for a single person. [rf] And the rest becomes an NOL, for up to [rfb] 80% of a later year's taxable income.
+Here's the whole thing. [ra] Basis is what you put in, and for a partner, [rab] a share of the debts. [rb] What an S corporation borrows from others [rbb] doesn't count, guaranteed or not. [rc] At risk is what you could really lose, so most [rcb] nonrecourse loans don't count. [rd] A passive loss can be used only against [rdb] passive income, until you sell the whole interest. [re] What's left can be too big for one year. For 2026, the most is [reb] $256,000 for a single person. [rf] And the rest becomes an NOL, for up to [rfb] 80% of a later year's taxable income.
 
 ## Where to go next (outro)
 

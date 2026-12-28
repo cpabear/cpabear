@@ -1,7 +1,7 @@
 ---
 number: 9.1
 title: Adjustments: from // gross income to AGI
-subtitle: What comes off for everybody, even without itemizing
+subtitle: What comes off first, even without itemizing
 bear: graduate
 voice: Rob
 spoken: shine
@@ -22,9 +22,9 @@ table |
 --- @fig
 # Who takes them? __@ti2 About 35.8 million__ returns
 columns h=330 bare lines=2
-- @c1 green Half of their // self-employment tax // __@c1b 21.9 million__ | 21.9
-- @c2 gray Student // loan interest // __@c2b 6.8 million__ | 6.8
-- @c3 gray Classroom // supplies // __@c3b 3.8 million__ | 3.8
+- @c1 green __@c1b Half of their // self-employment tax__ // 21.9 million | 21.9
+- @c2 gray __@c2b Student // loan interest__ // 6.8 million | 6.8
+- @c3 gray __@c3b Classroom // supplies__ // 3.8 million | 3.8
 - @c4 gray Alimony, // from old decrees // __@c4b=yellow 279,000__ | 0.28
 small IRS, Publication 4801, tax year 2023, estimates. One return can have several.
 ```
@@ -42,7 +42,7 @@ table | Who gets it?
 - @ded Less: standard, or itemized | __@ded2 The larger one__
 - (total) @tx Taxable income |
 --- @bth
-# So it is __@ti2 not a choice__
+# So you do __@ti2 not have to choose__
 cards h=250 join=+
 - @b1 ![checklist] __@b1b* All of the adjustments__
 - @b2 ![shield] __@b2b* The whole // standard deduction__
@@ -62,7 +62,7 @@ buckets h=210
   - @lc2 Lower __@lc3=yellow* can hurt__
 ```
 
-Here's the way down [ti1] a tax return. [g] It starts with gross income. [adj] The adjustments come off for [adj2] anybody who qualifies. That's why people say that they're above the line. [agi] The line is [agi2] AGI. [ded] Below it, you take the standard deduction, or your itemized deductions, [ded2] whichever is larger, [tx] and that's taxable income. [bth] So adjustments are [ti2] not a choice. [b1] Somebody can take [b1b] all of them, [b2] and still take [b2b] the whole standard deduction. [why] There's a second reason to care about AGI. Some [ti3] later limits are a percentage of it. Say that adjustments take somebody from [a100] $100,000 [a80] to $80,000. [fl] Medical costs only count [flb] above 7.5% of AGI, and that drops [fl2] to $6,000. [ce] Cash gifts to charity only count [ceb] up to 60%, and that drops, too, [ce2] to $48,000. [is] So is a lower AGI [ti4] good news? Usually. [lo] The medical limit is a floor. When it's lower, [lo2] more of the cost counts, and that [lo3] helps you. [lc] But the one for gifts is a ceiling. [lc2] If you give a lot, a lower one [lc3] can hurt.
+Here's the way down [ti1] a tax return. [g] It starts with gross income. [adj] The adjustments come off for [adj2] anybody who qualifies. People say that they're above the line, [agi] and the line is [agi2] AGI. [ded] Below it, you take the standard deduction, or your itemized deductions, [ded2] whichever is larger, [tx] and what's left is taxable income. [bth] So you [ti2] don't have to choose. [b1] Somebody can take [b1b] all of them, [b2] and still take [b2b] the whole standard deduction. [why] There's a second reason to care about AGI. Some [ti3] later limits are a percentage of it. Say that adjustments take somebody from [a100] $100,000 [a80] to $80,000. [fl] Medical costs only count [flb] above 7.5% of AGI, and that drops [fl2] to $6,000. [ce] Cash gifts to charity only count [ceb] up to 60%, and that drops, too, [ce2] to $48,000. [is] So is a lower AGI [ti4] good news? Usually. [lo] The medical limit is a floor. When it's lower, [lo2] more of the cost counts, and that [lo3] helps you. [lc] But the one for gifts is a ceiling. [lc2] If you give a lot, a lower one [lc3] can hurt.
 
 ## Gwen's classroom and her loans (school)
 
@@ -110,10 +110,10 @@ buckets h=210
 - @x1 ![couple] Married
   - @x1 They __@x1b=yellow* file separately__
 - @x2 ![graduate] In somebody's family
-  - @x2 They __@x2b=yellow* can be claimed // as a dependent__
+  - @x2 They __@x2b=yellow* are claimed // as a dependent__
 ```
 
-[fa] Gwen teaches science to 12-year-olds. So what did [ti1] she pay for in 2026? [s1] She spent [s1b] $500 of her own money on supplies for her class. [s2] And she paid [s2b] $2,900 of interest on her student loans. [s3] She [s3b] won't itemize this year. [cap] The supplies [ti2] stop at a cap. [a0] For 2026, [a1] it's [a1b] $350. [a2] The other [a2b] $150 is an itemized deduction, starting in 2026. That only helps [a2c] somebody who itemizes, and Gwen won't. [a3] The cap is [a3b] for each teacher, so a married couple who both teach can each take it. [lcap] [b0] There's a cap for [ti5] her loan interest, too. [b1] Nobody can deduct more than [b1b] $2,500 a year. [b2] The last [b2b] $400 is just lost. [b3] And at higher incomes, the whole deduction [x3b] phases out. A question will say where that starts, and Gwen is below it. [who] The exam likes to change [ti3] who's asking. [w1] For supplies, it can be [wa] a teacher, [wb] a counselor, [wc] a principal, [we] or an aide, from kindergarten through high school. But they need [w1c] at least [w1d] 900 hours in the school year. [w2] A coach [w2b] who doesn't teach can only itemize. [w3] And a newer law adds people who teach younger children. [loan] For [ti4] the loan interest, two people can't take it at all. [x1] One is married, and [x1b] files separately. [x2] The other [x2b] can be claimed as somebody's dependent.
+[fa] Gwen teaches science to 12-year-olds. So what did [ti1] she pay for in 2026? [s1] She spent [s1b] $500 of her own money on supplies for her class. [s2] And she paid [s2b] $2,900 of interest on her student loans. [s3] She [s3b] won't itemize this year. [cap] The supplies [ti2] stop at a cap. [a0] For 2026, [a1] it's [a1b] $350. [a2] The other [a2b] $150 is an itemized deduction, starting in 2026. That only helps [a2c] somebody who itemizes, and Gwen won't. [a3] The cap is [a3b] for each teacher, so a married couple who both teach can each take it. [lcap] [b0] There's a cap for [ti5] her loan interest, too. [b1] Nobody can deduct more than [b1b] $2,500 a year. [b2] The last [b2b] $400 is just lost. [b3] And at higher incomes, the whole deduction [x3b] phases out. A question will say where that starts, and Gwen is below it. [who] The exam likes to change [ti3] who's asking. [w1] For supplies, it can be [wa] a teacher, [wb] a counselor, [wc] a principal, [we] or an aide, from kindergarten through high school. But they need [w1c] at least [w1d] 900 hours in the school year. [w2] A coach [w2b] who doesn't teach can only itemize. [w3] And a newer law adds people who teach younger children. [loan] For [ti4] the loan interest, two people can't take it at all. [x1] One is married, and [x1b] files separately. [x2] The other [x2b] is claimed as somebody's dependent.
 
 ## The date on the decree (alimony)
 
@@ -242,13 +242,13 @@ On weekends, Gwen takes photos at weddings, so she also works [ti1] for herself.
 ```screen
 # Five adjustments take off __@ti1 $11,600__
 bridge h=440 min=60000 max=82000 $
-- @b0 (start) Gross income | 81000
+- @b0 (start) Gross income | ((@b0b=black 81000))
 - @b1 Alimony | -7200
 - @b2 Loan interest | -2500
 - @b3 Half of the tax | -1413
 - @b4 Supplies | -350
 - @b5 Penalty | -137
-- @b6 (total) AGI | 69400
+- @b6 (total) AGI | ((@b6b 69400))
 small @b0 Salary $60,000, photos $20,000, and interest $1,000. The bars start at $60,000.
 --- @nxt
 # She gave up __@ti2 nothing__ to get them
@@ -262,7 +262,7 @@ table Gwen, 2026 |
 - @y4 The standard deduction | (__@y4b* 16,100__)
 ```
 
-Now let's take Gwen [b0] from top to bottom. With her salary, her photos, and her interest, gross income is $81,000. [b1] Alimony takes off $7,200, without the child support. [b2] The loan interest stops at $2,500. [b3] Half of the self-employment tax is $1,413. [b4] The supplies stop at $350, [b5] and the bank's penalty is $137. [ti1] Altogether, that's $11,600, [b6] so her AGI is $69,400. [nxt] And she gave up [ti2] nothing to get them. [y1] From $81,000, [y2] her adjustments took her [y3] to [y3b] $69,400. [y4] And she still takes her whole standard deduction, [y4b] $16,100, below the line.
+Now let's take Gwen [b0] from top to bottom. With her salary, her photos, and her interest, gross income is [b0b] $81,000. [b1] Alimony takes off $7,200, without the child support. [b2] The loan interest stops at $2,500. [b3] Half of the self-employment tax is $1,413. [b4] The supplies stop at $350, [b5] and the bank's penalty is $137. [ti1] Altogether, that's $11,600, [b6] so her AGI is [b6b] $69,400. [nxt] And she gave up [ti2] nothing to get them. [y1] From $81,000, [y2] her adjustments took her [y3] to [y3b] $69,400. [y4] And she still takes her whole standard deduction, [y4b] $16,100, below the line.
 
 ## Four deductions that come later (below)
 
@@ -284,7 +284,7 @@ table On a single return | Up to | Shrinks above this income
 text @l5 Married? For the first three, __@l5b* file jointly__
 --- @ot
 # Only __@ti3 the "half" in time and a half__ counts
-stack @o1 max=6000 100 hours of overtime, at $60 an hour: $6,000
+stack @o1 max=6000 100 hours of overtime, at $60 an hour: __@o1b $6,000__
 - @o2 gray 4000 __@o2b=black $4,000__ ;; The regular rate, $40
 - @o3 green 2000 __@o3b* $2,000__ ;; The extra $20: this is deducted
 text @o4 All $6,000 is __@o4b* still in gross income__
@@ -305,11 +305,11 @@ buckets h=200
   - @v3 The interest __@v3b* can count__
 - @v2 ![new-sedan] The Jetta
   - @v2 Puebla, __@v2b Mexico__
-  - @v4 It __@v4b=yellow* does not__
+  - @v4 The interest __@v4b=yellow* does not__
 small Volkswagen Newsroom, plant pages, August and February 2026
 ```
 
-There are also four newer deductions, for [ti1] 2025 through 2028, that are easy to put in the wrong place. [d1] They're for [d1b] tips, [d2] [d2b] overtime, [d3] people who are [d3b] 65 or older, [d4] and [d4b] interest on a car loan. You don't have to itemize, so they sound like adjustments. [d5] But they come off [d5b] after AGI. They lower taxable income, and AGI stays the same. [lim] Each one has [ti2] its own limit, and each one shrinks at higher incomes. [l1] Tips and overtime [l1b] [l2] shrink above [l2b] $150,000, [l3] the one for age above [l3b] $75,000, [l4] and car loans above [l4b] $100,000. [l5] For the first three, a married couple [l5b] has to file jointly. [ot] Overtime has a trap. [o1] Say somebody earns $40 an hour, and $60 for overtime. For 100 hours, that's $6,000. [o2] But [o2b] $4,000 of it is only the regular rate. [o3] What's deducted is [ti3] the half in time and a half, [o3b] $2,000. [o4] And the whole $6,000 is [o4b] still in gross income. [hi] What if their income is $160,000? Then it [ti4] shrinks. [i1] They're [i1b] $10,000 over. [i2] The deduction loses $100 for each $1,000, so that's [i2b] [i2c] $1,000, [i3] and they keep [i3b] [i3c] $1,000. [vw] For a car loan, the car has to be new, for personal use, and its [ti5] final assembly has to be in the United States. [v1] Volkswagen builds the Atlas in Chattanooga, [v1b] Tennessee, [v2] and the Jetta in Puebla, [v2b] Mexico. [v3] So the interest on a new Atlas [v3b] can count. [v4] On a Jetta from Puebla, it [v4b] doesn't.
+There are also four newer deductions, for [ti1] 2025 through 2028, that are easy to put in the wrong place. [d1] They're for [d1b] tips, [d2] [d2b] overtime, [d3] people who are [d3b] 65 or older, [d4] and [d4b] interest on a car loan. You don't have to itemize, so they sound like adjustments. [d5] But they come off [d5b] after AGI. They lower taxable income, and AGI stays the same. [lim] Each one has [ti2] its own limit, and each one shrinks at higher incomes. [l1] Tips and overtime [l1b] [l2] shrink above [l2b] $150,000, [l3] the one for age above [l3b] $75,000, [l4] and car loans above [l4b] $100,000. [l5] For the first three, a married couple [l5b] has to file jointly. [ot] Overtime has a trap. [o1] Say somebody earns $40 an hour, and $60 for overtime. For 100 hours, that's [o1b] $6,000. [o2] But [o2b] $4,000 of it is only the regular rate. [o3] What's deducted is [ti3] the half in time and a half, [o3b] $2,000. [o4] And the whole $6,000 is [o4b] still in gross income. [hi] What if their income is $160,000? Then it [ti4] shrinks. [i1] They're [i1b] $10,000 over. [i2] The deduction loses $100 for each $1,000, so that's [i2b] [i2c] $1,000, [i3] and they keep [i3b] [i3c] $1,000. [vw] For a car loan, the car has to be new, for personal use, and its [ti5] final assembly has to be in the United States. [v1] Volkswagen builds the Atlas in Chattanooga, [v1b] Tennessee, [v2] and the Jetta in Puebla, [v2b] Mexico. [v3] So the interest on a new Atlas [v3b] can count. [v4] On a Jetta from Puebla, it [v4b] doesn't.
 
 ## What comes off first (recap)
 

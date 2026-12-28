@@ -10,14 +10,14 @@ spoken: shine
 ## When a rental loss has to wait (hook)
 
 ```screen
-# A rental loss usually __@ti1=yellow has to wait__
+# A rental loss often __@ti1=yellow has to wait__
 [left 38]
 image rental 1:1 w=460
 [right]
 big @a1 It is generally __@a1b* a passive loss__
 list plain
 - @a2 So it cannot be used __@a2b=yellow against your pay__
-- @a3 The exception: __@a3b* up to $25,000__ a year
+- @a3 One exception: __@a3b* up to $25,000__ a year
 - @a4 You have to help to run the rental, // and __@a4b not earn too much__
 --- @m0
 # One man deducted __@ti2 all of his__
@@ -51,7 +51,7 @@ list plain
 small Moss v. Commissioner, U.S. Tax Court, 2010
 ```
 
-When you own a rental and it loses money, the loss usually [ti1] has to wait. [a1] That's because it's generally [a1b] a passive loss, [a2] so you can't use it [a2b] against your pay. [a3] There's one exception, for [a3b] up to $25,000 a year. [a4] It's for people who help to run the rental, [a4b] and don't earn too much. [m0] Here's a real case. In 2007, [m1] a man worked at a nuclear power plant, [m2] and he looked after [m2b] seven rentals of his own. [m3] They lost [m3b] $40,490, [ti2] [m4] and he deducted [m4b] every dollar of it. [h0] He said that he was [ti3] a real estate professional. [h1] He'd worked [h1b] about 1,900 hours at the plant. [h3] For the rentals, he needed more than 750. [h2] He counted [h2b] {645.5|six hundred forty-five and a half}, and said he was on call the rest of the time. [h4] The Tax Court said that being on call [h4b] doesn't count. [i0] So it [ti4] let him deduct less. [i1] He got [i1b] $9,172, [i2] and that number comes from [i2b] the $25,000 allowance. [i3] Soon, you'll be able to [i3b] work it out yourself. [title] In this video, we'll see [passive] why a rental loss is passive, and [active] who gets the allowance. We'll work out [shrink] how it shrinks, and [moss] check the court's number. Then come [pro] real estate professionals, [couple] married couples, [free] and what frees a loss that's waiting. And last, [cabin] what changes when you stay in the place yourself.
+When you own a rental and it loses money, the loss often [ti1] has to wait. [a1] That's because it's generally [a1b] a passive loss, [a2] so you can't use it [a2b] against your pay. [a3] One exception is for [a3b] up to $25,000 a year. [a4] It's for people who help to run the rental, [a4b] and don't earn too much. [m0] Here's a real case. In 2007, [m1] a man worked at a nuclear power plant, [m2] and he looked after [m2b] seven rentals of his own. [m3] They lost [m3b] $40,490, [ti2] [m4] and he deducted [m4b] every dollar of it. [h0] He said that he was [ti3] a real estate professional. [h1] He'd worked [h1b] about 1,900 hours at the plant. [h3] For the rentals, he needed more than 750. [h2] He counted [h2b] {645.5|six hundred forty-five and a half}, and said he was on call the rest of the time. [h4] The Tax Court said that being on call [h4b] doesn't count. [i0] So it [ti4] let him deduct less. [i1] He got [i1b] $9,172, [i2] and that number comes from [i2b] the $25,000 allowance. [i3] Soon, you'll be able to [i3b] work it out yourself. [title] In this video, we'll see [passive] why a rental loss is passive, and [active] who gets the allowance. We'll work out [shrink] how it shrinks, and [moss] check the court's number. Then come [pro] real estate professionals, [couple] married couples, [free] and what frees a loss that's waiting. And last, [cabin] what changes when you stay in the place yourself.
 
 ## Why a rental loss is passive (passive)
 
@@ -63,7 +63,7 @@ buckets h=190
   - @b1c A business you work in
 - @b2 ![shares] Portfolio
   - @b2 __@b2b Interest, dividends__, // and gains on investments
-- @b3 ![rental] Passive
+- @b3 ![rental] __@b3d Passive__
   - @b3 __@b3b* Rentals__
   - @b3c A business you do not work in
 --- @s0
@@ -87,7 +87,7 @@ list plain
 - @w4 So all __@w4b $20,000__ would wait
 ```
 
-Start with [ti1] three groups of income. [b1] Active income is [b1b] your wages, [b1c] and a business that you work in. [b2] Portfolio income is [b2b] interest, dividends, and gains on investments. [b3] And passive income comes from [b3b] rentals, [b3c] and from businesses that you don't work in. A passive loss can be used only against that last group. [s0] Now, [s1] meet Sybil. She drives trains for a living, and [ti2] she rents out a small house. [s2] In 2026, it brings in [s2b] $24,000 of rent, [s3] and with the depreciation, it costs her [s3b] $44,000. [s4] So it loses [s4b] $20,000. [w0] She paints it herself. Say that she spends [ti3] 600 hours on it. [w1] In most businesses, more than 500 hours would make the loss [w1b] not passive. [w2] But a rental is [w2b] still passive, however many hours you work, unless you're a real estate professional. [w3] Sybil has [w3b] no passive income. [w4] So without the exception, all [w4b] $20,000 would have to wait.
+Start with [ti1] three groups of income. [b1] Active income is [b1b] your wages, [b1c] and a business that you work in. [b2] Portfolio income is [b2b] interest, dividends, and gains on investments. [b3] And passive income comes from [b3b] rentals, [b3c] and from businesses that you don't work in. A passive loss can generally be used only against [b3d] that last group. [s0] Now, [s1] meet Sybil. She drives trains for a living, and [ti2] she rents out a small house. [s2] In 2026, it brings in [s2b] $24,000 of rent, [s3] and with the depreciation, it costs her [s3b] $44,000. [s4] So it loses [s4b] $20,000. [w0] She paints it herself. Say that she spends [ti3] 600 hours on it. [w1] In most businesses, more than 500 hours would make the loss [w1b] not passive. [w2] But a rental is [w2b] still passive, however many hours you work, unless you're a real estate professional. [w3] Sybil has [w3b] no passive income. [w4] So without the exception, all [w4b] $20,000 would have to wait.
 
 ## Who gets the allowance (active)
 
@@ -118,7 +118,7 @@ table Can she use it against | Without | With the allowance
 - @e3 __@e3b Her dividends__ | No | ((@e4 Yes))
 ```
 
-That's where the allowance comes in. You need [ti1] two things. [c1] You own [c1b] at least 10% of the rental, [c2] and you [c2b] actively participate. [c3] So you [c3b] approve the tenants, [c4] and [c4b] set the rent. [d0] Be careful, because [ti2] active and [ti3] material sound alike. [d1] Active participation is about who [d1b] makes the decisions. [d2] It's what you need for [d2b] this allowance. [d3] Material participation is about [d3b] how much you work, [d4] and the usual test is [d4b] more than 500 hours. [e0] Sybil owns the whole house, chooses the tenants, and sets the rent. So she gets the allowance, and her rental loss can be used [ti4] against other income. [e1] That means [e1b] her wages, [e2] and [e3] [e3b] her dividends, [e4] too.
+That's where the allowance comes in. You need [ti1] two things. [c1] You own [c1b] at least 10% of the rental, [c2] and you [c2b] actively participate. [c3] So you [c3b] approve the tenants, [c4] and [c4b] set the rent. [d0] Be careful, because [ti2] active and [ti3] material sound alike. [d1] Active participation is about who [d1b] makes the decisions. [d2] It's what you need for [d2b] this allowance. [d3] Material participation is about [d3b] how much you work, [d4] and the usual test is [d4b] more than 500 hours. [e0] Sybil owns the whole house, chooses the tenants, and sets the rent. So she gets the allowance, and her rental loss can be used [ti4] against other income. [e1] For [e1b] her wages, [e2] the answer is now yes. [e3] And for [e3b] her dividends, [e4] it's yes, too.
 
 ## How the allowance shrinks (shrink)
 
@@ -170,7 +170,7 @@ But the allowance shrinks as [ti0] your income goes up. [r1] Start with [r1b] $2
 [left 38]
 image seven-rentals 1:1 w=440
 [right]
-big @k1 His modified AGI in 2007: ((@k1b=black $131,656))
+big @k1 Modified AGI on his return: ((@k1b=black $131,656))
 list plain
 - @k2 Over $100,000 by ((@k2b=black $31,656))
 - @k3 Half of that is ((@k3b=black $15,828))
@@ -189,14 +189,14 @@ small Moss v. Commissioner, U.S. Tax Court, 2010
 text @l4 Under the rule, that part __@l4b carries forward__
 --- @n0
 # It is __@ti3 a common rule__
-columns h=400
+columns h=360
 - (legend) gray Returns for 2023, in millions
-- @n1 Used the allowance | ((@n1c 1.3))
+- @n1 Used the allowance, // on Form 8582 | ((@n1c 1.3))
 - @n2 Had a rental loss // that had to wait | ((@n2c=black 1.9))
-small IRS, Publication 4801, tax year 2023
+small IRS, Publication 4801, tax year 2023. // Some people can use the allowance without Form 8582.
 ```
 
-Now you can [ti1] check the court's number. The power plant worker did help to run his rentals. [k1] His modified AGI was [k1b] $131,656. [k2] That's [k2b] $31,656 over, [k3] and half of it is [k3b] $15,828. [k4] Take that from $25,000, and you have [k4b] $9,172. [l0] Claiming all of it [ti2] cost him. [l1] He owed [l1b] $8,070 more tax, [l2] and a 20% penalty of [l2b] $1,614. [l3] And he couldn't use [l3b] $31,318 of the loss that year. [l4] Under the rule, that part [l4b] carries forward. [n0] This is [ti3] a common rule. [n1] For 2023, about [n1c] 1.3 million returns used the allowance. [n2] And about [n2c] 1.9 million had a rental loss that had to wait.
+Now you can [ti1] check the court's number. The power plant worker did help to run his rentals. [k1] The modified AGI on his return was [k1b] $131,656. [k2] That's [k2b] $31,656 over, [k3] and half of it is [k3b] $15,828. [k4] Take that from $25,000, and you have [k4b] $9,172. [l0] Claiming all of it [ti2] cost him. [l1] He owed [l1b] $8,070 more tax, [l2] and a 20% penalty of [l2b] $1,614. [l3] And he couldn't use [l3b] $31,318 of the loss that year. [l4] Under the rule, that part [l4b] carries forward. [n0] This is [ti3] a common rule. [n1] For 2023, about [n1c] 1.3 million returns used the allowance on Form 8582. [n2] And about [n2c] 1.9 million had a rental loss that had to wait.
 
 ## The real estate professional (pro)
 
@@ -204,11 +204,11 @@ Now you can [ti1] check the court's number. The power plant worker did help to r
 # Who can __@ti1 skip the passive rule__?
 stairs
 - @o1 Do they __@o1b work in // real estate__? | @o1+1.2 No > Passive
-- @o2 Over __@o2b half of // all their hours__? | @o2+1.2 No > Passive
+- @o2 Over __@o2b half of // their work hours__? | @o2+1.2 No > Passive
 - @o3 More than // __@o3b 750 hours__? | @o3+1.2 No > Passive
 - @o4 (end) A real estate // professional
 --- @p0
-# A full-time job elsewhere means __@ti2 no__
+# A full-time job elsewhere means __@ti2=yellow no__
 [left 38]
 image sybil 1:1 w=460
 [right]
@@ -229,7 +229,7 @@ list plain
 - @q4 She can use the loss // __@q4b at any income__ under this rule
 ```
 
-So who can [ti1] use the whole loss? Somebody whose real work is real estate. There are three tests. [o1] They [o1b] work in real estate businesses, and really take part in them. [o2] They do that for [o2b] more than half of all the hours they work in the year, [o3] and for [o3b] more than 750 hours. [o4] With three yeses, they're a real estate professional. [p0] Say that Sybil works [p1] [p1b] 2,000 hours on the trains, [p2] and [p2b] 800 on the house. [p3] That's [p3b] 2,800 in all. [p4] She has more than 750, but it's [p4b] not more than half. So the answer is [ti2] no. That's why somebody with a full-time job outside real estate almost never passes. [q0] Now say that she [ti3] leaves the trains, [q1] and spends 1,600 hours a year on a business of her own, [q1b] managing houses. [q2] That's more than half, and [q2b] more than 750. [q3] So a rental that she materially participates in is [q3b] not passive anymore. [q4] And her loss doesn't need the allowance, so this rule doesn't stop it [q4b] at any income.
+So who can [ti1] use the whole loss? Somebody whose real work is real estate. Ask three questions. [o1] Do they [o1b] work in real estate businesses, and really take part in them? [o2] Is that [o2b] more than half of all the hours they work in the year? [o3] And is it [o3b] more than 750 hours? [o4] With three yeses, they're a real estate professional. [p0] Say that Sybil works [p1] [p1b] 2,000 hours on the trains, [p2] and [p2b] 800 on the house. [p3] That's [p3b] 2,800 in all. [p4] She has more than 750, but it's [p4b] not more than half. So the answer is [ti2] no. That's why somebody with a full-time job outside real estate almost never passes. [q0] Now say that she [ti3] leaves the trains, [q1] and spends 1,600 hours a year on a business of her own, [q1b] managing houses. [q2] That's more than half, and [q2b] more than 750. [q3] So a rental that she materially participates in is [q3b] not passive anymore. [q4] And her loss doesn't need the allowance, so this rule doesn't stop it [q4b] at any income.
 
 ## Married couples (couple)
 
@@ -247,7 +247,7 @@ table Their joint return | Amount
 # Separate returns __@ti2 do not fix it__
 table If they are married | The most | Shrinks from | Gone at
 - @t1 __@t1b A joint return__ | $25,000 | $100,000 | $150,000
-- @t2 Separate, and __@t2b lived together__ | @t2c __@t2d=yellow* None__ | |
+- @t2 Separate, and __@t2b lived together__ // at any time in the year | @t2c __@t2d=yellow* None__ | |
 - @t3 Separate, and __@t3b apart all year__ | @t3c ((@t3d $12,500)) | @t4 ((@t4b $50,000)) | @t5 ((@t5b $75,000))
 ```
 
@@ -268,9 +268,9 @@ list plain
 # Sybil's losses __@ti1 add up__
 columns h=400 $
 - (legend) gray Sybil's suspended losses, at the end of the year
-- @u1 2026 | ((@u1b=black 3000))
-- @u2 2027 | ((@u2b=black 16000))
-- @u3 2028 | ((@u3b=black 36000))
+- @u1 2026 // $116,000 of income | ((@u1b=black 3000))
+- @u2 2027 // __@u2a $136,000__ of income | ((@u2b=black 16000))
+- @u3 2028 // __@u3a $156,000__ of income | ((@u3b=black 36000))
 --- @v0
 # In January 2029, she __@ti2 sells the house__
 [left 38]
@@ -301,7 +301,7 @@ table The $36,000 | Amount
 text @y3 Only the part __@y3b* above the step-up__
 ```
 
-Now go back to Sybil on her own. The part that waits [ti0] carries forward, [aa] [aab] year after year. [ab] Passive income can [abb] use some of it up. [ac] And a sale can [acb] free all of it. [u0] Sybil's losses [ti1] add up. [u1] At the end of 2026, she has [u1b] $3,000 waiting. [u2] In 2027, her income is $136,000. Another $13,000 waits, so now it's [u2b] $16,000. [u3] In 2028, it's $156,000, and the whole loss waits. That makes [u3b] $36,000. [v0] In January 2029, Sybil [ti2] sells the house, [v1] and all [v1b] $36,000 can be deducted that year, even against her wages. [v2] It works because she sold [v2b] all of it, [v3] to somebody who's [v3b] not related to her, [v4] in a sale that's [v4b] fully taxed. [x0] Change one of those, and it [ti3] works differently. [x1] If she sells it to her brother, the losses wait until [x1b] he sells it to an outsider. [x2] If she sells only a part, they still wait, except against [x2b] a gain on that part. [x3] And if she gives it away, they go into [x3b] the new owner's basis, and nobody deducts them. [y0] What [ti4] if she dies while she owns it? The house's basis usually steps up to its value. [y1] Say that it goes up by [y1b] $10,000. [y2] Then [y2b] $26,000 goes on her final return, [y3] only the part [y3b] above the step-up.
+Now go back to Sybil on her own. The part that waits [ti0] carries forward, [aa] [aab] year after year. [ab] Passive income can [abb] use some of it up. [ac] And a sale can [acb] free all of it. [u0] Say that the house loses $20,000 every year. Sybil's losses [ti1] add up. [u1] At the end of 2026, she has [u1b] $3,000 waiting. [u2] In 2027, her income is [u2a] $136,000. Another $13,000 waits, so now it's [u2b] $16,000. [u3] In 2028, it's [u3a] $156,000, and the whole loss waits. That makes [u3b] $36,000. [v0] In January 2029, Sybil [ti2] sells the house, [v1] and all [v1b] $36,000 can be deducted that year, even against her wages. [v2] It works because she sold [v2b] all of it, [v3] to somebody who's [v3b] not related to her, [v4] in a sale that's [v4b] fully taxed. [x0] Change one of those, and it [ti3] works differently. [x1] If she sells it to her brother, the losses wait until [x1b] he sells it to an outsider. [x2] If she sells only a part, they still wait, except against [x2b] a gain on that part. [x3] And if she gives it away, they go into [x3b] the new owner's basis, and nobody deducts them. [y0] What [ti4] if she dies while she owns it? The house's basis usually steps up to its value. [y1] Say that it goes up by [y1b] $10,000. [y2] Then [y2b] $26,000 goes on her final return, [y3] only the part [y3b] above the step-up.
 
 ## When you stay there yourself (cabin)
 
@@ -317,7 +317,7 @@ list plain
 - @z4 The larger one counts: here, __@z4b 16 days__
 --- @za
 # Then the expenses __@ti2 stop at the rent__
-stack max=13000 Expenses for the days it was rented: $13,000
+stack max=13000 Expenses for the days it was rented: __@zx $13,000__
 - @zb green 10000 $10,000 ;; __@zc Up to the rent__
 - @zd (hatch) 3000 $3,000 ;; __@ze Next year__
 text @zf And __@zg=yellow* no $25,000 allowance__ for a residence
@@ -329,7 +329,7 @@ table A vacation home | The rent | The expenses
 - @zp __@zq Not a residence__ | Taxed | @zr __@zs The passive rules__
 ```
 
-Last, a place that you stay in yourself. Sybil also has a cabin on a lake. [z1] She rents it out for 160 days, and [z1b] uses it for 20. [z2] A place is a residence if you use it for more than [z2b] 14 days, [z3] or more than [z3b] 10% of the days that it's rented, [z4] whichever is larger. 10% of 160 is [z4b] 16. She used it for 20, so it's [ti1] a residence. [za] Then the expenses [ti2] stop at the rent. Say that the rent is $10,000, and the expenses for those days are $13,000. [zb] She deducts $10,000, [zc] the same as the rent, [zd] and $3,000 [ze] goes to next year. [zf] The passive rules don't apply here, and neither does [zg] the $25,000 allowance. [zh] So it can [ti3] turn out three ways. [zi] If a residence is rented for [zj] fewer than 15 days, [zk] the rent [zl] isn't taxed at all, [zm] and the rental expenses aren't deducted. [zn] With [zo] 15 days or more, you stop at the rent. [zp] And if it's [zq] not a residence, [zr] you're back with [zs] the passive rules.
+Last, a place that you stay in yourself. Sybil also has a cabin on a lake. [z1] She rents it out for 160 days, and [z1b] uses it for 20. [z2] A place is a residence if you use it for more than [z2b] 14 days, [z3] or more than [z3b] 10% of the days that it's rented, [z4] whichever is larger. 10% of 160 is [z4b] 16. She used it for 20, so it's [ti1] a residence. [za] Then the expenses [ti2] stop at the rent. Say that the rent is $10,000, and the expenses for those days are [zx] $13,000. [zb] She deducts $10,000, [zc] the same as the rent, [zd] and $3,000 [ze] goes to next year. [zf] The passive rules don't apply here, and neither does [zg] the $25,000 allowance. [zh] So it can [ti3] turn out three ways. [zi] If a residence is rented for [zj] fewer than 15 days, [zk] the rent [zl] isn't taxed at all, [zm] and the rental expenses aren't deducted. [zn] With [zo] 15 days or more, you stop at the rent. [zp] And if it's [zq] not a residence, [zr] you're back with [zs] the passive rules.
 
 ## The rental loss on one screen (recap)
 
@@ -337,7 +337,7 @@ Last, a place that you stay in yourself. Sybil also has a cabin on a lake. [z1] 
 # Now, or later?
 recap
 - @ra :house: A rental loss | Generally __@rab* passive__, however many hours you work
-- @rb :key-round: The allowance | $25,000, if you own 10%, and __@rbb* actively participate__
+- @rb :key-round: The allowance | Up to $25,000, if you own at least 10%, // and __@rbb* actively participate__
 - @rc :trending-down: It shrinks | By half of the income over $100,000, to __@rcb* zero at $150,000__
 - @rd :building-2: A professional | More than __@rdb* half__ of your hours, and more than __@rdc* 750__
 - @re :users: Married | __@reb* One allowance__ on a joint return

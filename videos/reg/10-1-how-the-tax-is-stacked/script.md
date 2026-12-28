@@ -39,7 +39,7 @@ svg h=560
 small For a single person. Four more layers stood between the last two.
 ```
 
-The income tax doesn't put one rate on all of your income. It cuts your income [ti1] into layers, like a cake, and [l1] each layer has [l1b] a rate of its own. [l2] The lowest rates are [l2b] at the bottom. [l3] And the layer at the top decides what [l3b] one more dollar costs you. [old] It worked that way on [ti2] the first Form 1040, for 1913. [n1] There was a normal tax of [n1b] 1%. [n2] On top of it sat an additional tax, which went from [n2b] 1% up to 6%. [n3] Fewer than [n3b] 1 person in 100 paid any of it. [c0] [c1] Up to $20,000, you paid [c1b] the 1%, and nothing else. [c2] The next layer had [c2b] another 1% on top. [c3] And over $500,000, there was [c3b] 6% on top, so that layer was taxed [ti3] at 7%. [title] In this video, we'll [base] start from the right number, and [layers] fill the brackets from the bottom. We'll see [raise] what a raise costs, [rates] the two rates that the exam asks for, and [people] how high most people go. Then we'll put [top] a long-term gain on top, [della] work out the tax, [change] change one fact, and see [kinds] what else goes on top.
+The income tax doesn't put one rate on all of your income. It cuts your income [ti1] into layers, like a cake, and [l1] each layer has [l1b] a rate of its own. [l2] The lowest rates are [l2b] at the bottom. [l3] And the layer at the top decides what [l3b] one more dollar costs you. [old] It worked that way on [ti2] the first Form 1040, for 1913. [n1] There was a normal tax of [n1b] 1%. [n2] On top of it sat an additional tax, which went from [n2b] 1% up to 6%. [n3] Fewer than [n3b] 1 person in 100 paid any income tax. [c0] [c1] From $3,000 to $20,000, you paid [c1b] the 1%, and nothing else. [c2] The next layer had [c2b] another 1% on top. [c3] And over $500,000, there was [c3b] 6% on top, so that layer was taxed [ti3] at 7%. [title] In this video, we'll [base] start from the right number, and [layers] fill the brackets from the bottom. We'll see [raise] what a raise costs, [rates] the two rates that the exam asks for, and [people] how high most people go. Then we'll put [top] a long-term gain on top, [della] work out the tax, [change] change one fact, and see [kinds] what else goes on top.
 
 ## Start from taxable income (base)
 
@@ -139,13 +139,13 @@ table Bram's tax | Taxable income | Tax
 image wallet 1:1 w=400
 [right]
 stack @kk max=2000 The raise: $2,000
-- @k1 green 1600 __@k1b $1,600__ ;; He keeps it
-- @k2 gray 400 __@k2b $400__ ;; Tax
+- @k1 green 1600 __@k1b $1,600__ ;; Left after income tax
+- @k2 gray 400 __@k2b $400__ ;; Income tax
 text @k3 A higher bracket taxes __@k3b* only what is inside it__
 text @k4 It does not reach down to __@k4b=yellow the income below__
 ```
 
-Bram's income has a raise in it. [r1] This year, his boss gave him [r1b] $2,000 more. [r2] Without it, his taxable income would be [r2b] $50,000. [r3] And the 22% bracket starts at [r3b] $50,400. So a friend told him to [ti1] say no. The raise puts you in a higher bracket, the friend said, and you'll take home less. [ww] So what does it [ti2] really cost? [w1] With the raise, his tax is [w1b] $6,152. [w2] Without it, it's [w2b] $5,752. [w3] So the raise costs him [w3b] $400. [kk] He [ti3] keeps most of it: [k1] [k1b] $1,600. [k2] Only [k2b] $400 is tax. [k3] A higher bracket taxes [k3b] only what's inside it. [k4] It doesn't reach down to [k4b] the income below.
+Bram's income has a raise in it. [r1] This year, his boss gave him [r1b] $2,000 more. [r2] Without it, his taxable income would be [r2b] $50,000. [r3] And the 22% bracket starts at [r3b] $50,400. So a friend told him to [ti1] say no. The raise puts you in a higher bracket, the friend said, and you'll take home less. [ww] So what does it [ti2] really cost? [w1] With the raise, his tax is [w1b] $6,152. [w2] Without it, it's [w2b] $5,752. [w3] So the raise costs him [w3b] $400 of income tax. [kk] He [ti3] keeps most of it. [k1] He has [k1b] $1,600 left, [k2] and [k2b] $400 goes to the income tax. [k3] A higher bracket taxes [k3b] only what's inside it. [k4] It doesn't reach down to [k4b] the income below.
 
 ## Two rates for the same person (rates)
 
@@ -175,7 +175,7 @@ list plain
 - @x3 That is __@x3b* $220__, not $1,000
 ```
 
-Now you can answer both questions about rates. [ti1] The exam uses two of them. [m1] The [m1b] marginal rate [m2] is the tax on [m2b] his next dollar. [m3] For Bram, that's [m3b] 22%. [v1] The [v1b] average rate, also called the effective rate, [v2] is all of his tax, over [v2b] all of his taxable income. [v3] That's only [v3b] 11.8%, because most of his income is in the lower layers. [tt] The mistake is to put the top rate [ti2] on everything. [t1] 22% of $52,000 would be [t1b] $11,440. [t2] Layer by layer, it was [t2b] $6,152. [xx] The marginal rate also tells you what a deduction is worth. [ti3] It comes off the top of the stack. [x1] If Bram finds another $1,000 to deduct, [x2] he saves [x2b] 22% of it. [x3] That's [x3b] $220.
+Now for the rates. The exam [ti1] asks for two of them. [m1] The [m1b] marginal rate [m2] is the tax on [m2b] his next dollar. [m3] For Bram, that's [m3b] 22%. [v1] The [v1b] average rate, also called the effective rate, [v2] is all of his tax, over [v2b] all of his taxable income. [v3] That's only [v3b] 11.8%, because most of his income is in the lower layers. [tt] The mistake is to put the top rate [ti2] on everything. [t1] 22% of $52,000 would be [t1b] $11,440. [t2] Layer by layer, it was [t2b] $6,152. [xx] The marginal rate also tells you what a deduction is worth. [ti3] It comes off the top of the stack. [x1] If Bram finds another $1,000 to deduct, [x2] he saves [x2b] 22% of it. [x3] That's [x3b] $220.
 
 ## How high most people go (people)
 
@@ -238,15 +238,16 @@ svg h=600
 <g data-at="n3"><text x="775" y="58" hl="n3b">Above it: 15%</text></g>
 <g data-at="n4"><text class="ax" x="1134" y="162" hl="n4b=yellow">Not $50,400</text></g>
 --- @hh
-# Long-term gain has __@ti4* three rates__
+# Most long-term gain has __@ti4* three rates__
 table Taxable income in 2026 | Single | Joint return
 - @h1 __@h1b 0%__, up to | __@h1c $49,450__ | __@h1d $98,900__
 - @h2 __@h2b 15%__, up to | __@h2c 545,500__ | 613,700
 - @h3 __@h3b 20%__, above that | No limit | No limit
 text @h4 The question __@h4b gives you these amounts__, too
+small Up to 25% for depreciation on real estate, and up to 28% for coins and art
 ```
 
-Now meet [de] Della. [de2] She teaches swimming, and [de3] she's single, too. [o1] After the standard deduction, she has [o1b] $34,450 of ordinary income from her job. [g1] And she [ti1] sold some stock, at a gain of [g1b] $25,000. [g2] She'd held it for three years, so it's [g2b] a long-term gain, with lower rates of its own. [uu] [u1] Her pay, [u1b] the ordinary income, [ti2] goes in first. [u2] It fills the brackets from the bottom, at [u2b] 10%, and then 12%. [u3] The [u3b] long-term gain [u4] goes on [u4b] top, [u5] even if she [u5b] sold the stock in January, before she'd earned any pay. [ll] Then draw [ti3] a line. [n1] For a single person in 2026, it's at [n1b] $49,450 of taxable income. [n2] The part of the gain below the line is taxed at [n2b] 0%. [n3] The part above it is taxed at [n3b] 15%. [n4] And be careful. This isn't where [n4b] the 12% bracket ends. Gains have a schedule of their own. [hh] It has [ti4] three rates. [h1] [h1b] 0%, up to [h1c] $49,450, or [h1d] $98,900 on a joint return. [h2] Then [h2b] 15%, all the way up to [h2c] $545,500. [h3] And [h3b] 20% above that. [h4] Here, too, the question [h4b] gives you the amounts.
+Now meet [de] Della. [de2] She teaches swimming, and [de3] she's single, too. [o1] After the standard deduction, she has [o1b] $34,450 of ordinary income from her job. [g1] And she [ti1] sold some stock, at a gain of [g1b] $25,000. [g2] She'd held it for three years, so it's [g2b] a long-term gain, with lower rates of its own. [uu] [u1] Her pay, [u1b] the ordinary income, [ti2] goes in first. [u2] It fills the brackets from the bottom, at [u2b] 10%, and then 12%. [u3] The [u3b] long-term gain [u4] goes on [u4b] top, [u5] even if she [u5b] sold the stock in January, before she'd earned any pay. [ll] Then draw [ti3] a line. [n1] For a single person in 2026, it's at [n1b] $49,450 of taxable income. [n2] The part of the gain below the line is taxed at [n2b] 0%. [n3] The part above it is taxed at [n3b] 15%. [n4] And be careful. This isn't where [n4b] the 12% bracket ends. Gains have a schedule of their own. [hh] For most of them, there are [ti4] three rates. [h1] [h1b] 0%, up to [h1c] $49,450, or [h1d] $98,900 on a joint return. [h2] Then [h2b] 15%, all the way up to [h2c] $545,500. [h3] And [h3b] 20% above that. [h4] Here, too, the question [h4b] gives you the amounts.
 
 ## Work out Della's tax (della)
 
@@ -356,10 +357,10 @@ recap
 - @k7 :arrow-up-to-line: Marginal rate | Only for __@k7b* the next dollar__
 - @k8 :percent: Average rate | __@k8b* All of the tax__, over all of the income
 - @k9 :trending-up: Long-term gain | __@k9b* On top__, with qualified dividends
-- @k10 :separator-horizontal: The line through it | __@k10b* 0% below__, 15% above
+- @k10 :separator-horizontal: The line through it | __@k10b* 0% below__, 15% above, then 20%
 ```
 
-Here's the order, and you [ti1] work from the bottom up. [k5] Start with taxable income, [k5b] after the deductions. [k6] Put in the ordinary income first, and tax each layer [k6b] at its own rate. [k7] The marginal rate is only for [k7b] the next dollar. [k8] The average rate is [k8b] all of the tax, over all of the income. [k9] Then put long-term gains and qualified dividends [k9b] on top. [k10] And find the line: [k10b] 0% below it, and 15% above it.
+Here's the order, and you [ti1] work from the bottom up. [k5] Start with taxable income, [k5b] after the deductions. [k6] Put in the ordinary income first, and tax each layer [k6b] at its own rate. [k7] The marginal rate is only for [k7b] the next dollar. [k8] The average rate is [k8b] all of the tax, over all of the income. [k9] Then put long-term gains and qualified dividends [k9b] on top. [k10] And find the line: [k10b] 0% below it, and 15% above it, until the 20% rate starts.
 
 ## Where to go next (outro)
 

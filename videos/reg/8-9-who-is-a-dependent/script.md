@@ -1,7 +1,7 @@
 ---
 number: 8.9
 title: Who is a dependent
-subtitle: A child or a relative, and the five tests for each
+subtitle: A child or a relative, and the tests for each
 bear: pie
 voice: Rob
 spoken: shine
@@ -28,15 +28,15 @@ text @n2 For each dependent __@n2b over age 5__
 # About __@ti3* 7 million children__ were gone
 [left 58]
 columns h=330 bare lines=2
+- (legend) gray Dependents claimed
 - @y1 gray 1986 returns // __@y1b 77 million__ | 77
 - @y2 green 1987 returns // __@y2b About 70 million__ | 70
 [right]
-text @w1 Newspapers said that // __@w1b they had never existed__
-text @w2 Some may have been __@w2b claimed twice__, // by two parents
-small The Christian Science Monitor, // January 8, 1991, from an IRS study
+text @w1 An IRS researcher said // that __@w1b about 80% of them__ // __@w2b probably never existed__
+small The Christian Science Monitor, // January 8, 1991
 ```
 
-A dependent is somebody [ti1] you support, and list on your tax return. [a] It can be [a1] your child, [b] [b1] your parent, [c] or [c1] even a friend. [f] It helps to decide [f1] your filing status, and [f2] which credits you can take. [one] But how does the IRS know that they're real? On returns for 1987, it [ti2] asked for one new thing: [n1] [n1b] the Social Security number [n2] of each dependent [n2b] over the age of 5. [drop] The year before, [y1] people had claimed [y1b] 77 million children. [y2] Now, there were [y2b] about 70 million. [ti3] About 7 million were gone. [w1] Newspapers said that [w1b] they'd never existed, [w2] though some may have been [w2b] claimed twice, by two parents. [title] So who really counts? In this video, we'll see [worth] what a dependent is worth, and [two] the two ways to be one. Then we'll meet Hattie's family: [noel] her son at college, [home] a daughter at home, [tie] a nephew that two people could claim, [kurt] and her father. After that, [support] who pays for him, [nobody] and what happens when nobody pays for more than half.
+A dependent is somebody [ti1] you support, and list on your tax return. [a] It can be [a1] your child, [b] [b1] your parent, [c] or [c1] even a friend. [f] It helps to decide [f1] your filing status, and [f2] which credits you can take. [one] But how does the IRS know that they're real? On returns for 1987, it [ti2] asked for one new thing: [n1] [n1b] the Social Security number [n2] of each dependent [n2b] over the age of 5. [drop] The year before, [y1] people had claimed [y1b] 77 million dependents. [y2] Now, there were [y2b] about 70 million. [ti3] About 7 million children were gone. [w1] An IRS researcher said that [w1b] about 80% of them [w2b] probably never existed. [title] So who really counts? In this video, we'll see [worth] what a dependent is worth, and [two] the two ways to be one. Then we'll meet Hattie's family: [noel] her son at college, [home] a daughter at home, [tie] a nephew that two people could claim, [kurt] and her father. After that, [support] who pays for him, [nobody] and what happens when nobody pays for more than half.
 
 ## What a dependent is worth (worth)
 
@@ -68,11 +68,11 @@ buckets h=230
 - @r ![retired] A qualifying relative
   - @r1 Only for somebody who is // __@r1b* nobody's qualifying child__
 --- @bo
-# Five tests, __@ti2 in the same order__
+# For each way, ask __@ti2 the same five questions__
 table | A child | A relative
 - @t1 Relative? | __@t1a Close family__ | __@t1b Or a member of the household__
 - @t2 Age | Under 19, or a student under 24 | __@t2b Any__
-- @t3 Residency | __@t3a Over half the year__ | All year, if not related
+- @t3 Residency | __@t3a Over half the year__ | __@t3b All year__, if not related
 - @t4 Income | __@t4a* Any__ | __@t4b* Under $5,300__
 - @t5 Support | __@t5a* Not over half their own__ | __@t5b* You pay over half__
 --- @li
@@ -94,7 +94,7 @@ timeline pad=0 0..40
 text @o4 And __@o4b younger than you__, except with a disability
 ```
 
-There are [ti1] two ways to be a dependent: [c] a qualifying child, [r] or a qualifying relative. [c1] Always test for a child [c1b] first. [r1] The second way is only for somebody who's [r1b] nobody's qualifying child. [bo] Each way has five tests, and we'll keep them [ti2] in the same order. [t1] A child is [t1a] close family. As a relative, [t1b] even somebody who isn't family can pass. [t2] A child has to be young. For a relative, [t2b] any age is fine. [t3] A child lives with you for [t3a] more than half the year. A relative may not have to. [t4] And here's what the exam likes. A child can have [t4a] any income, and a relative has to be [t4b] under $5,300, for 2026. [t5] Last, a child can't pay for [t5a] more than half of their own support. For a relative, [t5b] you have to pay for more than half. [li] Which family counts? The [ti3] second list is longer. [l1] Your children, stepchildren, and grandchildren are on both, [l2] and so are [l2b] your brothers, sisters, nieces, and nephews. [l3] Parents, aunts, uncles, and in-laws [l3b] are only on the second. [l4] And a cousin [l4b] isn't on either [l4c] one. [ol] And how old can [ti4] a child be? [o1] [o1b] Under 19, [o2] or [o2b] under 24 and a full-time student. [o3] Somebody who's permanently and totally disabled can be any age. [o4] And they have to be [o4b] younger than you, except with a disability.
+There are [ti1] two ways to be a dependent: [c] a qualifying child, [r] or a qualifying relative. [c1] Always test for a child [c1b] first. [r1] The second way is only for somebody who's [r1b] nobody's qualifying child. [bo] For each way, ask [ti2] the same five questions. [t1] A child is [t1a] close family. As a relative, [t1b] even somebody who isn't family can pass. [t2] A child has to be young. For a relative, [t2b] any age is fine. [t3] A child lives with you for [t3a] more than half the year. Somebody who isn't family has to be there [t3b] all year. [t4] And here's what the exam likes. A child can have [t4a] any income, and a relative has to be [t4b] under $5,300, for 2026. [t5] Last, a child can't pay for [t5a] more than half of their own support. For a relative, [t5b] you have to pay for more than half. [li] Which family counts? The [ti3] second list is longer. [l1] Your children, stepchildren, and grandchildren are on both, [l2] and so are [l2b] your brothers, sisters, nieces, and nephews. [l3] Parents, aunts, uncles, and in-laws [l3b] are only on the second. [l4] And a cousin [l4b] isn't on either [l4c] one. [ol] And how old can [ti4] a child be? [o1] [o1b] Under 19, [o2] or [o2b] under 24 and a full-time student. [o3] Somebody who's permanently and totally disabled can be any age. [o4] And they have to be [o4b] younger than you, except with a disability.
 
 ## A son at college (noel)
 
@@ -145,7 +145,7 @@ small U.S. Census Bureau, Families and // Living Arrangements, 2026
 text @q2 That is not the tax rule, // but __@q2b the two agree__
 --- @na
 # But Nan __@ti2=yellow is not a dependent__
-table Hattie's daughter, 23 | A child? | A relative?
+table Hattie's daughter, __@n0 23__ | A child? | A relative?
 - @n1 Relative? | Yes | Yes
 - @n2 Age | __@n2a=yellow* No, not a student__ | Any
 - @n3 Residency | Yes | Yes
@@ -159,7 +159,7 @@ text @ba Born __@ba1 on November 2__
 big @bb __@bb1* More than half of the time // that the child was alive__
 ```
 
-Noel isn't unusual. [a] In 2026, [a1] 60% of Americans from 18 to 24 [ti1] lived in their parents' home. [b] From 25 to 34, it was only [b1] 18%. [q] And that includes [ti4] students in dorms. The Census Bureau [q1] counts them as living at home, too. [q2] It has its own rule, and the tax law has another, but [q2b] the two agree. Living at home isn't enough, though. [na] Hattie's daughter Nan is 23. She lives at home, she works full time, and she earns $38,000. [n1] She's Hattie's child, [n2] but at 23, she'd have to be a student, [n2a] and she isn't. So try the second way. [n3] She's a relative, [n4] but [n4b] she earns too much. She fails both, so [ti2] she isn't a dependent. [ba] What about a baby who's born [ba1] on November 2? That child can't live with you for half the year. So for a birth, or a death, you use [ti3] a shorter year: [bb] [bb1] more than half of the time that the child was alive.
+Noel isn't unusual. [a] In 2026, [a1] 60% of Americans from 18 to 24 [ti1] lived in their parents' home. [b] From 25 to 34, it was only [b1] 18%. [q] And that includes [ti4] students in dorms. The Census Bureau [q1] counts them as living at home, too. [q2] It has its own rule, and the tax law has another, but [q2b] the two agree. Living at home isn't enough, though. [na] Hattie's daughter Nan is [n0] 23. She lives at home, she works full time, and she earns $38,000. [n1] She's Hattie's child, [n2] but at 23, she'd have to be a student, [n2a] and she isn't. So try the second way. [n3] Living at home is fine, [n4] but [n4b] she earns too much. She fails both, so [ti2] she isn't a dependent. [ba] What about a baby who's born [ba1] on November 2? That child can't live with you for half the year. So for a birth, or a death, you use [ti3] a shorter year: [bb] [bb1] more than half of the time that the child was alive.
 
 ## Two people, one child (tie)
 
@@ -176,7 +176,7 @@ list plain
 # __@ti2 A parent__ goes first
 fork
 - @f1 Does Edna, his mother, claim him? | @f1y Yes > __@f1z* Edna has him__
-- @f2 Is Hattie's income higher than // either parent's? ;; $64,000, and Edna has $21,000 | @f2n No > __@f2z=yellow Not Hattie__
+- @f2 Is Hattie's income higher than // either parent's? ;; She has $64,000, Edna $21,000, // and his father $30,000 | @f2n No > __@f2z=yellow Not Hattie__
 - @f3 (end) __@f3b* Hattie can claim him__
 --- @pa
 # What if it is __@ti3 two parents__?
@@ -196,7 +196,7 @@ buckets h=190
   - @m4 The __@m4b credit for child care__
 ```
 
-Sometimes two people could claim the same child. [de] Hattie's sister, [ed] Edna, lives with her, [ik] and so does Edna's son, Ike. [i1] He's 7. He's Edna's son, and Hattie's nephew, [i2] so he passes all five tests [ti1] [i2b] for both of them. [i3] But only [i3b] one return can have him. [fo] There's an order. [ti2] A parent goes first. [f1] If his mother claims him, [f1y] [f1z] she has him. [f2] If no parent does, somebody else can, but only if their adjusted gross income is higher than either parent's. [f2n] If it isn't, [f2z] Hattie can't. But she has $64,000, and that's higher than both of theirs, [f3] so [f3b] she can. [pa] What about [ti3] two parents who live apart? [p1] The child was with the mother for [p1b] 200 nights, [p2] and with the father for [p2b] 165. [p1c] So [p1d] the longer time wins. [p3] If it's equal, [p3b] the higher income does. [fm] If they're divorced, the mother can let the father have the claim, by signing [ti4] Form 8332. [m1] He gets [m1b] the child tax credit. [m2] She still keeps head of household, [m3] the [m3b] earned income credit, [m4] and [m4b] the credit for child care.
+Sometimes two people could claim the same child. [de] Hattie's sister, [ed] Edna, lives with her, [ik] and so does Edna's son, Ike. [i1] He's 7. He's [ti1] Edna's son, and Hattie's nephew, [i2] so he passes all five tests [i2b] for both of them. [i3] But only [i3b] one return can have him. [fo] There's an order. [ti2] A parent goes first. [f1] If his mother claims him, [f1y] [f1z] she has him. [f2] If no parent does, somebody else can, but only if their adjusted gross income is higher than either parent's. [f2n] If it isn't, [f2z] Hattie can't. But she has $64,000, and that's higher than both of theirs, [f3] so [f3b] she can. [pa] What about [ti3] two parents who live apart? [p1] The child was with the mother for [p1b] 200 nights, [p2] and with the father for [p2b] 165. [p1c] So [p1d] the longer time wins. [p3] If it's equal, [p3b] the higher income does. [fm] If they're divorced or separated, the mother can let the father have the claim, by signing [ti4] Form 8332. [m1] He gets [m1b] the child tax credit. [m2] She still keeps head of household, [m3] the [m3b] earned income credit, [m4] and [m4b] the credit for child care.
 
 ## A father with some income (kurt)
 
@@ -208,11 +208,11 @@ image kurt 1:1 w=500 | @ku Kurt
 table Hattie's father, 81 | The test
 - @k1 Relative? | __@k1b Yes, a parent__
 - @k2 Age | Any
-- @k3 Residency | __@k3b A relative can live anywhere__
+- @k3 Residency | __@k3b A parent can live anywhere__
 - @k4 Income | __@k4b Under $5,300__
 - @k4 Support | You pay over half
 --- @in
-# Only __@ti2 taxable income__ counts
+# Leave out income that is __@ti2 exempt from tax__
 table Kurt's money in 2026 | He gets | It counts
 - @m1 Social Security, not taxable | $17,500 | __@m1b 0__
 - @m2 Interest on city bonds | 2,000 | __@m2b 0__
@@ -226,7 +226,7 @@ table If he rents out a garage | He keeps | It counts
 - (total) @r2 For the income test | 3,400 | __@r2b=yellow* $7,900__
 ```
 
-[ku] Now Hattie's father, Kurt. He's 81, and he lives with her. He's nobody's qualifying child, so [ti1] test him as a qualifying relative. [k1] He's [k1b] a parent, so he's on the list. [k2] Any age is fine, [k3] and [k3b] a relative on the list can live anywhere. [k4] But now [k4b] there's a limit: less than $5,300, for 2026. [in] Only [ti2] income that isn't exempt from tax counts. [m1] He gets $17,500 of Social Security, and none of it's taxable, so [m1b] it doesn't count. [m2] He has interest on city bonds. That's tax-exempt, [m2b] so it doesn't, either. [m3] The interest on his savings [m3b] does. [m4] So for this test, he has [m4b] $3,100, and he passes. [re] What if he also rents out a garage? [r1] He gets $4,800 of rent, he has $4,500 of expenses, and [r1a] he keeps only $300. But for this test, rent counts [ti3] before expenses, [r1b] all $4,800 of it. [r2] That's [r2b] $7,900, and he's over.
+[ku] Now Hattie's father, Kurt. He's 81, and he lives with her. He's nobody's qualifying child, so [ti1] test him as a qualifying relative. [k1] He's [k1b] a parent, so he's on the list. [k2] Any age is fine, [k3] and [k3b] a parent, like anybody on the list, can live anywhere. [k4] But now [k4b] there's a limit: less than $5,300, for 2026. [in] For this test, leave out income that's [ti2] exempt from tax. [m1] He gets $17,500 of Social Security, and none of it's taxable, so [m1b] it doesn't count. [m2] He has interest on city bonds. That's tax-exempt, [m2b] so it doesn't, either. [m3] The interest on his savings [m3b] does. [m4] So for this test, he has [m4b] $3,100, and he passes. [re] What if he also rents out a garage? [r1] He gets $4,800 of rent, he has $4,500 of expenses, and [r1a] he keeps only $300. But for this test, rent counts [ti3] before expenses, [r1b] all $4,800 of it. [r2] That's [r2b] $7,900, and he's over.
 
 ## Who pays for him (support)
 
@@ -240,6 +240,7 @@ table Support in 2026 |
 - @s2 His food | 3,400
 - @s3 His health insurance | 2,300
 - (total) @s4 From Hattie | ((@s4b $13,500))
+text @s5 __@s5b Clothes, doctors, travel, and fun__ count, too
 --- @no
 # Leave out __@ti2=yellow what is not support__
 cards h=250
@@ -255,7 +256,7 @@ stack max=20000 Spent on Kurt in 2026: $20,000
 text @a4 So he is __@a4b* her dependent__
 ```
 
-Then there's support. Hattie has to pay for more than half of what's spent on him. So what does [ti1] she pay? [s1] For his room, don't look at her mortgage. Use [s1b] a fair rent, and that's $7,800. [s2] His food is $3,400, [s3] and his health insurance is $2,300. [s4] That's [s4b] $13,500 in all. Clothes, doctors, travel, and fun count, too. [no] But some things [ti2] aren't support. [n1] Kurt puts $11,000 of his Social Security [n1b] in the bank. Nobody spent it on him, so leave it out. [n2] Leave out [n2b] life insurance, [n3] and [n3b] the taxes on his own income. [st] So here's what was spent. [a1] Hattie paid [a1b] $13,500, [a2] and Kurt spent [a2b] $6,500 of his own. [a3] Half is $10,000, and she's [ti3] over it, [a4] so he's [a4b] her dependent.
+Then there's support. Hattie has to pay for more than half of what's spent on him. So what does [ti1] she pay? [s1] For his room, don't look at her mortgage. Use [s1b] a fair rent, and that's $7,800. [s2] His food is $3,400, [s3] and his health insurance is $2,300. [s4] That's [s4b] $13,500 in all. [s5] [s5b] Clothes, doctors, travel, and fun count, too. [no] But some things [ti2] aren't support. [n1] Kurt puts $11,000 of his Social Security [n1b] in the bank. Nobody spent it on him, so leave it out. [n2] Leave out [n2b] life insurance, [n3] and [n3b] the taxes on his own income. [st] So here's what was spent. [a1] Hattie paid [a1b] $13,500, [a2] and Kurt spent [a2b] $6,500 of his own. [a3] Half is $10,000, and she's [ti3] over it, [a4] so he's [a4b] her dependent.
 
 ## When nobody pays over half (nobody)
 
@@ -301,7 +302,7 @@ buckets h=200
   - @c2 __@c2b=yellow* No__, that takes a relative
 ```
 
-What if nobody pays for more than half? Hattie's aunt passes the other tests, and she gets help [ti1] from three people. [p1] Hattie pays [p1b] 40%, [p2] her brother pays [p2b] 35%, [p3] the aunt pays [p3b] 17% herself, [p4] and a cousin pays [p4b] 8%. [p5] [p5b] Nobody's over half. [mu] So the family can use [ti2] a multiple support agreement. [m1] Together, the group has to pay for [m1b] more than half. [m2] The one who claims her has to pay [m2b] more than 10%. [m3] And the others who are over 10% have to [m3b] agree. [m4] Then [m4b] that one claims her. [wh] So who can [ti4] claim the aunt? [w1] Hattie [w1b] can, [w2] or [w2b] her brother can, once the other one signs. [w3] The cousin [w3b] can't, at only 8%. [br] Last, there's Abel. [bm] He's [ti3] only a friend. [b1] He [b1b] isn't a relative, [b3] but he's lived with Hattie [b3b] all year, as part of the household. [b4] He has [b4b] no income, [b5] and [b5b] she pays for everything. So he's her dependent, too. [cr] What does that [ti5] give her? [c1] [c1b] The $500 credit. [c2] But [c2b] not head of household, because for that, it takes a relative.
+What if nobody pays for more than half? Hattie's aunt passes the other tests, and she gets help [ti1] from three people. [p1] Hattie pays [p1b] 40%, [p2] her brother pays [p2b] 35%, [p3] the aunt pays [p3b] 17% herself, [p4] and a cousin pays [p4b] 8%. [p5] [p5b] Nobody's over half. [mu] So the family can use [ti2] a multiple support agreement. [m1] Together, the group has to pay for [m1b] more than half. [m2] The one who claims her has to pay [m2b] more than 10%. [m3] And the others who are over 10% have to [m3b] agree. [m4] Then [m4b] that one claims her. [wh] So who can [ti4] claim the aunt? [w1] Hattie [w1b] can. [w2] Or her brother [w2b] can, once the other one signs. [w3] The cousin [w3b] can't, at only 8%. [br] Last, there's Abel. [bm] He's [ti3] only a friend. [b1] He [b1b] isn't a relative, [b3] but he's lived with Hattie [b3b] all year, as part of the household. [b4] He has [b4b] no income, [b5] and [b5b] she pays for everything. So he's her dependent, too. [cr] What [ti5] does that give her? [c1] [c1b] The $500 credit. [c2] But [c2b] not head of household, because for that, it takes a relative.
 
 ## Six things to keep (recap)
 
