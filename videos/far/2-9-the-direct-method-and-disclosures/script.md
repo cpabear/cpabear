@@ -104,7 +104,7 @@ cards h=290
 --- @br
 strip 1
 strip done 1 @tot $485,000
-# Spectacled collected __@ti2 $485,000__
+# Spectacled Frame Co. collected __@ti2 $485,000__
 bridge h=430 min=440 max=505 $
 - @s (start) Sales | ((@s1=black 500))
 - @ar Receivables | ((@ar1 -20))
@@ -166,7 +166,7 @@ table Cash paid to suppliers | Amount
 - @f4 (double) __@f4b* Paid to suppliers__ | $320,000
 ```
 
-Suppliers take [ti1] two questions. [k1] How much did Spectacled [k1b] buy this year? [k2] And how much of that did it [k2b] pay for? [k3] Cost of goods sold answers neither one, because some of what it sold, it [k3b] bought last year. [inv] So [ti2] what did it buy? [i1] Inventory started at $60,000, [i2] and ended at $90,000. [i3] It sold [i3b] $300,000 of glasses, [i6] and it still has [i6b] $30,000 more than before. [i4] So it bought [i5] $330,000. [pay] And [ti3] what did it pay for? [p1] It owed $40,000 at the start. [p2] With this year's purchases, that makes [p2b] $370,000. [p3] At the end, it still owes [p3b] $50,000. [p4] So it paid its suppliers [p5] $320,000. [sho] Once you've seen why, you can do it [ti4] in one line. [f1] Start with cost of goods sold. [f2] Inventory [f2b] went up, so more was bought: add. [f3] Accounts payable [f3b] went up, so less was paid: subtract. [f4] You get [f4b] the same $320,000.
+Suppliers take [ti1] two questions. [k1] How much did Spectacled [k1b] buy this year? [k2] And how much of that did it [k2b] pay for? [k3] Cost of goods sold answers neither one, because some of what it sold, it [k3b] bought last year. [inv] So [ti2] what did it buy? [i1] Inventory started at $60,000, [i2] and ended at $90,000. [i3] It sold [i3b] $300,000 of glasses, [i6] and it still has [i6b] $30,000 more than before. [i4] So it bought [i5] $330,000. [pay] And [ti3] what did it pay for? [p1] It owed $40,000 at the start. [p2] With this year's purchases, that makes [p2b] $370,000. [p3] At the end, it still owes [p3b] $50,000. [p4] So it paid its suppliers [p5] $320,000. [sho] Once you've seen why, you can do it [ti4] in one line. [f1] Start with cost of goods sold. [f2] Inventory [f2b] went up, so more was bought: add. It paid more, so that's still less cash. [f3] Accounts payable [f3b] went up, so less was paid: subtract. [f4] You get [f4b] the same $320,000.
 
 ## Cash for operating expenses (opex)
 

@@ -28,7 +28,7 @@ image graphics-card 1:1 w=480
 [right]
 big @nv The __@h20 H20 chip__
 list plain
-- @apr April 2025: it now needs // __@lic* an export license__
+- @apr __@apr2 April 2025__: it now needs // __@lic* an export license__
 - @dem __@dem+0.3 Demand for it fell__
 small @dem NVIDIA's Form 10-Q for the first quarter // of fiscal 2026
 --- @chg
@@ -40,7 +40,7 @@ stack @chg max=4.5 In the quarter that ended in April 2025
 small NVIDIA's Form 10-Q for the first quarter of fiscal 2026
 ```
 
-Inventory goes on the books [ti1] at what it cost. [what] But every year-end, a company has to ask one question. Will these goods still [bk] bring that money back? [no] If they won't, it [wd] writes them down, [ls] and the loss goes on [ls2] this year's income statement, [ns] even though nothing was sold. [nv] {NVIDIA|en-VID-ee-uh} made a chip called [h20] the H20, [ti2] mainly for customers in China. [apr] In April 2025, the U.S. government said that {NVIDIA|en-VID-ee-uh} would need [lic] a license to sell it there, [dem] and demand for it fell. [chg] So that quarter, {NVIDIA|en-VID-ee-uh} took [c45] a $4.5 billion charge, [ti3] in two parts. [held] [c19] $1.9 billion was for chips that it [hh] already had. [ord] And [c26] $2.6 billion was for chips that it had only [oo] ordered from its suppliers. [title] In this video, we'll see [which] which test to use, and then how each one works: [nrv basis each] the newer one, with net realizable value, [market line] and the older one, with a ceiling and a floor. Then we'll look at [commit] goods that you've only promised to buy.
+Inventory goes on the books [ti1] at what it cost. [what] But every year-end, a company has to ask one question. Will these goods still [bk] bring that money back? [no] If they won't, it [wd] writes them down, [ls] and the loss goes on [ls2] this year's income statement, [ns] even though nothing was sold. [nv] {NVIDIA|en-VID-ee-uh} made a chip called [h20] the H20, [ti2] mainly for customers in China. [apr] In [apr2] April 2025, the U.S. government said that {NVIDIA|en-VID-ee-uh} would need [lic] a license to sell it there, [dem] and demand for it fell. [chg] So that quarter, {NVIDIA|en-VID-ee-uh} took [c45] a $4.5 billion charge, [ti3] in two parts. [held] [c19] $1.9 billion was for chips that it [hh] already had. [ord] And [c26] $2.6 billion was for chips that it had only [oo] ordered from its suppliers. [title] In this video, we'll see [which] which test to use, and then how each one works: [nrv basis each] the newer one, with net realizable value, [market line] and the older one, with a ceiling and a floor. Then we'll look at [commit] goods that you've only promised to buy.
 
 ## The cost method picks the test (which)
 
@@ -55,7 +55,7 @@ logo kroger
 stack max=100 Kroger's inventory, fiscal 2025
 - @big gray 91 __@n91 91%, at LIFO__ ;; Lower of __@mk2 cost or market__
 - @fif green 9 The rest, at FIFO
-text @fu __@fu2 Nearly all of its fuel__ is at FIFO: lower of cost or __@fn net realizable value__
+text @fu __@fu2 Nearly all of its fuel__ is at FIFO: lower of cost and __@fn NRV__
 small Kroger's Form 10-K for fiscal 2025, Note 1
 --- @exam
 # On the exam, __@ti3 look for the method first__
@@ -69,7 +69,7 @@ list plain
 - @dis The others are there to __@dis2=yellow distract you__
 ```
 
-There are two tests, and [ti1] the company's cost method tells you which one to use. [t1] For [m1] FIFO, for average cost, and for [m1b] nearly everything else, it's [a1] the lower of cost and net realizable value, or NRV. [t2] For [m2] LIFO, and for [m2b] the retail inventory method, it's an older test, [a2] the lower of cost or market. [kro] One company [ti2] can need both. [big] Kroger, the supermarket chain, keeps about [n91] 91% of its inventory at LIFO, so that part gets [mk2] the older test. [fif] The rest is at FIFO. [fu] That includes [fu2] nearly all of its fuel, [fn] and it gets the newer one. [exam] So on the exam, [ti3] look for the method before you look at a single price. [w1] "Uses FIFO" [w2] or "uses LIFO" [tel] tells you [tel2] which numbers matter, [dis] and which ones are only there [dis2] to distract you.
+There are two tests, and [ti1] the company's cost method tells you which one to use. [t1] For [m1] FIFO, for average cost, and for [m1b] nearly everything else, it's [a1] the lower of cost and net realizable value, or NRV. [t2] For [m2] LIFO, and for [m2b] the retail inventory method, which starts from price tags, it's an older test, [a2] the lower of cost or market. [kro] One company [ti2] can need both. [big] Kroger, the supermarket chain, keeps about [n91] 91% of its inventory at LIFO, so that part gets [mk2] the older test. [fif] The rest is at FIFO. [fu] That includes [fu2] nearly all of its fuel, [fn] and it gets the newer one. [exam] So on the exam, [ti3] look for the method before you look at a single price. [w1] "Uses FIFO" [w2] or "uses LIFO" [tel] tells you [tel2] which numbers matter, [dis] and which ones are only there [dis2] to distract you.
 
 ## What will it really bring in? (nrv)
 
@@ -80,7 +80,7 @@ image speaker-shop 1:1 w=500
 [right]
 big @cub Cub Co., an electronics shop
 list plain
-- @ff It uses __@ff+0.3* FIFO__
+- @ff It uses __@ff+0.3* FIFO__ for most goods
 - @sp __@q1 1,000 speakers__, // which cost __@c40 $40 each__
 - @new Then a better speaker comes out
 - @new2 Cub Co.'s now sell for only __@p36 $36__
@@ -94,7 +94,7 @@ stack max=40 What it will bring in
 text @def The selling price, __@df2* less the costs to finish and sell__
 --- @entry
 # The lower one is $30, so __@ti3 take off $10__
-eq @entry $40 - $30 = $10 | @thou × 1,000 speakers | @ten = ((@ten2 $10,000))
+eq @entry ($40 - $30) | @thou × 1,000 speakers | @ten = ((@ten2 $10,000))
 journal December 31, Year 1
 - @dr Dr __@l1* Loss on inventory write-down__ | 10,000
 - @cr Cr __@l2 Inventory__ | 10,000
@@ -116,7 +116,7 @@ buckets h=230
 text @nei With FIFO, __@nei2=yellow* you need neither one__
 ```
 
-Let's start with the newer test, and [ti1] net realizable value. [cub] Cub Co. is a small electronics shop that uses [ff] FIFO. [sp] At the end of Year 1, it has [q1] 1,000 speakers, which cost [c40] $40 each. [new] Then a competitor brings out a better one, [new2] and now Cub can get only [p36] $36 for its own. [calc] And Cub [ti2] won't keep all of that. [n1] It needs a new box for each one, for [b2] $2, and it pays [b4] $4 to ship it. [n3] That leaves [n30] $30. [def] So net realizable value is the selling price, [df2] less what it costs to finish the goods and sell them. [entry] The speakers cost $40, and they'll bring in $30. Use the lower one, and [ti3] take $10 off each speaker. [thou] For 1,000 of them, [ten] that's [ten2] $10,000. [dr] Debit [l1] a loss, because that money isn't coming back, [cr] and credit [l2] inventory. [stm] Now look at where it lands. [bs] On the balance sheet, [iv] inventory comes down to [i30] $30,000. [is] And on the income statement, there's [il] a $10,000 loss. It belongs to Year 1, [ti4] the year that the value fell, [nso] [nso2] not the year when the speakers are sold. [trap] Questions about this test like to give you [ti5] two extra numbers: [rc] [rc2] the replacement cost, [np] and [np2] the normal profit. [nei] With FIFO, [nei2] you don't need either one.
+Let's start with the newer test, and [ti1] net realizable value. [cub] Cub Co. is a small electronics shop that uses [ff] FIFO for most of its goods. [sp] At the end of Year 1, it has [q1] 1,000 speakers, which cost [c40] $40 each. [new] Then a competitor brings out a better one, [new2] and now Cub can get only [p36] $36 for its own. [calc] And Cub [ti2] won't keep all of that. [n1] It needs a new box for each one, for [b2] $2, and it pays [b4] $4 to ship it. [n3] That leaves [n30] $30. [def] So net realizable value is the selling price, [df2] less what it costs to finish the goods and sell them. [entry] The speakers cost $40, and they'll bring in $30. Use the lower one, and [ti3] take $10 off each speaker. [thou] For 1,000 of them, [ten] that's [ten2] $10,000. [dr] Debit [l1] a loss, because that money isn't coming back, [cr] and credit [l2] inventory. [stm] Now look at where it lands. [bs] On the balance sheet, [iv] inventory comes down to [i30] $30,000. [is] And on the income statement, there's [il] a $10,000 loss. It belongs to Year 1, [ti4] the year that the value fell, [nso] [nso2] not the year when the speakers are sold. [trap] Questions about this test like to give you [ti5] two extra numbers: [rc] [rc2] the replacement cost, [np] and [np2] the normal profit. [nei] With FIFO, [nei2] you don't need either one.
 
 ## Can it go back up? (basis)
 
@@ -125,6 +125,7 @@ Let's start with the newer test, and [ti1] net realizable value. [cub] Cub Co. i
 chart h=520 x=0..2 y=20..50:10 $ xt="0 Bought, 1 End of Year 1, 2 End of Year 2"
 - @k1 line dark 0,48 1,30 2,37 at=0.62,45 dur=1.6 ;; Net realizable value (NRV)
 - @k0 line green 0,40 1,40 1,30 2,30 at=1.5,25 dur=1.6 ;; Inventory
+- @w30! ring 1,30
 - @k2 (ring@n37) dot dark 2,37 at=1.92,40.6 ;; $37
 - @low (ring@low+0.6) dot green 2,30 at=1.92,26.6 ;; $30
 - @nope! note 0.4,24 ;; No write-up
@@ -145,7 +146,7 @@ logo nvidia
 [left 38]
 image cargo-plane 1:1 w=500
 [right]
-big @lat The next quarter
+big @lat The quarter after the charge
 list plain
 - @out About __@s650 $650 million__ of them // went __@out2 outside China__
 - @rel __@r180 $180 million__ came // back into profit
@@ -157,19 +158,19 @@ timeline pad=0 0..15
 - @int year green 0..12 Year 1
 - @clo year gray 12..15 Year 2
 - @w1 3 w=360 __@w1b March 31__ ;; Written down, in // a quarterly report
-- @w2 9 w=360 __@w2b September 30__ ;; The price is back, so // the loss can be, too
+- @w2 9 w=360 __@w2b September 30__ ;; The price is back, so the // loss can be taken back
 - @clo 12 ^ w=400 __@clo2=yellow December 31__ ;; After this, it is too late
 ```
 
-Now keep those speakers for another year. [k0] They came onto the books at $40, and went down to $30. That $30 is [ti1] their new cost. [k1] In Year 2, a store chain wants them, and the price goes back up. [k2] By the end of the year, NRV is [n37] $37. Can Cub add back the $7? [nope] No. It compares $37 with the new cost, $30, [low] and the lower one is still $30. [sell] The $7 shows up [ti2] when the speaker is sold. [y1] Say it's [y1b] written down in Year 1, [y2] nothing happens in Year 2, and in Year 3, [y3] it's sold, and brings in $37. [t3] Cub paid $40 for it, so it [t3b] lost $3 in all. [l10] Year 1 took a $10 loss, [g7] and Year 3 gets a $7 profit. [quo] {NVIDIA|en-VID-ee-uh}'s own note [ti3] says the same thing. [qt] Once inventory is written down, quote, "it creates [q1] a new cost basis for the inventory that is [q2] not subsequently written-up." [lat] The next quarter, some of those H20 chips [ti4] were sold after all. [out] About [s650] $650 million of them went to a customer [out2] outside China, [rel] and that brought [r180] $180 million back into profit, [bec] because the chips [bec2] were sold. [int] There's one small exception, for [ti5] the same fiscal year. [w1] If goods are written down in [w1b] a quarterly report, [w2] and the price comes back [w2b] later that year, the loss can be taken back, too. [clo] After [clo2] year-end, it can't.
+Now keep those speakers for another year. [k0] They came onto the books at $40, and went down to [w30] $30. That $30 is [ti1] their new cost. [k1] In Year 2, a store chain wants them, and the price goes back up. [k2] By the end of the year, NRV is [n37] $37. Can Cub add back the $7? [nope] No. It compares $37 with the new cost, $30, [low] and the lower one is still $30. [sell] The $7 shows up [ti2] when the speaker is sold. [y1] Say it's [y1b] written down in Year 1, [y2] nothing happens in Year 2, and in Year 3, [y3] it's sold, and brings in $37. [t3] Cub paid $40 for it, so it [t3b] lost $3 in all. [l10] Year 1 took a $10 loss, [g7] and Year 3 gets a $7 profit. [quo] {NVIDIA|en-VID-ee-uh}'s own note [ti3] says the same thing. [qt] Once inventory is written down, quote, "it creates [q1] a new cost basis for the inventory that is [q2] not subsequently written-up." [lat] In the quarter after that charge, some of those H20 chips [ti4] were sold after all. [out] About [s650] $650 million of them went to a customer [out2] outside China, [rel] and that brought [r180] $180 million back into profit, [bec] because the chips [bec2] were sold. [int] There's one small exception, for [ti5] the same fiscal year. [w1] If goods are written down in [w1b] a quarterly report, [w2] and the price comes back [w2b] later that year, the loss can be taken back, too. [clo] After [clo2] year-end, it can't.
 
 ## One product at a time (each)
 
 ```screen
 # Cub Co. tests __@ti1 each product separately__
 table | Cost | NRV | The lower one
-- @p1 :speaker: __@pn1 Speakers__ | $40,000 | $30,000 | @q1 ((@z1 $30,000))
-- @p2 :camera: __@pn2 Cameras__ | 25,000 | 45,000 | @q2 ((@z2 25,000))
+- @p1 :speaker: __@pn1 Speakers__ | $40,000 | ((@v1=black $30,000)) | @q1 ((@z1 $30,000))
+- @p2 :camera: __@pn2 Cameras__ | 25,000 | ((@v2=black 45,000)) | @q2 ((@z2 25,000))
 - @q3 (total) Inventory | | | ((@z3 $55,000))
 --- @tot
 # The totals __@ti2=yellow hide the loss__
@@ -181,7 +182,7 @@ stack max=75000 Total NRV
 text @why The cameras' __@hap future profit__ __@cov=yellow* cannot cover__ the speakers' loss
 ```
 
-Go back to the end of Year 1. Cub also sells cameras, and it tests [ti1] each product separately. [p1] [pn1] The speakers cost $40,000, and their NRV is $30,000, [q1] so use [z1] $30,000. [p2] [pn2] The cameras cost $25,000, and their NRV is $45,000. [q2] Those stay at cost, [z2] $25,000. [q3] So inventory is [z3] $55,000. [tot] Now watch what happens if you compare [ti2] only the totals. [s1] The cost is [s1b] $65,000. [s2] NRV is [s2b] $75,000, [s3] which is more, so everything looks fine. [why] But the cameras' profit [hap] hasn't happened yet. It [cov] can't cover the loss on the speakers.
+Go back to the end of Year 1. Cub also sells cameras, and it tests [ti1] each product separately. [p1] [pn1] The speakers cost $40,000, and their NRV is [v1] $30,000, [q1] so use [z1] $30,000. [p2] [pn2] The cameras cost $25,000, and their NRV is [v2] $45,000. [q2] Those stay at cost, [z2] $25,000. [q3] So inventory is [z3] $55,000. [tot] Now watch what happens if you compare [ti2] only the totals. [s1] The cost is [s1b] $65,000. [s2] NRV is [s2b] $75,000, [s3] which is more, so everything looks fine. [why] But the cameras' profit [hap] hasn't happened yet. When you test each product, it [cov] can't cover the loss on the speakers.
 
 ## A ceiling and a floor (market)
 
@@ -192,7 +193,7 @@ image van 1:1 w=500
 [right]
 big @mkt Lower of cost or __@mk market__
 list plain
-- @old For LIFO, and the retail method
+- @old __@old+0.3 For LIFO, and the retail method__
 - @rep What you would pay __@rep2* to buy // the same goods today__
 - @sup If your supplier charges less now, // your goods may be __@sup2 worth less, too__
 - @lim But __@lim2=yellow there are limits__
@@ -256,9 +257,9 @@ svg h=500
 --- @mid
 # Market is always __@ti3 the middle one__
 cards h=200
-- @a1 :truck: $85 ;; Replacement cost
+- @a1 :truck: ((@a1+0.2=black $85)) ;; Replacement cost
 - @a2 :panel-bottom: ((@md $90)) ;; The floor
-- @a3 :panel-top: $120 ;; The ceiling
+- @a3 :panel-top: ((@a3+0.2=black $120)) ;; The ceiling
 text @then __@then2* Then compare it__ with the $100 cost
 --- @both
 # The same headphones, and __@ti4 two answers__
@@ -305,7 +306,7 @@ text @nos There is __@nos2* no second loss__
 # Two facts that __@ti4 change the answer__
 buckets h=230
 - @sold ![handshake] Cub Co. has __@firm* already sold__ // the chargers
-  - @cov A firm contract covers its cost
+  - @cov A firm contract covers its costs
   - @nol __@nol2=yellow No loss__ to record
 - @feb ![calendar] The price __@feb2* drops again__ // in January
   - @nxt That part is __@nxt2 a Year 2 loss__

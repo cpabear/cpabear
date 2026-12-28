@@ -52,7 +52,7 @@ cards h=230
 - @b3 ![invoice] Operating accounts ;; __@b3b* Adjust for the change__
 ```
 
-Our company is [ti1] Bear Co., and it makes ice cream. [a1] This year, its [a1b] net income was [a1c] $180,000. [a2] How much cash [a2b] did the business bring in? Net income was built with accrual accounting, so [ti2] three kinds of things need fixing. [three] [b1] First, some expenses don't use any cash, so we [b1b] add them back. [b2] Second, there are gains and losses that belong somewhere else, so we [b2b] take them out. [b3] And third, some sales haven't been collected, and some bills haven't been paid. For those, we [b3b] adjust for the change in each account.
+Our company is [ti1] Bear Co., and it makes ice cream. [a1] This year, its [a1b] net income was [a1c] $180,000. [a2] How much cash [a2b] did the business bring in? [three] Net income was built with accrual accounting, so three kinds of things [ti2] need fixing. [b1] First, some expenses don't use any cash, so we [b1b] add them back. [b2] Second, there are gains and losses that belong somewhere else, so we [b2b] take them out. [b3] And third, some sales haven't been collected, and some bills haven't been paid. For those, we [b3b] adjust for the change in each account.
 
 ## Expenses that use no cash (noncash)
 

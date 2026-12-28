@@ -25,7 +25,7 @@ image old-desk 1:1 w=480
 [right]
 big @old The return for 1913
 list plain
-- @n1 A normal tax of __@n1b 1%__, // on income over $3,000
+- @n1 A normal tax of __@n1b 1%__, // on income over $3,000 a year
 - @n2 On top, an additional tax: __@n2b 1% to 6%__
 - @n3 Fewer than __@n3b 1 person in 100__ paid
 small IRS, Form 1040 for 1913; National Archives, 16th Amendment.
@@ -36,7 +36,7 @@ svg h=560
 <g data-at="c1" data-fx="fade"><column x="60" y="386" width="260" height="54" class="gray" /></g><g data-at="c1"><text x="350" y="426" hl="c1b">1%</text><text class="ax" x="60" y="496">$3,000 to $20,000</text></g>
 <g data-at="c2" data-fx="fade"><column x="520" y="386" width="260" height="54" class="gray" /><column x="520" y="328" width="260" height="54" class="green" /></g><g data-at="c2"><text x="810" y="426">1%</text><text x="810" y="368" hl="c2b">1% more</text><text class="ax" x="520" y="496">$20,000 to $50,000</text></g>
 <g data-at="c3" data-fx="fade"><column x="980" y="386" width="260" height="54" class="gray" /><column x="980" y="58" width="260" height="324" class="green" /></g><g data-at="c3"><text x="1270" y="426">1%</text><text x="1270" y="234" hl="c3b">6% more</text><text class="ax" x="980" y="496">Over $500,000</text></g>
-small For a single person. Four more layers stood between the last two.
+small For a single person and a whole year. Four more layers stood between the last two.
 ```
 
 The income tax doesn't put one rate on all of your income. It cuts your income [ti1] into layers, like a cake, and [l1] each layer has [l1b] a rate of its own. [l2] The lowest rates are [l2b] at the bottom. [l3] And the layer at the top decides what [l3b] one more dollar costs you. [old] It worked that way on [ti2] the first Form 1040, for 1913. [n1] There was a normal tax of [n1b] 1%. [n2] On top of it sat an additional tax, which went from [n2b] 1% up to 6%. [n3] Fewer than [n3b] 1 person in 100 paid any income tax. [c0] [c1] From $3,000 to $20,000, you paid [c1b] the 1%, and nothing else. [c2] The next layer had [c2b] another 1% on top. [c3] And over $500,000, there was [c3b] 6% on top, so that layer was taxed [ti3] at 7%. [title] In this video, we'll [base] start from the right number, and [layers] fill the brackets from the bottom. We'll see [raise] what a raise costs, [rates] the two rates that the exam asks for, and [people] how high most people go. Then we'll put [top] a long-term gain on top, [della] work out the tax, [change] change one fact, and see [kinds] what else goes on top.

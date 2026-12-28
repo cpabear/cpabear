@@ -172,7 +172,7 @@ image shares 1:1 w=460
 [right]
 big @d1 5,000 × $20 = __@d2 $100,000__
 table Where it goes |
-- @d3 Out of __@d3b retained earnings__ | ((@d3c=black ($100,000)))
+- @d3 Out of __@d3b retained earnings__ | ($100,000)
 - @d4 Into __@d4b common stock__ | ((@d4c=black 5,000))
 - @d5 Into __@d5b APIC__ | ((@d5c=black 95,000))
 - (total) @d6 Change in total equity | ((@d6b $0))
@@ -186,7 +186,7 @@ svg h=420
 text @z3 Either way, total equity __@z3b=yellow does not change__
 ```
 
-Then there are dividends. On [v1] [v1b] December 10, the board declares [ti1] a cash dividend of $60,000. Retained earnings goes down that day, because now Grizzly owes the money. [v2] [v2b] Year-end comes and goes, [v3] and the cash goes out on [v3b] January 15. [v4] So this year's statement shows [v4b] a $60,000 decrease. [v5] The cash flow statement shows [v5b] nothing yet, because nothing's been paid. [sd] The board also declares a stock dividend. Every owner gets [ti2] 5% more shares. There are 100,000 outstanding, so that's 5,000 new ones, [d1] and at $20 each, they're worth [d2] $100,000. [d3] That comes out of [d3b] [d3c] retained earnings. [d4] $5,000 of it goes into [d4b] [d4c] common stock, [d5] and $95,000 into [d5b] [d5c] APIC. [d6] So the total changes by [d6b] nothing. The owners just have more pieces of the same company. [size] One warning about [ti3] the size. [z1] A small stock dividend like this one uses [z1b] fair value. [z2] A large one, more than about 20 to 25% of the shares, uses [z2b] par value. [z3] Either way, total equity [z3b] stays the same.
+Then there are dividends. On [v1] [v1b] December 10, the board declares [ti1] a cash dividend of $60,000. Retained earnings goes down that day, because now Grizzly owes the money. [v2] [v2b] Year-end comes and goes, [v3] and the cash goes out on [v3b] January 15. [v4] So this year's statement shows [v4b] a $60,000 decrease. [v5] The cash flow statement shows [v5b] nothing yet, because nothing's been paid. [sd] The board also declares a stock dividend. Every owner gets [ti2] 5% more shares. There are 100,000 outstanding, so that's 5,000 new ones, [d1] and at $20 each, they're worth [d2] $100,000. [d3] That comes out of [d3b] retained earnings. [d4] Of that, [d4c] $5,000 goes into [d4b] common stock, [d5] and [d5c] $95,000 goes into [d5b] APIC. [d6] So the total changes by [d6b] nothing. The owners just have more pieces of the same company. [size] One warning about [ti3] the size. [z1] A small stock dividend like this one uses [z1b] fair value. [z2] A large one, more than about 20 to 25% of the shares, uses [z2b] par value. [z3] Either way, total equity [z3b] stays the same.
 
 ## Add it up both ways (foot)
 
@@ -224,7 +224,7 @@ Now we have every row, so let's add it up. [ti1] Every column adds down. [f1] Ta
 ## Count the shares, too (shares)
 
 ```screen
-# Grizzly Inc. ends with __@ti1 105,000 shares outstanding__
+# Grizzly Inc. ends with 105,000 __@ti1 shares outstanding__
 bridge h=360 max=109000 min=80000
 - @q1 (start) January 1 | ((@q1b=black 90,000))
 - @q2 Sold | ((@q2b=black +12,000))
@@ -243,12 +243,12 @@ text @i4 Treasury shares get __@i4b=yellow* no dividends__
 image split-share 1:1 w=480
 [right]
 table Two for one | Before | After
-- @x1 Shares outstanding | 105,000 | ((@x1b 210,000))
+- @x1 Shares issued | 107,000 | ((@x1b 214,000))
 - @x2 Par value | $1.00 | ((@x2b $0.50))
 - @x3 Common stock | $107,000 | @x3 __@x3b=yellow $107,000__
 ```
 
-Next, count the shares. [q1] Grizzly opened the year with [q1b] 90,000. [q2] It sold [q2b] 12,000, [q3] bought back [q3b] 2,000, [q4] and gave out [q4b] 5,000 as a stock dividend. [q5] So it ends with [q5b] [ti1] 105,000 shares outstanding. [iss] Shares issued is a different number, because [ti2] it includes the treasury stock. [i1] Grizzly has issued 107,000. [i2] Of those, [i2b] 105,000 are outstanding, [i3] and [i3b] 2,000 are back with the company. [i4] Those get [i4b] no dividends, and that's why the 5% was on 100,000 shares. [spl] What about a stock split? It changes [ti3] only the shares. [x1] Two for one, and there are [x1b] twice as many, [x2] each with [x2b] half the par value. [x3] The dollars [x3b] don't move at all.
+Next, count the shares. [q1] Grizzly opened the year with [q1b] 90,000. [q2] It sold [q2b] 12,000, [q3] bought back [q3b] 2,000, [q4] and gave out [q4b] 5,000 as a stock dividend. [q5] So it ends with [q5b] 105,000 [ti1] shares outstanding. [iss] Shares issued is a different number, because [ti2] it includes the treasury stock. [i1] Grizzly has issued 107,000. [i2] Of those, [i2b] 105,000 are outstanding, [i3] and [i3b] 2,000 are back with the company. [i4] Those get [i4b] no dividends, and that's why the 5% was on 100,000 shares. [spl] What about a stock split? It changes [ti3] only the shares. [x1] Two for one, and there are [x1b] twice as many, [x2] each with [x2b] half the par value. [x3] The dollars [x3b] don't move at all.
 
 ## Conversions: does the total move? (swaps)
 

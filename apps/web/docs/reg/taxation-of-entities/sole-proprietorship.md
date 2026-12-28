@@ -9,6 +9,8 @@ A **sole proprietorship** is the default form for a business with one individual
 
 That simplicity makes the sole proprietorship the baseline against which the exam compares partnerships, LLCs, and corporations. This chapter covers Schedule C reporting, the deductions that are limited or disallowed, self-employment tax, the business interest limit, and how losses and hobby rules apply. A single-member LLC that has not elected corporate treatment is taxed exactly the same way.
 
+It is also very common. About 30.5 million individual returns for 2023, almost one in five, had a profit or loss from a sole proprietorship. Together, [those businesses](https://www.irs.gov/pub/irs-pdf/p4801.pdf) took in about \$2.0 trillion, and about \$377 billion of profit was left after their expenses. Only that profit is taxed, so much of this chapter is about which expenses count.
+
 ## Core legal and tax profile {/* #core-legal-and-tax-profile */}
 
 - **Owner:** One individual.
@@ -21,6 +23,16 @@ That simplicity makes the sole proprietorship the baseline against which the exa
 ## Schedule C reporting {/* #schedule-c-reporting */}
 
 All business income and deductible expenses go on **Schedule C (Profit or Loss From Business)**. Net profit flows to Schedule 1 of Form 1040 and is also the starting point for self-employment tax on **Schedule SE**.
+
+```drawing
+# One profit, taxed in two ways
+text: A tree. The net profit on Schedule C goes to Form 1040, through Schedule 1, for the income tax, and to Schedule SE for the self-employment tax.
+slide: reg/10.3/profit/2
+tree
+- Schedule C ;; Net profit
+  - Form 1040 ;; Income tax
+  - Schedule SE ;; Self-employment tax
+```
 
 ### Income {/* #income */}
 
@@ -97,6 +109,19 @@ Jamie deducts \$3,000 + \$2,000 + (50% × \$400) + \$1,500 = \$6,700 on Schedule
 #### Home office deduction {/* #home-office-deduction */}
 
 The table above allows a home office used regularly and exclusively for the business. The space must also be one of three kinds of place: the owner's principal place of business, which includes a room where the owner does the business's administrative and management work if there is no other fixed location for it; a place where the owner regularly meets clients; or a separate structure, such as a detached studio, used in connection with the business. The owner then chooses between two methods each year.
+
+Running a business from home is not enough by itself. In an October 2024 survey of its sellers in six countries, [Etsy](https://investors.etsy.com/_assets/_00ce1b62c9dddcc346d8c8749d03c62f/etsy/db/1016/10068/pdf/ETSY+12.31.2025+10K.pdf) found that 97% ran their business from home, and 89% were a business of one. For any of them who file a Schedule C, the deduction still depends on the space:
+
+```drawing
+# Is there a home office deduction?
+text: Three questions about the space. Is it used only for the business? Is it used regularly? Is it the main place of business, a place to meet clients, or a separate building? A no to any of them means no deduction. Three yeses allow it.
+slide: reg/10.3/home
+stairs
+- Is it used only // for the business? | No > No deduction
+- Is it used // regularly? | No > No deduction
+- Is it one of the three // kinds of place? | No > No deduction
+- (end) A home office // deduction
+```
 
 The **simplified method** allows \$5 per square foot of office space, up to 300 square feet, for a maximum of \$1,500. It replaces the actual expenses of the home, including depreciation, so an owner who itemizes deducts all of the mortgage interest and real estate taxes on Schedule A.
 
@@ -197,6 +222,16 @@ Gifts to clients and customers are deductible, but only up to \$25 per recipient
 Travel, gifts, and the use of a car also face strict substantiation rules under §274(d). The owner needs adequate records, such as a log or account book kept at or near the time, showing the amount, the time and place, and the business purpose (for a gift, also the business relationship with the recipient). A receipt or other documentary evidence is also required for every lodging expense and for any other expense of \$75 or more. An estimate made later, however reasonable, does not meet these rules, and an expense that fails them is not deductible at all.
 
 > **Example:** Jamie sends each of 20 clients a holiday gift basket that costs \$40, plus \$6 to ship it. She deducts \$25 + \$6 = \$31 per client, or \$620.
+
+```drawing
+# Only the gift itself has a limit
+text: A bar of the $46 that Jamie spends on each client. She deducts $25 of the basket's $40 cost and all $6 of the shipping. The other $15 of the basket is not deductible.
+slide: reg/10.3/costs/4
+stack max=46 One client's basket: $40, and $6 to ship it
+- green 25 $25 ;; The limit for the gift
+- green 6 $6 ;; Shipping
+- (hatch) 15 $15 ;; Not deducted
+```
 
 <MultipleChoice id="MCQ-REG-00677">
 
@@ -361,6 +396,15 @@ Net earnings from the business are subject to **self-employment (SE) tax** in ad
 The owner deducts **half** of the SE tax as an adjustment to income on Schedule 1, not on Schedule C. Adjustments to income, such as that deduction and the self-employed health insurance deduction, do not reduce net earnings from self-employment, which start from Schedule C net profit.
 
 > **Example:** Marcus operates Salmon Entertainment as a sole proprietorship and has \$120,000 of net profit. His SE earnings are \$120,000 × 92.35% = \$110,820, and his SE tax is \$110,820 × 15.3% = **\$16,955**. He deducts half, \$8,478, as an adjustment to income. See [Other Individual Taxes](../taxation-of-individuals/other-individual-taxes.md) for the full SE tax rules.
+
+```drawing
+# SE tax leaves out a small part of the profit
+text: A bar of Marcus's $120,000 net profit. SE tax applies to $110,820 of it, which is 92.35%. The other $9,180, or 7.65%, is left out.
+slide: reg/10.3/se/2
+stack max=120000 Marcus's net profit: $120,000
+- green 110820 $110,820 ;; 92.35%: taxed at 15.3%
+- gray 9180 $9,180 ;; 7.65%: left out
+```
 
 :::info
 

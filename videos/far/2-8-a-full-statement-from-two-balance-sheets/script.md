@@ -38,16 +38,16 @@ logo fedex
 [left 40]
 image cargo-plane 1:1 w=480
 [right]
-big @p1 It spent __@p1c $4.1 billion__ // on equipment
+big @p1 It spent __@p1c $4.1 billion__ // on property and equipment
 list plain
 - @p2 The account rose by only __@p2c=yellow $3.2 billion__
 - @p3 So __@p3b* something else__ ran through it
 small FedEx's Form 10-K for fiscal 2025. The $3.2 billion is the change in property and equipment, at cost.
 ```
 
-A statement of cash flows [ti1] explains one change: how [a1] [a1b] last year's cash became [a2] [a2b] this year's cash. [a3] And you can work out [a3b] everything in between from two balance sheets and a few facts. [fdx] Here's FedEx, in the year that ended in May 2025. [f0] It started with [c0] $6.5 billion of cash. [f1] Its operations brought in [c1] $7 billion. [f2] It used [c2] $4.1 billion for investing, [f3] and about [c3] $4 billion for financing. [f4] Exchange rates added a little, [f5] and it ended with [c5] $5.5 billion. [ti2] Three totals explain almost the whole year. [pln] But finding the numbers behind those totals takes some care. [p1] That year, FedEx spent [p1c] $4.1 billion on planes, trucks, and other equipment. [p2] On its balance sheet, the cost of its property and equipment rose by only [p2c] $3.2 billion. The change in an account [ti3] isn't the cash. [p3] Something else [p3b] ran through it, and your job is to find out what. [title] In this video, we'll see [why] why two balance sheets are enough, and [have] meet a company that makes kayaks. Then we'll fill in its statement: [equip sale] investing, [debt divs] financing, and [oper] operating. [stmt] We'll check the total, and then [seller] change one fact.
+A statement of cash flows [ti1] explains one change: how [a1] [a1b] last year's cash became [a2] [a2b] this year's cash. [a3] And you can work out [a3b] everything in between from two balance sheets and a few facts. [fdx] Here's FedEx, in the year that ended in May 2025. [f0] It started with [c0] $6.5 billion of cash. [f1] Its operations brought in [c1] $7 billion. [f2] It used [c2] $4.1 billion for investing, [f3] and about [c3] $4 billion for financing. [f4] Exchange rates added a little, [f5] and it ended with [c5] $5.5 billion. [ti2] Three totals explain almost the whole year. [pln] But finding the numbers behind those totals takes some care. [p1] That year, FedEx spent [p1c] $4.1 billion on planes, trucks, and other property. [p2] On its balance sheet, the cost of its property and equipment rose by only [p2c] $3.2 billion. The change in an account [ti3] isn't the cash. [p3] Something else [p3b] ran through it, and your job is to find out what. [title] In this video, we'll see [why] what two balance sheets can tell you, and [have] meet a company that makes kayaks. Then we'll fill in its statement: [equip sale] investing, [debt divs] financing, and [oper] operating. [stmt] We'll check the total, and then [seller] change one fact.
 
-## Why two balance sheets are enough (why)
+## What two balance sheets can tell you (why)
 
 ```screen
 # A balance sheet __@ti1 always balances__
@@ -75,7 +75,7 @@ svg h=430
 <g data-at="s5"><picture name="scale" x="1430" y="220" width="190" height="190" /><text class="sm" x="1430" y="332" text-anchor="middle">Check<tspan x="1430" dy="42">the total</tspan></text></g>
 ```
 
-Why are they enough? Because [ti1] a balance sheet always balances. [e1] Cash and the other assets [e2] equal liabilities plus equity. [e3] So if cash changed, [e3b] something else on the page changed with it. [tbl] And each account [ti2] tells you which way cash went. [r1] When another asset goes up, cash goes [r1b] down, because money went into that asset. [r2] When a liability goes up, cash goes [r2b] up. Somebody lent the company money, or is still waiting to be paid. [r3] And when equity goes up, cash goes [r3b] up, too, from a profit, or from the owners. [r4] So explain every other change, and you've explained [r4b] cash. [plan] That gives us [ti3] a plan. [s1] List every change. [s2] Do investing, [s3] and financing, first, because that's where numbers are missing. [s4] Operating takes what's left. [s5] And at the end, the total has to match the change in cash.
+What can they tell you? Start with this: [ti1] a balance sheet always balances. [e1] Cash and the other assets [e2] equal liabilities plus equity. [e3] So if cash changed, [e3b] something else on the page changed with it. [tbl] And each account [ti2] tells you which way cash went. [r1] When another asset goes up, cash goes [r1b] down, because money went into that asset. [r2] When a liability goes up, cash goes [r2b] up. Somebody lent the company money, or is still waiting to be paid. [r3] And when equity goes up, cash goes [r3b] up, too, from a profit, or from the owners. [r4] So explain every other change, and you've explained [r4b] cash. [plan] That gives us [ti3] a plan. [s1] List every change. [s2] Do investing, [s3] and financing, first, because that's where numbers are missing. [s4] Operating takes what's left. [s5] And at the end, the total has to match the change in cash.
 
 ## Sun Bear Co.'s two balance sheets (have)
 
@@ -261,7 +261,7 @@ list plain
 - @q3 So __@q3b* $20,000 came in__, // from the owners
 ```
 
-Next is the note. [beg] It went from $120,000 [endb] to $130,000. [n1] So did Sun Bear borrow $10,000? [n1b] No. [bor] We know that it borrowed [bor2] $40,000. [rep] To end at $130,000, it must have paid back [rep2] $30,000. That's [ti1] two events, [n2] and the statement shows [n2b] both, on separate lines. [net] In general, cash flows are reported gross. But two kinds [ti2] may be shown net. [w1] The first is fast and large, [w1a] like some investments, loans, and debt, [w1b] with an original maturity of [w1c] three months or less. [w2] The second is money that a company only holds for its customers, [w2a] such as [w2b] the deposits in a bank. [sixty] So what if Sun Bear had borrowed with [ti3] 60-day notes? [y2] It could show one line, net borrowings of [y2b] $10,000. [z1] With six-month notes, it has to show [z1b] the $40,000 and [z1c] the $30,000. [z3] [z4] The financing total [z4b] is the same either way. [stk] The stock is [ti4] easier. [q1] Common stock and additional paid-in capital went up by [q1b] $20,000. [q2] All of it was [q2b] sold for cash, [q3] so [q3b] $20,000 came in.
+Next is the note. [beg] It went from $120,000 [endb] to $130,000. [n1] So did Sun Bear borrow $10,000? [n1b] No. [bor] We know that it borrowed [bor2] $40,000. [rep] To end at $130,000, it must have paid back [rep2] $30,000. That's [ti1] two events, [n2] and the statement shows [n2b] both, on separate lines. [net] In general, cash flows are reported gross. But two kinds [ti2] may be shown net. [w1] The first is fast and large, [w1a] like some investments, loans, and debt, [w1b] with an original maturity of [w1c] three months or less. [w2] The second is money that a company only holds for its customers, [w2a] such as [w2b] the deposits in a bank. [sixty] So what if Sun Bear had borrowed with [ti3] 60-day notes? [y2] It could show one line, net borrowings of [y2b] $10,000. [z1] With six-month notes, it has to show [z1b] the $40,000 and [z1c] the $30,000. [z3] [z4] The financing total [z4b] is the same either way. [stk] The stock is [ti4] only one event. [q1] Common stock and additional paid-in capital went up by [q1b] $20,000. [q2] All of it was [q2b] sold for cash, [q3] so [q3b] $20,000 came in.
 
 ## Dividends take two accounts (divs)
 
@@ -407,7 +407,7 @@ table Off by | Look for
 - @m4 __@m4b $50,000__ | @m4c __@m4d=yellow The change__ in equipment
 ```
 
-Here's [ti1] the whole statement. [o] Net income, and its adjustments: [o2] [o2b] operating brought in $120,000. [i] [ib] Investing used $104,000. [f] [fb] Financing brought in $10,000. [net] Together, that's an increase of $26,000. [c1] Add the $40,000 at the start of the year, [c2] and [c2b] you get $66,000, just as the balance sheet says. [off] What if your total doesn't match? Then [ti3] the size of the miss is a clue. [m1] If you're off by [m1b] $5,000, [m1c] you used the dividends [m1d] declared, not the ones paid. [m2] If it's [m2b] $6,000, [m2c] you left [m2d] the gain in operating. [m3] [m3b] $14,000 is twice $7,000, [m3c] so payables went [m3d] the wrong way. [m4] And if it's [m4b] $50,000, [m4c] you used [m4d] the change in equipment, and forgot the old machine.
+Here's [ti1] the whole statement. [o] Net income, and its adjustments: [o2] [o2b] operating brought in $120,000. [i] [ib] Investing used $104,000. [f] [fb] Financing brought in $10,000. [net] Together, that's an increase of $26,000. [c1] Add the $40,000 at the start of the year, [c2] and [c2b] you get $66,000, just as the balance sheet says. [off] What if your total doesn't match? Then [ti3] the size of the miss is a clue. [m1] If you're off by [m1b] $5,000, [m1c] you used the dividends [m1d] declared, not the ones paid. [m2] If it's [m2b] $6,000, [m2c] you left [m2d] the gain in operating. [m3] [m3b] $14,000 is twice $7,000, [m3c] so payables went [m3d] the wrong way. [m4] And if it's [m4b] $50,000, [m4c] you used [m4d] the change in equipment, and not what the company bought.
 
 ## Change one fact: the seller lends (seller)
 
@@ -464,4 +464,4 @@ Here it is on one screen. [r1] For equipment that was bought, [r1b] [z1] solve t
 
 ## Where to go next (outro)
 
-So never copy a change from the balance sheet. Ask what happened inside the account. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on investing, financing, and noncash activities. [next] In the next video, we'll do the operating section the other way, with the direct method. [date] See you there.
+So before you copy a change from the balance sheet, ask what happened inside the account. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on investing, financing, and noncash activities. [next] In the next video, we'll do the operating section the other way, with the direct method. [date] See you there.

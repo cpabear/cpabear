@@ -37,6 +37,19 @@ These limits differ in how strictly they apply. The ban on campaign activity is 
 
 Every §501(c)(3) organization is either a **public charity** or a **private foundation**. Private foundation status is the default; an organization must show that it qualifies as a public charity to avoid it.
 
+```drawing
+# Two kinds of 501(c)(3) organization
+text: Two groups. A public charity gets its money from many people or from the government, or does the charitable work itself, as a church, a school, or a hospital does. A private foundation usually gets its money from one person, family, or company, and mostly makes grants to other groups.
+slide: reg/14.1/split
+buckets h=200
+- ![animal-rescue] Public charity
+  - Many people, or the government, // support it
+  - Or it does the work itself: // a church, a school, a hospital
+- ![foundation-grant] Private foundation
+  - One person, family, or company // usually pays for it
+  - Mostly, it makes grants // to other groups
+```
+
 <MultipleChoice id="MCQ-REG-00846">
 
 Bruin Community Foundation is a Section 501(c)(3) public charity. Which of the following activities would most likely cause it to lose its tax-exempt status?
@@ -85,6 +98,18 @@ Because the gift is complete when it is made, the donor deducts it in that year,
 
 > **Example:** In December 2026, Marcus, whose AGI is \$400,000, gives \$100,000 of cash to a donor-advised fund at Bruin Community Foundation. At his advice, the fund makes \$20,000 of grants in 2027 and the rest in later years. Marcus deducts the gift in 2026, within the 60% limit for cash given to a public charity: \$100,000 less the 0.5%-of-AGI floor of \$2,000, or \$98,000.
 
+```drawing
+# The deduction comes with the gift, not with the grants
+text: A timeline from 2026 to 2028 and later. In December 2026, Marcus gives $100,000 to the fund and has a $98,000 deduction for 2026. In 2027 the fund grants $20,000 to charities, and later the other $80,000. Neither grant gives him a deduction.
+timeline pad=0 0..36
+- year gray 0..12 2026
+- year gray 12..24 2027
+- year gray 24..36 2028 and later
+- 11.5 w=440 $100,000 to the fund ;; $98,000 deducted for 2026
+- 19.5 w=330 $20,000 in grants ;; No deduction
+- 30 w=330 $80,000 in grants ;; No deduction
+```
+
 <MultipleChoice id="MCQ-REG-00848">
 
 In December 2026, Sarah, whose AGI is \$150,000, contributes \$50,000 of cash to a donor-advised fund held by Bruin Community Foundation, a public charity. At her advice, the fund grants \$10,000 to a food bank in December 2026 and \$40,000 to Ursa University in 2027. Sarah itemizes her deductions and makes no other gifts in 2026. What is Sarah's charitable contribution deduction for 2026?
@@ -115,9 +140,22 @@ A **private foundation** is a §501(c)(3) organization that is not a public char
 | **Jeopardizing investments** (§4944) | Investments may not jeopardize the foundation's exempt purposes |
 | **Taxable expenditures** (§4945) | Lobbying, political spending, and certain grants are penalized |
 
+The Gates Foundation calls itself a private foundation. Each year it has to pay out an amount for charity that is based on the size of its assets, and it owes the 1.39% excise tax on its net investment income. Beside it is Gates Philanthropy Partners, which uses donors' gifts to fund grants that fit the foundation's mission. That one is a public charity, with neither the payout nor the tax ([2025 guide to its tax returns](https://docs.gatesfoundation.org/documents/9.0_guide_to_financials%20and%20tax%20returns_may%202025.pdf)).
+
 Donors to a private nonoperating foundation face **lower deduction limits**: generally **30%** of AGI for cash (versus 60% for a public charity) and **20%** for capital gain property (versus 30%), and gifts of appreciated property other than publicly traded stock are generally deductible only at basis.
 
 > **Example:** Marcus gives \$500,000 of cash to the Bear Family Foundation, a private foundation he created to make grants to local schools, in a year when his AGI is \$1,000,000. Under the AGI limits alone, his deduction is limited to 30% of AGI, or \$300,000, and the \$200,000 excess carries forward 5 years. Had he given the same cash to Ursa University, a public charity, the 60% limit (\$600,000) would have let him deduct all \$500,000 that year. Starting in 2026, each result is also reduced by the floor on itemized charitable deductions, 0.5% of AGI or \$5,000 here: Marcus would deduct \$295,000 and carry forward \$205,000 from the foundation gift (the floor amount carries forward because the 30% limit was exceeded), or deduct \$495,000 from the university gift and lose the \$5,000. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#charitable-contributions).
+
+```drawing
+# The same $500,000, under two limits
+text: Two bars of Marcus's $500,000 cash gift, before the 0.5% floor. If it goes to his foundation, $300,000 is within the limit of 30% of AGI, and $200,000 carries forward. If it goes to the university, all $500,000 is within the limit of 60% of AGI.
+stack max=500000 To his foundation: up to 30% of AGI
+- green 300000 $300,000 ;; Within the limit
+- (hatch) 200000 $200,000 ;; Carried forward
+stack max=500000 To the university: up to 60% of AGI
+- green 500000 $500,000 ;; Within the limit
+small Before the floor of 0.5% of AGI
+```
 
 <MultipleChoice id="MCQ-REG-00849">
 
@@ -245,6 +283,21 @@ Starting in 2026, the §4968 tax applies to a private college with at least 3,00
 
 Unlike a §501(c)(3) charity, a §501(c)(4) organization may lobby without limit as long as its primary activity is promoting social welfare.
 
+AARP, the large membership group for older Americans, [says that it is](https://www.aarp.org/about-aarp/irs-definition/) a social welfare organization under §501(c)(4). It lobbies Congress and the states, and it says that such an organization may do so when the lobbying fits its social mission.
+
+A question to ask about any of these groups is whom it serves. A charity serves the public. The others mostly serve a community, or their own members:
+
+```drawing
+# Whom each kind of group serves
+text: Four pictures. A civic league, under section 501(c)(4), serves its community. A labor union, under section 501(c)(5), serves its workers. A chamber of commerce, under section 501(c)(6), serves local business. A rowing club, under section 501(c)(7), serves its own members.
+slide: reg/14.1/club
+cards h=250
+- ![civic-league] Civic league: (c)(4) ;; Its community
+- ![strike] Labor union: (c)(5) ;; Its workers
+- ![shops] Chamber of commerce: (c)(6) ;; Local business
+- ![rowing-club] Rowing club: (c)(7) ;; Its own members
+```
+
 :::warning[Donor Deductibility]
 
 Contributions to §501(c)(4), (5), (6), and (7) organizations are generally **not** deductible as charitable contributions. The charitable deduction is available for gifts to §501(c)(3) organizations and to a few others, such as governmental units and veterans' organizations.
@@ -252,6 +305,8 @@ Contributions to §501(c)(4), (5), (6), and (7) organizations are generally **no
 :::
 
 > **Example:** Polar Co. pays \$15,000 of annual dues to the National Association of Widget Manufacturers, a §501(c)(6) business league. The dues are not a charitable contribution, but they are deductible as an **ordinary and necessary business expense**, except for any part the association spends on lobbying.
+
+So exempt does not mean charitable. The National Football League's office was exempt from income tax from 1942 until 2015, when [it gave the exemption up](https://www.pbs.org/newshour/nation/national-football-league-surrenders-tax-exempt-status). [Section 501(c)(6)](https://www.law.cornell.edu/uscode/text/26/501) names "professional football leagues" beside business leagues and chambers of commerce, all of which serve their members. The exemption never covered the league's 32 teams, which paid tax on their income.
 
 <MultipleChoice id="MCQ-REG-00854">
 

@@ -15,6 +15,18 @@ This chapter covers them in that order: **self-employment tax**, the **additiona
 
 **Self-employment (SE) tax** is the self-employed person's version of the Social Security and Medicare (FICA) taxes that an employer and employee split. Because there is no employer, the self-employed person pays both halves.
 
+```drawing
+# With no employer, one person pays both halves
+text: Two columns. In a job, the worker pays 7.65% of the wages and the employer pays another 7.65%. A self-employed person pays the whole 15.3%.
+slide: reg/10.3/se
+buckets h=200
+- ![driver] In a job
+  - The worker pays 7.65%
+  - The employer pays 7.65%
+- ![karen] Self-employed
+  - One person pays 15.3%
+```
+
 | Component | Rate | Applies To |
 |---|---|---|
 | Social Security (OASDI) | 12.4% | Earnings up to the wage base (indexed; \$184,500 for 2026, \$192,300 for 2027) |
@@ -32,6 +44,19 @@ The taxpayer then deducts **half of the SE tax** as an adjustment to income on S
 > 3. Deduction for half of SE tax: \$16,955 × 50% = **\$8,478**
 >
 > Jamie reports \$16,955 of SE tax on Schedule SE and an \$8,478 adjustment to income on Schedule 1.
+
+Suppose that Jamie also has a job that pays \$130,000 of wages in 2026. The wages use up that much of the \$184,500 wage base, which leaves room for only \$54,500 of the SE earnings. The 12.4% portion falls to \$54,500 × 12.4% = \$6,758, while the 2.9% portion still applies to all \$110,820, or \$3,214. The SE tax is \$9,972.
+
+```drawing
+# Wages use up only the Social Security base
+text: Two bars. The Social Security wage base of $184,500 holds $130,000 of wages first, which leaves $54,500 of room for SE earnings, taxed at 12.4%. The Medicare portion has no limit, so all $110,820 of SE earnings is taxed at 2.9%.
+slide: reg/10.3/job/2
+stack max=184500 Social Security base: $184,500
+- gray 130000 $130,000 ;; Wages
+- green 54500 $54,500 ;; Taxed at 12.4%
+stack max=184500 Medicare: no limit
+- green 110820 $110,820 ;; Taxed at 2.9%
+```
 
 Tips and overtime are earnings like any other for these taxes. The income tax deductions for qualified tips and qualified overtime do not reduce FICA or SE tax.
 
@@ -65,6 +90,27 @@ Spouses are different. SE tax pays for each worker's own Social Security and Med
 > 3. Ruth owes no SE tax, and her loss does not reduce Theo's.
 >
 > For income tax, though, all three results go on the joint return, so Ruth's loss still reduces the couple's AGI.
+
+```drawing
+# The same three businesses, added up in two ways
+text: Three results: a profit of $70,000 from catering, a loss of $10,000 from the food truck, and a loss of $8,000 from photography. For SE tax, each person stands alone: Theo has $60,000 of net profit, and Ruth has none. For income tax, the joint return adds up all three, for $52,000.
+slide: reg/10.3/job/4
+svg h=570
+<g><icon name="utensils" x="290" y="0" size="72" /><text x="290" y="122" text-anchor="middle" font-weight="500">Catering</text><text class="ax" x="290" y="170" text-anchor="middle">$70,000</text></g>
+<g><icon name="truck" x="890" y="0" size="72" /><text x="890" y="122" text-anchor="middle" font-weight="500">Food truck</text><text class="ax" x="890" y="170" text-anchor="middle">-$10,000</text></g>
+<g><icon name="camera" x="1500" y="0" size="72" /><text x="1500" y="122" text-anchor="middle" font-weight="500">Photography</text><text class="ax" x="1500" y="170" text-anchor="middle">-$8,000</text></g>
+<g><bar x="0" y="220" width="1180" class="green" /><text x="0" y="336" font-weight="500">For SE tax: Theo's $60,000</text></g>
+<g><bar x="1240" y="220" width="560" class="hatch" /><text x="1240" y="336" font-weight="500">Ruth: no SE tax</text></g>
+<g><bar x="0" y="420" width="1800" class="gray" /><text x="0" y="536" font-weight="500">For income tax: the couple's $52,000</text></g>
+[phone]
+svg h=570
+<g><icon name="utensils" x="130" y="0" size="60" /><text x="130" y="112" text-anchor="middle" font-weight="500">Catering</text><text class="ax" x="130" y="160" text-anchor="middle">$70,000</text></g>
+<g><icon name="truck" x="400" y="0" size="60" /><text x="400" y="112" text-anchor="middle" font-weight="500">Food truck</text><text class="ax" x="400" y="160" text-anchor="middle">-$10,000</text></g>
+<g><icon name="camera" x="690" y="0" size="60" /><text x="690" y="112" text-anchor="middle" font-weight="500">Photos</text><text class="ax" x="690" y="160" text-anchor="middle">-$8,000</text></g>
+<g><bar x="0" y="210" width="528" class="green" /><text x="0" y="326" font-weight="500">For SE tax: Theo's $60,000</text></g>
+<g><bar x="562" y="210" width="258" class="hatch" /><text x="562" y="326" font-weight="500">Ruth: none</text></g>
+<g><bar x="0" y="410" width="820" class="gray" /><text x="0" y="526" font-weight="500">For income tax: the couple's $52,000</text></g>
+```
 
 <MultipleChoice id="MCQ-REG-00576">
 
@@ -115,6 +161,20 @@ An **additional 0.9% Medicare tax** applies to wages and self-employment income 
 An employer must withhold the extra 0.9% on an employee's wages above \$200,000, whatever the employee's filing status, and the employee settles any difference on Form 8959. There is **no employer match** for this tax. A self-employed person combines wages and SE income in applying the threshold. On a joint return, the \$250,000 threshold applies to the spouses' combined wages and SE income, so a couple can owe the tax even though neither spouse's employer withheld it, or owe more than was withheld.
 
 > **Example:** Sarah, who files single, earns \$280,000 of W-2 wages. Her additional Medicare tax is (\$280,000 - \$200,000) × 0.9% = **\$720**, which her employer withholds during the year.
+
+A joint return is where the withholding and the tax come apart. Lola earns \$170,000 and Oliver earns \$130,000. Neither employer withholds the extra 0.9%, because neither pays more than \$200,000. But the couple's \$300,000 of wages is \$50,000 over the joint threshold, so they owe \$50,000 × 0.9% = \$450 with their return.
+
+```drawing
+# Two salaries under $200,000 can still go over the line
+text: Two bars of the same $300,000 of wages. In the first, $170,000 is Lola's and $130,000 is Oliver's. In the second, $250,000 is below the joint threshold and $50,000 is above it, where the 0.9% tax applies.
+slide: reg/10.4/couple/2
+stack max=300000 Their wages: $300,000
+- gray 170000 $170,000 ;; Lola
+- dark 130000 $130,000 ;; Oliver
+stack max=300000 The same wages, at the joint threshold
+- (hatch) 250000 $250,000 ;; Below it
+- green 50000 $50,000 ;; Taxed at 0.9%
+```
 
 <MultipleChoice id="MCQ-REG-00578">
 
@@ -181,6 +241,8 @@ The additional Medicare tax applies to wages and self-employment income above th
 
 The **net investment income tax** is a **3.8%** tax on the **lesser** of (1) net investment income or (2) modified AGI above a threshold. The thresholds are fixed by statute: \$250,000 for MFJ and a qualifying surviving spouse, \$125,000 for MFS, and \$200,000 for everyone else. They match the additional Medicare tax thresholds except for a qualifying surviving spouse, who uses \$200,000 for the Medicare tax but \$250,000 here.
 
+A threshold that never moves catches more people every year that incomes rise. About 3.1 million returns [paid this tax for 2013](https://www.irs.gov/pub/irs-prior/p4801--2015.pdf), its first year, and [about 8.1 million did for 2023](https://www.irs.gov/pub/irs-pdf/p4801.pdf), at the same \$200,000 and \$250,000. Rising incomes are only one reason: good years for stocks and higher interest rates raised the count too.
+
 **Net investment income** includes interest, dividends, annuities, royalties, and rents; net capital gains from stocks, bonds, digital assets, and investment real estate; and income from businesses in which the taxpayer does not materially participate. It does **not** include wages, self-employment income, Social Security benefits, tax-exempt interest, distributions from qualified retirement plans and IRAs, or income from a business in which the taxpayer materially participates.
 
 $$
@@ -188,6 +250,15 @@ $$
 $$
 
 > **Example:** Marcus and Priya file jointly with MAGI of \$310,000, including \$45,000 of dividends, capital gains, and passive rental income. Their MAGI exceeds the threshold by \$60,000. The tax applies to the lesser amount, \$45,000: 3.8% × \$45,000 = **\$1,710**, reported on Form 8960.
+
+```drawing
+# The 3.8% applies to the shorter column
+text: Two columns for Marcus and Priya: $45,000 of net investment income and $60,000 of MAGI above the threshold. The tax applies to the smaller amount, the $45,000.
+slide: reg/10.4/smaller/3
+columns h=300 $
+- green Net investment // income | 45000
+- gray MAGI above // the threshold | 60000
+```
 
 A high-income taxpayer can owe all three taxes at once: regular income tax, the 3.8% NIIT on investment income, and the 0.9% additional Medicare tax on earned income.
 
@@ -266,6 +337,15 @@ A dependent child's standard deduction is the greater of the base amount or earn
 
 > **Example:** Derek, age 16, is claimed as a dependent by his parents. In 2026 he has no earned income and \$5,700 of interest and dividends. The first \$1,350 is tax free, the next \$1,350 is taxed at Derek's 10% rate, and the remaining \$3,000 is taxed at his parents' rate. If his parents are in the 32% bracket, that \$3,000 is taxed at 32% instead of 10%.
 
+```drawing
+# Derek's $5,700 has three layers
+text: A bar of Derek's $5,700 of interest and dividends in three parts. The first $1,350 is tax free, the next $1,350 is taxed at his own rate of 10%, and the last $3,000, above $2,700, is taxed at his parents' rate of 32%.
+stack max=5700 Derek's interest and dividends: $5,700
+- (hatch) 1350 $1,350 ;; Tax free
+- gray 1350 $1,350 ;; At his 10%
+- green 3000 $3,000 ;; At his parents' 32%
+```
+
 <MultipleChoice id="MCQ-REG-00583">
 
 Nell, age 15, is claimed as a dependent by her parents, who file jointly. In 2026, she earns \$3,000 of wages at a summer job and receives \$6,000 of interest and dividends from investments her grandparents gave her. For 2026, the kiddie tax base amount is \$1,350, and a dependent's standard deduction is the greater of \$1,350 or earned income plus \$450. What amount of Nell's income is taxed at her parents' rate?
@@ -313,6 +393,8 @@ A taxpayer whose withholding does not cover his or her tax, typically a self-emp
 | 3rd | June 1 to August 31 | September 15 |
 | 4th | September 1 to December 31 | January 15 of the next year |
 
+Paying during the year became the rule in 1943. Until then, people paid each year's income tax the year after. The [Current Tax Payment Act](https://www.govinfo.gov/content/pkg/STATUTE-57/pdf/STATUTE-57-Pg126.pdf), signed on June 9, 1943, had employers take 20% out of wages above an exemption, starting that July, and had people with other income estimate their tax and pay it in four installments. Those are still the two ways to pay: withholding and estimates.
+
 <MultipleChoice id="MCQ-REG-00585">
 
 Pam is a self-employed, calendar-year taxpayer who must make estimated tax payments for 2026. By what date must she pay the installment that covers income earned from September 1 through December 31, 2026?
@@ -342,7 +424,43 @@ No penalty applies if the tax owed after withholding and refundable credits is *
 
 The prior-year safe harbor requires that a prior-year return was filed for a full 12-month year. A taxpayer who had **no** tax liability for a full prior year (and was a U.S. citizen or resident) owes no penalty at all.
 
+```drawing
+# Two ways out before any safe harbor
+text: Three questions, in order. Is $1,000 or more still owed after withholding and refundable credits? Was there any tax for a full prior year? A no to either one means no penalty. After two yeses, did the payments meet a safe harbor? If so, there is no penalty. If not, there is one.
+slide: reg/10.5/out
+fork
+- Is $1,000 or more still owed? ;; After withholding and refundable credits | No > No penalty
+- Was there any tax last year? ;; For a full 12 months | No > No penalty
+- Did the payments meet a safe harbor? | No > Penalty
+- (end) No penalty
+```
+
 The penalty works like interest. It is figured separately for each installment, at the federal short-term rate plus 3 percentage points, so a large payment in the fourth quarter does not cure an underpayment in the first. The penalty is not deductible. Withholding is treated as paid evenly through the year unless the taxpayer elects otherwise, which is why extra withholding late in the year can fix earlier shortfalls when estimates cannot.
+
+Suppose that in December a taxpayer turns out to be \$2,000 short for the year, \$500 for each installment. A \$2,000 estimated payment on January 15 comes too late for the first three. The same \$2,000 withheld from the December paychecks counts as \$500 on each date, and no installment is short.
+
+```drawing
+# When the same $2,000 counts
+text: Two ways to pay $2,000, by installment date. An estimate paid on January 15 counts as $0 on April 15, June 15, and September 15, and $2,000 on January 15. The same amount withheld in December counts as $500 on each of the four dates.
+slide: reg/10.5/job/3
+columns h=300 $
+- (legend) gray Estimate paid on January 15
+- (legend) green Withheld in December
+- April 15 | 0 | 500
+- June 15 | 0 | 500
+- Sept. 15 | 0 | 500
+- Jan. 15 | 2000 | 500
+[phone]
+columns h=300
+- (legend) gray Estimate paid on January 15
+- (legend) green Withheld in December
+- April 15 | 0 | 500
+- June 15 | 0 | 500
+- Sept. 15 | 0 | 500
+- Jan. 15 | 2000 | 500
+```
+
+The penalty is easy to run into. About 15 million [returns for 2023](https://www.irs.gov/pub/irs-pdf/p4801.pdf), almost 1 in 10, had one. The penalties came to \$5.3 billion, or about \$350 each on average.
 
 > **Example:** Nadia is self-employed and expects 2026 tax of \$20,000. Her 2025 tax was \$18,000, and her 2025 AGI was under \$150,000.
 >

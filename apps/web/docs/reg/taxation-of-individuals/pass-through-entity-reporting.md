@@ -47,7 +47,24 @@ The K-1 is the bridge between the entity's return and the owner's Form 1040. It 
 
 > **Example:** Grizzly Partners earns \$200,000 of ordinary business income and \$30,000 of long-term capital gain. The capital gain is separately stated, because each partner taxes it at preferential rates and nets it against his or her own capital losses.
 
+```drawing
+# What is netted, and what is not
+text: Two columns. Sales, cost of goods sold, salaries, rent, and regular depreciation are netted into ordinary business income. A capital gain, a charitable contribution, and a Section 179 deduction each get a line of their own.
+slide: reg/9.7/why
+buckets h=200
+- ![register] Netted into one number
+  - Sales, less cost of goods sold
+  - Salaries and rent
+  - Regular depreciation
+- ![signpost] Each on its own line
+  - Capital gains
+  - Charitable contributions
+  - The §179 deduction
+```
+
 Common separately stated items include rental real estate income, interest, dividends, capital gains and losses, §1231 gains and losses, charitable contributions, the §179 deduction, tax-exempt income, foreign taxes paid, and (for partnerships) guaranteed payments and self-employment earnings. Distributions also appear on the K-1, but they are not income; they reduce the owner's basis. The owner is taxed on his or her share of the entity's income whether or not any cash is distributed. That share follows the partnership agreement for a partner, and is strictly pro rata by shares owned and days held for an S corporation shareholder. When a shareholder sells his or her entire interest during the year, the S corporation spreads the year's items evenly over every day of the year, and the seller counts the day of the sale. The only alternative is to close the books on the date of the sale and allocate the items actually earned before and after it, which requires the agreement of the corporation and every affected shareholder (the seller and the buyers).
+
+An owner can owe tax without getting any cash. Enterprise Products Partners runs pipelines, and it is a partnership whose units trade on the New York Stock Exchange. It generally pays no federal income tax itself, and each of its owners gets a K-1. For 2024, it declared \$2.10 of cash a unit, but its [2024 letter to investors](https://enterpriseproducts.com/media-library/epd/2562a37b-fee6-4334-bccf-5627b532b793.pdf) says that unitholders have to report their share of its income "whether or not any cash distributions are paid."
 
 <MultipleChoice id="MCQ-REG-00502">
 
@@ -73,6 +90,17 @@ Section 1231 items show why separate statement matters. A gain or loss on busine
 The netting also brings in the owner's own history. A net §1231 gain is ordinary income to the extent of the owner's net §1231 losses from the five preceding years that have not yet been recaptured this way. Owners of the same entity can have different histories, so only the owner can apply this lookback.
 
 > **Example:** Sven's K-1 from Grizzly Partners reports a net §1231 gain of \$12,000, and his own sole proprietorship sold equipment at a §1231 loss of \$20,000. On Form 4797 he nets them to an \$8,000 net §1231 loss, which he deducts in full as an ordinary loss. Had the K-1 shown a \$20,000 gain and his own loss been \$12,000, he would have an \$8,000 net §1231 gain, taxed as long-term capital gain unless he had unrecaptured §1231 losses from the past five years.
+
+```drawing
+# Sven's own loss uses up the gain on his K-1
+text: Two bars. The $12,000 Section 1231 gain on Sven's K-1 is canceled by $12,000 of the $20,000 loss from his own business. The other $8,000 of his loss is an ordinary loss.
+slide: reg/9.7/why/4
+stack max=20000 The gain on his K-1: $12,000
+- (hatch) 12000 $12,000 ;; Canceled
+stack max=20000 His own loss: $20,000
+- (hatch) 12000 $12,000 ;; Canceled
+- dark 8000 $8,000 ;; An ordinary loss
+```
 
 <MultipleChoice id="MCQ-REG-00503">
 
@@ -112,6 +140,37 @@ The K-1 states the \$15,000 net §1231 gain separately so that Opal can net it w
 | QBI information (QBI, W-2 wages, UBIA, SSTB status) | **Form 8995 or 8995-A** for the QBI deduction |
 
 > **Example:** Salmon Entertainment, an S corporation, sends shareholder Dana a K-1 showing \$80,000 of ordinary business income, \$5,000 of qualified dividends, \$12,000 of charitable contributions, and a \$3,000 short-term capital loss. Dana reports the \$80,000 on Schedule E, the dividends on Schedule B, the contributions on Schedule A (if she itemizes), and the capital loss on Schedule D.
+
+```drawing
+# Where each line of Dana's K-1 goes
+text: Dana's Schedule K-1 with a pointer from each line to where it goes. The $80,000 of ordinary business income goes to Schedule E, the $5,000 of qualified dividends to Schedule B, the $12,000 of contributions to Schedule A if she itemizes, and the $3,000 short-term loss to Schedule D.
+slide: reg/9.7/send/3
+svg h=500
+<rect x="2" y="2" width="880" height="490" rx="10" fill="none" stroke="var(--line)" stroke-width="4" />
+<g><text x="48" y="70" font-weight="500">Schedule K-1</text><text class="ax" x="836" y="70" text-anchor="end">Dana</text></g>
+<g><text x="48" y="180">Ordinary business income</text><text x="836" y="180" text-anchor="end">80,000</text></g>
+<g><text x="48" y="270">Qualified dividends</text><text x="836" y="270" text-anchor="end">5,000</text></g>
+<g><text x="48" y="360">Charitable contributions</text><text x="836" y="360" text-anchor="end">12,000</text></g>
+<g><text x="48" y="450">Short-term capital loss</text><text x="836" y="450" text-anchor="end">(3,000)</text></g>
+<pointer from="930 168" to="1070 168" class="green" bend="0" /><g><text x="1110" y="180" font-weight="500">Schedule E</text></g>
+<pointer from="930 258" to="1070 258" class="green" bend="0" /><g><text x="1110" y="270" font-weight="500">Schedule B</text></g>
+<pointer from="930 348" to="1070 348" class="green" bend="0" /><g><text x="1110" y="360" font-weight="500">Schedule A</text><text class="ax" x="1340" y="360">If she itemizes</text></g>
+<pointer from="930 438" to="1070 438" class="green" bend="0" /><g><text x="1110" y="450" font-weight="500">Schedule D</text></g>
+[phone]
+svg h=690 w=820
+<rect x="2" y="2" width="450" height="680" rx="10" fill="none" stroke="var(--line)" stroke-width="4" />
+<g><text x="36" y="66" font-weight="500">Dana's K-1</text></g>
+<g><text x="36" y="166">Ordinary income</text><text class="ax" x="36" y="216">$80,000</text></g>
+<g><text x="36" y="306">Qualified dividends</text><text class="ax" x="36" y="356">$5,000</text></g>
+<g><text x="36" y="446">Contributions</text><text class="ax" x="36" y="496">$12,000</text></g>
+<g><text x="36" y="586">Short-term loss</text><text class="ax" x="36" y="636">$3,000</text></g>
+<pointer from="480 154" to="570 154" class="green" bend="0" /><g><text x="600" y="166" font-weight="500">Schedule E</text></g>
+<pointer from="480 294" to="570 294" class="green" bend="0" /><g><text x="600" y="306" font-weight="500">Schedule B</text></g>
+<pointer from="480 434" to="570 434" class="green" bend="0" /><g><text x="600" y="446" font-weight="500">Schedule A</text></g>
+<pointer from="480 574" to="570 574" class="green" bend="0" /><g><text x="600" y="586" font-weight="500">Schedule D</text></g>
+```
+
+A return often has more than one K-1 to place. For 2023, partnerships sent [about 24.5 million of them](https://www.irs.gov/pub/irs-pdf/p5385.pdf) to about 12.1 million individuals, or about two each, and S corporations sent about 8.8 million to about 7.3 million.
 
 :::tip[Exam Tip]
 
@@ -171,6 +230,17 @@ The QBI shown on a K-1 or a Schedule C is not always the amount the owner uses. 
 
 > **Example:** Bo makes furniture through a single-member LLC and reports \$100,000 of net profit on Schedule C. His SE tax is \$14,130, so he deducts half of it, \$7,065. He also deducts \$6,000 of self-employed health insurance and a \$15,000 contribution to his SEP. His QBI is \$100,000 - \$7,065 - \$6,000 - \$15,000 = **\$71,935**, and if his taxable income is below the threshold, his QBI deduction is the lesser of 20% of that, \$14,387, or 20% of taxable income before the deduction.
 
+```drawing
+# Three deductions come off Bo's QBI
+text: A running total. Bo's net profit of $100,000, less $7,065 for half of his SE tax, $6,000 of health insurance, and $15,000 for his SEP, leaves $71,935 of QBI.
+bridge h=440 $
+- (start) Net profit | 100000
+- Half of SE tax | -7065
+- Health plan | -6000
+- SEP | -15000
+- (total) green QBI | 71935
+```
+
 <MultipleChoice id="MCQ-REG-00506">
 
 In 2026, Rhea runs a landscaping business as a sole proprietor and reports \$80,000 of net profit on Schedule C. Her self-employment tax is \$11,304, and she pays \$9,000 of health insurance premiums for herself that qualify for the self-employed health insurance deduction. She also has \$2,000 of interest from her personal savings account and no other business. What amount of qualified business income should Rhea use in computing her QBI deduction?
@@ -204,6 +274,20 @@ Under §707(c), a **guaranteed payment** is a payment to a partner for services 
 Guaranteed payments for services are self-employment income for every partner, including a limited partner, regardless of how much the partner participates. Students often forget this.
 
 Because the partnership deducts a guaranteed payment before it figures ordinary business income, a large guaranteed payment can turn a profit into a loss. The partner who receives the payment then reports the full guaranteed payment as income and also his or her share of the partnership's loss.
+
+Say that Heidi is one of two equal partners and gets a \$60,000 guaranteed payment for her work. In a poor year, the partnership earns only \$40,000 before it pays her, so it ends with a \$20,000 ordinary loss. Heidi reports her \$60,000 of pay and a \$10,000 share of the loss, or \$50,000 in all. The other partner reports a \$10,000 loss.
+
+```drawing
+# Heidi's pay turns the year's profit into a loss
+text: Two bars. Of Heidi's $60,000 payment, the year's profit covers $40,000, and the other $20,000 is the partnership's loss. Of the $60,000 on her own return, her $10,000 half of that loss comes off, which leaves $50,000.
+slide: reg/12.3/poor/2
+stack max=60000 What the partnership pays Heidi: $60,000
+- gray 40000 $40,000 ;; The year's profit
+- (hatch) 20000 $20,000 ;; Its loss
+stack max=60000 What Heidi reports
+- green 50000 $50,000 ;; Her income
+- (hatch) 10000 $10,000 ;; Half of the loss
+```
 
 <MultipleChoice id="MCQ-REG-00507">
 
@@ -370,6 +454,19 @@ The timing rule has an exception for a partner who leaves. Under §706(c)(2), a 
 The year does not close for a partner who sells or gives away only part of an interest, or whose share shrinks when a new partner joins. That partner keeps reporting on the partnership's normal schedule, in the year in which the partnership's year ends.
 
 > **Example:** Grizzly Partners uses a fiscal year ending September 30. Nell, a calendar-year partner, sells her entire interest on December 31, 2026. Her 2026 return includes her share for Grizzly's year ended September 30, 2026, and her share for October 1 through December 31, 2026, because the partnership's year closed for her on the sale: 15 months of income on one return. Had she sold only half of her interest, the year would not have closed for her, and her share for October through December would go on her 2027 return, with the rest of Grizzly's year ending September 30, 2027.
+
+```drawing
+# Nell's 2026 return gets 15 months of income
+text: A timeline from October 1, 2025 to December 31, 2026. Grizzly's full year ends on September 30, 2026, and Nell's short period runs from October 1 to December 31, 2026, when she sells her interest. Both end in 2026, so both go on her 2026 return.
+timeline pad=0 0..15
+- year gray 0..3 2025
+- year gray 3..15 2026
+- 0 w=300 October 1
+- 12 w=300 September 30
+- 15 w=300 December 31 ;; Nell sells
+- span green 0..12 Grizzly's year: 12 months
+- span dark 12..15 3 months
+```
 
 <MultipleChoice id="MCQ-REG-00512">
 

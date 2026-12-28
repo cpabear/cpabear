@@ -23,6 +23,17 @@ Capital gains and losses are first netted within each holding-period group, then
 
 > **Example:** Pat has a short-term gain of \$8,000, a short-term loss of \$3,000, a long-term gain of \$2,000, and a long-term loss of \$10,000. Net short-term is a \$5,000 gain, and net long-term is an \$8,000 loss. Offsetting them leaves a **\$3,000 net capital loss** (long-term in character).
 
+```drawing
+# Pat's short-term gain cancels part of the long-term loss
+text: Two bars. Pat's net short-term gain of $5,000 is canceled by $5,000 of the $8,000 net long-term loss. The other $3,000 of the loss is left, and it is long-term.
+slide: reg/6.6/groups/2
+stack max=8000 Net short-term: a $5,000 gain
+- (hatch) 5000 $5,000 ;; Canceled
+stack max=8000 Net long-term: an $8,000 loss
+- (hatch) 5000 $5,000 ;; Canceled
+- dark 3000 $3,000 ;; A long-term loss
+```
+
 <MultipleChoice id="MCQ-REG-00521">
 
 In 2026, Jules, who files single, earns \$85,000 of wages and has the following capital gains and losses: a short-term gain of \$9,000, a short-term loss of \$12,000, a long-term gain of \$15,000, and a long-term loss of \$4,000. After netting, what is Jules's net capital gain or loss for 2026?
@@ -114,6 +125,8 @@ An owner cannot deduct losses greater than his or her **tax basis** in the entit
 
 The difference in the second column is a favorite exam point. A partner's share of a bank loan to the partnership increases basis; an S corporation shareholder gets basis only from his or her own direct loans to the corporation, not from the corporation's borrowing, even if the shareholder guarantees it.
 
+Two owners of an S corporation had each put in \$10,000. The corporation borrowed \$300,000 from a bank, the owners guaranteed the loan, and the two deducted more than \$10,000 each. In 1989, a [federal appeals court](https://law.resource.org/pub/us/case/reporter/F2/875/875.F2d.420.88-3129.html) held that they could not. "The guarantee is merely a promise to pay in the future if certain unfortunate events should occur," it said, and they had not paid anything on it.
+
 > **Example:** Lee invested \$50,000 in an S corporation and has received no distributions. The corporation allocates a \$70,000 loss to Lee, who has made no loans to it. Lee may deduct only **\$50,000**. The other \$20,000 is suspended and carries forward indefinitely until Lee has new basis.
 
 <MultipleChoice id="MCQ-REG-00524">
@@ -145,6 +158,18 @@ A loss that passes the basis test is next limited to the amount the taxpayer has
 Other **nonrecourse** debt does not count. That is the usual gap between basis and at risk: a partner's share of the partnership's nonrecourse debt adds to basis but not to the amount at risk.
 
 > **Example:** Nora contributes \$20,000 cash to Grizzly Partners, which buys equipment with a nonrecourse loan; Nora's share of the loan is \$30,000. Her basis is \$50,000, but she has only \$20,000 at risk. If the partnership allocates her a \$35,000 loss, all of it clears the basis hurdle, but the at-risk rule allows only **\$20,000**. The other \$15,000 is suspended until her amount at risk increases.
+
+```drawing
+# Nora has $50,000 of basis, but only $20,000 at risk
+text: Two bars on one scale. Nora's $50,000 basis is $20,000 of cash and $30,000 of nonrecourse debt, and only the cash is at risk. Of her $35,000 loss, the first $20,000 is deducted, and the other $15,000 waits.
+slide: reg/9.8/risk/2
+stack max=50000 Her basis: $50,000
+- dark 20000 $20,000 ;; Cash, at risk
+- gray 30000 $30,000 ;; Nonrecourse, not at risk
+stack max=50000 Her loss: $35,000
+- green 20000 $20,000 ;; Allowed
+- (hatch) 15000 $15,000 ;; Waits
+```
 
 <MultipleChoice id="MCQ-REG-00525">
 
@@ -207,6 +232,20 @@ Material participation turns a business activity into a nonpassive one, and any 
 An individual who owns at least 10% of a rental real estate activity and **actively participates** in it (a lower bar than material participation, met by approving tenants and setting rents) may deduct up to **\$25,000** of rental losses against nonpassive income each year. The allowance shrinks by 50% of modified AGI over \$100,000 and is gone at \$150,000. These amounts are fixed by statute. An MFS filer who lived with his or her spouse at any time during the year gets no allowance.
 
 > **Example:** Sam actively participates in a rental property that produces a \$30,000 loss, and Sam's modified AGI is \$120,000. The allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Sam deducts **\$15,000** and suspends the other \$15,000.
+
+```drawing
+# The allowance shrinks as income goes up
+text: A line chart of the rental allowance against modified AGI. It is $25,000 up to $100,000 of modified AGI, falls by 50 cents for each extra dollar, and is zero from $150,000. At Sam's $120,000, it is $15,000.
+slide: reg/9.9/shrink/3
+chart h=540 x=80..170 y=0..30000:10000 $ xt="80 $80, 100 $100, 120 $120, 150 $150"
+- line green 80,25000 100,25000 at=83,27800 ;; $25,000
+- line green 100,25000 150,0
+- line green 150,0 170,0
+- (ring@s1) dot dark 120,15000 at=126,18500 ;; Sam: $15,000
+small Up: the most rental loss that Sam can deduct. Across: modified AGI, in thousands.
+```
+
+A case shows both rules at work. In 2007, a man worked about 1,900 hours at a nuclear power plant and also looked after seven rentals of his own. He deducted all of their \$40,490 loss as a real estate professional. By his own count, he had spent 645.5 hours on them, short of the more than 750 that the rule asks for, and in 2010 the [Tax Court](https://static.case.law/tc/135/html/0365-01.html) held that the time when he was only on call did not count. He did actively participate, so he got the allowance. His modified AGI was \$131,656, which left \$25,000 - 50% × \$31,656 = \$9,172.
 
 <MultipleChoice id="MCQ-REG-00527">
 
@@ -274,6 +313,23 @@ At death, suspended passive losses are deductible on the decedent's final return
 
 For the passive activity rules, income falls into three baskets. **Active income** includes wages and income from businesses in which the taxpayer materially participates. **Passive income** is net income from passive activities, including a gain on selling an interest in one. **Portfolio income** is interest, dividends, annuities, and royalties not earned in the ordinary course of a business, plus gains on property held for investment. Passive losses can offset only the passive basket, so they cannot shelter wages or portfolio income.
 
+```drawing
+# Three baskets of income
+text: Three groups. Active income is wages and a business the taxpayer works in. Portfolio income is interest, dividends, and gains on investments. Passive income is most rentals and a business the taxpayer does not work in, and it is the only one that absorbs passive losses.
+slide: reg/9.9/passive
+buckets h=190
+- ![pay-stubs] Active
+  - Wages
+  - A business you work in
+- ![shares] Portfolio
+  - Interest and dividends
+  - Gains on investments
+- ![rental] Passive
+  - Most rentals
+  - A business you do not work in
+  - __Absorbs passive losses__
+```
+
 Portfolio income keeps its character even when it is earned inside a passive activity. If a limited partnership invests its spare cash in bonds or stock, a partner's share of the interest and dividends is portfolio income, not passive income, and it cannot absorb the partner's passive losses. That is one reason Schedule K-1 reports interest and dividends separately from the partnership's ordinary business income.
 
 > **Example:** Gray has a \$30,000 loss from a limited partnership interest, \$8,000 of net income from another passive activity, \$12,000 of dividends, and \$5,000 of interest. Only the \$8,000 of passive income absorbs the loss. The other \$22,000 is suspended, even though Gray has \$17,000 of portfolio income.
@@ -326,6 +382,26 @@ After the first three hurdles, a noncorporate taxpayer's **net business losses**
 
 > **Example:** In 2026, Morgan and Casey file jointly. After the basis, at-risk, and passive limits, Morgan has an \$800,000 net loss from a partnership in which Morgan materially participates, and the couple has no other business income. The excess business loss is \$800,000 - \$512,000 = **\$288,000**. They deduct \$512,000 in 2026, and the \$288,000 becomes an NOL carryforward.
 
+All four hurdles can stop part of one loss. Say that Percy, who is single, has a \$500,000 share of a partnership's loss for 2026. He has \$420,000 of basis, \$360,000 at risk, and \$25,000 of income from another business that he does not work in. Basis stops \$80,000, and the at-risk rule stops \$60,000 more. If he does not materially participate in the partnership's business either, the passive rule allows only the \$25,000 that his passive income absorbs, and stops \$335,000.
+
+If he does materially participate, the whole \$360,000 clears the third hurdle. His net business loss is then \$360,000 - \$25,000 = \$335,000, which is \$79,000 over the \$256,000 threshold. He uses the other \$281,000 of the loss, and the \$79,000 becomes an NOL carryforward.
+
+```drawing
+# Where Percy's $500,000 loss stops
+text: Two bars of the same $500,000 loss. If Percy does not work there, basis stops $80,000, the at-risk rule $60,000, and the passive rule $335,000, so he uses $25,000. If he works there, the first two stop as much, the excess business loss rule stops $79,000, and he uses $281,000.
+slide: reg/9.8/excess/4
+stack max=500000 If he does not work there
+- (hatch) 80000 $80,000 ;; Basis
+- (hatch) 60000 $60,000 ;; At risk
+- (hatch) 335000 $335,000 ;; Passive
+- green 25000 $25,000 ;; Used
+stack max=500000 If he works there
+- (hatch) 80000 $80,000 ;; Basis
+- (hatch) 60000 $60,000 ;; At risk
+- (hatch) 79000 $79,000 ;; Threshold
+- green 281000 $281,000 ;; Used
+```
+
 <MultipleChoice id="MCQ-REG-00532">
 
 In 2026, Gwen, who files single, has a \$400,000 net loss from a sole proprietorship and \$60,000 of ordinary income from a partnership, both businesses in which she materially participates. She also has \$300,000 of wages and \$10,000 of interest income. The losses clear the basis, at-risk, and passive activity limits. For 2026, the excess business loss threshold is \$256,000 for a single filer. What is Gwen's excess business loss for 2026?
@@ -360,6 +436,19 @@ If an activity is **not engaged in for profit**, its losses cannot offset other 
 9. Elements of personal pleasure or recreation
 
 An activity that shows a profit in **3 of the last 5 years** (2 of 7 for horse breeding, training, showing, or racing) is presumed to be engaged in for profit. The presumption can be rebutted, and a taxpayer who misses it can still prove a profit motive.
+
+A couple in Illinois bred Tennessee Walking Horses and reported a loss in every year from 1994 to 2009 but one. For 2003 to 2005 alone, they deducted about \$430,000 of those losses. In 2016, a [federal appeals court](https://static.case.law/f3d/811/html/0890-01.html) agreed with the IRS that they had not run it for profit. Their records were poor, and as the losses went on, not much changed.
+
+```drawing
+# Sixteen years of horses, and one profit
+text: Sixteen blocks, one for each year from 1994 to 2009. Only 1997 is green, for a profit of $1,500. The other fifteen years are losses.
+slide: reg/6.8/motive/4
+blocks 16 ;; 1994 | 2009
+- gray 3
+- green 1
+- gray 12
+text The one profit, in 1997: $1,500
+```
 
 Once an activity is a hobby, its gross income is fully taxable as other income on Schedule 1, and its expenses are **not deductible at all**. For a hobby that sells goods, gross income is sales minus the cost of the goods sold, because that cost reduces gross receipts rather than being deducted; every other expense is lost. Before 2018, hobby expenses were miscellaneous itemized deductions subject to the 2% floor; that category was suspended for 2018 through 2025, and OBBBA eliminated it permanently.
 
@@ -459,6 +548,14 @@ The wash sale rule disallows a loss only to the extent the shares are replaced. 
 The rule also looks beyond the taxpayer's own brokerage account. A purchase of substantially identical stock by the taxpayer's spouse, or by a corporation the taxpayer controls, triggers it just as the taxpayer's own purchase does, and so does a purchase inside the taxpayer's IRA, where the disallowed loss is lost for good (see [Determination of Basis](../property-transactions/determination-of-basis.md#replacement-shares-bought-in-an-ira)). Ordinarily, stock of a different company is not substantially identical, even a competitor's in the same industry, so a taxpayer may sell one company's shares at a loss, buy another's right away, and still deduct the loss.
 
 > **Example:** Rafe owns 200 shares of Polar Co. stock that cost \$10,000, or \$50 a share, and sells all 200 for \$6,000, a \$4,000 loss (\$20 a share). Two weeks later he buys 50 Polar shares for \$1,600. The loss on 50 shares, \$1,000, is disallowed and added to the new shares' basis, which becomes \$2,600, and Rafe deducts the other \$3,000. The same \$1,000 would be disallowed if his wife had bought the 50 shares instead.
+
+```drawing
+# Only the shares that Rafe replaces are a wash sale
+text: A bar of the 200 shares that Rafe sold. The loss on 150 of them, $3,000, is deducted. The loss on the 50 he replaced, $1,000, goes into the basis of the new shares.
+stack max=200 200 shares sold at a loss of $20 each
+- green 150 150 shares: $3,000 ;; Deducted
+- (hatch) 50 50 shares: $1,000 ;; Added to basis
+```
 
 <MultipleChoice id="MCQ-REG-00537">
 
@@ -587,6 +684,18 @@ An individual has a **net operating loss (NOL)** when business deductions exceed
 | Older NOLs | NOLs from tax years beginning before 2018 are not subject to the 80% limit and are used first |
 
 > **Example:** Morgan has a \$100,000 NOL carryforward from 2025. In 2026, Morgan's taxable income before the NOL deduction is \$80,000. The NOL deduction is limited to 80% × \$80,000 = **\$64,000**, and the remaining \$36,000 carries forward to 2027.
+
+```drawing
+# An NOL cannot wipe out a year's income
+text: Two bars. Morgan's NOL takes $64,000, or 80%, off the $80,000 of taxable income for 2026, and $16,000 is still taxed. Of the $100,000 NOL, $64,000 is used and $36,000 is carried to 2027.
+slide: reg/9.8/nol/2
+stack max=100000 2026 income: $80,000
+- green 64000 $64,000 ;; Taken off: 80%
+- gray 16000 $16,000 ;; Taxed
+stack max=100000 The NOL: $100,000
+- green 64000 $64,000 ;; Used in 2026
+- (hatch) 36000 $36,000 ;; Carried to 2027
+```
 
 <MultipleChoice id="MCQ-REG-00542">
 

@@ -266,7 +266,7 @@ stack max=100 Who pays for her support
 - @p1 green 40 __@p1b 40%__ ;; Hattie
 - @p2 green 35 __@p2b 35%__ ;; Hattie's brother
 - @p3 gray 17 __@p3b=black 17%__ ;; The aunt
-- @p4 gray 8 __@p4b=black 8%__ ;; A cousin
+- @p4 gray 8 __@p4b=black 8%__ ;; The aunt's son
 text @p5 __@p5b=yellow* Nobody__ pays over half
 --- @mu
 # They can use __@ti2 a multiple support agreement__
@@ -280,7 +280,7 @@ stairs
 table Who pays | How much | Can they claim her?
 - @w1 Hattie | 40% | __@w1b Yes__
 - @w2 Her brother | 35% | __@w2b Yes__
-- @w3 A cousin | 8% | __@w3b=yellow* No__
+- @w3 The aunt's son | 8% | __@w3b=yellow* No__
 small One of them claims her on Form 2120. The other one, over 10%, signs that they will not.
 --- @br
 # Abel is __@ti3 only a friend__
@@ -302,7 +302,7 @@ buckets h=200
   - @c2 __@c2b=yellow* No__, that takes a relative
 ```
 
-What if nobody pays for more than half? Hattie's aunt passes the other tests, and she gets help [ti1] from three people. [p1] Hattie pays [p1b] 40%, [p2] her brother pays [p2b] 35%, [p3] the aunt pays [p3b] 17% herself, [p4] and a cousin pays [p4b] 8%. [p5] [p5b] Nobody's over half. [mu] So the family can use [ti2] a multiple support agreement. [m1] Together, the group has to pay for [m1b] more than half. [m2] The one who claims her has to pay [m2b] more than 10%. [m3] And the others who are over 10% have to [m3b] agree. [m4] Then [m4b] that one claims her. [wh] So who can [ti4] claim the aunt? [w1] Hattie [w1b] can. [w2] Or her brother [w2b] can, once the other one signs. [w3] The cousin [w3b] can't, at only 8%. [br] Last, there's Abel. [bm] He's [ti3] only a friend. [b1] He [b1b] isn't a relative, [b3] but he's lived with Hattie [b3b] all year, as part of the household. [b4] He has [b4b] no income, [b5] and [b5b] she pays for everything. So he's her dependent, too. [cr] What [ti5] does that give her? [c1] [c1b] The $500 credit. [c2] But [c2b] not head of household, because for that, it takes a relative.
+What if nobody pays for more than half? Hattie's aunt passes the other tests, and she gets help [ti1] from three people. [p1] Hattie pays [p1b] 40%, [p2] her brother pays [p2b] 35%, [p3] the aunt pays [p3b] 17% herself, [p4] and her son pays [p4b] 8%. [p5] [p5b] Nobody's over half. [mu] So the family can use [ti2] a multiple support agreement. [m1] Together, the group has to pay for [m1b] more than half. [m2] The one who claims her has to pay [m2b] more than 10%. [m3] And the others who are over 10% have to [m3b] agree. [m4] Then [m4b] that one claims her. [wh] So who can [ti4] claim the aunt? [w1] Hattie [w1b] can. [w2] Or her brother [w2b] can, once the other one signs. [w3] Her son [w3b] can't, at only 8%. [br] Last, there's Abel. [bm] He's [ti3] only a friend. [b1] He [b1b] isn't a relative, [b3] but he's lived with Hattie [b3b] all year, as part of the household. [b4] He has [b4b] no income, [b5] and [b5b] she pays for everything. So he's her dependent, too. [cr] What [ti5] does that give her? [c1] [c1b] The $500 credit. [c2] But [c2b] not head of household, because for that, it takes a relative.
 
 ## Six things to keep (recap)
 

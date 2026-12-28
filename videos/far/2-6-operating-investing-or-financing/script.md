@@ -28,7 +28,7 @@ cards h=240
 - @c3 ![loan] The third ;; __@c3b=yellow Took out a loan__
 text @c4 Only one of them can __@c4b* count on doing it again__
 --- @dyn
-# $300 million __@ti3 in the wrong section__
+# The SEC found $300 million __@ti3 in the wrong section__
 logo dynegy
 [left 30]
 image power-plant 1:1 w=420
@@ -49,7 +49,7 @@ text @v9 It settled in 2002, without admitting or denying it
 small SEC Litigation Release No. 17744 (2002)
 ```
 
-The statement of cash flows shows [st1] where a company's cash came from, and [st2] where it went. It sorts all of it into [ti1] three sections: [s1] [s1b] operating, [s2] [s2b] investing, [s3] and [s3b] financing. [three] Why does the section matter? Here are three movie theaters, and each one has [ti2] $30,000 more than a year ago. [c1] The first one [c1b] sold a lot of tickets. [c2] The second one [c2b] sold its projectors. [c3] And the third one [c3b] borrowed the money. [c4] The cash is the same, but only the first theater can [c4b] count on doing it again. [dyn] Real companies have gotten this wrong. In 2001, an energy company called {Dynegy|dye-nuh-jee} reported $300 million [d1] as [d1b] operating cash. [d2] The Securities and Exchange Commission, the SEC, said it was really [d2b] a loan. [d3] Borrowed money is [d3b] financing, so the $300 million was [ti3] in the wrong section. [look] What difference did it make? [v6] [v6b] Without the loan, its cash from operations would've been much lower. [v7] With it, the number was [v7b] 37% higher. [v8] The cash was real, but it [v8b] had to be paid back. So the business [ti5] looked better than it was. [v9] The company settled with the SEC in 2002, without admitting or denying it. [title] In this video, we'll start with [cash] what counts as cash, and [buckets] what goes in each section. Then come the hard ones, from [tricky] interest and dividends to [loans] loans and notes. And at the end, we'll read [whole] a theater's whole year.
+The statement of cash flows shows [st1] where a company's cash came from, and [st2] where it went. It sorts all of it into [ti1] three sections: [s1] [s1b] operating, [s2] [s2b] investing, [s3] and [s3b] financing. [three] Why does the section matter? Here are three movie theaters, and each one has [ti2] $30,000 more than a year ago. [c1] The first one [c1b] sold a lot of tickets. [c2] The second one [c2b] sold its projectors. [c3] And the third one [c3b] borrowed the money. [c4] The cash is the same, but only the first theater can [c4b] count on doing it again. [dyn] Here's a real case. In 2001, an energy company called {Dynegy|dye-nuh-jee} reported $300 million [d1] as [d1b] operating cash. [d2] The Securities and Exchange Commission, the SEC, said it was really [d2b] a loan. [d3] Borrowed money is [d3b] financing, so the SEC found the $300 million [ti3] in the wrong section. [look] What difference did it make? [v6] [v6b] Without the loan, its cash from operations would've been much lower. [v7] With it, the number was [v7b] 37% higher. [v8] The cash was real, but it [v8b] had to be paid back. So the business [ti5] looked better than it was. [v9] The company settled with the SEC in 2002, without admitting or denying it. [title] In this video, we'll start with [cash] what counts as cash, and [buckets] what goes in each section. Then come the hard ones, from [tricky] interest and dividends to [loans] loans and notes. And at the end, we'll read [whole] a theater's whole year.
 
 ## What counts as cash (cash)
 
@@ -142,7 +142,7 @@ table The cash flow | In net income? | Section
 - @n3 __@n3b Income taxes paid__ | Yes | @n3c __@n3d Operating__
 - @n4 __@n4b Dividends paid__ | @n4c __@n4d=yellow No__ | @n4e __@n4f* Financing__
 --- @lease
-# Cub Entertainment __@ti5 leases two things__
+# What if Cub Entertainment __@ti5 leases two things__?
 cards h=230
 - @y5 ![projector] New projectors, on a finance lease ;; Principal: __@y6 financing__ // Interest: __@y7 operating__
 - @y8 ![office] An office, on an operating lease ;; The whole payment: __@y9* operating__
@@ -161,7 +161,7 @@ cards h=230
 - @c6 ![theater] A gift only for // a new building ;; __@c6b* Financing__
 ```
 
-Here are the ones that people miss. Cub writes its bank [ti1] one check for $37,000. [p1] [p1b] $25,000 of it pays back principal, and that's financing. [p2] The other [p2b] $12,000 is interest, and that's operating. [p3] Interest is an expense, so it [p3b] goes with net income, even though a loan is behind it. [fdx] FedEx shows the difference. In fiscal 2026, [x1] it paid [x1b] $3.8 billion for planes, trucks, and other equipment, [x1c] and that's [x1d] investing. [x2] It paid lenders [x2b] $881 million of interest, [x2c] and that's [x2d] operating. [x3] It paid shareholders [x3b] $1.4 billion of dividends, [x3c] and that's [x3d] financing. So [ti2] each one goes somewhere else. [test] What's the test? Ask whether it goes into [ti3] net income. [n1] [n1b] Interest you pay does, [n1c] so it's [n1d] operating. [n2] [n2b] Interest and dividends you receive do, too. [n2c] That's [n2d] operating. [n3] So do [n3b] income taxes, [n3c] and they're [n3d] operating, even when the tax is on selling a building. [n4] But [n4b] dividends you pay [n4c] [n4d] never do, [n4e] so they're [n4f] financing. [lease] The same test works when Cub [ti5] leases something. [y5] Its new projectors are on a finance lease, which works like a loan. So the principal is [y6] financing, and the interest is [y7] operating. [y8] Its office is on an operating lease. That's just rent, so the whole payment is [y9] operating. [decl] And only dividends [ti4] that were paid count. [t1] Cub owed $3,000 at the start of the year [t2] and declared $20,000 more. [t4] At the end, it owes $5,000, [t3] so it must have paid [t3b] $18,000. [t5] That's [t5b] the number in financing. [nfp] A not-for-profit uses the same three sections, but it [ti6] has donors instead of owners. [c5] A gift for this year's shows is [c5b] operating. [c6] But when the donor says that the cash is only for a new building, it's [c6b] financing.
+Here are the ones that people miss. Cub writes its bank [ti1] one check for $37,000. [p1] [p1b] $25,000 of it pays back principal, and that's financing. [p2] The other [p2b] $12,000 is interest, and that's operating. [p3] Interest is an expense, so it [p3b] goes with net income, even though a loan is behind it. [fdx] FedEx shows the difference. In fiscal 2026, [x1] it paid [x1b] $3.8 billion for planes, trucks, and other equipment, [x1c] and that's [x1d] investing. [x2] It paid lenders [x2b] $881 million of interest, [x2c] and that's [x2d] operating. [x3] It paid shareholders [x3b] $1.4 billion of dividends, [x3c] and that's [x3d] financing. So [ti2] each one goes somewhere else. [test] What's the test? Ask whether it goes into [ti3] net income. [n1] [n1b] Interest you pay does, [n1c] so it's [n1d] operating. [n2] [n2b] Interest and dividends you receive do, too. [n2c] That's [n2d] operating. [n3] So do [n3b] income taxes, [n3c] and they're [n3d] operating, even when the tax is on selling a building. [n4] But [n4b] dividends you pay [n4c] [n4d] never do, [n4e] so they're [n4f] financing. [lease] The same test works if Cub [ti5] leases something. [y5] Say it gets new projectors on a finance lease, which works like a loan. So the principal is [y6] financing, and the interest is [y7] operating. [y8] Or say its office is on an operating lease. That's just rent, so the whole payment is [y9] operating. [decl] And only dividends [ti4] that were paid count. [t1] Cub owed $3,000 at the start of the year [t2] and declared $20,000 more. [t4] At the end, it owes $5,000, [t3] so it must have paid [t3b] $18,000. [t5] That's [t5b] the number in financing. [nfp] A not-for-profit uses the same three sections, but it [ti6] has donors instead of owners. [c5] A gift for this year's shows is [c5b] operating. [c6] But when the donor says that the cash is only for a new building, it's [c6b] financing.
 
 ## A sale, and a fire (old)
 
@@ -180,7 +180,7 @@ text @j4 Investing shows __@j4b* all $8,000__
 cards h=200
 - @o3 ![scissors] A penalty for paying // a loan off early ;; __@o3b Financing__
 - @o4 ![share-price] Stocks bought // to trade ;; __@o4b Generally operating__
-- @o5 ![coins] Crypto from sales, // sold almost at once ;; __@o5b* Operating__
+- @o5 ![digital-coin] Crypto from sales, // sold almost at once ;; __@o5b* Operating__
 --- @fire
 # Insurance money __@ti2 follows what was lost__
 [left 38]

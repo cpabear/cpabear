@@ -1409,7 +1409,7 @@ No company fits.
 - Figures: 1% normal tax; 6% top additional tax; 7% in all, over $500,000.
 - Quote, exact: "less than 1 percent of the population paid income taxes at the rate of only 1 percent of net income"
 - For the slide's source line: IRS, Form 1040 for 1913; National Archives, 16th Amendment
-- Careful: it is the first Form 1040, not the first income tax: there was one in the Civil War. The return covered only March 1 to December 31, 1913. The form does not print "7%": it is 1% plus 6%.
+- Careful: it is the first Form 1040, not the first income tax: there was one in the Civil War. The return covered only March 1 to December 31, 1913. So its own exemption was $2,500, ten months of the $3,000 a year: say "$3,000 a year". The form does not print "7%": it is 1% plus 6%.
 - Source: https://www.irs.gov/pub/irs-prior/f1040--1913.pdf (opened, yes); https://www.archives.gov/milestone-documents/16th-amendment (opened, yes)
 
 ### Which bracket people reach (official figure, no logo)

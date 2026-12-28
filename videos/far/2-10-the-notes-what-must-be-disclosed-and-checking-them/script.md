@@ -69,11 +69,11 @@ list plain
 - @c2 If GAAP says __@c2b to record it__
 - @c3 Then writing about it // __@c3b does not fix the numbers__
 --- @law
-# Take __@ti3 a lawsuit__ against Bruin
+# Take __@ti3 a lawsuit__ against Bruin Co.
 [left 38]
 image courthouse 1:1 w=460
 [right]
-table If the loss is | Bruin has to
+table If the loss is | Bruin Co. has to
 - @l1 Probable, with an estimate | __@l1b* Record__ it, and disclose it
 - @l2 Reasonably possible | __@l2b Disclose__ it
 - @l3 Remote | Usually, __@l3b=yellow nothing__
@@ -160,9 +160,9 @@ image government 1:1 w=460
 [right]
 list
 - @t1 __@t1b Federal, state, and foreign__
-- @t2 Any one place with __@t2b* 5% or more__ of the total
-- @t3 Its income, __@t3b domestic and foreign__
-- @t4 Its tax expense, __@t4b split the same way__
+- @t2 Any one place with // __@t2b* 5% or more__ of the total
+- @t3 Its income: __@t3b domestic and foreign__
+- @t4 Its tax expense: __@t4b federal, state, foreign__
 --- @cvs
 # The parts should __@ti2 add up to the cash flow line__
 logo cvs-health
@@ -180,18 +180,18 @@ bridge h=370 max=275 $
 - @u3 Research // credit | ((@u3b -30))
 - @u4 Fines | ((@u4b +15))
 - @u5 (total) Tax // expense | ((@u5b 235))
-text @u6 An item of 5% × $210,000 = __@u6b* $10,500__ or more is named on its own
+text @u6 An item of __@u6b* $10,500__ or more (5% × $210,000) is named on its own
 small In thousands, if Bruin Co. were public and had pretax income of $1,000,000
 ```
 
-A new rule has made the income tax note longer. Every company now has to split up [ti1] the income taxes that it paid. [t1] It shows [t1b] federal, state, and foreign, [t2] and any one place that got [t2b] 5 percent or more of the total. [t3] It also splits its pretax income into [t3b] domestic and foreign, [t4] and [t4b] its tax expense, into the same three. [cvs] Look at {CVS|C V S} Health's for 2025. [v1] [v1b] $1,583 million federal, [v2] [v2b] 457 state, [v3] and [v3b] 126 foreign. [v4] That adds up to [v4b] $2,166 million, and [ti2] it's the same number that's on its statement of cash flows. [rate] Public companies also have to [ti3] reconcile the rate, in a table. Say that Bruin was public, and earned $1,000,000 before tax. [u1] At 21 percent, its tax would be [u1b] $210,000. [u2] State taxes [u2b] add 40, [u3] a research credit [u3b] takes off 30, [u4] and fines that it can't deduct [u4b] add 15. [u5] So its expense is [u5b] $235,000. [u6] And any item that's at least 5 percent of the $210,000, or [u6b] $10,500, has to be named on its own.
+A new rule has made the income tax note longer. Every company now has to split up [ti1] the income taxes that it paid. [t1] It shows [t1b] federal, state, and foreign, [t2] and any one place that got [t2b] 5 percent or more of the total. [t3] It also splits its pretax income into [t3b] domestic and foreign, [t4] and its tax expense into [t4b] federal, state, and foreign. [cvs] Look at {CVS|C V S} Health's for 2025. [v1] [v1b] $1,583 million federal, [v2] [v2b] 457 state, [v3] and [v3b] 126 foreign. [v4] That adds up to [v4b] $2,166 million, and [ti2] it's the same number that's on its statement of cash flows. [rate] Public companies also have to [ti3] reconcile the rate, in a table. Say that Bruin was public, and earned $1,000,000 before tax. [u1] At 21 percent, its tax would be [u1b] $210,000. [u2] State taxes [u2b] add 40, [u3] a research credit [u3b] takes off 30, [u4] and fines that it can't deduct [u4b] add 15. [u5] So its expense is [u5b] $235,000. [u6] And any item that's at least 5 percent of the $210,000, or [u6b] $10,500, has to be named on its own.
 
 ## Related parties (rel)
 
 ```screen
-# Bruin rents its workshop from __@ti1 the boss's sister__
+# Bruin Co. rents its workshop from __@ti1 the boss's sister__
 [left 50]
-image family-landlord 4:3 w=620 | @who The chief executive | @sis His sister
+image family-landlord 4:3 w=620 up=70 | @who The boss | @sis His sister
 [right]
 cap The note has to say
 list ticks
@@ -200,7 +200,7 @@ list ticks
 - @k3 The dollar __@k3b amounts__
 - @k4 What is __@k4b still owed__
 --- @enr
-# Enron said that the terms were __@ti2 reasonable__
+# Enron's note called the terms __@ti2 reasonable__
 [left 38]
 image contract 1:1 w=440
 [right]
@@ -217,14 +217,14 @@ big @f1 Only a company that // __@f1b* can support it__
 text @f2 Otherwise, it gives the facts, // and __@f2b=yellow no opinion on the terms__
 --- @not
 # Not every deal __@ti4 needs this note__
-table What Bruin has | Related party note?
+table What Bruin Co. has | Related party note?
 - @y1 Ordinary salaries and bonuses | __@y1b No__
 - @y2 Sales eliminated in consolidation | __@y2b No__
 - @y3 One supplier with 40% of its wood | __@y3b No__: big is not related
-- @y4 Another company with the same owner | __@y4b=yellow* Yes, if__ that changes the results
+- @y4 Another company with the same owner | __@y4b=yellow* Yes, if__ that could change results a lot
 ```
 
-Next are related parties: the owners, the managers, their close families, and affiliates. Say that Bruin rents its workshop from [sis] [ti1] the sister of [who] its chief executive. Is that a fair rent? You can't tell, so the note gives you the facts: [k1] who [k1b] they are, [k2] what [k2b] the deal is, [k3] the [k3b] amounts, [k4] and what's [k4b] still owed. [enr] Enron had a note like this for 2000. [e0] It described deals with partnerships that [e0b] one of its own senior officers ran. And it said that the terms were [ti2] [e1] "reasonable compared to those which could have been negotiated with unrelated third parties." [e2] In [e2b] December 2001, Enron filed for bankruptcy. [fair] So who can say that a deal was [ti3] at arm's length, like a deal between strangers? [f1] Only a company that [f1b] can support it. [f2] If it can't, it should [f2b] leave that sentence out. [not] And not every deal [ti4] needs this note. [y1] Ordinary salaries and bonuses [y1b] don't. [y2] Sales that are eliminated in consolidation [y2b] don't, in the consolidated statements. [y3] A big supplier [y3b] isn't a related party, just because it's big. [y4] But say that the same owner controls Bruin and another company. If that could [y4b] change Bruin's results, the control itself needs a note, even with no deals at all.
+Next are related parties: the owners, the managers, their close families, and affiliates. Say that Bruin rents its workshop from [sis] [ti1] the sister of [who] its chief executive. Is that a fair rent? You can't tell, so the note gives you the facts: [k1] who [k1b] they are, [k2] what [k2b] the deal is, [k3] the [k3b] amounts, [k4] and what's [k4b] still owed. [enr] Enron had a note like this for 2000. [e0] It described deals with partnerships that [e0b] one of its own senior officers ran. And it said that management believed the terms were [ti2] [e1] "reasonable compared to those which could have been negotiated with unrelated third parties." [e2] In [e2b] December 2001, Enron filed for bankruptcy. [fair] So who can say that a deal was [ti3] at arm's length, like a deal between strangers? [f1] Only a company that [f1b] can support it. [f2] If it can't, it should [f2b] leave that sentence out. [not] And not every deal [ti4] needs this note. [y1] Ordinary salaries and bonuses [y1b] don't. [y2] Sales that are eliminated in consolidation [y2b] don't, in the consolidated statements. [y3] A big supplier [y3b] isn't a related party just because it's big. [y4] But say that the same owner controls Bruin and another company. If that could [y4b] change Bruin's results a lot, the control itself needs a note, even with no deals at all.
 
 ## Risks and estimates (risk)
 
@@ -238,7 +238,7 @@ list
 - @g2 That the numbers // __@g2b rest on estimates__
 text @g3 And any estimate that could // change a lot __@g3b=yellow* within a year__
 --- @hot
-# One hotel chain buys __@ti2 40% of Bruin's chairs__
+# One hotel chain buys __@ti2 40% of Bruin Co.'s chairs__
 [left 46]
 image rocker-porch 4:3 w=590
 [right]
@@ -255,7 +255,7 @@ big @j1 Losing a customer // is __@j1b* always possible__
 text @j2 So ask one thing: // would it __@j2b hurt badly__?
 --- @uni
 # A union contract takes __@ti4 two percentages__
-stack max=200 Bruin's 200 workers
+stack max=200 Bruin Co.'s 200 workers
 - @l1 green 50 __@l2b=yellow 25%__ ;; In a union, contract // ends within a year
 - @l1 green 70 35% ;; In a union, with // a longer contract
 - @l3 gray 80 40% ;; Not in a union
@@ -274,7 +274,7 @@ table In the notes | Should match
 - @v3 Debt due next year | __@v3b The current portion__
 - @v4 Income taxes paid | __@v4b* The cash flows__, or their disclosure
 --- @mch
-# Now __@ti1 match Bruin's__
+# Now __@ti1 match Bruin Co.'s__
 table Bruin Co.'s draft | Statements | Notes
 - @x1 Property, net | $800,000 | __@x1b $800,000__
 - @x2 Depreciation expense | 60,000 | __@x2b 60,000__
@@ -303,7 +303,7 @@ To check a set of notes, you have to know [ti4] where each number should show up
 
 ```screen
 # Then, __@ti1 read the words__
-table Ask | In Bruin's draft
+table Ask | In Bruin Co.'s draft
 - @s1 Did it __@s1b follow its policies__? | @s1c Says FIFO, and __@s1d=yellow uses average cost__
 - @s2 Did it __@s2b leave something out__? | @s2c __@s2d=yellow No word__ about the hotel chain
 - @s3 Do the words __@s3b fit the statements__? | @s3c A loan that __@s3d=yellow does not fit__
