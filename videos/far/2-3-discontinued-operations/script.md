@@ -439,7 +439,7 @@ recap
 - @r1 :list-checks: Qualify | @r1b __@z1 A component__ and __@z2* a strategic shift__
 - @r2 :chart-column: The year's results | @r2b __@z3* No depreciation__ // once held for sale
 - @r3 :building-2: Head office costs | @r3b __@r3b+0.3* Stay__ in continuing operations
-- @r4 :trending-down: Write-down, or __@gl gain or loss__ | @r4b Fair value __@z4* less costs to sell__
+- @r4 :tag: Write-down, or __@gl gain or loss__ | @r4b Fair value __@z4* less costs to sell__
 - @r5 :table-2: Present | @r5b __@z5 Below the rest__, and __@z6* net of tax__
 - @r6 :history: Earlier years | @r6b Split __@r6b+0.3 the same way__
 ```

@@ -361,7 +361,7 @@ recap
 - @r3 :umbrella: FUTA, on the first $7,000 | Only the __@r3+0.4* employer__
 - @r4 :wallet: Self-employment tax, 15.3% | Only the __@r4+0.4* contractor__
 - @r5 :scale: Employee or contractor? | Who __@z5* controls how__ // the work is done
-- @r6 :landmark: Decided by law | __@r6+0.4 Four are employees__ for FICA, and two never are
+- @r6 :landmark: Decided by law | __@r6+0.4 Four are employees__ for FICA, // and two never are
 ```
 
 Here's the whole thing. [r1] Both sides pay FICA. [r2] Only the employee pays the extra 0.9%, [r3] and only the employer pays FUTA. [r4] A contractor pays self-employment tax, and the business pays nothing. [r5] And to know which one you've got, don't read the label. Ask who [z5] controls how the work is done. [r6] And for six kinds of work, the law has already answered.

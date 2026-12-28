@@ -380,7 +380,7 @@ const BLOCKS = {
     return `<div class="rows recap${wide ? " wide" : ""}${iconed ? " iconed" : ""}">${items.map((item, n) => {
       const [label, result] = cells(item.rest.slice(icons[n]?.[0].length ?? 0));
       const [time, rest] = takeCue(result ?? "");
-      return `<div${fx(item.time ?? t + n * 0.12)}><span class="n">${n + 1}</span>${icons[n] ? icon(icons[n][1]) : ""}<span>${pair(label, { bold: false })}</span>${wide ? "" : `<span class="res"${time === null && item.time !== null ? "" : fx(time ?? t + 0.4 + n * 0.12, "left")}>${inline(rest, time)}</span>`}</div>`;
+      return `<div${fx(item.time ?? t + n * 0.12)}>${numbered(n, item.time ?? t + n * 0.12)}${icons[n] ? icon(icons[n][1]) : ""}<span>${pair(label, { bold: false })}</span>${wide ? "" : `<span class="res"${time === null && item.time !== null ? "" : fx(time ?? t + 0.4 + n * 0.12, "left")}>${inline(rest, time)}</span>`}</div>`;
     }).join("")}</div>`;
   },
   cards: (args, items, t) => {
@@ -1453,13 +1453,13 @@ for (const b of boards) {
     const walker = document.createTreeWalker(document.querySelector("#root"), NodeFilter.SHOW_TEXT);
     for (let n; (n = walker.nextNode()); ) {
       const text = n.textContent.trim();
-      if (!text || visible(n.parentElement) < 0.5 || n.parentElement.closest(".stairs [aria-hidden], .fork [aria-hidden]")) continue; // a part that is lit lies over its gray copy
+      if (!text || visible(n.parentElement) < 0.5 || n.parentElement.closest(".stairs [aria-hidden], .fork [aria-hidden], .recap .num [aria-hidden]")) continue; // a part that is lit lies over its gray copy
       const range = document.createRange(); range.selectNodeContents(n);
       for (const r of range.getClientRects()) if (r.width > 1) seen.push({ text: text.slice(0, 40), r: [r.left, r.top, r.right, r.bottom], size: parseFloat(getComputedStyle(n.parentElement).fontSize) * (n.parentElement.closest("svg")?.getScreenCTM?.()?.a ?? 1), n });
     }
     const notes = new Set();
     for (const a of seen) {
-      if (a.size < 27.5 && !a.n.parentElement.closest(".strip em, .contents em, .bx b, sup")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
+      if (a.size < 27.5 && !a.n.parentElement.closest(".strip em, .contents em, .recap .num em, .bx b, sup")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
       if (a.r[0] < 40 || a.r[2] > 1885 || a.r[1] < 20 || a.r[3] > 1062) notes.add(`text runs off the screen: "${a.text}"`);
     }
     for (const el of document.querySelectorAll(".picture.empty")) if (visible(el) > 0.5 && el.scrollHeight > el.clientHeight + 1) notes.add(`the words of the image placeholder "${el.querySelector(".q").textContent}" do not fit in it`);
