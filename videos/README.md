@@ -277,7 +277,7 @@ A video's own pictures are 3D scenes in the look of the site's bears (3D bears i
 
 ```bash
 python videos/tools/pictures.py send far/2-3-discontinued-operations    # asks for the ones that are missing, in one batch
-python videos/tools/pictures.py collect                                 # waits, usually a few minutes, and lays them out
+python videos/tools/pictures.py collect                                 # takes in the batches that are done, or waits for the first
 python videos/tools/pictures.py pick far/2-3-discontinued-operations cafe tea
 ```
 

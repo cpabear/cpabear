@@ -3,170 +3,295 @@ number: 13.5
 title: Lending to your own // S corporation: debt basis
 subtitle: Who does the company owe?
 bear: piggy
+voice: Rob
+spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---
 
-## Two ways to get $20,000 (hook)
+## What debt basis is (hook)
 
 ```screen
-# Which loan helps Ruby with her taxes?
-svg h=520
-<g data-at="a1"><icon name="landmark" x="100" y="32" size="76" /><text x="100" y="164" text-anchor="middle" font-weight="500">Bank</text></g>
-<road y="70" from="190" to="1490" data-at="a2" />
-<g data-at="a2"><icon name="building-2" x="1580" y="32" size="76" /><text x="1580" y="164" text-anchor="middle" font-weight="500">Koala</text></g>
-<g data-at="a3"><text class="ax" x="840" y="164" text-anchor="middle">Ruby guarantees the loan</text></g>
-<g data-at="b1"><icon name="landmark" x="100" y="312" size="76" /><text x="100" y="444" text-anchor="middle" font-weight="500">Bank</text></g>
-<road y="350" from="190" to="1490" around="840" data-at="b1+0.4" />
-<g data-at="b2"><icon name="user-round" x="840" y="312" size="76" /><text x="840" y="444" text-anchor="middle" font-weight="500">Ruby</text></g>
-<g data-at="b3"><icon name="building-2" x="1580" y="312" size="76" /><text x="1580" y="444" text-anchor="middle" font-weight="500">Koala</text></g>
-text @same She pays either way, if Koala can't
-```
-
-Koala Inc. needs $20,000 for a new climbing wall. It's an S corporation, and by now, Ruby owns all of it. There are two ways to do this. [a1] The bank can lend the money [a2] to Koala. [a3] But it wants Ruby to sign a guarantee, so if Koala can't pay, she will. [b1] Or the bank can lend the money [b2] to Ruby, [b3] and she lends it to Koala. [same] It's the same bank, the same $20,000, and if things go badly, Ruby pays either way. But next year, Koala is going to lose money. One of these loans will let Ruby deduct more of that loss, and the other one won't help her at all. Which one? [title] In this video, you'll see why, and what happens when Koala pays her back.
-
-## Who does it owe? (owe)
-
-```screen
-# Debt basis is what the company owes to you
-table tight A loan to Koala | Koala owes | Her basis
-- @l1 From the bank, with her guarantee | The bank | @l1b $0
-- @l2 From her savings | Ruby | @l2b $20,000
-- @l3 From her, with money she borrowed | Ruby | @l3b $20,000
-- @l4 From her brother | Her brother | @l4b $0
-- (hl@l5b+0.5) @l5 She pays $5,000 on the guarantee | Ruby | @l5b $5,000
-note @part A partner is different ;; A share of the partnership's debts counts, with no loan at all
-```
-
-An owner of an S corporation can have two kinds of basis. One is stock basis. The other is debt basis, and there's one question to ask. Who does the company owe? [l1] In the first loan, Koala owes the bank. Ruby has made a promise, but she hasn't lent anybody anything. [l1b] So she gets nothing. [l2] If she lends $20,000 of her savings, Koala owes her, [l2b] and that's her debt basis. [l3] If she borrows the money first, it's the same. She owes the bank, but Koala owes her. [l3b] So the second loan is the one that helps. [l4] If it comes from her brother, [l4b] that doesn't count. It isn't hers. [l5] And what if Koala stops paying, and she has to pay $5,000 on that guarantee? Now Koala owes her the $5,000, [l5b] and that part counts. [part] Be careful here, because a partnership works the other way. A partner's share of the partnership's debts goes into basis, even with no loan and no guarantee.
-
-## Two tanks (tanks)
-
-```screen
-# A loss empties stock first, and income fills the loan first
-svg h=520
-<g data-at="n0"><text x="0" y="36" font-weight="500">To start</text>
-<rect x="0" y="70" width="190" height="300" rx="6" fill="var(--track)" /><rect x="215" y="70" width="190" height="300" rx="6" fill="var(--track)" />
-<text class="ax" x="0" y="420">Stock</text><text class="ax" x="215" y="420">Loan</text></g>
-<g data-at="n1" data-fx="fade"><rect x="0" y="220" width="190" height="150" rx="6" fill="var(--tint)" /><path d="M0 220h190" stroke="var(--green)" stroke-width="5" /><text x="0" y="468" font-weight="500">$10,000</text></g>
-<g data-at="n2" data-fx="fade"><rect x="215" y="70" width="190" height="300" rx="6" fill="var(--tint)" /><path d="M215 70h190" stroke="var(--green)" stroke-width="5" /><text x="215" y="468" font-weight="500">$20,000</text></g>
-<g data-at="m0"><text x="600" y="36" font-weight="500">$15,000 loss</text>
-<rect x="600" y="70" width="190" height="300" rx="6" fill="var(--track)" /><rect x="815" y="70" width="190" height="300" rx="6" fill="var(--track)" />
-<text class="ax" x="600" y="420">Stock</text><text class="ax" x="815" y="420">Loan</text></g>
-<g data-at="m1"><text x="600" y="468" font-weight="500">$0</text></g>
-<g data-at="m2" data-fx="fade"><rect x="815" y="145" width="190" height="225" rx="6" fill="var(--tint)" /><path d="M815 145h190" stroke="var(--green)" stroke-width="5" /><text x="815" y="468" font-weight="500">$15,000</text></g>
-<g data-at="p0"><text x="1200" y="36" font-weight="500">$12,000 of income</text>
-<rect x="1200" y="70" width="190" height="300" rx="6" fill="var(--track)" /><rect x="1415" y="70" width="190" height="300" rx="6" fill="var(--track)" />
-<text class="ax" x="1200" y="420">Stock</text><text class="ax" x="1415" y="420">Loan</text></g>
-<g data-at="p1" data-fx="fade"><rect x="1415" y="70" width="190" height="300" rx="6" fill="var(--tint)" /><path d="M1415 70h190" stroke="var(--green)" stroke-width="5" /><text x="1415" y="468" font-weight="500">$20,000</text></g>
-<g data-at="p2" data-fx="fade"><rect x="1200" y="265" width="190" height="105" rx="6" fill="var(--tint)" /><path d="M1200 265h190" stroke="var(--green)" stroke-width="5" /><text x="1200" y="468" font-weight="500">$7,000</text></g>
-```
-
-So Ruby borrows the money herself, and lends it to Koala, with a written note. Think of her basis as two tanks. [n0] One is for her stock, and one is for the loan. [n1] She has $10,000 in the stock tank, [n2] and the loan is full, at $20,000. [m0] Then Koala loses $15,000. The loss drains the stock first. [m1] That's $10,000, and it's empty. [m2] The other $5,000 comes out of the loan, and leaves $15,000. She had enough basis, so she can deduct all $15,000, as long as it gets past the other limits on losses. [p0] The next year, Koala makes $12,000. Now it runs in reverse. The loan fills first, [p1] but only back up to the $20,000 that she lent. That takes $5,000. [p2] The other $7,000 goes to her stock.
-
-## When both tanks run out (out)
-
-```screen
-# Her guarantee does not cover the rest
-stack @big max=38000 What if the first loss had been $38,000?
-- @g1 gray 10000 $10,000 ;; Uses her stock basis
-- @g2 gray 20000 $20,000 ;; Uses her debt basis
-- @g3 (hatch) 8000 $8,000 ;; Waits
-note @g4 She also guaranteed Koala's $50,000 bank loan ;; It adds $0
-```
-
-What if that first loss had been bigger? [big] Say that it's $38,000. [g1] It takes the $10,000 of stock, [g2] and all $20,000 of the loan. So she deducts $30,000. [g3] The last $8,000 has to wait. It carries forward, with no time limit, until she has basis again. [g4] And suppose that she'd also signed a guarantee, for $50,000. The exam loves to put that number in front of you. It doesn't help.
-
-## Koala pays some of it back (try)
-
-```screen
-# How much of this is a gain?
-[left 60]
-table Ruby's loan | Amount
-- @t1 She lent | $20,000
-- @t2 Her basis, after the loss | $15,000
-- @t3 Koala's income the next year | $0
-- @t4 Koala pays back | $8,000
+# Your S corporation __@ti1 owes you money__
+[left 38]
+image offer 1:1 w=480
 [right]
-countdown
+big @de Your basis in __@de2* a loan that you made__ // to your own corporation
+list plain
+- @de3 It lets you deduct __@de4 more of a loss__
+- @de5 Signing for __@de6=yellow the bank's loan__ // does not give you any
+--- @mal
+# An owner signed for __@ti2 $4 million__
+[left 38]
+image contract 1:1 w=470
+[right]
+big @m0 His companies owed it to a bank
+list plain
+- @m1 He __@m1b signed the loan__ with them
+- @m2 He __@m2b guaranteed__ it
+- @m3 He __@m3b pledged his stock__, // and a life insurance policy
+- @m4 But he __@m4b=yellow* never had to pay__
+--- @cou
+# The court gave him __@ti3=yellow no basis__
+[left 38]
+image courthouse 1:1 w=480
+[right]
+text @q0 Deductions stop at // "__@q1=line what the company owes him__"
+big @q2 More than __@q2b* $3 million__ of tax
+small Maloof v. Commissioner, // federal appeals court in Cincinnati, 2006
 ```
 
-Let's go back to the $15,000 loss, but change what happens next. [t1] Ruby lent $20,000. [t2] After the loss, her basis in that loan is $15,000. [t3] This time, Koala breaks even the next year, so there's no income to fill it back up. [t4] And Koala pays back $8,000. You'd think that getting your own money back is never taxed. But remember, she already deducted $5,000 of this loan. So is any of the $8,000 a gain, and how much? [stop] Stop the video here, and work it out. [pause 8]
+If your S corporation [ti1] owes you money, you have what's called debt basis. [de] It's your basis in [de2] a loan that you made to your own corporation. [de3] When your stock basis runs out, it lets you [de4] deduct more of a loss. [de5] But signing for [de6] the bank's loan doesn't give you any. [mal] One owner learned that the hard way. He owned several S corporations, and in 1993 [m0] they'd borrowed [ti2] $4 million from a bank. [m1] He [m1b] signed the loan with them. [m2] He [m2b] guaranteed it. [m3] He even [m3b] pledged his stock, and a life insurance policy. Then he deducted the companies' losses. [m4] But the bank [m4b] never asked him to pay, and he never did. [cou] So in 2006, a federal appeals court said that the loan gave him [ti3] no basis. [q0] His deductions stopped at, quote, [q1] "what the company owes him." [q2] And it upheld more than [q2b] $3 million of tax. [title] So in this video, we'll start with [owe] the one question that decides it, and look at [lend] a few loans that seem alike. Then we'll see [loss] how a loss uses up debt basis, and [back] how income puts it back. We'll see that [cash] debt basis doesn't help with a distribution, and [early] what happens when the loan is paid back too soon. And at the end, there's [ends] a deadline.
 
-## A quarter of every dollar (work)
+## Who does the company owe? (owe)
 
 ```screen
-# A quarter of the loan was already deducted
-stack @loan max=20000 The whole loan: $20,000
-- @w1 gray 15000 $15,000 ;; Her basis
-- @w2 green 5000 $5,000 ;; Deducted already, 25%
-stack @pay max=20000 The payment: $8,000
-- @w3 gray 6000 $6,000 ;; Her basis back
-- @w4 green 2000 $2,000 ;; Gain
---- @wrong
-# Three ways to miss it
-table If you got | You probably
-- @x1 $0 | Took all of her basis back first
-- @x2 $6,000 | Used the basis part, not the gain part
-- @x3 $8,000 | Forgot that she still has basis
+# Roger owns __@ti1 a drive-in movie theater__
+[left 38]
+image roger 1:1 w=520 | @ro Roger
+[right]
+big @g0 Grizzly Inc., an S corporation
+list plain
+- @g1 Roger owns __@g1b* all of the stock__
+--- @tor
+# The old screen __@ti4 is torn__
+[left 38]
+image torn-screen 1:1 w=500
+[right]
+big @g2 A new one costs __@g2b $40,000__
+list plain
+- @g3 A bank has the money
+- @g4 __@g3b* Who should borrow it__, // Grizzly Inc. or Roger?
+--- @two
+# Ask one thing: __@ti2* who does the company owe?__
+svg h=640
+<g data-at="a1"><picture name="bank" x="120" y="230" width="220" height="200" /><text x="120" y="282" text-anchor="middle" class="ax">Bank</text></g>
+<g data-at="a2"><picture name="drive-in" x="860" y="230" width="230" height="200" /><text x="860" y="282" text-anchor="middle" class="ax">Grizzly Inc.</text></g>
+<road y="140" from="250" to="730" data-at="a2" />
+<g data-at="a4"><text x="1040" y="120" font-weight="500" hl="a4b=yellow">It owes the bank</text><text x="1040" y="176">Debt basis: $0</text></g>
+<g data-at="b1"><picture name="bank" x="120" y="560" width="220" height="200" /><text x="120" y="612" text-anchor="middle" class="ax">Bank</text></g>
+<g data-at="b2"><picture name="roger" x="490" y="560" width="220" height="210" /><text x="490" y="612" text-anchor="middle" class="ax">Roger</text></g>
+<g data-at="b3"><picture name="drive-in" x="860" y="560" width="230" height="200" /><text x="860" y="612" text-anchor="middle" class="ax">Grizzly Inc.</text></g>
+<road y="470" from="250" to="370" class="green" data-at="b2" />
+<road y="470" from="610" to="730" class="green" data-at="b3" />
+<g data-at="b4"><text x="1040" y="450" font-weight="500" hl="b4b">It owes Roger</text><text x="1040" y="506" ring="b5">$40,000</text></g>
+--- @why
+# Basis is what Roger __@ti3 has put in__
+cards h=270
+- @y1 ![signing] He guarantees the loan ;; A promise. He has spent __@y1b=yellow* $0__ so far.
+- @y2 ![offer] He lends the money ;; He has __@y2b* $40,000__ of his own in it.
 ```
 
-[loan] Look at the whole loan. [w1] $15,000 is still her basis. [w2] $5,000, a quarter of it, is what she already deducted. So a quarter of every dollar that comes back is a gain. [pay] Koala pays $8,000. [w3] $6,000 is her own basis coming back, and it isn't taxed. [w4] $2,000 is a gain. Her basis goes down by $6,000, to $9,000, and Koala still owes her $12,000. If you check, a quarter of that is still a gain. [wrong] If you got something else, look here. [x1] Zero means that you gave her the basis back first. It seems fair, since $8,000 is less than $15,000. But it comes back a piece at a time, with every payment. [x2] $6,000 has the fraction upside down. [x3] And $8,000 would be right only if she had no basis left.
+[ro] This is Roger. He owns [ti1] a drive-in movie theater, [g0] and it's an S corporation, Grizzly Inc. [g1] Roger has [g1b] all of the stock. He opens it every summer, and people watch from their cars. [tor] But the old screen [ti4] is torn, [g2] and a new one costs [g2b] $40,000. [g3] A bank is ready to lend the money. [g4] So [g3b] who should borrow it, Grizzly or Roger? It sounds like a detail, but it changes his basis. [two] To see why, ask one thing: [ti2] who does the company owe? [a1] Say that the bank lends the money [a2] straight to Grizzly, and Roger guarantees the loan. [a4] Then Grizzly [a4b] owes the bank. It doesn't owe Roger anything, so his debt basis is zero. [b1] Now turn it around. The bank lends the money to [b2] Roger, and he lends it [b3] to Grizzly. [b4] Now Grizzly [b4b] owes Roger, and his debt basis is [b5] $40,000. It's the same bank and the same money, but now the debt is to him. [why] And there's a reason for that. Basis measures what Roger [ti3] has put in. [y1] A guarantee is only a promise. He may have to pay one day, but so far he has spent [y1b] nothing. [y2] When he lends the money, he really has [y2b] $40,000 of his own in the company. If it fails, that's gone.
 
-## A note, or a handshake (note)
+## Loans that look alike (lend)
 
 ```screen
-# The paper decides what kind of gain
-svg h=520
-<g data-at="p1" data-fx="fade"><rect x="0" y="0" width="770" height="350" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /></g>
-<g data-at="p2" data-fx="fade"><rect x="910" y="0" width="770" height="350" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /></g>
-<g style="font-family:'Source Serif 4',serif">
-<g data-at="p1"><text x="48" y="80" font-weight="500">Promissory note</text><path class="gr" d="M48 116H722" /><text x="48" y="190">Koala Inc. will pay Ruby</text><text x="722" y="190" text-anchor="end" font-weight="500">$20,000</text><text class="ax" x="48" y="284">Signed</text><text x="190" y="284" font-style="italic">Ruby, for Koala Inc.</text></g>
-<g data-at="p2"><text x="958" y="80" font-weight="500">Bank transfer</text><path class="gr" d="M958 116H1632" /><text x="958" y="190">From Ruby to Koala Inc.</text><text x="1632" y="190" text-anchor="end" font-weight="500">$20,000</text><text class="ax" x="958" y="284">Memo</text><text x="1100" y="284" font-style="italic">None</text></g>
-</g>
-<g data-at="p1b"><text x="0" y="444" font-weight="500">Capital gain</text><text class="ax" x="0" y="492">There is a written note</text></g>
-<g data-at="p2b"><text x="910" y="444" font-weight="500">Ordinary income</text><text class="ax" x="910" y="492">It is an open account</text></g>
+# Which loans __@ti1 give Roger basis__?
+table Who lends the money to Grizzly Inc.? | Debt basis?
+- @s1 Roger, from his savings | __@s1b* Yes__
+- @s2 Roger, with money that he borrowed | __@s2b* Yes__
+- @s3 Roger's brother | __@s3b=yellow* No__
+- @s4 Another company that Roger owns | __@s4b=yellow* No__
+- @s5 A bank, with Roger's guarantee | __@s5b=yellow* No__, until he pays
+--- @pay
+# He guarantees a loan, and then __@ti2 has to pay__
+[left 38]
+image check 1:1 w=470
+[right]
+big @p1 Grizzly Inc. misses its payments, // and Roger pays the bank __@p1b $15,000__
+list plain
+- @p2 Now Grizzly Inc. __@p2b owes him $15,000__
+- @p3 So __@p3b* that much__ is debt basis
+- @p4 What the bank is still owed // adds __@p4b=yellow nothing__
+--- @par
+# A partner __@ti3 gets more__ from a bank loan
+cards h=250
+- @h1 ![partners] A partner with half ;; Of a $60,000 bank loan, // __@h1b* $30,000__ is basis
+- @h2 ![shareholders] A shareholder with half ;; Of a $60,000 bank loan, // __@h2b=yellow* $0__ is basis
 ```
 
-There's one more question. What kind of gain is it? That depends on the paper. [p1] Ruby's loan has a written note, [p1b] so her gain is a capital gain. [p2] But lots of owners just move money over when the company needs it, and nobody writes a note. That's called an open account. [p2b] The gain is the same amount, but it's ordinary income. So look for the words written note, or open account. If a question tells you which, it's telling you for a reason.
+So [ti1] which loans count? [s1] Roger lends his savings: [s1b] yes. [s2] Roger borrows the money himself, and lends it: also [s2b] yes. [s3] His brother lends it: [s3b] no, because then Grizzly owes the brother. [s4] Another company that Roger owns lends it: still [s4b] no, because it owes that company. [s5] And a bank lends it, with his guarantee: [s5b] no, unless he really has to pay. [pay] And [ti2] that can happen. [p1] Say that Grizzly misses its payments, and Roger pays the bank [p1b] $15,000 of his own money. [p2] Now Grizzly [p2b] owes him $15,000, [p3] so [p3b] that much is debt basis. [p4] The part that's still owed to the bank adds [p4b] nothing. [par] All of this is stricter than for a partnership, and the exam loves the difference. [h1] A partner with half of the business gets basis for a share of [ti3] the bank's loan, here [h1b] $30,000. [h2] A shareholder with half gets [h2b] nothing.
 
-## All of it on one screen (recap)
+## How a loss uses it up (loss)
 
 ```screen
-# Lending to your own S corporation
+# 2026 is __@ti1 a rainy summer__
+[left 38]
+image rainy-lot 1:1 w=500
+[right]
+table January 1, 2026 |
+- @l1 Roger's stock basis | ((@l1b=black $10,000))
+- @l2 His loan to Grizzly Inc. | ((@l2b=black 40,000))
+- (total) @l3 The most that he can deduct | ((@l3b $50,000))
+text @l4 The year's loss: __@l4b=yellow $20,000__
+--- @eat
+# The loss takes __@ti2* the stock basis first__
+columns h=460 $
+- (legend) gray Stock basis
+- (legend) green Debt basis
+- @c1 Before the loss | 10000 | 40000
+- @c2 After the loss | ((@c3=black 0)) | ((@c4 30000))
+text @c5 He deducts __@c5b* all $20,000__
+--- @big
+# What if the loss were __@ti3 $58,000__?
+stack max=58000 The loss: $58,000
+- @e1 gray 10000 __@e1b $10,000__ ;; Stock basis
+- @e2 green 40000 __@e2b $40,000__ ;; Debt basis
+- @e3 (hatch) 8000 __@e3b $8,000__ ;; Waits
+text @e4 With only a guarantee, he could deduct __@e4b=yellow* $10,000__
+--- @csh
+# And what if he also __@ti4 took out cash__?
+[left 34]
+image cash 1:1 w=430
+[right]
+table $58,000 loss, $6,000 of cash |
+- @w1 Roger's stock basis | $10,000
+- @w2 __@w2b Cash comes first__, tax free | ((@w2c (6,000)))
+- @w3 His debt basis | ((@w3b=black 40,000))
+- (total) @w4 The most that he can deduct | ((@w4b $44,000))
+text @w5 So __@w5b=yellow* $14,000__ of the loss waits, not $8,000
+```
+
+So say that Roger lends Grizzly the $40,000 himself. Then comes [ti1] a rainy summer, and nobody wants to watch a movie in the rain. [l1] His stock basis is [l1b] $10,000, [l2] and his debt basis is [l2b] $40,000. [l3] So the most that he can deduct is [l3b] $50,000. [l4] The loss is [l4b] $20,000. Which basis does it use? [eat] It takes [ti2] the stock basis first. [c1] Before the loss, there's $10,000 in the stock, and $40,000 in the loan. [c2] The first $10,000 of the loss takes the stock to [c3] zero. The other $10,000 comes out of the loan, and leaves [c4] $30,000. [c5] He deducts [c5b] all of it. [big] And what if the loss were bigger, say, [ti3] $58,000? [e1] The stock covers [e1b] $10,000, [e2] and the loan covers [e2b] $40,000. [e3] The other [e3b] $8,000 waits, until he has basis again. [e4] And if he'd only guaranteed a bank loan? Then he could deduct just [e4b] $10,000. [csh] Now put cash into the same year. Say that Grizzly also [ti4] paid him $6,000 as the owner. [w1] Start with his stock basis, $10,000. [w2] In stock basis, [w2b] cash comes before losses, so it takes out [w2c] $6,000. [w3] Then add the loan, [w3b] $40,000. [w4] Now he can deduct only [w4b] $44,000, [w5] and [w5b] $14,000 of the loss has to wait.
+
+## How income puts it back (back)
+
+```screen
+# 2027 is __@ti1 a warm, dry summer__
+[left 38]
+image full-lot 1:1 w=500
+[right]
+big @i1 Grizzly Inc. earns __@i1b $14,000__
+list plain
+- @i2 Roger takes out no cash
+- @i3 His stock is at __@i3b $0__, // and his loan is at __@i3c $30,000__
+- @i4 __@i4b Which one__ gets the income?
+--- @res
+# Income fills __@ti2* the loan first__
+columns h=460 $
+- (legend) gray Stock basis
+- (legend) green Debt basis
+- @r1 Start of 2027 | 0 | 30000
+- @r2 End of 2027 | ((@r5=black 4000)) | ((@r3 40000))
+text @r4 The loan stops at __@r4b* the $40,000 that he is owed__
+--- @mix
+# Going down and going up are __@ti3 opposites__
+table | First | Then
+- @x1 A loss goes down through | __@x1b The stock__ | __@x1c The loan__
+- @x2 Income goes up through | __@x2b The loan__ | __@x2c The stock__
+text @x3 Mixed up, you get __@x3b=yellow* $14,000 in the stock__, // and a loan that is __@x4=yellow* stuck at $30,000__
+```
+
+2027 is [ti1] a warm, dry summer, and the lot is full. [i1] Grizzly earns [i1b] $14,000, [i2] and Roger takes out no cash. [i3] After that $20,000 loss, his stock is at [i3b] zero, and his loan is at [i3c] $30,000. [i4] So [i4b] which one gets the income? A loss takes the stock first. Income goes the other way. [res] It fills [ti2] the loan first. [r1] We start with zero and $30,000. [r2] The first $10,000 takes the loan back to [r3] $40,000. [r4] It stops there, because that's [r4b] all that he's owed. The other $4,000 goes [r5] to his stock. Tax-exempt income counts for this, too. [mix] So the two directions are [ti3] opposites. [x1] A loss goes down through [x1b] the stock, and then [x1c] the loan. [x2] Income goes back up through [x2b] the loan, and then [x2c] the stock. [x3] If you mix them up, you'll put [x3b] $14,000 in his stock, and leave the loan [x4] at $30,000. That matters, as we're about to see.
+
+## Cash looks only at the stock (cash)
+
+```screen
+# Does debt basis make __@ti1 cash tax free__? __@ti2=yellow* No.__
+stack max=6000 In 2028, Grizzly Inc. breaks even, and pays Roger __@d0 $6,000__
+- @d1 gray 4000 __@d1b $4,000__ ;; Tax free: his stock basis
+- @d2 dark 2000 __@d2b $2,000__ ;; Capital gain
+text @d7 Grizzly Inc. was __@d8* never a C corporation__
+--- @wh
+# So __@ti3 which basis__ do you use?
+table The question | Stock basis | Debt basis
+- @d5 How much loss can he deduct? | __@d5b Counts__ | __@d5c* Counts__
+- @d6 How much cash is tax free? | __@d6b Counts__ | __@d6c=yellow* Does not count__
+text @d3 Roger's loan still has __@d3b $40,000__ of basis
+```
+
+Now, does debt basis also make a distribution [ti1] tax free? [ti2] No. In 2028, Grizzly breaks even, and it pays Roger [d0] $6,000 as the owner. [d1] His stock basis is $4,000, so [d1b] $4,000 is tax free. [d2] The other [d2b] $2,000 is a capital gain. [d7] That's the rule for a corporation like this one, which was [d8] never a C corporation. [wh] So before you use a number, ask [ti3] which basis the question is about. [d5] For a loss, [d5b] the stock counts, [d5c] and so does the loan. [d6] For cash, [d6b] only the stock counts, [d6c] and the loan doesn't. [d3] Roger's loan still has [d3b] $40,000 of basis, and the $6,000 of cash never touches it.
+
+## A loan that is paid back too soon (early)
+
+```screen
+# What if Roger __@ti1 gets paid back early__?
+[left 38]
+image wallet 1:1 w=460
+[right]
+big @go Go back to the end of 2026
+list plain
+- @fa In 2027, Grizzly Inc. __@fab only breaks even__
+- @f4 But it pays back __@f4b $12,000__ of the loan
+- @fb It is his own money. __@fbb* Is it tax free?__
+--- @tab
+# He deducted __@tj part of this loan__ already
+[left 38]
+image loan 1:1 w=460
+[right]
+table The loan at the end of 2026 |
+- @f1 What Grizzly Inc. owes him | ((@f1b=black $40,000))
+- @f2 His basis in the loan | ((@f2b (30,000)))
+- (total) @f3 What he deducted already | ((@f3b $10,000))
+--- @spl
+# __@ti2* A quarter__ of each payment is a gain
+stack max=40000 The loan: $40,000
+- @j1 gray 30000 __@j1b $30,000__ ;; His basis
+- @j2 (hatch) 10000 __@j2b $10,000__ ;; Deducted already: __@j2c a quarter__
+stack max=40000 The payment: $12,000
+- @j3 gray 9000 __@j3b $9,000__ ;; Tax free
+- @j4 dark 3000 __@j4b $3,000__ ;; Gain
+--- @lft
+# What is __@tl left of the loan__?
+table Roger's loan | Grizzly Inc. owes | Roger's basis
+- @q3 At the end of 2026 | $40,000 | $30,000
+- @q4 The payment | ((@q4b=black (12,000))) | ((@q4c=black (9,000)))
+- (total) @q5 What is left | ((@q5b $28,000)) | ((@q5c $21,000))
+text @q6 The other $7,000 is __@q6b* still a quarter__
+--- @var
+# It depends on __@ti3 the basis on that day__
+[left 36]
+image calendar 1:1 w=440
+[right]
+table Grizzly Inc. pays back $12,000 | Gain
+- @k1 His basis is $30,000 | ((@k1b=black $3,000))
+- @k2 His basis is $0 | ((@k2b=black $12,000))
+- @k3 Income filled it up first | ((@k3b $0))
+--- @pap
+# What kind of gain? __@ti4 Look for a note.__
+cards h=250
+- @o1 ![contract] A written note ;; __@o1b* Capital gain__
+- @o2 ![ledger] No note, // only a line in the books ;; __@o2b=yellow* Ordinary income__
+```
+
+There's one more trap. What if Grizzly [ti1] pays the loan back early, before income has restored the basis? [go] Go back to the end of 2026, right after the $20,000 loss. [fa] This time, 2027 is no better. Grizzly [fab] only breaks even. [f4] But it pays back [f4b] $12,000 of the loan. [fb] It's his own money, so [fbb] is it tax free? [tab] Not all of it, because he already deducted [tj] part of this loan. [f1] Grizzly owes him [f1b] $40,000, [f2] and his basis in the loan is [f2b] $30,000. [f3] The other [f3b] $10,000 is what the loss took. [spl] Draw it. [j1] He has [j1b] $30,000 of basis in this loan. [j2] He already deducted [j2b] $10,000, and that's [j2c] a quarter of it. So [ti2] a quarter of every payment is a gain. [j3] Of the $12,000, [j3b] $9,000 is tax free, [j4] and [j4b] $3,000 is taxed. [lft] So what's [tl] left? [q3] We had $40,000, with $30,000 of basis. [q4] The payment takes [q4b] $12,000 off the debt, but only [q4c] $9,000 off his basis. [q5] Now Grizzly owes him [q5b] $28,000, and his basis is [q5c] $21,000. [q6] The other $7,000 is [q6b] still a quarter, so the next payment works the same way, unless income fills up the loan first. [var] It all depends on [ti3] his basis at that point. [k1] With $30,000, the gain is [k1b] $3,000. [k2] If losses had taken his basis to zero, [k2b] all $12,000 would be a gain. [k3] And if a good year had filled the loan up first, there'd be [k3b] no gain at all. So it can pay to wait. [pap] And [ti4] what kind of gain is it? [o1] If the loan is on a written note, it's [o1b] a capital gain. [o2] If there's no note, only a line in the books, it's [o2b] ordinary income.
+
+## When the S election ends (ends)
+
+```screen
+# A waiting loss gets __@ti1 one last chance__
+[left 38]
+image hourglass 1:1 w=440
+[right]
+big @n1 Grizzly Inc. stops being // an S corporation
+list plain
+- @n2 Roger's $8,000 loss __@n2b still waits__
+- @n3 He usually has __@n3b* about a year__ // to get more basis
+- @n4 And now only __@n4b=yellow* stock basis__ counts
+--- @fix
+# So this time, __@ti2 a loan does not help__
+table What Roger does with $8,000 | Loss that he can deduct
+- @u1 Lends it to Grizzly Inc. | ((@u1b=black $0))
+- @u2 Puts it into his stock | ((@u2b $8,000))
+```
+
+Last, the deadline. Take the big loss, the one that left $8,000 waiting. [n1] And say that Grizzly stops being an S corporation, [n2] while that loss [n2b] still waits. Then it gets [ti1] one last chance. [n3] Roger usually has [n3b] about a year to get more basis. That's called the post-termination transition period. [n4] But in that time, only [n4b] stock basis counts. [fix] So now [ti2] a loan doesn't help. [u1] If he lends Grizzly another $8,000, he can deduct [u1b] nothing. [u2] If he puts the $8,000 into his stock, he can deduct [u2b] all of it.
+
+## The whole thing on one screen (recap)
+
+```screen
+# Debt basis on one screen
 recap
-- @r1 Who does the company owe? | @r1b Only you count
-- @r2 A loss | @r2b Stock first, then the loan
-- @r3 Income after that | @r3b The loan first, then stock
-- @r4 Paid back with basis missing | @r4b Part of each dollar is a gain
+- @z1 :hand-coins: The company owes you | It is __@z1b* debt basis__
+- @z2 :signature: You guarantee the bank's loan | Nothing, __@z2b=yellow* until you pay__
+- @z3 :trending-down: A loss | Takes __@z3b* the stock first__
+- @z4 :trending-up: Income | Fills __@z4b* the loan first__
+- @z5 :banknote: A distribution | Looks __@z5b=yellow* only at the stock__
+- @z6 :undo-2: A loan that is paid back early | Partly __@z6b=yellow* a gain__
 ```
 
-Let's put it together. [r1] Ask who the company owes. [r1b] It has to be you, and a guarantee isn't enough. [r2] A loss uses up the stock first, [r2b] and then the loan, and what's left has to wait. [r3] Later income goes back in reverse. [r3b] It fills the loan first. [r4] And if you're paid back before it's full, [r4b] part of every dollar is a gain. It's capital with a note, and ordinary without one.
-
-## Your turn (question)
-
-Now you try one from the book. Nora has put money into her company, Kodiak, over the years. Some of her basis in it is gone, and Kodiak pays her back half. There are two things to get right, the amount and the kind. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# 60% of what she lent is gone
-[left 48]
-table Nora's advances
-- @a Lent | $10,000
-- @b Basis left | 4,000
-- @c Deducted already | 6,000
-- @d Paid back | 5,000
-- (total) @e 60% of $5,000 | $3,000
-[right]
-answers
-- @x1 $1,000 of ordinary income ;; Takes the basis back first
-- @x2 $2,000 of ordinary income ;; Uses the 40%, not the 60%
-- @x3 $3,000 of capital gain ;; Needs a written note
-- @ok $3,000 of ordinary income
-```
-
-[a] Nora lent $10,000, [b] and she has $4,000 of basis left. [c] So $6,000 is gone, and that's 60%. [d] Kodiak pays back $5,000, [e] and 60% of that is $3,000. [ok] There's no written note, so it's ordinary income. Those two together make the answer. [x1] $1,000 gives her the whole $4,000 of basis back first. [x2] $2,000 has the fraction upside down. It's the part that isn't a gain. [x3] And $3,000 of capital gain has the right amount. But the question says open account, with no written note, so it's the wrong kind.
+Here it is on one screen. [z1] If the company owes you, you have [z1b] debt basis. [z2] If you guarantee the bank's loan, you have nothing [z2b] until you pay. [z3] A loss takes [z3b] the stock first, and then the loan. [z4] Income fills [z4b] the loan first, and then the stock. [z5] A distribution looks [z5b] only at the stock. [z6] And a loan that's paid back early is partly [z6b] a gain.
 
 ## Where to go next (outro)
 
-So when you see a loan, ask who the company owes. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on stock and debt basis together. [next] In the next video, we'll meet a company that used to be a C corporation. When it pays out cash, there can be a dividend hiding inside. [date] See you there.
+So when a question mentions a loan, don't look at who signed. Look at who's owed. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, an S corporation used to be a C corporation, and it pays cash to its owner. We'll see why some of that cash is tax free, and some of it is a dividend. [date] See you there.

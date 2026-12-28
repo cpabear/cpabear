@@ -128,12 +128,14 @@ def send(videos, only, count):
 
 
 def collect():
-    waiting = json.loads(BATCHES.read_text()) if BATCHES.exists() else []
-    videos = set()
-    for name in list(waiting):
-        while (batch := json.loads(api("GET", f"/batches/{name}")))["status"] not in ("completed", "failed", "expired", "cancelled"):
-            print(name, batch["status"], batch.get("request_counts"), flush=True)
+    """Take in every batch that is done. When none is, wait for the first: one that hangs must not hold up the rest."""
+    videos, done = set(), []
+    while (waiting := json.loads(BATCHES.read_text()) if BATCHES.exists() else []) and not done:
+        done = [(name, batch) for name in waiting if (batch := json.loads(api("GET", f"/batches/{name}")))["status"] in ("completed", "failed", "expired", "cancelled")]
+        if not done:
+            print("waiting for", len(waiting), "batches", flush=True)
             time.sleep(20)
+    for name, batch in done:
         if name not in json.loads(BATCHES.read_text()):
             continue  # another collect, started earlier, has its pictures
         print(name, batch["status"], batch.get("request_counts"), batch.get("errors") or "")
@@ -162,6 +164,7 @@ def collect():
         BATCHES.write_text(json.dumps([other for other in json.loads(BATCHES.read_text()) if other != name]))  # one sent meanwhile stays on the list
     for video in sorted(videos):
         sheet(video)
+    print(len(json.loads(BATCHES.read_text())) if BATCHES.exists() else 0, "batches are still being made")
 
 
 def sheet(video):
