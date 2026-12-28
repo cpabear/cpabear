@@ -53,14 +53,14 @@
       for (let at = t + 0.5, out = true; at < until; at += 1.1, out = !out) tl.fromTo(el.querySelector("path"), { y: out ? 0 : 6 }, { y: out ? 6 : 0, duration: 1.1, ease: "sine.inOut", immediateRender: false }, at);
     },
     fall: (el, t) => { for (let at = t; at < Number(el.closest(".board").dataset.endAt); at += 3.4) tl.fromTo(el.firstElementChild, { y: 0 }, { y: Number(el.dataset.run), duration: 2.6, ease: "sine.inOut", immediateRender: false }, at); }, // a light that goes on down a line
-    // Scissors go down between two pictures, and back out. The picture before them turns gray: that business has left. After that, a snip now and then.
+    // Scissors go down between two pictures, and back out. The picture before them turns gray and a little lighter, and its logo gray: that business has left. After that, a snip now and then.
     cut: (el, t) => {
-      const rides = el.querySelector(".rides"), blades = rides.firstElementChild, line = el.querySelector(".dashes.on"), gone = el.previousElementSibling.querySelector(".pic"), until = Number(el.closest(".board").dataset.endAt), DOWN = 1.1;
+      const rides = el.querySelector(".rides"), blades = rides.firstElementChild, line = el.querySelector(".dashes.on"), gone = el.previousElementSibling.querySelectorAll(".pic, .company"), GONE = 0.7, until = Number(el.closest(".board").dataset.endAt), DOWN = 1.1;
       const snip = (at, to, d) => tl.fromTo(blades, { scaleX: 1 }, { scaleX: to, duration: d, ease: "sine.inOut", immediateRender: false }, at).fromTo(blades, { scaleX: to }, { scaleX: 1, duration: d, ease: "sine.inOut", immediateRender: false }, at + d);
       tl.fromTo(line, { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: DOWN, ease: "sine.inOut" }, t);
       tl.fromTo(rides, { yPercent: 0 }, { yPercent: 86, duration: DOWN, ease: "sine.inOut" }, t).to(rides, { yPercent: 0, duration: 0.7, ease: "power2.inOut" }, t + DOWN + 0.1);
       for (let i = 0; i < 4; i++) snip(t + (i * DOWN) / 4, 0.7, DOWN / 8);
-      tl.fromTo(gone, { filter: "grayscale(0)" }, { filter: "grayscale(1)", duration: 0.6, ease: "none" }, t + DOWN - 0.2);
+      for (const part of gone) tl.fromTo(part, { filter: "grayscale(0) opacity(1)" }, { filter: `grayscale(1) opacity(${part.matches(".pic") ? GONE : 1})`, duration: 0.6, ease: "none" }, t + DOWN - 0.2);
       for (let at = t + DOWN + 3; at < until - 0.8; at += 3.6) snip(at, 0.82, 0.3);
     },
     ink: (el, t) => tl.to(el, { [el instanceof SVGElement ? "fill" : "color"]: INK, duration: 0.3 }, t), // in an svg, on a tspan around the words
