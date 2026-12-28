@@ -23,6 +23,8 @@ PP&E is recorded at the **total cost to acquire the asset and prepare it for its
 | Asset retirement obligations (AROs) | Present value (PV) of legally required future removal or restoration costs (debit the asset, credit a liability) |
 | Interest during construction | Capitalized for qualifying assets (see below) |
 
+WorldCom, a large long-distance phone company, broke this rule on a grand scale. In June 2002, it announced that it had moved about \$3.9 billion of fees out of expense and into capital assets in 2001 and early 2002. The fees paid other phone companies for the use of their networks. Using a network for a month buys nothing that lasts beyond the month, so they were expenses, and without the transfers WorldCom would have reported a loss for 2001 rather than a profit ([announcement](https://www.sec.gov/Archives/edgar/data/0000723527/000091205702025338/a2083227zex-99_1.txt)).
+
 <MultipleChoice id="MCQ-FAR-00232">
 
 On March 1, Year 2, Polar Co. bought a machine for its factory. The following costs relate to the machine:
@@ -55,6 +57,32 @@ The machine is recorded at every cost necessary to acquire it and prepare it for
 ### Land and Land Improvements {/* #land-and-land-improvements */}
 
 Land is recorded at all costs to acquire it and prepare it for use: the purchase price, closing costs (title search, legal fees, recording fees), any liens or back taxes the buyer assumes, permanent improvements such as grading and draining, and the cost of demolishing old structures, net of any salvage proceeds.
+
+Polar Co. buys a site for \$300,000. It also pays \$5,000 of title and legal fees, \$8,000 of property taxes that the seller owed, \$20,000 to tear down an old building, and \$10,000 to grade and drain the site, and it sells the building's scrap for \$3,000. The land goes on its books at \$340,000.
+
+```drawing
+# The land takes every cost of getting it ready
+text: The cost of Polar Co.'s land, in thousands of dollars. The price of $300, plus $5 of title and legal fees, $8 of the seller's back taxes, and $20 to tear down the old building, less $3 from the scrap, plus $10 for grading and draining, comes to $340.
+slide: far/5.1/land
+bridge h=430 min=280 $
+- (start) Price | 300
+- Title and // legal fees | +5
+- Seller's // back taxes | +8
+- Tearing // down | +20
+- Scrap sold | -3
+- Grading, // draining | +10
+- (total) Land | 340
+small In thousands of dollars. The columns start at $280.
+[phone]
+table Cost of the land | In thousands
+- Price | $300
+- Title and legal fees | 5
+- Seller's back taxes | 8
+- Tearing down | 20
+- Scrap sold | (3)
+- Grading, draining | 10
+- (total) Land | $340
+```
 
 **Land improvements**, such as parking lots, fences, lighting, and irrigation systems, are recorded in a separate account and **are** depreciated, because they wear out:
 
@@ -193,6 +221,20 @@ Kodiak Partners begins constructing a warehouse on January 1. Expenditures durin
 | Oct 1 | \$100,000 | 3/12 | 0.25 | \$25,000 |
 | **WAAE** | | | | **\$375,000** |
 
+```drawing
+# Later payments count for fewer months
+text: A timeline of the year. The $200,000 paid on January 1 is outstanding for 12 months, the $300,000 paid on July 1 for 6 months, and the $100,000 paid on October 1 for 3 months.
+slide: far/5.2/average
+timeline 0..12 pad=70
+- span row=3 gray 0..12 $200,000 for 12 months
+- span row=2 gray 6..12 $300,000 for 6 months
+- span row=1 gray 9..12 $100,000, 3 months
+- 0 January 1
+- 6 July 1
+- 9 October 1
+- 12 December 31
+```
+
 Kodiak has a 10% construction loan of \$250,000 and \$1,000,000 of other debt at a weighted-average rate of 8%. WAAE exceeds the construction loan by \$125,000, so the 8% rate applies to that excess:
 
 $$
@@ -244,6 +286,22 @@ Interest is capitalized on qualifying assets: assets a company builds for its ow
 #### When Capitalization Begins and Ends {/* #when-capitalization-begins-and-ends */}
 
 Interest is capitalized only during the **capitalization period**. It begins when three conditions are all present: expenditures for the asset have been made, activities to get the asset ready for its intended use are in progress, and interest cost is being incurred. It ends when the asset is **substantially complete and ready for its intended use**, even if the company starts using it later. If the company deliberately suspends substantially all work, capitalization stops until work resumes. Brief interruptions, interruptions imposed by outside parties, and delays that are part of the construction process do not stop it.
+
+Polar Co. starts to build a warehouse on January 1. It is ready to use on October 31, and Polar moves in on December 1. The interest from January through October goes into the warehouse, and the interest for November and December is expensed.
+
+```drawing
+# Capitalization stops when the asset is ready
+text: A timeline of the year. Interest goes into the warehouse from January 1, when work starts, to October 31, when it is ready to use. After that it is an expense, even though Polar moves in on December 1.
+slide: far/5.2/period/2
+timeline 0..12 pad=30
+- 0 January 1 ;; Work starts
+- 10 October 31 ;; Ready to use
+- 11 ^ December 1 ;; Moves in
+- span green 0..10 Into the warehouse
+- span gray 10..12 Expense
+```
+
+Boyd Gaming, which runs casinos, shows what happens when the work stops. On August 1, 2008, it suspended work on Echelon, a resort that it was building in Las Vegas. Its policy follows the rule: when substantially all of the construction is suspended, "capitalization of interest will cease until such activities are resumed" ([Form 10-K for 2008](https://www.sec.gov/Archives/edgar/data/0000906553/000119312509042674/d10k.htm)). With most of its building stopped, the interest it capitalized fell from \$37.7 million in 2008 to \$0.4 million in 2009 ([Form 10-K for 2010](https://www.sec.gov/Archives/edgar/data/0000906553/000144530511000424/byd10k2010.htm)).
 
 Two more limits catch candidates. First, a company often invests the unspent proceeds of a construction loan until it needs the cash. Under U.S. GAAP, the interest it earns is generally **not** subtracted from the interest capitalized; it is reported as investment income. If Grizzly's avoidable interest is \$110,000 and it earns \$30,000 on unspent loan proceeds, it capitalizes \$110,000, not \$80,000. Second, land qualifies only while it is being developed. When land is being prepared for a building, the interest on the land expenditures becomes part of the cost of the building, the asset the development produces, not of the land.
 
@@ -300,6 +358,17 @@ Dr. Discount on notes payable[cl]     14,266
 ```
 
 Bear depreciates the \$105,734 cost, and the \$14,266 discount becomes interest expense over the two years, \$6,859 of it in the first year (8% × \$85,734).
+
+```drawing
+# Part of the $120,000 is interest
+text: The $120,000 that Bear Co. pays, in three parts. $20,000 today and $85,734, what the note is worth today, make the $105,734 cost of the equipment. The other $14,266 is interest.
+slide: far/5.1/noprice/4
+stack max=120000 What Bear Co. pays: $120,000
+- gray 20000 $20,000 ;; Today
+- green 85734 $85,734 ;; What the note is worth today
+- (hatch) 14266 $14,266 ;; Interest
+eq $20,000 + $85,734 | = $105,734, the equipment's cost
+```
 
 <MultipleChoice id="MCQ-FAR-00240">
 
@@ -434,6 +503,21 @@ Panda Industries purchases equipment for \$100,000 with a \$10,000 salvage value
 
 SYD uses a denominator of 15 (5 × 6 ÷ 2), so Year 1 is 5/15 of \$90,000. DDB uses a 40% rate (2 × 1/5) applied to beginning book value: \$100,000 in Year 1, \$60,000 in Year 2, and so on. Book value at the start of Year 5 is \$12,960, so Year 5 DDB depreciation is limited to \$2,960, which brings book value down to the \$10,000 salvage value and no lower. Every method depreciates the same \$90,000 in total; only the timing differs.
 
+```drawing
+# Two ways down to the same $10,000
+text: A line chart of the equipment's book value, in thousands of dollars, from $100 when it is bought to $10 at the end of Year 5. Straight-line falls by $18 each year. Double-declining-balance falls to $60 after one year and $36 after two, then more and more slowly.
+slide: far/5.3/compare
+chart h=500 x=0..5 y=0..100:20 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5"
+- line dark 0,100 1,82 2,64 3,46 4,28 5,10 at=2.2,76 ;; Straight-line
+- line green 0,100 1,60 2,36 3,21.6 4,12.96 5,10 at=0.35,28 ;; Double-declining-balance
+small Book value, in thousands of dollars
+[phone]
+chart h=620 x=0..5 y=0..100:20 $ xt="0 Bought, 2 Year 2, 4 Year 4"
+- line dark 0,100 1,82 2,64 3,46 4,28 5,10 at=2.2,80 ;; Straight-line
+- line green 0,100 1,60 2,36 3,21.6 4,12.96 5,10 at=0.15,7 ;; Double-declining-balance
+small Book value, in thousands of dollars
+```
+
 Assets are rarely bought on January 1. When one is placed in service during the year, the usual approach is to depreciate it to the nearest month: the first year gets a full year's charge times the fraction of the year the asset was in service. Under the declining balance method, every later year then applies the rate to the book value at the start of that year, just as before. If Panda had bought the equipment on July 1, Year 1, DDB depreciation would be \$20,000 for Year 1 (\$100,000 × 40% × 6/12) and \$32,000 for Year 2 ((\$100,000 - \$20,000) × 40%).
 
 <MultipleChoice id="MCQ-FAR-00243">
@@ -552,7 +636,25 @@ Dr. Impairment loss[lo]          300,000
     Cr. Accumulated depreciation[ca] 300,000
 ```
 
+```drawing
+# Cash flows decide whether, and fair value how much
+text: Three columns for Cub's ride. Its carrying amount is $800,000. Its undiscounted cash flows, $600,000, are lower, so it is impaired. Its fair value is $500,000, so the loss is $300,000.
+slide: far/5.4/step2/2
+columns h=400 $
+- gray Carrying amount | 800000
+- gray Undiscounted cash flows | 600000
+- green Fair value | 500000
+[phone]
+columns h=400 $
+- gray Carrying amount | 800000
+- gray Cash flows | 600000
+- green Fair value | 500000
+small The cash flows are undiscounted
+```
+
 The \$500,000 carrying amount becomes the asset's new cost basis, and depreciation continues over the remaining useful life. For assets held for use, impairment losses are **never reversed** under U.S. GAAP, even if fair value later recovers.
+
+Kroger went through the same steps in 2025, when it decided to close three automated warehouses for online grocery orders and to cancel a fourth. Each warehouse was its own asset group. For each, the carrying amount was more than all the cash that Kroger expected from using and selling the assets, so it wrote the assets down to fair value. Its impairment and related charges came to \$2.5 billion, including a payment of about \$350 million to its partner to end their arrangement ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/R28.htm)).
 
 <MultipleChoice id="MCQ-FAR-00246">
 
@@ -638,6 +740,20 @@ An asset (or group of assets) that a company plans to sell is classified as **he
 
 If any criterion is not met, the asset continues to be classified as held for use, depreciated, and tested for impairment under the held-for-use model.
 
+```drawing
+# Held for sale: all six must be true
+text: The six criteria. The plan is approved by management, the asset is ready to sell now, the company is looking for a buyer, a sale is likely within a year, the asset is offered at a fair price, and the plan is not likely to change.
+slide: far/5.5/six/2
+cards h=180
+- ![plan] Approved by // management
+- ![keys] Ready to sell now
+- ![megaphone] Looking for // a buyer
+cards h=180
+- ![calendar] A likely sale, // within a year
+- ![price-list] Offered at // a fair price
+- ![locked-files] Not likely // to change
+```
+
 An asset held for sale is measured at the **lower of its carrying amount or fair value less costs to sell**, and it is presented separately on the balance sheet. Depreciation stops once the asset is classified as held for sale.
 
 | Feature | Held for Use | Held for Sale |
@@ -655,6 +771,29 @@ Dr. Loss on write-down of asset held for sale[lo] 35,000
 ```
 
 If fair value less costs to sell rises to \$395,000 at year-end, Sloth recognizes a \$20,000 gain. If it rose to \$420,000, the gain would be limited to \$35,000, the loss previously recognized, so the building would never be carried above its \$410,000 carrying amount at the date it was classified as held for sale.
+
+```drawing
+# The gain stops at the old carrying amount
+text: A line chart, in thousands of dollars. On June 30, Sloth's building is written down to $375. By December 31, its fair value less costs to sell is $420, but it goes back up only to $410, its carrying amount before it was held for sale.
+slide: far/5.5/back/2
+chart h=480 x=0..1 y=360..440:20 $ right=275 xt="0 June 30, 1 December 31"
+- line dark 0,375 1,420 at=0.55,388 ;; Fair value less costs to sell
+- dot dark 0,375 at=0.02,366 ;; $375
+- dot dark 1,420 at=1.02,428 ;; $420
+- hline 410 ;; The limit, $410
+- dot green 1,410
+small In thousands of dollars
+[phone]
+chart h=560 x=0..1 y=360..440:20 $ right=275 xt="0 June 30, 1 Dec. 31"
+- line dark 0,375 1,420 at=0.02,433 ;; Fair value less costs to sell
+- dot dark 0,375 at=0.04,366 ;; $375
+- dot dark 1,420 at=1.06,422 ;; $420
+- hline 410 ;; The limit, $410
+- dot green 1,410
+small In thousands of dollars
+```
+
+The loss does not wait for the sale. In December 2023, Hertz decided to sell [about 20,000](https://sec.gov/Archives/edgar/data/47129/000165785324000010/htz-20240111.htm) of its electric cars. It had more of them than customers wanted, and their resale values had fallen. It classified them as held for sale and wrote them down at once by \$245 million, to fair value less costs to sell ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/1657853/000165785324000022/R18.htm)).
 
 <MultipleChoice id="MCQ-FAR-00249">
 
@@ -736,6 +875,18 @@ Dr. Cash[a]                       20,000
 Dr. Accumulated depreciation[ca]  35,000
     Cr. Equipment[a]                  50,000
     Cr. Gain on sale of equipment[g]   5,000
+```
+
+```drawing
+# The gain is measured from book value
+text: Two bars. The equipment's cost of $50,000 is $15,000 of book value and $35,000 of accumulated depreciation. The buyer's $20,000 covers the $15,000 of book value, and the other $5,000 is the gain.
+slide: far/5.5/gone/2
+stack max=50 What it cost: $50,000
+- gray 15 $15,000 ;; Book value
+- (hatch) 35 $35,000 ;; Accumulated depreciation
+stack max=50 What the buyer pays: $20,000
+- gray 15 $15,000 ;; Covers the book value
+- green 5 $5,000 ;; Gain
 ```
 
 A fully depreciated asset that is scrapped with no proceeds produces no gain or loss; the entry simply removes the cost and the accumulated depreciation.

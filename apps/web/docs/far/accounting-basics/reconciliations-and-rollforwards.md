@@ -40,6 +40,35 @@ What makes a rollforward evidence rather than arithmetic is where each part come
 | Accumulated depreciation | Depreciation (depreciation schedule); impairment, if recorded here | Sales and retirements |
 | Accounts payable | Purchases on account (vendor invoices) | Payments (cash disbursements journal); returns and vendor credits |
 
+Cub Co. begins the year with receivables of \$40,000. Its journals and registers show \$120,000 of credit sales, \$105,000 of collections on account, \$3,500 of credit memos, and \$2,000 of approved write-offs. Those sources support an ending balance of \$49,500, whatever Cub's own records say:
+
+```drawing
+# What flowed through Cub Co.'s receivables
+text: A rollforward of Cub Co.'s receivables. They start the year at $40,000, rise by $120,000 of credit sales, and fall by $105,000 of collections, $3,500 of credit memos, and $2,000 of write-offs, to $49,500 at the end.
+slide: far/3.6/roll
+bridge h=420 $
+- (start) January 1 | 40000
+- Credit // sales | +120000
+- Collections | -105000
+- Credit // memos | -3500
+- Write-offs | -2000
+- (total) December 31 | 49500
+[phone]
+svg h=624
+<text x="0" y="32" font-weight="500">January 1</text><text x="816" y="32" text-anchor="end" font-weight="500">$40,000</text>
+<bar x="0" y="48" width="204" class="dark" height="34" />
+<text x="0" y="136">Credit sales</text><text x="816" y="136" text-anchor="end">+$120,000</text>
+<bar x="204" y="152" width="612" class="green" height="34" />
+<text x="0" y="240">Collections</text><text x="816" y="240" text-anchor="end">-$105,000</text>
+<bar x="280" y="256" width="536" class="gray" height="34" />
+<text x="0" y="344">Credit memos</text><text x="816" y="344" text-anchor="end">-$3,500</text>
+<bar x="263" y="360" width="18" class="gray" height="34" />
+<text x="0" y="448">Write-offs</text><text x="816" y="448" text-anchor="end">-$2,000</text>
+<bar x="252" y="464" width="10" class="gray" height="34" />
+<text x="0" y="552" font-weight="500">December 31</text><text x="816" y="552" text-anchor="end" font-weight="500">$49,500</text>
+<bar x="0" y="568" width="252" class="dark" height="34" />
+```
+
 Two cautions. First, a journal total is not always a rollforward line. The cash receipts journal includes cash sales, loan proceeds, and proceeds from selling assets along with collections from customers, and only the collections reduce receivables. Second, solving for a missing amount, such as cash collected as the figure that makes the column foot, is a way to answer an exam question when a fact is withheld. It is not a review procedure. A rollforward that solves for one of its lines agrees with the ledger by construction, so it proves nothing about that line.
 
 <MultipleChoice id="MCQ-FAR-00902">
@@ -91,7 +120,22 @@ Prepare the reconciliation in two halves, the way a bank reconciliation is prepa
 
 Cub Co.'s receivables subledger totals \$50,000, and its general ledger shows \$51,000. A \$1,500 credit memo was entered in the subledger but never posted to the ledger, and a \$500 invoice was keyed into the subledger twice. The corrected ledger is \$49,500 (\$51,000 - \$1,500), and so is the corrected subledger (\$50,000 - \$500). Only the credit memo needs a journal entry; the duplicate invoice is deleted from the subledger.
 
+Both halves arrive at the \$49,500 that Cub's rollforward supports. The errors ran in the same direction, so the two balances looked closer than they were:
+
+```drawing
+# A $1,000 difference was hiding $2,000 of errors
+text: Two bars. Cub Co.'s ledger was too high by $1,500, the credit memo that it missed. Its subledger was too high by $500, the invoice keyed twice. The comparison shows only the $1,000 between them.
+slide: far/3.6/halves/4
+stack max=1500 The ledger was too high by
+- green 1500 $1,500 ;; The credit memo it missed
+stack max=1500 The subledger was too high by
+- green 500 $500 ;; The second copy // of the invoice
+- (hatch) 1000 $1,000 ;; All that the comparison shows
+```
+
 Agreement is not proof. If a transaction is missing from both records, or both put it in the wrong period, the two agree and are both wrong. That is why each reconciliation is paired with evidence from outside the books: the bank statement, the physical count, vendor statements, shipping and receiving records around year-end, and, for payables, a search for unrecorded liabilities.
+
+That evidence has to be real, too. In June 2020, the German payments company Wirecard said that 1.9 billion euros it had counted as cash in bank trust accounts, about a quarter of its assets, most likely did not exist. Its auditor had refused to sign off on its 2019 accounts, and two banks in the Philippines said that documents showing Wirecard's money with them were false ([Reuters report of June 22, 2020, on Al Jazeera's site](https://www.aljazeera.com/economy/2020/6/22/what-2-1bn-wirecard-says-missing-funds-most-likely-do-not-exist)). Cash on the books is a claim, and what proves it is the bank's own record.
 
 <MultipleChoice id="MCQ-FAR-00904">
 
@@ -147,6 +191,26 @@ Once a reconciling item is traced to its source, it falls into one of four kinds
 | The ledger has the item in the wrong period | Timing difference, cutoff wrong | Record the item in the right period | Yes |
 | No explanation yet | Unexplained difference | Investigate until it fits another row; weigh materiality and what it says about controls | Not until explained |
 
+The two timing rows are easy to confuse, because both items cross the balance sheet date. What matters is when the ledger has the item. Say that Polar Co. mails a check on December 29 that the bank pays on January 5, and ships goods FOB shipping point on December 30 but records the sale on January 4:
+
+```drawing
+# Both cross year-end, and only one is an error
+text: Two timelines across December 31. The ledger records the check on December 29, when it is mailed, and the bank pays it on January 5, so the ledger is right and needs no entry. The goods ship on December 30, but the ledger records the sale on January 4, in the wrong year, so it needs an entry.
+slide: far/3.6/cutoff/2
+cap The check: right year, so no entry
+timeline pad=0 0..10
+- year gray 0..5 Year 1
+- year gray 5..10 Year 2
+- 2.2 w=440 December 29 ;; The ledger records it
+- 8 w=440 January 5 ;; The bank pays it
+cap The sale: wrong year, so an entry
+timeline pad=0 0..10
+- year gray 0..5 Year 1
+- year gray 5..10 Year 2
+- 3 w=440 December 30 ;; The goods ship
+- 7.2 w=440 January 4 ;; __=yellow The ledger records it__
+```
+
 One refinement matters for fixed assets and other accounts where the ledger takes amounts from the subledger. If depreciation is computed in the fixed asset register and posted to the ledger, an error in the register's cost flows into the ledger's depreciation. Correct the subledger first, then check what the ledger took from it.
 
 <MultipleChoice id="MCQ-FAR-00906">
@@ -192,6 +256,21 @@ Dr. Depreciation expense[x] 1,500
 ### Investigating an Unexplained Difference {/* #investigating-an-unexplained-difference */}
 
 An unexplained difference is not an answer; it is work not yet done. A few clues narrow the search. A difference equal to a single transaction suggests a posting made in one record and not the other. A difference equal to twice an item suggests that the item was added when it should have been subtracted. A difference evenly divisible by 9 suggests a transposition, such as \$2,930 recorded as \$2,390 (a \$540 difference, which is 9 × \$60). Comparing this period's reconciliation with earlier ones shows when the difference first appeared, and the control account's manual entries for that period are the first place to look, because they bypass the subledger. Check the reports themselves, too: two reports run on different days, or with different parameters, will not agree.
+
+```drawing
+# The size of a difference is a clue
+text: Three clues. A difference equal to one item suggests that the item is in only one of the records. A difference of twice an item suggests that it was added when it should have been subtracted. A difference that divides evenly by 9 suggests two switched digits.
+slide: far/3.6/kinds/2
+buckets h=190
+- ![check] The same as an item
+  - Look for it in // one record only
+- ![scale] Twice an item
+  - It was added, and // should be subtracted
+- ![calculator-tape] Divides evenly by 9
+  - Look for two // switched digits
+```
+
+A difference that nobody looks for can stay for years. From 1999, Goodyear moved to a new accounting system, parts of which did not work with its old ones, so sales and accounts receivable in its general ledger came out too high, while its bills to customers and the cash it collected were right. In 2003, it set out to reconcile its accounts, found the problem, and took \$25 million off the receivables of its North American tire business. The excess dated from April 1999 to November 2000 ([Form 10-K for 2003, Note 2](https://corporate.goodyear.com/content/dam/goodyear-corp/documents/annualreports/2003annual.pdf)).
 
 Never book a plug. Charging the residual to miscellaneous expense makes this month agree and buries the cause, and a small net difference can hide larger errors that offset each other. Many companies allow a truly small residual to be written off after investigation, with a supervisor's approval and under a set threshold. Judge it on more than size, though. An unexplained difference in cash may be a theft. One that recurs or grows means a process is failing every period. Either one signals a control deficiency to report, not just an amount to clear.
 
@@ -245,6 +324,21 @@ The reconciling items move between the columns in a predictable way. A deposit i
 "The company's own" leaves out items that start at the bank, such as a note the bank collected, interest, service charges, and returned NSF checks, and any bank error.
 
 Polar Co.'s November 30 reconciliation listed deposits in transit of \$4,000. Its December cash receipts journal totals \$75,000. The December bank statement shows deposits of \$73,500, which include the \$4,000 from November and a \$2,500 note that the bank collected for Polar and Polar has not yet recorded. Polar's own deposits credited in December are \$71,000 (\$73,500 - \$2,500), so deposits in transit at December 31 are \$8,000 (\$4,000 + \$75,000 - \$71,000). That \$8,000 should appear among the first deposits on the January statement. A deposit in transit that does not, or one carried from month to month, is a warning sign: an inflated deposit in transit is a common way to hide a cash shortage.
+
+```drawing
+# The books and the bank count a deposit in different months
+text: A timeline of November, December, and January. The $4,000 is in the books' receipts in November and reaches the bank in December. The $8,000 is in the books' receipts in December and reaches the bank in January. Between the two dates, each is in transit.
+timeline pad=0 0..3
+- year gray 0..1 Nov.
+- year gray 1..2 Dec.
+- year gray 2..3 Jan.
+- 0.82 w=220 $4,000 ;; In the books
+- 1.22 w=220 $4,000 ;; At the bank
+- 1.82 w=220 $8,000 ;; In the books
+- 2.22 w=220 $8,000 ;; At the bank
+- span gray 0.82..1.22 In transit
+- span green 1.82..2.22 In transit
+```
 
 <MultipleChoice id="MCQ-FAR-00910">
 
@@ -362,6 +456,15 @@ Before reading on, decide what the \$2,980 is made of.
 **The bank error is missing.** The \$700 Bear Creek Landscaping check is the bank's mistake. It is added back to the balance per bank, and Bear asks the bank to reverse it. Bear's books are right, so no entry is recorded. This explains \$700.
 
 **The check error has the wrong sign.** The check cleared at \$2,930, its correct amount, but Bear recorded \$2,390. Bear's books understate the disbursement, so the book balance is \$540 too high and the \$540 is subtracted. The draft added it, which leaves a \$1,080 error, twice the item. Two clues point to it: the original \$540 error is divisible by 9, the mark of a transposition, and a difference of twice an item suggests a sign error. This explains the remaining \$1,080 (\$1,200 + \$700 + \$1,080 = \$2,980).
+
+```drawing
+# What the $2,980 was made of
+text: A bar of the $2,980 difference in three parts: $1,200 for check 2188, which had cleared, $700 for the bank error that was left out, and $1,080 for check 2209, twice its $540 error because the draft added it.
+stack max=2980 The unreconciled difference: $2,980
+- gray 1200 $1,200 ;; Check 2188 // had cleared
+- gray 700 $700 ;; Bank error // left out
+- green 1080 $1,080 ;; Check 2209: twice $540, // added, not subtracted
+```
 
 **What the draft got right.** The \$6,400 deposit is a deposit in transit; the December statement shows it credited on December 1, so it is a timing difference with no entry. The service charge, the interest, and the NSF check are book-side items that Bear learned about from the statement, and all three need entries.
 
@@ -563,6 +666,20 @@ Trouble starts when the two sides are recorded in different periods. If the rece
 
 On December 30, Bear transfers \$15,000 from its operating account to its payroll account by check and records both sides that day. The payroll bank credits the deposit on January 2, and the operating bank pays the check on January 3. At December 31, the \$15,000 is an outstanding check in the operating account's reconciliation and a deposit in transit in the payroll account's, and Bear's total cash is unaffected.
 
+```drawing
+# On December 31, neither bank has moved the money
+text: A timeline across year-end. Bear Co. records both sides of the $15,000 transfer on December 30. It is a deposit in transit in the payroll account until January 2, when the payroll bank credits it, and an outstanding check in the operating account until January 3, when the operating bank pays it.
+slide: far/3.2/trans
+timeline pad=0 0..8
+- year gray 0..3 Year 1
+- year gray 3..8 Year 2
+- 1 w=400 December 30 ;; Bear Co. records // both sides
+- 4.6 w=330 January 2 ;; The payroll bank // credits it
+- 7 w=330 January 3 ;; The operating bank // pays it
+- span green 1..4.6 Payroll: deposit in transit
+- span gray 1..7 row=2 Operating: outstanding check
+```
+
 <MultipleChoice id="MCQ-FAR-00919">
 
 Grizzly Inc. keeps accounts at First Bear Bank and Cub Savings. On December 30, Year 2, it wrote a \$25,000 check on its First Bear account and deposited it in its Cub Savings account, recording both sides that day. Cub Savings credited the deposit on December 31, and First Bear Bank paid the check on January 4, Year 3. First Bear's December 31 statement shows a balance of \$140,000. Grizzly's other checks drawn on First Bear that had not cleared by year-end total \$18,000, and a \$6,000 deposit to the First Bear account is in transit. What is the adjusted cash balance of Grizzly's First Bear account at December 31, Year 2?
@@ -687,6 +804,39 @@ The amount is small, but the entry shows that someone outside accounting could p
 **The duplicate invoice is a subledger error.** The staff handled it correctly: delete it from the subledger, with no ledger entry. It also inflated the 31-90 day bucket, which matters for the allowance.
 
 **The "unreconciled" \$9,600 is two different things.** First, the aged trial balance includes the \$9,000 of January 4 receipts. That is a report-date difference: both records are right as of their own dates, so no entry is needed, but the aging must be rerun as of December 31. Writing it off would have charged \$9,000 of credit loss expense on balances that were collected four days later. Second, scanning the control account for postings that did not come from the subledger turns up one: an October 15 manual entry by the sales manager, debiting receivables and crediting sales for \$600, described as a "pricing correction" for Cub Outfitters. No invoice was issued, Cub's subledger account shows no such charge, and the credit department confirms Cub was billed at the contract price. The entry is unsupported and must be reversed. It is also a control finding: someone outside accounting could post directly to a control account and to revenue, and that should be reported to the controller, not only corrected.
+
+With CM-418 and the duplicate invoice, that explains the whole \$11,100, and it shows that neither record was right. Corrected for these items, both come to the \$217,000 of the rebuilt rollforward:
+
+```drawing
+# From the subledger to the ledger
+text: A running total. The subledger as run is $210,500. Adding back $9,000 of January 4 receipts and taking off the $2,500 duplicate invoice gives $217,000, the balance that the documents support. The ledger is higher than that by the $4,000 credit memo it missed and the $600 manual entry, at $221,600.
+bridge h=420 max=223000 min=204000 $
+- (start) Subledger // as run | 210500
+- January 4 // receipts | +9000
+- Invoice // 7731 | -2500
+- (total) Rollforward | 217000
+- CM-418 | +4000
+- Manual // entry | +600
+- (total) Ledger | 221600
+small The columns start at $204,000
+[phone]
+svg h=728
+<text x="0" y="32" font-weight="500">Subledger as run</text><text x="816" y="32" text-anchor="end" font-weight="500">$210,500</text>
+<bar x="0" y="48" width="295" class="dark" height="34" />
+<text x="0" y="136">January 4 receipts</text><text x="816" y="136" text-anchor="end">+$9,000</text>
+<bar x="295" y="152" width="408" class="green" height="34" />
+<text x="0" y="240">Invoice 7731</text><text x="816" y="240" text-anchor="end">-$2,500</text>
+<bar x="589" y="256" width="113" class="gray" height="34" />
+<text x="0" y="344" font-weight="500">Rollforward</text><text x="816" y="344" text-anchor="end" font-weight="500">$217,000</text>
+<bar x="0" y="360" width="589" class="dark" height="34" />
+<text x="0" y="448">CM-418</text><text x="816" y="448" text-anchor="end">+$4,000</text>
+<bar x="589" y="464" width="181" class="green" height="34" />
+<text x="0" y="552">Manual entry</text><text x="816" y="552" text-anchor="end">+$600</text>
+<bar x="771" y="568" width="27" class="green" height="34" />
+<text x="0" y="656" font-weight="500">Ledger</text><text x="816" y="656" text-anchor="end" font-weight="500">$221,600</text>
+<bar x="0" y="672" width="798" class="dark" height="34" />
+small The bars start at $204,000
+```
 
 **A shipment is missing from both records.** The shipping log shows the December 31 shipment to Black Bear Sports. Under FOB shipping point terms, control passed to the customer at shipment, so the sale and receivable [belong in 2026](../special-topics-and-transactions/revenue-recognition.md#satisfaction-at-a-point-in-time). Because it is missing from both the ledger and the subledger, no reconciliation could find it; only the shipping log does. This is a cutoff error, so it needs an entry, for both the revenue and the cost.
 
@@ -840,6 +990,19 @@ Polar's rollforward has three decreases: collections, credit memos, and write-of
 Two are common. When a customer with a past-due account signs a note for the balance, the company debits notes receivable and credits accounts receivable: the amount moves to another asset, and the customer's account in the subledger is cleared. When a company factors receivables in a transfer that qualifies as a sale under the conditions in [Transfers of Receivables](../assets/cash-and-receivables.md#transfers-of-receivables), the receivables leave at their face amount, though the cash received is less: the factor's fee is a loss, and any holdback is a receivable from the factor, not from customers. Each is a separate line in the rollforward, and each must also be removed from the customers' accounts in the subledger, or the subledger will exceed the ledger.
 
 Receivables that are only pledged as collateral for a loan stay in the rollforward and the subledger, because the company still owns and collects them. The loan is recorded as a liability, and the pledge is disclosed. The same is true of receivables transferred in a transfer that fails the sale conditions, which is accounted for as a borrowing.
+
+```drawing
+# What comes off receivables without a collection
+text: Three cases. When a customer signs a note, its balance moves to notes receivable. When accounts are sold to a factor, they come off at their face amount. When accounts are only pledged, nothing comes off.
+slide: far/3.6/reduce
+buckets h=190
+- ![contract] A customer signs a note
+  - The balance moves to // notes receivable
+- ![handshake] Accounts are sold // to a factor
+  - They come off // at face amount
+- ![locked-files] Accounts are pledged
+  - __Nothing__ comes off
+```
 
 Bear Co. begins the year with \$100,000 of receivables, makes \$600,000 of credit sales, writes off \$5,000, and ends with \$110,000. During the year it converted a \$15,000 account into a note and sold \$40,000 of receivables to a factor, receiving \$37,600. Collections from customers are \$530,000 (\$100,000 + \$600,000 - \$5,000 - \$15,000 - \$40,000 - \$110,000), not the \$585,000 that a rollforward without the two lines would show.
 
