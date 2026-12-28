@@ -3,217 +3,341 @@ number: 3.2
 title: Bank reconciliations
 subtitle: Two records of the same cash, and how they meet
 bear: high-five
-question: MCQ-FAR-00200
+voice: Rob
+spoken: shine
 links: Cash and Receivables: the chapter, practice questions, and simulations
-years: as recorded
 ---
 
-## The missing 1.9 billion (hook)
+## What a bank reconciliation is (hook)
 
 ```screen
-# Wirecard, a German payments company
-stack max=100 Its balance sheet
-- gray 75 Everything else
-- @miss (hatch) 25 About a quarter ;; 1.9 billion euros
-list
-- @ey June 2020: its auditor, EY, could not confirm that this cash existed
-- @not Days later, Wirecard said that it most likely did not
+# A bank reconciliation compares __@h1 two records of cash__
+cards h=270
+- @h1b ![ledger] __@h1b+0.3 The company's books__ ;; What the company recorded
+- @h1c ![bank] __@h1c+0.3 The bank's record__ ;; What the bank saw
+text @h2 They almost never agree, so you __@h3 explain every difference__
+--- @wc
+# Some of Wirecard's cash __@w3 most likely did not exist__
+[left 38]
+image newspaper 1:1 w=480
+[right]
+big @w2 __@w2+0.2 1.9 billion euros__
+list plain
+- @w4 That was __@w4+0.2 about a quarter__ of its assets
+- @w5 Two banks said that __@w5b documents // showing its money were false__
+- @w6 Cash on the books is only __@w7* a claim__
+small Wirecard's statement of June 22, 2020, as reported by Reuters
 ```
 
-In June 2020, a German payments company called Wirecard had a problem with its cash. [miss] Its books showed 1.9 billion euros in trust accounts at banks. That was about a quarter of its balance sheet. [ey] Its auditor, {EY|E Y}, refused to sign off on the statements, because it couldn't confirm that the money was there. [not] A few days later, Wirecard said that it most likely didn't exist. So the cash on a company's books is only a claim. The proof is at the bank. [title] In this video, you'll learn to check one against the other, explain every difference, and record only the ones that need an entry.
+A bank reconciliation takes [h1] two records of the same cash, and compares them. One is [h1b] the company's own books. The other is [h1c] the bank's record. [h2] They almost never agree, and that's normal. The job is to [h3] explain every difference, until you know how much cash there really is. [wc] Here's why it matters. In June 2020, the German payments company Wirecard said that [w2] 1.9 billion euros, in trust accounts at banks, [w3] most likely didn't exist. [w4] That was about a quarter of its assets. [w5] And two banks in the Philippines said that [w5b] documents showing its money with them were false. [w6] So the cash on a company's books is only [w7] a claim. The bank's own record is what proves it. [title] In this video, we'll see [two] why the two records differ, how to correct [bank] the bank's side and [book error] the company's side, and [entry] what to put in the books. Then we'll look at [find old trans] the harder cases, and [proof] what to do when it won't balance.
 
-## Two records, two gaps (why)
+## Why the two records differ (two)
 
 ```screen
-# Each side knows something the other does not
-[left 50]
-tacct Panda's books
-- @books left (total) Balance | $48,630
+# Panda Industries has __@ti1 two balances__ for one account
+[left 38]
+image chocolate-line 1:1 w=500
 [right]
-tacct The bank's statement
-- @bank right (total) Balance | $52,000
-[full]
-buckets
-- @bk The bank has not heard yet
-  - @bk1 Deposits on their way
-  - @bk2 Checks not yet cashed
-- @pd Panda has not heard yet
-  - @pd1 Interest, fees, and collections
-  - @pd2 Checks that bounced
---- @true
-# Both records have to reach the true balance
+big @p0 Panda Industries __@p1 makes chocolate__
+table December 31, Year 1 | Cash
+- @p2 On its books | ((@p2+0.8 $48,630))
+- @p3 At the bank | ((@p3+0.6 $52,000))
+--- @k0
+# Each side __@ti2 knows something__ the other does not
+buckets h=230
+- @k1 ![mailbox] Panda Industries knows
+  - @k2 The checks it __@k2b just mailed__
+  - @k3 The deposit it __@k3b just dropped off__
+- @k4 ![bank] The bank knows
+  - @k5 Its __@k5b fees and interest__
+  - @k6 Which checks __@k6b bounced__
+--- @m0
+# Both sides go to __@ti3 a third number__
 svg h=430
-<text x="0" y="50" style="fill:var(--quiet)">The bank says</text>
-<text x="0" y="115" style="font-size:44px;font-weight: 500">$52,000</text>
-<text x="1680" y="50" text-anchor="end" style="fill:var(--quiet)">The books say</text>
-<text x="1680" y="115" text-anchor="end" style="font-size:44px;font-weight: 500">$48,630</text>
-<g data-at="true+0.6"><path d="M100 150 C 100 370, 300 370, 505 370" style="fill:none;stroke:var(--quiet);stroke-width:4" /><path d="M1580 150 C 1580 370, 1380 370, 1175 370" style="fill:none;stroke:var(--quiet);stroke-width:4" /></g>
-<g data-at="sheet"><rect x="510" y="315" width="660" height="110" rx="8" style="fill:var(--tint)" /><text x="840" y="385" text-anchor="middle" font-weight="500">Cash on the balance sheet</text></g>
+<picture name="ledger" x="190" y="300" width="330" height="270" />
+<picture name="bank" x="1390" y="300" width="330" height="270" />
+<text x="190" y="368" text-anchor="middle">The books: $48,630</text>
+<text x="1390" y="368" text-anchor="middle">The bank: $52,000</text>
+<road y="190" from="400" to="585" class="green" data-at="m1" />
+<road y="190" from="1180" to="995" class="green" data-at="m1+0.5" />
+<text x="790" y="205" text-anchor="middle" font-weight="500" style="font-size:44px" hl="m2" data-at="m1">The true balance</text>
+<text x="790" y="275" text-anchor="middle" data-at="m3">What the balance sheet shows</text>
 ```
 
-Here's Panda Industries on December 31. [books] Its general ledger says that it has $48,630. [bank] The bank says $52,000. Neither one is lying. Each side just knows something that the other hasn't heard about yet. [bk] Panda knows about [bk1] a deposit it made on the last day of the month, [bk2] and about checks it wrote that nobody has cashed. [pd] And the bank knows about [pd1] interest and fees, or money it collected for Panda, [pd2] and about customers' checks that bounced. So a reconciliation doesn't change one number into the other. [true] It takes both of them to a third number, the true cash balance. [sheet] And that's the one that goes on the balance sheet.
+[p0] Panda Industries [p1] makes chocolate. On December 31, its books say that [p2] it has $48,630 in the bank. The bank [p3] says $52,000. So there are [ti1] two balances for the same account, and nobody lied. [k0] Each side just [ti2] knows something that the other hasn't heard yet. [k1] Panda knows [k2] about the checks it [k2b] just mailed, [k3] and the deposit that it [k3b] just dropped off. [k4] And the bank knows [k5] about [k5b] its fees and its interest, [k6] and which customers' checks [k6b] bounced. [m0] So you don't change one number into the other. You bring [m1] both of them to [ti3] a third number, [m2] the true balance. [m3] That's the one that goes on the balance sheet.
 
-## The bank side (bank)
-
-```screen
-# Tell the bank what it has not heard yet
-bridge h=330 max=62000 min=40000 $
-- @b0 (start) Balance per bank | 52000
-- @b1 Deposit in transit | +9000
-- @b2 Outstanding checks | -13000
-- @b3 Bank error | +2000
-- @b4 (total) Adjusted balance | 50000
-small @b0 The bars start at $40,000.
-note @noentry None of these needs an entry ;; Panda's books already have them right.
-```
-
-[b0] Start with the bank's $52,000, and fix what the bank doesn't know. [b1] On December 31, Panda deposited $9,000, but the bank didn't credit it until January 2. That's a deposit in transit. Add it. [b2] Panda also wrote checks for $13,000 that haven't cleared. Those are outstanding checks. The money is as good as gone, so subtract them. [b3] And once in a while, the bank makes a mistake. In December, it charged Panda's account for a $2,000 check that belonged to another customer. Add it back, and ask the bank to fix it. [b4] The adjusted balance is $50,000. [noentry] Notice that Panda doesn't record any of this. Its own books already had these right.
-
-## The book side (books)
+## The bank's side (bank)
 
 ```screen
-# Tell the books what the bank already knows
-[left 50]
-doc Bank statement ;; Panda Industries, December
-- @note Note collected | $3,000
-- @int Interest | 100
-- @nsf Returned check | (1,500)
-- @fee Service charge | (50)
+# What has the bank __@ti1 not heard yet__?
+[left 38]
+image dropoff 1:1 w=500
 [right]
-table tight The books |
-- @open Balance per books | $48,630
-- @note Note collected | 3,000
-- @int Interest earned | 100
-- @nsf Returned check | (1,500)
-- @fee Service charge | (50)
-- @err Error on a check | @err2! (180)
-- @sum (double) Adjusted balance | @sum! $50,000
-```
-
-Now the other side. [open] Start with the $48,630 on the books, and read the bank statement for anything new. [note] The bank collected a $3,000 note for Panda. Add it. [int] It paid $100 of interest. Add that, too. [nsf] A customer's check for $1,500 came back for insufficient funds, or {NSF|N S F}. Panda counted that money when the check came in, so take it out. [fee] And subtract the $50 service charge. [err] There's one more thing, and this one doesn't come from the bank. It's a mistake that Panda made itself. We'll work that out next. [err2] It takes off $180, [sum] and the books land on $50,000, the same as the bank.
-
-## Which way does the error go? (error)
-
-```screen
-# Ask what the books should have said
-[left 50]
-table A check to a supplier |
-- @paid What the bank paid | $860
-- @wrote What Panda recorded | $680
-- @diff (total) Not recorded yet | $180
+big @b1b $9,000, dropped off that evening
+list plain
+- @b1c The bank added it __@b1d on January 2__
+- @d1 It is __@d1+0.2* a deposit in transit__
+- @b1e So __@b1f* add it__
+--- @b2
+# Checks that __@ti4 nobody has cashed__
+[left 38]
+image postbox 1:1 w=500
 [right]
-big @way Too little recorded // as paid, so subtract
-note @nine It is a transposition ;; The digits are switched, and the difference divides evenly by 9.
---- @flip
-# Turn it around, and the sign turns too
-stack max=860 Recorded too low: subtract $180
-- @flip gray 680 $680 ;; Recorded
-- @flip+0.5 green 180 $180
-stack max=860 Recorded too high: add $180
-- @high gray 680 $680 ;; The real check
-- @high+0.5 (hatch) 180 $180
+big @b2b $13,000 of checks, in the mail
+list plain
+- @d2 They are __@d2+0.2* outstanding checks__
+- @b2c The money will leave the account
+- @b2d So __@b2e* subtract them__
+--- @b3
+# The bank can __@d3 make a mistake__, too
+[left 38]
+image mixup 1:1 w=500
+[right]
+big @b3b $2,000, for somebody else's check
+list plain
+- @b3c __@b3d* Add it back__
+- @b3e And __@b3f ask the bank__ to fix it
+--- @bb
+# The bank's side comes to __@ti2 $50,000__
+bridge h=400 max=66000 $
+- @c0 (start) Bank // statement | 52000
+- @c1 Deposit // in transit | +9000
+- @c2 Outstanding // checks | -13000
+- @c3 The bank's // mistake | +2000
+- @c4 (total) True // balance | ((@c4+0.4 50000))
+text @ne None of these is news to Panda Industries, so there is __@ne2=yellow* no entry__
 ```
 
-Errors in the books are where people lose points, because the correction can go either way. [paid] Panda wrote a check to a supplier for $860, and that's what the bank paid. [wrote] But Panda's bookkeeper typed $680. So ask what the books should have said. [diff] They should have taken out $180 more. [way] The payment was recorded too low, which leaves cash too high, so subtract. [nine] This kind of mistake, with two digits switched, is called a transposition. The difference always divides evenly by 9, so when you see one like that, look for switched digits. [flip] Now turn it around. [high] If Panda had recorded $860 for a $680 check, it would have taken out too much, and you'd add the $180 back.
+Start with the bank's side. What [ti1] hasn't the bank heard yet? On the evening of December 31, Panda dropped off [b1b] $9,000, [b1c] and the bank only added it [b1d] on January 2. That's [d1] a deposit in transit. The money's on its way, [b1e] so [b1f] add it. [b2] Panda also mailed checks for [b2b] $13,000 that [ti4] nobody has cashed. Those are [d2] outstanding checks. [b2c] That money will leave the account any day now, [b2d] so [b2e] subtract them. [b3] And the bank [d3] made a mistake of its own. It took out [b3b] $2,000 for a check that another customer wrote. [b3c] So [b3d] add that back, [b3e] and [b3f] ask the bank to fix it. [bb] Now put it together. [c0] $52,000, [c1] plus $9,000, [c2] less $13,000, [c3] plus $2,000, [c4] is [ti2] $50,000. [ne] Panda's books already had all of this right. So for the bank's side, there's [ne2] no entry.
 
-## Both sides meet (meet)
+## The company's side (book)
 
 ```screen
-# Both sides end at $50,000
-chart h=560 x=0..10 y=44000..62000:6000 $ xt="0 Bank, 5 True balance, 10 Books" right=70
-- @left line dark 0,52000 1.7,61000 3.4,48000 5,50000 dur=2.6 at=2.2,60000 ;; From the bank's $52,000
-- @rt line gray 10,48630 8.75,51630 7.5,51730 6.4,50230 5.7,50180 5,50000 dur=2.6 at=6.4,53200 ;; From the books' $48,630
-- @dot dot green 5,50000
---- @entry
-# Only the book side gets an entry
-journal December 31
-- @e1 Dr Cash | 1,370
-- @e2 Dr Accounts receivable | 1,500
-- @e3 Dr Bank service charge expense | 50
-- @e4 Dr Accounts payable | 180
-- @e5 Cr Notes receivable | 3,000
-- @e6 Cr Interest income | 100
+# The statement tells Panda Industries __@ti1 what is new__
+[left 62]
+statement Panda Industries' bank statement ;; New to the books, December, Year 1
+- @s1 __@s1b Note collected__ | $3,000
+- @s2 __@s2b Interest__ | 100
+- @s3 Customer's check, __@s3b returned__ | (1,500)
+- @s4 __@s4b Service charge__ | (50)
+[right]
+image check-back 1:1 w=460
+--- @ns
+# A bounced check __@ti2 was counted too early__
+[left 38]
+image check 1:1 w=480
+[right]
+big @ns1 An NSF check
+list plain
+- @ns2 __@ns2+0.2 Not sufficient funds__ in the // customer's account
+- @ns3 Panda Industries added // the $1,500 when it arrived
+- @ns4 So now __@ns5* it comes out__
 ```
 
-So here's the picture to keep in mind. [left] The bank side starts at $52,000, and takes three steps. [rt] The book side starts at $48,630, and takes five. [dot] And they meet at $50,000. [entry] But only one of those paths turns into journal entries. The bank's items will clear on their own. The book side won't, because Panda's ledger still says $48,630. [e1] Cash goes up by $1,370, the net of all five. [e2] The returned check goes back into accounts receivable, because that customer still owes the money. It isn't an expense. [e3] The service charge is an expense. [e4] The error goes to accounts payable. Panda paid the supplier $180 more than it recorded. [e5] And credit the note that the bank collected, [e6] and the interest.
+Now the company's side. This time, read the bank statement, and look for [ti1] what's new. [s1] The bank [s1b] collected a $3,000 note for Panda, from somebody who owed it money. Add it. [s2] It paid Panda [s2b] $100 of interest. Add that, too. [s3] A customer's check for $1,500 [s3b] came back. [s4] And there's [s4b] a $50 service charge. Subtract both. [ns] Why does the check come out? It's [ns1] an {NSF|N S F} check, which means there were [ns2] not sufficient funds in the customer's account. [ns3] Panda added that money to its books when the check arrived, and that [ti2] was too early. The money never came. [ns4] So now [ns5] it has to come out.
 
-## When the exam hides a number (find)
+## Which way does a mistake go? (error)
 
 ```screen
-# Roll the deposits forward to find the $9,000
-[left 54]
+# Ask what the books __@ti1 should have said__
+stack max=860 h=90 What the bank paid
+- @e1 green 860 __@e1b $860__
+stack max=860 h=90 What Panda Industries recorded
+- @e2 gray 680 __@e2b $680__
+- (hatch) @e3 gray 180 __@e4 $180__ ;; Never taken out
+text @e5 The books show too much cash, so __@e6* subtract $180__
+--- @fl
+# Turn it around, and __@ti2 you add__
+table A check to a supplier | Paid | Recorded | The books need
+- @fl1 Recorded too low | $860 | $680 | __@fl1+0.4 Subtract $180__
+- @fl2 Recorded too high | $680 | $860 | @fl3 __@fl3+0.2 Add $180__
+--- @nine
+# Two digits that __@nine1 traded places__
+[left 38]
+image typing 1:1 w=500
+[right]
+big @nine0 $860, typed as $680
+list plain
+- @nine2 The gap __@nine2+0.4* divides evenly by 9__
+- @nine3 $180 ÷ 9 = __@nine3+1.4 $20__
+--- @bk
+# The company's side comes to __@ti3 $50,000__, too
+bridge h=430 max=62000 $
+- @g0 (start) Books | 48630
+- @g1 Note | +3000
+- @g2 Interest | +100
+- @g3 NSF check | -1500
+- @g4 Fee | -50
+- @g5 Mistake | -180
+- @g6 (total) True // balance | ((@g6+0.3 50000))
+```
+
+There's one more thing, and Panda did it to itself. [e1] It wrote a supplier a check for [e1b] $860, and that's what the bank paid. [e2] But Panda's bookkeeper typed [e2b] $680. Which way do you fix that? Ask what the books [ti1] should have said. [e3] They should've taken out [e4] $180 more. [e5] So the books show too much cash, and you [e6] subtract $180. [fl] What if it goes the other way? [fl1] Here, Panda recorded too little. [fl2] If the check was for $680 and Panda typed $860, then it took out too much, [fl3] and [ti2] you'd add it back. [nine] And here's a clue for finding a mistake like this. When two digits [nine1] trade places, [nine0] as they did here, the gap always [nine2] divides evenly by 9. [nine3] $180 divided by 9 is exactly 20. [bk] So here's the company's side. [g0] $48,630, [g1] plus the note, [g2] plus the interest, [g3] less the check that bounced, [g4] the fee, [g5] and the mistake. [g6] That's [ti3] $50,000, the same as the bank's side.
+
+## The entry (entry)
+
+```screen
+# Both sides agree, so __@en1 what needs an entry__?
+buckets h=230
+- @en2 ![bank] The bank's side
+  - @en3 It clears __@en4 without any help__
+  - @en5 __@en5+0.2=yellow No entry__
+- @en6 ![ledger] The company's side
+  - @en7 The books __@en8 still say $48,630__
+  - @ti1 __@ti1+0.2* Record all of it__
+--- @j1
+# Five items, and __@j7 one entry__
+journal December 31, Year 1
+- @j1 Dr __@j1+0.2 Cash__ | 1,370
+- @j2 Dr __@j2+0.2 Accounts receivable__ | 1,500
+- @j3 Dr __@j3+0.2 Bank service charge expense__ | 50
+- @j4 Dr __@j4+0.2 Accounts payable__ | 180
+- @j5 Cr __@j5+0.2 Notes receivable__ | 3,000
+- @j6 Cr __@j6+0.2 Interest income__ | 100
+--- @af
+# Now the books say __@af1 $50,000__
+[left 48]
+tacct Cash
+- @af2 left Before | 48,630
+- @af3 left Entry | 1,370
+- @af4 left (total) After | ((@af4+0.4 50,000))
+[right]
+image chocolate-shop 1:1 w=400
+text @ni Net income is up __@ni2 only $50__: // the interest, __@ni3 less the fee__
+text @ni4 The rest __@ni5 just moved__
+```
+
+Both sides say $50,000. So [en1] what needs an entry? [en2] The bank's items [en3] will clear [en4] without any help, [en5] so there's no entry for those. [en6] But Panda's own books [en7] [en8] still say $48,630. So [ti1] everything on the company's side has to be recorded. [j1] Debit cash for $1,370, which is the net of [j7] all five items. [j2] Debit accounts receivable for the $1,500 check. That customer still owes the money, so it isn't an expense. [j3] The $50 fee is. [j4] Debit accounts payable for $180, because Panda paid the supplier that much more than it recorded. [j5] Then credit notes receivable for the $3,000 that the bank collected, [j6] and credit interest income for $100. [af] So what changed? [af2] Cash was $48,630. [af3] The entry adds $1,370, [af4] and now it's [af1] $50,000, the number that goes on the balance sheet. [ni] But net income went up by [ni2] only $50. That's the interest, [ni3] less the fee. [ni4] The rest [ni5] just moved from one balance sheet account to another.
+
+## When a number is missing (find)
+
+```screen
+# The bank's total is __@ti1 not all deposits__
+stack @f0 max=83100 h=100 What the bank added in December: __@f0b $83,100__
+- @f1 green 80000 __@f1+0.4 $80,000__ ;; Panda Industries' deposits
+- @f2 gray 3100 __@f3 $3,100__ ;; Note and interest
+eq @f5 $83,100 - $3,000 - $100 = | @f6 ((@f6+0.3 $80,000))
+--- @ro
+# Follow the deposits, and __@ti2 $9,000 is left__
+[left 58]
 tacct Deposits in transit
-- @r1 left Beginning | 5,000
+- @r1 left At the start | 5,000
 - @r2 left Recorded | 84,000
-- @r3 right Credited | 80,000
-- @r4 left (total) Ending | @r4! 9,000
+- @r3 right Reached the bank | 80,000
+- @r4 left (total) At the end | ((@r4+0.4 9,000))
 [right]
-table The bank's credits |
-- @c1 On the statement | $83,100
-- @c2 Note collected | (3,000)
-- @c3 Interest | (100)
-- @c4 (total) Panda's own deposits | $80,000
-[full]
-text @same Outstanding checks roll forward in the same way.
+image coin-jar 1:1 w=400
+--- @oc
+# Outstanding checks __@oc2 work the same way__
+[left 38]
+image envelope 1:1 w=460
+[right]
+list plain
+- @oc3 Start with __@oc3+0.4 the old ones__
+- @oc4 Add the checks __@oc4+0.4 you wrote__
+- @oc5 Subtract the checks __@oc5+0.4 the bank paid__
+text @oc6 Leave out its __@oc7=yellow* fees, bounced checks, // and mistakes__
 ```
 
-Sometimes the exam won't tell you what's in transit. You have to find it, and you can treat it like any other account. [r1] Say that Panda had $5,000 in transit when December began. [r2] It recorded $84,000 of deposits during the month. Now, what did the bank credit? [c1] The statement shows $83,100 of credits, but be careful. [c2] $3,000 of that is the note, [c3] and $100 is interest. Those were never Panda's deposits. [c4] That leaves $80,000. [r3] So $80,000 left the account, [r4] and $9,000 is still in transit. [same] Outstanding checks work the same way. Start with the old list, add the checks you wrote, and subtract the ones the bank paid.
+Sometimes a question doesn't give you the deposits in transit, and you have to work them out. [f0] Say you know that the bank added [f0b] $83,100 to the account in December. But careful, that's [ti1] not all deposits. [f2] It includes [f3] the $3,000 note and the $100 of interest. [f5] Take those out, and [f1] Panda's own deposits [f6] were $80,000. [ro] Now follow them. [r1] On December 1, $5,000 was already on its way. [r2] In December, Panda recorded $84,000 of deposits. [r3] $80,000 reached the bank. [r4] So [ti2] $9,000 is left, and that's the deposit in transit. [oc] Outstanding checks [oc2] work the same way. [oc3] Start with the old ones, [oc4] add the checks that Panda wrote, and [oc5] subtract the ones that the bank paid. [oc6] Just leave out [oc7] the bank's fees, its mistakes, and the checks that bounced, because Panda never wrote those.
 
-## When the two sides do not meet (plug)
+## Certified checks and stale checks (old)
 
 ```screen
-# If they do not meet, never force them
-table If the difference is... | Look for
-- @p1 The same as one item | Something left out of one side
-- @p2 Twice an item | Something added that should be subtracted
-- @p3 Divisible by 9 | Two digits switched
-note @plug A plug hides the cause ;; A small difference can be two large errors that cancel out.
+# A certified check is __@ti1=yellow never outstanding__
+[left 38]
+image certified 1:1 w=500
+[right]
+big @o1 The bank __@o2 guarantees it__
+list plain
+- @o3 It takes the money out __@o4 right away__
+- @o5 On the outstanding list, it // would be __@o6=yellow* subtracted twice__
+--- @st
+# A stale check is one that __@ti2 nobody ever cashed__
+[left 38]
+image stale-check 1:1 w=480
+[right]
+big @st1 An $800 check, 14 months old
+list plain
+- @st2 After six months, the bank // __@st3 does not have to pay it__
+- @st4 So Panda Industries __@st5 cancels it__
+--- @vd
+# Canceling the check is __@ti3=yellow not income__
+journal
+- @v1 Dr __@v1+0.2 Cash__ | 800
+- @v2 Cr __@v2+0.2 Accounts payable__ | 800
+text @v3 Panda Industries __@v4* still owes the supplier__
+text @v5 State law may send the money __@v6 to the state__
 ```
 
-And what if the two sides don't meet? Don't make up the difference with an entry to miscellaneous expense. That's called a plug, and it only hides the problem. The size of the difference is a clue. [p1] If it matches one item, something was probably left out of one side. [p2] If it's twice an item, somebody added where they should have subtracted. [p3] And if it divides by 9, look for switched digits. [plug] Even a small difference is worth tracing. It could be two big mistakes that happen to cancel out.
+Two kinds of checks need care. The first is a certified check. That's one that [o1] the bank has [o2] guaranteed. [o3] It takes the money out of the account [o4] right away, before the check even goes out. So a certified check is [ti1] never outstanding. [o5] If you put it on that list, you'd [o6] subtract it twice. [st] The second is a stale check, one that [ti2] nobody ever cashed. [st1] Say that Panda mailed a supplier $800, and 14 months later, the check's still on the list. [st2] Once a check is more than six months old, the bank [st3] doesn't have to pay it. [st4] So Panda [st5] cancels it. [vd] [v1] Debit cash, because the money never left. [v2] And credit accounts payable. It's [ti3] not income, because [v3] Panda [v4] still owes the supplier. [v5] And if the supplier never turns up, state law may say that the money has to go [v6] to the state.
+
+## Cash between two accounts (trans)
+
+```screen
+# Panda Industries moves $15,000 to __@ti1 its payroll account__
+timeline pad=0 0..8
+- @t1 1 w=400 December 30 ;; Panda Industries // records both sides
+- @t2 4.6 w=330 January 2 ;; The payroll bank // adds it
+- @t3 7 w=330 January 3 ;; The main bank // takes it out
+- @t1 year gray 0..3 December
+- @t1 year gray 3..8 January
+text @t4 On December 31, __@t5 neither bank__ has moved it yet
+--- @ip
+# One transfer shows up in __@ip0 two reconciliations__
+[left 38]
+image moves-cash 1:1 w=500
+[right]
+list plain
+- @ip1 Main account: // __@ip2 an outstanding check__
+- @ip3 Payroll account: // __@ip4* a deposit in transit__
+--- @sd
+# Record __@ti2 both sides on the same day__
+table Recorded in December | Main account | Payroll account | Total cash
+- @sd1 Both sides | -$15,000 | +$15,000 | @sd2 __@sd2+0.2 No change__
+- @sd3 Only the deposit | __@sd3b 0__ | +$15,000 | @sd4 __@sd4+0.2=yellow $15,000 too high__
+- @sd5 Only the payment | -$15,000 | 0 | @sd6 __@sd6+0.2=yellow $15,000 too low__
+```
+
+Panda also has a second bank account, just for payroll. [t1] On December 30, it moves $15,000 there [ti1] from its main account. [t2] The payroll bank adds the money on January 2. [t3] The main bank takes it out on January 3. [t4] So on December 31, [t5] neither bank has moved it yet. [ip] When Panda [ip0] reconciles the main account, [ip1] the $15,000 is [ip2] an outstanding check. [ip3] When it reconciles payroll, it's [ip4] a deposit in transit. [sd] What matters is that Panda records [ti2] both sides on the same day. [sd1] One account goes down, the other goes up, and [sd2] total cash doesn't change. [sd3] But say Panda records the deposit in December, and the payment in January. Then the main account [sd3b] still has the $15,000 at year-end, and so does payroll. [sd4] Cash is $15,000 too high. [sd5] Record only the payment in December, and [sd6] it's too low.
+
+## When it will not balance (proof)
+
+```screen
+# If it will not balance, __@ti1=yellow never force it__
+[left 38]
+image search 1:1 w=480
+[right]
+list plain
+- @n1 A small gap can hide // __@n2 two big mistakes, or a theft__
+- @n3 Look for an amount that is __@n4 the gap__
+- @n5 Or __@n6 half of the gap__: // added, but it should be subtracted
+--- @pc
+# A proof of cash checks __@ti2 four numbers__, not one
+table tight December, Year 1 | Opening | Cash in | Cash out | Closing
+- @pc1 The bank, corrected | $40,000 | $87,100 | $77,100 | $50,000
+- @pc2 The books, corrected | 40,000 | 87,100 | 76,920 | 50,180
+- @pc3 (total) Difference | 0 | 0 | @pc4 ((@pc4+0.2 180)) | @pc5 ((@pc5+0.2=black 180))
+text @pc6 The mistake is in __@pc7* a payment, in December__
+```
+
+What if the two sides still don't match? [ti1] Never add a number just to make it work. [n1] Even a small gap can hide [n2] two big mistakes that almost cancel out, or a theft. So look for it. [n3] Look for an amount that's [n4] the same as the gap. Something may be missing. [n5] Then look for [n6] half of the gap. Something may have been added when it should've been subtracted. [pc] There's also a bigger version, called a proof of cash. It checks [ti2] four numbers: the opening balance, the cash that came in, the cash that went out, and the closing balance. [pc1] Say that Panda has found everything but the $180 mistake. [pc2] The opening balance and the cash in [pc3] both agree. [pc4] The cash out is off by $180, [pc5] and so is the closing balance. [pc6] So you know where to look, at [pc7] a payment in December.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Who does not know about it yet?
-buckets
-- @bankside Fix the bank side ;; No entry
-  - @k1 Add deposits in transit
-  - @k2 Subtract outstanding checks
-  - @k3 Correct the bank's errors
-- @bookside Fix the book side ;; Record every one
-  - @k4 Add collections and interest
-  - @k5 Subtract fees and returned checks
-  - @k6 Correct the company's errors
+# How the two sides meet
+recap
+- @r1 :landmark: The bank's side | @r1b Add __@y1 deposits in transit__, // subtract __@y1b* outstanding checks__
+- @r2 :book-open: The company's side | @r2b Whatever is __@y2* new on the statement__
+- @r3 :pencil: A mistake | @r3b Ask what the books __@y3* should have said__
+- @r4 :file-text: The entry | @r4b __@y4* The company's side__ only
+- @r5 :arrow-left-right: A transfer | @r5b Both sides on __@y5* the same day__
+- @r6 :search: No match | @r6b __@y6* Find it__, never force it
 ```
 
-Here it is on one screen. For every item, ask who doesn't know about it yet. [bankside] If it's the bank, fix the bank side. [k1] Add deposits in transit, [k2] subtract outstanding checks, [k3] and correct the bank's errors. None of that gets an entry. [bookside] If it's the company, fix the book side. [k4] Add collections and interest, [k5] subtract fees and returned checks, [k6] and correct the company's own errors. All of that does.
-
-## Your turn (question)
-
-Now you try one from the book. You know where Bear Co. ended up, but not where the bank statement started. So this time, you're going backward. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The bank statement said $41,150
-[left 64]
-table | Usually | Backward
-- @s0 Adjusted balance | | $38,600
-- @s1 Deposits in transit | Add | @b1 (4,200)
-- @s2 Outstanding checks | Subtract | @b2 7,100
-- @s3 Bank's error | Add back | @b3 (350)
-- @fin (double) Balance per bank | | $41,150
-[right]
-answers
-- @x1 $35,350 ;; Two wrong signs
-- @ok $41,150
-- @x2 $41,500 ;; Leaves out the error
-- @x3 $41,850 ;; Adds the error
-```
-
-[s0] Start where the reconciliation ends, at $38,600. All three items are ones that the bank didn't know about, or got wrong, so they're all on the bank side. [s1] Usually, you'd add the deposits in transit. [b1] Going backward, take $4,200 off. [s2] You'd subtract the outstanding checks. [b2] So put $7,100 back. [s3] And the bank charged Bear for somebody else's check. Usually, you'd add that back, [b3] so here, subtract $350. [fin] That's [ok] $41,150. You can check it by going forward again. Now the wrong answers. [x1] $35,350 still adds the deposits in transit, and still subtracts the outstanding checks. That's the way forward, not back. [x2] $41,500 leaves out the bank's error. [x3] And $41,850 adds the $350. But the bank had already taken that money out, so its balance was too low, not too high.
+Here's the whole thing. [r1] On the bank's side, [r1b] [y1] add deposits in transit, and [y1b] subtract outstanding checks. [r2] On the company's side, [r2b] pick up [y2] whatever is new on the bank statement. [r3] For a mistake, [r3b] ask what the books [y3] should have said. [r4] The entry [r4b] is for [y4] the company's side only. [r5] Record a transfer [r5b] on [y5] the same day in both accounts. [r6] And if the two don't match, [r6b] [y6] find out why.
 
 ## Where to go next (outro)
 
-That's the bank reconciliation. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation with a bank statement to reconcile. [next] In the next video, we'll leave the bank, and turn to the customers who might never pay. [date] See you there.
+So don't worry when two records disagree. Every difference has a story, and your job is to find it. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll look at the customers who haven't paid yet, and how much of that money a company really expects to get. [date] See you there.

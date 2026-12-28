@@ -3,187 +3,332 @@ number: 3.1
 title: What counts as cash
 subtitle: One list, and what has to come off it
 bear: piggy
-question: MCQ-FAR-01001
+voice: Rob
+spoken: shine
 links: Cash and Receivables: the chapter, practice questions, and simulations
 ---
 
-## Two Treasury bills (hook)
+## The first line people read (hook)
 
 ```screen
-[left 56]
-doc Cash at December 31 ;; Bear Co., first draft
-- @list Checking, First Bank | $52,500
-- Petty cash | 500
-- Money market fund | 10,000
-- (hl@two) Treasury bill A, paid January 31 | 10,000
-- (hl@two) Treasury bill B, paid January 31 | 14,000
-- Savings, restricted by a loan | 15,000
-- Customer's check, dated January 15 | 3,000
-- Checking, Second Bank, overdrawn | (5,000)
-- @total (total) Total | $100,000
+# Cash is money that you __@h1 could spend today__
+[left 38]
+image cash 1:1 w=480
 [right]
-big @q Which bill belongs on the list?
-list
-- @in One of them does
-- @out The other does not
+list plain
+- @h2 __@h2+0.3 Bills and coins__ in the drawer
+- @h3 __@h3+0.2 Money in the bank__
+--- @h4
+# It is usually the balance sheet's __@h4+0.4 first line__
+[left 38]
+image bills 1:1 w=480
+[right]
+big @h5 Lenders look there first
+text @h6 __@h6+0.2 Can the company pay // its next bills?__
+--- @brk
+# Berkshire Hathaway kept __@b4 two lines__
+logo berkshire-hathaway
+stack max=321.4 h=90 Cash and cash equivalents
+- @b1 green 51.9 __@b1+0.5 $52 billion__
+stack max=321.4 h=90 Treasury bills, a line of their own
+- @b2 gray 321.4 __@b2+0.4 $321 billion__
+text @b3 A Treasury bill is __@b5 a short loan__ to the U.S. government
+small Rounded, from Berkshire Hathaway's Form 10-K for 2025
 ```
 
-Here's Bear Co.'s [list] list of cash at the end of the year. [total] It adds up to $100,000. But that isn't the right number, because some of these things aren't cash. [q] Start with the two Treasury bills. [two] The government will pay both of them on the same day, January 31. [in] One of them belongs on this list. [out] The other one doesn't. [title] In this video, you'll learn the test that tells them apart, and we'll go down the rest of the list until the total is right.
+Cash is the money that a company [h1] could spend today. [h2] It's the bills and coins in the drawer, and [h3] the money in the bank. It's the [h4] first line of most balance sheets, and [h5] lenders look there to see whether [h6] the next bills can be paid. So a company can't put just anything on that line. [brk] Look at Berkshire Hathaway. At the end of 2025, it had about [b1] $52 billion of cash and cash equivalents. And it had [b2] $321 billion of Treasury bills, [b3] which are [b5] short loans to the U.S. government. Those are very safe, and easy to sell. And still, they went on [b4] a line of their own. By the end, you'll know why. [title] In this video, we'll see [cash] what counts as cash, [months clock] a test of three months, [petty] the petty cash box, and [locked] money that's locked away. Then we'll [total] correct one company's balance sheet.
+
+## One list, $100,000 (list)
+
+```screen
+# Bear Co. lists __@ti1 everything that looks like cash__
+[left 38]
+image bookkeeper 1:1 w=500
+[right]
+big @ski Bear Co. __@ski2 makes skis__
+list plain
+- @dec It is __@dec1 December 31__, Year 1
+- @new The bookkeeper is new
+--- @l1
+# Eight lines, and __@wr2=yellow* four of them are wrong__
+[left 62]
+statement Bear Co. ;; Draft list of cash, December 31, Year 1
+- @l1 Checking, First Bank | $52,500
+- @l2 Petty cash box | 500
+- @l3 Money market fund | 10,000
+- @l4 Treasury bill, bought in December | 10,000
+- @l5 Treasury bill, bought in August | 14,000
+- @l6 Savings, tied to a loan | 15,000
+- @l7 Customer's check, for January 15 | 3,000
+- @l8 Checking, Second Bank | (5,000)
+- @l9 (total) Total | ((@l10 $100,000))
+[right]
+image new-chest 1:1 w=420
+```
+
+[ski] Bear Company makes [ski2] skis. [dec] It's [dec1] December 31, and [new] its new bookkeeper writes down [ti1] everything that looks like cash. [l1] There's the checking account at First Bank, with $52,500. [l2] There's $500 in the petty cash box. [l3] There's a money market fund, and two Treasury bills, [l4] one that Bear bought in December and [l5] one from August. [l6] There's a savings account that's tied to a bank loan. [l7] There's a customer's check that's dated January 15. [l8] And the account at Second Bank is $5,000 below zero. [l9] It all adds up to [l10] $100,000. That's a nice round number, but it's wrong. [wr2] Four of these eight lines don't belong. Let's go through them.
 
 ## What cash is (cash)
 
 ```screen
-# Two groups share one line
-buckets
-- @cash Cash ;; Bear can spend it today
-  - @coins Currency and coins
-  - @bank Bank balances it can withdraw
-- @equiv Cash equivalents ;; Almost as good as cash
-  - @known Easy to turn into a known amount
-  - @near Paid so soon that rates hardly matter
-note @line On the balance sheet ;; The two are added together: cash and cash equivalents.
+# Cash is money that nothing __@ti1 holds back__
+cards h=250
+- @c1 ![register] __@c1+0.2 Bills and coins__ ;; @ok2 The $500 box: __@ok3 yes__
+- @c2 ![bank] __@c2+0.2 Money in the bank__ ;; @ok The $52,500 account: __@ok1 yes__
+text @c3 And you can take it out __@c4* any time__, for __@c5* anything__
+--- @chk
+# A check __@ti2 for January__ is not cash in December
+[left 38]
+image later-check 1:1 w=500
+[right]
+big @chk1 A customer pays Bear Co. by check
+list plain
+- @tod __@tod+0.2 Dated today__: cash
+- @jan Dated January 15: __@rec* a receivable__
+--- @bnc
+# If a check bounces, the customer __@bnc1 still owes you__
+[left 38]
+image odd-checks 1:1 w=480
+[right]
+big @nsf An NSF check
+list plain
+- @nsf2 That means __@nsf3 not sufficient funds__
+- @nsf4 Back to __@rec2* receivables__
+--- @st
+# Stamps in the cash box __@st1=yellow are not cash__
+[left 38]
+image stamps 1:1 w=480
+[right]
+big @st2 You can't pay a supplier with them
+text @st3 They are __@st4* a prepaid expense__
 ```
 
-[cash] Cash is what a company can spend today. [coins] That means currency and coins, [bank] and money in the bank that it can take out at any time, with no strings attached. So Bear's main checking account is cash. [equiv] Then there's a second group, called cash equivalents. These are investments, but they're almost as good as cash. [known] They're easy to turn into an amount you already know. [near] And they'll be paid so soon that a change in interest rates hardly matters. A money market fund usually counts. A Treasury bill counts if it passes one test. [line] The balance sheet adds the two groups together, on one line.
+So what is cash? [c1] It's bills and coins, and [c2] it's money in the bank. And it's money that nothing [ti1] holds back. [c3] You can take it out [c4] any time, and spend it on [c5] anything you like. [ok] So the $52,500 at First Bank [ok1] is cash, [ok2] and so is the $500 [ok3] in the box. [chk] What about a check from a customer? [chk1] If it's [tod] dated today, Bear can take it to the bank today. That's cash. [jan] But this one is dated January 15, and Bear agreed to wait until then. So [ti2] on December 31, it's still [rec] a receivable. [bnc] What if a check bounces? That's called [nsf] an {NSF|N S F} check, [nsf2] for [nsf3] not sufficient funds. The customer [bnc1] still owes the money, so [nsf4] it goes back to [rec2] receivables. [st] And sometimes there are stamps in the cash box. They [st1] aren't cash either. [st2] You can't pay a supplier with stamps. They're [st3] something you've paid for and haven't used yet, [st4] a prepaid expense.
 
-## The three-month test (test)
+## Three months or less (months)
 
 ```screen
-# The clock starts when Bear buys it
+# A __@m0 cash equivalent__ is almost cash
+[left 38]
+image calendar 1:1 w=480
+[right]
+big @m1 It will soon be __@m2 a known amount of cash__
+list plain
+- @m3 __@m3+0.2* Three months or less__ to go
+- @m4 Counted from __@m5* the day you buy it__
+--- @mm
+# A money market fund __@mm1 usually passes__
+[left 38]
+image coin-jar 1:1 w=480
+[right]
+list plain
+- @mm2 It holds __@mm3 very short loans__
+- @mm4 You can take money out __@mm5 at any time__
+- @mm6 Bear Co.'s $10,000 __@mm6+0.5* stays on the list__
+--- @tb
+# Two bills that __@ti1 pay on the same day__
 timeline 0..6
-- @b 0 August 1 ;; Buys bill B
-- @a 4 December 1 ;; Buys bill A
-- @year 5 ^ December 31 ;; One month left on both
-- @paid 6 January 31 ;; Both are paid
-- @long span row=2 gray 0..6 Bill B: 6 months, so a short-term investment
-- @short span row=1 green 4..6 Bill A: 2 months
-text @rule A cash equivalent has an **original maturity of three months or less**, counted from the day the company buys it.
---- @wrong
-# Two clocks that do not count
-table | The wrong clock | From purchase to maturity
-- @cp Commercial paper | < @cp ~~@cp2 Issued for nine months~~ | < @cp2 **Two months** ;; Cash equivalent
-- @cd Certificate of deposit | < @cd ~~@cd2 One month left~~ | < @cd2 **Six months** ;; Short-term investment
+- @b1 0 August 1 ;; Buys the $14,000 bill
+- @a1 4 December 1 ;; Buys the $10,000 bill
+- @tb1 6 January 31 ;; Both pay
+- @b2 span gray 0..6 row=2 __@b2+0.3 Six months__
+- @a2 span green 4..6 __@a2+0.3 Two months__
+text @a3 The $10,000 bill is __@a4* a cash equivalent__
+text @b3 The $14,000 bill is __@b4* a short-term investment__
+--- @why
+# What is left today __@ti2=yellow does not matter__
+[left 38]
+image same-bills 1:1 w=500
+[right]
+big @why1 On December 31, both have // __@why2 one month left__
+list plain
+- @why3 One is cash, and one is not
+- @why4 Only __@why5* the day Bear Co. bought it__ counts
 ```
 
-The test is three months. [a] Bear bought bill A on December 1, [paid] and it's paid on January 31. [short] That's two months, so it's a cash equivalent. [b] Bill B was bought much earlier, on August 1. [long] That's six months, which is too long, so bill B is a short-term investment. [year] Now look at December 31. Each bill has just one month left, and it doesn't matter. [rule] The rule counts from the day that Bear buys it, and the clock never starts over. Bill B won't become a cash equivalent just by getting closer to January. [wrong] The exam has two ways to make you watch the wrong clock. [cp] One is to tell you when something was issued. Say Bear buys some commercial paper that was issued for nine months, but it buys it with two months to go. [cp2] That's a cash equivalent. The other seven months were somebody else's. [cd] The second is to tell you how much time is left at year-end. A certificate of deposit might have one month left. [cd2] But if Bear bought it for six months, it's a short-term investment.
+The line isn't only for cash. It's for cash and [m0] cash equivalents. These are [m1] investments that will turn into [m2] a known amount of cash, so soon that a change in interest rates hardly matters. How soon is that? [m3] Three months or less. And here's what people forget: [m4] you count from [m5] the day you buy it. [mm] A money market fund [mm1] usually passes. [mm2] It holds [mm3] very short loans, and [mm4] you can take your money out [mm5] whenever you want. So [mm6] Bear's $10,000 stays. [tb] Now the two Treasury bills. Both of them [ti1] pay on the same day, [tb1] January 31. [a1] Bear bought the $10,000 bill on December 1. That's [a2] two months before it pays, so [a3] it's [a4] a cash equivalent. [b1] Bear bought the $14,000 bill back on August 1. That was [b2] six months before. [b3] So it's [b4] a short-term investment, and it comes off the list. [why] Look at them [why1] on December 31, and you can't tell them apart. They both have [why2] one month left. But [why3] one is a cash equivalent and the other isn't, because what's left today [ti2] doesn't matter. [why4] What counts is [why5] the day Bear bought it.
 
-## Checks, stamps, and the petty cash box (paper)
+## The clock starts when you buy (clock)
 
 ```screen
-# If Bear cannot spend it yet, it is not cash
-cards
-- @check :calendar-clock: Post-dated check ;; A receivable
-- @nsf :undo-2: Returned check ;; A receivable
-- @stamps :mail: Postage stamps ;; A prepaid expense
---- @box
-# Only the currency in the box is cash
-stack max=500 Bear's $500 petty cash fund, before it is refilled
-- @currency green 120 $120 ;; Currency
-- @receipts gray 340 $340 ;; Receipts for money already spent
-- @short (hatch) 40 $40
-list
-- @refill A check for **$380** brings the currency back to $500
-- @expense The missing $40 is charged to **cash over and short**
+# The clock starts when __@ti1 you buy__
+table What Bear Co. buys | Whole life | Left when bought | So it is
+- @cp Commercial paper | @cp1 9 months | @cp2 ((@cp2+0.4 2 months)) | @cp3 __@cp3+0.2 A cash equivalent__
+- @cd A certificate of deposit | @cd1 6 months | @cd2 ((@cd2+0.4=black 6 months)) | @cd3 __@cd3+0.2=yellow An investment__
+text @cd4 With one month to go, the certificate is __@cd5* still an investment__
+--- @brk
+# Now Berkshire Hathaway's __@ti2 two lines__ make sense
+logo berkshire-hathaway
+[left 38]
+image safe 1:1 w=480
+[right]
+list plain
+- @q1 In cash: bills with maturities of // "__@q2=line three months or less when purchased__"
+- @q3 That was __@q4 about $18 billion__ of them
+- @q5 On the other line: __@q6 $321 billion__
+small Rounded, from Berkshire Hathaway's Form 10-K for 2025
+--- @pol
+# Each company __@pol1 writes its own policy__
+buckets h=200
+- @pol2 ![plan] It can be stricter
+  - @pol3 Count __@pol4 fewer things__ as equivalents
+  - @pol5 But never __@pol6=yellow go past three months__
+- @chg ![calendar] It can change its mind
+  - @chg1 That is __@chg2 a change in principle__
+  - @chg3 So it __@chg4 redoes the earlier years__
 ```
 
-Next, the other things in the drawer. [check] There's a customer's check for $3,000, but it's dated January 15. Until then, the customer still owes Bear the money, so it's a receivable. [nsf] A check that the bank sends back for insufficient funds is a receivable, too. [stamps] And if there are postage stamps in the drawer, they're a prepaid expense. They'll mail a letter, but they won't pay a supplier. [box] Petty cash does count, but be careful with it. Bear keeps $500 in a box for small bills. By late December, [currency] there's only $120 of currency in there. [receipts] There are receipts for $340, but that money is gone. [short] And $40 is simply missing. Only the currency is cash. [refill] So at year-end, Bear writes a check for $380, and the box really does hold $500. [expense] That's also when it records the expenses from the receipts, and charges the $40 to an account called cash over and short.
+So the clock [ti1] starts when you buy, and the age of the thing itself doesn't count. [cp] Take commercial paper, which is a company's short-term promise to pay. This one runs for [cp1] nine months. But Bear buys it from another investor, with only [cp2] two months left. For Bear, it's [cp3] a cash equivalent. [cd] Now take a certificate of deposit that runs for [cd1] six months, and Bear buys it [cd2] on the first day. That's [cd3] an investment. [cd4] And when it's down to one month, it's [cd5] still an investment. [brk] That's what happened at Berkshire Hathaway. [q1] In cash, it counts investments with maturities of [q2] three months or less when purchased. [q3] About [q4] $18 billion of its Treasury bills passed. [q5] The other [q6] $321 billion [ti2] didn't. [pol] A company also [pol1] has to choose a policy, and tell its readers. [pol2] It can be strict, [pol3] and count [pol4] fewer things as cash equivalents. [pol5] But it can never [pol6] stretch the three months. [chg] And if it changes the policy later, [chg1] that's [chg2] a change in accounting principle, [chg3] so it [chg4] redoes the earlier years that it shows.
 
-## Money with strings attached (strings)
+## The petty cash box (petty)
 
 ```screen
-# Two banks, and three different answers
-buckets
-- @first :landmark: First Bank
-  - Checking, $52,500 ;; Cash
-  - @loan Savings held for the loan, $15,000 ;; @loan2 Restricted cash
-- @second :landmark: Second Bank
-  - @over Checking, overdrawn by $5,000 ;; @over2 A current liability
-note @same When an overdraft can be netted ;; Only against another account at the same bank
+# Petty cash pays for __@ti1 small things__
+[left 38]
+image petty-keeper 1:1 w=500
+[right]
+big @five Bear Co.'s box always holds __@five1 $500__
+list plain
+- @cu __@cu1 One person__ looks after it
+- @pay Money goes out, and __@pay1 a receipt goes in__
+- @pay2 __@pay3=yellow No entry__ yet
+--- @cnt
+# On December 30, __@ti2 $40 is missing__
+stack max=500 h=110 The $500 that should be in the box
+- @n1 gray 120 __@n1+0.4 $120__ ;; Money
+- @n2 green 340 __@n2+0.4 $340__ ;; Receipts
+- (hatch) @n4 gray 40 __@n4+0.4 $40__ ;; Missing
+eq @f0 $500 - $120 = | @f1 ((@f1+0.3 $380)) to fill it up again
+--- @ent
+# The expenses go on the books __@ti3 when you fill it__
+journal December 30, Year 1
+- @e1 Dr __@e1+0.2 Office expenses__ | 340
+- @e2 Dr __@e2+0.2 Cash over and short__ | 40
+- @e3 Cr __@e3+0.2 Cash__ | 380
+text @ov8 Too much in the box? Then it is __@ov9 a credit__
+--- @no
+# The petty cash account __@no1=yellow does not move__
+[left 46]
+tacct Petty cash
+- @no3 left Set up | 500
+- @no2 left (total) Still in the box | ((@no2+0.4 500))
+[right]
+list plain
+- @no4 It only moves for // __@no5 a bigger or a smaller box__
+- @no6 __@no7* Fill it at year-end__, // or the expenses miss the year
 ```
 
-[first] Now the bank accounts. Checking at First Bank is cash, so that one's easy. [loan] But Bear also has $15,000 in a savings account there. Its loan agreement says that the money has to stay put, so Bear can't use it. [loan2] That's restricted cash. If it's material, it goes on a line of its own, current or noncurrent, depending on what it's for and when it'll be used. [second] Then there's Second Bank. [over] Bear's account there is overdrawn by $5,000, and the list subtracts that from the money at First Bank. But Second Bank doesn't care what Bear keeps somewhere else. [over2] Bear owes it $5,000, and that's a current liability. [same] An overdraft can be netted only against another account at the same bank.
+Now the petty cash. It's a small box of money for [ti1] small things, like parking and postage. [cu] One person [cu1] looks after it. [five] Bear's box is always supposed to hold [five1] $500, in money and receipts together. [pay] When somebody takes money out, [pay1] a receipt goes in. And [pay2] nobody makes [pay3] an entry yet. [cnt] On December 30, somebody counts the box. It holds [n1] $120 in money and [n2] $340 in receipts. That's only $460. [n4] So $40 [ti2] is missing. [f0] To get back to $500 in money, Bear writes a check for [f1] $380. [ent] And [ti3] that's when the expenses go on the books. [e1] Debit the expenses for $340, from the receipts. [e2] Debit cash over and short for the missing $40, which is an expense too. [e3] And credit cash for $380. [ov8] If there were too much in the box, cash over and short would be [ov9] a credit, a bit of revenue. [no] Notice that the petty cash account [no1] doesn't move. [no3] It was set up at $500, and [no2] it's still $500. [no4] It only changes if Bear wants [no5] a bigger or a smaller box. [no6] And always [no7] fill the box at year-end, or those expenses miss the year.
 
-## The right total (total)
+## Money that is locked away (locked)
 
 ```screen
-# From $100,000 to $73,000
-bridge h=430 max=100 min=40 $
-- @draft (start) First draft | 100
-- @m1 Bill B | -14
-- @m2 Restricted savings | -15
-- @m3 Customer's check | -3
-- @m5 Overdraft | +5
-- @right (total) Cash and equivalents | 73
-small @draft In thousands of dollars. The bars start at $40.
---- @flows
-# The cash flow statement puts one thing back
-stack max=90 Balance sheet: cash and cash equivalents
-- @flows gray 73 $73,000
-stack @scf max=90 Statement of cash flows: cash at the end of the year
-- @scf gray 73 $73,000
-- @back green 15 $15,000 ;; Restricted
-eq @sum $73,000 + $15,000 | **= $88,000**
+# Restricted cash is yours, but __@ti1=yellow you can't spend it__
+logo lyft
+stack max=1132 h=90 Cash and cash equivalents
+- @ly1 gray 1132 __@ly1+0.5 $1.1 billion__
+stack max=1132 h=90 Restricted cash, on a line of its own
+- @ly2 green 705 __@ly2+0.5 $705 million__
+text @ly3 Most of it is held as "__@ly4=line collateral for insurance purposes__"
+small Rounded, from Lyft's Form 10-K for 2025
+--- @sv
+# Bear Co.'s $15,000 is __@ti2 stuck behind a loan__
+[left 38]
+image locked-jar 1:1 w=480
+[right]
+big @sv1 A compensating balance
+list plain
+- @sv2 It stays in the bank // __@sv3 until the loan is paid__
+- @sv4 Off the cash line, and onto // __@sv5* a line of its own__
+--- @cn
+# Current or noncurrent? Ask __@cn0 what it is for__
+cards h=250
+- @cn1 ![bills] __@cn1+0.4 Bills due next year__ ;; @cn2 Current
+- @cn3 ![ski-factory] __@cn3+0.2 A new factory__ ;; @cn4 __@cn4+0.2* Noncurrent__
+text @cn5 Even if it is spent __@cn6 in six months__, it turns into __@cn7 a long-term asset__
 ```
 
-Now fix the list. [draft] Start with $100,000. [m1] Take out bill B, [m2] the restricted savings, [m3] and the customer's check. [m5] And then something goes up. The draft subtracted the overdraft, so add that $5,000 back. [right] Cash and cash equivalents are $73,000. [flows] That's what the balance sheet shows. [scf] But the statement of cash flows is different, and the exam likes to check that you know it. Its beginning and ending totals [back] include restricted cash. [sum] So the ending balance there is $88,000.
+Some cash belongs to you, but [ti1] you aren't free to spend it. That's called restricted cash. At the end of 2025, Lyft had about [ly1] $1.1 billion of cash and cash equivalents. And it had another [ly2] $705 million on a separate line, for restricted cash. [ly3] Most of that was held as [ly4] collateral for insurance. [sv] Bear has some too. A bank lent it money, and until the loan is paid, Bear [ti2] has to leave $15,000 in a savings account there. That's called [sv1] a compensating balance. [sv2] The money's stuck [sv3] until the loan is gone. [sv4] So it comes off the cash line, and gets [sv5] a line of its own. [cn] Is that line current or noncurrent? Look at [cn0] what the money's for, and when it'll be used. [cn1] If it's for bills that are due next year, [cn2] it's current. [cn3] If it's for a new factory, [cn4] it's noncurrent. [cn5] And that's true even if Bear pays the builder [cn6] in six months, because the money is about to turn into [cn7] a long-term asset.
 
-## The policy (policy)
+## An account below zero (over)
 
 ```screen
-# A policy can narrow the group, but never widen it
-svg h=430
-<ellipse data-at="limit" cx="640" cy="215" rx="620" ry="205" style="fill:none;stroke:var(--text);stroke-width:4" />
-<text data-at="limit" x="640" y="100" text-anchor="middle">Bought with three months or less to go</text>
-<ellipse data-at="own" cx="455" cy="255" rx="350" ry="110" style="fill:var(--tint)" />
-<text data-at="own" x="455" y="250" text-anchor="middle" font-weight="500">What Bear's policy calls</text>
-<text data-at="own" x="455" y="294" text-anchor="middle" font-weight="500">a cash equivalent</text>
-<g data-at="narrow"><circle cx="880" cy="255" r="13" style="fill:var(--text)" /><text x="915" y="250" font-weight="500">Bill A</text><text x="915" y="294" style="fill:var(--quiet)">Can be left out</text></g>
-<g data-at="never"><circle cx="1360" cy="255" r="13" style="fill:var(--text)" /><text x="1395" y="250" font-weight="500">Bill B</text><text x="1395" y="294" style="fill:var(--quiet)">Always out</text></g>
-note @change A new policy is a change in accounting principle ;; It has to be preferable, and the earlier years shown are restated.
+# An overdraft is __@ti1 a debt__
+[left 38]
+image banker 1:1 w=500
+[right]
+big @ov Bear Co.'s checks came to // __@ov1 $5,000 too much__
+list plain
+- @ov2 Second Bank __@ov3 paid them anyway__
+- @ov4 So Bear Co. __@ov5* owes the bank__
+--- @two
+# Taking it off the cash __@ti2=yellow hides the debt__
+table | Cash in the bank | Owed to a bank
+- @t1 On the draft list | ((@t1+0.4=black $47,500)) | @t2 ((@t2+0.3=black 0))
+- @t3 Done right | ((@t3+0.4 $52,500)) | @t4 ((@t4+0.3 $5,000))
+--- @sb
+# There is __@sb0 one exception__
+cards h=250
+- @sb1 ![bank] __@sb1+0.4 Two accounts at one bank__ ;; Can be shown // as one number
+- @sb2 ![two-wallets] __@sb2+0.3 Accounts at two banks__ ;; Stay apart
 ```
 
-One last thing about that three-month test. [limit] It's a limit, not an order. [own] Each company sets its own policy for which of these investments it calls cash equivalents, and it tells its readers what the policy is. [narrow] Bear could decide to report every Treasury bill as a short-term investment, even bill A. That's allowed, because it makes the group smaller. [never] But no policy can bring in bill B. [change] And if Bear changes its policy later, that's a change in accounting principle. It has to be preferable, and it's applied retrospectively, so the earlier years it shows are restated to match.
+The last one is the account at Second Bank. [ov] Bear wrote checks for [ov1] $5,000 more than it had there, and [ov2] the bank [ov3] paid them anyway. [ov4] So now Bear [ov5] owes the bank $5,000. That's [ti1] a debt, and it goes with the current liabilities. [two] The bookkeeper just took it off the First Bank balance. [t1] So the list shows $47,500 in the bank, and it [ti2] hides the debt. [t2] It says Bear owes nothing. [t3] Done right, there's $52,500 of cash, and [t4] $5,000 that Bear owes. [sb] There's [sb0] one exception. If Bear had another account, with money in it, [sb1] at the same bank, it could show the two as one number. [sb2] But First Bank and Second Bank are two different banks.
+
+## The corrected balance sheet (total)
+
+```screen
+# The list was __@ti1 $27,000 too high__
+bridge h=470 $
+- @z1 (start) Draft list | 100000
+- @z2 Treasury bill // from August | -14000
+- @z3 Restricted // savings | -15000
+- @z4 Check for // January | -3000
+- @z5 Overdraft | +5000
+- @z6 (total) Cash and // equivalents | ((@z6+0.4 73000))
+--- @bs
+# Each one goes __@bs1 where it belongs__
+statement Bear Co. ;; Part of the balance sheet, December 31, Year 1
+- (label) Current assets
+- @s1 > __@s1+0.2 Cash and cash equivalents__ | $73,000
+- @s2 > __@s2+0.2 Short-term investments__ | 14,000
+- @s3 > __@s3+0.2 Accounts receivable__: the January check | 3,000
+- (label) Noncurrent assets
+- @s4 > __@s4+0.2 Restricted cash__ | 15,000
+- (label) Current liabilities
+- @s5 > __@s5+0.2 Bank overdraft__ | 5,000
+--- @cf
+# The cash flow statement ends at __@ti3 $88,000__
+[left 38]
+image explains-books 1:1 w=520
+[right]
+big @cf1 It __@cf2* counts restricted cash too__
+eq @cf3 $73,000 | @cf4 + $15,000 | @cf5 = ((@cf5+0.3 $88,000))
+text @cf6 Bear Co. shows __@cf7 how the two connect__
+--- @wh
+# So check __@wh0 which statement__ the question means
+table Bear Co.'s cash, on | December 31, Year 1
+- @wh1 The balance sheet | ((@wh1+0.5 $73,000))
+- @wh2 The statement of cash flows | ((@wh2+0.7 $88,000))
+```
+
+Now let's correct the list. It starts at [z1] $100,000. [z2] The August Treasury bill comes off, and so do [z3] the restricted savings and [z4] the check for January. [z5] The overdraft goes back on, because it was never negative cash. That leaves [z6] $73,000. So the list was [ti1] $27,000 too high. [bs] Here's [bs1] where everything goes. [s1] Cash and cash equivalents are $73,000. [s2] The August bill is a short-term investment. [s3] The check goes back into accounts receivable. [s4] The restricted cash is noncurrent, because Bear's loan runs for three more years. And [s5] the overdraft is down in the current liabilities. [cf] There's one more place to look. The statement of cash flows [cf1] is different, because its total [cf2] counts restricted cash too. So it ends with [cf3] $73,000 [cf4] plus $15,000, which is [cf5] [ti3] $88,000. [cf6] Bear shows its readers [cf7] how the two connect. [wh] So when a question asks for cash, check [wh0] which statement it means. [wh1] On the balance sheet, it's $73,000. [wh2] On the statement of cash flows, it's $88,000. Both are right.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# In or out?
+# What goes on the cash line?
 recap
-- @r1 Free to spend today | @r1 Cash
-- @r2 Three months or less from purchase | @r2b Cash equivalent
-- @r3 Post-dated or returned check | @r3b Receivable
-- @r4 Restricted cash | @r4b Separate, but in the cash flow totals
-- @r5 Overdraft | @r5b A current liability
+- @r1 :coins: Cash | @r1b You can __@y1* spend it today__, on anything
+- @r2 :calendar: Cash equivalents | @r2b Three months or less, // from __@y2* the day you buy__
+- @r3 :mail: A check for January | @r3b __@y3* A receivable__
+- @r4 :archive: Petty cash | @r4b Expenses are recorded // when you __@y4* fill the box__
+- @r5 :lock: Restricted cash | @r5b __@y5* Its own line__, but in // the cash flow total
+- @r6 :landmark: An overdraft | @r6b __@y6* A current liability__
 ```
 
-Here it is on one screen. [r1] If the company can spend it today, it's cash. [r2] If it was bought with three months or less to go, [r2b] it can be a cash equivalent. [r3] A check that can't be cashed yet, or that came back, [r3b] is a receivable. [r4] Restricted cash [r4b] is reported separately, but it's part of the totals in the statement of cash flows. [r5] And an overdraft [r5b] is a liability, unless there's another account at the same bank to net it against.
-
-## Your turn (question)
-
-Now you try one from the book. Bear Co. gives you three lines from its balance sheets, and the question is about its statement of cash flows. Decide which lines belong in that statement's totals. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Bear: cash went up by $20,000
-[left 56]
-stack max=180 January 1
-- @c1 gray 120 $120,000 ;; Cash, equivalents
-- @r1 green 40 $40,000 ;; Restricted
-stack max=180 December 31
-- @c2 gray 150 $150,000 ;; Cash, equivalents
-- @r2 green 30 $30,000 ;; Restricted
-eq @d $180,000 - $160,000 | @ok **= $20,000**
-[right]
-answers
-- @ok $20,000
-- @x1 $30,000 ;; Leaves out restricted cash
-- @x2 $45,000 ;; Counts the stock
-- @x3 $85,000 ;; Net income
-```
-
-The balance sheet keeps restricted cash apart, but the statement of cash flows puts it back in. So two of the three lines count. [c1] On January 1, Bear has $120,000 of cash and cash equivalents, [r1] and $40,000 that's restricted. That's $160,000. [c2] On December 31, it has $150,000, [r2] and $30,000 that's restricted. That's $180,000. [d] Take one from the other, [ok] and the statement has a $20,000 increase to explain. Now the wrong answers. [x1] $30,000 is the increase without the restricted cash. That went down by $10,000. [x2] $45,000 counts the equity securities, too. But stock is never a cash equivalent. Nobody can tell you today what it will sell for. [x3] And $85,000 is net income, which is what Bear earned, not how much more cash it has.
+Here's the whole thing. [r1] Cash is money that [r1b] you can [y1] spend today, on anything. [r2] A cash equivalent [r2b] has three months or less to go, counted from [y2] the day you buy it. [r3] A check that's dated for January [r3b] is [y3] a receivable in December. [r4] The petty cash expenses [r4b] go on the books when you [y4] fill the box. [r5] Restricted cash [r5b] gets [y5] its own line, but it counts in the total on the statement of cash flows. [r6] And an overdraft [r6b] is [y6] a current liability.
 
 ## Where to go next (outro)
 
-That's what counts as cash. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation with a whole schedule of cash to sort out. [next] In the next video, we'll check that checking account against the bank's own records. [date] See you there.
+So the next time you hear how much cash a company has, ask what's in the number. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll check the cash on a company's books against the bank's own records. [date] See you there.

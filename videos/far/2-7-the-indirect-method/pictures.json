@@ -1,0 +1,6 @@
+{
+  "machine-no-cash": {"shape": "square", "shows": "A tall white and gray soft ice cream machine with one green lever stands on a tile, a little worn, with a few small scratches on its side. Beside it on the ground stands a small charcoal metal cash box, closed tight. No words or numbers."},
+  "machine-sold": {"shape": "square", "bears": ["panda", "brown"], "heads": [[0.27, 0.08], [0.76, 0.08]], "shows": "On the left, a giant panda in a gray work jacket holds a green hand truck with a tall white and gray soft ice cream machine standing on it, and reaches out a plain white check with its free paw. On the right, a brown bear in a green apron takes the check. No words or numbers."},
+  "tubs-delivered": {"shape": "square", "shows": "An open wooden crate full of round white ice cream tubs with green lids stands on a tile in front of the closed green door of a small white shop. One white bill with plain gray lines leans against the crate. No words or numbers."},
+  "machine-crate": {"shape": "square", "shows": "A large wooden crate with its front board taken off stands on a tile with a little snow around it, and shows a new charcoal and green packing machine inside. One white bill with plain gray lines is tucked under the green strap around the crate. No words or numbers."}
+}

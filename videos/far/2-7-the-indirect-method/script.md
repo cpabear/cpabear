@@ -3,227 +3,319 @@ number: 2.7
 title: Cash flows 2: the indirect method
 subtitle: From net income to cash from operations
 bear: calculator
-strip: Net income | Noncash expenses | Gains and losses | Operating accounts
-question: MCQ-FAR-01057
+voice: Rob
+spoken: shine
 links: Statement of Cash Flows: the chapter, practice questions, and simulations
 ---
 
-## A company that made money and ran out of cash (hook)
+## Profit, and no cash (hook)
 
 ```screen
-# W. T. Grant, a chain of stores
-cards
-- @price :trending-up: 1973: investors are happy ;; The stock sells for nearly 20 times earnings
-- @cash :trending-down: Through 1973: cash is not ;; Operations use more cash than they bring in
-- @fail :store: 1975 ;; Bankrupt
---- @gap
-eq @gap Net income | is not cash
-```
-
-W. T. Grant was a chain of stores, and to investors in 1973, it looked like a healthy one. [price] Investors were paying nearly 20 times earnings for its stock. [cash] But over the years up to then, its operations had used more cash than they brought in. [fail] In 1975, it went bankrupt. [gap] Net income isn't cash, and there's a statement that shows you the difference. [title] In this video, you'll learn to build the part of it that matters most: cash from operations, by the indirect method.
-
-## Why net income and cash differ (why)
-
-```screen
-# Three reasons net income is not cash
-list numbers
-- @r1 Expenses that use no cash ;; Depreciation, amortization, depletion
-- @r2 Gains and losses that belong in another section ;; Selling equipment is investing, not operating
-- @r3 Timing on the operating accounts ;; Sold but not collected, used but not paid
-note @start2 The indirect method ;; Start with net income, then undo each difference.
-```
-
-Net income is an accrual number. It counts sales you haven't collected yet, and costs you haven't paid. So how does it get to cash? There are only three kinds of difference. [r1] First, some expenses use no cash at all. Depreciation is the big one. [r2] Second, some gains and losses are in net income, but the cash behind them belongs in another section of the statement. [r3] And third, timing. You made the sale, but the customer hasn't paid. Or you used the supplies, but you haven't paid for them. [start2] The indirect method starts with net income, and undoes those differences one at a time. Almost every company uses it, and it's the one the exam tests most.
-
-## Start with Bear Co. (start)
-
-```screen
-strip 1
-strip done 1 @ni $180,000
-# How much cash came in from operations?
-[left 48]
-table
-- @ni Net income | 180,000
-- @l1 Depreciation expense | 45,000
-- Amortization of patent | 5,000
-- @l2 Gain on sale of equipment | 12,000
-- Loss on sale of investment | 8,000
+# The indirect method __@ti1 starts with net income__
+svg h=320
+<picture name="report" x="150" y="230" width="210" height="210" data-at="s1" />
+<text x="150" y="290" text-anchor="middle" font-weight="500" data-at="s1" hl="s1b">Net income</text>
+<arrow x="340" y="100" width="560" height="64" class="green" data-at="s2" size="34" text="Take out what was not cash" />
+<picture name="safe" x="1090" y="230" width="210" height="210" data-at="s3" />
+<text x="1090" y="290" text-anchor="middle" font-weight="500" data-at="s3" hl="s3b">Cash from operations</text>
+text @s4 Almost every company __@s4b* does it this way__
+--- @nf
+# In 2019, Netflix __@ti2 made a profit__
+logo netflix
+[left 38]
+image movie-night 1:1 w=480
 [right]
-table
-- @l3 Increase in receivables | 25,000
-- Decrease in inventory | 15,000
-- Increase in payables | 10,000
-- Decrease in wages payable | 3,000
-- Increase in deferred taxes | 7,000
+table In billions | 2019
+- @n1 __@n1b Net income__ | ((@n1c $1.9))
+- @n2 __@n2b Cash from operations__ | ((@n2c=black ($2.9)))
+text @n3 The business __@n3b=yellow* used up cash__
+small Rounded, from Netflix's Form 10-K for 2019
 ```
 
-Here's Bear Co. [ni] It earned $180,000 this year. Below that is everything you need, and you'll get a list a lot like this one on the exam. [l1] Two noncash expenses. [l2] A gain, and a loss. [l3] And five balance sheet accounts that went up or down. Notice that the list doesn't tell you which ones to add and which to subtract. That's the whole skill, so let's take the three groups in order.
+The indirect method [ti1] starts with net income. [s1] You take [s1b] the profit from the income statement, [s2] take out everything in it that wasn't cash, [s3] and end with [s3b] cash from operations. [s4] Almost every company [s4b] does it this way, and it's what the exam asks about most. [nf] The two can be very far apart. In 2019, Netflix [ti2] made a profit. [n1] Its [n1b] net income was [n1c] $1.9 billion. [n2] But its [n2b] cash from operations was [n2c] minus $2.9 billion. [n3] It earned money, and the business still [n3b] used up cash. How can both be true? [title] In this video, we'll take one company from net income to cash, in three steps: [noncash] expenses that use no cash, [gains] gains and losses, [accounts] and what customers and suppliers still owe. [total] Then we'll put it together, [machine] look at a common trap, [real] and come back to Netflix.
 
-## Noncash expenses (noncash)
+## Start with net income (start)
 
 ```screen
-strip 2
-strip done 2 @sum +$50,000
-# Add back expenses that used no cash
-[left 52]
-journal Depreciation
-- @entry Dr Depreciation expense | 45,000
-- Cr Accumulated depreciation | 45,000
-text @nocash ==@nocash+0.6 Cash is nowhere== in this entry
+# __@ti1 Bear Co.__ makes ice cream
+[left 38]
+image ice-cream 1:1 w=500
 [right]
-bridge h=430 max=250 $
-- @entry (start) Income | 180
-- @dep Depreciation | +45
-- @amort Patent | +5
---- @trap
-# Depreciation is not a source of cash
-stack max=225 Income before depreciation: $225,000
-- @trap gray 180 $180,000 ;; Net income
-- @trap green 45 $45,000
-list
-- It was only ==@only subtracted== to reach net income
-- @addb So add it back, and you are at $225,000 again
+table This year |
+- @a1 __@a1b Net income__ | ((@a1c $180,000))
+- @a2 Cash from operations | ((@a2b=black ?))
+--- @three
+# Three kinds of things __@ti2 need fixing__
+cards h=230
+- @b1 ![ice-cream-machine] Noncash expenses ;; __@b1b Add them back__
+- @b2 ![coins-down] Gains and losses ;; __@b2b Take them out__
+- @b3 ![invoice] Operating accounts ;; __@b3b* Adjust for the change__
 ```
 
-Start with depreciation. [entry] Here's the entry. Debit depreciation expense, credit accumulated depreciation. [nocash] Look for cash. It isn't there. The expense brought net income down, but nobody wrote a check. So we put it back. [dep] Add $45,000 for depreciation. [amort] The patent works the same way, so add $5,000 of amortization. [sum] That's $50,000 so far. [trap] Now, one thing the exam likes to test. Depreciation is not a source of cash. A company can't raise money by depreciating faster. [only] We add it back only because it was subtracted in the first place. [addb] Before depreciation, Bear had $225,000 of income. Adding back the $45,000 just gets us there again.
+Our company is [ti1] Bear Co., and it makes ice cream. [a1] This year, its [a1b] net income was [a1c] $180,000. [a2] How much cash [a2b] did the business bring in? Net income was built with accrual accounting, so [ti2] three kinds of things need fixing. [three] [b1] First, some expenses don't use any cash, so we [b1b] add them back. [b2] Second, there are gains and losses that belong somewhere else, so we [b2b] take them out. [b3] And third, some sales haven't been collected, and some bills haven't been paid. For those, we [b3b] adjust for the change in each account.
+
+## Expenses that use no cash (noncash)
+
+```screen
+# Depreciation __@ti1 has no cash in it__
+[left 38]
+image machine-no-cash 1:1 w=460
+[right]
+journal This year's depreciation
+- @d1 Dr __@d1b Depreciation expense__ | 45,000
+- @d2 Cr __@d2b Accumulated depreciation__ | 45,000
+text @d3 It lowered net income, so __@d3b* add it back__
+--- @pat
+# Amortization __@ti2 works the same way__
+stack max=230000 Net income, plus the noncash expenses
+- @p1 gray 180000 $180,000 ;; Net income
+- @p2 green 45000 __@p2b $45,000__ ;; Depreciation
+- @p3 dark 5000 __@p3b $5,000__ ;; Patent
+big @p4 So far, that is __@p4b* $230,000__
+--- @src
+# Depreciation is __@ti3=yellow not a source of cash__
+table | Before | After
+- @e1 Net income | $180,000 | ((@e1b=black $165,000))
+- @e2 Depreciation | 45,000 | ((@e2b=black 60,000))
+- (total) @e3 Added together | $225,000 | ((@e3b $225,000))
+text @e4 More depreciation moves __@e4b* both lines__, and no cash // (leaving taxes aside)
+```
+
+Start with depreciation. Look at the entry, and you'll see that it [ti1] has no cash in it. [d1] Bear debits [d1b] depreciation expense for $45,000 [d2] and credits [d2b] accumulated depreciation. [d3] The expense lowered net income, but nobody was paid, so we [d3b] add it back. [pat] Amortization [ti2] works the same way. [p1] Begin with $180,000. [p2] Add [p2b] the depreciation, [p3] then add $5,000 for [p3b] a patent on a freezing process. [p4] So far, that's [p4b] $230,000. [src] It's easy to think that depreciation brings in cash. It [ti3] doesn't. Say Bear forgot to record $15,000 of it. [e1] Fixing that takes net income down [e1b] to $165,000. [e2] Depreciation goes up [e2b] to $60,000. [e3] Add them, and you get [e3b] the same total as before. [e4] The mistake changed [e4b] both lines, but the cash never moved.
 
 ## Gains and losses (gains)
 
 ```screen
-strip 3
-strip done 3 @sum -$4,000
-# Take gains out, and put losses back
-[left 50]
-table The equipment
-- @book Book value | $30,000
-- @sold Sold for | $42,000
-- @gain (total) Gain | $12,000
-list
-- @inv **Investing** shows ==@whole all $42,000==
-- @twice Left in, the gain counts **twice**
+# Bear Co. sells an old machine __@ti1 at a gain__
+[left 38]
+image machine-sold 1:1 w=460
 [right]
-bridge h=430 max=250 $
-- @start0 (start) So far | 230
-- @minus Gain | -12
-- @plus Loss | +8
+table The sale |
+- @g1 Cash received | ((@g1b=black $42,000))
+- @g2 Carrying amount | (30,000)
+- (total) @g3 Gain, in net income | ((@g3b=black $12,000))
+--- @ent
+# The entry shows __@ti4 where each part goes__
+journal The machine is sold
+- @j1 Dr __@j1b Cash__ | 42,000
+- @j2 Dr Accumulated depreciation | 60,000
+- @j2 Cr Equipment | 90,000
+- @j3 Cr __@j3b=yellow Gain on sale__ | 12,000
+--- @twice
+# The gain would be __@ti2=yellow counted twice__
+buckets h=200
+- @h1 ![packages] Investing
+  - @h1 All of the cash: __@h1b $42,000__
+- @h2 ![report] Net income
+  - @h2 Already holds __@h2b=yellow the $12,000 gain__
+note @h3 In operating activities ;; __@h3b* Subtract the $12,000__
+--- @loss
+# A loss goes __@ti3 the other way__
+table From net income to cash | Amount
+- @l1 Net income, and noncash expenses | $230,000
+- @l2 __@l2b Gain on the machine__ | (12,000)
+- @l3 __@l3b Loss on an investment__ | 8,000
+- (total) @l4 So far | ((@l4b=black $226,000))
+text @l5 The cash from both sales is __@l5b in investing__
 ```
 
-Next, gains and losses. [start0] We're at $230,000. Bear Co. has a $12,000 gain on some equipment. [book] Say that the equipment had a book value of $30,000, [sold] and Bear sold it for $42,000. [gain] The difference is the $12,000 gain, and it's sitting in net income. [inv] But selling equipment is an investing activity. The investing section shows the cash that came in, and that's [whole] the whole $42,000, gain included. [twice] So if you leave the gain in net income, you count that $12,000 twice. [minus] Take it out. Subtract the gain. [plus] A loss is the mirror image. It lowered net income, and the cash from the sale is in investing, so add the $8,000 back. [sum] Together, that's minus $4,000. Subtract gains, add losses.
+Step two is gains and losses. Bear sold an old ice cream machine [ti1] at a gain. [g1] It got [g1b] $42,000 in cash. [g2] The machine was on the books at $30,000, [g3] so there's a gain of [g3b] $12,000. [ent] The journal entry shows [ti4] where each part goes. [j1] Bear debits [j1b] cash for $42,000. [j2] It takes the machine and its accumulated depreciation off the books. [j3] And it credits [j3b] a gain, which goes into net income. [twice] So where does the cash belong? [h1] Selling equipment is investing, and investing shows [h1b] all $42,000. [h2] But net income already has [h2b] the gain in it. If we leave it there, $12,000 is [ti2] counted twice. [h3] So we [h3b] subtract it. [loss] A loss goes [ti3] the other way. [l1] We were at $230,000, [l2] and we subtract [l2b] the gain. [l3] Then Bear also sold an investment, at [l3b] an $8,000 loss. The loss lowered net income, but it isn't cash that Bear paid to anybody. [l5] What it got for the investment is already [l5b] in investing, so we add the loss back. [l4] Now we're at [l4b] $226,000.
 
-## Operating accounts (accounts)
+## What is still owed (accounts)
 
 ```screen
-strip 4
-# When receivables go up, cash is stuck
-stack max=100 An example: $100,000 of sales on account
-- @sales gray 75 $75,000 ;; Collected
-- @stuck green 25 $25,000 ;; Still owed
-list
-- @inni All $100,000 is in **net income**
-- @only Only $75,000 came in as **cash**
-- @sub So subtract the ==@subhl $25,000 increase== in receivables
+# Bear Co.'s customers __@ti1 owe it $25,000 more__
+[left 38]
+image tubs-delivered 1:1 w=460
+[right]
+big @r1 Accounts receivable went up
+list plain
+- @r2 The sale is __@r2b already in net income__
+- @r3 The cash __@r3b=yellow has not come in__
+- @r4 So subtract __@r4b* $25,000__
+--- @tac
+# Its account shows __@ti6 what was collected__
+tacct Accounts receivable
+- @w5 left January 1 | 40,000
+- @w6 left Sales | ((@w6b=black 400,000))
+- @w7 right Collected | ((@w7b 375,000))
+- @w8 left (total) December 31 | 65,000
+text @w9 Sales are $400,000, and the cash is __@w9b* $25,000 less__
+--- @inv
+# Inventory __@ti2 went down by $15,000__
+[left 38]
+image warehouse 1:1 w=460
+[right]
+list plain
+- @i1 It sold ice cream __@i1b from last year's stock__
+- @i2 The cost is __@i2b in this year's expenses__
+- @i3 The cash was __@i3b spent last year__
+big @i4 So add __@i4b* $15,000__
+--- @pay
+# Bills work __@ti3 in the opposite direction__
+cards h=220
+- @q1 ![bills] Accounts payable: up $10,000 ;; It __@q1b kept its cash__: add
+- @q2 ![check] Wages payable: down $3,000 ;; It __@q2b=yellow* paid extra__: subtract
 --- @rule
-# Two rules cover every operating account
-table Account | <Goes up | <Goes down
-- @asset Current asset ;; Receivables, inventory, prepaids | < @assetup **Subtract** ;; Cash is tied up | < @assetdown **Add** ;; Cash is freed
-- @liab Current liability ;; Payables, wages, taxes | < @liabup **Add** ;; You have not paid yet | < @liabdown **Subtract** ;; You paid more than you used
-note @short The short version ;; Assets move against cash. Liabilities move with it.
---- @five
-strip done 4 @five5 +$4,000
-# Bear Co.'s five accounts
-table Account | Change | Effect on cash
-- @a1 Accounts receivable | Up 25,000 | @b1! (25,000)
-- @a2 Inventory | Down 15,000 | @b2! 15,000
-- @a3 Accounts payable | Up 10,000 | @b3! 10,000
-- @a4 Wages payable | Down 3,000 | @b4! (3,000)
-- @a5 Deferred tax liability | Up 7,000 | @b5! 7,000
-- (total) @five5 Total | | 4,000
+# One table __@ti4 for every account__
+table The account | Goes up | Goes down
+- @k1 __@k1b An asset__ | @k2 __@k2b=yellow Subtract__ | @k3 __@k3b Add__
+- @k4 __@k4b A liability__ | @k5 __@k5b* Add__ | @k6 __@k6b=yellow* Subtract__
+--- @dtl
+# Deferred items __@ti5 follow the same rule__
+cards h=220
+- @t1 ![tax-return] Deferred tax liability: up $7,000 ;; Part of the tax expense // is __@t1b not due yet__: add
+- @t2 ![gift-card] Unearned revenue ;; If it goes up, the cash // __@t2b* came in first__: add
+--- @sum
+# All together, they add __@ti7 only $4,000__
+table Change in the account | Amount
+- @f1 __@f1b Accounts receivable, up__ | (25,000)
+- @f2 __@f2b Inventory, down__ | 15,000
+- @f3 __@f3b Accounts payable, up__ | 10,000
+- @f4 __@f4b Wages payable, down__ | (3,000)
+- @f5 __@f5b Deferred tax liability, up__ | 7,000
+- (total) @f6 Operating accounts | ((@f6b $4,000))
 ```
 
-The last group is the one people mix up, so let's slow down. Bear's receivables went up by $25,000. What does that do to cash? [sales] Suppose Bear sold $100,000 on account and collected $75,000 of it. [stuck] The other $25,000 is still owed. [inni] All $100,000 is in net income. [only] But only $75,000 showed up in the bank. [sub] So we have to [subhl] subtract the $25,000 increase. [rule] That logic gives you two rules. [asset] For a current asset, [assetup] an increase is subtracted, because cash is tied up in it. [assetdown] A decrease is added. [liab] A current liability goes the other way. [liabup] If payables went up, you used something and haven't paid for it, so add the increase. [liabdown] If they went down, you paid off more than you used, so subtract. [short] In short, assets move against cash, and liabilities move with it. [five] Now run through Bear's five accounts. Say the answer before I do. [a1] Receivables are up. [b1] Asset, up, subtract $25,000. [a2] Inventory is down. [b2] Asset, down, add $15,000. [a3] Accounts payable, up. [b3] Liability, up, add $10,000. [a4] Wages payable, down. [b4] Subtract $3,000. [a5] And the deferred tax liability went up. [b5] It isn't a current liability, but the same rule works: Bear recorded tax expense that it hasn't paid yet, so add $7,000. [five5] The five accounts add up to $4,000.
+Step three is timing. First, Bear's customers [ti1] owe it $25,000 more than they did a year ago. [r1] So accounts receivable went up. [r2] The sale is [r2b] already in net income, [r3] but the cash [r3b] hasn't come in. [r4] So we subtract [r4b] $25,000. [tac] You can see it [ti6] in the account. [w5] Customers owed $40,000 on January 1. [w6] Bear sold them [w6b] $400,000 of ice cream during the year, [w8] and they owe $65,000 at the end. [w7] So they paid [w7b] $375,000. [w9] That's [w9b] $25,000 less than sales. [inv] Next, inventory [ti2] went down by $15,000. [i1] Bear sold ice cream [i1b] from last year's stock. [i2] The cost is [i2b] in this year's expenses, [i3] but the cash was [i3b] spent last year. [i4] So we add [i4b] $15,000. [pay] Bills work [ti3] in the opposite direction. [q1] Bear owes its milk suppliers $10,000 more than before. It [q1b] kept that cash for now, so we add it. [q2] But wages payable went down by $3,000. It [q2b] paid this year's wages and some of last year's, so we subtract. [rule] So there's [ti4] one table for every account. [k1] When [k1b] an asset goes up, [k2] you [k2b] subtract. [k3] When it goes down, you [k3b] add. [k4] And [k4b] a liability is the reverse. [k5] Up means [k5b] add, [k6] and down means [k6b] subtract. [dtl] Deferred items [ti5] follow the same rule. [t1] Bear's deferred tax liability went up by $7,000, because part of its tax expense [t1b] isn't due yet. So add it. [t2] And when unearned revenue goes up, the cash [t2b] came in before the sale, so you add that, too. [sum] Now add up the five changes. [f1] Subtract 25 for [f1b] receivables. [f2] Add 15 for [f2b] inventory [f3] and 10 for [f3b] accounts payable. [f4] Subtract 3 for [f4b] wages, [f5] and add 7 for [f5b] deferred taxes. [f6] All together, they add [ti7] only [f6b] $4,000. Big changes can cancel out like that, so check each one.
 
-## The finished section (finish)
+## Put it together (total)
 
 ```screen
-# From $180,000 of net income to $230,000
-bridge h=380 max=250 min=100 $
-- @go (start) Net income | 180
-- @g1 Noncash expenses | +50
-- @g3 Gains and losses | -4
-- @g5 Operating accounts | +4
-- @done (total) Operating cash | 230
-small @go In thousands of dollars. The bars start at $100.
---- @stmt
-statement Bear Co. ;; Cash flows from operating activities
-- (hl@brk) Net income | $180,000
-- Depreciation and amortization | 50,000
-- Gain on sale of equipment | (12,000)
-- Loss on sale of investment | 8,000
-- Increase in accounts receivable | (25,000)
-- Decrease in inventory | 15,000
-- Increase in accounts payable | 10,000
-- Decrease in wages payable | (3,000)
-- Increase in deferred tax liability | 7,000
-- (double) (hl@total) Net cash provided by operating activities | $230,000
+# From net income __@ti1 to cash__
+bridge h=340 max=260000 $
+- @u1 (start) Net income | ((@u1b=black 180,000))
+- @u2 Noncash expenses | ((@u2b=black +50,000))
+- @u3 Gains and losses | ((@u3b=black -4,000))
+- @u4 Operating accounts | ((@u4b=black +4,000))
+- @u5 (total) Cash from operations | ((@u5b 230,000))
+text @u6 It is $50,000 more than net income, // and nearly all of that is __@u6b* depreciation__
+--- @clad
+# One word to remember: __@ti2 CLAD__
+table CLAD | What to adjust
+- @c1 __@c1b C__ | Current assets and liabilities, by their change
+- @c2 __@c2b L__ | Losses added, gains subtracted
+- @c3 __@c3b A__ | Amortization, depreciation, and depletion
+- @c4 __@c4b* D__ | Deferred items, by their change
 ```
 
-Put it all together. [go] Start with net income of $180,000. [g1] Add depreciation, and the patent. [g3] Take out the gain, and put back the loss. [g5] Receivables up, subtract. Inventory down, add. Payables up, add. Wages payable down, subtract. Deferred taxes up, add. [done] And you land on $230,000. [stmt] Here it is the way it's printed on the statement. [total] Net cash provided by operating activities, $230,000. [brk] Bear brought in $50,000 more cash than it earned, and this section tells the reader exactly why.
+Now let's go all the way from net income [ti1] to cash. [u1] Net income was [u1b] $180,000. [u2] Noncash expenses add [u2b] 50. [u3] The gain and the loss take away [u3b] 4. [u4] And the operating accounts, all together, add [u4b] 4. [u5] So the business brought in [u5b] $230,000 of cash. [u6] That's $50,000 more than its net income, and nearly all of the difference is [u6b] depreciation. [clad] If you want one word to remember all this, it's [ti2] {CLAD|clad}. [c1] [c1b] C is for current assets and liabilities. [c2] [c2b] L is for losses, which you add, while you subtract gains. [c3] [c3b] A is for amortization, along with depreciation and depletion. [c4] And [c4b] D is for deferred items.
 
-## Two traps (traps)
+## Not every payable counts (machine)
 
 ```screen
-# Two items that do not belong in this section
-buckets
-- @t1 Dividends paid ;; In the question to distract you
-  - @t1a Dividends **paid** are a financing outflow
-  - @t1b They never go through net income, so there is nothing to undo
-- @t2 A payable for equipment ;; Hiding inside accounts payable
-  - @t2a Bear owes a vendor for a new machine
-  - @t2b That is not an operating payable, so leave its change out
+# Some changes __@ti4=yellow do not belong here__
+cards h=220
+- @n5 ![bank] A new bank loan ;; Its principal: __@n5b financing__
+- @n6 ![shareholders] Dividends payable ;; The dividends: __@n6b financing__
+- @n7 ![factory-machine] Owed for equipment ;; The equipment: __@n7b* investing__
+--- @pan
+# Panda Industries owes __@ti1 $70,000 more__
+[left 38]
+image machine-crate 1:1 w=440
+[right]
+stack max=70000 Accounts payable, up $70,000
+- @m1 green 30000 __@m1b $30,000__ ;; Suppliers
+- @m2 gray 40000 __@m2b $40,000__ ;; A new machine
+text @m3 A machine is __@m3b=yellow* not an operating cost__
+--- @calc
+# Add back __@ti2 only the suppliers' part__
+table | The mistake | The answer
+- @o1 Net income | $300,000 | $300,000
+- @o2 Depreciation | 50,000 | 50,000
+- @o3 Accounts payable | ((@o3b=black 70,000)) | ((@o3c 30,000))
+- (total) @o4 Cash from operations | $420,000 | ((@o4b $380,000))
+--- @when
+# The machine shows up __@ti3 when it is paid for__
+timeline 0..12 pad=130
+- @w1 1.5 December ;; __@w1b The machine arrives__
+- @w2 6 December 31 ;; Still owed: __@w2b disclosed__ if significant
+- @w3 10.5 January ;; $40,000 paid: __@w3b investing__
+text @w4 If the seller lends for years instead, the principal is __@w4b* financing__
 ```
 
-Two traps before you try one. [t1] The first is dividends paid. They'll often be on the list, just to see if you use them. [t1a] Dividends paid are a financing outflow. [t1b] They were never in net income, so there's nothing to undo. Leave them out. [t2] The second is a payable for equipment. [t2a] If part of the increase in accounts payable is owed for a new machine, [t2b] that part isn't operating. Take it out of the change before you use it.
+Now for a trap. We only adjust for operating accounts, so some changes [ti4] don't belong here at all. [n5] A new bank loan is [n5b] financing. [n6] So is a change in dividends payable, because [n6b] dividends go to the owners. [n7] And if the company owes money for equipment, that's about [n7b] investing. The last one is easy to miss, because it can hide in accounts payable. [pan] Look at Panda Industries. Its accounts payable went up by [ti1] $70,000. [m1] [m1b] $30,000 is owed to its regular suppliers. [m2] The other [m2b] $40,000 is for a new machine that came in December. [m3] A machine [m3b] isn't an operating cost, so what it owes for one isn't an operating liability. [calc] So we add back [ti2] only the suppliers' part. [o1] Net income is $300,000, [o2] and depreciation adds 50. [o3] If you add [o3b] all 70, you get 420. [o3c] Add just 30, [o4] and you get the right answer, [o4b] $380,000. [when] So where does the machine go? It shows up [ti3] when it's paid for. [w1] In December, [w1b] it arrives, and no cash moves. [w2] At year-end, it's still unpaid, so Panda [w2b] discloses it, if it's significant. [w3] And in January, the payment is [w3b] an investing outflow of the next year. [w4] If the seller had lent Panda the money for several years, paying back the principal would be [w4b] financing.
+
+## Earnings from another company (equity)
+
+```screen
+# Bear Co. also owns part of __@ti1 a cone maker__
+[left 38]
+image cart 1:1 w=460
+[right]
+journal Its share of earnings
+- @x4 Dr __@x4b Investment__ | 60,000
+- @x5 Cr __@x5b Equity in earnings__ | 60,000
+text @x6 There is __@x6b=yellow* no cash line__ here either
+--- @div
+# Only __@ti2 the dividends__ are cash
+table Under the equity method |
+- @x1 __@x1b Its share of the earnings__ | ((@x1c=black ($60,000)))
+- @x2 __@x2b Dividends it received__ | ((@x2c=black 25,000))
+- (total) @x3 Adjustment | ((@x3b ($35,000)))
+```
+
+One more item looks new, but it isn't. Suppose that next year, Bear owns part of [ti1] a company that makes cones, and uses the equity method. [x4] When the cone maker earns money, Bear debits [x4b] its investment [x5] and credits [x5b] its share of the earnings. [x6] There's [x6b] no cash line here, either. [div] The cash comes [ti2] with the dividends. [x1] So subtract [x1b] the share of the earnings, [x1c] $60,000. [x2] The cone maker did pay Bear [x2b] dividends of [x2c] $25,000, so add those. [x3] Together, that's [x3b] $35,000 to subtract.
+
+## Back to Netflix (real)
+
+```screen
+# How Netflix __@ti4 used up cash__
+logo netflix
+[left 38]
+image film-crew 1:1 w=480
+[right]
+big @a5 A new show
+list plain
+- @a6 The cash __@a6b goes out early__
+- @a7 The expense __@a7b=yellow* comes later__, // a piece at a time
+--- @brn
+# Netflix paid for shows __@ti1 before it expensed them__
+logo netflix
+bridge h=380 max=12 min=-4 $
+- @y1 (start) Net income | ((@y1b=black 1.9))
+- @y2 Shows, amortized | ((@y2b=black +9.2))
+- @y3 Shows, paid for | ((@y3b -14.6))
+- @y4 The rest | ((@y4b=black +0.6))
+- @y5 (total) Operating cash | ((@y5b=black -2.9))
+small In billions, rounded, from Netflix's Form 10-K for 2019
+--- @tes
+# In the same year, Tesla __@ti2 did the opposite__
+logo tesla
+table In billions | 2019
+- @z1 __@z1b Net loss__ | ((@z1c=black ($0.8)))
+- @z2 __@z2b Depreciation, amortization, and impairment__ | 2.2
+- @z3 __@z3b Stock paid to employees__ | 0.9
+- @z5 Everything else | 0.1
+- (total) @z4 Cash from operations | ((@z4b $2.4))
+small Rounded, from Tesla's Form 10-K for 2019
+--- @now
+# Later, Netflix's cash __@ti3 caught up__
+logo netflix
+columns h=330 max=12 $
+- @v1 Net income | ((@v1b=black 11.0))
+- @v2 (hi) Cash from operations | ((@v2b 10.1))
+text @v3 In 2025, the two were __@v3b* close together__
+small In billions, rounded, from Netflix's Form 10-K for 2025
+```
+
+So how did Netflix [ti4] make a profit and use up cash? [a5] Think about a new show. [a6] A lot of the cash [a6b] goes out early, to make it or to buy it. [a7] But the expense [a7b] comes later, a piece at a time, as amortization. [brn] So in 2019, it paid for shows [ti1] before it expensed them. [y1] Start with [y1b] $1.9 billion. [y2] Add back the amortization of its shows, [y2b] 9.2. That expense used no cash this year. [y3] But then subtract what it really paid for shows, [y3b] 14.6. [y4] Everything else adds [y4b] 0.6, [y5] and you get to [y5b] minus 2.9. [tes] In the same year, Tesla [ti2] did the opposite. [z1] It had [z1b] a net loss of [z1c] $0.8 billion. [z2] But [z2b] depreciation, amortization, and impairment were 2.2, [z3] and [z3b] the stock that it paid employees was 0.9. [z5] Everything else added 0.1. [z4] So its operations brought in [z4b] $2.4 billion. [now] And later, Netflix's cash [ti3] caught up. [v1] In 2025, its net income was [v1b] $11 billion, [v2] and its operations brought in [v2b] $10.1 billion. [v3] By then, the two were [v3b] close together.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Net income to cash from operations
+# From net income to cash
 recap
-- @r1 Start with net income | @r1 The accrual number
-- @r2 Noncash expenses | @r2b **Add back**
-- @r3 Gains and losses | @r3b **Subtract gains**, **add losses**
-- @r4 Current assets | @r4b Up: **subtract**. Down: **add**
-- @r5 Current liabilities | @r5b Up: **add**. Down: **subtract**
+- @r1 :receipt: Start | @r1b With __@z5* net income__
+- @r2 :factory: Noncash expenses | @r2b __@z6* Add them back__
+- @r3 :trending-up: Gains, losses | @r3b __@z7* Subtract gains__, add losses
+- @r4 :package: Assets go up | @r4b __@z8=yellow* Subtract__
+- @r5 :file-text: Liabilities go up | @r5b __@z9* Add__
+- @r6 :landmark: Owed for equipment | @r6b __@z0=yellow* Leave it out__
 ```
 
-Here's the method on one screen. [r1] Start with net income. [r2] Noncash expenses, [r2b] add them back. [r3] Gains and losses: [r3b] subtract gains, add losses. [r4] Current assets: [r4b] up means subtract, down means add. [r5] Current liabilities: [r5b] up means add, down means subtract.
-
-## Your turn (question)
-
-Now you try one. This question is from the book. Grizzly Inc. forgot to record some depreciation. Work out what happens to net income when it does, and then follow that down to cash. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Grizzly: income falls, and cash does not move
-[left 52]
-journal Depreciation
-- @j Dr Depreciation expense | 15,000
-- @j Cr Accumulated depreciation | 15,000
-table The effect on |
-- @s1 Net income | ($15,000)
-- @s2 Depreciation, added back | 15,000
-- @s3 (total) Operating cash | $0
-[right]
-answers
-- @w1 Decrease of $15,000; decrease of $15,000 ;; Treats it as a payment
-- @ok Decrease of $15,000; no effect
-- @w2 Decrease of $15,000; increase of $15,000 ;; Treats it as a source of cash
-- @w3 No effect; no effect ;; It is still an expense
-```
-
-Start with the entry that Grizzly missed. [j] Debit depreciation expense, credit accumulated depreciation. There's no cash in it, so you could stop right there: cash from operations can't change. But let's see how the indirect method gets to the same place. [s1] The extra expense lowers net income by $15,000. [s2] Then you add back the same $15,000, because it used no cash. [s3] Together, that's zero. [ok] So net income goes down, and operating cash doesn't move. Now the wrong answers. [w1] The first one takes cash down with income, as if somebody had written a check. [w2] The third one sees the bigger number being added back, and thinks that cash went up. It forgets that the line it starts from is lower by the same amount. Depreciation is never a source of cash. [w3] And the last one says that nothing changes at all. It uses no cash, but it's still an expense, so net income goes down.
+Here it is on one screen. [r1] Start [r1b] with [z5] net income. [r2] Noncash expenses: [r2b] [z6] add them back. [r3] Gains and losses: [r3b] [z7] subtract gains, and add losses. [r4] When an operating asset goes up, [r4b] [z8] subtract. [r5] When an operating liability goes up, [r5b] [z9] add. [r6] And if it's owed for equipment, [r6b] [z0] leave it out. Each time, just ask if the cash really moved.
 
 ## Where to go next (outro)
 
-That's the operating section by the indirect method. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this exact skill. [next] In the next video, we'll build all three sections, starting from nothing but two balance sheets. [date] See you there.
+That's the indirect method. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on cash flows. [next] In the next video, we'll build a full statement of cash flows from two balance sheets. [date] See you there.

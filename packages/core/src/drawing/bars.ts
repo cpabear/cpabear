@@ -67,11 +67,12 @@ export const columns: Block = (page, args, items, t, width) => {
       const w = stacked ? wide : wide / list.length - 6;
       const x = stacked ? left : left + s * (wide / list.length) + 3;
       const when = v.tv ?? times[n] + s * 0.15;
+      const past = Math.min(60, x, width - x - w); // how far a number may reach past its column, inside the chart
       const color = d.color && !series[s] ? d.color : series[s]?.color ?? "gray";
       html += `<div class="colbar" style="left:${px(x)};width:${px(w)};top:${px(LINE + 8 + room - base - tall)};height:${px(tall)};background:${column(color)}"${fx(when, "up")}></div>`;
-      if (!quiet && beside[s] && s === series.length - 1) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(room - base - tall + 4)}"${fx(after(when, 0.35), "fade")}>${inline(page, v.text)}</div>`;
+      if (!quiet && beside[s] && s === series.length - 1) html += `<div class="val" style="left:${px(x - past)};width:${px(w + 2 * past)};top:${px(room - base - tall + 4)}"${fx(after(when, 0.35), "fade")}>${inline(page, v.text)}</div>`;
       else if (!quiet && beside[s]) html += `<div class="val" style="left:${px(x + w + 18)};width:${px((slot - wide) / 2 - 18)};text-align:left;top:${px(Math.min(LINE + 8 + room - base - tall / 2 - LINE / 2, height - LINE - 4))}"${fx(after(when, 0.35), "fade")}>${inline(page, v.text)}</div>`;
-      else if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall - 2)}"${fx(after(when, 0.35), "fade")}>${inline(page, v.text)}</div>`;
+      else if (!quiet) html += `<div class="val" style="left:${px(x - past)};width:${px(w + 2 * past)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall - 2)}"${fx(after(when, 0.35), "fade")}>${inline(page, v.text)}</div>`;
       if (stacked) base += tall;
     });
     html += `<div class="lab" style="left:${px(n * slot + 20)};width:${px(slot - 40)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(page, d.own[0])}</div>`;

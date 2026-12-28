@@ -3,169 +3,346 @@ number: 0.1
 title: How the FAR exam works // and how to use this series
 subtitle: What is on it, and how to study for it
 bear: textbook
+voice: Rob
+spoken: shine
 links: The free FAR textbook, practice questions, simulations, and flashcards
-years: as recorded
 ---
 
-## Seven questions, half the score (hook)
+## The financial statements part (hook)
 
 ```screen
-# The FAR exam has 57 questions
-stack max=57 What is on it
-- @fifty gray 50 50 ;; Multiple-choice questions
-- @seven green 7 7 ;; Simulations
-stack @worth max=100 What it is worth
-- @half! gray 50
-- @half! green 50
-text @half! The seven simulations are **half of your score**.
+# FAR is __@ti1 financial statements__
+[left 38]
+image exhibits 1:1 w=480
+[right]
+big @nam Financial Accounting // __@naw and Reporting__
+list plain
+- @evr __@evw Everybody__ who wants a // CPA license has to pass it
+- @job Can you __@j1 prepare__ the statements?
+- @chk Can you __@j2 check__ them?
+- @fix And can you __@j3* fix them__ when they are wrong?
+--- @rat
+# In 2025, __@ti2 42% of FAR exams__ were passed
+columns h=220
+- (legend) gray Pass rate in 2025, in percent
+- @far FAR // Financial accounting | ((@far2 42%))
+- @aud AUD // Auditing | ((@aud2=black 48%))
+- @reg REG // Tax and law | ((@reg2=black 63%))
+text @fal More than half of the exams __@fal2=yellow were failed__
+text @old These are all from __@old2 before the 2027 exam__
+small AICPA, CPA Exam pass rates, 2025
 ```
 
-The FAR exam has 57 questions. [fifty] 50 of them are multiple choice. [seven] The other seven are something else, called simulations. [worth] So how much of your score do you think those seven are worth? [pause 1.5] [half] Half. If you only practice multiple choice, you're getting ready for half of the exam. [title] In this video, you'll see what's on the FAR exam, how it's scored, and how to use this series to get ready for it.
+FAR is [ti1] the financial statements part of the CPA exam. [nam] The name is short for Financial Accounting [naw] and Reporting. [evr] [evw] Everybody who wants a CPA license has to pass it. [job] It asks if you can [j1] prepare a company's statements, [chk] [j2] check them, [fix] and [j3] fix them when they're wrong. [rat] That's hard for a lot of people. In 2025, [ti2] 42% of FAR exams were passed. [aud] AUD, on auditing, was at [aud2] 48%, [reg] and REG, on tax and law, was at [reg2] 63%. [far] So of the three sections that everybody takes, FAR had [far2] the lowest rate. [fal] More than half of the exams [fal2] were failed. [old] And these are all from [old2] before the 2027 exam. But what FAR tests hasn't changed much. [title] In this video, we'll see [areas] what's on FAR, [names] and some companies you'll meet. Then [rules] we'll see who makes the rules, [hours sims] and what the test looks like. After that, you'll see [think] how FAR thinks. And at the end, [order use] we'll make a plan.
 
-## Where FAR fits (fits)
-
-```screen
-# FAR is one of four sections you pass
-tree
-- @cpa The CPA exam ;; Three Core sections and one Discipline
-  - @core Core ;; Everyone takes all three
-    - @far **FAR** ;; Accounting
-    - @aud AUD ;; Auditing
-    - @reg REG ;; Taxation
-  - @disc Discipline ;; You choose one
-    - @bar BAR ;; Analysis
-    - @bar ISC ;; Systems
-    - @bar TCP ;; More tax
-text @job FAR asks: can you ==@prep prepare, review, and correct== statements under GAAP?
-```
-
-First, where does FAR fit? [cpa] To pass the CPA exam, you pass four sections. [core] Three of them are Core sections, and everybody takes those. [far] FAR stands for Financial Accounting and Reporting. [aud] The other two are auditing, [reg] and regulation, which is mostly tax. [disc] The fourth is a Discipline, and you choose it [bar] from three. In most places, you have to pass all four within 30 months, so check the rule where you live. [job] FAR has one big question behind it. [prep] Can you prepare, review, and correct financial statements under GAAP, the accounting rules of the United States? It's the section with the most to learn, so it helps to have a plan.
-
-## Four hours, five testlets (hours)
+## What is on FAR (areas)
 
 ```screen
-# The questions come in five groups
-svg h=400
-<g data-at="t1"><g style="fill:var(--line)"><rect x="20" y="20" width="46" height="46" rx="6" /><rect x="76" y="20" width="46" height="46" rx="6" /><rect x="132" y="20" width="46" height="46" rx="6" /><rect x="188" y="20" width="46" height="46" rx="6" /><rect x="244" y="20" width="46" height="46" rx="6" /><rect x="20" y="76" width="46" height="46" rx="6" /><rect x="76" y="76" width="46" height="46" rx="6" /><rect x="132" y="76" width="46" height="46" rx="6" /><rect x="188" y="76" width="46" height="46" rx="6" /><rect x="244" y="76" width="46" height="46" rx="6" /><rect x="20" y="132" width="46" height="46" rx="6" /><rect x="76" y="132" width="46" height="46" rx="6" /><rect x="132" y="132" width="46" height="46" rx="6" /><rect x="188" y="132" width="46" height="46" rx="6" /><rect x="244" y="132" width="46" height="46" rx="6" /><rect x="20" y="188" width="46" height="46" rx="6" /><rect x="76" y="188" width="46" height="46" rx="6" /><rect x="132" y="188" width="46" height="46" rx="6" /><rect x="188" y="188" width="46" height="46" rx="6" /><rect x="244" y="188" width="46" height="46" rx="6" /><rect x="20" y="244" width="46" height="46" rx="6" /><rect x="76" y="244" width="46" height="46" rx="6" /><rect x="132" y="244" width="46" height="46" rx="6" /><rect x="188" y="244" width="46" height="46" rx="6" /><rect x="244" y="244" width="46" height="46" rx="6" /></g><text x="155" y="352" text-anchor="middle" font-weight="500">Testlet 1</text><text class="ax" x="155" y="398" text-anchor="middle">25 questions</text></g>
-<g data-at="t1"><g style="fill:var(--line)"><rect x="420" y="20" width="46" height="46" rx="6" /><rect x="476" y="20" width="46" height="46" rx="6" /><rect x="532" y="20" width="46" height="46" rx="6" /><rect x="588" y="20" width="46" height="46" rx="6" /><rect x="644" y="20" width="46" height="46" rx="6" /><rect x="420" y="76" width="46" height="46" rx="6" /><rect x="476" y="76" width="46" height="46" rx="6" /><rect x="532" y="76" width="46" height="46" rx="6" /><rect x="588" y="76" width="46" height="46" rx="6" /><rect x="644" y="76" width="46" height="46" rx="6" /><rect x="420" y="132" width="46" height="46" rx="6" /><rect x="476" y="132" width="46" height="46" rx="6" /><rect x="532" y="132" width="46" height="46" rx="6" /><rect x="588" y="132" width="46" height="46" rx="6" /><rect x="644" y="132" width="46" height="46" rx="6" /><rect x="420" y="188" width="46" height="46" rx="6" /><rect x="476" y="188" width="46" height="46" rx="6" /><rect x="532" y="188" width="46" height="46" rx="6" /><rect x="588" y="188" width="46" height="46" rx="6" /><rect x="644" y="188" width="46" height="46" rx="6" /><rect x="420" y="244" width="46" height="46" rx="6" /><rect x="476" y="244" width="46" height="46" rx="6" /><rect x="532" y="244" width="46" height="46" rx="6" /><rect x="588" y="244" width="46" height="46" rx="6" /><rect x="644" y="244" width="46" height="46" rx="6" /></g><text x="555" y="352" text-anchor="middle" font-weight="500">Testlet 2</text><text class="ax" x="555" y="398" text-anchor="middle">25 questions</text></g>
-<g data-at="t2"><g style="fill:var(--line)"><rect x="909" y="196" width="74" height="100" rx="8" /><rect x="997" y="196" width="74" height="100" rx="8" /></g><text x="990" y="352" text-anchor="middle" font-weight="500">Testlet 3</text><text class="ax" x="990" y="398" text-anchor="middle">2 simulations</text></g>
-<g data-at="t2"><g style="fill:var(--line)"><rect x="1145" y="196" width="74" height="100" rx="8" /><rect x="1233" y="196" width="74" height="100" rx="8" /><rect x="1321" y="196" width="74" height="100" rx="8" /></g><text x="1270" y="352" text-anchor="middle" font-weight="500">Testlet 4</text><text class="ax" x="1270" y="398" text-anchor="middle">3 simulations</text></g>
-<g data-at="t2"><g style="fill:var(--line)"><rect x="1469" y="196" width="74" height="100" rx="8" /><rect x="1557" y="196" width="74" height="100" rx="8" /></g><text x="1550" y="352" text-anchor="middle" font-weight="500">Testlet 5</text><text class="ax" x="1550" y="398" text-anchor="middle">2 simulations</text></g>
-stack max=100 Your score
-- @mcq gray 50 50% ;; Testlets 1 and 2
-- @tbs gray 50 50% ;; Testlets 3 to 5
---- @time
-# The simulations take more of your time
-stack max=240 Four hours: 240 minutes
-- @m75 gray 75 75 ;; 50 questions
-- @m126 green 126 126 ;; 7 simulations
-- @left (hatch) 39 39 ;; Spare
-table fit Our practice clock | Each one
-- @m75 A multiple-choice question | 90 seconds
-- @m126 A simulation | 18 minutes
-```
-
-You get four hours, and the questions come in five groups, called testlets. [t1] The first two testlets are multiple choice, 25 questions in each. [t2] The last three are simulations: two, then three, then two. [mcq] Multiple choice is half of your score, [tbs] and the simulations are the other half. [time] Now look at the time. [m75] At 90 seconds for each multiple-choice question, the first half takes 75 minutes. [m126] At 18 minutes for each simulation, the second half takes a little over two hours. [left] That leaves 39 minutes to spare. Those paces are the ones on our own practice clock. The exam only gives you the four hours, and how you spend them is up to you. Just don't let the first half eat into the second.
-
-## What a simulation is (sims)
-
-```screen
-# A simulation is a small job with documents
-shot exam-view.png w=1080
-- @ex box 36,396,1920,216 ;; 1
-- @doc box 2006,226,944,1406
-- @task box 122,1218,1728,482
-small @note CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
-```
-
-So what's a simulation? A multiple-choice question gives you a few facts and four answers. A simulation gives you a small job to do. This is one from the practice pages on cpabear.com. [ex] Up here are the exhibits, which are the documents that you work from. [doc] This one is an income statement. [task] And down here is the job. Somebody drafted a statement, and you fill in what each line should be. Other simulations ask for journal entries, or choices from a list. [note] Our practice screen is laid out like the exam's, so you can get used to working this way. In July 2027 the exam moves to an updated screen, but what it tests stays the same. And we have no connection to the people who make the exam.
-
-## What it covers (areas)
-
-```screen
-# The exam covers three areas
-[left 42]
-svg h=640
-<g data-at="a1" data-fx="fade"><path d="M316.0 8.0A312 312 0 0 1 566.7 500.1L427.6 399.0A140 140 0 0 0 316.0 180.1Z" style="fill:var(--text)" />
-<text x="513" y="209" text-anchor="middle" font-weight="500" style="fill:#ffffff">Area I</text><text x="513" y="253" text-anchor="middle" style="fill:#ffffff">30-40%</text></g>
-<g data-at="a2" data-fx="fade"><path d="M562.0 506.6A312 312 0 0 1 16.5 420.2L180.1 367.0A140 140 0 0 0 422.9 405.5Z" style="fill:var(--text)" />
-<text x="277" y="535" text-anchor="middle" font-weight="500" style="fill:#ffffff">Area II</text><text x="277" y="579" text-anchor="middle" style="fill:#ffffff">30-40%</text></g>
-<g data-at="a3" data-fx="fade"><path d="M14.1 412.6A312 312 0 0 1 308.0 8.0L308.0 180.1A140 140 0 0 0 177.7 359.4Z" style="fill:var(--text)" />
-<text x="129" y="179" text-anchor="middle" font-weight="500" style="fill:#ffffff">Area III</text><text x="129" y="223" text-anchor="middle" style="fill:#ffffff">25-35%</text></g>
+# FAR has __@ti1 three areas__
+buckets h=190
+- @rep ![report] __@rep2 Financial reporting__
+  - @repw ((@repw2 30-40%))
+  - @rep3 The statements // and __@rep4 ratios__
+- @bal ![safe] __@bal2 The balance sheet__
+  - @balw ((@balw2 30-40%))
+  - @bal3 From cash // __@bal4 to equity__
+- @tra ![contract] __@tra2 Transactions__
+  - @traw ((@traw2 25-35%))
+  - @tra3 Revenue, leases, // and __@tra4 taxes__
+--- @all
+# They are __@ti2 nearly the same size__
+stack max=100 The middle of each range
+- @s1 gray 35 35% ;; Financial reporting
+- @s2 green 35 35% ;; The balance sheet
+- @s3 gray 30 30% ;; Transactions
+text @skp There is __@skp2* no area you can skip__
+small AICPA, CPA Exam Blueprints, 2027
+--- @who
+# It has __@ti3 three kinds of organizations__
+cards h=230
+- @co ![factory] __@co2 Companies__ ;; Their owners // want a profit
+- @np ![donation-jar] __@np2 Not-for-profits__ ;; __@np3 A food bank__, // or a university
+- @gv ![statehouse] __@gv2 Governments__ ;; __@gv3 A city__, // or a state
+--- @wk
+# Do not spend __@ti4=yellow three weeks on governments__
+[left 38]
+image sticky-notes 1:1 w=480
 [right]
 list plain
-- @a1 Area I: Financial reporting ;; The statements, not-for-profits, governments, public companies
-- @a2 Area II: Balance sheet accounts ;; Cash, inventory, equipment, investments, debt, equity
-- @a3 Area III: Transactions ;; Revenue, leases, income taxes, error corrections
-text @none None of them is small.
+- @bas FAR has __@bas2 only the basics__: // which fund, and what counts when
+- @rev Revenue needs __@rev2* more of your time__
+- @npf But do not skip // __@npf2 the not-for-profits__
 ```
 
-What's on it? The AICPA, which writes the exam, publishes a blueprint of it. This series follows the one for 2027, and it splits FAR into three areas. [a1] The first is financial reporting. That's the statements themselves, along with not-for-profits, state and local governments, and public companies. It's 30 to 40% of the exam. [a2] The second takes the accounts on a balance sheet one at a time: cash, inventory, equipment, investments, debt, and equity. That's another 30 to 40%. [a3] And the third is transactions, such as revenue, leases, and income taxes. That's 25 to 35%. [none] So there's no small area that you can afford to skip. Give each topic time to match its weight. Three weeks on governments, and no time left for revenue, would be a bad trade.
+The people who write the exam split FAR into [ti1] three areas. [rep] The first is [rep2] financial reporting, [repw] at [repw2] 30 to 40%. [rep3] That's the statements themselves, public company reports, [rep4] and ratios. [bal] The second is [bal2] the balance sheet, [balw] at [balw2] 30 to 40% again. [bal3] Just go down a balance sheet: cash, receivables, inventory, equipment, debt, [bal4] and equity. [tra] The third is [tra2] transactions, [traw] at [traw2] 25 to 35%. [tra3] You'll find revenue in here, with leases [tra4] and income taxes. [all] Now put the three side by side: [s1] reporting, [s2] the balance sheet, [s3] and transactions. They're [ti2] nearly the same size, [skp] so there's [skp2] no area you can skip. [who] FAR also has [ti3] three kinds of organizations. [co] There are [co2] companies, whose owners want a profit. [np] There are [np2] not-for-profits, like [np3] a food bank or a university. [gv] And there are [gv2] state and local governments, like [gv3] a city. [wk] Governments have strange rules, and you could spend [ti4] three weeks on them. Don't. [bas] FAR only asks for [bas2] the basics there. [rev] Give [rev2] more of your time to revenue. [npf] But don't skip [npf2] the not-for-profits. FAR asks more about those.
 
-## How it asks (skills)
+## The companies you will meet (names)
 
 ```screen
-# Most of it asks you to do something
-stack max=100 The middle of each range in the blueprint
-- @rem gray 10 10%
-- @app gray 50 50% ;; Application
-- @ana dark 40 40% ;; Analysis
-table Level | With a delivery truck
-- @rem Remembering and understanding | Know what depreciation is
-- @app (hl@using) Application | Work out this year's depreciation
-- @ana (hl@using) Analysis | Find the mistake in a depreciation schedule
+# You will meet __@ti1 companies you know__
+cards h=280
+- @pb ![lottery-balls] {powerball} ;; __@pb1 $1.8 billion__, over 29 years: // __@pb2 what is it worth today__?
+- @bh ![share-drop] {berkshire-hathaway} ;; A loss of __@bh1 about $23 billion__: // does it __@bh2 have to sell__ first?
+--- @two
+# By the end, you can __@ti2* answer all four__
+cards h=280
+- @sb ![gift-card] {starbucks} ;; Money on a card // that __@sb2 never gets spent__
+- @wg ![drugstore] {walgreens} ;; __@wg2 $24 billion__ on the balance sheet, // __@wg3 in one day__
 ```
 
-The blueprint also says how hard the questions push. There are three levels. [rem] Only about 10% of FAR is remembering and understanding. Say that a company owns a delivery truck. At this level, you'd know what depreciation is: the cost of the truck, spread over the years it's used. [app] About half is application. Now you'd work out this year's depreciation. [ana] And about 40% is analysis. Here, somebody hands you a depreciation schedule with a mistake in it, and you find the mistake. So knowing the rule is only where you start. [using] Most of the exam is about using it.
+The rules are easier to remember with [ti1] companies you know. [pb] In 2025, a Powerball ticket won [pb1] $1.8 billion, but the money comes over 29 years. So [pb2] what's it worth today? [bh] In 2022, Berkshire Hathaway lost [bh1] about $23 billion, because its investments went down. Does a company [bh2] have to sell a stock to have a loss on it? [two] [sb] People put money on Starbucks cards, and some of it [sb2] never gets spent. When does Starbucks get to count it? [wg] And in 2019, Walgreens put [wg2] $24 billion that it owed on its balance sheet, [wg3] in one day. Where was it the day before? By the end of the series, you'll be able to [ti2] answer all four.
 
-## How the series is arranged (series)
+## Where the rules come from (rules)
 
 ```screen
-# The series follows the book, basics first
-table Units | What they teach
-- @u1 1 | Foundations: debits and credits, and how the statements connect
-- @u2 2 | The financial statements, one at a time
-- @u3 3 to 9 | What a company owns and owes
-- @u4 10 to 14 | Revenue, leases, taxes, corrections, and groups of companies
-- @u5 15 and 16 | Not-for-profits, governments, public companies, and ratios
---- @begin
-# Where should you start?
-flow
-- @new Are debits and credits new to you, or rusty? | @y Yes > Video 1.1
-- @no (end) Video 1.3
+# __@ti1 Three groups__ make the rules
+buckets h=200
+- @fa ![office] __@fa1 FASB__
+  - @fa Financial Accounting // Standards Board
+  - @fa2 For __@fa3 companies and not-for-profits__
+- @ga ![statehouse] __@ga1 GASB__
+  - @ga Governmental Accounting // Standards Board
+  - @ga2 For __@ga3 state and local governments__
+--- @se
+# The third is __@se1 the SEC__
+[left 38]
+image government 1:1 w=460
+[right]
+big @se Securities and Exchange Commission
+list plain
+- @pw It has power over // __@pw2 publicly traded companies__
+- @lv It __@lv2 leaves most accounting // to the FASB__
+- @gp Their rules are __@gp2* GAAP__: generally // accepted accounting principles
+--- @cnt
+# Which rules __@ti2+0.4 does a company follow__?
+buckets h=180
+- @au ![law-books] __@au2* Authoritative__
+  - @a1 The FASB's __@a1b Accounting // Standards Codification__
+  - @a2 The __@a2b SEC's rules__, if it // files with the SEC
+- @no ![newspaper] __@no2=yellow Not authoritative__
+  - @n1 What __@n1b the industry__ does
+  - @n2 __@n2b International__ standards
+  - @n3 __@n3b Textbooks__, even ours
+--- @sil
+# What if the rule __@ti3 is not there__?
+[left 38]
+image empty-page 1:1 w=480
+[right]
+list numbers
+- @s1 First, look for a rule in the Codification // on __@s1b* something similar__
+- @s2 Only then, look at __@s2b the other sources__
+text @ex On the exam, use U.S. GAAP // __@ex2 unless you are told not to__
 ```
 
-This series follows the FAR textbook on cpabear.com, except that the basics come first. [u1] Unit 1 is the foundations. [u2] Unit 2 is the financial statements, [u3] and units 3 to 9 take the accounts one at a time, from cash to equity. [u4] Units 10 to 14 are the transactions. [u5] And the last two units cover not-for-profits, governments, public companies, and financial ratios. [begin] So where do you start? [new] If debits and credits are new to you, or it's been a few years, [y] start with video 1.1. It assumes that you've never seen any accounting. [no] If you use them every day, skip ahead to 1.3, and see how the statements connect.
+FAR has a lot of rules, so who makes them? There are [ti1] three groups. [fa] The Financial Accounting Standards Board, or [fa1] FASB, writes the rules [fa2] for [fa3] companies and not-for-profits. [ga] The Governmental Accounting Standards Board, or [ga1] GASB, writes them [ga2] for [ga3] state and local governments. [se] The third is [se1] the SEC. [pw] It has the legal power over [pw2] companies whose shares trade in public. [lv] But it [lv2] leaves most of the accounting to the FASB, and just adds some rules of its own. [gp] Together, those rules are called [gp2] GAAP. [cnt] So if you work at a company, which rules [ti2] do you have to follow? [au] The word for those is [au2] authoritative. [a1] The FASB keeps them all in one place, [a1b] the Accounting Standards Codification. [a2] And if the company files with the SEC, [a2b] the SEC's rules count, too. [no] Everything else is [no2] not authoritative. [n1] That's what [n1b] the rest of the industry does, [n2] [n2b] international standards, [n3] and [n3b] textbooks, even ours. [sil] But what if you look something up in the Codification, and [ti3] it isn't there? [s1] First, look for a rule on [s1b] something similar, and use that one. [s2] Only after that do you go to [s2b] the other sources. [ex] On the exam, use U.S. GAAP, [ex2] unless the question names something else, like the cash basis.
+
+## Four hours, in five parts (hours)
+
+```screen
+# You get __@ti1 four hours__, in five testlets
+svg h=360
+<g data-at="t1"><many name="circle-help" count="25" across="5" x="60" y="6" size="28" step="36" data-at="t1" /><text x="146" y="240" text-anchor="middle" hl="t1w">25 questions</text><text class="ax" x="146" y="292" text-anchor="middle">Multiple choice</text></g>
+<g data-at="t2"><many name="circle-help" count="25" across="5" x="390" y="6" size="28" step="36" data-at="t2" /><text x="476" y="240" text-anchor="middle" hl="t2w">25 questions</text><text class="ax" x="476" y="292" text-anchor="middle">Multiple choice</text></g>
+<g data-at="t3"><picture name="marked-return" x="758" y="176" width="110" height="130" /><picture name="marked-return" x="843" y="176" width="110" height="130" /><text x="800" y="240" text-anchor="middle" hl="t3w">2 simulations</text></g>
+<g data-at="t4"><picture name="marked-return" x="1032" y="176" width="110" height="130" /><picture name="marked-return" x="1117" y="176" width="110" height="130" /><picture name="marked-return" x="1202" y="176" width="110" height="130" /><text x="1117" y="240" text-anchor="middle" hl="t4w">3 simulations</text></g>
+<g data-at="t5"><picture name="marked-return" x="1392" y="176" width="110" height="130" /><picture name="marked-return" x="1477" y="176" width="110" height="130" /><text x="1434" y="240" text-anchor="middle" hl="t5w">2 simulations</text></g>
+text @haf Each kind is __@haf2* half of your score__
+--- @few
+# FAR has __@ti2 the fewest questions__ of the three
+columns h=270
+- (legend) gray Multiple-choice questions
+- @f1 AUD | 78
+- @f2 REG | 72
+- @f3 FAR | ((@f3b 50))
+text @ech They are still half of the score, so __@ech2 each one counts for more__, on average
+--- @pac
+# Is four hours __@ti3 enough__?
+stack max=240 Four hours is 240 minutes
+- @m1 gray 75 __@m1w 75 minutes__ ;; 50 questions, // at 90 seconds
+- @m2 green 126 __@m2w 126 minutes__ ;; 7 simulations, at 18 minutes
+- @lft (hatch) 39 __@lft2 39 minutes__ ;; To check
+text @clk Practice __@clk2* with the clock on__
+```
+
+What does the test look like? You get [ti1] four hours, and it comes in five parts, called testlets. [t1] The first one has [t1w] 25 multiple-choice questions, [t2] and the second one has [t2w] 25 more. [t3] Then come the simulations: [t3w] two, [t4] [t4w] three, [t5] and [t5w] two again. [haf] The multiple choice is half of your score, and the simulations are [haf2] the other half. [few] FAR has [ti2] the fewest multiple-choice questions of the three. [f1] AUD has 78, [f2] and REG has 72. [f3] FAR has only [f3b] 50. [ech] They're still half of the score, so [ech2] each one counts for more, on average. [pac] So is four hours [ti3] enough? Our own practice clock gives you 90 seconds for a question, and 18 minutes for a simulation. [m1] At that pace, the questions take [m1w] 75 minutes, [m2] and the simulations take [m2w] 126. [lft] That leaves [lft2] 39 minutes to go back and check. [clk] The exam doesn't set a pace for you, so practice [clk2] with the clock on.
+
+## What a simulation looks like (sims)
+
+```screen
+# The questions push you __@ti1 in three ways__
+buckets h=190
+- @k1 ![law-books] __@k1b Know the rule__
+  - @k1p 5-15% of FAR
+  - @k1x "Is the truck // __@k1y=line an asset__?"
+- @k2 ![receipts] __@k2b Use the rule__
+  - @k2p 45-55% of FAR
+  - @k2x "How much is // __@k2y=line the depreciation__?"
+- @k3 ![magnifier] __@k3b* Find what is wrong__
+  - @k3p 35-45% of FAR
+  - @k3x "Is the amount in // the books __@k3y=line right__?"
+--- @sim
+# A simulation is __@ti2 a small job__
+[left 38]
+image desk 1:1 w=440
+[right]
+list plain
+- @y1 You get __@y1b some papers__
+- @y2 You get __@y2b a job__ to do with them
+- @y3 In FAR, one can be // __@y3b* somebody else's draft__
+--- @shot
+# This one is __@ti3 a draft statement__ to correct
+[left 68]
+shot exam-view.png
+- @ex (until@doc) box 38,400,1912,208 ;; 1
+- @doc (until@do) box 2010,230,936,1400 ;; 2
+- @do box 134,1230,1702,468 ;; 3
+[right]
+list numbers
+- @ex Exhibits ;; __@ex2 Balance sheets__, // and some notes
+- @doc The draft ;; It opens at the side
+- @do The job ;; Fill in // __@do2 the right amount__
+[full]
+small CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+--- @scr
+# Is this __@ti4+0.4 the exam's own screen__?
+[left 38]
+image test-center 1:1 w=480
+[right]
+list plain
+- @lik No, it is ours, laid out like // __@lik2 the exam's screen today__
+- @set You can choose this look // __@set2 in the settings__
+- @cnn We have __@cnn2=yellow no connection__ // to the people who make the exam
+--- @jul
+# The exam __@ti5 gets a new screen__ in 2027
+[left 38]
+image calendar 1:1 w=440
+[right]
+list plain
+- @u1 __@u1b=yellow No exams__ from July 1 to 11
+- @u2 New screen from __@u2b July 12__
+- @sam It tests __@sam2* the same things__
+--- @u3
+# After that, scores __@ti6 come later__
+timeline 0..5
+- @u3 span green 0.4..3 You take FAR in this window
+- @u3 0.4 w=330 July 12, 2027 ;; The window opens
+- @u4 3 w=330 __@u4b September 30__ ;; It closes
+- @u5 4 w=360 __@u5b* October 19__ ;; Target date for // everybody's scores
+text @dat These dates __@dat2 can move__, so check them before you book
+```
+
+The questions push you [ti1] in three ways. Say that a company buys a delivery truck. [k1] Some questions ask if you [k1b] know the rule. [k1p] That's 5 to 15% of FAR. [k1x] They could ask if the truck is [k1y] an asset or an expense. [k2] About half of them ask you to [k2b] use it. [k2p] That's 45 to 55%. [k2x] How much is [k2y] the depreciation this year? [k3] And the rest ask you to [k3b] find what's wrong. [k3p] That's 35 to 45%. [k3x] Here's what the books say. Is it [k3y] right? [sim] A simulation is good at that last one. It's [ti2] a small job. [y1] You get [y1b] some papers, [y2] and [y2b] something to do with them. [y3] And one of the papers can be [y3b] somebody else's draft. [shot] Here's one from the practice pages on cpabear.com. It's [ti3] a draft statement of cash flows to correct. [ex] Up here are the exhibits: [ex2] the balance sheets, the income statement and some notes, [doc] and the draft. When you click one, it opens at the side. [do] And here's the job. The table shows the draft's amount for each line, and you fill in [do2] the right one. We'll do this one together, later on. [scr] Is that [ti4] the exam's own screen? [lik] No, it's ours. But it's laid out like [lik2] the exam's screen today, [set] and you can choose this look [set2] in the settings. [cnn] We have [cnn2] no connection to the people who make the exam. [jul] And the real exam [ti5] gets a new screen in 2027. [u1] There are [u1b] no exams from July 1 to 11. [u2] They start again on [u2b] July 12. [sam] The screen will be new, but it'll test [sam2] the same things. [u3] For about a year after that, scores [ti6] come later. Everybody in the same testing window gets them at the same time. [u4] Say that you take FAR by [u4b] September 30. [u5] The target date for your score is [u5b] October 19. [dat] Those dates [dat2] can move, so check them before you book.
+
+## How FAR thinks (think)
+
+```screen
+# Bear Co. __@ti1 sells new shares__
+[left 38]
+image shares 1:1 w=460
+[right]
+list plain
+- @b1 It sells __@b1b 10,000 shares__
+- @b2 Investors pay __@b2b $15__ for each one
+- @b3 The __@b3b par value__ is $1 a share, // an amount set by the company
+eq @b4 10,000 × $15 | @b5 = __@b5b $150,000__
+--- @ent
+# First question: __@ti2 what is the entry__?
+journal Bear Co. sells 10,000 shares at $15
+- @e1 Dr __@e1b Cash__ | ((@e1c 150,000))
+- @e2 Cr __@e2b Common stock__ | ((@e2c=black 10,000))
+- @e3 Cr __@e3b Additional paid-in capital__ | ((@e3c=black 140,000))
+text @wy Common stock takes the par value, and __@wy2 the rest goes here__
+--- @whr
+# Second question: __@ti3 which statements change__?
+buckets h=170
+- @bs ![safe] Balance sheet
+  - @bs1 Cash is up __@bs2 $150,000__
+  - @bs3 Equity is up __@bs4 $150,000__
+- @cf ![cash] Cash flows
+  - @cf1 __@cf2 $150,000__ came in
+  - @cf3 From __@cf4 financing__
+--- @is
+# The income statement shows __@is2=yellow* nothing__
+[left 38]
+image shrug 1:1 w=480
+[right]
+list plain
+- @is3 Selling your own shares // is __@is4 not revenue__
+- @wr A right number can be // on __@wr2=yellow the wrong statement__
+```
+
+So that's the exam. Now, [ti1] here's how FAR thinks. Bear Co. needs money, so it sells new shares. [b1] It sells [b1b] 10,000 of them, [b2] and investors pay [b2b] $15 for each one. [b3] The [b3b] par value is $1 a share. That's a small amount that the company sets. [b4] So 10,000 shares at $15 bring in [b5] [b5b] $150,000. For anything you study in FAR, ask two questions. [ent] First, [ti2] what's the entry? [e1] Debit [e1b] cash for [e1c] $150,000, because that's what came in. [e2] Credit [e2b] common stock for the par value, [e2c] $10,000. [e3] And credit [e3b] additional paid-in capital for [e3c] $140,000. [wy] That's the account for [wy2] whatever investors paid over par. [whr] Second, [ti3] which statements just changed? [bs] Start with the balance sheet. [bs1] Cash is up [bs2] $150,000, [bs3] and so is [bs4] equity. [cf] The statement of cash flows [cf1] shows [cf2] the same $150,000 coming in, [cf3] and it's under [cf4] financing. [is] What about the income statement? It shows [is2] nothing. [is3] The money came from the owners, and selling your own shares [is4] isn't revenue. [wr] So you can have the right number, and still get the question wrong, because you put it on [wr2] the wrong statement.
+
+## The order of the lessons (order)
+
+```screen
+# The lessons __@ti1 start with the statements__
+svg h=400
+<trail y="258" stops="p1 150, p2 470, p3 790, p4 1110, p5 1430" />
+<g data-at="p1"><picture name="report" x="150" y="210" width="200" height="180" /><text x="150" y="340" text-anchor="middle" hl="p1b">Statements</text></g>
+<g data-at="p2"><picture name="assets" x="470" y="210" width="200" height="180" /><text x="470" y="340" text-anchor="middle" hl="p2b">What it owns</text></g>
+<g data-at="p3"><picture name="bills" x="790" y="210" width="200" height="180" /><text x="790" y="340" text-anchor="middle" hl="p3b">Debt and equity</text></g>
+<g data-at="p4"><picture name="contract" x="1110" y="210" width="200" height="180" /><text x="1110" y="340" text-anchor="middle" hl="p4b">Big transactions</text></g>
+<g data-at="p5"><picture name="statehouse" x="1430" y="210" width="200" height="180" /><text x="1430" y="340" text-anchor="middle" hl="p5b">Special reports</text></g>
+text @bk Later lessons __@bk2 use the first ones__, so start there
+--- @fst
+# Rusty? __@ti2* Do these two first__
+buckets h=230
+- @r1 ![scale] __@r1b Debits and credits__
+  - @r1c Which side goes up, and why
+- @r2 ![calendar] __@r2b Adjusting entries__
+  - @r2c What to record at year-end
+```
+
+The lessons [ti1] start with the statements. [p1] First, there's [p1b] what's on each one, and how they fit together. [p2] Then we go down the balance sheet. There's [p2b] what a company owns, like cash, inventory, and equipment. [p3] After that comes [p3b] what it owes, and what belongs to the owners. [p4] Next are the [p4b] big transactions: revenue, leases, and income taxes. [p5] And last are the [p5b] special reports, for groups of companies, not-for-profits, governments, and public companies. [bk] The later lessons [bk2] use the first ones, so that's where to start. [fst] And if your debits and credits are rusty, [ti2] do these two first. [r1] One is [r1b] debits and credits themselves: [r1c] which side goes up, and why. [r2] The other is [r2b] adjusting entries, [r2c] for the end of the year. Nearly every topic in FAR comes back to an entry.
 
 ## How to use a lesson (use)
 
 ```screen
-# One lesson, and what to do with it
-svg h=290
-<trail y="124" stops="w 190, r 623, p 1057, f 1490" />
-<g data-at="w"><icon name="play" x="190" y="40" size="46" /><text class="sm" x="190" y="188" text-anchor="middle"><tspan font-weight="500">1. Watch</tspan><tspan class="ax" x="190" dy="42">Stop for</tspan><tspan class="ax" x="190" dy="42">the question</tspan></text></g>
-<g data-at="r"><icon name="book-open" x="623" y="40" size="46" /><text class="sm" x="623" y="188" text-anchor="middle"><tspan font-weight="500">2. Read</tspan><tspan class="ax" x="623" dy="42">The same part</tspan><tspan class="ax" x="623" dy="42">of the chapter</tspan></text></g>
-<g data-at="p"><icon name="pencil" x="1057" y="40" size="46" /><text class="sm" x="1057" y="188" text-anchor="middle"><tspan font-weight="500">3. Practice</tspan><tspan class="ax" x="1057" dy="42">Questions and</tspan><tspan class="ax" x="1057" dy="42">simulations</tspan></text></g>
-<g data-at="f"><icon name="layers" x="1490" y="40" size="46" /><text class="sm" x="1490" y="188" text-anchor="middle"><tspan font-weight="500">4. Come back</tspan><tspan class="ax" x="1490" dy="42">Flashcards, a few</tspan><tspan class="ax" x="1490" dy="42">days later</tspan></text></g>
-note @alone Probably not enough by itself ;; Use it to get started, or beside the prep materials you already have.
+# There are __@ti1 four steps__ for each lesson
+cards h=230
+- @w ![laptop] __@w2 1. Watch__ ;; Follow the numbers as we work them
+- @r ![student] __@r2 2. Read__ ;; The same part // of the chapter
+- @p ![answer-sheet] __@p2 3. Practice__ ;; Questions, // then a simulation
+- @f ![flash-cards] __@f2 4. Come back__ ;; A few days later, with flashcards
+text @nq The lessons have __@nq2=yellow no questions__: find them __@cpb* on cpabear.com__
+--- @mis
+# When you miss one, __@ti2* write the entry__
+[left 38]
+image study-table 1:1 w=480
+[right]
+list plain
+- @h1 Write it __@h1b by hand__
+- @h2 Say __@h2b why__ each line is there
+- @h3 In a few days, close the book, // and __@h3b write it again__
+--- @hon
+# CPA Bear is __@ti3 probably not enough__ by itself
+[left 38]
+image two-books 1:1 w=480
+[right]
+list plain
+- @yng It is __@yng2 a young project__
+- @get Use it __@get2 to get started__
+- @bes Or use it __@bes2* beside the prep materials__ // you already have
 ```
 
-And here's how to use each lesson. [w] Watch it, and when a question comes up, really stop the video and work it out. That's where you find out whether you followed. [r] Then read the same part of the chapter, which has the details that a short video leaves out. [p] Practice next, while it's fresh. Do the questions for that chapter, and a simulation if there is one. [f] Then come back a few days later, close the book, and see what you can still remember. The flashcards are good for that. One more thing, to be honest with you. [alone] CPA Bear is a young project, and it's probably not enough to pass the exam by itself. It works best as a way to get started, or beside the prep materials you already have.
+Here's how to use [ti1] each lesson. [w] [w2] Watch it first, and just follow the numbers. [r] Then [r2] read the same part of the chapter. [p] [p2] Practice next, while it's fresh. [nq] The lessons have [nq2] no questions at the end, so go to [cpb] cpabear.com: multiple choice first, and then a simulation. [f] And a few days later, [f2] come back with the flashcards. [mis] When you miss a question, [ti2] write the entry. [h1] Do it [h1b] by hand, [h2] and say [h2b] why each line is there. [h3] Then in a few days, close the book, and see if you can [h3b] write it again. [hon] To be honest, CPA Bear is [ti3] probably not enough to pass by itself. [yng] It's still [yng2] a young project. [get] Use it [get2] to get started, [bes] or [bes2] beside the prep materials you already have.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# The FAR exam, and your plan
+# What is FAR, and what is your plan?
 recap
-- @r1 Time | @r1 Four hours
-- @r2 Questions | @r2 50 multiple choice, 7 simulations
-- @r3 Score | @r3 Half and half
-- @r4 Areas | @r4 Three, and none is small
-- @r5 Each lesson | @r5 Watch, read, practice, come back
+- @z1 :percent: Three areas | @z1 __@zz1* Nearly the same size__
+- @z2 :book-open: The rules | @z2 The FASB's __@zz2* Codification__ comes first
+- @z3 :clock: Four hours | @z3 50 questions and 7 simulations, __@zz3* with the clock on__
+- @z4 :files: A simulation | @z4 It can be __@zz4* somebody else's draft__
+- @z5 :pencil: Everything you study | @z5 What is the entry, and __@zz5* which statements change__?
+- @z6 :list-ordered: The order | @z6 __@zz6* Debits and credits first__, if you are rusty
 ```
 
-Here it is on one screen. [r1] You get four hours, [r2] for 50 multiple-choice questions and seven simulations. [r3] Each kind is half of your score. [r4] There are three areas, and none of them is small. [r5] And for each lesson, watch, read, practice, and come back.
+Here's the whole thing. [z1] FAR has three areas, and they're [zz1] nearly the same size. [z2] For a company, the FASB's [zz2] Codification comes first. [z3] You get four hours for 50 questions and seven simulations, so practice [zz3] with the clock on. [z4] A simulation can be [zz4] somebody else's draft, and you fix it. [z5] For everything you study, ask what the entry is, and [zz5] which statements change. [z6] And start with [zz6] debits and credits, if yours are rusty.
 
 ## Where to go next (outro)
 
-That's the FAR exam. [links] The textbook, the practice questions, the simulations, and the flashcards are free on cpabear.com. [next] In the next video, we'll start from nothing at all, and build the one picture that the rest of accounting sits on. [date] See you there.
+So that's the exam, and that's the plan. [links] The textbook, the practice questions, the simulations, and the flashcards are free on cpabear.com. [next] In the next video, we'll start from nothing at all. We'll put accounts, debits, and credits in one picture, so you can work out which side goes up, and not have to memorize it. [date] See you there.

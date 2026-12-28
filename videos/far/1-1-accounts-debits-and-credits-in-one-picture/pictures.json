@@ -1,0 +1,21 @@
+{
+  "deposit": {
+    "shape": "square",
+    "bears": ["panda", "polar"],
+    "shows": "A giant panda in a green sweater stands in front of a wooden bank counter and puts one small bundle of plain green banknotes on it. Behind the counter, a polar bear in a gray suit jacket and a green tie reaches out one paw to take it. They face each other, side on. No sign and no words."
+  },
+  "coffee-line": {
+    "shape": "square",
+    "bears": ["brown", "polar"],
+    "shows": "A small green and white coffee truck, seen from the side, with its serving window open under a striped awning. A brown bear in a green apron leans out of the window and hands a white paper cup to a polar bear in a gray jacket who stands in front of the truck and holds out one green banknote. The whole truck fits inside the picture with empty space around it. No words."
+  },
+  "old-coffeetruck": {
+    "shape": "square",
+    "shows": "The same kind of small green and white coffee truck, seen from the side, but no longer new: its paint is a little faded and scratched, it has one small dent in its door, the striped awning over its window is worn at the edge, and the window is closed. Nobody is in it. The whole truck fits inside the picture with empty space around it. No words."
+  },
+  "wipe-board": {
+    "shape": "square",
+    "bears": ["brown"],
+    "shows": "A brown bear in a green apron stands beside a charcoal blackboard on a wooden stand and wipes it clean with a white cloth. The left half of the board still has a few plain white chalk lines, and the right half is already empty. No words and no numbers."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "pigeonholes": {"shape": "square", "bears": ["brown"], "heads": [[0.25, 0.05]], "shows": "At the left, a brown bear in a green cardigan stands beside a tall wooden shelf that is divided into a neat grid of empty square slots, five across and four down, and puts a small stack of plain silver coins into one of the slots. Three other slots already hold a small stack of coins. No words or numbers."},
+  "buy-back": {"shape": "square", "bears": ["brown", "panda"], "heads": [[0.28, 0.05], [0.74, 0.07]], "shows": "At the left, a brown bear in a green cardigan holds out a neat bundle of plain green banknotes. At the right, a giant panda in a gray sweater hands over two white stock certificates with green borders and plain gray lines. The two stand facing each other. No words or numbers."},
+  "split-share": {"shape": "square", "shows": "One large white stock certificate with a green border and plain gray lines stands upright on a tile, cut straight down the middle into two equal halves with a small gap between them, and an open pair of scissors with green handles lies in front. No words or numbers."},
+  "shirts": {"shape": "square", "shows": "A small wooden shop table with a neat stack of three folded plain collared shirts on it, one dark green, one white, and one gray, and a rolled brown leather belt beside the stack. No logos, no words, and no patterns."}
+}

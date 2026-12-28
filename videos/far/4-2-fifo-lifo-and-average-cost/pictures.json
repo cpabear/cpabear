@@ -1,0 +1,7 @@
+{
+  "desk-lamp": {"shape": "square", "shows": "One green metal desk lamp with a round shade, a bent arm, and a heavy round gray foot, seen from the front and a little from above, standing by itself. Nothing else is in the picture: no tile, no table, and no words."},
+  "lamp-shop": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a charcoal apron stands behind a low wooden shop counter and holds up one green metal desk lamp with both paws to show it. Two more green desk lamps, exactly the same, stand on the counter. No words and no price tags."},
+  "lamp-count": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a charcoal apron stands in front of a low gray storage shelf with six identical green desk lamps on it in two rows, and counts them, with a pen in one paw and a clipboard with a plain white paper in the other. No words and no numbers."},
+  "lamp-scan": {"shape": "square", "bears": ["polar"], "shows": "At a small shop counter, a polar bear in a charcoal apron holds a green handheld barcode scanner in one paw and points it at one green desk lamp that stands on the counter beside a small gray cash register with a blank screen. No words and no numbers."},
+  "lamp-crates": {"shape": "wide", "shows": "Three open wooden crates side by side on a long tile, each full of identical green desk lamps standing upright. The crate at the left is big and holds six lamps, the one in the middle is smaller and holds four, and the one at the right is the smallest and holds two. No words and no numbers."}
+}

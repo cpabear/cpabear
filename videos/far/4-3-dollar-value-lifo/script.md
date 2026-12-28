@@ -1,193 +1,331 @@
 ---
 number: 4.3
 title: Dollar-value LIFO
-subtitle: Layers of dollars, not layers of lamps
+subtitle: Take the new prices out, then put the right ones back
 bear: birthday-cake
+voice: Rob
+spoken: shine
+links: Inventory: the chapter, practice questions, and simulations
 ---
 
-## Up by $85,000 (hook)
+## The oldest costs stay (hook)
 
 ```screen
-# Polar's inventory went up by $85,000
-stack max=385000 January 1, Year 1
-- @a gray 300000 $300,000
-stack max=385000 December 31, Year 1
-- @b gray 300000 $300,000
-- @b+0.6 (hatch) 85000 $85,000
-eq @q1 More goods, | @q2 or the same goods at higher prices?
-```
-
-[a] Polar Co. starts the year with $300,000 of inventory. [b] On December 31, it counts everything again, at that day's prices, and gets $385,000. That's $85,000 more. [q1] So does Polar have more goods than it did a year ago? [q2] Or does it have the same goods, and they just cost more? It turns out to be some of each. And under LIFO, you have to know how much of each, because only more goods can make a new layer. [title] In this video, you'll learn to pull the two apart in three steps, and you'll see what happens to the layers when inventory shrinks.
-
-## How layers work (layers)
-
-```screen
-# Under LIFO, old costs stay at the bottom
-[left 50]
-svg h=320
-<g data-at="y2" data-fx="fade"><text class="ax" x="0" y="63">Year 2</text><rect x="170.0" y="0" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="221" y="63" text-anchor="middle">$15</text></g>
-<g data-at="y1" data-fx="fade"><text class="ax" x="0" y="173">Year 1</text><rect x="170.0" y="110" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="221" y="173" text-anchor="middle">$12</text><rect x="281.6" y="110" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="332" y="173" text-anchor="middle">$12</text><rect x="393.2" y="110" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="444" y="173" text-anchor="middle">$12</text></g>
-<g data-at="base" data-fx="fade"><text class="ax" x="0" y="283">Base</text><rect x="170.0" y="220" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="221" y="283" text-anchor="middle">$10</text><rect x="281.6" y="220" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="332" y="283" text-anchor="middle">$10</text><rect x="393.2" y="220" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="444" y="283" text-anchor="middle">$10</text><rect x="504.8" y="220" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="556" y="283" text-anchor="middle">$10</text><rect x="616.4" y="220" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="667" y="283" text-anchor="middle">$10</text></g>
+# Under LIFO, __@ti1 the oldest costs stay__
+[left 40]
+image earth-layers 1:1 w=500
 [right]
-list
-- @add Buys more than it sells ;; A new layer, at that year's cost
-- @dip Sells more than it buys ;; Old layers go, from the top down
-small @base Each block is 100 lamps
---- @liq
-# Selling old layers makes profit look better
-[left 50]
-svg h=320
-<g><text class="ax" x="0" y="63">Year 2</text><rect x="170.0" y="0" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="221" y="63" text-anchor="middle">$15</text><rect x="170.0" y="0" width="101.6" height="100" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="l1" data-fx="fade" data-hide="" /></g>
-<g><text class="ax" x="0" y="173">Year 1</text><rect x="170.0" y="110" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="221" y="173" text-anchor="middle">$12</text><rect x="281.6" y="110" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="332" y="173" text-anchor="middle">$12</text><rect x="393.2" y="110" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="444" y="173" text-anchor="middle">$12</text><rect x="393.2" y="110" width="101.6" height="100" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="l2" data-fx="fade" data-hide="" /></g>
-<g><text class="ax" x="0" y="283">Base</text><rect x="170.0" y="220" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="221" y="283" text-anchor="middle">$10</text><rect x="281.6" y="220" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="332" y="283" text-anchor="middle">$10</text><rect x="393.2" y="220" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="444" y="283" text-anchor="middle">$10</text><rect x="504.8" y="220" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="556" y="283" text-anchor="middle">$10</text><rect x="616.4" y="220" width="101.6" height="100" rx="8" style="fill:var(--track)" /><text x="667" y="283" text-anchor="middle">$10</text></g>
+big @old Last in, first out: // the first ones in __@old2* stay for years__
+list plain
+- @qa What happens when you reach them?
+- @qb And what if you sell // __@qb2 thousands of products__?
+--- @cat
+# In 2009, Caterpillar __@ti2 reached its old costs__
+logo caterpillar
+[left 38]
+image excavator 1:1 w=480
 [right]
-table The last 200 lamps | Cost
-- @l1 100 at $15 | $1,500
-- @l2 100 at $12 | 1,200
-- @l3 (total) Cost of goods sold | $2,700
-- @l4 At today's $20 | $4,000
-- @l5 (hl@l5) Profit looks better by | $1,300
+table 2009 |
+- @c1 Sales and revenues | ((@c1b=black Down 37%))
+- @c2 Inventory | Cut sharply
+- @c3 Profit per share | $1.43
+- @c4 Of that, from old costs | ((@c4b $0.39))
+small Caterpillar's 2009 year-end results (Form 8-K)
 ```
 
-Let's start small, with one kind of lamp. [base] Polar begins with 500 lamps that cost $10 each. That's the base layer. [add] In Year 1, it buys more lamps than it sells. Under LIFO, the extra ones become a new layer, [y1] 300 lamps at that year's cost, $12. [y2] It happens again in Year 2, with 100 more at $15. Nothing disturbs the layers underneath, so those $10 lamps can sit on the balance sheet for years. [dip] But when Polar sells more than it buys, it has to dig into the old layers, and it starts at the top. [liq] Say that in Year 3, it sells 200 more lamps than it buys. [l1] The first 100 come from the Year 2 layer, at $15. [l2] The next 100 come from the Year 1 layer, at $12. [l3] So those 200 lamps put only $2,700 into cost of goods sold. [l4] At today's cost of $20, they would have put in $4,000. That's a LIFO liquidation. Old, low costs flow into cost of goods sold, [l5] and profit looks $1,300 better, even though nothing about the business got better.
+LIFO is last in, first out. It sends the newest costs to cost of goods sold first, so [ti1] the oldest ones stay in inventory. [old] They can sit there, at the bottom, [old2] for years. That raises two questions. [qa] What happens when you finally reach them? [qb] And how do you keep track, if you sell [qb2] thousands of products? [cat] Caterpillar can answer the first one. [c1] In 2009, its sales [c1b] fell 37%, [c2] and it cut its inventory sharply, right down to [ti2] older, lower costs. [c3] That year, it earned $1.43 a share, [c4] and [c4b] 39 cents of it came from those costs. [title] In this video, we'll build up LIFO inventory [layers] one layer at a time, and see what happens [dip better] when a company digs into it. Then we'll measure [pool] a whole pool of goods in dollars, [one two three] and work out three years of it. And we'll end with [reserve] the LIFO reserve.
 
-## Step 1: take the prices out (divide)
-
-```screen
-# Step 1: take the price increase out
-text @idx The price index was **1.00** in the base year, and it is **1.10** now
-eq @e1 $385,000 ÷ 1.10 | @e2 **= $350,000** in base-year prices
-stack max=385000 Polar's inventory at December 31, Year 1
-- @e2 gray 350000 $350,000 ;; The goods
-- @e3 (hatch) 35000 $35,000 ;; Only prices
-```
-
-That's fine for one lamp. But Polar sells thousands of products, and it can't keep layers for every one of them. So most LIFO companies measure their layers in dollars instead. That's dollar-value LIFO, and it runs on a price index. [idx] The index is 1.00 in the base year, when Polar started using the method. By the end of Year 1, it's 1.10, because prices are up 10%. [e1] So here's step one. Take Polar's $385,000 at year-end prices, and divide it by 1.10. [e2] You get $350,000. That's what the same goods would have cost in the base year. [e3] The other $35,000 isn't goods at all. It's only prices.
-
-## Steps 2 and 3: find the layer, and price it (price)
+## How the layers build up (layers)
 
 ```screen
-# Step 2: compare it with last year
-stack max=350000 Polar's inventory, in base-year prices
-- @d1 gray 300000 $300,000 ;; What it started with
-- @d2 green 50000 $50,000 ;; New layer
-eq @d1 $350,000 - $300,000 | @d2 **= $50,000** of new goods
---- @three
-# Step 3: price each layer at its own index
-table Layer | Base-year prices | Index | Dollar-value LIFO
-- @t1 Base | $300,000 | 1.00 | $300,000
-- @t2 Year 1 | 50,000 | @t2b 1.10 | @t2c 55,000
-- @t3 (total) Total | $350,000 | | $355,000
-note @why Divide everything, and multiply only the new layer ;; The base layer was never bought at Year 1 prices.
-```
-
-Step two. [d1] Polar started with $300,000, and that was already in base-year prices. So now you're comparing like with like. $350,000 less $300,000 [d2] is $50,000. Those are goods that Polar didn't have a year ago, and they're the new layer. [three] Step three is to price each layer. [t1] The base layer stays at 1.00, so it's still $300,000. [t2] The new layer was added in Year 1, [t2b] so it gets the Year 1 index. [t2c] $50,000 times 1.10 is $55,000. [t3] Add them up, and Polar's inventory is $355,000. Now, you might be wondering why you'd divide by 1.10, only to multiply by 1.10 again. [why] Look at what you multiply. You divide the whole inventory, to find out how much of it is new. Then you multiply only the new part, because that's the only part that Polar bought at Year 1 prices.
-
-## Another year, another layer (grow)
-
-```screen
-# Year 2: more goods, so a third layer
-eq @g1 $456,000 ÷ 1.20 | @g2 = $380,000, | @g3 up **$30,000** from last year
-[left 46]
-svg h=316
-<g data-at="new" data-fx="fade"><text class="ax" x="0" y="52">Year 2</text><bar x="150" y="0" width="34" lines="3" class="green" /><text x="206" y="52" font-weight="500">$30,000</text></g>
-<g><text class="ax" x="0" y="172">Year 1</text><bar x="150" y="120" width="62" lines="5" class="gray" /><text x="234" y="172" font-weight="500">$50,000</text></g>
-<g><text class="ax" x="0" y="292">Base</text><bar x="150" y="240" width="412" lines="30" class="gray" /><text x="584" y="292" font-weight="500">$300,000</text></g>
+# Buy more than you sell, and __@ti1 a layer goes on__
+svg h=284
+<g data-at="b2"><text x="0" y="48" font-weight="500">Year 2</text></g><bar x="330" y="0" width="180" class="green" data-at="b2" /><g data-at="b2"><text x="540" y="48">100 at $15</text></g>
+<g data-at="b1"><text x="0" y="152" font-weight="500">Year 1</text></g><bar x="330" y="104" width="540" class="green" data-at="b1" /><g data-at="b1"><text x="900" y="152">300 at $12</text></g>
+<g data-at="b0"><text x="0" y="256" font-weight="500">Base</text></g><bar x="330" y="208" width="900" data-at="b0" /><g data-at="b0"><text x="1260" y="256">500 at $10</text></g>
+text @at Each layer keeps __@at2* the cost of its own year__
+--- @tot
+# Polar Co.'s inventory has __@ti2 three costs in it__
+[left 40]
+image lamp-shelf 1:1 w=500
 [right]
-table tight Layer | Index | LIFO
-- @h1 Year 2 | 1.20 | $36,000
-- @h2 Year 1 | 1.10 | 55,000
-- @h2+0.4 Base | 1.00 | 300,000
-- @h3 (total) Total | | $391,000
+table End of Year 2 |
+- @l0 Base: 500 at $10 | $5,000
+- @l1 Year 1: 300 at $12 | 3,600
+- @l2 Year 2: 100 at $15 | 1,500
+- @l3 (total) 900 lamps | ((@l3b $10,100))
 ```
 
-Same steps for Year 2. [g1] At year-end prices, inventory is $456,000, and the index is up to 1.20. Divide. [g2] That's $380,000 in base-year prices. [g3] Last year it was $350,000, so Polar has $30,000 more goods. [new] That makes a third layer. [h1] Price it at the Year 2 index: $30,000 times 1.20 is $36,000. [h2] The other two layers don't change. The Year 1 layer keeps its 1.10 forever, and the base keeps its 1.00. [h3] The total is $391,000.
+Polar Co. sells desk lamps, and it uses LIFO. [b0] It starts with 500 lamps that cost $10 each. That's its base layer. [b1] In Year 1, it buys 300 more lamps than it sells. So [ti1] a new layer goes on top, 300 lamps at that year's cost, $12. [b2] In Year 2, it buys 100 more than it sells, at $15, and there's another layer. [at] Each one keeps [at2] the cost of its own year, for as long as it's there. [tot] So what's on the balance sheet? [l0] The base is $5,000. [l1] Year 1's layer is $3,600, [l2] and Year 2's is $1,500. [l3] That's 900 lamps for [l3b] $10,100. They all look the same, and there are [ti2] three costs in there.
 
-## When inventory shrinks (shrink)
+## Digging into old layers (dip)
 
 ```screen
-# Year 3: it looks like more, and it is less
-stack max=459000 At year-end prices
-- @s1 gray 459000 $459,000 ;; Up from $456,000
-stack max=459000 In base-year prices, ÷ 1.35
-- @s2 gray 340000 $340,000 ;; Down from $380,000
-- @s3 (hatch) 40000 $40,000 ;; Gone
+# Sell more than you buy, and __@ti1 layers come off__
+svg h=284
+<g><text x="0" y="48" font-weight="500">Year 2</text></g><bar x="330" y="0" width="180" /><g><text x="540" y="48">100 at $15</text></g>
+<g><text x="0" y="152" font-weight="500">Year 1</text></g><bar x="330" y="104" width="540" /><g><text x="900" y="152">300 at $12</text></g>
+<g><text x="0" y="256" font-weight="500">Base</text></g><bar x="330" y="208" width="900" /><g><text x="1260" y="256">500 at $10</text></g>
+<rect x="327" y="-6" width="188" height="80" style="fill:#ffffff;fill-opacity:0.78" data-at="g1" data-fx="fade" data-hide="" />
+<rect x="687" y="98" width="188" height="80" style="fill:#ffffff;fill-opacity:0.78" data-at="g2" data-fx="fade" data-hide="" />
+<g data-at="g1"><text x="760" y="48" hl="g1+0.4">All of it goes</text></g><g data-at="g2"><text x="1140" y="152" hl="g2+0.4">100 of it goes</text></g>
+text @name This is __@name2* a LIFO liquidation__
+--- @cost
+# What do those 200 lamps __@ti2 cost__?
+[left 40]
+image dig-lamps 1:1 w=500
+[right]
+table Polar Co., Year 3 |
+- @d1 100 from Year 2, at $15 | $1,500
+- @d2 100 from Year 1, at $12 | 1,200
+- @d3 (total) The old costs | ((@d3b $2,700))
+- @d4 (quiet) At today's $20 | $4,000
+--- @ent
+# The entry takes the __@ti3 old costs__ out
+journal Year 3
+- @j1 Dr __@j1+0.3 Cost of goods sold__ | 2,700
+- @j2 Cr __@j2+0.3 Inventory__ | 2,700
+note @j3 What is left ;; 500 lamps at $10, and 200 at $12: __@j4* $7,400__
+```
+
+In Year 3, Polar sells 200 more lamps than it buys, so [ti1] it has to use some of the old ones. Under LIFO, it starts with the newest layer. [g1] All 100 from Year 2 go, [g2] and then 100 from Year 1. [name] That's called [name2] a LIFO liquidation. [cost] And what do those 200 lamps [ti2] cost? [d1] 100 at $15 is $1,500. [d2] 100 at $12 is $1,200. [d3] So that's [d3b] $2,700. [d4] But a lamp costs $20 now, so today, 200 of them would be $4,000. [ent] The entry uses [ti3] the old costs. [j1] Debit cost of goods sold for $2,700, because the lamps are gone, [j2] and credit inventory. [j3] What's left is the base, and 200 lamps from Year 1. That's [j4] $7,400.
+
+## Why profit looks better (better)
+
+```screen
+# The same 200 lamps, __@ti1=yellow $1,300 more profit__
+table 200 lamps, sold at $30 | From old layers | Bought at $20
+- @v1 Sales | $6,000 | $6,000
+- @v2 Cost of goods sold | ((@v2b=black 2,700)) | 4,000
+- @v3 (total) Gross profit | ((@v3b $3,300)) | $2,000
+text @v4 Polar Co. did not sell more. // It used up __@v5* cheap, old costs__.
+--- @buy
+# One purchase __@ti2 would have stopped it__
+[left 40]
+image delivery-truck 1:1 w=480
+[right]
+big @f1 Buy 200 more lamps by December 31
+list plain
+- @f2 Then no old layer is used
+- @f3 Gross profit is __@f3b $1,300 lower__
+- @f4 So under LIFO, the last purchase of // the year can __@f4b* change its profit__
+--- @ct
+# Caterpillar __@ti4 told its readers__
+logo caterpillar
+[left 36]
+image excavator 1:1 w=450
+[right]
+text @q1 "A __@q1b=line LIFO decrement__ occurs when inventory // decreases, depleting layers added in // __@q2=line earlier, generally lower cost, years."__
+big @q3 $300 million of extra profit, before tax
+text @q4 An old cost can be used __@q5* only once__
+small Caterpillar's 2009 year-end results (Form 8-K)
+```
+
+Now look at what that does to profit. [v1] Say that Polar sells those 200 lamps at $30 each, for $6,000. [v2] The old layers cost [v2b] $2,700. At today's cost, it would be $4,000. [v3] So gross profit is [v3b] $3,300, and not $2,000. That's [ti1] $1,300 more. [v4] And Polar didn't sell any more lamps. [v5] It just used up cheap, old costs. [buy] One purchase [ti2] would have stopped it. [f1] If Polar buys 200 more lamps before the year ends, at $20, [f2] it doesn't touch the old layers, [f3] and gross profit is [f3b] $1,300 lower. [f4] So under LIFO, a purchase on the last day of the year can [f4b] change the profit on lamps it has already sold. [ct] Now, back to Caterpillar in 2009. It cut its inventory, and the old costs came out. It did nothing wrong, and [ti4] it told its readers. [q1] It said [q1b] "decrement," which is another word for a liquidation, [q2] of layers from "earlier, generally lower cost, years." [q3] They added $300 million to profit, before tax. [q4] But an old cost [q5] can only be used once.
+
+## One pool, measured in dollars (pool)
+
+```screen
+# Thousands of products, __@ti1 thousands of layers__
+logo publix
+[left 40]
+image grocery-aisle 1:1 w=500
+[right]
+big @gro Every product would need // __@gro2 layers of its own__
+text @pub Publix uses __@pub2* dollar-value LIFO__ // for __@pub3 83%__ of its inventories
+small Publix's Form 10-K for 2025
+--- @idea
+# One pool, __@ti2 in dollars__
+buckets h=230
+- @i1 ![desk-lamps] LIFO by the unit
+  - @i1b A layer for each product
+  - @i1c Measured in __@i1d lamps__
+- @i2 ![many-lamps] Dollar-value LIFO
+  - @i2b One layer a year, for the whole pool
+  - @i2c Measured in __@i2d* dollars__
+--- @prob
+# More lamps, or __@ti3=yellow higher prices__?
+text @ag Polar Co. changes to dollar-value LIFO, __@ag2 starting at Year 1__
+columns h=350 $
+- @x0 gray Start of Year 1 | 300000
+- @x1 green End of Year 1 | 385000
+text @xq Some of that $85,000 is new lamps, and __@xq2 some is just new prices__
+--- @ix
+# The __@ix0* price index__ tells them apart
+[left 38]
+image price-list 1:1 w=460
+[right]
+table What the same lamp costs |
+- @ix3 In the base year | $20
+- @ix4 At the end of Year 1 | $22
+- @ix5 (total) Index: $22 over $20 | ((@ix1 1.10))
+text @ix6 So prices went up __@ix2* 10%__
+```
+
+That's easy enough with one kind of lamp. [gro] But a supermarket sells thousands of products, and each one would need [gro2] layers of its own. That's [ti1] thousands of layers. [pub] Publix uses [pub2] dollar-value LIFO for [pub3] 83% of its inventories. [idea] Here's the idea. [i1] LIFO by the unit has [i1b] a layer for every product, [i1c] and it counts [i1d] units. [i2] Dollar-value LIFO puts them [i2b] all in one pool, [i2c] and measures it [ti2] [i2d] in dollars. [prob] But dollars have a problem. Say Polar has hundreds of kinds of lamps now, [ag] and it changes to dollar-value LIFO. So we'll [ag2] start again at Year 1. [x0] Its pool starts out at $300,000. [x1] A year later, at the new prices, it's $385,000. Does it have more lamps, or [ti3] did the prices go up? [xq] It's probably [xq2] some of each. [ix] The [ix0] price index can tell them apart. [ix3] Take a lamp that cost $20 in the base year. [ix4] Now it costs $22. [ix5] Divide the two, and the index is [ix1] 1.10. [ix6] So prices went up [ix2] 10%.
+
+## Year 1, in three steps (one)
+
+```screen
+# Step 1: __@ti1 take the new prices out__
+[left 36]
+image many-lamps 1:1 w=460
+[right]
+table Polar Co., end of Year 1 |
+- @a1 At year-end prices | $385,000
+- @a2 Divided by the index | 1.10
+- @a3 (total) At __@a3c base-year prices__ | ((@a3b $350,000))
+text @a4 Now you can compare // __@a5 one year with another__
+--- @s2
+# Step 2: __@ti2 find the new layer__
+stack max=350000 The pool, at base-year prices: $350,000
+- @n1 gray 300000 $300,000 ;; There at the start
+- @n2 green 50000 __@n3 $50,000__ ;; __@n4 The new layer__
+text @n5 This is __@n6* real growth__: more lamps, not higher prices
+--- @s3
+# Step 3: __@ti3 price each layer at its own index__
+table Layer | Base-year prices | Index | In inventory
+- @p1 Base | $300,000 | 1.00 | $300,000
+- @p2 Year 1 | 50,000 | ((@p2b=black 1.10)) | @p2c 55,000
+- @p3 (total) Total | $350,000 | | ((@p3b $355,000))
+--- @why
+# Where the __@ti4 other $30,000__ went
+bridge h=430 $
+- @e0 (start) At year-end // prices | 385000
+- @e1 10% on the // base layer | -30000
+- @e2 (total) At dollar-value // LIFO | 355000
+text @e3 The base layer __@e4* keeps its old prices__
+```
+
+So let's take the prices and the lamps apart. Step one, [ti1] take the new prices out. [a1] The pool is $385,000. [a2] Divide it by 1.10, [a3] and that's [a3b] $350,000. That's what these lamps would have cost at [a3c] base-year prices, the prices on the day that the pool started. [a4] And now you can compare [a5] one year with another. [s2] Step two, [ti2] find the new layer. [n1] Polar started with $300,000, [n2] so the other [n3] $50,000 is [n4] new. [n5] And that's [n6] real growth, because the price increase is already out of it. [s3] Step three, put the prices back, but [ti3] give each layer its own. [p1] The base layer is $300,000, at 1.00. [p2] Year 1's layer is $50,000, at [p2b] 1.10, [p2c] so that's $55,000. [p3] Inventory is [p3b] $355,000. [why] So [e0] why isn't it the $385,000 that we started with? [e1] Prices went up 10% on the base layer, too, and that's [ti4] $30,000. LIFO leaves that out of inventory, [e2] and that's how you get to $355,000. [e3] The base layer [e4] keeps its old prices.
+
+## Year 2, and one more layer (two)
+
+```screen
+# Year 2: __@ti4 the same three steps__
+table Polar Co., end of Year 2 |
+- @t1 At year-end prices | $456,000
+- @t1b Divided by the index | 1.20
+- @t2 (total) At base-year prices | ((@t2b $380,000))
+--- @grow
+# Year 2 adds __@ti1 $30,000 of lamps__
+svg h=284
+<g data-at="t3"><text x="0" y="48" font-weight="500">Year 2</text></g><bar x="330" y="0" width="90" class="green" data-at="t3" /><g data-at="t3"><text x="450" y="48">$30,000</text></g>
+<g><text x="0" y="152" font-weight="500">Year 1</text></g><bar x="330" y="104" width="150" /><g><text x="510" y="152">$50,000</text></g>
+<g><text x="0" y="256" font-weight="500">Base</text></g><bar x="330" y="208" width="900" /><g><text x="1260" y="256">$300,000</text></g>
+text @t4 $380,000, less last year's $350,000
+--- @lay
+# Each layer __@ti2 keeps its own index__
+table Layer | Base-year prices | Index | In inventory
+- @m0 Base | $300,000 | 1.00 | $300,000
+- @m1 Year 1 | 50,000 | ((@m1b=black 1.10)) | 55,000
+- @m2 Year 2 | 30,000 | ((@m2b=black 1.20)) | 36,000
+- @m3 (total) Total | $380,000 | | ((@m3b $391,000))
+--- @trp
+# Do not use __@ti3=yellow one index for everything__
+[left 38]
+image exam-desk 1:1 w=470
+[right]
+table The mistake |
+- @y1 At base-year prices | $380,000
+- @y2 Times this year's index | 1.20
+- @y3 (total) Back where you started | __@y3b=yellow* $456,000__
+text @y4 That puts __@y5 today's prices__ // on __@y6=yellow every lamp in the pool__
+```
+
+In Year 2, it's [ti4] the same three steps. [t1] At year-end prices, the pool is $456,000, [t1b] and the index is 1.20. [t2] Take the prices out, and that's [t2b] $380,000. [grow] Now compare that with last year, at base-year prices. [t4] It was $350,000, [t3] so [ti1] the new layer is $30,000. [lay] Now price each one. [m0] The base is still $300,000. [m1] Year 1's layer is still $55,000, because it [ti2] keeps [m1b] its own index. [m2] Year 2's is $30,000 at [m2b] 1.20, or $36,000. [m3] So inventory is [m3b] $391,000. [trp] The mistake to watch for is using [ti3] one index for everything. [y1] If you take the $380,000, [y2] and multiply all of it by 1.20, [y3] you're [y3b] back at $456,000. [y4] That puts [y5] today's prices on [y6] every lamp in the pool, even the oldest ones, and that isn't LIFO.
+
+## Year 3, and the pool shrinks (three)
+
+```screen
+# It looks like growth, and __@ti1=yellow it is not__
+table Polar Co. | Year 2 | Year 3
+- @u1 At year-end prices | $456,000 | @u1b $459,000
+- @u2 Price index | 1.20 | ((@u2b=black 1.35))
+- @u3 (total) At base-year prices | $380,000 | ((@u3b $340,000))
+text @u4 That is __@u5* $40,000 less__ than last year
+text @u6 Fewer lamps, so __@u7 no new layer__
 --- @peel
-# Peel the newest layer first
-[left 46]
-svg h=316
-<g><text class="ax" x="0" y="52">Year 2</text><bar x="150" y="0" width="34" lines="3" class="gray" /><rect x="148" y="0" width="38" height="76" style="fill:white" data-at="p2" data-fx="fade" data-hide="" /><bar x="150" y="0" width="34" lines="3" class="hatch" data-at="p2" data-fx="fade" data-hide="" /><text x="206" y="52" font-weight="500" data-at="p2" data-hide="">$0</text></g>
-<g><text class="ax" x="0" y="172">Year 1</text><bar x="150" y="120" width="62" lines="5" class="gray" /><rect x="204" y="120" width="10" height="76" style="fill:white" data-at="p3" data-fx="fade" data-hide="" /><bar x="206" y="120" width="6" lines="1" class="hatch" data-at="p3" data-fx="fade" data-hide="" /><text x="234" y="172" font-weight="500" data-at="p3" data-hide="">$40,000</text></g>
-<g><text class="ax" x="0" y="292">Base</text><bar x="150" y="240" width="412" lines="30" class="gray" /><text x="584" y="292" font-weight="500">$300,000</text></g>
+# The newest layer __@ti2 goes first__
+svg h=284
+<g><text x="0" y="48" font-weight="500">Year 2</text></g><bar x="330" y="0" width="90" /><g><text x="450" y="48">$30,000</text></g>
+<g><text x="0" y="152" font-weight="500">Year 1</text></g><bar x="330" y="104" width="150" /><g><text x="510" y="152">$50,000</text></g>
+<g><text x="0" y="256" font-weight="500">Base</text></g><bar x="330" y="208" width="900" /><g><text x="1260" y="256">$300,000</text></g>
+<rect x="327" y="-6" width="98" height="80" style="fill:#ffffff;fill-opacity:0.78" data-at="v1" data-fx="fade" data-hide="" />
+<rect x="447" y="98" width="38" height="80" style="fill:#ffffff;fill-opacity:0.78" data-at="v2" data-fx="fade" data-hide="" />
+<g data-at="v1"><text x="720" y="48" hl="v1+0.4">All $30,000 goes</text></g><g data-at="v2"><text x="720" y="152" hl="v2+0.4">$10,000 goes, and $40,000 stays</text></g>
+text @v3 The base is safe __@v4 until the others are gone__
+--- @pr
+# Price __@ti3 what is left__
+[left 36]
+image thin-shelf 1:1 w=450
 [right]
-table tight Layer | Index | LIFO
-- @p2 Year 2 | 1.20 | $0
-- @p3 Year 1 | @p4 1.10 | @p4 44,000
-- @p5 Base | 1.00 | 300,000
-- @p6 (total) Total | | $344,000
-[full]
-list
-- @trap The Year 3 index, 1.35, **never prices** an old layer
-- @back Goods added next year start a new layer, at that year's index
+table End of Year 3 |
+- @z0 Base: $300,000 at 1.00 | $300,000
+- @z1 Year 1: $40,000 at 1.10 | 44,000
+- @z2 (total) Inventory | ((@z2b $344,000))
+--- @bk
+# Year 4 adds a new layer, __@ti4 not the old one__
+text @bk1 The pool is back up to __@bk2 $360,000__ at base-year prices
+table Layer | Base-year prices | Index | In inventory
+- @o0 Base | $300,000 | 1.00 | $300,000
+- @o1 Year 1 | 40,000 | 1.10 | 44,000
+- @o2 Year 4 | 20,000 | ((@o2b=black 1.50)) | 30,000
+- @o3 (total) Total | $360,000 | | ((@o3b $374,000))
 ```
 
-Year 3 is where the exam gets interesting. [s1] At year-end prices, inventory is $459,000, a little more than last year. So it looks like another layer. But prices jumped, and the index is now 1.35. [s2] Divide by it, and Polar has only $340,000 of goods in base-year prices. [s3] It had $380,000, so inventory didn't grow. It shrank by $40,000. [peel] When that happens, there's no new layer. You peel off the old ones, and the newest goes first. [p2] The whole Year 2 layer goes, and that's $30,000. [p3] The other $10,000 comes out of Year 1, so $40,000 of that layer is left. [p4] And what index does it get? 1.10, because it was added in Year 1. That makes it $44,000. [p5] The base layer hasn't been touched. [p6] So inventory is $344,000. [trap] Did you see what happened to the 1.35? We used it to find out how much was left, and then we put it away. If you use it to price an old layer, you'll land on one of the wrong answers. [back] And if Polar builds its inventory back up next year, it doesn't get the old layers back. It starts a new one, at that year's index.
+Year 3 is the one to be careful with. [u1] At year-end prices, the pool goes from $456,000 to [u1b] $459,000. So it [ti1] looks like it grew. [u2] But the index is now [u2b] 1.35. [u3] Take the prices out, and it's only [u3b] $340,000. [u4] That's [u5] $40,000 less than last year. The lamps cost more, [u6] but there are fewer of them, so there's [u7] no new layer. [peel] Something has to come off, and [ti2] the newest layer goes first. [v1] Year 2's was $30,000, so all of it goes. [v2] The other $10,000 comes out of Year 1's layer, and that leaves $40,000. [v3] The base is safe [v4] until the others are gone. [pr] Now price [ti3] what's left. [z0] The base is $300,000. [z1] Year 1's $40,000 still gets 1.10, so it's $44,000. [z2] And inventory is [z2b] $344,000. [bk] What if the pool grows again? [bk1] Say that in Year 4, it's back up to [bk2] $360,000 at base-year prices, and the index is 1.50. [o0] The base and Year 1 [o1] are still there. That's $340,000, [o2] so the new layer is $20,000, at [o2b] 1.50. Year 2's layer [ti4] doesn't come back. [o3] So inventory is [o3b] $374,000.
 
-## Two words to know (reserve)
+## The LIFO reserve (reserve)
 
 ```screen
-# The gap between LIFO and today's cost has a name
-stack max=459000 At December 31, Year 3
-- @v1 gray 344000 $344,000 ;; Dollar-value LIFO
-- @v2 green 115000 $115,000 ;; LIFO reserve
-list
-- @w1 LIFO reserve ;; Inventory at FIFO, or at current cost, less inventory at LIFO
-- @w2 LIFO conformity rule ;; LIFO on the tax return means ==@w3 LIFO in the financial statements, too==
+# The LIFO reserve is __@ti1 the gap__
+bridge h=430 $
+- @r0 (start) At today's // prices | 459000
+- @r1 LIFO // reserve | -115000
+- @r2 (total) At LIFO | 344000
+--- @pr2
+# Publix's gap is __@ti4 almost a billion dollars__
+logo publix
+[left 40]
+image grocery-aisle 1:1 w=500
+[right]
+big @pr4 Under FIFO, its inventories would be // __@pr3* $989 million higher__
+text @pr5 Now it can be compared // with __@pr6 a FIFO company__
+small Publix's Form 10-K for 2025
+--- @cg
+# Only __@ti2* the change__ belongs to this year
+stack max=115000 Polar Co.'s LIFO reserve, end of Year 3: __@w2 $115,000__
+- @w1 gray 65000 $65,000 ;; There a year ago
+- @w3 green 50000 __@w3b* $50,000__ ;; Added to Year 3's cost // of goods sold
+text @w4 Do not use __@w5=yellow the whole $115,000__: most of it is from earlier years
+--- @tax
+# If it is on the tax return, __@ti3 it is in the books__
+[left 38]
+image tax-return 1:1 w=470
+[right]
+big @tx0 When prices rise, LIFO means less tax
+text @tx1 But if a company uses LIFO // __@tx2 on its tax return__, it must use it // __@tx3 in its financial statements__
+text @tx4 This is __@tx5* the LIFO conformity rule__
 ```
 
-Two more terms, and they're quick ones. [v1] The balance sheet says $344,000, but at today's prices, those goods cost $459,000. [v2] That gap, $115,000, is the LIFO reserve. [w1] It's inventory at FIFO, or at current cost, less inventory at LIFO. LIFO companies commonly disclose it, so that you can see how far their costs are behind today's. [w2] The other one is the LIFO conformity rule. When prices are rising, LIFO reports the least income, and that's nice to have on a tax return. The catch is that a company that uses LIFO for its federal taxes has to use it [w3] in its financial statements, too. It can't show the IRS one story and its investors another.
+[r0] At today's prices, Polar's lamps would be $459,000. [r2] On its balance sheet, they're $344,000. [r1] The $115,000 between them is [ti1] the LIFO reserve. LIFO companies usually disclose it. [pr2] Take Publix. [pr4] It says that under FIFO, its inventories would be [pr3] $989 million higher, [ti4] so its gap is almost a billion dollars. [pr5] Add that back, and you can compare it with [pr6] a company that uses FIFO. [cg] The reserve also tells you about cost. [w1] A year earlier, Polar's was $65,000, [w2] and now it's $115,000. [w3] So in Year 3, LIFO put [w3b] $50,000 more into cost of goods sold than FIFO would have. [ti2] Use the change. [w4] The whole [w5] $115,000 built up over all three years. [tax] So why does anybody want LIFO? [tx0] Because when prices rise, less profit means less tax. [tx1] But there's a catch. If you use it [tx2] on your tax return, [ti3] you have to use it [tx3] in your financial statements, too. [tx4] That's [tx5] the LIFO conformity rule.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Dollar-value LIFO, start to finish
+# Take prices out, then put them back
 recap
-- @r1 Divide by this year's index | @r1b Everything is in base-year prices
-- @r2 Compare it with last year | @r2b More goods, or fewer?
-- @r3 More goods | @r3b A new layer, at this year's index
-- @r4 Fewer goods | @r4b Take from the newest layer first
-- @r5 Every old layer | @r5b Keeps the index of its own year
+- @k1 :layers: Buy more than you sell | Add a layer, __@k1b* at this year's cost__
+- @k2 :shovel: Sell more than you buy | __@k2b* Old costs come out__, and profit rises
+- @k3 :divide: Step 1 | __@k3b* Divide__ by this year's index
+- @k4 :git-compare: Step 2 | Compare with last year, __@k4b* at base-year prices__
+- @k5 :tag: Step 3 | Price each layer at __@k5b* its own index__
+- @k6 :unfold-vertical: LIFO reserve | __@k6b* FIFO less LIFO__
 ```
 
-Here it is on one screen. [r1] Divide the year-end inventory by this year's index, [r1b] so that everything is in base-year prices. [r2] Compare that with last year, [r2b] and see whether there are more goods, or fewer. [r3] If there are more, [r3b] the difference is a new layer, at this year's index. [r4] If there are fewer, [r4b] take the difference out of the newest layer first. [r5] And every old layer [r5b] keeps the index of the year it was added.
-
-## Your turn (question)
-
-Now you try one from the book. Grizzly has two years of inventory and two indexes, and you need the balance at the end of the second year. Work out both years, because you'll need the first one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Grizzly Inc.: $205,250
-[left 56]
-table tight Base-year prices | Amount
-- @a1 Year 1: $231,000 ÷ 1.05 | $220,000
-- @a2 Year 2: $225,500 ÷ 1.10 | 205,000
-- @a3 (total) Decrease | ($15,000)
-table tight What is left | LIFO
-- @a4 $200,000 × 1.00 | $200,000
-- @a5 $5,000 × 1.05 | 5,250
-- @ok (total) Inventory | $205,250
-[right]
-answers
-- @ok $205,250
-- @x1 $205,500 ;; Uses 1.10 on a Year 1 layer
-- @x2 $221,000 ;; The Year 1 balance
-- @x3 $225,500 ;; Never leaves year-end prices
-```
-
-Start with Year 1. [a1] $231,000 divided by 1.05 is $220,000. Grizzly started at $200,000, so the Year 1 layer is $20,000. [a2] Year 2: $225,500 divided by 1.10 is $205,000. [a3] So it went down by $15,000. That comes out of the newest layer, the $20,000 from Year 1, and it leaves $5,000. [a4] Now price what's left. The base is $200,000. [a5] The $5,000 was added in Year 1, so it gets 1.05. That's $5,250. [ok] Together, $205,250. Now the wrong answers. [x1] $205,500 gets all the way to the end, and then prices the $5,000 at 1.10. That's the Year 2 index, on a Year 1 layer. [x2] $221,000 is the balance at the end of Year 1, as if nothing had changed. [x3] And $225,500 is just the inventory at year-end prices. It never gets to LIFO at all.
+Here's the whole thing. [k1] Buy more than you sell, and you add a layer, [k1b] at this year's cost. [k2] Sell more than you buy, [k2b] and the old costs come out. When prices have been rising, that makes profit look better. [k3] For dollar-value LIFO, step one, [k3b] divide by this year's index. [k4] Step two, compare it with last year, [k4b] at base-year prices. [k5] Step three, price each layer at [k5b] its own index. [k6] And the LIFO reserve is [k6b] FIFO less LIFO.
 
 ## Where to go next (outro)
 
-That's dollar-value LIFO. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, prices go the other way. We'll see what to do when inventory is worth less than it cost. [date] See you there.
+So the next time you clean out a closet, look at what's on the floor in the back. It went in first, and it'll come out last. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, the goods are worth less than they cost, and we'll see how far down inventory has to come. [date] See you there.
