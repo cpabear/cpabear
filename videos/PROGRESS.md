@@ -23,7 +23,7 @@ The credits are estimates, at what was charged in December 2026: about 0.22 a ch
 Things in the older scripts that the pilots have since changed, to put right as each script is rewritten:
 
 - **Charts:** about 60 have a line's label with no arrow to its line. Move the label (`at=`) so that it gets one, as BAR 6.3's do.
-- **Captions:** the opening is 1.7 seconds longer, with music, so each video's captions have to be made again (`narrate.py`, which needs no new recording).
+- **Captions:** the voice begins 2.85 seconds later, after the opening music, so each video's captions have to be made again (`narrate.py`, which needs no new recording).
 - **Numbers of videos:** some 20 scripts say or show another video's number ("in video 5.4"). Name its topic instead.
 
 ## To record again in the pilot

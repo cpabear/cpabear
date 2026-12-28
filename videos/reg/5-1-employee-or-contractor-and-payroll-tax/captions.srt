@@ -1,906 +1,906 @@
 1
-00:00:04,729 --> 00:00:06,466
+00:00:05,879 --> 00:00:07,616
 When somebody works for a business,
 
 2
-00:00:06,466 --> 00:00:09,029
+00:00:07,616 --> 00:00:10,179
 the tax law puts them
 in one of two groups.
 
 3
-00:00:09,029 --> 00:00:13,169
+00:00:10,179 --> 00:00:14,319
 An employee works under the business's
 control: when, where, and how.
 
 4
-00:00:13,549 --> 00:00:16,211
+00:00:14,699 --> 00:00:17,361
 An independent contractor
 runs a business of their own,
 
 5
-00:00:16,211 --> 00:00:17,609
+00:00:17,361 --> 00:00:18,759
 and promises a result.
 
 6
-00:00:20,059 --> 00:00:22,329
+00:00:21,209 --> 00:00:23,479
 It matters because of the payroll taxes.
 
 7
-00:00:22,589 --> 00:00:25,709
+00:00:23,739 --> 00:00:26,859
 For an employee, the business
 withholds tax from the pay,
 
 8
-00:00:25,709 --> 00:00:27,569
+00:00:26,859 --> 00:00:28,719
 and adds some tax of its own.
 
 9
-00:00:27,709 --> 00:00:29,749
+00:00:28,859 --> 00:00:30,899
 For a contractor, it does neither.
 
 10
-00:00:31,939 --> 00:00:33,919
+00:00:33,089 --> 00:00:35,069
 That's why companies fight over it.
 
 11
-00:00:33,919 --> 00:00:34,699
+00:00:35,069 --> 00:00:35,849
 Take Uber.
 
 12
-00:00:34,699 --> 00:00:37,219
+00:00:35,849 --> 00:00:38,369
 It treats its drivers as contractors.
 
 13
-00:00:37,219 --> 00:00:41,544
+00:00:38,369 --> 00:00:42,694
 And in its annual report for
 2025, it tells investors, quote,
 
 14
-00:00:41,544 --> 00:00:45,759
+00:00:42,694 --> 00:00:46,909
 "Our business would be adversely
 affected if Drivers were classified as
 
 15
-00:00:45,759 --> 00:00:48,759
+00:00:46,909 --> 00:00:49,909
 employees, workers or quasi-employees."
 
 16
-00:00:50,309 --> 00:00:52,738
+00:00:51,459 --> 00:00:53,888
 In this video, we'll
 see who pays each tax,
 
 17
-00:00:52,738 --> 00:00:55,909
+00:00:53,888 --> 00:00:57,059
 and then how the IRS
 decides who's an employee.
 
 18
-00:00:56,069 --> 00:00:59,299
+00:00:57,219 --> 00:01:00,449
 We'll look at two famous
 cases, FedEx and Microsoft,
 
 19
-00:00:59,299 --> 00:01:02,149
+00:01:00,449 --> 00:01:03,299
 and at the workers that
 the law decides for us.
 
 20
-00:01:03,699 --> 00:01:04,988
+00:01:04,849 --> 00:01:06,138
 Let's start with the money.
 
 21
-00:01:04,988 --> 00:01:08,628
+00:01:06,138 --> 00:01:09,778
 Mia takes pictures of tents for Grizzly
 Inc., which sells camping gear,
 
 22
-00:01:08,628 --> 00:01:11,248
+00:01:09,778 --> 00:01:12,398
 and it pays her $60,000 a year.
 
 23
-00:01:11,548 --> 00:01:13,608
+00:01:12,698 --> 00:01:14,758
 Follow just $100 of that.
 
 24
-00:01:15,158 --> 00:01:16,478
+00:01:16,308 --> 00:01:17,628
 Say she's an employee.
 
 25
-00:01:16,818 --> 00:01:21,418
+00:01:17,968 --> 00:01:22,568
 Before she ever sees the money,
 Grizzly takes out $7.65,
 
 26
-00:01:21,418 --> 00:01:23,338
+00:01:22,568 --> 00:01:24,488
 for Social Security and Medicare.
 
 27
-00:01:23,338 --> 00:01:25,698
+00:01:24,488 --> 00:01:26,848
 That's her share, and it's called FICA.
 
 28
-00:01:26,058 --> 00:01:31,998
+00:01:27,208 --> 00:01:33,148
 Then Grizzly adds $7.65 of
 its own, on top of the $100.
 
 29
-00:01:32,098 --> 00:01:33,858
+00:01:33,248 --> 00:01:35,008
 So each side pays half.
 
 30
-00:01:34,278 --> 00:01:35,958
+00:01:35,428 --> 00:01:37,108
 Now make her a contractor.
 
 31
-00:01:36,078 --> 00:01:39,978
+00:01:37,228 --> 00:01:41,128
 Nobody takes anything out of her
 pay, and Grizzly adds nothing.
 
 32
-00:01:40,258 --> 00:01:44,458
+00:01:41,408 --> 00:01:45,608
 So Mia pays both halves herself,
 as self-employment tax.
 
 33
-00:01:44,758 --> 00:01:49,318
+00:01:45,908 --> 00:01:50,468
 If she has no expenses,
 it comes to $14.13.
 
 34
-00:01:49,538 --> 00:01:51,398
+00:01:50,688 --> 00:01:52,548
 Why isn't it exactly double?
 
 35
-00:01:52,948 --> 00:01:54,188
+00:01:54,098 --> 00:01:55,338
 The rate is double.
 
 36
-00:01:54,188 --> 00:01:56,288
+00:01:55,338 --> 00:01:57,438
 It's 15.3%.
 
 37
-00:01:56,468 --> 00:01:59,188
+00:01:57,618 --> 00:02:00,338
 But you don't use the whole $100.
 
 38
-00:01:59,188 --> 00:02:02,228
+00:02:00,338 --> 00:02:03,378
 You use 92.35% of it.
 
 39
-00:02:02,388 --> 00:02:05,968
+00:02:03,538 --> 00:02:07,118
 The rest gets left out, to stand
 in for the employer's half.
 
 40
-00:02:06,348 --> 00:02:09,428
+00:02:07,498 --> 00:02:10,578
 An employee doesn't pay this
 tax on the employer's half,
 
 41
-00:02:09,428 --> 00:02:11,048
+00:02:10,578 --> 00:02:12,198
 so Mia doesn't, either.
 
 42
-00:02:11,288 --> 00:02:17,048
+00:02:12,438 --> 00:02:18,198
 Take 15.3% of what's
 left, and that's $14.13.
 
 43
-00:02:17,388 --> 00:02:19,248
+00:02:18,538 --> 00:02:20,498
 Then she gets one more break.
 
 44
-00:02:19,348 --> 00:02:23,508
+00:02:20,498 --> 00:02:24,658
 She can deduct half of the tax when
 she figures her adjusted gross income.
 
 45
-00:02:25,165 --> 00:02:27,565
+00:02:26,315 --> 00:02:28,715
 Now the four taxes, one at a time.
 
 46
-00:02:27,565 --> 00:02:30,765
+00:02:28,715 --> 00:02:31,915
 The exam likes to ask where
 each one starts and stops.
 
 47
-00:02:30,865 --> 00:02:35,645
+00:02:32,015 --> 00:02:36,795
 Social Security is 6.2% from each
 side, but only up to a limit.
 
 48
-00:02:35,645 --> 00:02:40,885
+00:02:36,795 --> 00:02:42,035
 For 2026, that's the
 first $184,500 of wages.
 
 49
-00:02:41,025 --> 00:02:45,545
+00:02:42,175 --> 00:02:46,695
 Medicare is 1.45% from each
 side, and it never stops.
 
 50
-00:02:45,645 --> 00:02:49,345
+00:02:46,795 --> 00:02:50,495
 Put the two together, and
 you've got the 7.65%.
 
 51
-00:02:49,345 --> 00:02:50,745
+00:02:50,495 --> 00:02:51,895
 The other two aren't shared.
 
 52
-00:02:50,985 --> 00:02:56,115
+00:02:52,135 --> 00:02:57,265
 Once wages pass $200,000, there's
 another 0.9% of Medicare tax,
 
 53
-00:02:56,115 --> 00:02:58,765
+00:02:57,265 --> 00:02:59,915
 and it comes only from the employee.
 
 54
-00:02:58,905 --> 00:03:01,405
+00:03:00,055 --> 00:03:02,555
 Grizzly withholds it,
 but it doesn't match it.
 
 55
-00:03:01,405 --> 00:03:03,485
+00:03:02,555 --> 00:03:04,635
 And the last one is only Grizzly's.
 
 56
-00:03:03,485 --> 00:03:05,285
+00:03:04,635 --> 00:03:06,435
 It's FUTA, for unemployment.
 
 57
-00:03:07,575 --> 00:03:09,939
+00:03:08,725 --> 00:03:11,089
 The rate is 6% of the first $7,000,
 
 58
-00:03:09,939 --> 00:03:15,695
+00:03:11,089 --> 00:03:16,845
 but there's a credit for state
 unemployment tax, so it's usually 0.6%.
 
 59
-00:03:15,695 --> 00:03:17,575
+00:03:16,845 --> 00:03:18,725
 Nothing comes out of Mia's pay for it.
 
 60
-00:03:19,725 --> 00:03:21,345
+00:03:20,875 --> 00:03:22,495
 So here's Grizzly's year.
 
 61
-00:03:21,345 --> 00:03:23,245
+00:03:22,495 --> 00:03:24,395
 Mia's $60,000.
 
 62
-00:03:23,245 --> 00:03:26,745
+00:03:24,395 --> 00:03:27,895
 Its share of FICA is $4,590.
 
 63
-00:03:26,745 --> 00:03:28,465
+00:03:27,895 --> 00:03:29,615
 FUTA is $42.
 
 64
-00:03:28,625 --> 00:03:33,105
+00:03:29,775 --> 00:03:34,255
 That's $4,632 more than
 a contractor would cost.
 
 65
-00:03:34,686 --> 00:03:37,506
+00:03:35,836 --> 00:03:38,656
 Now try bigger numbers,
 where the limits matter.
 
 66
-00:03:37,646 --> 00:03:41,966
+00:03:38,796 --> 00:03:43,116
 Grizzly's CEO earns $220,000 in 2026.
 
 67
-00:03:42,226 --> 00:03:45,586
+00:03:43,376 --> 00:03:46,736
 How much payroll tax does
 Grizzly pay on that one salary?
 
 68
-00:03:47,136 --> 00:03:48,976
+00:03:48,286 --> 00:03:50,126
 Take the taxes one at a time.
 
 69
-00:03:48,976 --> 00:03:55,536
+00:03:50,126 --> 00:03:56,686
 Social Security stops at the
 limit, so it's 6.2% of $184,500.
 
 70
-00:03:55,676 --> 00:04:01,456
+00:03:56,826 --> 00:04:02,606
 Medicare doesn't stop, so
 it's 1.45% of all $220,000.
 
 71
-00:04:01,456 --> 00:04:03,996
+00:04:02,606 --> 00:04:05,146
 And FUTA is the same $42.
 
 72
-00:04:03,996 --> 00:04:07,276
+00:04:05,146 --> 00:04:08,426
 That's $14,671.
 
 73
-00:04:07,276 --> 00:04:10,616
+00:04:08,426 --> 00:04:11,766
 The mistake here is to add the 0.9%.
 
 74
-00:04:10,616 --> 00:04:14,989
+00:04:11,766 --> 00:04:16,139
 The wages did pass $200,000,
 but that part is the CEO's,
 
 75
-00:04:14,989 --> 00:04:16,696
+00:04:16,139 --> 00:04:17,846
 and it comes out of the paycheck.
 
 76
-00:04:18,585 --> 00:04:20,405
+00:04:19,735 --> 00:04:21,555
 So the label is worth money.
 
 77
-00:04:20,405 --> 00:04:21,485
+00:04:21,555 --> 00:04:22,635
 Which one is Mia?
 
 78
-00:04:21,705 --> 00:04:23,365
+00:04:22,855 --> 00:04:24,515
 Grizzly says that's easy.
 
 79
-00:04:23,365 --> 00:04:24,605
+00:04:24,515 --> 00:04:25,755
 Just read her agreement.
 
 80
-00:04:24,605 --> 00:04:26,125
+00:04:25,755 --> 00:04:27,275
 It says she's a contractor.
 
 81
-00:04:26,285 --> 00:04:28,125
+00:04:27,435 --> 00:04:29,275
 But a label doesn't settle it.
 
 82
-00:04:28,125 --> 00:04:31,065
+00:04:29,275 --> 00:04:32,215
 The IRS wants to know what really happens.
 
 83
-00:04:31,065 --> 00:04:34,045
+00:04:32,215 --> 00:04:35,195
 Mia works from 9 to 5,
 in Grizzly's studio.
 
 84
-00:04:34,265 --> 00:04:37,285
+00:04:35,415 --> 00:04:38,435
 Grizzly taught her how to
 light a tent, its own way.
 
 85
-00:04:37,285 --> 00:04:38,925
+00:04:38,435 --> 00:04:40,075
 She uses its cameras.
 
 86
-00:04:38,925 --> 00:04:40,745
+00:04:40,075 --> 00:04:41,895
 And the job has no end date.
 
 87
-00:04:43,015 --> 00:04:44,675
+00:04:44,165 --> 00:04:45,825
 So here's the question to ask.
 
 88
-00:04:44,675 --> 00:04:47,575
+00:04:45,825 --> 00:04:48,725
 Who has the right to control
 how the work gets done?
 
 89
-00:04:47,575 --> 00:04:49,915
+00:04:48,725 --> 00:04:51,065
 Not only what gets done, but how.
 
 90
-00:04:49,915 --> 00:04:51,495
+00:04:51,065 --> 00:04:52,645
 Here, it's Grizzly.
 
 91
-00:04:51,495 --> 00:04:54,455
+00:04:52,645 --> 00:04:55,605
 So Mia's an employee, no
 matter what she signed.
 
 92
-00:04:56,047 --> 00:04:57,967
+00:04:57,197 --> 00:04:59,117
 That happened to a company you know.
 
 93
-00:04:58,067 --> 00:05:03,203
+00:04:59,217 --> 00:05:04,353
 FedEx Ground had about 2,300 full-time
 drivers in California who were
 
 94
-00:05:03,203 --> 00:05:04,527
+00:05:04,353 --> 00:05:05,677
 called contractors.
 
 95
-00:05:04,527 --> 00:05:05,625
+00:05:05,677 --> 00:05:06,775
 Their agreement said so,
 
 96
-00:05:05,625 --> 00:05:08,619
+00:05:06,775 --> 00:05:09,769
 and it said that nobody at
 FedEx could set their hours,
 
 97
-00:05:08,619 --> 00:05:10,527
+00:05:09,769 --> 00:05:11,677
 or tell them what route to take.
 
 98
-00:05:12,077 --> 00:05:15,398
+00:05:13,227 --> 00:05:16,548
 But FedEx told them which packages
 to deliver, on which days,
 
 99
-00:05:15,398 --> 00:05:16,897
+00:05:16,548 --> 00:05:18,047
 and at what times.
 
 100
-00:05:16,897 --> 00:05:19,417
+00:05:18,047 --> 00:05:20,567
 The truck had to be a
 particular shade of white.
 
 101
-00:05:19,417 --> 00:05:22,300
+00:05:20,567 --> 00:05:23,450
 The driver had to wear a
 uniform, and be clean shaven,
 
 102
-00:05:22,300 --> 00:05:24,617
+00:05:23,450 --> 00:05:25,767
 with hair that was neat and trimmed.
 
 103
-00:05:24,717 --> 00:05:28,437
+00:05:25,867 --> 00:05:29,587
 And the loads were planned to fill
 nine and a half to eleven hours a day.
 
 104
-00:05:29,987 --> 00:05:33,747
+00:05:31,137 --> 00:05:34,897
 In 2014, a federal appeals
 court looked at all that,
 
 105
-00:05:33,747 --> 00:05:36,207
+00:05:34,897 --> 00:05:37,357
 and said that the drivers were employees.
 
 106
-00:05:36,327 --> 00:05:39,427
+00:05:37,477 --> 00:05:40,577
 It used California's test, not the IRS's.
 
 107
-00:05:39,427 --> 00:05:41,200
+00:05:40,577 --> 00:05:42,350
 But both ask the same question:
 
 108
-00:05:41,200 --> 00:05:44,227
+00:05:42,350 --> 00:05:45,377
 who has the right to control
 how the work is done?
 
 109
-00:05:46,057 --> 00:05:49,617
+00:05:47,207 --> 00:05:50,767
 One of the judges quoted a line
 that's credited to Abraham Lincoln.
 
 110
-00:05:49,617 --> 00:05:52,937
+00:05:50,767 --> 00:05:54,087
 Calling a dog's tail a leg
 doesn't make it a leg.
 
 111
-00:05:54,787 --> 00:05:57,462
+00:05:55,937 --> 00:05:58,612
 The IRS sorts the evidence
 into three groups.
 
 112
-00:05:57,462 --> 00:05:59,002
+00:05:58,612 --> 00:06:00,152
 To see them, meet Owen.
 
 113
-00:05:59,002 --> 00:06:02,002
+00:06:00,152 --> 00:06:03,152
 He shoots the cover of
 Grizzly's catalog, once a year,
 
 114
-00:06:02,002 --> 00:06:03,422
+00:06:03,152 --> 00:06:04,572
 and we'll put him next to Mia.
 
 115
-00:06:05,772 --> 00:06:07,772
+00:06:06,922 --> 00:06:08,922
 The first is behavioral control.
 
 116
-00:06:07,872 --> 00:06:10,012
+00:06:09,022 --> 00:06:11,162
 Somebody showed Mia how to do the job.
 
 117
-00:06:10,132 --> 00:06:11,732
+00:06:11,282 --> 00:06:12,882
 Owen decides for himself.
 
 118
-00:06:12,012 --> 00:06:13,672
+00:06:13,162 --> 00:06:14,822
 Then there's financial control.
 
 119
-00:06:13,772 --> 00:06:16,792
+00:06:14,922 --> 00:06:17,942
 Mia gets paid by the hour,
 and she can't lose money.
 
 120
-00:06:16,912 --> 00:06:20,712
+00:06:18,062 --> 00:06:21,862
 Owen gets a flat fee, and he pays
 for his own cameras and lights.
 
 121
-00:06:20,832 --> 00:06:23,472
+00:06:21,982 --> 00:06:24,622
 If the shoot takes too
 long, that's his problem.
 
 122
-00:06:23,752 --> 00:06:25,372
+00:06:24,902 --> 00:06:26,522
 And then there's the relationship.
 
 123
-00:06:25,552 --> 00:06:27,412
+00:06:26,702 --> 00:06:28,562
 Mia's job goes on and on.
 
 124
-00:06:27,572 --> 00:06:30,732
+00:06:28,722 --> 00:06:31,882
 Owen's ends when the cover's
 done, and he has other clients.
 
 125
-00:06:30,952 --> 00:06:34,612
+00:06:32,102 --> 00:06:35,762
 No single fact decides it, but
 these all point the same way.
 
 126
-00:06:34,812 --> 00:06:36,272
+00:06:35,962 --> 00:06:37,422
 Owen's a contractor.
 
 127
-00:06:38,062 --> 00:06:39,602
+00:06:39,212 --> 00:06:40,752
 Now change one fact.
 
 128
-00:06:39,742 --> 00:06:44,502
+00:06:40,892 --> 00:06:45,652
 Say Grizzly tells him it wants a
 red tent, by a lake, by June 1.
 
 129
-00:06:44,622 --> 00:06:46,102
+00:06:45,772 --> 00:06:47,252
 Is he an employee now?
 
 130
-00:06:46,242 --> 00:06:46,822
+00:06:47,392 --> 00:06:47,972
 No.
 
 131
-00:06:46,962 --> 00:06:48,382
+00:06:48,112 --> 00:06:49,532
 That's only the result.
 
 132
-00:06:48,382 --> 00:06:50,422
+00:06:49,532 --> 00:06:51,572
 How he gets there is still up to him.
 
 133
-00:06:50,522 --> 00:06:52,971
+00:06:51,672 --> 00:06:54,121
 And if you can't tell
 which one somebody is,
 
 134
-00:06:52,971 --> 00:06:57,362
+00:06:54,121 --> 00:06:58,512
 either side can ask the IRS
 to decide, on Form SS-8.
 
 135
-00:06:59,158 --> 00:07:02,018
+00:07:00,308 --> 00:07:03,168
 And getting it wrong
 can cost more than tax.
 
 136
-00:07:02,358 --> 00:07:06,578
+00:07:03,508 --> 00:07:07,728
 Around 1990, Microsoft had freelancers
 who had signed agreements.
 
 137
-00:07:06,578 --> 00:07:08,798
+00:07:07,728 --> 00:07:09,948
 The agreements said that
 they were contractors,
 
 138
-00:07:08,798 --> 00:07:10,718
+00:07:09,948 --> 00:07:11,868
 and that they'd pay their own taxes.
 
 139
-00:07:10,718 --> 00:07:13,725
+00:07:11,868 --> 00:07:14,875
 But they worked on the same
 teams as Microsoft's employees,
 
 140
-00:07:13,725 --> 00:07:16,738
+00:07:14,875 --> 00:07:17,888
 for the same supervisors,
 and the same hours.
 
 141
-00:07:18,948 --> 00:07:22,953
+00:07:20,098 --> 00:07:24,103
 The IRS audited, and decided that
 many of them were employees.
 
 142
-00:07:23,153 --> 00:07:26,553
+00:07:24,303 --> 00:07:27,703
 So Microsoft should have been
 withholding tax all along.
 
 143
-00:07:26,753 --> 00:07:28,353
+00:07:27,903 --> 00:07:29,503
 Then the workers went to court.
 
 144
-00:07:28,653 --> 00:07:31,833
+00:07:29,803 --> 00:07:32,983
 If they were employees, what
 about the employee benefits?
 
 145
-00:07:32,053 --> 00:07:35,962
+00:07:33,203 --> 00:07:37,112
 In 1997, a federal appeals court said
 that they could take part in the
 
 146
-00:07:35,962 --> 00:07:39,613
+00:07:37,112 --> 00:07:40,763
 company's stock purchase plan, going
 back to when they worked there.
 
 147
-00:07:41,163 --> 00:07:42,908
+00:07:42,313 --> 00:07:44,058
 One warning for the exam.
 
 148
-00:07:43,288 --> 00:07:45,908
+00:07:44,438 --> 00:07:47,058
 All of this is the test for payroll tax.
 
 149
-00:07:46,088 --> 00:07:48,677
+00:07:47,238 --> 00:07:49,827
 Minimum wage and overtime
 use a separate one,
 
 150
-00:07:48,677 --> 00:07:52,428
+00:07:49,827 --> 00:07:53,578
 which asks if the worker really depends
 on the business to make a living.
 
 151
-00:07:54,609 --> 00:07:57,329
+00:07:55,759 --> 00:07:58,479
 For a few kinds of work, you
 don't run the test at all,
 
 152
-00:07:57,329 --> 00:07:59,149
+00:07:58,479 --> 00:08:00,299
 because Congress already decided.
 
 153
-00:07:59,389 --> 00:08:03,089
+00:08:00,539 --> 00:08:04,239
 The first group is called statutory
 employees, and there are four.
 
 154
-00:08:05,299 --> 00:08:07,319
+00:08:06,449 --> 00:08:08,469
 Full-time life insurance agents.
 
 155
-00:08:07,519 --> 00:08:11,179
+00:08:08,669 --> 00:08:12,329
 Full-time traveling salespeople,
 who take orders from businesses.
 
 156
-00:08:11,459 --> 00:08:13,839
+00:08:12,609 --> 00:08:14,989
 Drivers who deliver food, laundry,
 
 157
-00:08:13,839 --> 00:08:16,399
+00:08:14,989 --> 00:08:17,549
 or drinks other than milk, on commission.
 
 158
-00:08:16,399 --> 00:08:18,812
+00:08:17,549 --> 00:08:19,962
 And people who work at
 home, with your materials,
 
 159
-00:08:18,812 --> 00:08:20,919
+00:08:19,962 --> 00:08:22,069
 and make things the way you want them.
 
 160
-00:08:22,909 --> 00:08:25,729
+00:08:24,059 --> 00:08:26,879
 They have to do the work
 themselves, and keep doing it,
 
 161
-00:08:25,729 --> 00:08:29,229
+00:08:26,879 --> 00:08:30,379
 without much of their own money in
 it, apart from a car or a truck.
 
 162
-00:08:29,449 --> 00:08:32,825
+00:08:30,599 --> 00:08:33,975
 For them, the business withholds
 Social Security and Medicare,
 
 163
-00:08:32,825 --> 00:08:34,189
+00:08:33,975 --> 00:08:35,339
 and pays its half.
 
 164
-00:08:34,289 --> 00:08:35,289
+00:08:35,439 --> 00:08:36,439
 That's FICA.
 
 165
-00:08:35,449 --> 00:08:37,389
+00:08:36,599 --> 00:08:38,539
 But it doesn't withhold income tax.
 
 166
-00:08:38,939 --> 00:08:41,899
+00:08:40,089 --> 00:08:43,049
 They get a W-2 with a special box checked,
 
 167
-00:08:41,899 --> 00:08:44,359
+00:08:43,049 --> 00:08:45,509
 and they deduct their
 expenses on Schedule C.
 
 168
-00:08:45,909 --> 00:08:47,769
+00:08:47,059 --> 00:08:48,919
 The second group goes the other way.
 
 169
-00:08:47,769 --> 00:08:51,309
+00:08:48,919 --> 00:08:52,459
 They're statutory nonemployees,
 and there are only two.
 
 170
-00:08:51,449 --> 00:08:54,309
+00:08:52,599 --> 00:08:55,459
 Licensed real estate
 agents, and direct sellers,
 
 171
-00:08:54,309 --> 00:08:56,369
+00:08:55,459 --> 00:08:57,519
 who sell things in people's homes.
 
 172
-00:08:58,439 --> 00:09:01,319
+00:08:59,589 --> 00:09:02,469
 They have to be paid by
 the sale, not by the hour,
 
 173
-00:09:01,319 --> 00:09:05,219
+00:09:02,469 --> 00:09:06,369
 and a written contract has to say that
 they won't be treated as employees.
 
 174
-00:09:05,359 --> 00:09:07,359
+00:09:06,509 --> 00:09:08,509
 Then they're self-employed,
 
 175
-00:09:07,359 --> 00:09:10,439
+00:09:08,509 --> 00:09:11,589
 even if the business trains them
 and tells them when to show up.
 
 176
-00:09:10,559 --> 00:09:13,659
+00:09:11,709 --> 00:09:14,809
 This is the one place where
 the contract does matter.
 
 177
-00:09:15,261 --> 00:09:17,461
+00:09:16,411 --> 00:09:18,611
 That decides what Grizzly has to do.
 
 178
-00:09:17,461 --> 00:09:20,241
+00:09:18,611 --> 00:09:21,391
 For Mia, it withholds income tax and FICA.
 
 179
-00:09:20,241 --> 00:09:22,621
+00:09:21,391 --> 00:09:23,771
 It pays its own share
 of FICA, and the FUTA.
 
 180
-00:09:22,621 --> 00:09:25,581
+00:09:23,771 --> 00:09:26,731
 And after the year ends,
 she gets a Form W-2.
 
 181
-00:09:25,701 --> 00:09:29,321
+00:09:26,851 --> 00:09:30,471
 For Owen, it withholds nothing,
 and it pays no payroll tax.
 
 182
-00:09:29,481 --> 00:09:32,657
+00:09:30,631 --> 00:09:33,807
 It just reports what it
 paid him, on Form 1099-NEC,
 
 183
-00:09:32,657 --> 00:09:36,361
+00:09:33,807 --> 00:09:37,511
 if that's $2,000 or more in 2026.
 
 184
-00:09:36,541 --> 00:09:39,981
+00:09:37,691 --> 00:09:41,131
 It used to be $600, so
 watch for the old number.
 
 185
-00:09:41,531 --> 00:09:43,751
+00:09:42,681 --> 00:09:44,901
 And if Grizzly treats Mia like Owen?
 
 186
-00:09:43,751 --> 00:09:46,798
+00:09:44,901 --> 00:09:47,948
 Then it can owe all the tax that
 it should've withheld and paid,
 
 187
-00:09:46,798 --> 00:09:49,091
+00:09:47,948 --> 00:09:50,241
 with penalties and interest on top.
 
 188
-00:09:50,642 --> 00:09:51,802
+00:09:51,792 --> 00:09:52,952
 Here's the whole thing.
 
 189
-00:09:51,802 --> 00:09:53,402
+00:09:52,952 --> 00:09:54,552
 Both sides pay FICA.
 
 190
-00:09:53,402 --> 00:09:58,722
+00:09:54,552 --> 00:09:59,872
 Only the employee pays the extra 0.9%,
 and only the employer pays FUTA.
 
 191
-00:09:58,722 --> 00:10:02,502
+00:09:59,872 --> 00:10:03,652
 A contractor pays self-employment
 tax, and the business pays nothing.
 
 192
-00:10:02,502 --> 00:10:05,022
+00:10:03,652 --> 00:10:06,172
 And to know which one you've
 got, don't read the label.
 
 193
-00:10:05,022 --> 00:10:07,222
+00:10:06,172 --> 00:10:08,372
 Ask who controls how the work is done.
 
 194
-00:10:07,222 --> 00:10:10,462
+00:10:08,372 --> 00:10:11,612
 And for six kinds of work,
 the law has already answered.
 
 195
-00:10:12,070 --> 00:10:15,608
+00:10:13,220 --> 00:10:16,758
 So the next time you see a delivery
 van, or get into somebody's car,
 
 196
-00:10:15,608 --> 00:10:18,070
+00:10:16,758 --> 00:10:19,220
 ask who controls how that work gets done.
 
 197
-00:10:18,070 --> 00:10:19,670
+00:10:19,220 --> 00:10:20,820
 Then you'll know who pays the tax.
 
 198
-00:10:19,790 --> 00:10:23,619
+00:10:20,940 --> 00:10:24,769
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 199
-00:10:23,619 --> 00:10:27,050
+00:10:24,769 --> 00:10:28,200
 and a simulation where you
 sort out the workers yourself.
 
 200
-00:10:27,230 --> 00:10:30,313
+00:10:28,380 --> 00:10:31,463
 In the next video, we'll count
 employees, part-timers and all,
 
 201
-00:10:30,313 --> 00:10:33,070
+00:10:31,463 --> 00:10:34,220
 to see if a company has
 to offer health coverage.
 
 202
-00:10:33,070 --> 00:10:33,970
+00:10:34,220 --> 00:10:35,120
 See you there.

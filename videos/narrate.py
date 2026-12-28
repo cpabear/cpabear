@@ -55,14 +55,15 @@ PRICE = 13  # dollars for a million characters, in December 2026
 ASK_AT = 900_000  # characters sent in all, a little under $12: ask the project's owner before going past it
 SENT = KEPT.parent / "voxtral-characters.txt"  # how many were in each request
 
-LEAD_IN = 4.70  # silence before the first word, while the title card shows
+TITLE = 4.6  # how long the title card shows, with the opening music
+LEAD_IN = 5.85  # when the voice begins: the music fades out on the first slide before it
 SCENE_GAP = 1.1  # between scenes, at least
 # A slide stays a little after its last sentence, so there is time to take it in: this long after the last word, and
 # after the last thing that came onto it. The next slide is there this long before its first word.
 READ, SEEN, AHEAD = 1.5, 2.8, 0.45
 TAIL = 3.0  # after the last word
 OPENING = Path(__file__).parent / "kit/opening.mp3"  # the music under every title card
-QUIET_START, MUSIC = 0.35, -23  # the seconds of it to leave out, before its first note, and how loud it is, in LUFS
+MUSIC = -23  # how loud it is, in LUFS
 STILL = 0.003  # the level of a pause in a recording
 LOUDNESS = -16  # LUFS
 CAPTION_LENGTH = 74  # characters in one caption, over two lines
@@ -534,9 +535,9 @@ def save(audio, path: Path):
 
 
 def open_with_music(path: Path, slide: float):
-    """Puts the opening music under the title card. It fades out as the first slide comes, and is gone as the voice begins.
+    """Puts the opening music under the title card. It fades out on the first slide, and is gone before the voice begins.
     The voice sounds as it did."""
-    decode = ["ffmpeg", "-nostdin", "-v", "error", "-ss", str(QUIET_START), "-i", str(OPENING), "-ar", str(RATE), "-ac", "2", "-f", "f32le", "-"]
+    decode = ["ffmpeg", "-nostdin", "-v", "error", "-i", str(OPENING), "-ar", str(RATE), "-ac", "2", "-f", "f32le", "-"]
     music = np.frombuffer(subprocess.run(decode, capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
     heard = path.with_name("opening.wav")
     sf.write(heard, music[: int(slide * RATE)], RATE, subtype="FLOAT")
@@ -545,7 +546,7 @@ def open_with_music(path: Path, slide: float):
     loudness = float(re.findall(r"I:\s+(-[\d.]+) LUFS", said)[-1])
     at = np.arange(len(music)) / RATE
     ease = lambda a, b: 0.5 + 0.5 * np.cos(np.pi * np.clip((at - a) / (b - a), 0, 1))
-    curve = np.minimum(at / 0.01, 1) * ease(slide - 0.45, LEAD_IN + 0.05)
+    curve = np.minimum(at / 0.01, 1) * ease(slide - 0.05, LEAD_IN - 0.1)
     voice, _ = sf.read(path, dtype="float32")
     both = np.repeat(voice[:, None], 2, axis=1) * np.float32(0.5**0.5)  # as loud from two channels as it was from one
     length = min(len(both), len(music))
@@ -633,7 +634,7 @@ def main(folder: Path, draft: bool):
 
     # Scenes change in the middle of the gap between them, on a whole frame.
     total = round(np.ceil(len(audio) / RATE / FRAME) * FRAME, 3)
-    edges = [round(round((spans[0][1] - AHEAD) / FRAME) * FRAME, 3)]  # the title card has the time before this
+    edges = [round(round(TITLE / FRAME) * FRAME, 3)]
     for (_, _, end), (_, begin, _) in zip(spans, spans[1:]):
         edges.append(round(round((begin - AHEAD) / FRAME) * FRAME, 3))
     edges.append(total)
