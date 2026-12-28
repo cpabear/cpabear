@@ -1,24 +1,48 @@
 # Where the series stands
 
-As of December 26, 2026. All 561 scripts are written and checked, and what is left is the voice.
+As of December 28, 2026. All 561 scripts are written and checked. What is left is the voice, and the new format for the four sections that do not have it yet.
 
-In the current design, 503 videos are rendered: 211 with the voice and 292 silent, with captions. The other 58 (the first 56 FAR videos under "Voice again", and AUD 5.2 and 7.2) are not, since the recordings they have say the old words.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG and FAR. **All 100 REG scripts and all 112 FAR scripts are in it now,** each checked by a second reader and with its pictures, and 210 of them wait for Rob: the owner asked for no voice yet. The other sections wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
-| Section | Scripts | Voiced | Never voiced | Voice again | Credits, about |
+**FAR's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
+
+In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 210 rewritten videos have only been built and checked since, so the renders of those show the old scripts.
+
+| Section | Scripts | Voiced | To voice | A few passages again | Credits, about |
 |---|---:|---:|---:|---:|---:|
-| FAR | 112 | 112 | None | 57 | 12,000 |
-| AUD | 98 | 64 | 34 | 3 | 52,000 |
-| REG | 100 | 5 | 95 | None | 146,000 |
+| FAR | 112 | 1 | 111 | None | None (Rob: $14) |
+| AUD | 98 | 65 | 33 | 3 | 50,000 |
+| REG | 100 | 1 | 99 | None | None (Rob: $12) |
 | BAR | 94 | 5 | 89 | None | 139,000 |
 | ISC | 78 | 78 | None | None | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **561** | **269** | **292** | **60** | **466,000** |
+| **All** | **561** | **155** | **406** | **3** | **306,000** |
 
-The credits are estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
+The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
+
+## When a video moves to the new format
+
+Things in the older scripts that the pilots have since changed, to put right as each script is rewritten:
+
+- **Charts:** about 60 have a line's label with no arrow to its line. Move the label (`at=`) so that it gets one, as BAR 6.3's do.
+- **Captions:** the voice begins 2.85 seconds later, after the opening music, so each video's captions have to be made again (`narrate.py`, which needs no new recording).
+- **Numbers of videos:** some 20 scripts say or show another video's number ("in video 5.4"). Name its topic instead.
+- **Companies' names:** every slide gives a made-up company its full name (Grizzly Inc., not Grizzly), and a person who is introduced beside a picture has their name on it (see `WRITING.md`).
+
+## To record again in the pilot
+
+New words that the project's owner has asked for, to be recorded together, once they say so. Until then the script keeps the words that the recording says, since the captions and the timing come from it, and only the slide has the new ones. To record one: put the new words in the narration of `script.md`, keep its cues, run `narrate.py`, listen, copy the new recording to [cpabear/narration](https://github.com/cpabear/narration), and take the row out. The whole passage is recorded, not the sentence alone.
+
+| Video | Scene | The voice says | Change to | Why | Cost, about |
+|---|---|---|---|---|---:|
+| FAR 2.3 | `qualify`, at `[six]` | There are six of those tests. In short, management has committed to a plan, the business is ready to sell and is being marketed at a fair price, and a sale within a year is probable. | There are six of those tests, and all six must be met. Management has committed to a plan, the business is ready to sell and is being marketed at a fair price, and a sale within a year is probable. The company is already looking for a buyer, and the plan isn't likely to change. Cue the fifth card at "looking for a buyer" and the sixth at "the plan isn't likely", in place of `@more+0.7` and `@more+1.8`. | All six tests must be met, and the voice names only four. It adds about 8 seconds | $0.01 |
+| FAR 2.3 | `real`, at `[sli]` | Next to that, a $9 billion sale is a sliver, | Next to that, $9 billion is a very small amount, | "Sliver" is hard for a viewer who learned English later | $0.02 |
+
+The three pilots also say some years as "two thousand twenty-three" rather than "twenty twenty-three" (`years: as recorded` in the README). That is right too, so it waits until those passages are recorded for another reason. REG 5.1's 1990 and 1997 were recorded again on December 28, 2026.
 
 ## ISC has another voice: Voxtral's Rob
 
-All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob, so the section has one narrator. That includes the five that once had the ElevenLabs voice. The other sections keep Lauren unless this list says otherwise.
+All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob, so the section has one narrator. That includes the five that once had the ElevenLabs voice. The other sections keep Lauren, except the pilot's three videos, whose scripts say `voice: Rob`.
 
 - **Done.** All 78 are recorded, checked, and rendered.
 - **How.** `narrate.py` picks the voice by the section (`voice_of`). Rob's settings, spellings, and sounds are `ROB_SETTINGS`, `ROB_SPOKEN`, and `ROB_SOUNDS` there, apart from Lauren's. Mistral sends no times with the voice, so [`align.py`](align.py) finds each word in the audio. On ElevenLabs recordings, half the words came within 0.04 seconds of the times it gave, and 19 in 20 within about 0.3.
@@ -27,64 +51,84 @@ All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob
 - **The model is a public preview,** so it can change without notice. The section was voiced in one afternoon (December 26, 2026), so listen to a passage recorded later beside the ones around it.
 - **Disclosure.** Mistral's terms say its speech may not be passed off as a person's, so say wherever the videos are published that the voice is generated.
 
-## Voice again: 60 videos, about 13,000 credits
+## Voice again: 3 videos, about 1,000 credits
 
-The reviews changed words in these after they were voiced, so their recordings and their `captions.srt` say the old ones. Start here: they are cheap, and FAR is finished once they are done.
+The reviews changed words in these after they were voiced, so their recordings and their `captions.srt` say the old ones: AUD 0.1 (the voice spells out "A-U-D"; it is one word), 5.2, and 7.2. They wait for AUD's rewrite, if the owner wants one.
 
-- **FAR (56):** 0.1, 1.2, 1.3, 1.4, 1.5, 2.1, 2.4, 2.5, 2.7, 2.8, 2.10, 2.12, 3.3, 3.5, 3.6, 4.3, 4.6, 5.3, 6.1, 6.2, 6.4, 7.2, 7.3, 7.5, 8.4, 8.6, 9.6, 10.3, 10.4, 10.6, 10.8, 11.3, 11.4, 11.5, 11.6, 12.1, 12.5, 12.6, 12.8, 13.2, 13.3, 13.4, 14.3, 14.4, 15.4, 15.6, 15.7, 15.8, 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8
-- **FAR 4.1:** its words did not change, but the voice says "the thirty-onest" for "the 31st", which `narrate.py` used to spell that way. It is rendered with the slip.
-- **AUD (3):** 0.1 (the voice spells out "A-U-D"; it is one word), 5.2, 7.2
-
-Only the passages that changed are voiced, which is why it costs so little. That holds where the earlier recordings are kept (`~/.cache/cpabear-videos/voiced`). On a new machine, bring them back first from [cpabear/narration](https://github.com/cpabear/narration), as the [README](README.md#keep-the-recordings) says. Without them, these 60 cost about 94,000 credits.
-
-```bash
-for n in 0-1 1-2 1-3 1-4 1-5 2-1 2-4 2-5 2-7 2-8 2-10 2-12 3-3 3-5 3-6 4-1 4-3 4-6 5-3 6-1 6-2 6-4 7-2 7-3 7-5 8-4 8-6 9-6 10-3 10-4 10-6 10-8 11-3 11-4 11-5 11-6 12-1 12-5 12-6 12-8 13-2 13-3 13-4 14-3 14-4 15-4 15-6 15-7 15-8 16-1 16-2 16-3 16-4 16-5 16-6 16-7 16-8; do .venv/bin/python videos/narrate.py videos/far/$n-*/ || break; done
-```
+Only the passages that changed are voiced, which is why it costs so little. That holds where the earlier recordings are kept (`~/.cache/cpabear-videos/voiced`). On a new machine, bring them back first from [cpabear/narration](https://github.com/cpabear/narration), as the [README](README.md#keep-the-recordings) says.
 
 ```bash
 for n in 0-1 5-2 7-2; do .venv/bin/python videos/narrate.py videos/aud/$n-*/ || break; done
 ```
 
-## Never voiced: 292 videos, about 452,000 credits
+## To voice: 406 videos, about 305,000 credits and $26
 
-A video that has been voiced has a `captions.srt` beside its `script.md`, and one that never was does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
+A video whose present words are voiced has a `captions.srt` beside its `script.md`, and one that waits does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
 
 ```bash
 for d in $(ls -dv videos/{far,aud,reg,bar,isc,tcp}/*/); do [ -f "$d/captions.srt" ] || echo "$d"; done
 ```
 
-### AUD: 34 videos, about 51,000 credits
+### FAR: 111 videos with Rob, about 1,045,000 characters, or $14
+
+These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. That is before any retakes, and it passes `ASK_AT`, so ask the project's owner before raising it.
+
+One of them tells a story that isn't over, so look it up again before you voice it: 7.4 (Masimo and Apple: both sides appealed in July 2026, and the video says that Masimo has recorded no gain).
+
+| Unit | To voice | Videos | Characters |
+|---|---:|---|---:|
+| 0. Start here | 1 of 1 | 0.1 | 9,600 |
+| 1. Foundations | 5 of 5 | 1.1, 1.2, 1.3, 1.4, 1.5 | 45,600 |
+| 2. The financial statements | 11 of 12 | 2.1, 2.2, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 2.10, 2.11, 2.12 | 103,100 |
+| 3. Cash and receivables | 6 of 6 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 | 55,800 |
+| 4. Inventory | 6 of 6 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6 | 55,500 |
+| 5. Property, plant, and equipment | 6 of 6 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6 | 57,200 |
+| 6. Investments and intangible assets | 7 of 7 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7 | 63,600 |
+| 7. Current liabilities, warranties, and contingencies | 7 of 7 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7 | 66,300 |
+| 8. Notes and bonds payable | 7 of 7 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7 | 67,400 |
+| 9. Equity and partnerships | 6 of 6 | 9.1, 9.2, 9.3, 9.4, 9.5, 9.6 | 57,200 |
+| 10. Revenue | 9 of 9 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9 | 84,600 |
+| 11. Leases | 7 of 7 | 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7 | 68,700 |
+| 12. Income taxes | 8 of 8 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8 | 76,200 |
+| 13. Accounting changes, subsequent events, and fair value | 4 of 4 | 13.1, 13.2, 13.3, 13.4 | 38,000 |
+| 14. Consolidation and foreign currency | 5 of 5 | 14.1, 14.2, 14.3, 14.4, 14.5 | 48,200 |
+| 15. Not-for-profits and governments | 8 of 8 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8 | 73,700 |
+| 16. Public companies, other bases, and ratios | 8 of 8 | 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8 | 74,900 |
+
+### AUD: 33 videos, about 50,000 credits
 
 | Unit | To voice | Videos | Credits |
 |---|---:|---|---:|
 | 9. Sampling | 4 of 5 | 9.1, 9.2, 9.3, 9.5 | 6,300 |
 | 10. Cash, investments, revenue, and inventory | 6 of 7 | 10.1, 10.3, 10.4, 10.5, 10.6, 10.7 | 8,700 |
-| 12. Finishing the audit | 7 of 7 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7 | 10,900 |
+| 12. Finishing the audit | 6 of 7 | 12.1, 12.2, 12.4, 12.5, 12.6, 12.7 | 9,300 |
 | 13. The auditor's report | 5 of 6 | 13.2, 13.3, 13.4, 13.5, 13.6 | 7,900 |
 | 14. Other reporting | 4 of 4 | 14.1, 14.2, 14.3, 14.4 | 6,300 |
 | 15. Reviews, attestation, and government audits | 8 of 8 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8 | 11,400 |
 
-### REG: 95 videos, about 146,000 credits
+### REG: 99 videos with Rob, about 914,000 characters, or $12
 
-Check a fact in five of these before you voice them: 2.8 (what it says about the *Ultramares* case), 5.3 (the $31 million and the quotes), 6.4 and 8.5 (a bill, H.R. 10357, would bring digital assets under the wash sale rule), and 11.4 (whether the 1% floor lowers the 10% limit on a corporation's gifts, which the final instructions for the 2026 Form 1120 should say).
+These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. That is before any retakes, and it passes `ASK_AT` with what ISC and the pilot took, so ask the project's owner before raising it. Five of them had Lauren's voice until their scripts were rewritten: 3.9, 6.2, 10.1, 11.2, and 11.3.
 
-| Unit | To voice | Videos | Credits |
+Some of these tell a story that isn't over, so look it up again before you voice them: 1.5 (Coca-Cola's appeal, "still in court in June 2026"), 2.6 (FedEx, decided on December 7, 2026: whether the government asked again; and whether 3M went to the Supreme Court), 6.4 and 8.5 (whether a bill brought digital assets under the wash sale rule), and 11.4 (whether the 1% floor lowers the 10% limit on a corporation's gifts, which the final instructions for the 2026 Form 1120 should say).
+
+| Unit | To voice | Videos | Characters |
 |---|---:|---|---:|
-| 0. Start here | 1 of 1 | 0.1 | 1,600 |
-| 1. Tax practice and the audit | 6 of 6 | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 | 8,800 |
-| 2. Positions, penalties, and the accountant's liability | 9 of 9 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9 | 13,600 |
-| 3. Agency, contracts, and sales of goods | 9 of 10 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.10 | 12,600 |
-| 4. Debtors and creditors | 5 of 5 | 4.1, 4.2, 4.3, 4.4, 4.5 | 8,700 |
-| 5. Federal rules and business structures | 6 of 6 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6 | 8,700 |
-| 6. Basis, gains, and losses | 7 of 8 | 6.1, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8 | 10,600 |
-| 7. Depreciation and amortization | 4 of 4 | 7.1, 7.2, 7.3, 7.4 | 7,000 |
-| 8. Income and filing status | 9 of 9 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9 | 14,100 |
-| 9. Deductions, K-1s, and loss limits | 9 of 9 | 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8, 9.9 | 14,400 |
-| 10. Tax, credits, and the finished return | 5 of 6 | 10.2, 10.3, 10.4, 10.5, 10.6 | 8,800 |
-| 11. Book income and the C corporation | 6 of 8 | 11.1, 11.4, 11.5, 11.6, 11.7, 11.8 | 9,400 |
-| 12. Partnerships and LLCs | 7 of 7 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7 | 10,800 |
-| 13. S corporations | 8 of 8 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8 | 11,500 |
-| 14. Exempt organizations and states | 4 of 4 | 14.1, 14.2, 14.3, 14.4 | 5,300 |
+| 0. Start here | 1 of 1 | 0.1 | 9,100 |
+| 1. Tax practice and the audit | 6 of 6 | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 | 52,100 |
+| 2. Positions, penalties, and the accountant's liability | 9 of 9 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9 | 81,300 |
+| 3. Agency, contracts, and sales of goods | 10 of 10 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 3.10 | 84,800 |
+| 4. Debtors and creditors | 5 of 5 | 4.1, 4.2, 4.3, 4.4, 4.5 | 44,700 |
+| 5. Federal rules and business structures | 5 of 6 | 5.2, 5.3, 5.4, 5.5, 5.6 | 46,100 |
+| 6. Basis, gains, and losses | 8 of 8 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8 | 75,800 |
+| 7. Depreciation and amortization | 4 of 4 | 7.1, 7.2, 7.3, 7.4 | 37,600 |
+| 8. Income and filing status | 9 of 9 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9 | 82,400 |
+| 9. Deductions, K-1s, and loss limits | 9 of 9 | 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8, 9.9 | 87,600 |
+| 10. Tax, credits, and the finished return | 6 of 6 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6 | 59,400 |
+| 11. Book income and the C corporation | 8 of 8 | 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.8 | 77,800 |
+| 12. Partnerships and LLCs | 7 of 7 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7 | 66,200 |
+| 13. S corporations | 8 of 8 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8 | 74,000 |
+| 14. Exempt organizations and states | 4 of 4 | 14.1, 14.2, 14.3, 14.4 | 35,400 |
 
 ### BAR: 89 videos, about 139,000 credits
 
@@ -128,7 +172,7 @@ Read the opening of 8.4 once before you voice it. It tells the story of *Bob Jon
 
 ## How to voice them
 
-1. Set up the tools and put the key in `ELEVENLABS_API_KEY` (for ISC, `MISTRAL_API_KEY`), as the [README](README.md) says, and read [PRONUNCIATION.md](PRONUNCIATION.md).
+1. Set up the tools and put the key in `ELEVENLABS_API_KEY` (for ISC, and for the scripts with `voice: Rob`, `MISTRAL_API_KEY`), as the [README](README.md) says, and read [PRONUNCIATION.md](PRONUNCIATION.md).
 2. Make any changes to the words first, since a passage that changes later is paid for again. Pictures can come later: they do not change the voice.
 3. Voice a section, in order (change `aud` to the one you want). `narrate.py` checks before each video that there are enough credits for it, at about twice what is usually charged, and this stops at the first video there are not enough for. Run it again later and it goes on from there:
 
@@ -136,6 +180,6 @@ Read the opening of 8.4 once before you voice it. It tells the story of *Bob Jon
    for d in $(ls -dv videos/aud/*/); do [ -f "$d/captions.srt" ] || .venv/bin/python videos/narrate.py "$d" || break; done
    ```
 
-4. Listen to each one all the way through. Words to listen for: respondeat superior (REG 3.2), PTIN and Circular 230 (REG 1.1 to 1.3), MAD (BAR 4.4), and JEDI (BAR 10.1).
+4. Listen to each one all the way through. Words to listen for: respondeat superior (REG 3.2), PTIN and Circular 230 (REG 1.1 to 1.3), FinCEN and Bittner (REG 2.2), Cohan, Ultramares, Kovel, Valero, and Osborne where they come up in REG, NVIDIA (REG 11.8), Ferelith (REG 10.6), NFL and AARP (REG 14.1), MAD (BAR 4.4), and JEDI (BAR 10.1).
 5. Render it again, since the voice changes its timing, and use that in place of the silent video.
 6. Commit its `captions.srt`, and take its number out of the lists above.

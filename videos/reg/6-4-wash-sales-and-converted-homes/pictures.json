@@ -1,0 +1,5 @@
+{
+  "suitcase-shares": {"shape": "square", "shows": "One large white stock certificate with a green border, plain gray lines, and a round green seal, standing upright on a tile, with a small closed gray suitcase strapped to its front by a green belt. No words."},
+  "leaving-home": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a green sweater walks away from a small white house with a green roof, with a gray suitcase in one paw, and looks back at the house over its shoulder. A plain wooden sign with nothing on it stands in the front garden."},
+  "sold-house": {"shape": "square", "bears": ["polar", "panda"], "shows": "In front of a small white house with a green roof, a polar bear in a green sweater hands one large silver door key to a giant panda in a gray jacket, who holds out a paw for it. They stand facing each other, side on."}
+}

@@ -3,186 +3,333 @@ number: 4.6
 title: Inventory rollforward // and count differences
 subtitle: The count is short. How much of it is really gone?
 bear: checklist
-question: MCQ-FAR-00935
+voice: Rob
+spoken: shine
+links: Reconciling Inventory, PP&E, and Payables: the chapter, exercises, and practice questions
 ---
 
-## A count that was too good (hook)
+## When the count doesn't match (hook)
 
 ```screen
-# Crazy Eddie counted its inventory in 1986
-big @ten The count was about $10 million too high
-list
-- @how Somebody falsified **count sheets or inventory tickets**
-- @who The former chairman admitted it, under oath
-- @twice At the end of the next fiscal year, it happened again
-small @who Source: SEC Litigation Release No. 15251
+# The count and the books __@ti1 rarely match__
+[left 40]
+image patio-count 1:1 w=500
+[right]
+list plain
+- @sta Staff count the goods, // and compare them __@sta2 with the books__
+- @dif Every difference __@dif2* has a cause__
+- @fnd Find it, and the books get fixed. // __@fnd2=yellow* Guess, and they get worse.__
+--- @cra
+# And the count __@ti2 has to be honest__
+[left 40]
+image old-tv-shop 1:1 w=480
+[right]
+big @cra __@ce Crazy Eddie__, an electronics chain
+list plain
+- @mar __@mar2 March 2, 1986__: it counts its inventory
+- @hi It comes out about __@hi2* $10 million__ too high
+- @fal The cause: "falsification of // __@fal2=line count sheets or inventory tickets__"
+small SEC Litigation Release No. 15251, February 10, 1997
 ```
 
-On March 2, 1986, at the end of its fiscal year, a company called Crazy Eddie counted its inventory. [ten] The count came out about $10 million too high. [how] Somebody had falsified the count sheets, or the inventory tickets. [who] Its former chairman later pleaded guilty, and admitted, under oath, to causing it. [twice] And at the end of the next fiscal year, it happened again. So why would anyone do that to a count sheet? [title] In this video, you'll see what a wrong count does to profit. Then we'll take an honest count that doesn't match the books, and trace every dollar of the difference.
+At year-end, a company counts its inventory, and the count [ti1] rarely matches the books. [sta] So the staff compare [sta2] the two. [dif] Every difference [dif2] has a cause. [fnd] If you find it, the books get fixed. [fnd2] If you guess, they get worse. [cra] And the count itself [ti2] has to be honest. In the 1980s, there was a chain of electronics stores called [ce] Crazy Eddie. [mar] It counted its inventory on [mar2] March 2, 1986, [hi] and the total came out about [hi2] $10 million too high. [fal] Its founder later admitted why: [fal2] count sheets or inventory tickets had been falsified. [title] In this video, we'll see [profit] what a wrong count does to profit. Then we'll take [three] an honest count that doesn't match, and work through [sheet books left entries] every dollar of the difference. After that, we'll do [roll] the rollforward, [hurt] damaged goods, and [periodic] a company with no records to compare.
 
-## Inventory and cost share the same dollars (why)
+## A wrong count changes profit (profit)
 
 ```screen
-# More inventory means less cost, and more profit
+# The count __@ti0 fills in the cost__
+[left 40]
+image register 1:1 w=460
+[right]
+list plain
+- @z1 A store had __@z1b $100__ of goods to sell
+- @z2 The count finds __@z2b $20__ on the shelves
+- @z3 So __@z3b* $80 must have been sold__: // that is __@z3c cost of goods sold__
+--- @fake
+# Now __@ti1 only the count__ is different
 stack max=100 A true count
 - @a1 gray 80 $80 ;; Cost of goods sold
-- @a2 green 20 $20 ;; Ending inventory
+- @a2 green 20 __@a20 $20__ ;; Ending inventory
 stack max=100 An inflated count
-- @b1 gray 70 $70 ;; Cost of goods sold
-- @b2 green 30 $30 ;; Ending inventory
-eq Beginning inventory + | @eq1 net purchases - | @eq2 cost of goods sold | @eq3 = **ending inventory**
+- @b1 gray 70 __@b70* $70__ ;; Cost of goods sold
+- @b2 green 30 __@b30 $30__ ;; Ending inventory
+--- @nex
+# Next year, __@ti2 it turns around__
+table If nobody finds it | Year 1 | Year 2
+- @n1b Beginning inventory | Right | @n1b __@n1c $10 too high__
+- @n2 Ending inventory | __@n2b $10 too high__ | Right
+- @n3 Cost of goods sold | __@n3b $10 too low__ | @n4 __@n4b $10 too high__
+- @n5 (total) Profit | __@n5b* $10 too high__ | @n6 __@n6b* $10 too low__
 ```
 
-Here's why it matters. Say a store had $100 of goods to sell this year. [a2] The count finds $20 on the shelves, [a1] so the other $80 must have been sold. That's cost of goods sold. [b2] Now somebody changes the count to $30. [b1] Cost of goods sold drops to $70, and profit goes up by $10. Nobody sold anything. [eq1] It's all in this one line. Beginning inventory, plus net purchases, [eq2] less cost of goods sold, [eq3] is ending inventory. Push up the last number, and cost has to come down. And this year's ending inventory is next year's beginning inventory, so next year starts out wrong, too.
+Why would anybody change a count sheet? [z1] Say that a store had [z1b] $100 of goods to sell this year. [z2] The count finds [z2b] $20 on the shelves, [z3] so [z3b] $80 must have been sold. That's [z3c] cost of goods sold. Nobody worked it out from the sales. [ti0] The count filled it in. [fake] Now somebody changes [ti1] only the count, [a2] [b2] from [a20] $20 to [b30] $30. [a1] [b1] Cost of goods sold drops from $80 to [b70] $70, so profit goes up by $10, and nothing extra was sold. [nex] But next year, [ti2] it turns around. [n2] This year's ending inventory is [n2b] $10 too high, [n3] so cost is [n3b] too low, [n5] and [n5b] profit is too high. [n1b] That same number starts next year, so the beginning inventory [n1c] is too high. [n4] Then cost is [n4b] too high, [n6] and [n6b] profit is too low. After two years, it evens out.
 
-## Three records of the same goods (three)
+## Three numbers for the same goods (three)
 
 ```screen
-# What does Sun Bear Co. have on December 31?
-cards
-- @t1 :book-open: General ledger ;; $204,000
-- @t2 :list: Perpetual records ;; $203,000
-- @t3 :clipboard-list: Physical count ;; $190,000
-text @easy The easy way: write off **$14,000** as shrinkage
-text @ask Better: ask what each record **does not know yet**
+# What does __@ti0 Sun Bear Co.__ have __@ti1 on December 31__?
+cards h=200
+- @t1 ![ledger] ((@t1b=black $204,000)) ;; General ledger
+- @t2 ![laptop] ((@t2b=black $203,000)) ;; Perpetual records
+- @t3 ![patio-count] ((@t3b $190,000)) ;; Count
+--- @eas
+# Do not write off __@ti2 all $14,000__
+[left 38]
+image shrug 1:1 w=480
+[right]
+big @eas The count is __@s14 $14,000 short__
+list numbers
+- @o1 Fix __@o1b the count__
+- @o2 Fix __@o2b the books__
+- @o3 __@o3b* What is left__ is shrinkage
 ```
 
-Now for an honest count. Sun Bear Co. sells patio furniture. [t1] Its general ledger says that it has $204,000 of inventory. [t2] It also keeps perpetual records, item by item, and they add up to $203,000. [t3] On December 31, the staff counts everything in the warehouse, and gets $190,000. [easy] So the count is $14,000 short of the ledger. Somebody says it must have been stolen or broken, so call it all shrinkage, and write it off. [ask] Don't do that yet. Shrinkage isn't the difference. It's what's left of the difference after you've explained everything else. So first, ask what each record doesn't know yet.
+Now let's take an honest count. [ti0] Sun Bear Co. sells patio furniture, and it has three numbers [ti1] for December 31. [t1] The general ledger says [t1b] $204,000. [t2] Its perpetual records, which list every item, add up to [t2b] $203,000. [t3] And the staff count everything in the warehouse, and get [t3b] $190,000. [eas] So the count is [s14] $14,000 short of the ledger. It would be easy to say that it was all stolen or broken, and write off [ti2] all $14,000. Don't do that. Work in this order. [o1] First, fix [o1b] the count. [o2] Then fix [o2b] the books. [o3] And [o3b] what's left is shrinkage, the goods that are really missing.
 
 ## Fix the count first (sheet)
 
 ```screen
-# First, turn the count into what Sun Bear owns
-[left 56]
-doc Count sheet ;; Sun Bear Co., December 31
-- @s0 In the warehouse | $190,000
-- @s1 Umbrellas held for Cub Co. | (5,000)
-- @s2 Chairs on a truck | 7,000
-- @s3 Tables at a garden shop | 8,000
-- @s4 (total) Owned | $200,000
+# The count shows what is there, __@ti1 not what is owned__
+[left 40]
+image patio-umbrellas 1:1 w=500
 [right]
-list
-- @s1 On consignment **from** Cub
-- @s2 Bought FOB shipping point
-- @s3 On consignment **to** the shop
-note @s5 No entries here ;; The books already have these three right.
+big @u1 __@u1b $5,000 of umbrellas__ in the warehouse
+list plain
+- @u2 They are __@u2b on consignment__
+- @u3 So they __@u3b=yellow* belong to Cub Co.__
+- @u4 __@u4b* Take out $5,000__
+--- @oth
+# Some goods are __@ti2 somewhere else__
+buckets h=220
+- @c1 ![delivery-truck] __@c1b Chairs, on a truck__
+  - @c2 FOB shipping point: // __@c2b* already owned__
+  - @c3 __@c3b Add $7,000__
+- @g1 ![garden-shop] __@g1b Tables, at a garden shop__
+  - @g2 On consignment: // __@g2b* still owned__
+  - @g3 __@g3b Add $8,000__
+--- @own
+# Sun Bear Co. owns $200,000
+bridge h=440 $
+- @w0 (start) Count | ((@w0b=black 190000))
+- @w1 Umbrellas | -5000
+- @w2 Chairs | +7000
+- @w3 Tables | +8000
+- @w4 (total) Owned | ((@w4b 200000))
+text @noe __@noe2=yellow* No journal entries__: the books already had these right
 ```
 
-Start with the count sheet. [s0] It says what was in the building, and that's not the same as what Sun Bear owns. We did this in video 4.1. [s1] $5,000 of umbrellas are only there on consignment, and they belong to Cub Co. Take them out. [s2] $7,000 of chairs are still on a truck, bought FOB shipping point. They're Sun Bear's, so add them. [s3] And $8,000 of tables are sitting in a garden shop, on consignment from Sun Bear. Add those, too. [s4] So Sun Bear owns $200,000. [s5] And notice, there are no journal entries yet. The books had all three of these right. It's only the count that couldn't see them.
+A count tells you what's in the building, and [ti1] that isn't the same as what's owned. [u1] There are [u1b] $5,000 of umbrellas in Sun Bear's warehouse, and the staff counted them. [u2] But they're only there [u2b] on consignment. [u3] They still [u3b] belong to Cub Co., another company, [u4] so [u4b] take them out. [oth] It works the other way, too. Some of Sun Bear's goods [ti2] are somewhere else, so nobody could count them. [c1] [c1b] Some chairs are on a truck, [c2] bought FOB shipping point, so they're [c2b] already Sun Bear's. [c3] [c3b] Add $7,000. [g1] And [g1b] some of its tables are at a garden shop, [g2] on consignment, so they're [g2b] still Sun Bear's, too. [g3] [g3b] Add $8,000. [own] [w0] So start with [w0b] the $190,000, [w1] take out the umbrellas, [w2] add the chairs [w3] and the tables, [w4] and Sun Bear owns [w4b] $200,000. [noe] There are [noe2] no journal entries here. The books already had all three of these right.
 
 ## Then fix the books (books)
 
 ```screen
-# Next, correct what the books got wrong
+# The ledger is $1,000 higher __@ti1 than the records__
+[left 40]
+image boxed-lamp 1:1 w=500
+[right]
+list plain
+- @k1 Sun Bear Co. sent back __@k1b $1,000__ of lamps
+- @k2 The records __@k2b took them out__
+- @k3 The ledger __@k3b=yellow did not__
+- @k4 __@k4b* The debit memo__ shows the return, // so the ledger is wrong
+--- @ben
+# The benches were __@ti2 still on the road__
+timeline pad=0 0..14
+- @ben year green 0..8 Year 1
+- @ben year gray 8..14 Year 2
+- @b1 3 w=380 __@b1b December 27__ ;; The invoice comes, // and __@b1c $4,000 is recorded__
+- @b2 8 ^ w=380 __@b2b=yellow December 31__ ;; Still on a truck, // __@fd=yellow FOB destination__
+- @b3 11 w=320 __@b3b January 3__ ;; The benches arrive
+text @b4 Take __@b4b* $4,000__ out of the ledger and the records
+--- @csh
+# The cushions came __@ti3 with no invoice__
+[left 40]
+image packages 1:1 w=460
+[right]
+list plain
+- @c1 December 30: __@c1b $3,000__ of cushions arrive
+- @c2 They are counted, but __@c2b=yellow not recorded__
+- @c3 __@c3b* The receiving report__ shows the date
+- @c4 Put them in the ledger and the records
+--- @sum
+# Now the books __@ti4 agree__
 table | Ledger | Records
 - @k0 Balance | $204,000 | $203,000
-- @k1 Broken lamps, sent back to the vendor | @k1c (1,000) | @k1b Already out
-- @k2 Benches, FOB destination, still on the road | (4,000) | (4,000)
-- @k3 Cushions that arrived with no invoice | 3,000 | 3,000
-- @k4 (total) Corrected | $202,000 | $202,000
+- @x1 __@x1+0.2 Lamps__ | (1,000) | Already out
+- @x2 __@x2+0.2 Benches__ | (4,000) | (4,000)
+- @x3 __@x3+0.2 Cushions__ | 3,000 | 3,000
+- @x4 (double) Corrected | ((@x4b $202,000)) | $202,000
 ```
 
-Now the books. [k0] The ledger is $1,000 higher than the perpetual records, so start there. [k1] In December, Sun Bear sent some broken lamps back to the vendor. [k1b] The warehouse took them out of its records, but nobody told the ledger. The debit memo that went back with them shows that the lamps are gone, [k1c] so the ledger is the one that's wrong. [k2] The next one is wrong in both. Sun Bear recorded $4,000 of benches when the invoice came in. But they were bought FOB destination, and they were still on the road. They weren't Sun Bear's yet, so take them out. [k3] And $3,000 of cushions showed up on December 30 with no invoice. They got counted, but nobody recorded them. Put them in. [k4] Now both sets of books say $202,000.
+Now the books. The ledger is $1,000 higher [ti1] than the perpetual records, so start there. [k1] Sun Bear sent back [k1b] $1,000 of lamps to the supplier. [k2] The records [k2b] took them out, [k3] but the ledger [k3b] didn't. Which one is right? [k4] Ask the document. [k4b] The debit memo is Sun Bear's record of the return, so the ledger comes down. [ben] The next problem is in both. [b1] On [b1b] December 27, an invoice came for $4,000 of benches, and Sun Bear [b1c] recorded it. [b2] But on [b2b] December 31, they were [ti2] still on the road, and the terms were [fd] FOB destination. [b3] They weren't Sun Bear's until [b3b] they arrived, [b4] so take [b4b] $4,000 out of both. [csh] The last one goes the other way. [c1] On December 30, [c1b] $3,000 of cushions arrived, [ti3] with no invoice. [c2] They were counted, but [c2b] nobody recorded them. [c3] [c3b] The receiving report shows that they came before year-end, [c4] so put them in both. [sum] [k0] So start with the two balances. [x1] The lamps come out of the ledger, [x2] the benches come out of both, [x3] and the cushions go in. [x4] Now the books [ti4] agree. They both say [x4b] $202,000.
 
 ## What is left is shrinkage (left)
 
 ```screen
-# Only $2,000 is really missing
-eq @g1 $202,000 on the books | @g2 - $200,000 owned | @g3 **= $2,000**
-stack max=14000 Where the $14,000 came from
-- @h1 gray 10000 $10,000 ;; What the count could not see
-- @h2 gray 2000 $2,000 ;; Errors, net
-- @h3 green 2000 $2,000 ;; Shrinkage
-```
-
-[g1] The books should say $202,000. [g2] Sun Bear owns $200,000. [g3] Nothing else explains that last $2,000, so that's the shrinkage: goods that were stolen, broken, or lost. Look at what was hiding in the $14,000. [h1] $10,000 of it was just the count, looking at the building and not at who owns what. [h2] The mistakes in the books net out to another $2,000. [h3] Only $2,000 was really gone. If Sun Bear had written off the whole $14,000, cost of goods sold would've been $12,000 too high. And nobody would've gone looking for the mistakes.
-
-## Four entries, not one (entries)
-
-```screen
-# Each cause gets its own entry
-[left 56]
-tacct Inventory
-- @j0 left Ledger | 204,000
-- @j3 left Cushions | 3,000
-- @j1 right Lamps | 1,000
-- @j2 right Benches | 4,000
-- @j4 right Shrinkage | 2,000
-- @j5 left (total) Balance | 200,000
+# Only __@ti1 $2,000__ is really missing
+table | Inventory
+- @e1 The corrected books | ((@e1b=black $202,000))
+- @e2 What Sun Bear Co. owns | ((@e2b=black (200,000)))
+- @e3 (double) Shrinkage | ((@e4 $2,000))
+text @e5 Goods that were __@e5b* stolen, broken, or lost__
+--- @spl
+# Where did the $14,000 __@ti4 come from__?
+stack @spl max=14000 What needed fixing
+- @s1 gray 10000 __@s1b $10,000__ ;; The count
+- @s2 dark 2000 __@s2b $2,000__ ;; The books
+- @s3 green 2000 __@s3b* $2,000__ ;; Shrinkage
+text @s4 Most of it was __@s4b* never missing__
+--- @all
+# What if they __@ti3=yellow wrote off all $14,000__?
+[left 38]
+image careless 1:1 w=480
 [right]
 list plain
-- @j1 Dr Accounts payable ;; For the lamps and the benches
-- @j3 Cr Goods received not invoiced ;; For the cushions
-- @j4 Dr Cost of goods sold ;; For the shrinkage
+- @all1 Cost of goods sold: __@all2=yellow $12,000 too high__
+- @all3 A bill for benches that __@all4=yellow had not arrived__
+- @all5 Inventory: __@all6=yellow* $10,000 too low__
+--- @tgt
+# Target __@ti2 estimates shrink__ during the year
+logo target
+big @tgt "Our shrink estimate is __@q1=line based on historical losses__ // and is __@q2=line adjusted to reflect results__ of actual // physical inventory counts."
+text @thf Shrink is __@thf2* theft, damage, and errors__, all together
+small Target's Form 10-K for 2025, Management's Discussion and Analysis
 ```
 
-Each cause gets its own entry. [j0] The ledger starts at $204,000. [j1] The lamps went back, so credit inventory for $1,000, and debit accounts payable. Sun Bear doesn't have to pay for them. [j2] The benches come out of payables, too, $4,000. [j3] The cushions go the other way. Debit inventory for $3,000, and credit a liability, goods received not invoiced. [j4] And the shrinkage is the only one that goes to expense. Debit cost of goods sold for $2,000. [j5] That takes inventory to $200,000, exactly what Sun Bear owns.
+[e1] The books should say [e1b] $202,000. [e2] Sun Bear owns [e2b] $200,000. [e3] Nothing explains the last [e4] $2,000, so that's shrinkage: [e5] goods that were [e5b] stolen, broken, or lost. [ti1] Only that much is really missing. [spl] So look at where the $14,000 [ti4] came from. [s1] [s1b] $10,000 of it came from fixing the count. [s2] Another [s2b] $2,000 came from fixing the books. [s3] And only [s3b] $2,000 was shrinkage. [s4] Most of it was [s4b] never missing. [all] What if the staff had [ti3] written off all $14,000? [all1] Cost of goods sold would be [all2] $12,000 too high. [all3] The books would still show a bill for benches that [all4] hadn't arrived. [all5] And inventory would be $190,000, [all6] $10,000 too low. [tgt] A large store can't wait for the count, so Target [ti2] estimates its shrink during the year. It says that the estimate is, quote, [q1] "based on historical losses and is [q2] adjusted to reflect results of actual physical inventory counts." [thf] For Target, shrink is [thf2] theft, damage, and errors, all together.
+
+## One entry for each cause (entries)
+
+```screen
+# The first two lower __@ti1 accounts payable__
+journal Lamps, sent back
+- @p1 Dr __@p1b Accounts payable__ | 1,000
+- @p2 Cr Inventory | 1,000
+journal Benches, recorded too early
+- @p3 Dr __@p3b Accounts payable__ | 4,000
+- @p4 Cr Inventory | 4,000
+--- @cus
+# Only shrinkage __@ti2 is an expense__
+journal Cushions, with no invoice
+- @p5 Dr Inventory | 3,000
+- @p6 Cr __@p6b Goods received not invoiced__ | 3,000
+journal Shrinkage
+- @p7 Dr __@p7b* Cost of goods sold__ | 2,000
+- @p8 Cr Inventory | 2,000
+--- @tac
+# Now the ledger is __@ti3 what Sun Bear Co. owns__
+tacct Inventory
+- @v0 left Ledger balance | ((@v0b=black 204,000))
+- @v3 left Cushions | 3,000
+- @v1 right Lamps | 1,000
+- @v2 right Benches | 4,000
+- @v4 right Shrinkage | 2,000
+- @v5 left (total) Balance | ((@v5b 200,000))
+```
+
+Each cause gets an entry of its own. [p1] For the lamps, debit [p1b] accounts payable, because Sun Bear won't pay for them, [p2] and credit inventory. [p3] The benches come out of [p3b] accounts payable, too, [p4] and out of inventory. [ti1] So the first two only lower what it owes. [cus] The cushions go the other way. [p5] Debit inventory, [p6] and credit a liability called [p6b] goods received not invoiced. [p7] And for the shrinkage, debit [p7b] cost of goods sold, [p8] and credit inventory. That's the only one of the four that [ti2] is an expense. [tac] So here's the inventory account. [v0] It starts at [v0b] $204,000. [v1] The lamps [v2] and the benches come out, [v3] the cushions go in, [v4] and the shrinkage comes out. [v5] That leaves [v5b] $200,000, exactly [ti3] what Sun Bear owns.
 
 ## The rollforward (roll)
 
 ```screen
-# The rollforward explains the whole year
-statement Inventory | As recorded | Corrected
-- @f1 Beginning balance | $180,000 | $180,000
-- @f2 Purchases | 960,000 | @f2b 959,000
-- @f3 Returns to vendors | (5,000) | @f3b (6,000)
+# From January 1 __@ti1 to December 31__
+statement Inventory rollforward ;; Year 1 | As recorded | Corrected
+- @f1 __@f1b Beginning balance__ | $180,000 | $180,000
+- @f2 __@f2d Purchases__ | 960,000 | @f2b __@f2c 959,000__
+- @f3 __@f3d Returns to suppliers__ | (5,000) | @f3b __@f3c (6,000)__
 - @f4 Cost of goods sold | (931,000) | (931,000)
-- @f5 Shrinkage | | (2,000)
-- @f6 (double) Ending balance | $204,000 | $200,000
+- @f5 __@f5b Shrinkage__ | | (2,000)
+- @f6 (double) Ending balance | $204,000 | ((@f6b $200,000))
+--- @plu
+# Every line __@ti2 comes from a document__
+[left 40]
+image three-folders 1:1 w=480
+[right]
+list plain
+- @l1 Purchases: __@l1b* invoices and receiving reports__
+- @l2 Returns: __@l2b* debit memos__
+- @l3 Cost of goods sold: __@l3b* sales records__
+- @l4 Never fill in a line // __@l4b=yellow* just to make the total work__
 ```
 
-With those fixed, you can roll the account forward, from January 1 to December 31. [f1] Start with last year's ending balance. [f2] Purchases were $960,000. [f2b] Take out the benches and put in the cushions, and it's $959,000. [f3] Returns to vendors [f3b] go up by the $1,000 of lamps. [f4] Cost of goods sold comes from the sales records. [f5] Then shrinkage gets a line of its own, so that anyone reading this can see it. [f6] And it ends at $200,000. Every line comes from a document. If you ever find yourself filling in a line just to make the total work, stop. That's how a mistake gets buried.
+Now you can do the rollforward. It explains how the balance got [ti1] from January 1 to December 31. [f1] Start with [f1b] last year's ending balance, $180,000. [f2] [f2d] Purchases were $960,000. [f2b] Take out the benches, put in the cushions, and that's [f2c] $959,000. [f3] [f3d] Returns to suppliers [f3b] go up by the $1,000 of lamps, [f3c] to $6,000. [f4] Cost of goods sold comes off, [f5] and [f5b] shrinkage gets a line of its own. [f6] That ends at [f6b] $200,000. [plu] Every line [ti2] comes from a document. [l1] Purchases come from [l1b] invoices and receiving reports, [l2] returns from [l2b] debit memos, [l3] and cost of goods sold from [l3b] the sales records. [l4] Never fill in a line [l4b] just to make the total work. That only hides the error.
 
-## Two things that are not shrinkage (more)
+## Damaged is not missing (hurt)
 
 ```screen
-# Missing, damaged, or never recorded
-table What the count finds | What to do
-- @m1 Goods are missing | Dr Cost of goods sold
-- @m2 Goods are there, but damaged | Write them down to NRV: a loss
-- @m3 A periodic system, with no records // to compare | It is already in cost of goods sold
+# These goods __@ti1 are still there__
+[left 40]
+image rusty-loungers 1:1 w=500
+[right]
+table __@h40 40 lounge chairs__, at FIFO | Each
+- @h1 What they cost | ((@h1b=black $150))
+- @h2 Selling price now | __@h2b $70__
+- @h3 New paint | __@h3b (10)__
+- @h4 (total) Net realizable value | ((@h4b $60))
+--- @hen
+# So it is a write-down, __@ti2 not shrinkage__
+eq @hen 40 × ($150 - $60) | @h6 = ((@h6b $3,600))
+journal December 31
+- @h7 Dr __@h7b* Loss on inventory write-down__ | 3,600
+- @h8 Cr Inventory | 3,600
+text @h9 Inventory goes from $200,000 to __@h9b* $196,400__
+--- @two
+# Two lines, because there are __@ti3 two causes__
+buckets h=210
+- @m1 ![magnifier] Missing: shrinkage
+  - @m2 Points to __@m2b* a problem with control__
+- @m3 ![rusty-loungers] Still there: a write-down
+  - @m4 Points to goods __@m4b* stored badly, // or not selling__
 ```
 
-Two quick warnings before the recap. [m1] Shrinkage is for goods that are missing. [m2] If they're there, but they're damaged, that's a write-down to net realizable value, and it's a separate loss. [m3] And if a company uses a periodic system, it has no perpetual records to compare with. Whatever the count doesn't find is already in cost of goods sold, so don't record it again. You can estimate how much is missing with the gross profit method from the last video.
+Now a different problem. The staff also find [h40] 40 lounge chairs with rust on them. They aren't missing. [ti1] They're still there, and they were counted at [h1] what they cost, [h1b] $150 each. [h2] But now, Sun Bear can sell one for only [h2b] $70, [h3] and it needs [h3b] $10 of new paint first. [h4] So its net realizable value is [h4b] $60. Sun Bear uses FIFO, so it reports the lower of the two. [hen] That's $90 less for each of 40 chairs, [h6] or [h6b] $3,600. [h7] Debit [h7b] a loss, [h8] and credit inventory. [h9] That takes it to [h9b] $196,400. This is a write-down, [ti2] not shrinkage. [two] In the rollforward, the two get separate lines, because they have [ti3] two causes. [m1] [m2] Shrinkage points to [m2b] a problem with control. [m3] [m4] A write-down points to goods that were [m4b] stored badly, or didn't sell.
+
+## No records to compare (periodic)
+
+```screen
+# Panda Industries has __@ti0=yellow no perpetual records__
+[left 40]
+image in-charge 1:1 w=500
+[right]
+big @per It uses __@per2 a periodic system__
+list plain
+- @no1 No item-by-item records // to compare with the count
+- @no2 The count __@no2b* sets ending inventory__
+--- @y0
+# Cost of goods sold is __@ti1 whatever is left__
+bridge h=440 $
+- @y1 (start) Beginning | ((@y1b=black 50000))
+- @y2 Net purchases | ((@y2b=black +400000))
+- @y3 Ending, by count | ((@y3b=black -60000))
+- @y4 (total) Cost of goods sold | ((@y4b 390000))
+text @y5 Missing goods are __@y5b=yellow* already in that cost__
+--- @siz
+# How much is missing? __@ti2 Estimate it__
+table | Cost
+- @i1 Goods available for sale | ((@i1b=black $450,000))
+- @i2 Cost of goods sold, at __@i64 64% of $600,000 sales__ | __@i2b (384,000)__
+- @i3 (total) What should be there | ((@i3b=black $66,000))
+- @i4 What was counted | (60,000)
+- @i5 (double) Probably missing | ((@i5b $6,000))
+```
+
+Last, what if a company [ti0] has no perpetual records? [per] Panda Industries uses [per2] a periodic system. [no1] It has nothing to compare with the count, [no2] so the count [no2b] sets ending inventory. [y0] And cost of goods sold is [ti1] whatever is left. [y1] Panda started with [y1b] $50,000, [y2] and bought [y2b] $400,000 more. [y3] The count found [y3b] $60,000, [y4] so the rest, [y4b] $390,000, is cost of goods sold. [y5] Anything that's missing is [y5b] already in that cost, so don't record it again. [siz] But you can [ti2] estimate it, with the gross profit method. [i1] [i1b] $450,000 was available. [i2] Sales were $600,000, and cost is [i64] usually 64% of sales, so take off [i2b] $384,000. [i3] There should be [i3b] $66,000. [i4] The count found $60,000, [i5] so about [i5b] $6,000 is probably missing.
 
 ## The whole thing on one screen (recap)
 
 ```screen
 # From three numbers to one
 recap
-- @r1 Fix the count | @r1b Only what you own
-- @r2 Fix the books | @r2b Returns, cutoff, missing invoices
-- @r3 Compare the two | @r3b What is left is shrinkage
-- @r4 Make the entries | @r4b One for each cause
-- @r5 Roll it forward | @r5b Every line from a document
+- @r1 :clipboard-list: Fix the count | __@r1b* Only what is owned__
+- @r2 :book-open: Fix the books | __@r2b* Ask the document__
+- @r3 :search-x: Compare the two | __@r3b* What is left is shrinkage__
+- @r4 :list-checks: Make the entries | __@r4b* One for each cause__
+- @r5 :calendar-range: Roll it forward | __@r5b* No made-up lines__
+- @r6 :paint-roller: Damaged goods | __@r6b* A write-down__, on its own line
 ```
 
-Here it is on one screen, and the order matters. [r1] Fix the count, [r1b] so it has only what you own, and all of what you own. [r2] Fix the books, [r2b] for returns, cutoff, and goods with no invoice. [r3] Then compare the two, [r3b] and what's left is shrinkage. [r4] Make one entry [r4b] for each cause. [r5] And roll the balance forward, [r5b] with a document behind every line.
-
-## Your turn (question)
-
-Now you try one from the book. Kodiak's count doesn't match its records, and there are four reasons. For each one, ask which number is wrong. Is it the count, or is it the books? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Is the count wrong, or are the books?
-table What happened | The count | The books
-- @b1 Held for a supplier, and counted | @b2 Take it out | @b2 Right
-- @c1 Out at a retailer, and not counted | @c2 Add it | @c2 Right
-- @d1 FOB shipping point, in transit | @d2 Add it | @d2 Right
-- @a1 FOB destination, in transit | @a2 Right | @a3 **Take it out**
---- @ans
-# Kodiak: the goods bought FOB destination
-answers
-- @ok Goods bought FOB destination... ;; Not Kodiak's yet, but the books say so
-- @x1 Goods bought FOB shipping point... ;; Kodiak's, and already recorded
-- @x2 Goods held on consignment... ;; Fix the count, not the ledger
-- @x3 Goods Kodiak placed on consignment... ;; Fix the count, not the ledger
-```
-
-An entry fixes the books, so look for the item that the books got wrong. Start with the consignments. [b1] These goods belong to a supplier, but the staff counted them. [b2] So the count is wrong, and it comes down. The books never had them. [c1] These goods are Kodiak's, and nobody counted them, because they're at a retailer. [c2] The count is wrong again, and it goes up. [d1] Next, the goods in transit, bought FOB shipping point. They're Kodiak's already, and the invoice is recorded. [d2] So the books are right, and the count has to catch up. [a1] And the last one was bought FOB destination. It's still on the road, so it isn't Kodiak's yet. [a2] The count is right to leave it out. [a3] But Kodiak recorded the invoice on December 31, so the books are too high. [ans] [ok] That's the one that needs an entry. Take it out of inventory, and out of accounts payable. [x1] The other goods in transit are in the books, right where they belong. [x2] The supplier's goods only need to come off the count sheet, [x3] and the goods at the retailer only need to go on it. If you made an entry for any of those, you'd be breaking a ledger that was right.
+Here it is on one screen, and the order matters. [r1] Fix the count, so that it has [r1b] everything that's owned, and nothing else. [r2] Fix the books, and [r2b] let the documents tell you what's right. [r3] Compare the two, and [r3b] what's left is shrinkage. [r4] Make [r4b] one entry for each cause. [r5] Roll the balance forward, [r5b] with no made-up lines. [r6] And if goods are damaged, that's [r6b] a write-down, on a line of its own.
 
 ## Where to go next (outro)
 
-That's the inventory rollforward, and that's the end of this unit. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll move on to the things a company buys to keep, and what belongs in their cost. [date] See you there.
+So when a count comes up short, don't ask how much to write off. Ask what happened to each dollar. [links] The full chapter is free on cpabear.com, along with its exercises and practice questions. [next] In the next video, we'll move on to the things that a company buys to keep, and what goes into their cost. [date] See you there.

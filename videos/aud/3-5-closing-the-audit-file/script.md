@@ -4,6 +4,7 @@ title: Closing the audit file: // 60 days or 14
 subtitle: When the clock starts, and what you can do after it stops
 bear: hourglass
 question: MCQ-AUD-01350
+years: as recorded
 ---
 
 ## The files that changed (hook)

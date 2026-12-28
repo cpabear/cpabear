@@ -3,173 +3,371 @@ number: 5.3
 title: Paying officials abroad: // the FCPA
 subtitle: How one payment can break the law twice
 bear: globe
+voice: Rob
+spoken: shine
 ---
 
-## Not guilty of bribery (hook)
+## What the FCPA is (hook)
 
 ```screen
-# Siemens, December 2008
-note @f1 A criminal fine of $448.5 million ;; @f2 And $350 million in profits, given up to settle with the SEC
-table The parent company's guilty plea covered |
-- @q1 Paying officials | @q2! No
-- @q3 Its books and records | @q4! Yes
-- @q3 Its internal controls | @q5! Yes
-small @src Source: U.S. Justice Department, December 15, 2008
-```
-
-In 2008, Siemens, the German company, settled a bribery case with the United States. [src] The Justice Department said that no case under this law had ever cost more. [f1] Siemens agreed to a criminal fine of $448.5 million, [f2] and to give up another $350 million of profits in a case with the SEC. But look at what the parent company pleaded guilty to in court. [q1] Was it bribery? [pause 1] [q2] No. [q3] It was its books and records, [q4] and its [q5] internal controls. [title] So in this video, we'll follow one payment to an official, and see how it can break the law twice. Once when it's paid, and once when it's written down.
-
-## Two parts (parts)
-
-```screen
-# The FCPA has two parts
-buckets
-- @b :hand-coins: Anti-bribery ;; Whom you pay, and why
-  - @b1 Every U.S. company
-  - @b2 Its officers, employees, and agents
-  - @b3 Anyone acting in the United States
-- @a :book-open-text: Accounting ;; What the books say
-  - @a1 Only issuers: companies registered with the SEC
-  - @a2 Even if they never do business abroad
-```
-
-The law is the Foreign Corrupt Practices Act, or FCPA, and it has two parts. [b] The first part is about bribery. Who did you pay, and what was it for? [b1] It covers every U.S. company, public or private, [b2] with its officers, its employees, and its agents. [b3] It covers anybody who acts inside the United States, too. [a] The second part is about accounting. What do your books say? [a1] That part is only for issuers, the companies that have securities registered with the SEC. [a2] But it's for every issuer, even one that never leaves the country. So why was a German company in a U.S. court? Its stock was listed in New York.
-
-## The payment (pay)
-
-```screen
-# Kodiak wants a contract for 200 buses
-svg h=290
-<g data-at="k"><icon name="building-complex" x="110" y="20" size="140" /><text x="110" y="216" text-anchor="middle" font-weight="500">Kodiak Corp.</text><text class="ax" x="110" y="262" text-anchor="middle">Sells buses</text></g>
-<g data-at="c"><icon name="briefcase" x="840" y="20" size="140" /><text x="840" y="216" text-anchor="middle" font-weight="500">A consultant</text><text class="ax" x="840" y="262" text-anchor="middle">Knows people</text></g>
-<g data-at="m"><icon name="landmark" x="1540" y="20" size="140" /><text x="1540" y="216" text-anchor="middle" font-weight="500">The minister</text><text class="ax" x="1540" y="262" text-anchor="middle">Picks the winner</text></g>
-<road y="90" from="214" to="736" around="475" data-at="p1" />
-<g data-at="p1"><text x="475" y="103" text-anchor="middle" font-weight="500">$200,000</text></g>
-<road y="90" from="944" to="1436" around="1190" class="gray" data-at="p2" />
-<g data-at="p2"><text x="1190" y="103" text-anchor="middle" font-weight="500">$150,000</text></g>
-table tight
-- @e1 Anything of value | Cash, here
-- @e2 To a foreign official | The transport minister
-- @e3 To win or keep business | The bus contract
-```
-
-Here's our own case. [k] Kodiak Corp. is an American company, and it makes buses. A foreign government wants 200 of them. [m] The transport minister will pick the winner. [c] And then a consultant calls Kodiak, and says, I know the minister. Pay me [p1] $200,000, and I'll make sure that you win. [p2] And $150,000 of that is going to the minister. Kodiak knows it. Is it a bribe? Check three things. [e1] Is it something of value? It's cash, but it could've been a gift, or a vacation. [e2] Is it for a foreign official? Yes. [e3] And is it to win business, or keep it? Yes. Kodiak never handed the minister a dollar, but that doesn't help. It knew that the money would be passed on. And it doesn't have to work, either. An offer or a promise is enough.
-
-## Who is an official (who)
-
-```screen
-# Which of them is a foreign official?
-table Kodiak pays | Is that an official?
-- @w1 A clerk in a passport office | @a1! Yes: rank does not matter
-- @w2 A buyer at a state-owned oil company | @a2! Yes: the government owns it
-- @w3 An employee of the World Bank | @a3! Yes: a public international organization
-- @w4 A candidate for president | @a4! No, but the law covers candidates, too
-- @w5 A buyer at a private bus line | @a5! No
-```
-
-The minister was easy. So who else counts? [w1] A clerk in a passport office? [a1] Yes. It covers anybody who works for a foreign government, from the top to the bottom. [w2] How about a buyer at an oil company? [pause 1] If the government owns the company, [a2] then yes. This one catches people. A state-owned company, or a public hospital, can count as part of the government. [w3] The World Bank? [a3] Yes. [w4] Somebody who's running for president, and hasn't won yet? [a4] That isn't an official, but the law covers candidates and political parties, too. [w5] And a buyer at a private bus company? [a5] No. Paying that buyer to win an order may break other laws, but it isn't bribery under this one.
-
-## What Kodiak may pay (allowed)
-
-```screen
-# Some payments are allowed
-[left 46]
-image permit-desk 4:3 ;; A clerk at a government counter, stamping one paper from a tall pile, while a visitor bear waits with a hat in its hands
+# The __@ti1 Foreign Corrupt Practices Act__
+[left 38]
+image offer 1:1 w=480
 [right]
-list
-- @g1 To speed up a routine step ;; $40 to stamp a permit on time
-- @g2 If the country's written law allows it ;; Not just custom
-- @g3 Reasonable travel, to show the product ;; A hotel, to see the buses
-text @g4 Could the official ==@no say no==?
+big @fc The FCPA, __@y77 a U.S. law from 1977__
+list plain
+- @pay No paying __@off an official abroad__ // to __@win win business__
+- @bk And __@bk2* the books__ have to say // where the money really went
+--- @siem
+# What __@ti2 Siemens__ paid the United States
+logo siemens
+stack @dec max=800 __@dc2 December 2008__: $800 million in all
+- @fine gray 450 __@m1 $450 million__ ;; Criminal fines
+- @prof dark 350 __@m2 $350 million__ ;; Profits, given up to the SEC
+small U.S. Justice Department and SEC, December 2008
+--- @plea
+# What __@ti3 the parent company__ pleaded guilty to
+logo siemens
+table The charge | In its guilty plea?
+- @br Bribery | ((@no=black No))
+- @brk Its __@brk+0.3* books and records__ | @brk Yes
+- @ctl Its __@ctl+0.3* internal controls__ | @ctl Yes
+small U.S. Justice Department, December 2008
 ```
 
-Now, not every payment is a bribe. [g1] There's one exception, called a facilitating payment. Kodiak's engineer needs a permit. The clerk has to issue it, and $40 just gets it stamped on time. That's allowed. It speeds up something routine. And there are two defenses. [g2] One is that the payment was lawful under the written laws of that country. Written. "Everybody does it" isn't enough. [g3] The other is that it was a reasonable cost of showing the product. Kodiak can fly the officials in, and put them up in a hotel, to see the buses. A week at the beach is something else. [g4] So here's a test for the exception. [no] Could the official have said no? If it's a decision, like who wins a contract, or how much duty you owe, then you're paying for the answer. And that's a bribe, however small it is.
+The [ti1] Foreign Corrupt Practices Act, [fc] or FCPA, is [y77] a U.S. law about payments abroad. [pay] A company can't pay [off] an official in another country [win] to get business there. [bk] And a company that's listed in the United States has to keep [bk2] books that show where its money really went. [siem] Look at what breaking it cost [ti2] Siemens, the German company. [dec] In [dc2] December 2008, Siemens and three of its subsidiaries were fined [fine] [m1] $450 million, [prof] and Siemens gave up another [m2] $350 million of its profits. [plea] But what did [ti3] the parent company plead guilty to? [br] Was it bribery? [no] No. [brk] It was its books and records, [ctl] and its internal controls. [title] In this video, we'll see [parts] who the law covers, and [payment value official] what makes a payment a bribe. Then we'll look at [allowed defenses] the payments that are allowed, and at [books real] what the books have to say, and at the end, [change] we'll change one fact at a time.
 
-## What the books say (books)
+## Who the law covers (parts)
 
 ```screen
-# Then somebody has to write it down
+# One law, __@ti1 in two parts__
+cards h=290
+- @b ![offer] __@b+0.8 Anti-bribery__ ;; Who you paid, and __@b0 what for__
+- @a ![ledger] __@a+0.8 Accounting__ ;; What __@a0 your books__ say
+--- @b1
+# The bribery part __@ti2 covers a lot__
+cards h=240
+- @b1 ![office] __@b1a* Every U.S. company__ ;; __@pp Public or private__
+- @b2 ![team] __@b2+0.4 The people in it__ ;; __@b2b Officers, employees, // and agents__
+- @b3 ![region] __@b3+0.5 Anyone else__ ;; If they act __@b3b in the // United States__
+--- @a1
+# The accounting part covers __@ti3* only issuers__
+[left 38]
+image shares 1:1 w=460
+[right]
+big @iss0 Issuer
+list plain
+- @iss0 A company with securities // __@reg* registered with the SEC__
+- @a2 It counts even with // __@a3 no business abroad__
+--- @ger
+# Why was a German company in a U.S. court?
+logo siemens
+[left 38]
+image share-price 1:1 w=480
+[right]
+big @lst Its shares were __@nys listed in New York__
+list plain
+- @iss That made it __@iss+0.6* an issuer__
+- @sam So the accounting part // covered it, __@sm2 like any listed company__
+```
+
+The law has [ti1] two parts. [b] The first one is about bribery. It asks who you paid, and [b0] what for. [a] The second one is about accounting. It asks what [a0] your books say. [b1] The bribery part [ti2] covers a lot of people. There's [b1a] every U.S. company, [pp] public or private. [b2] There are the people who work for it, [b2b] from its officers to its agents. [b3] And there's anybody else who does something [b3b] inside the United States. [a1] The accounting part is narrower. It covers [ti3] only issuers. [iss0] Those are the companies that have securities [reg] registered with the SEC. [a2] But it covers all of them, even one that has [a3] never sold a thing in another country. [ger] So how did a German company end up in a U.S. court? [lst] From 2001, its shares were [nys] listed on the New York Stock Exchange. [iss] That made it an issuer, [sam] so its books had to follow this law, [sm2] the same as any listed company in the United States.
+
+## Follow one payment (payment)
+
+```screen
+# __@ti1 Kodiak Corp.__ wants to sell 200 buses
+[left 38]
+image buses 1:1 w=500
+[right]
+list plain
+- @k It is __@usc a U.S. company__, // and __@isr an issuer__
+- @gov A __@gv2 foreign government__ // wants 200 buses
+- @min The __@mn2* transport minister__ // will pick the winner
+--- @call
+# Then a consultant __@ti2 offers to help__
+svg h=520
+<g data-at="call" data-fx="fade"><picture name="buses" x="150" y="350" width="280" height="270" /><picture name="consultant" x="790" y="350" width="280" height="290" /><picture name="minister" x="1430" y="350" width="280" height="290" /></g>
+<text x="150" y="412" text-anchor="middle" font-weight="500">Kodiak Corp.</text>
+<text x="790" y="412" text-anchor="middle" font-weight="500">The consultant</text>
+<text x="1430" y="412" text-anchor="middle" font-weight="500">The minister</text>
+<road y="230" from="318" to="622" data-at="p1" />
+<g data-at="p1"><text x="470" y="186" text-anchor="middle" hl="p1x">$200,000</text></g>
+<road y="230" from="958" to="1262" class="green" data-at="p2" />
+<g data-at="p2"><text x="1110" y="186" text-anchor="middle" hl="p2x">$150,000</text></g>
+<g data-at="know"><text x="0" y="506" hl="know2">Kodiak Corp. knows where the money will end up</text></g>
+--- @ask
+# __@ti3 Three yeses__ make it a bribe
+stairs
+- @s1 Is it __@s1x something // of value__? | @s1+1.4 No > Not a bribe
+- @s2 Is it for a // __@s2x foreign official__? | @s2+1.4 No > Not a bribe
+- @s3 Is it for business or // __@s3x special treatment__? | @s3+1.4 No > Not a bribe
+- @s4 (end) A bribe
+--- @nev
+# But Kodiak Corp. __@ti4 never paid him__
+[left 38]
+image consultant 1:1 w=480
+[right]
+big @thr It paid through somebody else
+list plain
+- @hlp That __@hlp2=yellow* does not help__
+- @kno It __@kno2* knew that some of it // would be passed on__
+```
+
+Let's follow one payment. [ti1] Kodiak Corp. makes buses. [k] It's [usc] a U.S. company, and it's [isr] an issuer. [gov] A [gv2] foreign government wants 200 buses, [min] and its [mn2] transport minister will pick who makes them. [call] Then a consultant [ti2] calls. I know the minister, he says. [p1] Pay me [p1x] $200,000, and you'll win. [p2] And [p2x] $150,000 of that is for the minister. [know] Kodiak [know2] knows it, and it pays. [ask] Is that a bribe? Ask [ti3] three questions. [s1] Is it [s1x] something of value? Yes, it's cash. [s2] Is it for [s2x] a foreign official? Yes, he's a minister. [s3] And is it to win business, or to keep it, or to get [s3x] special treatment? Yes, 200 buses. [s4] So it's a bribe. [nev] But wait. Kodiak [ti4] never gave the minister a dollar. [thr] The money went to the consultant. [hlp] That [hlp2] doesn't help. [kno] Kodiak knew that [kno2] some of it would be passed on, so the law treats it as if Kodiak had paid him itself.
+
+## A gift counts, and so does a promise (value)
+
+```screen
+# __@ti1 Something of value__ can be almost anything
+cards h=240
+- @c1 ![cash] __@c1+0.2 Cash__
+- @c2 ![gift] __@c2+0.2 Gifts__
+- @c3 ![plane] __@c3+0.2 Travel__
+- @c4 ![tickets] __@c4+0.2 Entertainment__
+text @min __@mn3* No amount__ is too small
+--- @what
+# What if Kodiak Corp. __@ti2 never pays__?
+timeline 0..12
+- @mar 2 w=380 March ;; It __@pm promises $150,000__
+- @jun 6.5 w=380 June ;; __@lo Another company__ wins
+- @aft 11 w=300 After that ;; It __@nth pays nothing__
+note @vio __@vio+0.4* It still broke the law__, in March ;; __@pr2 A promise is enough__, and __@wrk it does not have to work__
+```
+
+Take those questions one at a time. Is it [ti1] something of value? [c1] That can be cash, [c2] or a gift, [c3] or a trip, [c4] or tickets to a concert. [min] And there's [mn3] no amount that's too small. [what] Now change one fact, and say that Kodiak [ti2] never pays. [mar] In March, Kodiak only [pm] promises the money, if it wins. [jun] In June, [lo] another company gets the contract, [aft] so Kodiak [nth] pays nobody. Did it break the law? [vio] It did, back in March. An offer is enough, and so is [pr2] a promise. The money doesn't have to change hands, and [wrk] the plan doesn't have to work.
+
+## Who counts as an official (official)
+
+```screen
+# __@ti1 Rank__ does not matter
+cards h=280
+- @o1 ![minister] __@o1+0.3 A minister__ ;; Runs a whole department
+- @o2 ![clerk] __@o2+0.3 A clerk__ ;; Stamps forms at a counter
+text @bth Both __@bth+0.4* work for a foreign government__
+--- @own
+# A government can __@ti2 own a company__, too
+cards h=230
+- @g1 ![oilfield] __@g1+0.2 Oil company__
+- @g2 ![hospital] __@g2+0.2 Public hospital__
+- @g3 ![windmills] __@g3+0.2 Power company__
+text @ins The law's word for each: __@ins+0.4* an instrumentality__ of the government
+--- @emp
+# So its employees __@emp2 are officials__
+[left 38]
+image oilfield 1:1 w=480
+[right]
+big @buy A buyer at a national oil company
+list plain
+- @ord Kodiak Corp. pays the buyer // __@ord2 to get an order__
+- @sme That is __@sme2* the same as // paying a minister__
+--- @gold
+# __@ti3 Goldman Sachs__, and a government's fund
+logo goldman-sachs
+[left 38]
+image coins 1:1 w=460
+[right]
+big @fund __@fund+0.4 1MDB__: a fund owned by // __@mal the government of Malaysia__
+list plain
+- @gb Former senior employees used // __@gb2* a go-between__ to bribe officials
+- @pd The bank agreed to pay // __@pd2 more than $2.9 billion__
+small @pd SEC, October 2020
+--- @els
+# __@ti4 Who else__ does the bribery part cover?
+table Kodiak Corp. pays | Covered?
+- @w1 An employee of __@w1x the World Bank__ | @w1y ((@w1y+0.1 Yes))
+- @w2 A __@w2x foreign candidate__, or a __@w3 party__ | @w3 Yes
+- @w4 A buyer at __@w4x a private bus line__ | @w4y ((@w4y+0.1=black No))
+- @w5 __@w5x A U.S.__ customs officer | @w5 No
+text @oth Those two may still break __@oth+0.5=yellow other laws__
+```
+
+The second question is who counts as a foreign official. [o1] The minister does. [o2] But so does a clerk at a counter, because [ti1] rank doesn't matter. [bth] Anybody who works for a foreign government counts. [own] And here's what surprises a lot of companies. A government can [ti2] own a business. [g1] Think of a national oil company, [g2] a public hospital, [g3] or a power company. [ins] The law calls that an instrumentality of the government, [emp] so the people who work there [emp2] are foreign officials. [buy] Say that Kodiak pays a buyer at that oil company, [ord] to get [ord2] an order for its buses. [sme] The law sees it [sme2] the same way as paying a minister. [gold] [ti3] Goldman Sachs wanted business from a government's fund. [fund] {1MDB|one M D B} was an investment fund that [mal] the government of Malaysia owned. [gb] The SEC said that former senior employees of the bank used [gb2] a go-between to bribe high-ranking officials. [pd] In 2020, Goldman agreed to pay [pd2] more than $2.9 billion to settle with several governments. [els] [ti4] Who else does it cover? [w1] Somebody at [w1x] the World Bank? [w1y] Yes. It's a public international organization, and those count. [w2] The law also covers [w2x] candidates, even if they haven't won yet, and [w3] political parties. [w4] What about a buyer at [w4x] a private bus line? [w4y] No. That isn't a foreign official, [w5] and neither is a customs officer [w5x] in the United States. [oth] Paying them may break other laws, but not the bribery part of this one.
+
+## The $40 that is allowed (allowed)
+
+```screen
+# There is __@ti1 one narrow exception__
+[left 38]
+image clerk 1:1 w=480
+[right]
+list plain
+- @eng Kodiak Corp.'s engineer needs // __@eng2 a routine permit__
+- @has The clerk __@has2* has to issue it__
+- @forty $40 gets it done on time, // and __@tim* that is allowed__
+--- @fac
+# It is called __@ti2* a facilitating payment__
+cards h=120
+- @x1 :stamp: Stamp a permit
+- @x2 :book-user: Process a visa
+- @x3 :plug-zap: Turn on the power
+text @rou It only speeds up __@rou2* a routine step__ // that the official has to take anyway
+--- @tst
+# __@ti3 Could the official say no?__
+table What the payment buys | Could they say no? | So it is
+- @t1 $40: a permit that is due, sooner | @t1n __@t1n+0.1 No__ | @t1a Allowed
+- @t2 $300: a permit they can refuse | @t2n __@t2n+0.1 Yes__ | @t2a ((@t2a+0.2 A bribe))
+- @t3 $5,000: a lower import duty | @t3n __@t3n+0.1 Yes__ | @t3a ((@t3a+0.2 A bribe))
+text @amt __@amt2=yellow* The amount__ does not decide it. __@fr What it was for__ does.
+```
+
+The third question is what the payment was for, and it has [ti1] one narrow exception. [eng] Kodiak's engineer needs [eng2] a routine permit. [has] The clerk [has2] has to issue it, sooner or later. [forty] For $40, it gets done on time. And [tim] that's allowed. [fac] It's called [ti2] a facilitating payment. [x1] It gets a permit stamped, [x2] a visa processed, [x3] or the power turned on. [rou] It only speeds up [rou2] a routine step that the official has to take anyway. [tst] So how do you tell it from a bribe? Ask [ti3] if the official could have said no. [t1] That permit was due, so [t1n] no. The $40 only bought time, [t1a] and it's allowed. [t2] Now say it's a permit that the official can refuse. [t2n] Then even $300 buys a decision, [t2a] and that's a bribe. [t3] And $5,000 to pay a lower import duty? [t3n] Nobody has to give you that. It's special treatment, [t3a] so it's a bribe, too. [amt] The mistake here is to look at [amt2] the amount. Look at [fr] what it was for.
+
+## Two defenses (defenses)
+
+```screen
+# A company also has __@ti1 two defenses__
+buckets h=200
+- @d1 ![law-books] The country's law allows it
+  - @wr Its __@wr2* written__ law
+  - @ev __@ev2=yellow "Everybody does it"__ // is not enough
+- @d2 ![buses] It is a reasonable cost
+  - @sh Of __@sh2* showing the product__
+  - @ct Or of __@ct2 carrying out a contract__
+--- @trip
+# Is this trip __@ti2 about the buses__?
+[left 52]
+doc A trip for two officials ;; To see the buses
+- @fl Flights | $2,800
+- @ho Hotel, three nights | 1,200
+- @be __@be2=yellow* Beach resort, one week__ | 6,000
+[right]
+image beach 1:1 w=400
+text @res The $4,000 __@res2 is reasonable__, // and the $6,000 __@res3=yellow is not__
+```
+
+And a company that gets accused has [ti1] two defenses. [d1] One is that the country's own law allows the payment. [wr] That means [wr2] written law. [ev] [ev2] "Everybody does it here" isn't enough. [d2] The other is that it was a reasonable cost [sh] of [sh2] showing the product, [ct] or of [ct2] carrying out a contract. [trip] So let's say that Kodiak invites two officials to see its buses. Is the trip [ti2] about the buses? [fl] The flights are, [ho] and so are three nights in a hotel. [res] That's $4,000, and it's [res2] reasonable. [be] But then there's [be2] a week at a beach resort, for $6,000. That has [res3] nothing to do with buses.
+
+## What the books have to say (books)
+
+```screen
+# Somebody has to __@ti1 write it down__
 [left 50]
-doc Kodiak's ledger ;; March
+doc Kodiak Corp.'s ledger ;; March
 - Bus parts | $84,000
 - Rent | 12,000
-- (hl@fee) @fee Consulting fees | 200,000
+- @fee __@fee2=yellow* Consulting fees__ | 200,000
 - Travel | 6,500
 [right]
-note @bk Books and records ;; True, and in reasonable detail
-note @ic Internal controls ;; Payments are approved and recorded properly
---- @arg
-# This is what Siemens did in Argentina
-table
-- @s1 The project | National identity cards, $1 billion
-- @s2 Paid to officials | About $31 million
-- @s3 Paid through | "Purported consultants"
-- (hl@s4) @s4 In the books | "Consulting fees" or "legal fees"
-small Source: U.S. Justice Department, December 15, 2008
+big @nob Nobody writes "bribe"
+list plain
+- @so So the $200,000 __@so2 gets another name__
+--- @twi
+# One payment, __@ti2 two violations__
+cards h=290
+- @v1 ![offer] __@v1+0.4* Paying it__ ;; Breaks the bribery part
+- @v2 ![ledger] __@v2+0.4* Hiding it__ ;; Breaks the accounting part
+--- @two
+# An issuer has __@ti3 two duties__
+buckets h=190
+- @dr ![ledger] __@dr+0.3* Books and records__
+  - @dr1 Show __@dr2 what really happened__
+  - @dr3 In __@dr4 reasonable detail__
+- @ic ![locked-files] __@ic+0.3* Internal controls__
+  - @ic1 Payments are __@ic2 approved__
+  - @ic3 And __@ic4 recorded properly__
 ```
 
-And somebody has to put that $200,000 in the books. Nobody's going to write "bribe." [fee] So it goes in as consulting fees. If Kodiak is an issuer, that's a second violation, all by itself. [bk] An issuer has to keep books and records that show what really happened, in reasonable detail. [ic] And it needs internal controls, so that payments are approved, and get recorded the right way. [arg] It's what the Justice Department said about Siemens in Argentina. [s1] There was a project for national identity cards, worth $1 billion. [s2] Officials were paid about $31 million over the years, [s3] through what the department called purported consultants. [s4] And in the books, it was consulting fees, or legal fees.
+Now go back to Kodiak's $200,000. Somebody has to [ti1] write it down. [nob] And nobody's going to write "bribe" in a ledger. [fee] So it goes in as [fee2] consulting fees, [so] and now it [so2] looks like any other bill. [twi] For an issuer, that's [ti2] a second violation, all by itself. [v1] Paying the minister broke the bribery part. [v2] And hiding it in the books broke the accounting part. [two] That part gives every issuer [ti3] two duties. [dr] The first is books and records. [dr1] They have to show [dr2] what really happened, [dr3] in [dr4] reasonable detail. [ic] The second is internal controls. They have to give reasonable assurance that payments are [ic1] [ic2] approved, [ic3] and get [ic4] recorded properly.
 
-## Change one fact (change)
+## Siemens, Walmart, and the penalties (real)
 
 ```screen
-# Which part does each payment break?
-[left 68]
-table tight Kodiak pays | In the books
-- @c1 $200,000 to win the contract | Consulting
-- @c2 The same, but Kodiak is private | Consulting
-- @c3 $40 to a clerk, for a permit | Office supplies
-- @c4 $30,000 to a private buyer | Marketing
+# __@ti1 Siemens__ in Argentina, 2001 to 2007
+logo siemens
+table What was behind it | What the government said
+- @a1 The project | National identity cards, __@a1x $1 billion__
+- @a2 Paid to officials | About __@a2x $31 million__
+- @a3 Paid through | __@a3x=line "purported consultants"__
+- @a4 In the books | __@a4x=yellow* Consulting and legal fees__
+small U.S. Justice Department, December 2008
+--- @desk
+# Siemens had "cash desks" __@ti2 in its offices__
+logo siemens
+[left 38]
+image suitcase 1:1 w=470
 [right]
-countdown One part, or both?
---- @done
-# Ask about each part by itself
-table The payment | Anti-bribery | Accounting
-- @d1 To win the contract | @d1b Broken | @d1a Broken
-- @d2 The same, but Kodiak is private | @d2b Broken | @d2a Not covered
-- @d3 $40 to a clerk, as office supplies | @d3b Allowed | @d3a Broken
-- @d4 $30,000 to a private buyer, as marketing | @d4b Not covered | @d4a Broken
+text @quo "COM employees typically brought // __@quo2=line empty suitcases to fill with the cash__ // received from the cash desks."
+small @com COM was its communications group. U.S. statement of the offense, 2008
+list plain
+- @sti Some approvals were signed // on __@sti2=yellow* sticky notes__
+--- @wal
+# __@ti3 Walmart__, and permits in nine days
+logo walmart
+[left 38]
+image held-up 1:1 w=480
+[right]
+list plain
+- @wa1 In Brazil, a store __@wa1x had no permits__
+- @wa2 A go-between got them all // __@wa2x in nine days__
+- @wa3 She was called __@wa3x "the sorceress"__
+--- @red
+# Too fast should __@ti4 raise a question__
+logo walmart
+big @red2 In 2019, it agreed to pay // __@red3 more than $282 million__
+list plain
+- @cha The SEC's charges: __@cha2* books and controls__, // and __@cha3=yellow not bribery__
+- @fla It "repeatedly __@fla2=line failed to take red flags seriously__"
+small @fla SEC, June 2019
+--- @cos
+# What it __@ti5 can cost__
+cards h=260
+- @p1 ![check] __@p1+0.4 Fines and penalties__ ;; Criminal and civil
+- @p2 ![handcuffs] __@p2+0.4* Prison__ ;; For the people who did it
+text @nar The Justice Department __@nar2 narrowed its priorities__ in 2025, // but __@nar3* the law has not changed__
 ```
 
-So let's change one fact at a time. [c1] First, it's the payment that we've got, and Kodiak's an issuer. [c2] Second, it's the same payment, but Kodiak is a private company. [c3] Third, Kodiak's an issuer again, and it's the $40 to the clerk, but it's booked as office supplies. [c4] And fourth, it's $30,000 to a buyer at a private bus line, booked as marketing. Which part does each one break? [stop] Stop the video here, and work it out. [pause 8] [done] [d1] The first one breaks both. [d1b] It's a bribe, [d1a] and it's a false entry. [d2] The second is still a bribe, [d2b] because that part covers every U.S. company. [d2a] But a private company isn't an issuer, so the accounting part doesn't apply. [d3] The third one is a facilitating payment, [d3b] so paying it is fine. [d3a] But it wasn't for office supplies. Even $40 has to be written down as what it was. [d4] And the last one isn't to a foreign official. [d4b] So it's outside the bribery part, [d4a] but the entry's still false.
+[ti1] Siemens failed at both. [a1] In Argentina, it went after a project for national identity cards, worth [a1x] $1 billion. [a2] Over about six years, officials were paid around [a2x] $31 million, [a3] through what the government called [a3x] purported consultants. [a4] And in the books, those were [a4x] consulting fees, and legal fees. [desk] And the controls? Siemens had cash desks, right [ti2] in its offices. [quo] Employees brought [quo2] empty suitcases, and filled them with cash. [com] [sti] And some approvals were signed on [sti2] sticky notes, which could be taken off later. [wal] Good controls also catch a payment that looks strange. [wa1] In Brazil, a [ti3] Walmart store was held up, because it [wa1x] had no permits. [wa2] A go-between got all of them, [wa2x] in nine days. [wa3] People at the company called her [wa3x] the sorceress. [red] When something's that fast, [ti4] somebody should ask how. [red2] In 2019, Walmart agreed to pay [red3] more than $282 million. [cha] The SEC charged it with [cha2] bad books and weak controls, [cha3] and not with bribery. [fla] It said that the company had [fla2] failed to take red flags seriously. [cos] So that's what this law [ti5] can cost. [p1] There are criminal fines and civil penalties. [p2] And people can go to prison. [nar] In 2025, the Justice Department [nar2] narrowed the kinds of cases that it brings. [nar3] But the law itself hasn't changed.
 
-## Two questions (recap)
-
-```screen
-# Take the two parts one at a time
-flow
-- @r1 Is it for an official, to win business? | No > @r1b Not a bribe under the FCPA
-- @r2 Does it only speed up a routine step? | Yes > @r2b Not a bribe, either
-- @r3 (end) It is a bribe
-note @r4 Then look at the books ;; An issuer has to record every payment as what it was
-```
-
-So take the two parts one at a time. For bribery, ask what the payment was for. [r1] Was it for an official, to win or keep business, or to get special treatment? [r1b] If not, it isn't a bribe under this law. [r2] Did it only speed up something that the official had to do anyway? [r2b] Then it's allowed. [r3] Otherwise, unless one of those two defenses fits, it's a bribe, at any size. [r4] And then, if the company is an issuer, look at the books. They have to say what really happened, even when the payment was fine.
-
-## Your turn (question)
-
-Here's one from the book. Panda Industries makes four payments in another country, and only one of them is allowed. For each one, ask what the official is being paid to do. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
+## Change one fact at a time (change)
 
 ```screen
-# Only the clerk had no choice
+# What if Kodiak Corp. __@ti1 were private__?
+[left 38]
+image buses 1:1 w=480
+[right]
+big @sam2 The same $200,000, // to win the same contract
+list
+- (x@brb) @brb Bribery: __@brb2* still broken__
+- (v@acb) @acb Accounting: __@acb2* not covered__, // because it is __@acb3 not an issuer__
+--- @buy
+# What if __@ti2 the buyer__ were private?
 [left 48]
-table Paid to | Could they say no?
-- @a1 Customs official | Yes, to a lower duty
-- @a2 Minister | Yes, to the contract
-- @a3 Procurement officer | Yes, to the bid
-- (hl@a4) @a4 Clerk | No
+doc Kodiak Corp.'s ledger ;; April
+- Bus parts | $91,000
+- Rent | 12,000
+- @mk __@mk2=yellow Marketing__ | 30,000
 [right]
-answers
-- @x1 A $5,000 payment to a customs... ;; Buys special treatment
-- @x2 A $20,000 consulting fee... ;; Panda knows where it goes
-- @x3 A vacation for the... ;; Anything of value counts
-- @ok A $40 payment to a clerk... ;; Speeds up a routine step
+cap @pri It really went to // __@pri2 a private buyer__
+list
+- (v@brc) @brc Bribery: __@brc2 no official__
+- (x@acc) @acc Accounting: __@acc2* a false entry__
+--- @all
+# Ask about __@ti3 each part by itself__
+table What Kodiak Corp. pays | Bribery part | Accounting part
+- @l1 $200,000 to win the contract | @l1b ((@l1b=black Broken)) | @l1a ((@l1a+0.4=black Broken))
+- @l2 The same, but it is private | ((@l2b=black Broken)) | Not covered
+- @l3 $30,000 to a private buyer, // as marketing | Not covered | ((@l3a=black Broken))
+- @l4 $40 to the clerk, // as __@l4x=yellow office supplies__ | @l4b __@l4b+0.1* Allowed__ | @l4a __@l4a+0.1=yellow* Broken__
 ```
 
-[a1] The customs official can decide on a lower duty, [x1] so that $5,000 buys special treatment. It's a bribe. [a2] The minister picks who gets the contract. [x2] The money goes through a consultant first, but Panda knows where it's going to end up. [a3] The procurement officer is judging Panda's bid, [x3] and a vacation is something of value, just like cash. [a4] That leaves the clerk. The application is routine, and all that the $40 does is get it processed on time. [ok] That's a facilitating payment. If you picked it because it was the smallest, be careful. It's allowed because of what it was for, not because of the amount.
+The exam changes one fact, and asks again. First, say that Kodiak is [ti1] a private company. [sam2] It makes the same payment, to win the same contract. [brb] It's [brb2] still a bribe, because that part covers every U.S. company. [acb] But the accounting part [acb2] doesn't cover it, because [acb3] it isn't an issuer. [buy] Now Kodiak's an issuer again, but [ti2] the buyer is private. [pri] It pays $30,000 to [pri2] somebody who buys for a private bus line, [mk] and calls it [mk2] marketing. [brc] There's [brc2] no foreign official, so the bribery part is out. [acc] But it wasn't marketing, so the books are [acc2] false. [all] Do you see how it works? Look at [ti3] each part by itself. [l1] The first payment broke [l1b] both [l1a] of them. [l2] The private company broke only [l2b] the first, [l3] and the payment to the private buyer broke only [l3a] the second. [l4] And here's the last one. It's the $40 to the clerk, booked as [l4x] office supplies. [l4b] Paying it was fine. [l4a] But the books are still wrong, because even $40 has to go in as what it was.
+
+## The whole thing on one screen (recap)
+
+```screen
+# Before you decide about a payment
+recap
+- @r1 :globe: The bribery part | __@r1+0.5* Every U.S. company__
+- @r2 :landmark: The accounting part | __@r2+0.5* Only issuers__
+- @r3 :hand-coins: A bribe | Something of value, __@z3* to an official__, // __@z3b* for business or special treatment__
+- @r4 :phone: A go-between, or a promise | __@z4* Still counts__
+- @r5 :stamp: A facilitating payment | __@z5* A routine step__ they have to take
+- @r6 :book-open-text: In the books | __@z6* What it really was__
+```
+
+Here's the whole thing. [r1] The bribery part covers every U.S. company, [r2] and the accounting part covers only issuers. [r3] A bribe is something of value, [z3] to a foreign official, [z3b] for business, or for special treatment. [r4] Using a go-between, or only making a promise, [z4] still counts. [r5] A small payment is allowed only if it speeds up [z5] a routine step. [r6] And whatever it was, an issuer has to write down [z6] what it really was.
 
 ## Where to go next (outro)
 
-So for any payment, ask what it was for, and then ask what the books say. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a list of payments to sort. [next] In the next video, three friends open a shop, and one of them signs for something that nobody else agreed to. [date] See you there.
+So when you see a payment in another country, ask what it was for, and then ask what the books say. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a list of payments to sort. [next] In the next video, we'll look at partners, and at how one of them can sign for all the others. [date] See you there.

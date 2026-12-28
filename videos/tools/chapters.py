@@ -19,11 +19,12 @@ from pathlib import Path
 import soundfile as sf
 import numpy as np
 VIDEOS = Path(__file__).resolve().parent.parent; REPO = VIDEOS.parent; OUT = VIDEOS / "build/chapters"
+DRAWINGS = "packages/core/src/drawing"  # the code that draws what is on the slides, which the book shares
 sys.path[:0] = [str(VIDEOS), str(VIDEOS / "tools")]
 import narrate, voices
 NARRATION = Path(os.environ.get("NARRATION") or REPO.parent / "narration")
 FPS, RATE = 30, narrate.RATE
-JOINED = 1  # raise this when a change here makes every chapter's video different
+JOINED = 2  # raise this when a change here makes every chapter's video different
 MADE, ARRIVING = "videos.json", "arriving-"  # what each release's videos were made from; a file's name until it replaces the old one
 NAMES = {"far": "Financial Accounting and Reporting", "aud": "Auditing and Attestation", "reg": "Regulation",
          "bar": "Business Analysis and Reporting", "isc": "Information Systems and Controls", "tcp": "Tax Compliance and Planning"}
@@ -79,16 +80,29 @@ def questions():
     return found
 
 
+def pictured(script):
+    """The names of the pictures on a script's slides, whether they are in its own folder or in videos/pictures."""
+    return {name.split()[0] for found in re.findall(r"!\[([^\]]+)\]|^(?:\s*- )?image (?:@\S+ )?([\w-]+)|\b(?:name|picture)=\"([\w-]+)\"|\bcut=([\w-]+)", script, re.M) for name in found if name}
+
+
+def tracked():
+    """Git's hash of each file that a video may be made from, by its path."""
+    return {line.split("\t")[1]: line.split()[2] for line in read("git", "-C", REPO, "ls-tree", "-r", "HEAD", "videos", DRAWINGS, "apps/web/static/img").splitlines()}
+
+
 def fingerprint(chapter, blobs, asked):
-    """A hash of everything a chapter's video is made from: the scripts, captions, and pictures, the words' recordings, the questions, and the kit.
+    """A hash of everything a chapter's video is made from: the scripts, captions, pictures, and logos, the words' recordings, the questions, the kit, and the drawings.
     narrate.py is left out, since what it decides, the times, shows in the captions it writes."""
     section, parts = chapter["section"], [JOINED, chapter["next"] and [chapter["next"]["number"], chapter["next"]["title"]]]
-    parts += [blobs[p] for p in sorted(blobs) if p.startswith("videos/kit/") or p in ("videos/build.mjs", "videos/render.mjs")]
+    parts += [blobs[p] for p in sorted(blobs) if p.startswith("videos/kit/") or p in ("videos/build.mjs", "videos/render.mjs") or (p.startswith(f"{DRAWINGS}/") and not p.endswith(".test.ts"))]
     for v in chapter["videos"]:
         folder = f"videos/{section}/{v['folder']}"; script = (REPO / folder / "script.md").read_text()
         meta = dict(re.findall(r"^(\w+): *(.*)$", script.split("---\n")[1], re.M))
+        shown = set(re.findall(r"\{([a-z][\w-]*)\}", script)) | set(re.findall(r"[a-z][\w-]*", " ".join(re.findall(r"^logo (.*)$", script, re.M))))  # the logos on its slides
         parts.append({k: v[k] for k in sorted(v) if k not in ("minutes", "visual", "type")})
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith(folder + "/")]
+        parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith("videos/logos/") and Path(p).stem in shown]
+        parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith("videos/pictures/") and Path(p).stem in pictured(script)]  # the shared pictures on them
         parts += [asked.get(id) for id in re.split(r",\s*", meta.get("question") or v.get("question") or "")]
         parts += [blobs[p] for p in sorted(blobs) if p.endswith(f"/bear-{meta.get('bear')}.webp")]
         parts.append([file.stem for file, _ in voices.spoken(REPO / folder)])
@@ -103,7 +117,7 @@ def unvoiced(chapter, recorded):
 def undrawn(chapter):
     """How many pictures the videos still show a marked place for."""
     folders = [VIDEOS / chapter["section"] / v["folder"] for v in chapter["videos"]]
-    return sum(not any(p.stem == name for p in f.iterdir()) for f in folders for name in re.findall(r"^(?:\s*- )?(?:@\S+ )?image (?:@\S+ )?(?:\w=\S+ )*([\w-]+)", (f / "script.md").read_text(), re.M))
+    return sum(not any(p.stem == name for d in (f, VIDEOS / "pictures") for p in d.iterdir()) for f in folders for name in re.findall(r"^(?:\s*- )?(?:@\S+ )?image (?:@\S+ )?(?:\w=\S+ )*([\w-]+)", (f / "script.md").read_text(), re.M))
 
 
 # ------------------------------------------------------------------ GitHub
@@ -141,7 +155,7 @@ def tell(name, value):
 
 def plan(names, force):
     recorded = set(read("git", "-C", NARRATION, "ls-tree", "-r", "--name-only", "HEAD").splitlines())
-    blobs = {line.split("\t")[1]: line.split()[2] for line in read("git", "-C", REPO, "ls-tree", "-r", "HEAD", "videos", "apps/web/static/img").splitlines()}
+    blobs = tracked()
     asked, todo, waiting, have = questions(), [], [], {}
     for c in chosen(names):
         if missing := unvoiced(c, recorded): waiting.append((c, missing)); continue
@@ -181,7 +195,7 @@ def make(chapter, draft):
         run("node", VIDEOS / "render.mjs", name, piece, "--to", f"{length / FPS - 0.001:.4f}")
         audio, rate = sf.read(build / "narration.wav", dtype="float32", always_2d=True); assert rate == RATE
         audio = audio[: length * RATE // FPS]; sound.append(np.pad(audio, ((0, length * RATE // FPS - len(audio)), (0, 0))))
-        begins = frames / FPS; marks.append((begins, f"{v['number']} {v['title']}")); pieces.append((piece, length / FPS))
+        begins = frames / FPS; marks.append((begins, v["title"])); pieces.append((piece, length / FPS))
         words += [(a + begins, min(b, length / FPS) + begins, text) for a, b, text in captions((build if draft else folder) / "captions.srt") if a < length / FPS]
         frames += length
     srt = out.with_suffix(".srt"); srt.write_text("\n".join(f"{i}\n{narrate.stamp(a)} --> {narrate.stamp(b)}\n{t}\n" for i, (a, b, t) in enumerate(words, 1)))

@@ -3,193 +3,345 @@ number: 16.1
 title: Forms 10-K, 10-Q, // and 8-K
 subtitle: What a public company files, and when
 bear: checklist
+voice: Rob
+spoken: shine
 links: Public Company Reporting: the chapter, practice questions, and a simulation
 ---
 
-## News that cannot wait (hook)
+## Three forms for investors (hook)
 
 ```screen
-# Grizzly Inc. fires its auditor
-timeline 6..12 pad=200
-- @fired 7.7 ^ August ;; Fires its auditor
-- @next 10.3 November ;; Next regular report
-- @wait span green 7.7..10.3
-big @q Can the news wait until November?
+# A public company __@ti1 keeps investors informed__
+[left 38]
+image three-folders 1:1 w=480
+[right]
+list plain
+- @k __@k1 Form 10-K__ // Once a year
+- @q __@q1 Form 10-Q__ // After a quarter
+- @e __@e1* Form 8-K__ // When something big happens
+--- @bh
+# Some news __@ti2* cannot wait__ for a report
+logo berkshire-hathaway
+timeline 0..4 pad=170
+- @b0 0 Sunday ;; __@b0b The board votes__
+- @b1 1 Monday ;; 1
+- @b2 2 Tuesday ;; 2
+- @b3 3 Wednesday ;; 3
+- @b4 4 Thursday ;; __@b4b* 4: 8-K filed__
+text @bh1 A new chief executive, from January 1, 2026
+small Berkshire Hathaway, Form 8-K filed May 8, 2025, Item 5.02
 ```
 
-It's a Thursday in late August, [fired] and Grizzly Inc. fires its auditor. Grizzly is a public company, so investors will want to know. [next] But its next regular report isn't due until November. [q] So can the news wait until then? [wait] That's more than two months. It can't. Grizzly has less than a week. [title] In this video, you'll learn the three forms that a public company files, what goes in each one, and how long it has to file it.
+A public company has to [ti1] keep its investors informed, and it does that with three forms. [k] There's [k1] the 10-K, once a year. [q] There's [q1] the 10-Q, after a quarter. [e] And there's [e1] the 8-K, for when something big happens. [bh] Some news [ti2] can't wait. In May 2025, Berkshire Hathaway chose [bh1] a new chief executive, to take over from Warren Buffett. [b0] The board [b0b] voted on a Sunday. [b1] Monday, [b2] Tuesday, [b3] Wednesday. [b4] And on Thursday, the fourth business day, it [b4b] filed an 8-K. [title] In this video, we'll look at [forms] who makes the rules, and at [size deadlines] how a company's size decides its deadlines. Then we'll open [annual] the 10-K, [quarterly] the 10-Q, [interim beans] and a quarter's numbers. And at the end, we'll count [current] those four days.
 
-## Two rule makers, three forms (forms)
+## Who makes the rules (forms)
 
 ```screen
-# Two groups write the rules
-buckets
-- @fasb FASB ;; How to do the accounting
-  - @f1 Revenue, leases, EPS, and so on
-- @sec SEC ;; What to report, and when
-  - @s1 **Regulation S-X**: the financial statements
-  - @s2 **Regulation S-K**: everything else in the filing
---- @year
-# One year of filings
+# Grizzly Inc. is __@ti1 a public company__
+[left 44]
+image roastery 3:2 w=620
+[right]
+list plain
+- @g1 It __@g1b roasts coffee__
+- @g2 Anybody can // __@g2b buy its shares__
+- @g3 So it has to // __@g3b* file reports with the SEC__
+--- @two
+# __@ti2 Two groups__ write the rules
+buckets h=190
+- @fa ![law-books] FASB: how to // __@fa1* do the accounting__
+  - @fa2 Financial Accounting // Standards Board
+- @se ![government] SEC: what to report, // __@se1* and when__
+  - @sx __@sx1 Regulation S-X__: the statements
+  - @sk __@sk1 Regulation S-K__: everything else
+--- @yr
+# One year __@ti3 of filings__
 timeline 0..12 pad=150
-- @k 2.5 10-K ;; Last year
-- @q1 4.35 10-Q ;; Quarter 1
-- @q2 7.3 10-Q ;; Quarter 2
-- @q3 10.3 10-Q ;; Quarter 3
-- @e 7.7 ^ 8-K ;; Fires its auditor
-text @no4 There is no 10-Q for the fourth quarter. The 10-K covers it.
+- @y0 0 January 1
+- @y1 2.5 10-K ;; Last year
+- @y2 4.35 10-Q ;; Quarter 1
+- @y3 7.3 10-Q ;; Quarter 2
+- @y4 10.3 10-Q ;; Quarter 3
+- @y6 8.6 ^ 8-K ;; Big news
+- @y0 12 December 31
+text @y5 The 10-K covers the fourth quarter, so it has __@y5b=yellow* no 10-Q__
 ```
 
-First, who makes these rules? [fasb] The accounting rules come from the FASB. [f1] The SEC has the legal power to set them for public companies, but it has long relied on the FASB to do it. [sec] What the SEC does set is what companies report to investors, and when. [s1] Regulation S-X covers the financial statements. [s2] Regulation S-K covers the rest, like the description of the business and the risks it faces. [year] Now look at one year for Grizzly. Its fiscal year ends on December 31. [k] In March, it files a 10-K. That's the annual report, and it covers all of last year. [q1] Then it files a 10-Q after the first quarter, [q2] after the second, [q3] and after the third. [no4] But not after the fourth. The next 10-K covers that one. [e] And whenever something big happens in between, it files an 8-K.
+Let's follow one company. Grizzly Inc. [g1] [g1b] roasts coffee, and it's [ti1] a public company. [g2] Anybody can [g2b] buy its shares, [g3] so it has to [g3b] file reports with the SEC. [two] Who writes the rules? [ti2] Two groups. [fa] The FASB decides how to [fa1] do the accounting. [fa2] The SEC has the legal power to set those rules, too, but it relies on the FASB. [se] What the SEC does decide is what companies report, [se1] and when. [sx] [sx1] Regulation S-X covers the financial statements, [sk] and [sk1] Regulation S-K covers everything else, such as the description of the business and its risks. [yr] Now look at [ti3] one year. [y0] Grizzly's fiscal year ends on December 31. [y1] In March, it files a 10-K for last year. [y2] Then it files a 10-Q after the first quarter, [y3] the second, [y4] and the third. [y5] The fourth quarter has [y5b] no 10-Q, because the next 10-K covers it. [y6] And if something big happens, there's an 8-K, on any day of the year.
 
-## The 10-K (annual)
-
-```screen
-# The 10-K gives the whole picture
-doc Form 10-K ;; Grizzly Inc., Year 2
-- @biz Business, risk factors, and cybersecurity
-- (hl@hl) @i7 Item 7. MD&A | @i7b Management's own story
-- (hl@hl) @i7a Item 7A. Market risk | @i7c Interest rates, currencies, prices
-- (hl@hl) @i8 Item 8. Financial statements | @i8b Audited, with notes
-- @ic Management's report on internal control
---- @sort
-# Name the item before I do
-table What it says | Where it goes
-- @p1 Why sales fell this year | @a1! **Item 7**, MD&A
-- @p2 The auditor's opinion | @a2! **Item 8**, financial statements
-- @p3 What a rise in interest rates // would cost Grizzly | @a3! **Item 7A**, market risk
-- @p4 A trend that could // use up its cash | @a4! **Item 7**, MD&A
-```
-
-Start with the 10-K, because it's the most complete. [biz] It describes the business, its risks, and how it manages threats like hackers. [ic] It has a report from management on the company's internal control. [hl] But for FAR, know these three items. [i7] Item 7 is management's discussion and analysis, or MD&A. It's the story behind the numbers, [i7b] in management's own words: how the year went, and whether there's enough cash for what's ahead. [i7a] Item {7A|7 A} is about market risk. What happens to Grizzly [i7c] if interest rates, exchange rates, or prices move against it? [i8] And Item 8 is the financial statements, with their notes and the auditor's report. [i8b] These are audited. [sort] Let's see if they stick. I'll describe something, and you name the item. [p1] An explanation of why sales fell this year. [pause 1.5] [a1] Item 7. Explaining is management's job. [p2] The auditor's opinion. [pause 1.5] [a2] Item 8, right beside the statements. [p3] What a rise in interest rates would cost Grizzly. [pause 1.5] [a3] Item {7A|7 A}. [p4] And a trend that could use up its cash. [pause 1.5] [a4] That's Item 7 again. Trends, uncertainties, and liquidity all belong in MD&A.
-
-## What depends on size (size)
+## How big is the company? (size)
 
 ```screen
-# Smaller companies can give less
-table In the 10-K | Most companies | Smaller reporting // companies
-- @b Balance sheets | 2 years | 2 years
-- @o The other statements | @o1 3 years | @o2 **2 years**
-- @m Item 7A, market risk | Yes | @m2 **May omit it**
---- @control
-# Two reports on internal control
+# Size means __@ti1* public float__
+buckets h=190
+- @f1 ![shareholders] Grizzly Inc.'s stock // held by outsiders
+  - @fn The SEC's word: __@fn1 nonaffiliates__
+  - @f1b __@f1c* $500 million__
+- @f2 ![board] Held by its officers // and directors
+  - @f2b __@f2c=yellow $100 million__, not counted
+text @f3 Measured on the last business day of __@f3b the second quarter__
+--- @th
+# That float gives you __@ti2 the category__
+timeline 0..10 pad=0
+- @c1 span gray 0..3 Non-accelerated
+- @c2 span green 3..7 Accelerated
+- @c3 span dark 7..10 Large accelerated
+- @c1b 3 __@c1c $75 million__
+- @c3b 7 __@c3c $700 million__
+- @c4 5.8 ^ __@c4b* Grizzly Inc.__ ;; $500 million
+--- @ex
+# But look at __@ti3=yellow the revenue__, too
+fork
+- @x1 Is its revenue __@x1b under $100 million__? | @x1n No > Go by the float
+- @x2 Is its float __@x2b under $700 million__? | @x2n No > Go by the float
+- @x3 (end) Non-accelerated, __@x3b* even above $75 million__
+--- @sm
+# Two ways to be __@ti4 a smaller reporting company__
 buckets
-- @control Management's report
-  - @c1 Every company, after its first 10-K
-- @att The auditor's attestation
-  - @c2 Only accelerated and large accelerated filers
+- @m1 One way
+  - @m1 Revenue under __@m1b $100 million__
+  - @m1c and a float under __@m1d $700 million__
+- @m2 The other way
+  - @m2 A float under __@m2b $250 million__
+text @m3 It is allowed to __@m3b* report less__
 ```
 
-How many years go in a 10-K? [b] Two for the balance sheet. [o] For the other statements, [o1] generally three. [o2] But a smaller reporting company gives two years of everything. [m] It can also [m2] leave out Item {7A|7 A} altogether. It can't leave out MD&A or the statements. [control] There's one more size rule, and it's about internal control. Management has to report on it [c1] in every 10-K after the company's first. [att] The auditor's own report on it is called an attestation, [c2] and only the bigger companies need that: accelerated and large accelerated filers. We'll get to what those are in a minute.
+A lot depends on how big the company is. For the SEC, size means [ti1] public float. That's the market value of the common stock that [f1] outsiders hold. [fn] The SEC calls them [fn1] nonaffiliates. For Grizzly, it's [f1b] [f1c] $500 million. [f2] The officers and directors own another [f2b] [f2c] $100 million, and that doesn't count. [f3] You measure it once a year, at the end of [f3b] the second quarter. [th] The float gives you [ti2] the category. [c1] [c1b] Below [c1c] $75 million, a company is a non-accelerated filer. [c2] From there, it's accelerated. [c3] [c3b] And at [c3c] $700 million, it's a large accelerated filer. [c4] So [c4b] Grizzly, with $500 million, is an accelerated filer. [ex] The exam may give you [ti3] the revenue, too, and there's a reason. [x1] Is it [x1b] under $100 million? [x1n] If not, go by the float. [x2] And is the float [x2b] under $700 million? [x2n] [x3] If both are true, the company is a non-accelerated filer, [x3b] even if its float is above $75 million. [sm] That same test makes it [ti4] a smaller reporting company. [m1] So that's one way: revenue under [m1b] $100 million, [m1c] and a float under [m1d] $700 million. [m2] The other way is a float under [m2b] $250 million, with any revenue. [m3] Either way, it's allowed to [m3b] report less.
 
-## The 10-Q (quarterly)
+## How long they have (deadlines)
 
 ```screen
-# The 10-Q is a shorter version
-table | 10-K, Part II | 10-Q, Part I
-- @r1 Financial statements | Item 8 | @t1 **Item 1**
-- @r2 MD&A | Item 7 | @t2 **Item 2**
-- @r3 Market risk | Item 7A | @t3 **Item 3**
-- @r4 The auditor's work | Audit | @t4 ==@rev Review==
---- @periods
-# What a third-quarter 10-Q compares
+# __@ti1 The biggest companies__ get the least time
+columns h=430 max=90
+- (legend) gray Days to file the 10-K, after the year ends
+- @d1 Large accelerated | ((@d1b 60))
+- @d2 Accelerated | ((@d2b=black 75))
+- @d3 Non-accelerated | ((@d3b=black 90))
+--- @tb
+# The 10-Q has __@ti2 its own days__
+table Filer | 10-K | 10-Q
+- @t1 Large accelerated | 60 days | ((@t1b=black 40 days))
+- @t2 __@t4=arrow Accelerated__ | ((@t4b* 75 days)) | ((@t2b* 40 days))
+- @t3 Non-accelerated | 90 days | ((@t3b=black 45 days))
+--- @ap
+# Apple used __@ti3 38 of its 60 days__
+logo apple
+stack max=60 After its fiscal year ended on __@a0 September 26, 2026__
+- @a1 green 38 __@a1b* 38 days__ ;; Filed on November 3
+- @a2 gray 22 __@a2b 22 days__ ;; Not used
+text @a3 Its public float: about __@a3b $3.6 trillion__
+small Apple, Form 10-K for the fiscal year ended September 26, 2026
+```
+
+[ti1] The biggest companies get the least time, because they have the most people to do the work. After the year ends, [d1] a large accelerated filer has [d1b] 60 days for its 10-K. [d2] An accelerated filer has [d2b] 75, [d3] and a non-accelerated filer has [d3b] 90. [tb] The 10-Q has [ti2] its own days, counted from the end of the quarter. [t1] It's [t1b] 40 for a large accelerated filer, [t2] [t2b] 40 for an accelerated filer, too, [t3] and [t3b] 45 for the rest. [t4] So Grizzly has [t4b] 75 days, and then 40. [ap] Here's a real one. Apple's float was [a3] about [a3b] $3.6 trillion, far above the line. Its fiscal year ended on [a0] September 26, 2026. [a1] It filed its 10-K [a1b] 38 days later. [a2] [a2b] It could have waited until [ti3] day 60.
+
+## The 10-K: the whole year (annual)
+
+```screen
+# The 10-K gives __@ti1 the whole picture__
+[left 38]
+image report 1:1 w=460
+[right]
+list plain
+- @n1 The business, and __@n1b its risks__
+- @n2 How it handles // __@n2b cybersecurity risk__
+- @n3 Its __@n3b internal control__
+--- @it
+# For FAR, know __@ti2* these three items__
+cards h=250
+- @i7 ![megaphone] __@i7b Item 7__ ;; Management's // discussion and // analysis (MD&A)
+- @i7a ![beans] __@i7c Item 7A__ ;; Market risk
+- @i8 ![audit] __@i8b Item 8__ ;; The audited // statements // and notes
+--- @so
+# Now sort __@ti3 three examples__
+table In Grizzly Inc.'s 10-K | Where it goes
+- @s1 Why sales fell this year | @s1a __@s1b Item 7__, MD&A
+- @s2 What a jump in the price of beans // would cost | @s2a __@s2b Item 7A__, market risk
+- @s4 A trend that could use up its cash | @s4a __@s4b Item 7__, MD&A
+--- @yr
+# How many __@ti4 years__ does it show?
+table | Most companies | Smaller reporting // companies
+- @r1 Balance sheets | __@r1b 2 years__ | 2 years
+- @r2 The other statements | __@r2b* 3 years__ | @r3 __@r3b* 2 years__
+- @r4 Item 7A, market risk | Yes | __@r4b=yellow May leave it out__
+--- @ic
+# Two reports on __@ti5 internal control__
+cards h=290
+- @c1 ![signs-report] Management's report ;; __@c1b Every company__, // after its first 10-K
+- @c2 ![audit] The auditor's attestation ;; Only __@c2b* accelerated and // large accelerated filers__
+small @c3 Emerging growth companies are exempt from the attestation
+```
+
+The 10-K covers the year, and it gives [ti1] the whole picture. [n1] It describes the business and [n1b] its risks, [n2] how the company handles [n2b] cybersecurity risk, [n3] and its [n3b] internal control. [it] For FAR, know [ti2] three items. [i7] [i7b] Item 7 is management's discussion and analysis, or MD&A. It's the story behind the numbers, in management's own words. [i7a] [i7c] Item {7A|7 A} is market risk: what happens if interest rates, currencies, or prices move? For Grizzly, that's the price of beans. [i8] And [i8b] Item 8 has the statements, the notes, and the auditor's report. [so] Let's sort [ti3] three examples. [s1] Why did sales fall? [s1a] Explaining is management's job, so it's [s1b] Item 7. [s2] What would a jump in the price of beans cost? [s2a] That's market risk, [s2b] Item {7A|7 A}. [s4] And a trend that could use up its cash? [s4a] That's [s4b] Item 7 again, because liquidity belongs there. [yr] How many [ti4] years does it show? [r1] The balance sheet has [r1b] two. [r2] The other statements generally have [r2b] three, [r3] or only [r3b] two for a smaller reporting company. [r4] That company may also [r4b] leave out Item {7A|7 A}. [ic] There can be two reports on [ti5] internal control. [c1] Management writes one in [c1b] every 10-K after the company's first. [c2] The auditor's own opinion is called an attestation. In general, only [c2b] accelerated and large accelerated filers need it, so Grizzly does. [c3] Emerging growth companies are exempt.
+
+## The 10-Q: one quarter (quarterly)
+
+```screen
+# The 10-Q is __@ti1 a shorter version__
+[left 38]
+image thick-thin 1:1 w=460
+[right]
+table | 10-K | 10-Q
+- @r1 Statements | Item 8 | @t1 __@t1b* Item 1__
+- @r2 MD&A | Item 7 | @t2 __@t2b* Item 2__
+- @r3 Market risk | Item 7A | @t3 __@t3b* Item 3__
+small @r2 MD&A: management's discussion // and analysis. In the 10-Q, these are in Part I
+--- @rv
+# It is __@ti2* reviewed__, not audited
+[left 38]
+image review-talk 1:1 w=480
+[right]
+list plain
+- @v1 The auditor __@v1b asks questions__, // and compares numbers
+- @v2 That is __@v2b less work__ than an audit
+- @v3 So its statements are __@v3b=yellow* unaudited__
+--- @pr
+# The third quarter: __@ti3 which periods__?
 timeline 0..21 pad=150
-- @bs1 12 December 31, // Year 1
-- @bs1 21 September 30, // Year 2
-- @is1 span row=1 green 18..21 Quarter
-- @is2 span row=2 gray 12..21 Year to date
-- @py span row=1 green 6..9 Quarter
-- @py+0.4 span row=2 gray 0..9 Year to date
+- @p0 12 December 31, // Year 1
+- @p0 21 September 30, // Year 2
+- @p1 span row=1 green 18..21 Quarter
+- @p2 span row=2 gray 12..21 Year to date
+- @p3 span row=1 green 6..9 Quarter
+- @p3+0.4 span row=2 gray 0..9 Year to date
 table tight
-- @is1 Income statement | Quarter and year to date, against last year's
-- @cf Cash flows | Year to date, against last year's
-- @bs1 Balance sheet | September 30, against ==@bshl the last year-end==
+- @p4 Income statement | __@p4b Quarter and year to date__, against last year
+- @p5 Cash flows | __@p5b Year to date__, against last year
+--- @bs
+# The balance sheet goes back __@ti4* to December 31__
+timeline 0..21 pad=150
+- @b1 21 September 30, // Year 2 ;; __@b1b This quarter__
+- @b3 12 December 31, // Year 1 ;; __@b3b* Last audited__
+- @b2 9 ^ September 30, // Year 1 ;; __@b2b=yellow Only if seasonal__
 ```
 
-The 10-Q is a shorter version of the same thing. [r1] The statements come first here, [t1] so they're Item 1. They're condensed. [r2] MD&A is Item 2, [t2] and it covers what's changed since the last annual report. [r3] Market risk is Item 3. [t3] [r4] And the auditor does less work. [t4] A 10-Q isn't audited. [rev] It's reviewed. So if an answer says that a 10-Q is audited, cross it out. [periods] Now, what does a 10-Q compare? Take Grizzly's third quarter. [is1] The income statement shows the quarter, [is2] and the nine months to date. [py] Beside them, it shows the same periods last year. [cf] The cash flow statement shows only the nine months. [bs1] But the balance sheet is different. You'd expect last September. It's compared with [bshl] December 31, the end of last year, because that's the last one that was audited.
+The 10-Q is [ti1] a shorter version of the same thing, for the first three quarters. [r1] Here, the statements come first, and they're condensed. [t1] That's [t1b] Item 1. [r2] MD&A is [t2] [t2b] Item 2, and it covers what has changed. [r3] Market risk is [t3] [t3b] Item 3. [rv] And the auditor's work is different. A 10-Q is [ti2] reviewed. [v1] The auditor [v1b] asks questions, and compares the numbers. [v2] That's [v2b] a lot less work than an audit, [v3] so the statements are still [v3b] unaudited. [pr] Now, [ti3] which periods does it show? Take the third quarter. [p0] It ends on September 30. [p1] There's the quarter itself, [p2] and the nine months to date. [p3] Beside them are the same periods of last year. [p4] The income statement shows [p4b] both. [p5] The cash flows are only for [p5b] the nine months. [bs] The balance sheet is the one to watch. [b1] It shows [b1b] September 30 of this year. [b2] You'd expect last September beside it, but that's [b2b] only for a seasonal business. [b3] It goes back [ti4] to December 31, because that's [b3b] the last one that was audited.
 
-## How long do they have? (deadlines)
+## A quarter is part of a year (interim)
 
 ```screen
-# Bigger companies file sooner
-table Filer | Public float | 10-K | 10-Q
-- @l Large accelerated | $700 million or more | @l1 60 days | @l2 40 days
-- (hl@us) @a Accelerated | $75 million up to $700 million | @a1 75 days | @a2 40 days
-- @n Non-accelerated | Under $75 million | @n1 90 days | @n2 45 days
-note @float Public float ;; The market value of the common shares that outsiders hold, at the end of the second quarter
---- @rev
-# Low revenue can change the category
-flow
-- @rev1 Is revenue under $100 million? | @rev1+1 No > Go by the float
-- @rev3 Is the float under $700 million? | @rev3+1 No > Go by the float
-- @rev2 (end) Non-accelerated, even above $75 million
-text @src Smaller reporting company: this same revenue test, // or a float under $250 million
+# A quarter is __@ti1* one part of the year__
+stack max=12 Property tax for the year: $12,000
+- @q1 green 3 __@q1b* $3,000__ ;; Quarter 1
+- @q2 gray 3 $3,000 ;; Quarter 2
+- @q2+0.3 gray 3 $3,000 ;; Quarter 3
+- @q2+0.6 gray 3 $3,000 ;; Quarter 4
+text @q3 One bill, but it __@q3b helps all four quarters__
+--- @tx
+# Income tax uses __@ti2 the rate for the whole year__
+table | Quarter 1 | Quarter 2
+- @t1 Income before tax, to date | $200,000 | @t5 $500,000
+- @t2 Best estimate of the year's rate | ((@t2b=black 30%)) | @t6 ((@t6b=black 28%))
+- @t3 Tax to date | $60,000 | @t7 $140,000
+- @t8 Already recorded | - | (60,000)
+- @t4 (double) Tax for the quarter | ((@t4b $60,000)) | @t9 ((@t9b* $80,000))
 ```
 
-How long do they have? It depends on size, and [float] size means public float. That's the market value of the common shares in the hands of outsiders, so leave out what the officers and directors own. [l] With $700 million or more, you're a large accelerated filer. [a] From $75 million up to there, accelerated. [n] Below that, non-accelerated. Now the days, counted from the end of the period. [l1] For the 10-K, it's 60, [a1] 75, [n1] and 90. The biggest companies get the least time, because they have the most resources to do the work. [l2] For the 10-Q, it's 40, [a2] 40, [n2] and 45. [us] Grizzly has a float of $500 million, so it's accelerated: 75 days, and then 40. [rev] One exception. [rev1] If annual revenue is below $100 million, [rev3] and the float is below $700 million, [rev2] the company is a non-accelerated filer, even if its float is over $75 million. So when a question gives you revenue, it's there for a reason. [src] That same test also makes it a smaller reporting company. The other way to be one is a float under $250 million.
+A quarter isn't treated as a little year of its own. It's [ti1] one part of the year. So say that Grizzly gets one property tax bill for the year. [q3] It [q3b] helps all four quarters, [q1] so the first one may take only [q1b] a quarter of it, [q2] and the others take the rest. [tx] Income tax works like that, too. Use [ti2] the best estimate of the rate for the whole year. [t1] [t2] In the first quarter, that's [t2b] 30%, [t3] [t4] so the tax is [t4b] $60,000. [t5] By the end of the second, income to date is $500,000, [t6] and the estimate is now [t6b] 28%. [t7] That makes $140,000 of tax to date. [t8] Take off what's already recorded, [t9] and the second quarter gets [t9b] $80,000.
 
-## The 8-K (current)
+## Inventory in the middle of a year (beans)
 
 ```screen
-# An 8-K is for events, not periods
-buckets
-- @yes File an 8-K
-  - @y1 A new auditor
-  - @y2 A big acquisition or a bankruptcy
-  - @y3 A director or top officer leaves
-  - @y4 Old statements cannot be relied on
-- @no Do not
-  - @n1 A regional manager is hired
-  - @n2 The stock price falls
-  - @n3 The quarter is reviewed
---- @clock
-# Four business days, and weekends do not count
+# The price of beans falls, __@ti3 then comes back__
+table Grizzly Inc.'s beans | March 31 | June 30
+- @n1 What they cost | $500,000 | $500,000
+- @n2 What they are worth | ((@n2b=black $450,000)) | @n3 ((@n3b=black $520,000))
+- @n4 (double) In net income | ((@n4b ($50,000))) | @n5 ((@n5b* $50,000))
+text @n6 The gain stops __@n6b=yellow* at the earlier loss__, not at $70,000
+--- @tm
+# Will it come back __@ti4 before year-end__?
+[left 38]
+image beans 1:1 w=480
+[right]
+list plain
+- @m1 A drop that is expected // to __@m1b reverse this year__
+- @m2 does __@m2b=yellow* not have to be recorded__
+--- @lf
+# Selling old beans, __@ti5 with LIFO__
+[left 38]
+image old-sacks 1:1 w=470
+[right]
+table 1,000 sacks | Each | In all
+- @l1 Old cost | $100 | $100,000
+- @l2 To replace | $160 | ((@l2b* $160,000))
+- @l3 Difference | $60 | ((@l3b=black $60,000))
+--- @je
+# The difference is __@ti6* a liability for now__
+journal Old beans sold, to be replaced this year
+- @j1 Dr __@j1b Cost of goods sold__ | 160,000
+- @j2 Cr __@j2b Inventory__ | 100,000
+- @j3 Cr __@j3b* Liability to replace the beans__ | 60,000
+```
+
+Now look at Grizzly's coffee beans. [n1] They cost $500,000. [n2] By March 31, the price has dropped, and they're worth [n2b] $450,000. Grizzly doesn't think that the price will come back this year, [n4] so the first quarter has [n4b] a loss of $50,000. [n3] By June 30, they're worth [n3b] $520,000. So the price [ti3] came back after all. [n5] The second quarter has a gain, but only [n5b] $50,000. [n6] It stops [n6b] at the earlier loss, because inventory never goes above its cost. [tm] What if Grizzly had expected it to come back [ti4] before the end of the year? [m1] A drop like that is [m1b] temporary, [m2] and it [m2b] doesn't have to be recorded at all. [lf] One more, if Grizzly uses [ti5] LIFO. In a busy quarter, it sells 1,000 sacks of very old beans. [l1] They cost only $100 each. [l2] Grizzly will replace them by December, and that will cost [l2b] $160 each. [l3] In all, the difference is [l3b] $60,000. [je] [j1] Debit [j1b] cost of goods sold at the new price, so that this quarter doesn't show a profit that the year won't have. [j2] Credit [j2b] inventory for the old cost. [j3] And [ti6] the difference is [j3b] a liability until the new beans arrive.
+
+## The 8-K: four business days (current)
+
+```screen
+# Events that __@ti1 need an 8-K__
+cards h=250
+- @e1 ![fires-auditor] __@e1b A new auditor__
+- @e2 ![handshake] __@e2b A big acquisition__
+- @e3 ![failed-store] __@e3b A bankruptcy__
+--- @e4
+# Three more __@ti6 that need one__
+cards h=250
+- @e4 ![leaving] __@e4b A director or // top officer changes__
+- @e5 ![torn-report] __@e5b Old statements // are wrong__
+- @e6 ![locked-files] __@e6b A serious // cyberattack__
+--- @no
+# And events that __@ti2=yellow do not__
+[left 38]
+image share-drop 1:1 w=440
+[right]
+list plain
+- @n1 __@n1b The stock price__ falls
+- @n2 A __@n2b regional manager__ is hired
+- @n3 The auditor finishes // __@n3b a routine review__
+--- @ck
+# Grizzly Inc. fires its auditor __@ti3 on a Thursday__
 timeline 0..6 pad=150
-- @clock 0 Thursday ;; Fires its auditor
-- @d1 1 Friday ;; 1
-- @we span gray 1.6..3.4 Weekend
-- @d2 4 Monday ;; 2
-- @d3 5 Tuesday ;; 3
-- @d4 6 Wednesday ;; **4: due**
-note @cyber A cyberattack is different ;; @cy2 The four days start when the company decides that it is material.
+- @k0 0 Thursday ;; __@k0b Fires its auditor__
+- @k1 1 Friday ;; 1
+- @kw span gray 1.6..3.4 Weekend
+- @k2 4 Monday ;; 2
+- @k3 5 Tuesday ;; 3
+- @k4 6 Wednesday ;; __@k4b* 4: the 8-K is due__
+--- @cy
+# After a cyberattack, __@ti4 a different start__
+cards h=230
+- @y1 ![servers] Finds the attack ;; __@y1b=yellow The clock is // not running__
+- @y2 ![board] Decides that // it is material ;; __@y2b* Now it starts__
+- @y3 ![typing] Files the 8-K ;; __@y3b 4 business days__ // later
+text @y4 It has to decide __@y4b without unreasonable delay__
+--- @st
+# An 8-K usually has __@ti5 no financial statements__
+[left 44]
+image handshake 3:2 w=600
+[right]
+big @a1 Except after a big acquisition
+list plain
+- @a2 The statements of // __@a2b the business it bought__
+- @a3 __@a3b* Pro forma__ numbers: // the two as if they were one
+small @a4 Both can come later, in an amended 8-K
 ```
 
-That leaves the 8-K, and Grizzly's auditor. An 8-K doesn't cover a period. It reports a material event, so investors don't have to wait. [yes] What counts? [y1] A change of auditor. [y2] A big acquisition, or a bankruptcy. [y3] A director or a top officer who leaves. [y4] Or finding out that statements it already issued can't be relied on. [no] What doesn't? [n1] Hiring a regional manager, [n2] a drop in the stock price, [n3] or the auditor's routine review of a quarter. [clock] The deadline is generally four business days after the event. Grizzly acted on a Thursday, [d1] so Friday is day one. [we] Skip the weekend. [d2] Monday, two. [d3] Tuesday, three. [d4] And on Wednesday, it's due. So no, the news can't wait until November. [cyber] There's one event with a different clock. When a company is hacked, it may not know right away how bad it is. [cy2] So the four days start when it decides that the attack is material, not when it finds it. But it can't put off deciding. It has to do that without unreasonable delay.
+The 8-K isn't about a period. It's about an event. So [ti1] what counts? [e1] [e1b] A new auditor. [e2] [e2b] A big acquisition, [e3] or [e3b] a bankruptcy. [e4] And there are [ti6] three more. [e4b] A director or a top officer leaves or joins. [e5] [e5b] Old statements turn out to be wrong, so nobody can rely on them. [e6] Or there's [e6b] a cyberattack, and it's material. [no] What [ti2] doesn't? [n1] A drop in [n1b] the stock price, [n2] hiring [n2b] a regional manager, [n3] or [n3b] a routine review by the auditor. [ck] The deadline is generally four business days. Say that Grizzly fires its auditor [k0] [ti3] on a Thursday, [k0b] and start counting on the next business day. [k1] Friday is one. [kw] Skip the weekend. [k2] Monday, two. [k3] Tuesday, three. [k4] And the 8-K is due [k4b] on Wednesday. [cy] A cyberattack has [ti4] a different start. [y1] When a company finds the attack, [y1b] the clock isn't running yet. [y2] It starts when the company [y2b] decides that the attack is material. [y3] The 8-K is due [y3b] four business days after that. [y4] But it can't put off the decision. It has to decide [y4b] without unreasonable delay. [st] And does an 8-K have [ti5] financial statements? Usually not. [a1] The exception is a big acquisition. [a2] Then investors get the statements of [a2b] the business it bought, [a3] and [a3b] pro forma numbers, which show the two as if they'd been one. [a4] Both can come later, in an amended 8-K.
 
-## The whole thing on one screen (recap)
+## Three forms, side by side (recap)
 
 ```screen
-# Three forms, side by side
-table Form | Covers | Auditor | Due
-- @r1 10-K | The year | Audit | 60, 75, or 90 days
-- @r2 10-Q | Each of the first // three quarters | Review | 40, 40, or 45 days
-- @r3 8-K | A material event | @r3b Usually no statements | @r3c 4 business days
+# What to remember
+recap
+- @r1 :book-open: Form 10-K | The year, __@r1b* audited__: 60, 75, or 90 days
+- @r2 :calendar-days: Form 10-Q | A quarter, __@r2b* reviewed__: 40 or 45 days
+- @r3 :zap: Form 8-K | An event: __@r3b* 4 business days__
+- @r4 :users: Public float | Only __@r4b* the outsiders' shares__
+- @r5 :scale: A 10-Q's balance sheet | Against __@r5b* the last year-end__
+- @r6 :coffee: Inventory in a quarter | A gain only __@r6b* up to the loss__
 ```
 
-Here are all three on one screen. [r1] The 10-K covers the year, it's audited, and it's due in 60, 75, or 90 days. [r2] The 10-Q covers each of the first three quarters, it's reviewed, and it's due in 40 or 45. [r3] And the 8-K covers a material event. [r3b] It usually has no financial statements, [r3c] and it's due in four business days.
-
-## Your turn (question)
-
-Now you try one from the book. Polar Co. is hit by ransomware. You'll see three dates, and only one of them starts the clock. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The clock starts on May 6
-timeline 0..71 pad=170
-- @t1 0 w=360 April 20 ;; Finds the attack
-- @t2 16 w=360 May 6 ;; Calls it material
-- @ok 22 ^ 8-K due ;; 4 business days later
-- @t3 71 June 30 ;; Quarter ends
-answers
-- @x1 Within four business days after April 20 ;; Discovery does not start the clock
-- @x2 In the 10-Q for the quarter ending June 30 ;; Investors cannot wait that long
-- @ok Within four business days after May 6
-- @x3 In the cybersecurity item of its next 10-K ;; That item describes how risk is managed
-```
-
-Put the three dates in a row. [t1] On April 20, Polar discovers the attack. [t2] On May 6, it decides that the attack is material. [t3] And on June 30, the quarter ends. A cyberattack goes on an 8-K, and the four days start when the company decides that it's material. [ok] So the 8-K is due four business days after May 6. Now the wrong answers. [x1] April 20 is when Polar found the attack, and it still had to work out how serious it was. [x2] The 10-Q would make investors wait for months. [x3] And the 10-K does have a cybersecurity item, but it describes how Polar manages that kind of risk in general. It isn't where a new attack gets reported.
+[r1] The 10-K covers the year, it's [r1b] audited, and it's due in 60, 75, or 90 days. [r2] The 10-Q covers a quarter, it's [r2b] reviewed, and it's due in 40 or 45. [r3] The 8-K covers an event, and it's due in [r3b] four business days. [r4] Public float counts only [r4b] the outsiders' shares. [r5] The balance sheet in a 10-Q goes back to [r5b] the last year-end. [r6] And if inventory recovers, the gain goes only [r6b] up to the loss.
 
 ## Where to go next (outro)
 
-Those are the three forms. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this topic. [next] In the next video, we'll take the one number that every public company has to put on its income statement: earnings per share. [date] See you there.
+So when a question gives you a date, ask two things: which form is it, and how big is the company? [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll take a number that every public company has to put on its income statement: earnings per share. [date] See you there.

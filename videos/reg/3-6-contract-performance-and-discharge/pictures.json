@@ -1,0 +1,7 @@
+{
+  "carousel": {"shape": "square", "shows": "A small old-fashioned round carousel with a green and white striped roof, brass poles, and four white wooden horses, its paint old and faded, on a round tile of grass."},
+  "nick": {"shape": "square", "heads": [[0.25, 0.03]], "bears": ["brown"], "shows": "A brown bear in a green work apron, with a pencil behind its ear, paints the golden mane of one white wooden carousel horse on a brass pole with a fine brush."},
+  "pipes": {"shape": "square", "shows": "A piece of a white house wall cut open, with three gray iron water pipes and a small green valve inside it, between wooden beams, on a tile. No water."},
+  "rowboat": {"shape": "square", "shows": "One small green wooden rowboat with two wooden oars, on a tile of calm blue water beside a short wooden dock."},
+  "burned-carousel": {"shape": "square", "shows": "What is left of a small round carousel after a fire: bent black metal poles, a few burned roof beams, and gray ash on a round tile. No flames, no smoke, and no horses."}
+}

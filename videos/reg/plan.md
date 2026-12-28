@@ -271,6 +271,44 @@ Real case for 14.2: Two cases that set the line. Wisconsin v. Wrigley, 1992: rep
 
 Ten, all from sources that were opened, and noted above with their units: Bittner (2.2), Loper Bright (2.6), Ultramares (2.8), Arthur Young (2.9), Leonard v. Pepsico (3.3), Siemens (5.3), Glenshaw Glass (8.4), Lucas v. Earl (8.6), and Wrigley and Wayfair (14.2). Each needs only a sentence or two at the start of its video.
 
+## The rewrite, and what it has room for
+
+In December 2026 the owner chose the pilot's format for the whole section (see [WRITING.md](../WRITING.md)): the topic first, then a real company or case, no question at the end, and more depth. The Question column above is for the practice videos to come. The time that leaves goes first to what each video's own sections of the chapter say, and then to the topics that had no video. Each of these is a slide or two, where the chapter teaches it:
+
+| Video | Room for |
+|---|---|
+| 1.2 | Written advice and best practices |
+| 1.4 | What it takes to get a license, moving it to another state, and the PCAOB |
+| 1.5 | Math error notices, and interest |
+| 3.1 | Ending an agency |
+| 3.5 | Parol evidence |
+| 3.6 | Assignment, and third-party beneficiaries |
+| 3.8 | Auctions |
+| 3.9 | Entrusting goods, and voidable title |
+| 4.4 | Reaffirming a debt |
+| 5.2 | The premium tax credit and the small employer's credit |
+| 5.5 | How a corporation is formed, and what venture investors get |
+| 6.5 | Research costs |
+| 6.6 | Worthless securities, Section 1244 stock, and nonbusiness bad debts |
+| 8.2 | The kiddie tax |
+| 8.4 | Gambling |
+| 8.8 | Who must file |
+| 9.1 | The deductions for tips, overtime, seniors, and car loans |
+| 9.2 | Joining an HSA partway through the year, and Roth conversions |
+| 9.8 | An individual's net operating loss |
+| 9.9 | Vacation homes |
+| 10.1 | The alternative minimum tax, in a sentence or two |
+| 10.2 | The adoption and energy credits |
+| 11.1 | Stock options |
+| 11.2 | Schedule M-3 |
+| 11.8 | The research and foreign tax credits, and the penalty taxes |
+| 12.7 | Changing an LLC's classification |
+| 13.1 | The trusts that may own the stock |
+| 14.1 | A private foundation's taxes |
+| 14.4 | Combined reporting, and pass-through entity taxes |
+
+A topic whose sections the chapter keeps short stays short in the video too, and one that makes a video run past 11 minutes stays out.
+
 ## What stays in the text
 
 These sections have no video of their own. Most are narrow rules, or topics that the REG blueprint does not name:

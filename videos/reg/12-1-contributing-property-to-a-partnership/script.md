@@ -1,189 +1,328 @@
 ---
 number: 12.1
 title: Putting property // into a partnership
-subtitle: Two numbers for basis, and neither one is the value
+subtitle: No tax today, and two bases to keep
 bear: watering-can
+voice: Rob
+spoken: shine
 links: General Partnership: the chapter, its practice questions, and a simulation
 ---
 
-## A deed for half of a business (hook)
+## Three questions about a contribution (hook)
 
 ```screen
-[left 44]
-image field-deed 4:3 ;; Two bears shaking hands beside an empty field with a wooden fence, one of them holding out a rolled-up deed
+# When a partner __@ti1 puts property in__
+cards h=230
+- @a ![farmland] __@a+0.2 Is it taxed?__ ;; Usually not
+- @b ![deed] __@b+0.2 What is the basis?__ ;; For two owners, // not one
+- @c ![loan] __@c+0.2 Is there a loan?__ ;; It moves the basis
+--- @v0
+# Verizon Wireless __@ti2 was a partnership__
+logo verizon
+[left 38]
+image flip-phone 1:1 w=500
 [right]
-# Does Hazel owe tax on $70,000?
-table
-- @a Hazel paid | $50,000
-- @b The land is worth | $120,000
-- @c She gets | Half of Cub
+big "a Delaware __@q=line general partnership__"
+list plain
+- @v1 In April 2000, __@v1b Vodafone__ put in // its U.S. wireless business
+- @v2 Bell Atlantic, now Verizon, put in // __@v2b wireless interests of its own__
+small Cellco Partnership (Verizon Wireless), Form 10-K for 2002
+--- @s0
+# Each one had __@ti3 a share of the partnership__
+logo verizon
+stack max=100 Verizon Wireless, after July 2000
+- @s1 green 55 __@s1b 55%__ ;; Verizon
+- @s2 gray 45 __@s2b=black 45%__ ;; Vodafone
+text @s4 GTE's wireless business __@s4b went in, too__
+text @s3 Partners can put in __@s3b* a business, not only money__
+small Cellco Partnership (Verizon Wireless), Form 10-K for 2002
 ```
 
-Hazel and Felix are opening a garden center together, and they call it Cub Partners. Felix puts in cash. Hazel puts in a piece of land. [a] She paid $50,000 for it, [b] and now it's worth $120,000. [c] She signs the deed over to the partnership, and she gets half of the business. So she just traded something that cost her $50,000 for something worth $120,000. Does she owe tax on the difference? [title] Not today. But that $70,000 doesn't go away. In this video, you'll see where it waits, and what happens when the land comes with a mortgage.
+This video is about what happens when a partner [ti1] puts property into a partnership. It comes down to three questions. [a] Is anybody taxed when the property goes in? [b] What's the basis after that? [c] And what if there's a loan on it? [v0] Sometimes, the property is a whole business. In 2000, [ti2] Verizon Wireless, the phone company, was legally a [q] general partnership. [v1] That April, [v1b] Vodafone put in its U.S. wireless business. [v2] And Bell Atlantic, which is Verizon today, put in [v2b] wireless interests of its own. [s0] [s4] In July, the wireless business of {GTE|G T E} [s4b] went in, too. After that, [ti3] each partner had a share. [s1] Verizon had [s1b] 55%, [s2] and Vodafone had [s2b] 45%. [s3] So partners don't only put in money. They can put in [s3b] a whole business, and get a share for it. [title] In this video, we'll see [swap] why that usually isn't a sale, [two] why there are two bases after it, [wait] where the gain goes, and [uses] what a partner's basis is for. Then we'll [debt hand more] put a loan on the property, and work it out by hand. And last, [work] a partner puts in work, and that one is taxed.
 
-## No sale, so no gain yet (swap)
-
-```screen
-# Property goes in, and nobody is taxed
-stack max=120000 Hazel's land, worth $120,000
-- @p gray 50000 $50,000 ;; What she paid
-- @g green 70000 $70,000 ;; Gain that nobody has taxed
-buckets
-- @h Hazel ;; No gain or loss
-- @c Cub Partners ;; No gain or loss
-text @off The tax is ==put off==, not forgiven
-```
-
-Look at what's inside that land. [p] $50,000 of it is what Hazel paid. [g] The other $70,000 is gain, and she's never paid tax on it. If she sold the land, she'd pay now. But she hasn't sold it. She moved it out of her own name, and into a business that she owns half of. So when you put cash or property into a partnership, in exchange for an interest in it, [h] you generally don't have a gain or a loss. [c] And neither does the partnership. [off] The tax is put off, though. It isn't forgiven. So the tax law needs a way to remember that $70,000, and the way it remembers is basis.
-
-## One deed, two numbers (bases)
+## Why it is not a sale (swap)
 
 ```screen
-# One deed sets two numbers
-svg h=430
-<g data-at="deed" data-fx="fade"><rect x="650" y="10" width="380" height="320" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><g style="font-family:'Source Serif 4',serif"><text x="686" y="80" font-weight="500">Deed</text><path class="gr" d="M686 112H994" /><text x="686" y="176">From</text><text x="994" y="176" text-anchor="end">Hazel</text><text x="686" y="234">To</text><text x="994" y="234" text-anchor="end">Cub</text><text x="686" y="292">Her basis</text><text x="994" y="292" text-anchor="end">$50,000</text></g></g>
-<road y="222" from="630" to="530" data-at="out" />
-<road y="222" from="1050" to="1150" data-at="in" />
-<g data-at="out"><text x="260" y="50" text-anchor="middle" font-weight="500">Hazel's interest</text><path d="M0 80H520M260 80V270" fill="none" stroke="currentColor" stroke-width="3" /><text x="0" y="142">Land</text><text x="234" y="142" text-anchor="end">50,000</text></g>
-<g data-at="in"><text x="1420" y="50" text-anchor="middle" font-weight="500">Cub's land</text><path d="M1160 80H1680M1420 80V270" fill="none" stroke="currentColor" stroke-width="3" /><text x="1160" y="142">Land</text><text x="1394" y="142" text-anchor="end">50,000</text></g>
-<g data-at="outn"><rect x="124" y="312" width="272" height="60" style="fill:var(--tint)" /><text x="260" y="354" text-anchor="middle">Outside basis</text></g>
-<g data-at="inn"><rect x="1296" y="312" width="248" height="60" style="fill:var(--tint)" /><text x="1420" y="354" text-anchor="middle">Inside basis</text></g>
---- @why
-# Both of them keep the gain for later
-table If it sells for $120,000 | Basis | Gain
-- @s1 Hazel's interest | $50,000 | $70,000
-- @s2 Cub's land | $50,000 | $70,000
-timeline 2019..2026 pad=100
-- @buy 2019 2019 ;; Hazel buys the land
-- @give 2024 2024 ;; It goes to Cub
-- @hold span green 2019..2026 Cub's holding period
-```
-
-[deed] Follow the deed, because it sets two numbers. [out] The first one is Hazel's. She used to own land, and now she owns a piece of a partnership. Her basis in that piece starts at $50,000, the same as her basis in the land. [outn] That's called her outside basis. [in] The second one is Cub's. The partnership owns the land now, and it takes over Hazel's basis, so that's $50,000, too. [inn] That's the inside basis. [why] Notice that nobody wrote down $120,000. If they had, the gain would be gone for good. This way, it's still there. [s1] If Hazel sells her interest for what it's worth, she has a gain of $70,000. [s2] And if Cub sells the land, the $70,000 is in there, too, and the tax on it is still Hazel's. One more thing comes with the deed. [buy] Hazel bought the land in 2019, [give] and it goes to Cub in 2024. [hold] But Cub gets her holding period along with her basis, so its time starts in 2019.
-
-## Now the land has a mortgage (debt)
-
-```screen
-# Cub takes the mortgage, and Felix takes half
-stack max=40000 The mortgage on Hazel's land: $40,000
-- @h gray 20000 $20,000 ;; Still Hazel's share
-- @f green 20000 $20,000 ;; Now Felix's share
-buckets
-- @up Your debt goes up ;; Like cash that you put in
-- @down Your debt goes down ;; Like cash that you took out
-text @two Subtract the **whole mortgage**, then add back **her share**
-```
-
-Now change one fact. The land comes with a $40,000 mortgage, and Cub takes it over. Felix puts in $80,000 of cash, so the two of them are still even. Who owes the $40,000 now? Cub does. [h] But Hazel owns half of Cub, so half of the debt is still hers. [f] The other half just moved to Felix. And in a partnership, the tax law treats debt like cash. [up] If your debt goes up, it's as if you put in cash, so your basis goes up. [down] If your debt goes down, it's as if the partnership handed you cash, and your basis goes down. So with a mortgage, there are two steps. [two] Hazel gets rid of all $40,000, and then she takes back her share.
-
-## Find three numbers (try)
-
-```screen
-# Find each partner's basis, and the land's
-[left 62]
-table
-- @a Hazel's basis in the land | $50,000
-- @b Mortgage that Cub takes over | $40,000
-- @c Felix's cash | $80,000
-- @d Each partner's share of Cub's debt | Half
+# Koala Partners will open __@ti1 a tree house hotel__
+buckets h=300
+- @jl ![julia] Julia
+  - @jl+0.5 She puts in __@jlb the land__
+- @hw ![howard] Howard
+  - @hw+0.5 He puts in __@hwb cash__
+text @hf Each of them owns __@hfb* half__
+--- @n0
+# Julia's land has __@ti2 gone up__
+[left 38]
+image forest-lot 1:1 w=480
 [right]
-countdown Find all three
+table | Julia's land | Howard's cash
+- @n1 Worth today | $150,000 | $150,000
+- @n2 Basis | ((@n2b $60,000)) | @n2c 150,000
+- (total) @n3 Gain, not taxed yet | $90,000 | $0
+--- @x0
+# What is the difference between __@ti3 a sale and this__?
+buckets h=210
+- @x1 ![cash] She sells the land
+  - @x1b She is out, with cash
+  - @x1c $90,000 of gain, __@x1d=yellow taxed now__
+- @x2 ![stake] She puts it in
+  - @x2b She is still in, with a share
+  - @x3 __@x3b* No gain and no loss__, for // the partner or the partnership
+--- @x4
+# __@x4b=yellow* A loss has to wait__, too
+stack max=60000 If the land had lost value, with a basis of $60,000
+- @x5 gray 40000 $40,000 ;; What it is worth
+- @x6 (hatch) 20000 __@x6b $20,000__ ;; The loss
+text @x7 It is __@x7b* not deducted__ when the land goes in
 ```
 
-So let's see if you can do it. [a] Hazel's basis in the land is $50,000, [b] and Cub takes over a $40,000 mortgage. [c] Felix puts in $80,000 of cash. [d] They share Cub's debt evenly, and Cub doesn't owe anything else. What's Hazel's outside basis? What's Felix's? And what's Cub's basis in the land? [stop] Stop the video here, and work it out. [pause 8]
+This is Koala Partners, and it's going to open [ti1] a tree house hotel. [jl] Julia puts in [jlb] the land, a piece of forest. [hw] Howard puts in [hwb] cash. [hf] And each of them owns [hfb] half. [n0] Now look at what they put in. [n1] The land is worth $150,000, and Howard puts in the same amount. [n2] But Julia bought that land years ago, and her basis is only [n2b] $60,000. [n2c] Howard's basis is just his cash. [n3] So her land has [ti2] a gain of $90,000, and nobody has taxed it yet. [x0] Is it taxed now? Compare it [ti3] with a sale. [x1] If Julia sold the land, [x1b] she'd be out. She'd have cash, [x1c] and the $90,000 would be [x1d] taxed now. [x2] But she didn't sell it. [x2b] She's still in, only now she owns a share. [x3] So the general rule is [x3b] no gain and no loss, for the partner or for the partnership. [x4] And that works both ways. Say that the land had lost value, [x5] and it's worth only $40,000. [x6] That's a loss of [x6b] $20,000, and [x4b] it has to wait, too. [x7] Julia [x7b] can't deduct it when the land goes in.
 
-## The three numbers (worked)
+## Two bases for the same land (two)
 
 ```screen
-# The mortgage changes her basis, and not the land's
-[left 60]
-tacct Hazel's outside basis
-- @l left Land | 50,000
-- @m right Mortgage | 40,000
-- @s left Her share | 20,000
-- @t left (total) Balance | 30,000
+# Now there are __@ti4 two things to own__
+cards h=230
+- @o4 ![stake] __@o4b A share__ ;; Julia and Howard // each own one
+- @i4 ![forest-lot] __@i4b The land__ ;; Koala Partners // owns it now
+--- @o0
+# One basis is __@ti1 outside__, and one is __@ti2 inside__
+svg h=560
+<g data-at="o1"><text x="0" y="36" font-weight="500" hl="o1b">Outside basis</text><text class="ax" x="0" y="82">Each partner's basis in a share</text></g>
+<g data-at="o2"><picture name="julia" x="80" y="300" width="160" height="180" /><text x="190" y="210" font-weight="500">Julia's share</text><text x="190" y="260" hl="o2b">$60,000</text></g>
+<g data-at="o3"><picture name="howard" x="80" y="530" width="160" height="180" /><text x="190" y="440" font-weight="500">Howard's share</text><text x="190" y="490" hl="o3b">$150,000</text></g>
+<g data-at="i1"><building x="660" y="124" width="880" height="424" /><text x="660" y="36" font-weight="500" hl="i1b">Inside basis</text><text class="ax" x="660" y="82">Koala Partners' basis in what it owns</text></g>
+<g data-at="i2"><picture name="forest-lot" x="880" y="420" width="260" height="180" /><text x="880" y="470" text-anchor="middle" font-weight="500">The land</text><text x="880" y="520" text-anchor="middle" hl="i2b">$60,000</text></g>
+<g data-at="i3"><picture name="cash" x="1320" y="420" width="240" height="170" /><text x="1320" y="470" text-anchor="middle" font-weight="500">The cash</text><text x="1320" y="520" text-anchor="middle" hl="i3b">$150,000</text></g>
+--- @t0
+# With no debt, __@ti3 the two sides match__
+table | Outside: the shares | Inside: the property
+- @t1 Julia, and her land | $60,000 | $60,000
+- @t2 Howard, and his cash | 150,000 | 150,000
+- (total) @t3 Total basis | $210,000 | $210,000
+text @t4 The partnership __@t4b* takes over Julia's basis__: a carryover basis
+```
+
+After the swap, there are [ti4] two things to own. [o4] Julia and Howard each own [o4b] a share of the partnership. [i4] And the partnership owns [i4b] the land. Two things, so two bases. [o0] [o1] Start with Julia and Howard. They're [ti1] outside, and each one has a basis [o1b] in a share. [o2] Julia's is [o2b] $60,000, the same as her basis in the land. [o3] Howard's is [o3b] $150,000, the cash that he put in. [i1] The other basis is [ti2] inside. It's the partnership's basis [i1b] in the things that it owns. [i2] The land is [i2b] $60,000, [i3] and the cash is [i3b] $150,000. [t0] So put them side by side. [t1] Julia's $60,000 is on both sides, [t2] and so is Howard's $150,000. [t3] With no debt, [ti3] they match. [t4] And notice that the partnership didn't start over with the land. It [t4b] took over Julia's basis. That's called a carryover basis.
+
+## Where the gain waits (wait)
+
+```screen
+# The $90,000 is not gone. __@ti1 It waits__
+stack max=150000 The land is worth $150,000
+- @w1 gray 60000 $60,000 ;; The old basis
+- @w2 green 90000 __@w2b $90,000__ ;; The gain that waits
+text @w3 A low basis is how the tax law __@w3b* remembers it__
+--- @y0
+# When the land is sold, __@y2b the gain is taxed__
+[left 38]
+image forest-lot 1:1 w=480
 [right]
-tacct Cub's land
-- @i left Land | 50,000
-[full]
-text @fx Felix: $80,000 + $20,000 = $100,000
---- @wrong
-# Three ways to miss Hazel's basis
-table If you got | You probably
-- @x1 $10,000 | Left out her share of Cub's debt
-- @x2 $50,000 | Left out the mortgage
-- @x3 $100,000 | Started at the land's value
+table The partnership sells the land | Amount
+- @y1 Price | $150,000
+- @y2 Basis | (60,000)
+- (total) @y2b Gain | $90,000
+--- @y3
+# The value of the land is __@ti2=yellow not the basis__
+table If it sells for $150,000 | The right basis | The value as basis
+- @y3 Price | $150,000 | $150,000
+- @y3 Basis | (60,000) | @y3b ((@y3b=black (150,000)))
+- (total) @y3 Gain | $90,000 | @y3c $0
+text @y4 With the value as the basis, __@y4b=yellow the gain would disappear__
+--- @h0
+# The partnership takes over __@ti3 Julia's years, too__
+timeline 2017.4..2030 pad=60
+- @h1 2018.2 March 2018 ;; Julia bought it
+- @h2 2026.4 May 2026 ;; She put it in
+- @h3 span green 2018.2..2030 The partnership's holding period
+text @h4 It __@h4b* starts in 2018__, and not when she put it in
 ```
 
-Start with Hazel. [l] Her land goes in at her basis, $50,000. [m] She gets rid of the mortgage, so take away all $40,000. [s] Then give her back her half of Cub's debt, $20,000. [t] That leaves her with $30,000. [fx] Felix put in $80,000, and he picked up $20,000 of debt, so he's at $100,000. [i] And the land? It's still $50,000. The mortgage changes what Hazel has in the partnership. It doesn't change what the land cost. [wrong] Now, if you missed Hazel's, look here. [x1] $10,000 takes away the mortgage, and forgets that half of it is still hers. [x2] $50,000 forgets about the mortgage. [x3] And $100,000 starts at the value of the land. The value never starts a basis here, and the exam always gives it to you.
+So what happened to Julia's gain? [w1] The basis is still $60,000, [w2] and the land is worth [w2b] $90,000 more than that. So the gain isn't gone. [ti1] It waits. [w3] The low basis is how the tax law [w3b] remembers it. [y0] Say that the partnership sells the land one day, [y1] for $150,000. [y2] Take off the basis of $60,000, and [y2b] the $90,000 is taxed then. [y3] But suppose that somebody had used the land's value as the basis, [y3b] $150,000. [y3c] Then there's no gain at all, [y4] and that $90,000 [y4b] would disappear. So [ti2] the value is the most tempting wrong answer here. [h0] The partnership takes over one more thing, [ti3] Julia's time. [h1] She bought the land in March 2018, [h2] and gave it to the partnership in May 2026. [h3] For the partnership, the holding period [h4] still [h4b] starts in 2018.
 
-## When the mortgage is too big (toobig)
+## What a partner's basis is for (uses)
 
 ```screen
-# Basis stops at zero, and the rest is gain
-stack @big max=55000 With a $110,000 mortgage, $55,000 moves to Felix
-- @u gray 50000 $50,000 ;; Uses up all of Hazel's basis
-- @g green 5000 $5,000 ;; Gain
-table | After the contribution
-- @z Hazel's outside basis | $0
-- @gn Hazel's gain | $5,000
-- @ld Cub's basis in the land | $50,000
+# Outside basis decides __@ti1 three things__
+cards h=230
+- @u1 ![share-drop] __@u1b Losses__ ;; How much Julia // can deduct
+- @u2 ![cash] __@u2b Cash she takes out__ ;; Whether it is taxed
+- @u3 ![handshake] __@u3b Selling her share__ ;; How much she gains
 ```
 
-So is a contribution ever taxed? It can be. Say that Hazel had borrowed [big] $110,000 against that land, and they still share Cub's debt evenly. Half of it stays hers, and the other half, $55,000, moves to Felix. That's $55,000 of cash, as far as the tax law is concerned. [u] The first $50,000 of it uses up her basis. And basis can't go below zero. [g] So the last $5,000 is a gain, and she pays tax on it now. [z] Her outside basis is zero, [gn] with a gain of $5,000. [ld] Cub still takes the land at $50,000. So don't compare the whole mortgage with her basis. Compare only the part that she really got rid of.
+So why does Julia need her outside basis? She'll use it for as long as she's a partner, because it decides [ti1] three things. [u1] If the hotel loses money, it decides how much [u1b] loss she can deduct. [u2] If the partnership pays her cash, it decides [u2b] whether that's taxed. [u3] And if she [u3b] sells her share, it decides how much gain she has.
 
-## Work is not property (services)
+## Now there is a loan on the land (debt)
 
 ```screen
-# A capital interest for work is income
-table | Puts in | Gets | Income today
-- @ha Hazel | Land | 45% | None
-- @fe Felix | Cash | 45% | None
-- @mi Milo | His work | @mg 10%, worth $16,000 | ==@tax $16,000==
-note @pr If it's only a profits interest ;; A share of future profits generally isn't taxed when he gets it
+# The land comes with __@ti1 a mortgage__
+[left 38]
+image pinned-loan 1:1 w=480
+[right]
+table What each one puts in | Julia | Howard
+- @d1 Land, at its value | $150,000 | 
+- @d2 Mortgage | ((@d2b=black (50,000))) | 
+- @d4 Cash | | @d4 $100,000
+- (total) @d3 Worth | $100,000 | @d4+0.5 $100,000
+--- @e0
+# For a partner's basis, __@ti2 debt moves like cash__
+buckets h=220
+- @e1 ![bank] A loan leaves you
+  - @e1+0.5 As if you __@e1b got cash__
+  - @e1c Basis __@e1d=yellow* goes down__
+- @e2 ![wallet] You get part of a loan
+  - @e2+0.5 As if you __@e2b put cash in__
+  - @e2c Basis __@e2d* goes up__
+text @e3 General partners __@e3b share the partnership's debts__
 ```
 
-Here's another way to owe tax on the first day. Go back to the smaller mortgage. [ha] Hazel puts in land, [fe] and Felix puts in cash. [mi] Now say that they bring in Milo, too. He doesn't have land or cash. He's putting in his work, and for that, [mg] he gets 10% of everything in Cub, worth $16,000, and it's fully vested. That's called a capital interest. The rule we've been using is for property, and work isn't property. He's being paid. [tax] So he has $16,000 of ordinary income, just as if Cub had written him a check. [pr] Read the facts, though. If all he gets is a share of future profits, that's a profits interest, and it generally isn't taxed when he gets it.
+Now change one fact. Julia's land has [ti1] a mortgage on it, and the partnership takes it over. [d1] The land is still worth $150,000, [d2] but it comes with a loan of [d2b] $50,000. [d3] So what she really puts in is worth $100,000. [d4] And Howard now puts in $100,000 of cash, so that they still own half each. [e0] For this, you need one idea. In a partner's basis, [ti2] debt moves like cash. [e1] When a loan leaves you, it's as if the partnership [e1b] paid you cash, [e1c] and your basis [e1d] goes down. [e2] When you get a part of a loan, it's as if you [e2b] put cash in, [e2c] and your basis [e2d] goes up. [e3] And general partners [e3b] share what the partnership owes. Here, that's half each.
 
-## The whole thing on one screen (recap)
+## Working it by hand (hand)
 
 ```screen
-# When a partner puts something in
+# What is Julia's __@ti0 outside basis__?
+bridge h=430 min=0 $
+- @j1 (start) Basis of her land | ((@j1b=black 60000))
+- @j2 The loan leaves her | ((@j2b=black -50000))
+- @j3 Half comes back | ((@j3b +25000))
+- @j4! (total) Outside basis | ((@ti1+0.2 35000))
+--- @k0
+# And what is __@ti9 Howard's__?
+[left 38]
+image howard 1:1 w=500 | @k0 Howard
+[right]
+table Howard | Amount
+- @k1 The cash he put in | $100,000
+- @k2 Half of the loan | ((@k2b 25,000))
+- (total) @k3! Outside basis | ((@ti2 $125,000))
+text @k4 He never signed it, but __@k4b* he shares it now__
+--- @l0
+# And inside, __@ti3 nothing moves__
+svg h=560
+<g data-at="l0"><text x="0" y="36" font-weight="500">Outside basis</text><text class="ax" x="0" y="82">After the mortgage</text><picture name="julia" x="80" y="300" width="160" height="180" /><text x="190" y="210" font-weight="500">Julia's share</text><text x="190" y="260" hl="l4">$35,000</text><picture name="howard" x="80" y="530" width="160" height="180" /><text x="190" y="440" font-weight="500">Howard's share</text><text x="190" y="490" hl="l4+0.8">$125,000</text></g>
+<g data-at="l0"><building x="660" y="124" width="880" height="424" /><text x="660" y="36" font-weight="500">Inside basis</text><text class="ax" x="660" y="82">After the mortgage</text></g>
+<g data-at="l1"><picture name="forest-lot" x="880" y="420" width="260" height="180" /><text x="880" y="470" text-anchor="middle" font-weight="500">The land</text><text x="880" y="520" text-anchor="middle" hl="l2b">$60,000</text></g>
+<g data-at="l5"><picture name="cash" x="1320" y="420" width="240" height="170" /><text x="1320" y="470" text-anchor="middle" font-weight="500">The cash</text><text x="1320" y="520" text-anchor="middle">$100,000</text></g>
+--- @ck
+# Do the two sides __@ti5 still match__?
+table After the mortgage | Outside: the shares | Inside: the property
+- @q1 Julia, and her land | $35,000 | $60,000
+- @q2 Howard, and his cash | 125,000 | 100,000
+- (total) @q3 Total basis | @q3b! ((@q3b+0.2 $160,000)) | @q3c! ((@q3c+0.2 $160,000))
+text @q4! The lines are different, and __@q4b* the totals are the same__
+--- @m0
+# Three wrong answers __@ti4=yellow for Julia__
+table Answer | How somebody gets there | What it forgot
+- @m1 $10,000 | $60,000 - $50,000 | __@m1b=yellow* Her half of the loan__
+- @m2 $60,000 | Just her old basis | __@m2b=yellow* The loan__
+- @m3 $125,000 | $150,000 - $50,000 + $25,000 | __@m3b=yellow* Her basis: this is the value__
+```
+
+So let's work out Julia's [ti0] outside basis by hand. [j1] Start with her basis in the land, [j1b] $60,000. [j2] The whole loan leaves her, so take off [j2b] $50,000. [j3] But she owns half of the partnership that now owes it, so half comes back. Add [j3b] $25,000. [j4] Her outside basis is [ti1] $35,000. [k0] Now do [ti9] Howard's. [k1] He put in $100,000 of cash. [k2] He had no loan, and now he has half of one, so add [k2b] $25,000. [k3] His outside basis is [ti2] $125,000. [k4] It feels strange, because it was Julia's loan. But [k4b] he shares it now. [l0] And what about the inside? The mortgage changed [l4] both partners' bases. [l1] But the partnership's basis in the land was $60,000 without the mortgage, and with it, it's still [l2b] $60,000. So inside, [ti3] nothing moves. [l5] And Howard's cash is just his cash. [ck] Now look at both sides again. Do they [ti5] still match? [q1] Line by line, they don't, [q2] because the partners now share the loan. [q3] But the totals do. The outside is [q3b] $160,000, and so is [q3c] the inside. [q4] That's [q4b] a good way to check your work. [m0] On a question like this, watch out for three wrong answers [ti4] for Julia. [m1] $10,000 takes off the loan, and forgets that [m1b] half comes back. [m2] $60,000 [m2b] forgets the loan. [m3] And $125,000 does all the steps, but it starts with [m3b] the value of the land.
+
+## More debt, and too much debt (more)
+
+```screen
+# Koala Partners __@ti4 borrows $80,000__
+[left 38]
+image treehouse 1:1 w=500
+[right]
+big @b1 From a bank, to build // __@b1b the tree houses__
+list plain
+- @b2 Each partner shares half: __@b2b* $40,000__
+--- @n0
+# A new loan __@ti1 raises both bases__
+columns h=350 $ stacked
+- (legend) gray Before the bank loan
+- (legend) green Half of the bank loan
+- @b3 Julia | 35000 | 40000
+- @b5 Howard | 125000 | 40000
+text @b4 When a loan is paid back, __@b4b=yellow* both go down__
+--- @c0
+# What if the mortgage was __@ti2=yellow $130,000__?
+[left 38]
+image pinned-loan 1:1 w=480
+[right]
+text @c6 Howard puts in $20,000: __@c6b still half each__
+eq @c1 $60,000 | @c2 - $130,000 | @c3 + $65,000
+eq @c4 **= -$5,000**
+text @c5 But basis __@c5b=yellow* never goes below zero__
+--- @f0
+# So Julia has __@ti3 a gain of $5,000__
+stack max=65000 The loan that she got rid of, less her half: __@f1 $65,000__
+- @f2 gray 60000 $60,000 ;; Uses up her basis: it is now $0
+- @f3 green 5000 __@f3b $5,000__ ;; Gain
+text @f4 Inside, the land __@f4b* still has a basis of $60,000__
+```
+
+Debt keeps moving after that. Koala Partners [ti4] borrows $80,000 [b1] from a bank, to build [b1b] the tree houses. [b2] Each partner shares half of the new loan, and that's [b2b] $40,000. [n0] Look at what that does. Both bases [ti1] go up. [b3] Julia's goes from $35,000 to $75,000. [b5] Howard's goes from $125,000 to $165,000. [b4] And when the partnership pays a loan back, [b4b] both go down. [c0] But now go back to the start, and make the mortgage on the land [ti2] a lot bigger, $130,000. [c6] Howard puts in only $20,000 this time, so it's [c6b] still half each. [c1] Julia has her $60,000. [c2] Take off $130,000, [c3] and add back her half, $65,000. [c4] That would be $5,000 below zero, [c5] and basis [c5b] never goes below zero. [f0] So look at it this way. She got rid of a loan of $130,000, and took back half, so it's as if she got [f1] $65,000 of cash. [f2] The first $60,000 uses up her basis, down to zero. [f3] The last [f3b] $5,000 is [ti3] a gain, and it's taxed now. [f4] And the inside basis? [f4b] It's still $60,000.
+
+## When a partner puts in work (work)
+
+```screen
+# Gloria __@ti1 builds the tree houses__
+[left 38]
+image gloria 1:1 w=500 | @gl Gloria
+[right]
+table What Koala Partners has | Amount
+- @g2 Land and cash | $250,000
+- @g2+0.5 Mortgage | (50,000)
+- (total) @g3 Worth | $200,000
+text @g4 Her pay is a 10% share: __@g4b* $20,000__
+--- @r0
+# Work is __@ti2=yellow not property__
+table | Julia | Gloria
+- @r1 Puts in | Land | @r1b __@r1c=yellow Work__
+- @r2 Income today | @r2 $0 | @r2b ((@r2c $20,000))
+- @r3 What kind | @r3 None | @r3 __@r3b=yellow* Ordinary income__
+--- @r4
+# It is __@r4b as if she was paid in cash__
+[left 38]
+image cash 1:1 w=460
+[right]
+big @v1 When does she have // __@v1b that income__?
+list plain
+- @v0 When her share is __@v0b* fully vested__
+- @v5 Then nobody can __@v5b take it back__
+--- @vv
+# What is __@ti4 Gloria's outside basis__?
+[left 38]
+image gloria 1:1 w=500
+[right]
+table Gloria's outside basis | Amount
+- @v2 Her ordinary income | $20,000
+- @v3 10% of the mortgage | ((@v3b 5,000))
+- (total) @v4! Outside basis | $25,000
+text @v3 With 10% of the partnership, // she __@v3c* shares 10% of its debt__
+--- @p0
+# What kind of share __@ti3 did she get__?
+buckets h=200
+- @p1 ![treehouse] A capital interest
+  - @p1b A share of __@p1c what is there today__
+  - @p1d Taxed now, __@p1e=yellow* at its value__
+- @p2 ![coins] A profits interest
+  - @p2b A share of __@p2c future profits only__
+  - @p2d Generally __@p2e* not taxed now__
+```
+
+The last partner is Gloria. [gl] She designs [ti1] and builds the tree houses, and she doesn't ask for cash. She gets a share. [g2] Go back to the $50,000 mortgage, before the bank loan. [g3] What the partnership has is worth $200,000. [g4] Gloria gets 10% of it, so her share is worth [g4b] $20,000. [r0] Is she taxed? Everything until now was a rule for property, and work is [ti2] not property. [r1] Julia put in land, [r2] so she has no income. [r1b] Gloria put in [r1c] work, [r2b] so she has [r2c] $20,000 of [r3] [r3b] ordinary income. [r4] It's as if the partnership had [r4b] paid her in cash. [v1] And when does she have [v1b] that income? [v0] When the share is [v0b] fully vested, [v5] which means that nobody can [v5b] take it back. [vv] So what's [ti4] her outside basis? [v2] It starts with that $20,000. [v3] And with 10% of the partnership, she now [v3c] shares 10% of its debt. So she adds [v3b] $5,000 of the mortgage. [v4] That makes $25,000. [p0] One more question, though. What kind of share [ti3] did she get? [p1] Hers is a capital interest, [p1b] a share of [p1c] what's there today. [p1d] That's [p1e] taxed at its value. [p2] A profits interest is different. [p2b] It's a share of [p2c] future profits only, [p2d] and it's generally [p2e] not taxed when a partner gets it.
+
+## The rules on one screen (recap)
+
+```screen
+# Putting property in, __@ti1 step by step__
 recap
-- @r1 Cash or property for an interest | @r1b Generally no gain or loss
-- @r2 The partnership's basis | @r2b The partner's basis, and her years
-- @r3 Her outside basis starts with | @r3b Cash, plus basis in the property
-- @r4 Her debt that it takes over | @r4b Subtract all of it
-- @r5 Everything that it owes now | @r5b Add her share
-- @r6 A capital interest for work | @r6b Ordinary income
+- @z1 :arrow-left-right: Property for a share | In general, __@z1b* no gain and no loss__
+- @z2 :users: Outside basis | Old basis, less the loan that left, // __@z2b* plus a share of the debts__
+- @z3 :trees: Inside basis | __@z3b* The old basis__, and the old holding period
+- @z4 :banknote: Debt | Moves a partner's basis __@z4b* like cash__
+- @z5 :circle-alert: Too much debt | Basis stops at $0, and __@z5b=yellow* the rest is gain__
+- @z6 :hammer: Work for a capital interest | __@z6b=yellow* Ordinary income__, at its value
 ```
 
-Here's all of it. [r1] Put in cash or property for an interest, [r1b] and there's generally no gain or loss. [r2] The partnership takes [r2b] the partner's basis in the property, and her holding period. [r3] Her own outside basis starts with [r3b] her cash, and her basis in the property. Never the value. [r4] If the partnership takes over her debt, [r4b] subtract all of it. [r5] Then look at everything that the partnership owes, once she's in, [r5b] and add her share. [r6] And a capital interest in exchange for work [r6b] is ordinary income.
-
-## Your turn (question)
-
-Now you try one from the book. Dana joins Panda Partners, and she brings land with a mortgage on it. This time, the partnership already owes money to a bank, so be careful when you work out her share of the debt. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Dana shares both of Panda's debts
-[left 56]
-table Dana's outside basis |
-- @a Her basis in the land | $40,000
-- @b Mortgage that Panda takes over | (30,000)
-- @c A third of $75,000 | 25,000
-- (total) @d Basis | $35,000
-[right]
-answers
-- @ok $35,000
-- @x1 $20,000 ;; Leaves out the bank loan
-- @x2 $65,000 ;; Never takes away the mortgage
-- @x3 $75,000 ;; Starts at the land's value
-```
-
-[a] Start with her basis in the land, $40,000. [b] Panda takes over her mortgage, so subtract $30,000. Now, what does Panda owe? It had a bank loan of $45,000, and it just added the mortgage. That's $75,000, [c] and a third of it is $25,000. [d] Add that, [ok] and she's at $35,000. [x1] $20,000 gives her a third of the mortgage, but nothing for the bank loan. She's a partner in all of it now. [x2] $65,000 adds her share, and forgets to take away the mortgage that she got rid of. [x3] And $75,000 starts from what the land is worth.
+So here it is, [ti1] step by step. [z1] When property goes in for a share, there's generally [z1b] no gain and no loss. [z2] The partner's outside basis is the old basis, less the loan that left, [z2b] plus a share of the partnership's debts. [z3] The inside basis is [z3b] the old basis, and the old holding period comes with it. [z4] Debt moves a partner's basis [z4b] like cash. [z5] If too much debt leaves, the basis stops at zero, and [z5b] the rest is a gain. [z6] And work for a capital interest is [z6b] ordinary income.
 
 ## Where to go next (outro)
 
-So the deed sets two numbers, and the gain waits inside both of them. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on putting property into a partnership. [next] In the next video, Cub Partners has a good year, and it files a tax return that says it owes nothing. We'll sort out what goes where. [date] See you there.
+So the tax can wait, as long as somebody keeps the basis. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where three partners put in cash, land, and equipment with loans on them. [next] In the next video, the partnership is open for business, and we'll see which items go on page 1 of its return, and which go on Schedule K. [date] See you there.

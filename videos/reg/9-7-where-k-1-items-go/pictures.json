@@ -1,0 +1,5 @@
+{
+  "ingrid": {"shape": "square", "bears": ["panda"], "heads": [[0.57, 0.04]], "shows": "A grown giant panda in a green winter jacket and a gray scarf stands in front of a small round ice rink with a low white fence, and holds up a pair of white ice skates by their laces in one paw. Nothing stands above or right behind its head."},
+  "ingrid-works": {"shape": "square", "bears": ["panda"], "shows": "A grown giant panda in a green winter jacket and a gray scarf sits on a small green ice machine with four wheels, the kind that makes the ice smooth, and drives it across a white ice rink with a low white fence. Behind the machine, the ice is smooth and shiny."},
+  "warm-winter": {"shape": "square", "shows": "A small outdoor ice rink with a low white fence, its ice half melted into blue puddles, under a big round yellow sun on a thin stand. One pair of white ice skates lies alone on a wooden bench beside it. No bears."}
+}

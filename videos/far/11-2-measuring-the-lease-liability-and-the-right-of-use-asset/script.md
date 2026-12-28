@@ -1,208 +1,316 @@
 ---
 number: 11.2
 title: Measuring the lease liability // and the right-of-use asset
-subtitle: Which payments count, and what they are worth today
+subtitle: Which years, which payments, and which rate
 bear: calculator
+voice: Rob
+spoken: shine
 links: Lease Accounting: the chapter, practice questions, and simulations
-question: MCQ-FAR-00562
 ---
 
-## Where did $15,753 go? (hook)
+## One calculation, two lines (hook)
 
 ```screen
-# Panda records less than it will pay
-stack max=100000 What Panda will pay for truck 7
-- @pay gray 100000 $100,000 ;; Five payments of $20,000
-stack max=100000 What Panda records on the first day
-- @rec gray 84247 $84,247 ;; Lease liability
-- @gap (hatch) 15753 $15,753
-text @early Paid at the start of each year instead: **$69,302**
+# The lease liability is __@h1 what you still have to pay__
+[left 38]
+image contract 1:1 w=480
+[right]
+big @h2 At what it is __@h2b worth today__
+list plain
+- @h3 The right-of-use asset // starts from __@h3b the same number__
+--- @c0
+# Chipotle expected to pay __@c1 $7.5 billion of rent__
+logo chipotle
+[left 38]
+image burrito 1:1 w=460
+[right]
+table At the end of 2025 | Amount
+- @c1 Rent still to pay | $7.5 billion
+- @c2 Less: interest | $2.4 billion
+- @c3 (total) Lease liability | ((@c3+0.4 $5.1 billion))
+small @c1 Rounded, from Chipotle's Form 10-K for 2025
+--- @o0
+# It counts years that it __@o1 may never use__
+logo chipotle
+stack max=7.5 The $7.5 billion of rent
+- @o2 gray 4.5 $4.5 billion ;; The other years
+- @o3 green 3 $3.0 billion ;; Options to stay
+text @o4 Chipotle is __@o5* reasonably certain to stay__
+small @o2 Rounded, from Chipotle's Form 10-K for 2025
 ```
 
-Panda Industries leases truck 7 from Kodiak for five years. [pay] It'll pay $20,000 at the end of each year, which comes to $100,000. [rec] But on the first day, it records a liability of only $84,247. [gap] So where did the other $15,753 go? And here's something stranger. [early] If Panda pays the same rent at the start of each year, the liability gets smaller, and the asset gets bigger. [title] In this video, you'll learn how to measure both sides of a lease: which payments count, what they're worth today, and what gets added to the asset.
+A lease liability is [h1] what a company still has to pay under a lease, [h2] measured at what that's [h2b] worth today. [h3] The right-of-use asset beside it starts from [h3b] the same number. So one calculation gives you both lines of the balance sheet. [c0] Here's a real one. At the end of 2025, Chipotle expected to pay [c1] $7.5 billion of rent under its leases. [c2] Take out $2.4 billion of interest, [c3] and its lease liability was $5.1 billion. [o0] And look at which years it counted. Some of them, it [o1] may never use. [o2] Out of that $7.5 billion of rent, [o3] about $3 billion is for years when Chipotle only has an option to stay. [o4] It counts them, because it's [o5] reasonably certain to stay. [title] In this video, we'll [interest] take out the interest, [years] count the years, [pay guar] sort the payments, [rate] and choose the rate. Then we'll look at [due] rent that's due on the first day, [idc] and the cost of getting a lease, [asset] and build the asset.
 
-## The missing part is interest (why)
+## Taking out the interest (interest)
 
 ```screen
-# The missing part is interest not yet owed
-columns h=400 $ stacked
-- (legend) green Worth today, at 6%
-- (legend) gray Interest
-- @y1 Year 1 | 18,868 | 1,132
-- @y2 Year 2 | 17,800 | 2,200
-- @y2+0.4 Year 3 | 16,792 | 3,208
-- @y2+0.8 Year 4 | 15,842 | 4,158
-- @y5 Year 5 | 14,945 | 5,055
-eq @f $20,000 | @f × 4.212364 | @tot **= $84,247**
+# Panda Industries will pay __@a1 $100,000 for truck 7__
+[left 38]
+image delivery-truck 1:1 w=500
+[right]
+big @a2 A five-year lease from Kodiak Corp.
+list plain
+- @a3 __@a3b $20,000__ at the end of each year
+- @a4 The rate is 6%
+- @a5 Today, it owes __@a5b* less than $100,000__
+--- @b0
+# The later a payment comes, __@b1 the less it is worth today__
+columns h=400 $
+- (legend) green Each $20,000, brought back to today at 6%
+- @b2 Year 1 | 18868
+- @b3 Year 2 | 17800
+- @b3+0.6 Year 3 | 16792
+- @b3+1.2 Year 4 | 15842
+- @b4 Year 5 | 14945
+text @b5 All five together are worth __@b6 $84,247__
+--- @f0
+# One factor __@f1 does it in one step__
+eq @f2 $20,000 × 4.212364 = | @f3 ((@f3+0.4 $84,247))
+stack max=100000 Five payments of $20,000
+- @f4 green 84247 $84,247 ;; The liability
+- @f5 (hatch) 15753 $15,753 ;; Interest
+text @f6 The interest is __@f7=yellow not owed yet__
+--- @d0
+# At commencement, __@d1 both sides start together__
+journal January 1, Year 1
+- @d2 Dr __@d2+0.2 Right-of-use asset__ | 84,247
+- @d3 Cr __@d3+0.2 Lease liability__ | 84,247
+text @d4 The same for __@d5* a finance and an operating lease__
 ```
 
-A lease is a lot like a loan, and every payment has some interest inside it. Panda doesn't owe that interest yet on the day it drives the truck away. [y1] Take the first payment. $20,000, a year from now, at 6%, is worth $18,868 today. The rest is interest. [y2] The longer the wait, the more of the payment is interest, [y5] and by the fifth payment, it's more than $5,000. The liability is just the green parts, added up. [f] You don't have to do them one at a time, because the exam gives you a factor. For five equal payments, each at the end of a year, it's 4.212364. [tot] Times $20,000, that's $84,247. So you need three things: how many years, which payments, and what rate.
+Panda Industries makes bamboo chairs, and on January 1, Year 1, [a2] it leases truck 7 from Kodiak Corporation. In all, it'll pay [a1] $100,000. That's over five years, [a3] with [a3b] $20,000 at the end of each one. [a4] The rate is 6%. [a5] So what it owes today is [a5b] less than $100,000, because money that's paid later is worth less now. [b0] Bring each payment back to today. [b2] The first $20,000 is worth $18,868. [b3] The next ones are worth less and less, [b4] and the last is worth $14,945. [b1] The later it comes, the less it's worth. [b5] Together, they're worth [b6] $84,247. [f0] On the exam, a factor [f1] does all of that in one step. [f2] Multiply $20,000 by the factor for five payments, [f3] and it's $84,247. [f4] That's the liability. [f5] The other $15,753 is interest. [f6] Panda [f7] doesn't owe that yet. It builds up as time goes by. [d0] So on day one, which the exam calls commencement, [d1] both sides start together. [d2] Debit the right-of-use asset, because Panda has the use of the truck. [d3] Credit the lease liability, because it's promised to pay. [d4] And that entry is the same for [d5] a finance lease and an operating lease.
 
-## How many years count (term)
+## Which years count? (years)
 
 ```screen
-# The lease term can run past the fixed years
-timeline 0..8 pad=170
-- @five span green 0..5 Panda cannot cancel
-- @ren span gray 5..7 Option to renew
-- @five 0 Lease begins
-- @five+0.4 5 Year 5
-- @ren 7 Year 7
-table Option | Its years count if Panda is
-- @ren2 To renew | Reasonably certain to **renew**
-- @quit To leave early | Reasonably certain to **stay**
-text @term Truck 7: no plan to renew, so the term is 5 years
+# An option can __@y1 change the number of years__
+[left 38]
+image weigh-dates 1:1 w=500
+[right]
+big @y2 Noncancelable years __@y2b always count__
+list plain
+- @y3 An option to stay: if it is // __@y3b* reasonably certain to use it__
+- @y4 An option to leave: if it is // __@y4b* reasonably certain not to__
+--- @z0
+# Two more years __@z1 make a bigger liability__
+timeline 0..7 pad=0
+- @z2 span green 0..5 Five years it has to pay for
+- @z3 span gray 5..7 Two it may add
+- @z2 5 w=300 Year 5
+- @z3 7 w=300 Year 7
+eq @z4 $20,000 × 5.582381 = | @z5 ((@z5+0.4 $111,648))
+--- @t0
+# What Panda Industries expects __@t1 decides the years__
+table The option | It expects to | Years that count
+- @t2 Stay 2 more years | Use it | __@t2+0.5 7__
+- @t3 | Not use it | __@t3+0.5 5__
+- @t4 Leave after Year 3 | Use it | __@t4+0.5 3__, plus __@t4b the penalty__
+- @t5 | Not use it | __@t5+0.5 5__
 ```
 
-Start with the years. [five] Panda can't get out of the first five, so those count. [ren] But suppose that it could renew for two more. Do you discount five payments, or seven? [ren2] The extra years count only if Panda is reasonably certain to renew. A maybe isn't enough. [quit] An option to leave early is the mirror image. The years after it count if Panda is reasonably certain that it won't use the option. [term] For truck 7, Panda has no plans to renew, so the term is five years.
+That lease had no options. When there is one, it can [y1] change the number of years. [y2] The noncancelable years, the ones that Panda has to pay for, [y2b] always count. [y3] An option to stay longer counts if Panda is [y3b] reasonably certain to use it. [y4] And if it could leave early, the later years still count when it's reasonably certain [y4b] not to leave. [z0] Say that the contract offers [z2] five years, [z3] and an option for two more, at the same rent. Panda's reasonably certain to use it. [z4] Then seven payments go in, and that [z1] makes a bigger liability: [z5] $111,648. [t0] The contract gives the option, but what Panda expects [t1] decides the years. [t2] If it expects to stay, seven years count. [t3] If it doesn't, five. [t4] Now give it an option to leave after Year 3. If it expects to leave, that's three years, and [t4b] the penalty for leaving goes in, too. [t5] If it expects to stay, it's all five, with no penalty.
 
-## In or out? (sort)
+## Which payments go in? (pay)
 
 ```screen
-# Which promises go into the liability?
-table The contract says | In or out?
-- @p1 Pay $20,000 a year | @a1! **In**
-- @p2 The rent follows a price index | @a2! **In**, at the index on the first day
-- @p3 Pay 10 cents for every mile | @a3! **Out** ;; An expense as Panda drives
-- @p4 Panda may buy the truck at the end | @a4! **Out**, unless it is reasonably certain to
-- @p5 Pay a penalty for leaving early | @a5! **Out**, unless the term assumes that it leaves
+# Five kinds of payment __@p1* go in__
+cards h=165
+- @p2 ![calendar] __@p2+0.4 Fixed rent__ ;; Less cash you // will get back
+- @p3 ![grocery-aisle] __@p3+0.4 Index rent__ ;; At the index // on day one
+- @p4 ![keys] __@p4+0.4 A price to buy__ ;; If you are // sure to buy
+- @p5 ![leaving] __@p5+0.4 A penalty__ ;; If you expect // to leave
+- @p6 ![truck-return] __@p6+0.4 A guarantee__ ;; What you // expect to owe
+--- @i0
+# When the index goes up later, __@i1 that is an expense__
+stack max=21000 Rent in Year 2, after the index goes up 5%
+- @i2 gray 20000 $20,000 ;; Already in the liability
+- @i3 green 1000 $1,000
+text @i4 The extra $1,000 is __@i5 an expense of Year 2__
+text @i6 The liability __@i7* does not change for it__
+--- @u0
+# Rent that depends on use __@u1=yellow* stays out__
+[left 38]
+image logbook 1:1 w=480
+[right]
+big @u2 10 cents for every mile
+list plain
+- @u3 Not in the liability
+- @u4 An expense, __@u5 as the miles are driven__
+--- @s0
+# Chipotle leaves out __@s1 rent based on sales__
+logo chipotle
+[left 38]
+image burrito 1:1 w=460
+[right]
+big @s2 Some of its rent is
+text @s3 __@s3+0.2=line "a percentage of gross sales"__
+text @s4 Nobody owes it // __@s5* until the sales are made__
+small @s3 From Chipotle's Form 10-K for 2025
 ```
 
-Next, the payments. Imagine that the contract had all five of these lines. For each one, say in or out before I do. [p1] A fixed $20,000 a year. [a1] In. That's the easy one. [p2] The rent goes up with a price index. [pause 1.5] [a2] In, but use the index as it stands on the first day. Don't guess where it's going. [p3] 10 cents for every mile. [a3] Out. It depends on how much Panda drives, so it's an expense as the miles happen. Rent that's a percent of sales works the same way. [p4] A price to buy the truck. [a4] Out, unless Panda is reasonably certain to pay it. [p5] And a penalty for leaving early [a5] counts only if you set the term as though Panda will leave.
+Next, the payments. Five kinds [p1] go in. [p2] Fixed rent, less any cash that the owner has promised you. [p3] Rent that's tied to an index, such as consumer prices, at what the index is on day one. [p4] The price of an option to buy, if you're reasonably certain to use it. [p5] The penalty for leaving, if you expect to leave. [p6] And what you expect to owe on a guarantee. [i0] The index is worth a closer look. Say it goes up 5% in the second year. [i2] $20,000 of the rent was already in the liability. [i3] There's $1,000 more, [i1] [i4] and it's [i5] an expense of that year. [i6] The liability [i7] doesn't change for it. [u0] And one kind of variable rent [u1] stays out: rent that depends on use or sales. [u2] If Panda also pays 10 cents a mile, [u3] none of that is in the liability. [u4] It's an expense [u5] as the miles are driven. [s0] Chipotle does the same with [s1] rent based on sales. [s2] At some restaurants, it pays [s3] a percentage of gross sales above a certain level. [s4] Nothing's owed [s5] until the sales are made, so it isn't in the $5.1 billion.
 
-## The guarantee, again (guarantee)
+## The guarantee, once more (guar)
 
 ```screen
-# Count only the shortfall Panda expects to pay
-stack @g max=10000 Panda guarantees $10,000 at the end of the lease
-- @worth gray 7000 $7,000 ;; What the truck should be worth
-- @short green 3000 $3,000 ;; What Panda expects to owe
-table The same guarantee, in two places | Count
-- @n The 90% test, to classify the lease | All $10,000
-- @l The lease liability | Only the $3,000, at present value
+# The truck may be worth __@g1 less than promised__
+[left 38]
+image truck-return 1:1 w=500
+[right]
+big @g2 The residual value guarantee: __@g2b $10,000__
+list plain
+- @g3 Panda Industries expects $7,000
+- @g4 It would owe the __@g4b missing $3,000__
+--- @k0
+# One guarantee, __@k1* two different amounts__
+table | The 90% test | The liability
+- @k2 What counts | __@k2+0.4 The full $10,000__ | @k3 __@k3+0.4 The $3,000 it expects to owe__
+- @k4 Worth today, at 6% | $7,473 | @k5 ((@k5+0.4 $2,242))
+text @k6 The liability becomes __@k7 $86,489__
 ```
 
-One promise needs a closer look, because the exam loves it. [g] Panda guarantees that the truck will be worth $10,000 at the end. In the last video, it expected a truck worth a lot more than that, so nothing went into the $84,247. [worth] But say that the truck should be worth only $7,000. [short] Then Panda expects to make up $3,000. [n] When you classify the lease, the 90% test counts the whole $10,000. [l] When you measure the liability, count only the $3,000 that Panda expects to owe, at its present value. Same guarantee, two different numbers.
+The last of those five is easy to get wrong. Panda gave Kodiak [g2] a residual value guarantee: truck 7 will be worth at least [g2b] $10,000 at the end. We assumed that it would be. But say that Panda now expects [g1] less than that, [g3] only $7,000. [g4] Then it'll owe Kodiak [g4b] the missing $3,000. [k0] So one guarantee gives you [k1] two different amounts. [k2] The test for a finance lease uses the full $10,000. [k3] The liability only uses the $3,000 that Panda expects to owe. [k4] And it's paid at the end of Year 5, [k5] so today, it's worth $2,242. [k6] Add that to the $84,247, and the liability becomes [k7] $86,489.
 
-## One payment for two things (parts)
+## Which rate? (rate)
 
 ```screen
-# Rent and repairs are two different purchases
-stack @both max=25000 One payment of $25,000 a year
-- @truck green 20000 $20,000 ;; The truck
-- @fix gray 5000 $5,000 ;; Repairs
-table @split tight | On its own | Share
-- @t1 The truck | $24,000 | @t1b 80%
-- @t2 Repairs | 6,000 | @t2b 20%
-text @elect Or choose not to split it, for a whole class of assets
+# Which rate? __@r1 Go down the list__
+table The rate | When to use it
+- @r2 __@r2+0.4 The rate implicit in the lease__ | @r2b If you can easily find it out
+- @r3 __@r3+0.4 Your borrowing rate__ | @r3b If you cannot
+- @r4 __@r4+0.4 A risk-free rate__ | @r4b By choice, if you are not public
+--- @bk
+# Your rate is __@bk1 what a loan would cost you__
+[left 38]
+image bank 1:1 w=480
+[right]
+big @bk2 __@bk2+0.4* Incremental borrowing rate__
+text @bk3 For Panda Industries, that is 6%
+--- @w0
+# The higher the rate, __@w1 the smaller the liability__
+columns h=420 $
+- @w4 Risk-free // rate, 4% | 89036
+- @w3 green Borrowing // rate, 6% | ((@w3+0.6 84247))
+- @w2 Implicit // rate, 8% | ((@w2b=black 79854))
+--- @x0
+# The question may give you a rate __@x1=yellow you cannot use__
+[left 38]
+image shrug 1:1 w=500
+[right]
+big @x2 "The implicit rate, 8%, // is __@x2b not known to Panda Industries__"
+text @x3 Or it is __@x3b* "not readily determinable"__
+text @x4 Then use __@x5* its own rate, 6%__
 ```
 
-Sometimes one payment buys two things. [both] Suppose Kodiak charged $25,000 a year, and also took care of the repairs. The truck is a lease, but the repairs are a service. [split] So split the payment by what each one would cost on its own. [t1] The truck would be $24,000, [t2] and the repairs, $6,000. [t1b] The truck is 80% of that total, [truck] so $20,000 of the payment is rent. [t2b] The other 20%, [fix] $5,000, is an expense as Kodiak does the work. [elect] Panda can choose to skip the split, and treat all of it as rent. That's easier, but it makes the liability bigger.
+Now, the rate. There are three, so [r1] go down the list. [r2] First, the rate implicit in the lease. That's the one that Kodiak built into the rent, and you use it [r2b] if you can easily find it out. [r3] Usually you can't, [r3b] so use your own borrowing rate. [r4] And a company that isn't public [r4b] may choose a risk-free rate instead, for a whole class of assets. [bk] So what's your own rate? It's [bk1] what a loan would cost you. The exam calls it [bk2] your incremental borrowing rate. [bk3] For Panda, it's 6%. [w0] The choice matters, because the higher the rate, [w1] the smaller the liability. [w4] A risk-free rate of 4% would give $89,036. [w3] Panda's own 6% gives $84,247. [w2] And the 8% that Kodiak built into the rent would give only [w2b] $79,854. [x0] So watch for a question that gives you a rate [x1] you can't use. [x2] It'll say that the implicit rate is 8%, [x2b] and that Panda doesn't know it. [x3] Or it'll say that the rate is [x3b] not readily determinable, which means the same. [x4] Then the answer uses [x5] Panda's own 6%.
 
-## Which rate (rate)
+## When rent is due on day one (due)
 
 ```screen
-# Use the lease's own rate only if Panda knows it
-flow
-- @q Can Panda readily determine the rate // that Kodiak built into the lease? | @yes Yes > Use it: the rate // implicit in the lease
-- @no (end) Use what Panda would pay to borrow ;; Its incremental borrowing rate
-note @rf If Panda is not a public business entity ;; It may choose a risk-free rate, for a whole class of assets
+# What if each payment __@d1 comes a year earlier__?
+timeline 0..4
+- @d2 0 w=260 Day one ;; __@d2+0.4 $20,000__
+- @d3 1 w=260 Year 1 ends ;; $20,000
+- @d3+0.4 2 w=260 Year 2 ends ;; $20,000
+- @d3+0.8 3 w=260 Year 3 ends ;; $20,000
+- @d3+1.2 4 w=260 Year 4 ends ;; $20,000
+text @d4 The first payment is made __@d5* as the lease begins__
+--- @g0
+# So the factor __@g1 changes, too__
+table Five payments of $20,000 | Factor at 6% | Worth today
+- @g2 At the end of each year | 4.212364 | $84,247
+- @g3 At the start of each year | __@g3+0.4 4.465106__ | @g4 ((@g4+0.4 $89,302))
+text @g5 The exam's name for the second one: __@g6* an annuity due__
+--- @e0
+# What is already paid __@e1* is not a liability__
+stack max=89302 All five payments, worth $89,302
+- @e4 gray 20000 $20,000 ;; Paid on day one
+- @e5 green 69302 $69,302 ;; The liability
+text @e6 The mistake: __@e7=yellow a liability of $89,302__
 ```
 
-Last, the rate. [q] Kodiak set the rent to earn some rate of return. If Panda can readily tell what that rate is, [yes] it uses that one. Usually, it can't. [no] Then it uses its own incremental borrowing rate, which is what it would pay to borrow. Watch for a question that prints Kodiak's rate, and then says that Panda doesn't know it. In that case, ignore it. [rf] And a company that isn't a public business entity may choose a risk-free rate instead.
+So far, Panda has paid at the end of each year. But [d1] what if each payment comes a year earlier? [d2] Then the first $20,000 is due on day one, [d3] and only four are left. [d4] And the first is paid [d5] as the lease begins. [g0] So the factor [g1] changes, too. [g2] The one that we used is for payments at the end of each year. [g3] For payments at the start, it's a little higher, because the money comes sooner. [g4] All five are worth $89,302. [g5] The exam calls that [g6] an annuity due. [e0] But you're not done yet. [e4] $20,000 of it is already paid, and what's already paid [e1] isn't a liability. [e5] Only $69,302 is still to come, so that's the lease liability. [e6] The common mistake is to stop too early, with [e7] $89,302.
 
-## Paying on the first day (due)
+## The cost of getting the lease (idc)
 
 ```screen
-# Rent on January 1 splits the two numbers
-timeline 0..5 pad=170
-- @first 0 First day ;; Paid $20,000
-- @owe span green 1..4 Still owed
-- @owe 1 Year 2
-- @owe+0.2 2 Year 3
-- @owe+0.4 3 Year 4
-- @owe+0.6 4 Year 5
-table Five payments of $20,000, at 6% | Liability | Asset
-- @t1 Paid at the end of each year | $84,247 | @t1 $84,247
-- @l2 Paid at the start of each year | @l2 ==@l2 $69,302== | @a2 89,302
---- @fac
-# An annuity due starts today
-table Five payments of $20,000, at 6% | Factor | Present value
-- @f1 Ordinary annuity: paid at the end | 4.212364 | $84,247
-- @f2 Annuity due: paid at the start | 4.465106 | 89,302
-note @less That second number is the asset, not the liability ;; Subtract the $20,000 already paid, and Panda owes $69,302.
+# A broker helps Panda Industries __@m1 get the truck__
+[left 38]
+image truck-broker 1:1 w=500
+[right]
+big @m2 Initial direct costs
+list plain
+- @m3 What it pays __@m4* only because // it got the lease__
+- @m5 They __@m5b go in the asset__
+--- @n0
+# Only one of these __@n1 goes in the asset__
+table What it paid | In the asset?
+- @n2 $3,000 to the broker, due only if it signs | __@n3 Yes__
+- @n4 $2,000 to a lawyer who worked on the terms | __@n5=yellow No__
+- @n6 $1,000 of its own manager's pay | __@n7=yellow No__
+text @n8 The other $3,000 is __@n9 an expense now__
+--- @v0
+# Money that __@v1 gets another tenant out__ counts, too
+[left 38]
+image cafe 1:1 w=480
+[right]
+big @v2 Panda Industries wants this corner, // and a cafe has the lease
+text @v3 What it pays the cafe to leave // __@v4* goes in the asset__
 ```
 
-Now for the strange part from the beginning. Say that Panda pays each January 1, instead of each December 31. [first] The first $20,000 goes out the door on day one. [owe] So Panda doesn't owe five payments anymore. It owes four. [t1] Paid at the end of the year, both numbers were $84,247. [l2] Now the liability is the present value of only the four that are left, $69,302. [a2] But Panda still gets the truck for five years, so the asset includes the payment it just made. That's $89,302. [fac] There's a factor that gets you there in one step, and the exam often puts two of them side by side. [f1] An ordinary annuity is for payments at the end of each year. [f2] An annuity due is for payments at the start. [less] Just remember what the second one gives you. It's all five payments, so it's the asset. For the liability, subtract the one that Panda already made.
+There's one more number before we build the asset. Panda used a broker [m1] to get the truck. [m2] That's an initial direct cost: [m3] a cost that Panda pays [m4] only because it got the lease. [m5] Those [m5b] go in the asset. [n0] But look at what Panda paid. [n2] The broker gets $3,000, and only if the lease is signed. [n3] So yes, that goes in. [n4] A lawyer who worked on the terms gets $2,000, signed or not. [n5] No. [n6] And $1,000 is the pay of Panda's own manager, for the time spent on the deal. Panda would've paid that anyway. [n7] So no. [n1] Only one of the three goes in, [n8] and the other $3,000 is [n9] an expense right away. [v0] There's one more kind to know: money that [v1] gets another tenant out. [v2] Say Panda wants to rent a shop on a good corner, but a cafe still has the lease. [v3] If Panda pays the cafe to give it up, that payment [v4] goes in the asset.
 
 ## Building the asset (asset)
 
 ```screen
-# The asset starts from the liability
-bridge h=400 $
-- @b1 (start) Lease liability | 69302
-- @b2 First payment | +20000
-- @b3 Broker's commission | +3000
-- @b4 Cash back from Kodiak | -5000
-- @b5 (total) Right-of-use // asset | 87302
---- @ent
-# The cash is what changed hands that day
+# The asset __@s1 starts from the liability__
+bridge h=420 $
+- @s2 (start) The // liability | 69302
+- @s3 Paid on // day one | +20000
+- @s4 The // broker | +3000
+- @s5 Lease // incentive | -5000
+- @s6 (total) The // asset | ((@s6+0.6 87302))
+--- @j0
+# The entry has __@j1 three lines__
 journal January 1, Year 1
-- @ent Dr Right-of-use asset | 87,302
-- @j2 Cr Lease liability | 69,302
-- @j3 Cr Cash | 18,000
-eq @j3 $20,000 + $3,000 - $5,000 **= $18,000**
---- @costs
-# Would Panda have paid it without the lease?
-buckets
-- @no No: add it to the asset ;; An initial direct cost
-  - @no The broker's commission
-  - @n2 Paying a tenant to move out
-- @yes Yes: expense it ;; Never part of the asset
-  - @yes Lawyers who negotiate the terms
-  - @y2 Salaries of its own staff
+- @j2 Dr __@j2+0.2 Right-of-use asset__ | 87,302
+- @j3 Cr __@j3+0.2 Lease liability__ | 69,302
+- @j4 Cr __@j4+0.2 Cash__ | 18,000
+text @j5 The cash: __@j6 $20,000 + $3,000 - $5,000__
+--- @b0
+# So the two lines __@b1* may not match__
+statement Panda Industries ;; Balance sheet, January 1, Year 1 | Year 1
+- (label) Assets
+- @b2 > __@b2+0.3 Right-of-use asset__ | $87,302
+- (label) Liabilities
+- @b3 > __@b3+0.3 Lease liability__ | $69,302
+text @b4 The gap is __@b5 cash that changed hands__
+--- @q0
+# Check __@q1 which one the question wants__
+table | The liability | The asset
+- @q2 Payments still to come | __@q2+0.4 Yes__ | Yes
+- @q3 The payment on day one | __@q3b=yellow No__ | @q4 Yes
+- @q3+0.4 The broker | No | @q4+0.4 Yes
+- @q3+0.8 The lease incentive | No | @q5 __@q5+0.3 Taken off__
 ```
 
-That gives you the rule for the asset. [b1] Start with the liability. [b2] Add what Panda has already paid Kodiak, by the first day. [b3] Add its initial direct costs. Here, that's $3,000 to the broker who found the truck. [b4] And subtract any incentive. Kodiak gave Panda $5,000 in cash for signing. [b5] The right-of-use asset is $87,302. [ent] In the entry, debit the asset. [j2] Credit the liability for what's still owed. [j3] And credit cash for the difference, $18,000. That's the first payment, plus the commission, minus the cash back. [costs] Be careful with those direct costs. Ask whether Panda would have paid the money even if the lease had fallen through. [no] The broker gets paid only if Panda signs, so the commission goes in. [n2] So does paying another tenant to move out of a building that you want. [yes] The lawyers send a bill either way, [y2] and the staff get their salaries either way. Those are expenses.
+Now build the asset. [s1] It starts from the liability, [s2] $69,302. [s3] Add the $20,000 that Panda paid on day one, [s4] and the $3,000 for the broker. [s5] Then take off a lease incentive: Kodiak paid Panda $5,000 to sign. [s6] The right-of-use asset is $87,302. [j0] So the entry has [j1] three lines. [j2] Debit the asset for all of it. [j3] Credit the liability for what's still to pay. [j4] And credit cash for $18,000. [j5] That's [j6] the rent and the broker, less the cash that came in. [b0] Now the two lines on the balance sheet [b1] don't match. [b2] The asset is $87,302, [b3] and the liability is $69,302. [b4] The gap is the [b5] $18,000 of cash. [q0] So on the exam, check [q1] which one the question wants. [q2] The payments still to come are in both. [q3] The other three [q3b] never touch the liability. [q4] In the asset, you add the first payment and the broker, [q5] and take off the incentive.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Three inputs, then two numbers
+# From the contract to the balance sheet
 recap
-- @r1 Lease term | Years it is reasonably certain to stay
-- @r2 Payments | Fixed, indexed, expected shortfall
-- @r3 Rate | The lease's rate, or its borrowing rate
-- @r4 Lease liability | Present value of what is **not yet paid**
-- @r5 Right-of-use asset | Liability + paid + costs - incentives
+- @r1 :calendar: Years | @r1b What you have to pay for, __@z1* and options you will use__
+- @r2 :banknote: Payments | @r2b Fixed and index rent, __@z2=yellow* never use or sales__
+- @r3 :shield-check: A guarantee | @r3b __@z3* What you expect to owe__
+- @r4 :percent: The rate | @r4b The one in the lease, __@z4* or your own__
+- @r5 :scale: The liability | @r5b __@z5* Only what is still to pay__
+- @r6 :truck: The asset | @r6b Plus paid and direct costs, __@z6* less incentives__
 ```
 
-Here's the whole thing. [r1] Find the lease term. [r2] Pick the payments that count, and leave out anything that depends on use or sales. [r3] Find the rate. [r4] The liability is the present value of the payments that Panda hasn't made yet. [r5] And the asset is the liability, plus what's already paid, plus the direct costs, minus the incentives.
-
-## Your turn (question)
-
-Now you try one from the book. Grizzly leases a store, and the landlord gives it some money to fix it up. The question wants two numbers: the right-of-use asset, and the improvements. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Grizzly records $520,000 and $240,000
-[left 56]
-bridge h=400 $
-- @w1 (start) Lease liability | 600000
-- @w2 Landlord's allowance | -80000
-- @w3 (total) Right-of-use asset | 520000
-text @w4 The improvements are a separate asset: **$240,000**
-[right]
-answers
-- @ok $520,000; $240,000
-- @x1 $600,000; $160,000 ;; Takes it off the wrong asset
-- @x2 $600,000; $240,000 ;; Leaves it out
-- @x3 $680,000; $240,000 ;; Adds it
-```
-
-Start the asset from the liability. [w1] That's $600,000, and Grizzly hasn't paid anything yet, so there's nothing to add. [w2] The $80,000 is cash back from the landlord. It doesn't matter that it's meant for improvements. It's an incentive, so subtract it. [w3] The right-of-use asset is $520,000. [w4] Now the improvements. Grizzly made them, and Grizzly owns them, so they're an asset of their own, at what they cost: $240,000. [ok] There's your pair. Now the wrong answers. [x1] $600,000 and $160,000 takes the allowance off the improvements. [x2] $600,000 and $240,000 never uses it at all. [x3] And $680,000 adds it, as if Grizzly had paid the landlord.
+Here's the whole thing. [r1] Count the years [r1b] that you have to pay for, [z1] and the options that you're reasonably certain to use. [r2] Put in [r2b] fixed rent, and rent tied to an index, [z2] but never rent that depends on use or sales. [r3] For a guarantee, [r3b] put in [z3] what you expect to owe. [r4] Discount it at [r4b] the rate in the lease, [z4] or at your own. [r5] The liability is [r5b] [z5] only what's still to pay. [r6] And the asset [r6b] adds what you've paid and your direct costs, [z6] less any incentives.
 
 ## Where to go next (outro)
 
-One more thing. None of this depended on the kind of lease. Operating or finance, you measure both the same way on day one. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with three leases to measure. [next] After day one, the two kinds go separate ways. In the next video, we'll follow an operating lease, year by year. [date] See you there.
+So when you see a lease liability, remember that it isn't the rent. It's the rent with the interest taken out. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll take an operating lease through all five years, and see why its cost stays flat. [date] See you there.

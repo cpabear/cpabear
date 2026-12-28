@@ -5,6 +5,7 @@ subtitle: What was guessed, what was borrowed, and what can't be
 bear: far
 question: MCQ-ISC-00489
 links: Security Mitigation: the chapter, its practice questions, and simulations
+years: as recorded
 ---
 
 ## The SEC's own account (hook)

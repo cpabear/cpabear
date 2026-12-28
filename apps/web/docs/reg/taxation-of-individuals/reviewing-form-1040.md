@@ -141,6 +141,27 @@ The corrections pull in opposite directions:
 
 Look at how little the totals moved. The draft included \$206,000 of excluded items (the municipal interest and the life insurance) and left out \$180,000 of taxable items (the punitive damages and the guaranteed payments), so total income was off by only \$26,000. A reviewer who compared total income with last year's would have seen nothing wrong; only tracing each line to its source found the errors. And AGI fell by \$24,142 while taxable income rose by \$6,137, because the SALT phase-down took back more than the AGI corrections gave.
 
+```drawing
+# Large errors nearly cancel out in total income
+text: A running total from the draft to the corrected total income. It starts at $684,500, falls by $6,000 of municipal interest and $200,000 of life insurance, rises by $20,000 of punitive damages and $160,000 of guaranteed payments, and ends at $658,500.
+slide: reg/10.6/agi/2
+bridge h=390 $
+- (start) Draft | 684500
+- Municipal interest | -6000
+- Life insurance | -200000
+- Punitive damages | +20000
+- Guaranteed payments | +160000
+- (total) Corrected | 658500
+[phone]
+svg h=870
+<g><text x="0" y="36" font-weight="500">Draft</text><text x="820" y="36" text-anchor="end" font-weight="500">$684,500</text><bar x="0" y="56" width="820" height="56" class="gray" /></g>
+<g><text x="0" y="182">Municipal interest</text><text x="820" y="182" text-anchor="end">-$6,000</text><bar x="813" y="202" width="7" height="56" class="gray" /></g>
+<g><text x="0" y="328">Life insurance</text><text x="820" y="328" text-anchor="end">-$200,000</text><bar x="573" y="348" width="240" height="56" class="gray" /></g>
+<g><text x="0" y="474">Punitive damages</text><text x="820" y="474" text-anchor="end">+$20,000</text><bar x="573" y="494" width="24" height="56" class="green" /></g>
+<g><text x="0" y="620">Guaranteed payments</text><text x="820" y="620" text-anchor="end">+$160,000</text><bar x="597" y="640" width="192" height="56" class="green" /></g>
+<g><text x="0" y="766" font-weight="500">Corrected</text><text x="820" y="766" text-anchor="end" font-weight="500">$658,500</text><bar x="0" y="786" width="789" height="56" class="gray" /></g>
+```
+
 <MultipleChoice id="MCQ-REG-00638">
 
 Hugo and Mei file a joint 2026 return and had family coverage under a high-deductible health plan all year. Hugo's Form W-2 shows \$3,000 in box 12 with code W, and the Form 5498-SA for his HSA shows 2026 contributions of \$8,000: the \$3,000 from his employer and \$5,000 that Hugo deposited from the couple's checking account. The 2026 HSA limit for family coverage is \$8,750. The draft return deducts \$8,000 on Form 8889 and Schedule 1. What is the correct HSA deduction?

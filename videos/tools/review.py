@@ -48,7 +48,7 @@ def series():
 
 def plan(names, force, slides):
     recorded = set(read("git", "-C", NARRATION, "ls-tree", "-r", "--name-only", "HEAD").splitlines())
-    blobs = {line.split("\t")[1]: line.split()[2] for line in read("git", "-C", REPO, "ls-tree", "-r", "HEAD", "videos", "apps/web/static/img").splitlines()}
+    blobs = chapters.tracked()
     every, asked = list(series()), chapters.questions()
     have = site("POST", "/api/videos/series", json.dumps({"videos": [
         {"id": s["id"], "section": s["section"], "number": v["number"], "title": v["title"], "chapter": v["chapter"], "page": s["chapter"]["page"]} for s in every for v in s["videos"]]}).encode())["copies"]

@@ -1,0 +1,4 @@
+{
+  "two-pizzas": {"shape": "square", "shows": "Two large whole pizzas in open plain white cardboard boxes, one on top of the other at an angle, on a small wooden table. One slice is pulled out a little. No words or logos on the boxes."},
+  "zoe": {"shape": "square", "heads": [[0.64, 0.03]], "bears": ["polar"], "shows": "A polar bear in a green hoodie sits at a small wooden desk and works on a big computer screen that shows a few plain gray and green boxes, like the layout of a web page. A small potted plant stands on the desk."}
+}

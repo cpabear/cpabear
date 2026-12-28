@@ -5,13 +5,18 @@
     // TypeScript 7 removed `baseUrl`, which @docusaurus/tsconfig still sets.
     // Unset it and resolve the `@site` alias relative to this file instead.
     "baseUrl": null,
+    // packages/core/src/drawing imports its files by their full names, so that
+    // Node can run them as they are.
+    "allowImportingTsExtensions": true,
     "paths": {
       "@site/*": ["./*"]
     }
   },
 
-  // The Worker has its own settings, in worker/tsconfig.json, and so does
-  // the scripts, one of which runs the Worker's code, in
-  // scripts/tsconfig.json.
+  // The Worker has its own settings, in worker/tsconfig.json, and so do the
+  // scripts, one of which runs the Worker's code, in scripts/tsconfig.json.
+  // check-drawings.ts is here, since a part of it runs in a browser.
+  "include": ["**/*"],
+  "files": ["scripts/check-drawings.ts"],
   "exclude": [".docusaurus", "build", "worker", "scripts"]
 }

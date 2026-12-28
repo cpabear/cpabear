@@ -1,0 +1,434 @@
+/* Drawings in the chapters: charts, diagrams, and rows of pictures, which
+   plugins/remark-drawings.ts draws at build time with the code that draws the
+   videos' slides.
+
+   How the blocks look is in packages/core/src/drawing/drawing.css, which the
+   videos share and plugins/drawings.ts turns into rules for a chapter. This
+   file has what only the book needs: how large a drawing is, its colors, the
+   layout for a phone, and what a chapter's own rules would change.
+
+   A drawing is laid out in pixels of a slide, whose labels are 36 of them
+   tall. --u is how large such a pixel is here: 36 of them make 15px beside
+   the 18px of the text, growing and shrinking with the reader's text size,
+   and fewer when the column is too narrow for the whole drawing. It is made
+   of rem and of the column's width, never em, so it is the same length in
+   every part of a drawing. */
+
+.cpab-drawing {
+  container: drawing / inline-size;
+  margin: 2.25em 0;
+  font-family: var(--ifm-font-family-base);
+
+  /* The names in the shared rules (kit.css has the slides' values) */
+  --text: var(--ifm-font-color-base);
+  --quiet: #606770;
+  --line: #dadde1;
+  --ahead: #cdd2d7;
+  --road: #a7adb5;
+  --track: #ebedf0;
+  --building: #e6e9ec;
+  --green: var(--cpab-right-accent);
+  --red: var(--cpab-wrong-accent);
+  --green-text: var(--cpab-right);
+  --on-tint: #066334;
+  --tint: #d3ffd9;
+  --marker: #ccfdd3;
+  --page: #fff; /* Infima's background is clear on a light page */
+  --on-mark: #fff; /* a check on its green circle */
+}
+
+/* The colors that a drawing names in itself, each written there with its
+   value for a light page (see still.ts in packages/core/src/drawing) */
+[data-theme="dark"] .cpab-drawing {
+  --quiet: #a3a8af;
+  --line: #3a3d41;
+  --track: #2c2f33;
+  --ahead: #51565c;
+  --building: #33373b;
+  --page: var(--ifm-background-color);
+  --on-tint: #9be8b4;
+  --green-edge: #35b265;
+  --tint: #17482a;
+  --marker: #17482a;
+  --tint-pale: #12331f;
+  --arrow: #1c5a34;
+  --arrow-gray: #3a3e43;
+  --dark-edge: #c3c8ce;
+  --dark-body: #5b6067;
+  --gray-edge: #8a919b;
+  --gray-body: #44484d;
+  --gray-tread: #3a3e43;
+  --gray-fill: #33373b;
+  --gray-pale: #26292c;
+  --gray-text: #a3a8af;
+  --unit: #8d949e;
+  --yellow: var(--cpab-highlight);
+  --tread-pale: #26292c;
+  --road: #7d848d;
+  --wave: #5b6067;
+  --year: #303438;
+  --year-pale: #232629;
+  --track-pale: #232629;
+}
+
+.cpab-drawing .drawn {
+  --wide: 1800;
+  --u: min(
+    var(--cpab-text-base) * var(--cpab-text-scale) * 0.0232,
+    100cqw / var(--wide)
+  );
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(72 * var(--u)) calc(120 * var(--u));
+  width: calc(var(--wide) * var(--u));
+  margin: 0 auto;
+  color: var(--text);
+  font-size: calc(36 * var(--u));
+  line-height: 1.35;
+}
+
+.cpab-drawing .drawn.phone {
+  --wide: 820;
+
+  margin: 0; /* starts where its title and the text do */
+}
+
+/* A column of 36em has room for the wide drawing with labels of 13px or more
+   (at the default text size). */
+.cpab-drawing .drawn.wide {
+  display: none;
+}
+
+@container drawing (min-width: 36em) {
+  .cpab-drawing .drawn.wide {
+    display: flex;
+  }
+
+  .cpab-drawing .drawn.phone {
+    display: none;
+  }
+}
+
+.cpab-drawing figcaption {
+  --wide: 1800;
+
+  max-width: calc(
+    var(--cpab-text-base) * var(--cpab-text-scale) * 0.0232 * var(--wide)
+  );
+  margin: 0 auto 1.25em;
+  font-size: 0.945em;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cpab-drawing-text {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.cpab-drawing .part {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1em;
+  min-width: 0;
+}
+
+/* ---- What a chapter's own rules, or its smaller scale, would change ---- */
+
+.cpab-drawing .drawn svg {
+  display: block;
+  overflow: visible;
+  max-width: none;
+  font-size: 36px; /* in the svg's own units, which grow with it */
+}
+
+.cpab-drawing .drawn svg.line {
+  font-size: 36px;
+}
+
+/* Infima has a class by this name, a box with a shadow. */
+.cpab-drawing .drawn .card {
+  display: block;
+  overflow: visible;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.cpab-drawing .drawn :is(svg.icon, svg.ink, svg.mk) {
+  font-size: inherit;
+}
+
+.cpab-drawing .drawn svg.icon {
+  display: inline-block;
+}
+
+.cpab-drawing .drawn .top > svg.icon {
+  display: block;
+}
+
+.cpab-drawing .drawn :is(i, em) {
+  font-style: normal;
+}
+
+/* The one title of a drawing is over it, so nothing in it is as heavy. */
+.cpab-drawing .drawn :is(b, .big) {
+  font-weight: 500;
+}
+
+.cpab-drawing .drawn img {
+  max-width: none;
+}
+
+.cpab-drawing .drawn h3 {
+  margin: 0;
+  font-family: inherit;
+  letter-spacing: inherit;
+}
+
+.cpab-drawing .drawn table {
+  display: table;
+  overflow: visible;
+  margin: 0;
+}
+
+.cpab-drawing .drawn :is(tr, th, td, thead, tbody) {
+  border: 0 solid var(--line);
+  background: none;
+}
+
+.cpab-drawing .drawn :is(th, td) {
+  padding: 0.5em 0.9em;
+}
+
+.cpab-drawing .drawn :is(th, td):first-child {
+  padding-left: 0;
+}
+
+.cpab-drawing .drawn :is(th, td):last-child {
+  padding-right: 0;
+}
+
+.cpab-drawing .drawn thead th {
+  border-bottom: 1px solid var(--text);
+  font-size: 1em;
+  text-align: right;
+}
+
+.cpab-drawing .drawn :is(th:first-child, th.l) {
+  text-align: left;
+}
+
+.cpab-drawing .drawn tbody td {
+  border-bottom: 1px solid var(--line);
+}
+
+.cpab-drawing .drawn tbody tr.last td {
+  border-bottom: 0;
+}
+
+.cpab-drawing .drawn tbody :is(tr.total, tr.double) td {
+  border-top: 1px solid var(--text);
+}
+
+.cpab-drawing .drawn tbody tr.double td {
+  border-bottom: 3px double var(--text);
+}
+
+.cpab-drawing .drawn .stk .at {
+  border-left-width: 2px;
+}
+
+.cpab-drawing .drawn .doc {
+  font-family: var(--cpab-font-body);
+}
+
+.cpab-drawing .drawn .query {
+  font-family: var(--ifm-font-family-monospace);
+}
+
+/* A mark of the pen: words on a lemon mark are dark in both color modes. */
+.cpab-drawing .drawn svg.ink {
+  max-width: none;
+}
+
+.cpab-drawing .drawn .penned:has(> .ink:is(.highlight, .yellow)) {
+  color: var(--text);
+}
+
+.cpab-drawing .drawn .penned:has(> .ink.yellow) {
+  color: var(--cpab-highlight-text);
+}
+
+.cpab-drawing .drawn .ink.yellow + text {
+  fill: var(--cpab-highlight-text);
+}
+
+.cpab-drawing .drawn .mk {
+  stroke: var(--on-mark);
+}
+
+.cpab-drawing .drawn .mk.w {
+  stroke: var(--page);
+}
+
+.cpab-drawing .drawn .stop-at em.end {
+  color: var(--cpab-on-green);
+}
+
+/* A thin line comes out as thick as the next one. */
+.cpab-drawing .drawn .tl .tick {
+  width: round(calc(4 * var(--u)), 1px);
+}
+
+/* With nothing to wait for, every number and every "yes" is on. */
+.cpab-drawing .drawn .num em {
+  color: var(--quiet);
+}
+
+.cpab-drawing .drawn .num em.on {
+  color: var(--page);
+}
+
+.cpab-drawing .drawn .yes {
+  color: var(--green);
+}
+
+.cpab-drawing .drawn .yes path {
+  stroke: currentColor;
+}
+
+/* A paper's shadow does not show on a dark page, so it has an edge there. */
+[data-theme="dark"] .cpab-drawing .drawn .doc {
+  background: #242526;
+  box-shadow: 0 0 0 1px var(--line);
+}
+
+/* ---- On a phone, what stands side by side goes one under the other ---- */
+
+.cpab-drawing .drawn.phone .part {
+  gap: 1em;
+}
+
+.cpab-drawing .drawn.phone :is(.cards, .cards.pictures) {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1.3em;
+}
+
+/* A picture stands at the left of its words. */
+.cpab-drawing .drawn.phone .cards.pictures .card,
+.cpab-drawing .drawn.phone .buckets.pictures .bucket {
+  display: grid;
+  grid-template-columns: calc(250 * var(--u)) minmax(0, 1fr);
+  column-gap: calc(40 * var(--u));
+  align-items: center;
+}
+
+.cpab-drawing .drawn.phone .card > .top,
+.cpab-drawing .drawn.phone .bucket > .top {
+  width: 100%;
+}
+
+.cpab-drawing .drawn.phone .top > .pic {
+  height: calc(190 * var(--u));
+  margin-bottom: 0;
+  padding-top: 0;
+  object-position: center;
+}
+
+.cpab-drawing .drawn.phone .cards:not(.pictures) .card:has(> .top) {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 0.8em;
+  align-items: start;
+}
+
+.cpab-drawing .drawn.phone .cards:not(.pictures) .top > .icon {
+  width: 1.5em;
+  height: 1.5em;
+  margin: 0;
+}
+
+.cpab-drawing .drawn.phone .cards:not(.pictures) .top ~ * {
+  grid-column: 2;
+}
+
+/* What the parts of a bar are, one under another, each after a sample of it */
+.cpab-drawing .drawn.phone .stk .under {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+  margin-top: 0.8em;
+  white-space: normal;
+}
+
+.cpab-drawing .drawn.phone .stk .under > div {
+  position: relative;
+  align-self: stretch;
+  margin-left: 0 !important;
+  padding-left: 1.5em;
+  text-align: left;
+}
+
+.cpab-drawing .drawn.phone .stk .under > div::before {
+  position: absolute;
+  top: 0.12em;
+  left: 0;
+  width: 0.9em;
+  height: 1em;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--sample, var(--road)) 0 2px,
+    transparent 2px 6px
+  );
+  content: "";
+}
+
+.cpab-drawing .drawn.phone .stk .under > .for-green {
+  --sample: var(--green);
+}
+
+.cpab-drawing .drawn.phone .stk .under > .for-dark {
+  --sample: var(--text);
+}
+
+.cpab-drawing .drawn.phone .stk .under > .for-hatch {
+  --sample: var(--ahead);
+}
+
+.cpab-drawing .drawn.phone .joined {
+  align-items: flex-start;
+}
+
+.cpab-drawing .drawn.phone .joined .card {
+  text-align: left;
+}
+
+.cpab-drawing .drawn.phone .buckets {
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 1.3em;
+}
+
+.cpab-drawing .drawn.phone .bucket {
+  gap: 0.35em;
+}
+
+.cpab-drawing .drawn.phone .bucket + .bucket::before {
+  content: none;
+}
+
+.cpab-drawing .drawn.phone .buckets.pictures .bucket > .top {
+  grid-row: 1 / span 12;
+}
+
+.cpab-drawing .drawn.phone .buckets.pictures .bucket > :not(.top) {
+  grid-column: 2;
+}

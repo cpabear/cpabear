@@ -51,22 +51,22 @@
     },
     {
       "question": "reg-s-corporation.eligible-shareholders",
-      "hash": "8db6cf711cad",
+      "hash": "82af940daec9",
       "answers": [
         {
-          "id": "reg-s-corporation.eligible-shareholders.card-detail.v1",
+          "id": "reg-s-corporation.eligible-shareholders.card-detail.v2",
           "preset": "card-detail",
-          "text": "The rule asks whether the profit will reach a person whom the United States can tax directly. The S corporation generally pays no tax, so each owner has to be someone who will, or someone the law has chosen to let in.\n\n- **Partnership: no.** Its own partners stand behind it, and they could be anyone. It is barred even when every partner is an eligible individual.\n- **Estate: yes.** It steps into the place of a shareholder who has died, so a death does not end the election.\n- **C corporation: no.** It is a separate taxpayer with shareholders of its own.\n- **Resident alien: yes.** The test is U.S. residence, not citizenship. A resident alien is generally taxed on the same income as a citizen.\n- **Charity: yes.** Section 501(c)(3) organizations and qualified retirement plan trusts are admitted by a specific rule.\n\nTwo near misses cause trouble. A **nonresident alien** may not own the stock directly, although one may be a possible beneficiary of an electing small business trust. An **IRA** may not own the stock at all, even though a qualified retirement plan trust may.\n\nOn the exam, read what kind of owner is named, not how many people are behind it. Two U.S. citizens who each buy shares are fine. The same two people buying through a partnership end the election.",
+          "text": "The rule asks whether the profit will reach a person whom the United States can tax directly. The S corporation generally pays no tax, so each owner has to be someone who will, or someone the law has chosen to let in.\n\n- **Partnership: no.** Its own partners stand behind it, and they could be anyone. It is barred even when every partner is an eligible individual.\n- **Estate: yes.** It steps into the place of a shareholder who has died, so a death does not end the election.\n- **C corporation: no.** It is a separate taxpayer with shareholders of its own.\n- **Resident alien: yes.** The test is U.S. residence, not citizenship. A resident alien is generally taxed on the same income as a citizen.\n- **Charity: yes.** Section 501(c)(3) organizations and qualified retirement plan trusts are admitted by a specific rule.\n\nTwo near misses cause trouble. A **nonresident alien** may not own the stock directly, although one may be a possible beneficiary of an electing small business trust. An **IRA** may not buy the stock, even though a qualified retirement plan trust may.\n\nOn the exam, read what kind of owner is named, not how many people are behind it. Two U.S. citizens who each buy shares are fine. The same two people buying through a partnership end the election.",
           "followups": [
             "Which kinds of trusts are eligible shareholders?",
             "How many shareholders may an S corporation have?",
             "When does the election end after a bad transfer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         },
         {
-          "id": "reg-s-corporation.eligible-shareholders.card-example.v3",
+          "id": "reg-s-corporation.eligible-shareholders.card-example.v4",
           "preset": "card-example",
           "text": "Mira wants to sell a 10% block of Kodiak Co., an S corporation. Three buyers are interested.\n\n1. **Kai**, a Canadian citizen who lives in the United States as a permanent resident. Kai is a resident alien, so Kai is eligible.\n2. **A partnership of two U.S. citizens.** Not eligible. Each partner could buy shares in their own name, but the partnership cannot.\n3. **Panda Industries**, a C corporation. Not eligible.\n\nMira sells to Kai, and nothing changes for Kodiak. Kai reports 10% of its income for the part of the year that Kai owns the shares. If Mira had sold to either of the others, the S election would have ended that day for every shareholder, including the holders of the other 90%.\n\n**Change one fact.** Two years later, Kai moves back to Canada for good and becomes a nonresident alien while still holding the shares. No stock was sold, but Kodiak now has an ineligible shareholder. Its S election ends on the day Kai's status changes.",
           "followups": [
@@ -75,10 +75,10 @@
             "Could a trust hold Mira's shares instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         },
         {
-          "id": "reg-s-corporation.eligible-shareholders.card-matters.v3",
+          "id": "reg-s-corporation.eligible-shareholders.card-matters.v4",
           "preset": "card-matters",
           "text": "Keeping certain owners out protects the single layer of tax that S status promises. If a nonresident alien or a chain of partnerships could hold the shares, profit might leave the country or pass through several entities before anyone could say who owed tax on it.\n\nThe practical danger is that one shareholder can cost all the others their status, usually without meaning to. Common ways are putting shares into an IRA, selling a block to a friend's partnership, or taking money from a venture capital fund, which is usually a partnership.\n\nSay Bear Co. earns $200,000 a year, and a 3% owner moves shares into an IRA. From that day:\n\n- Bear owes corporate tax, about 21% × $200,000 = $42,000 for a full year.\n- If nobody notices, Bear keeps filing Form 1120-S, which is now the wrong return, and the unpaid tax grows with interest and penalties.\n- The other owners, with 97% of the stock, bear nearly all of the cost of a transfer they never heard about.\n\nA careful buyer and seller check the buyer's status before the sale. Undoing a transfer quickly gives the corporation its best chance of relief, but not letting it happen costs nothing.",
           "followups": [
@@ -87,14 +87,14 @@
             "Does a revocation also end the election the same day?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         }
       ],
       "versions": {
         "reg-s-corporation.eligible-shareholders.card-plain": 1,
-        "reg-s-corporation.eligible-shareholders.card-example": 3,
-        "reg-s-corporation.eligible-shareholders.card-matters": 3,
-        "reg-s-corporation.eligible-shareholders.card-detail": 1
+        "reg-s-corporation.eligible-shareholders.card-example": 4,
+        "reg-s-corporation.eligible-shareholders.card-matters": 4,
+        "reg-s-corporation.eligible-shareholders.card-detail": 2
       }
     },
     {
@@ -147,22 +147,22 @@
     },
     {
       "question": "reg-s-corporation.eligible-trusts",
-      "hash": "5d871298ab7d",
+      "hash": "47c82992dd24",
       "answers": [
         {
-          "id": "reg-s-corporation.eligible-trusts.card-detail.v1",
+          "id": "reg-s-corporation.eligible-trusts.card-detail.v2",
           "preset": "card-detail",
-          "text": "A trust is a separate taxpayer. If any trust could hold S corporation stock, a person who is not allowed to own the shares could stand behind one. So the law admits only trusts for which it can name the shareholder.\n\n- **Grantor trust.** The person who set it up is taxed on its income and is treated as the shareholder.\n- **Trust that receives the stock under a will.** The estate is treated as the shareholder, but only for 2 years after the transfer. That gives the family time to sell or to choose another kind of trust.\n- **QSST.** It may have only one income beneficiary, who must be a U.S. citizen or resident, and it must pay out all of its income currently. The **beneficiary** makes the election and is taxed as if they owned the stock.\n- **ESBT.** It may have several beneficiaries and may keep its income. The **trustee** makes the election, and the trust itself pays tax on its share of the S income, at the highest rate that applies to trusts.\n\nThe last two are easy to mix up. One beneficiary with all income paid out points to a QSST. Several beneficiaries, or a trustee who may hold income back, points to an ESBT.\n\nAn IRA looks like a trust for one person, but it is not an eligible shareholder at all.",
+          "text": "A trust is a separate taxpayer. If any trust could hold S corporation stock, a person who is not allowed to own the shares could stand behind one. So the law admits only trusts for which it can name the shareholder.\n\n- **Grantor trust.** The person who set it up is taxed on its income and is treated as the shareholder. After that person dies, the estate takes their place, but only for 2 years.\n- **Trust that receives the stock under a will.** The estate is treated as the shareholder, but only for 2 years after the transfer. That gives the family time to sell or to choose another kind of trust.\n- **QSST.** It may have only one income beneficiary, who must be a U.S. citizen or resident, and it must pay out all of its income currently. The **beneficiary** makes the election and is taxed as if they owned the stock.\n- **ESBT.** It may have several beneficiaries and may keep its income. The **trustee** makes the election, and the trust itself pays tax on its share of the S income, at the highest rate that applies to trusts.\n- **Voting trust.** Its trustee votes the stock for several owners, and each of them still counts as a shareholder.\n\nThe two that need an election are easy to mix up. One beneficiary with all income paid out points to a QSST. Several beneficiaries, or a trustee who may hold income back, points to an ESBT.\n\nAn IRA looks like a trust for one person, but it may not buy S stock. The only exception is for bank stock it already held on October 22, 2004.",
           "followups": [
             "How does an ESBT count toward the 100-shareholder limit?",
             "Can a nonresident alien be an ESBT beneficiary?",
             "Who must consent to the S election itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         },
         {
-          "id": "reg-s-corporation.eligible-trusts.card-example.v2",
+          "id": "reg-s-corporation.eligible-trusts.card-example.v3",
           "preset": "card-example",
           "text": "Dana owned 30% of Bear Co., an S corporation. Dana's will leaves the stock to one trust for two children, both U.S. citizens. Each year the trustee decides how much each child receives.\n\n1. **First 2 years after the transfer.** The trust may hold the stock because it received it under a will. No trust election is needed yet.\n2. **After that, test the QSST.** It allows one income beneficiary. This trust has two, so it fails.\n3. **Test the ESBT.** Several beneficiaries are allowed, and the trustee may choose among them. If the trustee elects, the trust can stay a shareholder.\n\nIf the trust still holds the stock after the 2 years and nobody has elected, it is no longer eligible, and Bear's S election ends.\n\n**Change one fact.** The will creates a separate trust for each child, and each trust must pay all of its income to that child every year. Now each has one income beneficiary, so each child can elect QSST treatment. The income is taxed to the children at their own rates, not to a trust.",
           "followups": [
@@ -171,26 +171,26 @@
             "Could the trust sell the stock to a partnership instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         },
         {
-          "id": "reg-s-corporation.eligible-trusts.card-matters.v2",
+          "id": "reg-s-corporation.eligible-trusts.card-matters.v3",
           "preset": "card-matters",
-          "text": "Shareholders of closely held companies often put stock in trusts, for their children or to avoid probate. Without these four exceptions, ordinary estate planning would end many S elections. With them, the danger is a deadline that nobody is watching.\n\nSuppose a shareholder of Grizzly Inc. dies, and 20% of the stock passes under the will to a trust. The trust never makes an election, and the 2 years run out.\n\n- Grizzly's S election ends that day, although it did nothing.\n- If it earns $300,000 a year, the corporate tax is about 21% × $300,000 = $63,000 a year.\n- The holders of the other 80% bear most of that cost, and they may never have seen the will.\n\nThe choice of trust changes the bill too. On $50,000 of S corporation income, an ESBT taxed at 37% owes $18,500. If the same income went through a QSST to a beneficiary in the 22% bracket, the tax would be $11,000. The extra $7,500 is the price of being able to keep the income or choose who receives it. A CPA who asks about trusts each year can catch both problems in time.",
+          "text": "Shareholders of closely held companies often put stock in trusts, for their children or to avoid probate. Without these exceptions, ordinary estate planning would end many S elections. With them, the danger is a deadline that nobody is watching.\n\nSuppose a shareholder of Grizzly Inc. dies, and 20% of the stock passes under the will to a trust. The trust never makes an election, and the 2 years run out.\n\n- Grizzly's S election ends that day, although it did nothing.\n- If it earns $300,000 a year, the corporate tax is about 21% × $300,000 = $63,000 a year.\n- The holders of the other 80% bear most of that cost, and they may never have seen the will.\n\nThe choice of trust changes the bill too. On $50,000 of S corporation income, an ESBT taxed at 37% owes $18,500. If the same income went through a QSST to a beneficiary in the 22% bracket, the tax would be $11,000. The extra $7,500 is the price of being able to keep the income or choose who receives it. A CPA who asks about trusts each year can catch both problems in time.",
           "followups": [
             "Can the IRS waive an accidental termination?",
             "Must a QSST distribute all of its income?",
             "Can a charity be an ESBT beneficiary?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         }
       ],
       "versions": {
         "reg-s-corporation.eligible-trusts.card-plain": 2,
-        "reg-s-corporation.eligible-trusts.card-example": 2,
-        "reg-s-corporation.eligible-trusts.card-matters": 2,
-        "reg-s-corporation.eligible-trusts.card-detail": 1
+        "reg-s-corporation.eligible-trusts.card-example": 3,
+        "reg-s-corporation.eligible-trusts.card-matters": 3,
+        "reg-s-corporation.eligible-trusts.card-detail": 2
       }
     },
     {

@@ -153,6 +153,19 @@ The **last-month rule** is the exception. A taxpayer who is eligible on December
 
 > **Example:** Bianca (age 40) starts self-only HDHP coverage on July 1, 2026. Without the last-month rule, her limit would be 6/12 × \$4,400 = \$2,200. Because she is eligible on December 1, she may contribute the full \$4,400 for 2026. If she then drops HDHP coverage in 2027, she includes the extra \$2,200 in her 2027 gross income and pays a \$220 additional tax.
 
+```drawing
+# Bianca has to keep the plan through 2027
+text: A timeline of 2026 and 2027. Bianca's coverage starts on July 1, 2026, and she is eligible on December 1, 2026. The testing period runs from then to December 31, 2027.
+slide: reg/9.2/months/2
+timeline 0..24 pad=0
+- year gray 0..12 2026
+- year gray 12..24 2027
+- 6 July 1 ;; Coverage starts
+- 11 w=300 December 1 ;; Still eligible
+- 24 w=300 December 31 ;; The test ends
+- span green 11..24 The testing period: keep the HDHP
+```
+
 <MultipleChoice id="MCQ-REG-00453">
 
 In 2026, Nadia, age 57, has self-only coverage under her employer's high-deductible health plan from January 1 through September 30. On October 1 she switches to her employer's traditional health plan, which is not an HDHP, and keeps it for the rest of the year. Her employer contributes \$1,050 to her HSA during the year, and Nadia contributes \$4,500. For 2026, the HSA limit for self-only coverage is \$4,400, and the catch-up contribution is \$1,000. What amount may Nadia deduct for her HSA contributions?
@@ -310,6 +323,18 @@ A contribution above the taxpayer's limit (more than the annual limit, or more t
 
 > **Example:** Carlos (age 30) earns \$50,000, is not an active participant in an employer plan, and contributes \$8,500 to a traditional IRA for 2026. He deducts \$7,500. If he leaves the \$1,000 excess in the account, he owes a 6% excise tax of \$60 for 2026, and again for each later year the excess remains.
 
+```drawing
+# Two deadlines for a 2026 IRA contribution
+text: A timeline of 2026 and 2027. Contributions for 2026 can be made from January 1, 2026 to April 15, 2027. An excess can come out without the 6% tax until October 15, 2027, if the return is extended.
+slide: reg/9.2/spill/3
+timeline 0..24 pad=0
+- year gray 0..12 2026
+- year gray 12..24 2027
+- 15.5 w=300 April 15 ;; Last day to put money in
+- 21.5 w=300 October 15 ;; Last day to take an excess out, if extended
+- span green 0..15.5 Contribute for 2026
+```
+
 <MultipleChoice id="MCQ-REG-00459">
 
 Dev, age 45, files single and has \$40,000 of wages in 2026. He is not an active participant in an employer retirement plan. He contributes \$5,000 to his traditional IRA in May 2026 and another \$5,000 on April 1, 2027, which he designates as a 2026 contribution. He files his 2026 return on April 10, 2027, and never withdraws any of the contributions. For 2026, the IRA contribution limit is \$7,500. What is Dev's IRA deduction for 2026, and what excise tax does he owe on the excess contribution for 2026, respectively?
@@ -380,6 +405,8 @@ A SEP allows contributions of up to 25% of compensation, but a self-employed own
 ## Standard Deduction {/* #standard-deduction */}
 
 After computing AGI, a taxpayer subtracts the **larger** of the standard deduction or itemized deductions. OBBBA made the larger standard deduction permanent. The basic amounts are indexed; for 2026 they are \$16,100 for single or MFS, \$24,150 for head of household, and \$32,200 for MFJ or a qualifying surviving spouse (for 2027, \$16,600, \$24,925, and \$33,200).
+
+Most people take the standard deduction. [About 31%](https://www.irs.gov/pub/irs-prior/p4801--2019.pdf) of returns for 2017 itemized, and for 2018, after a new law had raised the standard deduction and put a cap on the deduction for state and local taxes, [about 11%](https://www.irs.gov/pub/irs-prior/p4801--2020.pdf) did. For 2023, it was [about 9%](https://www.irs.gov/pub/irs-pdf/p4801.pdf).
 
 Taxpayers who are 65 or older or blind add an **additional standard deduction** for each condition. The amount is indexed and is larger for unmarried taxpayers (for 2026, \$1,650 per condition if married and \$2,050 if unmarried; for 2027, \$1,700 and \$2,100), so a married taxpayer who is both 65 and blind adds two amounts. A taxpayer who can be claimed as someone else's dependent is limited to the greater of a small fixed amount (\$1,350 for 2026, \$1,400 for 2027) or earned income plus \$450 (\$500 for 2027), but never more than the regular basic standard deduction. Only earned income, such as wages, counts; interest and dividends do not raise the limit.
 
@@ -556,6 +583,18 @@ The higher cap phases down for high-income taxpayers. It is reduced by **30% of 
 
 > **Example:** In 2026, Carmen and Ben file jointly with MAGI of \$300,000. They pay \$30,000 of state income tax and \$15,000 of real property tax, a total of \$45,000. Their SALT deduction is limited to **\$40,400**. If their MAGI were \$555,000 instead, the cap would drop by 30% × (\$555,000 - \$505,000) = \$15,000, to \$25,400.
 
+```drawing
+# The 2026 cap never falls below $10,000
+text: A line chart of the 2026 SALT cap against modified AGI. The cap is $40,400 up to $505,000 of MAGI, falls by 30 cents for each extra dollar, and stays at $10,000 from about $606,000. At $555,000 it is $25,400.
+slide: reg/9.3/shrink/3
+chart h=540 x=400..700 y=0..50000:10000 $ xt="400 $400, 505 $505, 606 $606, 700 $700"
+- line green 400,40400 505,40400 at=412,45000 ;; The whole cap: $40,400
+- line green 505,40400 606.33,10000
+- line green 606.33,10000 700,10000 at=630,15000 ;; $10,000
+- (ring@z1) dot dark 555,25400 at=573,29500 ;; $25,400
+small Up: the most SALT they can deduct. Across: MAGI, in thousands.
+```
+
 :::caution
 
 The cap applies only to taxes claimed as personal itemized deductions. Taxes paid in a trade or business or rental activity are deducted on Schedule C, E, or F with no cap. Many states also let a partnership or S corporation elect to pay state income tax at the entity level (a **pass-through entity tax**, or PTET). The entity deducts that tax in computing its ordinary income, so it never reaches the owners' Schedule A cap. Notice 2020-75 permits this, and OBBBA did not limit it.
@@ -666,6 +705,8 @@ Three OBBBA changes apply starting in 2026:
 
 Every gift needs records. A gift of \$250 or more requires a written acknowledgment from the charity, noncash gifts over \$500 are reported on Form 8283, and noncash gifts over \$5,000 (other than publicly traded securities) generally require a qualified appraisal.
 
+A missing record can cost the whole deduction. A couple gave very valuable real estate to a charitable trust, and the donor, who was also the trustee, valued it himself instead of hiring an independent appraiser. The IRS agreed that he had not overstated the value. In 2012, the [Tax Court](https://www.irs.gov/pub/irs-counsel/20200114-partial-charitable-contribution-case-summaries.pdf) still allowed no deduction at all. "We recognize that this result is harsh," it said.
+
 > **Example (cash):** In 2026, Nora has AGI of \$80,000 and gives \$6,000 of cash to her church. The 60% limit (\$48,000) does not bind. The 0.5% floor is \$400, so if Nora itemizes she deducts **\$5,600**. If she takes the standard deduction instead, she can still deduct **\$1,000** as a non-itemizer.
 
 > **Example (property):** In 2026, Hank has AGI of \$100,000. He gives a public charity inventory from his sole proprietorship with a basis of \$10,000 and an FMV of \$14,000, plus stock held for three years with an FMV of \$30,000. The inventory is ordinary income property, so it counts at its \$10,000 basis (limit \$50,000). The stock counts at its \$30,000 FMV (limit \$30,000). The \$40,000 total is within the limits, and after the \$500 floor (0.5% × \$100,000) Hank deducts **\$39,500**.
@@ -768,7 +809,33 @@ Interest on debt secured by a **qualified residence** (the main home and one oth
 >
 > Their deductible interest is \$22,000 + \$3,100 = **\$25,100**.
 
+The use of the money decides, not the name of the loan. When a new law tightened these rules, many homeowners thought that it had ended the deduction for home equity loans. In February 2018, the IRS [explained that it had not](https://www.irs.gov/newsroom/interest-on-home-equity-loans-often-still-deductible-under-new-law): interest on such a loan "used to build an addition to an existing home is typically deductible, while interest on the same loan used to pay personal living expenses, such as credit card debts, is not."
+
+```drawing
+# One home equity loan, used three ways
+text: Three uses of the money from one home equity loan. Interest on the part that builds a sunroom on the home is home interest. Interest on the parts that pay off credit cards and buy a car is personal interest.
+slide: reg/9.4/home/4
+cards h=220
+- ![sunroom] A new sunroom ;; __Home interest__
+- ![card] Credit card debt ;; Personal interest
+- ![car] A car ;; Personal interest
+```
+
 When acquisition debt exceeds the limit, only a proportionate share of the interest is deductible: interest × (\$750,000 ÷ average balance of the debt).
+
+Say that a couple files jointly and owes an average of \$900,000 during the year on the loan that bought their home in 2022. They pay \$54,000 of interest. They may deduct \$54,000 × (\$750,000 ÷ \$900,000) = \$45,000.
+
+```drawing
+# The interest is cut where the debt is
+text: Two bars, each cut at five sixths. Of the $900,000 of debt, $750,000 counts and $150,000 is over the limit. Of the $54,000 of interest, $45,000 is deducted and $9,000 is not.
+slide: reg/9.4/over/2
+stack max=900000 What they owe: $900,000
+- green 750000 $750,000 ;; Counts
+- (hatch) 150000 $150,000 ;; Over the limit
+stack max=54000 Their interest: $54,000
+- green 45000 $45,000 ;; Deducted
+- (hatch) 9000 $9,000 ;; Not deducted
+```
 
 <MultipleChoice id="MCQ-REG-00476">
 
@@ -817,6 +884,8 @@ Points paid on a loan to buy the main home, secured by it, are deductible in ful
 Interest on money borrowed to buy taxable investments is deductible only up to **net investment income**. Any excess carries forward indefinitely.
 
 Net investment income is investment income, such as taxable interest, nonqualified dividends, and short-term capital gains on investments, less any deductible investment expenses. **Qualified dividends and net long-term capital gains are left out** unless the taxpayer elects to have them taxed at ordinary rates instead of the lower capital gain rates. The election can cover just the amount needed, and it gives up the lower rate on that income in exchange for a larger interest deduction now. Investment interest is an itemized deduction.
+
+Say that Nate borrows to buy corporate bonds and pays \$11,000 of interest on the loan. His net investment income for the year is \$7,000, so that is all he may deduct, and the other \$4,000 waits.
 
 <MultipleChoice id="MCQ-REG-00478">
 
@@ -887,9 +956,23 @@ Only the hurricane loss qualifies, because it occurred in a federally declared d
 
 A taxpayer whose property is damaged in a federally declared disaster often needs the tax savings quickly. For such a loss, the Code offers an **election to deduct it on the return for the year before** the disaster year, by filing or amending that return. A loss from a disaster in 2027 can then reduce the taxpayer's 2026 tax, and the refund can arrive long before the 2027 return is filed.
 
+The wildfires around Los Angeles that began on January 7, 2025, were declared a major disaster the next day. The [IRS said](https://www.irs.gov/newsroom/irs-california-wildfire-victims-qualify-for-tax-relief-various-deadlines-postponed-to-oct-15) that people with losses that insurance did not cover could claim them on the return for 2025 or on the one for the year before, 2024, and they had until October 15, 2026, to choose.
+
 The election also changes the arithmetic. The loss is figured as if it occurred in the earlier year, so the 10%-of-AGI floor uses **that year's AGI**. When the taxpayer's income is lower in the earlier year, the election produces a larger deduction as well as an earlier one. The election is due within six months after the original due date, without extensions, of the return for the disaster year.
 
 > **Example:** A federally declared flood in 2027 causes Mason a \$20,100 loss after insurance. His AGI is \$80,000 for 2026 and \$140,000 for 2027. Deducted for 2027, the loss is \$20,100 - \$100 - \$14,000 = \$6,000. If he elects to deduct it on his 2026 return, it is \$20,100 - \$100 - \$8,000 = \$12,000.
+
+```drawing
+# Mason's floor is smaller on the 2026 return
+text: Two bars of Mason's $20,000 loss after insurance and the $100. On the 2027 return, 10% of AGI takes $14,000 and leaves $6,000 to deduct. On the 2026 return, it takes $8,000 and leaves $12,000.
+slide: reg/9.5/early/2
+stack max=20000 On his 2027 return
+- (hatch) 14000 $14,000 ;; 10% of $140,000
+- green 6000 $6,000 ;; Deducted
+stack max=20000 On his 2026 return
+- (hatch) 8000 $8,000 ;; 10% of $80,000
+- green 12000 $12,000 ;; Deducted
+```
 
 <MultipleChoice id="MCQ-REG-00480">
 
@@ -1003,6 +1086,21 @@ Section 199A lets owners of sole proprietorships, partnerships, S corporations, 
 >
 > If the business were an SSTB, only the remaining 60% of its QBI and wages would count (\$90,000 and \$24,000). The same steps would give \$18,000 - 40% × (\$18,000 - \$12,000) = **\$15,600**.
 
+```drawing
+# Ursa's deduction at other incomes
+text: A line chart of the deduction on $150,000 of QBI against taxable income. Up to $201,750, it is $30,000. For Ursa's business, it falls to $20,000 at $276,750 and stays there. For an SSTB, it falls to zero. At Ursa's $231,750, the two are $26,000 and $15,600.
+slide: reg/9.6/mid/5
+chart h=540 x=150..352 y=0..40000:10000 $ xt="201.75 Bottom, 276.75 Top"
+- vline gray 201.75
+- vline gray 276.75
+- line dark 150,30000 201.75,30000
+- line green 201.75,30000 276.75,20000 352,20000 at=282,24500 ;; Not an SSTB
+- line gray 201.75,30000 216.75,22400 231.75,15600 246.75,9600 261.75,4400 276.75,0 352,0 at=290,6500 ;; An SSTB
+- dot green 231.75,26000 at=224,33500 ;; $26,000
+- dot gray 231.75,15600 at=205,7500 ;; $15,600
+small Up: the deduction. Across: her taxable income before it. The phase-in range runs from $201,750 to $276,750.
+```
+
 :::tip[CPA Exam Strategy]
 
 Work a QBI question in this order:
@@ -1112,6 +1210,15 @@ These two deductions take part of a worker's pay out of taxable income. The pay 
 > **Example (tips):** Kai, a single restaurant server, has \$18,000 of qualified tips and MAGI of \$60,000. He deducts **\$18,000**.
 
 > **Example (overtime):** Mia, a single warehouse employee with a regular rate of \$30 an hour, works 200 overtime hours at \$45 an hour, for \$9,000 of overtime pay. Her qualified overtime is only the premium: 200 × \$15 = **\$3,000** (one third of the \$9,000). If her MAGI were \$170,000, the deduction would be reduced by 20 × \$100 = \$2,000, to \$1,000.
+
+```drawing
+# Only the "half" in time and a half counts
+text: A bar of Mia's $9,000 of overtime pay. The regular rate for the 200 hours is $6,000, which is not deducted. The premium is $3,000, which is.
+slide: reg/9.1/below/3
+stack max=9000 200 hours at $45 an hour: $9,000
+- gray 6000 $6,000 ;; The regular rate, $30
+- green 3000 $3,000 ;; The premium, $15
+```
 
 <MultipleChoice id="MCQ-REG-00487">
 

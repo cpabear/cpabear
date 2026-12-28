@@ -3,252 +3,327 @@ number: 1.1
 title: Accounts, debits, and credits // in one picture
 subtitle: Starting from nothing at all
 bear: coins
+voice: Rob
+spoken: shine
 links: Types of Accounts: the chapter and its practice questions
 ---
 
-## Is it a debit or a credit? (hook)
+## Two words that only mean left and right (hook)
 
 ```screen
-# Which one is right?
-[left]
-doc Your bank statement ;; This month
-- @bank $100 deposit | Credit
+# An account is __@ti1 a running list__
+[left 38]
+image ledger 1:1 w=460
 [right]
-doc An accounting book ;; Page 1
-- @book $100 more cash | Debit
+list plain
+- @a1 It follows one thing, // such as __@a1b cash__, or __@a1c a loan__
+- @a2 A debit is an amount on __@a2b* the left__
+- @a3 A credit is an amount on __@a3b* the right__
+- @a4 Neither one means __@a4b=yellow good or bad__
+--- @dep
+# You put __@ti2 $100 in the bank__
+[left 38]
+image deposit 1:1 w=480
+[right]
+list plain
+- @u1 In your own books, // cash gets __@u2 a debit__
+- @u3 On the bank's statement, // your account gets __@u4 a credit__
+big @u5 Who is right? __@u6* Both__
 ```
 
-You put $100 in the bank. [bank] Your bank statement calls that a credit. Then you open an accounting book, [book] and it says that when your cash goes up, that's a debit. So which one is right? They both are, and by the end you'll be able to say why. [title] In this video, you'll build one picture that holds every kind of account there is, and tells you which side is which.
+An account is [ti1] a running list for one thing in a business. [a1] There's an account for [a1b] cash, and there's one for [a1c] the bank loan. Whatever happens goes on those lists as debits and credits. [a2] A debit is an amount on [a2b] the left side. [a3] A credit is an amount on [a3b] the right side. [a4] And that's all they mean. Neither one is [a4b] good or bad. [dep] So why do people mix them up? Say that you put [ti2] $100 in the bank. [u1] You have more cash, and in your own books, that's [u2] a debit. [u3] Then you get the bank's statement, and it says [u4] credit. [u5] It's the same $100, so who's right? [u6] Both of you are, and soon you'll know why. [title] In this video, we'll open a small business. We'll see [money] where its money came from, [sides] which side goes up, [entries] and how to write an entry. Then we'll add [income] sales and costs, [bank] and come back to your $100. After that, there are [contra] accounts that go the other way, [close] and the end of the year. And last, [back] we'll find a missing number.
 
-## What it has, and where that came from (equation)
+## Where the money came from (money)
 
 ```screen
-# Everything a company has came from somewhere
-stack @own max=16 Where the money came from
-- @loan gray 6 $6,000 ;; The bank
-- @own gray 10 $10,000 ;; The owners
-stack @has max=16 What Grizzly has now
-- @has gray 8 $8,000 ;; Cash
-- @truck gray 8 $8,000 ;; Truck
-eq @n1 **Assets** | @n2 = **Liabilities** | @n3 + **Equity**
+# Grizzly Inc. sells __@ti1 coffee from a truck__
+[left 38]
+image coffeetruck 1:1 w=480
+[right]
+list plain
+- @o1 Its owners paid __@o1b $10,000__ for stock
+- @o2 A bank lent it __@o2b $6,000__
+- @o3 The truck cost __@o3b $8,000__
+--- @has
+# What it has always equals __@ti2* where it came from__
+stack max=16000 __@h3 Assets__: what it has
+- @h1 gray 8000 __@h1b $8,000__ ;; Cash that is left
+- @h2 gray 8000 __@h2b $8,000__ ;; The truck
+stack @frm max=16000 Where it came from
+- @f1 gray 6000 __@f1b $6,000__ ;; Liability: the bank's loan
+- @f2 green 10000 __@f2b $10,000__ ;; Equity: the owners' part
+eq @q1 Assets of $16,000 | = liabilities of $6,000 | + equity of $10,000
 ```
 
-Let's start a company. Grizzly Inc. is going to sell coffee from a truck, and it needs money first. [own] The owners put in $10,000, and they get stock in the company for it. [loan] A bank lends it another $6,000. Then Grizzly spends $8,000 on a truck. So what does it have now? [has] $8,000 of cash, [truck] and a truck that cost $8,000. Those two bars are the same length, and they always will be, because everything that a company has came from somewhere. Accountants have names for these. [n1] What the company has is its assets. [n2] What it owes to others is its liabilities. [n3] And what's left for the owners is equity. Assets equal liabilities plus equity. This is called the accounting equation.
+This is Grizzly Inc., and it sells [ti1] coffee from a truck. [o1] To get started, its owners paid [o1b] $10,000 for stock. [o2] A bank lent it [o2b] $6,000. [o3] And then it bought the truck, for [o3b] $8,000. [has] So what does Grizzly have now? [h1] It has [h1b] $8,000 of cash left, [h2] and a truck that cost [h2b] $8,000. Things like those are called [h3] assets. [frm] And where did it all come from? [f1] [f1b] $6,000 came from the bank. Grizzly has to pay that back, so it's a liability. [f2] The other [f2b] $10,000 came from the owners, and their part is called equity. [q1] The two bars are the same length: assets equal liabilities plus equity. That's always true, because everything a business has [ti2] came from somewhere.
 
-## Two sides (sides)
+## Which side goes up (sides)
 
 ```screen
-# Debit is the left side, and credit is the right
-svg h=330
-<rect data-at="a" data-hide="1" x="4" y="74" width="232" height="236" style="fill:var(--tint)" />
-<g><text x="240" y="46" text-anchor="middle" font-weight="500">Assets</text><line x1="0" y1="70" x2="480" y2="70" style="stroke:var(--text);stroke-width:4" /><line x1="240" y1="70" x2="240" y2="310" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="dc"><text x="120" y="116" text-anchor="middle">Debit</text><text x="360" y="116" text-anchor="middle">Credit</text></g>
-<g data-at="a" data-hide="1"><text x="120" y="170" text-anchor="middle" font-weight="500">Up</text><text x="360" y="170" text-anchor="middle">Down</text></g>
-<rect data-at="l" data-hide="1" x="844" y="74" width="232" height="236" style="fill:var(--tint)" />
-<g><text x="840" y="46" text-anchor="middle" font-weight="500">Liabilities</text><line x1="600" y1="70" x2="1080" y2="70" style="stroke:var(--text);stroke-width:4" /><line x1="840" y1="70" x2="840" y2="310" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="dc"><text x="720" y="116" text-anchor="middle">Debit</text><text x="960" y="116" text-anchor="middle">Credit</text></g>
-<g data-at="l" data-hide="1"><text x="960" y="170" text-anchor="middle" font-weight="500">Up</text><text x="720" y="170" text-anchor="middle">Down</text></g>
-<rect data-at="e" data-hide="1" x="1444" y="74" width="232" height="236" style="fill:var(--tint)" />
-<g><text x="1440" y="46" text-anchor="middle" font-weight="500">Equity</text><line x1="1200" y1="70" x2="1680" y2="70" style="stroke:var(--text);stroke-width:4" /><line x1="1440" y1="70" x2="1440" y2="310" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="dc"><text x="1320" y="116" text-anchor="middle">Debit</text><text x="1560" y="116" text-anchor="middle">Credit</text></g>
-<g data-at="e" data-hide="1"><text x="1560" y="170" text-anchor="middle" font-weight="500">Up</text><text x="1320" y="170" text-anchor="middle">Down</text></g>
-<text x="540" y="64" text-anchor="middle" style="font-size:60px">=</text>
-<text x="1140" y="64" text-anchor="middle" style="font-size:60px">+</text>
-text @rule Assets are on the left of the equation, so they go up on the left.
---- @bank
-# Now read the bank statement again
-table left Whose books? | What your $100 is | It goes up with a
-- @you Yours | Cash you have: an asset | **Debit**
-- @they The bank's | Money it owes you: a liability | **Credit**
+# Which side goes up? __@ti1 Look at the equation__
+svg h=200
+<g data-at="as"><text x="220" y="36" text-anchor="middle" font-weight="500">Assets</text><line x1="0" y1="62" x2="440" y2="62" style="stroke:var(--text);stroke-width:4" /><line x1="220" y1="62" x2="220" y2="190" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="106" y="108" text-anchor="middle">Debit</text><text class="ax" x="334" y="108" text-anchor="middle">Credit</text></g>
+<text x="106" y="164" text-anchor="middle" data-at="as1" hl="as1*">Up</text>
+<text x="334" y="164" text-anchor="middle" data-at="as2">Down</text>
+<g data-at="li"><text x="790" y="36" text-anchor="middle" font-weight="500">Liabilities</text><line x1="570" y1="62" x2="1010" y2="62" style="stroke:var(--text);stroke-width:4" /><line x1="790" y1="62" x2="790" y2="190" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="676" y="108" text-anchor="middle">Debit</text><text class="ax" x="904" y="108" text-anchor="middle">Credit</text></g>
+<text x="904" y="164" text-anchor="middle" data-at="li1" hl="li1*">Up</text>
+<text x="676" y="164" text-anchor="middle" data-at="li2">Down</text>
+<g data-at="qu"><text x="1360" y="36" text-anchor="middle" font-weight="500">Equity</text><line x1="1140" y1="62" x2="1580" y2="62" style="stroke:var(--text);stroke-width:4" /><line x1="1360" y1="62" x2="1360" y2="190" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="1246" y="108" text-anchor="middle">Debit</text><text class="ax" x="1474" y="108" text-anchor="middle">Credit</text></g>
+<text x="1474" y="164" text-anchor="middle" data-at="qu1" hl="qu1*">Up</text>
+<text x="1246" y="164" text-anchor="middle" data-at="qu2">Down</text>
+<text x="505" y="40" text-anchor="middle" data-at="li" style="font-size:1.3em">=</text><text x="1075" y="40" text-anchor="middle" data-at="qu" style="font-size:1.3em">+</text>
+text @rul Left of the equals sign goes up __@rul1 on the left__, // and right of it goes up __@rul2 on the right__
+--- @scl
+# Every entry has __@ti2 equal debits and credits__
+[left 38]
+image scale 1:1 w=460
+[right]
+list plain
+- @s1 A debit is __@s1b not always an increase__
+- @s2 A credit is __@s2b not always a decrease__
+- @s3 But the debits and credits in an entry // are __@s3b* always the same amount__
 ```
 
-Now, a company keeps a separate record for each thing it tracks, like cash, or the bank loan. Each record is an account, and it's drawn as a big letter T, so that it has two sides. [dc] The left side is called debit. The right side is called credit. That's all the words mean: left, and right. Debit doesn't mean bad, and credit doesn't mean good. So which side makes an account go up? Look at where it sits in the equation. [a] Assets are on the left, so they go up on the left, with a debit. They go down on the right. [l] Liabilities are on the right side of the equation, so they go up on the right, with a credit. [e] And so does equity. [rule] The side that makes an account go up is called its normal balance. [bank] So let's go back to your $100. [you] In your books, it's cash that you have. That's an asset, so it goes up with a debit. [they] But in the bank's books, it's money that the bank owes to you. That's a liability, and it goes up with a credit. Your bank statement is written from the bank's side.
+Now, which side goes up? [ti1] Look at the equation. [as] Assets are on its left, so they go up [as1] on the left, with a debit. [as2] They go down on the right. [li] Liabilities are on the other side of the equals sign, so they're the other way around. They go up [li1] on the right, with a credit, [li2] and down on the left. [qu] Equity is on that side, too. It goes up [qu1] on the right, [qu2] and down on the left. [rul] So left goes up [rul1] on the left, and right goes up [rul2] on the right. [scl] [s1] That means a debit [s1b] isn't always an increase. It is for cash, but not for a loan. [s2] And a credit [s2b] isn't always a decrease. [s3] But in every entry, the debits and the credits are [ti2] equal. [s3b] That's what keeps the two bars the same length.
 
-## Writing it down (entries)
+## The first three entries (entries)
 
 ```screen
-# Every entry has two sides that match
-[left 56]
-journal Stock issued
-- @s1 Dr Cash | 10,000
-- @s2 Cr Common stock | 10,000
-journal Bank loan
-- @b1 Dr Cash | 6,000
-- @b2 Cr Notes payable | 6,000
-[right]
-text @eqs The ==@eqs+0.6 debits equal the credits==, // every time.
---- @tk
-# Cash goes down on the right
-[left]
-journal Truck
-- @t1 Dr Equipment | 8,000
-- @t2 Cr Cash | 8,000
-[right]
+# First, __@ti1 the owners buy stock__
+journal Grizzly Inc. sells stock
+- @j1 Dr __@j1b Cash__ | ((@j1c 10,000))
+- @j2 Cr __@j2b Common stock__ | ((@j2c 10,000))
+text @j3 The debit is first, and __@j3b the credit is under it__, to the right
+--- @ln
+# Then __@ti2 the bank lends the money__
+journal Grizzly Inc. borrows
+- @l1 Dr __@l1b Cash__ | ((@l1c 6,000))
+- @l2 Cr __@l2b Notes payable__ | ((@l2c 6,000))
+text @l3 An asset is up, and __@l3b a liability is up__
+--- @csh
+# So how much __@ti4 cash is left__?
 tacct Cash
-- @cash left Stock | 10,000
-- @cash left Loan | 6,000
-- @out right Truck | 8,000
-- @bal left (total) Balance | 8,000
+- @c1 left Stock | ((@c1b 10,000))
+- @c2 left Loan | ((@c2b 6,000))
+- @c3 right Truck | ((@c3b=black 8,000))
+- @c4 left (total) Balance | ((@c4b 8,000))
+text @c5 Its __@c5b* normal balance__ is on the side where it goes up
+--- @tk
+# Here is the entry for __@ti3 the truck__
+journal Grizzly Inc. pays cash for a truck
+- @k1 Dr __@k1b Equipment__ | ((@k1c 8,000))
+- @k2 Cr __@k2b Cash__ | ((@k2c 8,000))
+text @k3 One asset is up, and __@k3b another asset is down__
 ```
 
-Now you can write down what happened. When the owners buy the stock, [s1] cash goes up. It's an asset, so debit cash for $10,000. [s2] Equity goes up too, so credit common stock. When the bank lends the money, [b1] debit cash for $6,000. [b2] A liability goes up, so credit notes payable. These are called journal entries. The debit comes first, with the credit under it and to the right. [eqs] And in every one, the debits equal the credits. That's what keeps the two bars the same length. [tk] And then the truck. [t1] Equipment is an asset, and it goes up: debit $8,000. [t2] Cash goes down, and an asset goes down on the right: credit cash. [cash] So here's the cash account so far. $16,000 came in on the left. [out] $8,000 went out on the right. [bal] And $8,000 is left.
+Let's write down what happened. First, [ti1] the owners buy stock. [j1] Cash is an asset, and it goes up, so debit [j1b] cash for [j1c] $10,000. [j2] The owners' part goes up, too, so credit [j2b] common stock for [j2c] the same amount. [j3] The debit is written first, [j3b] and the credit goes under it, a little to the right. [ln] Then [ti2] the bank lends the money. [l1] [l1b] Cash is up again, so debit [l1c] $6,000. [l2] Grizzly also owes more than before, so credit [l2b] notes payable, [l2c] $6,000. [l3] That's [l3b] a liability going up. [csh] So how much [ti4] cash is left? [c1] In the cash account, there's [c1b] $10,000 on the left from the stock, [c2] and [c2b] $6,000 from the loan. [c3] Then Grizzly buys the truck, so [c3b] $8,000 goes out, on the right. [c4] That leaves [c4b] $8,000, on the left. [c5] The side where an account goes up is called its [c5b] normal balance. [tk] And here's the entry for [ti3] the truck. [k1] Debit [k1b] equipment for [k1c] $8,000, [k2] and credit [k2b] cash for [k2c] the same amount. [k3] One asset went up, [k3b] and another one went down. So the total didn't change, and the owners' part didn't, either.
 
-## Earning and spending (income)
+## Sales and costs (income)
 
 ```screen
-# Revenue and expenses live inside equity
-svg h=600
-<rect data-at="open" data-hide="1" x="4" y="70" width="232" height="126" style="fill:var(--tint)" />
-<g><text x="240" y="42" text-anchor="middle" font-weight="500">Assets</text><line x1="0" y1="66" x2="480" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="240" y1="66" x2="240" y2="196" style="stroke:var(--text);stroke-width:4" /></g>
-<g><text x="120" y="112" text-anchor="middle">Debit</text><text x="360" y="112" text-anchor="middle">Credit</text></g>
-<g data-at="open" data-hide="1"><text x="120" y="166" text-anchor="middle" font-weight="500">Up</text><text x="360" y="166" text-anchor="middle">Down</text></g>
-<rect data-at="open" data-hide="1" x="844" y="70" width="232" height="126" style="fill:var(--tint)" />
-<g><text x="840" y="42" text-anchor="middle" font-weight="500">Liabilities</text><line x1="600" y1="66" x2="1080" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="840" y1="66" x2="840" y2="196" style="stroke:var(--text);stroke-width:4" /></g>
-<g><text x="720" y="112" text-anchor="middle">Debit</text><text x="960" y="112" text-anchor="middle">Credit</text></g>
-<g data-at="open" data-hide="1"><text x="960" y="166" text-anchor="middle" font-weight="500">Up</text><text x="720" y="166" text-anchor="middle">Down</text></g>
-<rect data-at="open" data-hide="1" x="1444" y="70" width="232" height="126" style="fill:var(--tint)" />
-<g><text x="1440" y="42" text-anchor="middle" font-weight="500">Equity</text><line x1="1200" y1="66" x2="1680" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="1440" y1="66" x2="1440" y2="196" style="stroke:var(--text);stroke-width:4" /></g>
-<g><text x="1320" y="112" text-anchor="middle">Debit</text><text x="1560" y="112" text-anchor="middle">Credit</text></g>
-<g data-at="open" data-hide="1"><text x="1560" y="166" text-anchor="middle" font-weight="500">Up</text><text x="1320" y="166" text-anchor="middle">Down</text></g>
-<text x="540" y="60" text-anchor="middle" style="font-size:60px">=</text>
-<text x="1140" y="60" text-anchor="middle" style="font-size:60px">+</text>
-<g data-at="rev"><line x1="1560" y1="196" x2="1560" y2="262" style="stroke:var(--quiet);stroke-width:3" /></g><g data-at="exp"><line x1="1320" y1="196" x2="1320" y2="230" style="stroke:var(--quiet);stroke-width:3" /><line x1="1320" y1="230" x2="990" y2="230" style="stroke:var(--quiet);stroke-width:3" /><line x1="990" y1="230" x2="990" y2="262" style="stroke:var(--quiet);stroke-width:3" /></g>
-<rect data-at="revu" data-hide="1" x="1474" y="344" width="202" height="126" style="fill:var(--tint)" />
-<g data-at="rev"><text x="1470" y="316" text-anchor="middle" font-weight="500">Revenues</text><line x1="1260" y1="340" x2="1680" y2="340" style="stroke:var(--text);stroke-width:4" /><line x1="1470" y1="340" x2="1470" y2="470" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="rev"><text x="1365" y="386" text-anchor="middle">Debit</text><text x="1575" y="386" text-anchor="middle">Credit</text></g>
-<g data-at="revu" data-hide="1"><text x="1575" y="440" text-anchor="middle" font-weight="500">Up</text><text x="1365" y="440" text-anchor="middle">Down</text></g>
-<rect data-at="expu" data-hide="1" x="784" y="344" width="202" height="126" style="fill:var(--tint)" />
-<g data-at="exp"><text x="990" y="316" text-anchor="middle" font-weight="500">Expenses</text><line x1="780" y1="340" x2="1200" y2="340" style="stroke:var(--text);stroke-width:4" /><line x1="990" y1="340" x2="990" y2="470" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="exp"><text x="885" y="386" text-anchor="middle">Debit</text><text x="1095" y="386" text-anchor="middle">Credit</text></g>
-<g data-at="expu" data-hide="1"><text x="885" y="440" text-anchor="middle" font-weight="500">Up</text><text x="1095" y="440" text-anchor="middle">Down</text></g>
-<text data-at="sale" x="0" y="340" font-weight="500">$3,000 of coffee sold</text>
-<text data-at="cup" x="0" y="386" class="ax">Cash up: debit</text>
-<text data-at="revu" x="0" y="432" class="ax">Revenue up: credit</text>
-<text data-at="paid" x="0" y="500" font-weight="500">$1,800 of costs paid</text>
-<text data-at="expu" x="0" y="546" class="ax">Expenses up: debit</text>
-<text data-at="cdn" x="0" y="592" class="ax">Cash down: credit</text>
-<g data-at="gl"><text x="1470" y="526" text-anchor="middle" class="ax">Gains go here too</text><text x="990" y="526" text-anchor="middle" class="ax">Losses go here too</text></g>
---- @close
-# Income accounts start over every year
-table left Kind | Accounts | At year-end
-- @perm Permanent | Assets, liabilities, equity | Carry on
-- @temp Temporary | Revenues, expenses, gains, losses | Back to zero
-small @re The difference, net income, moves into an equity account called retained earnings.
+# In Year 1, the truck __@ti1 opens for business__
+[left 38]
+image coffee-line 1:1 w=480
+[right]
+list plain
+- @i1 It sells __@i1b $30,000__ of coffee
+- @i2 It pays __@i2b $18,000__ of costs
+- @i3 What is left __@i3b* belongs to the owners__
+--- @one
+# This is __@ti2 the one picture__ to remember
+svg h=430
+<g data-at="one"><text x="220" y="36" text-anchor="middle" font-weight="500">Assets</text><line x1="0" y1="62" x2="440" y2="62" style="stroke:var(--text);stroke-width:4" /><line x1="220" y1="62" x2="220" y2="190" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="106" y="108" text-anchor="middle">Debit</text><text class="ax" x="334" y="108" text-anchor="middle">Credit</text></g>
+<text x="106" y="164" text-anchor="middle" data-at="one">Up</text>
+<text x="334" y="164" text-anchor="middle" data-at="one">Down</text>
+<g data-at="one"><text x="790" y="36" text-anchor="middle" font-weight="500">Liabilities</text><line x1="570" y1="62" x2="1010" y2="62" style="stroke:var(--text);stroke-width:4" /><line x1="790" y1="62" x2="790" y2="190" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="676" y="108" text-anchor="middle">Debit</text><text class="ax" x="904" y="108" text-anchor="middle">Credit</text></g>
+<text x="904" y="164" text-anchor="middle" data-at="one">Up</text>
+<text x="676" y="164" text-anchor="middle" data-at="one">Down</text>
+<g data-at="one"><text x="1360" y="36" text-anchor="middle" font-weight="500">Equity</text><line x1="1140" y1="62" x2="1580" y2="62" style="stroke:var(--text);stroke-width:4" /><line x1="1360" y1="62" x2="1360" y2="190" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="1246" y="108" text-anchor="middle">Debit</text><text class="ax" x="1474" y="108" text-anchor="middle">Credit</text></g>
+<text x="1474" y="164" text-anchor="middle" data-at="one">Up</text>
+<text x="1246" y="164" text-anchor="middle" data-at="one">Down</text>
+<text x="505" y="40" text-anchor="middle" data-at="one" style="font-size:1.3em">=</text><text x="1075" y="40" text-anchor="middle" data-at="one" style="font-size:1.3em">+</text>
+<line data-at="rv" x1="1474" y1="190" x2="1474" y2="236" style="stroke:var(--quiet);stroke-width:3" />
+<g data-at="ex"><line x1="1246" y1="190" x2="1246" y2="212" style="stroke:var(--quiet);stroke-width:3" /><line x1="1246" y1="212" x2="880" y2="212" style="stroke:var(--quiet);stroke-width:3" /><line x1="880" y1="212" x2="880" y2="236" style="stroke:var(--quiet);stroke-width:3" /></g>
+<g data-at="rv"><text x="1360" y="272" text-anchor="middle" font-weight="500">Revenues, gains</text><line x1="1140" y1="298" x2="1580" y2="298" style="stroke:var(--text);stroke-width:4" /><line x1="1360" y1="298" x2="1360" y2="426" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="1246" y="344" text-anchor="middle">Debit</text><text class="ax" x="1474" y="344" text-anchor="middle">Credit</text></g>
+<text x="1474" y="400" text-anchor="middle" data-at="rv1" hl="rv1*">Up</text>
+<text x="1246" y="400" text-anchor="middle" data-at="rv2">Down</text>
+<g data-at="ex"><text x="880" y="272" text-anchor="middle" font-weight="500">Expenses, losses</text><line x1="660" y1="298" x2="1100" y2="298" style="stroke:var(--text);stroke-width:4" /><line x1="880" y1="298" x2="880" y2="426" style="stroke:var(--text);stroke-width:4" /><text class="ax" x="766" y="344" text-anchor="middle">Debit</text><text class="ax" x="994" y="344" text-anchor="middle">Credit</text></g>
+<text x="766" y="400" text-anchor="middle" data-at="ex1" hl="ex1*">Up</text>
+<text x="994" y="400" text-anchor="middle" data-at="ex2">Down</text>
+--- @sal
+# Sales go up __@ti3 with a credit__
+journal Coffee sold in Year 1
+- @s1 Dr __@s1b Cash__ | ((@s1c 30,000))
+- @s2 Cr __@s2b Sales revenue__ | ((@s2c 30,000))
+--- @cst
+# Costs go up __@ti4 with a debit__
+journal Costs paid in Year 1
+- @t1 Dr __@t1b Operating expenses__ | ((@t1c 18,000))
+- @t2 Cr __@t2b Cash__ | ((@t2c 18,000))
 ```
 
-[open] Now Grizzly opens for business, [sale] and sells $3,000 of coffee. [cup] Its cash goes up, so there's a debit. What gets the credit? Nobody lent it this money, and the owners didn't put it in. Grizzly earned it, so it belongs to the owners. Equity goes up. But Grizzly wants to see how much it earned, so this kind of equity gets an account of its own. [rev] It's called revenue. [revu] Equity goes up on the right, so revenue does too. Now the other direction. [paid] Grizzly pays $1,800 for milk, beans, and wages, [exp] which are its expenses. That leaves less for the owners. Equity goes down on the left, [expu] so an expense goes up on the left, with a debit. [cdn] And cash goes down, with a credit. This is the one that trips people up. An expense takes a debit because it makes equity smaller. [gl] Gains and losses work the same way. They're for things outside the main business, such as selling the truck. [close] There's one more difference. [perm] Assets, liabilities, and equity carry on from year to year. [temp] But revenues, expenses, gains, and losses measure one year, so at the end of it, they go back to zero. [re] Revenues and gains, less expenses and losses, are the company's net income, and that moves into an equity account called retained earnings.
+Now the truck [ti1] opens for business. [i1] In Year 1, it sells [i1b] $30,000 of coffee, [i2] and it pays [i2b] $18,000 for milk, beans, wages, and other costs. [i3] Who gets what's left? [i3b] The owners do, so sales and costs are really about equity. [one] This is [ti2] the one picture to remember. [rv] Revenue makes the owners' part bigger, so it goes up where equity does, [rv1] on the right. [rv2] Gains are the same. [ex] Expenses make it smaller, so they go up [ex1] on the left. [ex2] That's the same for losses. [sal] So for the coffee, [s1] debit [s1b] cash for [s1c] $30,000, [s2] and [ti3] credit [s2b] sales revenue [s2c] for the same amount. [cst] For the costs, [t1] [ti4] debit [t1b] operating expenses for [t1c] $18,000, [t2] and credit [t2b] cash, because [t2c] that money went out.
+
+## Back to your $100 (bank)
+
+```screen
+# The same $100, on __@ti1 two sets of books__
+buckets h=200
+- @y0 ![wallet] In your books
+  - @y1 Cash you have: __@y1b an asset__
+  - @y2 It goes up with __@y2b* a debit__
+- @b0 ![bank] In the bank's books
+  - @b1 Cash it owes you: __@b1b a liability__
+  - @b2 It goes up with __@b2b* a credit__
+--- @stm
+# Your statement comes from __@ti3* the bank's books__
+[left 38]
+image deposit 1:1 w=480
+[right]
+list plain
+- @c1 The bank credits your account: // __@c1b it owes you more__
+- @c2 The bank debits your account: // __@c2b=yellow it owes you less__
+--- @wf
+# For a bank, deposits are __@ti2 a debt__
+logo wells-fargo
+stack max=2150 Where Wells Fargo's __@w0 $2.15 trillion__ of assets came from
+- @w1 green 1430 __@w1b $1.43 trillion__ ;; Customers' deposits
+- @w2 gray 540 $540 billion ;; Other liabilities
+- @w3 gray 180 $180 billion ;; Equity
+text @w4 Its largest liability is __@w4b* its customers' money__
+small Rounded, from Wells Fargo's Form 10-K for 2025
+```
+
+Now you can answer the question about your $100. There are [ti1] two sets of books. [y0] [y1] In yours, it's cash you have. That's [y1b] an asset, [y2] so it goes up with [y2b] a debit. [b0] [b1] But the bank has to give that money back whenever you ask. So in its books, it's [b1b] a liability, [b2] and it goes up with [b2b] a credit. [stm] And your statement comes from [ti3] the bank's books. [c1] So when the bank credits your account, [c1b] it owes you more. [c2] When it debits your account, [c2b] it owes you less. [wf] You can see that on a real balance sheet. At the end of 2025, Wells Fargo had assets of about [w0] $2.15 trillion. Where did it all come from? [w1] About [w1b] $1.43 trillion was deposits, [ti2] and that's money it owes. [w2] The other liabilities were about $540 billion, [w3] and equity was about $180 billion. [w4] So the biggest thing that Wells Fargo owes is [w4b] its customers' own money.
 
 ## Accounts that go the other way (contra)
 
 ```screen
-# Some accounts are there to subtract
-[left 50]
-table The truck, one year later |
-- @cost Equipment | $8,000
-- @ad ==@ad Accumulated depreciation== | (1,000)
-- @net (double) On the balance sheet | $7,000
+# After a year, the truck is __@ti1 partly used up__
+[left 38]
+image old-coffeetruck 1:1 w=480
 [right]
-text @why A contra account goes up on the opposite side from the account it reduces.
---- @three
-# It takes the opposite side
-table left Contra account | What it reduces | It goes up with a
-- @c1 Accumulated depreciation | An asset | **Credit**
-- @c2 Discount on bonds payable | A liability | **Debit**
-- @c3 Treasury stock | Equity | **Debit**
+list plain
+- @d1 It cost __@d1b $8,000__
+- @d2 It should last __@d2b eight years__
+- @d3 So each year uses up __@d3b* $1,000__
+--- @dpe
+# __@ti2=yellow Do not credit the truck__ itself
+journal December 31, Year 1
+- @e1 Dr __@e1b Depreciation expense__ | ((@e1c 1,000))
+- @e2 Cr __@e2b* Accumulated depreciation__ | ((@e2c 1,000))
+text @e3 This is __@e3b a contra account__: it has the opposite balance
+--- @bsh
+# Now you can see __@ti3 both numbers__
+statement Grizzly Inc. ;; Balance sheet, December 31, Year 1 | Year 1
+- @n1 Equipment, __@n1b at cost__ | $8,000
+- @n2 __@n2b Less accumulated depreciation__ | (1,000)
+- @n3 (double) __@n3b=arrow Equipment, net__ | @n3c $7,000
+--- @wfl
+# Wells Fargo has __@ti5 a bigger one__
+logo wells-fargo
+statement Wells Fargo ;; Balance sheet, December 31, 2025 | 2025
+- @w5 Loans | $986 billion
+- @w6 __@w6b Less allowance for loan losses__ | (14 billion)
+- @w7 (double) __@w7b=arrow Net loans__ | @w7c $972 billion
+text @w8 The $14 billion is what it does __@w8b=yellow not expect to collect__
+small Rounded, from Wells Fargo's Form 10-K for 2025
+--- @mor
+# A contra account takes __@ti4 the other side__
+table Contra account | It lowers | Balance
+- @r1 __@r1b Allowance for credit losses__ | Receivables | @r1c Credit
+- @r2 __@r2b Discount on bonds payable__ | Bonds payable | @r2c Debit
+- @r3 __@r3b Treasury stock__ | Equity | @r3c Debit
+- @r4 __@r4b Sales returns and allowances__ | Sales revenue | @r4c Debit
 ```
 
-There's one last kind of account. [cost] Grizzly's truck cost $8,000. After a year of driving, say that $1,000 of that has been used up. Grizzly could just lower the $8,000, but then you'd never know what the truck cost. [ad] So it puts the $1,000 in a separate account, called accumulated depreciation. [net] The balance sheet shows one less the other. [why] That's a contra account. Its job is to reduce another account, so it goes up on the opposite side. [three] There are three to know now. [c1] Accumulated depreciation reduces an asset, so it goes up with a credit. [c2] A discount on bonds payable, which you'll meet later in the series, reduces a liability, so it goes up with a debit. [c3] And treasury stock is a company's own stock that it has bought back. It reduces equity, so it's a debit too.
+Some accounts go the other way on purpose. After a year, the truck is [ti1] partly used up. [d1] It cost [d1b] $8,000, [d2] and it should last [d2b] eight years. [d3] So each year uses up [d3b] $1,000 of it. [dpe] [e1] Debit [e1b] depreciation expense for [e1c] $1,000. [e2] But [ti2] don't credit the truck itself. Credit [e2b] accumulated depreciation [e2c] instead. [e3] That's called [e3b] a contra account. It stays beside another account, and it has the opposite balance. [bsh] So on the balance sheet, you can see [ti3] both numbers: [n1] [n1b] what the truck cost, [n2] and [n2b] how much of it is used up. [n3] That leaves [n3b] equipment at [n3c] $7,000. [wfl] Banks have [ti5] a bigger one. [w5] At the end of 2025, people and companies owed Wells Fargo $986 billion on their loans. [w6] A contra account, [w6b] the allowance, takes off $14 billion. [w8] That's the part it [w8b] doesn't expect to collect. [w7] [w7b] So its loans are on the balance sheet at [w7c] $972 billion. [mor] Whatever the contra account is, it takes [ti4] the other side from its partner. [r1] The [r1b] allowance lowers receivables, [r1c] so it has a credit balance. [r2] A [r2b] discount on bonds lowers a liability, [r2c] so that's a debit. [r3] [r3b] Treasury stock lowers equity, [r3c] so it's a debit, too. [r4] And [r4b] sales returns lower revenue. [r4c] That's a debit again.
 
-## Say the side (quiz)
-
-```screen
-# Which side makes each one go up?
-table left Account | It goes up with a | Because
-- @q1 Wages payable | @a1! **Credit** | @a1! It's a liability
-- @q2 Rent expense | @a2! **Debit** | @a2! It's an expense
-- @q3 Gain on selling the truck | @a3! **Credit** | @a3! It's like a revenue
-- @q4 Dividends | @a4! **Debit** | @a4! It lowers equity
-note @dealer DEALER ;; Dividends, expenses, assets: debit. Liabilities, equity, revenues: credit.
-```
-
-Try to say the side before I do. [q1] Wages payable. [pause 1.5] [a1] That's money owed to employees, a liability, so credit. [q2] Rent expense. [pause 1] [a2] Debit. [q3] A gain on the sale of the truck. [pause 1] [a3] Credit, like a revenue. [q4] And a dividend, which is cash paid out to the owners. [pause 1] [a4] It lowers equity, so debit. [dealer] There's a word that helps: {DEALER|dealer}. Dividends, expenses, and assets go up with a debit. Liabilities, equity, and revenues go up with a credit.
-
-## Why equity moved (change)
+## The end of the year (close)
 
 ```screen
-# Equity moves for two reasons: owners and income
-eq @as $30,000 | @li - $12,000 | @ch = **$18,000**
-bridge h=440 $ min=0
-- @st (start) Stock issued | 5,000
-- @dv Dividends | -4,000
-- @ni Net income | +17,000
-- @ch (total) Change in equity | 18,000
-```
-
-Now let's use the picture to solve a problem. In its second year, [as] Grizzly's assets go up by $30,000, [li] and its liabilities go up by $12,000. What was its net income? Start with the equation. Equity went up by the difference, [ch] $18,000. But that isn't net income yet, because owners change equity too. [st] This year they bought $5,000 of new stock. That made equity bigger, and Grizzly didn't earn it. [dv] And they took out $4,000 of dividends. That made equity smaller, and it wasn't an expense. Net income is whatever explains the rest. So take the $18,000, subtract what the owners put in, add back what they took out, [ni] and net income was $17,000. If Grizzly had bought back some of its own stock, that would be money going out to owners too. You'd add it back, just like the dividends.
-
-## The whole picture (recap)
-
-```screen
-# Here is the whole picture
-svg h=565
-<rect data-at="a" data-hide="1" x="4" y="70" width="232" height="222" style="fill:var(--tint)" />
-<g data-at="a"><text x="240" y="42" text-anchor="middle" font-weight="500">Assets</text><line x1="0" y1="66" x2="480" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="240" y1="66" x2="240" y2="292" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="a"><text x="120" y="112" text-anchor="middle">Debit</text><text x="360" y="112" text-anchor="middle">Credit</text></g>
-<g data-at="a" data-hide="1"><text x="120" y="166" text-anchor="middle" font-weight="500">Up</text><text x="360" y="166" text-anchor="middle">Down</text></g>
-<g data-at="c" data-hide="1"><text x="360" y="226" text-anchor="middle" class="ax sm">Accumulated</text><text x="360" y="268" text-anchor="middle" class="ax sm">depreciation</text></g>
-<rect data-at="l" data-hide="1" x="844" y="70" width="232" height="222" style="fill:var(--tint)" />
-<g data-at="l"><text x="840" y="42" text-anchor="middle" font-weight="500">Liabilities</text><line x1="600" y1="66" x2="1080" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="840" y1="66" x2="840" y2="292" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="l"><text x="720" y="112" text-anchor="middle">Debit</text><text x="960" y="112" text-anchor="middle">Credit</text></g>
-<g data-at="l" data-hide="1"><text x="960" y="166" text-anchor="middle" font-weight="500">Up</text><text x="720" y="166" text-anchor="middle">Down</text></g>
-<g data-at="c" data-hide="1"><text x="720" y="226" text-anchor="middle" class="ax sm">Discount</text><text x="720" y="268" text-anchor="middle" class="ax sm">on bonds</text></g>
-<rect data-at="l" data-hide="1" x="1444" y="70" width="232" height="222" style="fill:var(--tint)" />
-<g data-at="l"><text x="1440" y="42" text-anchor="middle" font-weight="500">Equity</text><line x1="1200" y1="66" x2="1680" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="1440" y1="66" x2="1440" y2="292" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="l"><text x="1320" y="112" text-anchor="middle">Debit</text><text x="1560" y="112" text-anchor="middle">Credit</text></g>
-<g data-at="l" data-hide="1"><text x="1560" y="166" text-anchor="middle" font-weight="500">Up</text><text x="1320" y="166" text-anchor="middle">Down</text></g>
-<g data-at="c" data-hide="1"><text x="1320" y="226" text-anchor="middle" class="ax sm">Treasury</text><text x="1320" y="268" text-anchor="middle" class="ax sm">stock</text></g>
-<text x="540" y="60" text-anchor="middle" style="font-size:60px" data-at="l">=</text>
-<text x="1140" y="60" text-anchor="middle" style="font-size:60px" data-at="l">+</text>
-<g data-at="r"><line x1="1560" y1="292" x2="1560" y2="350" style="stroke:var(--quiet);stroke-width:3" /></g><g data-at="x"><line x1="1320" y1="292" x2="1320" y2="322" style="stroke:var(--quiet);stroke-width:3" /><line x1="1320" y1="322" x2="990" y2="322" style="stroke:var(--quiet);stroke-width:3" /><line x1="990" y1="322" x2="990" y2="350" style="stroke:var(--quiet);stroke-width:3" /></g>
-<rect data-at="r" data-hide="1" x="1474" y="434" width="202" height="126" style="fill:var(--tint)" />
-<g data-at="r"><text x="1470" y="406" text-anchor="middle" font-weight="500">Revenues, gains</text><line x1="1260" y1="430" x2="1680" y2="430" style="stroke:var(--text);stroke-width:4" /><line x1="1470" y1="430" x2="1470" y2="560" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="r"><text x="1365" y="476" text-anchor="middle">Debit</text><text x="1575" y="476" text-anchor="middle">Credit</text></g>
-<g data-at="r" data-hide="1"><text x="1575" y="530" text-anchor="middle" font-weight="500">Up</text><text x="1365" y="530" text-anchor="middle">Down</text></g>
-<rect data-at="x" data-hide="1" x="784" y="434" width="202" height="126" style="fill:var(--tint)" />
-<g data-at="x"><text x="990" y="406" text-anchor="middle" font-weight="500">Expenses, losses</text><line x1="780" y1="430" x2="1200" y2="430" style="stroke:var(--text);stroke-width:4" /><line x1="990" y1="430" x2="990" y2="560" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="x"><text x="885" y="476" text-anchor="middle">Debit</text><text x="1095" y="476" text-anchor="middle">Credit</text></g>
-<g data-at="x" data-hide="1"><text x="885" y="530" text-anchor="middle" font-weight="500">Up</text><text x="1095" y="530" text-anchor="middle">Down</text></g>
-```
-
-And here's the picture, all in one place. [a] Assets are on the left, and they go up on the left, with a debit. [l] Liabilities and equity are on the right, and they go up on the right, with a credit. [r] Revenues and gains make equity bigger, so they're credits. [x] Expenses and losses make it smaller, so they're debits. [c] And contra accounts sit on the down side of the account that they reduce.
-
-## Your turn (question)
-
-Now you try one from the book. Polar Co. gives you the change in its assets and its liabilities, and three things that happened with its owners. Your job is to find its net income. It also says that Polar has no other comprehensive income. That's a topic for a later video, and here it means there's nothing extra to take out. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Polar: $100,000
-[left 52]
-table
-- @s1 Assets went up | $150,000
-- @s2 Liabilities went up | (40,000)
-- @s3 (total) Equity went up | $110,000
-- @s4 Stock issued | (50,000)
-- @s5 Treasury stock bought | 15,000
-- @s6 Dividends | 25,000
-- @s7 (double) Net income | $100,000
+# Some accounts __@ti1 start over__ every year
+[left 38]
+image wipe-board 1:1 w=480
 [right]
-answers
-- @ok $100,000
-- @w1 $110,000 ;; The change in equity, owners included
-- @w2 $140,000 ;; Leaves out the liabilities
-- @w3 $200,000 ;; Adds the stock instead of subtracting it
+list plain
+- @p1 Assets, liabilities, and equity // __@p1b carry on__ into next year
+- @p2 Revenues, gains, expenses, and losses // go __@p2b* back to zero__
+--- @clo
+# To empty an account, __@ti2 use the other side__
+journal December 31, Year 1
+- @k1 Dr __@k1b Sales revenue__ | ((@k1c 30,000))
+- @k2 Cr __@k2b Operating expenses__ | ((@k2c=black 18,000))
+- @k3 Cr __@k3b Depreciation expense__ | ((@k3c=black 1,000))
+- @k4 Cr __@k4b* Retained earnings__ | ((@k4c 11,000))
+--- @ret
+# Dividends go __@ti3 straight to retained earnings__
+tacct Retained earnings
+- @m1 right Net income | ((@m1b 11,000))
+- @m2 left Dividends | ((@m2b=black 4,000))
+- @m3 right (total) Balance | ((@m3b 7,000))
+text @m4 A dividend is __@m4b=yellow* not an expense__
+--- @chk
+# The two sides are __@ti4* still equal__
+stack max=23000 Assets on December 31, Year 1: $23,000
+- @x1 gray 16000 __@x1b $16,000__ ;; Cash
+- @x2 gray 7000 __@x2b $7,000__ ;; Truck, net
+stack max=23000 Where they came from: $23,000
+- @x3 gray 6000 __@x3b $6,000__ ;; Loan
+- @x4 gray 10000 __@x4b $10,000__ ;; Common stock
+- @x5 green 7000 __@x5b $7,000__ ;; Retained earnings
 ```
 
-Start with the equation. [s1] Assets went up by $150,000, [s2] and liabilities by $40,000, [s3] so equity went up by $110,000. Now take out what the owners did. [s4] They put in $50,000 for stock, so subtract it. [s5] Polar paid $15,000 to buy back its own stock, so add that. [s6] And add the $25,000 of dividends. [s7] That leaves [ok] $100,000 of net income. [w1] $110,000 is the change in equity, but it stops too soon. The owners are still in there. [w2] $140,000 starts with assets, and forgets that liabilities went up. [w3] And $200,000 adds the new stock, as if Polar had earned it.
+At the end of the year, some accounts [ti1] start over. [p1] Assets, liabilities, and equity [p1b] carry on. [p2] But revenues and expenses only measure one year, so they go [p2b] back to zero. That's called closing the books. [clo] To empty an account, [ti2] use the other side. [k1] [k1b] Sales revenue has a credit of $30,000, so [k1c] debit it. [k2] The expenses have debits, so credit them: [k2b] [k2c] $18,000 for the costs, [k3] [k3b] and [k3c] $1,000 for depreciation. [k4] The difference is net income, [k4c] $11,000, and it goes to [k4b] retained earnings. [ret] Now look inside [ti3] that account. [m1] [m1b] $11,000 came in from net income. [m2] The owners also took out [m2b] $4,000 of dividends. [m4] A dividend [m4b] isn't an expense, so it skips the income statement and comes off here. [m3] That leaves [m3b] $7,000. [chk] So are the two sides still equal? [x1] Grizzly has [x1b] $16,000 of cash, [x2] and the truck at [x2b] $7,000. [x3] On the other side, there's [x3b] $6,000 for the loan, [x4] [x4b] $10,000 of stock, [x5] and [x5b] $7,000 of retained earnings. It's $23,000 on both sides, so they're [ti4] still equal.
+
+## Find the missing number (back)
+
+```screen
+# What if the truck __@ti3 had been an expense__?
+columns h=300
+- (legend) gray Net income for Year 1
+- @f1 The truck is an asset | ((@f1b=black $11,000))
+- @f2 The truck is an expense | ((@f2b $4,000))
+text @f3 Year 1 looks __@f3b=yellow $7,000 too low__, and so do the assets
+--- @puz
+# How much did Grizzly Inc. __@ti1 earn in Year 2__?
+[left 38]
+image teacher 1:1 w=480
+[right]
+list plain
+- @g1 Its assets went up by __@g1b $30,000__
+- @g2 Its liabilities went up by __@g2b $12,000__
+- @g3 So equity went up by __@g3b* $18,000__
+text @g4 That is __@g4b=yellow not all net income__
+--- @brg
+# Net income is __@ti2 what fills the gap__
+bridge h=360 $
+- @v1 (start) Equity, // start of Year 2 | 17,000
+- @v2 New stock | +5,000
+- @v3 Dividends | -4,000
+- @v5 (green) Net income | +17,000
+- @v4 (total) Equity, // end of Year 2 | 35,000
+text @v6 Leave out the stock, and __@v6b=yellow the owners' own money__ looks like income
+small There is no other comprehensive income here
+```
+
+Now turn it around. What if somebody had recorded the truck [ti3] as an expense on the day it was bought? [f1] The right net income is [f1b] $11,000, after $1,000 of depreciation. [f2] With all $8,000 of the truck in expenses, it would be only [f2b] $4,000. [f3] That's [f3b] $7,000 too low, and the assets are too low by the same amount. [puz] The exam can also hide a number and ask you to find it. How much did Grizzly [ti1] earn in Year 2? You don't get an income statement. [g1] But you know that assets went up by [g1b] $30,000, [g2] and liabilities by [g2b] $12,000. [g3] The rest has to be equity, so that went up by [g3b] $18,000. [g4] But [g4b] not all of it is net income. [brg] [v1] Equity started the year at $17,000. [v2] The owners bought $5,000 of new stock, [v3] and they took $4,000 of dividends. [v4] And it has to end at $35,000. [v5] So the piece that [ti2] fills the gap is net income, and it's $17,000. [v6] If you leave out the stock, you count [v6b] the owners' own money as income.
+
+## The whole thing on one screen (recap)
+
+```screen
+# Which side does it go on?
+recap
+- @z1 :wallet: Assets | @z1 Up with __@zz1* a debit__
+- @z2 :landmark: Liabilities and equity | @z2 Up with __@zz2* a credit__
+- @z3 :coffee: Revenues and expenses | @z3 Revenue like equity, and __@zz3* expenses the other way__
+- @z4 :arrow-left-right: A contra account | @z4 __@zz4* The other side__ from its partner
+- @z5 :calendar: Year-end | @z5 Revenues and expenses go to __@zz5* retained earnings__
+- @z6 :search: A missing number | @z6 Start with __@zz6* the equation__
+```
+
+So here's the whole thing. [z1] Assets go up with [zz1] a debit. [z2] Liabilities and equity go up with [zz2] a credit. [z3] Revenue goes up like equity, and [zz3] expenses go the other way. [z4] A contra account takes [zz4] the other side from its partner. [z5] At year-end, revenues and expenses go back to zero, and the difference goes to [zz5] retained earnings. [z6] And when a number is missing, start with [zz6] the equation.
 
 ## Where to go next (outro)
 
-That's the one picture. Whenever an entry confuses you, come back to it. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll look at what to do when cash moves in one year, and the work happens in another. [date] See you there.
+That's accounts, debits, and credits. [links] The full chapter is free on cpabear.com, with practice questions for all of this. [next] In the next video, it's December 31 at a small movie theater. It has paid for things it hasn't used, and it has used things it hasn't paid for. We'll fix both, with adjusting entries. [date] See you there.

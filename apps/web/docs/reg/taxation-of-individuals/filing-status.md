@@ -25,6 +25,25 @@ Marital status is determined on the **last day of the tax year** (December 31 fo
 
 An **interlocutory decree** (a divorce that is not yet final) does not make the taxpayer unmarried. The divorce must be final by December 31.
 
+The divorce also has to be a real one. A Maryland couple got a divorce in Haiti in December 1975 and married each other again in January 1976. That November they got another one, in the Dominican Republic, and in February 1977 they married again. They kept living together, and they filed as unmarried people for both years, to pay less tax. The Tax Court treated them as married for both years, because Maryland would not recognize the divorces. In 1981, a [federal appeals court](https://law.resource.org/pub/us/case/reporter/F2/668/668.F2d.1382.80-1792.html) sent the case back, to ask whether the divorces were a sham.
+
+```drawing
+# On paper, they were divorced on both December 31s
+text: A timeline from December 1975 to February 1977. The couple divorces in December 1975, marries again in January 1976, divorces again in November 1976, and marries again in February 1977. Both times that they are divorced run across a December 31.
+slide: reg/8.8/hook/2
+timeline pad=0 0..12
+- 1.4 December
+- 4 January
+- 8 November
+- 10.6 February
+- span green 1.4..4 Divorced
+- span gray 4..8 Married again
+- span green 8..10.6 Divorced
+- year gray 0..2.7 1975
+- year gray 2.7..9.3 1976
+- year gray 9.3..12 1977
+```
+
 <MultipleChoice id="MCQ-REG-00424">
 
 Which of the following taxpayers is treated as unmarried for all of 2026 in determining filing status?
@@ -47,6 +66,21 @@ Filing status depends on marital status on December 31. A divorce or decree of s
 ## The Five Filing Statuses {/* #the-five-filing-statuses */}
 
 From most to least favorable, the statuses rank this way: married filing jointly (MFJ) and qualifying surviving spouse (QSS) share the widest brackets and the largest standard deduction; head of household (HOH) comes next; then single; then married filing separately (MFS), whose brackets and standard deduction are half of MFJ's. The dollar amounts are indexed each year and are not tested, but the ranking is.
+
+How common they are is another matter. [IRS figures for 2023](https://www.irs.gov/pub/irs-pdf/p4801.pdf) show that half of all returns came from single filers and about a third were joint returns, each of which counts once, for two people. Qualifying surviving spouses filed only about 77,000 of about 160.6 million.
+
+```drawing
+# Half of the returns for 2023 came from single filers
+text: Five columns for the returns filed for 2023: about 80.3 million single, 54.5 million joint, 21.6 million head of household, 4.1 million married filing separately, and about 77,000 qualifying surviving spouse. A joint return counts once, for two people.
+slide: reg/8.8/five
+columns h=330
+- (legend) gray Returns, in millions
+- Single | 80.3
+- MFJ | 54.5
+- HOH | 21.6
+- MFS | 4.1
+- QSS | 0.08
+```
 
 ### 1. Married Filing Jointly (MFJ) {/* #1-married-filing-jointly-mfj */}
 
@@ -110,6 +144,20 @@ QSS lets a surviving spouse keep the MFJ brackets and standard deduction for the
 
 > **Example:** Maria's spouse died in March 2025. Maria files a joint return for 2025. For 2026 and 2027, she files as a qualifying surviving spouse if she keeps a home for her dependent son and does not remarry. In 2028 she becomes HOH or single.
 
+```drawing
+# Two more years of the joint brackets
+text: A timeline of four tax years. Maria files a joint return for 2025, the year of the death. She is a qualifying surviving spouse for 2026 and 2027, and head of household or single from 2028.
+slide: reg/8.8/todd/2
+timeline pad=0 2025..2029
+- span gray 2025..2026 Joint
+- span green 2026..2028 Qualifying surviving spouse
+- span gray 2028..2029 HOH or single
+- year gray 2025..2026 2025
+- year gray 2026..2027 2026
+- year gray 2027..2028 2027
+- year gray 2028..2029 2028
+```
+
 <MultipleChoice id="MCQ-REG-00427">
 
 Ellen's husband died in 2024, and they filed a joint return for that year. Ellen has not remarried. Her son, who is 12 and is her dependent, has lived with her all year in the home she owns, and she pays all the costs of keeping it up. What is Ellen's filing status for 2027?
@@ -155,6 +203,18 @@ A qualifying person must be **related** to the taxpayer. A boyfriend or girlfrie
 5. The taxpayer can claim the child as a dependent, or could except that the taxpayer released the claim to the other parent.
 
 > **Example:** Robin is married but has lived apart from Casey since March 1. Robin keeps up the family home for their daughter all year and pays all of its costs. Because Casey was gone for the last six months of the year, Robin is considered unmarried and files as HOH.
+
+```drawing
+# Casey was gone for all of the last six months
+text: A timeline of one year. Casey moves out on March 1. The period that counts runs from July 1 to December 31, and Casey does not live in the home at any time in it.
+slide: reg/8.8/lila/3
+timeline pad=0 0..12
+- 0 January 1
+- 2 March 1 ;; Casey moves out
+- 6 July 1
+- 12 December 31
+- span green 6..12 The spouse has to be gone for all of this
+```
 
 <MultipleChoice id="MCQ-REG-00428">
 
@@ -243,6 +303,20 @@ Going from a joint return to separate returns is far more limited. Once spouses 
 
 > **Example:** Ivo and Jen file separate 2026 returns on April 15, 2027. In 2029 they learn that a joint return would have cost less. They may file a joint 2026 return as late as April 15, 2030. Had they filed jointly on March 1, 2027, they could have switched to separate returns only until April 15, 2027.
 
+```drawing
+# Ivo and Jen have three years to change to a joint return
+text: A timeline from 2027 to 2030. The window for changing from separate returns to a joint one runs from the due date, April 15, 2027, to April 15, 2030. A change from a joint return to separate ones has to be made by April 15, 2027.
+slide: reg/8.8/sep/4
+timeline pad=0 2027..2031
+- 2027.29 w=360 April 15, 2027 ;; Last day for joint to separate
+- 2030.29 w=360 April 15, 2030 ;; Last day for separate to joint
+- span green 2027.29..2030.29 From separate to joint: 3 years
+- year gray 2027..2028 2027
+- year gray 2028..2029 2028
+- year gray 2029..2030 2029
+- year gray 2030..2031 2030
+```
+
 <MultipleChoice id="MCQ-REG-00431">
 
 Gil and Hana are married. Each obtained an extension and filed a separate 2026 return on October 15, 2027. Neither spouse has received a notice of deficiency, sued for a refund, or settled the year with the IRS. In 2029 they learn that a joint return would have saved them \$3,000. What is the last day on which they may file a joint 2026 return in place of their separate returns?
@@ -288,6 +362,8 @@ The personal exemption deduction is permanently zero under the One Big Beautiful
 
 A person can be a dependent in one of two ways: as a **qualifying child** or as a **qualifying relative**. A few rules apply to both. The dependent generally cannot file a joint return (except one filed only to claim a refund), must be a U.S. citizen, national, or resident (or a resident of Canada or Mexico), and a taxpayer who is someone else's dependent cannot claim dependents of his or her own.
 
+The return also asks for each dependent's Social Security number, and there is a story behind that. The IRS first asked for it on 1987 returns, for every dependent over age 5. About 7 million fewer children were claimed than the year before, a drop of about 9% in all dependents, according to a [1991 newspaper report on an IRS study](https://www.csmonitor.com/1991/0108/afil08a.html). An IRS researcher said that about 80% of the missing children probably never existed.
+
 <MultipleChoice id="MCQ-REG-00432">
 
 Apart from the rules that apply to every dependent, each person below meets the tests to be a qualifying child or qualifying relative of the taxpayer named. Which person may be claimed as a dependent for 2026?
@@ -316,6 +392,16 @@ Three rules apply to every dependent, whether a qualifying child or a qualifying
 | **S**upport | The child did not provide more than half of his or her own support |
 
 When two taxpayers could claim the same child, **tiebreaker rules** decide: a parent wins over a non-parent; between two parents, the one the child lived with longer wins, and if that is equal, the parent with the higher AGI. If the parents do not claim the child, another eligible person may claim the child only if his or her AGI is higher than either parent's.
+
+```drawing
+# Who gets the child when two people qualify
+text: Three steps in order. If just one of the two is a parent, that parent claims the child. If the child lived longer with one parent, that parent does. Otherwise the claim goes to the one with the higher AGI.
+slide: reg/8.9/tie/2
+fork
+- Is just one of them a parent? | Yes > The parent
+- Did the child live longer // with one parent? | Yes > That parent
+- (end) The one with the higher AGI
+```
 
 For divorced or separated parents, the **custodial parent** (the one the child lived with for more nights) may release the dependency claim to the noncustodial parent on Form 8332. The noncustodial parent then claims the child tax credit, but the custodial parent **keeps** HOH status, the earned income credit, and the child and dependent care credit.
 
@@ -389,6 +475,20 @@ A qualifying person generally must live with the taxpayer for more than half the
 
 When no single person provides more than half of a relative's support, a **multiple support agreement** (Form 2120) lets one member of the group claim the relative. The claimant must provide more than 10% of the support, and the group together must provide more than half.
 
+Say that a niece gives 40% of her aunt's support, a nephew 35%, and the aunt's brother 8%, and that the aunt pays the other 17% herself. None of the three gives more than half, but together they give 83%. If the aunt meets the other tests, the niece or the nephew may claim her, as long as the other one signs a statement agreeing not to. The brother may not, because he gives only 8%.
+
+```drawing
+# Two of the three may claim the aunt
+text: A bar of the aunt's support in four parts: 40% from her niece and 35% from her nephew, who may each claim her, 8% from her brother, who gives too little, and 17% that she pays herself.
+slide: reg/8.9/nobody
+stack max=100 The aunt's support
+- green 40 40% ;; Niece
+- green 35 35% ;; Nephew
+- gray 8 8% ;; Brother
+- (hatch) 17 17% ;; Herself
+text Green may claim her: __more than 10%__
+```
+
 <MultipleChoice id="MCQ-REG-00436">
 
 Four siblings provide all the support of their widowed mother, who lives alone and has no gross income. For 2026 their shares of her support are: Ann 45%, Ben 30%, Carl 18%, and Dee 7%. The mother meets every other test to be a qualifying relative. Which of the following statements about claiming her as a dependent is correct?
@@ -438,6 +538,16 @@ Both dependency tests turn on support: a qualifying child must not provide more 
 Scholarships get special treatment. When the person is the taxpayer's child and a full-time student, scholarships he or she receives are left out of the computation entirely, so a large scholarship does not make a student self-supporting.
 
 > **Example:** Hal's mother lives in his home, where her room has a fair rental value of \$6,000 a year. Hal also pays \$3,000 for her food and \$2,000 for her health insurance. She spends \$4,000 of her Social Security benefits on clothing and travel and saves another \$2,000. Her total support is \$6,000 + \$3,000 + \$2,000 + \$4,000 = \$15,000, of which Hal provides \$11,000, more than half.
+
+```drawing
+# Hal gives well over half of the $15,000
+text: A bar of the $15,000 spent on the mother's support. Hal's $11,000 is past the halfway mark at $7,500, and the other $4,000 is her own.
+slide: reg/8.9/support/3
+stack max=15000 Her support
+- green 11000 $11,000 ;; Hal
+- gray 4000 $4,000 ;; Her own money
+- (mark) 7500 Half: $7,500
+```
 
 <MultipleChoice id="MCQ-REG-00438">
 

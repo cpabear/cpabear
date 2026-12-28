@@ -1,0 +1,4 @@
+{
+  "joy": {"shape": "square", "heads": [[0.7, 0.03]], "bears": ["panda"], "shows": "A giant panda in a green cap and a gray vest, with a silver whistle on a cord around its neck, stands in front of a small green camping tent and waves with one paw."},
+  "empty-hall": {"shape": "square", "shows": "A big wooden hall that is only half built, with four bare plank walls, gaps for the windows, and no roof at all, so that the empty inside can be seen from above. A wooden ladder and a small stack of planks lie forgotten on the grass in front of it, on a tile. No bears and no words."}
+}

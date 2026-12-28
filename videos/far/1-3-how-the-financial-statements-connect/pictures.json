@@ -1,0 +1,20 @@
+{
+  "linked-pages": {
+    "shape": "square",
+    "shows": "Five white pages with plain gray lines stand upright in a loose half circle on a tile, and one green string runs from page to page through a small round hole in each, and ties them all together. No words and no numbers."
+  },
+  "night-watch": {
+    "shape": "square",
+    "bears": ["brown"],
+    "shows": "A brown bear in a charcoal guard's jacket and a flat charcoal cap walks past a small white office building with dark windows and a small green alarm box on its wall, and holds a big flashlight that throws a short, soft, pale beam in front of it. The building is low, and it fits inside the picture with empty space around it. No words, no badge with letters, and no dark background."
+  },
+  "guard-payment": {
+    "shape": "square",
+    "bears": ["panda", "brown"],
+    "shows": "On the left, a giant panda in a green apron, a shopkeeper, holds out a neat bundle of plain green banknotes. On the right, a brown bear in a charcoal guard's jacket and a flat charcoal cap takes it with one paw and holds a small white alarm box with one green light in the other. They stand facing each other, side on. No words."
+  },
+  "coffee-spill": {
+    "shape": "square",
+    "shows": "One white page with plain gray lines lies flat on a wooden desk, and a white coffee cup lies tipped over on it. A big brown puddle of coffee covers most of the lines on the page. No words and no numbers."
+  }
+}

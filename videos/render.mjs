@@ -52,6 +52,9 @@ const frames = [...changes].sort((a, b) => a - b);
 
 const shots = mkdtempSync(join(tmpdir(), "cpabear-video-"));
 mkdirSync(shots, { recursive: true });
+// The frames take a gigabyte or two, so they go however this ends: finished, failed, or stopped.
+process.on("exit", () => rmSync(shots, { recursive: true, force: true }));
+for (const signal of ["SIGINT", "SIGTERM", "SIGHUP"]) process.on(signal, () => process.exit(1));
 let nextFrame = 0;
 await Promise.all(workers.map(async ({ browser, page, cdp }) => {
   // Each takes a run of frames at a time, so that it mostly seeks forward.
@@ -73,6 +76,5 @@ const code = await new Promise((done) =>
     "-map", "0:v", "-map", "1:a", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-fps_mode", "cfr", "-r", String(FPS), "-frames:v", String(last - first),
     "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-g", "300", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
     "-c:a", "aac", "-b:a", "128k", "-ac", "2", "-ar", "48000", "-movflags", "+faststart", out], { stdio: "inherit" }).on("close", done));
-rmSync(shots, { recursive: true, force: true });
 if (code) process.exit(code);
 console.log(`${args[0]}: ${last - first} frames, ${frames.length} captured in ${((captured - began) / 1000).toFixed(0)} s, encoded in ${((Date.now() - captured) / 1000).toFixed(0)} s`);

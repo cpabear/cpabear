@@ -34,688 +34,688 @@ that happened in Bear's warehouse
 on the last day of the year.
 
 9
-00:00:27,560 --> 00:00:30,200
+00:00:27,560 --> 00:00:30,280
 And that's not even their biggest problem.
 
 10
-00:00:30,200 --> 00:00:34,866
+00:00:31,830 --> 00:00:36,496
 In this video, we'll follow Bear's
 audit from the first phone call to the
 
 11
-00:00:34,866 --> 00:00:38,797
+00:00:36,496 --> 00:00:40,427
 signed report, and you'll see
 why it takes eight months.
 
 12
-00:00:39,497 --> 00:00:42,026
+00:00:41,977 --> 00:00:44,506
 Why does the bank want an audit at all?
 
 13
-00:00:42,266 --> 00:00:45,539
+00:00:44,746 --> 00:00:48,019
 Well, Bear's managers
 prepared the statements,
 
 14
-00:00:45,539 --> 00:00:48,186
+00:00:48,019 --> 00:00:50,666
 and Bear's managers want the loan.
 
 15
-00:00:48,186 --> 00:00:51,146
+00:00:50,666 --> 00:00:53,626
 So the bank would like
 somebody else to take a look.
 
 16
-00:00:51,146 --> 00:00:52,186
+00:00:53,626 --> 00:00:54,666
 That's us.
 
 17
-00:00:52,186 --> 00:00:55,306
+00:00:54,666 --> 00:00:57,786
 We're Honeycomb and Hollow, a CPA firm.
 
 18
-00:00:55,466 --> 00:00:57,386
+00:00:57,946 --> 00:00:59,866
 The numbers belong to Bear.
 
 19
-00:00:57,386 --> 00:01:01,379
+00:00:59,866 --> 00:01:03,859
 We go and check them, and then we
 give an opinion on whether they're
 
 20
-00:01:01,379 --> 00:01:04,106
+00:01:03,859 --> 00:01:06,586
 presented fairly, in
 all material respects.
 
 21
-00:01:04,106 --> 00:01:07,546
+00:01:06,586 --> 00:01:10,026
 And that opinion gives the
 bank reasonable assurance.
 
 22
-00:01:07,546 --> 00:01:10,666
+00:01:10,026 --> 00:01:13,146
 That's high, but it's not a guarantee.
 
 23
-00:01:10,666 --> 00:01:13,635
+00:01:13,146 --> 00:01:16,115
 We test some of the
 sales, not all of them,
 
 24
-00:01:13,635 --> 00:01:18,506
+00:01:16,115 --> 00:01:20,986
 and somebody who works hard to hide
 a fraud might hide it from us, too.
 
 25
-00:01:18,506 --> 00:01:23,628
+00:01:20,986 --> 00:01:26,108
 And Bear is a private company, so
 we'll follow the AICPA's standards.
 
 26
-00:01:24,328 --> 00:01:27,196
+00:01:27,658 --> 00:01:30,526
 Here's the whole audit on one line.
 
 27
-00:01:27,196 --> 00:01:30,316
+00:01:30,526 --> 00:01:33,646
 In July, we decide if
 we should do it at all.
 
 28
-00:01:30,316 --> 00:01:32,476
+00:01:33,646 --> 00:01:35,806
 In September, we plan.
 
 29
-00:01:32,476 --> 00:01:37,276
+00:01:35,806 --> 00:01:40,606
 In October, we go in, and test how
 well Bear's own controls work.
 
 30
-00:01:37,276 --> 00:01:40,556
+00:01:40,606 --> 00:01:43,886
 On December 31, we're in the warehouse.
 
 31
-00:01:40,556 --> 00:01:44,156
+00:01:43,886 --> 00:01:47,486
 In January and February,
 we test the balances.
 
 32
-00:01:44,156 --> 00:01:47,356
+00:01:47,486 --> 00:01:50,686
 And on March 5, we sign the report.
 
 33
-00:01:47,356 --> 00:01:51,276
+00:01:50,686 --> 00:01:54,606
 Look at how much of that comes
 before the year is even over.
 
 34
-00:01:51,276 --> 00:01:54,931
+00:01:54,606 --> 00:01:58,261
 That's because each step decides
 what the next one has to do.
 
 35
-00:01:55,631 --> 00:01:59,042
+00:01:59,811 --> 00:02:03,222
 It's July, and Bear's
 owner is on the phone.
 
 36
-00:01:59,042 --> 00:02:02,562
+00:02:03,222 --> 00:02:06,742
 Before we do any work,
 there are three checks.
 
 37
-00:02:02,562 --> 00:02:04,322
+00:02:06,742 --> 00:02:08,502
 Do we want this client?
 
 38
-00:02:04,322 --> 00:02:06,685
+00:02:08,502 --> 00:02:10,865
 If we can't trust the people who run it,
 
 39
-00:02:06,685 --> 00:02:09,842
+00:02:10,865 --> 00:02:14,022
 we'd have to wonder about
 every answer they give us.
 
 40
-00:02:09,842 --> 00:02:11,922
+00:02:14,022 --> 00:02:16,102
 And do we have the time?
 
 41
-00:02:11,922 --> 00:02:13,522
+00:02:16,102 --> 00:02:17,702
 Are we independent?
 
 42
-00:02:13,522 --> 00:02:16,190
+00:02:17,702 --> 00:02:20,370
 If somebody on our team
 owned part of Bear,
 
 43
-00:02:16,190 --> 00:02:19,482
+00:02:20,370 --> 00:02:23,662
 the bank would be right to
 ask whose side we're on.
 
 44
-00:02:19,482 --> 00:02:22,402
+00:02:23,662 --> 00:02:26,582
 And what exactly are we agreeing to?
 
 45
-00:02:22,402 --> 00:02:25,962
+00:02:26,582 --> 00:02:30,142
 Those are called the preliminary
 engagement activities.
 
 46
-00:02:25,962 --> 00:02:28,482
+00:02:30,142 --> 00:02:32,662
 And here's what the exam likes about them.
 
 47
-00:02:28,482 --> 00:02:30,410
+00:02:32,662 --> 00:02:34,590
 You do all three every year,
 
 48
-00:02:30,410 --> 00:02:33,682
+00:02:34,590 --> 00:02:37,862
 even for a client that
 you've had for ten years.
 
 49
-00:02:33,682 --> 00:02:36,002
+00:02:37,862 --> 00:02:40,182
 The first one just gets a different name.
 
 50
-00:02:36,002 --> 00:02:41,362
+00:02:40,182 --> 00:02:45,662
 For a new client, it's acceptance,
 and for an old one, it's continuance.
 
 51
-00:02:41,362 --> 00:02:43,762
+00:02:47,212 --> 00:02:49,612
 The third check ends in a letter.
 
 52
-00:02:43,762 --> 00:02:45,842
+00:02:49,612 --> 00:02:51,692
 Bear prepares the statements.
 
 53
-00:02:45,842 --> 00:02:49,122
+00:02:51,692 --> 00:02:54,972
 Bear runs the controls that
 keep mistakes out of them.
 
 54
-00:02:49,122 --> 00:02:52,082
+00:02:54,972 --> 00:02:57,932
 And Bear gives us
 everything that we ask for.
 
 55
-00:02:52,082 --> 00:02:54,962
+00:02:57,932 --> 00:03:00,812
 Our part is the audit, and the opinion.
 
 56
-00:02:54,962 --> 00:02:59,432
+00:03:00,812 --> 00:03:05,282
 If Bear's managers won't agree to
 their part, we shouldn't take the job.
 
 57
-00:03:00,132 --> 00:03:01,462
+00:03:06,832 --> 00:03:08,162
 It's September.
 
 58
-00:03:01,462 --> 00:03:05,342
+00:03:08,162 --> 00:03:12,042
 We talk to the people at Bear,
 and we ask what's changed.
 
 59
-00:03:05,342 --> 00:03:09,092
+00:03:12,042 --> 00:03:15,792
 And we find out that it has
 three big new customers,
 
 60
-00:03:09,092 --> 00:03:12,982
+00:03:15,792 --> 00:03:19,682
 and that its sales team
 gets a bonus on every sale.
 
 61
-00:03:12,982 --> 00:03:16,747
+00:03:19,682 --> 00:03:23,447
 So if the numbers are wrong,
 that's a likely place,
 
 62
-00:03:16,747 --> 00:03:18,902
+00:03:23,447 --> 00:03:25,602
 and it gets the most hours.
 
 63
-00:03:18,902 --> 00:03:21,222
+00:03:25,602 --> 00:03:27,922
 Inventory gets a lot of time, too.
 
 64
-00:03:21,222 --> 00:03:24,822
+00:03:27,922 --> 00:03:31,522
 Then the bills that Bear owes, and cash.
 
 65
-00:03:24,822 --> 00:03:27,462
+00:03:31,522 --> 00:03:34,162
 We put the time where the risk is.
 
 66
-00:03:27,462 --> 00:03:29,622
+00:03:34,162 --> 00:03:36,322
 We plan this at two levels.
 
 67
-00:03:29,622 --> 00:03:31,622
+00:03:36,322 --> 00:03:38,322
 The strategy comes first.
 
 68
-00:03:31,622 --> 00:03:34,232
+00:03:38,322 --> 00:03:40,932
 How big would a mistake
 have to be before it
 
 69
-00:03:34,232 --> 00:03:36,342
+00:03:40,932 --> 00:03:43,042
 mattered to somebody like the bank?
 
 70
-00:03:36,342 --> 00:03:38,022
+00:03:43,042 --> 00:03:44,722
 That's materiality.
 
 71
-00:03:38,022 --> 00:03:40,182
+00:03:44,722 --> 00:03:46,882
 And who goes, and when?
 
 72
-00:03:40,182 --> 00:03:44,921
+00:03:46,882 --> 00:03:51,621
 Then the audit plan has the details:
 which tests, on which accounts,
 
 73
-00:03:44,921 --> 00:03:46,625
+00:03:51,621 --> 00:03:53,325
 and how many items.
 
 74
-00:03:47,325 --> 00:03:50,415
+00:03:54,875 --> 00:03:57,965
 In October, we go in for the first time.
 
 75
-00:03:50,575 --> 00:03:52,015
+00:03:58,125 --> 00:03:59,565
 Bear has a rule.
 
 76
-00:03:52,255 --> 00:03:56,575
+00:03:59,805 --> 00:04:04,125
 Nobody can send a customer an
 invoice until the truck has left.
 
 77
-00:03:56,575 --> 00:03:58,015
+00:04:04,125 --> 00:04:05,565
 That's a control.
 
 78
-00:03:58,015 --> 00:04:00,815
+00:04:05,565 --> 00:04:08,365
 It's how Bear catches its own mistakes.
 
 79
-00:04:00,815 --> 00:04:06,175
+00:04:08,365 --> 00:04:13,725
 So we pick 25 sales, and for each
 one, we look for the shipping paper.
 
 80
-00:04:06,175 --> 00:04:08,415
+00:04:13,725 --> 00:04:15,965
 All 25 are fine.
 
 81
-00:04:08,415 --> 00:04:09,615
+00:04:15,965 --> 00:04:17,165
 Why do we care?
 
 82
-00:04:09,775 --> 00:04:14,175
+00:04:17,325 --> 00:04:21,725
 Because if the control works, we
 can do fewer tests in January.
 
 83
-00:04:14,175 --> 00:04:16,815
+00:04:21,725 --> 00:04:24,365
 If it didn't, we'd have to do more.
 
 84
-00:04:16,815 --> 00:04:19,255
+00:04:24,365 --> 00:04:26,805
 But fewer doesn't mean none.
 
 85
-00:04:19,255 --> 00:04:23,375
+00:04:26,805 --> 00:04:30,925
 We could be wrong about the
 risk, and any control can fail.
 
 86
-00:04:23,375 --> 00:04:26,655
+00:04:30,925 --> 00:04:34,205
 So we always test the
 balances that matter.
 
 87
-00:04:26,655 --> 00:04:29,066
+00:04:34,205 --> 00:04:36,616
 And since October isn't
 the end of the year,
 
 88
-00:04:29,066 --> 00:04:31,930
+00:04:36,616 --> 00:04:39,480
 we'll go back and ask if
 anything has changed.
 
 89
-00:04:32,630 --> 00:04:35,953
+00:04:41,030 --> 00:04:44,353
 Now here's what you can't do in January.
 
 90
-00:04:35,953 --> 00:04:40,511
+00:04:44,353 --> 00:04:48,911
 On December 31, Bear's people
 count everything in the warehouse,
 
 91
-00:04:40,511 --> 00:04:41,753
+00:04:48,911 --> 00:04:50,153
 and we're there.
 
 92
-00:04:41,753 --> 00:04:45,233
+00:04:50,153 --> 00:04:53,633
 We watch how they do it, and
 we count some of it ourselves.
 
 93
-00:04:45,233 --> 00:04:47,473
+00:04:53,633 --> 00:04:55,873
 Our counts agree with theirs.
 
 94
-00:04:47,473 --> 00:04:51,336
+00:04:55,873 --> 00:04:59,736
 Then, in the new year, we look
 at what Bear paid in January,
 
 95
-00:04:51,336 --> 00:04:54,353
+00:04:59,736 --> 00:05:02,753
 in case one of those bills
 belonged in December.
 
 96
-00:04:54,353 --> 00:04:55,820
+00:05:02,753 --> 00:05:04,220
 Nothing's missing.
 
 97
-00:04:55,820 --> 00:04:58,727
+00:05:04,220 --> 00:05:07,127
 And for receivables, we
 write to the customers,
 
 98
-00:04:58,727 --> 00:05:00,353
+00:05:07,127 --> 00:05:08,753
 and ask them what they owe.
 
 99
-00:05:00,353 --> 00:05:02,273
+00:05:08,753 --> 00:05:11,033
 One of them doesn't agree.
 
 100
-00:05:02,273 --> 00:05:04,593
+00:05:12,583 --> 00:05:14,903
 Sun Bear Sporting wrote back.
 
 101
-00:05:04,593 --> 00:05:08,273
+00:05:14,903 --> 00:05:18,583
 Bear's books say that it owes $34,000.
 
 102
-00:05:08,273 --> 00:05:14,833
+00:05:18,583 --> 00:05:25,143
 But it sent back 40 tents in
 December, so it only owes $26,600.
 
 103
-00:05:14,833 --> 00:05:16,780
+00:05:25,143 --> 00:05:27,090
 We check, and it's right.
 
 104
-00:05:16,780 --> 00:05:20,353
+00:05:27,090 --> 00:05:30,663
 The tents came back, and
 nobody took them off the bill.
 
 105
-00:05:20,353 --> 00:05:22,993
+00:05:30,663 --> 00:05:33,303
 Now here's what a good auditor asks.
 
 106
-00:05:22,993 --> 00:05:24,833
+00:05:33,303 --> 00:05:35,143
 Was it the only one?
 
 107
-00:05:24,833 --> 00:05:27,793
+00:05:35,143 --> 00:05:38,103
 Our plan didn't have much about returns.
 
 108
-00:05:27,793 --> 00:05:29,633
+00:05:38,103 --> 00:05:39,943
 So we change the plan.
 
 109
-00:05:29,633 --> 00:05:33,980
+00:05:39,943 --> 00:05:44,290
 We test the other returns from
 December, and we find three more.
 
 110
-00:05:33,980 --> 00:05:38,193
+00:05:44,290 --> 00:05:48,503
 That's $21,000 in all,
 and Bear corrects it.
 
 111
-00:05:38,193 --> 00:05:40,993
+00:05:48,503 --> 00:05:51,303
 So you don't finish planning in September.
 
 112
-00:05:40,993 --> 00:05:43,890
+00:05:51,303 --> 00:05:54,200
 When you learn something
 new, you go back to it.
 
 113
-00:05:44,590 --> 00:05:46,063
+00:05:55,750 --> 00:05:57,223
 It's the start of March.
 
 114
-00:05:46,063 --> 00:05:47,263
+00:05:57,223 --> 00:05:58,423
 Can we sign?
 
 115
-00:05:47,263 --> 00:05:48,383
+00:05:58,423 --> 00:05:59,543
 Not yet.
 
 116
-00:05:48,383 --> 00:05:50,863
+00:05:59,543 --> 00:06:02,023
 We look at what's happened since year-end.
 
 117
-00:05:50,863 --> 00:05:53,169
+00:06:02,023 --> 00:06:04,329
 If a customer went bankrupt in January,
 
 118
-00:05:53,169 --> 00:05:57,663
+00:06:04,329 --> 00:06:08,823
 that may tell us something about what
 Bear was really owed in December.
 
 119
-00:05:57,903 --> 00:06:00,765
+00:06:09,063 --> 00:06:11,925
 Bear's managers put what
 they've told us in writing,
 
 120
-00:06:00,765 --> 00:06:02,703
+00:06:11,925 --> 00:06:13,863
 in a letter that they sign.
 
 121
-00:06:02,703 --> 00:06:07,103
+00:06:13,863 --> 00:06:18,263
 And the partner goes back over all
 of it, and asks if it's enough.
 
 122
-00:06:07,103 --> 00:06:08,943
+00:06:18,263 --> 00:06:20,103
 Then we write the report.
 
 123
-00:06:09,103 --> 00:06:13,693
+00:06:20,263 --> 00:06:24,853
 We say that the statements present
 fairly, in all material respects,
 
 124
-00:06:13,693 --> 00:06:15,263
+00:06:24,853 --> 00:06:26,423
 the way Bear stands.
 
 125
-00:06:15,263 --> 00:06:17,423
+00:06:26,423 --> 00:06:28,583
 And we date it March 5.
 
 126
-00:06:17,583 --> 00:06:18,783
+00:06:28,743 --> 00:06:29,943
 Why that day?
 
 127
-00:06:18,943 --> 00:06:22,715
+00:06:30,103 --> 00:06:33,875
 Because that's when we finally had
 all the evidence that we needed,
 
 128
-00:06:22,715 --> 00:06:24,779
+00:06:33,875 --> 00:06:35,939
 and that letter is part of it.
 
 129
-00:06:25,479 --> 00:06:28,279
+00:06:37,489 --> 00:06:40,289
 So why couldn't we show up in January?
 
 130
-00:06:28,439 --> 00:06:32,599
+00:06:40,449 --> 00:06:44,609
 Because first, somebody had to
 ask if we should do this at all.
 
 131
-00:06:32,599 --> 00:06:35,239
+00:06:44,609 --> 00:06:47,249
 Because the plan told us where to look.
 
 132
-00:06:35,239 --> 00:06:39,879
+00:06:47,249 --> 00:06:51,889
 Because what we saw in October decided
 how much we'd have to do later.
 
 133
-00:06:39,879 --> 00:06:45,479
+00:06:51,889 --> 00:06:57,489
 And because one of those tests
 only happens once, on December 31.
 
 134
-00:06:45,479 --> 00:06:50,919
+00:06:57,489 --> 00:07:02,929
 By March 5, we could sign, since every
 step before it had done its job.
 
 135
-00:06:50,919 --> 00:06:54,679
+00:07:02,929 --> 00:07:06,689
 The rest of this series takes
 these steps one at a time.
 
 136
-00:06:54,679 --> 00:06:58,146
+00:07:06,689 --> 00:07:10,156
 When you're not sure where you
 are, come back to this list.
 
 137
-00:06:58,846 --> 00:07:00,423
+00:07:11,706 --> 00:07:13,283
 Here's one from the book.
 
 138
-00:07:00,583 --> 00:07:05,463
+00:07:13,443 --> 00:07:18,323
 The client is Grizzly Inc., and this
 is the firm's fourth audit of it.
 
 139
-00:07:05,623 --> 00:07:09,463
+00:07:18,483 --> 00:07:22,323
 All four choices are things
 that an auditor really does.
 
 140
-00:07:09,463 --> 00:07:11,977
+00:07:22,323 --> 00:07:24,837
 So ask yourself when each one happens,
 
 141
-00:07:11,977 --> 00:07:15,223
+00:07:24,837 --> 00:07:28,083
 and pick the one that
 comes at the very start.
 
 142
-00:07:15,223 --> 00:07:17,681
+00:07:28,083 --> 00:07:30,541
 Stop the video here, and work it out.
 
 143
-00:07:26,381 --> 00:07:29,273
+00:07:39,241 --> 00:07:42,133
 It's the fourth year,
 so it's easy to think
 
 144
-00:07:29,273 --> 00:07:31,854
+00:07:42,133 --> 00:07:44,714
 that the early steps are behind us.
 
 145
-00:07:31,854 --> 00:07:33,294
+00:07:44,714 --> 00:07:46,154
 They're not.
 
 146
-00:07:33,294 --> 00:07:36,334
+00:07:46,154 --> 00:07:49,194
 Every year, we ask if we
 should keep the client,
 
 147
-00:07:36,334 --> 00:07:40,334
+00:07:49,194 --> 00:07:53,194
 if we're still independent, and
 if we still agree on the terms.
 
 148
-00:07:40,334 --> 00:07:44,654
+00:07:53,194 --> 00:07:57,514
 So a lot can stay the same,
 and we still have to check.
 
 149
-00:07:44,894 --> 00:07:48,654
+00:07:59,064 --> 00:08:02,824
 Evaluating independence is the
 one that comes at the start.
 
 150
-00:07:48,654 --> 00:07:52,014
+00:08:02,824 --> 00:08:06,184
 Setting materiality comes
 next, with the strategy.
 
 151
-00:07:52,174 --> 00:07:55,089
+00:08:06,344 --> 00:08:09,259
 Picking which customers
 to write to is a detail,
 
 152
-00:07:55,089 --> 00:07:57,294
+00:08:09,259 --> 00:08:11,464
 so it goes in the audit plan.
 
 153
-00:07:57,294 --> 00:08:01,432
+00:08:11,464 --> 00:08:15,602
 And written representations come at
 the end, on the date of the report.
 
 154
-00:08:02,132 --> 00:08:06,265
+00:08:17,152 --> 00:08:21,285
 So the next time that somebody
 says audit season is in January,
 
 155
-00:08:06,265 --> 00:08:07,732
+00:08:21,285 --> 00:08:22,752
 you'll know better.
 
 156
-00:08:07,732 --> 00:08:10,478
+00:08:22,752 --> 00:08:25,498
 The full chapter is free on cpabear.com,
 
 157
-00:08:10,478 --> 00:08:13,892
+00:08:25,498 --> 00:08:28,912
 along with practice
 questions on all of this.
 
 158
-00:08:14,052 --> 00:08:18,028
+00:08:29,072 --> 00:08:33,048
 In the next video, a company
 needs financial statements,
 
 159
-00:08:18,028 --> 00:08:20,092
+00:08:33,048 --> 00:08:35,112
 but it may not need an audit.
 
 160
-00:08:20,092 --> 00:08:25,172
+00:08:35,112 --> 00:08:40,192
 We'll see what else a CPA can do, and
 what each one is worth to a bank.
 
 161
-00:08:25,172 --> 00:08:26,205
+00:08:40,192 --> 00:08:41,225
 See you there.

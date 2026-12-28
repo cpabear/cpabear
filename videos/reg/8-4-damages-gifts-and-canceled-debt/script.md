@@ -3,180 +3,330 @@ number: 8.4
 title: In or out: damages, gifts, // and canceled debt
 subtitle: Money that isn't pay, and which of it is taxed
 bear: birthday-cake
+voice: Rob
+spoken: shine
+links: Gross Income: the chapter, practice questions, and a simulation
 ---
 
-## A check for $250,000 (hook)
+## Money that isn't pay (hook)
 
 ```screen
-[left 46]
-image courier 4:3 ;; A bear with a cast on one leg, sitting on the front steps with a check in one paw, and a bent bicycle leaning on the wall
+# Money can come from __@ti1 outside a job__
+cards h=220
+- @a ![gavel] Damages // from a lawsuit
+- @b ![gift] A gift
+- @c ![loan] A debt that // is canceled
+text @key The question each time: __@key2* is it income?__
+--- @mc
+# A jury's award, __@ti2 cut by the judge__
+logo mcdonalds
+[left 38]
+image hot-coffee 1:1 w=480
 [right]
-# Does Nora owe tax on this?
-doc Settlement ;; Paid to Nora
-- @a For her injuries | 180,000
-- @b To punish the van company | 70,000
-- (total) @c Total | 250,000
+table For a customer who was burned |
+- @m1 To make up for her burns | ((@m1b=black $160,000))
+- @m2 To punish the company | ((@m2b $480,000))
+- (total) @m3 In all | $640,000
+small Liebeck v. McDonald's Restaurants, // state court in New Mexico, 1994
+--- @tx
+# One award, and __@ti3 two answers__
+stack max=640000 If she had been paid the judge's figures
+- @t1 gray 160000 __@t1b=black $160,000__ ;; Tax free
+- @t2 green 480000 __@t2b $480,000__ ;; Income
+list plain
+- @t3 They settled in private, so nobody else // knows what was paid
+- @t4 And __@t4b=yellow* no court decided the tax__
 ```
 
-Nora delivers packages by bicycle. Last year, a van ran a red light and broke her leg. She sued the company, and in 2026, it settled. The check is for $250,000. [a] $180,000 is for her injuries. [b] The other $70,000 is punitive damages. That means it's there to punish the company, because it knew that the van had bad brakes. [c] So does she owe tax on any of it? [title] By the end of this video, you'll be able to take money like this, one part at a time, and say if it's in, or out.
+Sometimes, you get money that [ti1] isn't from a job. [a] It could be damages from a lawsuit. [b] It could be a gift. [c] Or somebody could cancel a debt that you owe. [key] So [key2] is it income? [mc] Here's a famous one. In 1994, a jury said that McDonald's should pay a customer who was badly burned by its coffee, and then [ti2] the judge cut the award. [m1] That left [m1b] $160,000 to make up for her burns, [m2] and [m2b] $480,000 to punish the company, [m3] or $640,000 in all. [tx] Had she been paid the judge's figures, there would be [ti3] two answers. [t1] The first [t1b] $160,000 would be tax free. [t2] The other [t2b] $480,000 would be income. [t3] But they settled in private, so nobody else knows what was paid, [t4] and [t4b] no court ever decided the tax. [title] In this video, we'll start with [rule] the rule for all of it. Then we'll split up damages [hurt] with an injury, [calm] and without one. We'll look at [gifts] gifts and life insurance, and [debt short other] at debts that are canceled. At the end, we'll add up [year] a whole year.
 
-## What counts as income (glass)
+## In, unless a rule lets it out (rule)
 
 ```screen
-# The Supreme Court took this up in 1955
-stack @paid max=800000 Glenshaw Glass was paid about $800,000
-- @paid gray 475470 $475,470 ;; Everything else
-- @pun green 324530 $324,530 ;; Punitive, left off its return
-list tight
-- @t1 Is the company richer?
-- @t2 Has that really happened?
-- @t3 Can it use the money as it likes?
-text @yes If the answer is yes, ==@yes it is income==
+# Start with __@ti1* everything is in__
+fork
+- @f1 Did it make you richer? ;; Not a loan, because you owe it back | @f1n No > Not income
+- @f2 Is there a rule that __@f2b lets it out__? | @f2y Yes > Not income
+- @f3 (end) Then __@f3b it is income__
+--- @no
+# A lot of things have __@ti2=yellow no rule__ to let them out
+cards h=200
+- @u1 ![envelope] Unemployment // pay
+- @u2 ![prize-bicycle] A prize ;; __@u2b What it is worth__
+- @u3 ![card-table] Gambling // winnings
+- @u4 ![torn-contract] Alimony ;; Papers from // __@u4b before 2019__
+--- @gm
+# You can __@ti3 break even__, and still be taxed
+bridge h=430 $
+- @g1 (start) Won | 5000
+- @g2 90% of the // $5,000 lost | -4500
+- @g3 (total) Still taxed | ((@g3b 500))
+text @g4 And the losses only count __@g4b=yellow* if you itemize__
 ```
 
-Start with a real case. In the 1940s, a company called Glenshaw Glass sued a firm that made glass machinery, for fraud, and for breaking the antitrust laws. [paid] They settled for about $800,000. [pun] Glenshaw left about $325,000 of that off its tax return. That part was punitive damages, and Glenshaw said that a windfall like that isn't income. In 1955, the case got to the Supreme Court. And the Court asked three things, more or less. [t1] Is the company richer? [t2] Has that really happened? [t3] And can it use the money however it likes? [yes] It was yes each time, so it was income. It doesn't have to be pay, and it doesn't have to be profit. So if something makes you richer, it's taxed, unless you can point to a rule that lets it out.
+There's one rule for all of it. [ti1] Everything's in, unless a rule lets it out. [f1] So first, did the money make you richer? [f1n] A loan doesn't, because you have to pay it back. [f2] Then, is there a rule that [f2b] lets it out? [f2y] If there is, it's not income. [f3] And if there isn't, [f3b] it is. [no] A lot of things have [ti2] no rule to help them. [u1] Unemployment pay is all income. [u2] So is a prize, almost always, at [u2b] what it's worth, even if it isn't cash. [u3] So are gambling winnings. [u4] And so is alimony, if the divorce papers are from [u4b] before 2019. If they're newer, it isn't. [gm] Gambling has a trap. Say that you [ti3] win as much as you lose. [g1] You won $5,000, and you lost $5,000. [g2] Starting in 2026, only 90% of the losses count, so that's $4,500. [g3] You didn't make a dollar, and you're still taxed on [g3b] $500. [g4] And that's if you itemize. [g4b] If you don't, the losses don't count at all.
 
-## Split the check (split)
-
-```screen
-# Ask what each part of the check is for
-stack @all max=250000 Nora's $250,000
-- @inj gray 180000 $180,000 ;; For her injuries: out
-- @pun green 70000 $70,000 ;; To punish: in
-table @c If she sued over something else | Taxed?
-- @c Emotional distress, with no injury | @c1 Yes
-- @d Back pay, or lost profits | @d1 Yes
-```
-
-So is there a rule for Nora? There's one for part of it. [all] [inj] Money for a physical injury isn't taxed. It makes up for what the injury cost her, whether that's her health, or her pay. So the $180,000 is out. [pun] The punitive part doesn't make up for anything. It's there to punish somebody else. So it's always taxed, even when the case is about an injury. Now change the case. [c] Say her old boss had harassed her, and she got money for the distress. That's real, but nobody hurt her body. [c1] So it's taxed. [d] [d1] And if nobody's hurt, and a lawsuit gets you your back pay, or your lost profits, that's taxed, because the pay would've been, too. So don't ask what kind of lawsuit it is. Ask what each part of the money is for.
-
-## The rest of her year (gifts)
+## Damages, with an injury (hurt)
 
 ```screen
-# A gift is out, but not from an employer
-buckets
-- @out Out
-  - @o1 $20,000 from her grandmother
-  - @o2 $100,000 from her father's life insurance
-  - @o3 A holiday ham from work
-- @in In
-  - @i1 $400 of interest on the $20,000
-  - @i2 A $100 gift card from work
-  - @i3 A bicycle she won, worth $1,500
-```
-
-And people were kind to Nora that year. [out] [o1] Her grandmother gave her $20,000. A gift is out, and so is an inheritance. [in] [i1] But she put it in the bank, and it earned $400. The gift is out, and what it earns is in. [o2] Her father had died, and his life insurance paid her $100,000. That's out, too. If they'd paid it to her over a few years, with interest, she'd owe tax on the interest. [i2] At work, she got a gift card for $100. It came with a bow on it, but a gift from your employer is pay. Cash, and cards that work like cash, are always in. [o3] The ham was out, because it's small, and it's not worth keeping track of. [i3] And she won a new bicycle in a contest. A prize is in, at what it's worth, so that's $1,500.
-
-## A debt that goes away (debt)
-
-```screen
-# When a debt goes away, she is richer
-stack @o max=12000 Nora's card balance: $12,000
-- @p gray 7000 $7,000 ;; She pays
-- @g green 5000 $5,000 ;; Canceled: in
-note @why She got $12,000 of things, and paid $7,000 ;; The other $5,000 is **income**, though no cash came in
-```
-
-Here's one that surprises people. [o] While Nora was off work, she ran up $12,000 on her credit card. [p] The bank agreed to take $7,000, [g] and to forget the other $5,000. She didn't get any money. So how can that be income? [why] Well, she bought $12,000 of things, and she only paid for $7,000 of them. She's $5,000 richer. So a canceled debt is in, unless there's a rule that lets it out. And there are a few.
-
-## Which debts are out (rules)
-
-```screen
-# Some canceled debts are out
-table tight The canceled debt | Out?
-- @a Canceled in bankruptcy | @a1 All of it
-- @b She owes more than she owns | @b1 Up to that difference
-- @c Student loan, after death or total disability | @c1 Yes
-- @d Student loan, for most other reasons | @d1 Not after 2025
-- @e A home mortgage | @e1 Only if arranged before 2026
-text @cost The first two are not free: she gives up past losses, or ==@cut basis==
-```
-
-[a] The first is bankruptcy. If a bankruptcy court wipes out the debt, [a1] none of it is income. [b] The second is when she's insolvent, which means that she owes more than she owns. [b1] Then it's out, but only up to the difference. [c] A student loan is out if it's canceled because the person died, or became totally and permanently disabled. [c1] That one's permanent. [d] [d1] But the wider break, for most other student loans, ended after 2025. [e] And so did the one for the mortgage on your own home, [e1] unless it was all agreed in writing before 2026. Those two dates are new, so expect to see them. [cost] And the first two aren't completely free. If she's bankrupt, or insolvent, she has to give something up, like some of her past losses, [cut] or the basis of what she owns.
-
-## Work out Theo's (try)
-
-```screen
-# How much of Theo's debt is income?
-[left 62]
-table tight
-- @a Loan canceled by the bank | $30,000
-- @b Everything he owns, just before | $200,000
-- @c Everything he owes, just before | $218,000
-- @d Is he in bankruptcy? | No
+# A ladder breaks __@ti1 under Carl__
+[left 38]
+image carl 1:1 w=480 | @ca Carl
 [right]
-countdown
---- @done
-# Theo has $12,000 of income
-eq @w1 $218,000 owed | @w2 - $200,000 owned | @w3 **= $18,000**
-stack @w4 max=30000 Canceled: $30,000
-- @w5 gray 18000 $18,000 ;; Out
-- @w6 green 12000 $12,000 ;; In
-note @why After $18,000, he is back to zero ;; From there on, he is getting richer
-```
-
-Your turn. Nora's friend Theo had a bakery, and it's in trouble. [a] His bank cancels a loan of $30,000. [b] Just before that, everything he owns is worth $200,000, [c] and he owes $218,000, with this loan in it. [d] He isn't in bankruptcy. How much of it is income? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] Take what he owes, [w2] less what he owns. [w3] He's $18,000 under water. [w4] So out of the $30,000, [w5] $18,000 is out, [w6] and $12,000 is in. [why] Think about why. The first $18,000 only gets him back to zero. After that, he owns more than he owes, so he's better off. And if this were a bankruptcy, all $30,000 would be out.
-
-## Nora's return (form)
-
-```screen
-# $77,000 of it lands on her return
-[left 54]
-doc What is in ;; Nora, 2026
-- @a Punitive damages | 70,000
-- @b Interest on the gift | 400
-- @c Gift card | 100
-- @d Bicycle | 1,500
-- @e Canceled card balance | 5,000
-- (total) (hl@f+0.5) @f Income | 77,000
+big He washes windows
+list plain
+- @l1 He breaks his leg
+- @l2 The ladder's maker // __@l2b knew about the problem__
+- @l3 So Carl gets a settlement
+--- @hh
+# The maker pays him __@h4b $200,000__
+[left 38]
+image ladder 1:1 w=480
 [right]
-cap @no What is out
-table @no
-- @n1 Injury | $180,000
-- @n2 Gift | 20,000
-- @n3 Insurance | 100,000
+table What it is for |
+- @h1 For his broken leg | $120,000
+- @h2 For the wages he lost | 30,000
+- @h3 To punish the company | 50,000
+- (total) @h4 In all | $200,000
+--- @sp
+# Ask __@ti2* what the money is for__
+stack max=200000 Carl's $200,000
+- @s1 gray 120000 __@s1b=black $120,000__ ;; The leg: out
+- @s2 gray 30000 __@s2b=black $30,000__ ;; Wages: out
+- @s3 green 50000 __@s3b $50,000__ ;; Punishment: in
+text @s4 He lost those wages __@s4b* because of the injury__, so they go with it
+--- @og
+# Money to punish is __@ti3 always in__
+[left 38]
+image courthouse 1:1 w=480
+[right]
+big @o1 A family won ((@o1b $10 million)) // in punitive damages
+list plain
+- @o2 They paid the tax, // and __@o2b asked for it back__
+- @o3 The Supreme Court __@o3b=yellow* said no__
+small O'Gilvie v. United States, // U.S. Supreme Court, 1996
+--- @md
+# One part can __@ti4 come back in__
+buckets h=200
+- @d1 ![hospital] Last year
+  - @d1 He __@d1b deducts__ his medical bills
+- @d2 ![check] This year
+  - @d2 The settlement __@d2b pays for them__
+  - @d3 So that part __@d3b* is income__
+small @d3 As far as the deduction lowered his tax
 ```
 
-So here's Nora's year. [a] $70,000 of punitive damages. [b] $400 of interest. [c] $100 for the gift card, [d] $1,500 for the bicycle, [e] and $5,000 for the debt. [f] That's $77,000 on her return, on top of her pay. [no] And look at what stays off it. [n1] [n2] [n3] $300,000, because each of those has a rule of its own.
+First, damages. [ca] Carl washes windows. One day, [ti1] a ladder breaks under him, [l1] and so does his leg. [l2] The ladder's maker [l2b] knew about the problem. [l3] So Carl sues, and they settle. [hh] [h1] He gets $120,000 for his broken leg, [h2] $30,000 for the wages that he lost while it healed, [h3] and $50,000 to punish the company. [h4] That's [h4b] $200,000. [sp] Now ask [ti2] what each part is for. [s1] The [s1b] $120,000 is for a physical injury, and that's out. [s2] What about the [s2b] $30,000? Wages are normally taxed. [s4] But he lost these [s4b] because of the injury, so they're out. [s3] The [s3b] $50,000 is in. [og] Money that's meant to punish is called punitive damages, and it's [ti3] always in, even when somebody was hurt. [o1] One family won [o1b] $10 million of it from a company. [o2] They paid the tax, and then they [o2b] asked for it back. [o3] The Supreme Court [o3b] said no. That money was there to punish, not to make up for an injury. [md] And watch for one part that can [ti4] come back in. [d1] Say that Carl [d1b] deducted his medical bills last year, [d2] and this year, the settlement [d2b] pays for them. [d3] He already had a tax break on those, so now that part [d3b] is income.
 
-## In, unless (recap)
+## Damages, with no injury (calm)
 
 ```screen
-# It is in, unless a rule lets it out
+# Glen was fired, but __@ti1 not hurt__
+[left 38]
+image glen 1:1 w=480 | @gl Glen
+[right]
+table He wins his case |
+- @n1 The pay that he missed | $40,000
+- @n2 Emotional distress | 25,000
+- @n3 To punish the company | 15,000
+- (total) @n4 All of it is in | ((@n4b $80,000))
+--- @gr
+# The same words, __@ti2 two answers__
+table What it is for | With a physical injury | Without one
+- @w1 Lost wages | Out | __@w1b* In__
+- @w2 Emotional distress | Out | __@w2b* In__
+- @w3 To punish | __@w3b* In__ | __@w3c* In__
+small A physical sickness counts like an injury
+```
+
+[gl] Now here's Glen. He was fired for a reason that the law doesn't allow, and he sued. But he [ti1] wasn't hurt. [n1] He gets $40,000 for the pay that he missed, [n2] $25,000 for emotional distress, [n3] and $15,000 to punish the company. [n4] There's no physical injury, so all [n4b] $80,000 is income. [gr] Put the two of them side by side, because the exam likes [ti2] the same words in a different case. [w1] Lost wages are out if a physical injury caused them. Without one, [w1b] they're in. [w2] Emotional distress works the same way. If it comes from the injury, it's out. If it comes from losing a job, [w2b] it's in. [w3] And punitive damages are [w3b] in, [w3c] every time.
+
+## Gifts, and what people leave (gifts)
+
+```screen
+# A gift is out, but __@ti1 what it earns__ is in
+buckets h=200
+- @e1 ![will] From his aunt: $30,000
+  - @e2 An inheritance: __@e2b* out__
+- @e3 ![bank] What the bank pays on it: $900
+  - @e4 Interest: __@e4b* in__
+--- @li
+# She also had __@li2 life insurance__
+buckets h=200
+- @p1 ![check] $100,000, all at once
+  - @p1 __@p1b* Out__
+- @p2 ![calendar] $28,000 a year, for 4 years
+  - @p2 That is __@p2b $112,000__ in all
+  - @p3 So __@p3b* $12,000 is interest__
+--- @l0
+# Life insurance is out, but __@ti2 interest__ is in
+eq @l1 $100,000 ÷ 4 payments | @l1+0.8 = ((@l2=black $25,000))
+stack @l3 max=28000 What he gets each year: $28,000
+- @l4 gray 25000 $25,000 ;; Insurance: out
+- @l5 green 3000 __@l5b $3,000__ ;; Interest: in
+--- @bu
+# What if somebody __@ti3=yellow bought__ the policy?
+bridge h=430 $
+- @b1 (start) Paid at // the death | 100000
+- @b2 Price of // the policy | -25000
+- @b3 Premiums // after that | -10000
+- @b4 (total) Income | ((@b4b 65000))
+--- @sc
+# A scholarship can be __@ti4 a little of both__
+table For a student who is earning a degree | Out | In
+- @c1 Tuition | $12,000 |
+- @c2 Books that the classes require | 1,000 |
+- @c3 A room, and meals | | __@c3b=yellow* $7,000__
+- (total) @c4 Together | $13,000 | $7,000
+```
+
+Next, gifts. [e1] The same year, Carl's aunt dies, and she leaves him $30,000. [e2] Gifts and inheritances are [e2b] out. [e3] But he puts it in the bank, and [ti1] it earns $900. [e4] That's interest, so it's [e4b] in. [li] She also had [li2] life insurance. [p1] If Carl takes the $100,000 all at once, [p1b] none of it's taxed. [p2] But he takes 4 yearly payments of $28,000, which comes to [p2b] $112,000. [p3] So the insurance company's paying him [p3b] $12,000 of interest. [l0] To tax it, [l1] split the $100,000 over the 4 payments, [l2] and it's $25,000 a year. [l3] So from each payment, [l4] $25,000 is the insurance, and it's out. [l5] The other [l5b] $3,000 is [ti2] interest. [bu] What if an investor had [ti3] bought that policy from her? Then it's treated as an investment. [b1] The investor gets $100,000, [b2] and takes off the $25,000 price [b3] and $10,000 of premiums. [b4] The other [b4b] $65,000 is income. [sc] And a scholarship can be [ti4] a little of both. [c1] Tuition is out, [c2] and so are the books that the classes require. [c3] But money for [c3b] a room and meals is in, [c4] so here, $7,000 is taxed. Pay for the student's work is in, too.
+
+## When a debt is canceled (debt)
+
+```screen
+# Why is a canceled debt __@ti0 income__?
+stack max=100 You borrow $100
+- @bb1 gray 60 __@bb1b=black $60__ ;; You pay it back
+- @bb2 green 40 __@bb2b $40__ ;; You keep it
+text @bb3 When you borrowed it, it was not income, // because __@bb3b* you owed it back__
+--- @kir
+# Pay back less, and __@ti1 you are richer__
+[left 38]
+image sawmill 1:1 w=480
+[right]
+big @k0 Kirby Lumber, in 1923
+list plain
+- @k1 It borrowed __@k1b=black about $12 million__, // by selling bonds
+- @k2 It bought some back, // for ((@k2b $137,521)) less
+- @k3 The Supreme Court: it // "made __@k3b=line a clear gain__"
+small United States v. Kirby Lumber Co., // U.S. Supreme Court, 1931
+--- @cd
+# Carl's credit card __@ti2 works the same way__
+[left 38]
+image card 1:1 w=480
+[right]
+table After the accident |
+- @r1 He owed the bank | $9,000
+- @r2 It agreed to take | 6,000
+- (total) @r3 Canceled, and income | ((@r3b $3,000))
+--- @fm
+# The bank sends __@ti3 Form 1099-C__
+[left 38]
+image form 1:1 w=480
+[right]
+table For 2023 |
+- @q1 Forms sent | 5.5 million
+- @q2 Debt that was canceled | ((@q2b=black $26.6 billion))
+text @q3 It does not mean // that __@q3b=yellow* all of it is taxed__
+small IRS, Publication 5385, tax year 2023
+```
+
+Now, debt. When one's canceled, no money comes in. So why is it [ti0] income? Say that you borrow $100. [bb1] You pay back [bb1b] $60, [bb2] and the bank lets you keep [bb2b] $40. [bb3] It wasn't income when you borrowed it, because [bb3b] you owed it back. Now you don't. [kir] There's an old case about that. [k0] In 1923, Kirby Lumber [k1] borrowed [k1b] about $12 million by selling bonds. [k2] Then it bought some of them back for [k2b] $137,521 less. [ti1] So it was richer. [k3] The Supreme Court said that it made [k3b] a clear gain, and that's income. [cd] The same goes for [ti2] Carl. [r1] He owed $9,000 on a credit card, [r2] and the bank agreed to take $6,000. [r3] The other [r3b] $3,000 is income. [fm] The bank reports it on [ti3] {Form 1099-C|Form ten ninety-nine C}, and he gets a copy. [q1] For 2023, there were about 5.5 million of those, [q2] for [q2b] $26.6 billion. [q3] But a form doesn't mean that [q3b] it's all taxed, because some debt has a rule that lets it out.
+
+## If you owe more than you own (short)
+
+```screen
+# Hope's bank cancels __@ti1 $50,000__
+[left 38]
+image hope 1:1 w=480 | @ho Hope
+[right]
+table Just before that |
+- @i1 What she owes | $330,000
+- @i2 What she owns is worth | 300,000
+- (total) @i3 She is short by | ((@i3b $30,000))
+text @i4 That is called being __@i4b* insolvent__
+--- @j0
+# Only __@ti2* what she is short__ is out
+stack max=50000 The $50,000 that was canceled
+- @j1 gray 30000 __@j1b=black $30,000__ ;; Out
+- @j2 green 20000 __@j2b $20,000__ ;; Income
+eq @j3 After it: owns $300,000 - owes $280,000 | @j3+1 = ((@j4 $20,000))
+--- @x0
+# What if __@ti3 she owes__ more, or less?
+table She owes | Short by | Out | In
+- @x1 $290,000 | $0 | $0 | __@x1b $50,000__
+- @x2 $330,000 | $30,000 | $30,000 | __@x2b $20,000__
+- @x3 $380,000 | $80,000 | __@x3c $50,000__ | __@x3b $0__
+text @x4 What is out can never be __@x4b=yellow* more than what was canceled__
+--- @y0
+# In __@ti4 bankruptcy__, there is no limit
+buckets h=200
+- @y1 ![gavel] In a bankruptcy case
+  - @y2 __@y2b* All $50,000__ is out
+- @y3 ![letter] The bank just agrees to it
+  - @y4 Only __@y4b* what she is short__
+```
+
+[ho] This is Hope. She has a small bookstore, and business is bad, so [ti1] her bank cancels $50,000 of her loan. [i1] Just before that, she owes $330,000 in all. [i2] And everything she owns is worth $300,000. [i3] So she's short by [i3b] $30,000. [i4] That's called being [i4b] insolvent. [j0] There's a rule for that, but it only lets out [ti2] what she's short. [j1] So [j1b] $30,000 is out, [j2] and [j2b] $20,000 is income. [j3] Now she owes $280,000, and she owns $300,000. [j4] So the bank left her $20,000 ahead, and that's the part that's taxed. [x0] What if [ti3] she owed something else? [x1] At $290,000, she isn't short at all, so [x1b] all $50,000 is in. [x2] At $330,000, it's [x2b] what we just did. [x3] And at $380,000, she's short by $80,000. So [x3c] all $50,000 is out, [x3b] and nothing's taxed. [x4] What's out can't be [x4b] more than what was canceled. [y0] What if she's in [ti4] bankruptcy? [y1] When the court cancels it in her case, [y2] [y2b] all of it's out. [y3] Outside of bankruptcy, [y4] it's only [y4b] what she's short.
+
+## Debts with rules of their own (other)
+
+```screen
+# For a home loan, __@ti1 check the date__
+timeline pad=0 0..24
+- @z0 year gray 0..12 2025
+- @z0 year gray 12..24 2026
+- @z1 span gray 0..12 __@z1b Can be out__
+- @z2 span green 12..24 __@z2b In, unless ...__
+- @z3 12 January 1, 2026
+text @z4 It was __@z4b* agreed to in writing__ before 2026
+text @z5 Or the owner is insolvent, which works __@z5b in any year__
+--- @v0
+# Some other debts __@ti2 can be out__, too
+table The debt | When
+- @v1 For a farm, or business real estate | If it meets the tests
+- @v2 A student loan | __@v2b* Death, or total and // permanent disability__
+text @v3 A wider rule for student loans __@v3b=yellow ended after 2025__
+--- @p0
+# Keeping it out __@ti3=yellow has a price__
+[left 38]
+image scale 1:1 w=480
+[right]
+big @p1 Hope kept $30,000 out
+list plain
+- @p2 Her __@p2b losses from other years__ // go down
+- @p3 Or __@p3b the basis__ of what she owns
+- @p4 So some of the tax __@p4b* is only late__
+```
+
+A few debts have rules of their own. [z0] If it's the loan on somebody's main home, [ti1] check the date. [z1] Canceled before 2026, it [z1b] can be out. [z3] Starting in 2026, [z2] being a home loan isn't enough. It's [z2b] in, [z4] unless the deal was [z4b] agreed to in writing before then. [z5] And if the owner's insolvent, that rule still works [z5b] in any year. [v0] Some other debts [ti2] can be out, too. [v1] There's a rule for farms, and one for business real estate. [v2] And there's one for a student loan that's canceled [v2b] because of death, or a total and permanent disability. [v3] A wider rule for student loans [v3b] ended after 2025. [p0] But keeping it out [ti3] has a price. [p1] Hope kept $30,000 out of her income. [p2] In return, she usually has to cut [p2b] the losses that she's carrying from other years, [p3] or [p3b] the basis of what she owns. [p4] So later, she has less to deduct, and some of the tax [p4b] is only late.
+
+## Carl's whole year (year)
+
+```screen
+# So what is __@ti1 taxed__?
+table Carl's year | Out | In
+- @a1 The settlement | $150,000 | __@a1b $50,000__
+- @a2 From his aunt | 30,000 | __@a2b 900__
+- @a3 Life insurance | 25,000 | __@a3b 3,000__
+- @a4 The credit card | 0 | __@a4b 3,000__
+- (total) @a5 In all | $205,000 | ((@a5b $56,900))
+--- @wh
+# Change one fact, and __@ti2 the answer changes__
+table What if ... | Then
+- @w1 The case was about his job, // and he was not hurt | All $200,000 __@w1b* is in__
+- @w2 The aunt's money was from his employer | The $30,000 __@w2b* is pay__
+- @w3 He was insolvent by $3,000 or more | The $3,000 __@w3b* is out__
+```
+
+Let's put Carl's year together, and see what's [ti1] taxed. [a1] From the settlement, only the [a1b] $50,000 that punished the company is in. [a2] From his aunt, it's [a2b] the $900 of interest. [a3] From the life insurance, it's [a3b] $3,000. [a4] And from the credit card, it's [a4b] $3,000 more. [a5] So $205,000 is out, and [a5b] $56,900 is income, on top of his pay. [wh] On the exam, one small fact can [ti2] change the answer. [w1] What if the case had been about his job, and he was never hurt? Then all $200,000 [w1b] is in. [w2] What if the $30,000 had come from his boss? An employer's gift of money [w2b] is pay. [w3] And what if he was insolvent by $3,000 or more? Then what the bank canceled [w3b] is out.
+
+## Six things to keep (recap)
+
+```screen
+# In, unless a rule lets it out
 recap
-- @r1 Money for a physical injury | @r1b Out
-- @r2 Punitive damages | @r2b In, always
-- @r3 A gift, or life insurance | @r3b Out, but what it earns is in
-- @r4 A "gift" from an employer | @r4b In, if it is cash or a gift card
-- @r5 A canceled debt | @r5b In, unless bankrupt or insolvent
+- @r1 :bandage: Physical injury | __@k1* Out__, with the wages it cost
+- @r2 :briefcase: No physical injury | __@k2* In__, distress included
+- @r3 :gavel: To punish | __@k3=yellow* Always in__
+- @r4 :gift: Gifts and inheritances | Out, but __@k4* what they earn is in__
+- @r5 :credit-card: Canceled debt | __@k5* In__, unless a rule lets it out
+- @r6 :scale: Insolvent | Out, __@k6=yellow* up to what you are short__
 ```
 
-So here's how to sort it. Money is in, unless a rule lets it out. [r1] If it's for a physical injury, [r1b] it's out. [r2] Punitive damages [r2b] are always in. [r3] A gift is out, and so is life insurance, [r3b] but what they earn is in. [r4] If the gift's from an employer, [r4b] cash and gift cards are in. [r5] And a canceled debt is in, [r5b] unless there's bankruptcy, or insolvency, or one of those few exceptions.
-
-## Your turn (question)
-
-Now you try one from the book. Four people have a debt canceled in 2026. Nobody's bankrupt, and nobody's insolvent, so you'll need the other rules. Watch the dates. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only Eve's canceled debt is out
-[left 46]
-table The debt | 2026
-- @a Eve: disabled | Out
-- @b Fay: credit card | In
-- @c Gil: arranged in May 2026 | In
-- @d Hal: 20 years of payments | In
-[right]
-answers
-- @ok Eve's student loan...
-- @x1 Fay's credit card balance... ;; No rule for card debt
-- @x2 Gil's mortgage... ;; Too late: it had to be before 2026
-- @x3 Hal's student loan... ;; That break ended after 2025
-```
-
-Go through them one by one. [a] Eve's student loan was canceled because she's totally and permanently disabled. That rule is permanent, [ok] so hers is out. [b] Fay settled a credit card for less than she owed. That's just like Nora, [x1] so it's in. [c] Gil's mortgage was changed in May of 2026. It's his own home, [x2] but he's five months too late. [d] And Hal made payments for 20 years, and then the rest of his student loan was forgiven. A year earlier, that would've been out. [x3] Now it's in.
+So what should you keep? [r1] Money for a physical injury is [k1] out, along with the wages that it cost. [r2] With no physical injury, it's [k2] in, and that goes for emotional distress, too. [r3] Money to punish is [k3] always in. [r4] Gifts, inheritances, and life insurance are out, but [k4] what they earn is in. [r5] Canceled debt is [k5] in, unless a rule lets it out. [r6] And if you're insolvent, it's out [k6] only up to what you're short.
 
 ## Where to go next (outro)
 
-So it's all in, until you find the rule that lets it out. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you sort a couple's whole year. [next] In the next video, we'll follow one coin. It gets earned, held, swapped, and spent, and you'll see each time that it's taxed. [date] See you there.
+When money shows up, don't ask how lucky somebody was. Ask what it was for, and whether a rule lets it out. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a couple's whole year. [next] In the next video, it's digital assets. We'll follow one set of coins, and see when it's taxed, and when it isn't. [date] See you there.

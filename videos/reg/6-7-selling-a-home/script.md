@@ -3,164 +3,314 @@ number: 6.7
 title: Selling a home
 subtitle: How much of the gain is never taxed, and which parts still are
 bear: knitting
+voice: Rob
+spoken: shine
+links: Gains and Losses: the chapter and its practice questions
 ---
 
-## A gain of $300,000 (hook)
+## A gain that is never taxed (hook)
 
 ```screen
-[left 44]
-image moving-day 4:3 ;; A bear sitting on the front steps of a small house, with moving boxes around it and a teapot on top of one
+# Sell your home, and __@ti1 keep a big gain__
+[left 40]
+image ivy-moves 1:1 w=520
 [right]
-# How much of Ivy's gain is taxed?
-table Ivy's house | Amount
-- @s What she got for it | $530,000
-- @b Her basis | (230,000)
-- (total) @g Gain | $300,000
-text @n! Only **$50,000**
+big @lim Up to ((@l25 $250,000)) of gain
+list plain
+- @l5 ((@l50 $500,000)) for a married couple
+- @nw Not taxed now, __@nw+0.9* and not later__
+- @an No need to buy __@an+0.6 another house__
+--- @law
+# The limit is __@ti2 from 1997__
+columns h=330 $
+- (legend) gray The median price of a new house
+- @p97 May 1997 | ((@p97b=black 141000))
+- @p26 November 2026 | ((@p26b=black 411800))
+text @lm The limit in 1997: $250,000. __@lm2* The limit today: $250,000__
+small Taxpayer Relief Act of 1997, section 312; U.S. Census Bureau and HUD, new residential sales (early estimate)
 ```
 
-Ivy is sitting on her front steps for the last time. The house is sold. [s] After the agent's commission, she got $530,000 for it. [b] Her basis was $230,000. [g] So she has a gain of $300,000, the biggest one of her life. How much of it do you think is taxed? [n] Just $50,000. [title] In this video, we'll cut that gain into its parts. You'll see which part the law lets her keep, which parts it doesn't, and what it takes to qualify.
+When you sell the house you live in, the law lets you [ti1] keep a big part of the gain, with no tax on it at all. [lim] It's up to [l25] $250,000 if you're single, [l5] and [l50] $500,000 for a married couple. [nw] It isn't taxed now, and it isn't taxed later. [an] You don't have to buy another house, either. [law] Congress set those limits [ti2] in 1997, and it has never raised them. House prices are another story. [p97] In May of that year, the typical new house sold for [p97b] $141,000. [p26] In November 2026, it was [p26b] about $411,800. [lm] The limit is on your gain, and not on the price. But it's [lm2] the same $250,000, so it's easier to go over it now. [title] In this video, we'll see [tests] how you qualify, and [parts] cut a gain into its parts. Then we'll look at [joint] a married couple, [early] somebody who has to leave early, and [before] a cabin that wasn't always a home. At the end, [whole] we'll work one sale with everything in it.
 
-## Two years out of five (tests)
+## Two years out of the last five (tests)
 
 ```screen
-# Two years, out of the last five
+# Ivy sells her home. __@ti1 Three tests__
+[left 40]
+image house 1:1 w=480
+[right]
+text @pr Her __@pr2 principal residence__
+list numbers
+- @o1 She __@o1b* owned it__ // for 2 of the last 5 years
+- @o2 She __@o2b* lived there__ // for 2 of the last 5 years
+- @o3 No other home sale excluded // __@o3b* in the last 2 years__
+--- @row
+# The 2 years do not have to be __@ti2* in a row__
 timeline 0..5 pad=110
-- 0 5 years ago
-- 5 The sale
-- @l1 span green 0.5..1.5 12 months
-- @l2 span green 3.5..4.5 12 months
-table A single person can exclude $250,000 | How long?
-- @o She owned it | 2 of the last 5 years
-- @u It was her main home | 2 of the last 5 years
-- @e She last excluded a gain | Over 2 years ago
+- @row 0 5 years ago
+- @row 5 The sale
+- @s1 span green 0.5..1.5 12 months
+- @s2 span gray 1.5..3.5 Away
+- @s3 span green 3.5..4.5 12 months
+eq @s4 12 + 12 = ((@s4b 24 months))
+--- @once
+# You can exclude a gain __@ti4 once every 2 years__
+timeline 0..30 pad=110
+- @i1 0 First sale ;; Gain excluded
+- @i2 18 18 months ;; __@i2b=yellow Too soon__
+- @i3 26 26 months ;; __@i3b You can do it again__
+- @i1 span gray 0..24 2 years
+--- @ten
+# What if you __@ti3 rented it first__?
+timeline 0..24 pad=80
+- @ten 0 You rent it
+- @t1 8 ^ You buy it
+- @t2 24 You sell it
+- @t3 span green 0..24 Lived there: 24 months
+- @t4 span gray 8..24 row=2 Owned it: 16 months
+text @t5 You fail one test, so __@t5b=yellow none of the gain__ is excluded
 ```
 
-When you sell your main home, you can exclude up to $250,000 of the gain. Excluded means that it's not taxed now, and it's not taxed later. You don't have to buy another house, either. But there are tests. [o] You have to own the home for at least 2 of the 5 years before the sale. [u] And you have to use it as your main home for 2 of those 5 years. It doesn't have to be 2 years in a row. [l1] Say that somebody lives in a house for a year, moves away for two, [l2] and comes back for another year. That's 24 months, and it's enough. [e] And you can only do this once every 2 years. Ivy owned her house, and lived in it, for years, and she's never done this before. So she passes all three.
+This is Ivy's house. [pr] It's her main home, or on the exam, her [pr2] principal residence. To exclude the gain, she has to pass [ti1] three tests. [o1] She [o1b] owned the house for at least 2 of the 5 years before the sale. [o2] She [o2b] lived there, as her main home, for at least 2 of those 5 years. [o3] And she hasn't excluded the gain on another home [o3b] in the last 2 years. Ivy passes all three. [row] Do those 2 years have to be [ti2] in a row? No. [s1] Say that you live in a house for 12 months, [s2] go away for 2 years, [s3] and come back for another 12. [s4] That's [s4b] 24 months, and it's enough. [once] And you can only do this [ti4] once every 2 years. [i1] Say that you sell a home, and exclude the gain. [i2] If you sell another one 18 months later, it's [i2b] too soon. [i3] After 26 months, [i3b] you can do it again. [ten] Now, what if you [ti3] rented the house before you bought it? You're a tenant for 8 months. [t1] Then you buy the place, [t2] and you sell it 16 months later. [t3] You lived there for 24 months, because the time as a tenant counts. [t4] But you owned it for only 16. [t5] You need both, so you can exclude [t5b] nothing.
 
-## Cut the gain into parts (parts)
+## Cut Ivy's gain into parts (parts)
 
 ```screen
-# Start with her basis
-bridge h=420 $
-- @p (start) She paid | 220000
-- @k A new kitchen | +30000
-- @d Depreciation | -20000
-- @a (total) Basis | 230000
+# Start with __@ti1 Ivy's basis__
+bridge h=400 $
+- @b1 (start) She paid | ((@b1b=black 220000))
+- @b2 A new kitchen | ((@b2b=black +30000))
+- @b3 Depreciation | ((@b3b=black -20000))
+- @b4 (total) Her basis | ((@b4b 230000))
 --- @gain
-# Most of the gain is excluded
-stack @g max=300000 Her gain: $300,000
-- @x (hatch) 250000 $250,000 ;; Excluded
-- @t dark 50000 $50,000 ;; Taxed
-stack @z max=50000 A closer look at the $50,000
-- @dep dark 20000 $20,000 ;; Depreciation: taxed at up to 25%
-- @lt green 30000 $30,000 ;; Over the limit: a long-term capital gain
+# Then find __@ti2 the whole gain__
+[left 38]
+image sale-day 1:1 w=500
+[right]
+table Ivy's house |
+- @g1 The price | $560,000
+- @g2 The agent's commission | (30,000)
+- @g3 Her basis | (230,000)
+- (total) @g4 Gain | ((@g4b $300,000))
+--- @cut
+# The depreciation __@ti3* comes first__
+table Ivy's gain | $300,000 | What happens
+- @c1 Depreciation | ((@c1b=black (20,000))) | __@c1c=yellow Taxed__
+- @c2 Up to the limit | ((@c2b=black (250,000))) | __@c2c Excluded__
+- (total) @c3 Over the limit | ((@c3b=black $30,000)) | __@c3c=yellow Taxed__
+--- @two
+# So __@ti6 $50,000__ of it is taxed
+stack @two max=300000 Her gain: $300,000
+- @two (hatch) 250000 $250,000 ;; Excluded
+- @c5 dark 50000 $50,000 ;; Taxed
+stack @c5 max=50000 A closer look at the $50,000
+- @c6 dark 20000 $20,000 ;; Depreciation: at up to __@c6b 25%__
+- @c7 green 30000 $30,000 ;; Long-term gain: at __@c7b 0%, 15%, or 20%__
+--- @low
+# What if her gain were __@ti7 only $200,000__?
+table | A gain of $300,000 | A gain of $200,000
+- @low Depreciation | $20,000 | @w1 ((@w1b $20,000))
+- @low Over the limit | 30,000 | @w2 __@w2b None__
+- (total) @low Taxed | $50,000 | @w3 ((@w3b $20,000))
+text @w4 The other __@w4b* $180,000__ is excluded
+--- @off
+# Do not split the gain __@ti5=yellow for the office__
+[left 40]
+image home-office 1:1 w=520
+[right]
+list plain
+- @f1 Her office is __@f1b a room // inside the house__
+- @f2 Its share of the gain // __@f2b=yellow is not taxed separately__
+- @f3 Only __@f3b* the depreciation__ is
 ```
 
-Now let's find her $50,000. It starts with her basis. [p] She paid $220,000 for the house. [k] She put in a new kitchen for $30,000. [d] And one of the bedrooms was the office for her business, so over the years, she took $20,000 of depreciation on it. [a] That gets you to $230,000. [gain] Here's the gain. [g] It's $300,000, and she can exclude up to $250,000. But the depreciation comes first, because it can't be excluded at all. She's already deducted that $20,000, so the law takes it back. [x] That leaves $280,000, and she excludes $250,000 of it. [t] So $50,000 is taxed, [z] and it's in two pieces. [dep] The $20,000 from depreciation is taxed at up to 25%. [lt] The other $30,000 is just over the limit. It's a regular long-term capital gain, so it gets the lower rates. And notice what we didn't do. We didn't split the whole gain between the house and the office. The office was a room inside the house, so only the depreciation counts.
+Now let's work out [ti1] Ivy's gain. [b1] She paid [b1b] $220,000, [b2] and she put in a new kitchen for [b2b] $30,000. [b3] She also has an office at home for her business, and over the years, she took [b3b] $20,000 of depreciation on it. [b4] So her basis is [b4b] $230,000. [gain] [g1] A buyer pays her $560,000. [g2] The agent's commission is $30,000, and that comes off. [g3] Take off her basis, too, [g4] and [ti2] the whole gain is [g4b] $300,000. [cut] How much of that is taxed? Take [ti3] the depreciation first. [c1] She's already deducted that [c1b] $20,000, so she can't exclude it. [c1c] It's taxed. [c2] From the rest, she takes [c2b] $250,000, [c2c] and that's excluded. [c3] The last [c3b] $30,000 is over the limit, [c3c] so it's taxed, too. [two] That makes [ti6] $50,000 in all, [c5] and it's in two pieces. [c6] The depreciation is taxed at up to [c6b] 25%. [c7] The rest is a regular long-term gain, [c7b] so it gets the lower rates. [low] Now, what if her gain were [ti7] only $200,000? That's under the limit, so is any of it taxed? [w1] The [w1b] depreciation still is. [w2] Nothing is [w2b] over the limit. [w3] So she'd pay tax on [w3b] $20,000, [w4] and exclude the other [w4b] $180,000. [off] And don't [ti5] split the gain for her office. [f1] It's [f1b] a room inside the house. [f2] If it's a tenth of the floor, you might want to tax a tenth of the gain, [f2b] but you don't. [f3] It's only [f3b] the depreciation.
 
-## Two people, $500,000 (joint)
+## A couple, and $500,000 (joint)
 
 ```screen
-# On a joint return, who has to pass?
-table To exclude $500,000 | Who?
-- @o Owned it for 2 years | @o1 Either one of them
-- @u Lived there for 2 years | @u1 Both of them
-- @e No exclusion in the last 2 years | @e1 Both of them
+# Ray and Dora sell __@ti1 his house__
+[left 40]
+image couple 1:1 w=500 | @ry Ray | @dr Dora
+[right]
+list plain
+- @j1 Their gain is __@j1b $540,000__
+- @j2 He has owned it for __@j2b 10 years__
+- @j3 She moved in __@j3b 3 years ago__
+- @j4 They file a joint return
+--- @who
+# Who has to __@ti2 pass each test__?
+table For $500,000 | Who? | Ray and Dora
+- @k1 Owned it for 2 years | __@k1b* Either one__ | Ray
+- @k2 Lived there for 2 years | __@k2b* Both__ | Both
+- @k3 No exclusion in the last 2 years | __@k3b* Both__ | @k4 Hers was __@k4+1.4 3 years ago__
+--- @late
+# What if Dora moved in __@ti3 18 months ago__?
+stack @m1 max=540000 She moved in 3 years ago
+- @m1 (hatch) 500000 __@m1b $500,000__ ;; Excluded
+- @m2 green 40000 __@m2b $40,000__ ;; Taxed
+stack @m3 max=540000 She moved in 18 months ago
+- @m4 (hatch) 250000 __@m4b $250,000__ ;; Excluded, for Ray alone
+- @m5 green 290000 __@m5b=yellow $290,000__ ;; Taxed
 ```
 
-If you're married and you file jointly, the limit can be $500,000. But look at who has to pass each test. [o] Owning it is easy. [o1] It's enough if either one of you did. [u] Living there is harder. [u1] Both of you need the 2 years. [e] And if either of you used the exclusion in the last 2 years, [e1] you can't have the full $500,000. So the exam likes a couple who got married not long ago, where one of them already had the house.
+A married couple can exclude twice as much, but look at who has to pass. [ry] This is Ray, [dr] and this is Dora. They're selling [ti1] his house, [j1] at a gain of [j1b] $540,000. [j2] He's owned it, and lived in it, for [j2b] 10 years. [j3] She moved in [j3b] 3 years ago, when they got married. [j4] They file a joint return. [who] So [ti2] who has to pass each test? [k1] For owning it, [k1b] either one is enough, so Dora's name doesn't have to be on the deed. [k2] For living there, it's [k2b] both of them. [k3] And [k3b] neither one can have used the exclusion in the last 2 years. [k4] Dora used it for her own house, but that was 3 years ago. [late] [m1] So they exclude the full [m1b] $500,000, [m2] and [m2b] $40,000 is taxed. Now change one fact. [m3] Say that Dora moved in [ti3] only 18 months ago. She's 6 months short, [m4] and all they get is Ray's [m4b] $250,000. [m5] Now [m5b] $290,000 is taxed.
 
 ## If you have to leave early (early)
 
 ```screen
-# The limit grows with the months
-columns h=400 $
-- @m6 gray 6 months | 62500
-- @m12 gray 12 months | 125000
-- @m24 green 24 months | 250000
-list plain
-- @why Only for **a job, health, or something unforeseen**
-```
-
-What if you have to sell before the 2 years are up? Usually, that means that you exclude nothing. [why] But if you're leaving because your job moved, or because of your health, or because of something that nobody could've foreseen, you get part of it. [m24] The full limit is for 24 months. [m12] So if you were there for 12 months, you get half of it. [m6] For 6 months, you get a quarter. Watch what's being cut down here. It's the limit, and not the gain. Just wanting a bigger house doesn't count.
-
-## You try Cal's house (try)
-
-```screen
-# How much of Cal's gain is taxed?
-[left 60]
-table tight Cal is single | Facts
-- @a Owned and used | 18 months
-- @b Sold because | His job moved
-- @c Gain | $200,000
+# Three good reasons to __@ti1 leave early__
+buckets h=200
+- @r1 ![job-move] __@r1b A job__
+  - @r1 Your work // is somewhere else
+- @r2 ![hospital] __@r2b Health__
+  - @r2 You have to move // for your care
+- @r3 ![house-storm] __@r3b Unforeseen // circumstances__
+  - @r3 A storm that // wrecks the house
+--- @r4
+# A bigger house is __@r4b=yellow* not a reason__
+[left 40]
+image bigger-house 1:1 w=520
 [right]
-countdown
---- @done
-# Cut the limit, and never the gain
-table Cal's house | Amount
-- @g His gain | $200,000
-- @l Limit: $250,000 × 18/24 | (187,500)
-- (total) @t Taxed | $12,500
+list plain
+- @r5 If you sell before 2 years, // you exclude __@r5b=yellow nothing__
+- @r6 If you wait for 2 years, // you exclude __@r6b up to $250,000__
+--- @lmt
+# You get __@ti2 part of the limit__
+columns h=330 $
+- @n6 6 months | ((@n6b=black 62500))
+- @n12 12 months | ((@n12b=black 125000))
+- @n18 18 months | ((@n18b 187500))
+- @n24 24 months | ((@n24b=black 250000))
+eq @fx $250,000 × __@fx+0.8* months ÷ 24__
+--- @cal
+# Cal's job moves __@ti3 after 18 months__
+[left 38]
+image moving 1:1 w=480
+[right]
+table Cal is single |
+- @u1 His gain | ((@u1b=black $200,000))
+- @u2 $250,000 × 18 ÷ 24 | ((@u2b (187,500)))
+- (total) @u3 Taxed | ((@u3b $12,500))
+--- @not
+# Cut __@ti4* the limit__, and never the gain
+table | The limit | The gain
+- @v1 Multiply by 18/24 | $250,000 | __@v1b=yellow $200,000__
+- @v2 Excluded | $187,500 | $150,000
+- @v3 Taxed | ((@v3b $12,500)) | __@v3c=yellow $50,000__
+text @v4 With a gain of $150,000, he would pay __@v4b nothing__
 ```
 
-Try one. Ivy's brother, Cal, is single. [a] He owned his house, and lived in it, for only 18 months. [b] Then his job moved him across the country. [c] He sold it, and his gain is $200,000. How much of that is taxed? [stop] Stop the video here, and work it out. [pause 8] [done] [g] His gain is $200,000. [l] 18 months is three quarters of 24, so his limit is three quarters of $250,000. That's $187,500. [t] So $12,500 is taxed. If you got $50,000, you took three quarters of the gain. It's a very common mistake, so expect to see it among the choices.
+What if you have to sell before the 2 years are up? The law helps you if you [ti1] leave early for a good reason. [r1] It can be [r1b] a job, if your work moves somewhere else. [r2] It can be [r2b] your health. [r3] Or it can be something that nobody could've foreseen, such as a storm that wrecks the house. The exam calls that [r3b] unforeseen circumstances. [r4] But what if you just want a bigger house? That's [r4b] not a reason. [r5] If you sell before 2 years, you exclude [r5b] nothing. [r6] If you wait until you have 2 years, you can exclude [r6b] up to $250,000. [lmt] With a good reason, you get [ti2] part of the limit. [fx] Take the full limit, times your months, divided by 24. [n6] So 6 months gives you a quarter, [n6b] $62,500. [n12] 12 months gives you [n12b] half. [n18] 18 months gives you [n18b] $187,500. [n24] And at 24, you have [n24b] all of it. [cal] Here's Cal. He bought a house and moved in, and [ti3] 18 months later, his job moved across the country. [u1] His gain is [u1b] $200,000. [u2] His limit is [u2b] $187,500. [u3] So [u3b] $12,500 is taxed. [not] The common mistake is to cut [ti4] the wrong number. [v1] If you take three quarters of [v1b] the gain, [v2] you exclude only $150,000, [v3] and you tax [v3c] $50,000. The right answer is [v3b] $12,500. [v4] And if his gain were $150,000, he'd be under his limit, and he'd pay [v4b] nothing.
 
 ## Before it was a home (before)
 
 ```screen
-# Years before it was a home are taxed
+# At first, __@ir Iris's cabin__ was __@ti1 only for vacations__
+[left 40]
+image iris-cabin 1:1 w=520
+[right]
+list plain
+- @x1 Iris bought it // __@x1b in January 2017__
+- @x2 For 2 years, she came // only __@x2b on vacation__
+- @x3 In 2019, she __@x3b moved in__
+--- @line
+# The years __@ti2* before it was home__ are taxed
 timeline 0..10 pad=80
-- 0 Bought
-- @m 2 ^ Moves in
-- @o 9 ^ Moves out
-- 10 Sold
-- @v span dark 0..2 Vacations
-- @h span green 2..9 Her main home
-- @e span gray 9..10 Empty
-eq @c $200,000 gain × 2 ÷ 10 years | @c2 **= $40,000 taxed**
-text @after The year after she moved out does not count against her
+- @y0 0 Bought
+- @y1 2 ^ Moves in
+- @y2 9 ^ Moves out
+- @y3 10 Sold
+- @y0 span dark 0..2 Vacations
+- @y1 span green 2..9 Her home: 7 years
+- @y2 span gray 9..10 Empty
+text @nq They are called __@nqb* nonqualified use__
+--- @z1
+# Tax 2 years out of __@ti5 10__
+eq @z2 $200,000 × __@z2+0.7* 2 ÷ 10__ | @z3 = ((@z3b $40,000))
+stack @z1 max=200000 Her gain: $200,000
+- @z3 green 40000 $40,000 ;; Taxed
+- @z5 (hatch) 160000 __@z5b $160,000__ ;; Excluded
+text @z4 Use all the years she owned it, and __@z4b=yellow not the last 5__
+--- @cnt
+# Which other years __@ti3 count against her__?
+[left 34]
+image signpost 1:1 w=440
+[right]
+table When it was not her home | Taxed?
+- @q1 Before she moved in | __@q1b=yellow Yes__
+- @q2 After she left, in the last 5 years | __@q2b No__
+- @q3 For work or health, up to 2 years | __@q3b No__
+- @q4 Any year before 2009 | __@q4b No__
+--- @frac
+# Two fractions, and __@ti4 two different jobs__
+buckets h=210
+- @m1 ![moving] Leaving early
+  - @m1 __@m1+1.4 Months ÷ 24__
+  - @m3 It goes on __@m3b* the limit__
+- @m2 ![iris-cabin] Years before it was home
+  - @m2 __@m2+1.8 Those years ÷ all years__
+  - @m4 It goes on __@m4b* the gain__
 ```
 
-There's one more part that can be taxed. Suppose that Ivy's friend bought a cabin, [v] and for 2 years, it was only for vacations. [m] Then she moved in, [h] and it was her main home for 7 years. [o] She moved out, [e] and it was empty for a year before it sold. She owned it for 10 years in all, and her gain is $200,000. She passes the 2-year tests. But for those first 2 years, it wasn't her home, so that share of the gain can't be excluded. That's for years after 2008, and these are. [c] It's 2 years out of 10, [c2] or $40,000. [after] And that last year is fine. Time after you move out doesn't count against you, as long as it's within the 5 years before the sale. So the order matters. Years before it was home are taxed, and years after usually aren't.
+Now, a different problem. [ir] This is Iris. She's selling a cabin that was [ti1] only for vacations at first. [x1] She bought it [x1b] in January 2017. [x2] For 2 years, she came only [x2b] on vacation. [x3] Then, in 2019, she [x3b] moved in for good. [line] Here's the whole 10 years. [y0] There were 2 years of vacations. [y1] It was her home for the next 7. [y2] Then she moved out, and it was empty for a year [y3] before it sold. She passes the 2-year tests. But the years [ti2] before it was her home are taxed. [nq] The exam calls them [nqb] nonqualified use. [z1] Her gain is $200,000. [z2] It's 2 years out of [ti5] 10, [z3] so [z3b] $40,000 is taxed. [z5] The other [z5b] $160,000 is excluded. [z4] Divide by all the years she owned it, [z4b] and not by 5. [cnt] What about that last year, when it was empty? Does it [ti3] count against her? [q1] Years before she moved in [q1b] do. [q2] Years after she moved out [q2b] don't, if they're in the last 5 years before the sale. [q3] Neither does [q3b] a short time away, for work or for her health. [q4] And no year before 2009 [q4b] counts against her. [frac] So now you have [ti4] two fractions, and it's easy to mix them up. [m1] When somebody leaves early, it's months over 24. [m3] That one goes on [m3b] the limit. [m2] For the years before it was home, it's those years over all the years. [m4] That one goes on [m4b] the gain.
+
+## One sale with all of it (whole)
+
+```screen
+# Ned's house was __@ti1 a rental first__
+[left 38]
+image rental 1:1 w=480
+[right]
+list plain
+- @a1 2 years with __@a1b tenants__
+- @a2 $40,000 of __@a2b depreciation__
+- @a3 Then 8 years as __@a3b his home__
+- @a4 A gain of __@a4b $300,000__
+--- @steps
+# Take the gain __@ti2* in this order__
+table | Taxed | What is left
+- @d0 His gain | | $300,000
+- @d1 The depreciation | ((@d1b $40,000)) | @d2 260,000
+- @d3 2 ÷ 10 of $260,000 | ((@d3b 52,000)) | @d4 208,000
+- @d5 Over the $250,000 limit | __@d5b 0__ | @d5 208,000
+- (total) @d7 Total | ((@d7b* $92,000)) |
+--- @all
+# So where did __@ti3 all $300,000 go__?
+stack @all max=300000 Ned's gain: $300,000
+- @e1 dark 40000 __@e1b $40,000__ ;; Taxed
+- @e2 gray 52000 __@e2b $52,000__ ;; Taxed, by time
+- @e3 (hatch) 208000 __@e3b $208,000__ ;; Never taxed
+text @e4 Take off $250,000 first, and you tax __@e4b=yellow only $50,000__
+--- @flip
+# What if he rented it out __@ti4 at the end__?
+[left 32]
+image landlord 1:1 w=440
+[right]
+table | Rented first | Rented last
+- @h1 Depreciation | $40,000 | $40,000
+- @h2 The 2 years | 52,000 | @h2 __@h2b* 0__
+- @h3 Over the limit | 0 | @h3 ((@h3b=black 10,000))
+- (total) @h4 Taxed | $92,000 | @h4 ((@h4b $50,000))
+```
+
+Let's put it all together. Ned is single, and his house was [ti1] a rental at first. [a1] For 2 years, he had [a1b] tenants, [a2] and he took $40,000 of [a2b] depreciation. [a3] Then he moved in, and it was [a3b] his home for 8 years. [a4] Now he sells it, at a gain of [a4b] $300,000. How much of that is taxed? [steps] Take it [ti2] in this order. [d0] Start with the gain. [d1] The depreciation goes first, so [d1b] $40,000 is taxed, [d2] and $260,000 is left. [d3] Next, the years before it was his home. That's 2 out of 10, so another [d3b] $52,000 is taxed, [d4] and $208,000 is left. [d5] The limit goes last. That's under $250,000, so [d5b] nothing is over. [d7] In total, [d7b] $92,000 is taxed. [all] So [ti3] where did it all go? [e1] He'd already deducted [e1b] the first piece. [e2] The second is for [e2b] the years before it was home. [e3] And he keeps [e3b] $208,000, with no tax. [e4] If you'd started with the $250,000, you'd have taxed [e4b] only $50,000. [flip] Now turn it around. He lives there first, and rents it out for [ti4] the last 2 years. [h1] The depreciation is the same. [h2] But those 2 years [h2b] don't count against him. [h3] The $260,000 is [h3b] $10,000 over the limit. [h4] So now, it really is [h4b] $50,000.
 
 ## All of it on one screen (recap)
 
 ```screen
-# What happens to each part of the gain?
+# Ask about __@ti1 each part__ of the gain
 recap
-- @r1 Up to $250,000, or $500,000 | @r1b Excluded for good
-- @r2 Anything over that | @r2b A long-term capital gain
-- @r3 Depreciation | @r3b Always taxed, at up to 25%
-- @r4 Years before it was home | @r4b Taxed, by time
-- @r5 A loss | @r5b Never deducted
+- @r1 :house: To qualify | Both tests: __@r1b* 2 of the last 5 years__
+- @r2 :users: On a joint return | One owner, but __@r2b* both live there__
+- @r3 :receipt: Depreciation | __@r3b* Always taxed__, at up to 25%
+- @r4 :calendar-days: Years before it was home | Taxed __@r4b* by time__
+- @r5 :shield-check: The limit | Goes last: __@r5b* $250,000 or $500,000__
+- @r6 :truck: Leaving early | Cut __@r6b* the limit__, not the gain
 ```
 
-So let's put the parts together. [r1] You can exclude up to $250,000, or $500,000 on a joint return, [r1b] and it's gone for good. [r2] What's over the limit [r2b] is a long-term capital gain. [r3] Gain that comes from depreciation [r3b] is always taxed. [r4] And if it wasn't your home at first, [r4b] that share of the gain is taxed. [r5] What if you sell your home at a loss? [r5b] You can't deduct it. It's something that you used yourself, and those losses don't count.
-
-## Your turn (question)
-
-Here's one from the book. Mia has owned her house for about 10 years, and Noah moved in after they got married. For each choice, ask which test it touches, and who has to pass it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# They both have to live there for 2 years
-[left 48]
-table For $500,000 | Mia | Noah
-- @o Owned it | 10 years | No need
-- @u Lived there | 10 years | 18 months
-- @e Last exclusion | None | 3 years ago
-[right]
-answers
-- @x1 They do not reinvest the... ;; There's no such rule
-- @x2 Only Mia's name has ever... ;; One owner is enough
-- @x3 Noah excluded gain on his own... ;; It's over 2 years ago
-- @ok Noah moved in only 18 months...
-```
-
-[o] Start with owning it. Mia has, for about 10 years. [x2] It only takes one of them, so it doesn't matter that Noah's name isn't on the title. [u] But living there takes both of them. [ok] If Noah moved in 18 months ago, he's 6 months short, and they can't exclude $500,000. They'd be down to Mia's $250,000. [e] What about the house that Noah sold? [x3] That was 3 years ago, and the rule is once every 2 years, so it's fine. [x1] And nobody has to buy another home. What they do with the money doesn't matter at all.
+So when somebody sells a home, ask about [ti1] each part of the gain. [r1] Did they own it, and live there, for [r1b] 2 of the last 5 years? [r2] On a joint return, one owner is enough, but [r2b] both have to live there. [r3] Depreciation is [r3b] always taxed. [r4] The years before it was home are taxed [r4b] by time. [r5] The limit goes last, at [r5b] $250,000 or $500,000. [r6] And if they had to leave early, cut [r6b] the limit, and not the gain.
 
 ## Where to go next (outro)
 
-So it isn't one gain. It's a few parts, and you ask about each one. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, somebody sells land to a relative at a real loss, and it never counts. [date] See you there.
+So the next time that you see a home sale, don't start with the $250,000. Start with what it can't cover. [links] The full chapter is free on cpabear.com, along with practice questions. [next] And if you sell your home at a loss? You can't deduct any of it. In the next video, we'll look at the losses that never count. [date] See you there.

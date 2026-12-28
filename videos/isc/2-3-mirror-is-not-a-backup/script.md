@@ -4,6 +4,7 @@ title: A mirror // is not a backup
 subtitle: What a live copy can save you from, and what it can't
 bear: painting
 question: MCQ-ISC-00850
+years: as recorded
 ---
 
 ## Three hundred gigabytes (hook)

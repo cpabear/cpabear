@@ -1,0 +1,4 @@
+{
+  "tess-shop": {"shape": "square", "heads": [[0.4, 0.35]], "bears": ["panda"], "shows": "A giant panda in a green apron stands in front of a small one-story shop of plain gray brick with a green door and one wide window, and holds up one large silver key. A green bicycle leans on the wall beside the door. No sign and no words."},
+  "new-roof": {"shape": "square", "bears": ["brown"], "shows": "A small one-story shop of plain gray brick with a sloped roof. A brown bear in a white hard hat and a green safety vest kneels on the roof and lays new green roof tiles, which already cover half of it. The other half is bare wood. A small stack of new green tiles stands on the ground beside a ladder."}
+}

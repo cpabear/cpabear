@@ -1,0 +1,5 @@
+{
+  "truck-loan": {"shape": "square", "heads": [[0.35, 0.05]], "bears": ["panda"], "shows": "A giant panda in a green apron leans happily on the front of a new white delivery truck with a green cab, with a big green ribbon bow on its hood, and holds up a silver key. A tall stack of plain silver coins stands on the tile beside the truck. No words and no numbers."},
+  "truck-leaving": {"shape": "square", "shows": "A white delivery truck with a green cab, seen from behind and to one side, drives away through an open gray gate on a short piece of road, on a tile. No bears, no words, and no numbers."},
+  "old-truck": {"shape": "square", "shows": "The same kind of white delivery truck with a green cab, now ten years older, stands on a tile: faded paint, one small dent, a patched tire, and a little rust along the bottom, but clean and still in use, with three light bamboo chairs loaded on its open back. No bears, no words, and no numbers."}
+}

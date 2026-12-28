@@ -1,0 +1,4 @@
+{
+  "refuse": {"shape": "square", "bears": ["panda", "brown", "polar"], "shows": "A giant panda in a green sweater holds out a white letter across a round wooden meeting table to a brown bear and a polar bear, both in charcoal suit jackets, who sit with their arms crossed and look away from it."},
+  "pet-bill": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a gray sweater holds a small brown dog with a white bandage on one paw, and hands a green bank card across a white counter with one green cross on its front."}
+}

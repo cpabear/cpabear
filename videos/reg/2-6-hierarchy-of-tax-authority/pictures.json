@@ -1,0 +1,4 @@
+{
+  "blocked-money": {"shape": "square", "shows": "A small green truck with an open back full of silver coins has stopped on a gray road in front of a lowered striped gray and white barrier with a small guard booth beside it. The road goes on behind the barrier. No words and no flags."},
+  "herring-boat": {"shape": "square", "heads": [[0.3, 0.2], [0.72, 0.2]], "bears": ["brown", "polar"], "shows": "A small white and green fishing boat floats on a tile of blue-gray water: on its deck, a brown bear in a yellow raincoat pulls in a net full of small silver fish, and a polar bear in a gray vest stands beside it and writes on a clipboard. No words and no flags."}
+}

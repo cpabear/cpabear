@@ -1203,50 +1203,50 @@
     },
     {
       "question": "reg-debtor-creditor-relationships.discharge-denied",
-      "hash": "881ea00d96b6",
+      "hash": "6ba71c89935d",
       "answers": [
         {
-          "id": "reg-debtor-creditor-relationships.discharge-denied.card-detail.v1",
+          "id": "reg-debtor-creditor-relationships.discharge-denied.card-detail.v2",
           "preset": "card-detail",
-          "text": "A discharge is a fresh start for an honest individual who has run out of money. Each case on the card falls outside that description for a different reason.\n\n**A corporation or partnership.** It is not a person who has to go on living after the case. In Chapter 7, its assets are sold, it goes out of business, and the unpaid debts are left with an empty company. No misconduct is involved.\n\n**A debtor who was not honest with the creditors.** Hiding or destroying property, making fraudulent transfers, or being unable to explain where assets went all undermine the case. The creditors accept a loss on the understanding that the debtor has given up everything that is not exempt.\n\n**A debtor who had a Chapter 7 discharge within the prior 8 years.** The limit keeps people from using bankruptcy again and again.\n\n**Denial compared with a nondischargeable debt.**\n\n| | Effect |\n|---|---|\n| Discharge denied | Every debt survives |\n| One debt nondischargeable | Only that debt survives |\n\nThe first looks at the debtor's conduct or history. The second looks at the kind of debt, such as child support.\n\n**The property is still sold.** Denial does not stop the case. The trustee sells the nonexempt property and pays creditors, and the debtor owes whatever remains.\n\nOn the exam, a corporation that is liquidated under Chapter 7 never receives a discharge, even if its records are perfect.",
+          "text": "A discharge is a fresh start for an honest individual who has run out of money. Each case on the card falls outside that description for a different reason.\n\n**A corporation or partnership.** It is not a person who has to go on living after the case. In Chapter 7, its assets are sold, it goes out of business, and the unpaid debts are left with an empty company. No misconduct is involved.\n\n**A debtor who was not honest with the creditors.** Hiding or destroying property, making fraudulent transfers, or being unable to explain where assets went all undermine the case. The creditors accept a loss on the understanding that the debtor has given up everything that is not exempt.\n\n**A debtor with an earlier Chapter 7 discharge.** The limit keeps people from using bankruptcy again and again. The 8 years run from the day the earlier case was filed to the day the new one is filed, not from the date of the earlier discharge.\n\n**Denial compared with a nondischargeable debt.**\n\n| | Effect |\n|---|---|\n| Discharge denied | Every debt survives |\n| One debt nondischargeable | Only that debt survives |\n\nThe first looks at the debtor's conduct or history, and the court has no choice once a ground is proved. The second looks at the kind of debt, such as child support.\n\n**The property is still sold.** Denial does not stop the case. The trustee sells the nonexempt property and pays creditors, and the debtor owes whatever remains.\n\nOn the exam, a corporation that is liquidated under Chapter 7 never receives a discharge, even if its records are perfect.",
           "followups": [
             "How does Chapter 11 treat a business's debts?",
             "Which transfers can a trustee undo?",
             "What if the debtor simply forgot to list one creditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         },
         {
-          "id": "reg-debtor-creditor-relationships.discharge-denied.card-example.v2",
+          "id": "reg-debtor-creditor-relationships.discharge-denied.card-example.v3",
           "preset": "card-example",
-          "text": "Morgan owes $80,000 on credit cards and files under Chapter 7. A few weeks earlier, Morgan signed a $5,000 boat over to a friend for $1, to keep it from creditors, and did not mention it in the papers. The trustee finds out.\n\n1. **Is there a ground for denial?** Yes. Morgan made a fraudulent transfer and concealed it.\n2. **What happens to Morgan's property?** The case goes on. The trustee sells the nonexempt property, which brings $12,000 for the credit card companies, and can recover the boat as well.\n3. **What does Morgan still owe?** If the boat brings another $5,000, $80,000 - $17,000 = **$63,000**. With a discharge, Morgan would have owed nothing on the cards.\n\n**Change one fact.** Suppose Morgan had been honest but had received a Chapter 7 discharge six years earlier. That is within 8 years, so this discharge would be refused too, with no wrongdoing at all.",
+          "text": "Morgan owes $80,000 on credit cards and files under Chapter 7. A few weeks earlier, Morgan signed a $5,000 boat over to a friend for $1, to keep it from creditors, and did not mention it in the papers. The trustee finds out.\n\n1. **Is there a ground for denial?** Yes. Morgan made a fraudulent transfer and concealed it.\n2. **What happens to Morgan's property?** The case goes on. The trustee sells the nonexempt property, which brings $12,000 for the credit card companies, and can recover the boat as well.\n3. **What does Morgan still owe?** If the boat brings another $5,000, $80,000 - $17,000 = **$63,000**. With a discharge, Morgan would have owed nothing on the cards.\n\n**Change one fact.** Suppose Morgan had been honest but had received a Chapter 7 discharge in a case filed six years before this one. That is within 8 years, so this discharge would be refused too, with no wrongdoing at all.",
           "followups": [
             "What if the debts belonged to Morgan's corporation?",
             "What if the boat had been sold for its full value?",
             "Could Morgan use Chapter 13 instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         },
         {
-          "id": "reg-debtor-creditor-relationships.discharge-denied.card-matters.v2",
+          "id": "reg-debtor-creditor-relationships.discharge-denied.card-matters.v3",
           "preset": "card-matters",
-          "text": "Denial is the worst result a bankruptcy can bring. The debtor loses the property that can be sold and keeps the debts.\n\nSuppose Dana owes $150,000 and has a $7,000 painting that is not exempt. Dana leaves it off the list, thinking that nobody will notice. The trustee finds an insurance policy that names it.\n\n- **If Dana had listed the painting,** the trustee would have sold it, and Dana would be free of the $150,000.\n- **Because Dana hid it,** the court can deny the discharge. The painting is sold anyway, and Dana still owes about $143,000.\n\nTrying to save $7,000 cost Dana more than twenty times as much.\n\nThe first item on the list catches business owners who did nothing wrong. Suppose Koala Co. is liquidated owing a bank $200,000 that its owner guaranteed. The company gets no discharge, but it has nothing left, so the bank turns to the owner. The company's bankruptcy does not release a guarantor. An owner who expected the debt to end with the company may need a personal case, and its own rules on discharge then apply.",
+          "text": "Denial is the worst result a bankruptcy can bring. The debtor loses the property that can be sold and keeps the debts.\n\nSuppose Dana owes $150,000 and has a $7,000 painting that is not exempt. Dana leaves it off the list, thinking that nobody will notice. The trustee finds an insurance policy that names it.\n\n- **If Dana had listed the painting,** the trustee would have sold it, and Dana would be free of the $150,000.\n- **Because Dana hid it,** the court must deny the discharge if the trustee objects and proves it. The painting is sold anyway, and Dana still owes about $143,000.\n\nTrying to save $7,000 cost Dana more than twenty times as much.\n\nThe first item on the list catches business owners who did nothing wrong. Suppose Koala Co. is liquidated owing a bank $200,000 that its owner guaranteed. The company gets no discharge, but it has nothing left, so the bank turns to the owner. The company's bankruptcy does not release a guarantor. An owner who expected the debt to end with the company may need a personal case, and its own rules on discharge then apply.",
           "followups": [
             "Why can't a guarantor use the debtor's bankruptcy as a defense?",
             "What is a fraudulent transfer?",
             "Which debts would survive even an honest debtor's discharge?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         }
       ],
       "versions": {
         "reg-debtor-creditor-relationships.discharge-denied.card-plain": 1,
-        "reg-debtor-creditor-relationships.discharge-denied.card-example": 2,
-        "reg-debtor-creditor-relationships.discharge-denied.card-matters": 2,
-        "reg-debtor-creditor-relationships.discharge-denied.card-detail": 1
+        "reg-debtor-creditor-relationships.discharge-denied.card-example": 3,
+        "reg-debtor-creditor-relationships.discharge-denied.card-matters": 3,
+        "reg-debtor-creditor-relationships.discharge-denied.card-detail": 2
       }
     },
     {

@@ -1,0 +1,6 @@
+{
+  "rachel": {"shape": "square", "bears": ["panda"], "heads": [[0.4, 0.04]], "shows": "A grown giant panda in a dark green sweater stands and smiles, with gray headphones resting around its neck and nothing on its head. To its right, a silver radio microphone on a short stand comes up to its chest. Nothing stands above or behind its head."},
+  "walter": {"shape": "square", "bears": ["brown"], "heads": [[0.5, 0.04]], "shows": "A grown brown bear in gray overalls over a white shirt stands and smiles, with nothing on its head. It holds a rolled white building plan under one arm and a short wooden folding ruler in the other paw. Nothing stands above or behind its head."},
+  "art-studio": {"shape": "square", "bears": ["polar"], "shows": "Inside a bare artist's studio with brick walls, one polar bear in a green apron looks up at gray cables that hang loose from an open hole in the wall. Beside it stand an empty easel, an empty stool, and a bucket on the floor. No words."},
+  "radio-day": {"shape": "square", "bears": ["panda"], "shows": "A grown giant panda in a dark green sweater, now with the gray headphones on its ears, sits at a wooden desk in a small radio studio, talks into a silver microphone on a bent arm, and moves a slider on a gray mixing desk. No words."}
+}

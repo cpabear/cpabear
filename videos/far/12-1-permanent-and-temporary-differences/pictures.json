@@ -1,0 +1,21 @@
+{
+  "mower-fine": {
+    "shape": "square",
+    "shows": "A small gray flatbed truck, seen from the front and to one side, sags at the back under far too many green riding lawn mowers stacked in a high, wobbly pile on its bed. One plain white slip of paper is held under a windshield wiper. The whole truck and the whole pile fit inside the picture with empty space around them. No bears, no words, and no numbers."
+  },
+  "mower-repair": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in green work overalls kneels beside a green riding lawn mower with its hood open and the gray engine showing, and tightens a bolt with a large steel wrench. An open gray toolbox stands on the floor beside it. No words."
+  },
+  "old-mowers": {
+    "shape": "square",
+    "shows": "Three old-fashioned gray push mowers with round blades stand close together in the corner of a storage room, covered with a thin layer of pale dust, with a cobweb between their handles and one small spider. Nobody has touched them for a long time. No bears and no words."
+  },
+  "policy-office": {
+    "shape": "square",
+    "shows": "A small modern gray office building, three floors high, with rows of dark windows and a green front door, stands on a tile. One very large open green umbrella stands beside it and covers its whole roof. The building and the umbrella fit whole inside the picture, with empty space around them. No bears, no sign, and no words."
+  }
+}

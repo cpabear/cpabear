@@ -1,0 +1,7 @@
+{
+  "noel": {"shape": "square", "heads": [[0.4, 0.03]], "bears": ["brown"], "shows": "A young grown brown bear in a green hooded sweatshirt sits on a neat narrow bed with a gray blanket in a small student room, with an open book on the knees, a gray backpack on the floor, and a small desk with a lamp beside the bed."},
+  "newborn": {"shape": "square", "heads": [[0.5, 0.2]], "bears": ["brown"], "young": true, "shows": "A very small newborn brown bear cub sleeps under a soft green blanket in a small white wooden cradle, on a round gray rug."},
+  "breakfast": {"shape": "square", "heads": [[0.275, 0.03], [0.525, 0.16], [0.79, 0.06]], "bears": ["brown"], "young": true, "shows": "Three brown bears sit side by side behind a small wooden breakfast table and face the viewer: at the left a grown bear in a green apron, in the middle a small bear cub in a gray T-shirt with a bowl of cereal, and at the right a grown bear in a charcoal sweater with a white cup."},
+  "kurt": {"shape": "square", "heads": [[0.325, 0.04]], "bears": ["brown"], "shows": "An old brown bear with a gray muzzle, a gray flat cap, and a green cardigan waters tomato plants in a small raised wooden garden bed with a gray watering can."},
+  "abel": {"shape": "square", "heads": [[0.58, 0.04]], "bears": ["panda"], "shows": "A grown giant panda in gray slippers and a green bathrobe sits at the end of a gray sofa and knits a long green scarf, with a small lamp beside the sofa."}
+}

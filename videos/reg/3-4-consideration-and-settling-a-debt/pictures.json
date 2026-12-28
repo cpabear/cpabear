@@ -1,0 +1,6 @@
+{
+  "lily": {"shape": "square", "heads": [[0.66, 0.04]], "bears": ["panda"], "shows": "A giant panda in a green striped apron stands behind a small white ice cream counter and holds up one waffle cone with two round scoops, one white and one green."},
+  "nephew": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a green vest and a white shirt sits at a small round wooden table and pushes away a deck of plain playing cards, a glass mug, and a tobacco pipe with one paw, with its head turned away from them."},
+  "fishermen": {"shape": "square", "bears": ["brown", "polar"], "shows": "A brown bear and a polar bear in long gray raincoats and green rubber boots stand with their arms crossed beside a small wooden rowing boat pulled up on a stony beach, with an empty fishing net on the ground and one snowy mountain behind them."},
+  "peeling": {"shape": "square", "heads": [[0.25, 0.19], [0.8, 0.22]], "bears": ["panda", "brown"], "shows": "On the left, a giant panda in a green striped apron points up at a wall where big strips of green paint are peeling off and hanging down. On the right, a brown bear in gray painter's overalls and a white cap looks at the wall and scratches its head."}
+}

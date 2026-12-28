@@ -1,0 +1,87 @@
+// The look and the pictures of the drawings in the chapters, both shared with
+// the videos (remark-drawings.ts draws them).
+//
+// The look: packages/core/src/drawing/drawing.css is written for a slide, in
+// its pixels and with the colors of a light page. Here, as the site's
+// stylesheet is made, each length becomes a multiple of --u, each color takes
+// a name that a dark page changes (see still.ts beside it), and each rule
+// reaches drawings alone. src/components/Drawing/drawing.css sets --u and
+// those names, and what only the book needs.
+//
+// The pictures: the videos' own, in videos/, so there is one copy of each. A
+// build takes along those that a chapter shows, to /img/drawings, and the dev
+// server serves them all.
+
+import { copyFile, mkdir, readdir, readFile } from "node:fs/promises";
+import path from "node:path";
+
+import type { LoadContext, Plugin } from "@docusaurus/types";
+import type { Root } from "postcss";
+
+import { bookValue } from "@cpabear/core/drawing/still";
+import { drawingOf, PICTURES_URL, VIDEOS } from "./remark-drawings";
+
+const SHARED = /[\\/]packages[\\/]core[\\/]src[\\/]drawing[\\/]drawing\.css$/;
+/** Stronger than the chapters' own rules for tables, headings, and lists. */
+const SCOPE = ".cpab-drawing .drawn ";
+
+/** Turns the shared stylesheet into rules for the drawings in a chapter. */
+export const bookStyles = {
+  postcssPlugin: "cpabear-drawings",
+  Once(root: Root) {
+    if (!SHARED.test(root.source?.input.file ?? "")) return;
+    root.walkRules((rule) => {
+      rule.selectors = rule.selectors.map((selector) => SCOPE + selector);
+    });
+    root.walkDecls((decl) => {
+      decl.value = bookValue(decl.prop, decl.value);
+    });
+  },
+};
+
+/** The places in videos/ of the pictures that a chapter's drawings show. */
+export function picturesIn(source: string): string[] {
+  const places: string[] = [];
+  for (const [, fence] of source.matchAll(/^```drawing\n([\s\S]*?)^```/gm)) {
+    const { wide, phone } = drawingOf(fence, "drawing");
+    for (const [, at] of (wide + phone).matchAll(/\/img\/drawings\/([\w/-]+\.webp)/g)) {
+      places.push(at);
+    }
+  }
+  return places;
+}
+
+export default function drawings(context: LoadContext): Plugin {
+  return {
+    name: "cpabear-drawings",
+    configurePostCss(options) {
+      options.plugins = [bookStyles, ...(options.plugins ?? [])];
+      return options;
+    },
+    configureWebpack(_config, isServer) {
+      if (isServer || process.env.NODE_ENV === "production") return;
+      // webpack's types leave out devServer, which Docusaurus merges into the
+      // dev server's options.
+      return {
+        devServer: { static: [{ directory: VIDEOS, publicPath: PICTURES_URL }] },
+      } as object;
+    },
+    async postBuild({ outDir }) {
+      const used = new Set<string>();
+      for (const dir of ["docs", "src/pages"]) {
+        const files = await readdir(path.join(context.siteDir, dir), { recursive: true });
+        for (const file of files.filter((name) => /\.mdx?$/.test(name))) {
+          const source = await readFile(path.join(context.siteDir, dir, file), "utf8");
+          for (const at of picturesIn(source)) used.add(at);
+        }
+      }
+      const to = path.join(outDir, PICTURES_URL);
+      await Promise.all(
+        [...used].map(async (at) => {
+          await mkdir(path.dirname(path.join(to, at)), { recursive: true });
+          await copyFile(path.join(VIDEOS, at), path.join(to, at));
+        }),
+      );
+    },
+  };
+}

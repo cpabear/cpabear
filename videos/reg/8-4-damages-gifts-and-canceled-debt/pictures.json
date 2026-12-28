@@ -1,0 +1,7 @@
+{
+  "carl": {"shape": "square", "heads": [[0.37, 0.04]], "bears": ["brown"], "shows": "A brown bear in green overalls and a gray T-shirt sits in a gray armchair with one leg in a thick white plaster cast, resting on a small stool. Two wooden crutches lean on the chair, and a bucket with a window wiper stands on the floor beside it."},
+  "glen": {"shape": "square", "heads": [[0.33, 0.07]], "bears": ["polar"], "shows": "A polar bear in a gray shirt and a green tie walks away from a small gray office door, holding an open cardboard box with a green plant, a desk lamp, and a picture frame in it. It looks sad."},
+  "hope": {"shape": "square", "heads": [[0.48, 0.04]], "bears": ["panda"], "shows": "A giant panda in a long green cardigan stands behind the small wooden counter of a bookstore, with one paw on a stack of gray and green books. Beside the counter stands one low wooden shelf that is half empty. Nothing is behind the panda's head."},
+  "prize-bicycle": {"shape": "square", "shows": "A new green bicycle with a big white ribbon bow on its handlebars, standing on a low round gray stage."},
+  "card-table": {"shape": "square", "shows": "A small round card table with a green cloth top. On it are three stacks of plain gray and green round chips, and two playing cards that lie face down with plain green backs. No words, numbers, or symbols."}
+}

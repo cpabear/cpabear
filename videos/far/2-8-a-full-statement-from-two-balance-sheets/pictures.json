@@ -1,0 +1,5 @@
+{
+  "two-cash-boxes": {"shape": "wide", "shows": "Two open green metal cash boxes of the same size stand side by side on one long wooden shelf, with a clear gap between them. The one on the left holds two small bundles of green banknotes and is mostly empty. The one on the right is almost full of bundles of green banknotes. No bears, no numbers, and no words."},
+  "old-press": {"shape": "square", "shows": "A small green flatbed truck drives away with one old, dented gray press machine on its flat bed, held down by two green straps. The machine has a few patches and a worn edge, and it is clearly old. The whole truck fits inside the picture with empty space around it. No bears, no sign, and no words."},
+  "kayak-buyer": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a gray hooded sweater carries a long new green kayak on one shoulder and walks away from a small wooden shop counter, on which lies one white bill with plain gray lines that nobody has paid yet. The whole kayak fits inside the picture with empty space around it. No words."}
+}

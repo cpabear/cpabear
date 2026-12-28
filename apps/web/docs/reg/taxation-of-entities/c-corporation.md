@@ -59,6 +59,8 @@ Compensation is deductible if it is **reasonable** in amount and paid for servic
 - **Accrued bonuses.** An accrual-method corporation may deduct a bonus accrued at year end only if it is paid within **2½ months** after the year ends. If Bear Co. accrues a \$50,000 bonus for a vice president on December 31, 2026, it must pay the bonus by **March 15, 2027** to deduct it for 2026.
 - **Related parties.** An accrual-method corporation cannot deduct an amount owed to a related cash-method person, such as a shareholder who owns more than 50% of the stock, until the year that person includes it in income.
 
+The \$1 million limit covers bonuses as well as salary. Bonuses tied to performance used to be exempt, and Netflix had built its cash bonus plan around that exemption. The tax reform of December 2017 ended it. The same month, Netflix [announced](https://www.sec.gov/Archives/edgar/data/1065280/000106528017000281/nflx2018.htm) that all cash pay for its top executives in 2018 would be salary. Calling part of the pay a bonus no longer saved the deduction.
+
 Compensation that the IRS finds **unreasonably high** for a shareholder-employee is recharacterized as a nondeductible **dividend**.
 
 <MultipleChoice id="MCQ-REG-00743">
@@ -114,6 +116,16 @@ For tax, bad debts are deducted under the direct write-off method, when a specif
 The bad debt deduction covers loans and receivables. When the asset that becomes worthless is a **security** (stock, or a bond or note issued by a corporation in registered form or with interest coupons), the rules for capital assets apply instead. A security held as a capital asset that becomes wholly worthless during the year is treated as sold for \$0 on the **last day** of the tax year, so the loss is a capital loss, usable only against capital gains, with the holding period running to year end. A security that is only partly worthless produces no deduction until it is sold or becomes wholly worthless.
 
 Corporations have one important exception. Stock or securities of an **affiliated** corporation, one in which the taxpayer owns at least 80% of the voting power and value and that earns more than 90% of its gross receipts from sources other than passive income such as interest, dividends, rents, and royalties, produce an **ordinary** loss when they become worthless. A parent that writes off a failed operating subsidiary therefore deducts the loss in full, while a corporation that holds a small stake as an investment has a capital loss.
+
+```drawing
+# When a worthless subsidiary is an ordinary loss
+text: Two questions, in order. Does the parent own at least 80% of the votes and the value? If not, the loss is a capital loss. Are over 90% of the subsidiary's receipts other than passive income? If not, it is a capital loss. If both answers are yes, the loss is ordinary.
+slide: reg/11.7/stock/3
+fork
+- Does the parent own at least 80% // of the votes and the value? | No > Capital loss
+- Are over 90% of the subsidiary's receipts // other than passive income? | No > Capital loss
+- (end) Ordinary loss
+```
 
 > **Example:** Polar Co. has a \$40,000 receivable from Den Corp., a customer, and also owns 10% of Den's stock, with a basis of \$25,000. Den fails in 2026, and both become worthless. Polar deducts the \$40,000 receivable as an ordinary bad debt. The stock is a \$25,000 capital loss as of December 31, 2026, deductible only against capital gains and otherwise carried back 3 years and forward 5.
 
@@ -178,6 +190,27 @@ A corporation may deduct charitable contributions up to **10%** of its taxable i
 
 > **Example:** In 2026, Kodiak Inc. has modified taxable income of \$800,000 and gives \$50,000 to charity. The floor is 1% × \$800,000 = \$8,000, and the cap is 10% × \$800,000 = \$80,000. Kodiak deducts \$50,000 - \$8,000 = **\$42,000**. Because its contributions did not exceed the cap, the \$8,000 below the floor does not carry forward; it is a permanent book-tax difference.
 
+What happens to the first \$8,000 depends on how large the gift is. If Kodiak gave only \$5,000, the whole gift would be under the floor, and lost for good. If it gave \$100,000, it would deduct the \$72,000 between the floor and the cap and carry forward the other \$28,000. That is the \$20,000 over the cap and the \$8,000 under the floor, which is not lost this time, because the gift went over the cap.
+
+```drawing
+# Three gifts, one floor, and one cap
+text: Three gifts by Kodiak against a floor of $8,000 and a cap of $80,000. A gift of $5,000 is all under the floor and is lost. A gift of $50,000 gives a deduction of $42,000, and $8,000 is lost. A gift of $100,000 gives a deduction of $72,000, and $28,000 carries forward: $8,000 under the floor and $20,000 over the cap.
+slide: reg/11.4/over/3
+svg h=560
+<text x="0" y="36" font-weight="500">Gift</text><text x="308" y="36" text-anchor="middle" font-weight="500">Floor: $8,000</text><text x="1010" y="36" text-anchor="middle" font-weight="500">Cap: $80,000</text><path d="M308 56V540" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" /><path d="M1010 56V540" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" />
+<g><text x="0" y="152">$5,000</text></g><bar x="230" y="110" width="49" class="hatch" /><g><text x="1250" y="130">No deduction</text><text class="ax" x="1250" y="178">$5,000 lost</text></g>
+<g><text x="0" y="312">$50,000</text></g><bar x="230" y="270" width="66" class="hatch" /><bar x="320" y="270" width="397" class="green" /><g><text x="1250" y="290">$42,000 deducted</text><text class="ax" x="1250" y="338">$8,000 lost</text></g>
+<g><text x="0" y="472">$100,000</text></g><bar x="230" y="430" width="66" class="gray" /><bar x="320" y="430" width="678" class="green" /><bar x="1022" y="430" width="183" class="gray" /><g><text x="1250" y="450">$72,000 deducted</text><text class="ax" x="1250" y="498">$28,000 carried forward</text></g>
+[phone]
+svg h=930
+<text x="0" y="36" font-weight="500">Floor: $8,000</text><text x="620" y="36" text-anchor="middle" font-weight="500">Cap: $80,000</text>
+<g><text x="0" y="142">Gift of $5,000</text><path d="M62 162V278M620 162V278" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" /><bar x="0" y="180" width="39" class="hatch" /><text class="ax" x="0" y="320">All of it lost</text></g>
+<g><text x="0" y="444">Gift of $50,000</text><path d="M62 464V580M620 464V580" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" /><bar x="0" y="482" width="50" class="hatch" /><bar x="74" y="482" width="314" class="green" /><text class="ax" x="0" y="622">$42,000 deducted, $8,000 lost</text></g>
+<g><text x="0" y="746">Gift of $100,000</text><path d="M62 766V882M620 766V882" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" /><bar x="0" y="784" width="50" class="gray" /><bar x="74" y="784" width="534" class="green" /><bar x="632" y="784" width="143" class="gray" /><text class="ax" x="0" y="924">$72,000 deducted, $28,000 carried forward</text></g>
+```
+
+For many large companies, the floor matters more than the cap. CECP, an association of large companies, surveyed 152 of them about their giving in 2025, the year before the floor began. For the company in the middle, the gifts that could be deducted came to an estimated 0.39% of pre-tax profit. At that year's levels, [CECP said](https://www.3blmedia.com/news/cecps-giving-numbersr-2026-edition-finds-corporate-giving-holding-steady-despite-most), roughly 4 in 5 of the companies would get no deduction at all. The comparison is a rough one, since the floor is measured on taxable income, not on profit in the books.
+
 <MultipleChoice id="MCQ-REG-00747">
 
 Polar Co., an accrual-method, calendar-year C corporation, has 2026 taxable income of \$600,000 before the charitable deduction. It received no dividends and has no NOL or capital loss carryback. During 2026 it paid \$35,000 of cash to public charities. On December 20, 2026, its board authorized a further \$10,000 gift to a university, which Polar paid on May 3, 2027. What amount may Polar deduct as charitable contributions for 2026?
@@ -198,6 +231,17 @@ Count only the contributions deductible in 2026: the \$35,000 paid during the ye
 #### Contributions of property {/* #contributions-of-property */}
 
 When a corporation gives property rather than cash, the first step is to measure the contribution, before the floor and the cap apply. The measure depends on what a sale of the property would have produced. **Ordinary income property**, such as inventory or a capital asset held one year or less, counts at its **basis** (or its fair market value, if lower), because a sale would have produced ordinary income or short-term gain. **Long-term capital gain property**, such as stock held more than a year, counts at its full **fair market value**, so the appreciation is deducted without ever being taxed. Two kinds of gifts of such property count only at basis: tangible personal property, such as a painting, that the charity puts to a use unrelated to its exempt purpose, and property other than publicly traded stock given to a private nonoperating foundation.
+
+```drawing
+# What a gift of property counts for
+text: Four gifts of property. Inventory counts at its basis, or its value if that is lower. Stock held for over a year counts at its full value. A painting that the charity puts to an unrelated use counts at its basis. So does property for a private nonoperating foundation, unless it is publicly traded stock.
+slide: reg/11.4/property/2
+cards h=200
+- ![shop] Inventory ;; Its basis, or its value if that is lower
+- ![share-price] Stock held for // over a year ;; __Its full value__
+- ![painting-sale] A painting put to // an unrelated use ;; Its basis
+- ![foundation-grant] Property for a private // nonoperating foundation ;; Its basis, unless it is publicly traded stock
+```
 
 C corporations get one more rule. Inventory given to a public charity that uses it solely for the care of the ill, the needy, or infants, with a written statement from the charity confirming that use, qualifies for an **enhanced** amount: basis plus half of the appreciation, but never more than twice the basis. Only C corporations may use this rule for general inventory.
 
@@ -284,6 +328,8 @@ A corporation that receives dividends from a domestic corporation may deduct par
 | 20% to less than 80% | **65%** |
 | 80% or more (affiliated group) | **100%** |
 
+One owner can be on both sides of the 20% line. At the end of 2025, Berkshire Hathaway owned 9.3% of Coca-Cola and 22.1% of American Express, according to its [2025 shareholder letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf). By the table, dividends from Coca-Cola are in the 50% row, and dividends from American Express are in the 65% row. What Berkshire itself deducts can differ, because it holds the shares through subsidiaries, many of them insurance companies, which have extra rules.
+
 **Taxable income limit.** The 50% and 65% deductions cannot exceed that same percentage of taxable income computed without the DRD, the NOL deduction, and any capital loss carryback. The limit does **not** apply if taking the full DRD creates or increases a net operating loss.
 
 > **Example:** Polar Co. owns 25% of Kodiak Inc. and receives \$100,000 of dividends. Its taxable income before the DRD is \$140,000.
@@ -297,6 +343,29 @@ A corporation that receives dividends from a domestic corporation may deduct par
 > | DRD allowed (the lesser) | **\$65,000** |
 >
 > If Polar Co.'s taxable income before the DRD were only \$80,000, the limit would be 65% × \$80,000 = \$52,000. A full \$65,000 DRD would still leave \$15,000 of taxable income, so the limit applies and the DRD is **\$52,000**. If its taxable income before the DRD were \$60,000 instead, a full \$65,000 DRD would create a \$5,000 NOL. The limit then does not apply, and Polar Co. deducts the full **\$65,000**.
+
+Polar's three cases are three points on one line. Below \$65,000 of income, the full deduction creates a loss, so nothing limits it. At \$65,000 it no longer does, and the deduction drops to 65% of income. From \$100,000 on, the limit is at least as large as the full deduction, so it no longer matters.
+
+```drawing
+# The deduction drops where the loss ends
+text: A line of Polar's deduction by its income before the DRD. It is $65,000 while income is under $65,000, drops to $42,250 at $65,000, rises to $65,000 at $100,000 of income, and stays there. Polar's three cases are on it: a $65,000 deduction at $60,000 of income, $52,000 at $80,000, and $65,000 at $140,000.
+slide: reg/11.5/picture/2
+chart h=540 x=0..160000 y=0..80000:20000 $ xt="0 $0, 60000 $60K, 80000 $80K, 100000 $100K, 140000 $140K"
+- line green 0,65000 65000,65000
+- line green 65000,42250 100000,65000 160000,65000
+- dot dark 60000,65000 at=52000,74000 ;; $65,000
+- dot dark 80000,52000 at=84000,44000 ;; $52,000
+- dot dark 140000,65000 at=140000,74000 ;; $65,000
+small Taxable income before the DRD, along the bottom
+[phone]
+chart h=540 x=0..160000 y=0..80000:20000 $ xt="0 $0, 60000 $60K, 100000 $100K, 140000 $140K"
+- line green 0,65000 65000,65000
+- line green 65000,42250 100000,65000 160000,65000
+- dot dark 60000,65000 at=52000,74000 ;; $65,000
+- dot dark 80000,52000 at=84000,44000 ;; $52,000
+- dot dark 140000,65000 at=140000,74000 ;; $65,000
+small Taxable income before the DRD, along the bottom
+```
 
 <MultipleChoice id="MCQ-REG-00751">
 
@@ -322,6 +391,18 @@ The DRD is meant for dividends paid out of income that another domestic corporat
 The **holding period** test stops a corporation from buying stock just before a dividend and selling it just after, collecting a mostly deductible dividend and a capital loss on the sale. The stock must be held **more than 45 days** during the 91-day period that begins 45 days before the ex-dividend date (more than 90 days of a 181-day period for certain preferred stock). A dividend that fails the test is fully taxable.
 
 > **Example:** Grizzly Inc. receives \$30,000 of dividends from a REIT and \$20,000 from a domestic manufacturer in which it has owned 3% of the stock for years. Only the manufacturer's dividend qualifies, so the DRD is 50% × \$20,000 = \$10,000. Had Grizzly bought the manufacturer's shares a week before the ex-dividend date and sold them a week after, that dividend would not qualify either.
+
+```drawing
+# Two weeks around the date is not enough
+text: A timeline of 91 days, from 45 days before the ex-dividend date to 45 days after it. If Grizzly buys a week before the date and sells a week after, it holds the shares for 2 weeks of the 91 days, and it needs more than 45 days.
+slide: reg/11.5/hold/2
+timeline pad=0 0..91
+- span gray row=1 0..91 91 days: hold for more than 45 of them
+- span green row=2 38..52 2 weeks
+- 45 w=420 The ex-dividend date
+- 0 w=300 45 days before
+- 91 w=300 45 days after
+```
 
 <MultipleChoice id="MCQ-REG-00752">
 
@@ -440,7 +521,19 @@ A corporation's net capital loss cannot offset ordinary income, so taxable incom
 
 An NOL from a tax year beginning before 2018 can be carried forward for 20 years, so a corporation may still hold one alongside newer NOLs. The two kinds are used in a set order, under different limits. The older NOLs are deducted first, in full, up to taxable income. The newer NOLs are then limited to 80% of taxable income **after** the older NOLs are deducted, not 80% of the whole. The deduction for the year is the pre-2018 NOLs plus the lesser of the post-2017 NOLs and 80% of the taxable income that remains.
 
+At the end of 2025, Uber had both kinds: \$43 million of federal NOLs that begin to expire in 2031 and another \$4.1 billion that "have an unlimited carryover period," according to its [2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/R19.htm). The year in which each loss arose decides which rules it follows.
+
 > **Example:** Bear Co. has \$60,000 left from a 2015 NOL and a \$300,000 NOL from 2022. Its 2026 taxable income before the NOL deduction is \$260,000. It deducts the \$60,000 first, then 80% × (\$260,000 - \$60,000) = \$160,000 of the 2022 NOL, for a total of \$220,000. Taxable income is \$40,000, and \$140,000 of the 2022 NOL carries forward. Applying 80% to the whole \$260,000 would allow only \$208,000.
+
+```drawing
+# The 80% applies to what the older loss leaves
+text: Bear's income of $260,000 in three parts. The 2015 NOL takes off $60,000, in full. The 2022 NOL takes off $160,000, which is 80% of the other $200,000. The last $40,000 is taxed.
+slide: reg/11.6/piles/6
+stack max=260000 Bear's income before the NOL deduction: $260,000
+- gray 60000 $60,000 ;; The 2015 NOL
+- green 160000 $160,000 ;; The 2022 NOL: 80% of the other $200,000
+- (hatch) 40000 $40,000 ;; Taxed
+```
 
 <MultipleChoice id="MCQ-REG-00757">
 
@@ -598,6 +691,18 @@ The limit is figured separately for each category of income, such as passive inc
 
 > **Example:** Panda Industries has worldwide taxable income of \$2,000,000, including \$500,000 of foreign-source general category income, on which it paid \$140,000 of foreign income tax. Its U.S. tax before credits is \$420,000. The limit is \$420,000 × \$500,000 ÷ \$2,000,000 = \$105,000, so Panda's credit is \$105,000, and the other \$35,000 carries back 1 year and forward 10.
 
+```drawing
+# The credit stops at the U.S. tax on the same income
+text: Two bars on one scale. Of Panda's U.S. tax of $420,000, $105,000 is on its foreign income, which is 25% of the total. Of the $140,000 of foreign tax that it paid, $105,000 is the credit, and $35,000 goes to other years.
+slide: reg/11.8/foreign/3
+stack max=420000 U.S. tax before credits: $420,000
+- green 105000 $105,000 ;; On the 25% that // is foreign income
+- gray 315000 $315,000 ;; On the other 75%
+stack max=420000 Foreign tax that Panda paid: $140,000
+- green 105000 $105,000 ;; The credit
+- (hatch) 35000 $35,000 ;; To other years
+```
+
 <MultipleChoice id="MCQ-REG-00761">
 
 Bear Co., a calendar-year C corporation, has 2026 worldwide taxable income of \$1,000,000, including \$200,000 of foreign-source taxable income, all in the general category. It paid \$50,000 of foreign income tax on that income. Bear's U.S. income tax before credits is \$210,000. What is Bear's 2026 foreign tax credit?
@@ -625,6 +730,27 @@ To avoid an underpayment penalty, each installment must be at least 25% of the *
 - 100% of the **prior year's** tax, if the prior year was a full 12-month year with a positive tax liability
 
 A **large corporation**, one with taxable income of \$1 million or more in any of the three preceding years, may use the prior-year amount only for its **first** installment. Its remaining installments must be based on the current year's tax, and any amount it saved on the first installment by using the prior-year tax is added to the second installment.
+
+For example, Grizzly Inc. had taxable income of \$1.3 million in 2024, so it is a large corporation for 2026. Its tax was \$200,000 for 2025 and will be \$280,000 for 2026. In April, it may pay a quarter of the lower amount, \$50,000. A quarter of the 2026 tax is \$70,000, so it has saved \$20,000, which it adds to the June payment.
+
+```drawing
+# What Grizzly saves in April, it pays in June
+text: Grizzly's four payments for 2026. April, $50,000. June, $90,000, which is $70,000 and the $20,000 it saved in April. September, $70,000. December, $70,000. Together they are $280,000.
+slide: reg/11.8/large/3
+columns h=340 $
+- gray April | 50000
+- green June | 90000
+- gray September | 70000
+- gray December | 70000
+text June is $70,000, and __the $20,000 saved in April__
+[phone]
+columns h=340 $
+- gray Apr. | 50000
+- green June | 90000
+- gray Sept. | 70000
+- gray Dec. | 70000
+text June is $70,000, and __the $20,000 saved in April__
+```
 
 <MultipleChoice id="MCQ-REG-00762">
 

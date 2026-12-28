@@ -1,0 +1,4 @@
+{
+  "sunroom": {"shape": "square", "bears": ["brown", "panda"], "shows": "A small white house with a green roof has a new glass sunroom on its side, with a white frame and large clear windows. Inside the sunroom, a brown bear in a green sweater and a giant panda in a gray sweater carry a gray sofa together between two potted plants."},
+  "twin-houses": {"shape": "square", "heads": [[0.74, 0.32]], "bears": ["brown", "panda", "polar"], "shows": "Two identical small white houses with green roofs stand side by side with a low hedge between them. In front of the left house stand a brown bear in a green sweater and a giant panda in a gray sweater. In front of the right house stands one polar bear in a green sweater, who waves to them."}
+}

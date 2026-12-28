@@ -1,0 +1,5 @@
+{
+  "nadia": {"shape": "square", "heads": [[0.7, 0.09]], "bears": ["polar"], "shows": "A polar bear in a long green coat and a light gray scarf stands calmly beside a tall wooden clock, and holds one white tax form with plain gray lines and a green round seal against its chest. The clock's face has no numbers."},
+  "orrin": {"shape": "square", "heads": [[0.62, 0.09]], "bears": ["panda"], "shows": "A giant panda in a white shirt and a loose green tie sits at a very small wooden desk in the corner of a cozy living room, squeezed in between a gray sofa and a floor lamp, and types on a laptop."},
+  "home-office": {"shape": "square", "shows": "A small white house with a brown roof, with its front wall cut away: inside, one room is painted green and has a desk, a lamp, and a chair, and the other rooms are plain light gray and empty."}
+}

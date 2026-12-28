@@ -132,6 +132,20 @@ Mermaid diagrams use transparent nodes with 1px borders in the text color. To ma
 
 For example: `style X fill:#b4efbf,stroke:#333`.
 
+#### Drawings in chapters
+
+The charts and diagrams of `drawing` fences have the colors of the videos' slides on a light page and these on a dark one. The blocks and their stylesheet have the light values, `packages/core/src/drawing/still.ts` gives each its name, and `src/components/Drawing/drawing.css` gives the name its dark value.
+
+| Use | Light | Dark |
+|---|---|---|
+| Lines and arrows that count | `#00ab4f` | the right accent |
+| Areas and bars that count | `#d3ffd9` | `#17482a` |
+| Behind words to notice | `#ccfdd3` | `#17482a` |
+| Edge of a gray bar or step | `#8a919b` | `#8a919b` |
+| Body of a gray bar | `#d5d9de` | `#44484d` |
+| Quiet labels | `#606770` | `#a3a8af` |
+| Rules and grid lines | `#dadde1` | `#3a3d41` |
+
 #### Home page
 
 The home page reads its colors from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, and the link color for links. `--land-ink-4`, a step quieter than `--land-ink-3`, is for captions such as the beam diagram's chapter counts. The page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover.
@@ -223,6 +237,7 @@ A few rules of use go with the numbers:
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - `src/components/PatternBand/styles.module.css`: the pattern band palettes.
 - `src/components/Home/shared.tsx` (`usePalette`): the link and right accents and the line color in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
+- `packages/core/src/drawing` (`colors.ts` and `drawing.css`) and `src/components/Drawing/drawing.css`: the colors of the drawings in chapters.
 - `worker/email.ts`: the light-mode link color, for the link in sign-in email.
 - `src/pages/brand/index.tsx`: the main colors in both modes, which the brand guidelines (`/brand`) show side by side and copy. Its stylesheet repeats the page and text colors for the light and dark panels, and the link accent for the clear space lines.
 - `apps/mobile/src/theme.ts`: the colors and typefaces of the mobile app, where CSS variables do not reach. Its right and wrong rows are the fills mixed as on the site, worked out ahead of time. The app's splash screen and Android icon repeat the page colors in `apps/mobile/app.json`.
@@ -307,6 +322,7 @@ The full-color bears are generated images: on the home page, the hero's two rows
 - **The sign-in globe's bears** are stickers after Dataslope's, nineteen bears with what a candidate studies with or wins: a textbook, a calculator, a bar chart on an easel, a pie chart, coins, a piggy bank, a light bulb, a graduation cap and diploma, a star, an hourglass, a laptop, a clipboard, a flag on a hill, a coffee mug, a balance scale, a stack of books, a desk globe, a rocket, and a trophy. About half stand on a small isometric tile of grass and soil with a pine tree or a rock at its corner, as Dataslope's marmots do.
 - **The About page's bears** put together a giant book with a blue cover, since the book is still being written: a brown bear on a lemon stepladder smooths down a page, a giant panda sits with a green pencil, and a polar bear brings a loose page.
 - **The blueprint guide's bears** plan together around a low table with a blue drawing on it: a brown bear with a green pencil, a polar bear with a green set square, and a panda on a lemon stool with a rolled-up plan.
+- **The videos' pictures** (`videos/<section>/<video>/*.webp`) are scenes and things in the same style, with or without bears, in the videos' own few colors: green `#2fbf6e`, white, light gray, and charcoal, and natural brown for wood, cardboard, bread, and leather. Things stand on a small tile, green over brown, or on nothing. They are up to 960px along the longer side, since a video is 1920 wide. `videos/tools/pictures.py` holds the prompt that keeps them alike.
 - **Ask AI's art.** The empty panel's polar bear gazes into a crystal ball in the palette's blue, on a gray stand. Beside it in `static/img/ask-ai`, the witch's hat before "Ask AI about Practice Question 3" is the logo bear's hat alone, in the same 3D style but in neutral grays, with no black, white, or color, so it reads on a question's green and red rows in both color modes.
 - **Files.** A transparent background with no glow or ground shadow, trimmed to the art, at twice the largest size shown, saved as WebP with alpha. The hero's are 180px tall and shown 1.25em tall, 90px at most; the sections' are 160px squares (FAR, AUD, and REG) or 224px squares (BAR, ISC, and TCP) shown at 60 to 112px, and its logo bear a 180px square shown at 88px; the practice and flashcards sets are 224px squares, with the bear standing at the bottom, shown at 112px or less; the navbar's logo bear is 96px tall and shown at 40px; the globe's bears fit a 176px square and show in an 88px one; the About page's and the blueprint guide's pictures are 960px wide and shown at 448px or less; Ask AI's polar bear is 256px tall and shown at 128px, and its hat 64px wide and shown about 16px wide at the default text size.
 

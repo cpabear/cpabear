@@ -1,0 +1,5 @@
+{
+  "maya": {"shape": "square", "heads": [[0.65, 0.09]], "bears": ["panda"], "shows": "A giant panda in a green apron stands behind the wooden counter of a small kitchen store and polishes a gray saucepan with a white cloth. Behind it, one shelf holds four pots and pans in green, gray, and white. No sign."},
+  "bike-to-work": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a green apron and a white bicycle helmet rides a green bicycle, seen from the side, with a gray saucepan and a wooden spoon in the basket on its front."},
+  "kitchen-lunch": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a green apron sits on a stool at the end of a wooden shop counter and eats a sandwich from a white plate, with a glass of water beside it and a small gray cash register on the same counter."}
+}

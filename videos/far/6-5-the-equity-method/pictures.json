@@ -1,0 +1,24 @@
+{
+  "guard-alarm": {
+    "shape": "square",
+    "bears": ["brown"],
+    "heads": [[0.55, 0.05]],
+    "shows": "A brown bear in a charcoal guard's jacket and a flat charcoal cap stands beside a low white wall and fixes a small white alarm box with one green light to it with a screwdriver. A big gray flashlight hangs from its belt, and an open green toolbox stands at its feet. Nothing is above or behind the bear's head. No words and no badge with letters."
+  },
+  "panda-board": {
+    "shape": "wide",
+    "bears": ["panda", "brown"],
+    "heads": [[0.5, 0.04]],
+    "shows": "Three bears sit at one long wooden meeting table, seen from the front. In the middle, a giant panda in a green apron speaks and points a paw at a white sheet of paper on the table. On its left and on its right sit two brown bears in charcoal guard's jackets and flat charcoal caps, who turn to it and listen. No words and no numbers."
+  },
+  "empty-jar": {
+    "shape": "square",
+    "bears": ["panda"],
+    "shows": "A giant panda in a green apron holds a big clear glass jar upside down over a small wooden table and looks up into it. The jar is completely empty, and only one silver coin lies on the table under it. No words and no numbers."
+  },
+  "last-fences": {
+    "shape": "square",
+    "bears": ["brown"],
+    "shows": "A brown bear in a charcoal guard's jacket and a flat charcoal cap stands in front of a long, almost empty gray metal storage rack and holds a charcoal clipboard. One single light green bamboo fence panel still leans on the rack at the right, and the other three places are empty. No words and no numbers."
+  }
+}

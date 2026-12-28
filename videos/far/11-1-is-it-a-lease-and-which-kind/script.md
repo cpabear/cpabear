@@ -1,213 +1,356 @@
 ---
 number: 11.1
-title: Is it a lease, and which kind?
-subtitle: Two questions to settle before any numbers
+title: Is it a lease, // and which kind?
+subtitle: One truck, two contracts, and five tests
 bear: checklist
-strip: Ownership | Written option | Ninety percent | Economic life | Specialized
+voice: Rob
+spoken: shine
+links: Lease Accounting: the chapter, practice questions, and simulations
 ---
 
-## Two contracts, one price (hook)
+## What a lease is, and why it matters (hook)
 
 ```screen
-# Panda Industries signs two contracts with Kodiak
-[left 50]
-doc Contract 1
-- @both Term | 5 years
-- @both Price | $20,000 a year
-- @one Truck | Number 7
-- @one Routes | Panda decides
-text @liab On the balance sheet: **$84,247**
+# A lease lets you __@h1 use what someone else owns__
+[left 38]
+image keys 1:1 w=480
 [right]
-doc Contract 2
-- @both Term | 5 years
-- @both Price | $20,000 a year
-- @two Truck | Kodiak's choice
-- @two Routes | Kodiak decides
-text @none On the balance sheet: **nothing**
-```
-
-Panda Industries signs two contracts with Kodiak. [both] Both run for five years, and both cost $20,000 a year. [one] In the first, Panda gets truck number 7, and sends it wherever it likes. [two] In the second, Kodiak makes Panda's deliveries, with any truck it chooses. The first contract puts [liab] a liability of $84,247 on Panda's balance sheet. [none] The second puts nothing there at all. Why? [title] In this video, you'll learn how to tell when a contract is a lease, and then which of the two kinds of lease it is.
-
-## What makes it a lease (test)
-
-```screen
-# A lease gives you control of an identified asset
-table | Contract 1 | Contract 2
-- @id Is the truck identified? ;; You can say which one it is | @id1 Yes, truck 7 | @id2 No, any truck
-- @ctrl Does Panda control its use? ;; It directs the use, and gets the benefits | @c1 Yes | @c2 No, Kodiak does
-- (total) @res So it is | @res1 ==@res1 A lease== | @res2 A service
-```
-
-A lease gives you the right to control the use of an identified asset, for a period of time, in exchange for payment. Two words in there do all the work: identified, and control. [id] Identified first. Can you say which asset it is? [id1] Contract 1 names truck 7. [id2] In contract 2, any truck will do. [ctrl] Now control, and that takes two things. Panda has to direct how the truck is used, and what for. And it has to get substantially all of the economic benefits while it has the truck. [c1] With truck 7, Panda does both. It picks the routes, and nobody else uses the truck. [c2] In contract 2, Kodiak runs the trucks. [res] So [res1] the first contract is a lease. [res2] The second is a service, and Panda records the expense as the deliveries are made.
-
-## When the supplier can swap it (swap)
-
-```screen
-# What if Kodiak can swap the truck?
-flow
-- @s1 Is Kodiak really able to swap it? | No > Truck 7 is still identified
-- @s2 Would Kodiak gain from the swap? | No > Truck 7 is still identified
-- @s3 (end) No identified asset, so no lease
---- @part
-# What if Panda buys part of an asset?
-stack max=100 The output of a power plant
-- @p20 green 20 20% ;; Panda's share
-- @p80 gray 80 80% ;; Everyone else's
-note @p20no Not an identified asset ;; It is not physically distinct, and it is not substantially all of the plant.
-```
-
-The exam likes to blur that first word. Suppose the contract names truck 7, but lets Kodiak swap in a different one. Is truck 7 still identified? Ask two things. [s1] Is Kodiak able to make that swap in practice? [s2] And would it come out ahead by doing it? If a swap would only cost Kodiak money, it's a right on paper, and truck 7 is still identified. [s3] But if swapping is easy, and it pays, the right is what the standard calls substantive. There's no identified asset, so there's no lease. [part] The same thinking works for a piece of something bigger. [p20] Say that Panda buys 20% of what a power plant puts out. [p80] The rest goes to other customers. Can you point to Panda's 20%? [p20no] You can't. It isn't physically distinct, and it's nowhere near all of the plant's capacity. Panda is buying electricity, not leasing a power plant.
-
-## What happens once it is a lease (books)
-
-```screen
-# A lease goes on the balance sheet
-[left 50]
-tacct Right-of-use asset
-- @rou left Truck 7 | 84,247
+big @h2 You pay, and for a time, // __@h2b you are in control of it__
+list plain
+- @h3 Is the contract __@h3b a lease__?
+- @h4 If it is, __@h4b which kind__?
+--- @w0
+# Walgreens rented __@w1 thousands of drugstores__
+logo walgreens
+[left 38]
+image drugstore 1:1 w=500
 [right]
-tacct Lease liability
-- @ll right Owed | 84,247
-[full]
-text @old The present value of five payments of $20,000, at 6%
---- @short
-# The exception is 12 months or less
-timeline 0..18
-- @nine span gray 0..9 Lease, 9 months
-- @renew span green 9..15 Renewal, 6 months
-- @nine 0 Lease begins
-- @lim 12 Month 12 ;; The limit
-- @fif 15 ^ Month 15
-list
-- @cond No purchase option that Panda is reasonably certain to use
-- @class Chosen for a whole class of assets, not lease by lease
-```
-
-Why does it matter? Because once it's a lease, Panda records two things. [rou] A right-of-use asset, which is its right to use truck 7. [ll] And a lease liability, for the payments it owes. [old] That's the $84,247, and the next video shows how to work it out. Under ASC 842, almost every lease goes on the balance sheet this way. [short] The one way to stay off is a short lease. If the term is 12 months or less, a company can choose to leave it out, and just record a straight-line expense. [nine] Say that Panda rents a forklift for nine months. That's short enough. [renew] But suppose it can renew for six more, and it's reasonably certain that it will. Then those months count too. [fif] The term is 15 months, [lim] and that's over the limit. [cond] A short lease also can't have a purchase option that Panda is reasonably certain to use. [class] And Panda makes this choice for a whole class of assets, such as all of its forklifts, and not one lease at a time.
-
-## Which kind of lease (kinds)
-
-```screen
-# Did Panda rent the truck, or all but buy it?
-[left 46]
-list plain tight
-- @o **O**wnership transfers
-- @w **W**ritten purchase option
-- @n **N**inety percent
-- @e **E**conomic life
-- @s **S**pecialized asset
-note @any One yes: finance lease ;; All no: operating lease
+big @w2 What it owed under operating leases
+list plain
+- @w3 August 31, 2019: // __@w3b=yellow not on the balance sheet__
+- @w4 September 1, 2019: // __@w4b* $24 billion, on it__
+--- @w5
+# Its assets __@w5b jumped in one day__
+logo walgreens
+[left 52]
+columns h=400
+- (legend) green Total assets, in billions of dollars
+- @w6 August 31, // 2019 | 67.6
+- @w7 September 1, // 2019 | ((@w7+0.5 89.1))
 [right]
-doc Contract 1: truck 7
-- @facts Fair value | $100,000
-- @life Remaining life | 10 years
-- @five Payments | $20,000 for 5 years
-- @facts2 Option to buy | At fair value
-- @facts3 Guaranteed value | $10,000
+list plain
+- @w8 __@w8b The same stores__
+- @w9 __@w9b The same rent to pay__
+- @w10 __@w10b* A new rule__
+small @w5 Rounded, from Walgreens Boots Alliance's // Form 10-K for fiscal 2020
 ```
 
-Now the second question: which kind of lease is it? Did Panda just rent the truck, or did it, in effect, buy it? Five tests decide, and their first letters spell {OWNES|owns}, with an extra E. [o] Ownership. [w] Written option. [n] Ninety percent. [e] Economic life. [s] And specialized. [any] If even one is a yes, it's a finance lease. It takes five no's to make an operating lease. So here are the facts. [facts] Truck 7 is worth $100,000 today, [life] and it has 10 years of life left. [five] Panda pays $20,000 a year, for five years. [facts2] At the end, Panda may buy the truck at its fair value then. [facts3] And it guarantees Kodiak that the truck will still be worth $10,000. Keep that last line in mind.
+A lease is a contract that lets you [h1] use something that someone else owns. [h2] You pay for it, and for a time, [h2b] you're the one in control. Two questions come first. [h3] Is the contract really [h3b] a lease? [h4] And if it is, [h4b] which kind? The answers decide what goes on the balance sheet, and what the cost looks like. [w0] Take Walgreens. It rented [w1] thousands of its drugstores. [w2] And what it owed under its operating leases, [w3] at the end of August 2019, was [w3b] not on its balance sheet. The old rule kept it off. [w4] The next day, Walgreens moved to the new rule, [w4b] and recorded $24 billion of lease liabilities. [w5] Its total assets [w5b] jumped, too, [w6] from $67.6 billion [w7] to $89.1 billion. [w8] It had [w8b] the same stores [w9] and [w9b] the same rent to pay. [w10] What changed was [w10b] the rule. [title] In this video, we'll see [lease] what makes a contract a lease, [swap desk] and where the line is. We'll [parts] split a payment that covers two things, and [sheet] put the lease on the balance sheet. Then we'll use [five money life] five tests to find its kind.
 
-## O and W: who ends up with it (ow)
+## Three questions (lease)
 
 ```screen
-strip 1
-strip done 1 @ono No, it goes back
-strip 2 @w
-strip done 2 @wno No, at fair value
-# Would Panda ever use its option to buy?
-columns h=400 $
-- (legend) Option price
-- (legend) What the truck is expected to be worth then
-- @cheap A fixed price | 5000 | 30000
-- @fair Panda's option, at fair value | 30000 | 30000
+# Panda Industries has to __@a1 get its chairs to the shops__
+[left 38]
+image bamboo-chairs 1:1 w=500
+[right]
+big @a2 Two offers from Kodiak Corp., // each __@a3 $20,000 a year__
+list plain
+- @a4 It __@a4b delivers the chairs__
+- @a5 Or it __@a5b hands over a truck__
+--- @b0
+# The same price, but __@b1 two different contracts__
+buckets h=230
+- @b2 ![truck] A delivery contract
+  - @b3 __@b3b Any truck__ Kodiak Corp. picks
+  - @b4 Kodiak Corp. __@b4b plans the trips__
+- @b5 ![truck-key] A contract for truck 7
+  - @b6 __@b6b Truck 7__, for five years
+  - @b7 Panda Industries __@b7b picks the routes__
+--- @c0
+# Is it a lease? __@c1 Ask three questions__
+stairs
+- @q1 Is one asset // identified? | @q1+1.2 No > A service
+- @q2 Do you get nearly // all its benefits? | @q2+1.2 No > A service
+- @q3 Do you decide // how it is used? | @q3+1.2 No > A service
+- @q4 (end) A lease
+--- @sd
+# The exam has a name for __@sd1 each side__
+[left 38]
+image truck-key 1:1 w=500 | @lo Lessor | @le Lessee
+[right]
+big @lo The __@lo+0.5* lessor__ // owns the truck
+big @le The __@le+0.5* lessee__ // uses it, and pays
+text @fa FAR asks for __@fa+0.3* the lessee's accounting__
 ```
 
-O is for ownership. Does the title pass to Panda by the end of the lease? [ono] No. Truck 7 goes back to Kodiak. [w] W is for a written purchase option. It counts only if Panda is reasonably certain to use it, so look at the price. [cheap] Say that the truck should be worth $30,000 at the end, and Panda could buy it for $5,000. It would be silly not to. That would be a yes. [fair] But Panda's real option is to pay whatever the truck is worth on that day. Anyone would pay that, so it gives Panda no special reason to buy. [wno] W is a no.
+Panda Industries makes bamboo chairs, and it has to [a1] get them to the shops. Kodiak Corporation owns trucks, and it makes [a2] two offers. Each one costs [a3] $20,000 a year. [a4] In the first, Kodiak [a4b] delivers the chairs. [a5] In the second, it [a5b] hands over a truck, and Panda does the driving. [b0] So the price is the same, but these are [b1] two different contracts. [b2] In the first one, Kodiak sends [b3] [b3b] any truck it likes, [b4] and it [b4b] plans the trips. [b5] The second one names [b6] [b6b] truck 7, and Panda has it for five years. [b7] Panda [b7b] picks the routes, and what goes in the back. [c0] Which one is a lease? [c1] Ask three questions. [q1] Is one asset identified? In the second contract, it's truck 7. [q2] Does Panda get nearly all of its benefits? Yes, nobody else uses it. [q3] And does Panda decide how it's used? It does. [q4] So the second contract is a lease. The first one fails at the first question, so it's a service. [sd] The exam has a name for [sd1] each side. [lo] Kodiak owns the truck, so it's the lessor. [le] Panda uses it and pays, so it's the lessee. [fa] And FAR asks for the lessee's accounting.
 
-## N: ninety percent (n)
+## When the owner can swap it (swap)
 
 ```screen
-strip 3
-strip done 3 @nyes Yes, 92%
-# Is Panda paying for nearly all of the truck?
-stack max=100000 Fair value: $100,000
-- @pay gray 84247 $84,247, or 84% ;; Five payments of $20,000, at present value
-- @guar green 7473 Guarantee
-- (hatch) 8280
-- (mark) @line 90000 90% line
-note @prom Panda also guarantees $10,000 at the end ;; @full All of it counts in this test, even if Panda expects to owe nothing
-eq @sum! $84,247 + $7,473 = $91,720, | @yes! **or 92%**
+# A name in the contract __@s1=yellow may not be enough__
+[left 38]
+image three-trucks 1:1 w=500
+[right]
+big @s2 What if Kodiak Corp. may // __@s2b send another truck__?
+list ticks
+- (v@s3b) @s3 It is __@s3c able to swap__
+- (v@s4b) @s4 It __@s4c gains from swapping__
+text @s5 Both? Then __@s6* no truck is identified__
+--- @u0
+# Some rights to swap __@u1=yellow change nothing__
+table Could it swap? | Would it gain? | The contract is
+- @u2 Yes | Yes | A service
+- @u3 Yes | __@u3b No__ | __@u4* Still a lease__
+--- @p0
+# A share of something big __@p1 is rarely one asset__
+[left 38]
+image power-plant 1:1 w=500
+[right]
+big @p2 20% of what a power plant makes
+list plain
+- @p3 No part of the plant // is __@p4=yellow only for you__
+- @p5 It counts if the part is // __@p6* physically separate__
+- @p7 Or if it is __@p8* nearly all of the plant__
 ```
 
-N is for ninety percent. Take the present value of the payments, and compare it with what the asset is worth today. Paying for nearly all of the truck is a lot like buying it. [line] The fair value is $100,000, so the line is at $90,000. [pay] The five payments, discounted at 6%, are worth $84,247. That's 84%, so it falls short, and plenty of people stop right there. [prom] But remember the last line of the contract. Panda guarantees that the truck will be worth $10,000 at the end. If it's worth less, Panda makes up the difference. [full] For this test, you count the whole guarantee, even though Panda expects a truck worth $30,000, and expects to owe nothing. [guar] At present value, the guarantee adds $7,473. [sum] Together, that's $91,720, [yes] or 92% of the fair value. So [nyes] N is a yes, and Panda has a finance lease. Just don't carry that guarantee into the liability. The liability counts only what Panda expects to owe.
+Now, truck 7 is named in the contract, but [s1] a name may not be enough. [s2] Say that Kodiak has the right to [s2b] send another truck in its place. Ask two things about that right. [s3] Is Kodiak really [s3b] [s3c] able to swap? It has a yard full of trucks, so yes. [s4] And does it [s4b] [s4c] gain from swapping? Say that it does. [s5] Then the right is real, and [s6] no truck is identified. [u0] But some rights to swap [u1] change nothing. [u2] When the owner gains, it's a service. [u3] When it [u3b] wouldn't gain, the contract is [u4] still a lease. [p0] A share of something big [p1] is rarely one asset, either. [p2] Say Panda buys 20% of the power that a plant makes. [p3] No part of the plant is [p4] only for Panda, so there's no lease. [p5] A part counts if it's [p6] physically separate from the rest, [p7] or if it's [p8] nearly all of what the plant can make.
 
-## E: economic life (e)
+## The same building, two answers (desk)
 
 ```screen
-strip 4 @eco
-strip done 4 @no No, 50%
-# How much of its remaining life does Panda use?
-blocks 10 ;; Today | The lease ends | Worn out
-- @five green 5
-eq @five 5 ÷ 10 years | @no **= 50%** | @need  [q:and the line is 75%]
-note @skip Skip this test for an old asset ;; When a lease begins in about the last 25% of the asset's life
+# One building can hold __@d1 leases and services__
+logo wework
+[left 38]
+image coworking 1:1 w=500
+[right]
+big @d2 What WeWork sold in 2021
+list plain
+- @d3 Most memberships: // __@d3b a service__
+- @d4 A space set up for one member: // __@d4b* a lease__
+small @d2 From WeWork's Form 10-K for 2021
+--- @i0
+# Could they __@i1 move you to another desk__?
+table What you pay for | Identified? | The contract is
+- @i2 Any free desk | @i3 __@i3b=yellow No__ | @i4 A service
+- @i5 One room, set up for you | @i6 Yes | @i7 __@i7b* A lease, if you control it__
+--- @e0
+# Do not look for __@e1=yellow the word "lease"__
+[left 38]
+image contract 1:1 w=480
+[right]
+big @e2 Look for __@e2b one identified thing__
+big @e3 Then ask __@e3b* who controls it__
 ```
 
-One yes is enough, so you could stop there. But a question can turn on any of the five, so let's finish. [eco] E is for economic life. Does the lease cover the major part of the life the asset has left? [five] Panda has the truck for five of its 10 remaining years. [no] That's 50%, [need] and the usual line is 75%, so E is a no. For a used truck, count the years it has left, and not the years it had when it was new. [skip] And if the lease begins near the end of the asset's life, commonly the last 25%, skip this test altogether.
+WeWork sells memberships for desks and offices, and its buildings can hold [d1] both leases and services. [d2] In 2021, [d3] it treated most memberships as [d3b] a service. [d4] But where it set up a space for one member, it said the contract was [d4b] a lease. [i0] When you're the one who pays, ask the same question as with the truck. Could they [i1] move you to another desk? [i2] If you pay for any free desk, [i3] [i3b] none is identified, [i4] and it's a service. [i5] If it's one room, [i6] set up for you, [i7] and you decide what happens in it, [i7b] it's a lease. [e0] So when you read a contract, don't look for [e1] the word "lease." It may not be there. [e2] Look for [e2b] one identified thing, [e3] and then ask [e3b] who controls it.
 
-## S: specialized asset (s)
+## One payment for two things (parts)
 
 ```screen
-strip 5
-strip done 5 @sno No, a normal truck
-# Could Kodiak use the truck again?
-cards
-- @plain :truck: A normal truck ;; Someone else can use it next
-- @odd :puzzle: Made for one customer ;; No other use to Kodiak
-note @verdict Truck 7 is a finance lease ;; @without Without the guarantee, it would be an operating lease.
+# One payment can cover __@f1 a truck and its repairs__
+[left 38]
+image truck-repair 1:1 w=500
+[right]
+big @f2 $25,000 a year, for both
+list plain
+- @f3 The truck: __@f3b a lease__
+- @f4 The repairs: __@f4b a service__
+--- @g0
+# Split it by __@g1* what each would cost alone__
+table One year | Price alone | Share | Of the $25,000
+- @g2 The truck | $24,000 | @g5 80% | @g6 ((@g6+0.4 $20,000))
+- @g3 The repairs | 6,000 | @g5 20% | @g7 5,000
+- @g4 (total) Total | $30,000 | @g5 100% | @g7 $25,000
+text @g8 The $5,000 is __@g9 an expense as the repairs are done__
+--- @tx
+# Tax and insurance are __@tx1=yellow not parts of their own__
+[left 38]
+image insurance 1:1 w=480
+[right]
+big @tx2 If you also pay the owner's
+list plain
+- @tx3 Property tax
+- @tx4 Insurance
+text @tx5 Spread it __@tx6* over the truck and the repairs__
+--- @j0
+# Or __@j1 keep the two together__
+[left 38]
+image tool-cabinet 1:1 w=460
+[right]
+big @j2 A practical expedient
+list plain
+- @j3 All $25,000 __@j3b counts as rent__
+- @j4 One choice __@j4b for each class of asset__
+- @j5 Less work, but __@j6=yellow a bigger liability__
 ```
 
-Last one. S is for specialized. When the lease is over, does the asset have any other use to its owner? [plain] Truck 7 is a normal truck. Somebody else can drive it the next day, [sno] so S is a no. [odd] It would be a yes if Kodiak had built something so unusual that only Panda could ever use it. [verdict] So that's four no's, and one yes. Truck 7 is a finance lease. [without] Take away the guarantee, and the same truck, at the same price, is an operating lease. Both kinds go on the balance sheet. The kind of lease decides how the cost shows up in the income statement.
+Next, say that Kodiak also fixes the truck. Now one payment covers [f1] the truck and its repairs: [f2] $25,000 a year. [f3] The truck is [f3b] a lease. [f4] But the repairs are [f4b] a service, so they don't belong in it. [g0] Split the payment by [g1] what each part would cost alone. [g2] The truck alone would be $24,000 a year, [g3] and the repairs alone, $6,000. [g4] That's $30,000, [g5] so the truck is 80% of it. [g6] And 80% of the $25,000 is $20,000 of rent. [g7] The other $5,000 [g8] stays out of the lease. It's [g9] an expense as the repairs are done. [tx] Tax and insurance are [tx1] not parts of their own. [tx2] If Panda also pays the owner's [tx3] property tax [tx4] or insurance, [tx5] spread that [tx6] over the truck and the repairs. [j0] There's a shortcut, too. Panda may [j1] keep the two together. [j2] It's called a practical expedient. [j3] Then all $25,000 [j3b] counts as rent. [j4] Panda makes that choice [j4b] for a whole class of assets, such as all of its trucks. [j5] It's less work, but it makes [j6] a bigger liability.
+
+## On the balance sheet (sheet)
+
+```screen
+# A lease puts __@k1 two lines on the balance sheet__
+statement Panda Industries ;; Balance sheet, January 1, Year 1 | Year 1
+- (label) Assets
+- @k2 > __@k2+0.4 Right-of-use asset__ | $84,247
+- (label) Liabilities
+- @k3 > __@k3+0.4 Lease liability__ | $84,247
+text @k4 Both start at __@k5 the same amount__ here
+--- @l0
+# Both kinds go on it, but __@l1* the cost is different__
+table | Finance lease | Operating lease
+- @l2 Asset and liability | __@l2+0.4 Yes__ | @l2+0.8 __@l3 Yes__
+- @l4 The cost each year | Interest, // and amortization | @l6 One flat amount
+- @l5 The pattern | __@l5b Higher at first__ | @l6 __@l6b Level__
+--- @m0
+# The exception: __@m1* 12 months or less__
+[left 38]
+image forklift 1:1 w=480
+[right]
+big @m2 A short lease may __@m2b stay off // the balance sheet__
+list plain
+- @m3 The rent is __@m3b expensed evenly__
+- @m4 No option to buy that // the company __@m4b expects to use__
+--- @n0
+# Count __@n1 the renewal you expect__
+timeline 0..18 pad=0
+- @n2 span green 0..9 First term: 9 months
+- @n3 span gray 9..15 Renewal: 6 months
+- @n5 12 w=300 Month 12 ;; The limit
+- @n4 15 w=300 Month 15 ;; The real end
+text @n6 That makes 15 months, so the lease __@n7=yellow* is not short__
+```
+
+Once it's a lease, it puts [k1] two lines on Panda's balance sheet. [k2] The right to use the truck is an asset, the right-of-use asset. [k3] And the payments still to come are a lease liability. [k4] Here, both start at [k5] $84,247, and we'll work that number out soon. [l0] There are two kinds. [l2] Finance leases go on the balance sheet, [l3] and so do operating leases. What changes is [l1] the cost. [l4] A finance lease has two costs, interest and amortization, and [l5] together they're [l5b] higher at first. [l6] An operating lease has one, and it's [l6b] level. [m0] There's one exception: [m1] a lease of 12 months or less. [m2] A company may [m2b] leave it off the balance sheet, [m3] and [m3b] expense the rent evenly. [m4] But it can't have an option to buy that the company [m4b] is reasonably certain to use. [n0] And count [n1] the renewals, too. Say Panda rents a forklift [n2] for nine months, [n3] and it's reasonably certain to renew for six more. [n4] That makes 15 months, [n5] which is past the limit. [n6] So the lease [n7] isn't short.
+
+## Finance or operating: five tests (five)
+
+```screen
+# Has Panda Industries __@o1 almost bought the truck__?
+[left 38]
+image truck-key 1:1 w=500
+[right]
+big @o2 __@o2b Finance lease__: it almost has
+big @o3 __@o3b Operating lease__: it only rents
+--- @oa
+# One yes __@oa1* makes it a finance lease__
+cards h=165
+- @o4 ![deed] __@o4+0.4 Ownership__ ;; It becomes yours
+- @o5 ![signing] __@o5+0.4 Written option__ ;; You are sure to use it
+- @o6 ![coins] __@o6+0.4 Ninety percent__ ;; Of what it is worth
+- @o7 ![hourglass] __@o7+0.4 Economic life__ ;; 75% of what is left
+- @o8 ![factory-machine] __@o8+0.4 Specialized__ ;; No other use to the owner
+text @o9 The first letters: __@o9b* OWNES__
+--- @t0
+# Truck 7 __@t1 fails the first two tests__
+doc The contract for truck 7 ;; Kodiak Corp. and Panda Industries
+- @t2 (hl@t2b) Title at the end | Stays with Kodiak Corp.
+- @t3 (hl@t3b) Option to buy | At what it is worth then
+text @t4 Ownership: __@t5=yellow no__
+text @t6 Written option: __@t7=yellow no__
+--- @v0
+# A low price __@v1 changes the answer__
+columns h=390 $
+- (legend) gray What the truck is worth
+- (legend) green What Panda Industries would pay
+- @v2 The contract // for truck 7 | 30000 | 30000
+- @v3 What if? | 30000 | ((@v4 5000))
+text @v5 At $5,000, it is __@v6* reasonably certain to buy__: a finance lease
+```
+
+So which kind is truck 7? Ask if Panda has [o1] almost bought the truck. [o2] If it has, that's [o2b] a finance lease. [o3] If it's only renting, that's [o3b] an operating lease. [oa] There are five tests, and [oa1] one yes makes it a finance lease. [o4] Ownership: the truck becomes yours at the end. [o5] A written option to buy, one that you're reasonably certain to use. [o6] Ninety percent: what you'll pay is worth 90% of the truck, or more. [o7] Economic life: the lease covers 75% or more of the life it has left. [o8] And specialized: the owner has no other use for it afterward. [o9] The first letters spell [o9b] {OWNES|owns}. [t0] Truck 7 [t1] fails the first two. [t2] At the end, the title [t2b] stays with Kodiak. [t4] So ownership is [t5] a no. [t3] Panda may buy the truck, but [t3b] at whatever it's worth by then. That's no bargain, so there's no reason to expect it. [t6] That's [t7] a no, too. [v0] But [v1] a low price would change the answer. [v2] Say the truck should be worth $30,000 at the end, [v3] and the contract lets Panda buy it for [v4] $5,000. [v5] Then Panda is [v6] reasonably certain to buy, and it's a finance lease.
+
+## The 90% test, worked out (money)
+
+```screen
+# What are the payments __@n1 worth today__?
+eq @n2 $20,000 × 4.212364 = | @n3 ((@n3+0.4 $84,247))
+small @n1b Five payments, one at __@n1c the end of each year__, at 6%
+stack max=100000 The truck is worth $100,000
+- @n4 green 84247 $84,247 ;; The payments
+- (mark) @n5 90000 90%
+text @n6 That is __@n7=yellow 84%, not enough__
+--- @ga
+# One more promise: __@ga1* a residual value guarantee__
+[left 38]
+image contract 1:1 w=480
+[right]
+big @ga2 In five years, truck 7 will be // worth __@ga3 at least $10,000__
+text @ga4 If it is not, Panda Industries // __@ga5 pays the difference__
+--- @g0
+# Here, the guarantee __@g1* counts in full__
+eq @g2 $10,000 × 0.747258 = | @g3 ((@g3+0.4 $7,473))
+small @g2 The value guaranteed, at the end of Year 5
+stack max=100000 The truck is worth $100,000
+- gray 84247 $84,247 ;; The payments
+- @g4 green 7473 $7,473
+- (mark) @g5 90000 90%
+text @g6 With the guarantee, it is __@g7* 92%: a finance lease__
+--- @r0
+# The mistake: __@r1=yellow adding up the payments__
+table What you compare with $100,000 | Amount | Share
+- @r2 Five payments, added up | $100,000 | @r3 100%, __@r3b=yellow and wrong__
+- @r4 Their present value | 84,247 | 84%
+- @r5 With the guarantee | 91,720 | ((@r5+0.6 92%))
+```
+
+The third test takes some work. [n1] What are Panda's payments worth today? [n1b] It pays $20,000 at [n1c] the end of each year, for five years, and the rate is 6%. [n2] Multiply by the factor for an ordinary annuity, [n3] and that's $84,247. [n4] The truck itself is worth $100,000. [n5] The line is at 90%, [n6] and Panda is at [n7] 84%. That's not enough. [ga] But there's one more promise in the contract: [ga1] a residual value guarantee. [ga2] Panda promises that in five years, the truck will be worth [ga3] at least $10,000. [ga4] If it isn't, Panda [ga5] pays the difference. [g0] In this test, the guarantee [g1] counts in full. [g2] Bring the $10,000 back from the end of Year 5, [g3] and it's worth $7,473 today. [g4] Add it to the bar, [g5] and it goes past the line. [g6] Now it's [g7] 92%, so this is a finance lease. [r0] And here's the mistake to avoid: [r1] adding up the payments. [r2] Five times $20,000 is $100,000. [r3] That looks like 100%, and it's [r3b] wrong, because this test uses present value. [r4] Bring them back to today, and it's 84%, [r5] or 92% with the guarantee.
+
+## Its life, and who else could use it (life)
+
+```screen
+# The lease covers __@e1 half of the life that is left__
+blocks 10 ;; Today | Year 10
+- @e2 green 5
+eq @e3 5 ÷ 10 years = | @e4 ((@e4+0.3 50%))
+text @e5 The line is __@e6 75%__, so this test is __@e7=yellow a no__
+--- @x0
+# Skip this test __@x1* near the end of a life__
+[left 38]
+image railcars 1:1 w=500
+[right]
+big @x2 Rail cars that last 40 years
+list plain
+- @x3 They have __@x3b 5 years left__
+- @x4 A 5-year lease // covers __@x4b=yellow all of it__
+- @x5 But it starts in // __@x6* the last 25%__, so skip it
+--- @z0
+# Is the truck __@z1 no use to anyone else__?
+[left 38]
+image chair-truck 1:1 w=500
+[right]
+list plain
+- @z2 Truck 7 is ordinary: __@z3=yellow no__
+- @z4 One built like this: __@z5* yes__
+--- @y0
+# One yes __@y1* is enough__
+table The five tests | Truck 7 | Met?
+- @y2 Ownership | Title stays with Kodiak Corp. | No
+- @y3 Written option | No bargain | No
+- @y4 __@y4b* Ninety percent__ | 92%, with the guarantee | __@y4+0.8 Yes__
+- @y5 Economic life | 50% | No
+- @y6 Specialized | An ordinary truck | No
+```
+
+The fourth test is about time. Truck 7 has ten years of life left, [e2] and the lease covers five of them. That's [e1] half, [e3] or [e4] 50%. [e5] The line is [e6] 75%, so this one is [e7] a no. [x0] But sometimes you [x1] skip this test. [x2] Take some rail cars that last 40 years, [x3] and have [x3b] five years left. [x4] A five-year lease covers [x4b] all of it, [x5] but it starts in [x6] the last 25% of their life. So this test is out, and the other four decide. [z0] The fifth test asks if, after the lease, the truck will be [z1] no use to anyone but Panda. [z2] Truck 7 is ordinary, and anybody could use it, so that's [z3] a no. [z4] But if Kodiak built one just for Panda, in the shape of a chair, nobody else would want it. That's [z5] a yes. [y0] So add them up. [y2] Ownership, no. [y3] The option, no. [y4] The 90% test, [y4b] yes. [y5] Economic life, no. [y6] Specialized, no. And [y1] one yes is enough. Truck 7 is a finance lease.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# From contract to classification
+# From the contract to the kind of lease
 recap
-- @r1 No control of an identified asset | @r1b A service
-- @r2 A lease of 12 months or less | @r2b May stay off the balance sheet
-- @r3 Any one of the five tests is met | @r3b Finance lease
-- @r4 None of the five is met | @r4b Operating lease
+- @r1 :key: Is it a lease? | @r1b One identified asset, __@z1* under your control__
+- @r2 :repeat: The owner can swap | @r2b If it gains from it, __@z2* a service__
+- @r3 :wrench: Rent and repairs | @r3b Split by __@z3* the price of each alone__
+- @r4 :file-text: The balance sheet | @r4b __@z4* Both kinds__, unless 12 months or less
+- @r5 :list-checks: Five tests | @r5b __@z5* One yes__: a finance lease
+- @r6 :percent: The 90% test | @r6b Present value, __@z6* with the full guarantee__
 ```
 
-Here's the whole thing on one screen, in the order you'd ask it. [r1] Does the customer control an identified asset? If not, [r1b] it's a service. [r2] If it's a lease, is it 12 months or less? [r2b] Then it can stay off the balance sheet. [r3] If not, run the five tests. [r3b] One yes makes it a finance lease. [r4] And if they're all no, [r4b] it's an operating lease.
-
-## Your turn (question)
-
-Now you try one. This question is from the book. Bear leases a machine from Polar, and each answer gives you one more fact about the lease. Which one, all by itself, makes this a finance lease? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one fact passes its test
-[left 46]
-table Test | Bear's machine
-- @o Ownership | No, stays with Polar
-- @w Written option | No, at fair value
-- @n Ninety percent | No, 85%
-- @e Economic life | No, 70%
-- @s Specialized | **Yes**, no other use
-[right]
-answers
-- @e The lease term is seven years... ;; 7 of 10 years is 70%, short of 75%
-- @ok The machine is built... ;; One yes is enough
-- @n The present value... ;; 85% of fair value, short of 90%
-- @w Bear may buy the machine... ;; No special reason to use it
-```
-
-Take the tests in order. [o] Ownership. The title stays with Polar, so no. [w] Written option. There is one, but it's at fair value, so Bear has no special reason to use it. No. [n] Ninety percent. $170,000 out of $200,000 is 85%. That's close, but it's short. [e] Economic life. Seven years out of 10 is 70%. Close again, and short again. [s] And specialized. The machine is built to Bear's design, and Polar has no other use for it. [ok] That's a yes, and one yes is all it takes. Look at how the wrong answers were made. Two of them land just under the line, and the third is an option that sounds good until you check the price.
+Here's the whole thing. [r1] A lease needs [r1b] one identified asset, and it has to be [z1] under your control. [r2] If the owner can swap it, [r2b] and gains from that, it's [z2] a service. [r3] When one payment covers rent and repairs, [r3b] split it by [z3] the price of each part alone. [r4] On the balance sheet, [r4b] you'll find [z4] both kinds of lease, unless it's 12 months or less. [r5] To tell the kinds apart, use the five tests. [r5b] [z5] One yes makes it a finance lease. [r6] And for the 90% test, [r6b] use present value, [z6] with the full guarantee.
 
 ## Where to go next (outro)
 
-So now you can tell a lease from a service, and a finance lease from an operating one. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll work out where that $84,247 comes from, and what goes into the right-of-use asset. [date] See you there.
+So the next time you sign for an office, a car, or a copier, ask who really controls it. That's where every lease question starts. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll measure the lease liability and the asset beside it, one payment at a time. [date] See you there.

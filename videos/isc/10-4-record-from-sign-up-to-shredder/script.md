@@ -4,6 +4,7 @@ title: One customer record, // from sign-up to shredder
 subtitle: What each stage of its life needs
 bear: bicycle
 question: MCQ-ISC-00882
+years: as recorded
 ---
 
 ## The disks in the auction (hook)

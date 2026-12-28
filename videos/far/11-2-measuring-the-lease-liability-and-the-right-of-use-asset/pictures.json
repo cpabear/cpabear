@@ -1,0 +1,5 @@
+{
+  "burrito": {"shape": "square", "shows": "One big burrito, cut in half, on a plain gray plate on a small wooden table, with rice, black beans, and green lettuce showing at the cut ends, and a small white bowl of green sauce beside it. The two halves have no paper or foil around them. No bears, no words, and no logos."},
+  "truck-return": {"shape": "square", "bears": ["panda", "polar"], "shows": "A used white delivery truck with a green cab, now a little faded, with a dent in its side and a cracked headlight, seen from the side. In front of it on the left, a giant panda in a green apron looks worried. On the right, a polar bear in a gray work jacket looks closely at the dent through a magnifying glass. Nothing is above or behind their heads. No words and no numbers."},
+  "truck-broker": {"shape": "square", "bears": ["brown", "panda"], "shows": "A cheerful brown bear in a charcoal suit jacket and a green tie, like a salesperson, holds open the door of a white delivery truck with a green cab, and points into the cab with its other paw. A giant panda in a green apron stands next to it and looks in with interest. No words and no numbers."}
+}

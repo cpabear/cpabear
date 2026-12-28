@@ -1,0 +1,5 @@
+{
+  "bike-shop": {"shape": "square", "shows": "A small white bike shop with a green awning on a tile. Three bicycles, one green, one white, and one charcoal, stand in a rack in front of its big window, and one more green bicycle hangs inside. No words on the shop."},
+  "wes": {"shape": "square", "heads": [[0.22, 0.02]], "bears": ["brown"], "shows": "A brown bear gardener in green overalls and rubber boots, with a watering can in one paw, stands beside a wheelbarrow and scratches its head: the wheelbarrow is full of closed white envelopes and forms with plain gray lines, instead of plants."},
+  "alma": {"shape": "square", "heads": [[0.62, 0.02]], "bears": ["polar"], "shows": "A polar bear florist in a green apron stands behind a small wooden counter with two vases of white and green flowers on it, and looks closely, with a raised eyebrow, at a long white receipt that it holds up in both paws."}
+}

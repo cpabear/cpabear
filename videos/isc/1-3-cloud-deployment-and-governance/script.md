@@ -4,6 +4,7 @@ title: Before you move: // deployment models and // who governs the cloud
 subtitle: Whose building it is, and five questions to ask before you're in it
 bear: globe
 question: MCQ-ISC-00011
+years: as recorded
 ---
 
 ## The questions came too late (hook)

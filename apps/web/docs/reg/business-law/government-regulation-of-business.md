@@ -84,6 +84,33 @@ Ava's FICA wages start with her \$104,000 salary. Her \$20,000 of elective defer
 
 The **Federal Unemployment Tax Act (FUTA)** tax is paid **only by the employer**, and it applies to an employer that paid \$1,500 or more in wages in any calendar quarter or had an employee in at least 20 weeks of the year. Nothing is withheld from employees. The rate is **6.0%** on the first **\$7,000** of each employee's wages each year. Employers receive a credit of up to **5.4%** for state unemployment taxes paid, so the usual net rate is **0.6%**, or \$42 per employee. FUTA is reported annually on **Form 940**.
 
+Each of these taxes reaches a different part of a worker's pay. In 2026, Social Security tax stops at \$184,500, Medicare tax never stops, the additional Medicare tax is withheld only from pay above \$200,000, and FUTA covers only the first \$7,000.
+
+```drawing
+# Which part of the pay each tax reaches
+text: Four bars, one for each tax in 2026. Social Security, 6.2% from each side, covers the first $184,500. Medicare, 1.45% from each side, covers every dollar. Additional Medicare tax, 0.9% from the employee only, is withheld from wages over $200,000. FUTA, usually 0.6% from the employer only, covers the first $7,000.
+slide: reg/5.1/four
+svg h=584
+<g><text x="0" y="36" font-weight="500">Social Security</text><text class="ax" x="0" y="80">6.2% from each side</text></g>
+<g><bar x="602" y="0" width="694" height="52" class="gray" /></g><g><text x="602" y="96">The first $184,500</text></g>
+<g><text x="0" y="198" font-weight="500">Medicare</text><text class="ax" x="0" y="242">1.45% from each side</text></g>
+<g><bar x="602" y="162" width="978" height="52" class="gray" /></g><g><text x="602" y="258">Every dollar</text></g>
+<g><text x="0" y="360" font-weight="500">Additional Medicare</text></g><g><text class="ax" x="0" y="404">0.9% from the employee only</text></g>
+<g><bar x="1354" y="324" width="226" height="52" class="green" /></g><g><text x="1580" y="420" text-anchor="end">Over $200,000</text></g>
+<g><text x="0" y="522" font-weight="500">FUTA</text><text class="ax" x="0" y="566">Usually 0.6%, employer only</text></g>
+<g><bar x="602" y="486" width="26" height="52" class="green" /></g><g><text x="602" y="582">The first $7,000</text></g>
+[phone]
+svg h=830
+<g><text x="0" y="36" font-weight="500">Social Security</text><text class="ax" x="820" y="36" text-anchor="end">6.2% from each side</text></g>
+<g><bar x="0" y="58" width="582" height="52" class="gray" /></g><g><text x="0" y="154">The first $184,500</text></g>
+<g><text x="0" y="260" font-weight="500">Medicare</text><text class="ax" x="820" y="260" text-anchor="end">1.45% from each side</text></g>
+<g><bar x="0" y="282" width="820" height="52" class="gray" /></g><g><text x="0" y="378">Every dollar</text></g>
+<g><text x="0" y="484" font-weight="500">Additional Medicare</text><text class="ax" x="820" y="484" text-anchor="end">0.9%, employee only</text></g>
+<g><bar x="631" y="506" width="189" height="52" class="green" /></g><g><text x="820" y="602" text-anchor="end">Over $200,000</text></g>
+<g><text x="0" y="708" font-weight="500">FUTA</text><text class="ax" x="820" y="708" text-anchor="end">Usually 0.6%, employer only</text></g>
+<g><bar x="0" y="730" width="24" height="52" class="green" /></g><g><text x="0" y="826">The first $7,000</text></g>
+```
+
 <MultipleChoice id="MCQ-REG-00173">
 
 In 2026, Bear Co. pays one of its employees wages of \$210,000. The Social Security wage base for 2026 is \$184,500. Bear pays its state unemployment tax on time and receives the full credit against FUTA. What is Bear's 2026 payroll tax expense for this employee for FICA and FUTA?
@@ -104,6 +131,42 @@ The employer's share of FICA matches the employee's regular FICA: Social Securit
 ### Self-Employment Tax {/* #self-employment-tax */}
 
 Self-employed people pay both halves of Social Security and Medicare themselves, as **self-employment tax** of 15.3% on 92.35% of net self-employment earnings. They deduct half of it in computing AGI. The full computation is in [Other Individual Taxes](../taxation-of-individuals/other-individual-taxes.md).
+
+Compare \$100 of earnings, below the Social Security wage base. An employee pays \$7.65 of FICA on it, and the employer adds another \$7.65. A self-employed person pays 15.3% × \$92.35 = \$14.13, and nobody adds anything.
+
+```drawing
+# The same $100, earned in two ways
+text: Two bars. As an employee, the worker keeps $92.35 of $100 before income tax and pays $7.65 of FICA, and the business adds $7.65. As a contractor, the worker keeps $85.87 before income tax and pays $14.13 of self-employment tax, and the business adds nothing.
+slide: reg/5.1/hundred/2
+svg h=640
+<g><text x="0" y="32" font-weight="500">As an employee</text></g>
+<g><bar x="0" y="74" width="1320" class="gray" /></g>
+<g><text x="0" y="212">The worker keeps $92.35</text><text class="ax" x="0" y="264">Before income tax</text></g>
+<pointer from="456 200" to="558 162" class="gray" bend="0.24" />
+<g><bar x="1337" y="74" width="107" class="dark" /></g>
+<g><text x="1270" y="212" text-anchor="end">The worker pays $7.65</text></g>
+<pointer from="1290 200" to="1391 162" class="dark" bend="0.24" />
+<g><text class="ax" x="1270" y="264" text-anchor="end">FICA</text></g>
+<g><bar x="1473" y="74" width="107" class="green" /></g>
+<g><text x="1400" y="32" text-anchor="end">The business adds $7.65</text></g>
+<pointer from="1424 20" to="1527 62" class="green" bend="-0.3" />
+<g><text x="0" y="400" font-weight="500">As a contractor</text></g>
+<g><bar x="0" y="442" width="1224" class="gray" /></g>
+<g><text x="0" y="580">The worker keeps $85.87</text><text class="ax" x="0" y="632">Before income tax</text></g>
+<pointer from="456 568" to="558 530" class="gray" bend="0.24" />
+<g><bar x="1473" y="442" width="107" class="hatch" /></g>
+<g><text x="1400" y="400" text-anchor="end">The business adds $0</text></g>
+<pointer from="1424 388" to="1527 430" class="gray" bend="-0.3" />
+<g><bar x="1241" y="442" width="203" class="dark" /></g>
+<g><text x="1222" y="580" text-anchor="end">The worker pays $14.13</text></g>
+<pointer from="1242 568" to="1343 530" class="dark" bend="0.24" />
+<g><text class="ax" x="1222" y="632" text-anchor="end">Self-employment tax</text></g>
+[phone]
+table Of $100 earned | Employee | Contractor
+- The worker pays | $7.65 | $14.13
+- The business adds | 7.65 | 0.00
+- (total) In all | $15.30 | $14.13
+```
 
 <MultipleChoice id="MCQ-REG-00174">
 
@@ -155,6 +218,19 @@ The trust fund recovery penalty equals 100% of the unpaid taxes an employer with
 ### Depositing Employment Taxes {/* #depositing-employment-taxes */}
 
 An employer deposits the income tax it withholds and both shares of FICA on one of two schedules. It does not choose: the schedule for each calendar year is set by the total of these taxes it reported for a **lookback period**, the 12 months ending on June 30 of the prior year. For 2026, the lookback period runs from July 1, 2024, through June 30, 2025.
+
+```drawing
+# The taxes of one year set the schedule for another
+text: A timeline of 2024 to 2026. The taxes reported from July 1, 2024, to June 30, 2025, decide whether the employer deposits monthly or semiweekly in 2026. The second half of 2025 does not count.
+timeline 0..36 pad=0
+- year gray 0..12 2024
+- year gray 12..24 2025
+- year gray 24..36 2026
+- 6 July 1
+- 18 June 30
+- span green 6..18 The lookback period
+- span green 24..36 The schedule it sets
+```
 
 | Taxes Reported for the Lookback Period | Schedule | Deposit Due |
 |---|---|---|
@@ -234,6 +310,8 @@ For employment taxes, the IRS asks whether the business has the **right to contr
 
 No single factor decides the question, and a contract that calls the worker an "independent contractor" does not control if the facts show otherwise. A business or worker can ask the IRS for a determination on **Form SS-8**.
 
+FedEx Ground's drivers in California had signed agreements that called them independent contractors, and on paper nobody at FedEx could set their hours or their route. But FedEx told them which packages to deliver and when, required a uniform and neat, trimmed hair, and planned loads that filled 9.5 to 11 hours a day. In [*Alexander v. FedEx Ground*](https://static.case.law/f3d/765/html/0981-01.html) (2014), a federal appeals court held that the drivers, about 2,300 of them, were employees. The court applied California's test, not the IRS's, but both turn on who has the right to control how the work is done.
+
 > **Example:** Kodiak Partners hires a bookkeeper who sets her own hours, uses her own computer and software, works for several other clients, and bills a flat fee each month. Kodiak tells her what reports it needs but not how to prepare them. The evidence points to an **independent contractor**. If Kodiak instead set her hours, gave her a desk and company software, and paid her an hourly wage with benefits, she would likely be an **employee**.
 
 For minimum wage and overtime purposes, the **Fair Labor Standards Act (FLSA)** uses a separate "economic reality" test, and the Department of Labor's rule interpreting it has been revised several times in recent years. The IRS common law test for employment taxes has not changed. Agency law draws the same employee and contractor line for tort liability, as described in [Agency](./agency.md#employees-and-independent-contractors).
@@ -260,6 +338,17 @@ For employment taxes, the IRS asks whether the business has the right to control
 For a few kinds of workers, the Internal Revenue Code settles the question by statute instead of leaving it to the control test.
 
 **Statutory employees** are treated as employees for FICA even if the common law test would make them independent contractors. They are full-time life insurance sales agents; full-time traveling or city salespeople who take orders for the business from retailers, wholesalers, restaurants, and similar customers; agent or commission drivers who distribute food, beverages other than milk, or laundry services; and home workers who make goods to the business's specifications from materials it supplies. Each must do the work personally, have no substantial investment in facilities other than transportation, and have a continuing relationship with the business. The business withholds and pays Social Security and Medicare tax on their pay, but it does **not withhold income tax**. They receive a Form W-2 with the statutory employee box checked and deduct their business expenses on Schedule C, and they owe no self-employment tax on that pay.
+
+```drawing
+# Four kinds of statutory employees
+text: The four kinds of statutory employees: a full-time life insurance agent, a full-time traveling salesperson who takes orders from businesses, a driver who distributes food, laundry, or beverages other than milk, and a home worker who uses the business's materials.
+slide: reg/5.1/statute/2
+cards h=230
+- ![insurance] Life insurance // agent ;; Full time
+- ![salesperson] Traveling // salesperson ;; Full time, with orders // from businesses
+- ![driver] Commission // driver ;; Food, laundry, or // drinks other than milk
+- ![home] Home // worker ;; With the business's // materials
+```
 
 **Statutory nonemployees** are treated as **self-employed** whatever the control test would say. They are **licensed real estate agents** and **direct sellers**, such as people who sell consumer products in homes rather than in a permanent retail store, whose pay is tied to their sales or output rather than their hours, under a written contract providing that they will not be treated as employees for federal tax purposes. The business withholds nothing and owes no FICA or FUTA on their pay, and the worker pays self-employment tax.
 
@@ -312,6 +401,17 @@ An **applicable large employer (ALE)**, one with **50 or more** full-time employ
 
 The two payments do not stack: an ALE that offers coverage to at least 95% of its full-time employees can owe only the second. The dollar amounts are indexed each year. ALEs report their offers of coverage to the IRS and employees on **Forms 1094-C and 1095-C**. The IRS has **6 years** after the due date of those forms (or the date they were filed, if later) to assess a §4980H payment, and an employer has at least **90 days** to respond to the IRS's first letter proposing one.
 
+```drawing
+# Which payment does an employer owe?
+text: Three questions. Is it an applicable large employer? If not, it owes nothing. Did a full-time employee get a premium tax credit? If not, it owes nothing. Did it offer coverage to at least 95% of its full-time employees? If not, it pays for all of them, minus 30. If so, it pays only for each one who got the credit.
+slide: reg/5.2/none
+fork
+- Is it an applicable large employer? | No > It owes nothing
+- Did a full-time employee get a premium tax credit? | No > It owes nothing
+- Did it offer coverage to at least 95% of its full-time employees? | No > It pays for all of them, minus 30
+- (end) It pays for those with the credit
+```
+
 Individuals no longer face a federal penalty for going without coverage. The individual shared responsibility payment was reduced to zero beginning in 2019.
 
 <MultipleChoice id="MCQ-REG-00182">
@@ -336,6 +436,16 @@ An applicable large employer that offers minimum essential coverage to at least 
 Whether an employer is an ALE for a year depends on its workforce in the **prior** calendar year. For each month of that year, count the full-time employees (those with at least 130 hours of service in the month, the monthly equivalent of 30 hours a week) and add the **full-time equivalents**: the total hours of all other employees for the month, counting no more than 120 hours for any one employee, divided by 120. If the average of the 12 monthly totals is 50 or more, the employer is an ALE for the current year. Part-time employees count toward ALE status, but the mandate concerns offers of coverage to full-time employees only.
 
 > **Example:** In every month of 2025, Grizzly Inc. had 40 full-time employees and 30 part-time employees who each worked 80 hours. The part-time hours total 2,400 a month, or 20 full-time equivalents, so Grizzly averaged 60 and is an ALE for 2026. It risks a §4980H payment if it does not offer coverage to its full-time employees, but it need not offer coverage to the part-time ones.
+
+```drawing
+# Part-time hours take Grizzly over the line
+text: A bar in two parts for each month of 2025: 40 full-time employees and 20 full-time equivalents, which are 2,400 part-time hours divided by 120. The total is 60, over the line at 50.
+slide: reg/5.2/fifty
+stack max=60 Each month of 2025: 60 in all
+- gray 40 40 ;; Full-time employees
+- green 20 20 equivalents ;; 2,400 hours ÷ 120
+- (mark) 50 50 makes an ALE
+```
 
 <MultipleChoice id="MCQ-REG-00183">
 
@@ -413,6 +523,16 @@ Both reductions are figured on the credit before any reduction. An employer with
 
 > **Example:** Kodiak Corp., a taxable employer, has 13 FTEs and average wages below the indexed amount, and it pays \$40,000 of its employees' SHOP premiums. The credit before the phase-out is 50% × \$40,000 = \$20,000. Kodiak has 3 FTEs above 10, so the credit is reduced by 3/15 × \$20,000 = \$4,000, to \$16,000.
 
+Kodiak's \$16,000 is 40% of the premiums it pays, down from 50%.
+
+```drawing
+# Above 10 FTEs, the credit shrinks
+text: A line that shows the credit as a share of premiums for a taxable employer with low average wages. It is 50% up to 10 full-time equivalents, then falls in a straight line to zero at 25. With 13, Kodiak Corp. gets 40%.
+chart h=460 x=0..30 y=0..60:20 % xt="0 0 FTEs, 10 10, 13 13, 25 25" left=112 right=40
+- line green 0,50 10,50 25,0 30,0
+- dot green 13,40 at=14.5,46 ;; Kodiak Corp.: 40%
+```
+
 <MultipleChoice id="MCQ-REG-00186">
 
 Grizzly Inc., a taxable employer, has 16 full-time equivalent employees, and its average annual wages are below the amount at which the wage reduction begins. In 2026, the first year it claims the small business health care credit, the premiums for its employees' SHOP coverage total \$80,000, of which Grizzly pays \$60,000 and its employees pay \$20,000. Assume no other limit applies. What is Grizzly's small business health care credit for 2026?
@@ -486,6 +606,18 @@ The anti-bribery provisions reach payments to a **foreign official**, and the st
 
 The word instrumentality catches many companies off guard. A business that a foreign government owns or controls and that performs a function the government treats as its own, such as a national oil company, a state-owned utility, or a public hospital, is an instrumentality, so its employees are foreign officials even though they work for a company. Paying a purchasing manager at a state-owned oil company to win a supply contract violates the FCPA just as paying a minister would.
 
+```drawing
+# The people who work here are foreign officials
+text: Three kinds of organizations that a foreign government can own or control: a national oil company, a state-owned utility, and a public hospital. Their employees are foreign officials.
+slide: reg/5.3/official/2
+cards h=220
+- ![oilfield] National oil company
+- ![windmills] State-owned utility
+- ![hospital] Public hospital
+```
+
+Business won from a government's investment fund counts too, and so does a bribe paid through somebody else. The government of Malaysia owned a fund called 1MDB. The SEC said that, beginning in 2012, former senior employees of Goldman Sachs used a go-between to bribe high-ranking officials in Malaysia and Abu Dhabi, and that the bank won business from the fund, including about \$6.5 billion of bond offerings. In [October 2020](https://www.sec.gov/news/press-release/2020-265), Goldman agreed to pay more than \$2.9 billion to settle with several governments and agencies.
+
 The definition has limits. An employee of a **privately owned** foreign company is not a foreign official, so a kickback to a private customer's purchasing agent falls outside the anti-bribery provisions. It may still violate other laws, and an issuer that records it falsely violates the accounting provisions described below.
 
 <MultipleChoice id="MCQ-REG-00188">
@@ -508,6 +640,8 @@ The FCPA defines a foreign official as any officer or employee of a foreign gove
 ### Accounting Provisions {/* #accounting-provisions */}
 
 Companies with securities registered with the SEC (**issuers**) must keep **books and records** that accurately and fairly reflect their transactions in reasonable detail, and must maintain a system of **internal accounting controls** that provides reasonable assurance that transactions are authorized and properly recorded. These provisions apply to every issuer, whether or not it does business abroad. They do not apply to a privately held company, which is subject only to the anti-bribery provisions.
+
+Siemens, a German company, was an issuer because its shares were listed in New York. In 2008, it [pleaded guilty](https://www.justice.gov/archive/opa/pr/2008/December/08-crm-1105.html) to violating the internal controls and the books and records provisions, not the anti-bribery provisions. It paid a \$448.5 million fine and gave up \$350 million of profits to the SEC. Its subsidiary in Argentina had made about \$31 million in corrupt payments to officials through "purported consultants" and other go-betweens, and its books called them consulting fees and legal fees.
 
 Violations can bring criminal fines, civil penalties, and imprisonment for individuals. The statute has not changed recently, although the Justice Department narrowed its enforcement priorities in 2025. That shift affects which cases are brought, not what the law prohibits.
 

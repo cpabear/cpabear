@@ -7,6 +7,8 @@ description: "S corporation tax: eligibility, the election, separately stated it
 
 An **S corporation** is a corporation that has elected to be taxed under **Subchapter S** of the Code. It is a corporation under state law, with limited liability for its shareholders, but for federal income tax it is generally a pass-through: its income, deductions, and credits flow to the shareholders, who pay the tax. In exchange, it must meet strict eligibility rules.
 
+S status may sound like a special case, but it is the usual one. For tax year 2023, the IRS estimates that about 5.4 million of the roughly 7.0 million returns of active corporations came from S corporations, [more than three out of four](https://www.irs.gov/pub/irs-pdf/p16.pdf).
+
 REG tests S corporations from start to finish: who can be a shareholder, how the election is made and lost, how ordinary income and separately stated items are computed, how the accumulated adjustments account works, and how stock and debt basis change each year. This chapter follows that order.
 
 ## Core legal and tax profile {/* #core-legal-and-tax-profile */}
@@ -86,11 +88,13 @@ A trust is a separate taxpayer, so letting any trust own S corporation stock wou
 | Trust | Treated as the shareholder |
 |---|---|
 | Grantor trust, such as a revocable living trust | The grantor, who is taxed on the trust's income |
+| Grantor trust that continues after the grantor dies | The grantor's estate, but only for 2 years after the death |
 | Trust that receives the stock under a will | The estate, but only for 2 years after the transfer |
+| Voting trust, set up to vote the owners' shares together | Each beneficiary, who still owns a share of the stock |
 | Qualified subchapter S trust (QSST) | The one income beneficiary |
 | Electing small business trust (ESBT) | The trust, but each potential current beneficiary counts toward the 100-shareholder limit |
 
-A **QSST** may have only one income beneficiary, a U.S. citizen or resident, and must distribute all of its income to that beneficiary currently. The beneficiary elects QSST treatment and reports the S corporation items as if he or she owned the stock. An **ESBT** suits a trust with several beneficiaries or one that accumulates income. Its trustee makes the election, its beneficiaries must be individuals, estates, or certain charities, and the trust itself pays tax on its share of the S corporation's income at the highest rate that applies to trusts. For the 100-shareholder limit, every potential current beneficiary (anyone entitled to, or eligible at the trustee's discretion for, a distribution) counts, but a remainder beneficiary who can receive nothing yet does not. Since 2018, a nonresident alien may be a potential current beneficiary of an ESBT, though a nonresident alien still cannot own S stock directly or be a QSST's income beneficiary. An IRA is not an eligible shareholder at all.
+A **QSST** may have only one income beneficiary, a U.S. citizen or resident, and must distribute all of its income to that beneficiary currently. The beneficiary elects QSST treatment and reports the S corporation items as if he or she owned the stock. An **ESBT** suits a trust with several beneficiaries or one that accumulates income. Its trustee makes the election, its beneficiaries must be individuals, estates, or certain charities, and the trust itself pays tax on its share of the S corporation's income at the highest rate that applies to trusts. For the 100-shareholder limit, every potential current beneficiary (anyone entitled to, or eligible at the trustee's discretion for, a distribution) counts, but a remainder beneficiary who can receive nothing yet does not. Since 2018, a nonresident alien may be a potential current beneficiary of an ESBT, though a nonresident alien still cannot own S stock directly or be a QSST's income beneficiary. An IRA may not buy S stock. The one exception is narrow: an IRA may keep stock of a bank, or of a bank's holding company, that it already held on October 22, 2004.
 
 > **Example:** Polar Co. has 80 unrelated individual shareholders. A QSST for Nora and an ESBT whose trustee may distribute income to any of three unrelated individuals also own stock. Polar has 80 + 1 + 3 = 84 shareholders.
 
@@ -103,11 +107,11 @@ Bear Co. is an S corporation. Each of the following wants to buy some of its sto
 - A trust that pays all of its income to a nonresident alien
   > A QSST's income beneficiary must be a U.S. citizen or resident, so this trust cannot be a QSST. A trust for a nonresident alien could hold S stock only as an ESBT, and its trustee has made no ESBT election.
 - A traditional IRA that holds the stock for its owner
-  > An IRA is not one of the trusts allowed to hold S stock, even though its owner could hold the shares directly.
+  > An IRA may not buy S stock, even though its owner could hold the shares directly.
 - [o] A trust that pays all of its income to one U.S. citizen
   > A trust with one income beneficiary who is a U.S. citizen or resident and receives all of the income currently can be a QSST, and the beneficiary has elected.
 
-Only a few kinds of trust can hold S stock: grantor trusts, trusts that receive stock under a will (for 2 years), QSSTs, and ESBTs. A QSST has one income beneficiary, a U.S. citizen or resident, who receives all of its income currently and elects QSST treatment, so the trust for one U.S. citizen qualifies. The accumulation trust could qualify only by electing ESBT status, the trust for a nonresident alien cannot be a QSST and has made no ESBT election, and an IRA is not an eligible shareholder.
+Only a few kinds of trust can hold S stock, among them grantor trusts, voting trusts, trusts that receive stock under a will (for 2 years), QSSTs, and ESBTs. A QSST has one income beneficiary, a U.S. citizen or resident, who receives all of its income currently and elects QSST treatment, so the trust for one U.S. citizen qualifies. The accumulation trust could qualify only by electing ESBT status, the trust for a nonresident alien cannot be a QSST and has made no ESBT election, and an IRA may not buy S stock.
 
 </MultipleChoice>
 
@@ -150,6 +154,20 @@ The election is made on **Form 2553** (Election by a Small Business Corporation)
 | **Effective for the current year** | File no later than **2 months and 15 days** after the start of the tax year (March 15 for a calendar-year corporation), or at any time during the preceding year |
 | **New corporation** | The tax year starts on the earliest of the date it first has shareholders, acquires assets, or begins business, so the 2-month-and-15-day window runs from that date |
 | **Late election** | Takes effect for the **following** tax year, unless the IRS grants relief for reasonable cause |
+
+For a calendar-year corporation that wants S status for all of 2027, the window opens at the start of 2026 and closes on March 15, 2027:
+
+```drawing
+# Form 2553 can be filed early, but not late
+text: A timeline of 2026 and 2027. A Form 2553 filed from January 1, 2026, to March 15, 2027, makes the corporation an S corporation for all of 2027. One filed after March 15, 2027, counts from 2028.
+slide: reg/13.1/form
+timeline pad=0 0..24
+- year gray 0..12 2026
+- year gray 12..24 2027
+- span green 0..14.5 Filed here: S for all of 2027
+- span gray 14.5..24 Filed here: S from 2028
+- 14.5 w=420 March 15, 2027 ;; 2 months and 15 days in
+```
 
 <MultipleChoice id="MCQ-REG-00777">
 
@@ -228,6 +246,8 @@ A revocation requires the consent of shareholders holding more than 50% of the c
 
 If the corporation fails **any** eligibility requirement (for example, a nonresident alien or a partnership buys stock, or a 101st shareholder appears), the election ends on the **date of the disqualifying event**. The S corporation year ends the day before, and a C corporation year begins that day.
 
+Domino's Pizza was an S corporation for not quite two years. It made the election on December 30, 1996. On December 21, 1998, investors that included funds of Bain Capital bought about 93% of its parent company's common stock and also received preferred stock, and Domino's was a C corporation again that same day. Its [annual report for 1999](https://www.sec.gov/Archives/edgar/data/1079458/000106731200000145/0001067312-00-000145.txt) names the deal as the reason but not the rule. As we read it, the new owners and the preferred stock did not fit the rules: partnerships and corporations cannot own S corporation stock, and preferred stock is a second class.
+
 ### 3. Excess passive investment income (former C corporations only) {/* #3-excess-passive-investment-income-former-c-corporations-only */}
 
 If an S corporation has **accumulated earnings and profits (E&P)** from years when it was a C corporation, and its **passive investment income** (interest, dividends, rents, royalties, and similar income) exceeds **25%** of gross receipts for **three consecutive tax years**, the election ends at the start of the **fourth** year. A corporation that has always been an S corporation has no C corporation E&P and cannot lose its election this way.
@@ -235,6 +255,19 @@ If an S corporation has **accumulated earnings and profits (E&P)** from years wh
 ### Short years and the 5-year wait {/* #short-years-and-the-5-year-wait */}
 
 When an election ends mid-year, the year's income is split between the short S year and the short C year either **pro rata by day** (the default) or by an **actual closing of the books**, which requires the consent of every affected shareholder. The books must be closed, with or without consent, when 50% or more of the stock is sold or exchanged during the year. After a termination or revocation, the corporation generally **cannot re-elect** S status for **five tax years** without IRS consent. The IRS can waive a termination that was inadvertent and promptly corrected.
+
+Suppose Sun Bear Co., a calendar-year S corporation, earns \$500,000 in 2027, and on May 27 one of its shareholders sells 2% of the stock to a partnership. The election ends that day for every shareholder, however small the sale. The S year has 146 of the 365 days, so by the day it gets \$200,000 of the income, which goes on the shareholders' returns. The C year gets the other \$300,000, which is taxed to Sun Bear at 21%.
+
+```drawing
+# One small sale splits the year
+text: A timeline of 2027. Sun Bear Co. is an S corporation until May 26 and has $200,000 of the year's income for those 146 days. A partnership buys 2% of the stock on May 27, and from that day Sun Bear is a C corporation, with $300,000 of income for the last 219 days.
+slide: reg/13.2/broke/2
+timeline pad=0 0..12
+- year gray 0..12 2027
+- span green 0..4.85 S: 146 days, $200,000
+- span gray 4.85..12 C: 219 days, $300,000
+- 4.85 w=420 May 27 ;; A partnership buys 2%
+```
 
 <MultipleChoice id="MCQ-REG-00780">
 
@@ -296,6 +329,18 @@ Each shareholder reports a **pro rata share** of each item, based on the percent
 When you review a draft Form 1120-S, look for three kinds of misclassification: an item with its own shareholder-level limit (a charitable contribution, a capital loss, §179 expense) netted into ordinary income; a nondeductible item (a penalty, the disallowed half of meals) deducted; and a distribution to shareholders deducted as if it were salary. Shareholder wages belong in ordinary income; distributions never do. For practice reviewing a draft Form 1120-S and resolving software diagnostics, work the [Review Exercise: Forms 1120-S and 1065](./reviewing-forms-1120-s-and-1065.md).
 
 An S corporation usually pays no federal income tax. The exceptions apply to former C corporations: a **built-in gains tax** on appreciation that existed at conversion and is recognized within five years, and a tax on **excess net passive income** when C corporation E&P remains.
+
+The built-in gains tax looks at what the property was worth on the day of the conversion. Say that Ursa Packaging, until then a C corporation, became an S corporation on January 1, 2025, when land that had cost it \$60,000 was worth \$100,000, and that it sells the land in 2028 for \$130,000:
+
+```drawing
+# Only the gain from the C corporation years is taxed to Ursa
+text: A bar of the $130,000 that Ursa Packaging gets for its land, in three parts. The first $60,000 is what the land cost. The next $40,000 is gain from before 2025, on which Ursa pays the built-in gains tax. The last $30,000 is gain since then, which only its shareholders are taxed on.
+slide: reg/13.3/tax/2
+stack max=130000 The land, sold in 2028 for $130,000
+- gray 60000 $60,000 ;; What it cost
+- dark 40000 $40,000 ;; Gain before 2025: // built-in gains tax
+- green 30000 $30,000 ;; Gain since then: // no such tax
+```
 
 <MultipleChoice id="MCQ-REG-00782">
 
@@ -390,6 +435,20 @@ Because Maya owns more than 2% of the stock, she is treated like a partner for f
 
 The 2% test looks through the family and across the whole year. A person is a more-than-2% shareholder if he or she owns, or is treated as owning under the constructive ownership rules of §318, more than 2% of the stock on any day of the year (§1372(b)). Section 318 treats an individual as owning the stock owned by his or her spouse, children, grandchildren, and parents, but not by siblings or grandparents. So the son of a 40% shareholder who works for the corporation is a more-than-2% shareholder even though he owns no stock himself, and the health insurance premiums the corporation pays for him go into his W-2 wages. A shareholder who sold down to 1% in June is still a more-than-2% shareholder for that whole year. An employee who owns exactly 2%, with no relatives who own stock, is not, because the test is more than 2%; his premiums remain a tax-free fringe benefit.
 
+```drawing
+# Whose stock counts as yours
+text: Two groups of relatives. Stock owned by your spouse, your children and grandchildren, and your parents counts as yours. Stock owned by your brothers and sisters or your grandparents does not.
+slide: reg/13.7/two
+buckets h=200
+- ![family] It counts as yours
+  - Your spouse's
+  - Your children's // and grandchildren's
+  - Your parents'
+- ![grandparent] It does not
+  - Your brothers' and sisters'
+  - Your grandparents'
+```
+
 > **Example:** Lin owns 30% of Panda Industries. His daughter owns no stock but works for Panda, which pays \$6,000 of premiums for her under its health plan for employees. She is treated as owning Lin's 30%, so the \$6,000 is included in her W-2 wages, and she may deduct it as self-employed health insurance if she is not eligible for another employer's plan.
 
 <MultipleChoice id="MCQ-REG-00786">
@@ -440,6 +499,17 @@ AAA starts at zero on the first day of the S election and is adjusted each year 
 
 One timing rule matters in a year when losses and deductions (other than distributions) exceed the items that increase AAA. In applying that year's distributions, AAA is measured before the year's **net negative adjustment**, the amount of that excess, so a distribution can come out of AAA as it stood before the loss. The loss is then subtracted after the distribution and can take AAA below zero. With AAA of \$40,000 at the start of a year, a \$50,000 loss, and a \$30,000 distribution, the whole distribution comes out of AAA, and AAA ends the year at \$40,000 - \$30,000 - \$50,000 = (\$40,000).
 
+```drawing
+# The distribution goes first, and the loss can take AAA below zero
+text: AAA during a year with a loss. It starts at $40,000. The $30,000 distribution comes out first, and then the $50,000 loss, which takes AAA to negative $40,000 at the end of the year.
+slide: reg/13.6/lossy/2
+bridge h=380 $ min=-40000
+- (start) AAA at the start | 40000
+- Paid out | -30000
+- Loss | -50000
+- (total) AAA at the end | -40000
+```
+
 <MultipleChoice id="MCQ-REG-00787">
 
 Kodiak Corp. converted from a C corporation to an S corporation several years ago and still has accumulated E&P from its C corporation years. Derek is its sole shareholder. On January 1, 2026, Kodiak's AAA is \$10,000, and Derek's stock basis is \$30,000. For 2026, Kodiak reports a \$25,000 ordinary loss and \$3,000 of tax-exempt interest, and it makes no distributions. What are Kodiak's AAA and Derek's stock basis on December 31, 2026, respectively?
@@ -473,6 +543,16 @@ AAA and stock basis start from different amounts and move differently. AAA falls
 > - The last \$20,000 is a tax-free return of capital that reduces stock basis to **\$20,000**.
 >
 > The shareholder has \$40,000 of dividend income and ends with \$20,000 of stock basis.
+
+```drawing
+# Bear's $120,000 comes out in three layers
+text: A bar of the $120,000 distribution in the order it comes out. The first $60,000 is AAA, tax free. The next $40,000 is accumulated E&P, a dividend. The last $20,000 is remaining stock basis, tax free.
+slide: reg/13.6/deep
+stack max=120000 The distribution: $120,000
+- green 60000 $60,000 ;; 1. AAA: // tax free
+- dark 40000 $40,000 ;; 2. Accumulated E&P: // __=yellow a dividend__
+- green 20000 $20,000 ;; 3. Stock basis: // tax free
+```
 
 An S corporation with **no** accumulated E&P (one that has always been an S corporation, for example) skips the AAA layers: distributions are tax free up to stock basis, and any excess is capital gain.
 
@@ -529,6 +609,24 @@ Stock basis starts with the amount paid for the stock (or the basis of property 
 
 Because distributions come off **before** losses, a large distribution can use up basis and leave no room to deduct the year's losses.
 
+Suppose a shareholder starts the year with \$30,000 of stock basis, receives \$18,000 of distributions, and has a \$20,000 share of the year's loss. Together that is \$8,000 more than the basis. In the law's order, it is the loss that runs out of basis, not the distribution:
+
+```drawing
+# The order protects the distribution
+text: Two bars, each of the $18,000 distribution and the $20,000 loss, against $30,000 of basis. In the law's order, the $18,000 distribution is tax free, $12,000 of the loss is deducted, and $8,000 of the loss is suspended. In the wrong order, the $20,000 loss is deducted, $10,000 of the distribution is tax free, and $8,000 of it is taxed as a capital gain.
+slide: reg/13.4/orders/2
+stack max=38000 The law's order: cash first
+- gray 18000 $18,000 ;; Distribution, tax free
+- green 12000 $12,000 ;; Loss, deducted
+- (hatch) 8000 $8,000 ;; Suspended
+- (mark) 30000 Basis
+stack max=38000 The wrong order: the loss first
+- green 20000 $20,000 ;; Loss, deducted
+- gray 10000 $10,000 ;; Distribution, tax free
+- dark 8000 $8,000 ;; Capital gain
+- (mark) 30000 Basis
+```
+
 > **Example:** Jamie owns 100% of Honey Security, an S corporation. Her stock basis at the start of the year is \$50,000. During the year, Honey Security has \$80,000 of ordinary business income, \$5,000 of tax-exempt interest, \$8,000 of charitable contributions, and \$2,000 of nondeductible expenses, and it distributes \$30,000 to her.
 
 | Step | Amount |
@@ -568,6 +666,8 @@ An S corporation shareholder gets **debt basis** only from **loans the sharehold
 | Bank loan to the corporation guaranteed by the shareholder | No |
 | Other third-party loans to the corporation | No |
 
+The guarantee rule can cost an owner a lot of money. In one case, the owner of several S corporations wanted to deduct their losses. In 1993, his companies had borrowed \$4 million from a bank, and he had signed for the loan with them, guaranteed it, and pledged his stock and a life insurance policy. But the bank never asked him to pay, and he never did. In 2006, a [federal appeals court](https://www.opn.ca6.uscourts.gov/opinions.pdf/06a0278p-06.pdf) ruled that the loan gave him no basis, and it upheld more than \$3 million of tax.
+
 :::caution[S Corporation vs. Partnership Debt]
 
 This is one of the most tested distinctions in REG. A **partner's** share of partnership liabilities increases outside basis. An **S corporation shareholder** gets basis only from his or her own direct loans to the corporation.
@@ -596,6 +696,35 @@ For an S corporation shareholder, only a loan the shareholder makes directly to 
 Two refinements of the guarantee rule come up often. First, a shareholder who actually pays on a guarantee, with his or her own money, gets debt basis for the amount paid. Signing the guarantee creates nothing, but once the shareholder pays the lender, the corporation owes the shareholder, who now stands in the lender's place as its creditor. The part of the loan the shareholder has not paid still adds nothing.
 
 Second, what matters is to whom the corporation owes the money, not where the money came from. If a shareholder borrows from a bank personally and lends the proceeds to the corporation, the corporation's debt runs to the shareholder, so the loan creates debt basis even though a bank supplied the cash. The reverse arrangement, a bank loan to the corporation that the shareholder guarantees, does not. A loan to the corporation from anyone else, such as a relative of the shareholder or another company the shareholder owns, creates no basis for the shareholder either.
+
+```drawing
+# The same bank's money, with two results
+text: Two ways for a bank's money to reach the corporation. When the bank lends to the corporation and the shareholder guarantees the loan, the corporation owes the bank, and there is no debt basis. When the bank lends to the shareholder, who lends the money to the corporation, the corporation owes the shareholder, and the loan is debt basis.
+slide: reg/13.5/owe/4
+svg h=640
+<g><picture name="bank" x="120" y="230" width="220" height="200" /><text x="120" y="282" text-anchor="middle">Bank</text></g>
+<g><picture name="drive-in" x="860" y="230" width="230" height="200" /><text x="860" y="282" text-anchor="middle">Corporation</text></g>
+<road y="140" from="250" to="730" /><text class="ax" x="490" y="200" text-anchor="middle">With a guarantee</text>
+<g><text x="1040" y="120" font-weight="500">It owes the bank</text><text x="1040" y="172">No debt basis</text></g>
+<g><picture name="bank" x="120" y="580" width="220" height="200" /><text x="120" y="632" text-anchor="middle">Bank</text></g>
+<g><picture name="roger" x="490" y="580" width="220" height="210" /><text x="490" y="632" text-anchor="middle">Shareholder</text></g>
+<g><picture name="drive-in" x="860" y="580" width="230" height="200" /><text x="860" y="632" text-anchor="middle">Corporation</text></g>
+<road y="490" from="250" to="370" class="green" />
+<road y="490" from="610" to="730" class="green" />
+<g><text x="1040" y="470" font-weight="500">It owes the shareholder</text><text x="1040" y="522">The loan is debt basis</text></g>
+[phone]
+svg h=880
+<g><picture name="bank" x="130" y="190" width="190" height="170" /><text x="130" y="244" text-anchor="middle">Bank</text></g>
+<g><picture name="drive-in" x="690" y="190" width="200" height="170" /><text x="690" y="244" text-anchor="middle">Corporation</text></g>
+<road y="110" from="240" to="580" /><text class="ax" x="410" y="170" text-anchor="middle">With a guarantee</text>
+<g><text x="0" y="330" font-weight="500">It owes the bank</text><text class="ax" x="0" y="382">No debt basis</text></g>
+<g><picture name="bank" x="100" y="660" width="180" height="170" /><text x="100" y="714" text-anchor="middle">Bank</text></g>
+<g><picture name="roger" x="405" y="660" width="180" height="180" /><text x="405" y="714" text-anchor="middle">Shareholder</text></g>
+<g><picture name="drive-in" x="715" y="660" width="190" height="170" /><text x="715" y="714" text-anchor="middle">Corporation</text></g>
+<road y="580" from="205" to="300" class="green" />
+<road y="580" from="510" to="605" class="green" />
+<g><text x="0" y="800" font-weight="500">It owes the shareholder</text><text class="ax" x="0" y="852">The loan is debt basis</text></g>
+```
 
 > **Example:** Grizzly Inc. owes a bank \$60,000, and Lee, its sole shareholder, guaranteed the loan. When Grizzly misses payments, Lee pays the bank \$25,000 from his savings. His debt basis increases by \$25,000; the \$35,000 that Grizzly still owes the bank adds nothing.
 
@@ -744,6 +873,18 @@ If the corporation repays a shareholder loan whose debt basis was reduced by los
 > - **His debt basis is \$0:** the entire \$6,000 repayment is capital gain.
 > - **If losses had reduced it only to \$5,000:** the gain would be \$6,000 × (\$10,000 ÷ \$15,000) = \$4,000. The other \$2,000 would recover basis, leaving \$5,000 - \$2,000 = \$3,000.
 
+```drawing
+# With $5,000 of debt basis, two thirds of the repayment is gain
+text: Two bars. The $15,000 loan has $5,000 of debt basis and $10,000 that losses used up, two thirds of it. The $6,000 repayment splits the same way: $2,000 is tax free and $4,000 is gain.
+slide: reg/13.5/early/3
+stack max=15000 Marcus's loan: $15,000
+- gray 5000 $5,000 ;; Debt basis
+- (hatch) 10000 $10,000 ;; Used up by losses
+stack max=15000 The repayment: $6,000
+- gray 2000 $2,000 ;; Tax free
+- dark 4000 $4,000 ;; Gain
+```
+
 <MultipleChoice id="MCQ-REG-00798">
 
 Sarah owns 100% of Bear Co., an S corporation. Several years ago she lent Bear \$20,000 in exchange for a written note. Losses passed through in earlier years reduced her stock basis to zero and her basis in the note to \$12,000. In 2027, Bear has no income or loss, and it repays \$5,000 of the note's principal. What amount of gain does Sarah recognize on the repayment, and what is her basis in the note afterward, respectively?
@@ -766,6 +907,8 @@ The gain on repaying a loan with reduced basis is the repayment times (face amou
 ## Compensation issues {/* #compensation-issues */}
 
 A shareholder who works for the S corporation must be paid **reasonable compensation** as W-2 wages before taking distributions. Wages are subject to payroll taxes, while distributions and flow-through income are not, so the IRS watches for owners who pay themselves too little. If it challenges a low salary successfully, it recharacterizes distributions as wages.
+
+Paying some salary is not enough. A CPA in Iowa was the only shareholder and employee of his own S corporation. It received \$203,651 of profit from his accounting firm in 2002 and \$175,470 in 2003, paid him a salary of \$24,000 each year, and paid out what was left after its costs as distributions. The courts found that his work was worth \$91,044 a year and treated the difference, \$67,044 a year, as wages. In 2012, a [federal appeals court](https://ecf.ca8.uscourts.gov/opndir/12/02/111589P.pdf) upheld the result, a judgment of \$23,431 for employment taxes, penalties, and interest.
 
 ## When businesses choose an S corporation {/* #when-businesses-choose-an-s-corporation */}
 

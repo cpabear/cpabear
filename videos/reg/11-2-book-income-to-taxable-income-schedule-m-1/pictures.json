@@ -1,0 +1,6 @@
+{
+  "drum-shop": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a green apron sits at a wooden workbench in a small workshop and stretches a white skin over a round green drum. Three finished drums of different sizes, green, gray, and white, are stacked beside the bench. No sign and no words."},
+  "marching-band": {"shape": "square", "bears": ["brown", "polar", "panda"], "shows": "Three bears in green and white marching band uniforms with tall hats, a brown bear, a polar bear, and a giant panda, march one behind the other in a line, side on. The first plays a trumpet and the other two only wave, with empty hands. No words and no flags."},
+  "drum-lunch": {"shape": "square", "bears": ["panda", "polar"], "shows": "A giant panda in a green apron and a polar bear in a gray suit eat sandwiches at a small round table in a music store, with one green drum and two guitars on stands behind them. No sign and no words."},
+  "cymbals": {"shape": "square", "shows": "Three large shiny golden cymbals of different sizes on thin black stands, in front of a small white workshop with a green roof and one round window, on a tile. No sign and no words."}
+}

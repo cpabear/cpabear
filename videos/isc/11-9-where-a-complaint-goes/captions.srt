@@ -46,558 +46,558 @@ The shift supervisor.
 So who would you tell?
 
 12
-00:00:24,852 --> 00:00:28,112
+00:00:26,282 --> 00:00:29,542
 In this video, we'll follow three
 people who report a problem at Bear,
 
 13
-00:00:28,112 --> 00:00:30,578
+00:00:29,542 --> 00:00:32,008
 and find out if anybody's
 there to hear them.
 
 14
-00:00:31,278 --> 00:00:32,394
+00:00:33,558 --> 00:00:34,674
 Here are all three.
 
 15
-00:00:32,394 --> 00:00:34,454
+00:00:34,674 --> 00:00:36,734
 A client says that the portal's down.
 
 16
-00:00:34,634 --> 00:00:37,954
+00:00:36,914 --> 00:00:40,234
 That goes to the service line, the
 service line calls operations,
 
 17
-00:00:37,954 --> 00:00:39,794
+00:00:40,234 --> 00:00:42,074
 and by lunchtime, it's back.
 
 18
-00:00:40,034 --> 00:00:42,794
+00:00:42,314 --> 00:00:45,074
 Then there's a clerk on the day
 shift, who sees something odd.
 
 19
-00:00:42,934 --> 00:00:45,354
+00:00:45,214 --> 00:00:47,634
 Somebody who left in
 May has just signed in.
 
 20
-00:00:45,494 --> 00:00:49,174
+00:00:47,774 --> 00:00:51,454
 The clerk tells the supervisor, the
 supervisor tells the security team,
 
 21
-00:00:49,174 --> 00:00:51,514
+00:00:51,454 --> 00:00:53,794
 and that login's gone in ten minutes.
 
 22
-00:00:51,614 --> 00:00:52,934
+00:00:53,894 --> 00:00:55,214
 That's how it should work.
 
 23
-00:00:53,094 --> 00:00:54,614
+00:00:55,374 --> 00:00:56,894
 And then there's our night clerk.
 
 24
-00:00:54,614 --> 00:00:57,734
+00:00:56,894 --> 00:01:00,014
 Same poster, same rule:
 tell your supervisor.
 
 25
-00:00:57,734 --> 00:00:58,974
+00:01:00,014 --> 00:01:01,254
 And it stops there.
 
 26
-00:00:58,974 --> 00:01:00,597
+00:01:01,254 --> 00:01:02,877
 Nobody would write that report down,
 
 27
-00:01:00,597 --> 00:01:03,234
+00:01:02,877 --> 00:01:05,514
 because it's about the
 person who writes them down.
 
 28
-00:01:04,090 --> 00:01:06,070
+00:01:07,128 --> 00:01:09,108
 So Bear needs a second way.
 
 29
-00:01:06,070 --> 00:01:09,499
+00:01:09,108 --> 00:01:12,537
 The points of focus in the trust
 services criteria call it a separate
 
 30
-00:01:09,499 --> 00:01:13,230
+00:01:12,537 --> 00:01:16,268
 communication line, and you use it
 when the normal way doesn't work.
 
 31
-00:01:13,470 --> 00:01:16,230
+00:01:16,508 --> 00:01:19,268
 Bear pays an outside
 company to run a hotline.
 
 32
-00:01:16,330 --> 00:01:19,230
+00:01:19,368 --> 00:01:22,268
 The clerk can call it, and
 doesn't have to give a name.
 
 33
-00:01:19,410 --> 00:01:21,672
+00:01:22,448 --> 00:01:24,710
 And the hotline sends
 every report straight to
 
 34
-00:01:21,672 --> 00:01:23,710
+00:01:24,710 --> 00:01:26,748
 the chair of the audit committee.
 
 35
-00:01:23,710 --> 00:01:25,490
+00:01:26,748 --> 00:01:28,528
 Look at who isn't on that path.
 
 36
-00:01:25,490 --> 00:01:29,030
+00:01:28,528 --> 00:01:32,068
 The supervisor isn't, and neither
 is the supervisor's manager.
 
 37
-00:01:29,030 --> 00:01:30,390
+00:01:32,068 --> 00:01:33,428
 That's the whole idea.
 
 38
-00:01:30,390 --> 00:01:33,446
+00:01:33,428 --> 00:01:36,484
 If the report has to go through
 the person that it's about,
 
 39
-00:01:33,446 --> 00:01:36,850
+00:01:36,484 --> 00:01:39,888
 or through somebody who reports
 to them, it isn't separate.
 
 40
-00:01:37,782 --> 00:01:41,742
+00:01:41,520 --> 00:01:45,480
 Say that Bear didn't have a hotline
 yet, and three people had ideas.
 
 41
-00:01:41,882 --> 00:01:45,322
+00:01:45,620 --> 00:01:49,060
 One wants a new category in the
 ticket system, called Concerns.
 
 42
-00:01:45,502 --> 00:01:47,939
+00:01:49,240 --> 00:01:51,677
 One wants the supervisors
 to send every report
 
 43
-00:01:47,939 --> 00:01:50,102
+00:01:51,677 --> 00:01:53,840
 up to a vice president, each week.
 
 44
-00:01:50,262 --> 00:01:53,404
+00:01:54,000 --> 00:01:57,142
 And one wants a web form that goes
 to the chief compliance officer,
 
 45
-00:01:53,404 --> 00:01:54,682
+00:01:57,142 --> 00:01:58,420
 with no name on it.
 
 46
-00:01:54,782 --> 00:01:56,342
+00:01:58,520 --> 00:02:00,080
 Which one helps the night clerk?
 
 47
-00:01:56,542 --> 00:01:58,522
+00:02:00,280 --> 00:02:02,260
 Stop the video here, and work it out.
 
 48
-00:02:06,241 --> 00:02:07,561
+00:02:09,979 --> 00:02:11,299
 Who fills in the tickets?
 
 49
-00:02:07,561 --> 00:02:08,881
+00:02:11,299 --> 00:02:12,619
 The supervisor does.
 
 50
-00:02:08,881 --> 00:02:11,421
+00:02:12,619 --> 00:02:15,159
 And who decides what goes
 up to the vice president?
 
 51
-00:02:11,421 --> 00:02:12,961
+00:02:15,159 --> 00:02:16,699
 The supervisor, again.
 
 52
-00:02:12,961 --> 00:02:15,121
+00:02:16,699 --> 00:02:18,859
 The form is the only one that goes round.
 
 53
-00:02:15,121 --> 00:02:16,581
+00:02:18,859 --> 00:02:20,319
 It doesn't have to be a phone.
 
 54
-00:02:16,581 --> 00:02:19,061
+00:02:20,319 --> 00:02:22,799
 It has to reach somebody
 outside that chain.
 
 55
-00:02:19,952 --> 00:02:22,135
+00:02:24,439 --> 00:02:26,622
 Bear can have the best
 hotline in the world,
 
 56
-00:02:22,135 --> 00:02:24,852
+00:02:26,622 --> 00:02:29,339
 and it's worth nothing if the
 clerk's never heard of it.
 
 57
-00:02:24,852 --> 00:02:26,172
+00:02:29,339 --> 00:02:30,659
 So Bear has to tell people.
 
 58
-00:02:26,172 --> 00:02:28,232
+00:02:30,659 --> 00:02:32,719
 For its own staff, it's in the handbook.
 
 59
-00:02:28,392 --> 00:02:29,932
+00:02:32,879 --> 00:02:34,419
 Start with your supervisor.
 
 60
-00:02:29,932 --> 00:02:31,712
+00:02:34,419 --> 00:02:36,199
 If you can't, here's the hotline.
 
 61
-00:02:31,712 --> 00:02:34,892
+00:02:36,199 --> 00:02:39,379
 You don't have to give your name, and
 nobody may punish you for calling.
 
 62
-00:02:34,892 --> 00:02:38,032
+00:02:39,379 --> 00:02:42,519
 That's CC2.2, internal communication.
 
 63
-00:02:38,032 --> 00:02:39,932
+00:02:42,519 --> 00:02:44,419
 Clients never see that handbook.
 
 64
-00:02:39,932 --> 00:02:42,572
+00:02:44,419 --> 00:02:47,059
 They need a page of their own,
 for when the portal's down,
 
 65
-00:02:42,572 --> 00:02:44,512
+00:02:47,059 --> 00:02:48,999
 for when they think that
 their data got out,
 
 66
-00:02:44,512 --> 00:02:46,152
+00:02:48,999 --> 00:02:50,639
 and for when nobody's listening.
 
 67
-00:02:46,152 --> 00:02:49,392
+00:02:50,639 --> 00:02:53,879
 That's CC2.3, external communication.
 
 68
-00:02:49,392 --> 00:02:51,712
+00:02:53,879 --> 00:02:56,199
 On the exam, look at who's being told.
 
 69
-00:02:52,604 --> 00:02:54,104
+00:02:57,793 --> 00:02:59,293
 Now you're the service auditor.
 
 70
-00:02:54,104 --> 00:02:55,544
+00:02:59,293 --> 00:03:00,733
 How do you test all this?
 
 71
-00:02:55,544 --> 00:02:56,944
+00:03:00,733 --> 00:03:02,133
 You read what people were given.
 
 72
-00:02:56,944 --> 00:02:58,424
+00:03:02,133 --> 00:03:03,613
 That shows that they were told.
 
 73
-00:02:58,424 --> 00:03:01,864
+00:03:03,613 --> 00:03:07,053
 You ask who gets the reports,
 and you watch them take one.
 
 74
-00:03:01,964 --> 00:03:04,844
+00:03:07,153 --> 00:03:10,033
 You pick some reports, and
 follow each one to the end.
 
 75
-00:03:04,844 --> 00:03:07,624
+00:03:10,033 --> 00:03:12,813
 Did it get to the right person,
 and did the thing get fixed?
 
 76
-00:03:07,624 --> 00:03:09,204
+00:03:12,813 --> 00:03:14,453
 And you read the hotline's log.
 
 77
-00:03:09,204 --> 00:03:10,704
+00:03:16,063 --> 00:03:17,563
 Here's Bear's, for June.
 
 78
-00:03:10,704 --> 00:03:12,844
+00:03:17,563 --> 00:03:19,703
 At 2:40 in the morning, somebody calls.
 
 79
-00:03:12,844 --> 00:03:15,484
+00:03:19,703 --> 00:03:22,343
 By nine, the chair of the
 audit committee has it.
 
 80
-00:03:15,484 --> 00:03:18,964
+00:03:22,343 --> 00:03:25,823
 A week later, internal audit finds
 nine more nights like that one.
 
 81
-00:03:18,964 --> 00:03:21,323
+00:03:25,823 --> 00:03:28,182
 And by the end of June,
 there's a new supervisor,
 
 82
-00:03:21,323 --> 00:03:23,004
+00:03:28,182 --> 00:03:29,863
 and it takes two signatures.
 
 83
-00:03:23,004 --> 00:03:25,224
+00:03:29,863 --> 00:03:32,083
 So that time, at least, the line worked.
 
 84
-00:03:26,140 --> 00:03:29,880
+00:03:33,693 --> 00:03:37,433
 But go back to the first one, the client
 who couldn't get into the portal.
 
 85
-00:03:29,880 --> 00:03:31,160
+00:03:37,433 --> 00:03:38,713
 That looked fine, too.
 
 86
-00:03:31,160 --> 00:03:32,560
+00:03:38,713 --> 00:03:40,113
 Operations fixed it.
 
 87
-00:03:32,560 --> 00:03:35,200
+00:03:40,113 --> 00:03:42,753
 So you look for it in Bear's incident log.
 
 88
-00:03:35,200 --> 00:03:36,300
+00:03:42,753 --> 00:03:43,853
 And there's nothing.
 
 89
-00:03:36,420 --> 00:03:39,400
+00:03:43,973 --> 00:03:46,953
 Then you look at what Bear paid
 back to its clients this year.
 
 90
-00:03:39,520 --> 00:03:42,460
+00:03:47,073 --> 00:03:50,013
 Three hundred of them got
 a credit for August 14.
 
 91
-00:03:42,560 --> 00:03:45,480
+00:03:50,113 --> 00:03:53,033
 The service line heard about
 it, and operations fixed it,
 
 92
-00:03:45,480 --> 00:03:48,120
+00:03:53,033 --> 00:03:55,673
 and nobody told the
 person who keeps the log.
 
 93
-00:03:48,120 --> 00:03:50,013
+00:03:55,673 --> 00:03:57,566
 That's a problem for the description,
 
 94
-00:03:50,013 --> 00:03:54,000
+00:03:57,566 --> 00:04:01,553
 because management wrote its draft
 from that log, and from nothing else.
 
 95
-00:03:54,140 --> 00:03:57,460
+00:04:01,693 --> 00:04:05,013
 If the outage was a significant
 failure to keep Bear's promise,
 
 96
-00:03:57,460 --> 00:04:00,040
+00:04:05,013 --> 00:04:07,593
 DC4 says that it has to be in there.
 
 97
-00:04:00,040 --> 00:04:02,460
+00:04:07,593 --> 00:04:10,013
 So a complaint has two places to go.
 
 98
-00:04:02,460 --> 00:04:05,440
+00:04:10,013 --> 00:04:12,993
 Somebody has to fix it, and
 somebody has to write it down.
 
 99
-00:04:06,310 --> 00:04:08,370
+00:04:14,623 --> 00:04:16,683
 So how should Bear have
 written that draft?
 
 100
-00:04:08,510 --> 00:04:10,030
+00:04:16,823 --> 00:04:18,343
 It goes to the people who know.
 
 101
-00:04:10,030 --> 00:04:13,310
+00:04:18,343 --> 00:04:21,623
 For the promises, that's the
 contracts, and the lawyers.
 
 102
-00:04:13,310 --> 00:04:16,060
+00:04:21,623 --> 00:04:24,373
 For the incidents, it's the
 log and the security team,
 
 103
-00:04:16,060 --> 00:04:18,360
+00:04:24,373 --> 00:04:26,673
 but this year has shown
 Bear that the service
 
 104
-00:04:18,360 --> 00:04:20,670
+00:04:26,673 --> 00:04:28,983
 line and billing know some things, too.
 
 105
-00:04:20,670 --> 00:04:22,990
+00:04:28,983 --> 00:04:31,303
 The changes are in the change records.
 
 106
-00:04:22,990 --> 00:04:26,490
+00:04:31,303 --> 00:04:34,803
 And if you want to know how a control
 works, ask the person who does it.
 
 107
-00:04:26,610 --> 00:04:29,208
+00:04:34,923 --> 00:04:37,521
 Then somebody who didn't
 write the draft reads it,
 
 108
-00:04:29,208 --> 00:04:30,850
+00:04:37,521 --> 00:04:39,163
 before management signs.
 
 109
-00:04:30,850 --> 00:04:33,614
+00:04:39,163 --> 00:04:41,927
 And be careful if a draft
 looks just like last year's,
 
 110
-00:04:33,614 --> 00:04:35,090
+00:04:41,927 --> 00:04:43,403
 with new dates on it.
 
 111
-00:04:35,090 --> 00:04:37,490
+00:04:43,403 --> 00:04:45,803
 Whatever's new this
 year is what's missing.
 
 112
-00:04:38,251 --> 00:04:39,393
+00:04:47,353 --> 00:04:48,495
 We're back at Polar.
 
 113
-00:04:39,393 --> 00:04:42,353
+00:04:48,495 --> 00:04:51,455
 All four choices are good
 things for an auditor to do.
 
 114
-00:04:42,353 --> 00:04:45,273
+00:04:51,455 --> 00:04:54,375
 The question asks about
 customers, and what they're told.
 
 115
-00:04:45,393 --> 00:04:47,473
+00:04:54,495 --> 00:04:56,575
 Stop the video here, and work it out.
 
 116
-00:04:56,304 --> 00:04:57,499
+00:05:05,406 --> 00:05:06,601
 Who's being told?
 
 117
-00:04:57,499 --> 00:05:01,219
+00:05:06,601 --> 00:05:10,321
 Customers, so it's
 external, and that's CC2.3.
 
 118
-00:05:01,219 --> 00:05:02,879
+00:05:10,321 --> 00:05:11,981
 And what do you want to know about them?
 
 119
-00:05:02,879 --> 00:05:04,799
+00:05:11,981 --> 00:05:13,901
 How they find out where to report.
 
 120
-00:05:04,999 --> 00:05:09,479
+00:05:14,101 --> 00:05:18,581
 The handbook tells people how to report,
 but only the 240 who work there.
 
 121
-00:05:09,639 --> 00:05:11,739
+00:05:18,741 --> 00:05:20,841
 Following tickets to the end is about what
 
 122
-00:05:11,739 --> 00:05:13,839
+00:05:20,841 --> 00:05:22,941
 happens after somebody's reported.
 
 123
-00:05:13,839 --> 00:05:16,639
+00:05:22,941 --> 00:05:25,741
 It's a good test, and it
 answers another question.
 
 124
-00:05:16,819 --> 00:05:20,419
+00:05:25,921 --> 00:05:29,521
 Watching the security team shows
 you how Polar handles an alert.
 
 125
-00:05:20,519 --> 00:05:22,439
+00:05:29,621 --> 00:05:31,541
 So where would a customer look?
 
 126
-00:05:22,639 --> 00:05:25,599
+00:05:31,741 --> 00:05:34,701
 In the contract, and on
 the support website.
 
 127
-00:05:25,599 --> 00:05:26,679
+00:05:34,701 --> 00:05:35,781
 That's what you read.
 
 128
-00:05:27,719 --> 00:05:30,676
+00:05:37,471 --> 00:05:40,428
 So for every complaint, ask
 who hears it, who fixes it,
 
 129
-00:05:30,676 --> 00:05:34,759
+00:05:40,428 --> 00:05:44,511
 who writes it down, and which way
 it goes if the boss is the problem.
 
 130
-00:05:34,759 --> 00:05:38,959
+00:05:44,511 --> 00:05:48,711
 The full chapter is free on
 cpabear.com, with practice questions.
 
 131
-00:05:38,959 --> 00:05:39,879
+00:05:48,711 --> 00:05:49,631
 That's the planning.
 
 132
-00:05:39,879 --> 00:05:43,119
+00:05:49,631 --> 00:05:52,871
 In the next video, we'll start
 testing Polar's controls.
 
 133
-00:05:43,119 --> 00:05:44,565
+00:05:52,871 --> 00:05:54,318
 Four things have gone wrong,
 
 134
-00:05:44,565 --> 00:05:47,359
+00:05:54,318 --> 00:05:57,111
 and we'll sort the bad
 design from the bad days.
 
 135
-00:05:47,359 --> 00:05:48,239
+00:05:57,111 --> 00:05:57,991
 See you there.

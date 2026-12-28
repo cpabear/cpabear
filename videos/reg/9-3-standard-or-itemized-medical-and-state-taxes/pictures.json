@@ -1,0 +1,4 @@
+{
+  "elsa-family": {"shape": "square", "heads": [[0.27, 0.04], [0.73, 0.04]], "bears": ["polar", "brown"], "young": true, "shows": "A happy family of bears. In the middle, a small young polar bear cub sits in a light gray wheelchair, with one leg in a plain white plaster cast that points forward. At the left stands a grown polar bear in a green knitted sweater, and at the right stands a grown brown bear in a charcoal cardigan. Each rests a paw on the wheelchair."},
+  "ramp": {"shape": "wide", "shows": "A light wooden ramp with a simple handrail leads up to the green front door of a small white house. A small gray wheelchair stands at the foot of the ramp."}
+}

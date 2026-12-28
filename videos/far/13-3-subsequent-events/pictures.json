@@ -1,0 +1,5 @@
+{
+  "quiet-shop": {"shape": "square", "bears": ["polar"], "heads": [[0.5, 0.2]], "shows": "Inside a small wooden ski shop with a counter: a polar bear in a green sweater stands behind the counter, holds a long white paper bill with plain gray lines, and looks worried. The rack behind the counter is almost empty, with only one pair of green skis left on it. Two small silver coins lie on the counter. Nothing is directly above the bear's head. No words, no signs, and no numbers."},
+  "last-skis": {"shape": "square", "shows": "A plain wooden bin on a snowy tile with five pairs of green and gray skis standing in it at slightly different angles, each with a small blank white price tag on a string. No bears, no words, and no numbers."},
+  "send-reports": {"shape": "square", "bears": ["brown"], "heads": [[0.4, 0.12]], "shows": "A brown bear in a green cardigan stands at a wooden table and slips one white report with a green cover into a large white envelope. A neat stack of the same reports lies at its left, and a gray tray with three closed white envelopes stands at its right. The covers are plain. Nothing is above or behind the bear's head. No words."}
+}

@@ -27,6 +27,19 @@ The boards work together through the **National Association of State Boards of A
 
 The key contrast is with the **AICPA**. The AICPA is a voluntary professional association, and its Code of Professional Conduct binds only its members. A state board's authority comes from statute and reaches every licensee in the state, whether or not that person belongs to the AICPA.
 
+```drawing
+# A board's rules reach every CPA it licenses
+text: A state board of accountancy is a government agency, and its rules bind every CPA it licenses. The AICPA is an association that a CPA chooses to join, and its Code binds only its members.
+slide: reg/1.4/jobs/3
+buckets h=200
+- ![statehouse] A state board
+  - A government agency
+  - Binds __every licensee__
+- ![shareholders] The AICPA
+  - An association you choose to join
+  - Binds __only its members__
+```
+
 <MultipleChoice id="MCQ-REG-00030">
 
 Kai is a CPA licensed in State X who has never joined the AICPA. The State X board of accountancy adopts a rule requiring every licensee to complete 4 hours of ethics CPE in each reporting period. State X's accountancy law is based on the Uniform Accountancy Act. Kai argues that the new rule does not apply to him. Which of the following is correct?
@@ -90,6 +103,8 @@ To keep a license active, a CPA must complete **CPE**. Requirements vary by boar
 
 A CPA who does not meet the CPE requirement can face nonrenewal or suspension of the license.
 
+Cheating on this work is a serious matter, too. From 2017 to 2021, 49 of EY's audit professionals sent or received answer keys to the ethics exams that CPAs take for a license in most states, and hundreds more cheated on courses for their continuing education. In June 2022, EY admitted the facts and agreed to pay \$100 million, at that time the [largest penalty the SEC had ever imposed on an audit firm](https://www.sec.gov/news/press-release/2022-114). The SEC could fine the firm, but only a state board can take away a CPA's license.
+
 <MultipleChoice id="MCQ-REG-00032">
 
 Casey is a CPA licensed in State X. She prepares tax returns and performs no attest work. Her board requires 80 hours of CPE every two years, including an ethics component and, for CPAs who perform attest work, a minimum number of hours in accounting and auditing. At the end of the period, Casey has completed 80 hours of tax courses from sponsors registered with NASBA and no ethics course. Which of the following is correct about whether Casey has met her board's CPE requirement?
@@ -117,6 +132,16 @@ Boards license firms as well as individuals. Under the UAA approach, a firm need
 The board also makes **peer review** a condition of renewing the permit of a firm that performs attest or compilation services. Most boards rely on the AICPA's peer review program, under which a firm is reviewed **once every three years**. The AICPA sets the program's standards and oversees it, and for most firms a state CPA society administers the reviews. A firm that performs audits, or examinations under the attestation standards, has a **system review**, which evaluates the firm's whole system for managing the quality of its work. A firm whose highest level of service is reviews or compilations has an **engagement review**, which looks at a sample of its engagements. A firm that only prepares tax returns and provides consulting needs no peer review.
 
 > **Example:** Grizzly CPAs has ten owners with equal interests: seven licensed CPAs and three tax specialists who are not CPAs but work in the firm full-time. It meets the ownership rules. Because it performs audits, its peer review every three years is a system review.
+
+```drawing
+# CPAs have to own more than half
+text: A bar of the ownership of Grizzly CPAs. Seven CPAs own 70%, which is past the line at half. Three tax specialists who work in the firm own the other 30%.
+slide: reg/1.4/firm/2
+stack max=100 Grizzly CPAs
+- green 70 70% ;; Seven licensed CPAs
+- gray 30 30% ;; Three tax specialists, who all work in the firm
+- (mark) 50 Half
+```
 
 <MultipleChoice id="MCQ-REG-00033">
 
@@ -230,6 +255,27 @@ A board of accountancy may discipline a licensee for, among other things, dishon
 
 Discipline usually begins with a **complaint** from a client, another CPA, a government agency, or the board's own review. The board investigates, and if it finds grounds, the licensee receives notice and an opportunity for a **hearing**. A licensee who disagrees with the board's final decision can generally ask a court to review it.
 
+```drawing
+# From a complaint to the board's decision
+text: The five steps of board discipline in order: a complaint, an investigation, notice to the licensee, the chance for a hearing, and the board's decision, which a court can review.
+slide: reg/1.4/trouble/3
+svg h=440
+<trail y="268" stops="s1 150, s2 520, s3 890, s4 1260, s5 1630" />
+<g><picture name="letter" x="150" y="220" width="210" height="190" /><text x="150" y="350" text-anchor="middle">Complaint</text></g>
+<g><picture name="magnifier" x="520" y="220" width="210" height="190" /><text x="520" y="350" text-anchor="middle">Investigation</text></g>
+<g><picture name="envelope" x="890" y="220" width="210" height="190" /><text x="890" y="350" text-anchor="middle">Notice</text></g>
+<g><picture name="hearing" x="1260" y="220" width="250" height="200" /><text x="1260" y="350" text-anchor="middle">Hearing</text></g>
+<g><picture name="gavel" x="1630" y="220" width="210" height="190" /><text x="1630" y="350" text-anchor="middle">Decision</text></g>
+<g><text class="ax" x="1630" y="402" text-anchor="middle">A court can</text><text class="ax" x="1630" y="446" text-anchor="middle">review it</text></g>
+[phone]
+list numbers
+- Complaint
+- Investigation
+- Notice
+- Hearing
+- Decision, which a court can review
+```
+
 ### Sanctions {/* #sanctions */}
 
 | Sanction | Effect |
@@ -243,6 +289,8 @@ Discipline usually begins with a **complaint** from a client, another CPA, a gov
 > **Example:** A CPA issues an unmodified audit opinion for Kodiak Inc. without performing adequate audit procedures. After an investigation and hearing, the state board suspends her license for two years and requires 80 hours of auditing CPE before reinstatement.
 
 Only the board that issued a license can suspend or revoke it. The AICPA can expel a member, but expulsion does not affect the license, although it may lead the board to open its own investigation.
+
+A firm can lose its license in the same way. Arthur Andersen was the auditor of Enron, and in August 2002 the Texas board [revoked the firm's license](https://www.tsbpa.texas.gov/news/texas-board-seeks-disciplinary-action-against-seven-accountants-involved-in-enron-case/) in Texas. It also [fined the firm \$1,000](https://www.accountingtoday.com/news/texas-board-yanks-andersens-license), the most the law allowed at the time. Next to the loss of the license, the fine hardly mattered.
 
 <MultipleChoice id="MCQ-REG-00038">
 
@@ -268,6 +316,16 @@ A CPA license is granted under state law by a board of accountancy, and only tha
 **Mobility**, also called the **practice privilege**, lets a CPA licensed in one state serve clients in another state without getting a second license. Under the UAA approach most states follow, a CPA who holds a license in good standing can practice across state lines without notice or fees, as long as the CPA's qualifications meet the model's standards. The 2025 model legislation that added the newer licensure pathway also moves mobility to an **individual-based** test, so the privilege depends on the individual CPA's qualifications. A safe harbor keeps the privilege for CPAs who were licensed by December 31, 2024 under different education, experience, or exam requirements.
 
 The privilege comes with a condition: by practicing in a state, the CPA **consents to the jurisdiction** of that state's board. The CPA therefore answers to both the home state board and the board of any state where the CPA practices. A firm that performs attest work in another state needs a permit from that state as well, unless it qualifies for [firm mobility](#firm-permits).
+
+```drawing
+# A second state brings a second board
+text: A CPA licensed in State A has a client in State B. State A's board can take the CPA's license. State B's board can take the right to practice there.
+slide: reg/1.4/cross/2
+tree
+- Licensed in State A, // practicing in State B
+  - State A's board ;; Can take the license
+  - State B's board ;; Can take the right to practice in State B
+```
 
 <MultipleChoice id="MCQ-REG-00039">
 

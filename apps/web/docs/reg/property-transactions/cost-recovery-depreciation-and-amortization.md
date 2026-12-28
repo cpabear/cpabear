@@ -34,6 +34,8 @@ Land is never depreciable.
 
 > **Example:** Polar Co. buys office furniture for \$70,000 and a warehouse for \$500,000. The furniture is 7-year property, and the warehouse is 39-year property.
 
+The class comes from the law, not from how long the taxpayer expects an asset to last. Financial statements work the other way. On January 1, 2024, Amazon decided that its servers would last six years rather than five, which cut its depreciation for 2024 by \$3.2 billion. A year later, it went back to five years for some of them, because technology was moving faster, and that added \$1.4 billion to its depreciation for 2025. Those are the numbers in its financial statements, from its [2024](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm) and [2025](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm) annual reports. For tax, a computer is 5-year property whatever its owner expects.
+
 <MultipleChoice id="MCQ-REG-00314">
 
 Panda Industries buys a strip shopping center that it will lease to retail tenants. The price is allocated \$400,000 to the land, \$1,500,000 to the store building, and \$200,000 to the paved parking lot, curbs, and sidewalks. Panda also buys \$30,000 of new furniture for its leasing office. What recovery periods apply to the store building and to the parking lot, curbs, and sidewalks, respectively?
@@ -58,6 +60,20 @@ Many buildings mix homes and businesses, such as a building with shops on the gr
 A building is **residential rental property**, depreciated over 27.5 years, only if **80% or more** of its gross rental income for the year is rent from **dwelling units**: houses or apartments that provide living accommodations. Otherwise the entire building is nonresidential real property, depreciated over 39 years. The test looks at rent, not floor space. If the owner lives in part of the building, the fair rental value of that part counts as rent from a dwelling unit. A unit in a hotel, motel, or similar establishment is not a dwelling unit if more than half of its units are rented on a transient basis, so a motel is 39-year property even though people sleep there.
 
 > **Example:** Grizzly Inc. owns a building with three floors of apartments above a ground-floor restaurant. For 2026, the apartments bring in \$170,000 of rent and the restaurant \$30,000. Rent from dwelling units is \$170,000 ÷ \$200,000 = 85% of the total, so the entire building, restaurant space included, is 27.5-year residential rental property. Had the restaurant paid \$50,000, the apartments' share would have been \$170,000 ÷ \$220,000, about 77%, and the whole building would be 39-year property.
+
+```drawing
+# A little more rent downstairs changes the whole building
+text: Two bars of a year's rent. When the restaurant pays $30,000, the apartments' $170,000 passes the 80% mark, at 85%, so the building is 27.5-year property. When it pays $50,000, the apartments' $170,000 falls short of the mark, at about 77%, so the building is 39-year property.
+slide: reg/7.1/mixed/2
+stack max=220000 85%: 27.5 years
+- green 170000 $170,000 ;; Apartments
+- gray 30000 $30,000 ;; Restaurant
+- (mark) 160000 80%
+stack max=220000 About 77%: 39 years
+- green 170000 $170,000 ;; Apartments
+- gray 50000 $50,000 ;; Restaurant
+- (mark) 176000 80%
+```
 
 <MultipleChoice id="MCQ-REG-00315">
 
@@ -207,6 +223,29 @@ The default for every asset except 27.5- and 39-year real property, which uses t
 
 The mid-quarter convention replaces the half-year convention for **all** property placed in service during the year, other than 27.5- and 39-year real property, if **more than 40%** of the year's depreciable basis in that property was placed in service in the **last quarter**. Each asset is then treated as placed in service at the midpoint of its quarter, so an asset placed in service in the first quarter gets 10.5 months of depreciation, and one placed in service in the fourth quarter gets only 1.5 months. Cost expensed under Section 179 comes off before the 40% test, but cost deducted as bonus depreciation stays in it.
 
+```drawing
+# Each asset starts in the middle of its quarter
+text: Two bars across the four quarters of a year. An asset placed in service in the first quarter is depreciated from the middle of February, for 10.5 months. One placed in service in the last quarter is depreciated from the middle of November, for 1.5 months.
+slide: reg/7.1/quarter
+svg h=475
+<g><text class="ax" x="672" y="36" text-anchor="middle">Jan to Mar</text><text class="ax" x="988" y="36" text-anchor="middle">Apr to Jun</text><text class="ax" x="1312" y="36" text-anchor="middle">Jul to Sep</text><text class="ax" x="1638" y="36" text-anchor="middle">Oct to Dec</text></g>
+<g><text x="0" y="126" font-weight="500">First-quarter asset</text></g>
+<bar x="510" y="86" width="143" class="hatch" /><bar x="671" y="86" width="1129" class="green" />
+<g><text x="671" y="222">10.5 months, from mid-February</text></g>
+<g><text x="0" y="356" font-weight="500">Last-quarter asset</text></g>
+<bar x="510" y="316" width="1110" class="hatch" /><bar x="1639" y="316" width="161" class="green" />
+<g><text x="1800" y="452" text-anchor="end">1.5 months, from mid-November</text></g>
+[phone]
+svg w=820 h=610
+<g><text class="ax" x="102" y="36" text-anchor="middle">Jan-Mar</text><text class="ax" x="307" y="36" text-anchor="middle">Apr-Jun</text><text class="ax" x="512" y="36" text-anchor="middle">Jul-Sep</text><text class="ax" x="717" y="36" text-anchor="middle">Oct-Dec</text></g>
+<g><text x="0" y="120" font-weight="500">First-quarter asset</text></g>
+<bar x="0" y="146" width="90" class="hatch" /><bar x="108" y="146" width="712" class="green" />
+<g><text x="108" y="278">10.5 months, from mid-February</text></g>
+<g><text x="0" y="400" font-weight="500">Last-quarter asset</text></g>
+<bar x="0" y="426" width="694" class="hatch" /><bar x="712" y="426" width="108" class="green" />
+<g><text x="820" y="560" text-anchor="end">1.5 months, from mid-November</text></g>
+```
+
 > **Example:** Kodiak Inc. places \$30,000 of equipment in service in March and \$50,000 in November. Because \$50,000 ÷ \$80,000 = 62.5% of the year's basis was placed in service in the fourth quarter, more than 40%, the mid-quarter convention applies to **both** purchases.
 >
 > If Kodiak elects out of bonus depreciation and the equipment is 7-year property (a 200% declining balance rate of 2 ÷ 7), the March purchase gets 10.5 months and the November purchase 1.5 months: \$30,000 × 2/7 × 10.5/12 = \$7,500, plus \$50,000 × 2/7 × 1.5/12 = \$1,786, for a total of **\$9,286**. The half-year convention would have allowed \$80,000 × 2/7 × 6/12 = \$11,429.
@@ -242,6 +281,16 @@ Real property (27.5-year and 39-year) uses the **mid-month** convention: the pro
 
 > **Example:** Panda Industries places a commercial building in service on March 8. Under the mid-month convention, depreciation begins in mid-March, so the first year includes 9.5 months (half of March plus April through December). If the building cost \$390,000 (not counting the land), a full year's depreciation is \$390,000 ÷ 39 = \$10,000, and the first year's is \$10,000 × 9.5/12 = **\$7,917**.
 
+```drawing
+# March 8 counts as the middle of March
+text: A timeline of the building's first year. The building is placed in service on March 8 and counts as placed in service in the middle of March, so the first year has 9.5 months of depreciation.
+slide: reg/7.1/month/2
+timeline 0..12 pad=0
+- 2.5 Mid-March ;; Any day in March
+- span green 2.5..12 9.5 months
+- year gray 0..12 First year
+```
+
 <MultipleChoice id="MCQ-REG-00321">
 
 On August 20, 2026, Panda Industries buys an office building for \$1,170,000 and places it in service the same day. An appraisal allocates \$195,000 of the price to the land. Panda also spends \$12,000 that month on new office furniture for the building. Computing depreciation directly rather than from the IRS percentage tables, what is Panda's 2026 depreciation deduction for the building?
@@ -268,6 +317,22 @@ An office building is 39-year nonresidential real property, depreciated straight
 **Bonus depreciation** (§168(k)), also called the special depreciation allowance, lets a business deduct a percentage of an eligible asset's cost in the year it is placed in service, before regular MACRS depreciation. OBBBA restored a **permanent 100%** rate for property **acquired after January 19, 2025**. Property counts as acquired before that date if a written binding contract for it was entered into before January 20, 2025.
 
 Property acquired **before** January 20, 2025 stays on the old phase-down schedule: 40% if placed in service in 2025, 20% in 2026, and nothing after that. For the first tax year ending after January 19, 2025, a taxpayer may also elect a reduced 40% rate on property acquired after January 19, 2025.
+
+Say that Grizzly Inc. signed a binding contract for a harvester in December 2024, and the harvester arrived and went to work in June 2026. It counts as acquired in December 2024, so its rate is 20%, the old schedule's rate for 2026, and not 100%.
+
+```drawing
+# The contract sets the schedule, and the first use sets the rate
+text: A timeline from July 2024 to December 2026. Contracts signed before January 20, 2025, stay on the old schedule, and later ones get 100%. Grizzly Inc. signs in December 2024, on the old schedule. The harvester goes to work in June 2026, when the old schedule's rate is 20%.
+slide: reg/7.2/date/2
+timeline 0..30 pad=0
+- span gray 0..6.6 Old schedule
+- span green 6.6..30 100% if acquired after January 19, 2025
+- 5.4 w=330 December 2024 ;; Signs the contract
+- 23.4 w=330 June 2026 ;; At work: 20%
+- year gray 0..6 2024
+- year gray 6..18 2025
+- year gray 18..30 2026
+```
 
 Bonus depreciation applies automatically. A taxpayer that does not want it must **elect out** for an entire class of property for the year (for example, all 5-year property).
 
@@ -298,6 +363,8 @@ Property is treated as acquired before January 20, 2025, if a written binding co
 Buildings themselves (27.5-year and 39-year property) are not eligible. OBBBA added a separate, elective 100% allowance for **qualified production property**: the part of a new nonresidential building used as an integral part of manufacturing, production, or refining, if construction begins after January 19, 2025 and before 2029 and the building is placed in service before 2031. Offices and other non-production space in the building do not qualify, and the deduction is recaptured if the use changes within 10 years. Qualified production property is also treated as §1245 property, so on a sale the deduction is recaptured as ordinary income, not just the excess over straight-line.
 
 Bonus depreciation has **no dollar limit** and **no taxable income limit**, so it can create or increase a net operating loss.
+
+With no limit, bonus depreciation matters most to the companies that buy the most. Amazon paid \$12.3 billion of income taxes worldwide, after refunds, in 2024 and \$8.3 billion in 2025, the year the 100% rate came back, and its [2025 annual report](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm) says that the new law "significantly decreased our cash taxes in 2025." The law changed other rules too, so bonus depreciation is not the whole of the difference.
 
 <MultipleChoice id="MCQ-REG-00323">
 
@@ -343,6 +410,17 @@ Eligible property includes:
 
 Because Section 179 covers these building improvements, which bonus depreciation does not (except for QIP), it remains useful even with 100% bonus depreciation.
 
+```drawing
+# What a store can deduct at once, and under which rule
+text: Four parts of a store. The parking lot, 15-year property, qualifies for bonus depreciation only. A new roof on the existing building qualifies for Section 179 only. Interior improvements qualify for both. The building itself qualifies for neither.
+slide: reg/7.2/covers/2
+cards h=220
+- ![parking-lot] Parking lot ;; Bonus only
+- ![new-roof] New roof ;; Section 179 only
+- ![inside-walls] Interior walls ;; Both
+- ![shop] Building ;; Neither
+```
+
 <MultipleChoice id="MCQ-REG-00324">
 
 In 2026, Polar Co. places in service the following, all new and bought for use in its business:
@@ -375,6 +453,25 @@ Section 179 property includes tangible personal property used more than 50% in a
 2. **Business income limit.** The deduction cannot exceed the taxpayer's taxable income from all active trades or businesses, figured after bonus depreciation and regular MACRS but before the Section 179 deduction itself. Any amount disallowed by this limit carries forward indefinitely.
 
 > **Example:** In 2025, Grizzly Partners places \$4,050,000 of equipment in service. The cost exceeds the \$4,000,000 threshold by \$50,000, so the maximum Section 179 deduction is \$2,500,000 - \$50,000 = **\$2,450,000**. If the partnership's business income is only \$1,000,000, the deduction is limited to \$1,000,000, and \$1,450,000 carries forward.
+
+```drawing
+# The cap falls as purchases pass $4 million
+text: A line of the 2025 dollar limit, by the cost of Section 179 property placed in service. It is $2.5 million for costs up to $4 million, then falls dollar for dollar to zero at $6.5 million. Grizzly Partners, at $4.05 million, has a limit of $2.45 million.
+slide: reg/7.2/dollar/2
+chart h=520 x=0..7.5 y=0..3:1 $ xt="0 $0, 2 $2, 4 $4, 6.5 $6.5 million" right=60
+- line green 0,2.5 4,2.5
+- line green 4,2.5 6.5,0
+- line gray 6.5,0 7.5,0
+- dot dark 4.05,2.45 at=4.35,2.55 ;; Grizzly Partners: $2.45 million
+small The dollar limit for 2025, in millions, by the cost of the property placed in service
+[phone]
+chart h=520 x=2..7 y=0..3:1 $ xt="2 $2, 4 $4, 6.5 $6.5 million" right=60
+- line green 2,2.5 4,2.5
+- line green 4,2.5 6.5,0
+- line gray 6.5,0 7,0
+- dot dark 4.05,2.45 at=4.4,2.55 ;; $2.45 million
+small Grizzly Partners' dollar limit for 2025, in millions, by the cost of the property placed in service
+```
 
 A taxpayer may revoke a Section 179 election for any property on an amended return, but a revocation cannot later be undone.
 
@@ -431,6 +528,16 @@ When a taxpayer uses more than one provision on the same asset, they apply in th
 > - **With 100% bonus depreciation**, bonus covers the remaining \$150,000. The first-year deduction is \$50,000 + \$150,000 = **\$200,000**, the entire cost.
 > - **If Salmon elects out of bonus depreciation** for 5-year property, the remaining \$150,000 is depreciated under MACRS at the first-year rate of 20%, or \$30,000. The first-year deduction is \$50,000 + \$30,000 = **\$80,000**.
 
+```drawing
+# MACRS works on what Section 179 leaves
+text: A bar of the $200,000 cost when Salmon elects out of bonus depreciation. Section 179 takes $50,000. MACRS takes 20% of the $150,000 left, or $30,000. The other $120,000 is deducted in later years.
+slide: reg/7.2/order/2
+stack max=200000 The studio equipment: $200,000
+- green 50000 $50,000 ;; Section 179
+- gray 30000 $30,000 ;; MACRS
+- (hatch) 120000 $120,000 ;; MACRS in later years
+```
+
 <MultipleChoice id="MCQ-REG-00327">
 
 In May 2026, Kodiak Corp. buys and places in service new machinery costing \$300,000. The machinery is 7-year property and is the only property Kodiak places in service during the year. Kodiak elects to expense \$100,000 of the cost under Section 179 and elects out of bonus depreciation for all 7-year property placed in service in 2026. Kodiak's business income is far above \$100,000. The first-year MACRS rate for 7-year property under the half-year convention is 14.29%. What is Kodiak's total 2026 deduction for the machinery?
@@ -458,6 +565,8 @@ The provisions apply in order: Section 179 first (\$100,000), then bonus depreci
 2. **Passenger automobiles** are subject to annual dollar caps on depreciation (often called the luxury auto limits), including a higher first-year cap when bonus depreciation is claimed. The caps are indexed each year, so an exam question will give them.
 
 A sport utility vehicle with a gross vehicle weight rating of more than **6,000 pounds** is not a passenger automobile, so the annual caps do not apply. Its Section 179 deduction, however, is limited to a separate indexed amount (\$32,000 for 2026, \$33,100 for 2027).
+
+The separate limit has a history. The annual caps leave out heavy vehicles because Congress had working trucks in mind, such as those used in farming and construction, but big sport utility vehicles can weigh as much. In 2003, a new law raised the Section 179 limit from \$25,000 to \$100,000, so a business could deduct the whole cost of most of them at once. Critics called it the ["SUV tax loophole"](https://www.everycrsreport.com/files/20050321_RL32173_8dbfd41bdc36d1eb83051569f956b01aa31667a4.html). In October 2004, Congress put a limit of \$25,000 on heavy sport utility vehicles.
 
 > **Example:** Honey Security buys a \$55,000 sedan used 100% for business. Assume the first-year cap for a passenger automobile with bonus depreciation is \$20,000. Honey Security's first-year depreciation is limited to **\$20,000**, even though the full cost would otherwise qualify for bonus depreciation. The unrecovered cost is deducted in later years, subject to the caps for those years.
 
@@ -492,6 +601,23 @@ Second, when business use falls to **50% or less** in a later year, the taxpayer
 >
 > - **What ADS would have allowed for 2025:** \$30,000 × 10% = \$3,000 (straight-line over 5 years, half a year)
 > - **Recapture:** \$30,000 - \$3,000 = **\$27,000** of ordinary income for 2026
+
+```drawing
+# When use falls, the excess comes back
+text: A line of Taylor's business use by year, against a line at 50%. It is 75% in 2025, when she deducts $30,000. It falls to 45% in 2026, so $27,000 goes back into her income, and she uses ADS from then on.
+slide: reg/7.3/years
+chart h=440 x=0..4 y=0..100:50 % left=120 xt="0.7 2025, 2.4 2026"
+- hline gray 50
+- line dark 0.7,75 2.4,45
+- dot green 0.7,75 at=0.85,82 ;; 75%: she deducts $30,000
+- dot dark 2.4,45 at=2.5,30 ;; 45%: $27,000 of income, // and ADS from now on
+[phone]
+chart h=440 x=0..4 y=0..100:50 % left=120 xt="0.6 2025, 2.6 2026"
+- hline gray 50
+- line dark 0.6,75 2.6,45
+- dot green 0.6,75 at=0.8,82 ;; 75%: $30,000 deducted
+- dot dark 2.6,45 at=0.9,30 ;; 45%: $27,000 of income
+```
 
 <MultipleChoice id="MCQ-REG-00329">
 

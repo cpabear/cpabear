@@ -4,6 +4,7 @@ title: COBIT 2019: the board // at the top of the page
 subtitle: How one goal gets from the boardroom to somebody's desk
 bear: flag
 question: MCQ-ISC-00414
+years: as recorded
 ---
 
 ## Everything is urgent (hook)

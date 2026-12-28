@@ -69,6 +69,16 @@ An act that is **not** apparently in the ordinary course of the partnership's bu
 
 > **Example:** Kodiak Partners, a sporting goods retailer, has an agreement that no partner may order more than \$10,000 of inventory without the others' approval. One partner orders \$15,000 of ski gear from a supplier that has never heard of the limit. Kodiak is bound, because buying inventory is in the ordinary course of a retailer's business and the supplier had no notice of the limit.
 
+```drawing
+# Two questions decide if Kodiak is bound
+text: Two questions in order. Does the order look like ordinary business? Yes, because a retailer buys inventory. If not, the other partners must agree. Is the limit news to the supplier? Yes, because it had never heard of the limit. If not, Kodiak is not bound. Two yeses mean that Kodiak is bound.
+slide: reg/5.4/sign/2
+fork
+- Does it look like ordinary business? ;; A retailer buys inventory | No > The others must agree
+- Is the limit news to the supplier? ;; It had never heard of it | No > Kodiak is not bound
+- (end) Kodiak is bound
+```
+
 <MultipleChoice id="MCQ-REG-00199">
 
 Ava, Ben, and Cal are partners in Grizzly Partners, which runs a restaurant. Their partnership agreement says nothing about the partners' authority. Acting alone, and over the objections of Ben and Cal, Ava signs each of the following in Grizzly's name with a third party who knows nothing about the objections. Which of them most likely binds Grizzly?
@@ -136,6 +146,31 @@ Before the partners are paid, any gain or loss on selling the assets is allocate
 
 > **Example:** Kodiak Partners has two partners who share profits and losses equally, with capital accounts of \$70,000 and \$30,000. It sells its assets at a \$20,000 loss and pays all of its creditors. Each partner's account is reduced by \$10,000, so the partners receive \$60,000 and \$20,000.
 
+Now suppose that the loss is \$70,000 instead. Each partner still bears half of it, although one had put in much more than the other. The smaller account cannot absorb \$35,000, so it ends \$5,000 below zero, and that partner has to pay \$5,000 into the partnership. Kodiak has \$30,000 left after its creditors, and with the \$5,000 it can pay the other partner's full \$35,000.
+
+```drawing
+# An equal share of the loss overdraws the smaller account
+text: The two capital accounts before the sale and after a loss of $35,000 each. The first partner's falls from $70,000 to $35,000. The second partner's falls from $30,000 to $5,000 below zero, which that partner must pay in.
+slide: reg/5.4/short
+svg h=470
+<g><column x="160" y="60" width="230" height="280" class="gray" /><text x="275" y="44" text-anchor="middle">$70,000</text></g>
+<g><column x="400" y="200" width="230" height="140" class="green" /><text x="515" y="184" text-anchor="middle">$35,000</text></g>
+<g><column x="950" y="220" width="230" height="120" class="gray" /><text x="1065" y="204" text-anchor="middle">$30,000</text></g>
+<g><rect x="1190" y="340" width="230" height="20" fill="var(--tint)" /><path d="M1190 360H1420" fill="none" stroke="var(--green)" stroke-width="4" /><text x="1305" y="324" text-anchor="middle">-$5,000</text></g>
+<path d="M0 340H1580" fill="none" stroke="var(--text)" stroke-width="3" />
+<g><text class="ax" x="275" y="406" text-anchor="middle">Before</text><text class="ax" x="515" y="406" text-anchor="middle">After</text></g><g><text x="395" y="460" text-anchor="middle" font-weight="500">The first partner</text></g>
+<g><text class="ax" x="1065" y="406" text-anchor="middle">Before</text><text class="ax" x="1305" y="406" text-anchor="middle">After</text></g><g><text x="1185" y="460" text-anchor="middle" font-weight="500">The second partner</text></g>
+[phone]
+svg h=470
+<g><column x="20" y="60" width="160" height="280" class="gray" /><text x="100" y="44" text-anchor="middle">$70,000</text></g>
+<g><column x="190" y="200" width="160" height="140" class="green" /><text x="270" y="184" text-anchor="middle">$35,000</text></g>
+<g><column x="460" y="220" width="160" height="120" class="gray" /><text x="540" y="204" text-anchor="middle">$30,000</text></g>
+<g><rect x="630" y="340" width="160" height="20" fill="var(--tint)" /><path d="M630 360H790" fill="none" stroke="var(--green)" stroke-width="4" /><text x="710" y="324" text-anchor="middle">-$5,000</text></g>
+<path d="M0 340H820" fill="none" stroke="var(--text)" stroke-width="3" />
+<g><text class="ax" x="100" y="406" text-anchor="middle">Before</text><text class="ax" x="270" y="406" text-anchor="middle">After</text></g><g><text x="185" y="460" text-anchor="middle" font-weight="500">The first partner</text></g>
+<g><text class="ax" x="540" y="406" text-anchor="middle">Before</text><text class="ax" x="710" y="406" text-anchor="middle">After</text></g><g><text x="625" y="460" text-anchor="middle" font-weight="500">The second partner</text></g>
+```
+
 <MultipleChoice id="MCQ-REG-00202">
 
 Ava, Ben, and Cal, partners in Grizzly Partners, share profits and losses equally. They agree to dissolve the partnership and wind up its business. Just before its assets were sold, Grizzly's balance sheet showed:
@@ -168,9 +203,23 @@ The assets sell for \$60,000 less than their \$260,000 book value, and the partn
 
 When a partner leaves and the partnership continues, the remaining partners usually buy out the departing partner's interest and agree that the partnership will pay its debts. That agreement binds the partners, but not the partnership's creditors. Under RUPA, dissociation does not by itself end a partner's liability for partnership obligations incurred **before** dissociation. A creditor may still hold the departed partner personally liable for those debts unless the creditor agrees, with the continuing partners, to release the partner. If the creditor collects from a partner who was bought out, the partnership must repay that partner.
 
+The accounting firm Laventhol & Horwath, a partnership, shows how far back this can reach. It was the seventh largest in the country when it failed in November 1990, facing a pile of lawsuits. Under the bankruptcy plan confirmed in 1992, more than 600 current and former partners had to pay in about \$47 million of their own money, about \$75,000 each on average and about \$391,400 at the most. Anyone who had been a partner since January 1984 was brought in, even after retiring or resigning, according to [a study of the firm's failure](https://neb-a.org/wp-content/uploads/2024/12/ebjip2010stiner.pdf).
+
 For obligations incurred **after** dissociation, the departed partner is generally not liable. The exception protects outsiders who do not know about the departure: for two years after dissociation, the departed partner is liable to a party who enters into a transaction with the partnership reasonably believing the departed partner is still a partner and without notice of the dissociation. Filing a **statement of dissociation** with the state cuts this short, because outsiders are treated as having notice 90 days after it is filed.
 
 > **Example:** Ben leaves Grizzly Partners, and Ava and Cal continue the business and buy out Ben's interest. Grizzly still owes a bank \$60,000 on a loan made while Ben was a partner, and the bank never agreed to release him. If Grizzly cannot pay, the bank may collect from Ben, who may then recover from the partnership.
+
+```drawing
+# Which of Grizzly's debts can reach Ben
+text: A timeline of Grizzly's debts around the day Ben leaves. He still owes the debts from before that day. For 2 years after it, a new debt can reach him only if the other party reasonably believes that he is still a partner. After the 2 years, new debts cannot reach him.
+slide: reg/5.4/leave
+timeline 0..44 pad=20
+- 5 w=300 The bank's loan
+- 16 w=300 Ben leaves
+- 40 w=300 2 years later
+- span green row=1 0..16 Old debts: he still owes them
+- span gray row=1 16..40 New debts: only if the creditor thinks he is still in
+```
 
 <MultipleChoice id="MCQ-REG-00203">
 
@@ -329,6 +378,20 @@ The corporation exists once the articles are filed. The board then adopts **byla
 
 People often sign contracts for a corporation before it exists. A **promoter** who does so is personally liable on those contracts. The corporation becomes liable only if it **adopts** the contract after it is formed, and the promoter remains liable unless the other party agrees to a **novation** releasing the promoter.
 
+For example, a promoter signs an office lease in May for Cub Records Inc., which does not exist yet. The articles are filed in June, and the board adopts the lease in July. Neither step releases the promoter. The filing alone does not change who owes the rent, and the adoption adds Cub Records beside the promoter.
+
+```drawing
+# Adopting the lease does not free the promoter
+text: A timeline from May to July. The promoter signs the lease in May and owes the rent from then on. The articles are filed in June. The board adopts the lease in July, and from then on Cub Records owes the rent too.
+slide: reg/5.5/early/2
+timeline 4.4..10
+- 5 w=380 May ;; The promoter signs
+- 6.5 w=380 June ;; The articles are filed
+- 8 w=380 July ;; The board adopts it
+- span green 5..10 The promoter owes the rent
+- span gray row=2 8..10 Cub Records owes it too
+```
+
 <MultipleChoice id="MCQ-REG-00208">
 
 Before Polar Co. was incorporated, its promoter signed a two-year lease for office space in the name of the corporation to be formed. After Polar was incorporated, its board adopted the lease, and Polar paid rent for three months before defaulting. The landlord never agreed to release the promoter. Who is liable to the landlord for the unpaid rent?
@@ -355,6 +418,18 @@ A promoter who signs a contract for a corporation that does not yet exist is per
 | **Officers** | Run day-to-day operations as agents of the corporation (CEO, CFO, secretary, and others) |
 
 Shareholders have no right to a dividend until the board declares one, and the board's power to declare is limited. Under the RMBCA, a corporation may not pay a dividend or other distribution if afterward it could not pay its debts as they come due, or its total assets would be less than its total liabilities (plus the amount preferred shareholders would receive in a dissolution). Directors who carelessly vote for an unlawful distribution are personally liable to the corporation for the excess, and they can recover from shareholders who accepted it knowing it was unlawful.
+
+Suppose Koala Inc. has assets of \$800,000 and liabilities of \$500,000, and its preferred shareholders would receive \$100,000 in a dissolution. The most it can pay on its common stock is \$200,000, and only if it could still pay its debts as they come due. If its directors carelessly vote for a dividend of \$260,000, they owe Koala the \$60,000 excess.
+
+```drawing
+# How much Koala can pay out
+text: Koala's assets of $800,000 in three parts. Its liabilities take $500,000 and its preferred shareholders' claim takes $100,000, which leaves $200,000, the most it can pay on its common stock.
+slide: reg/5.6/dividend/2
+stack max=800 Koala's assets: $800,000
+- gray 500 $500,000 ;; Liabilities
+- dark 100 $100,000 ;; Preferred
+- green 200 __$200,000__ ;; The most it can pay
+```
 
 A shareholder has a **preemptive right** to buy a share of new stock issues only if the articles provide one. A shareholder who dissents from a merger or similar fundamental change may have **appraisal rights**, the right to be paid the fair value of the shares in cash.
 
@@ -392,6 +467,29 @@ A **derivative suit** lets a shareholder enforce a claim that belongs to the cor
 Under the RMBCA, the shareholder must have owned shares when the wrong occurred and must first make a **written demand** that the corporation take suitable action. The shareholder then must wait **90 days** before suing, unless the corporation rejects the demand sooner or waiting would cause irreparable injury to the corporation. Because the claim belongs to the corporation, any recovery goes to the **corporation**, not to the shareholder who sued. If the suit results in a substantial benefit to the corporation, the court may order the corporation to pay the shareholder's reasonable expenses, including attorney's fees.
 
 > **Example:** A director of Panda Industries sells Panda a parcel of land for twice its value. A shareholder demands that the board sue, the board refuses, and the shareholder wins a \$400,000 judgment against the director. The \$400,000 is paid to Panda.
+
+```drawing
+# The suit goes around the board
+text: Panda's board should sue the director, who owes $400,000, but it will not. So a shareholder sues the director for Panda, in a derivative suit that goes around the board.
+slide: reg/5.6/suit/2
+svg h=580
+<g><picture name="board" x="790" y="440" width="320" height="270" /><text x="790" y="502" text-anchor="middle" font-weight="500">Panda's board</text><text class="ax" x="790" y="550" text-anchor="middle">Should sue for Panda</text></g>
+<g><picture name="victor" x="1400" y="440" width="280" height="270" /><text x="1400" y="502" text-anchor="middle" font-weight="500">The director</text><text class="ax" x="1400" y="550" text-anchor="middle">Owes $400,000</text></g>
+<g><path d="M976 320H1070M1166 320H1244" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /></g>
+<g><circle cx="1118" cy="320" r="26" fill="var(--quiet)" /><path d="M1108 310L1128 330M1128 310L1108 330" stroke="#ffffff" stroke-width="5" stroke-linecap="round" /><text x="1112" y="268" text-anchor="middle">Will not sue</text></g>
+<g><picture name="rita" x="180" y="440" width="280" height="270" /><text x="180" y="502" text-anchor="middle" font-weight="500">A shareholder</text><text class="ax" x="180" y="550" text-anchor="middle">Sues for Panda</text></g>
+<path d="M180 156V118Q180 78 220 78H1360Q1400 78 1400 118V156M1384 140L1400 156L1416 140" fill="none" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" />
+<g><text x="790" y="46" text-anchor="middle" font-weight="500">A derivative suit</text></g>
+[phone]
+svg h=480
+<g><picture name="rita" x="130" y="340" width="200" height="200" /><text x="130" y="400" text-anchor="middle" font-weight="500">Shareholder</text><text class="ax" x="130" y="446" text-anchor="middle">Sues for Panda</text></g>
+<g><picture name="board" x="412" y="340" width="220" height="200" /><text x="412" y="400" text-anchor="middle" font-weight="500">Board</text><text class="ax" x="412" y="446" text-anchor="middle">Will not sue</text></g>
+<g><picture name="victor" x="690" y="340" width="200" height="200" /><text x="690" y="400" text-anchor="middle" font-weight="500">Director</text><text class="ax" x="690" y="446" text-anchor="middle">Owes $400,000</text></g>
+<path d="M130 126V104Q130 64 170 64H650Q690 64 690 104V126M676 112L690 126L704 112" fill="none" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" />
+<g><text x="410" y="38" text-anchor="middle" font-weight="500">A derivative suit</text></g>
+```
+
+In a real case, pension funds that owned Boeing stock sued its directors on Boeing's behalf after the 737 MAX crashes, and in November 2021 the two sides agreed to settle. The directors' insurers would pay \$237.5 million, less the lawyers' fees, and all of it would go to Boeing. The [notice to shareholders](https://investors.boeing.com/investors/news/press-release-details/2021/Summary-Notice-of-Pendency-of-Derivative-Action-Proposed-Settlement-of-Derivative-Action-Settlement-Hearing-and-Right-to-Appear/default.aspx) said that "Individual Boeing stockholders will not receive any direct payment from the Settlement." A Delaware judge [approved the settlement](https://www.lieffcabraser.com/securities/boeing/) in February 2022. A settlement is not a finding that anyone did wrong.
 
 <MultipleChoice id="MCQ-REG-00210">
 
@@ -432,6 +530,8 @@ In a derivative suit, a shareholder enforces a claim that belongs to the corpora
 Shareholders are generally liable only to the extent of their investment. A court may **pierce the corporate veil** and hold shareholders personally liable when the corporation is a mere **alter ego** of its owners, when corporate formalities are ignored and funds are commingled, when the corporation was **inadequately capitalized** from the start, or when the corporate form is used to commit **fraud**.
 
 > **Example:** The sole shareholder of Cub Records pays personal expenses from the corporate bank account, holds no board meetings, and keeps no minutes. A court may pierce the veil and hold the shareholder personally liable for Cub Records' debts.
+
+In [*Sea-Land Services v. Pepper Source*](https://static.case.law/f2d/941/html/0519-01.html) (1991), a shipping company had won a judgment of \$86,767.70 against a small corporation that had no money. Its owner ran several corporations from one office. Most of them had never held a corporate meeting, and he paid personal bills from their accounts, down to health care for his pet. A federal appeals court, applying Illinois law, sent the case back, because an unpaid bill alone is not enough: there must also be some fraud or injustice. That was proved at trial, and [in 1993](https://static.case.law/f2d/993/html/1309-01.html) the same court agreed that the owner had to pay Sea-Land himself.
 
 <MultipleChoice id="MCQ-REG-00212">
 
@@ -520,6 +620,19 @@ Directors, officers, general partners, and managers of an LLC owe fiduciary duti
 
 The **business judgment rule** protects directors and officers from liability for decisions made in good faith, on an informed basis, and in the honest belief that the action was in the corporation's best interest, even if the decision turns out badly. It does **not** protect decisions tainted by a conflict of interest or made in bad faith.
 
+```drawing
+# What earns the rule's protection
+text: Three questions about the directors, in order. Were they free of any conflict of interest? Did they inform themselves first? Did they honestly believe it was best for the corporation? A no to any of them means no protection. Three yeses mean that they are protected, even if the decision loses money.
+slide: reg/5.6/rule/2
+stairs
+- Were they free // of conflicts? | No > Not protected
+- Did they inform // themselves first? | No > Not protected
+- Did they honestly // believe in it? | No > Not protected
+- (end) Protected, // even after a loss
+```
+
+[*Smith v. Van Gorkom*](https://static.case.law/a2d/488/html/0858-01.html) (1985) turned on the second question. The board of Trans Union, a public company, agreed to sell the whole company at a meeting that lasted about two hours. The chief executive explained the deal for 20 minutes, the directors had no papers about it in front of them, and none of them had read the contract. The price was good: \$55 a share, when the stock had closed at \$37.25 the day before. The Delaware Supreme Court still held that the directors had been grossly negligent, because they had not informed themselves.
+
 :::tip[Exam Tip]
 
 When a question asks whether a director is liable for a decision that lost money, apply the business judgment rule first. Liability usually requires a conflict of interest, bad faith, or an uninformed decision, not just a bad outcome.
@@ -584,6 +697,45 @@ Under the RMBCA, a director's conflicting interest transaction cannot be set asi
 | **Management** | Owner | All partners equally | General partners | Members or managers | All partners | Board and officers | Board and officers |
 | **Maximum owners** | 1 | No limit | No limit | No limit | No limit | No limit | 100 |
 | **Transfer of full ownership rights** | N/A | Requires consent | Requires consent | Requires consent | Requires consent | Shares freely transferable | Transferable, but eligibility rules apply |
+
+The row on owners' liability is easiest to see with one debt. Nina and Omar own a bowling alley together. It closes, and \$120,000 of its debts are still unpaid. If it is a general partnership, a creditor can collect the whole amount from either of them. If it is a limited partnership in which Nina is the general partner and Omar only invests, Nina alone owes it. In an LLP, an LLC, or a corporation, neither one does, although a partner in an LLP still answers for his or her own negligence.
+
+```drawing
+# The same $120,000 debt in four kinds of business
+text: One unpaid debt of $120,000 and two owners, Nina and Omar. In a general partnership, both can owe all of it. In an LP, only the general partner, Nina, owes it. In an LLP, a partner owes it only if it comes from his or her own negligence. In an LLC or a corporation, neither one owes it.
+slide: reg/5.5/four
+svg h=630
+<g><text x="170" y="34" text-anchor="middle" font-weight="500">General partnership</text><bar x="20" y="64" width="300" height="46" class="dark" /></g>
+<path d="M80 136L88 144L96 136M80 158L88 166L96 158M80 180L88 188L96 180M80 202L88 210L96 202M80 224L88 232L96 224M80 246L88 254L96 246M80 268L88 276L96 268M80 290L88 298L96 290M80 312L88 320L96 312M80 334L88 342L96 334" fill="none" stroke="var(--green)" stroke-width="4" />
+<g><picture name="nina" x="88" y="540" width="150" height="160" /></g>
+<path d="M244 136L252 144L260 136M244 158L252 166L260 158M244 180L252 188L260 180M244 202L252 210L260 202M244 224L252 232L260 224M244 246L252 254L260 246M244 268L252 276L260 268M244 290L252 298L260 290M244 312L252 320L260 312M244 334L252 342L260 334" fill="none" stroke="var(--green)" stroke-width="4" />
+<g><picture name="omar" x="252" y="540" width="150" height="160" /></g>
+<g><text class="ax" x="170" y="606" text-anchor="middle">Both can owe all of it</text></g>
+<g><text x="583" y="34" text-anchor="middle" font-weight="500">LP</text><bar x="433" y="64" width="300" height="46" class="dark" /></g>
+<path d="M493 136L501 144L509 136M493 158L501 166L509 158M493 180L501 188L509 180M493 202L501 210L509 202M493 224L501 232L509 224M493 246L501 254L509 246M493 268L501 276L509 268M493 290L501 298L509 290M493 312L501 320L509 312M493 334L501 342L509 334" fill="none" stroke="var(--green)" stroke-width="4" />
+<g><picture name="nina" x="501" y="540" width="150" height="160" /></g>
+<g><path d="M657 136L665 144L673 136M657 158L665 166L673 158M657 180L665 188L673 180" fill="none" stroke="var(--quiet)" stroke-width="3" /><picture name="bricks" x="665" y="346" width="130" height="130" /></g>
+<g><picture name="omar" x="665" y="540" width="150" height="160" /></g>
+<g><text class="ax" x="583" y="606" text-anchor="middle">Only Nina owes it</text></g>
+<g><text x="996" y="34" text-anchor="middle" font-weight="500">LLP</text><bar x="846" y="64" width="300" height="46" class="dark" /></g>
+<g><path d="M906 136L914 144L922 136M906 158L914 166L922 158M906 180L914 188L922 180" fill="none" stroke="var(--quiet)" stroke-width="3" /><picture name="bricks" x="914" y="346" width="130" height="130" /></g>
+<g><picture name="nina" x="914" y="540" width="150" height="160" /></g>
+<g><path d="M1070 136L1078 144L1086 136M1070 158L1078 166L1086 158M1070 180L1078 188L1086 180" fill="none" stroke="var(--quiet)" stroke-width="3" /><picture name="bricks" x="1078" y="346" width="130" height="130" /></g>
+<g><picture name="omar" x="1078" y="540" width="150" height="160" /></g>
+<g><text class="ax" x="996" y="606" text-anchor="middle">Only if negligent</text></g>
+<g><text x="1409" y="34" text-anchor="middle" font-weight="500">LLC, or corporation</text><bar x="1259" y="64" width="300" height="46" class="dark" /></g>
+<g><path d="M1319 136L1327 144L1335 136M1319 158L1327 166L1335 158M1319 180L1327 188L1335 180" fill="none" stroke="var(--quiet)" stroke-width="3" /><picture name="bricks" x="1327" y="346" width="130" height="130" /></g>
+<g><picture name="nina" x="1327" y="540" width="150" height="160" /></g>
+<g><path d="M1483 136L1491 144L1499 136M1483 158L1491 166L1499 158M1483 180L1491 188L1499 180" fill="none" stroke="var(--quiet)" stroke-width="3" /><picture name="bricks" x="1491" y="346" width="130" height="130" /></g>
+<g><picture name="omar" x="1491" y="540" width="150" height="160" /></g>
+<g><text class="ax" x="1409" y="606" text-anchor="middle">Neither one owes it</text></g>
+[phone]
+table $120,000 unpaid | Who owes it
+- General partnership | Both can owe all of it
+- LP | Only the general partner
+- LLP | Only if negligent
+- LLC, or corporation | Neither
+```
 
 <MultipleChoice id="MCQ-REG-00217">
 

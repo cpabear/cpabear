@@ -1,0 +1,4 @@
+{
+  "dry-spell": {"shape": "square", "bears": ["brown"], "shows": "A small umbrella stand under a big plain yellow sun on a thin pole: a brown bear in a green apron sits on a stool beside a tall gray bucket full of closed green umbrellas and rests its chin on its paws. The ground is dry and cracked, and no customers are there."},
+  "dry-field": {"shape": "square", "bears": ["panda", "polar"], "shows": "A sunny park on a tile with dry yellow grass and a bright yellow sun on a thin pole. A giant panda in green sunglasses and a polar bear in a straw hat sit on a picnic blanket and drink lemonade. One closed green umbrella lies forgotten in the grass."}
+}

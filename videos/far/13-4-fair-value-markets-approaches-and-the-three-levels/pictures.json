@@ -1,0 +1,6 @@
+{
+  "syrup-barrels": {"shape": "square", "shows": "Four round gray steel barrels with green lids standing together on a tile of grass, with a small glass bottle of amber maple syrup in front of them. No bears, no words, no labels, and no numbers."},
+  "rocket": {"shape": "square", "shows": "A plain white space rocket with a pointed nose and small gray fins at its foot, standing upright on a round gray launch pad beside a short gray metal tower, on a tile. No flames, no smoke, no logos, and no words. The whole rocket fits inside the picture with empty space around it."},
+  "home-sites": {"shape": "square", "shows": "A tile of green grass split into four equal lots by two thin gray paths that cross in the middle. A small new white house with a green roof stands on each of two lots, and the other two lots are empty, with a small wooden stake in each corner. No bears and no words."},
+  "syrup-filler": {"shape": "square", "shows": "One gray machine that fills bottles: a round steel tank on top with a green control box beside it, three small nozzles under the tank, and a short conveyor belt with a row of six small glass bottles of amber maple syrup. It stands on a gray tile, and the whole machine fits inside the picture with empty space around it. No bears, no words, no labels, and no numbers."}
+}

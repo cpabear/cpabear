@@ -1,0 +1,5 @@
+{
+  "toy-ward": {"shape": "square", "bears": ["brown", "polar", "panda"], "young": true, "shows": "A brown bear in a gray suit jacket holds out a big open box of toys, with a green train and a white ball in it, to a small young panda who sits up in a white hospital bed. A polar bear in a white doctor's coat stands behind the bed and smiles."},
+  "two-wagons": {"shape": "wide", "bears": ["brown"], "shows": "A brown bear in a green sweater walks to the right and pulls a big green toy wagon by its handle. A tiny gray wagon is hooked on behind the big one and rolls along with it. The big wagon carries one large white box, and the tiny wagon carries one small white box."},
+  "soup-table": {"shape": "square", "bears": ["panda", "polar", "brown"], "shows": "A giant panda in a green apron stands behind a long wooden table and ladles hot orange soup from a big steel pot into a white bowl. An old polar bear in a worn gray coat and a brown bear in a green knitted hat wait in front with bowls in their paws. A few plain green cans stand on the table."}
+}

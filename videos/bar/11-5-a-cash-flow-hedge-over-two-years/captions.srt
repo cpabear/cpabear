@@ -24,611 +24,611 @@ It's the same swap, on the same
 day, and both quotes are right.
 
 6
-00:00:29,836 --> 00:00:32,076
+00:00:29,836 --> 00:00:32,156
 So which one do you use?
 
 7
-00:00:32,076 --> 00:00:34,817
+00:00:33,706 --> 00:00:36,447
 Let's work the whole
 simulation, and at the end,
 
 8
-00:00:34,817 --> 00:00:38,237
+00:00:36,447 --> 00:00:39,867
 we'll prove the last number
 without the dealer's help.
 
 9
-00:00:38,937 --> 00:00:42,377
+00:00:41,417 --> 00:00:44,857
 This is the simulation, in
 our practice exam view.
 
 10
-00:00:42,377 --> 00:00:44,137
+00:00:44,857 --> 00:00:46,617
 It's linked below the video.
 
 11
-00:00:44,377 --> 00:00:48,327
+00:00:46,857 --> 00:00:50,807
 There are three exhibits along
 the top: the loan, the swap,
 
 12
-00:00:48,327 --> 00:00:50,057
+00:00:50,807 --> 00:00:52,537
 and the hedge file.
 
 13
-00:00:50,057 --> 00:00:53,337
+00:00:52,537 --> 00:00:55,817
 This one's the hedge file,
 and it has the market data.
 
 14
-00:00:53,577 --> 00:00:57,817
+00:00:56,057 --> 00:01:00,297
 Then there are five events, and
 you write an entry for each.
 
 15
-00:00:57,817 --> 00:00:59,017
+00:01:00,297 --> 00:01:01,497
 See this box?
 
 16
-00:00:59,017 --> 00:01:02,617
+00:01:01,497 --> 00:01:05,097
 Sometimes nothing gets recorded,
 and then you check it.
 
 17
-00:01:02,617 --> 00:01:05,640
+00:01:05,097 --> 00:01:08,120
 The table has more lines
 than any entry needs,
 
 18
-00:01:05,640 --> 00:01:09,257
+00:01:08,120 --> 00:01:11,737
 so empty lines don't mean
 that you've missed something.
 
 19
-00:01:09,257 --> 00:01:12,697
+00:01:11,737 --> 00:01:15,177
 Below the entries, there are
 three amounts to fill in.
 
 20
-00:01:13,397 --> 00:01:17,623
+00:01:16,727 --> 00:01:20,953
 Before you write anything,
 get the facts onto one line.
 
 21
-00:01:17,623 --> 00:01:22,743
+00:01:20,953 --> 00:01:26,073
 From the loan: $5,000,000,
 at SOFR plus 1%.
 
 22
-00:01:22,743 --> 00:01:28,183
+00:01:26,073 --> 00:01:31,513
 From the swap: Ashgrove pays
 4%, and it receives SOFR.
 
 23
-00:01:28,183 --> 00:01:31,543
+00:01:31,513 --> 00:01:34,873
 Now the market data, and be careful here.
 
 24
-00:01:31,543 --> 00:01:36,983
+00:01:34,873 --> 00:01:40,313
 After the first one, each rate is set
 on December 31, for the year after.
 
 25
-00:01:36,983 --> 00:01:39,703
+00:01:40,313 --> 00:01:43,033
 So 4% is for Year 1.
 
 26
-00:01:39,703 --> 00:01:44,103
+00:01:43,033 --> 00:01:47,433
 The 5% has a date in Year
 1, but it's for Year 2.
 
 27
-00:01:44,103 --> 00:01:47,543
+00:01:47,433 --> 00:01:50,873
 And 3.5% is for Year 3.
 
 28
-00:01:47,543 --> 00:01:49,463
+00:01:50,873 --> 00:01:52,793
 Then add the swap's values.
 
 29
-00:01:49,463 --> 00:01:51,303
+00:01:52,793 --> 00:01:54,633
 It starts at zero.
 
 30
-00:01:51,303 --> 00:01:56,503
+00:01:54,633 --> 00:01:59,833
 After a year, it's an asset of $92,971.
 
 31
-00:01:56,503 --> 00:01:59,919
+00:01:59,833 --> 00:02:03,249
 And at the end of Year 2,
 there are those two quotes,
 
 32
-00:01:59,919 --> 00:02:02,063
+00:02:03,249 --> 00:02:05,393
 before and after the settlement.
 
 33
-00:02:02,063 --> 00:02:05,103
+00:02:05,393 --> 00:02:08,433
 A year later, both contracts are over.
 
 34
-00:02:05,103 --> 00:02:09,303
+00:02:08,433 --> 00:02:12,633
 The file also gives you a
 borrowing rate of 6.2%.
 
 35
-00:02:09,303 --> 00:02:11,575
+00:02:12,633 --> 00:02:14,905
 Nothing here uses it, so let it go.
 
 36
-00:02:12,275 --> 00:02:14,755
+00:02:17,243 --> 00:02:19,723
 Try the simulation yourself first.
 
 37
-00:02:14,755 --> 00:02:16,995
+00:02:19,723 --> 00:02:21,963
 You'll get much more out of this.
 
 38
-00:02:16,995 --> 00:02:18,835
+00:02:21,963 --> 00:02:23,803
 Open it from the link below.
 
 39
-00:02:18,835 --> 00:02:21,035
+00:02:23,803 --> 00:02:26,003
 Give yourself about 20 minutes,
 
 40
-00:02:21,035 --> 00:02:25,075
+00:02:26,003 --> 00:02:30,043
 and don't look at the correct
 answers until every entry is done.
 
 41
-00:02:25,315 --> 00:02:28,425
+00:02:30,283 --> 00:02:33,393
 Stop the video here, and
 come back when you're done.
 
 42
-00:02:37,125 --> 00:02:38,392
+00:02:42,093 --> 00:02:43,360
 Welcome back.
 
 43
-00:02:38,392 --> 00:02:41,432
+00:02:43,360 --> 00:02:46,400
 Entry 1 is the day the swap starts.
 
 44
-00:02:41,432 --> 00:02:45,752
+00:02:46,400 --> 00:02:50,720
 Ashgrove pays nothing for it,
 and it's worth nothing yet.
 
 45
-00:02:45,752 --> 00:02:49,603
+00:02:50,720 --> 00:02:54,571
 But there's a $5,000,000
 notional amount in the exhibit,
 
 46
-00:02:49,603 --> 00:02:52,232
+00:02:54,571 --> 00:02:57,200
 and it's tempting to record that.
 
 47
-00:02:52,392 --> 00:02:53,432
+00:02:57,360 --> 00:02:58,400
 Don't.
 
 48
-00:02:53,432 --> 00:02:56,152
+00:02:58,400 --> 00:03:01,120
 Nobody lends it, and nobody pays it.
 
 49
-00:02:56,152 --> 00:02:58,552
+00:03:01,120 --> 00:03:03,520
 You multiply by it, and that's all.
 
 50
-00:02:58,552 --> 00:03:01,192
+00:03:03,520 --> 00:03:06,160
 So check No Entry Required.
 
 51
-00:03:01,512 --> 00:03:05,112
+00:03:07,710 --> 00:03:11,310
 Entry 2 is December 31, Year 1.
 
 52
-00:03:05,112 --> 00:03:11,832
+00:03:11,310 --> 00:03:18,030
 The swap was worth zero,
 and now it's worth $92,971.
 
 53
-00:03:11,832 --> 00:03:14,712
+00:03:18,030 --> 00:03:20,910
 Debit the swap, because it's an asset now.
 
 54
-00:03:14,712 --> 00:03:15,832
+00:03:20,910 --> 00:03:22,030
 And the credit?
 
 55
-00:03:15,832 --> 00:03:20,472
+00:03:22,030 --> 00:03:26,670
 This is a cash flow hedge, so
 it goes to OCI, all of it.
 
 56
-00:03:20,472 --> 00:03:25,323
+00:03:26,670 --> 00:03:31,522
 There's no settlement to record,
 because SOFR was 4% for Year 1,
 
 57
-00:03:25,323 --> 00:03:27,888
+00:03:31,522 --> 00:03:34,086
 and 4% is what Ashgrove pays.
 
 58
-00:03:28,588 --> 00:03:33,852
+00:03:35,636 --> 00:03:40,900
 Now December 31, Year 2,
 the day with two quotes.
 
 59
-00:03:33,852 --> 00:03:35,532
+00:03:40,900 --> 00:03:42,580
 Here's why there are two.
 
 60
-00:03:35,692 --> 00:03:39,372
+00:03:42,740 --> 00:03:46,420
 Two things happen to the swap
 that day, one after the other.
 
 61
-00:03:39,532 --> 00:03:45,532
+00:03:46,580 --> 00:03:52,580
 It starts the year as an asset of $92,971.
 
 62
-00:03:45,532 --> 00:03:47,692
+00:03:52,580 --> 00:03:54,740
 First, its value changes.
 
 63
-00:03:47,692 --> 00:03:51,496
+00:03:54,740 --> 00:03:58,544
 By the end of the year,
 it's down to $25,845,
 
 64
-00:03:51,496 --> 00:03:55,452
+00:03:58,544 --> 00:04:02,500
 and that's the quote
 before the settlement.
 
 65
-00:03:55,852 --> 00:03:57,372
+00:04:02,900 --> 00:04:04,420
 Why did it fall?
 
 66
-00:03:57,372 --> 00:04:00,652
+00:04:04,420 --> 00:04:07,700
 A year ago, it looked like two good years.
 
 67
-00:04:00,652 --> 00:04:04,252
+00:04:07,700 --> 00:04:11,300
 Now only one of them is
 left, and it's due today.
 
 68
-00:04:04,252 --> 00:04:08,925
+00:04:11,300 --> 00:04:15,973
 And SOFR for Year 3 is
 only 3.5%, so next year,
 
 69
-00:04:08,925 --> 00:04:12,572
+00:04:15,973 --> 00:04:19,620
 Ashgrove will be the one that pays.
 
 70
-00:04:12,572 --> 00:04:16,764
+00:04:19,620 --> 00:04:23,812
 Then the bank pays what it
 owes for Year 2, $50,000,
 
 71
-00:04:16,764 --> 00:04:19,612
+00:04:23,812 --> 00:04:26,660
 and that takes the swap below zero.
 
 72
-00:04:19,612 --> 00:04:25,714
+00:04:26,660 --> 00:04:32,762
 It's a liability of $24,155,
 and that's the second quote.
 
 73
-00:04:26,414 --> 00:04:29,522
+00:04:34,312 --> 00:04:37,420
 So entry 3 stops at the first quote.
 
 74
-00:04:29,682 --> 00:04:37,122
+00:04:37,580 --> 00:04:45,020
 Take $92,971, less $25,845.
 
 75
-00:04:37,122 --> 00:04:42,082
+00:04:45,020 --> 00:04:49,980
 The swap went down by $67,126.
 
 76
-00:04:42,082 --> 00:04:45,802
+00:04:49,980 --> 00:04:53,700
 The debit goes to OCI, because
 that's where the gain was,
 
 77
-00:04:45,802 --> 00:04:47,842
+00:04:53,700 --> 00:04:55,740
 and the credit is to the swap.
 
 78
-00:04:48,082 --> 00:04:50,722
+00:04:55,980 --> 00:04:58,620
 What if you went straight
 to the second quote?
 
 79
-00:04:50,722 --> 00:04:55,202
+00:04:58,620 --> 00:05:03,100
 You'd get $117,126.
 
 80
-00:04:55,202 --> 00:05:00,962
+00:05:03,100 --> 00:05:08,940
 That number has $50,000 of cash
 inside it, and cash isn't a loss.
 
 81
-00:05:00,962 --> 00:05:03,282
+00:05:10,490 --> 00:05:12,810
 Entry 4 is that cash.
 
 82
-00:05:03,282 --> 00:05:08,082
+00:05:12,810 --> 00:05:17,610
 For Year 2, Ashgrove
 receives 5% and pays 4%.
 
 83
-00:05:08,082 --> 00:05:12,802
+00:05:17,610 --> 00:05:22,330
 That's 1% on $5,000,000, or $50,000.
 
 84
-00:05:12,802 --> 00:05:14,955
+00:05:22,330 --> 00:05:24,483
 Debit cash, and credit the swap,
 
 85
-00:05:14,955 --> 00:05:18,596
+00:05:24,483 --> 00:05:28,124
 because the bank just paid part
 of what the swap was worth.
 
 86
-00:05:19,296 --> 00:05:22,301
+00:05:29,674 --> 00:05:32,679
 Entry 5 is the one from our last video.
 
 87
-00:05:22,301 --> 00:05:26,301
+00:05:32,679 --> 00:05:36,679
 The cash is in, but AOCI
 doesn't know that yet.
 
 88
-00:05:26,301 --> 00:05:28,761
+00:05:36,679 --> 00:05:39,140
 Year 2's interest is now an expense,
 
 89
-00:05:28,761 --> 00:05:31,901
+00:05:39,140 --> 00:05:42,279
 so the gain that was
 waiting for it comes out.
 
 90
-00:05:31,901 --> 00:05:32,861
+00:05:42,279 --> 00:05:43,239
 How much?
 
 91
-00:05:32,861 --> 00:05:34,621
+00:05:43,239 --> 00:05:44,999
 The same as the settlement.
 
 92
-00:05:34,621 --> 00:05:37,821
+00:05:44,999 --> 00:05:48,199
 Debit OCI for $50,000.
 
 93
-00:05:37,821 --> 00:05:40,221
+00:05:48,199 --> 00:05:50,599
 And the credit is to interest expense,
 
 94
-00:05:40,221 --> 00:05:42,581
+00:05:50,599 --> 00:05:52,959
 because that's the line it was protecting.
 
 95
-00:05:42,581 --> 00:05:45,309
+00:05:52,959 --> 00:05:55,687
 Not to a gain, and not to cash again.
 
 96
-00:05:46,009 --> 00:05:48,772
+00:05:57,237 --> 00:06:00,000
 Part 2 asks for three amounts.
 
 97
-00:05:48,772 --> 00:05:52,372
+00:06:00,000 --> 00:06:03,600
 First, interest expense, net of the hedge.
 
 98
-00:05:52,372 --> 00:05:59,972
+00:06:03,600 --> 00:06:11,200
 The loan is at SOFR plus 1%, so
 that's 6% for Year 2, or $300,000.
 
 99
-00:06:00,132 --> 00:06:06,172
+00:06:11,360 --> 00:06:17,400
 Take off the $50,000 from
 entry 5, and it's $250,000.
 
 100
-00:06:06,172 --> 00:06:11,769
+00:06:17,400 --> 00:06:22,997
 That's 5% of the loan: the 4% that the
 swap locked in, and the 1% on top,
 
 101
-00:06:11,769 --> 00:06:14,212
+00:06:22,997 --> 00:06:25,440
 which Ashgrove always pays.
 
 102
-00:06:14,372 --> 00:06:18,612
+00:06:25,600 --> 00:06:29,840
 If you got $200,000, you left out that 1%.
 
 103
-00:06:19,332 --> 00:06:21,892
+00:06:31,390 --> 00:06:33,950
 Next is OCI for Year 2.
 
 104
-00:06:21,892 --> 00:06:23,972
+00:06:33,950 --> 00:06:36,030
 Two of your entries touched it.
 
 105
-00:06:23,972 --> 00:06:28,692
+00:06:36,030 --> 00:06:40,750
 Entry 3 took it down by $67,126,
 
 106
-00:06:28,692 --> 00:06:33,172
+00:06:40,750 --> 00:06:45,230
 and entry 5 took it down
 by another $50,000.
 
 107
-00:06:33,172 --> 00:06:38,292
+00:06:45,230 --> 00:06:50,350
 Together, that's negative $117,126.
 
 108
-00:06:38,292 --> 00:06:41,019
+00:06:50,350 --> 00:06:53,077
 If you stopped at $67,126,
 
 109
-00:06:41,019 --> 00:06:46,532
+00:06:53,077 --> 00:06:58,590
 you forgot that moving a
 gain out of OCI counts, too.
 
 110
-00:06:46,532 --> 00:06:48,372
+00:06:58,590 --> 00:07:00,430
 Then AOCI.
 
 111
-00:06:48,372 --> 00:06:53,172
+00:07:00,430 --> 00:07:05,230
 It started the year at $92,971.
 
 112
-00:06:53,172 --> 00:07:01,595
+00:07:05,230 --> 00:07:13,654
 Take off the $117,126, and
 it's negative $24,155.
 
 113
-00:07:02,296 --> 00:07:05,816
+00:07:15,204 --> 00:07:18,724
 Now let's prove that last
 number without the dealer.
 
 114
-00:07:05,816 --> 00:07:09,576
+00:07:18,724 --> 00:07:22,484
 After the settlement, the
 swap has one payment left.
 
 115
-00:07:09,576 --> 00:07:15,296
+00:07:22,484 --> 00:07:28,204
 In Year 3, Ashgrove pays
 4% and receives 3.5%.
 
 116
-00:07:15,296 --> 00:07:18,878
+00:07:28,204 --> 00:07:31,786
 Half a percent of $5,000,000 is $25,000,
 
 117
-00:07:18,878 --> 00:07:22,216
+00:07:31,786 --> 00:07:35,124
 and it'll owe that a year from now.
 
 118
-00:07:22,216 --> 00:07:30,376
+00:07:35,124 --> 00:07:43,284
 Divide by 1.035 to bring it back
 to today, and you get $24,155.
 
 119
-00:07:30,376 --> 00:07:32,056
+00:07:43,284 --> 00:07:44,964
 That's the liability.
 
 120
-00:07:32,056 --> 00:07:34,776
+00:07:44,964 --> 00:07:47,684
 And AOCI is the same amount,
 
 121
-00:07:34,776 --> 00:07:38,776
+00:07:47,684 --> 00:07:51,684
 because everything older has
 already gone to interest expense.
 
 122
-00:07:38,776 --> 00:07:43,576
+00:07:51,684 --> 00:07:56,484
 So whenever you've finished a
 year, compare AOCI with the swap.
 
 123
-00:07:43,576 --> 00:07:46,776
+00:07:56,484 --> 00:08:00,004
 If they don't match, go
 back to your entries.
 
 124
-00:07:46,776 --> 00:07:49,656
+00:08:01,554 --> 00:08:04,434
 One more look, at all three years.
 
 125
-00:07:49,656 --> 00:07:55,794
+00:08:04,434 --> 00:08:10,572
 The loan's interest goes from
 $250,000 up to $300,000,
 
 126
-00:07:55,794 --> 00:07:58,776
+00:08:10,572 --> 00:08:13,554
 and then down to $225,000.
 
 127
-00:07:58,776 --> 00:08:05,656
+00:08:13,554 --> 00:08:20,434
 The swap gives back $50,000 in Year
 2, and it takes $25,000 in Year 3.
 
 128
-00:08:05,656 --> 00:08:10,136
+00:08:20,434 --> 00:08:24,914
 And interest expense is
 $250,000 every time.
 
 129
-00:08:10,136 --> 00:08:11,868
+00:08:24,914 --> 00:08:26,646
 That's what Ashgrove wanted.
 
 130
-00:08:12,568 --> 00:08:15,288
+00:08:28,196 --> 00:08:30,916
 So here's what to take to your next one.
 
 131
-00:08:15,288 --> 00:08:19,048
+00:08:30,916 --> 00:08:34,676
 Put the rates on a line, each
 with the year that it's for.
 
 132
-00:08:19,048 --> 00:08:21,288
+00:08:34,676 --> 00:08:36,916
 Leave the notional amount alone.
 
 133
-00:08:21,288 --> 00:08:23,608
+00:08:36,916 --> 00:08:39,236
 You multiply by it, and that's all.
 
 134
-00:08:23,768 --> 00:08:29,288
+00:08:39,396 --> 00:08:44,916
 On the settlement day, do two steps:
 the value first, and then the cash.
 
 135
-00:08:29,288 --> 00:08:33,888
+00:08:44,916 --> 00:08:49,516
 Keep the extra 1% on the loan,
 because the swap doesn't cover it.
 
 136
-00:08:33,888 --> 00:08:39,068
+00:08:49,516 --> 00:08:54,696
 And at the end, compare AOCI with
 the swap, because they should match.
 
 137
-00:08:39,768 --> 00:08:41,685
+00:08:56,246 --> 00:08:58,163
 So both quotes were right.
 
 138
-00:08:41,685 --> 00:08:45,525
+00:08:58,163 --> 00:09:02,003
 You just had to ask,
 before the cash, or after?
 
 139
-00:08:45,765 --> 00:08:50,805
+00:09:02,243 --> 00:09:07,283
 The simulation is free on cpabear.com,
 along with the full chapter.
 
 140
-00:08:50,805 --> 00:08:54,296
+00:09:07,283 --> 00:09:10,774
 In the next video, we'll go
 back to leases, but this time,
 
 141
-00:08:54,296 --> 00:08:56,885
+00:09:10,774 --> 00:09:13,363
 you're the one who owns the building.
 
 142
-00:08:56,885 --> 00:08:57,936
+00:09:13,363 --> 00:09:14,415
 See you there.

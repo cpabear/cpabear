@@ -5,6 +5,7 @@ subtitle: Five customers, and none of them says yes
 bear: laptop
 question: MCQ-AUD-00577
 links: External Confirmations: the chapter, practice questions, and simulations
+years: as recorded
 ---
 
 ## Five replies (hook)

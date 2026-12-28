@@ -1,0 +1,5 @@
+{
+  "percy": {"shape": "square", "bears": ["brown"], "heads": [[0.32, 0.03]], "shows": "A grown brown bear in a charcoal pilot's jacket with a green tie stands in front of a low round glass fish tank with three small orange and gray fish in it. The bear has nothing on its head, the tank is no higher than its chest, and nothing stands behind its head. No words."},
+  "percy-flies": {"shape": "square", "bears": ["brown"], "shows": "A grown brown bear in a charcoal pilot's jacket, now with a gray headset on, sits at the controls of a small white airplane with green stripes, seen from the side with the front of the plane cut away, and looks ahead over a few small white clouds."},
+  "percy-feeds": {"shape": "square", "bears": ["brown"], "shows": "A grown brown bear, now in a green work shirt and gray rubber boots, stands on a short wooden step beside a big glass fish tank, and drops food from a small gray bucket into the water, where four orange fish swim up to it."}
+}

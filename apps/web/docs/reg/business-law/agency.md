@@ -61,6 +61,39 @@ A principal is bound by an agent's contract only if the agent acted with authori
 
 > **Example:** Kodiak Inc. has always let its sales manager sign contracts with vendors. It secretly revokes that authority but does not tell the vendors. When the sales manager signs a new contract, Kodiak Inc. is bound, because the vendor reasonably relied on the authority Kodiak Inc. appeared to give.
 
+```drawing
+# The vendor never heard that the authority was gone
+text: Kodiak Inc. told its sales manager that the authority to sign was revoked, so the manager has no actual authority. To the vendor, Kodiak showed nothing new, so the manager still has apparent authority, and the new contract binds Kodiak.
+slide: reg/3.1/people/2
+svg h=600
+<path d="M676 176L330 346" fill="none" stroke="var(--line)" stroke-width="8" stroke-linecap="round" />
+<path d="M904 176L1250 346" fill="none" stroke="var(--green)" stroke-width="8" stroke-linecap="round" />
+<path d="M380 438H1200" fill="none" stroke="var(--text)" stroke-width="8" stroke-linecap="round" />
+<g><picture name="factory" x="790" y="212" width="230" height="208" /><text x="934" y="68" font-weight="500">Kodiak Inc.</text><text x="934" y="112" class="ax">The principal</text></g>
+<g><picture name="signing" x="200" y="512" width="230" height="200" /><text x="200" y="556" text-anchor="middle" font-weight="500">Sales manager</text><text x="200" y="596" text-anchor="middle" class="ax">The agent</text></g>
+<g><picture name="salesperson" x="1380" y="512" width="230" height="200" /><text x="1380" y="556" text-anchor="middle" font-weight="500">Vendor</text><text x="1380" y="596" text-anchor="middle" class="ax">The third party</text></g>
+<text x="790" y="496" text-anchor="middle">The new contract</text>
+<text x="452" y="214" text-anchor="end">"Your authority is revoked"</text>
+<text x="452" y="258" text-anchor="end" class="ax">No actual authority</text>
+<text x="1128" y="214">Nothing new</text>
+<text x="1128" y="258" class="ax">Apparent authority</text>
+[phone]
+svg h=750
+<path d="M330 200L196 420" fill="none" stroke="var(--line)" stroke-width="8" stroke-linecap="round" />
+<path d="M490 200L624 420" fill="none" stroke="var(--green)" stroke-width="8" stroke-linecap="round" />
+<path d="M270 540H550" fill="none" stroke="var(--text)" stroke-width="8" stroke-linecap="round" />
+<g><picture name="factory" x="410" y="195" width="210" height="190" /><text x="540" y="90" font-weight="500">Kodiak Inc.</text><text x="540" y="134" class="ax">The principal</text></g>
+<g><picture name="signing" x="140" y="626" width="210" height="184" /><text x="140" y="676" text-anchor="middle" font-weight="500">Sales manager</text><text x="140" y="720" text-anchor="middle" class="ax">The agent</text></g>
+<g><picture name="salesperson" x="680" y="626" width="210" height="184" /><text x="680" y="676" text-anchor="middle" font-weight="500">Vendor</text><text x="680" y="720" text-anchor="middle" class="ax">The third party</text></g>
+<text x="410" y="592" text-anchor="middle">The contract</text>
+<text x="0" y="230">"Your authority</text><text x="0" y="274">is revoked"</text>
+<text x="0" y="326" class="ax">No actual</text><text x="0" y="370" class="ax">authority</text>
+<text x="820" y="230" text-anchor="end">Nothing new</text>
+<text x="820" y="282" text-anchor="end" class="ax">Apparent</text><text x="820" y="326" text-anchor="end" class="ax">authority</text>
+```
+
+What a supposed agent shows about itself can look convincing and still not count. In 2003, the railroad CSX let a man have old rail cars for scrap after he emailed from an address at recoveryexpress.com and said that he was with that company. His check bounced, and CSX sued Recovery Express for the \$115,757.36. In 2006, a [federal court in Massachusetts](https://static.case.law/f-supp-2d/415/html/0006-01.html) ruled for Recovery Express: on its own, an email address with a company's name does not create apparent authority, and neither does a business card.
+
 <MultipleChoice id="MCQ-REG-00099">
 
 Lee works as a clerk in Polar Co.'s warehouse and has no authority to buy anything for Polar. Lee tells Kodiak Inc., a supplier that has never dealt with Polar, that he is Polar's new purchasing manager, and he hands Kodiak a business card with that title that he printed himself. Kodiak believes him, and Lee signs a \$9,000 purchase order for supplies in Polar's name. Polar has never told Kodiak anything about Lee. Which of the following is correct?
@@ -113,6 +146,17 @@ Ratification works as if the agent had been authorized from the start, but the l
 Once ratification takes effect, it binds both sides: the principal is bound to the third party, and the third party is bound to the principal, whether or not it still wants the deal. Ratification also generally **releases the agent**. The agent is no longer liable to the third party for breaching the implied promise of authority, because the principal is now bound, and no longer liable to the principal for exceeding its authority, because the principal has adopted the act as its own.
 
 > **Example:** Without authority, Bear Co.'s agent signs a contract in Bear's name to buy 500 tents from Kodiak Inc. for \$40,000. On May 3, before Bear has decided anything, Kodiak tells Bear it is withdrawing because it has found a better buyer. Bear's attempt to ratify on May 5 comes too late, and there is no contract. If Bear had ratified on May 2, Kodiak would have been bound, and the agent would have owed nothing to either party.
+
+```drawing
+# Kodiak withdraws before Bear Co. ratifies
+text: A timeline. The agent signs without authority, and until Bear Co. ratifies, nobody is bound. Kodiak withdraws on May 3, so when Bear tries to ratify on May 5, there is nothing left to ratify.
+slide: reg/3.1/timing
+timeline 0..10
+- 1 The agent signs
+- 6 May 3 ;; Kodiak withdraws
+- 9 May 5 ;; Bear ratifies // __=yellow too late__
+- span gray 1..6 Nobody is bound yet
+```
 
 <MultipleChoice id="MCQ-REG-00101">
 
@@ -200,6 +244,27 @@ Neither duty covers losses the agent brings on itself. The principal owes nothin
 
 > **Example:** Honey Security authorizes an agent to lease office space for it without revealing its identity. When Honey Security falls behind on the rent, the landlord collects \$9,000 from the agent. The agent also spent \$400 on authorized travel to find the space and paid a \$150 fine for parking illegally on one visit. Honey Security owes the agent \$9,400: \$9,000 to indemnify her and \$400 to reimburse her. The fine was for her own violation, so she bears it.
 
+```drawing
+# The rent ends up with Honey Security
+text: The agent pays the landlord $9,000 of rent, because she is personally liable on the lease. Honey Security pays the agent $9,400, which is the $9,000 and her $400 of travel. She pays the $150 fine herself.
+slide: reg/3.2/pay/3
+svg h=380
+<g><picture name="office" x="200" y="255" width="250" height="230" /><text x="200" y="310" text-anchor="middle" font-weight="500">Honey Security</text><text x="200" y="356" text-anchor="middle" class="ax">The principal</text></g>
+<g><picture name="cara" x="800" y="255" width="250" height="230" /><text x="800" y="310" text-anchor="middle" font-weight="500">Agent</text><text x="800" y="356" text-anchor="middle" class="ax">Pays her own $150 fine</text></g>
+<g><picture name="landlord" x="1400" y="255" width="300" height="230" /><text x="1400" y="310" text-anchor="middle" font-weight="500">Landlord</text></g>
+<road y="150" from="950" to="1220" />
+<road y="150" from="350" to="650" class="green" />
+<text x="1085" y="100" text-anchor="middle">$9,000 of rent</text>
+<text x="500" y="100" text-anchor="middle">$9,000 + $400</text>
+[phone]
+svg h=900
+<g><picture name="landlord" x="130" y="205" width="250" height="200" /><text x="300" y="100" font-weight="500">Landlord</text></g>
+<path d="M130 340V240M106 264L130 236L154 264" fill="none" stroke="var(--quiet)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><text x="184" y="302">$9,000 of rent</text>
+<g><picture name="cara" x="130" y="548" width="220" height="190" /><text x="300" y="440" font-weight="500">Agent</text><text x="300" y="486" class="ax">Pays her own $150 fine</text></g>
+<path d="M130 680V580M106 604L130 576L154 604" fill="none" stroke="var(--green)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><text x="184" y="642">$9,000 + $400</text>
+<g><picture name="office" x="130" y="890" width="220" height="200" /><text x="300" y="780" font-weight="500">Honey Security</text><text x="300" y="826" class="ax">The principal</text></g>
+```
+
 <MultipleChoice id="MCQ-REG-00104">
 
 Grizzly Partners authorizes an agent to buy restaurant equipment for it, up to \$50,000, without revealing that she is acting for Grizzly. The agent buys \$45,000 of equipment in her own name and delivers it to Grizzly. Grizzly fails to pay, and the seller collects the \$45,000 from the agent. The agent also paid \$1,200 of authorized travel costs and \$3,000 to repair a rental van she damaged by careless driving on the trip. Grizzly has already paid her the \$2,000 fee it promised. What amount must Grizzly pay the agent?
@@ -237,6 +302,20 @@ An agent who signs a contract without any authority, actual or apparent, is pers
 
 > **Example:** Honey Security authorizes an agent to lease office space without revealing that Honey Security is the real tenant. The landlord believes the agent is leasing for himself. Honey Security is an **undisclosed principal**, so both Honey Security and the agent are liable on the lease, and the landlord may elect which one to pursue.
 
+What the agent writes on the lease can tell the landlord more, or nothing at all:
+
+```drawing
+# Three ways to sign the same lease
+text: Three signed leases. Signed for Honey Security, the lease names a disclosed principal. Signed for "a client", it has a partially disclosed principal. Signed by the agent alone, it has an undisclosed principal. The agent is personally liable on the second and the third.
+slide: reg/3.2/names/2
+cards h=200
+- ![contract] For Honey Security ;; Disclosed
+- ![contract] For "a client" ;; Partially disclosed, so // __the agent is liable too__
+- ![contract] The agent's name alone ;; Undisclosed, so // __the agent is liable too__
+```
+
+A buyer may have good reasons to stay hidden. In 1964 and 1965, Disney bought [more than 27,440 acres near Orlando](https://d23.com/we-say-its-disney/) in the names of new companies. Its lawyer, who called himself Bob Price, told people only that he represented a large corporate client. The land cost about \$180 an acre on average. Soon after Disney announced its plans, it says, [a nearby acre sold for \$131,000](https://thewaltdisneycompany.com/origins-disney-parks-expansion-florida-project-press-conference/). In this chapter's terms, a principal is partially disclosed to a seller who hears of a client but not its name, and undisclosed to a seller who hears of none.
+
 <MultipleChoice id="MCQ-REG-00105">
 
 Grizzly Partners authorizes an agent to buy a used forklift for up to \$30,000. The agent tells the seller, Polar Co., that she is buying for a client who wants to remain anonymous, and she signs a \$28,000 purchase contract as "agent for a client." Grizzly later refuses to pay. Who is liable to Polar Co. on the contract?
@@ -259,6 +338,32 @@ Grizzly is a partially disclosed principal: Polar knew the agent was acting for 
 A principal is liable for the **torts** of an **employee** committed within the **scope of employment** under the doctrine of **respondeat superior** (vicarious liability). Courts look at whether the act was the kind the employee was hired to do, whether it happened substantially within working hours and places, and whether it was meant, at least in part, to serve the employer. A minor side trip on the job (a **detour**) stays within the scope of employment, but a substantial departure for purely personal reasons (a **frolic**) does not. The employer is liable even if it told the employee not to act that way. The employee remains personally liable too. An employer is generally not liable for an employee's crimes unless it authorized or took part in them.
 
 > **Example:** A Bear Co. delivery driver stops for coffee on the route and rear-ends another car. The stop is a detour, so Bear Co. is liable. If the driver instead takes the van on a weekend trip to visit family and causes the same accident, the trip is a frolic, and only the driver is liable.
+
+```drawing
+# A detour is still the job, and a frolic is not
+text: A map of two trips by a Bear Co. driver. On the way to a customer, a short stop for coffee is a detour, so Bear Co. and the driver are both liable for an accident. A weekend trip to visit family is a frolic, so only the driver is liable.
+slide: reg/3.2/route/2
+svg h=560
+<g><picture name="warehouse" x="110" y="405" width="190" height="160" /><picture name="store" x="1480" y="405" width="210" height="180" /></g>
+<g><text x="110" y="462" text-anchor="middle">Bear Co.</text><text x="1480" y="462" text-anchor="middle">The customer</text></g>
+<road y="350" from="220" to="1350" around="350" />
+<g><picture name="delivery-truck" x="350" y="396" width="160" height="130" /></g>
+<g><path d="M520 376V462Q520 482 540 482H710Q730 482 730 462V376" fill="none" stroke="var(--green)" stroke-width="8" stroke-linecap="round" /><icon name="coffee" x="625" y="396" size="60" /></g>
+<text x="520" y="546" font-weight="500">Detour</text><text x="664" y="546">Bear Co. and the driver are liable</text>
+<g><path d="M880 324V110Q880 90 900 90H1010" fill="none" stroke="var(--quiet)" stroke-width="8" stroke-linecap="round" /><picture name="house" x="1150" y="195" width="240" height="190" /></g>
+<text x="850" y="126" text-anchor="end" font-weight="500">Frolic</text><text x="850" y="176" text-anchor="end">Only the driver is liable</text>
+[phone]
+svg h=640
+<g><picture name="warehouse" x="85" y="415" width="170" height="146" /><picture name="store" x="725" y="415" width="180" height="156" /></g>
+<g><text x="85" y="464" text-anchor="middle">Bear Co.</text><text x="820" y="464" text-anchor="end">The customer</text></g>
+<road y="350" from="190" to="620" />
+<g><path d="M250 376V462Q250 482 270 482H400Q420 482 420 462V376" fill="none" stroke="var(--green)" stroke-width="8" stroke-linecap="round" /><icon name="coffee" x="335" y="396" size="60" /></g>
+<text x="250" y="548" font-weight="500">Detour</text><text x="250" y="596">Bear Co. and the driver are liable</text>
+<g><path d="M500 324V110Q500 90 520 90H580" fill="none" stroke="var(--quiet)" stroke-width="8" stroke-linecap="round" /><picture name="house" x="700" y="185" width="220" height="180" /></g>
+<text x="470" y="126" text-anchor="end" font-weight="500">Frolic</text><text x="470" y="174" text-anchor="end">Only the driver is liable</text>
+```
+
+How far the job reaches is often for a jury to decide. In 1973, a Walgreens district manager worked about 17 hours, went back to his motel room, and filled out his expense account, probably while smoking. A fire started in or beside the wastebasket and did \$330,360 of damage to the motel. In 1979, the [Minnesota Supreme Court](https://static.case.law/nw2d/277/html/0011-01.html) held Walgreens liable for his share of it, 60%. Even at that hour, in a motel room, it was reasonable for the jury to find that filling out an expense account was part of his job.
 
 <MultipleChoice id="MCQ-REG-00106">
 
@@ -409,6 +514,20 @@ When an agency is ended by act of the parties, the agent's **apparent authority*
 
 - **Actual notice** to third parties who dealt with the agent
 - **Constructive notice**, such as a newspaper notice, to third parties who knew of the agency but had not dealt with the agent
+
+Suppose Bear Co. fires its buyer on August 1, but a supplier that has dealt with the buyer for years gets no notice until August 20. An order that the buyer signs with that supplier on August 10 still binds Bear Co.:
+
+```drawing
+# Firing the buyer ends only the actual authority
+text: A timeline of August. Bear Co. fires its buyer on August 1, which ends the actual authority. The apparent authority lasts until August 20, when the supplier gets actual notice, so the order that the buyer signs on August 10 binds Bear Co.
+slide: reg/3.1/notice
+timeline 0..10
+- 2.6 August 1 ;; Bear Co. fires the buyer
+- 5.4 August 10 ;; The buyer signs an order
+- 8.2 August 20 ;; The supplier gets notice
+- span row=2 gray 0..2.6 Actual authority
+- span row=1 green 0..8.2 Apparent authority
+```
 
 When an agency ends by operation of law, such as the principal's death, authority ends immediately and no notice is required. That is the traditional rule. Under the Restatement (Third) of Agency, a principal's death ends the agent's actual authority only once the agent has notice of it.
 

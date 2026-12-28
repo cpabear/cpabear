@@ -1,217 +1,364 @@
 ---
 number: 15.5
 title: A not-for-profit statement of // financial position, worked
-subtitle: Eight mistakes, three kinds
+subtitle: Eight mistakes, and three questions that find them
 bear: checklist
-question: MCQ-FAR-00765
+voice: Rob
+spoken: shine
+links: Not-for-Profit Statement of Financial Position: the chapter, practice questions, and simulations
 ---
 
-## It balances, and it is wrong (hook)
+## The balance sheet of a not-for-profit (hook)
 
 ```screen
-# Panda Nature Center's trial balance
-svg h=330
-<icon name="scale" x="840" y="10" size="240" />
-<g data-at="d"><text x="640" y="110" text-anchor="end" style="font-weight: 500">Debits</text><text x="640" y="172" text-anchor="end" style="font-size:52px;font-weight: 500">$1,490,000</text></g>
-<g data-at="c"><text x="1040" y="110" style="font-weight: 500">Credits</text><text x="1040" y="172" style="font-size:52px;font-weight: 500">$1,490,000</text></g>
-list plain
-- @ok (v@ok) It balances
-- @bad (x@bad) Eight things in it are wrong
+# A statement of financial position __@ti1 is a balance sheet__
+cards h=230
+- @h1 ![safe] __@h1+0.3 What it has__ ;; Its assets
+- @h2 ![bills] __@h2+0.3 What it owes__ ;; Its liabilities
+- @h3 ![donation-jar] __@h3+0.3 What is left__ ;; Its net assets
+text @h4 Net assets come in two classes, because // __@h4b* donors can limit__ what their money is for
+--- @ya
+# Yale has a lot, and __@ti2 can spend much less__
+[left 34]
+image university 1:1 w=400
+text @y4 An endowment is __@y4b invested, to last__
+[right]
+columns h=300 $
+- (legend) gray Billions of dollars, June 30, 2026
+- @y1 Assets | ((@y1b=black 69.5))
+- @y2 Endowment | ((@y2b=black 53.3))
+- @y3 For the next year's // general expenses | ((@y3b 4.7))
+small Rounded, from Yale University's audited statements, year ended June 30, 2026
 ```
 
-The bookkeeper at Panda Nature Center has finished the year-end trial balance. [d] $1,490,000 of debits, [c] and $1,490,000 of credits. [ok] It balances to the dollar. [bad] And eight things in it are wrong. A trial balance only proves that debits equal credits. It can't tell you that somebody used the wrong account, or missed something completely. [title] In this video, we'll go through the year-end file, fix all eight, and finish with a statement of financial position that you could hand to a donor.
+A not-for-profit's balance sheet is called a statement of [ti1] financial position. It shows [h1] what the organization has, [h2] what it owes, and [h3] what's left, which is called its net assets. [h4] And net assets come in two classes, because [h4b] donors can limit what their money is for. [ya] That matters to anyone who reads it. On June 30, 2026, Yale University had [y1] [y1b] $69.5 billion of assets. [y2] But [y2b] $53.3 billion of that was its endowment, [y4] which is money that's [y4b] invested, to last. [y3] For its general expenses in the next year, Yale says that it could use [y3b] $4.7 billion. That's [ti2] a lot less. [title] In this video, we'll take [trial] a set of books with eight mistakes in it. We'll fix [pledge worth] the amounts that are wrong, [early] the cash that isn't revenue yet, and [classes] the money in the wrong class. Then we'll [total] add it all up, [finished] prepare the statement, and look at [endow] endowments that end, or lose value.
 
-## The books, and the file (file)
+## The books, and eight documents (trial)
 
 ```screen
-# What the bookkeeper has
+# Panda Nature Center is __@ti1 a small not-for-profit__
+[left 38]
+image nature-center 1:1 w=500
+[right]
+list plain
+- @p1 Visitors come for __@p1b the ducks and the trails__
+- @p2 The bookkeeper has finished // __@p2b the books for Year 1__
+--- @tb
+# Debits equal credits: __@t5 $1,490,000__
 table tight December 31, Year 1 | Debit | Credit
 - @t1 Cash | $350,000 |
-- @t1 Pledge receivable | 140,000 |
-- @t1 Investments | 400,000 |
-- @t1 Land, buildings, and equipment, net | 600,000 |
-- @t2 Accounts payable and note payable | | $280,000
-- @t3 Net assets without donor restrictions | | 900,000
-- @t4 Net assets with donor restrictions | | 310,000
-- (total) @t4 Total | $1,490,000 | $1,490,000
+- @t1b __@t1b+0.3 Pledge receivable__ | 140,000 |
+- @t1c Investments | 400,000 |
+- @t1d Land, buildings, and equipment, net | 600,000 |
+- @t2 Accounts payable and note payable | | ((@t2b=black $280,000))
+- @t3 Net assets __@t3b without donor restrictions__ | | 900,000
+- @t4 Net assets __@t4b with donor restrictions__ | | 310,000
+- (total) @t5 Total | $1,490,000 | $1,490,000
+--- @bal
+# It balances, and __@ti2=yellow it is wrong__
+[left 38]
+image level-but-wrong 1:1 w=500
+[right]
+big A trial balance cannot show
+list plain
+- @b1 An amount in __@b1b=yellow* the wrong account__
+- @b2 Something that __@b2b=yellow* nobody recorded__
 --- @docs
-# Eight documents, three kinds of mistakes
-buckets
-- @g1 An asset has the wrong amount
-  - Pledge agreement
-  - Broker statement
-  - Deed for some land
-- @g2 It is not revenue yet
-  - Grant letter
-  - Membership list
-- @g3 It is in the wrong class
-  - Endowment agreement
-  - Truck invoice
-  - Board minutes
+# Eight documents, and __@ti3 three questions__
+buckets h=150
+- @g1 ![calculator-tape] __@g1+0.4 Is it the right amount?__
+  - @g1 A pledge
+  - @g1 A broker's statement
+  - @g1 A deed for some land
+- @g2 ![hourglass] __@g2+0.4 Is it revenue yet?__
+  - @g2 A grant letter
+  - @g2 A list of members
+- @g3 ![signpost] __@g3+0.4 Is it the right class?__
+  - @g3 An endowment gift
+  - @g3 A bill for a truck
+  - @g3 A vote of the board
 ```
 
-Here are the books. To keep it short, the year's revenue and expenses are already closed into net assets. [t1] There's cash, a pledge, investments, and property. [t2] There's $280,000 owed, [t3] and net assets of $900,000 without donor restrictions, [t4] and $310,000 with them. [docs] And here's the year-end file. Eight documents, and each one shows a mistake. They come in three kinds. [g1] Some assets have the wrong amount. [g2] Some cash got recorded as revenue too early. [g3] And some money is in the wrong class of net assets. Let's fix them in that order.
+Panda Nature Center is [ti1] a small not-for-profit. [p1] Families come to see [p1b] its ducks and walk its trails. [p2] Its bookkeeper has finished [p2b] the books for Year 1. [tb] To keep it short, the year's revenue and expenses are already in net assets. [t1] There's cash. There's [t1b] a pledge, which is a donor's promise to give, [t1c] then investments, [t1d] and property. [t2] The center owes [t2b] $280,000. [t3] Its net assets are $900,000 [t3b] without donor restrictions, [t4] and $310,000 [t4b] with them. [t5] So the two sides are equal. [bal] But that doesn't make them [ti2] right. A trial balance can't show you [b1] an amount in [b1b] the wrong account, [b2] or something that [b2b] nobody recorded. [docs] So we open the year-end file. It has eight documents, each one shows a mistake, and we'll ask [ti3] three questions. [g1] Is the amount right? [g2] Is it revenue yet? [g3] And is it in the right class of net assets?
 
-## The pledge (pledge)
+## A pledge that pays in two years (pledge)
 
 ```screen
-# A pledge is worth less than its face
-stack max=140 A $140,000 pledge, due in two years
-- @s1 green 100 $100,000 ;; What it is worth today
-- @s2 gray 21 $21,000 ;; Discount
-- @s3 dark 19 $19,000 ;; Allowance
-eq @e1 $140,000 - $19,000 | @e1b **= $121,000** it expects to collect
-eq @e2 $121,000 ÷ 1.1 ÷ 1.1 | @e2b **= $100,000** today, at 10%
-note @cl The class was right ;; It is for a butterfly house, and it is due later: with donor restrictions.
+# A pledge for __@ti1 a butterfly house__
+[left 38]
+image butterfly-house 1:1 w=500
+[right]
+doc The pledge
+- @p1 The donor will give | $140,000
+- @p2 (hl@p2+0.4) Payable | In two years
+text @p3 In the books: __@p3b=yellow* $140,000__
+--- @w0
+# It is worth __@ti2 $100,000 today__
+stack max=140 The $140,000 pledge, __@w2b in two years__
+- @w4 green 100 __@w4+0.6* $100,000__ ;; Today's value
+- @w5 gray 21 $21,000 ;; Discount
+- @w1 dark 19 $19,000 ;; Not expected
+eq @w1b $140,000 - $19,000 | @w2 = $121,000
+eq @w3 $121,000 ÷ 1.1 ÷ 1.1 | @w4 = $100,000
+text @w6 First __@w6b what will not come__, and then __@w7 the discount__
+--- @je
+# The fix takes __@ti3 $40,000__ out of revenue
+journal December 31, Year 1
+- @j1 Dr __@j1+0.3 Contributions with donor restrictions__ | 40,000
+- @j2 Cr __@j2+0.3 Allowance for uncollectible pledges__ | 19,000
+- @j3 Cr __@j3+0.3 Discount on pledges receivable__ | 21,000
+text @n1 Each year, some of the discount // becomes __@n1b* contribution revenue__, not interest
+--- @yr
+# A pledge due within a year __@ti4 needs no discount__
+[left 38]
+image calendar 1:1 w=460
+[right]
+big @n2 Record __@n2b what you expect to collect__
+list plain
+- @n3 The __@n3b allowance__ is still there
+- @n4 The __@n4b=yellow discount__ is not
 ```
 
-First, the pledge. A donor has promised $140,000 for a butterfly house, payable in two years. The bookkeeper recorded all $140,000. [e1] But the center doesn't expect to collect $19,000 of it. [e1b] So it's really waiting for $121,000. [e2] And two years is a long wait. The center discounts its pledges at 10%, so divide by 1.1 for each year, [e2b] and that's worth $100,000 today. [s1] So the receivable should be $100,000, net of [s2] a $21,000 discount [s3] and a $19,000 allowance. Keep that order: first the money you won't collect, then the discount. [cl] The bookkeeper did get the class right. So net assets with donor restrictions go down by $40,000.
+First, [p1] a donor has promised $140,000 for [ti1] a butterfly house, [p2] to be paid in two years. There are no conditions, so it's revenue now. But the bookkeeper [p3] recorded [p3b] all $140,000. [w0] That's too much, for two reasons. [w1] The center doesn't expect to collect $19,000 of it. [w1b] Take that off, [w2] and $121,000 is left. Then, money that comes [w2b] in two years is worth less than money today. [w3] At a rate of 10%, divide by 1.1 for each year, [w4] and it's worth [ti2] $100,000 now. [w5] The difference is a discount of $21,000. [w6] Keep that order. Take off [w6b] what won't come, [w7] and then discount the rest. [je] [j1] So debit contributions with donor restrictions, because that revenue was [ti3] $40,000 too high. The class was right, since the gift is for a butterfly house. [j2] Credit an allowance, [j3] and credit a discount. Both of them bring down the receivable. [n1] Over the two years, the discount turns into revenue. That's [n1b] more contribution revenue, though, not interest. [yr] What if a pledge is due within a year? Then [n2] you just record [n2b] what you expect to collect. [n3] You still need [n3b] the allowance, [n4] but for such a short wait, [ti4] you can skip [n4b] the discount.
 
-## The investments and the land (assets)
+## Investments, and free land (worth)
 
 ```screen
-# Two assets are too low
-table Document | In the books | Should be | Without donor // restrictions
-- @b1 Broker statement: investments | $400,000 | @b2 $430,000 | @b3 **+ $30,000**
-- @l1 Deed: donated land | $0 | @l2 $80,000 | @l3 **+ $80,000**
-note @fv Both use fair value ;; The gain goes in the statement of activities, because there is no OCI.
+# Investments go __@ti1 at fair value__
+[left 38]
+image share-price 1:1 w=460
+[right]
+table The broker's statement |
+- @i1 In the books, at cost | $400,000
+- @i2 Fair value at year-end | ((@i2b $430,000))
+text @i3 No donor restricted them
+--- @ie
+# The gain is in __@i6* the statement of activities__
+journal December 31, Year 1
+- @i4 Dr __@i4+0.3 Investments__ | 30,000
+- @i5 Cr __@i5+0.3 Investment return__ | 30,000
+text @i7 A not-for-profit has __@i7b=yellow* no other comprehensive income__
+--- @ld
+# A neighbor gave land, and __@ti2=yellow nobody recorded it__
+[left 38]
+image forest-lot 1:1 w=480
+[right]
+table The deed |
+- @l1 In the books | $0
+- @l2 Fair value, from an appraiser | ((@l2b $80,000))
+text @l0 A gift with __@l0b no conditions__, // and __@l0c no restrictions__
+--- @le
+# A gift of land is revenue, __@ti3 like cash__
+journal October, Year 1
+- @l3 Dr __@l3+0.3 Land__ | 80,000
+- @l4 Cr __@l4+0.3 Contributions of nonfinancial assets__ | 80,000
+text @l5 In the statement of activities, // __@l5b* a line of its own__
 ```
 
-Next, the broker statement. [b1] The books have the investments at cost, $400,000. [b2] At year-end, they're worth $430,000. [fv] A not-for-profit reports them at fair value, and it has no OCI, so the gain goes in the statement of activities. No donor restricted these investments, [b3] so that's $30,000 without donor restrictions. [l1] Then the deed. A neighbor gave the center some land in October, with no strings attached, and nobody recorded it. [l2] An appraiser says that it's worth $80,000. [l3] That's an asset, and a contribution without donor restrictions.
+Next is the broker's statement. [i1] The books have the investments at cost, $400,000. [i2] They're stocks and bonds, though, and a not-for-profit reports those [ti1] at fair value. That's [i2b] $430,000. [i3] And no donor restricted them. [ie] [i4] So debit investments for $30,000, [i5] and credit investment return, without donor restrictions. [i7] There's [i7b] no other comprehensive income here, even for bonds, so the gain goes [i6] in the statement of activities. [ld] Then there's a deed. [l0] In October, a neighbor gave the center some land, with [l0b] no conditions, and [l0c] no restrictions. [l1] But [ti2] nobody recorded it. [l2] An appraiser says it was worth [l2b] $80,000. [le] So [l3] debit land, [l4] and credit contributions of nonfinancial assets. It's revenue, [ti3] like a gift of cash, [l5] but gifts of things get [l5b] a line of their own.
 
 ## Cash that is not revenue yet (early)
 
 ```screen
-# The grant has a string attached
-[left]
+# A grant with __@ti1 a condition__
+[left 38]
+image foundation-grant 1:1 w=480
+[right]
 doc Grant letter
-- @g1 Paid in advance | $40,000
-- @g2 If you get accredited by June 30
-- @g3 If not, send it back
-[right]
+- @g1 Paid in advance | __@g1b $40,000__
+- @g2 If accredited by June 30 | Keep it
+- @g3 If not | Send it back
 list
-- @g2 A barrier to get past
-- @g3 A right of return
-text @cond So the grant is **conditional**
-text @g4 ==Refundable advance, $40,000== // A liability, not revenue
---- @m1
-# The dues are for next year
-[left]
-doc Membership list
-- Paid in December | $20,000
-- @m2 Dues for Year 2
+- (v@c1) @c1 __@c1+0.3 A barrier__ to get past
+- (v@c2) @c2 __@c2+0.3 A right of return__
+--- @ge
+# Until then, the cash is __@ti2* a liability__
+journal December 31, Year 1
+- @ge1 Dr __@ge1+0.3 Contributions without donor restrictions__ | 40,000
+- @ge2 Cr __@ge2+0.3 Refundable advance__ | 40,000
+text @ge3 Accredited in Year 2? // __@ge3b Then it becomes revenue__
+--- @du
+# The members paid __@ti3 for next year__
+[left 38]
+image members-gate 1:1 w=480
 [right]
-list
-- @ex Members get admission and a magazine
-- @ex2 Worth about what they pay
-text @ex3 So the dues are an **exchange**
-text @m3 ==Dues received in advance, $20,000== // A liability, not revenue
+table Dues, December |
+- @d1 Paid for Year 2 | $20,000
+- @d3 Admission, and a magazine | __@d3b About $20,000__
+text @d4 So the dues are __@d4b* an exchange__, not a gift
+--- @de
+# The center has not __@ti4 earned the dues yet__
+journal December 31, Year 1
+- @de1 Dr __@de1+0.3 Membership dues revenue__ | 20,000
+- @de2 Cr __@de2+0.3 Dues received in advance__ | 20,000
+text @de3 Paying __@de3b more than it is worth__? // The extra is a contribution
 ```
 
-Now two that the bookkeeper put in revenue. [g1] A foundation sent $40,000 in advance on a grant. [g2] But the center only gets to keep it if it's accredited by June 30, [g3] and if it isn't, it has to send the money back. That's a barrier and a right of return, [cond] so it's conditional. [g4] It isn't revenue yet. It's a refundable advance, which is a liability. [m1] And in December, members paid $20,000 of dues, [m2] for Year 2. [ex] The dues buy admission and a magazine, [ex2] worth about what the members pay, [ex3] so it's an exchange, and the center hasn't earned any of it. [m3] That's a liability, too. Together, they take $60,000 out of net assets without donor restrictions.
+The second question is whether it's revenue yet. [g1] A foundation sent [g1b] $40,000 for general costs, and the bookkeeper recorded a contribution. But read [ti1] the letter. [g2] The center keeps the money only if it's accredited by June 30 of Year 2. [g3] If it isn't, the money goes back. [c1] That's a barrier, [c2] and a right of return, so the grant is conditional. [ge] The center has the cash, but it can't call it revenue. [ge1] So debit the revenue, to take it out, [ge2] and credit a refundable advance. That's [ti2] a liability. [ge3] If the center gets accredited in Year 2, [ge3b] it becomes revenue then. [du] The list of members has the same problem. [d1] In December, they paid $20,000 of dues [ti3] for Year 2. [d3] For that, they'll get admission and a magazine, [d3b] worth about what they paid. [d4] So this is [d4b] an exchange, like any sale, [de] and the center hasn't [ti4] earned it yet. [de1] Debit the revenue, [de2] and credit dues received in advance, which is another liability. [de3] If members pay [de3b] much more than the benefits are worth, the extra is a contribution.
 
-## Money in the wrong class (classes)
+## A restriction comes from a donor (classes)
 
 ```screen
-# Three amounts have to cross over
-svg h=560
-<text x="650" y="38" text-anchor="middle" style="font-weight: 500">Without donor restrictions</text>
-<text x="1370" y="38" text-anchor="middle" style="font-weight: 500">With donor restrictions</text>
-<path class="gr" d="M0 68H1680" fill="none" />
-<g data-at="e1"><text x="0" y="152" style="font-weight: 500">Endowment</text><text x="0" y="198" class="ax">A gift to keep forever</text></g>
-<road y="170" from="650" to="1370" data-at="e2" /><g data-at="e2"><text x="1010" y="128" text-anchor="middle">$150,000</text></g>
-<g data-at="t1"><text x="0" y="312" style="font-weight: 500">Truck</text><text x="0" y="358" class="ax">In service since May</text></g>
-<road y="330" from="1370" to="650" data-at="t2" /><g data-at="t2"><text x="1010" y="288" text-anchor="middle">$50,000</text></g>
-<g data-at="b1"><text x="0" y="472" style="font-weight: 500">Land reserve</text><text x="0" y="518" class="ax">Set aside by the board</text></g>
-<road y="490" from="1370" to="650" data-at="b2" /><g data-at="b2"><text x="1010" y="448" text-anchor="middle">$75,000</text></g>
+# An endowment gift is __@ti1 with donor restrictions__
+[left 38]
+image coin-sprout 1:1 w=470
+[right]
+big @e1 A family gave __@e1b $150,000 in cash__
+list plain
+- @e2 Invest it __@e2b forever__
+- @e3 Spend only __@e3b what it earns__
+--- @ef
+# The bookkeeper put it __@e4=yellow in the wrong class__
+table The family's $150,000 | In the books | Corrected
+- @e6 Its net assets | Without // donor restrictions | __@e6b* With // donor restrictions__
+- @e5 The cash itself | With all the // other cash | __@e5b* On a line // of its own__
+--- @tr
+# The truck __@ti2 ends a restriction__
+[left 38]
+image nature-truck 1:1 w=500
+[right]
+table The truck |
+- @r1 A donor's gift, to buy one | $50,000
+- @r2 What the truck cost | ((@r2b=black $60,000))
+- @r3 Released, now that it is in use | ((@r3b $50,000))
+text @r4 The other $10,000 __@r4b=yellow was never restricted__
+--- @rj
+# A release moves money __@ti5 from one class to the other__
+journal May, Year 1
+- @r5 Dr __@r5+0.3 Net assets with donor restrictions__ | 50,000
+- @r6 Cr __@r6+0.3 Net assets without donor restrictions__ | 50,000
+text @r7 __@r7b No asset or liability__ changes
+--- @bo
+# A vote of the board is __@ti3=yellow not a restriction__
+[left 38]
+image board 1:1 w=500
+[right]
+big @b1 The board saved $75,000 // __@b1b for more land__
+list plain
+- @b2 It can __@b2b change its mind__
+- @b3 So it stays __@b3b* without donor restrictions__
+--- @yb
+# At Yale, __@ti4 the board chose__ some of the endowment
+stack max=53.3 Yale's endowment, June 30, 2026: $53.3 billion
+- @y5 gray 43.2 __@y5b $43.2 billion__ ;; Donors restricted it
+- @y6 green 10.1 __@y6b* $10.1 billion__ ;; Yale's board chose it
+text @y7 Nearly all of the board's part // is __@y7b without donor restrictions__
+small Rounded, from Yale University's audited statements, year ended June 30, 2026
 ```
 
-The last three don't change the total. They just put money in the right class. [e1] A family gave $150,000 in cash as a permanent endowment, and the bookkeeper recorded it without donor restrictions. [e2] Move it over. The cash needs its own line, too, because the center can't spend it. [t1] Then the truck. A donor once gave $50,000 to buy a truck, and in May the center bought one for $60,000 and put it to work. The bookkeeper recorded the truck, but not the release. [t2] So move the donor's $50,000 back, and only the $50,000. The other $10,000 was never restricted. [b1] And the board set aside $75,000 to buy more land. The bookkeeper moved that to the restricted class, [b2] so move it right back. A board isn't a donor.
+The third question is the class, and a restriction has to come from a donor, not from the center itself. [e1] A family gave [e1b] $150,000 in cash. The center has to invest it [e2] [e2b] forever, [e3] and can spend only [e3b] what it earns. So that's a permanent endowment, and its class is [ti1] with donor restrictions. [ef] The bookkeeper put it [e4] in the wrong class. [e6] So move the $150,000 out of one, and [e6b] into the other. [e5] And since the center can't spend that cash, it gets [e5b] a line of its own. [tr] Next, the truck. [r1] A donor once gave $50,000 to buy one. In May, the center bought a truck [r2] for [r2b] $60,000, and put it to work. That's what the donor wanted, so [ti2] the restriction ends, [r3] and the center releases [r3b] $50,000. The bookkeeper missed that. [r4] Release only the gift, because the other $10,000 [r4b] was never restricted. [rj] [r5] Debit net assets with donor restrictions, [r6] and credit the other class. That [ti5] moves the money across, [r7] and [r7b] no asset or liability changes. [bo] Last, the board. [b1] It voted to save $75,000 [b1b] to buy more land, and the bookkeeper called that restricted. It's [ti3] not. [b2] The board can [b2b] change its mind next month, [b3] so move it back to [b3b] the class without donor restrictions. [yb] You can see that rule at Yale. [y5] Donors restricted [y5b] $43.2 billion of its endowment. [y6] The other [y6b] $10.1 billion is there because [ti4] the board chose to put it there, [y7] and nearly all of that is reported [y7b] without donor restrictions.
 
-## Add up the eight (total)
+## Add up all eight (total)
 
 ```screen
-# The last three add up to zero
-statement | Without donor // restrictions | With donor // restrictions | Total
-- @r0 Before | $900,000 | $310,000 | $1,210,000
-- @r1 1. Pledge | | (40,000) | (40,000)
-- @r2 2. Investments | 30,000 | | 30,000
-- @r3 3. Land | 80,000 | | 80,000
-- @r4 4. Grant | (40,000) | | (40,000)
-- @r5 5. Dues | (20,000) | | (20,000)
-- @r6 (hl@z) 6. Endowment | (150,000) | 150,000 | 0
-- @r7 (hl@z) 7. Truck | 50,000 | (50,000) | 0
-- @r8 (hl@z) 8. Land reserve | 75,000 | (75,000) | 0
-- (total) @r9 After | $925,000 | $295,000 | $1,220,000
+# The first five __@ti1 change the total__
+table | Without donor // restrictions | With donor // restrictions | Total
+- @r0 In the books | $900,000 | $310,000 | $1,210,000
+- @r1 Pledge | | (40,000) | (40,000)
+- @r2 Investments | 30,000 | | 30,000
+- @r3 Land | 80,000 | | 80,000
+- @r4 Grant | (40,000) | | (40,000)
+- @r5 Dues | (20,000) | | (20,000)
+- (total) @s1 So far | $950,000 | $270,000 | ((@s1b $1,220,000))
+--- @three
+# The last three __@ti2 do not__
+table | Without donor // restrictions | With donor // restrictions | Total
+- @three So far | $950,000 | $270,000 | $1,220,000
+- @r6 Endowment gift | (150,000) | 150,000 | __@z+0.1 0__
+- @r7 Truck | 50,000 | (50,000) | __@z+0.7 0__
+- @r8 Board's savings | 75,000 | (75,000) | __@z+1.3 0__
+- (total) @r9 Corrected | ((@r9b $925,000)) | ((@r9c $295,000)) | ((@r9d $1,220,000))
 ```
 
-Let's add them up. [r0] Start with $900,000 and $310,000. [r1] The pledge takes $40,000 from the second column. [r2] The investments [r3] and the land add to the first, [r4] and the grant [r5] and the dues come out of it. [r6] The endowment crosses one way, [r7] and the truck [r8] and the board's reserve cross the other. [r9] That leaves $925,000, and $295,000, for a total of $1,220,000. [z] Look at the last column. Moving money between classes can't change the total. Only a change in an asset or a liability can do that.
+Now add them up. [r0] The books started with $900,000, and $310,000. [r1] The pledge takes $40,000 out of the second column. [r2] The gain on investments [r3] and the land go into the first, [r4] and the grant [r5] and the dues come out of it. [ti1] Each of those changed an asset or a liability, so it changed the total too. [s1] It's [s1b] $1,220,000 so far. [three] Now the last three. [r6] The endowment gift moves one way, [r7] and the truck's release [r8] and the board's savings move the other. [z] In the total column, each one is zero. Moving money between the classes [ti2] doesn't change the total. [r9] So the center ends with [r9b] $925,000 without donor restrictions, [r9c] and $295,000 with them. That's still [r9d] $1,220,000.
 
-## The finished statement (statement)
+## The finished statement (finished)
 
 ```screen
-# The finished statement
-[left 48]
-table tight Assets |
+# The center has __@a6b $1,560,000 of assets__
+statement Panda Nature Center ;; Statement of financial position | Year 1
 - @a1 Cash | $200,000
-- @a2 Pledge receivable, net | 100,000
-- @a3 Investments, at fair value | 430,000
-- @a4 Cash for endowment | 150,000
-- @a5 Land, buildings, // and equipment, net | 680,000
-- @a6 (total) Total | $1,560,000
-[right]
-table tight Liabilities and net assets |
-- @l1 Payables and note | $280,000
-- @l2 Dues in advance | 20,000
-- @l3 Refundable advance | 40,000
-- @l4 (total) Total liabilities | $340,000
-- @n1 Without donor restrictions | 925,000
-- @n2 With donor restrictions | 295,000
-- @nt (total) Total net assets | $1,220,000
-- @n3 (total) Total | $1,560,000
+- @a2 Pledge receivable, __@a2+0.3 net__ | 100,000
+- @a3 Investments, __@a3+0.3 at fair value__ | 430,000
+- @a4 __@a4+0.3* Cash restricted for endowment__ | 150,000
+- @a5 Land, buildings, and equipment, net | 680,000
+- (total) @a6 Total assets | $1,560,000
+--- @ln
+# Its net assets are __@nt2 $1,220,000__
+statement Panda Nature Center ;; Statement of financial position | Year 1
+- @l1 Accounts payable and note payable | $280,000
+- @l2 __@l2+0.3 Dues received in advance__ | 20,000
+- @l3 __@l3+0.3 Refundable advance__ | 40,000
+- (total) @l4 Total liabilities | $340,000
+- @n1 Net assets __@n1b without donor restrictions__ | 925,000
+- @n2 Net assets with donor restrictions | 295,000
+- (total) @nt Total net assets | $1,220,000
+- (double) @n3 Total liabilities and net assets | $1,560,000
+--- @nr
+# The notes say __@ti4 what donors limited__
+stack max=295 With donor restrictions: $295,000
+- @d1 dark 150 __@d1+0.4 $150,000__ ;; The endowment
+- @d2 gray 100 __@d2+0.4 $100,000__ ;; The pledge
+- @d3 gray 45 __@d3+0.4 $45,000__ ;; Other gifts
+text @d4 The endowment is __@d4b kept forever__, // and the pledge comes __@d5 in two years__
+--- @lq
+# How much can it use for __@ti3 general expenses__?
+bridge h=300 $
+- @q1 (start) Financial // assets | 880
+- @q2 Limited // by donors | -295
+- @q3 Saved by // the board | -75
+- @q4 (total) Available | ((@q4+0.6* 510))
+text Land, buildings, and equipment // are __@q5=yellow not financial assets__
+small In thousands, within one year
 ```
 
-And here's the statement. [a1] Cash is $200,000, because [a4] the other $150,000 belongs to the endowment, on a line of its own. [a2] The pledge is net, [a3] the investments are at fair value, [a5] and property includes the donated land. [a6] That's $1,560,000 of assets. [l1] On the other side, there's what the center already owed, [l2] plus the dues [l3] and the refundable advance. [l4] That's $340,000. [n1] Then net assets, $925,000 without donor restrictions, including the board's $75,000, [n2] and $295,000 with. [nt] The statement has to show their total, too, and it's the same $1,220,000 we just added up. [n3] So the two sides match, and this time, the amounts behind them are right.
+Here's the finished statement. [a1] Cash is $200,000. [a2] The pledge is net, [a3] and the investments are at fair value. [a4] The endowment's cash is on its own line, [a5] and property has the new land in it. [a6] That's [a6b] $1,560,000. [ln] [l1] On the other side is what the center already owed, [l2] then the dues, [l3] and the refundable advance. [l4] That's $340,000 of liabilities. [n1] Net assets without donor restrictions [n1b] include the board's $75,000. [n2] Then come the ones with them. [nt] The statement has to show their total, too, [nt2] $1,220,000. [n3] And the two sides agree. [nr] The notes tell you [ti4] what donors limited: [d1] $150,000 for the endowment, [d2] $100,000 for the pledge, [d3] and $45,000 of other gifts, which the books already had right. [d4] The endowment is [d4b] kept forever, and the pledge won't be paid [d5] for two years. [lq] Another note says how much the center can use for [ti3] its general expenses within a year. [q1] It starts with $880,000 of financial assets, [q5] so there's no land or building. [q2] Take out what donors limited, [q3] and what the board saved, [q4] and $510,000 is left.
 
-## What to look for (recap)
+## Endowments that end, or lose value (endow)
 
 ```screen
-# What each document is telling you
+# A term endowment __@ti1 has an end__
+timeline 0..12 pad=0
+- @x1 1 January 1, Year 1 ;; A gift of $100,000
+- @x3 11 January 1, Year 6 ;; $100,000 is released
+- @x2 span green 1..11 Invested for five years
+list plain
+- @x2b During the term: __@x2c with donor restrictions__
+- @x4 After it: spend it, __@x4b* unless the donor named a purpose__
+--- @uw
+# An endowment can be __@ti2 underwater__
+[left 38]
+image below-the-line 1:1 w=500
+[right]
+table A permanent endowment |
+- @u1 The original gift | $1,000,000
+- @u2 Its fair value now | ((@u2b=black $920,000))
+- (total) @u3 Unrealized loss | __@u3b $80,000__
+--- @ul
+# The loss stays __@ti3 with donor restrictions__
+journal Bruin Community Foundation
+- @u4 Dr __@u4+0.3 Unrealized loss on endowment investments__ | 80,000
+- @u5 Cr __@u5+0.3 Investment in endowment__ | 80,000
+text @u6 In the notes: __@u6b the fair value__, __@u6c the original gifts__, // __@u6d the shortfall__, and the board's __@u6e spending policy__
+```
+
+Not every endowment lasts forever. [x1] Say that a donor gives Bruin Community Foundation $100,000, [x2] to be invested for five years. That's [ti1] a term endowment. [x2b] For five years, it's [x2c] with donor restrictions. [x3] Then the term ends, and the $100,000 is released. [x4] Bruin can spend it on anything, [x4b] unless the donor named a purpose. [uw] And an endowment can lose value. [u1] A donor gave Bruin $1,000,000 to keep forever, [u2] and after the market fell, it's worth [u2b] $920,000. When the value's below the original gift, it's called [ti2] underwater. [u3] Here, it's [u3b] $80,000 below. [ul] [u4] So debit an unrealized loss, [u5] and credit the investment. That loss is in the class [ti3] with donor restrictions, and the endowment stays there too. [u6] The notes give [u6b] the fair value, [u6c] the original gifts, [u6d] how far below it is, and [u6e] the board's policy on spending.
+
+## What each document tells you (recap)
+
+```screen
+# What each document __@ti1 tells you__
 recap
-- @r1 Pledge over years | @r1b Expected cash, then present value
-- @r2 Investments, donated land | @r2b Fair value
-- @r3 Conditional cash, next year's dues | @r3b A liability
-- @r4 Endowment | @r4b Restricted, on its own cash line
-- @r5 Asset put in service | @r5b Release the gift, and only the gift
-- @r6 Board vote | @r6b Still without donor restrictions
+- @r1 :calendar-clock: Pledge over years | @r1b __@r1b+0.2* Expected cash__, then today's value
+- @r2 :trending-up: Investments, donated land | @r2b __@r2b+0.2* Fair value__
+- @r3 :undo-2: Condition not met, or dues paid early | @r3b __@r3b+0.2* A liability__
+- @r4 :sprout: Endowment gift | @r4b __@r4b+0.2* With donor restrictions__, cash apart
+- @r5 :truck: Asset put to use | @r5b Release __@r5b+0.2* only the gift__
+- @r6 :vote: Vote of the board | @r6b __@r6b+0.2 Without donor restrictions__
 ```
 
-Here's what to look for on a simulation. [r1] For a pledge that's paid over years, [r1b] take the cash you expect, and then its present value. [r2] Investments and donated land [r2b] go at fair value. [r3] Cash with a condition, and next year's dues, [r3b] are liabilities. [r4] An endowment is [r4b] with donor restrictions, and its cash gets a separate line. [r5] When the thing a gift paid for goes into service, [r5b] release the gift, and only the gift. [r6] And a board vote [r6b] never makes money restricted.
-
-## Your turn (question)
-
-Now you try one from the book. Another bookkeeper made four errors, and you've seen all four kinds. This time, you only want to know which one changes the total. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only the grant changes the total
-[left 50]
-table fit The fix | What changes | The total
-- @t1 Board's reserve | Class | Same
-- @t2 Endowment gift | Class | Same
-- @t3 Release | Class | Same
-- (hl@t4) @t4 Grant advance | Liabilities | **Lower**
-[right]
-answers
-- @x1 Recording a board-designated ... ;; Back to the first class
-- @x2 Recording a perpetual ... ;; Over to the second class
-- @x3 Omitting the release ... ;; Out of the second class
-- @ok Crediting a conditional ...
-```
-
-Moving money between classes can't change the total, so look for the error that isn't about a class. [t1] [x1] The board's reserve goes back to the class without donor restrictions. The total stays the same. [t2] [x2] The endowment gift goes to the class with donor restrictions. Again, the total stays the same. [t3] [x3] The release takes money out of one class, and puts it in the other. It's the same story. [t4] [ok] But the grant is conditional, so the money that came in early isn't revenue at all. It's a refundable advance. Liabilities go up, and total net assets go down.
+So here's [ti1] what each document tells you. [r1] For a pledge over a few years, [r1b] take the cash you expect, and then its value today. [r2] Investments and donated land [r2b] go at fair value. [r3] If a condition isn't met, or the dues are for next year, [r3b] the cash is a liability. [r4] An endowment gift [r4b] is with donor restrictions, and its cash is kept apart. [r5] When the thing that a gift paid for is put to use, [r5b] release the gift, and nothing more. [r6] And what a board votes to save [r6b] stays without donor restrictions.
 
 ## Where to go next (outro)
 
-That's the whole statement, fixed. [links] The chapter on cpabear.com works through a bigger one, with the entry for every mistake, and it's free. [next] In the next video, a college gets two checks for the same building, and they land in different parts of the statement of cash flows. [date] See you there.
+When you see a trial balance on the exam, don't trust it just because it balances. Check it against the documents. [links] The chapter on cpabear.com works a bigger one, with every entry, and it's free. [next] Next, a college gets two checks for the same library, and they go in different parts of its statement of cash flows. [date] See you there.

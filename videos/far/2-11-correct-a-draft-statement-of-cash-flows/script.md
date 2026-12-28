@@ -1,319 +1,377 @@
 ---
 number: 2.11
-title: Simulation: correct a draft statement of cash flows
-subtitle: Ollerton Hardware Supply, part by part
+title: Simulation: correct a draft // statement of cash flows
+subtitle: Ollerton Hardware Supply, $156,000 off
 bear: laptop
-strip: Operating lines | Where each item goes | Two totals | Proof
-links: This simulation, three more on cash flows, and the chapter
+voice: Rob
+spoken: shine
+links: This simulation, more like it, and the chapter
 ---
 
-## A draft that does not reach the cash balance (hook)
+## Why cash changed (hook)
 
 ```screen
-[left 50]
-doc Draft statement of cash flows ;; Ollerton Hardware Supply
-- @ops Operating activities | 561,500
-- Investing activities | (358,000)
-- Financing activities | (265,000)
-- (total) (hl@down+0.6) @down Net decrease in cash | (61,500)
+# What is __@ti1 a statement of cash flows__ for?
+[left 38]
+image cash 1:1 w=500
 [right]
-doc Balance sheets ;; Ollerton Hardware Supply
-- @bs Cash, end of Year 2 | 412,000
-- Cash, end of Year 1 | 317,500
-- (total) (hl@up+0.4) @up Increase in cash | 94,500
-[full]
-note @quote A note at the bottom of the draft ;; "I could not find the difference."
+big @why It explains why cash changed // during the year
+list plain
+- @o __@o+0.1 Operating__
+- @i __@i+0.1 Investing__
+- @f __@f+0.1 Financing__
+--- @add
+# The parts have to __@add2* reach the cash at the end__
+cards h=165 join=+
+- @add+0.3 ![piggybank] Beginning // cash
+- @add+0.7 ![register] Operating
+- @add+1.1 ![factory-machine] Investing
+- @add+1.5 ![bank] Financing
+text @bad If they don't, something is wrong
+text @evn If they do, it can __@evn+0.6=yellow still be wrong__
+--- @sp
+# __@ti2 Spirit Airlines__ got the total right
+logo spirit-airlines
+table Cash flows, __@sm 2019__ | First | Corrected
+- Operating | ((@s1=black $409 million)) | ((@s2 $551 million))
+- Investing | (315 million) | @s2 (457 million)
+- Financing | (120 million) | @s2+0.2 (120 million)
+- (total) @s3 Change in cash | __@s3+0.5=black $(26 million)__ | __@s3+0.9=black $(26 million)__
+text @q3 Readers look at __@q3+1.2 operating__ to see what the business itself brings in
+small Rounded, from Spirit Airlines' Form 10-K/A for 2019, Note 22
 ```
 
-Ollerton Hardware Supply is about to send its statement of cash flows to the auditors. [ops] A staff accountant drafted it, [down] and the draft says that cash went down by $61,500. [bs] But look at the balance sheets. [up] Cash went up, by $94,500. [quote] At the bottom of the draft, the accountant left a note: "I could not find the difference." Now the draft is on your desk. [title] We'll find all $156,000 of that difference, and you'll see how to work a simulation like this one from start to finish.
+[ti1] A statement of cash flows explains [why] why a company's cash changed during the year. [o] Some of the change comes from operating, [i] some from investing, [f] and some from financing. [add] Add them to the cash at the beginning, and you have to [add2] reach the cash at the end. [bad] If you don't, something in the statement is wrong. [evn] But even when you do, it can still be wrong. [sp] That happened to [ti2] Spirit Airlines. In 2020, it said that its statement [sm] for 2019 had a mistake. [s1] It had subtracted $142 million in operating, [s2] and that belonged in investing. [s3] The change in cash was the same both times. [q3] But people look at operating to see what the business itself brings in. [title] In this video, we'll correct a whole draft. We'll see [view] what's on the screen, [gain signs liabs] correct the operating section line by line, [classify] and put five items where they belong. Then we'll [totals] fix the other two totals, [check] find every dollar that was missing, [under] and look at what goes under the statement.
 
 ## What is on the screen (view)
 
 ```screen
-# Know where everything is before you start
+# __@ti1 Ollerton Hardware Supply__ has a draft
+[left 38]
+image hardware-shop 1:1 w=500
+[right]
+big @who It sells building hardware // to contractors and stores
+list plain
+- @stf A staff accountant drafted // the __@stf+0.8 statement of cash flows__
+- @you __@you+0.2* You review it__
+--- @shot
+# There are __@ti2 three exhibits__ and three columns
 [left 68]
 shot exam-view.png
-- @exh (until@open) box 40,404,1908,200 ;; 1
-- @open (until@task) box 2008,228,940,1404 ;; 1
-- @task (until@cells) box 160,636,1620,572 ;; 2
-- @cells box 1332,1358,504,342 ;; 3
+- @exh (until@open) box 39,400,1912,208 ;; 1
+- @open (until@colb) box 2008,230,940,1400 ;; 1
+- @colb (until@colc) box 992,1230,341,468 ;; 2
+- @colc box 1333,1230,500,468 ;; 3
 [right]
 list numbers
 - @exh Exhibits ;; Each opens beside the task
-- @task The task ;; Three parts, so scroll down
-- @cells Answer cells ;; Yours to fill in
+- @colb Column B ;; What the draft says
+- @colc Column C ;; Yours, with a __@neg minus sign__ // for a negative amount
 [full]
 small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
---- @close
-# Column C is yours to fill in
-shot part-1.png w=1440
-- @colb (until@colc) box 872,70,346,592 ;; none
-- @colc box 1212,70,510,592 ;; none
-text @minus Enter a **minus sign** if it lowers cash, and a **zero** if it does not belong.
-```
-
-This is the simulation, in our practice exam view. It's linked below the video. [exh] Along the top are the exhibits: the balance sheets, the income statement with some ledger notes, and the draft. [open] Click one, and it opens beside the task. [task] The task is on the left. It has three parts, so you'll have to scroll. [cells] And these are the answer cells. [close] Here's part 1 up close. [colb] Column B is what the draft says. [colc] Column C is yours: the amount that should be there. [minus] If a line lowers cash, use a minus sign. If it doesn't belong in the operating section, enter a zero. So a zero is a real answer here.
-
-## Read what is asked first (plan)
-
-```screen
-# Read all three parts before you open an exhibit
-table Part | What it asks for | Where to look
-- @p1 1 | Six amounts in the operating section | Balance sheets, ledger notes
-- @p2 2 | Where five items are reported | Ledger notes
-- @p3 3 | Two totals, investing and financing | Ledger notes, balance sheets
---- @skip
-# Two facts are only there to distract you
-doc Notes from the general ledger ;; Prepared by the controller
-- @land Note 6: land acquired by issuing stock | $150,000
-- @app ~~@appx Note 6: the same land, appraised in December~~ | ~~@appx $165,000~~
-- @loc ~~@locx Note 9: line of credit, with nothing drawn on it~~ | ~~@locx $500,000~~
-note @rule When a fact answers none of the parts ;; Let it go, and move on.
-```
-
-Before you open an exhibit, read all three parts. [p1] Part 1 wants six amounts in the operating section. Three of them are changes in a balance, so you'll need the balance sheets. [p2] Part 2 asks where five items are reported. For that, you need to know what happened, and the controller's ledger notes tell you. [p3] Part 3 wants two totals, investing and financing, and the notes list most of those payments too. [skip] Some of what's in the ledger notes is there to distract you. [land] In note 6, Ollerton gets land worth $150,000. [app] In December, an appraiser says $165,000. [appx] What counts is the value when Ollerton got it, so skip the appraisal. [loc] In note 9, the bank approves a $500,000 line of credit. [locx] But nothing has been borrowed. [rule] When a fact doesn't answer any of the three parts, let it go.
-
-## Your turn first (try)
-
-```screen
-# Try it before we work it
-[left 58]
-list numbers
-- @go Open the simulation linked below the video
-- @time Give yourself about 20 minutes
-- @no Fill in every cell before you open **Show Correct Answer**
+--- @dr
+# The draft and the balance sheets __@ti3=yellow disagree__
+[left 52]
+doc Draft statement of cash flows ;; Ollerton Hardware Supply // Year 2
+- @dr+0.3 Operating | 561,500
+- @dr+0.3 Investing | (358,000)
+- @dr+0.3 Financing | (265,000)
+- (total) @d4 Change in cash | ((@d4+0.6=black (61,500)))
 [right]
-countdown Come back when you're done
+cap On __@bs the balance sheets__
+table Cash | Amount
+- @b1 Year 1 | $317,500
+- @b3 Year 2 | 412,000
+- (total) @b2 Change | ((@b2+0.4 $94,500))
+text @gap The gap: __@gap+0.3* $156,000__
+--- @plan
+# Don't look for __@ti4=yellow one number__
+[left 38]
+image search 1:1 w=480
+[right]
+big @p1 $156,000 may be many mistakes
+list plain
+- @p2 Correct __@p2+0.4* every line__
+- @p3 Then see if the gap // __@p3+0.5 is explained__
 ```
 
-You'll learn more from this video if you try the simulation first. [go] Open it from the link below. [time] Give yourself about 20 minutes, [no] and don't look at the correct answers until every cell is filled in. [stop] Stop the video here, and come back when you're done. [pause 8]
+[ti1] Ollerton Hardware Supply [who] sells building hardware to contractors and stores. [stf] A staff accountant has drafted its statement of cash flows, by the indirect method, [you] and you have to review it. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] There are [ti2] three exhibits along the top. [open] Click one, and it opens beside the task. [colb] Column B is what the draft says. [colc] Column C is for your answers. [neg] A negative amount needs a minus sign. [dr] Now look at the draft. [d4] It says that cash went down by $61,500. But on [bs] the balance sheets, [b1] cash went from $317,500 [b3] to $412,000. [b2] That's up by $94,500. [ti3] So the two disagree, [gap] and the gap is $156,000. [plan] Where do you start? Don't look for [ti4] one mistake of $156,000. [p1] It may be many, and some may hide others. [p2] So correct every line, [p3] and at the end, see if the whole gap is explained.
 
-## The gain (gain)
-
-```screen
-strip 1
-# The gain is already in net income
-[left 59]
-doc Ledger note 2: shelving equipment
-- @cost Cost | $160,000
-- @ad Accumulated depreciation | $118,000
-[right]
-stack @cash max=64 Cash received: $64,000
-- @bv gray 42 $42,000 ;; Carrying amount
-- @gain green 22 $22,000 ;; Gain
-[full]
-table tight Part 1 | Draft | Corrected
-- @row Gain on sale of equipment | 22,000 | @ans! **(22,000)**
-```
-
-Welcome back. Let's work part 1, starting with the gain on the equipment. [cost] Note 2 says the shelving cost $160,000, [ad] with accumulated depreciation of $118,000, [cash] and it sold for $64,000. [bv] It was on the books at $42,000, [gain] so the gain is $22,000. [row] The draft adds that gain. But it's already inside net income, so adding it counts it again. [ans] Take it out instead: minus $22,000. The cash from the sale belongs in investing.
-
-## Two signs that are backward (signs)
+## The gain was counted twice (gain)
 
 ```screen
-# The discount is expense with no cash in it
-[left 60]
-journal Ledger note 4
-- @dr Dr Interest expense | 4,000
-- Cr Discount on bonds payable | 4,000
+# The first line is __@ti1 a gain__
+[left 46]
+image old-shelving 4:3 w=620
 [right]
-list
-- @nocash No cash, so ==@addb add it back==
-- @prem Subtract only for a **premium**
-[full]
-table tight Part 1 | Draft | Corrected
-- @row Amortization of discount on bonds | (4,000) | @ans! **4,000**
---- @inv
-# Inventory went down, and that helps cash
-stack max=745 Inventory at the start of Year 2: $745,000
-- @i2 gray 702 $702,000 ;; Still there at the end
-- @i3 green 43
-text @i4 $43,000 was sold this year, but ==@i4+1 bought earlier==
-table tight Part 1 | Draft | Corrected
-- @irow Change in inventory | (43,000) | @ians! **43,000**
-```
-
-Next, the discount on the bonds. Note 4 says that interest expense includes $4,000 of amortization, and here's the entry behind it. [dr] Debit interest expense, credit the discount. [nocash] There's no cash in that entry. It works just like depreciation, [addb] so add it back. [row] The draft subtracted it. [prem] That's what you do for a premium, and it's easy to flip the two. [ans] The answer is plus $4,000. [inv] Now inventory. Ollerton started the year with $745,000 of it, [i2] and ended with $702,000. [i3] So $43,000 of the goods it sold weren't replaced. They're in cost of goods sold this year, [i4] but Ollerton bought them in an earlier year. They took none of this year's cash, so add the $43,000 back. [irow] The draft has it in parentheses, because inventory went down. [ians] But the sign follows the cash, not the account. Inventory down means plus $43,000.
-
-## One line missing, and one too many (liabs)
-
-```screen
-# To find a missing line, start from the balance sheet
-[left 50]
-list tight
-- (v@c1) @c1 Accounts receivable
-- (v@c1+0.6) Inventory
-- (v@c1+1.2) Prepaid rent
-- (v@c1+1.8) Accounts payable
-[right]
-list tight
-- (v@c2) @c2 Wages and interest payable
-- (v@c2+0.8) Income taxes, payable and deferred
-- (x@c3+0.5) @c3 Customer deposits ;; No line in the draft
-- (!@c4+0.5) @c4 Dividends payable ;; Has a line, but should it?
+table Shelving, sold in April | Amount
+- @g1 Cost | $160,000
+- @g2 Accumulated depreciation | (118,000)
+- (total) @g3 Carrying amount | ((@g3+0.4=black $42,000))
+eq @g4 $64,000 - $42,000
+eq @g5 = ((@g5+0.5 $22,000)) gain
 --- @two
-# Two liabilities went up, and only one belongs here
-buckets
-- @dep Customer deposits ;; From $15,000 to $27,000
-  - @dep2 Cash is in, but it is not revenue yet
-- @div Dividends payable ;; From $30,000 to $40,000
-  - @div2 Never in net income, so leave it out
-table tight Part 1 | Draft | Corrected
-- @r1 Change in customer deposits | Not included | @a1! **12,000**
-- @r2 Change in dividends payable | 10,000 | @a2! **0**
-```
-
-A missing line is harder to catch. So go down the balance sheets, and tick off each operating account that has a line in the draft. [c1] Receivables, inventory, prepaid rent, accounts payable. [c2] Wages and interest, income taxes, deferred taxes. [c3] Customer deposits? There's no line for it. [c4] And dividends payable has a line, but should it? [two] Take those two together. [dep] Customer deposits rose by $12,000. Contractors paid in advance for special orders. [dep2] So the cash is in the bank, but it isn't revenue yet. [r1] That's an operating liability, [a1] so add $12,000. [div] Dividends payable rose by $10,000. That's money owed to the owners. [div2] Dividends never go through net income, so there's nothing to adjust. They're a financing item. [r2] On this line, [a2] the answer is zero. But hold on to that $10,000, because part 3 needs it.
-
-## The total for part 1 (total)
-
-```screen
-strip done 1 @t2 $613,500
-# Fix the total without starting over
-table Part 1 | Draft | Corrected | Difference
-- @g Gain on sale of equipment | 22,000 | (22,000) | @g1! (44,000)
-- @d Amortization of discount on bonds | (4,000) | 4,000 | @d1! 8,000
-- @i Change in inventory | (43,000) | 43,000 | @i1! 86,000
-- @c Change in customer deposits | Not included | 12,000 | @k1! 12,000
-- @v Change in dividends payable | 10,000 | 0 | @v1! (10,000)
-- (total) @t Net cash from operations | 561,500 | @t2! ==@t2+0.4 613,500== | @t1! 52,000
-```
-
-The last line of part 1 is the total. The draft's other lines agree with the exhibits, so you can correct its total by the differences. [g] The gain goes from plus $22,000 to minus $22,000. [g1] A wrong sign counts double, so that changes the total by $44,000. [d] The discount goes from minus to plus, [d1] so up $8,000. [i] Inventory, the same way, [i1] up $86,000. [c] Customer deposits [k1] add $12,000, [v] and taking out dividends payable [v1] removes $10,000. [t1] The differences come to $52,000. [t] The draft said $561,500. [t2] So net cash provided by operating activities is $613,500.
-
-## Part 2, one question at a time (classify)
-
-```screen
-strip 2
-# Ask these questions, in this order
-flow
-- @q1 Did cash change hands? | No > @q1n Noncash disclosure
-- @q2 For a long-term asset? | Yes > @q2y Investing
-- @q3 For debt principal or owners? | Yes > @q3y Financing
-- (end) @q4 Operating, including interest
---- @machine
-# The Kentmore machine has two answers
-[left 50]
-tacct Note payable, Kentmore Equipment
-- @paid left Paid | 18,000
-- @buy right Machine | 90,000
-- @bal right (total) Ending | 72,000
+# The gain is __@ti2 part of the $64,000__
+stack max=64000 Cash from the sale: __@w1 $64,000__
+- @two+0.4 gray 42000 $42,000 ;; Carrying amount
+- @w2 green 22000 __@w2+0.4 $22,000__ ;; The gain
+list plain
+- @w3 All of it goes in __@w3+0.4 investing__
+- @w4 The gain is also in __@w4+0.5=yellow net income__
+- @w5 So operating __@w5+0.4* takes the gain out__
+--- @both
+# The draft got __@ti3=yellow both halves__ wrong
+table The sale of the shelving | Draft | Correct
+- @h1 Operating: the gain | __@h1+0.6=yellow 22,000__ | @h2 ((@h2+0.4 (22,000)))
+- @h3 Investing: the cash | __@h3+0.6=yellow 42,000__ | @h4 ((@h4+0.4 64,000))
+--- @nt
+# A wrong sign __@ti4* counts twice__
+[left 38]
+image calculator-tape 1:1 w=480
 [right]
-list
-- @buy2 Noncash disclosure ;; Ollerton signed a note and paid nothing
-- @paid2 Financing ;; Cash went out to repay a debt
+big The draft added $22,000
+list plain
+- @nt3 Take it out: __@nt3+0.5 22,000__
+- @nt4 Then subtract it: __@nt4+0.5 22,000__
+- @nt2 Operating falls by __@nt2+0.5* $44,000__
+```
+
+The first line is [ti1] a gain on the sale of equipment. In April, the company sold some shelving. [g1] It had cost $160,000, [g2] with $118,000 of accumulated depreciation, [g3] so its carrying amount was $42,000. [g4] It sold for $64,000 in cash, [g5] so the gain is $22,000. [two] Where does that go? The company received [w1] $64,000, [w2] and [ti2] the gain is part of it. [w3] All of that cash goes in investing. [w4] But the gain is in net income, too, and that's where the operating section begins. [w5] So you take it out of operating, or it counts twice. [both] The draft got [ti3] both halves wrong. [h1] It added the gain, [h2] and the answer is negative $22,000. [h3] And in investing, it showed only the carrying amount, [h4] when the company received $64,000. [nt] Notice that a wrong sign [ti4] counts twice. [nt3] You take out the $22,000 that was added, [nt4] and then you subtract $22,000. [nt2] So operating falls by $44,000.
+
+## Two more wrong signs (signs)
+
+```screen
+# __@ti1 The discount__ used no cash
+[left 38]
+image bond 1:1 w=480
+[right]
+big @i1 Interest expense: $64,000
+list plain
+- @i2 Of that, __@i2+0.3 $4,000 is amortization__ // of the discount
+- @i3 __@i3+0.3=yellow Nobody paid__ that part
+- @i4 Add it back: __@i4+0.6* 4,000__
+text @i5 A premium goes the other way: subtract it
+--- @inv
+# __@ti2 Inventory__ went down
+stack max=745000 At the end of Year 1
+- @v1 gray 745000 __@v1+0.6 $745,000__
+stack max=745000 At the end of Year 2
+- @v2 gray 702000 __@v2+0.5 $702,000__
+- @v3 green 43000 __@v3+0.5 $43,000__ ;; Sold, not replaced
+text @v5 In cost of goods sold, but __@v5+0.6=yellow not bought this year__
+text @v4 Add it back: __@v4+0.6* 43,000__
+--- @rule
+# Check __@ti3 every sign__ the same way
+buckets h=210
+- @r1 ![warehouse] Assets go __@r1+0.5=yellow the other way__
+  - @r2 Receivables up: // subtract 45,000
+  - @r3 Inventory down: // add 43,000
+- @r4 ![bills] Liabilities go __@r4+0.5* the same way__
+  - @r5 Accounts payable up: // add 22,000
+  - @r6 Accrued wages down: // subtract 6,000
+```
+
+The next two lines have the wrong sign. The first is [ti1] the bond discount. [i1] Interest expense is $64,000, [i2] and $4,000 of that is amortization of the discount. [i3] It made net income smaller, but nobody paid it. [i4] So you add it back, and the answer is $4,000. [i5] A bond premium goes the other way. You subtract it. [inv] The second is [ti2] inventory. [v1] It went from $745,000 [v2] to $702,000. [v3] So the company sold $43,000 more goods than it bought. [v5] That $43,000 is in cost of goods sold, but it wasn't bought this year. [v4] So you add it back. [rule] You can check [ti3] every sign the same way. [r1] An asset goes the other way from cash. [r2] Receivables went up, so subtract. [r3] Inventory went down, so add. [r4] A liability goes the same way as cash. [r5] Accounts payable went up, so add. [r6] Accrued wages went down, so subtract.
+
+## Who does the company owe? (liabs)
+
+```screen
+# The draft left out __@ti1 customer deposits__
+[left 42]
+image door-order 1:1 w=520
+[right]
+big @c1 Contractors pay early // for __@c1b special orders__
+table Customer deposits | Amount
+- @c2 Year 1 | $15,000
+- @c2+0.4 Year 2 | 27,000
+- (total) @c3 Add in operating | ((@c3+0.5 $12,000))
+--- @div
+# Not every liability is __@ti2 operating__
+buckets h=230
+- @div+0.3 ![door-order] Customer deposits
+  - @o1+0.2 Owed to __@o1+0.8 customers__
+  - @o2 __@o2+0.3* Operating__: 12,000
+- @div+0.5 ![shareholders] __@o0 Dividends payable__
+  - @o0b Up 10,000, so the draft __@o0b+1.6=yellow added it__
+  - @o3+0.2 Owed to __@o4 shareholders__
+  - @o5 __@o5+0.3* Financing__
+  - @o6 The operating answer: __@o6+0.4=yellow 0__
+--- @op
+# The operating section, __@ti3 corrected__
+bridge h=430 $
+- @t1 (start) Draft | ((@t1+0.5=black 561500))
+- @t2 The gain | -44000
+- @t3 Two wrong signs | +94000
+- @t4 Two liabilities | +2000
+- @t5 (total) Correct | ((@t5+0.5 613500))
+```
+
+Two lines are left, and both are liabilities. The draft has no line for [ti1] customer deposits. [c1] Contractors pay early for [c1b] special orders. The company has the cash, but it hasn't earned the revenue yet. [c2] Those deposits went from $15,000 to $27,000, [c3] so you add $12,000. [div] The other one is [o0] dividends payable. [o0b] It went up by $10,000, and the draft added that in operating. But [ti2] not every liability is operating. Ask who the company owes. [o1] The deposits are owed to customers, [o2] and that's operating. [o3] The dividends are owed [o4] to shareholders, [o5] and paying them is financing. [o6] So the answer in operating is zero. [op] Now [ti3] correct the total. [t1] The draft had $561,500. [t2] The gain takes away $44,000. [t3] The two wrong signs add $8,000 and $86,000. [t4] The two liabilities add $12,000 and take away $10,000. [t5] The answer is $613,500.
+
+## Which section, or none? (classify)
+
+```screen
+# __@ti1=yellow No cash__ moved for this machine
+[left 40]
+image factory-machine 1:1 w=500
+[right]
+big @m1 A packaging machine, for $90,000
+list plain
+- @m2 Paid with __@m2+0.4 a three-year note__ // to the seller
+- @m3 The purchase is __@m3+0.6* not on the statement__
+- @m4 __@m4+0.8 Disclosed__ as a noncash investing // and financing activity
+--- @lnd
+# __@ti4=yellow No cash__ for the land, either
+[left 40]
+image empty-lot 1:1 w=500
+[right]
+big @l1 Land, for 5,000 new shares
+list plain
+- @l2 Fair value that day: __@l2+0.6* $150,000__
+- @l3 December appraisal: $165,000
+- @l4 __@l4+0.3=yellow Changes nothing__ here
+--- @pay
+# Paying the seller is __@ti2 financing__ here
+timeline pad=0 12..36
+- @pay+0.2 year gray 12..24 Year 2
+- @pay+0.2 year gray 24..36 Year 3
+- @k1 20 __@k1+0.4 September 1__ ;; The machine, for __@k5 a note__
+- @k2 23.5 ^ __@k2+0.6* $18,000 of principal__ ;; Financing: it repays debt
+note @k3 Paid at the purchase, or soon after? ;; Then the payment is __@k4 investing__: it buys the machine.
 --- @five
-strip done 2 @e2 5 items placed
-# The five answers
-table Part 2 | Reported as
-- @a $64,000 received for the shelving | @a2! **Investing**
-- @b Machine acquired by signing a note | @b2! **Noncash disclosure**
-- @c $18,000 of principal paid on that note | @c2! **Financing**
-- @d Land acquired by issuing stock | @d2! **Noncash disclosure**
-- @e Interest paid on the bonds and notes | @e2! **Operating**
+# The __@ti3 five items__ of Part 2
+cards h=165
+- @a1 ![old-shelving] Cash for // the shelving ;; __@a1+0.8 Investing__
+- @a2 ![factory-machine] The machine ;; __@a2+0.8 Disclosed__
+- @a3 ![loan] Principal // on the note ;; __@a3+0.8 Financing__
+- @a4 ![empty-lot] The land ;; __@a4+0.8 Disclosed__
+- @a5 ![coins] Interest paid ;; __@a5+0.8* Operating__
 ```
 
-Part 2. Five items, and you pick where each one is reported. Ask the same questions about each. [q1] Did cash change hands? [q1n] If it didn't, the item isn't in the statement. It's disclosed as a noncash investing and financing activity. [q2] If it did, was the cash for buying or selling a long-term asset, or an investment? [q2y] That's investing. [q3] Was it borrowing, repaying principal, or dealing with the owners? [q3y] Financing. [q4] What's left is operating, and that includes interest. [machine] The hard one is the packaging machine from Kentmore, because one purchase gives you two answers. [buy] Ollerton got a $90,000 machine by signing a three-year note. [buy2] No cash moved, so you disclose it. [paid] Later in the year, Ollerton paid $18,000 of principal. [paid2] That is cash, and it repays a debt, so it's financing. It isn't investing, even though the debt was for a machine. [bal] That leaves $72,000, which is what the balance sheet shows. [five] So here are all five. [a] The $64,000 for the shelving [a2] is investing. The draft reported only the $42,000 carrying amount. [b] The machine [b2] is a noncash disclosure, [c] and the principal [c2] is financing. [d] The land for stock [d2] is noncash too. [e] And interest paid [e2] is operating under U.S. GAAP.
+Part 2 asks where five items go. Take [m1] the packaging machine, for $90,000. [m2] The company gave the seller a three-year note. [ti1] No cash moved, [m3] so the purchase isn't on the statement at all. [m4] You disclose it, as a noncash investing and financing activity. [lnd] The company also got some land, [l1] for 5,000 new shares of its own. [ti4] No cash there, either. [l2] So you disclose it, at its fair value of $150,000. [l3] In December, an appraisal said $165,000, [l4] but that changes nothing here. [pay] But the payments on the machine's note are cash. [k1] The machine came in September, [k2] and by the end of the year, the company had paid $18,000 of principal. [ti2] That's financing, because it repays debt. [k3] When a company pays for equipment at the purchase, or soon after it, [k4] that payment is investing. This was [k5] a loan from the seller, over three years. [five] So here are [ti3] all five. [a1] The cash from the shelving is investing. [a2] The machine is only disclosed. [a3] The principal is financing. [a4] The land is only disclosed, too. [a5] And interest paid is operating, even though the debt is financing.
 
-## Investing: how was it paid for? (investing)
+## The other two totals (totals)
 
 ```screen
-strip 3
-# The $400,000 of new equipment was not all cash
-[left 48]
-table Equipment | At cost
-- @beg Start of Year 2 | 1,600,000
-- @sold Shelving sold | (160,000)
-- @add Added | 400,000
-- @fin (total) End of Year 2 | 1,840,000
+# The draft put __@ti1=yellow the note__ in investing
+stack max=400000 Equipment in the draft: __@e1 $400,000__
+- @e2 green 310000 $310,000 ;; Paid, for forklifts and racking
+- @e3 (hatch) 90000 __@e3+0.4=yellow $90,000__ ;; The note
+list plain
+- @e7 The note __@e7+0.4* comes out__
+--- @inv
+# __@ti4 Investing__, corrected
+[left 38]
+image forklift 1:1 w=480
 [right]
-stack max=400 Equipment added: $400,000
-- @cash gray 310 $310,000 ;; Paid in cash
-- @note green 90 $90,000 ;; Note
-list
-- @only Only the **cash** is an investing outflow
-```
-
-Part 3 asks for two totals. Start with investing. The draft says that Ollerton spent $400,000 on equipment. [beg] Equipment started the year at $1.6 million. [sold] The shelving took out $160,000. [fin] It ended at $1.84 million, [add] so $400,000 must have been added. That math is right, but it doesn't say how the equipment was paid for. [cash] Note 3 does: $310,000 in cash, [note] and $90,000 with the Kentmore note. [only] Only the cash is an investing outflow.
-
-## Financing: declared or paid? (dividends)
-
-```screen
-# Dividends declared are not dividends paid
-[left 55]
+table Investing | Amount
+- @e4 From the shelving | $64,000
+- @e5 Equipment, in cash | (310,000)
+- (total) @e6 Total | ((@e6+0.5 $(246,000)))
+--- @dv
+# Dividends __@ti2 paid__, not declared
+[left 38]
+image shareholders 4:3 w=520
+[right]
 tacct Dividends payable
-- @paid left Paid | @paid! **110,000**
-- @beg right Beginning | 30,000
-- @decl right Declared | 120,000
-- @fin right (total) Ending | 40,000
-[right]
-list
-- @draft The draft reports what was **declared**
-- @here The $10,000 increase belongs here, not in operating
---- @sum
-strip done 3 @ftot -$246,000 and -$273,000
-# The two totals
-[left 44]
-statement Investing activities
-- @i1 Shelving sold | 64,000
-- @i2 Equipment bought | (310,000)
-- (double) @itot Net cash used | (246,000)
-[right]
-statement Financing activities
-- @f1 Repayment of bank note | (100,000)
-- @f2 Principal, Kentmore note | (18,000)
-- @f3 Dividends paid | (110,000)
-- @f4 Purchase of treasury stock | (45,000)
-- (double) @ftot Net cash used | (273,000)
+- @d1 right Beginning | 30,000
+- @d2 right __@d6=yellow Declared__ | 120,000
+- @d3 right (total) Ending | 40,000
+- @d5 left Paid | ((@d5+0.5 110,000))
+--- @fin
+# __@ti3 Financing__ was missing a payment
+table Financing | Draft | Correct
+- @f1 Bank note | (100,000) | (100,000)
+- @f2 Note for the machine | __@f2+0.4=yellow Not included__ | (18,000)
+- @f3 Dividends | __@f3+0.4=yellow (120,000)__ | (110,000)
+- @f4 Treasury stock | (45,000) | (45,000)
+- (total) @f5 Total | $(265,000) | ((@f5+0.6 $(273,000)))
 ```
 
-Financing has a trap of its own. The board declared $120,000 of dividends, [draft] and the draft reports all of it as paid. Check that against dividends payable. [beg] At the start of the year, Ollerton owed its stockholders $30,000. [decl] Declaring dividends added $120,000. [fin] At the end of the year, it still owed $40,000. [paid] So it must have paid $110,000. [here] That's where the $10,000 from part 1 goes. [sum] Now add up the totals. [i1] Investing: $64,000 from the shelving, [i2] minus $310,000 for equipment. [itot] That's minus $246,000. [f1] Financing: $100,000 on the bank note, [f2] the $18,000 on the Kentmore note that the draft left out, [f3] $110,000 of dividends, [f4] and $45,000 for treasury stock. [ftot] That's minus $273,000. Both cells need the minus sign.
+Part 3 asks for the other two totals. In investing, the draft had [e1] $400,000 of equipment. [e2] The company paid $310,000 in cash, for forklifts and racking. [e3] The other $90,000 is [ti1] the note, [e7] so it comes out. [inv] Now correct [ti4] the total. [e4] Investing is $64,000 in, [e5] and $310,000 out. [e6] That's negative $246,000. [dv] For financing, you need the dividends that were [ti2] paid. [d1] The company owed $30,000 at the beginning. [d2] It declared $120,000, [d3] and it owed $40,000 at the end. [d5] So it paid $110,000. The draft used [d6] the amount declared. [fin] Now add up [ti3] financing. [f1] The bank note is $100,000. [f2] The draft left out the $18,000 on the machine's note. [f3] The dividends are $110,000, [f4] and the company bought $45,000 of its own stock. [f5] That's negative $273,000.
 
-## Prove it (check)
+## Where the $156,000 was (check)
 
 ```screen
-strip 4
-strip done 4 @e Agrees at $412,000
-# Does it reach the cash on the balance sheet?
-bridge h=400 max=960 $
-- @s (start) Cash, Year 1 | 317.5
-- @o Operating | +613.5
-- @i Investing | -246
-- @f Financing | -273
-- @e (total) Cash, Year 2 | 412
-small @s In thousands of dollars
---- @found
-# Where the $156,000 was
-table | Draft | Corrected | Difference
-- @fo Operating activities | 561,500 | 613,500 | 52,000
-- @fi Investing activities | (358,000) | (246,000) | 112,000
-- @ff Financing activities | (265,000) | (273,000) | (8,000)
-- (total) (hl@ft+0.5) @ft Change in cash | (61,500) | 94,500 | 156,000
---- @limit
-# A total that agrees can still hide a mistake
-table Dividends | Draft | Corrected
-- @l1 Operating: change in dividends payable | 10,000 | 0
-- @l2 Financing: dividends paid | (120,000) | (110,000)
-- (total) @l3 Effect on the change in cash | (110,000) | (110,000)
-note @l4 Two mistakes that cancel ;; So check that each line is in the right section, too.
+# Does it reach __@ti1 the balance sheet__?
+bridge h=430 $
+- @x1 (start) Year 1 | 317500
+- @x2 Operating | +613500
+- @x3 Investing | -246000
+- @x4 Financing | -273000
+- @x5 (total) Year 2 | ((@x5+0.5 412000))
+--- @wh
+# Now explain __@ti2 the whole gap__
+table Section | Draft | Correct | Difference
+- @y1 Operating | 561,500 | 613,500 | __@y1+0.8 52,000__
+- @y2 Investing | (358,000) | (246,000) | __@y2+0.8 112,000__
+- @y3 Financing | (265,000) | (273,000) | __@y3+0.8 (8,000)__
+- (total) @y4 Change in cash | (61,500) | 94,500 | ((@y4+0.5 156,000))
+text @y5 Investing: $90,000 for __@y5+0.3 the note__, and $22,000 for __@y6 the gain__
+--- @hid
+# Two mistakes __@ti3* hid each other__
+[left 52]
+image tug 4:3 w=640
+[right]
+big The dividends
+list plain
+- @z1 Operating was __@z1+0.5 $10,000 too high__
+- @z2 Financing was __@z2+0.5 $10,000 too low__
+- @z3 The total __@z3+0.4 didn't move__
+- @z5 Alone, they would still // __@z5+1.2=yellow match the balance sheet__
+text @z4 Check __@z4+0.5* each line__, not only the total
 ```
 
-One more step: prove it. [s] Start with the cash at the beginning of the year, $317,500. [o] Add $613,500 from operations. [i] Take away $246,000 for investing, [f] and $273,000 for financing. [e] You land on $412,000, exactly the cash on the balance sheet. [found] And here's the difference that nobody could find. [fo] The draft was $52,000 too low in operating, [fi] $112,000 too low in investing, [ff] and $8,000 too high in financing. [ft] Net those three, and there's the whole $156,000. [limit] But be careful with a total that agrees. Look at the dividends again. [l1] The draft had $10,000 in operating that didn't belong, [l2] and $10,000 too much paid out in financing. [l3] Together, the effect on cash is the same as in the correct statement. [l4] Two mistakes canceled out, and the total would never have told you. So check that each line is in the right section, too.
+[x1] Now prove it. Begin with $317,500. [x2] Add operating, [x3] take away investing, [x4] take away financing, [x5] and you get $412,000. That's the cash on [ti1] the balance sheet. [wh] Then explain [ti2] the whole gap. [y1] Operating was too low by $52,000. [y2] Investing was off by $112,000: [y5] $90,000 for the note, [y6] and $22,000 for the gain. [y3] Financing goes the other way, by $8,000. [y4] Together, that's $156,000. [hid] But look at the dividends. [z1] The draft added $10,000 in operating that didn't belong there. [z2] And in financing, it took away $10,000 too much. [z3] In the total, [ti3] the two mistakes hid each other. [z5] If those were the only ones, the draft would match the balance sheet, and still be wrong. [z4] So check each line, and not only the total.
 
-## The habits to keep (recap)
+## What goes under the statement (under)
 
 ```screen
-# Five habits for any simulation
+# What else does a company __@ti3 show__?
+cards h=230
+- @u5 ![coins] Interest paid
+- @u6 ![tax-return] Income taxes paid
+- @u7 ![contract] Noncash investing // and financing
+text @u8 The indirect method hides the first two __@u8+1.4=yellow in net income__
+text @u9 Work them out __@u9+0.6 from the exhibits__
+--- @it
+# How much __@ti1 interest__ was paid?
+table Interest | Amount
+- @u1 Interest expense | $64,000
+- @u2 Discount, never paid | (4,000)
+- @u3 Interest payable went down | 2,000
+- (total) @u4 Interest paid | ((@u4+0.4 $62,000))
+--- @tx
+# And how much __@ti2 income tax__?
+table Income taxes | Amount
+- @w6 Income tax expense | $122,500
+- @w7 Deferred | (12,000)
+- @w8 Taxes payable went up | (8,000)
+- (total) @w9 Income taxes paid | ((@w9+0.4 $102,500))
+--- @nc
+# The draft disclosed only __@ti4=yellow one__ of these
+cards h=260
+- @n1 ![empty-lot] The land, for shares ;; __@n1+0.8 $150,000__: in the draft
+- @n2 ![factory-machine] The machine, for a note ;; __@n2+0.8 $90,000__: __@n3=yellow left out__
+```
+
+The simulation ends there, but the statement doesn't. A company also has to [ti3] show [u5] the interest that it paid, [u6] the income taxes that it paid, [u7] and the noncash items. [u8] The indirect method hides the first two in net income, [u9] so work them out from the same exhibits. [it] First, [ti1] the interest. [u1] The expense was $64,000. [u2] Take out the $4,000 of discount, since nobody paid it. [u3] Interest payable went down by $2,000, so the company paid that much more. [u4] It paid $62,000. [tx] Next, [ti2] the taxes. [w6] The expense was $122,500. [w7] $12,000 of it is deferred, [w8] and taxes payable went up by $8,000. [w9] So the company paid $102,500. [nc] And the noncash items? [n1] The land is in the draft, at $150,000. [n2] But the $90,000 machine [n3] was left out, so it disclosed only [ti4] one of the two.
+
+## Six checks for your next draft (recap)
+
+```screen
+# __@ti1 Six checks__ for a statement of cash flows
 recap
-- @r1 Read every part first | @r1b Six amounts, five items, two totals
-- @r2 Skip what no part asks about | @r2 The appraisal, the credit line
-- @r3 Follow the cash, then pick the sign | @r3 Inventory down, cash up
-- @r4 Correct the draft, do not rebuild it | @r4b $561,500 + $52,000
-- @r5 Prove the total | @r5 $412,000 of cash
+- @r1 :trending-up: Take a gain out | @r1b The __@r1b+0.3* whole price__ is investing
+- @r2 :arrow-up-down: Check every sign | @r2b A wrong one __@r2b+0.3* counts twice__
+- @r3 :users: Ask who is owed | @r3b Shareholders: __@r3b+0.3* financing__
+- @r4 :ban: No cash, no line | @r4b __@r4b+0.2* Disclose it__ under the statement
+- @r5 :coins: Use dividends paid | @r5b __@r5b+0.3* Not declared__
+- @r6 :search-check: Prove the cash | @r6b Then __@r6b+0.3* check each section__, too
 ```
 
-Most of what we did here works on any simulation. [r1] Read every part first, [r1b] so you know what you're looking for. [r2] Skip the facts that no part asks about. [r3] Follow the cash, and then pick the sign. [r4] When you're given a draft, correct it. [r4b] You don't have to rebuild it. [r5] And when the exhibits give you a number to land on, prove that you land on it.
+Here are [ti1] six checks to take with you. [r1] Take a gain out of operating, [r1b] because the whole price is in investing. [r2] Check every sign, [r2b] since a wrong one counts twice. [r3] For a liability, ask who the company owes. [r3b] If it's the shareholders, it's financing. [r4] When no cash moved, there's no line on the statement. [r4b] Disclose it under the statement. [r5] Use the dividends that were paid, [r5b] and not the ones declared. [r6] And prove the cash, [r6b] but then check that each amount is in the right section.
 
 ## Where to go next (outro)
 
-That's one whole simulation. [links] It's free on cpabear.com, with three more on cash flows and the full chapter. [next] In the next video, we'll do another kind: a note to the financial statements, with errors in it for you to find. [date] See you there.
+The total can't show you which line is wrong, so check them all. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter on the statement of cash flows. [next] In the next video, we'll review a note to the financial statements, one sentence at a time. [date] See you there.

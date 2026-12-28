@@ -44,631 +44,631 @@ The company consented to
 a $35 million penalty,
 
 10
-00:00:35,469 --> 00:00:38,506
+00:00:35,469 --> 00:00:38,426
 without admitting or denying the findings.
 
 11
-00:00:38,506 --> 00:00:41,186
+00:00:39,976 --> 00:00:42,656
 It's easy to look after a
 record while you're using it.
 
 12
-00:00:41,186 --> 00:00:43,026
+00:00:42,656 --> 00:00:44,496
 This is about the rest of its life.
 
 13
-00:00:43,166 --> 00:00:46,782
+00:00:44,636 --> 00:00:48,252
 In this video, we'll follow one customer
 record from the day it's made to
 
 14
-00:00:46,782 --> 00:00:48,306
+00:00:48,252 --> 00:00:49,776
 the day it's destroyed.
 
 15
-00:00:49,208 --> 00:00:53,148
+00:00:51,394 --> 00:00:55,334
 Nora's renting skis for the first
 time, and the shop gives her a form.
 
 16
-00:00:53,148 --> 00:00:54,818
+00:00:55,334 --> 00:00:57,005
 It needs her name and her phone number,
 
 17
-00:00:54,818 --> 00:00:56,848
+00:00:57,005 --> 00:00:59,034
 in case she forgets to bring them back.
 
 18
-00:00:57,108 --> 00:00:59,622
+00:00:59,294 --> 00:01:01,809
 It needs her boot size,
 and it needs her weight,
 
 19
-00:00:59,622 --> 00:01:01,726
+00:01:01,809 --> 00:01:03,913
 because that's how you set the bindings,
 
 20
-00:01:01,726 --> 00:01:04,128
+00:01:03,913 --> 00:01:06,314
 so that the ski lets go when she falls.
 
 21
-00:01:04,408 --> 00:01:09,648
+00:01:06,594 --> 00:01:11,834
 If somebody types 1,400 in place of
 140, the computer should say no.
 
 22
-00:01:09,828 --> 00:01:11,728
+00:01:12,014 --> 00:01:13,914
 And then it asks for her date of birth.
 
 23
-00:01:11,968 --> 00:01:12,588
+00:01:14,154 --> 00:01:14,774
 Why?
 
 24
-00:01:12,588 --> 00:01:14,428
+00:01:14,774 --> 00:01:16,614
 So that they can send her a coupon.
 
 25
-00:01:14,528 --> 00:01:15,548
+00:01:16,714 --> 00:01:17,734
 Leave that out.
 
 26
-00:01:15,548 --> 00:01:17,488
+00:01:17,734 --> 00:01:19,674
 Nobody can steal what you don't have.
 
 27
-00:01:17,668 --> 00:01:21,548
+00:01:19,854 --> 00:01:23,734
 For the rest, tell her what it's
 for, and ask her when you have to.
 
 28
-00:01:21,548 --> 00:01:22,868
+00:01:23,734 --> 00:01:25,054
 Then put a label on it.
 
 29
-00:01:23,028 --> 00:01:26,848
+00:01:25,214 --> 00:01:29,034
 Is it public, internal,
 confidential, or restricted?
 
 30
-00:01:27,008 --> 00:01:29,754
+00:01:29,194 --> 00:01:31,941
 Restricted is for what would
 hurt the most if it got out,
 
 31
-00:01:29,754 --> 00:01:31,528
+00:01:31,941 --> 00:01:33,714
 and personal data goes there.
 
 32
-00:01:31,708 --> 00:01:34,048
+00:01:33,894 --> 00:01:36,234
 Everything after this
 depends on that label.
 
 33
-00:01:34,917 --> 00:01:36,237
+00:01:37,836 --> 00:01:39,156
 So now there's a record.
 
 34
-00:01:36,237 --> 00:01:39,877
+00:01:39,156 --> 00:01:42,796
 It goes through five stages, and
 each one needs something else.
 
 35
-00:01:39,977 --> 00:01:42,577
+00:01:42,896 --> 00:01:45,496
 You collect it, and you
 take only what you need.
 
 36
-00:01:42,577 --> 00:01:43,557
+00:01:45,496 --> 00:01:46,476
 You store it.
 
 37
-00:01:43,557 --> 00:01:47,237
+00:01:46,476 --> 00:01:50,156
 So you encrypt it, you back it up,
 and you decide who can open it.
 
 38
-00:01:47,237 --> 00:01:48,157
+00:01:50,156 --> 00:01:51,076
 You use it.
 
 39
-00:01:48,157 --> 00:01:50,757
+00:01:51,076 --> 00:01:53,676
 The shop looks her up, and
 it changes her weight.
 
 40
-00:01:50,757 --> 00:01:53,717
+00:01:53,676 --> 00:01:56,636
 It also sends her name to the
 ski school down the road.
 
 41
-00:01:53,717 --> 00:01:55,057
+00:01:56,636 --> 00:01:57,976
 That's still use.
 
 42
-00:01:55,057 --> 00:01:58,225
+00:01:57,976 --> 00:02:01,144
 So keep a log of who did what,
 and if it goes over the internet,
 
 43
-00:01:58,225 --> 00:01:59,697
+00:02:01,144 --> 00:02:02,616
 encrypt it on the way.
 
 44
-00:01:59,697 --> 00:02:01,891
+00:02:02,616 --> 00:02:04,810
 When nobody's using it
 anymore, but you still
 
 45
-00:02:01,891 --> 00:02:03,737
+00:02:04,810 --> 00:02:06,656
 have to keep it, you archive it.
 
 46
-00:02:03,737 --> 00:02:05,577
+00:02:06,656 --> 00:02:08,496
 And you should be able to find it again.
 
 47
-00:02:05,577 --> 00:02:08,657
+00:02:08,496 --> 00:02:11,576
 A backup won't do that for you,
 because it gets written over.
 
 48
-00:02:08,657 --> 00:02:12,477
+00:02:11,576 --> 00:02:15,396
 And in the end, you destroy it,
 and you write down that you did.
 
 49
-00:02:12,477 --> 00:02:15,777
+00:02:15,396 --> 00:02:18,696
 People forget the last one,
 because nobody's asking for it.
 
 50
-00:02:16,589 --> 00:02:17,649
+00:02:20,283 --> 00:02:21,343
 When does it end?
 
 51
-00:02:17,929 --> 00:02:20,149
+00:02:21,623 --> 00:02:23,843
 Nora rents skis for two winters.
 
 52
-00:02:20,149 --> 00:02:22,549
+00:02:23,843 --> 00:02:26,243
 The last time is in February, Year 3.
 
 53
-00:02:22,729 --> 00:02:26,009
+00:02:26,423 --> 00:02:29,703
 She falls, she hurts her knee,
 and she doesn't come back.
 
 54
-00:02:26,009 --> 00:02:26,729
+00:02:29,703 --> 00:02:30,423
 Now what?
 
 55
-00:02:27,009 --> 00:02:28,729
+00:02:30,703 --> 00:02:32,423
 The shop has a rule for that.
 
 56
-00:02:28,929 --> 00:02:33,189
+00:02:32,623 --> 00:02:36,883
 Keep each record for 3 years after
 the last rental, and then destroy it.
 
 57
-00:02:33,289 --> 00:02:35,629
+00:02:36,983 --> 00:02:39,323
 So hers goes in February, Year 6.
 
 58
-00:02:35,829 --> 00:02:38,849
+00:02:39,523 --> 00:02:42,543
 A list of rules like that is
 called a retention schedule.
 
 59
-00:02:39,069 --> 00:02:40,429
+00:02:42,763 --> 00:02:44,123
 Why not just keep it all?
 
 60
-00:02:40,589 --> 00:02:43,837
+00:02:44,283 --> 00:02:47,532
 Because every record that you keep
 is one more that can be stolen,
 
 61
-00:02:43,837 --> 00:02:46,129
+00:02:47,532 --> 00:02:49,823
 and you're not getting anything for it.
 
 62
-00:02:46,249 --> 00:02:47,949
+00:02:49,943 --> 00:02:51,643
 And why not throw it out sooner?
 
 63
-00:02:47,949 --> 00:02:52,029
+00:02:51,643 --> 00:02:55,723
 Because the law, or a contract, may
 say how long you have to keep it.
 
 64
-00:02:52,831 --> 00:02:58,491
+00:02:57,320 --> 00:03:02,980
 And then, in January, Year 6, one month
 before her file's due, Nora sues.
 
 65
-00:02:58,491 --> 00:03:00,871
+00:03:02,980 --> 00:03:05,360
 She says the bindings were set wrong.
 
 66
-00:03:00,871 --> 00:03:02,831
+00:03:05,360 --> 00:03:07,320
 And what did the shop use to set them?
 
 67
-00:03:02,831 --> 00:03:04,371
+00:03:07,320 --> 00:03:08,860
 The weight on that form.
 
 68
-00:03:04,571 --> 00:03:07,591
+00:03:09,060 --> 00:03:12,080
 So the shop's lawyer
 says, keep Nora's file.
 
 69
-00:03:07,811 --> 00:03:11,471
+00:03:12,300 --> 00:03:15,960
 In February, the deletion job
 runs, as it does every year.
 
 70
-00:03:11,631 --> 00:03:15,631
+00:03:16,120 --> 00:03:20,120
 300 customers from that winter
 are due, and she's one of them.
 
 71
-00:03:15,631 --> 00:03:16,951
+00:03:20,120 --> 00:03:21,440
 What should the job do?
 
 72
-00:03:17,151 --> 00:03:19,251
+00:03:21,640 --> 00:03:23,740
 Stop the video, and decide.
 
 73
-00:03:27,049 --> 00:03:29,729
+00:03:31,538 --> 00:03:34,218
 The lawyer's order is called a legal hold.
 
 74
-00:03:29,729 --> 00:03:30,969
+00:03:34,218 --> 00:03:35,458
 It beats the schedule.
 
 75
-00:03:30,969 --> 00:03:34,309
+00:03:35,458 --> 00:03:38,798
 So Nora's file stays, until
 the lawyer says it can go.
 
 76
-00:03:34,529 --> 00:03:37,620
+00:03:39,018 --> 00:03:42,109
 If the shop destroyed it now,
 it'd be destroying evidence,
 
 77
-00:03:37,620 --> 00:03:39,749
+00:03:42,109 --> 00:03:44,238
 even though its own rule said to.
 
 78
-00:03:39,929 --> 00:03:41,649
+00:03:44,418 --> 00:03:46,138
 And the other 299?
 
 79
-00:03:41,649 --> 00:03:44,729
+00:03:46,138 --> 00:03:49,218
 They go, in February, just
 like the schedule says.
 
 80
-00:03:44,869 --> 00:03:47,009
+00:03:49,358 --> 00:03:51,498
 The hold is for what the case needs.
 
 81
-00:03:47,009 --> 00:03:49,069
+00:03:51,498 --> 00:03:53,558
 It isn't a reason to keep everybody's.
 
 82
-00:03:49,069 --> 00:03:52,825
+00:03:53,558 --> 00:03:57,313
 In September, Year 7, the
 case ends, the hold's lifted,
 
 83
-00:03:52,825 --> 00:03:55,169
+00:03:57,313 --> 00:03:59,658
 and Nora's file is destroyed.
 
 84
-00:03:56,088 --> 00:03:57,348
+00:04:01,267 --> 00:04:02,527
 So is it gone?
 
 85
-00:03:57,348 --> 00:03:58,108
+00:04:02,527 --> 00:04:03,287
 Not yet.
 
 86
-00:03:58,108 --> 00:04:00,548
+00:04:03,287 --> 00:04:05,727
 In Year 5, the shop bought a new server.
 
 87
-00:04:00,548 --> 00:04:04,628
+00:04:05,727 --> 00:04:09,807
 The old one had 12 disks in it, and
 Nora's record was on one of them.
 
 88
-00:04:04,628 --> 00:04:06,282
+00:04:09,807 --> 00:04:11,461
 Somebody deleted the files first,
 
 89
-00:04:06,282 --> 00:04:08,968
+00:04:11,461 --> 00:04:14,147
 but that's like taking a
 name out of the index.
 
 90
-00:04:09,088 --> 00:04:10,668
+00:04:14,267 --> 00:04:15,787
 The page is still in the book.
 
 91
-00:04:10,668 --> 00:04:12,548
+00:04:17,337 --> 00:04:19,217
 So what do you do with an old disk?
 
 92
-00:04:12,548 --> 00:04:14,008
+00:04:19,217 --> 00:04:20,677
 There are three levels.
 
 93
-00:04:14,008 --> 00:04:16,708
+00:04:20,677 --> 00:04:23,377
 You can clear it, which means
 that you write over it.
 
 94
-00:04:16,708 --> 00:04:19,128
+00:04:23,377 --> 00:04:25,797
 That stops somebody with ordinary tools.
 
 95
-00:04:19,128 --> 00:04:20,228
+00:04:25,797 --> 00:04:26,897
 You can purge it.
 
 96
-00:04:20,228 --> 00:04:23,528
+00:04:26,897 --> 00:04:30,197
 For an old kind of disk, a
 strong magnet will do that,
 
 97
-00:04:23,528 --> 00:04:25,788
+00:04:30,197 --> 00:04:32,457
 and even a laboratory can't get it back.
 
 98
-00:04:26,028 --> 00:04:27,488
+00:04:32,697 --> 00:04:34,157
 Or you can destroy it.
 
 99
-00:04:27,488 --> 00:04:29,568
+00:04:34,157 --> 00:04:36,237
 Shred it, and there's nothing to read.
 
 100
-00:04:29,568 --> 00:04:31,742
+00:04:36,237 --> 00:04:38,411
 But a solid-state drive isn't magnetic,
 
 101
-00:04:31,742 --> 00:04:34,248
+00:04:38,411 --> 00:04:40,917
 so a magnet doesn't do anything to it.
 
 102
-00:04:34,248 --> 00:04:37,228
+00:04:40,917 --> 00:04:43,897
 And if you write over one, you
 can miss some of what's there.
 
 103
-00:04:38,053 --> 00:04:39,593
+00:04:45,505 --> 00:04:47,045
 Now you're the auditor.
 
 104
-00:04:39,593 --> 00:04:42,573
+00:04:47,045 --> 00:04:50,025
 The shop says that it had
 all the old disks shredded.
 
 105
-00:04:42,713 --> 00:04:43,813
+00:04:50,165 --> 00:04:51,265
 What do you ask for?
 
 106
-00:04:44,013 --> 00:04:47,213
+00:04:51,465 --> 00:04:54,665
 Ask for the list of disks that
 came out, by serial number.
 
 107
-00:04:47,213 --> 00:04:48,313
+00:04:54,665 --> 00:04:55,765
 There are 12.
 
 108
-00:04:48,313 --> 00:04:50,913
+00:04:55,765 --> 00:04:58,365
 Then ask for proof that
 each one was destroyed.
 
 109
-00:04:50,913 --> 00:04:52,653
+00:04:58,365 --> 00:05:00,105
 There are 11 certificates.
 
 110
-00:04:52,653 --> 00:04:53,813
+00:05:00,105 --> 00:05:01,265
 So where's the other one?
 
 111
-00:04:53,813 --> 00:04:56,613
+00:05:01,265 --> 00:05:04,065
 It might be in a drawer, and it
 might be on an auction site.
 
 112
-00:04:56,613 --> 00:05:00,273
+00:05:04,065 --> 00:05:07,725
 And if you only ask whether they
 shred their disks, they'll say yes.
 
 113
-00:05:00,373 --> 00:05:02,353
+00:05:07,825 --> 00:05:09,805
 And what if her record's in the cloud?
 
 114
-00:05:02,353 --> 00:05:05,333
+00:05:09,805 --> 00:05:12,785
 You can't shred a disk that
 belongs to somebody else.
 
 115
-00:05:05,333 --> 00:05:07,318
+00:05:12,785 --> 00:05:14,769
 But if the data was always encrypted,
 
 116
-00:05:07,318 --> 00:05:10,556
+00:05:14,769 --> 00:05:18,007
 and you kept the key somewhere
 else, you can destroy the key,
 
 117
-00:05:10,556 --> 00:05:12,313
+00:05:18,007 --> 00:05:19,765
 and every copy of the key.
 
 118
-00:05:12,313 --> 00:05:15,293
+00:05:19,765 --> 00:05:22,745
 Then nobody can read the
 data, wherever it is.
 
 119
-00:05:15,293 --> 00:05:17,233
+00:05:22,745 --> 00:05:24,685
 That's called crypto-shredding.
 
 120
-00:05:17,985 --> 00:05:19,765
+00:05:26,279 --> 00:05:28,059
 So here's one record's life.
 
 121
-00:05:19,765 --> 00:05:22,925
+00:05:28,059 --> 00:05:31,219
 When you collect it, take
 less, check it, and label it.
 
 122
-00:05:23,205 --> 00:05:26,525
+00:05:31,499 --> 00:05:34,819
 While you store it and use it, limit
 who can open it, and encrypt it.
 
 123
-00:05:26,725 --> 00:05:30,285
+00:05:35,019 --> 00:05:38,579
 When you're done with it, archive it
 for as long as the schedule says.
 
 124
-00:05:30,405 --> 00:05:34,085
+00:05:38,699 --> 00:05:42,379
 A legal hold beats the schedule,
 but only for what that case needs.
 
 125
-00:05:34,085 --> 00:05:37,465
+00:05:42,379 --> 00:05:45,759
 And at the end, destroy every
 copy, and keep the proof.
 
 126
-00:05:38,345 --> 00:05:39,999
+00:05:47,309 --> 00:05:48,963
 Here's one from the practice set.
 
 127
-00:05:39,999 --> 00:05:42,499
+00:05:48,963 --> 00:05:51,463
 Polar's payday file is
 going to another company.
 
 128
-00:05:42,499 --> 00:05:43,854
+00:05:51,463 --> 00:05:52,818
 The answer has two parts,
 
 129
-00:05:43,854 --> 00:05:46,899
+00:05:52,818 --> 00:05:55,863
 so do the first one before
 you look at the second.
 
 130
-00:05:46,899 --> 00:05:48,179
+00:05:55,863 --> 00:05:57,143
 Which stage is it in?
 
 131
-00:05:48,179 --> 00:05:50,199
+00:05:57,143 --> 00:05:59,163
 Stop the video here, and work it out.
 
 132
-00:05:59,053 --> 00:06:00,884
+00:06:08,017 --> 00:06:09,848
 The file's going to the payroll company,
 
 133
-00:06:00,884 --> 00:06:02,782
+00:06:09,848 --> 00:06:11,746
 so that people get paid this week.
 
 134
-00:06:02,782 --> 00:06:05,422
+00:06:11,746 --> 00:06:14,386
 It's being shared, and that's active use.
 
 135
-00:06:05,422 --> 00:06:08,442
+00:06:14,386 --> 00:06:17,406
 It's like the shop sending
 Nora's name to the ski school.
 
 136
-00:06:08,442 --> 00:06:11,202
+00:06:17,406 --> 00:06:20,166
 It's on the internet, and there
 are bank account numbers in it.
 
 137
-00:06:11,302 --> 00:06:13,442
+00:06:20,266 --> 00:06:22,406
 So what you need is encryption in transit.
 
 138
-00:06:13,442 --> 00:06:14,822
+00:06:22,406 --> 00:06:23,786
 That's the first choice.
 
 139
-00:06:14,822 --> 00:06:17,623
+00:06:23,786 --> 00:06:26,587
 There's another copy that
 stays in Polar's own system,
 
 140
-00:06:17,623 --> 00:06:19,642
+00:06:26,587 --> 00:06:28,606
 and that one does need backups.
 
 141
-00:06:19,642 --> 00:06:22,302
+00:06:28,606 --> 00:06:31,266
 But a backup doesn't protect
 the one that's moving.
 
 142
-00:06:22,302 --> 00:06:26,122
+00:06:31,266 --> 00:06:35,086
 Archival is for when nobody needs
 it day to day, and payday's coming.
 
 143
-00:06:26,322 --> 00:06:29,522
+00:06:35,286 --> 00:06:38,486
 And input validation was for
 when the data first came in.
 
 144
-00:06:30,369 --> 00:06:32,467
+00:06:40,072 --> 00:06:42,170
 So the next time somebody
 says that the old
 
 145
-00:06:32,467 --> 00:06:34,489
+00:06:42,170 --> 00:06:44,192
 disks were shredded, ask how many.
 
 146
-00:06:34,589 --> 00:06:36,834
+00:06:44,292 --> 00:06:46,537
 The full chapter is free on cpabear.com,
 
 147
-00:06:36,834 --> 00:06:40,709
+00:06:46,537 --> 00:06:50,412
 along with practice questions
 and a simulation on all of this.
 
 148
-00:06:40,709 --> 00:06:43,669
+00:06:50,412 --> 00:06:53,372
 In the next video, the customer
 doesn't wait for the schedule.
 
 149
-00:06:43,669 --> 00:06:46,329
+00:06:53,372 --> 00:06:56,032
 She writes in, and says, delete my data.
 
 150
-00:06:46,329 --> 00:06:49,889
+00:06:56,032 --> 00:06:59,592
 We'll follow that one request,
 day by day, for three weeks.
 
 151
-00:06:49,889 --> 00:06:50,749
+00:06:59,592 --> 00:07:00,452
 See you there.

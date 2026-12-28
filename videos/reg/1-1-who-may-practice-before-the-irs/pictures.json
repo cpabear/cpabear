@@ -1,0 +1,5 @@
+{
+  "ned": {"shape": "square", "heads": [[0.28, 0.04]], "bears": ["brown"], "shows": "A brown bear in a gray cardigan and a green bow tie sits behind a small wooden desk, holds up a finished white tax form of several pages with plain gray lines in one paw, and has a green pen in the other. A small charcoal calculator is on the desk."},
+  "petra": {"shape": "square", "heads": [[0.55, 0.02]], "bears": ["polar"], "shows": "A polar bear in a green blazer stands and holds up a framed white certificate with plain gray lines and a round green seal in both paws, proud and calm."},
+  "mother": {"shape": "square", "bears": ["panda"], "shows": "An old giant panda with small round glasses and a gray cardigan walks arm in arm with a grown giant panda in a green apron. The old one carries a green folder of papers under its other arm and leads the way."}
+}

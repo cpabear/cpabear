@@ -1,0 +1,5 @@
+{
+  "helen": {"shape": "square", "heads": [[0.64, 0.02]], "bears": ["polar"], "shows": "A grown polar bear in a green work apron over a gray shirt sits at a wooden workbench, holds a glass snow globe on a dark base up in one paw, and looks at it with a small brush in the other paw. Two more small snow globes stand on the bench. Nothing stands behind or above the bear's head. No words."},
+  "ivan": {"shape": "square", "heads": [[0.3, 0.03]], "bears": ["brown"], "shows": "A grown brown bear in a gray cardigan and a green bow tie sits at a small desk with a gray laptop, opens a white envelope, and pulls out one green banknote and a white slip with plain gray lines. Nothing stands behind or above its head. No words."},
+  "josie": {"shape": "square", "heads": [[0.67, 0.02]], "bears": ["panda"], "shows": "A grown giant panda in a green winter coat and a gray scarf stands and holds one white stock certificate with a green border in one paw and a small glass snow globe on a dark base in the other, and smiles. Nothing stands behind or above its head. No words."}
+}

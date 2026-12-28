@@ -1,0 +1,4 @@
+{
+  "windy-terrace": {"shape": "wide", "heads": [[0.5, 0.22]], "bears": ["panda"], "shows": "A hotel terrace on top of a green hill in a strong wind: a giant panda in a green jacket stands in the middle and holds on to its long gray scarf, which blows straight out to the right. Around it stand three tall gray outdoor heaters with silver domes, all switched off and dark, and two small round tables whose white tablecloths blow up in the wind. Two small trees bend to the right."},
+  "calm-terrace": {"shape": "wide", "shows": "The same kind of hotel terrace on top of a green hill on a calm evening, with nobody there: three tall gray outdoor heaters with silver domes, each with a soft warm orange glow under its dome, stand beside two small round tables with white tablecloths that hang straight down, under a small crescent moon."}
+}

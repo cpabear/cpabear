@@ -1,0 +1,6 @@
+{
+  "ella": {"shape": "square", "heads": [[0.675, 0.1]], "bears": ["panda"], "shows": "A giant panda in gray overalls with a green scarf stands on a low wooden scaffold and paints a big white wall with a long roller. The wall already shows large simple green hills. Two open paint cans stand on the scaffold."},
+  "fruit-basket": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in gray overalls with a green scarf stands beside a small round green tree, with no fruit on the tree, and hands a wicker basket of green apples to another giant panda in a brown sweater, who stands a step away. The tree is planted firmly in the grass behind the first one."},
+  "tree-gift": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in gray overalls with a green scarf hands a whole small round green tree in a brown clay pot, with no fruit on it and a white ribbon around the pot, to another giant panda in a brown sweater, who takes it in both arms."},
+  "amy": {"shape": "square", "heads": [[0.645, 0.03]], "bears": ["polar"], "shows": "A polar bear in a green animal doctor's coat, with a stethoscope around its neck, stands behind a steel table and pats a small gray dog that sits on it."}
+}

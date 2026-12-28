@@ -1,0 +1,5 @@
+{
+  "anna": {"shape": "square", "heads": [[0.5, 0.03]], "bears": ["brown"], "shows": "A brown bear in a green hooded sweater stands and holds a very big white tub of popcorn against its belly with both paws, with a few pieces of popcorn on the ground."},
+  "bruno": {"shape": "square", "heads": [[0.5, 0.03]], "bears": ["panda"], "shows": "A giant panda in a gray vest stands beside a short wooden post with a plain ticket box on it and holds up a long strip of blank green movie tickets in one paw."},
+  "let-go": {"shape": "square", "bears": ["panda", "polar"], "shows": "A giant panda in a gray vest walks happily away from a wooden bank desk with one paw raised in a wave, while a polar bear in a gray suit jacket and a green tie behind the desk tears a white paper with a gray signature in two."}
+}

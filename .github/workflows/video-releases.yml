@@ -25,6 +25,8 @@ on:
       - "!videos/*.md"
       - "!videos/*/*.md"
       - "!videos/tools/**"
+      - "packages/core/src/drawing/**"
+      - "!packages/core/src/drawing/*.test.ts"
       - "videos/tools/chapters.py"
       - ".github/workflows/video-releases.yml"
   workflow_dispatch:
@@ -108,6 +110,7 @@ jobs:
             apps/web/docs
             apps/web/practice
             apps/web/static/img
+            packages/core/src/drawing
       - uses: actions/checkout@v7
         with:
           repository: cpabear/narration

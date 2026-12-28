@@ -27,6 +27,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from functools import partial
 from pathlib import Path
 
 import numpy as np
@@ -54,9 +55,16 @@ PRICE = 13  # dollars for a million characters, in December 2026
 ASK_AT = 900_000  # characters sent in all, a little under $12: ask the project's owner before going past it
 SENT = KEPT.parent / "voxtral-characters.txt"  # how many were in each request
 
-LEAD_IN = 3.0  # silence before the first word, while the title card shows
-SCENE_GAP = 1.1  # between scenes
+TITLE = 4.6  # how long the title card shows, with the opening music
+LEAD_IN = 5.85  # when the voice begins: the music fades out on the first slide before it
+SCENE_GAP = 1.1  # between scenes, at least
+# A slide stays a little after its last sentence, so there is time to take it in: this long after the last word, and
+# after the last thing that came onto it. The next slide is there this long before its first word.
+READ, SEEN, AHEAD = 1.5, 2.8, 0.45
 TAIL = 3.0  # after the last word
+OPENING = Path(__file__).parent / "kit/opening.mp3"  # the music under every title card
+MUSIC = -23  # how loud it is, in LUFS
+STILL = 0.003  # the level of a pause in a recording
 LOUDNESS = -16  # LUFS
 CAPTION_LENGTH = 74  # characters in one caption, over two lines
 
@@ -82,7 +90,7 @@ SPOKEN = {
 }
 # Short forms it reads well by itself, as a word (FIFO) or a letter at a time (AOCI).
 KNOWN = set(
-    "ABO ACFR AFS AICPA ALS AOCI ARO ASC ASU AVCO CEO CFO CIP COGS COSO CPA DTA DTL EBITDA EPS FICA FIFO FOB FV HTM IFRS IPO IRS LCM LCNRV LIFO LLC LLP MCQ NAV "
+    "IBM GE ABO ACFR AFS AICPA ALS AOCI ARO ASC ASU AVCO CEO CFO CIP COGS COSO CPA DTA DTL EBITDA EPS FICA FIFO FOB FV HTM IFRS IPO IRS LCM LCNRV LIFO LLC LLP MCQ NAV "
     "NCI NFP NOL NRV OCI PBO PCAOB PPS PV ROA ROE ROI ROU RSI SEC TBS TCJA US VIE WIP "
     "AS DOL GAO GDPR IASB OMB QC SOX WMS LP SSTB AOTC QSST ESBT RUPA OPR AFSP QIP AFR FSA RMD CTI CFC QCD PTET DSUE QSBS "
     "IRR DSO DIO DPO CTA EVA EOQ ERM XBRL ESG SAR CVP SWOT JIT CSF DSS PCI CRM VPN TLS IDS IPS ETL CIO MTBF MFA DLP DFD BPMN RPA RAID CSP HHS EU CIS SP DC PO AIS PIN USB URL PDF CSV".split()
@@ -167,7 +175,7 @@ def written(text: str) -> str:
     return re.sub(r"\{([^|}]*)\|[^}]*\}", r"\1", text)
 
 
-def say(text: str) -> str:
+def say(text: str, early: bool = False) -> str:
     """The narration as the voice should read it."""
     text = re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", text)
     text = re.sub(r"\b(ASC|ASU) (\d{3})(?:-(\d+))?", codification, text)
@@ -183,7 +191,8 @@ def say(text: str) -> str:
     text = re.sub(rf"\${number}(?:\.(\d+))?(?: (million|billion|trillion))?", dollars, text)
     text = re.sub(r"(\d[\d,]*(?:\.\d+)?)%", lambda m: f"{words(m[1])} percent", text)
     text = re.sub(rf"\b({MONTHS}) (\d{{1,2}})\b(?!,\d)", lambda m: f"{m[1]} {num2words(int(m[2]), to='ordinal')}", text)
-    text = re.sub(r"(?<![\d,.])(19|20)(\d\d)(?![\d,]|\.\d)", year, text)
+    # "early" is how it was before December 28, 2026: a year with a comma after it was read as a number, such as "one thousand nine hundred ninety".
+    text = re.sub(r"(?<![\d,.])(19|20)(\d\d)" + (r"(?![\d,]|\.\d)" if early else r"(?!\d|[,.]\d)"), year, text)
     text = re.sub(r"\b(\d+)(?:st|nd|rd|th)\b", lambda m: num2words(int(m[1]), to="ordinal"), text)
     text = re.sub(r"\b(\d{1,2}):0(\d)\b", lambda m: f"{words(m[1])} oh {words(m[2])}" if m[2] != "0" else f"{words(m[1])} o'clock", text)
     # C1 as "C one" and line 2b as "line two B". Section 10A and 3D sound right as they are.
@@ -193,7 +202,7 @@ def say(text: str) -> str:
     return re.sub(r"(?<=\w)tys\b", "ties", text).replace('"', "")  # the 1990s
 
 
-def rob_says(text: str) -> str:
+def rob_says(text: str, early: bool = False) -> str:
     """The same, as Rob should read it."""
 
     def close(m):
@@ -202,7 +211,7 @@ def rob_says(text: str) -> str:
             return m[0] if len(letters) == 2 else "A " + letters[1:]
         return letters
 
-    text = re.sub(r"(?<![\w'.-])[A-Z](?: [A-Z])+(?![\w-])", close, say(text))
+    text = re.sub(r"(?<![\w'.-])[A-Z](?: [A-Z])+(?![\w-])", close, say(text, early))
     for short, said in ROB_SPOKEN.items():
         text = re.sub(rf"(?<![\w.-]){re.escape(short)}(?![\w-])", said, text)
     return text.replace("..", ".")  # a sentence that ends with U.S.
@@ -247,7 +256,9 @@ def read_script(path: Path) -> list[dict]:
             for name in re.split(r", | to ", item):
                 if name.strip() not in cues:
                     raise SystemExit(f"{scene_id}: '{name}' is on screen but has no cue in the narration")
-        scenes.append({"id": scene_id, "parts": parts})
+        # The cues that put another slide on the screen: a board's, and the list of the video's parts
+        turns = set(re.findall(r"^---\s*@([a-z]\w*)", body, flags=re.M | re.I)) | ({"title"} if scene_id == "hook" else set())
+        scenes.append({"id": scene_id, "parts": parts, "turns": turns})
     return scenes
 
 
@@ -448,8 +459,13 @@ class Rob(Voice):
 
 
 def voice_of(folder: Path, draft: bool) -> Voice:
-    """The voice of a video, by its section."""
-    return (Rob if folder.resolve().parent.name == "isc" else Voice)(draft)
+    """The voice of a video: the one its script names (`voice: Rob` or `voice: Lauren`), or its section's."""
+    top = (folder / "script.md").read_text(encoding="utf-8").split("\n---", 1)[0]
+    named = re.search(r"^voice: *(\w+)", top, re.M)
+    voice = {"Rob": Rob, "Lauren": Voice}[named[1] if named else "Rob" if folder.resolve().parent.name == "isc" else "Lauren"](draft)
+    if re.search(r"^years: *as recorded$", top, re.M):  # it was voiced before year() took a year with a comma after it
+        voice.say = partial(voice.say, early=True)
+    return voice
 
 
 def captions_for(texts, starts, start, end):
@@ -477,6 +493,25 @@ def captions_for(texts, starts, start, end):
     return [(times[i], times[i + 1], line) for i, (_, line) in enumerate(pieces)]
 
 
+def pause_near(clip, end: float, start: float) -> tuple[float, float] | None:
+    """The pause between two sentences: the longest quiet stretch between the end of one and the start of the next.
+    The quietest moment alone will not do, since the mouth closes for a moment before the t of "result", and a cut
+    there would leave the t to be heard by itself. Some recordings' times are off by up to 0.8 seconds, so with no
+    pause where they say, it is looked for a little earlier and later. None if the voice does not stop."""
+    step, wide = int(0.005 * RATE), int(0.02 * RATE)
+    for early, late, least in ((0.1, 0.05, 0.15), (0.7, 0.9, 0.1), (0.7, 0.9, 0.03)):
+        first, last = max(int((end - early) * RATE), 0), min(int((start + late) * RATE), len(clip))
+        level = np.array([np.sqrt(np.mean(np.square(clip[at : at + wide], dtype=np.float64))) for at in range(first, last - wide, step)])
+        edges = np.flatnonzero(np.diff(np.concatenate([[0], level < STILL, [0]])))
+        if len(edges):
+            begins, ends = edges[::2], edges[1::2]
+            best = int(np.argmax(ends - begins))
+            a, b = (first + begins[best] * step + wide // 2) / RATE, (first + (ends[best] - 1) * step + wide // 2) / RATE
+            if b - a >= least:
+                return a, b
+    return None
+
+
 def two_lines(text: str) -> str:
     if len(text) <= 42:
         return text
@@ -499,6 +534,26 @@ def save(audio, path: Path):
     raw.unlink()
 
 
+def open_with_music(path: Path, slide: float):
+    """Puts the opening music under the title card. It fades out on the first slide, and is gone before the voice begins.
+    The voice sounds as it did."""
+    decode = ["ffmpeg", "-nostdin", "-v", "error", "-i", str(OPENING), "-ar", str(RATE), "-ac", "2", "-f", "f32le", "-"]
+    music = np.frombuffer(subprocess.run(decode, capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
+    heard = path.with_name("opening.wav")
+    sf.write(heard, music[: int(slide * RATE)], RATE, subtype="FLOAT")
+    said = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", str(heard), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True, check=True).stderr
+    heard.unlink()
+    loudness = float(re.findall(r"I:\s+(-[\d.]+) LUFS", said)[-1])
+    at = np.arange(len(music)) / RATE
+    ease = lambda a, b: 0.5 + 0.5 * np.cos(np.pi * np.clip((at - a) / (b - a), 0, 1))
+    curve = np.minimum(at / 0.01, 1) * ease(slide - 0.05, LEAD_IN - 0.1)
+    voice, _ = sf.read(path, dtype="float32")
+    both = np.repeat(voice[:, None], 2, axis=1) * np.float32(0.5**0.5)  # as loud from two channels as it was from one
+    length = min(len(both), len(music))
+    both[:length] += (music * curve[:, None] * 10 ** ((MUSIC - loudness) / 20))[:length].astype(np.float32)
+    sf.write(path, both, RATE)
+
+
 def main(folder: Path, draft: bool):
     folder = folder.resolve()
     scenes = read_script(folder / "script.md")
@@ -514,8 +569,10 @@ def main(folder: Path, draft: bool):
         now += len(track[-1]) / RATE
 
     silence(LEAD_IN)
-    for scene in scenes:
+    for number, scene in enumerate(scenes):
         begin, cues[scene["id"]] = now, {}
+        said = seen = now  # when the last word ended, and when the last thing came onto the slide
+        hold = lambda: max(READ, SEEN - (said - seen)) + AHEAD
         for kind, run in passages(scene["parts"]):
             if kind == "pause":
                 cues[scene["id"]]["pause"] = round(now, 3)
@@ -534,24 +591,54 @@ def main(folder: Path, draft: bool):
                     lines.append((begins, len(texts)))
             clip, starts, ends = voice.speak(texts)
             for name, index in waiting:
-                cues[scene["id"]][name] = round(now + (starts + [len(clip) / RATE])[index], 3)
+                starting = starts[index] if index < len(starts) else len(clip) / RATE
+                if name not in scene["turns"]:
+                    cues[scene["id"]][name] = round(now + starting, 3)
+                    seen = now + starting
+                    continue
+                # The slide before this one gets its time, unless this one comes in the middle of a sentence.
+                between, cut = index == 0 or re.search(r"[.?!:]\"?$", texts[index - 1]), 0
+                if index and between:
+                    cut = int(max(starting - 0.01, 0) * RATE)
+                    if pause := pause_near(clip, ends[index - 1], starting):
+                        a, b = pause
+                        cut = int((a + b) / 2 * RATE)
+                        if abs(b - starting) > 0.1:  # the next words begin after the pause, whatever their times say
+                            starts[index], ends[index - 1] = b, min(ends[index - 1], b)
+                            starting = b
+                if index:
+                    said = now + ends[index - 1]
+                more = hold() - (now + starting - said)
+                if more > 0 and between:
+                    still, ramp = np.zeros(round(more * RATE), np.float32), int(0.008 * RATE)
+                    before, following = clip[:cut].copy(), clip[cut:].copy()
+                    if cut:
+                        before[-ramp:] *= np.linspace(1, 0, len(before[-ramp:]))
+                        following[:ramp] *= np.linspace(0, 1, len(following[:ramp]))
+                    clip = np.concatenate([before, still, following])
+                    starts, ends = ([t + len(still) / RATE if n >= index else t for n, t in enumerate(times)] for times in (starts, ends))
+                    starting += len(still) / RATE
+                    starting -= AHEAD - 0.2  # build.mjs takes the old slide away 0.2 seconds before the cue
+                cues[scene["id"]][name] = round(now + starting, 3)
+                seen = now + starting
             for a, b in lines:
                 captions += captions_for(texts[a:b], [t - starts[a] for t in starts[a:b]], now + starts[a], now + ends[b - 1])
             track.append(clip)
+            said = now + ends[-1]
             now += len(clip) / RATE
         spans.append([scene["id"], begin, now])
-        silence(SCENE_GAP)
-    silence(TAIL - SCENE_GAP)
+        silence(TAIL if number == len(scenes) - 1 else max(SCENE_GAP, hold() - (now - said)))
 
     audio = np.concatenate(track)
     save(audio, out / "narration.wav")
 
     # Scenes change in the middle of the gap between them, on a whole frame.
     total = round(np.ceil(len(audio) / RATE / FRAME) * FRAME, 3)
-    edges = [round(round((spans[0][1] - 0.45) / FRAME) * FRAME, 3)]  # the title card has the time before this
+    edges = [round(round(TITLE / FRAME) * FRAME, 3)]
     for (_, _, end), (_, begin, _) in zip(spans, spans[1:]):
-        edges.append(round(round((begin - 0.45) / FRAME) * FRAME, 3))
+        edges.append(round(round((begin - AHEAD) / FRAME) * FRAME, 3))
     edges.append(total)
+    open_with_music(out / "narration.wav", edges[0])
     timing = {name: (edges[i], round(edges[i + 1] - edges[i], 3)) for i, (name, _, _) in enumerate(spans)}
 
     payload = {n: {"start": timing[n][0], "end": round(sum(timing[n]), 3), **cues[n]} for n in timing}

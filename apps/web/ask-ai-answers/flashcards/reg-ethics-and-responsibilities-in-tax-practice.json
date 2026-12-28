@@ -3,22 +3,22 @@
   "cards": [
     {
       "question": "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs",
-      "hash": "a0604e15d182",
+      "hash": "0b9e1bce0419",
       "answers": [
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-detail.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-detail.v2",
           "preset": "card-detail",
-          "text": "Circular 230 uses \"practice\" in a wide sense. It is not limited to arguing a case across a table from an IRS employee. The test is whether the work is connected with a presentation to the IRS, so the setting, the size of the job, and whether the IRS ever answers do not matter.\n\nEach item on the list reaches a different stage of the work:\n\n- **Preparing and filing documents.** An amended return or a written request puts facts and positions in front of the agency on the client's behalf.\n- **Corresponding.** A letter that answers a notice speaks for the client just as a meeting would.\n- **Written advice.** This reaches the furthest, because the IRS may never see the memo. It counts when it could affect a filing, since the client will rely on it in telling the IRS what is owed.\n- **Representing a client.** Conferences, hearings, and meetings are the part everyone expects.\n\nWork with no link to an IRS filing stays outside. Closing a client's books each month or auditing its financial statements is not practice, even when a CPA does it.\n\nOne distinction is easy to miss. Preparing a return and speaking for the client about it call for different rights. A paid preparer with no credential may prepare returns, but may not represent the client when the IRS asks questions. On the exam, watch for a choice that limits practice to face-to-face meetings, or one that lets any preparer represent a client.",
+          "text": "Circular 230 uses \"practice\" in a wide sense. It is not limited to arguing a case across a table from an IRS employee. The test is whether the work is connected with a presentation to the IRS, not where it takes place.\n\nEach item on the list reaches a different stage of the work:\n\n- **Preparing and filing documents.** A protest or a request for a ruling puts facts and positions in front of the agency on the client's behalf.\n- **Corresponding.** A letter that answers a notice speaks for the client just as a meeting would.\n- **Written advice.** This reaches the furthest, because the IRS may never see the memo. It counts when it could affect a filing, since the client will rely on it in telling the IRS what is owed.\n- **Representing a client.** Conferences, hearings, and meetings are the part everyone expects.\n\nWork with no link to an IRS filing stays outside, such as closing a client's books each month or auditing its financial statements.\n\n**Preparing a return is not practice by itself.** In *Loving v. IRS* (2014), a federal appeals court said that a person who only prepares returns does not represent the client before the agency. So a paid preparer with no credential may prepare returns, but may not represent the client when the IRS asks questions. On the exam, watch for a choice that limits practice to face-to-face meetings, or one that lets any preparer represent a client.",
           "followups": [
             "Who may represent clients without any limits?",
             "What standards must written tax advice meet?",
             "Does an AFSP participant have any right to represent clients?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-example.v2",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-example.v3",
           "preset": "card-example",
           "text": "Dana, a CPA, does four jobs for Bear Co. in one month. For each, ask whether the work is connected with a presentation to the IRS.\n\n1. **Writes a reply to an IRS notice.** Yes. This is correspondence with the agency.\n2. **Gives Bear a written opinion on whether a cost is deductible.** Yes. Bear will use the opinion to prepare its next return, so the advice could affect a filing.\n3. **Attends a meeting with the revenue agent.** Yes. This is representation.\n4. **Reconciles Bear's bank account.** No. It is ordinary bookkeeping.\n\nDana owes the Circular 230 duties on the first three jobs, though only the third puts Dana face to face with the IRS.\n\n**Change one fact.** The written opinion is about whether Bear should lease or buy a warehouse, and it covers only cash flow and location. It says nothing about tax. Now nothing in it could affect a filing with the IRS, so it is business advice rather than practice before the IRS. If Dana added a section on which choice gives the larger deduction, that section would bring the memo back inside.",
           "followups": [
@@ -27,26 +27,26 @@
             "Which duties does Dana owe while practicing before the IRS?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-matters.v2",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-matters.v3",
           "preset": "card-matters",
-          "text": "The IRS cannot check most of what it is told, so it depends on the people who prepare filings and speak for taxpayers. Circular 230 sets their standards, and this definition decides when those standards apply. A narrow one would leave the riskiest work, such as advice nobody at the IRS ever sees, with no rules at all.\n\nSuppose Alex, a CPA, thinks that only conferences count as practice. A client asks by email whether a $50,000 payment is deductible. Alex answers in two lines that it is, without asking what the payment was for. It was a loan repayment, which is not deductible.\n\n- **The client** deducts $50,000 on the strength of the email. The return understates income, and when the IRS finds it, the client owes the tax, interest, and perhaps a penalty.\n- **Alex** gave written advice without considering facts that a practitioner should have known to ask about. The IRS can discipline Alex for it, though Alex never met anyone from the agency.\n\nKnowing that the email was practice would have changed how it was written. Alex would have asked what the payment was, and one question would have stopped the error before it reached a return.",
+          "text": "The IRS cannot check most of what it is told, so it depends on the people who advise taxpayers and speak for them. Circular 230 sets their standards, and this definition decides when those standards apply. A narrow one would leave the riskiest work, such as advice nobody at the IRS ever sees, with no rules at all.\n\nSuppose Alex, a CPA, thinks that only conferences count as practice. A client asks by email whether a $50,000 payment is deductible. Alex answers in two lines that it is, without asking what the payment was for. It was a loan repayment, which is not deductible.\n\n- **The client** deducts $50,000 on the strength of the email. The return understates income, and when the IRS finds it, the client owes the tax, interest, and perhaps a penalty.\n- **Alex** gave written advice without considering facts that a practitioner should have known to ask about. The IRS can discipline Alex for it, though Alex never met anyone from the agency.\n\nKnowing that the email was practice would have changed how it was written. Alex would have asked what the payment was, and one question would have stopped the error before it reached a return.",
           "followups": [
             "Which IRS office enforces Circular 230?",
             "What sanctions could Alex face for careless advice?",
             "May tax advice take the chance of an audit into account?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-28"
         }
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-plain": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-example": 2,
-        "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-matters": 2,
-        "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-detail": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-example": 3,
+        "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-matters": 3,
+        "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-detail": 2
       }
     },
     {

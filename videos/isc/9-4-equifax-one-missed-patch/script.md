@@ -4,6 +4,7 @@ title: Equifax, 2017: one missed patch, and every layer behind it
 subtitle: A real case of defense in depth
 bear: lantern
 question: MCQ-ISC-00477
+years: as recorded
 ---
 
 ## It was not only the patch (hook)

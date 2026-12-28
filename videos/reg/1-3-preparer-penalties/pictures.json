@@ -1,0 +1,4 @@
+{
+  "ship-meal": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a white sailor's cap and a gray work jacket sits on a crate on the deck of a small white and green cargo ship, and eats from a tray with a bowl of soup, bread, and an apple."},
+  "young-parent": {"shape": "square", "young": true, "bears": ["panda"], "shows": "A slim young giant panda in a green hooded sweater with a school backpack stands between two panda children who come up to its shoulders, each in a gray T-shirt. All three smile."}
+}

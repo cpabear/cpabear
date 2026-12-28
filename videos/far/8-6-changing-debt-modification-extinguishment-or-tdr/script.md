@@ -3,176 +3,336 @@ number: 8.6
 title: Changing debt: modification, // extinguishment, or TDR?
 subtitle: Two questions, asked in order
 bear: idea
+voice: Rob
+spoken: shine
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations
-question: MCQ-FAR-00432
 ---
 
-## Good news from the bank (hook)
+## When a loan gets a new deal (hook)
 
 ```screen
-# The bank will take less
-table Polar owes $1,000,000 at 10% | Gain today
-- @a1 The bank cuts the rate to 7% | @a2 $0
-- @b1 The bank cuts the rate to 6% | @b2 $66,243
-- @c1 Polar is in trouble, and the bank cuts the principal | @c2 $140,000
-big @q What makes the difference?
+# A loan can get __@ti1 a new deal__
+[left 38]
+image handshake 1:1 w=500
+[right]
+list plain
+- @h1 A lower rate, more time, // or less to pay back
+- @h2 Is it __@h2b a gain__ this year, // or __@h2c nothing at all__?
+--- @cv
+# Carvana swapped __@ti2 its old notes for new ones__
+logo carvana
+[left 40]
+image car-tower 1:1 w=500
+[right]
+big @c1 __@c1b $5.5 billion__ of old notes
+list plain
+- @c2 For __@c2b $4.2 billion__ of new notes, // and some cash
+- @c3 Its gain: __@c3b* $878 million__
+small Rounded, from Carvana's Form 10-K for 2023
+--- @is
+# Without the gain, there is __@ti3=yellow* no profit__
+logo carvana
+statement | 2023
+- @s2 Everything else (our math) | ((@s2b=black ($703 million)))
+- @s1 Gain on the debt | ((@s1b $878 million))
+- @s3 (total) Income before income taxes | ((@s3b $175 million))
+small From Carvana's Form 10-K for 2023
 ```
 
-Polar Co. owes its bank $1 million at 10%, and the bank agrees to take less. That's good news. But is it a gain? [a1] If the bank cuts the rate to 7%, [a2] the gain is zero. [b1] If it cuts the rate to 6%, [b2] the gain is $66,243. [c1] And if Polar is in trouble, and the bank also cuts the principal, [c2] it could be $140,000, worked out in a completely different way. [q] So what makes the difference? [title] In this video, you'll learn two questions that sort any change in debt, and what to do with each answer.
+A company that owes money can go back to its lender, and ask for [ti1] a new deal. [h1] It could be a lower rate, more time, or less to pay back. [h2] And that can put [h2b] a gain in this year's income, or [h2c] nothing at all. [cv] In 2023, Carvana, which sells used cars online, did it with billions. [c1] It had [c1b] $5.5 billion of [ti2] old notes, [c2] and it swapped them for [c2b] $4.2 billion of new ones, and some cash. [c3] Most of that counted as paying off the old debt, so it recorded a gain, [c3b] $878 million. [is] Now look at what that did. [s3] For the whole year, Carvana made [s3b] $175 million before taxes. [s1] But the gain alone was [s1b] $878 million. [s2] So everything else added up to [s2b] a loss of $703 million, and without the gain, there's [ti3] no profit. [title] In this video, we'll go through [order test] the two questions that decide it, in order. We'll see [stay gone] when there's a gain, and when there isn't. We'll see [forgive hand] what changes when the borrower is in trouble. And we'll [early] pay a debt off early.
 
-## Two questions, in order (map)
+## Two questions, in this order (order)
 
 ```screen
-# Ask these two questions, in this order
-flow
-- @q1 Is Polar in trouble, and did the bank make a concession? | @y1 Yes > Troubled debt restructuring // (TDR)
-- @q2 Is the difference 10% or more? ;; Between the present values | @y2 Yes > Extinguishment ;; Old debt off, new debt on
-- @m (end) Modification ;; Same debt, new interest rate
+# Polar Co. makes ice cream, and __@ti1 it owes a bank__
+[left 38]
+image ice-cream 1:1 w=500
+[right]
+big @p1 It owes __@p1b $1,000,000__
+list plain
+- @p2 At __@p2b 10%__ a year
+- @p3 For __@p3b four more years__
+- @p4 It wants __@p4b an easier deal__
+--- @map
+# Ask these __@ti2 two questions__
+fork
+- @q1 Is the company __@q1a in trouble__, // and did the lender __@q1b give something up__? | @q1y Yes > __@q1c Troubled debt restructuring__ // (TDR)
+- @q2 Does the value of the payments // change by __@q2a 10% or more__? | @q2y Yes > __@q2b Extinguishment__
+- @q3 (end) Modification
+--- @tr
+# Is the company __@ti3 in trouble__?
+cards h=210
+- @t1 ![missed-date] __@t1+0.3 It missed // payments__
+- @t2 ![courthouse] __@t2+0.3 Bankruptcy__
+- @t3 ![closed-store] __@t3b Doubt__ that // it can last
+- @t4 ![bank] __@t4b No one else // will lend__
+--- @con
+# Did the lender __@ti4 give something up__?
+[left 38]
+image give-back 1:1 w=500
+[right]
+big @k1 __@k1b* A concession__
+list plain
+- @k2 The rate on the new deal // is __@k2b lower than on the old one__
+- @k3 The lender does it only // __@k3b because of the trouble__
+text @k4 A TDR needs __@k4b=yellow* both__
 ```
 
-Here's the map. [q1] The first question is about Polar. Is it in financial difficulty, and did the bank give it something that it wouldn't normally give? [y1] If so, that's a troubled debt restructuring, and it has its own rules. [q2] If not, ask the second question. Are the new payments worth much less than the old ones, or much more? The line is 10%. [y2] At 10% or more, it's an extinguishment. Polar treats the old debt as paid off, and puts new debt in its place. [m] Under 10%, it's only a modification. It's the same debt, with a new interest rate. Get the order right, because each path measures the gain in its own way.
+Polar Co. makes ice cream, and [ti1] it owes a bank [p1] [p1b] $1 million. [p2] The rate is [p2b] 10%, [p3] and there are [p3b] four years left. [p4] Now it asks the bank for [p4b] an easier deal. [map] How that goes on Polar's books depends on [ti2] two questions, and the order matters. [q1] First, is the company [q1a] in trouble, and did the lender [q1b] give something up? [q1y] If so, it's a [q1c] troubled debt restructuring, or {TDR|T D R}. [q2] If not, does the value of the payments change by [q2a] 10% or more? [q2y] If they do, it's an [q2b] extinguishment, as if the old loan were paid off. [q3] If they don't, it's only a modification. [tr] So what counts as [ti3] trouble? [t1] Maybe the company missed payments, or probably will. [t2] Maybe it's in bankruptcy, [t3] or there's [t3b] real doubt that it can stay in business. [t4] Or [t4b] nobody else would lend to it at a market rate. [con] Then, did the lender [ti4] give something up? [k1] That's called [k1b] a concession. [k2] It's there when the effective rate on the new deal is [k2b] lower than on the old one, [k3] and the lender only did it [k3b] because of the trouble. [k4] A {TDR|T D R} needs [k4b] both. A lower rate for a healthy company isn't a {TDR|T D R}.
 
-## Is it a troubled debt restructuring? (trouble)
+## The 10% test (test)
 
 ```screen
-# Trouble alone is not enough
-table The borrower | The new effective rate | TDR?
-- @s1 Is healthy | Lower than before | @s1n No
-- @t1 Is in default | Higher than before | @t1n No
-- @u1 Is in default | Lower than before | @u1n **Yes**
-note @con What is a concession? ;; The effective rate on the new terms is lower than on the old debt.
+# Polar Co. is __@ti1 healthy__, and gets a lower rate
+[left 38]
+image banker 1:1 w=500
+[right]
+list plain
+- @a1 It could borrow from other banks, // so it is __@a1b not a TDR__
+- @a2 The rate goes __@a2b from 10% to 7%__
+- @a3 The $1,000,000 and the four years // __@a3b stay the same__
+--- @pv
+# Put both deals __@ti2 in today's money__
+table | Old deal | New deal
+- @b1 Interest each year | $100,000 | @b1a ((@b1b $70,000))
+- @b2 Paid at the end | $1,000,000 | $1,000,000
+- (total) @b3 Worth today, at 10% | @b3a ((@b3b=black $1,000,000)) | @b3c ((@b3d $904,904))
+text @b4 Use __@b4b* the old loan's rate, 10%__, for both
+--- @dif
+# How far apart __@ti3 are they__?
+stack max=1000000 The old deal: $1,000,000
+- @d1 green 904904 $904,904 ;; The new deal
+- @d2 (hatch) 95096 $95,096 ;; __@d2b 9.5% less__
+eq @d3 $95,096 ÷ $1,000,000 = | @d4 ((@d4+0.5 9.5%))
+text @d5 Under 10%, so it is __@d5b* a modification__
+--- @six
+# What if the rate __@ti4 goes down to 6%__?
+table The new rate | Worth today, at 10% | Less by | Result
+- @e0 7% | $904,904 | 9.5% | Modification
+- @e1 6% | @e1a $873,205 | @e2 ((@e2b 12.7%)) | @e3 __@e3b* Extinguishment__
+note @e4 Wrong rate ;; At its own 6%, the new deal is worth __@e4b=yellow $1,000,000__, // and the test __@e5=yellow* finds no change__
 ```
 
-Take the first question. It has two parts, and you need both. [s1] Say that Polar is healthy, and its bank lowers the rate to keep a good customer. [s1n] No trouble, so it isn't a troubled debt restructuring. [t1] Now say that Polar is in default. The bank gives it more time, but at a higher rate. [t1n] That's trouble, but nobody gave anything away. [u1] Now Polar is in default, and the bank lowers its rate. [u1n] That has both parts. [con] So look for two clues. One is trouble: a default, a bankruptcy, or nobody else who'll lend at a normal rate. The other is a concession, which means that the new effective rate is lower than the old one.
+Say that Polar is [ti1] healthy. [a1] It could borrow from other banks, so it's [a1b] not a {TDR|T D R}, and we go to the second question. [a2] The bank cuts the rate [a2b] from 10% to 7%. [a3] The $1 million, and the four years, [a3b] stay the same. [pv] To compare the two, put both of them [ti2] in today's money. [b1] The old deal pays $100,000 of interest a year, [b1a] and the new one pays [b1b] $70,000. [b2] Both pay $1 million at the end. [b4] Discount both at [b4b] the old loan's own rate, 10%. [b3] [b3a] The old deal is worth [b3b] $1 million, since that's its own rate. [b3c] The new one is worth [b3d] $904,904. [dif] So [ti3] how far apart are they? [d1] The new deal costs Polar less, [d2] by $95,096. [d3] Divide that by the old $1 million, [d4] and it's [d2b] 9.5%. [d5] That's under 10%, so it's [d5b] a modification. [six] Now what if the bank [ti4] goes down to 6%? [e0] [e1] Then the new deal is worth [e1a] $873,205. [e2] That's [e2b] 12.7% less, [e3] so it's [e3b] an extinguishment. [e4] Be careful which rate you use. At its own 6%, the new deal would be worth [e4b] exactly $1 million, and the test would [e5] find no change at all.
 
-## The 10% test (ten)
+## Under 10%, the loan stays (stay)
 
 ```screen
-# How far apart are the present values?
-stack @old max=1000 The old payments, worth $1,000,000, cut to 7%
-- @seven gray 904.904 $904,904
-- @sevend (hatch) 95.096 9.5%
-stack @six max=1000 The same payments, cut to 6%
-- @six gray 873.205 $873,205
-- @sixd green 126.795 12.7%
-text @rate Discount both at the **original 10%**, not at today's rate
+# A modification: __@ti1 the same loan, with new terms__
+[left 38]
+image pen-change 1:1 w=500
+[right]
+list plain
+- @m1 On the books: __@m1b still $1,000,000__
+- @m2 This year: __@m2b* no gain, and no loss__
+- @m3 Later years: __@m3b less interest__
+--- @yr
+# The savings show up __@ti2 year by year__
+columns h=430 $
+- @y0 Old deal | ((@y0b=black 100000))
+- @y1 green Year 1 | ((@y1b 70000))
+- @y2 green Year 2 | 70000
+- @y3 green Year 3 | 70000
+- @y4 green Year 4 | 70000
+cap @y5 Interest expense, at a new effective rate of __@y5b* 7%__
 ```
 
-Now say that Polar is healthy, so it goes to the second question. The note has four years left. [old] At its original rate of 10%, the payments that remain are worth $1 million. [seven] If the bank cuts the rate to 7%, the new payments are worth $904,904. [sevend] That's 9.5% less, and it's under the line, so it's a modification. [six] If the bank cuts the rate to 6%, they're worth $873,205. [sixd] That's 12.7% less. It's over the line, so it's an extinguishment. [rate] The rate is the part to watch. You discount the new payments at the old 10%, and not at today's market rate. The test asks how much the payments changed, so the rate has to stay the same.
+Under 10%, [ti1] it's the same loan with new terms. [m1] Polar keeps it on the books at [m1b] $1 million. [m2] It records [m2b] no gain, and no loss, [m3] because the better deal shows up later, as [m3b] less interest. [yr] It works out a new effective rate, the one that makes the new payments fit what's on the books. [y5] Here, that's [y5b] 7%. [y0] So the interest was [y0b] $100,000 a year, [y1] and now it's [y1b] $70,000 a year, [y2] [y3] [y4] for four years. The savings come in [ti2] year by year.
 
-## What each answer does (result)
+## At 10% or more, it's a new loan (gone)
 
 ```screen
-# Same debt, or new debt?
+# An extinguishment: __@ti1 old loan out, new loan in__
+[left 38]
+image note-swap 1:1 w=500
+[right]
+list plain
+- @x1 Take off __@x1b the old loan__
+- @x2 Put on the new one, // at __@x2b* its fair value today__
+- @x3 The difference is // __@x3b a gain or a loss__, now
+--- @fv
+# What is the new loan __@ti2 worth today__?
+table The new deal, at 6% | Amount
+- @f1 Interest each year | $60,000
+- @f2 Paid at the end | $1,000,000
+- (total) @f3 Worth today, at 8% | ((@f3b $933,757))
+text @f0 Today, a bank would charge Polar Co. __@f0b* 8%__
+--- @je
+# Polar Co. has __@ti3 a gain now__
+journal The bank cuts the rate to 6%
+- @j1 Dr __@j1+0.2 Notes payable__ (old) | 1,000,000
+- @j2 Cr __@j2+0.2 Notes payable__ (new) | 933,757
+- @j3 Cr __@j3+0.2* Gain on extinguishment__ | 66,243
+text @j4 The $126,795 from the test is __@j4b=yellow* not the gain__
+--- @two
+# Two jobs, __@ti4 two rates__
+buckets h=200
+- @r1 ![scale] The 10% test
+  - @r1b __@r1b+0.3* 10%__, the old loan's own rate
+  - @r1c It only says which // kind of change it is
+- @r2 ![bank] The new loan
+  - @r2b __@r2b+0.3* 8%__, the market's rate today
+  - @r2c It says how big // the gain is
+--- @fee
+# Who got __@ti5 the fees__?
 table | Modification | Extinguishment
-- @o1 The old note | @o1a Stays, at $1,000,000 | @o1b Comes off
-- @n1b The new note | None | @n1b Goes on at fair value ;; $933,757
-- @g1a Gain today | @g1a **None** | @g1b **$66,243**
-- @i1a Interest from now on | @i1a A new effective rate | @i1b Today's market rate
---- @fees
-# Fees go opposite ways
-table What Polar pays | Modification | Extinguishment
-- @f1 A fee to the lender | @f1a Spread over the loan | @f1b Part of the gain or loss
-- @f2 A fee to a lawyer | @f2a Expense now | @f2b Cost of issuing the new debt
+- @g1 Paid to the lender | @g1a Spread over the loan's life, __@g1b as interest__ | @g1c __@g1d In the gain or loss__
+- @g2 Paid to others, such as lawyers | @g2a __@g2b* Expensed now__ | @g2c __@g2d Spread__, as the new debt's issue costs
 ```
 
-So what happens next? Start with the modification, at 7%. [o1] [o1a] The old note stays right where it is, at $1 million. [g1a] There's no gain. [i1a] Polar will just pay less interest from now on, so it uses a new, lower effective rate. Here, that's 7%. Now the extinguishment, at 6%. [o1b] The old note comes off the books. [n1b] The new one goes on at its fair value, and this is where today's market rate comes in. If that's 8%, the new note is worth $933,757. [g1b] Polar takes off $1 million, puts on $933,757, and has a gain of $66,243. [i1b] After that, interest runs at 8%. [fees] The exam also likes to add some fees. [f1] A fee that Polar pays the bank [f1a] is spread over the loan in a modification, [f1b] and it's part of the gain or loss in an extinguishment. [f2] A fee to anyone else, like a lawyer, goes the other way. [f2a] It's an expense in a modification, [f2b] and a cost of issuing the new debt in an extinguishment.
+At 10% or more, it's a new loan. [x1] Polar takes [ti1] [x1b] the old loan off the books, [x2] and puts the new one on at [x2b] what it's worth today, its fair value. [x3] The difference is [x3b] a gain or a loss, and it goes in income now. [fv] So what's the new loan [ti2] worth? [f0] Say that today, a bank would charge Polar [f0b] 8% on a loan like this. [f1] So take the new payments, $60,000 a year [f2] and $1 million at the end, [f3] and discount them at 8%. That's [f3b] $933,757. [je] Here's the entry. [j1] Debit the old note for $1 million. [j2] Credit the new one for its fair value. [j3] The rest is [ti3] a gain, $66,243. [j4] In the 10% test, the value fell by $126,795. That's [j4b] not the gain. [two] Those are [ti4] two jobs, with two rates. [r1] The test uses [r1b] the old loan's own rate, [r1c] and it only tells you which kind of change it is. [r2] The new loan uses [r2b] the market's rate today, [r2c] and that's what sets the gain. [fee] A new deal often comes with [ti5] fees. [g1] What Polar pays the lender [g1a] is [g1b] spread as interest in a modification, [g1c] but it goes [g1d] in the gain or loss in an extinguishment. [g2] What it pays others, such as lawyers, is the other way around. [g2a] In a modification, it's [g2b] an expense now, [g2c] and in an extinguishment, it's [g2d] spread as issue costs of the new debt.
 
-## When Polar is in trouble (terms)
+## When the company can't pay (forgive)
 
 ```screen
-# In a TDR, just add up the payments
-stack @owes max=1100 What Polar owes: $1,100,000
-- @owes gray 1000 $1,000,000 ;; Note
-- @owes gray 100
-stack @p1 max=1100 What it will pay: $960,000
-- @p1 gray 800 $800,000 ;; Principal
-- @p2 gray 160 $160,000 ;; Interest
-- @gain green 140 $140,000 ;; Gain
-text @undis Use the plain total, with **no discounting**
---- @after
-# If the payments are more, there is no gain
-table Total of the new payments | Gain | Interest after that
-- @less Less than the $1,100,000 debt | @less The difference | @less2 None
-- @more More than the debt | @more1 None | @more2 A new effective rate
+# Now Polar Co. __@ti1=yellow can't pay__
+[left 38]
+image melted 1:1 w=500
+[right]
+list plain
+- @a1 It missed a year of interest
+- @a2 It owes ((@a2b $1,100,000))
+- @a3 The bank gives up a part, // so it is __@a3b* a TDR__
+--- @un
+# The TDR test: add up __@ti2 every payment__
+table The new deal | Amount
+- @b1 To pay back, in four years | ((@b1b=black $800,000))
+- @b2 Interest, at 5% ;; $40,000 × 4 years | @b2b ((@b2c 160,000))
+- (total) @b3 All the payments | ((@b3b $960,000))
+text @b4 There is __@b4b=yellow* no discounting__ here
+--- @gap
+# What it will never pay is __@ti3 a gain__
+stack max=1100000 On the books: $1,100,000
+- @c1 gray 960000 $960,000 ;; Still to pay
+- @c2 (hatch) 140000 __@c2b $140,000__ ;; Never to be paid
+eq $1,100,000 - $960,000 = | @c3 ((@c3+0.5 $140,000))
+--- @ent
+# The new note has __@ti6 all the interest in it__
+journal The day of the deal
+- @j1 Dr __@j1+0.2 Notes payable__ | 1,000,000
+- @j2 Dr __@j2+0.2 Interest payable__ | 100,000
+- @j3 Cr __@j3+0.2 Restructured note payable__ | 960,000
+- @j4 Cr __@j4+0.2 Gain on restructuring__ | 140,000
+text @j5 So there is __@j5b=yellow* no interest expense__ later
+--- @aft
+# What if it still has to pay __@ti4 more than that__?
+table | Cut to $800,000 | Cut to __@e0b $950,000__
+- @e1 On the books | $1,100,000 | $1,100,000
+- @e2 All the payments | $960,000 | @e2a ((@e2b $1,140,000))
+- @e3 Gain | $140,000 | @e3a ((@e3b $0))
+- @e4 Interest from now on | @e4a __@e4b None__ | @e4c __@e4d* $40,000__, spread out
+--- @amc
+# AMC owed less, and had __@ti5* no gain__
+logo amc
+[left 38]
+image cinema 1:1 w=460
+[right]
+big @m1 In 2020, __@m1b $1.8 billion__ of old notes
+list plain
+- @m2 For __@m2b $1.3 billion__ of new notes
+- @m3 The TDR "did not result // __@m3b=line in a gain recognition__"
+small Rounded, from AMC Entertainment's Form 10-K for 2021
 ```
 
-Now go back to the first question, and say that Polar is in trouble. It hasn't paid this year's interest, [owes] so it owes the $1 million note, plus $100,000 of accrued interest. That's $1,100,000. The bank forgives the interest. [p1] It cuts the principal to $800,000, [p2] and it lowers the rate to 5% for the last four years. That's $40,000 a year, or $160,000 in all. In a troubled debt restructuring, you just add those up. [undis] You don't discount them. Polar will pay $960,000. [gain] That's $140,000 less than it owes, so that's the gain. The 10% test uses present values, but this one doesn't. [after] [less] After a gain like this, [less2] there's no more interest expense, because every payment is already counted in the new balance. [more] And if the payments had added up to more than the debt, [more1] there would be no gain at all, [more2] only a new effective rate.
+Now change the facts. Polar [ti1] can't pay. [a1] It missed a whole year of interest, [a2] so it owes [a2b] $1,100,000. [a3] The bank gives up a part of that, so it's [a3b] a {TDR|T D R}. Forget the 10% test. [un] A {TDR|T D R} has its own test, and it's simpler. [ti2] Add up every payment still to come. [b1] Polar will pay back [b1b] $800,000 in four years. [b2] At 5%, [b2b] the interest is [b2c] $160,000. [b3] In all, that's [b3b] $960,000. [b4] And there's [b4b] no discounting. [gap] It has $1,100,000 on the books, [c1] and it will only ever pay $960,000. [c2] So it'll never pay [c2b] the rest, [c3] and that's [ti3] a gain of $140,000. [ent] In the entry, [j1] the old note comes off, [j2] and so does the interest that it missed. [j3] The new note goes on at the whole $960,000, [j4] and the gain goes in income. [ti6] That note already has all of the interest in it, [j5] so there's [j5b] no interest expense later. [aft] But what if the bank only cuts the loan to [e0b] $950,000? [e1] [e2] At 5%, [e2a] Polar's payments add up to [e2b] $1,140,000. [ti4] That's more than it has on the books, [e3] [e3a] so there's [e3b] no gain. [e4] [e4a] [e4b] The note stays at $1,100,000, [e4c] and [e4d] the extra $40,000 is interest over the four years. [amc] That's why a smaller loan doesn't always mean a gain. In 2020, the lenders of {AMC|A M C}, the movie theaters, [m1] gave up [m1b] $1.8 billion of old notes [m2] for [m2b] $1.3 billion of new ones. It was a {TDR|T D R}, [m3] and {AMC|A M C} says that it [m3b] didn't result in [ti5] a gain.
 
-## Paying with land instead (land)
+## Paying with land, or with stock (hand)
 
 ```screen
-# Two gains, not one
-stack max=1100 The debt, with interest: $1,100,000
-- @book gray 750 $750,000 ;; Land, on the books
-- @g1 dark 150 $150,000 ;; Gain
-- @g2 green 200 $200,000 ;; Gain
-table The land is worth $900,000 | How | Gain
-- @g1 Disposition of land | $900,000 - $750,000 | $150,000
-- @g2 Restructuring | $1,100,000 - $900,000 | $200,000
---- @stock
-# Stock, or a mix of both
-table The bank accepts | What to do
-- @stock Shares of stock | Use the fair value of the shares
-- @both Land, and new terms | Take the land's fair value off the debt first ;; Then add up the payments
+# Polar Co. can pay __@ti1 with land__
+[left 38]
+image empty-lot 1:1 w=500
+[right]
+list plain
+- @l1 It owes __@l1b $1,100,000__
+- @l2 On its books, the land is ((@l2b=black $750,000))
+- @l3 It is worth ((@l3b $900,000)) today
+- @l4 The bank takes it, // and __@l4b that settles everything__
+--- @br
+# That makes __@ti2 two gains__
+bridge h=430 $
+- @b1 (start) Land, on the books | 750000
+- @b2 (green) Gain on the land | ((@b2b +150000))
+- @b3 (green) Gain on the debt | ((@b3b +200000))
+- @b4 (total) Debt that is gone | 1100000
+--- @mix
+# Pay some, and __@ti3 change the rest__
+table Land for a part of it | Amount
+- @m1 Owed | $1,100,000
+- @m2 Less: land, at __@m2b* fair value__ | (300,000)
+- (total) @m3 Left on the books | ((@m3b=black $800,000))
+- @m4 All the payments, under the new terms | ((@m4b=black (770,000)))
+- (total) @m5 Gain on restructuring | ((@m5b $30,000))
+--- @st
+# Or it can pay __@ti4 with its own stock__
+[left 38]
+image shares 1:1 w=480
+[right]
+table | Amount
+- @st1 The debt | ((@st1b=black $1,100,000))
+- @st2 The shares, at __@st2b* fair value__ | (900,000)
+- (total) @st3 Gain on restructuring | ((@st3b $200,000))
 ```
 
-The bank might take something other than cash. Say that it takes some land, and calls the whole debt settled. [book] The land is on Polar's books at $750,000, but its fair value is $900,000. That gives you two gains, and the exam wants them apart. [g1] First, bring the land up to fair value. That's a $150,000 gain on the land, as if Polar had sold it. [g2] Then compare that $900,000 with the $1,100,000 debt. The other $200,000 is the gain on restructuring. [stock] If Polar gives the bank stock, use the fair value of the shares. [both] And if the bank takes some land and changes the terms, too, take the land's fair value off the debt first, and then add up the payments.
+A company in trouble may not have cash, but it can pay [ti1] with something else. [l1] Say that Polar owes the same [l1b] $1,100,000, and it has an empty lot. [l2] The lot is on its books at [l2b] $750,000, [l3] but it's worth [l3b] $900,000. [l4] The bank takes it, and [l4b] that settles everything. [br] There are two steps. [b1] The land goes [b2] from its cost up to its fair value, for a gain of [b2b] $150,000. [b3] Then it pays off a bigger debt, for a gain of [b3b] $200,000. [b4] [ti2] They're two gains, on two lines. Only the second one is a gain on restructuring. [mix] A bank can also take some land now, and [ti3] change the rest of the loan. [m1] Start with what's owed. [m2] Take off the land at [m2b] fair value, say $300,000. [m3] That leaves [m3b] $800,000. [m4] Then compare it with all the payments under the new terms, [m4b] $770,000. [m5] The gain is [m5b] $30,000. [st] Polar could also pay [ti4] with its own stock. [st1] If the debt is [st1b] $1,100,000, [st2] and the shares have [st2b] a fair value of $900,000, [st3] the gain is [st3b] $200,000. There's no gain on the stock itself.
 
-## Buying back the debt (retire)
+## Paying off debt early (early)
 
 ```screen
-# Paying off debt early
-table Polar buys back bonds at 102 | $500,000 of face value
-- @r1 Net carrying amount | $490,000
-- @r2 Price paid | (510,000)
-- (total) @r3 Loss on extinguishment | $(20,000)
+# A company can also __@ti1 buy its bonds back__
+[left 38]
+image buys-back 1:1 w=500
+[right]
+table $500,000 of bonds | Amount
+- @a1 On the books | ((@a1b=black $490,000))
+- @a2 Paid, at 102 | ((@a2b=black 510,000))
+- (total) @a3 Loss | ((@a3b $20,000))
+text @a4 In income from __@a4b* continuing operations__
+--- @mid
+# In the middle of a period, __@ti4 update first__
+[left 38]
+image calendar 1:1 w=460
+[right]
+list plain
+- @o1 Bring the interest and the discount // __@o1b up to that day__
+- @o2 Then compare the price // with what's on the books
+- @o3 The interest you pay that day // is __@o3b=yellow* not part of the price__
+--- @pt
+# If it buys back a part, __@ti2 take off only that part__
+blocks 10 ;; 40% bought back | 60% stays
+- @p1 green 4
+- @p1+0.3 gray 6
+table | All the bonds | The part it bought back
+- @p2 On the books | $490,000 | @p2a ((@p2b=black $196,000))
+- @p3 Paid, at 99 | | @p3a ((@p3b=black 198,000))
+- (total) @p4 Loss | | ((@p4b $2,000))
+--- @tru
+# Money in a trust __@ti3=yellow* doesn't pay off the debt__
+[left 38]
+image locked-box 1:1 w=500
+[right]
 list
-- (v@v1) @v1 Polar pays the holders, or is legally released
-- (x@x1) @x1 Polar puts money in a trust to pay them later
+- (x@t1) @t1 __@t1b Set aside__ in a trust: // the debt stays on the books
+- (v@t2) @t2 __@t2b The lender is paid__
+- (v@t3) @t3 The company is __@t3b legally released__
 ```
 
-One more way to end a debt: buy it back. This one is short. Say that Polar has $500,000 of bonds, and pays 102 to get them back. [r1] They're on the books at $490,000, after the discount and the issue costs. [r2] Polar pays $510,000. [r3] So it has a $20,000 loss, and that goes in income from continuing operations. [v1] The debt is gone, because Polar paid the holders. It'd also be gone if Polar were legally released. [x1] But putting money in a trust to pay the bonds later doesn't count, even if the money can't be touched. Polar still owes them, so they stay on the books.
+Last, a healthy company can just pay its debt off early. [ti1] It can buy its own bonds back. Say that Polar has $500,000 of bonds, [a1] and they're on the books at [a1b] $490,000, after the discount and the issue costs. [a2] It pays 102, so that's [a2b] $510,000. [a3] It paid more than what's on the books, so it has [a3b] a loss of $20,000, [a4] in income from [a4b] continuing operations. [mid] What if it does this in the middle of an interest period? [ti4] Update the books first. [o1] Record the interest and the discount [o1b] up to that day, [o2] and then compare. [o3] The holders get that interest, too, but it's [o3b] not part of the price. [pt] What if Polar [ti2] only buys back a part? [p1] Take 40% of the bonds. [p2] Then only 40% comes off, [p2a] or [p2b] $196,000. [p3] [p3a] At 99, it pays [p3b] $198,000. [p4] The loss is [p4b] $2,000. [tru] And here's a trap. [t1] A company can [t1b] set money aside in a trust that can only be used to pay the bonds. That feels like paying them off, but [ti3] it isn't. The bonds stay on the books, and so does the money. [t2] A debt is only gone when [t2b] the lender is paid, [t3] or [t3b] the company is legally released.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Two questions, four results
+# Two questions, in order
 recap
-- @r1 A TDR, with new terms | @r1b Debt - total payments
-- @r2 A TDR, paid with assets or stock | @r2b Debt - fair value
-- @r3 Not a TDR, under 10% | @r3b No gain
-- @r4 Not a TDR, 10% or more | @r4b Old debt - fair value of the new
+- @r1 :life-buoy: Trouble, and a concession | __@r1b* A TDR__: no discounting
+- @r2 :pencil: Under 10% | __@r2b* A modification__: no gain
+- @r3 :repeat: 10% or more | __@r3b* An extinguishment__: fair value
+- @r4 :map: Paid with land | __@r4b* Two gains__
+- @r5 :banknote: Paid off early | __@r5b* On the books__, less the price
 ```
 
-Here it is on one screen. [r1] In a troubled debt restructuring with new terms, [r1b] compare the debt with the total payments, not discounted. If the payments are less, there's a gain. [r2] If Polar gives up land or stock instead, [r2b] use the fair value. [r3] If either part is missing, the trouble or the concession, compare present values at the original rate. Under 10%, it's a modification, [r3b] with no gain. [r4] At 10% or more, it's an extinguishment, [r4b] and the gain is the old debt minus the fair value of the new one.
-
-## Your turn (question)
-
-Now you try one from the book. Panda Industries is in trouble, and its bank takes some land and calls the debt settled. There are two gains hiding in there. Read the last sentence, and make sure that you give them the right one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The restructuring gain is $180,000
-[left 56]
-stack max=660 The debt, with interest: $660,000
-- @book gray 350 $350,000 ;; Land
-- @g1 dark 130 $130,000 ;; Gain
-- @g2 green 180 $180,000 ;; Gain
-table fit How |
-- @g1 $480,000 - $350,000 | $130,000
-- @g2 $660,000 - $480,000 | **$180,000**
-[right]
-answers
-- @x1 $120,000 ;; Forgets the interest it owes
-- @x2 $130,000 ;; The gain on the land
-- @ok $180,000
-- @x3 $310,000 ;; Both gains together
-```
-
-Panda is in financial difficulty, and it's giving up an asset, so use the fair value. Start with what it owes. The note is $600,000, and there's $60,000 of interest, so that's $660,000. [book] The land is on Panda's books at $350,000. [g1] First, bring it up to its fair value of $480,000. That's a $130,000 gain on the land. [g2] Then compare that $480,000 with the debt. The other $180,000 is the gain on restructuring, [ok] and that's the one they asked for. Now the wrong answers. [x1] $120,000 leaves out the $60,000 of interest. Panda owed that, too, and now it doesn't. [x2] $130,000 is a real gain, but it's the one on the land. [x3] And $310,000 adds the two together. They're reported separately, so keep them apart.
+Here's the whole thing. [r1] If the company is in trouble, and the lender gives something up, [r1b] it's a {TDR|T D R}. Add up the payments, with no discounting. [r2] If it isn't, run the 10% test. Under 10%, [r2b] it's a modification, with no gain and a new rate. [r3] At 10% or more, [r3b] it's an extinguishment, and the new loan goes on at fair value. [r4] If it pays with land, there are [r4b] two gains. [r5] And if it pays off a debt early, compare [r5b] what's on the books with the price.
 
 ## Where to go next (outro)
 
-That's how to sort out a change in debt. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation that puts several of these changes side by side. [next] In the next video, we'll look at the promises that come with a loan, and what happens when a company breaks one without missing a payment. [date] See you there.
+So before you calculate anything, ask if the company is in trouble. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, a company makes every payment on time, and it still breaks the terms of its loan. [date] See you there.

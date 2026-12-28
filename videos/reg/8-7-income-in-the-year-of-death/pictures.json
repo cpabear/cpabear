@@ -1,0 +1,5 @@
+{
+  "seth": {"shape": "square", "heads": [[0.38, 0.12]], "bears": ["brown"], "shows": "A middle-aged brown bear, a park ranger in a plain green uniform jacket and a gray knitted scarf, stands calmly on a tile of grass beside one tall pine tree, with a wooden walking stick in one paw. No hat and no badge."},
+  "emma": {"shape": "square", "heads": [[0.265, 0.03]], "bears": ["brown"], "shows": "A young adult brown bear in a green sweater sits in a wooden chair by a small round table with a cup of tea, and holds one large white stock certificate with a green border and plain gray lines in both paws, with a calm, thoughtful face. No words or numbers."},
+  "beth": {"shape": "square", "heads": [[0.675, 0.15]], "bears": ["panda"], "shows": "A grown giant panda in gray work overalls stands at a wooden bench in a small glass greenhouse and waters three small green plants in clay pots with a gray watering can."}
+}

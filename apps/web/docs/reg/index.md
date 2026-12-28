@@ -12,6 +12,8 @@ The **Taxation and Regulation (REG)** section of the CPA Exam tests the rules a 
 
 This page explains what the 2027 blueprint covers, how this part of the book is organized, and how to approach your study.
 
+In 2025, before the 2027 blueprint, about 63% of the REG exams taken were passed, against 48% for AUD and 42% for FAR, [according to the AICPA](https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates). That still means that more than one in three were failed.
+
 :::info[Exam Structure]
 
 The REG exam is **4 hours** long and contains **72 multiple-choice questions (MCQs)** and **8 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 36 MCQs each, then three of simulations (2, 3, and 3 TBSs). REG is one of three Core sections, alongside AUD (Auditing and Attestation) and FAR (Financial Accounting and Reporting); every candidate passes all three, plus one Discipline section.
@@ -33,6 +35,20 @@ The REG material in this book follows the **2027 CPA Exam Blueprints**, which ta
 | **Area III: Federal Taxation of Property Transactions** | Basis of business, personal, gifted, inherited, and intangible assets, and cost recovery (depreciation and amortization) | 5%-15% |
 | **Area IV: Federal Taxation of Individuals** | Gross income, adjustments and deductions, the QBI deduction, loss limitations, filing status, and the tax and credits | 22%-32% |
 | **Area V: Federal Taxation of Entities** | Book-tax differences, C corporations (including state and local tax), S corporations, partnerships, LLC classification, and tax-exempt organizations | 23%-33% |
+
+Take the middle of each range, and the three tax areas come to about two thirds of the exam. Individuals and entities alone are more than half:
+
+```drawing
+# Where the points are
+text: A bar of the exam by the middle of each area's range. Area I, ethics and tax procedures, is 15%. Area II, business law, is 20%. Area III, property, is 10%. Area IV, individuals, is 27%. Area V, entities, is 28%.
+slide: reg/0.1/areas/3
+stack max=100 The middle of each area's range
+- gray 15 15% ;; Ethics
+- gray 20 20% ;; Business law
+- green 10 10% ;; Property
+- green 27 27% ;; Individuals
+- green 28 28% ;; Entities
+```
 
 REG tests the first three skill levels. Remembering and Understanding is concentrated in Areas I and II, while Application and Analysis dominate the tax areas.
 
@@ -109,6 +125,28 @@ Individual taxation follows Form 1040 from gross income to the final tax:
 - **Loss limitations, filing status, tax, and credits:** capital loss limits, basis limits for pass-through losses, filing status and dependents, refundable and nonrefundable credits, the net investment income tax, and estimated tax safe harbors
 - **[How to Review Form 1040](./taxation-of-individuals/how-to-review-form-1040.md):** how to work the software's diagnostic messages, and where each item from a W-2, a 1099, or another information return goes on the 2026 Form 1040
 - **[Review Exercise: Form 1040](./taxation-of-individuals/reviewing-form-1040.md):** two prepared 2026 returns with the software's diagnostic and validation messages, worked through to corrected gross income, AGI, taxable income, and losses, the review tasks the blueprint tests at the Analysis level
+
+Before you compute anything, find an item's place on this path. The same \$1,000 is worth more as a credit, which comes off the tax, than as a deduction, which comes off the income that is taxed.
+
+```drawing
+# The path through Form 1040
+text: Five stops in order. Income comes first. Adjustments take it down to adjusted gross income, or AGI. Deductions take that down to taxable income. The tax is computed on taxable income, and credits come off the tax.
+slide: reg/0.1/asks/3
+svg h=400
+<trail y="258" stops="g 150, a 470, d 790, x 1110, c 1430" />
+<g><picture name="cash" x="150" y="210" width="200" height="180" /><text x="150" y="340" text-anchor="middle">Income</text></g>
+<g><picture name="piggybank" x="470" y="210" width="200" height="180" /><text x="470" y="340" text-anchor="middle">Adjustments</text><text class="ax" x="470" y="390" text-anchor="middle">Down to AGI</text></g>
+<g><picture name="receipts" x="790" y="210" width="200" height="180" /><text x="790" y="340" text-anchor="middle">Deductions</text><text class="ax" x="790" y="390" text-anchor="middle">To taxable income</text></g>
+<g><picture name="tax-return" x="1110" y="210" width="200" height="180" /><text x="1110" y="340" text-anchor="middle">The tax</text></g>
+<g><picture name="coins" x="1430" y="210" width="200" height="180" /><text x="1430" y="340" text-anchor="middle">Credits</text><text class="ax" x="1430" y="390" text-anchor="middle">Off the tax</text></g>
+[phone]
+svg h=770
+<g><picture name="cash" x="75" y="140" width="150" height="130" /><text x="190" y="86">Income</text></g>
+<g><picture name="piggybank" x="75" y="294" width="150" height="130" /><text x="190" y="216">Adjustments</text><text class="ax" x="190" y="264">Down to AGI</text></g>
+<g><picture name="receipts" x="75" y="448" width="150" height="130" /><text x="190" y="370">Deductions</text><text class="ax" x="190" y="418">To taxable income</text></g>
+<g><picture name="tax-return" x="75" y="602" width="150" height="130" /><text x="190" y="548">The tax</text></g>
+<g><picture name="coins" x="75" y="756" width="150" height="130" /><text x="190" y="678">Credits</text><text class="ax" x="190" y="726">Off the tax</text></g>
+```
 
 ### Federal Taxation of Entities {/* #federal-taxation-of-entities */}
 

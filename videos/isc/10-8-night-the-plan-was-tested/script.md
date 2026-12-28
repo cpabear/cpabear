@@ -4,6 +4,7 @@ title: The night // the plan was tested
 subtitle: What a bakery's plan said, and what really happened
 bear: rocket
 question: MCQ-ISC-00579
+years: as recorded
 ---
 
 ## Pull the plug? (hook)

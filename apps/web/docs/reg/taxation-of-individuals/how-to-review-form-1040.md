@@ -26,6 +26,8 @@ Work every message the same way:
 
 On Form 1040, the order of the fixes matters. AGI drives the medical and charitable floors, the SALT cap phase-down, the IRA and Schedule 1-A phase-outs, and the overall limit for the 37% bracket, so fix gross income and the adjustments first and then review every deduction that depends on AGI. And never make a message go away without fixing its cause, by overriding a computed line, deleting an information return, or suppressing the message: an income item left off the return is still on the IRS's copy of the Form 1099.
 
+The IRS's own corrections fall in the same places. In its 2025 fiscal year, it sent about 952,000 notices about math errors on 2024 returns, with about 1.2 million errors in them ([IRS Data Book, Table 3-9](https://www.irs.gov/pub/irs-pdf/p55b.pdf)). "Math errors" is its name for mistakes it can fix without an audit, not only bad arithmetic. About 26% were in adjusted gross or taxable income, 24% in figuring the tax, 10% in the child tax credit, and 9% in the standard or itemized deduction.
+
 <MultipleChoice id="MCQ-REG-00593">
 
 While reviewing a 2026 joint return, a reviewer finds that a Form 1099-INT reporting \$12,000 of taxable bank interest was never entered. Before the correction, the couple's AGI is about \$150,000. Neither spouse has self-employment income. They itemize deductions, including medical expenses, real property taxes well below the SALT cap, and home mortgage interest. After entering the interest, which deduction should the reviewer recompute?
@@ -67,6 +69,18 @@ Many messages come from a mismatch between the return and an information return.
 - **The form is wrong.** The taxpayer asks the payer for a corrected form, marked "CORRECTED." If it does not arrive in time, report the correct amount and document the difference in the file. Leaving the form off the return guarantees a mismatch notice.
 - **The income belongs to someone else.** A taxpayer who receives income as a **nominee**, such as interest on a joint account funded by a relative, reports the full amount from the form on Schedule B, subtracts the other person's share on a separate line labeled "Nominee Distribution," and gives the real owner a Form 1099 (unless the owner is the taxpayer's spouse). The return then agrees with the IRS's copy of the form and shows why only part of it is taxed.
 - **There is no form.** Income is taxable whether or not anyone reports it: cash tips, payments below a reporting threshold, digital assets received for services or as staking rewards, and hobby sales. A missing Form 1099 is never a reason to leave income off.
+
+The nominee's entries are the least familiar of the three. Suppose that a Form 1099-INT in the taxpayer's name reports \$1,000 of interest, and \$600 of it belongs to a brother who shares the account. Schedule B starts with the whole \$1,000, so that it matches the form, and then takes the \$600 back out.
+
+```drawing
+# Schedule B shows the whole form, then the share that is taxed
+text: Three lines of Schedule B. Interest on the form is $1,000. A line labeled Nominee Distribution subtracts $600. The taxpayer is taxed on the other $400.
+slide: reg/10.6/mismatch/2
+doc Schedule B ;; Interest
+- Interest on the form | $1,000
+- Nominee Distribution | (600)
+- (total) Taxable interest | $400
+```
 
 <MultipleChoice id="MCQ-REG-00595">
 
@@ -151,6 +165,26 @@ The line numbers below follow the 2026 forms: the final Form 1040 and Schedules 
 | QBI deduction | Deduction from AGI | Form 8995 or 8995-A; line 13b |
 
 Form 1040 totals income on line 9, subtracts the adjustments from Schedule 1 (line 10) to reach **AGI** on line 11a, and subtracts the deductions on lines 12e through 13b (totaled on line 14) to reach **taxable income** on line 15.
+
+```drawing
+# The lines that hold the return together
+text: Five steps in the order of the form: total income on line 9, adjustments on line 10, AGI on line 11a, deductions on line 14, and taxable income on line 15.
+slide: reg/10.6/plan
+svg h=400
+<trail y="258" stops="150, 525, 900, 1275, 1650" />
+<g><picture name="w2" x="150" y="210" width="200" height="180" /><text x="150" y="330" text-anchor="middle">Total income</text><text class="ax" x="150" y="380" text-anchor="middle">Line 9</text></g>
+<g><picture name="form" x="525" y="210" width="200" height="180" /><text x="525" y="330" text-anchor="middle">Less adjustments</text><text class="ax" x="525" y="380" text-anchor="middle">Line 10</text></g>
+<g><picture name="scale" x="900" y="210" width="200" height="180" /><text x="900" y="330" text-anchor="middle">AGI</text><text class="ax" x="900" y="380" text-anchor="middle">Line 11a</text></g>
+<g><picture name="receipts" x="1275" y="210" width="200" height="180" /><text x="1275" y="330" text-anchor="middle">Less deductions</text><text class="ax" x="1275" y="380" text-anchor="middle">Line 14</text></g>
+<g><picture name="tax-return" x="1650" y="210" width="200" height="180" /><text x="1650" y="330" text-anchor="middle">Taxable income</text><text class="ax" x="1650" y="380" text-anchor="middle">Line 15</text></g>
+[phone]
+svg h=900
+<g><picture name="w2" x="90" y="150" width="170" height="145" /><text x="230" y="78">Total income</text><text class="ax" x="230" y="126">Line 9</text></g>
+<g><picture name="form" x="90" y="332" width="170" height="145" /><text x="230" y="260">Less adjustments</text><text class="ax" x="230" y="308">Line 10</text></g>
+<g><picture name="scale" x="90" y="514" width="170" height="145" /><text x="230" y="442">AGI</text><text class="ax" x="230" y="490">Line 11a</text></g>
+<g><picture name="receipts" x="90" y="696" width="170" height="145" /><text x="230" y="624">Less deductions</text><text class="ax" x="230" y="672">Line 14</text></g>
+<g><picture name="tax-return" x="90" y="878" width="170" height="145" /><text x="230" y="806">Taxable income</text><text class="ax" x="230" y="854">Line 15</text></g>
+```
 
 The One Big Beautiful Bill Act (OBBBA) shows up on several forms. **Schedule 1-A, Additional Deductions**, has a part for each temporary deduction (qualified tips, qualified overtime, car loan interest, and the enhanced deduction for seniors), each with its own MAGI phase-out. On **Schedule A**, line 5e applies the 2026 SALT cap and its phase-down, line 13 takes charitable gifts after the 0.5%-of-AGI floor, and line 18 tests for the overall limit in the 37% bracket. And the 2026 Form 1040 adds line 12f for the non-itemizer charitable deduction and swaps the Schedule 1-A and QBI lines (13a and 13b) from their 2025 order, so read line descriptions rather than memorizing numbers.
 
@@ -451,6 +485,17 @@ Jon's \$7,500 of basis is spread over all of his traditional IRAs: the year-end 
 
 Line 1a takes box 1 of each Form W-2, and box 1 is already net of the pay that is excluded from income tax: elective deferrals to a 401(k) or 403(b) plan (box 12, code D or E), employer HSA contributions (code W), and pretax health premiums. Boxes 3 and 5, Social Security and Medicare wages, are often higher, because elective deferrals are still subject to payroll taxes. The other box 12 codes need the same care. Code C, the taxable cost of group-term life coverage over \$50,000, is already included in box 1. Code DD, the cost of employer-sponsored health coverage, is reported for information only and is never taxable. A draft that uses box 5, or adds box 12 amounts to box 1, overstates wages.
 
+Suppose that a Form W-2 shows \$84,300 in box 1, \$91,500 in box 5, and \$7,200 in box 12 with code D. The deferral is the whole difference between the two boxes, and line 1a takes the \$84,300.
+
+```drawing
+# Box 1 leaves out the 401(k) deferral
+text: A bar of the $91,500 of Medicare wages in box 5, in two parts. The first $84,300 is box 1, which goes on line 1a. The other $7,200 was deferred into a 401(k), so income tax does not apply to it yet.
+slide: reg/10.6/wages/2
+stack max=91500 Box 5, Medicare wages: $91,500
+- green 84300 $84,300 ;; Box 1, for line 1a
+- (hatch) 7200 $7,200 ;; 401(k)
+```
+
 <MultipleChoice id="MCQ-REG-00611">
 
 Quinn's 2026 Form W-2 from Bear Co. shows the following:
@@ -624,6 +669,16 @@ When an employee exercises a nonqualified stock option, the bargain element (the
 The broker's Form 1099-B does not reflect this. For shares from options granted since 2014, brokers report only the price the employee paid as basis, even though the shares are covered securities. A draft that copies the broker's basis taxes the bargain element twice, once as wages and again as capital gain. The taxpayer reports the sale on Form 8949 with the basis the broker reported, code B, and an adjustment that reduces the gain by the compensation already taxed.
 
 > **Example:** In 2026, Lou exercises an option to buy 500 shares of Grizzly Inc. at \$20 a share when the stock is worth \$50. His Form W-2 includes the \$15,000 bargain element in box 1 and in box 12 with code V. His basis is \$25,000: the \$10,000 he paid plus \$15,000 of income. If he sells the shares four months later for \$27,000, his gain is \$2,000, short-term, even though the Form 1099-B shows a basis of \$10,000.
+
+```drawing
+# Only the last $2,000 is new income
+text: A bar of the $27,000 that Lou gets for the shares, in three parts. He paid $10,000, the only basis that the broker reports. Another $15,000 was already taxed as pay. The last $2,000 is his gain.
+slide: reg/10.6/gain/3
+stack max=27000 Sale price: $27,000
+- gray 10000 $10,000 ;; He paid
+- dark 15000 $15,000 ;; Already taxed as pay
+- green 2000 $2,000 ;; Gain
+```
 
 <MultipleChoice id="MCQ-REG-00618">
 

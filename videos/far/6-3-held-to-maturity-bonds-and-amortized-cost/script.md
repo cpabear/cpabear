@@ -3,187 +3,338 @@ number: 6.3
 title: Held-to-maturity bonds // and amortized cost
 subtitle: Why the price along the way does not count
 bear: hourglass
-question: MCQ-FAR-01142
+voice: Rob
+spoken: shine
 links: Investments: the chapter, practice questions, and simulations
 ---
 
-## A $15 billion gap (hook)
+## A bond that you plan to keep (hook)
 
 ```screen
-# Silicon Valley Bank, at the end of 2022
-stack max=91.3 Held-to-maturity securities, on the balance sheet
-- @book gray 91.3 $91.3 billion ;; Amortized cost
-stack max=91.3 What they were worth
-- @fair gray 76.2 $76.2 billion ;; Fair value
-- @gap (hatch) 15.1 $15.1 billion
-small @src Source: CFA Institute, March 13, 2023
-```
-
-At the end of 2022, Silicon Valley Bank had a large pile of debt securities on its balance sheet. [book] They were reported at $91.3 billion. [fair] But their fair value was only $76.2 billion. [gap] That's a gap of $15.1 billion, and the bank didn't have to subtract it. [src] Less than three months later, the bank had collapsed. So why were they reported that way? Because the bank had classified them as held to maturity. [title] In this video, you'll see why that label ignores the price, where the number on the balance sheet comes from, and the one kind of loss that it can't ignore.
-
-## Why the price does not count (why)
-
-```screen
-# At maturity, both lines meet
-[left 58]
-chart h=590 x=0..5 y=90000..102000:4000 $ xt="0 Bought, 5 Maturity"
-- @fv line gray 0,95900 0.5,94200 1,92600 1.5,92900 2,94300 2.5,95300 3,97000 3.5,99300 4,100500 4.5,100300 5,100000 at=1.5,91700 dur=3 ;; Fair value
-- @ac line green 0,95900 1,96613 2,97376 3,98192 4,99065 5,100000 at=0.35,98600 dur=2.4 ;; Amortized cost
-- @mat dot dark 5,100000
+# A bond that a company plans to __@ti1 keep to the end__
+[left 38]
+image safe 1:1 w=480
 [right]
-cap It takes two things
-list
-- @intent The **intent** to hold it // until it matures
-- @able The **ability** to hold it // until it matures
+list plain
+- @h1 __@h1b* Held to maturity__ (HTM)
+- @h2 It stays on the books at __@h2b* amortized cost__
+- @h3 Changes in its price are __@h3b not recorded__
+--- @svb
+# Silicon Valley Bank's HTM bonds, __@ti2 at two amounts__
+logo svb
+stack max=91.3
+- @s1 gray 91.3 __@s1b $91.3 billion__ ;; On the balance sheet
+stack max=91.3
+- @s2 green 76.2 __@s2b* $76.2 billion__ ;; What they were worth
+- @s3 (hatch) 15.1 __@s3b About $15 billion__
+small Rounded, at December 31, 2022, from SVB Financial Group's Form 10-K
+--- @cap
+# The gap was __@ti3 on the balance sheet__
+logo svb
+text @q1 "__@q1b=line Held-to-maturity securities, at amortized cost__ and net of // allowance for credit losses of $6 and $7 // (__@q2b=line fair value of $76,169__ and $97,227, respectively)"
+list plain
+- @q3 It was __@q3b in parentheses__, but not in net income or in equity
+- @q4 All of the company's equity was __@q4b* $16.3 billion__
+small In millions, December 31, 2022 and 2021, from SVB Financial Group's Form 10-K for 2022
 ```
 
-Grizzly Inc. buys a bond that will pay back $100,000 in five years. [fv] Along the way, the market price goes up and down. That matters a lot if Grizzly might sell. But suppose it won't. [mat] Then on the last day, it collects $100,000, whatever the price did in between. [ac] So the balance sheet follows a steadier line, called amortized cost. It starts at what Grizzly paid, and it climbs to the $100,000 that Grizzly will collect. [intent] That only makes sense if Grizzly really does intend to hold the bond until it matures. [able] And it has to be able to. If it might need to sell for cash, the bond doesn't qualify.
+Say that a company buys a bond, and plans to [ti1] keep it to the end. [h1] That's called [h1b] held to maturity, or HTM. [h2] The bond stays on the books at [h2b] amortized cost, [h3] and changes in its price are [h3b] not recorded. So the books and the market can be far apart. [svb] At the end of 2022, Silicon Valley Bank had a lot of these bonds. [s1] Its balance sheet had them at [s1b] $91.3 billion. [ti2] [s2] They were worth [s2b] $76.2 billion. [s3] That's [s3b] about $15 billion less. [cap] And the bank said so, [ti3] on the balance sheet. [q1] The line reads [q1b] held-to-maturity securities, at amortized cost, and then it gives [q2b] the fair value, [q3] in [q3b] parentheses. But the gap wasn't in net income, and it wasn't in equity. [q4] All of the company's equity was [q4b] $16.3 billion. [title] In this video, we'll see [plan] why the price doesn't count, and work out [discount] a bond [first] year [schedule] by year, at a discount and at [premium] a premium. Then we'll see what happens when [drop] the price drops, which [credit] loss does count, and why nobody should [early] sell early.
 
-## Why the bond is cheap (discount)
+## Why the price does not count (plan)
 
 ```screen
-# The discount is interest too
-table
-- @f Face amount, repaid in five years | $100,000
-- @s Stated rate, paid once a year | 6%
-- @m Market rate, or yield | 7%
-- @p (total) Price | $95,900
-stack max=34100 What Grizzly earns over five years
-- @c gray 30000 Cash interest, $30,000
-- @d green 4100 Discount, $4,100
+# Grizzly Inc. is __@ti1 saving for a ferry__
+[left 38]
+image captain-bond 1:1 w=500 | @p1 Grizzly Inc.
+[right]
+list plain
+- @p2 It will need a new one __@p2b in five years__
+- @p3 So it buys a bond that pays back // __@p3b $100,000__ at the end of Year 5
+--- @path
+# The price moves, but __@ti2 the end is fixed__
+chart h=540 x=0..5 y=85000..105000:5000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5"
+- (hl@c1b) @c1 line gray 0,95900 0.5,93000 1,90000 1.5,91500 2,96500 2.5,102000 3,101500 3.5,97500 4,96500 4.5,98800 5,100000 at=2.1,103600 dur=3 ;; Its price
+- (hl@c2b) @c2 dot dark 5,100000 at=4.55,102400 ;; $100,000
+- (hl@c3b) @c3 line green 0,95900 1,96613 2,97376 3,98192 4,99065 5,100000 at=2.9,94800 dur=2 ;; Amortized cost
+--- @two
+# HTM __@ti3 takes two things__
+buckets h=230
+- @t1 ![ignore-price] __@t1b* It intends to__ hold the bond
+  - @t2 It is not waiting for // __@t2b a better price__
+- @t3 ![cash-chest] __@t3b* It is able to__ hold the bond
+  - @t4 It has __@t4b other cash__ // for the next five years
+text @t5 If either one is missing, the bond is __@t5b=yellow not HTM__
 ```
 
-So how does it get from one number to the other? Look at the terms. [f] The face amount is $100,000. [s] The bond pays 6% a year. [m] But the market wants 7% on a bond like this. Nobody pays full price for 6% when 7% is on offer, [p] so the bond sells for less, $95,900. [c] Over five years, Grizzly collects $30,000 of cash interest. [d] And at maturity, it gets back $4,100 more than it paid. That's the discount, and it's interest too. The cash comes at the end, but Grizzly earns it over all five years.
+Grizzly Inc. [p1] runs a ferry, and [p2] it'll need a new one [p2b] in five years, so it's [ti1] saving up. [p3] It buys a bond that will pay back [p3b] $100,000 at the end of Year 5. [path] Until then, [c1] the bond's price goes up and down. It may drop, and it may climb. [c2] But when it ends, the borrower pays [c2b] $100,000, and [ti2] that's fixed. If Grizzly never sells, it never gets any of [c1b] those prices in between. [c3] So the books follow this line instead, from what Grizzly paid to what it'll get back. That's [c3b] amortized cost. [two] A company can't pick this just to keep a price drop off its books. HTM [ti3] takes two things. [t1] First, Grizzly [t1b] intends to hold the bond, [t2] and it's not waiting for [t2b] a better price. [t3] Second, it's [t3b] able to hold it. [t4] It has [t4b] other cash to run the ferry for five years. [t5] If either one is missing, [t5b] the bond isn't HTM. And if Grizzly might sell, it's available for sale.
+
+## Why it costs less than its face (discount)
+
+```screen
+# The bond __@ti1 pays less__ than others do
+[left 34]
+image price-list 1:1 w=420
+[right]
+table A five-year bond | Rate | Cash a year
+- @d1 This bond, __@d1b stated rate__ | 6% | $6,000
+- @d2 Others like it, __@d2b market rate__ | 7% | $7,000
+text @d3 So nobody pays the full __@d3b=yellow $100,000__
+--- @disc
+# Grizzly Inc. buys it __@ti2 at a discount__
+stack max=100000 What it gets back at the end of Year 5: $100,000
+- @e1 gray 95900 $95,900 ;; __@e1b What it pays__
+- @e2 green 4100 $4,100 ;; __@e2b* Interest__
+text @e3 That interest is earned __@e3b* a little each year__, not all at the end
+```
+
+What does Grizzly pay for that bond? [d1] It has [d1b] a stated rate of 6%, so it pays $6,000 a year. [d2] But the market rate is [d2b] 7%, so another bond like it would pay $7,000. [ti1] This one pays less, [d3] and nobody gives [d3b] the full $100,000 for it. [disc] It sells [ti2] at a discount. [e1] Grizzly [e1b] pays $95,900, and gets $100,000 back. [e2] The other $4,100 is [e2b] interest, too. It makes up for the low payments. [e3] And Grizzly earns it [e3b] a little each year, not all at the end.
 
 ## The first year (first)
 
 ```screen
-# Interest income uses the market rate
-eq @i $95,900 | @i1 × 7% | @i2 **= $6,713 earned**
-eq @c $100,000 | @c1 × 6% | @c2 **= $6,000 in cash**
+# Each rate __@ti1 has its own amount__
+buckets h=230
+- @p1 ![coin-sprout] __@p1b* Interest income__
+  - @p2 Market rate, on __@p2b amortized cost__
+  - @p3 What it has invested
+- @p4 ![bond] __@p4b* Cash__
+  - @p5 Stated rate, on __@p5b the face amount__
+  - @p6 What the bond promises
+--- @num
+# In Year 1, it earns __@ti4 more than it gets__
+table Year 1 | Rate | Amount | Result
+- @f1 Interest income | 7% | $95,900 | ((@f1c $6,713))
+- @f2 Cash | 6% | $100,000 | ((@f2c=black $6,000))
+- @f3 (total) Added to amortized cost | | | ((@f3b $713))
+--- @ent
+# The $713 __@ti2 goes on the bond__
 journal December 31, Year 1
-- @j1 Dr Cash | 6,000
-- @j2 Dr Investment in HTM securities | 713
-- @j3 Cr Interest income | 6,713
+- @j1 Dr __@j1b Cash__ | 6,000
+- @j2 Dr __@j2b* Investment in HTM securities__ | 713
+- @j3 Cr __@j3b Interest income__ | 6,713
+text @j4 Amortized cost goes from $95,900 to __@j4b* $96,613__
+--- @trap
+# The wrong pairs look __@ti3 almost right__
+table What to multiply | Result |
+- @w1 7% of $95,900 | $6,713 | @w1b Interest income
+- @w2 6% of $100,000 | $6,000 | @w2b Cash
+- @w3 7% of $100,000 | $7,000 | __@w3b=yellow* Wrong__
+- @w4 6% of $95,900 | $5,754 | __@w4b=yellow* Wrong__
+text @w5 Market rate with __@w5b* amortized cost__, stated rate with __@w6b* the face__
 ```
 
-Here's the first year. There are two calculations, and the exam loves to mix them up. [i] Interest income starts from what's on the books, $95,900, [i1] times the market rate, 7%. [i2] That's $6,713. [c] The cash is what the bond promises: the face amount, [c1] times the stated rate, 6%. [c2] That's $6,000. [j1] Now the entry. Debit cash for $6,000. [j3] Credit interest income for the $6,713 that Grizzly earned. [j2] The other $713 hasn't come in as cash yet, so it's added to the investment. This is called the effective interest method, and it's the same one the borrower uses on the other side.
+There are two rates here, 6% and 7%, and [ti1] each one has its own amount. [p1] For [p1b] interest income, [p2] take the market rate, on [p2b] amortized cost, [p3] because that's what Grizzly has invested. [p4] For [p4b] the cash, [p5] take the stated rate, on [p5b] the face amount, [p6] because that's what the bond promises. [num] So in Year 1, [f1] interest income is 7% of $95,900, or [f1c] $6,713. [f2] The cash is 6% of $100,000, or [f2c] $6,000. [f3] Grizzly [ti4] earned [f3b] $713 more than it got. [ent] Where does that go? [ti2] On the bond. [j1] Debit [j1b] cash for $6,000. [j2] Debit [j2b] the investment for $713. [j3] And credit [j3b] interest income for all $6,713. [j4] Now the bond is at [j4b] $96,613. [trap] On the exam, the wrong pairs look [ti3] almost right. [w1] These are the ones to use, [w1b] for income [w2] and [w2b] for cash. [w3] 7% of the face amount is $7,000, and that's [w3b] wrong. [w4] So is [w4b] 6% of what Grizzly paid. [w5] The market rate goes with [w5b] amortized cost, and the stated rate goes with [w6b] the face.
 
-## The schedule (schedule)
-
-```screen
-# Each year starts where the last one ended
-table Year | Interest income, 7% | Cash, 6% | Added | Amortized cost
-- @r0 Bought | | | | $95,900
-- @r1 1 | $6,713 | $6,000 | $713 | @r1b 96,613
-- @r2 2 | @r2a 6,763 | 6,000 | 763 | @r2b 97,376
-- @r3 3 | 6,816 | 6,000 | 816 | 98,192
-- @r4 4 | 6,873 | 6,000 | 873 | 99,065
-- @r5 (hl@r5b) 5 | 6,935 | 6,000 | 935 | @r5b 100,000
-- @tot (total) Total | $34,100 | $30,000 | $4,100 |
-```
-
-Let's fill in the whole schedule. [r0] Start with the price. [r1] Year 1 is the row you just did. Grizzly earned $6,713, collected $6,000, [r1b] and the investment went up by $713, to $96,613. [r2] Now Year 2, and this is where people slip. Don't start from the $95,900 again. Start from $96,613, the end of the row above. [r2a] 7% of that is $6,763. [r2b] So $763 is added, and you're at $97,376. [r3] The other rows work the same way. The cash never changes. [r4] But the income grows a little each year, because the investment does. [r5] And in Year 5, [r5b] you land on $100,000, exactly what Grizzly is about to collect. [tot] Now look at the totals. $30,000 came in as cash, and $4,100 was added along the way. There's your discount, earned one year at a time.
-
-## When the price is above face (premium)
+## All five years (schedule)
 
 ```screen
-# A premium works the other way
-[left 48]
-chart h=560 x=0..5 y=94000..106000:4000 $ xt="0 Bought, 5 Maturity"
-- @p line green 0,104329 1,103545 2,102722 3,101858 4,100951 5,100000 at=1.5,104900 dur=2 ;; Premium
-- @d line gray 0,95900 1,96613 2,97376 3,98192 4,99065 5,100000 at=1.5,95300 dur=2 ;; Discount
+# The same steps, __@ti1 five times__
+table Year | Interest, 7% | Cash | Added | Amortized cost
+- @y0 Bought | | | | $95,900
+- @y1 1 | $6,713 | $6,000 | $713 | ((@y1b=black 96,613))
+- @y2 2 | ((@y2b=black 6,763)) | 6,000 | 763 | 97,376
+- @y3 3 | 6,816 | 6,000 | 816 | 98,192
+- @y4 4 | 6,873 | 6,000 | 873 | 99,065
+- @y5 5 | 6,935 | 6,000 | 935 | ((@y5b 100,000))
+--- @chk
+# Check it __@ti2 with the totals__
+table All five years | Amount
+- @k1 Interest income | $34,100
+- @k2 Less: cash, __@k2b $6,000 a year__ | (30,000)
+- @k3 (total) Added to the bond | ((@k3b $4,100))
+text @k4 That is __@k4b* the whole discount__
+--- @mat
+# Then the borrower __@ti3 pays it all back__
+[left 46]
+image new-ferry 3:2 w=680
 [right]
-table | Discount | Premium
-- @t1 Income | Above cash | @t1p Below cash
-- @t2 Balance | Climbs | @t2p Falls
-- @t3 Ends at | Face | @t3p Face
+list plain
+- @m0 Grizzly Inc. gets __@m0b* $100,000__
+- @m4 It can buy __@m4b its new ferry__
+--- @last
+# At the end, there is __@ti4 no gain__
+journal December 31, Year 5
+- @m1 Dr __@m1b Cash__ | 100,000
+- @m2 Cr __@m2b Investment in HTM securities__ | 100,000
+text @m3 It has already __@m3b* reported all of the interest__
 ```
 
-What if the bond paid more than the market wanted? Then buyers would bid it up, and Grizzly would pay a premium. Everything turns around. [d] A discount climbs to face. [p] A premium comes down to it. [t1] With a discount, Grizzly earns more than the cash it collects. [t1p] With a premium, it earns less, because part of each payment is only giving back what it overpaid. [t2] So one investment goes up every year, [t2p] and the other goes down. [t3] The math is the same: what's on the books, times the market rate. [t3p] And both end at the face amount.
+Then do [ti1] the same steps five times. [y0] Start with $95,900. [y1] After Year 1, it's [y1b] $96,613. [y2] In Year 2, take 7% of that, and the income is [y2b] $6,763. It's a bit higher, because more is invested. [y3] The same in Year 3, [y4] and in Year 4. [y5] And at the end of Year 5, the bond is at exactly [y5b] $100,000. If yours is off by more than a few dollars, find the wrong year. [chk] You can also [ti2] check the totals. [k1] Interest income over five years is $34,100. [k2] The cash is [k2b] $30,000. [k3] The rest is [k3b] $4,100, [k4] and that's [k4b] the whole discount. [mat] Then the borrower [ti3] pays it all back. [m0] Grizzly gets [m0b] $100,000, [m4] and it can buy [m4b] its new ferry. [last] [m1] Debit [m1b] cash, [m2] and credit [m2b] the bond, for the same $100,000. There's [ti4] no gain, [m3] because Grizzly has already [m3b] reported all of the interest.
 
-## The loss it cannot ignore (credit)
+## When it costs more than its face (premium)
 
 ```screen
-# Expected credit losses still count
-statement Grizzly Inc. ;; December 31, Year 1
-- @s1 Amortized cost | $96,613
-- @s2 Allowance for credit losses | (1,200)
-- @s3 (double) Investment in HTM securities | $95,413
-journal
-- @j1 Dr Credit loss expense | 1,200
-- @j2 Cr Allowance for credit losses (HTM) | 1,200
---- @whole
-# Look ahead over the bond's whole life
-timeline 0..5
-- @whole 0 Bought ;; The first estimate
-- @upd 1 Year 1 ends ;; Estimate again
-- @upd+1 5 Maturity
-- @life span green 0..5 Lifetime expected credit losses
-note @zero The allowance can be zero ;; For example, on U.S. Treasuries
+# Now say that others __@ti1 pay only 5%__
+[left 38]
+image bond-wanted 1:1 w=490
+[right]
+list plain
+- @u1 This bond __@u1b pays 6%__, so investors want it
+- @u2 The price goes __@u2b* above $100,000__
+- @u3 That is __@u3b a premium__
+--- @tab
+# This time, amortized cost __@ti3 goes down__
+table A market rate of 5% | Year 1
+- @v1 Price | ((@v1b=black $104,329))
+- @v2 Interest income, __@v2b 5% of $104,329__ | 5,216
+- @v3 Less: cash, __@v3b still 6% of the face__ | (6,000)
+- @v4 (total) Amortized cost, December 31 | ((@v4c $103,545))
+text @v5 The $784 is __@v5b* its own money, coming back__
+--- @both
+# Both bonds __@ti2 end at the same place__
+chart h=560 x=0..5 y=94000..106000:4000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5"
+- (hl@g1b) @g1 line gray 0,104329 1,103545 2,102722 3,101858 4,100951 5,100000 at=1.3,104600 dur=2 ;; A premium comes down
+- (hl@g2b) @g2 line green 0,95900 1,96613 2,97376 3,98192 4,99065 5,100000 at=1.9,95700 dur=2 ;; A discount goes up
+- (hl@g3b) @g3 dot dark 5,100000 at=4.4,102700 ;; $100,000
 ```
 
-So Grizzly ignores the price. But there's one kind of loss that holding on won't fix, and that's when the borrower might not pay. [s1] Say amortized cost is $96,613 at the end of Year 1, [s2] and Grizzly now expects credit losses of $1,200. [s3] It reports the bond at $95,413. [j1] The expense goes in net income, [j2] and the credit goes to an allowance. [whole] This is the same CECL model that trade receivables use. So Grizzly doesn't wait for something to go wrong. [life] It estimates the losses it expects over the bond's whole life, starting on the day it buys. [upd] Then it updates that estimate at every balance sheet date, and only the change is an expense. [zero] Sometimes the answer is zero. If the bond is a U.S. Treasury, Grizzly might not expect any losses at all.
+What if other bonds [ti1] pay only 5%? [u1] This one [u1b] pays 6%, so investors want it, [u2] and the price goes [u2b] above the face amount. [u3] That's [u3b] a premium. [tab] [v1] Say that Grizzly pays [v1b] $104,329. [v2] Interest income is [v2b] 5% of that, $5,216. [v3] But the cash is [v3b] still $6,000, so it gets $784 more than it earns. [v5] That's [v5b] its own money, coming back. [v4] So amortized cost [ti3] goes down, to [v4c] $103,545. [both] [g1] So a premium [g1b] comes down each year, and so does the interest income. [g2] A discount [g2b] goes up, and so does the income. [g3] And both of them [ti2] end at [g3b] $100,000.
 
-## Breaking the promise (taint)
+## When the price drops (drop)
 
 ```screen
-# One early sale can taint the rest
-flow
-- @sell Grizzly sells one bond early. Did the // issuer's credit get significantly worse? ;; One of a few narrow exceptions | @yes Yes > The others stay
-- @no (end) The whole portfolio can be forced // into available for sale
-note @move What a move like that does ;; Bonds go to fair value, and the gain or loss goes to OCI.
---- @afs
-# The same bond, if it were available for sale
-table December 31, Year 1 | Amount
-- @fv Fair value | $98,000
-- @ac Amortized cost | 96,613
-- @un (total) Unrealized gain, in OCI | $1,387
-stack max=2100 Up $2,100 from the price Grizzly paid
-- @in gray 713 $713 ;; Interest income
-- @oci green 1387 $1,387 ;; OCI
+# The price falls to __@ti1 $90,000__
+[left 40]
+image ignore-price 1:1 w=500
+[right]
+list plain
+- @a1 On the balance sheet: __@a1b* $96,613__
+- @a2 In net income and OCI: __@a2b* nothing__
+- @a3 In the notes: __@a3b the fair value__
+--- @cmp
+# One bond, __@ti2 under each label__
+table December 31, Year 1 | Trading | AFS | HTM
+- @b1 Balance sheet | $90,000 | $90,000 | ((@b1b $96,613))
+- @b2 Loss in net income | ((@b2b=black ($6,613))) | $0 | $0
+- @b3 Loss in OCI | $0 | ((@b3b=black ($6,613))) | $0
+- @b4 __@b4b Interest income__ | $6,713 | $6,713 | $6,713
+small No credit loss in this price. AFS means available for sale, and OCI is other comprehensive income.
+--- @boa
+# Bank of America's gap __@ti3 got smaller__
+logo bank-of-america
+stack max=109 End of 2022
+- @o1 gray 109 __@o1b About $109 billion__ below amortized cost
+stack max=109 End of 2025
+- @o2 green 80 __@o2b* About $80 billion__
+text @o3 It was __@o3b never in net income or OCI__
+small Rounded, from Bank of America's Forms 10-K for 2023 and 2025
 ```
 
-The whole method rests on a promise to hold. So what if Grizzly sells one of these bonds early? [sell] There are a few narrow exceptions, like when the issuer's credit gets significantly worse. [yes] Then its other bonds can stay where they are. [no] But without a good reason, that one sale raises doubts about all the others. It can taint the whole portfolio, and force it into available for sale. [move] Then the bonds go to fair value, and the difference goes to OCI. [afs] That raises a question. What if this bond had been available for sale from the start? [fv] Say it's worth $98,000 at the end of Year 1. [ac] The interest works exactly the same way, so amortized cost is still $96,613. [un] The gain in OCI is $1,387. [in] It isn't the full $2,100 above the price, because $713 of that is already in interest income. [oci] OCI gets only the rest.
+Go back to the discount bond. At the end of Year 1, its price [ti1] falls to $90,000, because interest rates went up. What does Grizzly record? [a1] On the balance sheet, the bond is still at [a1b] $96,613. [a2] In net income and in OCI, there's [a2b] nothing. [a3] The notes give [a3b] the fair value, so readers can see it. [cmp] Look at the same bond [ti2] under each label. [b1] HTM is the only one [b1b] above $90,000. [b2] Trading puts the drop [b2b] in net income, [b3] and available for sale puts it [b3b] in OCI. The loss is $6,613, because you count from amortized cost. [b4] And [b4b] interest income is the same for all three. [boa] What if a company just waits? Bank of America held most of its bonds. [o1] At the end of 2022, they were [o1b] about $109 billion below amortized cost. [o2] Three years later, that was [o2b] about $80 billion. So the gap [ti3] got smaller, [o3] and it was [o3b] never in net income or OCI. If the borrowers pay, it closes by the last day.
 
-## Which number goes where (recap)
+## The loss that does count (credit)
 
 ```screen
-# Which number does which job
-table The number | Its job
-- @r1 Face amount × stated rate | @r1b Cash received
-- @r2 Amortized cost × market rate | @r2b Interest income
-- @r3 The difference | @r3b Moves amortized cost toward face
-- @r4 Expected credit losses | @r4b An allowance, through net income
-- @r5 Fair value | @r5b **Not used**
+# What if the borrower __@ti1 cannot pay it all__?
+[left 38]
+image broken-bridge 1:1 w=480
+[right]
+list plain
+- @n1 Holding on __@n1b will not help__ with that
+- @n2 So it needs __@n2b* an allowance__, // from the day it buys the bond
+- @n3 For losses it expects // __@n3b over the bond's whole life__
+--- @ent
+# Grizzly Inc. __@ti2 expects to lose $1,200__
+journal December 31, Year 1
+- @x1 Dr __@x1b* Credit loss expense__ | 1,200
+- @x2 Cr __@x2b* Allowance for credit losses (HTM)__ | 1,200
+text @x3 For U.S. Treasuries, the allowance __@x3b may be zero__
+--- @bs
+# The balance sheet shows __@ti3 the net amount__
+statement Grizzly Inc. ;; December 31, Year 1 | HTM bond
+- @z1 __@z1b Amortized cost__ | $96,613
+- @z2 __@z2b Allowance for credit losses__ | (1,200)
+- @z3 (double) __@z3b=arrow Investment in HTM securities, net__ | $95,413
+text @z4 The price, $90,000, is __@z4b still not in there__
+--- @svb2
+# Silicon Valley Bank's allowance __@ti4 was tiny__
+logo svb
+stack max=15152 The gap
+- @u1 gray 15152 __@u1b About $15 billion__
+stack max=15152 The allowance
+- @u2 green 6 __@u2b* $6 million__
+text @u3 It was not a gap about __@u3b borrowers who could not pay__
+small Rounded, at December 31, 2022, from SVB Financial Group's Form 10-K
 ```
 
-An exam question will hand you a lot of numbers, so give each one its job. [r1] Face amount times the stated rate [r1b] is the cash. [r2] Amortized cost, at the start of the year, times the market rate [r2b] is the interest income. [r3] The difference between them [r3b] moves amortized cost toward face. Up for a discount, down for a premium. [r4] Expected credit losses [r4b] go in an allowance, through net income. [r5] And the fair value? [r5b] For held to maturity, you don't use it.
+There's one loss that does count. What if the borrower [ti1] can't pay it all back? [n1] Then holding on [n1b] won't help. [n2] So Grizzly needs [n2b] an allowance, starting on the day it buys the bond. [n3] It covers the losses that it expects [n3b] over the bond's whole life, and it's updated at each balance sheet date. [ent] Say that at the end of Year 1, Grizzly [ti2] expects to lose $1,200. [x1] Debit [x1b] credit loss expense, [x2] and credit [x2b] the allowance. [x3] For a very safe borrower, like the U.S. Treasury, the allowance [x3b] may be zero. [bs] The balance sheet [ti3] shows the net amount. [z1] [z1b] Amortized cost, $96,613, [z2] less [z2b] the allowance, [z3] is [z3b] $95,413. [z4] The price is $90,000, and that's [z4b] still not in there. [svb2] Now Silicon Valley Bank makes more sense. [u1] Its bonds were [u1b] about $15 billion below amortized cost, [u2] and its allowance [ti4] was only [u2b] $6 million. [u3] The gap wasn't about [u3b] borrowers who couldn't pay, so it stayed in the parentheses.
 
-## Your turn (question)
-
-Now you try one from the book, and there's no math in it. Panda Industries sells one of its held-to-maturity bonds three years early. Remember the promise that the whole method rests on, and look for a reason that doesn't break it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
+## Why nobody should sell early (early)
 
 ```screen
-# Did the bond change, or did Panda?
-table Why Panda sells early | What changed | Its other bonds
-- @a1 To pay for a plant | Panda needs cash | @a2 In doubt
-- @b1 The price went up | Panda wants the gain | @b2 In doubt
-- @c1 Other bonds pay more | Panda wants the yield | @c2 In doubt
-- @d1 The issuer is in trouble | The bond itself | @d2 **Held to maturity**
---- @ans
-# Panda: the issuer's credit got much worse
-answers
-- @ok A significant decline... ;; One of the few exceptions
-- @x1 A need for cash... ;; That fits available for sale
-- @x2 A drop in market interest rates... ;; Selling on the price breaks the promise
-- @x3 A better yield... ;; Swapping breaks it, too
+# In Year 2, __@ti1 the engine breaks__
+[left 38]
+image broken-engine 1:1 w=500
+[right]
+list plain
+- @i1 Grizzly Inc. needs cash, // so it sells __@i1b one of its HTM bonds__
+- @i2 It said that it was __@i2b able to hold them__
+- @i3 Who will believe that __@i3b=yellow* about the others__?
+--- @why
+# Which reasons __@ti2 are good enough__?
+list plain
+- (x@r1b) @r1 It needs the cash
+- (x@r2b) @r2 The price went up
+- (x@r3b) @r3 Another bond pays more
+- (v@r4b) @r4 __@r4c* The borrower's credit got much worse__
+--- @tai
+# One sale can __@ti3 taint the whole group__
+[left 38]
+image dominoes 1:1 w=480
+[right]
+list plain
+- @t1 The other bonds __@t1b=yellow* may lose the label__, too
+- @t2 They move to __@t2b* available for sale__ (AFS)
+- @t3 And that means __@t3b fair value__
+--- @mov
+# So the price __@ti4 is on the books__ after all
+journal To available for sale, at fair value
+- @l1 Dr __@l1b Investment in AFS securities__ | 312,000
+- @l2 Cr __@l2b Investment in HTM securities__ | 300,000
+- @l3 Cr __@l3b* Unrealized gain on AFS (OCI)__ | 12,000
 ```
 
-For each reason, ask what changed. [a1] Say that Panda sells to pay for a new plant. The bond is fine. It's Panda that needs the cash. [a2] So if it sells one bond for that, why wouldn't it sell the others? Now they're all in doubt. [b1] Next, interest rates drop, and the price goes up. Panda takes the gain. [b2] But it said that the price didn't matter. [c1] Or some other bond pays more, so Panda swaps. [c2] It could do that with any of its bonds. [d1] The last one isn't like the rest. The company that owes the money is in serious trouble. [d2] Panda did mean to hold the bond, but it's not the same bond anymore. So its other bonds stay where they are. [ans] [ok] That's the answer, a significant decline in the issuer's creditworthiness. [x1] A company that may need the cash should have called its bonds available for sale from the start. [x2] Selling because the price is up breaks the promise. [x3] And so does selling for a better yield. You could say all three of those about almost any bond, on almost any day.
+Now say that in Year 2, [ti1] the ferry's engine breaks. Grizzly owns a few HTM bonds, [i1] and it sells [i1b] one of them to pay for the repair. [i2] But it said that it was [i2b] able to hold them. [i3] So who will believe that [i3b] about the others? [why] Only a few reasons [ti2] are good enough. [r1] Needing the cash [r1b] isn't. [r2] A higher price [r2b] isn't, [r3] and neither is [r3b] a better bond. [r4] But if [r4c] the borrower's credit got much worse, [r4b] that's a reason, because the plan didn't change. The borrower did. [tai] Without a good reason, that one sale can [ti3] taint the whole group. [t1] The other bonds [t1b] may lose the label, too, [t2] and move to [t2b] available for sale, [t3] at [t3b] fair value. [mov] Say that they have an amortized cost of $300,000, and they're worth $312,000. [l1] Debit [l1b] available for sale for $312,000. [l2] Take [l2b] the old amount out. [l3] And the $12,000 goes in [l3b] OCI. So now, the price [ti4] is on the books after all.
+
+## Where it goes on the balance sheet (where)
+
+```screen
+# Current or noncurrent? __@ti1 Count the months left__
+timeline 0..5 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year gray 2..3 Year 3
+- year gray 3..4 Year 4
+- year gray 4..5 Year 5
+- @o1 span gray 0..4 __@o1b Noncurrent__
+- @o2 span green 4..5 __@o2b* Current__
+- @o3 5 The bond ends
+--- @sta
+# So it moves __@ti2 a year before it ends__
+statement Grizzly Inc. ;; December 31 | Year 4 | Year 3
+- (label) Current assets | |
+- @e1 > __@e1b* HTM bond, before any allowance__ | $99,065 |
+- (label) Noncurrent assets | |
+- @e2 > __@e2b HTM bond, before any allowance__ | | $98,192
+```
+
+One last thing, and it's an easy point. Is the bond a current asset? [ti1] Count the months that are left. [o1] For most of its life, it's [o1b] noncurrent. [o3] But the bond ends on the last day of Year 5, [o2] so on the balance sheet a year before that, it's [o2b] current. [sta] [e2] At the end of Year 3, it's in [e2b] noncurrent assets, at $98,192. [e1] At the end of Year 4, it [ti2] moves up to [e1b] current assets, at $99,065.
+
+## The whole thing on one screen (recap)
+
+```screen
+# Held to maturity (HTM), in short
+recap
+- @r1 :shield-check: To use it | @r1b __@z1* Intend to hold__, and be able to
+- @r2 :percent: Interest income | @r2b __@z2* Market rate__, on amortized cost
+- @r3 :banknote: Cash | @r3b Stated rate, on __@z3* the face__
+- @r4 :chart-line: A change in price | @r4b __@z4* Not recorded__, only disclosed
+- @r5 :triangle-alert: A credit loss | @r5b __@z5* An allowance__, from day one
+- @r6 :ban: An early sale | @r6b Can __@z6=yellow* taint__ the others
+```
+
+Here's all of it on one screen. [r1] To use HTM, a company [r1b] has to [z1] intend to hold the bond, and be able to. [r2] Interest income [r2b] is [z2] the market rate, on amortized cost. [r3] The cash [r3b] is the stated rate, on [z3] the face. [r4] A change in price [r4b] is [z4] not recorded, only disclosed. [r5] A credit loss [r5b] goes in [z5] an allowance, from day one. [r6] And an early sale [r6b] can [z6] taint the others.
 
 ## Where to go next (outro)
 
-That's the last of the three plans for a bond. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you build a schedule like this one from a broker's confirmation. [next] In the next video, we'll turn to stock. It has no maturity date, so the price counts, and sometimes there's no price to look up. [date] See you there.
+So when you see bonds at amortized cost, read the parentheses, and see what they're worth today. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you build the schedule from a broker's confirmation. [next] In the next video, we'll buy stock, which never pays you back on a set date, and sometimes has no price to look up. [date] See you there.

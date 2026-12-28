@@ -7,6 +7,8 @@ description: "Review exercises for Forms 1120-S and 1065: clear diagnostics and 
 
 The REG blueprint does not stop at computing ordinary business income. For both the S corporation and the partnership, it asks you to **review** a prepared return against its source data, decide whether each item is correctly classified as ordinary business income, separately stated, or nondeductible, and **resolve the discrepancies flagged by automated diagnostic and validation checks**. That is the work a reviewer does at a firm, and a task-based simulation can hand you a draft return, a trial balance, and a list of software messages and ask what is wrong.
 
+There is often something to find. In December 2009, the [Government Accountability Office](https://www.gao.gov/products/gao-10-195) reported on S corporation returns for tax years 2003 and 2004. About 68% of them misreported at least one item, small errors included, and the most frequent error was a deduction for an expense that did not qualify.
+
 This chapter starts with how to work a diagnostic message and a one-page classification reference. Then come two exercises: an S corporation on Form 1120-S and a partnership on Form 1065, each for tax year 2026, each with source data, a draft return, the messages the software raised, and a worked solution. A short checklist and exam tips close the chapter. The rules themselves are taught in [S Corporation](./s-corporation.md), [General Partnership](./general-partnership.md), [Book-Tax Differences](./book-tax-differences.md), and [Pass-Through Entity Reporting](../taxation-of-individuals/pass-through-entity-reporting.md); this chapter applies them.
 
 ## How to work a diagnostic message {/* #how-to-work-a-diagnostic-message */}
@@ -741,6 +743,23 @@ Each shareholder's K-1 shows a pro rata share of every Schedule K item, based on
 
 Line 18 is now \$220,000 + \$4,000 + \$18,000 - \$40,000 - \$12,000 = **\$190,000**, which agrees with Schedule M-1. Notice what the M-1 check could and could not catch. Moving the capital gain, the contributions, and the §179 deduction between page 1 and Schedule K changed ordinary business income by \$34,000 but left line 18 untouched, because line 18 includes both. Only turning a deduction into a nondeductible expense changed line 18. A clean reconciliation therefore does not prove the classification is right; the account-level diagnostics and your own reading of the source data do that.
 
+```drawing
+# Moving items changes only page 1
+text: Ordinary business income and Schedule K, line 18, at three points. In the draft, they are $174,000 and $178,000. Once the gain, the contributions, and the Section 179 deduction are moved, ordinary business income is $208,000 and line 18 is still $178,000. Once the nondeductible items are taken out, they are $220,000 and $190,000.
+slide: reg/13.8/mone/6
+columns h=320 $
+- (legend) gray Ordinary business income
+- (legend) green Schedule K, line 18
+- The draft | 174000 | 178000
+- Three items moved // to Schedule K | 208000 | 178000
+- Nondeductible items // taken out | 220000 | 190000
+[phone]
+table | Page 1 | Line 18
+- The draft | $174,000 | $178,000
+- Three items moved | 208,000 | 178,000
+- Nondeductible out | 220,000 | 190,000
+```
+
 The accumulated adjustments account rises by \$78,000 under both the draft and the corrected return (\$178,000 of income less deductions and nondeductible expenses, minus \$100,000 of distributions), because nondeductible expenses reduce AAA just as deductions do. The corrections change the character of what each shareholder reports, not the total.
 
 <MultipleChoice id="MCQ-REG-00830">
@@ -877,6 +896,24 @@ As before, work each message yourself before reading on.
 **Message 4: partner draws deducted.** The draws in note 5 are distributions, withdrawals of the partners' shares of profit already taxed to them, and a distribution is never deductible. Remove the \$100,000 from line 21, which falls to \$215,000, and report it on Schedule K, line 19a, and on each K-1 at the amount actually drawn. Ordinary business income **increases \$100,000**. Compare message 1: the guaranteed payment is compensation and is deductible; the draws are not.
 
 **Message 5: Schedule M-1 does not reconcile.** The workpaper reconciliation is \$317,000 of book income, plus the \$60,000 guaranteed payment (line 3) and \$2,000 of nondeductible meals (line 4b), less \$5,000 of tax-exempt interest (line 6a) and \$15,000 of excess tax depreciation (line 7a), for \$359,000. The \$155,000 gap breaks down into three errors already found: the \$60,000 guaranteed payment missing from Schedule K, plus the \$100,000 of draws deducted, less the \$5,000 of tax-exempt interest counted as taxable. The land gain is not part of the gap, because moving it from page 1 to line 10 keeps it within the lines the analysis adds up. Once messages 1, 2, and 4 are fixed, the M-1 reconciles with no adjustment of its own.
+
+```drawing
+# Three errors explain the whole gap
+text: The way from the draft's total to Schedule M-1. The draft's Analysis of Net Income (Loss) shows $204,000. Adding the $60,000 guaranteed payment and the $100,000 of draws, and taking away the $5,000 of tax-exempt interest, gives the $359,000 on Schedule M-1.
+bridge h=360 $
+- (start) The draft | 204000
+- Guaranteed // payment | 60000
+- Partner // draws | 100000
+- Tax-exempt // interest | -5000
+- (total) Schedule // M-1 | 359000
+[phone]
+table From the draft to Schedule M-1 | Amount
+- The draft's total | $204,000
+- Guaranteed payment | 60,000
+- Partner draws | 100,000
+- Tax-exempt interest | -5,000
+- (total) Schedule M-1 | $359,000
+```
 
 **Messages 6 and 7: allocations.** The agreement gives Jordan 20%, not 30%. Because the software allocates by the item J percentages, it allocated 110% of every item: \$197,000 × 110% = \$216,700. Correcting Jordan's share clears both messages. Now suppose the preparer had instead given each partner a one-third share. The percentages would total 100%, the K-1s would add to Schedule K, neither message would appear, and every K-1 would still be wrong. The validation checks prove the arithmetic; only the partnership agreement proves the allocation.
 

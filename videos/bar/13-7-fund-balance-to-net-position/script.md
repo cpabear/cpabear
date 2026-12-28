@@ -4,6 +4,7 @@ title: From fund balance // to net position
 subtitle: One county, ten adjustments
 bear: scale
 question: MCQ-BAR-01043
+years: as recorded
 ---
 
 ## Up $5.9 billion, or down $196.1 billion? (hook)

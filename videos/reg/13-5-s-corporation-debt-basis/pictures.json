@@ -1,0 +1,4 @@
+{
+  "roger": {"shape": "square", "bears": ["brown"], "heads": [[0.3, 0.03]], "shows": "A grown brown bear in a gray sweater stands on a tile of grass and holds a round metal film reel under one arm, with a friendly face. To its right, farther back and lower than its head, stands a small white drive-in movie screen on two wooden posts. The bear has nothing on its head, and nothing stands behind or above its head. No words."},
+  "torn-screen": {"shape": "square", "shows": "One large blank white drive-in movie screen on two tall wooden posts, on a tile of grass, with a long ragged tear from its top edge down to its middle and one lower corner that hangs loose and curls forward. A small wooden stepladder leans against one post. No cars, no bears, and no words."}
+}

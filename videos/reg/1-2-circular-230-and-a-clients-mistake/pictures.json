@@ -1,0 +1,4 @@
+{
+  "refund-slice": {"shape": "square", "bears": ["panda", "brown"], "shows": "Three equal stacks of plain silver coins stand on a wooden table. A giant panda with small round glasses and a green knitted vest sits on one side and pulls one stack toward itself with one paw. A brown bear in a gray sweater sits across the table behind the other two stacks and frowns."},
+  "box-back": {"shape": "square", "bears": ["panda", "brown"], "shows": "A giant panda with small round glasses and a green knitted vest hands an open cardboard box full of white papers and green folders to a brown bear in a gray sweater, who takes it with both arms."}
+}

@@ -1,0 +1,4 @@
+{
+  "cabin-couple": {"shape": "square", "heads": [[0.34, 0.18], [0.59, 0.225]], "bears": ["brown", "polar"], "shows": "Two old bears stand arm in arm on the wooden porch of a small log cabin with a green roof, beside a small lake: on the left, an old brown bear with a gray muzzle and small wire glasses, in a gray cardigan, with a wooden cane, and on the right, an old polar bear in a green knitted shawl."},
+  "cover-column": {"shape": "square", "bears": ["panda"], "shows": "A young adult giant panda in a green sweater sits at a desk with one long sheet of paper that has two columns of plain gray lines. The panda covers the left column with a blank green card, and looks closely at the right column through a magnifying glass. No words or numbers."}
+}

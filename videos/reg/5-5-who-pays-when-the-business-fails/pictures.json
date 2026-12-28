@@ -1,0 +1,6 @@
+{
+  "nina": {"shape": "square", "heads": [[0.37, 0.03]], "bears": ["brown"], "shows": "A brown bear in a green staff shirt with a plain white name badge stands and holds a charcoal clipboard in one paw and a ring with two large silver keys in the other."},
+  "omar": {"shape": "square", "heads": [[0.63, 0.04]], "bears": ["panda"], "shows": "A giant panda in a loose gray bowling shirt with a green stripe down the front stands and holds a shiny green bowling ball against its belly with both paws, and smiles."},
+  "bricks": {"shape": "square", "shows": "One tall, thick, straight brick wall in light gray, about as high as it is wide, standing alone on a small green tile, seen from the front and a little to one side. Nothing else."},
+  "assistant": {"shape": "square", "bears": ["polar"], "shows": "A young-looking polar bear in a white shirt with a green badge on a cord around its neck sits at a small gray desk with a laptop and an open folder, and scratches its head with one paw, unsure."}
+}

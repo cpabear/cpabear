@@ -1,0 +1,4 @@
+{
+  "small-trees": {"shape": "square", "heads": [[0.32, 0.02]], "bears": ["panda", "brown"], "shows": "A giant panda in a green apron, on the left, hands a small young tree in a brown pot to a brown bear in a gray vest, on the right. Beside the panda stands a low wooden garden cart full of the same small potted trees. On a tile of grass."},
+  "fossil": {"shape": "square", "shows": "One large old fossil, a gray-brown spiral shell in a rough piece of stone, stands upright on a small charcoal stand, on a square wooden table."}
+}

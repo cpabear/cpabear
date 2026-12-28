@@ -5,6 +5,7 @@ subtitle: Six ways to stop a mistake going in, and how to notice a loss
 bear: checklist
 question: MCQ-ISC-00045
 links: Enterprise and Accounting Information Systems: the chapter, its practice questions, and a simulation
+years: as recorded
 ---
 
 ## The files that were too big (hook)

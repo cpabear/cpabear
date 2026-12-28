@@ -27,6 +27,33 @@ Each rate applies only to the income that falls within its bracket. The **margin
 >
 > The marginal rate is 12%, and the average rate is \$5,152 ÷ \$45,000 = 11.4%.
 
+Now suppose that the same taxpayer gets a \$10,000 raise, which brings taxable income to \$55,000 and into the 22% bracket. The tax on the first \$45,000 does not change. The first \$5,400 of the raise fills the rest of the 12% bracket, and only the last \$4,600 is taxed at 22%. The raise adds \$648 + \$1,012 = \$1,660 of income tax, not the \$2,200 that 22% of the whole raise would be.
+
+```drawing
+# Only the top of the raise is taxed at 22%
+text: A column of $55,000 of taxable income in four layers. Before the raise, there are $12,400 at 10% and $32,600 at 12%. The raise adds $5,400 at 12%, up to $50,400, and $4,600 at 22% above that line.
+slide: reg/10.1/layers/3
+svg h=560
+<g><column x="620" y="438" width="300" height="118" class="gray" /><text x="955" y="509">$12,400 at 10%</text></g>
+<g><column x="620" y="124" width="300" height="310" class="gray" /><text x="955" y="291">$32,600 at 12%</text></g>
+<g><column x="620" y="69" width="300" height="51" class="green" /><text x="955" y="107">$5,400 at 12%</text></g>
+<g><column x="620" y="16" width="300" height="44" class="green" /><text x="955" y="44">$4,600 at 22%</text></g>
+<g><path d="M596 64.5H1290" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="1310" y="77">$50,400</text></g>
+<g><text x="575" y="80" text-anchor="end" font-weight="500">The raise</text></g>
+<g><text x="575" y="352" text-anchor="end" font-weight="500">Before it</text></g>
+[phone]
+svg h=560
+<g><column x="190" y="438" width="200" height="118" class="gray" /><text x="404" y="509">$12,400 at 10%</text></g>
+<g><column x="190" y="124" width="200" height="310" class="gray" /><text x="404" y="291">$32,600 at 12%</text></g>
+<g><column x="190" y="69" width="200" height="51" class="green" /><text x="404" y="107">$5,400 at 12%</text></g>
+<g><column x="190" y="16" width="200" height="44" class="green" /><text x="404" y="44">$4,600 at 22%</text></g>
+<g><path d="M175 64.5H652" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="820" y="77" text-anchor="end">$50,400</text></g>
+<g><text x="165" y="80" text-anchor="end" font-weight="500">The raise</text></g>
+<g><text x="165" y="352" text-anchor="end" font-weight="500">Before it</text></g>
+```
+
+Brackets were stacked this way on the [first Form 1040](https://www.irs.gov/pub/irs-prior/f1040--1913.pdf), for 1913. It had a normal tax of 1% on income above an exemption (\$3,000 a year for a single person) and an additional tax on top of it, from 1% on income between \$20,000 and \$50,000 to 6% on what was over \$500,000. And today, most returns never reach the upper layers: on [returns for 2023](https://www.irs.gov/pub/irs-soi/23in34tr.xls), the highest rate was 12% or less for about two-thirds of them, and fewer than 1 in 100 reached 37%.
+
 <MultipleChoice id="MCQ-REG-00551">
 
 In 2026, Nate, who files single, has AGI of \$96,100 and takes the \$16,100 standard deduction, so his taxable income is \$80,000, all of it ordinary income. For 2026, a single filer's 10% bracket runs to \$12,400 of taxable income, the 12% bracket to \$50,400, and the 22% bracket to \$105,700. What is Nate's regular income tax for 2026?
@@ -58,6 +85,27 @@ The tax is built up bracket by bracket: 10% × \$12,400 = \$1,240; 12% × (\$50,
 The 0%, 15%, and 20% rates are statutory, but the breakpoints are indexed. For 2026, the 0% rate applies up to taxable income of \$49,450 (single) or \$98,900 (MFJ), and the 20% rate applies above \$545,500 (single) or \$613,700 (MFJ). For 2027, the 0% rate applies up to \$51,050 or \$102,100, and the 20% rate above \$563,200 or \$633,600.
 
 > **Example:** In 2026, Rosa, who files single, has \$40,000 of ordinary taxable income and \$20,000 of qualified dividends, for taxable income of \$60,000. The ordinary income is taxed first: \$1,240 + 12% × (\$40,000 - \$12,400) = \$4,552. The dividends sit on top. The first \$9,450 of them fills the rest of the 0% range (up to \$49,450) and is taxed at 0%; the remaining \$10,550 is taxed at 15%, or \$1,582.50. Total tax is **\$6,134.50**.
+
+```drawing
+# The end of the 0% range runs through Rosa's dividends
+text: A column of $60,000 of taxable income. Rosa's $40,000 of ordinary income is at the bottom, taxed at 10% and then 12%. Her $20,000 of dividends is on top of it. The first $9,450, up to the line at $49,450, is taxed at 0%, and the $10,550 above the line at 15%.
+slide: reg/10.1/top/3
+svg h=560
+<g><column x="620" y="205" width="300" height="350" class="gray" /><text x="955" y="391">10%, then 12%</text></g>
+<g><column x="620" y="118" width="300" height="83" class="green" /><text x="955" y="172">$9,450 at 0%</text></g>
+<g><column x="620" y="16" width="300" height="92" class="green" /><text x="955" y="74">$10,550 at 15%</text></g>
+<g><path d="M596 113H1290" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="1310" y="126">$49,450</text></g>
+<g><text x="575" y="102" text-anchor="end" font-weight="500">Dividends</text><text class="ax" x="575" y="148" text-anchor="end">$20,000</text></g>
+<g><text x="575" y="371" text-anchor="end" font-weight="500">Ordinary income</text><text class="ax" x="575" y="417" text-anchor="end">$40,000</text></g>
+[phone]
+svg h=560
+<g><column x="190" y="205" width="220" height="350" class="gray" /><text x="432" y="391">10%, then 12%</text></g>
+<g><column x="190" y="118" width="220" height="83" class="green" /><text x="432" y="172">$9,450 at 0%</text></g>
+<g><column x="190" y="16" width="220" height="92" class="green" /><text x="432" y="74">$10,550 at 15%</text></g>
+<g><path d="M182 113H652" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="820" y="126" text-anchor="end">$49,450</text></g>
+<g><text x="172" y="102" text-anchor="end" font-weight="500">Dividends</text><text class="ax" x="172" y="148" text-anchor="end">$20,000</text></g>
+<g><text x="172" y="371" text-anchor="end" font-weight="500">Ordinary</text><text class="ax" x="172" y="417" text-anchor="end">$40,000</text></g>
+```
 
 <MultipleChoice id="MCQ-REG-00552">
 
@@ -101,6 +149,18 @@ OBBBA made the larger exemptions permanent (indexed; \$90,100 single and \$140,2
 Not everything changes. Home mortgage interest on debt used to buy, build, or improve the home and charitable contributions are deductible for the AMT as well, and interest on a state's or city's general obligation bonds stays tax-exempt; only private activity bond interest is a preference. The incentive stock option adjustment applies only if the taxpayer still holds the shares at the end of the year of exercise.
 
 > **Example:** Taylor, who files single, has 2026 AMTI of \$600,000. The exemption is \$90,100 - 50% × (\$600,000 - \$500,000) = \$40,100, leaving \$559,900 subject to AMT. The TMT is 26% × \$244,500 + 28% × (\$559,900 - \$244,500) = \$63,570 + \$88,312 = \$151,882. If Taylor's regular tax is \$145,000, the AMT is **\$6,882**.
+
+```drawing
+# The AMT is only the part above the regular tax
+text: Two bars, each with its own scale. Of Taylor's AMTI of $600,000, $244,500 is taxed at 26%, $315,400 is taxed at 28%, and $40,100 is exempt. That gives a tentative minimum tax of $151,882, of which $145,000 is owed anyway as regular tax, and the last $6,882 is the AMT.
+stack max=600000 AMTI: $600,000
+- gray 244500 $244,500 ;; Taxed at 26%
+- dark 315400 $315,400 ;; Taxed at 28%
+- (hatch) 40100 $40,100 ;; Exempt
+stack max=151882 TMT, on a larger scale: $151,882
+- gray 145000 $145,000 ;; Regular tax
+- green 6882 $6,882 ;; AMT
+```
 
 <MultipleChoice id="MCQ-REG-00553">
 
@@ -186,6 +246,37 @@ Most people receive the premium tax credit in advance, paid to their health insu
 
 Order matters when a taxpayer has both kinds. Nonrefundable credits are subtracted from the tax first, and any part that exceeds the tax is lost (or carried forward, if the credit allows it). Refundable credits are then treated like tax payments, alongside withholding, so whatever exceeds the remaining tax is refunded. A credit that is partly refundable, such as the AOTC, is split first: 40% is refundable and 60% is nonrefundable.
 
+For example, leaving the child tax credit aside, a couple's tax before credits is \$3,000, and \$2,400 was withheld from their pay. They have a \$2,100 child and dependent care credit, which is nonrefundable, and a \$2,500 AOTC, of which \$1,500 is nonrefundable and \$1,000 is refundable.
+
+1. **Care credit:** \$3,000 - \$2,100 = \$900 of tax is left.
+2. **Nonrefundable part of the AOTC:** it takes off the last \$900, and the other \$600 is lost.
+3. **Refundable part and withholding:** \$1,000 + \$2,400 = **\$3,400** comes back as a refund.
+
+```drawing
+# Nonrefundable credits stop at zero, and refundable ones go past it
+text: Five columns along a line at zero. The tax is $3,000. The care credit takes off $2,100, and the nonrefundable part of the AOTC the last $900, while $600 of it is lost. Below the line, the refundable $1,000 of the AOTC and the $2,400 withheld come back, $3,400 in all.
+slide: reg/10.2/zero/2
+svg h=640
+<g><column x="60" y="50" width="250" height="240" class="gray" /><text x="185" y="34" text-anchor="middle">$3,000</text></g>
+<g><column x="380" y="50" width="250" height="168" class="gray" /><text x="505" y="34" text-anchor="middle">-$2,100</text></g>
+<g><column x="700" y="218" width="250" height="72" class="gray" /><text x="825" y="202" text-anchor="middle">-$900</text></g>
+<g><rect x="702" y="300" width="246" height="46" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 8" /><text x="825" y="392" text-anchor="middle">$600 is lost</text></g>
+<g><column x="1020" y="298" width="250" height="80" class="green" /><text x="1145" y="424" text-anchor="middle">$1,000</text></g>
+<g><column x="1340" y="378" width="250" height="192" class="green" /><text x="1465" y="362" text-anchor="middle">$2,400</text></g>
+<path d="M20 294H1640" stroke="var(--text)" stroke-width="4" /><text x="1660" y="307">$0</text>
+<g><text class="ax" x="185" y="628" text-anchor="middle">Tax</text><text class="ax" x="505" y="628" text-anchor="middle">Care credit</text><text class="ax" x="825" y="628" text-anchor="middle">AOTC, 60%</text><text class="ax" x="1145" y="628" text-anchor="middle">AOTC, 40%</text><text class="ax" x="1465" y="628" text-anchor="middle">Withheld</text></g>
+[phone]
+svg h=670
+<g><column x="0" y="50" width="146" height="240" class="gray" /><text x="73" y="34" text-anchor="middle">$3,000</text></g>
+<g><column x="162" y="50" width="146" height="168" class="gray" /><text x="235" y="34" text-anchor="middle">-$2,100</text></g>
+<g><column x="324" y="218" width="146" height="72" class="gray" /><text x="397" y="202" text-anchor="middle">-$900</text></g>
+<g><rect x="326" y="300" width="142" height="46" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 8" /><text x="397" y="392" text-anchor="middle">$600 lost</text></g>
+<g><column x="486" y="298" width="146" height="80" class="green" /><text x="559" y="424" text-anchor="middle">$1,000</text></g>
+<g><column x="648" y="378" width="146" height="192" class="green" /><text x="721" y="362" text-anchor="middle">$2,400</text></g>
+<path d="M0 294H820" stroke="var(--text)" stroke-width="4" />
+<g><text class="ax" x="73" y="660" text-anchor="middle">Tax</text><text class="ax" x="235" y="660" text-anchor="middle">Care</text><text class="ax" x="397" y="616" text-anchor="middle">AOTC,</text><text class="ax" x="397" y="660" text-anchor="middle">60%</text><text class="ax" x="559" y="616" text-anchor="middle">AOTC,</text><text class="ax" x="559" y="660" text-anchor="middle">40%</text><text class="ax" x="721" y="660" text-anchor="middle">Withheld</text></g>
+```
+
 <MultipleChoice id="MCQ-REG-00556">
 
 In 2026, Vic, who is 30 and single, enrolls full time in a degree program for his first year of college and pays \$4,000 of tuition. His AGI is \$25,000, his tax before credits is \$890, and his employer withheld \$1,100 of federal income tax. Vic qualifies for the full American opportunity credit, and he has no other credits. What is Vic's refund for 2026?
@@ -214,6 +305,27 @@ The AOTC is 100% of the first \$2,000 of expenses plus 25% of the next \$2,000, 
 | Credit for other dependents | \$500, nonrefundable, for each dependent who is not a qualifying child for this credit, such as a 17-year-old child or a dependent parent |
 
 > **Example:** Jordan and Alex file jointly with MAGI of \$410,000. They have two children under 17 and a dependent 18-year-old in college. Their tentative credit is 2 × \$2,200 + \$500 = \$4,900. MAGI exceeds \$400,000 by \$10,000, so the credit is reduced by 10 × \$50 = \$500. They claim **\$4,400**.
+
+The words "or part" decide many answers. If Jordan and Alex's MAGI were \$403,200, the \$3,200 over the line would count as four steps, not three, and the reduction would be 4 × \$50 = \$200.
+
+```drawing
+# The last $200 costs as much as a whole step
+text: Four equal blocks for the $3,200 over the line: three of $1,000 each, and one for the last $200. Each takes $50 off the credit, or $200 in all.
+slide: reg/10.2/shrink/2
+svg h=180
+<g><column x="0" y="0" width="438" height="66" class="gray" /><text x="0" y="118">$1,000</text><text class="ax" x="0" y="166">$50 less credit</text></g>
+<g><column x="454" y="0" width="438" height="66" class="gray" /><text x="454" y="118">$1,000</text><text class="ax" x="454" y="166">$50</text></g>
+<g><column x="908" y="0" width="438" height="66" class="gray" /><text x="908" y="118">$1,000</text><text class="ax" x="908" y="166">$50</text></g>
+<g><column x="1362" y="0" width="438" height="66" class="green" /><text x="1362" y="118">$200</text><text class="ax" x="1362" y="166">$50</text></g>
+[phone]
+svg h=180
+<g><column x="0" y="0" width="197" height="66" class="gray" /><text x="0" y="118">$1,000</text><text class="ax" x="0" y="166">$50 less</text></g>
+<g><column x="208" y="0" width="197" height="66" class="gray" /><text x="208" y="118">$1,000</text><text class="ax" x="208" y="166">$50</text></g>
+<g><column x="416" y="0" width="197" height="66" class="gray" /><text x="416" y="118">$1,000</text><text class="ax" x="416" y="166">$50</text></g>
+<g><column x="624" y="0" width="197" height="66" class="green" /><text x="624" y="118">$200</text><text class="ax" x="624" y="166">$50</text></g>
+```
+
+The two parts of the credit do different work, and both are large. On [returns for 2023](https://www.irs.gov/pub/irs-pdf/p4801.pdf), when the credit was \$2,000 per child, the child tax credit and the credit for other dependents took \$84.4 billion off the tax on about 38.9 million returns. The refundable part paid out another \$34.5 billion, on about 17.6 million returns. Many returns are in both counts.
 
 <MultipleChoice id="MCQ-REG-00557">
 
@@ -254,6 +366,21 @@ Mia's tentative credit is 2 × \$2,200 = \$4,400, but she owes no tax, so the no
 This nonrefundable credit covers care for a child under 13, or a disabled spouse or dependent, so that the taxpayer (and spouse) can work or look for work. Eligible expenses are capped at **\$3,000** for one qualifying individual or **\$6,000** for two or more, and any excluded employer-provided dependent care assistance lowers that cap dollar for dollar. They also cannot exceed the earned income of the lower-earning spouse.
 
 Starting in 2026, OBBBA raised the credit rate. The rate is **50%** for AGI of \$15,000 or less. It drops 1 percentage point for each \$2,000 (or part) of AGI above \$15,000 until it reaches **35%**, and stays at 35% until AGI reaches \$75,000 (\$150,000 MFJ). Above that, it drops 1 point for each \$2,000 (\$4,000 MFJ) of additional AGI, but never below **20%**. These amounts are statutory. The maximum credit is therefore \$1,500 for one qualifying individual and \$3,000 for two or more.
+
+```drawing
+# The rate falls, rests at 35%, and falls again to 20%
+text: A chart of the credit rate by AGI. It is 50% up to $15,000 and falls to 35% just past $43,000. On a joint return it stays there until $150,000 and reaches 20% just past $206,000. On any other return it stays until $75,000 and reaches 20% just past $103,000.
+slide: reg/10.2/care/3
+chart h=400 left=110 x=0..260 y=20..50:15 % xt="15 $15, 43 $43, 75 $75, 103 $103, 150 $150, 206 $206"
+- line gray 0,50 15,50 43,35 75,35 103,20 260,20 at=140,27 to=90 ;; Other returns
+- line green 0,50 15,50 43,35 150,35 206,20 260,20 at=215,35 to=170 ;; Joint return
+small AGI, in thousands
+[phone]
+chart h=400 left=100 x=0..260 y=20..50:15 % xt="15 $15, 75 $75, 150 $150, 206 $206"
+- line gray 0,50 15,50 43,35 75,35 103,20 260,20 at=135,27 to=90 ;; Other
+- line green 0,50 15,50 43,35 150,35 206,20 260,20 at=215,38 to=170 ;; Joint
+small AGI, in thousands
+```
 
 > **Example:** In 2026, Ellen and Raj file jointly with AGI of \$130,000 and pay \$8,000 for day care for their two young children. Eligible expenses are capped at \$6,000, and their AGI is in the 35% range, so the credit is \$6,000 × 35% = **\$2,100**. If their AGI were \$250,000, the rate would fall to the 20% floor and the credit would be \$1,200.
 
@@ -368,6 +495,18 @@ The earned income credit is available to a worker with no qualifying child, but 
 
 The phase-out ranges are fixed by statute. Books and supplies count for the AOTC even if they are not bought from the school. Starting in 2026, both credits require the taxpayer's SSN on the return (and the student's name and SSN, if the student is not the taxpayer or spouse). The AOTC has long required the school's employer identification number as well. A missing number is treated as a math error.
 
+Inside the phase-out range, the credit shrinks in proportion. A couple filing jointly with MAGI of \$165,000 is \$5,000 into a \$20,000 range, so they lose a quarter of the credit, and a \$2,500 AOTC becomes \$1,875.
+
+```drawing
+# A quarter of the way in, three quarters of the credit is left
+text: A chart of how much of the credit is left on a joint return. All of it is left up to MAGI of $160,000, 75% at $165,000, half at $170,000, and nothing from $180,000 on.
+slide: reg/10.2/college/6
+chart h=380 left=130 x=150..190 y=0..100:50 % xt="150 $150, 160 $160, 170 $170, 180 $180, 190 $190"
+- line gray 150,100 160,100 180,0 190,0
+- at=166.3,83 dot green 165,75 ;; 75% is left at $165,000
+small Joint MAGI, in thousands
+```
+
 <MultipleChoice id="MCQ-REG-00563">
 
 In 2026, Rhea, a 35-year-old accountant who finished her bachelor's degree 12 years ago, pays \$3,000 of tuition for two evening courses at a community college to improve her job skills. She is not enrolled in a degree program. Rhea files single, her MAGI is \$70,000, and no one else claims her. What amount of education credit may Rhea claim for 2026?
@@ -460,6 +599,22 @@ The adoption credit is not always claimed in the year the expenses are paid. The
 For a child who is a U.S. citizen or resident, expenses paid before the year the adoption becomes final are taken into account in the year after they are paid. Expenses paid in the year it becomes final, or later, are taken into account in the year paid. A domestic adoption that never becomes final can still produce a credit for its expenses. For a foreign child, nothing counts until the adoption becomes final: expenses paid before or during that year are all taken into account in that year, and later expenses in the year paid. Either way, the dollar limit applies to the adoption of the child as a whole, across all years, not to each year separately.
 
 > **Example:** Kara and Dean pay \$5,000 of qualified adoption expenses in 2025 and \$7,000 in 2026 to adopt a U.S. child, and the adoption becomes final in 2027. They take the \$5,000 into account in 2026 and the \$7,000 in 2027. Had the child come from another country, all \$12,000 would wait until 2027.
+
+```drawing
+# The same expenses, counted in different years
+text: Three rows across 2025, 2026, and 2027, the year the adoption becomes final. Kara and Dean pay $5,000 in 2025 and $7,000 in 2026. For a U.S. child, the $5,000 counts in 2026 and the $7,000 in 2027. For a foreign child, all $12,000 counts in 2027.
+svg h=430
+<g><text class="ax" x="400" y="36">2025</text><text class="ax" x="850" y="36">2026</text><text class="ax" x="1300" y="36">2027: final</text></g>
+<g><text x="0" y="122">Paid</text><bar x="400" y="80" width="135" class="gray" /><text x="555" y="122">$5,000</text><bar x="850" y="80" width="189" class="gray" /><text x="1059" y="122">$7,000</text></g>
+<g><text x="0" y="252">U.S. child</text><bar x="850" y="210" width="135" class="green" /><text x="1005" y="252">$5,000</text><bar x="1300" y="210" width="189" class="green" /><text x="1509" y="252">$7,000</text></g>
+<g><text x="0" y="382">Foreign child</text><bar x="1300" y="340" width="324" class="green" /><text x="1644" y="382">$12,000</text></g>
+[phone]
+svg h=590
+<g><text class="ax" x="0" y="36">2025</text><text class="ax" x="250" y="36">2026</text><text class="ax" x="500" y="36">2027: final</text></g>
+<g><text x="0" y="110" font-weight="500">Paid</text><bar x="0" y="130" width="70" class="gray" /><text x="84" y="172">$5,000</text><bar x="250" y="130" width="98" class="gray" /><text x="362" y="172">$7,000</text></g>
+<g><text x="0" y="290" font-weight="500">Counts for a U.S. child</text><bar x="250" y="310" width="70" class="green" /><text x="334" y="352">$5,000</text><bar x="500" y="310" width="98" class="green" /><text x="612" y="352">$7,000</text></g>
+<g><text x="0" y="470" font-weight="500">Counts for a foreign child</text><bar x="500" y="490" width="168" class="green" /><text x="682" y="532">$12,000</text></g>
+```
 
 <MultipleChoice id="MCQ-REG-00567">
 

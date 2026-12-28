@@ -313,6 +313,35 @@ Discontinued operations are reported **separately**, **net of tax**, **below** i
 
 A disposal of a **component** of an entity (operations and cash flows that can be clearly distinguished from the rest of the entity) is reported as a discontinued operation when it represents a **strategic shift** that has, or will have, a major effect on the entity's operations and financial results. Examples include the disposal of a major line of business, a major geographical area, or a major equity method investment. The component must either have been disposed of (by sale or otherwise) or be classified as **held for sale**, using the same six criteria that apply to long-lived assets (see the property, plant, and equipment chapter). Closing one store in a chain of hundreds is usually not a strategic shift.
 
+```drawing
+# Is it a discontinued operation?
+text: Three questions, in order. Is it a component of the company? If not, its results stay in continuing operations. Is disposing of it a strategic shift? If not, they stay in continuing operations. By year-end, has it been sold or classified as held for sale? If not, they stay in continuing operations. With three yes answers, it is a discontinued operation.
+slide: far/2.3/qualify/7
+stairs
+- Is it a component // of the company? | No > Continuing operations
+- Is the disposal // a strategic shift? | No > Continuing operations
+- By year-end, sold // or held for sale? | No > Continuing operations
+- (end) Discontinued // operation
+```
+
+The size of the disposal is judged against the whole company. Koala Inc. sells tea in grocery stores and also runs 60 cafes. Closing 3 cafes changes little, but selling all 60 takes Koala out of a line of business:
+
+```drawing
+# Two disposals by Koala Inc., which has 60 cafes
+text: The same 60 cafes, twice. In the first picture, 3 of them are closed, and their results stay in continuing operations, because Koala still runs cafes. In the second, all 60 are sold, and their results go to discontinued operations, because Koala leaves a whole line of business.
+slide: far/2.3/koala
+[left 50]
+cap It closes 3 of them
+svg h=332
+<many picture="shop" count="60" across="12" x="0" y="0" size="56" step="68" closed="19 40 47" />
+big Continuing operations ;; It still runs cafes
+[right]
+cap It sells all 60
+svg h=332
+<many picture="shop" count="60" across="12" x="0" y="0" size="56" step="68" gone="60" />
+big __Discontinued operations__ ;; It leaves a whole line of business
+```
+
 <MultipleChoice id="MCQ-FAR-00051">
 
 Polar Co. sells household products through 300 stores in North America and through a separate European business. During Year 2, Polar's board approved each of the following actions, and each was either completed or met the held-for-sale criteria by year-end. Which should Polar report as a discontinued operation?
@@ -335,6 +364,21 @@ A disposal is reported as a discontinued operation when it involves a component 
 Timing matters. A component is reported in discontinued operations only in the statements for a period at whose end it has been disposed of or is classified as held for sale. If the held-for-sale criteria are first met after the balance sheet date but before the financial statements are issued (or are available to be issued), the component is still classified as **held and used** in those statements. Its results stay in income from continuing operations, its assets continue to be depreciated and are not remeasured to fair value less costs to sell, and the notes describe the planned disposal: the facts and circumstances that led to it and its expected manner and timing.
 
 Panda Industries' year ends on December 31, and its Year 2 statements are issued on March 1, Year 3. On February 10, Year 3, its board commits to a plan to sell the apparel division, a component whose sale will be a strategic shift, and the division meets all the held-for-sale criteria that day. In the Year 2 statements, the apparel division is held and used: its Year 2 results are in continuing operations, and the planned sale is disclosed in the notes. In the Year 3 statements, the division is reported in discontinued operations, and its Year 2 results are reclassified there too, so that both years are presented on the same basis.
+
+```drawing
+# The criteria are met after year-end, but before the statements are issued
+text: A timeline. On December 31, Year 2, the division is held and used. On February 10, Year 3, it meets the held-for-sale criteria. On March 1, Year 3, the Year 2 statements are issued. The Year 2 statements report the division in continuing operations, with a note. The Year 3 statements report it in discontinued operations, for both years.
+slide: far/2.3/date
+timeline -60..82 pad=0
+- year gray -60..0 Year 2
+- year green 0..82 Year 3
+- 0 December 31 ;; Held and used
+- 41 ^ February 10 ;; Meets the criteria
+- 60 March 1 ;; Statements issued
+buckets
+- Year 2 statements ;; Continuing operations, and a note about the sale
+- Year 3 statements ;; __Discontinued operations__, for both years
+```
 
 <MultipleChoice id="MCQ-FAR-00052">
 
@@ -393,6 +437,17 @@ Dr. Net assets of discontinued component[a]    60,000
 ```
 
 Because of the limit, a component can never be written up above its carrying amount before the impairment.
+
+```drawing
+# Carrying amount of the consulting division, in thousands
+text: A line chart. The carrying amount starts at $800,000, drops by the $150,000 loss to $650,000 when the division is classified as held for sale, and rises by the $60,000 gain to $710,000 later. A dashed line at $800,000 marks the most it can go back to.
+slide: far/2.3/recover/3
+chart h=560 x=0..13 y=500..900:100 $ right=20 xt="2 Before, 8.5 Held for sale"
+- hline gray 800 at=5.6,825 ;; Never above $800
+- line green 0,800 4,800 4,650 9,650 9,710 13,710
+- span 4.4,795 4.4,655 anchor=start ;; $150 loss
+- span 9.4,705 9.4,655 anchor=start ;; $60 gain
+```
 
 <MultipleChoice id="MCQ-FAR-00053">
 

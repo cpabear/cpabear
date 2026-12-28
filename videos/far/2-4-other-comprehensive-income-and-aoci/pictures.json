@@ -1,0 +1,6 @@
+{
+  "waiting-coins": {"shape": "square", "shows": "A row of three matching green waiting room chairs with silver legs on a tile. On the seat of the middle chair sits one neat pile of plain silver coins, as if it were waiting its turn. The other two chairs are empty."},
+  "polar-bond": {"shape": "square", "bears": ["polar"], "heads": [[0.5, 0.05]], "shows": "A polar bear in a green ski jacket stands facing the viewer and holds up one large white bond certificate with a green border, plain gray lines, and a round green seal in front of its chest with both paws. No words or numbers."},
+  "carry-coins": {"shape": "square", "bears": ["polar"], "heads": [[0.4, 0.05]], "shows": "A polar bear in a green ski jacket walks to the right and carries a neat pile of plain silver coins in both arms, away from one empty green waiting room chair that stands behind it at the left."},
+  "french-ski-shop": {"shape": "square", "shows": "A small narrow French town shop with cream walls, a steep gray roof with one round window in it, and green window shutters. Two pairs of green skis lean beside its door, and a bicycle with a basket that holds two long loaves of bread stands in front. No sign and no words."}
+}

@@ -17,6 +17,8 @@ Every matter connected with a **presentation to the IRS**:
 - Giving written advice that could affect a filing
 - Representing a client at conferences, hearings, and meetings
 
+Preparing a tax return is **not** practice by itself.
+
 ## unlimited-representation
 title: Unlimited practice before the IRS
 section: who-may-practice

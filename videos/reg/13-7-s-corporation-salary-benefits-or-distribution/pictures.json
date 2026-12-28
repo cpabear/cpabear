@@ -1,0 +1,4 @@
+{
+  "rosie": {"shape": "square", "bears": ["panda"], "heads": [[0.53, 0.05]], "shows": "A grown giant panda in a white polo shirt and a green sun visor stands on a tile of green tennis court with one white line, and holds a tennis racket over its shoulder in one paw. To its right, lower than its head, stands a gray wire basket full of yellow-green tennis balls. Nothing stands behind or above the bear's head. No net and no words."},
+  "owner-away": {"shape": "square", "bears": ["polar"], "shows": "A grown polar bear in a green and white striped shirt lies back in a wooden beach chair under a big green beach umbrella on a tile of pale sand, with its eyes closed, and holds one large white stock certificate with a green border and plain gray lines on its belly. No sea and no words."}
+}

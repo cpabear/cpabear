@@ -48,624 +48,624 @@ But there's an order to it.
 First you ask, and then you move.
 
 12
-00:00:32,239 --> 00:00:35,790
+00:00:33,408 --> 00:00:36,960
 In this video, we'll look at the kinds
 of cloud that you could move to,
 
 13
-00:00:35,790 --> 00:00:37,911
+00:00:36,960 --> 00:00:39,081
 and the five questions that a board should
 
 14
-00:00:37,911 --> 00:00:39,938
+00:00:39,081 --> 00:00:41,108
 ask before anybody packs a thing.
 
 15
-00:00:40,667 --> 00:00:42,625
+00:00:42,658 --> 00:00:44,616
 Think of a cloud as a building.
 
 16
-00:00:42,625 --> 00:00:45,605
+00:00:44,616 --> 00:00:47,596
 A public cloud is one that
 anybody can rent space in.
 
 17
-00:00:45,605 --> 00:00:47,825
+00:00:47,596 --> 00:00:49,816
 A store, a hospital, an airline.
 
 18
-00:00:47,825 --> 00:00:51,665
+00:00:49,816 --> 00:00:53,656
 They share the building, but each
 has its own room, with its own lock.
 
 19
-00:00:51,665 --> 00:00:54,645
+00:00:53,656 --> 00:00:56,636
 So public doesn't mean that
 the public can see your data.
 
 20
-00:00:54,765 --> 00:00:56,905
+00:00:56,756 --> 00:00:58,896
 A private cloud is for one company.
 
 21
-00:00:56,905 --> 00:01:00,465
+00:00:58,896 --> 00:01:02,456
 It could be on that company's own
 land, or somebody else could run it.
 
 22
-00:01:00,465 --> 00:01:03,345
+00:01:02,456 --> 00:01:05,336
 It's still private, because
 nobody else is in there.
 
 23
-00:01:03,345 --> 00:01:07,080
+00:01:05,336 --> 00:01:09,072
 And a community cloud is shared by a
 group with the same rules to follow,
 
 24
-00:01:07,080 --> 00:01:09,065
+00:01:09,072 --> 00:01:11,056
 like a few government agencies.
 
 25
-00:01:09,065 --> 00:01:11,225
+00:01:11,056 --> 00:01:13,216
 Now let's put Bear Co. on the map.
 
 26
-00:01:11,225 --> 00:01:13,685
+00:01:13,216 --> 00:01:15,676
 Its customer records are
 in the public cloud.
 
 27
-00:01:13,685 --> 00:01:15,850
+00:01:15,676 --> 00:01:17,842
 Its financial database
 is in a private one,
 
 28
-00:01:15,850 --> 00:01:18,365
+00:01:17,842 --> 00:01:20,356
 because Bear wants tighter
 control over that.
 
 29
-00:01:18,365 --> 00:01:19,885
+00:01:20,356 --> 00:01:21,876
 And the two work together.
 
 30
-00:01:19,885 --> 00:01:21,865
+00:01:21,876 --> 00:01:23,856
 So Bear has a hybrid cloud.
 
 31
-00:01:21,865 --> 00:01:23,385
+00:01:23,856 --> 00:01:25,376
 That's what hybrid means.
 
 32
-00:01:23,385 --> 00:01:27,305
+00:01:25,376 --> 00:01:29,296
 Some of it's public, some of it's
 private, and data moves between them.
 
 33
-00:01:28,048 --> 00:01:31,247
+00:01:30,846 --> 00:01:34,045
 There's another word that sounds
 the same, and the exam knows it.
 
 34
-00:01:31,247 --> 00:01:33,187
+00:01:34,045 --> 00:01:35,985
 That word is multi-cloud.
 
 35
-00:01:33,367 --> 00:01:35,667
+00:01:36,165 --> 00:01:38,465
 Hybrid is about the kinds of cloud.
 
 36
-00:01:35,667 --> 00:01:38,387
+00:01:38,465 --> 00:01:41,185
 Multi-cloud is about how
 many providers you've got.
 
 37
-00:01:38,387 --> 00:01:41,867
+00:01:41,185 --> 00:01:44,665
 So take Bear, with one public
 cloud and one private one.
 
 38
-00:01:41,867 --> 00:01:42,827
+00:01:44,665 --> 00:01:45,625
 That's hybrid.
 
 39
-00:01:43,107 --> 00:01:46,848
+00:01:45,905 --> 00:01:49,646
 Panda Industries runs its main business
 system with one public provider,
 
 40
-00:01:46,848 --> 00:01:49,187
+00:01:49,646 --> 00:01:51,985
 and its customer analysis with another.
 
 41
-00:01:49,187 --> 00:01:50,047
+00:01:51,985 --> 00:01:52,845
 Which is it?
 
 42
-00:01:51,794 --> 00:01:54,534
+00:01:54,592 --> 00:01:57,332
 That's two providers, so it's multi-cloud.
 
 43
-00:01:54,534 --> 00:01:56,834
+00:01:57,332 --> 00:01:59,632
 And nothing's private, so it isn't hybrid.
 
 44
-00:01:57,054 --> 00:02:00,175
+00:01:59,852 --> 00:02:02,973
 Now say that a year later, Panda
 builds a private cloud too,
 
 45
-00:02:00,175 --> 00:02:01,354
+00:02:02,973 --> 00:02:04,152
 and connects it.
 
 46
-00:02:01,354 --> 00:02:02,314
+00:02:04,152 --> 00:02:05,112
 Then it's both.
 
 47
-00:02:02,454 --> 00:02:04,986
+00:02:05,252 --> 00:02:07,784
 So when you see a company
 with a list of systems,
 
 48
-00:02:04,986 --> 00:02:06,694
+00:02:07,784 --> 00:02:09,492
 ask two separate questions.
 
 49
-00:02:06,694 --> 00:02:08,614
+00:02:09,492 --> 00:02:11,412
 Is it a mix of public and private?
 
 50
-00:02:08,614 --> 00:02:10,407
+00:02:11,412 --> 00:02:13,205
 And how many providers are there?
 
 51
-00:02:11,151 --> 00:02:13,531
+00:02:14,799 --> 00:02:17,179
 Why would anybody want two providers?
 
 52
-00:02:13,531 --> 00:02:16,011
+00:02:17,179 --> 00:02:19,659
 Well, each of them is good
 at something different.
 
 53
-00:02:16,011 --> 00:02:18,011
+00:02:19,659 --> 00:02:21,659
 And you don't depend on just one of them.
 
 54
-00:02:18,011 --> 00:02:20,211
+00:02:21,659 --> 00:02:23,859
 But now there's twice
 as much to look after.
 
 55
-00:02:20,551 --> 00:02:24,130
+00:02:24,199 --> 00:02:27,778
 Panda keeps a separate list of
 safe settings for each provider,
 
 56
-00:02:24,130 --> 00:02:27,271
+00:02:27,778 --> 00:02:30,919
 and it reads each one's
 SOC 2 report, every year.
 
 57
-00:02:27,651 --> 00:02:29,651
+00:02:31,299 --> 00:02:33,299
 Be careful with that
 second reason, though.
 
 58
-00:02:29,651 --> 00:02:31,598
+00:02:33,299 --> 00:02:35,246
 It's only true if the work's spread out,
 
 59
-00:02:31,598 --> 00:02:34,611
+00:02:35,246 --> 00:02:38,259
 or if Panda could really move
 it from one to the other.
 
 60
-00:02:34,731 --> 00:02:37,683
+00:02:38,379 --> 00:02:41,331
 If it's built everything on tools
 that only one provider has,
 
 61
-00:02:37,683 --> 00:02:39,171
+00:02:41,331 --> 00:02:42,819
 then it's stuck there.
 
 62
-00:02:39,171 --> 00:02:40,851
+00:02:42,819 --> 00:02:44,499
 That's called vendor lock-in.
 
 63
-00:02:41,731 --> 00:02:44,104
+00:02:46,138 --> 00:02:48,511
 Bear's finance team wants
 to move that financial
 
 64
-00:02:44,104 --> 00:02:46,071
+00:02:48,511 --> 00:02:50,478
 database out of the private cloud.
 
 65
-00:02:46,071 --> 00:02:47,571
+00:02:50,478 --> 00:02:51,978
 The public one is cheaper.
 
 66
-00:02:47,571 --> 00:02:51,211
+00:02:51,978 --> 00:02:55,618
 So it goes to the board, and
 the board asks five questions.
 
 67
-00:02:51,211 --> 00:02:55,051
+00:02:55,618 --> 00:02:59,458
 First, does it fit our plans, and
 how much risk we're willing to take?
 
 68
-00:02:55,051 --> 00:02:56,651
+00:02:59,458 --> 00:03:01,058
 The team shows that it does.
 
 69
-00:02:56,891 --> 00:03:01,271
+00:03:01,298 --> 00:03:05,678
 Second, what if this provider goes
 down for a day, or doubles its price?
 
 70
-00:03:01,271 --> 00:03:03,226
+00:03:05,678 --> 00:03:07,633
 It already has Bear's customer records,
 
 71
-00:03:03,226 --> 00:03:05,711
+00:03:07,633 --> 00:03:10,118
 so now Bear would be leaning on it twice.
 
 72
-00:03:05,711 --> 00:03:07,131
+00:03:10,118 --> 00:03:11,538
 The team has a plan for that.
 
 73
-00:03:07,431 --> 00:03:09,391
+00:03:11,838 --> 00:03:13,798
 Third, where will the data really be,
 
 74
-00:03:09,391 --> 00:03:11,811
+00:03:13,798 --> 00:03:16,218
 and does the law let us keep it there?
 
 75
-00:03:11,811 --> 00:03:14,551
+00:03:16,218 --> 00:03:18,958
 It stays in the same country,
 and the law allows that.
 
 76
-00:03:14,751 --> 00:03:16,711
+00:03:19,158 --> 00:03:21,118
 Fourth, what's in the contract?
 
 77
-00:03:16,711 --> 00:03:19,591
+00:03:21,118 --> 00:03:23,998
 It promises reports, and
 quick word of any trouble.
 
 78
-00:03:19,591 --> 00:03:22,851
+00:03:23,998 --> 00:03:27,258
 But it doesn't say how Bear gets
 its data back if it wants to leave.
 
 79
-00:03:22,851 --> 00:03:24,531
+00:03:27,258 --> 00:03:28,938
 So that door stays shut.
 
 80
-00:03:24,531 --> 00:03:27,051
+00:03:28,938 --> 00:03:31,458
 And fifth, who keeps an
 eye on it afterward?
 
 81
-00:03:27,151 --> 00:03:28,451
+00:03:31,558 --> 00:03:32,858
 Somebody's been named.
 
 82
-00:03:28,451 --> 00:03:30,071
+00:03:32,858 --> 00:03:34,478
 So does the database move?
 
 83
-00:03:30,071 --> 00:03:30,951
+00:03:34,478 --> 00:03:35,358
 Not yet.
 
 84
-00:03:30,951 --> 00:03:33,091
+00:03:35,358 --> 00:03:37,498
 It moves when the contract has a way out.
 
 85
-00:03:33,980 --> 00:03:36,080
+00:03:39,143 --> 00:03:41,243
 Some moves never get to the board at all.
 
 86
-00:03:36,080 --> 00:03:37,440
+00:03:41,243 --> 00:03:42,603
 Look at this expense report.
 
 87
-00:03:37,440 --> 00:03:42,300
+00:03:42,603 --> 00:03:47,463
 There's a train, and a lunch,
 and $15 for a file-sharing app.
 
 88
-00:03:42,300 --> 00:03:45,159
+00:03:47,463 --> 00:03:50,323
 The sales manager wanted an
 easier way to send files,
 
 89
-00:03:45,159 --> 00:03:47,360
+00:03:50,323 --> 00:03:52,523
 and signed up with a company card.
 
 90
-00:03:47,460 --> 00:03:48,560
+00:03:52,623 --> 00:03:53,723
 What's wrong with that?
 
 91
-00:03:48,680 --> 00:03:50,040
+00:03:53,843 --> 00:03:55,203
 Nobody read a contract.
 
 92
-00:03:50,040 --> 00:03:52,960
+00:03:55,203 --> 00:03:58,123
 Nobody looked at who runs the
 thing, or how safe it is.
 
 93
-00:03:52,960 --> 00:03:55,260
+00:03:58,123 --> 00:04:00,423
 And now Bear's customer list is in it.
 
 94
-00:03:55,360 --> 00:03:56,732
+00:04:00,523 --> 00:04:01,896
 That's called shadow IT,
 
 95
-00:03:56,732 --> 00:04:00,700
+00:04:01,896 --> 00:04:05,863
 which is technology that people
 use without anybody approving it.
 
 96
-00:04:00,840 --> 00:04:03,580
+00:04:06,003 --> 00:04:08,743
 It's small and it's cheap,
 so it's easy to miss.
 
 97
-00:04:03,680 --> 00:04:05,628
+00:04:08,843 --> 00:04:10,792
 That's why somebody has to keep watching,
 
 98
-00:04:05,628 --> 00:04:08,440
+00:04:10,792 --> 00:04:13,603
 and not only the systems
 that the board knows about.
 
 99
-00:04:09,357 --> 00:04:12,537
+00:04:15,178 --> 00:04:18,358
 If you want all of this in
 a framework, COSO has one.
 
 100
-00:04:12,537 --> 00:04:16,054
+00:04:18,358 --> 00:04:21,875
 In 2021, it took its framework
 for enterprise risk management,
 
 101
-00:04:16,054 --> 00:04:18,017
+00:04:21,875 --> 00:04:23,838
 and applied it to the cloud.
 
 102
-00:04:18,137 --> 00:04:19,497
+00:04:23,958 --> 00:04:25,318
 There are five parts.
 
 103
-00:04:19,677 --> 00:04:22,387
+00:04:25,498 --> 00:04:28,209
 Governance and culture
 means that the board
 
 104
-00:04:22,387 --> 00:04:24,297
+00:04:28,209 --> 00:04:30,118
 oversees how you use the cloud.
 
 105
-00:04:24,297 --> 00:04:28,557
+00:04:30,118 --> 00:04:34,378
 Strategy means that the move fits the
 plan, and how much risk you'll take.
 
 106
-00:04:28,557 --> 00:04:32,217
+00:04:34,378 --> 00:04:38,038
 Performance is where you find the
 risks and do something about them.
 
 107
-00:04:32,217 --> 00:04:33,617
+00:04:38,038 --> 00:04:39,438
 That's most of our doors.
 
 108
-00:04:33,817 --> 00:04:37,508
+00:04:39,638 --> 00:04:43,330
 Review and revision means that you
 notice when something changes,
 
 109
-00:04:37,508 --> 00:04:40,817
+00:04:43,330 --> 00:04:46,638
 like a new price, or a new
 app on an expense report.
 
 110
-00:04:41,117 --> 00:04:42,878
+00:04:46,938 --> 00:04:48,700
 And information, communication,
 
 111
-00:04:42,878 --> 00:04:46,637
+00:04:48,700 --> 00:04:52,458
 and reporting means that the
 people who decide hear about it.
 
 112
-00:04:46,757 --> 00:04:49,137
+00:04:52,578 --> 00:04:54,958
 The main idea fits in one sentence.
 
 113
-00:04:49,137 --> 00:04:50,888
+00:04:54,958 --> 00:04:56,710
 You can outsource the technology,
 
 114
-00:04:50,888 --> 00:04:54,277
+00:04:56,710 --> 00:05:00,098
 but the board and management
 are still responsible for it.
 
 115
-00:04:55,036 --> 00:04:56,256
+00:05:01,699 --> 00:05:02,919
 So here are the words again.
 
 116
-00:04:56,256 --> 00:04:58,616
+00:05:02,919 --> 00:05:05,279
 Public means that anybody can rent there.
 
 117
-00:04:58,616 --> 00:05:00,416
+00:05:05,279 --> 00:05:07,079
 Private means one company.
 
 118
-00:05:00,416 --> 00:05:02,916
+00:05:07,079 --> 00:05:09,579
 Community means a group
 with the same rules.
 
 119
-00:05:02,916 --> 00:05:05,216
+00:05:09,579 --> 00:05:11,879
 Hybrid is a mix of public and private.
 
 120
-00:05:05,216 --> 00:05:07,936
+00:05:11,879 --> 00:05:14,599
 And multi-cloud is two or more providers.
 
 121
-00:05:07,936 --> 00:05:11,136
+00:05:14,599 --> 00:05:17,799
 And whichever it is, somebody
 asked the five questions first.
 
 122
-00:05:11,960 --> 00:05:13,284
+00:05:19,349 --> 00:05:20,673
 Here's one from the chapter.
 
 123
-00:05:13,284 --> 00:05:14,024
+00:05:20,673 --> 00:05:21,413
 Kodiak Corp.
 
 124
-00:05:14,024 --> 00:05:17,304
+00:05:21,413 --> 00:05:24,693
 has three systems, and each
 one's with a different provider.
 
 125
-00:05:17,304 --> 00:05:19,126
+00:05:24,693 --> 00:05:26,514
 The question tells you what Kodiak has,
 
 126
-00:05:19,126 --> 00:05:21,484
+00:05:26,514 --> 00:05:28,873
 and it also tells you
 what it doesn't have.
 
 127
-00:05:21,624 --> 00:05:22,504
+00:05:29,013 --> 00:05:29,893
 Use both.
 
 128
-00:05:22,504 --> 00:05:24,524
+00:05:29,893 --> 00:05:31,913
 Stop the video here, and work it out.
 
 129
-00:05:33,447 --> 00:05:35,827
+00:05:40,836 --> 00:05:43,216
 Let's put Kodiak on the map.
 
 130
-00:05:36,127 --> 00:05:38,327
+00:05:43,516 --> 00:05:45,716
 The ledger's with one public provider.
 
 131
-00:05:38,467 --> 00:05:40,347
+00:05:45,856 --> 00:05:47,736
 The archive is with a second.
 
 132
-00:05:40,447 --> 00:05:42,927
+00:05:47,836 --> 00:05:50,316
 And payroll is software from a third.
 
 133
-00:05:43,227 --> 00:05:45,407
+00:05:50,616 --> 00:05:52,796
 So how many kinds of cloud are there?
 
 134
-00:05:45,547 --> 00:05:46,547
+00:05:52,936 --> 00:05:53,936
 Just one.
 
 135
-00:05:46,547 --> 00:05:47,767
+00:05:53,936 --> 00:05:55,156
 They're all public.
 
 136
-00:05:47,767 --> 00:05:49,247
+00:05:55,156 --> 00:05:56,636
 That's why it isn't hybrid.
 
 137
-00:05:49,407 --> 00:05:52,547
+00:05:56,796 --> 00:05:59,936
 The question even says that
 there's no private cloud.
 
 138
-00:05:52,647 --> 00:05:53,967
+00:06:00,036 --> 00:06:01,356
 How many providers?
 
 139
-00:05:53,967 --> 00:05:54,747
+00:06:01,356 --> 00:06:02,136
 Three.
 
 140
-00:05:54,747 --> 00:05:56,127
+00:06:02,136 --> 00:06:03,516
 So it's multi-cloud.
 
 141
-00:05:56,247 --> 00:05:57,600
+00:06:03,636 --> 00:06:04,989
 It isn't a community cloud,
 
 142
-00:05:57,600 --> 00:06:01,567
+00:06:04,989 --> 00:06:08,956
 because Kodiak's neighbors in those
 buildings have nothing to do with it.
 
 143
-00:06:01,567 --> 00:06:04,547
+00:06:08,956 --> 00:06:11,936
 And it isn't private, because
 it does have neighbors.
 
 144
-00:06:04,547 --> 00:06:09,287
+00:06:11,936 --> 00:06:16,676
 If Kodiak added a private cloud tomorrow,
 and connected it, it'd be both.
 
 145
-00:06:10,243 --> 00:06:13,709
+00:06:18,265 --> 00:06:21,731
 So before anything moves, ask whose
 building it is, who else is in it,
 
 146
-00:06:13,709 --> 00:06:15,183
+00:06:21,731 --> 00:06:23,205
 and how you'd get out.
 
 147
-00:06:15,283 --> 00:06:17,438
+00:06:23,305 --> 00:06:25,459
 The full chapter is free on cpabear.com,
 
 148
-00:06:17,438 --> 00:06:20,283
+00:06:25,459 --> 00:06:28,305
 along with practice
 questions on all of this.
 
 149
-00:06:20,283 --> 00:06:24,410
+00:06:28,305 --> 00:06:32,431
 In the next video, we'll go inside
 the one system that sales, inventory,
 
 150
-00:06:24,410 --> 00:06:26,223
+00:06:32,431 --> 00:06:34,245
 and accounting all share.
 
 151
-00:06:26,383 --> 00:06:29,123
+00:06:34,405 --> 00:06:37,145
 One wrong price goes in, and
 we'll see how far it gets.
 
 152
-00:06:29,123 --> 00:06:30,003
+00:06:37,145 --> 00:06:38,025
 See you there.

@@ -1,0 +1,4 @@
+{
+  "teresa": {"shape": "square", "heads": [[0.325, 0.035]], "bears": ["brown"], "shows": "A brown bear in a gray sweater and green gardening gloves stands proudly in front of a neat garden with a low round hedge and one small tree, and leans on a gray garden rake."},
+  "pickup": {"shape": "square", "heads": [[0.7, 0.2]], "bears": ["brown"], "shows": "An older brown bear with gray fur around its mouth, in a green plaid shirt, hands a car key to a younger brown bear in a gray sweater, in front of a big used dark green pickup truck with an empty bed and a small dent in its door."}
+}

@@ -51,6 +51,20 @@ The standard is reasonable competence, not perfection. Evidence that the CPA ign
 
 > **Example:** Kodiak Partners' CPA fails to make a time-sensitive election that the facts clearly called for. As a result, the partners lose deductions and pay \$12,000 more tax than they would have. The CPA may be liable in negligence for that extra tax, because the partners would not have owed it if the work had been done properly.
 
+```drawing
+# Kodiak Partners needs all four elements
+text: Four questions in order. The CPA owed the partners a duty as clients, breached it by missing the election, and so cost them deductions. The damages are the $12,000 of extra tax. A no to any question ends the claim. If all four are yes, the CPA may be liable for the $12,000.
+slide: reg/2.7/parts
+fork
+- Did the CPA owe a duty? ;; The partners were its clients | No > No claim
+- Did the CPA breach it? ;; It missed the election | No > No claim
+- Did that cause the harm? ;; The partners lost deductions | No > No claim
+- Was there an actual loss? ;; $12,000 of extra tax | No > No claim
+- (end) The CPA may be liable for it
+```
+
+The same four elements decide a claim against an auditor. Colonial Bank failed in August 2009, after a fraud by its largest customer and some of the bank's own employees that its auditor, PwC, had missed for years. The FDIC, which had taken over the bank, sued PwC in the bank's place. In December 2017, a federal judge found PwC negligent, and in July 2018 the judge [ordered it to pay \$625 million](https://www.housingwire.com/wp-content/uploads/media/files/Editorial/Documents/FDIC-TBW-Colonial-decision.pdf). PwC [settled for \$335 million](https://www.fdic.gov/news/press-releases/2019/pr19019.html) in March 2019, before any appeal was decided.
+
 <MultipleChoice id="MCQ-REG-00081">
 
 Panda Industries' CPA negligently left a \$30,000 deduction off Panda's current-year return. Before the IRS processed the return, Panda's controller noticed the omission and filed an amended return, and Panda received the full refund with interest. Panda incurred no other cost. Panda sues the CPA for negligence. Which element of its claim will Panda most likely be unable to prove?
@@ -100,6 +114,19 @@ A CPA sued by a client typically argues one or more of the following:
 - **The client's own fault:** the client withheld information or supplied false information. Depending on the state, this reduces or bars recovery (comparative or contributory negligence).
 - **Statute of limitations:** the claim was filed too late.
 
+The client's own fault can matter as much as the CPA's. Say that a client sends its CPA the wrong sales numbers, the CPA uses them without a question, and the mistake costs the client \$40,000. A court finds the CPA 70% at fault and the client 30%. Under comparative negligence, the rule in most states, the client recovers 70% of its loss. Under contributory negligence, which a few states keep, any fault of its own ends the claim.
+
+```drawing
+# The same fault, under two rules
+text: The client's loss is $40,000, and 30% of the fault is its own. Under comparative negligence, it recovers $28,000. Under contributory negligence, it recovers nothing.
+slide: reg/2.7/fault/2
+stack max=40000 Comparative: most states
+- green 28000 $28,000 ;; The CPA's 70%
+- (hatch) 12000 $12,000 ;; The client's 30%
+stack max=40000 Contributory: a few states
+- (hatch) 40000 $0 ;; Any fault of its own ends the claim
+```
+
 <MultipleChoice id="MCQ-REG-00083">
 
 Grizzly Inc. sues its CPA for negligence after the IRS assesses \$40,000 of penalties on Grizzly's return. The court finds that the CPA was negligent in failing to follow up on an obvious gap in Grizzly's sales records, and that Grizzly was also negligent: its controller withheld sales invoices the CPA had asked for. The state follows the contributory negligence rule. What is the most likely result?
@@ -122,6 +149,19 @@ A client's own fault is a defense to a negligence claim, and its effect depends 
 A CPA's duty to a client reaches as far as the work the CPA agreed to do, which is why a written **engagement letter** matters. It states the services, the returns and periods covered, what the client must provide, and what the CPA will not do. A CPA engaged only to prepare tax returns has not agreed to audit the client's books, so the CPA generally has no duty to search for errors or theft beyond what the return work involves.
 
 That limit has an important exception. A CPA who **notices signs of a problem** during the work, such as missing invoices or unexplained payments, must tell the client, even if investigating them is outside the engagement. In *1136 Tenants' Corp. v. Max Rothenberg & Co.*, a New York case from the early 1970s, accountants with no written engagement letter said they had been hired only to write up the client's books. The court held them liable for failing to tell the client about missing invoices they had noted in their working papers, which would have exposed the managing agent's theft. The case shows both points: without a letter, a court decides the scope of the engagement from the evidence, and even a limited engagement carries a duty to report what the CPA sees.
+
+What the CPA owes for staying silent follows from causation. Say that a bookkeeper has already stolen \$30,000 when, in May, the CPA who prepares the client's return notices large checks with no invoices. The CPA tells nobody, and the bookkeeper takes another \$24,000 before the client finds out in November. A warning in May would have stopped only the second amount, so that is the loss the silence caused.
+
+```drawing
+# What a warning in May would have stopped
+text: The bookkeeper stole $30,000 before the CPA saw the checks in May, and another $24,000 before the client found out in November. The CPA's silence caused only the $24,000.
+slide: reg/2.7/duty/4
+timeline 0..12
+- span gray 0..5 $30,000 stolen
+- 5 w=420 May ;; The CPA sees the checks
+- span green 5..11 __$24,000__ stolen
+- 11 w=330 November ;; The client finds out
+```
 
 <MultipleChoice id="MCQ-REG-00084">
 
@@ -170,6 +210,26 @@ A lender, investor, or buyer who relies on a CPA's work may also suffer a loss. 
 | **Foreseeable users** | Anyone the CPA could reasonably foresee would rely on the work. The broadest approach, followed by few states |
 
 > **Example:** Kodiak Inc. tells its CPA that it will give its tax returns and financial statements to "a bank" to support a loan application, though it has not chosen the bank. First National Bank lends in reliance on the returns, which contain a negligent error. Under the Restatement approach, the bank is a foreseen user and may sue. Under Ultramares, it may not, because the CPA did not know the bank's identity or that it was the one relying.
+
+```drawing
+# Each approach lets in more people
+text: Three circles, one inside the other. The smallest is Ultramares, for a reader the CPA knew. The Restatement adds a group the CPA knew about, such as "a bank", so First National Bank is inside it. The largest takes in anyone the CPA could have foreseen.
+slide: reg/2.8/rings/2
+svg h=600
+<g><circle cx="300" cy="298" r="290" fill="none" stroke="var(--quiet)" stroke-width="4" /><path d="M500 88H680" fill="none" stroke="var(--line)" stroke-width="3" /></g>
+<g><circle cx="300" cy="386" r="202" fill="var(--page)" stroke="var(--text)" stroke-width="4" /><path d="M484 303H680" fill="none" stroke="var(--line)" stroke-width="3" /></g>
+<g><circle cx="300" cy="476" r="112" fill="var(--tint)" stroke="var(--green)" stroke-width="5" /><path d="M412 476H680" fill="none" stroke="var(--line)" stroke-width="3" /></g>
+<g><text x="300" y="490" text-anchor="middle">Known</text><text x="710" y="470" font-weight="500">Ultramares</text><text class="ax" x="710" y="520">A bank the CPA knew by name</text></g>
+<g><text x="300" y="290" text-anchor="middle">Foreseen</text><text x="710" y="298" font-weight="500">The Restatement</text><text class="ax" x="710" y="348">"A bank": First National Bank is inside</text></g>
+<g><text x="300" y="110" text-anchor="middle">Foreseeable</text><text x="710" y="82" font-weight="500">Foreseeable users</text><text class="ax" x="710" y="132">A lender nobody had mentioned</text></g>
+[phone]
+svg h=900 w=820
+<g><circle cx="410" cy="450" r="405" fill="none" stroke="var(--quiet)" stroke-width="4" /><text x="410" y="110" text-anchor="middle" font-weight="500">Foreseeable users</text><text class="ax" x="410" y="156" text-anchor="middle">A lender nobody</text><text class="ax" x="410" y="200" text-anchor="middle">had mentioned</text></g>
+<g><circle cx="410" cy="553" r="302" fill="var(--page)" stroke="var(--text)" stroke-width="4" /><text x="410" y="338" text-anchor="middle" font-weight="500">The Restatement</text><text class="ax" x="410" y="384" text-anchor="middle">"A bank": First National</text><text class="ax" x="410" y="428" text-anchor="middle">Bank is inside</text></g>
+<g><circle cx="410" cy="656" r="190" fill="var(--tint)" stroke="var(--green)" stroke-width="5" /><text x="410" y="636" text-anchor="middle" font-weight="500">Ultramares</text><text class="ax" x="410" y="682" text-anchor="middle">A bank the CPA</text><text class="ax" x="410" y="726" text-anchor="middle">knew by name</text></g>
+```
+
+The narrowest approach has its name from a New York case. A rubber importer needed loans, and its accountants, Touche, certified its balance sheet and gave it 32 signed copies to show to others. The importer was in fact broke. Ultramares, a lender that had relied on the balance sheet, lost its money and sued. In 1931, New York's highest court [ruled that a stranger to the accountants could not sue them for ordinary negligence](https://static.case.law/ny/255/html/0170-01.html). To allow it, the court said, could bring "a liability in an indeterminate amount for an indeterminate time to an indeterminate class." The claim for fraud, though, could go on.
 
 For **fraud** or constructive fraud, these limits fall away. A CPA who commits fraud is liable to any third party who reasonably relied on the work and was harmed.
 
@@ -235,6 +295,21 @@ A **privilege** lets a client refuse to disclose a communication, even in litiga
 
 > **Example:** Cub Entertainment asks its CPA how to treat a disputed deduction, and the CPA answers in a memo. In a later IRS examination, the memo is protected under §7525. The worksheets the CPA used to prepare the return are not, and if the IRS opens a criminal investigation, the §7525 privilege does not apply at all.
 
+```drawing
+# What the IRS can see in an examination
+text: The memo to Cub Entertainment is tax advice, so section 7525 protects it in a noncriminal examination. The worksheets were for preparing the return, so the IRS can see them. In a criminal investigation, section 7525 protects neither.
+slide: reg/2.9/civil
+buckets h=210
+- ![letter] The memo
+  - Tax advice
+  - __Protected__, unless it is a criminal matter
+- ![tax-return] The worksheets
+  - Return preparation
+  - Not protected
+```
+
+Those limits have decided real disputes. The oil refiner Valero claimed \$105 million of losses in 2002, from a plan that it had worked out with its accountants, Arthur Andersen. The IRS ordered Andersen to hand over its papers, and Valero said that they were privileged. In 2009, a federal appeals court [let the IRS have the papers still in dispute](https://static.case.law/f3d/569/html/0626-01.html). The privilege, it explained, does not reach return preparation, accounting work, or written advice that promotes a tax shelter.
+
 <MultipleChoice id="MCQ-REG-00088">
 
 Grizzly Inc. asks its CPA whether a planned sale of one of its divisions can be structured to defer the gain, and the CPA answers in a letter of tax advice. The CPA later prepares Grizzly's federal return reporting the sale. Which of the following is most likely protected by the federally authorized tax practitioner privilege?
@@ -255,6 +330,23 @@ Federal law has no general accountant-client privilege. Section 7525 protects ta
 #### Privilege Through the Client's Attorney {/* #privilege-through-the-clients-attorney */}
 
 The attorney-client privilege can reach an accountant's work in one setting, often called a **Kovel arrangement** after *United States v. Kovel*, a 1961 federal appeals case. An attorney who needs help understanding a client's finances may engage an accountant to interpret them, much as the attorney might hire a translator for a client who speaks another language. Communications made in confidence **for the purpose of obtaining legal advice from the attorney** are then privileged, even though an accountant takes part in them.
+
+```drawing
+# A CPA who works for the attorney
+text: The client asks an attorney for legal advice, and the attorney engages a CPA to help give it. What the three say in confidence for that purpose is privileged, even in a criminal matter.
+slide: reg/2.9/kovel/2
+svg h=440
+<g><picture name="office" x="220" y="310" width="300" height="270" /><text x="220" y="376" text-anchor="middle" font-weight="500">The client</text><text class="ax" x="220" y="426" text-anchor="middle">Needs legal advice</text></g>
+<road y="190" from="410" to="710" class="green" />
+<g><picture name="lawyer" x="900" y="310" width="280" height="270" /><text x="900" y="376" text-anchor="middle" font-weight="500">The attorney</text><text class="ax" x="900" y="426" text-anchor="middle">Gives the advice</text></g>
+<road y="190" from="1090" to="1390" class="green" />
+<g><picture name="laptop" x="1580" y="310" width="280" height="270" /><text x="1580" y="376" text-anchor="middle" font-weight="500">The CPA</text><text class="ax" x="1580" y="426" text-anchor="middle">Helps the attorney</text></g>
+[phone]
+cards
+- ![office] The client ;; Needs // legal advice
+- ![lawyer] The attorney ;; Gives // the advice
+- ![laptop] The CPA ;; Helps // the attorney
+```
 
 Three points decide whether the privilege applies:
 

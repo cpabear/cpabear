@@ -143,6 +143,16 @@ A **no-additional-cost service** is a separate exclusion with no dollar limit: a
 
 > **Example:** Grizzly Inc., a furniture retailer, earns a 30% gross profit percentage. It sells an employee a sofa priced at \$2,000 for \$1,200, an \$800 discount. The excluded discount is limited to 30% × \$2,000 = \$600, so the employee includes \$200 in wages.
 
+```drawing
+# Part of the sofa's discount is income
+text: A bar of the sofa's $2,000 price in three parts: $1,200 that the employee pays, $200 of income, and $600 of tax-free discount.
+slide: reg/8.1/disc/3
+stack max=2000 The price to customers: $2,000
+- gray 1200 $1,200 ;; The employee pays
+- green 200 $200 ;; Income
+- dark 600 $600 ;; Tax free
+```
+
 <MultipleChoice id="MCQ-REG-00391">
 
 Kodiak Outfitters sells outdoor gear and also runs guided canoe trips, and its employee, Rina, works in both lines of business. Kodiak's gross profit percentage on gear is 35%. In 2026, Kodiak sells Rina a tent priced to customers at \$1,000 for \$500, and a private guided trip priced to customers at \$2,000 for \$1,400. What amount of these discounts should Rina include in gross income for 2026?
@@ -204,6 +214,18 @@ Interest on bank deposits, corporate bonds, and U.S. Treasury obligations is tax
 Bond interest accrues every day but is paid only on fixed dates, usually twice a year. When a bond changes hands between those dates, the buyer pays the seller the interest accrued since the last payment date on top of the price of the bond, and the tax law splits the interest the same way. The **seller** reports the accrued interest received from the buyer as interest income, not as part of the amount realized on the sale. The **buyer** receives the full payment on the next interest date but reports as income only the part that accrued after the purchase. The accrued interest the buyer paid is a return of the buyer's own money: it reduces the buyer's interest income and is not added to the bond's basis. (On Schedule B, the buyer lists the full payment shown on Form 1099-INT and then subtracts the accrued interest.)
 
 > **Example:** On April 1, Pilar buys a \$100,000 corporate bond at par. It pays 6% interest, \$3,000 each June 30 and December 31. She pays the seller \$100,000 plus \$1,500 of interest accrued since January 1. She receives \$6,000 of interest during the year but reports only \$6,000 - \$1,500 = **\$4,500**, and her basis in the bond is \$100,000. The seller reports the \$1,500 as interest income.
+
+```drawing
+# The first three months are the seller's
+text: A timeline of the year in which Pilar buys the bond. The $1,500 of interest from January 1 to April 1 is the seller's. The $4,500 from April 1 to December 31 is Pilar's.
+slide: reg/8.2/bond/2
+timeline pad=0 0..12
+- year gray 0..6 January to June: $3,000
+- year gray 6..12 July to December: $3,000
+- 3 ^ w=260 April 1 ;; Pilar buys it
+- span gray 0..3 Seller: $1,500
+- span green 3..12 Pilar: $4,500
+```
 
 <MultipleChoice id="MCQ-REG-00393">
 
@@ -293,6 +315,8 @@ Distributions from a traditional IRA, a 401(k), or a pension are ordinary income
 
 An MFS filer who lived with his or her spouse at any time during the year has a base amount of zero, so up to 85% of benefits are taxable. The new senior deduction did not change these rules.
 
+The base amounts catch far more people than they used to, because Congress never tied them to inflation. Social Security benefits were exempt from income tax until 1984, when a 1983 law began to tax up to half of them above \$25,000 of income for a single person and \$32,000 for a couple. The commission that proposed taxing benefits expected its plan to reach about 10% of the people who receive them. By 2019, about half paid some tax on them, according to a [report to Congress](https://www.congress.gov/crs_external_products/RL/PDF/RL32552/RL32552.42.pdf).
+
 **Computing the taxable amount.** Between the two base amounts, the taxable portion is the **lesser** of 50% of the benefits or 50% of provisional income above the first base amount. Above the second base amount, it is the lesser of 85% of the benefits or the sum of two pieces: 85% of provisional income above the second base amount, plus the smaller of 50% of the benefits or \$4,500 (\$6,000 MFJ). The worksheet in the Form 1040 instructions follows the same steps.
 
 > **Example:** Hector, who is single, has \$22,000 of pension and interest income, \$2,000 of tax-exempt interest, and \$14,000 of Social Security benefits.
@@ -308,6 +332,16 @@ An MFS filer who lived with his or her spouse at any time during the year has a 
 > 2. **Plus the smaller of \$7,000 or \$4,500:** \$12,750 + \$4,500 = \$17,250
 > 3. **Cap, 85% of the benefits:** 85% × \$14,000 = \$11,900
 > 4. **Taxable benefits:** the lesser, **\$11,900**
+
+```drawing
+# $6,000 of Hector's income is over $25,000
+text: A bar of Hector's $31,000 of provisional income. The first $25,000 is under the first base amount, and the other $6,000 is over it. Half of the $6,000, or $3,000, is the taxable part of his benefits.
+slide: reg/8.3/less/2
+stack max=31000 His provisional income: $31,000
+- gray 25000 $25,000 ;; Under the first base amount
+- green 6000 $6,000 ;; Over it
+eq $6,000 × 50% | = $3,000 taxable
+```
 
 <MultipleChoice id="MCQ-REG-00396">
 
@@ -366,6 +400,18 @@ The ratio stays fixed, with an adjustment at each end. Once the annuitant has re
 > 4. **Taxable each year:** \$9,600 - \$6,000 = **\$3,600**
 >
 > After 16 years, when all \$96,000 has been recovered, the full \$9,600 is taxable each year.
+
+```drawing
+# Every payment splits the same way
+text: Two bars, each 62.5% gray and 37.5% green. Of the $153,600 that Lou expects over 16 years, $96,000 is his own money and $57,600 is income. Of the $9,600 that he gets each year, $6,000 is tax free and $3,600 is income.
+slide: reg/8.3/ann/3
+stack max=153600 All 16 years: $153,600
+- gray 96000 $96,000 ;; His own money
+- green 57600 $57,600 ;; Income
+stack max=9600 Each year: $9,600
+- gray 6000 $6,000 ;; Tax free
+- green 3600 $3,600 ;; Income
+```
 
 <MultipleChoice id="MCQ-REG-00398">
 
@@ -456,6 +502,8 @@ All three distributions are ordinary income, but the 10% additional tax applies 
 
 > **Example:** Dana is injured in a car accident and receives \$300,000 of compensatory damages for her injuries plus \$100,000 of punitive damages. She excludes the \$300,000 and includes the \$100,000 in gross income.
 
+The Supreme Court settled the punitive part in 1996, in [*O'Gilvie v. United States*](https://www.law.cornell.edu/supct/html/95-966.ZO.html). A family had won \$1,525,000 of actual damages and \$10 million of punitive damages from a product's maker. They paid tax on the punitive damages and then asked for it back. The Court said no: punitive damages are not received "on account of" a personal injury, so they are income.
+
 **Discharge of indebtedness.** When a lender forgives debt, the borrower generally has gross income equal to the amount forgiven. The main exclusions apply when the debt is discharged in a Title 11 bankruptcy; when the taxpayer is insolvent (to the extent of the insolvency); for qualified farm debt or qualified real property business debt; and for qualified principal residence debt, but only if it was discharged before 2026 or under a written arrangement entered into before 2026. Student loans discharged because of the student's death or total and permanent disability are permanently excluded starting in 2026, but the broader exclusion for most other student loan discharges ended after 2025. A taxpayer who excludes canceled debt generally reduces tax attributes such as NOLs and basis.
 
 > **Example:** Ivan owes \$200,000 on a business loan, and the lender accepts \$150,000 in full settlement, canceling \$50,000. Just before the discharge, Ivan has assets of \$500,000 and liabilities of \$600,000, so he is insolvent by \$100,000. Because his insolvency exceeds the \$50,000 discharged, he excludes the entire \$50,000.
@@ -514,9 +562,37 @@ The 2027 REG blueprint names digital assets in its capital gain task. The IRS tr
 
 **Capital gain or loss on disposition.** Selling a digital asset for dollars, exchanging it for a different digital asset, or spending it on goods or services is a taxable disposition. The gain or loss is the amount realized minus basis (generally cost plus fees), and it is long-term if the asset was held more than one year. A like-kind exchange is not available, because §1031 applies only to real property. An NFT that represents a collectible can be taxed at the 28% collectibles rate. Buying a digital asset with dollars, holding it, or moving it between one's own wallets is not a taxable event.
 
+```drawing
+# Selling or spending a digital asset counts, and keeping it does not
+text: Two columns. Selling a digital asset for dollars, exchanging it for another one, and spending it are taxed. Buying it with dollars, holding it, and moving it between one's own wallets are not.
+slide: reg/8.5/quiet/2
+buckets h=200
+- ![digital-coin] Gain or loss now
+  - Sell it for dollars
+  - Exchange it for another asset
+  - Spend it
+- ![two-wallets] Nothing to tax yet
+  - Buy it with dollars
+  - Hold it
+  - Move it between your own wallets
+```
+
 **Reporting.** Brokers report sales on **Form 1099-DA** (gross proceeds since 2025, and basis for assets acquired in the account starting in 2026), the taxpayer reports each sale on Form 8949 and Schedule D, and every Form 1040 asks a yes-or-no question about digital asset transactions. When reviewing a return, compare the Forms 1099-DA and the taxpayer's own records against the gains reported, and remember that income received in digital assets (wages, staking rewards) does not appear on a 1099-DA at all. [Gains and Losses](../property-transactions/gains-and-losses.md) covers basis tracking, reporting, and the wash sale rule in more detail.
 
+The question and the form help to close a wide gap. The IRS went to court for the records of customers of Coinbase, an exchange, for 2013 to 2015. Coinbase served 5.9 million customers, but only 800 to 900 people a year had reported a gain on bitcoin on an electronically filed Form 8949. In November 2017, a [federal court in San Francisco](https://www.govinfo.gov/app/details/USCOURTS-cand-3_17-cv-01431) ordered part of what the IRS wanted: the records of accounts with at least \$20,000 of one kind of transaction in a year, about 14,355 account holders in all. Coinbase itself was not accused of breaking any law.
+
 > **Example:** In June 2025, Marcus buys 10 units of a digital asset for \$5,000 plus a \$50 fee, a basis of \$5,050. In August 2026 he exchanges all 10 units for a different token worth \$8,000. He has a **long-term capital gain of \$2,950** (\$8,000 - \$5,050), and his basis in the new token is \$8,000. In September 2026 he receives staking rewards worth \$300; he reports **\$300 of ordinary income** and takes a \$300 basis in those units.
+
+```drawing
+# The exchange ends one holding period and starts another
+text: A timeline. Marcus buys 10 units in June 2025, with a basis of $5,050. In August 2026, 14 months later, he exchanges them for a token worth $8,000. The token's own holding period starts then, with a basis of $8,000.
+slide: reg/8.5/swap/3
+timeline pad=40 0..23
+- 0 w=300 June 2025 ;; Buys 10 units for $5,050
+- 14 w=300 August 2026 ;; Exchanges them for a token
+- span gray 0..14 The 10 units: 14 months
+- span green 14..23 The token: basis $8,000
+```
 
 <MultipleChoice id="MCQ-REG-00403">
 
@@ -677,6 +753,8 @@ An employee achievement award is excluded under §74(c) when it is tangible pers
 
 Income is taxable when it is credited to the taxpayer's account, set apart, or otherwise made available without substantial restriction, even if the taxpayer has not physically received it. A taxpayer cannot defer income by declining to pick it up. A check is income when it is received, even if it arrives too late to deposit until the next year. The doctrine does not reach an amount the payer has not yet made available, such as a bonus that is approved in December but cannot be paid or drawn on until a later year.
 
+What matters is whether the taxpayer could have taken it. About 4:30 in the afternoon on Sunday, December 31, 1961, the football player Paul Hornung learned that a magazine had awarded him a Corvette worth \$3,331.04. The car was at a dealership in New York, which was closed, and the editor who told him had neither the key nor the title. Hornung got the car on January 3, 1962, and argued that it was income for 1961. In 1967, the [Tax Court said 1962](https://static.case.law/tc/47/html/0428-01.html), because the basis of constructive receipt is "essentially unfettered control by the recipient." On December 31, he could not have taken the car.
+
 :::tip[Exam Tip]
 
 A year-end bonus check that is available for pickup on December 30 is taxable that year even if the employee waits until January 2 to collect it.
@@ -765,6 +843,15 @@ Under §111, recovering an amount that was deducted in an earlier year is income
 
 The SALT cap adds one more step. Tax paid above the cap was never deducted, so the part of a refund that merely reverses that excess is not income. Suppose a taxpayer paid \$45,000 of state and local taxes last year but could deduct only the \$40,400 cap. Of a \$6,000 refund, the first \$4,600 reverses tax that was never deducted, so at most \$1,400 is taxable, and then only to the extent it passes the lesser-of test above.
 
+```drawing
+# Most of this refund never reduced any tax
+text: A bar of the $6,000 refund. The first $4,600 was never deducted, because it was over the cap, so it is not income. The other $1,400 is the most that can be income.
+slide: reg/8.6/back/4
+stack max=6000 The $6,000 refund
+- gray 4600 $4,600 ;; Never deducted: not income
+- green 1400 $1,400 ;; Income, at most
+```
+
 <MultipleChoice id="MCQ-REG-00412">
 
 In 2027, Mark, who files single, receives a \$1,200 refund of state income tax withheld from his wages in 2026. On his 2026 return he itemized deductions of \$17,000, including \$9,000 of state and local taxes, when his standard deduction would have been \$16,100. What amount of the refund must Mark include in gross income for 2027?
@@ -806,6 +893,18 @@ Under the tax benefit rule, a recovery is income only to the extent the earlier 
 When a taxpayer dies, a **final Form 1040** covers the period from January 1 through the date of death. For a cash-method taxpayer, it includes only income actually or constructively received before death. Income the decedent had earned but not yet received, such as a final paycheck, accrued interest, or an IRA balance, is **income in respect of a decedent (IRD)**. IRD is taxed to whoever receives it (the estate or an heir), keeps the character it would have had to the decedent, and gets no step-up in basis. A surviving spouse may still file a joint return for the year of death.
 
 > **Example:** Walt, a cash-method taxpayer, dies on June 30. Before his death he received \$60,000 of salary and \$1,000 of interest. In July his employer pays his final \$5,000 paycheck to his estate. Walt's final return reports \$61,000. The \$5,000 is IRD, taxable to the estate.
+
+```drawing
+# Walt's return stops on the day he dies
+text: A timeline of the year. Walt's final return covers January 1 to June 30 and reports $61,000. His last $5,000 paycheck comes in July, so it goes on the return of his estate.
+slide: reg/8.7/cut/2
+timeline pad=0 0..12
+- 0 January 1
+- 6 June 30 ;; Walt dies
+- 7.7 w=300 July ;; His last paycheck
+- span green 0..6 His final return: $61,000
+- span gray 6..12 His estate's return: $5,000
+```
 
 <MultipleChoice id="MCQ-REG-00414">
 

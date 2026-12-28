@@ -1,0 +1,4 @@
+{
+  "priya": {"shape": "square", "heads": [[0.36, 0.02]], "bears": ["brown"], "shows": "A brown bear in plain green nurse's scrubs sits at a small wooden kitchen table and opens a white envelope. Five more closed white envelopes lie in a loose pile on the table, beside a green mug."},
+  "arun": {"shape": "square", "heads": [[0.38, 0.06]], "young": true, "bears": ["brown"], "shows": "A small young brown bear in a green T-shirt kneels on a gray rug and drops a silver coin into a tall glass jar that is half full of coins."}
+}

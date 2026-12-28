@@ -4,6 +4,7 @@ title: How the AUD exam works // and how to use this series
 subtitle: What is on it, and how to think about it
 bear: aud
 links: The free AUD textbook, practice questions, simulations, and flashcards
+years: as recorded
 ---
 
 ## Four good answers (hook)

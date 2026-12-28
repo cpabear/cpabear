@@ -54,7 +54,20 @@ A valid contract requires **mutual assent** (an offer and an acceptance), **cons
 
 An offer must be made with **intent to be bound** (judged objectively), must be **definite** in its terms, and must be **communicated** to the offeree. Advertisements, price lists, and catalogs are generally invitations to negotiate, not offers.
 
+```drawing
+# An offer has to pass three tests
+text: Three questions in order. Does it show an intent to be bound, judged objectively? Are its terms definite? Was it communicated to the offeree? A no to any of them means there is no offer, and three yes answers make an offer.
+slide: reg/3.3/offer/2
+stairs
+- Does it show an // intent to be bound? | No > Not an offer
+- Are its terms // definite? | No > Not an offer
+- Did it reach // the offeree? | No > Not an offer
+- (end) It is // an offer
+```
+
 > **Example:** Polar Co. writes to Kodiak Inc.: "We will sell you 1,000 widgets at \$10 each, delivery within 30 days." This is an offer. It identifies the parties, the subject matter, the quantity, and the price, and it shows intent to be bound.
+
+"Objectively" means as a reasonable person would see it. In 1996, a Pepsi commercial that offered prizes for Pepsi Points ended with a Harrier fighter jet for 7,000,000 points. Points could also be bought for ten cents each, so a man sent in an order form and a check for \$700,008.50 and asked for the jet, which cost roughly \$28 million. In 1999, a [federal court in New York](https://static.case.law/f-supp-2d/88/html/0116-01.html) ruled for Pepsi, and in 2000 the [appeals court](https://static.case.law/f3d/210/html/0088-01.html) agreed. A commercial is usually not an offer, and no reasonable person would have taken this one as a real offer of a fighter jet.
 
 An offer ends in any of these ways:
 
@@ -89,6 +102,17 @@ Under the **mailbox rule**, an acceptance sent by an authorized means is effecti
 The mailbox rule has three limits. An offer may say that an acceptance counts only when it arrives. An acceptance under an option contract takes effect on receipt. And when an offeree sends a rejection first and then an acceptance, whichever arrives first controls.
 
 > **Example:** On May 1, Grizzly Inc. mails an acceptance of Panda Industries' offer. On May 2, before the letter arrives, Panda phones to revoke the offer. A contract was formed on May 1, because the acceptance took effect when it was mailed and the revocation came too late.
+
+```drawing
+# Grizzly's acceptance counts from the day it is mailed
+text: A timeline. Grizzly Inc. mails its acceptance on May 1, and the contract exists from that day. Panda's call to revoke the offer on May 2 comes too late, and it does not matter that the letter arrives only days later.
+slide: reg/3.3/dates
+timeline 0..10
+- 1.6 May 1 ;; Grizzly mails // its acceptance
+- 4.6 May 2 ;; Panda revokes // __=yellow too late__
+- 8.4 Days later ;; The letter arrives
+- span green 1.6..10 There is a contract
+```
 
 <MultipleChoice id="MCQ-REG-00121">
 
@@ -142,6 +166,19 @@ A **liquidated** debt is one that is due, certain in amount, and not disputed. P
 An **unliquidated** debt is one whose existence or amount is disputed honestly and in good faith. A settlement of it is supported by consideration on both sides: the debtor gives up its claim that it owes less, and the creditor gives up its claim that it is owed more. Once the debtor pays the agreed amount, the whole claim is discharged.
 
 > **Example:** Panda Industries owes Grizzly Inc. \$8,000 for consulting work, and Panda agrees the work was done well. On the due date, Grizzly accepts \$6,000 "in full payment." Grizzly may still recover \$2,000. If Panda had honestly claimed that the work was defective and the parties had settled the dispute for \$6,000, Grizzly could recover nothing more.
+
+```drawing
+# The same $6,000 payment, with two results
+text: Two bars for the same $8,000 bill. If Panda agrees that it owes the $8,000, a payment of $6,000 leaves $2,000 that Grizzly may still recover. If the bill is honestly disputed and the parties settle for $6,000, nothing more is owed.
+slide: reg/3.4/debt/3
+stack max=8000 Panda agrees that it owes $8,000
+- gray 6000 $6,000 ;; Paid
+- green 2000 $2,000 ;; Still owed
+stack max=8000 The bill is honestly disputed, and they settle
+- gray 6000 $6,000 ;; Paid, and nothing more is owed
+```
+
+Cashing a check can settle a disputed debt too. A Con Edison customer in New York thought that his electric bills for three summers were far too high. He wrote to the company to explain, and then he sent it five checks for \$35 each, marked as payment in full. Con Edison cashed them and sued him for the rest. In 1971, a [New York City court](https://static.case.law/misc2d/66/html/0816-01.html) found that the meter had been right, and Con Edison still lost, because the customer had honestly disputed the bills. Today, the UCC in most states gives a business ways to protect itself, such as naming an office where disputed checks must be sent.
 
 <MultipleChoice id="MCQ-REG-00123">
 
@@ -277,6 +314,21 @@ The one-year rule applies only if performance within one year is **impossible** 
 
 > **Example:** Grizzly Partners hires an employee "for life." The contract need not be in writing, because the employee could die within a year, which would complete performance.
 
+The year runs from the day the contract is made, not from the day the work starts. Suppose that on June 1, Grizzly Partners and a consultant agree on a one-year job that starts on October 1. The job cannot end before September 30 of the next year, almost 16 months after the agreement, so the contract needs a signed writing:
+
+```drawing
+# A one-year job can take longer than a year
+text: A timeline of two years. The parties agree on June 1, the job starts on October 1, and it ends on September 30 of the next year. One year from the agreement runs out on the next June 1, before the job ends, so the contract falls within the one-year rule.
+slide: reg/3.5/writing/3
+timeline 0..19.8
+- year gray 0..8.9 This year
+- year gray 8.9..19.8 Next year
+- 1.9 w=300 June 1 ;; They agree
+- 5.9 w=300 October 1 ;; The job starts
+- 17.9 w=300 September 30 ;; The job ends
+- span green 1.9..13.9 One year from the agreement
+```
+
 <MultipleChoice id="MCQ-REG-00128">
 
 Panda Industries makes four oral agreements. Which of them is unenforceable under the Statute of Frauds?
@@ -410,6 +462,19 @@ The assignee also takes the right subject to the obligor's defenses. The obligor
 
 > **Example:** Cub Painting assigns to Polar Bank its right to the \$20,000 that Bear Co. owes for a paint job. Before hearing from the bank, Bear pays Cub. Bear owes the bank nothing, and the bank must collect from Cub. Had the bank notified Bear first, Bear's payment to Cub would not have counted, and Bear would still owe the bank \$20,000.
 
+```drawing
+# The notice decides whether Bear Co. pays twice
+text: Bear Co. pays Cub Painting $20,000. If it pays before it hears from Polar Bank, the payment counts, and the bank must collect from Cub. If it pays after the bank's notice, the payment does not count, and Bear still owes the bank $20,000.
+slide: reg/3.6/hand/3
+buckets h=190
+- ![cash] Bear pays Cub // before the notice
+  - The payment counts
+  - The bank collects from Cub
+- ![letter] Bear pays Cub // after the notice
+  - The payment __=yellow does not count__
+  - Bear still owes the bank $20,000
+```
+
 <MultipleChoice id="MCQ-REG-00133">
 
 Grizzly Inc. owes Panda Industries \$40,000 for consulting services. On March 1, Panda assigns its right to payment to Kodiak Bank for \$36,000. Grizzly pays Panda \$15,000 on March 5. Kodiak notifies Grizzly of the assignment on March 10, and Grizzly, by oversight, pays Panda the remaining \$25,000 on March 20. What amount may Kodiak recover from Grizzly, and what amount may it collect only from Panda, respectively?
@@ -469,6 +534,21 @@ Under common law, a party that has substantially performed in good faith has met
 
 > **Example:** Salmon Entertainment rents a rooftop terrace overlooking a stadium for one evening to host a party during a championship parade. The parade is canceled. The owner can still provide the terrace, but the only reason Salmon rented it is gone. The contract may be discharged by **frustration of purpose**.
 
+The table's three excuses for an event that nobody expected are easy to mix up. Take them in this order:
+
+```drawing
+# What did the event take away?
+text: Three questions in order. Is it still possible to perform? If not, it is impossibility. Is the cost still reasonable? If not, it is commercial impracticability. Does the contract still have a purpose? If not, it is frustration of purpose. With three yes answers, the party must perform.
+slide: reg/3.6/purpose/5
+fork
+- Is it still possible to perform? | No > Impossibility
+- Is the cost still reasonable? | No > Commercial impracticability
+- Is there still a purpose? | No > Frustration of purpose
+- (end) The party must perform
+```
+
+Courts apply these excuses narrowly. When Massachusetts barred restaurants from serving anyone inside in the spring of 2020, Caffe Nero had a lease in Boston that let it run a cafe there "and for no other purpose." In 2021, a [Massachusetts trial court](https://www.nutter.com/assets/htmldocuments/UMNV%20v.%20Caffe%20Nero.pdf) excused its rent for the time that the ban lasted. The same year, a [federal court in New York](https://law360.com/articles/1363241/attachments/0) held that Gap still owed rent for two stores in Manhattan. It had closed them for the pandemic, but from June it was allowed to hand orders to customers at the curb, so the lease still had a purpose. In 2023, a [Massachusetts appeals court](https://natlawreview.com/article/frustration-purpose-defense-still-frustrating-commercial-tenants) also turned down the excuse, for a tenant that was closed for three months of a ten-year lease.
+
 The agreement in an accord and satisfaction does not discharge the original obligation by itself. The **accord** (the promise to accept a substitute performance) only suspends the original obligation, and the **satisfaction** (carrying out that performance) discharges it. If the debtor fails to perform the accord, the creditor may sue on either the original obligation or the accord. A **novation** or other substituted contract is different: the new agreement itself replaces the old obligation at once.
 
 <MultipleChoice id="MCQ-REG-00135">
@@ -500,9 +580,22 @@ An accord and satisfaction discharges a contract only when both parts are comple
 | **Specific performance** | A court order to perform; available only when money damages are inadequate because the subject matter is **unique**, such as land or a rare item. Not available to force someone to perform personal services |
 | **Rescission and restitution** | Cancel the contract and return each party what it gave |
 
+Liquidated damages can be a large sum and still not be a penalty. A fan signed up for two club seats at the New England Patriots' stadium for ten seasons, 2002 to 2011, at \$3,750 a seat each year. The contract said that if he stopped paying, all the remaining years were due at once, and he stopped in the first year. The trial judge called that a penalty and awarded \$6,000. In 2008, [Massachusetts's highest court](https://static.case.law/mass/451/html/0417-01.html) enforced the clause for \$65,500 plus interest: the loss was hard to estimate when he signed, and he owed no more than he had promised to pay.
+
 The injured party has a **duty to mitigate**: it must take reasonable steps to limit its losses and cannot recover damages it could reasonably have avoided. **Punitive damages** are generally **not** available for breach of contract. They are possible only when the breach also involves a tort such as fraud.
 
 > **Example:** Polar Co. hires Cub Painting to paint its offices for \$20,000. Cub quits before starting, and Polar hires another painter at the going rate of \$26,000. Polar's compensatory damages are \$6,000, the extra cost of getting the performance it was promised. If Polar had turned down a \$22,000 bid and paid a pricier painter \$26,000, it could recover only \$2,000, because the other \$4,000 was a loss it could have avoided.
+
+```drawing
+# Polar recovers only what it could not have avoided
+text: Two bars of the $6,000 that Polar paid over the $20,000 price. With no cheaper bid, all $6,000 is damages. If Polar turned down a $22,000 bid, its damages are $2,000, because it could have avoided the other $4,000.
+slide: reg/3.7/mitigate/3
+stack max=6000 $26,000 is the best bid
+- green 6000 $6,000 ;; Damages
+stack max=6000 Polar turned down a $22,000 bid
+- green 2000 $2,000 ;; Damages
+- (hatch) 4000 $4,000 ;; A loss that Polar could have avoided
+```
 
 :::tip[Exam Tip]
 

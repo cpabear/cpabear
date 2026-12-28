@@ -31,6 +31,19 @@ P.L. 86-272 is a federal statute that limits a state's power to impose a **net i
 
 > **Example:** Bear Co. is based in Illinois and sends sales representatives into Indiana to solicit orders for the widgets it manufactures. Every order is approved in Illinois and shipped from Illinois. Under P.L. 86-272, Indiana cannot impose its income tax on Bear Co. If Bear Co. also began performing consulting services for Indiana customers, the protection would not cover that activity, and Indiana could tax Bear Co.
 
+```drawing
+# When P.L. 86-272 protects a company
+text: Three questions about what the company does in the state. Are the orders for goods, which the law calls tangible personal property? Is asking for orders all it does there? Are the orders approved and filled from outside the state? A no to any of them means no protection. Three yeses mean that the state cannot tax its net income.
+slide: reg/14.2/shield/2
+fork
+- Are the orders for goods? | No > Not protected
+- Is asking for orders all it does there? | No > Not protected
+- Are they approved and filled from outside? | No > Not protected
+- (end) No state income tax
+```
+
+Even small extra jobs can cost a company this protection. Wrigley, in Chicago, sent sales representatives into Wisconsin, and their orders were filled from outside the state. But the representatives also swapped stale gum for fresh, sold some gum from their cars, and stored gum in the state. In 1992, the [Supreme Court](https://www.law.cornell.edu/supct/html/91-119.ZO.html) ruled that these three activities together went beyond asking for orders, so Wisconsin could tax Wrigley's income.
+
 <MultipleChoice id="MCQ-REG-00864">
 
 Bear Co. manufactures furniture in Illinois and owns no property in Indiana. Which of the following activities in Indiana would cause Bear Co. to lose the protection of P.L. 86-272 from Indiana's net income tax?
@@ -169,6 +182,22 @@ Property that was never part of the business is different. Gain on land held onl
 
 > **Example:** Bear Co. sells a warehouse in State C that it used for ten years to store its inventory, for a \$600,000 gain. Because the warehouse was used in Bear's business, the gain is business income: it is added to Bear's other business income and apportioned among all the states where Bear files. Had Bear held the building only as a rental investment unrelated to its business, the gain would be nonbusiness income allocated entirely to State C.
 
+Suppose that the states' formulas give 50% of Bear's business income to State A, 25% to State B, and 25% to State C:
+
+```drawing
+# The building's use decides which states tax the gain
+text: Two bars of Bear's $600,000 gain. If the business used the warehouse, the gain is shared: $300,000 to State A, $150,000 to State B, and $150,000 to State C. If Bear only rented the building out as an investment, all $600,000 goes to State C, where it stands.
+slide: reg/14.3/tests/4
+stack max=600000 Used in the business: apportioned
+- gray 300000 $300,000 ;; State A
+- gray 150000 $150,000 ;; State B
+- green 150000 $150,000 ;; State C
+stack max=600000 Only an investment: allocated
+- green 600000 $600,000 ;; State C, where the building is
+```
+
+A sale of a whole business can pass the functional test too. Jim Beam, the whiskey company, owned a business that made cocktail mixes, tomato juice, and margarita salt, and in 1987 it sold that business at a gain. It told California that the gain was nonbusiness income and belonged to Kentucky alone, the home state of the subsidiary that held the shares. In 2005, a [California appeals court](https://cases.justia.com/california/court-of-appeal/a107209.pdf) disagreed. The mixer company had been an integral part of Jim Beam's business, so the gain was business income, and California could tax its share.
+
 <MultipleChoice id="MCQ-REG-00869">
 
 Kodiak Inc. is commercially domiciled in State A and also does business in State B, which follows UDITPA. For the current year, Kodiak has \$2,000,000 of business income from its operations and \$100,000 of nonbusiness dividends. It also sells a manufacturing plant in State B that it had used in its business for 12 years, for a \$500,000 gain. Kodiak's State B apportionment percentage is 30%. What is Kodiak's State B taxable income?
@@ -241,6 +270,19 @@ Assigning sales of goods to the state of delivery leaves a gap when the seller i
 
 > **Example:** Polar Co. ships all of its products from its only factory, in State A. Of its \$10,000,000 of sales, \$3,000,000 are delivered to customers in State A, \$5,000,000 to customers in State B, where Polar has a sales office and files returns, and \$2,000,000 to customers in State C, where Polar's only activity is soliciting orders. P.L. 86-272 protects Polar in State C, so if State A has a throwback rule, those sales are thrown back to State A. Its State A sales factor is (\$3,000,000 + \$2,000,000) ÷ \$10,000,000 = 50%, instead of 30%.
 
+```drawing
+# State C's sales move to State A, and the total stays the same
+text: Two bars of Polar's $10,000,000 of sales. By delivery, State A has $3,000,000, or 30%, State C $2,000,000, and State B $5,000,000. With State A's throwback rule, State A has $5,000,000, or 50%, since State C's sales count there, and State B still has $5,000,000.
+slide: reg/14.4/back/2
+stack max=10000000 Where the goods arrive
+- green 3000000 $3,000,000 ;; State A: 30%
+- (hatch) 2000000 $2,000,000 ;; State C: not taxable
+- gray 5000000 $5,000,000 ;; State B
+stack max=10000000 With State A's throwback rule
+- green 5000000 $5,000,000 ;; State A: 50%
+- gray 5000000 $5,000,000 ;; State B
+```
+
 <MultipleChoice id="MCQ-REG-00871">
 
 Bear Co. manufactures equipment at its only factory, in State M, and ships all of its products from there. State M follows UDITPA, including its throwback rule, and apportions business income with an equally weighted three-factor formula. Bear's State M property factor is 60%, and its payroll factor is 70%. Its sales for the current year are:
@@ -309,6 +351,19 @@ Under cost of performance, receipts from an activity performed in more than one 
 ### Weighted and single sales factor formulas {/* #weighted-and-single-sales-factor-formulas */}
 
 Most states have moved away from equal weighting. Some **double-weight the sales factor** (counting it twice and dividing by four), and many now use a **single sales factor**, which apportions income using only the sales ratio. A sales-heavy formula shifts tax toward the states where a company's customers are and away from the states where its factories and employees are, which is why states use it to attract in-state investment.
+
+The single sales factor was once the exception. Moorman, which made animal feed in Illinois, sold about 20% of its goods in Iowa, and Iowa's formula counted only sales. According to a dissent in the case, 44 of the 45 other states with a corporate income tax used three factors. Moorman argued that Iowa's formula was unconstitutional, and in 1978 the [Supreme Court](https://www.law.cornell.edu/supremecourt/text/437/267) ruled for Iowa. Now most states do what Iowa did. For 2026, the [Tax Foundation](https://taxfoundation.org/tax-basics/apportionment/), a private research group, sorts the states by their main formula this way:
+
+```drawing
+# In 2026, most states count sales alone
+text: States by their main apportionment formula for 2026. Thirty-seven use sales alone, six use three equal factors, and two give sales half of the weight.
+slide: reg/14.4/why/3
+columns h=300
+- green Sales alone | 37
+- gray Three equal // factors | 6
+- gray Sales are half // of the formula | 2
+small The District of Columbia uses sales alone, too
+```
 
 <MultipleChoice id="MCQ-REG-00874">
 
@@ -421,6 +476,25 @@ Some states require **combined reporting** for a group of related corporations e
 Other states use **separate entity reporting**, in which each corporation files on its own. The method chosen can change a group's total state tax considerably.
 
 > **Example:** Panda Industries owns two subsidiaries: Panda Manufacturing, in California, and Panda Sales, in Nevada, which has no corporate income tax. All of Panda Manufacturing's products are sold through Panda Sales. California requires combined reporting for unitary businesses, and the two subsidiaries form one. California therefore **combines** their income before apportioning it, so the group cannot shelter profit in Nevada by routing every sale through the Nevada subsidiary.
+
+Suppose that Panda Manufacturing's own books show \$300,000 of income and Panda Sales' show \$1,700,000. On separate returns, California would start from the \$300,000. With combined reporting, it starts from the group's \$2,000,000 and takes its share of that:
+
+```drawing
+# California starts from the income of both
+text: Two buildings. Panda Manufacturing, in California, has $300,000 of income and sells everything it makes to Panda Sales, in Nevada, which has $1,700,000. Combined reporting adds the two, and California apportions the $2,000,000.
+slide: reg/14.4/extra
+svg h=440
+<g><picture name="factory" x="190" y="270" width="270" height="250" /><text x="190" y="336" text-anchor="middle">Panda Manufacturing</text><text class="ax" x="190" y="388" text-anchor="middle">California: $300,000</text></g>
+<road y="160" from="350" to="630" />
+<g><picture name="office" x="770" y="270" width="230" height="250" /><text x="770" y="336" text-anchor="middle">Panda Sales</text><text class="ax" x="770" y="388" text-anchor="middle">Nevada: $1,700,000</text></g>
+<g><text x="1060" y="150" font-weight="500">$2,000,000 combined</text><text class="ax" x="1060" y="206">California apportions this</text></g>
+[phone]
+svg h=520
+<g><picture name="factory" x="180" y="210" width="230" height="210" /><text x="180" y="270" text-anchor="middle">Manufacturing</text><text class="ax" x="180" y="318" text-anchor="middle">California: $300,000</text></g>
+<road y="120" from="310" to="500" />
+<g><picture name="office" x="620" y="210" width="190" height="210" /><text x="620" y="270" text-anchor="middle">Sales</text><text class="ax" x="620" y="318" text-anchor="middle">Nevada: $1,700,000</text></g>
+<g><text x="0" y="420" font-weight="500">$2,000,000 combined</text><text class="ax" x="0" y="472">California apportions this</text></g>
+```
 
 <MultipleChoice id="MCQ-REG-00877">
 

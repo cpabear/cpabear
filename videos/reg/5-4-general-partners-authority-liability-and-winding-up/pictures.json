@@ -1,0 +1,6 @@
+{
+  "dana": {"shape": "square", "heads": [[0.55, 0.03]], "bears": ["panda"], "shows": "A giant panda in a green apron stands and holds a small wooden tray of brown coffee beans in both paws, with one open sack of coffee beans on the ground beside it."},
+  "eli": {"shape": "square", "heads": [[0.34, 0.02]], "bears": ["brown"], "shows": "A brown bear in a charcoal apron and a green cap pushes a small silver hand truck with two full sacks of coffee beans on it. No words on the sacks."},
+  "fay": {"shape": "square", "heads": [[0.6, 0.02]], "bears": ["polar"], "shows": "A polar bear in a light gray apron and a green scarf stands behind a small wooden table and fills a plain green coffee bag with a silver scoop, with two more plain green bags on the table."},
+  "pipeline": {"shape": "square", "shows": "A thick silver oil pipeline runs across a tile of grass on low charcoal supports, with one big round green valve wheel in the middle and a small gray pump house at one end. No logos."}
+}

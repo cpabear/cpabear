@@ -3,181 +3,318 @@ number: 7.4
 title: Loss and // gain contingencies
 subtitle: Accrue it, disclose it, or leave it out
 bear: scale
-question: MCQ-FAR-01201
+voice: Rob
+spoken: shine
 ---
 
-## Somebody sues (hook)
+## Nobody knows how it will end (hook)
 
 ```screen
-# A lawsuit at Cub Entertainment
-[left 54]
-doc Lawsuit against Cub ;; Filed in December, Year 1
-- The accident | November, Year 1
-- @claim The guest wants | $2,000,000
-- @law Chance of losing | Probable
-- @range Likely loss | $150,000 to $450,000
-- @trial The trial | Year 3
+# A lawsuit can __@ti1 cost a lot, or nothing__
+[left 38]
+image courthouse 1:1 w=480
 [right]
-text @ask Liability at December 31:
-big @ans! $150,000
+big @co A __@co2* contingency__
+list plain
+- @h1 Something __@h1b has already happened__
+- @h2 What it costs __@h2b depends on what comes next__
+text @h3 Does it go __@h3b on the books now__?
+--- @mm
+# At the end of 2021, 3M __@ti2 had recorded nothing__
+logo 3m
+[left 38]
+image ear-plugs 1:1 w=460
+[right]
+big @m1 Claims that its earplugs __@m1b were defective__
+list plain
+- @m4 __@m4b About 240,000 claims__ on a list // at the court
+- @m5 Some trials __@m5b already lost__
+text @m6 On the balance sheet: __@m6b* nothing__
+--- @mq
+# 3M said why __@mq2 in its notes__
+logo 3m
+[left 38]
+image filing-pile 1:1 w=480
+[right]
+text @m2 "No liability has been recorded for these // matters because the Company believes // that any such liability is __@m3=line not probable__ // __@m3b=line and reasonably estimable__ at this time."
+small From 3M's Form 10-K for 2021
+--- @ch
+# Then it recorded __@ti3 billions__
+logo 3m
+columns h=390 $
+- @c1 End of // 2021 | 0
+- @c2 2nd quarter // of 2022 | 1.2
+- @c3 3rd quarter // of 2023 | ((@c3b 4.2))
+text @c4 August 2023: 3M settles for __@c4b $6 billion__
+small Charges in billions, from 3M's Form 10-K for 2023
 ```
 
-A guest gets hurt on a ride at one of Cub Entertainment's parks, [claim] and sues Cub for $2,000,000. [law] Cub's lawyer says that a loss is probable, [range] and that it'll be somewhere between $150,000 and $450,000. [trial] But the trial isn't until Year 3. So nobody knows. [ask] It's December 31, Year 1. What does Cub put on its balance sheet? Not $2,000,000. Not zero, and not the middle of the range. [ans] $150,000. [title] In this video, you'll learn the two tests behind that number, when a note is enough, and why good news has to wait when bad news doesn't.
+When somebody sues a company, it may [ti1] cost a lot, or nothing at all. Nobody knows yet. [co] That's called a [co2] contingency. [h1] Something has [h1b] already happened, [h2] and what it costs [h2b] depends on what comes next. [h3] So does it go [h3b] on the books now? [mm] Look at 3M. It had sold earplugs to the military, [m1] and it faced claims that they [m1b] were defective. At the end of 2021, there were [m4] [m4b] about 240,000 claims on a list at the court, [m5] and 3M had [m5b] already lost some trials. [m6] And how much [ti2] had it recorded on its balance sheet for them? [m6b] Nothing. [mq] [mq2] In its notes, [m2] it said that a liability was [m3] "not probable [m3b] and reasonably estimable at this time." [ch] [c1] That was 2021. [c2] In 2022, it recorded a charge of [ti3] $1.2 billion. [c3] And in 2023, it recorded another [c3b] $4.2 billion, [c4] because it settled for [c4b] $6 billion, to be paid over several years. [title] In this video, we'll see [what] what a contingency is, [tests] the two tests that decide, and [range] which number to record. Then we'll look at [after] news that comes after year-end, [claims] claims that nobody has made yet, [insurance] insurance, and [cleanup] a cleanup that several companies share. At the end, we'll see [gains] why good news has to wait.
 
-## What makes it a contingency (what)
+## What counts as a contingency (what)
 
 ```screen
-# It has happened, but nobody knows how it ends
-timeline 0..10 pad=170
-- @cond 1 November ;; The accident
-- 3 December 31
-- @ver 9 Year 3 ;; The verdict
-- @unk span green 1..9 The outcome is uncertain
-list
-- (v@a1) @q1 The lawsuit over the ride
-- (x@a2) @q2 December's electric bill ;; @a2 An accrued liability, with an estimate in it
-- (x@a3) @q3 A recession that might come next year ;; @a3 A risk of being in business
+# A guest __@ti1 gets hurt__ at Cub Entertainment
+[left 40]
+image hurt-guest 1:1 w=520
+[right]
+big @a1 November, Year 1: __@a1b an accident on a ride__
+list plain
+- @a2 The guest sues for __@a2b $2,000,000__
+- @a3 The trial is in __@a3b Year 3__
+--- @tw
+# It has two parts: __@ti2 the past and the future__
+timeline 0..10
+- @p1 1 w=400 November, Year 1 ;; __@p1b* The accident__
+- @p2 9 w=400 Year 3 ;; __@p2b* The verdict__
+- @p3 span green 1..9 __@p3b Nobody knows how it ends__
+--- @nt
+# These two are __@ti3=yellow not contingencies__
+buckets h=210
+- @n1 ![bills] December's electric bill
+  - @n1a Cub Entertainment __@n1b already owes it__
+  - @n1c An ordinary __@n1d accrued liability__
+- @n2 ![rainy-park] A bad season next year
+  - @n2a __@n2b=yellow Nothing has happened__ yet
+  - @n2c __@n2d Not recorded, and not disclosed__
 ```
 
-First, what counts as a contingency? Two things have to be true. [cond] Something has already happened by the balance sheet date. Here, it's the accident. [unk] And the outcome is still uncertain, [ver] until some future event settles it. Here, that's the verdict. So the lawsuit [q1] is a contingency. [a1] Now, what about December's electric bill? [q2] It hasn't come yet, so Cub has to estimate it. [a2] That's not a contingency. Cub used the power, so it owes the money. That's an ordinary accrued liability, with an estimate in it. [q3] And what if there's a recession next year, and people stop going to parks? [a3] That's not one either. Nothing has happened yet. It's just a risk of being in business, so Cub doesn't accrue it, and doesn't disclose it as a contingency.
+Cub Entertainment runs amusement parks. [a1] In November of Year 1, there's [a1b] an accident on a ride, and a guest [ti1] gets hurt. [a2] The guest sues for [a2b] $2,000,000, [a3] and the trial is in [a3b] Year 3. [tw] That's a contingency, because it has [ti2] both parts. [p1] The event is in the past: [p1b] the accident. [p3] The result is [p3b] uncertain, [p2] until something else happens: [p2b] the verdict. [nt] Now here are two that [ti3] aren't. [n1] The December electric bill hasn't come yet, so Cub has to estimate it. [n1a] But it used the power, so it [n1b] already owes the money. [n1c] That's an ordinary [n1d] accrued liability. [n2] And next year's season may be a bad one. [n2a] But [n2b] nothing has happened yet. That's a risk of being in business, [n2c] so Cub [n2d] doesn't record it, and doesn't disclose it.
 
-## Two tests (grid)
+## Two tests for a loss (tests)
 
 ```screen
-# Accrue a loss only when both tests are met
+# First, __@ti1 how likely is the loss__?
+table The word | What it means
+- @w1 __@w1b* Probable__ | It is likely to happen
+- @w2 __@w2b* Reasonably possible__ | More than slight, and less than likely
+- @w3 __@w3b* Remote__ | Only a slight chance
+text @w4 The standard gives __@w5=yellow no percentage__
+--- @gr
+# Second, __@ti2 can you estimate it__?
 svg h=590
-<rect data-at="c1" data-fx="fade" x="446" y="76" width="608" height="163" rx="8" fill="var(--tint)" />
-<g data-at="start+0.5" data-fx="fade">
-<text x="750" y="44" text-anchor="middle" font-weight="500">Can be estimated</text><text x="1370" y="44" text-anchor="middle" font-weight="500">Cannot be estimated</text>
-<path class="gr" d="M0 70H1680M0 245H1680M0 420H1680M440 0V560M1060 0V420" fill="none" /></g>
-<text data-at="prob" x="0" y="150" font-weight="500">Probable</text>
-<text data-at="prob" class="ax" x="0" y="198">Likely to occur</text>
-<text data-at="reas" x="0" y="325" font-weight="500">Reasonably possible</text>
-<text data-at="reas" class="ax" x="0" y="373">In between</text>
-<text data-at="remote" x="0" y="500" font-weight="500">Remote</text>
-<text data-at="remote" class="ax" x="0" y="548">Only a slight chance</text>
-<text data-at="c1" x="750" y="150" text-anchor="middle" font-weight="500">Accrue it</text>
-<text data-at="c1" x="750" y="198" text-anchor="middle">Debit a loss, credit a liability</text>
-<text data-at="c2" x="1370" y="150" text-anchor="middle" font-weight="500">Disclose it</text>
-<text data-at="c2" x="1370" y="198" text-anchor="middle">Say there is no estimate</text>
-<text data-at="c3" x="750" y="325" text-anchor="middle" font-weight="500">Disclose it</text>
-<text data-at="c3" x="750" y="373" text-anchor="middle">Give the amount or the range</text>
-<text data-at="c3" x="1370" y="325" text-anchor="middle" font-weight="500">Disclose it</text>
-<text data-at="c3" x="1370" y="373" text-anchor="middle">Say there is no estimate</text>
-<text data-at="c5" x="1060" y="500" text-anchor="middle" font-weight="500">Usually nothing</text>
-<text data-at="c6" x="1060" y="548" text-anchor="middle">Except a guarantee of someone else's debt</text>
+<rect data-at="c1" data-fx="fade" x="406" y="76" width="588" height="163" rx="8" fill="var(--tint)" />
+<g data-at="gr" data-fx="fade">
+<text x="700" y="44" text-anchor="middle" font-weight="500">Can be estimated</text><text x="1290" y="44" text-anchor="middle" font-weight="500">Cannot be estimated</text>
+<path class="gr" d="M0 70H1580M0 245H1580M0 420H1580M400 0V560M1000 0V420" fill="none" />
+<text x="0" y="166" font-weight="500">Probable</text>
+<text x="0" y="341" font-weight="500">Reasonably possible</text>
+<text x="0" y="516" font-weight="500">Remote</text></g>
+<text data-at="c1" hl="c1b" x="700" y="150" text-anchor="middle" font-weight="500">Accrue it</text>
+<text data-at="c1c" x="700" y="198" text-anchor="middle">Debit a loss, credit a liability</text>
+<text data-at="c2" hl="c2b" x="1290" y="150" text-anchor="middle" font-weight="500">Disclose it</text>
+<text data-at="c2c" x="1290" y="198" text-anchor="middle">Say there is no estimate</text>
+<text data-at="c3" hl="c3b" x="700" y="325" text-anchor="middle" font-weight="500">Disclose it</text>
+<text data-at="c3c" x="700" y="373" text-anchor="middle">Give the amount or the range</text>
+<text data-at="c3" x="1290" y="325" text-anchor="middle" font-weight="500">Disclose it</text>
+<text data-at="c3c" x="1290" y="373" text-anchor="middle">Say there is no estimate</text>
+<text data-at="c5" hl="c5b" x="990" y="500" text-anchor="middle" font-weight="500">Usually nothing</text>
+<text data-at="c6" x="990" y="548" text-anchor="middle">Except a guarantee of someone else's debt</text>
 ```
 
-Now take a loss, and ask two questions. How likely is it? And can you estimate it? [prob] Probable means it's likely to happen. The standard doesn't give a percentage, so don't go looking for 50%. [remote] Remote is the other end. There's only a slight chance. [reas] And reasonably possible is everything in between. [c1] If a loss is probable, and you can estimate it, accrue it. Debit a loss, and credit a liability. That's the only box here where a loss gets recorded. [c2] If it's probable, but you can't estimate it, disclose it, and say that no estimate can be made. [c3] If it's only reasonably possible, disclose it too, with the amount or the range, and don't record anything. [c5] And if it's remote, you usually do nothing at all. [c6] There's one exception, a guarantee of somebody else's debt. That's always disclosed, and it's in the next video.
+So how do you decide? Ask two questions. The first is [ti1] how likely the loss is, and there are three words for it. [w1] [w1b] Probable means that it's likely to happen. [w3] [w3b] Remote is the other end, only a slight chance. [w2] And [w2b] reasonably possible is everything in between. [w4] The standard gives [w5] no percentage, so don't look for 50%. [gr] The second question is whether [ti2] you can estimate the loss. [c1] If it's probable, and you can estimate it, [c1b] accrue it. [c1c] Debit a loss, and credit a liability. It's the only box where you record anything. [c2] If it's probable, but there's no way to estimate it, [c2b] disclose it, [c2c] and say so. [c3] If it's reasonably possible, [c3b] disclose it, [c3c] with an amount or a range if you have one. [c5] And if it's remote, you usually do [c5b] nothing. [c6] There's one exception, a guarantee of somebody else's debt, and that's in the next video.
 
-## Which number? (range)
+## Which number to record (range)
 
 ```screen
-# With no best estimate, take the low end
+# The lawyer __@ti1 gives a range__
+[left 38]
+image lawyer 1:1 w=480 | @lw Lawyer
+[right]
+big @lw A loss is __@lw2* probable__
+list plain
+- @l1 The least: __@l1b $150,000__
+- @l2 The most: __@l2b $450,000__
+- @l3 No amount is __@l3b a better estimate__
+--- @rg
+# With no best estimate, __@ti2* record the low end__
 timeline 100..500 pad=60
-- @low 150 ==@low $150,000== ;; Accrue this
-- @mid 300 $300,000 ;; Not the middle
-- 450 $450,000
-- @more span gray 150..450 Disclose: up to $300,000 more
+- @lo 150 w=360 $150,000 ;; __@lo2* Record this__
+- @mi 300 w=360 $300,000 ;; __@mi2=yellow Not the middle__
+- @hi 450 w=360 $450,000
+- @mo span gray 150..450 Disclose: __@mo2 up to $300,000 more__
+--- @jj
+# The rest goes __@ti3 in the notes__
 journal December 31, Year 1
-- @dr Dr Litigation loss | 150,000
-- @cr Cr Litigation liability | 150,000
---- @what
-# Listen for a best estimate
-table fit What the lawyer says | Accrue | Disclose
-- @l1 $150,000 to $450,000, // and no number is better | $150,000 | Up to $300,000 more
-- @l2 $150,000 to $450,000, // and $250,000 is most likely | @l2b $250,000 | @l2c Up to $200,000 more
-- @l3 It is too early to say | @l3b $0 | @l3b The case, and why // there is no number
+- @j1 Dr __@j1b Litigation loss__ | 150,000
+- @j2 Cr __@j2b Litigation liability__ | 150,000
+text @j3 The guest's $2,000,000 is __@j4=yellow* not an estimate__
+--- @be
+# Listen for __@ti4* a best estimate__
+table What the lawyer says | Record | Disclose
+- @b1 $150,000 to $450,000 | $150,000 | Up to $300,000 more
+- @b2 The same, and __@b2b $250,000 // is the most likely__ | ((@b2c $250,000)) | __@b2d Up to $200,000 more__
+- @b3 Probable, and // __@b3b too early to estimate__ | ((@b3c=black $0)) | __@b3d The case, and that // there is no estimate__
+--- @ms
+# Microsoft __@ti5 uses both places__
+logo microsoft
+stack max=953 June 30, 2026
+- @k1 green 553 __@k1b $553 million__ ;; On the books
+- @k2 (hatch) 400 __@k2b About $400 million__ ;; In the notes
+text @k3 "...approximately $400 million in aggregate // __@k3b=line beyond recorded amounts__ are __@k4=line reasonably possible__."
+small From Microsoft's Form 10-K for fiscal 2026
 ```
 
-Cub's loss is probable, and it can be estimated, but the estimate is a range. So which number goes in the entry? If one amount is a better estimate than the others, use that one. Here, the lawyer can't pick one. [low] So accrue the low end, $150,000. [mid] Not the middle. $300,000 looks reasonable, but nobody said it was likely, so leave it alone. [more] The rest goes in the notes. The loss could be up to $300,000 more. [dr] Debit litigation loss, $150,000, [cr] and credit litigation liability. And the $2,000,000? That's what the guest is asking for. It isn't an estimate of anything. [what] So listen to what the lawyer says. [l1] No best number, so accrue the low end. [l2] But suppose the lawyer says that $250,000 is the most likely. [l2b] Then accrue $250,000, [l2c] and disclose up to $200,000 more. [l3] And suppose the lawyer says that Cub will probably lose, but it's too early to say how much. [l3b] Now there's nothing to record. It all goes in the notes.
+Back to Cub. [lw] Its lawyer says that a loss is [lw2] probable, and [ti1] gives a range. [l1] It could be as little as [l1b] $150,000, [l2] or as much as [l2b] $450,000, [l3] and no amount in there is [l3b] a better estimate than another. So which one do you record? [rg] [lo] The [ti2] low end, which is [lo2] $150,000. [mi] It's [mi2] not the middle, because nobody said that $300,000 is likely. [hi] [mo] The rest gets disclosed: the loss could be [mo2] up to $300,000 more. [jj] So [j1] debit [j1b] litigation loss, [j2] and credit [j2b] litigation liability, for $150,000. [ti3] The notes have the rest. [j3] And the $2,000,000? That's only what the guest wants. It's [j4] not an estimate. [be] So listen to what the lawyer says. [b1] With no best amount, take the low end. [b2] But if [b2b] $250,000 is the most likely, that's [ti4] a best estimate, so [b2c] record that, [b2d] and disclose up to $200,000 more. [b3] And if it's [b3b] too early to estimate anything, [b3c] record nothing, [b3d] and disclose the case. [ms] Microsoft [ti5] does both at once. [k1] At the end of June 2026, it had [k1b] $553 million on its books for legal matters. [k2] And in the notes, it said that about [k2b] $400 million more, [k3] [k3b] beyond that, was [k4] reasonably possible.
 
 ## News after year-end (after)
 
 ```screen
-# What counts is when it happened
-timeline 0..9 pad=150
-- @acc 1 November ;; The accident
-- 2.6 Dec 31 ;; Year-end
-- @set 4.8 Feb 10 ;; Case settled: // $220,000
-- @iss 6.4 March 1 ;; Statements // issued
-- @late 8.4 August ;; Case settled: // $220,000
-- @win span green 2.6..6.4 Use what you learn
-list
-- @r1 Settled in February: accrue **$220,000 in Year 1**
-- @r2 Settled in August: the extra **$70,000 is a Year 2 loss**
-- @r3 A new accident in January: **nothing accrued in Year 1** ;; @r3b Disclose it if leaving it out would mislead
-```
-
-The books don't close on December 31. It can be weeks before the statements are issued, and news keeps coming in. [acc] The accident was in November, before year-end. [win] So until the statements are issued, Cub uses anything it learns about it. [set] Say the case settles on February 10 for $220,000. [r1] That's the best evidence there is, so Cub accrues $220,000 in Year 1, and not $150,000. [iss] Once the statements are out, that window is closed. [late] If the case settles in August instead, [r2] Year 1 stays the way it is, and the extra $70,000 is a loss in Year 2, as a change in estimate. [r3] And what if there's another accident, in January? It happened after year-end, so none of it belongs in Year 1's numbers. [r3b] Cub discloses it only if leaving it out would be misleading. So don't look at when the lawsuit was filed, or when the letter came. Look at when the event happened.
-
-## Money coming in (gains)
-
-```screen
-# Insurance does not shrink the liability
-text @pol The policy pays everything above **$50,000**
-[left 50]
-table @two fit Balance sheet | Year 1
-- @rec Insurance receivable | $100,000
-- @lia Litigation liability | $150,000
+# The books stay open __@ti1* until the statements are issued__
+timeline 0..9
+- @t1 1 w=300 November ;; __@t1b The accident__
+- @t2 2.6 ^ w=300 __@t2b December 31__ ;; Year-end
+- @t3 4.6 w=320 February 10 ;; __@t3b Settled: $220,000__
+- @t4 6.4 ^ w=320 March 1 ;; __@t4b Issued__
+- @t6 span green 2.6..6.4 __@t6b Use what you learn__
+--- @tb
+# Settled early, or __@ti2* settled late__
+table The case is settled for $220,000 | Year 1 | Year 2
+- @r1 __@r1b In February__, before they are issued | ((@r1c $220,000)) | $0
+- @r2 __@r2b In August__, after they are issued | $150,000 | ((@r2c $70,000))
+text @r4 The $70,000 is __@r4b a change in estimate__, not an error
+--- @r3
+# What about __@r3b a new accident in January__?
+[left 38]
+image coaster 1:1 w=500
 [right]
-table fit Income statement | Year 1
-- @loss Litigation loss | $150,000
-- @cov Insurance recovery | (100,000)
-- @net (double) Net loss | $50,000
-[full]
-text @when Record the recovery when it is **probable**, but never more than the loss
---- @gain
-# A gain waits until it is realized
-timeline 0..11 pad=120
-- @g1 1 December, Year 1 ;; Cub will // probably win
-- @g2 4.5 Year 2 ;; A jury agrees, and the // other side appeals
-- @g3 8 Year 3 ;; The judgment // is final
-- @note span gray 1..8 In the notes, at most
-- @g3 span green 8..11 Record $300,000
-note @why Losses early, gains late ;; Recorded too early, a gain may be income that never comes.
+big @r5 It happened __@r5b after year-end__
+list plain
+- @r3a Year 1 records __@r3c=yellow* nothing__
+- @r6 Disclose it only if leaving it out // __@r6b would mislead people__
 ```
 
-What if Cub has insurance? [pol] Say the policy covers everything above a $50,000 deductible, and the insurer has accepted the claim. It's tempting to show a liability of just $50,000. Don't. [two] The insurer owes Cub, and Cub owes the guest. Those are two different parties, so they stay in two places. [rec] There's an asset of $100,000, [lia] and a liability of $150,000. The income statement is where they can meet. [loss] The loss is $150,000, [cov] less the $100,000 of insurance, [net] so Cub is out $50,000. [when] Record the insurance when it's probable, but never for more than the loss that's on the books. Anything above that would be a gain. [gain] And gains have a rule of their own. Cub is also suing the company that built one of its rides, for $300,000. [g1] The lawyer says that Cub will probably win. If that were a loss, Cub would accrue it. But it's a gain, [note] so all Cub can do is mention it in the notes, with care. [g2] Say a jury agrees with Cub, and the other side appeals. Still nothing. [g3] The gain is recorded when it's realized. That's when the judgment is final, or there's a settlement. [why] It isn't fair, but it's careful. Record a gain too early, and you might report income that never comes.
+Year 1 ends, but the statements don't go out right away. [t2] After [t2b] December 31, [t4] Cub works on them until March 1, when they're [t4b] issued. [t6] Until then, it [t6b] uses anything it learns [t1] about [t1b] the accident, [ti1] because that happened before year-end. [t3] So say that the case [t3b] settles on February 10, for $220,000. [tb] [r1] Settling [r1b] in February gives you the best estimate there is, so Year 1 gets [r1c] the whole $220,000. [r2] But if it settles [r2b] in August, the statements are already out. [ti2] That's too late for Year 1, so it stays at $150,000, and the [r2c] $70,000 of extra loss goes in Year 2. [r4] It's [r4b] a change in estimate, and not an error. [r3] And what about [r3b] a new accident, in January? [r5] That happened [r5b] after year-end, [r3a] so Year 1 records [r3c] nothing. [r6] Cub discloses it only if leaving it out [r6b] would mislead people. So don't look at when the claim came in. Look at when the event happened.
 
-## Sort Cub's letters (recap)
-
-```screen
-# Five letters on Cub's desk
-table What the lawyer writes | What Cub does
-- @p1 Probable: $150,000 to $450,000 | @r1! **Accrue $150,000**, disclose the rest
-- @p2 Reasonably possible: $60,000 | @r2! **Disclose** it, with the amount
-- @p3 Remote: $900,000 | @r3! **Nothing**
-- @p4 Probable that Cub wins $300,000 | @r4! **Disclose** it at most
-- @p5 A ride might break down next year | @r5! **Nothing**
-```
-
-Let's see if you can do it. Cub has five letters from its lawyer. Say what you'd do with each one before I do. [p1] A loss is probable, between $150,000 and $450,000, and there's no best estimate. [pause 1.5] [r1] Accrue the low end, and disclose the rest. [p2] A loss of $60,000 is reasonably possible. [pause 1.5] [r2] Disclose it, and record nothing. [p3] A claim for $900,000, and the chance of losing is remote. [pause 1.5] [r3] Nothing. A big number doesn't change that. [p4] Cub is suing somebody else, and it'll probably win $300,000. [pause 1.5] [r4] It can disclose that, carefully. It can't record it. [p5] And a ride might break down next year. [pause 1.5] [r5] Nothing. It hasn't happened.
-
-## Your turn (question)
-
-Now you try one from the book. Bear Co. has four lawsuits, and the question tells you what its lawyer thinks of each one. Put every suit through the two tests, and find the one that passes both. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
+## A claim nobody has made (claims)
 
 ```screen
-# Bear accrues $80,000 on the first suit
-[left 52]
-table fit Suit | Probable? | Estimate? | Accrue
-- @a First | @a1 Yes | @a2 Yes | @ok **$80,000**
-- @b Second | @b1 No | Yes | 0
-- @c Third | Yes | @c1 No | 0
-- @d Fourth | @d1 No | | 0
+# __@ti1 A guest is hurt__, and has not complained
+[left 40]
+image water-slide 1:1 w=500
 [right]
-answers
-- @ok A loss is probable, with a range...
-- @x1 A loss is reasonably possible... ;; Disclose it, with the $120,000
-- @x2 A loss is probable, but no amount... ;; Disclose it, with no estimate
-- @x3 A loss is remote... ;; Usually nothing
+big @u1 An __@u1b* unasserted claim__
+list plain
+- @u2 Cub Entertainment __@u2b knows about it__
+- @u3 The guest __@u3b has said nothing__
+--- @st
+# Ask one more question __@ti2 before the two tests__
+stairs
+- @s1 Is a claim // __@s1b* probable__? | @s2 No > __@s2b=yellow Nothing__ ;; __@s2c Not even a note__
+- @s3 Is a loss __@s3b probable__ // and __@s3c estimable__? | @s4 No > __@s4b Disclose it__ ;; Unless it is remote
+- @s5 (end) __@s5b* Accrue it__
 ```
 
-Take them one at a time. [a] For the first suit, [a1] a loss is probable. [a2] There's a range, and a range counts as an estimate. So it passes both tests. [ok] There's no best number in it, so Bear accrues the low end, $80,000, and discloses up to $120,000 more. [b] The second suit has a good estimate, [b1] but the loss is only reasonably possible. It fails the first test. [x1] So Bear discloses it, and records nothing. [c] In the third, the loss is probable, [c1] but nobody can put a number on it, so it fails the second test. [x2] Bear discloses that one, too, and says there's no estimate. [d] And the fourth [d1] is remote. [x3] The $2,000,000 is only what the plaintiff wants, so don't let the size of it worry you. Usually, Bear doesn't even disclose it.
+Sometimes nobody has sued yet. Say [ti1] a guest slips on a water slide, and gets hurt. [u2] Cub [u2b] knows about it, [u3] but the guest [u3b] hasn't said a word. [u1] That's called an [u1b] unasserted claim, [st] and there's [ti2] one more question to ask first. [s1] Is it [s1b] probable that the guest will make a claim? [s2] If it isn't, you do [s2b] nothing. There's [s2c] not even a note, and that's true even if the guest would win. [s3] But if a claim is probable, it's the usual two tests. Is a loss [s3b] probable, and can you [s3c] estimate it? [s4] If not, [s4b] disclose it, unless the loss is remote. [s5] And if both are true, [s5b] accrue it.
+
+## When insurance pays part of it (insurance)
+
+```screen
+# The insurance covers __@ti1 everything above $50,000__
+[left 40]
+image shield 1:1 w=480
+[right]
+big @i1 Loss recorded: __@i1b $150,000__
+list plain
+- @i2 The insurer pays: __@i2b $100,000__
+- @i3 Cub Entertainment pays: __@i3b $50,000__
+--- @bs
+# The balance sheet __@ti2* shows both sides in full__
+statement Cub Entertainment ;; December 31, Year 1
+- (label) Balance sheet
+- @e1 > __@e1b Insurance receivable__ | $100,000
+- @e2 > __@e2b Litigation liability__ | 150,000
+- @e3 (label) Income statement
+- @e3 > __@e3b Net loss from the accident__ | 50,000
+text @e4 The recovery: when it is __@e4b probable__, and __@e5* only up to the loss__
+```
+
+Now say that Cub has insurance, and it covers [ti1] everything above $50,000. [i1] The loss is [i1b] $150,000, [i2] so the insurer pays [i2b] $100,000, [i3] and Cub pays [i3b] the first $50,000. Is the liability $50,000, then? No. [bs] Cub is still the one who owes the guest, [e2] so [e2b] the liability stays at $150,000. [e1] And the insurance is [e1b] a receivable, an asset of its own. [ti2] The balance sheet shows both in full. [e3] Only the income statement may put them together, and show [e3b] a net loss of $50,000. [e4] You can record the recovery when it's [e4b] probable, but [e5] only up to the loss. Anything above that is a gain, and we'll get to those.
+
+## A cleanup that companies share (cleanup)
+
+```screen
+# Four companies sent waste __@ti1 to the same dump__
+[left 40]
+image dump-drums 1:1 w=520
+[right]
+big @d1 The cleanup costs __@d1b $1,000,000__
+list plain
+- @d2 The share of Cub Entertainment: __@d2b 20%__
+- @d3 Another company with 20%: __@d3b=yellow bankrupt__
+--- @sh
+# Cub Entertainment pays __@ti2* more than its own share__
+table The bankrupt company's __@sb $200,000__ | Share | Pays
+- @q1 Cub Entertainment | __@q2 20 of 80__ | ((@q3b $50,000))
+- @g3 The other two companies | 60 of 80 | $150,000
+--- @tt
+# __@ti5 Add it up__, and record $250,000
+bridge h=400 $
+- @g1 Its own share: // 20% of $1,000,000 | ((@g1b=black +200000))
+- @g2 Its part of the // bankrupt share | ((@g2b=black +50000))
+- @q4 (total) Recorded | ((@q5 250000))
+--- @cj
+# Record it once it is __@ti3 probable, and can be estimated__
+journal The cost of the cleanup
+- @y1 Dr __@y1b Environmental remediation expense__ | 250,000
+- @y2 Cr __@y2b Environmental remediation liability__ | 250,000
+```
+
+Here's one more loss that comes up a lot. Cub and three other companies sent waste [ti1] to the same dump, and by law, they all have to pay for the cleanup. [d1] It'll cost [d1b] $1,000,000. [d2] Cub's share is [d2b] 20%. [d3] But one of the others, with 20%, is [d3b] bankrupt, and it won't pay anything. [sh] So Cub has to pay [ti2] more than its own share. Somebody has to cover the bankrupt company's [sb] $200,000. [q1] The three that are left hold 80% together. Cub holds 20 of that, so it pays [q2] 20 out of 80, which is [q3b] $50,000. [g3] The other two pay the rest. [tt] Now [ti5] add it up. [g1] Cub's own share is [g1b] $200,000, [g2] and [g2b] $50,000 comes on top. [q4] So Cub records [q5] $250,000. [cj] [y1] Debit [y1b] an expense, [y2] and credit [y2b] a liability, when it's [ti3] probable and you can estimate it.
+
+## Good news has to wait (gains)
+
+```screen
+# Cub Entertainment sues, and __@ti1 it will probably win__
+[left 40]
+image ride-builder 1:1 w=500
+[right]
+big @v1 It wants __@v1b $300,000__ from // the company that built the ride
+list plain
+- @v2 A __@v2b* gain contingency__
+- @v3 Recorded now: __@v3b=yellow nothing__
+--- @gt
+# A gain waits until __@ti2* it is realized__
+timeline 0..10
+- @x1 1 w=400 December, Year 1 ;; __@x1b Probable__
+- @x2 4.8 w=420 Year 2 ;; __@x2b=yellow A jury agrees__, // and there is an appeal
+- @x3 8.5 w=360 Year 3 ;; __@x3b* The judgment is final__
+- @x4 span gray 1..8.5 A note, __@x4b at most__
+--- @ma
+# A jury told Apple __@ti3 to pay $634 million__
+logo apple
+[left 38]
+image jury 3:2 w=560
+[right]
+big @z1 November 2025: a verdict for // __@z1b Masimo__, in a patent case
+list plain
+- @z2 In its 2025 income statement: // __@z2b* no gain from it__
+- @z3 It records a gain when it is // "__@z3b=line realized or realizable__"
+small From Masimo's Form 10-K for 2025
+--- @lg
+# A loss goes back, and __@ti4* a gain does not__
+table Settled in February of Year 2 | Year 1 | Year 2
+- @f1 Cub Entertainment __@f1b pays__ $220,000 | ((@f1c $220,000)) | $0
+- @f2 Cub Entertainment __@f2b receives__ $300,000 | $0 | ((@f2c $300,000))
+```
+
+So what about a gain? Cub sues the company that built the ride. [v1] It wants [v1b] $300,000, and the lawyer says it'll [ti1] probably win. [v2] That's a [v2b] gain contingency, [v3] and Cub records [v3b] nothing. A loss goes on the books when it's probable and you can estimate it. [gt] But a gain waits until [ti2] it's realized. [x1] In Year 1, it's only [x1b] probable. [x2] In Year 2, [x2b] a jury agrees, but the other side appeals, so it's still not certain. [x4] All that time, there's a note [x4b] at most. [x3] In Year 3, the appeal is over, [x3b] the judgment is final, and that's when Cub records it. [ma] In November 2025, a jury told [ti3] Apple to pay $634 million to [z1] [z1b] Masimo, for infringing a patent. [z2] You [z2b] won't find it in Masimo's income statement for that year. [z3] Its notes say that a gain is recognized when it's [z3b] "realized or realizable." [lg] And one last difference. [f1] If Cub settles a case in February and [f1b] pays, the loss [f1c] goes back to Year 1. [f2] If it settles one in February and [f2b] gets paid, the gain [ti4] doesn't go back. It's [f2c] in Year 2.
+
+## The whole thing on one screen (recap)
+
+```screen
+# Losses early, __@ti1* gains late__
+recap
+- @o1 :circle-check: Probable and estimable | @o1b __@o1c* Accrue it__
+- @o2 :file-text: One of the two is missing | @o2b __@o2c* Disclose it__, unless remote
+- @o3 :move-horizontal: Only a range | @o3b Best estimate, or __@o3c* the low end__
+- @o4 :calendar: News about an old event | @o4b __@o4c* Use it__ until the issue date
+- @o5 :umbrella: Insurance | @o5b __@o5c* A receivable__ of its own
+- @o6 :trophy: A gain | @o6b __@o6c=yellow* Wait__ until it is realized
+```
+
+Here's the whole thing. [o1] If a loss is probable, and you can estimate it, [o1b] [o1c] accrue it. [o2] If one of those is missing, [o2b] you [o2c] disclose it, unless it's remote. [o3] If all you have is a range, record [o3b] the best estimate, or [o3c] the low end if there isn't one. [o4] If you get news about something that happened before year-end, [o4b] [o4c] use it, until the statements are issued. [o5] Insurance is [o5b] [o5c] a receivable of its own. It doesn't make the liability smaller. [o6] And a gain [o6b] [o6c] has to wait. So [ti1] losses go on early, and gains go on late.
 
 ## Where to go next (outro)
 
-So with a loss, ask how likely, and then ask how much. With a gain, wait. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at promises: the ones you usually don't record, and the ones you record even when you'll probably never pay. [date] See you there.
+When you see a lawsuit, don't start with what somebody is asking for. Start with what already happened, and how likely the loss is. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at promises: contracts to buy things, guarantees, warranties, and free gifts. [date] See you there.

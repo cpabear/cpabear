@@ -1,0 +1,17 @@
+{
+  "canoe-machine": {
+    "shape": "square",
+    "shows": "One large modern gray press machine with rounded edges and a green control box stands on a tile. A long curved canoe hull in pale wood comes halfway out of its open front, and one finished green canoe lies on two low wooden stands in front of it. The machine and the canoes fit whole inside the picture, with empty space around them. No bears, no words, no numbers, and no screen."
+  },
+  "two-columns": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green knitted vest sits at a wooden desk and fills in one very wide white sheet of paper with a green pencil. The sheet lies open toward us and has two tall columns of empty gray boxes, side by side, and nothing else on it. A charcoal calculator with blank keys lies beside it. Nothing is above or behind the panda's head. No words and no numbers."
+  },
+  "canoe-rental": {
+    "shape": "square",
+    "shows": "A short wooden dock on a small piece of blue lake, with three green canoes tied up side by side and a tiny white rental hut at the end of the dock. The hut's gray shutter is pulled down, and a gray chain hangs across the start of the dock. No bears, no sign, and no words."
+  }
+}

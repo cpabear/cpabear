@@ -1,221 +1,341 @@
 ---
 number: 10.1
 title: The five steps of revenue
-subtitle: With one contract
+subtitle: One phone contract, from the store to the statements
 bear: far
+voice: Rob
+spoken: shine
 strip: Contract | Obligations | Price | Allocate | Recognize
 links: Revenue Recognition: the chapter, practice questions, and simulations
-question: MCQ-FAR-00507
 ---
 
-## The free phone (hook)
+## How much, and when (hook)
 
 ```screen
-[left 46]
-image store 16:10 ;; A customer walks out of a phone store, happy, with a new phone
-note Free phone ;; @ad 2 years of service, $75 a month
+# Revenue comes from __@ti1 keeping promises__
+[left 38]
+image shopkeeper 1:1 w=480
 [right]
-big @customer Revenue on day one?
+big @h1 Two questions about a sale
 list plain
-- @opt1 ~~@none $0~~
-- @opt2 ~~@none+0.1 $75~~
-- @opt3 ~~@none+0.2 $1,800~~
-big @answer! [g:$720]
+- @h2 __@h2b How much__ is the revenue?
+- @h3 And __@h3b when__ do you record it?
+text @h4 __@h5* Five steps__ answer both
+--- @vz
+# Verizon has __@ti2 a line for each kind__
+logo verizon
+stack max=138.2 Its revenue for 2025: $138.2 billion
+- @v1 gray 112.7 __@v1b $112.7 billion__ ;; Service and other
+- @v2 green 25.5 __@v2b $25.5 billion__ ;; Equipment
+small Verizon's Form 10-K for 2025
+--- @one
+# But the customer signs __@ti3 one contract__
+logo verizon
+cards h=250
+- @ph ![phone-return] The phone's part of the price ;; Revenue __@phb when the customer gets it__
+- @sv ![service-tower] The service's part ;; Revenue __@svb as the months go by__
+small For a phone that comes with a fixed-term plan, from Verizon's Form 10-K for 2025
 ```
 
-Here's an ad you've probably seen. [ad] Free phone, when you sign up for two years of service at $75 a month. [customer] A customer signs up, and walks out of the store with the phone. How much revenue does the company record that day? [opt1] Nothing, because the phone was free? [opt2] $75, for the first month? [opt3] Or $1,800, for the whole deal? [none] It's none of those. [answer] It's $720. [title] In the next few minutes, you'll see where that number comes from, and you'll be able to do the same with other contracts on the exam.
+A company earns revenue by [ti1] keeping its promises to its customers. [h1] There are two questions about every sale. [h2] [h2b] How much is the revenue? [h3] And [h3b] when do you record it? [h4] [h5] Five steps answer both, and they're the same five in every industry. [vz] Take Verizon. It sells wireless service, and it sells phones. [v1] In 2025, service and other revenue came to [v1b] $112.7 billion. [v2] Equipment, such as phones, came to [v2b] $25.5 billion. So the income statement has [ti2] a line for each. [one] But when a phone comes with a fixed-term plan, the customer signs only [ti3] one contract, with one price. Verizon has to split it. [ph] The phone's part is revenue [phb] when the customer gets the phone. [sv] The service's part is revenue [svb] as the months go by. How does it know how much goes where? [title] In this video, we'll take one phone contract through [first second third fourth fifth] all five steps. Then we'll [entries] record it, and find it [lands] on the statements. And at the end, we'll [paid] change when the customer pays, and see what moves.
 
-## The model (model)
+## One idea, and five steps (idea)
 
 ```screen
-# ASC 606, Revenue from Contracts with Customers
-[left 46]
-image handover 4:3 ;; A clerk hands a phone across the counter, and the customer takes it
+# Revenue __@ti1 follows control__
+[left 38]
+image chair-shop 1:1 w=500
 [right]
-text @core Record revenue when the customer gets ==@control control== of what you promised, in the ==@amount amount== you expect to be entitled to in return.
---- @s1-2.5
-# Five steps, in order
-list numbers
-- @s1 Identify the contract ;; The deal with the customer
-- @s2 Identify the performance obligations ;; The separate promises
-- @s3 Determine the transaction price ;; What you expect to be entitled to
-- @s4 Allocate the price ;; A share for each promise
-- @s5 Recognize revenue ;; As you keep each promise
-small @seller Our example: Polar Co. and the free phone
+big @w ASC 606, the revenue standard
+list plain
+- @ctl __@ctl2* When__ the customer gets __@ctl3 control__
+- @amt In __@amt2* the amount__ you expect // __@amt3 to be entitled to__
+- @csh __@csh2=yellow Not__ when the cash comes in
+--- @road
+# Five steps, __@ti2 in order__
+svg h=560
+<trail y="238" stops="t1 150, t2 470, t3 790, t4 1110, t5 1430" />
+<g data-at="t1"><icon name="handshake" x="150" y="150" size="56" /><text class="sm" x="150" y="308" text-anchor="middle">Identify<tspan x="150" dy="42">the contract</tspan></text></g>
+<g data-at="t2"><icon name="list-checks" x="470" y="150" size="56" /><text class="sm" x="470" y="308" text-anchor="middle">Identify the<tspan x="470" dy="42">performance</tspan><tspan x="470" dy="42">obligations</tspan></text></g>
+<g data-at="t3"><icon name="tag" x="790" y="150" size="56" /><text class="sm" x="790" y="308" text-anchor="middle">Determine the<tspan x="790" dy="42">transaction</tspan><tspan x="790" dy="42">price</tspan></text></g>
+<g data-at="t4"><icon name="chart-pie" x="1110" y="150" size="56" /><text class="sm" x="1110" y="308" text-anchor="middle">Allocate<tspan x="1110" dy="42">the price</tspan></text></g>
+<g data-at="t5"><icon name="calendar-check" x="1430" y="150" size="56" /><text class="sm" x="1430" y="308" text-anchor="middle">Recognize<tspan x="1430" dy="42">revenue</tspan></text></g>
+<g data-at="how"><text x="630" y="520" text-anchor="middle" hl="how+0.4">How much</text></g>
+<g data-at="whn"><text x="1430" y="520" text-anchor="middle" hl="whn+0.4">When</text></g>
 ```
 
-The rules are in ASC 606, and they come down to one idea. [core] Record revenue when the customer gets [control] control of what you promised, in the [amount] amount you expect to be entitled to in return. To apply that idea, you take five steps, in order. [s1] Identify the contract. [s2] Identify the performance obligations, which are just the separate promises. [s3] Determine the transaction price. [s4] Allocate that price to the promises. [s5] And recognize revenue as you keep each promise. [seller] We'll take all five with one company, Polar Co., and one contract: the phone deal.
+One idea sits behind all five. [w] The revenue standard is ASC 606, and it says that revenue [ti1] follows control. [ctl] Record it [ctl2] when the customer gets [ctl3] control of what you promised. [amt] Record [amt2] the amount that you expect [amt3] to be entitled to in return. [csh] It's [csh2] not about when the cash comes in. [road] The steps get you there, [ti2] in order. [t1] One, identify the contract. [t2] Two, identify the performance obligations. Those are the separate promises. [t3] Three, determine the transaction price. [t4] Four, allocate that price to the promises. [t5] And five, recognize revenue as you keep each promise. [how] The first four tell you how much. [whn] The last one tells you when.
 
-## Step 1: Identify the contract (step1)
+## Step 1: is there a contract? (first)
 
 ```screen
 strip 1
-strip done 1 @pass Passes all 5 tests
-# Is there a contract?
+# Polar Co. has an offer: __@ti1 a free phone__
 [left 38]
-doc Polar Co. ;; Service agreement
-- @doc Phone | $0 today
-- @doc Service | 24 months
-- @doc Price | $75 a month
-small @liab Until a deal passes, cash received is a ==@liab+1 liability==, not revenue
+image phone-sale 1:1 w=480 | @pol Polar Co. | @nora Nora
 [right]
-list tight
-- (v@t1) @t1 Both sides approved it and are committed
-- (v@t2) @t2 You can tell what each side has a right to
-- (v@t3) @t3 You can tell how and when the customer pays
-- (v@t4) @t4 It has commercial substance
-- (v@t5) @t5 ==@trap Collection is probable==
-note @trap Watch the last test on the exam ;; If collection is not probable, there is no contract yet.
+big @nora Nora signs up in the store
+list plain
+- @ad Two years of __@ad2 wireless service__
+- @pay __@pay2 $75 at the end of each month__
+- @sg It starts on __@sg2 October 1, Year 1__
+--- @tst
+# Is it a contract? It has to pass __@ti2 five tests__
+cards h=230
+- @t1 ![handshake] 1. Both sides __@t1b approved it__ ;; On paper, or out loud
+- @t2 ![contract] 2. The __@t2b rights__ are clear ;; What each side gets
+- @t3 ![calendar] 3. So are the __@t3b payment terms__ ;; How, and when
+--- @mny
+# The last two are __@ti4 about the money__
+cards h=230
+- @t4 ![scale] 4. __@t4b Commercial substance__ ;; It changes the company's cash flows
+- @t5 ![wallet] 5. Collection __@t5b is probable__ ;; For substantially all of the price
+text @ok Nora's credit is good, so __@okb* this deal is a contract__
+--- @bad
+# What if Nora __@ti3=yellow probably cannot pay__?
+[left 38]
+image safe 1:1 w=460
+[right]
+big @b1 Then there is __@b1b no contract yet__
+list plain
+- @b2 Cash she sends in is __@b2b* a liability__
+- @b3 It turns into revenue when the deal // __@b3b passes all five tests__
+- @b4 Or when the work is over, and // __@b4b the cash is nonrefundable__
 ```
 
-Step one. Is there a contract? [doc] Not every agreement counts. It has to pass five tests. [t1] Both sides have approved it, and they're committed to it. A signature works, but so does a verbal yes. [t2] You can tell what each side has a right to. [t3] You can tell how and when the customer will pay. [t4] The deal has commercial substance, which means it changes the company's future cash flows. [t5] And it's probable that the company will collect substantially all of the money it's entitled to. [pass] Our customer signed, the terms are clear, and their credit is good. So we have a contract. [trap] Watch that last test on the exam. If collection isn't probable, there's no contract yet. [liab] Any cash that comes in is recorded as a liability, not revenue. It stays there until the deal passes the tests, or until the cash is nonrefundable and the company has nothing left to do.
+[pol] Polar Company sells phones and wireless service, and it has an offer: [ti1] a free phone. [nora] Nora signs up in the store. [ad] She gets the phone, and two years of [ad2] wireless service, [pay] and she'll pay [pay2] $75 at the end of each month. [sg] It all starts on [sg2] October 1, Year 1. [tst] Step one. Is there a contract? The deal has to pass [ti2] five tests. [t1] Both sides [t1b] approved it, and they're committed to it. It doesn't have to be in writing. A spoken yes counts. [t2] You can tell what [t2b] rights each side has. [t3] And you can tell [t3b] how and when the customer pays. [mny] The last two are [ti4] about the money. [t4] The deal has [t4b] commercial substance, so it really changes the company's cash flows. [t5] And it's [t5b] probable that the company will collect substantially all of the price. [ok] Nora's credit is good, so [okb] this deal is a contract. [bad] But what if Nora [ti3] probably couldn't pay? [b1] Then there's [b1b] no contract yet. [b2] If she sends in $75 anyway, it's [b2b] a liability, not revenue. [b3] It turns into revenue once the deal [b3b] passes all five tests. [b4] Or once Polar has nothing left to do, and [b4b] the cash is nonrefundable.
 
-## Step 2: Identify the obligations (step2)
+## Step 2: what was promised? (second)
 
 ```screen
 strip 2
 strip done 2 @two Phone and service
-# What did Polar promise?
-table Is it distinct? | :smartphone: Phone | :radio-tower: Service
-- @d1 Useful on its own? ;; Or with things that are easy to get | **Yes** ;; Works on any network | **Yes** ;; Works with a phone they have
-- @d2 Separate in this contract? ;; Not combined into one new thing | **Yes** | **Yes**
-eq @two 2 | performance obligations
-note @warranty gray The one-year warranty in the box is not a promise of its own ;; It only says the phone works as described. Accrue its cost.
+# One box, but __@ti1 how many promises__?
+[left 38]
+image two-promises 1:1 w=480
+[right]
+big Each promise that is __@dis* distinct__
+list numbers
+- @d1 Useful __@d1b on its own__, or with things // that are easy to get
+- @d2 Separate __@d2b from the other promises__ // in the contract
+--- @tab
+# Both of them __@ti3 pass both tests__
+table | The phone | The service
+- @p1 Useful on its own? | @p1a Yes, __@p1b on any network__ | @p1c Yes, __@p1d with any phone__
+- @p2 Separate in the contract? | @p2a Yes | @p2a Yes
+- @two (total) Performance obligations | ((@tw1 1)) | ((@tw2 1))
+--- @war
+# The warranty is __@ti2=yellow not a third promise__
+[left 38]
+image warranty-fix 1:1 w=480
+[right]
+big @wa One year, and it comes in the box
+list plain
+- @wb It only says that the phone // __@wbb works as it should__
+- @wc So it is __@wcb* a cost__: accrue it // on the day of the sale
 ```
 
-Step two. What did Polar promise? It's one contract, but look at what's inside: a phone, and two years of service. Is that one promise, or two? A promise stands on its own when it's distinct, and that takes two things. [d1] First, the customer can benefit from it on its own, or with other things that are easy to get. This phone works on any network, so yes. And the service works with a phone the customer already has, so yes again. [d2] Second, it's separate within this contract. Polar isn't combining the phone and the service into one new thing, and neither one changes the other. [two] So Polar has two performance obligations: the phone, and the service. [warranty] What about the one-year warranty in the box? It only promises that the phone works as described. That isn't a separate promise. It's a cost, and Polar accrues it.
+Step two. [ti1] How many promises did Polar make? A promise stands on its own when it's [dis] distinct, and that takes two yeses. [d1] First, can the customer use it [d1b] on its own, or with things that are easy to get? [d2] Second, is it separate [d2b] from the other promises, or only a part of something bigger? [tab] Try it. [p1] [p1a] This phone works [p1b] on any network. [p1c] And the service works [p1d] with any phone. [p2] Now, is Polar building the two of them into one new thing? [p2a] No, so they're separate. They both [ti3] pass. [two] That makes two performance obligations, [tw1] the phone and [tw2] the service. [war] Now, what about [wa] the one-year warranty in the box? [wb] It only says that the phone [wbb] works as it should. That's [ti2] not a third promise. [wc] It's [wcb] a cost, and Polar accrues it on the day of the sale.
 
-## Step 3: Determine the transaction price (step3)
+## Step 3: what is the price? (third)
 
 ```screen
 strip 3
-strip done 3 @total $1,800
-# What is the price?
-blocks 24 pace=0.08 ;; Month 1 | Month 12 | Month 24
-- @months dark 24
-eq @months $75 × 24 months | @total **= $1,800**
-list tight
-- (x@free) @free "Free phone" ;; The customer pays $1,800 for everything
-- (x@tax) @tax Sales tax ;; Collected for the state, so it is not part of the price
-- @interest We assume that any interest in the price is too small to matter
-- @later Bonuses, rebates, and refunds are in video 10.3
+strip done 3 @tot $1,800
+# "Free" __@ti1 changes nothing__
+[left 38]
+image phone-gift 1:1 w=460
+[right]
+big @m $75 × 24 months = ((@tot $1,800))
+list plain
+- @fr She does not pay __@frb=yellow $0 for the phone__
+- @al She pays __@alb* $1,800 for everything__
+--- @inn
+# What else is __@ti2 on her bill__?
+table | Part of the price?
+- @pm Her 24 payments | __@pmb Yes__
+- @tax Sales tax ;; Polar Co. collects it __@txb for the state__ | __@txc=yellow No__
+- @int Interest, if she is really borrowing ;; Here, __@inb too small to matter__ | __@inc=yellow No__
+text @bns Bonuses and rebates __@bnb make this step harder__
 ```
 
-Step three. What's the price? [months] The customer will pay $75 a month, for 24 months. [total] That's $1,800, and it's the transaction price for the whole contract. [free] Notice that the word "free" changes nothing. The customer isn't paying zero for the phone. They're paying $1,800 for everything. [tax] If the bill also shows sales tax, leave it out. Polar only collects it for the state. [interest] And because the customer pays over two years, we'll assume that any interest built into the price is too small to matter. [later] Bonuses, rebates, and refunds can make this step harder, so they get a video of their own.
+Step three. What's the price? [m] Nora will pay $75 a month, for 24 months. [tot] That's $1,800. The ad says that the phone is free, but the word "free" [ti1] changes nothing. [fr] She isn't paying [frb] zero for the phone. [al] She's paying [alb] $1,800 for everything. [inn] Now look at what else could be [ti2] on her bill. [pm] Her payments are [pmb] in the price. [tax] Sales tax isn't. Polar only collects that [txb] for the state, [txc] so leave it out. [int] And because she pays over two years, some of the price could really be interest. We'll say that it's [inb] too small to matter, [inc] so there's nothing to take out. [bns] Bonuses and rebates [bnb] make this step harder, and they get a video of their own.
 
-## Step 4: Allocate the price (step4)
+## Step 4: who gets how much? (fourth)
 
 ```screen
 strip 4
-strip done 4 @check $720 and $1,080
-# Which promise gets the discount?
-stack max=2000 Sold separately, $2,000
-- @ssp1 gray 800 $800 ;; Phone
-- @ssp2 gray 1200 $1,200 ;; Service, $50 × 24
-stack @discount max=2000 This contract, $1,800 after a $200 discount
-- @a1 gray 720 $720 ;; Phone, 90% of $800
-- @a2 gray 1080 $1,080 ;; Service, 90% of $1,200
-- @discount green 200 $200
-eq @share $1,800 ÷ $2,000 | **= 90%** |   @check [q:$720 + $1,080 = $1,800]
---- @exception
-# One exception
-buckets
-- @exception There is evidence ;; that the discount belongs to only some of the promises
-  - @exception+3 Give it to those alone
-- @without There is no such evidence ;; as with Polar's contract
-  - @without+1.5 Spread it across all of them
+# What would each one __@ti1 sell for on its own__?
+[left 38]
+image price-list 1:1 w=440
+[right]
+big @ssp The __@sspb* standalone selling price__
+table | Sold alone
+- @s1 The phone | ((@s1b $800))
+- @s2 Two years of service, $50 × 24 | ((@s2b 1,200))
+- @s3 (total) Together | ((@s3b=black $2,000))
+--- @spl
+strip done 4 @a2 $720 and $1,080
+# Both promises __@ti2 share the discount__
+stack max=2000 Sold alone: $2,000
+- gray 800 $800 ;; Phone
+- gray 1200 $1,200 ;; Service
+stack @dis max=2000 Nora's contract: $1,800
+- @a1 green 720 __@a1b $720__ ;; Phone, 90% of $800
+- @a2 gray 1080 __@a2b $1,080__ ;; Service, 90% of $1,200
+- @dis (hatch) 200 __@dsb $200__ ;; Discount
+eq @shr $1,800 ÷ $2,000 | @shr2 = ((@shr2+0.2 **90%**))
+--- @cmp
+# The ad and the books __@ti3 do not agree__
+table | In the ad | In the books
+- @x1 The phone | ((@x1b=black $0)) | ((@x1c $720))
+- @x2 The service | 1,800 | ((@x2c 1,080))
+- @x3 (total) Nora pays | $1,800 | ((@x3b $1,800))
 ```
 
-Step four is where the free phone gets its number. Ask what each promise would sell for on its own. That's its standalone selling price. [ssp1] Polar sells the same phone by itself for $800. [ssp2] It sells the service by itself for $50 a month, or $1,200 for two years. Bought separately, that's $2,000. [discount] But this customer pays $1,800. So there's a $200 discount, and the question is, which promise gets it? [share] Both do, in proportion. $1,800 is 90% of $2,000, so each promise gets 90% of its own price. [a1] The phone gets $720. [a2] The service gets $1,080. [check] Add them up, and you're back to $1,800. Always check that. [exception] There's one exception. If you have evidence that the whole discount belongs to only some of the promises, give it to those. [without] Without that evidence, spread it across all of them.
+Step four. How much of the $1,800 is for the phone? Ask what each promise would [ti1] sell for on its own. [ssp] That's its [sspb] standalone selling price. [s1] Polar sells this phone alone for [s1b] $800. [s2] It sells the service alone for $50 a month, so [s2b] $1,200 for two years. [s3] Together, that's [s3b] $2,000. [spl] But Nora pays only $1,800. [dis] So there's a [dsb] $200 discount. Who gets it? Unless there's evidence that it belongs to only one of them, [ti2] they share it. [shr] $1,800 out of $2,000 is [shr2] 90%, so each promise gets 90% of its own price. [a1] The phone gets [a1b] $720, [a2] and the service gets [a2b] $1,080. [cmp] Now put the ad next to the books. [x1] The ad says that the phone is [x1b] zero. The books say [x1c] $720. [x2] The service is [x2c] $1,080. [x3] And the two of them have to add back up to [x3b] $1,800. They always do, however [ti3] different the ad looks.
 
-## Step 5: Recognize revenue (step5)
+## Step 5: when is it revenue? (fifth)
 
 ```screen
 strip 5
-strip done 5 @gap Day one, then monthly
-# When does the customer get control?
-buckets
-- @phone The phone: $720 ;; At a point in time
-  - image phone-day-one 2:1 ;; The customer opens the box and holds up the phone
-  - @phone+1.5 All of it on day one
-- @service The service: $1,080 ;; Over time
-  - image phone-in-use 2:1 ;; The customer on a call outdoors, with a cell tower behind
-  - @month $1,080 ÷ 24 months = **$45 a month**
---- @chart
-# Revenue and cash end in the same place
-chart h=640 x=0..24 y=0..1800:600 $ xt="0 Day one, 12 Month 12, 24 Month 24" right=360
-- @gap area gray 0,720 24,1800 24,1800 0,0 at=1,690 ;; The gap
-- @chart line green 0,0 0,720 24,1800 dur=3 at=1.5,1560 ;; Revenue: $720, // then $45 a month
-- @cash line dark 0,0 24,1800 dur=3 at=14.5,760 ;; Cash: $75 a month
+# When does Nora __@ti1 get control__?
+cards h=270
+- @p ![phone-sale] The phone: __@p1 $720__ ;; All at once, __@pt* at a point in time__
+- @s ![phonecall] The service: __@s1 $1,080__ ;; Bit by bit, __@ot* over time__
+text @mo $1,080 ÷ 24 = __@mob $45 a month__
+--- @ch
+strip done 5 @c Day one, then monthly
+# Revenue __@ti2 starts ahead of the cash__
+chart h=540 x=0..24 y=0..1800:600 $ xt="0 Day one, 12 Month 12, 24 Month 24" right=300
+- @g (hl@g2) area gray 0,720 24,1800 24,1800 0,0 at=1.5,560 ;; The gap
+- @j line green 0,0 0,720 24,1800 dur=3 at=3,1500 ;; Revenue
+- @c line dark 0,0 24,1800 dur=3 at=15,680 ;; Cash
+- @j! ring 0,720
+- @e! ring 24,1800
 ```
 
-Step five. When does Polar record it? Revenue follows control, so ask when the customer gets control of each promise. [phone] They get control of the phone all at once, when they walk out of the store. That's a point in time, so all $720 is revenue on day one. [service] The service is different. The customer uses it up as Polar provides it, so Polar keeps that promise over time. [month] $1,080 over 24 months is $45 of revenue every month. [chart] Now put the two together. $720 on day one, then $45 a month, until all $1,800 is recorded. [cash] Compare that with the cash, which comes in evenly, at $75 a month. Revenue and cash end in the same place, but they take different paths. [gap] And that gap in the middle has to sit somewhere on the balance sheet.
+Step five. When is it revenue? When Nora [ti1] gets control. [p] She gets control of the phone all at once, in the store. That's [pt] at a point in time, so all [p1] $720 is revenue on October 1. [s] The service is different. She uses it while Polar provides it, so its [s1] $1,080 comes in [ot] over time. [mo] Over 24 months, that's [mob] $45 a month. [ch] Now put the two together. [j] Revenue jumps to $720 on the first day, and then climbs by $45 a month. [c] The cash comes in evenly, at $75 a month. [e] They end in the same place, at $1,800. [g] But until then, [ti2] revenue is ahead of the cash, and [g2] that gap goes on the balance sheet.
 
 ## The entries (entries)
 
 ```screen
-# From the first day to the last month
-[left 50]
-journal Day one
-- @asset Dr Contract asset | 720
-- @revenue Cr Revenue | 720
-small @asset Not a receivable: Polar still owes the service
+strip off
+# On day one, Polar Co. __@ti1 has earned $720__
+text @wt It gets paid only if it __@wtb goes on to provide the service__
+journal October 1, Year 1
+- @e1 Dr __@e1b* Contract asset__ | 720
+- @e2 Cr __@e2b Equipment revenue__ | 720
+--- @cg
+# The phone __@ti5 leaves inventory__
+[left 38]
+image phone-return 1:1 w=440
 [right]
-journal Each month
-- @each Dr Cash | 75
-- @earned Cr Service revenue | 45
-- @paydown Cr Contract asset | 30
-[full]
-small @cogs On day one, the phone's cost also moves to cost of goods sold
+journal October 1, Year 1
+- @c1 Dr __@c1b Cost of goods sold__ | 500
+- @c2 Cr __@c2b Inventory__ | 500
+--- @why
+# Why is it __@ti2=yellow not a receivable__?
+buckets h=230
+- @w1 ![calendar] Receivable
+  - @w1 Only __@w1b* time__ has to pass
+  - @w1c Then the customer owes the money
+- @w2 ![service-tower] Contract asset
+  - @w2 __@w2b* Something else__ has to happen
+  - @w2c Here, Polar Co. still owes __@w2d the service__
+--- @mon
+# Each payment __@ti3 does two jobs__
+journal Every month
+- @m1 Dr __@m1b Cash__ | 75
+- @m2 Cr __@m2b Service revenue__ | 45
+- @m3 Cr __@m3b Contract asset__ | 30
 --- @run
-# The contract asset runs down to zero
-chart h=600 x=0..24 y=0..720:360 $ xt="0 Day one, 12 Month 12, 24 Month 24"
-- line green 0,720 24,0 dur=3.4 at=10,500 ;; Contract asset: down $30 a month
-- @zero dot green 24,0
+# The contract asset __@ti4 runs down to zero__
+[left 58]
+tacct Contract asset
+- @k1 left Day one | ((@k1b 720))
+- @k2 right 24 months × $30 | ((@k2b=black 720))
+- @k3 left (total) At the end | ((@k3b 0))
+[right]
+image coin-jar 1:1 w=400
 ```
 
-So let's post it. On day one, Polar has earned $720, but it can't bill for it yet. It gets paid only if it goes on to provide the service. [asset] So the debit isn't accounts receivable. It's a contract asset, for $720. [revenue] And the credit is revenue. [cogs] As with any sale, the phone also moves from inventory to cost of goods sold. [each] Then comes each month. The customer pays $75. [earned] $45 of that is this month's service revenue. [paydown] The other $30 brings down the contract asset. [run] Do that 24 times. $30 a month for 24 months is $720, [zero] and the contract asset is gone.
+Now record it. On October 1, Polar [ti1] has earned $720. But it can't collect that yet, because [wt] it gets paid only if it [wtb] goes on to provide the service. [e1] So debit [e1b] a contract asset, [e2] and credit [e2b] equipment revenue. [cg] The phone is gone, too, and it had cost Polar $500. [c1] So debit [c1b] cost of goods sold, [c2] and credit [c2b] inventory. It [ti5] isn't Polar's anymore. [why] Why is the $720 [ti2] not a receivable? [w1] With a receivable, only [w1b] time has to pass, [w1c] and then the customer owes the money. [w2] With a contract asset, [w2b] something else has to happen first. [w2c] Here, Polar still owes Nora [w2d] the service. [mon] So each month, her payment [ti3] does two jobs. [m1] [m1b] $75 of cash comes in. [m2] $45 of it is [m2b] this month's service. [m3] The other $30 [m3b] brings down the contract asset. [run] [k1] It started at [k1b] $720. [k2] And $30 a month, for 24 months, is [k2b] $720. [k3] So it [ti4] runs down to [k3b] zero.
+
+## Where it lands on the statements (lands)
+
+```screen
+# At year-end, __@ti1 three months have passed__
+statement Polar Co. ;; Nora's contract | Year 1
+- (label) Income statement
+- @i1 > __@i1b Equipment revenue__ | $720
+- @i2 > __@i2b Service revenue__, $45 × 3 | 135
+- @i3 (total) > Total revenue | ((@i3b $855))
+- (label) Balance sheet, December 31
+- @bs > __@bsb Contract asset__ | ((@bsc $630))
+--- @chk
+# Check it: __@ti3 revenue so far, less cash so far__
+stack max=855 Revenue so far: __@rv $855__
+- @chk1 gray 225 __@chk1b $225__ ;; Cash paid
+- @chk2 green 630 ((@chk3 $630)) ;; Contract asset
+text @nt Polar Co. has earned it, and __@ntb* cannot bill for it yet__
+--- @yr
+# Three years: __@ti2 the same total, on different dates__
+columns h=360 $
+- (legend) green Revenue
+- (legend) gray Cash
+- @y1 Year 1 // 3 months | ((@y1b 855)) | ((@y1c=black 225))
+- @y2 Year 2 // 12 months | ((@y2b 540)) | ((@y2c=black 900))
+- @y3 Year 3 // 9 months | ((@y3b 405)) | ((@y3c=black 675))
+text @sum Each one adds up to __@sumb $1,800__
+```
+
+Polar's year ends on December 31, so [ti1] three months have passed. [i1] The income statement has [i1b] $720 for the phone, [i2] and [i2b] three months of service, $135. [i3] That's [i3b] $855 of revenue. [bs] On the balance sheet, [bsb] the contract asset has come down to [bsc] $630. [chk] Here's a way to check that. Revenue so far is [rv] $855. [chk1] Nora has paid [chk1b] $225. [chk2] So what's left is [chk3] $630. It's [ti3] revenue so far, less the cash so far. [nt] Polar has earned that money, but it [ntb] can't bill Nora for it yet. [yr] Now look at all three years. [y1] In Year 1, revenue is [y1b] $855, and the cash is only [y1c] $225. [y2] In Year 2, it turns around. Revenue is [y2b] $540, and the cash is [y2c] $900. [y3] And in Year 3, it's [y3b] $405, and [y3c] $675. [sum] Each one adds up to [sumb] $1,800. It's [ti2] the same total, on different dates.
+
+## When the customer pays first (paid)
+
+```screen
+# What if Nora __@ti1 pays it all on day one__?
+[left 38]
+image pays-first 1:1 w=480
+[right]
+journal October 1, Year 1
+- @p1 Dr Cash | ((@p1b=black 1,800))
+- @p2 Cr __@p2b Equipment revenue__ | 720
+- @p3 Cr __@p3b* Contract liability__ | 1,080
+--- @mis
+# Cash in hand is __@ti2=yellow not revenue yet__
+stack max=1800 The $1,800 that Nora paid
+- @n1 green 720 __@n1b $720__ ;; Revenue: she has the phone
+- @n2 gray 1080 __@n2b=yellow $1,080__ ;; Not yet: Polar Co. owes her the service
+text @n3 Record it all, and day one is __@n3b $1,080 too high__
+--- @cpr
+# Two ways to pay, and __@ti3 the same revenue__
+table December 31, Year 1 | She pays monthly | She pays first
+- @q1 Cash received | $225 | $1,800
+- @q2 Revenue for Year 1 | ((@q2b $855)) | ((@q2c $855))
+- @q3a __@q3b Contract asset__ | ((@q3c $630)) | $0
+- @q4a __@q4b Contract liability__ | $0 | ((@q4c $945))
+text @q5 $945 is $1,080, less __@q5b* three months of service__
+```
+
+Now change one fact. Nora [ti1] pays the whole $1,800 on day one. [p1] Debit cash for [p1b] all of it. [p2] The phone is still [p2b] $720 of revenue, because she has it. [p3] The other $1,080 is for service that Polar still owes her, and that's [p3b] a contract liability. [mis] The usual mistake is to record it all, because the money is there. But cash in hand is [ti2] not revenue yet. [n1] Polar has earned [n1b] $720. [n2] It hasn't earned [n2b] the other $1,080. [n3] So revenue on day one would be [n3b] $1,080 too high. [cpr] Compare the two at the end of Year 1. [q1] The cash is very different. [q2] But revenue is [q2b] $855 [q2c] both times. It's [ti3] the same revenue. Only the balance sheet changes. [q3a] When Nora pays monthly, there's [q3b] a contract asset, [q3c] $630. [q4a] When she pays first, there's [q4b] a contract liability, [q4c] $945. That's [q5] the $1,080, less [q5b] three months of service.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Five steps, one contract
+# Five steps, and then the balance sheet
 recap
-- @r1 Identify the contract | @r1 Passed all 5 tests
-- @r2 Identify the performance obligations | @r2 The phone and the service
-- @r3 Determine the transaction price | @r3 $1,800
-- @r4 Allocate the price | @r4 $720 and $1,080
-- @r5 Recognize revenue | @r5 Day one, then month by month
-small @facts The steps stay the same. Only the ==@facts+1 facts== change.
+- @r1 :handshake: Identify the contract | @r1b Pass all __@z1* five tests__
+- @r2 :list-checks: Identify the obligations | @r2b Count the __@z2* distinct__ promises
+- @r3 :tag: Determine the price | @r3b What you __@z3* expect to be entitled to__
+- @r4 :chart-pie: Allocate the price | @r4b By __@z4* standalone selling prices__
+- @r5 :calendar-check: Recognize revenue | @r5b When the customer __@z5* gets control__
+- @r6 :scale: Revenue first, or cash first | @r6b __@z6* A contract asset__, or __@z7* a liability__
 ```
 
-Here's the whole thing on one screen. [r1] One contract, which passed all five tests. [r2] Two promises. [r3] A price of $1,800. [r4] Split $720 and $1,080. [r5] And revenue on day one for the phone, and month by month for the service. [facts] The steps stay the same on every question. Only the facts change.
-
-## Your turn (question)
-
-Now you try one. This question is from the book, and it's about step one. Panda Industries has an agreement to build some equipment. Run each choice past the five tests, and find the one that fails. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# If collection is not probable, there is no contract
-[left 48]
-table fit The five tests | Still met?
-- @t1 Both sides approve | Yes
-- @t2 Clear rights | Yes
-- @t3 Clear payment terms | Yes
-- @t4 Commercial substance | Yes
-- (hl@t5) @t5 Probable collection | **No**
-[right]
-answers
-- @t5 Collection of substantially all ...
-- @w1 The customer has not paid ... ;; It is still clear when they will pay
-- @w2 The parties approved ... ;; A spoken yes counts
-- @w3 Part of the price is a bonus ... ;; It changes the price, in step 3
-```
-
-An agreement has to pass all five tests, so failing any one of them is enough. [t1] Both sides have to approve it. [t2] The rights have to be clear, [t3] and so do the payment terms. [t4] It needs commercial substance. [t5] And collection has to be probable. The last choice says that it isn't, so Panda has no contract yet. If any cash comes in, it's a liability. Now the wrong answers. [w1] Paying after delivery is fine. You can still tell when the customer will pay, and that's all the test asks for. [w2] A spoken agreement is fine, too, as long as both sides are committed to it. [w3] And a bonus for early delivery makes the price uncertain, but you deal with that in step three. It doesn't stop the agreement from being a contract.
+Here's the whole thing. [r1] One, the deal has to [r1b] pass all [z1] five tests. [r2] Two, [r2b] count the promises that are [z2] distinct. [r3] Three, the price is [r3b] what you [z3] expect to be entitled to. [r4] Four, split it [r4b] by [z4] standalone selling prices. [r5] Five, record each share [r5b] when the customer [z5] gets control. [r6] And if the revenue comes before the cash, [r6b] you've got [z6] a contract asset. If the cash comes first, it's [z7] a contract liability.
 
 ## Where to go next (outro)
 
-That's the five-step model. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll slow down on steps one and two: what happens when a contract changes, and how to tell when a bundle is really one promise. [date] See you there.
+So the next time you see an ad for a free phone, you'll know that there's a price for it in somebody's books. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll slow down on steps one and two: how many promises are in a bundle, when two contracts are really one, and what to do when a customer changes the order. [date] See you there.
