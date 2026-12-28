@@ -126,7 +126,7 @@ buckets h=230
 --- @i0
 # Say it can buy the truck __@i1 for only $6,000__
 [left 38]
-image keys 1:1 w=460
+image truck-key 1:1 w=500
 [right]
 big @i1b The truck will be worth // much more than that
 text @i1c So it is __@i1d* reasonably certain to buy__
