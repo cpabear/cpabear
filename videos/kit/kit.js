@@ -54,6 +54,30 @@
     },
     fall: (el, t) => { for (let at = t; at < Number(el.closest(".board").dataset.endAt); at += 3.4) tl.fromTo(el.firstElementChild, { y: 0 }, { y: Number(el.dataset.run), duration: 2.6, ease: "sine.inOut", immediateRender: false }, at); }, // a light that goes on down a line
     // Scissors go down between two pictures, and back out. The picture before them turns gray and a little lighter, and its logo gray: that business has left. After that, a snip now and then.
+    // A small jump for one of several pictures in a row, as the voice comes to it. With the slide's first words, it waits until the slide is in.
+    hop: (el, t) => {
+      const at = Math.max(t, Number(el.closest(".board").dataset.startAt) + 0.5);
+      gsap.set(el, { transformOrigin: "50% 100%" });
+      tl.fromTo(el, { y: 0 }, { y: -16, duration: 0.2, ease: "power2.out", immediateRender: false }, at).to(el, { y: 0, duration: 0.22, ease: "power2.in" }, at + 0.2);
+      tl.to(el, { scaleY: 0.975, duration: 0.08, ease: "power1.out" }, at + 0.42).to(el, { scaleY: 1, duration: 0.24, ease: "power2.out" }, at + 0.5);
+    },
+    // Speech bubbles that take turns over the heads in a picture, for as long as the board is up. The dots in them ripple.
+    talk: (el, t) => {
+      const until = Number(el.closest(".board").dataset.endAt), all = [...el.children], TURN = 0.5, STAYS = 1.7, ROUND = Math.max(STAYS + 0.9, all.length * TURN + 1.1);
+      all.forEach((bubble, n) => {
+        gsap.set(bubble, { scale: 0, transformOrigin: "0 0" });
+        for (let at = t + n * TURN; at < until - 0.3; at += ROUND) {
+          tl.fromTo(bubble, { scale: 0 }, { scale: 1, duration: 0.34, ease: "back.out(2.2)", immediateRender: false }, at);
+          bubble.querySelectorAll("circle").forEach((dot, i) => { for (let up = at + 0.3 + i * 0.13; up < Math.min(at + STAYS - 0.3, until); up += 0.72) tl.fromTo(dot, { y: 0 }, { y: -6, duration: 0.16, ease: "sine.out", immediateRender: false }, up).to(dot, { y: 0, duration: 0.2, ease: "sine.in" }, up + 0.16); });
+          if (at + STAYS < until - 0.4) tl.to(bubble, { scale: 0, duration: 0.2, ease: "power2.in" }, at + STAYS);
+        }
+      });
+    },
+    leave: (el, t, d) => { // a line that runs out along its path, and then its arrowhead
+      const [line, tip] = el.children;
+      tl.set(line, { opacity: 1 }, t).fromTo(line, { strokeDashoffset: 1000 }, { strokeDashoffset: 0, duration: d, ease: "power1.inOut" }, t);
+      tl.fromTo(tip, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, t + d - 0.1);
+    },
     cut: (el, t) => {
       const rides = el.querySelector(".rides"), blades = rides.firstElementChild, line = el.querySelector(".dashes.on"), gone = el.previousElementSibling.querySelectorAll(".pic, .company"), GONE = 0.7, until = Number(el.closest(".board").dataset.endAt), DOWN = 1.1;
       const snip = (at, to, d) => tl.fromTo(blades, { scaleX: 1 }, { scaleX: to, duration: d, ease: "sine.inOut", immediateRender: false }, at).fromTo(blades, { scaleX: to }, { scaleX: 1, duration: d, ease: "sine.inOut", immediateRender: false }, at + d);

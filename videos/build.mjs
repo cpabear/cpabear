@@ -113,6 +113,13 @@ const pictureFile = (id) => {
   return null;
 };
 const pic = (id, less = 0) => { const file = pictureFile(id); return file ? `<img class="pic" src="${file}" alt=""${less ? ` style="--less:${less.toFixed(3)}"` : ""} />` : `<span class="pic empty">${icon("image")}</span>`; };
+/** Small speech bubbles over the heads in a picture, which pictures.json places: "heads": [[0.15, 0.1], ...], each from the left and the top, in the order they speak. */
+const talk = (id, tall, time) => {
+  const heads = shows[id]?.heads;
+  if (!heads) return fail(`"${id}" cannot talk: pictures.json does not say where its heads are`), "";
+  const bubble = (n) => `<svg class="bubble${n ? "" : " first"}" width="62" height="52" viewBox="0 0 62 52"><path d="M20 1h22a19 19 0 0 1 0 38H36L31 49 26 39H20a19 19 0 0 1 0-38z" />${[19, 31, 43].map((x) => `<circle cx="${x}" cy="20" r="4" />`).join("")}</svg>`;
+  return `<i class="talk" data-hide="1" style="width:${px(tall * shapeOf(id))};height:${px(tall)}"${fx(time, "talk")}>${heads.map(([x, y], n) => `<i style="left:${x * 100}%;top:${y * 100}%">${bubble(n)}</i>`).join("")}</i>`;
+};
 /** How wide a picture is for its height. Reads the size at the start of a WebP file, the format of the videos' own pictures. */
 const shapeOf = (id) => {
   const file = join(folder, `${id}.webp`);
@@ -133,12 +140,15 @@ const logoOf = (name) => {
   mkdirSync(join(out, "logos"), { recursive: true });
   copyFileSync(join(HERE, "logos", file), join(out, "logos", file));
   const bytes = readFileSync(join(HERE, "logos", file)), [, wide, tall] = /viewBox="\S+ \S+ (\S+) (\S+)"/.exec(bytes.toString("latin1")) ?? [];
-  return { src: `logos/${file}`, shape: file.endsWith(".svg") ? wide / tall : webpShape(bytes), less: HEAVY[name] ?? 1 };
+  return { src: `logos/${file}`, shape: file.endsWith(".svg") ? wide / tall : webpShape(bytes), less: HEAVY[name] ?? 1, under: UNDER[name] ?? 0 };
 };
 /** How tall a logo is, so that a long one and a square one take about the same room: between a low and a high, for an area. */
 const logoTall = ({ shape, less }, area, low, high) => less * Math.min(high, Math.max(low, Math.sqrt(area / shape)));
 /** Logos that are nothing but heavy capitals, as tall as the logo itself: at the size of the others, their letters look far bigger. */
 const HEAVY = { asda: 0.7, ibm: 0.76 };
+/** Logos with a second, smaller line under the name: how much of the logo's height is below the foot of the name. A logo beside
+    one of these moves up until their names stand on one line. */
+const UNDER = { softbank: 0.39 };
 /** A stroke of the pen, to show what the voice is on. Each kind means one thing, the same in every video:
       ((@cue $400))         a green circle: the figure that the voice says
       ((@cue=black $300))   a black circle: a figure to compare it with, such as last year's
@@ -368,20 +378,21 @@ const BLOCKS = {
     const pictures = items.some((item) => item.rest.startsWith("!["));
     // At one height, a wide picture looks far bigger than a narrow one beside it. So the narrowest gets the whole height, and
     // the others as much less as gives them all about the same area.
-    const shapes = items.map((item) => { const name = /^!\[([\w-]+)\]/.exec(item.rest)?.[1]; return name ? shapeOf(name) : Infinity; });
+    const shapes = items.map((item) => { const name = /^!\[([\w-]+)(?: talk)?\]/.exec(item.rest)?.[1]; return name ? shapeOf(name) : Infinity; });
+    const several = shapes.filter(Number.isFinite).length > 1;
     const less = (n) => 1 - Math.max(0.65, Math.sqrt(Math.min(...shapes) / shapes[n]));
     // A card may be headed by a logo in place of a name. They share one line, as tall as the tallest, so the words under them line up.
-    const heads = items.map((item) => { const m = /^(?:!\[[\w-]+\]\s*)?(?:@(\S+)\s+)?\{([a-z][\w-]*)\}\s*(?:;;|$)/.exec(item.rest); if (!m) return null; const logo = logoOf(m[2]); return { src: logo.src, tall: Number(logos ?? logoTall(logo, 10500, 36, 66)) }; });
+    const heads = items.map((item) => { const m = /^(?:!\[[\w-]+(?: talk)?\]\s*)?(?:@(\S+)\s+)?\{([a-z][\w-]*)\}\s*(?:;;|$)/.exec(item.rest); if (!m) return null; const logo = logoOf(m[2]); return { src: logo.src, tall: Number(logos ?? logoTall(logo, 10500, 36, 66)) }; });
     const line = Math.max(0, ...heads.map((head) => head?.tall ?? 0));
     const tall = Number(h ?? 330), last = items.length - 1;
     if (cut && !pictures) fail(`${scene.id}: cut= needs a picture on each card`);
     const DASHES = `<svg width="3" height="900"><path d="M1.25 0V900" /></svg>`;
     const cutOff = (n) => `<div class="cut-off" data-hide="1"${fx(times[n] - 0.2, "cut")}><i class="dashes">${DASHES}</i><i class="dashes on" aria-hidden="true">${DASHES}</i><i class="rides">${pic(cut)}</i></div>`;
     return `<div class="cards${joint ? " joined" : ""}${pictures ? " pictures" : ""}${cut ? " cuts" : ""}"${pictures ? ` style="--tall:${tall}px"` : ""}>${items.map((item, n) => {
-      const m = /^(?::([a-z0-9-]+):|!\[([\w-]+)\])\s*/.exec(item.rest);
+      const m = /^(?::([a-z0-9-]+):|!\[([\w-]+)( talk)?\])\s*/.exec(item.rest);
       const body = m ? item.rest.slice(m[0].length) : item.rest;
       const seen = m?.[2] && !fx(times[n]).includes("data-hide"); // a picture is in full color from the start, and only its words wait
-      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${cut ? ` style="--wide:${px(tall * (1 - less(n)) * shapes[n])}"` : ""}${seen ? "" : fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}">${m[1] ? icon(m[1]) : pic(m[2], less(n))}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${heads[n] ? headed(body, heads[n]) : pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>${cut && n < last ? cutOff(n) : ""}`;
+      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${cut ? ` style="--wide:${px(tall * (1 - less(n)) * shapes[n])}"` : ""}${seen ? "" : fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}"${m[2] && several && item.time != null ? ` data-hide="1"${fx(times[n], "hop")}` : ""}>${m[1] ? icon(m[1]) : pic(m[2], less(n))}${m[3] ? talk(m[2], tall * (1 - less(n)), times[n]) : ""}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${heads[n] ? headed(body, heads[n]) : pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>${cut && n < last ? cutOff(n) : ""}`;
     }).join("")}</div>`;
     function headed(body, { src, tall }) {
       const [name, ...rest] = body.split(/\s*;;\s*/), [time] = takeCue(name);
@@ -745,9 +756,11 @@ const BLOCKS = {
       + `<div class="thread glint" data-hide="1" style="${line(R, rows[reached].at)}" data-run="${rows[reached].at - R + 140}"${fx(rows[reached].time + 0.4, "fall")}><i></i></div>`
       + rows.map((s, i) => {
         const lit = i <= left, out = `M0 0V${s.no - s.at - 50}Q0 ${s.no - s.at} 50 ${s.no - s.at}H${branch}`, tip = `M${branch - 11} ${s.no - s.at - 11}l11 11l-11 11`;
-        return (s.no ? `<svg class="branch" style="top:${px(s.at)}" width="${branch + 40}" height="${s.no - s.at + 20}"><path d="${out}${tip}" /></svg><svg class="branch on" data-hide="1" style="top:${px(s.at)}" width="${branch + 40}" height="${s.no - s.at + 20}"${fx(s.when, "sweep", 0.8)}><path d="${out}${tip}" /></svg>`
-          + `<div class="way${i === left ? " goes" : ""}" style="left:${branch - 70}px;top:${px(s.no - 58)}"${fx(s.when, "fade")}>${s.word}</div><div class="out${i === left ? " goes" : ""}" style="left:${branch + 66}px;top:${px(s.no - L / 2)};width:${px(width - branch - 66)}"${fx(s.result.time ?? s.when + 0.3)}>${pair(s.result.rest, { bold: false })}</div>`
-          + `<div class="way on-line${i < left ? " goes" : ""}" style="top:${px((s.no + rows[i + 1].at - R) / 2 - 22)}"${i < left ? fx(rows[i + 1].time - 0.25, "fade") : ""}><svg width="62" height="45"><text x="31" y="33">${s.yes}</text></svg></div>` : "")
+        return (s.no ? `<svg class="branch" style="top:${px(s.at)}" width="${branch + 40}" height="${s.no - s.at + 20}"><path d="${out}${tip}" /></svg>`
+          // Where the answer is no, the story leaves: one line runs from the question's circle to the arrow's tip.
+          + (i === left ? `<svg class="branch taken" data-hide="1" style="top:${px(s.at)}" width="${branch + 40}" height="${s.no - s.at + 20}"${fx(s.when, "leave", 1.1)}><path d="${out.replace("M0 0", `M0 ${R}`)}" pathLength="1000" /><path d="${tip}" /></svg>` : `<svg class="branch on" data-hide="1" style="top:${px(s.at)}" width="${branch + 40}" height="${s.no - s.at + 20}"${fx(s.when, "sweep", 0.8)}><path d="${out}${tip}" /></svg>`)
+          + `<div class="way" style="left:${branch - 70}px;top:${px(s.no - 58)}">${s.word}</div>${i === left ? `<div class="way goes" aria-hidden="true" data-hide="1" style="left:${branch - 70}px;top:${px(s.no - 58)}"${fx(s.when + 0.6, "fade")}>${s.word}</div>` : ""}<div class="out${i === left ? " goes" : ""}" style="left:${branch + 66}px;top:${px(s.no - L / 2)};width:${px(width - branch - 66)}"${fx(s.result.time ?? s.when + 0.3)}>${pair(s.result.rest, { bold: false })}</div>`
+          + (i < left ? [false, true] : [false]).map((on) => `<div class="way on-line${on ? " goes" : ""}" style="top:${px((s.no + rows[i + 1].at - R) / 2 - 22)}"${on ? ` aria-hidden="true" data-hide="1"${fx(rows[i + 1].time - 0.25, "fade")}` : ""}><svg width="62" height="45"><text x="31" y="33">${s.yes}</text></svg></div>`).join("") : "")
           + `<div class="stop-at" style="top:${px(s.at - R)}">${s.end ? `<em>${icon("check")}</em>${lit ? `<em class="on end" data-hide="1"${fx(s.time, "pop")}>${icon("check")}</em>` : ""}` : numbered(i, lit && s.time)}</div>`
           + `<div class="ask" style="top:${px(s.at - L / 2)};width:${px(width - 100)}">${askedWords(s, lit)}</div>`;
       }).join("") + `</div>`;
@@ -893,12 +906,20 @@ const BLOCKS = {
       const file = pictureFile(a.name), cues = Object.entries(a).filter(([k]) => k.startsWith("data-")).map(([k, v]) => ` ${k}="${v}"`).join("");
       return file ? `<image href="${file}" x="${x - w / 2}" y="${y - tall}" width="${w}" height="${tall}" preserveAspectRatio="xMidYMax meet"${cues} />` : `<g${cues}><rect x="${x - w / 2}" y="${y - tall}" width="${w}" height="${tall}" rx="10" style="fill:var(--track)" />${icon("image").replace("<svg ", `<svg x="${x - 30}" y="${y - tall / 2 - 30}" width="60" height="60" `)}</g>`;
     // <many name="store" count="60" across="10" x="0" y="0" size="38" step="50" green="3" data-at="e1" />, many of one icon in
-    // rows, gray, of which the first few (or, as green="4 17 38", those numbers) turn green at the cue.
+    // rows, gray, of which the first few (or, as green="4 17 38", those numbers) turn green at the cue. With picture="shop" in place
+    // of the name, many of one picture: green= gives those their colors, and gone= takes them away, from a grid in full color.
     }).replace(/<many\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]])), [x, y, count, across, size] = [+a.x, +a.y, +a.count, +a.across, +(a.size ?? 38)], step = +(a.step ?? size * 1.3);
-      if (![x, y, count, across, size, step].every(Number.isFinite) || !a.name || !a["data-at"]) return fail(`${scene.id}: "many" needs name, count, across, x, y, and data-at`), "";
-      const picked = (a.green ?? "").split(/[\s,]+/).filter(Boolean).map(Number), on = new Set(picked.length === 1 ? Array.from({ length: picked[0] }, (_, i) => i + 1) : picked);
-      const one = (n, color) => icon(a.name).replace("<svg ", `<svg x="${+(x + ((n - 1) % across) * step).toFixed(1)}" y="${+(y + Math.floor((n - 1) / across) * step).toFixed(1)}" width="${size}" height="${size}" style="stroke-width:${+(60 / size).toFixed(2)};color:${color}" `);
+      if (![x, y, count, across, size, step].every(Number.isFinite) || !(a.name || a.picture) || !a["data-at"]) return fail(`${scene.id}: "many" needs name (or picture), count, across, x, y, and data-at`), "";
+      const picked = (a.gone ?? a.green ?? "").split(/[\s,]+/).filter(Boolean).map(Number), on = new Set(picked.length === 1 ? Array.from({ length: picked[0] }, (_, i) => i + 1) : picked);
+      const at = (n) => `x="${+(x + ((n - 1) % across) * step).toFixed(1)}" y="${+(y + Math.floor((n - 1) / across) * step).toFixed(1)}"`;
+      if (a.picture) {
+        const file = pictureFile(a.picture), draw = (which) => Array.from({ length: count }, (_, i) => i + 1).filter(which).map((n) => file ? `<image href="${file}" ${at(n)} width="${size}" height="${size}" />` : `<rect ${at(n)} width="${size}" height="${size}" rx="8" style="fill:var(--track)" />`).join("");
+        const chosen = (n) => on.has(n), rest = (n) => !on.has(n), gray = ' style="filter:grayscale(1) opacity(0.7)"';
+        return a.gone ? `<g>${draw(rest)}</g><g${gray}>${draw(chosen)}</g><g data-out="${seconds(a["data-at"]).toFixed(3)}" data-outd="0.6">${draw(chosen)}</g>`
+          : `<g${gray}>${draw(rest)}</g><g${gray}>${draw(chosen)}</g><g data-at="${a["data-at"]}" data-fx="fade" data-hide="1">${draw(chosen)}</g>`;
+      }
+      const one = (n, color) => icon(a.name).replace("<svg ", `<svg ${at(n)} width="${size}" height="${size}" style="stroke-width:${+(60 / size).toFixed(2)};color:${color}" `);
       const all = Array.from({ length: count }, (_, i) => i + 1);
       return `<g>${all.map((n) => one(n, "#a4abb3")).join("")}</g>${on.size ? `<g data-at="${a["data-at"]}" data-fx="fade" data-hide="1">${all.filter((n) => on.has(n)).map((n) => one(n, "var(--green)")).join("")}</g>` : ""}`;
     // <wave y="355" data-at="r1" />, the short wave between two parts of a drawing, at the size it has between two blocks
@@ -1044,8 +1065,8 @@ const board = (lines, start, end, last) => {
   const led = left.length === 1 && left[0].kind === "image" ? inside.find((b) => b.area === "right") : ["big", "text"].includes(inside[0]?.kind) ? inside[0] : undefined;
   const logos = blocks.filter((x) => x.kind === "logo").flatMap((b) => { const [o, rest] = options(b.args); return cells(rest).map((part) => [part, o.h]); }).map(([part, h]) => {
     const [time, name] = takeCue(part), logo = logoOf(name.trim()), tall = h ? Number(h) : logoTall(logo, 8200, 30, 66);
-    return { wide: tall * logo.shape, html: `<img class="company" src="${logo.src}" alt=""${time === null ? (led ? fx(begin, "fade") : "") : fx(time, "fade")} style="--h:${tall.toFixed(1)}px" />` };
-  }), logoRow = logos.map((l) => l.html).join("");
+    return { wide: tall * logo.shape, foot: tall * (0.5 - logo.under), under: logo.under, html: (up) => `<img class="company" src="${logo.src}" alt=""${time === null ? (led ? fx(begin, "fade") : "") : fx(time, "fade")} style="--h:${tall.toFixed(1)}px${up > 0 ? `;position:relative;top:${-up.toFixed(1)}px` : ""}" />` };
+  }), foot = logos.find((l) => l.under)?.foot ?? Infinity, logoRow = logos.map((l) => l.html(foot === Infinity ? 0 : l.foot - foot)).join("");
   const drawn = (list, width) => list.map((b) => {
     const [time, args] = takeCue(b.args), block = BLOCKS[b.kind](args, b.items, time ?? begin + (head ? 0.15 : 0), width, b.raw);
     return logos.length && b === led ? `<div class="led"><div class="over">${logoRow}</div>${block}</div>` : block;
@@ -1081,14 +1102,14 @@ const board = (lines, start, end, last) => {
   const awaited = final && /^(?:(?:<div class="rows[^>]*>)?<div[^>]*? data-t="([\d.]+)"[^>]*? data-hide|<div class="stop"><div class="dial" data-t="([\d.]+)")/.exec(parts.at(-1)[1])?.slice(1).find(Boolean);
   if (final && !leads.includes(before) && !["cap", "small"].includes(final)) parts.splice(-1, 0, ["wave", `<svg class="wave" viewBox="0 0 78.67 8"${fx(awaited ? Number(awaited) : begin, "fade").replace(" data-hide", "")}${awaited ? " data-hide" : ""}><path aria-hidden="true" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" /></svg>`]);
   // One mark at a time: a circle or a line goes as the next mark comes. The arrows and labels on a chart stay, and so does a circle that an arrow leaves from.
-  let html = parts.map(([, part]) => part).join("");
-  const marks = [...html.matchAll(/ class="ink[^>]*? data-t="([\d.]+)"([^>]*?) data-stroke="(\d+)"/g)].map((m) => ({ t: Number(m[1]), stays: m[2].includes("data-stay"), n: m[3], joins: m[0].startsWith(' class="ink link') })).sort((a, b) => a.t - b.t);
-  for (const { t, n } of marks.filter((m) => !m.stays)) { const next = marks.find((m) => m.t > t + 0.9 && !m.joins); if (next) html = html.replace(` data-stroke="${n}"`, ` data-out="${(next.t - 0.1).toFixed(3)}" data-stroke="${n}"`); }
   const [ht, title] = head ? takeCue(head.args) : [null, ""];
+  let heading = head ? inline(title) : "", html = parts.map(([, part]) => part).join("");
+  const marks = [...(heading + html).matchAll(/ class="ink[^>]*? data-t="([\d.]+)"([^>]*?) data-stroke="(\d+)"/g)].map((m) => ({ t: Number(m[1]), stays: m[2].includes("data-stay"), n: m[3], joins: m[0].startsWith(' class="ink link') })).sort((a, b) => a.t - b.t);
+  for (const { t, n } of marks.filter((m) => !m.stays)) { const next = marks.find((m) => m.t > t + 0.9 && !m.joins); if (next) [heading, html] = [heading, html].map((part) => part.replace(` data-stroke="${n}"`, ` data-out="${(next.t - 0.1).toFixed(3)}" data-stroke="${n}"`)); }
   const asks = scenes.findIndex((s) => isQuestion(s.id));
   const striped = strips && stripHTML.length && scene.id !== "hook" && start < stripOff && (asks < 0 || scenes.indexOf(scene) < asks);
   boardCount++;
-  return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : `${leaves(end)}`}>${head ? `<div class="head"${fx(ht ?? begin)}${logos.length && !led ? ` style="padding-right:${Math.round(logos.reduce((sum, l) => sum + l.wide + LOGO_GAP, 20))}px"` : ""}>${inline(title)}${logos.length && !led ? `<span class="logos">${logoRow}</span>` : ""}</div>` : ""}<div class="body">${html}</div></div>`;
+  return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : `${leaves(end)}`}>${head ? `<div class="head"${fx(ht ?? begin)}${logos.length && !led ? ` style="padding-right:${Math.round(logos.reduce((sum, l) => sum + l.wide + LOGO_GAP, 20))}px"` : ""}>${heading}${logos.length && !led ? `<span class="logos">${logoRow}</span>` : ""}</div>` : ""}<div class="body">${html}</div></div>`;
 };
 
 /** The dial that counts down while the viewer works: from [stop], through [pause 8]. */

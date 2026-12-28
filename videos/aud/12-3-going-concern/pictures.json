@@ -13,7 +13,7 @@
   "opening": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a green apron rolls up the gray shutter of a small shop in the morning, with one arm raised. Behind the half-open shutter are shelves full of neat green, white, and gray boxes."},
   "plan": {"shape": "square", "shows": "A green clipboard standing upright on a tile, holding a white page with three plain gray lines, each with a small green check mark in front of it, and a charcoal pen leaning on it."},
   "letter": {"shape": "square", "shows": "A white letter with plain gray lines and one looping gray signature at its foot, lying on an open green envelope, with a charcoal pen beside it."},
-  "board": {"shape": "square", "bears": ["brown", "panda", "polar"], "shows": "Three bears sit around one side of a round wooden meeting table: a brown bear in a green jacket, a giant panda, and a polar bear in a gray jacket. Each has one white sheet of paper in front of it, and they listen."},
+  "board": {"shape": "square", "heads": [[0.17, 0.08], [0.86, 0.1], [0.53, 0]], "bears": ["brown", "panda", "polar"], "shows": "Three bears sit around one side of a round wooden meeting table: a brown bear in a green jacket, a giant panda, and a polar bear in a gray jacket. Each has one white sheet of paper in front of it, and they listen."},
   "notes": {"shape": "square", "shows": "A thick booklet with a plain green cover standing half open on a tile, its white pages showing, with three gray paper tabs sticking out of its side."},
   "report": {"shape": "square", "shows": "One white page standing upright on a tile, with plain gray lines, one looping gray signature at its foot, and a round green seal in its corner."}
 }

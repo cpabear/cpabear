@@ -26,11 +26,11 @@ logo uber
 image car 10:9 w=470
 [right]
 big @treat It treats its drivers // as __@treat+0.8 contractors__
-text @quote "Our business would be adversely affected if Drivers were classified as __@h3=line employees__, workers or quasi-employees."
-small @quote Uber's Form 10-K for 2025
+text @quote "Our business would be __@adv=line adversely affected__ if Drivers were classified as __@h3=line employees__, workers or quasi-employees."
+small @ar Uber's __@ar Form 10-K for 2025__
 ```
 
-When somebody works for a business, the tax law puts them in one of two groups. [emp] An employee works [h1] under the business's control: when, where, and how. [con] An independent contractor [h0] runs a business of their own, and promises [h2] a result. [matters] It matters because of the payroll taxes. For an employee, the business [held] withholds tax from the pay, [adds] and adds some tax of its own. For a contractor, [nei] it does neither. [uber] That's why companies fight over it. Take Uber. [treat] It treats its drivers as contractors. And in its annual report for 2025, it tells investors, [quote] quote, "Our business would be adversely affected if Drivers were classified as [h3] employees, workers or quasi-employees." [title] In this video, we'll see [hundred four ceo] who pays each tax, and then [facts owen] how the IRS decides who's an employee. We'll look at two famous cases, [fedex] FedEx and [microsoft] Microsoft, and at [statute] the workers that the law decides for us.
+When somebody works for a business, the tax law puts them in one of two groups. [emp] An employee works [h1] under the business's control: when, where, and how. [con] An independent contractor [h0] runs a business of their own, and promises [h2] a result. [matters] It matters because of the payroll taxes. For an employee, the business [held] withholds tax from the pay, [adds] and adds some tax of its own. For a contractor, [nei] it does neither. [uber] That's why companies fight over it. Take Uber. [treat] It treats its drivers as contractors. And in its [ar] annual report for 2025, it tells investors, [quote] quote, "Our business would be [adv] adversely affected if Drivers were classified as [h3] employees, workers or quasi-employees." [title] In this video, we'll see [hundred four ceo] who pays each tax, and then [facts owen] how the IRS decides who's an employee. We'll look at two famous cases, [fedex] FedEx and [microsoft] Microsoft, and at [statute] the workers that the law decides for us.
 
 ## Where $100 of pay goes (hundred)
 
@@ -41,7 +41,7 @@ image mia 1:1 w=500
 [right]
 big @mi Mia
 list plain
-- @mi Takes pictures of tents // for Grizzly Inc.
+- @mi __@pot Takes pictures__ of tents // for Grizzly Inc.
 - @sixty Earns __@s60 $60,000__ a year
 - @just We will follow just __@just+0.6 $100__ of it
 --- @e1
@@ -63,16 +63,16 @@ svg h=600
 <g data-at="setax"><text x="1270" y="530" text-anchor="end" hl="setax+0.3">Self-employment tax</text></g>
 <g data-at="c3"><text x="1580" y="372" text-anchor="end" hl="p3">Grizzly adds $0</text></g>
 --- @half
-# The rate is 15.3%, but not on all of it
-stack @h1 max=100 The $100 that Mia earns
+# The rate is __@r15 15.3%__, but not on all of it
+stack @h1 max=100 The __@whl $100__ that Mia earns
 - @h2 gray 92.35 __@p5 $92.35__ ;; Taxed at 15.3%
 - @h6 (hatch) 7.65 $7.65 ;; __@p6=yellow Left out__
-text @both An employee pays no tax on that half, so __@both2 Mia does not, either__
+text @both An employee pays __@nth=yellow no tax__ on that half, so __@both2 Mia does not, either__
 eq @h3 $92.35 × __@p8 15.3%__ | @h4 = ((@p7 **$14.13**))
 text @h5 She deducts __@h7 half__ when she figures her adjusted gross income
 ```
 
-Let's start with the money. [mi] Mia takes pictures of tents for Grizzly Inc., which sells camping gear, [sixty] and it pays her [s60] $60,000 a year. [just] Follow just $100 of that. [e1] Say she's [n1] an employee. Before she ever sees the money, [e2] Grizzly takes out [p1] $7.65, [ssm] for Social Security and Medicare. That's her share, [fica] and it's called FICA. [e3] Then Grizzly adds [p2] $7.65 of its own, on top of the $100. So each side pays half. [c1] Now make her [n2] a contractor. Nobody takes anything out of her pay, [c3] and Grizzly [p3] adds nothing. [c2] So Mia pays both halves herself, [setax] as self-employment tax. If she has no expenses, it comes to [p4] $14.13. Why isn't it exactly double? [half] The rate is double. It's 15.3%. [h1] But you don't use the whole $100. [h2] You use [p5] 92.35% of it. [h6] The rest gets [p6] left out, to stand in for the employer's half. [both] An employee doesn't pay this tax on the employer's half, [both2] so Mia doesn't, either. [h3] Take [p8] 15.3% of what's left, [h4] and that's [p7] $14.13. [h5] Then she gets one more break. She can deduct [h7] half of the tax when she figures her adjusted gross income.
+Let's start with the money. [mi] Mia [pot] takes pictures of tents for Grizzly Inc., which sells camping gear, [sixty] and it pays her [s60] $60,000 a year. [just] Follow just $100 of that. [e1] Say she's [n1] an employee. Before she ever sees the money, [e2] Grizzly takes out [p1] $7.65, [ssm] for Social Security and Medicare. That's her share, [fica] and it's called FICA. [e3] Then Grizzly adds [p2] $7.65 of its own, on top of the $100. So each side pays half. [c1] Now make her [n2] a contractor. Nobody takes anything out of her pay, [c3] and Grizzly [p3] adds nothing. [c2] So Mia pays both halves herself, [setax] as self-employment tax. If she has no expenses, it comes to [p4] $14.13. Why isn't it exactly double? [half] The rate is double. It's [r15] 15.3%. [h1] But you don't use [whl] the whole $100. [h2] You use [p5] 92.35% of it. [h6] The rest gets [p6] left out, to stand in for the employer's half. [both] An employee [nth] doesn't pay this tax on the employer's half, [both2] so Mia doesn't, either. [h3] Take [p8] 15.3% of what's left, [h4] and that's [p7] $14.13. [h5] Then she gets one more break. She can deduct [h7] half of the tax when she figures her adjusted gross income.
 
 ## Four taxes, and who pays each one (four)
 
@@ -85,18 +85,18 @@ svg h=604
 <g data-at="med" data-fx="sweep"><bar x="602" y="162" width="978" height="52" class="gray" /></g><g data-at="med+0.4"><text x="602" y="258" hl="s2">Every dollar</text></g>
 <g data-at="ext"><text x="0" y="360" font-weight="500">Additional Medicare</text></g><g data-at="exr"><text class="ax" x="0" y="404" hl="s4=yellow">0.9% from the employee only</text></g>
 <g data-at="ext" data-fx="sweep"><bar x="1354" y="324" width="226" height="52" class="green" /></g><g data-at="ext+0.4"><text x="1580" y="420" text-anchor="end" hl="s3">Over $200,000</text></g>
-<g data-at="fut"><text x="0" y="522" font-weight="500">FUTA</text></g><g data-at="fur"><text class="ax" x="0" y="566" hl="s6">0.6% from the employer only</text></g>
+<g data-at="fut"><text x="0" y="522" font-weight="500" hl="ftx">FUTA</text></g><g data-at="fur"><text class="ax" x="0" y="566" hl="s6">0.6% from the employer only</text></g>
 <g data-at="fut" data-fx="sweep"><bar x="602" y="486" width="26" height="52" class="green" /></g><g data-at="fut+0.4"><text x="602" y="582" hl="s5">The first $7,000</text></g>
 --- @year
-# Mia costs $4,632 more as an employee
+# Mia costs __@s7 $4,632 more__ as an employee
 table Grizzly's cost for the year | Employee | Contractor
-- @y1 Mia's pay | $60,000 | $60,000
+- @y1 Mia's pay | ((@y60 $60,000)) | $60,000
 - @y2 Its share of FICA, 7.65% | ((@s8 4,590)) | 0
 - @y3 FUTA, 0.6% of $7,000 | ((@s9 42)) | 0
-- (total) @y4 __@y4+0.15=arrow Total__ | ((@s7 $64,632)) | $60,000
+- (total) @y4 __@y4+0.15=arrow Total__ | ((@tha $64,632)) | ((@tha+0.4=black $60,000))
 ```
 
-Now the four taxes, one at a time. The exam likes to ask where each one starts and stops. [ss] Social Security is [f1] 6.2% from each side, but only up to a limit. For 2026, that's [s1] the first $184,500 of wages. [med] Medicare is [f2] 1.45% from each side, and it [s2] never stops. Put the two together, and you've got the 7.65%. [ext] The other two aren't shared. Once wages pass [s3] $200,000, there's another 0.9% of Medicare tax, and it comes [exr] [s4] only from the employee. Grizzly withholds it, but it doesn't match it. [fut] And the last one is only Grizzly's. It's FUTA, for unemployment. The rate is 6% of the first [s5] $7,000, but there's a credit for state unemployment tax, so it's usually [fur] [s6] 0.6%. Nothing comes out of Mia's pay for it. [year] So here's Grizzly's year. [y1] Mia's $60,000. [y2] Its share of FICA is [s8] $4,590. [y3] FUTA is [s9] $42. [y4] That's [s7] $4,632 more than a contractor would cost.
+Now the four taxes, one at a time. The exam likes to ask where each one starts and stops. [ss] Social Security is [f1] 6.2% from each side, but only up to a limit. For 2026, that's [s1] the first $184,500 of wages. [med] Medicare is [f2] 1.45% from each side, and it [s2] never stops. Put the two together, and you've got the 7.65%. [ext] The other two aren't shared. Once wages pass [s3] $200,000, there's another 0.9% of Medicare tax, and it comes [exr] [s4] only from the employee. Grizzly withholds it, but it doesn't match it. [fut] And the last one is only Grizzly's. It's [ftx] FUTA, for unemployment. The rate is 6% of the first [s5] $7,000, but there's a credit for state unemployment tax, so it's usually [fur] [s6] 0.6%. Nothing comes out of Mia's pay for it. [year] So here's Grizzly's year. [y1] Mia's [y60] $60,000. [y2] Its share of FICA is [s8] $4,590. [y3] FUTA is [s9] $42. [y4] That's [s7] $4,632 more [tha] than a contractor would cost.
 
 ## A salary above the limits (ceo)
 
@@ -112,14 +112,14 @@ list plain
 --- @w1
 # What Grizzly pays on its CEO's $220,000
 table Grizzly pays | On wages of | Tax
-- @w1 Social Security, 6.2% | ((@w1a $184,500)) | $11,439
-- @w2 Medicare, 1.45% | ((@w2a 220,000)) | 3,190
+- @w1 Social Security, __@p62 6.2%__ | ((@w1a $184,500)) | $11,439
+- @w2 Medicare, __@p14 1.45%__ | ((@w2a 220,000)) | 3,190
 - @w3 FUTA, 0.6% | 7,000 | ((@w3a 42))
 - (total) @w4 Grizzly's tax | | ((@w4a $14,671))
 note @w5 The __@w5a=yellow extra 0.9%__ is not here ;; It is $180, on the last $20,000, and __@w6 it comes out of the CEO's own pay__.
 ```
 
-Now try bigger numbers, where the limits matter. [pay] Grizzly's CEO earns [p220] $220,000 in 2026. [much] How much payroll tax does Grizzly pay on that one salary? Take the taxes one at a time. [w1] Social Security stops at the limit, so it's 6.2% of [w1a] $184,500. [w2] Medicare doesn't stop, so it's 1.45% of all [w2a] $220,000. [w3] And FUTA is the same [w3a] $42. [w4] That's [w4a] $14,671. [w5] The mistake here is to add [w5a] the 0.9%. The wages did pass $200,000, but that part is the CEO's, and [w6] it comes out of the paycheck.
+Now try bigger numbers, where the limits matter. [pay] Grizzly's CEO earns [p220] $220,000 in 2026. [much] How much payroll tax does Grizzly pay on that one salary? Take the taxes one at a time. [w1] Social Security stops at the limit, so it's [p62] 6.2% of [w1a] $184,500. [w2] Medicare doesn't stop, so it's [p14] 1.45% of all [w2a] $220,000. [w3] And FUTA is the same [w3a] $42. [w4] That's [w4a] $14,671. [w5] The mistake here is to add [w5a] the 0.9%. The wages did pass $200,000, but that part is the CEO's, and [w6] it comes out of the paycheck.
 
 ## Who controls how the work is done (facts)
 
@@ -144,12 +144,12 @@ image mia 1:1 w=500
 [right]
 big @q Who has the right to control // __@how how__ the work gets done?
 list plain
-- @notw Not only what gets done, but how
+- @notw Not only what gets done, but __@hw2 how__
 - @her Here, it is __@her+0.2 Grizzly__
 - @so4 So Mia is __@so4+0.2 an employee__, // no matter what she signed
 ```
 
-So the label is worth money. Which one is Mia? [doc] Grizzly says that's easy. Just read her agreement. It says she's [lab] a contractor. But a label doesn't settle it. [real] The IRS wants to know what [g0] really happens. [f1] Mia works from [g1] 9 to 5, in Grizzly's studio. [f2] Grizzly [g2] taught her how to light a tent, its own way. [f3] She uses [g3] its cameras. [f4] And the job has [g4] no end date. [q] So here's the question to ask. Who has the right to control [how] how the work gets done? [notw] Not only what gets done, but how. [her] Here, it's Grizzly. [so4] So Mia's an employee, no matter what she signed.
+So the label is worth money. Which one is Mia? [doc] Grizzly says that's easy. Just read her agreement. It says she's [lab] a contractor. But a label doesn't settle it. [real] The IRS wants to know what [g0] really happens. [f1] Mia works from [g1] 9 to 5, in Grizzly's studio. [f2] Grizzly [g2] taught her how to light a tent, its own way. [f3] She uses [g3] its cameras. [f4] And the job has [g4] no end date. [q] So here's the question to ask. Who has the right to control [how] how the work gets done? [notw] Not only what gets done, but [hw2] how. [her] Here, it's Grizzly. [so4] So Mia's an employee, no matter what she signed.
 
 ## The FedEx drivers (fedex)
 
@@ -159,7 +159,7 @@ logo fedex
 [left 38]
 image van 4:3 w=520
 [right]
-big @drv About 2,300 full-time drivers // in California
+big @drv About __@n23 2,300 full-time drivers__ // in California
 list plain
 - @call They were __@call+0.4 called contractors__
 - @agr And on paper, nobody could set // __@d8 their hours__, or their route
@@ -185,18 +185,18 @@ image gavel 1:1 w=470
 [right]
 big @hold2 In 2014: __@hold2+0.6 employees__
 list plain
-- @cal It used California's test, // not the IRS's
+- @cal It used __@cal+0.4 California's test__, // not the IRS's
 - @same But both ask who can control // __@same2 how the work is done__
 --- @dog
 # A label does not change what it is
 [left 38]
 image dog 1:1 w=470
 [right]
-big @tail "Calling a dog's tail a leg // does not make it a leg."
-small @tail Credited to Abraham Lincoln, // and quoted by one of the judges
+big @tail "Calling a dog's tail a leg // __@dnm=line does not make it a leg__."
+small @dog Credited to __@lin Abraham Lincoln__, // and quoted by one of the judges
 ```
 
-That happened to a company you know. [drv] FedEx Ground had about 2,300 full-time drivers in California [call] who were called contractors. [agr] Their agreement said so, and it said that nobody at FedEx could set [d8] their hours, or tell them what route to take. [s1] But FedEx told them [d9] which packages to deliver, [d1] on which days, and [d2] at what times. [s2] The truck had to be a particular [d3] shade of white. The driver had to [d4] wear a uniform, and be clean shaven, with [d5] hair that was neat and trimmed. [s3] And the loads were planned to fill [d6] nine and a half to eleven hours a day. [hold] In 2014, a federal appeals court looked at all that, [hold2] and said that the drivers were employees. [cal] It used California's test, not the IRS's. [same] But both ask the same question: who has the right to control [same2] how the work is done? [dog] One of the judges quoted a line that's credited to Abraham Lincoln. [tail] Calling a dog's tail a leg doesn't make it a leg.
+That happened to a company you know. [drv] FedEx Ground had about [n23] 2,300 full-time drivers in California [call] who were called contractors. [agr] Their agreement said so, and it said that nobody at FedEx could set [d8] their hours, or tell them what route to take. [s1] But FedEx told them [d9] which packages to deliver, [d1] on which days, and [d2] at what times. [s2] The truck had to be a particular [d3] shade of white. The driver had to [d4] wear a uniform, and be clean shaven, with [d5] hair that was neat and trimmed. [s3] And the loads were planned to fill [d6] nine and a half to eleven hours a day. [hold] In 2014, a federal appeals court looked at all that, [hold2] and said that the drivers were employees. [cal] It used California's test, not the IRS's. [same] But both ask the same question: who has the right to control [same2] how the work is done? [dog] One of the judges quoted a line that's credited to [lin] Abraham Lincoln. [tail] Calling a dog's tail a leg [dnm] doesn't make it a leg.
 
 ## The three kinds of evidence (owen)
 
@@ -207,15 +207,15 @@ image owen 1:1 w=480
 [right]
 big @ow Owen
 list plain
-- @cov He shoots the cover // of Grizzly's catalog
+- @cov He shoots __@cvr the cover__ // of Grizzly's catalog
 - @once Just __@once+0.2 once a year__
-- @next Three kinds of evidence will tell // him and Mia apart
+- @next Three kinds of evidence will tell // __@nxm him and Mia__ apart
 --- @be
 # The same pictures, but a different job
 table The evidence | Mia | Owen
-- @be Behavioral control | @be1 __@i7 Shown how__ to do it | @be2 __@i8 Decides how__ to do it
-- @fi Financial control | @fi1 Paid __@i1 by the hour__ | @fi2 Paid __@i2 a flat fee__
-- @re The relationship | @re1 __@i3 No end date__ | @re2 __@i4 One project__
+- @be __@bhc Behavioral control__ | @be1 __@i7 Shown how__ to do it | @be2 __@i8 Decides how__ to do it
+- @fi __@fnc Financial control__ | @fi1 Paid __@i1 by the hour__ | @fi2 Paid __@i2 a flat fee__, // and buys __@ocl his own cameras__
+- @re __@rls The relationship__ | @re1 __@i3 No end date__ | @re2 __@i4 One project__, // and __@otc other clients__
 - @so __@so=arrow So Grizzly has__ | @so An employee | @so __@so+0.3 A contractor__
 --- @red
 # Now change one fact
@@ -225,10 +225,10 @@ buckets
   - @i5 That is __@i5+0.3 only the result__
 - @i6 How Owen gets there
   - @i6 That is __@i6+0.3 still up to him__
-text @ss8 Not sure which one somebody is? Ask the IRS, on __@form Form SS-8__.
+text @ss8 Not sure which one somebody is? __@irs Ask the IRS__, on __@form Form SS-8__.
 ```
 
-The IRS sorts the evidence into three groups. To see them, [ow] meet Owen. [cov] He shoots the cover of Grizzly's catalog, [once] once a year, [next] and we'll put him next to Mia. [be] The first is behavioral control. [be1] Somebody [i7] showed Mia how to do the job. [be2] Owen [i8] decides for himself. [fi] Then there's financial control. [fi1] Mia gets paid [i1] by the hour, and she can't lose money. [fi2] Owen gets [i2] a flat fee, and he pays for his own cameras and lights. If the shoot takes too long, that's his problem. [re] And then there's the relationship. [re1] Mia's job [i3] goes on and on. [re2] Owen's [i4] ends when the cover's done, and he has other clients. No single fact decides it, but these all point the same way. [so] Owen's a contractor. [red] Now change one fact. Say Grizzly tells him it wants [i0] a red tent, by a lake, by June 1. Is he an employee now? No. That's [i5] only the result. [i6] How he gets there is still up to him. [ss8] And if you can't tell which one somebody is, either side can ask the IRS to decide, on [form] {Form SS-8|Form S S eight}.
+The IRS sorts the evidence into three groups. To see them, [ow] meet Owen. [cov] He shoots [cvr] the cover of Grizzly's catalog, [once] once a year, [next] and we'll put him [nxm] next to Mia. [be] The first is [bhc] behavioral control. [be1] Somebody [i7] showed Mia how to do the job. [be2] Owen [i8] decides for himself. [fi] Then there's [fnc] financial control. [fi1] Mia gets paid [i1] by the hour, and she can't lose money. [fi2] Owen gets [i2] a flat fee, and he pays for [ocl] his own cameras and lights. If the shoot takes too long, that's his problem. [re] And then there's [rls] the relationship. [re1] Mia's job [i3] goes on and on. [re2] Owen's [i4] ends when the cover's done, and he has [otc] other clients. No single fact decides it, but these all point the same way. [so] Owen's a contractor. [red] Now change one fact. Say Grizzly tells him it wants [i0] a red tent, by a lake, by June 1. Is he an employee now? No. That's [i5] only the result. [i6] How he gets there is still up to him. [ss8] And if you can't tell which one somebody is, either side can [irs] ask the IRS to decide, on [form] {Form SS-8|Form S S eight}.
 
 ## Microsoft's freelancers (microsoft)
 
@@ -240,7 +240,7 @@ image team 3:2 w=520
 [right]
 big @m1 On paper: __@c2f contractors__
 list plain
-- @owntax They would pay their own taxes
+- @owntax They would pay __@oto their own taxes__
 - @m2 But they were on the __@c2a same teams__, // and worked the __@c2b same hours__
 --- @m3
 # The wrong label cost more than tax
@@ -248,9 +248,9 @@ logo microsoft
 buckets
 - @m3 The IRS audit
   - @emp4 Many of them were __@c2c employees__
-  - @wh So Microsoft should // have withheld tax
+  - @wh So Microsoft should // have __@wht withheld tax__
 - @m4 The court, in 1997
-  - @ben Then what about // the employee benefits?
+  - @ben Then what about // __@ebf the employee benefits__?
   - @spp They could join // the __@c2d stock purchase plan__
 --- @flsa
 # Overtime law has a test of its own
@@ -261,7 +261,7 @@ buckets
   - @dep Does the worker depend on // the business __@dep2 to make a living__?
 ```
 
-And getting it wrong can cost more than tax. Around 1990, Microsoft had freelancers [m1] who had signed agreements. The agreements said that they were [c2f] contractors, [owntax] and that they'd pay their own taxes. [m2] But they worked on the [c2a] same teams as Microsoft's employees, for the same supervisors, and the [c2b] same hours. [m3] The IRS audited, and decided that [emp4] many of them were [c2c] employees. [wh] So Microsoft should have been withholding tax all along. [m4] Then the workers went to court. [ben] If they were employees, what about the employee benefits? [spp] In 1997, a federal appeals court said that they could take part in the company's [c2d] stock purchase plan, going back to when they worked there. [flsa] One warning for the exam. [pt] All of this is the test for payroll tax. [mw] Minimum wage and overtime use a separate one, which asks [dep] if the worker really depends on the business [dep2] to make a living.
+And getting it wrong can cost more than tax. Around 1990, Microsoft had freelancers [m1] who had signed agreements. The agreements said that they were [c2f] contractors, [owntax] and that they'd pay [oto] their own taxes. [m2] But they worked on the [c2a] same teams as Microsoft's employees, for the same supervisors, and the [c2b] same hours. [m3] The IRS audited, and decided that [emp4] many of them were [c2c] employees. [wh] So Microsoft should have been [wht] withholding tax all along. [m4] Then the workers went to court. [ben] If they were employees, what about [ebf] the employee benefits? [spp] In 1997, a federal appeals court said that they could take part in the company's [c2d] stock purchase plan, going back to when they worked there. [flsa] One warning for the exam. [pt] All of this is the test for payroll tax. [mw] Minimum wage and overtime use a separate one, which asks [dep] if the worker really depends on the business [dep2] to make a living.
 
 ## When the law has already decided (statute)
 
@@ -270,17 +270,17 @@ And getting it wrong can cost more than tax. Around 1990, Microsoft had freelanc
 [left 38]
 image gavel 1:1 w=470
 [right]
-big @cong Congress already decided
+big @cong Congress __@ald already decided__
 list plain
 - @first The first group: // __@first+0.8 statutory employees__
 - @four There are __@four+0.3 four kinds__
 --- @a1
 # Statutory employees: the test does not matter
 cards h=230
-- @a1 ![insurance] Life insurance agent ;; Full time
-- @a2 ![salesperson] Traveling salesperson ;; Full time, with // orders from // businesses
-- @a3 ![driver] Delivery driver ;; Food, laundry, or drinks other than milk
-- @a4 ![home] Home worker ;; Your materials, made __@l6 your way__
+- @a1 ![insurance] Life __@lia insurance__ agent ;; Full time
+- @a2 ![salesperson] __@tsp Traveling__ salesperson ;; Full time, with // orders from // businesses
+- @a3 ![driver] __@a3+0.2 Delivery driver__ ;; Food, laundry, or drinks __@mlk=yellow other than milk__
+- @a4 ![home] __@whm Home worker__ ;; Your materials, made __@l6 your way__
 --- @own
 # Four jobs, and one set of rules
 buckets
@@ -296,8 +296,8 @@ text @sc They deduct their expenses on __@sc+0.8 Schedule C__
 --- @non
 # Statutory nonemployees: always self-employed
 cards h=320
-- @b1 ![realtor] Licensed real estate agent
-- @b2 ![seller] Direct seller ;; __@l7 In homes__, not in a store
+- @b1 ![realtor] __@b1+0.3 Licensed real estate agent__
+- @b2 ![seller] __@b2+0.4 Direct seller__ ;; __@l7 In homes__, not in a store
 --- @b3
 # This time, the contract does matter
 [left 38]
@@ -309,7 +309,7 @@ list numbers
 text @self Then they are __@self+0.6 self-employed__, // __@tr even if the business trains them__
 ```
 
-For a few kinds of work, you don't run the test at all, [cong] because Congress already decided. [first] The first group is called statutory employees, [four] and there are four. [a1] Full-time life insurance agents. [a2] Full-time traveling salespeople, who take orders from businesses. [a3] Drivers who deliver food, laundry, or drinks other than milk, on commission. [a4] And people who work at home, with your materials, and make things [l6] the way you want them. [own] They have to do the work themselves, [keep] and keep doing it, [mon] without much of their own money in it, apart from a car or a truck. [a5] For them, the business withholds Social Security and Medicare, and pays its half. That's [a6] FICA. [l1] But it doesn't withhold income tax. [box] They get a W-2 with a special box checked, [sc] and they deduct their expenses on Schedule C. [non] The second group goes the other way. They're statutory nonemployees, and there are only two. [b1] Licensed real estate agents, [b2] and direct sellers, who sell things [l7] in people's homes. [b3] They have to be paid [l2] by the sale, not by the hour, [l3] and a written contract has to say that they [l4] won't be treated as employees. [self] Then they're self-employed, [tr] even if the business trains them and tells them when to show up. This is the one place where the contract does matter.
+For a few kinds of work, you don't run the test at all, [cong] because Congress [ald] already decided. [first] The first group is called statutory employees, [four] and there are four. [a1] Full-time [lia] life insurance agents. [a2] Full-time [tsp] traveling salespeople, who take orders from businesses. [a3] Drivers who deliver food, laundry, or drinks [mlk] other than milk, on commission. [a4] And people who [whm] work at home, with your materials, and make things [l6] the way you want them. [own] They have to do the work themselves, [keep] and keep doing it, [mon] without much of their own money in it, apart from a car or a truck. [a5] For them, the business withholds Social Security and Medicare, and pays its half. That's [a6] FICA. [l1] But it doesn't withhold income tax. [box] They get a W-2 with a special box checked, [sc] and they deduct their expenses on Schedule C. [non] The second group goes the other way. They're statutory nonemployees, and there are only two. [b1] Licensed real estate agents, [b2] and direct sellers, who sell things [l7] in people's homes. [b3] They have to be paid [l2] by the sale, not by the hour, [l3] and a written contract has to say that they [l4] won't be treated as employees. [self] Then they're self-employed, [tr] even if the business trains them and tells them when to show up. This is the one place where the contract does matter.
 
 ## What Grizzly has to do (duties)
 
@@ -324,10 +324,10 @@ buckets
   - @c1 Withhold __@t4 nothing__
   - @c2 Pay __@t5 no payroll tax__
   - @c3 Report it on __@t6 Form 1099-NEC__, // from __@lim=yellow $2,000__ up
-text @w Get it wrong, and Grizzly can owe the missed tax, __@l5=yellow plus penalties and interest__
+text @w Get it wrong, and Grizzly can owe __@omt the missed tax__, __@l5=yellow plus penalties and interest__
 ```
 
-That decides what Grizzly has to do. [e] For Mia, [e1] it withholds [t1] income tax and FICA. [e2] It pays [t2] its own share of FICA, and the FUTA. [e3] And after the year ends, she gets a [t3] Form W-2. [c] For Owen, [c1] it withholds [t4] nothing, [c2] and it pays [t5] no payroll tax. [c3] It just reports what it paid him, on [t6] Form {1099-NEC|ten ninety-nine N E C}, if that's [lim] $2,000 or more in 2026. It used to be $600, so watch for the old number. [w] And if Grizzly treats Mia like Owen? Then it can owe all the tax that it should've withheld and paid, with [l5] penalties and interest on top.
+That decides what Grizzly has to do. [e] For Mia, [e1] it withholds [t1] income tax and FICA. [e2] It pays [t2] its own share of FICA, and the FUTA. [e3] And after the year ends, she gets a [t3] Form W-2. [c] For Owen, [c1] it withholds [t4] nothing, [c2] and it pays [t5] no payroll tax. [c3] It just reports what it paid him, on [t6] Form {1099-NEC|ten ninety-nine N E C}, if that's [lim] $2,000 or more in 2026. It used to be $600, so watch for the old number. [w] And if Grizzly treats Mia like Owen? Then it can owe [omt] all the tax that it should've withheld and paid, with [l5] penalties and interest on top.
 
 ## The whole thing on one screen (recap)
 
