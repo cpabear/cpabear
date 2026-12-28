@@ -54,8 +54,8 @@ shot exam-view.png
 - @cells box 1314,1232,520,466 ;; 2
 [right]
 list numbers
-- @exh Exhibits ;; Data, balances, // and an email
-- @cells Answers ;; Part 1 has seven
+- @exh Exhibits ;; Data and // an email
+- @cells Answers ;; Seven, // in Part 1
 [full]
 small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
 --- @ask
