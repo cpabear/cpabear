@@ -190,6 +190,7 @@ const inline = (text, time = null) => {
     .replace(/!\[([\w-]+)\]/g, (_, id) => pic(id))
     .replace(/\{([a-z][\w-]*)\}/g, (_, name) => { const logo = logoOf(name); return `<img class="company" src="${logo.src}" alt="" style="--h:${logoTall(logo, 4.6, 0.7, 1.35).toFixed(3)}em" />`; })
     .replace(/\[(g|q):(.+?)\]/g, '<span class="$1">$2</span>')
+    .replace(/ (?=(?:Inc|Co|Corp)\.|LLP\b|LLC\b|LP\b)/g, "&nbsp;") // a company's name stays on one line
     .replace(/ \/\/ /g, "<br />");
 };
 /** The marker under the words of a row that lights up, one cell after another from the left. */
@@ -297,10 +298,18 @@ const pictureOver = (id, talks, { time, spoken, tall, less, green = false }) => 
 const HUES = { green: "#00ab4f", gray: "#a7adb5", dark: "#1c1e21" }; // lines and dots
 const FILLS = { green: "#d3ffd9", gray: "#e4e7eb", dark: "#c3c8ce" }; // bars and areas
 
+/** A name over somebody in a picture, with the pen's arrow down to their head. pictures.json says where the top of the head is, from the left and the top of the picture: "heads": [[0.85, 0.2]]. */
+const OVER = 136; // the room that a name and its arrow take over a head
+const nameTag = (id, named, w, h) => {
+  const head = shows[id]?.heads?.[0], [t, words] = takeCue(named), time = t ?? boardStart + 0.8;
+  if (!head) return fail(`"${id}" cannot have a name: pictures.json does not say where the head is`), "";
+  const [x, y] = [head[0] * w, head[1] * h];
+  return `<svg class="noted" width="${px(w)}" height="${px(h)}">${stroke("circle", time, { svg: true, stay: true, shape: "arrow", seed: words, at: [[x + 50, y - 78], [x + 6, y - 8]], bend: -0.24 })}<g${fx(time, "fade")}><text x="${x + 50}" y="${y - 98}" text-anchor="middle">${escape(words)}</text></g></svg>`;
+};
 /** A picture from the video's folder, or, until its file is there, a marked place that says what goes in it. */
 const image = (args, t, width) => {
-  // image name 4:3 w=900 ;; what it shows. The name goes without its extension.
-  const [o, rest] = options(args);
+  // image name 4:3 w=900 ;; what it shows. The name goes without its extension. "| @mi Mia" at its end names who is in it.
+  const [before, named] = args.split(/\s+\|\s+/), [o, rest] = options(before);
   const [, name, across, down, about] = /^([\w-]+)(?:\s+(\d+):(\d+))?\s*(?:;;\s*(.*))?$/.exec(rest) ?? [];
   if (!name) return fail(`${folder}: cannot read "image ${args}"`), "";
   const w = Math.round(Math.min(Number(o.w ?? width), width));
@@ -309,7 +318,7 @@ const image = (args, t, width) => {
   if (file) copyFileSync(join(folder, file), join(out, file));
   else console.log(`note: no picture yet for "${name}" (${w * 2} x ${h * 2} pixels): ${about ?? ""}`);
   const inside = file ? `<img src="${file}" alt="" />` : `${icon("image")}<span>${inline(about ?? "")}</span><span class="q">${name}, ${across ?? 4}:${down ?? 3}</span>`;
-  return `<div class="picture${file ? "" : " empty"}" style="width:${px(w)};height:${px(h)}"${fx(t)}>${inside}</div>`;
+  return `<div class="picture${file ? "" : " empty"}" style="width:${px(w)};height:${px(h)}${named ? `;margin-top:${px(Math.max(0, OVER - (shows[name]?.heads?.[0]?.[1] ?? 0) * h))}` : ""}"${fx(t)}>${inside}${named ? nameTag(name, named, w, h) : ""}</div>`;
 };
 // A bar of a column chart: a line where it ends, over a fill that fades toward where it starts.
 const EDGE = { size: 5, green: "#4cc983", gray: "#8a919b", dark: "#5c636e" };

@@ -38,9 +38,8 @@ When somebody works for a business, the tax law puts them in one of [ti1] two gr
 ```screen
 # Start with one worker, and $100 of her pay
 [left 38]
-image mia 1:1 w=500
+image mia 1:1 w=500 | @mi Mia
 [right]
-big @mi Mia
 list plain
 - @mi __@pot Takes pictures__ of tents // for Grizzly Inc.
 - @sixty Earns __@s60 $60,000__ a year
@@ -56,14 +55,14 @@ svg h=644
 <g data-at="ssm"><text x="1178" y="190" text-anchor="end">Social Security and Medicare</text></g><g data-at="fica"><text x="1290" y="190" text-anchor="end" hl="fica+0.5">(FICA)</text></g>
 <g data-at="fica+0.3"><text class="ax" x="1445" y="304" text-anchor="end">FICA is the Federal Insurance Contributions Act</text></g>
 <g data-at="e3" data-fx="fade"><bar x="1473" y="62" width="107" class="green" /></g>
-<g data-at="e3+0.3"><text x="1580" y="32" text-anchor="end" hl="p2">Grizzly adds $7.65</text></g>
+<g data-at="e3+0.3"><text x="1580" y="32" text-anchor="end" hl="p2">Grizzly Inc. adds $7.65</text></g>
 <g data-at="c1"><text x="0" y="416" font-weight="500" hl="n2">As a contractor</text></g>
 <g data-at="c1" data-fx="sweep"><bar x="0" y="446" width="1224" class="gray" /></g>
 <g data-at="c1+0.4"><text x="0" y="574">$85.87</text><text class="ax" x="0" y="631">Left, before income tax</text></g>
 <g data-at="c2" data-fx="fade"><bar x="1241" y="446" width="203" class="dark" /></g>
 <g data-at="c2+0.3"><text x="1445" y="574" text-anchor="end" ring="p4">$14.13</text><text class="ax" x="1445" y="631" text-anchor="end">Mia pays both halves</text></g>
 <g data-at="setax"><text x="1270" y="574" text-anchor="end" hl="setax+0.3">Self-employment tax</text></g>
-<g data-at="c3"><text x="1580" y="416" text-anchor="end" hl="p3">Grizzly adds $0</text></g>
+<g data-at="c3"><text x="1580" y="416" text-anchor="end" hl="p3">Grizzly Inc. adds $0</text></g>
 --- @half
 # The rate is __@r15 15.3%__, but not on all of it
 stack @h1 max=100 The __@whl $100__ that Mia earns
@@ -94,11 +93,11 @@ svg h=626
 table On __@s5* the first $7,000__ of a worker's wages | Rate
 - @frate The federal rate | ((@six=black 6.0%))
 - @crd Less __@crd+0.4 a credit for state unemployment tax__ | (5.4%)
-- (total) @fur What Grizzly pays | ((@s6 0.6%))
+- (total) @fur What Grizzly Inc. pays | ((@s6 0.6%))
 text @non Nothing comes out of __@mpy Mia's pay__
 --- @year
 # Mia costs __@s7 $4,632 more__ as an employee
-table Grizzly's cost for the year | Employee | Contractor
+table Grizzly Inc.'s cost for the year | Employee | Contractor
 - @y1 Mia's pay | ((@y60 $60,000)) | $60,000
 - @y2 Its share of FICA, 7.65% | ((@s8 4,590)) | 0
 - @y3 FUTA, 0.6% of $7,000 | ((@s9 42)) | 0
@@ -114,17 +113,17 @@ Now the four taxes, one at a time. The exam likes to ask where each one starts a
 [left 38]
 image boss 1:1 w=500
 [right]
-big @pay Grizzly's CEO
+big @pay The CEO of Grizzly Inc.
 list plain
 - @pay Earns __@p220 $220,000__ in 2026
-- @much What does Grizzly pay // in __@much+0.6 payroll tax__ on it?
+- @much What does Grizzly Inc. pay // in __@much+0.6 payroll tax__ on it?
 --- @w0
-# What Grizzly pays on its CEO's $220,000
-table Grizzly pays | On wages of | Tax
+# What Grizzly Inc. pays on its CEO's $220,000
+table Grizzly Inc. pays | On wages of | Tax
 - @w1 Social Security, __@p62 6.2%__ | ((@w1a $184,500)) | $11,439
 - @w2 Medicare, __@p14 1.45%__ | ((@w2a 220,000)) | 3,190
 - @w3 FUTA, 0.6% | 7,000 | ((@w3a 42))
-- (total) @w4 Grizzly's tax | | ((@w4a $14,671))
+- (total) @w4 Grizzly Inc.'s tax | | ((@w4a $14,671))
 note @w5 The __@w5a=yellow* extra 0.9%__ is not here ;; It is $180, on __@l20 the last $20,000__, and __@w6 it comes out of the CEO's own pay__.
 ```
 
@@ -142,9 +141,9 @@ doc Agreement ;; Grizzly Inc. and Mia
 [right]
 cap @real What __@g0* really happens__
 list
-- @f1 She works __@g1 9 to 5__, // in Grizzly's studio
-- @f2 Grizzly __@g2 taught her how__ // to light a tent
-- @f3 She uses __@g3 Grizzly's cameras__
+- @f1 She works __@g1 9 to 5__, // in Grizzly Inc.'s studio
+- @f2 The company __@g2 taught her how__ // to light a tent
+- @f3 She uses __@g3 its cameras__
 - @f4 There is __@g4 no end date__
 --- @q
 # __@ti2 One question__ decides it
@@ -154,7 +153,7 @@ image mia 1:1 w=500
 big @q Who has the right to control // __@how how__ the work gets done?
 list plain
 - @notw Not only what gets done, but __@hw2 how__
-- @her Here, it is __@her+0.2 Grizzly__
+- @her Here, it is __@her+0.2 Grizzly Inc.__
 - @so4 So Mia is __@so4+0.2 an employee__, // no matter what she signed
 ```
 
@@ -213,11 +212,10 @@ That happened to a company you know. [drv] FedEx Ground had about [n23] 2,300 fu
 ```screen
 # __@ti1 Meet Owen__, who also takes pictures
 [left 38]
-image owen 1:1 w=480
+image owen 1:1 w=480 | @ow Owen
 [right]
-big @ow Owen
 list plain
-- @cov He shoots __@cvr the cover__ // of Grizzly's catalog
+- @cov He shoots __@cvr the cover__ // of Grizzly Inc.'s catalog
 - @once Just __@once+0.2 once a year__
 - @next Three kinds of evidence will tell // __@nxm him and Mia__ apart
 --- @be
@@ -226,12 +224,12 @@ table The evidence | Mia | Owen
 - @be __@bhc* Behavioral control__ | @be1 __@i7 Shown how__ to do it | @be2 __@i8 Decides how__ to do it
 - @fi __@fnc* Financial control__ | @fi1 Paid __@i1 by the hour__ | @fi2 Paid __@i2 a flat fee__, // and buys __@ocl his own cameras__
 - @re __@rls* The relationship__ | @re1 __@i3 No end date__ | @re2 __@i4 One project__, // and __@otc other clients__
-- @so __@so=arrow So Grizzly has__ | @so An employee | @so __@so+0.3 A contractor__
+- @so __@so=arrow So Grizzly Inc. has__ | @so An employee | @so __@so+0.3 A contractor__
 --- @red
 # Now __@ti2 change one fact__
 big @i0 "__@i0=line A red tent, by a lake, by June 1__"
 buckets h=170
-- @i5 ![redtent] What Grizzly gets
+- @i5 ![redtent] What Grizzly Inc. gets
   - @i5 That is __@i5+0.3* only the result__
 - @i6 ![owen] How Owen gets there
   - @i6 That is __@i6+0.3 still up to him__
@@ -324,7 +322,7 @@ text @self Then they are __@self+0.6 self-employed__, // __@tr even if the busin
 
 For a few kinds of work, you [ti1] don't run the test at all, [cong] because Congress [ald] already decided. [first] The first group is called statutory employees, [four] and there are four. [a1] Full-time [lia] life insurance agents. [a2] Full-time [tsp] traveling salespeople, who take orders from businesses. [a3] Drivers who deliver food, laundry, or drinks [mlk] other than milk, on commission. [a4] And people who [whm] work at home, with your materials, and make things [l6] the way you want them. [own] They have to do the work themselves, [keep] and keep doing it, [mon] without much of their own money in it, apart from a car or a truck. [a5] For them, the business withholds Social Security and Medicare, and pays its half. That's [a6] FICA. [l1] But it doesn't withhold income tax. [box] They get a W-2 with [spb] a special box checked, [sc] and they deduct their expenses on Schedule C. [non] The second group goes the other way. They're [ti2] statutory nonemployees, and there are only two. [b1] Licensed real estate agents, [b2] and direct sellers, who sell things [l7] in people's homes. [b3] They have to be paid [l2] by the sale, not by the hour, [l3] and a written contract has to say that they [l4] won't be treated as employees. [self] Then they're self-employed, [tr] even if the business trains them and tells them when to show up. This is the one place where [cdm] the contract does matter.
 
-## What Grizzly has to do (duties)
+## What Grizzly Inc. has to do (duties)
 
 ```screen
 # Two workers, and __@ti1 two sets of paperwork__
@@ -338,7 +336,7 @@ buckets h=210
   - @c2 Pay __@t5 no payroll tax__
   - @c3 Report it on __@t6* Form 1099-NEC__, // from __@lim* $2,000__ up, not __@old=yellow $600__
 --- @w
-# What if Grizzly __@w+0.6 treats Mia like Owen__?
+# What if Grizzly Inc. __@w+0.6 treats Mia like Owen__?
 [left 38]
 image audit 1:1 w=460
 [right]

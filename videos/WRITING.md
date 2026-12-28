@@ -58,6 +58,8 @@ Three videos try another format, which the project's owner asked for: FAR 2.3, A
 
 ## The voice
 
+- **A company keeps its full name on every slide:** Grizzly Inc., never Grizzly alone, in titles, tables, and labels too. With bears in the pictures and names like Mia beside them, a bare "Grizzly" could be a person. Where one slide would say it three times, the second and third can be "the company". The voice can say just "Grizzly". Real companies go by the name everybody knows (IBM, Uber), with their logo.
+- **Name the people in a picture.** When a slide introduces somebody by name beside their picture, put the name on the picture (`image mia 1:1 w=500 | @mi Mia`), not as a heading over the words beside it, so nobody has to guess who it is.
 - **Items that count the same look the same, and are all said.** When a rule has six parts and all of them must be met, each gets a picture and its few words, and the voice names each one. Never four with pictures and two in a line below.
 - **Words that everyone knows.** Many viewers learned English later. Outside the exam's own terms, use the common word and say the thing itself, on the slide as in the voice: "a very small amount", not "a sliver", and no idioms, slang, or jokes that need explaining.
 - Out loud, to one person. Short sentences, contractions, the plain word before the technical one. 900 to 1,300 words (a simulation up to 1,600). Don't pad, and don't read the screen aloud: the screen has the numbers and names, and the voice says why.

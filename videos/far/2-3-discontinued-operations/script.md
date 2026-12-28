@@ -176,7 +176,7 @@ cards h=280
 - @tea ![tea] __@tea+0.4 Tea, sold in grocery stores__
 - @cafe ![cafe] __@cafe+0.4 A chain of 60 cafes__
 --- @ex
-# Koala __@ti2 closes 3 of its 60 cafes__
+# Koala Inc. __@ti2 closes 3 of its 60 cafes__
 [left 46]
 svg h=430
 <many picture="shop" count="60" across="10" x="0" y="8" size="54" step="68" closed="17 36 52" data-at="e1" />
@@ -186,7 +186,7 @@ list
 - (x@o1) @few __@o1+0.3=yellow* No strategic shift__: this // __@alt happens all the time__
 big @e1b ((@e1b+0.75 Continuing operations))
 --- @e2
-# Koala sells its __@ti3 head office__
+# Koala Inc. sells its __@ti3 head office__
 [left 46]
 image office 1:1 w=460
 [right]
@@ -194,7 +194,7 @@ list
 - (x@o2) @c2 __@o2=yellow* Not a component__: __@ass an asset__, // with no sales of its own
 big @e2b ((@e2b+0.1 Continuing operations))
 --- @e3
-# Koala __@ti4 sells all 60 cafes__
+# Koala Inc. __@ti4 sells all 60 cafes__
 [left 46]
 svg h=430
 <many picture="shop" count="60" across="10" x="0" y="8" size="54" step="68" gone="60" data-at="c3" />
@@ -272,7 +272,7 @@ strip 3
 text @low Held for sale? Carry it at the __@low+0.3* lower__ of two numbers.
 cards h=270
 - @ca ![ledger] __@ca+0.4 Carrying amount__ ;; What the books say
-- @fs ![offer] __@fs+0.4 Fair value less costs to sell__ ;; What a sale would leave Koala with
+- @fs ![offer] __@fs+0.4 Fair value less costs to sell__ ;; What a sale would leave Koala Inc. with
 --- @carry
 # Compare __@ti2 the cafes__ with __@ti3 what a sale would bring__
 stack max=700
@@ -297,7 +297,7 @@ The second piece is [ti1] the write-down. Something that's held for sale [low] i
 ```screen
 strip 4
 # Each piece brings __@ti1 its own tax__ with it
-table Koala's cafes | Before tax | __@r25 Tax at 25%__ | __@nt Net of tax__
+table Koala Inc.'s cafes | Before tax | __@r25 Tax at 25%__ | __@nt Net of tax__
 - @t1 Loss from operations | ((@l60 ($60,000))) | @t1b ((@x1 $15,000)) | @t1c ((@x2 ($45,000)))
 - @t2 Impairment loss | ((@w80 (80,000))) | @t2b ((@x3 20,000)) | @t2c ((@x4 (60,000)))
 - @t3 (double) __@t3+0.3=arrow Discontinued operations__ | ((@x5 ($140,000))) | @t3 $35,000 | @net ((@b5 ($105,000)))

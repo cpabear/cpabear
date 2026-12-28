@@ -83,7 +83,7 @@ table Koala Inc. |
 - @cash Cash on __@k0 March 15__ | ((@k1 $900,000))
 - @loss Lost each month | ((@k2 $70,000))
 - @loan A loan to pay back in __@k4 November__ | ((@k3 $400,000))
-text @say The numbers are right, and Koala __@sy=yellow might not live__ through the year
+text @say The numbers are right, and Koala Inc. __@sy=yellow might not live__ through the year
 ```
 
 We'll follow one company from start to finish. Koala Inc. [tents] sells [tsh] tents and hiking boots, [priv] and it [npc] isn't a public company. [num] We're its auditors, and [ti1] every number [chk] checks out. [cash] Today is [k0] March 15, and it has [k1] $900,000 in the bank. But [ti2] look a little longer. [loss] It loses about [k2] $70,000 a month. [loan] And in [k4] November, it has to pay back a loan of [k3] $400,000. [say] So the numbers are right, and the company still [sy] might not live through the year.
@@ -100,9 +100,9 @@ timeline -1.6..15.8 pad=0
 - @av 2.5 __@x4 March 15__ ;; Available
 - @dec 12 w=230 __@x1 December 31__
 - @mar 14.5 __@mar+0.2 March 15__
-- @gs span green 2.5..14.5 Koala: one year from here
+- @gs span green 2.5..14.5 Koala Inc.: one year from here
 - @is span gray row=2 0..12 PCAOB: no more than __@w1y one year__ from __@bsd the balance sheet__
-note @gaap Under GAAP, a public company's management counts __@x5 the way Koala's does__ ;; Only its auditor's period is shorter
+note @gaap Under GAAP, a public company's management // counts __@x5 the way Koala Inc.'s does__ ;; Only its auditor's period is shorter
 --- @short
 # What if management stops at December?
 timeline -1.6..15.8 pad=0
@@ -144,7 +144,7 @@ cards h=130
 - ![loan] The loan
 - ![strike] The strike
 - ![truck] The brand
-big @oneq Is it __@prob* probable__ that Koala cannot __@cpy* pay what it owes__, // when it is due, in __@nyr* the next year__?
+big @oneq Is it __@prob* probable__ that Koala Inc. cannot __@cpy* pay what it owes__, // when it is due, in __@nyr* the next year__?
 text @sd If it is, there is __@sd+0.8 substantial doubt__
 ```
 
@@ -185,7 +185,7 @@ list numbers
 - @pt1 It will probably __@pt1+0.8* happen__
 - @pt2 It will probably __@pt2+0.8 be enough__ // to get through the year
 --- @p0
-# Koala's management has __@ti2 three plans__
+# Koala Inc.'s management has __@ti2 three plans__
 cards h=220
 - @p1 ![bank] __@xl Extend the loan__ ;; The bank is __@y1 thinking it over__ ;; @a1 __@y6=yellow* It does not count__
 - @p2 ![sale] __@sst Sell a store__ ;; __@fyr For sale a year__, and __@y2 no offers__ ;; @a2 __@y7=yellow* It does not count__
@@ -223,7 +223,7 @@ text @thin It is thin, but the test is __@prb probable__, not comfortable
 fork
 - @w1 Does she __@w5 mean it__? ;; A signed letter | @w1+0.6 No > It does not count
 - @w2 (no) Can she __@w6 do it__? ;; Another lender has __@bkm her shares__ | @w3 No > __@w7=yellow It does not count__
-- (end) Koala makes it through the year
+- (end) Koala Inc. makes it through the year
 --- @w4
 # __@ti2 Whatever we decide__, two more steps
 cards h=250

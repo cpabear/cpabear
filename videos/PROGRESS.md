@@ -25,6 +25,7 @@ Things in the older scripts that the pilots have since changed, to put right as 
 - **Charts:** about 60 have a line's label with no arrow to its line. Move the label (`at=`) so that it gets one, as BAR 6.3's do.
 - **Captions:** the voice begins 2.85 seconds later, after the opening music, so each video's captions have to be made again (`narrate.py`, which needs no new recording).
 - **Numbers of videos:** some 20 scripts say or show another video's number ("in video 5.4"). Name its topic instead.
+- **Companies' names:** every slide gives a made-up company its full name (Grizzly Inc., not Grizzly), and a person who is introduced beside a picture has their name on it (see `WRITING.md`).
 
 ## To record again in the pilot
 
