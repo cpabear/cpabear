@@ -151,8 +151,7 @@ def collect():
                 spent["text"] += used.get("input_tokens_details", {}).get("text_tokens", 0)
         # In a batch: $15 a million tokens of pictures out, $4 of pictures in, and $2.50 of text in (December 2026).
         print(f"about ${spent['out'] * 15e-6 + spent['in'] * 4e-6 + spent['text'] * 2.5e-6:.2f} for this batch: {spent}")
-        waiting.remove(name)
-        BATCHES.write_text(json.dumps(waiting))
+        BATCHES.write_text(json.dumps([other for other in json.loads(BATCHES.read_text()) if other != name]))  # one sent meanwhile stays on the list
     for video in sorted(videos):
         sheet(video)
 

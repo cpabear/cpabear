@@ -27,12 +27,12 @@ def format_of(text, talk, entry, folder, sec, boards_end):
     if sec == "reg" and not re.search(r"^voice: Rob$", text, re.M): fix.append("the front matter needs `voice: Rob`")
     if "years: as recorded" in text and not re.match(r"5-1-emp|2-3-dis|12-3-going", folder): fix.append("take out `years: as recorded`: it is for old recordings")
     boards = [b for _, s in screens for b in re.split(r"^---.*\n", s, flags=re.M)]
-    if boards_end and boards_end / max(1, len(boards)) > 20: look.append(f"{len(boards)} boards in {boards_end / 60:.1f} minutes, one for every {boards_end / len(boards):.0f} s: about 17 is right, so what could have a slide of its own?")
+    if boards_end and boards_end / max(1, len(boards)) > 21: look.append(f"{len(boards)} boards in {boards_end / 60:.1f} minutes, one for every {boards_end / len(boards):.0f} s: 17 to 20 is right, so what could have a slide of its own?")
     titles = [re.search(r"^# (.*)$", b, re.M) for b in boards]; plain = [t[1] for t in titles if t and "@" not in t[1]]
     if len(plain) > len(boards) * 0.5: look.append(f"{len(plain)} of {len(boards)} titles have no mark: does the voice say any of them? " + "; ".join(plain[:4]))
     if not re.search(r"@\w+(?:[+][\d.]+)?(?:=\w+)?\*", text): look.append("no mark is kept with a star: which words should a viewer leave with?")
     for scene, s in screens:
-        for m in re.finditer(rf"\b(?:{BEARS})\b(?!'s \w+ (?:Inc|Co|Corp)\b)(?=[ ',.?|_)]|$)(?! (?:Inc|Co|Corp|LLC|LLP|LP|Industries|Bear|&|and Sons|Partners|Bank|Foods|Cafe|County|Holdings|Trust|Foundation)\b)", s, re.M): look.append(f"a company goes by its full name on a slide: {scene}: ...{s[max(0, m.start() - 25):m.end() + 18]!r}")
+        for m in re.finditer(rf"\b(?:{BEARS})\b(?!'s \w+ (?:Inc|Co|Corp)\b)(?=[ ',.?|_)]|$)(?! (?:[A-Z]\w+ )?(?:Inc|Co|Corp|LLC|LLP|LP|Industries|Bear|&|and Sons|Partners|Bank|Foods|Cafe|County|Holdings|Trust|Foundation)\b)", s, re.M): look.append(f"a company goes by its full name on a slide: {scene}: ...{s[max(0, m.start() - 25):m.end() + 18]!r}")
     here = f"{V}{sec}/{folder}/pictures.json"; own = json.load(open(here)) if os.path.exists(here) else {}
     used = {n.split()[0] for f in re.findall(r"!\[([^\]]+)\]|^(?:\s*- )?image (?:@\S+ )?([\w-]+)|\b(?:name|picture)=\"([\w-]+)\"|\bcut=([\w-]+)", text, re.M) for n in f if n}
     for n in sorted(set(own) - used): fix.append(f"pictures.json describes {n!r}, which no slide shows")
@@ -55,7 +55,7 @@ def one(name):
     for m in re.finditer(r"[×÷=]", talk): fix.append(f"{m[0]} in the narration: say it in words")
     said = re.sub(r"\[[^\]]*\]", "", talk); n = len(said.split()); sim = bool(entry and entry["type"].startswith("sim"))
     new = bool(d.get("spoken"))
-    if not (1300 if new else 850) <= n <= ((2000 if sim else 1800) if new else (1650 if sim else 1350)): look.append(f"{n} words of narration")
+    if not (1350 if new else 850) <= n <= ((1800 if sim else 1650) if new else (1650 if sim else 1350)): look.append(f"{n} words of narration")
     if re.search(r'font-weight[:="\s]+(600|700|bold)', text): fix.append("font-weight above 500 in a drawing")
     for c in set(re.findall(r'(?:fill|stroke)="(#[0-9a-fA-F]{3,6})"', text)) - {"#fff", "#ffffff"}: fix.append(f"color {c} by value: use the kit's variables")
     if "stroke-dasharray" in text and "<rect" in text and re.search(r"<rect[^>]*stroke-dasharray", text): fix.append("a dashed rectangle")
@@ -74,7 +74,7 @@ def one(name):
     if new: a, b, more = format_of(text, talk, entry, folder, sec, end); fix += a; look += b
     if end and end > ((840 if sim else 720) if new else (840 if sim else 630)): look.append(f"{end / 60:.1f} minutes: cut something")
     orphans = subprocess.run(["node", V + "tools/orphans.mjs", folder], capture_output=True, text=True).stdout.splitlines()[1:]
-    look += ["one short word alone on a line: " + o.split(" | ", 1)[1] for o in orphans if " | " in o]
+    look += ["one short word alone on a line: " + o.split(" | ", 1)[1] for o in orphans if " | " in o and not re.search(r'"\.\.\.(Yes|No|Inc\.|Co\.|Corp\.|-|[($]*[\d,.]+[)%]*)"', o)]  # a cell of a table may be one short word
     print(f"\n{'READY' if not fix else 'FIX'}  {name}  {end and round(end / 60, 1)} min, {n} words, drawings: {', '.join(drawn) or 'none'}, {more or f'{images} image(s)'}")
     for l in fix: print("   FIX  ", l[:260])
     for l in look: print("   look ", l[:260])
