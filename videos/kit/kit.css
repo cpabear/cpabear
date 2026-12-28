@@ -75,9 +75,10 @@ mark > span { position: relative; }
 .strip b { display: block; margin-top: 8px; color: var(--quiet); }
 .strip span { display: block; color: var(--quiet); }
 .footer { position: absolute; left: 120px; right: 120px; top: 990px; height: 48px; display: flex; align-items: center; justify-content: space-between; font-size: 28px; color: var(--quiet); }
-.footer img { height: 48px; } #root > .footer { z-index: 1; } /* over the title card */
+.footer img { height: 48px; } .footer .code { margin-right: 6px; } #root > .footer { z-index: 1; } /* over the title card */
 .title { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: #ffffff; }
-.title img { height: 300px; }
+.title .art { position: relative; isolation: isolate; height: 300px; } .title img { height: 300px; }
+.title i { position: absolute; z-index: -1; border-radius: 50%; background: var(--halo, #e2fbe6); opacity: 0; }
 .title h1 { max-width: 1600px; margin-top: 40px; font-size: 112px; letter-spacing: -0.0465em; line-height: 1.08; text-wrap: balance; }
 .title p { max-width: 1500px; margin-top: 28px; color: var(--quiet); }
 /* The title card moves over, and the video's parts come beside it, past an upright wave. build.mjs sets the rows and the size of their text. */

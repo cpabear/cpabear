@@ -56,7 +56,7 @@ The first way is to fix it, with a swap. [pay] Grizzly still pays its lender SOF
 [left 66]
 chart h=540 left=90 x=2..8 y=2..10:2 % xt="2 2%, 5 SOFR at 5%, 8 8%" right=60
 - @un line gray 2,4 8,10 at=3.5,9.3 ;; No hedge
-- @sw line green 2,6 8,6 at=6.5,5.3 ;; Swap
+- @sw line green 2,6 8,6 at=6.5,3 ;; Swap
 - @lo area gray 2,4 4,6 2,6 2,4
 [right]
 note @up If SOFR goes up ;; The swap saves money
@@ -71,8 +71,8 @@ So what's the catch? Here's the loan with nothing done to it. [un] It costs more
 # A cap stops the rate at 5%
 [left 66]
 chart h=540 left=90 x=2..8 y=2..10:2 % xt="2 2%, 5 SOFR at 5%, 8 8%" right=60
-- @un line gray 2,4 8,10 at=3.5,9.3 ;; No hedge
-- @cap line green 2,4.5 5,7.5 8,7.5 at=6.5,6.8 ;; Cap
+- @un line gray 2,4 8,10 at=5.2,9.4 to=7 ;; No hedge
+- @cap line green 2,4.5 5,7.5 8,7.5 at=6.5,5 ;; Cap
 - @k vline gray 5
 [right]
 note @pr The premium ;; 0.5%, or $25,000 a year
@@ -87,10 +87,10 @@ What if Grizzly thinks that rates might fall, and it wants to be there if they d
 # A collar keeps the rate between two lines
 [left 66]
 chart h=540 left=90 x=2..8 y=2..10:2 % xt="2 2%, 5 SOFR at 5%, 8 8%" right=60
-- @un line gray 2,4 8,10 at=3.5,9.3 ;; No hedge
+- @un line gray 2,4 8,10 at=5.2,9.4 to=7 ;; No hedge
 - @c1 vline gray 5
 - @f1 vline gray 3
-- @col line green 2,5 3,5 5,7 8,7 at=6.3,6.3 ;; Collar
+- @col line green 2,5 3,5 5,7 8,7 at=6.3,5 ;; Collar
 [right]
 table The deal |
 - @c1 Buy a cap | At 5%
@@ -145,9 +145,9 @@ Interest rates aren't the only thing that moves. [rec] Grizzly has a customer in
 [left 66]
 chart h=540 x=1..1.2 y=150000..180000:10000 $ xt="1 $1.00 a euro, 1.08 $1.08, 1.2 $1.20" right=60
 - @miss! area gray 1.08,162000 1.2,180000 1.2,162000 1.08,162000
-- @no line gray 1,150000 1.2,180000 at=1.055,152500 ;; No hedge
-- @fw line green 1,162000 1.2,162000 at=1.02,164500 ;; Forward
-- @op line dark 1,159000 1.08,159000 1.2,177000 at=1.15,166000 ;; Option
+- @no line gray 1,150000 1.2,180000 at=1.053,152300 to=1.025 ;; No hedge
+- @fw line green 1,162000 1.2,162000 at=1.16,155000 ;; Forward
+- @op line dark 1,159000 1.08,159000 1.2,177000 at=1.114,155000 to=1.088 ;; Option
 [right]
 table €150,000 |
 - @fw Forward | $162,000

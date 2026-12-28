@@ -144,12 +144,13 @@
   };
   const LIGHT = getComputedStyle(document.documentElement).getPropertyValue("--light");
   let grads = 0;
-  const quiet = new Set([...document.querySelectorAll(".board *")].filter((el) => getComputedStyle(el).color === GRAY)); // a black light passes over gray words, and a gray one over black words
+  const quiet = new Set([...document.querySelectorAll(".board *, #front *")].filter((el) => getComputedStyle(el).color === GRAY)); // a black light passes over gray words, and a gray one over black words
   const fills = new Map([...document.querySelectorAll(".board svg text")].map((el) => [el, getComputedStyle(el).fill]));
   // The light is behind its words only while it passes: drawn twice, their edges would look bolder.
   const SHOWN = { webkitTextFillColor: "transparent", backgroundSize: "100% 100%" }, PLAIN = { webkitTextFillColor: "currentColor", backgroundSize: "0% 100%" };
-  const light = (line, t, until, wait = 0.3) => {
-    const { words, shapes, long } = line, from = t + wait, wide = 170, whole = Math.max(0.9, (long + wide * 2) / 1150);
+  const light = (line, t, until, wait = 0.3, whole = 0) => {
+    const { words, shapes, long } = line, from = t + wait, wide = 170;
+    whole ||= Math.max(0.9, (long + wide * 2) / 1150);
     if (until - from < whole * 0.6) return; // too short a stay for the light to cross the line
     const seconds = Math.min(whole, until - from);
     const fill = (on) => {
@@ -281,6 +282,19 @@
       }
     });
   }
+  // The title card moves from its first second, so nobody takes the video for a paused one: its bear makes a small jump
+  // while a pale circle grows behind it, at its top right, and fades again, and the light passes over the title and then the line under it, until the voice begins.
+  const front = document.querySelector("#front .title"), voice = Number(front.dataset.endAt), jump = front.querySelector("img");
+  gsap.set(jump, { transformOrigin: "50% 100%" });
+  tl.to(jump, { y: -12, duration: 0.22, ease: "power2.out" }, 0.25).to(jump, { y: 0, duration: 0.24, ease: "power2.in" }, 0.47).to(jump, { scaleY: 0.985, duration: 0.09, ease: "power1.out" }, 0.71).to(jump, { scaleY: 1, duration: 0.26, ease: "power2.out" }, 0.8);
+  const ring = front.querySelector(".art i"), across = 0.86 * Math.min(jump.clientWidth, jump.clientHeight); // at the bear's top right, as behind the pictures on the slides
+  Object.assign(ring.style, { width: `${across}px`, height: `${across}px`, left: `${jump.clientWidth * 0.78 - across / 2}px`, top: `${jump.clientHeight * 0.3 - across / 2}px` });
+  tl.fromTo(ring, { scale: 0.5 }, { scale: 1, duration: voice - 0.4, ease: "sine.out" }, 0.3).to(ring, { opacity: 0.8, duration: 0.6, ease: "sine.out" }, 0.3).to(ring, { opacity: 0, duration: 0.8, ease: "sine.in" }, voice - 0.95);
+  [["h1", 0.55, voice - 0.85], ["p", voice - 1.15, voice - 0.1]].forEach(([part, from, until]) => {
+    const line = { texts: [] }, walk = document.createTreeWalker(front.querySelector(part) ?? document.createElement("p"), NodeFilter.SHOW_TEXT);
+    while (walk.nextNode()) if (walk.currentNode.textContent.trim()) line.texts.push(walk.currentNode);
+    if (line.texts.length) { prepare(line); light(line, from, until + 0.05, 0, until - from); }
+  });
   // The line that the voice is on: a light passes over its words, once.
   for (const board of SPOKEN ? document.querySelectorAll(".board:not(.outro)") : []) {
     const lines = new Map(), ends = Number(board.dataset.endAt) - 0.3;

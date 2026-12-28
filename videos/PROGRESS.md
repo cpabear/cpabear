@@ -18,6 +18,13 @@ In the current design, 503 videos are rendered: 213 with the voice and 290 silen
 
 The credits are estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
+## When a video moves to the new format
+
+Things in the older scripts that the pilots have since changed, to put right as each script is rewritten:
+
+- **Charts:** about 60 have a line's label with no arrow to its line. Move the label (`at=`) so that it gets one, as BAR 6.3's do.
+- **Numbers of videos:** some 20 scripts say or show another video's number ("in video 5.4"). Name its topic instead.
+
 ## To record again in the pilot
 
 New words that the project's owner has asked for, to be recorded together, once they say so. Until then the script keeps the words that the recording says, since the captions and the timing come from it, and only the slide has the new ones. To record one: put the new words in the narration of `script.md`, keep its cues, run `narrate.py`, listen, copy the new recording to [cpabear/narration](https://github.com/cpabear/narration), and take the row out. The whole passage is recorded, not the sentence alone.

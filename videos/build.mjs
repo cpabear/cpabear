@@ -161,11 +161,11 @@ const UNDER = { softbank: 0.39 };
     Its place is kept here, and it is drawn there once the board has its size (see kit/pen.mjs). With "svg", it is for a drawing. */
 const PENS = { circle: "circle", black: "circle", highlight: "highlight", yellow: "highlight", line: "underline", arrow: "pointer", from: "link" };
 const strokes = [];
-const stroke = (style, t, { svg = false, stay = false, goesOn = false, shape = PENS[style], ...how } = {}) => {
+const stroke = (style, t, { svg = false, stay = false, goesOn = false, color = "", shape = PENS[style], ...how } = {}) => {
   if (!shape) return fail(`${scene.id}: the pen has no style "${style}" (it has ${Object.keys(PENS).join(", ")})`), "";
   const tag = svg ? "g" : "svg";
   strokes.push({ shape, svg, ...how });
-  return `<${tag} class="ink ${shape}${/black|yellow/.test(style) ? ` ${style}` : ""}"${fx(t, "pen", shape === "circle" ? 0.6 : 0.45)}${stay ? " data-stay" : ""}${goesOn ? " data-goes-on" : ""} data-stroke="${strokes.length - 1}"></${tag}>`;
+  return `<${tag} class="ink ${shape}${/black|yellow/.test(style) ? ` ${style}` : ""}"${fx(t, "pen", shape === "circle" ? 0.6 : 0.45)}${stay ? " data-stay" : ""}${goesOn ? " data-goes-on" : ""}${color ? ` style="stroke:${color}"` : ""} data-stroke="${strokes.length - 1}"></${tag}>`;
 };
 /** Bold, highlights, strikes, colors, icons, pictures, and line breaks. */
 const inline = (text, time = null) => {
@@ -614,6 +614,18 @@ const BLOCKS = {
       }));
       return [0, 1, 2, 3, 4, 5, 6, 7, 8].flatMap((k) => (k ? [-k * 4, k * 4] : [0])).find(clear) ?? 0;
     };
+    // From the words of a line's label, which stand in a box, to its line: from the middle of one side to the closest point of the
+    // line, or to the point that to= names, by the shortest way that crosses no other line. Null where there is no room for an arrow.
+    const pointing = ([left, top, right, bottom], own, to) => {
+      const cross = (p, q, a, b) => { const side = (u, v, w) => Math.sign((v[0] - u[0]) * (w[1] - u[1]) - (v[1] - u[1]) * (w[0] - u[0])); return side(p, q, a) !== side(p, q, b) && side(a, b, p) !== side(a, b, q); };
+      const spots = own.slice(1).flatMap((b, i) => { const a = own[i], n = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 4) || 1; return Array.from({ length: n + 1 }, (_, k) => [a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n]); });
+      const aims = to === undefined ? spots : [spots.reduce((best, s) => (Math.abs(s[0] - x(+to)) < Math.abs(best[0] - x(+to)) ? s : best))];
+      const ways = [[(left + right) / 2, top - 12, 0, -1], [(left + right) / 2, bottom + 12, 0, 1], [left - 14, (top + bottom) / 2, -1, 0], [right + 14, (top + bottom) / 2, 1, 0]].flatMap(([a, b, outX, outY]) => aims.map((aim) => {
+        const far = Math.hypot(aim[0] - a, aim[1] - b), out = ((aim[0] - a) * outX + (aim[1] - b) * outY) / far;
+        return { from: [a, b], aim, far, ok: far >= 66 && out > 0.5 && !drawn.some((line) => line.slice(1).some((q, i) => !(own.some((s) => s[0] === q[0] && s[1] === q[1]) && own.some((s) => s[0] === line[i][0] && s[1] === line[i][1])) && cross([a, b], aim, line[i], q))) };
+      })).filter((w) => w.ok);
+      return ways.length ? ways.reduce((best, w) => (w.far < best.far ? w : best)) : null;
+    };
     const times = step(items, t + 0.4, 0.5);
     // (ring@cue), (hl@cue), and (line@cue) put a circle, a highlight, or a line on a label's words.
     const marked = (flags, i) => (i ? "" : [["ring", "circle"], ["hl", "highlight"], ["line", "line"]].filter(([flag]) => typeof flags[flag] === "number").map(([flag, style]) => stroke(flags[`${flag}Style`] ?? style, flags[flag], { svg: true })).join(""));
@@ -641,8 +653,7 @@ const BLOCKS = {
           html += draws("arrow", { at: [from, to], bend: Number(oo.bend ?? (left ? 0.16 : -0.16)), ...(gap ? { stop: { x: to[0] - w / 2, y: to[1] - h / 2, w, h } } : {}) });
           anchor = oo.anchor ?? (left ? "start" : "end");
           place = [from[0] + (anchor === "start" ? 14 : -14), from[1] + 13];
-          // The words stand over the start of an arrow that points down, and under the start of one that points up.
-          if (oo.over) [anchor, place] = ["middle", [from[0], to[1] < from[1] ? from[1] + 42 : from[1] - 20 - (text.split(" // ").length - 1) * LINE]];
+          if (oo.over) [anchor, place] = ["middle", [from[0], from[1] - 20 - (text.split(" // ").length - 1) * LINE]]; // the words stand over the start of an arrow that points down
         } else if (noted[1] === "span") {
           html += draws("arrow", { at: ends, bend: 0, both: true });
           anchor = oo.anchor ?? "end"; late = 0.2;
@@ -681,9 +692,15 @@ const BLOCKS = {
         html += `<path d="M${x(points[0][0])} ${y(Y.high)}V${y(Y.low)}" stroke="${HUES[hue]}" stroke-width="5" stroke-dasharray="16 12"${fx(time, "fade")} />`;
         at ??= [points[0][0], Y.high]; if (!oo.at) { dx = 16; dy = 30; }
       }
-      // With more than one line, a small square in the line's color goes before a label placed with at=. (A dash there reads as a minus sign.)
-      const key = kind[1] === "line" && oo.at && drawn.length > 1 ? 34 : 0;
-      const by = text && oo.at && kind[1] !== "area" ? nudge(x(at[0]) + dx - key, y(at[1]) + dy, text.split(" // "), key) : 0;
+      const rows = text ? text.split(" // ") : [], by = text && oo.at && kind[1] !== "area" ? nudge(x(at[0]) + dx, y(at[1]) + dy, rows, 0) : 0;
+      // A line's label placed with at= has an arrow to its line, in the line's color. Where a chart has more than one line and no room for it, a small square of that color goes before the label.
+      let key = 0;
+      if (text && oo.at && kind[1] === "line") {
+        const left = x(at[0]) + dx, base = y(at[1]) + dy + by, way = pointing([left, base - 27, left + Math.max(...rows.map(wideOf)), base + (rows.length - 1) * LINE + 4], points.map((p) => [x(p[0]), y(p[1])]), oo.to);
+        if (way) html += stroke("circle", after(time, later), { svg: true, stay: true, seed: `${scene.id}${n}`, shape: "arrow", color: HUES[hue], at: [way.from, way.aim], bend: Number(oo.bend ?? (way.aim[0] < way.from[0] ? 0.16 : -0.16)), stop: { x: way.aim[0] - 16, y: way.aim[1] - 16, w: 32, h: 32 } });
+        else if (oo.to) fail(`${scene.id}: the label "${text}" has no clear way to its line at ${oo.to}`);
+        else if (drawn.length > 1) key = 34;
+      }
       if (text) html += `<g${fx(after(time, later), "fade")}>${key ? `<rect x="${x(at[0]) + dx - key}" y="${y(at[1]) + dy + by - 23}" width="20" height="20" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `${marked(item.flags, i)}<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + by + i * LINE}" text-anchor="${anchor}" font-weight="500"${kind[1] === "area" || painted || item.flags.hl ? "" : ' class="clear"'}>${escape(line)}</text>`).join("")}</g>`;
     });
     return `<svg class="line" viewBox="0 0 ${width} ${H}" width="${width}" height="${H}">${html}</svg>`;
@@ -1244,7 +1261,7 @@ for (const own of scenes) {
 }
 // The title card has the time before the first word, and is there from the first frame.
 const opening = CUES.scenes[scenes[0].id].start;
-sectionsHTML.unshift(`<section id="front" class="clip" data-start="0" data-duration="${opening + GONE}">\n<div class="title" data-start-at="0" data-end-at="${opening}"${leaves(opening)}><img src="${bear(meta.bear ?? "far")}" alt="" /><h1>${whole(inline(meta.title))}</h1>${meta.subtitle ? `<p>${inline(meta.subtitle)}</p>` : ""}</div>\n</section>`);
+sectionsHTML.unshift(`<section id="front" class="clip" data-start="0" data-duration="${opening + GONE}">\n<div class="title" data-start-at="0" data-end-at="${opening}"${leaves(opening)}><div class="art"><i></i><img src="${bear(meta.bear ?? "far")}" alt="" /></div><h1>${whole(inline(meta.title))}</h1>${meta.subtitle ? `<p>${inline(meta.subtitle)}</p>` : ""}</div>\n</section>`);
 for (const s of scenes) for (const cue of Object.keys(CUES.scenes[s.id])) if (!["start", "end", "pause", "pauseLength"].includes(cue) && !used.has(`${s.id}.${cue}`)) fail(`${s.id}: [${cue}] is in the narration but nothing on screen uses it`);
 
 const lastScene = CUES.scenes[scenes.at(-1).id];
