@@ -221,6 +221,17 @@
   }
   for (const [el, t] of inked) enter.ink(el, t);
   for (const [el, t] of goes) { const key = el.matches("text, tspan") ? "fill" : "color"; tl.fromTo(el, { [key]: INK }, { [key]: "#606770", duration: 0.35, ease: "none", immediateRender: false }, t); }
+  // The list of the video's parts: a wave draws itself downward, each line comes as it passes, and then it goes on flowing slowly.
+  for (const list of document.querySelectorAll(".contents")) {
+    const from = Number(list.dataset.t) + 0.3, until = Number(list.dataset.out), wave = list.querySelector(".ripple"), rows = [...list.querySelectorAll("li")], tall = wave.height.baseVal.value, d = 0.26 * rows.length;
+    tl.fromTo(wave, { clipPath: "inset(0px 0px 100% 0px)" }, { clipPath: "inset(0px 0px 0% 0px)", duration: d, ease: "none" }, from);
+    tl.fromTo(wave.firstElementChild, { y: 0 }, { y: Number(wave.dataset.turn), duration: 3.4, ease: "none", repeat: Math.ceil((until - from) / 3.4) }, from);
+    rows.forEach((row, i) => {
+      const at = from + (d * (i + 0.5)) / rows.length - 0.12;
+      tl.fromTo(row.firstElementChild, { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.8)" }, at);
+      tl.fromTo(row.lastElementChild, { x: -16, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power2.out" }, at + 0.06);
+    });
+  }
   // The line that the voice is on: a light passes over its words, again and again, until the voice moves on.
   for (const board of STYLE ? document.querySelectorAll(".board:not(.outro)") : []) {
     const lines = new Map(), ends = Number(board.dataset.endAt) - 0.3;

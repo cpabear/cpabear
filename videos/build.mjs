@@ -914,6 +914,7 @@ const parse = (lines) => {
   return blocks;
 };
 
+const WIDE = meta.spoken ? 1580 : 1680; // how wide a board is: a new video leaves 220px at the right, against 120px at the left (kit.css has it too)
 const strips = meta.strip ? cells(meta.strip) : null;
 const stripHTML = [];
 let stripOff = Infinity; // when "strip off" puts the steps away, for boards about something else
@@ -939,7 +940,7 @@ const board = (lines, start, end, last) => {
   const flush = () => {
     if (!row) return;
     const leftShare = row.left.share ?? (row.right.share ? 100 - row.right.share : 50);
-    const wl = Math.round((1680 - 120) * (leftShare / 100)), wr = 1680 - 120 - wl;
+    const wl = Math.round((WIDE - 120) * (leftShare / 100)), wr = WIDE - 120 - wl;
     // Two sections of the same kind get a thin line between them. A drawing or a document marks its own edge.
     const alike = row.left.list[0]?.kind === row.right.list[0]?.kind && ["cap", "big", "text", "note", "list", "eq", "table", "journal", "statement"].includes(row.left.list[0]?.kind);
     // The line belongs to the second section, so it comes with it when all of that section is hidden until its cue.
@@ -957,7 +958,7 @@ const board = (lines, start, end, last) => {
         row ??= { left: { list: [] }, right: { list: [] } };
         if (b.share) row[b.area].share = b.share;
       }
-    } else if (b.area === "full" || !b.area) { flush(); parts.push([b.kind, drawn([b], 1680)]); } else row[b.area].list.push(b);
+    } else if (b.area === "full" || !b.area) { flush(); parts.push([b.kind, drawn([b], WIDE)]); } else row[b.area].list.push(b);
   }
   flush();
   // The website's short wave before the last part, for a board that turns out to have the room (see ROOMY). None after words that lead into a figure, or before its caption. It comes with that part when the part is hidden until its cue, as a countdown is.
@@ -991,8 +992,11 @@ function contents(from, to) {
   const parts = scenes.filter((s) => !/^(hook|recap|outro|answer\d*)$/.test(s.id) && (!isQuestion(s.id) || s === asked))
     .map((s) => (!isQuestion(s.id) ? s.heading : askedIDs.length > 1 ? `${askedIDs.length} practice questions` : "A practice question"));
   const row = Math.min(118, 836 / parts.length); // rows spread over the room they have, never further apart than this
+  // The wave between the two halves, from the top of the first number to the bottom of the last, and two waves more at each end to move in
+  const tall = row * (parts.length - 1) + Math.min(58, row * 0.72), turn = tall / Math.round(tall / 34.3), waves = Math.round(tall / turn) + 4;
+  const wave = `<svg class="ripple" width="18" height="${tall.toFixed(1)}" data-turn="${turn.toFixed(3)}"><path d="M9 ${(-2 * turn).toFixed(2)}q-14.6 ${(turn / 4).toFixed(3)} 0 ${(turn / 2).toFixed(3)}${`t0 ${(turn / 2).toFixed(3)}`.repeat(waves * 2 - 1)}" /></svg>`;
   const name = whole(inline(meta.title.replaceAll(" // ", " "))).replace(/ (\d+:)/, "&nbsp;$1"); // "Cash flows 1:" stays in one piece
-  return `<div class="contents" data-t="${from.toFixed(3)}" data-fx="fade" data-d="0.3" data-out="${(to - 0.28).toFixed(3)}" style="--row:${row.toFixed(2)}px;--rows:${parts.length};--size:44px"><div><img src="${bear(meta.bear ?? "far")}" alt=""${fx(from + 0.1, "pop")} /><h1${fx(from + 0.2)}>${name}</h1></div><i${fx(from + 0.3, "fade")}></i><ol>${parts.map((part, i) => `<li${fx(from + 0.3 + i * 0.06)}><em>${i + 1}</em><span>${whole(inline(part))}</span></li>`).join("")}</ol></div>`;
+  return `<div class="contents" data-t="${from.toFixed(3)}" data-fx="fade" data-d="0.3" data-out="${(to - 0.28).toFixed(3)}" style="--row:${row.toFixed(2)}px;--rows:${parts.length};--size:44px"><div><img src="${bear(meta.bear ?? "far")}" alt=""${fx(from + 0.1, "pop")} /><h1${fx(from + 0.2)}>${name}</h1></div>${wave}<ol>${parts.map((part, i) => `<li><em>${i + 1}</em><span>${whole(inline(part))}</span></li>`).join("")}</ol></div>`;
 }
 
 const sectionsHTML = [];
@@ -1107,7 +1111,9 @@ await ruler.goto(`file://${page}`);
 await ruler.evaluate(() => document.fonts.ready);
 await ruler.addStyleTag({ content: ".hl, mark > i { display: none !important; } .lit { margin: 0 !important; padding: 0 !important; }" }); // a highlight reaches past its text on purpose
 const ROOMY = 200; // a board with this many pixels to spare gets a wave as its separator
-const sizes = await ruler.evaluate((ROOMY) => {
+// Text is easier to read when it stops well short of the right edge, so a board with the height for it wraps its text early (see "open" in kit.css).
+const OPEN = [260, 220, 180, 140], SPARE = 36, GROWS = 70; // how much to leave at the right, the most first; what has to be left over below; and how much taller the board may get, about a line (none for a table's rows and for cards)
+const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS]) => {
   const result = {};
   const crowds = (el) => el.nextElementSibling && el.getBoundingClientRect().right > el.nextElementSibling.getBoundingClientRect().left - 20; // a bar's label runs into the next
   for (const box of document.querySelectorAll(".board")) {
@@ -1146,8 +1152,22 @@ const sizes = await ruler.evaluate((ROOMY) => {
     const head = box.querySelector(".head");
     const wraps = head && head.getBoundingClientRect().height > 90;
     let used = 0;
-    const own = asked ? [] : [...body.children].filter((el) => !el.matches(".wave")), at = own.map((el) => el.getBoundingClientRect());
-    const roomy = own.length > 0 && body.clientHeight - (Math.max(...at.map((r) => r.bottom)) - Math.min(...at.map((r) => r.top))) >= ROOMY;
+    const own = asked ? [] : [...body.children].filter((el) => !el.matches(".wave"));
+    const spare = () => { const at = own.map((el) => el.getBoundingClientRect()); return own.length ? body.clientHeight - (Math.max(...at.map((r) => r.bottom)) - Math.min(...at.map((r) => r.top))) : 0; };
+    const reach = () => { // how far right the board's text goes, without what stands in a drawing or along a line
+      let right = 0; const words = document.createTreeWalker(body, NodeFilter.SHOW_TEXT);
+      while (words.nextNode()) if (words.currentNode.data.trim() && !words.currentNode.parentElement.closest("svg, .tl, .plot, .months, .stk, .legend")) { const r = document.createRange(); r.selectNodeContents(words.currentNode); for (const q of r.getClientRects()) right = Math.max(right, q.right); }
+      return right;
+    };
+    let open = 0;
+    if (!asked && !box.classList.contains("outro") && k >= bottom) for (const room of OPEN) {
+      const edge = body.getBoundingClientRect().right, less = room - (1800 - edge), before = spare(), rows = [...body.querySelectorAll("tr, .card")], were = rows.map((el) => el.offsetHeight);
+      if (less <= 0 || reach() <= 1800 - 180) break;
+      body.style.setProperty("--open", `${less}px`); body.classList.add("open");
+      if (fits() && rows.every((el, i) => el.offsetHeight <= were[i] + 4) && spare() >= Math.max(before - GROWS, Math.min(SPARE, before)) && reach() <= 1800 - room + 2) { open = less; break; }
+      body.classList.remove("open");
+    }
+    const roomy = own.length > 0 && spare() >= ROOMY;
     // One wave to a board: across it above the last part, or else upright between two sections side by side.
     let waved = !roomy ? "" : own.length < body.children.length ? " waved" : [...body.querySelectorAll(".row.alike, .buckets")].some((el) => el.children.length === 2) ? " upright" : "";
     if (waved) { // the wave takes room of its own, so the board has to fit with it too
@@ -1164,31 +1184,31 @@ const sizes = await ruler.evaluate((ROOMY) => {
         if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".under > div") && crowds(el)) || (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }
     }
-    result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; "), waved, columns];
+    result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; "), waved, columns, open];
   }
   return result;
-}, ROOMY);
+}, [ROOMY, OPEN, SPARE, GROWS]);
 // The name of the next video stays on one line, short of the arrow's tip.
 const nextWide = await ruler.$$eval(".outro .next text", (all) => Math.max(0, ...all.map((t) => t.getComputedTextLength())));
 const nextSize = Math.min(44, Math.floor((44 * 1520) / nextWide));
 if (nextSize < 36) fail(`outro: the next video's title is too long for the arrow (${nextSize}px)`);
 // The names of the video's parts are one size, as large as the longest name and the rows allow.
 const [part, partWide, rowTall] = await ruler.$eval(".contents ol", (ol) => { const all = [...ol.querySelectorAll("span")], long = all.reduce((a, b) => (b.offsetWidth > a.offsetWidth ? b : a)); return [long.textContent, long.offsetWidth, ol.firstElementChild.offsetHeight]; });
-const partSize = Math.min(44, Math.floor(rowTall * 0.62), Math.floor((44 * 724) / partWide));
+const partSize = Math.min(44, Math.floor(rowTall * 0.62), Math.floor((44 * 688) / partWide));
 if (partSize < 36) fail(partWide > 724 * 1.22 ? `the heading "${part}" is too long for the list of the video's parts (${partSize}px); shorten it` : "too many scenes for the list of the video's parts; put two together");
 // How much room each choice's explanation takes, which kit.js opens as it comes.
 const room = await ruler.$$eval(".ans", (all) => all.map((a) => (a.querySelector(".sub")?.getBoundingClientRect().height ?? 0).toFixed(1)));
 let choice = 0;
 let final = html.replace(/<div class="ans\b(?!wers)/g, (m) => `${m.replace("<div", `<div data-room="${room[choice++]}"`)}`);
 const startOf = Object.fromEntries([...html.matchAll(/id="(b\d+)" data-start-at="([\d.]+)" data-end-at="([\d.]+)"/g)].map((m) => [m[1], [Number(m[2]), Number(m[3])]]));
-for (const [id, [k, ok, scene0, wraps, share, why, waved, columns]] of Object.entries(sizes)) {
+for (const [id, [k, ok, scene0, wraps, share, why, waved, columns, open]] of Object.entries(sizes)) {
   const where = `${scene0} (${startOf[id].map((t) => t.toFixed(0)).join("-")} s)`;
   if (!ok) fail(`${where}: too much for one screen even at the smallest size; split it or cut it (${why})`);
   if (ok && k < 1 && share < 1 && id !== `b${boardCount}`) console.log(`note: ${where}: small text (${Math.round(44 * k)}px); with fewer words, or a second board, it would match the others`);
   if (wraps) fail(`${where}: the heading runs onto a second line; shorten it`);
   if (share < 0.34 && startOf[id][1] - startOf[id][0] > 9) fail(`${where}: a mostly empty screen for ${(startOf[id][1] - startOf[id][0]).toFixed(0)} seconds; add to it, or put it on the board before or after`);
   if (columns) final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="qgrid" style="grid-template-columns:)[^"]*`), `$1${columns}`);
-  final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1${waved}" style="--k:${k}"`)));
+  final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1${waved}${open ? " open" : ""}" style="--k:${k}${open ? `;--open:${open}px` : ""}"`)));
 }
 if (partSize < 44) final = final.replace("--size:44px", `--size:${partSize}px`);
 if (nextSize < 44) final = final.replace(/(<div class="next">[\s\S]*?)(?=<div class="footer">)/, (part) => part.replaceAll("font-size:44px", `font-size:${nextSize}px`));

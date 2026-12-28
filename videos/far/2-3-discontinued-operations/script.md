@@ -56,9 +56,9 @@ You can't call something a discontinued operation just because it's losing money
 strip 1
 # How big does the change have to be?
 cards h=220
-- @ge ![turbine] General Electric ;; __@g1 GE HealthCare__ left in 2023, and __@g2 GE Vernova__ in 2024 // __@ge2 Discontinued__
-- @ibm ![servers] IBM ;; __@g3 Kyndryl__ left in 2021 // __@ibm2 Discontinued__
-- @wm ![supermarket] Walmart ;; It sold __@g4 Asda__, its British supermarkets, in 2021 // __@wm2=yellow Continuing__
+- @ge ![turbine] General Electric ;; __@g1 GE HealthCare__, 2023 // __@g2 GE Vernova__, 2024 // __@ge2 Discontinued__
+- @ibm ![servers] IBM ;; __@g3 Kyndryl__, 2021 // __@ibm2 Discontinued__
+- @wm ![supermarket] Walmart ;; __@g4 Asda__, its British // supermarkets, 2021 // __@wm2=yellow Continuing__
 --- @size
 strip 1
 # A big chain, next to a giant
@@ -84,10 +84,10 @@ strip 1
 # Which of these is a strategic shift?
 svg h=560
 <many name="store" count="60" across="10" x="0" y="20" size="36" step="45" green="17 36 52" data-at="e1" /><g data-at="e1"><text x="0" y="352" font-weight="500" hl="c1">Close 3 of the 60 cafes</text></g>
-<picture name="office" x="840" y="290" width="400" height="290" /><g data-at="e2"><text x="650" y="352" font-weight="500" hl="c2">Sell the head office</text></g>
-<many name="store" count="60" across="10" x="1220" y="20" size="36" step="45" green="60" data-at="e3" /><g data-at="e3"><text x="1220" y="352" font-weight="500" hl="c3">Sell all 60 cafes</text></g>
-<text x="0" y="404" class="ax" hl="o1=yellow">A component, no shift</text><text x="650" y="404" class="ax" hl="o2=yellow">Not a component</text><text x="1220" y="404" class="ax" hl="o3">A component, and a shift</text>
-<g data-at="e1b"><text x="0" y="500" font-weight="500">Continuing</text></g><g data-at="e2b"><text x="650" y="500" font-weight="500">Continuing</text></g><rect x="1208" y="458" width="248" height="58" style="fill:var(--tint)" data-at="e3b!" /><g data-at="e3b"><text x="1220" y="500" font-weight="500">Discontinued</text></g>
+<picture name="office" x="790" y="290" width="400" height="290" /><g data-at="e2"><text x="600" y="352" font-weight="500" hl="c2">Sell the head office</text></g>
+<many name="store" count="60" across="10" x="1130" y="20" size="36" step="45" green="60" data-at="e3" /><g data-at="e3"><text x="1130" y="352" font-weight="500" hl="c3">Sell all 60 cafes</text></g>
+<text x="0" y="404" class="ax" hl="o1=yellow">A component, no shift</text><text x="600" y="404" class="ax" hl="o2=yellow">Not a component</text><text x="1130" y="404" class="ax" hl="o3">A component, and a shift</text>
+<g data-at="e1b"><text x="0" y="500" font-weight="500">Continuing</text></g><g data-at="e2b"><text x="600" y="500" font-weight="500">Continuing</text></g><rect x="1118" y="458" width="248" height="58" style="fill:var(--tint)" data-at="e3b!" /><g data-at="e3b"><text x="1130" y="500" font-weight="500">Discontinued</text></g>
 ```
 
 Now let's use a smaller company, so we can work with the numbers. Koala Inc. has two businesses. [tea] It sells tea in grocery stores, [cafe] and it runs a chain of 60 cafes. [ex] So try the three questions. [e1] Koala closes [c1] 3 of its 60 cafes. Each cafe has its own sales and costs, so it can be a component. But closing a few of them happens all the time. There's [o1] no strategic shift, [e1b] so it stays in continuing operations. [e2] It sells its [c2] head office building. That's an asset, [o2] not a business with sales of its own. [e2b] Continuing again. [e3] It sells [c3] every cafe it has. That's [o3] a whole line of business, about to disappear. [e3b] This one is a discontinued operation, and it's the one we'll follow from here.

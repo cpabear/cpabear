@@ -32,6 +32,7 @@ em, i { font-style: normal; }
 .head { position: absolute; left: 120px; right: 120px; top: 84px; font-size: 60px; font-weight: 600; letter-spacing: -0.0325em; line-height: 1.15; }
 .body { position: absolute; left: 120px; right: 120px; top: 212px; bottom: 124px; display: flex; flex-direction: column; gap: 1.5em; font-size: calc(44px * var(--k, 1)); text-wrap: pretty; } /* pretty: no last line of a single word where it can be helped */
 .body > *, .col > * { flex-shrink: 0; }
+#root[data-spoken] .body { right: 220px; } /* more room at the right than at the left, which reads better: WIDE in build.mjs */
 .headless .body { top: 120px; }
 /* The room that is left goes a third above and two thirds below, and nothing is ever cut off at the top. */
 .body::before { content: ""; flex: 1 0 0; margin-bottom: -1.5em; } .body::after { content: ""; flex: 2 0 0; margin-top: -1.5em; } .headless .body::after { flex-grow: 1; }
@@ -45,6 +46,9 @@ em, i { font-style: normal; }
 .striped.headless .body { top: 212px; }
 .row { display: flex; gap: 120px; align-items: flex-start; width: 100%; }
 .headless .row { align-items: center; }
+/* Room at the right: the text wraps early, and it moves up to a picture that stands at its left. build.mjs says which boards have the height. */
+.open > .row { padding-right: var(--open); } .open > .row > .col:first-child { flex: none; } .open > .row > .col:first-child:has(> .picture:only-child) { width: auto !important; } .open > .row > .col > .picture:only-child { zoom: 0.92; }
+.open > :is(.cards, .recap, .buckets, .tb0) { width: calc(100% - var(--open)); } .open > :is(.text, .note, .list, .big, .cap, .small, .eq) { max-width: calc(100% - var(--open)); }
 .row.alike { align-items: stretch; } .row.alike > .col + .col::before { content: ""; position: absolute; left: -61px; top: 0; bottom: 0; width: 2px; background: var(--line); } /* as between buckets */
 .col { position: relative; display: flex; flex-direction: column; gap: 1.3em; min-width: 0; }
 .code { font-family: "Archivo", sans-serif; font-stretch: 125%; font-weight: 600; letter-spacing: 0; }
@@ -76,10 +80,10 @@ mark > span { position: relative; }
 .title p { max-width: 1500px; margin-top: 28px; color: var(--quiet); }
 /* The title card moves over, and the video's parts come beside it, past an upright wave. build.mjs sets the rows and the size of their text. */
 .contents { --disc: min(58px, calc(var(--row) * 0.72)); position: absolute; inset: 0; background: #ffffff; } .contents > * { position: absolute; top: 530px; transform: translateY(-50%); }
-.contents > div { left: 120px; width: 620px; } .contents img { display: block; height: 300px; }
+.contents > div { left: 120px; width: 560px; } .contents img { display: block; height: 300px; }
 .contents h1 { margin-top: 40px; font-size: 60px; letter-spacing: -0.0325em; line-height: 1.15; text-wrap: balance; }
-.contents > i { left: 861px; width: 18px; height: calc(var(--row) * (var(--rows) - 1) + var(--disc)); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 15.334' fill='none' stroke='%23bcc2c9' stroke-width='0.9'%3E%3Cpath d='M4 -7.667q-6.5 3.83 0 7.667t0 7.667t0 7.667t0 7.667'/%3E%3C/svg%3E") center top / 18px 34.3px round; }
-.contents ol { left: 990px; margin: 0; padding: 0; list-style: none; font-size: var(--size); } .contents li { display: flex; align-items: center; gap: 24px; height: var(--row); white-space: nowrap; }
+.contents .ripple { left: 776px; overflow: hidden; } .contents .ripple path { fill: none; stroke: #bcc2c9; stroke-width: 2; }
+.contents ol { left: 890px; margin: 0; padding: 0; list-style: none; font-size: var(--size); } .contents li { display: flex; align-items: center; gap: 24px; height: var(--row); white-space: nowrap; }
 .contents em { flex: none; display: grid; place-items: center; width: var(--disc); height: var(--disc); border-radius: 50%; background: var(--track); color: #8d949e; font-size: calc(var(--disc) * 0.52); font-style: normal; font-weight: 500; letter-spacing: 0; line-height: 1; }
 .outro .logo { position: absolute; left: 120px; top: 96px; height: 124px; }
 .outro .art { position: absolute; right: 120px; top: 96px; width: 780px; }
@@ -261,7 +265,7 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .picture { flex: none; } .row:has(> .col > .picture:only-child) { align-items: center; } .picture img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .picture.empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5em; padding: 0 1.2em; border: 3px dashed #a7adb5; border-radius: 14px; font-size: 30px; text-align: center; } .picture.empty .icon { width: 1.8em; height: 1.8em; stroke-width: 1.4; color: var(--quiet); }
 .art { align-self: center; display: block; }
-.eq .q { margin-left: 1.2em; } .eq .penned:has(.circle) { margin: 0 0.6em; }
+.eq .q { margin-left: 1.2em; } .eq .penned:has(.circle) { margin: 0 0.5em; }
 .plot, .legend, .tl, svg.line, .stk .under, .stk .at, .blocks + *, .wire span, .down span, .label { font-size: calc(36px * max(var(--k, 1), 0.89)); }
 
 /* An arrow-shaped band: pale at its start, full at its tip (see flow in kit.js) */

@@ -31,18 +31,18 @@ When somebody works for a business, the tax law puts them in one of two groups. 
 # What happens to $100 of Mia's pay?
 svg h=600
 <g data-at="e1"><text x="0" y="32" font-weight="500" hl="n1">As an employee</text></g>
-<g data-at="e1" data-fx="sweep"><bar x="0" y="62" width="1404" class="gray" /></g>
-<g data-at="e1+0.4"><text x="0" y="190">$92.35</text><text class="ax" x="0" y="241">Left, before income tax</text></g>
-<g data-at="e2" data-fx="fade"><bar x="1422" y="62" width="114" class="dark" /></g>
-<g data-at="e2+0.3"><text x="1536" y="190" text-anchor="end" ring="p1">$7.65</text><text class="ax" x="1536" y="241" text-anchor="end">Taken from Mia's pay</text></g>
-<g data-at="e3" data-fx="fade"><bar x="1566" y="62" width="114" class="green" /></g>
-<g data-at="e3+0.3"><text x="1680" y="32" text-anchor="end" hl="p2">Grizzly adds $7.65</text></g>
+<g data-at="e1" data-fx="sweep"><bar x="0" y="62" width="1320" class="gray" /></g>
+<g data-at="e1+0.4"><text x="0" y="190">$92.35</text><text class="ax" x="0" y="247">Left, before income tax</text></g>
+<g data-at="e2" data-fx="fade"><bar x="1337" y="62" width="107" class="dark" /></g>
+<g data-at="e2+0.3"><text x="1445" y="190" text-anchor="end" ring="p1">$7.65</text><text class="ax" x="1445" y="247" text-anchor="end">Taken from Mia's pay</text></g>
+<g data-at="e3" data-fx="fade"><bar x="1473" y="62" width="107" class="green" /></g>
+<g data-at="e3+0.3"><text x="1580" y="32" text-anchor="end" hl="p2">Grizzly adds $7.65</text></g>
 <g data-at="c1"><text x="0" y="372" font-weight="500" hl="n2">As a contractor</text></g>
-<g data-at="c1" data-fx="sweep"><bar x="0" y="402" width="1302" class="gray" /></g>
-<g data-at="c1+0.4"><text x="0" y="530">$85.87</text><text class="ax" x="0" y="581">Left, before income tax</text></g>
-<g data-at="c2" data-fx="fade"><bar x="1320" y="402" width="216" class="dark" /></g>
-<g data-at="c2+0.3"><text x="1536" y="530" text-anchor="end" ring="p4">$14.13</text><text class="ax" x="1536" y="581" text-anchor="end">Mia pays both halves</text></g>
-<g data-at="c3"><text x="1680" y="372" text-anchor="end" hl="p3">Grizzly adds $0</text></g>
+<g data-at="c1" data-fx="sweep"><bar x="0" y="402" width="1224" class="gray" /></g>
+<g data-at="c1+0.4"><text x="0" y="530">$85.87</text><text class="ax" x="0" y="587">Left, before income tax</text></g>
+<g data-at="c2" data-fx="fade"><bar x="1241" y="402" width="203" class="dark" /></g>
+<g data-at="c2+0.3"><text x="1445" y="530" text-anchor="end" ring="p4">$14.13</text><text class="ax" x="1445" y="587" text-anchor="end">Mia pays both halves</text></g>
+<g data-at="c3"><text x="1580" y="372" text-anchor="end" hl="p3">Grizzly adds $0</text></g>
 --- @half
 # The rate is 15.3%, but not on all of it
 stack @h1 max=100 The $100 that Mia earns
@@ -60,13 +60,13 @@ Let's start with the money. Mia takes pictures of tents for Grizzly Inc., which 
 # Two of these taxes are shared, and two are not
 svg h=604
 <g data-at="ss"><text x="0" y="36" font-weight="500">Social Security</text><text class="ax" x="0" y="80" hl="f1">6.2% from each side</text></g>
-<g data-at="ss" data-fx="sweep"><bar x="640" y="0" width="738" height="52" class="gray" /></g><g data-at="ss+0.4"><text x="640" y="96" hl="s1">The first $184,500, in 2026</text></g>
+<g data-at="ss" data-fx="sweep"><bar x="602" y="0" width="694" height="52" class="gray" /></g><g data-at="ss+0.4"><text x="602" y="96" hl="s1">The first $184,500, in 2026</text></g>
 <g data-at="med"><text x="0" y="198" font-weight="500">Medicare</text><text class="ax" x="0" y="242" hl="f2">1.45% from each side</text></g>
-<g data-at="med" data-fx="sweep"><bar x="640" y="162" width="1040" height="52" class="gray" /></g><g data-at="med+0.4"><text x="640" y="258" hl="s2">Every dollar</text></g>
+<g data-at="med" data-fx="sweep"><bar x="602" y="162" width="978" height="52" class="gray" /></g><g data-at="med+0.4"><text x="602" y="258" hl="s2">Every dollar</text></g>
 <g data-at="ext"><text x="0" y="360" font-weight="500">Additional Medicare</text></g><g data-at="exr"><text class="ax" x="0" y="404" hl="s4=yellow">0.9% from the employee only</text></g>
-<g data-at="ext" data-fx="sweep"><bar x="1440" y="324" width="240" height="52" class="green" /></g><g data-at="ext+0.4"><text x="1680" y="420" text-anchor="end" hl="s3">Over $200,000</text></g>
+<g data-at="ext" data-fx="sweep"><bar x="1354" y="324" width="226" height="52" class="green" /></g><g data-at="ext+0.4"><text x="1580" y="420" text-anchor="end" hl="s3">Over $200,000</text></g>
 <g data-at="fut"><text x="0" y="522" font-weight="500">FUTA</text></g><g data-at="fur"><text class="ax" x="0" y="566" hl="s6">0.6% from the employer only</text></g>
-<g data-at="fut" data-fx="sweep"><bar x="640" y="486" width="28" height="52" class="green" /></g><g data-at="fut+0.4"><text x="640" y="582" hl="s5">The first $7,000</text></g>
+<g data-at="fut" data-fx="sweep"><bar x="602" y="486" width="26" height="52" class="green" /></g><g data-at="fut+0.4"><text x="602" y="582" hl="s5">The first $7,000</text></g>
 --- @year
 # Mia costs $4,632 more as an employee
 table Grizzly's cost for the year | Employee | Contractor
@@ -167,7 +167,7 @@ And getting it wrong can cost more than tax. Around 1990, Microsoft had freelanc
 # Statutory employees: the test does not matter
 cards h=190
 - @a1 ![insurance] Life insurance agent ;; Full time
-- @a2 ![salesperson] Traveling salesperson ;; Full time, taking orders from businesses
+- @a2 ![salesperson] Traveling salesperson ;; Full time, with // orders from // businesses
 - @a3 ![driver] Delivery driver ;; Food, laundry, or drinks other than milk
 - @a4 ![home] Home worker ;; Your materials, made __@l6 your way__
 text @a5 The business handles __@a6 FICA__, but withholds __@l1=yellow no income tax__

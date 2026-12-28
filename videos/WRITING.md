@@ -38,7 +38,8 @@ Three videos try another format, which the project's owner asked for: FAR 2.3, A
 - **No question at the end,** and no "Stop the video". A viewer who only listens cannot weigh four choices, so work the problem out loud instead. The practice questions go in videos of their own.
 - **Go wider with the time that leaves:** the variations the exam asks about (a gain in place of a loss, a sale during the year, the other endings of a report) and the places where the topic shows up next.
 - **Pictures** in place of icons where there is room, and beside the words that open a topic, with white space around them. See Pictures in the README.
-- **Show where to look.** Mark the figure or the few words that the voice is on, as it says them, on most boards: two to four marks on each, and never two at once. On a chart, name what the voice points out with an arrow, a ring, or a measure, and leave the names there. Mark what carries the point, not every number. See Marks in the README. The three pilot videos each try another style, until one is picked: AUD 12.3 has circles and green highlights, FAR 2.3 circles and yellow highlights, and REG 5.1 underlines.
+- **Show where to look.** Mark the figure or the few words that the voice is on, as it says them, on every board: two to five marks on each, and never two at once. Dates count too: when the voice says "March 15", mark it on the timeline. On a chart, name what the voice points out with an arrow, a ring, or a measure, and leave the names there. Each style of mark has one meaning, in the table under Marks in the README: keep to it. `spoken: shine` at the top of the script adds the light that passes over each line as it is read.
+- **Keep the right side open.** Text that runs to the edge is tiring to read. The build ends each board well short of it, so keep lines short, break them where they read well (` // `), and let the pictures stay small.
 
 ## The voice
 

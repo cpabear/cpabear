@@ -162,8 +162,11 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 - **Details.** `number` is the video's number in `list.json`. `bear` is the picture on the title card (`bear-<name>.webp` in `apps/web/static/img`; use one that fits the topic). `strip: Contract | Obligations | Price` names steps that stay along the top. ` // ` in `title` says where the title card breaks it. `voice: Rob` or `voice: Lauren` gives a video another voice than its section's. `question:` and `links:` (the line under cpabear.com at the end) replace what the list and the chapter give.
 - **How a video opens.** The title card comes first, from the first frame, for the two and a half seconds before the voice starts. Then the hook. At its `[title]`, the title card comes back at the left, with a numbered list of the video's parts beside it, while the voice says what is in the video. `build.mjs` makes both screens. The parts are the scenes' headings, without the hook, the answer, the recap, and the end screen, and the practice question is the last of them. No heading is read aloud, so changing one needs no new recording.
 - **Headings.** Since viewers read them in that list, a scene's heading names its part in up to about 40 characters, in plain words and sentence case, without giving away an answer they are to work out. The build fails on one that is too long.
+- **How that list comes in.** Its wave draws itself downward, each part comes as the wave passes it, and then the wave goes on flowing slowly for as long as the list shows.
+- **Time to read.** A board stays for a moment after its last sentence, before the next one takes its place, and longer when something new came with that sentence. `narrate.py` adds the silence (`READ`, `SEEN`, and `AHEAD`), so a script needs no `[pause]` for it.
 - **The line at the bottom.** The section, the video's number, and its title stand at the bottom left from the first frame to the end screen, with the logo at the right. `build.mjs` adds them, so nothing on a board may reach that low.
 - **The wave.** A board with 200 pixels or more to spare gets the website's short wave before its last part, which sets the takeaway apart from the figure, but not after words that lead into a figure or before a caption. A board with room that gets none, and has two sections side by side, has the wave upright between them in place of the thin line. A wave gets more room around it than a line does. A board never has both. `build.mjs` adds them (`ROOMY`), so a script never asks for one.
+- **Room at the right.** In the next format (`spoken:`, below), a board ends 220px from the right edge, against 120px at the left, and one whose text still reaches far to the right is set narrower where there is height for it (`OPEN` in `build.mjs`): its lines break sooner, and a picture beside them gets a little smaller. A drawing of your own in an `svg` takes the width it is given, 1580.
 - **Cues.** A word in square brackets, such as `[dr]`, is not spoken. It marks the moment that `@dr` on the screen happens. Put it just before the words it belongs to. Use a name once in a scene. `start`, `end`, and `pause` are taken. `[pause 1.5]` is a silence, in any scene, such as to let the viewer answer first.
 - **Names and acronyms.** The voice should say them as working accountants do: [PRONUNCIATION.md](PRONUNCIATION.md) has the list. When a script brings in a new one, look up how people say it, add it there, and add it to `SPOKEN` or `KNOWN` in `narrate.py`.
 - **Numbers.** Write them as figures: `$1,800`, `$2.5 million`, `90%`, `October 1`, `1/3`. The voice reads them out, and the captions keep the figures. Where it would read something wrong, write `{as written|as spoken}`, such as `{Topic 842|Topic eight forty-two}`. Names it gets wrong everywhere go in `SPOKEN` in `narrate.py`.
@@ -228,9 +231,17 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 
 A pen marks what the voice is on, as it says it, so a viewer knows where to look. Give the figure or the words a mark, and put its cue in the narration right before they are said:
 
-- `((@loss $397 million))` marks a figure, and `__@doubt Substantial doubt__` marks words. Both work in any text, in a table's cells, and on the amounts of `columns` and `bridge`.
-- `marks: circle highlight` at the top of the script says how the two are drawn: `circle`, `underline`, `highlight` (green), or `yellow` (a yellow highlight). A script without the line gets a circle and a green highlight.
-- In an `svg`, a text takes `ring="cue"` for a figure, `hl="cue"` for words, or `line="cue"` for a line under it.
+| Mark | What it draws | What it always means |
+|---|---|---|
+| `((@loss $397 million))` | A green circle | The figure that the voice says |
+| `((@last=black $300))` | A black circle | A figure to compare it with, such as last year's |
+| `__@doubt Substantial doubt__` | A green highlight | The words that matter |
+| `__@trap=yellow no income tax__` | A yellow highlight | A trap, a limit, or a "no", which people get wrong |
+| `__@quote=line going concern__` | A green underline | Words quoted exactly, from a filing or a report |
+| `__@total=arrow Total__` | A green arrow beside the row | The line to look at, such as a total |
+
+- **One meaning each,** in every video, so a viewer learns them without being told. Never pick a style for variety.
+- They work in any text, in a table's cells, and on the amounts of `columns` and `bridge`. In an `svg`, a text takes `ring="cue"` for a figure, `hl="cue"` for words, or `line="cue"` for a line under it.
 - One mark shows at a time: each goes when the next one on the board is drawn, and the last one stays.
 - A circle needs room on every side: use it on a figure that stands alone in its cell or over its column. In the middle of a sentence, or with a second line close under it, use the highlight.
 
@@ -238,13 +249,17 @@ On a `chart`, the pen also writes notes, each at its cue and out of sight until 
 
 | Line | What it draws |
 |---|---|
-| `- @a! arrow 8.95,560000 8.14,378000 ;; $340,000` | An arrow from its words to a point. `bend=-0.2` bends it the other way, and `over=1` puts the words above its start |
+| `- @a! arrow 8.95,560000 8.14,378000 ;; $340,000` | An arrow from its words to a point, which its tip stops just short of (`gap=0` lets it go inside an area). `arrow 5,-270000 date 8` points at the date at 8 on the axis. `bend=-0.2` bends it the other way, and `over=1` puts the words above its start |
 | `- @a! span 8,322000 8,-42000 dx=-88 ;; $400,000 owed` | An arrow with two heads that measures a distance, moved sideways by `dx`, with its words on the left (`anchor=start` puts them on the right) |
 | `- @a! ring 8,0` | A circle around a point. `ring date 8` is one around the date at 8, and `w=` and `h=` set its size |
 | `- @a! note 4.4,700000 ;; $70,000 less a month` | Words alone |
 | `- @a (ring@b) dot dark 12,-340000 ;; $340,000 short` | A mark on any label at a cue: `(ring@b)`, `(hl@b)`, or `(line@b)`, before the kind of item it is |
 
 Arrows, measures, and notes stay, so by the end the chart tells the whole story. AUD 12.3, scenes `cash` and `lift`, is the model.
+
+### The line that the voice is on
+
+`spoken: shine` at the top of a script lights up each line, cell, or label while the voice is on it: a soft light passes over its words once, from left to right, at its cue. It takes the cues that are already there, so there is nothing more to write. Words under a highlight keep their black. `kit/kit.js` has the other styles that were tried (`green`, `magic`, `read`, `greenread`, `aurora`, `sheen`, and `lift`).
 
 ### Pictures
 

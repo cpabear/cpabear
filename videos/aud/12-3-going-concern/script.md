@@ -185,13 +185,13 @@ Now, who tells the readers? Management goes first, in the notes. And here's what
 
 ```screen
 # If the doubt remains, the report says so
-[left 62]
+[left 57]
 doc Substantial Doubt About the Company's Ability to Continue as a Going Concern
 - @d2 ...__@words=line substantial doubt__ exists about the
 - @d2+0.2 Company's ability to continue as a
 - @d2+0.4 __@words2=line going concern__...
-- @d3 Our opinion is __@v3 not modified__ with respect
-- @d3+0.2 to this matter.
+- @d3 Our opinion is __@v3 not modified__
+- @d3+0.2 with respect to this matter.
 [right]
 note @clean __@v6 The opinion is clean__ ;; This is a __@v5 separate section__
 note @must Two phrases it must use ;; And __@v4=yellow no "may" or "if"__
