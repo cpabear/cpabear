@@ -214,6 +214,12 @@
     } else tl.fromTo(el, { opacity: 0 }, { opacity: FAINT, duration: Math.min(0.5, t - start), ease: "none" }, start);
     tl.fromTo(el, { opacity: FAINT }, { opacity: 1, duration: 0.45, ease: wake, immediateRender: false }, Math.max(t, above ? faint.get(above) + 0.45 : t));
   }
+  // The gray word after an amount, such as "billion", looks the same while its line waits as it does after: it is drawn darker by what the wait takes away.
+  for (const unit of document.querySelectorAll(".unit")) if (wakes(unit) >= 0) {
+    const after = getComputedStyle(unit).color, before = `rgb(${after.match(/[\d.]+/g).slice(0, 3).map((c) => Math.round(255 - (255 - c) / FAINT))})`;
+    gsap.set(unit, { color: before });
+    tl.fromTo(unit, { color: before }, { color: after, duration: 0.45, ease: wake, immediateRender: false }, wakes(unit));
+  }
   // Until its mark comes, a line shows a faint circle where the mark will go. It is plain, so it does not say which mark.
   for (const spot of document.querySelectorAll(".spot > i")) {
     const above = spot.closest("[data-t]"), when = Number(spot.nextElementSibling.dataset.t);

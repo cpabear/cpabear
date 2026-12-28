@@ -56,7 +56,7 @@ em, i { font-style: normal; }
 .code { font-family: "Archivo", sans-serif; font-stretch: 125%; font-weight: 600; letter-spacing: 0; }
 .sub { color: var(--quiet); font-weight: 400; }
 .icon { width: 1.2em; height: 1.2em; vertical-align: -0.22em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.g { color: var(--green-text); font-weight: 500; } .q { color: var(--quiet); font-weight: 400; } .unit { color: #7b828b; font-weight: 400; }
+.g { color: var(--green-text); font-weight: 500; } .q { color: var(--quiet); font-weight: 400; } .unit { color: #9aa0a8; font-weight: 400; }
 .c-green { background: var(--tint); } .c-gray { background: #e4e7eb; } .c-dark { background: #c3c8ce; }
 mark { position: relative; display: inline-block; background: none; color: inherit; }
 mark > i { position: absolute; inset: 0.04em -0.12em; border-radius: 0.14em; background: var(--tint); transform-origin: left center; }
