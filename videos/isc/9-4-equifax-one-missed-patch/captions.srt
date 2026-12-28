@@ -1,664 +1,664 @@
 1
-00:00:03,058 --> 00:00:05,211
+00:00:05,908 --> 00:00:08,061
 In 2017, attackers got into Equifax,
 
 2
-00:00:05,211 --> 00:00:08,578
+00:00:08,061 --> 00:00:11,428
 one of the companies that
 keep your credit history.
 
 3
-00:00:08,898 --> 00:00:14,538
+00:00:11,748 --> 00:00:17,388
 They reached the personal information
 of at least 145.5 million people.
 
 4
-00:00:14,538 --> 00:00:16,871
+00:00:17,388 --> 00:00:19,721
 They came in through a weakness
 that was already public,
 
 5
-00:00:16,871 --> 00:00:18,538
+00:00:19,721 --> 00:00:21,388
 and there was a patch for it.
 
 6
-00:00:18,538 --> 00:00:22,318
+00:00:21,388 --> 00:00:25,168
 So it's easy to say that somebody
 forgot a patch, and leave it there.
 
 7
-00:00:22,418 --> 00:00:24,707
+00:00:25,268 --> 00:00:27,557
 But there were more
 controls behind that one,
 
 8
-00:00:24,707 --> 00:00:28,638
+00:00:27,557 --> 00:00:31,488
 and every one of them had a chance
 to stop this, or at least to notice.
 
 9
-00:00:30,188 --> 00:00:32,610
+00:00:33,038 --> 00:00:35,460
 In this video, we'll go
 through them one at a time,
 
 10
-00:00:32,610 --> 00:00:34,240
+00:00:35,460 --> 00:00:37,090
 using the government's own report,
 
 11
-00:00:34,240 --> 00:00:37,108
+00:00:37,090 --> 00:00:39,958
 and see which control would
 have caught each problem.
 
 12
-00:00:38,718 --> 00:00:40,118
+00:00:41,568 --> 00:00:42,968
 First, the idea.
 
 13
-00:00:40,118 --> 00:00:42,898
+00:00:42,968 --> 00:00:45,748
 You never trust one control
 to do the whole job.
 
 14
-00:00:42,898 --> 00:00:45,618
+00:00:45,748 --> 00:00:48,468
 You put several of them between
 the internet and your data,
 
 15
-00:00:45,618 --> 00:00:48,378
+00:00:48,468 --> 00:00:51,228
 so when one fails, the
 next one's still there.
 
 16
-00:00:48,378 --> 00:00:50,338
+00:00:51,228 --> 00:00:53,188
 That's called defense in depth.
 
 17
-00:00:50,818 --> 00:00:53,418
+00:00:53,668 --> 00:00:56,268
 Patching fixes the weaknesses
 that you know about.
 
 18
-00:00:53,538 --> 00:00:56,178
+00:00:56,388 --> 00:00:59,028
 Scanning goes looking for
 the ones that you missed.
 
 19
-00:00:56,178 --> 00:00:58,638
+00:00:59,028 --> 00:01:01,488
 Inspection watches what goes in and out.
 
 20
-00:00:58,838 --> 00:01:01,124
+00:01:01,688 --> 00:01:03,974
 Segmentation divides
 the network into parts,
 
 21
-00:01:01,124 --> 00:01:04,338
+00:01:03,974 --> 00:01:07,188
 so that getting into one
 doesn't get you into the rest.
 
 22
-00:01:04,338 --> 00:01:07,858
+00:01:07,188 --> 00:01:10,708
 And encryption makes the data
 useless to anybody without the key.
 
 23
-00:01:08,078 --> 00:01:09,838
+00:01:10,928 --> 00:01:12,688
 Notice that they're all different.
 
 24
-00:01:09,838 --> 00:01:13,328
+00:01:12,688 --> 00:01:16,178
 Two copies of the same firewall
 would fail in the same way,
 
 25
-00:01:13,328 --> 00:01:14,658
+00:01:16,178 --> 00:01:17,508
 on the same day.
 
 26
-00:01:15,098 --> 00:01:16,965
+00:01:17,948 --> 00:01:19,815
 Now let's see how each of these did,
 
 27
-00:01:16,965 --> 00:01:19,134
+00:01:19,815 --> 00:01:21,984
 from what Equifax's own officials told the
 
 28
-00:01:19,134 --> 00:01:21,198
+00:01:21,984 --> 00:01:24,048
 Government Accountability Office.
 
 29
-00:01:22,840 --> 00:01:26,375
+00:01:25,690 --> 00:01:29,225
 On March 8, a government team warned
 the public about a weakness in a
 
 30
-00:01:26,375 --> 00:01:28,240
+00:01:29,225 --> 00:01:31,090
 common piece of web software.
 
 31
-00:01:28,640 --> 00:01:32,780
+00:01:31,490 --> 00:01:35,630
 Equifax got the notice, and passed
 it on to its system administrators.
 
 32
-00:01:33,100 --> 00:01:35,436
+00:01:35,950 --> 00:01:38,286
 But Equifax officials
 said that the list of
 
 33
-00:01:35,436 --> 00:01:37,800
+00:01:38,286 --> 00:01:40,650
 people to send it to was out of date.
 
 34
-00:01:38,040 --> 00:01:41,280
+00:01:40,890 --> 00:01:44,130
 The people who should have installed
 the patch never got the notice.
 
 35
-00:01:41,640 --> 00:01:44,400
+00:01:44,490 --> 00:01:47,250
 About a week later, the
 company scanned its network.
 
 36
-00:01:44,620 --> 00:01:46,900
+00:01:47,470 --> 00:01:49,750
 That's the second layer,
 and it's a good one.
 
 37
-00:01:47,040 --> 00:01:50,763
+00:01:49,890 --> 00:01:53,613
 But the scan didn't find the weakness
 on the website where people dispute
 
 38
-00:01:50,763 --> 00:01:52,220
+00:01:53,613 --> 00:01:55,070
 their credit reports.
 
 39
-00:01:52,460 --> 00:01:56,540
+00:01:55,310 --> 00:01:59,390
 On May 13, attackers began to
 take data through that site.
 
 40
-00:01:56,740 --> 00:01:59,240
+00:01:59,590 --> 00:02:02,090
 Nobody found them until July 29.
 
 41
-00:01:59,400 --> 00:02:01,300
+00:02:02,250 --> 00:02:04,150
 That's about 76 days.
 
 42
-00:02:02,850 --> 00:02:04,530
+00:02:05,700 --> 00:02:07,380
 So what would have caught this?
 
 43
-00:02:04,790 --> 00:02:05,990
+00:02:07,640 --> 00:02:08,840
 Not a better email.
 
 44
-00:02:06,150 --> 00:02:09,850
+00:02:09,000 --> 00:02:12,700
 You need a list of every system,
 with an owner for each one,
 
 45
-00:02:09,850 --> 00:02:13,090
+00:02:12,700 --> 00:02:15,940
 and a deadline that depends on
 how serious the weakness is.
 
 46
-00:02:13,290 --> 00:02:16,810
+00:02:16,140 --> 00:02:19,660
 And then somebody has to check
 that the patch is really on.
 
 47
-00:02:16,950 --> 00:02:19,690
+00:02:19,800 --> 00:02:22,540
 If one owner never answers,
 that's your warning.
 
 48
-00:02:19,870 --> 00:02:21,690
+00:02:22,720 --> 00:02:24,540
 Nobody has to wait for the scan.
 
 49
-00:02:23,240 --> 00:02:25,558
+00:02:26,090 --> 00:02:28,408
 The next layer was watching the traffic.
 
 50
-00:02:25,678 --> 00:02:27,734
+00:02:28,528 --> 00:02:30,584
 Equifax had a device that inspected its
 
 51
-00:02:27,734 --> 00:02:30,138
+00:02:30,584 --> 00:02:32,988
 network traffic for signs of an attack.
 
 52
-00:02:30,238 --> 00:02:34,618
+00:02:33,088 --> 00:02:37,468
 To look inside encrypted traffic, the
 device needed a digital certificate.
 
 53
-00:02:34,618 --> 00:02:38,678
+00:02:37,468 --> 00:02:41,528
 And that certificate had expired,
 about 10 months before the breach.
 
 54
-00:02:38,798 --> 00:02:43,018
+00:02:41,648 --> 00:02:45,868
 So all that time, encrypted traffic
 went through without being inspected.
 
 55
-00:02:43,018 --> 00:02:45,658
+00:02:45,868 --> 00:02:48,508
 That includes everything
 that left from May on.
 
 56
-00:02:45,938 --> 00:02:50,139
+00:02:48,788 --> 00:02:52,989
 Then, on July 29, somebody doing a
 routine check found the problem and
 
 57
-00:02:50,139 --> 00:02:52,078
+00:02:52,989 --> 00:02:54,928
 replaced the certificate.
 
 58
-00:02:52,078 --> 00:02:53,639
+00:02:54,928 --> 00:02:56,489
 The device started to work again,
 
 59
-00:02:53,639 --> 00:02:56,198
+00:02:56,489 --> 00:02:59,048
 and the signs of an
 intrusion were right there.
 
 60
-00:02:56,338 --> 00:02:57,738
+00:02:59,188 --> 00:03:00,588
 Think about that for a second.
 
 61
-00:02:57,858 --> 00:03:00,818
+00:03:00,708 --> 00:03:03,668
 The company had the right
 control, and it was installed.
 
 62
-00:03:00,818 --> 00:03:02,318
+00:03:03,668 --> 00:03:05,168
 It just wasn't working.
 
 63
-00:03:02,838 --> 00:03:05,818
+00:03:05,688 --> 00:03:08,668
 So here's a question for any
 control that watches something.
 
 64
-00:03:05,818 --> 00:03:07,678
+00:03:08,668 --> 00:03:10,528
 Who would notice if it stopped?
 
 65
-00:03:07,778 --> 00:03:11,018
+00:03:10,628 --> 00:03:13,868
 You want a list of certificates
 with the dates that they expire,
 
 66
-00:03:11,018 --> 00:03:13,918
+00:03:13,868 --> 00:03:16,768
 and an alarm that goes off
 when the device goes quiet.
 
 67
-00:03:15,535 --> 00:03:18,455
+00:03:18,385 --> 00:03:21,305
 So now the attackers
 were inside one website.
 
 68
-00:03:18,455 --> 00:03:19,895
+00:03:21,305 --> 00:03:22,745
 How far should that get them?
 
 69
-00:03:20,075 --> 00:03:22,635
+00:03:22,925 --> 00:03:25,485
 That site worked with three databases.
 
 70
-00:03:22,635 --> 00:03:25,386
+00:03:25,485 --> 00:03:28,236
 But the databases weren't
 separated from one another,
 
 71
-00:03:25,386 --> 00:03:29,555
+00:03:28,236 --> 00:03:32,405
 and the attackers reached 48 more,
 which had nothing to do with that site.
 
 72
-00:03:29,835 --> 00:03:32,695
+00:03:32,685 --> 00:03:35,545
 Keeping them apart is
 the job of segmentation.
 
 73
-00:03:32,895 --> 00:03:36,775
+00:03:35,745 --> 00:03:39,625
 It can't always keep somebody out,
 but it can decide how far they get.
 
 74
-00:03:37,055 --> 00:03:38,735
+00:03:39,905 --> 00:03:41,585
 There was a data problem, too.
 
 75
-00:03:38,975 --> 00:03:41,204
+00:03:41,825 --> 00:03:44,054
 Usernames and passwords
 for other databases
 
 76
-00:03:41,204 --> 00:03:43,175
+00:03:44,054 --> 00:03:46,025
 were stored without encryption.
 
 77
-00:03:43,335 --> 00:03:44,963
+00:03:46,185 --> 00:03:47,813
 A company should encrypt those,
 
 78
-00:03:44,963 --> 00:03:47,755
+00:03:47,813 --> 00:03:50,605
 and let very few people
 and programs read them.
 
 79
-00:03:47,875 --> 00:03:51,835
+00:03:50,725 --> 00:03:54,685
 And there was no limit on how often
 anybody could ask a database for data.
 
 80
-00:03:51,835 --> 00:03:53,985
+00:03:54,685 --> 00:03:56,835
 The attackers ran about 9,000 queries,
 
 81
-00:03:53,985 --> 00:03:56,975
+00:03:56,835 --> 00:03:59,825
 which is many more than
 normal work would need.
 
 82
-00:03:57,115 --> 00:04:00,115
+00:03:59,965 --> 00:04:02,965
 An alert on that number could
 have been one more layer.
 
 83
-00:04:01,713 --> 00:04:04,753
+00:04:04,563 --> 00:04:07,603
 Now put the layers back up,
 and look at them together.
 
 84
-00:04:04,753 --> 00:04:07,093
+00:04:07,603 --> 00:04:09,943
 Somebody on the internet
 finds the weakness.
 
 85
-00:04:07,093 --> 00:04:10,413
+00:04:09,943 --> 00:04:13,263
 The patch isn't there, because
 the notice went to an old list.
 
 86
-00:04:10,413 --> 00:04:11,673
+00:04:13,263 --> 00:04:14,523
 The scan missed it.
 
 87
-00:04:11,793 --> 00:04:14,223
+00:04:14,643 --> 00:04:17,073
 The device that watches
 the traffic can't see,
 
 88
-00:04:14,223 --> 00:04:16,253
+00:04:17,073 --> 00:04:19,103
 because a certificate expired.
 
 89
-00:04:16,253 --> 00:04:20,273
+00:04:19,103 --> 00:04:23,123
 There's nothing between the databases,
 and the passwords aren't encrypted.
 
 90
-00:04:20,273 --> 00:04:22,153
+00:04:23,123 --> 00:04:25,003
 So the line goes all the way through.
 
 91
-00:04:22,253 --> 00:04:23,753
+00:04:25,103 --> 00:04:26,603
 But look at it the other way.
 
 92
-00:04:23,753 --> 00:04:26,073
+00:04:26,603 --> 00:04:28,923
 They didn't need all
 five of these to work.
 
 93
-00:04:26,193 --> 00:04:29,173
+00:04:29,043 --> 00:04:32,023
 With the patch on, that way
 in would have been closed.
 
 94
-00:04:29,173 --> 00:04:32,353
+00:04:32,023 --> 00:04:35,203
 With the certificate renewed,
 somebody might have seen it in May,
 
 95
-00:04:32,353 --> 00:04:34,053
+00:04:35,203 --> 00:04:36,903
 and not at the end of July.
 
 96
-00:04:34,173 --> 00:04:38,613
+00:04:37,023 --> 00:04:41,463
 And with the databases separated, it
 might have been three, and not 51.
 
 97
-00:04:38,813 --> 00:04:42,333
+00:04:41,663 --> 00:04:45,183
 One layer that works can turn
 a disaster into a bad week.
 
 98
-00:04:43,927 --> 00:04:46,527
+00:04:46,777 --> 00:04:49,377
 Suppose that you're the one
 testing controls like these.
 
 99
-00:04:46,527 --> 00:04:47,487
+00:04:49,377 --> 00:04:50,337
 What do you look at?
 
 100
-00:04:47,487 --> 00:04:49,747
+00:04:50,337 --> 00:04:52,597
 For patching, they'll show
 you the email that went out.
 
 101
-00:04:49,747 --> 00:04:51,147
+00:04:52,597 --> 00:04:53,997
 That's what Equifax had.
 
 102
-00:04:51,147 --> 00:04:53,787
+00:04:53,997 --> 00:04:56,637
 You ask for the version that's
 running on each system.
 
 103
-00:04:53,787 --> 00:04:55,927
+00:04:56,637 --> 00:04:58,777
 For scanning, they'll
 show you a clean report.
 
 104
-00:04:56,087 --> 00:04:57,225
+00:04:58,937 --> 00:05:00,075
 You ask what it scanned,
 
 105
-00:04:57,225 --> 00:04:59,887
+00:05:00,075 --> 00:05:02,737
 and you compare that with
 the full list of systems.
 
 106
-00:04:59,887 --> 00:05:03,067
+00:05:02,737 --> 00:05:05,917
 For the inspection device, they'll
 walk you to the rack and point at it.
 
 107
-00:05:03,067 --> 00:05:04,247
+00:05:05,917 --> 00:05:07,097
 What would you ask for?
 
 108
-00:05:05,556 --> 00:05:09,096
+00:05:08,406 --> 00:05:11,946
 Ask for an alert that it raised
 this month, and who followed it up.
 
 109
-00:05:09,096 --> 00:05:11,656
+00:05:11,946 --> 00:05:14,506
 And for segmentation,
 they'll give you a diagram.
 
 110
-00:05:11,656 --> 00:05:15,085
+00:05:14,506 --> 00:05:17,935
 You ask for a test, where somebody
 tries to get from one part of the
 
 111
-00:05:15,085 --> 00:05:16,976
+00:05:17,935 --> 00:05:19,826
 network to another, and can't.
 
 112
-00:05:18,587 --> 00:05:20,247
+00:05:21,437 --> 00:05:23,097
 Let's go through it once more.
 
 113
-00:05:20,247 --> 00:05:23,847
+00:05:23,097 --> 00:05:26,697
 The notice went to an old list,
 so give every system an owner.
 
 114
-00:05:23,847 --> 00:05:27,367
+00:05:26,697 --> 00:05:30,217
 The scan missed a site, so check
 each system for the patch.
 
 115
-00:05:27,367 --> 00:05:28,489
+00:05:30,217 --> 00:05:31,339
 A certificate expired,
 
 116
-00:05:28,489 --> 00:05:31,767
+00:05:31,339 --> 00:05:34,617
 so make sure that something
 tells you when a control stops.
 
 117
-00:05:31,967 --> 00:05:36,847
+00:05:34,817 --> 00:05:39,697
 One website led to 48 more databases,
 and segmentation limits that.
 
 118
-00:05:36,847 --> 00:05:40,014
+00:05:39,697 --> 00:05:42,864
 And passwords were stored where they
 could be read, so encrypt them,
 
 119
-00:05:40,014 --> 00:05:42,387
+00:05:42,864 --> 00:05:45,237
 and give access only
 to people who need it.
 
 120
-00:05:42,507 --> 00:05:44,027
+00:05:45,357 --> 00:05:46,877
 That's least privilege.
 
 121
-00:05:45,577 --> 00:05:48,830
+00:05:48,427 --> 00:05:51,680
 Here's one from the chapter, about
 a company with a single layer.
 
 122
-00:05:48,830 --> 00:05:52,810
+00:05:51,680 --> 00:05:55,660
 Panda Industries has a firewall,
 and money for one more thing.
 
 123
-00:05:52,810 --> 00:05:56,950
+00:05:55,660 --> 00:05:59,800
 Read each choice, and ask yourself
 what's left if the firewall fails.
 
 124
-00:05:56,950 --> 00:05:59,070
+00:05:59,800 --> 00:06:01,920
 Stop the video here, and work it out.
 
 125
-00:06:08,032 --> 00:06:10,452
+00:06:10,883 --> 00:06:13,302
 Panda's firewall guards
 the edge of its network.
 
 126
-00:06:10,452 --> 00:06:11,932
+00:06:13,302 --> 00:06:14,782
 And there's nothing behind it.
 
 127
-00:06:11,932 --> 00:06:15,332
+00:06:14,782 --> 00:06:18,182
 So you want something different, that
 works when the firewall doesn't.
 
 128
-00:06:15,492 --> 00:06:16,593
+00:06:18,343 --> 00:06:19,443
 That's encryption.
 
 129
-00:06:16,593 --> 00:06:18,291
+00:06:19,443 --> 00:06:21,141
 If somebody gets past the firewall,
 
 130
-00:06:18,291 --> 00:06:21,252
+00:06:21,141 --> 00:06:24,102
 they find data that they
 can't read without the keys.
 
 131
-00:06:21,252 --> 00:06:25,072
+00:06:24,102 --> 00:06:27,922
 A second firewall with the same
 rules lets the same things through.
 
 132
-00:06:25,072 --> 00:06:28,892
+00:06:27,922 --> 00:06:31,742
 Stricter rules make the first layer
 better, but it's still only one layer.
 
 133
-00:06:28,892 --> 00:06:32,132
+00:06:31,742 --> 00:06:34,982
 And a standby firewall helps
 if the first one breaks down.
 
 134
-00:06:32,132 --> 00:06:33,470
+00:06:34,982 --> 00:06:36,320
 It keeps the network running,
 
 135
-00:06:33,470 --> 00:06:36,812
+00:06:36,320 --> 00:06:39,662
 but it doesn't put anything new
 between the attacker and the data.
 
 136
-00:06:38,395 --> 00:06:40,055
+00:06:41,245 --> 00:06:42,905
 So the missed patch let them in.
 
 137
-00:06:40,055 --> 00:06:43,435
+00:06:42,905 --> 00:06:46,285
 What made it so large was everything
 behind it that wasn't working.
 
 138
-00:06:43,435 --> 00:06:45,393
+00:06:46,285 --> 00:06:48,243
 The full chapter is free on cpabear.com,
 
 139
-00:06:45,393 --> 00:06:47,591
+00:06:48,243 --> 00:06:50,441
 along with practice
 questions on all of this,
 
 140
-00:06:47,591 --> 00:06:50,475
+00:06:50,441 --> 00:06:53,325
 and there's a link to the
 government's report below.
 
 141
-00:06:50,815 --> 00:06:53,630
+00:06:53,665 --> 00:06:56,480
 In the next video, we'll go
 through one night at Bear,
 
 142
-00:06:53,630 --> 00:06:56,906
+00:06:56,480 --> 00:06:59,756
 and see which controls prevent
 an attack, which ones detect it,
 
 143
-00:06:56,906 --> 00:06:58,595
+00:06:59,756 --> 00:07:01,445
 and which ones clean up after it.
 
 144
-00:06:58,595 --> 00:06:59,415
+00:07:01,445 --> 00:07:02,265
 See you there.

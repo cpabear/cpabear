@@ -1,648 +1,648 @@
 1
-00:00:03,148 --> 00:00:05,948
+00:00:05,998 --> 00:00:08,798
 It's a Thursday morning
 at Kingfisher Industries.
 
 2
-00:00:05,948 --> 00:00:10,688
+00:00:08,798 --> 00:00:13,538
 At 9:05, Nora in sales opens an
 invoice that isn't an invoice.
 
 3
-00:00:10,688 --> 00:00:11,968
+00:00:13,538 --> 00:00:14,818
 Nothing much happens.
 
 4
-00:00:11,968 --> 00:00:14,008
+00:00:14,818 --> 00:00:16,858
 She closes it, and goes back to work.
 
 5
-00:00:14,128 --> 00:00:17,188
+00:00:16,978 --> 00:00:20,038
 By noon, the machines in
 the factory have stopped.
 
 6
-00:00:17,188 --> 00:00:19,228
+00:00:20,038 --> 00:00:22,078
 Now, Nora sells valves.
 
 7
-00:00:19,228 --> 00:00:21,328
+00:00:22,078 --> 00:00:24,178
 She can open price lists and orders.
 
 8
-00:00:21,328 --> 00:00:24,748
+00:00:24,178 --> 00:00:27,598
 She can't open anything in the
 factory, and she's never tried.
 
 9
-00:00:24,748 --> 00:00:28,168
+00:00:27,598 --> 00:00:31,018
 So how did a laptop in
 sales stop a factory?
 
 10
-00:00:29,718 --> 00:00:33,006
+00:00:32,568 --> 00:00:35,856
 In this video, we'll draw
 Kingfisher's network two ways,
 
 11
-00:00:33,006 --> 00:00:35,602
+00:00:35,856 --> 00:00:38,452
 count what one bad laptop
 can reach in each,
 
 12
-00:00:35,602 --> 00:00:38,598
+00:00:38,452 --> 00:00:41,448
 and see what proof an
 auditor should ask for.
 
 13
-00:00:40,153 --> 00:00:43,353
+00:00:43,003 --> 00:00:46,203
 Here's Kingfisher's network,
 with 24 things on it.
 
 14
-00:00:43,613 --> 00:00:47,513
+00:00:46,463 --> 00:00:50,363
 There are the laptops in sales, and
 in finance, with the payroll system.
 
 15
-00:00:47,733 --> 00:00:51,693
+00:00:50,583 --> 00:00:54,543
 The servers have the orders, the
 files, the email, and the backups.
 
 16
-00:00:51,853 --> 00:00:53,713
+00:00:54,703 --> 00:00:56,563
 There are the machines in the factory.
 
 17
-00:00:53,713 --> 00:00:56,833
+00:00:56,563 --> 00:00:59,683
 And there are the visitors'
 phones, on the guest Wi-Fi.
 
 18
-00:00:57,073 --> 00:01:00,113
+00:00:59,923 --> 00:01:02,963
 They're all on one network,
 with nothing in between.
 
 19
-00:01:00,253 --> 00:01:01,953
+00:01:03,103 --> 00:01:04,803
 That's called a flat network.
 
 20
-00:01:02,273 --> 00:01:04,493
+00:01:05,123 --> 00:01:07,343
 Now this one laptop is infected.
 
 21
-00:01:04,493 --> 00:01:07,393
+00:01:07,343 --> 00:01:10,243
 The program on it doesn't
 care what Nora's job is.
 
 22
-00:01:07,393 --> 00:01:09,693
+00:01:10,243 --> 00:01:12,543
 It looks around for anything that answers.
 
 23
-00:01:09,693 --> 00:01:12,453
+00:01:12,543 --> 00:01:15,303
 So how many of the other 23 can it reach?
 
 24
-00:01:12,633 --> 00:01:13,513
+00:01:15,483 --> 00:01:16,363
 All of them.
 
 25
-00:01:13,513 --> 00:01:16,853
+00:01:16,363 --> 00:01:19,703
 It only needs one with an old
 password, or a missing update.
 
 26
-00:01:17,033 --> 00:01:18,973
+00:01:19,883 --> 00:01:21,823
 From there, it looks around again.
 
 27
-00:01:19,093 --> 00:01:22,292
+00:01:21,943 --> 00:01:25,142
 Going from machine to machine like
 that is called lateral movement,
 
 28
-00:01:22,292 --> 00:01:24,433
+00:01:25,142 --> 00:01:27,283
 and that's how it got to the factory.
 
 29
-00:01:26,079 --> 00:01:28,259
+00:01:28,929 --> 00:01:31,109
 Now let's draw the same office again.
 
 30
-00:01:28,259 --> 00:01:31,299
+00:01:31,109 --> 00:01:34,149
 It has the same 24 things,
 and the same laptop.
 
 31
-00:01:31,299 --> 00:01:33,720
+00:01:34,149 --> 00:01:36,570
 But this time, the
 network's cut into zones,
 
 32
-00:01:33,720 --> 00:01:37,099
+00:01:36,570 --> 00:01:39,949
 and each zone has its own
 rules about what can come in.
 
 33
-00:01:37,099 --> 00:01:38,559
+00:01:39,949 --> 00:01:41,409
 That's segmentation.
 
 34
-00:01:38,739 --> 00:01:41,659
+00:01:41,589 --> 00:01:44,509
 Nora opens the same attachment, at 9:05.
 
 35
-00:01:41,819 --> 00:01:43,899
+00:01:44,669 --> 00:01:46,749
 What can her laptop reach now?
 
 36
-00:01:45,211 --> 00:01:47,231
+00:01:48,061 --> 00:01:50,081
 The other five laptops in sales.
 
 37
-00:01:47,231 --> 00:01:49,891
+00:01:50,081 --> 00:01:52,741
 That's bad, and somebody
 has to clean them up.
 
 38
-00:01:49,891 --> 00:01:53,611
+00:01:52,741 --> 00:01:56,461
 But the factory doesn't stop, and
 payroll still runs on Friday.
 
 39
-00:01:53,791 --> 00:01:55,951
+00:01:56,641 --> 00:01:58,801
 Notice what segmentation didn't do.
 
 40
-00:01:56,071 --> 00:01:59,191
+00:01:58,921 --> 00:02:02,041
 It didn't stop the attachment,
 and it didn't stop the infection.
 
 41
-00:01:59,191 --> 00:02:01,511
+00:02:02,041 --> 00:02:04,361
 It decided how big the problem could get.
 
 42
-00:02:03,145 --> 00:02:05,105
+00:02:05,995 --> 00:02:07,955
 Of course, people still have to work.
 
 43
-00:02:05,105 --> 00:02:07,965
+00:02:07,955 --> 00:02:10,815
 Nora needs the order system,
 and that's in another zone.
 
 44
-00:02:07,965 --> 00:02:09,625
+00:02:10,815 --> 00:02:12,475
 So there has to be a door.
 
 45
-00:02:09,725 --> 00:02:13,745
+00:02:12,575 --> 00:02:16,595
 Between two zones, there's a firewall,
 and each door is a rule on it.
 
 46
-00:02:13,925 --> 00:02:16,394
+00:02:16,775 --> 00:02:19,244
 This one says that sales
 can reach the order system,
 
 47
-00:02:16,394 --> 00:02:18,005
+00:02:19,244 --> 00:02:20,855
 and nothing else in there.
 
 48
-00:02:18,005 --> 00:02:19,865
+00:02:20,855 --> 00:02:22,715
 Finance gets a door to the files.
 
 49
-00:02:19,865 --> 00:02:21,445
+00:02:22,715 --> 00:02:24,295
 Does sales need the factory?
 
 50
-00:02:21,445 --> 00:02:21,945
+00:02:24,295 --> 00:02:24,795
 No.
 
 51
-00:02:21,945 --> 00:02:22,985
+00:02:24,795 --> 00:02:25,835
 So there's no door.
 
 52
-00:02:22,985 --> 00:02:25,965
+00:02:25,835 --> 00:02:28,815
 And the guests can reach the
 internet, and nothing inside.
 
 53
-00:02:25,965 --> 00:02:27,145
+00:02:28,815 --> 00:02:29,995
 So let's count again.
 
 54
-00:02:27,145 --> 00:02:31,305
+00:02:29,995 --> 00:02:34,155
 Nora's infected laptop can reach
 five laptops, and one server.
 
 55
-00:02:31,305 --> 00:02:34,525
+00:02:34,155 --> 00:02:37,375
 Every door you open gives back
 some of what the wall took away.
 
 56
-00:02:34,525 --> 00:02:37,585
+00:02:37,375 --> 00:02:40,435
 So you want few of them, and
 you want a reason for each.
 
 57
-00:02:39,188 --> 00:02:40,508
+00:02:42,038 --> 00:02:43,358
 How do you build the walls?
 
 58
-00:02:40,508 --> 00:02:42,788
+00:02:43,358 --> 00:02:45,638
 You'll see four names on the exam.
 
 59
-00:02:42,788 --> 00:02:47,388
+00:02:45,638 --> 00:02:50,238
 The usual one inside an office is the
 VLAN, a virtual local area network.
 
 60
-00:02:47,608 --> 00:02:49,664
+00:02:50,458 --> 00:02:52,514
 It's the same wires and
 the same equipment,
 
 61
-00:02:49,664 --> 00:02:51,988
+00:02:52,514 --> 00:02:54,838
 but the traffic's kept in separate groups.
 
 62
-00:02:51,988 --> 00:02:54,588
+00:02:54,838 --> 00:02:57,438
 Accounting's on one, and
 the guests are on another.
 
 63
-00:02:54,768 --> 00:02:58,005
+00:02:57,618 --> 00:03:00,855
 For a server that outsiders have
 to reach, like the web store,
 
 64
-00:02:58,005 --> 00:02:59,228
+00:03:00,855 --> 00:03:02,078
 there's the DMZ.
 
 65
-00:02:59,388 --> 00:03:01,828
+00:03:02,238 --> 00:03:04,678
 It sits between the
 internet and the inside.
 
 66
-00:03:01,968 --> 00:03:03,889
+00:03:04,818 --> 00:03:06,739
 If somebody breaks into the web server,
 
 67
-00:03:03,889 --> 00:03:06,308
+00:03:06,739 --> 00:03:09,158
 the database is still behind another wall.
 
 68
-00:03:06,508 --> 00:03:09,168
+00:03:09,358 --> 00:03:12,018
 An air gap means that there's
 no connection at all.
 
 69
-00:03:09,168 --> 00:03:12,208
+00:03:12,018 --> 00:03:15,058
 You'd use that for something like
 the controls of a power plant.
 
 70
-00:03:12,468 --> 00:03:16,248
+00:03:15,318 --> 00:03:19,098
 And microsegmentation makes the
 zones as small as they can get.
 
 71
-00:03:16,488 --> 00:03:20,836
+00:03:19,338 --> 00:03:23,686
 Every workload, which means one
 machine or one program doing one job,
 
 72
-00:03:20,836 --> 00:03:22,728
+00:03:23,686 --> 00:03:25,578
 has a policy of its own.
 
 73
-00:03:24,295 --> 00:03:25,595
+00:03:27,145 --> 00:03:28,445
 There's one more hole.
 
 74
-00:03:25,595 --> 00:03:29,095
+00:03:28,445 --> 00:03:31,945
 The infected laptop is allowed through
 that door to the order system.
 
 75
-00:03:29,095 --> 00:03:29,935
+00:03:31,945 --> 00:03:32,785
 Should it be?
 
 76
-00:03:29,935 --> 00:03:32,215
+00:03:32,785 --> 00:03:35,065
 The old idea was a castle with a moat.
 
 77
-00:03:32,215 --> 00:03:34,595
+00:03:35,065 --> 00:03:37,445
 Once you're inside, everybody trusts you.
 
 78
-00:03:34,595 --> 00:03:36,995
+00:03:37,445 --> 00:03:39,845
 The newer idea is called zero trust.
 
 79
-00:03:36,995 --> 00:03:39,275
+00:03:39,845 --> 00:03:42,125
 Nobody gets in just
 because of where they are.
 
 80
-00:03:39,415 --> 00:03:43,115
+00:03:42,265 --> 00:03:45,965
 So at 9:20, Nora's laptop
 asks for the order list.
 
 81
-00:03:43,115 --> 00:03:43,935
+00:03:45,965 --> 00:03:46,785
 Who is it?
 
 82
-00:03:43,935 --> 00:03:46,415
+00:03:46,785 --> 00:03:49,265
 It's Nora, and she used a second factor.
 
 83
-00:03:46,415 --> 00:03:47,715
+00:03:49,265 --> 00:03:50,565
 Is it part of her job?
 
 84
-00:03:47,715 --> 00:03:48,515
+00:03:50,565 --> 00:03:51,365
 It is.
 
 85
-00:03:48,515 --> 00:03:49,855
+00:03:51,365 --> 00:03:52,705
 Is the device healthy?
 
 86
-00:03:49,855 --> 00:03:50,475
+00:03:52,705 --> 00:03:53,325
 No.
 
 87
-00:03:50,475 --> 00:03:53,475
+00:03:53,325 --> 00:03:56,325
 The security software on it
 has already sent an alert.
 
 88
-00:03:53,475 --> 00:03:56,395
+00:03:56,325 --> 00:03:59,245
 So the answer's no, even
 though it's really Nora.
 
 89
-00:03:56,395 --> 00:03:58,275
+00:03:59,245 --> 00:04:01,125
 It comes down to three ideas.
 
 90
-00:03:58,275 --> 00:04:02,115
+00:04:01,125 --> 00:04:04,965
 Verify explicitly, which means
 that every request gets checked.
 
 91
-00:04:02,115 --> 00:04:06,095
+00:04:04,965 --> 00:04:08,945
 Least privilege: give people only
 the access that the job needs.
 
 92
-00:04:06,095 --> 00:04:09,535
+00:04:08,945 --> 00:04:12,385
 And assume breach, so you build
 it as if somebody's already in.
 
 93
-00:04:09,535 --> 00:04:11,835
+00:04:12,385 --> 00:04:14,685
 You can't buy zero trust in a box.
 
 94
-00:04:11,835 --> 00:04:13,975
+00:04:14,685 --> 00:04:16,825
 It's a way to design everything else.
 
 95
-00:04:15,561 --> 00:04:16,941
+00:04:18,411 --> 00:04:19,791
 So now you're the auditor.
 
 96
-00:04:16,941 --> 00:04:20,241
+00:04:19,791 --> 00:04:23,091
 Kingfisher hands you a diagram
 with five neat zones on it.
 
 97
-00:04:20,341 --> 00:04:21,461
+00:04:23,191 --> 00:04:24,311
 What does that prove?
 
 98
-00:04:21,461 --> 00:04:23,061
+00:04:24,311 --> 00:04:25,911
 It shows what they meant to build.
 
 99
-00:04:23,061 --> 00:04:25,681
+00:04:25,911 --> 00:04:28,531
 The rules on the firewall
 show what they set up.
 
 100
-00:04:25,681 --> 00:04:28,393
+00:04:28,531 --> 00:04:31,243
 And if you want to know what really
 happens, have somebody try it,
 
 101
-00:04:28,393 --> 00:04:29,441
+00:04:31,243 --> 00:04:32,291
 while you watch.
 
 102
-00:04:29,581 --> 00:04:31,281
+00:04:32,431 --> 00:04:34,131
 From sales to the factory?
 
 103
-00:04:31,281 --> 00:04:32,181
+00:04:34,131 --> 00:04:35,031
 No answer.
 
 104
-00:04:32,181 --> 00:04:33,321
+00:04:35,031 --> 00:04:36,171
 That's what you want.
 
 105
-00:04:33,321 --> 00:04:34,701
+00:04:36,171 --> 00:04:37,551
 Sales to payroll.
 
 106
-00:04:34,701 --> 00:04:35,381
+00:04:37,551 --> 00:04:38,231
 Nothing.
 
 107
-00:04:35,381 --> 00:04:37,921
+00:04:38,231 --> 00:04:40,771
 Then go and stand in the
 lobby, on the guest Wi-Fi.
 
 108
-00:04:37,921 --> 00:04:38,641
+00:04:40,771 --> 00:04:41,491
 Payroll?
 
 109
-00:04:38,641 --> 00:04:39,141
+00:04:41,491 --> 00:04:41,991
 No.
 
 110
-00:04:39,141 --> 00:04:40,321
+00:04:41,991 --> 00:04:43,171
 The file server?
 
 111
-00:04:41,065 --> 00:04:41,905
+00:04:43,915 --> 00:04:44,755
 It opens.
 
 112
-00:04:41,905 --> 00:04:44,217
+00:04:44,755 --> 00:04:47,067
 Back in March, somebody
 opened that door for a
 
 113
-00:04:44,217 --> 00:04:46,185
+00:04:47,067 --> 00:04:49,035
 consultant who was there for a week.
 
 114
-00:04:46,185 --> 00:04:50,185
+00:04:49,035 --> 00:04:53,035
 So today, anybody in the lobby
 is one step away from the files.
 
 115
-00:04:50,185 --> 00:04:52,245
+00:04:53,035 --> 00:04:55,095
 The diagram still shows a wall there.
 
 116
-00:04:53,824 --> 00:04:56,804
+00:04:56,674 --> 00:04:59,654
 So for any network, ask how
 far you can get from here.
 
 117
-00:04:56,804 --> 00:04:58,564
+00:04:59,654 --> 00:05:01,414
 If it's flat, everywhere.
 
 118
-00:04:58,564 --> 00:05:02,064
+00:05:01,414 --> 00:05:04,914
 With segments, you get your own
 zone, and whatever doors are open.
 
 119
-00:05:02,064 --> 00:05:04,424
+00:05:04,914 --> 00:05:07,274
 Know the three walls,
 and what each one's for.
 
 120
-00:05:04,584 --> 00:05:07,344
+00:05:07,434 --> 00:05:10,194
 Microsegmentation goes
 down to a single workload.
 
 121
-00:05:07,504 --> 00:05:10,724
+00:05:10,354 --> 00:05:13,574
 Zero trust checks every request,
 wherever it comes from.
 
 122
-00:05:10,724 --> 00:05:12,704
+00:05:13,574 --> 00:05:15,554
 And for evidence, try the doors.
 
 123
-00:05:14,254 --> 00:05:15,572
+00:05:17,104 --> 00:05:18,422
 Here's one from the chapter.
 
 124
-00:05:15,572 --> 00:05:19,112
+00:05:18,422 --> 00:05:21,962
 Panda has 40 virtual machines
 and containers in the cloud,
 
 125
-00:05:19,112 --> 00:05:21,812
+00:05:21,962 --> 00:05:24,662
 and it wants a wall
 around every one of them.
 
 126
-00:05:21,812 --> 00:05:23,792
+00:05:24,662 --> 00:05:26,642
 Watch the last few words of what it wants.
 
 127
-00:05:23,792 --> 00:05:25,792
+00:05:26,642 --> 00:05:28,642
 Stop the video here, and work it out.
 
 128
-00:05:34,686 --> 00:05:37,468
+00:05:37,536 --> 00:05:40,318
 Most walls go around a
 group, and inside the group,
 
 129
-00:05:37,468 --> 00:05:39,206
+00:05:40,318 --> 00:05:42,056
 everybody can still talk.
 
 130
-00:05:39,366 --> 00:05:43,666
+00:05:42,216 --> 00:05:46,516
 Panda wants each one on its own, even
 next to another on the same network.
 
 131
-00:05:43,666 --> 00:05:45,646
+00:05:46,516 --> 00:05:48,496
 So it's microsegmentation.
 
 132
-00:05:45,786 --> 00:05:47,322
+00:05:48,636 --> 00:05:50,172
 VLANs make the groups smaller,
 
 133
-00:05:47,322 --> 00:05:50,586
+00:05:50,172 --> 00:05:53,436
 but two workloads in the same
 one can still reach each other.
 
 134
-00:05:50,586 --> 00:05:51,986
+00:05:53,436 --> 00:05:54,836
 That's the one people pick.
 
 135
-00:05:52,126 --> 00:05:55,126
+00:05:54,976 --> 00:05:57,976
 A DMZ is for the servers that
 the public has to reach.
 
 136
-00:05:55,386 --> 00:05:57,696
+00:05:58,236 --> 00:06:00,546
 And an air gap cuts
 something off completely,
 
 137
-00:05:57,696 --> 00:06:00,306
+00:06:00,546 --> 00:06:03,156
 and these containers
 live in a public cloud.
 
 138
-00:06:01,899 --> 00:06:03,799
+00:06:04,749 --> 00:06:06,649
 So the attachment still got opened.
 
 139
-00:06:03,799 --> 00:06:06,019
+00:06:06,649 --> 00:06:08,869
 What changed is how far it went.
 
 140
-00:06:06,019 --> 00:06:08,202
+00:06:08,869 --> 00:06:11,052
 The full chapter is free on cpabear.com,
 
 141
-00:06:08,202 --> 00:06:10,999
+00:06:11,052 --> 00:06:13,849
 along with practice
 questions on all of this.
 
 142
-00:06:11,119 --> 00:06:13,859
+00:06:13,969 --> 00:06:16,709
 In the next video, we'll
 check the doors themselves.
 
 143
-00:06:13,859 --> 00:06:16,430
+00:06:16,709 --> 00:06:19,280
 It's a simulation with ten
 rules on one firewall,
 
 144
-00:06:16,430 --> 00:06:18,899
+00:06:19,280 --> 00:06:21,749
 and you'll decide which
 ones shouldn't be there.
 
 145
-00:06:18,899 --> 00:06:19,659
+00:06:21,749 --> 00:06:22,509
 See you there.

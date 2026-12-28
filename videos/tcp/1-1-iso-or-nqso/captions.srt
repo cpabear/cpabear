@@ -1,747 +1,747 @@
 1
-00:00:03,000 --> 00:00:07,720
+00:00:05,850 --> 00:00:10,570
 Dana works for Kodiak Corp., and it's
 about to give her stock options.
 
 2
-00:00:07,720 --> 00:00:11,720
+00:00:10,570 --> 00:00:14,570
 That's the right to buy shares
 later, at a price that's set now.
 
 3
-00:00:11,720 --> 00:00:15,400
+00:00:14,570 --> 00:00:18,250
 She'll pay $10 a share, for 1,000 shares.
 
 4
-00:00:15,400 --> 00:00:18,560
+00:00:18,250 --> 00:00:21,410
 On the day that she buys,
 they'll be worth $50,
 
 5
-00:00:18,560 --> 00:00:21,480
+00:00:21,410 --> 00:00:24,330
 and on the day that she sells, $80.
 
 6
-00:00:21,480 --> 00:00:24,600
+00:00:24,330 --> 00:00:27,450
 So she makes $70,000.
 
 7
-00:00:24,600 --> 00:00:29,320
+00:00:27,450 --> 00:00:32,170
 But there are two kinds of options,
 and Kodiak could give her either one.
 
 8
-00:00:29,320 --> 00:00:32,520
+00:00:32,170 --> 00:00:35,370
 Same shares, same dates, same profit.
 
 9
-00:00:32,520 --> 00:00:34,280
+00:00:35,370 --> 00:00:37,130
 Is it the same tax?
 
 10
-00:00:35,830 --> 00:00:37,110
+00:00:38,680 --> 00:00:39,960
 It isn't.
 
 11
-00:00:37,110 --> 00:00:39,994
+00:00:39,960 --> 00:00:42,844
 In this video, we'll send
 those shares down both
 
 12
-00:00:39,994 --> 00:00:42,390
+00:00:42,844 --> 00:00:45,240
 paths and see what each one costs her.
 
 13
-00:00:42,390 --> 00:00:46,437
+00:00:45,240 --> 00:00:49,287
 And you'll see how selling too
 soon can ruin the better one.
 
 14
-00:00:47,987 --> 00:00:50,422
+00:00:50,837 --> 00:00:53,272
 Every option has three dates.
 
 15
-00:00:50,422 --> 00:00:52,502
+00:00:53,272 --> 00:00:55,352
 The first is the grant.
 
 16
-00:00:52,502 --> 00:00:57,782
+00:00:55,352 --> 00:01:00,632
 On April 1, 2025, Kodiak
 gives Dana the options.
 
 17
-00:00:57,782 --> 00:01:02,182
+00:01:00,632 --> 00:01:05,032
 The stock is at $10 that
 day, so that's her price.
 
 18
-00:01:02,182 --> 00:01:06,742
+00:01:05,032 --> 00:01:09,592
 On October 1, 2026, she exercises them.
 
 19
-00:01:06,742 --> 00:01:08,822
+00:01:09,592 --> 00:01:11,672
 That means she uses them.
 
 20
-00:01:08,822 --> 00:01:13,062
+00:01:11,672 --> 00:01:15,912
 She pays $10, and gets a
 share that's worth $50.
 
 21
-00:01:13,222 --> 00:01:17,782
+00:01:16,072 --> 00:01:20,632
 And on December 1, 2027, she sells.
 
 22
-00:01:17,782 --> 00:01:19,302
+00:01:20,632 --> 00:01:22,152
 Now look at the profit.
 
 23
-00:01:19,302 --> 00:01:21,142
+00:01:22,152 --> 00:01:23,992
 It comes in two parts.
 
 24
-00:01:21,302 --> 00:01:25,622
+00:01:24,152 --> 00:01:28,472
 She was already $40 a share ahead
 on the day that she bought.
 
 25
-00:01:25,622 --> 00:01:30,022
+00:01:28,472 --> 00:01:32,872
 That's $40,000, and it's
 called the bargain element.
 
 26
-00:01:30,182 --> 00:01:33,675
+00:01:33,032 --> 00:01:36,525
 Then the stock kept going
 up while she owned it,
 
 27
-00:01:33,675 --> 00:01:36,102
+00:01:36,525 --> 00:01:38,952
 and that's the other $30,000.
 
 28
-00:01:36,102 --> 00:01:39,302
+00:01:38,952 --> 00:01:42,152
 For each part, you'll ask two questions.
 
 29
-00:01:39,302 --> 00:01:40,822
+00:01:42,152 --> 00:01:43,672
 When is it taxed?
 
 30
-00:01:40,822 --> 00:01:44,878
+00:01:43,672 --> 00:01:47,728
 And is it taxed like wages,
 or as a capital gain?
 
 31
-00:01:46,428 --> 00:01:48,173
+00:01:49,278 --> 00:01:51,023
 Start with the simple one.
 
 32
-00:01:48,173 --> 00:01:53,133
+00:01:51,023 --> 00:01:55,983
 It's called a nonqualified
 stock option, or NQSO.
 
 33
-00:01:53,293 --> 00:01:55,693
+00:01:56,143 --> 00:01:58,543
 At the grant, nothing happens.
 
 34
-00:01:55,693 --> 00:01:59,356
+00:01:58,543 --> 00:02:02,206
 You usually can't tell what an
 option like this is worth yet,
 
 35
-00:01:59,356 --> 00:02:01,293
+00:02:02,206 --> 00:02:04,143
 so there's nothing to tax.
 
 36
-00:02:01,533 --> 00:02:06,253
+00:02:04,383 --> 00:02:09,103
 Then she exercises, and the
 whole bargain element is wages.
 
 37
-00:02:06,253 --> 00:02:11,933
+00:02:09,103 --> 00:02:14,783
 That's $40,000, with income tax and
 payroll tax, just like her paycheck.
 
 38
-00:02:11,933 --> 00:02:14,173
+00:02:14,783 --> 00:02:17,023
 And think about when that is.
 
 39
-00:02:14,173 --> 00:02:18,573
+00:02:17,023 --> 00:02:21,423
 She hasn't sold a single share,
 and she already owes tax.
 
 40
-00:02:18,813 --> 00:02:20,653
+00:02:21,663 --> 00:02:23,503
 Kodiak gets something, too.
 
 41
-00:02:20,653 --> 00:02:23,613
+00:02:23,503 --> 00:02:26,463
 It deducts the same $40,000.
 
 42
-00:02:24,253 --> 00:02:25,933
+00:02:27,103 --> 00:02:28,783
 Next, her basis.
 
 43
-00:02:25,933 --> 00:02:28,573
+00:02:28,783 --> 00:02:31,423
 She only paid $10 a share.
 
 44
-00:02:28,573 --> 00:02:34,093
+00:02:31,423 --> 00:02:36,943
 But she's been taxed on the
 other $40, so her basis is $50.
 
 45
-00:02:34,093 --> 00:02:39,373
+00:02:36,943 --> 00:02:42,223
 If you use $10 here, you'll
 tax the same $40 twice.
 
 46
-00:02:39,373 --> 00:02:46,093
+00:02:42,223 --> 00:02:48,943
 So when she sells at $80, the
 gain is $30 a share, or $30,000.
 
 47
-00:02:46,093 --> 00:02:50,093
+00:02:48,943 --> 00:02:52,943
 It's long-term, because she's
 had the shares for 14 months.
 
 48
-00:02:50,093 --> 00:02:53,006
+00:02:52,943 --> 00:02:55,856
 Count from the exercise,
 not from the grant.
 
 49
-00:02:54,556 --> 00:02:59,390
+00:02:57,406 --> 00:03:02,240
 The second kind is an incentive
 stock option, or ISO.
 
 50
-00:02:59,550 --> 00:03:02,110
+00:03:02,400 --> 00:03:04,960
 Same shares, same three dates.
 
 51
-00:03:02,110 --> 00:03:04,150
+00:03:04,960 --> 00:03:07,000
 At the grant, nothing.
 
 52
-00:03:04,150 --> 00:03:07,150
+00:03:07,000 --> 00:03:10,000
 And when she exercises, nothing again.
 
 53
-00:03:07,150 --> 00:03:10,590
+00:03:10,000 --> 00:03:13,440
 No wages, and no regular income tax.
 
 54
-00:03:10,590 --> 00:03:12,550
+00:03:13,440 --> 00:03:15,400
 Everything waits for the sale.
 
 55
-00:03:12,550 --> 00:03:17,950
+00:03:15,400 --> 00:03:20,800
 Her basis is just the $10 that she
 paid, because nothing's been taxed yet.
 
 56
-00:03:17,950 --> 00:03:24,430
+00:03:20,800 --> 00:03:27,280
 So the gain is $70 a share, and
 all $70,000 of it is long-term.
 
 57
-00:03:24,430 --> 00:03:29,870
+00:03:27,280 --> 00:03:32,720
 The $40,000 that was wages on the first
 path is capital gain on this one.
 
 58
-00:03:29,870 --> 00:03:32,750
+00:03:32,720 --> 00:03:35,600
 That's what makes an ISO worth having.
 
 59
-00:03:32,750 --> 00:03:36,710
+00:03:35,600 --> 00:03:39,560
 But there's one catch,
 and it comes at exercise.
 
 60
-00:03:36,710 --> 00:03:40,497
+00:03:39,560 --> 00:03:43,347
 The alternative minimum tax
 does count the $40,000,
 
 61
-00:03:40,497 --> 00:03:42,430
+00:03:43,347 --> 00:03:45,280
 in the year that she buys.
 
 62
-00:03:42,430 --> 00:03:47,123
+00:03:45,280 --> 00:03:49,973
 It's a second way to figure her tax,
 and she could owe more because of it.
 
 63
-00:03:47,123 --> 00:03:49,526
+00:03:49,973 --> 00:03:52,376
 We'll work that out two videos from now.
 
 64
-00:03:51,076 --> 00:03:53,716
+00:03:53,926 --> 00:03:56,566
 Now put a tax on each path.
 
 65
-00:03:53,716 --> 00:04:00,356
+00:03:56,566 --> 00:04:03,206
 Say that Dana's wages are taxed at
 24%, and her long-term gains at 15%.
 
 66
-00:04:00,356 --> 00:04:06,153
+00:04:03,206 --> 00:04:09,003
 With the NQSO, the $40,000
 of wages costs her $9,600,
 
 67
-00:04:06,153 --> 00:04:08,876
+00:04:09,003 --> 00:04:11,726
 and she owes it for 2026.
 
 68
-00:04:08,876 --> 00:04:14,196
+00:04:11,726 --> 00:04:17,046
 A year later, the $30,000
 gain costs her $4,500.
 
 69
-00:04:14,196 --> 00:04:17,636
+00:04:17,046 --> 00:04:20,486
 That's $14,100 altogether.
 
 70
-00:04:17,636 --> 00:04:25,356
+00:04:20,486 --> 00:04:28,206
 With the ISO, it's 15% of the
 whole $70,000, and that's $10,500.
 
 71
-00:04:25,356 --> 00:04:28,196
+00:04:28,206 --> 00:04:31,046
 So she saves $3,600.
 
 72
-00:04:28,196 --> 00:04:31,359
+00:04:31,046 --> 00:04:34,209
 And unless the alternative
 minimum tax gets in the way,
 
 73
-00:04:31,359 --> 00:04:35,316
+00:04:34,209 --> 00:04:38,166
 she doesn't pay anything until
 she has the money from the sale.
 
 74
-00:04:35,316 --> 00:04:38,356
+00:04:38,166 --> 00:04:41,206
 And that's before payroll
 tax on the wages.
 
 75
-00:04:38,596 --> 00:04:41,876
+00:04:41,446 --> 00:04:44,726
 So why doesn't every
 company do it this way?
 
 76
-00:04:41,876 --> 00:04:43,876
+00:04:44,726 --> 00:04:46,726
 Look at it from Kodiak's side.
 
 77
-00:04:43,876 --> 00:04:49,322
+00:04:46,726 --> 00:04:52,172
 It had a $40,000 deduction on the first
 path, and it has none on this one.
 
 78
-00:04:50,872 --> 00:04:53,832
+00:04:53,722 --> 00:04:56,682
 That better result comes with a condition.
 
 79
-00:04:53,832 --> 00:04:56,072
+00:04:56,682 --> 00:04:58,922
 Dana can't sell too soon.
 
 80
-00:04:56,232 --> 00:05:00,312
+00:04:59,082 --> 00:05:03,162
 And there are two tests,
 so think of two clocks.
 
 81
-00:05:00,312 --> 00:05:02,472
+00:05:03,162 --> 00:05:05,322
 The first one starts at the grant.
 
 82
-00:05:02,472 --> 00:05:08,872
+00:05:05,322 --> 00:05:11,722
 She has to sell more than 2 years
 after that, so after April 1, 2027.
 
 83
-00:05:08,872 --> 00:05:11,752
+00:05:11,722 --> 00:05:14,602
 The second one starts when she exercises.
 
 84
-00:05:11,752 --> 00:05:18,072
+00:05:14,602 --> 00:05:20,922
 She has to sell more than 1 year
 after that, so after October 1, 2027.
 
 85
-00:05:18,072 --> 00:05:22,632
+00:05:20,922 --> 00:05:25,482
 She has to pass both, so the later
 date is the one that counts.
 
 86
-00:05:22,632 --> 00:05:25,592
+00:05:25,482 --> 00:05:28,442
 Any time after October 1, she's fine.
 
 87
-00:05:25,592 --> 00:05:29,041
+00:05:28,442 --> 00:05:31,891
 She sold in December, so
 everything was long-term.
 
 88
-00:05:30,591 --> 00:05:36,465
+00:05:33,441 --> 00:05:39,315
 But say that she can't wait,
 and she sells on June 1, 2027,
 
 89
-00:05:36,465 --> 00:05:38,071
+00:05:39,315 --> 00:05:40,921
 at the same $80.
 
 90
-00:05:38,071 --> 00:05:42,191
+00:05:40,921 --> 00:05:45,041
 The grant was more than 2 years
 ago, so that clock is fine.
 
 91
-00:05:42,191 --> 00:05:44,031
+00:05:45,041 --> 00:05:46,881
 But look at the other one.
 
 92
-00:05:44,031 --> 00:05:47,751
+00:05:46,881 --> 00:05:50,601
 In December, she'd had
 the shares for 14 months.
 
 93
-00:05:47,751 --> 00:05:50,271
+00:05:50,601 --> 00:05:53,121
 In June, it's only eight.
 
 94
-00:05:50,271 --> 00:05:53,431
+00:05:53,121 --> 00:05:56,281
 That's called a disqualifying disposition.
 
 95
-00:05:53,431 --> 00:05:56,151
+00:05:56,281 --> 00:05:59,001
 It only means that she sold too soon.
 
 96
-00:05:56,151 --> 00:05:58,751
+00:05:59,001 --> 00:06:01,601
 So what happens to the bargain element?
 
 97
-00:05:58,751 --> 00:06:02,526
+00:06:01,601 --> 00:06:05,376
 It was long-term gain, and
 now it's ordinary income,
 
 98
-00:06:02,526 --> 00:06:04,351
+00:06:05,376 --> 00:06:07,201
 for the year of the sale.
 
 99
-00:06:04,351 --> 00:06:07,850
+00:06:07,201 --> 00:06:10,700
 The rest is still a capital
 gain, but a short-term one,
 
 100
-00:06:07,850 --> 00:06:10,831
+00:06:10,700 --> 00:06:13,681
 since she held the shares
 for a year or less.
 
 101
-00:06:10,831 --> 00:06:18,111
+00:06:13,681 --> 00:06:20,961
 So all $70,000 is taxed at
 24%, and that's $16,800.
 
 102
-00:06:18,111 --> 00:06:23,551
+00:06:20,961 --> 00:06:26,401
 She'd have paid $10,500 if
 she'd waited a few more months.
 
 103
-00:06:25,101 --> 00:06:27,101
+00:06:27,951 --> 00:06:30,186
 Now change one thing.
 
 104
-00:06:27,101 --> 00:06:31,661
+00:06:30,186 --> 00:06:34,746
 She still sells in June, but
 the stock has dropped to $30.
 
 105
-00:06:31,661 --> 00:06:33,501
+00:06:34,746 --> 00:06:36,586
 How much is ordinary income?
 
 106
-00:06:33,501 --> 00:06:35,805
+00:06:36,586 --> 00:06:38,890
 Is it still $40,000?
 
 107
-00:06:36,905 --> 00:06:37,583
+00:06:39,990 --> 00:06:40,668
 No.
 
 108
-00:06:37,583 --> 00:06:44,743
+00:06:40,668 --> 00:06:47,828
 She paid $10 and she got $30, so
 she really made only $20 a share.
 
 109
-00:06:44,743 --> 00:06:47,143
+00:06:47,828 --> 00:06:50,228
 The rest was gone before she sold.
 
 110
-00:06:47,143 --> 00:06:52,119
+00:06:50,228 --> 00:06:55,204
 Her ordinary income can't be more
 than her gain, so it's $20,000,
 
 111
-00:06:52,119 --> 00:06:55,158
+00:06:55,204 --> 00:06:58,243
 and there's no capital gain at all.
 
 112
-00:06:56,708 --> 00:07:02,247
+00:06:59,793 --> 00:07:05,332
 An option can be called an ISO,
 and still be taxed as an NQSO.
 
 113
-00:07:02,487 --> 00:07:05,687
+00:07:05,572 --> 00:07:08,772
 On a return, there are two facts to check.
 
 114
-00:07:05,687 --> 00:07:08,087
+00:07:08,772 --> 00:07:11,172
 First, does she still work there?
 
 115
-00:07:08,247 --> 00:07:12,407
+00:07:11,332 --> 00:07:15,492
 If Dana leaves Kodiak, she
 has 3 months to exercise.
 
 116
-00:07:12,407 --> 00:07:14,967
+00:07:15,492 --> 00:07:18,052
 After that, she's on the other path.
 
 117
-00:07:14,967 --> 00:07:18,487
+00:07:18,052 --> 00:07:21,572
 If she left because of a
 disability, she gets a year.
 
 118
-00:07:19,207 --> 00:07:22,407
+00:07:22,292 --> 00:07:25,492
 Second, how many of
 them opened up at once?
 
 119
-00:07:22,407 --> 00:07:26,344
+00:07:25,492 --> 00:07:29,429
 In any one year, only
 $100,000 of stock can
 
 120
-00:07:26,344 --> 00:07:29,367
+00:07:29,429 --> 00:07:32,452
 become available to buy as ISOs.
 
 121
-00:07:29,367 --> 00:07:32,901
+00:07:32,452 --> 00:07:35,986
 Say that Dana had options
 on 12,000 shares instead,
 
 122
-00:07:32,901 --> 00:07:35,847
+00:07:35,986 --> 00:07:38,932
 and all of them open up in the same year.
 
 123
-00:07:35,847 --> 00:07:40,487
+00:07:38,932 --> 00:07:43,572
 At $10, that's $120,000 of stock.
 
 124
-00:07:40,487 --> 00:07:46,407
+00:07:43,572 --> 00:07:49,492
 The first 10,000 shares are ISOs,
 and the last 2,000 are NQSOs.
 
 125
-00:07:46,407 --> 00:07:48,087
+00:07:49,492 --> 00:07:51,172
 And here's the trap.
 
 126
-00:07:48,087 --> 00:07:51,661
+00:07:51,172 --> 00:07:54,746
 You use the $10 that the
 stock was worth at the grant,
 
 127
-00:07:51,661 --> 00:07:55,115
+00:07:54,746 --> 00:07:58,200
 not the $50 that it's
 worth when she exercises.
 
 128
-00:07:56,665 --> 00:07:58,979
+00:07:59,750 --> 00:08:02,064
 Here are the two paths together.
 
 129
-00:07:58,979 --> 00:08:02,659
+00:08:02,064 --> 00:08:05,744
 At the grant, nothing
 happens on either one.
 
 130
-00:08:02,659 --> 00:08:06,539
+00:08:05,744 --> 00:08:09,624
 At exercise, an NQSO gives her wages,
 
 131
-00:08:06,539 --> 00:08:11,539
+00:08:09,624 --> 00:08:14,624
 and an ISO gives her only an adjustment
 for the alternative minimum tax.
 
 132
-00:08:11,539 --> 00:08:13,779
+00:08:14,624 --> 00:08:16,864
 So the basis is different, too.
 
 133
-00:08:13,779 --> 00:08:16,739
+00:08:16,864 --> 00:08:19,824
 It's the value at exercise
 on the first path,
 
 134
-00:08:16,739 --> 00:08:19,459
+00:08:19,824 --> 00:08:22,544
 and just the price she paid on the second.
 
 135
-00:08:19,619 --> 00:08:23,339
+00:08:22,704 --> 00:08:26,424
 At the sale, the first path
 has capital gain on the rest,
 
 136
-00:08:23,339 --> 00:08:26,019
+00:08:26,424 --> 00:08:29,104
 and the second has it on everything.
 
 137
-00:08:26,019 --> 00:08:29,592
+00:08:29,104 --> 00:08:32,677
 But only if she waits more
 than 2 years after the grant,
 
 138
-00:08:29,592 --> 00:08:32,561
+00:08:32,677 --> 00:08:35,646
 and more than 1 year after she exercises.
 
 139
-00:08:34,111 --> 00:08:35,861
+00:08:37,196 --> 00:08:38,946
 Now one from the chapter.
 
 140
-00:08:36,101 --> 00:08:40,341
+00:08:39,186 --> 00:08:43,426
 Riley has ISOs on 1,000 shares of Polar.
 
 141
-00:08:40,341 --> 00:08:45,381
+00:08:43,426 --> 00:08:48,466
 You'll get three dates and three prices,
 and it asks for ordinary income.
 
 142
-00:08:45,381 --> 00:08:48,661
+00:08:48,466 --> 00:08:51,746
 Before you touch the
 prices, check the dates.
 
 143
-00:08:48,661 --> 00:08:51,113
+00:08:51,746 --> 00:08:54,198
 Stop the video here, and work it out.
 
 144
-00:08:59,813 --> 00:09:01,198
+00:09:02,898 --> 00:09:04,283
 Put the dates in order.
 
 145
-00:09:01,198 --> 00:09:06,558
+00:09:04,283 --> 00:09:09,643
 Riley exercised on January 15, 2026,
 
 146
-00:09:06,558 --> 00:09:11,838
+00:09:09,643 --> 00:09:14,923
 so the 1-year test ends
 on January 15, 2027.
 
 147
-00:09:11,838 --> 00:09:14,478
+00:09:14,923 --> 00:09:17,563
 Riley sold on February 1.
 
 148
-00:09:14,478 --> 00:09:15,678
+00:09:17,563 --> 00:09:18,763
 That one's fine.
 
 149
-00:09:15,838 --> 00:09:24,798
+00:09:18,923 --> 00:09:27,883
 But the grant was March 1, 2025, so
 the 2-year test ends on March 1, 2027.
 
 150
-00:09:24,798 --> 00:09:27,758
+00:09:27,883 --> 00:09:30,843
 Riley sold a month too soon.
 
 151
-00:09:27,758 --> 00:09:30,958
+00:09:30,843 --> 00:09:34,043
 So the bargain element is ordinary income.
 
 152
-00:09:30,958 --> 00:09:35,278
+00:09:34,043 --> 00:09:38,363
 The stock was at $50, and Riley paid $20.
 
 153
-00:09:35,278 --> 00:09:39,438
+00:09:38,363 --> 00:09:42,523
 That's $30 a share, and $30,000.
 
 154
-00:09:39,438 --> 00:09:43,359
+00:09:42,523 --> 00:09:46,444
 The other $20,000 is a capital
 gain, and it's long-term,
 
 155
-00:09:43,359 --> 00:09:46,958
+00:09:46,444 --> 00:09:50,043
 because Riley had the shares
 for more than a year.
 
 156
-00:09:46,958 --> 00:09:48,718
+00:09:50,043 --> 00:09:51,803
 Now the wrong answers.
 
 157
-00:09:48,718 --> 00:09:51,711
+00:09:51,803 --> 00:09:54,796
 If you said zero, you probably checked the
 
 158
-00:09:51,711 --> 00:09:54,238
+00:09:54,796 --> 00:09:57,323
 one year and forgot about the two.
 
 159
-00:09:54,238 --> 00:09:58,958
+00:09:57,323 --> 00:10:02,043
 $20,000 is the capital gain,
 not the ordinary income.
 
 160
-00:09:58,958 --> 00:10:02,878
+00:10:02,043 --> 00:10:05,963
 And $50,000 makes the
 whole profit ordinary.
 
 161
-00:10:02,878 --> 00:10:04,822
+00:10:05,963 --> 00:10:07,907
 Only the bargain element is.
 
 162
-00:10:06,372 --> 00:10:11,969
+00:10:09,457 --> 00:10:15,054
 So for Dana, the ISO is the better
 path, as long as she can wait.
 
 163
-00:10:11,969 --> 00:10:16,769
+00:10:15,054 --> 00:10:19,854
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 164
-00:10:16,769 --> 00:10:20,049
+00:10:19,854 --> 00:10:23,134
 and a simulation on both kinds of options.
 
 165
-00:10:20,049 --> 00:10:24,567
+00:10:23,134 --> 00:10:27,652
 In the next video, Kodiak skips the
 options and just gives her the stock,
 
 166
-00:10:24,567 --> 00:10:27,489
+00:10:27,652 --> 00:10:30,574
 and she has 30 days to make a bet on it.
 
 167
-00:10:27,489 --> 00:10:28,541
+00:10:30,574 --> 00:10:31,626
 See you there.

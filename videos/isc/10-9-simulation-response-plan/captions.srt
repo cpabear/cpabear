@@ -1,759 +1,759 @@
 1
-00:00:03,017 --> 00:00:04,840
+00:00:05,867 --> 00:00:07,690
 Cobalt Ridge had a break-in in April,
 
 2
-00:00:04,840 --> 00:00:08,102
+00:00:07,690 --> 00:00:10,952
 and the security manager's written
 a report on how well the company
 
 3
-00:00:08,102 --> 00:00:09,557
+00:00:10,952 --> 00:00:12,407
 followed its own plan.
 
 4
-00:00:09,797 --> 00:00:11,057
+00:00:12,647 --> 00:00:13,907
 Here's one sentence.
 
 5
-00:00:11,057 --> 00:00:15,597
+00:00:13,907 --> 00:00:18,447
 The server was cut off after 4 hours
 and 35 minutes, and the target was 8.
 
 6
-00:00:15,597 --> 00:00:17,537
+00:00:18,447 --> 00:00:20,387
 So they made it, with time to spare.
 
 7
-00:00:17,697 --> 00:00:18,697
+00:00:20,547 --> 00:00:21,547
 The time's right.
 
 8
-00:00:18,697 --> 00:00:19,697
+00:00:21,547 --> 00:00:22,547
 You can check it.
 
 9
-00:00:19,917 --> 00:00:21,937
+00:00:22,767 --> 00:00:24,787
 And the sentence is still wrong.
 
 10
-00:00:22,177 --> 00:00:25,366
+00:00:25,027 --> 00:00:28,216
 What the attacker took was drawings
 that belong to Cobalt Ridge's
 
 11
-00:00:25,366 --> 00:00:28,651
+00:00:28,216 --> 00:00:31,501
 customers, and the audit committee
 wants this report checked before
 
 12
-00:00:28,651 --> 00:00:30,017
+00:00:31,501 --> 00:00:32,867
 anybody presents it.
 
 13
-00:00:31,567 --> 00:00:33,087
+00:00:34,417 --> 00:00:35,937
 You're the internal auditor.
 
 14
-00:00:33,087 --> 00:00:34,927
+00:00:35,937 --> 00:00:37,777
 Let's work the whole simulation.
 
 15
-00:00:36,477 --> 00:00:38,674
+00:00:39,327 --> 00:00:41,524
 Here it is, in our practice exam view.
 
 16
-00:00:38,674 --> 00:00:40,134
+00:00:41,524 --> 00:00:42,984
 The link's below the video.
 
 17
-00:00:40,134 --> 00:00:44,014
+00:00:42,984 --> 00:00:46,864
 There are three exhibits, and
 each one opens beside the task.
 
 18
-00:00:44,014 --> 00:00:46,394
+00:00:46,864 --> 00:00:49,244
 The draft has eight underlined parts.
 
 19
-00:00:46,394 --> 00:00:48,314
+00:00:49,244 --> 00:00:51,164
 Click one, and you get a list.
 
 20
-00:00:48,314 --> 00:00:51,314
+00:00:51,164 --> 00:00:54,164
 You can keep it as it is, you
 can swap it for another version,
 
 21
-00:00:51,314 --> 00:00:52,674
+00:00:54,164 --> 00:00:55,524
 or you can delete it.
 
 22
-00:00:52,674 --> 00:00:54,114
+00:00:55,524 --> 00:00:56,964
 So you're looking for what's wrong,
 
 23
-00:00:54,114 --> 00:00:56,354
+00:00:56,964 --> 00:00:59,204
 and you also have to
 leave alone what's right.
 
 24
-00:00:57,909 --> 00:00:59,649
+00:01:00,759 --> 00:01:02,499
 The plan gives you the rules.
 
 25
-00:00:59,649 --> 00:01:02,517
+00:01:02,499 --> 00:01:05,367
 For each one, write down two
 things: how long they've got,
 
 26
-00:01:02,517 --> 00:01:04,229
+00:01:05,367 --> 00:01:07,079
 and what it's counted from.
 
 27
-00:01:04,329 --> 00:01:07,569
+00:01:07,179 --> 00:01:10,419
 The ticket has the real
 times, on a 24-hour clock.
 
 28
-00:01:07,569 --> 00:01:11,149
+00:01:10,419 --> 00:01:13,999
 And the evidence log shows what they
 saved from the server, and when.
 
 29
-00:01:11,429 --> 00:01:13,749
+00:01:14,279 --> 00:01:16,599
 One time matters more than all the others.
 
 30
-00:01:13,849 --> 00:01:16,533
+00:01:16,699 --> 00:01:19,383
 At 8:55 on April 7, the
 incident was declared,
 
 31
-00:01:16,533 --> 00:01:18,549
+00:01:19,383 --> 00:01:21,399
 and somebody gave it a level.
 
 32
-00:01:18,549 --> 00:01:21,069
+00:01:21,399 --> 00:01:23,919
 Nearly every clock in
 the plan starts there.
 
 33
-00:01:22,674 --> 00:01:23,834
+00:01:25,524 --> 00:01:26,684
 Now try it yourself.
 
 34
-00:01:23,834 --> 00:01:25,174
+00:01:26,684 --> 00:01:28,024
 Open it from the link below.
 
 35
-00:01:25,174 --> 00:01:26,794
+00:01:28,024 --> 00:01:29,644
 Give it about 18 minutes,
 
 36
-00:01:26,794 --> 00:01:29,474
+00:01:29,644 --> 00:01:32,324
 and decide all eight before
 you look at the answers.
 
 37
-00:01:29,474 --> 00:01:31,814
+00:01:32,324 --> 00:01:34,664
 Stop the video here, and
 come back when you're done.
 
 38
-00:01:40,564 --> 00:01:41,878
+00:01:43,414 --> 00:01:44,728
 Good, you're back.
 
 39
-00:01:42,018 --> 00:01:43,918
+00:01:44,868 --> 00:01:46,768
 The first one is the level.
 
 40
-00:01:43,918 --> 00:01:46,211
+00:01:46,768 --> 00:01:49,061
 The draft says Severity 2 was correct,
 
 41
-00:01:46,211 --> 00:01:49,198
+00:01:49,061 --> 00:01:52,048
 because the attacker
 only got to one server.
 
 42
-00:01:49,338 --> 00:01:52,238
+00:01:52,188 --> 00:01:55,088
 Does the plan say anything
 about how many servers?
 
 43
-00:01:52,238 --> 00:01:53,078
+00:01:55,088 --> 00:01:55,928
 It doesn't.
 
 44
-00:01:53,278 --> 00:01:57,378
+00:01:56,128 --> 00:02:00,228
 It asks if Restricted data was
 taken, and if that's been confirmed.
 
 45
-00:01:57,558 --> 00:02:00,598
+00:02:00,408 --> 00:02:03,448
 The plan says that customer
 drawings are Restricted.
 
 46
-00:02:00,698 --> 00:02:03,597
+00:02:03,548 --> 00:02:06,447
 And at 8:55, the analyst
 had confirmed that
 
 47
-00:02:03,597 --> 00:02:06,018
+00:02:06,447 --> 00:02:08,868
 38 gigabytes of them were gone.
 
 48
-00:02:06,018 --> 00:02:08,738
+00:02:08,868 --> 00:02:11,588
 So that's a yes, and it's Severity 1.
 
 49
-00:02:08,738 --> 00:02:12,558
+00:02:11,588 --> 00:02:15,408
 Severity 2 is for when an attacker
 has an account or a system,
 
 50
-00:02:12,558 --> 00:02:15,038
+00:02:15,408 --> 00:02:17,888
 and you haven't confirmed
 that the data's gone.
 
 51
-00:02:15,038 --> 00:02:17,578
+00:02:17,888 --> 00:02:20,428
 And Severity 3 is only suspicious.
 
 52
-00:02:17,578 --> 00:02:18,878
+00:02:20,428 --> 00:02:21,728
 So change this one.
 
 53
-00:02:18,998 --> 00:02:21,039
+00:02:21,848 --> 00:02:23,889
 And be careful with everything after it,
 
 54
-00:02:21,039 --> 00:02:23,878
+00:02:23,889 --> 00:02:26,728
 because the level decides
 how much time they had.
 
 55
-00:02:25,488 --> 00:02:29,208
+00:02:28,338 --> 00:02:32,058
 Next, the team lead had to tell the
 incident commander, who's the CIO.
 
 56
-00:02:29,408 --> 00:02:31,188
+00:02:32,258 --> 00:02:34,038
 The alert came in at 8:12.
 
 57
-00:02:31,188 --> 00:02:33,448
+00:02:34,038 --> 00:02:36,298
 It was classified at 8:55.
 
 58
-00:02:33,448 --> 00:02:36,008
+00:02:36,298 --> 00:02:38,858
 And the lead told the CIO at 9:15.
 
 59
-00:02:36,008 --> 00:02:37,148
+00:02:38,858 --> 00:02:39,998
 Is that on time?
 
 60
-00:02:37,148 --> 00:02:38,981
+00:02:39,998 --> 00:02:41,831
 From the alert, it's 63 minutes,
 
 61
-00:02:38,981 --> 00:02:41,808
+00:02:41,831 --> 00:02:44,658
 and one of the choices
 says that it's late.
 
 62
-00:02:41,808 --> 00:02:44,968
+00:02:44,658 --> 00:02:47,818
 But the plan gives you 30
 minutes after it's classified.
 
 63
-00:02:44,968 --> 00:02:45,928
+00:02:47,818 --> 00:02:48,778
 That's 20.
 
 64
-00:02:45,928 --> 00:02:48,088
+00:02:48,778 --> 00:02:50,938
 So the draft's right,
 and you leave it alone.
 
 65
-00:02:48,268 --> 00:02:50,200
+00:02:51,118 --> 00:02:53,050
 And the level doesn't change this one,
 
 66
-00:02:50,200 --> 00:02:53,028
+00:02:53,050 --> 00:02:55,878
 because the rule's the
 same for Severity 1 and 2.
 
 67
-00:02:54,653 --> 00:02:55,653
+00:02:57,503 --> 00:02:58,503
 Now the email.
 
 68
-00:02:55,653 --> 00:02:58,178
+00:02:58,503 --> 00:03:01,028
 The draft says that the email
 system never went down,
 
 69
-00:02:58,178 --> 00:02:59,793
+00:03:01,028 --> 00:03:02,643
 so it was right to use it.
 
 70
-00:02:59,893 --> 00:03:01,533
+00:03:02,743 --> 00:03:04,383
 But look at 9:40.
 
 71
-00:03:01,533 --> 00:03:04,805
+00:03:04,383 --> 00:03:07,655
 The analyst finds that the attacker
 has signed in to the console that
 
 72
-00:03:04,805 --> 00:03:06,433
+00:03:07,655 --> 00:03:09,283
 runs the company's email.
 
 73
-00:03:06,433 --> 00:03:08,476
+00:03:09,283 --> 00:03:11,326
 And from 10:05 until 5 in the afternoon,
 
 74
-00:03:08,476 --> 00:03:12,553
+00:03:11,326 --> 00:03:15,403
 the team's writing emails and chat
 messages about how to get rid of them.
 
 75
-00:03:12,553 --> 00:03:14,893
+00:03:15,403 --> 00:03:17,743
 The plan doesn't ask if email's working.
 
 76
-00:03:14,893 --> 00:03:18,173
+00:03:17,743 --> 00:03:21,023
 It asks if there's any sign
 that an attacker can get to it.
 
 77
-00:03:18,173 --> 00:03:19,856
+00:03:21,023 --> 00:03:22,706
 If there is, you move at once,
 
 78
-00:03:19,856 --> 00:03:22,833
+00:03:22,706 --> 00:03:25,683
 to an outside messaging
 app on company phones.
 
 79
-00:03:22,833 --> 00:03:25,425
+00:03:25,683 --> 00:03:28,275
 One of the choices says that
 it was only the console,
 
 80
-00:03:25,425 --> 00:03:27,073
+00:03:28,275 --> 00:03:29,923
 and not anybody's mailbox.
 
 81
-00:03:27,173 --> 00:03:28,833
+00:03:30,023 --> 00:03:31,683
 But any sign is enough.
 
 82
-00:03:28,833 --> 00:03:30,433
+00:03:31,683 --> 00:03:33,283
 So this one changes, too.
 
 83
-00:03:31,985 --> 00:03:33,705
+00:03:34,835 --> 00:03:36,555
 Here's the sentence from the beginning.
 
 84
-00:03:33,705 --> 00:03:35,283
+00:03:36,555 --> 00:03:38,133
 They declared it at 8:55,
 
 85
-00:03:35,283 --> 00:03:39,225
+00:03:38,133 --> 00:03:42,075
 and they disconnected the server
 at 1:30 in the afternoon.
 
 86
-00:03:39,225 --> 00:03:42,705
+00:03:42,075 --> 00:03:45,555
 That's 4 hours and 35
 minutes, just like it says.
 
 87
-00:03:42,705 --> 00:03:44,665
+00:03:45,555 --> 00:03:47,515
 The 8 hours is in the plan, too.
 
 88
-00:03:44,665 --> 00:03:46,045
+00:03:47,515 --> 00:03:48,895
 It's for Severity 2.
 
 89
-00:03:46,045 --> 00:03:47,945
+00:03:48,895 --> 00:03:50,795
 For Severity 1, it's 4.
 
 90
-00:03:47,945 --> 00:03:50,145
+00:03:50,795 --> 00:03:52,995
 So they were 35 minutes late.
 
 91
-00:03:50,145 --> 00:03:52,465
+00:03:52,995 --> 00:03:55,315
 That's what one wrong level does.
 
 92
-00:03:52,465 --> 00:03:54,505
+00:03:55,315 --> 00:03:57,355
 It doesn't only make one sentence wrong.
 
 93
-00:03:54,505 --> 00:03:56,865
+00:03:57,355 --> 00:03:59,715
 It hides a missed deadline somewhere else.
 
 94
-00:03:58,415 --> 00:03:59,910
+00:04:01,265 --> 00:04:02,760
 The next one's about evidence.
 
 95
-00:03:59,910 --> 00:04:03,570
+00:04:02,760 --> 00:04:06,420
 The plan says to save it before
 anybody disconnects the server.
 
 96
-00:04:03,570 --> 00:04:04,670
+00:04:06,420 --> 00:04:07,520
 So check the order.
 
 97
-00:04:04,930 --> 00:04:06,910
+00:04:07,780 --> 00:04:09,760
 They copied the memory at 12:10.
 
 98
-00:04:06,910 --> 00:04:10,510
+00:04:09,760 --> 00:04:13,360
 That goes first, because it's gone the
 moment you switch the machine off.
 
 99
-00:04:10,870 --> 00:04:14,030
+00:04:13,720 --> 00:04:16,880
 Then they copied the
 disks, starting at 12:45.
 
 100
-00:04:14,030 --> 00:04:16,110
+00:04:16,880 --> 00:04:18,960
 And at 1:30, they disconnected it.
 
 101
-00:04:16,390 --> 00:04:19,594
+00:04:19,240 --> 00:04:22,444
 Each copy has its hash written
 down, which is its fingerprint,
 
 102
-00:04:19,594 --> 00:04:22,730
+00:04:22,444 --> 00:04:25,580
 and a form that's signed
 every time it changes hands.
 
 103
-00:04:22,730 --> 00:04:24,390
+00:04:25,580 --> 00:04:27,240
 So the draft's right again.
 
 104
-00:04:24,390 --> 00:04:25,250
+00:04:27,240 --> 00:04:28,100
 You leave it.
 
 105
-00:04:25,470 --> 00:04:27,590
+00:04:28,320 --> 00:04:30,440
 Now, this next part is mine.
 
 106
-00:04:27,590 --> 00:04:29,790
+00:04:30,440 --> 00:04:32,640
 It isn't in the draft, or in the answers.
 
 107
-00:04:29,890 --> 00:04:31,250
+00:04:32,740 --> 00:04:34,100
 Is that why they were late?
 
 108
-00:04:31,350 --> 00:04:34,970
+00:04:34,200 --> 00:04:37,820
 They didn't start until 12:10, and
 that's more than three hours in.
 
 109
-00:04:35,230 --> 00:04:38,030
+00:04:38,080 --> 00:04:40,880
 The copying itself was done in 70 minutes.
 
 110
-00:04:38,250 --> 00:04:40,648
+00:04:41,100 --> 00:04:43,498
 By those times, if they'd
 started an hour sooner,
 
 111
-00:04:40,648 --> 00:04:43,830
+00:04:43,498 --> 00:04:46,680
 they could've had the evidence,
 and made the 4 hours, too.
 
 112
-00:04:45,463 --> 00:04:46,683
+00:04:48,313 --> 00:04:49,533
 Now the days after.
 
 113
-00:04:46,683 --> 00:04:48,463
+00:04:49,533 --> 00:04:51,313
 It was declared on April 7.
 
 114
-00:04:48,463 --> 00:04:51,923
+00:04:51,313 --> 00:04:54,773
 The plan says to tell the
 insurance company within 24 hours,
 
 115
-00:04:51,923 --> 00:04:54,343
+00:04:54,773 --> 00:04:57,193
 so that's 8:55 the next morning.
 
 116
-00:04:54,343 --> 00:04:56,623
+00:04:57,193 --> 00:04:59,473
 They told it on April 10, at 11.
 
 117
-00:04:56,623 --> 00:05:00,123
+00:04:59,473 --> 00:05:02,973
 That's three days and
 two hours, or 74 hours.
 
 118
-00:05:00,283 --> 00:05:03,743
+00:05:03,133 --> 00:05:06,593
 The draft says that's fine, as
 long as nobody's filed a claim.
 
 119
-00:05:03,863 --> 00:05:05,173
+00:05:06,713 --> 00:05:08,023
 The plan doesn't say that,
 
 120
-00:05:05,173 --> 00:05:08,143
+00:05:08,023 --> 00:05:10,993
 and a policy usually wants
 to hear from you promptly.
 
 121
-00:05:08,143 --> 00:05:09,943
+00:05:10,993 --> 00:05:12,793
 If you're late, it may not pay.
 
 122
-00:05:10,323 --> 00:05:12,943
+00:05:13,173 --> 00:05:15,793
 There's a choice with 72 hours in it, too.
 
 123
-00:05:12,943 --> 00:05:13,943
+00:05:15,793 --> 00:05:16,793
 You know that number.
 
 124
-00:05:13,943 --> 00:05:16,623
+00:05:16,793 --> 00:05:19,473
 It's the GDPR's, and
 it isn't in this plan.
 
 125
-00:05:18,230 --> 00:05:19,530
+00:05:21,080 --> 00:05:22,380
 Read this one twice.
 
 126
-00:05:19,530 --> 00:05:21,630
+00:05:22,380 --> 00:05:24,480
 It's a decision about next time.
 
 127
-00:05:21,750 --> 00:05:23,889
+00:05:24,600 --> 00:05:26,739
 And this part of the report
 is only for one thing,
 
 128
-00:05:23,889 --> 00:05:26,050
+00:05:26,739 --> 00:05:28,900
 and that's whether they followed the plan.
 
 129
-00:05:26,230 --> 00:05:29,622
+00:05:29,080 --> 00:05:32,472
 There are two other versions in
 the list, a smaller exercise,
 
 130
-00:05:29,622 --> 00:05:31,410
+00:05:32,472 --> 00:05:34,260
 and one every third year.
 
 131
-00:05:31,410 --> 00:05:32,710
+00:05:34,260 --> 00:05:35,560
 They have the same problem.
 
 132
-00:05:32,830 --> 00:05:35,830
+00:05:35,680 --> 00:05:38,680
 And they all start by saying
 that the team handled it well.
 
 133
-00:05:35,830 --> 00:05:37,945
+00:05:38,680 --> 00:05:40,795
 You've just found three
 things that they missed,
 
 134
-00:05:37,945 --> 00:05:39,510
+00:05:40,795 --> 00:05:42,360
 and a level that was wrong.
 
 135
-00:05:39,630 --> 00:05:41,750
+00:05:42,480 --> 00:05:44,600
 So don't look for the best version.
 
 136
-00:05:41,750 --> 00:05:42,610
+00:05:44,600 --> 00:05:45,460
 Take it out.
 
 137
-00:05:45,013 --> 00:05:46,113
+00:05:47,863 --> 00:05:48,963
 And the last one.
 
 138
-00:05:46,113 --> 00:05:47,949
+00:05:48,963 --> 00:05:50,799
 The draft says that they'll meet in July,
 
 139
-00:05:47,949 --> 00:05:49,853
+00:05:50,799 --> 00:05:52,703
 and talk about what they learned.
 
 140
-00:05:49,853 --> 00:05:53,513
+00:05:52,703 --> 00:05:56,363
 The plan says within 14 days
 after the incident's closed.
 
 141
-00:05:53,513 --> 00:05:57,493
+00:05:56,363 --> 00:06:00,343
 It was closed on April 14, so
 add 14, and it's April 28.
 
 142
-00:05:57,713 --> 00:05:59,808
+00:06:00,563 --> 00:06:02,658
 One choice counts the
 14 days from when the
 
 143
-00:05:59,808 --> 00:06:01,733
+00:06:02,658 --> 00:06:04,583
 audit committee gets the report.
 
 144
-00:06:01,853 --> 00:06:03,787
+00:06:04,703 --> 00:06:06,637
 It's the same trick as the 63 minutes,
 
 145
-00:06:03,787 --> 00:06:05,973
+00:06:06,637 --> 00:06:08,823
 the right number from the wrong day.
 
 146
-00:06:07,559 --> 00:06:08,479
+00:06:10,409 --> 00:06:11,329
 That's all eight.
 
 147
-00:06:08,479 --> 00:06:10,799
+00:06:11,329 --> 00:06:13,649
 Two stay, five change, and one goes.
 
 148
-00:06:10,799 --> 00:06:12,519
+00:06:13,649 --> 00:06:15,369
 The simulation stops there.
 
 149
-00:06:12,519 --> 00:06:14,925
+00:06:15,369 --> 00:06:17,775
 But I'd still ask three
 things, and these are mine,
 
 150
-00:06:14,925 --> 00:06:16,899
+00:06:17,775 --> 00:06:19,749
 so there's no answer key for them.
 
 151
-00:06:17,259 --> 00:06:19,381
+00:06:20,109 --> 00:06:22,231
 They found the stolen login on the 7th,
 
 152
-00:06:19,381 --> 00:06:22,699
+00:06:22,231 --> 00:06:25,549
 and the ticket says that
 access was removed on the 9th.
 
 153
-00:06:22,879 --> 00:06:25,759
+00:06:25,729 --> 00:06:28,609
 What could the attacker
 still do for those two days?
 
 154
-00:06:25,879 --> 00:06:27,492
+00:06:28,729 --> 00:06:30,342
 The drawings belonged to customers,
 
 155
-00:06:27,492 --> 00:06:29,939
+00:06:30,342 --> 00:06:32,789
 and nothing here says
 that anybody's told them.
 
 156
-00:06:29,939 --> 00:06:33,439
+00:06:32,789 --> 00:06:36,289
 And the person who wrote that it
 went well is the security manager.
 
 157
-00:06:33,439 --> 00:06:35,939
+00:06:36,289 --> 00:06:38,789
 So somebody else has to
 check it, and that's you.
 
 158
-00:06:37,525 --> 00:06:39,325
+00:06:40,375 --> 00:06:42,175
 Here's what to keep for the next one.
 
 159
-00:06:39,325 --> 00:06:42,685
+00:06:42,175 --> 00:06:45,535
 Settle the level first, because
 some of the limits depend on it.
 
 160
-00:06:42,685 --> 00:06:45,145
+00:06:45,535 --> 00:06:47,995
 For each deadline, find
 what starts the clock.
 
 161
-00:06:45,265 --> 00:06:48,605
+00:06:48,115 --> 00:06:51,455
 It might be when it's declared,
 or classified, or closed.
 
 162
-00:06:48,605 --> 00:06:50,905
+00:06:51,455 --> 00:06:53,755
 Check the limit, and not only the time.
 
 163
-00:06:50,905 --> 00:06:53,905
+00:06:53,755 --> 00:06:56,755
 The 4 hours and 35 minutes
 was right all along.
 
 164
-00:06:53,905 --> 00:06:55,865
+00:06:56,755 --> 00:06:58,715
 And ask if the sentence belongs there,
 
 165
-00:06:55,865 --> 00:06:58,665
+00:06:58,715 --> 00:07:01,515
 because sometimes the right
 answer is to take it out.
 
 166
-00:07:00,279 --> 00:07:02,283
+00:07:03,129 --> 00:07:05,133
 So a report can have every time right,
 
 167
-00:07:02,283 --> 00:07:04,759
+00:07:05,133 --> 00:07:07,609
 and still be wrong about what they mean.
 
 168
-00:07:04,759 --> 00:07:06,876
+00:07:07,609 --> 00:07:09,726
 This simulation's free on cpabear.com,
 
 169
-00:07:06,876 --> 00:07:10,479
+00:07:09,726 --> 00:07:13,329
 along with others on protecting
 data, and the full chapter.
 
 170
-00:07:10,619 --> 00:07:12,940
+00:07:13,469 --> 00:07:15,790
 In the next video, a payroll company gets
 
 171
-00:07:12,940 --> 00:07:15,219
+00:07:15,790 --> 00:07:18,069
 four messages on a Monday morning.
 
 172
-00:07:15,339 --> 00:07:18,879
+00:07:18,189 --> 00:07:21,729
 All of them ask for a SOC report, and
 each of them needs a different one.
 
 173
-00:07:18,879 --> 00:07:19,699
+00:07:21,729 --> 00:07:22,549
 See you there.
