@@ -1,0 +1,7 @@
+{
+  "theo": {"shape": "square", "heads": [[0.65, 0.02]], "bears": ["polar"], "shows": "A polar bear in a gray cardigan leans back in a chair at a small wooden desk with its feet up, looks away, and pushes a finished white tax form of several pages with plain gray lines into an open desk drawer with one paw."},
+  "snail": {"shape": "square", "shows": "A small friendly snail with a round green shell crawls slowly up a short, very gentle wooden ramp on a tile, with one silver coin lying on the ramp behind it."},
+  "hare": {"shape": "square", "shows": "A light brown hare runs at full speed up a steep wooden ramp on a tile, stretched out in the air, and a few silver coins fly up behind its feet."},
+  "uma": {"shape": "square", "heads": [[0.23, 0.215]], "bears": ["panda"], "shows": "A giant panda in a green knitted sweater stands in front of a small closed gray post office with its shutter down, holds one white envelope in one paw, and scratches its head with the other. No sign and no words."},
+  "missed-date": {"shape": "square", "shows": "A big white wall calendar page on a wooden easel, a plain grid of empty gray squares with none of them filled in, with a brown leather briefcase and a small charcoal alarm clock with no numbers on the floor in front of it."}
+}
