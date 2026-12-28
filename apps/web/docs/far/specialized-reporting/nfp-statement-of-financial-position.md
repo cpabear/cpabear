@@ -16,6 +16,20 @@ The statement of financial position (ASC 958-210, as amended by ASU 2016-14) giv
 - **Net assets without donor restrictions**, including any amounts the governing board has designated for a purpose. A board designation is an internal decision the board can reverse, so it never moves resources into the restricted class. Designations may be shown on the face of the statement or in the notes.
 - **Net assets with donor restrictions**, including purpose restrictions, time restrictions (such as the implied time restriction on a pledge due in a later period), and perpetual endowments. The nature and amounts of the restrictions are disclosed on the face or in the notes.
 
+The mix depends on the donors. On June 30, 2026, the Wikimedia Foundation, the nonprofit behind Wikipedia, had [about \$329 million of net assets](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf), nearly all of it without donor restrictions. The American Heart Association had [about \$1.59 billion](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en), and more than half of it came with donor restrictions. The percentages are our own arithmetic:
+
+```drawing
+# Two nonprofits, and two different mixes
+text: Two bars of net assets on June 30, 2026. At the Wikimedia Foundation, 99% is without donor restrictions and 1% is with them. At the American Heart Association, 43% is without donor restrictions and 57% is with them.
+slide: far/15.1/classes/5
+stack max=100 The Wikimedia Foundation
+- gray 99 99% ;; Without donor restrictions
+- green 1 1% ;; With donor restrictions
+stack max=100 The American Heart Association
+- gray 43 43% ;; Without donor restrictions
+- green 57 57% ;; With donor restrictions
+```
+
 Liquidity shows up in two places. The statement or its notes show how near each asset is to cash and each liability to payment: most NFPs sequence assets and liabilities in that order, and some classify them as current and noncurrent instead. Cash and other assets that donors have limited to long-term purposes, such as an endowment gift, are kept apart from cash available for current use. Then every NFP discloses, in the notes (ASC 958-210-50), qualitative information on how it manages its liquid resources and quantitative information on the financial assets available to meet cash needs for general expenditures within one year of the balance sheet date.
 
 <MultipleChoice id="MCQ-FAR-00749">
@@ -88,9 +102,50 @@ Before reading on, try the adjustments yourself: for each document, decide what 
 
 The entries follow the statement's own order: assets first, then liabilities, then the split of net assets between the two classes.
 
+```drawing
+# Eight documents, and three questions
+text: The eight documents, sorted by the question that each one raises. Is it the right amount? The pledge agreement, the broker statement, and the deed and appraisal. Is it revenue yet? The grant letter and the membership records. Is it in the right class? The gift agreement, the equipment invoice, and the board minutes.
+slide: far/15.5/trial/4
+buckets h=190
+- ![calculator-tape] Right amount?
+  - 1. Pledge agreement
+  - 2. Broker statement
+  - 3. Deed and appraisal
+- ![hourglass] Revenue yet?
+  - 4. Grant letter
+  - 5. Membership records
+- ![signpost] Right class?
+  - 6. Gift agreement
+  - 7. Equipment invoice
+  - 8. Board minutes
+```
+
 ### 1. Discount and Allowance on the Multi-Year Pledge {/* #1-discount-and-allowance-on-the-multi-year-pledge */}
 
 An unconditional promise to give is recognized when it is made. One that will be collected over several years is measured at the present value of the cash the NFP expects to receive (ASC 958-605-30 and ASC 958-310). Grizzly expects to collect 95% of each installment, or \$95,000 a year, so the pledge is worth \$258,704 today (\$95,000 × 2.7232). The receivable stays at its \$300,000 face amount, reduced by a \$15,000 allowance for uncollectible pledges (5% of \$300,000) and a \$26,296 discount (\$285,000 of expected collections less their \$258,704 present value). The bookkeeper chose the right class: the cash arrives in later years and is restricted to the enclosure, so the revenue is with donor restrictions. Only the amount was wrong.
+
+```drawing
+# The later the installment, the less it is worth today
+text: Three stacked columns, one for each $100,000 installment. The first is worth $90,478 today, after $4,522 of discount and $5,000 that Grizzly does not expect to collect. The second is worth $86,165, after $8,835 and $5,000. The third is worth $82,061, after $12,939 and $5,000. Together they are worth $258,704.
+slide: far/15.5/pledge/2
+columns h=460 $ stacked
+- (legend) green Present value: $258,704
+- (legend) gray Discount: $26,296
+- (legend) dark Not expected: $15,000
+- Due in // 2027 | 90478 | 4522 | 5000
+- Due in // 2028 | 86165 | 8835 | 5000
+- Due in // 2029 | 82061 | 12939 | 5000
+[phone]
+stack max=100000 $100,000 due in 2027
+- green 90478 $90,478 ;; Present value
+- gray 9522 $9,522 ;; Discount and allowance
+stack max=100000 $100,000 due in 2028
+- green 86165 $86,165 ;; Present value
+- gray 13835 $13,835 ;; Discount and allowance
+stack max=100000 $100,000 due in 2029
+- green 82061 $82,061 ;; Present value
+- gray 17939 $17,939 ;; Discount and allowance
+```
 
 ```journal
 Dr. Contributions with donor restrictions[r] 41,296
@@ -271,6 +326,19 @@ A conditional promise becomes revenue in the period the NFP overcomes the barrie
 Dr. Refundable advance[l] 60,000
 Dr. Grants receivable[a] 60,000
     Cr. Contributions without donor restrictions[r] 120,000
+```
+
+```drawing
+# At year-end, Kodiak's $60,000 is still a liability
+text: A timeline from November 2026 to June 2027. Kodiak advances $60,000 in November 2026, and it is a refundable advance, a liability, at December 31, 2026, and until May 2027. In May 2027, Grizzly is accredited and has $120,000 of revenue. In June 2027, Kodiak pays the other $60,000.
+slide: far/15.2/advance
+timeline 0.3..9 pad=0
+- year gray 0.3..3 2026
+- year gray 3..9 2027
+- 1.5 w=340 November ;; $60,000 arrives
+- 7.3 w=340 May ;; __$120,000 of revenue__
+- 8.7 w=240 June ;; The other // $60,000
+- span gray 1.5..7.3 Refundable advance, a liability
 ```
 
 Meeting the condition settles the timing of the revenue, not its class. Once a promise is unconditional, its class follows the same rules as any other gift. Kodiak's grant is for general operations, so it is without donor restrictions. Had Kodiak limited the grant to a new rehabilitation clinic, the \$120,000 would be contributions with donor restrictions in 2027, released as Grizzly spent it on the clinic. And an unpaid balance that the donor will pay in a later year carries an implied time restriction until it is collected, like any other pledge.
@@ -480,6 +548,18 @@ The placed-in-service rule applies only when the donor is silent about how long 
 
 Suppose the donor of the X-ray gift had required Grizzly to use the unit in its rescue program for its whole ten-year useful life. Grizzly would release \$5,000 a year, a tenth of the \$50,000 gift, starting with the few months the unit was in service in 2026. Entry 7 would release only those months' share instead of all \$50,000, and most of the gift would still be in net assets with donor restrictions at December 31, 2026.
 
+```drawing
+# How long the $50,000 stays restricted
+text: A line chart of the part of the $50,000 gift that is still in net assets with donor restrictions. If the donor is silent, all $50,000 is released in September 2026, when the unit is placed in service. If the donor requires ten years of use, $5,000 a year is released, and the last of it in September 2036.
+chart h=500 x=2026..2037 y=0..60000:20000 $ xt="2026.7 In service, 2031.7 5 years later, 2036.7 10 years later" right=60
+- line dark 2026,50000 2026.7,50000 2026.7,0 2037,0 at=2027.2,8000 ;; The donor is silent
+- line green 2026.7,50000 2036.7,0 at=2031.9,36000 ;; The donor requires ten years
+[phone]
+chart h=480 x=2026..2037 y=0..60000:20000 $ xt="2026.7 In service, 2036.7 10 years later" right=30
+- line dark 2026,50000 2026.7,50000 2026.7,0 2037,0 at=2028.4,10000 ;; Donor is silent
+- line green 2026.7,50000 2036.7,0 at=2030,46000 ;; Donor says ten years
+```
+
 <MultipleChoice id="MCQ-FAR-00763">
 
 On January 2, Year 1, Kodiak Corp. gave Bruin Community Foundation, a nongovernmental, not-for-profit entity, a delivery van with a fair value of \$90,000. Kodiak required Bruin to use the van in its mobile library program for the van's full six-year useful life. Bruin depreciates the van on the straight-line basis with no salvage value. What amount should Bruin report as net assets with donor restrictions for the van at December 31, Year 2?
@@ -680,6 +760,20 @@ The quantitative part of the note starts with **financial assets**, not total as
 | Less: cash restricted by donors for the rescue and education programs | (60,000) |
 | Less: board-designated land reserve | (150,000) |
 | **Financial assets available for general expenditures within one year** | **\$1,194,000** |
+
+Set against the \$3,227,704 of total assets on the statement, that is a little more than a third:
+
+```drawing
+# A little more than a third of the assets is available
+text: A bar of Grizzly's $3,227,704 of total assets, in three parts. $1,194,000 is available for general expenditures within one year. $668,704 is limited by donors or by the board. $1,365,000 is not financial assets: property and prepaid expenses.
+slide: far/15.5/finished/4
+stack max=3227704 Total assets: $3,227,704
+- green 1194000 $1,194,000 ;; Available within one year
+- gray 668704 $668,704 ;; Limited by donors // or by the board
+- (hatch) 1365000 $1,365,000 ;; Not financial assets: // property and prepaid expenses
+```
+
+The gap can be far wider. On June 30, 2026, Yale University had \$69.5 billion of assets and an endowment of \$53.3 billion. Donors had restricted \$43.2 billion of the endowment. The other \$10.1 billion was money that Yale's own board had chosen to treat as endowment, and nearly all of it is reported without donor restrictions. The liquidity note in [its audited statements](https://your.yale.edu/media/4641/download?inline) puts the financial assets available for general expenditures within one year at \$4.7 billion.
 
 The qualitative part explains the policy behind the numbers. Grizzly aims to keep financial assets available equal to at least six months of expenses, about \$640,000 (half of \$1,280,000), and it invests any excess in liquid securities. The note also says that the board could release its \$150,000 land reserve by a vote if Grizzly needed the money, which is why that amount is labeled a designation, not a restriction.
 

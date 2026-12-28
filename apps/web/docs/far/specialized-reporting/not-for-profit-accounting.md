@@ -49,16 +49,19 @@ Every NFP reports expenses by function and presents an analysis of expenses by b
 
 ## Statement of Financial Position {/* #statement-of-financial-position */}
 
-The statement of financial position reports assets, liabilities, and net assets. Its purpose is to give donors, creditors, and others information about the NFP's **liquidity**, its **financial flexibility**, and the relationship between its assets and liabilities. Assets are presented in order of liquidity or classified as current and noncurrent. Net assets are divided into two classes:
+The statement of financial position reports assets, liabilities, and net assets. Its purpose is to give donors, creditors, and others information about the NFP's **liquidity**, its **financial flexibility**, and the relationship between its assets and liabilities. Assets are presented in order of liquidity or classified as current and noncurrent. Net assets are divided into two classes. Think of two jars of money, one of them with a donor's tag on it:
 
-```mermaid
-graph LR
-    A[Total net assets] --> B["Without donor<br/>restrictions"]
-    A --> C["With donor<br/>restrictions"]
-    B --> D[Undesignated]
-    B --> E[Board-designated]
-    C --> F["Purpose or time<br/>restricted"]
-    C --> G["Perpetual<br/>(endowment)"]
+```drawing
+# Net assets come in two classes
+text: Two jars of money, one for each class of net assets. The jar with no tag is net assets without donor restrictions, which are undesignated or board-designated. The jar with a donor's tag is net assets with donor restrictions, which are for a purpose, for a time, or perpetual, as in an endowment.
+slide: far/15.1/classes
+buckets h=250
+- ![jar-plain] Without donor restrictions
+  - Undesignated
+  - Board-designated
+- ![jar-tagged] With donor restrictions
+  - For a purpose or a time
+  - Perpetual (endowment)
 ```
 
 ### Net Assets Without Donor Restrictions {/* #net-assets-without-donor-restrictions */}
@@ -94,6 +97,23 @@ Dr. Net assets with donor restrictions[e] 50,000
 ```
 
 This reclassification appears in the statement of activities as **net assets released from restrictions**: a decrease in the with-restrictions column and an increase in the without-restrictions column, where the related expense is reported. A time restriction is released the same way when the time passes.
+
+```drawing
+# The release moves $50,000 over to meet its expense
+text: Three steps. Net assets with donor restrictions go down by the $50,000 released. Net assets without donor restrictions go up by the same $50,000. The $50,000 expense is then taken from net assets without donor restrictions.
+slide: far/15.4/year/4
+svg w=1680 h=470
+<g><picture name="jar-tagged" x="250" y="330" width="320" height="320" /><text x="250" y="398" text-anchor="middle">With donor restrictions</text><text class="ax" x="250" y="450" text-anchor="middle">Down $50,000</text></g>
+<g><picture name="jar-plain" x="840" y="330" width="320" height="320" /><text x="840" y="398" text-anchor="middle">Without donor restrictions</text><text class="ax" x="840" y="450" text-anchor="middle">Up $50,000</text></g>
+<g><picture name="receipts" x="1430" y="330" width="290" height="290" /><text x="1430" y="398" text-anchor="middle">The expense</text><text class="ax" x="1430" y="450" text-anchor="middle">$50,000</text></g>
+<text x="545" y="140" text-anchor="middle">Released</text><road y="190" from="450" to="640" class="green" />
+<text x="1135" y="140" text-anchor="middle">Spent</text><road y="190" from="1040" to="1230" class="green" />
+[phone]
+cards h=170
+- ![jar-tagged] With donor restrictions ;; Down $50,000: the release
+- ![jar-plain] Without donor restrictions ;; Up $50,000: the release
+- ![receipts] Without donor restrictions ;; Down $50,000: the expense
+```
 
 If a contribution is received and its restriction is satisfied in the **same reporting period**, the NFP may elect to report it directly as without donor restrictions. The election is an accounting policy that must be applied consistently and disclosed.
 
@@ -165,7 +185,18 @@ Expenses are classified by function: program services carry out the mission, and
 
 Some activities serve both program and fundraising functions, such as a mailing that educates the public and also asks for donations. The **joint costs** of such an activity may be allocated between functions only if all three criteria are met: **purpose**, **audience**, and **content**. If any criterion is not met, all costs of the activity are reported as fundraising. The purpose and content criteria require the activity to call for a specific action that helps accomplish the mission, such as "read to your child every day," rather than only asking for money. The audience criterion fails if the audience was chosen mainly for its ability or likelihood to give, such as a list of past donors, unless it was also chosen because it needs or can act on the program message.
 
-Bruin Community Foundation mails 100,000 brochures about childhood literacy (a program purpose) that also include a donation envelope. Total cost is \$200,000. The foundation meets all three criteria and determines that 60% of the cost relates to the educational content, so it reports \$120,000 as program expense and \$80,000 as fundraising expense.
+Bruin Community Foundation mails 100,000 brochures about childhood literacy (a program purpose) that also include a donation envelope. Total cost is \$200,000. The foundation meets all three criteria and determines that 60% of the cost relates to the educational content, so it reports \$120,000 as program expense and \$80,000 as fundraising expense. Had the mailing failed even one criterion, all \$200,000 would be fundraising expense.
+
+```drawing
+# One failed criterion makes the whole cost fundraising
+text: Two bars of the $200,000 cost of the mailing. When it meets all three criteria, $120,000 is program expense and $80,000 is fundraising expense. When it fails any one of them, all $200,000 is fundraising expense.
+slide: far/15.4/wrong/2
+stack max=200000 It meets the purpose, audience, and content criteria
+- green 120000 $120,000 ;; Program
+- gray 80000 $80,000 ;; Fundraising
+stack max=200000 It fails any one of the three
+- gray 200000 $200,000 ;; Fundraising
+```
 
 <MultipleChoice id="MCQ-FAR-00715">
 
@@ -203,6 +234,18 @@ Contributions that donors restrict for the **acquisition of long-lived assets** 
 :::
 
 Polar University receives a \$500,000 unrestricted donation, and the board votes to set it aside for a new library wing. The \$500,000 is an operating cash inflow, because the restriction is internal, not donor-imposed. Likewise, under ASU 2023-08, crypto assets received as a contribution and converted into cash nearly immediately produce an operating cash inflow, unless the donor restricted them for a long-term purpose (then the cash is a financing inflow).
+
+For any gift of cash, then, ask who restricted it, and for what:
+
+```drawing
+# Two questions sort a gift of cash
+text: Two questions, in order. Did the donor restrict the gift? If not, it is an operating inflow, even if the board has plans for it. Is it for a long-term purpose, such as long-lived assets or an endowment? If not, it is an operating inflow. With two yes answers, it is a financing inflow.
+slide: far/15.6/rule
+fork
+- Did the donor restrict it? ;; A board's plans do not count | No > Operating
+- Is it for a long-term purpose? ;; Long-lived assets, or an endowment | No > Operating
+- (end) Financing
+```
 
 <MultipleChoice id="MCQ-FAR-00716">
 
@@ -272,6 +315,27 @@ The change in net assets also includes revenues and gains that brought in no ope
 Donated securities have one more rule. If the NFP had no limitations of its own on selling them and converts them to cash nearly immediately after receiving them, the proceeds are classified as if the donor had given cash: an operating inflow, or a financing inflow if the donor restricted the gift to a long-term purpose. If instead the NFP holds the securities as investments and sells them later, the proceeds are an investing inflow.
 
 Polar University's total net assets increased by \$700,000 in Year 1. The change includes \$60,000 of unrealized gains on investments, a \$20,000 gain on investments sold for \$220,000, and laboratory equipment donated at a fair value of \$90,000; depreciation was \$100,000. Net cash provided by operating activities is \$700,000 + \$100,000 - \$60,000 - \$20,000 - \$90,000 = \$630,000. The \$220,000 from the sale is an investing inflow, and the equipment gift is disclosed as a noncash investing and financing activity.
+
+```drawing
+# From the change in net assets to operating cash
+text: A running total. The change in total net assets is $700,000. Adding back $100,000 of depreciation, and taking out $60,000 of unrealized gains, a $20,000 gain on a sale, and $90,000 of donated equipment, leaves $630,000 of net cash provided by operating activities.
+slide: far/15.6/take/3
+bridge h=420 $
+- (start) Change in // net assets | 700000
+- Depreciation | +100000
+- Unrealized // gains | -60000
+- Gain on // the sale | -20000
+- Donated // equipment | -90000
+- (total) Operating // cash | 630000
+[phone]
+table Year 1 | In thousands
+- Change in net assets | $700
+- Depreciation | 100
+- Unrealized gains | (60)
+- Gain on the sale | (20)
+- Donated equipment | (90)
+- (total) Operating cash | $630
+```
 
 <MultipleChoice id="MCQ-FAR-00718">
 
@@ -354,6 +418,15 @@ A **contribution** is an unconditional, voluntary, nonreciprocal transfer of ass
 
 A promise is **conditional** only if it contains both a **barrier** (something the NFP must achieve, or that must happen, before it is entitled to the assets) and a **right of return** of assets transferred or a **right of release** from the promise if the barrier is not overcome. A restriction on how the money may be used is **not** a condition. A gift "for scholarships" is unconditional and restricted; a gift "if you raise a matching \$500,000" is conditional.
 
+```drawing
+# "If" decides when, and "for" decides which class
+text: Two gifts. "If you raise a matching $500,000" is a condition, so there is no revenue until the money is raised. "For scholarships" is a restriction, so the gift is revenue now, with donor restrictions.
+slide: far/15.2/condition/4
+cards h=240
+- ![hurdles] "If you raise a matching $500,000" ;; A condition: no revenue until it is met
+- ![jar-tagged] "For scholarships" ;; A restriction: revenue now, with donor restrictions
+```
+
 Grants to NFPs from governments are judged by these same rules. A benefit to the general public is not value received by the government, so most such grants are contributions, often conditional ones. A common example is a cost-reimbursement grant, which pays the NFP only for the allowable costs it incurs, so the government owes nothing for amounts the NFP does not spend. Incurring the allowable costs is the barrier, so the NFP recognizes revenue as it incurs them, with a receivable for any reimbursement not yet received. ASU 2025-10, which creates a separate model for government grants, applies only to business entities and excludes NFPs.
 
 <MultipleChoice id="MCQ-FAR-00720">
@@ -426,6 +499,21 @@ Dr. Bequest receivable[a] 100,000
     Cr. Contribution revenue[r] 100,000
 ```
 
+```drawing
+# The court's decision makes it revenue, not the will or the cash
+text: A timeline of four years. In Year 1, the donor tells Bruin about her will, and until the court acts, Bruin has only an intention to give and records nothing. In December, Year 3, the court declares the will valid, and Bruin has $100,000 of revenue. In Year 4, the estate pays, which is only cash.
+slide: far/15.2/wills
+timeline 0..48 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- year gray 24..36 Year 3
+- year gray 36..48 Year 4
+- span gray 4..35 An intention to give: no entry
+- 4 w=380 She tells Bruin ;; It is in her will
+- 35 w=420 The will is valid ;; __$100,000 of revenue__
+- 45 w=300 The estate pays ;; Only cash
+```
+
 <MultipleChoice id="MCQ-FAR-00722">
 
 During Year 2, Bruin Community Foundation, a nongovernmental, not-for-profit entity, had the following:
@@ -459,6 +547,8 @@ A conditional promise is **not** recognized as revenue or a receivable until the
 Dr. Pledges receivable[a] 200,000
     Cr. Contribution revenue[r] 200,000
 ```
+
+In 2013, Nike co-founder Phil Knight and his wife, Penny, pledged \$500 million to a cancer institute in Oregon, which had to raise another \$500 million within two years. "If the campaign raises \$499 million, we are relieved of our pledge," Knight said, [as OPB reported](https://www.opb.org/news/article/cure-cancer-oregon-knight-institute-quest/). In June 2015, the institute's university [announced](https://news.ohsu.edu/2015/06/25/ohsu-sets-fundraising-record-by-meeting-1-billion-challenge-from-nike-co-founder-and-wife) that the money had been raised. We have not seen how the pledge was recorded. Under the rule above, though, a nongovernmental, not-for-profit organization that is promised money on such terms faces a barrier, and its donor has a right of release, so it has no revenue until the money is raised.
 
 #### Conditional Gifts Received in Advance {/* #conditional-gifts-received-in-advance */}
 
@@ -518,6 +608,8 @@ Dr. Accounting expense[x] 10,000
 
 By contrast, fifteen volunteers who spend 200 hours sorting donations at Bruin Community Foundation's warehouse provide valuable help, but the work requires no specialized skills and does not enhance a nonfinancial asset. **No entry** is recorded. The same is true of general volunteers at a soup kitchen or gift shop.
 
+Wikipedia shows both sides of the rule. Volunteers all over the world do most of the work on it, and [the statements](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf) of the nonprofit behind it, the Wikimedia Foundation, put no value on their time, because it does not meet the criteria. The same statements, for the year ended June 30, 2026, do record about \$461,000 of donated legal services, skilled work that the foundation would otherwise have to pay for.
+
 <MultipleChoice id="MCQ-FAR-00724">
 
 Bear Haven, a nongovernmental, not-for-profit animal shelter, relies on volunteers. Which of the following donated services should Bear Haven recognize as contribution revenue?
@@ -544,6 +636,8 @@ Works of art, historical treasures, and similar items **need not be capitalized*
 3. The NFP's policy requires proceeds from sales of collection items to be used to acquire **other collection items** or for the **direct care** of existing collections.
 
 If the NFP elects not to capitalize, it records neither an asset nor revenue. The policy must be applied consistently and disclosed.
+
+The Museum of Modern Art in New York has made that choice. It owns Van Gogh's *The Starry Night*, but on [its statement of financial position](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) for June 30, 2026, the line for its collections has only a dash, and none of its \$2.8 billion of assets is art. When the museum buys a work, its net assets go down, and no asset takes the place of the cash: it spent about \$20 million on art in fiscal 2026. Another museum may choose to capitalize its collection.
 
 ### Contributed Materials and Supplies {/* #contributed-materials-and-supplies */}
 
@@ -707,6 +801,20 @@ Dr. Costs of direct benefits to donors[x] 80
     Cr. Cash[a] 80
 ```
 
+```drawing
+# Only what the guest pays above the dinner's value is a gift
+text: Two bars on the same scale. The $500 ticket is $120 of special event revenue, the fair value of the dinner, and $380 of contribution revenue. The $80 that the dinner costs Grizzly is an expense, costs of direct benefits to donors.
+slide: far/15.4/gala
+[left 32]
+image charity-dinner 1:1 w=440
+[right]
+stack max=500 The ticket: $500
+- gray 120 $120 ;; Special event // revenue
+- green 380 $380 ;; Contribution revenue
+stack max=500 What the dinner costs Grizzly
+- dark 80 $80 ;; Costs of direct benefits to donors
+```
+
 <MultipleChoice id="MCQ-FAR-00730">
 
 Bruin Community Foundation, a nongovernmental, not-for-profit entity, held a benefit concert in Year 1 and sold 400 tickets at \$250 each. The fair value of the concert and reception each ticket holder received was \$90, and Bruin's cost to provide them was \$60 per ticket. What amount should Bruin report as contribution revenue from the ticket sales?
@@ -762,6 +870,25 @@ Panda Industries donates \$300,000 to Bruin Community Foundation, specifying Bea
 In the last case the foundation is only an agent or intermediary, so the transfer is **not** its contribution.
 
 The specified beneficiary, Bear Valley Hospital, recognizes its **right to the assets** held by the recipient **unless** the donor explicitly granted the recipient variance power. If the two entities are financially interrelated, the hospital reports an **interest in the net assets** of the foundation. Otherwise, it reports a receivable (or a beneficial interest) and contribution revenue.
+
+```drawing
+# When the foundation is only an agent, the revenue is the hospital's
+text: Money on its way from Panda Industries through Bruin Community Foundation to Bear Valley Hospital. Panda gives $300,000. The foundation has the cash and an equal liability to the hospital. The hospital has a $300,000 receivable and $300,000 of contribution revenue.
+slide: far/15.3/pass
+svg w=1680 h=500
+<g><picture name="check" x="250" y="320" width="310" height="310" /><text x="250" y="390" text-anchor="middle" font-weight="500">Panda Industries</text><text x="250" y="444" text-anchor="middle">Gives $300,000</text></g>
+<road y="180" from="450" to="650" />
+<g><picture name="office" x="840" y="320" width="310" height="310" /><text x="840" y="390" text-anchor="middle" font-weight="500">Bruin Community Foundation</text><text x="840" y="444" text-anchor="middle">Cash, and a liability</text></g>
+<road y="180" from="1030" to="1230" />
+<g><picture name="hospital" x="1430" y="320" width="310" height="310" /><text x="1430" y="390" text-anchor="middle" font-weight="500">Bear Valley Hospital</text><text x="1430" y="444" text-anchor="middle">A receivable, and revenue</text></g>
+[phone]
+cards h=170
+- ![check] Panda Industries ;; Gives $300,000
+- ![office] Bruin Community Foundation ;; Cash, and a liability
+- ![hospital] Bear Valley Hospital ;; A receivable, and revenue
+```
+
+Variance power can bring in a great deal of revenue. Feeding America, a network of food banks, recorded about \$4.7 billion of donated food in the year ended June 30, 2026. Its national donors send most of that food straight to local food banks, but its contracts let Feeding America redirect it. So the food is Feeding America's contribution revenue, and then its expense. Money that it passes on without that power is not its revenue ([audited statements](https://www.feedingamerica.org/sites/default/files/2026-10/Feeding_America_26_FS_Final.pdf), Note 2).
 
 <MultipleChoice id="MCQ-FAR-00731">
 
