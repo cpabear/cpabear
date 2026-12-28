@@ -188,7 +188,7 @@ td .sub { display: block; }
 .ta .te > span:first-child { color: var(--quiet); } .ta .te.total { margin-top: 0.3em; padding-top: 0.4em; border-top: 2px solid var(--text); font-weight: 600; } .ta .te.total > span:first-child { color: inherit; }
 .recap { grid-template-columns: max-content fit-content(50%) 1fr; } .recap.wide { grid-template-columns: max-content 1fr; } .recap .res { padding-left: 1.6em; } /* the lines take the width their words need, so what goes with each stands close enough to read across */
 .recap.iconed { grid-template-columns: max-content max-content fit-content(50%) 1fr; } .recap.iconed.wide { grid-template-columns: max-content max-content 1fr; } .recap .icon { width: 0.78em; height: 0.78em; stroke-width: 1.8; align-self: start; margin-top: calc(0.655em - 0.39em); } /* a little shorter than a capital, and level with it */
-.recap .num { width: 0.864em; height: 0.864em; align-self: start; margin: calc(0.655em - 0.432em) 0 0; } .recap .num em { font-size: 0.525em; } .recap .num em:not(.on) { color: #7b828b; } /* a small circle, which turns black as the voice comes to its line */
+.recap .num { width: 0.909em; height: 0.909em; align-self: start; margin: calc(0.655em - 0.4545em) 0 0; } .recap .num em { font-size: 0.553em; } .recap .num em:not(.on) { color: #7b828b; } /* a small circle, which turns black as the voice comes to its line */
 .recap b { font-weight: inherit; } /* the two columns are enough to tell a step from its result */
 
 /* A paper document, the one thing with an outline, for when the lesson is what a document says */
