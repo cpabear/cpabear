@@ -135,7 +135,7 @@ mark > span { position: relative; }
 .pic { display: inline-block; height: 2em; vertical-align: middle; } .pic.empty { place-items: center; min-width: 2em; background: var(--track); color: var(--quiet); }
 .cards.cuts { gap: 0; } .cuts .card { flex: none; } .cuts .card .pic { width: var(--wide); } /* a company that split: scissors cut each business off, in the middle of the room between two */
 .cut-off { position: relative; flex: none; align-self: stretch; width: 260px; } .dashes { position: absolute; left: 129px; top: 70px; bottom: 6px; width: 3px; overflow: hidden; } .dashes svg { display: block; } .dashes path { stroke: var(--ahead); stroke-width: 2.5; stroke-dasharray: 14 12; } .dashes.on path { stroke: var(--road); }
-.rides { position: absolute; inset: 0; display: flex; justify-content: center; align-items: flex-start; } .rides .pic { width: auto; height: 62px; }
+.rides { position: absolute; inset: 0; display: flex; justify-content: center; align-items: flex-start; } .rides .pic { position: relative; width: auto; height: 62px; } .rides::before { content: ""; position: absolute; top: -8px; left: calc(50% - 26px); width: 52px; height: 78px; background: #ffffff; } /* so the line stops short of the scissors on both sides, wherever they are */
 .headless .card, .joined .card { text-align: center; } .headless .card .icon, .joined .card .icon { margin-left: auto; margin-right: auto; }
 .joint { flex: none; align-self: center; line-height: 1; }
 .joined { gap: 1.2em; }
