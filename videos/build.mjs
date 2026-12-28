@@ -916,7 +916,7 @@ const BLOCKS = {
       if (a.picture) {
         const file = pictureFile(a.picture), draw = (which) => Array.from({ length: count }, (_, i) => i + 1).filter(which).map((n) => file ? `<image href="${file}" ${at(n)} width="${size}" height="${size}" />` : `<rect ${at(n)} width="${size}" height="${size}" rx="8" style="fill:var(--track)" />`).join("");
         const chosen = (n) => on.has(n), rest = (n) => !on.has(n), gray = ' style="filter:grayscale(1) opacity(0.7)"';
-        return a.gone ? `<g>${draw(rest)}</g><g${gray}>${draw(chosen)}</g><g data-out="${seconds(a["data-at"]).toFixed(3)}" data-outd="0.6">${draw(chosen)}</g>`
+        return a.gone ? `<g>${draw(rest)}</g><g style="filter:grayscale(1) opacity(0.35)">${draw(chosen)}</g><g data-out="${seconds(a["data-at"]).toFixed(3)}" data-outd="0.6">${draw(chosen)}</g>`
           : `<g${gray}>${draw(rest)}</g><g${gray}>${draw(chosen)}</g><g data-at="${a["data-at"]}" data-fx="fade" data-hide="1">${draw(chosen)}</g>`;
       }
       const one = (n, color) => icon(a.name).replace("<svg ", `<svg ${at(n)} width="${size}" height="${size}" style="stroke-width:${+(60 / size).toFixed(2)};color:${color}" `);
