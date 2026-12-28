@@ -1,172 +1,319 @@
 ---
 number: 16.8
-title: Budget variances, and a full ratio analysis
+title: Budget variances, // and a full ratio analysis
 subtitle: Sales beat the plan, so why did income miss it?
 bear: graduate
+voice: Rob
+spoken: shine
 links: Financial Ratio Analysis: the chapter, practice questions, and a simulation
 ---
 
-## Good news, bad news (hook)
+## The plan, and what happened (hook)
 
 ```screen
-# Sales beat the budget, and income missed it
-table Grizzly Inc., Year 2 | Budget | Actual
-- @a Sales revenue | $1,000,000 | @b $1,100,000
-- @c Operating income | $150,000 | @d $130,000
-big @q Where did the money go?
+# A budget is __@ti1 a plan__
+[left 38]
+image telescope 1:1 w=520
+[right]
+list plain
+- @bu The budget: __@bu2 what it plans to earn__
+- @ac The actual result: __@ac2 what it earned__
+- @va The difference: __@va2* a variance__
+--- @nf
+# Netflix __@ti2=yellow* missed its own forecast__
+logo netflix
+columns h=400 $ lines=1
+- @nf1 gray Forecast | ((@nf2=black $3.63 billion))
+- @nf3 green Actual | ((@nf4 $3.25 billion))
+small Operating income, July to September 2025, from Netflix's letters to shareholders
+--- @rv
+# But its revenue was __@ti3* almost as planned__
+logo netflix
+stack max=11.53 Forecast revenue: __@rv1 $11.53 billion__
+- @rv+0.4 gray 11.53
+stack max=11.53 Actual revenue: __@rv2 $11.51 billion__
+- @rv2-0.2 green 11.51
+text @rv3 So __@rv4=yellow where did the money go__?
 ```
 
-It's January, and Grizzly's board has two numbers in front of it. [a] The company planned to sell $1,000,000 of goods, [b] and it sold $1,100,000. Everybody's happy. [c] It also planned to earn $150,000 from operations. [d] It earned $130,000. [q] So Grizzly sold more than it planned, and made less. The board wants to know why, and you're the one who has to explain it. [title] In this video, we'll follow the money from the budget to the actual results. Then we'll use the ratios from the last two videos to find out what happened.
+A budget is [ti1] a plan. [bu] It says what a company [bu2] plans to earn. [ac] At the end of the year, you can see [ac2] what it really earned, [va] and the difference is called [va2] a variance. [nf] Big companies have them, too. In July 2025, [nf1] Netflix expected about [nf2] $3.63 billion of operating income for the three months to September. [nf3] It got about [nf4] $3.25 billion, so it [ti2] missed its own forecast. [rv] But its revenue was [ti3] almost what it had planned: [rv1] $11.53 billion in the forecast, [rv2] and $11.51 billion in the end. [rv3] So [rv4] where did the money go? You'll see in a few minutes. [title] In this video, we'll follow one company. We'll [sides] compare its year with the budget, [bridge planned] find out where its income went, and see [volume] why some of that is normal, and [careful] what a variance can't tell you. Then we'll [bills returns] use the ratios from the last two videos, and [tell] put it all in one short report.
 
-## Does it help income? (rule)
+## Good for income, or bad for it? (sides)
 
 ```screen
-# Ask one thing: does it raise income?
-text @v A variance is the difference between budget and actual.
-table | Favorable (F) | Unfavorable (U)
-- @f Income is | Higher than planned | @u Lower than planned
-- @r Revenue | @r1 Above budget | @r2 Below budget
-- @c Cost or expense | @c1 Below budget | @c2 Above budget
---- @go
-# Only two of these lines helped
-table | Budget | Actual | Variance
-- @s Sales revenue | $1,000,000 | $1,100,000 | @s1 $100,000 F
-- @g Cost of goods sold | 600,000 | 715,000 | @g1 115,000 U
-- @ad Advertising | 60,000 | 40,000 | @ad1 20,000 F
-- @o Other expenses | 190,000 | 215,000 | @o1 25,000 U
-- (double) @t Operating income | $150,000 | $130,000 | @t1 $20,000 U
+# It rained __@ti1 more than usual__
+[left 38]
+image wet-street 1:1 w=500
+[right]
+big Grizzly Inc. makes umbrellas
+list plain
+- @sa It planned to sell __@sa1 $1,000,000__
+- @sb It sold __@sb1* $1,100,000__
+--- @ru
+# Ask what it did __@ti2* to income__
+table The actual number is | Above the budget | Below the budget
+- @r1 Revenue | @r1a! __@r1a+0.2 Favorable__ | @r1b! __@r1b+0.2=yellow Unfavorable__
+- @r2 A cost | @r2a! __@r2a+0.2=yellow Unfavorable__ | @r2b! __@r2b+0.2 Favorable__
+text @r3 You will see __@r3b F for favorable__, and __@r3c=yellow U for unfavorable__
+--- @yr
+# So how was __@ti3 the whole year__?
+table Grizzly Inc., Year 2 | Budget | Actual | Variance
+- @t1 Sales | $1,000,000 | $1,100,000 | @t1b! __@t1b+0.2 $100,000 F__
+- @t2 Cost of goods sold | 600,000 | 715,000 | @t2b! __@t2b+0.2=yellow 115,000 U__
+- @t3 Advertising | 60,000 | 40,000 | @t3b! __@t3b+0.2 20,000 F__
+- @t4 Other expenses | 190,000 | 215,000 | @t4b! __@t4b+0.2=yellow 25,000 U__
+- (total) @t5 Operating income | $150,000 | $130,000 | @t5b! ((@t5b+0.2=black $20,000 U))
 ```
 
-[v] The difference between the budget and the actual amount is a variance. And it has a direction. [f] It's favorable if it makes income higher than planned, [u] and unfavorable if it makes income lower. [r] So for revenue, [r1] more is favorable, [r2] and less is unfavorable. [c] For a cost, turn it around. [c1] Spending less is favorable, [c2] and spending more is unfavorable. Don't look at whether the number is bigger. Ask what it does to income. [go] Now try it on Grizzly. [s] Sales are $100,000 over the budget. [s1] That's favorable. [g] Cost of goods sold is $115,000 over. It's a cost, [g1] so that's unfavorable. [ad] Advertising came in $20,000 under. [ad1] Favorable. [o] Other expenses ran $25,000 over, [o1] unfavorable. [t] Put them together, and operating income [t1] is $20,000 worse than the plan.
+Grizzly Inc. makes umbrellas, and this year, it rained [ti1] more than usual. [sa] It planned to sell [sa1] $1,000,000 of them, [sb] and it sold [sb1] $1,100,000. That sounds like a good year. For every variance, [ru] ask what it did [ti2] to income. [r1] If revenue is above the budget, income is higher, [r1a] so that's favorable. [r1b] If it's below, that's unfavorable. [r2] For a cost, it's the other way around. [r2a] Above the budget is unfavorable, [r2b] and below it is favorable. [r3] You'll see them written as [r3b] F and [r3c] U. [yr] So how was [ti3] the whole year? [t1] Sales were $100,000 over, [t1b] and that's favorable. [t2] The cost of goods sold was $115,000 over, too, but that's a cost, so it's [t2b] unfavorable. [t3] Advertising was $20,000 under, [t3b] favorable, [t4] and the other expenses were $25,000 over, [t4b] unfavorable. [t5] So operating income should have been $150,000, and it was $130,000. [t5b] It missed the plan by $20,000, even with the extra sales.
 
-## Walk from the budget to the result (walk)
+## From the plan to the result (bridge)
 
 ```screen
-# The extra sales were gone in one step
-bridge h=520 $
-- @b (start) Budget | 150,000
-- @s Sales | +100,000
-- @g Cost of goods | -115,000
-- @a Advertising | +20,000
-- @o Other | -25,000
-- @t (total) Actual | 130,000
+# The extra sales __@ti1 did not cover the extra costs__
+bridge h=440 $
+- @b0 (start) Budget | 150,000
+- @b1 Sales | __@b1b +100,000__
+- @b2 Cost of // goods sold | __@b2b=yellow -115,000__
+- @b3 Advertising | +20,000
+- @b4 Other // expenses | -25,000
+- @b5 (total) Actual | ((@b5b 130,000))
+--- @net
+# Don't add them up __@ti2=yellow* too soon__
+table Grizzly Inc. | Budget | Actual | Variance
+- @n1 Advertising | $60,000 | $40,000 | $20,000 F
+- @n2 Other expenses | 190,000 | 215,000 | 25,000 U
+- (total) @n3 Together | $250,000 | $255,000 | ((@n3b=black $5,000 U))
+text @n4 The $5,000 __@n4b=yellow hides a problem of $25,000__
 ```
 
-Here's the same thing as a picture. [b] Start with the plan, $150,000. [s] The extra sales should take income up to $250,000. [g] But cost of goods sold takes back all of it, and $15,000 more. [a] Lower advertising gives a little back. [o] Other expenses take it away again. [t] And you land on $130,000. Now you can see where to look first. The biggest step down is cost of goods sold. The others are small beside it.
+You can draw that as a walk from the plan to the result. [b0] Start with the budget, $150,000. [b1] The extra sales take it [b1b] up by $100,000. [b2] The cost of goods sold takes it [b2b] down by $115,000, so [ti1] the extra sales didn't even cover it. [b3] The advertising gives back $20,000, [b4] the other expenses take away $25,000, [b5] and you land on [b5b] $130,000. [net] But don't add things up [ti2] too soon. [n1] Say that a manager puts the advertising [n2] and the other expenses on one line. [n3] Together, they're only [n3b] $5,000 over the budget, and that looks fine. [n4] But the good one [n4b] hides a problem of $25,000. That's why you look at each line.
 
-## Some of it came with the sales (volume)
+## One cost that nobody planned (planned)
 
 ```screen
-# Selling more should cost more
-stack @all max=115 Cost of goods sold over budget: $115,000
-- @vol gray 60 $60,000 ;; Comes with the extra sales
-- @rest green 55 $55,000 ;; Still to explain
-eq @plan Budgeted cost: | @plan2 $600,000 ÷ $1,000,000 = 60% of sales
-eq @v1 Cost of the extra sales: | @v1 $100,000 × 60% | @v2 = $60,000
---- @m
-# Each sale earned less than planned
-table | Budget | Actual
-- @m1 Net sales | $1,000,000 | $1,100,000
-- @m2 Gross profit | $400,000 | $385,000
-- (hl@m3) @m3 Gross profit margin | 40% | 35%
-text @why Lower prices, or higher costs? Go and ask.
+# Netflix's income __@ti1 fell in one place__
+logo netflix
+bridge h=420 $
+- @w0 (start) Forecast | 3,625
+- @w1 Brazil, // about | __@w1b=yellow -619__
+- @w2 Everything // else, about | __@w2b +242__
+- @w3 (total) Actual | 3,248
+small Operating income, in millions, July to September 2025. "Everything else" is our own calculation.
+--- @qt
+# Without it, Netflix __@ti2 would have beaten its forecast__
+logo netflix
+[left 38]
+image movie-night 1:1 w=480
+[right]
+big @qt1 "Absent this expense, // __@qt2=line we would have exceeded__ // our Q3'25 operating margin forecast."
+small Netflix, letter to shareholders, October 21, 2025
+text @qt3 One total, __@qt4* two different stories__
 ```
 
-[all] So was somebody careless with $115,000? Not so fast. If you sell more, you use up more goods. [plan] The budget had $600,000 of cost for $1,000,000 of sales. [plan2] That's 60 cents for each dollar of sales. [v1] So on an extra $100,000 of sales, [v2] you'd expect another $60,000 of cost. [vol] Nobody did anything wrong there. [rest] That leaves $55,000 that the extra sales don't explain. This is the part that matters. [m] And one ratio shows you what it is. [m1] Compare the sales [m2] with the gross profit. Grizzly sold more, and it kept less. [m3] The gross profit margin fell from 40% to 35%. [why] Either prices went down, or goods cost more. These numbers can't tell you which one. You have to go and ask.
+So what happened at Netflix? Do the same walk. [w0] Start with the forecast. [w1] There was a tax dispute in Brazil, and it cost [w1b] about $619 million. That wasn't in the forecast. [w2] Everything else together was [w2b] about $242 million better than planned. We worked that out. [w3] So Netflix's income [ti1] fell in one place, [qt] and Netflix says so itself. [qt1] Without this expense, it [ti2] [qt2] would have done better than its forecast for the operating margin. [qt3] One total hid [qt4] two very different stories, and the walk shows you both.
 
-## Read them with care (care)
+## More sales cost more (volume)
 
 ```screen
-# Favorable doesn't mean good
-list
-- @a Advertising, $20,000 F ;; @a1 Saving money, or losing next year's customers?
-- @b All expenses together, $5,000 U ;; @b1 A $20,000 F is hiding a $25,000 U.
-- @c The budget itself ;; @c1 If the plan wasn't realistic, neither is the variance.
-note @d A variance tells you where to look ;; @d1 It doesn't tell you why.
+# Costs went up __@ti5=yellow* faster than sales__
+columns h=400 lines=1
+- (legend) green Grizzly Inc., over the budget by about
+- @pc1 Sales | ((@pc1b=black 10%))
+- @pc2 Cost of goods sold | ((@pc2b 19%))
+--- @more
+# More umbrellas __@ti1 cost more to make__
+[left 38]
+image umbrella-bench 1:1 w=500
+[right]
+list plain
+- @c1 In the budget, goods cost // __@c1b 60 cents__ for each $1 of sales
+- @c2 It sold __@c2b $100,000__ more than planned
+- @c3 $100,000 × 60% = __@c3b* $60,000__
+--- @sp
+# About half of it __@ti2 is normal__
+stack max=115 Grizzly Inc.: cost of goods sold was $115,000 over the budget
+- @d1 gray 60 __@d1b $60,000__ ;; Comes with the extra sales
+- @d2 green 55 __@d2b=yellow $55,000__ ;; Still to explain
+text @d3 Look for the reason __@d3b* in the second part__
+--- @gm
+# Each sale __@ti3=yellow* left less__
+columns h=400 lines=1
+- (legend) green Gross margin
+- @g1 Budget | ((@g1b=black 40%))
+- @g2 Actual | ((@g2b 35%))
+text @g3 On $1,100,000 of sales, 5% is __@g3b $55,000__
+--- @dry
+# Favorable is __@ti4=yellow* not always good__
+[left 38]
+image dry-day 1:1 w=500
+[right]
+list plain
+- @y1 Say that it sold only $900,000
+- @y2 The goods cost $540,000, // so the variance is __@y2b $60,000 F__
+- @y3 But only because // __@y3b=yellow it sold fewer umbrellas__
 ```
 
-Before you write anything down, there are three traps. [a] Advertising has a favorable variance. Is that good? It raised this year's income, so the label is right. [a1] But if Grizzly cut its advertising, it may lose customers later. Favorable is about income, not about good management. [b] Next, look at the two expense lines together. They're only $5,000 over, and that sounds fine. [b1] But one variance is hiding the other. When you add them up, you lose the problem. [c] And last, look at the budget. [c1] If nobody could've met it, the variances don't mean much. [d] So a variance tells you where to look. [d1] It doesn't tell you why. For that, you need more evidence.
+Back to Grizzly. [pc1] Its sales were [pc1b] 10% over the budget, [pc2] but its cost of goods sold was [pc2b] about 19% over. So the costs went up [ti5] faster than the sales. [more] Now, is all of that $115,000 bad news? No, because more umbrellas [ti1] cost more to make. [c1] In the budget, the goods cost [c1b] 60 cents for each dollar of sales. [c2] Grizzly sold [c2b] $100,000 more than it planned, [c3] so you'd expect [c3b] $60,000 of extra cost. [sp] [d1] That part comes with [d1b] the extra sales, so about half of it [ti2] is normal. [d2] The other [d2b] $55,000 isn't, [d3] and that's [d3b] where you look for a reason. [gm] You can see it in the gross margin, too. [g1] The plan was [g1b] 40%, [g2] and Grizzly got [g2b] 35%, so each sale [ti3] left less. [g3] And 5% of the actual sales is that [g3b] $55,000 again. [dry] Now turn it around. [y1] Say that the summer is dry, and it sells only $900,000. [y2] Then the goods cost $540,000, and the variance is [y2b] $60,000, favorable. [ti4] Is that good? No. [y3] It's only because [y3b] it sold fewer umbrellas.
+
+## What a variance can't tell you (careful)
+
+```screen
+# Less advertising: __@ti1 good, or bad__?
+[left 38]
+image megaphone 1:1 w=460
+[right]
+big Grizzly Inc. saved $20,000
+list plain
+- @a1 It can be __@a1b good work__
+- @a2 Or it can __@a2b=yellow cost sales next year__
+--- @bd
+# Was it __@ti2 a good plan__?
+[left 38]
+image low-hurdle 1:1 w=500
+[right]
+list plain
+- @e1 If the budget is too easy, // __@e1b=yellow anybody can beat it__
+- @e2 If nobody can reach it, // __@e2b=yellow every variance looks bad__
+--- @on
+# One year is __@ti3=yellow* not a trend__
+[left 38]
+image calendar 1:1 w=460
+[right]
+text @o1 This year, it rained a lot
+big @o2 A variance tells you __@o2b* where to look__. // It does not tell you __@o2c=yellow why__.
+```
+
+So be careful with these words. Grizzly spent $20,000 less on advertising, and that's favorable. But [ti1] is it good? [a1] Maybe somebody [a1b] did good work, [a2] and maybe it'll [a2b] cost sales next year. The variance can't tell you. [bd] And was it [ti2] a good plan in the first place? [e1] If a budget is too easy, [e1b] anybody can beat it. [e2] And if nobody can reach it, [e2b] every variance looks bad. [on] Also, one year is [ti3] not a trend. [o1] This year, it rained a lot, and next year, it may not. [o2] So a variance tells you [o2b] where to look. It doesn't tell you [o2c] why.
 
 ## Can it pay its bills? (bills)
 
 ```screen
-# More in inventory, less to pay bills with
-table | Year 1 | Year 2 | 
-- @a Current ratio | 2.00 | @a1 $306,000 ÷ $170,000 | @a2 1.80
-- @b Quick ratio | 1.11 | @b1 $140,000 ÷ $170,000 | @b2 0.82
-- @c Inventory turnover | 6.0 | @c1 $715,000 ÷ $143,000 | @c2 5.0
-- @d Days in inventory | 61 | @d1 365 ÷ 5.0 | @d2 73
+# The ratios use __@ti1 the balance sheet, too__
+statement Grizzly Inc. ;; December 31 | Year 2 | Year 1
+- @f1 Cash | ((@f1b=black $40,000)) | $60,000
+- @f2 Net receivables | 100,000 | 90,000
+- @f3 Inventory | ((@f3b=black 156,000)) | 130,000
+- @f4 Prepaid expenses | 10,000 | 10,000
+- (total) @f5 Current assets | $306,000 | $290,000
+- (total) @f6 Current liabilities | $170,000 | $145,000
+--- @qk
+# Now it needs __@ti2=yellow* to sell umbrellas first__
+table Grizzly Inc. | Year 1 | Year 2
+- @h1 Current ratio ;; $306,000 ÷ $170,000 | ((@h1b=black 2.00)) | ((@h1c 1.80))
+- @h2 Quick ratio ;; $140,000 ÷ $170,000 | ((@h2b=black 1.03)) | ((@h2c=yellow 0.82))
+text @h3 The quick ratio leaves out __@h3b inventory and prepaid expenses__
+--- @inv
+# Its umbrellas __@ti3 wait longer__
+[left 38]
+image umbrella-stock 1:1 w=500
+[right]
+list plain
+- @i1 $715,000 ÷ $143,000 of average // inventory = __@i1b 5.0 times__
+- @i2 365 ÷ 5.0 = __@i2b* 73 days__
+- @i3 Last year: __@i3b 61 days__
+--- @sit
+# Some of its cash __@ti4=yellow* is on the shelf__
+stack max=143 Grizzly Inc., Year 2: average inventory of $143,000
+- @j1 gray 119 __@j1b $119,000__ ;; Enough at last year's speed
+- @j2 green 24 __@j2b $24,000__ ;; Extra
+text @j3 $715,000 ÷ 6.0 times = __@j3b about $119,000__
 ```
 
-So let's do a full ratio analysis, and compare this year with last year. Start with liquidity. [a] The current ratio was 2.00. [a1] Now it's $306,000 of current assets over $170,000 of current liabilities, [a2] and that's 1.80. A little lower, but it looks all right. [b] The quick ratio isn't all right. [b1] Take out the inventory and the prepaids, [b2] and it went from 1.11 to 0.82. It's below one now. So what is Grizzly holding? [c] Inventory. It used to turn over six times a year. [c1] This year, it's cost of goods sold over average inventory, [c2] and that's five. [d] In days, [d1] goods used to wait 61 days, [d2] and now they wait 73. Grizzly is selling more, and still, more goods are sitting in the warehouse.
+So let's look closer, with the ratios. They use [ti1] the balance sheet, too. [f1] Grizzly's cash went down [f1b] to $40,000, [f2] [f3] and its inventory went up [f3b] to $156,000. [f4] [f5] Its current assets are $306,000, [f6] and its current liabilities are $170,000. [qk] [h1] So the current ratio went [h1b] from 2.00 [h1c] to 1.80. That's still fine. [h2] But the quick ratio [h3] leaves out [h3b] the inventory and the prepaid expenses, and it went [h2b] from 1.03 [h2c] to 0.82. Last year, Grizzly could cover its bills without selling anything. Now it [ti2] has to sell umbrellas first. [inv] And that's slower than before. [i1] The cost of goods sold over the average inventory is [i1b] five times a year, [i2] so umbrellas wait [i2b] 73 days. [i3] Last year, it was [i3b] about 61. Even in a rainy year, they [ti3] wait longer. [sit] What does that cost? [j3] Last year, inventory turned over 6 times. At that speed, [j3b] [j1] [j1b] about $119,000 of umbrellas would be enough. [j2] So about [j2b] $24,000 of its cash [ti4] is on the shelf, and not in the bank.
 
-## Why did the return fall? (returns)
+## Which part of the return moved? (returns)
 
 ```screen
-# Two of the three levers didn't move
-table | Year 1 | Year 2
-- @a Return on equity | 25% | @a1 20%
-- (hl@b) @b Net profit margin | 10% | @b1 8%
-- @c Total asset turnover | 1.25 | @c1 1.25
-- @d Equity multiplier | 2.0 | @d1 2.0
-- @e Times interest earned | 9.3 | @e1 6.5
+# Return on equity __@ti1=yellow* went down__
+columns h=420 lines=1
+- (legend) green Grizzly Inc.'s return on equity
+- @k1 Year 1 | ((@k1b=black 25%))
+- @k2 Year 2 | ((@k2b 20%))
+--- @lv
+# Only one of the three __@ti2 changed__
+table Grizzly Inc. | Year 1 | Year 2
+- @l1 __@l6* Net margin__ ;; $88,000 ÷ $1,100,000 | ((@l1b=black 10%)) | ((@l1c=yellow 8%))
+- @l2 × Asset turnover ;; $1,100,000 ÷ $880,000 | 1.25 | __@l2b 1.25__
+- @l3 × Equity multiplier ;; $880,000 ÷ $440,000 | 2.0 | __@l3b 2.0__
+- (total) @l4 Return on equity | 25% | ((@l4b=black 20%))
+--- @ti
+# It can still __@ti3 pay its interest__
+stack max=10 Grizzly Inc., Year 1: times interest earned
+- @m1 gray 9.3 __@m1b 9.3__
+stack max=10 Grizzly Inc., Year 2: $130,000 ÷ $20,000
+- @m2 green 6.5 __@m2b 6.5__
+- (mark) @m4 6 Limit: 6.0
+text @m3 There is __@m3b=yellow less room__ for a bad year
 ```
 
-Now the owners. [a] Return on equity fell from 25% [a1] to 20%. You know how to take that apart. [b] Net profit margin went from 10% [b1] to 8%. [c] Asset turnover was 1.25, [c1] and it still is. [d] The equity multiplier was 2.0, [d1] and it still is. So it isn't the assets, and it isn't the debt. The whole drop comes from the margin. That's the same thing the variances told us. [e] One more. Times interest earned went from 9.3 [e1] to 6.5. Grizzly can still pay its interest, but it has less room than it had.
+And what about its owners? [k1] Their return on equity [ti1] went down, [k1b] from 25% [k2] to [k2b] 20%. Three things make that number, so which one [lv] [ti2] changed? [l1] The net margin was [l1b] 10%, and now it's [l1c] 8%. [l2] The asset turnover is [l2b] the same, 1.25. [l3] And the equity multiplier is [l3b] the same, 2. [l4] So the return didn't go [l4b] to 20% because Grizzly sold too little, or because it owes too much. It fell because of [l6] the margin: each sale leaves less. [ti] Can it still [ti3] pay its interest? Yes. [m1] Last year, it could pay it [m1b] 9.3 times, [m2] and now it's [m2b] 6.5. But say that its loan sets [m4] a limit of 6. If its operating income falls by another $10,000, Grizzly is at the limit, so there's [m3] [m3b] much less room for a bad year.
 
-## What you tell the board (board)
+## What to tell the board (tell)
 
 ```screen
-# Four numbers, one story
-doc Notes for the board ;; Grizzly Inc., Year 2
-- @a Sales beat the budget | $100,000 F
-- @b But each sale earned less | Margin 40% to 35%
-- @c Goods are selling more slowly | 61 to 73 days
-- @d Cash is tighter | Quick ratio 0.82
-- (hl@e) @e To find out: did prices fall, or did costs rise? |
+# Now __@ti1 put the clues together__
+cards h=250
+- @p1 ![trend] __@p1b Margin__ ;; 35%, not 40%
+- @p2 ![umbrella-stock] __@p2b Inventory__ ;; 73 days, not 61
+- @p3 ![signpost] __@p3b Turnover, multiplier__ ;; No change
+--- @rp
+# Say __@ti2 what you know__
+doc Report to the board ;; Grizzly Inc., Year 2
+- @u1 Sales were $100,000 over the budget.
+- @u2 Operating income was __@u2b $20,000 under it__.
+- @u3 The goods cost __@u3b $55,000 more__ than the sales explain.
+- @u4 Umbrellas wait __@u4b 12 days longer__.
+--- @one
+# Two reasons can __@ti5=yellow* look the same__
+table One umbrella | Plan | Cost goes up | Price goes down
+- @o3 Price | $20.00 | $20.00 | __@o3b=yellow $18.50__
+- @o4 Cost | 12.00 | __@o4b=yellow 13.00__ | 12.00
+- (total) @o5 Left | $8.00 | $7.00 | $6.50
+- @o6 Gross margin | 40% | ((@o6b=black 35%)) | ((@o6c=black about 35%))
+--- @dk
+# And say __@ti3=yellow* what you don't know__
+[left 38]
+image magnifier 1:1 w=460
+[right]
+list plain
+- @x1 Did it __@x1b lower its prices__?
+- @x2 Or did cloth and work __@x2b cost more__?
+- @x3 The ratios __@x3b=yellow cannot tell you__. Ask!
+--- @ex
+# On the exam, __@ti4 it works the same way__
+[left 38]
+image test-center 1:1 w=500
+[right]
+list numbers
+- @v1 Work out __@v1b the number__
+- @v2 Say if it is __@v2b favorable__
+- @v3 Choose the reading __@v3b* that the numbers support__
+--- @ch
+# Which one do __@ti6 the numbers support__?
+list
+- (x@ch1) The managers did __@ch1b=yellow a bad job__
+- (x@ch2) Grizzly Inc. __@ch2b=yellow borrowed too much__
+- (v@ch3) Each sale __@ch3b* left less than planned__
 ```
 
-So what do you tell the board? You don't read them a list of ratios. You tell them one story. [a] We sold more than we planned. [b] But we made less on each sale, and that cost more than the extra sales brought in. [c] Goods are taking longer to sell, [d] so more of our money is in inventory, and less of it is ready to pay the bills. [e] And here's what we still have to find out. Did we cut our prices, or did our costs go up? That's a real answer. It says what happened, how you know, and what to ask next.
+The board wants to know what happened, so [ti1] put the clues together. [p1] The [p1b] gross margin is 35%, not 40. [p2] The [p2b] inventory waits 73 days, not 61. [p3] And [p3b] the turnover and the multiplier didn't change. [rp] In your report, say [ti2] what you know. [u1] Sales beat the budget by $100,000, [u2] but operating income was [u2b] $20,000 under it. [u3] The goods cost [u3b] $55,000 more than the extra sales explain. [u4] And umbrellas wait [u4b] about 12 days longer. [one] But why? Look at one umbrella. [o3] In the plan, it sells for $20, [o4] and costs $12, [o5] so $8 are left, [o6] or 40%. If the cost goes up [o4b] to $13, the margin is [o6b] 35%. And if the price goes down [o3b] to $18.50, it's [o6c] about 35%, too. Two different reasons [ti5] look the same. [dk] So in your report, say [ti3] what you don't know. [x1] Did Grizzly [x1b] lower its prices, [x2] or did cloth and work [x2b] cost more? [x3] The ratios [x3b] can't tell you that, so somebody has to ask. [ex] On the exam, [ti4] it works the same way. [v1] You work out [v1b] the number, [v2] you say if it's [v2b] favorable, [v3] and you choose the explanation [v3b] that the numbers support. [ch] For Grizzly, which one do [ti6] the numbers support? [ch1] Did the managers do [ch1b] a bad job? They may have, but no number here says so. [ch2] Did it [ch2b] borrow too much? No, the multiplier didn't change. [ch3] Each sale [ch3b] left less than planned. That one is right, because you can point to it.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# From a variance to an answer
+# Find where it changed, __@ti1 then ask why__
 recap
-- @r1 Favorable | @r1 It raises income
-- @r2 Unfavorable | @r2 It lowers income
-- @r3 Cost over budget | @r3 Did sales go up too?
-- @r4 Expenses that net out | @r4 Look at each line
-- @r5 Ratios | @r5 Compare them with last year
-- @r6 Return on equity | @r6 Find the lever that moved
+- @z1 :umbrella: Favorable, or unfavorable | @z1b Did it make __@z1c* income higher__?
+- @z2 :list: Each line | @z2b __@z2c* A total can hide__ a problem
+- @z3 :factory: More sales | @z3b __@z3c* Some extra cost__ is normal
+- @z4 :wallet: Quick ratio | @z4b Without __@z4c* selling goods__
+- @z5 :network: Return on equity | @z5b Which of the __@z5c* three parts__ moved?
+- @z6 :search: Your report | @z6b __@z6c* Only what the numbers show__
 ```
 
-Here's the whole thing. [r1] A variance is favorable if it raises income, [r2] and unfavorable if it lowers it. [r3] When a cost runs over, check whether sales went up too. [r4] Don't let one line hide another. [r5] A ratio says more when you compare it with last year's. [r6] And when the return on equity changes, find the lever that moved.
-
-## Your turn (question)
-
-Now you try one from the book. Bear Co. also sold more than it planned. You need two variances. For each one, ask what it does to income. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Over budget on a cost is unfavorable
-[left 52]
-table | Variance
-- @w1 Sales, $840,000 - $800,000 | $40,000 F
-- @w2 Cost, $520,000 - $480,000 | 40,000 U
-- @w3 Expenses, $200,000 - $190,000 | 10,000 F
-- (double) @ok Income, ==@chk $130,000 - $120,000== | $10,000 F
-[right]
-answers
-- @x1 $40,000 favorable; $10,000 favorable ;; A cost overrun lowers income
-- @x2 $40,000 favorable; $90,000 favorable ;; Adds all three
-- @x3 $40,000 unfavorable; $10,000 unfavorable ;; Spending less raises income
-- @ok $40,000 unfavorable; $10,000 favorable
-```
-
-[w1] Sales came in $40,000 over the budget. That's favorable. [w2] Cost of goods sold is $40,000 over, too. But it's a cost, so that's unfavorable. The first two cancel each other. [w3] Operating expenses came in $10,000 under, and that's favorable. [ok] So operating income is $10,000 better than the plan. [chk] You can check it. The budget was $120,000, and the actual was $130,000. [x1] The first choice calls the cost overrun favorable. [x2] The second does too, and then adds everything up. [x3] And the third treats lower expenses as bad news, but spending less raises income.
+Here's the whole thing. [z1] A variance is favorable [z1b] if it made [z1c] income higher. [z2] Look at each line, because [z2b] [z2c] a total can hide a problem. [z3] When sales go up, [z3b] [z3c] some extra cost is normal. [z4] The quick ratio asks if a company can pay its bills [z4b] without [z4c] selling its goods. [z5] For return on equity, find out [z5b] which of [z5c] the three parts moved. [z6] And in your report, [z6b] [z6c] say only what the numbers show. First find where it changed, and [ti1] then ask why.
 
 ## The end of the series (outro)
 
-And that's the last video in the FAR series. [links] The full chapter is free on cpabear.com, with its practice questions, and a simulation where you do this same analysis for another company. [date] If there's a topic you're still not sure about, go back to its video, and then do its questions. Good luck on the exam.
+And that's the last video in the FAR series. We started with debits and credits, and we've ended with a whole company on one page. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you do this for another company. Is there a topic that you're still not sure about? Go back to the list of videos, and watch that one again. Then do its chapter's questions and simulations. And when you're ready for your next section, it has its own videos, too. [date] Thank you for studying with us, and good luck on the exam.
