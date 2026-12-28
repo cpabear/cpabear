@@ -1,0 +1,21 @@
+{
+  "crushed-boxes": {
+    "shape": "square",
+    "shows": "Three brown cardboard boxes with badly crushed corners and dents are stacked on a small gray hand truck with two wheels, on a tile, ready to go back. No bears and no words."
+  },
+  "two-workshops": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "Two small gray workshops with green doors stand side by side and look exactly alike. A few flat brown cardboard boxes lean by the left one, and a few green plastic bottles stand by the right one. A giant panda in a green vest stands in front of them with a white envelope in one paw and scratches its head. No signs and no words."
+  },
+  "missed-envelope": {
+    "shape": "square",
+    "shows": "A small wooden desk with two open ledger books lying side by side on it, both with blank ruled pages and green covers. Under the desk, on the floor, lies one white envelope that has fallen down where nobody sees it. No bears and no words."
+  },
+  "wrap-rolls": {
+    "shape": "square",
+    "shows": "Two big rolls of thin shiny green plastic wrapping film, the kind that goes around candy bars, stand side by side on a small wooden pallet on a tile, with a little of the film hanging loose from one of them. No bears and no words."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "stand-ready": {"shape": "square", "bears": ["brown", "polar"], "shows": "A brown bear in gray overalls walks carefully along a low wooden balance beam with its arms held out to the sides. Close behind it on the ground stands a polar bear in a green vest with both arms stretched out, ready to catch it. No words."},
+  "kettle-line": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a green apron stands behind a long wooden workbench in a small workshop and polishes a shiny green tea kettle with a white cloth. Three more finished green kettles stand in a row on the bench. No words."},
+  "kettle-repair": {"shape": "square", "shows": "One green tea kettle with its lid off and its handle broken off lies on a small wooden workbench, with a steel screwdriver and a few screws beside it, on a tile. No bears and no words."},
+  "free-mug": {"shape": "square", "shows": "One large plain green mug with a white bow tied to its handle stands on a tile. In front of it lie four small round white paper labels in a row, each with a plain green tea leaf on it. No words and no numbers."},
+  "copper-rolls": {"shape": "square", "shows": "Three big rolls of shiny orange-brown copper sheet stand close together on a wooden pallet, on a tile, with a gray strap around them. No bears and no words."},
+  "kettle-pile": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a green apron stands with both paws on its head beside a tall untidy heap of about ten broken green tea kettles, with loose lids and handles on the floor around it. The whole thing fits inside the picture with empty space around it. No words."}
+}

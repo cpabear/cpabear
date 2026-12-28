@@ -3,176 +3,331 @@ number: 6.6
 title: Intangible assets: // recognize, amortize, impair
 subtitle: Things you own but can't touch
 bear: idea
+voice: Rob
+spoken: shine
 links: Intangible Assets: the chapter, practice questions, and a simulation
 ---
 
-## Same spending, different asset (hook)
+## What an intangible asset is (hook)
 
 ```screen
-# Both companies spent $160,000 on a patent
-stack max=160000 On Bear Co.'s balance sheet
-- @b green 160000 $160,000
-stack max=160000 On Cub Co.'s balance sheet
-- @c green 10000 $10,000
-- @gone (hatch) 150000
-big @why Cub invented its patent. Bear bought one.
+# Valuable things that you __@ti1 cannot touch__
+cards h=250
+- @pt ![umbrella-patent] __@pt+0.3 A patent__ ;; Protects an invention
+- @tm ![paw-umbrella] __@tm+0.3 A trademark__ ;; Protects a name // or a symbol
+- @fr ![cafe] __@fr+0.3 A franchise__ ;; Lets you use // another brand
+--- @two
+# The accounting turns on __@ti2 two questions__
+buckets h=230
+- @q1 ![handshake] Was it bought, or built?
+  - @q1b Decides __@q1b+0.2* if it goes on // the balance sheet__
+- @q2 ![hourglass] Does its life have an end?
+  - @q2b Decides __@q2b+0.2* how it comes off__
+--- @dis
+# Disney has __@ti3 both kinds__
+logo disney
+table At October 3, 2026 | Before amortization | Amortized so far
+- @fin Characters, copyrights, // and trademarks | ((@fin2=black $9.7 billion)) | ((@am $4.5 billion))
+- @ind The ESPN, Pixar, and Marvel // names, and TV licenses | ((@ind2=black $1.8 billion)) | __@no=yellow* Nothing__
+small Rounded, from Disney's Form 10-K for fiscal 2026
 ```
 
-Bear Co. and Cub Co. each have a patent, and each of them spent $160,000 to get it. Now look at the balance sheets. [b] Bear shows its patent at $160,000. [c] Cub shows its patent at $10,000. [gone] The other $150,000 isn't there at all. And nobody made a mistake. So where did it go? [why] The difference is that Cub invented its patent, and Bear bought one. [title] In this video, you'll learn when an intangible asset goes on the books, how it comes off, and what happens when it loses value.
+An intangible asset is something valuable that a company owns but [ti1] can't touch. [pt] It could be a patent, which protects an invention, [tm] a trademark, which protects a name or a symbol, [fr] or a franchise, which lets you use another company's brand. [two] The accounting turns on [ti2] two questions. [q1] Was it bought, or built inside the company? That decides [q1b] if it goes on the balance sheet. [q2] And does its life have an end? That decides [q2b] how it comes off. [dis] Disney has [ti3] both kinds. [fin] In 2026, it had [fin2] $9.7 billion of characters, copyrights, and trademarks whose lives do have an end. So it amortizes them, [am] $4.5 billion so far. [ind] But the {ESPN|E S P N}, Pixar, and Marvel names, and its {TV|T V} licenses, are another [ind2] $1.8 billion with no end in sight. [no] Disney doesn't amortize those at all. [title] In this video, we'll see [source] what goes on the books, and [sort] what never does. Then we'll [life] amortize a patent, and [forever] meet an asset with no end. We'll [test fail] see what happens when each one loses value, and finish with [pay] a franchise and [crypto] crypto.
 
-## Buy it or build it (source)
+## Did you buy it, or build it? (source)
 
 ```screen
-# Buying makes an asset, and building mostly does not
-table | Bear bought it | Cub built it
-- @r1 Paid to the inventor | $150,000 |
-- @r2 Work in its own lab | | @r2b Expense
-- @r3 Legal fees to register it | @r3a 10,000 | $10,000
-- @tot (total) On the books | $160,000 | $10,000
-note @why Why the lab work is not an asset ;; It is hard to separate from the cost of running the business.
+# Two patents, and __@ti1 $160,000 spent on each__
+buckets h=230
+- @be ![umbrella-patent] Bear Co.
+  - @be2 __@be2+0.2* Buys__ its patent from an inventor
+- @cu ![umbrella-lab] Cub Co.
+  - @cu2 __@cu2+0.2* Invents__ its own
+--- @books
+# The same spending, but __@ti2 not the same asset__
+table | Bear Co. bought it | Cub Co. built it
+- @r1 Paid to the inventor | ((@r1b $150,000)) |
+- @r2 Work in its own lab | | @r2 __@r2b=yellow* Expense__
+- @r3 Legal fees to register it | @r3 10,000 | @r3 ((@r3b $10,000))
+- @tot (total) On the books | ((@t1 $160,000)) | ((@t2 $10,000))
+--- @why
+# Why is the lab work __@ti3 an expense__?
+[left 42]
+image umbrella-lab 4:3 w=540
+[right]
+list plain
+- @w1 Its cost is mixed up with // __@w2 the cost of running the business__
+- @w3 __@w3b* Buy it:__ an asset
+- @w4 __@w4b=yellow* Build it:__ an expense
+- @w5 Except __@w5b* the direct cost // of the legal right__
+--- @sue
+# Going to court __@ti4 over a patent__
+buckets h=210
+- @win ![shield] Bear Co. wins
+  - @win2 The legal costs __@win3* go into the patent__
+- @lose ![torn-contract] Bear Co. loses
+  - @lose2 The legal costs are __@lose3 an expense__
+  - @lose4 And __@lose5=yellow* the patent is written off__
 ```
 
-Start with Bear. [r1] It paid an inventor $150,000, in a real deal, so there's no doubt about the cost. [r3a] It also paid $10,000 of legal fees to register the patent. A cost to get the asset ready is part of the asset, so Bear records all of it. Now Cub. [r2] It spent its $150,000 in its own lab, on salaries and materials. [r2b] That's research and development, so it's an expense right away. [why] Why? When you build something like this inside a company, it's hard to separate its cost from the cost of just running the business. [r3] But the legal fees are different. They bought one thing that you can point to: the legal right. So Cub records those, [tot] and nothing else.
+[be] Bear Co. and Cub Co. both make umbrellas. [cu] Each one gets a patent on an umbrella that the wind can't break, and each one [ti1] spends $160,000. Bear [be2] buys its patent from an inventor. Cub [cu2] invents its own. [books] [r1] Bear pays the inventor [r1b] $150,000. That's a real price, so nobody has to guess. [r2] Cub's $150,000 goes to salaries and materials in its lab. That's research and development, so it's [r2b] an expense right away. [r3] Then both of them pay legal fees to register the patent. That's an asset, even for Cub, because [r3b] the $10,000 bought a legal right. [tot] So Bear shows [t1] $160,000, and Cub shows [t2] $10,000. [ti2] The spending was the same, and the asset isn't. [why] Why is the lab work [ti3] an expense? [w1] Because its cost is mixed up with [w2] the cost of running the business. Which part of a salary became the patent? Nobody can say. [w3] So [w3b] buy it, and it's an asset. [w4] [w4b] Build it, and it's an expense, [w5] except for [w5b] the direct cost of the legal right. [sue] Now say that somebody copies the umbrella, and Bear [ti4] goes to court. [win] If it wins, [win2] the legal costs [win3] go into the patent. [lose] If it loses, [lose2] they're [lose3] an expense, [lose4] and [lose5] the patent gets written off, too.
 
-## Sorting the costs (sort)
+## Costs that never become assets (sort)
 
 ```screen
-# The same idea sorts everything else
-table | Asset | Expense
-- @a1 A customer list | You buy it | @a2 You build it
-- @b1 A patent lawsuit | You win | @b2 You lose
-- @c1 A new office | | @c2 The cost to open it
-- @d1 Your own brand | | @d2 Always
+# A customer list: __@ti1 bought, or built__?
+buckets h=230
+- @cl1 ![customer-cards] Bear Co. buys a list
+  - @cl1b __@cl1c* An asset__
+- @cl2 ![phonecall] Bear Co. builds its own list
+  - @cl2b Ads and phone calls: __@cl2c=yellow* an expense__
+--- @mk
+# The names that __@ti2 Disney bought__, and one it made
+logo disney
+[left 40]
+image projector 1:1 w=460
+[right]
+big @mk1 Marvel and Pixar
+text @mk1b Bought, so they are __@mk1c* on the balance sheet__
+big @mk2 Mickey Mouse
+text @mk2b Created by Disney, so the name is __@mk2c=yellow* not there__
+--- @al
+# They may help for years, but they are __@al0=yellow expenses__
+cards h=250
+- @al1 ![opening] __@al1+0.3* Start-up costs__ ;; Such as opening // a new office
+- @al2 ![teacher] __@al2+0.2* Training__ ;; For the staff
+- @al3 ![film-crew] __@al3+0.2* Advertising__ ;; It builds a brand
+text @tax The tax law spreads part of the start-up costs. __@tax2 The books do not.__
+--- @ad
+# With ads, the question is __@ti3 when__
+timeline pad=0 0..10
+- @ad year green 0..6 Year 1
+- @ad year gray 6..10 Year 2
+- @ad1 1.4 w=360 November ;; __@ad1b Films an ad: $30,000__
+- @ad2 4 ^ w=400 December ;; It runs for the first time
+- @ad3 span green 4..6 TV: $20,000
+- @ad3 span gray 6..8 TV: $20,000
+- @ad4 6 w=400 __@ad4b December 31__ ;; Half of the TV time // is __@ad5* prepaid__
 ```
 
-Once you have that idea, you can sort almost anything. [a1] A customer list? If you buy it from somebody, it's an asset. [a2] If you build it yourself, with ads and phone calls, it's an expense. [b1] What about a lawsuit to defend your patent? If you win, the legal costs go into the patent, because they protected a right that still has value. [b2] If you lose, they're an expense, and you write off the patent too. [c1] The cost of opening a new office is a start-up cost. [c2] That's always an expense, even though it feels like it should last. [d1] And a brand that you built yourself? [d2] It could be the most valuable thing you have, and it still never goes on your books.
+Now take [ti1] a list of customers. [cl1] If Bear buys one from another company, [cl1b] it's [cl1c] an asset. [cl2] If it builds its own, one phone call at a time, [cl2b] that's [cl2c] an expense. [mk] A brand works the same way. [ti2] Disney bought [mk1] Marvel and Pixar, [mk1b] so those names are [mk1c] on its balance sheet. [mk2] It created Mickey Mouse itself, [mk2b] so by the same rule, what that name is worth is [mk2c] not there. [al] And some costs may help for years, but they're [al0] always expenses: [al1] start-up costs, such as opening a new office, [al2] training, [al3] and advertising. [tax] The tax law lets a company spread part of its start-up costs. [tax2] Its books can't. [ad] With ads, the only question is [ti3] when. [ad1] Say that Bear [ad1b] films one for $30,000. That's an expense as it's made, [ad2] or the first time the ad runs. [ad3] Bear also pays $40,000 for time on {TV|T V}, half in December and half in January. That's an expense when it runs. [ad4] So on [ad4b] December 31, the January half is still an asset, called [ad5] prepaid advertising.
 
-## How long will it last? (life)
+## How a patent comes off the books (life)
 
 ```screen
-# A patent runs out, so Bear amortizes it
+# Spread the cost over __@ti1 the shorter life__
 timeline 0..16 pad=60
 - @leg 0 Bought
-- @leg 16 Year 16
-- @use 8 Year 8
+- @leg 16 __@leg2 Year 16__ ;; The law stops protecting it
+- @use 8 __@use2* Year 8__ ;; The design is out of date
 - @use span green 0..8 Amortize it
-- @old span gray 8..16 Still legal, but out of date
-eq @e1 $160,000 | @e1 ÷ 8 years | @e2 **= $20,000 a year**
-journal Each year
-- @j1 Dr Amortization expense | 20,000
-- @j2 Cr Accumulated amortization (patent) | 20,000
---- @mark
-# A trademark may never run out
-[left 60]
-chart h=600 x=0..8 y=0..160000:40000 $ xt="0 Bought, 4 Year 4, 8 Year 8"
-- @pat line green 0,160000 8,0 at=1.9,140000 ;; Patent
-- @tm line gray 0,80000 8,80000 at=5.6,92000 ;; Trademark
+- @leg span gray 8..16 Still protected
+eq @e1 $160,000 ÷ 8 years | @e2 = ((@e2+0.1 **$20,000 a year**))
+--- @ent
+# Each year, __@ti2 a part of the patent is used up__
+journal December 31, Year 1
+- @j1 Dr __@j1b Amortization expense__ | 20,000
+- @j2 Cr __@j2b Accumulated amortization__ (patent) | 20,000
+--- @bs
+# On the balance sheet, __@ti4 one year later__
+statement Bear Co. ;; Balance sheet | Year 1
+- @b1 Patent | $160,000
+- @b1 Accumulated amortization | (20,000)
+- @b2 (total) Patent, net | __@b2+0.2 $140,000__
+text @cr Some companies credit __@cr2* the patent itself__. The net is the same.
+--- @res
+# The residual value is __@ti3 usually zero__
+[left 38]
+image contract 1:1 w=450
+[right]
+table Worth $40,000 after 8 years? | Each year
+- @g1 Bear Co. __@g2=yellow* thinks so__ | @g3 ((@g3b=black $20,000))
+- @c1 A buyer __@c2* has signed__ | @c3 ((@c3b $15,000))
+text @mkt Or there is __@mkt2 a market__ for such patents
+```
+
+So how does Bear's patent come off the books? [leg] The law protects it for [leg2] 16 more years. [use] But Bear thinks that in [use2] 8 years, the design will be out of date. Use [ti1] the shorter life, because after that, the patent won't bring in any money. [e1] $160,000 over 8 years [e2] is $20,000 a year. [ent] [j1] Debit [j1b] amortization expense, because [ti2] a part of the patent is used up, [j2] and credit [j2b] accumulated amortization. [bs] So [ti4] after one year, [b1] the $160,000 is still there, less $20,000, [b2] and the patent is at $140,000. [cr] Some companies credit [cr2] the patent itself instead. [res] Why spread the whole cost? Because the residual value is [ti3] usually zero. [g1] Say that Bear [g2] thinks it can sell the patent for $40,000 after 8 years. Its own guess doesn't count, [g3] so it's still [g3b] $20,000 a year. [c1] But if another company has [c2] signed a contract to buy it for $40,000, [c3] Bear spreads only $120,000. That's [c3b] $15,000 a year. [mkt] A price from [mkt2] a market counts, too, if the market should still be there by then.
+
+## Intangibles with no end (forever)
+
+```screen
+# A trademark can __@ti1 last for as long as you use it__
+[left 40]
+image paw-umbrella 1:1 w=480
+[right]
+list plain
+- @own Bear Co. bought it for __@own1 $80,000__
+- @ren It can be renewed __@ren2 again and again__, // for very little money
+- @ind That is __@ind2* an indefinite life__
+--- @line
+# With no end, there is __@ti2 nothing to spread__
+chart h=560 x=0..8 y=0..160000:40000 $ xt="0 Bought, 4 Year 4, 8 Year 8"
+- @pat line green 0,160000 8,0 at=1.9,146000 to=1.2 ;; Patent
+- @flat line dark 0,80000 8,80000 at=6.2,106000 ;; Trademark
 - @same dot dark 4,80000
+- @same2! ring 4,80000 w=54 h=54
+--- @chk
+# No amortization does not mean __@ti3=yellow no work__
+[left 40]
+image calendar 1:1 w=460
 [right]
-text @tm2 **No limit in sight** // It can be renewed again and again, for very little.
-text @no **Nothing to spread** // With no end, there is no amortization.
+list plain
+- @c1 Test it for impairment // __@c1b* at least once a year__
+- @c2 Ask again if it __@c2b still has no end__
+- @c3 If it now has one, test it, // and __@c4* then amortize it__
+--- @gw
+# Goodwill is __@ti4 not amortized__, either
+stack max=500000 Bear Co. buys a whole business for __@g1 $500,000__
+- @g2 gray 400000 __@g2b $400,000__ ;; What it can identify, at fair value
+- @g3 green 100000 __@g3b $100,000__ ;; Goodwill
+list plain
+- @g4 Tested __@g4b* at least once a year__
+- @g5 A private company may amortize it, // over __@g6* 10 years or less__
 ```
 
-Now, how does it come off the books? That depends on how long it lasts. [leg] Bear's patent has 16 years of legal life left. [use] But Bear thinks that the technology will be out of date in eight. So use the shorter one, eight years, [old] because after that, the patent doesn't bring in any money. [e1] $160,000 over eight years [e2] is $20,000 a year. There's usually no residual value, so you spread the whole cost. [j1] Debit amortization expense, [j2] and credit accumulated amortization. [mark] Bear also bought a trademark, for $80,000. [tm2] It can renew it over and over, for very little, so nothing limits how long it'll last. We call that an indefinite life. [tm] And its line is flat. [no] There's no end date, so there's nothing to spread the cost over. [pat] The patent goes down every year, [same] and after four years, both of them are on the books at $80,000.
+Bear also bought a trademark, [own] the paw on its umbrellas, for [own1] $80,000. [ren] It can be renewed [ren2] again and again, so it lasts [ti1] for as long as Bear uses it. [ind] That's called [ind2] an indefinite life. [line] [pat] The patent goes down every year. [flat] The trademark stays flat, because with no end, there's [ti2] nothing to spread it over. [same] After four years, both of them are at [same2] $80,000. [chk] But that doesn't mean there's [ti3] no work. [c1] Bear tests the trademark [c1b] at least once a year. [c2] It also asks if the life [c2b] still has no end. [c3] If Bear now plans to stop using the paw in five years, it tests it, and [c4] then amortizes it over those five years. [gw] Goodwill [ti4] isn't amortized, either. It only comes from buying [g1] a whole business. [g2] First, record everything that you can [g2b] identify, at fair value. [g3] The rest of the price is [g3b] goodwill. [g4] It's tested [g4b] at least once a year, too. [g5] But a private company may choose to amortize it, over [g6] 10 years or less.
 
-## Same drop, two answers (test)
+## When both lose value (test)
 
 ```screen
-# Step one: does the cash cover the carrying amount?
-[left 62]
-chart h=600 x=0..12 y=0..120000:40000 $ xt="0 Now, 4 Four years, 12 Twelve years"
-- @bk hline gray 80000 On the books
-- @p1 line green 0,0 4,90000
-- @p2 dot green 4,90000 at=2.2,104000 ;; Patent
-- @t1 line dark 0,0 12,120000 at=8.4,64000 ;; Trademark
+# Then somebody makes __@ti1 a better umbrella__
+[left 40]
+image better-umbrella 1:1 w=480
 [right]
-text @p2 **Patent** // $90,000 covers $80,000, so there is no loss.
-text @skip **Trademark** // It never stops, so it nearly always passes. Skip this step.
---- @fv
-# Now both are worth only $70,000
 table End of Year 4 | Patent | Trademark
-- @fv On the books | $80,000 | $80,000
-- @fv1 Fair value | 70,000 | 70,000
-- @l1 (total) Impairment loss | $0 | @l2! $10,000
-note @still The trademark is still not amortized ;; A loss does not give it an end date.
-text @endd If something else does, test it, and then amortize it.
+- @bk On the books | ((@bk1=black $80,000)) | $80,000
+- @fv Fair value now | ((@fv1 $70,000)) | $70,000
+--- @s1
+# Step 1: does __@ti2 the cash__ cover what is on the books?
+chart h=560 x=0..12 y=0..120000:40000 $ xt="0 Now, 4 Four years, 8 Eight years, 12 Twelve years"
+- @s1b hline gray 80000 On the books
+- @p1 line green 0,0 4,90000
+- @p2 dot green 4,90000 at=2.3,107000 ;; Patent: $90,000
+- @t1 line dark 0,0 12,120000 at=9.6,68000 ;; Trademark
+- @t2! ring 8,80000 w=50 h=50
+- @p2b! ring 4,90000 w=50 h=50
+--- @out
+# __@ti3 The same drop__, and two answers
+buckets
+- @r1 The patent has an end
+  - @r1b $90,000 of cash // covers $80,000
+  - @r1c __@r1d* No loss__
+- @r2 The trademark has no end
+  - @r2b __@r2c* Skip step 1.__ Use fair value
+  - @r2d $80,000 - $70,000 // = a loss of __@r2e* $10,000__
+text @still The trademark is __@still2=yellow* still not amortized__
 ```
 
-That's when a competitor shows up, and both of them lose value. For the patent, you run the same test that you use for a machine. Step one, can Bear get its money back? [bk] It has to cover $80,000. [p1] Bear expects cash from the patent for four more years, [p2] and it adds up to $90,000, undiscounted. That covers it, so stop there. No loss. Now try that on the trademark. [t1] Its cash has no end. It might come in slowly, but if you wait long enough, it nearly always gets over the line. [skip] So the test would tell you nothing, and you skip it. For the trademark, you go straight to fair value. [fv] Both are on the books at $80,000, [fv1] and both are worth $70,000 today. [l1] The patent already passed, so its loss is zero. [l2] The trademark takes a loss of $10,000. [still] After that, it's on the books at $70,000, and it still isn't amortized. A loss doesn't give it an end date. [endd] If something else does, you test it one more time, and then you amortize it over the years it has left.
+At the end of Year 4, another company brings out [ti1] a better umbrella, and both of Bear's assets lose value. [bk] Both are on the books at [bk1] $80,000, [fv] and both are worth only [fv1] $70,000. [s1] The patent has an end, so it gets the same two-step test as a machine. Step one asks if [ti2] the cash that it'll bring in [s1b] covers the $80,000. [p1] Bear expects cash for four more years, [p2] and it adds up to [p2b] $90,000, with no discounting. That's enough. [t1] But the trademark's cash never stops, [t2] so sooner or later, it nearly always gets past the line, and step one can't tell you anything. [out] So [ti3] the same drop gets two answers. [r1] For the patent, [r1b] the cash covers it, [r1c] so there's [r1d] no loss, even though it's worth less. [r2] For the trademark, [r2b] you [r2c] skip step one, and go straight to fair value. [r2d] The loss is [r2e] $10,000. [still] And after that, it's [still2] still not amortized. A loss doesn't give it an end.
 
-## When the patent fails (fail)
+## When the patent fails the test (fail)
 
 ```screen
-# With worse news, the patent fails step one
-[left 54]
-chart h=600 x=0..8 y=0..160000:40000 $ xt="0 Bought, 4 Year 4, 8 Year 8"
-- @old line gray 0,160000 4,80000
-- @drop line dark 4,80000 4,48000
-- @new line green 4,48000 8,0 at=4.9,52000 ;; $12,000 a year
+# Now the cash is __@ti1=yellow not enough__
+columns h=430 $
+- @w0 gray On the books | 80,000
+- @w1 dark The cash that // it will bring in | ((@w1b=black 60,000))
+- @w2 green Fair value | ((@w2b 48,000))
+eq @w3 $80,000 - $48,000 | @w3b = ((@w3b+0.1 **a loss of $32,000**))
+--- @j0
+# The loss goes __@ti2 to net income__
+journal December 31, Year 4
+- @j1 Dr __@j1b Impairment loss__ | 32,000
+- @j2 Cr __@j2b Accumulated amortization__ (patent) | 32,000
+text @tr Cash decides __@tr1* if there is a loss__. Fair value decides __@tr2* how big it is__.
+--- @new
+# After the loss, __@ti3 $48,000 is the new cost__
+chart h=520 x=0..8 y=0..160000:40000 $ xt="0 Bought, 4 Year 4, 8 Year 8"
+- @new line gray 0,160000 4,80000
+- @new line dark 4,80000 4,48000
+- @n1 line green 4,48000 8,0 at=6.2,62000 ;; $12,000 a year
+- @up! note 5.5,120000 ;; Never written back up
+```
+
+Now change one fact. [w0] The patent is on the books at $80,000, [w1] but Bear expects only [w1b] $60,000 of cash. That's [ti1] not enough, so it fails step one. [w2] Step two uses fair value, [w2b] $48,000. [w3] So the loss is [w3b] $32,000. [j0] [j1] Debit [j1b] an impairment loss, which goes [ti2] to net income, [j2] and credit [j2b] accumulated amortization. [tr] Don't use the $60,000 for the loss. The cash only decides [tr1] if there is a loss. Fair value decides [tr2] how big it is. [new] After that, [ti3] $48,000 is the new cost. [n1] With four years left, that's $12,000 a year. [up] And if the patent recovers later, it's never written back up.
+
+## A franchise paid for over time (pay)
+
+```screen
+# A franchise, __@ti1 paid for over four years__
+[left 38]
+image cafe 1:1 w=460
 [right]
-table Patent | Year 4
-- @b1 On the books | $80,000
-- @b2 Cash it will bring in | 60,000
-- @b3 Fair value | 48,000
-- @loss (total) Impairment loss | $32,000
-text @up It never goes back up.
+big @fr Koala Inc. gets a cafe chain's name // __@fr2 for 20 years__
+list plain
+- @fee1 $10,000 __@fee1b today__
+- @fee2 $10,000 at the end of // __@fee2b each of the next 4 years__
+- @fee3 __@fee3b $50,000__ in all
+--- @pv
+# The asset is __@ti2 what the payments are worth today__
+stack max=50000 The $50,000 fee, at 8%
+- @p1 dark 10000 $10,000 ;; Paid today
+- @p2 green 33121 __@p2b $33,121__ ;; The next four payments, today
+- @p3 (hatch) 6879 __@p3b $6,879__ ;; Interest
+eq @s1 $10,000 + $33,121 | @s2 = ((@s2+0.1 **$43,121**))
+list plain
+- @a1 $43,121: amortized __@a1b* over 20 years__
+- @a2 $6,879: interest expense __@a2b* over 4 years__
 ```
 
-What if the news had been worse? [old] The patent's still at $80,000. [b1] But now, [b2] Bear expects only $60,000 of cash from it. That doesn't cover $80,000, so it fails step one. How big is the loss? [b3] For that, use the fair value, $48,000. [loss] The loss is $32,000. [drop] The line drops, and $48,000 is the new starting point. [new] With four years left, that's $12,000 a year from now on. [up] And if the patent recovers later, Bear can't write it back up.
+Some intangibles are [ti1] paid for over several years. [fr] Koala Inc. buys a franchise, the right to use a cafe chain's name, [fr2] for 20 years. [fee1] It pays $10,000 [fee1b] today, [fee2] and $10,000 at the end of [fee2b] each of the next four years. [fee3] That's [fee3b] $50,000. [pv] But the asset isn't $50,000. It's [ti2] what those payments are worth today. [p1] The first one is worth $10,000. [p2] At 8%, the other four are worth [p2b] $33,121. [s1] Together, [s2] that's $43,121, [a1] and Koala amortizes it [a1b] over the 20 years. [p3] The other [p3b] $6,879 is interest, [a2] an expense [a2b] over the four years of payments.
 
-## Goodwill (goodwill)
+## Crypto assets (crypto)
 
 ```screen
-# Goodwill is the part you cannot point to
-stack max=500000 Bear buys a whole business for $500,000
-- @net gray 260000 $260,000 ;; Other net assets
-- @br dark 140000 $140,000 ;; Patents and brand
-- @gw green 100000 $100,000 ;; Goodwill
-[left 50]
-cap @pub Like the trademark
-list tight
-- @pub No amortization
-- @pub2 Tested at least once a year
-- @pub3 Never written back up
+# Crypto has __@ti1 rules of its own__
+[left 38]
+image digital-coin 1:1 w=440
 [right]
-cap @priv Private companies
+big @b1 A crypto asset, such as bitcoin
+list plain
+- @b2 Not cash, and __@b2b nothing to touch__: // __@b3* an intangible asset__
+- @ru It is at __@ru1* fair value__ if it passes // six conditions
+- @ru2 Changes go to __@ru3* net income__
+--- @str
+# Strategy's bitcoin, __@ti2 one day apart__
+columns h=300 $
+- @s1 gray December 31, 2024 | ((@s1b=black 23.9))
+- @s2 green January 1, 2025 | ((@s2b 41.8))
 list tight
-- @priv They can choose to amortize
-- @priv2 Straight-line, 10 years or less
+- @s4 The jump to fair value went __@s4b to equity__
+- @s3 In 2025, a loss of __@s3b* $5.4 billion__ went through net income
+small In billions, rounded, from Strategy's Form 10-K for 2025
+--- @own
+# A gain, __@ti3 before anything is sold__
+eq @o1 5 bitcoin × ($35,000 - $30,000) | @o1b = ((@o1b+0.1 **$25,000**))
+journal December 31
+- @o2 Dr __@o2b Crypto assets__ | 25,000
+- @o3 Cr __@o3b Unrealized gain on crypto assets__ | 25,000
+--- @nft
+# Not every __@ti4=yellow digital asset__ passes
+[left 38]
+image digital-art 1:1 w=440
+[right]
+big @n0 A digital picture, called an NFT
+list plain
+- @n1 One of the six: any unit can be // __@n1b swapped for any other__
+- @n2 There is __@n2b=yellow only one of this__
+- @n3 So it stays at __@n3b* cost, less impairment__
 ```
 
-One intangible only shows up when you buy a whole business. Say that Bear pays $500,000. [net] First, it records everything that it can identify, at fair value. [br] That includes the patents, and even the brand that the other company built itself, because now somebody has paid for it. That comes to $400,000. [gw] The $100,000 that's left is goodwill. After that, [pub] it works like the trademark. There's no amortization, [pub2] a test at least once a year, [pub3] and no going back up. [priv] A private company has another choice. It can amortize its goodwill, [priv2] straight-line, over ten years or less.
+One kind of intangible has [ti1] rules of its own. [b1] A crypto asset, such as bitcoin, [b2] isn't cash, and there's [b2b] nothing to touch. So it's [b3] an intangible asset. [ru] But if it passes six conditions, it's reported at [ru1] fair value, [ru2] and the changes go to [ru3] net income. [str] A company called Strategy shows how much that matters. [s1] On December 31, 2024, its bitcoin was on the books at [s1b] $23.9 billion, under the old rule: cost, less impairment. [s2] [ti2] The next day, at fair value, the same bitcoin was at [s2b] $41.8 billion. [s4] That jump went [s4b] to equity. [s3] But in 2025, when the price fell, a loss of [s3b] $5.4 billion went through net income. [own] [o1] Now say that Bear buys 5 bitcoin at $30,000 each, and at year-end, one is worth $35,000. [o1b] That's a gain of $25,000. [o2] Debit [o2b] crypto assets, [o3] and credit [o3b] an unrealized gain, [ti3] before anything is sold. [nft] But [ti4] not every digital asset passes. [n1] One of the six conditions is that any unit can be [n1b] swapped for any other. [n0] A digital picture called an {NFT|N F T} [n2] is [n2b] the only one of its kind. [n3] So it stays at [n3b] cost, less impairment.
 
-## The two columns (recap)
+## The whole thing on one screen (recap)
 
 ```screen
-# Ask how long it lasts, and the rest follows
-table | Finite, like a patent | Indefinite, like a trademark
-- @a Amortize it? | @a1 Yes, over the shorter life | @a2 No
-- @t When to test | @t1 When something goes wrong | @t2 At least once a year
-- @s The test | @s1 Cash first, then fair value | @s2 Fair value only
-- @r Write it back up? | @r No | @r No
+# Bought or built, and with an end or without
+recap
+- @r1 :shopping-cart: Bought | __@r1b* An asset__, with the legal fees
+- @r2 :flask-conical: Built inside the company | __@r2b=yellow* An expense__, but not the legal fees
+- @r3 :hourglass: Its life has an end | Amortize over the __@r3b* shorter life__
+- @r4 :infinity: Its life has no end | __@r4b* Test it__ at least once a year
+- @r5 :trending-down: It loses value | With an end, __@r5b* cash first__. // With no end, __@r5c* fair value only__
+- @r6 :bitcoin: Crypto | __@r6b* Fair value__, in net income
 ```
 
-So here are the two columns. Ask how long it lasts, and the rest follows. [a] Do you amortize it? [a1] A patent, yes, over its legal life or its useful life, whichever is shorter. [a2] A trademark with no end, no. [t] When do you test it? [t1] The patent, when something goes wrong. [t2] The trademark, at least once a year, because no amortization is bringing it down. [s] And what's the test? [s1] For the patent, look at the cash first, and then the fair value. [s2] For the trademark, only the fair value. [r] And neither one ever goes back up.
-
-## Your turn (question)
-
-Now try one from the book. Panda Industries has four costs, and all of them could help it for years. But only one is an intangible asset. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Panda: only the legal fees
-answers
-- @x1 Salaries of engineers... ;; Research and development, so it is an expense
-- @x2 Costs of a campaign... ;; A customer list that Panda builds is never an asset
-- @ok Legal and filing fees... ;; They buy a legal right
-- @x3 Costs of opening... ;; Start-up costs are an expense
-```
-
-Look for the cost that buys a right you can point to. [ok] That's the legal and filing fees. Panda developed the process itself, so the work behind it is an expense, but the cost of getting the patent is an asset. Now the others. [x1] The engineers' salaries are research and development. They're an expense, even if the product turns out to be a hit. [x2] The campaign builds a customer list. If Panda had bought that list from another company, it would be an asset. It's building its own, so it's an expense. [x3] And opening a sales office is a start-up cost. On the tax return, you can amortize part of it. In the financial statements, it's an expense right away.
+Here it is on one screen. [r1] If you buy it, it's [r1b] an asset, with the legal fees. [r2] If you build it, it's [r2b] an expense, apart from the legal fees. [r3] If its life has an end, amortize it over [r3b] the shorter life. [r4] If it doesn't, [r4b] test it at least once a year. [r5] When it loses value, an asset with an end gets [r5b] the cash test first, and one with no end goes [r5c] straight to fair value. [r6] And crypto that passes the conditions is at [r6b] fair value.
 
 ## Where to go next (outro)
 
-That's how intangibles go on the books, and how they come off. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about patents and software. [next] In the next video, we'll do the software. Some of what you pay for it is an asset, and some isn't, and when it runs in the cloud, there's a twist. [date] See you there.
+So the next time you see a famous name, ask if the company bought it or built it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about patents and software. [next] In the next video, we'll look at software: which costs are assets when you buy it, and which ones when you rent it. [date] See you there.

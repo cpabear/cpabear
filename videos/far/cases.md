@@ -390,7 +390,7 @@ Parmalat was left out: AUD 8.4 tells that story, and it was not checked again he
 - Or credit cards alone, which viewers know better, and which are printed in one column: 5,683 + 5,517 - 1,313 + 5,063 = 14,950. In billions: 5.7 + 5.5 - 1.3 + 5.1 = 15.0.
 - Quote, exact: "a net $4.3 billion addition as a result of the adoption of CECL"
 - For the slide's source line: JPMorgan Chase's Form 10-Q for the first quarter of 2020
-- Careful: These are loans, not accounts receivable, and the bank says "provision" where the chapter may say "credit loss expense". The income statement's provision is $8,285 million, because it also covers securities: use 8.3 for both. The $4.3 billion on January 1 went to retained earnings, not to expense, since it was the change to a new standard. The forecast had U.S. GDP falling by about 25 percent in the second quarter: that is what the bank expected in early April, not what happened.
+- Careful: These are loans, not accounts receivable, and the bank says "provision" where the chapter may say "credit loss expense". The income statement's provision is $8,285 million, because it also covers securities: use 8.3 for both. The $4.3 billion on January 1 was not an expense, since it was the change to a new standard. Say only that: the 10-Q says that retained earnings fell by $2.7 billion, because of taxes and of loans bought with credit problems. The forecast had U.S. GDP falling by about 25 percent in the second quarter: that is what the bank expected in early April, not what happened.
 - Source: https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/1q20-10-q.pdf (opened, yes)
 
 ## 3.4 Notes receivable, and discounting one at a bank

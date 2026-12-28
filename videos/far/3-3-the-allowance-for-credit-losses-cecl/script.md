@@ -25,7 +25,7 @@ list plain
 logo jpmorgan-chase
 bridge h=310 $
 - @j1 (start) January 1, // 2020 | 14.3
-- @j2 CECL, the // new rule | +4.3
+- @j2 CECL, the // new rule | ((@j2b +4.3))
 - @j3 Written // off, net | -1.5
 - @j5 Provision, // an expense | +8.3
 - @j6 (total) March 31, // 2020 | 25.4
@@ -42,7 +42,7 @@ list plain
 - @j9 It had written off __@j9b only $1.5 billion__
 ```
 
-When a company sells on credit, some of its customers [h1] will never pay. [h2] The allowance for credit losses is the company's estimate of [h3] the money that it [h3b] doesn't expect to get. [h4] It's subtracted from the receivables, [h5] so the balance sheet shows only [h5b] what should really come in. [jp] Look at JPMorgan Chase, in the first three months of 2020. Its allowance started at [j1] $14.3 billion. [j2] A new rule added $4.3 billion on the first day. That's CECL, for [j2a] current expected credit losses, the rule in this video. That part wasn't an expense. It changed [j2c] retained earnings instead. [j3] The bank wrote off only $1.5 billion of loans. [j5] But it recorded [j5b] $8.3 billion of expense, [j6] and the allowance ended at $25.4 billion. [j7] Why so much? It was looking [j7b] ahead. The pandemic had just started, and the bank's forecast had the economy shrinking fast. [j8] So most of that expense was for losses that it [j8b] expected. [j9] It had only written off [j9b] $1.5 billion so far. [title] In this video, we'll see [early] why the loss comes first, [aging apart] how to estimate it, and [off] what happens when a customer fails. Then we'll find [exp debit back] the expense, and look at [other] customers who paid too much.
+When a company sells on credit, some of its customers [h1] will never pay. [h2] The allowance for credit losses is the company's estimate of [h3] the money that it [h3b] doesn't expect to get. [h4] It's subtracted from the receivables, [h5] so the balance sheet shows only [h5b] what should really come in. [jp] Look at JPMorgan Chase, in the first three months of 2020. Its allowance started at [j1] $14.3 billion. [j2] A new rule added $4.3 billion on the first day. That's CECL, for [j2a] current expected credit losses, the rule in this video. That [j2b] $4.3 billion wasn't an expense. Starting the rule changed [j2c] retained earnings instead. [j3] The bank wrote off only $1.5 billion of loans. [j5] But it recorded [j5b] $8.3 billion of expense, [j6] and the allowance ended at $25.4 billion. [j7] Why so much? It was looking [j7b] ahead. The pandemic had just started, and the bank's forecast had the economy shrinking fast. [j8] So most of that expense was for losses that it [j8b] expected. [j9] It had only written off [j9b] $1.5 billion so far. [title] In this video, we'll see [early] why the loss comes first, [aging apart] how to estimate it, and [off] what happens when a customer fails. Then we'll find [exp debit back] the expense, and look at [other] customers who paid too much.
 
 ## Why the loss comes first (early)
 
