@@ -26,7 +26,7 @@ list plain
 - @w4 That was __@w4+0.2 about a quarter__ of its assets
 - @w5 Two banks said that __@w5b documents // showing its money were false__
 - @w6 Cash on the books is only __@w7* a claim__
-small Wirecard's statement of June 22, 2020, as reported by Reuters
+small Wirecard and the two banks, as reported by Reuters, June 22, 2020
 ```
 
 A bank reconciliation takes [h1] two records of the same cash, and compares them. One is [h1b] the company's own books. The other is [h1c] the bank's record. [h2] They almost never agree, and that's normal. The job is to [h3] explain every difference, until you know how much cash there really is. [wc] Here's why it matters. In June 2020, the German payments company Wirecard said that [w2] 1.9 billion euros, in trust accounts at banks, [w3] most likely didn't exist. [w4] That was about a quarter of its assets. [w5] And two banks in the Philippines said that [w5b] documents showing its money with them were false. [w6] So the cash on a company's books is only [w7] a claim. The bank's own record is what proves it. [title] In this video, we'll see [two] why the two records differ, how to correct [bank] the bank's side and [book error] the company's side, and [entry] what to put in the books. Then we'll look at [find old trans] the harder cases, and [proof] what to do when it won't balance.
@@ -73,7 +73,7 @@ svg h=430
 [left 38]
 image dropoff 1:1 w=500
 [right]
-big @b1b $9,000, dropped off that evening
+big @b1b $9,000, dropped off December 31
 list plain
 - @b1c The bank added it __@b1d on January 2__
 - @d1 It is __@d1+0.2* a deposit in transit__
@@ -202,7 +202,6 @@ tacct Cash
 - @af3 left Entry | 1,370
 - @af4 left (total) After | ((@af4+0.4 50,000))
 [right]
-image chocolate-shop 1:1 w=400
 text @ni Net income is up __@ni2 only $50__: // the interest, __@ni3 less the fee__
 text @ni4 The rest __@ni5 just moved__
 ```
@@ -260,9 +259,9 @@ image stale-check 1:1 w=480
 big @st1 An $800 check, 14 months old
 list plain
 - @st2 After six months, the bank // __@st3 does not have to pay it__
-- @st4 So Panda Industries __@st5 cancels it__
+- @st4 So Panda Industries __@st5* voids it__
 --- @vd
-# Canceling the check is __@ti3=yellow not income__
+# Voiding the check is __@ti3=yellow not income__
 journal
 - @v1 Dr __@v1+0.2 Cash__ | 800
 - @v2 Cr __@v2+0.2 Accounts payable__ | 800
@@ -270,7 +269,7 @@ text @v3 Panda Industries __@v4* still owes the supplier__
 text @v5 State law may send the money __@v6 to the state__
 ```
 
-Two kinds of checks need care. The first is a certified check. That's one that [o1] the bank has [o2] guaranteed. [o3] It takes the money out of the account [o4] right away, before the check even goes out. So a certified check is [ti1] never outstanding. [o5] If you put it on that list, you'd [o6] subtract it twice. [st] The second is a stale check, one that [ti2] nobody ever cashed. [st1] Say that Panda mailed a supplier $800, and 14 months later, the check's still on the list. [st2] Once a check is more than six months old, the bank [st3] doesn't have to pay it. [st4] So Panda [st5] cancels it. [vd] [v1] Debit cash, because the money never left. [v2] And credit accounts payable. It's [ti3] not income, because [v3] Panda [v4] still owes the supplier. [v5] And if the supplier never turns up, state law may say that the money has to go [v6] to the state.
+Two kinds of checks need care. The first is a certified check. That's one that [o1] the bank has [o2] guaranteed. [o3] It takes the money out of the account [o4] right away, before the check even goes out. So a certified check is [ti1] never outstanding. [o5] If you put it on that list, you'd [o6] subtract it twice. [st] The second is a stale check, one that [ti2] nobody ever cashed. [st1] Say that Panda mailed a supplier $800, and 14 months later, the check's still on the list. [st2] Once a check is more than six months old, the bank [st3] doesn't have to pay it. [st4] So Panda [st5] voids it, which means that the check no longer counts. [vd] [v1] Debit cash, because the money never left. [v2] And credit accounts payable. It's [ti3] not income, because [v3] Panda [v4] still owes the supplier. [v5] And if the supplier never turns up, state law may say that the money has to go [v6] to the state.
 
 ## Cash between two accounts (trans)
 
@@ -280,8 +279,8 @@ timeline pad=0 0..8
 - @t1 1 w=400 December 30 ;; Panda Industries // records both sides
 - @t2 4.6 w=330 January 2 ;; The payroll bank // adds it
 - @t3 7 w=330 January 3 ;; The main bank // takes it out
-- @t1 year gray 0..3 December
-- @t1 year gray 3..8 January
+- @t1 year gray 0..3 Year 1
+- @t1 year gray 3..8 Year 2
 text @t4 On December 31, __@t5 neither bank__ has moved it yet
 --- @ip
 # One transfer shows up in __@ip0 two reconciliations__
@@ -299,7 +298,7 @@ table Recorded in December | Main account | Payroll account | Total cash
 - @sd5 Only the payment | -$15,000 | 0 | @sd6 __@sd6+0.2=yellow $15,000 too low__
 ```
 
-Panda also has a second bank account, just for payroll. [t1] On December 30, it moves $15,000 there [ti1] from its main account. [t2] The payroll bank adds the money on January 2. [t3] The main bank takes it out on January 3. [t4] So on December 31, [t5] neither bank has moved it yet. [ip] When Panda [ip0] reconciles the main account, [ip1] the $15,000 is [ip2] an outstanding check. [ip3] When it reconciles payroll, it's [ip4] a deposit in transit. [sd] What matters is that Panda records [ti2] both sides on the same day. [sd1] One account goes down, the other goes up, and [sd2] total cash doesn't change. [sd3] But say Panda records the deposit in December, and the payment in January. Then the main account [sd3b] still has the $15,000 at year-end, and so does payroll. [sd4] Cash is $15,000 too high. [sd5] Record only the payment in December, and [sd6] it's too low.
+Panda also has a second bank account, just for payroll. [t1] On December 30, it writes a $15,000 check from its main account [ti1] to payroll. [t2] The payroll bank adds the money on January 2. [t3] The main bank takes it out on January 3. [t4] So on December 31, [t5] neither bank has moved it yet. [ip] When Panda [ip0] reconciles the main account, [ip1] the $15,000 is [ip2] an outstanding check. [ip3] When it reconciles payroll, it's [ip4] a deposit in transit. [sd] What matters is that Panda records [ti2] both sides on the same day. [sd1] One account goes down, the other goes up, and [sd2] total cash doesn't change. [sd3] But say Panda records the deposit in December, and the payment in January. Then the main account [sd3b] still has the $15,000 at year-end, and so does payroll. [sd4] Cash is $15,000 too high. [sd5] Record only the payment in December, and [sd6] it's too low.
 
 ## When it will not balance (proof)
 

@@ -79,10 +79,12 @@ list plain
 - @i3 On that day, all of it is __@i3b* an asset__: // prepaid insurance
 --- @tim
 # By December 31, __@ti2 four months are used__
-timeline -0.4..12
-- @t0 0 w=260 September 1 ;; Year 1
+timeline -1.2..13.2 pad=0
+- @t0 year gray -1.2..4 Year 1
+- @t2 year gray 4..13.2 Year 2
+- @t0 0 w=260 September 1 ;; It starts
 - @t1 4 w=300 December 31 ;; Year-end
-- @t2 12 w=260 August 31 ;; Year 2
+- @t2 12 w=260 August 31 ;; It ends
 - @u1 span green 0..4 $4,000 used
 - @u2 span gray 4..12 $8,000 left
 eq @u0 4 months | @u0b × $1,000 a month | @u1 = **$4,000**
@@ -150,10 +152,12 @@ journal December 31, Year 1
 - @k2 Cr __@k2b Rental revenue__ | ((@k2c 2,500))
 --- @int
 # Interest grows __@ti4 every day__
-timeline -0.4..12
-- @t0 0 w=300 October 1, Year 1 ;; The loan starts
+timeline -1.2..13.2 pad=0
+- @t0 year gray -1.2..3 Year 1
+- @t2 year gray 3..13.2 Year 2
+- @t0 0 w=260 October 1 ;; The loan starts
 - @t1 3 w=300 December 31 ;; Year-end
-- @t2 12 w=300 September 30, Year 2 ;; Due
+- @t2 12 w=260 September 30 ;; It is due
 - @g1 span green 0..3 Three months
 eq @x1 $40,000 | @x2 × 9% a year | @x3 × 3/12 | @x4 = **$900**
 --- @jin

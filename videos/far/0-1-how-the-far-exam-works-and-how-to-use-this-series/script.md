@@ -20,7 +20,7 @@ list plain
 - @evr __@evw Everybody__ who wants a // CPA license has to pass it
 - @job Can you __@j1 prepare__ the statements?
 - @chk Can you __@j2 check__ them?
-- @fix And can you __@j3* fix them__ when they are wrong?
+- @fix And can you __@j3* fix them__ // when they are wrong?
 --- @rat
 # In 2025, __@ti2 42% of FAR exams__ were passed
 columns h=220
@@ -90,7 +90,7 @@ cards h=280
 - @wg ![drugstore] {walgreens} ;; __@wg2 $24 billion__ on the balance sheet, // __@wg3 in one day__
 ```
 
-The rules are easier to remember with [ti1] companies you know. [pb] In 2025, a Powerball ticket won [pb1] $1.8 billion, but the money comes over 29 years. So [pb2] what's it worth today? [bh] In 2022, Berkshire Hathaway lost [bh1] about $23 billion, because its investments went down. Does a company [bh2] have to sell a stock to have a loss on it? [two] [sb] People put money on Starbucks cards, and some of it [sb2] never gets spent. When does Starbucks get to count it? [wg] And in 2019, Walgreens put [wg2] $24 billion that it owed on its balance sheet, [wg3] in one day. Where was it the day before? By the end of the series, you'll be able to [ti2] answer all four.
+The rules are easier to remember with [ti1] companies you know. [pb] In 2025, a Powerball ticket won [pb1] $1.8 billion, but the money comes over 29 years. So [pb2] what's it worth today? [bh] In 2022, Berkshire Hathaway lost [bh1] about $23 billion, because its investments went down. Does a company [bh2] have to sell a stock to have a loss on it? [two] [sb] People put money on Starbucks cards, and some of it [sb2] never gets spent. When does Starbucks get to count it as revenue? [wg] And in 2019, Walgreens put [wg2] $24 billion that it owed on its balance sheet, [wg3] in one day. Where was it the day before? By the end of the series, you'll be able to [ti2] answer all four.
 
 ## Where the rules come from (rules)
 
@@ -231,7 +231,7 @@ timeline 0..5
 text @dat These dates __@dat2 can move__, so check them before you book
 ```
 
-The questions push you [ti1] in three ways. Say that a company buys a delivery truck. [k1] Some questions ask if you [k1b] know the rule. [k1p] That's 5 to 15% of FAR. [k1x] They could ask if the truck is [k1y] an asset or an expense. [k2] About half of them ask you to [k2b] use it. [k2p] That's 45 to 55%. [k2x] How much is [k2y] the depreciation this year? [k3] And the rest ask you to [k3b] find what's wrong. [k3p] That's 35 to 45%. [k3x] Here's what the books say. Is it [k3y] right? [sim] A simulation is good at that last one. It's [ti2] a small job. [y1] You get [y1b] some papers, [y2] and [y2b] something to do with them. [y3] And one of the papers can be [y3b] somebody else's draft. [shot] Here's one from the practice pages on cpabear.com. It's [ti3] a draft statement of cash flows to correct. [ex] Up here are the exhibits: [ex2] the balance sheets, the income statement and some notes, [doc] and the draft. When you click one, it opens at the side. [do] And here's the job. The table shows the draft's amount for each line, and you fill in [do2] the right one. We'll do this one together, later on. [scr] Is that [ti4] the exam's own screen? [lik] No, it's ours. But it's laid out like [lik2] the exam's screen today, [set] and you can choose this look [set2] in the settings. [cnn] We have [cnn2] no connection to the people who make the exam. [jul] And the real exam [ti5] gets a new screen in 2027. [u1] There are [u1b] no exams from July 1 to 11. [u2] They start again on [u2b] July 12. [sam] The screen will be new, but it'll test [sam2] the same things. [u3] For about a year after that, scores [ti6] come later. Everybody in the same testing window gets them at the same time. [u4] Say that you take FAR by [u4b] September 30. [u5] The target date for your score is [u5b] October 19. [dat] Those dates [dat2] can move, so check them before you book.
+The questions push you [ti1] in three ways. Say that a company buys a delivery truck. [k1] Some questions ask if you [k1b] know the rule. [k1p] That's 5 to 15% of FAR. [k1x] They could ask if the truck is [k1y] an asset or an expense. [k2] About half of them ask you to [k2b] use it. [k2p] That's 45 to 55%. [k2x] How much is [k2y] the depreciation this year? [k3] And the rest ask you to [k3b] find what's wrong. [k3p] That's 35 to 45%. [k3x] Here's what the books say. Is it [k3y] right? [sim] A simulation is good at that last one. It's [ti2] a small job. [y1] You get [y1b] some papers, [y2] and [y2b] something to do with them. [y3] And one of the papers can be [y3b] somebody else's draft. [shot] Here's one from the practice pages on cpabear.com. It's [ti3] a draft statement of cash flows to correct. [ex] Up here are the exhibits: [ex2] the balance sheets, the income statement and some notes, [doc] and the draft. When you click one, it opens at the side. [do] And here's the job. The table shows the draft's amount for each line, and you fill in [do2] the right one. We'll do this one together, later on. [scr] Is that [ti4] the exam's own screen? [lik] No, it's ours. But it's laid out like [lik2] the exam's screen today, [set] and you can choose this look [set2] in the settings. [cnn] We have [cnn2] no connection to the people who make the exam. [jul] And the real exam [ti5] gets a new screen in 2027. [u1] There are [u1b] no exams from July 1 to 11. [u2] They start again on [u2b] July 12. [sam] The screen will be new, but it'll test [sam2] the same things. [u3] For about a year after that, scores [ti6] come later. Everybody in the same testing window gets them at the same time. [u4] Say that you take FAR between July 12 and [u4b] September 30. [u5] The target date for your score is [u5b] October 19. [dat] Those dates [dat2] can move, so check them before you book.
 
 ## How FAR thinks (think)
 
@@ -251,7 +251,7 @@ journal Bear Co. sells 10,000 shares at $15
 - @e1 Dr __@e1b Cash__ | ((@e1c 150,000))
 - @e2 Cr __@e2b Common stock__ | ((@e2c=black 10,000))
 - @e3 Cr __@e3b Additional paid-in capital__ | ((@e3c=black 140,000))
-text @wy Common stock takes the par value, and __@wy2 the rest goes here__
+text @wy Common stock takes the par value, // and __@wy2 additional paid-in capital takes the rest__
 --- @whr
 # Second question: __@ti3 which statements change__?
 buckets h=170
@@ -290,7 +290,7 @@ text @bk Later lessons __@bk2 use the first ones__, so start there
 buckets h=230
 - @r1 ![scale] __@r1b Debits and credits__
   - @r1c Which side goes up, and why
-- @r2 ![calendar] __@r2b Adjusting entries__
+- @r2 ![hourglass] __@r2b Adjusting entries__
   - @r2c What to record at year-end
 ```
 

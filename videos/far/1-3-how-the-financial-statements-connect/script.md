@@ -49,7 +49,7 @@ list plain
 # Each statement answers __@ti2 its own question__
 table Statement | What it answers
 - @q1 __@q1b Income statement__ | What did it earn?
-- @q2 __@q2b Comprehensive income__ | What changed equity, but skipped net income?
+- @q2 __@q2b Comprehensive income__ | Which gains and losses skipped net income?
 - @q3 __@q3b Changes in equity__ | How did each part of equity change?
 - @q4 __@q4b Cash flows__ | Where did cash come from, and where did it go?
 - @q5 __@q5b Balance sheet__ | What does it own and owe?
@@ -70,7 +70,7 @@ list plain
 - @y2 And two statements may be __@y2b joined into one__: // income and comprehensive income
 ```
 
-This is Sloth Security. It [ti1] watches buildings at night, [s1] and it puts in alarms, too. [s2] We're at the end of [s2b] its Year 2, [s3] and it needs [s3b] all five statements. [q] Each statement answers [ti2] its own question. [q1] The [q1b] income statement: what did Sloth earn? [q2] The statement of [q2b] comprehensive income: what changed its equity, but skipped net income? [q3] The statement of [q3b] changes in equity: how did each part of equity change? [q4] The statement of [q4b] cash flows: where did cash come from, and where did it go? [q5] And the [q5b] balance sheet: what does Sloth own, and what does it owe? [day] That last one is different, because it's only about [ti3] a single day. [d0] The other four start on January 1, [d1] and they cover the whole year. [d2] The balance sheet is a picture of December 31. [d3] So you need [d3b] two balance sheets, this year's and last year's, to see what changed in between. [nts] The notes are [ti4] part of the set, too. [y1] They explain [y1b] what the numbers can't, such as which methods the company used. [y2] And two of the five may be [y2b] joined into one: net income first, and then comprehensive income below it.
+This is Sloth Security. It [ti1] watches buildings at night, [s1] and it puts in alarms, too. [s2] We're at the end of [s2b] its Year 2, [s3] and it needs [s3b] all five statements. [q] Each statement answers [ti2] its own question. [q1] The [q1b] income statement: what did Sloth earn? [q2] The statement of [q2b] comprehensive income: which gains and losses skipped net income? [q3] The statement of [q3b] changes in equity: how did each part of equity change? [q4] The statement of [q4b] cash flows: where did cash come from, and where did it go? [q5] And the [q5b] balance sheet: what does Sloth own, and what does it owe? [day] That last one is different, because it's only about [ti3] a single day. [d0] The other four start on January 1, [d1] and they cover the whole year. [d2] The balance sheet is a picture of December 31. [d3] So you need [d3b] two balance sheets, this year's and last year's, to see what changed in between. [nts] The notes are [ti4] part of the set, too. [y1] They explain [y1b] what the numbers can't, such as which methods the company used. [y2] And two of the five may be [y2b] joined into one: net income first, and then comprehensive income below it.
 
 ## The first link: net income (income)
 
@@ -101,6 +101,7 @@ svg h=480
 <text x="1120" y="380">Cash</text><text x="1580" y="380" text-anchor="end">25,000</text>
 <text x="1120" y="428" hl="d*">Retained earnings</text><text x="1580" y="428" text-anchor="end">40,000</text>
 <text x="1120" y="476">AOCI</text><text x="1580" y="476" text-anchor="end">3,000</text>
+small OCI is other comprehensive income, and AOCI is its running total
 --- @roll
 # Net income goes in, and __@ti2 dividends come out__
 bridge h=420 $
@@ -111,7 +112,7 @@ bridge h=420 $
 --- @dec
 # When does __@ti3 a dividend__ count?
 buckets h=200
-- @v0 ![share-price] Retained earnings
+- @v0 ![board] Retained earnings
   - @v1 It goes down when // the dividend is __@v1b* declared__
 - @w0 ![cash] Cash flows
   - @w1 The payment shows when // the dividend is __@w1b* paid__
@@ -127,7 +128,7 @@ small Rounded, from Mattel's Form 10-K for 2025
 
 The first link is net income. [a] It starts at the bottom of [ti1] the income statement: $18,000. [b] It's the first line of comprehensive income. [c] It goes into the statement of changes in equity, [d] and it ends up on the balance sheet, inside retained earnings. [e] And if Sloth uses the indirect method, its cash flow statement starts there, too. [roll] Here's that step into retained earnings. [r0] The account started the year at $28,000. [r1] Net income puts in $18,000. [r2] Then [ti2] dividends take out $6,000. They're not an expense, so they aren't on the income statement. [r3] That leaves $40,000. [dec] Watch the date of [ti3] a dividend. [v0] [v1] Retained earnings go down on the day that it's [v1b] declared. [w0] [w1] The cash flow statement waits until it's [w1b] paid. So if that's in January, the two are in different years. [mre] At Mattel, this link is easy to see, because it had [ti4] no dividends in 2025. [x1] It started the year with [x1b] $3.6 billion of retained earnings. [x2] Net income added [x2b] $0.4 billion, [x3] and it ended with [x3b] $4.0 billion.
 
-## The second link: OCI (oci)
+## The second link: gains that skip it (oci)
 
 ```screen
 # Some gains __@ti1 skip net income__
@@ -237,7 +238,7 @@ small Rounded, from Mattel's Form 10-K for 2025
 # So net income is __@ti5=yellow not cash__
 logo mattel
 [left 38]
-image share-price 1:1 w=440
+image buy-back 1:1 w=480
 [right]
 list plain
 - @y4 Mattel earned __@y4b $398 million__

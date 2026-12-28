@@ -53,7 +53,7 @@ image report 1:1 w=460
 big @k __@k1* Form 10-K__, the annual report
 list plain
 - @k2 It holds the __@k2+0.4 audited__ statements
-- @k3 Every company that files with the SEC // __@k3+0.7 has to publish one__
+- @k3 Every U.S. public company // __@k3+0.7 has to publish one__
 - @k4 The SEC's website has them, __@k4+0.4* free__
 --- @doc
 # Read the heading __@ti2 before any number__
@@ -71,7 +71,7 @@ list plain
 - @h4 So this is __@h4b $479 billion__
 ```
 
-First, where do these come from? [k] Every year, a company like this files a report called [k1] Form {10-K|ten K}. [k2] Its audited statements are inside. [k3] Every company that files with the SEC has to publish one, [k4] and they're [ti1] all free to read on the SEC's website. [doc] When you open one, read the heading [ti2] before any number. [h1] Consolidated means that it covers Apple [h1b] and every company that Apple controls. [h2] Then the date. A company's year doesn't have to [h2c] end in December. Apple's ends in late [h2b] September, and Costco's near the end of August. Both run for 52 weeks, or now and then 53. [h3] And then the units, in millions. [h4] So when Apple's sales say 478,834, that's about [h4b] $479 billion.
+First, where do these come from? [k] Every year, a company like this files a report called [k1] Form {10-K|ten K}. [k2] Its audited statements are inside. [k3] Every U.S. public company has to publish one, [k4] and they're [ti1] all free to read on the SEC's website. [doc] When you open one, read the heading [ti2] before any number. [h1] Consolidated means that it covers Apple [h1b] and every company that Apple controls. [h2] Then the date. A company's year doesn't have to [h2c] end in December. Apple's ends in late [h2b] September, and Costco's near the end of August. Both run for 52 weeks, or now and then 53. [h3] And then the units, in millions. [h4] So when Apple's sales say 478,834, that's about [h4b] $479 billion.
 
 ## Put both on one scale (scale)
 
@@ -203,7 +203,7 @@ list plain
 - @put Put sales next to __@put+0.4 total assets__
 - @see Do the assets __@see+0.4 work hard__?
 --- @t
-# Costco's sales are __@ti2 three times its assets__
+# Costco's sales are __@ti2 over three times its assets__
 logo apple | @cw costco
 columns h=380 $
 - (legend) gray Total assets, in billions
@@ -283,8 +283,8 @@ logo jpmorgan-chase
 image bank 1:1 w=470
 [right]
 table In billions, 2025 |
-- @i1 Interest __@i1+0.4 earned__ | $193
-- @i2 Interest __@i2+0.4 paid__ | (98)
+- @i1 Interest __@i1+0.4 income__ | $193
+- @i2 Interest __@i2+0.4 expense__ | (98)
 - @i3 (total) __@i3+0.2=arrow Net interest income__ | ((@i3b $95))
 --- @u
 # Its balance sheet is __@ti2 not classified__
@@ -307,14 +307,14 @@ list plain
 --- @x
 # Plant and equipment, as a share of __@ti4 total assets__
 columns h=430 % max=80
-- @x3 JPMorgan Chase | ((@x3+0.6 1%))
+- @x3 JPMorgan Chase | ((@x3+0.6 0.8%))
 - @x1 Apple | 13%
 - @x2 Costco | ((@x2+0.4 40%))
 - @x4 Con Edison | ((@x4+0.6 74%))
-small Rounded, from their Forms 10-K. JPMorgan Chase is under 1%.
+small Rounded, from their Forms 10-K
 ```
 
-Apple and Costco both sell goods. Other businesses look different. Take JPMorgan Chase. [ti1] A bank doesn't sell goods, so there's no cost of goods sold. [i1] It earns interest on what it lends, [i2] and pays interest on what it borrows. [i3] The difference is called net interest income, [i3b] $95 billion in 2025. [u] Its balance sheet has [ti2] no current section. [u1] Loans are the largest asset, [u2] and the largest liability is its customers' deposits. [u3] It lists everything roughly [u3b] in order of liquidity, starting with cash. [w] And then there's a utility. Con Edison delivers [ti3] electricity, gas, and steam in and around New York City. [w1] About three quarters of its assets is plant, [w2] and regulators set its prices. [w3] They've allowed it to collect some costs from customers in later years. [w4] So those costs wait on the balance sheet, as regulatory assets. [x] Now look at just one share, plant and equipment out of [ti4] total assets. [x3] The bank has almost none. [x1] Apple has a little, [x2] Costco has a lot, [x4] and the power company is nearly all plant. The shape tells you who you're looking at.
+Apple and Costco both sell goods. Other businesses look different. Take JPMorgan Chase. [ti1] A bank doesn't sell goods, so there's no cost of goods sold. [i1] It earns interest on what it lends, [i2] and pays interest on what it borrows. [i3] The difference is called net interest income, [i3b] $95 billion in 2025. [u] Its balance sheet has [ti2] no current section. [u1] Loans are the largest asset, [u2] and the largest liability is its customers' deposits. [u3] It lists everything roughly [u3b] in order of liquidity, starting with cash. [w] And then there's a utility. Con Edison delivers [ti3] electricity, gas, and steam in and around New York City. [w1] About three quarters of its assets is plant, [w2] and regulators set its prices. [w3] They've allowed it to collect some costs from customers in later years. [w4] So those costs wait on the balance sheet, as regulatory assets. [x] Now look at one number, plant and equipment as a share of [ti4] total assets. [x3] The bank has almost none. [x1] Apple has a little, [x2] Costco has a lot, [x4] and the power company is mostly plant. The shape tells you who you're looking at.
 
 ## How to read any of them (recap)
 

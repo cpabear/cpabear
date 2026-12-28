@@ -23,13 +23,13 @@ list plain
 --- @jp
 # JPMorgan Chase added __@j5b $8.3 billion__
 logo jpmorgan-chase
-bridge h=370 $
+bridge h=310 $
 - @j1 (start) January 1, // 2020 | 14.3
 - @j2 CECL, the // new rule | +4.3
-- @j3 Loans // written off | -1.5
-- @j5 Expense | +8.3
+- @j3 Written // off, net | -1.5
+- @j5 Provision, // an expense | +8.3
 - @j6 (total) March 31, // 2020 | 25.4
-text @j2b The $4.3 billion went to __@j2c retained earnings__, not to expense
+text @j2a CECL means __@j2a+0.2 current expected credit losses__. // Starting it changed __@j2c retained earnings__, not expense.
 small In billions, rounded, from JPMorgan Chase's Form 10-Q for the first quarter of 2020
 --- @j7
 # The expense looked __@j7b ahead__
@@ -42,7 +42,7 @@ list plain
 - @j9 It had written off __@j9b only $1.5 billion__
 ```
 
-When a company sells on credit, some of its customers [h1] will never pay. [h2] The allowance for credit losses is the company's estimate of [h3] the money that it [h3b] doesn't expect to get. [h4] It's subtracted from the receivables, [h5] so the balance sheet shows only [h5b] what should really come in. [jp] Look at JPMorgan Chase, in the first three months of 2020. Its allowance for loans started at [j1] $14.3 billion. [j2] A new rule added $4.3 billion on the first day. That's CECL, the rule in this video, [j2b] and that part went to [j2c] retained earnings, not to expense. [j3] The bank wrote off only $1.5 billion of loans. [j5] But it recorded [j5b] $8.3 billion of expense, [j6] and the allowance ended at $25.4 billion. [j7] Why so much? It was looking [j7b] ahead. Its forecast had the economy shrinking fast. [j8] So most of that expense was for losses that it [j8b] expected. [j9] It had only written off [j9b] $1.5 billion so far. [title] In this video, we'll see [early] why the loss comes first, [aging apart] how to estimate it, and [off] what happens when a customer fails. Then we'll find [exp debit back] the expense, and look at [other] customers who paid too much.
+When a company sells on credit, some of its customers [h1] will never pay. [h2] The allowance for credit losses is the company's estimate of [h3] the money that it [h3b] doesn't expect to get. [h4] It's subtracted from the receivables, [h5] so the balance sheet shows only [h5b] what should really come in. [jp] Look at JPMorgan Chase, in the first three months of 2020. Its allowance started at [j1] $14.3 billion. [j2] A new rule added $4.3 billion on the first day. That's CECL, for [j2a] current expected credit losses, the rule in this video. That part wasn't an expense. It changed [j2c] retained earnings instead. [j3] The bank wrote off only $1.5 billion of loans. [j5] But it recorded [j5b] $8.3 billion of expense, [j6] and the allowance ended at $25.4 billion. [j7] Why so much? It was looking [j7b] ahead. The pandemic had just started, and the bank's forecast had the economy shrinking fast. [j8] So most of that expense was for losses that it [j8b] expected. [j9] It had only written off [j9b] $1.5 billion so far. [title] In this video, we'll see [early] why the loss comes first, [aging apart] how to estimate it, and [off] what happens when a customer fails. Then we'll find [exp debit back] the expense, and look at [other] customers who paid too much.
 
 ## Why the loss comes first (early)
 
@@ -56,10 +56,10 @@ list plain
 - @a3 It will __@a3b pay later__
 - @a4 Bear Co. __@a4b records the sale now__
 --- @s1
-# The shop fails __@s1b a year later__
+# The shop fails __@s1b the next year__
 timeline 0..24
-- @s2 6 w=360 June, Year 1 ;; Bear Co. records // the $3,000 sale
-- @s3 22 w=360 November, Year 2 ;; The shop closes, // and never paid
+- @s2 6 w=360 June ;; Bear Co. records // the $3,000 sale
+- @s3 22 w=360 November ;; The shop closes, // and never paid
 - @s2 year gray 0..12 Year 1
 - @s2 year gray 12..24 Year 2
 text @s4 When should Bear Co. __@s5* record the loss__?
@@ -75,15 +75,15 @@ cards h=230
 - @ce2 ![dusty-files] __@ce2+0.4 Past losses__ ;; Where the estimate starts
 - @ce3 ![calendar] __@ce3+0.4 Today's conditions__ ;; Better, or worse?
 - @ce4 ![signpost] __@ce4+0.4 A forecast__ ;; If you can support it
-text @ce5 CECL means current expected credit losses, __@ce6* over the whole life__
+text @ce5 CECL counts the losses expected __@ce6* over the whole life__
 ```
 
-Bear Company makes skis, and it sells them to shops [a1] on credit. [a2] In Year 1, one shop buys [a2b] $3,000 of skis. [a3] It'll [a3b] pay later, [a4] but Bear [a4b] records the sale now. [s1] Then, [s1b] a year later, there's a problem. [s2] The sale was in June of Year 1. [s3] In November of Year 2, the shop goes out of business, and it never paid. [s4] So when should Bear [s5] record the loss? [dw] It could wait for the shop to fail. That's called [dw2] the direct write-off method. But then the sale is in one year, and [dw3] the loss is in the next. That's [dw1] the wrong year. And until the shop fails, the balance sheet says Bear will get all of the money. [dw4] So if the amounts are material, [dw5] you can't use it. [al] The allowance puts [al2] the expected loss in the same year as the sale, [al3] and the failure adds nothing new. [ce] That's what CECL asks for, and it starts [ce1] on the first day. Nothing has to go wrong first. [ce2] Bear starts with what it lost in the past. [ce3] It adjusts that for conditions today, [ce4] and for what it can reasonably forecast. [ce5] And it counts the losses that it expects [ce6] over the whole life of the receivable.
+Bear Company makes skis, and it sells them to shops [a1] on credit. [a2] In Year 1, one shop buys [a2b] $3,000 of skis. [a3] It'll [a3b] pay later, [a4] but Bear [a4b] records the sale now. [s1] Then, [s1b] the next year, there's a problem. [s2] The sale was in June of Year 1. [s3] In November of Year 2, the shop goes out of business, and it never paid. [s4] So when should Bear [s5] record the loss? [dw] It could wait for the shop to fail. That's called [dw2] the direct write-off method. But then the sale is in one year, and [dw3] the loss is in the next. That's [dw1] the wrong year. And until the shop fails, the balance sheet says Bear will get all of the money. [dw4] So if the amounts are material, [dw5] you can't use it. [al] The allowance puts [al2] the expected loss in the same year as the sale, [al3] and the failure adds nothing new. [ce] That's what CECL asks for, and it starts [ce1] on the first day. Nothing has to go wrong first. [ce2] Bear starts with what it lost in the past. [ce3] It adjusts that for conditions today, [ce4] and for what it can reasonably forecast. [ce5] And it counts the losses that it expects [ce6] over the whole life of the receivable.
 
 ## The aging schedule (aging)
 
 ```screen
-# The later the payment, __@g1 the worse the odds__
+# The later a payment is, __@g1 the less likely it is__
 [left 38]
 image aging-piles 1:1 w=520
 [right]
@@ -117,7 +117,7 @@ big @pct2 $200,000 × 4% = __@pct3 $8,000__
 text @pct4 That is __@pct5* a balance, too__
 ```
 
-Now, how do you estimate the loss? [g2] Bear can't tell [g3] which shop will fail. [g4] But it knows [g5] how late each one is, and the later a payment is, [g1] the worse the odds. [g6] So it sorts the money that it's owed by how late it is. That's called [g7] an aging schedule. [t0] Here's the one for the end of Year 2. [t1] Shops owe Bear $150,000 that isn't due yet. It expects to lose 1% of that, [t1b] or $1,500. [t2] Once a payment's late, the rate goes up to 5%, [t3] then 20%, [t4] and over 90 days, it's 40%. [t5] In all, the shops owe $200,000, and Bear expects to lose [t5b] $8,000 of it. [nb] Now, here's the part that people miss. [nb0] That $8,000 is [nb1] what the allowance [nb1b] has to be at year-end. It's a balance, and it's [nb2] not the expense. [nb3] We'll get to the expense [nb4] in a minute. [pct] Some questions skip the schedule, and give you a single rate. It [pct0] works the same way. [pct2] 4% of $200,000 is [pct3] $8,000, [pct4] and that's [pct5] a balance too.
+Now, how do you estimate the loss? [g2] Bear can't tell [g3] which shop will fail. [g4] But it knows [g5] how late each one is, and the later a payment is, [g1] the less likely it is to come. [g6] So it sorts the money that it's owed by how late it is. That's called [g7] an aging schedule. [t0] Here's the one for the end of Year 2. [t1] Shops owe Bear $150,000 that isn't due yet. It expects to lose 1% of that, [t1b] or $1,500. [t2] Once a payment's late, the rate goes up to 5%, [t3] then 20%, [t4] and over 90 days, it's 40%. [t5] In all, the shops owe $200,000, and Bear expects to lose [t5b] $8,000 of it. [nb] Now, here's the part that people miss. [nb0] That $8,000 is [nb1] what the allowance [nb1b] has to be at year-end. It's a balance, and it's [nb2] not the expense. [nb3] We'll get to the expense [nb4] in a minute. [pct] Some questions skip the schedule, and give you a single rate. It [pct0] works the same way. [pct2] 4% of $200,000 is [pct3] $8,000, [pct4] and that's [pct5] a balance too.
 
 ## One shop apart, and one shortcut (apart)
 
@@ -142,7 +142,7 @@ list plain
 - @x4 Today's conditions are // __@x5* assumed to last__
 - @x6 __@x7=yellow Still adjust__ past losses for them
 --- @v0
-# A company that is not public __@v1 can also look back__
+# A company that is not public __@v1 can do one thing more__
 [left 38]
 image mailbox 1:1 w=460
 [right]
@@ -262,7 +262,7 @@ table | Done right | The mistake
 text @er5 Net income and net receivables are __@er6* $1,000 too low__
 ```
 
-Now, what if Bear had written off [dd1] $2,000 more? [dd2] The allowance starts at $6,000. [dd3] The write-offs are $7,500, [dd4] and $500 comes back. [d2] So Bear wrote off more than the allowance had. [d3] Now the account is $1,000 below zero. That's a debit balance. [cmp] Put the two side by side. For an allowance, a credit balance is the normal one. [d1] From a $1,000 credit, it takes [d1b] $7,000 to reach $8,000. [d4] From a $1,000 debit, it takes $1,000 to get back to zero, and then $8,000 more. [d4b] That's $9,000. With a debit balance, [d5] the expense grows, so check which side it's on. [er] And here's a common mistake: [er1] booking the $8,000 itself. [er2] There was already $1,000 in the account. [er3] Add $8,000 of expense, [er4] and the allowance ends at $9,000. [er5] So net income is [er6] $1,000 too low, and so are net receivables.
+Now, what if Bear had written off [dd1] $2,000 more? [dd2] The allowance starts at $6,000. [dd3] The write-offs are $7,500, [dd4] and $500 comes back. [d2] So Bear wrote off more than the allowance had. [d3] Now the account is $1,000 below zero. That's a debit balance. [cmp] Put the two side by side. For an allowance, a credit balance is the normal one. [d1] From a $1,000 credit, it takes [d1b] $7,000 to reach $8,000. [d4] From a $1,000 debit, it takes $1,000 to get back to zero, and then $8,000 more. [d4b] That's $9,000. With a debit balance, [d5] the expense grows, so check which side it's on. [er] Now go back to the first case, for a common mistake: [er1] booking the $8,000 itself. [er2] There was already $1,000 in the account. [er3] Add $8,000 of expense, [er4] and the allowance ends at $9,000. [er5] So net income is [er6] $1,000 too low, and so are net receivables.
 
 ## Working backward (back)
 
@@ -303,7 +303,7 @@ list plain
 - @m4 Bear Co. owes others __@m4b $12,000__
 - @m5 The books show one total: __@m5b=yellow $188,000__
 --- @y0
-# Every receivable goes __@y0b on its own line__
+# Accounts receivable is __@y0b only for customers__
 table What it is | Where it goes
 - @y1 $200,000 that shops owe | __@y1b Accounts receivable__
 - @y2 $12,000 that Bear Co. owes shops | __@y2b* A current liability__
@@ -311,7 +311,7 @@ table What it is | Where it goes
 - @y5 A tax refund on its way | @y6 __@y6+0.2 Apart from the customers__
 ```
 
-Here's one last thing to look for. Sometimes Bear [m1] owes the customer. [m2] A few shops [m2b] paid too much, or paid ahead. [m3] So shops owe Bear $200,000, [m4] but Bear owes other shops [m4b] $12,000. [m5] The ledger just shows the total, [m5b] $188,000. [y0] Don't put that on the balance sheet. [y1] The $200,000 goes in [y1b] accounts receivable. [y2] The $12,000 is [y2b] a current liability. [y3] And what if the person who owes Bear isn't a customer? A loan to an officer goes [y0b] on its own line, [y4] apart from the customers. [y5] So does a tax refund that's [y6] on its way.
+Here's one last thing to look for. Sometimes Bear [m1] owes the customer. [m2] A few shops [m2b] paid too much, or paid ahead. [m3] So shops owe Bear $200,000, [m4] but Bear owes other shops [m4b] $12,000. [m5] The ledger just shows the total, [m5b] $188,000. [y0] Don't put that on the balance sheet. [y1] The $200,000 goes in [y1b] accounts receivable. [y2] The $12,000 is [y2b] a current liability. And accounts receivable is [y0b] only for customers. [y3] So a loan to an officer goes on its own line, [y4] apart from them. [y5] And a tax refund that's on its way [y6] stays apart from them, too.
 
 ## The whole thing on one screen (recap)
 

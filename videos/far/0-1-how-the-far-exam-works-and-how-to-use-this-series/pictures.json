@@ -1,5 +1,4 @@
 {
-  "drugstore": {"shape": "square", "shows": "A small white corner drugstore with a flat roof, a wide green awning without any words, a glass door, and two big windows that show shelves of small green, white, and gray boxes and bottles, on a tile. No sign, no cross, and no words."},
   "empty-page": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a gray sweater sits at a wooden desk with one very large, thick open book with a green cover in front of it, and holds a magnifying glass over the page with a puzzled look. Both open pages are completely blank. No words, no lines, and no question marks."},
   "two-books": {"shape": "square", "bears": ["panda"], "shows": "A cheerful giant panda in a green sweater stands on a tile and holds one thick closed book under each arm, a green one on its left and a gray one on its right, with plain covers. No words."}
 }

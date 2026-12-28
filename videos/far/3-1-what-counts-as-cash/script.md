@@ -127,12 +127,14 @@ list plain
 - @mm6 Bear Co.'s $10,000 __@mm6+0.5* stays on the list__
 --- @tb
 # Two bills that __@ti1 pay on the same day__
-timeline 0..6
-- @b1 0 August 1 ;; Buys the $14,000 bill
-- @a1 4 December 1 ;; Buys the $10,000 bill
-- @tb1 6 January 31 ;; Both pay
-- @b2 span gray 0..6 row=2 __@b2+0.3 Six months__
-- @a2 span green 4..6 __@a2+0.3 Two months__
+timeline pad=0 0..7.5
+- @b1 1 August 1 ;; Buys the // $14,000 bill
+- @a1 5 December 1 ;; Buys the // $10,000 bill
+- @tb1 7 January 31 ;; Both pay
+- @tb year gray 0..6 Year 1
+- @tb year gray 6..7.5 Year 2
+- @b2 span gray 1..7 row=2 __@b2+0.3 Six months__
+- @a2 span green 5..7 __@a2+0.3 Two months__
 text @a3 The $10,000 bill is __@a4* a cash equivalent__
 text @b3 The $14,000 bill is __@b4* a short-term investment__
 --- @why
@@ -142,7 +144,7 @@ image same-bills 1:1 w=500
 [right]
 big @why1 On December 31, both have // __@why2 one month left__
 list plain
-- @why3 One is cash, and one is not
+- @why3 One counts as cash, // and one does not
 - @why4 Only __@why5* the day Bear Co. bought it__ counts
 ```
 
@@ -174,7 +176,7 @@ buckets h=200
   - @pol3 Count __@pol4 fewer things__ as equivalents
   - @pol5 But never __@pol6=yellow go past three months__
 - @chg ![calendar] It can change its mind
-  - @chg1 That is __@chg2 a change in principle__
+  - @chg1 That is __@chg2 a change in // accounting principle__
   - @chg3 So it __@chg4 redoes the earlier years__
 ```
 
@@ -232,7 +234,7 @@ stack max=1132 h=90 Restricted cash, on a line of its own
 text @ly3 Most of it is held as "__@ly4=line collateral for insurance purposes__"
 small Rounded, from Lyft's Form 10-K for 2025
 --- @sv
-# Bear Co.'s $15,000 is __@ti2 stuck behind a loan__
+# Bear Co. __@ti2 has to leave $15,000__ in the bank
 [left 38]
 image locked-jar 1:1 w=480
 [right]

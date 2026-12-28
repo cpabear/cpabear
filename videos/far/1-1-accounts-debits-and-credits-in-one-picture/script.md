@@ -93,7 +93,7 @@ Now, which side goes up? [ti1] Look at the equation. [as] Assets are on its left
 journal Grizzly Inc. sells stock
 - @j1 Dr __@j1b Cash__ | ((@j1c 10,000))
 - @j2 Cr __@j2b Common stock__ | ((@j2c 10,000))
-text @j3 An asset is up, and __@j3b equity is up__
+text @j3 The debit is first, and __@j3b the credit is under it__, to the right
 --- @ln
 # Then __@ti2 the bank lends the money__
 journal Grizzly Inc. borrows
@@ -187,14 +187,14 @@ list plain
 # For a bank, deposits are __@ti2 a debt__
 logo wells-fargo
 stack max=2150 Where Wells Fargo's __@w0 $2.15 trillion__ of assets came from
-- @w1 green 1430 __@w1b $1.4 trillion__ ;; Customers' deposits
+- @w1 green 1430 __@w1b $1.43 trillion__ ;; Customers' deposits
 - @w2 gray 540 $540 billion ;; Other liabilities
 - @w3 gray 180 $180 billion ;; Equity
 text @w4 Its largest liability is __@w4b* its customers' money__
 small Rounded, from Wells Fargo's Form 10-K for 2025
 ```
 
-Now you can answer the question about your $100. There are [ti1] two sets of books. [y0] [y1] In yours, it's cash you have. That's [y1b] an asset, [y2] so it goes up with [y2b] a debit. [b0] [b1] But the bank has to give that money back whenever you ask. So in its books, it's [b1b] a liability, [b2] and it goes up with [b2b] a credit. [stm] And your statement comes from [ti3] the bank's books. [c1] So when the bank credits your account, [c1b] it owes you more. [c2] When it debits your account, [c2b] it owes you less. [wf] You can see that on a real balance sheet. At the end of 2025, Wells Fargo had assets of about [w0] $2.15 trillion. Where did it all come from? [w1] About [w1b] $1.4 trillion was deposits, [ti2] and that's money it owes. [w2] The other liabilities were about $540 billion, [w3] and equity was about $180 billion. [w4] So the biggest thing that Wells Fargo owes is [w4b] its customers' own money.
+Now you can answer the question about your $100. There are [ti1] two sets of books. [y0] [y1] In yours, it's cash you have. That's [y1b] an asset, [y2] so it goes up with [y2b] a debit. [b0] [b1] But the bank has to give that money back whenever you ask. So in its books, it's [b1b] a liability, [b2] and it goes up with [b2b] a credit. [stm] And your statement comes from [ti3] the bank's books. [c1] So when the bank credits your account, [c1b] it owes you more. [c2] When it debits your account, [c2b] it owes you less. [wf] You can see that on a real balance sheet. At the end of 2025, Wells Fargo had assets of about [w0] $2.15 trillion. Where did it all come from? [w1] About [w1b] $1.43 trillion was deposits, [ti2] and that's money it owes. [w2] The other liabilities were about $540 billion, [w3] and equity was about $180 billion. [w4] So the biggest thing that Wells Fargo owes is [w4b] its customers' own money.
 
 ## Accounts that go the other way (contra)
 
@@ -307,7 +307,7 @@ text @v6 Leave out the stock, and __@v6b=yellow the owners' own money__ looks li
 small There is no other comprehensive income here
 ```
 
-Now turn it around. What if somebody had recorded the truck [ti3] as an expense on the day it was bought? [f1] The right net income is [f1b] $11,000, after $1,000 of depreciation. [f2] With all $8,000 of the truck in expenses, it would be only [f2b] $4,000. [f3] That's [f3b] $7,000 too low, and the assets are too low by the same amount. [puz] The exam can also hide a number and ask you to find it. How much did Grizzly [ti1] earn in Year 2? You don't get an income statement. [g1] You only know that assets went up by [g1b] $30,000, [g2] and liabilities by [g2b] $12,000. [g3] The rest has to be equity, so that went up by [g3b] $18,000. [g4] But [g4b] not all of it is net income. [brg] [v1] Equity started the year at $17,000. [v2] The owners bought $5,000 of new stock, [v3] and they took $4,000 of dividends. [v4] And it has to end at $35,000. [v5] So the piece that [ti2] fills the gap is net income, and it's $17,000. [v6] If you leave out the stock, you count [v6b] the owners' own money as income.
+Now turn it around. What if somebody had recorded the truck [ti3] as an expense on the day it was bought? [f1] The right net income is [f1b] $11,000, after $1,000 of depreciation. [f2] With all $8,000 of the truck in expenses, it would be only [f2b] $4,000. [f3] That's [f3b] $7,000 too low, and the assets are too low by the same amount. [puz] The exam can also hide a number and ask you to find it. How much did Grizzly [ti1] earn in Year 2? You don't get an income statement. [g1] But you know that assets went up by [g1b] $30,000, [g2] and liabilities by [g2b] $12,000. [g3] The rest has to be equity, so that went up by [g3b] $18,000. [g4] But [g4b] not all of it is net income. [brg] [v1] Equity started the year at $17,000. [v2] The owners bought $5,000 of new stock, [v3] and they took $4,000 of dividends. [v4] And it has to end at $35,000. [v5] So the piece that [ti2] fills the gap is net income, and it's $17,000. [v6] If you leave out the stock, you count [v6b] the owners' own money as income.
 
 ## The whole thing on one screen (recap)
 
