@@ -60,6 +60,7 @@ SCENE_GAP = 1.1  # between scenes, at least
 # after the last thing that came onto it. The next slide is there this long before its first word.
 READ, SEEN, AHEAD = 1.5, 2.8, 0.45
 TAIL = 3.0  # after the last word
+STILL = 0.003  # the level of a pause in a recording
 LOUDNESS = -16  # LUFS
 CAPTION_LENGTH = 74  # characters in one caption, over two lines
 
@@ -483,13 +484,23 @@ def captions_for(texts, starts, start, end):
     return [(times[i], times[i + 1], line) for i, (_, line) in enumerate(pieces)]
 
 
-def quietest(clip, start: float, end: float) -> int:
-    """The sample to cut a recording at, between the end of one sentence and the start of the next."""
-    a, b, wide = int(start * RATE), int(end * RATE), int(0.03 * RATE)
-    if b - a <= wide:
-        return max(b - int(0.01 * RATE), 0)
-    power = np.convolve(np.asarray(clip[a:b], np.float64) ** 2, np.ones(wide), "valid")
-    return a + int(np.argmin(power)) + wide // 2
+def pause_near(clip, end: float, start: float) -> tuple[float, float] | None:
+    """The pause between two sentences: the longest quiet stretch between the end of one and the start of the next.
+    The quietest moment alone will not do, since the mouth closes for a moment before the t of "result", and a cut
+    there would leave the t to be heard by itself. Some recordings' times are off by up to 0.8 seconds, so with no
+    pause where they say, it is looked for a little earlier and later. None if the voice does not stop."""
+    step, wide = int(0.005 * RATE), int(0.02 * RATE)
+    for early, late, least in ((0.1, 0.05, 0.15), (0.7, 0.9, 0.1), (0.7, 0.9, 0.03)):
+        first, last = max(int((end - early) * RATE), 0), min(int((start + late) * RATE), len(clip))
+        level = np.array([np.sqrt(np.mean(np.square(clip[at : at + wide], dtype=np.float64))) for at in range(first, last - wide, step)])
+        edges = np.flatnonzero(np.diff(np.concatenate([[0], level < STILL, [0]])))
+        if len(edges):
+            begins, ends = edges[::2], edges[1::2]
+            best = int(np.argmax(ends - begins))
+            a, b = (first + begins[best] * step + wide // 2) / RATE, (first + (ends[best] - 1) * step + wide // 2) / RATE
+            if b - a >= least:
+                return a, b
+    return None
 
 
 def two_lines(text: str) -> str:
@@ -556,12 +567,21 @@ def main(folder: Path, draft: bool):
                     cues[scene["id"]][name] = round(now + starting, 3)
                     seen = now + starting
                     continue
+                # The slide before this one gets its time, unless this one comes in the middle of a sentence.
+                between, cut = index == 0 or re.search(r"[.?!:]\"?$", texts[index - 1]), 0
+                if index and between:
+                    cut = int(max(starting - 0.01, 0) * RATE)
+                    if pause := pause_near(clip, ends[index - 1], starting):
+                        a, b = pause
+                        cut = int((a + b) / 2 * RATE)
+                        if abs(b - starting) > 0.1:  # the next words begin after the pause, whatever their times say
+                            starts[index], ends[index - 1] = b, min(ends[index - 1], b)
+                            starting = b
                 if index:
                     said = now + ends[index - 1]
-                # The slide before this one gets its time, unless this one comes in the middle of a sentence.
                 more = hold() - (now + starting - said)
-                if more > 0 and (index == 0 or re.search(r"[.?!:]\"?$", texts[index - 1])):
-                    cut, still, ramp = quietest(clip, ends[index - 1], starting) if index else 0, np.zeros(round(more * RATE), np.float32), int(0.008 * RATE)
+                if more > 0 and between:
+                    still, ramp = np.zeros(round(more * RATE), np.float32), int(0.008 * RATE)
                     before, following = clip[:cut].copy(), clip[cut:].copy()
                     if cut:
                         before[-ramp:] *= np.linspace(1, 0, len(before[-ramp:]))

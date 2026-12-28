@@ -176,7 +176,7 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 
 | ID | What it needs |
 |---|---|
-| `hook` | The question, then `[title]`, where the list of the video's parts takes over for the last sentence of the scene, "In this video..." After `[title]`, a cue is the ID of the scene that the next words are about: its number in the list turns green, and the light passes over its heading. `[plans lift kodak]` lights three at once. A part that the voice does not name stays gray |
+| `hook` | The question, then `[title]`, where the list of the video's parts takes over for the last sentence of the scene, "In this video..." After `[title]`, a cue is the ID of the scene that the next words are about: its number in the list turns green, and the light passes over its heading. `[plans lift kodak]` lights three at once. A part that no cue names lights briefly on the way to the next one, or after the last words |
 | `question` | No `screen` block: the question comes from the chapter. Say what it is about in a sentence or two, without reading it aloud, then `[stop]` with "Stop the video here, and work it out." and `[pause 8]` |
 | `answer` | The working on the left, and `answers` on the right |
 | `question2`, `answer2`, ... | More questions, in a video of worked problems. The list names them in order: `"question": ["MCQ-FAR-00548", "MCQ-FAR-00551"]`. An answer may take several boards, with `answers` on the last |

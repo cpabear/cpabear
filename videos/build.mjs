@@ -1062,14 +1062,27 @@ function countdown(then) {
 
 /** What the screen says while "In this video..." is said: the title card with the video's parts beside it. Each scene's
     heading in script.md names a part. The hook, the answer, the recap, and the end screen are not among them. A cue
-    after [title] names the parts that the voice is about to mention, by their IDs, and their numbers light up. */
+    after [title] names the parts that the voice is about to mention, by their IDs, and their numbers light up. A part
+    that no cue names lights on the way from the one before it to the next, or after the last words, so none is left out. */
 function contents(from, to) {
   const asked = scenes.find((s) => isQuestion(s.id)), listed = scenes.filter((s) => !/^(hook|recap|outro|answer\d*)$/.test(s.id) && (!isQuestion(s.id) || s === asked));
-  const lights = scene.said.slice(scene.said.findIndex(([cue]) => cue === "title") + 1).map((ids) => [seconds(ids[0]), ids.map((id) => {
+  const named = scene.said.slice(scene.said.findIndex(([cue]) => cue === "title") + 1).map((ids) => [seconds(ids[0]), ids.map((id) => {
     const place = listed.findIndex((s) => s.id === id);
     if (place < 0) fail(`${scene.id}: after [title], a cue names parts of the video by their IDs, and [${ids.join(" ")}] has "${id}"`);
     return place;
   })]);
+  const lights = [], known = new Set(named.flatMap(([, places]) => places));
+  const shown = (n) => from + GONE + 0.6 + 0.26 * n; // when a line has come in: the times are kit.js's
+  if (named.length) {
+    const first = Math.min(...known), early = Math.max(0.3, (named[0][0] - shown(0)) / first); // the parts before the first one that is named
+    for (let n = 0; n < first; n++) lights.push([Math.min(shown(0) + n * early, named[0][0] - 0.01), [n]]);
+    named.forEach(([t, places], i) => {
+      const next = named[i + 1]?.[0] ?? to, passed = listed.map((_, n) => n).filter((n) => n > first && !known.has(n) && places.includes([...known].filter((k) => k < n).reduce((a, b) => Math.max(a, b))));
+      // The named ones have more than half of the time, and the last ones wait for the end of the words.
+      const begin = i < named.length - 1 ? t + (next - t) * (passed.length > 1 ? 0.45 : 0.6) : Math.max(t + 0.8, to - 1.5);
+      lights.push([t, places], ...passed.map((n, k) => [begin + ((next - begin) * k) / passed.length, [n]]));
+    });
+  }
   const parts = listed
     .map((s) => (!isQuestion(s.id) ? s.heading : askedIDs.length > 1 ? `${askedIDs.length} practice questions` : "A practice question"));
   const row = Math.min(118, 836 / parts.length); // rows spread over the room they have, never further apart than this
@@ -1077,7 +1090,7 @@ function contents(from, to) {
   const tall = row * (parts.length - 1) + Math.min(58, row * 0.72), turn = tall / Math.round(tall / 34.3), waves = Math.round(tall / turn) + 4;
   const wave = `<svg class="ripple" width="18" height="${tall.toFixed(1)}" data-turn="${turn.toFixed(3)}"><path d="M9 ${(-2 * turn).toFixed(2)}q-14.6 ${(turn / 4).toFixed(3)} 0 ${(turn / 2).toFixed(3)}${`t0 ${(turn / 2).toFixed(3)}`.repeat(waves * 2 - 1)}" /></svg>`;
   const name = whole(inline(meta.title.replaceAll(" // ", " "))).replace(/ (\d+:)/, "&nbsp;$1"); // "Cash flows 1:" stays in one piece
-  return `<div class="contents" data-end-at="${to}" data-t="${(from + GONE).toFixed(3)}" data-fx="fade" data-d="0.3"${leaves(to)}${lights.length ? ` data-lights="${JSON.stringify(lights)}"` : ""} style="--row:${row.toFixed(2)}px;--rows:${parts.length};--size:44px"><div><img src="${bear(meta.bear ?? "far")}" alt=""${fx(from + 0.1, "pop")} /><h1${fx(from + 0.2)}>${name}</h1></div>${wave}<ol>${parts.map((part, i) => `<li><em>${i + 1}</em><span>${whole(inline(part))}</span></li>`).join("")}</ol></div>`;
+  return `<div class="contents" data-end-at="${to}" data-t="${(from + GONE).toFixed(3)}" data-fx="fade" data-d="0.3"${leaves(to)}${lights.length ? ` data-lights="${JSON.stringify(lights.map(([t, places]) => [+t.toFixed(3), places]))}"` : ""} style="--row:${row.toFixed(2)}px;--rows:${parts.length};--size:44px"><div><img src="${bear(meta.bear ?? "far")}" alt=""${fx(from + 0.1, "pop")} /><h1${fx(from + 0.2)}>${name}</h1></div>${wave}<ol>${parts.map((part, i) => `<li><em>${i + 1}</em><span>${whole(inline(part))}</span></li>`).join("")}</ol></div>`;
 }
 
 const sectionsHTML = [];

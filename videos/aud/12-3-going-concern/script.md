@@ -95,7 +95,7 @@ timeline 0..14.6 pad=130
 - @mar 14.5 __@mar+0.2 March 15__ ;; Year 3
 - @gs span green 2.5..14.5 Koala: one year from here
 - @is span gray row=2 0..12 PCAOB: no more than one year from the balance sheet
-note @gaap A public company's management counts __@x5 the way Koala's does__ ;; Only its auditor's period is shorter
+note @gaap Under GAAP, a public company's management counts __@x5 the way Koala's does__ ;; Only its auditor's period is shorter
 --- @short
 # What if management stops at December?
 timeline 0..14.6 pad=130

@@ -17,7 +17,7 @@ cards h=320
 --- @matters
 # It matters because of the payroll taxes
 table What the business does | Employee | Contractor
-- @held Withholds tax from the pay | @held __@held+0.3 Yes__ | @nei No
+- @held Withholds tax from the pay | @held __@held+0.3 Yes__ | @nei __@nei+0.3=yellow No__
 - @adds Adds some tax of its own | @adds __@adds+0.3 Yes__ | @nei __@nei+0.3=yellow No__
 --- @uber
 # One word matters a lot to Uber
@@ -51,6 +51,7 @@ svg h=600
 <g data-at="e1+0.4"><text x="0" y="190">$92.35</text><text class="ax" x="0" y="247">Left, before income tax</text></g>
 <g data-at="e2" data-fx="fade"><bar x="1337" y="62" width="107" class="dark" /></g>
 <g data-at="e2+0.3"><text x="1445" y="190" text-anchor="end" ring="p1">$7.65</text><text class="ax" x="1445" y="247" text-anchor="end">Taken from Mia's pay</text></g>
+<g data-at="ssm"><text x="1178" y="190" text-anchor="end">Social Security and Medicare</text></g><g data-at="fica"><text x="1290" y="190" text-anchor="end" hl="fica+0.5">(FICA)</text></g>
 <g data-at="e3" data-fx="fade"><bar x="1473" y="62" width="107" class="green" /></g>
 <g data-at="e3+0.3"><text x="1580" y="32" text-anchor="end" hl="p2">Grizzly adds $7.65</text></g>
 <g data-at="c1"><text x="0" y="372" font-weight="500" hl="n2">As a contractor</text></g>
@@ -58,6 +59,7 @@ svg h=600
 <g data-at="c1+0.4"><text x="0" y="530">$85.87</text><text class="ax" x="0" y="587">Left, before income tax</text></g>
 <g data-at="c2" data-fx="fade"><bar x="1241" y="402" width="203" class="dark" /></g>
 <g data-at="c2+0.3"><text x="1445" y="530" text-anchor="end" ring="p4">$14.13</text><text class="ax" x="1445" y="587" text-anchor="end">Mia pays both halves</text></g>
+<g data-at="setax"><text x="1270" y="530" text-anchor="end" hl="setax+0.3">Self-employment tax</text></g>
 <g data-at="c3"><text x="1580" y="372" text-anchor="end" hl="p3">Grizzly adds $0</text></g>
 --- @half
 # The rate is 15.3%, but not on all of it
@@ -69,7 +71,7 @@ eq @h3 $92.35 × __@p8 15.3%__ | @h4 = ((@p7 **$14.13**))
 text @h5 She deducts __@h7 half__ when she figures her adjusted gross income
 ```
 
-Let's start with the money. [mi] Mia takes pictures of tents for Grizzly Inc., which sells camping gear, [sixty] and it pays her [s60] $60,000 a year. [just] Follow just $100 of that. [e1] Say she's [n1] an employee. Before she ever sees the money, [e2] Grizzly takes out [p1] $7.65, for Social Security and Medicare. That's her share, and it's called FICA. [e3] Then Grizzly adds [p2] $7.65 of its own, on top of the $100. So each side pays half. [c1] Now make her [n2] a contractor. Nobody takes anything out of her pay, [c3] and Grizzly [p3] adds nothing. [c2] So Mia pays both halves herself, as self-employment tax. If she has no expenses, it comes to [p4] $14.13. Why isn't it exactly double? [half] The rate is double. It's 15.3%. [h1] But you don't use the whole $100. [h2] You use [p5] 92.35% of it. [h6] The rest gets [p6] left out, to stand in for the employer's half. [both] An employee doesn't pay this tax on the employer's half, [both2] so Mia doesn't, either. [h3] Take [p8] 15.3% of what's left, [h4] and that's [p7] $14.13. [h5] Then she gets one more break. She can deduct [h7] half of the tax when she figures her adjusted gross income.
+Let's start with the money. [mi] Mia takes pictures of tents for Grizzly Inc., which sells camping gear, [sixty] and it pays her [s60] $60,000 a year. [just] Follow just $100 of that. [e1] Say she's [n1] an employee. Before she ever sees the money, [e2] Grizzly takes out [p1] $7.65, [ssm] for Social Security and Medicare. That's her share, [fica] and it's called FICA. [e3] Then Grizzly adds [p2] $7.65 of its own, on top of the $100. So each side pays half. [c1] Now make her [n2] a contractor. Nobody takes anything out of her pay, [c3] and Grizzly [p3] adds nothing. [c2] So Mia pays both halves herself, [setax] as self-employment tax. If she has no expenses, it comes to [p4] $14.13. Why isn't it exactly double? [half] The rate is double. It's 15.3%. [h1] But you don't use the whole $100. [h2] You use [p5] 92.35% of it. [h6] The rest gets [p6] left out, to stand in for the employer's half. [both] An employee doesn't pay this tax on the employer's half, [both2] so Mia doesn't, either. [h3] Take [p8] 15.3% of what's left, [h4] and that's [p7] $14.13. [h5] Then she gets one more break. She can deduct [h7] half of the tax when she figures her adjusted gross income.
 
 ## Four taxes, and who pays each one (four)
 
