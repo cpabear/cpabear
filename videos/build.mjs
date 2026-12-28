@@ -117,12 +117,26 @@ const pic = (id, less = 0) => { const file = pictureFile(id); return file ? `<im
 const shapeOf = (id) => {
   const file = join(folder, `${id}.webp`);
   if (!existsSync(file)) return 1;
-  const bytes = readFileSync(file), kind = bytes.toString("latin1", 12, 16);
+  return webpShape(readFileSync(file));
+};
+const webpShape = (bytes) => {
+  const kind = bytes.toString("latin1", 12, 16);
   if (kind === "VP8X") return (1 + bytes.readUIntLE(24, 3)) / (1 + bytes.readUIntLE(27, 3));
   if (kind === "VP8 ") return (bytes.readUInt16LE(26) & 0x3fff) / (bytes.readUInt16LE(28) & 0x3fff);
   const bits = bytes.readUInt32LE(21); // VP8L
   return (1 + (bits & 0x3fff)) / (1 + ((bits >> 14) & 0x3fff));
 };
+/** A company's logo, by its name in logos/, copied beside the page: its file, and how wide it is for its height. */
+const logoOf = (name) => {
+  const file = ["svg", "webp"].map((ending) => `${name}.${ending}`).find((f) => existsSync(join(HERE, "logos", f)));
+  if (!file) return fail(`${scene?.id ?? "the script"}: there is no logo "${name}" in videos/logos`), { src: "", shape: 1 };
+  mkdirSync(join(out, "logos"), { recursive: true });
+  copyFileSync(join(HERE, "logos", file), join(out, "logos", file));
+  const bytes = readFileSync(join(HERE, "logos", file)), [, wide, tall] = /viewBox="\S+ \S+ (\S+) (\S+)"/.exec(bytes.toString("latin1")) ?? [];
+  return { src: `logos/${file}`, shape: file.endsWith(".svg") ? wide / tall : webpShape(bytes) };
+};
+/** How tall a logo is, so that a long one and a square one take about the same room: between a low and a high, for an area. */
+const logoTall = (shape, area, low, high) => Math.min(high, Math.max(low, Math.sqrt(area / shape)));
 /** A stroke of the pen, to show what the voice is on. Each kind means one thing, the same in every video:
       ((@cue $400))         a green circle: the figure that the voice says
       ((@cue=black $300))   a black circle: a figure to compare it with, such as last year's
@@ -158,6 +172,7 @@ const inline = (text, time = null) => {
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
     .replace(/(?<![a-z]):([a-z][a-z0-9-]+):(?!\w)/g, (_, id) => icon(id))
     .replace(/!\[([\w-]+)\]/g, (_, id) => pic(id))
+    .replace(/\{([a-z][\w-]*)\}/g, (_, name) => { const { src, shape } = logoOf(name); return `<img class="company" src="${src}" alt="" style="--h:${logoTall(shape, 4.6, 0.7, 1.35).toFixed(3)}em" />`; })
     .replace(/\[(g|q):(.+?)\]/g, '<span class="$1">$2</span>')
     .replace(/ \/\/ /g, "<br />");
 };
@@ -983,13 +998,14 @@ const parse = (lines) => {
       continue;
     }
     if (blocks.at(-1)?.kind === "svg" && /^\s*</.test(line)) { blocks.at(-1).raw += `${line}\n`; continue; }
-    if ((m = /^([a-z]+)\b[ ]?(.*)$/.exec(line)) && (BLOCKS[m[1]] || m[1] === "strip")) { blocks.push({ kind: m[1], args: m[2], items: [], area, raw: "" }); continue; }
+    if ((m = /^([a-z]+)\b[ ]?(.*)$/.exec(line)) && (BLOCKS[m[1]] || m[1] === "strip" || m[1] === "logo")) { blocks.push({ kind: m[1], args: m[2], items: [], area, raw: "" }); continue; }
     fail(`${scene.id}: cannot read this line of the screen: ${line}`);
   }
   return blocks;
 };
 
 const WIDE = meta.spoken ? 1580 : 1680; // how wide a board is: a new video leaves 220px at the right, against 120px at the left (kit.css has it too)
+const LOGO_GAP = 48; // between two logos by the title (kit.css has it too)
 const strips = meta.strip ? cells(meta.strip) : null;
 const stripHTML = [];
 let stripOff = Infinity; // when "strip off" puts the steps away, for boards about something else
@@ -1006,6 +1022,11 @@ const board = (lines, start, end, last) => {
     const [time, text] = takeCue(m[3]);
     stripHTML.push({ step: Number(m[2]), done: Boolean(m[1]), time: time ?? begin, begin, text });
   }
+  // logo @we wework | @forty softbank: small logos at the right end of the title's line, each from its cue.
+  const logos = blocks.filter((x) => x.kind === "logo").flatMap((b) => cells(b.args)).map((part) => {
+    const [time, name] = takeCue(part), { src, shape } = logoOf(name.trim()), tall = logoTall(shape, 8200, 30, 66);
+    return { wide: tall * shape, html: `<img class="company" src="${src}" alt=""${time === null ? "" : fx(time, "fade")} style="--h:${tall.toFixed(1)}px" />` };
+  });
   const drawn = (list, width) => list.map((b) => {
     const [time, args] = takeCue(b.args);
     return BLOCKS[b.kind](args, b.items, time ?? begin + (head ? 0.15 : 0), width, b.raw);
@@ -1025,7 +1046,7 @@ const board = (lines, start, end, last) => {
     row = null;
   };
   for (const b of blocks) {
-    if (b.kind === "head" || b.kind === "strip") continue;
+    if (["head", "strip", "logo"].includes(b.kind)) continue;
     if (!b.kind) {
       if (b.area === "full") flush();
       else {
@@ -1048,7 +1069,7 @@ const board = (lines, start, end, last) => {
   const asks = scenes.findIndex((s) => isQuestion(s.id));
   const striped = strips && stripHTML.length && scene.id !== "hook" && start < stripOff && (asks < 0 || scenes.indexOf(scene) < asks);
   boardCount++;
-  return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : `${leaves(end)}`}>${head ? `<div class="head"${fx(ht ?? begin)}>${inline(title)}</div>` : ""}<div class="body">${html}</div></div>`;
+  return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : `${leaves(end)}`}>${head ? `<div class="head"${fx(ht ?? begin)}${logos.length ? ` style="padding-right:${Math.round(logos.reduce((sum, l) => sum + l.wide + LOGO_GAP, 20))}px"` : ""}>${inline(title)}${logos.length ? `<span class="logos">${logos.map((l) => l.html).join("")}</span>` : ""}</div>` : ""}<div class="body">${html}</div></div>`;
 };
 
 /** The dial that counts down while the viewer works: from [stop], through [pause 8]. */

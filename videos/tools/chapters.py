@@ -80,15 +80,17 @@ def questions():
 
 
 def fingerprint(chapter, blobs, asked):
-    """A hash of everything a chapter's video is made from: the scripts, captions, and pictures, the words' recordings, the questions, and the kit.
+    """A hash of everything a chapter's video is made from: the scripts, captions, pictures, and logos, the words' recordings, the questions, and the kit.
     narrate.py is left out, since what it decides, the times, shows in the captions it writes."""
     section, parts = chapter["section"], [JOINED, chapter["next"] and [chapter["next"]["number"], chapter["next"]["title"]]]
     parts += [blobs[p] for p in sorted(blobs) if p.startswith("videos/kit/") or p in ("videos/build.mjs", "videos/render.mjs")]
     for v in chapter["videos"]:
         folder = f"videos/{section}/{v['folder']}"; script = (REPO / folder / "script.md").read_text()
         meta = dict(re.findall(r"^(\w+): *(.*)$", script.split("---\n")[1], re.M))
+        shown = set(re.findall(r"\{([a-z][\w-]*)\}", script)) | set(re.findall(r"[a-z][\w-]*", " ".join(re.findall(r"^logo (.*)$", script, re.M))))  # the logos on its slides
         parts.append({k: v[k] for k in sorted(v) if k not in ("minutes", "visual", "type")})
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith(folder + "/")]
+        parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith("videos/logos/") and Path(p).stem in shown]
         parts += [asked.get(id) for id in re.split(r",\s*", meta.get("question") or v.get("question") or "")]
         parts += [blobs[p] for p in sorted(blobs) if p.endswith(f"/bear-{meta.get('bear')}.webp")]
         parts.append([file.stem for file, _ in voices.spoken(REPO / folder)])

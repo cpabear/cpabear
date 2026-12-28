@@ -38,6 +38,7 @@ list numbers
 - @au Then __@au+0.3 the auditor__ does
 --- @we
 # When the answer is bad
+logo @we wework | @forty softbank
 [left 38]
 image coworking 5:4 w=500
 [right]
@@ -47,12 +48,14 @@ list plain
 - @forty SoftBank once valued it // at __@f2 $40 billion__
 --- @w1
 # One quarter lost more than all its cash
+logo wework
 stack max=397 WeWork, second quarter of 2023
 - @w1 gray 397 __@m1 $397 million__ ;; Loss for the quarter
 stack max=397
 - @w2 green 205 __@m2 $205 million__ ;; Cash
 --- @w3
 # Three months later, it was bankrupt
+logo wework
 text @m3 "...__@m3=line substantial doubt__ exists about the Company's // ability to continue as a going concern."
 timeline 0..12
 - @w3 2 w=360 August 8 ;; It gives the warning
@@ -227,6 +230,7 @@ Here it is on the chart. [old] This is the cash [ow] without her money. [up] And
 
 ```screen
 # Kodak had a plan, too
+logo kodak
 [left 38]
 image film 6:5 w=480
 [right]
@@ -237,6 +241,7 @@ list plain
 - @k2 The plan: pay it off with // __@z1 extra pension money__
 --- @k3
 # But it was up to other people
+logo kodak
 big @kq "...__@z2=line not solely within Kodak's control__..."
 list plain
 - @np So the plan was __@np+0.8=yellow not probable__ under U.S. GAAP
@@ -244,7 +249,7 @@ list plain
 - @bel Management believed in it, and it still did not count
 --- @k4
 # The same warning, and two endings
-table | Kodak | WeWork
+table | {kodak} | {wework}
 - @k4 Substantial doubt | August 11, 2025 | August 8, 2023
 - @k4 Three months later | ((@z4 Fully resolved)) | ((@wb=black Bankrupt))
 text @pred The warning is __@pred2=yellow not a prediction__ that a company will fail

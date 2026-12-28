@@ -21,6 +21,7 @@ table What the business does | Employee | Contractor
 - @adds Adds some tax of its own | @adds __@adds+0.3 Yes__ | @nei __@nei+0.3=yellow No__
 --- @uber
 # One word matters a lot to Uber
+logo uber
 [left 38]
 image car 10:9 w=470
 [right]
@@ -154,6 +155,7 @@ So the label is worth money. Which one is Mia? [doc] Grizzly says that's easy. J
 
 ```screen
 # FedEx Ground: contractors on paper
+logo fedex
 [left 38]
 image van 4:3 w=520
 [right]
@@ -163,6 +165,7 @@ list plain
 - @agr And on paper, nobody could set // __@d8 their hours__, or their route
 --- @s1
 # But FedEx controlled how they worked
+logo fedex
 buckets
 - @s1 The packages
   - @d9 __@d9 Which ones__ to deliver
@@ -176,6 +179,7 @@ buckets
   - @s3 Loads planned to fill // __@d6 9.5 to 11 hours__
 --- @hold
 # The court looked past the label
+logo fedex
 [left 38]
 image gavel 1:1 w=470
 [right]
@@ -230,6 +234,7 @@ The IRS sorts the evidence into three groups. To see them, [ow] meet Owen. [cov]
 
 ```screen
 # Microsoft's freelancers, around 1990
+logo microsoft
 [left 38]
 image team 3:2 w=520
 [right]
@@ -239,6 +244,7 @@ list plain
 - @m2 But they were on the __@c2a same teams__, // and worked the __@c2b same hours__
 --- @m3
 # The wrong label cost more than tax
+logo microsoft
 buckets
 - @m3 The IRS audit
   - @emp4 Many of them were __@c2c employees__

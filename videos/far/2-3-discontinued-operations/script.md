@@ -23,15 +23,18 @@ list plain
 - @keep So you can see what the company // __@b3 is keeping__
 --- @jnj
 # Johnson & Johnson let go of a business
+logo johnson-johnson
 [left 38]
 image consumer 1:1 w=460
 [right]
 big @health Its consumer health business
 list plain
 - @brands Tylenol, Band-Aid, and Listerine
-- @apart A separate company now, // called __@kv Kenvue__
+- @apart A separate company now
+- @kv {kenvue}
 --- @net
 # That year, its net earnings almost doubled
+logo johnson-johnson
 statement In millions | 2023 | 2022
 - @cont Net earnings from continuing operations | ((@cont2 $13,326)) | ((@cont3=black $16,370))
 - @disc Net earnings from discontinued operations, net of tax | ((@j2 21,827)) | 1,571
@@ -88,13 +91,15 @@ You can't call something a discontinued operation just because it's losing money
 ```screen
 strip 1
 # General Electric kept only its jet engines
+logo general-electric
 cards h=240
-- @ge ![scanner] Health care ;; __@g1 GE HealthCare__, 2023
-- ![windmills] Power ;; __@g2 GE Vernova__, 2024
+- @ge ![scanner] Health care ;; @g1 {ge-healthcare} ;; Split off in 2023
+- ![windmills] Power ;; @g2 {ge-vernova} ;; Split off in 2024
 - @jet ![jetengine] Jet engines ;; What is left
 text @ge2 The two that left went into __@ge2+0.8 discontinued operations__
 --- @ibm
 # IBM split off Kyndryl
+logo ibm | @g3 kyndryl
 [left 38]
 image servers 1:1 w=460
 [right]
@@ -104,6 +109,7 @@ list plain
 - @ibm2 __@ibm2+0.2 Discontinued operations__, again
 --- @wm
 # Walmart sold Asda, and split off nothing
+logo walmart | @asd asda
 [left 38]
 image supermarket 1:1 w=460
 [right]
@@ -114,6 +120,7 @@ list plain
 - @loss A loss of __@l5 $5.5 billion__, in with // its other gains and losses
 --- @size
 # A big chain, next to a giant
+logo walmart | @asda asda
 stack max=559
 - @rev gray 559 __@h1 $559 billion__ ;; Walmart's revenue for the year
 stack max=559
@@ -342,6 +349,7 @@ buckets
 text @both Two lines, and __@both+0.4=yellow never one net amount__
 --- @ge1
 # General Electric, before and after Vernova left
+logo general-electric | @ge2 ge-vernova
 [left 38]
 image windmills 1:1 w=440
 [right]
@@ -351,6 +359,7 @@ columns h=380 max=60 $
 - @ge2 2024 | ((@d4 1.8))
 --- @e1
 # Earnings per share gets split as well
+logo johnson-johnson
 stack max=13.72 Johnson & Johnson, 2023, per diluted share
 - @eps green 5.20 __@d5 $5.20__ ;; Continuing operations
 - @e2 gray 8.52 __@d6 $8.52__ ;; Discontinued operations

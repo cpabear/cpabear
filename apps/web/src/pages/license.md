@@ -64,6 +64,8 @@ The [full legal text of CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc
 
 **The CPA Bear name, logo, and bear illustrations.** The name, the bear logo, and the bear illustrations on the home page and in the repository's `apps/web/brand` folder are not licensed for reuse, and neither license grants trademark rights. The [brand guidelines](/brand) say how to write the name, and when to ask before using the rest.
 
+**Other companies' names and logos.** The book and its videos name real companies when they teach from those companies' own filings or from court cases, and the videos show their logos beside the name. Names and logos belong to their owners and are not licensed for reuse. They do not mean that a company sponsors or endorses CPA Bear.
+
 **Quoted and third-party material.** The book quotes and paraphrases standards, statutes, regulations, and the AICPA's CPA Exam Blueprints. That material belongs to its publishers and keeps its own terms, and so do documents by others kept in the repository for reference, such as the blueprint PDF.
 
 **The mobile app.** CPA Bear for Android and iOS is in development, in the repository's `apps/mobile` folder. No license has been chosen for that folder yet, so until one is, neither license covers it and all rights are reserved.
