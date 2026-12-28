@@ -26,7 +26,7 @@ logo lehman-brothers
 image bank 1:1 w=480
 [right]
 list plain
-- @l1 It filed in __@l1b September 2008__
+- @l1 It filed under Chapter 11 // in __@l1b September 2008__
 - @l2 A group at the parent company: // __@l2b general unsecured creditors__
 - @l3 By June 2025, they had gotten // __@l3b* about 44 cents__ on the dollar
 small Lehman Brothers Holdings Inc., Form 8-K, // report as of June 30, 2025
@@ -39,7 +39,7 @@ stack @c1 max=276850 What the trustee has
 - @c2 (hatch) 150000 __@c2b=yellow $150,000__ ;; Nobody gets this
 ```
 
-When a company goes bankrupt, [h0] somebody has to [ti1] hand out what's left. [h1] Some of the people it owes get [h1b] every dollar. [h2] And some get [h2b] only cents. [leh] Take [ti2] Lehman Brothers, the investment bank. [l1] It filed [l1b] in September 2008. [l2] At the parent company, there's a group called [l2b] the general unsecured creditors. [l3] By June 2025, they had gotten [l3b] about 44 cents for each dollar that they were owed. [low] Our company is a lot smaller. [ti3] Lowell Kitchen Supply still owes [o1] [o1b] $276,850, to its bank, its staff, its customers, the IRS, and more. [c1] The trustee has [c1b] $126,850. [c2] So [c2b] $150,000 won't be paid. Who goes without? [title] In this video, we'll work a whole simulation. We'll see [view] what's on the screen, [plan] who's first in line, and [clocks ninety] what the trustee can get back. Then we'll [wages deposits priority] pay everybody with priority, [general cells] split what's left, and [prove] make sure that every dollar went somewhere.
+When a company goes bankrupt, [h0] somebody has to [ti1] hand out what's left. [h1] Some of the people it owes get [h1b] every dollar. [h2] And some get [h2b] only cents. [leh] Take [ti2] Lehman Brothers, the investment bank. [l1] It filed under Chapter 11 [l1b] in September 2008. [l2] At the parent company, there's a group called [l2b] the general unsecured creditors. [l3] By June 2025, they had gotten [l3b] about 44 cents for each dollar that they were owed. [low] Our company is a lot smaller. [ti3] Lowell Kitchen Supply still owes [o1] [o1b] $276,850, to its bank, its staff, its customers, the IRS, and more. [c1] The trustee has [c1b] $126,850. [c2] So [c2b] $150,000 won't be paid. Who goes without? [title] In this video, we'll work a whole simulation. We'll see [view] what's on the screen, [plan] who's first in line, and [clocks ninety] what the trustee can get back. Then we'll [wages deposits priority] pay everybody with priority, [general cells] split what's left, and [prove] make sure that every dollar went somewhere.
 
 ## What is on the screen (view)
 
@@ -86,15 +86,22 @@ list plain
 [left 36]
 image waiting-line 1:1 w=460
 [right]
+big @eac Each group is __@eac2* paid in full__ // before the next one
 list numbers
 - @n1 Family support
 - @n2 __@n2b* Running the case__
 - @n3 New debts, if creditors started it
 - @n4 __@n4b* Pay for work__
+--- @lin
+# And last, __@n8b=yellow everybody else__
+[left 36]
+image waiting-line 1:1 w=460
+[right]
+list numbers from=5
 - @n5 Benefit plans
 - @n6 __@n6b* Deposits__
 - @n7 __@n7b* Taxes__
-- @n8 __@n8b=yellow* Everybody else__
+- @n8 Everybody else: __@n8c=yellow* general claims__
 --- @back
 # The first cell is __@ti3 the last one you fill in__
 [left 34]
@@ -107,7 +114,7 @@ list numbers
 - @s4 Then fill in __@s4b* the bank__
 ```
 
-Who's first in line? The bank isn't in line at all, because it has [ti1] collateral. [b1] It lent [b1b] $150,000. [b2] The equipment behind that loan was sold, and the bank got [b2b] $110,000. [b3] But the other [b3b] $40,000 has nothing behind it. [line] After that, [ti2] there's a line, and each group is paid in full before the next one gets anything. [n1] First is family support, but a company doesn't have any. [n2] Then it's [n2b] the cost of running the case. [n3] Then new debts, but only when creditors started the case. [n4] Then [n4b] pay for work, [n5] benefit plans, [n6] [n6b] deposits, [n7] and [n7b] taxes. [n8] And last, it's [n8b] everybody else. [back] In Part 2, the first cell is the bank's. But it's [ti3] the last one you can fill in. [s1] First, you pay [s1b] every claim with priority. [s2] Then you see [s2b] what's left. [s3] That gives you [s3b] the rate for everybody else, [s4] and only then do you know what [s4b] the bank gets.
+Who's first in line? The bank doesn't start in line, because it has [ti1] collateral. [b1] It lent [b1b] $150,000. [b2] The equipment behind that loan was sold, and the bank got [b2b] $110,000. [b3] But the other [b3b] $40,000 has nothing behind it. [line] After that, [ti2] there's a line, [eac] and each group is [eac2] paid in full before the next one gets anything. [n1] First is family support, but a company doesn't have any. [n2] Then it's [n2b] the cost of running the case. [n3] Then new debts, but only when creditors started the case. [n4] Then [n4b] pay for work. [lin] After those, there are [n5] benefit plans, [n6] [n6b] deposits, [n7] and [n7b] taxes. [n8] And last, it's [n8b] everybody else, with [n8c] general claims. [back] In Part 2, the first cell is the bank's. But it's [ti3] the last one you can fill in. [s1] First, you pay [s1b] every claim with priority. [s2] Then you see [s2b] what's left. [s3] That gives you [s3b] the rate for everybody else, [s4] and only then do you know what [s4b] the bank gets.
 
 ## Three clocks (clocks)
 
@@ -129,6 +136,7 @@ timeline pad=0 -770..30
 - @tl span row=3 gray -730..0 2 years
 - @tl span row=2 gray -365..0 1 year
 - @tl span green -90..0 90 days
+text @ins It was __@ins2=yellow insolvent__ the whole time: it owed more than it owned
 --- @trk
 # The truck was __@ti2=yellow almost a gift__
 [left 38]
@@ -137,7 +145,7 @@ image cheap-truck 1:1 w=490
 list plain
 - @t1 It was worth __@t1b* $40,000__
 - @t2 The president's brother-in-law // paid __@t2b=yellow $5,000__
-- @t3 It was 18 months before: // __@t3b inside the 2 years__
+- @t3 It was about 18 months before: // __@t3b inside the 2 years__
 big @t4! It comes back as // __@t4b* a fraudulent transfer__
 --- @lon
 # The loan was __@ti3 a real debt__
@@ -145,13 +153,13 @@ big @t4! It comes back as // __@t4b* a fraudulent transfer__
 image boss 1:1 w=470
 [right]
 list plain
-- @p1 Lowell Kitchen Supply repaid // its president __@p1b* $60,000__
-- @p2 That was __@p2b=black 117 days__ before
+- @p1 The president had lent it // __@p1b* $60,000__, with no collateral
+- @p2 It was repaid __@p2b=black 117 days__ before
 - @p3 But the president is __@p3b=yellow an insider__
 big @p4! It comes back as // __@p4b* a preference__
 ```
 
-Part 1 is about time. [ti1] How far back can the trustee go? [d1] If Lowell paid one creditor ahead of the others, that's called [d1c] a preference, and it's [d1b] 90 days. [d2] For an insider, it's [d2b] a whole year. [d3] And if it sold something for much less than it was worth, that's [d3c] a fraudulent transfer, and it's [d3b] 2 years. [tl] So count back from [ti4] September 14, 2026, [f0] when it filed. [tr] In [trb] March 2025, Lowell sold a truck. [pl] And in [plb] May 2026, it paid back a loan. It was insolvent the whole time. [trk] Look at the truck. [t1] It was worth [t1b] $40,000, [t2] and the president's brother-in-law [ti2] got it for [t2b] $5,000. [t3] That was 18 months before, so it's [t3b] inside the 2 years. [t4] It comes back as [t4b] a fraudulent transfer. [lon] The loan was different. It was [ti3] a real debt, [p1] and Lowell paid its president [p1b] $60,000, which is what it owed. [p2] That was [p2b] 117 days before. For most creditors, that's safe. [p3] But a president is [p3b] an insider, so the clock is a year. [p4] It comes back as [p4b] a preference.
+Part 1 is about time. [ti1] How far back can the trustee go? [d1] If Lowell paid one creditor ahead of the others, that's called [d1c] a preference, and it's [d1b] 90 days. [d2] For an insider, it's [d2b] a whole year. [d3] And if it sold something for much less than it was worth, that's [d3c] a fraudulent transfer, and it's [d3b] 2 years. [tl] So count back from [ti4] September 14, 2026, [f0] when it filed. [tr] In [trb] March 2025, Lowell sold a truck. [pl] And in [plb] May 2026, it paid back a loan. [ins] It was [ins2] insolvent the whole time, so it owed more than it owned. [trk] Look at the truck. [t1] It was worth [t1b] $40,000, [t2] and the president's [ti2] brother-in-law got it for only [t2b] $5,000. [t3] That was about 18 months before, so it's [t3b] inside the 2 years. [t4] It comes back as [t4b] a fraudulent transfer. [lon] The loan was different. It was [ti3] a real debt, [p1] because the president had lent Lowell [p1b] $60,000, with no collateral. And Lowell paid back all of it. [p2] That was [p2b] 117 days before. For most creditors, that's safe. [p3] But a president is [p3b] an insider, so the clock is a year. [p4] It comes back as [p4b] a preference.
 
 ## Inside the 90 days (ninety)
 
@@ -292,7 +300,7 @@ bridge h=430 $
 - @z5 (total) What is left | ((@z5b 50,000))
 ```
 
-Now go down the line. Everybody with priority [ti1] is paid in full. [z1] The trustee and the accountants get [z1b] $26,000. [z2] Pay is Maria's part and Rob's part, [z2b] $26,550. [z3] Deposits are Hannah's part and Ken's, [z3b] $6,300. [z4] And the IRS gets [z4b] $18,000 for 2025, because that tax is recent. [z6] That's [z6b] $76,850. [lef] So take the cash, [z7] [z7b] pay all of that, [z5] [ti2] and what's left is [z5b] $50,000.
+Now go down the line. Everybody with priority [ti1] is paid in full. [z1] The trustee and the accountants get [z1b] $26,000. [z2] Pay is Maria's part and Rob's part, [z2b] $26,550. [z3] Deposits are Hannah's part and Ken's, [z3b] $6,300. [z4] And the IRS gets [z4b] $18,000 for 2025, because that tax is recent. [z6] Altogether, that's [z6b] $76,850. [lef] So take the cash, [z7] [z7b] pay all of that, [z5] [ti2] and what's left is [z5b] $50,000.
 
 ## Everybody else (general)
 
@@ -374,7 +382,7 @@ recap
 - @r5 :check: Add it all up | __@r5b* Every dollar__ goes to somebody
 ```
 
-Take [ti1] five habits to the next one. [r1] Count the days back from the filing: [r1b] 90 days, 1 year, or 2 years. [r2] Split every claim in two, [r2b] the part with priority, and the rest. [r3] Check who it is, when it was, and the limit. [r3b] Each of those moved somebody down the line. [r4] Find the rate last, [r4b] because it comes from what's left. [r5] And add it all up, so that [r5b] every dollar goes to somebody.
+Take [ti1] five habits to the next one. [r1] Count the days back from the filing: [r1b] 90 days, 1 year, or 2 years. [r2] Split every claim in two, [r2b] the part with priority, and the rest. [r3] Check who it is, when it was, and the limit. [r3b] Coral Bay, Tom, and Rob each had a claim that moved down the line. [r4] Find the rate last, [r4b] because it comes from what's left. [r5] And add it all up, so that [r5b] every dollar goes to somebody.
 
 ## Where to go next (outro)
 

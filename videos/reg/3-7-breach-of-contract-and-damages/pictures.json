@@ -1,9 +1,9 @@
 {
   "stadium-seats": {"shape": "square", "shows": "Two empty green folding stadium seats side by side on a small piece of gray concrete stand with one step, on a tile. No bears, no numbers, and no logos."},
-  "joy": {"shape": "square", "heads": [[0.4, 0.03]], "bears": ["panda"], "shows": "A giant panda in a green cap and a gray vest, with a silver whistle on a cord around its neck, stands in front of a small green camping tent and waves with one paw."},
+  "joy": {"shape": "square", "heads": [[0.7, 0.03]], "bears": ["panda"], "shows": "A giant panda in a green cap and a gray vest, with a silver whistle on a cord around its neck, stands in front of a small green camping tent and waves with one paw."},
   "empty-hall": {"shape": "square", "shows": "A big wooden hall that is only half built, with four bare plank walls, gaps for the windows, and no roof at all, so that the empty inside can be seen from above. A wooden ladder and a small stack of planks lie forgotten on the grass in front of it, on a tile. No bears and no words."},
   "camp": {"shape": "square", "shows": "Three small green and white camping tents in a half circle around a ring of logs to sit on, with two pine trees behind them, on a tile of grass. No fire, no bears, and no words."},
   "film-crew": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a gray cap stands behind a big charcoal film camera on a tripod and looks into it, with one tall studio lamp and an empty green folding chair beside it, on a tile. No words."},
   "painting": {"shape": "square", "shows": "One old painting of a green valley with a river, in a wide, richly carved gold frame, standing on a wooden easel with a low gray rope barrier in front of it, on a tile. No words."},
-  "cook": {"shape": "square", "heads": [[0.5, 0.02]], "bears": ["polar"], "shows": "A polar bear in a tall white cook's hat and a green apron stands behind a big silver soup pot on a wooden table and holds up a wooden spoon, with a few carrots and a loaf of bread beside the pot."}
+  "cook": {"shape": "square", "heads": [[0.62, 0.02]], "bears": ["polar"], "shows": "A polar bear in a tall white cook's hat and a green apron stands behind a big silver soup pot on a wooden table and holds up a wooden spoon, with a few carrots and a loaf of bread beside the pot."}
 }
