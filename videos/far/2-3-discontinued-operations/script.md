@@ -95,7 +95,7 @@ strip 1
 cards h=230 logos=58 cut=scissors
 - @g1 ![scanner] {ge-healthcare} ;; Health care, 2023
 - @g2 ![windmills] {ge-vernova} ;; Power, 2024
-- @ge ![jetengine] {general-electric} ;; @jet Jet engines, kept
+- @ge ![jetengine] {general-electric} ;; @jet ((@jet+1.15 Jet engines, kept))
 text @ge2 The two that left went into __@ge2+0.8 discontinued operations__
 --- @ibm
 # IBM split off Kyndryl
