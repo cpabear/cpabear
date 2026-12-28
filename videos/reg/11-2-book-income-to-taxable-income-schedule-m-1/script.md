@@ -1,195 +1,308 @@
 ---
 number: 11.2
 title: From book income to // taxable income: Schedule M-1
-subtitle: Undo what the return does not count
+subtitle: A form that explains, a line at a time, why the two are different
 bear: checklist
-years: as recorded
+voice: Rob
+spoken: shine
 ---
 
-## Two answers for one year (hook)
+## One page between two incomes (hook)
 
 ```screen
-[left 44]
-image two-folders 4:3 ;; Two bears across a desk, an accountant and a tax examiner, each holding up a folder and looking puzzled at the other's
+# What is __@ti1 Schedule M-1__?
+[left 38]
+image tax-return 1:1 w=480
 [right]
-# How much did Polar make in 2026?
-table
-- @a On its books | $400,000
-- @b On its tax return | $473,000
-- @c The gap | $73,000
-text @ask Is one of them **wrong**?
-```
-
-How much did Polar Co. make in 2026? [a] Its books say $400,000. [b] Its tax return says $473,000. It's the same company, and the same year. So where did [c] the other $73,000 come from, [ask] and is one of them wrong? No. Books and tax just follow different rules. [title] But the government wants to see how you get from one to the other, on a form called Schedule M-1. In this video, you'll fill one in.
-
-## Add or subtract (grid)
-
-```screen
-# Who counted it, the books or the return?
-table | Only on the books | Only on the return
-- @inc Income | @i1 Subtract ;; Municipal bond interest | @i2 Add ;; Rent paid in advance
-- @exp Expense | @e1 Add ;; A fine | @e2 Subtract ;; Extra tax depreciation
-text @test Start from the books, and **end at the return**
-```
-
-You don't need to memorize a list. For each item, ask who counted it. Was it only the books, or only the return? [test] And remember where you're going. You start from the books, and you want to end at the return. [inc] Take income first. [i1] Interest on a municipal bond is income on the books, but the return doesn't tax it. So take it out. [i2] When a tenant pays next year's rent early, it's the other way around. The return taxes it now, and the books wait. So put it in. [exp] Expenses are the mirror image. [e1] A fine lowered book income, but you can't deduct it, so add it back. [e2] And when the return takes more depreciation than the books do, subtract the extra. That's the whole form, in four boxes.
-
-## The first adjustment (tax)
-
-```screen
-# Net income already has the tax taken out
-table Polar's books | Amount
-- @b1 Income before federal income tax | $500,000
-- (hl@no) @b2 Federal income tax | (100,000)
-- (total) @b3 Net income | $400,000
-text @add So the first step is to **add back the $100,000**
-note @trap Check the starting point ;; If the question starts before tax, there is nothing to add back
-```
-
-Before you use the boxes on Polar, look at where you start. [b3] Net income is $400,000. That's after tax. [b1] Polar made $500,000 before tax, [b2] and the books took out $100,000 of federal income tax. [no] But a company can't deduct its federal income tax on its federal income tax return. It's an expense on the books only, [add] so add it back. [trap] And here's a trap. Sometimes the question gives you book income before tax. Then the tax was never taken out, so don't add it back.
-
-## Your turn with Polar (try)
-
-```screen
-# What is Polar's taxable income?
-[left 60]
-table
-- @f1 Net income, after tax | $400,000
-- @f2 Federal income tax expense | $100,000
-- @f3 Tax-exempt interest | $15,000
-- @f4 Premiums on officers' life insurance | $8,000
-- @f5 Extra tax depreciation | $25,000
-- @f6 Fines | $5,000
-[right]
-countdown
-```
-
-Here's everything you need for Polar. [f1] Its net income, [f2] and its federal income tax. [f3] It earned $15,000 of interest on municipal bonds. [f4] It paid $8,000 for life insurance on its officers, and Polar is the one that collects. [f5] Its tax depreciation was $25,000 more than its book depreciation. [f6] And it paid $5,000 of fines. Put each one in its box. [stop] Stop the video here, and work it out. [pause 8]
-
-## Polar, one step at a time (bridge)
-
-```screen
-# From $400,000 on the books to $473,000
-bridge h=470 min=350 max=520 $
-- @a (start) Net income | 400
-- @b Federal income tax | +100
-- @c Life insurance | +8
-- @d Fines | +5
-- @e Tax-exempt interest | -15
-- @f Extra depreciation | -25
-- @g (total) Taxable income | 473
-small @a In thousands of dollars. The bars start at $350.
---- @wrong
-# Three ways to miss it
-table If you got | You probably
-- @x1 $373,000 | Left out the federal income tax
-- @x2 $503,000 | Added the tax-exempt interest
-- @x3 $523,000 | Added the depreciation
-```
-
-[a] Start with net income, $400,000. [b] Add back the federal income tax, $100,000. [c] Next, the life insurance. When a company will collect on the policy, it can't deduct the premiums. The books took them as an expense, so add back $8,000. [d] The fines work the same way. Add $5,000. Now the ones that go down. [e] The books counted $15,000 of interest that the return never taxes, so subtract it. [f] And the return takes $25,000 of depreciation that the books don't have yet. Subtract that, too. [g] You land on $473,000, and now you know where the gap came from. [wrong] If you missed it, check here. [x1] $373,000 leaves out the federal income tax. [x2] $503,000 adds the interest. The word income makes people want to add it, but it's already in there. [x3] And $523,000 adds the depreciation. The return deducts more, so taxable income has to go down.
-
-## The form itself (form)
-
-```screen
-# The same steps, in the order of the form
-[left 62]
-doc Schedule M-1 ;; Polar Co., 2026
-- @l1 1. Net income per books | 400,000
-- @l2 2. Federal income tax per books | 100,000
-- @l5 5. Expenses not on this return | 13,000
-- (total) @l6 6. Total | 513,000
-- @l7 7. Income not on this return | 15,000
-- @l8 8. Deductions not on the books | 25,000
-- (total) (hl@l10+0.6) @l10 10. Line 6, less lines 7 and 8 | 473,000
-[right]
+big @sm A short part of Form 1120, // __@sm2 a corporation's tax return__
 list plain
-- @up Lines 1 to 5 **add**
-- @dn Lines 7 and 8 **subtract**
-- @l3 Line 3: a net capital loss
-- @l4 Line 4: income only on the return
-```
-
-Here's how it looks on the form. [l1] Line 1 is net income, [l2] and line 2 is the federal income tax. [l5] Line 5 has the expenses that the return won't take, so the insurance and the fines go together, $13,000. [up] Everything down to there adds, [l6] for $513,000. [l7] Line 7 is income that the return doesn't count. [l8] Line 8 is deductions that the books don't have. [dn] Those two subtract. [l10] And line 10 is your answer, $473,000. Polar didn't need two of the lines. [l3] Line 3 is for a net capital loss, which a corporation can't deduct this year. [l4] And line 4 is for income that only the return counts, like that early rent.
-
-## What stays off the form (off)
-
-```screen
-# Three things that do not belong on it
-table | Why not
-- @s State income tax | The return deducts it, too
-- @d Dividends-received deduction | It comes ==@stop after Schedule M-1 ends==
-- @n Net operating loss deduction | It comes after, too
---- @who
-# Big companies file a longer one
-timeline 0..20 pad=60
-- @ten 10 $10 million ;; Total assets on the last day of the year
-- @m1 span green 0..10 Schedule M-1
-- @m3 span gray 10..20 Schedule M-3
-text @split Schedule M-3 splits each difference into **temporary** and **permanent**
-```
-
-Now, what doesn't go on it? The exam likes to offer you these. [s] State income tax. The books deduct it, and so does the return, so there's no difference to explain. [d] The dividends-received deduction. That one is only on the return, so you'd think it belongs in a box. But Schedule M-1 [stop] stops at taxable income before special deductions, and this is one of them. [n] It stops before the deduction for a net operating loss, too. [who] And not every company files this form. [ten] Look at total assets on the last day of the year. [m1] Under $10 million, it's Schedule M-1, and the very smallest can skip even that. [m3] At $10 million or more, it's Schedule M-3. [split] That one is a lot longer, and it splits every difference into temporary and permanent. The steps are the same.
-
-## Two adjustments for one asset (goodwill)
-
-```screen
-# Goodwill: the return is steady, and the books wait
-text @buy Bear's goodwill: $900,000 ÷ 15 years
-columns h=380 $
-- (legend) gray Amortized on the return
-- (legend) green Written down on the books
-- @y1 2026 | 60000 | 0
-- @y2 2027 | 60000 | 0
-- @y3 2028 | 60000 | @imp 200000
---- @adj
-# In 2028, Bear needs two adjustments
-table Schedule M-1 | 2026 | 2027 | 2028
-- @m1 Only on the return | (60,000) | (60,000) | (60,000)
-- @m2 Only on the books | 0 | 0 | 200,000
-- (total) @m3 Adjustment | (60,000) | (60,000) | 140,000
-```
-
-Some items need two adjustments in the same year. Goodwill is the one to know. In January 2026, Bear Co. buys a competitor's assets, and [buy] $900,000 of the price is for goodwill. On the return, Bear takes it over 15 years. [y1] That's $60,000 a year. [y2] On the books, a public company doesn't amortize goodwill at all. It waits, and tests it for impairment. [y3] Then in 2028, [imp] the books write off $200,000. [adj] So what goes on Schedule M-1? [m1] Every year, there's $60,000 that's only on the return, so subtract it. [m2] In 2028, there's a $200,000 loss that's only on the books, so add it back. And don't stop subtracting the $60,000. [m3] For 2028, that's a net addition of $140,000.
-
-## The whole form on one screen (recap)
-
-```screen
-# From book income to taxable income
-recap
-- @r1 Net income | @r1 Check: after tax, or before?
-- @r2 Federal income tax | @r2b Add, if it was taken out
-- @r3 Expenses only on the books | @r3b Add
-- @r4 Income only on the return | @r4b Add
-- @r5 Income only on the books | @r5b Subtract
-- @r6 Deductions only on the return | @r6b Subtract
-```
-
-Here's all of it. [r1] Start with net income, and check whether it's after tax or before. [r2] If the federal income tax was taken out, [r2b] add it back. [r3] Expenses that are only on the books, [r3b] add. [r4] Income that's only on the return, [r4b] add. [r5] Income that's only on the books, [r5b] subtract. [r6] And deductions that are only on the return, [r6b] subtract. Then stop, before the special deductions.
-
-## Your turn (question)
-
-Now you try one from the book. Panda has some goodwill, and this year, something happened to it on the books. Find what's only on the books, and what's only on the return, and put the two together. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Panda adds one amount and subtracts the other
-[left 54]
-table Panda's goodwill | Adjustment
-- @a Impairment loss ;; Only on the books | $400,000
-- @b Amortization ;; Only on the return | (100,000)
-- (total) @c Net addition | $300,000
+- @st Starts with __@st+0.4 net income on the books__
+- @en Ends with __@en+0.4 taxable income__
+- @wy Says __@wy+0.6* why they are different__
+--- @am
+# Amazon in 2025: __@ti2 two very different numbers__
+logo amazon
+[left 38]
+image packages 1:1 w=480
 [right]
-answers
-- @ok Add $300,000
-- @x1 Subtract $100,000 ;; Lets the return deduct the loss
-- @x2 Subtract $300,000 ;; Backward
-- @x3 Add $400,000 ;; Leaves out the amortization
+table United States, 2025 | Billions
+- @am1 Income before income taxes | ((@am2 $89.5))
+- @am3 Current federal income tax expense | ((@am4 $1.2))
+small Rounded, from Amazon's annual report for 2025
+--- @ex
+# Amazon __@ti3 explains the gap__
+logo amazon
+big @q1 "Our U.S. taxable income is __@q1b=line reduced by accelerated depreciation deductions__"
+list plain
+- @cr Then __@cr+0.2* tax credits__ took some of the tax away
+- @df Another __@df+0.2 $11.1 billion__ of federal tax was deferred
+- @m3 A company this size files __@m3b Schedule M-3__, a longer form
+small Amazon's annual report for 2025
 ```
 
-[a] The impairment loss is only on the books. It lowered book income by $400,000, and the return doesn't allow it, so add it back. [b] The amortization is only on the return. That's $100,000 more of deductions, so subtract it. [c] Together, that's a net addition of $300,000. [ok] Now the wrong answers. [x1] The first one subtracts the amortization, but it forgets that the impairment loss isn't deductible. [x2] The second one has the right amount, going the wrong way. The books took the bigger hit, so taxable income has to be higher than book income. [x3] And the third one adds back the loss, but forgets that the return is still taking its $100,000.
+Schedule M-1 [sm] is a short part of Form 1120, [sm2] a corporation's tax return. [st] It starts with the net income on the company's books. [en] It ends with taxable income. [wy] And every line between them says why the two are different. So [ti1] it's a bridge, from one number to the other. [am] How far apart can they be? [am1] In 2025, Amazon made [am2] $89.5 billion in the United States, before income taxes. [am3] The current part of its federal income tax expense [ti2] was [am4] $1.2 billion. [ex] There's no mistake there, and [ti3] Amazon explains it. [q1] It says that its taxable income is [q1b] "reduced by accelerated depreciation deductions." [cr] Then tax credits took away some of the tax, [df] and another $11.1 billion was deferred. [m3] A company this big files [m3b] a longer form, Schedule M-3. The short one works the same way, so let's learn that. [title] In this video, we'll learn [rule] one rule that works on every line. Then we'll fill in the form for a small company: [tax] its own income tax, [gaps] a loss and an early payment, [five] some expenses, and [less] what comes off. That gets us to [last] taxable income. We'll finish with [good] an item that needs two lines, and [who] who files the form.
+
+## One rule for every line (rule)
+
+```screen
+# The company __@ti1 makes drums__
+[left 38]
+image drum-shop 1:1 w=500
+[right]
+big @pa Panda Industries, 2026
+list plain
+- @pa1 Net income on its books: __@pa2* $306,000__
+- @pa3 After its expenses, and __@pa4 its own income tax__
+- @pa5 Line 1, __@pa5+0.2 the first line of the form__
+--- @gr
+# __@ti2 Who counted it__?
+table | On the books only | On the return only
+- @g1 Income | @g1b __@g1b+0.2=yellow* Take it away__ | @g2 __@g2+0.6* Add it__
+- @g3 An expense | @g3b __@g3b+0.2* Add it back__ | @g4 __@g4+0.8=yellow* Take it away__
+text @g5 You are changing the books' number __@g5b into the return's number__
+--- @fm
+# The form has __@ti3 two halves__
+buckets h=190
+- @ad ![ledger] __@ad+0.2 Lines 2 to 5: add__
+  - @ad1 Expenses on the books only
+  - @ad2 Income on the return only
+- @su ![tax-return] __@su+0.2 Lines 7 and 8: take away__
+  - @su1 Income on the books only
+  - @su2 Deductions on the return only
+```
+
+Here's our company. [pa] Panda Industries [ti1] makes drums. [pa1] In 2026, the net income on its books is [pa2] $306,000. [pa3] That's after all of its expenses, and also after [pa4] its own income tax. [pa5] And it goes on line one. [gr] From here, we have to change the books' number into the return's number, and for each item you only ask [ti2] who counted it. [g1] Take income first. If only the books counted it, [g1b] take it away. [g2] If only the return counts it, add it. [g3] Now an expense. If only the books took it, it already made our number smaller, [g3b] so add it back. [g4] And if only the return takes it, take it away. [g5] Each time, you're [g5b] moving toward the return. [fm] The form follows [ti3] the same idea, in two halves. [ad] You add on lines two to five: [ad1] expenses that only the books took, [ad2] and income that only the return counts. [su] You take away on lines seven and eight: [su1] income that only the books counted, [su2] and deductions that only the return takes.
+
+## The tax itself comes first (tax)
+
+```screen
+# Net income is what is left __@ti1 after the tax__
+stack @bt max=390000 Panda Industries, before federal income tax: __@bt2 $390,000__
+- @ni gray 306000 __@ni+0.2 $306,000__ ;; Net income, on line 1
+- @ta green 84000 __@ta+0.2* $84,000__ ;; Federal income tax
+text @nd The tax return __@nd+0.4=yellow does not deduct__ federal income tax, so __@nd2* add it back__
+--- @cu
+# Line 2 takes __@ti2 both parts__ of the tax
+table Federal income tax on the books | 2026
+- @cu1 Current, for __@cu1+0.4 this year's return__ | $73,500
+- @cu2 Deferred, to be __@cu2+0.3 paid later__ | 10,500
+- (total) @cu3 Line 2, added back | ((@cu3b $84,000))
+--- @tr
+# Read __@ti3=yellow where the question starts__
+buckets h=200
+- @t1 ![ledger] __@t1+0.4 Net income__
+  - @t2 The tax is __@t2+0.4 already taken off__
+  - @t3 __@t3+0.2* Add it back__
+- @t4 ![report] __@t4+0.3 Income before tax__
+  - @t5 The tax was __@t5+0.3 never taken off__
+  - @t6 __@t6+0.3=yellow* Nothing to add__
+```
+
+Line two is the company's own federal income tax. [bt] Before that tax, Panda made [bt2] $390,000. [ta] The tax on its books was $84,000, [ti1] [ni] and that's how it got to net income of $306,000. [nd] But a corporation can't deduct its federal income tax on its tax return. Only the books took it, so [nd2] add it back. [cu] And add back [ti2] both parts. [cu1] The current part, for this year's return, [cu2] and the deferred part, which is paid later. [cu3] Together, that's [cu3b] $84,000. [tr] This is also where the exam likes to set a trap, so read [ti3] where the question starts. [t1] If it gives you net income, [t2] the tax has already been taken off, [t3] so you add it back. [t4] If it gives you income before tax, [t5] nobody took it off, [t6] so there's nothing to add.
+
+## A loss, and an early payment (gaps)
+
+```screen
+# Line 3: a loss that __@ti1 has to wait__
+[left 38]
+image share-drop 1:1 w=480
+[right]
+big @lo Lost __@lo2 $10,000__ on shares // in a guitar maker
+list plain
+- @lo3 The books __@lo3+0.4 take it now__
+- @lo4 The return needs __@lo4b* a capital gain__ to use it against
+- @lo5 It can go back __@lo5+0.4 3 years__, or forward __@lo6 5__
+--- @ba
+# Line 4: money that __@ti2 came early__
+[left 38]
+image marching-band 1:1 w=500
+[right]
+big @ba1 A school band paid __@ba2 $15,000__ // in December
+list plain
+- @ba3 The drums are delivered __@ba3+0.5 in March__
+- @ba4 The books __@ba4+0.4 wait until then__
+- @ba5 The return counts it __@ba5+0.6* when it is paid__
+- @ba6 Panda Industries __@ba6+0.6=yellow has not chosen__ to wait a year
+--- @nx
+# Next year, it __@ti4 goes the other way__
+table The band's money | 2026 | 2027
+- @nx1 On the books | 0 | $15,000
+- @nx2 On the return | $15,000 | 0
+- (total) @nx3 On Schedule M-1 | @nx3 __@nx3b Add $15,000__ ;; line 4 | @nx4 __@nx4b=yellow* Take away $15,000__ ;; line 7
+--- @fo
+# The form __@ti3 so far__
+doc Schedule M-1 ;; Panda Industries, 2026
+- 1. Net income on the books | $306,000
+- 2. Federal income tax | 84,000
+- @fo3 3. __@fo3+0.3 Capital losses over capital gains__ | 10,000
+- @fo4 4. __@fo4+0.3 Income not on the books yet__ | 15,000
+```
+
+Line three is for capital losses. [lo] Panda sold some shares that it owned in a guitar maker, and lost [lo2] $10,000. [lo3] The books take the loss now. [lo4] But on its return, a corporation can use a capital loss only against [lo4b] a capital gain, and this year, it has none. So the loss [ti1] has to wait. [lo5] It can go back three years, or forward [lo6] five. For now, add it back. [ba] Line four is income that the return counts first. [ba1] In December, a school band paid Panda [ba2] $15,000 [ti2] for drums. [ba3] They'll be delivered in March, [ba4] and the books wait until then. [ba5] The return counts the money when it's paid. [ba6] Panda could have chosen to wait until next year, but it didn't. So add it. [nx] Next year, this one [ti4] goes the other way. [nx1] The drums are delivered, so the books have $15,000 of income, [nx2] but the return already counted it. [nx3] So this year, [nx3b] you add it on line four, [nx4] and next year, you [nx4b] take it away on line seven. [fo] Here's the form [ti3] so far, with [fo3] the loss on line three, and [fo4] the band's money on line four.
+
+## Expenses that only the books took (five)
+
+```screen
+# Line 5: __@ti1 three expenses__ to add back
+cards h=270
+- @me ![drum-lunch] Business meals ;; __@me2 $10,000__, half of the cost
+- @li ![insurance] Life insurance ;; __@li2 $8,000__, paid for the officers
+- @lb ![statehouse] Lobbying ;; __@lb2 $4,000__, all of it
+--- @hf
+# For meals, add back __@ti2 only the half__
+stack @hf max=20000 Lunches with music store owners: __@hf1 $20,000__
+- @hf2 gray 10000 $10,000 ;; The return __@hf2+0.4 deducts it__, too
+- @hf3 green 10000 $10,000 ;; __@hf3+0.2* On line 5__
+--- @sx
+# Everything __@ti3 that was added__
+doc Schedule M-1 ;; Panda Industries, 2026
+- 1. Net income on the books | $306,000
+- 2. Federal income tax | 84,000
+- 3. Capital losses over capital gains | 10,000
+- 4. Income not on the books yet | 15,000
+- @sx5 5. __@sx5+0.3 Expenses not deducted on the return__ | 22,000
+- (total) @sx6 6. Lines 1 to 5, added up | __@sx6b $437,000__
+--- @ns
+# There is __@ti4=yellow no line for state income tax__
+buckets h=200
+- @s1 ![statehouse] __@s1+0.1 State income tax__
+  - @s2 On the books: __@s2+0.2 an expense__
+  - @s3 On the return: __@s3+0.3* a deduction__
+- @s4 ![government] __@s4+0.2 Federal income tax__
+  - @s4+0.6 On the books: an expense
+  - @s5 On the return: __@s5+0.3=yellow* never deducted__
+```
+
+Line five is for expenses that the books took, and the return won't. [ti1] Panda has three. [me] Business meals, [me2] $10,000. [li] Life insurance on its officers, [li2] $8,000. If one of them dies, the company collects, so it can't deduct the premiums. [lb] And lobbying, [lb2] $4,000, for more music in schools. [hf] Look again at the meals. Panda spent [hf1] $20,000 on lunches with music store owners. [hf2] The return deducts half of that, just as the books do. [hf3] So [ti2] only the other half goes on line five. [sx] Now put them on the form. [sx5] Line five is $22,000. [sx6] And line six adds up [ti3] everything so far: [sx6b] $437,000. [ns] Did you notice what isn't here? [ti4] There's no line for state income tax. [s1] It's an expense on the books, [s2] and [s3] the return deducts it, too. The two sides agree, so leave it alone. [s4] Only the federal tax [s5] gets added back.
+
+## What comes off (less)
+
+```screen
+# Line 7: interest that is __@ti1 never taxed__
+[left 38]
+image bandstand 1:1 w=500
+[right]
+big @bo City bonds paid __@bo2 $12,000__
+list plain
+- @bo3 The town built __@bo3+0.4 a bandstand__
+- @bo4 The books have __@bo4+0.4 the income__
+- @bo5 The return leaves it out, so __@bo5+0.8* take it away__
+--- @mc
+# Line 8: only __@ti2 the extra depreciation__
+[left 38]
+image drum-machine 1:1 w=480
+[right]
+big @mc1 A machine for __@mc2 $90,000__
+table Depreciation for 2026 | Amount
+- @mc3 On the return, at 100% | $90,000
+- @mc4 On the books | 15,000
+- (total) @mc5 Line 8 | ((@mc6 $75,000))
+--- @ny
+# The next year, the machine is __@ti4 on line 5__
+table Depreciation for 2027 | Amount
+- @ny1 On the return | 0
+- @ny2 On the books | $15,000
+- (total) @ny3 Line 5, __@ny3b* added back__ | ((@ny4 $15,000))
+text @ny5 Look at which side is bigger __@ny5b this year__, not at the name of the item
+--- @nn
+# Lines 7 and 8 __@ti3 come off together__
+doc Schedule M-1 ;; Panda Industries, 2026
+- 6. Lines 1 to 5, added up | $437,000
+- @nn7 7. __@nn7+0.2 Income not on the return__ | 12,000
+- @nn8 8. __@nn8+0.2 Deductions not on the books__ | 75,000
+- (total) @nn9 9. Lines 7 and 8, added up | __@nn9b $87,000__
+```
+
+Now the second half, which comes off. [bo] Line seven is interest from city bonds, [bo2] $12,000. [bo3] The town used that money to build a bandstand. [bo4] The books have the interest as income, but it's [ti1] never taxed. [bo5] The return leaves it out, so take it away. [mc] Line eight is depreciation. [mc1] In 2026, Panda bought a machine that cuts drum shells, for [mc2] $90,000. [mc3] The return deducts all of it this year, [mc4] and the books take $15,000. That much is already in our number. So line eight gets [ti2] only the extra, [mc5] and that's [mc6] $75,000. [ny] In 2027, the machine moves. [ny1] The return has nothing left to deduct, [ny2] but the books still take $15,000. [ny3] Now it's an expense that only the books have, so it's [ti4] on line five, and [ny3b] you add back [ny4] $15,000. [ny5] So don't learn that depreciation always comes off. Look at which side is bigger [ny5b] this year. [nn] On the form, [nn7] there's the interest, [nn8] and there's the depreciation. [ti3] [nn9] Together, they take away [nn9b] $87,000.
+
+## The last line (last)
+
+```screen
+# Line 10: __@ti1 $350,000 of taxable income__
+bridge h=440 $ max=470000
+- @e1 (start) Line 1: net income | ((@e1+0.5=black 306000))
+- @e2 Line 2: // federal tax | ((@e2+0.4 +84000))
+- @e3 Lines 3 to 5: // added | ((@e3+0.4 +47000))
+- @e4 Lines 7 and 8: // taken away | ((@e4+0.4 -87000))
+- @e5 (total) Line 10: // taxable income | ((@e5+0.3 350000))
+--- @wr
+# Three mistakes, and __@ti2=yellow the answers they give__
+table If your answer is | You probably
+- @w1 ((@w1+0.4=black $266,000)) | @w1b Forgot to __@w1b+0.4=yellow add back the tax__
+- @w2 ((@w2+0.4=black $374,000)) | @w2b __@w2b+0.2=yellow Added the interest__, instead of taking it away
+- @w3 ((@w3+0.4=black $500,000)) | @w3b __@w3b+0.2=yellow Added the depreciation__, instead of taking it away
+--- @db
+# The wrong direction __@ti4 counts twice__
+table Added, instead of taken away | Amount | Off by
+- @db1 The interest | $12,000 | ((@db1b=black $24,000))
+- @db2 The depreciation | 75,000 | ((@db2b=black 150,000))
+text @db3 Off by double an amount on the form? __@db3b* Check that line__
+--- @af
+# Two deductions __@ti3 come after line 10__
+cards h=270
+- @af1 ![shares] Dividends-received deduction ;; For dividends __@af1b from another corporation__
+- @af2 ![calendar] Net operating loss deduction ;; For __@af2b losses from earlier years__
+text @af3 Never __@af3+0.4=yellow* put them on Schedule M-1__
+```
+
+Let's see the whole trip. [e1] We started with $306,000 of net income. [e2] The federal tax added $84,000, [e3] and lines three to five added $47,000. [e4] Then $87,000 came off. [e5] That leaves $350,000, and [ti1] that's line ten, taxable income. [wr] The exam usually offers you [ti2] some wrong answers, too. [w1] $266,000 means that you [w1b] forgot to add back the federal tax. [w2] $374,000 means that you [w2b] added the bond interest. [w3] And if you got $500,000, you [w3b] added the depreciation. [db] Those last two are the same mistake. The amount is right, and the direction is wrong, and that [ti4] counts twice. [db1] Adding the interest puts you off by [db1b] $24,000, [db2] and adding the depreciation, by [db2b] $150,000. [db3] So if you're ever off by double an amount on the form, [db3b] check that line first. [af] One more thing about line ten. [ti3] Two deductions come after it. [af1] The dividends-received deduction, for a corporation that gets dividends [af1b] from another corporation. [af2] And the net operating loss deduction, for [af2b] losses from earlier years. [af3] They're real deductions, but you'll never put them on Schedule M-1.
+
+## One item, on two lines (good)
+
+```screen
+# Buying a business adds __@ti1 goodwill__
+[left 38]
+image cymbals 1:1 w=480
+[right]
+big @cy In January 2027, Panda Industries // buys a small cymbal maker's business
+list plain
+- @cy2 It pays for __@cy2+0.5 $300,000 of goodwill__
+- @cy3 The return deducts it __@cy3+0.4* over 15 years__
+- @cy4 The books __@cy4+0.3 wait for a loss in value__
+--- @tw
+# In 2029, goodwill is on __@ti2* two lines__
+table Goodwill in 2029 | Line | Amount
+- @tw1 The loss in value, on the books only | @tw2 5, added | +$120,000
+- @tw3 One year of the 15, on the return only | @tw4 8, taken away | -20,000
+- (total) @tw5 Together | | ((@tw5b +$100,000))
+small A private company may choose to amortize goodwill on its books
+```
+
+Some items need two lines, and [ti1] goodwill is the one to know. [cy] In January 2027, Panda buys the business of a small cymbal maker, [cy2] and $300,000 of the price is goodwill. [cy3] The return deducts that over 15 years, $20,000 a year. [cy4] Panda's books don't do that. They only take an expense if the goodwill loses value. [tw] Now say that in 2029, it does, [tw1] and the books take a loss of $120,000. The return doesn't allow that, [tw2] so add it back, on line five. [tw3] And the return still has its $20,000, which isn't on the books, [tw4] so take that away, on line eight. [tw5] Together, that's [tw5b] $100,000 more taxable income, from one item, [ti2] on two lines.
+
+## Which form a company files (who)
+
+```screen
+# The size of the company __@ti1 picks the form__
+fork
+- @f1 Does it have $250,000 or more // in __@f1b receipts or assets__? | @f1n No > It can skip both
+- @f2 Does it have $10 million or more // in __@f2b* total assets__? | @f2n No > Schedule M-1
+- @f3 (end) Schedule M-3
+text @f4 Count total assets on __@f4+0.3* the last day of the year__
+--- @m3
+# Schedule M-3 also asks __@ti2 which kind it is__
+table Panda Industries, 2026 | Books | Temporary | Permanent | Return
+- @m31 Depreciation | ((@m31a=black $15,000)) | ((@m31b $75,000)) | 0 | ((@m31c=black $90,000))
+- @m32 Business meals | 20,000 | 0 | ((@m32b -$10,000)) | 10,000
+```
+
+So who files Schedule M-1? [ti1] It depends on size. [f1] If a corporation has less than $250,000 of receipts, [f1b] and less than $250,000 of assets, [f1n] it can skip this part. [f2] After that, look only at [f2b] total assets. [f2n] Under $10 million, it's Schedule M-1. [f3] At $10 million or more, it's Schedule M-3, [f4] and you count on the last day of the year. [m3] Schedule M-3 does the same job, but it also asks [ti2] which kind of difference it is. [m31] Panda's depreciation goes from [m31a] $15,000 to [m31c] $90,000, and the $75,000 between them is [m31b] temporary. [m32] Its meals go from $20,000 to $10,000, and that difference is [m32b] permanent.
+
+## On one screen (recap)
+
+```screen
+# From __@ti1 net income__ to __@ti2 taxable income__
+recap
+- @r1 :landmark: Federal income tax on the books | Line 2, __@r1b* add all of it__
+- @r2 :circle-plus: Expenses on the books only | __@r2b Add them back__
+- @r3 :wallet: Income on the return only | __@r3b Add it__
+- @r4 :circle-minus: Income on the books only | __@r4b=yellow* Take it away__
+- @r5 :cog: Deductions on the return only | __@r5b=yellow Take away the extra__
+- @r6 :flag: What comes after line 10 | Dividends received, // __@r6b and old losses__
+```
+
+Here's the whole form. It goes from [ti1] net income on the books, to [ti2] taxable income. [r1] First, the federal income tax on the books. [r1b] Add back all of it, current and deferred. [r2] For expenses that only the books took, [r2b] add them back. [r3] For income that only the return counts, [r3b] add it. [r4] For income that only the books counted, [r4b] take it away. [r5] For deductions that only the return takes, [r5b] take away the extra. [r6] And two deductions wait until after line ten: the one for dividends received, [r6b] and the one for old losses.
 
 ## Where to go next (outro)
 
-So ask who counted it, and then go from the books to the return. [links] The full chapter is free on cpabear.com, along with practice questions, and simulations on this exact form. [next] In the next video, we'll open one of those simulations. Somebody else filled in the form, and you'll have to find what's wrong with it. [date] See you there.
+You can now take a company from its books to its tax return. [links] The full chapter is free on cpabear.com, with practice questions that work just like this one. [next] In the next video, we'll do the job from the other side. Somebody else filled in a Schedule M-1, almost every line of it is wrong, and we have to find out why. [date] See you there.
