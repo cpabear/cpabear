@@ -21,15 +21,7 @@ list plain
 - @who A customer __@sg signs it__
 - @amt It says __@amt+0.2 how much__, and __@dt when__
 - @int Usually, it __@int+0.6* pays interest__
---- @vs
-# Not the same as __@ar an account receivable__
-buckets h=200
-- @vs ![invoice] Account receivable
-  - @vs __@bal A customer's open balance__
-- @nr ![contract] Note receivable
-  - @nr __@sgn A signature__
-  - @due __@due A due date__
-  - @rt And usually __@rt a rate__
+text @ar An account receivable is __@bal only a balance__
 --- @two
 # The exam asks __@two+0.4 two questions__
 cards h=250
@@ -42,7 +34,7 @@ table A $60,000 note |
 - @got What the bank pays for it | ((@k2 $59,400))
 ```
 
-A note receivable is [ti1] a written promise to pay you. [who] A customer [sg] signs it, and it says [amt] how much, and [dt] when. [int] Usually, it pays interest, too. [vs] That makes it different from [ar] an account receivable, which is only [bal] a customer's open balance. [nr] A note has [sgn] a signature, [due] a due date, and usually [rt] a rate of interest. [two] So the exam asks two questions about it. [q1] What's the note [q1b] worth, on the day you get it? [q2] And if you can't wait for the money, what will [q2b] a bank pay you for it today? [sur] Say that a note for $60,000 has already earned [k1] $1,000 of interest. [got] The bank may still pay only [k2] $59,400. How can it [les] bring in less? [title] In this video, we'll record [fair] a note at a fair rate, [none grow] one that pays no interest, and [low] one that pays too little. We'll see [price] when you can skip the math. Then we'll go to [bank] the bank, find [loss] the loss, [rates] change the bank's rate, and see [recourse] what happens if the customer never pays.
+A note receivable is [ti1] a written promise to pay you. [who] A customer [sg] signs it, and it says [amt] how much, and [dt] when. [int] Usually, it pays interest, too. [ar] An account receivable is [bal] only a customer's open balance, with no signed promise behind it. [two] The exam asks two questions about a note. [q1] What's the note [q1b] worth, on the day you get it? [q2] And if you can't wait for the money, what will [q2b] a bank pay you for it today? [sur] Say that a note for $60,000 has already earned [k1] $1,000 of interest. [got] The bank may still pay only [k2] $59,400. How can it [les] bring in less? [title] In this video, we'll record [fair] a note at a fair rate, [none grow] one that pays no interest, and [low] one that pays too little. We'll see [price] when you can skip the math. Then we'll go to [bank] the bank, find [loss] the loss, [rates] change the bank's rate, and see [recourse] what happens if the customer never pays.
 
 ## A note at a fair rate (fair)
 
@@ -93,7 +85,7 @@ list plain
 # So find __@ti2* the present value__
 stack max=12100 What the bakery signed
 - @sgd gray 12100 __@sgd+0.3 $12,100__ ;; Due in two years
-stack max=12100 What that is, at a market rate of __@mr 10%__
+stack max=12100 What is inside it, at a market rate of __@mr 10%__
 - @sale green 10000 __@k10 $10,000__ ;; The sale
 - @loan gray 2100 __@k21 $2,100__ ;; The interest
 eq @eq $12,100 ÷ 1.10 ÷ 1.10 = $10,000
@@ -187,7 +179,7 @@ list plain
 stack max=60500 The $60,500 note
 - @sp1 green 50000 __@sp1b* $50,000__ ;; The sale
 - @sp2 gray 10500 __@sp2b $10,500__ ;; Interest, over two years
-eq @im $50,000 × 1.10 × 1.10 = $60,500
+eq @im $50,000 × 1.10 × 1.10 = __@imb $60,500__
 text @im2 The rate inside the note is __@im2+0.8 10%__: its __@im3* implicit rate__
 --- @yr
 # __@ti2 A year or less?__ The seller may skip it
@@ -206,11 +198,11 @@ small Deere & Company's Form 10-K for fiscal 2025
 fork
 - @f1 Is the rate below the market? | @f1+1 No > Face amount
 - @f2 Is it due more than a year after the sale? | @f2+1.2 No > Face amount is allowed
-- @f3 Do you have to estimate the price? | @f3+1 No > The regular cash price
+- @f3 Is the cash price unknown? | @f3+1 No > The regular cash price
 - @f4 (end) Present value
 ```
 
-Sometimes you don't need the factors at all. [cp] Kodiak has a big oven that it regularly sells for [k50] $50,000 in cash. [lp] The list price says [lp2] $54,000, but nobody pays that. [nt] One bakery signs a note for [k60] $60,500, [nt2] with no interest, due in two years. When there's [ti1] a regular cash price, use it. [sp] So [is] the sale is [sp1] [sp1b] $50,000. [sp2] The other [sp2b] $10,500 is interest. [im] Add 10% to $50,000 twice, and you get exactly $60,500. [im2] So the rate inside this note is 10%, its [im3] implicit rate. [yr] There's one more shortcut. If the customer will pay within [ti2] a year of the sale, the seller may leave the price alone. [dl] John Deere sells tractors to its dealers, [dl2] and gives them some time with [dl3] no interest. [dl4] If that's one year or less, [dl5] it doesn't adjust the price. [dl6] If it's longer, [dl7] it takes the interest out. [fk] So to find [ti3] the sale, ask three questions. [f1] Is the rate below the market? If not, use the face amount. [f2] Is it due more than a year after the sale? If not, the face amount is allowed. [f3] And do you have to estimate the price? If not, use the cash price. [f4] If you do, use present value.
+Sometimes you don't need the factors at all. [cp] Kodiak has a big oven that it regularly sells for [k50] $50,000 in cash. [lp] The list price says [lp2] $54,000, but nobody pays that. [nt] One bakery signs a note for [k60] $60,500, [nt2] with no interest, due in two years. When there's [ti1] a regular cash price, use it. [sp] So [is] the sale is [sp1] [sp1b] $50,000. [sp2] The other [sp2b] $10,500 is interest. [im] Add 10% to $50,000 twice, and you get exactly [imb] $60,500. [im2] So the rate inside this note is 10%, its [im3] implicit rate. [yr] There's one more shortcut. If the customer will pay within [ti2] a year of the sale, the seller may leave the price alone. [dl] John Deere sells tractors to its dealers, [dl2] and gives them some time with [dl3] no interest. [dl4] If that's one year or less, [dl5] it doesn't adjust the price. [dl6] If it's longer, [dl7] it takes the interest out. [fk] So to find [ti3] the sale, ask three questions. [f1] Is the rate below the market? If not, use the face amount. [f2] Is it due more than a year after the sale? If not, the face amount is allowed. [f3] And is the cash price unknown? If you know it, use it. [f4] If you don't, use present value.
 
 ## What a bank pays for a note (bank)
 

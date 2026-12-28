@@ -43,15 +43,16 @@ small Rounded, and before minority interests. SEC v. WorldCom, complaint, June 2
 logo worldcom
 cards h=240
 - @size ![phonecall] __@a39 $3.9 billion__ ;; June 2002: moved into assets, // as WorldCom first announced
-- @nine ![report] About __@a9 $9 billion__ ;; Later: the whole overstatement, // with other things in it
+- @nine ![report] About __@a9 $9 billion__ ;; Later: the whole overstatement // of income, with other things in it
+small @size WorldCom's announcement, June 25, 2002, and SEC Litigation Release 17829
 ```
 
-When a business buys something to use for years, [cost] the asset goes on the books at its cost. [ti1] And that's more than the price. [buy] It's everything it takes to [buy2] buy the asset, [rdy] and to [rdy2] get it ready to use. [out] [out2] Everything else stays out, and most of it is an expense right away. [wc] What happens when [ti2] the wrong costs go in? WorldCom was a large phone company. [fees] It [fees2] paid other phone companies to use their networks, and that's an expense. [moved] But in 2001 and early 2002, it moved part of that cost [moved2] into its assets. [yr] Look at 2001. [y1] It reported [n1] $14.7 billion of those costs, and the SEC said that the real number was [n2] $17.8 billion. [y2] So the [n3] $2.4 billion of income that it reported was really [ti3] a loss, of about [n4] $700 million. [size] In June 2002, WorldCom announced that it had moved [a39] $3.9 billion in all. [nine] And [ti4] that was only the first number. The SEC later put the whole overstatement at about [a9] $9 billion, with other things in it. [title] In this video, we'll see [why] why it matters where a cost goes, and [test] the one test that decides it. Then we'll use it on [machine] a machine, [land] a piece of land, and [basket] a whole factory. We'll look at [noprice] assets with no simple price, and at [later] costs that come years later.
+When a business buys something to use for years, [cost] the asset goes on the books at its cost. [ti1] And that's more than the price. [buy] It's everything it takes to [buy2] buy the asset, [rdy] and to [rdy2] get it ready to use. [out] [out2] Everything else stays out, and most of it is an expense right away. [wc] What happens when [ti2] the wrong costs go in? WorldCom was a large phone company. [fees] It [fees2] paid other phone companies to use their networks, and that's an expense. [moved] But in 2001 and early 2002, it moved part of that cost [moved2] into its assets. [yr] Look at 2001. [y1] It reported [n1] $14.7 billion of those costs, and the SEC said that the real number was [n2] $17.8 billion. [y2] So the [n3] $2.4 billion of income that it reported was really [ti3] a loss, of about [n4] $700 million. [size] In June 2002, WorldCom announced that it had moved [a39] $3.9 billion in all. [nine] And [ti4] that was only the first number. The SEC later put the whole overstatement of its income at about [a9] $9 billion, with other things in it. [title] In this video, we'll see [why] why it matters where a cost goes, and [test] the one test that decides it. Then we'll use it on [machine] a machine, [land] a piece of land, and [basket] a whole factory. We'll look at [noprice] assets with no simple price, and at [later] costs that come years later.
 
 ## Why it matters where a cost goes (why)
 
 ```screen
-# The same $100,000, over __@ti1 one year or four__
+# The same __@sp $100,000__, over __@ti1 one year or four__
 columns h=400 $
 - (legend) gray Recorded as an expense
 - (legend) green Recorded as an asset that lasts four years
@@ -61,7 +62,7 @@ columns h=400 $
 - @later+0.8 Year 4 | 0 | 25
 small @y1 What comes out of income each year, in thousands
 --- @land1
-# A wrong place changes __@ti2* two statements__
+# The wrong place changes __@ti2* two statements__
 statement Polar Co. ;; At the end of Year 1 | As an expense | As an asset
 - @i1 (label) __@i1+0.3 On the income statement__ | |
 - @i1 > Expense | ((@v1=black $100,000)) | ((@v2 $25,000))
@@ -81,7 +82,7 @@ list plain
 - @too3 __@too3+0.3 Assets__ were too high
 ```
 
-Take Polar Co., which makes ice cream. Say that it spends $100,000. [y1] If that's an expense, [y1a] all of it comes out of this year's income. [y1c] But if it's an asset, and it lasts four years, only [y1b] $25,000 does. [later] The rest comes out a little at a time, as depreciation. It's the same cash, and the same total in the end, [ti1] over one year or four. [land1] Now see where it lands. [i1] On the income statement, Year 1 has an expense of [v1] $100,000, or of only [v2] $25,000. [b1] On the balance sheet, there's [v3] nothing, or there's equipment of [v4] $75,000, after a year of depreciation. [hi] So as an asset, it makes income and assets both [hi2] $75,000 higher. Put it in the wrong place, and [ti2] two statements are wrong. [back] That's what happened [ti3] at WorldCom. [too1] Its expenses were too low, [too2] so its income was too high, [too3] and so were its assets.
+Take Polar Co., which makes ice cream. Say that it spends [sp] $100,000. [y1] If that's an expense, [y1a] all of it comes out of this year's income. [y1c] But if it's an asset, and it lasts four years, only [y1b] $25,000 does. [later] The rest comes out a little at a time, as depreciation. It's the same cash, and the same total in the end, [ti1] over one year or four. [land1] Now see where it lands. [i1] On the income statement, Year 1 has an expense of [v1] $100,000, or of only [v2] $25,000. [b1] On the balance sheet, there's [v3] nothing, or there's equipment of [v4] $75,000, after a year of depreciation. [hi] So as an asset, it makes income and assets both [hi2] $75,000 higher. Put it in the wrong place, and [ti2] two statements are wrong. [back] That's what happened [ti3] at WorldCom. [too1] Its expenses were too low, [too2] so its income was too high, [too3] and so were its assets.
 
 ## The one test (test)
 
@@ -127,7 +128,7 @@ table What Polar Co. paid | Amount
 --- @two
 # Two more costs __@ti2=yellow stay out__
 buckets h=240
-- @drop ![dropped-machine] A $4,000 repair
+- @drop ![dropped-machine] A __@drop4 $4,000__ repair
   - @drop1 Polar Co.'s workers __@drop2=yellow dropped it__
   - @drop3 __@drop3+0.3* An expense__
 - @maint ![tool-cabinet] A $1,200 service contract
@@ -150,7 +151,7 @@ buckets h=240
   - @int1 If the company // __@int2* builds the asset itself__
 ```
 
-Polar buys a machine that fills tubs with ice cream. What did it [ti1] cost? [price] The invoice says $100,000, [disc] but there was a $2,000 discount for [net] paying early, so take that off. [frt] The [frt2] freight goes in, because the machine can't work until it gets there. [inst] So does [inst2] the installation. [trun] And so do [trun2] the test runs, because it wasn't ready until it was tested. [tot] The machine costs [tot2] $108,000. [two] Polar paid for [ti2] two more things. [drop] Its own workers [drop2] dropped the machine, and the repair was $4,000. [drop1] Did Polar need that to get the machine ready? No, it was an accident, [drop3] so it's an expense. [maint] And $1,200 went for a service contract. [maint1] That's for [maint2] the next year, when the machine is already running, [maint3] so it's a prepaid expense. [ent] The entry has [ti3] a debit for each one. [e1] Debit equipment for what got the machine ready. [e2] Debit repairs expense for the accident. [e3] Debit prepaid expenses for the service that's still to come. [e4] And credit cash for all of it. [hid] Two other costs are [ti4] easy to miss, and each has a video of its own. [aro] If [aro1] [aro2] the law says that a company has to take something away one day, [aro3] the present value of that cost goes in now. [int] And if a company [int1] [int2] builds the asset itself, so does some of its interest.
+Polar buys a machine that fills tubs with ice cream. What did it [ti1] cost? [price] The invoice says $100,000, [disc] but there was a $2,000 discount for [net] paying early, so take that off. [frt] The [frt2] freight goes in, because the machine can't work until it gets there. [inst] So does [inst2] the installation. [trun] And so do [trun2] the test runs, because it wasn't ready until it was tested. [tot] The machine costs [tot2] $108,000. [two] Polar paid for [ti2] two more things. [drop] Its own workers [drop2] dropped the machine, and the repair was [drop4] $4,000. [drop1] Did Polar need that to get the machine ready? No, it was an accident, [drop3] so it's an expense. [maint] And $1,200 went for a service contract. [maint1] That's for [maint2] the next year, when the machine is already running, [maint3] so it's a prepaid expense. [ent] The entry has [ti3] a debit for each one. [e1] Debit equipment for what got the machine ready. [e2] Debit repairs expense for the accident. [e3] Debit prepaid expenses for the service that's still to come. [e4] And credit cash for all of it. [hid] Two other costs are [ti4] easy to miss, and each has a video of its own. [aro] If [aro1] [aro2] the law says that a company has to take something away one day, [aro3] the present value of that cost goes in now. [int] And if a company [int1] [int2] builds the asset itself, so does some of its interest.
 
 ## Land (land)
 
@@ -159,14 +160,14 @@ Polar buys a machine that fills tubs with ice cream. What did it [ti1] cost? [pr
 bridge h=430 min=280 $
 - @p (start) Price | ((@p1 300))
 - @legal __@lg1 Title and // legal fees__ | +5
-- @tax Seller's // __@tax2* back taxes__ | +8
+- @tax Seller's // __@tax2* back taxes__ | ((@tx1 +8))
 - @raze Tearing // down | ((@rz1 +20))
 - @salv __@sv1 Scrap sold__ | -3
 - @grade __@gr1 Grading, // draining__ | +10
 - @tot (total) Land | ((@tot2 340))
 small @p In thousands of dollars. The columns start at $280.
 --- @why2
-# Why does tearing down __@ti2 go to the land__?
+# Why does tearing down a building __@ti2 go to the land__?
 [left 38]
 image demolition 1:1 w=500
 [right]
@@ -192,15 +193,15 @@ statement Polar Co. ;; Property, plant, and equipment, at cost |
 - @l2+0.3 Building | 700,000
 - @l2+0.6 Equipment | 108,000
 - @l2+0.9 (total) Total | $1,208,000
-note @ask A question may put all of these costs in one list ;; Check __@ask2* which account__ it asks for.
+note @ask A question may put all of these costs __@ask1 in one list__ ;; Check __@ask2* which account__ it asks for.
 ```
 
-Land takes the same test. [p] Polar pays [p1] $300,000 for a site. [legal] [lg1] The title search and the legal fees are part of buying it. [tax] The seller still owed $8,000 of property taxes, and Polar agreed to pay them. Those [tax2] back taxes go in, too. [raze] An old building costs [rz1] $20,000 to tear down. [salv] Polar [sv1] sells the scrap for $3,000, so take that off. [grade] And [gr1] grading and draining [ti1] get the land ready. [tot] So the land costs [tot2] $340,000. [why2] But why does tearing down a building [ti2] go to the land? [rd] Because it gets [rd2] the land ready. [rd3] So it goes to the land, [rd4] less what the scrap brings in. [new] The common mistake is to add it to [new2] the new building. [three] Now Polar builds, and one site turns into [ti3] three accounts. [a1] The land is [a1b] [a1c] never depreciated, because it doesn't wear out. [a2] A parking lot does. [a2b] So do [a2d] fences and lights. They go in an account called [a2c] land improvements, and they are depreciated. [a3] The building is the third. [a3b] It includes [a3c] the architect's fee. [bs] On the balance sheet, [ti4] each one gets its own line. [l1] The land stays at its cost. [l2] The rest are depreciated, over different lives. [ask] A question may put all of these costs in one list, and then ask for one account. So check [ask2] which one before you add anything up.
+Land takes the same test. [p] Polar pays [p1] $300,000 for a site. [legal] [lg1] The title search and the legal fees are part of buying it. [tax] The seller still owed [tx1] $8,000 of property taxes, and Polar agreed to pay them. Those [tax2] back taxes go in, too. [raze] An old building costs [rz1] $20,000 to tear down. [salv] Polar [sv1] sells the scrap for $3,000, so take that off. [grade] And [gr1] grading and draining [ti1] get the land ready. [tot] So the land costs [tot2] $340,000. [why2] But why does tearing down a building [ti2] go to the land? [rd] Because it gets [rd2] the land ready. [rd3] So it goes to the land, [rd4] less what the scrap brings in. [new] The common mistake is to add it to [new2] the new building. [three] Now Polar builds, and one site turns into [ti3] three accounts. [a1] The land is [a1b] [a1c] never depreciated, because it doesn't wear out. [a2] A parking lot does. [a2b] So do [a2d] fences and lights. They go in an account called [a2c] land improvements, and they are depreciated. [a3] The building is the third. [a3b] It includes [a3c] the architect's fee. [bs] On the balance sheet, [ti4] each one gets its own line. [l1] The land stays at its cost. [l2] The rest are depreciated, over different lives. [ask] A question may put all of these costs [ask1] in one list, and then ask for one account. So check [ask2] which one before you add anything up.
 
 ## Several assets for one price (basket)
 
 ```screen
-# One price, __@k900 $900,000__, for three assets
+# One price, __@k900 $900,000__, for __@k3 three assets__
 cards h=230
 - @l0 ![farmland] The land ;; Worth __@a4 $400,000__
 - @b0 ![factory] The building ;; Worth __@a5 $500,000__
@@ -225,7 +226,7 @@ table | Share | Of the price | With closing costs
 text @bv What the assets were on __@bv2=yellow* the seller's books__ does not matter
 ```
 
-Next, Polar buys a whole factory that's already running, for [k900] $900,000. That's one price for three things. An appraiser says that [l0] the land is worth [a4] $400,000, [b0] the building [a5] $500,000, [e0] and the equipment [a1] $100,000. [mil] That's [mil2] a million dollars, and Polar paid less, so don't record those amounts. [appr] Use them to [ti2] split the price. [l] The land is 40% of the value, so it gets 40% of the price, or [c4] $360,000. [b] The building gets half, [c5] $450,000. [e] And the equipment gets [c1] $90,000. [cc] Now change one fact. Polar also pays $30,000 of closing costs on the whole deal. [s1] The shares [s100] stay the same, but [ti3] add the closing costs first, [cc2] and split [cc3] $930,000. [d1] The land's 40% is now $372,000. [bv] And if a question tells you what these assets were on [bv2] the seller's books, ignore it.
+Next, Polar buys a whole factory that's already running, for [k900] $900,000. That's one price for [k3] three things. An appraiser says that [l0] the land is worth [a4] $400,000, [b0] the building [a5] $500,000, [e0] and the equipment [a1] $100,000. [mil] That's [mil2] a million dollars, and Polar paid less, so don't record those amounts. [appr] Use them to [ti2] split the price. [l] The land is 40% of the value, so it gets 40% of the price, or [c4] $360,000. [b] The building gets half, [c5] $450,000. [e] And the equipment gets [c1] $90,000. [cc] Now change one fact. Polar also pays $30,000 of closing costs on the whole deal. [s1] The shares [s100] stay the same, but [ti3] add the closing costs first, [cc2] and split [cc3] $930,000. [d1] The land's 40% is now $372,000. [bv] And if a question tells you what these assets were on [bv2] the seller's books, ignore it.
 
 ## When there is no simple price (noprice)
 
@@ -237,8 +238,8 @@ image donated-building 1:1 w=520
 big @gift From a foundation, for free
 table The building | Amount
 - @fv __@fv2* Fair value that day__ | ((@fv3 $500,000))
-- @oth (quiet) On the foundation's books | $300,000
-- @oth+0.6 (quiet) For property taxes | $420,000
+- @oth (quiet) __@oth+0.3=yellow On the foundation's books__ | $300,000
+- @otx (quiet) __@otx+0.3=yellow For property taxes__ | $420,000
 --- @g0
 # A gift is __@ti2 income__
 journal The day Polar Co. gets the building
@@ -274,7 +275,7 @@ journal January 1, Year 1
 text @j5 Over two years, the discount becomes __@j6* interest expense__
 ```
 
-Sometimes there's no simple price. [gift] Say that a foundation [ti1] gives Polar an old building, for free. [fv] Record it at its [fv2] fair value that day, [fv3] $500,000. [oth] What it was on the foundation's books doesn't matter, and neither does its value for property taxes. [g0] [g1] Debit the building, [g2] and credit [g2b] contribution revenue, or a gain. Either way, [ti2] it's income. [own] It isn't paid-in capital, because the foundation [own2] isn't an owner. [def] Now [d20] a truck. [d20b] Polar pays [d20c] $20,000 today, [d100] and signs a note for [d100b] $100,000 that's due in two years. [noint] The note says that there's [noint2] no interest. But [ti3] nobody waits two years for free, so the interest is hiding in the price. [f0] Take [ti4] it out. [f1] The market rate is 8%, so multiply the $100,000 by [f1b] this present value factor, [pv] and the note is worth [pv1] $85,734 today. [c1] Add the $20,000, and the truck costs [c2] $105,734. [rest] The rest is [rest2] interest. [j] In the entry, [j1] debit equipment for the cost of the truck. [j2] The interest gets [ti5] an account of its own, [j2b] a discount on the note. [j3] Credit cash, [j4] and credit the note at its full amount. [j5] Over the two years, the discount turns into [j6] interest expense. It never becomes part of the truck.
+Sometimes there's no simple price. [gift] Say that a foundation [ti1] gives Polar an old building, for free. [fv] Record it at its [fv2] fair value that day, [fv3] $500,000. [oth] What it was on the foundation's books doesn't matter, and neither does its value [otx] for property taxes. [g0] [g1] Debit the building, [g2] and credit [g2b] contribution revenue, or a gain. Either way, [ti2] it's income. [own] It isn't paid-in capital, because the foundation [own2] isn't an owner. [def] Now [d20] a truck. [d20b] Polar pays [d20c] $20,000 today, [d100] and signs a note for [d100b] $100,000 that's due in two years. [noint] The note says that there's [noint2] no interest. But [ti3] nobody waits two years for free, so the interest is hiding in the price. [f0] Take [ti4] it out. [f1] The market rate is 8%, so multiply the $100,000 by [f1b] this present value factor, [pv] and the note is worth [pv1] $85,734 today. [c1] Add the $20,000, and the truck costs [c2] $105,734. [rest] The rest is [rest2] interest. [j] In the entry, [j1] debit equipment for the cost of the truck. [j2] The interest gets [ti5] an account of its own, [j2b] a discount on the note. [j3] Credit cash, [j4] and credit the note at its full amount. [j5] Over the two years, the discount turns into [j6] interest expense. It never becomes part of the truck.
 
 ## Costs that come later (later)
 

@@ -32,10 +32,10 @@ list plain
 - @bk The books showed more for each one // than __@bk2* all of the cash it expected__
 small Kroger's Form 10-K for fiscal 2025, Note 19
 --- @chg
-# That decision cost Kroger __@c25 $2.5 billion__
+# Kroger's charges came to __@c25 $2.5 billion__
 logo kroger
 stack @chg max=2.5 __@irc Impairment and related charges__, fiscal 2025
-- @chg green 2.15 $2.5 billion ;; In all
+- @chg green 2.15 Write-downs and other charges
 - @oc (hatch) 0.35 $350 million ;; __@oc2 Paid to a partner__
 stack @op max=2.5 Operating profit, fiscal 2025
 - @op gray 1.9 __@o19 $1.9 billion__
@@ -110,7 +110,7 @@ stack @cf max=850 $170,000 a year, for five years
 - @cf+0.8 green 170 Year 6
 - @cf+1.2 green 170 Year 7
 - @cf+1.6 green 170 Year 8
-eq @c85 __@c85+0.3 $850,000__ is more than $800,000 | @stp __@stp2* so stop: no loss__
+eq @c85 __@c85+0.3 $850,000__ is more than $800,000, | @stp __@stp2* so stop: no loss__
 --- @f6
 # A low fair value __@ti7 is not enough__
 [left 38]
@@ -130,7 +130,7 @@ stack @cc max=850 $150,000 a year, for four years
 - @cc+0.4 green 150 Year 5
 - @cc+0.8 green 150 Year 6
 - @cc+1.2 green 150 Year 7
-eq @c60 __@c60+0.3 $600,000__ is less than $800,000 | @go __@go2* so go on to step two__
+eq @c60 __@c60+0.3 $600,000__ is less than $800,000, | @go __@go2* so go on to step two__
 --- @ex
 # Only __@ti6 a shortfall__ leads to step two
 table The cash, undiscounted | Carrying amount | Is there a loss?
@@ -182,7 +182,7 @@ stack max=212
 small Kroger's Form 10-K for fiscal 2025, Note 7
 ```
 
-[ti1] Step two asks how big the loss is, and it uses a different number: [fv] [fv2] fair value. [fv3] That's what a buyer would [fv4] pay for the asset today. [c50] For the coaster, it's [c50b] $500,000. [b1] So start with the carrying amount, [b8] $800,000, [b2] and go [ti2] down to fair value, [b5] $500,000. [ls] The loss is the difference, [l3] $300,000. [je] Now record it, [ti3] this year. [dr] Debit [dr2] impairment loss, because that part of the cost isn't coming back. [cr] And credit [cr2] accumulated depreciation, which brings the coaster down. [stm] Here's where it [ti4] lands. [bs] On the balance sheet, [bs2] the coaster is at [s5] $500,000. [is] On the income statement, [is2] there's a $300,000 loss, [oi] and it's part of [oi2] operating income. That's because running rides is Cub's regular business. [kst] Kroger did [ti5] the same math with other assets in 2025, including stores that it planned to close. [k1] They were on the books at [k212] $212 million. [k2] Their fair value was [k75] $75 million, [k3] so the loss was [k137] $137 million.
+[ti1] Step two asks how big the loss is, and it uses a different number: [fv] [fv2] fair value. [fv3] That's what a buyer would [fv4] pay for the asset today. [c50] For the coaster, it's [c50b] $500,000. [b1] So start with the carrying amount, [b8] $800,000, [b2] and go [ti2] down to fair value, [b5] $500,000. [ls] The loss is the difference, [l3] $300,000. [je] Now record it, [ti3] this year. [dr] Debit [dr2] impairment loss, because that part of the cost isn't coming back. [cr] And credit [cr2] accumulated depreciation, which brings the coaster down. [stm] Here's where it [ti4] lands. [bs] On the balance sheet, [bs2] the coaster is at [s5] $500,000. [is] On the income statement, [is2] there's a $300,000 loss, [oi] and it's part of [oi2] operating income. It's easy to put it lower down, next to interest, but that's wrong. [kst] Kroger did [ti5] the same math with other assets in 2025, including stores that it planned to close. [k1] They were on the books at [k212] $212 million. [k2] Their fair value was [k75] $75 million, [k3] so the loss was [k137] $137 million.
 
 ## Two questions, two numbers (two)
 
@@ -329,7 +329,7 @@ columns h=400 max=1000 $
 text @g18 The group's loss: __@g18b* $180,000__
 ```
 
-Some assets can't be tested alone. [wp] Cub has [ti1] a water park, too. [al] Can it test [al2] the wave pool by itself? [al3] No, because [nb] [nb2] nobody buys a ticket just for the pool. One ticket pays for everything. [gr] So Cub tests it all [ti2] as one group: [g1] the slides, [g2] the wave pool, [g3] and the drinks that it sells there. [ag] That's called [ag2] an asset group. It's the lowest level that has [ag3] cash flows of its own. [kg] At Kroger, [ti3] each warehouse was a group, [kg2] with its own carrying amount, [kg3] and [kg4] its own expected cash. [gt] The group takes [ti4] the same two steps. The water park is on the books at [g10] a million dollars. [g90] Its undiscounted cash flows are [g90b] $900,000, so there's a loss. [g82] Its fair value is [g82b] $820,000, [g18] so the loss is [g18b] $180,000.
+Some assets can't be tested alone. The coaster can, because it sells its own tickets. But [wp] Cub also has [ti1] a water park, where one ticket pays for everything. [al] Can it test [al2] the wave pool by itself? [al3] No, because [nb] [nb2] nobody buys a ticket just for the pool. [gr] So Cub tests it all [ti2] as one group: [g1] the slides, [g2] the wave pool, [g3] and the drinks that it sells there. [ag] That's called [ag2] an asset group. It's the lowest level that has [ag3] cash flows of its own. [kg] At Kroger, [ti3] each warehouse was a group, [kg2] with its own carrying amount, [kg3] and [kg4] its own expected cash. [gt] The group takes [ti4] the same two steps. The water park is on the books at [g10] a million dollars. [g90] Its undiscounted cash flows are [g90b] $900,000, so there's a loss. [g82] Its fair value is [g82b] $820,000, [g18] so the loss is [g18b] $180,000.
 
 ## Who takes the group's loss? (share)
 
@@ -386,4 +386,4 @@ Here it is on one screen. [r1] Wait for something to go wrong, [r1b] then test t
 
 ## Where to go next (outro)
 
-So when an asset gets into trouble, ask two questions, and give each one its own number. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, the company decides to sell the asset instead, and this time, a loss can come back. [date] See you there.
+So when an asset gets into trouble, ask two questions, and give each one its own number. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, the company decides to sell the asset instead, and this time, the books can go back up. [date] See you there.

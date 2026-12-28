@@ -88,7 +88,7 @@ cards h=260
 image bond-wait 1:1 w=500
 [right]
 list numbers
-- @i The company __@i2* means to keep it__ // until it matures
+- @i The company __@i2* intends to keep it__ // until it matures
 - @ab The company __@ab2* is able to__
 text @cash Would it sell if it needed cash? // Then it is __@cash2=yellow available for sale__
 --- @meas
@@ -108,7 +108,7 @@ list plain
 - @oc6 When the bond is sold, // the gain or loss goes in __@oc7 net income__
 ```
 
-Panda buys a bond from Polar Co. Its plan on [ti1] the day it buys the bond decides the method. [t] If it wants to [t2] sell the bond soon, for a quick profit, that's trading. [a] If it might hold it, but [a2] might sell it, that's available for sale. [h] And if it'll [h2] keep it until Polar pays it back, that's held to maturity. [both] That last one needs [ti2] two things. [i] Panda has to [i2] mean to keep the bond until it matures, [ab] and it has to [ab2] be able to. [cash] If it would sell the bond when it needs cash, the bond is [cash2] available for sale. [meas] Now see [ti3] what each plan does. [mt] Trading is at [mt2] fair value, [mt3] and every change goes in [mt4] net income. [ma] Available for sale is at [ma2] fair value, too, [ma3] but the changes go in [ma4] other comprehensive income. [mh] And held to maturity is at [mh2] amortized cost. [mh3] A change in the market price is [mh4] not recorded. [oci] So what's [ti4] other comprehensive income? [oc1] It's a place for gains and losses that [oc2] wait. [oc3] They [oc4] skip net income, and build up [oc5] in equity. [oc6] When the bond is sold, its gain or loss goes in [oc7] net income.
+Panda buys a bond from Polar Co. Its plan on [ti1] the day it buys the bond decides the method. [t] If it wants to [t2] sell the bond soon, for a quick profit, that's trading. [a] If it'll hold it for now, but [a2] might sell it, that's available for sale. [h] And if it'll [h2] keep it until Polar pays it back, that's held to maturity. [both] That last one needs [ti2] two things. [i] Panda has to [i2] intend to keep the bond until it matures, [ab] and it has to [ab2] be able to. [cash] If it would sell the bond when it needs cash, the bond is [cash2] available for sale. [meas] Now see [ti3] what each plan does. [mt] Trading is at [mt2] fair value, [mt3] and every change goes in [mt4] net income. [ma] Available for sale is at [ma2] fair value, too, [ma3] but the changes go in [ma4] other comprehensive income. [mh] And held to maturity is at [mh2] amortized cost. [mh3] A change in the market price is [mh4] not recorded. [oci] So what's [ti4] other comprehensive income? [oc1] It's a place for gains and losses that [oc2] wait. [oc3] They [oc4] skip net income, and build up [oc5] in equity. [oc6] When the bond is sold, its gain or loss goes in [oc7] net income.
 
 ## One bond, three answers (same)
 
@@ -146,7 +146,7 @@ list plain
 - @int5 Only __@int6 the plan__ is different
 ```
 
-[c1] Panda paid [c1b] $100,000 for the bond, which is what Polar will pay back. [c2] At the end of Year 1, the bond is worth [c2b] $80,000, [c3] so it's [ti1] lost [c3b] $20,000 of value. [c4] Why? Because [c4b] interest rates went up, and new bonds pay more. [cols] First, the balance sheet. [k1] In trading, the bond is at [k1b] $80,000. [k2] Available for sale, it's [k2b] $80,000 as well. [k3] But held to maturity, [ti2] it stays at [k3b] $100,000. [inc] Now, where does [ti3] the drop go? [n1] In trading, Panda takes a loss of [n1b] $20,000 in net income. [n2] Available for sale, net income doesn't change. [n2a] The [n2b] $20,000 goes in other comprehensive income. [n3] And held to maturity, there's [n3b] nothing to record. [int] One thing [ti4] stays the same. [int1] The bond pays [int2] interest, [int3] and that's [int4] income in all three. [int5] It's one bond, from one company, on one day. Only [int6] the plan is different.
+[c1] Panda paid [c1b] $100,000 for the bond, which is what Polar will pay back. [c2] At the end of Year 1, the bond is worth [c2b] $80,000, [c3] so it's [ti1] lost [c3b] $20,000 of value. [c4] Why? Because [c4b] interest rates went up, and new bonds pay more. [cols] First, the balance sheet. [k1] In trading, the bond is at [k1b] $80,000. [k2] Available for sale, it's [k2b] $80,000 as well. [k3] But held to maturity, [ti2] it stays at [k3b] $100,000. [inc] Now, where does [ti3] the drop go? [n1] In trading, Panda takes a loss of [n1b] $20,000 in net income. [n2] Available for sale, net income doesn't change. [n2a] The [n2b] $20,000 goes in other comprehensive income. [n3] And held to maturity, there's [n3b] nothing to record. [int] One thing [ti4] stays the same. [int1] The bond pays [int2] interest, [int3] and that's [int4] income in all three. [int5] It's the same bond. Only [int6] the plan is different.
 
 ## Why did the value fall? (cause)
 
@@ -250,7 +250,7 @@ list plain
 - @ex3 Then its owner __@ex4=yellow* may not control it__
 ```
 
-But the percentage is only a clue. Panda owns [g0] 15% of Grizzly Inc., which makes batteries. That's below 20%, so is it fair value? [g1] Well, Panda has [g1b] two seats on the board, [g2] and the batteries use [g2b] Panda's technology. [ti1] That's enough for significant influence, [g3] so Panda uses [g3b] the equity method. [sg] In a question, look for [ti2] signs like these. [i1] A seat on [i1b] the board. [i2] A say in [i2b] its policies. [i3] Big deals [i3b] between the two companies. [i4] Managers [i4b] who move from one to the other. [i5] Or technology [i5b] that the company needs. [op] It works the other way, too. Panda owns [k0] 25% of Kodiak Corp., which makes tires. [k1] It asks for a board seat, and [k1b] the other owners stop it. [k2] So it has [k2b] no influence, and [ti3] 25% isn't enough. [k3] It uses [k3b] fair value. [ex] Above 50% is [ti4] a clue, too. [ex1] If a court is running [ex2] a bankrupt company, [ex3] its owner [ex4] may not have control.
+But the percentage is only a clue. Panda owns [g0] 15% of Grizzly Inc., which makes batteries. That's below 20%, so is it fair value? [g1] Panda has [g1b] two seats on the board, [g2] and the batteries use [g2b] Panda's technology. [ti1] That's enough for significant influence, [g3] so Panda uses [g3b] the equity method. [sg] In a question, look for [ti2] signs like these. [i1] A seat on [i1b] the board. [i2] A say in [i2b] its policies. [i3] Big deals [i3b] between the two companies. [i4] Managers [i4b] who move from one to the other. [i5] Or technology [i5b] that the company needs. [op] It works the other way, too. Panda owns [k0] 25% of Kodiak Corp., which makes tires. [k1] It asks for a board seat, and [k1b] the other owners stop it. [k2] So it has [k2b] no influence, and [ti3] 25% isn't enough. [k3] It uses [k3b] fair value. [ex] Above 50% is [ti4] a clue, too. [ex1] If a court is running [ex2] a bankrupt company, [ex3] its owner [ex4] may not have control.
 
 ## What a dividend tells you (div)
 
@@ -260,16 +260,16 @@ But the percentage is only a clue. Panda owns [g0] 15% of Grizzly Inc., which ma
 image stake 1:1 w=480
 [right]
 list plain
-- @u1 It pays __@v1b $600,000__ for part of Koala Co.
+- @u1 It pays __@v1b $400,000__ for part of Koala Co.
 - @u2 It has __@u3 significant influence__
 - @u4 So it uses __@u5* the equity method__
 --- @v2
 # The investment follows __@ti3 what Koala Co. earns__
 tacct Investment in Koala Co.
-- @v2 left Cost | 600,000
-- @v2 left 30% of net income | ((@v2b 60,000))
+- @v2 left Cost | 400,000
+- @v2 left 30% of net income | ((@v2b 30,000))
 - @v3 right 30% of dividends | ((@v3b 15,000))
-- @v4 left (total) End of Year 1 | ((@v4b 645,000))
+- @v4 left (total) End of Year 1 | ((@v4b 415,000))
 text @v5 It does not follow __@v5b=yellow* the share price__
 --- @dv
 # The dividend __@ti2 shows the method__
@@ -282,7 +282,7 @@ buckets h=200
   - @j2 The investment __@j2b=yellow does not go down__ for it
 ```
 
-A dividend can tell you which method a company uses. Say that Panda buys [ti1] 30% of Koala Co., which makes helmets, [u1] for [v1b] $600,000. [u2] It has [u3] significant influence, [u4] so it uses [u5] the equity method. [v2] Koala earns $200,000, so Panda adds its 30%, [v2b] $60,000. That's income for Panda. [v3] Koala pays $50,000 of dividends, and Panda takes off its 30%, [v3b] $15,000. [v4] The investment ends the year at [v4b] $645,000. [v5] So the investment follows [ti3] what Koala earns, not [v5b] its share price. [dv] And that's what [ti2] the dividend shows. [f] Under the equity method, Panda has already counted its part of the income. [f1] The dividend is [f1b] some of that, paid out in cash, [f2] so the investment [f2b] goes down. [j] At fair value, [j1] the dividend is [j1b] income, [j2] and you [j2b] don't take it off the investment.
+A dividend can tell you which method a company uses. Say that Panda buys [ti1] 30% of Koala Co., which makes helmets, [u1] for [v1b] $400,000. [u2] It has [u3] significant influence, [u4] so it uses [u5] the equity method. [v2] Koala earns $100,000, so Panda adds its 30%, [v2b] $30,000. That's income for Panda. [v3] Koala pays $50,000 of dividends, and Panda takes off its 30%, [v3b] $15,000. [v4] The investment ends the year at [v4b] $415,000. [v5] So the investment follows [ti3] what Koala earns, not [v5b] its share price. [dv] And that's what [ti2] the dividend shows. [f] Under the equity method, Panda has already counted its part of the income. [f1] The dividend is [f1b] some of that, paid out in cash, [f2] so the investment [f2b] goes down. [j] At fair value, [j1] the dividend is [j1b] income, [j2] and you [j2b] don't take it off the investment.
 
 ## Two choices a company can make (option)
 
@@ -313,7 +313,7 @@ list plain
 - @q3 Take off __@q3b any impairment__
 ```
 
-A company can also choose the fair value option, which puts every change in value [ti1] in net income. [o1] You choose it for [o1b] one investment at a time, [o2] usually on [o2b] the day you get it, [o3] and you [o3b] can't undo it. You can choose it in place of the equity method, [o4] but not for a company that you [o4b] consolidate. [fo] For the Polar bond, [ti3] it would change everything. Even if Panda plans to keep the bond, it's on the books at [fo1] $80,000, [fo2] with a [fo3] $20,000 loss in net income. [pv] The other choice is for shares with [ti2] no market price, such as those of a small private company. [q0] It's called the measurement alternative. [q1] You can carry them at [q1b] cost, [q2] change that when [q2b] the same kind of shares are sold, [q3] and take off [q3b] any impairment. There's more on it in the video on equity securities.
+A company can also choose the fair value option, which puts every change in value [ti1] in net income. [o1] You choose it for [o1b] one investment at a time, [o2] usually on [o2b] the day you get it, [o3] and you [o3b] can't undo it. You can choose it in place of the equity method, [o4] but not for a company that you [o4b] consolidate. [fo] For the Polar bond, [ti3] it would change everything. Even if Panda plans to keep the bond, it's on the books at [fo1] $80,000, [fo2] with a [fo3] $20,000 loss in net income. [pv] The other choice is for shares with [ti2] no market price, such as those of a private company. [q0] It's called the measurement alternative. [q1] You can carry them at [q1b] cost, [q2] change that when [q2b] the same kind of shares are sold, [q3] and take off [q3b] any impairment. There's more on it in the video on equity securities.
 
 ## Sort five investments (sort)
 
@@ -335,7 +335,7 @@ buckets h=200
   - @a5a __@a5b* Consolidate__
 ```
 
-Here are five more investments to put on the map. First, [ti1] two bonds. [a1] Panda wants to sell one of them again next week. [a1a] That's [a1b] trading. [a2] It would sell the other one if it needed the cash. [a2a] That's [a2b] available for sale. [sh] Then, shares in [ti2] three companies. [a3] It buys 3% of a listed company, to keep for ten years. Does the long wait matter? Not for shares. [a3a] They're at [a3b] fair value, and the changes go in net income. [a4] It buys 30% of the company that makes its paint, and nobody tries to keep it out. [a4a] That's [a4b] the equity method. [a5] And it buys 80% of another bike maker. [a5a] It has control, so it [a5b] consolidates.
+Now put five more investments on the map. First, [ti1] two bonds. [a1] Panda wants to sell one of them again next week. [a1a] That's [a1b] trading. [a2] It would sell the other one if it needed the cash. [a2a] That's [a2b] available for sale. [sh] Then, shares in [ti2] three companies. [a3] It buys 3% of a listed company, to keep for ten years. Does the long wait matter? Not for shares. [a3a] They're at [a3b] fair value, and the changes go in net income. [a4] It buys 30% of the company that makes its paint, and nobody tries to keep it out. [a4a] That's [a4b] the equity method. [a5] And it buys 80% of another bike maker. [a5a] It has control, so it [a5b] consolidates.
 
 ## The whole thing on one screen (recap)
 

@@ -38,7 +38,7 @@ logo royal-caribbean-group
 columns h=380 max=110 $
 - @n23 2023 | ((@n23b=black 99))
 - @n24 2024 | ((@n24b=black 63))
-- @amt 2025 | ((@n25* 85))
+- @amt 2025 | ((@n25+0.8* 85))
 text @line On its income statement: "Interest expense, // __@line2=line net of interest capitalized__"
 small @amt Interest capitalized, in millions. Form 10-K for 2025, Notes 2 and 6
 ```
@@ -83,7 +83,7 @@ buckets h=230
   - @w4 __@w4b=yellow* Already in use__
 ```
 
-Kodiak Partners sells coffee beans, and [k] it's building [ti1] its own warehouse. [k1] The work takes all of [k1b] Year 1, [k2] and it pays the builders [k2b] $600,000. [k3] Its interest for the year, on everything that it owes, is [k3b] $105,000. [k4] So how much of that belongs to [k4b] the warehouse? [tie] The cost of an asset is everything it takes to get it ready. And [ti4] while the work goes on, [tie2] Kodiak's money is tied up in a building that [tie3] it can't use yet. [run] So [run2] the interest keeps running, too. [av] But only [ti2] the avoidable interest goes in. [a1] That's the interest that Kodiak wouldn't have if it weren't [a1b] building. [a2] It goes into the warehouse. [o1] The rest would be there [o1b] anyway, [o2] so it's an expense. [which] This isn't for every asset. [w1] It's for one that a company builds [w1b] for its own use, [w2] or for one big project [w2b] to sell or lease, like a ship. [w3] It's not for goods that a company makes [w3b] over and over, in large quantities. [w4] And an asset that's [w4b] already in use [ti3] can't take any.
+Kodiak Partners sells coffee beans, and [k] it's building [ti1] its own warehouse. [k1] The work takes all of [k1b] Year 1, [k2] and it pays the builders [k2b] $600,000. [k3] Its interest for the year, on everything that it owes, is [k3b] $105,000. [k4] So how much of that belongs to [k4b] the warehouse? [tie] The cost of an asset is everything it takes to get it ready. And [ti4] while the work goes on, [tie2] Kodiak's money is tied up in a building that [tie3] it can't use yet. [run] So [run2] the interest keeps running, too. [av] But only [ti2] the avoidable interest goes in. [a1] That's the interest that Kodiak wouldn't have if it weren't [a1b] building. [a2] It goes into the warehouse. [o1] The rest would be there [o1b] anyway, [o2] so it's an expense. [which] So which assets [ti3] can take interest? [w1] One that a company builds [w1b] for its own use, [w2] or one big project [w2b] to sell or lease, like a ship. [w3] But not goods that it makes [w3b] over and over, in large quantities. [w4] And not an asset that's [w4b] already in use.
 
 ## Step 1: average the spending (average)
 
@@ -119,10 +119,10 @@ image calendar 1:1 w=480
 big @name Weighted-average // accumulated expenditures
 list plain
 - @name2 __@name2+0.4* The $375,000__
-- @full Not __@full2=yellow the full $600,000__: most of it // was paid later in the year
+- @full Not __@full2=yellow the full $600,000__: most of it // was __@full3 paid later__ in the year
 ```
 
-Step one. Kodiak didn't pay the $600,000 all at once, so each payment counts only for [ti1] the months it was out. [j1] It paid $200,000 on January 1, and that was out for [j1b] all 12 months. [j2] It paid $300,000 on July 1, which was out for [j2b] six. [j3] And it paid $100,000 on October 1, which was out for [j3b] three. [tab] Now put [ti2] the months to work. [t1] The first payment [t1b] counts in full. [t2] The second was out for half of the year, so it counts for half, [t2b] $150,000. [t3] And the last counts for a quarter, [t3b] $25,000. [tt] Together, that's [tt2] $375,000. [stairs] Here's the same thing as a picture. The line is everything that Kodiak had spent so far, and it goes up like stairs. [avg] [ti3] $375,000 is the average height of those stairs over the year. [name] The exam has a long name for [ti4] this average: weighted-average accumulated expenditures. [name2] It just means how much was tied up, on average. [full] If you use [full2] the full $600,000, you charge interest on money that Kodiak hadn't spent yet.
+Step one. Kodiak didn't pay the $600,000 all at once, so each payment counts only for [ti1] the months it was out: from the day Kodiak paid it to the end of the year. [j1] It paid $200,000 on January 1, and that was out for [j1b] all 12 months. [j2] It paid $300,000 on July 1, which was out for [j2b] six. [j3] And it paid $100,000 on October 1, which was out for [j3b] three. [tab] Now put [ti2] the months to work. [t1] The first payment [t1b] counts in full. [t2] The second was out for half of the year, so it counts for half, [t2b] $150,000. [t3] And the last counts for a quarter, [t3b] $25,000. [tt] Together, that's [tt2] $375,000. [stairs] Here's the same thing as a picture. The line is everything that Kodiak had spent so far, and it goes up like stairs. [avg] [ti3] $375,000 is the average height of those stairs over the year. [name] The exam has a long name for [ti4] this average: weighted-average accumulated expenditures. [name2] It just means how much was tied up, on average. [full] If you use [full2] the full $600,000, you charge interest on money that Kodiak [full3] hadn't spent yet.
 
 ## Step 2: apply the rates (rates)
 
@@ -228,11 +228,11 @@ image cruise-yard 1:1 w=520
 [right]
 logo royal-caribbean-group
 big @rcb Its ships last __@rc3* 30 to 35 years__
-text @rc4 Interest from 2025 can still be // in its depreciation __@rc5 in the 2050s__
-small Royal Caribbean Group's Form 10-K for 2025
+text @rc4 __@rc4+0.4 By our own count__, the interest // from 2025 could still be in its // depreciation __@rc5 in the 2050s__
+small Ship lives: the company's Form 10-K for 2025
 ```
 
-Now look at the statements. [s1] Kodiak paid the builders [s1b] $600,000, [s2] and it adds [s2b] $35,000 of interest. So the balance sheet has [ti1] a warehouse that cost [bsx] $635,000. [err] What if Kodiak forgot, and called all of the interest an expense? Then [ti2] two numbers would be wrong. [i1] Interest expense should be [v1] $70,000, and it would say [v2] $105,000. [i2] The warehouse should be [v3] $635,000, and it would say [v4] $600,000. [wr] So income and assets would both be [wr2] $35,000 too low. [yr] But the interest [ti3] comes back. Say that the warehouse lasts [yr2] 25 years, and it's worth nothing at the end. [y1] Then the interest adds [y1b] $1,400 to depreciation, every year. [y2] So Year 1 income is [y2b] higher, [y3] and each of the next 25 years is [y3b] a little lower. [y4] The interest isn't gone. It just [y4b] moved. [rcb] At Royal Caribbean, that takes [ti4] decades. Its ships last [rc3] 30 to 35 years. [rc4] So the interest from 2025 can still be in its depreciation [rc5] in the 2050s.
+Now look at the statements. [s1] Kodiak paid the builders [s1b] $600,000, [s2] and it adds [s2b] $35,000 of interest. So the balance sheet has [ti1] a warehouse that cost [bsx] $635,000. [err] What if Kodiak forgot, and called all of the interest an expense? Then [ti2] two numbers would be wrong. [i1] Interest expense should be [v1] $70,000, and it would say [v2] $105,000. [i2] The warehouse should be [v3] $635,000, and it would say [v4] $600,000. [wr] So income and assets would both be [wr2] $35,000 too low. [yr] But the interest [ti3] comes back. Say that the warehouse lasts [yr2] 25 years, and it's worth nothing at the end. [y1] Then the interest adds [y1b] $1,400 to depreciation, every year. [y2] So Year 1 income is [y2b] higher, [y3] and each of the next 25 years is [y3b] a little lower. [y4] The interest isn't gone. It just [y4b] moved. [rcb] At Royal Caribbean, that takes [ti4] decades. Its ships last [rc3] 30 to 35 years. [rc4] So by our own count, some of the interest from 2025 could still be in its depreciation [rc5] in the 2050s.
 
 ## When it starts and stops (period)
 
@@ -270,14 +270,14 @@ small Boyd Gaming's Forms 10-K for 2008 and 2010
 --- @fall
 # Then its capitalized interest __@ti5 fell to nothing__
 columns h=400 max=44 $
-- @fall 2007 | 18.1
-- @f8 2008 | ((@f8b=black 37.7))
+- @fall 2007 | 18
+- @f8 2008 | ((@f8b=black 38))
 - @f9 2009 | ((@f9b 0.4))
 - @f10 2010 | ((@f10b* 0))
-small @fall In millions. By 2009, most of its building had stopped. Forms 10-K for 2008 and 2010
+small @fall In millions, rounded. By 2009, most of its building had stopped. Forms 10-K for 2008 and 2010
 ```
 
-The dates matter, too. The clock starts when [ti1] three things are all true. [g1] The company [g1b] has spent money, [g2] the work [g2b] is under way, [g3] and interest [g3b] is adding up. [fin] It stops when the asset is [ti2] ready to use. Say that Kodiak's warehouse was finished early. [ready] It was ready on [ready2] October 31, [move] and Kodiak moved in on December 1. [which] Which date counts? [which2] The day it's ready. [cs] The interest up to October 31 goes into the warehouse, [ex] and after that it's an expense, even though the building is empty. [brk] What about a break in the work? Some breaks [ti3] don't stop the clock. [b1] [b1b] A two-week strike doesn't, because it's short. [b2] Waiting for [b2b] a city inspector doesn't, because that comes from outside. [b3] And concrete that [b3b] has to dry doesn't, because that's part of the job. [boyd] But if [own] the company itself puts all of the work on hold, the clock stops until the work starts again. Look at Boyd Gaming, [cas] which runs casinos. [aug] In [aug2] August 2008, it suspended the work on a resort in Las Vegas. [q] Its policy says that in that case, capitalization of interest [q2] "will cease until such activities are resumed." [fall] [f8] In 2008, it capitalized about [f8b] $38 million. [f9] In 2009, when most of its building had stopped, that was [f9b] less than half a million. [f10] And in 2010, it was [ti5] [f10b] nothing.
+The dates matter, too. The clock starts when [ti1] three things are all true. [g1] The company [g1b] has spent money, [g2] the work [g2b] is under way, [g3] and interest [g3b] is adding up. [fin] It stops when the asset is [ti2] ready to use. Say that Kodiak's warehouse was finished early. [ready] It was ready on [ready2] October 31, [move] and Kodiak moved in on December 1. [which] Which date counts? [which2] The day it's ready. [cs] The interest up to October 31 goes into the warehouse, [ex] and after that it's an expense, even though the building is empty. [brk] What about a break in the work? Some breaks [ti3] don't stop the clock. [b1] [b1b] A two-week strike doesn't, because it's short. [b2] Waiting for [b2b] a city inspector doesn't, because that comes from outside. [b3] And concrete that [b3b] has to dry doesn't, because that's part of the job. [boyd] But if [own] the company itself puts nearly all of the work on hold, the clock stops until the work starts again. Look at Boyd Gaming, [cas] which runs casinos. [aug] In [aug2] August 2008, it suspended the work on a resort in Las Vegas. [q] Its policy says that in that case, capitalization of interest [q2] "will cease until such activities are resumed." [fall] [f8] In 2008, it capitalized about [f8b] $38 million. [f9] In 2009, when most of its building had stopped, that was [f9b] less than half a million. [f10] And [f10b] in 2010, it was [ti5] nothing.
 
 ## Interest earned, and land (traps)
 
@@ -291,7 +291,7 @@ table Interest | Amount | Goes to
 - @t4 __@t1 Avoidable__ | ((@t4b $35,000)) | The warehouse
 - @t2 __@t2b Earned__ | __@t2c $1,000__ | @t3 __@t3b* Investment income__
 --- @land
-# Interest on land goes into __@ti2 the building__
+# Interest on land __@ti2 goes into the building__
 buckets h=230
 - @u1 ![excavator] The company is // __@u1b getting the land ready__
   - @u2 __@u2b The interest goes in__
@@ -300,7 +300,7 @@ buckets h=230
   - @u5 __@u5+0.3 An expense__
 ```
 
-Two more facts catch people. The first is about the loan. Kodiak borrowed [bor] $250,000 on January 1, but it needed only $200,000 that day. [t2] So it put [bal] the rest in the bank until July, and [t2b] earned [t2c] $1,000. Should you take that off [t1] the avoidable interest? No. [ti1] Under U.S. GAAP, what it earns is generally [t3] [t3b] investment income, [t4] and Kodiak still capitalizes [t4b] $35,000. [land] The second is land. [u1] While a company is [u1b] getting land ready for a building, what it paid for the land counts as spending, [u2] and the interest on it [u2b] goes in. [u3] But it goes into the cost of [ti2] [u3b] the building, not the land. So it gets depreciated. [u4] If the company is [u4b] just holding the land, [u5] the interest is an expense.
+Two more facts catch people. The first is about the loan. Kodiak borrowed [bor] $250,000 on January 1, but it needed only $200,000 that day. [t2] So it put [bal] the rest in the bank until July, and [t2b] earned [t2c] $1,000. Should you take that off [t1] the avoidable interest? No. [ti1] Under U.S. GAAP, what it earns is generally [t3] [t3b] investment income, [t4] and Kodiak still capitalizes [t4b] $35,000. [land] The second is land. [u1] While a company is [u1b] getting land ready for a building, what it paid for the land counts as spending, [u2] and the interest on it [u2b] goes in. [u3] But it [ti2] goes into the cost of [u3b] the building, not the land. So it gets depreciated. [u4] If the company is [u4b] just holding the land, [u5] the interest is an expense.
 
 ## The whole thing on one screen (recap)
 

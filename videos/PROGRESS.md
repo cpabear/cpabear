@@ -25,7 +25,7 @@ The credits are ElevenLabs's, and estimates, at what was charged in December 202
 | | Videos |
 |---|---|
 | Rewritten | 0.1 to 9.6, and 16.1 (62, with 2.3, the pilot) |
-| Checked by a second reader | 0.1 to 2.10, 3.1 to 3.3, and 4.1 to 4.6 |
+| Checked by a second reader | 0.1 to 2.10, 3.1 to 5.5, and 6.1 |
 | Being written | 10.1 to 11.4, 11.7, and 12.1 to 12.4 |
 
 Nothing in it is recorded, but 2.3. Record a video only when it is in the second row.

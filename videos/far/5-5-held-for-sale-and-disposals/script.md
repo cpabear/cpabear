@@ -40,7 +40,7 @@ text @fv To __@fv2* fair value less costs to sell__
 small Hertz's Form 10-K for 2023, and Form 8-K of January 11, 2024
 ```
 
-An asset is held for sale when it's [ti1] on its way out: [use] the company has decided to [use2] sell it, not use it. [ask] So the books ask a new question: [ask2] what will it bring in? [dep] And its depreciation [dep2] stops. [her] In [dec] December 2023, Hertz, the car rental company, decided to sell [ti2] electric cars, [dec2] about 20,000 of them at first. [w1] It had more of them than [w1b] customers wanted. [w2] Damage to them [w2b] cost more to repair. [w3] And prices for used ones [w3b] had fallen. [wd] So Hertz moved those cars to held for sale, and wrote them [ti3] down. [wo] It recorded [b24] $245 million, [bk] which left them on the books at [b54] $542 million. [fv] That's their [fv2] fair value, less the costs to sell them. [title] In this video, we'll see [six now] when an asset counts as held for sale, [measure] how to measure it, and [back] how a loss can come back. We'll see [mind] what happens if the company changes its mind. Then we'll record [gone other] the day that an asset goes, and see [abandon] what's different when it will be thrown away.
+An asset is held for sale when it's [ti1] on its way out: [use] the company has decided to [use2] sell it, not use it. [ask] So the books ask a new question: [ask2] what will it bring in? [dep] And its depreciation [dep2] stops. [her] In [dec] December 2023, Hertz, the car rental company, decided to sell [ti2] electric cars, [dec2] about 20,000 of them at first. [w1] It had more of them than [w1b] customers wanted. [w2] Damage to them [w2b] cost more to repair. [w3] And prices for used ones [w3b] had fallen. [wd] So Hertz moved those cars to held for sale, and wrote them [ti3] down. [wo] It recorded [b24] $245 million, [bk] which left them on the books at [b54] $542 million. [fv] That's their [fv2] fair value, less the costs to sell them. [title] In this video, we'll see [six now] when an asset counts as held for sale, [measure] how to measure it, and [back] what happens if its value goes back up. We'll see [mind] what happens if the company changes its mind. Then we'll record [gone other] the day that an asset goes, and see [abandon] what's different when it will be thrown away.
 
 ## Six tests to pass (six)
 
@@ -61,7 +61,7 @@ cards h=165
 - @c ![megaphone] __@c1 Looking for // a buyer__
 - @d ![calendar] A likely sale, // __@d1 within a year__
 - @e ![price-list] Offered at // __@e1 a fair price__
-- @f ![locked-files] A plan unlikely // __@f1 to change__
+- @f ![locked-files] Not likely // __@f1 to change__
 --- @miss
 # Miss one, and __@ti3=yellow nothing changes__
 table The building | Held for use | Held for sale
@@ -127,6 +127,7 @@ statement Sloth Security ;; June 30, Year 2 | Before | After
 - @bs2 > __@bs2b=arrow Building held for sale__ | - | ((@bs3 $375,000))
 - @is (label) Income statement | |
 - @is > Loss on write-down | | __@is2 (35,000)__
+text @co One building, not a business: __@co2* continuing operations__
 --- @int
 # Intel's line held __@ti5 $5.4 billion__
 logo intel
@@ -141,9 +142,9 @@ list plain
 small Intel's Form 10-K for 2020, Note 10
 ```
 
-Sloth's building passes all six tests on June 30. So what will it [ti1] bring in? [fv] Its fair value is [fvb] $400,000, [cs] but selling it will cost [csb] $25,000. [net] So Sloth expects [n37] $375,000. When you keep an asset, you ignore the costs to sell. [cnt] Here, you're about to [cnt2] pay them, so they count. [low] Now compare that with the books, and use [ti2] the lower one. [ca] After depreciation up to June 30, the building is on the books at [c41] $410,000. [nt] It'll bring in [n375] $375,000, [ls] so there's a loss of [l35] $35,000. [je] Here's the entry. [dr] Debit [dr2] the loss, because Sloth won't get that part back. [cr] And credit [cr2] the building held for sale. The credit goes [ti3] straight to the building, because its depreciation is over. [bs] On the balance sheet, [bs1] the building leaves [bs1b] its old line, [bs2] and gets [bs2b] [ti4] a line of its own, [bs3] at $375,000. [is] The loss, [is2] $35,000, goes in this year's income. [int] Intel had a line like that. [in1] At [in1b] the end of 2020, it showed [ti5] $5.4 billion of assets held for sale. [in2] Most of that was [in2b] a memory chip business that it had agreed to sell, with a factory in China. [in3] The factory [in3b] kept on working. [in4] But on Intel's books, its depreciation [in4b] had stopped.
+Sloth's building passes all six tests on June 30. So what will it [ti1] bring in? [fv] Its fair value is [fvb] $400,000, [cs] but selling it will cost [csb] $25,000. [net] So Sloth expects [n37] $375,000. When you keep an asset, you ignore the costs to sell. [cnt] Here, you're about to [cnt2] pay them, so they count. [low] Now compare that with the books, and use [ti2] the lower one. [ca] After depreciation up to June 30, the building is on the books at [c41] $410,000. [nt] It'll bring in [n375] $375,000, [ls] so there's a loss of [l35] $35,000. [je] Here's the entry. [dr] Debit [dr2] the loss, because Sloth won't get that part back. [cr] And credit [cr2] the building held for sale. The credit goes [ti3] straight to the building, because its depreciation is over. [bs] On the balance sheet, [bs1] the building leaves [bs1b] its old line, [bs2] and gets [bs2b] [ti4] a line of its own, [bs3] at $375,000. [is] The loss, [is2] $35,000, goes in this year's income. [co] It's one building, not a whole business, so it stays in [co2] continuing operations. [int] Intel had a line like that. [in1] At [in1b] the end of 2020, it showed [ti5] $5.4 billion of assets held for sale. [in2] Most of that was [in2b] a memory chip business that it had agreed to sell, with a factory in China. [in3] The factory [in3b] kept on working. [in4] But on Intel's books, its depreciation [in4b] had stopped.
 
-## A loss can come back (back)
+## If the value goes back up (back)
 
 ```screen
 # By December, the building __@ti1 is worth more__
@@ -222,7 +223,7 @@ table Sloth Security's building |
 text @g4 Then __@g4b* depreciation starts again__
 ```
 
-What if the company [ti1] changes its mind? Newell Brands [nw] owns Rubbermaid and Sharpie. [n18] In 2018, it put its commercial business up for sale, the part that makes things like cleaning carts, and [n18b] depreciation stopped. [n19] In 2019, it [n19b] decided to keep it. [n49] So it recorded [n49b] $49.2 million, for the depreciation that it had skipped. [slo] Now say that Sloth [ti2] keeps its building, too, on December 31. You need two numbers. For the first, [s1] go back to [s14] $410,000, the amount before it was held for sale. [s2] Take off [s2b] $20,000, for the six months of depreciation that Sloth skipped. [s3] That's [s39] $390,000, just as if the building had never been for sale. [s4] The second number is its fair value that day, [s43] $430,000. [s5] Use [ti4] the lower one, [s5b] $390,000. [s6] If the building were worth less than that, you'd use [s6b] its fair value. [go] [g1] It's on the books at [g37] $375,000, [g3] and it has to be at [g39] $390,000. [g2] So it goes [ti3] up by [g15] $15,000, and that's in income from continuing operations. [g4] From there, [g4b] depreciation starts again.
+What if the company [ti1] changes its mind? Newell Brands [nw] owns Rubbermaid and Sharpie. [n18] In 2018, it put its commercial business up for sale, the part that makes things like cleaning carts, and [n18b] depreciation stopped. [n19] In 2019, it [n19b] decided to keep it. [n49] So it recorded [n49b] $49.2 million, for the depreciation that it had skipped. [slo] Now say that Sloth [ti2] keeps its building, too. It decides on December 31, before it records any gain. You need two numbers. For the first, [s1] go back to [s14] $410,000, the amount before it was held for sale. [s2] Take off [s2b] $20,000, for the six months of depreciation that Sloth skipped. [s3] That's [s39] $390,000, just as if the building had never been for sale. [s4] The second number is its fair value that day, [s43] $430,000. [s5] Use [ti4] the lower one, [s5b] $390,000. [s6] If the building were worth less than that, you'd use [s6b] its fair value. [go] [g1] It's on the books at [g37] $375,000, [g3] and it has to be at [g39] $390,000. [g2] So it goes [ti3] up by [g15] $15,000, and that's in income from continuing operations. [g4] From there, [g4b] depreciation starts again.
 
 ## The day it goes (gone)
 
@@ -237,11 +238,11 @@ list numbers
 - @o3 What is left is __@o3b a gain or a loss__
 --- @gb
 # Compare the price with __@ti2 the book value__
-stack @pr max=50 What it cost
+stack @pr max=50 What it cost: __@pr2 $50,000__
 - @bv gray 15 $15,000 ;; __@bvb Book value__
 - @ad (hatch) 35 $35,000 ;; Accumulated depreciation
-stack @sp max=50 What the buyer pays
-- @sp gray 15 $20,000 ;; In all
+stack @sp max=50 What the buyer pays: __@sp2 $20,000__
+- @sp gray 15 $15,000 ;; Covers the book value
 - @gg green 5 __@g5 $5,000__ ;; Gain
 text @lo A price of $12,000 would be __@lo2=yellow a loss of $3,000__
 --- @je2
@@ -254,7 +255,7 @@ journal
 text @opi The gain is part of __@opi2 operating income__
 ```
 
-Now an asset goes. Say that Sloth sells [ti1] a machine that makes locks. There are three steps. [o1] First, record depreciation [o1b] up to that day. [o2] Next, take [o2b] both accounts off the books: the cost, and the accumulated depreciation. [o3] Then what's left is [o3b] a gain or a loss. [gb] [pr] The machine cost $50,000, [ad] and $35,000 of that has been depreciated. [bv] So its [ti2] [bvb] book value is $15,000. [sp] The buyer pays $20,000, [gg] and the gain is [g5] $5,000. [lo] If the buyer paid only $12,000, it would be [lo2] a loss of $3,000. [je2] In the entry, [e1] debit [e1b] cash for what came in. [e2] Debit [e2b] accumulated depreciation for $35,000, [ti3] to take it out. [e3] Credit [e3b] equipment for the full cost, $50,000. [e4] And credit [e4b] the gain, to balance. [opi] That gain is part of [opi2] operating income, even though selling machines isn't Sloth's business.
+Now an asset goes. Say that Sloth sells [ti1] a machine that makes locks. There are three steps. [o1] First, record depreciation [o1b] up to that day. [o2] Next, take [o2b] both accounts off the books: the cost, and the accumulated depreciation. [o3] Then what's left is [o3b] a gain or a loss. [gb] [pr] The machine cost [pr2] $50,000, [ad] and $35,000 of that has been depreciated. [bv] So its [ti2] [bvb] book value is $15,000. [sp] The buyer pays [sp2] $20,000, [gg] and the gain is [g5] $5,000. [lo] If the buyer paid only $12,000, it would be [lo2] a loss of $3,000. [je2] In the entry, [e1] debit [e1b] cash for what came in. [e2] Debit [e2b] accumulated depreciation for $35,000, [ti3] to take it out. [e3] Credit [e3b] equipment for the full cost, $50,000. [e4] And credit [e4b] the gain, to balance. [opi] That gain is part of [opi2] operating income, even though selling machines isn't Sloth's business.
 
 ## No buyer at all (other)
 
@@ -263,6 +264,7 @@ Now an asset goes. Say that Sloth sells [ti1] a machine that makes locks. There 
 [left 38]
 image burned-machine 1:1 w=480
 [right]
+big @ivc An __@ivc2* involuntary conversion__
 list plain
 - @ins The insurer pays __@ins2 $60,000__
 - @bk The book value is still __@bk2 $15,000__
@@ -283,7 +285,7 @@ list plain
 - @nm3 It still records __@nm4* the $45,000 gain__
 ```
 
-What if there's no buyer, and [ti1] a fire takes the machine? That's called an involuntary conversion. [ins] The insurer pays [ins2] $60,000. [bk] The book value is still [bk2] $15,000, [fg] so Sloth has a gain of [fg2] $45,000. [three] It's [ti2] one rule for all of them: what comes in, less the book value. [r1] Sold, the gain is $5,000. [r2] Burned, it's [r45] $45,000. [r3] And if a machine is fully depreciated, and you scrap it for [r3a] nothing, there's [r3b] no gain and no loss. [nm] Here's what people get wrong. [nm1] Sloth spends the insurance money on [nm2] a new machine. Does that cancel the gain? No, [ti3] it doesn't. In U.S. GAAP, [nm3] you record [nm4] the whole gain, and the new machine is a separate purchase.
+What if there's no buyer, and [ti1] a fire takes the machine? [ivc] That's called an [ivc2] involuntary conversion. [ins] The insurer pays [ins2] $60,000. [bk] The book value is still [bk2] $15,000, [fg] so Sloth has a gain of [fg2] $45,000. [three] It's [ti2] one rule for all of them: what comes in, less the book value. [r1] Sold, the gain is $5,000. [r2] Burned, it's [r45] $45,000. [r3] And if a machine is fully depreciated, and you scrap it for [r3a] nothing, there's [r3b] no gain and no loss. [nm] Here's what people get wrong. [nm1] Sloth spends the insurance money on [nm2] a new machine. Does that cancel the gain? No, [ti3] it doesn't. In U.S. GAAP, [nm3] you record [nm4] the whole gain, and the new machine is a separate purchase.
 
 ## Leaving, but not for sale (abandon)
 

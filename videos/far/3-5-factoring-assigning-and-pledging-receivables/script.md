@@ -36,7 +36,7 @@ table At the end of 2025 |
 - @ls Losses on these sales, in 2025 | ((@b58 $58 million))
 small T-Mobile's Form 10-K for 2025, Note 5
 --- @vz
-# __@ti4 Verizon__ borrows against its receivables
+# __@ti4 Verizon__ __@br borrows against__ its receivables
 logo verizon
 text @ctl It __@ctl+0.3 still controls the companies__ that hold them, so they __@stay stay on its books__
 stack max=30 Receivables at the end of 2025
@@ -46,7 +46,7 @@ stack max=30 Debt
 small Rounded, from Verizon's Form 10-K for 2025, Notes 7 and 8
 ```
 
-A company can turn its receivables into [ti1] cash today, before its customers pay. There are two ways. [sell] It can sell the receivables, [gone] and then they're gone. [bor] Or it can borrow, and use them as [col] the collateral, the way somebody might borrow some money and leave a guitar until it's paid back. [tm] Take [ti2] T-Mobile. [wh] Its customers owe it for their monthly bills, and for phones that they pay for in installments. [ou] T-Mobile sells some of those receivables to outside companies, [of] so they come off its balance sheet. [fee] It still collects the money, for a fee. [fig] At the end of 2025, [b1] the amount that was off its balance sheet was about [b165] $1.65 billion. And [ti3] selling has a cost. [ls] Its losses on these sales that year were [b58] $58 million. [vz] [ti4] Verizon does something that sounds the same. It moves receivables into separate companies, and those companies borrow against them. [ctl] But Verizon still controls those companies, so everything [stay] stays on its own balance sheet. [v1] That's about [v30] $30 billion of receivables, [v2] and [v27] $27 billion of debt beside them. [title] In this video, we'll see [test] how to tell a sale from a loan, and [line stays] what each one does to the books. Then we'll [factor recourse] sell receivables to a factor, [pledge collect] borrow against some, and [quick] test four contracts.
+A company can turn its receivables into [ti1] cash today, before its customers pay. There are two ways. [sell] It can sell the receivables, [gone] and then they're gone. [bor] Or it can borrow, and use them as [col] the collateral, the way somebody might borrow some money and leave a guitar until it's paid back. [tm] Take [ti2] T-Mobile. [wh] Its customers owe it for their monthly bills, and for phones that they pay for in installments. [ou] T-Mobile sells some of those receivables to outside companies, [of] so they come off its balance sheet. [fee] It still collects the money, for a fee. [fig] At the end of 2025, [b1] the amount that was off its balance sheet was about [b165] $1.65 billion. And [ti3] selling has a cost. [ls] Its losses on these sales that year were [b58] $58 million. [vz] [ti4] Verizon does something that sounds the same. It moves receivables into separate companies, and those companies [br] borrow against them. [ctl] But Verizon still controls those companies, so everything [stay] stays on its own balance sheet. [v1] That's about [v30] $30 billion of receivables, [v2] and [v27] $27 billion of debt beside them. [title] In this video, we'll see [test] how to tell a sale from a loan, and [line stays] what each one does to the books. Then we'll [factor recourse] sell receivables to a factor, [pledge collect] borrow against some, and [quick] test four contracts.
 
 ## Is it a sale? (test)
 
@@ -90,7 +90,7 @@ image still-tied 1:1 w=520
 [right]
 big @let The third question: // has it __@let+0.5 really let go__?
 list plain
-- @ag Grizzly Inc. agrees to // __@ag+0.7=yellow take them back__
+- @ag Grizzly Inc. agrees to // __@ag+0.7=yellow buy them back early__
 - @hld So it still has __@hld+0.4* control__
 --- @fn
 # Three questions decide what it is
@@ -175,7 +175,7 @@ table The mistake | Receivables, net
 text @dis And __@dis2 disclose__ which receivables are collateral
 ```
 
-Compare what Grizzly has after each one. [r1] After [ra] the sale, it has [c1] the cash, and that's all. [r2] After [rb] the loan, it has [c2] the same cash, [r3] and it still has [c3] the receivables. [r4] But now it owes [c4] $97,000. One line in a contract put all of that [rc] debt on the balance sheet. [cost] The $3,000 is [ti1] a cost either way, but not at the same time. [k1] In a sale, it's [k1b] a loss right away. [k2] In a loan, it's [k2b] interest expense, spread over the life of the loan. [bs] Now go to year-end, under contract B. [s1] By then, its customers owe it [s1b] $300,000 in all, and the $100,000 is still part of that. [s2] So it still needs [s2b] an allowance for credit losses, $9,000 here. [s3] That leaves [s3b] $291,000. [s4] And [s4b] down with the liabilities is [s4c] [ti2] the loan. [m] There are two ways to get this [ti3] wrong. [m1] One is to take out [m1b] the $100,000, as if Grizzly had sold them. [m2] The other is to subtract [m2b] the debt from the receivables. [m3] [m3b] Keep [m3c] the two apart, [dis] and [dis2] disclose which receivables are the collateral.
+Compare what Grizzly has after each one. [r1] After [ra] the sale, it has [c1] the cash, and that's all. [r2] After [rb] the loan, it has [c2] the same cash, [r3] and it still has [c3] the receivables. [r4] But now it owes [c4] $97,000. One line in a contract put all of that [rc] debt on the balance sheet. [cost] The $3,000 is [ti1] a cost either way, but not at the same time. [k1] In a sale, it's [k1b] a loss right away. [k2] In a loan, it's [k2b] interest expense, spread over the life of the loan. [bs] Say that it's December 31, and Grizzly has just signed contract B. [s1] Its customers owe it [s1b] $300,000 in all, and the $100,000 is still part of that. [s2] So it still needs [s2b] an allowance for credit losses, $9,000 here. [s3] That leaves [s3b] $291,000. [s4] And [s4b] down with the liabilities is [s4c] [ti2] the loan. [m] There are two ways to get this [ti3] wrong. [m1] One is to take out [m1b] the $100,000, as if Grizzly had sold them. [m2] The other is to subtract [m2b] the debt from the receivables. [m3] [m3b] Keep [m3c] the two apart, [dis] and [dis2] disclose which receivables are the collateral.
 
 ## Selling to a factor (factor)
 
@@ -235,7 +235,7 @@ list ticks
 - (v@c3) @c3 Grizzly Inc. has let go
 big @ss Three yeses: __@ss+0.8* still a sale__
 --- @e
-# The promise __@ti3 makes the loss larger__
+# __@pr The promise__ __@ti3 makes the loss larger__
 journal With recourse
 - @e+0.4 Dr Cash | 92,000
 - @e+0.4 Dr Due from factor | 5,000
@@ -244,7 +244,7 @@ journal With recourse
 - @e1 Cr __@e1b* Recourse liability__ | 1,000
 ```
 
-Now change one fact. The deal is [wr] with recourse. [ti1] If a shop never pays, [pay] Grizzly has to pay the factor for it. [still] So is it still a sale? [ck] Go back to the three questions. [c1] Are the receivables out of reach of its creditors? Yes. [c2] Can the buyer resell them? Yes. [c3] Has Grizzly let go of them? Yes. [ti2] Recourse isn't on the list. It's about who pays, and not about who's in control. [ss] So it's still a sale. [e] But Grizzly has made a promise, and that promise is a liability. Say that its fair value is $1,000. [e1] Credit [e1b] a recourse liability for $1,000. [e2] And [ti3] the loss goes up by the same amount, [e2b] from $3,000 to $4,000.
+Now change one fact. The deal is [wr] with recourse. [ti1] If a shop never pays, [pay] Grizzly has to pay the factor for it. [still] So is it still a sale? [ck] Go back to the three questions. [c1] Are the receivables out of reach of its creditors? Yes. [c2] Can the buyer resell them? Yes. [c3] Has Grizzly let go of them? Yes. [ti2] Recourse isn't on the list. It's about who pays, and not about who's in control. [ss] So it's still a sale. [e] But Grizzly has made a promise, and [pr] that promise is a liability. Say that its fair value is $1,000. [e1] Credit [e1b] a recourse liability for $1,000. [e2] And [ti3] the loss goes up by the same amount, [e2b] from $3,000 to $4,000.
 
 ## Pledging and assigning (pledge)
 
@@ -260,7 +260,7 @@ buckets h=190
 text @di __@di+0.2 Disclose__ either one in the notes
 --- @ln
 # __@l0 A loan of $80,000__, less __@ti2 a 1% fee__
-journal Grizzly Inc. assigns $100,000 of accounts
+journal Assigning $100,000 of accounts
 - @l1 Dr __@l1+0.3 Cash__ | 79,200
 - @l2 Dr __@l2b* Discount on notes payable__ | 800
 - @l3 Cr __@l3+0.4 Notes payable__ | 80,000

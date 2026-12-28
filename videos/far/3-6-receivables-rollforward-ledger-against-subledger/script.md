@@ -30,7 +30,7 @@ list plain
 - @g3 Parts of it did not work with the old ones
 - @g4 Receivables __@g4b=yellow* in the ledger were too high__
 --- @gq
-# In __@ti3 2003__, it set out to reconcile
+# In __@ti3 2003__, it set out __@rc to reconcile__
 logo goodyear
 [left 38]
 image bills 1:1 w=460
@@ -42,12 +42,12 @@ small Goodyear's Form 10-K for 2003, Note 2
 logo goodyear
 timeline 1998.4..2003.9 w=420
 - @off 1999 1999 ;; New accounting system
+- @ov span row=1 gray 1999.3..2000.9 __@ov+0.3=yellow Too much recorded__
 - @fix 2003 2003 ;; __@fix+0.6 Reconciled, and corrected__
-- @off+0.3 span row=1 gray 1999..2003 The ledger is too high
 text @les Compare the records __@les+0.6 every month__, not after four years
 ```
 
-How do you know that [ti1] the receivables balance is right? There are two ways to check. [ro] A rollforward [ro1] shows how the balance [ro1b] moved over the year. [re] A reconciliation [re1] compares two records [re1b] on one date, [re2] and [re2b] explains every difference. [gy] When a company doesn't do that, the balance can be wrong for years. [ti2] Goodyear [g1] makes tires. [g2] In 1999, it started to move to a new accounting system, [g3] and parts of it didn't work with the old ones. [g4] So the receivables [g4b] in its general ledger came out too high. [gq] In [ti3] 2003, it set out to reconcile its accounts, and found the problem. The customers' bills had been right all along. [q] In Goodyear's words, [q1] "Billings to customers and [q2] cash collections were appropriate during this period." [off] But the ledger was too high the whole time, and Goodyear had to take off [off2] $25 million. [fix] That was four years after the new system started. [les] It's a lot easier to compare the two records every month. [title] In this video, we'll see [records] why receivables have two records, [sources] find the right numbers, and [roll] build the balance ourselves. Then we'll [halves] fix each record, [cutoff] find a sale that's in neither one, and [aging] redo the allowance. Last, we'll sort out [kinds] which differences need an entry, and [reduce] what else can bring the balance down.
+How do you know that [ti1] the receivables balance is right? There are two ways to check. [ro] A rollforward [ro1] shows how the balance [ro1b] moved over the year. [re] A reconciliation [re1] compares two records [re1b] on one date, [re2] and [re2b] explains every difference. [gy] When a company doesn't do that, the balance can be wrong for years. [ti2] Goodyear [g1] makes tires. [g2] In 1999, it started to move to a new accounting system, [g3] and parts of it didn't work with the old ones. [g4] So the receivables [g4b] in its general ledger came out too high. [gq] In [ti3] 2003, it set out [rc] to reconcile its accounts, and found the problem. The customers' bills had been right all along. [q] In Goodyear's words, [q1] "Billings to customers and [q2] cash collections were appropriate during this period." [off] But in 1999 and 2000, [ov] too much had gone into the ledger. So Goodyear had to take [off2] $25 million off its receivables. [fix] That was about four years after the new system started. [les] It's a lot easier to compare the two records every month. [title] In this video, we'll see [records] why receivables have two records, [sources] find the right numbers, and [roll] build the balance ourselves. Then we'll [halves] fix each record, [cutoff] find a sale that's in neither one, and [aging] redo the allowance. Last, we'll sort out [kinds] which differences need an entry, and [reduce] what else can bring the balance down.
 
 ## One balance, kept twice (records)
 
@@ -58,7 +58,7 @@ image two-records 1:1 w=520
 [right]
 big @pc It sells __@pc2 tents__ to camping shops
 list plain
-- @gl General ledger: __@gl2* one total__
+- @gl General ledger: __@gl2* one total__, // the control account
 - @sl Subledger: __@sl2* each customer__
 - @bo Every sale and payment goes in __@bo2 both__
 --- @doc
@@ -68,9 +68,9 @@ doc General ledger ;; Accounts receivable
 - @d1 (total) One total | ((@d1b=black $118,000))
 [right]
 doc Subledger ;; Each customer
-- @d2 Panda Industries | $52,000
-- @d3 Cub Co. | 40,000
-- @d4 Sloth Security | 25,000
+- @d2 Panda Sports | $52,000
+- @d3 Cub Outfitters | 40,000
+- @d4 Moon Bear Gear | 25,000
 - @d5 (total) All customers | ((@d5b=black $117,000))
 --- @pl
 # Do not __@ti3=yellow just write off__ the $1,000
@@ -101,7 +101,7 @@ list plain
 - @rf4 Is the __@rf4+0.3* ending balance__
 --- @src
 # Do not test the ledger __@ti1=yellow with the ledger__
-table What you need | Where to get it
+table What you need | __@wg Where to get it__
 - @l0 __@l0+0.3 Beginning balance__ | @l0b Last year's statements
 - @l1 __@l1+0.3 Credit sales__ | @l1b Sales journal
 - @l2 __@l2+0.3 Collections__ | @l2b Cash receipts journal
@@ -118,7 +118,7 @@ table The year's cash receipts | $230,000
 - @c3 (double) __@c3b=arrow Collections on account__ | ((@c3c $205,000))
 ```
 
-So which record is right? To find out, build [bl] a third number, [rf] with a rollforward. [rf1] Start with the beginning balance, [rf2] add what went up, [rf3] subtract what went down, [rf4] and you have the ending balance. [src] But don't test the ledger [ti1] with the ledger. If you copy a number from it, you copy its mistakes, too. So look at where each piece should come from. [l0] The beginning balance [l0b] comes from last year's statements. [l1] Credit sales [l1b] come from the sales journal, [l2] and collections [l2b] from the cash receipts journal. [l3] Credit memos, for things like returns, [l3b] have their own register. [l4] And for write-offs, [l4b] use the list that a manager approved. [cash] Be careful with the cash. Polar took in $230,000 this year, but not all of it [ti2] came from receivables. [c1] $20,000 was from [c1b] cash sales, [c2] and $5,000 was for [c2b] an old van that it sold. [c3] So [c3b] collections on account were only [c3c] $205,000.
+So which record is right? To find out, build [bl] a third number, [rf] with a rollforward. [rf1] Start with the beginning balance, [rf2] add what went up, [rf3] subtract what went down, [rf4] and you have the ending balance. [src] But don't test the ledger [ti1] with the ledger. If you copy a number from it, you copy its mistakes, too. So look at [wg] where each piece should come from. [l0] The beginning balance [l0b] comes from last year's statements. [l1] Credit sales [l1b] come from the sales journal, [l2] and collections [l2b] from the cash receipts journal. [l3] Credit memos, for things like returns, [l3b] have their own register. [l4] And for write-offs, [l4b] use the list that a manager approved. [cash] Be careful with the cash. Polar took in $230,000 this year, but not all of it [ti2] came from receivables. [c1] $20,000 was from [c1b] cash sales, [c2] and $5,000 was for [c2b] an old van that it sold. [c3] So [c3b] collections on account were only [c3c] $205,000.
 
 ## Build the balance (roll)
 
@@ -152,7 +152,7 @@ Now put them together. [b0] Polar started the year with $100,000. [b1] It sold [
 ## Fix each record for its own mistakes (halves)
 
 ```screen
-# The ledger __@ti1 missed a credit memo__
+# The ledger __@ti1 missed__ __@cm a credit memo__
 [left 38]
 image torn-tent 1:1 w=520
 [right]
@@ -189,7 +189,7 @@ table The $3,000 credit memo | Ledger | Subledger
 - @t2 __@t2b=yellow Taken out of the subledger__ | $118,000 | ((@t3=black $118,000))
 ```
 
-Work on each record by itself. Start with the ledger. [k1] Some tents arrived torn, so [k1c] Polar took $3,000 off the shop's bill, with a credit memo. The memo went into the subledger, but [ti1] the ledger missed it. [k2] Take off [k2b] the $3,000, [k3] and the ledger is at [k3b] $115,000. [en] The ledger was wrong, so [ti2] it needs an entry. [e1] Debit sales returns and allowances, because Polar earned less on that sale, [e2] and credit accounts receivable. [sb] Now the subledger. Somebody typed in [ti3] one invoice twice. [s1] Take out [s1b] the second copy, for $2,000, [s2] and that's [s2b] $115,000, too. [s3] The ledger already had this one right, so there's [s3b] no entry. [hid] Now look at what almost happened. [h1] The ledger was over by [h1b] $3,000, [h2] and the subledger by [h2b] $2,000. [h3] All that you could see was [h3b] $1,000, and it was hiding [ti4] $5,000 of mistakes. [tr] And be careful. [t1] What if somebody saw the credit memo in only one place, [t2] and took it [t2b] out of the subledger instead? With the second invoice gone, too, [t3] both records would say $118,000. They'd agree, [ti5] and both be wrong.
+Work on each record by itself. Start with the ledger. [k1] Some tents arrived torn, so [k1c] Polar took $3,000 off the shop's bill, with [cm] a credit memo. The memo went into the subledger, but [ti1] the ledger missed it. [k2] Take off [k2b] the $3,000, [k3] and the ledger is at [k3b] $115,000. [en] The ledger was wrong, so [ti2] it needs an entry. [e1] Debit sales returns and allowances, because Polar earned less on that sale, [e2] and credit accounts receivable. [sb] Now the subledger. Somebody typed in [ti3] one invoice twice. [s1] Take out [s1b] the second copy, for $2,000, [s2] and that's [s2b] $115,000, too. [s3] The ledger already had this one right, so there's [s3b] no entry. [hid] Now look at what almost happened. [h1] The ledger was over by [h1b] $3,000, [h2] and the subledger by [h2b] $2,000. [h3] All that you could see was [h3b] $1,000, and it was hiding [ti4] $5,000 of mistakes. [tr] And be careful. [t1] What if somebody saw the credit memo in only one place, [t2] and took it [t2b] out of the subledger instead? With the second invoice gone, too, [t3] both records would say $118,000. They'd agree, [ti5] and both be wrong.
 
 ## A sale that neither record has (cutoff)
 
@@ -204,11 +204,11 @@ list plain
 - @o2 FOB (free on board) shipping point: // __@o2b sold when they left__
 --- @tl
 # The sale and the invoice are __@tl1=yellow in different years__
-timeline 0..8 w=360
-- @o1b 1.2 December 31 ;; __@o1b+0.6 The tents leave__
-- @o3 5.8 January 4 ;; __@o3b=yellow The invoice is typed__
-- @tl span row=1 gray 0..2.6 This year
-- @tl+0.3 span row=1 gray 2.6..8 Next year
+timeline pad=0 0..8 w=360
+- @tl year gray 0..4 Year 1
+- @tl year gray 4..8 Year 2
+- @o1b 3.7 December 31 ;; __@o1b+0.6 The tents leave__
+- @o3 5.5 January 4 ;; __@o3b=yellow The invoice is typed__
 text @o4 All three records __@o4b=yellow missed it__
 --- @en
 # The sale __@ti2 belongs to this year__
@@ -230,7 +230,7 @@ So now both records say $115,000, and so does the rollforward. But [ti1] are the
 ## Run the allowance again (aging)
 
 ```screen
-# The allowance used __@ti1=yellow the wrong subledger__
+# The allowance used __@ti1=yellow the wrong balances__
 table tight Days past due | Loss rate | Before | After
 - @a1 Not yet due | 1% | $80,000 | @a1b ((@a1b+0.3 $85,000))
 - @a2 1 to 30 | 5% | 20,000 | @a2b 20,000
@@ -246,7 +246,7 @@ statement Polar Co. ;; Balance sheet, December 31 | Year 1
 - @s3 (double) __@s3+0.3 Accounts receivable, net__ | $115,650
 ```
 
-There's one more number to fix. Polar had already worked out its allowance, from an aging of [ti1] the wrong subledger. So run it again. [a1] The new sale isn't due yet, [a1b] so that line goes up to $85,000. [a2] The next line [a2b] doesn't change. [a3] The invoice that was in there twice was 31 to 90 days past due, [a3b] so that line drops to $10,000. [a4] The oldest accounts are the same. [a5] The total [a5b] goes to $120,000. [a6] And the allowance [a7] was $4,500. [a8] Now, it's $4,350. [bs] So receivables went up, and the allowance [ti2] went down. The new sale has a 1% loss rate, and the extra invoice had 10%. [s1] Polar reports $120,000, [s2] less the allowance, [s3] and that's $115,650.
+There's one more number to fix. Polar had already worked out its allowance, from an aging of [ti1] the wrong balances. So run it again. [a1] The new sale isn't due yet, [a1b] so that line goes up to $85,000. [a2] The next line [a2b] doesn't change. [a3] The invoice that was in there twice was 31 to 90 days past due, [a3b] so that line drops to $10,000. [a4] The oldest accounts are the same. [a5] The total [a5b] goes to $120,000. [a6] And the allowance [a7] was $4,500. [a8] Now, it's $4,350. [bs] So receivables went up, and the allowance [ti2] went down. The new sale has a 1% loss rate, and the extra invoice had 10%. [s1] Polar reports $120,000, [s2] less the allowance, [s3] and that's $115,650.
 
 ## Which differences need an entry? (kinds)
 
