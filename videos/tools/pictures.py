@@ -3,16 +3,20 @@
     python videos/tools/pictures.py send far/2-3-discontinued-operations ...     # asks for the pictures that are missing
     python videos/tools/pictures.py send far/2-3-... --only cafe,tea              # asks for these again
     python videos/tools/pictures.py collect                                       # waits for them, and lays them out to look at
-    python videos/tools/pictures.py pick far/2-3-... cafe tea                     # keeps the newest of each, trimmed, in the video's folder
+    python videos/tools/pictures.py pick far/2-3-... cafe tea                     # keeps the newest of each, trimmed, in the video's folder ("all" for the rest)
 
 What each picture shows is in `pictures.json` in the video's folder:
 
     { "cafe": { "shape": "square", "bears": ["brown"], "shows": "A small corner cafe, white walls, ..." } }
 
 `shape` is square, wide (3:2), or tall (2:3). `bears` names who is in it (brown, panda, polar), and the tool sends the
-site's own picture of each, so they look the same everywhere. A picture without `bears` has none. Say who is there, what
-they do, and with what, in a few objects with simple shapes. Leave out the style, the colors that do not matter, and any
-words: STYLE below has those rules, which come from "3D bears" in DESIGN.md and "Generated images" in AGENTS.md.
+site's own picture of each, so they look the same everywhere. A picture without `bears` has none. `"young": true` is for
+one with children in it. Say who is there, what they do, and with what, in a few objects with simple shapes. Leave out the
+style, the colors that do not matter, and any words: STYLE below has those rules, which come from "3D bears" in DESIGN.md
+and "Generated images" in AGENTS.md.
+
+`videos/pictures` holds the pictures that every video may use, with a `pictures.json` of its own: `send pictures`, then
+`pick pictures bank`. `send` leaves out what is already there.
 
 One of each picture, to keep the cost down: look at it, and only if it is wrong, say what was wrong in `shows` and ask
 for that one again with --only. The new one gets the next number, so the two can be compared, and `cafe=1` picks the
@@ -66,6 +70,14 @@ FUR = (
 )
 
 
+CUBS = (
+    " The grown bears are grown, not teddy bears, and the children are the same animals when small: about half as tall, with a slightly "
+    "bigger head. All have small dark eyes, small rounded ears, a calm or quietly happy face with a closed mouth, no blush, and short fur "
+    "suggested by shading. Take each bear's face and fur from the reference pictures, but give it a new pose and only the clothes and "
+    "things described here. No bears but the ones described. The kinds are: "
+)
+
+
 def api(method, path, body=None, kind="application/json"):
     ask = urllib.request.Request(f"https://api.openai.com/v1{path}", body, {"Authorization": f"Bearer {os.environ['OPENAI_API_KEY']}", "Content-Type": kind}, method=method)
     try:
@@ -86,12 +98,12 @@ def send(videos, only, count):
     for video in videos:
         folder = HERE / video
         wanted = json.loads((folder / "pictures.json").read_text())
-        for name in only or [n for n in wanted if not (folder / f"{n}.webp").exists()]:
+        for name in only or [n for n in wanted if not any((d / f"{n}.webp").exists() for d in (folder, HERE / "pictures"))]:
             if name not in wanted:
                 continue
             one = wanted[name]
             bears = one.get("bears", [])
-            words = f"{one['shows']} {STYLE}" + (FUR + ", ".join(BEARS[b][1] for b in bears) + "." if bears else
+            words = f"{one['shows']} {STYLE}" + ((CUBS if one.get("young") else FUR) + ", ".join(BEARS[b][1] for b in bears) + "." if bears else
                 " Take only the look of the surfaces and the light from the reference picture, none of its subjects. No bears, animals, or people.")
             lines.append(json.dumps({"custom_id": f"{video}:{name}", "method": "POST", "url": "/v1/images/edits", "body": {
                 "model": MODEL, "prompt": words, "images": [inline(BEARS[b][0]) for b in bears] or [inline(LOOK)],
@@ -158,6 +170,8 @@ await p.goto("file://{page}"); await p.waitForTimeout(500); await p.screenshot({
 
 
 def pick(video, choices):
+    if choices == ["all"]:
+        choices = sorted({p.stem.rsplit("-", 1)[0] for p in (WAIT / video).glob("*-[0-9]*.png")} - {p.stem for p in (HERE / video).glob("*.webp")})
     for choice in choices:
         name, _, n = choice.partition("=")
         n = n or max((int(p.stem.rsplit("-", 1)[1]) for p in (WAIT / video).glob(f"{name}-[0-9]*.png")), default=1)
@@ -169,7 +183,7 @@ def pick(video, choices):
         left, top = max(int(left) - 2, 0), max(int(top) - 2, 0)
         # Some pictures come with a haze over the whole background, too thin to see on its own but not beside the page: that goes to nothing.
         crop = f"{min(int(right) + 3, wide) - left}:{min(int(bottom) + 3, len(seen)) - top}:{left}:{top}"
-        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(source), "-vf", f"crop={crop},scale='if(gt(iw,ih),min({KEEP},iw),-2)':'if(gt(iw,ih),-2,min({KEEP},ih))':flags=lanczos,format=rgba,lutrgb=a='if(lt(val,24),0,(val-24)*255/231)'", "-c:v", "libwebp", "-quality", "88", "-pix_fmt", "yuva420p", str(to)], check=True)
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(source), "-vf", f"crop={crop},scale='if(gt(iw,ih),min({KEEP},iw),-2)':'if(gt(iw,ih),-2,min({KEEP},ih))':flags=lanczos,format=rgba,lutrgb=a='if(lt(val,24),0,(val-24)*255/231)'", "-c:v", "libwebp", "-quality", "82", "-pix_fmt", "yuva420p", str(to)], check=True)
         print(to.relative_to(HERE), crop, f"{to.stat().st_size // 1024} KB")
 
 

@@ -104,11 +104,13 @@ const escape = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").repla
 const whole = (html) => html.replace(/(?<![\w<"=-])\w+(?:-\w+)+(?![^<]*>)/g, `<span style="white-space:nowrap">$&</span>`);
 /** A picture that goes with words or stands in a drawing, by its name: its file, copied beside the page, or null with a note
     that it is still to come. What it shows is in the folder's pictures.json (see tools/pictures.py). */
-const shows = existsSync(join(folder, "pictures.json")) ? JSON.parse(readFileSync(join(folder, "pictures.json"), "utf8")) : {};
+const SHARED = join(HERE, "pictures"); // the pictures that every video may use: one in the video's own folder by the same name wins
+const shows = Object.assign({}, ...[SHARED, folder].map((d) => join(d, "pictures.json")).filter(existsSync).map((f) => JSON.parse(readFileSync(f, "utf8"))));
+const pictureAt = (id) => [folder, SHARED].flatMap((d) => ["webp", "png", "jpg", "jpeg", "svg"].map((ending) => join(d, `${id}.${ending}`))).find(existsSync);
 const pictureFile = (id) => {
-  const file = ["webp", "png", "jpg", "jpeg", "svg"].map((ending) => `${id}.${ending}`).find((f) => existsSync(join(folder, f)));
-  if (file) return copyFileSync(join(folder, file), join(out, file)), file;
-  if (!shows[id]) fail(`there is no picture "${id}" in the folder, and pictures.json does not say what it shows`);
+  const at = pictureAt(id), file = at && basename(at);
+  if (at) return copyFileSync(at, join(out, file)), file;
+  if (!shows[id]) fail(`there is no picture "${id}" in the folder or in videos/pictures, and pictures.json does not say what it shows`);
   console.log(`note: no picture yet for "${id}": ${shows[id]?.shows ?? ""}`);
   return null;
 };
@@ -122,8 +124,8 @@ const talk = (id, tall, time) => {
 };
 /** How wide a picture is for its height. Reads the size at the start of a WebP file, the format of the videos' own pictures. */
 const shapeOf = (id) => {
-  const file = join(folder, `${id}.webp`);
-  if (!existsSync(file)) return 1;
+  const file = pictureAt(id);
+  if (!file?.endsWith(".webp")) return { wide: 1.5, tall: 2 / 3 }[shows[id]?.shape] ?? 1; // still to come: the shape that pictures.json asks for
   return webpShape(readFileSync(file));
 };
 const webpShape = (bytes) => {
@@ -314,9 +316,10 @@ const image = (args, t, width) => {
   if (!name) return fail(`${folder}: cannot read "image ${args}"`), "";
   const w = Math.round(Math.min(Number(o.w ?? width), width));
   const h = Math.round((w * Number(down ?? 3)) / Number(across ?? 4));
-  const file = ["webp", "png", "jpg", "jpeg", "svg"].map((ending) => `${name}.${ending}`).find((f) => existsSync(join(folder, f)));
-  if (file) copyFileSync(join(folder, file), join(out, file));
-  else console.log(`note: no picture yet for "${name}" (${w * 2} x ${h * 2} pixels): ${about ?? ""}`);
+  const at = pictureAt(name), file = at && basename(at);
+  if (at) copyFileSync(at, join(out, file));
+  else if (!about && !shows[name]) fail(`there is no picture "${name}" in the folder or in videos/pictures, and pictures.json does not say what it shows`);
+  else console.log(`note: no picture yet for "${name}" (${w * 2} x ${h * 2} pixels): ${about ?? shows[name].shows}`);
   const inside = file ? `<img src="${file}" alt="" />` : `${icon("image")}<span>${inline(about ?? "")}</span><span class="q">${name}, ${across ?? 4}:${down ?? 3}</span>`;
   return `<div class="picture${file ? "" : " empty"}" style="width:${px(w)};height:${px(h)}${named ? `;margin-top:${px(Math.max(0, OVER - (shows[name]?.heads?.[0]?.[1] ?? 0) * h))}` : ""}"${fx(t)}>${inside}${named ? nameTag(name, named, w, h) : ""}</div>`;
 };
@@ -1533,9 +1536,9 @@ for (const b of boards) {
 const times = [...final.matchAll(/data-t="([\d.]+)"/g)].map((m) => Number(m[1])).filter((t) => t >= 0).sort((a, b) => a - b);
 const pausesAt = scenes.map((s) => CUES.scenes[s.id]).filter((s) => s.pauseLength > 4).map((s) => s.pause);
 times.push(total);
-const slow = [];
-for (let i = 1; i < times.length; i++) if (times[i] - times[i - 1] > 13 && !pausesAt.some((at) => at >= times[i - 1] - 1 && at <= times[i])) slow.push(`${times[i - 1].toFixed(0)}-${times[i].toFixed(0)} s`);
-if (slow.length) console.log(`note: nothing changes on screen for over 13 s at ${slow.join(", ")}`);
+const slow = [], STILL = meta.spoken ? 8 : 13;
+for (let i = 1; i < times.length; i++) if (times[i] - times[i - 1] > STILL && !pausesAt.some((at) => at >= times[i - 1] - 1 && at <= times[i])) slow.push(`${times[i - 1].toFixed(0)}-${times[i].toFixed(0)} s`);
+if (slow.length) console.log(`note: nothing changes on screen for over ${STILL} s at ${slow.join(", ")}`);
 if (sheet) {
   const per = 9;
   for (const old of readdirSync(out)) if (/^sheet-\d+\.png$/.test(old)) rmSync(join(out, old)); // a longer build may have left more

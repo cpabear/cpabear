@@ -17,6 +17,7 @@ The video series that teaches the textbook, section by section: FAR first, then 
 | `render.mjs` | Renders the composition to an MP4 |
 | `kit/` | What every video shares: its look (`kit.css`, in the colors and typefaces of [DESIGN.md](../DESIGN.md)), its motion (`kit.js`), fonts, and pictures |
 | `music/` | Full tracks of music for the videos, one of which opens them (see its [README](music/README.md)) |
+| `pictures/` | The 3D pictures that every video may use (see [Pictures](#pictures)). A video's own are in its folder |
 | `logos/` | The logos of the real companies that the videos talk about, which belong to those companies (see its [README](logos/README.md)) |
 | `build/` | The narration, the composition, and the MP4. They are too large to commit, so git ignores them |
 
@@ -117,18 +118,18 @@ Admins of the site watch the videos at [cpabear.com/admin/videos](https://cpabea
 ## What makes a good one
 
 - **One idea a video,** and one company or contract that carries it from start to finish, with round numbers.
-- **Open with a question the viewer cannot answer yet,** in the first 20 seconds, and answer it by the end.
+- **Open with the topic:** what it is and what it is for, then a real company that shows it. (Videos in the format before December 2026 open with a question the viewer cannot answer yet.)
 - **Say it the way a good teacher would,** out loud, to one person. Short sentences, contractions, plain words before the technical ones. Never read a slide aloud: the screen shows the numbers and the names, and the voice says why.
 - **Show the numbers move.** Nearly every screen has a picture of the idea: a timeline, a bar that splits, a bridge, a T account, a schedule that fills in, a document with the clue marked. A list of sentences is the last choice.
 - **Keep every screen plain.** One size of text under the heading, so what matters less is gray, not smaller. Only the labels on a drawing are a step down. No filled or outlined boxes around text. Leave room around everything: when a screen is full, cut words or split it in two.
 - **Never leave the screen mostly blank while the voice talks.** What is coming can be read from the start, in one plain gray, and turns black as the voice reaches it, so nobody waits to see it. Semibold (600) is for titles, column headings, and totals alone. Labels, row names, and `<b>` are medium (500), since black already draws the eye. Highlights, marks, and answers the viewer should work out first stay hidden until then.
 - **Something changes every 10 seconds or so,** at the word it belongs to.
 - **Black, gray, and one green.** Green marks the one thing the screen is about: a part of a bar, a line, a highlighted word, the right answer. Everything else is neutral, told apart by its label and its place. Most screens need green once, and some not at all.
-- **Stop for one of the book's own questions,** word for word. Pick one with a short stem, 60 words or fewer, since a lot of text is hard to read in a video. 75 is the most, and only when no shorter question tests the point. It may come from the chapter or from its practice set. Then work it out, and say in a few words what each wrong answer missed.
+- **In the format before December 2026,** stop for one of the book's own questions, word for word, at the end (the present one has none: see [WRITING.md](WRITING.md)). Pick one with a short stem, 60 words or fewer, since a lot of text is hard to read in a video. 75 is the most, and only when no shorter question tests the point. It may come from the chapter or from its practice set. Then work it out, and say in a few words what each wrong answer missed.
 - **The rules must match the chapter,** and so do its names for things. Work out every number yourself, and check it adds up. When a chapter changes, check its video.
 - **Point out what the exam likes to do** with the topic: the trap, the fact that does not matter, the word that changes the answer.
 
-The shape of most videos, 7 to 10 minutes in all (about 130 words a minute, so 900 to 1,300 words):
+[WRITING.md](WRITING.md) has the shape of a video in the present format. The shape of the ones before it, 7 to 10 minutes in all (about 130 words a minute, so 900 to 1,300 words):
 
 1. `hook`: the question, then `[title]` and a sentence that says what is in the video
 2. Four to seven teaching scenes, 30 to 75 seconds each
@@ -169,7 +170,7 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 - **Time to read.** A board stays for a moment after its last sentence, before the next one takes its place, and longer when something new came with that sentence. `narrate.py` adds the silence (`READ`, `SEEN`, and `AHEAD`), so a script needs no `[pause]` for it.
 - **The line at the bottom.** The section and the video's title stand at the bottom left from the first frame to the end screen, with the logo at the right. `build.mjs` adds them, so nothing on a board may reach that low.
 - **The wave.** A board with 200 pixels or more to spare gets the website's short wave before its last part, which sets the takeaway apart from the figure, but not after words that lead into a figure or before a caption. A board with room that gets none, and has two sections side by side, has the wave upright between them in place of the thin line. A wave gets more room around it than a line does. A board never has both. `build.mjs` adds them (`ROOMY`), so a script never asks for one.
-- **Room at the right.** In the next format (`spoken:`, below), a board ends 220px from the right edge, against 120px at the left, and one whose text still reaches far to the right is set narrower where there is height for it (`OPEN` in `build.mjs`): its lines break sooner, and a picture beside them gets a little smaller. A drawing of your own in an `svg` takes the width it is given, 1580.
+- **Room at the right.** In the present format (`spoken:`, below), a board ends 220px from the right edge, against 120px at the left, and one whose text still reaches far to the right is set narrower where there is height for it (`OPEN` in `build.mjs`): its lines break sooner, and a picture beside them gets a little smaller. A drawing of your own in an `svg` takes the width it is given, 1580.
 - **Cues.** A word in square brackets, such as `[dr]`, is not spoken. It marks the moment that `@dr` on the screen happens. Put it just before the words it belongs to. Use a name once in a scene. `start`, `end`, and `pause` are taken. `[pause 1.5]` is a silence, in any scene, such as to let the viewer answer first.
 - **Names and acronyms.** The voice should say them as working accountants do: [PRONUNCIATION.md](PRONUNCIATION.md) has the list. When a script brings in a new one, look up how people say it, add it there, and add it to `SPOKEN` or `KNOWN` in `narrate.py`.
 - **Numbers.** Write them as figures: `$1,800`, `$2.5 million`, `90%`, `October 1`, `1/3`. The voice reads them out, and the captions keep the figures. Where it would read something wrong, write `{as written|as spoken}`, such as `{Topic 842|Topic eight forty-two}`. Names it gets wrong everywhere go in `SPOKEN` in `narrate.py`.
@@ -283,7 +284,7 @@ python videos/tools/pictures.py pick far/2-3-discontinued-operations cafe tea
 It needs `OPENAI_API_KEY`, `ffmpeg`, and Playwright. The style and the colors are in the tool, so a description only says who is there, what they do, and with what. Then use a picture by its name: in `cards`, in an `svg`, or as an `image` beside the words.
 
 - **One of each.** There will be hundreds, so ask once, look at what came back, and ask again (`send ... --only cafe`) only for one that is wrong, after fixing its description. Ask for a choice (`--count 2`) only when the project's owner wants one.
-- **Use one again.** Before describing a common thing, such as a clipboard, a calendar, a bank, or an office, look for it in the other videos (`ls videos/*/*/*.webp`), and copy the file and its entry in `pictures.json`. `send` skips a picture that is there.
+- **Shared pictures.** `videos/pictures/` holds about 150 that any video may use by name, such as `courthouse`, `family`, or `tax-return`, with a `pictures.json` that says what each shows. Look there first: they are paid for. A picture by the same name in the video's own folder wins, and `send` skips one that is in either place. To add to them, describe the new ones in that file, then `pictures.py send pictures`, `collect`, and `pick pictures all`.
 - **Real companies.** Show what the company does (a van, a shared office, a film camera), never its logo, its colors, or its product's packaging. Its real logo goes over the words instead (see Companies' logos, below).
 - **People** are bears. Mia is the panda and Owen the brown bear in REG 5.1: keep each one the same through a video.
 - **Size.** Leave white space around a picture. Beside words, it is about 500px wide (`image cafe 1:1 w=500` after `[left 38]`), and in `cards` about 200px tall for four and 280px for two. In `cards`, a wide picture is drawn less tall than a narrow one beside it, so they look about the same size: `h=` is the height of the narrowest.

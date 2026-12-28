@@ -79,6 +79,11 @@ def questions():
     return found
 
 
+def pictured(script):
+    """The names of the pictures on a script's slides, whether they are in its own folder or in videos/pictures."""
+    return {name.split()[0] for found in re.findall(r"!\[([^\]]+)\]|^(?:\s*- )?image (?:@\S+ )?([\w-]+)|\b(?:name|picture)=\"([\w-]+)\"|\bcut=([\w-]+)", script, re.M) for name in found if name}
+
+
 def fingerprint(chapter, blobs, asked):
     """A hash of everything a chapter's video is made from: the scripts, captions, pictures, and logos, the words' recordings, the questions, and the kit.
     narrate.py is left out, since what it decides, the times, shows in the captions it writes."""
@@ -91,6 +96,7 @@ def fingerprint(chapter, blobs, asked):
         parts.append({k: v[k] for k in sorted(v) if k not in ("minutes", "visual", "type")})
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith(folder + "/")]
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith("videos/logos/") and Path(p).stem in shown]
+        parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith("videos/pictures/") and Path(p).stem in pictured(script)]  # the shared pictures on them
         parts += [asked.get(id) for id in re.split(r",\s*", meta.get("question") or v.get("question") or "")]
         parts += [blobs[p] for p in sorted(blobs) if p.endswith(f"/bear-{meta.get('bear')}.webp")]
         parts.append([file.stem for file, _ in voices.spoken(REPO / folder)])
@@ -105,7 +111,7 @@ def unvoiced(chapter, recorded):
 def undrawn(chapter):
     """How many pictures the videos still show a marked place for."""
     folders = [VIDEOS / chapter["section"] / v["folder"] for v in chapter["videos"]]
-    return sum(not any(p.stem == name for p in f.iterdir()) for f in folders for name in re.findall(r"^(?:\s*- )?(?:@\S+ )?image (?:@\S+ )?(?:\w=\S+ )*([\w-]+)", (f / "script.md").read_text(), re.M))
+    return sum(not any(p.stem == name for d in (f, VIDEOS / "pictures") for p in d.iterdir()) for f in folders for name in re.findall(r"^(?:\s*- )?(?:@\S+ )?image (?:@\S+ )?(?:\w=\S+ )*([\w-]+)", (f / "script.md").read_text(), re.M))
 
 
 # ------------------------------------------------------------------ GitHub

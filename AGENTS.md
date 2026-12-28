@@ -122,6 +122,7 @@ cpabear/
 │   ├── isc/                  # The ISC series, laid out the same way
 │   ├── tcp/                  # The TCP series, laid out the same way
 │   ├── kit/                  # What every video shares: its look, motion, fonts, pictures, and opening music, and the pen that marks what the voice is on
+│   ├── pictures/             # The 3D pictures that every video may use, and pictures.json, which says what each shows
 │   ├── music/                # Full tracks of music, kept for the videos to use later (see its README)
 │   └── logos/                # The logos of the real companies that the videos talk about, which belong to those companies (see its README)
 ├── reports/, research_notes/ # Reports for the project's owner, and the notes behind them

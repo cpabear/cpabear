@@ -36,12 +36,12 @@ list plain
 --- @net
 # That year, its net earnings __@ti3 almost doubled__
 logo johnson-johnson
-statement In millions | 2023 | 2022
-- @cont Net earnings from __@pk continuing operations__ | ((@cont2 $13,326)) | ((@cont3=black $16,370))
-- @disc Net earnings from discontinued operations, net of tax | ((@j2 21,827)) | 1,571
-- @net (double) __@dbl Net earnings__ | ((@j1 $35,153)) | ((@j0=black $17,941))
+statement | 2023 | 2022
+- @cont Net earnings from __@pk continuing operations__ | ((@cont2 $13 billion)) | ((@cont3=black $16 billion))
+- @disc Net earnings from discontinued operations, net of tax | ((@j2 $22 billion)) | $2 billion
+- @net (double) __@dbl Net earnings__ | ((@j1 $35 billion)) | ((@j0=black $18 billion))
 text @once Nearly all of the $22 billion was __@gain a one-time gain__ on the split
-small From Johnson & Johnson's Form 10-K for 2023
+small Rounded, from Johnson & Johnson's Form 10-K for 2023
 ```
 
 A discontinued operation is [what] [ti1] a part of a company that it has [b1] sold, or is [b2] about to sell. [where] On the income statement, its results [out] come out of the regular numbers, and go into [m0] a section of their own, near the bottom. [keep] That way, you can see what [b3] the rest of the company earned. That's the part that will still be there next year. [jnj] Here's a real one. [health] In 2023, Johnson & Johnson [ti2] let go of its [chb] consumer health business. [brands] That's [tyl] Tylenol, Band-Aid, and Listerine. [apart] It's now a separate company, called [kv] Kenvue. [net] That year, Johnson & Johnson's [dbl] net earnings [ti3] almost doubled, from about [j0] $18 billion to [j1] $35 billion. It looks like a great year. [disc] But almost [j2] $22 billion of it came from the business that was leaving, [once] and nearly all of that was [gain] a one-time gain on the split. [cont] What about [pk] the part it kept, the medicines and the medical devices? [cont2] That earned $13 billion, down from [cont3] $16 billion the year before. One statement, and two very different stories. [title] In this video, we'll see [qualify] what qualifies, and [real] where some companies you know drew the line. Then we'll work through [koala] one company's numbers, from [results] the first loss to [split] the finished statement.
