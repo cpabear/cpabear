@@ -322,7 +322,7 @@ Last, the date. [d1] On [d1b] December 10, Koala's board [ti1] promises a gift. 
 ```screen
 # Two lines, and __@ti1 one question__
 recap
-- @r1 :gift: What does it count for? | @r1b Cash, __@r1c value, or basis__
+- @r1 :gift: What does it count for? | @r1b Cash, __@r1c* value, or basis__
 - @r2 :calculator: Which income? | @r2b __@r2c* Before the gift__, and the // deduction for dividends
 - @r3 :arrow-down-to-line: Under 1% | @r3b __@r3c=yellow* No deduction__
 - @r4 :check: Between 1% and 10% | @r4b Deducted __@r4c* this year__

@@ -311,7 +311,7 @@ recap
 - @rb :landmark: Private foundation | 501(c)(3): deductible, __@rbb* lower limit__
 - @rc :megaphone: Civic league | 501(c)(4): __@rcb* lobbies freely__, // generally no deduction
 - @rd :store: Business league | 501(c)(6): __@rdb* dues can be an expense__
-- @re :sailboat: Union or club | 501(c)(5) or (7): __@reb=yellow generally no deduction__
+- @re :sailboat: Union or club | 501(c)(5) or (7): __@reb=yellow* generally no deduction__
 - @rf :vote: Campaign | 527: __@rfb=yellow no deduction__
 ```
 

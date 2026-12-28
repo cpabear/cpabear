@@ -329,9 +329,9 @@ One more thing can change the loss. A bank may take a note [ti1] with recourse. 
 ```screen
 # From __@ti1 the first day__ to __@ti2 the bank__
 recap
-- @r1 :percent: A fair rate | @r1b Record __@z1 the face amount__
+- @r1 :percent: A fair rate | @r1b Record __@z1* the face amount__
 - @r2 :hourglass: Little interest, or none | @r2b The cash price, or __@z2* present value__
-- @r3 :sprout: Each year | @r3b The rate, times __@z3 what it is worth now__
+- @r3 :sprout: Each year | @r3b The rate, times __@z3* what it is worth now__
 - @r4 :landmark: The bank pays | @r4b __@z4* Maturity value__, less its charge
 - @r5 :scale: Gain or loss | @r5b Compare with __@z5* face plus interest earned__
 - @r6 :undo-2: With recourse | @r6b __@z6 A liability__, and a larger loss

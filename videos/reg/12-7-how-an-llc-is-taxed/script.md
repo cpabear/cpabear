@@ -333,7 +333,7 @@ recap
 - @r1 :map-pin: State law | Creates an LLC, and __@r1b* protects its members__
 - @r2 :user: One member | __@r2b* Disregarded__, on the owner's return
 - @r3 :users: Two or more | __@r3b* A partnership__, with a K-1 for each
-- @r4 :file-pen-line: An election | __@r4a Form 8832__ for a C corporation, // __@r4b Form 2553__ for an S corporation
+- @r4 :file-pen-line: An election | __@r4a Form 8832__ for a C corporation, // __@r4b* Form 2553__ for an S corporation
 - @r5 :calendar-clock: After a change | Generally __@r5b* 60 months__ until the next one
 - @r6 :door-open: Coming out | Taxed as if // __@r6b=yellow* everything were sold__
 ```

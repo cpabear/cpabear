@@ -374,11 +374,11 @@ An error can also be something that isn't there. So read [ti1] the email again, 
 ```screen
 # __@ti1 Six habits__ for reviewing a note
 recap
-- @r1 :mail-open: Read the exhibits first | @r1b They __@r1b+0.4 support every word__
+- @r1 :mail-open: Read the exhibits first | @r1b They __@r1b+0.4* support every word__
 - @r2 :scissors: Delete what doesn't belong | @r2b __@r2b+0.2* Even if it's true__
 - @r3 :badge-check: No promises | @r3b Actual results __@r3b+0.5* could differ__
-- @r4 :receipt: Purchases, not payments | @r4b And what is __@r4b+0.6 still owed__
-- @r5 :scale: Prove the price, or cut it | @r5b "Believes" is __@r5b+0.6 not support__
+- @r4 :receipt: Purchases, not payments | @r4b And what is __@r4b+0.6* still owed__
+- @r5 :scale: Prove the price, or cut it | @r5b "Believes" is __@r5b+0.6* not support__
 - @r6 :users: Look for control | @r6b __@r6b+0.4* With no transactions__, too
 ```
 

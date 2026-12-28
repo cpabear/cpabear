@@ -335,11 +335,11 @@ Here are some things that San Francisco really has. Try to name the fund [ti1] b
 ```screen
 # Three questions __@ti1 find the fund__
 recap
-- @r1 :users: Held for others? | @r1b __@r1b+0.3 Fiduciary__
-- @r2 :droplets: Do customers pay? | @r2b __@r2b+0.3 Enterprise__, or internal service
-- @r4 :building-2: To build, or pay back debt? | @r4b __@r4b+0.3 Capital projects__, or debt service
-- @r5 :fuel: One set purpose? | @r5b __@r5b+0.3 Special revenue__
-- @r6 :gift: A gift that has to be kept? | @r6b __@r6b+0.3 Permanent__
+- @r1 :users: Held for others? | @r1b __@r1b+0.3* Fiduciary__
+- @r2 :droplets: Do customers pay? | @r2b __@r2b+0.3* Enterprise__, or internal service
+- @r4 :building-2: To build, or pay back debt? | @r4b __@r4b+0.3* Capital projects__, or debt service
+- @r5 :fuel: One set purpose? | @r5b __@r5b+0.3* Special revenue__
+- @r6 :gift: A gift that has to be kept? | @r6b __@r6b+0.3* Permanent__
 - @r7 :landmark: Everything else | @r7b __@r7b+0.3 The General Fund__
 ```
 

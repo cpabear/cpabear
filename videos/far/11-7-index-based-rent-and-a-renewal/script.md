@@ -326,11 +326,11 @@ Now, what if there were [ti1] no freezers? Then the plan to leave after Year 5 w
 ```screen
 # __@ti9 Six habits__ for a lease that changes
 recap
-- @y5 :calendar-days: Put each fact on its date | @y5b __@y5b+0.4 Don't mix two dates__
-- @y6 :shopping-basket: Day one | @y6b Use __@y6b+0.4 the index on that day__
-- @y7 :trending-up: Only the index moves | @y7b __@y7b+0.3 Expense the extra__
+- @y5 :calendar-days: Put each fact on its date | @y5b __@y5b+0.4* Don't mix two dates__
+- @y6 :shopping-basket: Day one | @y6b Use __@y6b+0.4* the index on that day__
+- @y7 :trending-up: Only the index moves | @y7b __@y7b+0.3* Expense the extra__
 - @y8 :refresh-cw: The term changes | @y8b New __@y8b+0.4* years, rent, and rate__
-- @y9 :clock: Is rent due tomorrow? | @y9b __@y9b+0.4 Annuity due__
+- @y9 :clock: Is rent due tomorrow? | @y9b __@y9b+0.4* Annuity due__
 - @y10 :forklift: A short lease | @y10b __@y10b+0.2=yellow Count the renewal__
 ```
 

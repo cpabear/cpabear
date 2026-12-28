@@ -323,7 +323,7 @@ Apple and Costco both sell goods. Other businesses look different. Take JPMorgan
 recap
 - @r1 :calendar-days: Read the heading | @r1 Whose, when, and __@r1+1.2* in what units__
 - @r2 :percent: Divide by sales | @r2 Now __@r2+0.5* size does not matter__
-- @r3 :scan-search: Find the special line | @r3 __@r3+0.6 Services__, or __@r3b membership fees__
+- @r3 :scan-search: Find the special line | @r3 __@r3+0.6 Services__, or __@r3b* membership fees__
 - @r4 :refresh-cw: Set sales against assets | @r4 How hard __@r4+0.4* the assets work__
 - @r5 :triangle-alert: Check what a line holds | @r5 __@r5+0.6=yellow* The same words__ can differ
 - @r6 :building-2: Look at the largest asset | @r6 It shows __@r6+0.6* the kind of business__

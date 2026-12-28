@@ -349,11 +349,11 @@ Not every endowment lasts forever. [x1] Say that a donor gives Bruin Community F
 ```screen
 # What each document __@ti1 tells you__
 recap
-- @r1 :calendar-clock: Pledge over years | @r1b __@r1b+0.2 Expected cash__, then today's value
-- @r2 :trending-up: Investments, donated land | @r2b __@r2b+0.2 Fair value__
-- @r3 :undo-2: Condition not met, or dues paid early | @r3b __@r3b+0.2 A liability__
-- @r4 :sprout: Endowment gift | @r4b __@r4b+0.2 With donor restrictions__, cash apart
-- @r5 :truck: Asset put to use | @r5b Release __@r5b+0.2 only the gift__
+- @r1 :calendar-clock: Pledge over years | @r1b __@r1b+0.2* Expected cash__, then today's value
+- @r2 :trending-up: Investments, donated land | @r2b __@r2b+0.2* Fair value__
+- @r3 :undo-2: Condition not met, or dues paid early | @r3b __@r3b+0.2* A liability__
+- @r4 :sprout: Endowment gift | @r4b __@r4b+0.2* With donor restrictions__, cash apart
+- @r5 :truck: Asset put to use | @r5b Release __@r5b+0.2* only the gift__
 - @r6 :vote: Vote of the board | @r6b __@r6b+0.2 Without donor restrictions__
 ```
 

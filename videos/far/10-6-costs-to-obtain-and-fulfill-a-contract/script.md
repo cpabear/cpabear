@@ -286,7 +286,7 @@ Now go to the end of Year 2. The big customer is in trouble, and it [ti1] cuts i
 ```screen
 # Costs of a contract
 recap
-- @r1 :file-x: You would have it even if you lost | @r1b __@z1=yellow An expense now__
+- @r1 :file-x: You would have it even if you lost | @r1b __@z1=yellow* An expense now__
 - @r2 :handshake: Only because you won | @r2b __@z2* An asset__
 - @r3 :settings: Getting ready to do the work | @r3b __@z3* All three tests__
 - @r4 :calendar-days: How many years | @r4b __@z4* Count expected renewals__

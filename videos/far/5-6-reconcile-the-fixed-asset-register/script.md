@@ -376,11 +376,11 @@ So test new additions [ti1] from both sides. [t1] Take each addition, and look a
 ```screen
 # __@ti1 Six habits__ for the register
 recap
-- @z1 :file-check: Let the document decide | @z1b __@z1b+0.2 Either record__ can be wrong
-- @z2 :truck: Count every cost to get it ready | @z2b __@z2b+0.2 Freight and installation__, too
+- @z1 :file-check: Let the document decide | @z1b __@z1b+0.2* Either record__ can be wrong
+- @z2 :truck: Count every cost to get it ready | @z2b __@z2b+0.2* Freight and installation__, too
 - @z3 :hand-coins: On a sale, take out the whole cost | @z3b __@z3b+0.2* Not the cash received__
 - @z4 :scale: Compare cost, then depreciation | @z4b A net can __@z4b+0.2* hide mistakes__
-- @z5 :refresh-cw: Correct a cost? | @z5b __@z5b+0.2 Correct its depreciation__
+- @z5 :refresh-cw: Correct a cost? | @z5b __@z5b+0.2* Correct its depreciation__
 - @z6 :search-check: Explain every dollar | @z6b __@z6b+0.2* Never write it off__ first
 ```
 

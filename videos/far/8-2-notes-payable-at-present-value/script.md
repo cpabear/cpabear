@@ -315,9 +315,9 @@ Two mistakes are common. In the first, somebody puts the truck on the books [ti1
 recap
 - @r1 :calendar-check: Day one | @r1b __@z1* Present value__, not always the face
 - @r2 :percent: Each year | @r2b __@z2* What you owe at the start__, times the rate
-- @r3 :sprout: Little or no interest | @r3b The debt __@z3 goes up__ to the face
-- @r4 :wallet: Equal payments | @r4b The debt __@z4 goes down__ to zero
-- @r5 :clock: Current part | @r5b __@z5 Next year's principal__
+- @r3 :sprout: Little or no interest | @r3b The debt __@z3* goes up__ to the face
+- @r4 :wallet: Equal payments | @r4b The debt __@z4* goes down__ to zero
+- @r5 :clock: Current part | @r5b __@z5* Next year's principal__
 - @r6 :search: No cash price | @r6b __@z6 Impute a rate__, but only last
 ```
 

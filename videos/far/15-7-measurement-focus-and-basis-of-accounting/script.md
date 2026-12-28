@@ -219,8 +219,8 @@ text @p1b Tax bills __@p1b+0.3 for Year 1__
 --- @av
 # In the fund, revenue has to pass __@ti5 two tests__
 cards
-- @p2b :calculator: __@p2b+0.2 Measurable__ ;; You know how much
-- @p2c :calendar-check: __@p2c+0.3* Available__ ;; Here in time to pay // this year's bills
+- @p2b ![calculator-tape] __@p2b+0.2 Measurable__ ;; You know how much
+- @p2c ![calendar] __@p2c+0.3* Available__ ;; Here in time to pay // this year's bills
 text @p4 How late? Most limits are __@p4b the government's choice__
 --- @tl
 # For property taxes, the limit is __@ti2 60 days__
@@ -355,11 +355,11 @@ Now back to San Francisco. A government has to show [ti3] every step from one vi
 ```screen
 # The two views, __@ti1 side by side__
 recap
-- @r1 :scale: Focus and basis | @r1b __@r1b+0.3 Modified accrual__, or accrual
-- @r2 :truck: A fire truck | @r2b __@r2b+0.3 Expenditure__, or an asset
-- @r3 :hand-coins: A long-term loan | @r3b __@r3b+0.3 Other financing source__, or a liability
-- @r4 :calendar-days: Property taxes | @r4b __@r4b+0.3 60 days__, or no limit
-- @r5 :mail-check: Taxes paid early | @r5b __@r5b+0.3 Deferred inflow__ in both
+- @r1 :scale: Focus and basis | @r1b __@r1b+0.3* Modified accrual__, or accrual
+- @r2 :truck: A fire truck | @r2b __@r2b+0.3* Expenditure__, or an asset
+- @r3 :hand-coins: A long-term loan | @r3b __@r3b+0.3* Other financing source__, or a liability
+- @r4 :calendar-days: Property taxes | @r4b __@r4b+0.3* 60 days__, or no limit
+- @r5 :mail-check: Taxes paid early | @r5b __@r5b+0.3* Deferred inflow__ in both
 - @r6 :gavel: A bill not due yet | @r6b __@r6b+0.3 Left out__, or a liability
 ```
 

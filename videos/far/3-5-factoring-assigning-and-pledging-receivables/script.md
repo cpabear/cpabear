@@ -321,10 +321,10 @@ Now test [ti1] four contracts. [k0] In each one, everything that we don't mentio
 # __@ti1 First decide__, then record
 recap
 - @r1 :split: Sale or loan? | @r1b __@z1* Three yeses__ make it a sale
-- @r2 :arrow-right-from-line: A sale | @r2b __@z2 Receivables off__, and a loss
-- @r3 :hand-coins: Held back by the factor | @r3b __@z3 A receivable__, not a loss
+- @r2 :arrow-right-from-line: A sale | @r2b __@z2* Receivables off__, and a loss
+- @r3 :hand-coins: Held back by the factor | @r3b __@z3* A receivable__, not a loss
 - @r4 :undo-2: With recourse | @r4b __@z4* A liability__, and a larger loss
-- @r5 :lock: A pledge | @r5b Record __@z5 only the loan__
+- @r5 :lock: A pledge | @r5b Record __@z5* only the loan__
 - @r6 :folder-input: An assignment | @r6b The loan, and __@z6 accounts assigned__
 ```
 

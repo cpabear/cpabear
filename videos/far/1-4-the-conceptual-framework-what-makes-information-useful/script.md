@@ -314,11 +314,11 @@ Under all of this are four assumptions that nobody [ti1] says out loud. [a1] A b
 ```screen
 # What makes information useful
 recap
-- @r1 :users: For whom? | @r1 Investors, lenders, and __@r1+0.8 other creditors__
+- @r1 :users: For whom? | @r1 Investors, lenders, and __@r1+0.8* other creditors__
 - @r2 :target: Relevant | @r2 Predictive, confirmatory, __@r2+0.9* material__
 - @r3 :scale: Faithful | @r3 Complete, __@r3n* neutral__, free from error
-- @r4 :sparkles: Better still | @r4 Comparable, verifiable, // timely, understandable
-- @r5 :circle-dollar-sign: The limit | @r5 It is __@r5+0.4 worth its cost__
+- @r4 :sparkles: Better still | @r4 __@r4+0.9* Comparable, verifiable, // timely, understandable__
+- @r5 :circle-dollar-sign: The limit | @r5 It is __@r5+0.4* worth its cost__
 - @r6 :list-checks: Recorded | @r6 __@r6+0.4* An element__, measurable, // and shown faithfully
 ```
 

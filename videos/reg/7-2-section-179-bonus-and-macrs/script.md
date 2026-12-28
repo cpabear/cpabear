@@ -337,7 +337,7 @@ The second limit is a dollar amount. Say that Grizzly has [ti1] a very big year,
 # __@ti1 Five steps__ for one purchase
 recap
 - @r1 :calendar-check: When was it acquired? | @r1b That sets __@r1c* the bonus rate__
-- @r2 :list-checks: Can the rule take it? | @r2b __@r2c 20 years__, or __@r2d the list__
+- @r2 :list-checks: Can the rule take it? | @r2b __@r2c 20 years__, or __@r2d* the list__
 - @r3 :hand: Section 179 | @r3b __@r3c* What you elect__, up to two limits
 - @r4 :zap: Bonus depreciation | @r4b __@r4b+0.4* What is left__, unless you elect out
 - @r5 :calendar-range: MACRS | @r5b __@r5b+0.4* What is left after that__

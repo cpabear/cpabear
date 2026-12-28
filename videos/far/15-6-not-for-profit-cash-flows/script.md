@@ -347,11 +347,11 @@ Sometimes a donor gives stock, and the college sells it. Then it [ti1] depends o
 ```screen
 # __@ti1 Who restricted it__, and __@ti2 for what__?
 recap
-- @r1 :mail-open: No donor restriction | @r1b __@r1b+0.2 Operating__, whatever the board says
-- @r2 :book-open: For this year's programs | @r2b __@r2b+0.2 Operating__
-- @r3 :landmark: For a building or an endowment | @r3b __@r3b+0.2 Financing__
-- @r4 :list-minus: Indirect method | @r4b __@r4b+0.2 Subtract__ the financing gifts
-- @r5 :microscope: Donated equipment | @r5b Subtract, and __@r5b+0.6 disclose__
+- @r1 :mail-open: No donor restriction | @r1b __@r1b+0.2* Operating__, whatever the board says
+- @r2 :book-open: For this year's programs | @r2b __@r2b+0.2* Operating__
+- @r3 :landmark: For a building or an endowment | @r3b __@r3b+0.2* Financing__
+- @r4 :list-minus: Indirect method | @r4b __@r4b+0.2* Subtract__ the financing gifts
+- @r5 :microscope: Donated equipment | @r5b Subtract, and __@r5b+0.6* disclose__
 - @r6 :trending-up: Stock kept, and sold later | @r6b __@r6b+0.2 Investing__
 ```
 

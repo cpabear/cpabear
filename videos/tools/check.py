@@ -30,6 +30,9 @@ def format_of(text, talk, entry, folder, sec, boards_end):
     if boards_end and boards_end / max(1, len(boards)) > 21: look.append(f"{len(boards)} boards in {boards_end / 60:.1f} minutes, one for every {boards_end / len(boards):.0f} s: 17 to 20 is right, so what could have a slide of its own?")
     titles = [re.search(r"^# (.*)$", b, re.M) for b in boards]; plain = [t[1] for t in titles if t and "@" not in t[1]]
     if len(plain) > len(boards) * 0.5: look.append(f"{len(plain)} of {len(boards)} titles have no mark: does the voice say any of them? " + "; ".join(plain[:4]))
+    for r in re.findall(r"^recap.*\n((?:- .*\n)+)", text, re.M):  # the last row's mark and every underline stay by themselves
+        for l in r.splitlines()[:-1]:
+            if not re.search(r"(?:__|\(\()@[\w.+-]+(?:(?:=[a-z]+)?\*|=line)", l): look.append("a row of the recap keeps no mark, so add a star: " + l[2:])
     if not re.search(r"@\w+(?:[+][\d.]+)?(?:=\w+)?\*", text): look.append("no mark is kept with a star: which words should a viewer leave with?")
     for scene, s in screens:
         for m in re.finditer(rf"\b(?:{BEARS})\b(?!'s \w+ (?:Inc|Co|Corp)\b)(?=[ ',.?|_)]|$)(?! (?:[A-Z]\w+ )?(?:Inc|Co|Corp|LLC|LLP|LP|Industries|Bear|&|and Sons|Partners|Bank|Foods|Cafe|County|Holdings|Trust|Foundation|Entertainment)\b)", s, re.M): look.append(f"a company goes by its full name on a slide: {scene}: ...{s[max(0, m.start() - 25):m.end() + 18]!r}")

@@ -305,7 +305,7 @@ One warning. Don't sort by [ti1] the name of the account, because one account ca
 recap
 - @r1 :lock-open: One side never counts it | @r1b __@r1b+0.2* Permanent__
 - @r2 :calendar-clock: Both do, in different years | @r2b __@r2b+0.2* Temporary__
-- @r3 :equal: Both do, in the same year | @r3b __@r3b+0.2 No difference__
+- @r3 :equal: Both do, in the same year | @r3b __@r3b+0.2* No difference__
 - @r4 :percent: Permanent | @r4b Moves __@r4c* the effective tax rate__
 - @r5 :scale: Temporary | @r5b Creates __@r5c* a deferred tax__
 - @r6 :tag: Not the size, and not the name | @r6b Ask if __@r6c both sides will count it__

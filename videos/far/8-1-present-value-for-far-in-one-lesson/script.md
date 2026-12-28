@@ -348,11 +348,11 @@ You'll use this again and again, and it always comes down to [ti1] one amount, [
 ```screen
 # Bring every payment __@ti1 back to today__
 recap
-- @r1 :banknote: One amount | @r1b __@z1 Present value of $1__
-- @r2 :calendar-days: Equal, at the end | @r2b __@z2 Ordinary annuity__
-- @r3 :calendar-clock: Equal, at the start | @r3b __@z3 Annuity due__
+- @r1 :banknote: One amount | @r1b __@z1* Present value of $1__
+- @r2 :calendar-days: Equal, at the end | @r2b __@z2* Ordinary annuity__
+- @r3 :calendar-clock: Equal, at the start | @r3b __@z3* Annuity due__
 - @r4 :percent: The rate | @r4b __@z4* The market rate__, for one period
-- @r5 :hourglass: Later, or a higher rate | @r5b __@z5 A smaller__ present value
+- @r5 :hourglass: Later, or a higher rate | @r5b __@z5* A smaller__ present value
 - @r6 :landmark: On the books | @r6b __@z6* A liability at present value__
 ```
 

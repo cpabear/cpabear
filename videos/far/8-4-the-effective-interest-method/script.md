@@ -308,9 +308,9 @@ One more thing. Payments don't always line up with the end of the year. [o1] Say
 recap
 - @r1 :percent: Interest expense | @r1b __@z1* Carrying value__ × market rate
 - @r2 :banknote: Cash paid | @r2b __@z2* Face value__ × stated rate
-- @r3 :minus: Amortization | @r3b __@z3 The difference__
-- @r4 :trending-up: A discount | @r4b __@z4 Add it__ to the carrying value
-- @r5 :trending-down: A premium | @r5b __@z5 Subtract it__
+- @r3 :minus: Amortization | @r3b __@z3* The difference__
+- @r4 :trending-up: A discount | @r4b __@z4* Add it__ to the carrying value
+- @r5 :trending-down: A premium | @r5b __@z5* Subtract it__
 - @r6 :calendar: The year ends early | @r6b __@z6* Accrue__ the months that have passed
 ```
 

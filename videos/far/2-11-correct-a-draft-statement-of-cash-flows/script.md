@@ -363,10 +363,10 @@ The simulation ends there, but the statement doesn't. A company also has to [ti3
 # __@ti1 Six checks__ for a statement of cash flows
 recap
 - @r1 :trending-up: Take a gain out | @r1b The __@r1b+0.3* whole price__ is investing
-- @r2 :arrow-up-down: Check every sign | @r2b A wrong one __@r2b+0.3 counts twice__
+- @r2 :arrow-up-down: Check every sign | @r2b A wrong one __@r2b+0.3* counts twice__
 - @r3 :users: Ask who is owed | @r3b Shareholders: __@r3b+0.3* financing__
-- @r4 :ban: No cash, no line | @r4b __@r4b+0.2 Disclose it__ under the statement
-- @r5 :coins: Use dividends paid | @r5b __@r5b+0.3 Not declared__
+- @r4 :ban: No cash, no line | @r4b __@r4b+0.2* Disclose it__ under the statement
+- @r5 :coins: Use dividends paid | @r5b __@r5b+0.3* Not declared__
 - @r6 :search-check: Prove the cash | @r6b Then __@r6b+0.3* check each section__, too
 ```
 

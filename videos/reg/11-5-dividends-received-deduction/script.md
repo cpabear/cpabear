@@ -311,7 +311,7 @@ recap
 - @w1 :building-2: Who paid it? | @w1b __@w1c* A domestic corporation__ that pays tax
 - @w2 :calendar-days: How long did you own it? | @w2b __@w2c* More than 45 days__
 - @w3 :chart-pie: What share do you own? | @w3b __@w3c* 50%, 65%, or 100%__
-- @w4 :gauge: What is the limit? | @w4b __@w4c The same percentage__ of income
+- @w4 :gauge: What is the limit? | @w4b __@w4c* The same percentage__ of income
 - @w5 :trending-down: Does the full amount // make a loss? | @w5b Then there is __@w5c* no limit__
 ```
 

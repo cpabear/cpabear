@@ -360,7 +360,7 @@ One more building. [pan] Panda Industries rents out this one. It has [ti1] two k
 # __@ti1 Six questions__, in order
 recap
 - @r1 :tag: How many years? | @r1b By __@r1c* its class__, and never for land
-- @r2 :gauge: How fast? | @r2b __@r2c 200%, 150%__, or __@r2d straight-line__
+- @r2 :gauge: How fast? | @r2b __@r2c 200%, 150%__, or __@r2d* straight-line__
 - @r3 :building-2: Is it a building? | @r3b __@r3b+0.2* Mid-month__
 - @r4 :calendar-clock: Over 40% in the last quarter? | @r4b __@r4c* Mid-quarter__, for all but buildings
 - @r5 :calendar-range: None of these? | @r5b __@r5b+0.2* Half-year__

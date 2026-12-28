@@ -366,9 +366,9 @@ This draft isn't filed yet, so you just fix it. But what if a mistake is already
 recap
 - @r1 :notebook-text: Read the notes first | @r1b __@r1b+0.2* Who sold it__, and is it still there?
 - @r2 :calendar-clock: Then test the convention | @r2b __@r2c* After Section 179__, before bonus
-- @r3 :history: Leave older assets alone | @r3b They __@r3b+0.3 keep their convention__
+- @r3 :history: Leave older assets alone | @r3b They __@r3b+0.3* keep their convention__
 - @r4 :list-checks: Match each election to its class | @r4b __@r4c* 7-year__, but not 15-year
-- @r5 :table-2: Look up each rate again | @r5b Its __@r5b+0.3 quarter__, and its __@r5c class__
+- @r5 :table-2: Look up each rate again | @r5b Its __@r5b+0.3 quarter__, and its __@r5c* class__
 - @r6 :search-check: Check every line | @r6b __@r6b+0.3* A total can hide__ mistakes
 ```
 

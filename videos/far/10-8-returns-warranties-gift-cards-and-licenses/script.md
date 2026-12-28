@@ -307,11 +307,11 @@ A license can also pay a royalty. [ti1] Do you estimate it? [o1] No, you wait fo
 ```screen
 # What's __@ti1 revenue today__?
 recap
-- @y5 :undo-2: Goods can come back | @y5b What you __@y5b+0.5 expect to keep__
-- @y6 :shield-check: Extended warranty | @y6b __@y6b+0.4 Over the coverage__
+- @y5 :undo-2: Goods can come back | @y5b What you __@y5b+0.5* expect to keep__
+- @y6 :shield-check: Extended warranty | @y6b __@y6b+0.4* Over the coverage__
 - @y7 :gift: Unused gift cards | @y7b __@y7b+0.4* As the others are used__
-- @y8 :user-plus: A joining fee | @y8b __@y8b+0.4 Over the contract__, // or the time they stay
-- @y9 :cog: A patent or a film | @y9b __@y9b+0.4 At once__
+- @y8 :user-plus: A joining fee | @y8b __@y8b+0.4* Over the contract__, // or the time they stay
+- @y9 :cog: A patent or a film | @y9b __@y9b+0.4* At once__
 - @ya :award: A brand | @yb __@yb+0.4 Over the license__, plus royalties // as the customer sells
 ```
 

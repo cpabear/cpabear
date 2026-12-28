@@ -332,7 +332,7 @@ One more year. In 2027, it's [ti1] dry again. [q2] Bear receives [q2b] $60,000 o
 ```screen
 # The order, __@ti1* top to bottom__
 recap
-- @i1 :list: Income | @i1b __@i1c Before__ the gift, the DRD, // and the old loss
+- @i1 :list: Income | @i1b __@i1c* Before__ the gift, the DRD, // and the old loss
 - @i2 :gift: The gift | @i2b Measured __@i2c* after an old loss__
 - @i3 :chart-pie: The dividends | @i3b Limited __@i3c* after the gift__
 - @i4 :hourglass: The old loss | @i4b Up to __@i4c* 80% of what is left__

@@ -320,11 +320,11 @@ One last thing. Receivables can go down [ti1] without a collection. [n1] If a sh
 ```screen
 # __@ti1 Find it, explain it__, then fix it
 recap
-- @r1 :book-open: Two records | @r1b __@z1 One total__, and each customer
+- @r1 :book-open: Two records | @r1b __@z1* One total__, and each customer
 - @r2 :calculator: The rollforward | @r2b Build it __@z2* from outside the ledger__
 - @r3 :pencil: The ledger is wrong | @r3b __@z3* Make an entry__
-- @r4 :users: The subledger is wrong | @r4b Fix it there, with __@z4=yellow no entry__
-- @r5 :truck: Missing from both | @r5b __@z5 Look outside the books__
+- @r4 :users: The subledger is wrong | @r4b Fix it there, with __@z4=yellow* no entry__
+- @r5 :truck: Missing from both | @r5b __@z5* Look outside the books__
 - @r6 :search: Not explained yet | @r6b Keep looking, and __@z6=yellow* never plug it__
 ```
 

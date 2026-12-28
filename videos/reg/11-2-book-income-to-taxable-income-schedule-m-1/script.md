@@ -295,10 +295,10 @@ So who files Schedule M-1? [ti1] It depends on size. [f1] If a corporation has l
 # From __@ti1 net income__ to __@ti2 taxable income__
 recap
 - @r1 :landmark: Federal income tax on the books | Line 2, __@r1b* add all of it__
-- @r2 :circle-plus: Expenses on the books only | __@r2b Add them back__
-- @r3 :wallet: Income on the return only | __@r3b Add it__
+- @r2 :circle-plus: Expenses on the books only | __@r2b* Add them back__
+- @r3 :wallet: Income on the return only | __@r3b* Add it__
 - @r4 :circle-minus: Income on the books only | __@r4b=yellow* Take it away__
-- @r5 :cog: Deductions on the return only | __@r5b=yellow Take away the extra__
+- @r5 :cog: Deductions on the return only | __@r5b=yellow* Take away the extra__
 - @r6 :flag: What comes after line 10 | Dividends received, // __@r6b and old losses__
 ```
 

@@ -308,11 +308,11 @@ small Rounded, from Apple's prospectus supplement, April 30, 2013. The fee is ca
 ```screen
 # __@ti1 The market rate__ decides the price
 recap
-- @r1 :trending-down: Coupon below the market | @r1b __@z1 A discount__
-- @r2 :trending-up: Coupon above the market | @r2b __@z2 A premium__
+- @r1 :trending-down: Coupon below the market | @r1b __@z1* A discount__
+- @r2 :trending-up: Coupon above the market | @r2b __@z2* A premium__
 - @r3 :calculator: The price | @r3b __@z3* Face and coupons__, at present value
 - @r4 :book-open: On the books | @r4b __@z4* Face value__, less a discount or plus a premium
-- @r5 :flag: At maturity | @r5b Always __@z5 the face value__
+- @r5 :flag: At maturity | @r5b Always __@z5* the face value__
 - @r6 :receipt: Issue costs | @r6b __@z6* Subtracted__ from the debt
 ```
 

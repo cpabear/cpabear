@@ -323,10 +323,10 @@ Now let's see what all of that did. First, there's [ti4] what the draft left out
 # __@ti1 A checklist__ for the next draft
 recap
 - @r1 :calculator: Before you start | __@r1b* Current tax ÷ 21%__
-- @r2 :landmark: Federal income tax | __@r2b Current and deferred__
+- @r2 :landmark: Federal income tax | __@r2b* Current and deferred__
 - @r3 :arrow-left-right: The wrong side | __@r3b=yellow* Counts twice__
-- @r4 :hourglass: Money or losses at the wrong time | __@r4b Rent, and stock losses__
-- @r5 :scan-search: Estimates on the books | __@r5b What really happened__?
+- @r4 :hourglass: Money or losses at the wrong time | __@r4b* Rent, and stock losses__
+- @r5 :scan-search: Estimates on the books | __@r5b* What really happened__?
 - @r6 :flag: Dividends-received deduction | __@r6b* After line 28__
 ```
 

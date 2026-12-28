@@ -338,10 +338,10 @@ Now, what if the bonus were [ti1] still uncertain? You'd use the old price. [i1]
 ```screen
 # __@ti9 Six habits__ for a long contract
 recap
-- @y4 :list-checks: Read every part first | @y4b The last part __@y4b+0.4 can change the first__
+- @y4 :list-checks: Read every part first | @y4b The last part __@y4b+0.4* can change the first__
 - @y5 :tag: Set the price | @y5b A bonus counts __@y5b+0.5* when it's probable__
-- @y6 :gauge: Measure the work | @y6b __@y6b+0.3 One method__, latest estimates
-- @y7 :calendar-minus: Start from the total to date | @y7b Then __@y7b+0.4 take away Year 1__
+- @y6 :gauge: Measure the work | @y6b __@y6b+0.3* One method__, latest estimates
+- @y7 :calendar-minus: Start from the total to date | @y7b Then __@y7b+0.4* take away Year 1__
 - @y8 :triangle-alert: Expect a loss? | @y8b __@y8b+0.4* Record all of it now__
 - @y9 :split: Two contracts? | @y9b __@y9b+0.2=yellow No netting__
 ```
