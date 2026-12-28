@@ -131,7 +131,7 @@
   "form": {"shape": "square", "shows": "One white form with plain gray lines, a few empty square boxes, and a blank line for a signature, clipped to a charcoal clipboard that stands on a tile. No words."},
   "envelope": {"shape": "square", "shows": "One closed white envelope with a plain green stamp and three gray address lines, standing on a tile."},
   "mailbox": {"shape": "square", "shows": "A gray mailbox on a wooden post with its small door open, a green flag raised, and one white envelope sticking out, on a tile of grass."},
-  "postbox": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a green jacket drops a white envelope into the slot of a tall round charcoal street mailbox.", "heads": [[0.33, 0.04]]},
+  "postbox": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a green jacket puts a white envelope into a classic American street mailbox: a green metal box on four short legs, with a rounded top like a loaf of bread and a wide pull-down door with a handle near the top of its front, which is open. A small white envelope shape is painted on the box's side. No words.", "heads": [[0.33, 0.04]]},
   "invoice": {"shape": "square", "shows": "Two white papers side by side on a tile, each with a plain gray header bar, five gray lines, and an empty total box, one with a green corner and one with a gray corner. No words or numbers."},
   "torn-contract": {"shape": "square", "shows": "One white contract with plain gray lines and a gray signature, torn down the middle into two halves that lie a little apart on a tile."},
   "will": {"shape": "square", "shows": "A rolled-up cream paper document tied with a green ribbon, beside a small dark wooden box with a silver clasp, on a tile."},

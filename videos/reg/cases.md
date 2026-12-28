@@ -1217,6 +1217,13 @@ No company fits.
 - Careful: one return can have several adjustments, so the counts do not add up to 35.8 million. 2023 caps were lower than the 2026 ones in the chapter, so do not divide an amount by its count to show a cap.
 - Source: https://www.irs.gov/pub/irs-pdf/p4801.pdf (opened, yes)
 
+### Volkswagen, one of each (logo: none)
+- What happened: Volkswagen says that it assembles the Atlas in Chattanooga, Tennessee, and the Jetta in Puebla, Mexico.
+- What it shows: the deduction for interest on a car loan is for a new car whose final assembly was in the United States. One brand can have both kinds.
+- For the slide's source line: Volkswagen, corporate website
+- Careful: the car's own identification number decides, not the model, and there are other conditions. Do not say that every Atlas qualifies.
+- Source: https://www.volkswagen-newsroom.com/en/volkswagen-group-of-america-chattanooga-4071 and https://www.volkswagen-newsroom.com/en/volkswagen-de-mexico-4070 (the writer opened both)
+
 ## 9.2 IRA and HSA contributions
 
 ### Half a million people put too much in an HSA (official figure, no logo)
@@ -1240,6 +1247,13 @@ No company fits.
 - For the slide's source line: IRS, Publication 4801, tax year 2023
 - Careful: the 13.2 million includes what employees put in from their own pay through a cafeteria plan, so do not say "their employers gave them".
 - Source: https://www.irs.gov/pub/irs-pdf/p4801.pdf (opened, yes)
+
+### Microsoft puts money into its employees' HSAs (logo: microsoft)
+- What happened: for 2026, Microsoft puts $1,000 into the health savings account of an employee with a plan for one person. The employee can add $3,400 at most, which fills the year's limit of $4,400.
+- What it shows: what an employer puts in counts toward the limit, and is not the employee's deduction.
+- For the slide's source line: Microsoft, employee benefits website, 2026
+- Careful: the amounts vary with the employee's level, so say "some employees".
+- Source: https://usbenefits.microsoft.com/us/en/health-savings-account.html (the writer opened it)
 
 ## 9.3 Standard or itemized, medical, and state taxes
 

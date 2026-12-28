@@ -1,0 +1,8 @@
+{
+  "two-jars": {"shape": "square", "shows": "Two tall clear glass jars stand side by side on a wooden shelf, each half full of silver coins. A small gray stethoscope hangs around the neck of the left jar, and a tiny green armchair stands in front of the right jar."},
+  "lars": {"shape": "square", "heads": [[0.4, 0.05]], "bears": ["polar"], "shows": "A polar bear in a charcoal vest, a green tie, and a flat charcoal train conductor's cap holds out one paw with a small blank green ticket. The open door of a light gray train car is at the right, beside the bear and not behind its head."},
+  "video-visit": {"shape": "square", "heads": [[0.3, 0.1]], "bears": ["brown"], "shows": "A brown bear with a green scarf sits on a gray sofa and talks to a tablet that stands on a small table in front of it. On the tablet's screen is a small friendly polar bear in a white doctor's coat."},
+  "company-adds": {"shape": "square", "heads": [[0.25, 0.08], [0.75, 0.08]], "bears": ["polar", "panda"], "shows": "One big clear glass jar, half full of silver coins, stands on a tile between two bears. At the left, a polar bear in a charcoal vest and a green tie drops a coin into it, and at the right, a giant panda in a gray suit jacket drops another coin into it."},
+  "jar-over": {"shape": "square", "shows": "One tall clear glass jar filled to the very top with silver coins, so full that coins run over its rim and lie in a small pile around its foot on a green tile."},
+  "jar-pour": {"shape": "square", "shows": "A plain gray jug is tipped over a tall clear glass jar with a green lid leaning beside it, and a stream of silver coins pours from the jug into the jar, on a wooden tile."}
+}
