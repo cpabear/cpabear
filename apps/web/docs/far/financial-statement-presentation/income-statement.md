@@ -400,13 +400,13 @@ text: The same 60 cafes, twice. In the first picture, 3 of them are closed, and 
 slide: far/2.3/koala
 [left 50]
 cap It closes 3 of them
-svg h=332
-<many picture="shop" count="60" across="12" x="0" y="0" size="56" step="68" closed="19 40 47" />
+svg h=322
+<many picture="shop" count="60" across="12" x="0" y="0" size="54" step="66" closed="19 40 47" />
 big Continuing operations ;; It still runs cafes
 [right]
 cap It sells all 60
-svg h=332
-<many picture="shop" count="60" across="12" x="0" y="0" size="56" step="68" gone="60" />
+svg h=322
+<many picture="shop" count="60" across="12" x="0" y="0" size="54" step="66" gone="60" />
 big __Discontinued operations__ ;; It leaves a whole line of business
 ```
 

@@ -255,7 +255,7 @@ Bear Co. is authorized to issue 500,000 shares, has issued 120,000, and holds 15
 # Three counts of one company's shares
 text: Before the stock dividend, the charter authorizes 500,000 shares, and Bear has issued 120,000 of them. Stockholders hold 105,000, the shares outstanding, and the other 15,000 are in treasury.
 slide: far/9.1/counts
-svg h=440
+svg h=452
 <text x="0" y="40" font-weight="500">Authorized: 500,000</text><text class="ax" x="520" y="40">The most that the charter allows</text><bar x="0" y="64" width="1580" class="hatch" />
 <text x="0" y="195" font-weight="500">Issued: 120,000</text><text class="ax" x="520" y="195">Sold at some time, and not retired</text><bar x="0" y="219" width="379" class="gray" />
 <text x="0" y="350" font-weight="500">Outstanding: 105,000</text><text class="ax" x="520" y="350">Issued, less the 15,000 in treasury</text><bar x="0" y="374" width="332" class="green" />

@@ -97,7 +97,7 @@ section { break-inside: avoid; box-sizing: border-box; width: ${width + 40}px; p
 section > small { color: #888; } section .cpab-drawing { margin: 8px 0 !important; }</style></head>
 <body>${drawn.map(({ n, line, html }) => `<section data-n="${n}" data-line="${line}"><small>${n} (line ${line})</small><div class="markdown">${html}</div></section>`).join("")}</body></html>`.replaceAll(PICTURES_URL, `file://${VIDEOS}`);
 
-/** Runs in the page: words over words, and what sticks out of its column. */
+/** Runs in the page: words over words, and what sticks out of its column or its svg. */
 const look = (): string[] =>
   [...document.querySelectorAll("section")].flatMap((section) => {
     const drawn = [...section.querySelectorAll<HTMLElement>(".drawn")].find((one) => one.offsetParent);
@@ -132,6 +132,15 @@ const look = (): string[] =>
       const box = image.getBoundingClientRect();
       if (box.right > column.right + 4) said.add(`${at}: a picture sticks out of the column`);
       if (!image.naturalWidth) said.add(`${at}: a picture did not load: ${image.src}`);
+    }
+    // A shape past the edge of its svg is cut off on the page, or lies over the text around it.
+    for (const svg of drawn.querySelectorAll<SVGSVGElement>("svg.line")) {
+      const { width, height } = svg.viewBox.baseVal;
+      const all = svg.getBBox();
+      const over = [all.x + all.width - width, all.y + all.height - height, -all.x, -all.y].map(Math.round);
+      ["right", "bottom", "left", "top"].forEach((side, n) => {
+        if (over[n] > 6) said.add(`${at}: a shape runs ${over[n]} past the ${side} of its svg (${width} by ${height})`);
+      });
     }
     return [...said];
   });

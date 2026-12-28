@@ -49,7 +49,7 @@ export const columns: Block = (page, args, items, t, width) => {
   const data = items.filter((i) => !i.flags.legend).map((i) => ({ ...i, own: cells(i.rest) }));
   const series = legend.map((l, n) => ({ color: l.color ?? (["green", "gray", "dark"] as Color[])[n], label: l.rest }));
   const height = Number(o.h ?? 480);
-  const values = data.map((d) => d.own.slice(1).map((v) => { const [tv, r] = takeCue(page, v); const { bare, write } = amountOf(r), value = Number(bare.replace(/[$,%]|\s+(million|billion|trillion)$/g, "")); return { tv, value, text: write(/[^\d.,-]/.test(bare) ? bare : money(value, sign)) }; }));
+  const values = data.map((d) => d.own.slice(1).map((v) => { const [tv, r] = takeCue(page, v); const { bare, write } = amountOf(r), value = Number(bare.replace(/[$,%]|\s+(million|billion|trillion)$/g, "")); return { tv, value, text: write(/[^\d.,-]/.test(bare) ? bare : money(value, sign, bare)) }; }));
   const high = Number(o.max ?? Math.max(...values.map((v) => (stacked ? v.reduce((s, x) => s + x.value, 0) : Math.max(...v.map((x) => x.value))))));
   const slot = width / data.length;
   const room = height - LINE - 8;
@@ -93,7 +93,7 @@ export const bridge: Block = (page, args, items, t, width) => {
     const from = whole ? 0 : level;
     if (item.flags.total && Math.abs(level - value) > 0.51) page.fail(`${page.id}: the bridge reaches ${level}, not ${value}`);
     level = whole ? value : level + value;
-    return { ...item, label, value, write, from, to: level, whole };
+    return { ...item, label, value, bare, write, from, to: level, whole };
   });
   const high = Number(o.max ?? Math.max(...bars.flatMap((b) => [b.from, b.to])));
   const low = Number(o.min ?? Math.min(0, ...bars.flatMap((b) => [b.from, b.to])));
@@ -108,7 +108,7 @@ export const bridge: Block = (page, args, items, t, width) => {
     const color = b.color ?? (b.whole || b.value < 0 ? "gray" : "green");
     const down = b.to < b.from; // the line goes where the step ends
     html += `<div class="brbar" style="left:${px(n * slot + slot * 0.13)};width:${px(slot * 0.74)};top:${px(upper)};height:${px(tall)};background:${column(color, down)};transform-origin:center ${down ? "top" : "bottom"}"${fx(times[n], "up")}></div>`;
-    html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - LINE - 8)}"${fx(after(times[n], 0.3), "fade")}>${inline(page, b.write(b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`))}</div>`;
+    html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - LINE - 8)}"${fx(after(times[n], 0.3), "fade")}>${inline(page, b.write(b.whole ? money(b.value, sign, b.bare) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign, b.bare)}`))}</div>`;
     html += `<div class="lab" style="left:${px(n * slot + 20)};width:${px(slot - 40)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(page, b.label)}</div>`;
   });
   return `<div class="plot" style="height:${height + GAP + LINE * Number(o.lines ?? Math.max(...bars.map((b) => linesIn(b.label, slot - 40))))}px;width:${px(width)}">${html}<div class="base" style="top:${px(y(Math.max(low, 0)))}"${fx(t, "fade")}></div></div>`;
