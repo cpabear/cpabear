@@ -1362,7 +1362,7 @@ No company fits.
 - Quote, exact: "For tax purposes it is a partnership, not a corporation, and cash distributions are not treated as dividends."
 - For the slide's source line: Cedar Fair, tax booklet for 2023
 - Careful: units, not shares. It paid a tax on gross income, so do not say that it paid no tax. Do not use it for losses. It became part of Six Flags in July 2024.
-- Source: https://www.sec.gov/Archives/edgar/data/811532/000081153224000035/fun-20231231.htm (the writer opened it); the 2024 booklet has the same words: https://s204.q4cdn.com/155295784/files/doc_downloads/2025/03/2024-Cedar-Fair-L-P-Tax-Instruction-Booklet.pdf (the writer opened it)
+- Source: https://www.sec.gov/Archives/edgar/data/811532/000081153224000035/fun-20231231.htm (the writer opened it); the 2024 booklet has the same words: https://s204.q4cdn.com/155295784/files/doc_downloads/2025/03/2024-Cedar-Fair-L-P-Tax-Instruction-Booklet.pdf (the writer opened it); the 2023 booklet: https://s204.q4cdn.com/155295784/files/doc_downloads/2023-cedar-fair-l-p-k-1-instruction-booklet-gg-irs.pdf (the second reader found it)
 
 ## 9.8 Four hurdles for a loss
 
@@ -1714,7 +1714,7 @@ None. Nothing real is short enough to help here.
 ## 12.7 How an LLC is taxed
 
 ### Chrysler Group LLC, both default rules in one company (logo: chrysler)
-- What happened: In 2013 the carmaker Chrysler was an LLC with two owners: Fiat, with 58.5%, and a trust for retired workers' health care, with 41.5%. With two owners, it was taxed as a partnership. Most of its U.S. subsidiaries were LLCs that Chrysler alone owned, and for federal tax they were disregarded, as if they did not exist.
+- What happened: In 2013 the carmaker Chrysler was an LLC with two owners: Fiat, with 58.5%, and a trust for retired workers' health care, with 41.5%. With two owners, it was taxed as a partnership. Nearly all of the U.S. subsidiaries that Chrysler owned alone were LLCs, and for federal tax they were disregarded, as if they did not exist.
 - What it shows: with no election, an LLC with two or more members is a partnership, and an LLC with one member is disregarded.
 - Figures: 58.5% and 41.5% at December 31, 2013; income not taxed at the company because it was an LLC lowered its 2013 tax by $348 million.
 - Quote, exact: "we are a limited liability company ("LLC") taxed as a partnership"
@@ -1869,10 +1869,10 @@ None. No real case is as simple as the video's own example.
 ### Wrigley: the stale gum (logo: wrigley)
 - What happened: Wrigley, in Chicago, sent sales representatives into Wisconsin to ask for orders. The orders went to Chicago and were filled from outside the state, which federal law protects from a state's income tax. But the representatives also swapped stale gum for fresh, sold some gum from their cars, and stored gum in the state. In 1992 the Supreme Court ruled that this went beyond asking for orders, and Wisconsin could tax Wrigley.
 - What it shows: Public Law 86-272 protects a company only if all it does in the state is solicit orders for goods that are approved and shipped from outside. Even small extra jobs lose the protection.
-- Figures: tax years 1973 to 1978; the sales from the cars were 0.00007% of Wrigley's sales in Wisconsin.
+- Figures: tax years 1973 to 1978; the sales from the cars were several hundred dollars a year.
 - Quote, exact: "Wrigley would wish to attend to the replacement of spoiled product whether or not it employed a sales force."
 - For the slide's source line: Wisconsin Department of Revenue v. Wrigley, U.S. Supreme Court, 1992
-- Careful: matches the chapter. The Court said that hiring, training, and evaluating the representatives WAS protected, since it served only the asking for orders. It looked at the three extra activities together, and did not decide whether any one alone was too small to matter. The 0.00007% is Wrigley's own figure for the gum sold from cars, not for the stale gum.
+- Careful: matches the chapter. The Court said that hiring, training, and evaluating the representatives WAS protected, since it served only the asking for orders. It looked at the three extra activities together, and did not decide whether any one alone was too small to matter. The opinion also gives Wrigley's own figure for the gum sold from cars, 0.00007% of its sales in Wisconsin, but that does not fit with several hundred dollars a year, so use the dollars. Neither is about the stale gum.
 - Source: https://www.law.cornell.edu/supct/html/91-119.ZO.html  (opened, yes)
 
 ## 14.3 Business or nonbusiness income: apportion or allocate
@@ -1883,7 +1883,7 @@ None. No real case is as simple as the video's own example.
 - Figures: sale in 1987; decision in 2005.
 - Quote, exact: "the gain from the sale of the stock of Taylor Food is properly considered business income"
 - For the slide's source line: Jim Beam Brands v. Franchise Tax Board, California appeals court, 2005
-- Careful: this is the best fit for the chapter. It is California's court on California's version of the uniform act, and some states read the test in another way when a whole business is sold. Jim Beam had agreed that the mixer company was an integral part of its business. The mixer company was Taylor Food Products. The opinion does not give the size of the gain.
+- Careful: this is the best fit for the chapter. It is California's court on California's version of the uniform act, and courts in some states once read the test in another way when a whole business is sold. Most of those states have since changed their laws, so do not say that it is still so. Jim Beam had agreed that the mixer company was an integral part of its business. The mixer company was Taylor Food Products. The opinion does not give the size of the gain.
 - Source: https://cases.justia.com/california/court-of-appeal/a107209.pdf  (opened, yes)
 
 ### Mead and Lexis (logo: lexisnexis)
