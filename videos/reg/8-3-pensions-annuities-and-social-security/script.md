@@ -47,7 +47,7 @@ text @l1 The share of people who pay tax on their benefits
 small Congressional Research Service, RL32552, 2019
 ```
 
-[ti1] Retired people get money from many places. [a] It can be a pension, [b] an account that they saved in, [c] or Social Security. Each one's taxed in its own way, [key] but they all start with one question. [key2] Was this money taxed before? [ida] The first monthly Social Security check went out [ti2] in 1940, [i0] to Ida May Fuller, a retired legal secretary [i1] in [i1b] Vermont. [i2] It was for [i2b] $22.54. [i3] And nobody paid income tax on those benefits [i3b] until 1984. [law] In 1983, a new law [ti3] drew a line. [ln1] It was at [ln2] $25,000 of income, [ln3] for somebody single. [ln4] Over that, [ln4b] some of the benefits are taxed. [ln5] And it has [ln5b] never gone up, even though pay and prices have. [l1] So the tax reaches [ti4] more and more people. [l2] The commission behind the idea expected [l2b] about 10% of them to pay. [l3] By 2019, a report said it was [l3b] about half. [title] In this video, we'll use [once] our question on a pension and a Roth, [ann] split up an annuity, and [live] see what happens if somebody lives longer than expected. Then we'll find [prov] the number that decides Social Security, and [tax less] how much of it is taxed. We'll also see [early] what it costs to take money out too soon, and [all] add up a whole year.
+Retired people get money from [ti1] many places. [a] It can be a pension, [b] an account that they saved in, [c] or Social Security. Each one's taxed in its own way, [key] but they all start with one question. [key2] Was this money taxed before? [ida] The first monthly Social Security check went out [ti2] in 1940, [i0] to Ida May Fuller, a retired legal secretary [i1] in [i1b] Vermont. [i2] It was for [i2b] $22.54. [i3] And nobody paid income tax on those benefits [i3b] until 1984. [law] In 1983, a new law [ti3] drew a line. [ln1] It was at [ln2] $25,000 of income, [ln3] for somebody single. [ln4] Over that, [ln4b] some of the benefits are taxed. [ln5] And it has [ln5b] never gone up, even though pay and prices have. [l1] So the tax reaches [ti4] more and more people. [l2] The commission behind the idea expected [l2b] about 10% of them to pay. [l3] By 2019, a report said it was [l3b] about half. [title] In this video, we'll use [once] our question on a pension and a Roth, [ann] split up an annuity, and [live] see what happens if somebody lives longer than expected. Then we'll find [prov] the number that decides Social Security, and [tax less] how much of it is taxed. We'll also see [early] what it costs to take money out too soon, and [all] add up a whole year.
 
 ## The one question (once)
 
@@ -84,14 +84,14 @@ table To come out tax free |
 [left 38]
 image amos 1:1 w=480 | @am Amos
 [right]
-table Amos's pension |
+table Amos's pension, from age 64 |
 - @m1 He paid in, after tax | $26,000
-- @m2 Payments to expect, // from an IRS table | 260
+- @m2 Payments to expect, // from an IRS table | ((@m2b=black 260))
 - (total) @m3 Tax free, each month | ((@m3b $100))
-small @m4 It is called the simplified method.
+text @m4 It is called __@m4b* the simplified method__
 ```
 
-[ve] Vera's 68 and single, and she used to teach music. Here's what comes in this year. [a] She has a pension, [b] money from her 401(k), [c] and from a Roth IRA. [d] She has an annuity, [e] Social Security, [f] and interest on a city bond. That's [ti1] $67,000. So how much of it is taxed? [srt] Start with our question, because money should be taxed [ti2] once. [s1] What about her pension, and the 401(k)? [s2] That money was [s2b] never taxed. It went in before tax, [s3] so [s3b] all of it's taxed when it comes out. [s4] The Roth is the other way around. [s5] Vera [s5b] paid the tax first, and then she put the money in. [s6] So [s6b] it comes out tax free, along with what it earned. [rth] But a Roth has to pass [ti3] two tests. [r1] The account has to be at least [r1b] 5 years old. [r2] And the owner has to be at least [r2b] 59 and a half, [r3] or disabled, or it's paid after they die. [r4] A Roth IRA can also pay for a first home, [r4b] up to $10,000. [mix] What if a pension has [ti4] both kinds of money in it? [am] That's Vera's friend, Amos. [m1] He paid $26,000 of his own into his pension, after tax. [m2] An IRS table says how many payments to expect, and at his age, it's 260. [m3] So [m3b] $100 of every payment is his own money coming back, and that part's tax free. [m4] The exam calls it the simplified method.
+[ve] Vera's 68 and single, and she used to teach music. Here's what comes in this year. [a] She has a pension, [b] money from her 401(k), [c] and from a Roth IRA. [d] She has an annuity, [e] Social Security, [f] and interest on a city bond. That's [ti1] $67,000. So how much of it is taxed? [srt] Start with our question, because money should be taxed [ti2] once. [s1] What about her pension, and the 401(k)? [s2] That money was [s2b] never taxed. It went in before tax, [s3] so [s3b] all of it's taxed when it comes out. [s4] The Roth is the other way around. [s5] Vera [s5b] paid the tax first, and then she put the money in. [s6] So [s6b] it comes out tax free, along with what it earned. [rth] But a Roth has to pass [ti3] two tests. [r1] The account has to be at least [r1b] 5 years old, and Vera's is. [r2] And the owner has to be at least [r2b] 59 and a half, as she is, [r3] or disabled, or it's paid after they die. [r4] A Roth IRA can also pay for a first home, [r4b] up to $10,000. [mix] What if a pension has [ti4] both kinds of money in it? [am] That's Vera's friend, Amos. [m1] He paid $26,000 of his own into his pension, after tax. [m2] The pension started when he was 64, and for that age, an IRS table says to expect [m2b] 260 payments. [m3] So [m3b] $100 of every payment is his own money coming back, and that part's tax free. [m4] For a pension from a job, that's called [m4b] the simplified method.
 
 ## Splitting an annuity (ann)
 
@@ -138,7 +138,7 @@ stack max=100000 The $100,000 that she paid
 text @d3 If nobody else gets paid, // it is __@d3b* a deduction on her last tax return__
 ```
 
-What if the table is wrong about her? [ti1] Say that she lives longer. [ln] Here's her $100,000, coming back to her by $5,000 a year. [z] After 20 years, [z2] all of it's back. [aft] So from then on, there's nothing left to protect, and [aft2] all $8,000 is income. [dy] What if she dies [ti2] after 12 years? [d1] By then, [d1b] $60,000 has come back, [d2] and [d2b] $40,000 never will. [d3] So if the payments end there, that $40,000 is [d3b] a deduction on her last tax return. In the end, she isn't taxed on her own money.
+What if the table is wrong about her? Say that she lives [ti1] longer. [ln] Here's her $100,000, coming back to her by $5,000 a year. [z] After 20 years, [z2] all of it's back. [aft] So from then on, there's nothing left to protect, and [aft2] all $8,000 is income. [dy] What if she dies [ti2] after 12 years? [d1] By then, [d1b] $60,000 has come back, [d2] and [d2b] $40,000 never will. [d3] So if the payments end there, that $40,000 is [d3b] a deduction on her last tax return. In the end, she isn't taxed on her own money.
 
 ## The number behind Social Security (prov)
 
@@ -165,7 +165,7 @@ buckets h=210
   - @n2 It is __@n2b* her own money__, coming back
 ```
 
-Now, Social Security. Before you can tax it, you need a number called [ti1] provisional income, and it has three parts. [w1] There's her income without the benefits. [w2] There's any [w2b] tax-free interest. [w3] And there's [w3b] half of her benefits. [br] So let's build Vera's. [b1] Her pension and the 401(k) are $34,000. [b2] The taxed part of her annuity is $3,000. [b3] Then there's $1,000 from the city bond. Nobody taxes that interest, but [ti2] it counts here, and that's easy to forget. [b4] Half of her benefits is $9,000. [b5] That makes [b5b] $47,000. [not] Two things [ti3] stay out of it. [n1] One's the Roth, because that tax was [n1b] paid long ago. [n2] The other is the $5,000 of the annuity that's [n2b] her own money.
+Now, Social Security. Before you can tax it, you need a number called [ti1] provisional income, and it has three parts. [w1] There's her income without the benefits. [w2] There's any [w2b] tax-free interest. [w3] And there's [w3b] half of her benefits. [br] So let's build Vera's. [b1] Her pension and the 401(k) are $34,000. [b2] The taxed part of her annuity is $3,000. [b3] Then there's $1,000 from the city bond. It isn't taxed, but [ti2] it counts here, and that's easy to forget. [b4] Half of her benefits is $9,000. [b5] That makes [b5b] $47,000. [not] Two things [ti3] stay out of it. [n1] One's the Roth, because that tax was [n1b] paid long ago. [n2] The other is the $5,000 of the annuity that's [n2b] her own money.
 
 ## How much of it is taxed (tax)
 
@@ -182,8 +182,8 @@ small @z3 For somebody who is single, or a head of household
 --- @cmp
 # She is __@ti2 $13,000__ over the second line
 table Provisional income: $47,000 |
-- @c1 Over $34,000, 85% of the $13,000 | $11,050
-- @c2 Between the lines, a set amount | 4,500
+- @c1 Over $34,000, 85% of the $13,000 | ((@c1b=black $11,050))
+- @c2 Between the lines, a set amount | ((@c2b=black 4,500))
 - (total) @c3 Together | ((@c3b=black $15,550))
 small @c2 Or half of the benefits, if that is less than $4,500
 --- @c4
@@ -197,10 +197,10 @@ text @c5 Use __@c5b* the smaller one__
 stack max=18000 Vera's benefits: $18,000
 - @p1 green 15300 __@p1b $15,300__ ;; Income, taxed at her own rate
 - @p2 gray 2700 $2,700 ;; Tax free
-text @p3 At 12%, the tax on it is about __@p3b* $1,836__, not $15,300
+text @p3 At 12%, the tax on it is __@p3b* $1,836__, not $15,300
 ```
 
-Now compare it with [ti1] two lines. [z1] Up to $25,000, none of the benefits are taxed. [z2] From there to $34,000, it's up to half of them. [z3] And over $34,000, it's up to 85%. [vr] Vera's at [vr2] $47,000, so she's over both. [cmp] How much of her $18,000 is taxed? [c1] She's [ti2] $13,000 over the second line, and 85% of that is $11,050. [c2] For the part between the two lines, add $4,500, or half of the benefits if that's less. [c3] Together, it's [c3b] $15,550. [c4] But there's [ti4] a limit. [c4a] It can't be more than 85% of the benefits, and that's [c4b] $15,300. [c5] So use [c5b] the smaller one. [pct] And be careful with that 85%. [ti3] It isn't the tax rate. [p1] It means that [p1b] $15,300 goes into her income, [p2] and $2,700 doesn't. [p3] If her rate is 12%, the tax on it is [p3b] $1,836.
+Now compare it with [ti1] two lines. [z1] Up to $25,000, none of the benefits are taxed. [z2] From there to $34,000, it's up to half of them. [z3] And over $34,000, it's up to 85%. [vr] Vera's at [vr2] $47,000, so she's over both. [cmp] How much of her $18,000 is taxed? [c1] She's [ti2] $13,000 over the second line, and 85% of that is [c1b] $11,050. [c2] For the part between the two lines, add [c2b] $4,500, or half of the benefits if that's less. [c3] Together, it's [c3b] $15,550. [c4] But there's [ti4] a limit. [c4a] It can't be more than 85% of the benefits, and that's [c4b] $15,300. [c5] So use [c5b] the smaller one. [pct] And be careful with that 85%. [ti3] It isn't the tax rate. [p1] It means that [p1b] $15,300 goes into her income, [p2] and $2,700 doesn't. [p3] If her rate is 12%, the tax on it is [p3b] $1,836.
 
 ## With less income, or married (less)
 
@@ -211,11 +211,11 @@ image amos 1:1 w=440
 [right]
 table Amos, who is single |
 - @a1 Taxed part of his pension | $21,000
-- @a2 Tax-free city bonds | 2,000
+- @a2 __@a2b Tax-free__ city bonds | 2,000
 - @a3 Half of his $12,000 of benefits | 6,000
 - (total) @a4 Provisional income | ((@a4b $29,000))
 --- @a5
-# So __@ti3 $2,000__ of his benefits is taxed
+# So $2,000 of his benefits is taxed
 stack max=29000 His provisional income: $29,000
 - @a5 gray 25000 $25,000 ;; Under the first line
 - @a5+0.5 green 4000 __@a5b $4,000__ ;; Over it
@@ -227,11 +227,11 @@ text @a6 If you forget the bonds, you get __@a6b=yellow* $1,000__
 table | First line | Second line
 - @k1 Single, or head of household | $25,000 | $34,000
 - @k2 Married, on a joint return | __@k2b $32,000__ | __@k2c $44,000__
-- @k3 Married, on separate returns, // and they live together | __@k3b=yellow* $0__ | __@k3c=yellow* $0__
+- @k3 Married, on separate returns, if they // lived together at any time in the year | __@k3b=yellow* $0__ | __@k3c=yellow* $0__
 text @k4 A new deduction for seniors __@k4b did not change these__
 ```
 
-What if there's less income? [ti1] Amos is single, too. [a1] The taxed part of his pension is $21,000. [a2] He has $2,000 of tax-free interest, [a3] and half of his benefits is $6,000. [a4] So he's at [a4b] $29,000, between the two lines. [a5] He's [a5b] $4,000 over the first one. [a7] Take half of that, and [ti3] [a7b] $2,000 of his benefits is taxed. [a8] It can't be more than [a8b] half of his benefits, but he's nowhere near that. [a6] And if you forget the city bonds, you get [a6b] $1,000, which is wrong. [mar] And what if somebody's [ti2] married? [k1] These are the lines for a single person. [k2] For a joint return, they're [k2b] $32,000 [k2c] and $44,000. [k3] But if a couple lives together and files two returns, their lines are [k3b] zero [k3c] and zero, so they're always over both. [k4] And you may have heard about a new deduction for seniors. It comes later on the return, and [k4b] it didn't change any of this.
+What if there's less income? Amos is single, too. [a1] The taxed part of his pension is $21,000. [a2] He has $2,000 of [a2b] tax-free interest, [a3] and half of his benefits is $6,000. [a4] So he's at [a4b] $29,000, [ti1] between the two lines. [a5] That's over the first line by [a5b] $4,000. [a7] Take half of that, and [a7b] $2,000 of his benefits is taxed. [a8] It can't be more than [a8b] half of his benefits, but he's nowhere near that. [a6] And if you forget the city bonds, you get [a6b] $1,000, which is wrong. [mar] And what if somebody's [ti2] married? [k1] These are the lines for a single person. [k2] For a joint return, they're [k2b] $32,000 [k2c] and $44,000. [k3] But if a couple files two returns, and lived together at any time in the year, their first line is [k3b] zero, and so is [k3c] the second. [k4] And you may have heard about a new deduction for seniors. It comes later on the return, and [k4b] it didn't change any of this.
 
 ## Taking it out too soon (early)
 
@@ -240,15 +240,15 @@ What if there's less income? [ti1] Amos is single, too. [a1] The taxed part of h
 [left 40]
 image boat 1:1 w=500 | @ka Kai
 [right]
-table From his IRA, for a boat |
+table From a traditional IRA |
 - @k1 Income | ((@k1b=black $30,000))
 - @k2 10% more, before age 59½ | ((@k2b $3,000))
 --- @ex
 # Some reasons __@ti2 stop the 10%__
 table Where the money is | Reasons that work
-- @x1 Any of them | Death, disability, very large medical bills, // or equal payments for life
+- @x1 Any of them | Death, disability, __@x1b medical bills over // 7.5% of AGI__, or equal payments for life
 - @x2 Only an IRA | __@x2b College__, a first home, or health // insurance while out of work
-- @x3 Only a plan at work | Leaving that job __@x3b at 55 or later__, // or a court order in a divorce
+- @x3 Only a plan at work | Leaving that job __@x3b in or after the year // you turn 55__, or a court order in a divorce
 text @x4 The exam likes to __@x4b=yellow* mix up the last two__
 --- @sw
 # What if the money is for __@ti3 college__?
@@ -269,7 +269,7 @@ timeline 0..90 pad=110
 text @rt It has to go into __@rt2 another retirement account__
 ```
 
-So far, everybody was old enough. [ka] But Kai's [ti1] only 40, and he takes $30,000 out of his IRA to buy a boat. [k1] All of it is [k1b] income. [k2] And because he isn't 59 and a half yet, there's 10% more, which is [k2b] $3,000. [ex] Some reasons [ti2] stop the 10%. [x1] A few work for any account, such as disability, or very large medical bills. [x2] Some work only for an IRA, such as [x2b] college, a first home, or health insurance while you're out of work. [x3] And some work only for a plan at your job. The big one is leaving that job [x3b] at 55 or later. [x4] The exam likes to [x4b] mix up those last two. [sw] So what if Kai needs the $30,000 for [ti3] college? [y1] If it comes from his IRA, [y2] there's [y2b] no 10%. [y3] But if it comes from a 401(k), [y4] he owes [y4b] the $3,000. And both times, it's still income. [y5] The right reason only [y5b] takes away the 10%. [ro] There's one more way out. [ti4] He can put it back. [rr] If he moves the money within [rr2] 60 days [rt] into [rt2] another retirement account, that's a rollover, [rs] and there's no tax at all.
+So far, everybody was old enough. [ka] But Kai's [ti1] only 40, and he takes $30,000 out of a traditional IRA to buy a boat. [k1] All of it is [k1b] income. [k2] And because he isn't 59 and a half yet, there's 10% more, which is [k2b] $3,000. [ex] Some reasons [ti2] stop the 10%. [x1] A few work for any account, such as disability, or [x1b] medical bills over 7.5% of AGI. [x2] Some work only for an IRA, such as [x2b] college, a first home, or health insurance while you're out of work. [x3] And some work only for a plan at your job. The big one is leaving that job [x3b] in or after the year you turn 55. [x4] The exam likes to [x4b] mix up those last two. [sw] So what if Kai needs the $30,000 for [ti3] college? [y1] If it comes from his IRA, [y2] there's [y2b] no 10%. [y3] But if it comes from a 401(k), [y4] he owes [y4b] the $3,000. And both times, it's still income. [y5] The right reason only [y5b] takes away the 10%. [ro] There's one more way out. He can [ti4] put it back. [rr] If he moves the money within [rr2] 60 days [rt] into [rt2] another retirement account, that's a rollover, [rs] and there's no tax at all.
 
 ## Vera's whole year (all)
 
@@ -292,7 +292,7 @@ stack max=14700
 text @n5 Without the bond, __@n5b* $600 less__ of her benefits would be taxed
 ```
 
-Now let's put [ti1] Vera's year together. [a] The pension and the 401(k) are taxed. [c] The Roth [c1] isn't. [d] From the annuity, it's [d1] $3,000. [e] From Social Security, it's [e1] $15,300. [f] And the city bond is [f1] zero. [g] So she got $67,000, and [g1] $52,300 of it is income. [no] What about the other [ti2] $14,700? [n1] [n1b] $6,000 is the Roth, which she paid tax on years ago. [n2] [n2b] $5,000 is her own money, from the annuity. [n3] [n3b] $2,700 is the part of her benefits that's never taxed. [n4] And $1,000 is the city bond. [n5] That one isn't quite free, because without it, [n5b] $600 less of her benefits would be taxed.
+Now let's put Vera's year together. How much of it is [ti1] taxed? [a] The pension and the 401(k) are taxed. [c] The Roth [c1] isn't. [d] From the annuity, it's [d1] $3,000. [e] From Social Security, it's [e1] $15,300. [f] And the city bond is [f1] zero. [g] So she got $67,000, and [g1] $52,300 of it is income. [no] What about the other [ti2] $14,700? [n1] [n1b] $6,000 is the Roth, which she paid tax on years ago. [n2] [n2b] $5,000 is her own money, from the annuity. [n3] [n3b] $2,700 is the part of her benefits that's never taxed. [n4] And $1,000 is the city bond. [n5] That one isn't quite free, because without it, [n5b] $600 less of her benefits would be taxed.
 
 ## Six things to keep (recap)
 
