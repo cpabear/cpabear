@@ -1,9 +1,9 @@
 1
-00:00:03,029 --> 00:00:04,788
+00:00:03,029 --> 00:00:04,766
 When somebody works for a business,
 
 2
-00:00:04,788 --> 00:00:07,329
+00:00:04,766 --> 00:00:07,329
 the tax law puts them
 in one of two groups.
 
@@ -414,11 +414,11 @@ drivers in California who were
 called contractors.
 
 95
-00:05:02,827 --> 00:05:04,106
+00:05:02,827 --> 00:05:03,925
 Their agreement said so,
 
 96
-00:05:04,106 --> 00:05:06,919
+00:05:03,925 --> 00:05:06,919
 and it said that nobody at
 FedEx could set their hours,
 
@@ -659,12 +659,12 @@ One warning for the exam.
 All of this is the test for payroll tax.
 
 149
-00:07:46,259 --> 00:07:48,954
+00:07:46,259 --> 00:07:48,939
 Minimum wage and overtime
 use a separate one,
 
 150
-00:07:48,954 --> 00:07:52,759
+00:07:48,939 --> 00:07:52,759
 which asks if the worker really depends
 on the business to make a living.
 

@@ -780,11 +780,11 @@ even when both years are in the report.
 There's one more.
 
 174
-00:08:51,285 --> 00:08:53,532
+00:08:51,285 --> 00:08:53,342
 When a company is about to close for good,
 
 175
-00:08:53,532 --> 00:08:56,155
+00:08:53,342 --> 00:08:56,155
 it stops using the going concern basis,
 
 176

@@ -386,9 +386,10 @@ const BLOCKS = {
     const line = Math.max(0, ...heads.map((head) => head?.tall ?? 0));
     const tall = Number(h ?? 330), last = items.length - 1;
     if (cut && !pictures) fail(`${scene.id}: cut= needs a picture on each card`);
+    if (cut && items.length > 4) fail(`${scene.id}: cut= takes two to four cards`);
     const DASHES = `<svg width="3" height="900"><path d="M1.25 0V900" /></svg>`;
     const cutOff = (n) => `<div class="cut-off" data-hide="1"${fx(times[n] - 0.2, "cut")}><i class="dashes">${DASHES}</i><i class="dashes on" aria-hidden="true">${DASHES}</i><i class="rides">${pic(cut)}</i></div>`;
-    return `<div class="cards${joint ? " joined" : ""}${pictures ? " pictures" : ""}${cut ? " cuts" : ""}"${pictures ? ` style="--tall:${tall}px"` : ""}>${items.map((item, n) => {
+    return `<div class="cards${joint ? " joined" : ""}${pictures ? " pictures" : ""}${cut ? " cuts" : ""}${pictures && items.length > 4 ? " beside" : ""}"${pictures ? ` style="--tall:${tall}px"` : ""}>${items.map((item, n) => {
       const m = /^(?::([a-z0-9-]+):|!\[([\w-]+)( talk)?\])\s*/.exec(item.rest);
       const body = m ? item.rest.slice(m[0].length) : item.rest;
       const seen = m?.[2] && !fx(times[n]).includes("data-hide"); // a picture is in full color from the start, and only its words wait

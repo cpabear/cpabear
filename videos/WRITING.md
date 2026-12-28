@@ -42,6 +42,7 @@ Three videos try another format, which the project's owner asked for: FAR 2.3, A
 - **Show an acronym when the voice says it,** with what it stands for or covers the first time: "Social Security and Medicare (FICA)". `tools/check.py` lists the ones that a slide leaves out.
 - **Leave a drawing and come back to it.** When one step of a drawing needs explaining, open a slide for it, then write the drawing's block again on the next slide: the parts whose cues have passed are already lit. FAR 2.3 does this with its stairs in scene `qualify`.
 - **Follow the voice.** On every slide, a mark should land on the words or the figure as the voice says them, about every 3 or 4 seconds, in the title, a table's header, or a chart's label as well as in the text. Put a cue right before the words. Leave a mark out where something already moves at that moment. A slide with no mark for more than 5 seconds needs one, or another slide.
+- **Mark the title too.** When the voice says the title, or what it says in other words, put a mark on those words of it, with a cue of its own just before them (`# On the exam, __@ti1 you will usually be told__`). A title that is not said while its slide is up needs none. Leave about 0.7 seconds before the next mark on the slide.
 - **Spell out initials.** The first time a video shows a name by its initials, the slide gives the whole name beside or under it: "FUTA", then "Federal Unemployment Tax Act". What every candidate knows from the first day, such as GAAP, SEC, or IRS, needs none. When the voice only names a thing, such as a rate and the credit against it, show how it works on a slide of its own.
 - **Give the year.** A slide about a real company says when: the year of the sale, the filing, or the case ("In California, 2000 to 2007"). Check it at the source, like every other fact.
 - **Say where a quote is from.** Words quoted from a company, and its figures, name the filing or release and its date on the slide, in a `small` line: "WeWork's Form 10-Q for the second quarter of 2023, filed August 8, 2023". Read the quote at that source first.
@@ -51,6 +52,8 @@ Three videos try another format, which the project's owner asked for: FAR 2.3, A
 
 ## The voice
 
+- **Items that count the same look the same, and are all said.** When a rule has six parts and all of them must be met, each gets a picture and its few words, and the voice names each one. Never four with pictures and two in a line below.
+- **Words that everyone knows.** Many viewers learned English later. Outside the exam's own terms, use the common word and say the thing itself, on the slide as in the voice: "a very small amount", not "a sliver", and no idioms, slang, or jokes that need explaining.
 - Out loud, to one person. Short sentences, contractions, the plain word before the technical one. 900 to 1,300 words (a simulation up to 1,600). Don't pad, and don't read the screen aloud: the screen has the numbers and names, and the voice says why.
 - Numbers as figures (`$1,800`, `90%`, `October 1`). No `×`, `=`, or `÷`: say them in words.
 - Short forms and numbers are handled for you: AICPA, PCAOB, SOC 2, AGI, MACRS, E&P, SOFR, NIST, Section 1231, Sections 1245 and 1250, 501(c)(3), 83(b), Form 1065, AS 2201, AU-C 700, SP 800-53. Write them plainly. The check lists any that it doesn't know: spell those as `{XYZ|X Y Z}`.

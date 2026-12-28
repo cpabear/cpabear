@@ -46,12 +46,12 @@ It's now a separate
 company, called Kenvue.
 
 11
-00:00:35,619 --> 00:00:39,301
+00:00:35,619 --> 00:00:39,299
 That year, Johnson & Johnson's
 net earnings almost doubled,
 
 12
-00:00:39,301 --> 00:00:43,519
+00:00:39,299 --> 00:00:43,519
 from about $18 billion to $35 billion.
 
 13
@@ -119,12 +119,12 @@ Three questions decide it.
 First, is it a component?
 
 27
-00:01:29,193 --> 00:01:33,072
+00:01:29,193 --> 00:01:33,291
 That means you can clearly tell its
 operations and its cash flows apart
 
 28
-00:01:33,072 --> 00:01:34,933
+00:01:33,291 --> 00:01:34,933
 from the rest of the company.
 
 29
@@ -265,11 +265,11 @@ with its other gains and losses.
 How can that be?
 
 59
-00:03:12,709 --> 00:03:14,477
+00:03:12,709 --> 00:03:14,581
 Walmart doesn't spell out its reasoning,
 
 60
-00:03:14,477 --> 00:03:16,429
+00:03:14,581 --> 00:03:16,429
 but look at the size of the company.
 
 61
@@ -798,11 +798,11 @@ and the liabilities with the liabilities.
 You don't net them into one number.
 
 177
-00:09:46,985 --> 00:09:48,736
+00:09:46,985 --> 00:09:48,735
 On General Electric's balance sheet,
 
 178
-00:09:48,736 --> 00:09:51,105
+00:09:48,735 --> 00:09:51,105
 the assets of discontinued operations were
 
 179
@@ -810,12 +810,12 @@ the assets of discontinued operations were
 $47.9 billion at the end of 2023.
 
 180
-00:09:55,205 --> 00:09:59,857
+00:09:55,205 --> 00:09:59,869
 GE Vernova left in April 2024,
 and by the end of that year,
 
 181
-00:09:59,857 --> 00:10:02,525
+00:09:59,869 --> 00:10:02,525
 only $1.8 billion was left.
 
 182
@@ -855,12 +855,12 @@ Not the $13.
 One more thing can happen before a sale.
 
 190
-00:10:31,819 --> 00:10:34,491
+00:10:31,819 --> 00:10:34,338
 Say that Koala still
 has the cafes in March,
 
 191
-00:10:34,491 --> 00:10:37,639
+00:10:34,338 --> 00:10:37,639
 and their fair value less
 costs to sell has gone up,
 

@@ -1,6 +1,6 @@
 # Where the series stands
 
-As of December 27, 2026. All 561 scripts are written and checked, and what is left is the voice.
+As of December 28, 2026. All 561 scripts are written and checked, and what is left is the voice.
 
 **Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). If it is approved, every other script changes, and so do the counts below.
 
@@ -17,6 +17,15 @@ In the current design, 503 videos are rendered: 213 with the voice and 290 silen
 | **All** | **561** | **271** | **290** | **60** | **462,000** |
 
 The credits are estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
+
+## To record again in the pilot
+
+New words that the project's owner has asked for, to be recorded together, once they say so. Until then the script keeps the words that the recording says, since the captions and the timing come from it, and only the slide has the new ones. To record one: put the new words in the narration of `script.md`, keep its cues, run `narrate.py`, listen, copy the new recording to [cpabear/narration](https://github.com/cpabear/narration), and take the row out. The whole passage is recorded, not the sentence alone.
+
+| Video | Scene | The voice says | Change to | Why | Cost, about |
+|---|---|---|---|---|---:|
+| FAR 2.3 | `qualify`, at `[six]` | There are six of those tests. In short, management has committed to a plan, the business is ready to sell and is being marketed at a fair price, and a sale within a year is probable. | There are six of those tests, and all six must be met. Management has committed to a plan, the business is ready to sell and is being marketed at a fair price, and a sale within a year is probable. The company is already looking for a buyer, and the plan isn't likely to change. Cue the fifth card at "looking for a buyer" and the sixth at "the plan isn't likely", in place of `@more+0.7` and `@more+1.8`. | All six tests must be met, and the voice names only four. It adds about 8 seconds | $0.01 |
+| FAR 2.3 | `real`, at `[sli]` | Next to that, a $9 billion sale is a sliver, | Next to that, $9 billion is a very small amount, | "Sliver" is hard for a viewer who learned English later | $0.02 |
 
 ## ISC has another voice: Voxtral's Rob
 
