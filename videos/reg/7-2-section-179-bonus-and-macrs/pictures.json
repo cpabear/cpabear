@@ -1,7 +1,0 @@
-{
-  "harvester": {"shape": "square", "bears": ["brown"], "shows": "A big green combine harvester with black wheels and a wide gray cutting head at its front, on a tile of golden corn stalks. A brown bear in green overalls and a straw hat sits in its cab and holds the wheel."},
-  "small-harvest": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in green overalls and a straw hat stands in a small dry field with a few thin, bent corn plants, and looks sadly into a basket that holds only two ears of corn."},
-  "new-roof": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a green safety vest and a white hard hat kneels on the roof of a small white store and lays the last few dark gray shingles, with a short stack of shingles beside it and a ladder against the wall."},
-  "inside-walls": {"shape": "square", "shows": "The inside of an empty store, open at the front like a stage set, with one new white wall going up on a frame of wooden studs, a stepladder, and an open can of green paint with a roller on the floor."},
-  "machine-row": {"shape": "wide", "shows": "Five big new farm machines parked side by side in a neat row on a long tile of grass: two green tractors, two green combine harvesters, and one gray seed planter."}
-}

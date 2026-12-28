@@ -1,8 +1,5 @@
 {
-  "hurdles": {"shape": "square", "shows": "A short straight piece of gray running track with four small hurdles in a row, one behind the other, each a white bar on two green legs, on a tile of grass. No bears, no numbers, and no words."},
   "percy": {"shape": "square", "bears": ["brown"], "heads": [[0.32, 0.03]], "shows": "A grown brown bear in a charcoal pilot's jacket with a green tie stands in front of a low round glass fish tank with three small orange and gray fish in it. The bear has nothing on its head, the tank is no higher than its chest, and nothing stands behind its head. No words."},
-  "aquarium": {"shape": "square", "shows": "A small modern white aquarium building with a green roof and one big round window, and behind the glass, blue water with three simple fish and one green plant, on a tile. No sign and no words."},
-  "fish-tanks": {"shape": "square", "shows": "Three big glass fish tanks of blue water with gray steel frames side by side on a tile, each with two small orange fish and a green water plant in it. No words."},
   "percy-flies": {"shape": "square", "bears": ["brown"], "shows": "A grown brown bear in a charcoal pilot's jacket, now with a gray headset on, sits at the controls of a small white airplane with green stripes, seen from the side with the front of the plane cut away, and looks ahead over a few small white clouds."},
   "percy-feeds": {"shape": "square", "bears": ["brown"], "shows": "A grown brown bear, now in a green work shirt and gray rubber boots, stands on a short wooden step beside a big glass fish tank, and drops food from a small gray bucket into the water, where four orange fish swim up to it."}
 }

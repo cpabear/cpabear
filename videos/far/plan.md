@@ -270,6 +270,98 @@ Real case to open 15.2: The ALS Ice Bucket Challenge, 2014: \$115 million raised
 | 16.7 | Ratios 2: solvency, profitability, and performance | Worked problem | 10 | DuPont tree | [FAR-00861](https://cpabear.com/ref/MCQ-FAR-00861) |  | [Financial Ratio Analysis](https://cpabear.com/far/specialized-reporting/financial-ratio-analysis#solvency-leverage-ratios) |
 | 16.8 | Budget variances, and a full ratio analysis | Worked problem | 8 | Budget to actual bridge | [FAR-00870](https://cpabear.com/ref/MCQ-FAR-00870) | TBS-FAR-00020 | [Financial Ratio Analysis](https://cpabear.com/far/specialized-reporting/financial-ratio-analysis#variance-analysis-actual-vs-plan) |
 
+## The rewrite, and what it has room for
+
+In December 2026 the owner chose the pilot's format for this section too, after REG (see [WRITING.md](../WRITING.md)): the topic first, then a real company from its own filings, no question at the end, and more depth. The Question column above is for the practice videos to come. The time that leaves goes first to what each video's own sections of the chapter say, and then to these, a slide or two each, where the chapter teaches them:
+
+| Video | Room for |
+|---|---|
+| 0.1 | Where GAAP comes from: the FASB, the SEC, and the GASB |
+| 1.1 | Contra accounts and closing entries |
+| 1.2 | Errors that correct themselves in the next year |
+| 1.4 | The elements, recognition, the cost constraint, going concern, and the accrual basis |
+| 1.5 | How industries differ |
+| 2.1 | Demand notes, acceleration clauses, refinancing, a sinking fund, and offsetting |
+| 2.2 | Net sales, and the new note that breaks expenses down (ASU 2024-03) |
+| 2.4 | Pension amounts, and an investee's OCI |
+| 2.5 | Reconciling the shares, and the noncontrolling interest column |
+| 2.6 | A customer's note against a loan, and distributions from an equity method investee |
+| 2.7 | Payables for equipment |
+| 2.8 | Cash flows that may be reported net |
+| 2.9 | Working out income taxes paid |
+| 2.10 | Segments, related parties, concentrations, and the income tax note (ASU 2023-09) |
+| 3.1 | Petty cash and overdrafts |
+| 3.2 | Certified and stale checks, transfers between accounts, and the proof of cash |
+| 3.3 | Credit balances, and receivables that do not come from customers |
+| 3.4 | Using the cash price to value a note |
+| 3.6 | Reductions that are not collections |
+| 4.1 | Purchase discounts, gross and net |
+| 4.4 | Firm purchase commitments |
+| 4.5 | Returns, discounts, and shrinkage |
+| 4.6 | Damaged goods found in the count, and the rollforward under a periodic system |
+| 5.1 | A donated asset, one bought on deferred payments, and costs after acquisition |
+| 5.2 | When capitalizing starts and stops |
+| 5.3 | Component and composite depreciation, and depletion |
+| 5.4 | Sharing a loss over a group of assets |
+| 5.5 | A plan of sale that changes, and an asset to be abandoned |
+| 5.6 | Testing additions, and construction in progress |
+| 6.2 | An available-for-sale bond bought at a discount, and moving between categories |
+| 6.5 | Intra-entity profits, an investee's OCI, and moving to the equity method |
+| 6.6 | Crypto assets, franchises, and costs that are always expensed |
+| 6.7 | Maintenance and training, and the cash flows of a hosting arrangement |
+| 7.1 | Payroll, sales, and property taxes, and sabbatical leave |
+| 7.2 | Changes in the liability |
+| 7.3 | Conditional obligations |
+| 7.4 | Unasserted claims, insurance recoveries, and environmental cleanup |
+| 7.5 | Unconditional purchase obligations, rebates, and changes in a warranty estimate |
+| 7.6 | Payroll liabilities, and truing up an accrual |
+| 8.2 | Installment notes |
+| 8.5 | Induced conversions |
+| 8.6 | Retiring part of an issue, and in-substance defeasance |
+| 9.1 | Stock rights, and shares authorized, issued, and outstanding |
+| 9.2 | Participating, convertible, and redeemable preferred stock |
+| 9.3 | The par value method, and retiring shares |
+| 9.4 | Liquidating dividends, and appropriations |
+| 9.5 | A bonus at formation, loans from partners, and interest on average capital |
+| 9.6 | Revaluing assets before admission, and an installment liquidation |
+| 10.2 | Combining contracts |
+| 10.3 | A financing component, noncash consideration, payments to a customer, and implicit price concessions |
+| 10.4 | Allocating variable consideration, and a price that changes later |
+| 10.5 | Progress that cannot be measured, acceptance clauses, and contract assets and liabilities |
+| 10.8 | Nonrefundable upfront fees |
+| 11.1 | Lease and nonlease components |
+| 11.2 | Initial direct costs |
+| 11.3 | Impairment of the right-of-use asset |
+| 11.4 | The maturity analysis in the note |
+| 11.6 | Tenant improvement allowances, and leases under common control |
+| 12.2 | Inventory's basis differences |
+| 12.3 | Intraperiod tax allocation |
+| 12.4 | Tax credit carryforwards |
+| 12.7 | Reversals at different enacted rates |
+| 13.1 | When applying a change to past years is impracticable |
+| 13.2 | An asset charged to expense |
+| 13.3 | Pro forma data, and statements issued again |
+| 13.4 | The fair value option, the fair value of a liability, and the net asset value expedient |
+| 14.1 | Acquisition costs, and pushdown accounting |
+| 14.2 | When the parent keeps its books on the equity method |
+| 14.4 | Earnings per share and cash flows with a noncontrolling interest |
+| 14.5 | A loan in a foreign currency |
+| 15.2 | Intentions, bequests, and conditional gifts received in advance |
+| 15.3 | Free use of a building, and collection items |
+| 15.4 | Joint costs, and fundraising events |
+| 15.5 | Term and underwater endowments |
+| 15.7 | Property taxes collected in advance |
+| 15.8 | Special assessments, and a fund for bond money |
+| 16.1 | Filer categories, and inventory in a 10-Q |
+| 16.2 | A net loss, and earnings per share for discontinued operations |
+| 16.3 | A bond issued at a discount, and securities converted during the year |
+| 16.4 | Receivables written off |
+| 16.5 | Advance rent and lawsuit losses |
+| 16.6 | How the inventory method changes the ratios |
+| 16.7 | How leases change the ratios |
+
+A topic whose sections the chapter keeps short stays short in the video too, and one that makes a video run past 11 minutes stays out.
+
 ## What stays in the text
 
 These sections have no video of their own. Most are disclosures, BAR previews, or narrow rules:

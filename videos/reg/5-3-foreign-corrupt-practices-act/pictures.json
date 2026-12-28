@@ -1,11 +1,3 @@
 {
-  "buses": { "shape": "square", "shows": "Three identical city buses parked side by side on a tile, white with a wide green band and dark windows, seen from the front and to one side. No route signs and no words." },
-  "consultant": { "shape": "square", "bears": ["panda"], "shows": "A giant panda in a gray suit jacket with a green pocket square stands and talks on a charcoal phone held to one ear, and holds a brown leather briefcase in the other paw. It has a small, knowing smile." },
-  "minister": { "shape": "square", "bears": ["polar"], "shows": "A polar bear in a charcoal suit jacket and a green tie sits in a tall green leather chair behind a big wooden desk, with one plain green flag on a stand beside the desk and one closed gray folder on it." },
-  "clerk": { "shape": "square", "bears": ["polar"], "shows": "A polar bear in a green vest and a white shirt sits behind a wooden counter with a small glass window, and brings a wooden rubber stamp down on one white paper. A tall pile of white papers waits beside it." },
-  "tickets": { "shape": "square", "shows": "Two large plain green event tickets with notched ends, standing fanned out on a tile, in front of a silver microphone on a short stand. No words or numbers." },
-  "oilfield": { "shape": "square", "shows": "One green oil pump with its long arm raised beside two gray steel barrels, and behind them a small white government building with four columns and a plain green flag on its roof, on a tile of light brown sand. No words." },
-  "beach": { "shape": "square", "bears": ["polar"], "shows": "A polar bear in a charcoal suit jacket and a green tie lies back in a wooden beach chair under a green and white striped umbrella, with a cold drink in a glass, on a tile of light sand beside calm blue water." },
-  "suitcase": { "shape": "square", "shows": "A big charcoal suitcase lies open and empty on a tile, with a plain green lining, in front of a small wooden counter with four neat bundles of green banknotes stacked on it." },
-  "held-up": { "shape": "square", "shows": "A new white supermarket with a flat roof and a wide green band over its glass doors, with a green and white striped barrier closed across its front, and beside it a tall stack of white papers, each with a round gray seal. No words." }
+  "beach": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a charcoal suit jacket and a green tie lies back in a wooden beach chair under a green and white striped umbrella, with a cold drink in a glass, on a tile of light sand beside calm blue water."}
 }

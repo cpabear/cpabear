@@ -36,7 +36,7 @@ def format_of(text, talk, entry, folder, sec, boards_end):
     here = f"{V}{sec}/{folder}/pictures.json"; own = json.load(open(here)) if os.path.exists(here) else {}
     used = {n.split()[0] for f in re.findall(r"!\[([^\]]+)\]|^(?:\s*- )?image (?:@\S+ )?([\w-]+)|\b(?:name|picture)=\"([\w-]+)\"|\bcut=([\w-]+)", text, re.M) for n in f if n}
     for n in sorted(set(own) - used): fix.append(f"pictures.json describes {n!r}, which no slide shows")
-    if len(own) > 9: look.append(f"{len(own)} pictures of its own: nine at most, and about seven is right. What could come from videos/pictures?")
+    if len(own) > 7: look.append(f"{len(own)} pictures of its own: seven at most, and about five is right. What could come from videos/pictures?")
     if len(used) < 8: look.append(f"only {len(used)} different pictures in the video")
     return fix, look, f"{len(boards)} boards, {len(used)} pictures ({len(own)} its own)"
 def one(name):

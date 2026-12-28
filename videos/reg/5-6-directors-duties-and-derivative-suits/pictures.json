@@ -1,10 +1,4 @@
 {
-  "rita": {"shape": "square", "heads": [[0.62, 0.04]], "bears": ["panda"], "shows": "A giant panda in a green sweater stands and holds up one large white stock certificate with a green border, plain gray lines, and a round green seal, and looks firm and serious."},
-  "victor": {"shape": "square", "heads": [[0.27, 0.12]], "bears": ["brown"], "shows": "A brown bear in a charcoal suit jacket and a green tie stands in front of a small old gray warehouse with a rolled-down door, holds up a big silver key in one paw, and hides the other paw behind its back."},
-  "failed-store": {"shape": "square", "shows": "A new store with a green and white striped awning, empty inside, with two wooden boards nailed across its glass door and a few dry brown leaves on the step. No sign and no words."},
   "refuse": {"shape": "square", "bears": ["panda", "brown", "polar"], "shows": "A giant panda in a green sweater holds out a white letter across a round wooden meeting table to a brown bear and a polar bear, both in charcoal suit jackets, who sit with their arms crossed and look away from it."},
-  "next-door": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a charcoal suit jacket and a green tie pushes a plain green wooden signpost into the grass in front of a small white building, right beside a big gray factory with a chimney. The sign is blank."},
-  "leaving": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a charcoal suit jacket walks out of the green front door of an office building with a cardboard box of desk things in its arms: a small potted plant, a picture frame, and a cup. It looks calm."},
-  "peppers": {"shape": "square", "shows": "Three open wooden crates full of shiny green, red, and yellow sweet peppers, stacked on the edge of a small wooden dock, with the side of a green and white cargo ship behind them and calm blue water. No words."},
   "pet-bill": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a gray sweater holds a small brown dog with a white bandage on one paw, and hands a green bank card across a white counter with one green cross on its front."}
 }

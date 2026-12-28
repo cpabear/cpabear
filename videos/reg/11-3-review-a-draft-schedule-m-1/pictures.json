@@ -1,5 +1,3 @@
 {
-  "sublease": {"shape": "square", "bears": ["brown", "panda"], "shows": "A giant panda in a green jacket hands a large white paper check with plain gray lines to a brown bear in a gray suit, in front of the open green roll-up door of a white factory building, with a few closed cardboard boxes and a pallet inside. No sign and no words."},
-  "golf-outing": {"shape": "square", "bears": ["polar", "brown"], "shows": "A polar bear in a green polo shirt putts a white golf ball toward a hole with a plain green flag, on a small round golf green with a sand bunker, while a brown bear in a gray polo shirt stands beside it with a golf bag and claps. No words or numbers."},
-  "warranty-fix": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in green work overalls kneels beside a gray machine with its side panel off and the gears showing, and tightens a bolt with a large steel wrench. An open green toolbox stands on the floor beside it. No words."}
+  "golf-outing": {"shape": "square", "bears": ["polar", "brown"], "shows": "A polar bear in a green polo shirt putts a white golf ball toward a hole with a plain green flag, on a small round golf green with a sand bunker, while a brown bear in a gray polo shirt stands beside it with a golf bag and claps. No words or numbers."}
 }

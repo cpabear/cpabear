@@ -1,8 +1,4 @@
 {
   "two-pizzas": {"shape": "square", "shows": "Two large whole pizzas in open plain white cardboard boxes, one on top of the other at an angle, on a small wooden table. One slice is pulled out a little. No words or logos on the boxes."},
-  "digital-art": {"shape": "square", "shows": "A flat green computer screen on a small stand that shows one simple picture of a white mountain and a sun, inside a thick golden picture frame."},
-  "zoe": {"shape": "square", "heads": [[0.64, 0.03]], "bears": ["polar"], "shows": "A polar bear in a green hoodie sits at a small wooden desk and works on a big computer screen that shows a few plain gray and green boxes, like the layout of a web page. A small potted plant stands on the desk."},
-  "two-wallets": {"shape": "square", "shows": "Two folded leather wallets, one brown and one dark gray, standing side by side, with one round green coin that has a diamond on it halfway between them. No words, numbers, or currency signs."},
-  "coin-sprout": {"shape": "square", "shows": "A brown clay pot with a large round green coin standing in its soil. A thin green stem with two leaves grows beside the coin, and one smaller new green coin hangs from the stem. Each coin has a plain diamond on it. No words, numbers, or currency signs."},
-  "coin-swap": {"shape": "square", "shows": "On the left, a small pile of round green coins with a plain diamond on each. On the right, one larger white token with six sides. Two curved gray arrows between them make a circle. No words, numbers, or currency signs."}
+  "zoe": {"shape": "square", "heads": [[0.64, 0.03]], "bears": ["polar"], "shows": "A polar bear in a green hoodie sits at a small wooden desk and works on a big computer screen that shows a few plain gray and green boxes, like the layout of a web page. A small potted plant stands on the desk."}
 }

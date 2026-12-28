@@ -1,7 +1,0 @@
-{
-  "copy-shop": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a green apron stands behind the wooden counter of a small copy shop and hands over a neat stack of white paper. Beside it stands a gray office copier with a paper tray and a small green screen."},
-  "big-copier": {"shape": "square", "shows": "One very large gray office copier, as long as a desk, with a green control panel with three round buttons, two paper trays, and a tall stack of finished white paper at its end, on a tile."},
-  "last-minute": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a green winter coat and scarf pulls a gray office copier with a green ribbon around it on a small wooden sled through the snow in the evening, in a hurry, past one snowy pine tree."},
-  "sold-copier": {"shape": "square", "bears": ["panda", "brown"], "shows": "A giant panda in a green apron and a brown bear in a gray sweater carry a gray office copier together, one at each end, up a short ramp into the back of a small white van."},
-  "shop-flats": {"shape": "square", "shows": "A narrow brick building of three floors on a tile: a small shop with a green and white striped awning on the first floor, and two floors of apartments above it with white curtains, flower boxes, and a green side door."}
-}
