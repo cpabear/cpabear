@@ -445,6 +445,11 @@ stack max=60 Each month of 2025: 60 in all
 - gray 40 40 ;; Full-time employees
 - green 20 20 equivalents ;; 2,400 hours ÷ 120
 - (mark) 50 50 makes an ALE
+[phone]
+stack max=60 Each month of 2025: 60 in all
+- gray 40 40 ;; Full-time employees
+- green 20 20 equivalents ;; 2,400 hours ÷ 120
+- (mark) 50 ALE: 50
 ```
 
 <MultipleChoice id="MCQ-REG-00183">

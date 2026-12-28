@@ -256,7 +256,7 @@ For example, leaving the child tax credit aside, a couple's tax before credits i
 # Nonrefundable credits stop at zero, and refundable ones go past it
 text: Five columns along a line at zero. The tax is $3,000. The care credit takes off $2,100, and the nonrefundable part of the AOTC the last $900, while $600 of it is lost. Below the line, the refundable $1,000 of the AOTC and the $2,400 withheld come back, $3,400 in all.
 slide: reg/10.2/zero/2
-svg h=640
+svg w=1800 h=640
 <g><column x="60" y="50" width="250" height="240" class="gray" /><text x="185" y="34" text-anchor="middle">$3,000</text></g>
 <g><column x="380" y="50" width="250" height="168" class="gray" /><text x="505" y="34" text-anchor="middle">-$2,100</text></g>
 <g><column x="700" y="218" width="250" height="72" class="gray" /><text x="825" y="202" text-anchor="middle">-$900</text></g>
@@ -603,7 +603,7 @@ For a child who is a U.S. citizen or resident, expenses paid before the year the
 ```drawing
 # The same expenses, counted in different years
 text: Three rows across 2025, 2026, and 2027, the year the adoption becomes final. Kara and Dean pay $5,000 in 2025 and $7,000 in 2026. For a U.S. child, the $5,000 counts in 2026 and the $7,000 in 2027. For a foreign child, all $12,000 counts in 2027.
-svg h=430
+svg w=1800 h=430
 <g><text class="ax" x="400" y="36">2025</text><text class="ax" x="850" y="36">2026</text><text class="ax" x="1300" y="36">2027: final</text></g>
 <g><text x="0" y="122">Paid</text><bar x="400" y="80" width="135" class="gray" /><text x="555" y="122">$5,000</text><bar x="850" y="80" width="189" class="gray" /><text x="1059" y="122">$7,000</text></g>
 <g><text x="0" y="252">U.S. child</text><bar x="850" y="210" width="135" class="green" /><text x="1005" y="252">$5,000</text><bar x="1300" y="210" width="189" class="green" /><text x="1509" y="252">$7,000</text></g>

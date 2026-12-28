@@ -53,9 +53,13 @@ type Node = {
 type VFile = { path?: string };
 
 /** How wide a drawing is, in pixels of a slide, whose labels are 36 of them
- *  tall. drawing.css has the same two numbers. */
-const WIDE = 1800;
-const PHONE = 820;
+ *  tall. The narrower it is, the larger its labels come out in the chapter's
+ *  column. drawing.css has the same two numbers. */
+const WIDE = 1680;
+const PHONE = 760;
+/** How wide an svg for a phone is drawn, when it does not say: it shrinks to
+ *  the room there is. */
+const PHONE_SVG = 820;
 /** The room between two parts that stand side by side. */
 const BETWEEN = 120;
 
@@ -212,9 +216,10 @@ export function drawingOf(source: string, id: string): DrawingParts {
         const [wide, narrow] = head.split(/\s+\|\s+phone:\s*/);
         const spec = phone ? (narrow ?? forPhone(wide)) : wide;
         const [kind, args] = /^(\w+)\s*(.*)$/.exec(spec)?.slice(1) ?? ["", ""];
-        if (phone && kind === "svg" && widthOf(args) > width) {
-          problems.push(`an svg ${widthOf(args)} wide is too small to read on a phone: give the phone a drawing of its own after a line [phone], at most ${PHONE} wide`);
+        if (phone && kind === "svg" && widthOf(args) > PHONE_SVG) {
+          problems.push(`an svg ${widthOf(args)} wide is too small to read on a phone: give the phone a drawing of its own after a line [phone], at most ${PHONE_SVG} wide`);
         }
+        const sized = phone && kind === "svg" && !widthOf(args) ? `${args} w=${PHONE_SVG}` : args;
         const block = BLOCKS[kind];
         if (!block) {
           problems.push(`there is no block "${kind}"`);
@@ -228,7 +233,7 @@ export function drawingOf(source: string, id: string): DrawingParts {
               // drawing's do.
               itemOf(page, phone ? line.replaceAll(" // ", " ") : line),
             );
-        return block(page, args, items, 0, own, raw);
+        return block(page, sized, items, 0, own, raw);
       });
       return `<div class="part" style="width:${own}px">${inside.join("")}</div>`;
     });

@@ -34,7 +34,7 @@ Suppose that Walter, a general partner, and Rachel, a limited partner, buy an ol
 # Only one of the two loans is shared
 text: Two loans on the left and two partners on the right. The $50,000 recourse roof loan goes only to Walter, the general partner. The $300,000 nonrecourse mortgage goes to both: 40%, or $120,000, to Walter, and 60%, or $180,000, to Rachel, the limited partner.
 slide: reg/12.5/loans/3
-svg h=700
+svg w=1800 h=700
 <g><picture name="builder" x="180" y="225" width="250" height="215" /><text x="180" y="277" text-anchor="middle" font-weight="500">Roof loan: $50,000</text><text class="ax" x="180" y="323" text-anchor="middle">Recourse</text></g>
 <g><picture name="bank" x="180" y="590" width="250" height="195" /><text x="180" y="642" text-anchor="middle" font-weight="500">Mortgage: $300,000</text><text class="ax" x="180" y="688" text-anchor="middle">Nonrecourse</text></g>
 <road y="110" from="380" to="980" />

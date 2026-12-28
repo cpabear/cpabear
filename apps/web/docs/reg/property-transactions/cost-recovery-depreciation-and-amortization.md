@@ -227,7 +227,7 @@ The mid-quarter convention replaces the half-year convention for **all** propert
 # Each asset starts in the middle of its quarter
 text: Two bars across the four quarters of a year. An asset placed in service in the first quarter is depreciated from the middle of February, for 10.5 months. One placed in service in the last quarter is depreciated from the middle of November, for 1.5 months.
 slide: reg/7.1/quarter
-svg h=475
+svg w=1800 h=475
 <g><text class="ax" x="672" y="36" text-anchor="middle">Jan to Mar</text><text class="ax" x="988" y="36" text-anchor="middle">Apr to Jun</text><text class="ax" x="1312" y="36" text-anchor="middle">Jul to Sep</text><text class="ax" x="1638" y="36" text-anchor="middle">Oct to Dec</text></g>
 <g><text x="0" y="126" font-weight="500">First-quarter asset</text></g>
 <bar x="510" y="86" width="143" class="hatch" /><bar x="671" y="86" width="1129" class="green" />

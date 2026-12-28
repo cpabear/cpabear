@@ -372,7 +372,7 @@ Suppose Kodiak Inc. sells \$20,000 of conforming goods to Grizzly Inc., and the 
 # The same fire under two contracts
 text: Two roads from Kodiak Inc. to Grizzly Inc., with a truck fire halfway. Under a shipment contract, the risk passed when the carrier got the goods, so Grizzly bears the $20,000 loss. Under a destination contract, the risk would have passed only on tender at the end of the road, so Kodiak bears it.
 slide: reg/3.9/road/2
-svg h=520
+svg w=1800 h=520
 <g><picture name="factory" x="150" y="350" width="270" height="235" /><text x="150" y="408" text-anchor="middle" font-weight="500">Kodiak Inc.</text></g>
 <g><picture name="warehouse" x="1640" y="350" width="270" height="235" /><text x="1640" y="408" text-anchor="middle" font-weight="500">Grizzly Inc.</text></g>
 <text x="350" y="60" font-weight="500">Shipment contract</text><text x="1450" y="60" text-anchor="end">Grizzly bears the loss</text>

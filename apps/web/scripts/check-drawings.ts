@@ -10,8 +10,9 @@
 // 1. Reads each fence as the build does (plugins/remark-drawings.ts), so it
 //    says what would fail the build, for every fence and not only the first.
 // 2. Lays the drawings out in a browser, in a chapter's column on a desktop
-//    and on a phone, and says which words lie over other words and what sticks
-//    out of the column. Only a look at the pictures shows the rest.
+//    and on a phone, and says which words lie over other words, which break in
+//    the middle, and what sticks out of the column. Only a look at the
+//    pictures shows the rest.
 //
 // The second part needs Playwright with Chromium, which the repository does
 // not install. Without it, the script writes a page to open by hand.
@@ -104,6 +105,7 @@ const look = (): string[] =>
     const at = `drawing ${section.dataset.n} (line ${section.dataset.line})`;
     const column = drawn.getBoundingClientRect();
     const words: { text: string; box: DOMRect }[] = [];
+    const said = new Set<string>();
     const walk = document.createTreeWalker(drawn, NodeFilter.SHOW_TEXT);
     while (walk.nextNode()) {
       const text = walk.currentNode.textContent?.trim();
@@ -111,8 +113,13 @@ const look = (): string[] =>
       const range = document.createRange();
       range.selectNodeContents(walk.currentNode);
       for (const box of range.getClientRects()) words.push({ text, box });
+      for (const word of (walk.currentNode.textContent ?? "").matchAll(/[^\s-]{2,}/g)) {
+        range.setStart(walk.currentNode, word.index);
+        range.setEnd(walk.currentNode, word.index + word[0].length);
+        const lines = new Set([...range.getClientRects()].map((box) => Math.round(box.top)));
+        if (lines.size > 1) said.add(`${at}: "${word[0]}" breaks in the middle`);
+      }
     }
-    const said = new Set<string>();
     words.forEach((a, i) => {
       for (const b of words.slice(i + 1)) {
         const x = Math.min(a.box.right, b.box.right) - Math.max(a.box.left, b.box.left);
@@ -136,14 +143,14 @@ async function main(): Promise<void> {
   try {
     ({ chromium } = createRequire("/")("playwright"));
   } catch {
-    for (const { name, drawn } of pages) writeFileSync(path.join(out, `${name}.html`), pageOf(drawn, "light", 1, 752));
+    for (const { name, drawn } of pages) writeFileSync(path.join(out, `${name}.html`), pageOf(drawn, "light", 1, 868));
     console.log(`Playwright is not here, so open the pages in ${out} yourself.`);
     return;
   }
   const browser = await chromium.launch();
   const jobs = pages.flatMap(({ name, drawn }) =>
     (["light", ...(dark ? ["dark"] : [])] as const).flatMap((theme) =>
-      ([["wide", 752, Math.min(2, drawn.length)], ["phone", 358, Math.min(5, drawn.length)]] as const).map(
+      ([["wide", 868, Math.min(2, drawn.length)], ["phone", 358, Math.min(5, drawn.length)]] as const).map(
         ([kind, width, columns]) => ({ name, drawn, theme, kind, width, columns }),
       ),
     ),

@@ -259,7 +259,7 @@ Discipline usually begins with a **complaint** from a client, another CPA, a gov
 # From a complaint to the board's decision
 text: The five steps of board discipline in order: a complaint, an investigation, notice to the licensee, the chance for a hearing, and the board's decision, which a court can review.
 slide: reg/1.4/trouble/3
-svg h=440
+svg w=1800 h=440
 <trail y="268" stops="s1 150, s2 520, s3 890, s4 1260, s5 1630" />
 <g><picture name="letter" x="150" y="220" width="210" height="190" /><text x="150" y="350" text-anchor="middle">Complaint</text></g>
 <g><picture name="magnifier" x="520" y="220" width="210" height="190" /><text x="520" y="350" text-anchor="middle">Investigation</text></g>

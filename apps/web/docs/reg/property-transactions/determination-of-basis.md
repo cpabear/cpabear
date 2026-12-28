@@ -678,7 +678,7 @@ chart h=520 x=45..60 y=0..6000:2000 $ xt="45 $45, 50 $50, 55 $55 thousand" right
 - line green 45,5000 50,5000
 - line green 50,5000 55,0
 - line gray 55,0 60,0
-- dot green 52,3000 at=53,3500 ;; $3,000 at $52,000
+- dot green 52,3000 at=52.2,3700 ;; $3,000 at $52,000
 small What may be deducted right away, by the category's total costs
 ```
 

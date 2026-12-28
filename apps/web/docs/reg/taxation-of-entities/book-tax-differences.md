@@ -236,7 +236,7 @@ chart h=560 x=0..10 y=0..150000:50000 $ xt="0 Start, 1 2026, 4 2029, 7 2032, 10 
 [phone]
 chart h=560 x=0..10 y=0..150000:50000 $ xt="1 2026, 4 2029, 7 2032, 10 2035" right=30
 - line dark 0,0 1,100000 10,100000 at=4,133000 to=5 ;; On the return
-- line green 0,0 10,100000 at=6.6,20000 to=5 ;; On the books
+- line green 0,0 10,100000 at=6,16000 to=6.6 ;; On the books
 - span 1,14000 1,96000 dx=0 anchor=start ;; $90,000
 small Depreciation deducted so far
 ```
