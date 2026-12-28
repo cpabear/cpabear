@@ -38,17 +38,17 @@ columns h=430 $
 cap Current portion of long-term debt, in millions
 small From its Form 10-Q for the quarter ended November 26, 2022
 --- @dt
-# Watch __@ti4 the dates__
+# Look at __@ti4 the dates__
 logo bed-bath-beyond
 timeline 0..12 pad=80 w=380
 - @d1 1 __@d1b November 26, 2022__ ;; Its balance sheet date
 - @d2 6.5 __@d2b January 13, 2023__ ;; Around then, it broke the terms
 - @d3 11 __@d3b After January 25__ ;; Its statements came out
-text @d4 The statements came out last, so they __@d4b could show it__
+text @d4 The rule in this video: a promise that is broken // __@d4b* on the balance sheet date__
 small From its Form 10-Q for the quarter ended November 26, 2022, Note 2
 ```
 
-A debt covenant is a promise that a borrower makes [ti1] to its lender. [h1] It can be to keep its debt low, or to keep enough income. [h2] If the borrower breaks it, the lender may be able to ask for [h2b] all of the money back, even if it never missed a payment. [bb] [b1] Bed Bath and Beyond sold things for the home. [b2] In January 2023, it [ti2] [b2b] broke the terms of its loans, [b3] and the lenders asked for [b3b] everything at once. [bs] Look at what that did to its balance sheet. [s1] In February 2022, the current part of its long-term debt was [s1b] zero. [s2] In November of that year, [s2b] $909 million of its debt [ti3] was current. [dt] But [ti4] look at the dates. [d1] That balance sheet is for [d1b] November 26. [d2] The company broke the terms around [d2b] January 13, about seven weeks later. [d3] The statements came out [d3b] after that, [d4] so [d4b] they could show it. [title] In this video, we'll see [promises cert] what lenders ask for, and check four promises. We'll work out [ebit words] the numbers, the way that the loan agreement defines them. And we'll see [whole waive grace] what a broken promise does to a balance sheet, and what can save it.
+A debt covenant is a promise that a borrower makes [ti1] to its lender. [h1] It can be to keep its debt low, or to keep enough income. [h2] If the borrower breaks it, the lender may be able to ask for [h2b] all of the money back, even if it never missed a payment. [bb] [b1] Bed Bath and Beyond sold things for the home. [b2] In January 2023, it [ti2] [b2b] broke the terms of its loans, [b3] and the lenders asked for [b3b] everything at once. [bs] Look at what that did to its balance sheet. [s1] In February 2022, the current part of its long-term debt was [s1b] zero. [s2] In November of that year, [s2b] $909 million of its debt [ti3] was current. [dt] But [ti4] look at the dates. [d1] That balance sheet is for [d1b] November 26. [d2] The company broke the terms around [d2b] January 13, about seven weeks later. [d3] Its statements came out [d3b] after that, and they showed the loans as current. [d4] The rule in this video is simpler. It's about a promise that's already broken [d4b] on the balance sheet date. [title] In this video, we'll see [promises cert] what lenders ask for, and check four promises. We'll work out [ebit words] the numbers, the way that the loan agreement defines them. And we'll see [whole waive grace] what a broken promise does to a balance sheet, and what can save it.
 
 ## What lenders ask for (promises)
 
@@ -88,22 +88,22 @@ Bear Co. [ti1] makes skis. [p1] It borrows [p1b] $1,200,000 from a bank, [p2] an
 # Bear Co. reports to the bank __@ti1 once a year__
 [left 58]
 doc Promises to the bank ;; Bear Co., December 31, Year 1
-- @a1 Current ratio | At least 1.5
-- @a2 Debt to equity | At most 2.0
-- @a3 Times interest earned | At least 3.0
-- @a4 Dividends | At most $50,000
+- @a1 __@a1+0.4 Current ratio__ | At least 1.5
+- @a2 __@a2+0.4 Debt to equity__ | At most 2.0
+- @a3 __@a3+0.4 Times interest earned__ | At least 3.0
+- @a4 __@a4+0.4 Dividends__ | At most $50,000
 [right]
 image checklist 1:1 w=420
 --- @num
 # Start with __@ti2 the statements__
 statement Bear Co. ;; Year 1 |
-- @n1 Current assets | $900,000
-- @n2 Current liabilities | $500,000
-- @n3 Total liabilities | $1,800,000
-- @n4 Equity | $1,000,000
-- @n5 Income before interest and taxes | $300,000
-- @n6 Interest expense | $120,000
-- @n7 Dividends | $40,000
+- @n1 __@n1+0.3 Current assets__ | $900,000
+- @n2 __@n2+0.3 Current liabilities__ | $500,000
+- @n3 __@n3+0.3 Total liabilities__ | $1,800,000
+- @n4 __@n4+0.3 Equity__ | $1,000,000
+- @n5 __@n5+0.3 Income before interest and taxes__ | $300,000
+- @n6 __@n6+0.3 Interest expense__ | $120,000
+- @n7 __@n7+0.3 Dividends__ | $40,000
 --- @res
 # Three of the promises __@ti4 are kept__
 table | The promise | Bear Co. | Kept?
@@ -239,7 +239,7 @@ list numbers
 timeline pad=110 0..18 w=250
 - @t0 0 __@t0b December 31__ ;; Year 1 ends
 - @t1 3 March 31 ;; Statements out
-- @t2 12 __@t2b* One year later__
+- @t2 12 __@t2b* December 31__ ;; One year later
 - @x1 span gray 1..10 To October 31, Year 2
 - @x2 span row=2 green 1..18 To June 30, Year 3
 table The waiver | After the balance sheet date | The loan
@@ -264,6 +264,7 @@ list plain
 - @i1 Its promise: an auditor's report // __@i1b with no doubt that it can go on__
 - @i2 In March 2025, __@i2b there was doubt__
 - @i3 The lenders' waiver: // only __@i3b until May 6__
+small From iRobot's Form 10-Q for the first quarter of 2025
 --- @ib
 # So the whole loan __@ti4* became current__
 logo irobot
@@ -300,13 +301,13 @@ buckets h=210
 --- @map
 # So is the loan __@ti3 current__?
 fork
-- @f1 Did it break a promise that lets the bank __@f1b call the loan__? | @f1n No > __@f1c Noncurrent__
+- @f1 At year-end, can the bank __@f1b call the loan__? | @f1n No > __@f1c Noncurrent__
 - @f2 Is there __@f2b a waiver__, in time and long enough? | @f2n Yes > __@f2c Noncurrent__
 - @f3 Is there a grace period, and __@f3b a probable fix__? | @f3n Yes > __@f3c Noncurrent__
 - @f4 (end) All of it is current
 ```
 
-The second way is in the agreement itself. [ti1] It may give the borrower some time to fix the problem. [g1] That's called [g1b] a grace period. [g2] Say that Bear can fix this by paying $200,000 of the loan in 90 days, [g3] and the bank can't call it [g3b] until they're over. [g4] That helps only if it's [g4b] probable that Bear will do it in time. [pr] So [ti2] will it? [q1] Say that Bear has signed a deal to sell some land, [q1b] and the cash will cover the $200,000. Then it's probable, [q1c] and the loan stays [q1d] noncurrent. [q2] But if it only hopes for a snowy winter, [q2b] there's no plan, [q2c] and the loan is [q2d] current. [map] Now we can put [ti3] the whole decision together. [f1] Did the borrower break a promise that lets the bank [f1b] call the loan? [f1n] If not, [f1c] nothing changes. [f2] If so, did the bank [f2b] give up that right in time, for more than a year? [f2n] Then it's [f2c] noncurrent. [f3] Is there a grace period, and [f3b] is a fix probable? [f3n] That's [f3c] noncurrent, too. [f4] If none of those is true, all of it is current.
+The second way is in the agreement itself. [ti1] It may give the borrower some time to fix the problem. [g1] That's called [g1b] a grace period. [g2] Say that Bear can fix this by paying $200,000 of the loan in 90 days, [g3] and the bank can't call it [g3b] until they're over. [g4] That helps only if it's [g4b] probable that Bear will do it in time. [pr] So [ti2] will it? [q1] Say that Bear has signed a deal to sell some land, [q1b] and the cash will cover the $200,000. Then it's probable, [q1c] and the loan stays [q1d] noncurrent. [q2] But if it only hopes for a snowy winter, [q2b] there's no plan, [q2c] and the loan is [q2d] current. [map] Now we can put [ti3] the whole decision together. [f1] On the balance sheet date, is there a broken promise that lets the bank [f1b] call the loan? [f1n] If not, [f1c] nothing changes. [f2] If so, did the bank [f2b] give up that right in time, for more than a year? [f2n] Then it's [f2c] noncurrent. [f3] Is there a grace period, and [f3b] is a fix probable? [f3n] That's [f3c] noncurrent, too. [f4] If there's no waiver, and no likely fix, all of it is current.
 
 ## The whole thing on one screen (recap)
 

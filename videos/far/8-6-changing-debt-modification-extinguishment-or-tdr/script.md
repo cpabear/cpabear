@@ -32,10 +32,10 @@ small Rounded, from Carvana's Form 10-K for 2023
 --- @is
 # Without the gain, there is __@ti3=yellow* no profit__
 logo carvana
-statement | 2023, in millions
-- @s2 Everything else (our math) | ((@s2b=black ($703)))
-- @s1 Gain on the debt | ((@s1b $878))
-- @s3 (total) Income before income taxes | ((@s3b $175))
+statement | 2023
+- @s2 Everything else (our math) | ((@s2b=black ($703 million)))
+- @s1 Gain on the debt | ((@s1b $878 million))
+- @s3 (total) Income before income taxes | ((@s3b $175 million))
 small From Carvana's Form 10-K for 2023
 ```
 
@@ -180,7 +180,7 @@ table | Modification | Extinguishment
 - @g2 Paid to others, such as lawyers | @g2a __@g2b* Expensed now__ | @g2c __@g2d Spread__, as the new debt's issue costs
 ```
 
-At 10% or more, it's a new loan. [x1] Polar takes [ti1] [x1b] the old loan off the books, [x2] and puts the new one on at [x2b] what it's worth today, its fair value. [x3] The difference is [x3b] a gain or a loss, and it goes in income now. [fv] So what's the new loan [ti2] worth? [f0] Say that today, a bank would charge Polar [f0b] 8% on a loan like this. [f1] So take the new payments, $60,000 a year [f2] and $1 million at the end, [f3] and discount them at 8%. That's [f3b] $933,757. [je] Here's the entry. [j1] Debit the old note for $1 million. [j2] Credit the new one for its fair value. [j3] The rest is [ti3] a gain, $66,243. [j4] The test gave us a different number, $126,795, and that's [j4b] not the gain. [two] Those are [ti4] two jobs, with two rates. [r1] The test uses [r1b] the old loan's own rate, [r1c] and it only tells you which kind of change it is. [r2] The new loan uses [r2b] the market's rate today, [r2c] and that's what sets the gain. [fee] A new deal often comes with [ti5] fees. [g1] What Polar pays the lender [g1a] is [g1b] spread as interest in a modification, [g1c] but it goes [g1d] in the gain or loss in an extinguishment. [g2] What it pays others, such as lawyers, is the other way around. [g2a] In a modification, it's [g2b] an expense now, [g2c] and in an extinguishment, it's [g2d] spread as issue costs of the new debt.
+At 10% or more, it's a new loan. [x1] Polar takes [ti1] [x1b] the old loan off the books, [x2] and puts the new one on at [x2b] what it's worth today, its fair value. [x3] The difference is [x3b] a gain or a loss, and it goes in income now. [fv] So what's the new loan [ti2] worth? [f0] Say that today, a bank would charge Polar [f0b] 8% on a loan like this. [f1] So take the new payments, $60,000 a year [f2] and $1 million at the end, [f3] and discount them at 8%. That's [f3b] $933,757. [je] Here's the entry. [j1] Debit the old note for $1 million. [j2] Credit the new one for its fair value. [j3] The rest is [ti3] a gain, $66,243. [j4] In the 10% test, the value fell by $126,795. That's [j4b] not the gain. [two] Those are [ti4] two jobs, with two rates. [r1] The test uses [r1b] the old loan's own rate, [r1c] and it only tells you which kind of change it is. [r2] The new loan uses [r2b] the market's rate today, [r2c] and that's what sets the gain. [fee] A new deal often comes with [ti5] fees. [g1] What Polar pays the lender [g1a] is [g1b] spread as interest in a modification, [g1c] but it goes [g1d] in the gain or loss in an extinguishment. [g2] What it pays others, such as lawyers, is the other way around. [g2a] In a modification, it's [g2b] an expense now, [g2c] and in an extinguishment, it's [g2d] spread as issue costs of the new debt.
 
 ## When the company can't pay (forgive)
 
@@ -201,7 +201,7 @@ table The new deal | Amount
 - (total) @b3 All the payments | ((@b3b $960,000))
 text @b4 There is __@b4b=yellow* no discounting__ here
 --- @gap
-# The part that is forgiven is __@ti3 a gain__
+# What it will never pay is __@ti3 a gain__
 stack max=1100000 On the books: $1,100,000
 - @c1 gray 960000 $960,000 ;; Still to pay
 - @c2 (hatch) 140000 __@c2b $140,000__ ;; Never to be paid
@@ -216,7 +216,7 @@ journal The day of the deal
 text @j5 So there is __@j5b=yellow* no interest expense__ later
 --- @aft
 # What if it still has to pay __@ti4 more than that__?
-table | First deal | Second deal
+table | Cut to $800,000 | Cut to __@e0b $950,000__
 - @e1 On the books | $1,100,000 | $1,100,000
 - @e2 All the payments | $960,000 | @e2a ((@e2b $1,140,000))
 - @e3 Gain | $140,000 | @e3a ((@e3b $0))
@@ -227,14 +227,14 @@ logo amc
 [left 38]
 image cinema 1:1 w=460
 [right]
-big @m1 __@m1b $1.8 billion__ of old notes
+big @m1 In 2020, __@m1b $1.8 billion__ of old notes
 list plain
 - @m2 For __@m2b $1.3 billion__ of new notes
 - @m3 The TDR "did not result // __@m3b=line in a gain recognition__"
 small Rounded, from AMC Entertainment's Form 10-K for 2021
 ```
 
-Now change the facts. Polar [ti1] can't pay. [a1] It missed a whole year of interest, [a2] so it owes [a2b] $1,100,000. [a3] The bank gives up a part of that, so it's [a3b] a {TDR|T D R}. Forget the 10% test. [un] A {TDR|T D R} has its own test, and it's simpler. [ti2] Add up every payment still to come. [b1] Polar will pay back [b1b] $800,000 in four years. [b2] At 5%, [b2b] the interest is [b2c] $160,000. [b3] In all, that's [b3b] $960,000. [b4] And there's [b4b] no discounting. [gap] It has $1,100,000 on the books, [c1] and it will only ever pay $960,000. [c2] So it'll never pay [c2b] the rest, [c3] and that's [ti3] a gain of $140,000. [ent] In the entry, [j1] the old note comes off, [j2] and so does the interest that it missed. [j3] The new note goes on at the whole $960,000, [j4] and the gain goes in income. [ti6] That note already has all of the interest in it, [j5] so there's [j5b] no interest expense later. [aft] But what if the bank only cuts the loan to $950,000? [e1] [e2] At 5%, [e2a] Polar's payments add up to [e2b] $1,140,000. [ti4] That's more than it has on the books, [e3] [e3a] so there's [e3b] no gain. [e4] [e4a] [e4b] The note stays at $1,100,000, [e4c] and [e4d] the extra $40,000 is interest over the four years. [amc] That's why a smaller loan doesn't always mean a gain. In 2020, the lenders of {AMC|A M C}, the movie theaters, [m1] gave up [m1b] $1.8 billion of old notes [m2] for [m2b] $1.3 billion of new ones. It was a {TDR|T D R}, [m3] and {AMC|A M C} says that it [m3b] didn't result in [ti5] a gain.
+Now change the facts. Polar [ti1] can't pay. [a1] It missed a whole year of interest, [a2] so it owes [a2b] $1,100,000. [a3] The bank gives up a part of that, so it's [a3b] a {TDR|T D R}. Forget the 10% test. [un] A {TDR|T D R} has its own test, and it's simpler. [ti2] Add up every payment still to come. [b1] Polar will pay back [b1b] $800,000 in four years. [b2] At 5%, [b2b] the interest is [b2c] $160,000. [b3] In all, that's [b3b] $960,000. [b4] And there's [b4b] no discounting. [gap] It has $1,100,000 on the books, [c1] and it will only ever pay $960,000. [c2] So it'll never pay [c2b] the rest, [c3] and that's [ti3] a gain of $140,000. [ent] In the entry, [j1] the old note comes off, [j2] and so does the interest that it missed. [j3] The new note goes on at the whole $960,000, [j4] and the gain goes in income. [ti6] That note already has all of the interest in it, [j5] so there's [j5b] no interest expense later. [aft] But what if the bank only cuts the loan to [e0b] $950,000? [e1] [e2] At 5%, [e2a] Polar's payments add up to [e2b] $1,140,000. [ti4] That's more than it has on the books, [e3] [e3a] so there's [e3b] no gain. [e4] [e4a] [e4b] The note stays at $1,100,000, [e4c] and [e4d] the extra $40,000 is interest over the four years. [amc] That's why a smaller loan doesn't always mean a gain. In 2020, the lenders of {AMC|A M C}, the movie theaters, [m1] gave up [m1b] $1.8 billion of old notes [m2] for [m2b] $1.3 billion of new ones. It was a {TDR|T D R}, [m3] and {AMC|A M C} says that it [m3b] didn't result in [ti5] a gain.
 
 ## Paying with land, or with stock (hand)
 
@@ -314,7 +314,7 @@ image locked-box 1:1 w=500
 list
 - (x@t1) @t1 __@t1b Set aside__ in a trust: // the debt stays on the books
 - (v@t2) @t2 __@t2b The lender is paid__
-- (v@t3) @t3 __@t3b The law releases__ the company
+- (v@t3) @t3 The company is __@t3b legally released__
 ```
 
 Last, a healthy company can just pay its debt off early. [ti1] It can buy its own bonds back. Say that Polar has $500,000 of bonds, [a1] and they're on the books at [a1b] $490,000, after the discount and the issue costs. [a2] It pays 102, so that's [a2b] $510,000. [a3] It paid more than what's on the books, so it has [a3b] a loss of $20,000, [a4] in income from [a4b] continuing operations. [mid] What if it does this in the middle of an interest period? [ti4] Update the books first. [o1] Record the interest and the discount [o1b] up to that day, [o2] and then compare. [o3] The holders get that interest, too, but it's [o3b] not part of the price. [pt] What if Polar [ti2] only buys back a part? [p1] Take 40% of the bonds. [p2] Then only 40% comes off, [p2a] or [p2b] $196,000. [p3] [p3a] At 99, it pays [p3b] $198,000. [p4] The loss is [p4b] $2,000. [tru] And here's a trap. [t1] A company can [t1b] set money aside in a trust that can only be used to pay the bonds. That feels like paying them off, but [ti3] it isn't. The bonds stay on the books, and so does the money. [t2] A debt is only gone when [t2b] the lender is paid, [t3] or [t3b] the company is legally released.

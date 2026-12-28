@@ -17,7 +17,7 @@ cards h=250
 - @h2 ![warrant-loose] __@h2+0.4 A warrant__ ;; A right to buy stock
 - @h3 ![bond-machine] __@h3+0.4 Conversion__ ;; The bond can become stock
 --- @gs
-# GameStop borrowed at __@ti2 no regular interest__
+# GameStop's notes pay __@ti2 no regular interest__
 logo gamestop
 [left 38]
 image game-shop 1:1 w=480
@@ -30,12 +30,12 @@ small GameStop's Form 10-K for fiscal 2025
 --- @bs
 # On its balance sheet, it is __@b4 all debt__
 logo gamestop
-statement | In billions
-- @b1 What it borrowed | $4.20
-- @b2 Less: issue costs not yet expensed | (0.04)
-- @b3 (total) Long-term debt | ((@b3b $4.16))
+statement | January 31, 2026
+- @b1 What it borrowed | $4.20 billion
+- @b2 Less: issue costs not yet expensed | (0.04 billion)
+- @b3 (total) Long-term debt | ((@b3b $4.16 billion))
 text @b5 __@b5b* Nothing in equity__ for the right to convert
-small At January 31, 2026, from GameStop's Form 10-K for fiscal 2025
+small Rounded, from GameStop's Form 10-K for fiscal 2025
 ```
 
 A bond is a promise to pay interest, and to pay the money back. But some bonds come with [ti1] something extra, and this video is about where that goes in the books. [h1] It can be interest that's already built up when the bond is sold. [h2] It can be a warrant, which is a right to buy the company's stock. [h3] Or it can be the right to turn the bond itself into stock. [gs] That last one can be worth a lot. In 2025, GameStop, the chain of video game stores, [g1] borrowed [g1b] $4.2 billion by selling notes. [g2] And they pay [ti2] [g2b] no regular interest. So why did anyone buy them? [g4] Because they [g4b] can turn into GameStop's stock. [bs] Now look at its balance sheet. [b1] It borrowed $4.2 billion. [b2] Take off what it cost to sell the notes, [b3] and [b3b] $4.16 billion is [b4] all debt. [b5] [b5b] Nothing went to equity for the right to convert. [title] In this video, we'll see [dates back premium] what happens when a bond is sold between two interest dates. We'll split one price between [warrants fixed] a bond and a warrant. And we'll follow [convert sweeten] a bond as it turns into stock.
@@ -179,14 +179,14 @@ buckets h=210
 - @t2 ![warrant-ticket] 1,000 warrants alone
   - @t2a At $20 each: __@t2b $20,000__
 --- @sp
-# Split the price by __@ti2* fair value__
+# Split the price by __@ti2* relative fair value__
 table | Fair value | Share | Its part of the price
 - @t3 The bonds | $980,000 | @s1 __@s1+0.3 98%__ | @g1 ((@g1b $1,019,200))
 - @t3+0.3 The warrants | 20,000 | @s2 __@s2+0.3 2%__ | @g2 ((@g2b 20,800))
 - (total) @t3+0.6 Together | $1,000,000 | | @g3 $1,040,000
 --- @je
 # The warrants go to __@ti3* equity__
-journal March 1, Year 1
+journal January 1, Year 1
 - @j1 Dr Cash | 1,040,000
 - @j2 Cr __@j2+0.2 Bonds payable__ | 1,000,000
 - @j3 Cr __@j3+0.2 Premium on bonds payable__ | 19,200
@@ -195,10 +195,10 @@ text @mis Do not give the warrants __@mis2=yellow* just their own $20,000__
 --- @bk
 # __@ti6* The same rule__ at work
 logo bank-of-america | @bk berkshire-hathaway
-stack max=5 Berkshire Hathaway paid $5.0 billion, in 2011
+stack max=5 Berkshire Hathaway paid __@bk0 $5 billion__, in 2011
 - @bk1 gray 2.918 __@bk1b $2.9 billion__ ;; Preferred stock
 - @bk2 green 2.082 __@bk2b $2.1 billion__ ;; Warrants
-text @bk3 The warrants' part went to common stock // and __@bk3b* additional paid-in capital__
+text @bk3 The warrants' part is in the column for // common stock and __@bk3b* additional paid-in capital__
 small Rounded, from Bank of America's Form 10-K for 2011
 --- @var
 # Sold above face, and __@ti4 still a discount__
@@ -210,7 +210,7 @@ table | At 104 | At 101
 - (total) @v4 Compared with $1,000,000 of face | $19,200 premium | @v4b __@v4c* $30,400 discount__
 ```
 
-The second kind of extra is a warrant. [r1] It's [r1b] the right to buy the company's stock [r2] at [r2b] a fixed price, for a set time. If it's detachable, the holder [ti1] can take it off and sell it alone. [r3] So the company has really sold [r3b] two things: a bond, which is debt, and a warrant, which is usually equity. [tb] Say that each of Kodiak's bonds comes with a warrant, [t0] and they [t0b] sell at 104. That's [t0c] $1,040,000, with no accrued interest this time. Which part is for the bonds? [t1] [ti5] By themselves, [t1a] they'd sell at 98, or [t1b] $980,000. [t2] The warrants would sell for [t2a] $20 each, or [t2b] $20,000. [sp] [t3] Together, that's $1 million. [s1] So the bonds are 98% of the value, [s2] and the warrants are 2%. [g3] Take the price, $1,040,000, and split it by [ti2] fair value. [g1] The bonds get [g1b] $1,019,200, [g2] and the warrants get [g2b] $20,800. [je] In the entry, [j1] cash comes in, [j2] and bonds payable go on at face. [j3] The bonds got $19,200 more than that, so it's a premium. [j4] And the warrants go to additional paid-in capital, [ti3] in equity. [mis] A common mistake is to give the warrants [mis2] just their own $20,000. They share the whole price in proportion. [bk] In 2011, Berkshire Hathaway paid Bank of America $5 billion for two things at once. This wasn't a bond. It was preferred stock with warrants, but it's [ti6] the same rule. [bk1] The preferred stock got [bk1b] $2.9 billion, [bk2] and the warrants got [bk2b] $2.1 billion, [bk3] in [bk3b] paid-in capital. [var] Back to Kodiak, with new numbers. [v0b] It sells at 101. [v1b] The bonds alone would go for 96, [v2b] and each warrant for $40. [v3] [v3b] The bonds get 96% of the price, or [v3c] $969,600. [v4] [v4b] That's $30,400 under face. So Kodiak sold above face, and its bonds [ti4] [v4c] still start at a discount.
+The second kind of extra is a warrant. [r1] It's [r1b] the right to buy the company's stock [r2] at [r2b] a fixed price, for a set time. If it's detachable, the holder [ti1] can take it off and sell it alone. [r3] So the company has really sold [r3b] two things: a bond, which is debt, and a warrant, which is usually equity. [tb] Say that each of Kodiak's bonds comes with a warrant, [t0] and they [t0b] sell at 104. That's [t0c] $1,040,000. This time, it's January 1, so there's no accrued interest. Which part is for the bonds? [t1] [ti5] By themselves, [t1a] they'd sell at 98, or [t1b] $980,000. [t2] The warrants would sell for [t2a] $20 each, or [t2b] $20,000. [sp] [t3] Together, that's $1 million. [s1] So the bonds are 98% of the value, [s2] and the warrants are 2%. [g3] Take the price, $1,040,000, and split it the same way, by [ti2] relative fair value. [g1] The bonds get [g1b] $1,019,200, [g2] and the warrants get [g2b] $20,800. [je] In the entry, [j1] cash comes in, [j2] and bonds payable go on at face. [j3] The bonds got $19,200 more than that, so it's a premium. [j4] And the warrants go to additional paid-in capital, [ti3] in equity. [mis] A common mistake is to give the warrants [mis2] just their own $20,000. They share the whole price in proportion. [bk] In 2011, Berkshire Hathaway paid Bank of America [bk0] $5 billion for two things at once. This wasn't a bond. It was preferred stock with warrants, but it's [ti6] the same rule. [bk1] The preferred stock got [bk1b] $2.9 billion, [bk2] and the warrants got [bk2b] $2.1 billion, [bk3] in [bk3b] paid-in capital. [var] Back to Kodiak, with new numbers. [v0b] It sells at 101. [v1b] The bonds alone would go for 96, [v2b] and each warrant for $40. [v3] [v3b] The bonds get 96% of the price, or [v3c] $969,600. [v4] [v4b] That's $30,400 under face. So Kodiak sold above face, and its bonds [ti4] [v4c] still start at a discount.
 
 ## When the warrant can't come off (fixed)
 
@@ -296,10 +296,10 @@ list plain
 blocks 25 ;; 20 shares, as promised | 5 extra
 - @old dark 20
 - @new green 5
-eq @e1 1,000 bonds × 5 shares × $60 | @e2 = ((@e2+0.5 $300,000))
 list
 - (x@d3) @d1 __@d1+0.3 $55__, on the day of the offer
 - (v@d3) @d2 __@d2+0.3 $60__, __@d3+0.4* on the day they accepted__
+eq @e1 1,000 bonds × 5 shares × $60 | @e2 = ((@e2+0.5 $300,000))
 --- @en
 # Only __@ti3 the extra__ is expensed
 journal The holders accept
@@ -319,16 +319,16 @@ list plain
 - @q3 The expense: 800 × $50 = __@q3b* $40,000__
 - @q4 The offer has to give holders __@q4b* at least // what the bond promised__
 --- @dk
-# Dick's Sporting Goods __@ti5 paid holders to convert__
+# Dick's Sporting Goods __@ti5 gave holders extra__
 logo dicks-sporting-goods
 stack max=575 Its convertible notes: $575 million
 - @k1 green 515.9 __@k1b $516 million__ ;; Exchanged early, in fiscal 2022
 - @k2 gray 59.1 __@k2b $59 million__ ;; Left
-text @k3 The extra cost it __@k3b* $23 million__, in interest expense
+text @k3 The extra: __@k3b* $23 million__, in interest expense
 small Rounded, from Dick's Sporting Goods' Form 10-K for fiscal 2022
 ```
 
-Sometimes a company [ti1] can't wait. It wants its holders to convert now, so it makes them a better offer for a short time. [o1] That's called [o1b] an induced conversion. [o2] Kodiak's bonds promise [o2b] 20 shares each. [o3] It offers [o3b] 25. [bl] [old] The first 20 work just as before. [new] But the other five were never promised, so what they're worth is [ti2] an expense. At what price? [d1] The stock was at $55 when Kodiak made the offer, [d2] and at $60 when the holders accepted. [d3] Use the day they accept. [e1] So a thousand bonds, times five extra shares, times $60, [e2] is $300,000. [en] In the entry, [i1] the bonds [i3] and the discount come off, as before. [i2] The $300,000 is an expense. [i4] Common stock gets $25,000, for 25,000 shares, [i5] and additional paid-in capital gets the rest. [ti3] Only the extra goes through income, not all 25 shares. [cash] And the extra [ti4] can be cash. [q1] Say that Kodiak pays [q1b] $50 for each bond that converts now, [q2] and holders convert 800 of them. [q3] That's [q3b] $40,000 of expense. [q4] There's one condition. The offer has to give holders [q4b] at least what the bond promised. If it doesn't, it's accounted for as an extinguishment. [dk] Dick's Sporting Goods [ti5] paid its holders to do this. [k1] In fiscal 2022, they gave up [k1b] $516 million of its convertible notes early, [k2] and only [k2b] $59 million were left. [k3] The extra that they got was [k3b] $23 million, and it went in interest expense.
+Sometimes a company [ti1] can't wait. It wants its holders to convert now, so it makes them a better offer for a short time. [o1] That's called [o1b] an induced conversion. [o2] Kodiak's bonds promise [o2b] 20 shares each. [o3] It offers [o3b] 25. [bl] [old] The first 20 work just as before. [new] But the other five were never promised, so what they're worth is [ti2] an expense. At what price? [d1] The stock was at $55 when Kodiak made the offer, [d2] and at $60 when the holders accepted. [d3] Use the day they accept. [e1] So a thousand bonds, times five extra shares, times $60, [e2] is $300,000. [en] In the entry, [i1] the bonds [i3] and the discount come off, as before. [i2] The $300,000 is an expense. [i4] Common stock gets $25,000, for 25,000 shares, [i5] and additional paid-in capital gets the rest. [ti3] Only the extra goes through income, not all 25 shares. [cash] And the extra [ti4] can be cash. [q1] Say that Kodiak pays [q1b] $50 for each bond that converts now, [q2] and holders convert 800 of them. [q3] That's [q3b] $40,000 of expense. [q4] There's one condition. The offer has to give holders [q4b] at least what the bond promised. If it doesn't, it's accounted for as an extinguishment. [dk] Dick's Sporting Goods [ti5] gave its holders extra to do this early. [k1] In fiscal 2022, they gave up [k1b] $516 million of its convertible notes, [k2] and only [k2b] $59 million was left. [k3] The extra was worth [k3b] $23 million, and it went in interest expense.
 
 ## The whole thing on one screen (recap)
 
