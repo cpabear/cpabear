@@ -4,219 +4,322 @@ title: Governments 2: choosing the right fund
 subtitle: Three questions that find it
 bear: flag
 strip: Whose money is it? | Do customers pay? | What is it for?
+voice: Rob
+spoken: shine
 links: Governmental Accounting: the chapter, practice questions, and simulations
 ---
 
-## One tax bill, one check (hook)
+## One tax bill, two governments (hook)
 
 ```screen
-[left 46]
-doc Property tax bill ;; Year 1
-- @county Grizzly County | $1,200
-- @school School district | $1,800
-- @due (total) Total due | $3,000
+# Which fund __@ti1 does it go in__?
+[left 38]
+image four-envelopes 1:1 w=480
 [right]
-big @q Which fund gets the $3,000?
-list
-- @gen The general fund?
-- @part Only for $1,200 of it
+list plain
+- @h1 A fund is __@h1b a set of books__ // for one purpose
+- @h2 The exam describes __@h2b an activity__
+- @h3 You __@h3b* pick the fund__
+--- @bill
+# One tax bill, for __@ti2 two governments__
+[left 48]
+doc Property tax bill ;; Year 1
+- @b2 Bear City | $1,200
+- @b3 School district | ((@b5=yellow $1,800))
+- @b1 (total) Total due | $3,000
+[right]
+image public-school 1:1 w=360
+text @b4 A separate government that // only runs __@b4b* the public schools__
 ```
 
-Here's a property tax bill from Grizzly County. [county] $1,200 is for the county, [school] and $1,800 is for the school district. [due] The homeowner writes one check, for $3,000. [q] So which fund does the county put it in? [gen] The general fund? [part] That's right for $1,200 of it. The rest belongs in a completely different kind of fund. [title] There are eleven types of funds in all. In this video, you'll learn three questions that lead you to the right one.
+Every time a government does something, it has to choose [ti1] which fund it goes in. [h1] A fund is [h1b] a set of books for one purpose. [h2] The exam describes [h2b] an activity, like a bus line, or a gift, [h3] and you [h3b] pick the fund. And the fund decides the accounting. [bill] Take one tax bill. [b1] In Bear City, somebody who owns a house gets a property tax bill for $3,000, and pays all of it to the city. [b2] $1,200 is for the city. [b3] But $1,800 is for the school district. [b4] That's [ti2] a separate government, which only runs [b4b] the public schools. So the [b5] $1,800 isn't the city's money, and it needs a fund of its own. [title] In this video, you'll see [kinds] the eleven kinds of funds, and three questions that find the right one: [whose] whose money it is, [customers must] whether customers pay, [purpose gift] and what it's for. Then we'll try them on [streets] a new sidewalk, and on [real] San Francisco.
 
-## Money with strings attached (map)
+## Eleven kinds, in three groups (kinds)
 
 ```screen
-# Grizzly County's money comes with strings attached
-svg h=570
-<g data-at="start+0.4" data-fx="fade">
-<path class="gr" d="M22 282C300 240 540 324 860 290S1400 250 1658 292" fill="none" style="stroke:var(--track);stroke-width:44;stroke-linecap:round" />
-<path class="gr" d="M400 15C420 110 385 190 405 280M836 292C856 400 826 460 846 555M1212 15C1196 110 1232 190 1214 268" fill="none" style="stroke:var(--track);stroke-width:30;stroke-linecap:round" />
-<path class="gr" d="M22 282C300 240 540 324 860 290S1400 250 1658 292" fill="none" style="stroke:#ffffff;stroke-width:4;stroke-dasharray:22 20" />
-</g>
-<g data-at="police"><icon name="shield" x="195" y="4" size="84" /><text x="195" y="130" text-anchor="middle" font-weight="500">Police</text></g>
-<g data-at="court"><icon name="landmark" x="610" y="4" size="84" /><text x="610" y="130" text-anchor="middle" font-weight="500">New courthouse</text></g>
-<g data-at="school"><icon name="school" x="1030" y="4" size="84" /><text x="1030" y="130" text-anchor="middle" font-weight="500">School taxes</text></g>
-<g data-at="pension"><icon name="piggy-bank" x="1450" y="4" size="84" /><text x="1450" y="130" text-anchor="middle" font-weight="500">Retirement plan</text></g>
-<g data-at="roads"><icon name="traffic-cone" x="195" y="366" size="84" /><text x="195" y="492" text-anchor="middle" font-weight="500">Road repairs</text></g>
-<g data-at="motor"><icon name="car" x="610" y="366" size="84" /><text x="610" y="492" text-anchor="middle" font-weight="500">Motor pool</text></g>
-<g data-at="cemetery"><icon name="trees" x="1030" y="366" size="84" /><text x="1030" y="492" text-anchor="middle" font-weight="500">Cemetery</text></g>
-<g data-at="water"><icon name="droplets" x="1450" y="366" size="84" /><text x="1450" y="492" text-anchor="middle" font-weight="500">Water utility</text></g>
-text @fund A **fund** is a self-balancing set of accounts for one pool of money
+# Much of Bear City's money __@ti1 comes with a rule__
+svg h=500
+<path d="M60 352H1520" fill="none" stroke="var(--track)" stroke-width="30" stroke-linecap="round" />
+<g data-at="m1"><picture name="fire-station" x="190" y="370" width="310" height="300" /><text x="190" y="446" text-anchor="middle" hl="m1+0.4">Fire station</text></g>
+<g data-at="m2"><picture name="new-library" x="590" y="370" width="310" height="300" /><text x="590" y="446" text-anchor="middle" hl="m2+0.4">Library</text></g>
+<g data-at="m3"><picture name="water-company" x="990" y="370" width="310" height="300" /><text x="990" y="446" text-anchor="middle" hl="m3+0.4">Water company</text></g>
+<g data-at="m4"><picture name="paving" x="1390" y="370" width="310" height="300" /><text x="1390" y="446" text-anchor="middle" hl="m4+0.4">Roads</text></g>
+text @m5 A tax for roads __@m6* has to go to roads__
+--- @groups
+# There are eleven kinds, __@ti2 in three groups__
+cards h=230
+- @f1 ![retired] __@f1b Fiduciary__ ;; For others: four kinds
+- @p1 ![water-company] __@p1b Proprietary__ ;; For customers: two kinds
+- @g1 ![fire-station] __@g1b Governmental__ ;; General work: five kinds
+--- @ask
+# Three questions __@ti3 find the right one__
+fork
+- @q1 Is it others' money? | @q1b Yes > @q1b __@q1b+0.4 Fiduciary__
+- @q2 Do customers pay? | @q2b Yes > @q2b __@q2b+0.4 Proprietary__
+- @q3 (end) It is governmental: what is it for?
 ```
 
-Why does a county need so many funds? Because its money comes with strings attached. [police] Taxes pay for the police. [court] Bonds pay for a new courthouse. [school] The county collects taxes for the school district, [pension] and it looks after its employees' retirement plan. [roads] A state gas tax can be spent only on roads. [motor] The motor pool rents cars to the other departments. [cemetery] A gift takes care of the cemetery. [water] And the water utility sends a bill to every home. [fund] So each pool of money gets a set of books of its own, that has to balance by itself. That's a fund. It's how the county shows that the money went where it was supposed to go.
+Here's Bear City again. It has [m1] a fire station, [m2] a library, [m3] a water company, [m4] and roads. Why not keep all the money in one place? Because much of it [ti1] comes with a rule. [m5] If the law says that a tax is for roads, the city has to show that it [m6] went to roads. [groups] There are [ti2] eleven kinds of funds, in three groups. [f1] The first is [f1b] fiduciary funds, which hold money for others. There are four kinds. [p1] Next, [p1b] proprietary funds, for services that customers pay for. There are two. [g1] And [g1b] governmental funds are for a government's general work, like fighting fires. There are five. [ask] You don't have to try all eleven. [ti3] Three questions lead you there. [q1] First, whose money is it? [q1b] If it belongs to others, it's a fiduciary fund. [q2] If not, do customers pay for this? [q2b] Then it's proprietary. [q3] And if they don't, it's a governmental fund, and you ask what the money is for.
 
-## Eleven types, three groups (groups)
-
-```screen
-# Eleven types of funds, in three groups
-buckets
-- @fid Fiduciary ;; Held for others ;; @aid CIPPOE
-  - **C**ustodial
-  - **I**nvestment trust
-  - **P**rivate-purpose trust
-  - **P**ension and **O**ther **E**mployee benefit trust
-- @pro Proprietary ;; Paid for by customers ;; @aid SE
-  - Internal **S**ervice
-  - **E**nterprise
-- @gov Governmental ;; From taxes and grants ;; @aid GRaSPP
-  - **G**eneral
-  - Special **R**evenue
-  - Debt **S**ervice
-  - Capital **P**rojects
-  - **P**ermanent
-```
-
-The eleven types come in three groups. [fid] Fiduciary funds hold money for somebody else. [pro] Proprietary funds run like a business, and their customers pay. [gov] And governmental funds do the government's general work, mostly with taxes and grants. [aid] The bold letters spell the usual memory aids, if you like those. But the exam usually describes an activity, and asks you for its fund. So let's take the groups in this order, with one question for each.
-
-## Question 1: whose money is it? (whose)
+## Whose money is it? (whose)
 
 ```screen
 strip 1
-strip done 1 @fidu Someone else's: fiduciary
-# One check, two funds
-stack max=3000 The $3,000 check
-- @own gray 1200 $1,200 ;; General fund
-- @held green 1800 $1,800 ;; Custodial fund
-list
-- @never The $1,800 was never the county's money ;; So it is not the county's revenue
-- @gw Fiduciary funds stay out of the government-wide statements
---- @trustq
-# If there is a trust, ask who it is for
-table What it holds | In a trust? | Fund
-- @trustq Taxes for the school district | No | Custodial
-- @t1 Employees' pensions | Yes | Pension trust
-- @t2 Unclaimed property | Yes | Private-purpose trust
-- @t3 Other governments' investments | Yes | Investment trust
+# The $1,800 is __@ti1=yellow not Bear City's money__
+[left 38]
+image public-school 1:1 w=440
+[right]
+list plain
+- @w1 Bear City __@w1b collects it__, // and __@w1c passes it on__
+- @w2 It goes in __@w2b* a custodial fund__
+- @w3 It is not __@w3b=yellow the city's revenue__
+--- @four
+# Money for others is in __@ti2 one of four funds__
+buckets h=170
+- @c1 ![coin-swap] __@c1b A custodial fund__
+  - @c1c Money __@c1c+0.6 not in a trust__
+  - @c1d Like __@c1d+0.3* the school taxes__
+- @c2 ![retired] __@c2b A pension trust fund__
+  - @c2c City __@c2c+0.6 workers' pensions__
+  - @c2d Other __@c2d+0.3* benefits after they retire__
+--- @more
+# The other two __@ti4 are trusts, too__
+buckets h=170
+- @c3 ![region] __@c3b An investment trust fund__
+  - @c3c Other __@c3c+0.4 governments' money__
+  - @c3d Invested __@c3d+0.3* with the city's own__
+- @c4 ![locked-files] __@c4b A private-purpose trust fund__
+  - @c4c People or groups __@c4c+0.8 outside__
+  - @c4d Like __@c4d+0.3 unclaimed property__
+  - @c4e Held __@c4e+0.3* for its owner__
+--- @out
+# All four are __@ti3=yellow left out__ of the city's totals
+[left 38]
+image government 1:1 w=460
+[right]
+list plain
+- @c5 The government-wide statements // __@c5b=yellow leave them out__
+- @c6 Because the money is __@c6b* not the city's__
 ```
 
-Question one. Whose money is it? Go back to that check. [own] $1,200 is the county's own tax money, and it goes in the general fund. [held] But the other $1,800 belongs to the school district, which is a separate government. The county only holds it until it sends it on. [fidu] That makes it fiduciary, and the fund is a custodial fund. [never] Notice that the $1,800 isn't revenue for the county. [gw] And fiduciary funds are left out of the government-wide statements altogether, because the money belongs to somebody else. [trustq] A custodial fund is for money that isn't held in a trust. If there is a trust, ask who it's for. [t1] For employees' pensions, it's a pension trust fund. [t2] For the owners of unclaimed property, it's a private-purpose trust fund. [t3] And for other governments that share an investment pool, it's an investment trust fund.
+The first question is, whose money is it? The $1,800 on the tax bill [ti1] isn't Bear City's. [w1] The city just [w1b] collects it, and [w1c] passes it on. [w2] So it goes in [w2b] a custodial fund, [w3] and it isn't [w3b] the city's revenue. [four] When a government holds money for others, it uses [ti2] one of four funds. [c1] A [c1b] custodial fund is for [c1c] money that isn't in a trust, [c1d] like those school taxes. [c2] A [c2b] pension trust fund is for [c2c] the pensions of the city's workers, [c2d] and for other benefits after they retire. [more] The other two [ti4] are trusts, too. [c3] An [c3b] investment trust fund is for [c3c] other governments, when the city invests their money [c3d] together with its own. [c4] And a [c4b] private-purpose trust fund is for [c4c] people or groups outside the government. The usual example is [c4d] unclaimed property, like an old bank account that nobody has asked for. A state [c4e] holds it in trust for the owner. [out] Remember the government-wide statements, which show the city as a whole? [c5] They [c5b] leave out all four of these, [ti3] [c6] because the money is [c6b] not the city's.
 
-## Question 2: do customers pay for it? (customers)
+## Do customers pay for it? (customers)
 
 ```screen
 strip 2
-strip done 2 @prop Yes: proprietary
-# Who are the customers?
-cards
-- @water :droplets: Enterprise fund ;; Sells to the public ;; @util The water utility
-- @motor :car: Internal service fund ;; Sells to other departments ;; @pool The motor pool
---- @both
-# If there are both kinds, the main customer decides
-stack max=100 Printing office: internal service fund
-- @in green 70 70% ;; County departments
-- @in+0.8 gray 30 30% ;; Towns nearby
-stack @shift max=100 If the towns buy most of it: enterprise fund
-- @shift gray 40 40% ;; County departments
-- @shift+0.8 green 60 60% ;; Towns nearby
---- @must
-# When it must be an enterprise fund
-text Charging the public makes it a choice. Any one of these makes it a rule:
-list numbers
-- @c1 Its debt is secured only by its own net revenues
-- @c2 The law says its fees must recover its costs
-- @c3 Its pricing policy sets fees to recover its costs
-note @cap Costs include capital costs ;; @golf A golf course whose fees cover only operating costs has a choice.
+# Then ask __@ti1 who the customers are__
+buckets h=170
+- @e1 ![water-company] The water company
+  - @e2 It bills __@e2b every home__
+  - @e3 Customers: __@e3b the public__
+  - @e4 __@e4b* An enterprise fund__
+- @i1 ![motor-pool] The city garage
+  - @i2 It rents cars to __@i2b the police__
+  - @i3 Customers: __@i3b other departments__
+  - @i4 __@i4b* An internal service fund__
+--- @books
+# Both keep books __@ti3 like a business__
+table | Enterprise | Internal service
+- @v1 The basis | @v1b __@v1b+0.3 Accrual__ | @v1b Accrual
+- @v2 What it charges | @v2b A fee | @v2c Enough to __@v2c+0.6 cover its costs__
+- @v3 In the government-wide // statements, it is in | @v3b __@v3b+0.5* Business-type // activities__ | @v3c __@v3c+0.5=yellow* Governmental // activities__
+text @v4 The garage works mostly __@v4b* for the police__, and departments like it
+--- @mix
+# With both, look at __@ti2 who buys the most__
+[left 34]
+image print-shop 1:1 w=420
+[right]
+text @o1 Bear City's __@o1b printing office__
+blocks 10 ;; The city: 70% | Nearby towns: 30%
+- @o2 green 7
+- @o3 gray 3
+text @o4 It stays __@o4b* an internal service fund__
+text @o5 If the towns bought most: __@o5b=yellow enterprise__
 ```
 
-If the money is the county's own, go to question two. Do customers pay for it? If they do, [prop] you're looking at a proprietary fund, and all that's left is to ask who the customers are. [water] If they're the public, it's an enterprise fund. [util] The water utility is one. [motor] If they're the county's other departments, it's an internal service fund. [pool] That's the motor pool, which charges them just enough to recover its costs. [both] What if it's both? Say the county's printing office starts printing for the towns nearby. [in] As long as the county itself is the main customer, which the standards call the predominant participant, it's still an internal service fund. [shift] But if the towns come to buy most of the work, it's an enterprise fund, even if they only pay what it costs. [must] Here's another point the exam tests. When an activity charges the public, a government may use an enterprise fund. When does it have to? When any one of three things is true. [c1] The activity's debt is secured only by its own net revenues. [c2] The law says its fees have to recover its costs. [c3] Or its own pricing policy sets the fees to do that. [cap] And here, costs include capital costs. [golf] So a golf course with fees that cover only its operating costs can go either way.
+If the money is the government's own, ask the second question. Do customers pay for this? And if they do, [ti1] who are they? [e1] Bear City's water company [e2] sends a bill to [e2b] every home. [e3] Its customers are [e3b] the public, [e4] so it's in [e4b] an enterprise fund. [i1] The city also has a garage. [i2] It rents cars to [i2b] the police and the parks, for what the cars cost. [i3] So its customers are [i3b] other departments, [i4] and it's in [i4b] an internal service fund. [books] Both of them keep books [ti3] like a business. [v1] That means [v1b] accrual, with trucks as assets, and depreciation. [v2] An enterprise fund charges the public [v2b] a fee, [v2c] and an internal service fund charges enough to cover its costs. [v3] But in the government-wide statements, they usually go to different places. [v3b] The water company is in business-type activities, [v3c] and the garage is in governmental activities, [v4] because it works mostly [v4b] for the police, and for departments like it. [mix] Now, what if a service has both kinds of customers? [o1] Bear City's [o1b] printing office [o2] does 70% of its work for the city, [o3] and 30% for nearby towns. Look at [ti2] who buys the most. [o4] That's the city, so this stays [o4b] an internal service fund. [o5] If the towns bought most of it, it would go in [o5b] an enterprise fund.
 
-## Question 3: what is it for? (purpose)
+## When it must be an enterprise fund (must)
+
+```screen
+# A fee __@ti1=yellow does not settle it__
+[left 38]
+image water-company 1:1 w=440
+[right]
+list plain
+- @n1 The public pays: // it __@n1b may be__ an enterprise fund
+- @n2 One of three facts: // it __@n2b* must be__ one
+--- @facts
+# It must be one if __@n3 any of these is true__
+list numbers
+- @n4 A debt is paid __@n4b only from the fees__
+- @n5 The law says that fees __@n5b must cover all costs__
+- @n6 Its own prices are set __@n6b to cover all costs__
+small @n7 All costs: buildings and equipment, too
+--- @golf
+# San Francisco's golf courses __@ti2 charge players__
+[left 38]
+image golf-course 1:1 w=460
+[right]
+list plain
+- @g1 The city has __@g1b six public courses__
+- @g2 It does not use __@g2b=yellow an enterprise fund__
+- @g3 It uses __@g3b* a special revenue fund__
+- @g4 Look for __@g4b* the three facts__, not the fee
+small City and County of San Francisco, Annual Comprehensive Financial Report, year ended June 30, 2026
+```
+
+Be careful here. When the public pays a fee, that [ti1] doesn't settle it. [n1] A government [n1b] may use an enterprise fund for any service like that. [n2] But there are three facts that mean it [n2b] must use one. [facts] And [n3] any one of them is enough. [n4] First, the service has a debt that will be paid [n4b] only from its fees. [n5] Second, the law says that the fees have to [n5b] cover all of the costs. [n6] Or third, its own prices are set [n6b] to cover all of the costs. [n7] And all means the buildings and equipment, too. [golf] Here's a real one. [g1] San Francisco has [g1b] six public golf courses, [ti2] and people pay to play. [g2] But they aren't in [g2b] an enterprise fund. [g3] The city uses [g3b] a special revenue fund, which is a governmental fund. So on the exam, don't choose from the fee alone. [g4] Look for [g4b] one of those three facts.
+
+## What is the money for? (purpose)
 
 ```screen
 strip 3
-strip done 3 @govt General work: governmental
-# What may the money be spent on?
-table Purpose | In Grizzly County | Fund
-- @cap Building or buying capital assets | New courthouse | Capital projects
-- @debt Principal and interest on debt | Courthouse bonds | Debt service
-- @other One other purpose | Gas tax for roads | Special revenue
-- @gen Anything else | Police | General
+# What is the money for? __@ti1 Three answers__
+buckets h=170
+- @p1 ![excavator] To build or buy
+  - @p1b A __@p1b+0.4 building__, say
+  - @p2 __@p2+0.4* Capital projects fund__
+- @p3 ![city-bond] To pay back
+  - @p3b __@p3b+0.4 Long-term debt__
+  - @p4 __@p4+0.4* Debt service fund__
+- @p5 ![paving] For one purpose
+  - @p5b Set __@p5b+0.4 by law__, say
+  - @p6 __@p6+0.4* Special revenue fund__
+--- @general
+# Everything else is in __@ti4 the General Fund__
+[left 38]
+image government 1:1 w=460
+[right]
+list plain
+- @p7 Police, parks, city hall
+- @p8 Every government has __@p8b* exactly one__
+--- @station
+# A new fire station __@ti2 uses three funds__
+[left 36]
+image fire-station 1:1 w=440
+[right]
+table What happens | Fund
+- @s1 Bond money pays the builder | @s1b __@s1b+0.3 Capital projects__
+- @s2 The bonds are paid back | @s2b __@s2b+0.3 Debt service__
+- @s3 Firefighters are paid | @s3b __@s3b+0.3 General__
+--- @none
+# None of them shows __@ti5=yellow the building__
+table | In the three funds | Government-wide
+- @s4 The fire station | @s4b __@s4b+0.3=yellow No__ | @s6 __@s6+0.3 An asset__
+- @s5 The bonds | @s5b __@s5b+0.3=yellow No__ | @s7 __@s7+0.3 A liability__
+--- @road
+# A gas tax goes in __@ti3 a special revenue fund__
+[left 38]
+image paving 1:1 w=460
+[right]
+list plain
+- @r1 The state __@r1b shares its gas tax__
+- @r2 The law says: __@r2b only for roads__
+- @r3 So it is kept __@r3b* apart from the rest__
+```
+
+If customers don't pay for it, you're in the governmental funds, and the third question is, what's the money for? Look for [ti1] three answers first. [p1] Is it to build or buy [p1b] something big, like a building? [p2] That's a capital projects fund. [p3] Is it to pay back [p3b] long-term debt? [p4] A debt service fund. [p5] Is it for one other purpose, [p5b] set by law, or by the city council? [p6] A special revenue fund. [general] And everything else goes in [ti4] the General Fund. [p7] For Bear City, that's most of what it does, like the police, the parks, and city hall. [p8] Every government has [p8b] exactly one. [station] Now put those to work. One new fire station [ti2] uses three funds. [s1] Bear City sells bonds, and pays the builder. [s1b] That's in a capital projects fund. [s2] Then it pays back the bonds, a little each year, [s2b] in a debt service fund. [s3] And the firefighters are paid [s3b] from the General Fund. [none] But [ti5] none of them shows the building. [s4] You won't see [s4b] the fire station in any of those funds, [s5] [s5b] or the bonds. Only the government-wide statements have [s6] the asset, [s7] and the liability. [road] Now a tax for roads. [r1] The state [r1b] shares its gas tax with Bear City, [r2] and by law, it's [r2b] only for roads. [r3] So the city keeps it [r3b] apart from the rest, in [ti3] a special revenue fund.
+
+## A gift that has to be kept (gift)
+
+```screen
+# Bear City gets $500,000 __@ti1 for its library__
+[left 38]
+image library-gift 1:1 w=460
+[right]
+table What can the city spend? | Fund
+- @k1 Only __@k1b what the gift earns__ | @k2 __@k2+0.3* Permanent__
+- @k3 The gift __@k3b itself__ | @k4 __@k4+0.3* Special revenue__
+--- @trap
+# It is __@ti2=yellow not a private-purpose trust__
+buckets h=170
+- @t1 ![new-library] Permanent fund
+  - @t2 The money is __@t2b the city's own__
+  - @t3 For __@t3b its own library__
+- @t4 ![locked-files] Private-purpose trust
+  - @t5 The money is held __@t5b=yellow for others__
+  - @t6 Like __@t6b unclaimed property__
+text @t7 A gift to a government is __@t7b=yellow* never fiduciary__
+```
+
+One kind is left. Somebody gives Bear City $500,000, [ti1] for its library. [k1] The city has to keep the gift, and can spend only [k1b] what it earns, on new books. [k2] That's a permanent fund. The exam often uses a gift that takes care of a cemetery. [k3] And if the city could spend [k3b] the gift itself, [k4] it would be in a special revenue fund. [trap] Now, that gift can sound like a trust, but it's [ti2] not a private-purpose trust. [t1] In a permanent fund, [t2] the money is [t2b] the city's own, [t3] for [t3b] its own library. [t4] A private-purpose trust [t5] holds money [t5b] for others, [t6] like [t6b] that old bank account. [t7] And under today's rules, a gift to a government [t7b] is never in a fiduciary fund.
+
+## A new sidewalk on one street (streets)
+
+```screen
+strip off
+# The people on Elm Street __@ti1 pay for it__
+[left 38]
+image new-sidewalk 1:1 w=460
+[right]
+list plain
+- @e1 It helps __@e1b only that street__
+- @e2 So the city charges __@e2b those owners__
+- @e3 That is __@e3b* a special assessment__
+--- @when
+# The bonds pay first, __@ti3 then the owners__
+timeline 0..20 pad=0
+- @e4 span green 0..5 The city sells bonds
+- @e5 span gray 5..20 The owners pay a little each year
+- @e4 5 w=300 The sidewalk // is ready
+- @e6 20 w=300 The bonds // are paid
 --- @two
-# One courthouse, two funds
-timeline 0..10
-- @build span row=2 gray 0..3 Capital projects
-- @repay span row=1 green 0..10 Debt service
-- @two 0 Bonds issued
-- @build+1 3 Courthouse done
-- @repay+1.5 10 Bonds repaid
-text @asset Neither fund reports the building. The government-wide statements do.
---- @assess
-# When the neighbors pay for the sidewalk
-text @bld Building it is still a capital projects fund. But who owes the bonds?
-flow
-- @ob Is the county obligated? ;; In some manner, for the bonds | @no No > Custodial fund ;; It only passes the money on | Yes
-- @yes (end) Debt service fund
+# Would the city __@ti2 have to help__?
+table If the owners do not pay | Fund that pays the bonds | Government-wide
+- @d2 The city __@d2b must help__ | @d3 __@d3+0.3* Debt service__ | @d4 __@d4+0.3 A liability__
+- @d5 The city __@d5b=yellow has no duty__ | @d6 __@d6+0.3* Custodial__ | @d7 __@d7+0.3 Only in the notes__
+text @d1 The building work: __@d1b capital projects__, as usual
 ```
 
-If neither of those fits, [govt] it's a governmental fund, and question three is what the money may be spent on. [cap] Money set aside to build or buy capital assets, like the courthouse? Capital projects fund. [debt] Principal and interest on general long-term debt? Debt service fund. [other] A specific revenue that's restricted or committed to some other purpose, like the gas tax for roads? Special revenue fund. [gen] And if nothing calls for a separate fund, it's the general fund. That's the default, and every government has exactly one. [two] Watch out for the courthouse, though, because there are two answers. [build] The bond money that builds it goes in a capital projects fund. [repay] The money set aside to pay the bondholders goes in a debt service fund. So read whether the question is about building it, or paying for the bonds. [asset] And neither fund reports the building itself. That's only in the government-wide statements. [assess] Now one twist. Some projects help a single neighborhood, like a new sidewalk, so the owners there repay the bonds, through special assessments on their property. [bld] Building the sidewalk still goes in a capital projects fund. For the bonds, [ob] ask whether the county is obligated in some manner. Does it have to step in if the owners don't pay? [no] If it's not obligated at all, it's only passing money along to the bondholders, so it's a custodial fund. [yes] If it is, it's a debt service fund.
+Now let's use the three questions on something harder. Elm Street gets a new sidewalk. [e1] It helps [e1b] only the people on that street, [e2] so [ti1] the city charges [e2b] the owners there. [e3] That's called [e3b] a special assessment. [when] [e4] The city sells bonds, which pay the builder now. [ti3] [e5] Then the owners pay a little each year, [e6] until the bonds are paid. [two] [d1] The building work is usually in [d1b] a capital projects fund. But which fund pays back the bonds? Ask this. If the owners didn't pay, would the city [ti2] have to help? [d2] In most cases, [d2b] it would, in some way. [d3] So it's a debt service fund, [d4] and the bonds are a liability in the government-wide statements. [d5] But if the city has [d5b] no duty at all, it's just passing money along. That's question one again. [d6] So it's a custodial fund, [d7] and the bonds are only in the notes.
 
-## The gift, and the trap (gift)
+## Now try San Francisco (real)
 
 ```screen
-# A gift to the county is the county's own money
-[left 46]
-doc Gift agreement ;; To Grizzly County
-- @gift Investments | $500,000
-- @keep (hl@keep) Principal | Keep intact
-- @earn Earnings | Cemetery upkeep
-small @old A gift for scholarships works the same way
+# Name the fund __@ti1 before I do__
+[left 34]
+image plane 1:1 w=420
 [right]
-table What may be spent | Fund
-- @perm Only the earnings | Permanent
-- @spend The gift itself | Special revenue
-note @trap Not a private-purpose trust ;; @never A gift to a government is never fiduciary.
-```
-
-That leaves the cemetery, and it's an easy one to get wrong. [gift] Someone gives the county $500,000 of investments. [keep] The principal has to stay intact. [earn] Only the earnings can be spent, on looking after the cemetery. [perm] When only the earnings may be spent, on one of the government's own programs, it's a permanent fund. [spend] If the county could spend the gift itself on the cemetery, it'd be a special revenue fund. [trap] Now, it sounds like a trust, so a private-purpose trust fund looks tempting. But go back to question one. The county received a gift, so it's the county's own money. [never] Under GASB 84, a gift like this is never fiduciary. [old] Older books use a scholarship gift as their example of a private-purpose trust. Don't follow them. It gets the same two answers you see here.
-
-## The whole county on one screen (recap)
-
-```screen
-# Name each fund before it appears
-svg h=570
-<g data-at="start+0.4" data-fx="fade">
-<path class="gr" d="M22 282C300 240 540 324 860 290S1400 250 1658 292" fill="none" style="stroke:var(--track);stroke-width:44;stroke-linecap:round" />
-<path class="gr" d="M400 15C420 110 385 190 405 280M836 292C856 400 826 460 846 555M1212 15C1196 110 1232 190 1214 268" fill="none" style="stroke:var(--track);stroke-width:30;stroke-linecap:round" />
-<path class="gr" d="M22 282C300 240 540 324 860 290S1400 250 1658 292" fill="none" style="stroke:#ffffff;stroke-width:4;stroke-dasharray:22 20" />
-</g>
-<g><icon name="shield" x="195" y="4" size="84" /><text class="ax" x="195" y="130" text-anchor="middle">Police</text><g data-at="police" data-hide="1"><text x="195" y="174" text-anchor="middle" font-weight="500">General</text></g></g>
-<g><icon name="landmark" x="610" y="4" size="84" /><text class="ax" x="610" y="130" text-anchor="middle">New courthouse</text><g data-at="court" data-hide="1"><text x="610" y="174" text-anchor="middle" font-weight="500">Capital projects,</text><text x="610" y="218" text-anchor="middle" font-weight="500">then debt service</text></g></g>
-<g><icon name="school" x="1030" y="4" size="84" /><text class="ax" x="1030" y="130" text-anchor="middle">School taxes</text><g data-at="school" data-hide="1"><text x="1030" y="174" text-anchor="middle" font-weight="500">Custodial</text></g></g>
-<g><icon name="piggy-bank" x="1450" y="4" size="84" /><text class="ax" x="1450" y="130" text-anchor="middle">Retirement plan</text><g data-at="pension" data-hide="1"><text x="1450" y="174" text-anchor="middle" font-weight="500">Pension trust</text></g></g>
-<g><icon name="traffic-cone" x="195" y="366" size="84" /><text class="ax" x="195" y="492" text-anchor="middle">Road repairs</text><g data-at="roads" data-hide="1"><text x="195" y="536" text-anchor="middle" font-weight="500">Special revenue</text></g></g>
-<g><icon name="car" x="610" y="366" size="84" /><text class="ax" x="610" y="492" text-anchor="middle">Motor pool</text><g data-at="motor" data-hide="1"><text x="610" y="536" text-anchor="middle" font-weight="500">Internal service</text></g></g>
-<g><icon name="trees" x="1030" y="366" size="84" /><text class="ax" x="1030" y="492" text-anchor="middle">Cemetery</text><g data-at="cemetery" data-hide="1"><text x="1030" y="536" text-anchor="middle" font-weight="500">Permanent</text></g></g>
-<g><icon name="droplets" x="1450" y="366" size="84" /><text class="ax" x="1450" y="492" text-anchor="middle">Water utility</text><g data-at="water" data-hide="1"><text x="1450" y="536" text-anchor="middle" font-weight="500">Enterprise</text></g></g>
-```
-
-Here's the county again. Try to name each fund before I do. Whose money is it? [school] The school taxes: custodial. [pension] The retirement plan: pension trust. Do customers pay for it? [water] The water utility: enterprise. [motor] The motor pool: internal service. And what is it for? [court] The courthouse: capital projects while they build it, and debt service for the bonds. [roads] The gas tax for roads: special revenue. [cemetery] The cemetery gift: permanent. [police] And the police: general.
-
-## Your turn (question)
-
-Now you try one from the book. Somebody gives Bear City $1,500,000 of investments, and there's an agreement that says how the city can use them. Which fund does the gift go in? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Bear City: a permanent fund
-[left 50]
-table Question | Answer
-- @w Whose money is it? | The city's own
-- @c Do customers pay? | No
-- @s What is it for? | Library books
-- @p May the gift itself be spent? | No, only the earnings
+table What San Francisco has | Fund
+- @a1 Its airport | @a1b __@a1b+0.3 Enterprise__
+- @a2 A shop that repairs // the city's own cars | @a2b __@a2b+0.3 Internal service__
+--- @more
+# These have no customers, __@ti2 so what are they for?__
+[left 34]
+image paving 1:1 w=420
 [right]
-answers
-- @ok Permanent fund ;; Only the earnings may be spent
-- @x1 Private-purpose trust fund ;; The money is not held for others
-- @x2 Special revenue fund ;; Only if the gift could be spent
-- @x3 General fund ;; Only if no other fund is called for
+table What San Francisco has | Fund
+- @a3 A gas tax, for streets | @a3b __@a3b+0.3 Special revenue__
+- @a4 Gifts it can't spend, // only what they earn | @a4b __@a4b+0.3 Permanent__
+--- @last
+# And this money __@ti3 is for others__
+[left 34]
+image retired 1:1 w=420
+[right]
+table What San Francisco has | Fund
+- @a5 $41.2 billion, for // its workers' pensions | @a5b __@a5b+0.3 Pension trust__
+small City and County of San Francisco, Annual Comprehensive Financial Report, year ended June 30, 2026
 ```
 
-Take the questions in order. [w] Whose money is it? The city received a gift, so it's the city's own. [x1] That rules out the private-purpose trust fund. [c] Do customers pay for it? No. [s] So what is it for? Books for the city's library. [p] And the city can't spend the principal, only the earnings. [ok] That's a permanent fund. [x2] A special revenue fund would be right if the city could spend the gift itself on books. [x3] And the general fund is only for money that doesn't have to be in another fund. This gift does.
+Here are some things that San Francisco really has. Try to name the fund [ti1] before I do. [a1] First, its airport, where customers pay. [a1b] That's an enterprise fund. [a2] A shop that repairs the city's own cars, and bills the departments? [a2b] Internal service. [more] The next two have no customers, [ti2] so ask what they're for. [a3] A gas tax, for streets? [a3b] Special revenue. [a4] Gifts that people left to the city, where only the earnings can be spent? [a4b] A permanent fund. [last] And last, [a5] $41.2 billion that can only be used for its workers' pensions? [a5b] That's a pension trust fund. The money [ti3] is held for others.
+
+## The three questions (recap)
+
+```screen
+# Three questions __@ti1 find the fund__
+recap
+- @r1 :users: Held for others? | @r1b __@r1b+0.3 Fiduciary__
+- @r2 :droplets: Do customers pay? | @r2b __@r2b+0.3 Enterprise__, or internal service
+- @r4 :building-2: To build, or pay back debt? | @r4b __@r4b+0.3 Capital projects__, or debt service
+- @r5 :fuel: One set purpose? | @r5b __@r5b+0.3 Special revenue__
+- @r6 :gift: A gift that has to be kept? | @r6b __@r6b+0.3 Permanent__
+- @r7 :landmark: Everything else | @r7b __@r7b+0.3 The General Fund__
+```
+
+So here's how [ti1] three questions find the fund. First, whose money is it? [r1] If it's held for others, [r1b] it's a fiduciary fund. Second, do customers pay? [r2] If the public pays, [r2b] it's usually an enterprise fund, and if other departments pay, it's internal service. Third, what's it for? [r4] To build something, or pay back debt, [r4b] it's capital projects, or debt service. [r5] For one set purpose, [r5b] special revenue. [r6] A gift that has to be kept [r6b] is in a permanent fund. [r7] And all the rest is in [r7b] the General Fund.
 
 ## Where to go next (outro)
 
-That's how you find the right fund. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation with a whole county to sort into funds. [next] In the next video, we'll leave governments behind, and look at what public companies have to file with the SEC. [date] See you there.
+If you get stuck on a question like this, start with whose money it is. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] Next, we'll leave governments, and see what a public company has to tell its investors, and how fast. [date] See you there.

@@ -1,7 +1,7 @@
 ---
 number: 11.5
 title: Four lease liabilities, // worked
-subtitle: The same three questions, and one catch in each
+subtitle: The same three questions, and a catch in each
 bear: chart
 voice: Rob
 spoken: shine
@@ -89,7 +89,7 @@ columns h=390 $
 - (legend) green The lease liability on day one
 - @d2 Split | 77965
 - @d3 Combined | ((@d3+0.6 103953))
-text @d4 One choice __@d5* for a whole class of assets__
+text @d4 The practical expedient: one choice __@d5* for a whole class__
 --- @e0
 # Two wrong answers __@e1=yellow to watch for__
 table If you got | You used | The mistake
@@ -97,7 +97,7 @@ table If you got | You used | The mistake
 - @e3 $72,767 | $30,000 - __@e3a=yellow $9,000__ | __@e3b=yellow* The discount belongs to both__
 ```
 
-Start with the forklifts. [a2] Bear pays [a2b] $30,000 at the end of each year, [a3] for [a3b] four years, [a4] and the rate is [a4b] 6%. The catch is in the payment. It covers [a1] two things: the forklifts, and a mechanic who keeps them running. [b0] Only the forklifts are [b1] a lease. The repairs are a service. So split the payment by what each would cost alone. [b2] The forklifts would cost $27,000 a year, [b3] and the repairs, $9,000. [b4] Together, that's $36,000, and the forklifts are 75% of it. [b5] Take 75% of what Bear really pays, and that's $22,500. [b6] The other $7,500 [b7] isn't in the liability. It's [b8] an expense as the repairs are done. [c0] So discount [c1] only the $22,500. [c2] Use the ordinary annuity for four payments, [c3] and the liability is $77,965. [c4] Bear will pay $90,000 in all. [c5] The difference is [c5b] interest that hasn't built up yet. [d0] Bear could also choose to [d1] combine the two. [d2] Then, in place of $77,965, [d3] the liability is $103,953, because the whole $30,000 counts. [d4] It's one choice [d5] for a whole class of assets. If a question doesn't mention it, split the payment. [e0] There are [e1] two wrong answers to watch for. [e2] $93,558 uses the price of the forklifts alone. But Bear [e2b] pays less than that, because it gets a discount for taking both. [e3] And $72,767 takes off [e3a] the full $9,000 for repairs. That gives the whole discount to the forklifts, and [e3b] it belongs to both.
+Start with the forklifts. [a2] Bear pays [a2b] $30,000 at the end of each year, [a3] for [a3b] four years, [a4] and the rate is [a4b] 6%. The catch is in the payment. It covers [a1] two things: the forklifts, and a mechanic who keeps them running. [b0] Only the forklifts are [b1] a lease. The repairs are a service. So split the payment by what each would cost alone. [b2] The forklifts would cost $27,000 a year, [b3] and the repairs, $9,000. [b4] Together, that's $36,000, and the forklifts are 75% of it. [b5] Take 75% of what Bear really pays, and that's $22,500. [b6] The other $7,500 [b7] isn't in the liability. It's [b8] an expense as the repairs are done. [c0] So discount [c1] only the $22,500. [c2] Use the ordinary annuity for four payments, [c3] and the liability is $77,965. [c4] Bear will pay $90,000 in all. [c5] The difference is [c5b] interest that hasn't built up yet. [d0] Bear could also choose to [d1] combine the two. [d2] Then, in place of $77,965, [d3] the liability is $103,953, because the whole $30,000 counts. [d4] It's called the practical expedient, and it's one choice [d5] for a whole class of assets. If a question doesn't mention it, split the payment. [e0] There are [e1] two wrong answers to watch for. [e2] $93,558 uses the price of the forklifts alone. But Bear [e2b] pays less than that, because it gets a discount for taking both. [e3] And $72,767 takes off [e3a] the full $9,000 for repairs. That gives the whole discount to the forklifts, and [e3b] it belongs to both.
 
 ## The warehouse: a way to leave (warehouse)
 
@@ -135,7 +135,7 @@ columns h=430 $
 - @d4 Both, // __@d5=yellow by mistake__ | 332908
 ```
 
-Next, the warehouse. [a2] The rent is [a2b] $50,000 at the end of each year, [a3] for [a3b] eight years, and the rate is still 6%. [a4] But Bear could leave [a1] after Year 5, if it pays [a4b] a $30,000 penalty. So the catch is in the first question: how many years? [a5] Moving would cost Bear far more than it would save, so it's [a5b] reasonably certain to stay. [b0] [b2] Bear has to pay for the first five years. [b3] The last three count as well, because it won't leave. So [b1] all eight are in. And if it won't leave, it won't owe the penalty. [b5] Take $50,000, times the factor for eight payments, [b6] and the liability is $310,490. [c0] Now change one fact. Say that Bear [c1] plans to leave after Year 5. [c2] Then only [c2b] five payments count. [c3] But it will owe [c3b] the penalty, so that goes in. [c4] The liability is $233,036. [d0] What you [d1] never do is count both. [d2] If Bear stays, it pays for eight years. [d3] If it leaves, it pays for five, and the penalty. [d4] $332,908 has all eight years and the penalty, and [d5] that can't happen.
+Next, the warehouse. [a2] The rent is [a2b] $50,000 at the end of each year, [a3] for [a3b] eight years, and the rate is still 6%. [a4] But Bear could leave [a1] after Year 5, if it pays [a4b] a $30,000 penalty. So the catch is in the first question: how many years? [a5] Moving would cost Bear far more than it would save, so it's [a5b] reasonably certain to stay. [b0] [b2] Bear has to pay for the first five years. [b3] The last three count as well, because it won't leave. So [b1] all eight are in. And if it won't leave, it won't owe the penalty. [b5] Take $50,000, times the factor for eight payments, [b6] and the liability is $310,490. [c0] Now change one fact. Say that Bear [c1] plans to leave after Year 5. [c2] Then only [c2b] five payments count. [c3] But at the end of Year 5, it will owe [c3b] the penalty, so that goes in. [c4] The liability is $233,036. [d0] What you [d1] never do is count both. [d2] If Bear stays, it pays for eight years. [d3] If it leaves, it pays for five, and the penalty. [d4] $332,908 has all eight years and the penalty, and [d5] that can't happen.
 
 ## The conveyor: cheap to buy (conveyor)
 
@@ -192,7 +192,7 @@ eq @e4 $78,213 ÷ 10 years = | @e5 ((@e5+0.4* $7,821))
 text @e6 Not $19,553, which __@e7=yellow stops after 4 years__
 ```
 
-Then the conveyor, which has [a1] two catches. [a2] The rent is $20,000, and it's due every [a2b] January 1, starting today. [a3] That's for four years, at [a3b] 6% again. [a4] And at the end, Bear can buy it for [a4b] $6,000. [o0] [o2] By then, it should still be worth $35,000. [o3] Nobody gives up a price like that, so Bear is [o1] reasonably certain to buy, and the $6,000 is one of its payments. [b0] Now put each payment [b1] on its date. [b2] The first $20,000 is paid [b2b] today. [b3] Three more follow, at the start of Years 2, 3, and 4. [b4] And the $6,000 comes at [b4b] the end of Year 4. [c0] [c2] With the annuity due, all four payments of rent are worth $73,460. [c3] The first $20,000 is already paid, so take it out. [c4] Then [c1] put in the price to buy, which is worth $4,753 today. [c5] The liability is $58,213. [d0] In the entry, the asset [d1] includes the first payment. [d2] Debit the right-of-use asset for $78,213, because Bear has the use of the conveyor. [d3] Credit the liability for what's still to pay, [d4] and credit cash for what was paid today. [d5] So if you chose $78,213 for the liability, you [d6] found the asset. [e0] [e2] The lease ends after four years, [e3] but the conveyor should last for 10, and Bear's going to own it. So [e1] amortize the asset over its whole life. [e4] That's [e5] $7,821 a year. [e6] Dividing by four gives $19,553, and [e7] that's only right for something you give back.
+Then the conveyor, which has [a1] two catches: the date of the rent, and an option to buy. [a2] The rent is $20,000, and it's due every [a2b] January 1, starting today. [a3] That's for four years, at [a3b] 6% again. [a4] And at the end, Bear can buy it for [a4b] $6,000. [o0] [o2] By then, it should still be worth $35,000. [o3] Nobody gives up a price like that, so Bear is [o1] reasonably certain to buy, and the $6,000 is one of its payments. [b0] Now put each payment [b1] on its date. [b2] The first $20,000 is paid [b2b] today. [b3] Three more follow, at the start of Years 2, 3, and 4. [b4] And the $6,000 comes at [b4b] the end of Year 4. [c0] [c2] With the annuity due, all four payments of rent are worth $73,460. [c3] The first $20,000 is already paid, so take it out. [c4] Then [c1] put in the price to buy, which is worth $4,753 today. [c5] The liability is $58,213. [d0] In the entry, the asset [d1] includes the first payment. [d2] Debit the right-of-use asset for $78,213, because Bear has the use of the conveyor. [d3] Credit the liability for what's still to pay, [d4] and credit cash for what was paid today. [d5] So if you chose $78,213 for the liability, you [d6] found the asset. [e0] [e2] The lease ends after four years, [e3] but the conveyor should last for 10, and Bear's going to own it. So [e1] amortize the asset over its whole life. [e4] That's [e5] $7,821 a year. [e6] Dividing by four gives $19,553, and [e7] that's only right for something you give back.
 
 ## The truck: a promised value (truck)
 
@@ -208,7 +208,7 @@ list plain
 - @a4 It guarantees a value of __@a4b $12,000__
 - @a5 It expects a value of __@a5b* $8,000__
 --- @b0
-# Count only __@b1* what it expects to pay__
+# Count only __@b1* what it expects to owe__
 stack max=12000 The guarantee: $12,000
 - @b2 gray 8000 $8,000 ;; The truck itself
 - @b3 green 4000 $4,000 ;; Bear Co. makes it up
@@ -222,18 +222,18 @@ table At 5% | Factor | Worth today
 strip done 4 @t4 $68,076
 --- @d0
 # The 90% test __@d1* counts the full $12,000__
-stack max=80000 With the $4,000, it is __@d3 85%__ of the truck's __@d8 $80,000__
+stack max=80000 With the $4,000: __@d3 85%__ of the truck's __@d8 $80,000__
 - @d2 gray 64942 $64,942 ;; The rent
-- @d2 gray 3134 $3,134
+- @d2 gray 3134 $3,134 ;; The guarantee
 - (mark) @d2 72000 90%
-stack @d4 max=80000 With the $12,000, it is __@d5 93%__
+stack @d4 max=80000 With the $12,000: __@d5 93%__
 - @d4 green 64942 $64,942 ;; The rent
-- @d4 green 9402 $9,402
+- @d4 green 9402 $9,402 ;; The guarantee
 - (mark) @d4 72000 90%
 text @d6 So the truck is __@d7* a finance lease__
 ```
 
-Last, the truck. [a2] The rent is [a2b] $15,000 at the end of each year, [a3] for [a3b] five years, and this rate is 5%. [a4] Bear also guarantees [a1] what the truck will be worth when it goes back: [a4b] $12,000. That's a residual value guarantee. [a5] But this truck carries canoes down muddy roads, so Bear expects it to be worth only [a5b] $8,000. [b0] So how much of the $12,000 goes in? [b2] The truck itself should cover $8,000. [b3] Bear expects to make up the other $4,000, and [b1] that's the only part that counts. [b4] It's one payment, [b5] at the end of Year 5. [t0] So add two pieces, [t1] each with its own factor. [t2] The rent is worth $64,942 today, [t3] and the $4,000 is worth $3,134. [t4] The liability is $68,076. [d0] There's one place where [d1] the full $12,000 counts: the 90% test for a finance lease. The truck is worth [d8] $80,000. [d2] With the $4,000, the payments are worth [d3] 85% of that, and it looks like an operating lease. [d4] But the test uses the full guarantee, and with that, it's [d5] 93%. [d6] So this is [d7] a finance lease, and its liability is still $68,076.
+Last, the truck. [a2] The rent is [a2b] $15,000 at the end of each year, [a3] for [a3b] five years, and this rate is 5%. [a4] Bear also guarantees [a1] what the truck will be worth when it goes back: [a4b] $12,000. That's a residual value guarantee. [a5] But this truck carries canoes down muddy roads, so Bear expects it to be worth only [a5b] $8,000. [b0] So how much of the $12,000 goes in? [b2] The truck itself should cover $8,000. [b3] Bear expects to make up the other $4,000, and [b1] that's the only part that counts. [b4] It's one payment, [b5] at the end of Year 5. [t0] So add two pieces, [t1] each with its own factor. [t2] The rent is worth $64,942 today, [t3] and the $4,000 is worth $3,134. [t4] The liability is $68,076. [d0] There's one place where [d1] the full $12,000 counts: the 90% test for a finance lease. The truck is worth [d8] $80,000. [d2] With the $4,000, the payments are worth [d3] 85% of that, and it looks like an operating lease. [d4] But the test uses the full guarantee, and with that, it's [d5] 93%. [d6] So the full amount makes this [d7] a finance lease, and its liability is still $68,076.
 
 ## A guarantee of $28 billion (meta)
 
@@ -264,7 +264,7 @@ text @b3 "...RVG payments are __@b4=line* not probable__ and therefore, // __@b5
 small @b3 RVG: residual value guarantee. Meta's Form 10-K for 2025, at December 31, 2025
 ```
 
-A real company shows how much this matters. Meta has agreed to lease a giant [a2] data center project [a2b] in Louisiana, and it made [a1] the same kind of promise as Bear. [a5] If Meta leaves, and [a5b] the buildings are worth less than a set amount, it may have to make up the difference. [s0] [s2] The leases were signed in October 2025, [s3] but they don't begin until [s3b] 2029. So at the end of 2025, [s1] they hadn't begun, and there was [s2b] no lease liability for them yet. [b0] The set amount is [b2] very large: [b2b] about $28 billion. [b3] But at that date, Meta said that a payment was [b4] not probable, so [b5] no liability had been recorded. It's the same idea as Bear's truck. [b1] What counts isn't the size of the promise. It's what you expect to pay.
+Meta has agreed to lease a giant [a2] data center project [a2b] in Louisiana, and it made [a1] the same kind of promise as Bear. [a5] If Meta leaves, and [a5b] the buildings are worth less than a set amount, it may have to make up the difference. [s0] [s2] The leases were signed in October 2025, [s3] but they don't begin until [s3b] 2029. So at the end of 2025, [s1] they hadn't begun, and there was [s2b] no lease liability for them yet. [b0] The set amount is [b2] very large: [b2b] about $28 billion. [b3] But at that date, Meta said that a payment was [b4] not probable, so [b5] no liability had been recorded. It's the same idea as Bear's truck. [b1] What counts isn't the size of the promise. It's what you expect to owe.
 
 ## All four on the balance sheet (sheet)
 
@@ -325,11 +325,11 @@ recap
 - @r2 :door-open: A way to leave | @r2b __@z2* The years, or the penalty__
 - @r3 :tag: A low price to buy | @r3b It goes in, and __@z3* you use the whole life__
 - @r4 :calendar-check: Rent paid today | @r4b In the asset, __@z4=yellow* not the liability__
-- @r5 :shield-check: A guarantee | @r5b __@z5* What you expect to pay__
+- @r5 :shield-check: A guarantee | @r5b __@z5* What you expect to owe__
 - @r6 :clock: A short lease | @r6b 12 months or less, __@z6* from the first day__
 ```
 
-Here's what each clause does [z0] to the liability. [r1] If the rent includes repairs, [r1b] split it by [z1] the price of each alone. [r2] If there's a way to leave early, [r2b] count [z2] the years or the penalty, never both. [r3] A low price to buy [r3b] goes in, and [z3] you amortize over the whole life. [r4] Rent that's paid today [r4b] is in the asset, [z4] and not in the liability. [r5] For a guarantee, [r5b] put in [z5] what you expect to pay. [r6] And a short lease [r6b] has 12 months or less, [z6] counted from its first day.
+Here's what each clause does [z0] to the liability. [r1] If the rent includes repairs, [r1b] split it by [z1] the price of each alone. [r2] If there's a way to leave early, [r2b] count [z2] the years or the penalty, never both. [r3] A low price to buy [r3b] goes in, and [z3] you amortize over the whole life. [r4] Rent that's paid today [r4b] is in the asset, [z4] and not in the liability. [r5] For a guarantee, [r5b] put in [z5] what you expect to owe. [r6] And a short lease [r6b] has 12 months or less, [z6] counted from its first day.
 
 ## Where to go next (outro)
 

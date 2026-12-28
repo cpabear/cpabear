@@ -1,11 +1,11 @@
 ---
 number: 11.6
 title: Four lease questions // after day one
-subtitle: Year-end, the current part, free rent, and the shelves
+subtitle: Year-end, the current portion, free rent, and the shelves
 bear: camera
 voice: Rob
 spoken: shine
-strip: Year-end | Due next year | Free rent | The shelves
+strip: Year-end | Current portion | The office | The shelves
 links: Lease Accounting: the chapter, practice questions, and simulations
 ---
 
@@ -25,12 +25,12 @@ list plain
 # Bear Co. has __@c1 four questions__
 cards h=200
 - @c2 ![conveyor] __@c2b Year-end__ ;; What does // it owe now?
-- @c3 ![forklift] __@c3b Due next year__ ;; How much // is current?
+- @c3 ![forklift] __@c3b Current portion__ ;; How much // of the debt?
 - @c4 ![office] __@c4b Free rent__ ;; What does // Year 1 cost?
 - @c5 ![shelves-bolt] __@c5b* The shelves__ ;; Over how // many years?
 ```
 
-On the day a lease begins, you measure what the company owes. [h1] After that, the numbers start to move, [h2] and the amount changes [h2b] all the time. [h3] Interest makes it [h3b] bigger, [h4] and payments make it [h4b] smaller. [h5] So when a question isn't about day one, look for [h5b] the date that it gives you. [c0] Bear Co. makes canoes, and it leases almost everything in its warehouse. It has [c1] four questions. [c2] What does it owe on the conveyor [c2b] at year-end? [c3] How much of the forklift lease is [c3b] due next year? [c4] What does an office cost when it comes with [c4b] free rent? [c5] And how long can it use [c5b] the shelves that it built? [title] In this video, we'll answer each one. We'll start [yearend] with year-end, [current] and then the part that's current. We'll spread [free] the free rent, [allowance] and see what happens when the landlord pays for the walls. Then we'll look at [shelves] the shelves, [control] and at a landlord with the same owner. At the end, we'll see [lands] where every answer lands.
+On the day a lease begins, you measure what the company owes. [h1] After that, the numbers start to move, [h2] and the amount changes [h2b] all the time. [h3] Interest makes it [h3b] bigger, [h4] and payments make it [h4b] smaller. [h5] So when a question isn't about day one, look for [h5b] the date that it gives you. [c0] Bear Co. makes canoes, and it leases almost everything in its warehouse. It has [c1] four questions. [c2] What does it owe on the conveyor [c2b] at year-end? [c3] How much of the forklift debt is [c3b] current? [c4] What does an office cost when it comes with [c4b] free rent? [c5] And how long can it use [c5b] the shelves that it built? [title] In this video, we'll answer each one. We'll start [yearend] with year-end, [current] and then the current portion. We'll spread [free] the free rent, [allowance] and see what happens when the landlord pays for the walls. Then we'll look at [shelves] the shelves, [control] and at a landlord with the same owner. At the end, we'll see [lands] where every answer lands.
 
 ## The conveyor at year-end (yearend)
 
@@ -99,7 +99,7 @@ table The year | Interest at 6% | Comes off | What is left
 - @t3 Year 2 | __@t4 3,609__ | ((@t5+0.4* 18,891)) | @t6 __@t6+0.3 41,252__
 text @t7 Each payment of $22,500 is __@t8 interest first__
 --- @s0
-# The current part is __@s1* the principal for Year 2__
+# The current portion is __@s1* the principal for Year 2__
 stack max=60143 What it owes at December 31, Year 1: $60,143
 - @s2 green 18891 $18,891 ;; __@s2b Current__
 - @s3 gray 41252 $41,252 ;; __@s3b Noncurrent__
@@ -115,13 +115,13 @@ logo microsoft
 [left 38]
 image servers 1:1 w=500
 [right]
-columns h=330 $
+columns h=300 $
 - @m2 Payments due // in a year | ((@m2+0.6 7.1))
 - @m3 Current // liability | ((@m3+0.6 4.3))
 small @m2 In billions, for finance leases. Rounded, // from Microsoft's Form 10-K for fiscal 2026
 ```
 
-Next, the forklifts. [a2] Bear pays $22,500 [a2b] at the end of each year. [a3] On day one, it owed [a3b] $77,965. Add a year of interest, take off the first payment, [a4] and now it owes [a4b] $60,143. [a1] How much of that is current? [t0] To find out, look at [t1] next year. [t2] In Year 1, $17,822 came off the debt. [t3] In Year 2, the interest is lower, [t4] $3,609, because Bear owes less. [t7] Every payment covers [t8] the interest first, [t5] so $18,891 comes off. [t6] That leaves $41,252. [s0] So the current part is [s1] the principal in the Year 2 payment. [s2] $18,891 is [s2b] current, [s3] and the other $41,252 is [s3b] noncurrent. [w0] Two wrong answers [w1] come close. [w2] $22,500 is the whole payment. But [w2b] $3,609 of it is interest for a year that hasn't started, so Bear doesn't owe it yet. [w3] And $17,822 is from the wrong row. [w3b] That part was paid in Year 1. [m0] Microsoft shows this at a much larger scale. It leases some of its data centers. In June 2026, its finance leases called for [m2] $7.1 billion of payments in the next year. [m3] But only $4.3 billion of the liability was current. That's [m1] the same kind of gap, and most of it is interest.
+Next, the forklifts. [a2] Without the repairs, the rent is $22,500 [a2b] at the end of each year. [a3] On day one, Bear owed [a3b] $77,965. Add a year of interest, take off the first payment, [a4] and now it owes [a4b] $60,143. [a1] How much of that is current? [t0] To find out, look at [t1] next year. [t2] In Year 1, $17,822 came off the debt. [t3] In Year 2, the interest is lower, [t4] $3,609, because Bear owes less. [t7] Every payment covers [t8] the interest first, [t5] so $18,891 comes off. [t6] That leaves $41,252. [s0] So the current portion is [s1] the principal in the Year 2 payment. [s2] $18,891 is [s2b] current, [s3] and the other $41,252 is [s3b] noncurrent. [w0] Two wrong answers [w1] come close. [w2] $22,500 is the whole payment. But [w2b] $3,609 of it is interest for a year that hasn't started, so Bear doesn't owe it yet. [w3] And $17,822 is from the wrong row. [w3b] That part was paid in Year 1. [m0] Microsoft leases data centers, so it shows this at a much larger scale. At the end of June 2026, its finance leases called for [m2] $7.1 billion of payments in the next year. [m3] But only $4.3 billion of the liability was current. That's [m1] the same kind of gap, and most of it is interest.
 
 ## The office: six months free (free)
 
@@ -166,12 +166,12 @@ logo wework
 image coworking 1:1 w=500
 [right]
 big @w2 It rented offices, // and rented out desks
-text @w3 "...a large majority of the // Company's lease agreements // contain provisions for // __@w4=line* free rent periods__."
+text @w3 "...a large majority of the // Company's lease agreements // contain provisions for // __@w4=line* free rent periods__"
 small From WeWork's Form 10-K for 2021
 --- @x0
 # In 2019, its cost was __@x1* well above its rent__
 logo wework
-bridge h=430 $
+bridge h=410 $
 - @x2 (start) Rent // owed | 1.87
 - @x3 Spread // evenly | +0.92
 - @x4 Paid by // landlords | -0.24
@@ -179,7 +179,7 @@ bridge h=430 $
 small @x2 In billions. Rounded, from WeWork's Form 10-K for 2021
 ```
 
-Now the office. [a2] It's an operating lease for [a2b] three years, [a3] at $6,000 [a3b] a month. [a4] But the first six months are [a4b] free, so Bear pays nothing [a1] until July. What does Year 1 cost? [b0] [b2] Take the six free months out of the 36, [b3] and there are 30 payments. [b4] That's $180,000. Then [b1] spread it over all three years, the free months, too. [b5] [b6] The cost is $60,000 a year. [c0] The cost is flat, [c1] and the cash isn't. [c2] In Year 1, Bear pays $36,000, and records $60,000. [c3] In Year 2, [c4] and again in Year 3, it pays $72,000, and still records $60,000. [d0] So after Year 1, the cost is [d1] $24,000 ahead of the cash. That's accrued rent, and it comes off the asset. [d2] If the liability is $135,377, [d3] take away the $24,000, [d4] and the asset is $111,377. [w0] Free rent is common in real leases. [w2] WeWork rented offices, and rented out desks in them. [w3] It said that most of its leases had [w4] free rent periods, [w1] and that shows in its numbers. [x0] [x2] For 2019, it owed $1.87 billion of rent. [x3] Spreading free and rising rent evenly added $0.92 billion. [x4] What landlords paid took off $0.24 billion. [x5] So the cost was $2.55 billion, [x1] well above the rent. So what do you do when the landlord pays you? That's next.
+Now the office. [a2] It's an operating lease for [a2b] three years, [a3] at $6,000 [a3b] a month. [a4] But the first six months are [a4b] free, so Bear pays nothing [a1] until July. What does Year 1 cost? [b0] [b2] Take the six free months out of the 36, [b3] and there are 30 payments. [b4] That's $180,000. Then [b1] spread it over all three years, the free months, too. [b5] [b6] The cost is $60,000 a year. [c0] The cost is flat, [c1] and the cash isn't. [c2] In Year 1, Bear pays $36,000, and records $60,000. [c3] In Year 2, [c4] and again in Year 3, it pays $72,000, and still records $60,000. [d0] So after Year 1, the cost is [d1] $24,000 ahead of the cash. That's accrued rent, and it comes off the asset. [d2] If the liability is $135,377, [d3] take away the $24,000, [d4] and the asset is $111,377. [w0] Free rent is common in real leases. [w2] WeWork rented offices, and rented out desks in them. [w3] It said that most of its leases had [w4] free rent periods, [w1] and that shows in its numbers. [x0] [x2] For 2019, it owed $1.87 billion of rent. [x3] Spreading free and rising rent evenly added $0.92 billion. [x4] A part of what landlords paid took off $0.24 billion. [x5] So the cost was $2.55 billion, [x1] well above the rent. So what do you do when the landlord pays you? That's next.
 
 ## When the landlord pays for the walls (allowance)
 
@@ -221,7 +221,7 @@ image shelves-bolt 1:1 w=500
 [right]
 big @a2 Shelves, for __@a2b $96,000__
 list plain
-- @a6 Bolted down, so they __@a6b stay there__
+- @a6 Bolted down, so they __@a6b stay there__: // __@a7* leasehold improvements__
 - @a3 Ready on __@a3b January 1, Year 3__
 - @a4 They would last __@a4b 10 years__
 - @a5 The lease ends after __@a5b Year 8__
@@ -254,7 +254,7 @@ columns h=390 $
 text @r4 The same test as for __@r4b the lease itself__
 ```
 
-Last, the shelves. [a2] Bear spends [a2b] $96,000 on tall shelves in its rented warehouse. [a6] They're bolted down, so they [a6b] stay there when the lease ends. [a3] They're ready on [a3b] January 1, Year 3, [a4] and they'd last [a4b] 10 years. [a5] But the lease ends [a5b] after Year 8, so the shelves could [a1] outlast it. How many years do you use? [b0] Put both on one line. [b2] The lease runs through Year 8. [b3] The shelves start in Year 3, and could go on through Year 12. [b4] Bear has both for only [b4b] six years, so [b1] that's how long it can use them. [b5] $96,000, over six years, [b6] is $16,000 a year. [w0] So use [w1] the shorter one: the life of the shelves, or what's left of the lease on the day they're ready. [w2] $9,600 uses all 10 years, but [w2b] the lease ends first. [w3] $12,000 uses all eight years of the lease, and [w3b] two of those are already gone. [j0] The entry is the same [j1] every year. [j2] Debit amortization expense, because Bear has used up a year of the shelves, [j3] and credit accumulated amortization. [j4] After Year 3, there's [j5] $80,000 left. [r0] What if Bear can renew the lease for three more years? [r2] The answer is still six years, unless the renewal is [r1] reasonably certain. [r3] If it is, there are nine years left, and the cost is $10,667 a year. [r4] It's the same test that you use for [r4b] the lease itself.
+Last, the shelves. [a2] Bear spends [a2b] $96,000 on tall shelves in its rented warehouse. [a6] They're bolted down, so they [a6b] stay there when the lease ends. The exam calls shelves and walls like these [a7] leasehold improvements. [a3] They're ready on [a3b] January 1, Year 3, [a4] and they'd last [a4b] 10 years. [a5] But the lease ends [a5b] after Year 8, so the shelves could [a1] outlast it. How many years do you use? [b0] Put both on one line. [b2] The lease runs through Year 8. [b3] The shelves start in Year 3, and could go on through Year 12. [b4] Bear has both for only [b4b] six years, so [b1] that's how long it can use them. [b5] $96,000, over six years, [b6] is $16,000 a year. [w0] So use [w1] the shorter one: the life of the shelves, or what's left of the lease on the day they're ready. [w2] $9,600 uses all 10 years, but [w2b] the lease ends first. [w3] $12,000 uses all eight years of the lease, and [w3b] two of those are already gone. [j0] The entry is the same [j1] every year. [j2] Debit amortization expense, because Bear has used up a year of the shelves, [j3] and credit accumulated amortization. [j4] After Year 3, there's [j5] $80,000 left. [r0] What if Bear can renew the lease for three more years? [r2] The answer is still six years, unless the renewal is [r1] reasonably certain. [r3] If it is, there are nine years left, and the cost is $10,667 a year. [r4] It's the same test that you use for [r4b] the lease itself.
 
 ## A landlord with the same owner (control)
 
@@ -305,13 +305,13 @@ So where do these four answers land? [a1] Each has its own place. [a2] The inter
 recap
 - @r1 :trending-up: Interest | @r1b It goes in __@z1* at every year-end__
 - @r2 :calendar-clock: Rent due tomorrow | @r2b It is __@z2* still in the liability__
-- @r3 :chart-pie: The current part | @r3b __@z3* Only the principal__ for next year
+- @r3 :chart-pie: The current portion | @r3b __@z3* Only the principal__ for next year
 - @r4 :gift: Free rent | @r4b Spread it over __@z4* the whole lease__
 - @r5 :hand-coins: The landlord pays you | @r5b Off the lease, __@z5=yellow* not off the walls__
 - @r6 :hammer: What you build | @r6b __@z6* The shorter__: its life, or the lease
 ```
 
-Here's the whole thing. After day one, [z0] check the date first. [r1] Interest [r1b] goes into the liability [z1] at every year-end. [r2] Rent that's due tomorrow [r2b] is [z2] still in it. [r3] The current part [r3b] is [z3] only the principal that you'll pay next year. [r4] When rent is free, [r4b] spread what you do pay over [z4] the whole lease. [r5] When the landlord pays you, [r5b] it comes off the lease, [z5] and not off the walls. [r6] And for what you build, [r6b] use [z6] the shorter one: its life, or what's left of the lease.
+Here's the whole thing. After day one, [z0] check the date first. [r1] Interest [r1b] goes into the liability [z1] at every year-end. [r2] Rent that's due tomorrow [r2b] is [z2] still in it. [r3] The current portion [r3b] is [z3] only the principal that you'll pay next year. [r4] When rent is free, [r4b] spread what you do pay over [z4] the whole lease. [r5] When the landlord pays you, [r5b] it comes off the lease, [z5] and not off the walls. [r6] And for what you build, [r6b] use [z6] the shorter one: its life, or what's left of the lease.
 
 ## Where to go next (outro)
 
