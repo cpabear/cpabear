@@ -5,9 +5,10 @@
 // this, and apps/web/src/components/SectionCode those in the interface.
 //
 // A code inside a longer name is left as it is: a question's ID
-// (MCQ-FAR-00001), or TCP where it is the network protocol (TCP/IP, TCP 443).
+// (MCQ-FAR-00001), TCP where it is the network protocol (TCP/IP, TCP 443), or
+// ISC where it is the software license (ISC License).
 
-const CODE = /(?<![\w/-])(?:FAR|AUD|REG|BAR|ISC|TCP(?!\s*(?:\/|\d|port|connection|handshake)))(?![\w/-])/g;
+const CODE = /(?<![\w/-])(?:FAR|AUD|REG|BAR|ISC(?!\s+[Ll]icense)|TCP(?!\s*(?:\/|\d|port|connection|handshake)))(?![\w/-])/g;
 
 export type Piece = { text: string; code: boolean };
 
