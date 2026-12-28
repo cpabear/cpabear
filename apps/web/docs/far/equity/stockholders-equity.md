@@ -67,7 +67,18 @@ Dr. Cash[a]                     250,000
     Cr. Additional Paid-in Capital[e] 230,000
 ```
 
+```drawing
+# Par is a small part of what the buyers pay
+text: A bar of the $25 that buyers pay for each of Bear's shares. The $2 of par goes to Common Stock, $20,000 for all 10,000 shares. The $23 above par goes to APIC, $230,000 for all of them.
+slide: far/9.1/split/2
+stack max=25 Each share sells for $25
+- green 2 $2 ;; Par
+- gray 23 $23 ;; Everything above par: APIC
+```
+
 Direct costs of issuing stock, such as underwriting and legal fees, reduce the proceeds, so they are debited to APIC rather than expensed.
+
+Airbnb went public in December 2020 by selling [55 million shares at \$68 each](https://www.sec.gov/Archives/edgar/data/1559720/000155972021000010/airbnb-10k.htm), and after the underwriters' fees and other costs it had about \$3.65 billion. Its par value is \$0.0001 a share, so its [statement of stockholders' equity](https://www.sec.gov/Archives/edgar/data/1559720/000155972022000006/R7.htm) shows only \$6 thousand of that money in common stock. All the rest is APIC.
 
 Some states allow **no-par stock**. If no-par stock has a **stated value**, the stated value is treated like par value. If there is no stated value, the entire proceeds are credited to Common Stock. When Grizzly Inc. issues 1,000 shares of no-par stock with no stated value at \$40 per share, it credits Common Stock for the full \$40,000.
 
@@ -142,6 +153,18 @@ Stock issued for property or services is recorded at the **fair value of the con
 Dr. Building[a]                 150,000
     Cr. Common Stock[e]             5,000
     Cr. Additional Paid-in Capital[e] 145,000
+```
+
+```drawing
+# Only one value goes on the books
+text: What is Polar's building worth? An appraiser says $140,000, which is one person's opinion. The 5,000 shares that Polar gives for it are worth $30 each in the market, or $150,000, and that is the amount Polar records.
+slide: far/9.1/swap
+[left 38]
+image shares-for-building 1:1 w=480
+[right]
+table What is the building worth? |
+- An appraiser says ;; One person's opinion | $140,000
+- 5,000 shares at $30 ;; What buyers pay | __$150,000__
 ```
 
 Stock issued to **nonemployees** for goods or services is a share-based payment under ASC 718 and is measured at the **grant-date fair value of the equity instruments issued**. If Sloth Security issues 500 shares of \$1 par common stock (market price \$40 per share) to an attorney for legal services billed at \$19,000, it records legal expense of \$20,000 (500 × \$40), Common Stock of \$500, and APIC of \$19,500. Share-based payments in general, including employee stock options, are a BAR topic, covered in the BAR [Stock Compensation](../../bar/technical-accounting-assets-and-revenue/stock-compensation.md) chapter.
@@ -227,6 +250,23 @@ $$\text{Shares outstanding} = \text{Shares issued} - \text{Treasury shares}$$
 The three counts drive different amounts. The Common Stock account carries the par value of every issued share, including those in treasury, because neither treasury stock method changes it when shares are bought back. Dividends, voting rights, and book value per share use the shares outstanding. A stock dividend adds shares to both counts, and a stock split multiplies both. Retiring treasury shares reduces the shares issued but leaves the shares outstanding unchanged, because those shares left the outstanding count when they were reacquired. The balance sheet or the notes report the number of shares authorized, issued, and outstanding for each class of stock.
 
 Bear Co. is authorized to issue 500,000 shares, has issued 120,000, and holds 15,000 in treasury, so 105,000 shares are outstanding. A 10% stock dividend distributes 10,500 shares, computed on the shares outstanding, which leaves 130,500 shares issued and 115,500 outstanding. If Bear then retires its 15,000 treasury shares, 115,500 shares are both issued and outstanding.
+
+```drawing
+# Three counts of one company's shares
+text: Before the stock dividend, the charter authorizes 500,000 shares, and Bear has issued 120,000 of them. Stockholders hold 105,000, the shares outstanding, and the other 15,000 are in treasury.
+slide: far/9.1/counts
+svg h=440
+<text x="0" y="40" font-weight="500">Authorized: 500,000</text><text class="ax" x="520" y="40">The most that the charter allows</text><bar x="0" y="64" width="1580" class="hatch" />
+<text x="0" y="195" font-weight="500">Issued: 120,000</text><text class="ax" x="520" y="195">Sold at some time, and not retired</text><bar x="0" y="219" width="379" class="gray" />
+<text x="0" y="350" font-weight="500">Outstanding: 105,000</text><text class="ax" x="520" y="350">Issued, less the 15,000 in treasury</text><bar x="0" y="374" width="332" class="green" />
+[phone]
+stack max=500000 Authorized: 500,000
+- (hatch) 500000 The most that the charter allows
+stack max=500000 Issued: 120,000
+- gray 120000 Sold at some time, and not retired
+stack max=500000 Outstanding: 105,000
+- green 105000 Issued, less the 15,000 in treasury
+```
 
 <MultipleChoice id="MCQ-FAR-00454">
 
@@ -361,6 +401,33 @@ Polar Co. has 10,000 shares of \$100 par, 6% cumulative preferred stock and 200,
 | Remainder (\$200,000 - \$180,000) | \$0 | \$20,000 |
 | **Total** | **\$180,000** | **\$20,000** |
 
+The dividend works like water that fills one bucket before it reaches the next. Common stockholders get only what is left after both of the preferred stock's:
+
+```drawing
+# $200,000 fills three buckets in order
+text: The $200,000 dividend fills three buckets in order. The first is $120,000 of arrears for Years 1 and 2, and the second is $60,000 for preferred stock in Year 3. The last $20,000 reaches common stock.
+slide: far/9.2/skip/2
+svg h=590
+<text x="230" y="30" text-anchor="middle" font-weight="500">$200,000</text>
+<path d="M230 46V96" fill="none" style="stroke:var(--line);stroke-width:18" />
+<path d="M230 330V96" fill="none" style="stroke:var(--line);stroke-width:336" />
+<path d="M60 90V332H400V90" fill="none" style="stroke:var(--text);stroke-width:4" />
+<text x="230" y="392" text-anchor="middle" font-weight="500">$120,000</text><text class="ax" x="230" y="450" text-anchor="middle">Arrears, Years 1 and 2</text>
+<path d="M402 100C560 100 740 120 740 246" fill="none" style="stroke:var(--line);stroke-width:18" />
+<path d="M790 366V246" fill="none" style="stroke:var(--line);stroke-width:336" />
+<path d="M620 240V368H960V240" fill="none" style="stroke:var(--text);stroke-width:4" />
+<text x="790" y="428" text-anchor="middle" font-weight="500">$60,000</text><text class="ax" x="790" y="486" text-anchor="middle">Preferred, Year 3</text>
+<path d="M962 250C1120 250 1300 270 1300 422" fill="none" style="stroke:var(--line);stroke-width:18" />
+<path d="M1350 462V420" fill="none" style="stroke:var(--tint);stroke-width:336" />
+<path d="M1180 330V464H1520V330" fill="none" style="stroke:var(--text);stroke-width:4" />
+<text x="1350" y="524" text-anchor="middle" font-weight="500">$20,000</text><text class="ax" x="1350" y="582" text-anchor="middle">Common, whatever is left</text>
+[phone]
+stack max=200000 The dividend: $200,000
+- gray 120000 $120,000 ;; 1. Arrears, Years 1 and 2
+- dark 60000 $60,000 ;; 2. Preferred, Year 3
+- green 20000 $20,000 ;; 3. Common, whatever is left
+```
+
 Some preferred stock pays **paid-in-kind (PIK) dividends**: additional preferred shares instead of cash. Under ASU 2026-01, a PIK dividend on equity-classified preferred stock is initially measured using the PIK rate in the preferred stock agreement, for example the PIK rate times the liquidation value of the preferred shares outstanding. If Polar's preferred stock instead paid a 6% PIK dividend on a \$1,000,000 liquidation value, the dividend would be measured at \$60,000. ASU 2026-01 is eligible for testing starting January 1, 2027; before that, GAAP had no specific guidance and practice varied.
 
 <MultipleChoice id="MCQ-FAR-00458">
@@ -401,6 +468,20 @@ Kodiak Corp. has 10,000 shares of \$100 par, 5% noncumulative, fully participati
 | **Total** | **\$100,000** | **\$300,000** |
 
 Each class ends up with 10% of its par value. If the preferred stock were nonparticipating, it would receive only its \$50,000, and the common stockholders would receive \$350,000.
+
+The two classes divide the remaining \$200,000 the way they divide the total par value, not the way they divide the number of shares:
+
+```drawing
+# What is left follows the par
+text: Two bars. Of the $4,000,000 of total par value, 25%, or $1,000,000, is preferred and 75%, or $3,000,000, is common. The remaining $200,000 splits the same way: $50,000 to preferred and $150,000 to common.
+slide: far/9.2/share/2
+stack max=4000000 Total par value: $4,000,000
+- green 1000000 25% ;; Preferred: $1,000,000
+- gray 3000000 75% ;; Common: $3,000,000
+stack max=200000 What is left to share: $200,000
+- green 50000 $50,000 ;; Preferred
+- gray 150000 $150,000 ;; Common
+```
 
 <MultipleChoice id="MCQ-FAR-00459">
 
@@ -466,6 +547,8 @@ Preferred stock is a liability under ASC 480 only when the issuer is uncondition
 
 **Treasury stock** is a corporation's own stock that has been **issued and later reacquired** but not retired. Companies buy back shares to return cash to shareholders, to offset shares issued to employees, or to support the stock price. Treasury stock is not an asset, because a company cannot own itself. It is reported as a **deduction from total stockholders' equity**. Treasury shares are issued but not outstanding: they have no voting or dividend rights and are excluded from the share count in [earnings per share (EPS)](../specialized-reporting/public-company-reporting.md#earnings-per-share-eps). No gain or loss is ever recognized on treasury stock transactions, because they are transactions with owners.
 
+Large buybacks can take a profitable company's equity below zero. At December 31, 2025, McDonald's had about \$70.3 billion of retained earnings, and it had spent about \$79.3 billion on the shares in its treasury, so its [balance sheet](https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/R7.htm) shows total equity of about -\$1.8 billion. The rest of its equity, retained earnings included, adds up to about \$77.5 billion, so it is the treasury stock that takes the total below zero.
+
 GAAP allows two methods. The **cost method** is far more common.
 
 ### Cost Method {/* #cost-method */}
@@ -492,6 +575,17 @@ Dr. Cash[a]                     18,000
 Dr. APIC (Treasury Stock)[e]     2,000
 Dr. Retained Earnings[e]         1,000
     Cr. Treasury Stock[ce]          21,000
+```
+
+```drawing
+# What the first sale adds to APIC, the second one uses up
+text: Two bars. The first 400 shares sell for $2,000 more than their cost, which goes into APIC (Treasury Stock). The other 600 sell for $3,000 less than theirs, so $2,000 comes out of APIC (Treasury Stock), which is then empty, and $1,000 out of retained earnings.
+slide: far/9.3/below/2
+stack max=3000 400 shares, sold for $2,000 over cost
+- green 2000 $2,000 ;; Into APIC (Treasury Stock)
+stack max=3000 600 shares, sold for $3,000 under cost
+- green 2000 $2,000 ;; Out of APIC (Treasury Stock)
+- dark 1000 $1,000 ;; Out of retained earnings
 ```
 
 Suppose instead that, before any reissuance, Polar **retires** 200 of its treasury shares. The shares were originally issued at \$25 (\$5 par plus \$20 APIC per share) and reacquired at \$35. Retirement removes the par and original APIC for those shares, and the \$2,000 excess of cost over the original issue price is charged to retained earnings:
@@ -660,6 +754,19 @@ Dr. Dividends Payable[l]        100,000
     Cr. Cash[a]                     100,000
 ```
 
+Nothing is recorded on March 20. That date only settles who will be paid: someone who buys shares after it does not receive this dividend, although the cash has not left yet.
+
+```drawing
+# Bear owes the dividend from the declaration date
+text: A timeline from March 1, when the board declares the dividend and the entry records a $100,000 liability, to March 20, the record date, which has no entry, to April 15, when the cash is paid. Bear owes $100,000 for the whole time between the first date and the last.
+slide: far/9.4/dates/2
+timeline 0..45 pad=170
+- 0 w=340 March 1: declared ;; Entry
+- 19 w=360 March 20: record date ;; No entry
+- 45 w=340 April 15: paid ;; Entry
+- span green 0..45 Dividends payable: $100,000
+```
+
 <MultipleChoice id="MCQ-FAR-00464">
 
 On December 15, Year 2, Bear Co.'s board declared a cash dividend of \$1.50 per share on its \$1 par common stock, payable on January 20, Year 3, to stockholders of record on January 5, Year 3. The same day, the board declared a 10% stock dividend, to be distributed on February 10, Year 3, to stockholders of record on January 25, Year 3. Bear has issued 90,000 shares of common stock, of which 10,000 are held in treasury. What amount should Bear report as dividends payable in its December 31, Year 2, balance sheet?
@@ -786,7 +893,19 @@ Dr. Retained Earnings[e]        300,000
 
 When the shares are distributed, Cub debits Common Stock Dividend Distributable and credits Common Stock for \$10,000. Between declaration and distribution, Common Stock Dividend Distributable is reported in **equity**, not as a liability, because the company will never pay out assets to settle it.
 
+Tootsie Roll, the candy maker, pays a small stock dividend every year: 3 new shares for every 100. In 2025, that was about 2.1 million shares, and it moved [\$66.4 million out of retained earnings](https://www.sec.gov/Archives/edgar/data/98677/000110465926021621/R3.htm) and into [common stock and paid-in capital](https://www.sec.gov/Archives/edgar/data/98677/000110465926021621/R12.htm). That is more than twice the \$26.0 million of cash dividends for the year. The cash dividends lowered total equity, and the stock dividend did not.
+
 A **large stock dividend** (more than 20% to 25%) is likely to reduce the market price per share, much like a split, so it is recorded at **par value** only. If Cub instead declares a 50% stock dividend of 50,000 shares, it debits Retained Earnings and credits Common Stock Dividend Distributable for \$50,000 (50,000 × \$1).
+
+```drawing
+# Five times the shares for a sixth of the amount
+text: What each of Cub's two dividends takes out of retained earnings. The 10% dividend, 10,000 shares at their $30 fair value, takes $300,000. The 50% dividend, 50,000 shares at their $1 par value, takes $50,000.
+slide: far/9.4/large/3
+stack max=300000 Small, 10%: 10,000 shares at their $30 __fair value__
+- gray 300000 $300,000
+stack max=300000 Large, 50%: 50,000 shares at their $1 __par value__
+- green 50000 $50,000
+```
 
 <MultipleChoice id="MCQ-FAR-00467">
 
@@ -844,6 +963,8 @@ A **stock split** increases the number of shares outstanding and reduces the par
 | Shares outstanding | 100,000 | 200,000 |
 | Par value per share | \$10 | \$5 |
 | Total par value | \$1,000,000 | \$1,000,000 |
+
+In March 2021, the paint maker Sherwin-Williams split its stock 3 for 1 and [cut the par value](https://www.sec.gov/Archives/edgar/data/89800/000119312521067572/d133201d8k.htm) of each share from \$1.00 to 33 1/3 cents. Three times the shares at a third of the par is the same total, so common stock on its [balance sheet](https://www.sec.gov/Archives/edgar/data/89800/000008980021000016/R5.htm) was about \$90 million both before and after the split.
 
 If the par value is **not** changed, the transaction is a stock split effected in the form of a dividend: the par value of the new shares is transferred to Common Stock, as for a large stock dividend.
 
