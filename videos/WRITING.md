@@ -31,7 +31,7 @@ You write scripts for CPA Bear's video series: lessons of 7 to 10 minutes for so
 
 ## The next format (a pilot)
 
-Three videos try another format, which the project's owner asked for: FAR 2.3, AUD 12.3, and REG 5.1. Until it is approved, the other videos keep the rules above. What differs:
+Three videos try another format, which the project's owner asked for: FAR 2.3, AUD 12.3, and REG 5.1. Until it is approved, the other videos keep the rules above, and a change to the kit is built, checked, and rendered on these three alone. Once the owner approves the format, build all the others on the changed kit and check them before the merge, which renders every voiced video again. What differs:
 
 - **Begin with the topic.** The hook says what it is, in a sentence or two, and what it is for. Then comes a real company that viewers know, with its own figures. A bear company comes after that, for the numbers to work with.
 - **Real companies wherever one fits,** two to four in a video, each to show one thing: what it looks like, where the line is, or what a mistake costs. Open the company's own filing or the court's opinion first, take the figures from there, and name the source on screen in `small`. Say what a source says and no more. When a filing gives no reason, say so.
