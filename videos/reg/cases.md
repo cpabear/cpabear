@@ -8,7 +8,7 @@ What the videos may say about real companies, courts, and official figures. Each
 - **People.** Where "Careful" says not to name somebody, that person is a private individual.
 - **Quotes from long SEC filings** were read in short pieces, so a long one may be joined from pieces that follow each other. Read it again at the source before a slide quotes more than one sentence.
 - **IRS Publications 4801 and 5385** are estimates that the IRS makes from samples, for tax year 2023, the newest there is. Say "about", round them, and give the year. There were about 160.6 million individual returns for 2023, which every percentage of "all returns" uses. The law has changed since, and "Careful" says where that matters.
-- **Look again before a video is recorded** at what was still open: Coca-Cola's appeal (1.5), FedEx's refund (2.6), the bills on wash sales and digital assets (6.4, 8.5), and Lehman's payments (4.7 and its neighbors).
+- **Look again before a video is recorded** at what was still open: Coca-Cola's appeal (1.5), FedEx's refund (2.6), the bills on wash sales and digital assets (6.4, 8.5), and Lehman's payments (4.5).
 
 ## 0.1 How the REG exam works
 ### The AICPA's own pass rate (no logo)
@@ -529,7 +529,7 @@ Dropped: Taylor v. Caldwell (the music hall that burned). I could not open the o
 Dropped: Twitter v. Musk (it never came to a decision, and it is about a living public figure). Adobe and Figma (as I understand it, the $1 billion fee was owed because regulators would not clear the deal and not for a breach, so it is not liquidated damages; I did not open a source).
 
 ## 3.8 Goods change the rules
-### Gateway and the terms in the box (logo: gateway)
+### Gateway and the terms in the box (no logo found)
 - What happened: Gateway sold computers and put a page of terms in the box. The page said that keeping the computer for more than five days meant agreeing to it, including to settle fights by arbitration and not in court. A buyer sued. In 2000, a federal court in Kansas said that the terms in the box were not part of the deal.
 - What it shows: The battle of the forms when one side is not a merchant. Added terms are only proposals, and they stay out unless the buyer expressly agrees. Keeping the computer was not agreeing.
 - Quote, exact: "Because plaintiff is not a merchant, additional or different terms contained in the Standard Terms did not become part of the parties' agreement unless plaintiff expressly agreed to them."
@@ -651,7 +651,7 @@ Left out on purpose: Sports Authority (565 B.R. 292), where suppliers and lender
 - Careful: Do not say that creditors were paid in full. Delta is a corporation, and the video is mostly about a person, so use this only in the scene about the three chapters.
 - Source: https://www.sec.gov/Archives/edgar/data/27904/000119312508032611/d10k.htm (opened, yes) and https://ir.delta.com/news/news-details/2007/Court-Confirms-Delta-Air-Lines-Plan-of-Reorganization/default.aspx (opened, yes)
 
-### Canoo: chapter 7, and gone (logo: see Logos)
+### Canoo: chapter 7, and gone (no logo found)
 - What happened: Canoo made electric vans. On January 17, 2025, it filed under chapter 7. A trustee took over from its board, to sell what it had and pay the people it owed.
 - What it shows: Chapter 7 is a liquidation. A trustee takes control, the assets are sold, and the company does not come back. A corporation gets no discharge in chapter 7.
 - Quote, exact: "The assets of the Debtors will be liquidated and claims paid in accordance with the Bankruptcy Code."
@@ -659,7 +659,7 @@ Left out on purpose: Sports Authority (565 B.R. 292), where suppliers and lender
 - Careful: I have no source for what the creditors got, so do not say. The filing does not itself say that it stopped work.
 - Source: https://www.sec.gov/Archives/edgar/data/1750153/000162828025001918/goev-20250117.htm (opened, yes)
 
-### Spare: Circuit City, whose chapter 11 did not save it (logo: see Logos)
+### Spare: Circuit City, whose chapter 11 did not save it (no logo found)
 - What happened: Circuit City, the electronics store, filed under chapter 11 in November 2008. On January 16, 2009, it said that it would close and sell everything. It had 567 stores in the United States and more than 30,000 employees.
 - What it shows: Many chapter 11 cases end in a sale of everything. The chapter is a chance to reorganize, not a promise.
 - For the slide's source line: Circuit City Stores, press release, January 16, 2009

@@ -1,0 +1,10 @@
+{
+  "teresa": {"shape": "square", "heads": [[0.325, 0.035]], "bears": ["brown"], "shows": "A brown bear in a gray sweater and green gardening gloves stands proudly in front of a neat garden with a low round hedge and one small tree, and leans on a gray garden rake."},
+  "garbage-truck": {"shape": "square", "shows": "One big gray garbage truck with a green cab and a rounded back with its loading door open, and two green trash bins on wheels standing beside it, on a tile of gray road. No logo and no words."},
+  "excavator": {"shape": "square", "shows": "One green excavator with black tracks and a gray digging arm and bucket resting on a small pile of brown earth, on a tile of grass."},
+  "mowers": {"shape": "square", "shows": "Two green riding lawn mowers with black seats and small black wheels, parked side by side on a tile of freshly cut grass with light and dark stripes."},
+  "pickup": {"shape": "square", "heads": [[0.7, 0.2]], "bears": ["brown"], "shows": "An older brown bear with gray fur around its mouth, in a green plaid shirt, hands a car key to a younger brown bear in a gray sweater, in front of a big used dark green pickup truck with an empty bed and a small dent in its door."},
+  "trailer": {"shape": "square", "shows": "One small open gray equipment trailer with two wheels, low mesh sides, and a ramp folded up at its back, standing alone on a tile of grass, with a single garden spade lying in it."},
+  "loader": {"shape": "square", "shows": "One small, compact green skid-steer loader with four thick black wheels, a cage around its seat, and a wide gray bucket held low at its front, full of brown earth, on a tile."},
+  "paving": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a green safety vest and a white hard hat drives a small gray road roller over fresh dark gray asphalt that covers half of a yard, with bare brown ground on the other half."}
+}
