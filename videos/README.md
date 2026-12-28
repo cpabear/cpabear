@@ -265,16 +265,18 @@ Arrows, measures, and notes stay, so by the end the chart tells the whole story.
 
 ### Pictures
 
-A video's own pictures are 3D scenes in the look of the site's bears (3D bears in [DESIGN.md](../DESIGN.md)), made with GPT Image 2.6. `pictures.json`, in the video's folder, says what each one shows, and `tools/pictures.py` makes them, for about 2 cents each with two to choose from:
+A video's own pictures are 3D scenes in the look of the site's bears (3D bears in [DESIGN.md](../DESIGN.md)), made with GPT Image 2.6. `pictures.json`, in the video's folder, says what each one shows, and `tools/pictures.py` makes them, one of each, for about 2 cents:
 
 ```bash
 python videos/tools/pictures.py send far/2-3-discontinued-operations    # asks for the ones that are missing, in one batch
 python videos/tools/pictures.py collect                                 # waits, usually a few minutes, and lays them out
-python videos/tools/pictures.py pick far/2-3-discontinued-operations cafe=1 tea=2
+python videos/tools/pictures.py pick far/2-3-discontinued-operations cafe tea
 ```
 
 It needs `OPENAI_API_KEY`, `ffmpeg`, and Playwright. The style and the colors are in the tool, so a description only says who is there, what they do, and with what. Then use a picture by its name: in `cards`, in an `svg`, or as an `image` beside the words.
 
+- **One of each.** There will be hundreds, so ask once, look at what came back, and ask again (`send ... --only cafe`) only for one that is wrong, after fixing its description. Ask for a choice (`--count 2`) only when the project's owner wants one.
+- **Use one again.** Before describing a common thing, such as a clipboard, a calendar, a bank, or an office, look for it in the other videos (`ls videos/*/*/*.webp`), and copy the file and its entry in `pictures.json`. `send` skips a picture that is there.
 - **Real companies.** Show what the company does (a van, a shared office, a film camera), never its logo, its colors, or its product's packaging.
 - **People** are bears. Mia is the panda and Owen the brown bear in REG 5.1: keep each one the same through a video.
 - **Size.** Leave white space around a picture. Beside words, it is about 500px wide (`image cafe 1:1 w=500` after `[left 38]`), and in `cards` about 200px tall for four and 280px for two.

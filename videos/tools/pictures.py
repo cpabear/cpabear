@@ -2,8 +2,8 @@
 
     python videos/tools/pictures.py send far/2-3-discontinued-operations ...     # asks for the pictures that are missing
     python videos/tools/pictures.py send far/2-3-... --only cafe,tea              # asks for these again
-    python videos/tools/pictures.py collect                                       # waits for them, and lays them out to choose from
-    python videos/tools/pictures.py pick far/2-3-... cafe=2 tea=1                 # keeps one of each, trimmed, in the video's folder
+    python videos/tools/pictures.py collect                                       # waits for them, and lays them out to look at
+    python videos/tools/pictures.py pick far/2-3-... cafe tea                     # keeps the newest of each, trimmed, in the video's folder
 
 What each picture shows is in `pictures.json` in the video's folder:
 
@@ -14,8 +14,12 @@ site's own picture of each, so they look the same everywhere. A picture without 
 they do, and with what, in a few objects with simple shapes. Leave out the style, the colors that do not matter, and any
 words: STYLE below has those rules, which come from "3D bears" in DESIGN.md and "Generated images" in AGENTS.md.
 
-Low quality and a transparent background, always, and always a batch: it costs half, about a cent a picture, and is
-usually back in a few minutes. Needs OPENAI_API_KEY. The candidates wait in videos/build/pictures, which Git ignores.
+One of each picture, to keep the cost down: look at it, and only if it is wrong, say what was wrong in `shows` and ask
+for that one again with --only. The new one gets the next number, so the two can be compared, and `cafe=1` picks the
+older. Use --count for more at once only when the project's owner asks for a choice.
+
+Low quality and a transparent background, always, and always a batch: it costs half, about 2 cents a picture, and is
+usually back in a few minutes. Needs OPENAI_API_KEY. The pictures wait in videos/build/pictures, which Git ignores.
 """
 
 import argparse
@@ -102,7 +106,7 @@ def send(videos, only, count):
     WAIT.mkdir(parents=True, exist_ok=True)
     waiting = json.loads(BATCHES.read_text()) if BATCHES.exists() else []
     BATCHES.write_text(json.dumps([*waiting, batch["id"]]))
-    print(f"Asked for {len(lines)} pictures, {count} of each: {batch['id']}")
+    print(f"Asked for {len(lines)} pictures{f', {count} of each' if count > 1 else ''}: {batch['id']}")
 
 
 def collect():
@@ -126,7 +130,8 @@ def collect():
                 video, picture = got["custom_id"].split(":")
                 videos.add(video)
                 (WAIT / video).mkdir(parents=True, exist_ok=True)
-                for n, one in enumerate(answer["data"], 1):
+                before = [int(p.stem.rsplit("-", 1)[1]) for p in (WAIT / video).glob(f"{picture}-[0-9]*.png")]
+                for n, one in enumerate(answer["data"], max(before, default=0) + 1):
                     (WAIT / video / f"{picture}-{n}.png").write_bytes(base64.b64decode(one["b64_json"]))
                 used = answer.get("usage", {})
                 spent["out"] += used.get("output_tokens", 0)
@@ -141,9 +146,9 @@ def collect():
 
 
 def sheet(video):
-    """All of a video's candidates on one picture, by name and number."""
+    """All that came back for a video on one picture, by name and number."""
     page = WAIT / video / "sheet.html"
-    cells = "".join(f'<figure><img src="{p.name}"><figcaption>{p.stem}</figcaption></figure>' for p in sorted((WAIT / video).glob("*-[0-9].png")))
+    cells = "".join(f'<figure><img src="{p.name}"><figcaption>{p.stem}</figcaption></figure>' for p in sorted((WAIT / video).glob("*-[0-9]*.png")))
     page.write_text(f"<style>body{{margin:20px;display:grid;grid-template-columns:repeat(6,1fr);gap:16px;font:20px sans-serif;background:#fff}}figure{{margin:0;text-align:center}}img{{width:100%;height:270px;object-fit:contain}}</style>{cells}")
     subprocess.run(["node", "-e", f"""
 const {{ chromium }} = require("playwright");
@@ -154,7 +159,8 @@ await p.goto("file://{page}"); await p.waitForTimeout(500); await p.screenshot({
 
 def pick(video, choices):
     for choice in choices:
-        name, n = choice.split("=")
+        name, _, n = choice.partition("=")
+        n = n or max((int(p.stem.rsplit("-", 1)[1]) for p in (WAIT / video).glob(f"{name}-[0-9]*.png")), default=1)
         source, to = WAIT / video / f"{name}-{n}.png", HERE / video / f"{name}.webp"
         # Trims the clear margin: the box around everything that is more than barely there, and two pixels more.
         wide = struct.unpack(">I", source.read_bytes()[16:20])[0]
@@ -170,7 +176,7 @@ def pick(video, choices):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     jobs = parser.add_subparsers(dest="job", required=True)
-    one = jobs.add_parser("send"); one.add_argument("videos", nargs="+"); one.add_argument("--only", type=lambda s: s.split(",")); one.add_argument("--count", type=int, default=2)
+    one = jobs.add_parser("send"); one.add_argument("videos", nargs="+"); one.add_argument("--only", type=lambda s: s.split(",")); one.add_argument("--count", type=int, default=1)
     jobs.add_parser("collect")
     one = jobs.add_parser("pick"); one.add_argument("video"); one.add_argument("choices", nargs="+")
     a = parser.parse_args()
