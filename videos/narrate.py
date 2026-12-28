@@ -55,13 +55,14 @@ PRICE = 13  # dollars for a million characters, in December 2026
 ASK_AT = 900_000  # characters sent in all, a little under $12: ask the project's owner before going past it
 SENT = KEPT.parent / "voxtral-characters.txt"  # how many were in each request
 
-LEAD_IN = 3.0  # silence before the first word, while the title card shows
+LEAD_IN = 4.70  # silence before the first word, while the title card shows
 SCENE_GAP = 1.1  # between scenes, at least
 # A slide stays a little after its last sentence, so there is time to take it in: this long after the last word, and
 # after the last thing that came onto it. The next slide is there this long before its first word.
 READ, SEEN, AHEAD = 1.5, 2.8, 0.45
 TAIL = 3.0  # after the last word
-OPENING, OPENS_AT = Path(__file__).parent / "kit/opening.flac", 0.3  # the short sound under every title card, at the level it is heard, and when it begins: as the bear jumps
+OPENING = Path(__file__).parent / "kit/opening.mp3"  # the music under every title card
+QUIET_START, MUSIC = 0.35, -23  # the seconds of it to leave out, before its first note, and how loud it is, in LUFS
 STILL = 0.003  # the level of a pause in a recording
 LOUDNESS = -16  # LUFS
 CAPTION_LENGTH = 74  # characters in one caption, over two lines
@@ -532,14 +533,24 @@ def save(audio, path: Path):
     raw.unlink()
 
 
-def open_with_sound(path: Path):
-    """Puts the opening sound under the title card, before the voice begins. The voice stays exactly as it is."""
+def open_with_music(path: Path, slide: float):
+    """Puts the opening music under the title card. It drops as the first slide comes, stays well under the first words, and
+    fades out in about three seconds. The voice sounds as it did."""
+    decode = ["ffmpeg", "-nostdin", "-v", "error", "-ss", str(QUIET_START), "-i", str(OPENING), "-ar", str(RATE), "-ac", "2", "-f", "f32le", "-"]
+    music = np.frombuffer(subprocess.run(decode, capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
+    heard = path.with_name("opening.wav")
+    sf.write(heard, music[: int(slide * RATE)], RATE, subtype="FLOAT")
+    said = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", str(heard), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True, check=True).stderr
+    heard.unlink()
+    loudness = float(re.findall(r"I:\s+(-[\d.]+) LUFS", said)[-1])
+    at = np.arange(len(music)) / RATE
+    ease = lambda a, b: 0.5 + 0.5 * np.cos(np.pi * np.clip((at - a) / (b - a), 0, 1))
+    curve = np.minimum(at / 0.01, 1) * (0.22 + 0.78 * ease(slide - 0.05, LEAD_IN + 0.1)) * ease(LEAD_IN + 0.6, LEAD_IN + 3.2)
     voice, _ = sf.read(path, dtype="float32")
-    sound, rate = sf.read(OPENING, dtype="float32")
-    begins = int(OPENS_AT * RATE)
-    assert rate == RATE and sound.ndim == 1 and begins + len(sound) < (LEAD_IN - 0.3) * RATE, "opening.flac has to be mono, at 48 kHz, and over before the voice begins"
-    voice[begins : begins + len(sound)] += sound
-    sf.write(path, voice, RATE)
+    both = np.repeat(voice[:, None], 2, axis=1) * np.float32(0.5**0.5)  # as loud from two channels as it was from one
+    length = min(len(both), len(music))
+    both[:length] += (music * curve[:, None] * 10 ** ((MUSIC - loudness) / 20))[:length].astype(np.float32)
+    sf.write(path, both, RATE)
 
 
 def main(folder: Path, draft: bool):
@@ -619,8 +630,6 @@ def main(folder: Path, draft: bool):
 
     audio = np.concatenate(track)
     save(audio, out / "narration.wav")
-    if OPENING.exists():
-        open_with_sound(out / "narration.wav")
 
     # Scenes change in the middle of the gap between them, on a whole frame.
     total = round(np.ceil(len(audio) / RATE / FRAME) * FRAME, 3)
@@ -628,6 +637,7 @@ def main(folder: Path, draft: bool):
     for (_, _, end), (_, begin, _) in zip(spans, spans[1:]):
         edges.append(round(round((begin - AHEAD) / FRAME) * FRAME, 3))
     edges.append(total)
+    open_with_music(out / "narration.wav", edges[0])
     timing = {name: (edges[i], round(edges[i + 1] - edges[i], 3)) for i, (name, _, _) in enumerate(spans)}
 
     payload = {n: {"start": timing[n][0], "end": round(sum(timing[n]), 3), **cues[n]} for n in timing}

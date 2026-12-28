@@ -47,6 +47,7 @@ The repository is a monorepo of npm workspaces. Run every command from its root.
 | `apps/web/` | The site and its Worker |
 | `apps/mobile/` | The Android and iOS app, in React Native with Expo (see [its README](apps/mobile/README.md)) |
 | `packages/core/` | TypeScript that the site, the Worker, and the mobile apps share, free of React and browser APIs |
+| `videos/` | The video series: each video's script and captions, and the scripts that voice, build, and render them (see [its README](videos/README.md)). Its audio file, `videos/kit/opening.mp3`, is only for these videos and is not licensed for any other use |
 | `wrangler.jsonc` | Cloudflare Workers configuration for production and preview deployments |
 | `AGENTS.md` | Conventions for contributors and AI agents, including the AI agent policy |
 | `DESIGN.md` | The colors, logo, wordmark, and typefaces |
