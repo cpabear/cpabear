@@ -114,7 +114,7 @@ mark > span { position: relative; }
 .rows .n { color: var(--quiet); } .rows .sub { display: block; }
 /* The pen: a circle around words or a line under them (see pen.mjs), behind the words it marks */
 .penned { position: relative; display: inline-block; white-space: nowrap; isolation: isolate; } .ink { fill: none; stroke: var(--green); stroke-linecap: round; } svg.ink { position: absolute; left: 0; top: 0; z-index: -1; width: 1px; height: 1px; overflow: visible; }
-.ink.highlight { fill: var(--marker); stroke: none; } .yellow { --marker: #fef925; } .yellow mark > i { background: var(--marker); }
+.ink.highlight { fill: var(--marker); stroke: none; } .ink.yellow { fill: #fef925; } .ink.black { stroke: var(--text); }
 /* The words that the voice is on (see kit.js): a light passes through them */
 .say { --at: -400px; --mix: 0%; --here: calc(var(--at) - var(--from)); --light: #a9b0b8; background: linear-gradient(90deg, currentColor calc(var(--here) - 170px), var(--light) var(--here), currentColor calc(var(--here) + 170px)); -webkit-background-clip: text; background-clip: text; }
 .say.green { --light: #00c45a; }
@@ -261,7 +261,7 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .picture { flex: none; } .row:has(> .col > .picture:only-child) { align-items: center; } .picture img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .picture.empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5em; padding: 0 1.2em; border: 3px dashed #a7adb5; border-radius: 14px; font-size: 30px; text-align: center; } .picture.empty .icon { width: 1.8em; height: 1.8em; stroke-width: 1.4; color: var(--quiet); }
 .art { align-self: center; display: block; }
-.eq .q { margin-left: 1.2em; }
+.eq .q { margin-left: 1.2em; } .eq .penned:has(.circle) { margin: 0 0.6em; }
 .plot, .legend, .tl, svg.line, .stk .under, .stk .at, .blocks + *, .wire span, .down span, .label { font-size: calc(36px * max(var(--k, 1), 0.89)); }
 
 /* An arrow-shaped band: pale at its start, full at its tip (see flow in kit.js) */

@@ -65,6 +65,8 @@
         const span = document.createElement("span");
         span.className = `say ${STYLE}`; span.textContent = word;
         text.before(span); words.push(span);
+        const under = parent.closest(".penned")?.querySelector(":scope > .ink.highlight") ?? (parent.closest(".lit") && parent.closest(".lit[data-t]"));
+        if (under) span.over = [Number(under.dataset.t), Number(under.dataset.out ?? 1e9)];
       }
       text.remove();
     }
@@ -76,7 +78,9 @@
       const box = text.getBBox(), base = fills.get(text), id = `say-${++grads}`, svg = text.closest("svg");
       const stops = { read: [INK, UNREAD], greenread: [INK, "#00ab4f", UNREAD], green: [base, "#00c45a", base], magic: ["#73777d", INK, "#73777d"] }[STYLE] ?? [base, "#a9b0b8", base];
       svg.insertAdjacentHTML("afterbegin", `<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="-9999" x2="-9998" y1="0" y2="0">${stops.map((c, i) => `<stop offset="${i / (stops.length - 1)}" stop-color="${c}" />`).join("")}</linearGradient>`);
-      return { text, base, id, box, grad: svg.querySelector(`#${id}`) };
+      const inks = []; for (let e = text.previousElementSibling; e?.matches("g.ink"); e = e.previousElementSibling) inks.push(e);
+      const under = inks.find((e) => e.matches(".highlight"));
+      return { text, base, id, box, grad: svg.querySelector(`#${id}`), over: under && [Number(under.dataset.t), Number(under.dataset.out ?? 1e9)] };
     }) });
   };
   const UNREAD = "#73777d";
@@ -94,7 +98,13 @@
         if (again === Infinity) break;
       }
     };
-    const fill = (on) => { set({ webkitTextFillColor: on ? "transparent" : "currentColor" }, on ? from : until); for (const { text, base, id } of shapes) tl.set(text, { fill: on ? `url(#${id})` : base }, on ? from : until); };
+    const fill = (on) => {
+      if (!on) { set({ webkitTextFillColor: "currentColor" }, until); for (const { text, base } of shapes) tl.set(text, { fill: base }, until); return; }
+      const lit = (over) => over && over[0] < until && over[1] > from, free = words.filter((w) => !lit(w.over));
+      if (free.length) tl.set(free, { webkitTextFillColor: "transparent" }, from);
+      for (const w of words) if (lit(w.over) && w.over[0] > from + 0.3) { tl.set(w, { webkitTextFillColor: "transparent" }, from); tl.set(w, { webkitTextFillColor: "currentColor" }, w.over[0]); }
+      for (const { text, base, id, over } of shapes) if (!lit(over)) tl.set(text, { fill: `url(#${id})` }, from); else if (over[0] > from + 0.3) { tl.set(text, { fill: `url(#${id})` }, from); tl.set(text, { fill: base }, over[0]); }
+    };
     if (/^(shine|green|magic)$/.test(STYLE)) {
       fill(true); pass(Math.max(0.9, (long + wide * 2) / 1150), 0.8, [-wide, wide]); fill(false);
     } else if (/read/.test(STYLE)) {
@@ -194,7 +204,7 @@
   const gray = (el) => getComputedStyle(el).color === GRAY;
   const waiting = [...document.querySelectorAll(".board *")].filter((el) => (el.matches("text, tspan") ? getComputedStyle(el).fill === GRAY : !el.closest("svg") && gray(el) && (faint.has(el) || !gray(el.parentElement))) && wakes(el) >= 0);
   // Gray text on a highlight is hard to read, so it darkens as the highlight comes.
-  const inked = new Map();
+  const inked = new Map(), goes = new Map(); // and turns gray again when a stroke of the pen leaves
   for (const el of document.querySelectorAll(".lit[data-t], mark > i[data-t]")) {
     const lit = el.matches("mark > i") ? [el.nextElementSibling] : [el, ...el.querySelectorAll("span")];
     for (const part of lit) if (gray(part)) inked.set(part, Number(el.dataset.t) + 0.1);
@@ -202,14 +212,15 @@
   for (const el of document.querySelectorAll(".ink.highlight[data-t]")) {
     let words = el.matches("g") ? el.nextElementSibling : el.parentElement;
     while (words?.matches("g.ink")) words = words.nextElementSibling;
-    if (el.matches("g") ? words?.matches("text") && getComputedStyle(words).fill === GRAY : gray(words)) inked.set(words, Number(el.dataset.t) + 0.1);
+    if (el.matches("g") ? words?.matches("text") && getComputedStyle(words).fill === GRAY : gray(words)) { inked.set(words, Number(el.dataset.t) + 0.1); if (el.dataset.out) goes.set(words, Number(el.dataset.out)); }
   }
   for (const el of waiting) {
     const key = el.matches("text, tspan") ? "fill" : "color", t = wakes(el);
-    if (inked.has(el) && inked.get(el) < t + 0.6) { inked.delete(el); gsap.set(el, { color: INK }); }
+    if (inked.has(el) && inked.get(el) < t + 0.6) { if (!goes.has(el)) inked.delete(el); gsap.set(el, { [key]: INK }); }
     else tl.fromTo(el, { [key]: INK }, { [key]: "#606770", duration: WAKES, ease: "none" }, t);
   }
   for (const [el, t] of inked) enter.ink(el, t);
+  for (const [el, t] of goes) { const key = el.matches("text, tspan") ? "fill" : "color"; tl.fromTo(el, { [key]: INK }, { [key]: "#606770", duration: 0.35, ease: "none", immediateRender: false }, t); }
   // The line that the voice is on: a light passes over its words, again and again, until the voice moves on.
   for (const board of STYLE ? document.querySelectorAll(".board:not(.outro)") : []) {
     const lines = new Map(), ends = Number(board.dataset.endAt) - 0.3;

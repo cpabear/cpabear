@@ -66,3 +66,6 @@ export function arrow([x1, y1], [x2, y2], { weight = 5, seed = "", bend = 0.16, 
   };
   return pieces(shaft, weight, p) + barbs([...shaft].reverse()) + (both ? barbs(shaft) : "");
 }
+
+/** An arrow at the start of a line, from the space before it. */
+export const pointer = ({ x, y, h }, { gap = 18, long = 74, ...how } = {}) => arrow([x - gap - long, y + h / 2 + 5], [x - gap, y + h / 2 + 1], { head: 22, bend: -0.05, ...how });

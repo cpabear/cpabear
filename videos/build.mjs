@@ -52,23 +52,25 @@ const seconds = (cue, offset = 0) => {
   cued.add((time + Number(offset)).toFixed(3));
   return time + Number(offset);
 };
-const CUE = /^@([a-z]\w*)([+-][\d.]+)?(!)?\s*/i;
+const CUE = /^@([a-z]\w*)([+-][\d.]+)?(?:=([a-z]+))?(!)?\s*/i;
 const kept = new Set(); // the times of cues marked with !, whose parts do not show before them
-/** Takes a leading @cue off a text. */
+/** Takes a leading @cue off a text. The third part is the pen's style, when the cue has one: @cue=yellow. */
 const takeCue = (text) => {
   const m = CUE.exec(text);
   if (!m) return [null, text];
   const time = seconds(m[1], m[2]);
-  if (m[3]) kept.add(time.toFixed(3));
-  return [time, text.slice(m[0].length)];
+  if (m[4]) kept.add(time.toFixed(3));
+  return [time, text.slice(m[0].length), m[3]];
 };
 const COLORS = "green|gray|dark"; // green is for what the board is about, and the rest is neutral
 /** Takes a cue, flags such as (total) or (hl@cue), and a color off an item. */
 const take = (text) => {
   let [time, rest] = takeCue(text);
   const flags = {};
-  for (let m; (m = /^\((\w+|[?!])(?:@(\w+)([+-][\d.]+)?)?\)\s*/.exec(rest)); rest = rest.slice(m[0].length))
+  for (let m; (m = /^\((\w+|[?!])(?:@(\w+)([+-][\d.]+)?(?:=([a-z]+))?)?\)\s*/.exec(rest)); rest = rest.slice(m[0].length)) {
     flags[m[1]] = m[2] ? seconds(m[2], m[3]) : true;
+    if (m[4]) flags[`${m[1]}Style`] = m[4];
+  }
   if (time === null) [time, rest] = takeCue(rest);
   const m = new RegExp(`^(${COLORS})(?: |$)`).exec(rest);
   if (m) rest = rest.slice(m[0].length);
@@ -106,17 +108,21 @@ const pictureFile = (id) => {
   return null;
 };
 const pic = (id) => { const file = pictureFile(id); return file ? `<img class="pic" src="${file}" alt="" />` : `<span class="pic empty">${icon("image")}</span>`; };
-/** A stroke of the pen, to show what the voice is on: ((@cue $400)) marks a figure, and __@cue words__ marks words. The
-    script's "marks" says how each is drawn: circle, underline, highlight, or yellow, which is a yellow highlight. Its
-    place is kept here, and it is drawn there once the board has its size (see kit/pen.mjs). With "svg", it is for a drawing. */
-const [FIGURE, WORDS] = (meta.marks ?? "circle highlight").split(/\s+/);
-for (const shape of [FIGURE, WORDS]) if (!["circle", "underline", "highlight", "yellow"].includes(shape)) fail(`marks: "${shape}" is not circle, underline, highlight, or yellow`);
+/** A stroke of the pen, to show what the voice is on. Each kind means one thing, the same in every video:
+      ((@cue $400))         a green circle: the figure that the voice says
+      ((@cue=black $300))   a black circle: a figure to compare it with, such as last year's
+      __@cue words__        the green highlighter: the words that matter
+      __@cue=yellow words__ the yellow highlighter: a trap, a limit, or a "no", which people get wrong
+      __@cue=line words__   a green underline: words quoted exactly
+      __@cue=arrow words__  an arrow at the row: the line to look at, such as a total
+    Its place is kept here, and it is drawn there once the board has its size (see kit/pen.mjs). With "svg", it is for a drawing. */
+const PENS = { circle: "circle", black: "circle", highlight: "highlight", yellow: "highlight", line: "underline", arrow: "pointer" };
 const strokes = [];
-const stroke = (shape, t, { svg = false, stay = false, ...how } = {}) => {
+const stroke = (style, t, { svg = false, stay = false, shape = PENS[style], ...how } = {}) => {
+  if (!shape) return fail(`${scene.id}: the pen has no style "${style}" (it has ${Object.keys(PENS).join(", ")})`), "";
   const tag = svg ? "g" : "svg";
-  const drawnAs = shape === "yellow" ? "highlight" : shape;
-  strokes.push({ shape: drawnAs, svg, ...how });
-  return `<${tag} class="ink ${drawnAs}"${fx(t, "pen", shape === "circle" ? 0.6 : 0.45)}${stay ? " data-stay" : ""} data-stroke="${strokes.length - 1}"></${tag}>`;
+  strokes.push({ shape, svg, ...how });
+  return `<${tag} class="ink ${shape}${/black|yellow/.test(style) ? ` ${style}` : ""}"${fx(t, "pen", shape === "circle" ? 0.6 : 0.45)}${stay ? " data-stay" : ""} data-stroke="${strokes.length - 1}"></${tag}>`;
 };
 /** Bold, highlights, strikes, colors, icons, pictures, and line breaks. */
 const inline = (text, time = null) => {
@@ -125,12 +131,12 @@ const inline = (text, time = null) => {
     const when = t ?? (time ?? boardStart + 0.35) + 0.5;
     return tag === "mark" ? `<mark><i${fx(when, "grow", 0.45)}></i><span>${rest}</span></mark>` : `<span class="struck">${rest}<i${fx(when, "grow", 0.4)}></i></span>`;
   };
-  const drawn = (shape) => (_, body) => { const [t, rest] = takeCue(body); return `<span class="penned">${stroke(shape, t ?? (time ?? boardStart + 0.35) + 0.5)}${rest}</span>`; };
+  const drawn = (shape) => (_, body) => { const [t, rest, style] = takeCue(body); return `<span class="penned">${stroke(style ?? shape, t ?? (time ?? boardStart + 0.35) + 0.5)}${rest}</span>`; };
   return escape(text)
     .replace(/==(.+?)==/g, mark("mark"))
     .replace(/~~(.+?)~~/g, mark("strike"))
-    .replace(/\(\((.+?)\)\)(?!\))/g, drawn(FIGURE))
-    .replace(/__(?=[^_])(.+?)__/g, drawn(WORDS))
+    .replace(/\(\((.+?)\)\)(?!\))/g, drawn("circle"))
+    .replace(/__(?=[^_])(.+?)__/g, drawn("highlight"))
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
     .replace(/(?<![a-z]):([a-z][a-z0-9-]+):(?!\w)/g, (_, id) => icon(id))
     .replace(/!\[([\w-]+)\]/g, (_, id) => pic(id))
@@ -517,7 +523,7 @@ const BLOCKS = {
     };
     const times = step(items, t + 0.4, 0.5);
     // (ring@cue), (hl@cue), and (line@cue) put a circle, a highlight, or a line on a label's words.
-    const marked = (flags, i) => (i ? "" : [["ring", FIGURE], ["hl", WORDS], ["line", "underline"]].filter(([flag]) => typeof flags[flag] === "number").map(([flag, shape]) => stroke(shape, flags[flag], { svg: true, stay: flag === "hl" })).join(""));
+    const marked = (flags, i) => (i ? "" : [["ring", "circle"], ["hl", "highlight"], ["line", "line"]].filter(([flag]) => typeof flags[flag] === "number").map(([flag, style]) => stroke(flags[`${flag}Style`] ?? style, flags[flag], { svg: true })).join(""));
     items.forEach((item, n) => {
       const [spec, text] = item.rest.split(/\s*;;\s*/);
       const [oo, body] = options(spec);
@@ -525,7 +531,7 @@ const BLOCKS = {
       const noted = /^(ring|arrow|span|note)\s+(.*)$/.exec(body);
       if (noted) {
         const time = times[n], seed = `${scene.id}${n}`, ends = [...noted[2].matchAll(/(-?[\d.]+),(-?[\d.]+)/g)].map((m) => [x(+m[1]) + Number(oo.dx ?? 0), y(+m[2]) + Number(oo.dy ?? 0)]);
-        const draws = (shape, how) => stroke(shape, time, { svg: true, stay: shape === "arrow", seed, ...how });
+        const draws = (shape, how) => stroke("circle", time, { svg: true, stay: shape === "arrow", seed, shape, ...how });
         // "date 8" is the label on the axis at 8
         const date = /(?:^| )date (-?[\d.]+)$/.exec(noted[2]), label = date && ticks.find(([v]) => v === +date[1])?.[1];
         if (date && !label) return fail(`${scene.id}: the chart has no date at ${date[1]} for the pen`);
@@ -696,7 +702,7 @@ const BLOCKS = {
     // <arrow x="150" y="26" width="1418" class="green" data-at="fwd" text="Tracing goes forward" />, a band shaped like an
     // arrow, which grows from its start to its tip at its cue. way="back" points it to the left, and x is its left end.
     // size="44" sets the size of its words, and what follows ;; in them is in regular weight.
-    const marked = raw.replace(/<text\b([^>]*?) (ring|hl|line)="([a-z]\w*)([+-][\d.]+)?"/gi, (_, attrs, how, cue, offset) => `${stroke({ ring: FIGURE, hl: WORDS, line: "underline" }[how], seconds(cue, offset), { svg: true })}<text${attrs}`);
+    const marked = raw.replace(/<text\b([^>]*?) (ring|hl|line)="([a-z]\w*)([+-][\d.]+)?(?:=([a-z]+))?"/gi, (_, attrs, how, cue, offset, style) => `${stroke(style ?? { ring: "circle", hl: "highlight", line: "line" }[how], seconds(cue, offset), { svg: true })}<text${attrs}`);
     const drawn = marked.replace(/<(bar|column)\b([^>]*?)\/>/g, (_, tag, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
       const [x, y, w, tall, color] = [+a.x, +a.y, +a.width, +(a.height ?? TALL), a.class ?? "gray"];
@@ -1072,7 +1078,7 @@ const html = `<!doctype html>
     <link rel="stylesheet" href="kit.css" />
   </head>
   <body>
-    <div id="root"${WORDS === "yellow" ? ' class="yellow"' : ""}${meta.spoken ? ` data-spoken="${meta.spoken}"` : ""} data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
+    <div id="root"${meta.spoken ? ` data-spoken="${meta.spoken}"` : ""} data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
       <audio id="voice" src="narration.wav" data-start="0" data-duration="${total}" data-track-index="0"></audio>
       ${strip}
       <div class="footer" data-out="${(lastScene.start - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>

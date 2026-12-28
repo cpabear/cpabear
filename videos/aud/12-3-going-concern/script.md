@@ -4,7 +4,6 @@ title: Going concern: // will it last another year?
 subtitle: From a falling cash balance to the words in the report
 bear: piggy
 voice: Rob
-marks: circle highlight
 spoken: shine
 links: Going Concern: the chapter, practice questions, and simulations
 ---
@@ -18,8 +17,8 @@ image telescope 1:1 w=500
 [right]
 big Going concern
 list plain
-- @what A company that can stay in business, // and pay its debts as they come due
-- @assume Its financial statements **assume** it
+- @what A company that can __@b1 stay in business__, // and __@b2 pay its debts__ as they come due
+- @assume Its financial statements __@b3 assume__ it
 - @ask So somebody has to check: // __@mg management first__, then the auditor
 --- @we
 # When the answer is bad
@@ -29,12 +28,12 @@ image coworking 5:4 w=500
 table WeWork, 2023 |
 - @w1 Loss for one quarter | ((@m1 $397 million))
 - @w2 Cash | ((@m2 $205 million))
-- @w3 August 8 | __@m3 Substantial doubt__
-- @w4 November 6 | __@m4 Bankruptcy__
+- @w3 August 8 | __@m3=line Substantial doubt__
+- @w4 __@w4+0.3 November 6__ | __@m4 Bankruptcy__
 small @w1 WeWork's results, and its filing with the SEC
 ```
 
-A going concern is [what] a company that can stay in business, and pay its debts as they come due. [assume] Financial statements assume that. It's why a delivery truck is on the balance sheet at its cost, less depreciation, and not at what it would bring in a quick sale. [ask] But sometimes that isn't a safe assumption, so somebody has to look ahead and check. [mg] Management does it first, and then the auditor does. [we] Here's what it looks like when the answer is bad. WeWork rents out shared offices, and SoftBank once valued it at $40 billion. [w1] In August 2023, it reported a loss of [m1] $397 million, for just one quarter. [w2] It had [m2] $205 million in cash. [w3] And it said that, quote, [m3] "substantial doubt exists about the company's ability to continue as a going concern." [w4] Three months later, it filed for [m4] bankruptcy. [title] In this video, we'll see how far ahead you look, which signs matter, and how you decide if a plan is good enough. Then we'll look at what goes in the notes, and in the auditor's report.
+A going concern is [what] a company that can [b1] stay in business, and [b2] pay its debts as they come due. [assume] Financial statements [b3] assume that. It's why a delivery truck is on the balance sheet at its cost, less depreciation, and not at what it would bring in a quick sale. [ask] But sometimes that isn't a safe assumption, so somebody has to look ahead and check. [mg] Management does it first, and then the auditor does. [we] Here's what it looks like when the answer is bad. WeWork rents out shared offices, and SoftBank once valued it at $40 billion. [w1] In August 2023, it reported a loss of [m1] $397 million, for just one quarter. [w2] It had [m2] $205 million in cash. [w3] And it said that, quote, [m3] "substantial doubt exists about the company's ability to continue as a going concern." [w4] Three months later, it filed for [m4] bankruptcy. [title] In this video, we'll see how far ahead you look, which signs matter, and how you decide if a plan is good enough. Then we'll look at what goes in the notes, and in the auditor's report.
 
 ## Meet Koala Inc. (koala)
 
@@ -44,50 +43,50 @@ A going concern is [what] a company that can stay in business, and pay its debts
 image store 1:1 w=480
 [right]
 table Koala Inc. |
-- @cash Cash on March 15 | ((@k1 $900,000))
+- @cash Cash on __@k0 March 15__ | ((@k1 $900,000))
 - @loss Lost each month | ((@k2 $70,000))
-- @loan November loan | ((@k3 $400,000))
-text @say The numbers are right, and the company might not live through the year
+- @loan __@k4 November__ loan | ((@k3 $400,000))
+text @say The numbers are right, and the company __@sy=yellow might not live__ through the year
 ```
 
-We'll follow one company from start to finish. Koala Inc. sells tents and hiking boots, and it isn't a public company. We're its auditors, and every number checks out. [cash] Today is March 15, and it has [k1] $900,000 in the bank. But look a little longer. [loss] It loses about [k2] $70,000 a month. [loan] And in November, it has to pay back a loan of [k3] $400,000. [say] So the numbers are right, and the company still might not live through the year.
+We'll follow one company from start to finish. Koala Inc. sells tents and hiking boots, and it isn't a public company. We're its auditors, and every number checks out. [cash] Today is [k0] March 15, and it has [k1] $900,000 in the bank. But look a little longer. [loss] It loses about [k2] $70,000 a month. [loan] And in [k4] November, it has to pay back a loan of [k3] $400,000. [say] So the numbers are right, and the company still [sy] might not live through the year.
 
 ## How far ahead you look (window)
 
 ```screen
 # One year, but from which day?
 timeline 0..14.6 pad=130
-- @ye 0 w=230 December 31 ;; Year 1
-- @av 2.5 March 15 ;; Available
-- @dec 12 w=230 __@x1 December 31__ ;; Year 2
+- @ye 0 w=230 __@x3 December 31__ ;; Year 1
+- @av 2.5 __@x4 March 15__ ;; Available
+- @dec 12 w=230 __@x1=yellow December 31__ ;; Year 2
 - @mar 14.5 __@x2 March 15__ ;; Year 3
 - @gs span green 2.5..14.5 Koala: one year from here
 - @is span gray row=2 0..12 PCAOB: no more than one year from the balance sheet
-note @gaap A public company's management counts the way Koala's does ;; Only its auditor's period is shorter
+note @gaap A public company's management counts __@x5 the way Koala's does__ ;; Only its auditor's period is shorter
 ```
 
-First, how far do you look ahead? Nobody can promise that a company will last forever, so there's a limit. [ye] The balance sheet date is December 31, Year 1. [av] Koala's statements will be available to be issued on March 15. [gs] Its management looks one year ahead from there, and so do we, [mar] to March 15 of Year 3. [is] For a public company, the PCAOB starts the auditor's clock at the balance sheet date, and it stops within one year. [dec] That's December 31, Year 2. [gaap] But the company's own management still uses the longer period, because that's GAAP. And what if Koala's management only looked as far as [x1] December? Then we ask it to keep going, to [x2] March 15. We don't do it for them. If it says no, we may not have enough evidence, and that can lead to a qualified opinion, or a disclaimer.
+First, how far do you look ahead? Nobody can promise that a company will last forever, so there's a limit. [ye] The balance sheet date is [x3] December 31, Year 1. [av] Koala's statements will be available to be issued on [x4] March 15. [gs] Its management looks one year ahead from there, and so do we, [mar] to March 15 of Year 3. [is] For a public company, the PCAOB starts the auditor's clock at the balance sheet date, and it stops within one year. [dec] That's December 31, Year 2. [gaap] But the company's own management [x5] still uses the longer period, because that's GAAP. And what if Koala's management only looked as far as [x1] December? Then we ask it to keep going, to [x2] March 15. We don't do it for them. If it says no, we may not have enough evidence, and that can lead to a qualified opinion, or a disclaimer.
 
 ## The warning signs (signs)
 
 ```screen
 # Four signs turned up in our other work
 cards h=200
-- @s1 ![trend] Three years of losses ;; A bad trend
-- @s2 ![loan] A loan due in November ;; Money trouble
-- @s3 ![strike] A strike at the warehouse ;; Inside
-- @s4 ![truck] Its best brand is leaving ;; Outside
+- @s1 ![trend] Three years of losses ;; __@y1 A bad trend__
+- @s2 ![loan] A loan due in November ;; __@y2 Money trouble__
+- @s3 ![strike] A strike at the warehouse ;; __@y3 Inside__
+- @s4 ![truck] Its best brand is leaving ;; __@y4 Outside__
 --- @more
 # More signs of each kind
 table tight Kind of sign | Look for
-- @m1 A bad trend | Cash going out faster than it comes in, or weak ratios
-- @m2 Money trouble | A missed loan payment, or suppliers who want __@x3 cash on delivery__
+- @m1 A bad trend | __@z1 Cash going out faster__ than it comes in, or weak ratios
+- @m2 Money trouble | A __@z2 missed loan payment__, or suppliers who want __@x3 cash on delivery__
 - @m3 Inside | A company that rides on __@x4 one project__
-- @m4 Outside | A lost customer, license, or patent, or a big lawsuit
+- @m4 Outside | A __@z3 lost customer__, license, or patent, or a __@z4 big lawsuit__
 text @sum No single sign settles it. You weigh them __@x5 together__.
 ```
 
-How did we get worried about Koala? We didn't go looking. We were just doing the audit. [s1] The income statements show three years of losses. That's a bad trend. [s2] The loan agreement gives us the date in November. That's money trouble. [s3] The minutes talk about a strike at the warehouse, a problem inside the company. [s4] And in January, the brand that sells best told Koala that it's leaving. That one comes from outside. [more] Those are the four kinds of signs, and the exam has more of each. [m1] For trends, look for cash going out faster than it comes in. [m2] For money trouble, a missed loan payment, or suppliers that stop giving credit, and want [x3] cash on delivery. They're the ones who know if a company pays on time. [m3] Inside, a company that depends on [x4] one project. [m4] And outside, losing a big customer, a license, or a patent, or getting sued. [sum] No single one of them settles it. Plenty of healthy companies lose money for a year. You put them [x5] together, and ask one question: is it probable that the company won't be able to pay what it owes, when it's due, in the next year? If it is, there's substantial doubt.
+How did we get worried about Koala? We didn't go looking. We were just doing the audit. [s1] The income statements show three years of losses. That's [y1] a bad trend. [s2] The loan agreement gives us the date in November. That's [y2] money trouble. [s3] The minutes talk about a strike at the warehouse, a problem [y3] inside the company. [s4] And in January, the brand that sells best told Koala that it's leaving. That one comes from [y4] outside. [more] Those are the four kinds of signs, and the exam has more of each. [m1] For trends, look for [z1] cash going out faster than it comes in. [m2] For money trouble, [z2] a missed loan payment, or suppliers that stop giving credit, and want [x3] cash on delivery. They're the ones who know if a company pays on time. [m3] Inside, a company that depends on [x4] one project. [m4] And outside, losing [z3] a big customer, a license, or a patent, or [z4] getting sued. [sum] No single one of them settles it. Plenty of healthy companies lose money for a year. You put them [x5] together, and ask one question: is it probable that the company won't be able to pay what it owes, when it's due, in the next year? If it is, there's substantial doubt.
 
 ## Follow the cash (cash)
 
@@ -99,8 +98,8 @@ chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 Nov
 - @l1 line dark 0,900000 8,340000 dur=2.4
 - @l2 line dark 8,340000 8,-60000 dur=0.8
 - @l3 line dark 8,-60000 12,-340000 dur=1.6
-- @beg dot dark 0,900000 at=0.25,960000 ;; $900,000
-- @rate! note 4.4,700000 ;; $70,000 less a month
+- @beg (ring@beg2) dot dark 0,900000 at=0.55,960000 ;; $900,000
+- @rate! (hl@rate+0.35) note 4.4,700000 ;; $70,000 less a month
 - @nov! ring date 8
 - @bal! arrow 9,625000 8,340000 ;; $340,000
 - @due! arrow 5.75,-265000 date 8 bend=0.3 ;; The loan comes due
@@ -111,25 +110,25 @@ chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 Nov
 - @doubt! (hl@doubt+0.3) arrow 10.5,190000 10.5,-100000 over=1 bend=-0.1 gap=0 ;; Substantial doubt: // it probably can't pay
 ```
 
-So we draw it. [beg] Koala has $900,000 on March 15, [l1] and it loses [rate] $70,000 a month. By [nov] November 15, eight months later, it's down to [bal] $340,000. [due] And that's the day that the loan comes due. [l2] Koala owes [owes] $400,000, and it doesn't have it. [zero] The line goes through zero. [l3] Four months after that, at the end of our year, [short] it would be [amount] $340,000 short. That's well inside [within] the period, for us, and for the PCAOB. So the signs do raise [doubt] substantial doubt. But we aren't finished, because Koala's management has some plans.
+So we draw it. [beg] Koala has [beg2] $900,000 on March 15, [l1] and it loses [rate] $70,000 a month. By [nov] November 15, eight months later, it's down to [bal] $340,000. [due] And that's the day that the loan comes due. [l2] Koala owes [owes] $400,000, and it doesn't have it. [zero] The line goes through zero. [l3] Four months after that, at the end of our year, [short] it would be [amount] $340,000 short. That's well inside [within] the period, for us, and for the PCAOB. So the signs do raise [doubt] substantial doubt. But we aren't finished, because Koala's management has some plans.
 
 ## Will the plans work? (plans)
 
 ```screen
 # A plan has to be likely to happen, and to be enough
 cards h=220
-- @p1 ![bank] Extend the loan ;; The bank is __@y1 thinking it over__ ;; @a1 It does not count
-- @p2 ![sale] Sell a store ;; For sale a year, and __@y2 no offers__ ;; @a2 It does not count
-- @p3 ![owner] The owner pays in ;; A signed letter for $400,000 ;; @a3 __@a3 It counts__
+- @p1 ![bank] Extend the loan ;; The bank is __@y1 thinking it over__ ;; @a1 __@y6=yellow It does not count__
+- @p2 ![sale] Sell a store ;; For sale a year, and __@y2 no offers__ ;; @a2 __@y7=yellow It does not count__
+- @p3 ![owner] The owner pays in ;; A signed letter for __@y8 $400,000__ ;; @a3 __@a3 It counts__
 --- @done
 # Two tests for the owner's promise
 table The question | What we found
-- @t1 Does she mean it? | A signed letter: $400,000, by __@y3 October 15__
-- @t2 Can she do it? | __@y4 $1,000,000__ in shares, __@y5 not pledged__ to anyone
-eq @b1 -$340,000 | @b2 + $400,000 | @b3 = [g:**$60,000 left**]
+- @t1 Does she __@q1 mean it__? | A signed letter: $400,000, by __@y3 October 15__
+- @t2 Can she __@q2 do it__? | __@y4 $1,000,000__ in shares, __@y5 not pledged__ to anyone
+eq @b1 -$340,000 | @b2 + $400,000 | @b3 = ((@b4 [g:**$60,000 left**]))
 ```
 
-A plan only helps if it passes two tests. It has to be probable that the plan will really happen. And it has to be probable that it's enough to get the company through the year. Koala's management has three plans. [p1] It'll ask the bank to extend the loan, and the bank is [y1] thinking it over. [a1] A talk isn't a commitment, so that doesn't count. If the bank had signed, it would. [p2] It'll sell one of its stores for $500,000. The store has been for sale for a year, and [y2] nobody has made an offer. [a2] With no buyer, you can't count on that, either. [p3] And the owner will put in $400,000. This one's different, [a3] and it's the only one that counts. [done] When an owner or a parent company promises support, look for two things. [t1] Do they mean it? She signed a letter that says she'll pay by [y3] October 15. [t2] And can they do it? She has [y4] a million dollars in shares, and she [y5] hasn't pledged them to anybody. Now, is it enough? [b1] Koala was going to be $340,000 short. [b2] With her $400,000, [b3] it has $60,000 left at the end. So this plan passes both tests.
+A plan only helps if it passes two tests. It has to be probable that the plan will really happen. And it has to be probable that it's enough to get the company through the year. Koala's management has three plans. [p1] It'll ask the bank to extend the loan, and the bank is [y1] thinking it over. [a1] A talk isn't a commitment, so that [y6] doesn't count. If the bank had signed, it would. [p2] It'll sell one of its stores for $500,000. The store has been for sale for a year, and [y2] nobody has made an offer. [a2] With no buyer, you can't [y7] count on that, either. [p3] And the owner will put in [y8] $400,000. This one's different, [a3] and it's the only one that counts. [done] When an owner or a parent company promises support, look for two things. [t1] Do they [q1] mean it? She signed a letter that says she'll pay by [y3] October 15. [t2] And can they [q2] do it? She has [y4] a million dollars in shares, and she [y5] hasn't pledged them to anybody. Now, is it enough? [b1] Koala was going to be $340,000 short. [b2] With her $400,000, [b3] it has [b4] $60,000 left at the end. So this plan passes both tests.
 
 ## The same chart, twice (lift)
 
@@ -137,7 +136,7 @@ A plan only helps if it passes two tests. It has to be probable that the plan wi
 # Her money keeps the line above zero
 chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 November 15, 12 March 15"
 - @old hline gray 0
-- @old line gray 0,900000 8,340000 8,-60000 12,-340000 ;; Without her money
+- @old (hl@ow) line gray 0,900000 8,340000 8,-60000 12,-340000 ;; Without her money
 - @up line green 0,900000 7,410000 7,810000 8,740000 8,340000 12,60000 dur=3
 - @jump! arrow 5.5,905000 7,810000 ;; Her $400,000
 - @paid! arrow 9.1,690000 8,560000 ;; The loan is paid
@@ -145,12 +144,12 @@ chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 Nov
 --- @but
 # What if her shares were already pledged?
 flow
-- @w1 Does she mean it? ;; A signed letter | @w1+0.6 No > It does not count | Yes
-- @w2 Can she do it? | @w3 No > It does not count | Yes
+- @w1 Does she __@w5 mean it__? ;; A signed letter | @w1+0.6 No > It does not count | Yes
+- @w2 Can she __@w6 do it__? | @w3 No > __@w7=yellow It does not count__ | Yes
 - @w4 (end) Koala makes it through the year
 ```
 
-Here it is on the chart. [old] This is the cash without her money. [up] And this is the cash with it. In October, [jump] it jumps, in November, [paid] the loan is paid, [left] and at the end of our year, there's still [sixty] $60,000. So her plan takes the doubt away. It's thin, but probable is the test, not comfortable. [but] Now change one fact. Say that her shares were already pledged for another loan. [w1] She still means it. [w2] But she can't sell those shares, [w3] so her letter doesn't count, and the substantial doubt is back. [w4] A promise only helps when there's money behind it. Whatever we decide, we get management's plans in writing, in the representation letter, and we tell the board what we found.
+Here it is on the chart. [old] This is the cash [ow] without her money. [up] And this is the cash with it. In October, [jump] it jumps, in November, [paid] the loan is paid, [left] and at the end of our year, there's still [sixty] $60,000. So her plan takes the doubt away. It's thin, but probable is the test, not comfortable. [but] Now change one fact. Say that her shares were already pledged for another loan. [w1] She still [w5] means it. [w2] But she can't [w6] sell those shares, [w3] so her letter [w7] doesn't count, and the substantial doubt is back. [w4] A promise only helps when there's money behind it. Whatever we decide, we get management's plans in writing, in the representation letter, and we tell the board what we found.
 
 ## Kodak, and the word "probable" (kodak)
 
@@ -162,8 +161,8 @@ image film 6:5 w=480
 table Kodak, 2025 |
 - @k1 August 11 | __@z3 Substantial doubt__
 - @k2 The plan | Extra __@z1 pension money__
-- @k3 The problem | __@z2 Not only up to Kodak__
-- @k4 November 6 | __@z4 Fully resolved__
+- @k3 The problem | __@z2=yellow Not only up to Kodak__
+- @k4 __@k4+0.3 November 6__ | __@z4 Fully resolved__
 small @k1 Kodak's second and third quarter results
 ```
 
@@ -174,13 +173,13 @@ Here's how strict that word "probable" is, in real life. In August 2025, Kodak, 
 ```screen
 # Management discloses it, either way
 table The note covers | Plans fix it | Doubt remains
-- @n1 What caused the doubt | Yes | Yes
-- @n2 How serious management thinks it is | Yes | Yes
-- @n3 Management's plans | Yes | Yes
-- @n4 A statement that there is **substantial doubt** | @n4 ((@v1 No)) | @n5 ((@v2 Yes))
+- @n1 What __@v5 caused the doubt__ | Yes | Yes
+- @n2 How __@v6 serious__ management thinks it is | Yes | Yes
+- @n3 Management's __@v7 plans__ | Yes | Yes
+- @n4 __@n4+0.4=arrow A statement__ that there is **substantial doubt** | @n4 ((@v1 No)) | @n5 ((@v2 Yes))
 ```
 
-Now, who tells the readers? Management goes first, in the notes. And here's what people miss. Even when the plans take the doubt away, like the owner's money does for Koala, there's still something to disclose. [n1] The note says what caused the doubt, [n2] how serious management thinks it is, [n3] and what the plans are. [n4] If the plans fix the problem, that's all. The note [v1] doesn't say there's substantial doubt, because there isn't any now. [n5] If the plans don't fix it, the note [v2] has to say so, in those words.
+Now, who tells the readers? Management goes first, in the notes. And here's what people miss. Even when the plans take the doubt away, like the owner's money does for Koala, there's still something to disclose. [n1] The note says what [v5] caused the doubt, [n2] how [v6] serious management thinks it is, [n3] and what [v7] the plans are. [n4] If the plans fix the problem, that's all. The note [v1] doesn't say there's substantial doubt, because there isn't any now. [n5] If the plans don't fix it, the note [v2] has to say so, in those words.
 
 ## What the report says (report)
 
@@ -188,47 +187,47 @@ Now, who tells the readers? Management goes first, in the notes. And here's what
 # If the doubt remains, the report says so
 [left 62]
 doc Substantial Doubt About the Company's Ability to Continue as a Going Concern
-- @d2 (hl@words) ...substantial doubt exists about the
-- @d2+0.2 (hl@words+0.4) Company's ability to continue as a
-- @d2+0.4 (hl@words+0.7) going concern...
+- @d2 ...__@words=line substantial doubt__ exists about the
+- @d2+0.2 Company's ability to continue as a
+- @d2+0.4 __@words2=line going concern__...
 - @d3 Our opinion is __@v3 not modified__ with respect
 - @d3+0.2 to this matter.
 [right]
-note @clean The opinion is clean ;; This is a separate section
-note @must Two phrases it must use ;; And __@v4 no "may" or "if"__
+note @clean __@v6 The opinion is clean__ ;; This is a __@v5 separate section__
+note @must Two phrases it must use ;; And __@v4=yellow no "may" or "if"__
 ```
 
-Then comes the auditor's report. Say that the doubt is still there. [clean] Here's the surprise. If the note explains the problem properly, [d3] our opinion [v3] isn't modified. The numbers are right, and the readers have been told. We add a separate section, with its own heading, that points to the note. [d2] And it has to use two phrases: [words] "substantial doubt," and "going concern." [must] [v4] No softer words, like "it may be unable to continue if it doesn't find a lender." For a public company, it's a paragraph right after the opinion, and the opinion is just as clean.
+Then comes the auditor's report. Say that the doubt is still there. [clean] Here's the surprise. If the note explains the problem properly, [d3] our opinion [v3] isn't modified. The numbers are right, and the readers have been told. We add a [v5] separate section, with its own heading, that points to the note. [d2] And it has to use two phrases: [words] "substantial doubt," and [words2] "going concern." [must] [v4] No softer words, like "it may be unable to continue if it doesn't find a lender." For a public company, it's a paragraph right after the opinion, and the opinion is [v6] just as clean.
 
 ## Other ways it can end (ends)
 
 ```screen
 # Five more endings
 table tight What we conclude | Our report
-- @e2 Doubt, and the note does not say so | __@u2 Qualified or adverse__
-- @e3 The plans take the doubt away | Unmodified, and __@u3 no section__
-- @e4 It cannot stay in business, but its statements say it can | __@u4 Adverse__
-- @e5 We cannot get enough evidence | __@u5 Qualified, or a disclaimer__
-- @e6 Last year's doubt is gone | Last year's section is __@u6 not repeated__
-note @liq When a company is about to close ;; Its statements move to the liquidation basis, and this section no longer applies
+- @e2 Doubt, and __@j2 the note does not say so__ | __@u2 Qualified or adverse__
+- @e3 The plans __@j3 take the doubt away__ | Unmodified, and __@u3=yellow no section__
+- @e4 It __@j4 cannot stay in business__, but its statements say it can | __@u4 Adverse__
+- @e5 We cannot get __@j5 enough evidence__ | __@u5 Qualified, or a disclaimer__
+- @e6 Last year's doubt __@j6 is gone__ | Last year's section is __@u6=yellow not repeated__
+note @liq When a company is __@j7 about to close__ ;; Its statements move to the __@j8 liquidation basis__, and this section no longer applies
 ```
 
-That was one ending. There are others, and the exam likes them. [e2] If the doubt is real, and the note doesn't say so, that breaks GAAP, and the opinion is [u2] qualified or adverse. [e3] If the plans take the doubt away, there's [u3] no section. But we still check the note. [e4] If Koala can't stay in business at all, but its statements act as if it can, that's [u4] adverse. [e5] If we can't get enough evidence, it's a limit on our work, so it's [u5] qualified, or a disclaimer. [e6] And if there was doubt last year, and it's gone this year, last year's section [u6] isn't repeated, even when both years are in the report. [liq] There's one more. When a company is about to close for good, it stops using the going concern basis, and its statements show what it expects to collect and pay as it shuts down.
+That was one ending. There are others, and the exam likes them. [e2] If the doubt is real, and [j2] the note doesn't say so, that breaks GAAP, and the opinion is [u2] qualified or adverse. [e3] If the plans [j3] take the doubt away, there's [u3] no section. But we still check the note. [e4] If Koala [j4] can't stay in business at all, but its statements act as if it can, that's [u4] adverse. [e5] If we can't get [j5] enough evidence, it's a limit on our work, so it's [u5] qualified, or a disclaimer. [e6] And if there was doubt last year, and [j6] it's gone this year, last year's section [u6] isn't repeated, even when both years are in the report. [liq] There's one more. When a company is [j7] about to close for good, it stops using the going concern basis, and [j8] its statements show what it expects to collect and pay as it shuts down.
 
 ## The whole thing on one screen (recap)
 
 ```screen
 # From the signs to the report
 recap
-- @r1 The signs | Weigh them together
-- @r2 The period | A year from the date they are available
-- @r3 The doubt | It probably cannot pay its debts
-- @r4 The plans | Likely to happen, and enough
-- @r5 The notes | The cause and the plans, either way
-- @r6 The report | A clean opinion, and one more section
+- @r1 The signs | Weigh them __@z1 together__
+- @r2 The period | __@z2 A year__ from the date they are available
+- @r3 The doubt | It __@z3 probably__ cannot pay its debts
+- @r4 The plans | __@z4 Likely to happen__, and __@z5 enough__
+- @r5 The notes | The cause and the plans, __@z6 either way__
+- @r6 The report | __@z7 A clean opinion__, and __@z8 one more section__
 ```
 
-So, for a company like Koala. [r1] Weigh the signs together. [r2] Look one year ahead from the day that the statements are available. For a public company, the auditor's year starts at the balance sheet. [r3] There's substantial doubt if it's probable that the company can't pay its debts as they come due. [r4] A plan only counts if it's likely to happen, and likely to be enough. [r5] The notes explain the cause and the plans, either way. [r6] And if the doubt is still there, and the notes say so, the opinion stays clean, with one more section.
+So, for a company like Koala. [r1] Weigh the signs [z1] together. [r2] Look [z2] one year ahead from the day that the statements are available. For a public company, the auditor's year starts at the balance sheet. [r3] There's substantial doubt if it's [z3] probable that the company can't pay its debts as they come due. [r4] A plan only counts if it's [z4] likely to happen, and [z5] likely to be enough. [r5] The notes explain the cause and the plans, [z6] either way. [r6] And if the doubt is still there, and the notes say so, the opinion [z7] stays clean, with [z8] one more section.
 
 ## Where to go next (outro)
 
