@@ -88,7 +88,7 @@ for d in $(ls -dv videos/{far,aud,reg,bar,isc,tcp}/*/); do [ -f "$d/captions.srt
 
 ### REG: 94 videos, about 144,000 credits
 
-Check a fact in five of these before you voice them: 2.8 (what it says about the *Ultramares* case), 5.3 (the $31 million and the quotes), 6.4 and 8.5 (a bill, H.R. 10357, would bring digital assets under the wash sale rule), and 11.4 (whether the 1% floor lowers the 10% limit on a corporation's gifts, which the final instructions for the 2026 Form 1120 should say).
+Some of these tell a story that isn't over, so look it up again before you voice them: 1.5 (Coca-Cola's appeal, "still in court in June 2026"), 2.6 (FedEx, decided on December 7, 2026: whether the government asked again; and whether 3M went to the Supreme Court), 6.4 and 8.5 (whether a bill brought digital assets under the wash sale rule), and 11.4 (whether the 1% floor lowers the 10% limit on a corporation's gifts, which the final instructions for the 2026 Form 1120 should say).
 
 | Unit | To voice | Videos | Credits |
 |---|---:|---|---:|

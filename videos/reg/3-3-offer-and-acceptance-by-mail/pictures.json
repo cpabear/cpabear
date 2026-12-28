@@ -1,0 +1,9 @@
+{
+  "jet": {"shape": "square", "shows": "A plain gray fighter jet stands on the grass in front of a small brick school building, next to a bicycle rack with two green bicycles. No words, no flags, and no logos."},
+  "newspaper": {"shape": "square", "shows": "One folded white newspaper lying on a tile, with plain gray lines for its columns, and half of its front page filled by one large ad with a thick green border and a picture of a green sofa in it. No words."},
+  "price-list": {"shape": "square", "shows": "One tall white card in a small wooden stand on a tile, with rows of plain gray lines at its left and a short green line at the end of each row, like a price list. No words and no numbers."},
+  "catalog": {"shape": "square", "shows": "One thick open catalog lying on a tile, with a green cover, and small plain pictures of a lamp, a chair, a jacket, and a teapot on its white pages. No words."},
+  "smoke-ball": {"shape": "square", "shows": "An old open cardboard box from a shop, with a wide green ribbon and a folded paper leaflet with plain gray lines, and in the box a plain dark gray rubber ball the size of an apple, resting on white tissue paper, on a tile. No words."},
+  "half-fence": {"shape": "square", "heads": [[0.7, 0.185]], "bears": ["panda"], "shows": "A giant panda in gray overalls kneels with a paintbrush and a bucket of green paint beside a long wooden fence. The left half of the fence is freshly painted green, and the right half is still bare brown wood."},
+  "lodge": {"shape": "square", "shows": "A large mountain lodge of brown logs with a green roof, a stone chimney, a wide porch, and two green pine trees beside it, on a tile. No sign."}
+}

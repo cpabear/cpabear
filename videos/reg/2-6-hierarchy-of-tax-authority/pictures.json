@@ -1,0 +1,8 @@
+{
+  "cargo-plane": {"shape": "square", "shows": "A plain white cargo plane with a green tail stands on a tile of gray tarmac with its big side door open, and a few brown cardboard boxes ride up a small loading belt toward the door. No sign, no logo, and no words."},
+  "blocked-money": {"shape": "square", "shows": "A small green truck with an open back full of silver coins has stopped on a gray road in front of a lowered striped gray and white barrier with a small guard booth beside it. The road goes on behind the barrier. No words and no flags."},
+  "beach-hotel": {"shape": "square", "shows": "A small white beach hotel of three floors with green awnings over its windows and a rounded corner stands on sand with two tall palm trees in front of it. No sign and no words."},
+  "mountain-hotel": {"shape": "square", "shows": "A small dark wooden mountain hotel of three floors with a steep roof and white snow on it stands on a tile with three green pine trees and a small gray rocky peak behind it. No sign and no words."},
+  "kitchen-move": {"shape": "square", "heads": [[0.28, 0.12], [0.72, 0.04]], "bears": ["panda", "brown"], "shows": "A giant panda in a white chef's jacket and a brown bear in green overalls carry a large silver hotel oven up a short wooden staircase together, the panda below and the brown bear above, both leaning into it."},
+  "herring-boat": {"shape": "square", "heads": [[0.3, 0.2], [0.72, 0.2]], "bears": ["brown", "polar"], "shows": "A small white and green fishing boat floats on a tile of blue-gray water: on its deck, a brown bear in a yellow raincoat pulls in a net full of small silver fish, and a polar bear in a gray vest stands beside it and writes on a clipboard. No words and no flags."}
+}

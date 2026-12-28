@@ -1,0 +1,11 @@
+{
+  "swamp": {"shape": "square", "shows": "A piece of wild, wet land on a tile: dark green water with tall grass and lily pads, two bare gray cypress trees with hanging moss, and a small dry patch with one orange tree. No building and no sign."},
+  "train-car": {"shape": "square", "heads": [[0.245, 0.185], [0.69, 0.195]], "bears": ["panda", "brown"], "shows": "A giant panda in a green raincoat on the left and a brown bear in green overalls and a straw hat on the right shake hands. Behind them stands one old gray passenger train car with round windows and brown rust along its bottom, in tall green grass. No words and no numbers."},
+  "cara": {"shape": "square", "heads": [[0.62, 0.035]], "bears": ["panda"], "shows": "A giant panda in a green raincoat stands and signs a white paper on a clipboard with a charcoal pen, and smiles."},
+  "max": {"shape": "square", "heads": [[0.64, 0.205]], "bears": ["polar"], "shows": "A polar bear in a green cap and a gray work shirt stands with one paw on the front of a white delivery truck with a green cab. No logo."},
+  "lake": {"shape": "square", "shows": "A small round blue-gray lake with two green pine trees and a green tent beside it, on a tile, with a white delivery truck with a green cab parked next to the tent."},
+  "motel": {"shape": "square", "bears": ["brown"], "shows": "A small motel room at night: a brown bear in a white shirt and a loose green tie sits at a wooden desk with a lamp, and writes on a white form. On the floor beside the desk stands a gray plastic wastebasket with crumpled paper in it and a thin line of gray smoke rising from it."},
+  "guard": {"shape": "square", "bears": ["polar", "panda"], "shows": "In a shop, a polar bear in a charcoal guard's uniform and cap holds up one paw to stop a giant panda in a green coat, who holds a shopping bag and looks surprised. No badge and no words."},
+  "quarrel": {"shape": "square", "bears": ["brown", "panda"], "shows": "A brown bear in a green shop apron and a giant panda in a gray jacket stand face to face and argue angrily, with their paws in the air, beside a shop counter."},
+  "demolition": {"shape": "square", "shows": "A green and charcoal wrecking crane with a big round gray ball on a chain swings at an old brown brick building that is half torn down, with a small heap of bricks beside it, on a tile."}
+}
