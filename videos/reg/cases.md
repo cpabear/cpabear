@@ -764,7 +764,7 @@ Every Siemens amount in the old script checks out.
 ## 5.4 General partners: authority, liability, winding up
 
 ### Laventhol & Horwath: partners pay out of their own pockets (no logo, the firm is gone)
-- What happened: Laventhol & Horwath was the seventh-largest accounting firm in the country, and it was a partnership. It failed in November 1990, under a pile of lawsuits, and filed for bankruptcy. Under the plan that was confirmed in 1992, 629 current and former partners paid in $47 million of their own money. The average was about $75,000, and the most was $391,400. People who had already retired or resigned had to pay, too.
+- What happened: Laventhol & Horwath was the seventh-largest accounting firm in the country, and it was a partnership. It failed in November 1990, under a pile of lawsuits, and filed for bankruptcy. Under the plan that was confirmed in 1992, 629 current and former partners had to pay in $47 million of their own money (the source gives the plan, not what was collected in the end, so say "had to pay"). The average was about $75,000, and the most was $391,400. People who had already retired or resigned had to pay, too.
 - What it shows: In a general partnership, each partner's own money is on the line, and leaving does not end it for debts from before you left.
 - Figures: $47 million; average $75,000; highest $391,400; partners back to January 31, 1984 were included.
 - For the slide's source line: Economics & Business Journal: Inquiries & Perspectives, 2010

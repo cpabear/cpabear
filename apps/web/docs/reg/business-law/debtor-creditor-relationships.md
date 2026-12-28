@@ -102,6 +102,20 @@ When several sureties guarantee the same debt, each bears a share in proportion 
 
 > **Example:** Polar Co. borrows \$120,000. Three co-sureties guarantee the loan for up to \$120,000, \$80,000, and \$40,000. Their total exposure is \$240,000, so their shares are 50%, 33⅓%, and 16⅔%. If Surety A pays the entire \$120,000, A's share is only \$60,000, and A may recover \$40,000 from Surety B and \$20,000 from Surety C.
 
+```drawing
+# Shares of the promises become shares of the loan
+text: Two bars. The promises add up to $240,000: 50% from Surety A, 33⅓% from Surety B, and 16⅔% from Surety C. The $120,000 loan is borne in the same shares: $60,000 by A, $40,000 by B, and $20,000 by C.
+slide: reg/4.1/shares/2
+stack max=240 What they promised: $240,000
+- green 120 50% ;; A: $120,000
+- gray 80 33⅓% ;; B: $80,000
+- gray 40 16⅔% ;; C: $40,000
+stack max=120 What is owed: $120,000
+- green 60 $60,000 ;; A bears 50%
+- gray 40 $40,000 ;; B bears 33⅓%
+- gray 20 $20,000 ;; C bears 16⅔%
+```
+
 <MultipleChoice id="MCQ-REG-00146">
 
 Polar Co. borrows \$200,000 from a bank. Three co-sureties guarantee the loan: Surety A for up to \$200,000, Surety B for up to \$100,000, and Surety C for up to \$100,000. After repaying \$80,000, Polar defaults on the remaining \$120,000, and the bank collects the full \$120,000 from Surety A. What amount can Surety A recover from Surety B?
@@ -171,6 +185,18 @@ Article 9 sorts goods used as collateral into four classes, and the class decide
 | **Equipment** | In any other way, typically for use in a business |
 
 The same item can fall into different classes in different hands. A sofa in a furniture store's showroom is the store's inventory. Once a family buys it for its living room, it is consumer goods, and if a law firm buys the same sofa for its lobby, it is equipment. When the store sells the sofa on credit and keeps a security interest, the collateral is classified by the buyer's use, not the store's.
+
+A piano works the same way. It is inventory in a store that sells pianos, consumer goods in a family's home, and equipment in a hotel's lobby.
+
+```drawing
+# One kind of piano, in three classes
+text: Three pianos. In a store that sells pianos, it is inventory. In a family's home, it is consumer goods. In a hotel's lobby, it is equipment.
+slide: reg/4.2/one
+cards h=280
+- ![piano-store] Inventory ;; The store sells it
+- ![piano-home] Consumer goods ;; A family plays it at home
+- ![piano-hotel] Equipment ;; A hotel uses it in its business
+```
 
 <MultipleChoice id="MCQ-REG-00148">
 
@@ -269,6 +295,35 @@ Ben bought from a dealer in the ordinary course of business, so he takes the tra
 
 Perfection can never come before attachment. A secured party may file a financing statement before it makes the loan or before the debtor signs the security agreement; the interest is then perfected the moment it attaches. If the secured party files after attachment, the interest is perfected on the filing date.
 
+Suppose that Polar Inc., which sells pianos, signs a security agreement with a bank on March 2, and the bank commits to the loan on March 9. The interest attaches on March 9, when the last requirement is met. If the bank files on March 20, it is perfected from March 20, and the filing does not reach back to March 9. If the bank had filed early, on March 1, it would be perfected on March 9.
+
+```drawing
+# The filing does not reach back
+text: A timeline of March. Polar Inc. signs on March 2, the bank commits on March 9, and the bank files on March 20. From March 9 to March 20, the interest is only attached. From March 20, it is perfected.
+slide: reg/4.2/perfect/2
+timeline 0..28 pad=40
+- 2 w=260 March 2 ;; Polar Inc. signs
+- 9 w=340 March 9 ;; The bank commits
+- 20 w=260 March 20 ;; The bank files
+- span gray 9..20 Only attached
+- span green 20..28 Perfected
+```
+
+Perfection matters most when the debtor goes bankrupt. The trustee can set aside an interest that was not perfected, and the lender then shares with the unsecured creditors. Suppose that Polar's pianos sell for \$60,000, that it has nothing else, and that it owes the bank \$60,000 and its other creditors \$180,000. If the bank is perfected, it takes the whole \$60,000. If it is not, it holds \$60,000 of \$240,000 in claims, so it gets only 25% of the money, or \$15,000.
+
+```drawing
+# What one filing is worth to the bank
+text: Two bars of the same $60,000. If the bank filed, it gets all $60,000. If it never filed, it gets $15,000, and the other creditors get $45,000.
+slide: reg/4.2/worth/2
+stack max=60 If the bank filed
+- green 60 $60,000 ;; The bank
+stack max=60 If it never filed
+- green 15 $15,000 ;; The bank
+- gray 45 $45,000 ;; The other creditors
+```
+
+One wrong form can cost a lender its place. In 2006, JPMorgan and other lenders lent General Motors about \$1.5 billion, secured by many of its assets, including the equipment and fixtures at 42 sites. In 2008, GM paid off a smaller deal, and one of the forms filed to end the claims for it ended, by mistake, the main filing for the \$1.5 billion loan too. Nobody noticed. GM went bankrupt in 2009, and in [*In re Motors Liquidation Co.*](https://static.case.law/f3d/777/html/0100-01.html) (2015), a federal appeals court held that the filing was over: JPMorgan had approved the form, and it did not matter that nobody meant it.
+
 The **2022 amendments** to the UCC, now adopted by most states, bring certain digital assets into this framework. They replace the old term "authenticate" with "sign" throughout Article 9 and add **Article 12** for **controllable electronic records**, such as bitcoin and similar cryptocurrencies. These cannot be held physically, so **control** (the exclusive power to use and transfer the record) takes the place of possession. A security interest in a controllable electronic record can be perfected by filing or by control, and a secured party with control has priority over one that only filed.
 
 :::tip[Exam Tip]
@@ -305,6 +360,18 @@ When two or more creditors claim the same collateral, these rules decide who is 
 5. **Buyers in the ordinary course of business** take goods free of a security interest created by the seller, even a perfected one.
 6. **Consumer-to-consumer buyers** take consumer goods free of a PMSI that was perfected automatically, if they buy for their own personal use without knowing of the security interest. The secured party can prevent this only by filing.
 
+Leave the exceptions aside, and the first three rules come down to two questions.
+
+```drawing
+# Which of two lenders comes first?
+text: Two questions. Did either lender perfect? If not, the first to attach wins. Did both perfect? If not, the one that did wins. If both did, the first to file or perfect wins.
+slide: reg/4.3/change
+stairs
+- Did either // of them perfect? | No > The first // to attach
+- Did both // of them perfect? | No > The one // that did
+- (end) The first to file // or perfect
+```
+
 > **Example:** Kodiak Inc. borrows from Bank A, which files a UCC-1 on January 1, and from Bank B, which files on March 1. Both loans are secured by the same equipment, and neither is a PMSI. Bank A has priority because it filed first.
 
 <MultipleChoice id="MCQ-REG-00153">
@@ -327,6 +394,8 @@ Polar Bank's interest attached to the machine when Panda acquired it, because it
 ### Default {/* #default */}
 
 When the debtor defaults, the secured party may take possession of the collateral, without going to court if it can do so **without a breach of the peace**. It may then sell or otherwise dispose of the collateral in a **commercially reasonable** manner after giving the debtor reasonable notice. The proceeds pay, in order, the costs of repossession and sale, the secured debt, and any junior secured party that sends a signed demand for payment before the proceeds are distributed. The debtor gets any **surplus** and owes any **deficiency**. Until the collateral is sold, the debtor may **redeem** it by paying the entire debt plus the secured party's expenses.
+
+Whether there was a breach of the peace depends on the facts. In [*Williams v. Ford Motor Credit Co.*](https://static.case.law/f2d/674/html/0717-01.html) (1982), the payments on a car were late, and a tow truck came for it at about 4:30 in the morning. The owner woke up, went out, and called to the two men. They were polite, handed over the things that were in the car, and drove off with it. A federal appeals court held, two to one, that there was no breach of the peace, since nobody had been threatened and, as the majority saw it, the owner had not objected. If the debtor does object, the crew has to stop, and the creditor has to go to court.
 
 Instead of selling, the secured party may propose to keep the collateral in full or partial satisfaction of the debt (**strict foreclosure**). Keeping it in full satisfaction goes ahead unless the debtor objects within 20 days; keeping it in partial satisfaction requires the debtor's agreement. For consumer goods, a creditor that has been paid **60%** of the price or loan must sell the collateral within 90 days after taking possession rather than keep it.
 
@@ -411,6 +480,8 @@ Filing a petition creates an automatic stay that immediately halts most collecti
 
 **Chapter 11 (reorganization).** Used mainly by businesses to restructure their debts while continuing to operate. The debtor usually stays in control as **debtor in possession**. A **plan of reorganization** must be proposed and confirmed by the court. Small businesses can use a simpler version under **Subchapter V**.
 
+Delta Air Lines filed under Chapter 11 in September 2005 and kept flying while it worked out a plan. The court approved the plan in April 2007, and Delta came out of bankruptcy that month. As its [annual report for 2007](https://www.sec.gov/Archives/edgar/data/27904/000119312508032611/d10k.htm) shows, creditors received shares in the new Delta. The old shares were canceled, and the old shareholders got nothing.
+
 **Chapter 13 (adjustment of debts of an individual).** Available only to **individuals with regular income** whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a **3- to 5-year plan**.
 
 <MultipleChoice id="MCQ-REG-00157">
@@ -439,6 +510,18 @@ Property the debtor acquires after filing generally stays outside a Chapter 7 es
 Chapter 13 works differently, because the plan is paid from future income. A Chapter 13 estate also includes the **earnings and other property the debtor acquires after filing**, until the case is closed, dismissed, or converted to another chapter.
 
 > **Example:** Ben files a Chapter 7 petition on March 1. On April 10, his aunt dies and leaves him \$30,000, and in the months after filing he earns \$20,000 of wages. Because he became entitled to the inheritance within 180 days after filing, it goes to the trustee for his creditors. The wages are his to keep.
+
+```drawing
+# The inheritance goes in, but wages stay out
+text: A timeline from March 1 to August 28. Ben files on March 1 and becomes entitled to an inheritance of $30,000 on April 10, inside the 180 days, so it goes into the estate. The $20,000 of wages that he earns after filing is his.
+slide: reg/4.4/after
+timeline -8..200 pad=0
+- 0 w=260 March 1 ;; Ben files
+- 40 w=300 April 10 ;; His aunt dies
+- 180 w=260 August 28 ;; Day 180
+- span green row=1 0..180 An inheritance by day 180 goes into the estate
+- span gray row=2 0..200 The wages are his to keep
+```
 
 <MultipleChoice id="MCQ-REG-00158">
 
@@ -490,6 +573,22 @@ The two chapters draw the estate differently. A Chapter 7 estate is the debtor's
 | 8 | **General unsecured claims** |
 
 The wage cap, like other bankruptcy dollar amounts, is adjusted every three years; for cases filed on or after April 1, 2025, it is \$17,150 per person. Any amount above a cap is a general unsecured claim.
+
+When the money runs out inside a class, the creditors in that class share what is left in proportion to their claims. Suppose that a trustee has \$126,850 of cash, priority claims of \$76,850, and general unsecured claims of \$200,000. The priority claims are paid in full. That leaves \$50,000 for the general claims, or 25% of them, so each general creditor gets 25 cents for every dollar it is owed.
+
+```drawing
+# What is left for the general creditors
+text: Two bars. The trustee's $126,850 pays $76,850 of priority claims in full and leaves $50,000. That $50,000 covers 25% of the $200,000 of general claims, and $150,000 of them is not paid.
+slide: reg/4.5/priority/2
+stack max=200000 What the trustee has: $126,850
+- gray 76850 $76,850 ;; Priority claims, in full
+- green 50000 $50,000 ;; What is left
+stack max=200000 General claims: $200,000
+- green 50000 $50,000 ;; Paid: 25%
+- (hatch) 150000 $150,000 ;; Not paid
+```
+
+The wait can be long, too. Lehman Brothers, the investment bank, filed for bankruptcy under Chapter 11 in September 2008 and has paid its creditors in rounds since its plan took effect in 2012. By June 30, 2025, according to [its report to the SEC](https://www.sec.gov/Archives/edgar/data/806085/000119312525191036/d11066dex991.htm), the parent company's general unsecured creditors had received about 44 cents for each dollar of their claims.
 
 <MultipleChoice id="MCQ-REG-00160">
 
@@ -584,6 +683,27 @@ The trustee can recover certain transfers the debtor made before filing:
 - A **fraudulent transfer** is a transfer made within **2 years** before filing either with intent to hinder, delay, or defraud creditors, or for less than reasonably equivalent value while the debtor was insolvent.
 
 > **Example:** Salmon Entertainment repays a \$50,000 unsecured loan from its majority shareholder 10 months before filing for bankruptcy, while it is insolvent. The shareholder is an **insider**, and the payment falls within the 1-year look-back, so the trustee can recover it as a **preference**. The same payment to an unrelated lender would be safe, because it falls outside the 90-day window.
+
+```drawing
+# How far back the trustee can look
+text: A timeline of the 2 years before Salmon Entertainment files. A preference to any creditor counts within 90 days, a preference to an insider within 1 year, and a fraudulent transfer within 2 years. The shareholder was repaid 10 months before the filing, inside the 1 year.
+slide: reg/4.5/clocks/2
+timeline -25..1 pad=20
+- 0 w=200 It files
+- -10 w=480 10 months before ;; It repays the shareholder
+- -24 w=260 2 years before
+- span row=3 gray -24..0 Fraudulent transfer: 2 years
+- span row=2 green -12..0 Preference: insider 1 year, others 90 days
+- span row=1 gray -3..0 90 days
+[phone]
+timeline -25..1
+- 0 It files
+- -10 10 months before ;; It repays the shareholder
+- -24 2 years before
+- span row=3 gray -24..0 Fraudulent transfer: 2 years
+- span row=2 green -12..0 Preference, an insider: 1 year
+- span row=1 gray -3..0 Preference, anyone else: 90 days
+```
 
 Two kinds of payments within the window are not preferences. A payment to a **fully secured** creditor gives it no more than it would receive from its collateral in a Chapter 7 case. A **contemporaneous exchange**, such as paying cash for supplies when they are delivered, is not a payment on an existing debt.
 
