@@ -22,7 +22,7 @@ list plain
 --- @ap
 # Apple gives __@ap2 two rates for each bond__
 logo apple
-table Its notes due in 2043 | Rate | What it sets
+table Its bonds due in 2043 | Rate | What it sets
 - @st43 __@st43+0.2 Stated rate__ | ((@s43 3.85%)) | @cs __@cs+0.2 The cash paid__
 - @ef43 __@ef43+0.2 Effective rate__ | ((@e43 3.91%)) | @ex __@ex+0.2* The expense__
 text @hi It is higher because they __@hi2* sold for less than face value__
@@ -85,9 +85,15 @@ list plain
 - @w1 Interest for six months: __@w1n $23,070__
 - @w2 Paid now: __@w2n $20,000__
 - @w3 Paid later, // as part of the $500,000: __@w3n $3,070__
+--- @mis
+# Two wrong answers that __@ti4=yellow look right__
+table What went wrong | Interest expense
+- @r1 5% of __@r1f=yellow the face value__ | ((@r1n $25,000))
+- @r2 5% of what it owes __@r2f=yellow after the payment__ | ((@r2n $23,223))
+- @r3 (total) 5% of what it owed __@r3f at the start__ | $23,070
 ```
 
-Let's take the first six months, [ti1] in four steps. Interest is paid twice a year, [half] so use half of each rate. [a1] Step one is the expense. [a1h] $461,391, times 5%, is [a1n] $23,070. [a2] Step two is the cash. [a2h] $500,000, times 4%, is [a2n] $20,000. [a3] Step three is [a3h] the difference, [a3n] $3,070. That much of the discount is now amortized. [a4] Step four adds it to the carrying value, [a4h] and that makes [a4n] $464,461. [br] Why does the debt go up? Think of it as any other loan. [b1] Grizzly owes $461,391. [b2] The interest adds [b2n] $23,070. [b3] Then Grizzly pays [b3n] $20,000, which isn't enough to cover the interest. [ti2] So the part that it didn't pay is added to the debt, [b4] and now it owes [b4n] $464,461. [wt] In other words, part of the interest [ti3] waits. [w1] Out of [w1n] $23,070, [w2] Grizzly pays [w2n] $20,000 now. [w3] The other [w3n] $3,070 is paid at the end, as part of the $500,000.
+Let's take the first six months, [ti1] in four steps. Interest is paid twice a year, [half] so use half of each rate. [a1] Step one is the expense. [a1h] $461,391, times 5%, is [a1n] $23,070. [a2] Step two is the cash. [a2h] $500,000, times 4%, is [a2n] $20,000. [a3] Step three is [a3h] the difference, [a3n] $3,070. That much of the discount is now amortized. [a4] Step four adds it to the carrying value, [a4h] and that makes [a4n] $464,461. [br] Why does the debt go up? Think of it as any other loan. [b1] Grizzly owes $461,391. [b2] The interest adds [b2n] $23,070. [b3] Then Grizzly pays [b3n] $20,000, which isn't enough to cover the interest. [ti2] So the part that it didn't pay is added to the debt, [b4] and now it owes [b4n] $464,461. [wt] In other words, part of the interest [ti3] waits. [w1] Out of [w1n] $23,070, [w2] Grizzly pays [w2n] $20,000 now. [w3] The other [w3n] $3,070 is paid at the end, as part of the $500,000. [mis] Two mistakes give answers that [ti4] look right. [r1] If you take 5% of [r1f] the face value, you get [r1n] $25,000. But Grizzly didn't borrow that much. [r2] And if you take 5% of what it owes [r2f] after the payment, you get [r2n] $23,223. That's the expense for the next six months. [r3] So use what Grizzly owed [r3f] at the start.
 
 ## The entry for six months (entry)
 
@@ -233,10 +239,10 @@ list plain
 - @l3 The expense: __@l3b* $23,861, every period__
 --- @cm
 # Straight-line is __@ti2=yellow wrong at both ends__
-table Interest expense | Effective interest | Straight-line
-- @x1 __@x1+0.2 First period__ | $23,070 | ((@x1n $23,861))
-- @x2 __@x2+0.2 Last period__ | $24,762 | ((@x2n $23,861))
-- @x3 (double) __@x3+0.2 All ten periods__ | $238,609 | $238,609
+table Interest expense | Effective interest | Straight-line | The error
+- @x1 __@x1+0.2 First period__ | $23,070 | $23,861 | __@x1n=yellow $791 too high__
+- @x2 __@x2+0.2 Last period__ | $24,762 | $23,861 | __@x2n=yellow $901 too low__
+- @x3 (double) __@x3+0.2 All ten periods__ | $238,609 | $238,609 | None
 text @x4 At first, net income is __@x4b=yellow too low__. Later, it is __@x4c=yellow too high__
 --- @ok
 # So can a company use it?

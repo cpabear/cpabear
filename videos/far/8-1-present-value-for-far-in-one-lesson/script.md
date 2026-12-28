@@ -39,7 +39,7 @@ stack max=1.817 One payment today
 - @half green 0.835 __@half2 $835 million__ ;; Less than half
 ```
 
-Present value is what money that comes in the future [ti1] is worth today. [bor] When a company borrows, and pays the money back over several years, [bs] present value is the amount that goes [bs2] on its balance sheet. [pb] A lottery shows how big the difference can be. In December 2025, a ticket sold in Arkansas won a Powerball jackpot of [big1] $1.8 billion. [yrs] That money comes in 30 payments, over [thirty] 29 years. [or] Or the winner could take [now] $835 million, right now. It's one prize, with [same] two amounts. [less] All the payments add up to [tot] $1.8 billion. [half] But in one sum today, they're worth [half2] less than half of that, because most of the money [late] comes later. [title] In this video, we'll compare [offers] two offers for the same land, by bringing [back] each payment back to today. Then we'll take [short] a shortcut, see [proof] what the answer means, and put it [books] on the books. We'll see why [due] the first payment matters, [wait] what a long wait does, [rate] which rate to use, and [where] where this comes up.
+Present value is what a future payment [ti1] is worth today. [bor] When a company borrows, and pays the money back over several years, [bs] present value is the amount that goes [bs2] on its balance sheet. [pb] A lottery shows how big the difference can be. In December 2025, a ticket sold in Arkansas won a Powerball jackpot of [big1] $1.8 billion. [yrs] That money comes in 30 payments, over [thirty] 29 years. [or] Or the winner could take [now] $835 million, right now. It's one prize, with [same] two amounts. [less] All the payments add up to [tot] $1.8 billion. [half] But in one sum today, they're worth [half2] less than half of that, because most of the money [late] comes later. [title] In this video, we'll compare [offers] two offers for the same land, by bringing [back] each payment back to today. Then we'll take [short] a shortcut, see [proof] what the answer means, and put it [books] on the books. We'll see why [due] the first payment matters, [wait] what a long wait does, [rate] which rate to use, and [where] where this comes up.
 
 ## Two offers for the same land (offers)
 
@@ -125,7 +125,7 @@ table Paid in | __@fb Present value of $1__, at 10% | $100,000 is worth
 --- @ann
 # Equal payments, equally spaced: __@ann2* an annuity__
 [left 40]
-image four-envelopes 1:1 w=500
+image first-payment 4:3 w=560
 [right]
 big @add Add up the three factors
 text @add2 __@add2+0.4 2.486852__ is the annuity factor
@@ -134,7 +134,7 @@ eq @mul3 = ((@mul3+0.3 $248,685))
 --- @trap
 # Multiply it by __@one1* one payment__
 table What you multiply | × 2.486852 |
-- @t1 All three: __@t1b=yellow $300,000__ | $746,056 | __@t1c=yellow Counts them twice__
+- @t1 All three: __@t1b=yellow $300,000__ | $746,056 | __@t1c=yellow Three times too big__
 - @t2 One payment: __@t2b $100,000__ | ((@t2c $248,685)) | The present value
 --- @pb
 # Are the payments __@pb2 really equal__?
@@ -147,7 +147,7 @@ text @pn No plain annuity factor // __@pn2=yellow* fits this one__
 small Powerball's news release, December 25, 2025
 ```
 
-You won't do all that dividing on the exam, because it [ti1] gives you the factors. Each one is [fb] the present value of $1. [f1] For one year at 10%, it's [g1] about 0.91. [f2] For two years, it's [g2] about 0.83, [f3] and for three, [g3] about 0.75. Multiply each one by the payment. [ann] But these payments are equal, and they're equally spaced. That makes them [ann2] an annuity, and there's a shortcut. [add] Add up the three factors, [add2] and you get the annuity factor, about 2.49. [mul] Multiply it by one payment, [mul3] and there's the $248,685 again. [trap] Be careful here. It's [one1] one payment. [t1] If you use [t1b] the whole $300,000, [t1c] you count the three payments twice, [t2] because [t2b] the factor already has all of them [t2c] in it. [pb] And check that the payments are [pb2] really equal. The Powerball jackpot is, quote, [pq] "one immediate payment [pq2] followed by 29 annual payments [pq3] that increase by 5-percent each year." [pn] So a plain annuity factor [pn2] doesn't fit it.
+You won't do all that dividing on the exam, because it [ti1] gives you the factors. Each one is [fb] the present value of $1. [f1] For one year at 10%, it's [g1] about 0.91. [f2] For two years, it's [g2] about 0.83, [f3] and for three, [g3] about 0.75. Multiply each one by the payment. [ann] But these payments are equal, and they're equally spaced. That makes them [ann2] an annuity, and there's a shortcut. [add] Add up the three factors, [add2] and you get the annuity factor, about 2.49. [mul] Multiply it by one payment, [mul3] and there's the $248,685 again. [trap] Be careful here. It's [one1] one payment. [t1] If you use [t1b] the whole $300,000, [t1c] your answer is three times too big, [t2] because [t2b] the factor already has all three payments [t2c] in it. [pb] And check that the payments are [pb2] really equal. The Powerball jackpot is, quote, [pq] "one immediate payment [pq2] followed by 29 annual payments [pq3] that increase by 5-percent each year." [pn] So a plain annuity factor [pn2] doesn't fit it.
 
 ## What that number means (proof)
 
@@ -172,7 +172,7 @@ chart h=560 x=0..3 y=0..300000:100000 $ xt="0 Today, 1 Year 1, 2 Year 2, 3 Year 
 buckets h=210
 - @d1 ![cash] __@d1+0.3 $248,685__ today
   - @d1 Put it in, and it grows
-- @d2 ![four-envelopes] __@d2+0.3 $100,000 a year__
+- @d2 ![first-payment] __@d2+0.3 $100,000 a year__
   - @d2 For three years
 ```
 

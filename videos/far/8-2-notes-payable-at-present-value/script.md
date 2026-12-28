@@ -172,7 +172,7 @@ So where does all of this show up? Go to the end of Year 1, and start with [ti1]
 # Look for __@val a value__ first, and a rate last
 stairs
 - @q1 Is the rate zero, // or far too low? | @n1 No > Face amount
-- @q2 Is the value // hard to find? | @n2 No > The clearer value
+- @q2 Is the value // hard to find? | @n2 No > Use that value
 - @imp (end) Impute a rate
 --- @lp
 # Which value can you use?
@@ -187,7 +187,7 @@ list ticks
 # Look for a value first, and __@last* a rate last__
 stairs
 - @q1 Is the rate zero, // or far too low? | @n1 No > Face amount
-- @q2 Is the value // hard to find? | @n2 No > The clearer value
+- @q2 Is the value // hard to find? | @n2 No > Use that value
 - @imp (end) Impute a rate
 --- @ind
 # Impute: use the rate __@ind2* a lender would charge__
@@ -200,7 +200,7 @@ eq @pv3 = __@pv3+0.3 $100,000__
 text @gs Goods and services, too: __@gs+0.4* the same steps__
 ```
 
-The cash price made that easy, but a note doesn't always come with one. [q1] First, is the rate zero, or far too low? If it isn't, the note pays about what the market charges, [n1] and the face amount is right. [q2] If it is, look for [val] a value. Is that hard to find? [n2] If it's not, use the clearer one. [lp] What counts as a value? [ca] What the truck sells for in cash, [mv] or what the note itself would sell for. [lp2] A list price doesn't count. That's what the seller asks, and buyers may pay less. [only] Only when you can't find either one [imp] do you impute a rate. So the rate comes [last] last. [ind] To impute a rate, use one that's close to what [ind2] an independent lender would charge this borrower. [pv] Say that's 10%. [pv2] The factor for two years is about 0.83, [pv3] and there's the $100,000 again. The same steps work when a company pays for [gs] goods or services with a note.
+The cash price made that easy, but a note doesn't always come with one. [q1] First, is the rate zero, or far too low? If it isn't, the note pays about what the market charges, [n1] and the face amount is right. [q2] If it is, look for [val] a value. Is that hard to find? [n2] If it's not, use that value. [lp] What counts as a value? [ca] What the truck sells for in cash, [mv] or what the note itself would sell for, whichever is clearer. [lp2] A list price doesn't count. That's what the seller asks, and buyers may pay less. [only] Only when you can't find either one [imp] do you impute a rate. So the rate comes [last] last. [ind] To impute a rate, use one that's close to what [ind2] an independent lender would charge this borrower. [pv] Say that's 10%. [pv2] The factor for two years is about 0.83, [pv3] and there's the $100,000 again. The same steps work when a company pays for [gs] goods or services with a note.
 
 ## When the rate is far too low (low)
 

@@ -249,14 +249,14 @@ list plain
 --- @ap
 # Apple's debt, __@ti2 on the books and in the market__
 logo apple
-stack max=78 On Apple's balance sheet
+stack max=78 All of Apple's bonds, on its balance sheet
 - @a1 gray 78 __@a1n $78 billion__ ;; Close to what it has to pay back
-stack max=78 The fair value of the same debt
+stack max=78 The fair value of the same bonds
 - @a2 green 64 __@a2n $64 billion__ ;; In the notes to the statements
 small September 26, 2026. Rounded, from Apple's Form 10-K for fiscal 2026
 ```
 
-What if market rates change [ti1] after the bonds are sold? [l1] Say that they go up [l1b] to 12%. [l2] In the market, the price of Grizzly's bonds [l2b] goes down. [l3] But Grizzly's books [l3b] keep using 10%, the market rate on the day it sold them. It still owes the same payments. [ap] Look at Apple. It borrowed at very low rates around 2020, and then rates went up. [a1] In September 2026, its balance sheet had about [a1n] $78 billion of this debt. [a2] In the market, that debt was worth about [a2n] $64 billion. Both numbers are in its annual report: [ti2] one on the balance sheet, and one in the notes.
+What if market rates change [ti1] after the bonds are sold? [l1] Say that they go up [l1b] to 12%. [l2] In the market, the price of Grizzly's bonds [l2b] goes down. [l3] But Grizzly's books [l3b] keep using 10%, the market rate on the day it sold them. It still owes the same payments. [ap] Look at Apple. It borrowed at very low rates around 2020, and then rates went up. [a1] In September 2026, all of its bonds were on its balance sheet at about [a1n] $78 billion. [a2] In the market, they were worth about [a2n] $64 billion. Both numbers are in its annual report: [ti2] one on the balance sheet, and one in the notes to the statements.
 
 ## What it costs to sell bonds (costs)
 
