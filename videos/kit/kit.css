@@ -226,6 +226,7 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 
 /* Decisions: text and lines, with no boxes. Stairs go down a step for each yes, and a fork is a line with a branch for each no. */
 .stairs, .fork { position: relative; } .stairs > *, .fork > * { position: absolute; } .stairs { line-height: 45px; } .fork { line-height: 57px; }
+.shut { fill: #ffffff; stroke: var(--red); stroke-linecap: round; } /* the sign on what is closed, in a grid of small pictures */
 .stairs .q-is .sub, .fork .q-is .sub, .fork .out .sub, .stairs .no .sub { display: block; }
 .num { position: relative; display: block; width: 52px; height: 52px; margin-bottom: 10px; } .stop-at, .stop-at .num { width: 62px; height: 62px; margin: 0; }
 .num em, .stop-at em { position: absolute; inset: 0; border-radius: 50%; display: grid; place-items: center; background: var(--track); color: #a7adb5; font-size: 28px; font-weight: 500; font-style: normal; letter-spacing: 0; line-height: 1; } .stop-at em { font-size: 30px; }

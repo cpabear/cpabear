@@ -179,7 +179,7 @@ cards h=280
 # Koala __@ti2 closes 3 of its 60 cafes__
 [left 46]
 svg h=430
-<many picture="shop" count="60" across="10" x="0" y="8" size="54" step="68" gone="17 36 52" data-at="e1" />
+<many picture="shop" count="60" across="10" x="0" y="8" size="54" step="68" closed="17 36 52" data-at="e1" />
 [right]
 list
 - (v@own+0.4) @own __@c1 A component__: __@osc its own__ // sales and costs

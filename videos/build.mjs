@@ -923,16 +923,19 @@ const BLOCKS = {
       return file ? `<image href="${file}" x="${x - w / 2}" y="${y - tall}" width="${w}" height="${tall}" preserveAspectRatio="xMidYMax meet"${cues} />` : `<g${cues}><rect x="${x - w / 2}" y="${y - tall}" width="${w}" height="${tall}" rx="10" style="fill:var(--track)" />${icon("image").replace("<svg ", `<svg x="${x - 30}" y="${y - tall / 2 - 30}" width="60" height="60" `)}</g>`;
     // <many name="store" count="60" across="10" x="0" y="0" size="38" step="50" green="3" data-at="e1" />, many of one icon in
     // rows, gray, of which the first few (or, as green="4 17 38", those numbers) turn green at the cue. With picture="shop" in place
-    // of the name, many of one picture: green= gives those their colors, and gone= takes them away, from a grid in full color.
+    // of the name, many of one picture: green= gives those their colors, gone= takes them away, from a grid
+    // in full color, and closed= does too, and then puts a small red sign on each, one after the other.
     }).replace(/<many\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]])), [x, y, count, across, size] = [+a.x, +a.y, +a.count, +a.across, +(a.size ?? 38)], step = +(a.step ?? size * 1.3);
       if (![x, y, count, across, size, step].every(Number.isFinite) || !(a.name || a.picture) || !a["data-at"]) return fail(`${scene.id}: "many" needs name (or picture), count, across, x, y, and data-at`), "";
-      const picked = (a.gone ?? a.green ?? "").split(/[\s,]+/).filter(Boolean).map(Number), on = new Set(picked.length === 1 ? Array.from({ length: picked[0] }, (_, i) => i + 1) : picked);
+      const picked = (a.closed ?? a.gone ?? a.green ?? "").split(/[\s,]+/).filter(Boolean).map(Number), on = new Set(picked.length === 1 ? Array.from({ length: picked[0] }, (_, i) => i + 1) : picked);
       const at = (n) => `x="${+(x + ((n - 1) % across) * step).toFixed(1)}" y="${+(y + Math.floor((n - 1) / across) * step).toFixed(1)}"`;
       if (a.picture) {
         const file = pictureFile(a.picture), draw = (which) => Array.from({ length: count }, (_, i) => i + 1).filter(which).map((n) => file ? `<image href="${file}" ${at(n)} width="${size}" height="${size}" />` : `<rect ${at(n)} width="${size}" height="${size}" rx="8" style="fill:var(--track)" />`).join("");
         const chosen = (n) => on.has(n), rest = (n) => !on.has(n), gray = ' style="filter:grayscale(1) opacity(0.7)"';
-        return a.gone ? `<g>${draw(rest)}</g><g style="filter:grayscale(1) opacity(0.35)">${draw(chosen)}</g><g data-out="${seconds(a["data-at"]).toFixed(3)}" data-outd="0.6">${draw(chosen)}</g>`
+        const mid = (n) => `${+(x + ((n - 1) % across) * step + size / 2).toFixed(1)} ${+(y + Math.floor((n - 1) / across) * step + size / 2).toFixed(1)}`, r = +(size * 0.27).toFixed(1), slash = +(r * Math.SQRT1_2).toFixed(1);
+        const signs = a.closed ? [...on].map((n, i) => `<g transform="translate(${mid(n)})"><g class="shut" style="stroke-width:${+(size * 0.083).toFixed(1)}" data-t="${(seconds(a["data-at"]) + 0.5 + i * 0.25).toFixed(3)}" data-fx="pop" data-hide="1"><circle r="${r}" /><path d="M-${slash} -${slash}L${slash} ${slash}" /></g></g>`).join("") : "";
+        return a.gone ?? a.closed ? `<g>${draw(rest)}</g><g style="filter:grayscale(1) opacity(0.35)">${draw(chosen)}</g><g data-out="${seconds(a["data-at"]).toFixed(3)}" data-outd="0.6">${draw(chosen)}</g>${signs}`
           : `<g${gray}>${draw(rest)}</g><g${gray}>${draw(chosen)}</g><g data-at="${a["data-at"]}" data-fx="fade" data-hide="1">${draw(chosen)}</g>`;
       }
       const one = (n, color) => icon(a.name).replace("<svg ", `<svg ${at(n)} width="${size}" height="${size}" style="stroke-width:${+(60 / size).toFixed(2)};color:${color}" `);
