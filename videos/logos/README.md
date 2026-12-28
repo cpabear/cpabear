@@ -20,6 +20,7 @@ The logos of the real companies that the videos talk about. A slide shows one, s
 | `coca-cola.svg` | The Coca-Cola Company | logotyp.us |
 | `coinbase.svg` | Coinbase | The Simple Icons set, in the color it gives for the company |
 | `credit-karma.svg` | Credit Karma (Intuit) | logotyp.us |
+| `deloitte.svg` | Deloitte | logotyp.us |
 | `delta.svg` | Delta Air Lines | Wikimedia Commons |
 | `disney.svg` | The Walt Disney Company | logotyp.us |
 | `dominos.svg` | Domino's Pizza | logotyp.us |
