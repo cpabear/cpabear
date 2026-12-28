@@ -1191,11 +1191,11 @@ No company fits.
 ## 8.9 Who is a dependent
 
 ### Seven million children who vanished (no logo)
-- What happened: For 1987 returns, the IRS began to ask for the Social Security number of each dependent over age 5. That year, 7 million fewer children were claimed than on 1986 returns, a drop of 9% from 77 million. It was worth about $2.9 billion a year in tax.
+- What happened: For 1987 returns, the IRS began to ask for the Social Security number of each dependent over age 5. That year, 7 million fewer children were claimed than on 1986 returns, a drop of 9% from 77 million dependents. It was worth about $2.9 billion a year in tax.
 - What it shows: what claims looked like when nobody checked, and why a dependent's number is on the return.
 - Figures: 77 million to about 70 million; 9%; about $2.9 billion a year.
 - For the slide's source line: The Christian Science Monitor, January 8, 1991, from an IRS study
-- Careful: this comes from newspapers of the time, not from the IRS study itself. Another paper (Deseret News, November 24, 1990) says 7 million fewer than expected, and $2.8 billion, so say "about". Both papers say that the children never existed. Do not say that of all 7 million: a real child whom two parents had both claimed would drop out of the count too.
+- Careful: this comes from newspapers of the time, not from the IRS study itself. Another paper (Deseret News, November 24, 1990) says 7 million fewer than expected, and $2.8 billion, so say "about". The Monitor quotes an IRS researcher that 80% of the missing children "probably never existed". Do not say that of all 7 million: a real child whom two parents had both claimed would drop out of the count too.
 - Source: https://www.csmonitor.com/1991/0108/afil08a.html (opened, yes)
 
 ### A dorm room is still home (official figure, no logo)

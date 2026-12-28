@@ -3,151 +3,315 @@ number: 14.3
 title: Business or nonbusiness income: // apportion or allocate
 subtitle: What every state shares, and what goes to one state
 bear: birthday-cake
+voice: Rob
+spoken: shine
 ---
 
-## Two sales (hook)
+## Shared, or one state's (hook)
 
 ```screen
-# Which state gets to tax each gain?
-svg h=430
-<g data-at="h1"><icon name="factory" x="300" y="20" size="130" /><text x="300" y="220" text-anchor="middle" font-weight="500">Old factory, in State B</text></g>
-<g data-at="h1b"><text x="300" y="300" text-anchor="middle" style="font-size:64px" font-weight="500">$400,000</text><text class="ax" x="300" y="360" text-anchor="middle">Gain</text></g>
-<g data-at="h2"><icon name="trees" x="1260" y="20" size="130" /><text x="1260" y="220" text-anchor="middle" font-weight="500">Empty land, in State C</text></g>
-<g data-at="h2b"><text x="1260" y="300" text-anchor="middle" style="font-size:64px" font-weight="500">$400,000</text><text class="ax" x="1260" y="360" text-anchor="middle">Gain</text></g>
+# Share it out, or __@ti1 give it to one state__
+cards h=300
+- @bus ![stake] __@bus2* Business income__ ;; Shared by the states // the company works in
+- @non ![region] __@non2* Nonbusiness income__ ;; All of it // to one state
+--- @md
+# Mead sold __@ti2 Lexis__ in 1994
+logo lexisnexis
+[left 38]
+image paper-mill 1:1 w=500
+[right]
+big A paper company in Ohio
+list plain
+- @buy 1968: it buys a small data company // for __@buy2 $6 million__
+- @grow Part of it __@grow2 grows into Lexis__
+- @sel 1994: it sells that part // for about __@sel2 $1.5 billion__
+- @gn Its gain: __@gn2* just over $1 billion__
+--- @fight
+# Which state gets to tax the gain?
+logo lexisnexis
+buckets h=200
+- @ohio ![paper-mill] Mead
+  - @ohio2 Ohio, and __@ohio3 only Ohio__
+- @ill ![statehouse] Illinois
+  - @ill2 It gets __@ill3 a share__, too
+  - @ill4 A bill for about __@ill5* $4 million__
+text @back The U.S. Supreme Court __@back2=yellow sent the case back__
+small MeadWestvaco v. Illinois Department of Revenue, U.S. Supreme Court, 2008
 ```
 
-Panda Industries makes bikes, and this year it sold two pieces of property. [h1] The first is an old factory in State B, [h1b] and it made a gain of $400,000. [h2] The second is some empty land in State C that it had bought as an investment. [h2b] It made $400,000 on that, too. Now, State C gets to tax the whole gain on the land. So State B gets the whole gain on the factory, right? No. State B only gets a piece of it, and Panda's other states get the rest. [title] In this video, you'll see why, and how to sort any income that a company has when it works in more than one state.
+When a company works in more than one state, each piece of its income goes one of two ways. [bus] You [bus2] share it out among its states, [non] [non2] or you [ti1] give all of it to one state. A lot can depend on which. [md] Mead was a paper company in Ohio. [buy] In 1968, it bought a small data company, for [buy2] $6 million. [grow] Part of that [grow2] grew into [ti2] Lexis, the legal research service. [sel] In 1994, Mead sold it, for about [sel2] $1.5 billion. [gn] The gain was [gn2] just over $1 billion. [fight] So which state could tax that gain? [ohio] [ohio2] Mead said Ohio, and [ohio3] only Ohio. [ill] [ill2] Illinois wanted [ill3] a share, [ill4] and it sent a bill for about [ill5] $4 million. [back] The Supreme Court didn't settle who was right. It said that the state courts had used the wrong test, and [back2] sent the case back. [title] In this video, we'll see [share] why most income is shared, [single] what goes to one state, [tests] and the two tests that tell them apart. Then we'll sort [year] a whole year for a company that makes bikes.
 
-## One bike, three states (why)
+## Why most income is shared (share)
 
 ```screen
-# Where did the profit on this bike come from?
+# One bike takes __@ti1 three states__
 svg h=560
-<road y="75" from="190" to="750" data-at="b2" />
-<road y="75" from="930" to="1480" data-at="b3" />
-<g data-at="b1"><icon name="pencil-ruler" x="90" y="30" size="90" /><text x="90" y="176" text-anchor="middle" font-weight="500">Designed</text><text class="ax" x="90" y="224" text-anchor="middle">State A</text></g>
-<g data-at="b2"><icon name="wrench" x="840" y="30" size="90" /><text x="840" y="176" text-anchor="middle" font-weight="500">Built</text><text class="ax" x="840" y="224" text-anchor="middle">State B</text></g>
-<g data-at="b3"><icon name="bicycle" x="1580" y="30" size="90" class="green" /><text x="1580" y="176" text-anchor="middle" font-weight="500">Sold</text><text class="ax" x="1580" y="224" text-anchor="middle">State C</text></g>
-<g data-at="b4"><text x="0" y="370" font-weight="500">All of its bike profit: $2,000,000</text></g>
-<bar x="0" y="410" width="840" class="green" data-at="b5" /><bar x="850" y="410" width="415" class="green" data-at="b5+0.4" /><bar x="1275" y="410" width="405" class="green" data-at="b5+0.8" />
-<g data-at="b5+0.6"><text class="ax" x="0" y="536">State A 50%</text><text class="ax" x="850" y="536">State B 25%</text><text class="ax" x="1275" y="536">State C 25%</text></g>
+<g data-at="b1"><picture name="bike-design" x="200" y="370" width="340" height="330" /><text x="200" y="446" text-anchor="middle">Designs it</text><text class="ax" x="200" y="496" text-anchor="middle" hl="b1b">State A</text></g>
+<road y="220" from="400" to="590" data-at="b2" />
+<g data-at="b2"><picture name="bike-line" x="780" y="370" width="340" height="330" /><text x="780" y="446" text-anchor="middle">Builds it</text><text class="ax" x="780" y="496" text-anchor="middle" hl="b2b">State B</text></g>
+<road y="220" from="975" to="1165" data-at="b3" />
+<g data-at="b3"><picture name="bike-shop" x="1360" y="370" width="340" height="330" /><text x="1360" y="446" text-anchor="middle">Sells it</text><text class="ax" x="1360" y="496" text-anchor="middle" hl="b3b">State C</text></g>
+--- @put
+# Panda Industries puts all of it __@ti2 in one pile__
+stack max=2000000 Profit on bikes this year: ((@pile $2,000,000))
+- @s1 green 1000000 __@s1b $1,000,000__ ;; State A, 50%
+- @s2 green 500000 __@s2b $500,000__ ;; State B, 25%
+- @s3 green 500000 __@s3b $500,000__ ;; State C, 25%
+text @app Splitting it with a formula is __@app2* apportionment__
 ```
 
-Let's start with the bikes. [b1] Panda's head office is in State A, and that's where it designs them. [b2] It builds them in State B, [b3] and it sells a lot of them in State C. So where does the profit come from? You can't say. It took all three. [b4] So you put all of the profit together, [b5] and you split it with a formula. That's called apportionment. How the formula works is the next video. For now, I'll just give you the shares: 50% for State A, and 25% each for the other two.
+Panda Industries makes bikes. [b1] It designs them in [b1b] State A, [b2] builds them in [b2b] State B, [b3] and sells a lot of them in [b3b] State C. So which state did the profit come from? You can't say. It took [ti1] all three. [put] So all of the bike profit goes [ti2] in one pile. This year, that's [pile] $2 million. And a formula splits it up. We'll build that formula in the next video. For now, here are the shares. [s1] State A gets 50%, [s1b] $1 million. [s2] State B gets 25%, [s2b] $500,000, [s3] and so does [s3b] State C. [app] Splitting income this way is called [app2] apportionment.
 
-## One place, one state (one)
+## What goes to one state (single)
 
 ```screen
-# Some income comes from just one place
-[left 44]
-image apartment-building 4:3 ;; A small apartment building with a bear at every window, on a quiet street, far from any factory
+# This rent has __@ti1 nothing to do with bikes__
+[left 38]
+image apartments 1:1 w=470
 [right]
-table | What it means
-- @n1 ap==@n1+1.2 portion== | Every state gets a portion
-- @n2 al==@n2+1.2 locate== | One state gets it all
+big Panda Industries owns apartments, // as an investment
+list plain
+- @loc The building is __@loc2 in State B__
+- @all State B gets __@all2* all of the rent__
+- @alc That is called __@alc2* allocation__
+--- @words
+# Two words that __@ti2=yellow sound alike__
+svg h=560
+<g data-at="w1"><picture name="stake" x="350" y="250" width="300" height="240" /><text x="350" y="360" text-anchor="middle" font-weight="500" style="font-size:72px">ap<tspan style="fill:var(--green-text)">portion</tspan>ment</text></g>
+<g data-at="w1c"><text class="ax" x="350" y="440" text-anchor="middle" hl="w1d">Every state gets a portion</text></g>
+<g data-at="w2"><picture name="region" x="1200" y="250" width="300" height="240" /><text x="1200" y="360" text-anchor="middle" font-weight="500" style="font-size:72px">al<tspan style="fill:var(--green-text)">locat</tspan>ion</text></g>
+<g data-at="w2c"><text class="ax" x="1200" y="440" text-anchor="middle" hl="w2d">Locate the one state it belongs to</text></g>
 ```
 
-But not everything is like the bikes. Panda also owns an apartment building in State B, as an investment. It has nothing to do with bikes. You know just where that rent comes from, and there's no reason to share it. So the whole thing goes to one state, and that's called allocation. The two words sound a lot alike, but look inside them. [n1] In apportion, there's a portion. Every state gets one. [n2] In allocate, there's locate. You find the one state where it belongs.
+Not everything is like the bikes. Panda also owns an apartment building, as an investment, and the rent has [ti1] nothing to do with bikes. [loc] We know where that money comes from: [loc2] State B, where the building is. [all] So there's no reason to share it. State B gets [all2] all of the rent. [alc] That's called [alc2] allocation. [words] The two words [ti2] sound a lot alike, so look inside them. [w1] Apportionment has portion in it. [w1c] Every state gets [w1d] a portion. [w2] And allocation has most of the word locate. [w2c] You [w2d] locate the one state that the income belongs to.
 
-## Is it part of the business? (test)
+## Two ways to be business income (tests)
 
 ```screen
-# Two ways to be business income
-flow
-- @t1 Is it from what the company does every day? | Yes > @t1a Apportion it
-- @t2 If not, was the property used in the business? | Yes > @t2a Apportion it
-- @t3 (end) It is nonbusiness income, so allocate it
---- @t4
-# It is about how it was used
-table | What it is | So
-- @t5 Gain on the factory | Used to make bikes | Apportion
-- @t6 Rent, for a bike company | An investment | Allocate
-- @t7 Rent, for a landlord | ==@t7+2.5 Its business== | Apportion
+# Two tests, and __@ti1* either one__ is enough
+buckets h=230
+- @t1 ![bike-shop] __@t1b Transactional test__
+  - @t1c Does the company __@t1d do this // all the time__?
+  - @t1e Such as selling bikes
+- @t2 ![old-bike-factory] __@t2b Functional test__
+  - @t2c Did the property __@t2d work // in the business__?
+  - @t2e Such as the factory // that built the bikes
+--- @two
+# Two sales, __@ti2 the same gain__
+cards h=300
+- @sf ![old-bike-factory] __@sf2 The old factory__ ;; In State B. The company // built bikes there for 20 years.
+- @sl ![farmland] __@sl2 Some empty land__ ;; In State C. The company // held it as an investment.
+text @gn Each gain is __@gn2* $400,000__
+--- @try
+# Do they __@ti3 pass a test__?
+table | The old factory | The empty land
+- @r1 Does it __@r1b sell these all the time__? | @r1c No | @r1d No
+- @r2 Did it __@r2b work in the business__? | @r2c __@r2d* Yes__ | @r2e No
+- (total) @r3 So the gain is | @r3b __@r3c Business income__ | @r3d __@r3e Nonbusiness__
+--- @who
+# Who gets to tax each gain?
+stack max=400000 The old factory, in State B
+- @f1 green 200000 $200,000 ;; State A
+- @f2 green 100000 __@f2b $100,000__ ;; State B
+- @f3 green 100000 $100,000 ;; State C
+stack max=400000 The empty land, in State C
+- @l1 green 400000 __@l1b* $400,000__ ;; All of it to State C
 ```
 
-So how do you know which one it is? You ask two questions. [t1] First, is this what the company does every day? Selling bikes is, [t1a] so that's business income. [t2] If it isn't, did the income come from property that the company used in its business? [t2a] Then it's still business income. [t3] If it's no to both, it's nonbusiness income, and you allocate it. [t4] Now look at the factory. Panda doesn't sell factories every day. This might be the only one it ever sells. [t5] But it made bikes there for years, so the gain is business income, and all of the states share it. That's the trap. It doesn't matter that the sale was unusual, and it doesn't matter where the factory is. What matters is how Panda used it. [t6] It's the same with rent. For Panda, the apartments are just an investment. [t7] But if Panda were a landlord, collecting rent would be what it does every day, and all of its states would share it.
+So how do you tell them apart? There are two tests, and passing [ti1] either one makes it business income. [t1] The first is [t1b] the transactional test. [t1c] Is this something that the company [t1d] does all the time, [t1e] like selling bikes? [t2] The second is [t2b] the functional test. [t2c] Did the property [t2d] work in the business, [t2e] like the factory that built the bikes? The exam says that it was an integral part of the business. [two] Now try them on two sales. [sf] Panda sells [sf2] its old factory in State B, where it built bikes for 20 years. [sl] And it sells [sl2] some empty land in State C, which it only held as an investment. [gn] The gain is [ti2] the same, [gn2] $400,000 on each. [try] So [ti3] do they pass a test? [r1] Does Panda [r1b] sell factories all the time? [r1c] No. [r1d] Or land? No. [r2] Then try the second test. Did it [r2b] work in the business? [r2c] The factory [r2d] did. [r2e] The land never did. [r3] [r3b] So the factory's gain is [r3c] business income, [r3d] and the land's [r3e] isn't. [who] Look at who gets to tax them. [f1] The factory's gain is shared, just like the bike profit. [f2] [f3] State B, where the factory is, gets only [f2b] $100,000 of it. [l1] And the land's gain goes to State C, [l1b] all $400,000.
 
-## Which one state? (where)
-
-```screen
-# Land stays put, and money goes home
-svg h=520
-<g data-at="w1"><icon name="building" x="110" y="20" size="90" /><text x="110" y="166" text-anchor="middle" font-weight="500">Apartments</text></g>
-<g data-at="w2"><icon name="trees" x="110" y="290" size="90" /><text x="110" y="436" text-anchor="middle" font-weight="500">Empty land</text></g>
-<road y="65" from="260" to="560" data-at="w1b" /><road y="335" from="260" to="560" data-at="w2b" />
-<g data-at="w1b"><text x="600" y="58" font-weight="500">State B</text><text class="ax" x="600" y="104">Where it sits</text></g>
-<g data-at="w2b"><text x="600" y="328" font-weight="500">State C</text><text class="ax" x="600" y="374">Where it sits</text></g>
-<g data-at="w3"><icon name="scroll-text" x="1010" y="20" size="90" /><text x="1010" y="166" text-anchor="middle" font-weight="500">Bond interest</text></g>
-<g data-at="w4"><icon name="chart-line" x="1010" y="290" size="90" /><text x="1010" y="436" text-anchor="middle" font-weight="500">Dividends</text></g>
-<road y="65" from="1170" to="1400" data-at="w3b" /><road y="335" from="1170" to="1400" data-at="w3b+0.6" />
-<g data-at="w3b"><text x="1440" y="58" font-weight="500">State A</text><text class="ax" x="1440" y="104">Head office</text></g>
-<g data-at="w3b+0.6"><text x="1440" y="328" font-weight="500">State A</text><text class="ax" x="1440" y="374">Head office</text></g>
-```
-
-Once you know that something is nonbusiness, you need to find its state. Land and buildings are easy. [w1] The rent from the apartments [w1b] goes to State B, because the building's there. [w2] The gain on the empty land [w2b] goes to State C, where the land is. But you can't point to [w3] interest on a map, or to [w4] dividends. So those go home, to the state where the company is run from. [w3b] That's called its commercial domicile, and for Panda, it's State A. Remember, this is only for investments that aren't part of the business.
-
-## Your turn to sort (try)
+## Jim Beam and the mixers (beam)
 
 ```screen
-# How much does State B tax? Its share is 25%
-[left 66]
-table tight Panda's income |
-- @y1 Bike profit | $2,000,000
-- @y2 Gain on the factory in State B | $400,000
-- @y3 Gain on the land in State C | $400,000
-- @y4 Apartment rent in State B | $100,000
-- @y5 Interest on bonds it holds to invest | $40,000
+# Jim Beam sold __@ti1 a mixer company__ in 1987
+logo jim-beam
+[left 38]
+image mixers 1:1 w=500
 [right]
-countdown
+big __@mix Cocktail mixes, tomato juice, // and margarita salt__
+list plain
+- @ken Jim Beam: the whole gain // __@ken2 goes to Kentucky__
+- @cal California: no, __@cal2 we get a share__
+--- @crt
+# What had the mixer company __@ti2 been used for__?
+logo jim-beam
+[left 38]
+image gavel 1:1 w=470
+[right]
+big @int It was __@int2* an integral part // of Jim Beam's business__
+list plain
+- @agr Jim Beam __@agr2 agreed with that__
+- @bef Before the sale, its income was // business income, __@bef2 shared with California__
+small Jim Beam Brands v. Franchise Tax Board, // California appeals court, 2005
+--- @won
+# So California __@ti3* got its share__
+logo jim-beam
+buckets h=200
+- @ctx ![gavel] The California court
+  - @q The gain "is properly considered // __@q2=line business income__"
+- @oth ![statehouse] Some other states
+  - @oth2 They __@oth3=yellow read the test differently__ when // a whole business is sold
+text @les On the exam, ask what the property __@les2* was used for__
+small Jim Beam Brands v. Franchise Tax Board, California appeals court, 2005
 ```
 
-Now let's do the whole year. [y1] Panda has its bike profit, [y2] the gain on the factory, [y3] and the gain on the land. [y4] It has the rent from the apartments, [y5] and some interest on bonds that it holds as an investment. State B's share under the formula is 25%. Sort each line first. Is it shared, or does it go to one state? Then, how much of this does State B get to tax? [stop] Stop the video here, and work it out. [pause 8]
+That second test decided a real case. Jim Beam, the whiskey company, also owned [mix] a company that made cocktail mixes, tomato juice, and margarita salt. In 1987, it [ti1] sold that company at a gain. [ken] It told California that this was nonbusiness income, and that all of it [ken2] belonged to Kentucky. [cal] California [cal2] wanted a share. [crt] A California court didn't ask how often Jim Beam sold a company. It asked what the company [ti2] had been used for. [int] It had been [int2] an integral part of the business, and [agr] Jim Beam [agr2] agreed with that. [bef] Before the sale, the mixer company's income was business income, [bef2] shared with California. [won] [ctx] So the court said that [q] the gain was [q2] business income, too, and California [ti3] got its share. [oth] [oth2] Some other states [oth3] read the test differently when a whole business is sold. [les] But on the exam, the question to ask is what the property [les2] was used for.
 
-## State B's part (sum)
+## The name does not decide (name)
 
 ```screen
-# State B gets a share, and all of the rent
-table tight | Shared | A | B | C
-- @z1 Bikes and factory | $2,400,000 | @z2 $1,200,000 | @z2b $600,000 | @z2c $600,000
-- @z3 Apartment rent | | | $100,000 |
-- @z4 Land | | | | $400,000
-- @z5 Bond interest | | $40,000 | |
-- (total) @z6 Taxed by each | | $1,240,000 | @z6 ==@z7 $700,000== | $1,000,000
-text @z8 Altogether, $2,940,000, and every dollar is taxed once
+# The same kind of income, __@ti1 two answers__
+buckets h=230
+- @n1 ![landlord] A company that rents // apartments for a living
+  - @n1b Its rent is __@n1c* business income__
+- @n2 ![apartments] Panda Industries, // which makes bikes
+  - @n2b Its rent is __@n2c* nonbusiness__
+--- @int
+# Interest __@ti2 works the same way__
+cards h=300
+- @i1 ![bike-buyer] __@i1b Customers who pay over time__ ;; Interest from selling bikes: // __@i1c* business income__
+- @i2 ![bond] __@i2b Bonds held as an investment__ ;; Interest from something else: // __@i2c* nonbusiness__
 ```
 
-Two of these are business income: [z1] the bikes, and the factory. Together, that's $2,400,000. [z2] State A's share is half, [z2b] and State B's is 25%, or $600,000. [z2c] State C's is the same. [z3] Then you allocate the rest. The rent goes to State B. [z4] The land goes to State C, [z5] and the interest goes to State A. [z6] So State B taxes $600,000 and $100,000, [z7] and that's $700,000. If you gave State B the whole gain on the factory, you'd have $1,000,000. And if you took 25% of everything, you'd have $735,000. [z8] Now add up the three states. It comes to $2,940,000, which is all of Panda's income. When every state follows the same rules, nothing gets taxed twice, and nothing gets missed.
+Now a trap. You can't tell from the name of the income. Take rent. [n1] If a company rents out apartments for a living, [n1b] its rent is [n1c] business income. [n2] Panda makes bikes, [n2b] so its rent is [n2c] nonbusiness. [ti1] The same kind of income, and two answers. [int] Interest [ti2] works the same way. [i1] If Panda lets [i1b] customers pay for their bikes over time, the interest comes from selling bikes, so it's [i1c] business income. [i2] But if it holds [i2b] some bonds as an investment, that interest is [i2c] nonbusiness. So ask what the money came from, not what it's called.
+
+## Which state gets it (where)
+
+```screen
+# Land and buildings: __@ti1 where they are__
+svg h=590
+<g data-at="p1"><picture name="apartments" x="170" y="260" width="300" height="250" /><text x="400" y="130">The apartments</text><text class="ax" x="400" y="180" hl="p1b">Rent</text></g>
+<road y="150" from="760" to="1110" data-at="p1c" />
+<g data-at="p1c"><picture name="statehouse" x="1260" y="250" width="270" height="230" /><text x="1430" y="165" hl="p1d">State B</text></g>
+<g data-at="p2"><picture name="farmland" x="170" y="570" width="310" height="230" /><text x="400" y="450">The empty land</text><text class="ax" x="400" y="500" hl="p2b">Gain on the sale</text></g>
+<road y="470" from="760" to="1110" data-at="p2c" />
+<g data-at="p2c"><picture name="statehouse" x="1260" y="570" width="270" height="230" /><text x="1430" y="485" hl="p2d">State C</text></g>
+--- @hm
+# Which one is __@ti2 the home state__?
+cards h=270
+- @h1 ![office] __@h1b State A__ ;; The head office
+- @h2 ![team] __@h2b State B__ ;; Most of the workers
+- @h3 ![filing-cabinet] __@h3b State D__ ;; Incorporated there
+--- @home
+# Interest and dividends __@ti3 go home__
+[left 38]
+image office 1:1 w=480
+[right]
+big @cd __@cd2* Commercial domicile__
+list
+- (v@v1) @v1 Where the business __@v1b is run from__
+- (x@x1) @x1 Not where it was __@x1b=yellow incorporated__
+- (x@x2) @x2 Not where __@x2b=yellow most of its workers__ are
+- (v@v2) @v2 For Panda Industries, __@v2b State A__
+```
+
+If it's nonbusiness income, only one state gets it. Which one? For land and buildings, it's [ti1] where they are. [p1] [p1b] The rent from the apartments [p1c] goes to [p1d] State B, where the building is. [p2] And [p2b] the gain on the empty land [p2c] goes to [p2d] State C. [hm] Interest and dividends don't sit anywhere. So if they're nonbusiness income, they go to the company's [ti2] home state. But which one is that? [h1] Panda's bosses are in [h1b] State A. [h2] Most of its workers are in [h2b] State B. [h3] And it was incorporated in [h3b] State D. [home] [cd] The exam calls the home state the [cd2] commercial domicile. [v1] It's the place where the business [v1b] is run from. [x1] It isn't where the company was [x1b] incorporated, [x2] or where [x2b] most of its workers are. [v2] So Panda's home is [v2b] State A, and its interest [ti3] goes there.
+
+## Four quick ones (sort)
+
+```screen
+# Shared, or __@ti1 one state's__?
+cards h=230
+- @m1 ![factory-machine] __@m1b A machine__ ;; It made bikes
+- @m2 ![farmer] __@m2b Rent__ ;; From a farmer
+- @m3 ![shop] __@m3b Interest__ ;; On a late bill
+- @m4 ![shares] __@m4b Dividends__ ;; On shares
+--- @ans
+# Where each one goes
+buckets
+- @sh Shared by all three states
+  - @a1 The gain on __@a1b* the machine__
+  - @a2 The bike store's __@a2b* interest__
+- @on One state's
+  - @a3 The farmer's rent: __@a3b* State C__
+  - @a4 The dividends: __@a4b* State A__
+```
+
+Here are four more from Panda. Are they shared, [ti1] or one state's? [m1] It sells [m1b] a machine that made bikes, at a gain. [m2] It gets [m2b] rent from a farmer, who used the empty land before it was sold. [m3] It gets [m3b] interest from a bike store that paid its bill late. [m4] And it gets [m4b] dividends, on shares that it holds as an investment. [ans] [sh] [a1] The machine [a1b] worked in the business, so that gain is shared. [a2] So is [a2b] the interest from the bike store, because it came from selling bikes. [on] The other two have nothing to do with bikes. [a3] The rent goes where the land is, [a3b] State C. [a4] And the dividends go home, [a4b] to State A.
+
+## One company's whole year (year)
+
+```screen
+# Panda Industries' year, __@ti1 sorted__
+table Its income | Amount | Who taxes it
+- @y1 Profit on bikes | $2,000,000 | __@y1b All three states__
+- @y2 Gain on the old factory | $400,000 | __@y2b All three states__
+- @y3 Gain on the empty land | $400,000 | __@y3b State C__
+- @y4 Rent from the apartments | $100,000 | __@y4b State B__
+- @y5 Interest on its bonds | $40,000 | __@y5b State A__
+--- @bb
+# What does __@ti2 State B__ tax?
+eq @e1 $2,000,000 + $400,000 | @e2 = ((@e3=black $2,400,000))
+eq @e4 $2,400,000 × 25% | @e5 = ((@e6=black $600,000))
+stack max=1000000 State B taxes __@e9* $700,000__
+- @e7 green 600000 __@e7b $600,000__ ;; Its 25% of what is shared
+- @e8 green 100000 __@e8b $100,000__ ;; All of the rent
+--- @chk
+# Did we __@ti3 miss any of it__?
+table | Shared | Its own | Total
+- @g1 State A | $1,200,000 | $40,000 | __@g1b $1,240,000__
+- @g2 State B | $600,000 | $100,000 | __@g2b $700,000__
+- @g3 State C | $600,000 | $400,000 | __@g3b $1,000,000__
+- (total) @g4 All of it | $2,400,000 | $540,000 | __@g4b* $2,940,000__
+--- @x1
+# One mistake: the factory's __@ti4=yellow whole gain__
+[left 38]
+image old-bike-factory 1:1 w=500
+[right]
+big @x1a All $400,000 to State B, // because the factory is there
+list plain
+- @x1b 25% × $2,000,000 = __@x1c $500,000__
+- @x1d Plus $400,000, plus $100,000 of rent
+- @x1e State B would tax __@x1f=yellow* $1,000,000__
+--- @x2
+# Another: __@ti5=yellow 25% of everything__
+[left 38]
+image stake 1:1 w=470
+[right]
+big @x2a No sorting at all
+list plain
+- @x2b 25% × $2,940,000 = __@x2c=yellow* $735,000__
+- @x2d State B would tax a part of __@x2e the land // in State C__, and of State A's interest
+```
+
+Now put it all together, for one year. [y1] The bike profit is shared by [y1b] all three states. [y2] So is the gain [y2b] on the old factory. [y3] The gain on the land goes to [y3b] State C, [y4] the rent goes to [y4b] State B, [y5] and the interest goes to [y5b] State A. That's everything [ti1] sorted. [bb] Now, how much does [ti2] State B tax? [e1] Add up the income that's shared, [e2] and you get [e3] $2.4 million. [e4] State B's share is 25%, [e5] so that's [e6] $600,000. [e7] So it taxes [e7b] that much of the shared income, [e8] plus [e8b] all of the rent, which makes [e9] $700,000. [chk] Do the same for the others, and you can check that you didn't [ti3] miss any. [g1] State A taxes [g1b] $1,240,000, [g2] State B, [g2b] $700,000, [g3] and State C, [g3b] $1 million. [g4] Together, that's [g4b] every dollar that Panda made, counted once. [x1] A question may offer you two easy mistakes. [x1a] One gives State B the factory's [ti4] whole gain, because the factory is there. [x1b] Its share of the bike profit is [x1c] $500,000. [x1d] Add the gain and the rent, [x1e] and you'd get [x1f] $1 million. [x2] The other [x2a] skips the sorting, and takes [ti5] 25% of everything. [x2b] That's [x2c] $735,000. [x2d] But now State B is taxing part of [x2e] the land in State C, and part of the interest that goes to State A.
+
+## Change one fact (change)
+
+```screen
+# What if the factory __@ti1 never made a bike__?
+[left 38]
+image old-bike-factory 1:1 w=500
+[right]
+big @rnt Panda Industries only rented it // to other companies
+list plain
+- @fl It __@fl2=yellow fails both tests__
+- @gb State B gets __@gb2* the whole $400,000__
+--- @cmp
+# What State B taxes, __@ti2 before and after__
+columns h=370
+- (legend) green Income that State B taxes
+- @k1 Used // to make bikes | ((@k1b=black $700,000))
+- @k2 Held as // an investment | ((@k2b $1,000,000))
+```
+
+Let's change one fact. Say Panda [ti1] never made a bike in that factory. [rnt] It bought the building as an investment, and rented it out to other companies. [fl] Now it [fl2] fails both tests, so the gain is nonbusiness income. [gb] State B, where the building is, gets [gb2] the whole $400,000. [cmp] Look at State B, [ti2] before and after. [k1] When Panda made bikes there, State B taxed [k1b] $700,000. [k2] Now it taxes [k2b] $1 million. The gain didn't change. Only what the building was used for did.
 
 ## All of it on one screen (recap)
 
 ```screen
-# Share it, or find its state
+# Shared, or one state's?
 recap
-- @r1 What the company does every day | @r1b Apportion
-- @r2 Property it used in the business | @r2b Apportion
-- @r3 Investment land and buildings | @r3b Allocate to where they are
-- @r4 Investment interest and dividends | @r4b Allocate to the home state
+- @r1 :pie-chart: Business income | @r1b __@r1c* Shared__ with a formula
+- @r2 :bike: What the company does all the time | @r2b __@r2c* Business income__
+- @r3 :factory: Property the business used | @r3b __@r3c* Business income__
+- @r4 :map-pin: Everything else | @r4b __@r4c* All to one state__
+- @r5 :building-2: Rent or a gain on land and buildings | @r5b __@r5c* Where the property is__
+- @r6 :landmark: Interest and dividends | @r6b The __@r6c* commercial domicile__
 ```
 
-Here's what to remember. [r1] Income from what the company does every day [r1b] is shared by the formula. [r2] So is a gain on property that it used in the business, [r2b] even if the sale was unusual. [r3] Rent and gains on investment real estate [r3b] go to the state where it is. [r4] And investment interest and dividends [r4b] go to the state that the company's run from.
-
-## Your turn (question)
-
-Now you try one from the book. Grizzly makes equipment, and it has four kinds of income. Only one of them is shared by a formula. Don't go by the name of the income. Ask where it came from. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one of them comes from its customers
-answers
-- @ok Interest on installment sales to its customers
-- @x1 Rent from an apartment building held as an investment ;; To the state where the building is
-- @x2 Dividends on a stock portfolio unrelated to its business ;; To its home state
-- @x3 Gain on the sale of land it held only as an investment ;; To the state where the land is
-```
-
-It's the interest on installment sales. [ok] You might've sent it to the home state, because it's interest. But this isn't from an investment. Grizzly's own customers are paying for its equipment over time, and that's a normal part of its business. [x1] The apartment building is just like Panda's. It goes to the state where the building is. [x2] The dividends don't have anything to do with the business, so they go home. [x3] And the land was only an investment, so that gain stays with the land.
+Here's the whole thing. [r1] Business income is [r1b] [r1c] shared among the states, with a formula. [r2] What counts? Whatever the company does all the time, [r2b] [r2c] that's one. [r3] And property that the business used, [r3b] [r3c] even if it's sold only once. [r4] Everything else [r4b] goes [r4c] to one state. [r5] If that's rent, or a gain on land or a building, it goes [r5b] to [r5c] where the property is. [r6] And if it's interest or dividends, it goes [r6b] to the [r6c] commercial domicile.
 
 ## Where to go next (outro)
 
-So before you use any formula, ask if the income is part of the business. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll build the formula, and you'll see why a state might choose one that gets it less tax. [date] See you there.
+So before you use any formula, ask what the property was used for. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll build the formula itself, for a company that makes skis. The same company, with the same sales, can owe tax in one state on 30% of its profit, or on 50%. [date] See you there.

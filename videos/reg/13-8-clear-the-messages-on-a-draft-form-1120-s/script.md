@@ -3,203 +3,369 @@ number: 13.8
 title: Clear the messages // on a draft Form 1120-S
 subtitle: The software tells you where to look, not what to do
 bear: idea
-strip: The gain | The gift | Bonus | Schedule M-1 | Schedule L
+voice: Rob
+spoken: shine
+strip: Gain | Gift | Depreciation | Officer's pay | Schedule M-1 | Schedule L
 links: The chapter on reviewing these forms, with exercises, and a simulation
 ---
 
-## A quick way to fix it (hook)
+## What the messages are for (hook)
 
 ```screen
-[left 44]
-image return-flags 4:3 ;; A bear at a computer, with a printed tax return beside it that has five paper flags sticking out of its pages
+# Tax software checks a draft, and __@ti1 sends messages__
+[left 40]
+image laptop 1:1 w=500
 [right]
-# One number would make this go away
-table Koala's Schedule M-1 |
-- @m1 The software wants | $182,000
-- @m2 You have | $184,000
-- (hl@m3+0.5) @m3 Type in "Other" | $2,000
+list plain
+- @h1 A message tells you __@h1b* where to look__
+- @h2 It does not tell you __@h2b=yellow* what to do__
+- @h3 That is __@h3b the reviewer's job__
+--- @gao
+# Most of these returns __@ti2 had a mistake__
+stack @g1 max=100 S corporation returns for __@g0 2003 and 2004__
+- @g1 dark 68 __@g1b* About 68%__ ;; Misreported at least one item
+- @g1 gray 32 The rest
+text @g2 Even a small mistake __@g2b counts here__
+small Government Accountability Office (GAO), report on S corporations, December 2009
+--- @q0
+# What went wrong __@ti3 most often__?
+[left 38]
+image receipts 1:1 w=480
+[right]
+text @q1 "The most frequent errors involved // __@q2=line deducting ineligible expenses__"
+list plain
+- @q3 A deduction for something // that __@q3b=yellow does not qualify__
+- @q4 We will find one of those, too
+small GAO, report on S corporations, December 2009
 ```
 
-It's late, and you're about to file Koala's tax return. The software won't let you. It says that one schedule doesn't agree with another. [m1] It wants $182,000, [m2] and you have $184,000. There's a line on that schedule called other. [m3] If you type $2,000 there, everything agrees, the message goes away, and you go home. So what's wrong with that? [title] In this video, we'll clear five messages on Koala's return, the right way. By the end, you'll know what that $2,000 was trying to tell you.
+Before a tax return goes out, software checks the draft, and it [ti1] sends you messages. [h1] A message tells you [h1b] where to look. [h2] It doesn't tell you [h2b] what to do. [h3] That's [h3b] the reviewer's job, and it matters. [gao] In 2009, the Government Accountability Office, or GAO, reported on S corporation returns for [g0] tax years 2003 and 2004. It found that most of them [ti2] had a mistake. [g1] [g1b] About 68% misreported at least one item. [g2] A small mistake [g2b] counts here, too, but that's still about two out of three. [q0] And what went wrong [ti3] most often? [q1] It said that the most frequent errors involved [q2] "deducting ineligible expenses". [q3] That's a deduction for something that [q3b] doesn't qualify. [q4] We'll find one of those, too. [title] In this video, we'll see [steps] how to work a message, and [draft] what's in the draft. Then we'll [move] move a gain and a gift, [dep] split the depreciation, and [pay] look for an owner's pay. We'll [mone] make two totals agree, [sched] balance the balance sheet, [after] and see what changes for the owners.
 
-## What a message is (steps)
+## How to work a message (steps)
 
 ```screen
-# A message tells you where to look
-buckets
-- @v Validation check
-  - @v1 Does the return agree with itself?
-  - @v2 A schedule that doesn't add up
-- @d Diagnostic
-  - @d1 Does something look out of place?
-  - @d2 A gift, in with the expenses
---- @same
-# Work every message the same way
+# There are __@ti1 two kinds__ of messages
+buckets h=220
+- @v ![scale] __@v+0.4* A validation check__
+  - @v1 Does the return __@v1b agree with itself__?
+  - @v2 Two totals do not match
+- @d ![magnifier] __@d+0.4* A diagnostic__
+  - @d1 Is something __@d1b in a strange place__?
+  - @d2 A gift, with the business expenses
+--- @tr
+# Work each one in __@ti2 four steps__
 svg h=330
-<trail y="170" stops="s1 170, s2 615, s3 1065, s4 1510" />
-<g data-at="s1"><icon name="scan-text" x="170" y="46" size="80" /><text x="170" y="242" text-anchor="middle" font-weight="500">Read it</text><text class="ax" x="170" y="290" text-anchor="middle">Find the amount</text></g>
-<g data-at="s2"><icon name="search" x="615" y="46" size="80" /><text x="615" y="242" text-anchor="middle" font-weight="500">Trace it</text><text class="ax" x="615" y="290" text-anchor="middle">To the source</text></g>
-<g data-at="s3"><icon name="split" x="1065" y="46" size="80" /><text x="1065" y="242" text-anchor="middle" font-weight="500">Place it</text><text class="ax" x="1065" y="290" text-anchor="middle">Where it belongs</text></g>
-<g data-at="s4"><icon name="wrench" x="1510" y="46" size="80" /><text x="1510" y="242" text-anchor="middle" font-weight="500">Fix the input</text><text class="ax" x="1510" y="290" text-anchor="middle">Then run it again</text></g>
-text @leave Was it right already? Leave it, and ==@leave+1 write a note==
+<trail y="170" stops="s1 170, s2 600, s3 1030, s4 1440" />
+<g data-at="s1"><icon name="scan-text" x="170" y="46" size="80" /><text x="170" y="242" text-anchor="middle" font-weight="500" hl="s1b">Read it</text><text class="ax" x="170" y="290" text-anchor="middle">Find the amount</text></g>
+<g data-at="s2"><icon name="search" x="600" y="46" size="80" /><text x="600" y="242" text-anchor="middle" font-weight="500" hl="s2b">Trace it</text><text class="ax" x="600" y="290" text-anchor="middle">To a record</text></g>
+<g data-at="s3"><icon name="split" x="1030" y="46" size="80" /><text x="1030" y="242" text-anchor="middle" font-weight="500" hl="s3b">Place it</text><text class="ax" x="1030" y="290" text-anchor="middle">Where the rule puts it</text></g>
+<g data-at="s4"><icon name="wrench" x="1440" y="46" size="80" /><text x="1440" y="242" text-anchor="middle" font-weight="500" hl="s4b">Fix it</text><text class="ax" x="1440" y="290" text-anchor="middle">And run it again</text></g>
+text @lv Was it already right? Leave it, and __@lv2* write a note__
 ```
 
-There are two kinds of messages. [v] A validation check asks [v1] if the return agrees with itself. [v2] Do the schedules add up, and does the balance sheet balance? [d] A diagnostic [d1] looks for something in a strange place, [d2] like a gift to charity in with the business expenses. Neither one tells you the answer. [same] So you work every message the same way. [s1] Read it, and find the amount. [s2] Trace that amount to where it came from, like the trial balance, or an invoice. [s3] Decide where it belongs. [s4] Then fix the input, and run the checks again. [leave] And if it was right all along, leave it alone, and write a note that says why.
+There are [ti1] two kinds of messages. [v] A validation check asks if the return [v1] [v1b] agrees with itself. [v2] Two totals that don't match, for example. [d] A diagnostic asks if [d1] something is [d1b] in a strange place, [d2] such as a gift to charity with the business expenses. Neither one gives you the answer. [tr] So work each message in [ti2] four steps. [s1] [s1b] Read it, and find the amount. [s2] [s2b] Trace that amount to a record, like a bill, or a payroll report. [s3] [s3b] Place it where the rule puts it. [s4] And [s4b] fix it, and run the checks again. [lv] If it was already right, leave it, and [lv2] write a note that says why.
 
-## Koala's draft (try)
+## The draft, and six messages (draft)
 
 ```screen
-# What should ordinary business income be?
-[left 47]
-doc Draft Form 1120-S ;; Koala Inc., page 1
-- @p1 Sales | 600,000
-- Cost of goods sold | (100,000)
-- Other income | 12,000
-- Salaries and wages | (260,000)
-- Depreciation | (40,000)
-- Other deductions | (10,000)
-- (total) @p2 Ordinary business income | 202,000
+# Grizzly Inc. __@ti1 makes violins__
+[left 46]
+image violin-shop 4:3 w=620 | @si Silas | @we Wendy
 [right]
+big @co An S corporation
+list plain
+- @si Silas runs it, // and __@si2 owns 60%__
+- @we Wendy is a CPA: // __@we2* she reviews the draft__
+--- @p0
+# The draft says __@ti2 $200,000__
+doc Draft Form 1120-S for 2026 ;; Grizzly Inc., page 1
+- @p1 Sales | 800,000
+- @p1 Cost of goods sold | (300,000)
+- @p2 Line 5, other income | 14,000
+- @p2 Line 7, compensation of officers | 0
+- @p2 Line 8, salaries and wages | (210,000)
+- @p2 Line 14, depreciation | (55,000)
+- @p2 Line 20, other deductions | (49,000)
+- (total) @p3 Ordinary business income | ((@p3b=black $200,000))
+--- @m0
+# And there are __@ti3 six messages__
 list numbers
-- @a1 Other income has a $12,000 gain on stock
-- @a2 Other deductions have an $8,000 gift
-- @a3 Depreciation has $25,000 of bonus
-- @a4 Schedule M-1 is $2,000 above Schedule K
-- @a5 Schedule L is $130,000 out of balance
-countdown
+- @m1 A gain is in other income
+- @m2 A gift is in other deductions
+- @m3 Section 179 is in depreciation
+- @m4 No officer has any pay
+- @m5 Two totals are $3,000 apart
+- @m6 The balance sheet does not balance
 ```
 
-Here's the draft. [p1] Koala runs a climbing gym, and it's an S corporation. [p2] Right now, page 1 says that it has $202,000 of ordinary business income. And here are the messages. [a1] Other income has a gain on some stock. [a2] Other deductions have a gift to charity. [a3] Depreciation has some bonus depreciation in it, and the software would like you to confirm that. [a4] Schedule M-1 is $2,000 higher than Schedule K. [a5] And Schedule L, the balance sheet, is off by $130,000. One more fact. In the trial balance, other deductions are the $8,000 gift, and a $2,000 fine. Figure out what ordinary business income should be. [stop] Stop the video here, and work it out. [pause 8]
+[co] Grizzly is an S corporation that [ti1] makes violins. [si] Silas runs it, and he [si2] owns 60% of the stock. [we] Wendy is a CPA, and [we2] she's reviewing the draft of its 2026 return. [p0] Here's page 1. [p1] It starts with $800,000 of sales. [p2] Then there's some other income, and the deductions. [p3] And it ends with ordinary business income, [p3b] [ti2] $200,000. [m0] The software has [ti3] six messages. [m1] A gain is in other income. [m2] A gift is in other deductions. [m3] Section 179 expense is in the depreciation. [m4] No officer has any pay. [m5] Two totals are $3,000 apart. [m6] And the balance sheet doesn't balance. Let's take them one at a time.
 
-## Two things to move (move)
+## A gain and a gift (move)
 
 ```screen
 strip 1
-# Both belong to the owners, so both leave page 1
-table | On page 1 | It belongs on | Page 1 changes by
-- @g Gain on stock | Other income | @g1 Schedule K | @g2 ($12,000)
-- @c Gift to charity | Other deductions | @c1 Schedule K | @c2 $8,000
-strip done 1 @g3 Moved
-strip 2 @c
-strip done 2 @c3 Moved
+# Message 1: __@ti1 a gain__ in other income
+[left 38]
+image shares 1:1 w=460
+[right]
+table A sale of stock |
+- @a1 Sold for | $24,000
+- @a2 It cost | (10,000)
+- (total) @a3 Gain on line 5 | ((@a3b $14,000))
+text @a4 Held four years, as an investment: // __@a4b* a long-term capital gain__
+--- @b0
+# It belongs __@ti2 on Schedule K__
+strip 1
+table | Draft | Correct
+- @b1 Page 1, line 5: other income | $14,000 | ((@b1b=black 0))
+- @b2 Schedule K, line 8a: long-term gain | 0 | ((@b2b $14,000))
+- (total) @b3 Ordinary business income | $200,000 | ((@b3b $186,000))
+text @b4 The owners __@b4b* use their own rates__, and their own gains and losses
+strip done 1 @b3+1 -$14,000
+--- @c0
+# Message 2: __@ti3 a gift__ in other deductions
+strip 2
+[left 38]
+image donation-jar 1:1 w=460
+[right]
+big @c1 $6,000 to a school's music program
+list plain
+- @c2 An S corporation takes __@c2b=yellow* no charitable deduction__
+- @c3 Its owners do, // __@c3b* each with their own limits__
+--- @d0
+# Without that deduction, page 1 __@ti4 goes up__
+strip 2
+table | Draft | Correct
+- @d1 Page 1, line 20: other deductions | $6,000 | ((@d1b=black 0))
+- @d2 Schedule K, line 12a: cash gifts | 0 | ((@d2b $6,000))
+- (total) @d3 Ordinary business income | $186,000 | ((@d3b $192,000))
+text @d4 The gain made page 1 __@d4b=yellow* too high__, and the gift made it __@d4c=yellow* too low__
+strip done 2 @d3+1 +$6,000
 ```
 
-[g] The first message is the $12,000 gain. Trace it, and you'll find a sale of stock that Koala held for years as an investment. That's a long-term capital gain. [g1] It goes on a line of its own on Schedule K, because each owner has a rate for it, and other gains and losses to put with it. [g2] So page 1 goes down by $12,000. [g3] [c] The second is the $8,000 gift. An S corporation never takes a charitable deduction. Its owners do. [c1] So the gift goes to Schedule K, [c2] and page 1 goes up by $8,000, [c3] because you're taking away a deduction.
+Message 1 says that there's [ti1] a gain in other income. Wendy goes to the broker's statement. [a1] Grizzly sold some stock for $24,000, [a2] and it had cost $10,000. [a3] So that's the [a3b] $14,000. [a4] It held the stock for four years, as an investment, so it's [a4b] a long-term capital gain. [b0] And a capital gain belongs [ti2] on Schedule K, on a line of its own. [b4] Each owner may have [b4b] a different rate, and other gains and losses to put with it. [b1] So page 1 [b1b] loses the gain, [b2] and Schedule K [b2b] gets it. It goes on Schedule D, too. What else moves? [b3] Ordinary business income falls to [b3b] $186,000. [c0] Message 2 is [ti3] a gift. [c1] There's a receipt from a public school, for $6,000 to its music program. [c2] But an S corporation [c2b] never takes a charitable deduction. [c3] Its owners do, [c3b] and each of them has their own limits. [d0] So [d1] page 1 [d1b] loses the gift, [d2] and it goes on [d2b] line 12a of Schedule K. This time, page 1 [ti4] goes up, because it has one deduction less. [d3] It's [d3b] $192,000. [d4] So one mistake made the income [d4b] too high, and the other made it [d4c] too low.
 
-## The one that was right (bonus)
+## Two parts of the depreciation (dep)
 
 ```screen
 strip 3
-# Sometimes the fix is a note
-[left 48]
-doc Workpaper note ;; Koala Inc., bonus depreciation
-- @n1 New mats and ropes | 25,000
-- @n2 Traced to | The invoice
-- @n3 Agrees with | Form 4562
-- (total) @n4 Change to page 1 | None
+# Message 3: __@ti1 Section 179__ in depreciation
+[left 40]
+image wood-carver 1:1 w=500
 [right]
-note @w1 Section 179 has a limit for each owner ;; It goes on Schedule K
-note @w2 Bonus depreciation has no owner limit ;; It stays on page 1
-strip done 3 @n5 No change
+list plain
+- @e1 In 2026, Grizzly Inc. bought // __@e1b a machine that carves wood__
+- @e2 On Form 4562, it deducted // the cost under __@e2b* Section 179__
+--- @f0
+# What is in __@ti2 the $55,000__?
+strip 3
+stack @f0 max=55000 Line 14, depreciation
+- @f1 green 30000 __@f1b $30,000__ ;; Section 179: // the machine
+- @f2 gray 20000 __@f2b $20,000__ ;; Bonus: // a wood dryer
+- @f3 gray 5000 $5,000 ;; Regular
+--- @g0
+# Only one of them has __@ti3 a limit for each owner__
+strip 3
+buckets h=200
+- @g1 ![wood-carver] Section 179
+  - @g1b* Its limits apply __@g1c* to each owner, too__
+  - @g2 So it moves to Schedule K, __@g2b line 11__
+- @g3 ![factory-machine] Bonus depreciation
+  - @g3b There is __@g3c=yellow* no limit for the owner__
+  - @g4 So it __@g4b stays on page 1__
+--- @i0
+# And the bonus gets __@ti4 a note__, not a change
+strip 3
+doc Reviewer's note ;; Grizzly Inc., bonus depreciation on a wood dryer
+- @i1 Traced to | The invoice
+- @i2 Agrees with | Form 4562
+- (total) @i3 Change | ((@i3b=black None))
+eq @i4 $192,000 + $30,000 | @i5 = ((@i5b $222,000))
+strip done 3 @i5+1 +$30,000
 ```
 
-The third message is the bonus depreciation, and this one is a test. The software isn't saying that it's wrong. It's asking. [w1] You know that Section 179 expense goes on Schedule K, because each owner has a limit. [w2] Bonus depreciation doesn't have a limit like that. So page 1 is right where it should be. [n1] Koala bought new mats and ropes, [n2] and there's an invoice, [n3] and it agrees with the depreciation form. [n4] So you don't change a thing. You write that down, [n5] and you clear the message. If you'd moved it just because there was a message, you'd have made a mistake that wasn't there before.
+Message 3 is about [ti1] Section 179. [e1] In 2026, Grizzly bought [e1b] a machine that carves wood, [e2] and deducted its whole cost under [e2b] Section 179. Wendy opens Form 4562, and [f0] splits [ti2] the $55,000. [f1] Section 179 is [f1b] $30,000. [f2] Bonus depreciation on a wood dryer is [f2b] $20,000. [f3] And the rest is regular depreciation. [g0] Now, which of these has [ti3] a limit for each owner? [g1] Section 179 does. [g1b] Its limits apply to the company, and then [g1c] to each owner, too. [g2] So it moves to Schedule K, [g2b] line 11. [g3] What about the bonus depreciation? [g3b] There's [g3c] no limit like that for the owner, [g4] so it [g4b] stays on page 1. [i0] It only needs [ti4] a note. [i1] Wendy traces it to the invoice, [i2] sees that it agrees with the form, [i3] and writes that [i3b] nothing changes. [i4] So $30,000 leaves the deductions, [i5] and page 1 goes up to [i5b] $222,000.
 
-## What the $2,000 was (mone)
+## Where is the owner's pay? (pay)
 
 ```screen
 strip 4
-# Only the fine changes line 18
-table tight Schedule K | Draft | Corrected
-- @k1 Ordinary business income | $202,000 | @k1b $200,000
-- @k2 Long-term capital gain | 0 | @k2b 12,000
-- Section 179 deduction | (20,000) | (20,000)
-- @k4 Gift to charity | 0 | @k4b (8,000)
-- (total) @k5 Line 18 | $182,000 | @k5b $184,000
-- (hl@k6+0.5) @k6 Schedule M-1, line 8 | $184,000 | $184,000
-strip done 4 @k7 Fixed
+# Message 4: officers have __@ti1 no pay__
+[left 38]
+image w2 1:1 w=460
+[right]
+list plain
+- @ja The return shows __@jab distributions__, // but nothing on line 7
+- @jb Silas is an officer, // and __@jbb he works there__
+- @j0 His Form W-2 says __@j0b* $80,000__
+--- @jt
+# It was __@ti5 on the wrong line__
+strip 4
+table Page 1 | Draft | Correct
+- @j1 Line 7, compensation of officers | 0 | ((@j1b $80,000))
+- @j2 Line 8, salaries and wages | $210,000 | ((@j2b=black $130,000))
+- (total) @j3 Both lines | $210,000 | ((@j3b=black $210,000))
+--- @k0
+# Income stays the same, but __@ti2 a form is missing__
+strip 4
+[left 38]
+image form 1:1 w=460
+[right]
+big @k1 Form 1125-E, for officers' pay
+list plain
+- @k2 It is needed when total receipts are __@k2b* $500,000 or more__
+- @k3 Grizzly Inc.'s sales alone are __@k3b $800,000__
+--- @l0
+# What if he had __@ti3=yellow no W-2 at all__?
+strip 4
+[left 38]
+image phonecall 1:1 w=460
+[right]
+list plain
+- @l1 You __@l1b=yellow* cannot add wages__ // that nobody paid
+- @l2 The IRS can treat // __@l2b his distributions as wages__
+- @l3 So Wendy would // __@l3b* call the client__
+strip done 4 @l3+1 No change
 ```
 
-Now the one from the beginning. [k6] Schedule M-1 starts with the books, and works its way to $184,000. [k5] The total of Schedule K, line 18, is $182,000. So what's $2,000? It's the fine. Nobody can ever deduct a fine. The person who did Schedule M-1 knew that, and page 1 deducted it anyway. Take it off page 1, and the income goes up by $2,000. [k1] So start at $202,000, take off the gain, and add back the gift and the fine. [k1b] That's $200,000. If you got $198,000, you missed the fine. Now put the gain [k2] on its own line, [k2b] and the gift on its line. [k4] [k4b] [k5b] And line 18 is $184,000. [k7] They agree, because the return is right. If you'd typed in that $2,000, they'd agree too, and Koala's owners would've deducted a fine.
+Message 4 says that officers have [ti1] no pay. [ja] The return shows [jab] distributions to the owners, but nothing on line 7, which is for officers. The IRS would ask about that, too, [jb] because Silas is an officer, and [jbb] he works there. [j0] So Wendy checks the payroll, and he has a W-2 for [j0b] $80,000. [jt] It was only [ti5] on the wrong line. [j1] She puts [j1b] $80,000 on line 7, [j2] and leaves [j2b] $130,000 on line 8. [j3] Together, they're [j3b] still $210,000, so income doesn't change. [k0] But look for what comes with it. Now [ti2] a form is missing. [k1] It's Form {1125-E|eleven twenty-five E}, [k2] and it's needed when total receipts are [k2b] $500,000 or more. [k3] Grizzly's sales are [k3b] $800,000, so she adds it. [l0] Now change one fact. What if Silas had [ti3] no W-2 at all? [l1] You [l1b] can't add wages to a return if nobody paid them. [l2] And the IRS can treat [l2b] his distributions as wages. [l3] So that isn't something to fix in the software. Wendy would have to [l3b] call the client.
 
-## What the check can't see (blind)
-
-```screen
-# A clean check does not mean a clean return
-svg h=400
-<g data-at="b1"><icon name="file-text" x="365" y="10" size="90" /><text x="365" y="156" text-anchor="middle" font-weight="500">Page 1</text></g>
-<g data-at="b1"><icon name="list" x="1315" y="10" size="90" /><text x="1315" y="156" text-anchor="middle" font-weight="500">Schedule K</text></g>
-<road y="55" from="460" to="1220" data-at="b2" />
-<g data-at="b2"><text class="ax" x="840" y="124" text-anchor="middle">Gain, gift</text></g>
-<path data-at="b3" d="M265 200v26h1150v-26" fill="none" stroke="var(--text)" stroke-width="3" />
-<text data-at="b3" x="840" y="290" text-anchor="middle" font-weight="500">Line 18 counts both</text>
-<text class="ax" data-at="b4" x="840" y="340" text-anchor="middle">So it did not notice</text>
-```
-
-Did you notice something? The gain and the gift were both in the wrong place, and Schedule M-1 never complained. [b1] Here's why. [b2] We moved them from page 1 to Schedule K. [b3] But line 18 adds up both of those, [b4] so its total didn't change. It only catches something that never should've been deducted at all. That's why there are two kinds of messages, and that's why you still have to read the trial balance yourself.
-
-## A balance sheet that doesn't balance (sched)
+## Two totals, $3,000 apart (mone)
 
 ```screen
 strip 5
-# $130,000 is a clue
-[left 50]
-table Schedule L |
-- @l1 Total assets | $500,000
-- @l2 Liabilities and equity | $370,000
-- (total) @l3 Missing | $130,000
+# Message 5: two totals __@ti1 do not agree__
+table They should be the same |
+- @n1 Schedule K, line 18 | ((@n1b=black $200,000))
+- @n2 Schedule M-1, line 8 | ((@n2b=black $203,000))
+- (total) @n3 Difference | ((@n3b $3,000))
+--- @o0
+# Schedule M-1 __@ti2 starts from the books__
+strip 5
+doc Schedule M-1 ;; Grizzly Inc., 2026
+- @o1 Net income on the books | 230,000
+- (hl@o2b) @o2 Add: a fine that is never deductible | 3,000
+- @o3 Less: more depreciation for tax than on the books | (30,000)
+- (total) @o4 Line 8 | ((@o4b=black 203,000))
+--- @r0
+# So page 1 deducted __@ti3=yellow a fine__
+strip 5
+[left 38]
+image fine-notice 1:1 w=460
 [right]
-table Koala's books |
-- @r1 Income for the year | $190,000
-- @r2 Paid out to the owners | (60,000)
-- (total) @r3 Never closed | $130,000
-[full]
-text @fix Use the balance sheet from ==@fix+0.8 after the books were closed==
-strip done 5 @l5 Fixed
+list plain
+- @r1 A fine to a government // is __@r1b=yellow* never deductible__
+- @r2 Take it out of line 20
+- @r3 Report it on Schedule K, __@r3b* line 16c__
+eq @r4 $222,000 + $3,000 | @r5 = ((@r5b $225,000))
+strip done 5 @r5+1 +$3,000
+--- @cc
+# Run the check again, and __@ti6 the totals agree__
+strip 5
+table Schedule K | Draft | Correct
+- @cc1 Line 1, ordinary business income | $200,000 | ((@cc1b=black $225,000))
+- @cc2 Line 8a, long-term gain | 0 | 14,000
+- @cc3 Line 11, Section 179 | 0 | (30,000)
+- @cc4 Line 12a, gifts | 0 | (6,000)
+- (total) @cc5 Line 18 | $200,000 | ((@cc5b $203,000))
+--- @t0
+# What if she just typed __@ti4=yellow $3,000 as "other"__?
+strip 5
+[left 38]
+image calculator-tape 1:1 w=460
+[right]
+list ticks
+- @t1 (v@t1) The two totals agree
+- @t2 (x@t2) The fine is __@t2b=yellow still deducted__
+- @t3 (x@t3) And the message // that showed it __@t3b=yellow is gone__
+--- @u0
+# Why did it __@ti5 miss the other three__?
+strip 5
+svg h=360
+<g data-at="u1"><icon name="file-text" x="365" y="10" size="90" /><text x="365" y="156" text-anchor="middle" font-weight="500" hl="u1b">Page 1</text></g>
+<g data-at="u2"><icon name="list" x="1315" y="10" size="90" /><text x="1315" y="156" text-anchor="middle" font-weight="500" hl="u2b">Schedule K</text></g>
+<road y="55" from="460" to="1220" data-at="u2" />
+<g data-at="u2"><text class="ax" x="840" y="124" text-anchor="middle">Gain, gift, Section 179</text></g>
+<path data-at="u3" d="M265 200v26h1150v-26" fill="none" stroke="var(--text)" stroke-width="3" />
+<text data-at="u3" x="840" y="290" text-anchor="middle" font-weight="500" hl="u3b">Line 18 counts both places</text>
+<text class="ax" data-at="u4" x="840" y="340" text-anchor="middle">So its total did not change</text>
+text @u5 Two totals can agree, and an amount can still be __@u5b=yellow* in the wrong place__
 ```
 
-One more. Schedule L is Koala's balance sheet, right from its books. [l1] It has $500,000 of assets, [l2] and only $370,000 on the other side. [l3] So $130,000 is missing. Don't go looking for it one account at a time. First, ask what $130,000 looks like. [r1] Koala's books show $190,000 of income for the year, [r2] and it paid $60,000 to its owners. [r3] That's $130,000. So this year's numbers never made it into retained earnings. Somebody took the balance from before the books were closed, and that's still last year's. [fix] Use the one from after closing, and it balances. [l5] Taxable income doesn't change at all.
+In message 5, two totals [ti1] don't agree. [n1] Line 18 of Schedule K adds up the draft's income and deductions, [n1b] $200,000. [n2] Schedule M-1 has [n2b] $203,000. [n3] So look for [n3b] $3,000. Schedule M-1 [o0] [ti2] starts from the books. [o1] The books have $230,000 of net income. [o2] Then somebody added back [o2b] $3,000 for a fine. [o3] They took off $30,000, because depreciation is higher for tax, [o4] and that's [o4b] how they got to $203,000. So Schedule M-1 was right. [r0] And page 1 still deducted [ti3] the fine. [r1] A fine that you pay to a government is [r1b] never deductible. This is our ineligible expense. [r2] So it comes out of the deductions, [r3] and goes on Schedule K, [r3b] line 16c. It lowers each owner's stock basis. [r4] Page 1 goes up by $3,000, [r5] to [r5b] $225,000. [cc] Now she runs the check again. [cc1] Schedule K starts with [cc1b] $225,000. [cc2] Add the gain, [cc3] take off Section 179, [cc4] and take off the gift. [cc5] Line 18 is [cc5b] $203,000, and [ti6] the totals agree. [t0] There's a line on Schedule M-1 for other amounts. What if Wendy just typed [ti4] $3,000 there? [t1] The totals would agree. [t2] But the fine would [t2b] still be deducted, [t3] and the message that showed it [t3b] would be gone. [u0] Now, why did this check [ti5] miss the other three? [u1] They were in the wrong place, on [u1b] page 1, [u2] and we moved them to [u2b] Schedule K. [u3] But line 18 [u3b] counts both places, [u4] so its total didn't change. [u5] So two totals can agree, and an amount can still be [u5b] in the wrong place. That's why Wendy reads every line, too.
 
-## All of it on one screen (recap)
+## The balance sheet (sched)
 
 ```screen
-# How to clear a message
+strip 6
+# Message 6: __@ti1 $180,000 is missing__
+table Schedule L, at the end of 2026 |
+- @w1 Total assets | $640,000
+- @w2 Liabilities and equity | (460,000)
+- (total) @w3 Missing | ((@w3b $180,000))
+text @w4 Is it a number that __@w4b* you know__?
+--- @x0
+# It is __@ti2* this year's change__ in retained earnings
+strip 6
+stack @x1 max=230000 Net income on the books: __@x1b $230,000__
+- @x3 green 180000 __@x3b $180,000__ ;; Kept in Grizzly Inc.
+- @x2 gray 50000 __@x2b $50,000__ ;; Distributions
+--- @y0
+# The preparer used __@ti3 the wrong trial balance__
+strip 6
+cards h=240
+- @y1 ![ledger] __@y1b=yellow Before closing__ ;; Retained earnings: // $250,000
+- @y2 ![checklist] __@y2b* After closing__ ;; Retained earnings: // __@y3 $430,000__
+strip done 6 @y3+1 No change
+```
+
+The last message is Schedule L, the balance sheet, and [ti1] $180,000 is missing. [w1] Assets are $640,000. [w2] Liabilities and equity are only $460,000. [w3] Before you look anywhere, look at [w3b] the amount. [w4] Is it a number that [w4b] you know? [x0] [x1] The books have [x1b] $230,000 of net income. [x2] Take off [x2b] $50,000 of distributions, [x3] and what's left is [x3b] $180,000. So that's [ti2] this year's change in retained earnings, and it never got to the balance sheet. [y0] The preparer had used [ti3] the wrong trial balance. [y1] It was [y1b] the one from before the books were closed, with $250,000 of retained earnings. [y2] [y2b] After closing, it's [y3] $430,000. Then Schedule L balances, and income doesn't change.
+
+## What changed for the owners? (after)
+
+```screen
+# Page 1 was __@ti1 $25,000 too low__
+strip off
+bridge h=400 $
+- @z1 (start) Draft | ((@z1b=black 200000))
+- @z2 Gain | -14000
+- @z3 Gift | 6000
+- @z4 Section 179 | 30000
+- @z5 Fine | 3000
+- @z6 (total) Correct | ((@z6b 225000))
+--- @aa
+# Silas's 60%: the total __@ti2 hardly moved__
+table On his Schedule K-1 | Draft | Correct
+- @ab Ordinary business income | $120,000 | $135,000
+- @ac Long-term capital gain | 0 | 8,400
+- @ad Section 179 | 0 | (18,000)
+- @ae Gift to charity | 0 | (3,600)
+- (total) @af Together | ((@af1=black $120,000)) | ((@af2 $121,800))
+--- @ag
+# But now each amount is __@ti3 where it works__
+cards h=220
+- @ag1 ![shares] __@ag1b* The gain__ ;; Taxed at his own // long-term rate
+- @ag2 ![wood-carver] __@ag2b* Section 179__ ;; Has to pass // his own limits
+- @ag3 ![donation-jar] __@ag3b* The gift__ ;; Goes with his other // gifts to charity
+```
+
+[z1] So page 1 started at [z1b] $200,000. [z2] The gain came off, [z3] the gift and [z4] Section 179 went back on, [z5] and so did the fine. [z6] Now it's [z6b] $225,000. So the draft was [ti1] $25,000 too low. [aa] What about Silas, with 60%? [ab] His share of the income is $135,000 now. [ac] But he has a gain on its own line, [ad] and his share of Section 179, [ae] and the gift. [af] Together, it was [af1] $120,000, and now it's [af2] $121,800. The total [ti2] hardly moved. The difference is his part of the fine. [ag] But now each amount is [ti3] where it works. [ag1] [ag1b] The gain gets his long-term rate. [ag2] [ag2b] Section 179 has to pass his own limits. [ag3] And [ag3b] the gift goes with his own gifts to charity.
+
+## Six messages, six answers (recap)
+
+```screen
+# Six messages, and __@ti1 what each one taught us__
 recap
-- @r1 Read it | @r1b The amount is the clue
-- @r2 Trace it | @r2b To the books, or an invoice
-- @r3 Decide where it belongs | @r3b Page 1, Schedule K, or nowhere
-- @r4 Fix it, or write a note | @r4b Never plug, never override
+- @ra :chart-line: The gain | Its own line, __@rab* on Schedule K__
+- @rb :gift: The gift | The __@rbb* owners__ deduct it
+- @rc :factory: Depreciation | __@rcb* Section 179 moves__, and bonus stays
+- @rd :briefcase: Officer's pay | __@rdb* Line 7__, from the W-2
+- @re :equal: Schedule M-1 | __@reb* Find the $3,000__, and never force it
+- @rf :scale: Schedule L | Use the books __@rfb* after closing__
 ```
 
-So that's five messages. We moved two things, took out a fine, fixed a balance sheet, and left one alone. Here's the method. [r1] Read the message, [r1b] and look hard at the amount. [r2] Trace it [r2b] to the source. [r3] Decide where it belongs. [r3b] [r4] Then fix the cause, or write a note. [r4b] What you never do is force the numbers to agree. The message would be gone, and the return would still be wrong.
-
-## Your turn (question)
-
-Now you try one from the book. It's Panda's draft, and it's Schedule L again. You get the two totals, the income, and the distributions. The amount is the clue. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The missing amount is this year's change
-[left 42]
-table Panda in 2026 |
-- @a Assets | $900,000
-- @b Other side | 815,000
-- (total) @c Missing | $85,000
-table Panda's books |
-- @d Income | $135,000
-- @e Distributions | (50,000)
-- (total) @f Change | $85,000
-[right]
-answers
-- @ok Retained earnings were taken from the preclosing trial balance
-- @x1 Distributions were deducted as salaries and wages on page 1 ;; Would not unbalance Schedule L
-- @x2 Tax-exempt interest was left off Schedule K and Schedule M-1 ;; Schedule L comes from the books
-- @x3 Accumulated depreciation was taken from the tax depreciation records ;; Wrong size
-```
-
-[a] Start with the difference. $900,000, [b] less $815,000, [c] is $85,000. [d] Now look at the year. $135,000 of income, [e] less $50,000 of distributions, [f] is $85,000. It's the same number, so this year's change never made it into equity. [ok] Retained earnings came from before the books were closed. [x1] Deducting the distributions as wages would be a real mistake, but it's on page 1. It wouldn't touch the balance sheet. [x2] The same goes for leaving off tax-exempt interest. That's Schedule K, and Schedule L comes from the books. [x3] Tax depreciation in a book balance sheet would throw it off, but there's no reason that it'd be off by exactly this amount.
+Here's [ti1] what each message taught us. [ra] A capital gain goes on its own line, [rab] on Schedule K. [rb] A gift is deducted by [rbb] the owners. [rc] [rcb] Section 179 moves, and bonus depreciation stays. [rd] An officer's pay goes on [rdb] line 7, and it comes from the W-2. [re] If two totals don't agree, [reb] find the difference, and never force it. [rf] And the balance sheet comes from the books [rfb] after closing.
 
 ## Where to go next (outro)
 
-So when the software complains, look at the amount first. [links] The chapter is free on cpabear.com. It has a whole return with seven messages for you to clear, and there's a simulation, too. [next] That's the end of S corporations. The next video is about organizations that usually don't pay income tax at all, and which gifts to them you can deduct. [date] See you there.
+So when the software sends you a message, don't ask how to make it go away. Ask what it's found. [links] The chapter is free on cpabear.com. It has a whole return with seven messages for you to clear, and there's a simulation, too. [next] That's the last of our videos on S corporations. The next one is about organizations that usually don't pay income tax at all, and which gifts to them you can deduct. [date] See you there.

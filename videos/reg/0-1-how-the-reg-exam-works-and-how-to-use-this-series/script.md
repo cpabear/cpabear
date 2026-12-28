@@ -3,195 +3,315 @@ number: 0.1
 title: How the REG exam works // and how to use this series
 subtitle: What is on it, and what you have to memorize
 bear: reg
+voice: Rob
+spoken: shine
 links: The free REG textbook, practice questions, simulations, and flashcards
 ---
 
-## Four numbers (hook)
+## Tax and business law (hook)
 
 ```screen
-# Which two do you have to know?
-[left 46]
-image numbers 4:3 ;; A bear at a kitchen table late at night, sticky notes with numbers covering the wall behind it, one note stuck to its forehead
+# REG is __@ti1 tax and business law__
+[left 38]
+image test-center 1:1 w=480
+[right]
+big @nam Taxation and __@naw Regulation__
+list plain
+- @evr __@evw Everybody__ who wants a // CPA license has to pass it
+- @law Law: __@law2 who owes what__?
+- @tax Tax: __@tax2* what goes on the return__?
+--- @rat
+# In 2025, __@ti2 63% of the tries__ were a pass
+columns h=220
+- (legend) gray Pass rate in 2025, in percent
+- @far FAR // Financial accounting | ((@far2=black 42%))
+- @aud AUD // Auditing | ((@aud2=black 48%))
+- @reg REG // Tax and law | ((@reg2 63%))
+text @fal More than __@fal2=yellow one try in three__ was not
+text @old These are all from __@old2 before the 2027 exam__
+small AICPA, CPA Exam pass rates, 2025
+```
+
+REG is [ti1] the tax and business law part of the CPA exam. [nam] The name is short for Taxation [naw] and Regulation. [evr] [evw] Everybody who wants a CPA license has to pass it. [law] Some of it is law: [law2] who owes what, when somebody breaks a promise? [tax] But most of it is tax. [tax2] What goes on the return, and what's wrong with one that somebody else prepared? [rat] So how do people do on it? In 2025, [ti2] 63% of the tries were a pass. Two other sections are for everybody, too. [far] FAR was at [far2] 42%, [aud] and AUD was at [aud2] 48%. [reg] So REG had [reg2] the highest rate of those three. [fal] But look at it the other way. More than [fal2] one try in three didn't pass. [old] And all of those were [old2] before the 2027 exam, so don't count on that number. [title] In this video, we'll see [areas names] what's on REG, [hours sims] what the test looks like, [asks] and how its questions work. Then we'll see [numbers] which numbers you have to know. And at the end, [order use] we'll make a plan.
+
+## What is on REG (areas)
+
+```screen
+# Two of the five areas are __@ti1 law__
+buckets h=200
+- @eth ![preparer] __@eth2 Ethics and tax procedures__
+  - @ethw ((@ethw2 10-20%))
+  - @eth3 The rules for you, the preparer
+- @bus ![contract] __@bus2 Business law__
+  - @busw ((@busw2 15-25%))
+  - @bus3 Contracts, debts, // and kinds of businesses
+--- @txa
+# The other three are __@ti2 tax__
+buckets h=200
+- @prp ![house] __@prp2 Property__
+  - @prw ((@prw2 5-15%))
+  - @prp3 Basis, gains, // and depreciation
+- @ind ![w2] __@ind2 Individuals__
+  - @inw ((@inw2 22-32%))
+  - @ind3 One person's // Form 1040
+- @ent ![factory] __@ent2 Entities__
+  - @enw ((@enw2 23-33%))
+  - @ent3 Corporations, // partnerships, // and S corporations
+--- @all
+# So tax is __@ti3* about two thirds__ of REG
+stack max=100 The middle of each range
+- @s1 gray 15 15% ;; Ethics
+- @s2 gray 20 20% ;; Business law
+- @s3 green 10 10% ;; Property
+- @s4 green 27 27% ;; Individuals
+- @s5 green 28 28% ;; Entities
+text @lw Law is about __@lw2 a third__
+text @tx Do not spend __@tx2=yellow a month on contracts__
+small AICPA, CPA Exam Blueprints, 2027
+```
+
+The people who write the exam split REG into five areas. The first two are [ti1] law. [eth] One is [eth2] ethics and tax procedures, [ethw] and that's [ethw2] 10 to 20% of the exam. [eth3] Those are the rules for you, the person who prepares the return. [bus] The other is [bus2] business law. [busw] That's [busw2] 15 to 25%. [bus3] It has contracts, debts, and the kinds of businesses. [txa] The other three areas are [ti2] tax. [prp] First, there's [prp2] property, [prw] at [prw2] 5 to 15%. [prp3] That's what you paid for something, what you deduct for it each year, and your gain when you sell it. [ind] Next is [ind2] individuals, [inw] at [inw2] 22 to 32%. [ind3] It's one person's Form 1040, from the first paycheck to the last credit. [ent] And then there are [ent2] entities, [enw] at [enw2] 23 to 33%. [ent3] Those are corporations, partnerships, and S corporations. [all] Now put them side by side. [s1] Here's ethics, [s2] and business law. [s3] Here's property, [s4] individuals, [s5] and entities. [lw] Law is about [lw2] a third, and tax is [ti3] about two thirds. [tx] So don't spend [tx2] a month on contracts.
+
+## The companies you will meet (names)
+
+```screen
+# You will meet __@ti1 companies you know__
+cards h=230
+- @fx ![delivery-truck] {fedex} ;; Its drivers: contractors, // __@fx2 or employees__?
+- @pp ![schoolyard] {pepsi} ;; A jet in an ad: // is that __@pp2 an offer__?
+- @ko ![envelope] {coca-cola} ;; A tax notice for // __@ko2 $3.3 billion__
+- @ap ![will] {apple} ;; Old stock that // __@ap2 you inherit__
+```
+
+A lot of these rules come up at [ti1] companies you know, and we'll use their stories. [fx] FedEx Ground called its drivers in California contractors. Were they really [fx2] employees? A court had to say. [pp] Pepsi's ad showed a fighter jet, for points. Did it [pp2] have to sell somebody one? [ko] The IRS told Coca-Cola that it owed about [ko2] $3.3 billion more. What can a taxpayer do about that? [ap] What if your grandmother bought Apple stock in 1980, [ap2] and left it to you? How much is your gain when you sell it? You'll be able to answer all four.
+
+## Four hours, in five parts (hours)
+
+```screen
+# You get __@ti1 four hours__, in five testlets
+svg h=360
+<g data-at="t1"><many name="circle-help" count="36" across="9" x="0" y="40" size="28" step="34" data-at="t1" /><text x="150" y="240" text-anchor="middle" hl="t1w">36 questions</text><text class="ax" x="150" y="292" text-anchor="middle">Multiple choice</text></g>
+<g data-at="t2"><many name="circle-help" count="36" across="9" x="350" y="40" size="28" step="34" data-at="t2" /><text x="500" y="240" text-anchor="middle" hl="t2w">36 questions</text><text class="ax" x="500" y="292" text-anchor="middle">Multiple choice</text></g>
+<g data-at="t3"><picture name="marked-return" x="760" y="176" width="110" height="130" /><picture name="marked-return" x="845" y="176" width="110" height="130" /><text x="802" y="240" text-anchor="middle" hl="t3w">2 simulations</text></g>
+<g data-at="t4"><picture name="marked-return" x="1010" y="176" width="110" height="130" /><picture name="marked-return" x="1095" y="176" width="110" height="130" /><picture name="marked-return" x="1180" y="176" width="110" height="130" /><text x="1095" y="240" text-anchor="middle" hl="t4w">3 simulations</text></g>
+<g data-at="t5"><picture name="marked-return" x="1350" y="176" width="110" height="130" /><picture name="marked-return" x="1435" y="176" width="110" height="130" /><picture name="marked-return" x="1520" y="176" width="110" height="130" /><text x="1435" y="240" text-anchor="middle" hl="t5w">3 simulations</text></g>
+text @haf Each kind is __@haf2* half of your score__
+--- @cmp
+# REG has __@ti2 one more simulation__
+table | Multiple choice | Simulations
+- @cf FAR | 50 | 7
+- @ca AUD | 78 | 7
+- @cr REG | 72 | ((@cr2 8))
+--- @pac
+# Is four hours __@ti3 enough__?
+stack max=266 At our practice pace
+- @m1 gray 108 __@m1w 108 minutes__ ;; 72 questions
+- @m2 green 144 __@m2w 144 minutes__ ;; 8 simulations
+- (mark) @lin 240 Four hours
+table For each multiple-choice question | It all takes
+- @slo 90 seconds | __@slo2=yellow 252 minutes__
+- @fas 75 seconds | __@fas2* 234 minutes__
+```
+
+So what does the test look like? You get [ti1] four hours, and it comes in five parts, called testlets. [t1] The first one has [t1w] 36 multiple-choice questions, [t2] and the second one has [t2w] 36 more. [t3] After that come the simulations. There are [t3w] two, [t4] [t4w] then three, [t5] [t5w] then three again. [haf] The multiple choice is half of your score, and the simulations are [haf2] the other half. [cmp] And REG has [ti2] one more simulation than the other two sections. [cf] FAR has seven, [ca] and AUD has seven. [cr] REG has [cr2] eight. [pac] So is four hours [ti3] enough? Our own practice clock gives you 90 seconds for a question, and 18 minutes for a simulation. [m1] At that pace, the questions take [m1w] 108 minutes, [m2] and the simulations take [m2w] 144. [lin] That's past the four hours. [slo] You'd need [slo2] 12 more minutes. [fas] But at 75 seconds a question, you'd finish with [fas2] six minutes to spare. The exam doesn't set a pace for you, so practice with the clock on.
+
+## What a simulation looks like (sims)
+
+```screen
+# The questions push you __@ti1 in three ways__
+buckets h=200
+- @k1 ![law-books] __@k1b Know the rule__
+  - @k1p 25-35% of REG
+  - @k1x "What is __@k1y=line basis__?"
+- @k2 ![receipts] __@k2b Use the rule__
+  - @k2p 35-45% of REG
+  - @k2x "How much // is __@k2y=line the gain__?"
+- @k3 ![marked-return] __@k3b* Find what is wrong__
+  - @k3p 25-35% of REG
+  - @k3x "Is the gain on this // return __@k3y=line right__?"
+--- @sim
+# A simulation is __@ti2 a small job__
+[left 38]
+image exhibits 1:1 w=480
 [right]
 list plain
-- @n1 The standard deduction
-- @n2 The most you can put in an IRA
-- @n3 How much of a capital loss you can deduct
-- @n4 How long the IRS has to add tax
+- @j1 You get __@j1b some papers__
+- @j2 You get __@j2b a job__ to do with them
+- @j3 In REG, it is often // __@j3b* somebody else's draft__
+--- @shot
+# This one is __@ti3 a draft return__ to check
+[left 68]
+shot exam-view.png
+- @ex (until@doc) box 38,400,1912,208 ;; 1
+- @doc (until@job) box 2010,230,936,1400 ;; 2
+- @job box 134,1028,1702,564 ;; 3
+[right]
+list numbers
+- @ex Exhibits ;; Forms and __@ex2 the client's notes__
+- @doc The draft ;; It opens at the side
+- @job The job ;; __@job2 The right amount__, // and __@job3 what is wrong__
 [full]
-text @only You bring two of them with you. ==@give The exam gives you the others.==
+small CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+--- @scr
+# Is this __@ti4 the exam's own screen__?
+[left 38]
+image test-center 1:1 w=480
+[right]
+list plain
+- @lik No, but it is __@lik2 laid out like it__
+- @jul The exam gets a new one // __@jul2 in July 2027__
+- @cnn We have __@cnn2=yellow no connection__ // to the people who make the exam
 ```
 
-The tax law is full of numbers, and people think that REG is a test of how many you can hold in your head. Here are four of them. [n1] The standard deduction. [n2] The most you can put in an IRA. [n3] How much of a capital loss you can take in one year. [n4] And how long the IRS has to come back and add more tax. [only] On exam day, you'll need to know two of these. [give] The other two, the exam will just give you. Which two would you study? [title] In this video, you'll see what's on REG and how it's scored. And you'll find out what to memorize, and what to leave alone.
+The questions push you [ti1] in three ways. Say that a client sold some stock. [k1] Some questions ask if you [k1b] know the rule. [k1p] [k1x] What's [k1y] basis? [k2] More of them ask you to [k2b] use it. [k2p] [k2x] How much is [k2y] the gain? [k3] And the rest ask you to [k3b] find what's wrong. [k3p] [k3x] Here's a finished return. Is the gain on it [k3y] right? [sim] That last one is what a simulation is good at. It's [ti2] a small job. [j1] You get [j1b] some papers, [j2] and [j2b] something to do with them. [j3] And in REG, they're often [j3b] somebody else's draft. [shot] Here's one from the practice pages on cpabear.com. It's [ti3] a draft tax return, and you check it. [ex] Up here are the exhibits. They're the client's tax forms, [ex2] some notes, [doc] and the draft. When you click one, it opens at the side. [job] And here's the job. For each line, [job2] what's the right amount, and [job3] what did the preparer get wrong? We'll do this one together, later on. [scr] Is that [ti4] the exam's own screen? [lik] No, it's ours. But it's [lik2] laid out like the exam's, so you can get used to it. [jul] The exam itself moves to a new screen [jul2] in July 2027. [cnn] And we have [cnn2] no connection to the people who make the exam.
 
-## Two subjects in one (areas)
+## How the questions work (asks)
 
 ```screen
-# REG is two subjects in one
-stack max=100
-- @a1 gray 15 10-20% ;; Ethics
-- @a2 gray 20 15-25% ;; Business law
-- @a3 green 10 5-15% ;; Basis
-- @a4 green 27 22-32% ;; Individuals
-- @a5 green 28 23-33% ;; Entities
-table | About | It asks
-- @law Law | @law A third | @law2 Who owes what to whom?
-- @tax Tax | @half Two thirds | @tax2 What goes on the return?
+# A law question is __@ti1 a short story__
+[left 34]
+image phonecall 1:1 w=440 | @rh Rhys
+[right]
+list plain
+- @dsk Rhys buys a desk __@dsk2 by phone__
+- @nth Nothing is __@nth2=yellow in writing__
+- @sel Then the seller __@sel2 says no__
+--- @one
+# One fact __@ti5 decides the answer__
+buckets h=200
+- @d4 ![desk] The desk costs ((@d4w=black $400))
+  - @d4y Rhys __@d4z has a deal__
+- @d6 ![desk] The desk costs ((@d6w $600))
+  - @d6y As a rule, Rhys __@d6z=yellow does not__
+text @rul Goods for $500 or more need __@rul2* something in writing__
+--- @tq
+# A tax question is about __@ti2 a place__
+svg h=400
+<trail y="258" stops="g 150, a 470, d 790, x 1110, c 1430" />
+<g data-at="g"><picture name="cash" x="150" y="210" width="200" height="180" /><text x="150" y="340" text-anchor="middle" hl="g2">Income</text></g>
+<g data-at="a"><picture name="piggybank" x="470" y="210" width="200" height="180" /><text x="470" y="340" text-anchor="middle" hl="a2">Adjustments</text></g>
+<g data-at="d"><picture name="receipts" x="790" y="210" width="200" height="180" /><text x="790" y="340" text-anchor="middle" hl="d2">Deductions</text></g>
+<g data-at="x"><picture name="tax-return" x="1110" y="210" width="200" height="180" /><text x="1110" y="340" text-anchor="middle" hl="x2">The tax</text></g>
+<g data-at="c"><picture name="coins" x="1430" y="210" width="200" height="180" /><text x="1430" y="340" text-anchor="middle" hl="c2">Credits</text></g>
+text @plc Before you do the math, __@plc2* find the place__
+--- @why
+# The place __@ti3 changes the answer__
+columns h=300
+- (legend) green What $1,000 more saves somebody who pays 22%
+- @ded A deduction: // before the tax | ((@ded2=black $220))
+- @cre A credit: // after the tax | ((@cre2 $1,000))
 ```
 
-REG is one of the three Core sections that everybody takes, along with FAR and AUD. It stands for Taxation and Regulation, and it's really two subjects. [law] One of them is law. [a1] That's ethics and tax procedures, which are the rules for you, the tax preparer. [a2] And it's ordinary business law, like contracts, debts, and who can sign for a company. [law2] Somebody made a promise or a mistake, and now somebody has to pay. [tax] The other subject is tax. [a3] It starts with property, and what it cost you, which is called basis. [a4] Then it's individuals. That's a Form 1040, from the first paycheck to the last credit. [a5] And then it's entities: corporations, S corporations, and partnerships. [tax2] Here, you're asking what goes on the return. [half] The ranges come from the AICPA's blueprint for 2027, and tax is about two thirds of the exam. So don't spend a month on contracts.
+The two halves of REG ask in different ways. A law question is [ti1] a short story. [rh] Here's Rhys, [dsk] who buys a desk [dsk2] by phone. [nth] Nothing's [nth2] in writing, [sel] and then the seller [sel2] says no. [one] Now, one fact [ti5] decides the answer, and it's the price. [d4] If the desk costs [d4w] $400, [d4y] Rhys [d4z] has a deal. [d6] Make it [d6w] $600, and change nothing else. [d6y] As a rule, [d6z] Rhys doesn't. [rul] A sale of goods for $500 or more needs [rul2] something in writing. So look for the one fact that would change the answer. [tq] A tax question is about [ti2] a place. Every number belongs somewhere on the return. [g] It starts with [g2] income. [a] You take off [a2] the adjustments, [d] and then [d2] the deductions. [x] The rates turn what's left into [x2] the tax, [c] and [c2] the credits come off last. [plc] So before you do the math, [plc2] find the place. [why] It really does [ti3] change the answer. Say that somebody pays 22% on the last part of their income. [ded] Another $1,000 deduction comes off before the tax, so it saves them [ded2] $220. [cre] A $1,000 credit comes off after it. That can save them [cre2] the whole $1,000.
 
-## Four hours, eight simulations (hours)
-
-```screen
-# There are 72 questions and 8 simulations
-svg h=240
-<g data-at="t1"><g style="fill:var(--line)"><rect x="0" y="37" width="23" height="23" rx="4" /><rect x="30" y="37" width="23" height="23" rx="4" /><rect x="60" y="37" width="23" height="23" rx="4" /><rect x="90" y="37" width="23" height="23" rx="4" /><rect x="120" y="37" width="23" height="23" rx="4" /><rect x="150" y="37" width="23" height="23" rx="4" /><rect x="180" y="37" width="23" height="23" rx="4" /><rect x="210" y="37" width="23" height="23" rx="4" /><rect x="240" y="37" width="23" height="23" rx="4" /><rect x="270" y="37" width="23" height="23" rx="4" /><rect x="300" y="37" width="23" height="23" rx="4" /><rect x="330" y="37" width="23" height="23" rx="4" /><rect x="0" y="67" width="23" height="23" rx="4" /><rect x="30" y="67" width="23" height="23" rx="4" /><rect x="60" y="67" width="23" height="23" rx="4" /><rect x="90" y="67" width="23" height="23" rx="4" /><rect x="120" y="67" width="23" height="23" rx="4" /><rect x="150" y="67" width="23" height="23" rx="4" /><rect x="180" y="67" width="23" height="23" rx="4" /><rect x="210" y="67" width="23" height="23" rx="4" /><rect x="240" y="67" width="23" height="23" rx="4" /><rect x="270" y="67" width="23" height="23" rx="4" /><rect x="300" y="67" width="23" height="23" rx="4" /><rect x="330" y="67" width="23" height="23" rx="4" /><rect x="0" y="97" width="23" height="23" rx="4" /><rect x="30" y="97" width="23" height="23" rx="4" /><rect x="60" y="97" width="23" height="23" rx="4" /><rect x="90" y="97" width="23" height="23" rx="4" /><rect x="120" y="97" width="23" height="23" rx="4" /><rect x="150" y="97" width="23" height="23" rx="4" /><rect x="180" y="97" width="23" height="23" rx="4" /><rect x="210" y="97" width="23" height="23" rx="4" /><rect x="240" y="97" width="23" height="23" rx="4" /><rect x="270" y="97" width="23" height="23" rx="4" /><rect x="300" y="97" width="23" height="23" rx="4" /><rect x="330" y="97" width="23" height="23" rx="4" /></g><text x="176.5" y="176" text-anchor="middle" font-weight="500">Testlet 1</text><text class="ax" x="176.5" y="222" text-anchor="middle">36 questions</text></g>
-<g data-at="t1"><g style="fill:var(--line)"><rect x="413" y="37" width="23" height="23" rx="4" /><rect x="443" y="37" width="23" height="23" rx="4" /><rect x="473" y="37" width="23" height="23" rx="4" /><rect x="503" y="37" width="23" height="23" rx="4" /><rect x="533" y="37" width="23" height="23" rx="4" /><rect x="563" y="37" width="23" height="23" rx="4" /><rect x="593" y="37" width="23" height="23" rx="4" /><rect x="623" y="37" width="23" height="23" rx="4" /><rect x="653" y="37" width="23" height="23" rx="4" /><rect x="683" y="37" width="23" height="23" rx="4" /><rect x="713" y="37" width="23" height="23" rx="4" /><rect x="743" y="37" width="23" height="23" rx="4" /><rect x="413" y="67" width="23" height="23" rx="4" /><rect x="443" y="67" width="23" height="23" rx="4" /><rect x="473" y="67" width="23" height="23" rx="4" /><rect x="503" y="67" width="23" height="23" rx="4" /><rect x="533" y="67" width="23" height="23" rx="4" /><rect x="563" y="67" width="23" height="23" rx="4" /><rect x="593" y="67" width="23" height="23" rx="4" /><rect x="623" y="67" width="23" height="23" rx="4" /><rect x="653" y="67" width="23" height="23" rx="4" /><rect x="683" y="67" width="23" height="23" rx="4" /><rect x="713" y="67" width="23" height="23" rx="4" /><rect x="743" y="67" width="23" height="23" rx="4" /><rect x="413" y="97" width="23" height="23" rx="4" /><rect x="443" y="97" width="23" height="23" rx="4" /><rect x="473" y="97" width="23" height="23" rx="4" /><rect x="503" y="97" width="23" height="23" rx="4" /><rect x="533" y="97" width="23" height="23" rx="4" /><rect x="563" y="97" width="23" height="23" rx="4" /><rect x="593" y="97" width="23" height="23" rx="4" /><rect x="623" y="97" width="23" height="23" rx="4" /><rect x="653" y="97" width="23" height="23" rx="4" /><rect x="683" y="97" width="23" height="23" rx="4" /><rect x="713" y="97" width="23" height="23" rx="4" /><rect x="743" y="97" width="23" height="23" rx="4" /></g><text x="589.5" y="176" text-anchor="middle" font-weight="500">Testlet 2</text><text class="ax" x="589.5" y="222" text-anchor="middle">36 questions</text></g>
-<g data-at="t2"><g style="fill:var(--line)"><rect x="844" y="20" width="74" height="100" rx="8" /><rect x="932" y="20" width="74" height="100" rx="8" /></g><text x="925" y="176" text-anchor="middle" font-weight="500">Testlet 3</text><text class="ax" x="925" y="222" text-anchor="middle">2 simulations</text></g>
-<g data-at="t2"><g style="fill:var(--line)"><rect x="1105" y="20" width="74" height="100" rx="8" /><rect x="1193" y="20" width="74" height="100" rx="8" /><rect x="1281" y="20" width="74" height="100" rx="8" /></g><text x="1230" y="176" text-anchor="middle" font-weight="500">Testlet 4</text><text class="ax" x="1230" y="222" text-anchor="middle">3 simulations</text></g>
-<g data-at="t2"><g style="fill:var(--line)"><rect x="1420" y="20" width="74" height="100" rx="8" /><rect x="1508" y="20" width="74" height="100" rx="8" /><rect x="1596" y="20" width="74" height="100" rx="8" /></g><text x="1545" y="176" text-anchor="middle" font-weight="500">Testlet 5</text><text class="ax" x="1545" y="222" text-anchor="middle">3 simulations</text></g>
-stack max=100 Your score
-- @mcq gray 50 50% ;; Testlets 1 and 2
-- @tbs green 50 50% ;; Testlets 3 to 5
---- @time
-# REG is tight on time
-stack max=266 Our practice pace
-- @m108 gray 108 108 minutes ;; 72 questions
-- @m144 gray 144 144 minutes ;; 8 simulations
-- (mark) @line 240 Four hours
-table fit For each multiple-choice question | It all takes
-- @slow 90 seconds | 252 minutes
-- (hl@fast) @fast 75 seconds | 234 minutes
-```
-
-You get four hours, and the questions come in five groups, called testlets. [t1] The first two are multiple choice, 36 questions in each. [t2] The last three are simulations: two, then three, then three. That's eight, and FAR and AUD only have seven. [mcq] The multiple choice is half of your score, [tbs] and the simulations are the other half. [time] Now look at what that extra one does to your time. Our own practice clock gives you 90 seconds for a multiple-choice question, and 18 minutes for a simulation. [m108] The questions take 108 minutes. [m144] The simulations take 144. [line] And that puts you [slow] 12 minutes over. [fast] At 75 seconds a question, you finish with six minutes to spare. The exam doesn't set a pace for you, so practice with the clock on.
-
-## What a simulation is (sims)
+## Which numbers do you have to know? (numbers)
 
 ```screen
-# A simulation is a small job with documents
-shot exam-view.png w=1080
-- @ex box 38,400,1912,208 ;; 1
-- @doc box 2010,230,936,1400
-- @task box 134,1028,1702,564
-small @note CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
-```
-
-So what's a simulation? It's a small job, and in REG, it's often somebody else's draft of a tax return. This one is from the practice pages on cpabear.com. [ex] Up here are the exhibits: the draft, the client's tax forms, and some notes from the client. [doc] This is the draft. [task] And down here is the job. For each line, what's the right amount, and what did the preparer get wrong? We'll do this one together, at the end of unit 10. [note] Our screen is laid out like the exam's, so you can get used to it. The exam moves to an updated screen in July 2027. And we have no connection to the people who make the exam.
-
-## A law question is a story (law)
-
-```screen
-# In law, find the fact that matters
-table Polar sells Panda, by phone | Can Panda hold it to the deal?
-- @d1 A desk for $400 | @d1b Yes
-- (hl@why) @d2 A desk for $600 | @d2b! Not without something in writing
-note @rule For goods, $500 or more needs a writing ;; As a rule, with a few exceptions
-```
-
-Now, the two subjects ask in two different ways. A law question is a short story, and one fact in it decides the answer. Say that Panda calls Polar, and they agree on a desk. Nothing's in writing, and then Polar changes its mind. [d1] If the desk is $400, [d1b] it's a deal, and Panda can hold Polar to it. [d2] Now make it $600, and change nothing else. [pause 1.5] [d2b] Panda probably can't. [rule] A sale of goods for $500 or more has to be in writing, as a rule. [why] So the fact that mattered was the price. When you read a law question, find the fact that would change the answer. The rest is there to make you look somewhere else.
-
-## A tax question has a place (tax)
-
-```screen
-# In tax, find where you are on the return
-svg h=300
-<trail y="124" stops="g 170, a 505, t 840, x 1175, o 1510" />
-<g data-at="g"><icon name="wallet" x="170" y="40" size="46" /><text class="sm" x="170" y="188" text-anchor="middle"><tspan font-weight="500">Gross income</tspan><tspan class="ax" x="170" dy="42">What came in</tspan></text></g>
-<g data-at="a"><icon name="scissors" x="505" y="40" size="46" /><text class="sm" x="505" y="188" text-anchor="middle"><tspan font-weight="500">AGI</tspan><tspan class="ax" x="505" dy="42">After adjustments</tspan></text></g>
-<g data-at="t"><icon name="receipt" x="840" y="40" size="46" /><text class="sm" x="840" y="188" text-anchor="middle"><tspan font-weight="500">Taxable income</tspan><tspan class="ax" x="840" dy="42">After deductions</tspan></text></g>
-<g data-at="x"><icon name="percent" x="1175" y="40" size="46" /><text class="sm" x="1175" y="188" text-anchor="middle"><tspan font-weight="500">Tax</tspan><tspan class="ax" x="1175" dy="42">After the rates</tspan></text></g>
-<g data-at="o"><icon name="ticket" x="1510" y="40" size="46" /><text class="sm" x="1510" y="188" text-anchor="middle"><tspan font-weight="500">What is left</tspan><tspan class="ax" x="1510" dy="42">After credits</tspan></text></g>
-table tight $1,000 more of a | Comes off | At a 22% rate, it saves
-- @ded Deduction | Before the rates | @ded2! $220
-- (hl@cre2) @cre Credit | After the rates | @cre2! $1,000
-```
-
-In a tax question, every number has a place on the return, and you need to know where it goes. [g] It starts with gross income, everything that came in. [a] Take off a few adjustments, and you have adjusted gross income, or AGI. [t] Take off the deductions, and you have taxable income. [x] Then the rates give you the tax. [o] And credits come off last. Why does the place matter? [ded] Say that somebody in the 22% bracket has another $1,000 deduction. It comes off before the rates, [ded2] so it saves $220. [cre] A $1,000 credit comes off after them. [cre2] It can save the whole $1,000. So before you do any math, ask where on this line the number goes.
-
-## What to memorize (numbers)
-
-```screen
-# Did Congress write it, or does it move?
+# You have to know __@ti1 two of these__
+[left 38]
+image sticky-notes 1:1 w=480
+[right]
+list plain
+- @n1 The __@n1b standard deduction__
+- @n2 The most you can put __@n2b in an IRA__
+- @n3 How much __@n3b capital loss__ // you can deduct
+- @n4 How long __@n4b the IRS has__ to add tax
+--- @srt
+# Does the number __@ti2 change every year__?
 buckets
-- @move It moves with inflation ;; The exam gives it to you
+- @mv It __@mv2 moves with inflation__
+  - @mv3 The exam __@mv4* gives it to you__
   - @m1 The standard deduction
   - @m2 The IRA limit
-- @fixed It is fixed in the law ;; You bring it with you
+- @fx It is __@fx2 fixed in the law__
+  - @fx3 You __@fx4* bring it with you__
   - @f1 $3,000 of capital loss a year
-  - @f2 3 years to add more tax
---- @more
-# Start with these numbers
+  - @f2 3 years to add tax
+--- @mor
+# Start with __@ti3 these numbers__
 table Number | What it is
-- @k1 3 years | How long the IRS usually has to add tax
-- @k2 6 years | If more than 25% of gross income was left out
-- @k3 20% and 75% | The accuracy penalty, and the fraud penalty
-- @k4 $500 | A sale of goods that needs a writing
+- @k1 ((@k1b 3 years)) | How long the IRS usually has to add tax
+- @k2 ((@k2b 6 years)) | If more than 25% of gross income was left out
+- @k3 ((@k3b 20%)) and ((@k3c 75%)) | The penalties for accuracy, and for fraud
+- @k4 ((@k4b $500)) | A sale of goods that needs a writing
+--- @new
+# What if __@ti4 the law changes__?
+[left 38]
+image calendar 1:1 w=440
+[right]
+big @cng Congress passes a new tax law
+text @wai The exam waits __@wai2* at least six months__
+text @old Until then, __@old2 learn the old rule__
 ```
 
-So which two numbers do you have to know? [move] Some numbers in the tax law move with inflation. The exam doesn't expect you to know those. If you need one, it's in the question. [m1] That's the standard deduction, [m2] and the limit on an IRA. [fixed] But others are written into the law, and they don't move. Those are fair game. [f1] You can deduct up to $3,000 of extra capital losses against your other income. [f2] And the IRS usually has three years to add more tax. So those are the two. [more] Here are some more to start with. [k1] There's the three years, [k2] which becomes six if what a return left out is more than 25% of the gross income on it. [k3] There are two penalties, and each one is a share of the tax that wasn't paid: 20% for accuracy, and 75% for fraud. [k4] And there's the $500 that we just used for the desk. When Congress passes a new tax law, the exam waits. As a rule, it's at least six months before you'd see it.
+People think that REG is a test of how many numbers you can hold in your head. It isn't. Look at these four. [n1] There's the [n1b] standard deduction, [n2] and the most you can put [n2b] in an IRA. [n3] There's how much [n3b] capital loss you can deduct, [n4] and how long [n4b] the IRS has to add more tax. You only have to know [ti1] two of them. Which two? [srt] Ask if the number [ti2] changes every year. [mv] Some numbers [mv2] move with inflation. [mv3] If you need one of those, [mv4] it's in the question. [m1] That's the standard deduction, [m2] and the IRA limit. [fx] Others are [fx2] fixed in the law, [fx3] and [fx4] those are the ones to learn. [f1] Most people can deduct up to $3,000 a year of capital losses that are left over. [f2] And the IRS usually has three years to add tax. [mor] So start with [ti3] these numbers. [k1] There's the [k1b] three years. [k2] That becomes [k2b] six, if the return left out too much income. [k3] There are two penalties: [k3b] 20% for accuracy, [k3c] and 75% for fraud. [k4] And there's the [k4b] $500 from the desk. [new] One more thing about the law. What if [ti4] it changes? [cng] When Congress passes a new tax law, [wai] the exam waits [wai2] at least six months, as a rule. [old] Until then, [old2] the old rule is still the right answer.
 
-## How it asks (skills)
+## The order of the lessons (order)
 
 ```screen
-# Most of it asks you to do something with the rule
-stack max=100
-- @rem gray 30 25-35% ;; Remembering
-- @app gray 40 35-45% ;; Application
-- @ana gray 30 25-35% ;; Analysis
-table Level | A client sold some stock
-- @rem Remembering and understanding | @rem2 Know what basis is
-- @app Application | @app2 Work out the gain
-- (hl@ana3) @ana Analysis | @ana2 Find the wrong gain on a draft return
+# The lessons go __@ti1 from you to your clients__
+svg h=400
+<trail y="258" stops="p1 150, p2 470, p3 790, p4 1110, p5 1430" />
+<g data-at="p1"><picture name="preparer" x="150" y="210" width="200" height="180" /><text x="150" y="340" text-anchor="middle" hl="p1b">Your own rules</text></g>
+<g data-at="p2"><picture name="contract" x="470" y="210" width="200" height="180" /><text x="470" y="340" text-anchor="middle" hl="p2b">Business law</text></g>
+<g data-at="p3"><picture name="house" x="790" y="210" width="200" height="180" /><text x="790" y="340" text-anchor="middle" hl="p3b">Property</text></g>
+<g data-at="p4"><picture name="w2" x="1110" y="210" width="200" height="180" /><text x="1110" y="340" text-anchor="middle" hl="p4b">One person's return</text></g>
+<g data-at="p5"><picture name="factory" x="1430" y="210" width="200" height="180" /><text x="1430" y="340" text-anchor="middle" hl="p5b">Businesses</text></g>
+text @sta You can __@sta2 start with business law__, too
+--- @fst
+# Learn __@ti2* the person's return__ first
+svg h=400
+<g data-at="bk"><picture name="partners" x="250" y="260" width="460" height="260" /><text x="250" y="330" text-anchor="middle" hl="bk2">A partnership's income</text></g>
+<arrow x="540" y="140" width="330" class="green" data-at="up" />
+<g data-at="up"><picture name="tax-return" x="1010" y="260" width="250" height="240" /><picture name="tax-return" x="1230" y="260" width="250" height="240" /><text x="1120" y="330" text-anchor="middle" hl="up2">Its partners' own returns</text></g>
 ```
 
-The blueprint also says how hard the questions push. Say that a client sold some stock. [rem] A little under a third of REG is remembering and understanding, mostly in the law areas. [rem2] You'd know what basis is. [app] The biggest part is application. [app2] You'd take the basis and the price, and work out the gain. [ana] And the rest is analysis. [ana2] Somebody hands you a return with the wrong gain on it, and you find out why. [ana3] That's why we'll work through so many drafts.
-
-## How the series is arranged (series)
-
-```screen
-# The series follows the five areas
-table tight Units | What they teach
-- @u1 1 and 2 | Tax practice, penalties, and when a client sues
-- @u2 3 to 5 | Contracts, debts, and kinds of businesses
-- @u3 6 and 7 | Property: basis, gains, and depreciation
-- @u4 8 to 10 | Individuals: from a paycheck to a finished return
-- @u5 11 to 14 | Corporations, partnerships, S corporations, and states
-text @swap Do units 8 to 10 ==@swap2 before== units 11 to 14.
-```
-
-This series follows the REG textbook on cpabear.com, with a few moves. [u1] Units 1 and 2 are the rules for you, the preparer. [u2] Units 3 to 5 are business law. They stand on their own, so you can start there if you'd like. [u3] Units 6 and 7 are property. [u4] Units 8 to 10 build one person's tax return, from start to finish. [u5] And the rest is businesses. [swap] Whatever order you choose, learn the individual return first. [swap2] A partnership's income ends up on somebody's 1040, and it's easier to follow when you know where it's going.
+The lessons go [ti1] from you to your clients. [p1] First come [p1b] your own rules, and the penalties when a preparer gets it wrong. [p2] Then there's [p2b] business law. [p3] After that comes [p3b] property, [p4] and then [p4b] one person's return, from start to finish. [p5] And [p5b] businesses are last: corporations, partnerships, S corporations, and what the states can tax. [sta] Business law stands on its own, so you can [sta2] start there if you'd like. [fst] But whatever order you choose, learn [ti2] the person's return before the businesses. [bk] Take [bk2] a partnership's income. [up] It ends up on [up2] its partners' own returns. It makes more sense when you know where it's going.
 
 ## How to use a lesson (use)
 
 ```screen
-# One lesson, and what to do with it
-svg h=290
-<trail y="124" stops="w 190, r 623, p 1057, f 1490" />
-<g data-at="w"><icon name="play" x="190" y="40" size="46" /><text class="sm" x="190" y="188" text-anchor="middle"><tspan font-weight="500">1. Watch</tspan><tspan class="ax" x="190" dy="42">Stop for</tspan><tspan class="ax" x="190" dy="42">the question</tspan></text></g>
-<g data-at="r"><icon name="book-open" x="623" y="40" size="46" /><text class="sm" x="623" y="188" text-anchor="middle"><tspan font-weight="500">2. Read</tspan><tspan class="ax" x="623" dy="42">The same part</tspan><tspan class="ax" x="623" dy="42">of the chapter</tspan></text></g>
-<g data-at="p"><icon name="pencil" x="1057" y="40" size="46" /><text class="sm" x="1057" y="188" text-anchor="middle"><tspan font-weight="500">3. Practice</tspan><tspan class="ax" x="1057" dy="42">Questions and</tspan><tspan class="ax" x="1057" dy="42">simulations</tspan></text></g>
-<g data-at="f"><icon name="layers" x="1490" y="40" size="46" /><text class="sm" x="1490" y="188" text-anchor="middle"><tspan font-weight="500">4. Come back</tspan><tspan class="ax" x="1490" dy="42">Flashcards, a few</tspan><tspan class="ax" x="1490" dy="42">days later</tspan></text></g>
-note @alone Probably not enough by itself ;; Use it to get started, or beside the prep materials you already have.
+# There are __@ti1 four steps__ for each lesson
+cards h=230
+- @w ![laptop] __@w2 1. Watch__ ;; Follow the problem as we work it
+- @r ![student] __@r2 2. Read__ ;; The same part // of the chapter
+- @p ![answer-sheet] __@p2 3. Practice__ ;; Questions, // then a simulation
+- @f ![flash-cards] __@f2 4. Come back__ ;; A few days later, with flashcards
+--- @mis
+# When you miss one, __@ti2* ask why__
+[left 38]
+image desk 1:1 w=440
+[right]
+text @rule The rule: a $600 desk // needs __@rule2 something in writing__
+text @rsn The reason: nobody can // __@rsn2 make up a deal__ and hold you to it
+--- @hon
+# CPA Bear is __@ti3 probably not enough__ by itself
+[left 38]
+image study-table 1:1 w=480
+[right]
+list plain
+- @yng It is __@yng2 a young project__
+- @get Use it __@get2 to get started__
+- @bes Or use it __@bes2* beside the prep materials__ // you already have
 ```
 
-And here's how to use each lesson. [w] Watch it, and when a question comes up, really stop the video and work it out. [r] Then read the same part of the chapter, for the details that a short video leaves out. [p] Practice next. When you miss one, find out why the rule is there. A reason is easier to remember than a rule. [f] Then come back a few days later with the flashcards. And one more thing, to be honest with you. [alone] CPA Bear is a young project, and it's probably not enough to pass the exam by itself. It works best as a way to get started, or beside the prep materials you already have.
+And here's how to use [ti1] each lesson. [w] [w2] Watch it first. We work the problems out loud, so just follow along. [r] Then [r2] read the same part of the chapter, for the details that a short video leaves out. [p] [p2] Practice next, while it's fresh. [f] And a few days later, [f2] come back with the flashcards, to see what you still know. [mis] When you miss a question, [ti2] ask why the rule is there. [rule] Why does that $600 desk need [rule2] something in writing? [rsn] It's so that nobody can [rsn2] make up a deal, and hold you to it. A reason is easier to remember than a rule. [hon] And to be honest with you, CPA Bear is [ti3] probably not enough to pass by itself. [yng] It's still [yng2] a young project. [get] Use it [get2] to get started, [bes] or [bes2] beside the prep materials that you already have.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# The REG exam, and your plan
+# What is REG, and what is your plan?
 recap
-- @r1 Time | @r1 Four hours, and it is tight
-- @r2 Questions | @r2 72 multiple choice, 8 simulations
-- @r3 A law question | @r3 Find the fact that matters
-- @r4 A tax question | @r4 Find its place on the return
-- @r5 A number | @r5 Learn it if the law fixes it
+- @r1 :percent: Tax | @r1 __@z1* About two thirds__ of the exam
+- @r2 :clock: Four hours | @r2 Practice __@z2* with the clock on__
+- @r3 :files: A simulation | @r3 Often __@z3* somebody else's draft__
+- @r4 :scale: A law question | @r4 Find __@z4* the fact that decides it__
+- @r5 :receipt: A tax question | @r5 Find __@z5* its place on the return__
+- @r6 :hash: A number | @r6 Learn it __@z6* if the law fixes it__
 ```
 
-Here it is on one screen. [r1] You get four hours, and you'll use them. [r2] There are 72 multiple-choice questions and eight simulations, and each kind is half of your score. [r3] In a law question, look for the fact that would change the answer. [r4] In a tax question, find the place on the return. [r5] And if the law fixes a number, learn it. If it moves with inflation, let it go.
+Here's the whole thing. [r1] Tax is [z1] about two thirds of REG, and law is the rest. [r2] You get four hours, and you'll use them, so practice [z2] with the clock on. [r3] A simulation is often [z3] somebody else's draft, and you find what's wrong. [r4] In a law question, look for [z4] the one fact that decides it. [r5] In a tax question, find [z5] the number's place on the return. [r6] And learn a number [z6] if the law fixes it. If it moves with inflation, let it go.
 
 ## Where to go next (outro)
 
-That's the REG exam. [links] The textbook, the practice questions, the simulations, and the flashcards are free on cpabear.com. [next] In the next video, we'll meet three people in one tax office, and find out why the one who prepared a return can't always speak for the client. [date] See you there.
+So that's the exam, and that's the plan. [links] The textbook, the practice questions, the simulations, and the flashcards are free on cpabear.com. [next] In the next video, we'll go to a small tax office. A CPA there has never seen a client's return, and she can speak to the IRS about anything on it. The man who prepared it can only go part of the way. We'll find out why. [date] See you there.

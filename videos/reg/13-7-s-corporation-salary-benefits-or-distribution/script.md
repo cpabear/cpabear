@@ -3,153 +3,333 @@ number: 13.7
 title: Salary, benefits, // or distribution
 subtitle: What an owner takes home, and what it's called
 bear: scale
+voice: Rob
+spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---
 
-## The same $100,000 (hook)
+## Two ways to take money out (hook)
 
 ```screen
-# Why would anybody call it a salary?
-table What Ruby calls it | She gets | Payroll taxes
-- @sal Salary | $100,000 | @salx $15,300
-- @dis Distribution | $100,000 | @disx $0
-text @law It's her company, so ==@law+0.8 who says that she can't?==
-```
-
-Ruby owns all of Koala Inc., an S corporation, and she runs its climbing gym full time. This year, she takes $100,000 out of the company. [sal] If she calls it a salary, [salx] the payroll taxes come to $15,300, counting her half and Koala's half. [dis] If she calls it a distribution, [disx] they're zero. She'd get the same money, from the same bank account. [law] It's her company. So who's going to stop her? [title] In this video, you'll see where the line is, what happens when an owner goes over it, and why even her health insurance has a special rule.
-
-## The income tax is a tie (tie)
-
-```screen
-# She is taxed on $100,000 either way
-stack @one max=100000 If it is a salary
-- @a1 green 100000 $100,000 ;; Wages, on her W-2
-stack @two max=100000 If it is a distribution
-- @b1 gray 100000 $100,000 ;; Business income, on her K-1
-note @pay The difference is payroll taxes: 15.3% of wages ;; 12.4% for Social Security, and 2.9% for Medicare
-```
-
-First, let's see what she isn't saving. Say that Koala has $100,000 left before it pays Ruby, and leave the payroll taxes out of it for a minute. [one] If that's a salary, Koala deducts it, and has nothing left. [a1] She reports $100,000 of wages. [two] If it's a distribution, Koala can't deduct it. So $100,000 of business income passes through to her. [b1] She reports that, whether she takes the cash or not. For income tax, it's the same $100,000. [pay] The difference is payroll taxes. That's Social Security and Medicare, and together they're 15.3%. They're only on wages. Business income from an S corporation isn't wages, and it isn't self-employment income, so it doesn't pay them. That's a big reason why people choose an S corporation. If Ruby just owned the gym herself, she'd pay self-employment tax on the profit.
-
-## A fair salary first (fair)
-
-```screen
-# Pay for the work comes first
-svg h=530
-<g data-at="f1"><text x="0" y="34" font-weight="500">All salary</text><text class="ax" x="0" y="80">Payroll taxes: $15,300</text></g>
-<g data-at="f1b" data-fx="fade"><bar x="560" y="0" width="1120" class="green" /><text x="560" y="116" font-weight="500">$100,000 <tspan font-weight="400" fill="var(--quiet)">salary</tspan></text></g>
-<g data-at="f2"><text x="0" y="214" font-weight="500">A fair salary first</text><text class="ax" x="0" y="260">Payroll taxes: $10,710</text></g>
-<g data-at="f2b" data-fx="fade"><bar x="560" y="180" width="776" class="green" /><text x="560" y="296" font-weight="500">$70,000 <tspan font-weight="400" fill="var(--quiet)">salary</tspan></text></g>
-<g data-at="f2c" data-fx="fade"><bar x="1344" y="180" width="336" class="gray" /><text x="1344" y="296" font-weight="500">$30,000 <tspan font-weight="400" fill="var(--quiet)">distribution</tspan></text></g>
-<g data-at="f3"><text x="0" y="404" font-weight="500">No salary</text><text class="ax" x="0" y="450">$0, until the IRS looks</text></g>
-<g data-at="f3b" data-fx="fade"><bar x="560" y="370" width="1120" class="gray" /><text x="560" y="486" font-weight="500">$100,000 <tspan font-weight="400" fill="var(--quiet)">distribution</tspan></text></g>
-```
-
-So here's the line. If you work for your own S corporation, it has to pay you reasonable compensation for that work, before you take distributions. [f1] Ruby could take all of it as salary, [f1b] and pay the most. [f2] But let's say that a fair salary for running a gym like this one is $70,000. [f2b] Then she takes $70,000 as wages. [f2c] The other $30,000 is what she earns as the owner, so it can be a distribution. It may get the QBI deduction, too, but we'll leave that out of this one. The payroll taxes are $10,710, and nobody has a problem with that. [f3] What she can't do is work all year, and take no salary. [f3b] That's what the IRS watches for.
-
-## When the IRS changes it (irs)
-
-```screen
-# One label changes, and the rest follow
-table Koala's year | As Ruby filed it | After the IRS
-- @i1 Wages to Ruby | $0 | @i1b $70,000
-- @i2 Business income, on her K-1 | 100,000 | @i2b 30,000
-- @i3 Distributions | 100,000 | @i3b 30,000
-- (hl@i4b+0.5) @i4 Payroll taxes | 0 | @i4b 10,710
-```
-
-Suppose that she tries it anyway, and the IRS wins. It takes $70,000 of those distributions, and calls it what it was, which is wages. Then a few things change. [i1] Her wages go from zero [i1b] to $70,000. [i2] Koala gets to deduct them, so the business income on her K-1 drops [i2b] to $30,000. [i3] And the distributions drop, too, [i3b] because $70,000 of them weren't distributions. If you add up her income, it's still $100,000, before any payroll taxes. [i4] But now they have to be paid, [i4b] on the $70,000. On the exam, don't forget that second row. People move the money to wages, and forget that Koala deducts it.
-
-## Her health insurance (health)
-
-```screen
-# For benefits, she is treated like a partner
-table Koala pays $12,000 for health insurance | An employee | Ruby
-- @h1 Added to wages on the W-2 | @h1a No | @h1b $12,000
-- @h2 Deducted on her own return | @h2a No | @h2b $12,000
-- @h3 Group-term life insurance | @h3a Can be tax free | @h3b Taxed
-- @h4 Meals and lodging at work | @h4a Can be tax free | @h4b Taxed
-```
-
-Now, the benefits. Koala pays $12,000 for each person's health insurance. For an employee who doesn't own any stock, that's tax free. But if you own more than 2% of an S corporation, you're treated like a partner. [h1] So the $12,000 isn't added to the employee's wages, [h1a] but it is added to Ruby's. [h1b] [h2] Then she can deduct it on her own return, as self-employed health insurance, [h2a] [h2b] as long as she isn't eligible for a plan from another employer. In and out, so for income tax it's a wash. The mistake is to do only half of it. [h3] Other benefits work like that, too, but without the deduction. An employee can get group-term life insurance tax free, [h3a] or meals and lodging at work. [h4] [h4a] For Ruby, [h3b] [h4b] they're both taxed.
-
-## Who counts as an owner? (try)
-
-```screen
-# How much of this goes on a W-2?
-[left 66]
-table Who | Stock | Premiums
-- @p1 Ruby | 95% | $12,000
-- @p2 Max, her son | None | 6,000
-- @p3 Jo, her sister | None | 8,000
-- @p4 Theo, no relation | 2% | 5,000
-- @p5 Ana, no relation | 3%, now 1% | 7,000
-[right]
-countdown
-```
-
-So who's over 2%? Let's say that a few years go by, and Koala has some other owners. All of these people work there, and Koala pays for their health insurance. [p1] There's Ruby. [p2] There's Max, her son. He doesn't own any stock. [p3] Neither does her sister, Jo. [p4] Theo isn't related to anybody, and he owns exactly 2%. [p5] And Ana had 3%, until she sold some of it in June. Now she has 1%. How much of these premiums has to be added to somebody's wages? [stop] Stop the video here, and work it out. [pause 8]
-
-## Family counts, and so does one day (who)
-
-```screen
-# Three of the five are over 2%
+# An owner can take money out __@ti1 in two ways__
+cards h=290
+- @sal ![pay-stubs] __@sal+0.2 A salary__ ;; Pay for the owner's work // __@pay1* Payroll taxes: yes__
+- @dis ![cash] __@dis+0.2 A distribution__ ;; The owner's share of the profit // __@pay2=yellow* Payroll taxes: no__
+--- @iowa
+# A CPA in Iowa had __@ti2 his own S corporation__
+columns h=400 $
+- @i1 gray His salary, // each year | ((@i1b=black 24000))
+- @i3 green From his firm, // for 2002 | ((@i3b 203651))
+- @i4 green From his firm, // for 2003 | ((@i4b 175470))
+small Watson v. United States, federal appeals court in St. Louis, 2012
+--- @i5
+# The money went __@ti6 through his corporation__
 svg h=440
-<g data-at="w1"><icon name="user-round" x="130" y="0" size="90" class="green" /><text x="130" y="156" text-anchor="middle" font-weight="500">Ruby</text></g>
-<g data-at="w1a"><text class="ax" x="130" y="204" text-anchor="middle">95%</text></g>
-<g data-at="w1b"><text x="130" y="290" text-anchor="middle" font-weight="500">$12,000</text></g>
-<g data-at="w2"><icon name="user-round" x="485" y="0" size="90" class="green" /><text x="485" y="156" text-anchor="middle" font-weight="500">Max</text></g>
-<g data-at="w2a"><text class="ax" x="485" y="204" text-anchor="middle">His mother's</text></g>
-<g data-at="w2b"><text x="485" y="290" text-anchor="middle" font-weight="500">$6,000</text></g>
-<g data-at="w3"><icon name="user-round" x="840" y="0" size="90" class="gray" /><text x="840" y="156" text-anchor="middle" font-weight="500">Jo</text></g>
-<g data-at="w3a"><text class="ax" x="840" y="204" text-anchor="middle">Only a sister's</text></g>
-<g data-at="w3b"><text x="840" y="290" text-anchor="middle" font-weight="500">$0</text></g>
-<g data-at="w4"><icon name="user-round" x="1195" y="0" size="90" class="gray" /><text x="1195" y="156" text-anchor="middle" font-weight="500">Theo</text></g>
-<g data-at="w4a"><text class="ax" x="1195" y="204" text-anchor="middle">Exactly 2%</text></g>
-<g data-at="w4b"><text x="1195" y="290" text-anchor="middle" font-weight="500">$0</text></g>
-<g data-at="w5"><icon name="user-round" x="1550" y="0" size="90" class="green" /><text x="1550" y="156" text-anchor="middle" font-weight="500">Ana</text></g>
-<g data-at="w5a"><text class="ax" x="1550" y="204" text-anchor="middle">3% until June</text></g>
-<g data-at="w5b"><text x="1550" y="290" text-anchor="middle" font-weight="500">$7,000</text></g>
-text @w6 Added to their wages: ==@w6+0.6 $25,000==
-```
-
-[w1] Ruby is easy. [w1a] [w1b] [w2] Max is the surprise. The law treats you as owning the stock of your husband or wife, your children, your grandchildren, and your parents. [w2a] So Max is treated as owning his mother's 95%, [w2b] and his $6,000 is wages. [w3] But a sister's stock doesn't count, [w3a] so Jo's insurance is still tax free. [w3b] [w4] Theo owns 2%, and the test is more than 2%, [w4a] so he's fine. [w4b] [w5] And Ana? She's at 1% now. [w5a] But if you're over 2% on any day of the year, it counts for the whole year, [w5b] so hers is wages, too. [w6] That's $25,000.
-
-## All of it on one screen (recap)
-
-```screen
-# Paying an owner who works there
-recap
-- @r1 Salary | @r1b Comes first, and it has to be fair
-- @r2 Distribution | @r2b No payroll taxes, no deduction
-- @r3 Health insurance | @r3b Wages, then her own deduction
-- @r4 More than 2% | @r4b Family counts, on any day
-```
-
-Let's go over it. [r1] The salary comes first, [r1b] and it has to be fair pay for the work. [r2] After that, she can take distributions. [r2b] They don't have payroll taxes, and the company doesn't get a deduction. [r3] Her health insurance [r3b] goes into her wages, and then she deducts it. [r4] And that's for anybody over 2%, [r4b] counting close family, on any day of the year.
-
-## Your turn (question)
-
-Now you try one from the book. Lin owns all of Panda. He gets paid a fair salary, and he takes the rest as a distribution. How much of it has Social Security and Medicare taxes? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one part of Lin's $200,000 is wages
-[left 50]
-columns h=290 $
-- @w green Wages | 90000
-- @d gray Distribution | 110000
+<g data-at="i5"><picture name="office" x="190" y="250" width="280" height="240" /><text x="190" y="318" text-anchor="middle">His accounting firm</text></g>
+<road y="150" from="350" to="630" data-at="i5" />
+<g data-at="i5"><picture name="shares" x="790" y="250" width="280" height="240" /><text x="790" y="318" text-anchor="middle" hl="i7">His S corporation</text><text class="ax" x="790" y="368" text-anchor="middle">Paid its costs first</text></g>
+<road y="150" from="950" to="1230" data-at="i6" />
+<g data-at="i6"><picture name="cash" x="1390" y="250" width="280" height="240" /><text x="1390" y="318" text-anchor="middle" hl="i8=yellow">Distributions</text><text class="ax" x="1390" y="368" text-anchor="middle">No payroll taxes</text></g>
+small Watson v. United States, federal appeals court in St. Louis, 2012
+--- @c0
+# The IRS said that the salary was __@ti3 too low__
+[left 38]
+image courthouse 1:1 w=480
 [right]
-answers
-- @x1 $0 ;; Skips the wages, too
-- @ok $90,000
-- @x2 $110,000 ;; Taxes the wrong part
-- @x3 $200,000 ;; Treats him like a sole proprietor
+big @c1 In 2012, a federal appeals court __@c1b* agreed__
+text @q "a $24,000 salary was __@q+1.4=line exceedingly low__ when compared to the roughly $200,000"
+small Watson v. United States, // federal appeals court in St. Louis, 2012
 ```
 
-[w] Lin's wages are $90,000, and the question says that's reasonable. [ok] Social Security and Medicare taxes are on wages, so $90,000 is the answer. [d] The other $110,000 passes through to him as business income. He pays income tax on it, but not those. [x1] $0 would be right if nothing he got was wages. But he works there, and he's paid like anybody else. [x2] $110,000 has it backward. [x3] And $200,000 is what you'd get if Lin just owned the business himself, with no corporation. Then all of his profit would be self-employment income.
+If you own an S corporation, and you work for it, too, you can take money out [ti1] in two ways. [sal] One is a salary, which is pay for your work. [dis] The other is a distribution, which is your share of the profit. The name matters, because a salary has [pay1] payroll taxes on it, and a distribution [pay2] doesn't. So some owners make the salary very small. [iowa] Take a CPA in Iowa, who worked through [ti2] his own S corporation. [i1] For 2002, his salary was [i1b] $24,000, and for 2003, it was the same. [i3] But his accounting firm paid that corporation a share of its profit, and that was [i3b] $203,651 for 2002, [i4] and [i4b] $175,470 for 2003. [i5] So the money went [ti6] through [i7] his corporation. It paid its costs, [i6] and what was left went to him as [i8] distributions, with no payroll taxes. [c0] The IRS said that the salary was [ti3] too low. [c1] And in 2012, a federal appeals court [c1b] agreed. [q] It said that the salary was "exceedingly low when compared to the roughly $200,000". [title] In this video, we'll send [same] the same money both ways, and see [first] why the salary has to come first. We'll go back to Iowa, to see [worth] what that work was worth, and [moved] what changes when the IRS moves the money. Then we'll look at [health] the owner's health insurance, [two] who counts as an owner of more than 2%, [other] and where it all goes on the return.
+
+## The same $10,000, both ways (same)
+
+```screen
+# Rosie has __@ti1 two roles__ in one company
+[left 40]
+image rosie 1:1 w=520 | @ro Rosie
+[right]
+big @pa Panda Inc., an S corporation
+list plain
+- @sch It is __@sch+0.3 a tennis school__
+- @own She owns all of the stock: // __@own2* a shareholder__
+- @wk She coaches there every day: // __@wk2* an employee__
+--- @e0
+# How much of $10,000 is left for Rosie?
+svg h=640
+<g data-at="e1"><text x="0" y="32" font-weight="500" hl="n1">As a salary</text></g>
+<g data-at="e1" data-fx="sweep"><bar x="0" y="74" width="1320" class="gray" /></g>
+<g data-at="e4"><text x="0" y="212" hl="k1">Rosie keeps $9,235</text><text class="ax" x="0" y="264">Before income tax</text></g>
+<pointer from="360 200" to="462 162" class="gray" data-at="e4+0.2" bend="0.24" />
+<g data-at="e2" data-fx="fade"><bar x="1337" y="74" width="107" class="dark" /></g>
+<g data-at="e2+0.3"><text x="1270" y="212" text-anchor="end" hl="p1">Rosie pays $765</text><text class="ax" x="1270" y="264" text-anchor="end">Social Security and Medicare</text></g>
+<pointer from="1290 200" to="1391 162" class="dark" data-at="e2+0.5" bend="0.24" />
+<g data-at="e3" data-fx="fade"><bar x="1473" y="74" width="107" class="green" /></g>
+<g data-at="e3+0.3"><text x="1400" y="32" text-anchor="end" hl="p2">Panda Inc. adds $765</text></g>
+<pointer from="1424 20" to="1527 62" class="green" data-at="e3+0.5" bend="-0.3" />
+<g data-at="d1"><text x="0" y="400" font-weight="500" hl="n2">As a distribution</text></g>
+<g data-at="d1" data-fx="sweep"><bar x="0" y="442" width="1444" class="gray" /></g>
+<g data-at="d2"><text x="0" y="580" hl="k2">Rosie keeps $10,000</text><text class="ax" x="0" y="632">Before income tax</text></g>
+<pointer from="380 568" to="482 530" class="gray" data-at="d2+0.2" bend="0.24" />
+<g data-at="d3" data-fx="fade"><bar x="1473" y="442" width="107" class="hatch" /></g>
+<g data-at="d3+0.3"><text x="1400" y="400" text-anchor="end" hl="p3">Panda Inc. adds $0</text></g>
+<pointer from="1424 388" to="1527 430" class="gray" data-at="d3+0.5" bend="-0.3" />
+--- @b0
+# The payroll taxes are __@ti7 $1,530, or nothing__
+buckets h=230
+- @b0 ![pay-stubs] As a salary
+  - @b0 $765 from Rosie, and $765 from Panda Inc.
+  - @b1 Together: __@b1b* $1,530__
+- @b0 ![cash] As a distribution
+  - @b0 $0 from Rosie, and $0 from Panda Inc.
+  - @b2 Together: __@b2b=yellow* $0__
+--- @x0
+# __@ti2 Income tax__ reaches the money both ways
+table Rosie's income | Salary | Distribution
+- @x1 Wages, on her Form W-2 | ((@x1b $10,000)) | 0
+- @x3 Profit, on her Schedule K-1 | 0 | ((@x3b $10,000))
+- (total) @x4 Income that is taxed to her | @x4 ((@x4b=black $10,000)) | @x4 ((@x4b=black $10,000))
+text @x2 Panda Inc. __@x2b* deducts a salary__, and __@x5=yellow* never a distribution__
+small Before Panda Inc. deducts its own share of the payroll taxes
+--- @qb
+# The profit can get __@ti3 a deduction__, too
+[left 38]
+image tax-return 1:1 w=460
+[right]
+big @qb1 Qualified business income (QBI)
+list plain
+- @qb2 Rosie may deduct __@qb2b* up to 20%__ of it, // on her own return
+- @qb3 Her salary __@qb3b=yellow* does not count__ as QBI
+- @tw So there are __@tw2 two reasons__ // to want a small salary
+```
+
+[ro] This is Rosie. [ti1] She has two roles. [pa] Her S corporation, Panda, [sch] is a tennis school. [own] She owns all of the stock, so she's [own2] a shareholder. [wk] But she also coaches there every day, so she's [wk2] an employee. [e0] Let's follow $10,000 of Panda's money. [e1] Say it's [n1] a salary. [e2] First, Rosie's share of Social Security and Medicare comes out, and that's [p1] $765. [e4] So she keeps [k1] $9,235, before income tax. [e3] And Panda adds [p2] $765 of its own. [d1] Now call it [n2] a distribution. [d2] She keeps [k2] all $10,000, before income tax, [d3] and Panda adds [p3] nothing. [b0] So the payroll taxes are [ti7] very different. [b1] On the salary, they're [b1b] $1,530. [b2] On the distribution, they're [b2b] zero. [x0] But [ti2] income tax reaches the money both ways. [x1] If it's a salary, it's [x1b] $10,000 of wages, on her W-2. [x2] Panda [x2b] deducts it, so its profit goes down. [x3] A distribution is [x5] never deducted. So the money stays in Panda's profit, and [x3b] that's taxed to Rosie, through her K-1. [x4] It's [x4b] $10,000 of income each time. [qb] And the profit can get [ti3] a deduction, too. [qb1] It's for qualified business income, or QBI. [qb2] Rosie may be able to deduct [qb2b] up to 20% of it on her own return. [qb3] But her salary [qb3b] doesn't count as QBI. [tw] So owners have [tw2] two reasons to want a small salary, and that's why the IRS looks at it.
+
+## The salary comes first (first)
+
+```screen
+# Pay for the work __@ti1 comes first__
+[left 40]
+image tennis-lesson 1:1 w=520
+[right]
+big @f1 An owner who works there // has to get __@f1b* reasonable compensation__
+list plain
+- @f2 On a W-2, __@f2b like any employee__
+- @f3 And __@f3b* before any distributions__
+--- @w0
+# What is __@ti2 her work__ worth?
+stack @w0 max=100000 Panda Inc. pays Rosie __@w1 $100,000__ in 2026
+- @w2 green 70000 __@w2b $70,000__ ;; What it would cost // to hire a coach like her
+- @w3 gray 30000 __@w3b $30,000__ ;; This part can be // a distribution
+--- @t0
+# Payroll taxes on $100,000, __@ti3 three ways__
+columns h=400 $
+- @t1 gray All of it // is salary | ((@t1b=black 15300))
+- @t2 green $70,000 // is salary | ((@t2b 10710))
+- @t3 gray None of it // is salary | ((@t3b=black 0))
+text @t4 The middle one __@t4b* follows the rule__, and it still saves __@t5 $4,590__
+--- @sp
+# This is one reason to __@ti6 choose an S corporation__
+cards h=250
+- @sp1 ![shop] __@sp1+0.2 No corporation__ ;; Self-employment tax // on __@sp2=yellow the whole profit__
+- @sp3 ![shares] __@sp3+0.2 An S corporation__ ;; Payroll taxes // on __@sp4* only the salary__
+--- @n0
+# What if the owner __@ti4 does not work there__?
+[left 40]
+image owner-away 1:1 w=520
+[right]
+big @n1 Only owns the stock
+list plain
+- @n2 There is __@n2b no work to pay for__
+- @n3 So __@n3b* no salary has to come first__
+--- @cs
+# The IRS looks for __@ti5 opposite mistakes__
+buckets h=230
+- @cc ![office] In a C corporation
+  - @cc1 A salary that is __@cc1b=yellow* too high__
+  - @cc2 The extra part becomes __@cc2b a dividend__, // and it cannot be deducted
+- @ss ![shares] In an S corporation
+  - @ss1 A salary that is __@ss1b=yellow* too low__
+  - @ss2 Distributions become __@ss2b wages__, // with payroll taxes
+```
+
+The rule is that pay for the work [ti1] comes first. [f1] An owner who works for the S corporation has to be paid [f1b] reasonable compensation. [f2] It goes on a W-2, [f2b] like any employee's pay, [f3] and it comes [f3b] before any distributions. How much is reasonable? [w0] Ask what [ti2] her work is worth. Say that Panda pays Rosie [w1] $100,000 in 2026. [w2] To hire somebody else for the same work, it would have to pay [w2b] $70,000. So that much is her salary, [w3] and the other [w3b] $30,000 can be a distribution. [t0] Now look at the payroll taxes [ti3] three ways. [t1] If it's all salary, they're 15.3% of $100,000, or [t1b] $15,300. [t2] With a $70,000 salary, they're [t2b] $10,710. [t3] And with no salary, they're [t3b] zero, until the IRS looks. [t4] The middle one [t4b] follows the rule, and it still saves [t5] $4,590. [sp] That's one reason why people [ti6] choose an S corporation. [sp1] With no corporation, Rosie would owe self-employment tax on [sp2] her whole profit. [sp3] Here, she has payroll taxes on [sp4] only the salary. [n0] Now change one fact. What if the owner [ti4] doesn't work there? [n1] They only own the stock, and they never coach. [n2] Then there's [n2b] no work to pay for, [n3] so [n3b] no salary has to come first. [cs] Also, check which kind of corporation it is, because the IRS looks for [ti5] opposite mistakes. [cc] In a C corporation, [cc1] an owner's salary may be [cc1b] too high. [cc2] The extra part becomes [cc2b] a dividend, which the corporation can't deduct. [ss] In an S corporation, [ss1] it may be [ss1b] too low. [ss2] Then distributions become [ss2b] wages.
+
+## What was the CPA's work worth? (worth)
+
+```screen
+# The CPA did have a salary: it was __@ti1 too small__
+stack @o1 max=91044 What his work was worth in a year: __@o1b $91,044__
+- @o2 gray 24000 __@o2b $24,000__ ;; What he was paid // as salary
+- @o3 green 67044 __@o3b $67,044__ ;; What the courts // treated as wages, too
+text @o4 The same amount __@o4b for 2002 and for 2003__
+small Watson v. United States, federal appeals court in St. Louis, 2012
+--- @j0
+# So __@ti2=yellow some salary__ is not enough
+[left 40]
+image small-pay 1:1 w=500
+[right]
+big @j1 The judgment: ((@j1b $23,431.23))
+list plain
+- @j2 The missing __@j2b employment taxes__
+- @j3 And __@j3b=yellow* penalties and interest__
+- @j4 For __@j4b both years together__
+small Watson v. United States, // federal appeals court in St. Louis, 2012
+```
+
+Now back to Iowa. That CPA did have a salary, but it was [ti1] too small. [o1] The courts found that his work was worth [o1b] $91,044 a year. [o2] He'd been paid [o2b] $24,000 as a salary. [o3] So another [o3b] $67,044 was treated as wages, [o4] and it was the same [o4b] for each of the two years. [j0] So [ti2] some salary isn't enough. [j1] The judgment was for [j1b] $23,431.23. [j2] That's for the missing [j2b] employment taxes, [j3] with [j3b] penalties and interest on top, [j4] and it's for [j4b] both years together.
+
+## When the IRS moves the money (moved)
+
+```screen
+# Say that Rosie took __@ti1=yellow no salary at all__
+[left 38]
+image cash 1:1 w=460
+[right]
+list plain
+- @mm1 Panda Inc. has __@mm1b $100,000__ of profit
+- @mm2 She takes all of it __@mm2b as distributions__
+- @mm3 The IRS shows that her work // was worth __@mm3b* $70,000__
+--- @m0
+# What changes __@ti4 on the return__?
+table Panda Inc. in 2026 | Before | After
+- @m1 Rosie's wages | 0 | ((@m1b $70,000))
+- @m2 Profit on her K-1 | $100,000 | ((@m2b $30,000))
+- @m3 Distributions | $100,000 | ((@m3b $30,000))
+- @m4 Payroll taxes | 0 | ((@m4b $10,710))
+small Before Panda Inc. deducts its own share of the payroll taxes
+--- @s0
+# Her income __@ti2 is still $100,000__
+stack @s1 max=100000 Before
+- @s1 gray 100000 __@s1b $100,000__ ;; Profit
+stack @s2 max=100000 After
+- @s2 green 70000 __@s2b $70,000__ ;; Wages
+- @s3 gray 30000 __@s3b $30,000__ ;; Profit
+text @s4 Only the name is new, but __@s4b* the name brings the payroll taxes__
+--- @z0
+# Two numbers are __@ti3 easy to forget__
+cards h=250
+- @z1 ![report] __@z1b=yellow The profit__ ;; Wages are deducted, // so it goes down, too
+- @z2 ![check] __@z2b=yellow The distributions__ ;; The same dollars // cannot be both
+```
+
+Now say that Rosie took [ti1] no salary at all. [mm1] Panda had [mm1b] $100,000 of profit, [mm2] and she took all of it [mm2b] as distributions. [mm3] The IRS shows that her work was worth [mm3b] $70,000. [m0] What changes [ti4] on the return? [m1] Now she has [m1b] $70,000 of wages. [m2] Panda deducts those, so the profit on her K-1 falls to [m2b] $30,000. [m3] Her distributions fall to [m3b] $30,000, too. [m4] And there's [m4b] $10,710 of payroll taxes to pay. [s0] But look at her income. [s1] Before, it was [s1b] $100,000 of profit. [s2] Now it's [s2b] $70,000 of wages, [s3] and [s3b] $30,000 of profit, and that's [ti2] still $100,000. [s4] Only the name is new, but [s4b] the name brings the payroll taxes. [z0] On the exam, two of these numbers are [ti3] easy to forget. [z1] One is [z1b] the profit. It goes down, because wages are deducted. [z2] The other is [z2b] the distributions, because the same dollars can't be wages and a distribution, too.
+
+## The owner's health insurance (health)
+
+```screen
+# Panda Inc. pays for __@ti1 Rosie's health insurance__
+[left 38]
+image insurance 1:1 w=480
+[right]
+big @h1 It costs __@h1b $9,000__ a year
+list plain
+- @h2 For most employees, __@h2b that is tax free__
+- @h3 But Rosie owns __@h3b* more than 2%__
+- @h4 So for benefits, the law treats her // __@h4b* like a partner__, not an employee
+--- @g0
+# So it goes __@ti2 in her wages__
+doc Form W-2 for 2026 ;; Panda Inc. for Rosie
+- @g1 Salary | 70,000
+- @g2 Health insurance that Panda Inc. pays | ((@g2b 9,000))
+- (total) @g3 Box 1, wages | ((@g3b $79,000))
+text @g4 Panda Inc. __@g4b still deducts it__, as part of her pay
+--- @v0
+# Can she __@ti3 take it back off__?
+table On Rosie's own return | No other plan at work | A plan at her husband's job
+- @v1 Wages | $79,000 | @v5 $79,000
+- @v2 Self-employed health insurance | ((@v2b (9,000))) | @v5 ((@v5b=black 0))
+- (total) @v3 What is left | ((@v3b $70,000)) | @v6 ((@v6b=black $79,000))
+text @v4 Only if she cannot join __@v4b=yellow* another employer's plan__
+```
+
+Next, [ti1] Rosie's health insurance. [h1] Panda pays [h1b] $9,000 a year for it. [h2] For most employees, [h2b] that's tax free. [h3] But Rosie owns [h3b] more than 2% of the stock. [h4] So for her benefits, the law treats her [h4b] like a partner, and not like an employee. [g0] That's why the $9,000 goes [ti2] in her wages. [g1] Her salary is $70,000. [g2] Add [g2b] the insurance, [g3] and box 1 of her W-2 says [g3b] $79,000. [g4] Panda [g4b] still deducts it, as part of her pay. [v0] Can Rosie [ti3] take it back off? Often, yes. [v1] On her own return, she starts with $79,000. [v2] Then she deducts [v2b] $9,000 as self-employed health insurance, [v3] and that takes her back to [v3b] $70,000. [v4] But that's only if she can't join [v4b] another employer's plan. [v5] So change one fact. Say that she could join a plan that her husband's employer helps to pay for. Then she deducts [v5b] nothing, [v6] and she's taxed on the whole [v6b] $79,000.
+
+## Who owns more than 2%? (two)
+
+```screen
+# You can own __@ti1 your family's stock__, too
+buckets h=230
+- @a1 ![family] __@a1+0.2 It counts as yours__
+  - @a2 Your husband's or wife's
+  - @a3 Your __@a3b children's and grandchildren's__
+  - @a4 Your __@a4b parents'__
+- @b1 ![grandparent] __@b1+0.2=yellow It does not__
+  - @b2 Your __@b2b=yellow* brothers' and sisters'__
+  - @b3 Your __@b3b=yellow* grandparents'__
+--- @hi
+# Now __@ti2 two of her family__ work there
+[left 46]
+image family-staff 4:3 w=620 | @hu Hugh | @in Inez
+[right]
+list plain
+- @hu Hugh is Rosie's son: // he fixes the rackets
+- @in Inez is Rosie's sister: // she runs the front desk
+- @hv They own __@hvb no stock__ themselves
+--- @r0
+# Whose insurance goes __@ti3 in their wages__?
+table Who works there | Stock | Over 2%?
+- @r1 Rosie | 95% | @r1b __@r1b+0.1* Yes__
+- @r2 Hugh, her son | None | @r2b __@r2b+0.1* Yes__
+- @r3 Inez, her sister | None | @r3b __@r3b+0.1=yellow* No__
+- @r4 Mark, a coach | 2% | @r4b __@r4b+0.1=yellow* No__
+- @r5 The office manager | 3%, then 1% | @r5b __@r5b+0.1* Yes__
+--- @l0
+# One day over 2% __@ti4 is enough__
+timeline pad=0 0..12
+- @l0 year gray 0..12 2026
+- @l1 span green 0..5.5 Owns 3%
+- @l2 span gray 5.5..12 Owns 1%
+- @l2 5.5 June ;; Sells most of it
+text @l3 The test looks at __@l3b* any day of the year__, // so all of the insurance for 2026 goes in wages
+```
+
+So who else is over 2%? Look at the family first, because you can own [ti1] your family's stock, too. [a1] It counts as yours [a2] if it belongs to your husband or wife, [a3] to [a3b] your children or grandchildren, [a4] or to [a4b] your parents. [b1] But you don't own the stock [b2] of [b2b] your brothers and sisters, [b3] or [b3b] your grandparents. [hi] Now [ti2] two people from Rosie's family work at the school. [hu] Hugh is her son, and he fixes the rackets. [in] Inez is her sister, and she's at the front desk. [hv] They own [hvb] no stock themselves. [r0] Panda pays for everybody's insurance, so whose goes [ti3] in their wages? [r1] Rosie has sold a little stock, and she still has 95%, so [r1b] hers does. [r2] Hugh has none. But he counts as owning his mother's, so [r2b] his does, too. [r3] Inez has none, and a sister's stock doesn't count, so [r3b] hers stays tax free. [r4] Mark, a coach, has exactly 2%. That isn't more than 2%, so [r4b] his is tax free, too. [r5] The office manager had 3%, and now it's 1%. [r5b] That's still a yes. [l0] Why? [l1] For the first part of the year, it was 3%, [l2] until most of it was sold in June. [l3] But the test looks at [l3b] any day of the year. So [ti4] one day is enough, and it covers all of 2026.
+
+## Other benefits, and the return (other)
+
+```screen
+# Two more benefits __@ti1 lose their tax break__
+table The benefit | Most employees | Owners over 2%
+- @y1 Health insurance | Tax free | @y1b __@y1b+0.1 In their wages__
+- @y2 Group-term life insurance | The first $50,000: // tax free | @y3 __@y3+0.1=yellow* Not tax free__
+- @y4 Meals and lodging at work, // for the employer's convenience | Tax free | @y5 __@y5+0.1=yellow* Not tax free__
+--- @u0
+# Where does it go __@ti2 on the return__?
+doc Form 1120-S for 2026 ;; Panda Inc.
+- (hl@u1b) @u1 Page 1, line 7: pay of officers, such as Rosie | 70,000
+- (hl@u2b) @u2 Page 1: her health insurance, as part of her pay | 9,000
+- (hl@u3b) @u3 Schedule K, line 16d: distributions | 30,000
+text @u4 Only the lines on page 1 are __@u4b* deductions__
+--- @k0
+# A reviewer reads __@ti3 two lines together__
+[left 40]
+image tennis-school 1:1 w=500
+[right]
+list plain
+- @k1 Line 7, the officers' pay: __@k1b=yellow empty__
+- @k2 Line 16d, the distributions: __@k2b $100,000__
+- @k3 Then ask: __@k3b* who does the work here__, // and what are they paid?
+```
+
+Two more benefits [ti1] lose their tax break. [y1] For an owner over 2%, health insurance goes [y1b] in the wages. [y2] With group-term life insurance, the first $50,000 is tax free for most employees, [y3] but not for these owners. [y4] Meals and lodging at work, for the employer's convenience, [y5] aren't tax free for them, either. [u0] So [ti2] where does all this go on Form 1120-S? [u1] Rosie's salary goes on page 1, [u1b] line 7, with the pay of officers. [u2] Her insurance is on page 1, too, [u2b] as part of her pay. [u3] Her distributions go on Schedule K, [u3b] line 16d. [u4] Only the pay is [u4b] a deduction. [k0] When you review a return, read [ti3] two of those lines together. [k1] If line 7 is [k1b] empty, [k2] and line 16d has [k2b] $100,000, [k3] then ask [k3b] who does the work here, and what they're paid.
+
+## What is it called? (recap)
+
+```screen
+# __@ti1 The name__ decides the tax
+recap
+- @r11 :briefcase: The owner works there | A __@r11b* reasonable salary__ comes first
+- @r12 :hand-coins: Payroll taxes | On the salary, __@r12b=yellow* not on a distribution__
+- @r13 :refresh-cw: The IRS moves money | Wages up, // __@r13b* profit and distributions down__
+- @r14 :heart-pulse: Health insurance, over 2% | __@r14b* In wages__, and often deducted
+- @r15 :users: Over 2% | On __@r15b* any day__, with some family stock
+- @r16 :file-text: On Form 1120-S | Pay: __@r16b line 7__. // Distributions: __@r16c line 16d__
+```
+
+So [ti1] the name decides the tax. [r11] If the owner works there, [r11b] a reasonable salary comes first. [r12] Payroll taxes are on the salary, [r12b] and not on a distribution. [r13] When the IRS moves money to wages, [r13b] the profit and the distributions go down. [r14] For an owner of more than 2%, health insurance goes [r14b] in the wages, and the owner can often deduct it. [r15] The 2% is on [r15b] any day of the year, and it counts some of the family's stock. [r16] And on the return, pay goes on [r16b] line 7, and distributions go on [r16c] line 16d.
 
 ## Where to go next (outro)
 
-So when an owner works in the business, pay for the work first. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on pay and benefits. [next] In the next video, Koala's tax return is almost ready to send, and the software has a list of complaints. We'll clear them, one at a time. [date] See you there.
+So before you ask how much an owner can take out, ask what their work is worth. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on pay and benefits. [next] In the next video, somebody has drafted an S corporation's return, and the software has a list of messages about it. We'll clear them, one at a time. [date] See you there.

@@ -1,0 +1,33 @@
+{
+  "helen": {
+    "shape": "square",
+    "heads": [[0.42, 0.06]],
+    "bears": ["polar"],
+    "shows": "A grown polar bear in a green work apron over a gray shirt sits at a wooden workbench, holds a glass snow globe on a dark base up in one paw, and looks at it with a small brush in the other paw. Two more small snow globes stand on the bench. Nothing stands behind or above the bear's head. No words."
+  },
+  "snow-globe": {
+    "shape": "square",
+    "shows": "One big glass snow globe on a round charcoal base stands on a tile. Inside it, a small white cabin with a green roof and two green pine trees stand on white snow, and small white flakes float around them. No bears and no words."
+  },
+  "ivan": {
+    "shape": "square",
+    "heads": [[0.5, 0.06]],
+    "bears": ["brown"],
+    "shows": "A grown brown bear in a gray cardigan and a green bow tie sits at a small desk with a gray laptop, opens a white envelope, and pulls out one green banknote and a white slip with plain gray lines. Nothing stands behind or above its head. No words."
+  },
+  "empty-lot": {
+    "shape": "square",
+    "shows": "An empty square lot of short green grass on a tile, with a low gray wooden fence around three of its sides, two small bushes, and tire tracks in the grass where cars used to park. At the front stands a plain blank white sign on a wooden post. No buildings, no bears, and no words."
+  },
+  "josie": {
+    "shape": "square",
+    "heads": [[0.38, 0.06]],
+    "bears": ["panda"],
+    "shows": "A grown giant panda in a green winter coat and a gray scarf stands and holds one white stock certificate with a green border in one paw and a small glass snow globe on a dark base in the other, and smiles. Nothing stands behind or above its head. No words."
+  },
+  "print-shop": {
+    "shape": "square",
+    "bears": ["brown"],
+    "shows": "A large old printing machine in light gray and green stands on a tile, and wide white sheets with plain green squares come out of it into a tall stack. A grown brown bear in gray overalls stands beside it and holds one of the sheets up to look at it. No words and no letters on the sheets."
+  }
+}
