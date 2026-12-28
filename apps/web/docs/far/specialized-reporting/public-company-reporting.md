@@ -108,6 +108,29 @@ A 10-K is due 60 days after year-end for a large accelerated filer, 75 days for 
 
 The **Form 10-Q** is the quarterly report, filed for each of the **first three fiscal quarters**. The 10-K covers the fourth quarter, so there is no fourth-quarter 10-Q. The 10-Q keeps investors informed between annual reports. Its financial statements are **unaudited** but are **reviewed** by the independent auditor.
 
+```drawing
+# A year has three 10-Qs, and the 10-K covers the fourth quarter
+text: A timeline of a large accelerated filer's fiscal year and the months after it. The 10-Q for each of the first three quarters is due 40 days after the quarter ends. After the fourth quarter comes the 10-K for the whole year, due 60 days after year-end.
+slide: far/16.1/forms/3
+timeline 0..15 pad=0
+- span gray 0..3 Quarter 1
+- span gray 3..6 Quarter 2
+- span gray 6..9 Quarter 3
+- span green 9..12 Quarter 4
+- 4.3 10-Q ;; For quarter 1
+- 7.3 10-Q ;; For quarter 2
+- 10.3 10-Q ;; For quarter 3
+- 14 10-K ;; For the whole year
+[phone]
+timeline 0..15
+- year gray 0..12 The fiscal year
+- year green 12..15 The next year
+- 4.3 10-Q ;; For quarter 1
+- 7.3 10-Q ;; For quarter 2
+- 10.3 10-Q ;; For quarter 3
+- 14 10-K ;; For the whole year
+```
+
 FAR focuses on the first three items in **Part I** of the 10-Q:
 
 | Item | Title | What It Contains |
@@ -175,6 +198,22 @@ The condensed statements in Item 1 compare each period with the same period a ye
 A balance sheet at the end of the same quarter of the preceding year is added only when it is needed to understand the effect of seasonal swings on the company's financial condition.
 
 Polar Co.'s 10-Q for the quarter ended September 30, Year 2, therefore includes balance sheets at September 30, Year 2, and December 31, Year 1; income statements for the three and nine months ended September 30, Year 2 and Year 1; and statements of cash flows for the nine months ended September 30, Year 2 and Year 1. In the first-quarter 10-Q, the quarter and the year to date are the same period.
+
+```drawing
+# The periods in Polar's third-quarter 10-Q
+text: A timeline of Year 1 and Year 2. The income statements cover the third quarter and the nine months to September 30 of each year, and the cash flow statements cover the nine months. The balance sheets are at December 31, Year 1, and September 30, Year 2.
+slide: far/16.1/quarterly/3
+timeline 0..24 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- span row=1 gray 0..9 Nine months
+- span row=2 green 6..9 Quarter
+- span row=1 gray 12..21 Nine months
+- span row=2 green 18..21 Quarter
+- 11.95 December 31, Year 1 ;; Balance sheet
+- 21 September 30, Year 2 ;; Balance sheet
+small The income statements cover the quarters and the nine months, and the cash flow statements the nine months alone
+```
 
 <MultipleChoice id="MCQ-FAR-00823">
 
@@ -254,6 +293,20 @@ The **Form 8-K** reports **material events** that occur between periodic filings
 - Unregistered sales of equity securities
 
 Because the 8-K is event-driven, it does not contain a regular set of financial statements. The main exception is a significant business acquisition, which requires the acquired business's financial statements and pro forma financial information (these may be filed later by amendment).
+
+Berkshire Hathaway used the whole window in 2025. On Sunday, May 4, its board voted for a new chief executive, effective January 1, 2026. That is an event under Item 5.02, and Berkshire filed its [Form 8-K](https://www.sec.gov/Archives/edgar/data/1067983/000119312525115695/d28310d8k.htm) on Thursday, May 8. When an event falls on a weekend, the count starts on the next business day, so by our count that was the fourth day.
+
+```drawing
+# Berkshire's four business days
+text: A timeline of five days in May 2025. The board votes on Sunday, May 4, which is not a business day. Monday is day 1, Tuesday is day 2, Wednesday is day 3, and Thursday, May 8, is day 4, when the 8-K is filed.
+slide: far/16.1/hook/2
+timeline 0..4 pad=170
+- 0 Sunday ;; The board votes
+- 1 Monday ;; Day 1
+- 2 Tuesday ;; Day 2
+- 3 Wednesday ;; Day 3
+- 4 Thursday ;; __Day 4:__ // 8-K filed
+```
 
 <MultipleChoice id="MCQ-FAR-00826">
 
@@ -411,6 +464,24 @@ $$
 = 100{,}000 + 15{,}000 - 2{,}500 = 112{,}500
 $$
 
+```drawing
+# Each share counts for the months it was there
+text: Three bars over the months of a year. The first 100,000 shares are there for all 12 months and count as 100,000. The 20,000 issued on April 1 are there for 9 months and count as 15,000. The 10,000 bought back on October 1 are gone for 3 months, which takes off 2,500. The weighted average is 112,500.
+slide: far/16.2/bottom/3
+svg h=590 w=1680
+<path class="gr" d="M0 66H1080M0 54V78M270 54V78M810 54V78M1080 54V78" /><text class="ax" x="0" y="37">January 1</text><text class="ax" x="270" y="37">April 1</text><text class="ax" x="810" y="37">October 1</text><text class="ax" x="1300" y="37" text-anchor="middle">Months</text><text class="ax" x="1680" y="37" text-anchor="end">Counts as</text>
+<text x="0" y="130">100,000 at the start</text><bar x="0" y="150" width="1080" height="52" class="gray" /><text x="1300" y="192" text-anchor="middle">12 of 12</text><text x="1680" y="192" text-anchor="end">100,000</text>
+<text x="270" y="272">20,000 issued</text><bar x="270" y="292" width="810" height="52" class="green" /><text x="1300" y="334" text-anchor="middle">9 of 12</text><text x="1680" y="334" text-anchor="end">15,000</text>
+<text x="1080" y="414" text-anchor="end">10,000 bought back</text><bar x="810" y="434" width="270" height="52" class="hatch" /><text x="1300" y="476" text-anchor="middle">3 of 12</text><text x="1680" y="476" text-anchor="end">(2,500)</text>
+<path class="gr" d="M1200 516H1680" /><text x="1080" y="572" text-anchor="end" font-weight="500">Weighted average</text><text x="1680" y="572" text-anchor="end" font-weight="500">112,500</text>
+[phone]
+svg h=520 w=760
+<text x="0" y="34">100,000 for 12 months</text><text x="760" y="34" text-anchor="end">100,000</text><bar x="0" y="54" width="760" height="52" class="gray" />
+<text x="0" y="174">20,000 for 9 months</text><text x="760" y="174" text-anchor="end">15,000</text><bar x="190" y="194" width="570" height="52" class="green" />
+<text x="0" y="314">10,000 gone for 3 months</text><text x="760" y="314" text-anchor="end">(2,500)</text><bar x="570" y="334" width="190" height="52" class="hatch" />
+<path class="gr" d="M0 424H760" /><text x="0" y="482" font-weight="500">Weighted average</text><text x="760" y="482" text-anchor="end" font-weight="500">112,500</text>
+```
+
 If Bear Co. reported net income of \$450,000 and had \$50,000 of cumulative preferred dividends:
 
 $$
@@ -420,6 +491,8 @@ $$
 ### Stock Dividends and Stock Splits {/* #stock-dividends-and-stock-splits */}
 
 A stock dividend or split changes the number of shares without bringing in any resources, so it is treated as if it had occurred at the **beginning of the earliest period presented**. The shares are **retroactively adjusted** for all periods presented, and the new shares are **not** weighted by their issue date. The same treatment applies to a split or stock dividend that occurs **after year-end but before the statements are issued**. If Bear Co. declared a 2-for-1 stock split on July 1, the weighted average computation would use post-split share counts for the **entire year**, and prior-year EPS would be restated.
+
+NVIDIA split its stock ten for one in June 2024, after it had filed its [10-K for fiscal 2024](https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/R3.htm), which reported basic EPS of \$12.05. Its [10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R3.htm) shows \$1.21 for that same year. Net income for the year did not change, about \$29.8 billion in both. Only the shares were restated, from about 2.5 billion to about 24.7 billion.
 
 <MultipleChoice id="MCQ-FAR-00831">
 
@@ -450,6 +523,16 @@ The treasury shares were bought after the dividend, so they need no restatement.
 ## Diluted EPS {/* #diluted-eps */}
 
 Diluted EPS assumes that all **dilutive** potential common shares were converted or exercised. It shows the maximum potential dilution of earnings.
+
+```drawing
+# Who else could own common stock?
+text: Three pictures of potential common shares. Holders of options can buy shares at a set price. Holders of convertible bonds can trade them for shares. So can holders of convertible preferred stock.
+slide: far/16.3/who/2
+cards h=230
+- ![option-shares] Holders of options ;; Can buy shares // at a set price
+- ![bond-swap] Holders of // convertible bonds ;; Can trade them // for shares
+- ![shares] Holders of convertible // preferred stock ;; Can trade it // for shares
+```
 
 $$
 \text{Diluted EPS} = \frac{\text{Adjusted Income}}{\text{Adjusted Weighted Average Shares}}
@@ -547,6 +630,17 @@ $$
 
 The numerator does not change (options have no income effect), and the denominator increases by 6,000 shares. Options and warrants are dilutive **only when the exercise price is below the average market price** (in the money). If the exercise price is above the average market price, they are antidilutive and excluded.
 
+```drawing
+# The option holders' money buys back 4,000 of the 10,000 shares
+text: One bar of 10,000 shares that go out when the options are exercised. The $200,000 that comes in buys back 4,000 of them at $50 each. The other 6,000 are net new shares.
+slide: far/16.3/options/2
+stack max=10000 10,000 shares go out, and $200,000 comes in
+- gray 4000 4,000 ;; Bought back at $50
+- green 6000 6,000 ;; Net new shares
+```
+
+Palantir's employees hold stock options and restricted stock units. In 2025, Palantir's basic EPS was \$0.69 and its diluted EPS was \$0.63, on the same net income. The treasury stock method added about 196 million shares to the roughly 2.4 billion in the basic denominator ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/R20.htm)).
+
 <MultipleChoice id="MCQ-FAR-00835">
 
 Cub Entertainment had the following outstanding throughout Year 1:
@@ -596,6 +690,8 @@ $$
 
 The test always uses **income from continuing operations** (after preferred dividends) as the benchmark, called the control number, even when the entity also reports discontinued operations. So if an entity reports a **loss from continuing operations**, every potential common share is antidilutive and diluted EPS equals basic EPS on every line, even if a gain on discontinued operations makes net income positive.
 
+Snap, the company behind Snapchat, had a net loss of about \$460 million in 2025, and its loss per share was \$0.27, basic and diluted alike. It had more than [200 million potential shares](https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/R53.htm), mostly employees' stock units, and it left all of them out. With more shares, the loss per share would have been smaller.
+
 Sloth Security has income available to common shareholders of \$400,000 and 100,000 weighted average shares, so basic EPS is \$4.00. It has three potentially dilutive securities:
 
 | Security | Numerator Effect | Denominator Effect | Incremental EPS |
@@ -612,6 +708,25 @@ Rank by incremental EPS: options (\$0.00), bonds (\$3.00), preferred (\$5.33).
 
 **Diluted EPS = \$3.74**. The convertible preferred is excluded.
 
+```drawing
+# Stop at the lowest EPS
+text: A line chart of Sloth's EPS at each step. Basic EPS is $4.00. With the options it is $3.81, and with the bonds $3.74. With the preferred stock it would go back up to $3.92, so diluted EPS stops at $3.74.
+slide: far/16.3/order/2
+svg h=500 w=1680
+<path d="M170 70L617 260L1063 330" style="fill:none;stroke:var(--text);stroke-width:6;stroke-linecap:round;stroke-linejoin:round" /><path d="M1063 330L1510 150" style="fill:none;stroke:var(--quiet);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:4 16" />
+<circle cx="170" cy="70" r="13" style="fill:var(--text)" /><text x="170" y="38" text-anchor="middle" font-weight="500">$4.00</text><text class="ax" x="170" y="484" text-anchor="middle">Basic</text>
+<circle cx="617" cy="260" r="13" style="fill:var(--text)" /><text x="665" y="228" text-anchor="middle" font-weight="500">$3.81</text><text class="ax" x="617" y="484" text-anchor="middle">Add the options</text>
+<circle cx="1063" cy="330" r="13" style="fill:var(--green)" /><text x="1063" y="392" text-anchor="middle" font-weight="500">$3.74: diluted EPS</text><text class="ax" x="1063" y="484" text-anchor="middle">Add the bonds</text>
+<circle cx="1510" cy="150" r="13" style="fill:var(--quiet)" /><text x="1510" y="118" text-anchor="middle" font-weight="500">$3.92: left out</text><text class="ax" x="1510" y="484" text-anchor="middle">Add the preferred</text>
+[phone]
+svg h=470 w=760
+<path d="M70 70L275 231L470 291" style="fill:none;stroke:var(--text);stroke-width:6;stroke-linecap:round;stroke-linejoin:round" /><path d="M470 291L680 138" style="fill:none;stroke:var(--quiet);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:4 16" />
+<circle cx="70" cy="70" r="13" style="fill:var(--text)" /><text x="70" y="38" text-anchor="middle" font-weight="500">$4.00</text><text class="ax" x="70" y="454" text-anchor="middle">Basic</text>
+<circle cx="275" cy="231" r="13" style="fill:var(--text)" /><text x="330" y="199" text-anchor="middle" font-weight="500">$3.81</text><text class="ax" x="275" y="454" text-anchor="middle">Options</text>
+<circle cx="470" cy="291" r="13" style="fill:var(--green)" /><text x="470" y="353" text-anchor="middle" font-weight="500">$3.74</text><text class="ax" x="470" y="454" text-anchor="middle">Bonds</text>
+<circle cx="680" cy="138" r="13" style="fill:var(--quiet)" /><text x="680" y="106" text-anchor="middle" font-weight="500">$3.92</text><text class="ax" x="680" y="454" text-anchor="middle">Preferred</text>
+```
+
 ### Securities Converted or Exercised During the Year {/* #securities-converted-or-exercised-during-the-year */}
 
 When a convertible security is actually converted, or an option actually exercised, during the year, the new shares are part of basic EPS from the date they are issued. Diluted EPS still treats the security as if conversion or exercise had happened at the start of the year (or at issuance, if later), so it covers the part of the year before the actual event:
@@ -622,6 +737,22 @@ When a convertible security is actually converted, or an option actually exercis
 As always, a security is included only if it is dilutive.
 
 On October 1, Year 2, holders converted all of Grizzly Inc.'s \$1,000,000 of 6% bonds, issued at face, into 40,000 shares. Grizzly's tax rate is 25%. Basic EPS weights the new shares for three months, 10,000 weighted shares, and Grizzly's net income already reflects nine months of interest expense, \$45,000. Diluted EPS adds 40,000 × 9/12 = 30,000 shares and \$45,000 × (1 - 0.25) = \$33,750 to the numerator, so the conversion shares count as 40,000 for the full year.
+
+```drawing
+# The conversion shares count for the full year, in two parts
+text: Two bars over the months of Year 2 for the 40,000 conversion shares. From October 1, for 3 months, they are real shares, and basic EPS counts 10,000. For the 9 months before that, they are still bonds, and diluted EPS adds 30,000. Together that is 40,000.
+slide: far/16.3/year/2
+svg h=450 w=1680
+<path class="gr" d="M0 66H1080M0 54V78M810 54V78M1080 54V78" /><text class="ax" x="0" y="37">January 1</text><text class="ax" x="810" y="37">October 1</text><text class="ax" x="1300" y="37" text-anchor="middle">Months</text><text class="ax" x="1680" y="37" text-anchor="end">Counts as</text>
+<text x="0" y="130">Still bonds: diluted EPS adds them</text><bar x="0" y="150" width="810" height="52" class="green" /><text x="1300" y="192" text-anchor="middle">9 of 12</text><text x="1680" y="192" text-anchor="end">30,000</text>
+<text x="1080" y="272" text-anchor="end">Real shares: in basic EPS already</text><bar x="810" y="292" width="270" height="52" class="gray" /><text x="1300" y="334" text-anchor="middle">3 of 12</text><text x="1680" y="334" text-anchor="end">10,000</text>
+<path class="gr" d="M1200 374H1680" /><text x="1080" y="430" text-anchor="end" font-weight="500">In diluted EPS</text><text x="1680" y="430" text-anchor="end" font-weight="500">40,000</text>
+[phone]
+svg h=470 w=760
+<text x="0" y="34">Bonds for 9 months</text><text x="760" y="34" text-anchor="end">30,000</text><text class="ax" x="0" y="84">Diluted EPS adds them</text><bar x="0" y="104" width="570" height="52" class="green" />
+<text x="0" y="224">Real shares for 3 months</text><text x="760" y="224" text-anchor="end">10,000</text><text class="ax" x="0" y="274">In basic EPS already</text><bar x="570" y="294" width="190" height="52" class="gray" />
+<path class="gr" d="M0 384H760" /><text x="0" y="442" font-weight="500">In diluted EPS</text><text x="760" y="442" text-anchor="end" font-weight="500">40,000</text>
+```
 
 <MultipleChoice id="MCQ-FAR-00836">
 

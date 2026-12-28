@@ -39,6 +39,18 @@ Bear Co. has \$1.60 of current assets for every \$1.00 of current liabilities.
 
 A transaction that changes current assets and current liabilities by the same amount leaves **working capital** (current assets minus current liabilities) unchanged, but it does move the ratio. Paying a current liability with cash raises a current ratio that is above 1.0 and lowers one that is below 1.0; borrowing short-term cash does the reverse. If Bear Co. pays \$60,000 of its accounts payable, its current ratio rises to \$420,000 ÷ \$240,000 = 1.75, while its working capital stays at \$180,000.
 
+```drawing
+# The same $60,000 is a bigger part of the smaller bar
+text: Two bars for Bear Co. Paying $60,000 takes current assets from $480,000 to $420,000 and current liabilities from $300,000 to $240,000. Liabilities shrink by a larger share, so the current ratio goes from 1.60 to 1.75.
+slide: far/16.6/push/2
+stack max=480 Current assets: $480,000
+- green 420 $420,000 ;; After the payment
+- (hatch) 60 $60,000 ;; Paid
+stack max=480 Current liabilities: $300,000
+- gray 240 $240,000 ;; After the payment
+- (hatch) 60 $60,000 ;; Paid
+```
+
 <MultipleChoice id="MCQ-FAR-00846">
 
 Panda Industries has current assets of \$750,000 and current liabilities of \$500,000. It then pays \$100,000 of accounts payable in cash. What is the effect of the payment on Panda's current ratio and its working capital, respectively?
@@ -167,6 +179,16 @@ $$
 
 Polar Co. could pay 35% of its current liabilities from cash and securities on hand, compared with 75% once receivables are counted. The gap shows how much Polar's liquidity depends on collecting from its customers.
 
+```drawing
+# More than half of Polar's quick assets are still owed by customers
+text: A bar of Polar's $200,000 of current liabilities. Cash and securities of $70,000 cover 35% of it, which is the cash ratio. Receivables of $80,000 bring the cover to 75%, which is the quick ratio. The other $50,000 is not covered.
+slide: far/16.6/liquid/4
+stack max=200 Current liabilities: $200,000
+- green 70 $70,000 ;; Cash and securities: // a cash ratio of 0.35
+- gray 80 $80,000 ;; With net receivables: // a quick ratio of 0.75
+- (hatch) 50 $50,000 ;; Not covered
+```
+
 <MultipleChoice id="MCQ-FAR-00849">
 
 Bear Co. reported the following at December 31, Year 2:
@@ -283,6 +305,17 @@ $$
 
 Dividing by the rounded 4.06 gives 89.9 days, a rounding difference only.
 
+What counts as a good number depends on what a company sells. Costco sells the goods on its shelves in about 26 days, while Signet Jewelers, which owns Kay, Zales, and Jared, takes about 172 days. We worked out both from the companies' Forms 10-K for fiscal 2026 ([Costco](https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/R3.htm), [Signet](https://www.sec.gov/Archives/edgar/data/832988/000083298826000055/R3.htm)). Food cannot wait, and diamonds can:
+
+```drawing
+# A good number of days depends on the business
+text: Two pictures. Costco, with its shelves of food, holds its goods for about 26 days. Signet, with its cases of jewelry, holds its goods for about 172 days.
+slide: far/16.6/hook/3
+cards h=290
+- ![grocery-aisle] Costco ;; About 26 days in inventory
+- ![jeweler] Signet Jewelers ;; About 172 days in inventory
+```
+
 ### Days Payables Outstanding (DPO) {/* #days-payables-outstanding-dpo */}
 
 Average number of days a company takes to pay its suppliers.
@@ -314,6 +347,22 @@ A shorter cycle is better because the company turns its investment in inventory 
 $$
 90.0 + 30.0 - 47.5 = 72.5 \text{ days}
 $$
+
+```drawing
+# Kodiak's cash is gone for 72.5 days
+text: A timeline. Kodiak buys goods on day 0, pays its supplier on day 47.5, sells the goods on day 90, and collects from the customer on day 120. Its cash is gone from day 47.5 to day 120, which is 72.5 days.
+slide: far/16.6/cycle/2
+timeline 0..120 pad=150
+- 0 Day 0 ;; Buys the goods
+- 47.5 Day 47.5 ;; Pays the supplier
+- 90 Day 90 ;; Sells the goods
+- 120 Day 120 ;; Collects
+- span gray row=2 0..90 In inventory, 90 days
+- span gray row=2 90..120 Unpaid, 30 days
+- span green row=1 47.5..120 Cash is gone, 72.5 days
+```
+
+The cycle can even be negative. Amazon's came out at about minus 56 days for 2025: about 37.1 days in inventory plus 31.4 days to collect, less 124.8 days to pay. We worked these out from its [Form 10-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm), and the 124.8 is too high, since the payables include more than goods. The sign is the point. In Amazon's words, "We seek to turn inventory quickly and collect from consumers before our payments to vendors and sellers become due."
 
 <MultipleChoice id="MCQ-FAR-00851">
 
@@ -548,6 +597,19 @@ $$
 
 An equity multiplier of 2.50 means the company holds \$2.50 of assets for every \$1.00 of equity. Debt finances the other \$1.50. Because total assets equal total liabilities plus total equity, the equity multiplier is 1 plus the debt-to-equity ratio whenever both are computed from the same balances, whether averages or year-end amounts: 1 + 1.50 = 2.50 for Cub Entertainment.
 
+```drawing
+# Three ratios describe the same split of Cub's assets
+text: A bar of Cub Entertainment's $1,000,000 of assets, with $600,000 financed by liabilities and $400,000 by equity. Debt-to-assets is 0.60, debt-to-equity is 1.50, and the equity multiplier is 2.50.
+slide: far/16.7/owe/3
+stack max=1000 Total assets: $1,000,000
+- gray 600 $600,000 ;; Liabilities
+- green 400 $400,000 ;; Equity
+table The ratios | Cub
+- Debt-to-assets ;; $600,000 ÷ $1,000,000 | 0.60
+- Debt-to-equity ;; $600,000 ÷ $400,000 | 1.50
+- Equity multiplier ;; $1,000,000 ÷ $400,000 | 2.50
+```
+
 ### Times Interest Earned (TIE) Ratio {/* #times-interest-earned-tie-ratio */}
 
 Measures the ability to cover interest payments from operating profit, measured as earnings before interest and taxes (EBIT).
@@ -652,6 +714,18 @@ $$
 $$
 \frac{\$120{,}000}{\$1{,}200{,}000} = 10\%
 $$
+
+The two margins stop at different places on the way down the income statement:
+
+```drawing
+# Where each dollar of Bear's sales goes
+text: A bar of one dollar of Bear Co.'s sales. The goods cost 60 cents, other expenses take 30 cents, and 10 cents is net income. The gross margin is the last two parts, 40%, and the net margin is the last part, 10%.
+slide: far/16.7/margin/4
+stack max=100 One dollar of sales: gross margin 40%, net margin 10%
+- gray 60 60 cents ;; Cost of goods sold
+- dark 30 30 cents ;; Other expenses
+- green 10 10 cents ;; Net income
+```
 
 ### Return on Assets (ROA) {/* #return-on-assets-roa */}
 
@@ -780,6 +854,22 @@ The three levers are profitability (margin), asset efficiency (turnover), and le
 | **ROE** | 10.0% × 1.50 × 2.00 | **30.0%** |
 
 The result matches the direct ROE calculation above (\$90,000 ÷ \$300,000 = 30%). Now suppose Polar borrowed to buy back some of its shares. Ignoring the added interest, its margin and turnover would not change, but lower equity would raise the equity multiplier and therefore ROE. DuPont analysis shows that the higher ROE came from leverage, not from better operations.
+
+Say that the purchase adds \$100,000 to average debt and takes \$100,000 from average equity, still ignoring the added interest. The multiplier becomes \$600,000 ÷ \$200,000 = 3.00, and ROE becomes 10.0% × 1.50 × 3.00 = 45.0%:
+
+```drawing
+# Polar earns the same $90,000 on less equity
+text: Two bars of Polar's $600,000 of average assets. Before the purchase, debt finances $300,000 and equity $300,000, and return on equity is 30%. After it, debt finances $400,000 and equity $200,000, and return on equity is 45%, ignoring the interest on the new debt.
+slide: far/16.7/dupont/4
+stack max=600 Before the purchase: return on equity is 30%
+- gray 300 $300,000 ;; Liabilities
+- green 300 $300,000 ;; Equity
+stack max=600 After the purchase: return on equity is __45%__
+- gray 400 $400,000 ;; Liabilities
+- green 200 $200,000 ;; Equity
+```
+
+Apple shows how far a thin slice of equity can carry the ratio. In fiscal 2026, its ROE was about 142%. Its margin was 27.6% and its asset turnover about 1.25, but it had about \$4.11 of assets for each dollar of equity. (These are our calculations, with average balances, from its [Form 10-K](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R3.htm).)
 
 <MultipleChoice id="MCQ-FAR-00861">
 
@@ -975,6 +1065,18 @@ $$
 
 This agrees with the other two ratios: a 30% payout ratio divided by a P/E of 15.0 is 2.0%.
 
+```drawing
+# Payout compares the dividend with earnings, and yield with the price
+text: A bar of Grizzly's $4.00 of earnings per share, split into $1.20 of dividends and $2.80 that it kept. The payout ratio is $1.20 divided by $4.00, or 30%. The dividend yield is $1.20 divided by the price of $60, or 2.0%.
+slide: far/16.7/market/2
+stack max=4 Earnings per share: $4.00
+- green 1.2 $1.20 ;; Dividends
+- (hatch) 2.8 $2.80 ;; Kept in the business
+list plain
+- Payout: $1.20 ÷ $4.00 = 30% of the earnings
+- Yield: $1.20 ÷ $60 = 2.0% of the price
+```
+
 <MultipleChoice id="MCQ-FAR-00866">
 
 Panda Industries reported net income of \$900,000 for Year 2. It had 300,000 shares of common stock outstanding all year and no preferred stock, and it paid common dividends of \$0.80 per share. Panda's stock traded as low as \$32 during Year 2 and closed the year at \$40. What was Panda's dividend yield for Year 2, based on the year-end price?
@@ -999,6 +1101,19 @@ Under ASC 842, a lessee records a right-of-use asset and a lease liability for e
 The classification still matters for the income statement, and so for EBITDA. A **finance lease** produces amortization of the right-of-use asset and interest on the liability, and EBITDA adds both back, so a finance lease does not reduce EBITDA. An **operating lease** produces a single straight-line lease cost reported among operating expenses, so the whole cost reduces EBITDA. The same lease therefore gives a higher EBITDA if it is classified as a finance lease, even though the cash paid is identical.
 
 **Example (Panda Industries):** Panda has total assets of \$1,000,000 and total liabilities of \$600,000, a debt-to-assets ratio of 0.60. It leases offices for five years at \$50,000 a year, and the right-of-use asset and lease liability are each \$200,000. After the lease, the ratio is \$800,000 ÷ \$1,200,000 = 0.67. If the lease is an operating lease, its \$50,000 annual lease cost reduces Panda's EBITDA by \$50,000; if it is a finance lease, its amortization of \$40,000 a year and its interest leave EBITDA unchanged.
+
+```drawing
+# The lease adds assets and debt, but no equity
+text: Two bars of Panda's total assets. Before the lease, liabilities finance $600,000 of $1,000,000, a debt-to-assets ratio of 0.60. After it, liabilities and the lease finance $800,000 of $1,200,000, a ratio of 0.67. Equity stays at $400,000.
+slide: far/16.7/leases/2
+stack max=1200 Before: debt-to-assets of 0.60
+- green 400 $400,000 ;; Equity
+- gray 600 $600,000 ;; Liabilities
+stack max=1200 After: debt-to-assets of 0.67
+- green 400 $400,000 ;; Equity
+- gray 600 $600,000 ;; Liabilities
+- dark 200 $200,000 ;; Lease liability
+```
 
 <MultipleChoice id="MCQ-FAR-00867">
 
@@ -1187,6 +1302,25 @@ Panda Industries compared its quarterly budget with actual results:
 
 COGS came in \$20,000 below plan, a favorable variance. The \$25,000 revenue shortfall and the \$10,000 operating expense overrun more than offset it, producing a \$15,000 unfavorable variance in operating income.
 
+```drawing
+# From Panda's budget to its actual income
+text: A running total of Panda's operating income. The budget is $80,000. Sales take away $25,000, cost of goods sold gives back $20,000, and operating expenses take away $10,000. The actual result is $65,000.
+slide: far/16.8/bridge
+bridge h=440 $ min=40000 max=90000
+- (start) Budget | 80000
+- Sales | -25000
+- Cost of // goods sold | +20000
+- Operating // expenses | -10000
+- (total) Actual | 65000
+[phone]
+svg h=640 w=760
+<text x="0" y="36">Budget</text><text x="760" y="36" text-anchor="end" font-weight="500">$80,000</text><bar x="0" y="56" width="760" height="50" class="gray" />
+<text x="0" y="166">Sales</text><text x="760" y="166" text-anchor="end" font-weight="500">-$25,000</text><bar x="522.5" y="186" width="237.5" height="50" class="gray" />
+<text x="0" y="296">Cost of goods sold</text><text x="760" y="296" text-anchor="end" font-weight="500">+$20,000</text><bar x="522.5" y="316" width="190" height="50" class="green" />
+<text x="0" y="426">Operating expenses</text><text x="760" y="426" text-anchor="end" font-weight="500">-$10,000</text><bar x="617.5" y="446" width="95" height="50" class="gray" />
+<text x="0" y="556">Actual</text><text x="760" y="556" text-anchor="end" font-weight="500">$65,000</text><bar x="0" y="576" width="617.5" height="50" class="gray" />
+```
+
 <MultipleChoice id="MCQ-FAR-00870">
 
 Bear Co. prepared the following budget for Year 2 and reported the following actual results:
@@ -1215,6 +1349,8 @@ Budgeted operating income is \$800,000 - \$480,000 - \$200,000 = \$120,000, and 
 ### Reading Variances with Care {/* #reading-variances-with-care */}
 
 "Favorable" describes the effect on income, not whether the result is good. Panda's favorable COGS variance may simply reflect lower sales volume rather than better cost control, and advertising spending well below plan is a favorable cost variance that could signal underinvestment. Variances are also only as good as the budget behind them: an unrealistic budget produces misleading variances, a single period does not reveal trends, and netting favorable against unfavorable variances can hide problems. A variance tells you where to look; it does not explain why results differed from plan.
+
+Netflix gives a good example of where to look. For the third quarter of 2025, it [forecast](https://ir.netflix.net/files/doc_financials/2025/q2/FINAL-Q2-25-Shareholder-Letter.pdf) operating income of \$3.63 billion, and the [actual amount](https://ir.netflix.net/files/doc_financials/2025/q3/FINAL-Q3-25-Shareholder-Letter.pdf) was \$3.25 billion, an unfavorable variance of about \$0.38 billion. One item explains it: an expense of about \$0.62 billion in a dispute over taxes in Brazil (not income taxes), which was not in the forecast. We worked out that everything else, taken together, was about \$0.24 billion better than planned.
 
 <MultipleChoice id="MCQ-FAR-00871">
 

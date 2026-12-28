@@ -28,6 +28,8 @@ Unmodified titles such as "balance sheet," "income statement," and "statement of
 | Income tax basis | Statement of assets, liabilities, and equity (income tax basis) | Statement of revenues and expenses (income tax basis) |
 | Regulatory basis (for example, an insurance company) | Statement of admitted assets, liabilities, and surplus (statutory basis) | Statement of income (statutory basis) |
 
+Sabine Royalty Trust, which trades on the New York Stock Exchange, shows what such titles look like. It collects oil and gas royalties, passes the money on to its investors, and reports on a modified cash basis. Its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/710752/000119312526081251/sbr_10-k_2025-12-31.htm) has "Statements of Assets, Liabilities and Trust Corpus" and "Statements of Distributable Income," and no statement of cash flows. The SEC lets royalty trusts report this way, which is a rare exception for a public company.
+
 <MultipleChoice id="MCQ-FAR-00800">
 
 Kodiak Partners prepares its annual financial statements on the modified cash basis for its partners and its bank. Which of the following must the financial statements include?
@@ -60,6 +62,31 @@ The **modified cash basis** fixes the worst of those distortions. It starts with
 - **Recognizing significant prepaids and deferred revenue**
 
 Entities do not all choose the same modifications. The framework is more flexible than GAAP, but each entity must apply its choices consistently and describe them in the notes.
+
+Capitalizing the \$50,000 truck, for example, and depreciating it straight-line over five years would spread its cost over the years of use:
+
+```drawing
+# The modified cash basis spreads the cost of the truck
+text: Two bars of $50,000. On the cash basis, the whole cost of the truck is an expense of Year 1. On the modified cash basis, it is an expense of $10,000 in each of Years 1 to 5.
+slide: far/16.5/modified
+stack max=50 The expense on the cash basis
+- gray 50 $50,000 ;; Year 1
+stack max=50 The expense on the modified cash basis
+- green 10 $10,000 ;; Year 1
+- green 10 $10,000 ;; Year 2
+- green 10 $10,000 ;; Year 3
+- green 10 $10,000 ;; Year 4
+- green 10 $10,000 ;; Year 5
+[phone]
+stack max=50 On the cash basis: $50,000 in Year 1
+- gray 50
+stack max=50 On the modified cash basis: $10,000 a year for five years
+- green 10
+- green 10
+- green 10
+- green 10
+- green 10
+```
 
 <MultipleChoice id="MCQ-FAR-00801">
 
@@ -172,6 +199,20 @@ $$
 \text{Accrual Salaries and Rent} = \$150{,}000 + \$6{,}000 - \$4{,}000 + \$3{,}000 - \$2{,}000 = \$153{,}000
 $$
 
+The first formula is easier to see as two bars, with this year's collections for this year's work in green:
+
+```drawing
+# Of the $240,000 collected, $220,000 is for this year's work
+text: Two bars. Kodiak collected $240,000: $15,000 for last year's work, $220,000 for this year's, and $5,000 for next year's. Its revenue is $253,000: the $220,000, $25,000 that clients still owe for this year's work, and $8,000 that they paid in advance last year.
+slide: far/16.4/receivable/2
+stack max=253000 Cash collected: $240,000
+- green 220000 $220,000 ;; For this year's work
+- (hatch) 20000 $20,000 ;; $15,000 for last year, // $5,000 for next year
+stack max=253000 Revenue: $253,000
+- green 220000 $220,000 ;; Collected this year
+- dark 33000 $33,000 ;; $25,000 still owed, // $8,000 paid last year
+```
+
 On the accrual basis, Kodiak would also accrue interest on the note. If the note carries 6% interest, six months of interest (\$50,000 × 6% × 6/12 = \$1,500) would be added to expenses, with a matching interest payable.
 
 <MultipleChoice id="MCQ-FAR-00803">
@@ -236,6 +277,24 @@ $$
 $$
 
 Panda Industries paid suppliers \$100,000 during a year in which its accounts payable to suppliers rose from \$10,000 to \$14,000 and its inventory fell from \$30,000 to \$25,000. Its purchases were \$100,000 + \$14,000 - \$10,000 = \$104,000, and its cost of goods sold was \$30,000 + \$104,000 - \$25,000 = \$109,000. Both changes push cost of goods sold above the cash paid: Panda bought goods it has not yet paid for, and it sold goods it had bought in an earlier year.
+
+```drawing
+# Panda's two steps, in two accounts
+text: Two T accounts. Accounts payable begins at $10,000, goes down by the $100,000 of cash paid, and ends at $14,000, so purchases were $104,000. Inventory begins at $30,000, goes up by the $104,000 of purchases, and ends at $25,000, so $109,000 was sold.
+slide: far/16.4/goods/2
+[left 50]
+tacct 1. Accounts payable
+- right Beginning | 10,000
+- left Cash | 100,000
+- right __Purchases__ | 104,000
+- right (total) Ending | 14,000
+[right]
+tacct 2. Inventory
+- left Beginning | 30,000
+- left Purchases | 104,000
+- right __Sold__ | 109,000
+- left (total) Ending | 25,000
+```
 
 <MultipleChoice id="MCQ-FAR-00805">
 
@@ -310,7 +369,42 @@ Inventory and payables to suppliers belong in the table only when the starting f
 
 Kodiak Partners shows how it works. Its modified cash basis statement reported an excess of revenues over expenses of \$84,000, after depreciation. Receivables rose \$10,000 (add), unearned fees fell \$3,000 (add), salaries payable rose \$2,000 (subtract), prepaid rent fell \$1,000 (subtract), and, if the note carries 6%, \$1,500 of interest payable accrued (subtract): \$84,000 + \$10,000 + \$3,000 - \$2,000 - \$1,000 - \$1,500 = \$92,500. That matches the line-by-line route: \$253,000 of revenue less \$153,000 of salaries and rent, \$6,000 of depreciation, and \$1,500 of interest.
 
+```drawing
+# From the modified cash basis to accrual, one change at a time
+text: A running total of Kodiak's income. It starts at $84,000 on the modified cash basis. Add $10,000 for receivables and $3,000 for unearned fees. Subtract $2,000 for salaries payable, $1,000 for prepaid rent, and $1,500 for interest. Accrual income is $92,500.
+slide: far/16.4/shortcut/3
+bridge h=430 $ min=70000 max=100000
+- (start) Modified // cash basis | 84000
+- Clients // owe more | +10000
+- Unearned // fees fell | +3000
+- Salaries // owed rose | -2000
+- Prepaid // rent fell | -1000
+- Interest // accrued | -1500
+- (total) Accrual // basis | 92500
+[phone]
+table Kodiak's income | Amount
+- Modified cash basis | $84,000
+- Receivables rose | 10,000
+- Unearned fees fell | 3,000
+- Salaries payable rose | (2,000)
+- Prepaid rent fell | (1,000)
+- Interest accrued | (1,500)
+- (total) Accrual basis | $92,500
+```
+
+The U.S. government publishes a walk like this one too. For fiscal 2025, it reported a budget deficit of \$1.78 trillion, which is mostly a cash number, and a net operating cost of \$2.09 trillion, which is on the accrual basis, under federal accounting standards. The [Treasury's reconciliation](https://fiscal.treasury.gov/accounting/us-financial-report/reconciliations-net-operating-cost-and-budget-deficit) goes from one to the other, item by item. The largest item is mostly benefits for federal employees and veterans that were promised but not paid yet.
+
 Equity converts with ending balances, not changes, because accrual equity carries every past adjustment forward. Add the year-end receivables and prepaids to modified cash basis equity, and subtract the year-end accrued liabilities and unearned revenue. Kodiak's accrual-basis partners' capital is \$104,000 + \$25,000 + \$2,000 - \$5,000 - \$6,000 - \$1,500 = \$118,500. As a check, its beginning accrual capital was \$20,000 + \$15,000 + \$3,000 - \$8,000 - \$4,000 = \$26,000, and \$26,000 + \$92,500 = \$118,500.
+
+```drawing
+# Net income is about the year, and equity is about its last day
+text: A timeline of one year, from January 1 to December 31. To convert net income, use the changes in the balances over the year. To convert equity, use the balances on December 31.
+slide: far/16.4/equity
+timeline 0..12 pad=140
+- span green 0..12 Net income: the changes in the balances
+- 0 January 1
+- 12 December 31 ;; Equity: the // ending balances
+```
 
 <MultipleChoice id="MCQ-FAR-00807">
 
@@ -441,6 +535,22 @@ Two more differences come from the tax rules on timing, and they run in opposite
 **Estimated losses**, such as a probable loss on a lawsuit, work the other way. GAAP accrues a loss contingency when it is probable and can be reasonably estimated. Tax law allows the deduction only when the liability is fixed and, for a lawsuit, when it is paid. Income tax basis statements therefore report the loss in the year the settlement or judgment is paid, at the amount paid.
 
 Suppose Polar Co., which files on the accrual method, collects \$36,000 in December, Year 2, from a tenant for rent covering January through June, Year 3, and at year-end GAAP would accrue a \$50,000 probable loss on a lawsuit that Polar settles and pays for that amount in Year 3. Starting from GAAP pretax income of \$400,000, Polar's income tax basis amount for Year 2 is \$400,000 + \$36,000 + \$50,000 = \$486,000. In Year 3 the differences reverse: income tax basis income will be \$86,000 lower than GAAP income, because GAAP earns the rent and the tax basis deducts the settlement.
+
+```drawing
+# Both differences raise Polar's Year 2 income on the tax basis
+text: A running total. Polar's GAAP pretax income for Year 2 is $400,000. The advance rent, counted early, adds $36,000. The lawsuit, counted late, adds $50,000. On the income tax basis, Year 2 is $486,000.
+slide: far/16.5/timing/3
+bridge h=430 $ min=300000 max=500000
+- (start) GAAP pretax // income | 400000
+- Rent, counted // early | +36000
+- Lawsuit, // counted late | +50000
+- (total) Income // tax basis | 486000
+[phone]
+stack max=486000 Income tax basis, Year 2: $486,000
+- gray 400000 $400,000 ;; GAAP pretax income
+- green 36000 $36,000 ;; Rent, counted early
+- dark 50000 $50,000 ;; Lawsuit, counted late
+```
 
 <MultipleChoice id="MCQ-FAR-00811">
 
