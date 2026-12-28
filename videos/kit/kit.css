@@ -17,7 +17,7 @@
 
 :root {
   --text: #1c1e21; --quiet: #606770; --line: #dadde1; --ahead: #cdd2d7; --road: #aeb5bd; --track: #ebedf0; --building: #e6e9ec;
---green: #00ab4f; --green-text: #007f38; --on-tint: #066334; --tint: #d3ffd9; --marker: #d3ffd9;
+--green: #00ab4f; --green-text: #007f38; --on-tint: #066334; --tint: #d3ffd9; --marker: #ccfdd3;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: #ffffff; }
@@ -70,7 +70,7 @@ mark > span { position: relative; }
 .strip i { left: 39px; right: -41px; background: linear-gradient(var(--text), var(--text)) center / 100% 4px no-repeat, #fff; transform-origin: left center; } /* covers the dots as it grows, and joins the two circles */
 .strip em { position: absolute; left: 0; top: 0; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-size: 22px; font-style: normal; font-weight: 600; letter-spacing: 0; line-height: 1; background: var(--track); color: #a7adb5; }
 .strip em.on { background: var(--text); color: #fff; }
-.strip b { display: block; margin-top: 20px; color: var(--quiet); }
+.strip b { display: block; margin-top: 12px; color: var(--quiet); }
 .strip span { display: block; color: var(--quiet); }
 .footer { position: absolute; left: 120px; right: 120px; top: 990px; height: 48px; display: flex; align-items: center; justify-content: space-between; font-size: 28px; color: var(--quiet); }
 .footer img { height: 48px; } #root > .footer { z-index: 1; } /* over the title card */
@@ -118,7 +118,7 @@ mark > span { position: relative; }
 .rows .n { color: var(--quiet); } .rows .sub { display: block; }
 /* The pen: a circle around words or a line under them (see pen.mjs), behind the words it marks */
 .penned { position: relative; display: inline-block; white-space: nowrap; isolation: isolate; } .ink { fill: none; stroke: var(--green); stroke-linecap: round; } svg.ink { position: absolute; left: 0; top: 0; z-index: -1; width: 1px; height: 1px; overflow: visible; }
-.ink.highlight { fill: var(--marker); stroke: none; } .ink.yellow { fill: #fffa94; } .ink.black { stroke: var(--text); }
+.ink.highlight { fill: var(--marker); stroke: none; } .ink.yellow { fill: #fffb7c; } .ink.black { stroke: var(--text); }
 /* The words that the voice is on (see kit.js): a light passes through them */
 .say { --at: -400px; --mix: 0%; --here: calc(var(--at) - var(--from)); --light: var(--green-text); background: linear-gradient(90deg, currentColor calc(var(--here) - 170px), var(--light) var(--here), currentColor calc(var(--here) + 170px)); -webkit-background-clip: text; background-clip: text; }
 .say.green { --light: #00c45a; }
