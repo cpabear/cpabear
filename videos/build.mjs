@@ -129,14 +129,16 @@ const webpShape = (bytes) => {
 /** A company's logo, by its name in logos/, copied beside the page: its file, and how wide it is for its height. */
 const logoOf = (name) => {
   const file = ["svg", "webp"].map((ending) => `${name}.${ending}`).find((f) => existsSync(join(HERE, "logos", f)));
-  if (!file) return fail(`${scene?.id ?? "the script"}: there is no logo "${name}" in videos/logos`), { src: "", shape: 1 };
+  if (!file) return fail(`${scene?.id ?? "the script"}: there is no logo "${name}" in videos/logos`), { src: "", shape: 1, less: 1 };
   mkdirSync(join(out, "logos"), { recursive: true });
   copyFileSync(join(HERE, "logos", file), join(out, "logos", file));
   const bytes = readFileSync(join(HERE, "logos", file)), [, wide, tall] = /viewBox="\S+ \S+ (\S+) (\S+)"/.exec(bytes.toString("latin1")) ?? [];
-  return { src: `logos/${file}`, shape: file.endsWith(".svg") ? wide / tall : webpShape(bytes) };
+  return { src: `logos/${file}`, shape: file.endsWith(".svg") ? wide / tall : webpShape(bytes), less: HEAVY[name] ?? 1 };
 };
 /** How tall a logo is, so that a long one and a square one take about the same room: between a low and a high, for an area. */
-const logoTall = (shape, area, low, high) => Math.min(high, Math.max(low, Math.sqrt(area / shape)));
+const logoTall = ({ shape, less }, area, low, high) => less * Math.min(high, Math.max(low, Math.sqrt(area / shape)));
+/** Logos that are nothing but heavy capitals, as tall as the logo itself: at the size of the others, their letters look far bigger. */
+const HEAVY = { asda: 0.7, ibm: 0.76 };
 /** A stroke of the pen, to show what the voice is on. Each kind means one thing, the same in every video:
       ((@cue $400))         a green circle: the figure that the voice says
       ((@cue=black $300))   a black circle: a figure to compare it with, such as last year's
@@ -172,7 +174,7 @@ const inline = (text, time = null) => {
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
     .replace(/(?<![a-z]):([a-z][a-z0-9-]+):(?!\w)/g, (_, id) => icon(id))
     .replace(/!\[([\w-]+)\]/g, (_, id) => pic(id))
-    .replace(/\{([a-z][\w-]*)\}/g, (_, name) => { const { src, shape } = logoOf(name); return `<img class="company" src="${src}" alt="" style="--h:${logoTall(shape, 4.6, 0.7, 1.35).toFixed(3)}em" />`; })
+    .replace(/\{([a-z][\w-]*)\}/g, (_, name) => { const logo = logoOf(name); return `<img class="company" src="${logo.src}" alt="" style="--h:${logoTall(logo, 4.6, 0.7, 1.35).toFixed(3)}em" />`; })
     .replace(/\[(g|q):(.+?)\]/g, '<span class="$1">$2</span>')
     .replace(/ \/\/ /g, "<br />");
 };
@@ -357,23 +359,38 @@ const BLOCKS = {
       return `<div${fx(item.time ?? t + n * 0.12)}><span class="n">${n + 1}</span><span>${pair(label, { bold: false })}</span>${wide ? "" : `<span class="res"${time === null && item.time !== null ? "" : fx(time ?? t + 0.4 + n * 0.12, "left")}>${inline(rest, time)}</span>`}</div>`;
     }).join("")}</div>`;
   },
-  cards: (args, items, t) => {
+  cards: (args, items, t, width) => {
     const times = step(items, t, 0.2);
     // join: what stands between the cards, such as + or =. h: how tall their pictures are. logos: one height for the logos that head them.
-    const { join: joint, h, logos } = options(args)[0];
+    // branch: a line over the pictures, for a company that split. Each card with a year leaves it there, and the line goes on into the last one.
+    const { join: joint, h, logos, branch } = options(args)[0];
     const pictures = items.some((item) => item.rest.startsWith("!["));
     // At one height, a wide picture looks far bigger than a narrow one beside it. So the narrowest gets the whole height, and
     // the others as much less as gives them all about the same area.
     const shapes = items.map((item) => { const name = /^!\[([\w-]+)\]/.exec(item.rest)?.[1]; return name ? shapeOf(name) : Infinity; });
     const less = (n) => 1 - Math.max(0.65, Math.sqrt(Math.min(...shapes) / shapes[n]));
     // A card may be headed by a logo in place of a name. They share one line, as tall as the tallest, so the words under them line up.
-    const heads = items.map((item) => { const m = /^(?:!\[[\w-]+\]\s*)?(?:@(\S+)\s+)?\{([a-z][\w-]*)\}\s*(?:;;|$)/.exec(item.rest); if (!m) return null; const { src, shape } = logoOf(m[2]); return { src, tall: Number(logos ?? logoTall(shape, 10500, 36, 66)) }; });
+    const heads = items.map((item) => { const m = /^(?:!\[[\w-]+\]\s*)?(?:@(\S+)\s+)?\{([a-z][\w-]*)\}\s*(?:;;|$)/.exec(item.rest); if (!m) return null; const logo = logoOf(m[2]); return { src: logo.src, tall: Number(logos ?? logoTall(logo, 10500, 36, 66)) }; });
     const line = Math.max(0, ...heads.map((head) => head?.tall ?? 0));
-    return `<div class="cards${joint ? " joined" : ""}${pictures ? " pictures" : ""}"${pictures ? ` style="--tall:${Number(h ?? 330)}px"` : ""}>${items.map((item, n) => {
+    const RISE = 112, CURVE = 26, tall = Number(h ?? 330), years = branch ? cells(branch) : [], middle = items.map((_, n) => (tall * (1 - less(n)) * shapes[n]) / 2);
+    if (branch && (!pictures || years.length !== items.length)) fail(`${scene.id}: branch= takes a year for each card with a picture that leaves, and for the last one the cue of the line's end: branch="2023 | 2024 | @kept"`);
+    const branched = (n) => {
+      const [cue, year] = takeCue(`${years[n]} `), last = n === items.length - 1, when = (cue ?? times[n]) - 0.5, end = RISE + tall * less(n) - 16, x = middle[n];
+      const at = n ? `left:calc(-100% - 2.6em + ${px(middle[n - 1])});width:calc(100% + 2.6em + ${px(x - middle[n - 1] + (last ? 1.5 : 0))})` : `left:0;width:${px(x)}`;
+      const tip = (y) => `M${x - 11} ${y - 12}L${x} ${y}L${x + 11} ${y - 12}`;
+      const both = (part) => part("", "") + part(" on", ' aria-hidden="true" data-hide="1"');
+      if (last) return both((on, hide) => `<i class="trunk end${on}"${hide} style="${at};height:${px(end - 13)};border-top-right-radius:${CURVE}px"${on ? fx(when - 0.3, "sweep", 0.8) : ""}></i><svg class="leaves${on}"${hide}${on ? fx(when + 0.4, "fade", 0.2) : ""}><path d="${tip(end)}" /></svg>`)
+        + `<i class="glide" style="left:calc(${n} * (-100% - 2.6em));width:calc(${n} * (100% + 2.6em) + ${px(x - CURVE)})"><i data-run="${Math.round(width) + 160}" data-hide="1"${fx(when + 0.9, "pass")}></i></i>`;
+      return both((on, hide) => `<i class="trunk${on}"${hide} style="${at}"${on ? fx(when - 0.3, "sweep", 0.8) : ""}></i>`)
+        + both((on, hide) => `<svg class="leaves${on}"${hide}${on ? fx(when + 0.5, "bob") : ""}><path d="M${x} 38V${end - 17}" class="dots" /><path d="${tip(end)}" /></svg>`)
+        + both((on, hide) => `<i class="fork-at${on}"${hide} style="left:${px(x - 10)}"${on ? fx(when + 0.4, "fade", 0.2) : ""}></i>`)
+        + `<span class="year" style="left:${px(x + 28)}"${fx(when + 0.5, "fade")}>${escape(year.trim())}</span>`;
+    };
+    return `<div class="cards${joint ? " joined" : ""}${pictures ? " pictures" : ""}"${pictures ? ` style="--tall:${tall}px${branch ? `;padding-top:${RISE}px` : ""}"` : ""}>${items.map((item, n) => {
       const m = /^(?::([a-z0-9-]+):|!\[([\w-]+)\])\s*/.exec(item.rest);
       const body = m ? item.rest.slice(m[0].length) : item.rest;
       const seen = m?.[2] && !fx(times[n]).includes("data-hide"); // a picture is in full color from the start, and only its words wait
-      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${seen ? "" : fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}">${m[1] ? icon(m[1]) : pic(m[2], less(n))}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${heads[n] ? headed(body, heads[n]) : pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>`;
+      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${seen ? "" : fx(times[n])}>${branch ? `<div class="splits" style="top:${-RISE}px">${branched(n)}</div>` : ""}${m ? `<div class="top${item.color === "green" ? " g" : ""}">${m[1] ? icon(m[1]) : pic(m[2], less(n))}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${heads[n] ? headed(body, heads[n]) : pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>`;
     }).join("")}</div>`;
     function headed(body, { src, tall }) {
       const [name, ...rest] = body.split(/\s*;;\s*/), [time] = takeCue(name);
@@ -1035,8 +1052,8 @@ const board = (lines, start, end, last) => {
   const inside = blocks.filter((b) => b.kind && !["head", "strip", "logo"].includes(b.kind)), left = inside.filter((b) => b.area === "left");
   const led = left.length === 1 && left[0].kind === "image" ? inside.find((b) => b.area === "right") : ["big", "text"].includes(inside[0]?.kind) ? inside[0] : undefined;
   const logos = blocks.filter((x) => x.kind === "logo").flatMap((b) => { const [o, rest] = options(b.args); return cells(rest).map((part) => [part, o.h]); }).map(([part, h]) => {
-    const [time, name] = takeCue(part), { src, shape } = logoOf(name.trim()), tall = h ? Number(h) : logoTall(shape, 8200, 30, 66);
-    return { wide: tall * shape, html: `<img class="company" src="${src}" alt=""${time === null ? (led ? fx(begin, "fade") : "") : fx(time, "fade")} style="--h:${tall.toFixed(1)}px" />` };
+    const [time, name] = takeCue(part), logo = logoOf(name.trim()), tall = h ? Number(h) : logoTall(logo, 8200, 30, 66);
+    return { wide: tall * logo.shape, html: `<img class="company" src="${logo.src}" alt=""${time === null ? (led ? fx(begin, "fade") : "") : fx(time, "fade")} style="--h:${tall.toFixed(1)}px" />` };
   }), logoRow = logos.map((l) => l.html).join("");
   const drawn = (list, width) => list.map((b) => {
     const [time, args] = takeCue(b.args), block = BLOCKS[b.kind](args, b.items, time ?? begin + (head ? 0.15 : 0), width, b.raw);
@@ -1254,7 +1271,7 @@ const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS, GAPS]) => {
         const stop = body.querySelector(".stop").getBoundingClientRect(), choices = body.querySelector(".choices").getBoundingClientRect(), stem = body.querySelector(".stem");
         return choices.bottom < stop.top - 24 && stem.scrollWidth < stem.clientWidth + 2 && stem.lastElementChild.getBoundingClientRect().bottom < edge.bottom + 2;
       }
-      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows, .drift *)")) {
+      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows, .drift *, .glide *)")) {
         const r = el.getBoundingClientRect();
         if (r.width && (r.right > edge.right + 3 || r.left < edge.left - 14 || r.bottom > edge.bottom + 2)) return false;
         if (el.matches(".under > div") && crowds(el)) return false;
@@ -1316,7 +1333,7 @@ const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS, GAPS]) => {
     if (k < bottom) { // say what does not fit
       const edge = body.getBoundingClientRect();
       if (body.scrollHeight > body.clientHeight + 1) why.push(`${body.scrollHeight - body.clientHeight}px too tall`);
-      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows, .drift *)")) {
+      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows, .drift *, .glide *)")) {
         const r = el.getBoundingClientRect();
         if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".under > div") && crowds(el)) || (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }
