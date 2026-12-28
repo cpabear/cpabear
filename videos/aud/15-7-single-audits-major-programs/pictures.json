@@ -1,0 +1,34 @@
+{
+  "many-auditors": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown",
+      "panda"
+    ],
+    "shows": "The front of a small white community center with a green roof and one narrow open green door, on a tile. A crowd of six bears in charcoal and gray suit jackets, polar bears, brown bears, and giant pandas, each with a brown briefcase, all try to get in through the door at the same time and are squeezed together in front of it. The whole building fits inside the picture with empty space around it. No sign and no words."
+  },
+  "soup-kitchen": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A small community kitchen on a tile: a brown bear in a green apron stands behind a wooden counter with one big steel pot on it and hands a white bowl of orange soup across the counter to a giant panda in a gray scarf. A small basket of bread rolls stands beside the pot. Nothing stands behind the bears' heads. No words."
+  },
+  "warm-house": {
+    "shape": "square",
+    "shows": "A small white house with a green front door and warm yellow light in its two windows, with a very big, thick green knitted scarf wrapped around its walls to keep it warm, and a little white snow on its gray roof, on a tile of snow. The whole house fits inside the picture with empty space around it. No words."
+  },
+  "on-time": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green suit jacket drops a thick white report into a tall green mailbox and smiles, and beside the mailbox stands a white wall calendar on a small wooden easel, a plain grid of empty gray squares with one square filled in green. Nothing is above or behind the bear's head. No words and no numbers."
+  },
+  "grant-bundle": {
+    "shape": "square",
+    "shows": "About fifteen thin folders in green, gray, and white, each clearly a separate folder, stand close together on a tile and are tied into one single bundle with one wide green ribbon and a big bow. No words and no numbers."
+  }
+}

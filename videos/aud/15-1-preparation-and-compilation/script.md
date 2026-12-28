@@ -3,240 +3,378 @@ number: 15.1
 title: Preparation and compilation: // no assurance, // a report or none
 subtitle: How the reader finds out that nobody checked
 bear: journal
-question: MCQ-AUD-01152
+voice: Rob
+spoken: shine
+links: Accounting and Review Services: the chapter, practice questions, and simulations
 ---
 
-## A box of records (hook)
+## Two jobs with no promise (hook)
 
 ```screen
-# Did a CPA check these numbers?
-[left 50]
-image records 4:3 ;; The owner of a small furniture workshop hands a box full of papers to an accountant across a tidy desk
+# Two jobs that come with __@ti1 no promise__
+[left 38]
+image preparer 1:1 w=480
 [right]
-table @neat Panda Industries |
+big Preparation and compilation
+list plain
+- @work A CPA works on // __@stm a company's statements__
+- @prm And does __@pr2=yellow* not say__ // that they are right
+--- @look
+# A reader cannot tell __@ti2 just by looking__
+[left 38]
+image same-page 1:1 w=500
+[right]
+big Which page did somebody check?
+list plain
+- @same The numbers __@sm2 look the same__
+- @tell So something has to // __@tl2* tell the reader__
+--- @scl
+# __@scl Assurance__: how sure a reader can be
+svg h=500
+<text class="ax" x="0" y="262">Assurance</text>
+<path class="gr" d="M0 290H1580" />
+<text x="520" y="262" text-anchor="middle" font-weight="500" data-at="non" hl="non+0.2*">None</text>
+<column x="835" y="180" width="250" height="110" class="gray" data-at="lim" />
+<text x="960" y="152" text-anchor="middle" font-weight="500" data-at="lim" hl="li2">Limited</text>
+<column x="1275" y="60" width="250" height="230" class="gray" data-at="rea" />
+<text x="1400" y="32" text-anchor="middle" font-weight="500" data-at="rea" hl="re2">Reasonable</text>
+<text class="ax" x="0" y="366">On financial</text>
+<text class="ax" x="0" y="420">statements</text>
+<text x="520" y="366" text-anchor="middle" data-at="non">Preparation</text>
+<text x="520" y="420" text-anchor="middle" data-at="non">Compilation</text>
+<text x="960" y="366" text-anchor="middle" data-at="lim">Review</text>
+<text x="1400" y="366" text-anchor="middle" data-at="rea">Audit</text>
+--- @sba
+# Who would __@who1 be happy with none__?
+[left 38]
+image shopkeeper 1:1 w=480
+[right]
+big The SBA
+text Small Business Administration
+list plain
+- @prog It has a program for // __@pg2 small disadvantaged companies__
+- @send Each year, they __@sd2 send in their statements__
+--- @sizes
+# The SBA asks for more __@ti3 as a company grows__
+buckets h=190
+- @s1 ![shop] __@s1+0.3 Under $7.5 million__
+  - @c1 Its own statements, // or __@c1+0.3 a compilation__
+- @s2 ![factory] __@s2+0.3 $7.5 to $20 million__
+  - @c2 __@c2 A review__
+- @s3 ![warehouse] __@s3+0.3 Over $20 million__
+  - @c3 __@c3 An audit__
+small Yearly receipts. Small Business Administration, 13 CFR 124.602, // with the sizes __@old from a rule of December 17, 2024__
+```
+
+Preparation and compilation are two jobs that a CPA can do on [stm] a company's financial statements, [work] and they come with [ti1] no promise. [prm] The CPA [pr2] doesn't say that the numbers are right. [look] Now, a reader can't see that [ti2] just by looking. [same] A page that nobody checked [sm2] looks the same as one that somebody did. [tell] So most of the rules here are about one thing: how do you [tl2] tell the reader? [scl] The exam's word for the promise is assurance. [rea] An audit gives [re2] reasonable assurance. [lim] A review gives [li2] limited assurance. [non] And preparation and compilation give none at all. [sba] So who would [who1] be happy with none? Take the {SBA|S B A}, the Small Business Administration. [prog] It has a program that helps [pg2] small disadvantaged companies win government contracts, [send] and each year, they [sd2] send in their statements. [sizes] How much assurance it asks for [ti3] depends on their size. [s3] With yearly receipts of more than $20 million, [c3] it's an audit. [s2] From $7.5 to $20 million, [c2] a review is enough. [s1] And under that, [c1] a compilation will do. Those are the sizes since [old] a rule from December 2024. [title] In this video, we'll do [prep] a preparation and [comp] a compilation, read [report] the report line by line, and then change the facts: [change] the notes are missing, [land] a number is wrong, or [later] we learn something too late.
+
+## Meet Panda Industries (ours)
+
+```screen
+# __@ti1 A bank__ wants Panda Industries' statements
+[left 38]
+image bamboo-chairs 1:1 w=480
+[right]
+big Panda Industries
+list plain
+- @bam It makes __@bm2 bamboo furniture__
+- @pub It is __@pb2 not a public company__
+- @us We are its CPA firm, // __@us2 Birch & Burrow__
+--- @ssars
+# One set of rules covers all three jobs
+[left 38]
+image law-books 1:1 w=460
+[right]
+big __@sr1* SSARS__
+text Statements on Standards for // Accounting and Review Services
+list plain
+- @three Preparation, compilation, // and review
+- @only From the AICPA, only for __@on2* nonissuers__
+--- @eng
+# Each one starts with __@ti3 a letter__
+[left 38]
+image signing 1:1 w=480
+[right]
+big The engagement letter
+list plain
+- @say It says __@sy2 what we will do__
+- @sig __@sg1 We sign it__
+- @mgt So does management, or // __@mg2 those charged with governance__
+```
+
+We'll follow one company. Panda Industries [bam] makes [bm2] bamboo furniture, [pub] and it [pb2] isn't a public company. [us] We're [us2] Birch & Burrow, its CPA firm. [ti1] Its bank wants to see financial statements for Year 1. [ssars] Our rules come from the AICPA, and they're called the [sr1] SSARS. [three] They cover preparation, compilation, and review, [only] and only for [on2] nonissuers. A public company never falls under them. [eng] All three jobs start with [ti3] a written engagement letter. [say] It says [sy2] what we'll do, and what we won't. [sig] [sg1] We sign it, [mgt] and so does management, or [mg2] those charged with governance. That way, nobody thinks they're getting an audit.
+
+## Preparation: every page says it (prep)
+
+```screen
+# In a preparation, we __@ti1 put the statements together__
+[left 38]
+image client-visit 4:3 w=500
+[right]
+list
+- (v@pt) @pt We turn Panda Industries' records // into __@pt2 financial statements__
+- (x@chk) @chk We do not __@ck2=yellow check the records__
+- (x@rep) @rep We do not __@rp2=yellow* write a report__
+--- @prob
+# But that leaves __@ti4 a problem__
+[left 38]
+image banker 1:1 w=480
+[right]
+big @prob The bank has our pages
+text @how How will it know that // __@hw2 nobody checked them__?
+--- @who
+# With no report, __@ti2 the page itself__ says it
+[left 57]
+doc Panda Industries ;; Balance sheet, December 31, Year 1
+- @who Cash | $50,000
+- @who Inventory | 100,000
+- @who Land | 650,000
+- @who (total) Total assets | $800,000
+- @leg "__@leg=line No assurance is provided__ // __@lg2=line on these financial statements__."
+[right]
+note @each On __@ea2* each page__ ;; Not only the first
+note @leg For the reader ;; Nobody checked this
+--- @cant
+# What if we __@ti3 can't put it__ on each page?
+cards h=230
+- @w1 ![letter] __@w1a A disclaimer__ ;; It says there is no assurance
+- @w2 ![report] __@w2a A compilation__ ;; It has a report
+- @w3 ![signing-no] __@w3a Withdraw__ ;; We leave the job
+```
+
+Let's start with a preparation. Panda gives us its records, [pt] and we [ti1] put them together into [pt2] financial statements. [chk] We don't [ck2] check the records, [rep] and we don't [rp2] write a report. [prob] That leaves [ti4] a problem. The bank has our pages, and no report to go with them. [how] So how will it know that [hw2] nobody checked them? [who] The answer is [ti2] on the page itself. At the bottom, it says, quote, [leg] "No assurance is provided [lg2] on these financial statements." [each] And it has to be on [ea2] each page, because one page can end up on somebody's desk without the others. [cant] What if we [ti3] can't put it there? Say that Panda's software won't let us add a line. Then we have three choices. [w1] We can write [w1a] a disclaimer, which makes it clear that there's no assurance. [w2] We can do [w2a] a compilation instead, because that comes with a report. [w3] Or we can [w3a] withdraw.
+
+## What a preparation can leave out (leave)
+
+```screen
+# The owner wants to __@ti1 leave out the notes__
+[left 60]
+doc Panda Industries ;; Balance sheet, December 31, Year 1
+- @face Substantially __@fc2=line all disclosures__
+- @face+0.1 required by accounting principles
+- @face+0.2 generally accepted in the United
+- @face+0.3 States of America are
+- @face+0.4 __@fc3=line not included__.
+[right]
+note @ok1 The page __@ok2 says so__ ;; On the face of the statements
+note @mis Nobody means to __@mi2 mislead__ ;; Then it is allowed
+--- @fut
+# A look ahead needs __@ti2 its assumptions__
+[left 38]
+image second-plant 1:1 w=480
+[right]
+big What if it builds a second plant?
+list
+- (v@sum) @sum __@sm3* The significant assumptions__
+- (v@hyp) @hyp Which one is __@hy2 hypothetical__: // the second plant
+- (v@limit) @limit The __@lm2 limits__ of the numbers
+--- @cons
+# Is it a preparation __@ti3 at all__?
+fork
+- @q1 (no) Are the statements // the main point of the job? ;; We were hired for __@cf a cash flow model__ | @no1 No > __@no2=yellow Consulting__
+- (end) A preparation, under the SSARS
+small @new From SSARS 27, on the exam from __@nw2 January 1, 2027__
+```
+
+Now Panda's owner asks us to [ti1] leave out the notes. In a preparation, we can leave out substantially all of the disclosures, if two things are true. [face] The page [fc2] says that they're [fc3] missing, [ok1] right on [ok2] the face of the statements. [mis] And nobody's trying to [mi2] mislead anyone. [fut] We can also prepare a look ahead, like a projection of next year if Panda builds a second plant. But there, [ti2] the assumptions have to stay. [sum] We can't leave out the summary of [sm3] significant assumptions, because without it, the numbers mean nothing. [hyp] And a projection has to say which assumption is [hy2] hypothetical, [limit] and describe [lm2] its limits. [cons] And one more job looks like a preparation, and [ti3] isn't. Say that Panda hires us as consultants, to build [cf] a cash flow model, and it happens to produce monthly statements. [q1] Were the statements the main point? [no1] No. So it's [no2] consulting, and these rules don't apply. [new] That's new, and it's on the exam from [nw2] January 2027.
+
+## Compilation: read, but don't test (comp)
+
+```screen
+# In a compilation, we __@ti1 read the statements__
+[left 38]
+image reads-pages 1:1 w=500
+[right]
+list numbers
+- @k1 Know __@k1a its accounting__: GAAP, // and the policies it uses
+- @k2 __@k2a* Read__ the statements
+- @k3 Look for __@k3a* obvious__ // material misstatements
+--- @find
+# Reading can catch __@ti2 an obvious mistake__
+[left 57]
+doc Panda Industries ;; Balance sheet, December 31, Year 1
 - Cash | $50,000
-- Inventory | 100,000
+- Inventory | @inv __@iv2=yellow 10,000__
 - Land | 650,000
-- (total) Total assets | $800,000
-```
-
-Panda Industries makes bamboo furniture. Its owner is good with bamboo, and not so good with balance sheets. So they bring a box of records to a CPA, and two weeks later, [neat] the bank gets a neat set of financial statements. The banker looks them over and thinks, good, a CPA checked these. But nobody did. The CPA put them together, and that's all. So how is the banker supposed to know that? [title] In this video, you'll see the two ways that a CPA can say "I didn't check this." One is a line on a page, and the other is a report.
-
-## Where they stand (ladder)
-
-```screen
-# The first two steps give no assurance
-svg h=640
-<rect x="0" y="356" width="1680" height="3" fill="var(--text)" />
-<g data-at="two" data-fx="fade"><column x="95" y="351" width="230" height="8" class="green" /><text x="210" y="326" text-anchor="middle" font-weight="500">None</text><column x="515" y="351" width="230" height="8" class="green" /><text x="630" y="326" text-anchor="middle" font-weight="500">None</text></g>
-<g data-at="rev" data-fx="fade"><column x="935" y="206" width="230" height="150" class="gray" /><text x="1050" y="176" text-anchor="middle" font-weight="500">Limited</text></g>
-<g data-at="aud" data-fx="fade"><column x="1355" y="56" width="230" height="300" class="gray" /><text x="1470" y="26" text-anchor="middle" font-weight="500">Reasonable</text></g>
-<text data-at="two" x="210" y="412" text-anchor="middle">Preparation</text><text data-at="two" x="630" y="412" text-anchor="middle">Compilation</text><text data-at="rev" x="1050" y="412" text-anchor="middle">Review</text><text data-at="aud" x="1470" y="412" text-anchor="middle">Audit</text>
-<g data-at="ssars" data-fx="fade"><path d="M95 468V486H1165V468" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="630" y="546" text-anchor="middle">The SSARSs, for nonissuers only</text></g>
-<text data-at="let" data-fx="fade" x="630" y="600" text-anchor="middle" class="ax">Always with a signed engagement letter</text>
-```
-
-Think of four steps, for a private company like Panda. [aud] At the top is an audit, with reasonable assurance. [rev] One step down is a review. That's limited assurance. A review adds independence, real procedures, and a letter of representations from management, and it gets the next video. [two] Below that are two steps with no assurance at all: a preparation, and a compilation. [ssars] The bottom three follow the SSARSs, which are the AICPA's standards for accounting and review services. They're only for nonissuers. [let] And all three start the same way, with a written engagement letter. It's signed by the accountant, and by management or those charged with governance. So here's the puzzle. If a preparation and a compilation both give no assurance, what's the difference? It's how the reader finds out.
-
-## The page says it (page)
-
-```screen
-# Preparation: the page has to speak for itself
-[left 46]
-svg h=690
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="710" height="680" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="355" y="60" text-anchor="middle" font-weight="500">Panda Industries</text>
-<text x="355" y="102" text-anchor="middle">Balance Sheet</text>
-<text x="355" y="144" text-anchor="middle" class="ax">December 31, Year 1</text>
-<path class="gr" d="M40 176H670" />
-<text x="40" y="238">Cash</text><text x="670" y="238" text-anchor="end">$50,000</text>
-<text x="40" y="294">Inventory</text><text x="670" y="294" text-anchor="end">100,000</text>
-<text x="40" y="350">Land</text><text x="670" y="350" text-anchor="end">650,000</text>
-<path class="gr" d="M530 372H670" />
-<text x="40" y="416" font-weight="500">Total assets</text><text x="670" y="416" text-anchor="end" font-weight="500">$800,000</text>
-<path class="gr" d="M40 540H670" />
-<rect data-at="leg+0.3" data-fx="sweep" x="35.5" y="582.8" width="380.1" height="13.1" fill="var(--marker)" />
-<text data-at="leg" data-fx="fade" x="40" y="594">No assurance is provided on these</text>
-<text data-at="leg" data-fx="fade" x="40" y="636">financial statements.</text>
-</g>
+- (total) Total assets | __@tot $800,000__
 [right]
-list
-- @nor No report goes out ;; Nothing was checked
-- @each The line is on each page ;; Not only on the first one
-- @cant If it can't be there ;; @ways Issue a disclaimer, compile instead, or withdraw
+note @add The lines add up to ((@ad2 $710,000)) ;; The total says $800,000
+note @fix We __@fx2 ask for // corrected numbers__ ;; Inventory is $100,000
+--- @not
+# What a compilation does __@ti3 not__ require
+cards h=230
+- @n1 ![phonecall] __@n1a Asking management__ ;; Inquiry
+- @n2 ![trend] __@n2a Comparing years__ ;; Analytical procedures
+- @n3 ![warehouse] __@n3a Checking the goods__ ;; Verification
+text @more Work like that means __@mr2* a review or an audit__
 ```
 
-Let's start with the preparation. Panda hands over its records, and a firm called Birch and Burrow turns them into financial statements. [nor] It doesn't verify anything, and it doesn't issue a report. But that's a risk. A page like this could land on anybody's desk, with nothing to explain it. [leg] So the page has to explain itself. It carries a line like this one: no assurance is provided. [each] And the line goes on each page, because pages get separated, and any one of them could be the page that somebody reads. [cant] What if, for some reason, the firm can't put it there? Then it has three ways out. [ways] It can issue a disclaimer that says the same thing. It can do a compilation instead. Or it can withdraw.
+A compilation adds a step. We still don't check the records, but we [ti1] read the statements. [k1] First, we have to understand Panda's [k1a] accounting: the framework, which is GAAP, and the policies that it uses. [k2] Then we [k2a] read, and ask if the statements have the right form, [k3] and if there's any [k3a] obvious material misstatement. [find] Here's what reading [ti2] can catch. Cash is $50,000, [inv] inventory is [iv2] $10,000, and land is $650,000. [add] That adds up to [ad2] $710,000, and the total says [tot] $800,000. So somebody dropped a zero. [fix] We [fx2] ask Panda for corrected numbers, and inventory goes back to $100,000. [not] But here's what we're [ti3] not required to do. [n1] We don't have to [n1a] ask management questions. [n2] We don't have to [n2a] compare this year with last year. [n3] And we don't have to [n3a] check anything, like counting the chairs. [more] When a question describes work like that, [mr2] think of a review, or an audit.
 
-## What you do to compile (work)
-
-```screen
-# To compile, you read. You don't test.
-table In a compilation, do we have to... |
-- @k1 Understand the rules and Panda's policies | <@k1+0.5 Yes
-- @k2 Read the statements for obvious errors | <@k2+0.5 Yes
-- @k3 Ask management questions | <@k3+0.4 No
-- @k4 Compare the numbers with last year's | <@k4+0.4 No
-- @k5 Verify the records | <@k5+0.4 No
-```
-
-Now suppose that Panda asks for a compilation. This time the firm does a little more. [k1] It has to understand the accounting rules that Panda follows, and Panda's own policies. [k2] Then it reads the statements, and looks for a material mistake that's obvious. Say, a furniture maker with no inventory on its balance sheet. And that's it. [k3] It isn't required to ask questions, [k4] or to run analytical procedures, [k5] or to verify what Panda gave it. If it does learn that something is wrong or missing, it goes back to Panda and asks for better information.
-
-## The report says it (report)
+## The compilation report (report)
 
 ```screen
-# Compilation: the report tells the reader
-[left 46]
-svg h=740
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="710" height="710" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="355" y="52" text-anchor="middle" class="ax">Birch &amp; Burrow CPAs</text>
-<path class="gr" d="M40 78H670" />
-<text data-at="s1" data-fx="fade" x="40" y="138">Management is responsible for the</text>
-<text data-at="s1" data-fx="fade" x="40" y="180">accompanying financial statements...</text>
-<text data-at="s2" data-fx="fade" x="40" y="234">We have performed a compilation...</text>
-<text data-at="s3" data-fx="fade" x="40" y="288">We did not audit or review... nor were we</text>
-<text data-at="s3" data-fx="fade" x="40" y="330">required to... verify... the information</text>
-<text data-at="s3" data-fx="fade" x="40" y="372">provided by management.</text>
-<rect data-at="s4+0.3" data-fx="sweep" x="88.7" y="414.8" width="422.1" height="13.1" fill="var(--marker)" /><rect data-at="s4+0.3" data-fx="sweep" x="35.5" y="456.8" width="579.7" height="13.1" fill="var(--marker)" />
-<text data-at="s4" data-fx="fade" x="40" y="426">We do not express an opinion, a</text>
-<text data-at="s4" data-fx="fade" x="40" y="468">conclusion, nor provide any assurance on</text>
-<text data-at="s4" data-fx="fade" x="40" y="510">these financial statements.</text>
-<path class="gr" d="M40 560H670" />
-<text data-at="sig" data-fx="fade" x="40" y="616">Signed, Portland, Oregon</text>
-<text data-at="sig" data-fx="fade" x="40" y="662">February 10, Year 2</text>
-</g>
+# __@ti1 The report__ says what we did
+[left 60]
+doc
+- @p1 __@p1a=line Management is responsible__ for the
+- @p1+0.1 accompanying financial statements
+- @p1+0.2 of Panda Industries...
+- @p2 We have performed __@p2a=line a compilation__
+- @p2+0.1 engagement in accordance with
+- @p2+0.2 Statements on Standards for...
 [right]
-list
-- @s4 The sentence that matters ;; On the exam, look for it first
-- @sig The date ;; The day we finished the compilation
-- @miss What isn't there ;; No title is required, and no procedures are described
+note @p1 Whose numbers? ;; Management's
+note @p2 What was our job? ;; A compilation
+--- @p3
+# And then __@ti2 what we did not do__
+[left 60]
+doc
+- We __@p3a=line did not audit or review__ the
+- financial statements nor were we
+- __@p3b=line required to perform any procedures__
+- __@p3c=line to verify the accuracy__...
+- @p4 We do not express __@p4a=line an opinion__,
+- @p4+0.1 __@p4c=line a conclusion__, nor provide any
+- @p4+0.2 __@p4b=line assurance__...
+[right]
+note @p3 Not checked ;; No audit and no review
+note @p4 __@all=yellow* No promise__ ;; Of any kind
+--- @form
+# A short report, with __@ti3 no title__ needed
+[left 38]
+image letter-desk 1:1 w=480
+[right]
+list plain
+- @one __@on3 One paragraph__
+- @sgn Our firm's __@sgb signature__, city, and state
+- @dat __@da2* The date we finished__ // the compilation work
+--- @sup
+# Panda Industries __@ti4 adds a schedule__
+[left 38]
+image three-folders 1:1 w=460
+[right]
+big @sup Supplementary information
+list plain
+- @xtra It is __@xt2 not a required part__ // of the statements
+- @nas Our report gives __@ns2=yellow* no assurance on it__, // either
 ```
 
-And when it's done, it issues a report. It's just one paragraph, and here are the parts that matter. [s1] The statements are management's responsibility. [s2] We performed a compilation, under the SSARSs. [s3] We didn't audit or review anything, and we weren't required to verify what management told us. [s4] And here's the sentence that does the real work. No opinion, no conclusion, no assurance. When a question quotes a report and asks what kind it is, look for this sentence first. [sig] The firm signs it, with its city and state, and the date that it finished the compilation. [miss] Now look at what isn't there. There's no title, because the standard doesn't require one. And it doesn't describe any procedures, because none were required.
+Then comes [ti1] the report. It's one paragraph, and it does two things. [p1] First, it says whose numbers these are. "[p1a] Management is responsible" for them. [p2] And it says what our job was: we performed [p2a] a compilation, under the standards that we just met. [p3] Then it says [ti2] what we didn't do. We [p3a] "did not audit or review" the statements, and we weren't [p3b] required to perform [p3c] any procedures to verify them. [p4] And we don't express [p4a] an opinion, or [p4c] a conclusion, or provide [p4b] any assurance. Every word that might sound like a promise [all] gets a no. [form] The form is simple, too. An audit report needs a title. This one [ti3] doesn't. [one] It's [on3] a single paragraph, [sgn] with our [sgb] signature, our city and state, [dat] and the date. That's the day [da2] we finished the compilation work. [sup] And what if Panda [ti4] adds something, like a schedule of its shop expenses? That's supplementary information. [xtra] GAAP [xt2] doesn't require it, but a reader might think that we stand behind it. [nas] So our report says that there's [ns2] no assurance on that, either.
 
-## Two facts change (change)
+## Missing notes, and a shareholder (change)
 
 ```screen
-# First change: Panda leaves out the notes
-svg h=640
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="790" height="540" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect x="890" y="0" width="790" height="540" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="40" y="60" font-weight="500">A prepared page</text>
-<path class="gr" d="M40 90H750" />
-<rect x="40" y="130" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="148" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="166" width="610.6" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="258">No assurance is provided on these financial</text>
-<text x="40" y="300">statements.</text>
-<rect data-at="om1+0.3" data-fx="sweep" x="35.5" y="360.8" width="420.4" height="13.1" fill="var(--marker)" /><rect data-at="om1+0.3" data-fx="sweep" x="461.2" y="444.8" width="249.7" height="13.1" fill="var(--marker)" />
-<text data-at="om1" data-fx="fade" x="40" y="372">Substantially all disclosures required by</text>
-<text data-at="om1" data-fx="fade" x="40" y="414">accounting principles generally accepted in</text>
-<text data-at="om1" data-fx="fade" x="40" y="456">the United States of America are not included.</text>
-<text x="930" y="60" font-weight="500">The compilation report</text>
-<path class="gr" d="M930 90H1640" />
-<rect x="930" y="130" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="148" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="166" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="184" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="202" width="610.6" height="7" rx="3.5" fill="var(--line)" />
-<rect data-at="om2+0.3" data-fx="sweep" x="1334.1" y="280.8" width="276.7" height="13.1" fill="var(--marker)" /><rect data-at="om2+0.3" data-fx="sweep" x="925.5" y="322.8" width="274.6" height="13.1" fill="var(--marker)" />
-<text data-at="om2" data-fx="fade" x="930" y="292">Management has elected to omit substantially</text>
-<text data-at="om2" data-fx="fade" x="930" y="334">all the disclosures required by accounting</text>
-<text data-at="om2" data-fx="fade" x="930" y="376">principles generally accepted in the United</text>
-<text data-at="om2" data-fx="fade" x="930" y="418">States of America... Accordingly, the financial</text>
-<text data-at="om2" data-fx="fade" x="930" y="460">statements are not designed for those who are</text>
-<text data-at="om2" data-fx="fade" x="930" y="502">not informed about such matters.</text>
-</g>
+# The compiled statements have __@ti1 no notes__
+[left 60]
+doc
+- @el Management has __@el2=line elected to omit__
+- @el+0.1 __@el3=line substantially all the disclosures__...
+- @mg ...they __@mg3=line might influence__ the user's
+- @mg+0.1 conclusions...
+- @nd ...the financial statements are __@nd2=line not__
+- @nd+0.1 __@nd3=line designed for those who are not__
+- @nd+0.2 __@nd4=line informed__ about such matters.
+[right]
+note @el Allowed ;; __@ad3 One more paragraph__ in our report
 --- @sp
-# Second change: the partner's spouse buys shares in Panda
-svg h=640
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="790" height="540" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect x="890" y="0" width="790" height="540" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="40" y="60" font-weight="500">A prepared page</text>
-<path class="gr" d="M40 90H750" />
-<rect x="40" y="130" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="148" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="166" width="610.6" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="258">No assurance is provided on these financial</text>
-<text x="40" y="300">statements.</text>
-<text x="40" y="372" class="ax">Substantially all disclosures required by</text>
-<text x="40" y="414" class="ax">accounting principles generally accepted in</text>
-<text x="40" y="456" class="ax">the United States of America are not included.</text>
-<text x="930" y="60" font-weight="500">The compilation report</text>
-<path class="gr" d="M930 90H1640" />
-<rect x="930" y="130" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="148" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="166" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="184" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="202" width="610.6" height="7" rx="3.5" fill="var(--line)" />
-<text x="930" y="292" class="ax">Management has elected to omit substantially</text>
-<text x="930" y="334" class="ax">all the disclosures...</text>
-<rect data-at="sp2+0.3" data-fx="sweep" x="925.5" y="398.8" width="361.4" height="13.1" fill="var(--marker)" />
-<text data-at="sp2" data-fx="fade" x="930" y="410">We are not independent with respect to Panda</text>
-<text data-at="sp2" data-fx="fade" x="930" y="452">Industries.</text>
-</g>
-<text data-at="sp0" x="40" y="616">Nothing to add</text>
-<text data-at="all" x="930" y="616">Give no reasons, or all of them</text>
-```
-
-Let's put the two side by side, and change some facts. First, Panda decides to leave out the notes. That's allowed, as long as it isn't meant to mislead anybody. [om1] The prepared page gets one more line, so the reader can see that something is missing. [om2] And the compilation report gets another paragraph. It says that management chose to leave the disclosures out, and that these statements aren't meant for people who don't know about them. [sp] Now the second change. The spouse of the partner on the job buys shares in Panda, so the firm isn't independent anymore. Can it still do the work? [sp0] A preparation, yes, and nobody has to say anything about it. There isn't even a report to say it in. [sp2] A compilation, also yes. But now the report has to say it: we are not independent. The firm doesn't have to explain why. [all] But if it gives one reason, it has to give all of them.
-
-## The land is wrong (land)
-
-```screen
-# A mistake that the firm knows about
-stack max=900000 Panda's land on the balance sheet: $900,000
-- @land gray 650000 $650,000 ;; What it cost
-- @app green 250000 $250,000 ;; Written up to an appraisal
-table If the owner won't fix it |
-- @pr Preparation | <Disclosed in the statements
-- @cr Compilation | <Its own paragraph in the report ;; @eff With the effect, if somebody has worked it out
-```
-
-One more change, and this one's in the numbers. [land] Panda's land cost $650,000. [app] But now its owner wants to show the appraised value, $900,000. That's not GAAP, and the firm knows it. The first step is always the same. Ask management to correct it. Suppose that the owner says no. [pr] In a preparation, the statements themselves have to disclose it. [cr] In a compilation, the report gets a separate paragraph. [eff] Panda's owner has worked out the effect, $250,000, so the paragraph gives it. If nobody had, it would say that the effects haven't been determined. The firm isn't required to work them out. And if a paragraph can't show how wrong the statements are, the firm withdraws.
-
-## A new rule (consult)
-
-```screen
-# What is the job really for?
-tree
-- @job Panda gets monthly statements from its CPA ;; Is that a preparation engagement?
-  - @con The goal is a cash flow model ;; A consulting service, so the preparation rules don't apply
-  - @pre The goal is the statements ;; A preparation engagement, whatever the contract calls it
-```
-
-There's one last trap, and it's a new one. SSARS 27 can be tested starting January 1, 2027. [job] Let's say that Panda gets monthly statements from its CPA. Is that a preparation engagement? You have to ask what the job is for. [con] If the firm was hired to build a cash flow model, and the statements just came out along the way, it's a consulting service. The preparation rules don't apply. [pre] But if the main goal is the statements, they do apply, no matter what the contract calls it.
-
-## Side by side (recap)
-
-```screen
-# Both say "nobody checked," in different places
-table | Preparation | Compilation
-- @r1 Assurance | None | None
-- @r2 The reader learns it from | <A line on each page | <A report
-- @r3 Not independent | <Say nothing | <Say so in the report
-- @r4 Notes left out | <Say so on the statements | <Add a paragraph
-- @r5 A known mistake | <Disclose it in the statements | <Add a paragraph
-```
-
-So here they are together. [r1] Neither one gives any assurance. [r2] A preparation tells the reader with a line on each page, and a compilation tells them with a report. [r3] If the firm isn't independent, it can still do both, but only the compilation says so. [r4] If the notes are left out, the reader hears about it either way. [r5] And if there's a mistake that you know about, ask for a fix first. Then make sure that the reader can see it.
-
-## Your turn (question)
-
-Here's one from the book. Bear Co. still hasn't chosen between a preparation, a compilation, and a review. Look for the one thing that it needs with any of them. If a choice fails for even one of the three, cross it out. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one is needed all three times
-[left 54]
-table | Required for
-- @x1 Report | <Compilation, review
-- @x2 Representation letter | <Review
-- @x3 Independence | <Review
-- (hl@ok+0.4) @ok Engagement letter | <All three
+# Now __@ti2 our partner's spouse__ buys shares
+[left 38]
+image couple 1:1 w=480
 [right]
-answers
-- @x1 A report issued by the accountant ;; None for a preparation
-- @x2 A management representation letter ;; Only for a review
-- @x3 The accountant's independence from Bear ;; Only for a review
-- @ok A written, signed engagement letter
+text @ind "We are __@in2=line not independent__ // with respect to Panda Industries."
+list plain
+- @cmp We can still __@cm2 do the compilation__
+- @rsn Give __@rs2* all the reasons, or none__
+--- @cmpr
+# We are not independent: __@ti3 three answers__
+table The job | Can we do it? | What do we say?
+- @t1 Preparation | __@t1a Yes__ | __@t1b Nothing__
+- @t2 Compilation | __@t2a Yes__ | __@t2b* It goes in the report__
+- @t3 Review | __@t3a=yellow* No__ |
 ```
 
-Go down the list, and check each one against all three services. [x1] A report? No. A preparation doesn't have one. [x2] A representation letter from management? That's only for a review. [x3] Independence? Only a review requires it. The other two can go ahead without it. [ok] That leaves the engagement letter. It has to be in writing, it has to be signed, and it's needed every time. And the bank that wants a copy? It doesn't change any of this.
+Now let's change some facts. First, Panda wants the compiled statements [ti1] without notes. That's allowed here, too, but our report gets [ad3] one more paragraph. [el] It says that management has [el2] elected to omit [el3] the disclosures, [mg] that they [mg3] might change what a reader thinks, [nd] and that the statements are [nd2] not [nd3] designed for people who [nd4] don't know that. Second change. [sp] The husband of [ti2] our partner on this job buys shares in Panda. So we aren't independent anymore. [cmp] We can still [cm2] do the compilation, [ind] but the report has to say, quote, "We are [in2] not independent with respect to Panda Industries." [rsn] We don't have to say why. But if we give reasons, we give [rs2] all of them. [cmpr] So here are [ti3] three jobs, and three answers. [t1] A preparation? [t1a] Yes, and we [t1b] don't have to say anything. [t2] A compilation? [t2a] Yes, and [t2b] it goes in the report. [t3] A review? [t3a] No. We can't do it at all.
 
-## What's next (outro)
+## A number that breaks GAAP (land)
 
-So if there's no assurance, look for the line on the page, or the sentence in the report. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll go one step up, to a review. The firm finally asks some questions, and its report says that it's not aware of any changes. [date] See you there.
+```screen
+# Panda Industries raises its land __@ti1 to $900,000__
+[left 38]
+image farmland 1:1 w=440
+[right]
+stack max=900000 Its land
+- @cost gray 650000 __@co2 $650,000__ ;; What it paid
+- @app green 250000 __@ap2=yellow $250,000__ ;; Too much
+text @gaap GAAP keeps land __@ga2* at cost__
+--- @ask
+# First, we __@ti2 ask management to fix it__
+fork
+- @f1 Does management refuse? ;; It __@f1b likes the new number__ | @f2 No > Nothing to report
+- @f3 Can one more paragraph make it clear? ;; To a reader of our report | @f4 No > __@f5=yellow We withdraw__
+- @f6 (end) __@f6b* We issue the report__, with the paragraph
+--- @par
+# So __@ti3 the report__ tells the reader
+[left 60]
+doc
+- Accounting principles generally
+- accepted in the United States of
+- America require that land be
+- stated __@pc=line at cost__...
+- @ef ...the land account and
+- @ef+0.1 stockholders' equity would have
+- @ef+0.2 been __@ef2=line decreased by $250,000__.
+[right]
+note @unk No amount? ;; The report says that // __@un2 nobody has worked it out__
+note @pre In a preparation? ;; __@pr3 The statements__ say it, // since there is no report
+```
+
+Next, a number that's wrong. Panda paid [co2] $650,000 for its land. [cost] An appraiser says it's worth more, so Panda shows it [ti1] at $900,000. [app] That's [ap2] $250,000 too much, [gaap] because GAAP keeps land [ga2] at cost. We noticed it, so we can't ignore it. [ask] First, we [ti2] ask management to fix it. [f2] If it does, there's nothing to report. [f1] But Panda [f1b] likes the new number, and it refuses. [f3] So can one more paragraph make the problem clear to a reader? [f4] If it can't, [f5] we withdraw. [f6] Here it can, so we [f6b] issue the report, [par] and [ti3] the report explains it. GAAP requires land to be [pc] stated at cost. [ef] And if Panda had done that, land and equity would be [ef2] $250,000 lower. [unk] What if management never worked out the amount? We don't have to do it for them. The report just says that [un2] nobody has. [pre] And in a preparation, there's no report to put it in, so [pr3] the statements have to say it themselves.
+
+## We learn something too late (later)
+
+```screen
+# In May, we hear about __@ti1 the chairs__
+[left 38]
+image wet-chairs 1:1 w=480
+[right]
+timeline -1..6 pad=0
+- @flood year gray -1..1 Year 1
+- @rd year gray 1..6 Year 2
+- @flood 0 w=200 December ;; They were ruined
+- @rd 2.4 w=200 __@rd2 February 10__ ;; Our report
+- @may 5.4 w=200 May ;; We find out
+text @true It was __@tr2* already true__ // on the date of our report
+--- @s1
+# The job is over, and __@ti2 we still act__
+svg h=300
+<trail y="150" stops="s1 170, s2 580, s3 1000, s4 1410" />
+<g data-at="s1"><icon name="message-circle" x="170" y="66" size="50" /><text class="sm" x="170" y="214" text-anchor="middle" hl="s1a">We talk<tspan x="170" dy="42">to management</tspan></text></g>
+<g data-at="s2"><icon name="file-pen" x="580" y="66" size="50" /><text class="sm" x="580" y="214" text-anchor="middle" hl="s2a">Do the statements<tspan x="580" dy="42">need revising?</tspan></text></g>
+<g data-at="s3"><icon name="megaphone" x="1000" y="66" size="50" /><text class="sm" x="1000" y="214" text-anchor="middle" hl="s3a">Is management<tspan x="1000" dy="42">telling the users?</tspan></text></g>
+<g data-at="s4"><icon name="hand" x="1410" y="66" size="50" /><text class="sm" x="1410" y="214" text-anchor="middle" hl="s4a*">If it isn't,<tspan x="1410" dy="42">we act</tspan></text></g>
+list plain
+- @stp We try to __@sp2 stop the use of our report__
+- @law And we think about __@lw2 a lawyer__
+```
+
+One last change. [rd] We dated our compilation report [rd2] February 10. [may] In May, we hear about [ti1] a room full of chairs. [flood] Water had ruined them back in December, and they're still on the balance sheet. [true] So it was [tr2] already true on the date of our report. [s1] The job's over, but [ti2] we can't just let it go. We [s1a] talk to management. [s2] We find out if the statements need [s2a] to be revised. [s3] If they do, is management [s3a] telling the people who rely on them? [s4] If it isn't, [s4a] we act. [stp] We tell management that we'll try to [sp2] stop people from using our report, [law] and we think about calling [lw2] a lawyer. All of that goes for a review, too.
+
+## Two jobs, side by side (recap)
+
+```screen
+# How the reader finds out
+recap
+- @r1 :shield-off: Assurance | __@z1* None__, in both jobs
+- @r2 :file-text: Preparation | No report, and a line on __@z2* each page__
+- @r3 :book-open-check: Compilation | __@z3* Read__ the statements, then a report
+- @r4 :link: Not independent | __@z4* Say so__ in a compilation report
+- @r5 :notebook-text: Notes left out | Allowed, if the __@z5* reader is told__
+- @r6 :triangle-alert: A known mistake | __@z6* A paragraph__, or we withdraw
+```
+
+So here are both jobs, side by side. [r1] The assurance is [z1] none, and none. [r2] A preparation has no report, so [z2] each page has to say it. [r3] In a compilation, we [z3] read the statements, and a report says it for us. [r4] If we aren't independent, we [z4] say so in the compilation report. In a preparation, we don't have to. [r5] The notes can be left out of both, as long as [z5] the reader is told, and nobody means to mislead. [r6] And if we know that a number is wrong, and management won't fix it, the compilation report gets [z6] one more paragraph, or we withdraw.
+
+## Where to go next (outro)
+
+So before you trust a page of numbers, look for the sentence that says what the CPA did. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we take the next step up, to a review, and to the odd sentence that it ends with. [date] See you there.

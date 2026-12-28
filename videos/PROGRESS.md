@@ -2,21 +2,21 @@
 
 As of December 28, 2026. All 561 scripts are written and checked. What is left is the voice, and the new format for the four sections that do not have it yet.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts and all 112 FAR scripts are in it now,** each checked by a second reader and with its pictures, and so are 11 of AUD's 98, whose rewrite is under way. 220 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts and all 112 FAR scripts are in it now,** each checked by a second reader and with its pictures, and so are 17 of AUD's 98, whose rewrite is under way. 226 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
 **FAR's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
-In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 220 rewritten videos have only been built and checked since, so the renders of those show the old scripts.
+In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 226 rewritten videos have only been built and checked since, so the renders of those show the old scripts.
 
 | Section | Scripts | Voiced | To voice | A few passages again | Credits, about |
 |---|---:|---:|---:|---:|---:|
 | FAR | 112 | 1 | 111 | None | None (Rob: $14) |
-| AUD | 98 | 55 | 43 | 3 | None (Rob: $12) |
+| AUD | 98 | 54 | 44 | 3 | None (Rob: $12) |
 | REG | 100 | 1 | 99 | None | None (Rob: $12) |
 | BAR | 94 | 5 | 89 | None | 139,000 |
 | ISC | 78 | 78 | None | None | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **561** | **145** | **416** | **3** | **255,000** |
+| **All** | **561** | **144** | **417** | **3** | **255,000** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
@@ -61,7 +61,7 @@ Only the passages that changed are voiced, which is why it costs so little. That
 for n in 0-1 5-2 7-2; do .venv/bin/python videos/narrate.py videos/aud/$n-*/ || break; done
 ```
 
-## To voice: 416 videos, about 255,000 credits and $38
+## To voice: 417 videos, about 255,000 credits and $38
 
 A video whose present words are voiced has a `captions.srt` beside its `script.md`, and one that waits does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
 
@@ -95,15 +95,17 @@ One of them tells a story that isn't over, so look it up again before you voice 
 | 15. Not-for-profits and governments | 8 of 8 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8 | 73,700 |
 | 16. Public companies, other bases, and ratios | 8 of 8 | 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8 | 74,900 |
 
-### AUD: 10 videos with Rob so far, about 84,000 characters
+### AUD: 16 videos with Rob so far, about 135,000 characters
 
-The section is being rewritten, a few videos at a time, and these are done. Don't voice the other 87: their words are about to change.
+The section is being rewritten, a few videos at a time, and these are done. Don't voice the other 81: their words are about to change.
 
 | Unit | To voice | Videos | Characters |
 |---|---:|---|---:|
 | 3. Accepting, documenting, and communicating | 2 of 7 | 3.1, 3.2 | 16,500 |
 | 5. Risk, fraud, and the law | 3 of 6 | 5.3, 5.4, 5.6 | 25,500 |
 | 6. Internal control | 5 of 10 | 6.1, 6.2, 6.8, 6.9, 6.10 | 42,200 |
+| 7. Evidence and data | 1 of 7 | 7.5 | 8,200 |
+| 15. Reviews, attestation, and government audits | 5 of 8 | 15.1, 15.2, 15.4, 15.7, 15.8 | 42,300 |
 
 ### REG: 99 videos with Rob, about 914,000 characters, or $12
 
