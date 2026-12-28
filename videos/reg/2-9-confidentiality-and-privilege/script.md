@@ -90,7 +90,7 @@ cards h=250
 - @f2 ![team] __@f2b Share it in his firm__ ;; With people // who work on it
 - @f3 ![gavel] __@f3b Obey a court order__ ;; Because it is // only confidential
 --- @bad
-# What if he __@ti3=yellow just tells somebody__?
+# What if he tells somebody, __@ti3=yellow or uses it__?
 buckets h=220
 - @g1 ![tax-return] __@g1b The tax law__
   - @g2 He pays __@g2b=yellow a penalty__
@@ -101,7 +101,7 @@ buckets h=220
 small AICPA: American Institute of Certified Public Accountants
 ```
 
-An insurance agent [ti1] calls Basil. [i1] The agent wants [i1b] Polar's tax return, to set a price. [i2] And the client already [i2b] said yes on the phone. Can Basil send it? [i3] Not yet. For tax return information, the law wants that yes [i3b] in writing. [doc] So the client [ti4] signs a consent. [y1a] It says that Basil may send [y1c] last year's return [y2a] to [y2c] this insurance agent, [y3a] and [y3c] the owner signs it. [y4a] Now he can [y4c] send that return, [y5a] but [y5c] nothing else, and to nobody else. [fre] There are a few things that he can do [ti2] without asking. [f1] He can [f1b] file the return, because that's why he has it. [f2] He can [f2b] share it in his firm, with the people who work on it. [f3] And he can [f3b] obey a court order. [bad] What if he [ti3] just tells somebody? [g1] Under [g1b] the tax law, [g2] he pays [g2b] a penalty, [g3] and it can even be [g3b] a crime. [g4] CPAs also have [g4b] the AICPA Code of Professional Conduct. [g5] It wants the client's consent, too. [g6] But a CPA may always answer [g6b] a valid summons, or show the files for [g6c] a review of his work, or an ethics investigation.
+An insurance agent [ti1] calls Basil. [i1] The agent wants [i1b] Polar's tax return, to set a price. [i2] And the client already [i2b] said yes on the phone. Can Basil send it? [i3] Not yet. For tax return information, the law wants that yes [i3b] in writing. [doc] So the client [ti4] signs a consent. [y1a] It says that Basil may send [y1c] last year's return [y2a] to [y2c] this insurance agent, [y3a] and [y3c] the owner signs it. [y4a] Now he can [y4c] send that return, [y5a] but [y5c] nothing else, and to nobody else. [fre] There are a few things that he can do [ti2] without asking. [f1] He can [f1b] file the return, because that's why he has it. [f2] He can [f2b] share it in his firm, with the people who work on it. [f3] And he can [f3b] obey a court order. [bad] What if he just tells somebody, [ti3] or uses it for himself? [g1] Under [g1b] the tax law, [g2] he pays [g2b] a penalty, [g3] and it can even be [g3b] a crime. [g4] CPAs also have [g4b] the AICPA Code of Professional Conduct. [g5] It wants the client's consent, too. [g6] But a CPA may answer [g6b] a valid summons, or show the files for [g6c] a review of his work, or an ethics investigation.
 
 ## Keep it safe, too (safe)
 
@@ -139,7 +139,7 @@ image cabinet-guard 1:1 w=480 | @bb Basil
 [right]
 big @n1 Federal law has __@n1b=yellow no general // privilege__ for accountants
 list plain
-- @n2 It has a limited one, for __@n2b* tax advice__
+- @n2 It has a limited one, for __@n2b* tax advice__: // the __@n5* tax practitioner privilege__
 - @n3 The advice can come from // a CPA, __@n3b an enrolled agent, or a lawyer__
 - @n4 It has to be __@n4b* a civil tax case__
 --- @aud
@@ -155,14 +155,14 @@ logo valero
 image refinery 1:1 w=480
 [right]
 list plain
-- @v1 A tax plan from its accountants // gave it __@v1b $105 million of losses__
+- @v1 A tax plan, made with its accountants, // gave it __@v1b $105 million of losses__
 - @v2 The IRS __@v2b wanted the accountants' papers__
 - @v4 It got __@v5 the ones still in dispute__
-big @v3 "There is no general // __@v3b=line accountant-client privilege__"
-small Valero Energy Corp. v. United States, federal appeals court in Chicago, 2009
+big @v3 The court: "there is no general // __@v3b=line accountant-client privilege__"
+small Valero Energy Corp. v. United States, // federal appeals court in Chicago, 2009
 ```
 
-Now the IRS wants the file. Basil's cabinet has [ti1] two kinds of papers. [m1] One is [m1b] a memo. The client asked him if it could deduct some new freezers, and he wrote back. That's [m1c] tax advice. [m2] The other is [m2b] his worksheets. They show how he got the numbers on [m2c] the return. [pri] Can [bb] Basil keep them shut? A CPA does have a privilege, but it's [ti2] a small one. [n1] Federal law has [n1b] no general privilege for accountants. [n2] It has a limited one, for [n2b] tax advice, [n3] from a CPA, [n3b] an enrolled agent, or a lawyer. [n4] And it only works in [n4b] a civil tax case, with the IRS or in a federal court. The law calls that noncriminal. [aud] So say that the IRS audits Polar, and [ti3] asks for everything. [r1] The memo is [r1b] tax advice, [r1c] so [r1d] no. The client can keep it shut. [r2] The worksheets are [r2b] for the return, [r2c] so [r2d] yes, he has to show those. [r3] And what about a letter that [r3b] promotes a tax shelter? [r3c] That's [r3d] a yes, too. [val] The energy company [ti4] Valero tried to keep its papers shut. [v1] A tax plan from its accountants had given it [v1b] $105 million of losses, [v2] and the IRS [v2b] wanted to see the accountants' papers. [v4] In 2009, a federal appeals court let the IRS have the ones that [v5] they were still fighting about. [v3] It said, quote, there is no general [v3b] accountant-client privilege.
+Now the IRS wants the file. Basil's cabinet has [ti1] two kinds of papers. [m1] One is [m1b] a memo. The client asked him if it could deduct some new freezers, and he wrote back. That's [m1c] tax advice. [m2] The other is [m2b] his worksheets. They show how he got the numbers on [m2c] the return. [pri] Can [bb] Basil keep them shut? A CPA does have a privilege, but it's [ti2] a small one. [n1] Federal law has [n1b] no general privilege for accountants. [n2] It has a limited one, for [n2b] tax advice, called the [n5] tax practitioner privilege. [n3] The advice can come from a CPA, [n3b] an enrolled agent, or a lawyer. [n4] And it only works in [n4b] a civil tax case, with the IRS or in a federal court. The law calls that noncriminal. [aud] So say that the IRS audits Polar, and [ti3] asks for everything. [r1] The memo is [r1b] tax advice, [r1c] so [r1d] no. The client can keep it shut. [r2] The worksheets are [r2b] for the return, [r2c] so [r2d] yes, he has to show those. [r3] And what about a letter that [r3b] promotes a tax shelter? [r3c] That's [r3d] a yes, too. [val] The energy company [ti4] Valero tried to keep its papers shut. [v1] A tax plan that it made with its accountants had given it [v1b] $105 million of losses, [v2] and the IRS [v2b] wanted to see the accountants' papers. [v4] In 2009, a federal appeals court let the IRS have the ones that [v5] they were still fighting about. [v3] It said, quote, there is no general [v3b] accountant-client privilege.
 
 ## Two investigators at the door (criminal)
 
@@ -222,30 +222,30 @@ list plain
 - @x0 The company was __@x0b in the oil business__
 - @x1 The papers showed // __@x1b which taxes it might still owe__
 - @x2 It told the auditor __@x2b=yellow to say no__
-small United States v. Arthur Young & Co., U.S. Supreme Court, 1984
+small United States v. Arthur Young & Co., // U.S. Supreme Court, 1984
 --- @pub
 # The Supreme Court __@ti3 said yes to the IRS__
 cards h=260
 - @x3 ![judge] The court ;; An auditor has "a // __@x3b=line public responsibility__"
 - @x4 ![shareholders] Shareholders ;; They __@x4b* count on the audit__
-text @x5 So the auditor does not work __@x5b=yellow only for the client__
+text @x5 So an auditor's papers have // __@x5b=yellow no privilege of their own__
 small United States v. Arthur Young & Co., U.S. Supreme Court, 1984
 ```
 
-The IRS doesn't just ask nicely. It can send [ti1] a summons, and that's an order. [j1] It says, show us [j1b] the books, [j2] or [j2b] come and answer our questions. [j3] And it can go to [j3b] anybody: the client, its bank, or its CPA. [j4] When Basil obeys it, he [j4b] doesn't break the AICPA Code. [ay] In the 1970s, the IRS was checking a company, and it wanted [ti2] the auditor's papers. [x0] The company was [x0b] in the oil business. [x1] The papers showed [x1b] which taxes it might still owe, and how likely that was. So they were a map for the IRS. [x2] The company told the auditor [x2b] to say no. [pub] In 1984, the Supreme Court [ti3] said yes to the IRS. [x3] It said that an auditor has, quote, a [x3b] public responsibility. [x4] Shareholders [x4b] count on the audit, [x5] so the auditor doesn't work [x5b] only for the client.
+The IRS doesn't just ask nicely. It can send [ti1] a summons, and that's an order. [j1] It says, show us [j1b] the books, [j2] or [j2b] come and answer our questions. [j3] And it can go to [j3b] anybody: the client, its bank, or its CPA. [j4] When Basil obeys it, he [j4b] doesn't break the AICPA Code. [ay] In the 1970s, the IRS was checking a company, and it wanted [ti2] the auditor's papers. [x0] The company was [x0b] in the oil business. [x1] The papers showed [x1b] which taxes it might still owe, and how likely that was. So they were a map for the IRS. [x2] The company told the auditor [x2b] to say no. [pub] In 1984, the Supreme Court [ti3] said yes to the IRS. [x3] It said that an auditor has, quote, a [x3b] public responsibility. [x4] Shareholders [x4b] count on the audit, so the auditor doesn't work only for the client. [x5] And the auditor's papers have [x5b] no privilege of their own.
 
 ## What a lawyer can change (kovel)
 
 ```screen
-# The lawyer __@ti1 cannot read the books__
+# The lawyer __@ti1 does not know accounting__
 [left 50]
 image explains-books 16:9 w=700 | @lc A new CPA | @ll The lawyer
 [right]
 list plain
-- @l1 So the lawyer __@l1b* hires a CPA__ // to explain them
+- @l1 So the lawyer __@l1b* hires a CPA__ // to explain the books
 - @l2 It is like hiring // __@l2b an interpreter__
 --- @cov
-# The lawyer's privilege __@ti2* covers that CPA, too__
+# The attorney-client privilege __@ti2* covers that CPA, too__
 svg h=540
 <g data-at="z1"><picture name="ice-cream" x="190" y="310" width="300" height="270" /><text x="190" y="376" text-anchor="middle" font-weight="500">Polar Inc.</text><text class="ax" x="190" y="426" text-anchor="middle">Needs legal advice</text></g>
 <road y="190" from="360" to="620" class="green" data-at="z2" />
@@ -257,7 +257,7 @@ small United States v. Kovel, federal appeals court in New York, 1961
 --- @lim
 # It __@ti3=yellow does not cover__ everything
 list ticks
-- (v@t1) @t1 The lawyer hires the CPA, __@t1b in a letter of its own__
+- (v@t1) @t1 The lawyer hires the CPA, __@t1b usually in a separate letter__
 - (v@t2) @t2 The CPA helps the lawyer __@t2b give legal advice__
 - (x@t3) @t3 The CPA __@t3b=yellow prepares the return__
 - (x@t4) @t4 The CPA gives __@t4b=yellow advice of its own__
@@ -268,7 +268,7 @@ cards h=300
 - @t7 ![laptop] __@t7b The new CPA__ ;; Helps the lawyer: // what they say __@t8* stays shut__
 ```
 
-In a criminal case, the client needs a lawyer. But this lawyer [ti1] can't read the books. [l1] So [ll] the lawyer [l1b] hires [lc] a CPA to explain them. [l2] It's like hiring [l2b] an interpreter. [cov] And when that's done right, the lawyer's privilege [ti2] covers that CPA, too. [z1] The client talks to [z2] the lawyer, [z3] and the lawyer needs the CPA to understand it. So what they say to each other stays shut, [z4] [z5] even in a criminal case. It's called a Kovel arrangement, after a case from 1961. [lim] But it [ti3] doesn't cover everything. [t1] The lawyer has to hire the CPA, [t1b] in a separate engagement letter. [t2] And the CPA has to be helping the lawyer [t2b] give legal advice. [t3] If the CPA [t3b] prepares the return, that isn't covered. [t4] And [t4b] the CPA's own tax advice isn't, either. [cpa2] That's why Polar has [ti5] two CPAs now. [t5] [t5b] Basil did the return, and his worksheets are [t6] open. [t7] [t7b] The new CPA only helps the lawyer, so what they say to each other [t8] stays shut. If Basil did both jobs, nobody could tell which was which.
+In a criminal case, the client needs a lawyer. But this lawyer [ti1] doesn't know accounting. [l1] So [ll] the lawyer [l1b] hires [lc] a CPA to explain the books. [l2] It's like hiring [l2b] an interpreter. [cov] And when that's done right, the lawyer's privilege, called the attorney-client privilege, [ti2] covers that CPA, too. [z1] The client talks to [z2] the lawyer, [z3] and the lawyer needs the CPA to understand it. So what they say to each other stays shut, [z4] [z5] even in a criminal case. It's called a Kovel arrangement, after a case from 1961. [lim] But it [ti3] doesn't cover everything. [t1] The lawyer has to hire the CPA, [t1b] usually in a separate engagement letter. [t2] And the CPA has to be helping the lawyer [t2b] give legal advice. [t3] If the CPA [t3b] prepares the return, that isn't covered. [t4] And [t4b] the CPA's own tax advice isn't, either. [cpa2] That's why Polar has [ti5] two CPAs now. [t5] [t5b] Basil did the return, and his worksheets are [t6] open. [t7] [t7b] The new CPA only helps the lawyer, so what they say to each other [t8] stays shut. If Basil did both jobs, nobody could tell which was which.
 
 ## Whose papers are they? (owns)
 

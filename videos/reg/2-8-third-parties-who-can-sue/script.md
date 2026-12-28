@@ -25,7 +25,7 @@ big @o1 The first portable computer // __@o2 for the mass market__
 list plain
 - @o3 It sold __@o4* $10 million a month__
 - @o5 Investors trusted its audit report, // and __@o6 put money in__
-small Bily v. Arthur Young & Co., California Supreme Court, 1992
+small Bily v. Arthur Young & Co., // California Supreme Court, 1992
 --- @bro
 # The report showed __@ti3 a small profit__
 timeline 0..12
@@ -41,7 +41,7 @@ image judge 1:1 w=480
 [right]
 big @c1 An auditor owes // "__@c2=line no general duty of care__" // to people who are not the client
 text @c3 That is __@c4 California's rule__, // and __@c5* not every state agrees__
-small Bily v. Arthur Young & Co., California Supreme Court, 1992
+small Bily v. Arthur Young & Co., // California Supreme Court, 1992
 ```
 
 When a CPA is careless, it isn't only the client who can sue. People who [ti1] never hired you can sue you, too. They're called third parties. It might be [a1] [a1b] a lender, [a2] [a2b] an investor, [a3] or [a3b] a supplier. They read your work, and they trusted it. [osb] Take [ti2] Osborne Computer. [o1] It made the first portable computer [o2] for the mass market, [o3] and by the fall of 1982, it was selling [o4] $10 million a month. [o5] Investors said that they'd trusted its audit report, and [o6] put money in. [bro] [b1] The report came out in February 1983. It showed [ti3] a small profit, and [b1b] everything looked fine. [b2] [b2b] Seven months later, [b3] the company was [b3b] bankrupt. [b4] A jury said that the auditor had been careless, and that it owed the investors [b5] about $4.3 million. [cal] Then, in 1992, California's highest court [ti4] took it all back. [c1] It said that an auditor owes, quote, [c2] no general duty of care to people who aren't the client. [c3] But that's [c4] California's rule, and [c5] not every state agrees. [title] In this video, we'll see [knew rings] what the accountant has to know about you, and the three rules that states use: [small middle] a narrow one, one in the middle, [wide] and a wide one. We'll also see [purpose] why the date matters, [fraud] what a lie changes, and [order] how to work a question.
@@ -111,7 +111,7 @@ list plain
 - @s1 The accountants checked the books // of __@s1b a rubber importer__
 - @s2 They handed over __@s2b 32 copies__
 - @s3 Nobody told them // __@s3b=yellow who would read those__
-small Ultramares Corp. v. Touche, New York's highest court, 1931
+small Ultramares Corp. v. Touche, // New York's highest court, 1931
 --- @los
 # One reader was __@ti2 a lender__
 [left 38]
@@ -124,8 +124,8 @@ list plain
 small Rounded. Ultramares Corp. v. Touche, 1931
 --- @quo
 # The court __@ti3=yellow said no__ to negligence
-table It would be "liability in an ... | What the court meant
-- @u1 "__@u1b=line indeterminate amount__ | @w4 No limit on __@w4+0.2 how much__
+table It feared "a liability in ... | What the court meant
+- @u1 an __@u1b=line indeterminate amount__ | @w4 No limit on __@w4+0.2 how much__
 - @u2 for an __@u2b=line indeterminate time__ | @w5 No limit on __@w5+0.2 how long__
 - @u3 to an __@u3b=line indeterminate class__" | @w6 No limit on __@w6+0.2 how many people__
 small Ultramares Corp. v. Touche, New York's highest court, 1931
@@ -204,7 +204,7 @@ timeline 0..12
 - @d3 6 w=400 March 20 ;; Stella __@d3b hands over her work__
 - @d4 span gray 6..10.4 __@d4b=yellow Too late__
 - @d5 10.4 w=400 April 10 ;; "Oh, and __@d5b for a supplier__"
-text @d6 She took on a risk for __@d7* the people she knew about__
+text @d6 Under the Restatement, she took on a risk // for __@d7* the people she knew about__
 --- @deal
 # It also has to be __@ti2 the same kind of deal__
 table What the bank used it for | Under the Restatement
@@ -213,7 +213,7 @@ table What the bank used it for | Under the Restatement
 - @e3 To __@e3b buy the whole company__ | @e3c ((@e3d=black No))
 ```
 
-Two details [ti0] can change the answer. [dt] One is [dt2] the date, [dl] and the other is [dl2] the deal. [d1] Start with the date. On March 1, the client tells Stella that the statements are [d1b] for a few investors. [d3] On March 20, she [d3b] hands over her work. [d5] And on April 10, the client says that they're [d5b] for a supplier, too. What counts is [ti1] what she knew by March 20, when she handed it over. [d2] So the investors [d2b] count, [d4] and for the supplier, it's [d4b] too late. [d6] When she handed it over, she took on a risk for [d7] the people she knew about, and nobody else. [deal] Then there's [ti2] the deal. The Restatement covers the deal that she knew about, or one much like it. [e1] So [e1b] the $80,000 loan [e1c] is [e1d] a yes. [e2] If the bank lent [e2b] $90,000 instead, [e2c] that's still [e2d] a yes, because it's almost the same loan. [e3] But if the bank used her numbers to [e3b] buy the whole company, [e3c] that's [e3d] a no. That's a very different risk.
+Two details [ti0] can change the answer. [dt] One is [dt2] the date, [dl] and the other is [dl2] the deal. [d1] Start with the date, under the Restatement. On March 1, the client tells Stella that the statements are [d1b] for a few investors. [d3] On March 20, she [d3b] hands over her work. [d5] And on April 10, the client says that they're [d5b] for a supplier, too. What counts is [ti1] what she knew by March 20, when she handed it over. [d2] So the investors [d2b] count, [d4] and for the supplier, it's [d4b] too late. [d6] When she handed it over, she took on a risk for [d7] the people she knew about, and nobody else. [deal] Then there's [ti2] the deal. The Restatement covers the deal that she knew about, or one much like it. [e1] So [e1b] the $80,000 loan [e1c] is [e1d] a yes. [e2] If the bank lent [e2b] $90,000 instead, [e2c] that's still [e2d] a yes, because it's almost the same loan. [e3] But if the bank used her numbers to [e3b] buy the whole company, [e3c] that's [e3d] a no. That's a very different risk.
 
 ## When it is more than a mistake (fraud)
 
@@ -239,7 +239,7 @@ stairs
 - @q1 Did Stella // __@q1b hide the debt__? | @q1+1 No > No fraud
 - @q2 Did Polar Inc. // __@q2b lose money__? | @q2+1 No > No claim
 - @q3 (no) Did it // __@q3b rely on them__? | @q4 No > __@q5=yellow* No claim__
-- @q6! (end) It can sue
+- (end) It can sue
 --- @lsn
 # The lender Ultramares __@ti4 got another chance__
 [left 38]
@@ -249,10 +249,10 @@ list plain
 - @l5 For negligence, __@l5b=yellow the answer was no__
 - @l6 For fraud, __@l6b* a new trial__
 big @l7 It can be fraud when the accountants // __@l7b did not really believe__ // their own report
-small Ultramares Corp. v. Touche, New York's highest court, 1931
+small Ultramares Corp. v. Touche, // New York's highest court, 1931
 ```
 
-Everything so far was about a careless mistake. [ss] Now say that Stella [ti1] saw the debt. [f1] If she [f1b] hides it, that's [f1c] fraud. [f2] Or say that the signs are obvious, and she [f2b] looks away. That's gross negligence, and it's treated as [f2c] constructive fraud, even if she never meant to fool anybody. [gat] For either one, [ti2] the circles are gone. [g5] Who can sue? [g6] Anybody who reasonably relied on her work, and lost money because of it. [g7] So that's the bank, the investor, [g7b] and the supplier, [g8] under any of the three rules. Stella owes [g8b] all of them, [g9] $135,000. [pol] One thing doesn't go away, though. Say that Polar bought shares, too, but it [ti3] never read the statements. [q1] Stella [q1b] hid the debt. [q2] And Polar [q2b] lost money. [q3] But did it [q3b] rely on her work? [q4] No, so it has [q5] no claim. [q6] You can't be fooled by something that you never read. [lsn] And do you remember that lender, Ultramares? In 1931, it [ti4] got another chance. [l5] For negligence, the court [l5b] said no. [l6] But it sent the fraud claim back for [l6b] a new trial. [l7] It said that an audit can be so careless that the accountants [l7b] didn't really believe their own report, and that can be fraud.
+Everything so far was about a careless mistake. [ss] Now say that Stella [ti1] saw the debt. [f1] If she [f1b] hides it, that's [f1c] fraud. [f2] Or say that the signs are obvious, and she [f2b] looks away. That's gross negligence, and it's treated as [f2c] constructive fraud, even if she never meant to fool anybody. [gat] For either one, [ti2] the circles are gone. [g5] Who can sue? [g6] Anybody who reasonably relied on her work, and lost money because of it. [g7] So that's the bank, the investor, [g7b] and the supplier, [g8] under any of the three rules. Stella owes [g8b] all of them, [g9] $135,000. [pol] One thing doesn't go away, though. Say that Polar bought shares, too, but it [ti3] never read the statements. [q1] Stella [q1b] hid the debt. [q2] And Polar [q2b] lost money. [q3] But did it [q3b] rely on her work? [q4] No, so it has [q5] no claim. You can't be fooled by something that you never read. [lsn] And do you remember that lender, Ultramares? In 1931, it [ti4] got another chance. [l5] For negligence, the court [l5b] said no. [l6] But it sent the fraud claim back for [l6b] a new trial. [l7] It said that an audit can be so careless that the accountants [l7b] didn't really believe their own report, and that can be fraud.
 
 ## How to work a question (order)
 
@@ -282,11 +282,11 @@ recap
 - @r12 :users: The Restatement | __@z2* A small group__ she knew about
 - @r13 :globe: Foreseeable users | __@z3* Anybody she could expect__
 - @r14 :calendar: When | __@z4* Before she hands over the work__
-- @r15 :eye-off: Fraud, or gross negligence | __@z5* Anybody who relied on it__
+- @r15 :eye-off: Fraud, or gross negligence | __@z5* Anybody who reasonably relied__
 - @r16 :book-open: Never read it | __@z6* No claim__
 ```
 
-Here's the whole thing. [r11] Ultramares is the smallest circle: [z1] a reader that she knew about, and what it was for. [r12] The Restatement adds [z2] a small group that she knew about. Most states use it. [r13] Foreseeable users is [z3] anybody she could expect. [r14] What counts is what she knew [z4] before she handed over the work. [r15] For fraud, or gross negligence, it's [z5] anybody who relied on it. [r16] And if you never read it, you have [z6] no claim.
+Here's the whole thing. [r11] Ultramares is the smallest circle: [z1] a reader that she knew about, and what it was for. [r12] The Restatement adds [z2] a small group that she knew about. Most states use it. [r13] Foreseeable users is [z3] anybody she could expect. [r14] What counts is what she knew [z4] before she handed over the work. [r15] For fraud, or gross negligence, it's [z5] anybody who reasonably relied on it. [r16] And if you never read it, you have [z6] no claim.
 
 ## Where to go next (outro)
 

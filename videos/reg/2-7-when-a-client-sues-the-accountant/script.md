@@ -25,7 +25,7 @@ big @big1 One of __@big2 the 25 largest banks__ // in the United States
 list plain
 - @cus Its largest customer, and some of // its own people, __@cus2 ran a fraud__
 - @aud Its auditor __@aud2=yellow missed it__
-small FDIC v. PricewaterhouseCoopers, federal court in Alabama, 2018
+small FDIC v. PricewaterhouseCoopers, // federal court in Alabama, 2018
 --- @jud
 # A judge looked at __@ti3 what PwC did__
 logo pwc
@@ -35,8 +35,8 @@ image dusty-files 1:1 w=480
 big @neg The judge: PwC was __@neg2* negligent__
 list plain
 - @loa In two years, it did not look at // __@loa2=yellow a single loan file__ of that customer
-- @int It left a key part of the deal // to "__@int2=line a college intern__"
-small FDIC v. PricewaterhouseCoopers, federal court in Alabama, 2018
+- @int It left working out a key part // of the deal to "__@int2=line a college intern__"
+small FDIC v. PricewaterhouseCoopers, // federal court in Alabama, 2018
 --- @bil
 # The bank's loss became __@ti4 PwC's bill__
 logo pwc
@@ -107,7 +107,7 @@ Cub Kites is angry, and it wants [ti1] $59,000 back. [tx] That's [tx2] $50,000 o
 ```screen
 # This time, Edith __@ti1 files on time__
 [left 38]
-image worried 1:1 w=480
+image marked-return 1:1 w=480
 [right]
 big @mis But she __@mis2=yellow misses an election__ // that Cub Kites Inc. should have made
 list plain
@@ -162,7 +162,7 @@ list plain
 big @u4 A reasonable choice // is __@u4b* not negligence__
 ```
 
-If you take one part away, there's no claim. Say that Edith finds the mistake, files an amended return, and gets [ti1] all $9,000 back. [k2] She did [k2b] breach her duty. [k3] And that [k3b] caused the extra tax. [k4] But is there [k4b] a loss now? [k5] No, so there's [k6] no claim, even though she was careless. [uns] Here's another one. A wrong answer [ti2] isn't always a breach. [u1] Say that the law [u1b] isn't settled on some question. [u2] Edith [u2b] reads both sides, tells the client about the risk, and makes a reasonable choice. [u3] Two years later, a court [u3b] goes the other way, and the client owes more tax. [u4] That's [u4b] not negligence. You judge her work by what she could know when she did it.
+If you take one part away, there's no claim. Say that Edith finds the mistake, files an amended return in time, and gets [ti1] all $9,000 back. [k2] She did [k2b] breach her duty. [k3] And that [k3b] caused the extra tax. [k4] But is there [k4b] a loss now? [k5] No, so there's [k6] no claim, even though she was careless. [uns] Here's another one. A wrong answer [ti2] isn't always a breach. [u1] Say that the law [u1b] isn't settled on some question. [u2] Edith [u2b] reads both sides, tells the client about the risk, and makes a reasonable choice. [u3] Two years later, a court [u3b] goes the other way, and the client owes more tax. [u4] That's [u4b] not negligence. You judge her work by what she could know when she did it.
 
 ## How far does the duty go? (duty)
 
@@ -180,7 +180,8 @@ doc Engagement letter ;; Edith and Cub Kites Inc.
 - @g3 She will not | __@g3b=line Audit the books__
 [right]
 big @hn If nothing looks wrong, // __@hn2* she does not owe this__
-text @hs A tax preparer __@hs2 does not have // to look for theft__
+text @hs A preparer __@hs2 does not have // to look for theft__
+text @pw PwC's job was different: __@pw2 an audit__
 --- @odd
 # But what if she __@ti2 sees something odd__?
 [left 38]
@@ -199,7 +200,7 @@ timeline 0..12
 - @t4 11 w=330 November ;; __@t4b The client finds out__
 text @t5 Edith owes __@t5b* $24,000__, and __@t5c=yellow not $54,000__
 --- @ten
-# A New York court __@ti4 said the same__
+# A New York court had __@ti4 a case like this__
 [left 38]
 image apartments 1:1 w=480
 [right]
@@ -208,10 +209,10 @@ list plain
 - @x2 They noted __@x2b missing invoices__, // and did not tell the client
 - @x3 The building's manager // __@x3b was stealing__
 big @x4 They __@x4b* had to pay__
-small 1136 Tenants' Corp. v. Max Rothenberg & Co., New York, 1971, affirmed in 1972
+small 1136 Tenants' Corp. v. Max Rothenberg & Co., // New York, 1971, affirmed in 1972
 ```
 
-How far does that duty go? Say that Cub Kites has [pk] [pk2] a bookkeeper who steals [ti1] $54,000, a little every month. [bk] And [bk2] Edith didn't catch it. Should she have? [let] Look at the engagement letter, because it says [ti5] how far her duty goes. [g1] She'll [g1b] prepare the return. [g2] The client will send her its records. [g3] And she won't [g3b] audit the books. [hn] So if nothing looks wrong, [hn2] she doesn't owe this. [hs] Somebody who only prepares the return [hs2] doesn't have to go and look for theft. [odd] But what if she [ti2] sees something odd? [jj] While Edith works on the return, [od1] she finds large checks, with [od2] no invoices. [od3] She writes it down [od4] in her notes, [od5] and she [od6] doesn't tell the client. Now she's in trouble. [tim] She owes what [ti3] a warning would have stopped. [t1] The bookkeeper had already taken [t1b] $30,000 [t2] when Edith [t2b] saw the checks in May. [t3] After that, [t3b] $24,000 more was gone [t4] before the client [t4b] found out. [t5] So Edith owes [t5b] $24,000, and [t5c] not $54,000. [ten] In the early 1970s, New York's courts [ti4] said the same. [x1] The accountants for an apartment building had [x1b] no engagement letter. They said that they'd only been hired to write up the books. [x2] In their own papers, they'd noted [x2b] missing invoices, and they never told the client. [x3] The building's manager [x3b] was stealing. [x4] They [x4b] had to pay. Without a letter, a court decides what the job was.
+How far does that duty go? Say that Cub Kites has [pk] [pk2] a bookkeeper who steals [ti1] $54,000, a little every month. [bk] And [bk2] Edith didn't catch it. Should she have? [let] Look at the engagement letter, because it says [ti5] how far her duty goes. [g1] She'll [g1b] prepare the return. [g2] The client will send her its records. [g3] And she won't [g3b] audit the books. [hn] So if nothing looks wrong, [hn2] she doesn't owe this. [hs] Somebody who only prepares the return [hs2] doesn't have to go and look for theft. [pw] PwC was different, because it was hired to do [pw2] an audit. [odd] But what if she [ti2] sees something odd? [jj] While Edith works on the return, [od1] she finds large checks, with [od2] no invoices. [od3] She writes it down [od4] in her notes, [od5] and she [od6] doesn't tell the client. Now she's in trouble. [tim] She owes what [ti3] a warning would have stopped. [t1] The bookkeeper had already taken [t1b] $30,000 [t2] when Edith [t2b] saw the checks in May. [t3] After that, [t3b] $24,000 more was gone [t4] before the client [t4b] found out. [t5] So Edith owes [t5b] $24,000, and [t5c] not $54,000. [ten] In the early 1970s, New York's courts had [ti4] a case like this. [x1] The accountants for an apartment building had [x1b] no engagement letter. They said that they'd only been hired to write up the books. [x2] In their own papers, they'd noted [x2b] missing invoices, and they never told the client. [x3] The building's manager [x3b] was stealing. [x4] They [x4b] had to pay. Without a letter, a court decides what the job was.
 
 ## The same words, three ways (lie)
 
@@ -227,14 +228,14 @@ list plain
 # One false sentence, and __@ti2 three claims__
 cards h=230
 - @m1 ![filing-pile] __@m1d* Negligence__ ;; She __@m1b mixed up // two clients__
-- @m2 ![vague] __@m2d* Constructive fraud__ ;; She __@m2b had no idea__, // and did not check
+- @m2 ![vague] __@m2d* Constructive fraud__ ;; She __@m2b ignored // clear signs__
 - @m3 ![edith-phone] __@m3d* Fraud__ ;; She __@m3b knew__ // it was not true
 text @gr In the middle: __@gr2 gross negligence__, // with __@gr3 no wish to deceive__
 --- @fiv
 # Fraud has __@ti3 five parts__
 list numbers
 - @f1 __@f1b A false statement__ that matters ;; "I filed it in April"
-- @f2 She __@f2b knew it was false__ ;; Called scienter
+- @f2 She __@f2b knew it was false__ ;; Scienter. Not caring counts, too
 - @f3 She wanted the client __@f3b to rely on it__ ;; So that it stops asking
 - @f4 It did, __@f4b with good reason__ ;; She is its CPA
 - @f5 And it __@f5b lost money__ ;; The penalties kept growing
@@ -246,7 +247,7 @@ table | Negligence | Fraud
 - @l3 __@l3b A limit__ in the letter, such as her fee | @l3c May hold | @l3d __@l3e=yellow* Generally does not hold__
 ```
 
-The third claim is about a lie. Go back to the late return. In June, the client calls, and [jn] Edith says, [ti1] "I filed it in April." [fal] That's [fal2] not true. [mnd] But what counts is [mnd2] what was in her mind, [thr] so one sentence can lead to [ti2] three claims. [m1] Maybe she [m1b] mixed up two clients. That's careless, so it's [m1d] negligence. [m3] Maybe she [m3b] knew it wasn't true. That's [m3d] fraud. [m2] And there's one in the middle. She [m2b] had no idea, and she didn't bother to check. That's [m2d] constructive fraud. [gr] It comes from [gr2] gross negligence. She was reckless about her duties. She [gr3] didn't mean to lie, but the law still treats it like fraud. [fiv] Real fraud has [ti3] five parts. [f1] [f1b] A false statement about something that matters. [f2] She [f2b] knew it was false, which the law calls scienter. Reckless is enough, too. [f3] She wanted the client [f3b] to rely on it. [f4] It did, and [f4b] with good reason. [f5] And it [f5b] lost money. [lim] Why do we care which one it is? Because fraud can [ti4] cost her more. [l1] The client gets its loss either way. [l2] There can also be [l2b] punitive damages, which are there to punish. [l2c] Being careless doesn't bring them, [l2d] but with fraud, [l2e] a court can add them on top. [l3] And say that the letter has [l3b] a limit, like "never more than my fee." [l3c] For a careless mistake, that may hold. [l3d] For fraud, it generally [l3e] doesn't.
+The third claim is about a lie. Go back to the late return. In June, the client calls, and [jn] Edith says, [ti1] "I filed it in April." [fal] That's [fal2] not true. [mnd] But what counts is [mnd2] what was in her mind, [thr] so one sentence can lead to [ti2] three claims. [m1] Maybe she [m1b] mixed up two clients. That's careless, so it's [m1d] negligence. [m3] Maybe she [m3b] knew it wasn't true. That's [m3d] fraud. [m2] And there's one in the middle. She [m2b] ignored clear signs that it wasn't filed. That's [m2d] constructive fraud. [gr] It comes from [gr2] gross negligence. She was reckless about her duties. She [gr3] didn't mean to lie, but the law still treats it like fraud. [fiv] Real fraud has [ti3] five parts. [f1] [f1b] A false statement about something that matters. [f2] She [f2b] knew it was false, which the law calls scienter. Not caring if it's true is enough, too. [f3] She wanted the client [f3b] to rely on it. [f4] It did, and [f4b] with good reason. [f5] And it [f5b] lost money. [lim] Why do we care which one it is? Because fraud can [ti4] cost her more. [l1] The client gets its loss either way. [l2] There can also be [l2b] punitive damages, which are there to punish. [l2c] Being careless doesn't bring them, [l2d] but with fraud, [l2e] a court can add them on top. [l3] And say that the letter has [l3b] a limit, like "never more than my fee." [l3c] For a careless mistake, that may hold. [l3d] For fraud, it generally [l3e] doesn't.
 
 ## When the client is partly to blame (fault)
 
@@ -282,10 +283,11 @@ image gavel 1:1 w=480
 big @y1 The same judge // __@y1b=yellow ruled against it__
 list plain
 - @y2 One rule: you cannot collect // for a wrong that __@y2b* your own side // took part in__
-small FDIC v. PricewaterhouseCoopers, federal court in Alabama, 2018
+- @y3 The FDIC __@y3b still won__
+small FDIC v. PricewaterhouseCoopers, // federal court in Alabama, 2018
 ```
 
-What if it's partly the client's fault? Say that Cub Kites sent Edith [ti0] the wrong sales numbers. [wn] They looked strange, and she used them anyway, so the return is wrong, and [wn2] it costs the client $40,000. [wc] The court says that Edith is [wc2] 70% to blame, [wb] and Cub Kites is [wb2] 30%. [cm] So how much does it [ti1] get back? [cm2] Most states use comparative negligence. [cm5] The client loses its own 30%, [cm3] and it still gets the other 70%, [cm4] or $28,000. [cn] [cn2] A few states use contributory negligence. [cn3] There, if the client is even a little to blame, it gets [cn4] nothing. [def] So Edith has [ti2] four defenses. [d1] There was [d1b] no breach, because her work was good enough. [d2] There was [d2b] no causation, because something else led to the loss. [d3] It was [d3b] the client's own fault, at least in part. [d4] Or it's [d4b] too late to sue. [par] Remember Colonial? Its [ti3] parent company sued PwC, too. [y1] The same judge [y1b] ruled against it. [y2] One of the rules was that you can't collect for a wrong that [y2b] your own side took part in.
+What if it's partly the client's fault? Say that Cub Kites sent Edith [ti0] the wrong sales numbers. [wn] They looked strange, and she used them anyway, so the return is wrong, and [wn2] it costs the client $40,000. [wc] The court says that Edith is [wc2] 70% to blame, [wb] and Cub Kites is [wb2] 30%. [cm] So how much does it [ti1] get back? [cm2] Most states use comparative negligence. [cm5] The client loses its own 30%, [cm3] and it still gets the other 70%, [cm4] or $28,000. [cn] [cn2] A few states use contributory negligence. [cn3] There, if the client is even a little to blame, it gets [cn4] nothing. [def] So Edith has [ti2] four defenses. [d1] There was [d1b] no breach, because her work was good enough. [d2] There was [d2b] no causation, because something else led to the loss. [d3] It was [d3b] the client's own fault, at least in part. [d4] Or it's [d4b] too late to sue. [par] Taking part in a wrong is worse than sending a wrong number. Remember Colonial? Its [ti3] parent company sued PwC, too. [y1] The same judge [y1b] ruled against it. [y2] One of the rules was that you can't collect for a wrong that [y2b] your own side took part in. [y3] The {FDIC|F D I C} [y3b] still won, though.
 
 ## The whole thing on one screen (recap)
 
@@ -294,13 +296,13 @@ What if it's partly the client's fault? Say that Cub Kites sent Edith [ti0] the 
 recap
 - @r1 :file-text: A broken promise | __@z1* Contract, breach, and loss__
 - @r2 :triangle-alert: A careless mistake | __@z2* Duty, breach, causation, damages__
-- @r3 :message-circle: A lie | __@z3* Punitive damages__, and no limit
+- @r3 :message-circle: A lie | __@z3* Punitive damages__, and rarely a limit
 - @r4 :calculator: How much | __@z4* Only what the mistake cost__
 - @r5 :eye: Something odd | __@z5* Tell the client__, whatever the job is
 - @r6 :scale: The client's own fault | __@z6* Less, or nothing__
 ```
 
-Here's the whole thing. [r1] For a broken promise, show [z1] the contract, the breach, and the loss. [r2] For a careless mistake, there are four parts: [z2] duty, breach, causation, and damages. [r3] A lie can bring [z3] punitive damages, and a limit in the letter generally won't help. [r4] The client gets [z4] only what the mistake cost. [r5] If something looks odd, [z5] tell the client, whatever the job is. [r6] And if it's partly the client's own fault, it gets [z6] less, or nothing.
+Here's the whole thing. [r1] For a broken promise, show [z1] the contract, the breach, and the loss. [r2] For a careless mistake, there are four parts: [z2] duty, breach, causation, and damages. [r3] A lie can bring [z3] punitive damages, and a limit in the letter generally won't help. [r4] For a mistake, the client gets [z4] only what it cost. [r5] If something looks odd, [z5] tell the client, whatever the job is. [r6] And if it's partly the client's own fault, it gets [z6] less, or nothing.
 
 ## Where to go next (outro)
 
