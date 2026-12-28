@@ -55,7 +55,10 @@ ASK_AT = 900_000  # characters sent in all, a little under $12: ask the project'
 SENT = KEPT.parent / "voxtral-characters.txt"  # how many were in each request
 
 LEAD_IN = 3.0  # silence before the first word, while the title card shows
-SCENE_GAP = 1.1  # between scenes
+SCENE_GAP = 1.1  # between scenes, at least
+# A slide stays a little after its last sentence, so there is time to take it in: this long after the last word, and
+# after the last thing that came onto it. The next slide is there this long before its first word.
+READ, SEEN, AHEAD = 1.5, 2.8, 0.45
 TAIL = 3.0  # after the last word
 LOUDNESS = -16  # LUFS
 CAPTION_LENGTH = 74  # characters in one caption, over two lines
@@ -247,7 +250,9 @@ def read_script(path: Path) -> list[dict]:
             for name in re.split(r", | to ", item):
                 if name.strip() not in cues:
                     raise SystemExit(f"{scene_id}: '{name}' is on screen but has no cue in the narration")
-        scenes.append({"id": scene_id, "parts": parts})
+        # The cues that put another slide on the screen: a board's, and the list of the video's parts
+        turns = set(re.findall(r"^---\s*@([a-z]\w*)", body, flags=re.M | re.I)) | ({"title"} if scene_id == "hook" else set())
+        scenes.append({"id": scene_id, "parts": parts, "turns": turns})
     return scenes
 
 
@@ -478,6 +483,15 @@ def captions_for(texts, starts, start, end):
     return [(times[i], times[i + 1], line) for i, (_, line) in enumerate(pieces)]
 
 
+def quietest(clip, start: float, end: float) -> int:
+    """The sample to cut a recording at, between the end of one sentence and the start of the next."""
+    a, b, wide = int(start * RATE), int(end * RATE), int(0.03 * RATE)
+    if b - a <= wide:
+        return max(b - int(0.01 * RATE), 0)
+    power = np.convolve(np.asarray(clip[a:b], np.float64) ** 2, np.ones(wide), "valid")
+    return a + int(np.argmin(power)) + wide // 2
+
+
 def two_lines(text: str) -> str:
     if len(text) <= 42:
         return text
@@ -515,8 +529,10 @@ def main(folder: Path, draft: bool):
         now += len(track[-1]) / RATE
 
     silence(LEAD_IN)
-    for scene in scenes:
+    for number, scene in enumerate(scenes):
         begin, cues[scene["id"]] = now, {}
+        said = seen = now  # when the last word ended, and when the last thing came onto the slide
+        hold = lambda: max(READ, SEEN - (said - seen)) + AHEAD
         for kind, run in passages(scene["parts"]):
             if kind == "pause":
                 cues[scene["id"]]["pause"] = round(now, 3)
@@ -535,23 +551,43 @@ def main(folder: Path, draft: bool):
                     lines.append((begins, len(texts)))
             clip, starts, ends = voice.speak(texts)
             for name, index in waiting:
-                cues[scene["id"]][name] = round(now + (starts + [len(clip) / RATE])[index], 3)
+                starting = starts[index] if index < len(starts) else len(clip) / RATE
+                if name not in scene["turns"]:
+                    cues[scene["id"]][name] = round(now + starting, 3)
+                    seen = now + starting
+                    continue
+                if index:
+                    said = now + ends[index - 1]
+                # The slide before this one gets its time, unless this one comes in the middle of a sentence.
+                more = hold() - (now + starting - said)
+                if more > 0 and (index == 0 or re.search(r"[.?!:]\"?$", texts[index - 1])):
+                    cut, still, ramp = quietest(clip, ends[index - 1], starting) if index else 0, np.zeros(round(more * RATE), np.float32), int(0.008 * RATE)
+                    before, following = clip[:cut].copy(), clip[cut:].copy()
+                    if cut:
+                        before[-ramp:] *= np.linspace(1, 0, len(before[-ramp:]))
+                        following[:ramp] *= np.linspace(0, 1, len(following[:ramp]))
+                    clip = np.concatenate([before, still, following])
+                    starts, ends = ([t + len(still) / RATE if n >= index else t for n, t in enumerate(times)] for times in (starts, ends))
+                    starting += len(still) / RATE
+                    starting -= AHEAD - 0.2  # build.mjs takes the old slide away 0.2 seconds before the cue
+                cues[scene["id"]][name] = round(now + starting, 3)
+                seen = now + starting
             for a, b in lines:
                 captions += captions_for(texts[a:b], [t - starts[a] for t in starts[a:b]], now + starts[a], now + ends[b - 1])
             track.append(clip)
+            said = now + ends[-1]
             now += len(clip) / RATE
         spans.append([scene["id"], begin, now])
-        silence(SCENE_GAP)
-    silence(TAIL - SCENE_GAP)
+        silence(TAIL if number == len(scenes) - 1 else max(SCENE_GAP, hold() - (now - said)))
 
     audio = np.concatenate(track)
     save(audio, out / "narration.wav")
 
     # Scenes change in the middle of the gap between them, on a whole frame.
     total = round(np.ceil(len(audio) / RATE / FRAME) * FRAME, 3)
-    edges = [round(round((spans[0][1] - 0.45) / FRAME) * FRAME, 3)]  # the title card has the time before this
+    edges = [round(round((spans[0][1] - AHEAD) / FRAME) * FRAME, 3)]  # the title card has the time before this
     for (_, _, end), (_, begin, _) in zip(spans, spans[1:]):
-        edges.append(round(round((begin - 0.45) / FRAME) * FRAME, 3))
+        edges.append(round(round((begin - AHEAD) / FRAME) * FRAME, 3))
     edges.append(total)
     timing = {name: (edges[i], round(edges[i + 1] - edges[i], 3)) for i, (name, _, _) in enumerate(spans)}
 

@@ -5,6 +5,7 @@ subtitle: From a falling cash balance to the words in the report
 bear: piggy
 voice: Rob
 marks: circle highlight
+spoken: shine
 links: Going Concern: the chapter, practice questions, and simulations
 ---
 
@@ -101,13 +102,13 @@ chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 Nov
 - @beg dot dark 0,900000 at=0.25,960000 ;; $900,000
 - @rate! note 4.4,700000 ;; $70,000 less a month
 - @nov! ring date 8
-- @bal! arrow 8.95,560000 8.14,378000 ;; $340,000
-- @due! arrow 5.75,-265000 6.74,-512000 bend=-0.2 ;; The loan comes due
+- @bal! arrow 9,625000 8,340000 ;; $340,000
+- @due! arrow 5.75,-265000 date 8 bend=0.3 ;; The loan comes due
 - @owes! span 8,322000 8,-42000 dx=-88 ;; $400,000 owed
 - @zero! ring 8,0
 - @short! (ring@amount) dot dark 12,-340000 at=8.9,-370000 ;; $340,000 short
 - @within! ring date 12
-- @doubt! (hl@doubt+0.3) arrow 10.4,250000 10.4,-26000 over=1 bend=-0.12 ;; Substantial doubt
+- @doubt! (hl@doubt+0.3) arrow 10.5,190000 10.5,-100000 over=1 bend=-0.1 gap=0 ;; Substantial doubt: // it probably can't pay
 ```
 
 So we draw it. [beg] Koala has $900,000 on March 15, [l1] and it loses [rate] $70,000 a month. By [nov] November 15, eight months later, it's down to [bal] $340,000. [due] And that's the day that the loan comes due. [l2] Koala owes [owes] $400,000, and it doesn't have it. [zero] The line goes through zero. [l3] Four months after that, at the end of our year, [short] it would be [amount] $340,000 short. That's well inside [within] the period, for us, and for the PCAOB. So the signs do raise [doubt] substantial doubt. But we aren't finished, because Koala's management has some plans.
@@ -138,8 +139,8 @@ chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 Nov
 - @old hline gray 0
 - @old line gray 0,900000 8,340000 8,-60000 12,-340000 ;; Without her money
 - @up line green 0,900000 7,410000 7,810000 8,740000 8,340000 12,60000 dur=3
-- @jump! arrow 5.5,905000 6.86,815000 ;; Her $400,000
-- @paid! arrow 9.0,690000 8.14,585000 ;; The loan is paid
+- @jump! arrow 5.5,905000 7,810000 ;; Her $400,000
+- @paid! arrow 9.1,690000 8,560000 ;; The loan is paid
 - @left (ring@sixty) dot green 12,60000 at=10.2,300000 ;; $60,000 left
 --- @but
 # What if her shares were already pledged?

@@ -50,14 +50,19 @@ export function highlight({ x, y, w, h }, { seed = "", padX = 6, top = 0.1, foot
   return over.slice(1).map((b, i) => { const more = i + 2 < over.length ? 1 : 0; return `<path d="M${round(over[i][0])} ${round(over[i][1])}L${round(b[0] + more)} ${round(b[1])}L${round(under[i + 1][0] + more)} ${round(under[i + 1][1])}L${round(under[i][0])} ${round(under[i][1])}Z"/>`; }).join("");
 }
 
-/** From one point to another, bent to one side, with a head at its tip, or at both ends. */
-export function arrow([x1, y1], [x2, y2], { weight = 5, seed = "", bend = 0.16, both = false, head = 24 } = {}) {
-  const r = random(`${seed}${round(x1 + y2)}`), long = Math.hypot(x2 - x1, y2 - y1), mx = (x1 + x2) / 2 - (y2 - y1) * bend, my = (y1 + y2) / 2 + (x2 - x1) * bend, p = r() * 6;
+/** From one point to another, bent to one side, with a head at its tip, or at both ends. With "stop", a box, the arrow is
+    aimed at the middle of the box and ends at its edge, so its head always points at what it is about. */
+export function arrow([x1, y1], [x2, y2], { weight = 5, seed = "", bend = 0.16, both = false, head = 24, stop = null } = {}) {
+  const r = random(`${seed}${round(x1 + y2)}`), mx = (x1 + x2) / 2 - (y2 - y1) * bend, my = (y1 + y2) / 2 + (x2 - x1) * bend, p = r() * 6;
   const at = (u) => [(1 - u) ** 2 * x1 + 2 * u * (1 - u) * mx + u * u * x2, (1 - u) ** 2 * y1 + 2 * u * (1 - u) * my + u * u * y2 + 0.8 * Math.sin(u * 8 + p)];
-  const count = Math.max(14, Math.round(long / 10)), shaft = Array.from({ length: count + 1 }, (_, i) => at(i / count));
-  const barbs = ([tx, ty], [bx, by]) => { // two short strokes that end at the tip
-    const way = Math.atan2(by - ty, bx - tx), size = Math.min(head, long * 0.4);
-    return [0.5 + r() * 0.08, -0.46 - r() * 0.08].map((turn) => { const end = [tx + size * Math.cos(way + turn), ty + size * Math.sin(way + turn)]; return pieces([0, 1, 2, 3, 4].map((i) => [tx + ((end[0] - tx) * i) / 4, ty + ((end[1] - ty) * i) / 4]), weight); }).join("");
+  const inside = ([x, y]) => stop && x > stop.x && x < stop.x + stop.w && y > stop.y && y < stop.y + stop.h;
+  let end = 1;
+  while (end > 0.3 && inside(at(end))) end -= 0.004;
+  const long = Math.hypot(at(end)[0] - x1, at(end)[1] - y1), count = Math.max(14, Math.round(long / 10)), shaft = Array.from({ length: count + 1 }, (_, i) => at((i / count) * end));
+  const size = Math.min(head, long * 0.4);
+  const barbs = (path) => { // two short strokes that end at the tip, on either side of the way the shaft comes in
+    const [tx, ty] = path[0], [bx, by] = path.find(([x, y]) => Math.hypot(x - tx, y - ty) >= size * 0.9) ?? path.at(-1), way = Math.atan2(by - ty, bx - tx);
+    return [0.5 + r() * 0.08, -0.46 - r() * 0.08].map((turn) => { const tail = [tx + size * Math.cos(way + turn), ty + size * Math.sin(way + turn)]; return pieces([0, 1, 2, 3, 4].map((i) => [tx + ((tail[0] - tx) * i) / 4, ty + ((tail[1] - ty) * i) / 4]), weight); }).join("");
   };
-  return pieces(shaft, weight, p) + barbs(shaft.at(-1), at(0.86)) + (both ? barbs(shaft[0], at(0.14)) : "");
+  return pieces(shaft, weight, p) + barbs([...shaft].reverse()) + (both ? barbs(shaft) : "");
 }

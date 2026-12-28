@@ -12,6 +12,8 @@
   const CIRCLE = 0.22; // where a mark will go
   const GRAY = "rgb(96, 103, 112)", INK = "#1c1e21";
   const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .ink";
+  const STYLE = document.getElementById("root").dataset.spoken ?? ""; // how the line that the voice is on lights up
+  const WAKES = /read/.test(STYLE) ? 0.01 : 0.45; // how long a part takes to turn black
   const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
   /** Moves a part along its path, again and again, for as long as the board is up. */
   const again = (el, t, until, run, d) => {
@@ -52,6 +54,73 @@
   // part that wakes keeps the same strength throughout.
   const wake = (u) => (FAINT ** (1 - u) - FAINT) / (1 - FAINT);
   const rest = (u) => (FAINT ** u - 1) / (FAINT - 1);
+  /** Puts each word of a line in a span of its own, which knows how far along the line it is. */
+  const prepare = (line) => {
+    const words = [], shapes = [];
+    for (const text of line.texts) {
+      const parent = text.parentElement, drawn = parent.closest("svg text");
+      if (drawn) { if (!shapes.includes(drawn)) shapes.push(drawn); continue; }
+      for (const word of text.textContent.split(/(\s+)/)) {
+        if (!word.trim()) { text.before(word); continue; }
+        const span = document.createElement("span");
+        span.className = `say ${STYLE}`; span.textContent = word;
+        text.before(span); words.push(span);
+      }
+      text.remove();
+    }
+    const at = words.map((w) => { const r = w.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; });
+    const left = Math.min(...at.map((r) => r.x)), top = Math.min(...at.map((r) => r.y));
+    let read = 0, long = 0; // a light passes over the whole line at a slant, or goes in the order the words are read
+    words.forEach((word, i) => { const from = /read/.test(STYLE) ? read : at[i].x - left + 0.6 * (at[i].y - top); word.style.setProperty("--from", `${from.toFixed(1)}px`); long = Math.max(long, from + at[i].w); read += at[i].w + 12; });
+    Object.assign(line, { words, at, long, shapes: shapes.map((text) => {
+      const box = text.getBBox(), base = fills.get(text), id = `say-${++grads}`, svg = text.closest("svg");
+      const stops = { read: [INK, UNREAD], greenread: [INK, "#00ab4f", UNREAD], green: [base, "#00c45a", base], magic: ["#73777d", INK, "#73777d"] }[STYLE] ?? [base, "#a9b0b8", base];
+      svg.insertAdjacentHTML("afterbegin", `<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="-9999" x2="-9998" y1="0" y2="0">${stops.map((c, i) => `<stop offset="${i / (stops.length - 1)}" stop-color="${c}" />`).join("")}</linearGradient>`);
+      return { text, base, id, box, grad: svg.querySelector(`#${id}`) };
+    }) });
+  };
+  const UNREAD = "#73777d";
+  let grads = 0;
+  const fills = new Map([...document.querySelectorAll(".board svg text")].map((el) => [el, getComputedStyle(el).fill]));
+  const light = (line, t, until) => {
+    const { words, shapes, at, long } = line, from = t + 0.3, wide = 170;
+    if (until - from < 0.45) return;
+    const set = (style, when) => words.length && tl.set(words, style, when);
+    /** Moves the light along: once, or again and again while the voice is on the line. */
+    const pass = (seconds, again, [a, b]) => {
+      for (let when = from; when < until - 0.45; when += seconds + again) {
+        if (words.length) tl.fromTo(words, { "--at": `${a}px` }, { "--at": `${(long + b).toFixed(0)}px`, duration: seconds, ease: "none", immediateRender: false }, when);
+        for (const { grad, box } of shapes) tl.fromTo(grad, { attr: { x1: box.x + a - wide, x2: box.x + a + wide } }, { attr: { x1: box.x + box.width + b - wide, x2: box.x + box.width + b + wide }, duration: seconds, ease: "none", immediateRender: false }, when);
+        if (again === Infinity) break;
+      }
+    };
+    const fill = (on) => { set({ webkitTextFillColor: on ? "transparent" : "currentColor" }, on ? from : until); for (const { text, base, id } of shapes) tl.set(text, { fill: on ? `url(#${id})` : base }, on ? from : until); };
+    if (/^(shine|green|magic)$/.test(STYLE)) {
+      fill(true); pass(Math.max(0.9, (long + wide * 2) / 1150), 0.8, [-wide, wide]); fill(false);
+    } else if (/read/.test(STYLE)) {
+      fill(true); pass(Math.min(until - from - 0.3, Math.max(0.6, long / 520)), Infinity, [0, 160]); fill(false);
+    } else if (STYLE === "aurora") {
+      fill(true); fill(false);
+      if (words.length) {
+        tl.fromTo(words, { "--at": "0px" }, { "--at": `${Math.round((until - from) * 260)}px`, duration: until - from, ease: "none", immediateRender: false }, from);
+        tl.fromTo(words, { "--mix": "0%" }, { "--mix": "100%", duration: 0.45, ease: "none", immediateRender: false }, from);
+        tl.fromTo(words, { "--mix": "100%" }, { "--mix": "0%", duration: 0.4, ease: "none", immediateRender: false }, until - 0.4);
+      }
+    } else if (STYLE === "lift" && words.length) {
+      for (let when = from; when < until - 0.6; when += 2.6 + words.length * 0.05) words.forEach((word, i) => {
+        tl.fromTo(word, { top: 0 }, { top: -9, duration: 0.2, ease: "sine.out", immediateRender: false }, when + i * 0.06);
+        tl.fromTo(word, { top: -9 }, { top: 0, duration: 0.3, ease: "sine.in", immediateRender: false }, when + i * 0.06 + 0.2);
+      });
+    } else if (STYLE === "sheen" && words.length) {
+      const board = words[0].closest(".board"), row = words[0].closest("tr")?.getBoundingClientRect(), box = [Math.min(...at.map((r) => r.x)) - 18, Math.min(...at.map((r) => r.y)) - 8, Math.max(...at.map((r) => r.x + r.w)) + 18, Math.max(...at.map((r) => r.y + r.h)) + 8];
+      if (row) [box[0], box[1], box[2], box[3]] = [row.left - 18, row.top + 1, row.right, row.bottom - 1];
+      board.insertAdjacentHTML("beforeend", `<div class="band" style="left:${box[0]}px;top:${box[1]}px;width:${box[2] - box[0]}px;height:${box[3] - box[1]}px"><i></i></div>`);
+      const band = board.lastElementChild, over = box[2] - box[0];
+      tl.fromTo(band, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "none" }, from); tl.to(band, { opacity: 0, duration: 0.25, ease: "none" }, until - 0.1);
+      const seconds = Math.max(1.1, (over + 700) / 1000);
+      for (let when = from; when < until - 0.4; when += seconds + 0.35) tl.fromTo(band.firstElementChild, { x: -700 }, { x: over, duration: seconds, ease: "none", immediateRender: false }, when);
+    }
+  };
   let before; // the board before this one
   for (const board of document.querySelectorAll(".board")) {
     const start = Number(board.dataset.startAt), body = board.querySelector(".body");
@@ -98,7 +167,7 @@
     if (above) {
       tl.fromTo(el, { opacity: 1 }, { opacity: FAINT, duration: 0.45, ease: rest }, faint.get(above));
     } else tl.fromTo(el, { opacity: 0 }, { opacity: FAINT, duration: 0.5, ease: "none" }, start);
-    tl.fromTo(el, { opacity: FAINT }, { opacity: 1, duration: 0.45, ease: wake, immediateRender: false }, Math.max(t, above ? faint.get(above) + 0.45 : t));
+    tl.fromTo(el, { opacity: FAINT }, { opacity: 1, duration: WAKES, ease: wake, immediateRender: false }, Math.max(t, above ? faint.get(above) + 0.45 : t));
   }
   // Until its mark comes, a line shows a faint circle where the mark will go. It is plain, so it does not say which mark.
   for (const spot of document.querySelectorAll(".spot > i")) {
@@ -138,9 +207,30 @@
   for (const el of waiting) {
     const key = el.matches("text, tspan") ? "fill" : "color", t = wakes(el);
     if (inked.has(el) && inked.get(el) < t + 0.6) { inked.delete(el); gsap.set(el, { color: INK }); }
-    else tl.fromTo(el, { [key]: INK }, { [key]: "#606770", duration: 0.45, ease: "none" }, t);
+    else tl.fromTo(el, { [key]: INK }, { [key]: "#606770", duration: WAKES, ease: "none" }, t);
   }
   for (const [el, t] of inked) enter.ink(el, t);
+  // The line that the voice is on: a light passes over its words, again and again, until the voice moves on.
+  for (const board of STYLE ? document.querySelectorAll(".board:not(.outro)") : []) {
+    const lines = new Map(), ends = Number(board.dataset.endAt) - 0.3;
+    const owner = (el) => { let o = el?.closest("[data-t]"); while (o && (o.matches(SECRET) || o.closest("[aria-hidden]"))) o = o.parentElement.closest("[data-t]"); return o; };
+    const words = document.createTreeWalker(board.querySelector(".body") ?? board, NodeFilter.SHOW_TEXT), found = [];
+    while (words.nextNode()) if (words.currentNode.textContent.trim()) found.push(words.currentNode);
+    for (const text of found) {
+      const line = owner(text.parentElement);
+      if (!line || !("say" in line.dataset) || line.closest("thead, .legend, .stop")) continue;
+      const t = Number(line.dataset.t).toFixed(3);
+      if (!lines.has(t)) lines.set(t, { texts: [], turns: [Number(t)] });
+      lines.get(t).texts.push(text);
+    }
+    for (const mark of board.querySelectorAll(".ink[data-t]")) { // the voice may come back to a line
+      const line = owner(mark), own = line && lines.get(Number(line.dataset.t).toFixed(3));
+      if (own) own.turns.push(Number(mark.dataset.t));
+    }
+    const order = [...lines.values()].flatMap((line) => line.turns.map((t) => ({ t, line }))).sort((a, b) => a.t - b.t).filter((turn, i, all) => !i || all[i - 1].line !== turn.line);
+    for (const line of lines.values()) prepare(line);
+    order.forEach(({ t, line }, i) => light(line, t, Math.min(order[i + 1]?.t ?? ends, ends, t + 11)));
+  }
   for (const el of document.querySelectorAll("[data-out]")) tl.to(el, { opacity: 0, duration: Number(el.dataset.outd) || 0.26, ease: "power1.in" }, Number(el.dataset.out));
   window.__timelines = window.__timelines || {};
   window.__timelines.main = tl;

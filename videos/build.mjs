@@ -39,6 +39,7 @@ const scenes = source.split(/^## /m).slice(1).map((block) => {
 
 // ------------------------------------------------------------- cues and text
 const used = new Set();
+const cued = new Set(); // the times that something on screen is said, for the light on the words of the line that the voice is on
 let scene = null; // the scene being built
 let boardStart = 0;
 const seconds = (cue, offset = 0) => {
@@ -48,6 +49,7 @@ const seconds = (cue, offset = 0) => {
     return boardStart;
   }
   used.add(`${scene.id}.${cue}`);
+  cued.add((time + Number(offset)).toFixed(3));
   return time + Number(offset);
 };
 const CUE = /^@([a-z]\w*)([+-][\d.]+)?(!)?\s*/i;
@@ -74,8 +76,8 @@ const take = (text) => {
   return { time, flags, color: m?.[1], rest: rest.trim() };
 };
 /** The time a little after a part, for its label, which stays hidden with it if the part is. */
-const after = (time, gap) => (kept.has(time.toFixed(3)) && kept.add((time + gap).toFixed(3)), time + gap);
-const fx = (time, effect = "rise", duration) => ` data-t="${time.toFixed(3)}"${effect === "rise" ? "" : ` data-fx="${effect}"`}${duration ? ` data-d="${duration}"` : ""}${kept.has(time.toFixed(3)) ? " data-hide" : ""}`;
+const after = (time, gap) => { for (const times of [kept, cued]) if (times.has(time.toFixed(3))) times.add((time + gap).toFixed(3)); return time + gap; };
+const fx = (time, effect = "rise", duration) => ` data-t="${time.toFixed(3)}"${effect === "rise" ? "" : ` data-fx="${effect}"`}${duration ? ` data-d="${duration}"` : ""}${kept.has(time.toFixed(3)) ? " data-hide" : ""}${meta.spoken && cued.has(time.toFixed(3)) ? " data-say" : ""}`;
 const icons = join(REPO, "node_modules/lucide-react/dist/esm/icons");
 /** Phosphor's bicycle (MIT License, Copyright (c) 2020 Phosphor Icons), as lines on lucide's grid: lucide's own bike has a rider. */
 const EXTRA = { bicycle: '<circle cx="4.5" cy="15" r="3.75" /><circle cx="19.5" cy="15" r="3.75" /><path d="M4.5 15L9 9.1875H16.1M12.375 15L7.125 6H4.5M19.5 15L14.25 6H18a1.5 1.5 0 0 1 1.5 1.5" />' };
@@ -524,19 +526,23 @@ const BLOCKS = {
       if (noted) {
         const time = times[n], seed = `${scene.id}${n}`, ends = [...noted[2].matchAll(/(-?[\d.]+),(-?[\d.]+)/g)].map((m) => [x(+m[1]) + Number(oo.dx ?? 0), y(+m[2]) + Number(oo.dy ?? 0)]);
         const draws = (shape, how) => stroke(shape, time, { svg: true, stay: shape === "arrow", seed, ...how });
+        // "date 8" is the label on the axis at 8
+        const date = /(?:^| )date (-?[\d.]+)$/.exec(noted[2]), label = date && ticks.find(([v]) => v === +date[1])?.[1];
+        if (date && !label) return fail(`${scene.id}: the chart has no date at ${date[1]} for the pen`);
         let place = ends[0], anchor = oo.anchor ?? "start", late = 0;
         if (noted[1] === "ring") {
-          const date = /^date (-?[\d.]+)$/.exec(noted[2]), label = date && ticks.find(([v]) => v === +date[1])?.[1];
-          if (date && !label) return fail(`${scene.id}: the chart has no date at ${date[1]} to put a ring around`);
           const w = Number(oo.w ?? (date ? wideOf(label) : 70)), h = Number(oo.h ?? (date ? 40 : 56)), [cx, cy] = date ? [x(+date[1]), H - 30] : ends[0];
           html += draws("circle", { at: [{ x: cx - w / 2, y: cy - h / 2, w, h }], padX: date ? 26 : 12 });
           if (text) place = [cx + w / 2 + 34, cy + 13];
         } else if (noted[1] === "arrow") {
-          const [from, to] = ends, left = to[0] < from[0]; // its words stand where it starts, and it points away from them
-          html += draws("arrow", { at: [from, to], bend: Number(oo.bend ?? (left ? 0.16 : -0.16)) });
+          // Its words stand where it starts. It is aimed at the middle of its target, a point or a date, and stops just short of it.
+          const from = ends[0], to = date ? [x(+date[1]), H - 30] : ends[1], left = to[0] < from[0];
+          if (!to) return fail(`${scene.id}: an arrow needs two points, or a point and a date: ${item.rest}`);
+          const gap = Number(oo.gap ?? 16), w = (date ? wideOf(label) : 0) + gap * 2, h = (date ? 34 : 0) + gap * 2;
+          html += draws("arrow", { at: [from, to], bend: Number(oo.bend ?? (left ? 0.16 : -0.16)), ...(gap ? { stop: { x: to[0] - w / 2, y: to[1] - h / 2, w, h } } : {}) });
           anchor = oo.anchor ?? (left ? "start" : "end");
           place = [from[0] + (anchor === "start" ? 14 : -14), from[1] + 13];
-                  if (oo.over) [anchor, place] = ["middle", [from[0], from[1] - 20]]; // the words stand over the start of an arrow that points down
+          if (oo.over) [anchor, place] = ["middle", [from[0], from[1] - 20 - (text.split(" // ").length - 1) * LINE]]; // the words stand over the start of an arrow that points down
         } else if (noted[1] === "span") {
           html += draws("arrow", { at: ends, bend: 0, both: true });
           anchor = oo.anchor ?? "end"; late = 0.2;
@@ -1066,7 +1072,7 @@ const html = `<!doctype html>
     <link rel="stylesheet" href="kit.css" />
   </head>
   <body>
-    <div id="root"${WORDS === "yellow" ? ' class="yellow"' : ""} data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
+    <div id="root"${WORDS === "yellow" ? ' class="yellow"' : ""}${meta.spoken ? ` data-spoken="${meta.spoken}"` : ""} data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
       <audio id="voice" src="narration.wav" data-start="0" data-duration="${total}" data-track-index="0"></audio>
       ${strip}
       <div class="footer" data-out="${(lastScene.start - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>

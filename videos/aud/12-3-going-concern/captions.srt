@@ -31,844 +31,844 @@ a safe assumption,
 so somebody has to look ahead and check.
 
 8
-00:00:21,441 --> 00:00:24,381
+00:00:21,441 --> 00:00:24,341
 Management does it first,
 and then the auditor does.
 
 9
-00:00:24,381 --> 00:00:26,681
+00:00:25,891 --> 00:00:28,191
 Here's what it looks like
 when the answer is bad.
 
 10
-00:00:26,861 --> 00:00:29,249
+00:00:28,371 --> 00:00:30,759
 WeWork rents out shared offices,
 
 11
-00:00:29,249 --> 00:00:32,821
+00:00:30,759 --> 00:00:34,331
 and SoftBank once valued
 it at $40 billion.
 
 12
-00:00:32,821 --> 00:00:39,761
+00:00:34,331 --> 00:00:41,271
 In August 2023, it reported a loss of
 $397 million, for just one quarter.
 
 13
-00:00:39,761 --> 00:00:42,741
+00:00:41,271 --> 00:00:44,251
 It had $205 million in cash.
 
 14
-00:00:42,741 --> 00:00:43,961
+00:00:44,251 --> 00:00:45,471
 And it said that, quote,
 
 15
-00:00:43,961 --> 00:00:46,582
+00:00:45,471 --> 00:00:48,092
 "substantial doubt exists
 about the company's
 
 16
-00:00:46,582 --> 00:00:49,261
+00:00:48,092 --> 00:00:50,771
 ability to continue as a going concern."
 
 17
-00:00:49,261 --> 00:00:51,681
+00:00:50,771 --> 00:00:53,191
 Three months later, it
 filed for bankruptcy.
 
 18
-00:00:51,821 --> 00:00:55,338
+00:00:55,621 --> 00:00:59,138
 In this video, we'll see how far
 ahead you look, which signs matter,
 
 19
-00:00:55,338 --> 00:00:57,981
+00:00:59,138 --> 00:01:01,781
 and how you decide if
 a plan is good enough.
 
 20
-00:00:58,101 --> 00:01:01,541
+00:01:01,901 --> 00:01:05,341
 Then we'll look at what goes in the
 notes, and in the auditor's report.
 
 21
-00:01:02,486 --> 00:01:05,166
+00:01:06,933 --> 00:01:09,613
 We'll follow one company
 from start to finish.
 
 22
-00:01:05,166 --> 00:01:09,386
+00:01:09,613 --> 00:01:13,833
 Koala Inc. sells tents and hiking
 boots, and it isn't a public company.
 
 23
-00:01:09,386 --> 00:01:12,046
+00:01:13,833 --> 00:01:16,493
 We're its auditors, and
 every number checks out.
 
 24
-00:01:12,286 --> 00:01:16,446
+00:01:16,733 --> 00:01:20,893
 Today is March 15, and it
 has $900,000 in the bank.
 
 25
-00:01:16,446 --> 00:01:17,906
+00:01:20,893 --> 00:01:22,353
 But look a little longer.
 
 26
-00:01:17,906 --> 00:01:20,666
+00:01:22,353 --> 00:01:25,113
 It loses about $70,000 a month.
 
 27
-00:01:20,666 --> 00:01:24,466
+00:01:25,113 --> 00:01:28,913
 And in November, it has to
 pay back a loan of $400,000.
 
 28
-00:01:24,466 --> 00:01:25,597
+00:01:28,913 --> 00:01:30,044
 So the numbers are right,
 
 29
-00:01:25,597 --> 00:01:28,346
+00:01:30,044 --> 00:01:32,793
 and the company still might
 not live through the year.
 
 30
-00:01:29,227 --> 00:01:31,527
+00:01:34,414 --> 00:01:36,714
 First, how far do you look ahead?
 
 31
-00:01:31,527 --> 00:01:35,247
+00:01:36,714 --> 00:01:40,434
 Nobody can promise that a company will
 last forever, so there's a limit.
 
 32
-00:01:35,487 --> 00:01:39,067
+00:01:40,674 --> 00:01:44,254
 The balance sheet date
 is December 31, Year 1.
 
 33
-00:01:39,287 --> 00:01:42,887
+00:01:44,474 --> 00:01:48,074
 Koala's statements will be
 available to be issued on March 15.
 
 34
-00:01:43,127 --> 00:01:46,387
+00:01:48,314 --> 00:01:51,574
 Its management looks one year
 ahead from there, and so do we,
 
 35
-00:01:46,387 --> 00:01:48,507
+00:01:51,574 --> 00:01:53,694
 to March 15 of Year 3.
 
 36
-00:01:48,747 --> 00:01:52,840
+00:01:53,934 --> 00:01:58,026
 For a public company, the PCAOB starts
 the auditor's clock at the balance
 
 37
-00:01:52,840 --> 00:01:55,527
+00:01:58,026 --> 00:02:00,714
 sheet date, and it stops within one year.
 
 38
-00:01:55,527 --> 00:01:57,927
+00:02:00,714 --> 00:02:03,114
 That's December 31, Year 2.
 
 39
-00:01:58,167 --> 00:02:01,279
+00:02:03,354 --> 00:02:06,466
 But the company's own management
 still uses the longer period,
 
 40
-00:02:01,279 --> 00:02:02,667
+00:02:06,466 --> 00:02:07,854
 because that's GAAP.
 
 41
-00:02:03,007 --> 00:02:06,407
+00:02:08,194 --> 00:02:11,594
 And what if Koala's management
 only looked as far as December?
 
 42
-00:02:06,607 --> 00:02:09,627
+00:02:11,794 --> 00:02:14,814
 Then we ask it to keep going, to March 15.
 
 43
-00:02:09,627 --> 00:02:10,987
+00:02:14,814 --> 00:02:16,174
 We don't do it for them.
 
 44
-00:02:11,167 --> 00:02:13,603
+00:02:16,354 --> 00:02:18,790
 If it says no, we may not
 have enough evidence,
 
 45
-00:02:13,603 --> 00:02:16,947
+00:02:18,790 --> 00:02:22,134
 and that can lead to a qualified
 opinion, or a disclaimer.
 
 46
-00:02:17,735 --> 00:02:19,715
+00:02:23,709 --> 00:02:25,689
 How did we get worried about Koala?
 
 47
-00:02:19,715 --> 00:02:20,815
+00:02:25,689 --> 00:02:26,789
 We didn't go looking.
 
 48
-00:02:20,815 --> 00:02:22,255
+00:02:26,789 --> 00:02:28,229
 We were just doing the audit.
 
 49
-00:02:22,255 --> 00:02:24,935
+00:02:28,229 --> 00:02:30,909
 The income statements show
 three years of losses.
 
 50
-00:02:24,935 --> 00:02:26,355
+00:02:30,909 --> 00:02:32,329
 That's a bad trend.
 
 51
-00:02:26,355 --> 00:02:28,755
+00:02:32,329 --> 00:02:34,729
 The loan agreement gives
 us the date in November.
 
 52
-00:02:28,755 --> 00:02:30,055
+00:02:34,729 --> 00:02:36,029
 That's money trouble.
 
 53
-00:02:30,295 --> 00:02:32,688
+00:02:36,269 --> 00:02:38,661
 The minutes talk about a
 strike at the warehouse,
 
 54
-00:02:32,688 --> 00:02:34,495
+00:02:38,661 --> 00:02:40,469
 a problem inside the company.
 
 55
-00:02:34,495 --> 00:02:38,935
+00:02:40,469 --> 00:02:44,909
 And in January, the brand that sells
 best told Koala that it's leaving.
 
 56
-00:02:38,935 --> 00:02:40,635
+00:02:44,909 --> 00:02:46,609
 That one comes from outside.
 
 57
-00:02:41,095 --> 00:02:44,655
+00:02:48,159 --> 00:02:51,719
 Those are the four kinds of signs,
 and the exam has more of each.
 
 58
-00:02:44,655 --> 00:02:48,175
+00:02:51,719 --> 00:02:55,239
 For trends, look for cash going
 out faster than it comes in.
 
 59
-00:02:48,175 --> 00:02:50,374
+00:02:55,239 --> 00:02:57,438
 For money trouble, a missed loan payment,
 
 60
-00:02:50,374 --> 00:02:54,115
+00:02:57,438 --> 00:03:01,179
 or suppliers that stop giving
 credit, and want cash on delivery.
 
 61
-00:02:54,275 --> 00:02:56,875
+00:03:01,339 --> 00:03:03,939
 They're the ones who know
 if a company pays on time.
 
 62
-00:02:57,095 --> 00:03:00,155
+00:03:04,159 --> 00:03:07,219
 Inside, a company that
 depends on one project.
 
 63
-00:03:00,155 --> 00:03:03,881
+00:03:07,219 --> 00:03:10,945
 And outside, losing a big
 customer, a license, or a patent,
 
 64
-00:03:03,881 --> 00:03:05,275
+00:03:10,945 --> 00:03:12,339
 or getting sued.
 
 65
-00:03:05,395 --> 00:03:07,315
+00:03:12,459 --> 00:03:14,379
 No single one of them settles it.
 
 66
-00:03:07,315 --> 00:03:09,935
+00:03:14,379 --> 00:03:16,999
 Plenty of healthy companies
 lose money for a year.
 
 67
-00:03:09,935 --> 00:03:12,100
+00:03:16,999 --> 00:03:19,164
 You put them together,
 and ask one question:
 
 68
-00:03:12,100 --> 00:03:15,670
+00:03:19,164 --> 00:03:22,734
 is it probable that the company
 won't be able to pay what it owes,
 
 69
-00:03:15,670 --> 00:03:17,815
+00:03:22,734 --> 00:03:24,879
 when it's due, in the next year?
 
 70
-00:03:17,815 --> 00:03:20,135
+00:03:24,879 --> 00:03:27,199
 If it is, there's substantial doubt.
 
 71
-00:03:21,020 --> 00:03:22,100
+00:03:28,818 --> 00:03:29,898
 So we draw it.
 
 72
-00:03:22,260 --> 00:03:27,740
+00:03:30,058 --> 00:03:35,538
 Koala has $900,000 on March 15,
 and it loses $70,000 a month.
 
 73
-00:03:27,880 --> 00:03:33,100
+00:03:35,678 --> 00:03:40,898
 By November 15, eight months
 later, it's down to $340,000.
 
 74
-00:03:33,100 --> 00:03:35,420
+00:03:40,898 --> 00:03:43,218
 And that's the day that
 the loan comes due.
 
 75
-00:03:35,640 --> 00:03:39,040
+00:03:43,438 --> 00:03:46,838
 Koala owes $400,000,
 and it doesn't have it.
 
 76
-00:03:39,200 --> 00:03:40,780
+00:03:46,998 --> 00:03:48,578
 The line goes through zero.
 
 77
-00:03:41,100 --> 00:03:43,800
+00:03:48,898 --> 00:03:51,598
 Four months after that,
 at the end of our year,
 
 78
-00:03:43,800 --> 00:03:46,540
+00:03:51,598 --> 00:03:54,338
 it would be $340,000 short.
 
 79
-00:03:46,700 --> 00:03:50,820
+00:03:54,498 --> 00:03:58,618
 That's well inside the period,
 for us, and for the PCAOB.
 
 80
-00:03:51,220 --> 00:03:53,960
+00:03:59,018 --> 00:04:01,758
 So the signs do raise substantial doubt.
 
 81
-00:03:54,180 --> 00:03:58,150
+00:04:01,978 --> 00:04:05,948
 But we aren't finished, because
 Koala's management has some plans.
 
 82
-00:03:59,188 --> 00:04:02,008
+00:04:07,532 --> 00:04:10,352
 A plan only helps if it passes two tests.
 
 83
-00:04:02,008 --> 00:04:04,828
+00:04:10,352 --> 00:04:13,172
 It has to be probable that
 the plan will really happen.
 
 84
-00:04:04,928 --> 00:04:06,966
+00:04:13,272 --> 00:04:15,310
 And it has to be probable
 that it's enough to
 
 85
-00:04:06,966 --> 00:04:08,828
+00:04:15,310 --> 00:04:17,172
 get the company through the year.
 
 86
-00:04:09,228 --> 00:04:11,628
+00:04:17,572 --> 00:04:19,972
 Koala's management has three plans.
 
 87
-00:04:11,628 --> 00:04:15,248
+00:04:19,972 --> 00:04:23,592
 It'll ask the bank to extend the loan,
 and the bank is thinking it over.
 
 88
-00:04:15,388 --> 00:04:18,028
+00:04:23,732 --> 00:04:26,372
 A talk isn't a commitment,
 so that doesn't count.
 
 89
-00:04:18,288 --> 00:04:20,448
+00:04:26,632 --> 00:04:28,792
 If the bank had signed, it would.
 
 90
-00:04:20,668 --> 00:04:24,208
+00:04:29,012 --> 00:04:32,552
 It'll sell one of its stores for $500,000.
 
 91
-00:04:24,208 --> 00:04:27,948
+00:04:32,552 --> 00:04:36,292
 The store has been for sale for a
 year, and nobody has made an offer.
 
 92
-00:04:27,948 --> 00:04:30,988
+00:04:36,292 --> 00:04:39,332
 With no buyer, you can't
 count on that, either.
 
 93
-00:04:31,168 --> 00:04:34,168
+00:04:39,512 --> 00:04:42,512
 And the owner will put in $400,000.
 
 94
-00:04:34,168 --> 00:04:37,168
+00:04:42,512 --> 00:04:45,512
 This one's different, and it's
 the only one that counts.
 
 95
-00:04:37,448 --> 00:04:41,688
+00:04:47,062 --> 00:04:51,302
 When an owner or a parent company
 promises support, look for two things.
 
 96
-00:04:41,688 --> 00:04:42,748
+00:04:51,302 --> 00:04:52,362
 Do they mean it?
 
 97
-00:04:42,748 --> 00:04:46,168
+00:04:52,362 --> 00:04:55,782
 She signed a letter that says
 she'll pay by October 15.
 
 98
-00:04:46,168 --> 00:04:47,388
+00:04:55,782 --> 00:04:57,002
 And can they do it?
 
 99
-00:04:47,488 --> 00:04:49,297
+00:04:57,102 --> 00:04:58,912
 She has a million dollars in shares,
 
 100
-00:04:49,297 --> 00:04:51,408
+00:04:58,912 --> 00:05:01,022
 and she hasn't pledged them to anybody.
 
 101
-00:04:51,568 --> 00:04:52,708
+00:05:01,182 --> 00:05:02,322
 Now, is it enough?
 
 102
-00:04:53,008 --> 00:04:56,648
+00:05:02,622 --> 00:05:06,262
 Koala was going to be $340,000 short.
 
 103
-00:04:56,648 --> 00:05:01,388
+00:05:06,262 --> 00:05:11,002
 With her $400,000, it has
 $60,000 left at the end.
 
 104
-00:05:01,388 --> 00:05:04,008
+00:05:11,002 --> 00:05:13,622
 So this plan passes both tests.
 
 105
-00:05:04,924 --> 00:05:06,124
+00:05:15,233 --> 00:05:16,433
 Here it is on the chart.
 
 106
-00:05:06,124 --> 00:05:08,024
+00:05:16,433 --> 00:05:18,333
 This is the cash without her money.
 
 107
-00:05:08,164 --> 00:05:10,124
+00:05:18,473 --> 00:05:20,433
 And this is the cash with it.
 
 108
-00:05:10,124 --> 00:05:13,484
+00:05:20,433 --> 00:05:23,793
 In October, it jumps, in
 November, the loan is paid,
 
 109
-00:05:13,484 --> 00:05:16,904
+00:05:23,793 --> 00:05:27,213
 and at the end of our year,
 there's still $60,000.
 
 110
-00:05:16,904 --> 00:05:18,904
+00:05:27,213 --> 00:05:29,213
 So her plan takes the doubt away.
 
 111
-00:05:19,044 --> 00:05:22,444
+00:05:29,353 --> 00:05:32,753
 It's thin, but probable is
 the test, not comfortable.
 
 112
-00:05:22,744 --> 00:05:24,244
+00:05:34,303 --> 00:05:35,803
 Now change one fact.
 
 113
-00:05:24,344 --> 00:05:27,144
+00:05:35,903 --> 00:05:38,703
 Say that her shares were already
 pledged for another loan.
 
 114
-00:05:27,144 --> 00:05:28,284
+00:05:38,703 --> 00:05:39,843
 She still means it.
 
 115
-00:05:28,404 --> 00:05:31,588
+00:05:39,963 --> 00:05:43,147
 But she can't sell those shares,
 so her letter doesn't count,
 
 116
-00:05:31,588 --> 00:05:33,564
+00:05:43,147 --> 00:05:45,123
 and the substantial doubt is back.
 
 117
-00:05:34,004 --> 00:05:36,184
+00:05:45,563 --> 00:05:47,743
 A promise only helps when
 there's money behind it.
 
 118
-00:05:36,424 --> 00:05:39,352
+00:05:47,983 --> 00:05:50,911
 Whatever we decide, we get
 management's plans in writing,
 
 119
-00:05:39,352 --> 00:05:43,084
+00:05:50,911 --> 00:05:54,643
 in the representation letter, and
 we tell the board what we found.
 
 120
-00:05:43,831 --> 00:05:47,171
+00:05:56,200 --> 00:05:59,540
 Here's how strict that word
 "probable" is, in real life.
 
 121
-00:05:47,271 --> 00:05:51,512
+00:05:59,640 --> 00:06:03,881
 In August 2025, Kodak, the
 film and camera company,
 
 122
-00:05:51,512 --> 00:05:56,561
+00:06:03,881 --> 00:06:08,930
 had $155 million in cash, and
 a lot of debt to deal with.
 
 123
-00:05:56,691 --> 00:05:57,971
+00:06:09,060 --> 00:06:10,340
 It had a plan, too.
 
 124
-00:05:58,071 --> 00:05:59,980
+00:06:10,440 --> 00:06:12,349
 There was extra money in its pension plan,
 
 125
-00:05:59,980 --> 00:06:03,871
+00:06:12,349 --> 00:06:16,240
 and it would use that to pay off
 debt, and refinance the rest.
 
 126
-00:06:03,991 --> 00:06:06,771
+00:06:16,360 --> 00:06:19,140
 But parts of that plan
 were up to other people.
 
 127
-00:06:06,871 --> 00:06:09,391
+00:06:19,240 --> 00:06:21,760
 So Kodak said that its plans were, quote,
 
 128
-00:06:09,391 --> 00:06:13,634
+00:06:21,760 --> 00:06:26,003
 "not solely within Kodak's control,"
 and that meant they weren't probable
 
 129
-00:06:13,634 --> 00:06:14,951
+00:06:26,003 --> 00:06:27,320
 under U.S. GAAP.
 
 130
-00:06:15,091 --> 00:06:17,331
+00:06:27,460 --> 00:06:29,700
 It had to report substantial doubt.
 
 131
-00:06:17,531 --> 00:06:20,731
+00:06:29,900 --> 00:06:33,100
 Management believed in the plan,
 and it still didn't count.
 
 132
-00:06:20,851 --> 00:06:22,083
+00:06:33,220 --> 00:06:34,452
 And three months later,
 
 133
-00:06:22,083 --> 00:06:25,071
+00:06:34,452 --> 00:06:37,440
 Kodak reported that the
 problem was fully resolved.
 
 134
-00:06:25,251 --> 00:06:27,331
+00:06:37,620 --> 00:06:39,700
 So remember what this warning is.
 
 135
-00:06:27,331 --> 00:06:29,731
+00:06:39,700 --> 00:06:42,100
 It isn't a prediction that
 the company will fail.
 
 136
-00:06:29,911 --> 00:06:33,371
+00:06:42,280 --> 00:06:45,740
 WeWork ended up in
 bankruptcy, and Kodak didn't.
 
 137
-00:06:34,293 --> 00:06:35,873
+00:06:47,338 --> 00:06:48,918
 Now, who tells the readers?
 
 138
-00:06:35,873 --> 00:06:37,953
+00:06:48,918 --> 00:06:50,998
 Management goes first, in the notes.
 
 139
-00:06:38,073 --> 00:06:39,453
+00:06:51,118 --> 00:06:52,498
 And here's what people miss.
 
 140
-00:06:39,593 --> 00:06:41,544
+00:06:52,638 --> 00:06:54,590
 Even when the plans take the doubt away,
 
 141
-00:06:41,544 --> 00:06:43,400
+00:06:54,590 --> 00:06:56,445
 like the owner's money does for Koala,
 
 142
-00:06:43,400 --> 00:06:45,533
+00:06:56,445 --> 00:06:58,578
 there's still something to disclose.
 
 143
-00:06:45,533 --> 00:06:49,333
+00:06:58,578 --> 00:07:02,378
 The note says what caused the doubt,
 how serious management thinks it is,
 
 144
-00:06:49,333 --> 00:06:50,573
+00:07:02,378 --> 00:07:03,618
 and what the plans are.
 
 145
-00:06:50,573 --> 00:06:52,913
+00:07:03,618 --> 00:07:05,958
 If the plans fix the problem, that's all.
 
 146
-00:06:52,913 --> 00:06:55,112
+00:07:05,958 --> 00:07:08,158
 The note doesn't say
 there's substantial doubt,
 
 147
-00:06:55,112 --> 00:06:56,733
+00:07:08,158 --> 00:07:09,778
 because there isn't any now.
 
 148
-00:06:56,733 --> 00:07:00,633
+00:07:09,778 --> 00:07:13,678
 If the plans don't fix it, the note
 has to say so, in those words.
 
 149
-00:07:01,557 --> 00:07:03,557
+00:07:15,312 --> 00:07:17,312
 Then comes the auditor's report.
 
 150
-00:07:03,557 --> 00:07:05,277
+00:07:17,312 --> 00:07:19,032
 Say that the doubt is still there.
 
 151
-00:07:05,277 --> 00:07:06,457
+00:07:19,032 --> 00:07:20,212
 Here's the surprise.
 
 152
-00:07:06,577 --> 00:07:10,557
+00:07:20,332 --> 00:07:24,312
 If the note explains the problem
 properly, our opinion isn't modified.
 
 153
-00:07:10,557 --> 00:07:13,317
+00:07:24,312 --> 00:07:27,072
 The numbers are right, and
 the readers have been told.
 
 154
-00:07:13,437 --> 00:07:16,977
+00:07:27,192 --> 00:07:30,732
 We add a separate section, with its
 own heading, that points to the note.
 
 155
-00:07:17,097 --> 00:07:21,557
+00:07:30,852 --> 00:07:35,312
 And it has to use two phrases:
 "substantial doubt," and "going concern."
 
 156
-00:07:21,757 --> 00:07:23,912
+00:07:35,512 --> 00:07:37,667
 No softer words, like "it may be unable to
 
 157
-00:07:23,912 --> 00:07:26,297
+00:07:37,667 --> 00:07:40,052
 continue if it doesn't find a lender."
 
 158
-00:07:26,297 --> 00:07:29,556
+00:07:40,052 --> 00:07:43,311
 For a public company, it's a
 paragraph right after the opinion,
 
 159
-00:07:29,556 --> 00:07:31,637
+00:07:43,311 --> 00:07:45,392
 and the opinion is just as clean.
 
 160
-00:07:32,475 --> 00:07:33,715
+00:07:46,980 --> 00:07:48,220
 That was one ending.
 
 161
-00:07:33,715 --> 00:07:36,095
+00:07:48,220 --> 00:07:50,600
 There are others, and the exam likes them.
 
 162
-00:07:36,255 --> 00:07:40,176
+00:07:50,760 --> 00:07:54,681
 If the doubt is real, and the note
 doesn't say so, that breaks GAAP,
 
 163
-00:07:40,176 --> 00:07:43,015
+00:07:54,681 --> 00:07:57,520
 and the opinion is qualified or adverse.
 
 164
-00:07:43,155 --> 00:07:46,015
+00:07:57,660 --> 00:08:00,520
 If the plans take the doubt
 away, there's no section.
 
 165
-00:07:46,015 --> 00:07:47,835
+00:08:00,520 --> 00:08:02,340
 But we still check the note.
 
 166
-00:07:47,835 --> 00:07:50,016
+00:08:02,340 --> 00:08:04,521
 If Koala can't stay in business at all,
 
 167
-00:07:50,016 --> 00:07:53,375
+00:08:04,521 --> 00:08:07,880
 but its statements act as
 if it can, that's adverse.
 
 168
-00:07:53,475 --> 00:07:56,399
+00:08:07,980 --> 00:08:10,904
 If we can't get enough evidence,
 it's a limit on our work,
 
 169
-00:07:56,399 --> 00:07:58,815
+00:08:10,904 --> 00:08:13,320
 so it's qualified, or a disclaimer.
 
 170
-00:07:58,815 --> 00:08:01,758
+00:08:13,320 --> 00:08:16,263
 And if there was doubt last
 year, and it's gone this year,
 
 171
-00:08:01,758 --> 00:08:03,564
+00:08:16,263 --> 00:08:18,069
 last year's section isn't repeated,
 
 172
-00:08:03,564 --> 00:08:05,935
+00:08:18,069 --> 00:08:20,440
 even when both years are in the report.
 
 173
-00:08:06,115 --> 00:08:07,195
+00:08:20,620 --> 00:08:21,700
 There's one more.
 
 174
-00:08:07,195 --> 00:08:09,580
+00:08:21,700 --> 00:08:24,085
 When a company is about to close for good,
 
 175
-00:08:09,580 --> 00:08:11,799
+00:08:24,085 --> 00:08:26,304
 it stops using the going concern basis,
 
 176
-00:08:11,799 --> 00:08:14,185
+00:08:26,304 --> 00:08:28,690
 and its statements show what it expects to
 
 177
-00:08:14,185 --> 00:08:16,415
+00:08:28,690 --> 00:08:30,920
 collect and pay as it shuts down.
 
 178
-00:08:17,240 --> 00:08:19,160
+00:08:32,513 --> 00:08:34,433
 So, for a company like Koala.
 
 179
-00:08:19,160 --> 00:08:20,620
+00:08:34,433 --> 00:08:35,893
 Weigh the signs together.
 
 180
-00:08:20,620 --> 00:08:23,880
+00:08:35,893 --> 00:08:39,153
 Look one year ahead from the day
 that the statements are available.
 
 181
-00:08:23,980 --> 00:08:27,880
+00:08:39,253 --> 00:08:43,153
 For a public company, the auditor's
 year starts at the balance sheet.
 
 182
-00:08:27,880 --> 00:08:31,236
+00:08:43,153 --> 00:08:46,510
 There's substantial doubt if it's
 probable that the company can't pay its
 
 183
-00:08:31,236 --> 00:08:32,680
+00:08:46,510 --> 00:08:47,953
 debts as they come due.
 
 184
-00:08:32,860 --> 00:08:37,000
+00:08:48,133 --> 00:08:52,273
 A plan only counts if it's likely
 to happen, and likely to be enough.
 
 185
-00:08:37,160 --> 00:08:40,360
+00:08:52,433 --> 00:08:55,633
 The notes explain the cause
 and the plans, either way.
 
 186
-00:08:40,500 --> 00:08:43,487
+00:08:55,773 --> 00:08:58,761
 And if the doubt is still
 there, and the notes say so,
 
 187
-00:08:43,487 --> 00:08:46,440
+00:08:58,761 --> 00:09:01,713
 the opinion stays clean,
 with one more section.
 
 188
-00:08:47,300 --> 00:08:48,627
+00:09:03,329 --> 00:09:04,656
 So the numbers can all be right,
 
 189
-00:08:48,627 --> 00:08:51,180
+00:09:04,656 --> 00:09:07,209
 and there can still be
 something that you have to say.
 
 190
-00:08:51,180 --> 00:08:53,451
+00:09:07,209 --> 00:09:09,480
 The full chapter is free on cpabear.com,
 
 191
-00:08:53,451 --> 00:08:56,480
+00:09:09,480 --> 00:09:12,509
 along with practice
 questions and simulations.
 
 192
-00:08:56,480 --> 00:08:59,784
+00:09:12,509 --> 00:09:15,813
 In the next video, it's management's
 turn to put something in writing,
 
 193
-00:08:59,784 --> 00:09:01,920
+00:09:15,813 --> 00:09:17,949
 and our letter comes back with changes.
 
 194
-00:09:01,920 --> 00:09:02,720
+00:09:17,949 --> 00:09:18,749
 See you there.
