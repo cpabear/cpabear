@@ -3,219 +3,345 @@ number: 10.2
 title: Child, education, // and care credits
 subtitle: What stops at zero, and what comes back
 bear: graduate
+voice: Rob
+spoken: shine
+links: Tax Computation and Credits: the chapter, practice questions, and a simulation
 ---
 
-## More credits than tax (hook)
+## What a tax credit does (hook)
 
 ```screen
-[left 44]
-image kitchen-table 4:3 ;; Two parent bears at a kitchen table with tax papers, a small cub doing homework beside them, and grown twins in college sweatshirts leaning on their chairs
+# A credit comes off __@ti1 the tax itself__
+[left 38]
+image check 1:1 w=460
 [right]
-# How much do they get back?
-table 2026 | Amount
-- @a Tax before credits | $4,400
-- @b Credits | $9,250
-- @c The difference | $4,850
-text @ask Will they get a check for ==@ask+0.8 $4,850==?
+list plain
+- @h1 A deduction lowers // __@h1b=yellow the income that is taxed__
+- @h2 A credit takes away __@h2b* tax__, // dollar for dollar
+- @h3 Some credits even __@h3b* pay out the rest__
+--- @real
+# Some credits __@ti2 pay out__ after the tax is gone
+cap Credits for children and other dependents, in billions
+columns h=300 $
+- @m1 gray Taken off the tax | ((@m1b=black 84))
+- @m2 green Paid out past zero | ((@m2b 35))
+text @m3 Many families are __@m3b in both columns__
+small Rounded, from IRS Publication 4801, tax year 2023
+--- @e0
+# Other credits are __@ti3 for workers__, or for care
+cards h=280
+- @e1 ![pay-stubs] __@e1c Earned income credit__ ;; __@e1b $66 billion__, on 24 million returns
+- @e2 ![childcare] __@e2c Credit for care__ ;; __@e2b $3.5 billion__, on 6 million returns
+small Rounded, from IRS Publication 4801, tax year 2023
 ```
 
-Hazel and Cole have three kids, and they've just worked out their tax for 2026. [a] It's $4,400. [b] But they have credits, too. For the children, for college, and for after-school care, they come to $9,250. [c] That's $4,850 more than the tax. [ask] So is a check for $4,850 on the way? [title] No. There's a check, but it's smaller than that. In this video, we'll find each credit, and you'll see which ones can come back to you, and which ones stop at zero.
+A tax credit comes off [ti1] the tax itself. [h1] A deduction only lowers [h1b] the income that you're taxed on. [h2] A credit takes away [h2b] tax, dollar for dollar. [h3] And some credits don't stop when the tax is gone. They [h3b] pay out the rest. [real] [m1] On returns for 2023, the credits for children and other dependents took [m1b] $84 billion off people's tax. [m2] Then the child tax credit [ti2] paid out [m2b] $35 billion more, past zero. [m3] Many families are [m3b] in both columns. [e0] Other credits are [ti3] for people who work. [e1] The [e1c] earned income credit came to [e1b] $66 billion. [e2] And [e2c] the credit for care was only [e2b] $3.5 billion. That one stops at zero. [title] In this video, we'll [kinds] tell the two kinds of credit apart. Then we'll follow one family through [child] the credits for children, [shrink] how those shrink, [care] the credit for care, [college] the two for college, and [zero] what they get back. And we'll see [others] which other credits to know.
 
 ## Two kinds of credit (kinds)
 
 ```screen
-# What happens when the credit is bigger than the tax?
-svg h=590
-<g data-at="n"><text x="0" y="34" font-weight="500">Nonrefundable</text></g>
-<g data-at="tax" data-fx="fade"><column x="0" y="90" width="190" height="260" class="gray" /></g>
-<g data-at="tax"><text x="95" y="406" text-anchor="middle">Tax</text><text x="95" y="452" text-anchor="middle" class="ax">$1,000</text></g>
-<g data-at="c1" data-fx="fade"><column x="216" y="90" width="190" height="260" class="gray" /></g>
-<g data-at="c1"><text x="438" y="232">Credit: $1,500</text></g>
-<g data-at="lost" data-fx="fade"><column x="216" y="358" width="190" height="130" class="gray" /></g>
-<g data-at="lost"><text x="438" y="436" class="ax">$500 is lost</text></g>
-<path d="M0 354H640" stroke="var(--text)" stroke-width="4" /><text x="662" y="367">Zero</text>
-<g data-at="r"><text x="930" y="34" font-weight="500">Refundable</text></g>
-<g data-at="r" data-fx="fade"><column x="930" y="90" width="190" height="260" class="gray" /></g>
-<g data-at="r"><text x="1025" y="406" text-anchor="middle">Tax</text><text x="1025" y="452" text-anchor="middle" class="ax">$1,000</text></g>
-<g data-at="r+0.5" data-fx="fade"><column x="1146" y="90" width="190" height="260" class="gray" /></g>
-<g data-at="r+0.5"><text x="1368" y="232">Credit: $1,500</text></g>
-<g data-at="back" data-fx="fade"><column x="1146" y="358" width="190" height="130" class="green" /></g>
-<g data-at="back"><text x="1368" y="436">$500 comes back</text></g>
-<path d="M930 354H1570" stroke="var(--text)" stroke-width="4" /><text x="1592" y="367">Zero</text>
+# A credit is worth __@ti1 the same to everybody__
+table What $1,000 saves you | At 12% | At 22%
+- @d1 A deduction | ((@d1b=black $120)) | ((@d1c=black $220))
+- @d2 A credit | ((@d2b $1,000)) | ((@d2c $1,000))
+--- @big
+# What if the credit is __@ti2 bigger than the tax__?
+svg h=520
+<g data-at="n"><text x="0" y="34" font-weight="500" hl="nb*">Nonrefundable</text></g>
+<g data-at="tax" data-fx="fade"><column x="0" y="90" width="180" height="230" class="gray" /></g>
+<g data-at="tax"><text class="ax" x="90" y="378" text-anchor="middle">Tax</text><text class="ax" x="90" y="424" text-anchor="middle">$1,000</text></g>
+<g data-at="c1" data-fx="fade"><column x="206" y="90" width="180" height="230" class="gray" /></g>
+<g data-at="c1"><text x="414" y="220">Credit: $1,500</text></g>
+<g data-at="lost" data-fx="fade"><column x="206" y="328" width="180" height="115" class="gray" /></g>
+<g data-at="lost"><text x="414" y="400" hl="lostb=yellow">$500 is lost</text></g>
+<path d="M0 324H690" stroke="var(--text)" stroke-width="4" />
+<g data-at="r"><text x="830" y="34" font-weight="500" hl="rb*">Refundable</text></g>
+<g data-at="r" data-fx="fade"><column x="830" y="90" width="180" height="230" class="gray" /></g>
+<g data-at="r"><text class="ax" x="920" y="378" text-anchor="middle">Tax</text><text class="ax" x="920" y="424" text-anchor="middle">$1,000</text></g>
+<g data-at="r+0.5" data-fx="fade"><column x="1036" y="90" width="180" height="230" class="gray" /></g>
+<g data-at="r+0.5"><text x="1244" y="220">Credit: $1,500</text></g>
+<g data-at="back" data-fx="fade"><column x="1036" y="328" width="180" height="115" class="green" /></g>
+<g data-at="back"><text x="1244" y="400" hl="backb">$500 comes back</text></g>
+<path d="M830 324H1560" stroke="var(--text)" stroke-width="4" />
+--- @mix
+# Ask __@ti3 how much can come back__
+[left 38]
+image wallet 1:1 w=420
+[right]
+list numbers
+- @x1 Split a credit that is // __@x1b part one kind, part the other__
+- @x2 Use the __@x2b* nonrefundable part__ first
+- @x3 Count the refundable part // __@x3b like a payment__
 ```
 
-A credit isn't like a deduction. A deduction lowers your income. A credit comes straight off your tax, dollar for dollar. And there are two kinds. [tax] Say that your tax is $1,000, [c1] and your credit is $1,500. [n] If it's nonrefundable, it takes your tax down to zero, and that's where it stops. [lost] The other $500 is lost. [r] If it's refundable, it keeps going. [back] The $500 comes back to you, just as if you'd paid it in. You'd get it even if you didn't owe any tax to start with. And some credits are part one, and part the other.
+Start with what a credit is worth. [d1] A $1,000 deduction saves [d1b] $120 for somebody in the 12% bracket, and [d1c] $220 in the 22% bracket. [d2] But a $1,000 credit [ti1] is worth the same to everybody: [d2b] $1,000 in one bracket, [d2c] and $1,000 in the other. [big] Now, what if the credit is [ti2] bigger than the tax? [tax] Say that your tax is $1,000, [c1] and your credit is $1,500. [n] If the credit is [nb] nonrefundable, it takes the tax down to zero, and stops there. [lost] The other $500 is [lostb] lost, unless that credit carries forward to another year. [r] If it's [rb] refundable, it keeps going, [back] and the $500 [backb] comes back to you. [mix] So for every credit, ask [ti3] how much of it can come back. [x1] Some credits are [x1b] part one kind and part the other, so split those. [x2] The [x2b] nonrefundable part goes first, against the tax. [x3] Then the refundable part counts [x3b] like a payment that you've already made.
 
 ## A credit for each child (child)
 
 ```screen
-# How old is the child on December 31?
-table | Age | Credit | Can come back
-- @o Toby | 9 | @o2 $2,200 | @part ==Up to $1,700==
-- @t Ada, in college | 19 | @t2 500 | @no Nothing
-- @t+0.3 Jude, in college | 19 | @t2+0.2 500 | @no+0.2 Nothing
-- (total) @tot Total | | $3,200 |
-text @earn The refund is at most 15% of earned income over $2,500
---- @high
-# A high income shrinks it, one step at a time
-text @inc Joint income of $403,200 is $3,200 over the $400,000 line
+# Irma and Harry have __@ti1 three children__
+[left 40]
+image irma-harry 1:1 w=520 | @ir Irma | @ha Harry | @co Cody
+[right]
+list plain
+- @jn They file __@jnb a joint return__ for 2026
+- @ag Adjusted gross income: __@agb $73,000__
+- @tx Tax before credits: __@txb $4,400__
+--- @kids
+# How old is Cody __@ti2 on December 31__?
+[left 36]
+image parent-child 1:1 w=440
+[right]
+big @c2 __@c2b* Child tax credit__
+list plain
+- @c9 For a child __@c9b under 17__: Cody is 9
+- @c4 Cody and one parent need // __@c4b a Social Security number__
+- @c3 For 2026: __@c3b $2,200__
+--- @tw
+# The twins are 19, so they are __@ti5=yellow too old for it__
+[left 36]
+image twins 1:1 w=460
+[right]
+big @t2 __@t2b* Credit for other dependents__
+list plain
+- @t4 They are __@t4b still dependents__
+- @t3 It is __@t3b $500 for each of them__
+--- @bk
+# How much of it __@ti3 can come back__?
+table | Credit | Can come back
+- @b1 Cody | $2,200 | __@b1b Up to $1,700__
+- @b2 The twins | 1,000 | __@b2b=yellow Nothing__
+- (total) @b3 Together | ((@b3b=black $3,200)) | $1,700
+--- @low
+# A parent who earns little may __@ti4 get less__
+table One child, and no tax to pay | Amount
+- @lo2 Wages | ((@lo2b=black $12,500))
+- @lo3 What is over $2,500 | ((@lo3b=black 10,000))
+- (total) @lo4 __@lo1 15%__ of that comes back | ((@lo4b $1,500))
+text @lo5 Irma and Harry earn enough for __@lo5b the whole $1,700__
+```
+
+Now meet our family. [ir] This is Irma, [ha] and Harry, and they have [ti1] three children. [co] This one is Cody. [jn] They file [jnb] a joint return for 2026. [ag] Their adjusted gross income is [agb] $73,000, [tx] and before any credits, their tax is [txb] $4,400. [kids] Start with the children, and ask how old each one is [ti2] on December 31. [c2] The [c2b] child tax credit [c9] is for a child [c9b] under 17, and Cody's 9. [c4] He and one of his parents need [c4b] a Social Security number. [c3] For 2026, it's [c3b] $2,200. [tw] The twins are 19, so they're [ti5] too old for it. [t2] But there's a smaller one, the [t2b] credit for other dependents. [t4] The twins are [t4b] still dependents, [t3] so it's [t3b] $500 for each of them. [bk] Now ask how much [ti3] can come back. [b1] For Cody, it's [b1b] up to $1,700. [b2] For the twins, it's [b2b] nothing. [b3] So they have [b3b] $3,200 of credits, and part of that is refundable. [low] A parent who earns very little may [ti4] get less. What comes back can't be more than [lo1] 15% of the earned income over $2,500. [lo2] Say that a parent with one child earned [lo2b] $12,500, and has no tax to pay. [lo3] That's [lo3b] $10,000 over it, [lo4] so [lo4b] $1,500 comes back, not $1,700. [lo5] Irma and Harry earn enough to get [lo5b] all of it.
+
+## A high income shrinks it (shrink)
+
+```screen
+# The credits shrink, __@ti1 one step at a time__
+[left 38]
+image couple 1:1 w=420
+[right]
+table A couple with more income | Amount
+- @in1 Joint income | ((@in1b=black $403,200))
+- @in2 The line for a joint return | ((@in2b=black 400,000))
+- (total) @in3 Over the line | ((@in3b $3,200))
+--- @st
+# Part of $1,000 is __@ti2 a whole step__
 blocks 4 ;; $1,000 | $1,000 | $1,000 | $200
 - @s1 gray 3
 - @s4 green 1
-eq @cut 4 × $50 | **= $200 less credit**
-text @oth For anybody who does not file a joint return, the line is $200,000
+eq @cut 4 steps of $50 | **= ((@cutb $200)) less credit**
+text @oth If it is not a joint return, the line is __@othb $200,000__
 ```
 
-Start with the children. [o] The child tax credit is for a child who's under 17 at the end of the year. Toby's 9, [o2] so he brings $2,200. He needs a Social Security number, and so does one of his parents. [t] The twins, Ada and Jude, are 19. They're too old for that one. But they're still dependents, [t2] so each of them brings the credit for other dependents, which is $500. [tot] That's $3,200 in all. [part] Toby's credit is one that's split. Up to $1,700 of it can come back. [earn] That depends on your pay, and Hazel and Cole earn plenty. [no] The $500 credits never come back. [high] What if they made a lot more? Then the credits shrink, and the exam likes the way that it's counted. [inc] On a joint return, the line is at $400,000. Say that their income is $403,200. [s1] For each $1,000 over the line, [s4] or part of $1,000, they lose $50. So that last $200 counts as a whole step. [cut] That's four steps, and $200. [oth] For everybody else, the line is $200,000.
+What if they made a lot more? Then the credits for children and dependents would shrink, [ti1] one step at a time. [in1] Take a couple whose joint income is [in1b] $403,200. [in2] On a joint return, the line is [in2b] $400,000, [in3] so they're [in3b] $3,200 over it. [st] For each $1,000 over the line, or part of $1,000, they lose $50. [s1] The first $3,000 is three steps. [s4] And the last $200 is [ti2] a whole step, too. [cut] That's four steps, and [cutb] $200 less credit. If you got $160, you didn't round up. [oth] On any other return, the line is [othb] $200,000.
 
-## Care, so that they can work (care)
+## Care, so that parents can work (care)
 
 ```screen
-# Which of these count as care?
-table What they pay for | Does it count?
-- @y1 Toby's after-school program | @y1a! Yes
-- @y2 A day camp in July | @y1a+0.4! Yes
-- @y3 His grandmother, who is not a dependent | @y3a! Yes
-- @n1 A camp where he sleeps over | @n1a! No
-- @n2 Private school, third grade | @n2a! No
-- @n3 His sister Ada, who is their dependent | @n3a! No
---- @rate
-# The rate follows their income
-chart h=400 left=110 x=0..240 y=20..50:15 % xt="0 $0, 73 $73, 150 $150, 206 $206"
+# Care that __@ti1 lets the parents work__
+[left 38]
+image after-school 1:1 w=500
+[right]
+big @a0 __@a0b* Child and dependent care credit__
+list plain
+- @a1 For a child __@a1b under 13__
+- @a2 Or a husband, wife, or dependent // who is __@a2b disabled__
+- @a3 Both parents __@a3b work__, or look for work
+--- @wh
+# What __@ti2 counts as care__?
+buckets h=230
+- @y1 ![grandmother] Counts
+  - @y1 __@y1b After-school program__, __@y2 day camp__
+  - @y3 His grandmother, __@y3b if she is // not their dependent__
+- @n1 ![sleep-camp] Does not count
+  - @n1 A camp where he __@n1b=yellow sleeps over__
+  - @n2 __@n2b=yellow School__, from kindergarten up
+  - @n3 The twins, __@n3b=yellow their dependents__
+--- @rt
+# The rate __@ti3 depends on income__
+chart h=390 left=110 x=0..240 y=20..50:15 % xt="0 $0, 73 $73, 150 $150, 206 $206"
 - @line line gray 0,50 15,50 43,35 150,35 206,20 240,20
-- @them at=80,44 dot green 73,35 ;; Hazel and Cole: 35%
-eq @cap $3,000 limit × 35% | @cr **= $1,050 credit**
-small @small Joint income in 2026, in thousands. For two or more children, the limit is $6,000.
+- @them at=80,44 dot green 73,35 ;; Irma and Harry: 35%
+small Joint income in 2026, in thousands
+--- @am
+# Their credit for care is __@ti4 $1,050__
+table Cody's after-school care | Amount
+- @am1 What they paid | ((@am1b=black $4,000))
+- @am2 The limit for one child | ((@am2b=black 3,000))
+- (total) @am3 __@am3+0.1=arrow 35% of $3,000__ | ((@am3b $1,050))
+text @am4 For two or more children, the limit is __@am4b $6,000__
+--- @pp
+# The costs cannot be more than __@ti6* the lower pay__
+columns h=340 $
+- @pa gray Irma's pay | ((@pab=black 45000))
+- @pb green Harry's pay | ((@pbb 28000))
+text @pc Their $3,000 of costs is __@pcb well under $28,000__
+--- @hh
+# What if Harry __@ti5 had no pay__?
+table Harry's year | Counts as earning | Credit
+- @g1 He worked | __@g1b $28,000__ | $1,050
+- @g2 No pay | __@g2b=yellow $0__ | __@g2c=yellow 0__
+- @g3 Full-time student, ten months | __@g3b $2,500__ | ((@g3c 875))
 ```
 
-Next is the child and dependent care credit. It's for care that lets both of them work, for a child who's under 13, or for a spouse or dependent who's disabled. The twins are out, but Toby counts. [y1] His after-school program [y1a] is care. [y2] So is a day camp. [y3] Can they pay his grandmother? [y3a] Yes, as long as she isn't their dependent. [n1] But a camp where he sleeps over [n1a] doesn't count. [n2] School isn't care, either, [n2a] once a child is in kindergarten. [n3] And Ada? She'd be great at it, [n3a] but you can't count what you pay your own dependent. [rate] Now, the amount. They paid more than $3,000, [cap] but for one child, $3,000 is the limit. [line] Then you need a rate. It starts at 50% for the lowest incomes, and it ends at 20%. In between, there's a long flat part, at 35%. [them] That's where Hazel and Cole are, with adjusted gross income of $73,000. [cr] So the credit is $1,050. [small] And it's nonrefundable. It got bigger in 2026, but it still stops at zero.
+Next, [a0] the [a0b] child and dependent care credit. It's for care that [ti1] lets the parents work. [a1] It covers a child [a1b] under 13, so Cody counts, and the twins don't. [a2] It also covers a husband, a wife, or a dependent who's [a2b] disabled. [a3] And as a rule, both parents have to [a3b] work, or look for work. [wh] But what [ti2] counts as care? [y1] Cody's [y1b] after-school program does, and so does [y2] a day camp. [y3] So does paying his grandmother, [y3b] as long as she isn't their dependent. [n1] But a camp where he [n1b] sleeps over doesn't count. [n2] Neither does [n2b] school, from kindergarten up. [n3] And paying the twins doesn't count, because [n3b] they're dependents. [rt] The rate [ti3] depends on income. [line] It starts at 50%, and it ends at 20%. In between, there's a long flat part, at 35%, [them] and that's where Irma and Harry are. [am] So work out [ti4] their credit. [am1] They paid [am1b] $4,000 for the after-school program, [am2] but for one child, the limit is [am2b] $3,000. [am3] 35% of that is [am3b] $1,050. [am4] For two or more children, the limit would be [am4b] $6,000. [pp] And the costs can't be more than what's earned by [ti6] the parent who earns less. [pa] Irma earned [pab] $45,000, [pb] and Harry earned [pbb] $28,000, [pc] so their costs are [pcb] well under it. [hh] But what if Harry [ti5] had no pay? [g1] With [g1b] $28,000, they get $1,050. [g2] With [g2b] nothing, there's [g2c] no credit. [g3] But a full-time student counts as earning $250 a month, with one child. Ten months is [g3b] $2,500, and 35% of that is [g3c] $875.
 
 ## Two credits for college (college)
 
 ```screen
-# The bigger credit is for the first four years
-stack max=4000 Tuition for one twin: $4,000
-- @f green 2000 First $2,000 ;; Credit for 100%
-- @s gray 2000 Next $2,000 ;; Credit for 25%
-eq @ad $2,000 + $500 | **= $2,500 for each twin**
-small @nob Not for room and board, or what a tax-free scholarship paid
-text @fo For both: $5,000, and ==@fo+0.8 40% of it can come back==
+# The twins are in __@ti1 their first year__
+[left 34]
+image student 1:1 w=440
+[right]
+big @ao __@aob* American opportunity credit__
+stack @f1 max=4000 Tuition and books for one twin: $4,000
+- @f1 green 2000 __@f1b First $2,000__ ;; 100%
+- @f2 gray 2000 __@f2b Next $2,000__ ;; 25%
+eq @f3 $2,000 + $500 | = ((@f3b $2,500))
+--- @sp
+# This credit __@ti2 is split__, too
+stack @sp max=5000 For both twins: $5,000
+- @sp1 green 2000 __@sp1b $2,000__ ;; 40% can come back
+- @sp2 gray 3000 __@sp2b $3,000__ ;; 60% stops at zero
+--- @wt
+# Which costs __@ti3 count for this credit__?
+buckets h=230
+- @w1 ![university] Count
+  - @w1 __@w1b Tuition__, and __@w1c books__
+  - @w2 Tuition paid with __@w2b a student loan__
+- @w3 ![dorm] Do not count
+  - @w3 __@w3b=yellow Room and board__
+  - @w4 A tax-free __@w4b=yellow scholarship__
 --- @two
-# How the two college credits differ
-table | American opportunity | Lifetime learning
-- @who Limit | $2,500 for each student | $2,000 for the whole return
-- @yr Years | The first four | Any year
-- @cl Classes | At least half time, for a degree | Even one, for job skills
-- (hl@ref+0.6) @ref Can come back | 40% | Nothing
-small @ph Both phase out from $160,000 to $180,000 of joint income
+# There is __@ti4 a second college credit__
+table | American opportunity | __@llb* Lifetime learning__
+- @q1 The most | __@q1b $2,500 a student__ | __@q1c $2,000 a return__
+- @q2 Years | __@q2b The first four__ | __@q2c Any year__
+--- @cl
+# Only one of them __@ti7 can come back__
+buckets h=230
+- @q3 ![graduate] American opportunity
+  - @q3 For a degree, at least __@q3b half time__
+  - @q4 __@q4b 40%__ can come back
+- @q5 ![evening-class] Lifetime learning
+  - @q5 __@q5b Even one class__, for a job
+  - @q6 __@q6b=yellow Nothing__ comes back
+--- @ph
+# Both of them __@ti6 phase out as income goes up__
+chart h=380 left=130 x=140..200 y=0..100:50 % xt="140 $140, 160 $160, 170 $170, 180 $180, 200 $200"
+- @ph1 line gray 140,100 160,100 180,0 200,0
+- @ph3 at=166,112 dot gray 160,100 ;; Starts here
+- @ph4 at=186,20 dot gray 180,0 ;; Nothing is left
+- @ph2 at=177,64 dot green 170,50 ;; Half is left
+small How much of the credit is left, by joint income in thousands
 ```
 
-Now college. The twins are in their first year, so they get the better credit, the American opportunity credit. [f] It covers all of the first $2,000 that you pay for tuition and books, [s] and 25% of the next $2,000. [ad] So $4,000 of tuition brings $2,500, and that's the most you can get for one student. [nob] Room and board don't count, and neither does anything that a tax-free scholarship paid for. [fo] For two students, it's $5,000. And 40% of that, $2,000, can come back. [two] There's a second credit, called lifetime learning. [who] It has one limit for the whole return, no matter how many students there are. It's 20% of up to $10,000. [yr] [cl] But it's good for any year, and even for one class to help you in your job. [ref] And it's nonrefundable. You can't take both for the same student, [ph] and both of them fade away between $160,000 and $180,000 of joint income.
+Now the twins. They're in [ti1] their first year of college, so they get [ao] the [aob] American opportunity credit. [f1] For each student, it covers all of [f1b] the first $2,000 of tuition and books, [f2] and 25% of [f2b] the next $2,000. [f3] So $4,000 of costs brings [f3b] $2,500, and that's the most for one student. [sp] For both twins, that's $5,000, and this credit [ti2] is split, too. [sp1] 40% of it can come back, which is [sp1b] $2,000. [sp2] The other [sp2b] $3,000 stops at zero. [wt] Be careful with which costs [ti3] count. [w1] [w1b] Tuition does, and [w1c] books do. [w2] So does tuition paid with [w2b] a student loan. [w3] [w3b] Room and board don't, [w4] and neither does anything that a tax-free [w4b] scholarship paid for. [two] There's also [ti4] a second college credit, called [llb] lifetime learning. [q1] The first one has a limit for [q1b] each student. This one has a limit for [q1c] the whole return: 20% of up to $10,000. [q2] The first one is for [q2b] the first four years, and this one is for [q2c] any year. [cl] And only one of them [ti7] can come back. [q3] The first one needs a student who's working on a degree, at least [q3b] half time, [q4] and [q4b] 40% of it can come back. [q5] This one works for [q5b] even one class to help you in your job, [q6] but [q6b] nothing comes back. [ph] Both of them [ti6] phase out as income goes up. [ph1] On a joint return, that starts [ph3] at $160,000. [ph4] At $180,000, nothing is left. [ph2] So a couple with $170,000 gets half.
 
-## Put it all together (try)
+## Down to zero, and past it (zero)
 
 ```screen
-# How big is their refund from credits?
-[left 64]
-table | Credit | Can come back
-- @a Care | $1,050 | Nothing
-- @b College | 5,000 | $2,000
-- @c Children | 3,200 | Up to $1,700
-- (total) @d Total | $9,250 |
-text @e Tax before credits: $4,400
+# First, split the credits __@ti1 into two parts__
+table | Stops at zero | Can come back
+- @z1 Care | __@z1b $1,050__ | $0
+- @z2 College | __@z2b 3,000__ | __@z2c 2,000__
+- @z3 Children | __@z3b 1,500__ | __@z3c 1,700__
+- (total) @z4 Total: $9,250 | ((@z4b=black $5,550)) | ((@z4c $3,700))
+--- @wf
+# Then take them off __@ti2 the tax__
+svg h=640
+<g data-at="w0" data-fx="fade"><column x="0" y="50" width="190" height="242" class="gray" /></g>
+<g data-at="w0"><text x="95" y="34" text-anchor="middle" ring="w0b=black">$4,400</text><text class="ax" x="95" y="630" text-anchor="middle">Tax</text></g>
+<g data-at="s1" data-fx="fade"><column x="264" y="50" width="190" height="58" class="gray" /></g>
+<g data-at="s1"><text x="359" y="34" text-anchor="middle" hl="s1b">-$1,050</text><text class="ax" x="359" y="630" text-anchor="middle">Care</text></g>
+<g data-at="s2" data-fx="fade"><column x="528" y="108" width="190" height="165" class="gray" /></g>
+<g data-at="s2"><text x="623" y="92" text-anchor="middle" hl="s2b">-$3,000</text><text class="ax" x="623" y="630" text-anchor="middle">College</text></g>
+<g data-at="s3" data-fx="fade"><column x="792" y="273" width="190" height="19" class="gray" /></g>
+<g data-at="s3"><text x="887" y="257" text-anchor="middle" hl="s3b">-$350</text><text class="ax" x="887" y="630" text-anchor="middle">Children</text></g>
+<path d="M0 295H1510" stroke="var(--text)" stroke-width="4" /><g data-at="zz"><text x="1530" y="309">$0</text></g>
+<g data-at="p1" data-fx="fade"><column x="1056" y="299" width="190" height="94" class="green" /></g>
+<g data-at="p1"><text x="1151" y="442" text-anchor="middle" ring="p1b">$1,700</text><text class="ax" x="1151" y="630" text-anchor="middle">Children</text></g>
+<g data-at="p2" data-fx="fade"><column x="1320" y="393" width="190" height="110" class="green" /></g>
+<g data-at="p2"><text x="1415" y="552" text-anchor="middle" ring="p2b">$2,000</text><text class="ax" x="1415" y="630" text-anchor="middle">College</text></g>
+--- @en
+# Where did __@ti3 all $9,250__ go?
+stack @en max=9250 Their credits: $9,250
+- @k1 gray 4400 __@k1b $4,400__ ;; Paid the tax
+- @k2 green 3700 __@k2b $3,700__ ;; Comes back
+- @k3 (hatch) 1150 __@k3b=yellow $1,150__ ;; Lost
+text @k4 The tax __@k4b withheld from their pay__ comes back, too
+--- @lc
+# One more credit may be __@ti4=yellow worth nothing__
+[left 38]
+image evening-class 1:1 w=500
 [right]
-countdown
+list plain
+- @l1 Harry's class for his job: __@l1b $3,000__
+- @l2 Lifetime learning credit: __@l2b $600__
+- @l3 They get back __@l3b=yellow* nothing more__
 ```
 
-You have everything you need now. [a] Here's the care credit, [b] the two college credits, [c] and the credits for the children. [d] That's the $9,250, [e] against $4,400 of tax. Use up the ones that can't come back first, and, as the form does, take the credits for the children last. And leave out whatever was withheld from their pay. [stop] Stop the video here, and work it out. [pause 8]
+So what do they get back? First, split the credits [ti1] into two parts. [z1] All [z1b] $1,050 of the care credit stops at zero. [z2] For college, [z2b] $3,000 stops there, and [z2c] $2,000 can come back. [z3] For the children, it's [z3b] $1,500, and [z3c] $1,700. [z4] So [z4b] $5,550 can only cut the tax, and [z4c] $3,700 can come back. [wf] Now take them off [ti2] the tax. [w0] It starts at [w0b] $4,400. [s1] The care credit takes off [s1b] $1,050. [s2] College takes off [s2b] $3,000. [s3] Now there's just $350 of tax left, so the credits for the children can use only [s3b] $350. [zz] The tax is zero. Now only the refundable parts count. [p1] There's [p1b] $1,700 for Cody, [p2] and [p2b] $2,000 for college. [en] So where did [ti3] all $9,250 of their credits go? [k1] [k1b] $4,400 paid the tax. [k2] [k2b] $3,700 comes back. [k3] And [k3b] $1,150 is lost. [k4] Whatever tax was [k4b] withheld from their pay comes back, too. [lc] Now change one fact. [l1] Harry takes an evening class for his job, and it costs [l1b] $3,000. [l2] At 20%, that's a lifetime learning credit of [l2b] $600. [l3] So how much more do they get back? [l3b] Nothing. There's no tax left to take it off, so to them, it's [ti4] worth nothing.
 
-## Down to zero, and then below it (below)
-
-```screen
-# Only two of the credits go below zero
-svg h=724
-<g data-at="w0" data-fx="fade"><column x="0" y="50" width="200" height="290" class="gray" /></g>
-<g data-at="w0"><text x="100" y="32" text-anchor="middle">$4,400</text><text x="100" y="712" text-anchor="middle">Tax</text></g>
-<g data-at="w1" data-fx="fade"><column x="280" y="50" width="200" height="69" class="gray" /></g>
-<g data-at="w1"><text x="380" y="32" text-anchor="middle">-$1,050</text><text x="380" y="712" text-anchor="middle">Care</text></g>
-<g data-at="w2" data-fx="fade"><column x="560" y="119" width="200" height="198" class="gray" /></g>
-<g data-at="w2"><text x="660" y="101" text-anchor="middle">-$3,000</text><text x="660" y="712" text-anchor="middle">College</text></g>
-<g data-at="w3" data-fx="fade"><column x="840" y="317" width="200" height="23" class="gray" /></g>
-<g data-at="w3"><text x="940" y="299" text-anchor="middle">-$350</text><text x="940" y="712" text-anchor="middle">Children</text></g>
-<path data-at="z" d="M0 344H1600" stroke="var(--text)" stroke-width="4" /><text data-at="z" x="1622" y="357">$0</text>
-<g data-at="g1" data-fx="fade"><column x="1120" y="348" width="200" height="112" class="green" /></g>
-<g data-at="g1"><text x="1220" y="506" text-anchor="middle">$1,700</text><text x="1220" y="712" text-anchor="middle">Children</text></g>
-<g data-at="g2" data-fx="fade"><column x="1400" y="460" width="200" height="132" class="green" /></g>
-<g data-at="g2"><text x="1500" y="638" text-anchor="middle">$2,000</text><text x="1500" y="712" text-anchor="middle">College</text></g>
---- @where
-# What happened to the $9,250?
-stack max=9250 Credits: $9,250
-- @k1 gray 4400 $4,400 ;; Paid the tax
-- @k2 green 3700 $3,700 ;; Comes back
-- @k3 (hatch) 1150 $1,150 ;; Lost
-table One change | New credit | Refund
-- @m Cole takes a class for $3,000 | $600 | @m2 Still $3,700
-```
-
-[w0] Start at the top, with $4,400 of tax. [w1] The care credit takes off $1,050. [w2] For college, split it first. The part that can't come back is $3,000, and that goes next. Now there's just $350 of tax left. [w3] So the credits for the children use $350, [z] and the tax is zero. From here on down, only a refundable credit counts. [g1] They have $2,850 of credits for the children left over, but only $1,700 of that can come back. [g2] Then there's the $2,000 for college. [where] So here's your answer. [k1] $4,400 of the credits paid their tax. [k2] $3,700 comes back to them. [k3] And $1,150 is lost. Now change one fact. [m] Cole takes an evening class for work, and it costs $3,000. That's a lifetime learning credit of $600. How much bigger is their refund? [m2] Not one dollar. There's no tax left for it to work on.
-
-## Sort the credits (sort)
+## Other credits to know (others)
 
 ```screen
-# How much of it can come back?
+# Two more credits __@ti1 can pay out__
+cards h=280
+- @v1 ![pay-stubs] __@v1b* Earned income credit__ ;; All of it __@v2 can come back__, // but not with too much // __@v3=yellow investment income__
+- @u1 ![adopted] __@u1b* Adoption credit__ ;; __@u2 Up to $5,120__ comes back, // and the rest carries forward // __@u3 up to five years__
+--- @xx
+# The energy credits __@ti2=yellow have ended__
+[left 36]
+image house 1:1 w=460
+[right]
+table Credit for | Ended after
+- @x4 Work on a home, solar panels | __@x4b=yellow 2025__
+- @x5 Clean vehicles | __@x5b=yellow September 30, 2025__
+- @x6 Vehicle chargers at home | __@x6b=yellow June 30, 2026__
+text @x7 Solar: the day it was __@x7b* installed__ counts
+--- @so
+# Sort them by __@ti3 what can come back__
 buckets
-- @all All of it ;; Even with no tax
-  - @e Earned income credit ;; @e2 Not with much investment income
-- @some Part of it ;; Split it first
-  - @p1 Child tax credit ;; Up to $1,700 a child
-  - @p2 American opportunity ;; 40%
-  - @p3 Adoption ;; Up to $5,120
-- @none None of it ;; It stops at zero
-  - @q1 Other dependents
-  - @q2 Child and dependent care
-  - @q3 Lifetime learning
+- @i1 __@i1b All of it__
+  - @i1 Earned income credit
+- @i2 __@i2b Part of it__
+  - @i2 Child tax credit
+  - @i3 American opportunity credit
+  - @i4 Adoption credit
+- @i5 __@i5b=yellow None of it__
+  - @i5 Other dependents
+  - @i6 Child and dependent care
+  - @i7 Lifetime learning
 ```
 
-So sort every credit by what can come back. [all] For some, it's all of it. [e] The big one is the earned income credit, for people who work and don't make very much. Hazel and Cole make too much for it. And watch for [e2] investment income. Over a limit, the whole credit is gone. [some] Then there are the ones you split. [p1] The child tax credit, [p2] the American opportunity credit, [p3] and the adoption credit. For adoption, up to $5,120 can come back in 2026, and the rest can wait for you. It carries forward for five years. [none] And these stop at zero. [q1] The one for other dependents, [q2] the one for care, [q3] and lifetime learning.
+There are two more credits that [ti1] can pay out. [v1] The [v1b] earned income credit is for people who work and don't earn much, and all of it [v2] can come back. But with too much [v3] investment income, they lose the whole credit. [u1] The [u1b] adoption credit is split. [u2] Up to $5,120 comes back in 2026, and the rest carries forward for [u3] up to five years. [xx] And watch the dates, because the energy credits [ti2] have ended. [x4] The ones for work on a home, such as solar panels, ended after [x4b] 2025. [x5] For clean vehicles, it was [x5b] September 30, 2025. [x6] For a charger at home, it was [x6b] June 30, 2026. [x7] And with solar panels, what counts is when they were [x7b] installed, not when they were paid for. [so] So sort the credits by [ti3] what can come back. [i1] [i1b] All of the earned income credit. [i2] [i2b] Part of the child tax credit, [i3] the American opportunity credit, [i4] and the adoption credit. [i5] And [i5b] none of the credit for other dependents, [i6] the one for care, [i7] or lifetime learning.
 
-## The order to work in (recap)
+## The credits on one screen (recap)
 
 ```screen
-# From the tax to the refund
+# From the tax __@ti1 to the money back__
 recap
-- @r1 Work out each credit | @r1b Age, limit, and income
-- @r2 Split the mixed ones | @r2b 40% for college
-- @r3 Use the nonrefundable part first | @r3b Down to zero
-- @r4 Let the rest of it go | @r4b Unless it carries forward
-- @r5 Then add the refundable part | @r5b It comes back
+- @r1 :badge-dollar-sign: A credit | __@r1b* Dollar for dollar__ off the tax
+- @r2 :baby: Child tax credit | __@r2b* Under 17__, and part can come back
+- @r3 :blocks: Care | __@r3b* Under 13__, so that the parents can work
+- @r4 :graduation-cap: American opportunity | __@r4b* 40%__ can come back
+- @r5 :book-open: Lifetime learning | __@r5b* Stops at zero__
+- @r6 :list-ordered: The order | __@r6b* Nonrefundable first__, then refundable
 ```
 
-Here's the order. [r1] Work out each credit, [r1b] with its own age, limit, and income line. [r2] Split the ones that can partly come back, [r2b] like the 40% for college. [r3] Use the nonrefundable part first, [r3b] until the tax is zero. [r4] Whatever's left of it is gone, [r4b] unless that credit carries forward. [r5] And then the refundable part [r5b] comes back.
-
-## Your turn (question)
-
-Here's one from the book. Pia doesn't owe any tax at all, and she has four credits to choose from. Find the one that can still get her a refund. [stop] Stop the video here, and think it through. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Pia is already at zero
-[left 52]
-table Pia's credit | Can come back
-- @a Other dependents | $0
-- @b Child and dependent care | $0
-- @c Lifetime learning | $0
-- @d Adoption, at most | $5,120
-[right]
-answers
-- @x1 The credit for other dependents ;; Stops at zero
-- @x2 The child and dependent care credit ;; A higher rate, but still stops at zero
-- @x3 The lifetime learning credit ;; Not the college credit that splits
-- @ok The adoption credit ;; Part of it is refundable
-```
-
-Pia's tax is zero before you even start. So a credit that stops at zero can't do anything for her. [a] The $500 for other dependents is one of those. [x1] It's out. [b] The care credit is the one that got bigger in 2026, and that's why it's there to tempt you. [x2] But a higher rate doesn't make it refundable. [c] Lifetime learning is a college credit, [x3] but it's not the one with the 40%. That's the American opportunity credit. [d] And that leaves adoption. [ok] Up to $5,120 of it comes back in 2026, even with no tax, and the rest carries forward.
+Let's go from the tax [ti1] to the money back. [r1] A credit comes off the tax, [r1b] dollar for dollar. [r2] The child tax credit is for a child [r2b] under 17, and part of it can come back. [r3] The credit for care is for a child [r3b] under 13, so that the parents can work. [r4] For college, [r4b] 40% of the American opportunity credit can come back, [r5] and lifetime learning [r5b] stops at zero. [r6] So use the [r6b] nonrefundable parts first, and then the refundable ones.
 
 ## Where to go next (outro)
 
-So before you count on a credit, ask where it stops. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on one family's credits. [next] In the next video, somebody works for herself, and she pays two different taxes on the same profit. We'll fill in her Schedule C, line by line. [date] See you there.
+So before you count on a credit, ask whether it stops at zero. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on one family's credits. [next] In the next video, somebody works for herself, and pays two taxes on the same profit. We'll go from her sales to both of them. [date] See you there.

@@ -1,0 +1,9 @@
+{
+  "karen": {"shape": "square", "heads": [[0.45, 0.04]], "bears": ["polar"], "shows": "A polar bear in a gray apron with spots of clay sits at a potter's wheel on a tile and shapes a wet clay bowl with both paws. Three finished white and green mugs stand on the floor beside the wheel. Nothing is above or behind its head."},
+  "dentist": {"shape": "square", "bears": ["polar", "brown"], "shows": "A polar bear in a gray apron holds out a neat stack of green and white bowls to a brown bear in a white dentist's coat, who reaches for it with a big smile. A gray dentist's chair with a round lamp stands beside them."},
+  "kiln": {"shape": "square", "shows": "A round charcoal pottery kiln with its lid open and white mugs inside, two sacks of gray clay, a jar of green glaze with a brush, and one brown cardboard box, all on a tile."},
+  "client-lunch": {"shape": "wide", "bears": ["polar", "panda"], "shows": "A polar bear in a green sweater and a giant panda in a charcoal suit jacket have lunch at a small round table with a white cloth, with a bowl of soup and a glass of water in front of each, and one green mug between them that they both look at."},
+  "stage": {"shape": "square", "shows": "A small concert stage on a tile, with one green electric guitar on a stand, a microphone on a stand, a gray loudspeaker on each side, and two spotlights above."},
+  "studio-house": {"shape": "square", "shows": "A small white house on a tile, open at the front like a stage set, with four rooms: a bedroom, a kitchen, a living room, and one room that is a pottery studio with a potter's wheel, a table, and shelves of white mugs. The studio's floor is green, and the other floors are light gray."},
+  "engineer": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a green safety vest and a white hard hat stands at a work table on a tile and measures a small gray model of a bridge with a ruler."}
+}

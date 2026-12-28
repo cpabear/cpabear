@@ -3,205 +3,321 @@ number: 10.3
 title: Schedule C and // the self-employment tax
 subtitle: One profit, taxed twice
 bear: camera
+voice: Rob
+spoken: shine
+links: Sole Proprietorship: the chapter, practice questions, and a simulation
 ---
 
-## The tax she forgot (hook)
+## Two taxes on one profit (hook)
 
 ```screen
-[left 44]
-image wedding-photographer 4:3 ;; A bear with two cameras around the neck, photographing a wedding couple in a garden, a laptop open on a folding chair nearby
+# Work for yourself, and __@ti1 one profit is taxed twice__
+buckets h=230
+- @h1 ![tax-return] __@h1b* Income tax__
+  - @h1c On the profit, with // __@h1d the rest of your income__
+- @h2 ![retired] __@h2b* Self-employment tax__
+  - @h2c For __@h2d Social Security // and Medicare__
+--- @et
+# Many people work __@ti2 on their own__
+logo etsy
+[left 38]
+image packages 1:1 w=460
 [right]
-# What did Willa forget to save for?
-table 2026 | Amount
-- @a Profit from her business | $80,000
-- @b Saved for income tax | $9,000
-- (hl@c+0.6) @c Another tax on the same profit | $11,304
+list plain
+- @e1 At the end of 2025: // __@e1b 5.6 million active sellers__
+- @e2 A business of one: __@e2b 89%__
+- @e3 Run from home: __@e3b 97%__
+small Etsy, Form 10-K for 2025. Its survey is from October 2024, in six countries.
+--- @us
+# Only __@ti3 what is left__ is taxed
+stack @us max=2000 Businesses with one owner, 2023: $2 trillion came in
+- @u2 gray 1623 __@u2b Expenses__ ;; Most of it
+- @u3 green 377 __@u3b $377 billion__ ;; Profit, after losses
+text @u4 They are on more than __@u4b 30 million__ tax returns
+small Rounded, from IRS Publication 4801, tax year 2023
 ```
 
-Willa quit her job, and now she's a wedding photographer. [a] In 2026, her business makes a profit of $80,000. [b] She did everything right, or so she thought. She saved up for her income tax. Then her accountant calls, [c] and there's another tax, for $11,304, on the very same profit. That's more than everything she saved. [title] That's the self-employment tax. In this video, you'll take Willa's records, find her profit, and work out where that number comes from.
+When you work for yourself, [ti1] one profit is taxed twice. [h1] First comes [h1b] the income tax, [h1c] on the profit and [h1d] everything else you earn. [h2] Then comes [h2b] the self-employment tax, [h2c] which pays for [h2d] Social Security and Medicare. [et] Many people work [ti2] on their own. Take Etsy, where people sell what they make. [e1] At the end of 2025, it had [e1b] 5.6 million active sellers. [e2] In its latest survey, in six countries, [e2b] 89% of sellers were businesses of one, [e3] and [e3b] 97% ran their shop from home. [us] In the United States, [u4] more than [u4b] 30 million returns for 2023 had a business with one owner. About $2 trillion came in. [u2] Most of it went to [u2b] expenses, [u3] and [u3b] $377 billion was left. Only [ti3] what's left is taxed. [title] In this video, we'll [income] count what comes in, [costs] take off what the business spent, [own] leave out the owner's own bills, and [home] deduct a room at home. Then we'll [profit] fill in Schedule C, [se] work out the self-employment tax, [half] deduct half of it, and [job] change a few facts.
 
-## One profit, two taxes (map)
+## What comes in (income)
 
 ```screen
-# The business has no return of its own
-tree
-- @sc Schedule C ;; The profit of the business
-  - @one Income tax ;; The profit goes on her Form 1040
-  - @two Self-employment tax ;; The profit goes to Schedule SE
+# Karen is __@ti1 the whole business__
+[left 38]
+image karen 1:1 w=520 | @kr Karen
+[right]
+list plain
+- @o1 She has no company, so she is // __@o1b* a sole proprietor__
+- @o2 The business has __@o2b no return of its own__
+- @o3 It goes on __@o3b Schedule C__ // of her Form 1040
+- @o4 Same for __@o4b an LLC with one owner__
+small LLC: limited liability company
+--- @cn
+# Count __@ti2 everything that comes in__
+[left 38]
+image dentist 1:1 w=500
+[right]
+table Karen's year | Amount
+- @i1 Sales online | ((@i1b=black $60,000))
+- @i2 Dental work, for a set of dishes | ((@i2b=black 2,000))
+- (total) @i3 Gross receipts | ((@i3b $62,000))
+--- @fm
+# It is income, __@ti3 with a form or without one__
+buckets h=200
+- @f1 ![card] Form 1099-K
+  - @f1 From __@f1b a payment platform__
+  - @f1c Over __@f1c $20,000__ and over __@f1d 200 sales__
+- @f2 ![shopkeeper] Form 1099-NEC
+  - @f2 From __@f2b a business that hires her__
+  - @f2c __@f2c $2,000__ or more
+small For payments in 2026
 ```
 
-Willa never set up a company. She just started taking pictures and sending bills. That makes her a sole proprietor, and to the tax law, she and the business are the same person. [sc] So the business doesn't file a return. It gets a form inside of hers, called Schedule C. Then the profit goes two ways. [one] It goes on her Form 1040, with the rest of her income. [two] And it goes to Schedule SE, for the self-employment tax. That's why this first number matters so much. Every dollar you get wrong on Schedule C is taxed wrong twice.
+Meet [kr] Karen. She makes mugs and bowls at home, and [ti1] she's the whole business. [o1] She never formed a company, so she's [o1b] a sole proprietor. To the tax law, she and the business are the same person. [o2] So the business has [o2b] no return of its own. [o3] It goes on [o3b] Schedule C of her Form 1040. [o4] An LLC with [o4b] one owner works the same way, unless it chooses to be taxed as a corporation. [cn] First, count [ti2] everything that comes in. [i1] In 2026, she sold [i1b] $60,000 of pottery online. [i2] And a dentist fixed her tooth, and took a set of dishes instead of money. That's barter, so [i2b] the $2,000 that the work was worth is income, too. [i3] Her gross receipts are [i3b] $62,000. [fm] Will she get a form for all that? Maybe not. [f1] [f1b] A payment platform sends {Form 1099-K|Form ten ninety-nine K} only to a seller with more than [f1c] $20,000 and more than [f1d] 200 sales. [f2] And [f2b] a business that pays her for work sends {Form 1099-NEC|Form ten ninety-nine N E C} only when it pays her [f2c] $2,000 or more. But it's all income, [ti3] with a form or without one.
 
-## What she can deduct (expenses)
+## What the business spent (costs)
 
 ```screen
-# Which of these go on Schedule C?
-table Willa paid for | Amount | Deduct
-- @a Advertising and supplies | $11,500 | @a1! $11,500
-- @w Her assistant's wages | 18,000 | @w1! 18,000
-- @l Lunches with clients | 2,000 | @l1! 1,000
-- @t Concert tickets for a client | 600 | @t1! 0
-- @p Parking ticket at a wedding | 100 | @p1! 0
---- @meals
-# Not every meal is half
-columns h=400 lines=2 max=100
-- @m1 gray Lunch with // a client | 50%
-- @m2 green Holiday party // for all employees | 100%
-- @m3 gray Free lunch // at the office | 0%
-- @m4 gray Tickets // and golf | 0%
+# Is the cost __@ti1 ordinary and necessary__?
+[left 38]
+image kiln 1:1 w=480
+[right]
+table For the business | Deduct
+- @c1 Clay, glaze, boxes, and ads | ((@c1b=black $12,000))
+- @c2 Her helper's wages | ((@c2b=black 6,000))
+text @c3 Wages have to be __@c3b reasonable__
+--- @ml
+# A meal counts for __@ti2 half__
+buckets h=230
+- @m1 ![client-lunch] __@m1b* Lunch with a client: 50%__
+  - @m2 She paid $1,000, and deducts __@m2b $500__
+- @m3 ![stage] __@m3b=yellow* Entertainment: 0%__
+  - @m4 Concert tickets for a client, $400: // __@m4b=yellow nothing__
+--- @mm
+# How much counts depends on __@ti3 who eats, and why__
+columns h=400 max=100
+- @m7 gray Lunch with // a client | 50%
+- @m5 green Holiday party // for all employees | ((@m5b 100%))
+- @m6 gray Lunch at work, for the // employer's convenience | __@m6b=yellow 0%__
+small The 0% for meals at work starts in 2026
+--- @gf
+# A gift counts __@ti4 up to $25 a person__
+[left 38]
+image gift 1:1 w=440
+[right]
+table Gifts to 20 shop owners | Amount
+- @g1 What each gift cost | ((@g1b=black $40))
+- @g2 What counts for each | ((@g2b=black 25))
+- (total) @g3 For all 20 | ((@g3b $500))
 ```
 
-Start with what she spent. An expense has to be ordinary and necessary for the business. [a] The advertising and the supplies are easy. [a1] They count in full. [w] So do wages, [w1] as long as they're reasonable. [l] She took clients to lunch, and that's a business meal, [l1] so she gets half. [t] She gave a client concert tickets. That's entertainment, [t1] and she gets nothing. [p] And at one wedding, she got a parking ticket. She was working at the time, [p1] but you can't deduct a fine that you pay to a government. [meals] The exam likes to mix up the meals. [m1] A meal with a client, or on a business trip, is 50%. [m2] A holiday party for all of the employees is 100%. [m3] Lunches that you give your employees at the office, for your own convenience, are zero, starting in 2026. [m4] And entertainment is always zero.
+Now take off the costs. Each one has to be [ti1] ordinary and necessary for the business. [c1] Clay, glaze, boxes, and ads are easy. They were [c1b] $12,000. [c2] Her helper's wages were [c2b] $6,000, [c3] and wages count as long as they're [c3b] reasonable. [ml] But a meal counts for only [ti2] half. [m1] [m1b] Lunch with a client is 50%, and so is a meal on a business trip. [m2] Karen paid $1,000 for client lunches, so she deducts [m2b] $500. [m3] [m3b] Entertainment is zero. [m4] She gave a client concert tickets for $400, and that gets her [m4b] nothing. [mm] So look at [ti3] who eats, and why. [m7] With a client, it's half. [m5] But a holiday party for all of the employees is [m5b] 100%. [m6] And meals at work, for the employer's own convenience, are [m6b] zero, starting in 2026. [gf] And a gift counts only [ti4] up to $25 a person for the year. [g1] Karen gave 20 shop owners a bowl that cost [g1b] $40. [g2] Only [g2b] $25 of each one counts, [g3] so that's [g3b] $500.
 
-## Her own bills (own)
-
-```screen
-# The business paid these, but they are not its expenses
-table Paid from the business account | Amount | Where it goes
-- @f Federal estimated tax | $9,000 | @f1! A payment of her tax
-- @h Her own health insurance | 6,000 | @h1! Schedule 1, not Schedule C
-- @li Life insurance, for her husband | 900 | @li1! Nowhere
-```
-
-Now for the ones that fool people. Willa paid these from the business account, too. [f] She sent in $9,000 of estimated tax. Federal income tax [f1] is never a business expense. It's just a payment of what she owes. [h] She paid $6,000 for her own health insurance. She can deduct that, [h1] but on Schedule 1, as an adjustment to income. It doesn't go on Schedule C, so it won't lower her self-employment tax. [li] And her life insurance would go to her husband, so it's personal, [li1] and it doesn't go anywhere.
-
-## The room at home (home)
+## Her own bills stay off it (own)
 
 ```screen
-# Two ways to deduct a home office
+# The business account paid these, too
 [left 34]
-svg h=470
-<g data-at="house" data-fx="fade"><rect x="0" y="0" width="500" height="330" fill="var(--building)" /></g>
-<g data-at="office" data-fx="fade"><rect x="0" y="157" width="172" height="173" fill="var(--tint)" /><icon name="camera" x="86" y="210" size="66" /></g>
-<g data-at="office"><text x="0" y="392">Office: 360 square feet</text></g>
-<g data-at="house"><text x="0" y="440" class="ax">Home: 2,000 square feet</text></g>
+image wallet 1:1 w=420
 [right]
-table | Simplified | Regular
-- @m1 She takes | $5 a square foot | @reg 18% of the costs
-- @m3 Left over | @m3b Lost | @m3 Carried forward
-eq @m2 300 × $5 | @m2b **= $1,500**
-text @use Used regularly, and only for the business
-```
-
-One more. Willa edits her pictures at home. [house] Her home is 2,000 square feet, [office] and one room, 360 square feet, is her office. [use] To count, she has to use it regularly, and only for the business. If the kids do their homework in there, it's out. And it's her main place of business, so it passes. [m1] The simplified method gives her $5 for each square foot. [m2] But it stops at 300, so she doesn't get $1,800. [m2b] She gets $1,500. [reg] The regular method takes 18% of her real costs, like utilities and insurance, because the office is 18% of the home. Either way, there's a limit, based on what the business makes. [m3] With the regular method, what's left over carries forward. [m3b] With the simplified one, it's lost. Willa picks the simplified method.
-
-## Fill in Schedule C (form)
-
-```screen
-# Schedule C, line by line
-[left 56]
-doc Schedule C ;; Willa, photography, 2026
-- @g Gross receipts | 112,000
-- @e1 Advertising, supplies | (11,500)
-- @e3 Wages | (18,000)
-- @e4 Deductible meals | (1,000)
-- @e5 Business use of home | (1,500)
-- (total) (hl@np+0.5) @np Net profit | 80,000
+table Paid from the business | Schedule C?
+- @w1 Federal income tax | __@w1b=yellow No__
+- @w2 A parking fine | __@w2b=yellow No__
+- @w3 Insurance on her life | __@w3b=yellow No__
+- @w4 Health insurance, $4,000 | __@w4b=yellow No__
+text @w5 Who paid __@w5b does not decide__
+--- @hi
+# Health insurance is deducted __@ti2 in another place__
+[left 38]
+image insurance 1:1 w=460
 [right]
-doc Schedule SE ;; Willa, 2026
-- (hl@go+0.5) @go Net profit | 80,000
-- @go+0.6 Tax rate | 15.3%
+list plain
+- @q1 It goes on __@q1b* Schedule 1__, // as an adjustment to income
+- @q2 So it cuts __@q2b her income tax__
+- @q3 It does not cut // __@q3b=yellow her self-employment tax__
 ```
 
-So fill it in. [g] Clients paid her $112,000 this year. That's all income, even if nobody sends her a form. [e1] Take off the advertising and the supplies. [e3] The wages. [e4] Half of the lunches. [e5] And $1,500 for the office. There are no tickets here, no fine, and none of Willa's own bills. [np] That leaves a net profit of $80,000. [go] And that number goes straight to Schedule SE.
+The business account paid some other bills, too, but none of these go on Schedule C. [w1] Her federal income tax isn't [w1b] a business expense. [w2] Neither is [w2b] a fine that she pays to the city, even if she was making a delivery. [w3] Neither is [w3b] insurance on her life that would pay her husband. [w4] And her own health insurance [w4b] doesn't go there, either. [w5] It [w5b] doesn't matter which account paid. [hi] But health insurance is deducted [ti2] in another place. [q1] It goes on [q1b] Schedule 1, as an adjustment to income. [q2] So it cuts [q2b] her income tax. [q3] It doesn't cut [q3b] her self-employment tax, because that starts from the profit on Schedule C.
 
-## Schedule SE (se)
+## A room at home (home)
 
 ```screen
-# The tax starts from 92.35% of the profit
-stack max=80000 Net profit: $80,000
-- @k green 73880 $73,880 ;; Taxed: 92.35%
-- @o (hatch) 6120 $6,120 ;; Not taxed
-table Schedule SE | Rate | Tax
-- @s1 Social Security, up to $184,500 | 12.4% | $9,161
-- @s2 Medicare, with no limit | 2.9% | 2,143
-- (total) @s3 Self-employment tax | 15.3% | $11,304
-small @min No tax if the earnings are under $400
+# Working at home __@ti1=yellow is not enough__
+stairs
+- @s1 Is the space used // __@s1b only for business__? | @s1c No > No deduction
+- @s2 And used __@s2b regularly__? | @s2c No > No deduction
+- @s3 Is it her __@s3b main place // of business__? | @s3c Another way > Meets clients there
+- @s4 (end) A home office // deduction
+--- @tm
+# Then she chooses __@ti2 one of two methods__
+[left 38]
+image studio-house 1:1 w=500
+[right]
+list plain
+- @t0 Her studio: __@t0b 400 square feet__
+- @t3 The whole home: __@t3b 2,000 square feet__
+- @t4 The studio's share: __@t4b 20%__
+--- @mt
+# Karen takes __@ti4 the regular method__
+columns h=360 max=3000
+- @t1 gray Simplified: $5 // for 300 square feet | ((@t1c=black $1,500))
+- @t2 green Regular: 20% // of $15,000 | ((@t2c $3,000))
+text @t5 Real costs: __@t5b interest, insurance, and repairs__
+--- @lm
+# What if the business __@ti3 earns too little__?
+table What is over the limit | Next year
+- @l1 Simplified method | __@l1b=yellow It is lost__
+- @l2 Regular method | __@l2b It carries forward__
+text @l3 She can choose again __@l3b each year__
 ```
 
-When Willa had a job, she paid half of the Social Security and Medicare tax, and her boss paid the other half. Now she's the worker and the boss, so she pays both. But a worker doesn't pay this tax on the boss's half. So, to be fair, [k] she takes 92.35% of the profit, [o] and the rest isn't taxed. If you skip that step, there's a wrong answer waiting for you. [s1] Social Security is 12.4%, but only up to a limit, and for 2026, it's $184,500. She's far below that. [s2] Medicare is 2.9%, and it never stops. [s3] Together, that's 15.3%, and it comes to $11,304. There's your number from the start. [min] And if those earnings were under $400, she wouldn't owe any of it.
+Karen works in a room at home. But that alone [ti1] isn't enough for a deduction. [s1] The space has to be used [s1b] only for the business. [s1c] If her family eats there, it's out. [s2] It has to be used [s2b] regularly, [s2c] not once in a while. [s3] And it has to be [s3b] her main place of business. [s3c] A place where she regularly meets clients would do, too, and so would a separate building. [s4] Karen's studio passes. [tm] Then she chooses [ti2] one of two methods. [t0] Her studio is [t0b] 400 square feet, [t3] and the whole home is [t3b] 2,000. [t4] So the studio's share is [t4b] 20%. [mt] [t1] The simplified method is $5 a square foot, but only for 300 square feet, so the most she can get is [t1c] $1,500. [t2] The regular method takes the studio's share of what the home really costs, [t5] such as [t5b] interest, insurance, and repairs. That's 20% of $15,000, or [t2c] $3,000. So Karen takes [ti4] the regular method. [lm] Both methods have a limit when [ti3] the business earns too little. [l1] With the simplified method, what's over the limit [l1b] is lost. [l2] With the regular method, it [l2b] carries forward. [l3] And she can choose again [l3b] each year.
 
-## Half of it comes off (half)
+## Fill in Schedule C (profit)
 
 ```screen
-# Two deductions that stay off Schedule C
-table Willa's Form 1040 | Amount
-- @a Profit from Schedule C | $80,000
-- (hl@b+0.8) @b Half of the self-employment tax | (5,652)
-- @c Her health insurance | (6,000)
-- (total) @d Adjusted gross income | $68,348
-text @no Neither one lowers the self-employment tax
+# Karen's profit is __@ti1 what is left__
+[left 62]
+doc Schedule C ;; Karen's pottery, 2026
+- @p1 Gross receipts | ((@p1b=black $62,000))
+- @p2 Clay, glaze, boxes, and ads | -12,000
+- @p3 Her helper's wages | -6,000
+- @p4 Lunches and gifts | -1,000
+- @p6 Studio at home | -3,000
+- @p7 __@p7b* Net profit__ | ((@p7c $40,000))
+[right]
+image receipts 1:1 w=380
+--- @tw
+# Now the profit __@ti2 goes two ways__
+tree
+- @tw __@twb Schedule C__ ;; Net profit of $40,000
+  - @y1 __@y1b* Form 1040__ ;; For the income tax
+  - @y2 __@y2b* Schedule SE__ ;; For the self-employment tax
 ```
 
-Back to her Form 1040. [a] The $80,000 is income there. [b] And now she can deduct half of the self-employment tax, $5,652. It's an adjustment to income, on Schedule 1. She doesn't have to itemize. [c] Her health insurance goes in the same place. [d] If that's all she has, her adjusted gross income is $68,348. [no] Both of those lower her income tax. Neither one lowers the self-employment tax.
+Now fill in Schedule C, and see [ti1] what's left. [p1] Karen's gross receipts were [p1b] $62,000. [p2] Take off the materials and the ads, [p3] her helper's wages, [p4] $1,000 for the lunches and the gifts, [p6] and the studio. [p7] Her [p7b] net profit is [p7c] $40,000. [tw] And now it [ti2] goes two ways. From [twb] Schedule C, [y1] it goes to [y1b] her Form 1040, for the income tax. [y2] And it goes to [y2b] Schedule SE, for the self-employment tax. So a mistake on Schedule C changes both of them.
 
-## What if she kept her job? (job)
+## The self-employment tax (se)
 
 ```screen
-# Wages use up the Social Security limit first
-stack @lim max=184500 Social Security limit: $184,500
-- @wg gray 150000 $150,000 ;; Wages from her job
-- @lf green 34500 $34,500 ;; Room left
-table Schedule SE | On | Tax
-- @t1 Social Security, 12.4% | $34,500 | $4,278
-- @t2 Medicare, 2.9% | $73,880 | 2,143
-- (total) @t3 Self-employment tax | | $6,421
+# Karen pays __@ti1 both halves__
+buckets h=230
+- @a1 ![driver] In a job
+  - @a1b The worker pays __@a1c 7.65%__
+  - @a2 The employer pays __@a2b 7.65%__
+- @a3 ![karen] On her own
+  - @a4 She pays __@a4b* 15.3%__
+--- @n1
+# First, multiply by __@ti2* 92.35%__
+stack @n1 max=40000 Net profit: $40,000
+- @n2 green 36940 __@n2b $36,940__ ;; Taxed
+- @n3 gray 3060 __@n3b 7.65%__ ;; Left out
+text @n4 An employee pays no such tax // on __@n4b the employer's half__, either
+--- @r0
+# Then work out __@ti3 two parts__
+table On $36,940 | Rate | Tax
+- @r1 __@r1b* Social Security__ | 12.4% | ((@r1c=black $4,581))
+- @r2 __@r2b* Medicare__ | 2.9% | ((@r2c=black 1,071))
+- (total) @r3 __@r3+0.1=arrow Self-employment tax__ | 15.3% | ((@r3b $5,652))
+--- @li
+# Only one of the two __@ti6 has a limit__
+buckets h=230
+- @r4 ![retired] Social Security: 12.4%
+  - @r4 It stops at __@r4b $184,500__ // of earnings in 2026
+- @r5 ![hospital] Medicare: 2.9%
+  - @r5 It is on everything she earns: // __@r5b=yellow no limit__
+--- @pp
+# Did you get __@ti5=yellow $6,120__?
+table What she multiplies by 15.3% | Tax
+- @pp1 The whole profit, __@pp1b=yellow $40,000__ | $6,120
+- @pp2 92.35% of it, __@pp2b $36,940__ | ((@pp3 $5,652))
+--- @mn
+# Under $400, there is __@ti4 no self-employment tax__
+table A very small business | Amount
+- @d1 Net profit | ((@d1b=black $420))
+- @d2 92.35% of it | ((@d2b=black $388))
+- (total) @d3 Self-employment tax | ((@d3b $0))
 ```
 
-Now change one fact. Willa still takes pictures on weekends, for the same profit, but she never quit her job, and it pays her $150,000. [lim] There's just one Social Security limit for the year, [wg] and her wages go in first. [lf] That leaves room for $34,500. So look at each part on its own. [t1] Social Security goes only on the $34,500. [t2] Medicare doesn't have a limit, so it still goes on all $73,880. [t3] Now the tax is $6,421. That's a lot less, for the very same profit.
+So why is there a second tax? Because Karen pays [ti1] both halves. [a1] In a job, [a1b] the worker pays [a1c] 7.65% for Social Security and Medicare, [a2] and the employer pays [a2b] the same again. [a3] Karen has no employer, [a4] so she pays [a4b] 15.3%. But not on all of it. [n1] First, multiply the profit by [ti2] 92.35%. [n2] That's [n2b] $36,940. [n3] The part that's left out is [n3b] 7.65%, the employer's half. [n4] An employee pays no such tax on [n4b] what the employer pays, so Karen doesn't, either. [r0] Then there are [ti3] two parts. [r1] [r1b] Social Security is 12.4%, which is [r1c] $4,581. [r2] [r2b] Medicare is 2.9%, or [r2c] $1,071. [r3] Together, that's [r3b] $5,652. [li] Only one of the two parts [ti6] has a limit. [r4] Social Security stops at [r4b] $184,500 of earnings in 2026. [r5] Medicare is on everything she earns, with [r5b] no limit. [pp] Did you get [ti5] $6,120? [pp1] That's 15.3% of [pp1b] the whole profit, so you skipped a step. [pp2] Take 92.35% first, for [pp2b] $36,940, and the tax is [pp3] $5,652. [mn] And a very small business pays [ti4] no self-employment tax. The line is $400, after you multiply. [d1] So with a profit of [d1b] $420, [d2] you get [d2b] $388, [d3] and the tax is [d3b] zero.
 
-## One person at a time (person)
+## Half of it is deducted (half)
 
 ```screen
-# Add up her businesses, but never her husband's
-table On a joint return | Income tax | SE tax
-- @p1 Her photography | $80,000 | @p1b $80,000
-- @p2 Her print shop | (10,000) | @p2b (10,000)
-- @h1 Her husband's food truck | (8,000) | @h1b ==@h1b+0.5 His own==
-- (total) @t Total | $62,000 | @tb $70,000
+# Half of the tax __@ti1 comes off her income__
+bridge h=380 $
+- @b1 (start) Net profit | ((@b1b=black 40000))
+- @b2 Half of the tax | ((@b2b -2826))
+- @b3 Health insurance | ((@b3b=black -4000))
+- @b4 (total) Adjusted gross income | ((@b4b 33174))
+small If it is the only income on her return
+--- @wr
+# The half does not change __@ti2 the tax itself__
+list ticks
+- @x1 It goes on __@x1b* Schedule 1__, not on Schedule C
+- @x2 The self-employment tax is __@x2b still $5,652__
+- @x3 The __@x3b=yellow QBI deduction__ does not cut it, either
+small QBI: qualified business income
+--- @wq
+# What if her insurance went __@ti3=yellow on Schedule C__?
+[left 38]
+image marked-return 1:1 w=460
+[right]
+table Self-employment tax | Amount
+- @g1 The right one | ((@g1b=black $5,652))
+- @g2 With $4,000 less profit | ((@g2b=black 5,087))
+- (total) @g3 Too low by | ((@g3b $565))
 ```
 
-What if there's more than one business? [p1] [p1b] Say that along with the photography, [p2] Willa runs a print shop, and it loses $10,000. [p2b] She adds up all of her own businesses, so that loss lowers her self-employment tax. [h1] Her husband has a food truck, and it loses $8,000. They file a joint return, so for income tax, [t] all three go together. But self-employment tax goes person by person. [h1b] His loss is his own. [tb] So Willa's tax starts from $70,000.
+An employer deducts its half of these taxes. So Karen [ti1] takes half of hers off her income. [b1] Start with [b1b] $40,000. [b2] Half of the tax is [b2b] $2,826. [b3] Take off her health insurance, [b3b] $4,000. [b4] If that's the only income on her return, her adjusted gross income is [b4b] $33,174. [wr] But the half doesn't change [ti2] the self-employment tax itself. [x1] It goes on [x1b] Schedule 1, not on Schedule C. [x2] So that tax is [x2b] still $5,652. [x3] And [x3b] the QBI deduction doesn't cut it, either. That one is only for the income tax. [wq] And what if she put her health insurance [ti3] on Schedule C by mistake? [g1] The right tax is [g1b] $5,652. [g2] With $4,000 less profit, it comes to [g2b] $5,087. [g3] So she would pay [g3b] $565 too little.
 
-## From records to tax (recap)
+## Change a few facts (job)
 
 ```screen
-# From her records to the tax
+# What if Karen __@ti1 also has a job__?
+[left 38]
+image engineer 1:1 w=500
+[right]
+list plain
+- @j0 As an engineer, // she earns __@j0b $164,500__
+- @j9 The pottery still makes // __@j9b $40,000__
+--- @lim
+# Wages __@ti4 use up the limit first__
+stack @j1 max=184500 Social Security in 2026: up to $184,500
+- @j2 gray 164500 __@j2b $164,500__ ;; Her wages
+- @j3 green 20000 __@j3b $20,000__ ;; Room left
+text @j4 Her pottery pays Social Security // on __@j4b $20,000__, not on $36,940
+--- @jt
+# Only __@ti2 one of the two parts__ gets smaller
+table Now her tax is | Amount
+- @v1 12.4% of __@v1b $20,000__ | ((@v1c=black $2,480))
+- @v2 2.9% of __@v2b all $36,940__ | ((@v2c=black 1,071))
+- (total) @v3 __@v3+0.1=arrow Self-employment tax__ | ((@v3b $3,551))
+--- @sp
+# This tax is for __@ti3 one person at a time__
+table Another business loses $10,000 | Income tax | Self-employment tax
+- @z1 It is __@z1b Karen's__, too | __@z1c Lower__ | __@z1d Lower__
+- @z2 It is __@z2b her husband's__ | __@z2c Lower__ | __@z2d=yellow* The same__
+small On a joint return
+```
+
+Now change a few facts. What if Karen [ti1] also has a job? [j0] She earns [j0b] $164,500 as an engineer, [j9] and the pottery still makes [j9b] $40,000. [lim] [j1] The limit for Social Security is $184,500 for the year, and wages [ti4] use it up first. [j2] Take off [j2b] $164,500, [j3] and there's room for only [j3b] $20,000. [j4] So that part of the tax is on [j4b] $20,000, not on the whole $36,940. [jt] But only [ti2] one part gets smaller. [v1] Social Security is 12.4% of [v1b] $20,000, or [v1c] $2,480. [v2] Medicare is still on [v2b] all $36,940, so it's [v2c] $1,071. [v3] Her tax is [v3b] $3,551. [sp] And this tax is for [ti3] one person at a time. Say that another business loses $10,000. [z1] If it's [z1b] Karen's, too, she adds her two businesses together, so [z1c] both taxes [z1d] go down. [z2] But if it's [z2b] her husband's, and they file a joint return, only [z2c] the income tax goes down. Her self-employment tax is [z2d] the same.
+
+## From sales to tax (recap)
+
+```screen
+# Karen's profit, __@ti1 step by step__
 recap
-- @r1 Keep only business expenses | @r1b Client meals: half
-- @r2 Send her own bills elsewhere | @r2b Health insurance: Schedule 1
-- @r3 Take 92.35% of the net profit | @r3b Her businesses together
-- @r4 Let wages use the limit first | @r4b Only for the 12.4%
-- @r5 Deduct half of the tax | @r5b Schedule 1
+- @k1 :shopping-bag: What came in | __@k1b* All of it__, with a form or without one
+- @k2 :receipt: What the business spent | Meals __@k2b* at half__, gifts up to $25
+- @k3 :house: A room at home | __@k3b* Only for business__, and regularly
+- @k4 :calculator: Self-employment tax | __@k4b* 92.35%__ first, then 15.3%
+- @k5 :scissors: Half of that tax | Off __@k5b* income__, on Schedule 1
+- @k6 :user: Whose tax it is | __@k6b* One person's__, for all of their businesses
 ```
 
-Here's the whole trip. [r1] On Schedule C, keep only what belongs to the business, [r1b] with half of the client meals. [r2] Send the owner's own bills [r2b] where they belong. [r3] Take 92.35% of the net profit, [r3b] for all of that person's businesses together. [r4] If there are wages, they use up the limit first, [r4b] but only for the 12.4% part. [r5] And then deduct half of the tax, [r5b] on Schedule 1.
-
-## Your turn (question)
-
-Here's one from the book. Ivy has a job, and a business on the side. You get her wages, her profit, and the limit for Social Security. Take it in two parts. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Ivy has two parts, on two different amounts
-[left 60]
-table | Amount
-- @a $50,000 × 92.35% | $46,175
-- @b Room: $184,500 - $160,000 | $24,500
-- @c 12.4% of $24,500 | $3,038
-- @d 2.9% of $46,175 | 1,339
-- (total) @e Self-employment tax | $4,377
-[right]
-answers
-- @ok $4,377
-- @x1 $4,433 ;; Adds the 0.9% tax
-- @x2 $4,488 ;; Skips the 92.35%
-- @x3 $7,065 ;; Forgets her wages
-```
-
-[a] Start with 92.35% of the $50,000. That's $46,175. [b] Her wages used $160,000 of the limit, so there's room for $24,500. [c] The 12.4% goes on that, and it's $3,038. [d] The 2.9% goes on all of her $46,175, and that's $1,339. [e] Together, [ok] it's $4,377. Now the wrong answers. [x1] $4,433 adds a 0.9% tax, because her earnings are over $200,000. That tax is real, but it isn't part of this one. It has a form of its own. [x2] $4,488 uses the whole $50,000 for Medicare. [x3] And $7,065 forgets that she has a job, and takes 15.3% of everything.
+So go [ti1] step by step. [k1] Count what came in, and that's [k1b] all of it. [k2] Take off what the business spent, with meals [k2b] at half. [k3] A room at home counts if it's [k3b] only for business, and used regularly. [k4] For the self-employment tax, multiply by [k4b] 92.35% first, and then by 15.3%. [k5] Half of that comes off her [k5b] income. [k6] And it's [k6b] one person's tax, for all of their businesses.
 
 ## Where to go next (outro)
 
-So get the profit right first, because it's taxed twice. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a whole ledger to sort. [next] And that 0.9%? In the next video, one couple owes it, and another surtax, too, and neither one of their bosses saw it coming. [date] See you there.
+So when you work for yourself, save for both taxes. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you sort a sole proprietor's expenses. [next] In the next video, two more taxes come in when income is high: one of 0.9%, and one of 3.8%. [date] See you there.
