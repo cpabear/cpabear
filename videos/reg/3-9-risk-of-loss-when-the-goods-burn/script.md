@@ -5,6 +5,7 @@ subtitle: The point where the risk moves from seller to buyer
 bear: scale
 voice: Rob
 spoken: shine
+links: Sales Article of the UCC: the chapter, its practice questions, and a simulation
 ---
 
 ## When the goods never arrive (hook)
@@ -106,10 +107,10 @@ svg h=480
 <g data-at="f3" data-fx="fade"><icon name="flame" x="790" y="130" size="68" /></g>
 <g data-at="f4"><text x="790" y="412" text-anchor="middle" hl="f4w">Polar Co.'s loss</text></g>
 <path d="M1267 70V294" pathLength="1000" data-at="m2!" data-fx="draw" data-d="0.6" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
-<g data-at="m2!"><text x="1240" y="112" text-anchor="end" hl="m2w">The risk passes here</text></g>
+<g data-at="m2!"><text x="1240" y="112" text-anchor="end" hl="m2w">The risk passes here</text><text x="1240" y="164" text-anchor="end" class="ax" hl="ten">On tender</text></g>
 ```
 
-The truck doesn't belong to Polar. It belongs to [ti0] a trucking company, [ca1] and the {UCC|U C C} calls that [ca2] a carrier. [ca3] It could be [ca4] a ship or an airline, too. [ca5] And when there's a carrier, there are [ca6] two kinds of contract. [one] The first one is [ti1] a shipment contract. [m1] The risk passes when the seller [m1w] hands the goods to the carrier. [g1] After that, it's Grizzly's risk, for the whole trip. [f1] So where was the fire? It was out here on the road, [f2] and that makes it [f2w] Grizzly's loss. It still has to pay Polar. [des] The other one is [ti2] a destination contract. [m2] Now the risk passes at the other end, when the skis get there, [m2w] and they're offered to Grizzly. [f3] So take the same fire, in the same place. [f4] This time, it's [f4w] Polar's loss, and Grizzly doesn't owe a thing.
+The truck doesn't belong to Polar. It belongs to [ti0] a trucking company, [ca1] and the {UCC|U C C} calls that [ca2] a carrier. [ca3] It could be [ca4] a ship or an airline, too. [ca5] And when there's a carrier, there are [ca6] two kinds of contract. [one] The first one is [ti1] a shipment contract. [m1] The risk passes when the seller [m1w] hands the goods to the carrier. [g1] After that, it's Grizzly's risk, for the whole trip. [f1] So where was the fire? It was out here on the road, [f2] and that makes it [f2w] Grizzly's loss. It still has to pay Polar. [des] The other one is [ti2] a destination contract. [m2] Now the risk passes at the other end, when the skis get there, [m2w] and they're offered to Grizzly. That's called [ten] tender. [f3] So take the same fire, in the same place. [f4] This time, it's [f4w] Polar's loss, and Grizzly doesn't owe a thing.
 
 ## Three letters and a place (terms)
 
@@ -185,7 +186,7 @@ buckets h=210
   - @m3 The risk passes when // he __@m3w* gets the skis__
 - @n1 ![liv] He buys them from __@n1w Liv__
   - @n2 She is not a merchant
-  - @n3 It passes when // the skis __@n3w* are ready for him__
+  - @n3 It passes __@n3t* on tender__, when // the skis __@n3w are ready for him__
 --- @tim
 # Abe comes __@ti2=yellow one day too late__
 timeline 0..10
@@ -197,11 +198,11 @@ note @d5 The skis are __@d5w=yellow gone__ ;; Nobody did anything wrong
 --- @who
 # Does he __@ti3 still have to pay__?
 table Who sold him the skis | When did the risk pass? | Does he pay?
-- @r1 The store | @r1x __@r1w It has not passed__ | @r1y! __@r1z* No__
-- @r2 Liv | @r2x __@r2w On January 5__ | @r2y! __@r2z=yellow* Yes__
+- @r1 The store | @r1x! __@r1w It has not passed__ | @r1y! __@r1z=yellow* No__
+- @r2 Liv | @r2x! __@r2w On January 5__ | @r2y! __@r2z* Yes__
 ```
 
-What if there's no carrier? Abe wants one pair of skis, and he's going to [ti1] pick them up himself. Then it depends on who's selling. [m1] Say that he buys them from [m1w] a store. [m2] That's a merchant, [m3] so the risk passes when he [m3w] gets the skis, and not before. [n1] Or say that he buys them from [n1w] Liv, who's selling her own. [n2] She isn't a merchant, [n3] so the risk passes as soon as the skis [n3w] are ready for him. [tim] Now try it with dates. [d1] On January 5, he gets a call. [d1w] "They're ready, come any time." [d4] So they're sitting there, [d4w] waiting for him. [d2] On January 7, there's [d2w] a fire. It's nobody's fault, [d5] but the skis are [d5w] gone. [d3] And on January 8, [d3w] Abe comes, [ti2] one day too late. [who] So does he [ti3] still have to pay? [pause 1] [r1] If it was the store, [r1x] the risk [r1w] never passed, [r1y] so [r1z] no. [r2] If it was Liv, [r2x] it passed [r2w] on January 5, when she called. [r2y] So [r2z] yes, he does.
+What if there's no carrier? Abe wants one pair of skis, and he's going to [ti1] pick them up himself. Then it depends on who's selling. [m1] Say that he buys them from [m1w] a store. [m2] That's a merchant, [m3] so the risk passes when he [m3w] gets the skis, and not before. [n1] Or say that he buys them from [n1w] Liv, who's selling her own. [n2] She isn't a merchant, [n3] so the risk passes [n3t] on tender, as soon as she tells him that the skis [n3w] are ready. [tim] Now try it with dates. [d1] On January 5, he gets a call. [d1w] "They're ready, come any time." [d4] So they're sitting there, [d4w] waiting for him. [d2] On January 7, there's [d2w] a fire. It's nobody's fault, [d5] but the skis are [d5w] gone. [d3] And on January 8, [d3w] Abe comes, [ti2] one day too late. [who] So does he [ti3] still have to pay? [pause 1] [r1] If it was the store, [r1x] the risk [r1w] never passed, [r1y] so [r1z] no. [r2] If it was Liv, [r2x] it passed [r2w] on January 5, when she called. [r2y] So [r2z] yes, he does.
 
 ## When you can send them back (back)
 
@@ -236,7 +237,7 @@ list plain
 - @h2 Or when the warehouse __@h2w* says that // the skis are the buyer's__
 ```
 
-And sometimes, [ti1] nothing moves at all. [h0] Say that the skis are in [h0w] somebody else's warehouse, and Grizzly's going to leave them there. There's no truck, and nobody picks them up. [h1] So the risk passes when Grizzly gets [h1w] a negotiable warehouse receipt, a piece of paper that stands for the skis. [h2] Or it passes when the warehouse [h2w] tells Grizzly that the skis are now its own.
+And sometimes, [ti1] nothing moves at all. [h0] Say that the skis are in [h0w] somebody else's warehouse, and Grizzly's going to leave them there. [h1] So the risk passes when Grizzly gets [h1w] a negotiable warehouse receipt, a piece of paper that stands for the skis. [h2] Or it passes when the warehouse [h2w] tells Grizzly that the skis are now its own.
 
 ## Who owns them? (owner)
 
@@ -276,7 +277,7 @@ list plain
 [left 38]
 image abe 1:1 w=500 | @ab Abe
 [right]
-big @w1 __@w1w* Abe keeps it__
+big @w1! __@w1w* Abe keeps it__
 list plain
 - @w2 He __@w2w did not know__, and it was // a shop that sells clocks
 - @w3 This is called __@w3w* entrusting__
@@ -297,7 +298,7 @@ table How did Dot get it? | Who keeps it?
 - @v3 Dot __@v3w stole it__, // and sold it to Abe | @v3x! __@v3y=yellow* Liv__
 ```
 
-One more thing. What if [ti1] the wrong person sells the goods? [k1] Liv leaves an old clock at a shop, [k1w] to be fixed. [k2] But the shop [k2w] sells clocks, too, [k3] and by mistake, it [k3w] sells hers to Abe. [get] So who [ti2] gets the clock? [ab] [w1] [w1w] Abe does. [w2] He [w2w] didn't know, and he bought it from a shop that sells clocks. [w3] Leaving your things with a shop like that is called [w3w] entrusting. [w4] Liv can [w4w] sue the shop, but she can't take the clock from Abe. [bou] Now say that there's no shop, and somebody named Dot [ti4] buys the clock from Liv. [n0] Dot pays [n0w] with a check, [n1] and it [n1w] bounces. [n2] So all that Dot has is [n2w] voidable title. [n3] That means that Liv can [n3w] cancel the sale, [n5] and take the clock back. [n4] But what if Dot [n4w] sells it to Abe first? [dot] It depends on what [ti3] Dot and Abe did. [v1] If Abe paid a fair price, and didn't know about [v1w] the check, [v1x] then [v1y] he keeps it. [v2] What if it was [v2w] a present? Abe paid nothing for it, [v2x] so [v2y] Liv gets it back. [v3] And what if Dot [v3w] stole it? Then Dot never owned it, and had nothing to sell. [v3x] So [v3y] Liv gets it back, even if Abe paid.
+One more thing. What if [ti1] the wrong person sells the goods? [k1] Liv leaves an old clock at a shop, [k1w] to be fixed. [k2] But the shop [k2w] sells clocks, too, [k3] and by mistake, it [k3w] sells hers to Abe. [get] So who [ti2] gets the clock? [ab] [w1] [w1w] Abe does. [w2] He [w2w] didn't know, and he bought it from a shop that sells clocks. [w3] Leaving your things with a shop like that is called [w3w] entrusting. [w4] Liv can [w4w] sue the shop, but she can't take the clock from Abe. [bou] Now say that there's no shop, and somebody named Dot [ti4] buys the clock from Liv. [n0] Dot pays [n0w] with a check, [n1] and it [n1w] bounces. [n2] So all that Dot has is [n2w] voidable title. [n3] That means that Liv can [n3w] cancel the sale, [n5] and take the clock back. [n4] But what if Dot [n4w] sells it to Abe first? [dot] It depends on what [ti3] Dot and Abe did. [v1] If Abe paid for it, even a low price, and didn't know about [v1w] the check, [v1x] then [v1y] he keeps it. [v2] What if it was [v2w] a present? Abe paid nothing for it, [v2x] so [v2y] Liv gets it back. [v3] And what if Dot [v3w] stole it? Then Dot never owned it, and had nothing to sell. [v3x] So [v3y] Liv gets it back, even if Abe paid.
 
 ## Find the moment (recap)
 
@@ -316,4 +317,4 @@ So when goods are lost, find [ti1] the moment when the risk passes. [r1] In [r1w
 
 ## Where to go next (outro)
 
-So don't ask who paid for the truck. Ask where the goods were when they were lost, and who had the risk right then. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, the goods arrive, and they don't work. We'll look at what the seller promised, and what the buyer can get. [date] See you there.
+So don't ask who paid for the truck. Ask where the goods were when they were lost, and who had the risk right then. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you decide who bears the loss of four shipments. [next] In the next video, the goods arrive, and they don't work. We'll look at what the seller promised, and what the buyer can get. [date] See you there.

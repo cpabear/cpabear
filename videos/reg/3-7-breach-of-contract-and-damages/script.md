@@ -42,7 +42,7 @@ big @amt __@amw* $65,500__, plus interest
 small NPS v. Minihane, Massachusetts Supreme Judicial Court, 2008
 ```
 
-When somebody [ti1] breaks a contract, [br] it's called [brw] a breach. [rem] The other side can go to court, and ask for [rew] a remedy. [mon] Most of the time, that's [mow] money, and it's called [daw] damages. [fan] It can be a lot. A football fan signed up for [clu] two seats at the New England Patriots' stadium, for [ti2] ten seasons, [yr] from [yrw] 2002 to 2011. [pri] They cost [prw] $3,750 a seat, every year. [stp] He [stw] stopped paying in the first year, and the stadium's developer sued him. [cost] [doc] What did it [ti3] cost him? [amt] In 2008, the state's highest court said [amw] $65,500, plus interest. [all] His contract said that if he stopped, he owed [alw] all the years that were left. We'll come back to that. [title] In this video, we'll see [hall goal] what a court tries to do with damages, and [foresee mitigate] which losses count. We'll work out one case, and then [change] change the facts. We'll look at [price] a price that's in the contract, [force punish] and at what else a court can do. And at the end, [early] somebody says no before the job even starts.
+When somebody [ti1] breaks a contract, [br] it's called [brw] a breach. [rem] The other side can go to court, and ask for [rew] a remedy. [mon] Most of the time, that's [mow] money, and it's called [daw] damages. [fan] It can be a lot. A football fan signed up for [clu] two seats at the New England Patriots' stadium, for [ti2] ten seasons, [yr] from [yrw] 2002 to 2011. [pri] They cost [prw] $3,750 a seat, every year. [stp] He [stw] stopped paying in the first year, and the stadium's developer sued him. [cost] [doc] What did it [ti3] cost him? [amt] In 2008, the state's highest court said [amw] $65,500, plus interest. [all] His contract said that if he stopped, he owed [alw] all the years that were left. [title] In this video, we'll see [hall goal] what a court tries to do with damages, and [foresee mitigate] which losses count. We'll work out one case, and then [change] change the facts. We'll look at [price] a price that's in the contract, [force punish] and at what else a court can do. And at the end, [early] somebody says no before the job even starts.
 
 ## A dining hall with no roof (hall)
 
@@ -99,7 +99,7 @@ table From here |
 text @nam This is __@naw* compensatory damages__
 ```
 
-So what does a court try to do about it? It wants to put Joy [ti1] where she'd be if he'd kept his promise. [p1] She'd have a finished hall, [p2] and it would've cost her [p2w] $200,000. [r1] Now look at what it takes instead. [r2] She's already paid Moe [r2w] $60,000. [r3] And a new builder wants [r3w] $170,000 to finish. That's [r4] $230,000, for the same hall. [ou] So she's out [ouw] $30,000 more than the deal. [trap] The mistake is to stop at [t1] the new builder's bill, [t1w] $170,000. [ti2] That's not the answer. [t2] Joy still had [t2w] $140,000 to pay on the old deal, and now Moe won't get it. She was always going to pay for a hall. [t3] What she lost is [t3w] the difference. [nam] That's called [naw] compensatory damages, because it makes up for what you lost.
+So what does a court try to do about it? It wants to put Joy [ti1] where she'd be if he'd kept his promise. [p1] She'd have a finished hall, [p2] and it would've cost her [p2w] $200,000. [r1] Now look at what it takes instead. [r2] She's already paid Moe [r2w] $60,000. [r3] And a new builder wants [r3w] $170,000 to finish. That's [r4] $230,000, for the same hall. [ou] So she's out [ouw] $30,000 more than the deal. [trap] The mistake is to stop at [t1] the new builder's bill, [t1w] $170,000. [ti2] That's not the answer. [t2] Joy still had [t2w] $140,000 to pay on the old deal, and now Moe won't get it. [t3] What she lost is [t3w] the difference. [nam] That's called [naw] compensatory damages, because it makes up for what you lost.
 
 ## Could he have seen it coming? (foresee)
 
@@ -107,7 +107,7 @@ So what does a court try to do about it? It wants to put Joy [ti1] where she'd b
 # The hall is late, and Joy loses __@ti1 two more things__
 cards h=260
 - @wk ![camp] __@wkw The first week of camp__ ;; $15,000 of profit
-- @tv ![film-crew] __@tvw A TV show__ ;; It was going to // film there, // for $80,000
+- @tv ![film-crew] __@tvw A TV show__ ;; $80,000 of profit
 --- @con
 # Could Moe __@ti2* have seen it coming__?
 table What Joy lost | What Moe knew | Does it count?
@@ -120,10 +120,10 @@ timeline 0..10
 - @d1 1.6 w=340 October 10 ;; __@d1w They sign__
 - @d2 5 w=380 January 15 ;; She tells Moe // __@d2w about the TV show__
 - @d3 8.4 w=340 March 3 ;; __@d3w Moe walks away__
-note @lat January is __@law=yellow* too late__ ;; By then, he had already __@pru agreed on a price__
+note @lat! January is __@law=yellow* too late__ ;; By then, he had already __@pru agreed on a price__
 ```
 
-But that isn't all of it. The hall's going to be late, so Joy loses [ti1] two more things. [wk] She has to cancel [wkw] the first week of camp, and that's $15,000 of profit. [tv] And [tvw] a {TV|T V} show was going to film there, for $80,000. [con] These are called [cq] [cqw] consequential damages. She can get them only if they were [cqx] reasonably foreseeable. In other words, could Moe [ti2] have seen it coming? [b1] Take the [b1w] $15,000. [b2] His contract told him [b2w] when the camp opens. [b3] So [b3w] yes, that counts. [c1] What about the [c1w] $80,000? [c2] Nobody told him about the show, so he knew [c2w] nothing. [c3] It's a real loss, but [c3w] no, it doesn't count. [when] And be careful about the date. You ask what he knew on [ti3] the day that they signed. [d1] They [d1w] signed in October. [d2] Now say that Joy told him about [d2w] the {TV|T V} show in January, [d3] and he [d3w] walked away in March. Does the show count now? [pause 1] [lat] No. January was [law] too late. He'd already [pru] agreed on a price, and he didn't know how much he was risking.
+But the hall's going to be late, too, so Joy loses [ti1] two more things. [wk] She has to cancel [wkw] the first week of camp, and that's $15,000 of profit. [tv] And [tvw] a {TV|T V} show was going to film there. That's another $80,000 of profit. [con] These are called [cq] [cqw] consequential damages. She can get them only if they were [cqx] reasonably foreseeable. In other words, could Moe [ti2] have seen it coming? [b1] Take the [b1w] $15,000. [b2] His contract told him [b2w] when the camp opens. [b3] So [b3w] yes, that counts. [c1] What about the [c1w] $80,000? [c2] Nobody told him about the show, so he knew [c2w] nothing. [c3] It's a real loss, but [c3w] no, it doesn't count. [when] What matters is what he knew on [ti3] the day that they signed. [d1] They [d1w] signed in October. [d2] Now say that Joy told him about [d2w] the {TV|T V} show in January, [d3] and he [d3w] walked away in March. Does the show count now? [pause 1] [lat] No. January was [law] too late. He'd already [pru] agreed on a price, and he didn't know how much he was risking.
 
 ## Don't let the bill grow (mitigate)
 
@@ -150,7 +150,7 @@ bridge h=440 $
 - @g4 (total) Damages | 35,000
 ```
 
-When somebody breaks a contract, you can't just let the bill grow. You have [duw] a duty to mitigate. [dut] That means that you take [dux] reasonable steps to keep your loss small. [avo] And you can't collect [avw] what you could've avoided. [bid] Now, Joy had [ti1] two bids. [m1] The builder that she hired asked for [m1w] $170,000. [m2] The other one asked for [m2w] $160,000. He was [goo] just as good, and just as fast. She just didn't like his truck. [dif] So Moe doesn't have to pay for [diw2] that $10,000. [sum] Now put it all together. [g1] Start with $30,000 of extra cost. [g2] Add $15,000 for the lost week, because Moe could've seen that coming. [g3] Take off the $10,000 that she could've avoided. [g4] Moe owes her [ti2] $35,000.
+When somebody breaks a contract with you, you have [duw] a duty to mitigate. [dut] That means that you take [dux] reasonable steps to keep your loss small, [avo] and you can't collect [avw] what you could've avoided. [bid] Now, Joy had [ti1] two bids. [m1] The builder that she hired asked for [m1w] $170,000. [m2] The other one asked for [m2w] $160,000. He was [goo] just as good, and just as fast. She just didn't like his truck. [dif] So Moe doesn't have to pay for [diw2] that $10,000. [sum] Now put it all together. [g1] Start with $30,000 of extra cost. [g2] Add $15,000 for the lost week, because Moe could've seen that coming. [g3] Take off the $10,000 that she could've avoided. [g4] Moe owes her [ti2] $35,000.
 
 ## Change one fact (change)
 
@@ -167,7 +167,7 @@ image hourglass 1:1 w=440
 list plain
 - @v3 She could hire somebody __@v3w right away__
 - @v4 She waits, and __@v4w=yellow loses a second week__
-- @v5 Moe still owes her __@v5w* $35,000__
+- @v5! Moe still owes her __@v5w* $35,000__
 --- @flip
 # What if __@ti2 Joy breaks it__?
 [left 38]
@@ -179,7 +179,7 @@ table She cancels before he starts |
 - (total) @f3 The promise was worth | ((@f3w $25,000))
 ```
 
-Now let's change [ti1] one fact at a time. [v1] Say that Joy told him about the {TV|T V} show [v1w] before they signed. Then you add the $80,000, and it's [v1x] $115,000. [v2] Or say that there was [v2w] no other bid. Then you don't take off the 10, and it's [v2x] $45,000. [wai] What if [ti3] Joy just waits? [v3] She could hire somebody [v3w] right away. [v4] But she doesn't, for no reason, and she [v4w] loses a second week of camp. Does she get that, too? No. She could've avoided it, [v5] so it's still [v5w] $35,000. [flip] And what if [ti2] Joy is the one who breaks it? She cancels before [mo] Moe has done any work. Ask the same question. Where would the promise have put him? [f1] He'd have been paid $200,000. [f2] And say that he'd have spent $175,000 to build it. [f3] So he's lost [f3w] $25,000.
+Now let's change [ti1] one fact at a time. [v1] Say that Joy told him about the {TV|T V} show [v1w] before they signed. Then you add the $80,000, and it's [v1x] $115,000. [v2] Or say that there was [v2w] no other bid. Then you don't take off the $10,000, and it's [v2x] $45,000. [wai] What if [ti3] Joy just waits? [v3] She could hire somebody [v3w] right away. [v4] But she doesn't, for no reason, and she [v4w] loses a second week of camp. Does she get that, too? No. She could've avoided it, [v5] so it's still [v5w] $35,000. [flip] And what if [ti2] Joy is the one who breaks it? She cancels before [mo] Moe has done any work. Ask the same question. Where would the promise have put him? [f1] He'd have been paid $200,000. [f2] And say that he'd have spent $175,000 to build it. [f3] So he's lost [f3w] $25,000.
 
 ## A price that is in the contract (price)
 
@@ -248,9 +248,9 @@ image handshake 1:1 w=480
 [right]
 big @agr In 2001, it agreed to buy IBP, // for __@agw $30 a share__
 list plain
-- @off After a bad winter, // it __@ofw=yellow called the deal off__
+- @off Then it __@ofw=yellow called the deal off__
 - @reg "it was having __@rgw=line buyer's regret__"
-- @buy The court ordered it to __@byw* go through with it__
+- @buy The deal was __@one* one of a kind__, // so it had to __@byw* go through with it__
 small In re IBP Shareholders Litigation, Delaware Court of Chancery, 2001
 --- @und
 # Or a court can __@ti4 undo the deal__
@@ -262,7 +262,7 @@ buckets h=190
   - @bnd A band never plays, so Joy // gets __@bnw her deposit__ back
 ```
 
-Could a court make Moe [ti1] come back and finish? [spe] That's called [spw] specific performance. [ord] A court orders you [orw] to do what you promised. [uni] But it's only for something that's [unw] one of a kind, so that money can't make up for it. [oth] That's [otw] not true here. Another builder can finish the hall. [kin] So when [ti2] does it work? [l1] With [l1w] land, [l1a] [l1x] yes, because no two pieces are the same. [l2] [l2w] A rare painting? [l2a] [l2x] Yes, again. [l3] But what about [l3w] a singer who won't sing? [l3a] [l3x] No. A court won't force anybody to perform personal services. [tys] A court even gave that order to Tyson, the chicken company. [agr] In 2001, it agreed to buy {IBP|I B P}, the country's biggest beef company, for [agw] $30 a share. [off] Then both of them had a bad winter, and Tyson [ofw] called it off. [reg] The court said that Tyson was having [rgw] buyer's regret. There was only one {IBP|I B P}, [buy] so it ordered Tyson to [byw] go through with it, and [ti3] buy the whole company. [und] A court can also [ti4] undo the deal. [can] [cnw] Rescission [cn2] cancels the contract, [res] and [rsw] restitution means that [rs2] each side gives back what it got. [bnd] So if Joy pays a band, and it never plays, she can get [bnw] her deposit back.
+Could a court make Moe [ti1] come back and finish? [spe] That's called [spw] specific performance. [ord] A court orders you [orw] to do what you promised. [uni] But it's only for something that's [unw] one of a kind, so that money can't make up for it. [oth] That's [otw] not true here. Another builder can finish the hall. [kin] So when [ti2] does it work? [l1] With [l1w] land, [l1a] [l1x] yes, because no two pieces are the same. [l2] [l2w] A rare painting? [l2a] [l2x] Yes, again. [l3] But what about [l3w] a singer who won't sing? [l3a] [l3x] No. A court won't force anybody to perform personal services. [tys] A court even gave that order to Tyson, the chicken company. [agr] In 2001, it agreed to buy {IBP|I B P}, the country's biggest beef company, for [agw] $30 a share. [off] Both of them had a bad winter, and Tyson [ofw] called it off. [reg] The court said that Tyson was having [rgw] buyer's regret. [buy] The deal was [one] one of a kind, and the damages were hard to work out. So the court ordered Tyson to [byw] go through with it, and [ti3] buy the whole company. [und] A court can also [ti4] undo the deal. [can] [cnw] Rescission [cn2] cancels the contract, [res] and [rsw] restitution means that [rs2] each side gives back what it got. [bnd] So if Joy pays a band, and it never plays, she can get [bnw] her deposit back.
 
 ## Money to punish somebody (punish)
 
@@ -293,11 +293,11 @@ image courthouse 1:1 w=460
 [right]
 list plain
 - @get Pennzoil had a deal to buy // __@gtw part of Getty Oil__
-- @kno Texaco __@knw knew about it__, // and offered more
-- @ttt Getting somebody to break a contract // is __@ttw* a tort__
+- @kno The jury said that Texaco // __@knw knew about it__, and offered more
+- @ttt Knowingly getting somebody // to break a contract is __@ttw* a tort__
 ```
 
-Moe left for a better job, and that isn't fair. Can Joy get something extra, [ti1] to punish him? [pun] Those are called [puw] punitive damages, and [gen] generally, you [gew] can't get them for a broken contract. [tor] There has to be [tow] a tort, too, such as fraud. [tex] That's how Texaco lost a case for [ti2] about $10.5 billion. [u1] A Texas jury gave another oil company, Pennzoil, [u2] about [u2w] $7.5 billion for its loss. [u3] Then it added [u3w] $3 billion, to punish Texaco. [w1] In 1987, an appeals court [w2] left the first part alone, [w3] and said that the punishment should be cut to [w3w] $1 billion. [why] But Texaco [ti3] wasn't sued for breaking a contract. [get] Pennzoil had a deal to buy [gtw] part of Getty Oil. [kno] The jury decided that Texaco [knw] knew about it, and got Getty to break it, by offering more. [ttt] And that's [ttw] a tort.
+Moe left for a better job. Can Joy get something extra, [ti1] to punish him? [pun] Those are called [puw] punitive damages, and [gen] generally, you [gew] can't get them for a broken contract. [tor] There has to be [tow] a tort, too, such as fraud. [tex] That's how Texaco lost a case for [ti2] about $10.5 billion. [u1] A Texas jury gave another oil company, Pennzoil, [u2] about [u2w] $7.5 billion for its loss. [u3] Then it added [u3w] $3 billion, to punish Texaco. [w1] In 1987, an appeals court [w2] left the first part alone, [w3] and said that the punishment should be cut to [w3w] $1 billion. [why] But Texaco [ti3] wasn't sued for breaking a contract. [get] Pennzoil had a deal to buy [gtw] part of Getty Oil. [kno] The jury decided that Texaco [knw] knew about it, and got Getty to break it, by offering more. [ttt] And that's [ttw] a tort.
 
 ## A no before the job starts (early)
 
@@ -310,12 +310,12 @@ list plain
 - @kj The job __@kjw starts on June 1__
 - @kn On April 20, Kit writes, // "__@knw=line I took another job__, // so I will not be there"
 --- @tim
-# Joy __@ti2* does not have to wait__
+# Does Joy __@ti2 have to wait__?
 timeline 0..10
 - @e1 1.6 w=320 April 1 ;; __@e1w They sign__
 - @e2 4.4 w=340 April 20 ;; __@e2w "I will not be there"__
 - @e3 8.8 w=320 June 1 ;; __@e3w The job starts__
-- @e4 span green 4.4..8.8 __@e4w She can sue now__
+- @e4! span green 4.4..8.8 __@e4w She can sue now__
 text @ant __@anw* Anticipatory repudiation__: a clear no, before it is due
 --- @clr
 # It takes __@ti3* a clear no__
@@ -326,7 +326,7 @@ buckets h=190
   - @n2a That is __@n2w=yellow* not clear enough__
 ```
 
-What if they tell you before the job even starts? Joy also hires [ki] Kit, to [ti1] cook for the camp. [kj] The job [kjw] starts on June 1. [kn] But in April, Kit writes to her. "[knw] I took another job, so I won't be there." [tim] So [e1] they [e1w] signed on April 1, [e2] and Kit [e2w] said no on April 20. [e3] Nothing is due [e3w] until June. Does Joy have to wait, and see if Kit comes? [pause 1] She [ti2] doesn't. [e4] She can treat the contract as broken, and [e4w] sue right away. [ant] That's called [anw] anticipatory repudiation. It means that somebody refuses before the date. [clr] But it has to be [ti3] a clear no. [n1] "I won't be there" [n1a] is [n1w] clear. [n2] "I might be a little late" [n2a] [n2w] isn't.
+What if they tell you before the job even starts? Joy also hires [ki] Kit, to [ti1] cook for the camp. [kj] The job [kjw] starts on June 1. [kn] But in April, Kit writes to her. "[knw] I took another job, so I won't be there." [tim] So [e1] they [e1w] signed on April 1, [e2] and Kit [e2w] said no on April 20. [e3] Nothing is due [e3w] until June. Does Joy [ti2] have to wait, and see if Kit comes? [pause 1] No. [e4] She can treat the contract as broken, and [e4w] sue right away. [ant] That's called [anw] anticipatory repudiation. [clr] But it has to be [ti3] a clear no. [n1] "I won't be there" [n1a] is [n1w] clear. [n2] "I might be a little late" [n2a] [n2w] isn't.
 
 ## Damages, one step at a time (recap)
 
