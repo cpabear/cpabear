@@ -43,7 +43,7 @@ text @quo "One deals with infants __@quw=line at his peril__"
 small I.B. v. Facebook, federal court in California, 2012
 ```
 
-A contract can be signed by both sides, and [ti1] still not hold up in court. [who] This part of the law decides [whw] who can get out of it. [sid] It depends on [siw] who they are, [how] on [hox] why they signed, [pap] and on [pax] what's in writing. [fbk] [law] Here's a real one. In 2011, according to a lawsuit, [mom] a mother let her son spend [mow] $20 on a game on Facebook, with her card. [kep] Facebook [kew] kept the card number. He went on buying, and he thought that it was only [ti2] game money. [cha] The charges came to [chw] several hundred dollars. [arg] [no] Facebook said that children can't [ti3] undo purchases that they've [now] already enjoyed. [ye] In 2012, a federal court said that their claim [yew] could go on. [quo] It repeated an old warning, that one deals with infants [quw] at his peril. In law, an infant is anybody who's under age. [title] In this video, we'll see [words] three ways that a contract can fail. Then [young legal] who can cancel one, and what it can't be about, and [lie other] what lies, mistakes, and threats do to it. And at the end, [writing sign exceptions] which contracts have to be in writing, and [parol] what happens to a promise that you left out.
+A contract can be signed by both sides, and [ti1] still not hold up in court. [who] This part of the law decides [whw] who can get out of it. [sid] It depends on [siw] who they are, [how] on [hox] why they signed, [pap] and on [pax] what's in writing. [fbk] [law] Here's a real one. In 2011, according to a lawsuit, [mom] a mother let her son spend [mow] $20 on a game on Facebook, with her card. [kep] Facebook [kew] kept the card number. He went on buying, and he thought that it was only [ti2] game money. [cha] The charges came to [chw] several hundred dollars. [arg] [no] Facebook said that children can't [ti3] undo purchases that they've [now] already enjoyed. [ye] In 2012, a federal court said that his claim [yew] could go on. [quo] It repeated an old warning, that one deals with infants [quw] at his peril. In law, an infant is anybody who's under age. [title] In this video, we'll see [words] three ways that a contract can fail. Then [young legal] who can cancel one, and what it can't be about, and [lie other] what lies, mistakes, and threats do to it. And at the end, [writing sign exceptions] which contracts have to be in writing, and [parol] what happens to a promise that you left out.
 
 ## Three ways to fail (words)
 
@@ -82,7 +82,7 @@ list
 - (x@ec) @ec Emil __@ecw=yellow* cannot__
 --- @roo
 # She still pays __@ti2 for what she needs__
-table Kate rents a room for two months | A month | Two months
+table Kate cancels after two months | A month | Two months
 - @w1 What the contract says | $900 | __@w1w=yellow $1,800__
 - @w2 What the room is really worth | $700 | ((@w2w $1,400))
 text @nec Food and a place to live are __@new* necessaries__
@@ -107,7 +107,7 @@ text @lok "We must look to the // __@low=line outward expression__ of a person .
 small Lucy v. Zehmer, Virginia's highest court, 1954
 ```
 
-[kt] Say that Kate is [ti1] only 16. [kc] She [kcw] can cancel almost any contract, until she's an adult, and for a short time after that. [ec] Emil is an adult, so he [ecw] can't. [roo] There's one thing that she does have to pay for. [nec] The law calls it [new] necessaries, like food, or [ti2] a place to live. Say that she rents a room, and she cancels after two months. [w1] The contract says [w1w] $1,800. [w2] But the room is really worth $700 a month, so she owes only [w2w] $1,400, and nothing for the months that she doesn't use. [zeh] Somebody who's too drunk or too ill to understand can sometimes cancel, too. But that's hard to prove. [vir] [viw] In 1952, in Virginia, [dri] two men [drw] had been drinking. [far] On the back of [ti3] a restaurant check, one of them wrote that he'd [faw] sell his farm for $50,000. [wif] He and his wife [wiw] signed it. [jok] Then he said that it was [jow] only a joke. [hav] He [ti4] had to sell. [und] He'd been drinking, but he could still [unw] understand what he was signing. [lok] And a joke that you keep to yourself doesn't help. A court goes by what [low] other people could see.
+[kt] Say that Kate is [ti1] only 16. [kc] She [kcw] can cancel most contracts, until she's an adult, and for a short time after that. [ec] Emil is an adult, so he [ecw] can't. [roo] There's one thing that she does have to pay for. [nec] The law calls it [new] necessaries, like food, or [ti2] a place to live. Say that she rents a room, and she cancels after two months. [w1] The contract says [w1w] $1,800. [w2] But the room is really worth $700 a month, so she owes only [w2w] $1,400, and nothing for the months that she doesn't use. [zeh] Somebody who's too drunk or too ill to understand can sometimes cancel, too. But a few drinks aren't enough. [vir] [viw] In 1952, in Virginia, [dri] two men [drw] had been drinking. [far] On the back of [ti3] a restaurant check, one of them wrote that he'd [faw] sell his farm for $50,000. [wif] He and his wife [wiw] signed it. [jok] Then he said that it was [jow] only a joke. [hav] He [ti4] had to sell. [und] He'd been drinking, but he could still [unw] understand what he was signing. [lok] And a joke that you keep to yourself doesn't help. A court goes by what [low] other people could see.
 
 ## What it cannot be about (legal)
 
@@ -141,7 +141,7 @@ list
 - (x@n4) @n4 It is __@n4w=yellow a promise on its own__
 ```
 
-A contract also needs [ti1] a legal purpose. [hid] Say that a thief pays Emil to [hiw] hide stolen goods in the lighthouse. [vd] That's [vdw] void. [nei] Nobody can [nex] go to court about it, for the money or for the goods. [lic] Now say that Kate hires an electrician, who does a good job, but has [ti2] no license. Does she have to pay? Ask what the license is for. [l1] If it's there to [l1w] protect the public, [l1a] you need an exam, or experience. [l1b] Then she [l1x] owes nothing, even for good work. [l2] If it only [l2w] brings in money for the city, [l2a] and anybody can buy one, [l2b] she [l2x] has to pay. [ncp] And what if Emil promises [ti3] not to open another gift shop? [n1] That's fine if it's [n1w] part of a real sale, like the sale of his shop. [n2] It has to last for [n2w] a fair time, [n3] and cover [n3w] a fair area. [n4] But [n4w] on its own, with no deal around it, it doesn't count.
+A contract also needs [ti1] a legal purpose. [hid] Say that a thief pays Emil to [hiw] hide stolen goods in the lighthouse. [vd] That's [vdw] void. [nei] Neither of them can [nex] go to court about it. [lic] Now say that Kate hires an electrician, who does a good job, but has [ti2] no license. Does she have to pay? Ask what the license is for. [l1] If it's there to [l1w] protect the public, [l1a] you need an exam, or experience. [l1b] Then she [l1x] owes nothing, even for good work. [l2] If it only [l2w] brings in money for the city, [l2a] and anybody can buy one, [l2b] she [l2x] has to pay. [ncp] And what if Emil promises [ti3] not to open another gift shop? [n1] That's fine if it's [n1w] part of a real sale, like the sale of his shop. [n2] It has to last for [n2w] a fair time, [n3] and cover [n3w] a fair area. [n4] But [n4w] on its own, with no deal around it, it doesn't count.
 
 ## When somebody lies (lie)
 
@@ -222,6 +222,8 @@ cards h=165
 --- @yea
 # A one-year job can __@ti3=yellow take longer than a year__
 timeline 0..19.8
+- @y0 year gray 0..8.9 This year
+- @y0 year gray 8.9..19.8 Next year
 - @y1 1.9 w=300 June 1 ;; They agree
 - @y2 5.9 w=300 October 1 ;; __@y2w The job starts__
 - @y3 17.9 w=300 September 30 ;; It ends
@@ -230,7 +232,7 @@ text @cou Count from __@cow* the day that they agree__
 text @lif A job "__@liw for the rest of my life__" needs no writing: // it __@lix=yellow could__ end this year
 ```
 
-Now say that nobody lies, but Kate and Emil only [ti1] shake hands. [shk] Is that [shw] enough? [pause 1] Not for a lighthouse. [sta] The rule is called [stw] the Statute of Frauds. [som] It says that [sow] some contracts need a signed writing. [wit] Without one, they're real, but [wix] unenforceable. [leg] To remember which ones, think of [ti2] {MY|my} {LEGS|legs}. [m1] [m1w] Marriage, when somebody promises something in return for it. [m2] [m2w] A year, when the job can't be done in one. [m3] [m3w] Land. [m4] [m4w] An executor, who promises to pay a dead person's debts with their own money. [m5] [m5w] Goods, for $500 or more. [m6] And [m6w] a surety, who promises to pay somebody else's debt. [yea] The year is the one that catches people. [y1] On June 1, Kate hires a guide [y2] for one year, [y2w] starting on October 1. [y3] The job ends 16 months after they agreed. [cou] [y4] The year runs from [cow] the day that they agree, so this one [ti3] needs a writing. [lif] But a job for [liw] the rest of your life doesn't, because you [lix] could die this year.
+Now say that nobody lies, but Kate and Emil only [ti1] shake hands. [shk] Is that [shw] enough? [pause 1] Not for a lighthouse. [sta] The rule is called [stw] the Statute of Frauds. [som] It says that [sow] some contracts need a signed writing. [wit] Without one, they're real, but [wix] unenforceable. [leg] To remember which ones, think of [ti2] {MY|my} {LEGS|legs}. [m1] [m1w] Marriage, when somebody promises something in return for it. [m2] [m2w] A year, when the job can't be done in one. [m3] [m3w] Land. [m4] [m4w] An executor, who promises to pay a dead person's debts with their own money. [m5] [m5w] Goods, for $500 or more. [m6] And [m6w] a surety, who promises to pay somebody else's debt. [yea] The year is the one that catches people. [y0] [y1] On June 1, Kate hires a guide [y2] for one year, [y2w] starting on October 1. [y3] The job ends 16 months after they agreed. [cou] [y4] The year runs from [cow] the day that they agree, so this one [ti3] needs a writing. [lif] But a job for [liw] the rest of your life doesn't, because you [lix] could die this year.
 
 ## Who has to sign (sign)
 
@@ -270,7 +272,7 @@ list
 --- @ena
 # Is it __@ti2 enough__?
 table There is only a handshake, and then... | Can she get the lighthouse?
-- @b1 She pays him $20,000 | __@b1x=yellow* No__: he can give it back
+- @b1 She pays him $20,000 | __@b1x=yellow* Usually not__: he can give it back
 - @b2 She moves in, and pays him $20,000 | __@b2x* Yes__
 - @b3 She moves in, and puts on a new roof | __@b3x* Yes__
 text @ord The court usually __@orw orders him to sell__
@@ -304,7 +306,7 @@ list
 - (v@g4) @g4 They __@g4w made a change later__
 ```
 
-One last problem. Kate and Emil do sign a contract. [k1] It says the lighthouse, [k2] it says the price, [k3] and it says that this is [k3w] the whole agreement. [k4] They both sign it. Then Kate says, wait, you promised me [ti1] your telescope, too. [bef] He did say that, [bew] before they signed. [not] But it's [now] not in the paper. [par] So she can't use it. That's [paw] the parol evidence rule. When the writing is final and complete, [pay] what you said before can't add to it or change it. [gin] A few things [ti2] still get in. [g1] You can always show that there was [g1w] a lie, a threat, or a mistake. [g2] You can explain [g2w] a word that isn't clear. [g3] You can show that [g3w] something had to happen first, before there was any contract. [g4] And [g4w] a change that you make later is fine. The rule only stops what came before.
+One last problem. Kate and Emil do sign a contract. [k1] It says the lighthouse, [k2] it says the price, [k3] and it says that this is [k3w] the whole agreement. [k4] They both sign it. Then Kate says, wait, you promised me [ti1] your telescope, too. [bef] He did say that, [bew] before they signed. [not] But it's [now] not in the paper. [par] So she can't use it. That's [paw] the parol evidence rule. When the writing is final and complete, [pay] what you said before, or at the same time, can't add to it or change it. [gin] A few things [ti2] still get in. [g1] You can always show that there was [g1w] a lie, a threat, or a mistake. [g2] You can explain [g2w] a word that isn't clear. [g3] You can show that [g3w] something had to happen first, before there was any contract. [g4] And [g4w] a change that you make later is fine. The rule doesn't cover it.
 
 ## Who can walk away? (recap)
 
@@ -319,7 +321,7 @@ recap
 - @r6 :file-check: __@r6w Said before you signed__ | __@z6=yellow* Usually too late__
 ```
 
-So ask [ti1] who can walk away. [r1] If one side is [r1w] under age, [z1] only that side can. [r2] If it's [r2w] a crime, [z2] there's no contract at all. [r3] If somebody [r3w] lied about the deal, [z3] it's voidable, [r4] and if they [r4w] lied about what the paper was, [z4] it's void. [r5] For [r5w] {MY|my} {LEGS|legs}, you need a writing, [z5] signed by the one that you sue. [r6] And if it was only [r6w] said before you signed, [z6] it's usually too late.
+So ask [ti1] who can walk away. [r1] If one side is [r1w] under age, [z1] only that side can. [r2] If it's [r2w] a crime, [z2] there's no contract at all. [r3] If somebody [r3w] lied about the deal, [z3] it's voidable, [r4] and if they [r4w] lied about what the paper was, [z4] it's void. [r5] For [r5w] {MY|my} {LEGS|legs}, you usually need a writing, [z5] signed by the one that you sue. [r6] And if it was only [r6w] said before you signed, [z6] it's usually too late.
 
 ## Where to go next (outro)
 

@@ -39,7 +39,7 @@ text @quo "A peppercorn does not cease to be // good consideration if it is esta
 small Chappell v. Nestle, House of Lords, 1959
 ```
 
-If you want a court to enforce a promise, it'll usually look for [ti1] something in return. [con] The law calls that [cow] consideration. [eac] It's what [eaw] each side gives, to get what the other side has. [emp] If one side gives nothing, the promise [emw] usually doesn't count. [nes] But it doesn't have to be worth much. [rec] [rew] In Britain, in 1957, Nestle sold a pop record by mail. [pri] The price was a little money, and [ti2] three wrappers from [prw] its chocolate bars. [thr] And then it [thw] threw the wrappers away. [ask] So were they really [ti3] part of the price? [yes] Britain's highest court said [yew] yes. Nestle asked for them, and that's enough. [quo] A peppercorn would do, even for somebody who [quw] doesn't like pepper, and who's going to [qux] throw it away. [title] In this video, we'll see [trade] what counts as giving something, and [past duty] two things that never do. Then somebody [debt] pays only part of a debt, and we'll see [new dispute check] when that's enough to end it. And at the end, there's [estoppel] a promise that counts with nothing in return.
+If you want a court to enforce a promise, it'll usually look for [ti1] something in return. [con] The law calls that [cow] consideration. [eac] It's what [eaw] each side gives, to get what the other side has. [emp] If one side gives nothing, the promise [emw] usually doesn't count. [nes] But it doesn't have to be worth much. [rec] [rew] In Britain, in 1957, Nestle sold a pop record by mail. [pri] The price was a little money, and [ti2] three wrappers from [prw] its chocolate bars. [thr] And then it [thw] threw the wrappers away. [ask] So were they really [ti3] part of the price? [yes] Britain's highest court said [yew] yes. Nestle asked for them, and that's enough. [quo] A peppercorn would do, even for somebody who [quw] doesn't like pepper, and who's going to [qux] throw it away. [title] In this video, we'll see [trade] what counts as giving something, and [past duty] two things that don't. Then somebody [debt] pays only part of a debt, and we'll see [new dispute check] when that's enough to end it. And at the end, there's [estoppel] a promise that counts with nothing in return.
 
 ## What each side gives (trade)
 
@@ -70,7 +70,7 @@ list
 - (x@fa) @fa Was it __@faw=yellow a fair price__?
 - (v@wa) @wa Was there __@waw* a trade__?
 --- @unc
-# An uncle promised his nephew __@ti4 $5,000__
+# In 1869, an uncle promised his nephew __@ti4 $5,000__
 [left 38]
 image nephew 1:1 w=480
 [right]
@@ -89,8 +89,8 @@ small Hamer v. Sidway, New York Court of Appeals, 1891
 ```screen
 # Lily promises Jack __@ti1 a $500 bonus__
 timeline 0..10
-- @p1 2.5 w=400 April 20 ;; Jack __@p1w finishes the job__
-- @p2 7.5 w=400 April 22 ;; Lily __@p2w promises him $500__
+- @p1 2.5 w=400 March 20 ;; Jack __@p1w finishes the job__
+- @p2 7.5 w=400 March 22 ;; Lily __@p2w promises him $500__
 big @can Can he __@caw make her pay__?
 note @pas __@paw=yellow* Past consideration__ ;; He did all the work __@bef before she promised__
 --- @two
@@ -104,7 +104,7 @@ buckets h=200
   - @g2b He __@g2x* can collect it__
 ```
 
-So what doesn't count? There are two things, and here's the first. [p1] On April 20, Jack [p1w] finishes the job, and it looks wonderful. [p2] Two days later, Lily is so happy that she [p2w] promises him [ti1] a bonus. Then she changes her mind. [can] Can Jack [caw] make her pay it? [pause 1] No. Ask what he gave for the $500. He'd done all the work [bef] before she promised anything. [pas] That's called [paw] past consideration, and it doesn't count. [two] It all depends on [ti2] what she says. [g1] If it's $500 for the work that you [g1w] did, [g1a] he gives nothing new, [g1b] and he [g1x] can't collect it. [g2] But say that it's $500 if you [g2w] paint the sign, too. [g2a] That's new work. [g2b] So if he paints it, he [g2x] can.
+So what doesn't count? There are two things, and here's the first. [p1] On March 20, Jack [p1w] finishes the job, and it looks wonderful. [p2] Two days later, Lily is so happy that she [p2w] promises him [ti1] a bonus. Then she changes her mind. [can] Can Jack [caw] make her pay it? [pause 1] No. Ask what he gave for the $500. He'd done all the work [bef] before she promised anything. [pas] That's called [paw] past consideration, and it doesn't count. [two] It all depends on [ti2] what she says. [g1] If it's $500 for the work that you [g1w] did, [g1a] he gives nothing new, [g1b] and he [g1x] can't collect it. [g2] But say that it's $500 if you [g2w] paint the sign, too. [g2a] That's new work. [g2b] So if he paints it, he [g2x] can.
 
 ## More money for the same work (duty)
 
@@ -178,7 +178,7 @@ stack max=10000 Lily's bill: $10,000
 cards h=230
 - @q1 ![loan] __@q1w It is due__ ;; On May 1
 - @q2 ![receipts] __@q2w It is certain__ ;; $10,000
-- @q3 ![handshake] __@q3w It is not disputed__ ;; The work is good
+- @q3 ![jack] __@q3w It is not disputed__ ;; The work is good
 big @clu "I agree that I owe it" // means __@clw=yellow* an empty pan__
 ```
 
@@ -191,7 +191,7 @@ Now say that Jack finishes the shop, [d1] for the [d1w] $10,000 that they agreed
 cards h=220
 - @n1 ![calendar] __@n1w She pays early__ ;; $7,000 // on April 1 ;; @n1r __@n1x* The rest is gone__
 - @n2 ![cart] __@n2w It is not cash__ ;; A cart worth // $7,000 ;; @n2r __@n2x* The rest is gone__
-- @n3 ![cash] __@n3w Nothing is new__ ;; $7,000 in cash // on May 1 ;; @n3r __@n3x=yellow* The rest is owed__
+- @n3 ![cash] __@n3w Nothing is new__ ;; $7,000 // on May 1 ;; @n3r __@n3x=yellow* The rest is owed__
 --- @agr
 # And Jack __@ti2 has to agree__
 [left 38]
@@ -202,7 +202,7 @@ list plain
 - @val If he takes it for the whole debt, // __@vaw* its value does not matter__
 ```
 
-So what could Lily have done? She has to put [ti1] something new in her pan, and it doesn't take much. [n1] Say that she [n1w] pays early. He gets the $7,000 on April 1, a month before it's due. She didn't have to do that, [n1r] so now his promise counts, and [n1x] the rest is gone. [n2] Or say that she gives him her old ice cream cart. She owed him cash, and [n2w] a cart isn't cash, [n2r] so again, [n2x] the rest is gone. [n3] It's only when she pays part of the money, in cash, on the day that it's due, that [n3w] nothing is new. [n3r] Then [n3x] the rest is still owed. [agr] But Jack [ti2] has to agree to it. [mak] Nobody can [maw] make him take a cart. [val] And if he does take it for the whole debt, a court won't ask [vaw] what it's worth.
+So what could Lily have done? She has to put [ti1] something new in her pan, and it doesn't take much. [n1] Say that she [n1w] pays early. He gets the $7,000 on April 1, a month before it's due. She didn't have to do that, [n1r] so now his promise counts, and [n1x] the rest is gone. [n2] Or say that she gives him her old ice cream cart. She owed him cash, and [n2w] a cart isn't cash, [n2r] so again, [n2x] the rest is gone. [n3] But if she just pays part of the money, on the day that it's due, [n3w] nothing is new. [n3r] Then [n3x] the rest is still owed. [agr] But Jack [ti2] has to agree to it. [mak] Nobody can [maw] make him take a cart. [val] And if he does take it for the whole debt, a court won't ask [vaw] what it's worth.
 
 ## When they really disagree (dispute)
 
@@ -266,7 +266,7 @@ stairs
 --- @try
 # Would a check __@ti4 work for Lily__?
 buckets h=190
-- @l1 ![handshake] "The work is good"
+- @l1 ![jack] "The work is good"
   - @l1a There is __@l1x=yellow no dispute__
   - @l1b It settles __@l1y=yellow* nothing__
 - @l2 ![peeling] "The paint is peeling"
@@ -318,7 +318,7 @@ recap
 - @r6 :messages-square: __@r6w An honest dispute__ | __@z6* Paying the settlement ends it__
 ```
 
-So look for [ti1] what each side gives. [r1] You need [z1] something from both, and it doesn't have to be a fair price. [r2] Work that's [r2w] already done [z2] doesn't count, [r3] and neither does work that [r3w] you already owe. [z3] [r4] So if somebody pays [r4w] part of a debt that nobody disputes, [z4] the rest is still owed. [r5] It's gone if they [r5w] pay early, or with something other than cash, [z5] and the other side agrees. [r6] And if there's [r6w] an honest dispute, [z6] paying the settlement ends it.
+So look for [ti1] what each side gives. [r1] You need [z1] something from both, and it doesn't have to be a fair price. [r2] Work that's [r2w] already done [z2] doesn't count, [r3] and neither does work that [r3w] you already owe. [z3] [r4] So if somebody pays [r4w] part of a debt that nobody disputes, [z4] the rest is still owed. [r5] If they [r5w] pay early, or with something other than cash, and the other side agrees, [z5] the rest is gone. [r6] And if there's [r6w] an honest dispute, [z6] paying the settlement ends it.
 
 ## Where to go next (outro)
 
