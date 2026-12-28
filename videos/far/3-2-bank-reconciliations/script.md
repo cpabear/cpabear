@@ -5,6 +5,7 @@ subtitle: Two records of the same cash, and how they meet
 bear: high-five
 question: MCQ-FAR-00200
 links: Cash and Receivables: the chapter, practice questions, and simulations
+years: as recorded
 ---
 
 ## The missing 1.9 billion (hook)

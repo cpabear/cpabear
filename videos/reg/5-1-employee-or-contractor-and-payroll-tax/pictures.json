@@ -13,5 +13,14 @@
   "boss": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a charcoal suit jacket and a green tie sits behind a big wooden desk with a gray laptop and a small potted plant on it, its paws folded on the desk."},
   "gavel": {"shape": "square", "shows": "A wooden judge's gavel resting on its round wooden block, in front of two thick closed law books, one green and one gray, with plain covers."},
   "dog": {"shape": "square", "shows": "A friendly grown brown dog with a green collar, standing side on with its four legs clearly apart and its long tail held up."},
-  "contract": {"shape": "square", "shows": "A white contract of two pages with plain gray lines and two looping gray signatures side by side at its foot, lying on a tile, with a green pen beside it."}
+  "contract": {"shape": "square", "shows": "A white contract of two pages with plain gray lines and two looping gray signatures side by side at its foot, lying on a tile, with a green pen beside it."},
+  "packages": {"shape": "square", "shows": "A neat stack of five brown cardboard boxes of different sizes on a tile, each closed with a green strip of tape, with a charcoal clipboard with a delivery list of plain gray lines leaning on them."},
+  "uniform": {"shape": "square", "shows": "A plain green uniform shirt with a collar and a green cap above it, hanging on a wooden clothes stand on a tile. No badge, no logo, and no words."},
+  "longday": {"shape": "square", "shows": "A big round wall clock standing on a tile, white with a green rim and charcoal hands and no numbers, with a small white delivery van without any logo parked in front of it."},
+  "redtent": {"shape": "square", "shows": "One small red camping tent beside a small blue lake with two green pine trees behind it, on a small tile of grass. The tent is bright red."},
+  "audit": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a charcoal suit jacket and a green tie sits at a wooden desk with two stacks of white papers with plain gray lines, and looks closely at one page through a big magnifying glass with a green rim."},
+  "courthouse": {"shape": "square", "shows": "A small white courthouse with a wide flight of steps, four columns, and a green dome on its roof, with a pair of large silver scales of justice standing in front of it. No words."},
+  "overtime": {"shape": "square", "shows": "A big charcoal desk lamp that is switched on, a round alarm clock with a green rim and no numbers, and a tall stack of silver coins, close together on a wooden tile, as in an office late in the evening."},
+  "w2": {"shape": "square", "shows": "One white tax form standing upright on a tile, with a grid of plain gray boxes with no words or numbers, and one small box in the middle marked with a big green check mark, with a charcoal pen leaning on it."},
+  "receipts": {"shape": "square", "shows": "A small pile of long white paper receipts with plain gray lines and no words or numbers, beside a charcoal calculator with a plain green screen and blank white keys, and a green pencil, on a tile."}
 }

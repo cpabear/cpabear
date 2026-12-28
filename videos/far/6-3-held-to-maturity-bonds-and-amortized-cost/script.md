@@ -5,6 +5,7 @@ subtitle: Why the price along the way does not count
 bear: hourglass
 question: MCQ-FAR-01142
 links: Investments: the chapter, practice questions, and simulations
+years: as recorded
 ---
 
 ## A $15 billion gap (hook)

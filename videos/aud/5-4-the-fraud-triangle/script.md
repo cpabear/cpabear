@@ -5,6 +5,7 @@ subtitle: A reason, a chance, and an excuse
 bear: camera
 links: Fraud Risk: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00258
+years: as recorded
 ---
 
 ## A bill for printer paper (hook)

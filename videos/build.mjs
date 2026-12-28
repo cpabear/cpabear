@@ -160,11 +160,11 @@ const UNDER = { softbank: 0.39 };
     Its place is kept here, and it is drawn there once the board has its size (see kit/pen.mjs). With "svg", it is for a drawing. */
 const PENS = { circle: "circle", black: "circle", highlight: "highlight", yellow: "highlight", line: "underline", arrow: "pointer", from: "link" };
 const strokes = [];
-const stroke = (style, t, { svg = false, stay = false, shape = PENS[style], ...how } = {}) => {
+const stroke = (style, t, { svg = false, stay = false, goesOn = false, shape = PENS[style], ...how } = {}) => {
   if (!shape) return fail(`${scene.id}: the pen has no style "${style}" (it has ${Object.keys(PENS).join(", ")})`), "";
   const tag = svg ? "g" : "svg";
   strokes.push({ shape, svg, ...how });
-  return `<${tag} class="ink ${shape}${/black|yellow/.test(style) ? ` ${style}` : ""}"${fx(t, "pen", shape === "circle" ? 0.6 : 0.45)}${stay ? " data-stay" : ""} data-stroke="${strokes.length - 1}"></${tag}>`;
+  return `<${tag} class="ink ${shape}${/black|yellow/.test(style) ? ` ${style}` : ""}"${fx(t, "pen", shape === "circle" ? 0.6 : 0.45)}${stay ? " data-stay" : ""}${goesOn ? " data-goes-on" : ""} data-stroke="${strokes.length - 1}"></${tag}>`;
 };
 /** Bold, highlights, strikes, colors, icons, pictures, and line breaks. */
 const inline = (text, time = null) => {
@@ -175,7 +175,9 @@ const inline = (text, time = null) => {
   };
   const drawn = (shape) => (_, body, after = "") => { // a highlighter runs a little past its words, so it takes in a comma or a question mark that follows them rather than cut into it
     const [t, rest, style] = takeCue(body), whole = PENS[style ?? shape] === "highlight";
-    return `<span class="penned">${stroke(style ?? shape, t ?? (time ?? boardStart + 0.35) + 0.5)}${rest}${whole ? after : ""}</span>${whole ? "" : after}`;
+    const lines = rest.split(" // "), when = t ?? (time ?? boardStart + 0.35) + 0.5; // words on two lines: a stroke for each, one after the other
+    if (lines.length > 1 && !whole) fail(`${scene.id}: only a highlight can go over two lines: ${rest}`);
+    return `${lines.map((line, i) => `<span class="penned">${stroke(style ?? shape, when + i * 0.35, { goesOn: i > 0 })}${line}${whole && i === lines.length - 1 ? after : ""}</span>`).join("<br />")}${whole ? "" : after}`;
   };
   return escape(text)
     .replace(/==(.+?)==/g, mark("mark"))
@@ -283,6 +285,14 @@ const linesIn = (text, width) => text.split(/ ;; | \/\/ /).reduce((lines, part) 
 /** An amount that a mark may stand on, ((@cue 300)): the amount, and how to write it with its mark. */
 const amountOf = (text) => { const m = /^(\(\((?:@\S+\s+)?)(.*)(\)\))$/.exec(text.trim()) ?? [, "", text, ""]; return { bare: m[2], write: (shown) => `${m[1]}${shown}${m[3]}` }; };
 const money = (n, sign) => `${n < 0 ? "-" : ""}${sign ?? ""}${Math.abs(n).toLocaleString("en-US")}`;
+/** Pictures side by side, one over each column. At one height, a wide picture looks far bigger than a narrow one beside it. So the
+    narrowest gets the whole height, and the others as much less as gives them all about the same area. */
+const inOneSize = (items) => {
+  const shapes = items.map((item) => { const name = /^!\[([\w-]+)(?: talk)?\]/.exec(item.rest)?.[1]; return name ? shapeOf(name) : Infinity; });
+  return { shapes, several: shapes.filter(Number.isFinite).length > 1, less: (n) => 1 - Math.max(0.65, Math.sqrt(Math.min(...shapes) / shapes[n])) };
+};
+/** A picture over its column. One of several makes a small jump as the voice comes to its column, and has a pale circle behind it while the voice is there. */
+const pictureOver = (id, talks, { time, spoken, tall, less, green = false }) => `<div class="top${green ? " g" : ""}"${spoken ? ` data-hide="1"${fx(time, "hop")}` : ""}>${spoken ? `<i class="halo" data-hide="1" data-shape="${shapeOf(id).toFixed(3)}"${fx(time, "halo")}></i>` : ""}${pic(id, less)}${talks ? talk(id, tall * (1 - less), time) : ""}</div>`;
 const HUES = { green: "#00ab4f", gray: "#a7adb5", dark: "#1c1e21" }; // lines and dots
 const FILLS = { green: "#d3ffd9", gray: "#e4e7eb", dark: "#c3c8ce" }; // bars and areas
 
@@ -376,11 +386,7 @@ const BLOCKS = {
     // cut: a picture of scissors, for a company that split. They cut each card but the last off from the next one, at its cue.
     const { join: joint, h, logos, cut } = options(args)[0];
     const pictures = items.some((item) => item.rest.startsWith("!["));
-    // At one height, a wide picture looks far bigger than a narrow one beside it. So the narrowest gets the whole height, and
-    // the others as much less as gives them all about the same area.
-    const shapes = items.map((item) => { const name = /^!\[([\w-]+)(?: talk)?\]/.exec(item.rest)?.[1]; return name ? shapeOf(name) : Infinity; });
-    const several = shapes.filter(Number.isFinite).length > 1;
-    const less = (n) => 1 - Math.max(0.65, Math.sqrt(Math.min(...shapes) / shapes[n]));
+    const { shapes, several, less } = inOneSize(items);
     // A card may be headed by a logo in place of a name. They share one line, as tall as the tallest, so the words under them line up.
     const heads = items.map((item) => { const m = /^(?:!\[[\w-]+(?: talk)?\]\s*)?(?:@(\S+)\s+)?\{([a-z][\w-]*)\}\s*(?:;;|$)/.exec(item.rest); if (!m) return null; const logo = logoOf(m[2]); return { src: logo.src, tall: Number(logos ?? logoTall(logo, 10500, 36, 66)) }; });
     const line = Math.max(0, ...heads.map((head) => head?.tall ?? 0));
@@ -393,7 +399,8 @@ const BLOCKS = {
       const m = /^(?::([a-z0-9-]+):|!\[([\w-]+)( talk)?\])\s*/.exec(item.rest);
       const body = m ? item.rest.slice(m[0].length) : item.rest;
       const seen = m?.[2] && !fx(times[n]).includes("data-hide"); // a picture is in full color from the start, and only its words wait
-      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${cut ? ` style="--wide:${px(tall * (1 - less(n)) * shapes[n])}"` : ""}${seen ? "" : fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}"${m[2] && several && item.time != null ? ` data-hide="1"${fx(times[n], "hop")}` : ""}>${m[2] && several && item.time != null ? `<i class="halo" data-hide="1" data-shape="${shapes[n].toFixed(3)}"${fx(times[n], "halo")}></i>` : ""}${m[1] ? icon(m[1]) : pic(m[2], less(n))}${m[3] ? talk(m[2], tall * (1 - less(n)), times[n]) : ""}</div>` : ""}${seen ? `<div${fx(times[n])}>` : ""}${heads[n] ? headed(body, heads[n]) : pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>${cut && n < last ? cutOff(n) : ""}`;
+      const top = m?.[2] ? pictureOver(m[2], m[3], { time: times[n], spoken: several && item.time != null, tall, less: less(n), green: item.color === "green" }) : m ? `<div class="top${item.color === "green" ? " g" : ""}">${icon(m[1])}</div>` : "";
+      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${cut ? ` style="--wide:${px(tall * (1 - less(n)) * shapes[n])}"` : ""}${seen ? "" : fx(times[n])}>${top}${seen ? `<div${fx(times[n])}>` : ""}${heads[n] ? headed(body, heads[n]) : pair(body, { time: times[n] })}${seen ? "</div>" : ""}</div>${cut && n < last ? cutOff(n) : ""}`;
     }).join("")}</div>`;
     function headed(body, { src, tall }) {
       const [name, ...rest] = body.split(/\s*;;\s*/), [time] = takeCue(name);
@@ -406,10 +413,12 @@ const BLOCKS = {
     const [o] = options(args);
     const shares = o.widths ? o.widths.split(":").map(Number) : groups.map(() => 1);
     const room = (n) => ((width - 132 * (groups.length - 1)) * shares[n]) / shares.reduce((a, b) => a + b, 0); // 132 is the 3em between two
-    return `<div class="buckets" style="grid-template-columns:${o.widths ? o.widths.split(":").map((w) => `${w}fr`).join(" ") : `repeat(${groups.length}, minmax(0, 1fr))`}">${groups.map((group, n) => {
+    const pictures = groups.some((group) => group.rest.startsWith("![")), { several, less } = inOneSize(groups), tall = Number(o.h ?? 190);
+    return `<div class="buckets${pictures ? " pictures" : ""}" style="${pictures ? `--tall:${tall}px;` : ""}grid-template-columns:${o.widths ? o.widths.split(":").map((w) => `${w}fr`).join(" ") : `repeat(${groups.length}, minmax(0, 1fr))`}">${groups.map((group, n) => {
       const start = group.time ?? t + n * 0.12;
       const times = step(group.inside, start + 0.4);
-      return `<div class="bucket">${group.inside.filter((item) => item.rest.startsWith("image ")).map((item) => image(item.rest.slice(6), item.time ?? start, room(n))).join("")}<div class="top"${fx(start)}>${pair(group.rest)}</div>${group.inside.map((item, i) => item.rest.startsWith("image ") ? "" : `<div class="in"${fx(times[i])}>${pair(item.rest, { bold: / ;; /.test(item.rest), time: times[i] })}</div>`).join("")}</div>`;
+      const [head, name, talks] = /^(?:!\[([\w-]+)( talk)?\]\s*)?/.exec(group.rest);
+      return `<div class="bucket">${name ? pictureOver(name, talks, { time: start, spoken: several && group.time != null, tall, less: less(n) }) : ""}${group.inside.filter((item) => item.rest.startsWith("image ")).map((item) => image(item.rest.slice(6), item.time ?? start, room(n))).join("")}<div class="name"${fx(start)}>${pair(group.rest.slice(head.length))}</div>${group.inside.map((item, i) => item.rest.startsWith("image ") ? "" : `<div class="in"${fx(times[i])}>${pair(item.rest, { bold: / ;; /.test(item.rest), time: times[i] })}</div>`).join("")}</div>`;
     }).join("")}</div>`;
   },
   blocks: (args, items, t) => {
@@ -1111,8 +1120,8 @@ const board = (lines, start, end, last) => {
   // One mark at a time: a circle or a line goes as the next mark comes. The arrows and labels on a chart stay, and so does a circle that an arrow leaves from.
   const [ht, title] = head ? takeCue(head.args) : [null, ""];
   let heading = head ? inline(title) : "", html = parts.map(([, part]) => part).join("");
-  const marks = [...(heading + html).matchAll(/ class="ink[^>]*? data-t="([\d.]+)"([^>]*?) data-stroke="(\d+)"/g)].map((m) => ({ t: Number(m[1]), stays: m[2].includes("data-stay"), n: m[3], joins: m[0].startsWith(' class="ink link') })).sort((a, b) => a.t - b.t);
-  for (const { t, n } of marks.filter((m) => !m.stays)) { const next = marks.find((m) => m.t > t + 0.9 && !m.joins); if (next) [heading, html] = [heading, html].map((part) => part.replace(` data-stroke="${n}"`, ` data-out="${(next.t - 0.1).toFixed(3)}" data-stroke="${n}"`)); }
+  const marks = [...(heading + html).matchAll(/ class="ink[^>]*? data-t="([\d.]+)"([^>]*?) data-stroke="(\d+)"/g)].map((m) => ({ t: Number(m[1]), stays: m[2].includes("data-stay"), n: m[3], joins: m[0].startsWith(' class="ink link'), first: m[2].includes("data-goes-on") ? Number(m[1]) - 0.35 : Number(m[1]) })).sort((a, b) => a.t - b.t);
+  for (const { first, n } of marks.filter((m) => !m.stays)) { const next = marks.find((m) => m.t > first + 0.9 && !m.joins); if (next) [heading, html] = [heading, html].map((part) => part.replace(` data-stroke="${n}"`, ` data-out="${(next.t - 0.1).toFixed(3)}" data-stroke="${n}"`)); }
   const asks = scenes.findIndex((s) => isQuestion(s.id));
   const striped = strips && stripHTML.length && scene.id !== "hook" && start < stripOff && (asks < 0 || scenes.indexOf(scene) < asks);
   boardCount++;

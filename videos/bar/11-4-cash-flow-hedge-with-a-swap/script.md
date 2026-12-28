@@ -3,6 +3,7 @@ number: 11.4
 title: Cash flow hedge: // a variable-rate loan and a swap
 subtitle: The gain that has to wait
 bear: hourglass
+years: as recorded
 ---
 
 ## A cost from a contract that is gone (hook)

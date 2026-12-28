@@ -27,6 +27,8 @@ New words that the project's owner has asked for, to be recorded together, once 
 | FAR 2.3 | `qualify`, at `[six]` | There are six of those tests. In short, management has committed to a plan, the business is ready to sell and is being marketed at a fair price, and a sale within a year is probable. | There are six of those tests, and all six must be met. Management has committed to a plan, the business is ready to sell and is being marketed at a fair price, and a sale within a year is probable. The company is already looking for a buyer, and the plan isn't likely to change. Cue the fifth card at "looking for a buyer" and the sixth at "the plan isn't likely", in place of `@more+0.7` and `@more+1.8`. | All six tests must be met, and the voice names only four. It adds about 8 seconds | $0.01 |
 | FAR 2.3 | `real`, at `[sli]` | Next to that, a $9 billion sale is a sliver, | Next to that, $9 billion is a very small amount, | "Sliver" is hard for a viewer who learned English later | $0.02 |
 
+The three pilots also say some years as "two thousand twenty-three" rather than "twenty twenty-three" (`years: as recorded` in the README). That is right too, so it waits until those passages are recorded for another reason. REG 5.1's 1990 and 1997 were recorded again on December 28, 2026.
+
 ## ISC has another voice: Voxtral's Rob
 
 All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob, so the section has one narrator. That includes the five that once had the ElevenLabs voice. The other sections keep Lauren, except the pilot's three videos, whose scripts say `voice: Rob`.

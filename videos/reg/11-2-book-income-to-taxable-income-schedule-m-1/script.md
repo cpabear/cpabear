@@ -3,6 +3,7 @@ number: 11.2
 title: From book income to // taxable income: Schedule M-1
 subtitle: Undo what the return does not count
 bear: checklist
+years: as recorded
 ---
 
 ## Two answers for one year (hook)

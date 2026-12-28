@@ -7,6 +7,7 @@ voice: Rob
 spoken: shine
 strip: Does it qualify? | Year's results | Write-down | Net of tax
 links: Income Statement: the chapter, practice questions, and a simulation
+years: as recorded
 ---
 
 ## What a discontinued operation is (hook)
@@ -74,9 +75,9 @@ stairs
 --- @shift
 # A strategic shift, with a major effect
 cards h=240
-- @line ![shops] __@line+0.1 A whole line__ // of business
+- @line ![shops] __@line+0.1 A whole line // of business__
 - @region ![region] __@region+0.1 A whole region__
-- @equity ![stake] __@equity+0.1 A big investment__, by // the equity method
+- @equity ![stake] __@equity+0.1 A big investment, by // the equity method__
 --- @q3
 # Three questions decide what gets split off
 stairs
@@ -87,12 +88,12 @@ stairs
 --- @six
 # Held for sale: __@ti3 all six tests__ must be met
 cards h=165
-- @t1 ![plan] __@t1+0.4 Committed__ to // a plan to sell
-- @t2 ![keys] __@t2+0.3 Ready to sell__ // as it is
-- @t3 ![megaphone] Marketed at // __@t3+0.4 a fair price__
-- @t4 ![calendar] Probably sold // __@t4+0.2 within a year__
-- @more+0.7 ![search] Looking for // __@more+0.9 a buyer__
-- @more+1.8 ![settled] __@more+2 Not likely__ // to change
+- @t1 ![plan] __@t1+0.4 Committed to // a plan to sell__
+- @t2 ![keys] __@t2+0.3 Ready to sell // as it is__
+- @t3 ![megaphone] __@t3+0.4 Marketed at // a fair price__
+- @t4 ![calendar] __@t4+0.1 Probably sold // within a year__
+- @more+0.7 ![search] __@more+0.8 Looking for // a buyer__
+- @more+1.8 ![settled] __@more+1.9 Not likely // to change__
 --- @fn
 # Three questions decide what gets split off
 stairs
@@ -172,8 +173,8 @@ The second question is the hard one, so let's look at some companies you know. [
 strip 1
 # Koala Inc. has __@ti1 two businesses__
 cards h=280
-- @tea ![tea] Tea, sold in __@gro grocery stores__
-- @cafe ![cafe] A chain of __@sx 60 cafes__
+- @tea ![tea] __@tea+0.4 Tea, sold in grocery stores__
+- @cafe ![cafe] __@cafe+0.4 A chain of 60 cafes__
 --- @ex
 # Koala __@ti2 closes 3 of its 60 cafes__
 [left 46]
@@ -204,7 +205,7 @@ list
 big @e3b ((@e3b+0.75 [g:Discontinued operations]))
 ```
 
-Now let's use a smaller company, so we can work with the numbers. Koala Inc. has [ti1] two businesses. [tea] It sells tea in [gro] grocery stores, [cafe] and it runs a chain of [sx] 60 cafes. [ex] So try the three questions. [e1] Koala [ti2] closes 3 of its 60 cafes. [own] Each cafe has [osc] its own sales and costs, so it can be [c1] a component. But [few] closing a few of them [alt] happens all the time. There's [o1] no strategic shift, [e1b] so it stays in continuing operations. [e2] It sells its [c2] [ti3] head office building. That's [ass] an asset, [o2] not a business with sales of its own. [e2b] Continuing again. [e3] [ti4] It sells [c3] every cafe it has. That's [o3] a whole line of business, about to disappear. [e3b] This one is a discontinued operation, and it's the one we'll follow from here.
+Now let's use a smaller company, so we can work with the numbers. Koala Inc. has [ti1] two businesses. [tea] It sells tea in grocery stores, [cafe] and it runs a chain of 60 cafes. [ex] So try the three questions. [e1] Koala [ti2] closes 3 of its 60 cafes. [own] Each cafe has [osc] its own sales and costs, so it can be [c1] a component. But [few] closing a few of them [alt] happens all the time. There's [o1] no strategic shift, [e1b] so it stays in continuing operations. [e2] It sells its [c2] [ti3] head office building. That's [ass] an asset, [o2] not a business with sales of its own. [e2b] Continuing again. [e3] [ti4] It sells [c3] every cafe it has. That's [o3] a whole line of business, about to disappear. [e3b] This one is a discontinued operation, and it's the one we'll follow from here.
 
 ## The date that decides (date)
 
@@ -217,8 +218,8 @@ timeline 0..7.5
 - @iss 6.5 __@a4 March 15__ ;; Statements are issued
 - @late 5.35 ^ w=460 __@a2=yellow February 10__ ;; What if it had been here?
 buckets
-- @oct Met __@last by year-end__ ;; Year 2 statements: __@dis discontinued__
-- @aft Met __@aft+0.1 after year-end__ ;; @late2 Year 2 statements: __@a5 continuing__, and __@a6 a note about the plan__
+- @oct __@last Met by year-end__ ;; Year 2 statements: __@dis discontinued__
+- @aft __@aft+0.1 Met after year-end__ ;; @late2 Year 2 statements: __@a5 continuing__, and __@a6 a note about the plan__
 ```
 
 The third question has a trap in it, so look at the dates. [oct] Koala's cafes met the held-for-sale tests on [a1] October 1. [ye] That's before [a3] year-end, so they're [dis] discontinued operations in the Year 2 statements, even though they haven't been sold yet. [iss] Those statements come out on [a4] March 15. [late] Now, what if the cafes had met the tests on [a2] February 10? That's [aft] after year-end, but before the statements are issued. [late2] Then for Year 2, nothing gets split off. The cafes stay in [a5] continuing operations, and [a6] a note describes the plan to sell them. What counts is how things stood [last] on the last day of the year.
@@ -282,12 +283,12 @@ eq @fv __@b6 $640,000__ fair value | @costs __@c20 - $20,000__ __@b3=yellow to s
 strip done 3 @j2 -$80,000
 # The write-down belongs to the cafes, too
 journal December 31, Year 2
-- @j1 Dr Loss on impairment __@b4 (discontinued operations)__ | 80,000
-- @j2 Cr __@b7 Net assets__ of discontinued component | 80,000
+- @j1 Dr __@j1+0.4 Loss on impairment (discontinued operations)__ | 80,000
+- @j2 Cr __@b7 Net assets of discontinued component__ | 80,000
 note @sold If they had been sold by year-end ;; The __@b8 gain or loss on the sale__ would go here instead.
 ```
 
-The second piece is [ti1] the write-down. Something that's held for sale [low] is carried at the lower of two numbers: [ca] its carrying amount, or [fs] its fair value less costs to sell. [carry] [ti2] Koala's cafes are carried at [b5] $700,000. [fv] [ti3] A buyer would probably pay [b6] $640,000. [costs] But it'll cost Koala about [c20] $20,000 to sell them. [e1] So Koala can expect to keep [b1] $620,000, not $640,000. [loss] The rest is a loss, [b2] $80,000. Forgetting [b3] the costs to sell is one of the most common mistakes on this topic. [entry] Here's the entry. [j1] Debit an impairment loss, [b4] in discontinued operations, [j2] and credit [b7] the net assets of the cafes. [sold] If the cafes had already been sold, [b8] the gain or loss on the sale would take this place.
+The second piece is [ti1] the write-down. Something that's held for sale [low] is carried at the lower of two numbers: [ca] its carrying amount, or [fs] its fair value less costs to sell. [carry] [ti2] Koala's cafes are carried at [b5] $700,000. [fv] [ti3] A buyer would probably pay [b6] $640,000. [costs] But it'll cost Koala about [c20] $20,000 to sell them. [e1] So Koala can expect to keep [b1] $620,000, not $640,000. [loss] The rest is a loss, [b2] $80,000. Forgetting [b3] the costs to sell is one of the most common mistakes on this topic. [entry] Here's the entry. [j1] Debit an impairment loss, in discontinued operations, [j2] and credit [b7] the net assets of the cafes. [sold] If the cafes had already been sold, [b8] the gain or loss on the sale would take this place.
 
 ## Net of tax (tax)
 
@@ -365,12 +366,12 @@ The cafes were still waiting for a buyer. What if the business is [ti1] already 
 
 ```screen
 # __@ti1 The balance sheet__ has a split, too
-buckets
-- @bs Assets
+buckets h=150
+- @bs ![assets] Assets
   - Cash, receivables, and inventory
   - Property and equipment
   - @as __@as+0.4 Assets held for sale__
-- @bs Liabilities
+- @bs ![bills] Liabilities
   - Accounts payable
   - Notes payable
   - @li __@li+0.4 Liabilities held for sale__
@@ -410,8 +411,8 @@ chart h=520 x=0..10 y=560000..760000:40000 $ xt="1 December 31, 8 March 31"
 --- @kept
 # Can the value go back up?
 cards h=260
-- @kept ![office] An asset you are __@kept+0.5 keeping__ ;; __@nev=yellow Never written back up__
-- @hfs ![marked] An asset __@hfs+0.6 held for sale__ ;; __@hfs2 A gain__, in discontinued operations
+- @kept ![office] __@kept+0.1 An asset you are keeping__ ;; __@nev=yellow Never written back up__
+- @hfs ![marked] __@hfs+0.3 An asset held for sale__ ;; __@hfs2 A gain__, in discontinued operations
 --- @back
 # A recovery can only __@und undo the loss__
 chart h=520 x=0..10 y=560000..760000:40000 $ xt="1 December 31, 8 March 31"

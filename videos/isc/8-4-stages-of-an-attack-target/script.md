@@ -6,6 +6,7 @@ bear: camera
 question: MCQ-ISC-00445
 strip: Reconnaissance | Gaining access | Escalation | Maintaining | Exploitation | Covering tracks
 links: Threats and Attacks: the chapter, its practice questions, and a simulation
+years: as recorded
 ---
 
 ## The alarm was right (hook)

@@ -4,6 +4,7 @@ title: Inventory rollforward // and count differences
 subtitle: The count is short. How much of it is really gone?
 bear: checklist
 question: MCQ-FAR-00935
+years: as recorded
 ---
 
 ## A count that was too good (hook)

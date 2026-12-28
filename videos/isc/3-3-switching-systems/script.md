@@ -5,6 +5,7 @@ subtitle: Four ways to replace a system, and three totals to check
 bear: biplane
 question: MCQ-ISC-00109
 links: Change Management: the chapter, its practice questions, and a simulation
+years: as recorded
 ---
 
 ## One weekend at a bank (hook)

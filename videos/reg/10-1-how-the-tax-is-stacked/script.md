@@ -3,6 +3,7 @@ number: 10.1
 title: How the tax // is stacked
 subtitle: Brackets first, and long-term gain on top
 bear: coins
+years: as recorded
 ---
 
 ## Turning down a raise (hook)

@@ -4,6 +4,7 @@ title: Cash, property, // and stock dividends, and splits
 subtitle: What leaves equity, and what only moves
 bear: birthday-cake
 links: Stockholders' Equity: the chapter, practice questions, and simulations
+years: as recorded
 ---
 
 ## Nine free shares (hook)

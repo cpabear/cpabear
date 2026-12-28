@@ -27,6 +27,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from functools import partial
 from pathlib import Path
 
 import numpy as np
@@ -171,7 +172,7 @@ def written(text: str) -> str:
     return re.sub(r"\{([^|}]*)\|[^}]*\}", r"\1", text)
 
 
-def say(text: str) -> str:
+def say(text: str, early: bool = False) -> str:
     """The narration as the voice should read it."""
     text = re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", text)
     text = re.sub(r"\b(ASC|ASU) (\d{3})(?:-(\d+))?", codification, text)
@@ -187,7 +188,8 @@ def say(text: str) -> str:
     text = re.sub(rf"\${number}(?:\.(\d+))?(?: (million|billion|trillion))?", dollars, text)
     text = re.sub(r"(\d[\d,]*(?:\.\d+)?)%", lambda m: f"{words(m[1])} percent", text)
     text = re.sub(rf"\b({MONTHS}) (\d{{1,2}})\b(?!,\d)", lambda m: f"{m[1]} {num2words(int(m[2]), to='ordinal')}", text)
-    text = re.sub(r"(?<![\d,.])(19|20)(\d\d)(?![\d,]|\.\d)", year, text)
+    # "early" is how it was before December 28, 2026: a year with a comma after it was read as a number, such as "one thousand nine hundred ninety".
+    text = re.sub(r"(?<![\d,.])(19|20)(\d\d)" + (r"(?![\d,]|\.\d)" if early else r"(?!\d|[,.]\d)"), year, text)
     text = re.sub(r"\b(\d+)(?:st|nd|rd|th)\b", lambda m: num2words(int(m[1]), to="ordinal"), text)
     text = re.sub(r"\b(\d{1,2}):0(\d)\b", lambda m: f"{words(m[1])} oh {words(m[2])}" if m[2] != "0" else f"{words(m[1])} o'clock", text)
     # C1 as "C one" and line 2b as "line two B". Section 10A and 3D sound right as they are.
@@ -197,7 +199,7 @@ def say(text: str) -> str:
     return re.sub(r"(?<=\w)tys\b", "ties", text).replace('"', "")  # the 1990s
 
 
-def rob_says(text: str) -> str:
+def rob_says(text: str, early: bool = False) -> str:
     """The same, as Rob should read it."""
 
     def close(m):
@@ -206,7 +208,7 @@ def rob_says(text: str) -> str:
             return m[0] if len(letters) == 2 else "A " + letters[1:]
         return letters
 
-    text = re.sub(r"(?<![\w'.-])[A-Z](?: [A-Z])+(?![\w-])", close, say(text))
+    text = re.sub(r"(?<![\w'.-])[A-Z](?: [A-Z])+(?![\w-])", close, say(text, early))
     for short, said in ROB_SPOKEN.items():
         text = re.sub(rf"(?<![\w.-]){re.escape(short)}(?![\w-])", said, text)
     return text.replace("..", ".")  # a sentence that ends with U.S.
@@ -455,8 +457,12 @@ class Rob(Voice):
 
 def voice_of(folder: Path, draft: bool) -> Voice:
     """The voice of a video: the one its script names (`voice: Rob` or `voice: Lauren`), or its section's."""
-    named = re.search(r"^voice: *(\w+)", (folder / "script.md").read_text(encoding="utf-8").split("\n---", 1)[0], re.M)
-    return {"Rob": Rob, "Lauren": Voice}[named[1] if named else "Rob" if folder.resolve().parent.name == "isc" else "Lauren"](draft)
+    top = (folder / "script.md").read_text(encoding="utf-8").split("\n---", 1)[0]
+    named = re.search(r"^voice: *(\w+)", top, re.M)
+    voice = {"Rob": Rob, "Lauren": Voice}[named[1] if named else "Rob" if folder.resolve().parent.name == "isc" else "Lauren"](draft)
+    if re.search(r"^years: *as recorded$", top, re.M):  # it was voiced before year() took a year with a comma after it
+        voice.say = partial(voice.say, early=True)
+    return voice
 
 
 def captions_for(texts, starts, start, end):

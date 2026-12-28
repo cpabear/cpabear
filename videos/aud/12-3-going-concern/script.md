@@ -6,6 +6,7 @@ bear: piggy
 voice: Rob
 spoken: shine
 links: Going Concern: the chapter, practice questions, and simulations
+years: as recorded
 ---
 
 ## What going concern means (hook)
@@ -119,10 +120,10 @@ First, how far do you look ahead? Nobody can promise that a company will last fo
 ```screen
 # Four signs turned up __@ti1 in our other work__
 cards h=200
-- @s1 ![trend] __@l3y Three years__ of losses ;; __@y1 A bad trend__
-- @s2 ![loan] A loan due __@nvm in November__ ;; __@y2 Money trouble__
-- @s3 ![strike] __@stk A strike__ at the warehouse ;; __@y3 Inside__
-- @s4 ![truck] Its best brand __@lea is leaving__ ;; __@y4 Outside__
+- @s1 ![trend] __@l3y Three years // of losses__ ;; __@y1 A bad trend__
+- @s2 ![loan] __@nvm A loan due // in November__ ;; __@y2 Money trouble__
+- @s3 ![strike] __@stk A strike at // the warehouse__ ;; __@y3 Inside__
+- @s4 ![truck] __@lea Its best brand // is leaving__ ;; __@y4 Outside__
 --- @more
 # __@ti2 More signs__ of each kind
 table tight Kind of sign | Look for
@@ -220,8 +221,8 @@ fork
 --- @w4
 # __@ti2 Whatever we decide__, two more steps
 cards h=250
-- @w4 ![letter] Get the plans __@w8 in writing__ ;; In the representation letter
-- @brd ![board talk] Tell the board ;; __@brd+0.8 What we found__
+- @w4 ![letter] __@w8 Get the plans in writing__ ;; In the representation letter
+- @brd ![board talk] __@brd+0.1 Tell the board__ ;; __@brd+1.1 What we found__
 ```
 
 Here it is on the chart. [old] This is the cash [ow] without her money. [up] And this is the cash [ti1] with it. In October, [jump] it jumps, in November, [paid] the loan is paid, [left] and at the end of our year, there's still [sixty] $60,000. So her plan takes the doubt away. [thin] It's thin, but [prb] probable is the test, not comfortable. [but] Now change one fact. Say that her shares were [plg] already pledged for another loan. [w1] She still [w5] means it. [w2] But she can't [w6] sell those shares, [w3] so her letter [w7] doesn't count, and the substantial doubt is back. A promise only helps when there's [bkm] money behind it. [w4] [ti2] Whatever we decide, we get management's plans [w8] in writing, in the representation letter, [brd] and we tell the board what we found.
@@ -263,15 +264,15 @@ Here's how strict that word "probable" is, in real life. [ko] In August 2025, Ko
 ```screen
 # __@ti1 Who tells the readers__?
 cards h=230
-- @mgt ![notes] Management, first ;; __@mgt+0.8 In the notes__
+- @mgt ![notes] __@mgt Management, first__ ;; __@mgt+1.1 In the notes__
 - ![report] Then the auditor ;; In the report
 text @miss __@evn Even when the plans work__, there is __@still something to disclose__
 --- @n1
 # Management discloses it, either way
 table The note covers | Plans fix it | Doubt remains
-- @n1 What __@v5 caused the doubt__ | Yes | Yes
-- @n2 How __@v6 serious__ management thinks it is | Yes | Yes
-- @n3 Management's __@v7 plans__ | Yes | Yes
+- @n1 __@v5 What caused the doubt__ | Yes | Yes
+- @n2 __@v6 How serious management thinks it is__ | Yes | Yes
+- @n3 __@v7 Management's plans__ | Yes | Yes
 - @n4 __@n4+0.4=arrow A statement__ that there is **substantial doubt** | @n4 ((@v1 No)) | @n5 ((@v2 Yes))
 ```
 
@@ -293,11 +294,11 @@ note @clean __@rgt The opinion is clean__ ;; This is a __@v5 separate section__
 note @d2 Two phrases it must use ;; "Substantial doubt" and "going concern"
 --- @must
 # __@ti2 No softer words__
-buckets
-- @must The report says
+buckets h=190
+- @must ![clear] The report says
   - "Substantial doubt"
   - "Going concern"
-- @soft It never says
+- @soft ![vague] It never says
   - @soft "It __@soft+0.2=yellow may be__ unable to continue"
   - @iff "__@iff=yellow If__ it does not find a lender"
 text @pub For __@pbc a public company__, this comes __@rao right after an opinion__ that is __@v6 just as clean__

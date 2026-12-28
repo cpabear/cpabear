@@ -131,9 +131,9 @@ mark > span { position: relative; }
 .card .top > .icon { display: block; width: 2.2em; height: 2.2em; margin-bottom: 0.5em; stroke-width: 1.4; }
 .card b, .card .sub { display: block; }
 /* Pictures over the columns stand on one line, however tall each one is */
-.cards.pictures { gap: var(--gap, 2.6em); } .card .top > .pic { display: grid; width: 100%; height: var(--tall); padding-top: calc(var(--tall) * var(--less, 0)); margin-bottom: 1.15em; object-fit: contain; object-position: left bottom; }
+.cards.pictures { gap: var(--gap, 2.6em); } .top > .pic { display: grid; width: 100%; height: var(--tall); padding-top: calc(var(--tall) * var(--less, 0)); margin-bottom: 1.15em; object-fit: contain; object-position: left bottom; }
 .cards.pictures:not(.cuts):has(> .card:nth-child(3)) { --gap: 3.6em; } .cards.pictures:not(.cuts):has(> .card:nth-child(4)) { --gap: 2.6em; } .open > .cards.pictures:not(.cuts):has(> .card:nth-child(3)) { width: calc(100% - var(--open) * 0.35); } /* three or more: more room between them, and less at the right */
-.card > .top:has(> .halo, > .talk) { position: relative; isolation: isolate; } .halo { position: absolute; z-index: -1; border-radius: 50%; background: var(--halo, #e2fbe6); } .talk { position: absolute; left: 0; bottom: 0; } .talk > i { position: absolute; } .bubble { position: absolute; left: -31px; bottom: 0; overflow: visible; fill: #e4e7eb; } .bubble circle { fill: var(--quiet); } .bubble.first { fill: var(--green); } .bubble.first circle { fill: #fff; }
+.top:has(> .halo, > .talk) { position: relative; isolation: isolate; } .halo { position: absolute; z-index: -1; border-radius: 50%; background: var(--halo, #e2fbe6); } .talk { position: absolute; left: 0; bottom: 0; } .talk > i { position: absolute; } .bubble { position: absolute; left: -31px; bottom: 0; overflow: visible; fill: #e4e7eb; } .bubble circle { fill: var(--quiet); } .bubble.first { fill: var(--green); } .bubble.first circle { fill: #fff; }
 .pic { display: inline-block; height: 2em; vertical-align: middle; } .pic.empty { place-items: center; min-width: 2em; background: var(--track); color: var(--quiet); }
 .cards.pictures.beside { display: grid; grid-template-columns: repeat(3, fit-content(520px)); gap: 108px 132px; } .open > .cards.pictures.beside { width: 100%; } .beside .card { display: flex; gap: 20px; align-items: center; } .beside .card > .top { flex: none; width: calc(var(--tall) * 0.88); } .beside .card .top > .pic { margin-bottom: 0; } /* five or six: two rows, each picture close to the words at its right, and far from the next */
 .cards.cuts { gap: 0; } .cuts .card { flex: none; } .cuts .card .pic { width: var(--wide); } /* a company that split: scissors cut each business off, in the middle of the room between two */
@@ -145,7 +145,7 @@ mark > span { position: relative; }
 .buckets { display: grid; gap: 3em; }
 .bucket + .bucket::before { content: ""; position: absolute; left: -1.5em; top: 0; bottom: 0; width: 2px; background: var(--line); } /* a thin line between two columns */
 .bucket { position: relative; display: flex; flex-direction: column; gap: 0.8em; }
-.bucket .sub { display: block; }
+.bucket .sub { display: block; } .bucket > .top > .pic { margin-bottom: 0.35em; } /* a picture over each column, close to the name under it */
 .blocks { display: flex; gap: 8px; }
 .blocks > div { position: relative; flex: 1; height: 1.8em; overflow: hidden; }
 .blocks > div i { position: absolute; inset: 0; transform-origin: left center; }

@@ -3,6 +3,7 @@ number: 1.1
 title: ISO or NQSO: // two paths to the same shares
 subtitle: When the tax comes, and at which rate
 bear: chart
+years: as recorded
 ---
 
 ## Two offers (hook)

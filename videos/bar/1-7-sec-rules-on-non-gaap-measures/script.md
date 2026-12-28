@@ -4,6 +4,7 @@ title: What the SEC will not // let a company say
 subtitle: One earnings release, marked up rule by rule
 bear: checklist
 question: MCQ-BAR-00035
+years: as recorded
 ---
 
 ## Where was the net loss? (hook)

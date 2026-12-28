@@ -4,6 +4,7 @@ title: How the FAR exam works // and how to use this series
 subtitle: What is on it, and how to study for it
 bear: textbook
 links: The free FAR textbook, practice questions, simulations, and flashcards
+years: as recorded
 ---
 
 ## Seven questions, half the score (hook)

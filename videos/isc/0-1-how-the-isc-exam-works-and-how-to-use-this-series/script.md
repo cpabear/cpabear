@@ -4,6 +4,7 @@ title: How the ISC exam works // and how to use this series
 subtitle: One letter can change the answer
 bear: isc
 links: The free ISC textbook, practice questions, simulations, and flashcards
+years: as recorded
 ---
 
 ## The alarm worked (hook)

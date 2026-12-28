@@ -5,6 +5,7 @@ subtitle: One firm, two offices, and ten shares each
 bear: camera
 links: Code of Professional Conduct: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00016
+years: as recorded
 ---
 
 ## Ten shares each (hook)

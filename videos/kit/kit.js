@@ -65,12 +65,12 @@
     // A pale circle that shows behind the picture of the column that the voice is on, at its top right, once the picture has landed.
     // It leaves as the voice goes on to another column or another part of the board, and is back when the voice is.
     halo: (el, t) => {
-      const card = el.closest(".card"), board = el.closest(".board"), image = el.nextElementSibling, start = Number(board.dataset.startAt) + 0.5, end = Number(board.dataset.endAt), shape = Number(el.dataset.shape);
+      const card = el.closest(".card, .bucket"), board = el.closest(".board"), image = el.nextElementSibling, start = Number(board.dataset.startAt) + 0.5, end = Number(board.dataset.endAt), shape = Number(el.dataset.shape);
       const tall = image.clientHeight - parseFloat(getComputedStyle(image).paddingTop), wide = Math.min(image.clientWidth, tall * shape), high = wide / shape, size = 0.74 * Math.min(wide, high);
       Object.assign(el.style, { width: `${size}px`, height: `${size}px`, left: `${wide * 0.76 - size / 2}px`, top: `${image.clientHeight - high * 0.7 - size / 2}px` });
       gsap.set(el, { opacity: 0 });
       const turns = new Map(); // when the voice comes to something on the board, and in which column, or null for more than one or none
-      for (const part of board.querySelectorAll(".body [data-say]")) { const at = Number(part.dataset.t), on = part.closest(".card"); if (at >= Number(card.parentElement.querySelector(".halo").dataset.t)) turns.set(at, turns.has(at) && turns.get(at) !== on ? null : on); }
+      for (const part of board.querySelectorAll(".body [data-say]")) { const at = Number(part.dataset.t), on = part.closest(".card, .bucket"); if (at >= Number(card.parentElement.querySelector(".halo").dataset.t)) turns.set(at, turns.has(at) && turns.get(at) !== on ? null : on); }
       const order = [...turns].sort(([a], [b]) => a - b).filter(([, on], i, all) => !i || all[i - 1][1] !== on);
       order.forEach(([at, on], i) => {
         const from = Math.max(at, start) + (at === t ? 0.4 : 0.1), until = i + 1 < order.length ? order[i + 1][0] : end;
