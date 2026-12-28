@@ -261,7 +261,7 @@ Arrows, measures, and notes stay, so by the end the chart tells the whole story.
 
 ### The line that the voice is on
 
-`spoken: shine` at the top of a script lights up each line, cell, or label while the voice is on it: a light passes over its words from left to right, again and again until the voice moves on. It is a deep green on black words and black on gray ones, never pale, so the words stay easy to read. It takes the cues that are already there, so there is nothing more to write. Words under a highlight keep their black. `kit/kit.js` has the other styles that were tried (`green`, `magic`, `read`, `greenread`, `aurora`, `sheen`, and `lift`).
+`spoken: shine` at the top of a script lights up each line, cell, or label while the voice is on it: a light passes over its words from left to right, once, each time the voice comes to them. It is gray on black words and black on gray ones, so the words stay easy to read and green is left for the marks. It takes the cues that are already there, so there is nothing more to write. Words under a highlight keep their black.
 
 ### Pictures
 

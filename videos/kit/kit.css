@@ -17,7 +17,7 @@
 
 :root {
   --text: #1c1e21; --quiet: #606770; --line: #dadde1; --ahead: #cdd2d7; --road: #aeb5bd; --track: #ebedf0; --building: #e6e9ec;
---green: #00ab4f; --green-text: #007f38; --on-tint: #066334; --tint: #d3ffd9; --marker: #ccfdd3;
+--green: #00ab4f; --green-text: #007f38; --on-tint: #066334; --tint: #d3ffd9; --marker: #ccfdd3; --light: #7d8289;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: #ffffff; }
@@ -70,7 +70,7 @@ mark > span { position: relative; }
 .strip i { left: 39px; right: -41px; background: linear-gradient(var(--text), var(--text)) center / 100% 4px no-repeat, #fff; transform-origin: left center; } /* covers the dots as it grows, and joins the two circles */
 .strip em { position: absolute; left: 0; top: 0; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-size: 22px; font-style: normal; font-weight: 600; letter-spacing: 0; line-height: 1; background: var(--track); color: #a7adb5; }
 .strip em.on { background: var(--text); color: #fff; }
-.strip b { display: block; margin-top: 12px; color: var(--quiet); }
+.strip b { display: block; margin-top: 8px; color: var(--quiet); }
 .strip span { display: block; color: var(--quiet); }
 .footer { position: absolute; left: 120px; right: 120px; top: 990px; height: 48px; display: flex; align-items: center; justify-content: space-between; font-size: 28px; color: var(--quiet); }
 .footer img { height: 48px; } #root > .footer { z-index: 1; } /* over the title card */
@@ -120,14 +120,7 @@ mark > span { position: relative; }
 .penned { position: relative; display: inline-block; white-space: nowrap; isolation: isolate; } .ink { fill: none; stroke: var(--green); stroke-linecap: round; } svg.ink { position: absolute; left: 0; top: 0; z-index: -1; width: 1px; height: 1px; overflow: visible; }
 .ink.highlight { fill: var(--marker); stroke: none; } .ink.yellow { fill: #fffb7c; } .ink.black { stroke: var(--text); }
 /* The words that the voice is on (see kit.js): a light passes through them */
-.say { --at: -400px; --mix: 0%; --here: calc(var(--at) - var(--from)); --light: var(--green-text); background: linear-gradient(90deg, currentColor calc(var(--here) - 170px), var(--light) var(--here), currentColor calc(var(--here) + 170px)); -webkit-background-clip: text; background-clip: text; }
-.say.green { --light: #00c45a; }
-.say.magic { background-image: linear-gradient(90deg, #73777d calc(var(--here) - 170px), #1c1e21 calc(var(--here) - 40px) calc(var(--here) + 40px), #73777d calc(var(--here) + 170px)); }
-.say.read { background-image: linear-gradient(90deg, #1c1e21 calc(var(--here) - 60px), #73777d var(--here)); }
-.say.greenread { background-image: linear-gradient(90deg, #1c1e21 calc(var(--here) - 330px), #009a47 calc(var(--here) - 150px) calc(var(--here) - 30px), #73777d var(--here)); }
-.say.aurora { --a: color-mix(in srgb, currentColor, #006d30 var(--mix)); --b: color-mix(in srgb, currentColor, #00b856 var(--mix)); --c: color-mix(in srgb, currentColor, #0a8f7a var(--mix)); background-image: repeating-linear-gradient(90deg, var(--a) var(--here), var(--b) calc(var(--here) + 180px), var(--c) calc(var(--here) + 360px), var(--a) calc(var(--here) + 540px)); }
-.say.lift { position: relative; }
-.band { position: absolute; z-index: -1; overflow: hidden; border-radius: 6px; } .band i { position: absolute; top: 0; bottom: 0; left: 0; width: 700px; background: linear-gradient(90deg, transparent, #c9f9d3 60%, transparent); }
+.say { --at: -400px; --here: calc(var(--at) - var(--from)); background: linear-gradient(90deg, currentColor calc(var(--here) - 170px), var(--light) var(--here), currentColor calc(var(--here) + 170px)); -webkit-background-clip: text; background-clip: text; }
 .dot { flex: none; width: 0.3em; height: 0.3em; margin: 0.53em 0.1em 0 0.1em; border-radius: 50%; background: var(--text); } .list:has(.mk) .dot { margin-left: 0.47em; margin-right: 0.48em; }
 
 /* Columns of text: cards and buckets */
