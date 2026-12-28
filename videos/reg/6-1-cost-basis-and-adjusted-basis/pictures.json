@@ -1,0 +1,9 @@
+{
+  "tess-shop": {"shape": "square", "heads": [[0.4, 0.35]], "bears": ["panda"], "shows": "A giant panda in a green apron stands in front of a small one-story shop of plain gray brick with a green door and one wide window, and holds up one large silver key. A green bicycle leans on the wall beside the door. No sign and no words."},
+  "brick-shop": {"shape": "square", "shows": "The same small one-story shop of plain gray brick on its own, with a green door, one wide window, and a flat gray roof, on a tile. No bear, no bicycle, no sign, and no words."},
+  "chip": {"shape": "square", "shows": "One large square computer chip, charcoal with a smooth, plain silver lid, standing upright on a small green circuit board with a few thin silver lines. No words, numbers, or logo."},
+  "bike-lift": {"shape": "square", "shows": "A green bicycle held up off the ground by a sturdy charcoal steel repair lift, a thick post on a wide flat base with one arm that clamps the bicycle's frame, on a gray tile."},
+  "new-roof": {"shape": "square", "bears": ["brown"], "shows": "A small one-story shop of plain gray brick with a sloped roof. A brown bear in a white hard hat and a green safety vest kneels on the roof and lays new green roof tiles, which already cover half of it. The other half is bare wood. A small stack of new green tiles stands on the ground beside a ladder."},
+  "wall-paint": {"shape": "square", "bears": ["panda"], "shows": "Inside a plain room with one wall, a giant panda in a green apron rolls fresh light green paint onto the white wall with a long paint roller. The wall is half painted, and an open pot of light green paint stands on the floor."},
+  "workshop": {"shape": "square", "shows": "A small workshop room, open at the front like a stage set, with gray brick walls: a wooden workbench with a green bicycle wheel lying on it, a few simple tools hanging on the back wall, and one hanging lamp. No words."}
+}

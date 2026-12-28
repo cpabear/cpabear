@@ -3,186 +3,312 @@ number: 7.3
 title: A car used for // work and for home
 subtitle: The 50% line, and what happens when you cross it
 bear: biplane
+voice: Rob
+spoken: shine
 ---
 
-## A car or an SUV (hook)
+## Two uses, and a line at 50% (hook)
 
 ```screen
-[left 44]
-image florist 4:3 ;; A bear in a florist's apron, loading buckets of flowers into the back of a big SUV outside a flower shop, with a small car parked beside it
+# A car can be for work, and __@ti1 for home__
+[left 38]
+image smallcar 1:1 w=500
 [right]
-# Same price, same use, different deductions
-table Each costs $50,000 | First year
-- @c The car | $16,000
-- @s The SUV | $40,000
-text @l Two years later: **$29,000** of extra income
-```
-
-Rosa has a flower shop, and she needs something to drive. A car and a big {SUV|S U V} each cost $50,000, and she'd use either one 80% for the shop, and 20% for herself. [c] If she buys the car, she can deduct $16,000 in the first year. [s] If she buys the {SUV|S U V}, it's $40,000. So she buys the {SUV|S U V}. And two years later, [l] she has to put $29,000 back into her income. [title] In this video, we'll follow Rosa and her {SUV|S U V} for three years, and you'll see where all of those numbers come from.
-
-## What the log says (log)
-
-```screen
-# Business use comes from the mileage log
-[left 56]
-doc Rosa's mileage log ;; 2025
-- @a Deliveries and suppliers | 8,000
-- (hl@no) @b Home to the shop, and back | 1,500
-- @p Her own errands | 500
-- (total) @d Total miles | 10,000
+big @lp The tax law calls it __@lp2* listed property__
+list plain
+- @hm How much of it __@hm2 is for business__?
+- @yr How much can you deduct __@yr2 each year__?
+--- @co
+# A rule that was meant __@ti2 for working trucks__
+[left 38]
+image farmtruck 1:1 w=500
 [right]
-eq @e 8,000 ÷ 10,000 | @e2 **= 80%**
-note @no! Commuting is personal ;; With it, you would get 95%
+big @lim A passenger car: __@li2 a yearly limit__ // on its depreciation
+list plain
+- @ovr More than 6,000 pounds: __@ov2* no limit__
+- @frm Meant for __@fr2 farms and construction__
+- @bgs But a big SUV __@bg2=yellow weighs that much__, too
+small SUV: sport utility vehicle
+--- @now
+# So for a while, a big SUV was __@ti3* a big deduction__
+columns h=330 $ max=100000 lines=2
+- @b03 gray Before the 2003 law | ((@b0x=black 25000))
+- @y03 green The 2003 law | ((@y0x 100000))
+- @y04 gray From October 2004, // for heavy SUVs | ((@y4x=black 25000))
+text @crs Critics called it a __@cr2=line "SUV tax loophole"__
+small The most that Section 179 could deduct at once. Congressional Research Service, 2005
 ```
 
-Start with that 80%, because everything else hangs on it. It has to come from written evidence, like a mileage log. [a] Rosa drove 8,000 miles to deliver flowers and to see her suppliers. That's business. [p] She drove 500 miles on errands of her own. That's personal. [b] And then there are 1,500 miles between her home and her shop. She was on her way to work. So is that business? [pause 1] [no] No. That's commuting, and commuting is personal. [d] So out of 10,000 miles, [e] 8,000 were for business, [e2] and that's 80%. If you count the drive to work, you get 95%, and every number after that is wrong.
+You can drive a car to work, and [ti1] drive the same car on vacation. So [lp] the tax law has a name for things like that, [lp2] listed property, and it asks two questions about them. [hm] How much of it [hm2] is for business? [yr] And how much can you deduct [yr2] each year? The second answer depends on what you drive. [co] [lim] A passenger car has [li2] a yearly limit on its depreciation. [ovr] But over 6,000 pounds, there's [ov2] no limit. [ti2] That was meant for working trucks, [frm] on [fr2] farms and in construction. [bgs] But a big {SUV|S U V} can [bg2] weigh that much, too. [now] In 2003, Congress raised another deduction, Section 179, [b03] from [b0x] $25,000 [y03] to [y0x] $100,000. So if you bought a heavy {SUV|S U V} mainly for business, [ti3] you could deduct a lot at once. [crs] Critics called it [cr2] a tax loophole. [y04] The next year, for those {SUVs|S U Vs}, Congress went back to [y4x] $25,000. [title] In this video, we'll see how to read [log line] a mileage log, and the line at 50%. Then [car suv] what a car and a big {SUV|S U V} get, [years back ads] what happens when you drive less for work, and [nico] one more driver, at exactly 50%.
 
-## The 50% line (line)
-
-```screen
-# More than half, or not?
-timeline 0..100 pad=60
-- @low span gray 0..50 ADS: straight-line only
-- @high span green 50..100 MACRS, bonus, Section 179
-- @fifty 50 50%
-- @r 80 80% ;; Rosa
-eq @e The business part: $50,000 × 80% | @e2 **= $40,000**
-```
-
-A car or an {SUV|S U V} is called listed property. It's something that people also like to use for themselves, so the tax law keeps a closer eye on it. And it draws a line at 50%. [high] If you use it more than 50% for business, you can have everything from the last two videos. MACRS, bonus depreciation, and Section 179. [low] At 50% or less, you can't have any of that. You get {ADS|A D S}, the alternative depreciation system. For a car or an {SUV|S U V}, that's plain straight-line, over 5 years. [fifty] And look at which side 50% is on. Exactly half isn't enough. [r] Rosa is at 80%, so she can use the fast rules. [e] But only on the business part. 80% of $50,000 [e2] is $40,000, and that's true for the car and for the {SUV|S U V}.
-
-## Why the car gets less (cap)
+## Rosa's mileage log (log)
 
 ```screen
-# The car has a cap, and personal use shrinks it
-stack max=40000 The business part of the car: $40,000
-- @c green 16000 $16,000 ;; First year
-- @l (hatch) 24000 $24,000 ;; Later years, each with its own cap
-eq @e A made-up cap: $20,000 | @e1 × 80% | @e2 **= $16,000**
---- @suv
-# The SUV is too heavy for the cap
-table | The car | The SUV
-- @w Weight rating | 3,500 pounds | 7,000 pounds
-- @y Yearly cap | Yes | No
-- (total) @f First year | $16,000 | $40,000
-note @s Over 6,000 pounds, the cap is gone ;; @s2 But Section 179 still has a limit for an SUV
-```
-
-With 100% bonus depreciation, Rosa should be able to deduct all $40,000, for either one. So what's wrong with the car? A passenger automobile has a cap on its depreciation, every single year. The real amounts change every year, so a question will give them to you. [e] We'll use one that we made up, a round $20,000 for the first year. But that cap is for a car that's used 100% for business. Rosa is at 80%, [e1] so she gets 80% of the cap. [e2] [c] That's $16,000. [l] The other $24,000 isn't lost. It goes to later years, and each one has its own cap. [suv] Now the {SUV|S U V}. [w] Its weight rating is 7,000 pounds. [s] Over 6,000 pounds, it isn't a passenger automobile, [y] so there's no cap. [f] Rosa takes the bonus on the whole business part, $40,000. [s2] Just be careful if somebody uses Section 179 instead. That one has a separate limit for heavy {SUVs|S U Vs}. Bonus depreciation doesn't.
-
-## Three years of driving (use)
-
-```screen
-# In 2027, Rosa falls under the line
-svg h=570
-<column x="150" y="170" width="230" height="320" class="gray" data-at="y1" data-fx="fade" />
-<text data-at="y1" x="265" y="150" text-anchor="middle">80%</text>
-<column x="620" y="210" width="230" height="280" class="gray" data-at="y2" data-fx="fade" />
-<text data-at="y2" x="735" y="190" text-anchor="middle">70%</text>
-<column x="1090" y="330" width="230" height="160" class="green" data-at="y3" data-fx="fade" />
-<text data-at="y3" x="1350" y="410">40%</text>
-<path d="M40 490H1440" stroke="var(--text)" stroke-width="4" />
-<path data-at="line" d="M40 290H1440" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" />
-<text data-at="line" x="1468" y="302">50%</text>
-<text data-at="y1" x="265" y="548" text-anchor="middle">2025</text>
-<text data-at="y2" x="735" y="548" text-anchor="middle">2026</text>
-<text data-at="y3" x="1205" y="548" text-anchor="middle">2027</text>
-```
-
-So Rosa buys the {SUV|S U V} in May 2025, and she deducts all $40,000. [y1] In 2025, her business use is 80%. [line] And here's the line again, at 50%. [y2] In 2026, she's down to 70%. That's lower, but it's still over the line, so nothing happens. Then in 2027, she hires somebody who delivers the flowers in his own van. Now the {SUV|S U V} is mostly for family trips, [y3] and her business use is 40%. She's under the line. You don't pass this test once, and then forget about it. You have to pass it every year. And when you don't, two things happen.
-
-## First, the recapture (recapture)
-
-```screen
-# First: she gives back the head start
-table | She took | ADS rate | Under ADS
-- @a 2025 | 40,000 | @a1 10% × 40,000 | @a2 4,000
-- @b 2026 | 0 | @b1 20% × 35,000 | @b2 7,000
-- (total) @t Before 2027 | $40,000 | | @t2 $11,000
-stack @x max=40000 What Rosa took: $40,000
-- @k gray 11000 $11,000 ;; She keeps this
-- @r green 29000 $29,000 ;; Ordinary income in 2027
-```
-
-The first one is called recapture. Rosa got a big head start, and she has to give it back. So go through the earlier years, and ask what straight-line would have been. [a] In 2025, the business part was $40,000. Over 5 years, that's 20% a year, but the first year is only half a year, so it's [a1] 10%. [a2] $4,000. [b] 2026 is a full year, so it's 20%. But she was at 70% that year, and 70% of $50,000 is [b1] $35,000. [b2] So that's $7,000. [t] Rosa took $40,000 in those two years, [t2] and {ADS|A D S} would have given her $11,000. [x] [k] So she keeps $11,000, [r] and the other $29,000 goes into her income for 2027. It's ordinary income. She didn't sell the {SUV|S U V}, and nobody paid her anything. But she took those deductions early because it was a business car, and now it isn't.
-
-## Then, straight-line (ads)
-
-```screen
-# Second: straight-line from here on
-columns h=300 bare lines=2 max=20
-- @c gray 2025 // 10% | 10
-- @c+0.15 gray 2026 // 20% | 20
-- @y green 2027 // 20% | 20
-- @c+0.45 gray 2028 // 20% | 20
-- @c+0.6 gray 2029 // 20% | 20
-- @c+0.75 gray 2030 // 10% | 10
-eq @e $50,000 × 40% × 20% | @e2 **= $4,000 for 2027**
-text @more She stays on ADS, even if her business use goes back up
-```
-
-And the second thing is that she's on {ADS|A D S} now. [c] Here are the straight-line rates, over 5 years, with half a year at each end. [y] 2027 is the third year, so it's 20%. [e] And you use this year's business part. 40% of $50,000 is $20,000, [e2] and 20% of that is $4,000. So in 2027, Rosa has $29,000 of extra income, and a deduction of $4,000. [more] And there's no way back. If she's at 90% next year, it's still straight-line.
-
-## Your turn with Theo (try)
-
-```screen
-# What goes into Theo's income for 2027?
-[left 60]
-table tight A heavy SUV, bought in 2026 | $40,000
-- @a Business use in 2026 | 60%
-- @b Bonus depreciation for 2026 | $24,000
-- @c Business use in 2027 | 50%
-- @d First-year rate under ADS | 10%
+# __@ti1 Rosa__ has a flower shop, and __@ti5 a big SUV__
+[left 38]
+image rosa 1:1 w=500 | @ros Rosa
 [right]
-countdown
---- @done
-# Exactly 50% is not enough
-table Theo's SUV | Amount
-- @t1 Deducted for 2026 | $24,000
-- @t2 ADS: 10% of $24,000 | (2,400)
-- (total) @t3 Income in 2027 | $21,600
-text @t4 And his 2027 deduction: 20% × $20,000 = **$4,000**
+list plain
+- @cst The SUV cost __@cs2 $50,000__
+- @shw She uses it __@sh2 for the shop__, // and __@sh3 for herself__
+--- @gss
+# A guess in December __@gs2=yellow is not a record__
+[left 38]
+image logbook 1:1 w=480
+[right]
+list plain
+- @wr She writes down __@wr2* every trip__
+- @wha The date, the miles, and __@wr3* the reason__
+- @wen On that day, or __@we2 close to it__
+--- @t0
+# How much of it __@ti2 was for business__?
+stack max=10000 10,000 miles in one year
+- @m8 green 8000 __@m8x* 8,000 miles__ ;; Flowers and suppliers
+- @m5 gray 2000 2,000 ;; 500 errands, __@m15x* 1,500 home to shop__
+eq @b1 8,000 ÷ 10,000 = ((@b1x 80%))
+text @com Going to work is __@co2=yellow* commuting__, and that is __@co3=yellow personal__
+--- @trp
+# Do not count __@ti3=yellow the drive to work__
+table What counts as business | Miles | Business use
+- @r80 Only the business trips | 8,000 | ((@r80x 80%))
+- @trp With the commute | 9,500 | __@t95=yellow* 95%__
 ```
 
-Now you do one. In 2026, Theo buys an {SUV|S U V} for $40,000, and it's heavy enough that there's no cap. [a] He uses it 60% for business, [b] so he takes bonus depreciation on 60% of the cost, $24,000. [c] In 2027, his business use is exactly 50%. [d] The {ADS|A D S} rate for the first year is 10%. How much goes into his income for 2027? [stop] Stop the video here, and work it out. [pause 8] [done] If you said zero, look at the line again. He needs more than 50%, and he doesn't have it. [t1] He deducted $24,000. [t2] {ADS|A D S} would have given him 10% of that, $2,400. [t3] So $21,600 goes into his income. [t4] And for 2027, he gets straight-line. It's the second year, so that's 20%, on half of the cost. $4,000.
+[ti1] [ros] Rosa has a flower shop, and she drives [ti5] a big {SUV|S U V}. [cst] It cost [cs2] $50,000. [shw] She uses it [sh2] for the shop, and [sh3] for herself, so she needs a log. [gss] Some people wait until December, and then guess. For a car, a guess [gs2] doesn't count. The law wants records. [wr] So Rosa writes down [wr2] every trip, [wha] with the date, the miles, and [wr3] the reason, [wen] on the same day, or [we2] close to it. [t0] So how much of last year's driving [ti2] was for business? [m8] She drove [m8x] 8,000 miles to deliver flowers, and to see her suppliers. That's business. [m5] She drove 500 miles on errands of her own, and that's personal. And 1,500 miles were [m15x] between her home and her shop. She was going to work. Is that business? [com] No. It's called [co2] commuting, and it's [co3] personal. [b1] So 8,000 of her 10,000 miles were for business, and that's [b1x] 80%. [trp] On the exam, look for [ti3] the drive to work, because a question will often give it to you. [r80] Leave it out, and you get [r80x] 80%. Count it, and you get [t95] 95%, and then every number after that is wrong.
 
-## Before you use a rate (recap)
+## The line at 50% (line)
 
 ```screen
-# Find the business use first
+# It has to be __@ti1* more than 50%__
+buckets h=210
+- @hi ![check] __@hi2 More than 50%__
+  - @mac __@ma2 MACRS__
+  - @bon __@bo2 Bonus depreciation__
+  - @sec __@se2 Section 179__
+- @lo ![hourglass] __@lo2=yellow 50% or less__
+  - @ads Only __@ad2* ADS__: // __@ad3 straight-line__
+  - @ad4 Over __@ad5 5 years__, for a car
+small @anm ADS: __@an2 Alternative Depreciation System__
+--- @fif
+# What about __@ti2 exactly 50%__?
+[left 38]
+image scale 1:1 w=470
+[right]
+list ticks
+- (v@f51) __@f5x 51%__ is more than half
+- (x@f50) __@f0x=yellow* 50%__ is not
+--- @bpt
+# Only __@ti3* the business part__ of the cost counts
+stack max=50000 Rosa's SUV
+- @bp1 green 40000 ((@bp1x $40,000)) ;; 80%, for the shop
+- @bp2 gray 10000 $10,000 ;; __@bp2x=yellow No deduction__, ever
+```
+
+Now that 80% has to pass one test. Is it [ti1] more than 50%? [hi] If it's [hi2] more, you can have everything: [mac] [ma2] MACRS, [bon] [bo2] bonus depreciation, [sec] and [se2] Section 179. [lo] At [lo2] 50% or less, you can't have any of those. [ads] All you get is [ad2] {ADS|A D S}, [anm] [an2] the Alternative Depreciation System. That's [ad3] straight-line, [ad4] and for a car, it's over [ad5] five years. [fif] What if it's [ti2] exactly 50%? [f51] [f5x] 51% is more than half, so it passes. [f50] [f0x] 50% isn't, so it fails. [bpt] Rosa has 80%, and she passes. But that doesn't give her the whole cost. You only depreciate [ti3] the business part. [bp1] 80% of $50,000 is [bp1x] $40,000. [bp2] The other 10 is personal, and she [bp2x] never gets to deduct that.
+
+## What if it were a passenger car? (car)
+
+```screen
+# A passenger car has __@ti1* a yearly limit__
+[left 38]
+image smallcar 1:1 w=480
+[right]
+list plain
+- @ind The limits __@in2 change every year__, // so a question will give them
+- @say Say the first is __@sa2* $20,000__ with bonus, // and __@lo2=yellow* lower without it__
+- @ful It is for a car used __@fu2* 100%__ for business
+--- @cut
+# So __@ti2 the limit shrinks__, too
+columns h=360 $ max=40000 lines=2
+- @bns gray Bonus on the // business part | ((@bnx=black 40000))
+- @lim gray The full limit | 20000
+- @cu2 green 80% of the limit | ((@cu3 16000))
+text @sml Take __@sm2* the smaller one__
+--- @rst
+# Is the other $24,000 __@ti3 lost__?
+[left 38]
+image calendar 1:1 w=470
+[right]
+list plain
+- @no1 No. She deducts it __@no2* in later years__
+- @ech Each year has __@ec2 its own limit__
+- @shr And each limit __@sh2 shrinks to her // business part__, too
+```
+
+Say that Rosa had bought a passenger car, for the same $50,000. A passenger car has [ti1] a limit on its depreciation, every year. [ind] The amounts [in2] change from year to year, so a question will give them to you. [say] Let's say that the first year's limit is [sa2] $20,000 with bonus depreciation. Without bonus, there's [lo2] a lower one, so check which one you need. [ful] That's for a car that's used [fu2] 100% for business. [cut] Rosa's at 80%, so [ti2] her limit shrinks. [bns] Bonus depreciation would be [bnx] $40,000, her whole business part. [lim] The limit is 20, [cu2] and 80% of that is [cu3] $16,000. [sml] She takes [sm2] the smaller one. [rst] So has she [ti3] lost the other $24,000? [no1] No. She gets it [no2] in later years. [ech] Each year has [ec2] its own limit, [shr] and you multiply each one by [sh2] that year's business use.
+
+## Why a heavy SUV is different (suv)
+
+```screen
+# It comes down to __@ti1 6,000 pounds__
+buckets h=230
+- @lgt ![smallcar] __@lg2 6,000 pounds or less__
+  - @lgt A passenger car, with __@lg3 yearly limits__
+- @hvy ![bigsuv] __@hv2 More than 6,000__
+  - @hvy __@hv3* No yearly limits__
+  - @r7 Rosa's SUV: __@r7x* 7,000__
+small @gvw Gross vehicle weight rating: the most it may weigh, full
+--- @all
+# Bought in May 2025, __@al2 all $40,000__ at once
+[left 38]
+image bigsuv 1:1 w=500
+[right]
+list ticks
+- (v@al3) Bonus on __@al4* the whole business part__
+- (x@al5) __@al6 No limit__ of $16,000
+- (v@stl) Still listed property, // so __@st2=yellow* the 50% test__ still counts
+--- @two
+# The same price, and __@tw2 the same 80%__
+columns h=380 $ max=40000 lines=1
+- @two gray The passenger car, first year | ((@tw3=black 16000))
+- @hv4 green The heavy SUV, first year | ((@tw4 40000))
+--- @lph
+# Section 179 has __@ti3* a limit of its own__
+table A heavy SUV, bought in 2026 | The limit
+- @q1 The yearly limits for cars | None
+- @q2 Bonus depreciation | ((@q2x None))
+- @q3 Section 179 | __@q3x=yellow* $32,000__
+text @q4 A question will give you __@q5 the amount__
+```
+
+But Rosa didn't buy a passenger car. Hers is heavier, and the number to look for is [ti1] 6,000 pounds. [gvw] It's the weight rating, which is the most that a car may weigh with everything in it. [lgt] At [lg2] 6,000 or less, it's a passenger car, with [lg3] those yearly limits. [hvy] An {SUV|S U V} rated at [hv2] more than that [hv3] doesn't have them. [r7] Rosa's is rated at [r7x] 7,000. [all] She bought it in May 2025, so her bonus depreciation is 100%. It covers [al3] [al4] her whole business part, [al2] all $40,000, [al5] and [al6] no limit cuts it down. [stl] It's still listed property, though, so [st2] the 50% test still counts. [two] Look at the two next to each other. They have the same price, and [tw2] the same 80% for business. In the first year, the car gets [tw3] $16,000, [hv4] and the {SUV|S U V} gets [tw4] $40,000. [lph] Just be careful with Section 179. [q1] The yearly limits for cars don't apply to a heavy {SUV|S U V}, [q2] and bonus depreciation has [q2x] no limit for it, either. [q3] But Section 179 [ti3] still does. In 2026, it's [q3x] $32,000. [q4] It changes every year, so a question will give you [q5] the amount.
+
+## The test comes back every year (years)
+
+```screen
+# You have to pass it __@ti1* every year__
+chart h=440 x=0..4 y=0..100:25 % xt="0.6 2025, 2 2026, 3.4 2027"
+- @hln hline gray 50 ;; 50%
+- @y25 line green 0.6,80 2,70
+- @y27 line gray 2,70 3.4,40
+- @y25 dot green 0.6,80 at=0.72,90 ;; 80%
+- @y26 dot green 2,70 at=2.1,80 ;; 70%
+- @y27 dot dark 3.4,40 at=3.5,31 ;; 40%
+--- @why
+# In 2027, it is mostly __@ti2 a family car__
+[left 38]
+image familytrip 1:1 w=500
+[right]
+big @und Her SUV is at 40%, __@un2=yellow* under the line__
+list numbers
+- @bk __@bk2* Look back__, and pay some back
+- @fw __@fw2* Look forward__, and change the method
+```
+
+You don't take that test once. You take it [ti1] every year of the recovery period. [hln] Here's the line. [y25] In 2025, Rosa was at 80%. [y26] In 2026, she's at 70. That's lower, but it's over the line, so nothing happens. [y27] In 2027, it's 40. What changed? [why] She hired somebody who delivers the flowers in his own van, so now her {SUV|S U V} is mostly for [ti2] family trips. [und] She's [un2] under the line, and two things happen. [bk] One [bk2] looks back at the years before, [fw] and the other [fw2] looks forward.
+
+## Looking back: recapture (back)
+
+```screen
+# What would __@ti1* ADS__ have given her?
+table The years before | Business part | ADS rate | ADS
+- @a25 2025, at 80% | $40,000 | ((@a25r=black 10%)) | ((@a25x $4,000))
+- @a26 2026, at 70% | ((@a26b $35,000)) | ((@a26r=black 20%)) | ((@a26x 7,000))
+- (total) @asm Two years of ADS | | | ((@asx $11,000))
+text @hlf 5 years is 20% a year. The first year counts as __@hl2 half__.
+--- @rec
+# The extra comes __@ti2 back into her income__
+bridge h=400 $
+- @tk (start) She deducted | ((@tkx=black 40000))
+- @sb ADS for // two years | ((@sbx -11000))
+- @rc (total) Recapture | ((@rcx 29000))
+text @ord It is __@or2* ordinary income__, in __@or3* 2027__
+small @s79 Section 179 counts the same way
+--- @mis
+# Two easy mistakes
+[left 38]
+image clear 1:1 w=460
+[right]
+list ticks
+- (x@m1) Waiting for a sale. // She __@m1x=yellow sold nothing__
+- (x@m2) Using __@m2x=yellow* regular MACRS__ rates // for the years before
+- (v@m3) It is always __@m3x* against ADS__
+```
+
+The first one is called recapture. [ti1] Ask what {ADS|A D S} would have given her from the beginning. [hlf] Over five years, straight-line is 20% a year, but the first year counts as [hl2] half, so it's 10. [a25] For 2025, [a25r] 10% of $40,000 is [a25x] $4,000. [a26] For 2026, use that year's business part. She was at 70%, so it's [a26b] $35,000, [a26r] and 20% of that is [a26x] $7,000. [asm] Together, it's [asx] $11,000. [rec] [tk] But she'd already deducted [tkx] $40,000. It was all bonus depreciation, [s79] but Section 179 would count, too. [sb] Take away [sbx] the 11, [rc] and [rcx] $29,000 [ti2] goes back into her income. [ord] It's [or2] ordinary income, all of it [or3] in 2027. [mis] There are two easy mistakes here. [m1] One is to wait for a sale. She [m1x] sold nothing, and it's still income. [m2] The other is to use [m2x] the regular MACRS rates for the years before. [m3] You always compare [m3x] with {ADS|A D S}.
+
+## Looking forward: straight-line (ads)
+
+```screen
+# From 2027 on, it is __@ti1* ADS__
+timeline pad=0 0..6
+- @t1 year gray 0..1 2025
+- @t1 year gray 1..2 2026
+- @t1 year gray 2..3 2027
+- @t1 year gray 3..4 2028
+- @t1 year gray 4..5 2029
+- @t1 year gray 5..6 2030
+- @p1 0.5 10%
+- @p1+0.3 1.5 20%
+- @p3 2.5 __@p3x* 20%__
+- @p3+0.8 3.5 20%
+- @p3+1.1 4.5 20%
+- @p6 5.5 10%
+eq @e1 40% of $50,000 = ((@e1x=black $20,000))
+eq @e2 20% of $20,000 = ((@e2x $4,000))
+--- @bth
+# So 2027 has __@ti2 two amounts__
+table Rosa's SUV, 2027 | Amount
+- @n1 __@n1x Recapture__, as income | $29,000
+- @n2 __@n2x Depreciation__, under ADS | (4,000)
+- (total) @n3 Added to her income | ((@n3x $25,000))
+text @bck Back to 90% in 2028? __@bc2=yellow* It is still ADS__.
+```
+
+The second one looks forward. From 2027 on, her depreciation is [ti1] {ADS|A D S}. [t1] Here are its rates, [p1] with a half year at the start. [p3] 2027 is the third year, so it's [p3x] 20%, [p6] and the last half year comes in 2030. [e1] Her business part is now 40% of $50,000, which is [e1x] $20,000, [e2] and 20% of that is [e2x] $4,000. [bth] So her 2027 return has [ti2] two amounts from the same {SUV|S U V}. [n1] There's $29,000 of [n1x] recapture, [n2] and a $4,000 deduction for [n2x] depreciation. [n3] Together, they add [n3x] $25,000 to her income. [bck] And what if she's back at 90% in 2028? It doesn't matter. [bc2] She stays on {ADS|A D S}.
+
+## Nico, at exactly 50% (nico)
+
+```screen
+# __@ti1 Nico__ trains dogs, and drives a heavy SUV
+[left 38]
+image theo 1:1 w=500 | @nic Nico
+[right]
+list plain
+- @c40 Bought in 2026, for __@c4x $40,000__
+- @b60 Used __@b6x 60%__ for business, // so his bonus was __@b24 $24,000__
+- @e50 In 2027, it is __@e5x=yellow* exactly 50%__
+--- @wrk
+# Exactly 50% __@ti2=yellow does not pass__
+table Nico, in 2027 | Amount
+- @w1 He deducted | $24,000
+- @w2 ADS for 2026, 10% | ((@w2x (2,400)))
+- (total) @w3 Back into his income | ((@w3x $21,600))
+text @w4 His deduction for 2027: // 20% of $20,000, or __@w4x* $4,000__
+--- @day
+# What if it had been __@ti3 40% from the start__?
+stairs
+- @s1 Is it rated over // __@s1x 6,000 pounds__? | @s1+1.4 No > Yearly limits
+- @s2 (no) Is business use // __@s2x over 50%__? | @s2+1.4 No > __@s2y ADS__
+- (end) Bonus depreciation
+--- @dy1
+# Under the line __@ti4 from the first day__
+[left 38]
+image theo 1:1 w=480
+[right]
+eq @dy1 $16,000 × 10% = ((@dy2 $1,600))
+list ticks
+- (x@nob) __@no3=yellow No bonus__, and no Section 179
+- (v@dy3) Later, __@dy4* nothing to recapture__
+```
+
+Now [ti1] [nic] here's Nico, who trains dogs. [c40] In 2026, he buys a heavy {SUV|S U V} for [c4x] $40,000, [b60] and uses it [b6x] 60% for business. So he takes bonus depreciation on 60% of the cost, [b24] $24,000. [e50] In 2027, his business use is [e5x] exactly 50%. Is he safe? [wrk] No. He needs more than half, so he [ti2] doesn't pass. [w1] He deducted 24. [w2] {ADS|A D S} would have given him 10% of that, [w2x] $2,400, [w3] so [w3x] $21,600 goes back into his income. [w4] For 2027, he gets 20% of half the cost, [w4x] $4,000. [day] And what if he'd been at [ti3] 40% from the very first day? [s1] It's still [s1x] over 6,000 pounds, so there's no yearly limit. [s2] But he isn't [s2x] over 50%, so it's [s2y] {ADS|A D S} from the start. [dy1] His business part is $16,000, and 10% of that is [dy2] $1,600. [nob] He gets [no3] no bonus [ti4] in the first year, or in any other. [dy3] But he never got ahead, so later, there's [dy4] nothing to give back.
+
+## The whole thing on one screen (recap)
+
+```screen
+# From the miles to the deduction
 recap
-- @r1 What is the business use? | @r1b Business miles ÷ all miles
-- @r2 More than 50%? | @r2b Fast rules, on the business part
-- @r3 A passenger car? | @r3b The cap × business use
-- @r4 50% or less? | @r4b ADS, straight-line
-- @r5 Down to 50% or less later? | @r5b Recapture, and then ADS
+- @r1 :book-open: The mileage log | Leave out __@z1* the drive to work__
+- @r2 :circle-check: More than 50% | __@z2* All the fast methods__, // on the business part
+- @r3 :car: A passenger car | __@z3* The limit__, times business use
+- @r4 :weight: SUV over 6,000 pounds | __@z4* No yearly limit__, same 50% test
+- @r5 :circle-minus: 50% or less | __@z5* ADS__, straight-line
+- @r6 :undo-2: It drops later | __@z6* Recapture__, then ADS
 ```
 
-Let's put it on one screen. [r1] Find the business use, [r1b] and leave out the commute. [r2] If it's more than 50%, [r2b] you can use the fast rules, on the business part of the cost. [r3] If it's a passenger car, [r3b] shrink the cap by the same percentage, and take the smaller number. [r4] At 50% or less, [r4b] it's {ADS|A D S}, from the first day. [r5] And if it drops to 50% or less in a later year, [r5b] take back the extra deductions, and then use {ADS|A D S}.
-
-## Your turn (question)
-
-Here's one from the book. Marcus buys an {SUV|S U V}, and the question gives you two rates. Before you use either of them, find out which side of the line he's on. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Marcus starts out under the line
-[left 52]
-table Marcus's SUV | Amount
-- @a Cost | $60,000
-- @b Business part: 40% | $24,000
-- (hl@d+0.5) @d ADS: 10% | $2,400
-[right]
-answers
-- @ok $2,400
-- @x1 $4,800 ;; Uses the MACRS rate
-- @x2 $6,000 ;; Uses the whole cost
-- @x3 $24,000 ;; Takes the bonus
-```
-
-Marcus uses his {SUV|S U V} 40% for business. So he's under the line from the very first year, and he has to use {ADS|A D S}. [a] The cost is $60,000, [b] and 40% of that is $24,000. [d] The first-year rate under {ADS|A D S} is 10%, [ok] so he deducts $2,400. What about the 7,000 pounds? That only means there's no cap. It's still listed property, so it still has to pass the 50% test. [x1] $4,800 uses the regular MACRS rate, and Marcus can't. [x2] $6,000 takes 10% of the whole cost, and leaves in the personal part. [x3] And $24,000 is bonus depreciation, which is only for people over the line.
+Here's the whole thing. [r1] Start with the log, and leave out [z1] the drive to work. [r2] Over 50%, you can use [z2] all the fast methods, on the business part of the cost. [r3] For a passenger car, multiply [z3] the limit by the business use, and take the smaller number. [r4] A heavy {SUV|S U V} has [z4] no yearly limit, but it takes the same test. [r5] At 50% or less, it's [z5] {ADS|A D S}. [r6] And if it drops there later, you [z6] give back the extra, and stay on {ADS|A D S}.
 
 ## Where to go next (outro)
 
-So whenever you see a car in a question, look for the miles before you look at the rates. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with three vehicles and their mileage logs. [next] In the next video, somebody else has filled in a whole depreciation schedule, and it's your job to find what's wrong with it. [date] See you there.
+So when a question has a car in it, look at the miles before you look at the rates. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with three vehicles and their mileage logs. [next] In the next video, somebody else has filled in a whole depreciation schedule, and it's your job to find what's wrong with it. [date] See you there.

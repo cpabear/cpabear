@@ -989,6 +989,12 @@ No company fits.
 - Careful: He won this point. The case is the OLD rule, and the regulation says that today's rule "supersedes" it for listed property such as cars, so the voice has to say that clearly. The case was about travel and entertaining, not a car. The court's opinion calls him "Cohan" and speaks of "his plays". That he was George M. Cohan, the Broadway star, is well known, but I did not open a source for it.
 - Source: https://static.case.law/f2d/39/cases/0540-01.json (opened, yes) and https://www.law.cornell.edu/cfr/text/26/1.274-5T (opened, yes)
 
+### The "SUV tax loophole" of 2003 (no logo; the video uses this one)
+- What happened: Passenger cars have a yearly limit on their depreciation, and vehicles over 6,000 pounds do not. The rule was meant for farm and construction trucks, but big SUVs weigh that much too. When a 2003 law raised the Section 179 limit from $25,000 to $100,000, a business could deduct most big SUVs at once. A law of October 2004 put a $25,000 limit on heavy SUVs.
+- For the slide's source line: Congressional Research Service, 2005
+- Quote, exact: "SUV tax loophole"
+- Source: https://www.everycrsreport.com/files/20050321_RL32173_8dbfd41bdc36d1eb83051569f956b01aa31667a4.html (opened, yes)
+
 ### The mileage rate for 2026 (an official figure, no logo; only if the video needs it)
 - What happened: Instead of adding up gas, repairs, and depreciation, a business can often use the IRS's standard rate. For 2026 there are two: 72.5 cents a mile from January to June, and 76 cents a mile from July to December. The IRS raised it in the middle of the year.
 - What it shows: The other way to deduct a car, and it runs on the same mileage log. Ours: 8,000 business miles at 72.5 cents is $5,800.

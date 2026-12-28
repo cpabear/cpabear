@@ -23,7 +23,10 @@ export const chart: Block = (page, args, items, t, width) => {
   const y = (v: number) => 16 + ((Y.high - v) / (Y.high - Y.low)) * (H - 100);
   let html = "";
   for (let v = Y.low; v <= Y.high + 1e-6; v += Y.by) html += `<path class="gr" d="M${x(X.low)} ${y(v)}H${x(X.high)}" /><text class="ax" x="${leftPad - 18}" y="${y(v) + 15}" text-anchor="end">${money(Math.round(v * 100) / 100, sign)}${words.includes("%") ? "%" : ""}</text>`;
-  ticks.forEach(([v, label], n) => (html += `<text class="ax" x="${x(v)}" y="${H - 18}" text-anchor="${n === 0 ? "start" : n === ticks.length - 1 && right < 60 ? "end" : "middle"}">${escape(label)}</text>`));
+  ticks.forEach(([v, label], n) => {
+    const half = wideOf(label) / 2; // a label stands centered under its place, unless it would stick out past an end of the axis
+    html += `<text class="ax" x="${x(v)}" y="${H - 18}" text-anchor="${n === 0 && x(v) - half < x(X.low) ? "start" : n === ticks.length - 1 && x(v) + half > Math.max(width, x(X.high)) ? "end" : "middle"}">${escape(label)}</text>`;
+  });
   html = `<g${fx(t, "fade")}>${html}</g>`;
   const painted = items.some((i) => /^area\b/.test(i.rest)); // where a label may sit on a color
   const drawn = items.flatMap((i) => /\bline\s/.exec(i.rest.split(" ;; ")[0]) ? [[...i.rest.split(" ;; ")[0].matchAll(/(?<![\w=.,-])(-?[\d.]+),(-?[\d.]+)/g)].map((m): Point => [x(+m[1]), y(+m[2])])] : []);

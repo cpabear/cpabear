@@ -70,6 +70,8 @@
 
 .cpab-drawing .phone {
   --wide: 820;
+
+  margin: 0; /* starts where its title and the text do */
 }
 
 /* A column of 36em has room for the wide drawing with labels of 13px or more

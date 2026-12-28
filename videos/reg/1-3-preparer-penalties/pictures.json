@@ -1,0 +1,7 @@
+{
+  "wanda": {"shape": "square", "heads": [[0.5, 0.03]], "bears": ["polar"], "shows": "A polar bear in a green knitted cardigan, with reading glasses on a cord around its neck, sits at a wooden desk between two neat stacks of white tax forms and writes on one of them with a pen."},
+  "ship-meal": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a white sailor's cap and a gray work jacket sits on a crate on the deck of a small white and green cargo ship, and eats from a tray with a bowl of soup, bread, and an apple."},
+  "fake-receipt": {"shape": "square", "heads": [[0.55, 0.03]], "bears": ["polar"], "shows": "A polar bear in a green knitted cardigan, with reading glasses on a cord around its neck, bends over a wooden desk and draws a long white receipt by hand with a green crayon, looking to the side to check that nobody sees it."},
+  "young-parent": {"shape": "square", "young": true, "bears": ["panda"], "shows": "A slim young giant panda in a green hooded sweater with a school backpack stands between two panda children who come up to its shoulders, each in a gray T-shirt. All three smile."},
+  "pass-file": {"shape": "square", "bears": ["polar", "brown"], "shows": "A polar bear in a green knitted cardigan, with reading glasses on a cord around its neck, slips a green folder of white papers across a small wooden table to a brown bear in a charcoal suit, who reaches out to take it."}
+}
