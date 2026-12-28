@@ -133,11 +133,9 @@ mark > span { position: relative; }
 /* Pictures over the columns stand on one line, however tall each one is */
 .cards.pictures { gap: 2.6em; } .card .top > .pic { display: grid; width: 100%; height: var(--tall); padding-top: calc(var(--tall) * var(--less, 0)); margin-bottom: 1.15em; object-fit: contain; object-position: left bottom; }
 .pic { display: inline-block; height: 2em; vertical-align: middle; } .pic.empty { place-items: center; min-width: 2em; background: var(--track); color: var(--quiet); }
-.splits { position: absolute; left: 0; right: 0; height: 0; } .splits > * { position: absolute; } .cards:has(.splits) > .card { position: relative; } /* a company that split: its line goes on, and each business leaves it at its year */
-.trunk { top: 10px; height: 3px; background: var(--ahead); } .trunk.on { background: var(--text); } .trunk.end { box-sizing: border-box; background: none; border: solid var(--ahead); border-width: 3px 3px 0 0; } .trunk.end.on { border-color: var(--text); }
-.leaves { left: 0; top: 0; width: 1px; height: 1px; overflow: visible; } .leaves path { fill: none; stroke: var(--ahead); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; } .leaves .dots { stroke-width: 5; stroke-dasharray: 0.1 11; } .leaves.on path { stroke: var(--quiet); } .trunk.end.on ~ .leaves.on path { stroke: var(--text); }
-.fork-at { box-sizing: border-box; z-index: 1; top: 1px; width: 20px; height: 20px; border: 3px solid var(--ahead); border-radius: 50%; background: #fff; } .fork-at.on { border-color: var(--text); } .year { top: 38px; font-size: 36px; line-height: 45px; }
-.glide { top: 10px; height: 3px; overflow: hidden; } .glide i { position: absolute; left: -160px; top: 0; bottom: 0; width: 160px; opacity: 0; background: linear-gradient(to right, transparent, rgb(255 255 255 / 55%), transparent); }
+.cards.cuts { gap: 0; } .cuts .card { flex: none; } .cuts .card .pic { width: var(--wide); } /* a company that split: scissors cut each business off, in the middle of the room between two */
+.cut-off { position: relative; flex: none; align-self: stretch; width: 200px; } .teeth { position: absolute; left: 90px; top: 68px; bottom: 6px; width: 20px; overflow: hidden; } .teeth svg { display: block; } .teeth path { fill: none; stroke: var(--line); stroke-width: 3; stroke-linejoin: round; } .teeth.on path { stroke: var(--road); }
+.rides { position: absolute; inset: 0; display: flex; justify-content: center; align-items: flex-start; } .rides .pic { width: auto; height: 62px; }
 .headless .card, .joined .card { text-align: center; } .headless .card .icon, .joined .card .icon { margin-left: auto; margin-right: auto; }
 .joint { flex: none; align-self: center; line-height: 1; }
 .joined { gap: 1.2em; }

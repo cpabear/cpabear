@@ -92,9 +92,9 @@ You can't call something a discontinued operation just because it's losing money
 ```screen
 strip 1
 # General Electric kept only its jet engines
-cards h=190 logos=58 branch="2023 | 2024 | @jet"
-- @g1 ![scanner] {ge-healthcare} ;; Health care
-- @g2 ![windmills] {ge-vernova} ;; Power
+cards h=230 logos=58 cut=scissors
+- @g1 ![scanner] {ge-healthcare} ;; Health care, 2023
+- @g2 ![windmills] {ge-vernova} ;; Power, 2024
 - @ge ![jetengine] {general-electric} ;; @jet Jet engines, kept
 text @ge2 The two that left went into __@ge2+0.8 discontinued operations__
 --- @ibm
