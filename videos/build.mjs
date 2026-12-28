@@ -374,8 +374,8 @@ const BLOCKS = {
     const line = Math.max(0, ...heads.map((head) => head?.tall ?? 0));
     const tall = Number(h ?? 330), last = items.length - 1;
     if (cut && !pictures) fail(`${scene.id}: cut= needs a picture on each card`);
-    const TEETH = `<svg width="20" height="900"><path d="M10 0${Array.from({ length: 56 }, (_, i) => `L${i % 2 ? 2 : 18} ${8 + 16 * i}`).join("")}" /></svg>`;
-    const cutOff = (n) => `<div class="cut-off" data-hide="1"${fx(times[n] - 0.2, "cut")}><i class="teeth">${TEETH}</i><i class="teeth on" aria-hidden="true">${TEETH}</i><i class="rides">${pic(cut)}</i></div>`;
+    const DASHES = `<svg width="3" height="900"><path d="M1.25 0V900" /></svg>`;
+    const cutOff = (n) => `<div class="cut-off" data-hide="1"${fx(times[n] - 0.2, "cut")}><i class="dashes">${DASHES}</i><i class="dashes on" aria-hidden="true">${DASHES}</i><i class="rides">${pic(cut)}</i></div>`;
     return `<div class="cards${joint ? " joined" : ""}${pictures ? " pictures" : ""}${cut ? " cuts" : ""}"${pictures ? ` style="--tall:${tall}px"` : ""}>${items.map((item, n) => {
       const m = /^(?::([a-z0-9-]+):|!\[([\w-]+)\])\s*/.exec(item.rest);
       const body = m ? item.rest.slice(m[0].length) : item.rest;
@@ -1261,7 +1261,7 @@ const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS, GAPS]) => {
         const stop = body.querySelector(".stop").getBoundingClientRect(), choices = body.querySelector(".choices").getBoundingClientRect(), stem = body.querySelector(".stem");
         return choices.bottom < stop.top - 24 && stem.scrollWidth < stem.clientWidth + 2 && stem.lastElementChild.getBoundingClientRect().bottom < edge.bottom + 2;
       }
-      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows, .drift *, .teeth *)")) {
+      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows, .drift *, .dashes *)")) {
         const r = el.getBoundingClientRect();
         if (r.width && (r.right > edge.right + 3 || r.left < edge.left - 14 || r.bottom > edge.bottom + 2)) return false;
         if (el.matches(".under > div") && crowds(el)) return false;
@@ -1323,7 +1323,7 @@ const sizes = await ruler.evaluate(([ROOMY, OPEN, SPARE, GROWS, GAPS]) => {
     if (k < bottom) { // say what does not fit
       const edge = body.getBoundingClientRect();
       if (body.scrollHeight > body.clientHeight + 1) why.push(`${body.scrollHeight - body.clientHeight}px too tall`);
-      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows, .drift *, .teeth *)")) {
+      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows, .drift *, .dashes *)")) {
         const r = el.getBoundingClientRect();
         if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".under > div") && crowds(el)) || (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }

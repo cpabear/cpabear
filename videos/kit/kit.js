@@ -55,7 +55,7 @@
     fall: (el, t) => { for (let at = t; at < Number(el.closest(".board").dataset.endAt); at += 3.4) tl.fromTo(el.firstElementChild, { y: 0 }, { y: Number(el.dataset.run), duration: 2.6, ease: "sine.inOut", immediateRender: false }, at); }, // a light that goes on down a line
     // Scissors go down between two pictures, and back out. The picture before them turns gray: that business has left. After that, a snip now and then.
     cut: (el, t) => {
-      const rides = el.querySelector(".rides"), blades = rides.firstElementChild, line = el.querySelector(".teeth.on"), gone = el.previousElementSibling.querySelector(".pic"), until = Number(el.closest(".board").dataset.endAt), DOWN = 1.1;
+      const rides = el.querySelector(".rides"), blades = rides.firstElementChild, line = el.querySelector(".dashes.on"), gone = el.previousElementSibling.querySelector(".pic"), until = Number(el.closest(".board").dataset.endAt), DOWN = 1.1;
       const snip = (at, to, d) => tl.fromTo(blades, { scaleX: 1 }, { scaleX: to, duration: d, ease: "sine.inOut", immediateRender: false }, at).fromTo(blades, { scaleX: to }, { scaleX: 1, duration: d, ease: "sine.inOut", immediateRender: false }, at + d);
       tl.fromTo(line, { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: DOWN, ease: "sine.inOut" }, t);
       tl.fromTo(rides, { yPercent: 0 }, { yPercent: 86, duration: DOWN, ease: "sine.inOut" }, t).to(rides, { yPercent: 0, duration: 0.7, ease: "power2.inOut" }, t + DOWN + 0.1);
