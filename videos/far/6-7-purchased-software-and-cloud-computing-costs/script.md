@@ -27,7 +27,7 @@ bridge h=400 $
 small In millions, at August 31, 2026, from WD-40 Company's Form 10-K for fiscal 2026
 ```
 
-When a company needs software, it can [ti1] buy it, or rent it. [bu] It can buy a copy, [bu2] and then the software is [bu3] its own to run. [re] Or it can pay to use it over the internet, [re2] and then the software stays on [re3] the vendor's computers. Which one it is decides what goes on the balance sheet, and for how long. [wd] But renting has a twist. The company that makes {WD-40|W D forty} rents some of its software, so it doesn't own that software. And yet it has [ti2] an asset for it. [w1] It put $18.4 million of setup costs on its balance sheet. [w2] It has amortized $5.6 million, [w3] so $12.8 million [w3b] is still an asset. How can you have an asset for something that you rent? [title] In this video, we'll see how to tell [own] a purchase from a rental, and [stages] which costs of the project are assets. Then we'll do the same project twice, [buy pack] once when a company buys, [rent term] and once when it rents. At the end, we'll put [books cash] the two side by side.
+When a company needs software, it can [ti1] buy it, or rent it. [bu] It can buy a copy, [bu2] and then the software is [bu3] its own to run. [re] Or it can pay to use it over the internet, [re2] and then the software stays on [re3] the vendor's computers. Which one it is decides what goes on the balance sheet, and for how long. [wd] The company that makes {WD-40|W D forty} rents some of its software, so it doesn't own that software. And yet it has [ti2] an asset for it. [w1] It put $18.4 million of setup costs on its balance sheet. [w2] It has amortized $5.6 million, [w3] so $12.8 million [w3b] is still an asset. How can you have an asset for something that you rent? [title] In this video, we'll see how to tell [own] a purchase from a rental, and [stages] which costs of the project are assets. Then we'll do the same project twice, [buy pack] once when a company buys, [rent term] and once when it rents. At the end, we'll put [books cash] the two side by side.
 
 ## Did it buy software, or a service? (own)
 
@@ -63,7 +63,7 @@ table A contract for $20,000 a year | What it is
 - @p2 You may __@p2b* take a copy__ and run it yourself | @p3 __@p3b* A software license__
 ```
 
-Black Bear Sports sells sporting goods, and it still takes its orders on paper. So [ne] it wants an ordering system, and it has [ti1] two offers. [of1] It can buy one for [of1b] $60,000. [of2] Or it can rent one over the internet, for [of2b] $20,000 a year, for three years. [two] When software runs on somebody else's computers, two questions tell you if you got software, or [ti2] a service. [q1] Does the contract let you [q1b] take the software at any time, without a big penalty? [q2] And if you took it, could you really [q2b] run it, on your own computers, or on another company's? [n1] If the answer to either one is no, [n2] you only have a service. [yes] If both answers are yes, you have a software license, and you treat it [yesc] like software that you bought. [mov] A service is [ti3] like streaming a movie. [m1] You can watch it [m1b] all you want, [m2] but it's [m2b] never yours. [m3] And when you stop paying, [m3b] it's gone. [pay] Notice that [ti4] how you pay doesn't decide it. [p1] Black Bear's $20,000 a year is for a service, [p1b] because the software never leaves the vendor. [p2] But say that the same contract let it [p2b] take a copy and run it. [p3] Then it would be [p3b] a license, even though it's still paid for every year.
+Black Bear Sports sells sporting goods, and it still takes its orders on paper. So [ne] it wants an ordering system, and it has [ti1] two offers. [of1] It can buy one for [of1b] $60,000. [of2] Or it can rent one over the internet, for [of2b] $20,000 a year, for three years. [two] When software runs on somebody else's computers, two questions tell you if you got software, or [ti2] a service. [q1] Does the contract let you [q1b] take the software at any time, without a big penalty? [q2] And if you took it, could you really [q2b] run it, on your own computers, or on another company's? [n1] If the answer to either one is no, [n2] you only have a service. [yes] If both answers are yes, you have a software license, and you treat it [yesc] like software that you bought. [mov] A service is [ti3] like streaming a movie. [m1] You can watch it [m1b] all you want, [m2] but it's [m2b] never yours. [m3] When you stop paying, [m3b] it's gone. [pay] And [ti4] how you pay doesn't decide it. [p1] Black Bear's $20,000 a year is for a service, [p1b] because the software never leaves the vendor. [p2] But say that the same contract let it [p2b] take a copy and run it. [p3] Then it would be [p3b] a license, even though it's still paid for every year.
 
 ## Which costs are assets? (stages)
 
@@ -92,7 +92,7 @@ list plain
 - @o3 Moving old data gets // __@o3b the records__ ready: an expense
 ```
 
-Either way, the software doesn't work on the first day. Somebody has to set it up, so there's a project, with [ti1] three stages. [s1] First, Black Bear chooses. [s2] Then, on January 1, the contract starts, and a consultant [s2b] builds the system. [s3] And on September 1, it's ready to use. [co] Now sort the costs. [c1] In the fall, Black Bear paid $5,000 to compare vendors. That's [c1b] an expense, because it was only deciding. [c2] The consultant charges $30,000 to set up the system, connect it, and test it. That one, [ti2] in the middle stage, is [c2b] an asset, because this work makes the software usable for years. [c3] Then it's ready, and Black Bear spends $4,000 to train its staff. That's [c3b] an expense. [old] And what if it also pays somebody to type in [ti3] the old orders? [o1] The setup work gets [o1b] the software ready. That's the asset. [o2] Training gets [o2b] the people ready, [o3] and moving old data gets [o3b] the records ready. Those are expenses. And that's true if you buy or if you rent.
+Either way, the software doesn't work on the first day. Somebody has to set it up, so there's a project, with [ti1] three stages. [s1] First, Black Bear chooses. [s2] Then, on January 1, the contract starts, and a consultant [s2b] builds the system. [s3] And on September 1, it's ready to use. [co] Now sort the costs. [c1] The fall before, Black Bear paid $5,000 to compare vendors. That's [c1b] an expense, because it was only deciding. [c2] The consultant charges $30,000 to set up the system, connect it, and test it. That one, [ti2] in the middle stage, is [c2b] an asset, because this work makes the software usable for years. [c3] Then it's ready, and Black Bear spends $4,000 to train its staff. That's [c3b] an expense. [old] And what if it also pays somebody to type in [ti3] the old orders? [o1] The setup work gets [o1b] the software ready. That's the asset. [o2] Training gets [o2b] the people ready, [o3] and moving old data gets [o3b] the records ready. Those are expenses, if you buy or if you rent.
 
 ## If the company buys it (buy)
 
@@ -123,7 +123,7 @@ image sample-case 1:1 w=460
 [right]
 big Avon, the beauty company
 list plain
-- @a1 2009: starts __@a1b a new ordering system__
+- @a1 2009: starts work on // __@a1b a new ordering system__
 - @a2 2013: tries it in Canada, // with "significant business disruption"
 - @a3 December 2013: __@a3b stops, and writes off // $117 million__
 small From Avon's Form 8-K of December 2013
@@ -135,7 +135,7 @@ fork
 - @x3 (end) Write it down to __@x3b* fair value__
 ```
 
-Say that Black Bear buys. Then the setup is [ti1] part of what the software cost. [e1] $60,000, plus $30,000, [e2] is $90,000. [j1] Debit [j1b] software, which is an intangible asset, [j2] and credit cash. [clk] It should last five years. But when does the clock start? [k0] Not when Black Bear pays, in January. [k1] While it's being set up, nobody can use it. [k2] So it starts on [k2b] September 1, when it's [ti2] ready to use. [k3] That leaves four months in Year 1. [k4] $90,000 over 60 months, times 4, [k5] is $6,000. [ae] [a01] So debit [a01b] amortization expense [ti4] for those four months, [a02] and credit [a02b] accumulated amortization. [a03] That leaves [a04] $84,000 on the balance sheet. [avn] And software can [ti3] lose its value before anybody really uses it. [a1] In 2009, Avon, the beauty company, started [a1b] a new system for its orders. [a2] Four years later, it tried the system in Canada, and that caused, in its own words, "significant business disruption." [a3] So it [a3b] stopped, and it wrote off $117 million of software. [tst] The test is [ti5] the same as for a machine. [x1] First, [x1b] has something changed? [x1n] If it hasn't, there's no test. [x2] Then, will the cash cover what's on the books? [x2n] If it will, there's no loss. [x3] If it won't, write it down to [x3b] fair value.
+Say that Black Bear buys. Then the setup is [ti1] part of what the software cost. [e1] $60,000, plus $30,000, [e2] is $90,000. [j1] Debit [j1b] software, which is an intangible asset, [j2] and credit cash. [clk] It should last five years. When does the clock start? [k0] Not when Black Bear pays, in January. [k1] While it's being set up, nobody can use it. [k2] So it starts on [k2b] September 1, when it's [ti2] ready to use. [k3] That leaves four months in Year 1. [k4] $90,000 over 60 months, times 4, [k5] is $6,000. [ae] [a01] So debit [a01b] amortization expense [ti4] for those four months, [a02] and credit [a02b] accumulated amortization. [a03] That leaves [a04] $84,000 on the balance sheet. [avn] And software can [ti3] lose its value before the whole company uses it. [a1] In 2009, Avon, the beauty company, started work on [a1b] a new system for its orders. [a2] Four years later, it tried the system in Canada, and that caused, in its own words, "significant business disruption." [a3] So it [a3b] stopped, and it wrote off $117 million of software. [tst] The test is [ti5] the same as for a machine. [x1] First, [x1b] has something changed? [x1n] If it hasn't, there's no test. [x2] Then, will the cash cover what's on the books? [x2n] If it will, there's no loss. [x3] If it won't, write it down to [x3b] fair value.
 
 ## One price for three things (pack)
 
@@ -168,7 +168,7 @@ buckets h=190
   - @g3b __@g3c=yellow* Expense__ // when it happens
 ```
 
-What if the vendor puts [ti1] more in the box? Say that Black Bear gets the license, a year of maintenance, and some training, [pk] all for one price, [pkb] $60,000. Only the license is software. So split the price by what each thing would sell for on its own. [t1] The license sells for $50,000, [t2] the maintenance for $15,000, [t3] and the training for $10,000. [t4] That's [t4b] $75,000. [sp] [f1] Black Bear pays only $60,000, and that's [f2] 80%. [ti3] So each part gets 80% of its own price. [l1] The license is [l1b] $40,000, [l2] the maintenance is $12,000, [l3] and the training is $8,000. [wh] Now each one [ti2] goes its own way. [g1] The license is [g1b] [g1c] software, and it's amortized. [g2] The maintenance is [g2b] [g2c] prepaid, and becomes an expense over the year. [g3] And the training is [g3b] [g3c] an expense when it happens.
+What if the vendor puts [ti1] more in the box? Say that Black Bear gets the license, a year of maintenance, and some training, [pk] all for one price, [pkb] $60,000. Only the license is software. So split the price by what each thing would sell for on its own. [t1] The license sells for $50,000, [t2] the maintenance for $15,000, [t3] and the training for $10,000. [t4] That's [t4b] $75,000. [sp] [f1] Black Bear pays only $60,000, and that's [f2] 80%. [ti3] So each part gets 80% of its own price. [l1] The license is [l1b] $40,000, [l2] the maintenance is $12,000, [l3] and the training is $8,000. [wh] Now each one [ti2] goes to a different place. [g1] The license is [g1b] [g1c] software, and it's amortized. [g2] The maintenance is [g2b] [g2c] prepaid, and becomes an expense over the year. [g3] And the training is [g3b] [g3c] an expense when it happens.
 
 ## If the company rents it (rent)
 
@@ -200,7 +200,7 @@ list plain
 - @x2 They are __@x2b=yellow* not an intangible asset__
 ```
 
-Now go back, and say that Black Bear rents. It can't take the software, so there's [ti1] no software on its books. [r1] The $20,000 a year is simply [r1b] hosting expense. [r2] But the $30,000 of setup is [r2b] an asset, just as it was before. [why] Why? It's [ti2] like rent that you paid ahead. [y1] The setup helps for [y1b] the whole contract, not only for this year. [y2] Without it, the yearly fee would [y2b] buy nothing useful. [j0] So [ti4] it's a prepaid. [j1] Debit [j1b] prepaid hosting implementation costs, [j2] and credit cash. [j3] It sits [j3b] on the same line as any hosting fees that were paid early. [q] Here's how the {WD-40|W D forty} Company says it, in [ti3] its own words. If the deal [qa] doesn't include a software license, it's [qb] a service contract. [x1] So its setup costs are in [x1b] other assets. [x2] They're [x2b] not an intangible asset, because it never got the software.
+Now say that Black Bear rents instead. It can't take the software, so there's [ti1] no software on its books. [r1] The $20,000 a year is simply [r1b] hosting expense. [r2] But the $30,000 of setup is [r2b] an asset, just as before. [why] Why? It's [ti2] like rent that you paid ahead. [y1] The setup helps for [y1b] the whole contract, not only for this year. [y2] Without it, the yearly fee would [y2b] buy nothing useful. [j0] So [ti4] it's a prepaid. [j1] Debit [j1b] prepaid hosting implementation costs, [j2] and credit cash. [j3] It sits [j3b] on the same line as any hosting fees that were paid early. [q] Here's how the {WD-40|W D forty} Company says it, in [ti3] its own words. If the deal [qa] doesn't include a software license, it's [qb] a service contract. [x1] So its setup costs are in [x1b] other assets. [x2] They're [x2b] not an intangible asset, because it never got the software.
 
 ## How long does the asset last? (term)
 
@@ -213,8 +213,9 @@ timeline 0..48 w=230
 - @y4 year gray 36..48 Year 4
 - @d1 8 September 1 ;; Ready to use
 - @d2 36 The contract ends
-- @d3 48 __@d3b* It will renew__ ;; Reasonably certain
+- @d3 48 Renewal ends
 - @d4 span green 8..48 __@d4b* 40 months__
+text @d3 The renewal is __@d3b* reasonably certain__, so it counts
 eq @m1 $30,000 ÷ 40 months | @m2 = ((@m2+0.1 **$750 a month**))
 --- @je
 # Four months of it __@ti2 belong to Year 1__
@@ -242,6 +243,7 @@ statement Black Bear Sports ;; Expenses for Year 1 | If it buys | If it rents
 - @i2 __@i2b Hosting service expense__ | - | 23,000
 - @i3 Training | 4,000 | 4,000
 - @i4 (total) Total | __@i4b $10,000__ | __@i4c* $27,000__
+small @i5 The $5,000 to compare vendors was an expense of the year before
 --- @bs
 # And on __@ti2 two balance sheets__
 columns h=440 $
@@ -249,7 +251,7 @@ columns h=440 $
 - @b2 gray Prepaid setup costs // (if it rents) | ((@b2b=black 27,000))
 ```
 
-Now put them side by side, at the end of Year 1. [i1] If Black Bear buys, it has $6,000 of [ti1] amortization. [i2] If it rents, it has $23,000 of hosting expense. That's [i2b] the $20,000 fee, plus $3,000 of setup. [i3] The training is $4,000 both times. [i4] So in Year 1, buying is [i4b] $10,000 of expense, and renting is [i4c] $27,000. [bs] And [ti2] on the balance sheet? [b1] If it buys, it shows $84,000 of software, [b1b] and that's $90,000, less $6,000. [b2] If it rents, it shows [b2b] $27,000 of setup costs, and no software at all.
+Now put them side by side, at the end of Year 1. [i1] If Black Bear buys, it has $6,000 of [ti1] amortization. [i2] If it rents, it has $23,000 of hosting expense. That's [i2b] the $20,000 fee, plus $3,000 of setup. [i3] The training is $4,000 both times, [i5] and the $5,000 was in the year before. [i4] So in Year 1, buying is [i4b] $10,000 of expense, and renting is [i4c] $27,000. [bs] And [ti2] on the balance sheet? [b1] If it buys, it shows $84,000 of software, [b1b] and that's $90,000, less $6,000. [b2] If it rents, it shows [b2b] $27,000 of setup costs, and no software at all.
 
 ## The same cash, on two different lines (cash)
 
@@ -276,7 +278,7 @@ table On the exam | Setup costs are an asset
 - @v2 From 2028 | @v2 Once the money is __@v2b committed__, // and it will __@v2c probably work__
 ```
 
-There's one more place where they differ: [ti1] the cash flow statement. [c1] If Black Bear buys, [c1b] $90,000 is investing, like buying a machine. [c3] The setup is in there, too, because it's [c3b] part of what the software cost. [c2] Only [c2b] the training is operating. [cr] [d1] If it rents, the fee is operating, because it pays for a service. [d2] And here's the trap. The [d2b] $30,000 of setup is an asset, so it looks like investing. But [ti3] it isn't. It follows the fee, [d3] [d4] so [d4b] everything is operating. [nw] One last thing. There's a new standard, and [ti2] in 2028, it takes the three stages out of the rule. [v1] The exam tests the stages [v1b] through 2027. [v2] After that, setup costs become an asset once management [v2b] commits the money, and the project will [v2c] probably be finished and work.
+There's one more place where they differ: [ti1] the cash flow statement. [c1] If Black Bear buys, [c1b] $90,000 is investing, like buying a machine. [c3] The setup is in there, too, because it's [c3b] part of what the software cost. [c2] Only [c2b] the training is operating. [cr] [d1] If it rents, the fee is operating, because it pays for a service. [d2] And here's the trap. The [d2b] $30,000 of setup is an asset, so it looks like investing. But [ti3] it isn't. It follows the fee, [d3] [d4] so [d4b] everything is operating. [nw] There's also a new standard, and [ti2] in 2028, it takes the three stages out of the rule. [v1] The exam tests the stages [v1b] through 2027. [v2] After that, setup costs become an asset once management [v2b] commits the money, and the project will [v2c] probably be finished and work.
 
 ## The whole thing on one screen (recap)
 

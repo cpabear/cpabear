@@ -51,7 +51,7 @@ list plain
 small SVB Financial Group's Form 8-K of March 8, 2023, and the FDIC, March 10, 2023
 ```
 
-When a company buys a bond, it gives the bond [ti1] a label. [h1] [h1b] Trading means that it plans to sell soon. [h2] [h2b] Available for sale, or AFS, means that it might sell. [h3] And the label decides [h3b] when a change in the bond's price reaches net income. [svb] At the end of 2022, Silicon Valley Bank had a lot of AFS securities. [s1] They'd cost [s1b] $28.6 billion, [s2] and now they were worth [s2b] $26.1 billion. [s3] So they'd [ti2] lost [s3b] $2.5 billion. [net] But look at [ti3] net income. [n1] That year, the bank still made [n1c] $1.6 billion. [n2] The loss went to [n2b] other comprehensive income, or OCI, [n4] because the bank [n4b] hadn't sold those securities. After tax, that was [n2c] $1.9 billion. [n3] Add the two, and [n3b] the total was [n3c] a loss of $0.3 billion. [sold] Then, on [m1] [m1b] March 8, 2023, the bank said that it had [ti4] sold nearly all of them, [m2] and lost about [m2b] $1.8 billion after tax. [m3] Once they're sold, the loss goes [m3b] in net income. [m4] Two days later, the bank [m4b] was closed. [title] In this video, we'll take one bond through [trading] both [afs] labels, and [sale] sell it. Then we'll see [credit] which losses can't [limits] wait, and what changes with [discount] a discount, or [moves] a new label.
+When a company buys a bond, it gives the bond [ti1] a label. [h1] [h1b] Trading means that it plans to sell soon. [h2] [h2b] Available for sale, or AFS, means that it might sell. [h3] And the label decides [h3b] when a change in the bond's price reaches net income. [svb] At the end of 2022, Silicon Valley Bank had a lot of AFS securities. [s1] They'd cost [s1b] $28.6 billion, [s2] and now they were worth [s2b] $26.1 billion. [s3] So they'd [ti2] lost [s3b] $2.5 billion. [net] But look at [ti3] net income. [n1] That year, the company still made [n1c] $1.6 billion. [n2] The loss went to [n2b] other comprehensive income, or OCI, [n4] because the bank [n4b] hadn't sold those securities. After tax, OCI was [n2c] a loss of $1.9 billion. [n3] Add the two, and [n3b] the total was [n3c] a loss of $0.3 billion. [sold] Then, on [m1] [m1b] March 8, 2023, the bank said that it had [ti4] sold nearly all of them, [m2] and lost about [m2b] $1.8 billion after tax. [m3] Once they're sold, the loss goes [m3b] in net income. [m4] Two days later, the bank [m4b] was closed. [title] In this video, we'll take one bond through [trading] both [afs] labels, and [sale] sell it. Then we'll see [credit] which losses can't [limits] wait, and what changes with [discount] a discount, or [moves] a new label.
 
 ## One bond, two plans (plan)
 
@@ -100,7 +100,7 @@ chart h=500 x=-0.6..2.6 y=80000..110000:10000 $ xt="0 Bought, 1 Year 1 ends, 2 S
 - dot dark 0,100000
 - (hl@g4) dot dark 1,90000 at=0.88,85500 ;; $90,000
 - (hl@g5) dot dark 2,104000 at=1.62,106500 ;; $104,000
-- @g1 span -0.06,99300 -0.06,90700 ;; $10,000 loss
+- (hl@g6) @g1 span -0.06,99300 -0.06,90700 ;; $10,000 loss
 - @g2! span 2.06,90700 2.06,103300 dx=26 anchor=start ;; $14,000 gain
 text @g3 From cost, it is only __@g3b=yellow* $4,000__
 --- @where
@@ -115,7 +115,7 @@ table Trading | Year 1 | Year 2
 text @w5 It is __@w5b usually a current asset__
 ```
 
-Start with trading. Panda bought this bond to profit from its price, so the price belongs [ti1] in net income. The bond dropped by $10,000. [j1] Debit [j1b] an unrealized loss, in net income. [j2] Credit [j2b] the investment, and it's down to $90,000. [j3] [j3b] Unrealized means that Panda hasn't sold the bond yet. [j4] For trading, that doesn't matter: [j4b] the loss counts now. [last] In Year 2, Panda sells for $104,000. Where do you start counting? From [ti2] the $90,000 on the books. [g1] Year 1 already has a loss of $10,000, [g2] so Year 2 has a gain of $14,000. [g3] If you count from cost, you get [g3b] $4,000, and you forget that loss. The exam often gives you all three prices, and the answer is the change between [g4] the last [g5] two. [where] So here's where it all [ti3] shows up. [w1] The balance sheet has [w1b] $90,000. [w2] Net income has [w2b] a $10,000 loss, and then [w3b] a $14,000 gain. [w4] Nothing goes in OCI. [w5] And a trading bond is [w5b] usually a current asset.
+Start with trading. Panda bought this bond to profit from its price, so a change in that price belongs [ti1] in net income. The bond dropped by $10,000. [j1] Debit [j1b] an unrealized loss, in net income. [j2] Credit [j2b] the investment, and it's down to $90,000. [j3] [j3b] Unrealized means that Panda hasn't sold the bond yet. [j4] For trading, that doesn't matter: [j4b] the loss counts now. [last] In Year 2, Panda sells for $104,000. Where do you start counting? From [ti2] the $90,000 on the books. [g1] Year 1 already has a loss of $10,000, [g2] so Year 2 has a gain of $14,000. [g3] If you count from cost, you get [g3b] $4,000, and you forget [g6] that loss. The exam often gives you all three prices. For Year 2, take the change between [g4] the last [g5] two. [where] So here's where it all [ti3] shows up. [w1] The balance sheet has [w1b] $90,000. [w2] Net income has [w2b] a $10,000 loss, and then [w3b] a $14,000 gain. [w4] Nothing goes in OCI. [w5] And a trading bond is [w5b] usually a current asset.
 
 ## Available for sale: the change waits (afs)
 
@@ -183,7 +183,7 @@ table | Year 1 | Year 2 | Total
 - @t4 (total) __@t4b=arrow Comprehensive income, either way__ | ($10,000) | $14,000 | $4,000
 ```
 
-In Year 2, [who] Panda [ti1] sells the bond to another investor. [a1] It gets [a1b] $104,000. [a2] For an AFS bond, the gain counts from [a2b] amortized cost, because the Year 1 loss was never in net income. Panda paid the face amount, so that's still [a2c] $100,000. [a3] The gain is [a3b] $4,000. [ent] Here's the entry. [e1] Debit [e1b] cash. [e2] Take [e2b] the bond off the books at $90,000. [e3] Credit [e3b] OCI for $10,000, because the old loss [ti2] has to come back out of the waiting room. [e4] And [e4b] the gain goes in net income. [e5] Taking that loss out is called [e5b] a reclassification adjustment. [side] Now put the two labels side by side. [t1] [t1b] Trading has a loss, and then a big gain. [t2] [t2b] AFS has nothing, and then $4,000. It's [ti3] the same total, in different years. [t3] What if Panda forgets the adjustment? Then [t3b] OCI keeps a $10,000 loss for good, on a bond that made money. So [t3d] it goes back out, [t4] and [t4b] comprehensive income is the same either way, in both years.
+In Year 2, [who] Panda [ti1] sells the bond to another investor. [a1] It gets [a1b] $104,000. [a2] For an AFS bond, the gain counts from [a2b] amortized cost, because the Year 1 loss was never in net income. For this bond, that's just what Panda paid, [a2c] $100,000. [a3] The gain is [a3b] $4,000. [ent] Here's the entry. [e1] Debit [e1b] cash. [e2] Take [e2b] the bond off the books at $90,000. [e3] Credit [e3b] OCI for $10,000, because the old loss [ti2] has to come back out of the waiting room. [e4] And [e4b] the gain goes in net income. [e5] Taking that loss out is called [e5b] a reclassification adjustment. [side] Now put the two labels side by side. [t1] [t1b] Trading has a loss, and then a big gain. [t2] [t2b] AFS has nothing, and then $4,000. It's [ti3] the same total, in different years. [t3] What if Panda forgets the adjustment? Then [t3b] OCI keeps a $10,000 loss for good, on a bond that made money. So [t3d] it goes back out, [t4] and [t4b] comprehensive income is the same either way, in both years.
 
 ## A credit loss cannot wait (credit)
 
@@ -231,13 +231,13 @@ stack max=12000 The credit loss that Panda Industries estimates
 - @c1 gray 12000 __@c1b $12,000__
 stack max=12000 The credit loss that it records
 - @c2 green 10000 $10,000 ;; __@c2b The whole drop in value__
-- @c3 (hatch) 2000 $2,000
+- @c3 (hatch) 2000 $2,000 ;; Not recorded
 text @c4 It could __@c4b* sell the bond today__, and lose only $10,000
 --- @plan
 # It splits the loss __@ti2 only if it can wait__
 fork
 - @q1 Will it hold on? ;; It does not __@q1b intend to sell__ the bond now | @q2 No > All of it in net income
-- @q3 Is it able to? ;; It is not __@q3b more likely than not__ to be forced to sell first | @q4 No > All of it in net income
+- @q3 Is it able to? ;; It is not __@q3b more likely than not__ to have to sell before the price recovers | @q4 No > All of it in net income
 - @q5 (end) Split it: net income and OCI
 --- @cmp
 # The same $10,000, __@ti3 two ways__
@@ -251,7 +251,7 @@ table The AFS bond | It can wait | It will sell
 - @m4 Amortized cost | $100,000 | ((@m4b $90,000))
 ```
 
-Two limits come up on the exam. First, the allowance [ti1] has a ceiling. [c1] Say Panda estimates a credit loss of [c1b] $12,000. But the bond has only dropped by $10,000. [c2] So it records [c2b] that much, [c3] and stops there. [c4] Why? Because it could always [c4b] sell the bond today, and lose $10,000 and no more. [plan] Second, OCI [ti2] only makes sense if Panda can wait. [q1] Does it [q1b] intend to sell the bond now? [q2] Then the whole drop goes in net income. [q3] Or is it [q3b] more likely than not that Panda will have to sell first? [q4] It's the same answer. [q5] It splits the loss only if it can wait. [cmp] So say that Panda needs a new saw, and it'll sell the bond to pay for it. Look at [ti3] the difference. [m1] All [m1b] $10,000 is in net income, even the part from interest rates. [m2] OCI gets [m2b] nothing. [m3] There's [m3b] no allowance, either. [m4] Amortized cost itself goes down, to [m4b] $90,000.
+Two limits come up on the exam. First, the allowance [ti1] has a ceiling. [c1] Say Panda estimates a credit loss of [c1b] $12,000. But the bond has only dropped by $10,000. [c2] So it records [c2b] that much, [c3] and stops there. [c4] Why? Because it could always [c4b] sell the bond today, and lose $10,000 and no more. [plan] Second, OCI [ti2] only makes sense if Panda can wait. [q1] Does it [q1b] intend to sell the bond now? [q2] Then the whole drop goes in net income. [q3] Or is it [q3b] more likely than not that Panda will have to sell before the price comes back? [q4] It's the same answer. [q5] It splits the loss only if it can wait. [cmp] So say that Panda needs a new saw, and it'll sell the bond to pay for it. Look at [ti3] the difference. [m1] All [m1b] $10,000 is in net income, even the part from interest rates. [m2] OCI gets [m2b] nothing. [m3] There's [m3b] no allowance, either. [m4] Amortized cost itself goes down, to [m4b] $90,000.
 
 ## A bond bought at a discount (discount)
 
@@ -261,16 +261,16 @@ Two limits come up on the exam. First, the allowance [ti1] has a ceiling. [c1] S
 image bond 1:1 w=400
 [right]
 table $100,000 face, 5% stated, 6% market | Year 1
-- @d1 __@d1b Price__ | $90,000
+- @d1 __@d1b What it paid__ | $90,000
 - @d2 Interest income, __@d2b 6% of $90,000__ | 5,400
 - @d3 Less: cash, __@d3b 5% of $100,000__ | (5,000)
 - @d4 (total) __@d4b=arrow Amortized cost, December 31__ | ((@d4c $90,400))
 --- @up
 # At year-end, it is __@ti2 worth $93,000__
-stack max=3000 Fair value is $3,000 above the price
+stack max=3000 Fair value is $3,000 above what it paid
 - @u1 gray 400 $400 ;; __@u1b Interest__
 - @u2 green 2600 $2,600 ;; __@u2b* The gain in OCI__
-text @u3 Compare fair value with __@u3b* amortized cost__, __@u3c=yellow not with the price__
+text @u3 Compare fair value with __@u3b* amortized cost__, __@u3c=yellow not what it paid__
 --- @nxt
 # In Year 2, OCI gets __@ti3 only the change__
 table December 31 | Year 1 | Year 2
@@ -280,7 +280,7 @@ table December 31 | Year 1 | Year 2
 - @x4 OCI for the year | $2,600 | ((@x4b ($600)))
 ```
 
-Now Panda buys a second AFS bond, and this one costs [ti1] less than its face amount: [d1] [d1b] $90,000. [d2] Interest income uses the market rate, [d2b] 6% of $90,000, or $5,400. [d3] The cash is [d3b] 5% of the face amount, $5,000. [d4] The other $400 is added to [d4b] amortized cost, so that's now [d4c] $90,400. [up] At year-end, the bond is [ti2] worth $93,000. So is the gain $3,000? No. [u1] [u1b] $400 of that is interest, and it's in income already. [u2] Only [u2b] $2,600 goes in OCI. [u3] So compare fair value with [u3b] amortized cost, [u3c] not with the price. [nxt] A year later, [x1] fair value is $92,824, [x2] and amortized cost has gone up again. [x3] The gap was [x3b] $2,600, and now it's [x3c] $2,000. [x4] So OCI gets [ti3] only the change, [x4b] a loss of $600.
+Now Panda buys a second AFS bond, and this one costs [ti1] less than its face amount: [d1] [d1b] $90,000. [d2] Interest income uses the market rate, [d2b] 6% of $90,000, or $5,400. [d3] The cash is [d3b] 5% of the face amount, $5,000. [d4] The other $400 is added to [d4b] amortized cost, so that's now [d4c] $90,400. [up] At year-end, the bond is [ti2] worth $93,000. So is the gain $3,000? No. [u1] [u1b] $400 of that is interest, and it's in income already. [u2] Only [u2b] $2,600 goes in OCI. [u3] So compare fair value with [u3b] amortized cost, [u3c] not with what Panda paid. [nxt] A year later, [x1] fair value is $92,824, [x2] and amortized cost has gone up again. [x3] The gap was [x3b] $2,600, and now it's [x3c] $2,000. [x4] So OCI gets [ti3] only the change, [x4b] a loss of $600.
 
 ## When the label changes (moves)
 
@@ -316,7 +316,7 @@ Last, a plan can change, and then so does the label. The bond moves [ti1] at fai
 recap
 - @r1 :zap: Trading | @r1b __@z1* Net income__, from the last value
 - @r2 :hourglass: Available for sale | @r2b __@z2* OCI__, until the sale
-- @r3 :hand-coins: Selling an AFS bond | @r3b Price less __@z3* amortized cost__
+- @r3 :hand-coins: Selling an AFS bond | @r3b Sale price less __@z3* amortized cost__
 - @r4 :triangle-alert: A credit loss | @r4b __@z4* Net income__, up to the drop
 - @r5 :door-open: About to sell | @r5b __@z5* All of it__ in net income
 - @r6 :shuffle: A new label | @r6b __@z6* Fair value__ on that day

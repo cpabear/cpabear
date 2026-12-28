@@ -110,7 +110,7 @@ timeline pad=0 0..10
 - @ad4 6 w=400 __@ad4b December 31__ ;; Half of the TV time // is __@ad5* prepaid__
 ```
 
-Now take [ti1] a list of customers. [cl1] If Bear buys one from another company, [cl1b] it's [cl1c] an asset. [cl2] If it builds its own, one phone call at a time, [cl2b] that's [cl2c] an expense. [mk] A brand works the same way. [ti2] Disney bought [mk1] Marvel and Pixar, [mk1b] so those names are [mk1c] on its balance sheet. [mk2] It created Mickey Mouse itself, [mk2b] so by the same rule, what that name is worth is [mk2c] not there. [al] And some costs may help for years, but they're [al0] always expenses: [al1] start-up costs, such as opening a new office, [al2] training, [al3] and advertising. [tax] The tax law lets a company spread part of its start-up costs. [tax2] Its books can't. [ad] With ads, the only question is [ti3] when. [ad1] Say that Bear [ad1b] films one for $30,000. That's an expense as it's made, [ad2] or the first time the ad runs. [ad3] Bear also pays $40,000 for time on {TV|T V}, half in December and half in January. That's an expense when it runs. [ad4] So on [ad4b] December 31, the January half is still an asset, called [ad5] prepaid advertising.
+Now take [ti1] a list of customers. [cl1] If Bear buys one, [cl1b] it's [cl1c] an asset. [cl2] If it builds its own, one phone call at a time, [cl2b] that's [cl2c] an expense. [mk] A brand works the same way. [ti2] Disney bought [mk1] Marvel and Pixar, [mk1b] so those names are [mk1c] on its balance sheet. [mk2] It created Mickey Mouse itself, [mk2b] so by the same rule, what that name is worth is [mk2c] not there. [al] And some costs may help for years, but they're [al0] always expenses: [al1] start-up costs, such as opening a new office, [al2] training, [al3] and advertising. [tax] The tax law lets a company spread part of its start-up costs. [tax2] Its books can't. [ad] With ads, the only question is [ti3] when. [ad1] Say that Bear [ad1b] films one for $30,000. Bear can expense that as it's made, [ad2] or the first time the ad runs. [ad3] Bear also pays $40,000 for time on {TV|T V}, half in December and half in January. That's an expense when it runs. [ad4] So on [ad4b] December 31, the January half is still an asset, called [ad5] prepaid advertising.
 
 ## How a patent comes off the books (life)
 
@@ -146,7 +146,7 @@ table Worth $40,000 after 8 years? | Each year
 text @mkt Or there is __@mkt2 a market__ for such patents
 ```
 
-So how does Bear's patent come off the books? [leg] The law protects it for [leg2] 16 more years. [use] But Bear thinks that in [use2] 8 years, the design will be out of date. Use [ti1] the shorter life, because after that, the patent won't bring in any money. [e1] $160,000 over 8 years [e2] is $20,000 a year. [ent] [j1] Debit [j1b] amortization expense, because [ti2] a part of the patent is used up, [j2] and credit [j2b] accumulated amortization. [bs] So [ti4] after one year, [b1] the $160,000 is still there, less $20,000, [b2] and the patent is at $140,000. [cr] Some companies credit [cr2] the patent itself instead. [res] Why spread the whole cost? Because the residual value is [ti3] usually zero. [g1] Say that Bear [g2] thinks it can sell the patent for $40,000 after 8 years. Its own guess doesn't count, [g3] so it's still [g3b] $20,000 a year. [c1] But if another company has [c2] signed a contract to buy it for $40,000, [c3] Bear spreads only $120,000. That's [c3b] $15,000 a year. [mkt] A price from [mkt2] a market counts, too, if the market should still be there by then.
+How does Bear's patent come off the books? [leg] The law protects it for [leg2] 16 more years. [use] But Bear thinks that in [use2] 8 years, the design will be out of date. Use [ti1] the shorter life, because after that, the patent won't bring in any money. [e1] $160,000 over 8 years [e2] is $20,000 a year. [ent] [j1] Debit [j1b] amortization expense, because [ti2] a part of the patent is used up, [j2] and credit [j2b] accumulated amortization. [bs] So [ti4] after one year, [b1] the $160,000 is still there, less $20,000, [b2] and the patent is at $140,000. [cr] Some companies credit [cr2] the patent itself instead. [res] Why spread the whole cost? Because the residual value is [ti3] usually zero. [g1] Say that Bear [g2] thinks it can sell the patent for $40,000 after 8 years. Its own guess doesn't count, [g3] so it's still [g3b] $20,000 a year. [c1] But if another company has [c2] signed a contract to buy it for $40,000, [c3] Bear spreads only $120,000. That's [c3b] $15,000 a year. [mkt] A price from [mkt2] a market counts, too, if the market should still be there by then.
 
 ## Intangibles with no end (forever)
 
@@ -178,14 +178,14 @@ list plain
 --- @gw
 # Goodwill is __@ti4 not amortized__, either
 stack max=500000 Bear Co. buys a whole business for __@g1 $500,000__
-- @g2 gray 400000 __@g2b $400,000__ ;; What it can identify, at fair value
+- @g2 gray 400000 __@g2b $400,000__ ;; Identifiable net assets, at fair value
 - @g3 green 100000 __@g3b $100,000__ ;; Goodwill
 list plain
 - @g4 Tested __@g4b* at least once a year__
 - @g5 A private company may amortize it, // over __@g6* 10 years or less__
 ```
 
-Bear also bought a trademark, [own] the paw on its umbrellas, for [own1] $80,000. [ren] It can be renewed [ren2] again and again, so it lasts [ti1] for as long as Bear uses it. [ind] That's called [ind2] an indefinite life. [line] [pat] The patent goes down every year. [flat] The trademark stays flat, because with no end, there's [ti2] nothing to spread it over. [same] After four years, both of them are at [same2] $80,000. [chk] But that doesn't mean there's [ti3] no work. [c1] Bear tests the trademark [c1b] at least once a year. [c2] It also asks if the life [c2b] still has no end. [c3] If Bear now plans to stop using the paw in five years, it tests it, and [c4] then amortizes it over those five years. [gw] Goodwill [ti4] isn't amortized, either. It only comes from buying [g1] a whole business. [g2] First, record everything that you can [g2b] identify, at fair value. [g3] The rest of the price is [g3b] goodwill. [g4] It's tested [g4b] at least once a year, too. [g5] But a private company may choose to amortize it, over [g6] 10 years or less.
+Bear also bought a trademark, [own] the paw on its umbrellas, for [own1] $80,000. [ren] It can be renewed [ren2] again and again, so it lasts [ti1] as long as Bear uses it. [ind] That's called [ind2] an indefinite life. [line] [pat] The patent goes down every year. [flat] The trademark stays flat, because with no end, there's [ti2] nothing to spread it over. [same] After four years, both are at [same2] $80,000. [chk] But that doesn't mean there's [ti3] no work. [c1] Bear tests the trademark [c1b] at least once a year. [c2] It also asks if the life [c2b] still has no end. [c3] If Bear now plans to stop using the paw in five years, it tests it, and [c4] then amortizes it over those five years. [gw] Goodwill [ti4] isn't amortized, either. It only comes from buying [g1] a whole business. [g2] First, record the assets and debts that you can [g2b] identify, at fair value. [g3] The rest of the price is [g3b] goodwill. [g4] It's tested [g4b] at least once a year, too. [g5] But a private company may choose to amortize it, over [g6] 10 years or less.
 
 ## When both lose value (test)
 
@@ -218,7 +218,7 @@ buckets
 text @still The trademark is __@still2=yellow* still not amortized__
 ```
 
-At the end of Year 4, another company brings out [ti1] a better umbrella, and both of Bear's assets lose value. [bk] Both are on the books at [bk1] $80,000, [fv] and both are worth only [fv1] $70,000. [s1] The patent has an end, so it gets the same two-step test as a machine. Step one asks if [ti2] the cash that it'll bring in [s1b] covers the $80,000. [p1] Bear expects cash for four more years, [p2] and it adds up to [p2b] $90,000, with no discounting. That's enough. [t1] But the trademark's cash never stops, [t2] so sooner or later, it nearly always gets past the line, and step one can't tell you anything. [out] So [ti3] the same drop gets two answers. [r1] For the patent, [r1b] the cash covers it, [r1c] so there's [r1d] no loss, even though it's worth less. [r2] For the trademark, [r2b] you [r2c] skip step one, and go straight to fair value. [r2d] The loss is [r2e] $10,000. [still] And after that, it's [still2] still not amortized. A loss doesn't give it an end.
+At the end of Year 4, another company brings out [ti1] a better umbrella, and both of Bear's assets lose value. [bk] Both are on the books at [bk1] $80,000, [fv] and both are worth only [fv1] $70,000. [s1] The patent has an end, so it gets the same two-step test as a machine. Step one asks if [ti2] the cash that it'll bring in [s1b] covers the $80,000. [p1] Bear expects cash for four more years, [p2] and it adds up to [p2b] $90,000, with no discounting. That's enough. [t1] But the trademark's cash never stops, [t2] so sooner or later, it nearly always gets past the line, and step one can't tell you anything. [out] So [ti3] the same drop gets two answers. [r1] For the patent, [r1b] the cash covers it, [r1c] so there's [r1d] no loss, even though it's worth less. [r2] For the trademark, [r2b] you [r2c] skip step one, and go straight to fair value. [r2d] The loss is [r2e] $10,000. [still] And it's [still2] still not amortized. A loss doesn't give it an end.
 
 ## When the patent fails the test (fail)
 
@@ -262,7 +262,7 @@ list plain
 # The asset is __@ti2 what the payments are worth today__
 stack max=50000 The $50,000 fee, at 8%
 - @p1 dark 10000 $10,000 ;; Paid today
-- @p2 green 33121 __@p2b $33,121__ ;; The next four payments, today
+- @p2 green 33121 __@p2b $33,121__ ;; What the next four are worth today
 - @p3 (hatch) 6879 __@p3b $6,879__ ;; Interest
 eq @s1 $10,000 + $33,121 | @s2 = ((@s2+0.1 **$43,121**))
 list plain
@@ -270,7 +270,7 @@ list plain
 - @a2 $6,879: interest expense __@a2b* over 4 years__
 ```
 
-Some intangibles are [ti1] paid for over several years. [fr] Koala Inc. buys a franchise, the right to use a cafe chain's name, [fr2] for 20 years. [fee1] It pays $10,000 [fee1b] today, [fee2] and $10,000 at the end of [fee2b] each of the next four years. [fee3] That's [fee3b] $50,000. [pv] But the asset isn't $50,000. It's [ti2] what those payments are worth today. [p1] The first one is worth $10,000. [p2] At 8%, the other four are worth [p2b] $33,121. [s1] Together, [s2] that's $43,121, [a1] and Koala amortizes it [a1b] over the 20 years. [p3] The other [p3b] $6,879 is interest, [a2] an expense [a2b] over the four years of payments.
+Some intangibles are [ti1] paid for over several years. [fr] Koala Inc. buys a cafe franchise [fr2] for 20 years. [fee1] It pays $10,000 [fee1b] today, [fee2] and $10,000 at the end of [fee2b] each of the next four years. [fee3] That's [fee3b] $50,000. [pv] But the asset isn't $50,000. It's [ti2] what those payments are worth today. [p1] The first one is worth $10,000. [p2] At 8%, the other four are worth [p2b] $33,121. [s1] Together, [s2] that's $43,121, [a1] and Koala amortizes it [a1b] over the 20 years. [p3] The other [p3b] $6,879 is interest, [a2] an expense [a2b] over the four years of payments.
 
 ## Crypto assets (crypto)
 
@@ -286,13 +286,17 @@ list plain
 - @ru2 Changes go to __@ru3* net income__
 --- @str
 # Strategy's bitcoin, __@ti2 one day apart__
-columns h=300 $
-- @s1 gray December 31, 2024 | ((@s1b=black 23.9))
-- @s2 green January 1, 2025 | ((@s2b 41.8))
-list tight
-- @s4 The jump to fair value went __@s4b to equity__
-- @s3 In 2025, a loss of __@s3b* $5.4 billion__ went through net income
-small In billions, rounded, from Strategy's Form 10-K for 2025
+stack max=41.8 December 31, 2024: at cost, less impairment
+- @s1 gray 23.9 __@s1b $23.9 billion__
+stack max=41.8 January 1, 2025: at fair value
+- @s2 green 41.8 __@s2b $41.8 billion__
+small Rounded, from Strategy's Form 10-K for 2025
+--- @s4
+# Two changes in value, and two places to go
+table | Amount | Where it went
+- @s4 The jump on January 1, 2025 | $17.9 billion | __@s4b Equity__
+- @s3 The loss in 2025 | ((@s3b $5.4 billion)) | __@s3c* Net income__
+small Rounded, from Strategy's Form 10-K for 2025
 --- @own
 # A gain, __@ti3 before anything is sold__
 eq @o1 5 bitcoin × ($35,000 - $30,000) | @o1b = ((@o1b+0.1 **$25,000**))
@@ -304,14 +308,14 @@ journal December 31
 [left 38]
 image digital-art 1:1 w=440
 [right]
-big @n0 A digital picture, called an NFT
+big @n0 An NFT, or non-fungible token
 list plain
 - @n1 One of the six: any unit can be // __@n1b swapped for any other__
 - @n2 There is __@n2b=yellow only one of this__
 - @n3 So it stays at __@n3b* cost, less impairment__
 ```
 
-One kind of intangible has [ti1] rules of its own. [b1] A crypto asset, such as bitcoin, [b2] isn't cash, and there's [b2b] nothing to touch. So it's [b3] an intangible asset. [ru] But if it passes six conditions, it's reported at [ru1] fair value, [ru2] and the changes go to [ru3] net income. [str] A company called Strategy shows how much that matters. [s1] On December 31, 2024, its bitcoin was on the books at [s1b] $23.9 billion, under the old rule: cost, less impairment. [s2] [ti2] The next day, at fair value, the same bitcoin was at [s2b] $41.8 billion. [s4] That jump went [s4b] to equity. [s3] But in 2025, when the price fell, a loss of [s3b] $5.4 billion went through net income. [own] [o1] Now say that Bear buys 5 bitcoin at $30,000 each, and at year-end, one is worth $35,000. [o1b] That's a gain of $25,000. [o2] Debit [o2b] crypto assets, [o3] and credit [o3b] an unrealized gain, [ti3] before anything is sold. [nft] But [ti4] not every digital asset passes. [n1] One of the six conditions is that any unit can be [n1b] swapped for any other. [n0] A digital picture called an {NFT|N F T} [n2] is [n2b] the only one of its kind. [n3] So it stays at [n3b] cost, less impairment.
+One kind of intangible has [ti1] rules of its own. [b1] A crypto asset, such as bitcoin, [b2] isn't cash, and there's [b2b] nothing to touch. So it's [b3] an intangible asset. [ru] But if it passes six conditions, it's reported at [ru1] fair value, [ru2] and the changes go to [ru3] net income. [str] Look at Strategy, a company that holds a lot of bitcoin. [s1] On December 31, 2024, its bitcoin was on the books at [s1b] $23.9 billion, under the old rule: cost, less impairment. [s2] [ti2] The next day, at fair value, the same bitcoin was at [s2b] $41.8 billion. [s4] That jump went [s4b] to equity. [s3] But in 2025, when the price fell, a loss of [s3b] $5.4 billion went through [s3c] net income. [own] [o1] Now say that Bear buys 5 bitcoin at $30,000 each, and at year-end, one is worth $35,000. [o1b] That's a gain of $25,000. [o2] Debit [o2b] crypto assets, [o3] and credit [o3b] an unrealized gain, [ti3] before anything is sold. [nft] But [ti4] not every digital asset passes. [n0] Take an {NFT|N F T}, or non-fungible token, such as a digital picture. [n1] One of the six conditions is that any unit can be [n1b] swapped for any other, [n2] and there's [n2b] only one of this. [n3] So it stays at [n3b] cost, less impairment.
 
 ## The whole thing on one screen (recap)
 

@@ -28,8 +28,7 @@ image plane 1:1 w=480
 big @u1 The other side is an entity that // __@u1+1.2 its own CEO controls__
 list plain
 - @u2 Lease payments: __@u2+0.5* $1.6 million__ // in fiscal 2026
-- @u3 No line on the statements // __@u3+0.6=yellow tells you that__
-- @u4 A note __@u4+0.3 does__
+- @u3 How do its readers know? // __@u4+0.3 A note says so__
 small Under Armour's Form 10-K for fiscal 2026, Note 18
 --- @ev
 # Check __@ti3 three things__ in every sentence
@@ -39,7 +38,7 @@ cards h=230
 - @v3 ![receipts] __@v3+0.3 It has support__ ;; Somebody can prove it
 ```
 
-[ti1] What are the notes to the financial statements for? [n1] They come after the statements, and explain them. [n2] They say how the numbers were made, [n3] and they tell you what the numbers don't show. [ua] Take [ti2] Under Armour. [u1] It leases an aircraft from an entity that its own CEO controls. [u2] In fiscal 2026, the lease payments were $1.6 million. [u3] No line on the statements tells you that. [u4] A note does. People depend on these notes. [ev] So you check [ti3] three things in every sentence. [v1] It has to belong in that note. [v2] Every word has to be right. [v3] And somebody has to be able to prove it. [title] In this video, we'll review two draft notes, one passage at a time. We'll see [view] what's on the screen, and check [estimates equivalents inventory] three accounting policies. Then we'll look at [keep] two passages to leave alone, [purchases cuts control] and at the deals with related parties. At the end, [missing] we'll look for what the draft left out.
+[ti1] What are the notes to the financial statements for? [n1] They come after the statements, and explain them. [n2] They say how the numbers were made, [n3] and they tell you what the numbers don't show. [ua] Take [ti2] Under Armour. [u1] It leases an aircraft from an entity that its own CEO controls. [u2] In fiscal 2026, the lease payments were $1.6 million. [u3] How do its readers know? [u4] A note says so. [ev] People depend on these notes, so you check [ti3] three things in every sentence. [v1] It has to belong in that note. [v2] Every word has to be right. [v3] And somebody has to be able to prove it. [title] In this video, we'll review two draft notes, one passage at a time. We'll see [view] what's on the screen, and check [estimates equivalents inventory] three accounting policies. Then we'll look at [keep] two passages to leave alone, [purchases cuts control] and at the deals with related parties. At the end, [missing] we'll look for what the draft left out.
 
 ## What is on the screen (view)
 
@@ -94,6 +93,7 @@ cards h=230
 - @c1 ![waiting-bill] Bad debts ;; Who __@c1+0.6 won't pay__?
 - @c2 ![factory-machine] Useful lives ;; How long will it __@c2+0.8 last__?
 - @c3 ![warranty-fix] Warranties ;; How many will __@c3+0.6 come back__?
+text @c4 Nobody knows, so a company has to __@c4+0.4 estimate__
 --- @dr
 # The draft makes __@ti2=yellow a promise__
 [left 50]
@@ -113,10 +113,10 @@ timeline pad=0 0..48
 - @t1 span gray 0..24 The old estimate
 - @t2 span green 24..48 __@t2+0.4 The new one__
 text @t3 The earlier years __@t3+0.5* stay as they are__
-text @t4 A prior period adjustment is for __@t4+1.2=yellow an error__
+text @t4 A prior period adjustment is for __@t5=yellow an error__
 ```
 
-The first passage is about [ti1] estimates. [c1] Nobody knows yet which customers won't pay, [c2] how long a machine will last, [c3] or how many products will come back for repair. So a company has to estimate. [dr] The draft says that actual results [d1] "will not differ materially" from the estimates. [ti2] That's a promise, and nobody can support it. [d3] The answer is that actual results could differ from those estimates. [d4] Every set of GAAP statements has to say that. [tl] So what happens when an estimate [ti3] was wrong? [t1] Say that a company used one estimate for two years, [t2] and in Year 3, it knows more. It uses the new estimate this year, and after that. [t3] It doesn't go back and change the earlier years. [t4] One of the choices calls this a prior period adjustment, but that's for an error, and not for a new estimate.
+The first passage is about [ti1] estimates. [c1] Nobody knows yet which customers won't pay, [c2] how long a machine will last, [c3] or how many products will come back for repair. [c4] So a company has to estimate. [dr] The draft says that actual results [d1] "will not differ materially" from the estimates. [ti2] That's a promise, and nobody can support it. [d3] The answer is that actual results could differ from those estimates. [d4] Every set of GAAP statements has to say that. [tl] So what happens when an estimate [ti3] was wrong? [t1] Say that a company used one estimate for two years, [t2] and in Year 3, it knows more. It uses the new estimate this year, and after that. [t3] It doesn't go back and change the earlier years. [t4] One of the choices calls this a prior period adjustment, but that's for [t5] an error, and not for a new estimate.
 
 ## Three months, from the day you buy (equivalents)
 
@@ -139,7 +139,7 @@ timeline pad=0 0..12
 - @n2 9 __@n2+0.3 February 1__ ;; Paid back
 - @n1+0.5 span green 4..9 __@n4 Five months__
 - @n3 8 ^ __@n3+0.4 December 31__ ;; One month left
-text @n5 "Remaining" maturity is one of the choices: __@n5+0.8=yellow wrong day__
+text @n5 "__@n5+0.6=yellow Remaining__" maturity is one of the choices: __@n6=yellow wrong day__
 --- @ow
 # What counts is the time __@ti3* left when you buy__
 buckets h=210
@@ -149,12 +149,13 @@ buckets h=210
   - @w4 A cash equivalent, // even if it began as // a one-year note
 ```
 
-The next passage is about cash equivalents. [b1] These are investments so safe, and so close to being paid, that they're [ti1] almost cash. [b2] The draft allows one year or less. [b3] The manual says three months or less, and that's the usual limit under GAAP. [b4] You count from the day the company buys it. [n] Let's see why that matters. [n1] A company buys a note on September 1, [n2] and it gets paid on February 1. [n4] That's five months. [n3] On December 31, only one month is left. Is it a cash equivalent now? No. [ti2] It never becomes one. [n5] One of the choices goes by the time remaining on the balance sheet date, and that's the wrong day. [ow] What counts is [ti3] the time left when you buy. [w1] With five months left, [w2] it's an investment, even in its last month. [w3] With two months left, [w4] it's a cash equivalent, even if it began as a one-year note.
+The next passage is about cash equivalents. [b1] These are investments so safe, and so close to being paid, that they're [ti1] almost cash. [b2] The draft allows one year or less. [b3] The manual says three months or less, and that's the usual limit under GAAP. [b4] You count from the day the company buys it. [n] Let's see why that matters. [n1] A company buys a note on September 1, [n2] and it gets paid on February 1. [n4] That's five months. [n3] On December 31, only one month is left. Is it a cash equivalent now? No. [ti2] It never becomes one. [n5] One of the choices goes by the time remaining on the balance sheet date, and that's [n6] the wrong day. [ow] What counts is [ti3] the time left when you buy. [w1] With five months left, [w2] it's an investment, even in its last month. [w3] With two months left, [w4] it's a cash equivalent, even if it began as a one-year note.
 
 ## The right rule, in the right note (inventory)
 
 ```screen
 # Which rule goes with __@ti1 FIFO__?
+big @i0 The draft: the lower of cost and __@i0+0.7=yellow market__
 buckets h=200
 - @i1 ![packages] LIFO, or the retail method
   - @i1b The lower of cost // and __@i1b+0.5 market__
@@ -173,7 +174,7 @@ columns h=330 $
 - @r4 gray Cost | 900
 - @r5 green Reported | 850
 --- @am
-# The amounts are right, and they __@ti3=yellow don't belong__
+# The amounts __@am2 are right__, and they __@ti3=yellow don't belong__
 buckets h=190
 - @p1 ![signpost] Note 1 says __@p1+0.4 how__
   - @p1b The methods
@@ -192,12 +193,12 @@ list plain
 - @p6 The amounts are __@p6+0.5 still in Note 4__
 ```
 
-Inventory has two passages. The first says that it's measured at the lower of cost and market. [i1] That rule is for LIFO, last-in, first-out, [i1b] or for the retail method. [i2] This company uses [ti1] FIFO, first-in, first-out, [i2b] so the answer is the lower of cost and net realizable value. [nrv] What's [ti2] net realizable value? Say that a pallet of soup cost $900. [r1] It will sell for $1,000, [r2] and it takes $150 to finish it and sell it. [r3] That leaves $850. [r4] It's less than the cost, [r5] so the company reports $850. [am] The second passage gives the amounts of raw materials and finished goods. They're right, but they [ti3] don't belong here. [p1] Note 1 says how the company does its accounting. [p1b] It's for methods and rules. [p3] Note 4 says how much, and it has these amounts already. [p4] So you delete a true sentence. [p5] Being true isn't enough when it's in the wrong place, [p6] and readers can still find the amounts in Note 4.
+Inventory has two passages. The first says that it's measured at [i0] the lower of cost and market. [i1] That rule is for LIFO, last-in, first-out, [i1b] or for the retail method. [i2] This company uses [ti1] FIFO, first-in, first-out, [i2b] so the answer is the lower of cost and net realizable value. [nrv] What's [ti2] net realizable value? Say that a pallet of soup cost $900. [r1] It will sell for $1,000, [r2] and it takes $150 to finish it and sell it. [r3] That leaves $850. [r4] It's less than the cost, [r5] so the company reports $850. [am] The second passage gives the amounts of raw materials and finished goods. They're [am2] right, but they [ti3] don't belong here. [p1] Note 1 says how the company does its accounting. [p1b] It's for methods and rules. [p3] Note 4 says how much, and it has these amounts already. [p4] So you delete a true sentence. [p5] Being true isn't enough when it's in the wrong place, [p6] and readers can still find the amounts in Note 4.
 
 ## Two passages to leave alone (keep)
 
 ```screen
-# These two __@ti1 match the manual__
+# __@k9* Keep both:__ they __@ti1 match the manual__
 buckets h=210
 - @k1 ![factory] Property and equipment
   - @k2 At __@k2+0.2 cost__, not fair value
@@ -206,7 +207,7 @@ buckets h=210
 - @k5 ![delivery-truck] Revenue
   - @k6 When __@k6+0.3 control__ passes
   - @k7 That is __@k7+0.3 on delivery__
-  - @k8 Not when it's shipped, or paid
+  - @k8 Not the order, the shipment, // or __@k8+1.7=yellow the payment__
 --- @sc
 # That is __@ti2 all of Note 1__
 stack max=6 Six passages
@@ -216,7 +217,7 @@ stack max=6 Six passages
 text @s4 [Original text] is __@s4+0.8* an answer, too__
 ```
 
-The next two passages [ti1] match the manual, word for word. [k1] Property and equipment [k2] is at cost, [k3] depreciated by the straight-line method over 5 to 30 years, [k4] and land isn't depreciated. [k5] Revenue is recognized [k6] when control passes to the customer, [k7] and that's on delivery. [k8] The other choices change that to the day it's shipped, or the day it's paid. So keep both. [sc] That's [ti2] all of Note 1. [s1] You replaced three passages, [s2] deleted one, [s3] and kept two. [s4] So don't change something only because you were asked to check it.
+The next two passages [ti1] match the manual. [k1] Property and equipment [k2] is at cost, [k3] depreciated by the straight-line method over 5 to 30 years, [k4] and land isn't depreciated. [k5] Revenue is recognized [k6] when control passes to the customer, [k7] and that's on delivery. [k8] The other choices go by the order, the shipment, or the payment. [k9] So keep both. [sc] That's [ti2] all of Note 1. [s1] You replaced three passages, [s2] deleted one, [s3] and kept two. [s4] So don't change something only because you were asked to check it.
 
 ## Bought from the CEO's other company (purchases)
 
@@ -240,6 +241,8 @@ list numbers
 - @x2 __@x2+0.2 What__ was bought or sold
 - @x3 __@x3+0.2* How much__, this year
 - @x4 What is __@x4+0.4* still owed__ at year-end
+[full]
+text @x5 Not here: __@x6=yellow normal pay__, like the CEO's salary
 --- @ta
 # What was bought, and __@ti3 what was paid__?
 tacct Owed to Cedar Hollow Packaging
@@ -258,7 +261,7 @@ big @y6 Purchases were __@y6+0.8* $1,860,000__
 big @y7 The company owed __@y7+0.4* $148,000__
 ```
 
-Note 9 is about [ti1] related parties. [m1] This is Martin Ostrander, [m2] Ashgrove's CEO. [m3] He owns 70% of Ashgrove. [m4] He also owns all of Cedar Hollow Packaging, which sells Ashgrove its jars and cartons, [m5] and 85% of Brookfield Kitchens. [ne] What does the note about Cedar Hollow [ti2] have to say? [x1] It says who the other side is, and what the connection is. [x2] It says what was bought, [x3] how much it was this year, [x4] and what's still owed. His salary as the CEO doesn't go here. Normal pay is left out. [ta] Now look at the amounts. [y1] Ashgrove bought $1,860,000 of jars and cartons this year, [y2] and it [ti3] paid $1,712,000. [y3] So it still owes $148,000. [y4] The draft gives the payments, [y5] and says that nothing is due. [y6] The answer gives the purchases, [y7] and the amount that's still owed.
+Note 9 is about [ti1] related parties. [m1] This is Martin Ostrander, [m2] Ashgrove's CEO. [m3] He owns 70% of Ashgrove. [m4] He also owns all of Cedar Hollow Packaging, which sells Ashgrove its jars and cartons, [m5] and 85% of Brookfield Kitchens. [ne] What does the note about Cedar Hollow [ti2] have to say? [x1] It says who the other side is, and what the connection is. [x2] It says what was bought, [x3] how much it was this year, [x4] and what's still owed. [x5] Martin's salary as the CEO doesn't go here, because [x6] normal pay is left out. [ta] Now look at the amounts. [y1] Ashgrove bought $1,860,000 of jars and cartons this year, [y2] and it [ti3] paid $1,712,000. [y3] So it still owes $148,000. [y4] The draft gives the payments, [y5] and says that nothing is due. [y6] The answer gives the purchases, [y7] and the amount that's still owed.
 
 ## Two sentences to delete (cuts)
 
@@ -287,7 +290,7 @@ image delivery-truck 1:1 w=480
 big @g1 The company owns // __@g1+3.4 all of Ashgrove Logistics__
 table Deliveries | Amount
 - @g2 Ashgrove Logistics' revenue | $2,100,000
-- @g3 Ashgrove's expense | (2,100,000)
+- @g3 The company's expense | (2,100,000)
 - (total) @g4 Consolidated | ((@g4+0.4 $0))
 --- @g5
 # Which statements __@ti4 is this note for__?
@@ -310,7 +313,7 @@ image rival-soups 1:1 w=520
 big @o1 The CEO owns 85% of it
 list plain
 - @o2 It sells to __@o2+0.6 the same chains__
-- @o3 __@o3+0.3=yellow No transactions__ with Ashgrove
+- @o3 __@o3+0.3=yellow No transactions__ with the company
 - @o4 So the draft says: // __@o4+0.7=yellow not a related party__
 --- @or
 # One person can decide __@ti2 who gets the order__
@@ -318,7 +321,7 @@ tree
 - @f1 A grocery chain wants soup
   - @f2 Ashgrove Specialty Foods ;; He owns 70%
   - @f3 Brookfield Kitchens ;; He owns 85%
-text @f4 That can change Ashgrove's results // __@f4+1* without any transaction__
+text @f4 That can change the company's results // __@f4+1* without any transaction__
 --- @an
 # So the note __@ti3 has to say it__
 [left 50]
@@ -345,7 +348,7 @@ table In the email | Where it goes
 - @j2 Brookfield Kitchens | Note 9: __@j2+0.6 the control__
 - @j3 Ashgrove Logistics | Eliminated
 - @j4 Inventory amounts | Note 4
-- @j5 Harlan Farms: 45% of the tomatoes | __@j5+0.9=yellow Nowhere yet__
+- @j5 Harlan Farms: __@j6 45%__ of the tomatoes | __@j5+0.9=yellow Nowhere yet__
 --- @hf
 # Is __@ti2 Harlan Farms__ a related party?
 [left 38]
@@ -364,7 +367,7 @@ fork
 text @o9 If it's easy to replace, the first answer is __@o9+2=yellow no__
 ```
 
-That's all ten passages. But an error can also be something that isn't there. So read [ti1] the email again, and ask where each fact went. [j1] Cedar Hollow is in Note 9, [j2] and now Brookfield is, too. [j3] The deliveries are eliminated, [j4] and the inventory is in Note 4. [j5] That leaves Harlan Farms, a farm that grows 45% of the company's tomatoes. [hf] Is it [ti2] a related party? [l1] No. Buying a lot from somebody doesn't make them one. [l2] But it may be a concentration. [l3] That means too much depends on one source. [co] When do you have to disclose [ti3] a concentration? [o5] Ask if losing it would cause a severe impact, [o7] and if that's reasonably possible within a year. [o8] If both are yes, it goes in a note. The email doesn't say, so you'd ask the controller. [o9] If other farms could easily replace this one, [o6] there's nothing to disclose.
+An error can also be something that isn't there. So read [ti1] the email again, and ask where each fact went. [j1] Cedar Hollow is in Note 9, [j2] and now Brookfield is, too. [j3] The deliveries are eliminated, [j4] and the inventory is in Note 4. [j5] That leaves Harlan Farms, a farm that grows [j6] 45% of the company's tomatoes. [hf] Is it [ti2] a related party? [l1] No. Buying a lot from somebody doesn't make them one. [l2] But it may be a concentration. [l3] That means too much depends on one source. [co] When do you have to disclose [ti3] a concentration? [o5] Ask if losing it would cause a severe impact, [o7] and if that's reasonably possible within a year. [o8] If both are yes, it goes in a note. The email doesn't say, so you'd ask the controller. [o9] If other farms could easily replace this one, [o6] there's nothing to disclose.
 
 ## Six habits for a note (recap)
 

@@ -1,27 +1,7 @@
 {
-  "captain-bond": {
-    "shape": "square",
-    "bears": ["brown"],
-    "heads": [[0.4, 0.04]],
-    "shows": "A brown bear in a green striped shirt and a plain gray captain's cap stands on a small wooden dock and holds up one large white bond certificate with a green border, plain gray lines, and a round green seal. Behind it at the right, a small white and green ferry boat with one open car deck lies on a piece of blue water. Nothing is above or behind the bear's head. No words and no numbers."
-  },
-  "ignore-price": {
-    "shape": "square",
-    "bears": ["brown"],
-    "shows": "A brown bear in a green striped shirt and a plain gray captain's cap sits back in a green striped deck chair and calmly drinks from a white cup, with its back turned to a dark gray screen on a stand that shows one plain gray line that goes sharply down. A closed charcoal steel safe stands beside the chair. No words and no numbers."
-  },
-  "broken-engine": {
-    "shape": "square",
-    "bears": ["brown"],
-    "shows": "A brown bear in a green striped shirt and a plain gray captain's cap stands on a small wooden dock and scratches its head, and looks down at a big gray boat engine on a wooden pallet. The engine has a green cover, one long dark crack, and a small puddle of black oil under it. No words, no smoke, and no boat."
-  },
-  "new-ferry": {
-    "shape": "wide",
-    "shows": "On calm blue water beside a wooden dock lies a big new white and green ferry with two car decks, four small gray and white cars on it, a round green chimney, and a large green ribbon with a bow around its front. Next to it, a much smaller old ferry in faded gray and white looks tiny. No bears, no words, and no numbers."
-  },
-  "bond-wanted": {
-    "shape": "square",
-    "bears": ["polar", "panda"],
-    "shows": "One large white bond certificate with a green border, plain gray lines, and a round green seal stands upright in a small wooden stand on a low table in the middle. On the left, a polar bear in a charcoal suit jacket, and on the right, a giant panda in a gray sweater, both lean toward it, and each holds up a bundle of plain green banknotes, eager to buy it. No words and no numbers."
-  }
+  "captain-bond": {"shape": "square", "bears": ["brown"], "heads": [[0.4, 0.02]], "shows": "A brown bear in a green striped shirt and a plain gray captain's cap stands on a small wooden dock and holds up one large white bond certificate with a green border, plain gray lines, and a round green seal. Behind it at the right, a small white and green ferry boat with one open car deck lies on a piece of blue water. Nothing is above or behind the bear's head. No words and no numbers."},
+  "ignore-price": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a green striped shirt and a plain gray captain's cap sits back in a green striped deck chair and calmly drinks from a white cup, with its back turned to a dark gray screen on a stand that shows one plain gray line that goes sharply down. A closed charcoal steel safe stands beside the chair. No words and no numbers."},
+  "broken-engine": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a green striped shirt and a plain gray captain's cap stands on a small wooden dock and scratches its head, and looks down at a big gray boat engine on a wooden pallet. The engine has a green cover, one long dark crack, and a small puddle of black oil under it. No words, no smoke, and no boat."},
+  "new-ferry": {"shape": "wide", "shows": "On calm blue water beside a wooden dock lies a big new white and green ferry with two car decks, four small gray and white cars on it, a round green chimney, and a large green ribbon with a bow around its front. Next to it, a much smaller old ferry in faded gray and white looks tiny. No bears, no words, and no numbers."},
+  "bond-wanted": {"shape": "square", "bears": ["polar", "panda"], "shows": "One large white bond certificate with a green border, plain gray lines, and a round green seal stands upright in a small wooden stand on a low table in the middle. On the left, a polar bear in a charcoal suit jacket, and on the right, a giant panda in a gray sweater, both lean toward it, and each holds up a bundle of plain green banknotes, eager to buy it. No words and no numbers."}
 }

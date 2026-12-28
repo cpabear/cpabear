@@ -23,8 +23,8 @@ list plain
 # Berkshire Hathaway __@ti2 reported a loss for 2022__
 logo berkshire-hathaway
 table | 2021 | 2022
-- @b1 __@b1b Gains and losses on investments__ | $78.5 billion | ((@b2b=black ($67.9 billion)))
-- @b3 (total) Net income or loss | $89.8 billion | ((@b4b ($22.8 billion)))
+- @b1 __@b1b Gains and losses on investments__ | ((@b1c=black $78.5 billion)) | ((@b2b=black ($67.9 billion)))
+- @b3 (total) Net income or loss | ((@b3b=black $89.8 billion)) | ((@b4b ($22.8 billion)))
 small Rounded, from Berkshire Hathaway's Form 10-K for 2022. The first line is before tax, // and also has gains and losses on derivatives.
 --- @why
 # It __@ti3 did not have to sell__ to have that loss
@@ -38,7 +38,7 @@ list plain
 - @w3 Sold or not, __@w3b it counts__
 ```
 
-[h1] An equity security is [h1b] a share of stock. Say that a company owns [ti1] just a little of another one, maybe 2%. [h2] When the price of that stock moves, the owner has [h2b] a gain or a loss, in net income, [h3] even if [h3b] it doesn't sell. That can make a very big difference. [brk] Berkshire Hathaway owns a lot of stock in other companies. [b1] In 2021, its [b1b] gains on investments were $78.5 billion, [b3] and it earned $89.8 billion. Then, in 2022, prices fell. That first line became a loss of [b2b] $67.9 billion, and Berkshire [ti2] reported a loss for the year, [b4b] $22.8 billion. [why] Did it have to sell its stocks to lose that much? [ti3] No. [w1] At each balance sheet date, they go to [w1b] fair value, [w2] and the change goes in [w2b] net income. [w3] Sold or not, [w3b] it counts. [title] In this video, we'll see [which] which rule a stock gets, and use it when [listed] there's a price, and when a company [half] sells only half. Then we'll take a stock with [private] no price, and see [evidence] which prices count, and [impair] what happens when it goes bad.
+[h1] An equity security is [h1b] a share of stock. Say that a company owns [ti1] just a little of another one, maybe 2%. [h2] When the price of that stock moves, the owner has [h2b] a gain or a loss, in net income, [h3] even if [h3b] it doesn't sell. That can make a very big difference. [brk] Berkshire Hathaway owns a lot of stock in other companies. [b1] In 2021, its [b1b] gains on investments were [b1c] $78.5 billion, [b3] and it earned [b3b] $89.8 billion. Then, in 2022, prices fell. That first line became a loss of [b2b] $67.9 billion, and Berkshire [ti2] reported a loss for the year, [b4b] $22.8 billion. [why] Did it have to sell its stocks to lose that much? [ti3] No. [w1] At each balance sheet date, they go to [w1b] fair value, [w2] and the change goes in [w2b] net income. [w3] Sold or not, [w3b] it counts. [title] In this video, we'll see [which] which rule a stock gets, and use it when [listed] there's a price, and when a company [half] sells only half. Then we'll take a stock with [private] no price, and see [evidence] which prices count, and [impair] what happens when it goes bad.
 
 ## Which rule does a stock get? (which)
 
@@ -72,7 +72,7 @@ table Where a change in price goes | A bond | A stock
 text @a4 For a stock, OCI, other comprehensive income, is __@a4b=yellow* a wrong answer__
 ```
 
-Koala Co. [k1] runs [k1b] a kart track, and it has some extra cash. [k2] So it buys [ti1] small stakes, about [k2b] 2% each, in two companies. [two] [m1] [m1b] Honeycomb Foods [m2] sells honey, and its stock trades [m2b] on an exchange. Anybody can [ti2] look up the price. [m3] [m3b] Burrow Labs [m4] builds robots that pick berries. It's [m4b] a private company, so nobody can. [frk] Two questions [ti3] pick the rule. [q1] First, is the stake too small to give Koala a real say in the company? That usually means [q1b] less than 20%. [q2] If not, it's the equity method, and that's the next video. [q3] Second, does the stock have a price to look up? The rules call that [q3b] a readily determinable fair value. [q4] If not, there's another way, the measurement alternative. [q5] If it does, it's fair value, with the changes in net income. [afs] Now, be careful. A bond has three labels, but a stock has [ti4] fewer. [a1] It works like a trading bond, with every change [a1b] in net income. [a2] A stock [a2b] can't be available for sale, [a3] and it [a3b] can't be held to maturity, because a stock never matures. [a4] So if an answer puts a stock's gain in OCI, [a4b] it's wrong.
+Koala Co. [k1] runs [k1b] a kart track, and it has some extra cash. [k2] So it buys [ti1] small stakes, about [k2b] 2% each, in two companies. [two] [m1] [m1b] Honeycomb Foods [m2] sells honey, and its stock trades [m2b] on an exchange. Anybody can [ti2] look up the price. [m3] [m3b] Burrow Labs [m4] builds robots that pick berries. It's [m4b] a private company, so nobody can. [frk] Two questions [ti3] pick the rule. [q1] First, is the stake too small to give Koala a real say in the company? That usually means [q1b] less than 20%. [q2] If not, it's usually the equity method, and that's the next video. [q3] Second, does the stock have a price to look up? The rules call that [q3b] a readily determinable fair value. [q4] If not, there's another way, the measurement alternative. [q5] If it does, it's fair value, with the changes in net income. [afs] Now, be careful. A bond has three labels, but a stock has [ti4] fewer. [a1] It works like a trading bond, with every change [a1b] in net income. [a2] A stock [a2b] can't be available for sale, [a3] and it [a3b] can't be held to maturity, because a stock never matures. [a4] So if an answer puts a stock's gain in OCI, [a4b] it's wrong.
 
 ## When there is a price (listed)
 
@@ -195,7 +195,7 @@ text @e3 The stock is now at __@e3b* $32,000__
 --- @dwn
 # The price __@ti4 can go down__, too
 table If the new shares sell at | Net income | On the books
-- @g1 $32 a share | $12,000 | $32,000
+- @g1 $32 a share | ((@g1b=black $12,000)) | $32,000
 - @g2 $17 a share | ((@g2b ($3,000))) | ((@g2c=black $17,000))
 --- @use
 # What if the shares __@ti3 are not the same__?
@@ -215,7 +215,7 @@ cards h=250
 text @u7 With a guess, a company could __@u7b raise its own income__
 ```
 
-In Year 2, something does happen. Burrow Labs sells new shares to [ti1] [n1] a new investor. [n2] Burrow gets [n3] [n3b] $32 for each one. [n4] They're [n4b] the same kind of shares that Koala has, [n5] and it's [n5b] an orderly sale, so nobody was forced. [ent] That gives Koala [ti2] a price to use. Its 1,000 shares go from $20 each to $32. [e1] Debit [e1b] the investment for $12,000, [e2] and credit [e2b] a gain, in net income. [e3] So now the stock is at [e3b] $32,000. [dwn] It works [ti4] the other way, too. [g1] At $32 a share, there's a gain. [g2] But if those new shares sold for only $17, Koala would have a loss of [g2b] $3,000, and the stock would be at [g2c] $17,000. [use] What if the new shares [ti3] aren't quite the same as Koala's? [u1] If they're [u1b] similar, they count, too. [u5] But they have to be [u5b] the same company's shares, [u6] in [u6b] an orderly sale. [not] So here are three prices [ti5] that don't count. [u2] One is from [u2b] a rushed sale, by an owner who needs cash today. That isn't orderly. [u3] One is from [u3b] another company, even if it makes robots, too. [u4] And one is Koala's [u4b] own estimate. There has to be a sale that it can see. [u7] If a guess were enough, a company could [u7b] raise its own income any time it wanted.
+In Year 2, something does happen. Burrow Labs sells new shares to [ti1] [n1] a new investor. [n2] Burrow gets [n3] [n3b] $32 for each one. [n4] They're [n4b] the same kind of shares that Koala has, [n5] and it's [n5b] an orderly sale, so nobody was forced. [ent] That gives Koala [ti2] a price to use. Its 1,000 shares go from $20 each to $32. [e1] Debit [e1b] the investment for $12,000, [e2] and credit [e2b] a gain, in net income. [e3] So now the stock is at [e3b] $32,000. [dwn] It works [ti4] the other way, too. [g1] At $32 a share, there's [g1b] a gain. [g2] But if those new shares sold for only $17, Koala would have a loss of [g2b] $3,000, and the stock would be at [g2c] $17,000. [use] What if the new shares [ti3] aren't quite the same as Koala's? [u1] If they're [u1b] similar, they count, too. [u5] But they have to be [u5b] the same company's shares, [u6] in [u6b] an orderly sale. [not] So here are three prices [ti5] that don't count. [u2] One is from [u2b] a rushed sale, by an owner who needs cash today. That isn't orderly. [u3] One is from [u3b] another company, even if it makes robots, too. [u4] And one is Koala's [u4b] own estimate. There has to be a sale that it can see. [u7] If a guess were enough, a company could [u7b] raise its own income any time it wanted.
 
 ## When the stock goes bad (impair)
 
@@ -242,10 +242,10 @@ journal December 31, Year 3
 --- @stp
 # It moves only __@ti4 when something happens__
 chart h=520 x=0..4 y=0..40000:10000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3"
-- line green 0,20000 1.5,20000 1.5,32000 2.8,32000 2.8,14000 3.7,14000 dur=3
+- line green 0,20000 1.5,20000 1.5,32000 3,32000 3,14000 3.9,14000 dur=3
 - (hl@v1b) @v1 note 0.4,24000 ;; Cost, $20,000
-- (hl@v2b) @v2 note 1.75,36000 ;; New shares, $32,000
-- (hl@v3b) @v3 note 2.95,9500 ;; Impaired, $14,000
+- (hl@v2b) @v2 note 1.85,36000 ;; New shares, $32,000
+- (hl@v3b) @v3 note 3.1,9500 ;; Impaired, $14,000
 ```
 
 Then things go wrong. In Year 3, the robot starts to [ti1] crush the berries, [f1] and Burrow Labs loses [f1b] its biggest customer. [f2] At each balance sheet date, Koala has to ask [f2b] whether the stock is impaired. [f3] It doesn't need a number for that. It looks for [f3b] signs, and losing your biggest customer is a clear one. [wrt] If the answer is yes, [ti2] then it does need a number. [g1] The stock is on the books at $32,000. [g2] Koala works out its [g2b] fair value, $14,000. [g3] The rest is a loss of [g3b] $18,000. [imp] So [ti3] write it down. [d1] Debit [d1b] an impairment loss, in net income, [d2] and credit [d2b] the investment. [stp] Look at all three years, and you can see how this works. [v1] The stock stayed at [v1b] cost until [v2] [v2b] new shares were sold, and stayed there until [v3] it was [v3b] impaired. It moves only [ti4] when something happens.
@@ -278,10 +278,10 @@ statement Koala Co. ;; Its two stocks | Year 2
 list plain
 - (x@z1b) @z1 The change in a stock's value __@z1c=yellow goes in OCI__
 - (x@z2b) @z2 The gain on a sale __@z2c=yellow counts from cost__
-- (x@z3b) @z3 The measurement alternative takes __@z3c=yellow a price from a model__
+- (x@z3b) @z3 The measurement alternative goes up to __@z3c=yellow a model's price__
 ```
 
-Put them side by side. [s1] Honeycomb has a price, [s1c] and Burrow doesn't. [s2] So Honeycomb is at [s2b] fair value, [s2c] and Burrow is at [s2d] cost, adjusted. [s3] Honeycomb changes at every year-end, [s3c] and Burrow changes when there's a reason to. [s4] But the changes [ti1] go in the same place, and that's [s4b] net income [s4c] for both. [sta] So here's [ti3] Koala's Year 2, with both. [p1] The balance sheet has [p1b] the 500 Honeycomb shares it kept, at $17,500, [p2] and [p2b] the Burrow stock, at $32,000. [p3] The income statement has [p3b] $1,500 from the sale. [p4] The [p4b] unrealized gains are $500 from Honeycomb, and $12,000 from Burrow. [p5] And there's [p5b] $600 of dividends. [mis] And here are three wrong answers [ti2] that sound good. [z1] One says that a stock's gain [z1c] goes in OCI. [z1b] It doesn't. That's for bonds. [z2] One says that the gain on a sale [z2c] counts from cost. [z2b] No, it counts from the last value on the books. [z3] And one says that the measurement alternative takes [z3c] a price from a model. [z3b] It doesn't, because a model isn't a sale.
+Put them side by side. [s1] Honeycomb has a price, [s1c] and Burrow doesn't. [s2] So Honeycomb is at [s2b] fair value, [s2c] and Burrow is at [s2d] cost, adjusted. [s3] Honeycomb changes at every year-end, [s3c] and Burrow changes when there's a reason to. [s4] But the changes [ti1] go in the same place, and that's [s4b] net income [s4c] for both. [sta] So here's [ti3] Koala's Year 2, with both. [p1] The balance sheet has [p1b] the 500 Honeycomb shares it kept, at $17,500, [p2] and [p2b] the Burrow stock, at $32,000. [p3] The income statement has [p3b] $1,500 from the sale. [p4] The [p4b] unrealized gains are $500 from Honeycomb, and $12,000 from Burrow. [p5] And there's [p5b] $600 of dividends. [mis] And here are three wrong answers [ti2] that sound good. [z1] One says that a stock's gain [z1c] goes in OCI. [z1b] It doesn't. That's for bonds. [z2] One says that the gain on a sale [z2c] counts from cost. [z2b] No, it counts from the last value on the books. [z3] And one says that the measurement alternative goes up to [z3c] a price from a model. [z3b] It doesn't, because a model isn't a sale.
 
 ## The whole thing on one screen (recap)
 

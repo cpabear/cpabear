@@ -29,7 +29,7 @@ big @f4 Together: __@f4b* $3.8 billion__
 small Rounded, from FedEx's Form 10-K for fiscal 2026
 ```
 
-At the end of the year, a company can owe a lot of money [ti1] before any bill arrives. [c1] People have done work that they haven't been paid for. [c2] They've earned time off. [c3] And they've been to the doctor. Those are accrued liabilities. [c4] And if you leave one out, [c4b] your income is too high. [fx] Here's what FedEx owed [ti2] its own people at the end of its fiscal 2026. [f1] $1.4 billion of salaries. [f2] $1.6 billion of benefits, and what it calls variable compensation, which includes things like bonuses. [f3] And [f3b] $0.8 billion of time off that they'd already earned. [f4] Together, that's [f4b] $3.8 billion. [title] In this video, we'll use [rule] one test to find every one of these. Then we'll work out what one company owes for [wages payroll] wages and payroll taxes, [bonus] a bonus, [vacation] vacation, [claims] medical claims, and [taxes] its other taxes. And at the end, we'll [total] add it all up.
+At the end of the year, a company can owe a lot of money [ti1] before any bill arrives. [c1] People have done work that they haven't been paid for. [c2] They've earned time off. [c3] And they've been to the doctor, at the company's cost. Those are accrued liabilities. [c4] And if you leave one out, [c4b] your income is too high. [fx] Here's what FedEx owed [ti2] its own people at the end of its fiscal 2026. [f1] $1.4 billion of salaries. [f2] $1.6 billion of benefits, and what it calls variable compensation, which includes things like bonuses. [f3] And [f3b] $0.8 billion of time off that they'd already earned. [f4] Together, that's [f4b] $3.8 billion. [title] In this video, we'll use [rule] one test to find every one of these. Then we'll work out what one company owes for [wages payroll] wages and payroll taxes, [bonus] a bonus, [vacation] vacation, [claims] medical claims, and [taxes] its other taxes. And at the end, we'll [total] add it all up.
 
 ## One test for all of them (rule)
 
@@ -129,7 +129,7 @@ stack max=100000 The last payday of December: $100,000
 - @p2 gray 22350 __@p2b $22,350__ ;; Kept back for taxes
 list plain
 - @p3 Income taxes: $14,700
-- @p4 FICA, for Social Security // and Medicare, 7.65%: $7,650
+- @p4 FICA, 7.65%: $7,650 ;; Federal Insurance Contributions Act, // for Social Security and Medicare
 --- @ow
 strip done 2 @o4 $30,000
 # What Panda Industries owes __@ti2 the government__
@@ -137,6 +137,7 @@ table | Owed | A new expense?
 - @o1 Kept back from the employees | $22,350 | @o1b __@o1c=yellow* No__, it was in wages
 - @o2 FICA again, from the employer | @o2b 7,650 | @o3 __@o3b* Yes__
 - @o4 (total) Payroll taxes payable | ((@o4b $30,000))
+text @o9 Left out, to keep it simple: __@o9b taxes on the $40,000 of unpaid wages__
 --- @pe
 # The match is __@ti3 an extra cost__
 journal The same payday
@@ -150,9 +151,10 @@ timeline 0..12 pad=40
 - @o6 1.75 w=360 __@o6b Late February__ ;; $4,000 a month passes $7,000
 - @o7 span gray 1.75..12 No more federal unemployment tax
 - @o7 12 December 31
+text @o8 Each state has __@o8b a limit of its own__
 ```
 
-Next, payroll taxes. On the last payday of December, Panda's people earned $100,000, but [ti1] some of that never reaches them. [p1] They got $77,650. [p2] Panda kept back [p2b] $22,350: [p3] their income taxes, [p4] and their {FICA|fie-ka}, which is 7.65%, for Social Security and Medicare. [ow] That isn't Panda's money. It belongs to [ti2] the government, so it's a liability. [o1] But is it a new expense? [o1b] [o1c] No, because it was already part of the $100,000 of wages. [o2] Then the employer pays the same {FICA|fie-ka} again, [o2b] another $7,650, [o3] and that one [o3b] is an extra expense. [o4] So Panda owes [o4b] $30,000. [pe] For its own share, it [q1] debits [q1b] payroll tax expense, because that's [ti3] an extra cost, [q2] and credits [q2b] what it owes. [un] What about unemployment taxes? [o5] The federal one covers only the first $7,000 that each employee earns in a year. [o6] Somebody who makes $4,000 a month gets there [o6b] in February. [o7] So by December, the tax [ti4] is usually over, and there's nothing left to accrue.
+Next, payroll taxes. On the last payday of December, Panda's people earned $100,000, but [ti1] some of that never reaches them. [p1] They got $77,650. [p2] Panda kept back [p2b] $22,350: [p3] their income taxes, [p4] and their {FICA|fie-ka}, which is 7.65%, for Social Security and Medicare. [ow] That isn't Panda's money. It belongs to [ti2] the government, so it's a liability. [o1] But is it a new expense? [o1b] [o1c] No, because it was already part of the $100,000 of wages. [o2] Then the employer pays the same {FICA|fie-ka} again, [o2b] another $7,650, [o3] and that one [o3b] is an extra expense. [o4] So on December 31, Panda still owes [o4b] $30,000. [o9] To keep it simple, we'll leave out the payroll taxes on [o9b] the wages that it hasn't paid yet. [pe] For its own share, it [q1] debits [q1b] payroll tax expense, because that's [ti3] an extra cost, [q2] and credits [q2b] what it owes. [un] What about unemployment taxes? [o5] The federal one covers only the first $7,000 that each employee earns in a year. [o6] Somebody who makes $4,000 a month gets there [o6b] in February. [o7] [o8] And each state has [o8b] a limit of its own. So by December, these taxes [ti4] are usually over, and there's little or nothing left to accrue.
 
 ## The bonus: read the plan (bonus)
 
@@ -271,7 +273,7 @@ table When it happens | When the claim comes in | Which year?
 # FedEx says it, __@ti3 in its own words__
 logo fedex
 note Form 10-K for fiscal 2026 ;; "Accruals are primarily based on the actuarially estimated cost of claims, which __@qa=line includes incurred-but-not-reported claims__."
-text @q2 On May 31, 2026, its current liability for claims was about __@q2b* $2.0 billion__
+text @q2 On May 31, 2026, its current liability for claims was about __@q2b* $2 billion__
 ```
 
 Panda also pays for its people's medical care itself. It's [ti1] its own insurance company. [y1] By year-end, $12,000 of claims have come in. [y2] But people have also been to the doctor and [y2b] not sent in the claim yet. That's probable, and from past years, Panda can estimate it at [y3] $8,000. [y4] So it owes [y4b] $20,000. [ib] Why count claims that nobody has sent? Use the test. [z1] If you see a doctor on [z1b] December 20, it has happened. [z3] The claim just [z2] comes in later. That's called incurred, but [ti2] not reported, [z4] or [z4b] {IBNR|I B N R}. [ac] So the date of the claim doesn't matter. If somebody gets hurt on [k5] [k5b] December 30, and the claim comes in February, [k6] it's a cost of [k6b] Year 1. If it happens [ti4] a week later, on [k7] [k7b] January 6, and the claim comes in that same month, [k8] it's a cost of [k8b] Year 2. [fq] FedEx insures itself for things like accidents on the road, and here's how it says it, [ti3] in its own words. Its estimate [qa] includes incurred-but-not-reported claims. [q2] Its current liability for claims was about [q2b] $2 billion.
@@ -312,13 +314,13 @@ table The $24,000 property tax | On December 31 | Expense in Year 1
 - @l3 All paid in July | @l4 __@l4b* $12,000 prepaid__ | @l5 $12,000
 ```
 
-Two more taxes. [h1] In December, Panda sold [h1b] $100,000 of chairs, [h2] and with an 8% sales tax, it collected another [h2b] $8,000. That was [ti1] never revenue. Panda collected it for the state, and owes it from the first day. [rg] Now say that you [ti3] only know the total, $108,000. [j1] Don't take [j1b] 8% of that, because the 8% goes on the price. [j2] Divide by 1.08, [j2b] and the price is $100,000. [pt] Property tax builds up [ti2] month by month. [i1] The tax year runs from July 1 to June 30, and it's $24,000, not paid yet. [i2] By [i2b] December 31, [i3] six months have gone by, so that's $12,000. [i4] With the sales tax, it's $20,000. [pp] [l1] If the bill isn't paid, the balance sheet shows [l2] [l2b] $12,000 owed. [l3] But if Panda [ti4] paid the whole $24,000 in July, [l4] it shows [l4b] $12,000 as a prepaid, because it's paid for six months that haven't happened. [l5] The expense is the same both times.
+Two more taxes. [h1] In December, Panda sold [h1b] $100,000 of chairs, [h2] and with an 8% sales tax, it collected another [h2b] $8,000. That was [ti1] never revenue. Panda collected it for the state, and owes it from the first day. [rg] Now say that you [ti3] only know the total, $108,000. [j1] Don't take [j1b] 8% of that, because the 8% goes on the price. [j2] Divide by 1.08, [j2b] and the price is $100,000. [pt] Property tax builds up [ti2] month by month. [i1] The tax year runs from July 1 to June 30, and it's $24,000, not paid yet. [i2] By [i2b] December 31, [i3] six months have gone by, so that's $12,000. [i4] With the sales tax, it's $20,000. [pp] [l1] If Panda hasn't paid yet, the balance sheet shows [l2] [l2b] $12,000 owed. [l3] But if Panda [ti4] paid the whole $24,000 in July, [l4] it shows [l4b] $12,000 as a prepaid, because it's paid for six months that haven't happened. [l5] The expense is the same both times.
 
 ## Add it all up (total)
 
 ```screen
 strip off
-# __@ti1 No bills__, and $200,000 owed
+# __@ti1 Almost no bills__, and $200,000 owed
 statement Panda Industries ;; Accrued liabilities, December 31 | Year 1
 - @t1 Wages | $40,000
 - @t2 Payroll taxes | 30,000
@@ -334,15 +336,15 @@ bridge h=400 $
 - @u2 Kept back // from pay | -22,350
 - @u3 Sales tax | -8,000
 - @u4 (total) Expenses | ((@u4b 169,650))
-text @u5 Wait for the bills, and income is __@u5b=yellow* too high__ by that much, before tax
+text @u5 Leave all of it out, and income is __@u5b=yellow* too high__ by that much, before tax
 ```
 
-Now add it all up. [t1] $40,000 of wages, [t2] $30,000 of payroll taxes, [t3] a $60,000 bonus, [t4] $30,000 of vacation, [t5] $20,000 of medical claims, [t6] and $20,000 of other taxes. [t7] Without [ti1] a single bill, Panda owes [t7b] $200,000. [nx] [u1] But not all of that is [ti2] an expense. [u2] Take out the tax that it kept back from people's pay, [u3] and the sales tax, because that was never Panda's money. [u4] That leaves [u4b] $169,650. [u5] So if Panda had waited for the bills, its income would be [u5b] too high by that much, before tax.
+Now add it all up. [t1] $40,000 of wages, [t2] $30,000 of payroll taxes, [t3] a $60,000 bonus, [t4] $30,000 of vacation, [t5] $20,000 of medical claims, [t6] and $20,000 of other taxes. [t7] With [ti1] almost no bills, Panda owes [t7b] $200,000. [nx] [u1] But not all of that is [ti2] an expense. [u2] Take out the tax that it kept back from people's pay, [u3] and the sales tax, because that was never Panda's money. [u4] That leaves [u4b] $169,650. [u5] So if Panda had left all of this out, its income would be [u5b] too high by that much, before tax.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Owed on December 31, with no bill
+# Owed on December 31, even with no bill
 recap
 - @r1 :calendar-check: The test | It has __@r1b* already happened__
 - @r2 :hammer: Wages | Count __@r2b* the working days__
