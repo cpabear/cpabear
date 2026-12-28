@@ -23,7 +23,7 @@ sys.path[:0] = [str(VIDEOS), str(VIDEOS / "tools")]
 import narrate, voices
 NARRATION = Path(os.environ.get("NARRATION") or REPO.parent / "narration")
 FPS, RATE = 30, narrate.RATE
-JOINED = 1  # raise this when a change here makes every chapter's video different
+JOINED = 2  # raise this when a change here makes every chapter's video different
 MADE, ARRIVING = "videos.json", "arriving-"  # what each release's videos were made from; a file's name until it replaces the old one
 NAMES = {"far": "Financial Accounting and Reporting", "aud": "Auditing and Attestation", "reg": "Regulation",
          "bar": "Business Analysis and Reporting", "isc": "Information Systems and Controls", "tcp": "Tax Compliance and Planning"}
@@ -183,7 +183,7 @@ def make(chapter, draft):
         run("node", VIDEOS / "render.mjs", name, piece, "--to", f"{length / FPS - 0.001:.4f}")
         audio, rate = sf.read(build / "narration.wav", dtype="float32", always_2d=True); assert rate == RATE
         audio = audio[: length * RATE // FPS]; sound.append(np.pad(audio, ((0, length * RATE // FPS - len(audio)), (0, 0))))
-        begins = frames / FPS; marks.append((begins, f"{v['number']} {v['title']}")); pieces.append((piece, length / FPS))
+        begins = frames / FPS; marks.append((begins, v["title"])); pieces.append((piece, length / FPS))
         words += [(a + begins, min(b, length / FPS) + begins, text) for a, b, text in captions((build if draft else folder) / "captions.srt") if a < length / FPS]
         frames += length
     srt = out.with_suffix(".srt"); srt.write_text("\n".join(f"{i}\n{narrate.stamp(a)} --> {narrate.stamp(b)}\n{t}\n" for i, (a, b, t) in enumerate(words, 1)))

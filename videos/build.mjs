@@ -641,7 +641,8 @@ const BLOCKS = {
           html += draws("arrow", { at: [from, to], bend: Number(oo.bend ?? (left ? 0.16 : -0.16)), ...(gap ? { stop: { x: to[0] - w / 2, y: to[1] - h / 2, w, h } } : {}) });
           anchor = oo.anchor ?? (left ? "start" : "end");
           place = [from[0] + (anchor === "start" ? 14 : -14), from[1] + 13];
-          if (oo.over) [anchor, place] = ["middle", [from[0], from[1] - 20 - (text.split(" // ").length - 1) * LINE]]; // the words stand over the start of an arrow that points down
+          // The words stand over the start of an arrow that points down, and under the start of one that points up.
+          if (oo.over) [anchor, place] = ["middle", [from[0], to[1] < from[1] ? from[1] + 42 : from[1] - 20 - (text.split(" // ").length - 1) * LINE]];
         } else if (noted[1] === "span") {
           html += draws("arrow", { at: ends, bend: 0, both: true });
           anchor = oo.anchor ?? "end"; late = 0.2;
@@ -1235,7 +1236,7 @@ for (const own of scenes) {
       // "Inventory: the chapter and its practice questions" is the chapter in black, with what is there under it in gray.
       const [, chapter, there] = /^(.*?): (the chapter.*)$/.exec(meta.links ?? `${entry.chapter}: the chapter and its practice questions`) ?? [, meta.links, ""];
       if (c.date !== undefined) seconds("date"); // the last words, which change nothing on screen
-      const arrow = c.next !== undefined && next ? BLOCKS.svg("h=130", [], 0, 1680, `<arrow x="0" y="0" width="1680" height="130" size="44" class="green" data-at="next" text="Next ;; ${next.number} ${inline(next.title)}" />`) : "";
+      const arrow = c.next !== undefined && next ? BLOCKS.svg("h=130", [], 0, 1680, `<arrow x="0" y="0" width="1680" height="130" size="44" class="green" data-at="next" text="Next ;; ${inline(next.title)}" />`) : "";
       html = `<div class="board outro" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}"><img class="logo" src="kit/cpa-bear-wordmark.webp" alt=""${fx(c.start + 0.3, "fade")} /><img class="art" src="kit/bears-building.webp" alt=""${fx(c.start + 0.5, "pop")} /><div class="links"${fx(seconds("links"))}><b>${inline(chapter)}</b>${there ? `<span>${inline(there[0].toUpperCase() + there.slice(1))}</span>` : ""}</div>${arrow ? `<div class="next">${arrow}</div>` : ""}<div class="footer"><span${fx(c.start + 0.5, "fade")}>Follows the CPA Exam Blueprints</span><b${fx(seconds("links"))}>${icon("globe")}cpabear.com</b></div></div>`;
     }
   }
@@ -1275,7 +1276,7 @@ const html = `<!doctype html>
     <div id="root"${meta.spoken ? ` data-spoken="${meta.spoken}"` : ""} data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
       <audio id="voice" src="narration.wav" data-start="0" data-duration="${total}" data-track-index="0"></audio>
       ${strip}
-      <div class="footer"${leaves(lastScene.start)}><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
+      <div class="footer"${leaves(lastScene.start)}><span><b class="code">${section}</b> ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
 ${sectionsHTML.join("\n")}
     </div>
     <script src="kit.js"></script>
