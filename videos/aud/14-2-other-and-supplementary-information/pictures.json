@@ -1,0 +1,5 @@
+{
+  "annual-report": {"shape": "square", "shows": "A thick, glossy booklet stands half open on a tile. Its left page shows a plain drawing of a green bicycle and a few gray lines, and its right page shows a plain table of gray lines and nothing else. Its cover is green and has no words. No numbers."},
+  "ceo-bike": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a charcoal suit jacket and a green tie stands proudly beside a new green bicycle, with one paw on its handlebar, and holds up one white letter with plain gray lines in the other paw. Nothing is above or behind the bear's head. No words and no numbers."},
+  "big-city": {"shape": "square", "shows": "A small block of a very big city on a tile: five tall gray and white buildings of different heights with rows of dark windows, a few green trees between them, and one yellow taxi on the street in front. The whole block fits inside the picture with empty space around it. No words and no flags."}
+}
