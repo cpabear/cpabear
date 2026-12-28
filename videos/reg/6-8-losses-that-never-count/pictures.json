@@ -1,0 +1,9 @@
+{
+  "land-deal": {"shape": "square", "heads": [[0.26, 0.04], [0.74, 0.05]], "bears": ["brown"], "shows": "Two grown brown bears shake paws over a low wooden fence, with an empty green field behind them. The one on the left wears a green sweater, and the one on the right wears a gray sweater. They stand facing each other, side on, and their heads do not touch."},
+  "gus-sells": {"shape": "square", "bears": ["brown", "panda"], "shows": "In front of a fenced piece of empty green land, a grown brown bear in a gray sweater hands one white property deed with a green border to a giant panda in a charcoal jacket, who holds out a neat bundle of green banknotes. They stand facing each other, side on.", "heads": [[0.27, 0.03]]},
+  "honey": {"shape": "square", "bears": ["brown"], "shows": "A grown brown bear in a green sweater and a white beekeeper's hat with a thin net rolled up stands beside one white wooden beehive with a green lid, and holds up a glass jar of golden honey in one paw. Three small round bees fly over the hive."},
+  "market-stall": {"shape": "square", "shows": "A small wooden market stall with a green and white striped awning. On its counter stand two neat rows of glass jars of golden honey with plain white lids, and a small gray cash box. No sign and no words."},
+  "guitar": {"shape": "square", "shows": "One old brown acoustic guitar standing upright on a simple charcoal guitar stand, on a tile, with a few light scratches on its body and a green strap."},
+  "armchair": {"shape": "square", "shows": "One big soft green armchair with a small round wooden side table and a gray floor lamp beside it, on a tile."},
+  "horses": {"shape": "square", "shows": "Two calm brown horses with dark manes stand side by side behind a white wooden fence, in front of a small white stable with a green roof, on a tile of grass."}
+}

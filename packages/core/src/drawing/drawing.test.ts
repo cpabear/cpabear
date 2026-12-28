@@ -113,6 +113,28 @@ describe("a drawing on a page with no voice", () => {
   });
 });
 
+describe("names over the people in a picture", () => {
+  const picture = (shape: number): Page["picture"] => () => ({ src: "/two.webp", shape, about: { heads: [[0.25, 0.1], [0.75, 0.2]] } });
+  it("puts each over its own head, wherever the picture stands in its room", () => {
+    const { page, problems } = pageOf(), at = (html: string) => [...html.matchAll(/<text x="([-\d.]+)" y="([-\d.]+)" text-anchor="middle">(\w+)/g)].map(([, x, y, name]) => [name, Number(x), Number(y)]);
+    // The first name leans left and the second right, 50 from the head, and 98 over it.
+    expect(at(draw({ ...page, picture: picture(1) }, "image two 1:1 w=400 | Ann | Ben"))).toEqual([["Ann", 50, -58], ["Ben", 350, -18]]);
+    expect(at(draw({ ...page, picture: picture(2) }, "image two 1:1 w=400 | Ann | Ben"))).toEqual([["Ann", 50, 22], ["Ben", 350, 42]]);
+    expect(problems).toEqual([]);
+  });
+
+  it("reports a name that has no head", () => {
+    const { page, problems } = pageOf();
+    draw({ ...page, picture: picture(1) }, "image two 1:1 w=400 | Ann | Ben | Cal");
+    expect(problems).toEqual(['"two" cannot have 3 names: pictures.json does not say where the heads are']);
+  });
+});
+
+it("keeps a company's name on one line, and still breaks one before it", () => {
+  const { page } = pageOf();
+  expect(inline(page, "Bear Inc. pays // LLC")).toBe("Bear&nbsp;Inc. pays<br />LLC");
+});
+
 describe("a drawing on a page with a voice", () => {
   it("says when each part comes, and how", () => {
     const { page, problems } = pageOf(clockOf()), html = draw(page, TABLE);

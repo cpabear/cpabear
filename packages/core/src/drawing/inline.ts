@@ -30,8 +30,8 @@ export const inline = (page: Page, text: string, time: number | null = null): st
     .replace(/!\[([\w-]+)\]/g, (_, id: string) => pic(page, id))
     .replace(/\{([a-z][\w-]*)\}/g, (_, name: string) => { const logo = logoOf(page, name); return `<img class="company" src="${logo.src}" alt="" style="--h:${logoTall(logo, 4.6, 0.7, 1.35).toFixed(3)}em" />`; })
     .replace(/\[(g|q|unit):(.+?)\]/g, '<span class="$1">$2</span>')
-    .replace(/ (?=(?:Inc|Co|Corp)\.|LLP\b|LLC\b|LP\b)/g, "&nbsp;") // a company's name stays on one line
-    .replace(/ \/\/ /g, "<br />");
+    .replace(/ \/\/ /g, "<br />")
+    .replace(/ (?=(?:Inc|Co|Corp)\.|LLP\b|LLC\b|LP\b)/g, "&nbsp;"); // a company's name stays on one line
 };
 /** The marker under the words of a row that lights up, one cell after another from the left. */
 export const under = (page: Page, html: string, when: number | undefined, place = 0): string => (when === undefined || !html ? html : `<span class="lit"${timesOf(page).fx(when + place * 0.12, "under", 0.4)}>${html}</span>`);

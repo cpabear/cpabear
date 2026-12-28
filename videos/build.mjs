@@ -595,7 +595,7 @@ if (strokes.length) { // the pen's strokes, now that every word is in its place
 }
 await tab.goto(`file://${page}`);
 await tab.evaluate(() => document.fonts.ready);
-const boards = await tab.$$eval(".board, .title, .contents", (all) => all.map((b) => ({ id: b.id, scene: b.closest("section").id, start: Number(b.dataset.startAt ?? b.dataset.t), end: Number(b.dataset.endAt) })));
+const boards = await tab.$$eval(".board, .title, .contents", (all) => all.map((b) => ({ id: b.id, kind: b.className, scene: b.closest("section").id, start: Number(b.dataset.startAt ?? b.dataset.t), end: Number(b.dataset.endAt) })));
 const show = (time) => tab.evaluate((t) => {
   window.__timelines.main.seek(t, false);
   for (const s of document.querySelectorAll("section.clip")) { const a = Number(s.dataset.start), b = a + Number(s.dataset.duration); s.style.visibility = t >= a && t < b ? "visible" : "hidden"; }
@@ -654,8 +654,8 @@ for (const b of boards) {
 const times = [...final.matchAll(/data-t="([\d.]+)"/g)].map((m) => Number(m[1])).filter((t) => t >= 0).sort((a, b) => a - b);
 const pausesAt = scenes.map((s) => CUES.scenes[s.id]).filter((s) => s.pauseLength > 4).map((s) => s.pause);
 times.push(total);
-const slow = [], STILL = meta.spoken ? 8 : 13;
-for (let i = 1; i < times.length; i++) if (times[i] - times[i - 1] > STILL && !pausesAt.some((at) => at >= times[i - 1] - 1 && at <= times[i])) slow.push(`${times[i - 1].toFixed(0)}-${times[i].toFixed(0)} s`);
+const slow = [], STILL = meta.spoken ? 8 : 13, moving = boards.filter((b) => /contents|outro/.test(b.kind)); // the list of parts and the end screen always have something moving
+for (let i = 1; i < times.length; i++) if (times[i] - times[i - 1] > STILL && !moving.some((b) => times[i - 1] >= b.start - 1.5 && times[i - 1] < b.end) && !pausesAt.some((at) => at >= times[i - 1] - 1 && at <= times[i])) slow.push(`${times[i - 1].toFixed(0)}-${times[i].toFixed(0)} s`);
 if (slow.length) console.log(`note: nothing changes on screen for over ${STILL} s at ${slow.join(", ")}`);
 if (sheet) {
   const per = 9;

@@ -34,8 +34,8 @@ export const pictureOver = (page: Page, id: string, talks: string | undefined, {
   return `<div class="top${green ? " g" : ""}"${spoken ? `${hide}${fx(time, "hop")}` : ""}>${spoken ? `<i class="halo"${hide} data-shape="${page.picture(id).shape.toFixed(3)}"${fx(time, "halo")}></i>` : ""}${pic(page, id, less)}${talks ? talk(page, id, tall * (1 - less), time) : ""}</div>`;
 };
 
-/** Logos that are nothing but heavy capitals, as tall as the logo itself: at the size of the others, their letters look far bigger. */
-const HEAVY: Record<string, number | undefined> = { asda: 0.7, ibm: 0.76 };
+/** Logos that are nothing but heavy letters, as tall as the logo itself: at the size of the others, they look far bigger. */
+const HEAVY: Record<string, number | undefined> = { "3m": 0.72, asda: 0.7, gillette: 0.8, ibm: 0.76, netflix: 0.82, "papa-johns": 0.85, peloton: 0.82, samsung: 0.82, skechers: 0.76, wrigley: 0.82 };
 /** Logos with a second, smaller line under the name: how much of the logo's height is below the foot of the name. A logo beside
     one of these moves up until their names stand on one line. */
 const UNDER: Record<string, number | undefined> = { softbank: 0.39 };
