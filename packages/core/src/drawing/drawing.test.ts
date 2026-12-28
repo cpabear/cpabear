@@ -50,6 +50,14 @@ const CHART = `chart x=0..24 y=0..1800:600 $ xt="0 Day one, 24 Month 24"
 - @t4 ring 12,900`;
 
 describe("a drawing on a page with no voice", () => {
+  it("refuses an HTML tag in the words, which would show as it is written", () => {
+    const { page, problems } = pageOf();
+    inline(page, "13 <small>billion</small>");
+    expect(problems).toEqual(["revenue: <small> is not for a drawing's words, and would show: 13 <small>billion</small>"]);
+    inline(page, "13 [unit:billion], where a < b");
+    expect(problems).toHaveLength(1);
+  });
+
   it("draws a table, with its amounts at the right and their units quiet", () => {
     const { page, problems } = pageOf(), html = draw(page, TABLE);
     expect(html).toContain('<th class="l"></th><th>Year 2</th><th>Year 1</th>');

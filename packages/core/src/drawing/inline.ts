@@ -21,6 +21,8 @@ export const inline = (page: Page, text: string, time: number | null = null): st
     if (lines.length > 1 && !whole) page.fail(`${page.id}: only a highlight can go over two lines: ${rest}`);
     return `${lines.map((line, i) => `<span class="penned">${stroke(page, style ?? shape, when + i * 0.35, { goesOn: i > 0, stay: stay || style === "line" })}${line}${whole && i === lines.length - 1 ? after : ""}</span>`).join("<br />")}${whole ? "" : after}`;
   };
+  const tag = /<\/?(?:b|i|u|em|strong|small|sub|sup|span|mark|br)\b[^>]*>/.exec(text); // it would show as it is written
+  if (tag) page.fail(`${page.id}: ${tag[0]} is not for a drawing's words, and would show: ${text}`);
   return escape(text)
     .replace(/==(.+?)==/g, mark("mark"))
     .replace(/~~(.+?)~~/g, mark("strike"))
