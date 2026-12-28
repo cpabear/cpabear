@@ -3,179 +3,320 @@ number: 10.8
 title: Returns, warranties, // gift cards, and licenses
 subtitle: What do you still owe after the sale?
 bear: coffee
+voice: Rob
+spoken: shine
 links: Revenue Recognition: the chapter, practice questions, and simulations
-question: MCQ-FAR-00545
 ---
 
-## Coffee that nobody picks up (hook)
+## The customer has paid, and you still owe (hook)
 
 ```screen
-# Revenue for coffee that nobody picked up
-text @h0 Starbucks expects some of the money on its cards **never to be spent**
-table Revenue recorded for that money | Fiscal 2025
-- @h1 Its own stores | $200.4 million
-- @h2 Licensed stores | 22.0 million
-- (total) @h3 Total | $222.4 million
-small @src Starbucks Corporation, Form 10-K for the fiscal year ended September 28, 2025, Note 1
-```
-
-You know those gift cards that sit in a drawer for years? [h0] Starbucks expects that some of that money will never be spent. And in its 2025 fiscal year, it recorded revenue for it: [h1] $200.4 million in its own stores, [h2] and another $22 million in licensed stores. [h3] That's $222.4 million, [src] and it's in the company's annual report. So how can you record a sale for coffee that nobody picked up? And why wouldn't you do it on the day you sell the card? [title] In this video, we'll look at five deals where you've made the sale, but you may still owe something. Once you see what you owe, the revenue takes care of itself.
-
-## Some of them are coming back (returns)
-
-```screen
-# Polar sells 100 speakers, and expects 5 back
-svg h=350
-<g data-at="g1"><icon name="speaker" x="27" y="1" size="62" class="green" /><icon name="speaker" x="89" y="1" size="62" class="green" /><icon name="speaker" x="151" y="1" size="62" class="green" /><icon name="speaker" x="213" y="1" size="62" class="green" /><icon name="speaker" x="275" y="1" size="62" class="green" /><icon name="speaker" x="337" y="1" size="62" class="green" /><icon name="speaker" x="399" y="1" size="62" class="green" /><icon name="speaker" x="461" y="1" size="62" class="green" /><icon name="speaker" x="523" y="1" size="62" class="green" /><icon name="speaker" x="585" y="1" size="62" class="green" /><icon name="speaker" x="647" y="1" size="62" class="green" /><icon name="speaker" x="709" y="1" size="62" class="green" /><icon name="speaker" x="771" y="1" size="62" class="green" /><icon name="speaker" x="833" y="1" size="62" class="green" /><icon name="speaker" x="895" y="1" size="62" class="green" /><icon name="speaker" x="957" y="1" size="62" class="green" /><icon name="speaker" x="1019" y="1" size="62" class="green" /><icon name="speaker" x="1081" y="1" size="62" class="green" /><icon name="speaker" x="1143" y="1" size="62" class="green" /><icon name="speaker" x="27" y="69" size="62" class="green" /><icon name="speaker" x="89" y="69" size="62" class="green" /><icon name="speaker" x="151" y="69" size="62" class="green" /><icon name="speaker" x="213" y="69" size="62" class="green" /><icon name="speaker" x="275" y="69" size="62" class="green" /><icon name="speaker" x="337" y="69" size="62" class="green" /><icon name="speaker" x="399" y="69" size="62" class="green" /><icon name="speaker" x="461" y="69" size="62" class="green" /><icon name="speaker" x="523" y="69" size="62" class="green" /><icon name="speaker" x="585" y="69" size="62" class="green" /><icon name="speaker" x="647" y="69" size="62" class="green" /><icon name="speaker" x="709" y="69" size="62" class="green" /><icon name="speaker" x="771" y="69" size="62" class="green" /><icon name="speaker" x="833" y="69" size="62" class="green" /><icon name="speaker" x="895" y="69" size="62" class="green" /><icon name="speaker" x="957" y="69" size="62" class="green" /><icon name="speaker" x="1019" y="69" size="62" class="green" /><icon name="speaker" x="1081" y="69" size="62" class="green" /><icon name="speaker" x="1143" y="69" size="62" class="green" /><icon name="speaker" x="27" y="137" size="62" class="green" /><icon name="speaker" x="89" y="137" size="62" class="green" /><icon name="speaker" x="151" y="137" size="62" class="green" /><icon name="speaker" x="213" y="137" size="62" class="green" /><icon name="speaker" x="275" y="137" size="62" class="green" /><icon name="speaker" x="337" y="137" size="62" class="green" /><icon name="speaker" x="399" y="137" size="62" class="green" /><icon name="speaker" x="461" y="137" size="62" class="green" /><icon name="speaker" x="523" y="137" size="62" class="green" /><icon name="speaker" x="585" y="137" size="62" class="green" /><icon name="speaker" x="647" y="137" size="62" class="green" /><icon name="speaker" x="709" y="137" size="62" class="green" /><icon name="speaker" x="771" y="137" size="62" class="green" /><icon name="speaker" x="833" y="137" size="62" class="green" /><icon name="speaker" x="895" y="137" size="62" class="green" /><icon name="speaker" x="957" y="137" size="62" class="green" /><icon name="speaker" x="1019" y="137" size="62" class="green" /><icon name="speaker" x="1081" y="137" size="62" class="green" /><icon name="speaker" x="1143" y="137" size="62" class="green" /><icon name="speaker" x="27" y="205" size="62" class="green" /><icon name="speaker" x="89" y="205" size="62" class="green" /><icon name="speaker" x="151" y="205" size="62" class="green" /><icon name="speaker" x="213" y="205" size="62" class="green" /><icon name="speaker" x="275" y="205" size="62" class="green" /><icon name="speaker" x="337" y="205" size="62" class="green" /><icon name="speaker" x="399" y="205" size="62" class="green" /><icon name="speaker" x="461" y="205" size="62" class="green" /><icon name="speaker" x="523" y="205" size="62" class="green" /><icon name="speaker" x="585" y="205" size="62" class="green" /><icon name="speaker" x="647" y="205" size="62" class="green" /><icon name="speaker" x="709" y="205" size="62" class="green" /><icon name="speaker" x="771" y="205" size="62" class="green" /><icon name="speaker" x="833" y="205" size="62" class="green" /><icon name="speaker" x="895" y="205" size="62" class="green" /><icon name="speaker" x="957" y="205" size="62" class="green" /><icon name="speaker" x="1019" y="205" size="62" class="green" /><icon name="speaker" x="1081" y="205" size="62" class="green" /><icon name="speaker" x="1143" y="205" size="62" class="green" /><icon name="speaker" x="27" y="273" size="62" class="green" /><icon name="speaker" x="89" y="273" size="62" class="green" /><icon name="speaker" x="151" y="273" size="62" class="green" /><icon name="speaker" x="213" y="273" size="62" class="green" /><icon name="speaker" x="275" y="273" size="62" class="green" /><icon name="speaker" x="337" y="273" size="62" class="green" /><icon name="speaker" x="399" y="273" size="62" class="green" /><icon name="speaker" x="461" y="273" size="62" class="green" /><icon name="speaker" x="523" y="273" size="62" class="green" /><icon name="speaker" x="585" y="273" size="62" class="green" /><icon name="speaker" x="647" y="273" size="62" class="green" /><icon name="speaker" x="709" y="273" size="62" class="green" /><icon name="speaker" x="771" y="273" size="62" class="green" /><icon name="speaker" x="833" y="273" size="62" class="green" /><icon name="speaker" x="895" y="273" size="62" class="green" /><icon name="speaker" x="957" y="273" size="62" class="green" /><icon name="speaker" x="1019" y="273" size="62" class="green" /><icon name="speaker" x="1081" y="273" size="62" class="green" /><icon name="speaker" x="1143" y="273" size="62" class="green" /></g><g data-at="g2" data-fx="fade"><g opacity=".5"><icon name="speaker" x="1235" y="1" size="62" class="gray" /><icon name="speaker" x="1235" y="69" size="62" class="gray" /><icon name="speaker" x="1235" y="137" size="62" class="gray" /><icon name="speaker" x="1235" y="205" size="62" class="gray" /><icon name="speaker" x="1235" y="273" size="62" class="gray" /></g></g>
-<g data-at="g1"><text x="1290" y="150" font-weight="500">100 speakers</text><text class="ax" x="1290" y="196">Sold for $200 each</text><text class="ax" x="1290" y="240">Cost $120 each</text></g>
-table tight | At the $200 price | At the $120 cost
-- @g3 95 to keep | $19,000 of revenue | @g4 $11,400 of cost of goods sold
-- @g5 5 coming back | $1,000 refund liability | @g6 $600 right of return asset
---- @entry
-# One sale, two entries, and nothing is netted
-journal The price
-- @j1 Dr. Accounts receivable | 20,000
-- @j2 Cr. Sales revenue | 19,000
-- @j3 Cr. ==@n1 Refund liability== | 1,000
-journal The cost
-- @j4 Dr. Cost of goods sold | 11,400
-- @j5 Dr. ==@n2 Right of return asset== | 600
-- @j6 Cr. Inventory | 12,000
-```
-
-Start with returns. [g1] Polar Co. sells 100 speakers for $200 each, and they cost Polar $120 each. Customers can send them back for a full refund, [g2] and from experience, Polar expects 5 to come back. It doesn't know which 5, but it knows about how many. So the other 95 are the real sale. [g3] At $200 each, that's $19,000 of revenue, [g4] and $11,400 of cost. Now the 5. [g5] Polar expects to give back $1,000, and that's a refund liability. [g6] But it'll also get 5 speakers back, and they cost $600. That's an asset. [entry] Here are the entries. [j1] Debit receivables for the full $20,000. [j2] Credit revenue for $19,000, [j3] and the refund liability for $1,000. [j4] On the cost side, $11,400 is cost of goods sold, [j5] $600 is the right of return asset, [j6] and all $12,000 leaves inventory. The trap is to net the $600 against the $1,000. [n1] One is money that Polar owes, [n2] and the other is speakers that it's owed, so they stay apart.
-
-## Does it fix, or does it do more? (warranties)
-
-```screen
-# A second promise gets its own revenue
-[left 50]
-note @w1 Standard warranty, one year ;; If it breaks, Polar fixes it.
-list tight
-- @w2 All $200 is revenue today
-- @w4 **Assurance-type:** accrue its cost
+# When is a sale __@ti1=yellow not finished__?
+cards h=260
+- @h1 ![phone-return] A return ;; It __@h1+0.6 may come back__
+- @h2 ![gift-card] A gift card ;; It __@h2+0.6 isn't used__ yet
+- @h3 ![gym-weights] A joining fee ;; __@h3+1.4 Before__ any training
+- @h4 ![uniform] A brand ;; Licensed __@h4+1 for years__
+--- @sb
+# What happens to money __@ti2 on a Starbucks card__?
+logo starbucks
+[left 38]
+image hot-coffee 1:1 w=480
 [right]
-note @x1 Extended warranty, sold for $48 ;; Two years, and it covers damage too.
-list tight
-- @x3 **Service-type:** its own obligation
-- @x4 Revenue over the two years
-[full]
-timeline 0..24 pad=130
-- @x5 0 Sold
-- 24 Month 24
-- @x5 span green 0..24 50 customers × $48 = $2,400, or $100 a month
---- @x6
-# Three signs of a service-type warranty
-list numbers
-- @x7 The law does not require it
-- @x8 It lasts a long time
-- @x9 It does more than fix defects
+big @b1 Cards and rewards, fiscal 2026
+list plain
+- @b2 About __@b2+0.5 $15.1 billion__ went in
+- @b3 At year-end, it still owed __@b3+1 $1.7 billion__
+- @b4 Some of it __@b4+0.4* will never be spent__
+small Starbucks' Form 10-K for fiscal 2026
 ```
 
-Next, warranties. [w1] Every speaker comes with a one-year warranty. If it breaks, Polar fixes it. That only promises that the customer gets what they paid for, a speaker that works. [w2] It's not a second promise, so all of the $200 is still revenue today. [w4] What Polar records is the expected cost of the repairs, as a liability on the day of the sale. That's an assurance-type warranty. [x1] Polar also sells an extended warranty for $48. It lasts two years, and it covers you even if you drop the speaker. That goes beyond a speaker that works. [x3] It's a service-type warranty, and it's a performance obligation of its own. [x4] The revenue comes over the two years. [x5] If 50 customers buy one, that's $2,400, or $100 a month. [x6] And if the question doesn't tell you which kind it is? A warranty is more likely to be a service [x7] if the law doesn't require it, [x8] if it lasts a long time, [x9] or if it does more than fix defects.
+This video is about sales where the customer has paid, but [ti1] the company isn't finished. [h1] The goods may come back. [h2] A gift card isn't used yet. [h3] Somebody pays to join a gym, and the training comes later. [h4] Or a brand is licensed for years. So how much is revenue today? [sb] Take Starbucks. When you put money [ti2] on its card, you haven't bought any coffee yet, so it isn't revenue. [b1] In its 2026 fiscal year, [b2] about $15.1 billion went in through cards and rewards. [b3] At the end of the year, Starbucks still owed $1.7 billion. [b4] And some of that will never be spent. [title] In this video, we'll find the revenue when [returns] goods can come back, [extras] a warranty or points come with a sale, [cards keep] a gift card isn't all used, [fees] a customer pays to join, and [licenses royalty] a patent or a brand is licensed.
 
-## Points for next time (points)
-
-```screen
-# Points can be part of what the customer paid for
-table tight A $400 order | On its own | Share | Gets
-- @p1 Speakers | $400 | 80% | @p1g $320
-- @p2 Points for next time | 100 | 20% | @p2g 80
-- (double) @p3 Total | $500 | 100% | $400
-buckets
-- @p1h The speakers' $320 ;; Revenue today
-- @p2h The points' $80 ;; When they are used, or expire
-small @mr **A material right:** something the customer could not get without buying first
-```
-
-Polar also gives points. [p1] A customer pays $400 for speakers, [p2] and gets points for the next order. After allowing for points that never get used, they're worth $100. [mr] Nobody gets those points without buying first, so they're a material right. That makes them a second promise, and it needs a share of the $400. [p3] Out of $500 of standalone value, [p1g] the speakers get 80%, or $320, [p1h] and that's revenue today. [p2g] The points get $80, [p2h] and that waits until the customer uses them, or they expire. If everybody gets the same discount anyway, it isn't a second promise, and there's nothing to defer.
-
-## The money on the card (cards)
+## Some of the goods will come back (returns)
 
 ```screen
-# The unused part is earned as the rest is used
-stack max=50 Polar sells $50,000 of gift cards ;; @k0 All of it starts as a contract liability
-- @k1 gray 45 $45,000 ;; Should be used
-- @k2 dark 5 $5,000 ;; Breakage
-eq @k3 $18,000 used | @k3a ÷ $45,000 | @k3b **= 40%**
-note @k3c Do not divide by the full $50,000 ;; Nobody is going to use the breakage.
---- @k4
-# So 40% of the breakage is revenue, too
-table tight
-- @k4+0.4 Cards used | $18,000
-- @k5 Breakage: 40% of $5,000 | 2,000
-- (total) @k5b Revenue | $20,000
-stack @k6 max=50 At the end of the year
-- @k6 green 20 $20,000 ;; Revenue
-- @k6 gray 30 $30,000 ;; Still a contract liability
-small @k7 Unused money that must go to a state is a liability, and never revenue
-```
-
-Now, back to the gift cards. Polar sells $50,000 of them. [k0] On that day it owes $50,000 of speakers, so the whole amount is a contract liability. [k1] It expects customers to use $45,000. [k2] The other $5,000 will sit in a drawer. That's called breakage, and Polar expects to keep it. But it can't take it all on day one. It earns the breakage as the other cards get used. [k3] This year, customers spend $18,000. Compare that with [k3a] the $45,000 that Polar expects them to use, [k3b] and it's 40%. [k3c] The mistake here is to divide by the full $50,000. [k4] So Polar records the $18,000, [k5] plus 40% of the breakage, which is $2,000. [k5b] That's $20,000 of revenue, [k6] and $30,000 is still a liability. Starbucks does it the same way. Its report says that it records breakage in proportion to the cards that customers redeem. [k7] There's one limit. If a state's unclaimed property law says that the unused money goes to the state, it's a liability. It's never revenue.
-
-## Handing over an idea (licenses)
-
-```screen
-# A patent is handed over. A brand needs support
-[left 58]
-chart h=540 x=0..5 y=0..50000:25000 $ xt="0 Signed, 5 Year 5" right=40
-- @l1 line dark 0,0 0,50000 5,50000 at=0.45,43000 ;; Patent: all of it at once
-- @l2 line green 0,0 5,50000 dur=2.4 at=2.25,15000 ;; Brand: $10,000 a year
+# Five of these __@ti1 will come back__
+svg h=390
+<many picture="speaker" count="100" across="20" x="0" y="10" size="60" step="77" gone="96 97 98 99 100" data-at="r2" />
+text @r0 100 speakers at $200 each, and customers __@r0b can send them back__
+eq @r3 Revenue: 95 × $200 = ((@r3+1.2 $19,000))
+--- @j0
+# The sale: __@ti2 a refund liability__
+[left 40]
+image speaker-back 1:1 w=500
 [right]
-note @l1n Functional ;; A right to use it, just as it is today
-note @l2n Symbolic ;; A right to access it, while Polar keeps it up
-note @l3 Royalty of 5% ;; @l3b $10,000 on this year's $200,000 of sales
---- @nes
-# Starbucks spreads this one over 40 years
-stack @nes max=40 About $7 billion from Nestlé, paid up front
-- @nes2 green 1 $176.5 million ;; A year, for 40 years
-- @nes2 gray 39
-text @nes3 Starbucks has to **keep supporting the brand**, so it is revenue over time
-small @nes+0.5 Starbucks Corporation, Form 10-K for the fiscal year ended September 28, 2025, Note 11
+journal The sale
+- @j1 Dr Accounts receivable | 20,000
+- @j2 Cr Sales revenue | 19,000
+- @j3 Cr Refund liability | 1,000
+--- @c0
+# The cost: __@ti3 a right of return asset__
+journal The cost, at $120 each
+- @c1 Dr Cost of goods sold | 11,400
+- @c2 Dr Right of return asset | 600
+- @c3 Cr Inventory | 12,000
+--- @c4
+# Don't __@c4+0.3=yellow net the two__
+buckets h=190
+- @c4b ![cash] Refund liability
+  - @c4b+0.3 $1,000, at __@c4b+1.4 the selling price__
+- @c5 ![packages] Right of return asset
+  - @c5+0.3 $600, at __@c5+1.4 cost__
+--- @nk
+# Nike has __@nk+0.4 one of each__
+logo nike
+[left 38]
+image sneakers 1:1 w=480
+[right]
+table May 31, 2026 | Amount
+- @n1 Reserve for returns: a liability | ((@n1+0.9 $1.1 billion))
+- @n2 Cost of goods expected back: an asset | ((@n2+2.2 $0.5 billion))
+small Nike's Form 10-K for fiscal 2026
 ```
 
-Last, licenses. Sometimes you don't sell a thing. You sell the right to use an idea. Polar sells two of them, for $50,000 each, and both last five years. [l1] The first is a patent for its speaker design. [l1n] That's functional. It works on its own, and Polar has nothing more to do, so it's all revenue when the customer can start using it. [l2] The second is Polar's name, for another company's headphones. [l2n] That's symbolic. A name is valuable mainly because Polar keeps up its reputation, so Polar records it over the five years, at $10,000 a year. [l3] It also gets a royalty of 5% of the headphone sales. Don't estimate that. Record it as the sales happen. [l3b] On $200,000 of sales, that's $10,000. [nes] And here's a real one, from the same report. Nestlé paid Starbucks about $7 billion up front, for the rights to sell its products. [nes2] Starbucks is spreading that over 40 years. [nes3] Why? Because it has to keep supporting the brand that whole time.
+Polar Co. makes wireless speakers. [r0] It sells 100 of them for $200 each, and customers [r0b] can send them back for a refund. [r2] From experience, Polar expects that [ti1] five will come back. [r3] So its revenue is 95 times $200, or $19,000. [j0] What about the other $1,000? [j1] Customers owe the full $20,000. [j2] Only $19,000 is sales revenue. [j3] Polar expects to give the rest back, so it's [ti2] a refund liability. [c0] The cost splits the same way. Each speaker cost $120. [c1] Cost of goods sold is for 95 speakers, $11,400. [c2] The other five cost $600. Polar expects to get them back, so that's an asset, called [ti3] a right of return asset. [c3] And all 100 speakers leave inventory. [c4] Don't net the two. [c4b] One's a liability, at the selling price, [c5] and one's an asset, at cost. [nk] Nike has one of each. In May 2026, [n1] it had a reserve of $1.1 billion for returns. [n2] And for the cost of the goods it expects back, it had an asset of about half a billion dollars.
 
-## The whole thing on one screen (recap)
+## A warranty or points with the sale (extras)
 
 ```screen
-# What do you still owe?
+# Is the warranty __@ti1 a second promise__?
+buckets h=190
+- @w1 ![warranty-fix] Standard warranty
+  - @w1b It only says // __@w1b+0.5 the speaker works__
+  - @w2 __@w2+0.3=yellow No__: accrue its cost // at the sale
+- @w3 ![calendar] Extended warranty
+  - @w3b Customers __@w3b+0.5 buy it separately__
+  - @w4 __@w4+0.3 Yes__: spread its revenue // over the coverage
+--- @m0
+# It's __@ti2 earned month by month__
+stack max=2400 50 warranties at $48, sold October 1: __@m0b $2,400__
+- @m2 green 300 __@m2+1 $300__ ;; Year 1
+- @m3 gray 1200 $1,200 ;; Year 2
+- @m3+0.3 gray 900 $900 ;; Year 3
+eq @m1 A month: $2,400 ÷ 24 = ((@m1+0.8=black $100))
+text @m3+0.6 At December 31, Year 1, $2,100 is still __@m4 a contract liability__
+--- @p0
+# When are __@ti3 points__ a second promise?
+[left 40]
+image stamp-card 1:1 w=480
+[right]
+big @p1 When they give a material right
+list plain
+- @p2 A benefit that the customer // __@p2+0.8* wouldn't get without this sale__
+- @p3 A discount that everybody gets // __@p3+0.6=yellow isn't one__
+--- @q0
+# Then __@ti4 split the price__
+table A $400 sale, with points | Alone | Share | Revenue
+- @q1 Speakers | $400 | @q3 80% | ((@q4 $320)) ;; now
+- @q2 Points | 100 | @q3 20% | ((@q5=black $80)) ;; later
+- (total) @q3 Total | $500 | 100% | $400
+text @q6 The $80 waits until the points are __@q6+0.8 used or expire__
+```
+
+Now, is a warranty [ti1] a second promise? [w1] A standard warranty [w1b] only says that the speaker works. [w2] That's not a separate promise, so Polar accrues the expected cost at the sale. [w3] An extended warranty does more, [w3b] and customers buy it separately. [w4] That is a separate promise, so its revenue is spread over the coverage. [m0] Say that 50 customers each pay $48 for two years of it. [m0b] That's $2,400, and it's [ti2] earned month by month: [m1] $100 a month. [m2] If they buy it on October 1, Year 1 gets $300. [m3] The other $2,100 is still [m4] a contract liability. [p0] What about [ti3] points? [p1] They're a separate promise only if they give the customer a material right. [p2] That's a benefit the customer wouldn't get without this sale. [p3] If everybody gets the same discount, it isn't one. [q0] So say that a customer buys $400 of speakers and gets points. [q1] Alone, the speakers sell for $400. [q2] The points are worth $100, after leaving out the ones that will never be used. [ti4] Split the price [q3] in that proportion, 80 to 20. [q4] $320 is revenue now, [q5] and $80 is for later. [q6] It becomes revenue when the points are used, or when they expire.
+
+## A gift card that isn't all used (cards)
+
+```screen
+# A gift card is __@ti1 money in advance__
+[left 38]
+image gift-card 1:1 w=460
+[right]
+journal Polar Co. sells gift cards
+- @g1 Dr Cash | 50,000
+- @g2 Cr Contract liability | 50,000
+text @g3 __@g3+0.4=yellow No revenue__ yet: Polar Co. // still owes the speakers
+--- @d0
+# Some of it will __@ti2 never be used__
+[left 38]
+image card-drawer 1:1 w=480
+[right]
+big @d1 That part is called breakage
+list plain
+- @d2 Expected to be used: __@d2+1.6 $45,000__
+- @d3 Expected breakage: __@d3+0.4 $5,000__
+--- @e0
+# Breakage __@ti3 follows the cards that are used__
+svg h=420
+<text x="0" y="34" font-weight="500">Expected to be used: $45,000</text>
+<g data-at="e1"><bar x="0" y="62" width="632" class="green" /><bar x="648" y="62" width="932" class="gray" /></g>
+<text x="0" y="176" data-at="e1" hl="e1b">$18,000 used</text><text x="632" y="176" text-anchor="end" data-at="e2" hl="e2" font-weight="500">40%</text>
+<text x="0" y="280" font-weight="500">Expected breakage: $5,000</text>
+<g data-at="e3"><bar x="0" y="308" width="632" class="green" /><bar x="648" y="308" width="932" class="gray" /></g>
+<text x="0" y="422" data-at="e3b" hl="e3b">$2,000 recognized</text><text x="632" y="422" text-anchor="end" data-at="e3" hl="e3" font-weight="500">40%</text>
+eq @e4 Revenue: $18,000 + $2,000 = ((@e4+1.6 $20,000))
+--- @x0
+# What do you __@ti4 divide by__?
+table $18,000 of cards used | Share | Breakage
+- @x1 ÷ all the cards, $50,000 | 36% | __@x2=yellow $1,800__
+- @x3 ÷ the cards that will be used, $45,000 | 40% | ((@x4 $2,000))
+--- @y0
+# What does Polar Co. __@y0+0.4 still owe__?
+tacct Contract liability
+- @y1 right Cards sold | 50,000
+- @y2 left Cards used | 18,000
+- @y3 left Breakage | 2,000
+- @y4 right (total) Ending | ((@y4+0.5 30,000))
+--- @yy
+# What about __@ti5 next year__?
+table | Used | Share | Breakage | Revenue
+- @yy1 Year 1 | $18,000 | 40% | $2,000 | $20,000
+- @yy2 Year 2 | ((@yy2+0.8=black 13,500)) | ((@yy3 30%)) | ((@yy4 1,500)) | ((@yy5 15,000))
+text @yy6 The other 30% __@yy6+0.6 comes later__, with the last of the cards
+```
+
+Next, a gift card. It's [ti1] money in advance. [g1] Polar sells $50,000 of them, [g2] and all of it is a contract liability. [g3] There's no revenue, because Polar still owes the speakers. [d0] But some of that money will [ti2] never be used. Maybe the card is in a drawer. [d1] That part is called breakage. [d2] Of the $50,000, Polar expects customers to use $45,000. [d3] The other $5,000 is breakage. When is it revenue? Not on the day of the sale. [e0] Breakage [ti3] follows the cards that are used. [e1] This year, customers use [e1b] $18,000. [e2] That's 40% of what Polar expects them to use. So it recognizes [e3] 40% of the breakage, too, which is [e3b] $2,000. [e4] The revenue is $18,000 plus $2,000, or $20,000. [x0] The hard part is what to [ti4] divide by. [x1] If you divide by all the cards sold, you get 36%, [x2] and only $1,800. That's the common mistake. [x3] Divide by the cards that will be used, [x4] and it's $2,000. [y0] So what does Polar still owe? [y1] Start with $50,000. [y2] Take out what was used, [y3] and the breakage, [y4] and $30,000 is left. [yy] What about [ti5] next year? [yy1] So far, 40% is done. [yy2] In Year 2, customers use $13,500 more. [yy3] That's 30% of the $45,000, [yy4] so 30% of the breakage is $1,500, [yy5] and the revenue is $15,000. [yy6] The last 30% comes with the rest of the cards.
+
+## Can you keep the unused money? (keep)
+
+```screen
+# Starbucks __@ti1 doesn't wait__
+logo starbucks
+[left 38]
+image barista 1:1 w=500
+[right]
+big @s1 $222 million of breakage
+list plain
+- @s1b __@s1b+0.4 Revenue__, in fiscal 2026
+- @s2 In proportion to __@s2+0.6 what customers use__
+- @s3 "__@s3+0.8=line the majority of stored value cards__ // __@s3+2.4=line are redeemed within one year__"
+small Starbucks' Form 10-K for fiscal 2026
+--- @f0
+# Does Polar Co. __@ti2 get to keep it__?
+stairs
+- @f1 Is it free of // state claims? | @f1+2.2 No > A liability, not revenue
+- @f2 Does it expect // to keep some? | @f2+1.6 No > Wait until use is remote
+- @f3 (end) Follow the // cards used
+--- @v0
+# The same $18,000 of cards, __@ti3 two answers__
+table | Revenue | Still owed
+- @v1 Polar Co. keeps the unused money | ((@v1+0.8=black $20,000)) | $30,000
+- @v2 A state gets the unused money | ((@v2+2.4 $18,000)) | ((@v3 $32,000))
+text @v3 Some of the $32,000 is owed __@v3+0.9 to the state__
+```
+
+Starbucks works the same way. [ti1] It doesn't wait for a card to expire. [s1] It recognized about $222 million of breakage [s1b] as revenue in fiscal 2026, [s2] in proportion to what customers do use. [s3] It says that historically, "the majority of stored value cards are redeemed within one year." [f0] But does Polar [ti2] get to keep the unused money? There are two questions. [f1] First, is it free of state claims? Some laws send unclaimed money to the state. Then it's a liability, and never revenue. [f2] Second, does Polar expect to keep some of it? If not, it waits until there's only a remote chance that the cards will be used. [f3] If both answers are yes, the breakage follows the cards that are used. [v0] So the same $18,000 of cards can have [ti3] two answers. [v1] If Polar keeps the unused money, the revenue is $20,000. [v2] If a state gets it, there's no breakage revenue, so it's $18,000. [v3] Then Polar still owes $32,000, and some of that is owed to the state.
+
+## A fee for joining (fees)
+
+```screen
+# Is a joining fee __@ti1 revenue on day one__?
+[left 40]
+image gym-desk 1:1 w=500
+[right]
+big @a1 A form, and a new account
+list plain
+- @a2 Signing up usually gives // the customer __@a2+1.2=yellow nothing by itself__
+- @a3 So the fee is __@a3+0.4* an advance__ // for what comes later
+--- @pf
+# Planet Fitness __@ti2 spreads its joining fee__
+logo planet-fitness
+[left 38]
+image gym-weights 1:1 w=480
+[right]
+big @pf1 At the clubs that it owns
+text @pf2 "The Company recognizes enrollment // fees ratably over the estimated duration // of the membership life, which is // __@pf3=line generally two years__."
+small Planet Fitness's Form 10-K for 2025
+--- @u0
+# Does a renewal cost __@ti3 the fee again__?
+[left 38]
+image signing 1:1 w=480
+[right]
+list
+- @ua Yes ;; Spread it over __@ua+0.9 the contract__
+- @ub No ;; Spread it over the time // that you __@ub+0.9 expect them to stay__
+- @uc But only if skipping the fee // is __@uc+1 a material right__
+--- @ud
+# A __@ud+0.6 $600 setup fee__, and $100 a month
+table Does a renewal cost the fee again? | Spread over | Fee | Month
+- @u1 Yes: a one-year contract | 12 months | $50 | ((@u2 $150))
+- @u3 No: customers stay two years | 24 months | $25 | ((@u4 $125))
+```
+
+A new customer often pays a fee to join, and can't get it back. Is that [ti1] revenue on day one? [a1] Somebody fills in a form, and opens an account. [a2] That usually gives the customer nothing by itself. [a3] So the fee is an advance for what comes later. [pf] Planet Fitness [ti2] spreads its fee. [pf1] At the clubs that it owns, [pf2] it recognizes the fee over the time that it expects a member to stay, [pf3] which is "generally two years." [u0] How do you know how long? Ask if a renewal costs [ti3] the fee again. [ua] If it does, spread the fee over the contract. [ub] If it doesn't, spread it over the time that you expect customers to stay, [uc] as long as skipping the fee is a material right, like the points. [ud] Say that Polar plays music in shops, for a $600 setup fee and $100 a month. [u1] If every one-year renewal costs the fee again, that's 12 months, at $50. [u2] So a month's revenue is $150. [u3] If renewals skip the fee, and customers stay two years, it's 24 months, at $25. [u4] Then a month is $125.
+
+## A patent, or a brand (licenses)
+
+```screen
+# What does the customer __@ti1 get with a license__?
+buckets h=190
+- @l1 ![film-crew] Functional
+  - @l1b Software, patents, films
+  - @l2 It works __@l2+0.4 as it is__
+  - @l3 Revenue __@l3+0.4 when they can use it__
+- @l4 ![brand-cap] Symbolic
+  - @l4b Brands, logos, franchises
+  - @l5 You __@l5+0.3 keep supporting it__
+  - @l6 Revenue __@l6+0.3 over the license__
+--- @k0
+# Two five-year licenses, at __@ti2 $50,000 each__
+svg h=480
+<rect x="0" y="400" width="700" height="3" style="fill:var(--text)" /><rect x="860" y="400" width="700" height="3" style="fill:var(--text)" />
+<text x="0" y="36" font-weight="500" data-at="k1">The patent</text><g data-at="k1b"><column x="0" y="120" width="116" height="280" class="green" /><text x="0" y="98" hl="k1b">$50,000</text></g>
+<text x="860" y="36" font-weight="500" data-at="k2">The brand name</text><g data-at="k2b"><column x="860" y="344" width="116" height="56" class="green" /><column x="1006" y="344" width="116" height="56" class="green" /><column x="1152" y="344" width="116" height="56" class="green" /><column x="1298" y="344" width="116" height="56" class="green" /><column x="1444" y="344" width="116" height="56" class="green" /><text x="860" y="322" hl="k2b">$10,000</text></g>
+<text class="ax" x="58" y="456" text-anchor="middle">Year 1</text><text class="ax" x="204" y="456" text-anchor="middle">Year 2</text><text class="ax" x="350" y="456" text-anchor="middle">Year 3</text><text class="ax" x="496" y="456" text-anchor="middle">Year 4</text><text class="ax" x="642" y="456" text-anchor="middle">Year 5</text>
+<text class="ax" x="918" y="456" text-anchor="middle">Year 1</text><text class="ax" x="1064" y="456" text-anchor="middle">Year 2</text><text class="ax" x="1210" y="456" text-anchor="middle">Year 3</text><text class="ax" x="1356" y="456" text-anchor="middle">Year 4</text><text class="ax" x="1502" y="456" text-anchor="middle">Year 5</text>
+--- @di
+# When is __@ti3 a film__ revenue for Disney?
+logo disney
+[left 38]
+image projector 1:1 w=480
+[right]
+big @di1 A broadcaster pays a fixed fee
+text @di2 Revenue "when the content is // __@di3=line available for use by the licensee__"
+small Disney's Form 10-K for fiscal 2026
+```
+
+A license lets somebody use what you've created. When is it revenue? It depends on what [ti1] the customer gets. [l1] Functional property is something like [l1b] software, a patent, or a film. [l2] It works as it is. [l3] So the revenue comes at once, when the customer can first use it. [l4] Symbolic property is [l4b] a brand, a logo, or a franchise. [l5] It has value because you keep supporting it. [l6] So the revenue is spread over the license. [k0] Say that Polar licenses a patent and its brand name for five years, at [ti2] $50,000 each. [k1] The patent is [k1b] $50,000 of revenue in Year 1, and nothing after that. [k2] The brand is [k2b] $10,000 a year. [di] What about [ti3] a film? [di1] When a broadcaster pays Disney a fixed fee to show one, [di2] Disney's report says it's revenue when the film is [di3] "available for use by the licensee."
+
+## A share of the customer's sales (royalty)
+
+```screen
+# Do you __@ti1 estimate a royalty__?
+[left 40]
+image toys 1:1 w=480
+[right]
+big @o1 __@o1+0.3=yellow No__, wait for the sale
+list plain
+- @o2 It's __@o2+0.6 a share of the customer's sales__
+- @o3 That's different from a bonus
+- @o4 If the license starts later, // __@o4+1.2 wait for that, too__
+--- @t0
+# The brand's revenue in __@ti2 Year 1__
+bridge h=380 $
+- @t1 (start) $50,000 ÷ 5 | 10000
+- @t2 5% × $200,000 | +10000
+- @t3 (total) Year 1 | ((@t3+0.5 20000))
+text @t2b The customer sells $200,000 of goods __@t2c with the brand on them__
+--- @z0
+# What if the money comes __@ti3 in January__?
+timeline pad=0 6..14
+- @z0 year gray 6..12 Year 1
+- @z0 year gray 12..14 Year 2
+- @z1 span green 9..12 __@z1+0.5 $60,000 of sales__
+- @z2 13 January 30 ;; The royalty is paid
+eq @z3 5% × $60,000 = ((@z3+0.5 $3,000))
+text @z4 Revenue in __@z4+0.2* Year 1__, and __@z5 a receivable__ until January
+```
+
+A license can also pay a royalty. [ti1] Do you estimate it? [o1] No, you wait for the sale, [o2] because a royalty is a share of what the customer sells. [o3] That's different from a bonus, which you do estimate. [o4] And if the license hasn't started yet, wait for that, too. [t0] So go back to the brand. What's the revenue in [ti2] Year 1? [t1] The fixed fee is $10,000. [t2b] The customer also sells $200,000 of goods [t2c] with the brand on them, and pays 5%. [t2] That's another $10,000. [t3] The total is $20,000. [z0] What if some of the money comes [ti3] in January? [z1] In the last three months of Year 1, the customer sells $60,000. [z2] It pays that royalty on January 30. [z3] The $3,000 is still revenue [z4] in Year 1, because that's when the sales happened. Until January, it's [z5] a receivable.
+
+## All of it on one screen (recap)
+
+```screen
+# What's __@ti1 revenue today__?
 recap
-- @r1 Returns | @r1b Record only what you expect to keep
-- @r2 Warranties | @r2b A service gets its own revenue
-- @r3 Points | @r3b A share of the price waits
-- @r4 Gift cards | @r4b Breakage, as the others are used
-- @r5 Licenses | @r5b Patent now, brand over time
+- @y5 :undo-2: Goods can come back | @y5b What you __@y5b+0.5 expect to keep__
+- @y6 :shield-check: Extended warranty | @y6b __@y6b+0.4 Over the coverage__
+- @y7 :gift: Unused gift cards | @y7b __@y7b+0.4* As the others are used__
+- @y8 :user-plus: A joining fee | @y8b __@y8b+0.4 Over the time they stay__
+- @y9 :cog: A patent or a film | @y9b __@y9b+0.4 At once__
+- @ya :award: A brand | @yb __@yb+0.4 Over the license__, plus royalties // as the customer sells
 ```
 
-Here it is on one screen. [r1] With returns, [r1b] record only what you expect to keep. [r2] For a warranty, [r2b] ask if it's a service, because a service gets its own revenue. [r3] When you give points, [r3b] some of the price has to wait. [r4] For gift cards, [r4b] record the breakage as the other cards are used. [r5] And for licenses, [r5b] a patent is revenue now, and a brand is revenue over time.
-
-## Your turn (question)
-
-Now you try one from the book. Cub Entertainment sells gift cards, and some of them will never be used. Before you do any math, find out who gets to keep that money. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Cub: $45,000
-[left 56]
-stack max=100 Cub sold $100,000 of gift cards
-- @a1 green 45 $45,000 ;; Used: revenue
-- @a2 gray 55 $55,000 ;; Still a liability
-table fit Unused money goes to | Cub | State
-- @a1 Cards used | $45,000 | $45,000
-- @b1 Breakage | 5,000 | @b2 0
-- (double) @b1 Revenue | $50,000 | @ok $45,000
-[right]
-answers
-- @ok $45,000
-- @w1 $50,000 ;; Adds half of the breakage
-- @w2 $55,000 ;; Adds all of the breakage
-- @w3 $100,000 ;; Records the cards when sold
-```
-
-[a1] Customers used $45,000 of the cards, so that much is revenue. [a2] The other $55,000 is still a liability. Now, what about the breakage? [b1] If Cub could keep it, it would record half of the $10,000, because half of the cards it expects to be used have been used. [b2] But here, the law sends the unused money to the state. It was never going to be Cub's, so there's no breakage revenue at all. [ok] The answer is just $45,000. Now the wrong answers. [w1] $50,000 adds that $5,000, as if Cub got to keep it. [w2] $55,000 adds all $10,000, and that's wrong even for a company that keeps its breakage. [w3] And $100,000 records the cards on the day they're sold, before Cub has given anybody anything.
+So [ti1] what's revenue today? [y5] When goods can come back, it's [y5b] what you expect to keep. [y6] For an extended warranty, spread it [y6b] over the coverage. [y7] For the unused part of gift cards, [y7b] go by how much the others are used. [y8] For a joining fee, use [y8b] the contract, or the time that customers stay. [y9] A patent or a film is revenue [y9b] at once. [ya] And a brand is revenue [yb] over the license, with royalties as the customer sells.
 
 ## Where to go next (outro)
 
-That's what you still owe after a sale. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll work through a full simulation, with two long-term contracts, and one of them is going to lose money. [date] See you there.
+Whenever a customer pays, ask what you still owe, and the revenue is what's left. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll work through a simulation with two long-term contracts, and one of them will lose money. [date] See you there.
