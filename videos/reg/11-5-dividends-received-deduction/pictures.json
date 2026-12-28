@@ -1,0 +1,7 @@
+{
+  "chocolate-line": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a green apron and a white paper cook's hat stands at a short conveyor belt and sets a brown chocolate bar on it. Four chocolate bars ride along the belt toward an open white box at its end. No wrappers with words."},
+  "milk-dividend": {"shape": "square", "bears": ["brown", "panda"], "shows": "A small green and white dairy barn with two big silver milk cans at its door. A brown bear in green overalls hands a plain white envelope to a giant panda in a gray suit jacket. A black and white cow stands beside the barn."},
+  "chocolate-shop": {"shape": "square", "bears": ["polar", "brown"], "young": true, "shows": "A cheerful chocolate shop counter under a green awning, with a glass case full of chocolate bars and a tall plate of round chocolates. A polar bear in a green apron hands a white box to a brown bear, and two small young bears wait in a line behind. No sign and no words."},
+  "quick-sale": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a gray suit jacket hurries out of a small round revolving door and holds a plain gray stock certificate in one paw and a few green bills in the other. A round white wall clock with no numbers stands on a post beside the door."},
+  "grain-co-op": {"shape": "square", "bears": ["brown", "panda"], "shows": "Three farmers, two brown bears and a giant panda in green overalls, pour sacks of golden wheat into one shared tall silver grain silo. A small gray tractor is parked beside it."}
+}

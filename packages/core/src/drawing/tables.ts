@@ -14,7 +14,7 @@ const tableOf = (page: Page, args: string, items: Item[], start: number, kind?: 
   let heads = args.trim(); // one with no | heads the first column alone
   if (kind === "st") [caption, heads] = args.includes("|") ? [args.slice(0, args.indexOf("|")).trim(), args.slice(args.indexOf("|"))] : [args, ""];
   // A column of amounts lines up on the right, and any other on the left.
-  const amount = (raw: string) => /^[-+(]?\$?[\d,.]+ ?(%?\)|[%x]|[FU]|(?:b|m|tr)illion\)?)?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?(=[a-z]+)?!?\*?|\*\*|==|~~|__|\(\(|\)\)|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
+  const amount = (raw: string) => /^[-+(]?\$?\(?[\d,.]+ ?(%?\)|[%x]|[FU]|(?:b|m|tr)illion\)?)?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?(=[a-z]+)?!?\*?|\*\*|==|~~|__|\(\(|\)\)|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
   const onRight = Array.from({ length: Math.max(...items.map((i) => cells(i.rest).length)) }, (_, c) => {
     const own = items.map((i) => (cells(i.rest)[c] ?? "").trim()).filter(Boolean);
     return c > 0 && (kind === "st" || (own.length > 0 && own.filter(amount).length * 2 >= own.length));
