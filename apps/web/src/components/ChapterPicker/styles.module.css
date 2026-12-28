@@ -50,6 +50,20 @@
   line-height: 1.6;
 }
 
+/* Quick start, and what it opens, which goes under it where there is no room
+   beside it. */
+.quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.9rem;
+  align-items: center;
+  margin-top: 1.25rem;
+}
+
+.quickDetail {
+  color: var(--pick-quiet);
+}
+
 /* The exam section's bear, from the page's own set. */
 .bear {
   flex: none;
@@ -443,6 +457,12 @@
     background: color-mix(in srgb, var(--cpab-link-accent) 88%, #000000);
     color: var(--cpab-on-green);
   }
+}
+
+/* The dock's button, without its light or the space before it. */
+.start.quickButton {
+  flex: none;
+  margin-left: 0;
 }
 
 @media (max-width: 996px) {

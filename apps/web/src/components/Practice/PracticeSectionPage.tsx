@@ -39,6 +39,10 @@ import {
 } from "./settings";
 import styles from "./pages.module.css";
 
+/** What Quick start opens, whatever the options say: a short run of
+ *  multiple-choice questions from the whole section, at random. */
+const QUICK = { kind: "mcq", textbook: true, count: 25, random: true } as const;
+
 /** A section's practice page with chapters ticked, which its tabs carry from
  *  one exam section to the next. */
 const pageUrl = (section: string, from: string) =>
@@ -48,7 +52,8 @@ const pageUrl = (section: string, from: string) =>
  * /practice/<section>, from the navbar's Practice menu: how to practice
  * (PracticeOptions.tsx), then what: any chapters of the section, whole parts of
  * the book, or all of it, from the same index as the flashcards page
- * (src/components/ChapterPicker). Start opens a session (SessionPage.tsx).
+ * (src/components/ChapterPicker). Start opens a session (SessionPage.tsx), and
+ * so does Quick start, by the title, with nothing to pick.
  */
 export default function PracticeSectionPage({
   catalog,
@@ -111,6 +116,14 @@ export default function PracticeSectionPage({
           section={sectionId}
           title={`Practice ${code}`}
           lead="Tick any chapters, whole parts, or the entire section. You can mix exam sections too."
+          quickStart={{
+            to: sessionUrl(sectionId, {
+              ...QUICK,
+              seed,
+              version: versionOf(catalog, [sectionId]),
+            }),
+            detail: `${QUICK.count} random multiple-choice questions from all of ${code}`,
+          }}
         />
         <SectionTabs current={sectionId} picks={picks} to={(id) => pageUrl(id, from)} />
         <PracticeOptions available={all} unit={`${one}s`} />
