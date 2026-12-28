@@ -1,0 +1,10 @@
+{
+  "truck-steps": {
+    "shape": "square",
+    "shows": "Five stacks of plain silver coins stand side by side in a row like stairs, each clearly taller than the one on its left. A small white delivery truck with a green cab climbs them from the left and is now on the third stack, tilted a little upward. No bears, no words, and no numbers."
+  },
+  "idle-truck": {
+    "shape": "square",
+    "shows": "A white delivery truck with a green cab, dusty and unused, stands behind a closed gray wire gate. Grass has grown up high around its wheels, and a small bird sits on its roof. The whole truck and the gate fit inside the picture with empty space around them. No bears, no words, and no numbers."
+  }
+}
