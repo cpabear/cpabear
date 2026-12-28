@@ -27,7 +27,7 @@ image laptops 1:1 w=460
 big @he One form for an education credit // was __@he2 filled in the wrong way__
 list plain
 - @hn About __@hn2 600,000 returns__ held up, // across several companies
-- @hd Refunds came __@hd2=yellow up to six weeks late__
+- @hd Refunds could take // __@hd2=yellow up to six weeks longer__
 small ABC News, March 13, 2013
 --- @qt
 # H&R Block __@ti3 told its clients__
@@ -39,7 +39,7 @@ big @qw __@qw2=line "This was our mistake"__
 small The chief executive's letter to clients, March 2013
 ```
 
-What does a CPA have to do when there's [ti1] a mistake on a return that's already been filed? The answer is in [cr] [cr2] Treasury {Circular 230|Circular two thirty}. [cr3] It has the rules for everybody who [cr4] practices before the IRS, [cr5] and the exam likes to ask [cr6] what they have to do. [hr] It can happen to anybody. Early in 2013, some companies' tax software, including some of {H&R Block's|H and R Block's}, [ti2] made a mistake. [he] It filled in [he2] one form for an education credit the wrong way. [hn] The IRS held up about [hn2] 600,000 returns, across several companies, [hd] and refunds came [hd2] up to six weeks late. [qt] So {H&R Block|H and R Block} [ti3] told its clients. The chief executive wrote to them, and said, quote, [qw] [qw2] "This was our mistake." [title] In this video, the mistake is the client's. We'll see [ask] when a CPA has to ask, [tell] who they have to tell, [no advice] and what they can't sign. Then we'll look at [papers fees conflict] papers, fees, and conflicts, [trouble] and what happens to a CPA who breaks the rules.
+What does a CPA have to do when there's [ti1] a mistake on a return that's already been filed? The answer is in [cr] [cr2] Treasury {Circular 230|Circular two thirty}. [cr3] It has the rules for everybody who [cr4] practices before the IRS, [cr5] and the exam likes to ask [cr6] what they have to do. [hr] It can happen to anybody. Early in 2013, some companies' tax software, including some of {H&R Block's|H and R Block's}, [ti2] made a mistake. [he] It filled in [he2] one form for an education credit the wrong way. [hn] The IRS held up about [hn2] 600,000 returns, across several companies, [hd] and a refund could take [hd2] up to six weeks longer. [qt] So {H&R Block|H and R Block} [ti3] told its clients. The chief executive wrote to them, and said, quote, [qw] [qw2] "This was our mistake." [title] In this video, the mistake is the client's. We'll see [ask] when a CPA has to ask, [tell] who they have to tell, [no advice] and what they can't sign. Then we'll look at [papers fees conflict] papers, fees, and conflicts, [trouble] and what happens to a CPA who breaks the rules.
 
 ## When you have to ask (ask)
 

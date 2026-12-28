@@ -84,6 +84,18 @@ At common law, an offer can be revoked at any time before acceptance unless the 
 
 > **Example:** Polar Co., a merchant, sends Bear Co. a signed letter promising to hold its offer open for 6 months. The offer is firm for only **3 months**. After that, Polar Co. may revoke it at any time before Bear Co. accepts.
 
+```drawing
+# A six-month promise is firm for three months
+text: A timeline of Polar Co.'s letter, which promises to hold the offer open for six months. The offer is firm for the first three months. For the last three, Polar can revoke it at any time before Bear Co. accepts.
+slide: reg/3.8/firm/3
+timeline 0..10
+- 1.4 w=320 The letter
+- 5 w=320 Three months ;; The most // the UCC allows
+- 8.6 w=340 Six months ;; What Polar promised
+- span green 1.4..5 Firm
+- span gray 5..8.6 Polar can revoke it
+```
+
 <MultipleChoice id="MCQ-REG-00227">
 
 On February 1, Polar Co., an office furniture dealer, sent Bear Co. a signed letter offering to sell 500 desks at \$300 each and promising to keep the offer open until September 1. Bear gave nothing in exchange for the promise. On June 10, Polar notified Bear that it was revoking the offer, and on June 20, Bear tried to accept it. Which of the following is correct?
@@ -109,6 +121,20 @@ The UCC rejects the common law mirror image rule. Under **UCC §2-207**, a defin
 - **If either party is not a merchant**, additional terms are only **proposals** and become part of the contract only if the offeror agrees.
 
 > **Example:** Kodiak Inc. offers to sell 500 units of inventory to Salmon Entertainment at \$20 each. Salmon replies, "We accept; delivery to our loading dock by 8 a.m." Both are merchants, and the delivery-time term does not materially alter the deal, so it becomes part of the contract unless Kodiak objects within a reasonable time. A new term requiring arbitration of all disputes is more likely to be a material alteration that does not become part of the contract without Kodiak's agreement.
+
+```drawing
+# Is the 8 a.m. delivery in the contract?
+text: Four questions in order about the term that Salmon added. Are both parties merchants? If not, it is only a proposal. Is Kodiak's offer open to new terms, is the change a minor one, and does Kodiak let it stand? A no to any of these keeps the term out. With four yes answers, delivery by 8 a.m. is part of the contract.
+slide: reg/3.8/out
+fork
+- Are both parties merchants? | No > Only a proposal
+- Is the offer open to new terms? | No > The term stays out
+- Is the change a minor one? | No > The term stays out
+- Does Kodiak let it stand? | No > The term stays out
+- (end) Delivery by 8 a.m. is in the contract
+```
+
+Giving up a warranty is not a minor change. In 1986 and 1987, a company called Step-Saver bought 142 copies of a program to resell. Its purchase orders and the seller's invoices said nothing about warranties, but a license printed on each package gave up nearly all of them. The program caused trouble, and in 1991 a [federal appeals court](https://static.case.law/f2d/939/html/0091-01.html) held that the license was not part of the contract between the two merchants, because it would have materially altered the deal.
 
 <MultipleChoice id="MCQ-REG-00228">
 
@@ -340,7 +366,54 @@ Identification occurs when specific goods are designated as the goods the contra
 | **No carrier, merchant seller** | The buyer **receives** the goods |
 | **No carrier, non-merchant seller** | The seller **tenders** delivery (makes the goods available) |
 
+Suppose Kodiak Inc. sells \$20,000 of conforming goods to Grizzly Inc., and the carrier's truck burns on the way, through nobody's fault. The kind of contract decides who loses the \$20,000:
+
+```drawing
+# The same fire under two contracts
+text: Two roads from Kodiak Inc. to Grizzly Inc., with a truck fire halfway. Under a shipment contract, the risk passed when the carrier got the goods, so Grizzly bears the $20,000 loss. Under a destination contract, the risk would have passed only on tender at the end of the road, so Kodiak bears it.
+slide: reg/3.9/road/2
+svg h=520
+<g><picture name="factory" x="150" y="350" width="270" height="235" /><text x="150" y="408" text-anchor="middle" font-weight="500">Kodiak Inc.</text></g>
+<g><picture name="warehouse" x="1640" y="350" width="270" height="235" /><text x="1640" y="408" text-anchor="middle" font-weight="500">Grizzly Inc.</text></g>
+<text x="350" y="60" font-weight="500">Shipment contract</text><text x="1450" y="60" text-anchor="end">Grizzly bears the loss</text>
+<road y="126" from="356" to="1444" around="900" class="green" />
+<icon name="flame" x="900" y="92" size="68" />
+<path d="M347 92V206" stroke="var(--green)" stroke-width="6" fill="none" /><text x="370" y="200" class="ax">The risk passes here</text>
+<text x="350" y="340" font-weight="500">Destination contract</text><text x="1450" y="340" text-anchor="end">Kodiak bears the loss</text>
+<road y="406" from="356" to="1444" around="900" />
+<icon name="flame" x="900" y="372" size="68" />
+<path d="M1453 372V486" stroke="var(--green)" stroke-width="6" fill="none" /><text x="1430" y="480" text-anchor="end" class="ax">The risk passes here</text>
+[phone]
+svg h=850
+<g><picture name="factory" x="115" y="180" width="205" height="180" /><text x="0" y="236" font-weight="500">Kodiak Inc.</text></g>
+<g><picture name="warehouse" x="705" y="180" width="205" height="180" /><text x="820" y="236" text-anchor="end" font-weight="500">Grizzly Inc.</text></g>
+<text x="0" y="344" font-weight="500">Shipment contract</text>
+<road y="410" from="14" to="806" around="410" class="green" />
+<icon name="flame" x="410" y="376" size="68" />
+<path d="M3 376V484" stroke="var(--green)" stroke-width="6" fill="none" /><text x="24" y="482" class="ax">The risk passes here</text>
+<text x="24" y="530">Grizzly bears the loss</text>
+<text x="0" y="650" font-weight="500">Destination contract</text>
+<road y="716" from="14" to="806" around="410" />
+<icon name="flame" x="410" y="682" size="68" />
+<path d="M817 682V790" stroke="var(--green)" stroke-width="6" fill="none" /><text x="796" y="788" text-anchor="end" class="ax">The risk passes here</text>
+<text x="796" y="836" text-anchor="end">Kodiak bears the loss</text>
+```
+
 > **Example:** Bear Co., a merchant, sells office furniture to a customer who will pick it up. Bear Co. calls to say the furniture is ready, but a fire destroys it overnight before the customer arrives. Bear Co. bears the loss, because a merchant seller keeps the risk until the buyer actually receives the goods.
+
+If the seller had not been a merchant, the risk would have passed on tender, with the call, and the customer would have borne the loss:
+
+```drawing
+# Who has the risk when the furniture burns?
+text: A timeline. Bear Co. calls to say that the furniture is ready, a fire destroys it that night, and the customer comes the next day. A merchant such as Bear Co. has the risk until the customer receives the goods. With a seller who is not a merchant, the customer has the risk from the call.
+slide: reg/3.9/pickup/2
+timeline 0..10
+- 2 The call ;; The furniture is ready
+- 5.4 That night ;; A fire
+- 8.8 The next day ;; The customer comes
+- span row=2 gray 0..8.8 Merchant: the seller has the risk
+- span row=1 green 2..8.8 Not a merchant: the customer has the risk
+```
 
 A party that **breaches** may bear the risk of loss even when it would otherwise have passed:
 
@@ -396,6 +469,8 @@ A sale or return is a sale to a buyer who takes the goods mainly to resell them,
 
 Unless the parties agree otherwise, title passes when the seller **completes physical delivery**: at the carrier in a shipment contract, and at the destination in a destination contract. If the goods are not to be moved, title passes when the seller delivers a document of title or, if there is none, when the contract is made, provided the goods are identified.
 
+Title and risk do not have to pass together. As of 2026, [Apple's sales terms](https://www.apple.com/legal/sales-support/sales-policies/retail_us.html) in the United States say that title passes to the buyer when the carrier picks up the products from Apple's warehouse, but that the risk of loss passes only when the buyer, or a person the buyer names, has them in hand. While the package is on its way, the buyer owns it, and Apple bears the risk.
+
 <MultipleChoice id="MCQ-REG-00238">
 
 On March 1, Bear Co., a dealer in used machine tools, contracts to sell Polar Co. a specific used lathe on display in Bear's showroom, for \$18,000. Polar will pick up the lathe itself, and no document of title is involved. On March 5, Bear tells Polar the lathe is ready, and Polar picks it up on March 10. Unless the parties agreed otherwise, on what dates did title and the risk of loss pass to Polar, respectively?
@@ -422,6 +497,8 @@ Title and risk of loss follow separate rules. When the goods are not to be moved
 An **express warranty** arises from an **affirmation of fact or promise** about the goods, a **description** of them, or a **sample or model**, if it is part of the **basis of the bargain**. The buyer does not have to prove reliance, and the seller need not use the words "warrant" or "guarantee." Statements of opinion or sales talk (**puffery**), such as "the best product on the market," do not create a warranty.
 
 > **Example:** Salmon Entertainment's sales brochure says a sound system "produces 500 watts of power." That is an express warranty, and fine print stating "no warranties, express or implied" does not remove it.
+
+A fact in print can bind the company that printed it, and an opinion does not. Ford once printed that its windshield was "so made that it will not fly or shatter under the hardest impact." In 1930, a pebble shattered one, and in 1932 the [Washington Supreme Court](https://static.case.law/wash/168/html/0456-01.html) said that the buyer could rely on Ford's printed words. Compare "Better Ingredients. Better Pizza." In 2000, a [federal appeals court](https://static.case.law/f3d/227/html/0489-01.html) called that slogan of Papa John's, on its own, puffery, because nobody can measure "better." That case was about false advertising rather than a warranty, but the line between a fact and an opinion is the same.
 
 <MultipleChoice id="MCQ-REG-00239">
 
@@ -474,6 +551,17 @@ Every sale by a **merchant** who deals in goods of the kind includes a warranty 
 This warranty arises when the seller has reason to know the buyer's **particular purpose**, the seller has reason to know the buyer is **relying on the seller's skill or judgment** to choose suitable goods, and the buyer does rely on it. **Any seller**, merchant or not, can give this warranty.
 
 > **Example:** Honey Security tells Kodiak Inc., a chemical supplier, that it needs a solution that removes adhesive residue from camera lenses without harming their coatings, and Kodiak recommends Product X. If Product X damages the coatings, Kodiak has breached the warranty of fitness for a particular purpose, even if Product X works well for ordinary cleaning.
+
+```drawing
+# When a recommendation becomes a warranty
+text: Three questions in order. Did Kodiak have reason to know what Honey Security needed the product for? Did it have reason to know that Honey was relying on its advice? Did Honey rely on it? A no to any of them means there is no warranty of fitness, and with three yes answers, Product X has to do that job.
+slide: reg/3.10/hilltop/2
+stairs
+- Reason to know // the purpose? | No > No such warranty
+- Reason to know // of the reliance? | No > No such warranty
+- Did the buyer // rely on Kodiak? | No > No such warranty
+- (end) Product X must // do that job
+```
 
 <MultipleChoice id="MCQ-REG-00241">
 
@@ -662,7 +750,31 @@ When the **seller** breaches or repudiates, the buyer may:
 
 > **Example:** Grizzly Inc. contracts to buy 1,000 units from Panda Industries at \$10 each (\$10,000). Panda fails to deliver, and Grizzly promptly buys the same units elsewhere for \$12 each (\$12,000), paying \$300 in extra shipping. Grizzly's cover damages are \$2,000 (\$12,000 minus \$10,000) plus \$300 of incidental damages, or \$2,300. Grizzly can also recover consequential damages, such as profits lost on resales, that Panda had reason to know about and that Grizzly could not reasonably have avoided.
 
+```drawing
+# Panda owes what the breach added
+text: Two bars. Grizzly's contract with Panda was for $10,000, which it never paid. Buying elsewhere cost $12,300. Of that, $10,000 is what Grizzly always had to pay, and Panda owes the other $2,300: $2,000 of higher price and $300 of extra shipping.
+slide: reg/3.10/cover/2
+stack max=12300 The contract with Panda: $10,000
+- gray 10000 $10,000 ;; Never paid
+stack max=12300 Buying elsewhere, with shipping: $12,300
+- gray 10000 $10,000 ;; Grizzly always had to pay this
+- green 2300 $2,300 ;; Panda owes this
+```
+
 The perfect tender rule is softened by the seller's **right to cure**. If the buyer rejects nonconforming goods before the time for performance has expired, the seller may notify the buyer and deliver conforming goods within the contract period.
+
+Suppose Panda has until May 20 to deliver 50 pumps to Grizzly. It delivers the wrong model on May 1, and Grizzly rejects the pumps on May 6. Panda still has two weeks to make it right:
+
+```drawing
+# The seller can cure while there is still time
+text: A timeline of May. Panda delivers the wrong pumps on May 1, and Grizzly rejects them on May 6. Delivery is due on May 20, so from May 6 to May 20 Panda may tell Grizzly that it will cure, and deliver the right pumps.
+slide: reg/3.10/reject/2
+timeline 0..22 pad=60
+- 1.6 w=300 May 1 ;; The wrong pumps
+- 7 w=380 May 6 ;; Grizzly rejects them
+- 20 w=260 May 20 ;; Delivery is due
+- span green 7..20 The right to cure
+```
 
 :::note[Perfect Tender Versus Substantial Performance]
 
@@ -773,6 +885,27 @@ The UCC lets the parties limit remedies and exclude consequential damages, unles
 
 > **Example:** Salmon Entertainment leaves a vintage guitar at a music store that both repairs and sells guitars. The store mistakenly sells the guitar to a customer who buys it in good faith. The customer gets good title, and Salmon Entertainment's remedy is a claim against the store.
 
+```drawing
+# The customer keeps the guitar
+text: Salmon Entertainment gives its guitar to a music store for repair, and the store sells it to a customer by mistake. The customer, who bought in good faith, gets good title. Salmon has only a claim against the store.
+slide: reg/3.9/clock
+svg h=390
+<g><picture name="stage" x="200" y="255" width="260" height="230" /><text x="200" y="314" text-anchor="middle" font-weight="500">Salmon Entertainment</text><text x="200" y="362" text-anchor="middle" class="ax">Claim against the store</text></g>
+<g><picture name="shopkeeper" x="830" y="255" width="260" height="230" /><text x="830" y="314" text-anchor="middle" font-weight="500">Music store</text><text x="830" y="362" text-anchor="middle" class="ax">Sells guitars too</text></g>
+<g><picture name="musician" x="1460" y="255" width="260" height="230" /><text x="1460" y="314" text-anchor="middle" font-weight="500">Customer</text><text x="1460" y="362" text-anchor="middle" class="ax">Gets good title</text></g>
+<text x="515" y="100" text-anchor="middle">For repair</text>
+<road y="150" from="365" to="665" />
+<text x="1145" y="100" text-anchor="middle">Sold by mistake</text>
+<road y="150" from="995" to="1295" class="green" />
+[phone]
+svg h=900
+<g><picture name="stage" x="120" y="195" width="220" height="190" /><text x="280" y="100" font-weight="500">Salmon Entertainment</text><text x="280" y="146" class="ax">Claim against the store</text></g>
+<path d="M120 236V336M96 312L120 340L144 312" fill="none" stroke="var(--quiet)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><text x="174" y="302">For repair</text>
+<g><picture name="shopkeeper" x="120" y="548" width="220" height="190" /><text x="280" y="450" font-weight="500">Music store</text><text x="280" y="496" class="ax">Sells guitars too</text></g>
+<path d="M120 588V688M96 664L120 692L144 664" fill="none" stroke="var(--green)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><text x="174" y="654">Sold by mistake</text>
+<g><picture name="musician" x="120" y="892" width="220" height="190" /><text x="280" y="796" font-weight="500">Customer</text><text x="280" y="842" class="ax">Gets good title</text></g>
+```
+
 The rule protects only a buyer in the ordinary course. A buyer who knows the merchant has no right to sell does not qualify. Neither does a buyer from a merchant who does not deal in goods of that kind, such as a customer who buys a car from a repair shop that does not sell cars.
 
 Entrusting also differs from theft. A thief has no title at all and cannot pass any, even to a good-faith buyer from a dealer, so the owner can recover stolen goods from whoever holds them. Entrusting protects the buyer because the owner chose to hand the goods to a merchant who sells goods of that kind.
@@ -807,6 +940,18 @@ The purchaser must act in good faith and must give **value**, which means any co
 | **Entrusting** to a merchant who deals in goods of that kind | No title, but the power to transfer the owner's rights | Takes good title if a buyer in the ordinary course |
 
 > **Example:** Ben buys a tractor from Grizzly Inc. with a check that bounces, and before Grizzly learns of it, Ben sells the tractor to Cara, who pays a fair price and knows nothing of the bad check. Cara keeps the tractor. Grizzly's remedy is a claim against Ben.
+
+```drawing
+# Ben's title is weak, and Cara's is good
+text: A timeline. Ben pays Grizzly with a bad check and gets voidable title, which Grizzly could still undo. Then Cara buys the tractor for a fair price in good faith and gets good title. When Grizzly learns of the check, it is too late to take the tractor back.
+slide: reg/3.9/clock/3
+timeline 0..10
+- 1.6 w=340 Ben buys it ;; With a bad check
+- 5 w=340 Cara buys it ;; For a fair price
+- 8.4 w=340 Grizzly finds out ;; __=yellow Too late__
+- span gray 1.6..5 Ben's voidable title
+- span green 5..10 Cara's good title
+```
 
 <MultipleChoice id="MCQ-REG-00253">
 

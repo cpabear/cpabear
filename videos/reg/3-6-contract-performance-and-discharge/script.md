@@ -264,13 +264,13 @@ small Gap v. Ponte Gadea New York, // federal court in New York, 2021
 --- @tre
 # Ask __@ti3 three questions__
 fork
-- @q1 Can anybody still do it? | @q1+1.2 No > Impossibility
+- @q1 Is it still possible? | @q1+1.2 No > Impossibility
 - @q2 Is the cost still reasonable? | @q2+1.2 No > Impracticability
 - @q3 Is there still a point to it? | @q3+1.2 No > Frustration of purpose
 - @q4 (end) You still have to do it
 ```
 
-The last question is if there's still a point to it. [ner] Caffe Nero had rented a place in [new] Boston. [fif] The lease said that it could run its cafe there, [fiw] and nothing else. [ban] Then, in March 2020, the state said that nobody could [baw] eat or drink inside. That lasted for [ti1] three months. [poi] Caffe Nero could still pay the rent, but [ti4] the point was gone. [fru] That's called [frw] frustration of purpose. [v1] [v1w] The whole reason for the lease has to be gone, [v2] because of something that [v2w] nobody expected. [rul] A court in Massachusetts said that it owed [ruw] no rent for that time. [gp2] So what about Gap? [doo] From June 2020, it was allowed to [dow] hand orders to customers outside, and it did. [les] That isn't the same as an open store, but the space [lew] still had a use. So it [ti2] still owed the rent. [cou] In 2021, a federal court ruled [ti5] for the owner. [quo] It said that the pandemic was unfortunate, but it [quw] wasn't frustration. [all] Not every court agreed, but judges [alw] keep this rule narrow. [tre] So before you stop, ask [ti3] three questions. [q1] Can anybody still do it? [q2] Is the cost still reasonable? [q3] And is there still a point? [q4] If it's yes to all three, you still have to do it.
+The last question is if there's still a point to it. [ner] Caffe Nero had rented a place in [new] Boston. [fif] The lease said that it could run its cafe there, [fiw] and nothing else. [ban] Then, in March 2020, the state said that nobody could [baw] eat or drink inside. That lasted for [ti1] three months. [poi] Caffe Nero could still pay the rent, but [ti4] the point was gone. [fru] That's called [frw] frustration of purpose. [v1] [v1w] The whole reason for the lease has to be gone, [v2] because of something that [v2w] nobody expected. [rul] A court in Massachusetts said that it owed [ruw] no rent for that time. [gp2] So what about Gap? [doo] From June 2020, it was allowed to [dow] hand orders to customers outside, and it did. [les] That isn't the same as an open store, but the space [lew] still had a use. So it [ti2] still owed the rent. [cou] In 2021, a federal court ruled [ti5] for the owner. [quo] It said that the pandemic was unfortunate, but it [quw] wasn't frustration. [all] Not every court agreed, but judges [alw] keep this rule narrow. [tre] So before you stop, ask [ti3] three questions. [q1] Is it still possible? [q2] Is the cost still reasonable? [q3] And is there still a point? [q4] If it's yes to all three, you still have to do it.
 
 ## When the law ends it (law)
 

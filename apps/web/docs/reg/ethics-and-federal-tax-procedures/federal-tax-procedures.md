@@ -181,6 +181,19 @@ Of the three trial courts, only the U.S. District Court offers a jury trial. Lik
 
 Appeals from the Tax Court and the district courts go to the **U.S. Court of Appeals** for the taxpayer's circuit. Appeals from the Court of Federal Claims go to the Court of Appeals for the **Federal Circuit**. The **U.S. Supreme Court** hears tax cases only when it grants a **writ of certiorari**, which it does for very few tax cases each term.
 
+```drawing
+# Where an appeal goes
+text: Appeals from the Tax Court and the district courts go to the Court of Appeals for the taxpayer's circuit. Appeals from the Court of Federal Claims go to the Federal Circuit. Above both is the Supreme Court, which takes very few tax cases.
+slide: reg/1.5/courts/4
+tree
+- Supreme Court ;; Takes very few tax cases
+  - Court of Appeals for // the taxpayer's circuit
+    - Tax Court
+    - District Court
+  - Court of Appeals for // the Federal Circuit
+    - Court of Federal Claims
+```
+
 > **Example:** Priya, a sole proprietor, receives a notice of deficiency for \$45,000. She disagrees but cannot afford to pay first. Her best option is to petition the **Tax Court** within 90 days.
 
 <MultipleChoice id="MCQ-REG-00052">
@@ -218,6 +231,20 @@ Once tax is assessed, the IRS generally has **10 years** to collect it.
 A **refund claim** must be filed within **3 years** of the date the return was filed or **2 years** of the date the tax was paid, whichever is later. A claim that relies on the 2-year rule can recover only the tax paid in the 2 years before the claim. For bad debts and worthless securities, the period is 7 years.
 
 > **Example:** Bear Co. files its calendar-year 2025 return on March 1, 2026, before its April 15, 2026 due date. The return is treated as filed on April 15, 2026, so the IRS generally has until April 15, 2029 to assess more tax. If Bear Co. left out more than 25% of its gross income, the period runs to April 15, 2032.
+
+```drawing
+# How long the IRS has for Bear Co.'s return
+text: Bear Co. files on March 1, 2026, but the clock starts on the due date, April 15, 2026. The 3 years end on April 15, 2029. If more than 25% of the gross income was left out, 6 years end on April 15, 2032.
+slide: reg/1.6/clock/3
+timeline 0..6 pad=90
+- 0 w=300 April 15, 2026 ;; The clock starts
+- 3 w=300 April 15, 2029
+- 6 w=300 April 15, 2032
+- span green 0..3 __3 years__
+- span gray row=2 0..6 6 years, if over 25% was left out
+```
+
+A fraudulent return has no such date, and telling the truth later does not create one. Two partners in an electrical business filed false returns for 1965 through 1969. In 1971, they filed honest amended returns and paid the tax. When the IRS billed them for fraud penalties in 1977, they said that the 3 years had run out. In 1984, the Supreme Court [ruled for the IRS](https://static.case.law/us/464/html/0386-01.html): the first returns were false, so there was no time limit. A taxpayer who never filed is better off here, because an honest return, however late, does start the 3 years.
 
 When a federally declared disaster strikes, the IRS may **postpone** filing and payment deadlines for affected taxpayers by up to one year. Under a 2025 law (P.L. 119-29), it may now do the same, at a governor's request, for a qualifying disaster declared by a state.
 
@@ -264,6 +291,15 @@ First, for a trade or business, gross income here means **gross receipts**: the 
 Second, an amount the return leaves out of gross income does not count as omitted if the return, or a statement attached to it, **discloses** the item in a way adequate to tell the IRS its nature and amount. A taxpayer who describes a receipt on the return and explains why it treated the receipt as nontaxable keeps the 3-year period, even if the IRS later decides that the receipt was taxable.
 
 > **Example:** Panda Industries reports sales of \$2,000,000, cost of goods sold of \$1,400,000, and interest income of \$40,000. For this test, its gross income stated in the return is \$2,000,000 + \$40,000 = \$2,040,000, and 25% of that is \$510,000. Panda left out \$300,000 of sales, so the general 3-year period applies. Measured against gross profit plus interest, \$640,000, the same omission would be about 47%, but that is the wrong base.
+
+```drawing
+# Panda's omission is under the 25% line
+text: Panda left out $300,000. The 6-year period would apply only above $510,000, which is 25% of the $2,040,000 of gross income stated in its return.
+slide: reg/1.6/base/2
+stack max=640 Panda's omitted sales
+- green 300 $300,000 ;; Left out
+- (mark) 510 25% is $510,000
+```
 
 <MultipleChoice id="MCQ-REG-00055">
 
@@ -319,6 +355,16 @@ Substantial authority is an **objective** test. It asks whether the weight of th
 ### Disclosing a Position {/* #disclosing-a-position */}
 
 A taxpayer discloses an uncertain position on **Form 8275**, or on **Form 8275-R** if the position is contrary to a Treasury regulation. Disclosure lowers the standard the position must meet from substantial authority to reasonable basis. It does **not** protect a position with no reasonable basis, a tax shelter position, or an item the taxpayer failed to substantiate or keep records for.
+
+```drawing
+# When does a position need disclosure?
+text: Two questions about an uncertain position. Does it have a reasonable basis, about a 20% chance? If not, disclosure does not help. Does it have substantial authority, about a 40% chance? If not, it has to be disclosed on Form 8275. If so, there is no need to disclose it.
+slide: reg/2.1/line/2
+fork
+- Does it have a reasonable basis? ;; About 20% | No > Disclosure does not help
+- Does it have substantial authority? ;; About 40% | No > __Disclose it__ on Form 8275
+- (end) No need to disclose it
+```
 
 Some disclosure is required whatever the position's strength. A taxpayer who participates in a **reportable transaction**, such as a listed transaction the IRS has identified as a tax avoidance scheme, must disclose it on **Form 8886**, and failing to do so draws a separate penalty under §6707A.
 
@@ -434,6 +480,24 @@ When both penalties apply in the same month, the failure-to-file penalty is redu
 
 > **Example:** Bear Co. files its return 3 months late without paying the \$100,000 tax due. The failure-to-pay penalty is 0.5% × 3 × \$100,000 = \$1,500. The failure-to-file penalty is (5% - 0.5%) × 3 × \$100,000 = \$13,500. The total is **\$15,000**, not \$16,500.
 
+```drawing
+# Each month costs $5,000, not $5,500
+text: Bear Co.'s two penalties for each of the 3 months are $500 for paying late and $4,500 for filing late, or $5,000 a month and $15,000 in all.
+slide: reg/2.3/file/3
+columns h=380 $ stacked
+- (legend) green Paying late, 0.5%
+- (legend) gray Filing late, 4.5%
+- Month 1 | 500 | 4500
+- Month 2 | 500 | 4500
+- Month 3 | 500 | 4500
+[phone]
+stack max=5000 Each of the 3 months: $5,000
+- gray 4500 $4,500 ;; Filing late, 4.5%
+- green 500 $500 ;; Paying late, 0.5%
+```
+
+Reasonable cause can excuse a late return, but leaving the job to somebody else does not count. The executor of an estate hired a lawyer to file the estate tax return, the lawyer's office left the due date off its calendar, and the return went in about three months late. In 1985, the Supreme Court [let the penalty stand](https://static.case.law/us/469/html/0241-01.html). The same penalty and the same defense apply to income tax returns. Relying on a professional's advice about what the law says is another matter, and can be reasonable cause.
+
 <MultipleChoice id="MCQ-REG-00061">
 
 Priya, a calendar-year individual, did not request an extension and filed her current-year return 3 months and 10 days after its due date. The return showed total tax of \$50,000, of which \$10,000 had been withheld from her wages, and she paid the \$40,000 balance when she filed. Her late filing was not due to reasonable cause. What is the total of Priya's failure-to-file and failure-to-pay penalties?
@@ -463,6 +527,16 @@ The regulations soften this for an individual with an automatic extension. **Rea
 A corporation with an automatic extension gets a similar presumption if the tax it paid by the original due date is at least 90% of the tax shown on its return and it pays the balance by the extended due date. Either way, interest still runs on the unpaid balance from the original due date.
 
 > **Example:** Ava's return shows \$40,000 of tax. She had \$37,000 withheld, extends her return, and files it with the \$3,000 balance on August 1. She paid 92.5% by April 15, so no failure-to-pay penalty applies, but she owes interest on \$3,000 from April 15 to August 1.
+
+```drawing
+# Ava paid more than 90% in time
+text: Of Ava's $40,000 of tax, $37,000 was paid by April 15, which is past the 90% line at $36,000. The last $3,000 came with the return on August 1.
+slide: reg/2.3/extend/3
+stack max=40000 Ava's tax
+- gray 37000 $37,000 ;; Withheld, so paid by April 15
+- green 3000 $3,000 ;; August 1
+- (mark) 36000 90%
+```
 
 <MultipleChoice id="MCQ-REG-00062">
 
@@ -494,6 +568,19 @@ The accuracy-related penalty is **20% of the underpayment** attributable to any 
 
 Once an understatement is substantial, the 20% penalty applies to the whole underpayment it causes, not just to the part above the threshold. Items that have substantial authority, or that were adequately disclosed and have a reasonable basis, are left out of the understatement first (never a tax shelter item).
 
+Say that Hal, a house painter who does not claim the QBI deduction, owes \$80,000 of tax for the year and reports \$60,000. The threshold is \$8,000, 10% of the correct tax, and the understatement of \$20,000 is well over it. The penalty is 20% of the whole \$20,000, or \$4,000.
+
+```drawing
+# The 20% is on all of it, not on the part over the line
+text: The right penalty is 20% of Hal's whole $20,000 understatement, which is $4,000. Taking 20% of only the $12,000 above the $8,000 threshold gives $2,400, which is wrong.
+slide: reg/2.4/large/2
+stack max=20000 Right
+- green 20000 $20,000 ;; 20% is __$4,000__
+stack max=20000 Wrong
+- (hatch) 8000 $8,000 ;; The threshold
+- gray 12000 $12,000 ;; 20% is $2,400
+```
+
 <MultipleChoice id="MCQ-REG-00063">
 
 Taylor, a single taxpayer who claims the qualified business income (QBI) deduction, filed her current-year return showing tax of \$54,000. An IRS examination later determined that her correct tax was \$60,000. Her adjusted gross income was \$310,000. No part of the understatement was disclosed, had substantial authority, or came from a tax shelter, and Taylor was not negligent. What amount, if any, is Taylor's accuracy-related penalty?
@@ -519,6 +606,8 @@ The understatement is \$60,000 - \$54,000 = \$6,000. For an individual, it is su
 | **Criminal tax evasion (§7201)** | A felony punishable by fines and up to **5 years** in prison | The government must prove guilt **beyond a reasonable doubt** |
 
 The civil fraud penalty and the accuracy-related penalty cannot apply to the same part of an underpayment. Once fraud is established for an amount, §6663 replaces §6662 for that amount. If the IRS proves that any part of an underpayment is due to fraud, the **entire** underpayment is treated as due to fraud, except any part the taxpayer proves, by a preponderance of the evidence, is not. The accuracy-related penalty can still apply to that remaining part.
+
+The two burdens of proof also mean that a person can be cleared of the crime and still owe the penalty. Charles Mitchell, the chairman of the National City Company, claimed a loss of about \$2.9 million for 1929 on bank stock that he said he had sold to his wife. He was tried for tax evasion and found not guilty. The IRS charged him the civil fraud penalty anyway, which was 50% at the time, and in 1938 the Supreme Court [said that it could](https://static.case.law/us/303/html/0391-01.html).
 
 <MultipleChoice id="MCQ-REG-00064">
 
@@ -619,6 +708,21 @@ Not every source of tax law carries the same weight. **Primary authority** comes
 | **Administrative** | Treasury regulations (final, temporary, proposed), revenue rulings, revenue procedures, private letter rulings, notices | Final regulations carry the most weight, then temporary regulations. Proposed regulations do not bind anyone. Revenue rulings and procedures bind the IRS and can be relied on by any taxpayer with the same facts. A private letter ruling binds the IRS only for the taxpayer who requested it |
 | **Judicial** | Supreme Court, Courts of Appeals, Tax Court, district courts, Court of Federal Claims | A Supreme Court decision binds every court. A Court of Appeals decision binds the trial courts in its circuit, and the Tax Court follows the law of the circuit to which a case would be appealed |
 
+The last row matters most when two courts of appeals disagree. Here is a made-up example, rulings and all. Two hotel companies, Sun Bear Inc. in Miami and Black Bear Inc. in Denver, each move a kitchen. The court of appeals for Miami has ruled that a company can deduct such a cost in one year, and the one for Denver that it has to be spread over many years. Under the *Golsen* rule, from a [1970 Tax Court case](https://static.case.law/tc/54/html/0742-01.html), the Tax Court gives each hotel the answer of its own circuit, so it decides the same question in two ways.
+
+```drawing
+# The Tax Court follows each hotel's circuit
+text: A made-up example. Sun Bear Inc. is in Miami, where the court of appeals allows the deduction in one year, so the Tax Court does too. Black Bear Inc. is in Denver, where the court of appeals spreads the cost over many years, so the Tax Court spreads it.
+slide: reg/2.6/split/2
+buckets h=210
+- ![beach-hotel] Sun Bear Inc., Miami
+  - Its circuit: deduct it in one year
+  - The Tax Court: __deduct it in one year__
+- ![mountain-hotel] Black Bear Inc., Denver
+  - Its circuit: spread it out
+  - The Tax Court: __spread it out__
+```
+
 How courts treat Treasury regulations changed in 2024. In ***Loper Bright Enterprises v. Raimondo***, the Supreme Court overruled the *Chevron* doctrine. Courts no longer defer to an agency's reasonable reading of an ambiguous statute; they decide for themselves what the statute means. Regulations remain highly persuasive, and courts still respect them where Congress expressly gave Treasury the authority to fill in details. But do not describe *Chevron* deference as current law.
 
 For the **substantial authority** test, the regulations list what counts: the Code and other statutes; proposed, temporary, and final regulations; revenue rulings and revenue procedures; tax treaties and Treasury's explanations of them; court cases; congressional committee reports and the Joint Committee on Taxation's General Explanation (the "Blue Book"); private letter rulings and technical advice memoranda; and IRS notices, announcements, and press releases. Conclusions in treatises, journal articles, legal opinions, and opinions of other tax professionals are **not** authority, no matter how well reasoned.
@@ -689,6 +793,8 @@ A U.S. person (a citizen, resident, or domestic entity) with a financial interes
 | **Non-willful** | Up to \$10,000 per violation (adjusted for inflation). The Supreme Court held in 2023 that the penalty applies per report, not per account. No penalty applies if the violation was due to **reasonable cause** and the account balance was properly reported, a defense that a willful violation does not have |
 | **Willful** | The greater of \$100,000 (adjusted for inflation) or 50% of the account balance at the time of the violation |
 | **Criminal** | Fines and imprisonment for willful violations |
+
+A willful violation can cost far more than the tax. Ty Warner, who created Beanie Babies, hid money in a Swiss bank and evaded \$5.6 million of U.S. tax. Warner pleaded guilty to tax evasion, paid back the tax, and [paid a separate penalty of \$53.6 million](https://static.case.law/f3d/792/html/0847-01.html) for not reporting the account. That was half of its highest balance in 2008, and almost ten times the tax.
 
 The FBAR is separate from **Form 8938**, which certain taxpayers attach to their income tax return to report specified foreign financial assets above higher thresholds. A taxpayer may have to file both.
 

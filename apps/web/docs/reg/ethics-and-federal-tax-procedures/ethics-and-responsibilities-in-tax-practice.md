@@ -31,6 +31,16 @@ Preparing a tax return is not, by itself, practice before the IRS. In *Loving v.
 
 Any other paid preparer may prepare returns but may not represent clients before the IRS.
 
+```drawing
+# When can an AFSP participant step in?
+text: Two questions about an Annual Filing Season Program participant. Did the participant prepare and sign the return? Is the matter still in the examination, and not in Appeals or collection? If either answer is no, the participant cannot represent the client. If both are yes, the participant can.
+slide: reg/1.1/part/2
+stairs
+- Prepared and // signed the return? | No > Cannot represent
+- Still in the // examination? | No > Cannot represent
+- (end) Can represent // the client
+```
+
 <MultipleChoice id="MCQ-REG-00001">
 
 Derek is an unenrolled tax return preparer who holds an Annual Filing Season Program record of completion for every year involved. For a fee, he prepared and signed Marcus's current-year Form 1040, and the IRS has opened an examination of that return. Which of the following may Derek do for Marcus?
@@ -92,6 +102,8 @@ Circular 230 imposes a short list of affirmative duties:
 
 The duty on discovering an omission is to advise the **client**, not the IRS. Circular 230 does not require the practitioner to report the error, and the decision to amend belongs to the client. If the same error would carry into a return the practitioner is preparing now, the return-position rules below still apply to that new return.
 
+The preparer's side makes mistakes too, and the duty to tell the client is the same. In early 2013, some tax software, including some of H&R Block's, sent the IRS a form for education credits filled in the wrong way, because the IRS had changed how its yes-or-no questions had to be answered. [About 600,000 returns](https://abcnews.go.com/blogs/business/2013/03/hr-block-snafu-delays-600k-tax-returns/), across several software companies, were held up, and refunds could take up to six weeks longer. H&R Block's chief executive [wrote to its clients](https://www.taxgirl.com/2013/03/16/hr-block-ceo-offers-apology-for-education-credit-fiasco/), "This was our mistake."
+
 A practitioner may generally rely in good faith on information the client provides, without verifying it. The practitioner may not ignore what the information implies, and must ask further questions when it looks incorrect, inconsistent, or incomplete.
 
 > **Example:** Grizzly Inc. gives its CPA a list of deductible business expenses totaling \$500,000. Several items look personal, such as family vacations and clothing. Due diligence requires the CPA to ask about those items rather than accept the client's labels.
@@ -139,6 +151,20 @@ A **conflict of interest** exists when representing one client is directly adver
 3. Each affected client gives **informed consent, confirmed in writing**. The written confirmation must come within a reasonable time, and no later than 30 days after the consent. The practitioner keeps it for at least 36 months after the engagement ends.
 
 > **Example:** Polar Co. and Kodiak Inc. are both clients of the same CPA firm. Polar Co. deducts payments to Kodiak Inc. that Kodiak Inc. does not report as income. The firm needs informed, written consent from both clients before it continues to represent them.
+
+The two returns contradict each other, so whatever the firm argues for one client can hurt the other:
+
+```drawing
+# The same payments, on two returns
+text: Two returns side by side. Polar Co.'s return deducts its payments to Kodiak Inc. Kodiak Inc.'s return reports no income from Polar Co.
+slide: reg/1.2/conflict
+[left 50]
+doc Polar Co.'s return
+- Payments to Kodiak Inc. | Deducted
+[right 50]
+doc Kodiak Inc.'s return
+- Income from Polar Co. | None
+```
 
 <MultipleChoice id="MCQ-REG-00005">
 
@@ -198,6 +224,17 @@ The ban is still in Circular 230, and in December 2024 Treasury proposed to repl
 
 **Client records.** At the client's request, a practitioner must promptly return the client's records needed to comply with federal tax obligations, even during a fee dispute. The practitioner may keep copies. What the practitioner may hold back while unpaid is its own work product, such as a return it prepared but has not yet delivered. If state law lets a practitioner keep a client's records during a fee dispute, Circular 230 requires the practitioner to return only the records the client must attach to its return, while giving the client reasonable access to review and copy the rest.
 
+```drawing
+# The client's records go back, paid or not
+text: What a practitioner gives back during a fee dispute, and what the practitioner can keep. The client's own records go back. The practitioner's own work, such as a return that is not delivered yet, can wait until the client pays.
+slide: reg/1.2/papers/2
+buckets h=200
+- ![box-back] Has to go back
+  - The client's own records
+- ![tax-return] Can wait for the fee
+  - A return not yet delivered
+```
+
 **Advertising and solicitation.** Practitioners may advertise, but not with false, fraudulent, coercive, or misleading statements. They may publish fee information such as hourly rates and fixed fees. An enrolled agent may describe the credential as "enrolled to represent taxpayers before the Internal Revenue Service" but may not use the word "certified" or imply employment by the IRS.
 
 <MultipleChoice id="MCQ-REG-00007">
@@ -241,6 +278,17 @@ Circular 230 §10.30 adds a few concrete rules to the ban on false or misleading
 Solicitation is allowed too, within limits. A practitioner may not make an uninvited solicitation that federal or state law, or a rule of the practitioner's profession, prohibits. A lawful solicitation must clearly identify itself as a solicitation and, if applicable, name the source of the information used to choose the recipient. A practitioner may not keep contacting a prospective client who has said they do not want to be solicited. For direct mail and electronic communications, the practitioner keeps a copy of the actual communication, with a list or description of the people it went to, for at least **36 months** after it was last sent or used.
 
 > **Example:** Kodiak Tax Group advertised a \$300 fixed fee for preparing a simple Form 1040 in a newspaper that last ran the advertisement on January 31, and it has not published that fee anywhere since. On March 15, more than 30 days later, it may quote a new client \$350 for the same service.
+
+```drawing
+# The last advertisement starts the 30 days
+text: A timeline. The last advertisement runs on January 31. For the 30 days after it, Kodiak has to charge $300. On March 15, it can quote $350.
+slide: reg/1.2/fees/4
+timeline 0..60 pad=2
+- 0 January 31 ;; The last ad
+- 43 March 15 ;; Quotes $350
+- span green 0..30 30 days at $300
+- span gray 30..60 Free to change it
+```
 
 <MultipleChoice id="MCQ-REG-00009">
 
@@ -347,6 +395,18 @@ Under IRC §7701(a)(36), a **tax return preparer** is any person who prepares fo
 - **A substantial portion is enough.** A person who prepares a schedule, or gives advice on an entry, that is a substantial portion of the return is a preparer even without preparing the whole return. For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return (for an individual, adjusted gross income). Outside that safe harbor, a portion is substantial if the tax it affects is a substantial part of the tax the return should show, judged by facts such as the item's size and complexity compared with the return's gross income and the understatement it causes compared with the tax reported.
 - **Some helpers are excluded.** A person is not a preparer if they provide only typing, data entry, or other mechanical help, prepare a return for their regular employer, or prepare a return as a fiduciary (such as an executor).
 
+The safe harbor for a nonsigning preparer asks two questions, and the 20% matters only below \$400,000:
+
+```drawing
+# When is a portion too small to count?
+text: Two questions about the item that a nonsigning preparer worked on. Is it less than $10,000? If so, it is not substantial. Is it less than $400,000, and also less than 20% of gross income? If so, it is not substantial. If neither is true, look at how much of the tax depends on it.
+slide: reg/1.1/size/2
+fork
+- Less than $10,000? | Yes > Not substantial
+- Less than $400,000, and also // less than 20% of gross income? | Yes > Not substantial
+- (end) Look at how much of the tax depends on it
+```
+
 <MultipleChoice id="MCQ-REG-00013">
 
 Morgan, a tax consultant, is paid to advise on one deduction on a corporate client's income tax return. She does not prepare or sign the return, and that deduction is the only part of it she works on. In each case, the tax the deduction affects is a large part of the tax the return should show. In which of the following cases does her advice make her a nonsigning tax return preparer?
@@ -438,6 +498,25 @@ Section 6694(a) penalizes a preparer for an understatement caused by a position 
 A more severe penalty applies when the understatement results from a **willful** attempt to understate the tax or from a **reckless or intentional disregard** of rules and regulations. The penalty is the **greater of \$5,000 or 75%** of the income derived from the return. The two penalties do not stack: the §6694(b) penalty is reduced by any §6694(a) penalty paid for the same position.
 
 > **Example:** Sarah, a preparer, fabricates deductions to cut a client's tax and earns a \$10,000 fee. Her penalty is the greater of \$5,000 or 75% × \$10,000 = \$7,500, so the penalty is **\$7,500**.
+
+In both penalties, the flat amount is a floor. It decides the penalty while the fee is small, and the percentage takes over once the fee is large enough: above \$2,000 under §6694(a), and above about \$6,667 under §6694(b).
+
+```drawing
+# A small fee still costs the flat amount
+text: Two lines that show the penalty for fees from $0 to $10,000. The §6694(a) penalty is $1,000 up to a fee of $2,000, and half of the fee above that. Marcus's $3,000 fee costs him $1,500. The §6694(b) penalty is $5,000 up to a fee of about $6,667, and 75% of the fee above that. Sarah's $10,000 fee costs her $7,500.
+slide: reg/1.3/flat/2
+chart h=640 x=0..10000 y=0..8000:2000 $ xt="0 Small fee, 10000 Large fee" right=30
+- line dark 0,5000 6667,5000 10000,7500 at=1500,6350 to=2600 ;; §6694(b): willful or reckless
+- line green 0,1000 2000,1000 10000,5000 at=6300,1500 to=7000 ;; §6694(a): unreasonable position
+- dot dark 10000,7500 at=6300,7500 ;; Sarah: $10,000 fee, // $7,500 penalty
+- dot green 3000,1500 at=2100,3300 ;; Marcus: $3,000 fee, // $1,500 penalty
+[phone]
+chart h=600 x=0..10000 y=0..8000:2000 $ xt="0 Small fee, 10000 Large fee" right=30
+- line dark 0,5000 6667,5000 10000,7500 at=800,5500 ;; §6694(b)
+- line green 0,1000 2000,1000 10000,5000 at=5600,1700 ;; §6694(a)
+- dot dark 10000,7500 at=4900,7300 ;; Sarah, $7,500
+- dot green 3000,1500 at=1300,3000 ;; Marcus, $1,500
+```
 
 <MultipleChoice id="MCQ-REG-00016">
 
@@ -569,6 +648,10 @@ Section 6701 penalizes anyone, not only a tax return preparer, who helps prepare
 The penalties above cost a preparer money but do not stop the preparer from working. Two other tools can.
 
 **Injunctions (§7407).** At the IRS's request, the United States may sue a tax return preparer in federal district court for an injunction. The court may order the preparer to stop specific conduct if the preparer has engaged in conduct subject to a §6694 or §6695 penalty or a criminal penalty, misrepresented the preparer's eligibility to practice before the IRS or the preparer's experience or education, guaranteed the payment of a refund or the allowance of a credit, or engaged in other fraudulent or deceptive conduct that substantially interferes with tax administration, and an injunction is appropriate to prevent the conduct from happening again. If the preparer has engaged in such conduct **continually or repeatedly** and an order aimed at that conduct alone would not be enough, the court may bar the person from **acting as a tax return preparer** at all.
+
+An order can be narrow. A CPA had deducted the cost of meals for clients who worked on ships, though their employers gave them the meals for free. The Tax Court ruled against two of the clients in 2000, but the CPA went on claiming the deduction. In [*United States v. Kapp*](https://static.case.law/f3d/564/html/1103-01.html) (2009), a federal appeals court upheld an order under §7407 that barred the CPA for good from preparing returns with that deduction, and made the CPA tell the clients that the advice was wrong.
+
+An order can also close a business. Instant Tax Service, a franchise whose offices filed more than 110,000 returns a year in 2011 and 2012, trained them to file from pay stubs rather than Forms W-2 and to hide that from the IRS, such as by creating fake Forms W-2. After a trial in 2013, a court barred the company behind it from any business to do with preparing returns, and [an appeals court](https://www.govinfo.gov/content/pkg/USCOURTS-ca6-13-04341/pdf/USCOURTS-ca6-13-04341-0.pdf) upheld nearly all of that order in 2014. The court used its general power to enforce the tax laws (§7402) rather than §7407, which is aimed at preparers.
 
 **Criminal prosecution (§7206(2)).** Anyone who willfully aids or assists in, or advises on, the preparation of a return or other document that is false or fraudulent as to any material matter commits a **felony**, punishable by a fine and up to **3 years** in prison. It makes no difference whether the taxpayer knew the return was false. Compare the disclosure crime under §7216 above, a misdemeanor with a 1-year maximum.
 

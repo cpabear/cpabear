@@ -2,7 +2,7 @@
 
 As of December 28, 2026. All 561 scripts are written and checked, and what is left is the voice.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG and FAR. **All 100 REG scripts are in it now,** each checked by a second reader and with its pictures, and 99 of them wait for Rob: the owner asked for no voice yet. **FAR is being rewritten now,** unit by unit: a script with `voice: Rob` at its top is done. The other sections wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG and FAR. **All 100 REG scripts are in it now,** each checked by a second reader and with its pictures, and 99 of them wait for Rob: the owner asked for no voice yet. **FAR is being rewritten now,** unit by unit: a script with `voice: Rob` at its top is rewritten, and [FAR's rewrite](#fars-rewrite), below, says which ones a second reader has checked. The other sections wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
 **Don't record FAR with the old voice.** Its recordings by Lauren go with the old scripts, so the 57 under "Voice again" would be paid for twice.
 
@@ -19,6 +19,16 @@ In the current design, 503 videos are rendered: 213 with the voice and 290 silen
 | **All** | **561** | **266** | **295** | **60** | **318,000** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
+
+## FAR's rewrite
+
+| | Videos |
+|---|---|
+| Rewritten | 0.1 to 4.6 (28, with 2.3, the pilot; 2.11 and 2.12 are being written) |
+| Checked by a second reader | None yet but 2.3 |
+| Being written | 2.11, 2.12, and units 5 to 9 |
+
+Nothing in it is recorded, but 2.3. Record a video only when it is in the second row.
 
 ## When a video moves to the new format
 
