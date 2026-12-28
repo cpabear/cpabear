@@ -683,28 +683,30 @@ const BLOCKS = {
     return `<svg class="line" viewBox="0 0 ${width} ${H}" width="${width}" height="${H}">${html}</svg>`;
   },
   timeline: (args, items, t, width) => {
-    // timeline 0..24, then: - @a 0 Day one ;; Contract signed, - @b span lemon 3..9 Service
+    // timeline 0..24, then: - @a 0 Day one ;; Contract signed, - @b span green 3..9 Service, and - @c year gray 0..12 Year 1,
+    // which puts a band for the year in place of the line, with its name where it starts
     const [o, words] = options(args);
     const { low, high } = scaleOf(words.split(/\s/)[0]);
     const pad = Number(o.pad ?? 130);
     const at = (v) => pad + ((v - low) / (high - low)) * (width - 2 * pad);
-    const events = items.filter((i) => !/^span\b/.test(i.rest)).map((i) => /^(-?[\d.]+)\s*(\^)?\s*(.*)$/.exec(i.rest)).filter(Boolean);
+    const events = items.filter((i) => !/^(span|year)\b/.test(i.rest)).map((i) => /^(-?[\d.]+)\s*(\^)?\s*(.*)$/.exec(i.rest)).filter(Boolean);
     const near = (which) => { const xs = events.filter((e) => Boolean(e[2]) === which).map((e) => at(+e[1])).sort((a, b) => a - b); return Math.min(460, ...xs.slice(1).map((x, n) => x - xs[n] - 24)); };
     const own = { up: Number(o.w ?? Math.max(near(true), 200)), down: Number(o.w ?? Math.max(near(false), 200)) };
     const tall = (which) => Math.max(0, ...events.filter((e) => Boolean(e[2]) === (which === "up")).map((e) => { const [oo, body] = options(e[3]); return linesIn(body, Number(oo.w ?? own[which])) * (LINE + 1); }));
     const lines = { up: Number(o.up ?? tall("up")), down: Number(o.down ?? tall("down")) };
-    const spans = items.filter((i) => /^span\b/.test(i.rest));
+    const spans = items.filter((i) => /^span\b/.test(i.rest)), years = items.filter((i) => /^year\b/.test(i.rest)), YEAR = 54;
+    const over = years.length ? YEAR / 2 - 4 + (spans.length ? 10 : 0) : 0, under = years.length ? 12 : 0; // how much further the years reach than the line and its ticks
     const rows = Math.max(0, ...spans.map((s) => Number(options(s.rest)[0].row ?? 1)));
     const bar = 76;
     const clear = 32; // from a label above the axis to the bands, or to the axis
-    const axis = lines.up + rows * (bar + 10) + (lines.up ? clear : 16) + 10;
+    const axis = lines.up + rows * (bar + 10) + (lines.up ? clear : 16) + 10 + over;
     const times = step(items, t + 0.5, 0.25);
     // The line is light gray, and black reaches each event as the voice does.
-    let html = `<div class="axis ahead" style="top:${axis}px"${fx(t, "fade")}></div>`;
-    const stops = items.map((item, n) => ({ x: at(Number(/^-?[\d.]+/.exec(item.rest)?.[0] ?? NaN)), t: times[n] })).filter((s) => Number.isFinite(s.x)).sort((a, b) => a.t - b.t || a.x - b.x);
+    let html = years.length ? "" : `<div class="axis ahead" style="top:${axis}px"${fx(t, "fade")}></div>`;
+    const stops = years.length ? [] : items.map((item, n) => ({ x: at(Number(/^-?[\d.]+/.exec(item.rest)?.[0] ?? NaN)), t: times[n] })).filter((s) => Number.isFinite(s.x)).sort((a, b) => a.t - b.t || a.x - b.x);
     const last = Math.max(...stops.map((s) => s.x));
     let reach = 0;
-    if (!stops.length) html += `<div class="axis" style="top:${axis}px"${fx(t, "grow", 0.8)}></div>`;
+    if (!stops.length && !years.length) html += `<div class="axis" style="top:${axis}px"${fx(t, "grow", 0.8)}></div>`;
     for (const s of stops) {
       const to = s.x === last ? width : s.x + 2;
       if (to <= reach) continue;
@@ -712,13 +714,22 @@ const BLOCKS = {
       reach = to;
     }
     items.forEach((item, n) => {
+      if (years.includes(item)) {
+        const m = new RegExp(`^year\\s+(?:(${COLORS})\\s+)?(-?[\\d.]+)\\.\\.(-?[\\d.]+)\\s*(.*)$`).exec(item.rest);
+        if (!m) return fail(`${scene.id}: a year should read "year gray 0..12 Year 1": ${item.rest}`);
+        const from = +m[2] <= low ? 0 : at(+m[2]), to = +m[3] >= high ? width : at(+m[3]) - 4;
+        const color = m[1] ?? "gray", ticked = events.some((e) => +e[1] === +m[2]); // a tick marks where it begins, so it needs no line of its own
+        const fill = color === "gray" ? "linear-gradient(to right, #e7eaed, #f3f4f6)" : `linear-gradient(to right, ${BODY[color]}, ${PALE[color]})`; // paler than a gray period, which may stand over it
+        html = `<div class="span year" style="background:${ticked ? "" : `linear-gradient(${EDGE[color]}, ${EDGE[color]}) left / ${EDGE.size}px 100% no-repeat, `}${fill};left:${px(from)};width:${px(to - from)};top:${axis + 2 - YEAR / 2}px;height:${YEAR}px"${fx(times[n], "grow", 0.7)}><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>${html}`;
+        return;
+      }
       if (spans.includes(item)) {
         const [oo, body] = options(item.rest.replace(/^span\s*/, ""));
         const m = new RegExp(`^(?:(${COLORS})\\s+)?(-?[\\d.]+)\\.\\.(-?[\\d.]+)\\s*(.*)$`).exec(body);
         if (!m) return fail(`${scene.id}: a span should read "span lemon 3..9 Label": ${item.rest}`);
         const row = Number(oo.row ?? 1);
         const from = at(+m[2]) - EDGE.size / 2, w = at(+m[3]) - at(+m[2]) - 4;
-        html += `<div class="span" style="background:${band(m[1] ?? "gray")};left:${px(from)};width:${px(w)};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><i class="drift ${m[1] ?? "gray"}"><i data-run="${Math.round(w) + DRIFT}" data-hide="1"${fx(times[n] + 0.4, "pass")}></i></i><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
+        html += `<div class="span" style="background:${band(m[1] ?? "gray")};left:${px(from)};width:${px(w)};top:${axis - over - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><i class="drift ${m[1] ?? "gray"}"><i data-run="${Math.round(w) + DRIFT}" data-hide="1"${fx(times[n] + 0.4, "pass")}></i></i><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
         return;
       }
       const m = /^(-?[\d.]+)\s*(\^)?\s*(.*)$/.exec(item.rest);
@@ -731,11 +742,11 @@ const BLOCKS = {
       if (half < w / 2 && Math.max(...body.split(/\s*;;\s*/).map(wideOf)) / 2 + 6 <= half) w = 2 * half;
       const left = Math.min(Math.max(x - w / 2, 0), width - w);
       const align = left === 0 && x < w / 2 - 20 ? "left" : left === width - w && x > left + w / 2 + 20 ? "right" : "center";
-      const tick = `style="left:${px(x - 2.5)};top:${axis - 13}px;height:31px"`;
+      const tick = `style="left:${px(x - 2.5)};${years.length ? `top:${axis + 2 - YEAR / 2}px;height:${YEAR}px` : `top:${axis - 13}px;height:31px`}"`;
       html += `<div class="tick ahead" ${tick}${fx(t, "fade")}></div><div class="tick" data-hide="1" ${tick}${fx(times[n] + 0.1, "fade", 0.3)}></div>`;
-      html += `<div class="ev" style="left:${px(left)};width:${w}px;text-align:${align};${m[2] ? `bottom:${lines.down + 41 + rows * (bar + 10) + clear}px` : `top:${axis + 38}px`}"${fx(times[n])}>${pair(body, { time: times[n] })}</div>`;
+      html += `<div class="ev" style="left:${px(left)};width:${w}px;text-align:${align};${m[2] ? `bottom:${lines.down + 41 + under + over + rows * (bar + 10) + clear}px` : `top:${axis + 38 + under}px`}"${fx(times[n])}>${pair(body, { time: times[n] })}</div>`;
     });
-    return `<div class="tl" style="height:${axis + 41 + lines.down}px;width:${px(width)}">${html}</div>`;
+    return `<div class="tl" style="height:${axis + 41 + under + lines.down}px;width:${px(width)}">${html}</div>`;
   },
   // Questions with a yes or a no, in order. "stairs" goes down a step for each yes, and "fork" is a line that goes on for each
   // yes, with a branch for each no. Both take the lines of a flow: - @q1 Is it probable? | @n1 No > Disclose it   and at the

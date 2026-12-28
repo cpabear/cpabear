@@ -221,12 +221,13 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .tl .span { display: flex; align-items: center; box-sizing: border-box; transform-origin: left center; font-weight: 500; white-space: nowrap; }
 .tl .span::before, .tl .span::after { content: ""; flex: 1 1 0; } .tl .span::before { max-width: 26px; } /* a narrow band centers its label */
 .tl .span > span { flex: none; position: relative; }
+.tl .year { padding-left: 24px; font-size: calc(32em / 36); } .tl .year::before { content: none; } /* a year in place of the line, with its name where it starts */
 .tl .drift { position: absolute; inset: 0; overflow: hidden; } .tl .drift i { position: absolute; left: -340px; top: 0; bottom: 0; width: 340px; opacity: 0; background: linear-gradient(to right, transparent, color-mix(in srgb, var(--glow) 34%, transparent) 60%, transparent); } /* a slightly deeper color goes along the band, the way time does */
 .tl .drift.green { --glow: #74e096; } .tl .drift:is(.gray, .dark) { --glow: #a3abb0; }
 
 /* Decisions: text and lines, with no boxes. Stairs go down a step for each yes, and a fork is a line with a branch for each no. */
 .stairs, .fork { position: relative; } .stairs > *, .fork > * { position: absolute; } .stairs { line-height: 45px; } .fork { line-height: 57px; }
-.shut { fill: #ffffff; stroke: var(--red); stroke-linecap: round; } /* the sign on what is closed, in a grid of small pictures */
+.shut { fill: none; stroke: var(--red); stroke-linecap: round; } /* the sign on what is closed, in a grid of small pictures */
 .stairs .q-is .sub, .fork .q-is .sub, .fork .out .sub, .stairs .no .sub { display: block; }
 .num { position: relative; display: block; width: 52px; height: 52px; margin-bottom: 10px; } .stop-at, .stop-at .num { width: 62px; height: 62px; margin: 0; }
 .num em, .stop-at em { position: absolute; inset: 0; border-radius: 50%; display: grid; place-items: center; background: var(--track); color: #a7adb5; font-size: 28px; font-weight: 500; font-style: normal; letter-spacing: 0; line-height: 1; } .stop-at em { font-size: 30px; }

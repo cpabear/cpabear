@@ -213,8 +213,10 @@ Now let's use a smaller company, so we can work with the numbers. Koala Inc. has
 strip done 1 @oct Yes
 # The balance sheet date decides, not the issue date
 timeline 0..7.5
-- @oct 1 __@a1 October 1__ ;; Koala's cafes meet // the held-for-sale tests
-- @ye 4 __@a3 December 31__, Year 2 ;; Year-end
+- @oct year green 0..4 Year 2
+- @iss year gray 4..7.5 Year 3
+- @oct 1 w=460 __@a1 October 1__ ;; Held-for-sale tests are met
+- @ye 4 __@a3 December 31__ ;; Year-end
 - @iss 6.5 __@a4 March 15__ ;; Statements are issued
 - @late 5.35 ^ w=460 __@a2=yellow February 10__ ;; What if it had been here?
 buckets

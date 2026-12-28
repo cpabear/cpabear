@@ -92,20 +92,26 @@ We'll follow one company from start to finish. Koala Inc. [tents] sells [tsh] te
 
 ```screen
 # __@oyr One year__, but from which day?
-timeline 0..14.6 pad=130
-- @ye 0 w=230 __@x3 December 31__ ;; Year 1
+timeline -1.6..15.8 pad=0
+- @ye year gray -1.6..0 Year 1
+- @av year gray 0..12 Year 2
+- @mar year gray 12..15.8 Year 3
+- @ye 0 w=230 __@x3 December 31__ ;; Balance sheet
 - @av 2.5 __@x4 March 15__ ;; Available
-- @dec 12 w=230 __@x1 December 31__ ;; Year 2
-- @mar 14.5 __@mar+0.2 March 15__ ;; Year 3
+- @dec 12 w=230 __@x1 December 31__
+- @mar 14.5 __@mar+0.2 March 15__
 - @gs span green 2.5..14.5 Koala: one year from here
 - @is span gray row=2 0..12 PCAOB: no more than __@w1y one year__ from __@bsd the balance sheet__
 note @gaap Under GAAP, a public company's management counts __@x5 the way Koala's does__ ;; Only its auditor's period is shorter
 --- @short
 # What if management stops at December?
-timeline 0..14.6 pad=130
+timeline -1.6..15.8 pad=0
+- year gray -1.6..0 Year 1
+- year gray 0..12 Year 2
+- @x2 year gray 12..15.8 Year 3
 - 2.5 March 15 ;; Available
-- @stop 12 w=230 __@stop=yellow December 31__ ;; Year 2
-- @x2 14.5 __@x2 March 15__ ;; Year 3
+- @stop 12 w=230 __@stop=yellow December 31__
+- @x2 14.5 __@x2 March 15__
 - @stop span gray 2.5..12 As far as management looked
 - @go span green row=2 2.5..14.5 As far as we ask it to look
 list plain
