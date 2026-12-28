@@ -42,7 +42,7 @@ When you sell something, what it cost you becomes an expense. But what if you pa
 svg h=400
 <picture name="desk-lamp" x="95" y="190" width="190" height="190" data-at="p1" data-fx="fade" /><picture name="desk-lamp" x="363" y="190" width="190" height="190" data-at="p1+0.2" data-fx="fade" /><picture name="desk-lamp" x="631" y="190" width="190" height="190" data-at="p1+0.4" data-fx="fade" /><picture name="desk-lamp" x="899" y="190" width="190" height="190" data-at="p2" data-fx="fade" /><picture name="desk-lamp" x="1167" y="190" width="190" height="190" data-at="p2+0.2" data-fx="fade" /><picture name="desk-lamp" x="1435" y="190" width="190" height="190" data-at="p3" data-fx="fade" />
 <path d="M0 222H726" data-at="p1" style="stroke:var(--quiet);stroke-width:3;fill:none" /><path d="M804 222H1262" data-at="p2" style="stroke:var(--quiet);stroke-width:3;fill:none" /><path d="M1340 222H1530" data-at="p3" style="stroke:var(--quiet);stroke-width:3;fill:none" />
-<g data-at="p1"><text x="363" y="280" text-anchor="middle" font-weight="500">January</text><text x="363" y="334" text-anchor="middle">300 at $10</text><text x="363" y="388" text-anchor="middle" hl="p1a">$3,000</text></g>
+<g data-at="p1"><text x="363" y="280" text-anchor="middle" font-weight="500">January</text><text x="363" y="334" text-anchor="middle" hl="p1b">300 at $10</text><text x="363" y="388" text-anchor="middle" hl="p1a">$3,000</text></g>
 <g data-at="p2"><text x="1033" y="280" text-anchor="middle" font-weight="500">March</text><text x="1033" y="334" text-anchor="middle">200 at $15</text><text x="1033" y="388" text-anchor="middle" hl="p2a">$3,000</text></g>
 <g data-at="p3"><text x="1435" y="280" text-anchor="middle" font-weight="500">October</text><text x="1435" y="334" text-anchor="middle">100 at $18</text><text x="1435" y="388" text-anchor="middle" hl="p3a">$1,800</text></g>
 big @sum All 600 lamps cost __@sum2* $7,800__
@@ -51,7 +51,7 @@ big @sum All 600 lamps cost __@sum2* $7,800__
 stack max=600 The 600 lamps
 - @sold gray 400 400 sold ;; Their cost goes to __@sold2 cost of goods sold__
 - @un green 200 200 left ;; Their cost stays in __@un2 inventory__
-text @every Every dollar of the $7,800 goes to __@every2* one place or the other__
+text @every Every dollar of __@sub the $7,800__ goes to __@every2* one place or the other__
 --- @how
 # So __@ti3 which dollars__ go where?
 buckets h=230
@@ -63,7 +63,7 @@ buckets h=230
   - @flow The lamps can leave __@flow2 in any order__
 ```
 
-[p1] In January, Polar buys 300 lamps at $10. Each lamp in the picture stands for 100, so that's [p1a] $3,000. [p2] In March, it buys 200 more at $15, for [p2a] another $3,000. [p3] And in October, 100 at $18. That's [p3a] $1,800. [sum] So [ti1] all 600 lamps cost [sum2] $7,800. [split] During the year, it sells 400 of them, and [ti2] 200 are left. [sold] What the 400 cost goes to [sold2] cost of goods sold, on the income statement. [un] What the 200 cost stays in [un2] inventory, on the balance sheet. [every] Every dollar goes to [every2] one place or the other. So once you know one of them, you can subtract to get the other. [how] So [ti3] which dollars go where? [spec] If you sell paintings, no two are alike, [spec1] so you track [spec1b] what each one cost. [spec2] That's specific identification. [rule] But Polar's lamps are all alike, [rule1] so it picks a rule, [rule2] and that's FIFO, LIFO, or an average. [flow] It's a rule for the costs. The lamps themselves can leave [flow2] in any order.
+[p1] In January, Polar buys [p1b] 300 lamps at $10. Each lamp in the picture stands for 100, so that's [p1a] $3,000. [p2] In March, it buys 200 more at $15, for [p2a] another $3,000. [p3] And in October, 100 at $18. That's [p3a] $1,800. [sum] So [ti1] all 600 lamps cost [sum2] $7,800. [split] During the year, it sells 400 of them, and [ti2] 200 are left. [sold] What the 400 cost goes to [sold2] cost of goods sold, on the income statement. [un] What the 200 cost stays in [un2] inventory, on the balance sheet. [every] Every dollar goes to [every2] one place or the other. So once you know one of them, you can [sub] subtract to get the other. [how] So [ti3] which dollars go where? [spec] If you sell paintings, no two are alike, [spec1] so you track [spec1b] what each one cost. [spec2] That's specific identification. [rule] But Polar's lamps are all alike, [rule1] so it picks a rule, [rule2] and that's FIFO, LIFO, or an average. [flow] It's a rule for the costs. The lamps themselves can leave [flow2] in any order.
 
 ## First in, first out (fifo)
 
@@ -249,10 +249,10 @@ Everything so far was worked out at the end of the year. But there are [ti1] two
 # Perpetual LIFO: on June 1, __@ti1 March is the newest__
 svg h=400
 <many picture="desk-lamp" count="5" across="5" x="0" y="0" size="190" step="268" gone="2 3 4 5" data-at="go" />
-<path d="M1301 -10V260" data-at="line" style="stroke:var(--green);stroke-width:5;fill:none" />
+<path d="M1301 46V260" data-at="line" style="stroke:var(--green);stroke-width:5;fill:none" />
 <picture name="desk-lamp" x="1435" y="190" width="190" height="190" data-at="late!" data-fx="left" data-hide="1" />
 <text x="95" y="242" text-anchor="middle">$10</text><text x="363" y="242" text-anchor="middle">$10</text><text x="631" y="242" text-anchor="middle">$10</text><text x="899" y="242" text-anchor="middle">$15</text><text x="1167" y="242" text-anchor="middle">$15</text><g data-at="late!" data-hide="1"><text x="1435" y="242" text-anchor="middle">$18</text></g>
-<g data-at="line"><text x="1320" y="338" text-anchor="end" font-weight="500">June 1</text></g>
+<g data-at="line"><text x="1301" y="28" text-anchor="middle" font-weight="500">June 1</text></g>
 <g data-at="go"><path d="M268 276H1262" style="stroke:var(--quiet);stroke-width:3;fill:none" /><text x="697" y="338" text-anchor="middle" font-weight="500">400 sold</text></g>
 <g data-at="stay"><path d="M0 276H190" style="stroke:var(--green);stroke-width:5;fill:none" /><text x="95" y="338" text-anchor="middle" font-weight="500" hl="stay+0.3">100 left</text></g>
 <g data-at="late!" data-hide="1"><text x="1435" y="338" text-anchor="middle">October</text></g>
@@ -300,11 +300,11 @@ text @m7 __@m7+0.3* Only a purchase__ moves the average
 --- @five
 # One sale, __@ti2 five answers__
 columns h=470 $
-- @g1 green FIFO | ((@g1+0.4 7500))
+- @g1 green FIFO | 7500
 - @g2 gray Moving // average | 7200
 - @g3 gray Perpetual // LIFO | 7000
 - @g4 gray Weighted // average | 6800
-- @g5 gray Periodic // LIFO | ((@g5+0.4=black 6200))
+- @g5 gray __@g5b* Periodic // LIFO__ | 6200
 small Polar Co.'s gross profit on the same 400 lamps
 --- @look
 # Look for __@ti3 two things__ in the question
@@ -316,7 +316,7 @@ list plain
 - @o2 __@o2+0.4* The system__ // Periodic or perpetual
 ```
 
-The average changes, too, and it gets a new name, the moving average. You work out [ti1] a new one after every purchase. [m1] After January, it's [m1b] $10. [m2] After March, there are 500 lamps that cost $6,000, so it's [m2b] $12. [m3] On June 1, Polar sells 400 of them [m3b] at $12. That's [m3c] $4,800 in cost of goods sold. [m4] The 100 that are left [m4b] still cost $12 each, [mr] because a sale [mr2] doesn't move the average. [oct2] Then October comes, [m5] with 100 lamps at $18. [m6] Now Polar has 200 lamps that cost [m6a] $3,000. That's its ending inventory, and [ti4] the average is [m6b] $15. [m7] Only a purchase moves it. [five] So that's one sale, with [ti2] five answers. [g1] FIFO has the highest profit, $7,500. [g2] Then the moving average, [g3] and perpetual LIFO. [g4] Then the weighted average, [g5] and periodic LIFO is the lowest. [look] So before you calculate anything, look for [ti3] two things in the question. [o1] One is the method. [o2] The other is a single word, periodic or perpetual.
+The average changes, too, and it gets a new name, the moving average. You work out [ti1] a new one after every purchase. [m1] After January, it's [m1b] $10. [m2] After March, there are 500 lamps that cost $6,000, so it's [m2b] $12. [m3] On June 1, Polar sells 400 of them [m3b] at $12. That's [m3c] $4,800 in cost of goods sold. [m4] The 100 that are left [m4b] still cost $12 each, [mr] because a sale [mr2] doesn't move the average. [oct2] Then October comes, [m5] with 100 lamps at $18. [m6] Now Polar has 200 lamps that cost [m6a] $3,000. That's its ending inventory, and [ti4] the average is [m6b] $15. [m7] Only a purchase moves it. [five] So that's one sale, with [ti2] five answers. [g1] FIFO has the highest profit, $7,500. [g2] Then the moving average, [g3] and perpetual LIFO. [g4] Then the weighted average, [g5] and periodic LIFO is [g5b] the lowest. [look] So before you calculate anything, look for [ti3] two things in the question. [o1] One is the method. [o2] The other is a single word, periodic or perpetual.
 
 ## The whole thing on one screen (recap)
 

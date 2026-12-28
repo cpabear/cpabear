@@ -45,6 +45,8 @@ The Schedule M-3 requirement for Form 1120 turns on total assets at the end of t
 
 A **permanent difference** is an item that is counted for book purposes but never for tax purposes, or the reverse. It never reverses. Permanent differences change the corporation's effective tax rate, but they do **not** create deferred tax assets or liabilities.
 
+Facebook had a large one in 2019. It recorded \$5.0 billion of expense for its settlement with the Federal Trade Commission, and said that it did not expect to deduct it. The books had an expense that the return never would, so nothing was left to even out later. Instead, it added 4.5 percentage points to the company's effective tax rate for the year, according to its [2019 Form 10-K](https://www.sec.gov/Archives/edgar/data/1326801/000132680120000013/fb-12312019x10k.htm). (Other items moved the rate too, some up and some down.)
+
 | Permanent Difference | Book Treatment | Tax Treatment | M-1 Adjustment |
 |---|---|---|---|
 | **Tax-exempt interest** (municipal bonds) | Income | Excluded | Subtract |
@@ -62,6 +64,21 @@ A **permanent difference** is an item that is counted for book purposes but neve
 Under §162(m), a **covered employee** is the chief executive officer, the chief financial officer, the three other highest-paid officers, or anyone who was a covered employee in any year after 2016 (see [C Corporation](./c-corporation.md#compensation)).
 
 Life insurance proceeds on an **employee** are excluded in full only if the employee was told about the policy and consented in writing before it was issued (§101(j)). Without that notice and consent, the corporation excludes only the premiums it paid, and the rest of the proceeds is generally taxable.
+
+Four rows of the table are easier to remember as two pairs. The interest that a city bond pays is not taxed, so the interest on a loan that paid for the bond is not deducted. Life insurance that pays the corporation follows the same logic: the proceeds are normally not taxed, so the premiums are not deducted.
+
+```drawing
+# What is not taxed is not deducted either
+text: Two pairs. For city bonds, the interest earned is not taxed, and the interest on the loan that bought them is not deducted. For life insurance that pays the corporation, the proceeds are normally not taxed, and the premiums are not deducted.
+slide: reg/11.1/perm/4
+buckets h=210
+- ![city-bond] City bonds
+  - Interest earned: __not taxed__
+  - Interest on a loan to buy them: not deducted
+- ![insurance] Life insurance that pays the corporation
+  - Proceeds: normally __not taxed__
+  - Premiums: not deducted
+```
 
 The **dividends-received deduction** is also a permanent difference. Because it is a special deduction taken after the line where Schedule M-1 ends, it does not appear in the M-1 reconciliation.
 
@@ -121,6 +138,17 @@ A **nonqualified stock option** (NQSO) gives the corporation a deduction in the 
 
 > **Example:** In 2026, Polar Co. records \$60,000 of stock option expense: \$40,000 for nonqualified options and \$20,000 for incentive stock options, none yet exercised. Polar adds back all \$60,000 on Schedule M-1. The \$20,000 is permanent. The \$40,000 is temporary: Polar will deduct the spread when the nonqualified options are exercised.
 
+Suppose that the \$40,000 is all of the book expense that the nonqualified options will ever have, and that employees exercise them in 2028, when the spread is \$55,000. The return then deducts \$55,000. The first \$40,000 of it reverses the earlier add-back, and the other \$15,000 is a deduction that the books never record.
+
+```drawing
+# Only part of the deduction evens out
+text: A bar in two parts. Polar deducts $55,000 when the nonqualified options are exercised. Of that, $40,000 was already an expense on the books, and $15,000 never is.
+slide: reg/11.1/both/3
+stack max=55000 Polar's deduction in 2028: $55,000
+- gray 40000 $40,000 ;; Already an expense on the books
+- green 15000 $15,000 ;; __Never on the books__
+```
+
 <MultipleChoice id="MCQ-REG-00652">
 
 In 2026, Bear Co., a calendar-year C corporation, records \$90,000 of stock option expense on its books: \$50,000 for nonqualified stock options and \$40,000 for incentive stock options. No options were exercised during the year, and Bear expects its employees to meet the holding periods for the incentive stock options. What amount of the stock option expense is a permanent difference?
@@ -161,6 +189,18 @@ The book expense for a nonqualified option is not deductible; instead, the corpo
 
 A **temporary difference** arises when an item is recognized in **different years** for book and tax purposes. Over time, it reverses. Temporary differences create **deferred tax liabilities** (when taxable income is lower now and will be higher later) or **deferred tax assets** (when taxable income is higher now and will be lower later).
 
+Two questions tell the two kinds apart. When the return counts only part of an item, ask them about each part: the half of a business meal that is deducted makes no difference, and the other half is permanent.
+
+```drawing
+# Two questions sort any amount
+text: Two questions, in order. Will both the books and the return count this amount, sooner or later? If not, the difference is permanent. Will they count it in different years? If not, there is no difference. If both answers are yes, the difference is temporary.
+slide: reg/11.1/ask
+fork
+- Will both the books and the return // count this amount, sooner or later? | No > Permanent
+- Will they count it // in different years? | No > No difference
+- (end) Temporary
+```
+
 | Temporary Difference | Book Treatment | Tax Treatment | Effect on Taxable Income This Year |
 |---|---|---|---|
 | **Depreciation** | Straight-line over the useful life | MACRS, often with 100% bonus depreciation or Section 179 | Usually **lower** than book in early years |
@@ -184,7 +224,42 @@ Starting in 2026, a corporation may deduct charitable contributions only to the 
 
 When tax depreciation runs **ahead** of book depreciation, taxable income is lower now and will be higher later, so the corporation records a deferred tax liability.
 
+```drawing
+# Panda's gap closes at the end of 2035
+text: Two lines over ten years. The return deducts all $100,000 in 2026. The books deduct $10,000 a year. The gap is $90,000 at the end of 2026, gets smaller each year, and closes at the end of 2035.
+slide: reg/11.1/closes/2
+chart h=560 x=0..10 y=0..150000:50000 $ xt="0 Start, 1 2026, 4 2029, 7 2032, 10 2035" right=60
+- line dark 0,0 1,100000 10,100000 at=3.2,133000 to=5.2 ;; Deducted on the return so far
+- line green 0,0 10,100000 at=6.4,26000 to=5 ;; Deducted on the books so far
+- span 1,14000 1,96000 dx=0 anchor=start ;; $90,000
+- ring 10,100000
+[phone]
+chart h=560 x=0..10 y=0..150000:50000 $ xt="1 2026, 4 2029, 7 2032, 10 2035" right=30
+- line dark 0,0 1,100000 10,100000 at=4,133000 to=5 ;; On the return
+- line green 0,0 10,100000 at=6.6,20000 to=5 ;; On the books
+- span 1,14000 1,96000 dx=0 anchor=start ;; $90,000
+small Depreciation deducted so far
+```
+
+For a company that keeps buying equipment, the deferred tax can grow large. At the end of 2025, Delta Air Lines reported \$10.4 billion of deferred tax liabilities, before taking off its deferred tax assets, and depreciation accounted for \$7.8 billion of them, about three quarters ([2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/R85.htm)). The \$7.8 billion is the tax that Delta has put off, not the depreciation itself.
+
 **Advance payments** for goods and services have their own timing rule (§451(c)). An accrual-method corporation either includes the whole payment in income when it is received or, under the **deferral method**, includes in the year of receipt the part its financial statements recognize that year and **all** the rest in the next tax year, even if the books spread it over a longer period. Advance rent never qualifies for the deferral; it is taxed when received.
+
+For example, in December 2027, Polar Co. receives \$30,000 for services that it will perform evenly over 2028, 2029, and 2030. Its books count \$10,000 a year. Its return counts all \$30,000 in 2027, or, under the deferral method, all \$30,000 in 2028.
+
+```drawing
+# The return can wait one year at most
+text: A timeline from 2027 to 2030 for $30,000 received in December 2027. The books count $10,000 in each of 2028, 2029, and 2030. The return counts all $30,000 in 2027, or, under the deferral method, all $30,000 in 2028.
+slide: reg/11.1/early/2
+timeline 2027..2031 pad=0
+- year gray 2027..2028 2027
+- year gray 2028..2029 2028
+- year gray 2029..2030 2029
+- year gray 2030..2031 2030
+- span gray row=3 2028..2031 Books: $10,000 a year
+- span green row=2 2027..2028 Return: $30,000
+- span green row=1 2028..2029 Or, deferred: $30,000
+```
 
 <MultipleChoice id="MCQ-REG-00654">
 
@@ -250,6 +325,17 @@ A corporation that owns enough stock to exert significant influence over another
 The dividends then qualify for the dividends-received deduction, a permanent difference taken as a special deduction after Schedule M-1 ends: 65% of the dividends when the corporation owns at least 20% but less than 80% of a domestic payer.
 
 > **Example:** Bear Co. owns 30% of Polar Inc., a domestic corporation. Polar earns \$200,000 in 2026 and pays \$50,000 of dividends. Bear's books include \$60,000 of equity income (30% × \$200,000), and the \$15,000 of dividends Bear receives reduces its investment account. On Schedule M-1, Bear subtracts \$60,000 and adds \$15,000. It then deducts 65% × \$15,000 = \$9,750 as a dividends-received deduction.
+
+```drawing
+# The same 30%, taken from two amounts
+text: Two bars on one scale. Polar earns $200,000, and Bear's 30%, or $60,000, is income on its books. Polar pays $50,000 of dividends, and Bear's 30%, or $15,000, is income on its return.
+stack max=200000 Books: 30% of the $200,000 that Polar earns
+- green 60000 $60,000
+- gray 140000 $140,000 ;; The other owners' share
+stack max=200000 Return: 30% of the $50,000 that Polar pays out
+- green 15000 $15,000
+- gray 35000
+```
 
 <MultipleChoice id="MCQ-REG-00657">
 
@@ -324,6 +410,8 @@ $$\text{Taxable Income} = \text{Book Income} + \text{Additions} - \text{Subtract
 | **Subtract** | Income on the books **not taxable** | Tax-exempt interest, life insurance proceeds |
 | **Subtract** | Deductions on the return **not on the books** | Tax depreciation in excess of book depreciation |
 
+A large company's annual report shows that its two incomes are different numbers, though not what its taxable income was. For 2025, Amazon reported \$89.5 billion of U.S. income before income taxes and \$1.2 billion of current federal income tax expense. Another \$11.1 billion of federal tax was deferred. Its [2025 annual report](https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf) says that accelerated depreciation reduces its U.S. taxable income, and that tax credits then reduce the tax itself. (These amounts are from its financial statements, since its tax return is private. A company of that size files Schedule M-3.)
+
 <MultipleChoice id="MCQ-REG-00660">
 
 Panda Industries, a calendar-year C corporation, reports net income per books of \$300,000 for 2027, after deducting \$70,000 of federal income tax expense and \$15,000 of state income tax expense. Its books also include the following:
@@ -373,6 +461,28 @@ Start with net income per books and add federal income tax expense (\$70,000), t
 > | **Subtract:** Tax-exempt interest | -\$15,000 |
 > | **Subtract:** Excess tax depreciation | -\$25,000 |
 > | **Taxable income** | **\$473,000** |
+
+On the form itself, the federal income tax has a line of its own, and Polar's other two additions go together on line 5. The interest and the extra depreciation go on lines 7 and 8.
+
+```drawing
+# Where Polar's amounts go on Schedule M-1
+text: Polar's Schedule M-1 for 2026. Line 1, net income per books, $400,000. Line 2, federal income tax, $100,000. Line 5, premiums and fines, $13,000. Line 6, the total so far, $513,000. Line 7, tax-exempt interest, $15,000. Line 8, extra tax depreciation, $25,000. Line 9, lines 7 and 8, $40,000. Line 10, line 6 less line 9, $473,000.
+slide: reg/11.2/less/4
+[left 62]
+doc Schedule M-1 ;; Polar Co., 2026
+- 1. Net income per books | $400,000
+- 2. Federal income tax | 100,000
+- 5. Premiums and fines | 13,000
+- 6. Lines 1 to 5, added up | $513,000
+- 7. Tax-exempt interest | 15,000
+- 8. Extra tax depreciation | 25,000
+- 9. Lines 7 and 8, added up | $40,000
+- (total) 10. Line 6 less line 9 | $473,000
+[right]
+list plain
+- Lines 2 to 5: __add__
+- Lines 7 and 8: __subtract__
+```
 
 :::caution
 
@@ -485,6 +595,23 @@ When you review an adjusted trial balance, certain accounts should prompt you to
 | Fines, penalties, political contributions, and lobbying | Not deductible | Permanent |
 
 > **Example:** Salmon Entertainment's allowance for doubtful accounts was \$40,000 at the start of the year and \$50,000 at year end, and it wrote off \$12,000 of specific accounts during the year. Book bad debt expense is \$50,000 - \$40,000 + \$12,000 = \$22,000. The tax deduction is only the \$12,000 written off. Salmon adds back \$10,000 on Schedule M-1, a **temporary** difference that reverses when the remaining accounts are written off.
+
+```drawing
+# The return takes only what was written off
+text: A T account of Salmon's allowance. It starts at $40,000, goes up by $22,000 of expense, goes down by $12,000 written off, and ends at $50,000. The books deduct the $22,000, the return deducts the $12,000, and Salmon adds back the $10,000 between them.
+slide: reg/11.7/bad
+[left 60]
+tacct Salmon's allowance
+- right Start | 40,000
+- right Expense | 22,000
+- left Written off | 12,000
+- right (total) End | 50,000
+[right]
+table Deducted | Amount
+- On the books | $22,000
+- On the return | 12,000
+- (total) Added back | $10,000
+```
 
 <MultipleChoice id="MCQ-REG-00664">
 

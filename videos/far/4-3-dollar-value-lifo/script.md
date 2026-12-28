@@ -66,8 +66,8 @@ svg h=284
 <g><text x="0" y="48" font-weight="500">Year 2</text></g><bar x="330" y="0" width="180" /><g><text x="540" y="48">100 at $15</text></g>
 <g><text x="0" y="152" font-weight="500">Year 1</text></g><bar x="330" y="104" width="540" /><g><text x="900" y="152">300 at $12</text></g>
 <g><text x="0" y="256" font-weight="500">Base</text></g><bar x="330" y="208" width="900" /><g><text x="1260" y="256">500 at $10</text></g>
-<rect x="327" y="-6" width="188" height="80" style="fill:#ffffff;fill-opacity:0.78" data-at="g1" data-fx="fade" data-hide="" />
-<rect x="687" y="98" width="188" height="80" style="fill:#ffffff;fill-opacity:0.78" data-at="g2" data-fx="fade" data-hide="" />
+<rect x="327" y="-6" width="188" height="88" style="fill:#ffffff;fill-opacity:0.78" data-at="g1" data-fx="fade" data-hide="" />
+<rect x="680" y="98" width="195" height="88" style="fill:#ffffff;fill-opacity:0.78" data-at="g2" data-fx="fade" data-hide="" />
 <g data-at="g1"><text x="760" y="48" hl="g1+0.4">All of it goes</text></g><g data-at="g2"><text x="1140" y="152" hl="g2+0.4">100 of it goes</text></g>
 text @name This is __@name2* a LIFO liquidation__
 --- @cost
@@ -251,8 +251,8 @@ svg h=284
 <g><text x="0" y="48" font-weight="500">Year 2</text></g><bar x="330" y="0" width="90" /><g><text x="450" y="48">$30,000</text></g>
 <g><text x="0" y="152" font-weight="500">Year 1</text></g><bar x="330" y="104" width="150" /><g><text x="510" y="152">$50,000</text></g>
 <g><text x="0" y="256" font-weight="500">Base</text></g><bar x="330" y="208" width="900" /><g><text x="1260" y="256">$300,000</text></g>
-<rect x="327" y="-6" width="98" height="80" style="fill:#ffffff;fill-opacity:0.78" data-at="v1" data-fx="fade" data-hide="" />
-<rect x="447" y="98" width="38" height="80" style="fill:#ffffff;fill-opacity:0.78" data-at="v2" data-fx="fade" data-hide="" />
+<rect x="327" y="-6" width="98" height="88" style="fill:#ffffff;fill-opacity:0.78" data-at="v1" data-fx="fade" data-hide="" />
+<rect x="447" y="98" width="38" height="88" style="fill:#ffffff;fill-opacity:0.78" data-at="v2" data-fx="fade" data-hide="" />
 <g data-at="v1"><text x="720" y="48" hl="v1+0.4">All $30,000 goes</text></g><g data-at="v2"><text x="720" y="152" hl="v2+0.4">$10,000 goes, and $40,000 stays</text></g>
 text @v3 The base is safe __@v4 until the others are gone__
 --- @pr
