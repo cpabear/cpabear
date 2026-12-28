@@ -53,15 +53,44 @@ Both items are permanent differences. The \$50,000 of life insurance proceeds is
 
 **Temporary differences** arise when the book basis of an asset or liability differs from its tax basis. They reverse in future periods, and they create **deferred tax assets (DTAs)** or **deferred tax liabilities (DTLs)**. To classify one, ask what it will do when it reverses. If it will **increase** future taxable income (a future taxable amount), it creates a **DTL**. If it will **decrease** future taxable income (a future deductible amount), it creates a **DTA**.
 
+```drawing
+# Two questions sort every difference
+text: Two questions, in order. Will the difference reverse in a later year? If not, it is permanent, and there is no deferred tax. Will taxable income go up when it does? If not, it creates a deferred tax asset. If so, it creates a deferred tax liability.
+slide: far/12.1/hook/2
+fork
+- Will it reverse in a later year? | No > Permanent: // no deferred tax
+- Will taxable income go up when it does? | No > A deferred tax asset
+- (end) A deferred tax liability
+```
+
+These are the temporary differences to know:
+
 | Example | Timing | Creates |
 |---|---|---|
 | Depreciation (straight-line for books, accelerated for tax) | Larger tax deduction now, larger book expense later | **DTL** |
-| Installment sales | Book income now, taxable when collected | **DTL** |
+| Gain on an installment sale of land | Book income now, taxable as the cash is collected | **DTL** |
 | Allowance for credit losses | Book expense now, tax deduction when the receivable is written off | **DTA** |
 | Estimated warranty liability | Book expense now, tax deduction when paid | **DTA** |
 | Rent collected in advance (unearned rent) | Taxable when received, book income when earned | **DTA** |
 | Inventory costs capitalized for tax but expensed for books (uniform capitalization rules) | Book expense now, tax deduction when the inventory is sold | **DTA** |
 | Inventory obsolescence reserve | Book write-down now, tax deduction when the goods are sold or scrapped | **DTA** |
+
+Compare two expenses of \$10,000 that look the same in Grizzly Inc.'s Year 1 books: a fine for an overloaded truck, and an accrual for warranty repairs that it will make in Year 2. The Year 1 return deducts neither one. In Year 2, Grizzly pays for the repairs and deducts the \$10,000, so the return has caught up with the books. It never deducts the fine, so that difference stays.
+
+```drawing
+# Two expenses that start alike and end differently
+text: Two $10,000 expenses in Grizzly Inc.'s Year 1 books. The return deducts the warranty in Year 2, so that difference is temporary. It never deducts the fine, so that difference is permanent.
+slide: far/12.1/twins/2
+buckets h=250
+- ![mower-repair] The warranty
+  - Books: $10,000 in Year 1
+  - Return: $10,000 in Year 2
+  - __Temporary__
+- ![mower-fine] The fine
+  - Books: $10,000 in Year 1
+  - Return: never deducted
+  - __Permanent__
+```
 
 <MultipleChoice id="MCQ-FAR-00571">
 
@@ -71,8 +100,8 @@ Which of the following, arising in the current year, creates a deferred tax asse
   > Deducting more for tax now means smaller deductions, and more taxable income, when the difference reverses. That is a future taxable amount, which creates a deferred tax liability.
 - Interest earned on municipal bonds held as an investment
   > Municipal bond interest is never taxable, so it is a permanent difference. It changes the effective tax rate but creates no deferred taxes.
-- Gross profit on an installment sale, taxed as the cash is collected
-  > The profit is book income now and taxable income later, so it is a future taxable amount, which creates a deferred tax liability.
+- Gain on an installment sale of land, taxed as the cash is collected
+  > The gain is book income now and taxable income later, so it is a future taxable amount, which creates a deferred tax liability.
 - [o] Rent collected in advance, taxed when it is received
   > The rent is taxed now but becomes book income later, when it is earned. In those later years Panda's taxable income will be lower than its book income, a future deductible amount, which creates a deferred tax asset.
 
@@ -208,6 +237,27 @@ Dr. Income tax expense[x]       2,730
     Cr. Deferred tax liability[l]       2,730
 ```
 
+In later years, the liability follows the difference, and each year's entry is only the change. Say that the return deducts another \$27,000 in Year 2, \$20,000 in Year 3, \$13,000 in Year 4, and \$7,000 in Year 5. The difference grows to \$20,000 at the end of Year 2, stays there in Year 3, falls to \$13,000 in Year 4, and is gone at the end of Year 5, when the books and the return have both deducted the whole \$100,000. So the liability is \$2,730, then \$4,200, \$4,200, \$2,730, and zero, and the entries for Years 4 and 5 debit it.
+
+```drawing
+# The gap opens, and then it closes
+text: Two lines from $100,000 to zero over five years. The equipment's book basis falls by $20,000 a year. Its tax basis falls faster at first: $67,000 at the end of Year 1, then $40,000, $20,000, $7,000, and zero. The gap between them is $20,000 at the end of Year 2 and at the end of Year 3, and it is gone at the end of Year 5.
+slide: far/12.2/gap
+chart h=520 x=0..5 y=0..100000:25000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5"
+- line dark 0,100000 1,80000 2,60000 3,40000 4,20000 5,0 at=2.9,82000 to=2.4 ;; Book basis
+- line green 0,100000 1,67000 2,40000 3,20000 4,7000 5,0 at=0.4,20000 to=1.7 ;; Tax basis
+- span 2,42000 2,58000 dx=0
+text At the end of Year 2, the gap is __$20,000__
+[phone]
+chart h=520 x=0..5 y=0..100000:50000 $ xt="1 Year 1, 3 Year 3, 5 Year 5"
+- line dark 0,100000 1,80000 2,60000 3,40000 4,20000 5,0 at=2.8,92000 to=2.2 ;; Book basis
+- line green 0,100000 1,67000 2,40000 3,20000 4,7000 5,0 at=0.2,14000 to=1.8 ;; Tax basis
+- span 2,42000 2,58000 dx=0
+text At the end of Year 2, the gap is __$20,000__
+```
+
+New equipment keeps opening new gaps, so at a company that owns a great deal of it, the liability can stay large for years. Union Pacific, the railroad, reported about \$14.1 billion of deferred tax liabilities at the end of 2025, and about \$13.3 billion of that was from its property ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/R76.htm)). That is not a bill the company has received. It is tax on income that its books have already counted and its later returns will.
+
 <MultipleChoice id="MCQ-FAR-00575">
 
 On January 1, Year 1, Grizzly Inc. bought equipment for \$400,000. For its books, it uses the straight-line method over 8 years with no salvage value. Tax depreciation is \$120,000 in Year 1 and \$40,000 in Year 2. The enacted tax rate is 21% for all years, and the equipment's fair value at December 31, Year 2, is \$320,000. What amount should Grizzly report as its deferred tax liability at December 31, Year 2?
@@ -298,6 +348,26 @@ $$
 \$500{,}000 - \$20{,}000 - \$40{,}000 + \$15{,}000 = \$455{,}000
 $$
 
+```drawing
+# From book income to taxable income
+text: Panda's pretax financial income of $500,000, less $20,000 of municipal bond interest and $40,000 of excess tax depreciation, plus the $15,000 warranty accrual, is taxable income of $455,000.
+slide: far/12.1/walk/4
+bridge h=420 min=400000 $
+- (start) Pretax // financial income | 500000
+- Municipal // bond interest | -20000
+- Excess tax // depreciation | -40000
+- Warranty // accrual | +15000
+- (total) Taxable // income | 455000
+small The columns start at $400,000
+[phone]
+table Panda Industries | Amount
+- Pretax financial income | $500,000
+- Municipal bond interest | (20,000)
+- Excess tax depreciation | (40,000)
+- Warranty accrual | 15,000
+- (total) Taxable income | $455,000
+```
+
 **Step 2: Current tax expense**
 
 $$
@@ -321,6 +391,15 @@ $$
 $$
 
 Check: (\$500,000 - \$20,000) × 21% = \$100,800. Temporary differences shift tax between years but do not change total tax expense; only the permanent difference does.
+
+```drawing
+# The temporary differences move $5,250 to later years
+text: A bar of Panda's total tax expense of $100,800, in two parts. $95,550 is on this year's return. The other $5,250 is the net tax of later years, the $8,400 liability less the $3,150 asset.
+slide: far/12.1/rate/3
+stack max=100800 Total tax expense: $100,800
+- gray 95550 $95,550 ;; On this year's return
+- green 5250 $5,250 ;; Later years
+```
 
 ```journal
 Dr. Income tax expense[x]     100,800
@@ -386,6 +465,8 @@ Dr. Income tax expense[x]      20,000
 
 The DTA is presented net: \$60,000 - \$20,000 = \$40,000. The allowance is reassessed every period. If the evidence later improves, the allowance is reduced, and the reduction lowers income tax expense.
 
+Uber shows how much that reduction can matter. After years of losses, it kept a valuation allowance against nearly all of its U.S. deferred tax assets. In 2024, after steady profits in the United States, it released \$6.4 billion of the allowance. Uber's income before income taxes that year was about \$4.1 billion, and its income tax was a benefit of about \$5.8 billion. It reported net income of about \$9.9 billion ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/1543151/000154315125000008/R19.htm)). The release itself brought in no cash.
+
 <MultipleChoice id="MCQ-FAR-00579">
 
 At December 31, Year 1, Grizzly Inc. had a deferred tax asset of \$60,000 and no valuation allowance. At December 31, Year 2, its deferred tax asset is \$100,000, and it has no deferred tax liabilities. Grizzly expects \$30,000 of the deferred tax asset, which relates to a capital loss carryforward, to expire unused, and it is more likely than not that the rest will be realized. Grizzly's current income tax expense for Year 2 is \$50,000. What amount should Grizzly report as total income tax expense for Year 2?
@@ -417,6 +498,18 @@ Dr. Deferred tax asset[a] 40,000
 
 Deferred taxes are measured using **enacted** rates, never rates that are only proposed. When a new rate is enacted, the deferred tax balances are remeasured, and the entire effect goes to income tax expense from continuing operations in the **period of enactment**.
 
+```drawing
+# The day the law is enacted is the one that counts
+text: A timeline of two years. A new tax rate is proposed in Year 1, and nothing is recorded. It is enacted later in Year 1, and the deferred tax balances are remeasured then. It takes effect at the start of Year 2, when the change is already recorded.
+slide: far/12.4/rate
+timeline pad=0 0..3
+- year gray 0..2 Year 1
+- year gray 2..3 Year 2
+- 0.4 w=400 Proposed ;; Do nothing
+- 1.3 w=400 __Enacted__ ;; Remeasure the balances
+- 2 w=400 In effect ;; Already recorded
+```
+
 $$
 \text{Adjustment} = \text{Temporary Difference Balance} \times (\text{New Rate} - \text{Old Rate})
 $$
@@ -431,6 +524,8 @@ $$
 Dr. Deferred tax liability[l]  28,000
     Cr. Income tax expense[x]          28,000
 ```
+
+The federal rate really did fall from 35% to 21%, in a law enacted on December 22, 2017. The new rate started in 2018, but companies with calendar years recorded its effect in 2017, and the direction depended on what they had. Berkshire Hathaway had large deferred tax liabilities, and the lower rate gave it a tax benefit of about \$29.6 billion ([Form 10-K for 2017](https://www.sec.gov/Archives/edgar/data/1067983/000119312518057033/R24.htm)). Citigroup had large deferred tax assets, and remeasuring them under the new law cost it \$12.4 billion. That was the largest part of a \$22.6 billion charge. On top of the year's other taxes, the charge turned income of \$22.8 billion before taxes into a net loss of \$6.8 billion ([annual report for 2017](https://www.citigroup.com/rcs/citigpa/storage/public/ar17_en.pdf)).
 
 <MultipleChoice id="MCQ-FAR-00580">
 
@@ -505,6 +600,18 @@ Dr. Income tax expense[x]      18,480
 
 The remaining DTA is \$2,520 (\$12,000 × 21%). Sloth also records current tax expense on the \$22,000 of taxable income that the NOL could not shelter (\$22,000 × 21% = \$4,620), so its total 2025 tax expense is \$18,480 + \$4,620 = \$23,100, the same as \$110,000 × 21%.
 
+```drawing
+# The 80% limit leaves some income taxed and some of the loss unused
+text: Two bars. Of Sloth's 2025 income of $110,000, the NOL covers $88,000, or 80%, and $22,000 is still taxed. Of the 2024 NOL of $100,000, the same $88,000 is used in 2025, and $12,000 carries forward.
+slide: far/12.4/forward/2
+stack max=110000 Income in 2025, before the NOL: $110,000
+- green 88000 $88,000 ;; 80%: covered by the NOL
+- gray 22000 $22,000 ;; Still taxed
+stack max=110000 The NOL from 2024: $100,000
+- green 88000 $88,000 ;; Used in 2025
+- (hatch) 12000 $12,000 ;; Carries // forward
+```
+
 <MultipleChoice id="MCQ-FAR-00582">
 
 Panda Industries began Year 2 with a \$500,000 federal net operating loss carryforward from Year 1, which is subject to current federal tax law, and a related deferred tax asset of \$105,000 with no valuation allowance. For Year 2, Panda's taxable income before the NOL deduction is \$400,000. The tax rate is 21%. What amount, if any, should Panda report as current income tax expense for Year 2?
@@ -576,7 +683,20 @@ Polar Co. takes a deduction worth \$21,000 of tax on its return and concludes th
 | \$15,000 | 30% | 60% |
 | \$8,000 | 40% | 100% |
 
-The largest benefit with a cumulative probability above 50% is \$15,000, so Polar recognizes \$15,000. Because it claimed the full \$21,000 on its return, it records a **liability for unrecognized tax benefits** for the \$6,000 difference:
+The largest benefit with a cumulative probability above 50% is \$15,000, so Polar recognizes \$15,000.
+
+```drawing
+# The halfway mark falls in the $15,000 part
+text: A bar of every way the examination could end, starting with the largest benefit. There is a 30% chance that Polar keeps $21,000, a 30% chance that it keeps $15,000, and a 40% chance that it keeps $8,000. The 50% mark falls in the second part, so Polar recognizes $15,000.
+slide: far/12.5/second/3
+stack max=100 The outcomes
+- gray 30 30% ;; Keeps $21,000
+- green 30 30% ;; Keeps __$15,000__
+- gray 40 40% ;; Keeps $8,000
+- (mark) 50 50%
+```
+
+Because it claimed the full \$21,000 on its return, it records a **liability for unrecognized tax benefits** for the \$6,000 difference:
 
 ```journal
 Dr. Income tax expense[x]       6,000
@@ -584,6 +704,8 @@ Dr. Income tax expense[x]       6,000
 ```
 
 If the position had failed step 1, Polar would recognize no benefit at all and the liability would be the full \$21,000. Both steps use the information available at the balance sheet date. A settlement with the tax authority or other new information that arrives after year-end, even before the statements are issued, is recorded in the period it occurs, not in the year-end statements (see [Subsequent Events](./subsequent-events.md)). Interest and penalties on unrecognized tax benefits are accrued. The company elects, as a policy applied consistently, whether to classify them as income tax expense or as interest and other expense.
+
+Positions like this can stay open for years. In September 2023, the IRS told Microsoft that it wants another \$28.9 billion, plus penalties and interest, for the tax years 2004 to 2013. Microsoft disagrees and is contesting it, and as of June 30, 2026, nothing was decided. On that date, Microsoft had about \$25.8 billion of unrecognized tax benefits for all of its uncertain positions together ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R21.htm)). The filing does not say how much of that belongs to this dispute.
 
 <MultipleChoice id="MCQ-FAR-00584">
 
@@ -619,6 +741,16 @@ Dr. Income tax expense[x] 20,000
 ### Later Changes in Uncertain Tax Positions {/* #later-changes-in-uncertain-tax-positions */}
 
 A tax position is reassessed at every reporting date. A position that did not meet the more-likely-than-not threshold is recognized in the first period in which any of three things happens: it meets the threshold, because of new information such as a court ruling on a similar case; it is effectively settled through examination, negotiation, or litigation; or the statute of limitations for the tax authority to examine and challenge it expires. In the other direction, a benefit recognized earlier is derecognized in the first period in which the position no longer meets the threshold, and a recognized benefit is remeasured when new information changes the possible outcomes or their probabilities.
+
+```drawing
+# Three ways that the wait can end
+text: Three things that let a company recognize a benefit it had not counted. New information, such as a court ruling on a similar case, lifts the position over the threshold. The matter is settled with the tax authority or in court. Or the statute of limitations expires.
+slide: far/12.5/ends
+cards h=250
+- ![gavel] New information ;; The position now // meets the threshold
+- ![handshake] A settlement ;; With the tax authority, // or in court
+- ![case-closed] Time runs out ;; The statute of // limitations expires
+```
 
 Each of these changes is recorded in the period it occurs, through income tax expense, along with any related interest and penalties. Earlier statements are not restated, because they measured the position on the information available at their balance sheet date. That holds even when the new information arrives before those statements are issued.
 
