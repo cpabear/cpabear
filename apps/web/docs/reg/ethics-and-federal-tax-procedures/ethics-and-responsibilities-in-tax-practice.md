@@ -404,7 +404,7 @@ slide: reg/1.1/size/2
 fork
 - Less than $10,000? | Yes > Not substantial
 - Less than $400,000, and also // less than 20% of gross income? | Yes > Not substantial
-- (end) Look at how much of the tax depends on it
+- (end) See how much tax depends on it
 ```
 
 <MultipleChoice id="MCQ-REG-00013">
@@ -508,12 +508,12 @@ slide: reg/1.3/flat/2
 chart h=640 x=0..10000 y=0..8000:2000 $ xt="0 Small fee, 10000 Large fee" right=30
 - line dark 0,5000 6667,5000 10000,7500 at=1100,6700 to=2100 ;; §6694(b): willful or reckless
 - line green 0,1000 2000,1000 10000,5000 at=5700,1200 to=7300 ;; §6694(a): unreasonable position
-- dot dark 10000,7500 at=6300,7500 ;; Sarah: $10,000 fee, // $7,500 penalty
+- dot dark 10000,7500 at=5700,7200 ;; Sarah: $10,000 fee, // $7,500 penalty
 - dot green 3000,1500 at=2100,3300 ;; Marcus: $3,000 fee, // $1,500 penalty
 [phone]
 chart h=600 x=0..10000 y=0..8000:2000 $ xt="0 Small fee, 10000 Large fee" right=30
 - line dark 0,5000 6667,5000 10000,7500 at=800,5500 ;; §6694(b)
-- line green 0,1000 2000,1000 10000,5000 at=5600,1700 ;; §6694(a)
+- line green 0,1000 2000,1000 10000,5000 at=5600,1450 ;; §6694(a)
 - dot dark 10000,7500 at=4900,7300 ;; Sarah, $7,500
 - dot green 3000,1500 at=500,3300 ;; Marcus, $1,500
 ```

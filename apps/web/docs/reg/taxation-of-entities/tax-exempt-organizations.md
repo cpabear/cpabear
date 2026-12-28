@@ -292,10 +292,10 @@ A question to ask about any of these groups is whom it serves. A charity serves 
 text: Four pictures. A civic league, under section 501(c)(4), serves its community. A labor union, under section 501(c)(5), serves its workers. A chamber of commerce, under section 501(c)(6), serves local business. A rowing club, under section 501(c)(7), serves its own members.
 slide: reg/14.1/club
 cards h=250
-- ![civic-league] Civic league: (c)(4) ;; Its community
-- ![strike] Labor union: (c)(5) ;; Its workers
-- ![shops] Chamber of commerce: (c)(6) ;; Local business
-- ![rowing-club] Rowing club: (c)(7) ;; Its own members
+- ![civic-league] Civic league ;; (c)(4): its community
+- ![strike] Labor union ;; (c)(5): its workers
+- ![shops] Chamber of commerce ;; (c)(6): local business
+- ![rowing-club] Rowing club ;; (c)(7): its own members
 ```
 
 :::warning[Donor Deductibility]

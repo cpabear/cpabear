@@ -470,7 +470,7 @@ chart h=520 x=2..7 y=0..3:1 $ xt="2 $2, 4 $4, 6.5 $6.5 million" right=60
 - line green 4,2.5 6.5,0
 - line gray 6.5,0 7,0
 - dot dark 4.05,2.45 at=4.4,2.55 ;; $2.45 million
-small Grizzly Partners' dollar limit for 2025, in millions, by the cost of the property placed in service
+small Grizzly Partners' 2025 limit, in millions, by the cost of property placed in service
 ```
 
 A taxpayer may revoke a Section 179 election for any property on an amended return, but a revocation cannot later be undone.

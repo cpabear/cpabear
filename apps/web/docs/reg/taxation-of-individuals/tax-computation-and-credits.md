@@ -313,10 +313,10 @@ The words "or part" decide many answers. If Jordan and Alex's MAGI were \$403,20
 text: Four equal blocks for the $3,200 over the line: three of $1,000 each, and one for the last $200. Each takes $50 off the credit, or $200 in all.
 slide: reg/10.2/shrink/2
 svg h=180
-<g><column x="0" y="0" width="438" height="66" class="gray" /><text x="0" y="118">$1,000</text><text class="ax" x="0" y="166">$50 less credit</text></g>
-<g><column x="454" y="0" width="438" height="66" class="gray" /><text x="454" y="118">$1,000</text><text class="ax" x="454" y="166">$50</text></g>
-<g><column x="908" y="0" width="438" height="66" class="gray" /><text x="908" y="118">$1,000</text><text class="ax" x="908" y="166">$50</text></g>
-<g><column x="1362" y="0" width="438" height="66" class="green" /><text x="1362" y="118">$200</text><text class="ax" x="1362" y="166">$50</text></g>
+<g><column x="0" y="0" width="408" height="66" class="gray" /><text x="0" y="118">$1,000</text><text class="ax" x="0" y="166">$50 less credit</text></g>
+<g><column x="424" y="0" width="408" height="66" class="gray" /><text x="424" y="118">$1,000</text><text class="ax" x="424" y="166">$50</text></g>
+<g><column x="848" y="0" width="408" height="66" class="gray" /><text x="848" y="118">$1,000</text><text class="ax" x="848" y="166">$50</text></g>
+<g><column x="1272" y="0" width="408" height="66" class="green" /><text x="1272" y="118">$200</text><text class="ax" x="1272" y="166">$50</text></g>
 [phone]
 svg h=180
 <g><column x="0" y="0" width="197" height="66" class="gray" /><text x="0" y="118">$1,000</text><text class="ax" x="0" y="166">$50 less</text></g>
@@ -372,8 +372,8 @@ Starting in 2026, OBBBA raised the credit rate. The rate is **50%** for AGI of \
 text: A chart of the credit rate by AGI. It is 50% up to $15,000 and falls to 35% just past $43,000. On a joint return it stays there until $150,000 and reaches 20% just past $206,000. On any other return it stays until $75,000 and reaches 20% just past $103,000.
 slide: reg/10.2/care/3
 chart h=400 left=110 x=0..260 y=20..50:15 % xt="15 $15, 43 $43, 75 $75, 103 $103, 150 $150, 206 $206"
-- line gray 0,50 15,50 43,35 75,35 103,20 260,20 at=140,27 to=90 ;; Other returns
-- line green 0,50 15,50 43,35 150,35 206,20 260,20 at=215,35 to=170 ;; Joint return
+- line gray 0,50 15,50 43,35 75,35 103,20 260,20 at=125,27 to=90 ;; Other returns
+- line green 0,50 15,50 43,35 150,35 206,20 260,20 at=215,40 to=170 ;; Joint return
 small AGI, in thousands
 [phone]
 chart h=400 left=100 x=0..260 y=20..50:15 % xt="15 $15, 75 $75, 150 $150, 206 $206"
@@ -501,7 +501,7 @@ Inside the phase-out range, the credit shrinks in proportion. A couple filing jo
 # A quarter of the way in, three quarters of the credit is left
 text: A chart of how much of the credit is left on a joint return. All of it is left up to MAGI of $160,000, 75% at $165,000, half at $170,000, and nothing from $180,000 on.
 slide: reg/10.2/college/6
-chart h=380 left=130 x=150..190 y=0..100:50 % xt="150 $150, 160 $160, 170 $170, 180 $180, 190 $190"
+chart h=380 left=130 x=150..190 y=0..100:50 % xt="150 $150, 160 $160, 170 $170, 180 $180, 190 $190" | phone: chart h=380 left=130 x=150..190 y=0..100:50 % xt="160 $160, 170 $170, 180 $180, 190 $190"
 - line gray 150,100 160,100 180,0 190,0
 - at=166.3,83 dot green 165,75 ;; 75% is left at $165,000
 small Joint MAGI, in thousands

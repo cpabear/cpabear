@@ -163,8 +163,8 @@ svg h=640
 <g><text class="ax" x="1222" y="632" text-anchor="end">Self-employment tax</text></g>
 [phone]
 table Of $100 earned | Employee | Contractor
-- The worker pays | $7.65 | $14.13
-- The business adds | 7.65 | 0.00
+- Worker pays | $7.65 | $14.13
+- Business adds | 7.65 | 0.00
 - (total) In all | $15.30 | $14.13
 ```
 
@@ -346,7 +346,7 @@ slide: reg/5.1/statute/2
 cards h=230
 - ![insurance] Life insurance // agent ;; Full time
 - ![salesperson] Traveling // salesperson ;; Full time, with orders // from businesses
-- ![driver] Commission // driver ;; Food, laundry, or // drinks other than milk
+- ![driver] Commission // driver ;; Food, laundry, or // drinks but not milk
 - ![home] Home // worker ;; With the business's // materials
 ```
 
@@ -408,7 +408,7 @@ slide: reg/5.2/none
 fork
 - Is it an applicable large employer? | No > It owes nothing
 - Did a full-time employee get a premium tax credit? | No > It owes nothing
-- Did it offer coverage to at least 95% of its full-time employees? | No > It pays for all of them, minus 30
+- Did it offer coverage to at least 95% of its full-time employees? | No > It pays for all, minus 30
 - (end) It pays for those with the credit
 ```
 

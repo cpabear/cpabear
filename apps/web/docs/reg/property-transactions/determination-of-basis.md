@@ -239,15 +239,15 @@ If the FMV at the date of the gift is **less than** the donor's adjusted basis, 
 text: A line of prices in three zones. Below $7,000, the value at the gift, Sarah has a loss: at $5,000, a loss of $2,000. Between $7,000 and $10,000, she has no gain or loss, as at $8,500. Above $10,000, her uncle's basis, she has a gain: at $12,000, a gain of $2,000.
 slide: reg/6.2/sales
 svg h=520
-<g><text x="290" y="36" text-anchor="middle" font-weight="500">$5,000</text></g><pointer from="290 62" to="290 128" class="dark" bend="0" />
-<g><text x="900" y="36" text-anchor="middle" font-weight="500">$8,500</text></g><pointer from="900 62" to="900 128" class="gray" bend="0" />
-<g><text x="1510" y="36" text-anchor="middle" font-weight="500">$12,000</text></g><pointer from="1510 62" to="1510 128" class="green" bend="0" />
-<bar x="0" y="150" width="580" class="dark" /><bar x="634" y="150" width="532" class="hatch" /><bar x="1220" y="150" width="580" class="green" />
-<g><text x="607" y="282" text-anchor="middle" font-weight="500">$7,000</text><text class="ax" x="607" y="334" text-anchor="middle">Value at the gift</text></g>
-<g><text x="1193" y="282" text-anchor="middle" font-weight="500">$10,000</text><text class="ax" x="1193" y="334" text-anchor="middle">Her uncle's basis</text></g>
+<g><text x="270" y="36" text-anchor="middle" font-weight="500">$5,000</text></g><pointer from="270 62" to="270 128" class="dark" bend="0" />
+<g><text x="840" y="36" text-anchor="middle" font-weight="500">$8,500</text></g><pointer from="840 62" to="840 128" class="gray" bend="0" />
+<g><text x="1410" y="36" text-anchor="middle" font-weight="500">$12,000</text></g><pointer from="1410 62" to="1410 128" class="green" bend="0" />
+<bar x="0" y="150" width="540" class="dark" /><bar x="594" y="150" width="492" class="hatch" /><bar x="1140" y="150" width="540" class="green" />
+<g><text x="567" y="282" text-anchor="middle" font-weight="500">$7,000</text><text class="ax" x="567" y="334" text-anchor="middle">Value at the gift</text></g>
+<g><text x="1113" y="282" text-anchor="middle" font-weight="500">$10,000</text><text class="ax" x="1113" y="334" text-anchor="middle">Her uncle's basis</text></g>
 <g><text x="0" y="450" font-weight="500">A $2,000 loss</text><text class="ax" x="0" y="502">$5,000 - $7,000</text></g>
-<g><text x="634" y="450" font-weight="500">No gain, no loss</text></g>
-<g><text x="1220" y="450" font-weight="500">A $2,000 gain</text><text class="ax" x="1220" y="502">$12,000 - $10,000</text></g>
+<g><text x="594" y="450" font-weight="500">No gain, no loss</text></g>
+<g><text x="1140" y="450" font-weight="500">A $2,000 gain</text><text class="ax" x="1140" y="502">$12,000 - $10,000</text></g>
 [phone]
 svg w=820 h=460
 <g><text x="120" y="36" text-anchor="middle" font-weight="500">$5,000</text></g><pointer from="120 62" to="120 128" class="dark" bend="0" />
@@ -549,7 +549,7 @@ text: A bar of $70,000, the difference between Marcus's gain basis of $270,000 a
 slide: reg/6.4/sell/4
 stack max=70000 $270,000 - $200,000 = $70,000
 - green 20000 $20,000 ;; Lost as a rental: deducted
-- (hatch) 50000 $50,000 ;; Lost while it was his home: never deducted
+- (hatch) 50000 $50,000 ;; Lost as his home: never deducted
 ```
 
 <MultipleChoice id="MCQ-REG-00279">
@@ -671,14 +671,14 @@ chart h=520 x=40..60 y=0..6000:2000 $ xt="40 $40, 45 $45, 50 $50, 55 $55, 60 $60
 - line green 40,5000 50,5000
 - line green 50,5000 55,0
 - line gray 55,0 60,0
-- dot green 52,3000 at=53,3500 ;; $3,000, if the costs are $52,000
+- dot green 52,3000 at=53,3300 ;; $3,000 at costs of $52,000
 small What may be deducted right away, by the category's total costs
 [phone]
 chart h=520 x=45..60 y=0..6000:2000 $ xt="45 $45, 50 $50, 55 $55 thousand" right=30
 - line green 45,5000 50,5000
 - line green 50,5000 55,0
 - line gray 55,0 60,0
-- dot green 52,3000 at=52.2,3700 ;; $3,000 at $52,000
+- dot green 52,3000 at=52.2,3500 ;; $3,000 at $52,000
 small What may be deducted right away, by the category's total costs
 ```
 

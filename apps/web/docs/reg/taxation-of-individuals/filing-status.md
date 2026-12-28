@@ -308,8 +308,8 @@ Going from a joint return to separate returns is far more limited. Once spouses 
 text: A timeline from 2027 to 2030. The window for changing from separate returns to a joint one runs from the due date, April 15, 2027, to April 15, 2030. A change from a joint return to separate ones has to be made by April 15, 2027.
 slide: reg/8.8/sep/4
 timeline pad=0 2027..2031
-- 2027.29 w=360 April 15, 2027 ;; Last day for joint to separate
-- 2030.29 w=360 April 15, 2030 ;; Last day for separate to joint
+- 2027.29 w=430 April 15, 2027 ;; Last day for joint to separate
+- 2030.29 w=430 April 15, 2030 ;; Last day for separate to joint
 - span green 2027.29..2030.29 From separate to joint: 3 years
 - year gray 2027..2028 2027
 - year gray 2028..2029 2028
@@ -484,8 +484,8 @@ slide: reg/8.9/nobody
 stack max=100 The aunt's support
 - green 40 40% ;; Niece
 - green 35 35% ;; Nephew
-- gray 8 8% ;; Brother
 - (hatch) 17 17% ;; Herself
+- gray 8 8% ;; Brother
 text Green may claim her: __more than 10%__
 ```
 

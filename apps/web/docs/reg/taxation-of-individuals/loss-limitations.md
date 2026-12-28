@@ -237,7 +237,7 @@ An individual who owns at least 10% of a rental real estate activity and **activ
 # The allowance shrinks as income goes up
 text: A line chart of the rental allowance against modified AGI. It is $25,000 up to $100,000 of modified AGI, falls by 50 cents for each extra dollar, and is zero from $150,000. At Sam's $120,000, it is $15,000.
 slide: reg/9.9/shrink/3
-chart h=540 x=80..170 y=0..30000:10000 $ xt="80 $80, 100 $100, 120 $120, 150 $150"
+chart h=540 x=80..170 y=0..30000:10000 $ xt="80 $80, 100 $100, 120 $120, 150 $150" | phone: chart h=540 x=80..170 y=0..30000:10000 $ xt="100 $100, 120 $120, 150 $150"
 - line green 80,25000 100,25000 at=83,27800 ;; $25,000
 - line green 100,25000 150,0
 - line green 150,0 170,0

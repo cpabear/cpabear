@@ -239,6 +239,13 @@ bridge h=440 $
 - Health plan | -6000
 - SEP | -15000
 - (total) green QBI | 71935
+[phone]
+svg h=724
+<g><text x="0" y="36" font-weight="500">Net profit</text><text x="820" y="36" text-anchor="end" font-weight="500">$100,000</text><bar x="0" y="56" width="820" height="56" class="gray" /></g>
+<g><text x="0" y="182">Half of SE tax</text><text x="820" y="182" text-anchor="end">-$7,065</text><bar x="762" y="202" width="58" height="56" class="gray" /></g>
+<g><text x="0" y="328">Health plan</text><text x="820" y="328" text-anchor="end">-$6,000</text><bar x="713" y="348" width="49" height="56" class="gray" /></g>
+<g><text x="0" y="474">SEP</text><text x="820" y="474" text-anchor="end">-$15,000</text><bar x="590" y="494" width="123" height="56" class="gray" /></g>
+<g><text x="0" y="620" font-weight="500">QBI</text><text x="820" y="620" text-anchor="end" font-weight="500">$71,935</text><bar x="0" y="640" width="590" height="56" class="green" /></g>
 ```
 
 <MultipleChoice id="MCQ-REG-00506">

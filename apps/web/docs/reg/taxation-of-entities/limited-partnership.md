@@ -131,7 +131,7 @@ slide: reg/12.5/later
 columns h=340 $
 - (legend) gray Pat's suspended loss at the end of the year
 - Year of the loss | 20000
-- A year with $6,000 of // passive income | 14000
+- After $6,000 of // passive income | 14000
 - Year of the sale | 0
 ```
 

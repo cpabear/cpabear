@@ -195,7 +195,7 @@ slide: reg/4.2/one
 cards h=280
 - ![piano-store] Inventory ;; The store sells it
 - ![piano-home] Consumer goods ;; A family plays it at home
-- ![piano-hotel] Equipment ;; A hotel uses it in its business
+- ![piano-hotel] Equipment ;; A hotel uses it in business
 ```
 
 <MultipleChoice id="MCQ-REG-00148">

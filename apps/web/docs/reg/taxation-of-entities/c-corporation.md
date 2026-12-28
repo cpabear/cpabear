@@ -240,7 +240,7 @@ cards h=200
 - ![shop] Inventory ;; Its basis, or its value if that is lower
 - ![share-price] Stock held for // over a year ;; __Its full value__
 - ![painting-sale] A painting put to // an unrelated use ;; Its basis
-- ![foundation-grant] Property for a private // nonoperating foundation ;; Its basis, unless it is publicly traded stock
+- ![foundation-grant] A gift to a private // nonoperating // foundation ;; Its basis, unless it is publicly traded stock
 ```
 
 C corporations get one more rule. Inventory given to a public charity that uses it solely for the care of the ill, the needy, or infants, with a written statement from the charity confirming that use, qualifies for an **enhanced** amount: basis plus half of the appreciation, but never more than twice the basis. Only C corporations may use this rule for general inventory.

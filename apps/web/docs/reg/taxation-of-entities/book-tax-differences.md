@@ -228,7 +228,7 @@ When tax depreciation runs **ahead** of book depreciation, taxable income is low
 # Panda's gap closes at the end of 2035
 text: Two lines over ten years. The return deducts all $100,000 in 2026. The books deduct $10,000 a year. The gap is $90,000 at the end of 2026, gets smaller each year, and closes at the end of 2035.
 slide: reg/11.1/closes/2
-chart h=560 x=0..10 y=0..150000:50000 $ xt="0 Start, 1 2026, 4 2029, 7 2032, 10 2035" right=60
+chart h=560 x=0..10 y=0..150000:50000 $ xt="1 2026, 4 2029, 7 2032, 10 2035" right=60
 - line dark 0,0 1,100000 10,100000 at=3.2,133000 to=5.2 ;; Deducted on the return so far
 - line green 0,0 10,100000 at=6.4,26000 to=5 ;; Deducted on the books so far
 - span 1,14000 1,96000 dx=0 anchor=start ;; $90,000

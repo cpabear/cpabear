@@ -626,7 +626,7 @@ text: Three questions about the directors, in order. Were they free of any confl
 slide: reg/5.6/rule/2
 stairs
 - Were they free // of conflicts? | No > Not protected
-- Did they inform // themselves first? | No > Not protected
+- Had they informed // themselves? | No > Not protected
 - Did they honestly // believe in it? | No > Not protected
 - (end) Protected, // even after a loss
 ```

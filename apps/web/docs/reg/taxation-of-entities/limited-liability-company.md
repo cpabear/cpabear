@@ -158,9 +158,9 @@ tree
 [phone]
 table The LLC files | It is taxed as
 - Nothing, with one member | Disregarded
-- Nothing, with two or more | A partnership
-- Form 8832 | A C corporation
-- Form 2553 | An S corporation
+- Nothing, with two or more | Partnership
+- Form 8832 | C corporation
+- Form 2553 | S corporation
 ```
 
 After an LLC changes its classification by election, it generally cannot change again for 60 months. An election that takes effect on the date the LLC is formed is not a change, so it does not start the 60 months.
