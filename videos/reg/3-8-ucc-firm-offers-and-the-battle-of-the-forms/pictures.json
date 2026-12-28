@@ -1,0 +1,9 @@
+{
+  "computer-box": {"shape": "square", "shows": "An open plain brown cardboard box with a boxy light gray desktop computer from the 1990s and its monitor half out of it, and one white sheet of paper with a few plain gray lines lying on top of the packing foam, on a tile. No brand marks and no words."},
+  "puzzles": {"shape": "square", "shows": "A neat stack of five flat green jigsaw puzzle boxes on a tile, with a small half-finished wooden jigsaw puzzle of a green tree in front of them and a few loose pieces beside it. No words."},
+  "puzzle-maker": {"shape": "square", "heads": [[0.45, 0.03]], "bears": ["brown"], "shows": "A brown bear in a green apron and safety glasses sits at a small wooden workbench and guides a flat wooden picture through a scroll saw, to cut it into jigsaw pieces, with a pile of finished pieces beside the saw."},
+  "software-box": {"shape": "square", "shows": "Three plain white software boxes from the 1980s stand side by side on a tile, each sealed in clear plastic with a small white label of plain gray lines on its front, and two black floppy disks lie in front of them. No words and no logos."},
+  "gil": {"shape": "square", "heads": [[0.5, 0.04]], "bears": ["polar"], "shows": "A polar bear in a green knitted vest and small round glasses sits at a low round table and fits the last piece into a big jigsaw puzzle of a mountain."},
+  "shops-puzzle": {"shape": "square", "shows": "A big jigsaw puzzle that lies flat on a tile and shows a row of three small gift shops with green awnings, half of it put together and the other half still loose pieces around it. No words and no signs."},
+  "old-puzzle": {"shape": "square", "heads": [[0.68, 0.06]], "bears": ["brown"], "shows": "A brown bear in a gray suit stands behind a tall wooden stand with a small wooden hammer raised in one paw. In front of it, on an easel, is a very old wooden jigsaw puzzle of a sailing ship, faded, in a thin brown frame."}
+}

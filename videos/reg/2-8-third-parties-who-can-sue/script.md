@@ -1,158 +1,293 @@
 ---
 number: 2.8
-title: Who else can sue // the accountant
-subtitle: One mistake, three losers, and a circle that depends on the state
+title: Who else can sue the accountant
+subtitle: One careless mistake, and three people who trusted it
 bear: star
+voice: Rob
+spoken: shine
 links: Legal Duties and Responsibilities: the chapter, its practice questions, and a simulation
 ---
 
-## Three losers, and one mistake (hook)
+## When somebody else reads the work (hook)
 
 ```screen
-# None of them ever hired Ivy
-text @i Ivy missed a large debt, so ==@i2 Panda looked healthy==
-table Who lost money | What they did | Loss
-- @b Polar Bank | Made a loan | $80,000
-- @g Grizzly Inc. | Bought shares | 40,000
-- @k Koala Inc. | Sold on credit | 15,000
-```
-
-Ivy is a CPA, and she prepared the financial statements for Panda Industries. [i] She was careless, and she missed a large debt. [i2] So Panda looked healthy, and it wasn't. Three companies saw those statements and trusted them. [b] Polar Bank made a loan, and lost $80,000. [g] Grizzly bought shares, and lost $40,000. [k] And Koala, a supplier, sold goods to Panda on credit, and lost $15,000. None of them hired Ivy, and none of them paid her. So which ones can sue her? It depends on what she knew, and on which state they're in. [title] In this video, you'll see who else can sue an accountant, and how far the circle goes.
-
-## What did she know? (knew)
-
-```screen
-# When Ivy did the work, what had Panda told her?
-table | What Panda said | How she knew them
-- @b Polar Bank | "It's for a loan from Polar Bank" | @b2 By name
-- @g Grizzly | "We'll show it to a few investors" | @g2 As one of a group
-- @k Koala | Nothing | @k2 Not at all
-```
-
-In the last video, the client sued. That's simple, because the client has a contract. The law calls that privity, and these three don't have it. And a financial statement travels. Panda can hand out copies to anybody, and Ivy may never hear about it. So a court has to draw a line somewhere, and it asks one question. When Ivy did the work, what did she know? [b] Panda had told her that the statements were for a loan from Polar Bank. [b2] So she knew the bank by name. [g] Panda had also said that it would show them to a few investors, but not which ones. [g2] So she knew that there'd be a small group, and Grizzly turned out to be in it. [k] About Koala, she knew [k2] nothing at all.
-
-## The case with 32 copies (ultramares)
-
-```screen
-# New York drew the first circle very small
-[left 46]
-image thirty-two-copies 4:3 ;; An office in the 1920s; an accountant, a bear in a vest, stamps the last of a tall stack of identical balance sheets
+# People who __@ti1 never hired you__ can sue you, too
+cards h=250
+- @a1 ![banker] __@a1b A lender__ ;; It read your work, // and made a loan
+- @a2 ![shareholders] __@a2b An investor__ ;; It read your work, // and bought shares
+- @a3 ![bamboo-truck] __@a3b A supplier__ ;; It read your work, // and sent goods
+--- @osb
+# __@ti2 Osborne Computer__, 1982
+[left 38]
+image old-computer 1:1 w=480
 [right]
-table tight Ultramares, 1931 |
-- @c Copies the accountants signed | 32
-- @l The lender they knew by name | None
-- @m The mistake | Careless
-- (total) @r Can the lender sue for it? | No
+big @o1 The first portable computer // __@o2 for the mass market__
+list plain
+- @o3 It sold __@o4* $10 million a month__
+- @o5 Investors trusted its audit report, // and __@o6 put money in__
+small Bily v. Arthur Young & Co., California Supreme Court, 1992
+--- @bro
+# The report showed __@ti3 a small profit__
+timeline 0..12
+- @b1 2.4 w=440 February 1983 ;; The audit report: __@b1b all fine__
+- @b2 span gray 2.4..9.6 __@b2b Seven months__
+- @b3 9.6 w=440 September 1983 ;; __@b3b=yellow Bankrupt__
+text @b4 The jury: the auditor was careless, // and owes the investors __@b5* $4.3 million__
+small Rounded. Bily v. Arthur Young & Co., California Supreme Court, 1992
+--- @cal
+# Then the court __@ti4=yellow took it all back__
+[left 38]
+image judge 1:1 w=480
+[right]
+big @c1 An auditor owes // "__@c2=line no general duty of care__" // to people who are not the client
+text @c3 That is __@c4 California's rule__, // and __@c5* not every state agrees__
+small Bily v. Arthur Young & Co., California Supreme Court, 1992
 ```
 
-The most famous case about this is from New York, in 1931. It's called Ultramares. The accountants checked a company's books, [c] and they signed 32 copies of the balance sheet. They knew that the company would show them to lenders. [l] But they didn't know which ones. [m] They were careless, and they missed that the company was broke. A lender trusted the balance sheet, and lost its money. [r] The court said that the lender couldn't sue for negligence. The accountants had to know who would rely on them, and what for. But the court left one door open, and that was fraud. We'll come back to that door.
+When a CPA is careless, it isn't only the client who can sue. People who [ti1] never hired you can sue you, too. They're called third parties. It might be [a1] [a1b] a lender, [a2] [a2b] an investor, [a3] or [a3b] a supplier. They read your work, and they trusted it. [osb] Take [ti2] Osborne Computer. [o1] It made the first portable computer [o2] for the mass market, [o3] and by the fall of 1982, it was selling [o4] $10 million a month. [o5] Investors said that they'd trusted its audit report, and [o6] put money in. [bro] [b1] The report came out in February 1983. It showed [ti3] a small profit, and [b1b] everything looked fine. [b2] [b2b] Seven months later, [b3] the company was [b3b] bankrupt. [b4] A jury said that the auditor had been careless, and that it owed the investors [b5] about $4.3 million. [cal] Then, in 1992, California's highest court [ti4] took it all back. [c1] It said that an auditor owes, quote, [c2] no general duty of care to people who aren't the client. [c3] But that's [c4] California's rule, and [c5] not every state agrees. [title] In this video, we'll see [knew rings] what the accountant has to know about you, and the three rules that states use: [small middle] a narrow one, one in the middle, [wide] and a wide one. We'll also see [purpose] why the date matters, [fraud] what a lie changes, and [order] how to work a question.
+
+## Three people trusted it (knew)
+
+```screen
+# Stella misses __@ti1=yellow a large debt__
+cards h=310
+- @p1 ![bamboo-chairs] __@p1b Panda Industries__ ;; Makes bamboo furniture
+- @p2 ![stella] __@p2b Stella, its CPA__ ;; Careless, and __@p3 not lying__
+--- @three
+# So the numbers look __@ti2=yellow too good__
+table tight Who trusted them | What it did | What it lost
+- @k1 __@k1b Kodiak Bank__ | Made a loan | @k1c __@k1d $80,000__
+- @k2 __@k2b Grizzly Inc.__ | Bought shares | @k2c __@k2d $40,000__
+- @k3 __@k3b Koala Inc.__ | Sold bamboo on credit | @k3c __@k3d $15,000__
+--- @con
+# None of them has __@k4b=yellow a contract__ with Stella
+[left 38]
+image contract 1:1 w=480
+[right]
+list ticks
+- (v@y7) @y7 Her client __@y7b has one__
+- (x@y8) @y8 The bank, the investor, // and the supplier __@y8b=yellow do not__
+big @y9 The exam's word for that link // is __@y9b* privity__
+--- @told
+# What did Stella __@ti3* know about each one__?
+cards h=250
+- @t1 ![banker] Kodiak Bank ;; __@t1b* Its name__, // and the loan
+- @t2 ![shareholders] Grizzly Inc. ;; "__@t2b* A few investors__" // will buy shares
+- @t3 ![bamboo-truck] Koala Inc. ;; __@t3b=yellow Nothing__
+```
+
+[p1] This is [p1b] Panda Industries. It makes bamboo furniture. [p2] And [p2b] Stella is its CPA. She prepares its financial statements, and she misses [ti1] a large debt. She's careless, but [p3] she isn't lying. [three] So the numbers look [ti2] too good, and three companies trust them. [k1] [k1b] Kodiak Bank makes a loan, [k1c] and it loses [k1d] $80,000. [k2] [k2b] Grizzly buys shares, [k2c] and it loses [k2d] $40,000. [k3] And [k3b] Koala sells the company bamboo on credit, [k3c] and it loses [k3d] $15,000. [con] But none of them has [k4b] a contract with Stella. [y7] Her client [y7b] has one. [y8] These three [y8b] don't, so they can't say that she broke a promise to them. [y9] The exam's word for that link is [y9b] privity. So without it, can they sue her for being careless? [told] That depends on what Stella [ti3] knew about each one when she handed over her work. [t1] For Kodiak Bank, she knew [t1b] its name, and she knew about the loan. [t2] The client had told her that [t2b] a few investors would buy shares, but it didn't say who. [t3] And about Koala, she knew [t3b] nothing at all.
 
 ## Three circles (rings)
 
 ```screen
-# Each approach draws a wider circle around Ivy
-svg h=680
-<circle cx="60" cy="300" r="16" fill="var(--text)" /><text x="60" y="366" text-anchor="middle">Ivy</text>
-<g data-at="u" data-fx="fade"><path d="M546 12A520 520 0 0 1 546 608" fill="none" stroke="var(--quiet)" stroke-width="6" /><text x="520" y="664" text-anchor="middle" font-weight="500">Ultramares</text></g>
-<g data-at="r" data-fx="fade"><path d="M1032 12A960 960 0 0 1 1032 608" fill="none" stroke="var(--green)" stroke-width="8" /><text x="1020" y="664" text-anchor="middle" font-weight="500">Restatement</text></g>
-<g data-at="f" data-fx="fade"><path d="M1487 12A1400 1400 0 0 1 1487 608" fill="none" stroke="var(--quiet)" stroke-width="6" /><text x="1480" y="664" text-anchor="middle" font-weight="500">Foreseeable</text></g>
-<g data-at="b"><text x="380" y="296" text-anchor="middle">Polar Bank</text><text x="380" y="344" text-anchor="middle" class="ax">Known by name</text></g>
-<g data-at="g"><text x="860" y="296" text-anchor="middle">Grizzly</text><text x="860" y="344" text-anchor="middle" class="ax">In a known group</text></g>
-<g data-at="k"><text x="1300" y="296" text-anchor="middle">Koala</text><text x="1300" y="344" text-anchor="middle" class="ax">Never heard of it</text></g>
+# Your state __@ti1 draws a circle__
+[left 38]
+image ripples 1:1 w=500
+[right]
+big @i1 __@i1b* Inside__: you can sue // for a careless mistake
+big @i2 __@i2b=yellow Outside__: you cannot
+--- @c0
+# How big is __@ti2 the circle__?
+svg h=600
+<g data-at="r3" data-fx="fade"><circle cx="300" cy="298" r="290" fill="none" stroke="var(--quiet)" stroke-width="4" /><path d="M500 88H680" fill="none" stroke="var(--line)" stroke-width="3" /></g>
+<g data-at="r2" data-fx="fade"><circle cx="300" cy="386" r="202" fill="#ffffff" stroke="var(--text)" stroke-width="4" /><path d="M484 303H680" fill="none" stroke="var(--line)" stroke-width="3" /></g>
+<g data-at="r1" data-fx="fade"><circle cx="300" cy="476" r="112" fill="var(--tint)" stroke="var(--green)" stroke-width="5" /><path d="M412 476H680" fill="none" stroke="var(--line)" stroke-width="3" /></g>
+<g data-at="r1"><text x="300" y="490" text-anchor="middle">Known</text><text x="710" y="470" font-weight="500" hl="r1b">Ultramares</text><text class="ax" x="710" y="520">She knew about you, and what it was for</text></g>
+<g data-at="r2"><text x="300" y="290" text-anchor="middle">Foreseen</text><text x="710" y="298" font-weight="500" hl="r2b">The Restatement</text><text class="ax" x="710" y="348">Or she knew about your small group</text></g>
+<g data-at="r3"><text x="300" y="110" text-anchor="middle">Foreseeable</text><text x="710" y="82" font-weight="500" hl="r3b">Foreseeable users</text><text class="ax" x="710" y="132">Or she could have expected you</text></g>
 ```
 
-Today, there are three approaches, and you can draw them as circles around Ivy. The states don't all use the same one. [u] The smallest is Ultramares. She has to know the person who will rely on her work, and what they'll use it for. [b] So Polar Bank is in, and nobody else. [r] The next one comes from a book called the Restatement, and most states use it. It's enough if she knew that a person, or a limited group, would get the statements and rely on them. She doesn't need a name. [g] So Grizzly is in, too. The bank still is, because every circle includes the one inside it. [f] And the widest circle is for anyone that she could reasonably expect to rely on the work. A supplier fits that. [k] So Koala is in, but only in the few states that use this one.
+Think of a stone in a pond. The careless mistake is the stone, and each state [ti1] draws a circle around it. [i1] If you're [i1b] inside the circle, you can sue the accountant for being careless. [i2] If you're [i2b] outside, you can't, even if you lost money. [c0] So the question is [ti2] how big the circle is, and there are three sizes. [r1] The smallest is called [r1b] Ultramares, after an old case. The accountant knew about you, and knew what the work was for. [r2] The middle one is [r2b] the Restatement. It's enough if she knew about the small group that you're in. [r3] And the biggest one takes in all [r3b] foreseeable users. That's anybody she could've expected.
 
-## The same mistake, three prices (cost)
+## The smallest circle (small)
 
 ```screen
-# The state decides how much this mistake costs her
-columns h=470 $
-- @u Ultramares | 80000
-- @r green Restatement | 120000
-- @f Foreseeable | 135000
-text @m Most states use ==@m2 the one in the middle==
+# It comes from __@ti1 a real case in New York__
+[left 38]
+image old-office 1:1 w=480
+[right]
+list plain
+- @s1 The accountants checked the books // of __@s1b a rubber importer__
+- @s2 They handed over __@s2b 32 copies__
+- @s3 Nobody told them // __@s3b=yellow who would read those__
+small Ultramares Corp. v. Touche, New York's highest court, 1931
+--- @los
+# One reader was __@ti2 a lender__
+[left 38]
+image rubber 1:1 w=480
+[right]
+big @l1 __@l1b=yellow $700,000__ of the sales // were made up
+list plain
+- @l2 The importer __@l2b went bankrupt__
+- @l3 The lender, Ultramares, // __@l3b sued the accountants__
+small Rounded. Ultramares Corp. v. Touche, 1931
+--- @quo
+# The court __@ti3=yellow said no__ to negligence
+table It would be "liability in an ... | What the court meant
+- @u1 "__@u1b=line indeterminate amount__ | @w4 No limit on __@w4+0.2 how much__
+- @u2 for an __@u2b=line indeterminate time__ | @w5 No limit on __@w5+0.2 how long__
+- @u3 to an __@u3b=line indeterminate class__" | @w6 No limit on __@w6+0.2 how many people__
+small Ultramares Corp. v. Touche, New York's highest court, 1931
+--- @now
+# Today, those courts ask __@ti4 two things__
+table Who | Did Stella know who? | And what for? | Can it sue?
+- @n1 Kodiak Bank | @n1a __@n1a+0.2 Yes__ | @n1b A loan | @n1c ((@n1d Yes))
+- @n2 Grizzly Inc. | @n2a __@n2a+0.2=yellow Not its name__ | @n2b To buy shares | @n2c ((@n2d=black No))
+- @n3 Koala Inc. | @n3a __@n3a+0.2=yellow No__ | @n3b No | @n3b ((@n3c=black No))
+text @n4 It is almost like a contract, so it is called __@n5 near privity__
 ```
 
-Let's put money on it. It's the same mistake, and the same three losers. [u] In an Ultramares state, Ivy can owe the bank its $80,000. [r] In a Restatement state, add Grizzly's $40,000, and that's $120,000. [f] In a state with the widest circle, add Koala's $15,000, and it's $135,000. [m] If a question doesn't tell you anything special about the state, [m2] think about the one in the middle, because it's the majority rule. But most questions do name the approach, so look for that word before you look at anything else.
+The smallest circle comes from [ti1] a real case in New York. [s1] In 1924, some accountants checked the books of [s1b] a rubber importer. [s2] They handed over [s2b] 32 copies of their report. They knew that banks and others would see it, [s3] but nobody told them [s3b] who. [los] One reader was [ti2] a lender called Ultramares. [l1] It didn't know that [l1b] about $700,000 of the sales were made up. [l2] The importer [l2b] went bankrupt, [l3] and the lender [l3b] sued the accountants. [quo] In 1931, the court [ti3] said no to negligence. It was afraid of, quote, liability in [u1] an [u1b] indeterminate amount, [u2] for an [u2b] indeterminate time, [u3] to an [u3b] indeterminate class. So one mistake could cost [w4] any amount, [w5] for any number of years, [w6] to any number of people. [now] Today, courts that follow that case ask [ti4] two things. Did the accountant know who would rely on it, and what for? [n1] For Kodiak Bank, [n1a] she did. [n1b] It was for a loan, [n1c] so [n1d] yes. [n2] For Grizzly, [n2a] she didn't have its name, [n2b] [n2c] so [n2d] no. [n3] And for Koala, [n3a] [n3b] it's [n3c] no. [n4] What the bank has is almost as close as a contract, so it's called [n5] near privity.
 
-## When did she find out? (when)
+## The circle in the middle (middle)
 
 ```screen
-# What counts is what she knew when she finished
-timeline 0..10 pad=80
-- @a 1 March 1 ;; Panda names the bank
-- @w span green 2..4.4 Ivy does the work
-- @d 4.4 March 20 ;; She's done
-- @k 8.2 April 10 ;; She hears about Koala
-text @n Hearing about it later ==@n2 does not put Koala in the circle==
+# Most states use __@ti1* the Restatement__
+[left 38]
+image law-books 1:1 w=480
+[right]
+big @m1 She has to know about you, // or about __@m1b* your small group__
+list plain
+- @m2 She __@m2b does not need your name__
+- @m3 The exam __@m3b asks about this one most__
+--- @inn
+# So Grizzly Inc. is __@ti2 inside, too__
+cards h=250
+- @g1 ![banker] Kodiak Bank ;; __@g1b* Yes__: known by name
+- @g2 ![shareholders] Grizzly Inc. ;; __@g2b* Yes__: one of // "a few investors"
+- @g3 ![bamboo-truck] Koala Inc. ;; __@g3b=yellow* No__: nobody // mentioned it
+--- @aba
+# What if she only hears, __@ti3 "for a bank"__?
+table What the client told Stella | Ultramares | Restatement
+- @h1 "It is __@h1b for Kodiak Bank__" | @h1c Yes | @h1d Yes
+- @h2 "It is __@h2b for a bank__. // We have not picked one yet" | @h2c ((@h2d=black No)) | @h2e ((@h2f Yes))
 ```
 
-Here's a small change that the exam likes. [a] Panda names the bank on March 1. [w] Ivy does the work, [d] and she's done on March 20. [k] Then, in April, Panda mentions that it's also giving a copy to Koala. Now she's heard of Koala. Does that change anything? [n] In a Restatement state, it doesn't. The question is what she knew when she finished the work and handed it over, because until then, she could still decide how careful to be. [n2] So read the dates, and don't count what she heard after the work was done.
+[ti1] Most states use the circle in the middle, the Restatement. The full name is the Restatement of Torts. [m1] The accountant has to know about you, or about [m1b] your small group, before you can sue. [m2] But she [m2b] doesn't need your name. [m3] Learn this one well, because the exam [m3b] asks about it most. [inn] Kodiak Bank [g1] is still inside, [g1b] of course. [g2] And now, Grizzly is [ti2] inside, too. Stella knew that a few investors would use the numbers to buy shares, and [g2b] Grizzly was one of them. [g3] But nobody ever mentioned a supplier, so for Koala, it's still [g3b] no. [aba] Here's a small change that the exam likes. What if the client only says that it's [ti3] for a bank? [h1] If it says [h1b] Kodiak Bank, [h1c] both rules [h1d] say yes. [h2] But say that it [h2b] hasn't picked a bank yet. [h2c] Under Ultramares, that's [h2d] a no, because she doesn't know which one. [h2e] Under the Restatement, it's [h2f] a yes. She knew that some bank would use it for a loan.
 
-## The door that was left open (fraud)
+## The biggest circle (wide)
 
 ```screen
-# Fraud opens the door to everyone who relied
-flow
-- @a Was Ivy only careless? | Yes > @a1 Use the state's circle
-- @b Was she reckless, or did she lie? | Yes > @b1 No circle at all
-text @c Then all three can sue: ==@c2 $135,000, in any state==
+# A few states __@ti1 go further__
+[left 38]
+image bamboo-truck 1:1 w=480
+[right]
+big @w1 Stella __@w1b never heard of // Koala Inc.__
+list plain
+- @w2 But suppliers often __@w2b ask to see // a customer's numbers__
+- @w3 So she __@w3b* could have expected it__
+--- @cst
+# One mistake, and __@ti2 three different bills__
+columns h=350
+- (legend) gray What Stella owes for the same mistake
+- @x1 Ultramares | ((@x1b=black $80,000))
+- @x2 Restatement | ((@x2b=black $120,000))
+- @x3 Foreseeable users | ((@x3b=black $135,000))
+text @x4 The only difference is __@x4b* the state__
 ```
 
-Now for that open door. Everything so far was for a careless mistake. [a] If that's all it was, [a1] you use the state's circle. [b] But say that Ivy knew about the debt and left it out. That's fraud. Or say that there were signs of it on every page, and she ignored them. That's gross negligence, and the law treats it like fraud. You saw that in the last video, and it's called constructive fraud. [b1] Then the circles disappear. [c] Anyone who reasonably relied on the statements, and lost money, can sue. The bank can, Grizzly can, and Koala can. [c2] That's all $135,000, even in an Ultramares state.
+And [ti1] a few states go further. [w1] Stella [w1b] never heard of Koala. [w2] But suppliers often [w2b] ask to see a customer's numbers before they sell on credit. [w3] So she [w3b] could've expected one, and in these states, that's enough. [cst] Now look at what [ti2] the same mistake costs her. [x1] Under Ultramares, she owes the bank its [x1b] $80,000, and that's all. [x2] Under the Restatement, she owes Grizzly its $40,000, too. Together, that's [x2b] $120,000. [x3] And in a state that counts all foreseeable users, Koala gets its $15,000, so she owes [x3b] $135,000. [x4] She made one mistake, and the only difference is [x4b] the state.
 
-## Try three (try)
+## What did she know, and when? (purpose)
 
 ```screen
-# Panda told Ivy only that "a bank" would read it
-table Who sues | Ivy was | In this state | Can the bank sue?
-- @a The bank | Careless | Restatement | @a2! Yes
-- @b The bank | Careless | Ultramares | @b2! No
-- @c The bank | Reckless | Ultramares | @c2! Yes
-countdown
+# Two details __@ti0 can change the answer__
+cards h=300
+- @dt ![calendar] __@dt2* The date__ ;; What did she know by then?
+- @dl ![loan] __@dl2* The deal__ ;; What was her work used for?
+--- @d1
+# Only what she knew __@ti1* by March 20__ counts
+timeline 0..12
+- @d1 1.6 w=400 March 1 ;; "It is __@d1b for a few investors__"
+- @d2 span green 1.6..6 __@d2b This counts__
+- @d3 6 w=400 March 20 ;; Stella __@d3b hands over her work__
+- @d4 span gray 6..10.4 __@d4b=yellow Too late__
+- @d5 10.4 w=400 April 10 ;; "Oh, and __@d5b for a supplier__"
+text @d6 She took on a risk for __@d7* the people she knew about__
+--- @deal
+# It also has to be __@ti2 the same kind of deal__
+table What the bank used it for | Under the Restatement
+- @e1 The __@e1b $80,000 loan__ that she was told about | @e1c ((@e1d Yes))
+- @e2 A loan of __@e2b $90,000__ instead | @e2c ((@e2d Yes))
+- @e3 To __@e3b buy the whole company__ | @e3c ((@e3d=black No))
 ```
 
-Your turn. In a new case, Panda tells Ivy that a bank will read the statements, but it doesn't say which bank. The bank loses money, and it sues. [a] First, Ivy was careless, in a Restatement state. [b] Second, she was careless, in an Ultramares state. [c] And third, she was reckless, in an Ultramares state. When can the bank sue? [stop] Stop the video here, and work it out. [pause 8] [a2] In the first one, it can. She knew that a bank would rely on it, and she doesn't need the name. [b2] In the second, it can't, because she didn't know who it was. [c2] And in the third, it can. Reckless means that the circle is gone.
+Two details [ti0] can change the answer. [dt] One is [dt2] the date, [dl] and the other is [dl2] the deal. [d1] Start with the date. On March 1, the client tells Stella that the statements are [d1b] for a few investors. [d3] On March 20, she [d3b] hands over her work. [d5] And on April 10, the client says that they're [d5b] for a supplier, too. What counts is [ti1] what she knew by March 20, when she handed it over. [d2] So the investors [d2b] count, [d4] and for the supplier, it's [d4b] too late. [d6] When she handed it over, she took on a risk for [d7] the people she knew about, and nobody else. [deal] Then there's [ti2] the deal. The Restatement covers the deal that she knew about, or one much like it. [e1] So [e1b] the $80,000 loan [e1c] is [e1d] a yes. [e2] If the bank lent [e2b] $90,000 instead, [e2c] that's still [e2d] a yes, because it's almost the same loan. [e3] But if the bank used her numbers to [e3b] buy the whole company, [e3c] that's [e3d] a no. That's a very different risk.
 
-## All of it on one screen (recap)
+## When it is more than a mistake (fraud)
+
+```screen
+# Now say that Stella __@ti1=yellow saw the debt__
+[left 38]
+image covered-eyes 1:1 w=480 | @ss Stella
+[right]
+big @f1 She __@f1b hides it__: // __@f1c* fraud__
+big @f2 Or the signs are obvious, // and she __@f2b looks away__: // __@f2c* constructive fraud__
+--- @gat
+# For either one, __@ti2* the circles are gone__
+[left 38]
+image open-gate 1:1 w=480
+[right]
+big @g5 Who can sue? // __@g6* Anybody who reasonably // relied on it__, and lost money
+list plain
+- @g7 The bank, the investor, // __@g7b and the supplier__
+- @g8 Stella owes __@g8b all of them__: __@g9* $135,000__
+--- @pol
+# Polar Inc. __@ti3=yellow never read the statements__
+stairs
+- @q1 Did Stella // __@q1b hide the debt__? | @q1+1 No > No fraud
+- @q2 Did Polar Inc. // __@q2b lose money__? | @q2+1 No > No claim
+- @q3 (no) Did it // __@q3b rely on them__? | @q4 No > __@q5=yellow* No claim__
+- @q6! (end) It can sue
+--- @lsn
+# The lender Ultramares __@ti4 got another chance__
+[left 38]
+image courthouse 1:1 w=480
+[right]
+list plain
+- @l5 For negligence, __@l5b=yellow the answer was no__
+- @l6 For fraud, __@l6b* a new trial__
+big @l7 It can be fraud when the accountants // __@l7b did not really believe__ // their own report
+small Ultramares Corp. v. Touche, New York's highest court, 1931
+```
+
+Everything so far was about a careless mistake. [ss] Now say that Stella [ti1] saw the debt. [f1] If she [f1b] hides it, that's [f1c] fraud. [f2] Or say that the signs are obvious, and she [f2b] looks away. That's gross negligence, and it's treated as [f2c] constructive fraud, even if she never meant to fool anybody. [gat] For either one, [ti2] the circles are gone. [g5] Who can sue? [g6] Anybody who reasonably relied on her work, and lost money because of it. [g7] So that's the bank, the investor, [g7b] and the supplier, [g8] under any of the three rules. Stella owes [g8b] all of them, [g9] $135,000. [pol] One thing doesn't go away, though. Say that Polar bought shares, too, but it [ti3] never read the statements. [q1] Stella [q1b] hid the debt. [q2] And Polar [q2b] lost money. [q3] But did it [q3b] rely on her work? [q4] No, so it has [q5] no claim. [q6] You can't be fooled by something that you never read. [lsn] And do you remember that lender, Ultramares? In 1931, it [ti4] got another chance. [l5] For negligence, the court [l5b] said no. [l6] But it sent the fraud claim back for [l6b] a new trial. [l7] It said that an audit can be so careless that the accountants [l7b] didn't really believe their own report, and that can be fraud.
+
+## How to work a question (order)
+
+```screen
+# Ask __@ti1 these three questions__, in this order
+fork
+- @v1 Was it __@v1b fraud, or gross negligence__? | @v1c Yes > __@v1d* Everybody who relied__
+- @v2 Did she know __@v2b this reader__, and what for? | @v2c Yes > __@v2d* Under all three rules__
+- @v3 Did she know about __@v3b its small group__? | @v3c Yes > __@v3d* Not under Ultramares__
+- @v4 (end) Only with __@v4b foreseeable users__
+--- @wor
+# The words in the question __@ti2 tell you__
+table It says that the CPA ... | The circle
+- @y1 "knew that __@y1b Kodiak Bank__ would use it // for a loan" | @y1c __@y1c+0.3 All three__
+- @y2 "knew that it was __@y2b for a bank__" | @y2c __@y2d The middle one__, // and the biggest
+- @y3 "should have expected that __@y3b somebody__ // would read it" | @y3c Only __@y3c+0.4 the biggest__
+```
+
+On the exam, ask [ti1] three questions, in this order. [v1] First, was it [v1b] fraud, or gross negligence? [v1c] If so, forget the circles. [v1d] Everybody who relied on it can sue. [v2] If it was only careless, did she know about [v2b] this reader, and what the work was for? [v2c] Then the reader can sue [v2d] under all three rules. [v3] If not, did she know about [v3b] its small group? [v3c] Then it can sue under the Restatement, but [v3d] not under Ultramares. [v4] And if she knew nothing, only the states with [v4b] foreseeable users will help. [wor] The words in the question [ti2] tell you which one it is. [y1] If the CPA knew that [y1b] Kodiak Bank would use it for a loan, [y1c] that's inside all three. [y2] If she knew that it was [y2b] for a bank, [y2c] that's [y2d] the middle one, and the biggest. [y3] And if she should've expected that [y3b] somebody would read it, [y3c] that's only the biggest circle.
+
+## The whole thing on one screen (recap)
 
 ```screen
 # Who else can sue the accountant?
 recap
-- @r1 Ultramares | @r1b Known by name, and for a purpose
-- @r2 Restatement, in most states | @r2b Known, even as a group
-- @r3 Foreseeable, in a few | @r3b Anyone she could expect
-- @r4 When she has to know it | @r4b Before the work is done
-- @r5 Fraud, or gross negligence | @r5b Anyone who relied on it
+- @r11 :user: Ultramares | __@z1* A reader she knew__, and what for
+- @r12 :users: The Restatement | __@z2* A small group__ she knew about
+- @r13 :globe: Foreseeable users | __@z3* Anybody she could expect__
+- @r14 :calendar: When | __@z4* Before she hands over the work__
+- @r15 :eye-off: Fraud, or gross negligence | __@z5* Anybody who relied on it__
+- @r16 :book-open: Never read it | __@z6* No claim__
 ```
 
-Here it is on one screen. [r1] Under Ultramares, [r1b] she has to know who it is, and what it's for. [r2] Under the Restatement, in most states, [r2b] a known group is enough. [r3] In a few states, [r3b] it's anyone that she could expect. [r4] What counts is what she knew [r4b] before the work was done. [r5] And with fraud, or gross negligence, [r5b] it's anyone who reasonably relied on it.
-
-## Your turn (question)
-
-Now one from the book. Polar's CPA never knew about the lender, and the state follows Ultramares. But read how careless the CPA was. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Gross negligence takes the circle away
-[left 44]
-table tight
-- @k Known to the CPA? | No
-- @s The state | Ultramares
-- @g Only careless? | No
-- (total) @r Can it sue? | Yes
-[right]
-answers
-- @x1 The lender cannot recover, because... ;; Only for a careless mistake
-- @ok The lender may recover for constructive... ;; No circle for this one
-- @x2 The lender may recover for ordinary... ;; That's the widest circle
-- @x3 The lender may recover only by... ;; Reckless is enough
-```
-
-[k] The CPA didn't know about the lender, [s] and in an Ultramares state, that would end a negligence claim. [g] But this CPA ignored obvious signs, and that's gross negligence. [r] So it's constructive fraud, [ok] and the lender may recover. Now the others. [x1] The first one stops at privity, which only protects a CPA who was just careless. [x2] Ordinary negligence to anyone foreseeable is the widest circle, and that's not the rule in this state. [x3] And the lender doesn't have to prove that the CPA meant to deceive it. That's what makes constructive fraud different.
+Here's the whole thing. [r11] Ultramares is the smallest circle: [z1] a reader that she knew about, and what it was for. [r12] The Restatement adds [z2] a small group that she knew about. Most states use it. [r13] Foreseeable users is [z3] anybody she could expect. [r14] What counts is what she knew [z4] before she handed over the work. [r15] For fraud, or gross negligence, it's [z5] anybody who relied on it. [r16] And if you never read it, you have [z6] no claim.
 
 ## Where to go next (outro)
 
-So find the state, find what the CPA knew, and then check how bad the mistake was. [links] All of it is in the free chapter on cpabear.com, with practice questions, and a simulation where a client, a bank, and a supplier all sue. [next] In the next video, somebody asks a CPA to open the client's file. We'll see who gets to look inside, and who doesn't. [date] See you there.
+So when somebody new sues the accountant, start with what the accountant knew. [links] The full chapter is free on cpabear.com, with practice questions, and a simulation on who can sue an accountant, and for what. [next] In the next video, somebody wants to look in the client's file. It might be an insurance agent, the IRS, or a court. We'll see who gets to look, and who doesn't. [date] See you there.

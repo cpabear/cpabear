@@ -79,6 +79,7 @@ def one(name):
     print(f"\n{'READY' if not fix else 'FIX'}  {name}  {end and round(end / 60, 1)} min, {n} words, drawings: {', '.join(drawn) or 'none'}, {more or f'{images} image(s)'}")
     for l in fix: print("   FIX  ", l[:260])
     for l in look: print("   look ", l[:260])
+    if os.path.exists(f"{V}build/{folder}/narration.wav"): os.remove(f"{V}build/{folder}/narration.wav") # a draft's sound is silence, 100 MB of it, and the sheets are done
     print("   sheets:", *sorted(f"{V}build/{folder}/{f}" for f in os.listdir(f"{V}build/{folder}") if re.match(r"sheet-\d+\.png$", f)))
     return not fix
 sys.exit(0 if all([one(a) for a in sys.argv[1:]]) else 1)

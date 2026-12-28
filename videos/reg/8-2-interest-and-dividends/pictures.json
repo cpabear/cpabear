@@ -1,0 +1,8 @@
+{
+  "priya": {"shape": "square", "heads": [[0.45, 0.05]], "bears": ["brown"], "shows": "A brown bear in plain green nurse's scrubs sits at a small wooden kitchen table and opens a white envelope. Five more closed white envelopes lie in a loose pile on the table, beside a green mug."},
+  "bond-sale": {"shape": "square", "heads": [[0.28, 0.08], [0.75, 0.05]], "bears": ["brown", "polar"], "shows": "At the left, a brown bear in plain green nurse's scrubs holds out a thin bundle of green banknotes. At the right, a polar bear in a gray sweater holds out one large white bond certificate with a green border and plain gray lines."},
+  "soda-crate": {"shape": "square", "shows": "One wooden crate that holds six small curved glass bottles of dark brown soda with plain silver caps, on a tile. No labels, no words, no brand."},
+  "new-bridge": {"shape": "square", "shows": "A new green steel arch bridge over a short piece of blue river between two grassy banks, with two small gray houses on the far bank and one small white car on the bridge."},
+  "teller": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a gray vest stands behind a small wooden counter with a low glass screen and pushes a small stack of silver coins forward across the counter. A closed gray cash box stands beside it. No sign."},
+  "arun": {"shape": "square", "heads": [[0.4, 0.12]], "young": true, "bears": ["brown"], "shows": "A small young brown bear in a green T-shirt kneels on a gray rug and drops a silver coin into a tall glass jar that is half full of coins."}
+}

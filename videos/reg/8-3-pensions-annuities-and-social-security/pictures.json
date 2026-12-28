@@ -1,0 +1,8 @@
+{
+  "vera": {"shape": "square", "heads": [[0.45, 0.05]], "bears": ["polar"], "shows": "An old polar bear with small round glasses and a green cardigan sits on a round stool at a small brown upright piano, seen from the side, with its paws on the keys and one sheet of plain gray lines on the music stand."},
+  "amos": {"shape": "square", "heads": [[0.45, 0.05]], "bears": ["panda"], "shows": "An old giant panda in a gray flat cap and a green vest sits on a wooden park bench and feeds two small gray pigeons from a white paper bag."},
+  "annuity-desk": {"shape": "square", "bears": ["polar", "brown"], "shows": "An old polar bear with small round glasses and a green cardigan sits at a small wooden desk and pushes a tall stack of green banknotes across it. On the other side, a brown bear in a gray suit hands over one white paper with plain gray lines and a round green seal."},
+  "typewriter": {"shape": "square", "shows": "An old black typewriter with a sheet of white paper in it, standing on a small wooden desk, with one opened white envelope lying beside it. No words or letters."},
+  "new-library": {"shape": "square", "shows": "A small new town library under a green roof, with tall windows that show shelves of green and gray books, wide front steps, and a small tree in front, on a tile of grass. No sign."},
+  "boat": {"shape": "square", "heads": [[0.5, 0.08]], "bears": ["brown"], "shows": "A brown bear in a green striped shirt and a plain gray captain's cap stands at the wheel of a small new white motorboat with a green stripe, on a piece of blue water."}
+}

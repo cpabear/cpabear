@@ -3,199 +3,317 @@ number: 8.5
 title: Digital assets
 subtitle: One set of coins, and its basis all the way through
 bear: rocket
+voice: Rob
+spoken: shine
+links: Gross Income: the chapter, practice questions, and a simulation
 ---
 
-## She never sold any (hook)
+## Property, not money (hook)
 
 ```screen
-[left 44]
-image first-coins 4:3 ;; A bear at a drawing desk covered in posters, looking at a phone that has just buzzed
+# What counts as __@ti1 a digital asset__?
+cards h=220
+- @a ![digital-coin] A coin ;; Such as bitcoin
+- @b ![coins] A stablecoin ;; Its value is tied // to the dollar
+- @c ![digital-art] An NFT ;; A token for // one certain thing
+text @key For tax, all three are __@key2* property, not money__
+--- @pz
+# Two pizzas, for __@ti2 10,000 bitcoins__
+[left 38]
+image two-pizzas 1:1 w=480
 [right]
-# Does Zoe have anything to report?
-list tight
-- @a Paid in coins for a job
-- @b Earned one more by holding them
-- @c Swapped some for a new token
-- @d Paid for a trip with the rest
-text @e Dollars she received: ==@e+1 $0==
+big @p0 A forum post in May 2010
+list plain
+- @p1 "I successfully // __@p1b=line traded 10,000 bitcoins for pizza__"
+- @p2 Under today's rule, // that is __@p2b* a sale of the coins__
+small Bitcoin Forum post, May 22, 2010
+--- @ho
+# So paying with coins has __@ti3 a gain or a loss__
+cards h=230
+- @h1 ![two-pizzas] What the pizzas // were worth
+- @h2 ![digital-coin] Less what // the coins cost
+text @h3 What is left is __@h3b* a gain, or a loss__
+small @h4 The IRS first called digital money property in 2014
 ```
 
-Zoe designs posters. Last year, a client offered to pay her in digital coins, and she likes to try new things, so she said yes. [a] That's where the coins came from. [b] She earned one more, just for holding on to them. [c] She swapped some for a new token. [d] And she paid for a trip with the rest. [e] She never got a single dollar for any of it, so she thinks that there's nothing to report. [title] In fact, she's been taxed four times. In this video, we'll follow those coins, step by step, and keep an eye on their basis.
+This video's about [ti1] digital assets. [a] That could be a coin, such as bitcoin. [b] It could be a stablecoin, which is tied to the dollar. [c] Or it could be an {NFT|N F T}, a token that stands for one certain thing, such as a picture. [key] For tax, they're all the same kind of thing. [key2] They're property, not money. That sounds small, but look at what it does. [pz] In May 2010, somebody offered [ti2] 10,000 bitcoins for a couple of pizzas. [p0] A few days later came this post. [p1] The person had [p1b] traded 10,000 bitcoins for pizza. [p2] Under today's rule, that isn't only lunch. [p2b] It's a sale of the coins. [ho] So it has [ti3] a gain or a loss. [h1] You'd take what the pizzas were worth, [h2] and subtract what the coins cost. [h3] What's left is [h3b] the gain, or the loss. [h4] The IRS first said so in 2014. [title] In this video, we'll follow one set of coins. Somebody is [paid] paid with them, [quiet] holds them, and [stake] earns one more. Then we'll [swap] swap some, [spend] spend some, and [which] sell some. We'll sell [loss] at a loss, too, and see [report] what goes on the return. At the end, we'll add up [year] the whole year.
 
-## Treat it like stock (rule)
-
-```screen
-# A coin is property, not money
-table | Money | A coin
-- @a If somebody pays her with it | @a1 Income | @a2 Income
-- @b If she trades it for something else | @b1 Not a sale | @b2 ==A sale==
-- @c If she spends it | @c1 Not a sale | @c2 ==A sale==
-text @d There is no like-kind exchange for coins. That rule is only for **real estate**.
-```
-
-There's one rule here, and almost everything comes from it. For tax, a digital coin isn't money. It's property, just like a share of stock. [a] If somebody pays her with it, [a1] [a2] it's income either way. But look what happens next. [b] [b1] When she trades dollars for something, nobody calls that a sale. [b2] When she trades a coin, she's sold it. [c] [c1] When she spends dollars on lunch, that's just lunch. [c2] When she spends a coin on lunch, she's sold the coin, and then bought the lunch. [d] And she can't put off the tax by calling it a like-kind exchange. That rule's only for real estate.
-
-## The day she gets paid (earn)
+## Paid in coins (paid)
 
 ```screen
-# The coins are income on the day she gets them
-[left 56]
-doc Invoice ;; Zoe, for six posters
-- @a Paid March 10, 2025 | 10 coins
-- @b Worth, that day | $300 each
-- (total) (hl@c) @c Income for 2025 | $3,000
+# A client pays Zoe __@ti1 in coins__
+[left 38]
+image zoe 1:1 w=480 | @zo Zoe
 [right]
-cap @s She keeps track of
-table @s
-- @s1 Coins | 10
-- @s2 Basis of each | $300
+table January 2025 |
+- @a1 Coins, for a new website | 20
+- @a2 What each was worth that day | $150
+- (total) @a3 Income | ((@a3b $3,000))
+--- @kd
+# It is taxed like __@ti2 any other pay__
+buckets h=200
+- @k1 ![laptop] She works for herself
+  - @k2 __@k2b* Schedule C__, and // self-employment tax
+- @k3 ![w2] If she had an employer
+  - @k4 __@k4b* Wages__, on her Form W-2
+--- @bs
+# What she was taxed on becomes __@ti3* her basis__
+table | Each coin | 20 coins
+- @b1 Income, in January 2025 | $150 | $3,000
+- @b2 Basis, from then on | __@b2b $150__ | ((@b2c=black $3,000))
+text @b3 So the same $3,000 __@b3b is not taxed twice__
 ```
 
-[a] So in March of 2025, she sends an invoice for six posters, and the client sends her 10 coins. [b] They're worth $300 each that day. [c] So she has $3,000 of income, just as if the client had paid in dollars. She works for herself, so it goes on her Schedule C. If she'd been an employee, it would be wages, on her W-2. [s] Now for the part that people forget to write down. [s1] She has 10 coins, [s2] and each one has a basis of $300. She's already been taxed on that much, so she won't be taxed on it again.
+[zo] Zoe builds websites. In January 2025, a client asks if it can pay her [ti1] in coins, and she says yes. [a1] She gets 20 of them. [a2] On that day, each one's worth $150. [a3] So she has [a3b] $3,000 of income, just as if the client had paid in dollars. [kd] And it's taxed like [ti2] any other pay. [k1] Zoe works for herself, [k2] so it goes on [k2b] Schedule C, and she owes self-employment tax, too. [k3] If she had an employer, [k4] it would be [k4b] wages, on her W-2. [bs] Now for the number to watch all the way through, which is [ti3] her basis. [b1] She paid tax on $150 a coin. [b2] So her basis is [b2b] $150 a coin, or [b2c] $3,000 for all 20. [b3] When she sells them one day, that $3,000 [b3b] won't be taxed again.
 
-## Holding on (hold)
+## What isn't taxed (quiet)
 
 ```screen
-# Most of what happens next is not taxed
-table What happens | Is it taxed?
-- @a Each coin goes up to $400 | @a1 No
-- @b She moves them to a wallet of her own | @b1 No
-- @c She buys more coins with dollars | @c1 No
-- (hl@d1) @d She gets a reward: 1 coin, worth $400 | @d1 Income: $400
+# The price can double, and __@ti1 nothing is taxed__
+chart h=450 x=0..13 y=0..400:100 $ xt="0 January 2025, 13 February 2026"
+- @ln line green 0,150 4,200 9,240 13,300 at=6.2,330 dur=2 ;; What one coin is worth
+- @ln (ring@pr) dot green 13,300 ;; $300
+text @hd She only holds them, so there is __@hd2* no gain yet__
+--- @th
+# Three things that __@ti2* change nothing__
+cards h=220
+- @c1 ![safe] She holds them
+- @c2 ![two-wallets] She moves them ;; From __@c2b one wallet of // hers__ to another
+- @c3 ![cash] She buys more // __@c3b with dollars__
+--- @by
+# In May 2025, she buys __@ti3 10 more__
+eq @y1 10 × $200 | @y2 + $50 fee | @y3 = ((@y3b $2,050))
+text @y4 The fee __@y4b* is a part of the basis__, so it is $205 a coin
+text @y5 These sit in an account __@y5b at a broker__, not in her own wallet
 ```
 
-Then the coins go up. [a] By the end of the year, each one is worth $400. [a1] She hasn't sold anything, so there's nothing to tax. [b] She moves them from the exchange to a wallet of her own. [b1] They're still hers, so that's nothing, either. [c] If she'd bought some more with dollars, [c1] that wouldn't be taxed. It would just give her a basis in the new ones. [d] But in January of 2026, she gets a reward. She'd set her coins aside to help run the network, which is called staking, and it pays her one coin, worth $400. [d1] That's income, on the day that she can use it. And because she's taxed on $400, that coin has a basis of $400.
+Then she does nothing for a year. [ln] By February 2026, a coin's gone from $150 to [pr] $300. It has doubled, and [ti1] nothing's taxed. [hd] She's only holding them, so there's [hd2] no gain yet. [th] In fact, there are three things that [ti2] change nothing. [c1] One is holding them. [c2] Another is moving them from [c2b] one of her own wallets to another. [c3] And the third is buying more [c3b] with dollars. [by] She does that once, in May 2025. [ti3] She buys 10 more. [y1] They're $200 each, [y2] and there's a $50 fee, [y3] so she pays [y3b] $2,050. [y4] The fee [y4b] goes into her basis, and that makes it $205 a coin. [y5] Remember where these are. They're in an account [y5b] at a broker, and the first 20 are in her own wallet.
+
+## A coin for holding coins (stake)
+
+```screen
+# In February 2026, __@ti1 one more coin__ shows up
+[left 38]
+image coin-sprout 1:1 w=480
+[right]
+big @s0 A reward for __@s0b staking__
+table On the day that she can use it |
+- @s1 It is worth | $300
+- @s2 __@s2b Ordinary income__ | ((@s2c $300))
+- @s3 __@s3b* Its basis__ | $300
+--- @nw
+# New coins are __@ti2 income__
+table Where they came from | Income?
+- @n1 Staking: she locks up coins to help run the network | __@n1b Yes__
+- @n2 Mining: a computer does the work | __@n2b Yes__
+- @n3 An airdrop, after the coin splits in two | __@n3b Yes__
+text @n4 Use the value when she __@n4b* gains control__ of them
+```
+
+In February 2026, [ti1] one more coin shows up in her wallet. [s0] It's a reward for [s0b] staking. She locked up her coins to help run the network, and the network paid her. [s1] It's worth $300 on the day that she can use it. [s2] So she has [s2b] ordinary income of [s2c] $300, [s3] and [s3b] its basis is $300, too. [nw] It works that way whenever [ti2] new coins come from the network. [n1] For staking, [n1b] it's income. [n2] For mining, [n2b] it's income. [n3] And if a coin splits into two, and she gets some of the new one, [n3b] that's income as well. [n4] Each time, use the value on the day that she [n4b] gains control of it.
 
 ## A swap is a sale (swap)
 
 ```screen
-# Swapping one coin for another is a sale
-stack @got max=2000 June 2026: 4 coins for a token worth $2,000
-- @bas gray 1200 $1,200 ;; Basis: 4 × $300
-- @gain green 800 $800 ;; Gain
-table The gain | The new token
-- @l1 Held since March 2025 | @n1 Basis: $2,000
-- @l2 More than a year: ==long-term== | @n2 Its year starts over
-```
-
-In June, Zoe trades 4 of her first coins for a new token. [got] The token's worth $2,000. No dollars moved, but it's as if she sold the coins for $2,000, and then bought the token. [bas] Those 4 coins have a basis of $300 each, so that's $1,200. [gain] The other $800 is a gain. [l1] She's had them since March of last year. [l2] That's more than a year, so it's long-term. [n1] And what about the token? Its basis is $2,000, because that's what she gave up to get it. [n2] And its holding period starts all over again, on the next day. Don't carry the old $1,200 over. That's what a like-kind exchange would do, and this isn't one.
-
-## So is a purchase (spend)
-
-```screen
-# Paying for the trip is a sale, too
-stack @t max=3600 September 2026: 6 coins for a $3,600 trip
-- @bas gray 1800 $1,800 ;; Basis: 6 × $300
-- @gain green 1800 $1,800 ;; Long-term gain
-note @same The same as two steps ;; Sell 6 coins for $3,600, and then pay for the trip in dollars
-```
-
-In September, she spends the other 6 on a trip to the coast. [t] The trip costs $3,600. It feels like shopping, but remember, a coin isn't money. [same] It's as if she sold the coins, and then paid with the cash. [bas] Their basis is 6 times $300, or $1,800. [gain] So she has another gain, of $1,800, and it's long-term, too. That would be true for a television, or for a cup of coffee. The gain on the coffee would be tiny, but it's there.
-
-## Its whole life (life)
-
-```screen
-# Each time she is taxed, write down the new basis
-svg h=440
-<trail y="190" stops="a 210, b 630, c 1050, d 1470" />
-<g data-at="a"><icon name="palette" x="210" y="76" size="64" /><text x="210" y="276" text-anchor="middle"><tspan font-weight="500">Earned</tspan><tspan class="ax" x="210" dy="46">$3,000 of income</tspan></text></g>
-<g data-at="b"><icon name="gift" x="630" y="76" size="64" /><text x="630" y="276" text-anchor="middle"><tspan font-weight="500">Reward</tspan><tspan class="ax" x="630" dy="46">$400 of income</tspan></text></g>
-<g data-at="c"><icon name="repeat" x="1050" y="76" size="64" /><text x="1050" y="276" text-anchor="middle"><tspan font-weight="500">Swapped</tspan><tspan class="ax" x="1050" dy="46">$800 gain</tspan></text></g>
-<g data-at="d"><icon name="plane" x="1470" y="76" size="64" /><text x="1470" y="276" text-anchor="middle"><tspan font-weight="500">Spent</tspan><tspan class="ax" x="1470" dy="46">$1,800 gain</tspan></text></g>
-<g data-at="a2"><text x="210" y="408" text-anchor="middle">Basis: $300 each</text></g>
-<g data-at="b2"><text x="630" y="408" text-anchor="middle">Basis: $400</text></g>
-<g data-at="c2"><text x="1050" y="408" text-anchor="middle">Token: $2,000</text></g>
-<g data-at="d2"><text x="1470" y="408" text-anchor="middle">First 10: gone</text></g>
-```
-
-So look at it from the start. [a] She earned the coins. That was income, [a2] and it gave her a basis. [b] She got a reward. That was income, [b2] and it gave her a basis. [c] She swapped some, and that was a gain. [c2] The token got a basis of its own. [d] And she spent the rest, which was a gain. [d2] So those are gone. Four times she was taxed, and she never saw a dollar.
-
-## Two more sales (try)
-
-```screen
-# What gain or loss does she have in November?
-[left 58]
-table What she sells for dollars | Gets
-- @a The token from June | $1,500
-- @b The coin from January | $650
+# In March, she swaps 8 coins __@ti1 for a token__
+[left 38]
+image coin-swap 1:1 w=480
 [right]
-countdown
-[full]
-text @c The next day, she buys the same token again. ==@c+2 Does that change anything?==
---- @done
-# A $500 loss, and a $250 gain
-table | Token | Coin
-- @w1 She gets | $1,500 | $650
-- @w2 Basis | 2,000 | 400
-- (total) @w3 Gain or loss | ($500) | $250
-note @wash The loss still counts ;; The wash sale rule is for stock and securities, not for coins like these
+table She gives up 8 of the first 20 |
+- @w1 What the token is worth | $2,800
+- @w2 Her basis: 8 × $150 | 1,200
+- (total) @w3 Gain | ((@w3b $1,600))
+--- @nd
+# But she did not get __@ti2=yellow any dollars__
+buckets h=200
+- @d1 ![farmland] Land, for other land
+  - @d2 The tax __@d2b can wait__
+- @d3 ![digital-coin] A coin, for a token
+  - @d4 It is __@d4b* taxed now__
+text @d5 A like-kind exchange is only for __@d5b* real estate__
+--- @tm
+# Was it __@ti3 long-term__?
+timeline pad=40 0..23
+- @t1 0 January 2025 ;; She is paid
+- @t2 14 w=300 March 2026 ;; She swaps them
+- @t4 23 w=300 December
+- @t2+0.4 span gray 0..14 The 8 coins: __@t2b 14 months__
+- @t3 span green 14..23 The token: __@t3b day one__
+text @t5 The token starts over, with a basis of __@t5b* $2,800__
 ```
 
-Now you do the last two. In November, she needs some cash, so she sells what's left. [a] The token that she got in June brings $1,500. [b] The coin from January brings $650. [c] The next day, she changes her mind about the token, and buys it back. What's her gain, or her loss, on each one? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] Start with what she got, [w2] and take off the basis. The token's is $2,000, from the day of the swap. The coin's is $400, from the day of the reward. [w3] So she has a loss of $500, and a gain of $250. Both are short-term. [wash] And buying it back doesn't matter. With stock, that would be a wash sale, and she'd have to wait for her loss. But that rule only covers stock and securities, so here, the loss counts now.
+In March, Zoe hears about a new token, so [ti1] she swaps 8 of her first 20 coins for one. [w1] The token's worth $2,800. [w2] Her basis in the coins is 8 times $150, or $1,200. [w3] So she has a gain of [w3b] $1,600. [nd] But wait. She didn't get [ti2] any dollars. Can't the tax wait? [d1] If you trade land for other land, [d2] sometimes [d2b] it can. [d3] But a coin for a token [d4] is [d4b] taxed now. [d5] That's because a like-kind exchange is only for [d5b] real estate. [tm] So is the gain [ti3] long-term? [t1] She got the coins in January 2025, [t2] and swapped them [t2b] 14 months later. That's more than a year, so yes. [t3] But the token starts over, at [t3b] day one. [t5] Its basis is what she gave for it, [t5b] $2,800. [t4] Let's come back to it in December.
 
-## What the IRS already knows (report)
+## Spending is a sale, too (spend)
 
 ```screen
-# Zoe has to say yes
-[left 56]
-doc Form 1040 ;; Zoe, 2026
-- @q Any digital assets this year? | @y Yes
-- @a Ordinary income | 400
-- @b Long-term gains | 2,600
-- @c Short-term loss | (250)
+# In June, 4 coins buy __@ti1 a telescope__
+[left 38]
+image telescope 1:1 w=480
 [right]
-note @where Form 8949 ;; Each sale has a line
-note @tot Schedule D ;; The totals
---- @f
-# The broker's form does not tell the whole story
-table What Zoe has | On Form 1099-DA?
-- @b1 Sales through a broker | @b2 Yes
-- @a1 Coins from the network, or a client | @a2 No
-- @c1 The basis of what she sold | @c2 Only if bought there since 2026
-text @own For the rest, she needs ==@own+0.6 her own records==
+table It is the pizza again |
+- @e1 What the telescope is worth | $1,600
+- @e2 Her basis: 4 × $150 | 600
+- (total) @e3 Gain, long-term | ((@e3b $1,000))
+--- @sm
+# It is the same as __@ti2 two steps__
+cards h=240
+- @m1 ![cash] She sells 4 coins // for __@m1b $1,600__
+- @m2 ![telescope] She buys a telescope // for __@m2b $1,600__
+text @m3 If she forgets __@m3b=yellow* the first step__, she leaves out $1,000
 ```
 
-So here's her return for 2026. [q] First, there's a question that everybody has to answer. Did you receive, sell, or spend any digital assets? [y] For Zoe, it's a yes. [a] Then there's $400 of ordinary income, for the reward. [b] There's $2,600 of long-term gain, from the swap and the trip. [c] And from November, a short-term loss of $250. [where] Each sale gets a line on Form 8949, [tot] and the totals go to Schedule D. [f] So how much of this does the IRS know about already? There's a new form, the {1099-DA|ten ninety-nine D A}. [b1] It comes from a broker, like an exchange, [b2] and it shows what she sold there. [a1] It doesn't show the coins that she was given, [a2] by a client or by the network. [c1] And it only shows the basis [c2] if she bought the coins in that same account, in 2026 or later. [own] For everything else, it's up to her.
+In June, she pays for [ti1] a telescope with 4 more of the first 20. This is the pizza all over again. [e1] The telescope's worth $1,600. [e2] Her basis in 4 coins is $600. [e3] So there's a gain of [e3b] $1,000, and it's long-term, too. [sm] If that seems odd, think of it as [ti2] two steps. [m1] She sells 4 coins for [m1b] $1,600, [m2] and then she spends [m2b] $1,600 on a telescope. [m3] On the exam, [m3b] the first step is the one that people forget.
 
-## Taxed, or not (recap)
+## Which coins did she sell? (which)
 
 ```screen
-# When is a coin taxed?
+# In October, she sells __@ti1 10 coins for $4,200__
+buckets h=200
+- @r1 ![wallet] Her own wallet
+  - @r1 8 of the first coins
+- @r2 ![bank] Her account at the broker
+  - @r2 20 coins that she bought
+text @r5 Look only in __@r5b* the place that she sells from__
+--- @lot
+# The account holds __@ti3 two sets__
+table When she bought them | Coins | Each | In all
+- @r3 May 2025 | 10 | __@r3b $205__ | $2,050
+- @r4 July 2026 | 10 | __@r4b $380__ | $3,800
+--- @ff
+# It is __@ti2 first in, first out__
+columns h=350 $ bare lines=2
+- @f1 green First in // __@f1b $2,150__ | 2150
+- @f2 gray If she picks July // __@f2b $400__ | 400
+text @f3 She can pick, if she __@f3b* names the coins by the time she sells__
+```
+
+In October, she sells [ti1] 10 coins for $4,200. But which ones? They don't all have the same basis. [r1] There are 8 of the first ones in her own wallet, [r2] and 20 in her account at the broker. [r5] She sells from the account, so look only in [r5b] the account. The wallet doesn't count. [lot] The account has [ti3] two sets. [r3] She bought 10 in May 2025, [r3b] at $205, [r4] and 10 more this July, [r4b] at $380. [ff] So which 10 did she sell? Unless she says, it's [ti2] first in, first out. [f1] So it's the May coins, with a basis of $2,050. Her gain is [f1b] $2,150, and it's long-term. [f2] What if she'd picked the July coins? Then it's only [f2b] $400, but it's short-term. [f3] She's allowed to pick, as long as she [f3b] names the coins by the time she sells. Zoe didn't, so it's first in, first out.
+
+## Selling at a loss (loss)
+
+```screen
+# In December, the token __@ti1=yellow has dropped__
+[left 38]
+image share-drop 1:1 w=480
+[right]
+table She sells it, after 9 months |
+- @l1 She gets | $2,000
+- @l2 Her basis | 2,800
+- (total) @l3 Loss, short-term | ((@l3b ($800)))
+--- @wa
+# Then she __@ti2 buys it right back__
+table If you sell at a loss, and buy it back | The loss
+- @g1 Stock | __@g1b=yellow* Has to wait__
+- @g2 Her token, for now | __@g2b* Counts__
+text @g3 The wash sale rule was written for __@g3b* stock and securities__
+--- @lw
+# But check __@ti3 the law for that year__
+[left 38]
+image government 1:1 w=480
+[right]
+big @v0 In September 2026
+list plain
+- @v1 A House committee // __@v1b approved a bill__ to change this
+- @v2 When we made this video, // it was __@v2b=yellow* not the law__
+small H.R. 10357, introduced September 14, 2026
+```
+
+Now, the token. By December, [ti1] it has dropped, and she sells it. [l1] She gets $2,000. [l2] Her basis is $2,800, [l3] so that's [l3b] an $800 loss. She's only had it for 9 months, so it's short-term. [wa] The next day, she [ti2] buys the same token right back. [g1] If this were stock, that would be a wash sale, and the loss [g1b] would have to wait. [g2] But for now, her token's loss [g2b] counts, [g3] because that rule was written for [g3b] stock and securities, and her token isn't one. [lw] Do check [ti3] the law for the year of the sale, though. [v0] In September 2026, [v1] a committee in the House [v1b] approved a bill that would bring digital assets under the rule. [v2] When we made this video, it was [v2b] not the law.
+
+## What goes on the return (report)
+
+```screen
+# The IRS went __@ti1 looking for these gains__
+logo coinbase
+[left 38]
+image search 1:1 w=480
+[right]
+table Bitcoin gains, 2013 to 2015 |
+- @i1 Its customers | __@i1b=black 5.9 million__
+- @i2 Reported a gain, each year | __@i2b* 800 to 900__
+small On Form 8949, filed electronically
+small United States v. Coinbase, // federal court in San Francisco, 2017
+--- @ct
+# In 2017, a court __@ti5 let it look__
+logo coinbase
+[left 38]
+image courthouse 1:1 w=480
+[right]
+big @i3 Records of about ((@i3b 14,355)) accounts
+list plain
+- @i4 Each had $20,000 or more of one // kind of transaction in a year
+- @i5 Coinbase was __@i5b=yellow* not accused__ // of breaking any law
+--- @qu
+# Now Form 1040 asks __@ti2 everybody__
+buckets h=200
+- @q1 ![stamp] She answers yes
+  - @q2 She was __@q2b paid or rewarded__
+  - @q3 She __@q3b sold, swapped, or spent__
+- @q4 ![safe] She can answer no
+  - @q5 She __@q5b=yellow* only held__ them
+  - @q6 Or __@q6b bought them__ with dollars
+--- @br
+# The broker sends __@ti3 Form 1099-DA__
+table When she sold | What she got | Her basis
+- @o1 In 2025 | On the form | __@o1b=yellow May be left out__
+- @o2 From 2026, if she bought // the coins there before 2026 | On the form | __@o2b=yellow* May be left out__
+- @o3 From 2026, if she bought // them there since then | On the form | __@o3b* On the form__
+--- @fl
+# She lists __@ti4 every sale__ herself
+svg h=450
+<trail y="268" stops="j1 200, j2 740, j3 1280" />
+<g data-at="j1"><picture name="envelope" x="200" y="220" width="230" height="200" /><text x="200" y="350" text-anchor="middle">Form 1099-DA, and</text><text x="200" y="406" text-anchor="middle" hl="j1b">her own records</text></g>
+<g data-at="j2"><picture name="checklist" x="740" y="220" width="230" height="200" /><text x="740" y="350" text-anchor="middle">Form 8949</text><text class="ax" x="740" y="402" text-anchor="middle">Every sale</text></g>
+<g data-at="j3"><picture name="tax-return" x="1280" y="220" width="230" height="200" /><text x="1280" y="350" text-anchor="middle">Schedule D</text><text class="ax" x="1280" y="402" text-anchor="middle">The totals</text></g>
+text @j4 A swap from her own wallet may have __@j4b=yellow* no form at all__
+```
+
+Would the IRS know? Once, it [ti1] went looking. [i1] Coinbase had [i1b] 5.9 million customers. [i2] But for 2013 to 2015, on forms that were filed electronically, only [i2b] 800 to 900 people a year reported a gain on bitcoin. [ct] So the IRS went to court, and in 2017, the court [ti5] let it look at some of the records. [i3] That was about [i3b] 14,355 accounts, [i4] each with at least $20,000 of one kind of transaction in a year. [i5] Coinbase itself was [i5b] not accused of anything. [qu] Today, Form 1040 asks [ti2] everybody a yes or no question. [q1] It's a yes [q2] if she was [q2b] paid or rewarded in digital assets, [q3] or if she [q3b] sold, swapped, or spent them. [q4] It's a no [q5] if she [q5b] only held them, [q6] or [q6b] bought them with dollars. [br] And a broker now sends [ti3] {Form 1099-DA|Form ten ninety-nine D A}. [o1] For sales in 2025, it had to show what she got, but [o1b] not her basis. [o2] From 2026, if the coins are older than that, it still [o2b] might not. Zoe's are from May 2025, so she needs her own records. [o3] For coins bought there from 2026 on, [o3b] it's on the form. [fl] Then she lists [ti4] every sale herself. [j1] From the form, and [j1b] her own records, [j2] each sale goes on Form 8949. [j3] The totals go to Schedule D. [j4] For the swap and the telescope, there may be [j4b] no form at all. She still reports them.
+
+## Zoe's whole year (year)
+
+```screen
+# Her capital gains __@ti1 in 2026__
+bridge h=430 $
+- @z1 (start) Swap | 1600
+- @z2 Telescope | +1000
+- @z3 The 10 coins | +2150
+- @z4 Token, // short-term | -800
+- @z5 (total) Net gain, // long-term | ((@z5b 3950))
+text @z6 And __@z6b $300__ of ordinary income, for the coin that she earned
+--- @ra
+# So what is __@ti2 the rate__?
+table Held | Rate
+- @x1 A year or less | The same as wages
+- @x2 More than a year | __@x2b* 0%, 15%, or 20%__
+- @x3 More than a year, // and an NFT that is a collectible | __@x3b=yellow* Up to 28%__
+--- @lf
+# What about __@ti3 the coins that are left__?
+stack max=20 The first 20 coins
+- @u1 gray 8 8 swapped ;; Taxed
+- @u2 gray 4 4 spent ;; Taxed
+- @u3 green 8 __@u3b 8 left__ ;; Not taxed yet
+text @u4 Their basis is still __@u4b* $150 each__
+```
+
+So let's add up [ti1] her capital gains for 2026. [z1] The swap was $1,600. [z2] The telescope was $1,000. [z3] The 10 coins that she sold were $2,150. [z4] And the token takes off $800. [z5] That leaves [z5b] $3,950, and it's long-term. [z6] She also has [z6b] $300 of ordinary income, for the coin that she earned. [ra] [ti2] What's the rate? [x1] For a year or less, a gain's taxed like wages. [x2] For more than a year, it's [x2b] 0, 15, or 20%. [x3] And if she'd sold an {NFT|N F T} that counts as a collectible, it could be [x3b] up to 28%. [lf] And [ti3] the coins that are left? [u1] Of her first 20, she swapped 8, [u2] and she spent 4. [u3] The other [u3b] 8 are still in her wallet, and they aren't taxed yet. [u4] Their basis is still [u4b] $150 each, the same as on the day she got them.
+
+## Six things to keep (recap)
+
+```screen
+# Think property, not money
 recap
-- @r1 Paid in coins, or a reward | @r1b Income, at that day's value
-- @r2 Bought, held, or moved | @r2b Not taxed
-- @r3 Sold, swapped, or spent | @r3b Gain or loss
-- @r4 Basis | @r4b Its value when she got it, or its cost
-- @r5 A loss, and she buys it back | @r5b The loss still counts
+- @r1 :briefcase: Paid in coins | Income, __@k1* at that day's value__
+- @r2 :sprout: Rewards | __@k2* Income__, once you control them
+- @r3 :wallet: Hold, move, or buy | __@k3* Nothing__ to tax
+- @r4 :arrow-left-right: Sell, swap, or spend | __@k4* A gain or a loss__
+- @r5 :layers: Which coins | First in, first out, __@k5* in that wallet__
+- @r6 :undo-2: Buy back after a loss | __@k6=yellow* For now__, the loss counts
 ```
 
-So when is a coin taxed? [r1] When it comes in as pay, or as a reward, [r1b] it's income, at what it's worth that day. [r2] When she buys it, holds it, or moves it, [r2b] nothing happens. [r3] When she sells it, swaps it, or spends it, [r3b] there's a gain or a loss. [r4] Her basis is [r4b] what she was taxed on when she got it, or what she paid for it, with the fees. [r5] And if she sells at a loss, and buys it back, [r5b] the loss still counts.
-
-## Your turn (question)
-
-Now you try one from the book. Marcus does four things with digital assets in 2026, and only two of them matter. Keep the ordinary income apart from the capital gain. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# A reward is income, and a television is a sale
-[left 56]
-table What Marcus did | Income | Gain
-- @a Staking reward | @a1 $400 | @a1 0
-- @b Spent on a television | @b1 0 | @b1 $3,000
-- @c Bought new units | @c1 0 | @c1 0
-- @d Moved to his wallet | @d1 0 | @d1 0
-eq @e Television: | @e1 $5,000 - $2,000 | @e2 **= $3,000**
-[right]
-answers
-- @ok $400; $3,000
-- @x1 $0; $3,000 ;; Waits for a sale to tax the reward
-- @x2 $0; $3,400 ;; Calls the reward a gain
-- @x3 $400; $0 ;; Forgets that spending is a sale
-```
-
-[a] The reward is income when he gets it, [a1] so that's $400. [b] The television is a sale. [e] It's worth $5,000, [e1] and the coins cost him $2,000. [e2] [b1] So that's a gain of $3,000. [c] [c1] Buying new coins with dollars is nothing, [d] and [d1] so is moving them to his own wallet. [ok] So it's $400 of income, and $3,000 of gain. [x1] If you said zero and $3,000, you waited for a sale before you taxed the reward. [x2] Zero and $3,400 has the right total, but the reward isn't a gain. [x3] And $400 and zero forgets that when you spend a coin, you've sold it.
+So whenever a coin moves, think of it as property. [r1] If you're paid in coins, it's income, [k1] at that day's value, and that's your basis. [r2] A reward is [k2] income, too. [r3] If you hold them, move them, or buy them with dollars, there's [k3] nothing to tax. [r4] If you sell, swap, or spend them, there's [k4] a gain or a loss. [r5] To find the basis, go first in, first out, [k5] in that wallet or account. [r6] And if you buy back after a loss, the loss counts, [k6] for now.
 
 ## Where to go next (outro)
 
-So treat a coin like a share of stock, and write down what it was worth on the day that you got it. [links] The full chapter is free on cpabear.com, along with practice questions on digital assets. [next] In the next video, somebody has a very good idea for paying less tax. They'll just have the money sent to someone else. We'll see how that goes, with a tree, and some fruit. [date] See you there.
+With digital assets, don't wait for the dollars. Ask what was given up, what came back, and what the basis was. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation. [next] In the next video, we'll ask two questions about any kind of income. Whose is it, and which year does it belong to? [date] See you there.

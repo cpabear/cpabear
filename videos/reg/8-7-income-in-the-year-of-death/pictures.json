@@ -1,0 +1,7 @@
+{
+  "seth": {"shape": "square", "heads": [[0.45, 0.05]], "bears": ["brown"], "shows": "A middle-aged brown bear, a park ranger in a plain green uniform jacket and a gray knitted scarf, stands calmly on a tile of grass beside one tall pine tree, with a wooden walking stick in one paw. No hat and no badge."},
+  "family-papers": {"shape": "square", "heads": [[0.3, 0.1], [0.72, 0.12]], "bears": ["panda", "brown"], "shows": "A grown giant panda in a gray cardigan and a young adult brown bear in a green sweater sit side by side at a wooden kitchen table and quietly sort a few white papers and envelopes into two neat piles, with two cups of tea on the table. Their faces are calm and kind."},
+  "drawer-check": {"shape": "square", "shows": "A small wooden desk with its top drawer pulled open, and in the drawer one white paper bank check with a green border and plain gray lines, beside a small ring of keys and a green pencil. No bear, no words, and no numbers."},
+  "emma": {"shape": "square", "heads": [[0.45, 0.05]], "bears": ["brown"], "shows": "A young adult brown bear in a green sweater sits in a wooden chair by a small round table with a cup of tea, and holds one large white stock certificate with a green border and plain gray lines in both paws, with a calm, thoughtful face. No words or numbers."},
+  "beth": {"shape": "square", "heads": [[0.5, 0.05]], "bears": ["panda"], "shows": "A grown giant panda in gray work overalls stands at a wooden bench in a small glass greenhouse and waters three small green plants in clay pots with a gray watering can."}
+}

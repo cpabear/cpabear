@@ -1,0 +1,10 @@
+{
+  "kay-cast": {"shape": "square", "heads": [[0.42, 0.1]], "bears": ["polar"], "shows": "A polar bear in a green knitted sweater sits on a small gray couch with one leg in a clean white cast resting on a footstool, and looks at the leg with a small sigh. Two wooden crutches lean on the couch, and a pair of hiking boots stands on the floor beside it."},
+  "electric-van": {"shape": "square", "shows": "One small rounded electric van, white with a wide green band around its middle and big dark windows, on a tile, with a green charging cable running from its side to a small gray charging post. Nobody in it, and no brand marks."},
+  "living-room": {"shape": "square", "shows": "Simple furniture close together on one tile: a small gray couch with one green cushion, a round wooden table with two chairs, and a floor lamp."},
+  "camp-gear": {"shape": "square", "shows": "A mountain guide's working gear on a tile of grass: one small green tent, a neat coil of gray climbing rope, a tall green backpack, and a pair of brown hiking boots."},
+  "snowmobile": {"shape": "square", "shows": "One green and charcoal snowmobile with two short skis at the front, a black seat, and a small clear windscreen, standing on a tile of white snow. Nobody on it, and no brand marks."},
+  "hidden-snowmobile": {"shape": "wide", "bears": ["polar"], "shows": "At the edge of a snowy wood of small green fir trees, a polar bear in a green knitted sweater pulls a gray blanket over a green and charcoal snowmobile, and looks back over its shoulder. One ski and the front of the snowmobile still stick out from under the blanket."},
+  "kay-car": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a green knitted sweater drives a small gray car with its window open and one elbow on the door, seen from the front and to one side, with a rolled-up sleeping bag tied on the roof. No brand marks."},
+  "splashed-car": {"shape": "square", "shows": "One small gray car on a tile with big messy splashes of bright green paint across its doors and window, and an open green paint can lying on its side in a green puddle on the ground beside it. Nobody in it."}
+}

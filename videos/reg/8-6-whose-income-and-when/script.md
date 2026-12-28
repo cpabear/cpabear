@@ -3,184 +3,321 @@ number: 8.6
 title: Whose income, and when
 subtitle: A tree, some fruit, and New Year's Eve
 bear: fishing
+voice: Rob
+spoken: shine
+links: Gross Income: the chapter, practice questions, and a simulation
 ---
 
-## A very good idea (hook)
+## Two questions about any income (hook)
 
 ```screen
-[left 44]
-image wedding-photos 4:3 ;; A bear with a camera at an outdoor wedding, taking a picture of two bears under an arch of flowers
+# Income has to go on __@ti1 somebody's return__
+buckets h=230
+- @a ![tree] Whose is it?
+  - @a2 The person who __@a3* earns it__, or // owns what it comes from
+- @b ![calendar] Which year?
+  - @b2 The year when they // __@b3* could have it__
+--- @er
+# A contract between __@ti2 a husband and a wife__
+[left 38]
+image old-contract 1:1 w=480
 [right]
-# Can Kit pay the tax on this?
-table One wedding: $6,000 | Rate | Tax
-- @a If Ines is taxed | 24% | $1,440
-- @b If Kit is taxed | 10% | $600
-- (total) @c Saved | | $840
-```
-
-Ines takes pictures at weddings, and her daughter, Kit, is in high school. One day, Ines has an idea. She's just done a wedding for $6,000. [a] If it goes on her return, the tax is $1,440. [b] Kit hardly makes any money, so on her return, it would be $600. [c] That's $840 less. So Ines asks the couple to make the check out to Kit. Does it work? [title] No, and in this video, you'll see why, with a tree, and some fruit. Then we'll look at the other half of the question. Once you know whose income it is, what year does it go in?
-
-## It has been tried (earl)
-
-```screen
-# Guy Earl had a contract, and he still lost
-timeline 1895..1935 pad=110
-- @a 1901 1901 ;; He and his wife sign it
-- @b 1920.5 1920 and 1921 ;; He earns his salary and fees
-- @c 1930 1930 ;; The Supreme Court decides
-table Who says so | Who should be taxed
-- @d Earl | Half to him, and half to his wife
-- @e The Court | ==@e+0.8 All of it to him==
-```
-
-Somebody tried this about a hundred years ago. [a] In 1901, a man named Earl signed a contract with his wife. Whatever either of them earned, from then on, would belong to both. It was a real contract, and there wasn't even an income tax at the time. [b] By 1920, there was. He earned a salary, and fees as a lawyer, [d] and he said that half of it was hers. [c] It got to the Supreme Court in 1930. [e] And the Court said that it's all taxed to him. He's the one who earned it. You can sign whatever you like about where the money goes afterward. But for tax, you can't say that the fruit came from some other tree.
-
-## The tree and the fruit (tree)
-
-```screen
-# The fruit is taxed to whoever has the tree
-[left 42]
-svg h=470 w=560
-<g transform="translate(-100 -130)">
-<g data-at="t"><path d="M288 562 C300 500 298 440 304 360 L336 360 C342 440 340 500 352 562 Z M190 370 a62 62 0 0 1 -6 -118 a78 78 0 0 1 96 -78 a74 74 0 0 1 104 14 a66 66 0 0 1 72 92 a60 60 0 0 1 -28 90 q-60 26 -118 4 q-64 22 -120 -4 z" style="fill:var(--building)" /><path d="M120 562 H560" fill="none" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="f" data-fx="fade"><icon name="apple" x="228" y="246" size="48" class="green" /><icon name="apple" x="316" y="200" size="48" class="green" /><icon name="apple" x="392" y="262" size="48" class="green" /><icon name="apple" x="304" y="296" size="48" class="green" /></g>
-<g transform="translate(430 0) rotate(90)"><road y="0" from="396" to="486" data-at="k" /></g>
-<icon name="apple" x="430" y="508" size="48" class="green" data-at="k" />
-</g>
+big @e1 Signed in 1901
+list plain
+- @e2 Whatever either of them earns // __@e2b belongs to both__
+- @e3 For 1920 and 1921, he reported // __@e3b only half__ of what he earned
+small Lucas v. Earl, U.S. Supreme Court, 1930
+--- @ct
+# The Supreme Court __@ti3 taxed him on all of it__
+[left 38]
+image tree 1:1 w=480
 [right]
-table
-- @t The tree | Ines, who does the work
-- @f The fruit | The $6,000 fee
-- @k Who picks it up | Kit
-- (hl@w+0.5) @w Who is taxed | Ines
+big @c1 His pay is the fruit, // and he is the tree
+text @c2 The law will not let fruit be // "attributed to __@c2b=line a different tree__"
+text @c3 A contract __@c3b=yellow* cannot change that__
 ```
 
-So here's a way to remember it. [t] Think of Ines as a tree. She does the work, so that's where the money grows. [f] The $6,000 is the fruit. [k] Now the fruit falls, and it lands in front of Kit. She picks it up, and she can keep it. That's fine. It's a gift from her mother. [w] But for tax, we don't look at who picked it up. We look at the tree that it fell from. So the $6,000 goes on Ines's return, and she saves nothing.
+Income always goes on [ti1] somebody's return, for some year. So there are two questions. [a] The first is, whose is it? [a2] It belongs to the person who [a3] earns it, or who owns what it comes from. [b] The second is, which year? [b2] That's the year when they [b3] could have it. [er] The first one went all the way to the Supreme Court. [e1] In 1901, a lawyer and [ti2] his wife signed a contract. [e2] Whatever either of them earned [e2b] would belong to both. [e3] So for 1920 and 1921, he reported [e3b] only half of what he'd earned. [ct] The Court [ti3] taxed him on all of it. [c1] It said that income is like fruit. [c2] You can't act as if it grew on [c2b] a different tree. [c3] He did the work, and a contract [c3b] couldn't change that. [title] In this video, we'll start with whose. We'll look at [earn] pay, then at [fruit] property, and then at [half] couples in nine states. After that, it's when. We'll start with [car] a car on New Year's Eve, [ready] find the test, and [eve] try it on a few checks. Then we'll see [back] when a refund is income, and add up [year] a whole year.
 
-## Give away the tree (give)
-
-```screen
-# To move the income, she has to give away the tree
-table What Ines does with her Polar stock | Whose income?
-- @a Keeps it, and has the dividends sent to Kit | @a1 Ines's
-- @b Gives Kit the stock, and later dividends come in | @b1 Kit's
-- @c Gives Kit the stock, after a dividend is already hers | @c1 That one is Ines's
-text @kid While Kit is young, the kiddie tax can use her parents' rate
-text @d On the exam: who owned the property ==@d+2 when the income was earned?==
-```
-
-Is there anything that Ines could do? There is, but it costs her more. Property can be a tree, too. Say that she owns some stock in Polar, and it pays a dividend every year. [a] If she keeps the stock, and tells Polar to send the dividends to Kit, that's the same thing again. [a1] They're taxed to Ines. [b] But if she gives Kit the stock, then she's given away the tree. [b1] The dividends after that belong to Kit, and they're taxed to Kit. And Ines can't get the stock back. It may not save much tax yet, either. [kid] While Kit's young, investment income above a small amount is taxed at her parents' rate. That's called the kiddie tax. [c] One trap is the timing. For every dividend, there's a day that decides who gets paid. If Ines still owned the stock on that day, the fruit was hers before the tree changed hands. [c1] So it's still taxed to Ines, even if the check goes to Kit. [d] So when you see something given away, ask who owned the property when the income was earned.
-
-## Nine states with their own rule (state)
+## Whose? The one who earns it (earn)
 
 ```screen
-# In nine states, a married couple shares the tree
-table On separate returns | Ines | Paul
-- @a They earn | $100,000 | $40,000
-- @b In most states, they report | $100,000 | $40,000
-- (hl@c+1) @c In Texas, they report | $70,000 | $70,000
-text @l Arizona, California, Idaho, Louisiana, Nevada, New Mexico, Texas, Washington, and Wisconsin
-```
-
-There's one big exception, for married couples, and it depends on where they live. [a] Say Ines makes $100,000, and her husband, Paul, makes $40,000. They file separate returns. [b] In most states, each of them reports what they earned. [c] But in Texas, what either one earns during the marriage belongs half to each. So they add it up, and each reports $70,000. [l] There are nine states like that. Isn't this just what Earl wanted? It is, but he tried to do it with a contract. In these states, it's the law that says who owns the pay.
-
-## Which year? (when)
-
-```screen
-# It counts when she could have had it
-timeline -8..8 pad=130
-- @y 0 January 1
-- @r -3 December 29 ;; The check is ready
-- @p 3 January 4 ;; She picks it up
-- @one span green -8..0 2026
-- @two span gray 0..8 2027
-table | Which year?
-- @a A check comes on December 31, after the bank closes | @a1 2026
-- @b Her bank adds interest on December 31 | @b1 2026
-- @c A bonus is approved in December, to be paid in March | @c1 2027
-```
-
-Now for the second half. Ines is a cash-method taxpayer, like most people, so it's income when she gets it. [y] But look at what happens around New Year's Day. [r] On December 29, a client calls her. Your check's ready, so come and get it. [p] Ines waits until January 4. She'd like it to be next year's income. [one] But it's still 2026. She could've had it in December, and she chose not to. You can't turn your back on the money. That's called constructive receipt. [a] What if a check comes on December 31, after the bank has closed? [a1] She has the check, so it's 2026. [b] Interest that the bank adds to her account that day [b1] is 2026, too, even if she never touches it. [c] But say a school where she teaches approves a bonus in December, and pays it in March. [two] She couldn't have gotten that any sooner, [c1] so it's 2027.
-
-## Add up her year (try)
-
-```screen
-# What is Ines's income for 2026?
-[left 66]
-table tight
-- @a 2026 weddings, paid to Ines | $110,000
-- @b The wedding, paid to Kit | $6,000
-- @c Check ready December 29, picked up January 4 | $3,000
-- @d Paid on December 20 for a wedding in May | $2,000
-- @e School bonus, payable in March | $1,500
+# Whose? Ella asks a client __@ti1 to pay her brother__
+[left 38]
+image ella 1:1 w=480 | @el Ella
 [right]
-countdown
---- @done
-# Ines has $121,000 of income
-table | 2026
-- @w1 2026 weddings, paid to Ines | $110,000
-- @w2 Paid to Kit | 6,000
-- @w3 The check she left there | 3,000
-- @w4 Paid early | 2,000
-- @w5 School bonus | 0
-- (total) @w6 Income | $121,000
+table One painted wall |
+- @w1 The fee that she earned | $8,000
+- @w2 Paid to Ella | 0
+- @w3 Paid to her brother | __@w3b $8,000__
+--- @rt
+# Why would she __@ti2 want that__?
+columns h=330 $ bare lines=2
+- @r1 gray Her rate: 22% // __@r1b=black $1,760__ | 1760
+- @r2 green His rate: 12% // __@r2b $960__ | 960
+text @r3 The family would save __@r3b $800__ of tax
+--- @no
+# But it is still __@ti3* her income__
+cards h=230
+- @n1 ![check] The client pays Ella ;; __@n1b* Her income__: $8,000
+- @n2 ![gift] Ella gives it to her brother ;; __@n2b A gift__: $8,000
+text @n3 This is called __@n3b* assignment of income__
+text @n4 The tax stays with __@n4b* the person who earned it__
 ```
 
-So put the two halves together. Here's what happened in 2026. [a] For that year's weddings, couples paid Ines $110,000. [b] There's the wedding where the check went to Kit. [c] There's the check that she left until January. [d] One couple paid her in December, for a wedding next May. [e] And there's the bonus from the school. What's her income for 2026? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] Start with $110,000. [w2] Add Kit's $6,000, because Ines earned it. [w3] Add the $3,000, because she could've had it in December. [w4] Did you leave out the $2,000? The work isn't done yet, but she has the money, so it's in. [w5] The bonus waits for 2027. [w6] That's $121,000.
+First, whose? [el] Ella paints walls for a living, big ones. [w1] She finishes a job for $8,000, [ti1] and she asks the client to pay it [w3] [w3b] straight to her brother. [w2] She never touches it. [rt] Why would she [ti2] want that? [r1] Her top rate is 22%, so the tax would be [r1b] $1,760. [r2] His is 12%, so it would be [r2b] $960. [r3] Between them, they'd save [r3b] $800. [no] But it doesn't work. It's still [ti3] her income, because she painted the wall. For tax, there are two steps here. [n1] The client pays Ella, and that's [n1b] her income. [n2] Then she gives it to her brother, and that's [n2b] a gift, so he isn't taxed. [n3] The exam calls this [n3b] assignment of income. [n4] You can send the money anywhere, but the tax stays with [n4b] the person who earned it.
 
-## Money that comes back (refund)
+## Whose? The one with the tree (fruit)
 
 ```screen
-# A refund is income only if the deduction helped
-stack @r max=1100 Ines's state tax refund: $1,100
-- @in green 700 $700 ;; Income
-- @out gray 400 $400 ;; Not income
-table Take the smaller | Amount
-- @a The refund | $1,100
-- @b What itemizing got her last year | $700
-note @s If she had taken the standard deduction ;; None of the refund is income
+# Whose? If she gives away __@ti1 only the fruit__, it is hers
+[left 38]
+image fruit-basket 1:1 w=480
+[right]
+table Her brother gets | Who is taxed
+- @f1 The interest on her savings | __@f1b* Ella__
+- @f2 A dividend on her shares | __@f2b* Ella__
+text @f3 She still owns __@f3b* the tree__
+--- @tr
+# If she gives away __@ti2 the tree__, it is his
+[left 38]
+image tree-gift 1:1 w=480
+[right]
+table Her brother gets | Who is taxed
+- @t1 The shares, before a // dividend is declared | Nobody: __@t1b a gift__
+- @t2 The next dividend, $600 | __@t2b* Her brother__
+--- @mv
+# So the tax moves __@ti3 with the tree__
+timeline 0..12 pad=30
+- @mv year gray 0..12 2026
+- @mv+0.3 span gray 0..4.6 Dividends are __@mv1 Ella's__
+- @mv+0.8 span green 4.6..12 Dividends are __@mv2* his__
+- @mv+0.3 4.6 May ;; She gives him the shares
+- @mv+0.8 7.6 August ;; A $600 dividend
+text @t3 If the gift is large, she may have to file __@t3b a gift tax return__
 ```
 
-One more thing can turn up in the wrong year. [r] In 2026, Ines gets back $1,100 of last year's state income tax. Is that income? It depends on what the deduction did for her. Last year, she itemized, and she deducted that tax. [b] But her itemized deductions were only $700 more than the standard deduction. So $700 is all that itemizing ever got her. [a] Compare the two, and take the smaller. [in] $700 is income, [out] and $400 isn't. [s] And if she'd taken the standard deduction, she never deducted the state tax at all. So none of it's income. That's called the tax benefit rule.
+What about income that nobody works for, like interest? Then ask who owns the tree. [f1] Say that Ella tells her bank to send her interest to her brother. She still owns the savings, so [f1b] she's taxed. [f2] Or she lets him have a dividend, and keeps the shares. She's [f2b] taxed on that, too. [ti1] She only gave away the fruit, [f3] and [f3b] the tree's still hers. [tr] But what if she gives him [ti2] the tree? [t1] In May, before any dividend's declared, she gives him the shares themselves. That's [t1b] a gift, so nobody has income yet. [t2] In August, the shares pay $600. Now it's his tree, so [t2b] he's taxed on it. [mv] So the tax does move, but only [ti3] with the tree. Until May, the dividends are [mv1] hers, and after that, they're [mv2] his. [t3] If the gift is large, she may have to file [t3b] a gift tax return.
 
-## Whose, and when (recap)
+## Whose? Half each, in nine states (half)
 
 ```screen
-# Two questions, in this order
+# Whose? In nine states, __@ti1 pay belongs to both__
+[left 34]
+image region 1:1 w=430
+[right]
+big @s1 Community property states
+list plain
+- @s2 Arizona, California, Idaho
+- @s3 Louisiana, Nevada, New Mexico
+- @s4 Texas, Washington, Wisconsin
+text @s5 It covers __@s5b* what they earn while they are married__
+--- @am
+# Amy and her husband __@ti2 live in Texas__
+[left 38]
+image amy 1:1 w=480 | @amy Amy
+[right]
+table They file two returns |
+- @m1 Amy earns | $90,000
+- @m2 Her husband earns | 50,000
+- (total) @m3 Together | $140,000
+text @m4 So each of them reports __@m4b* $70,000__
+--- @cm
+# In most states, __@ti3 it is not split__
+table On two returns | Amy | Her husband
+- @k1 In Texas | __@k1b $70,000__ | $70,000
+- @k2 Not a community property state | __@k2b $90,000__ | $50,000
+text @k3 On a joint return, it is __@k3b* $140,000__ either way
+--- @wy
+# So why did __@ti4 the 1901 contract__ fail?
+buckets h=200
+- @g3 ![old-contract] A contract between two people
+  - @g3 __@g3b=yellow* Does not change__ who earned it
+- @g4 ![statehouse] The state's own law
+  - @g4 Gives each of them __@g4b* half__, // from the start
+```
+
+There's one place where a couple's pay really is split. [s1] In [ti1] nine states, it belongs to both of them. They're called community property states. [s2] Three are Arizona, California, and Idaho. [s3] Then there's Louisiana, Nevada, and New Mexico, [s4] and Texas, Washington, and Wisconsin. [s5] It covers [s5b] what the two of them earn while they're married. [am] [amy] Amy's a vet, and she lives in [ti2] Texas. [m1] She earns $90,000, [m2] and her husband earns $50,000. This year, they file two returns. [m3] Together, that's $140,000, [m4] so each of them reports half, [m4b] $70,000. [cm] What if they [ti3] lived somewhere else? [k1] In Texas, Amy reports [k1b] $70,000. [k2] In most states, she'd report [k2b] her own $90,000. [k3] And on a joint return, it's [k3b] $140,000 wherever they live. [wy] So why did that [ti4] contract from 1901 fail? [g3] A contract is only between two people, and it [g3b] doesn't change who earned the pay. [g4] Here, it's the state's own law that gives each of them [g4b] half, from the start.
+
+## When? A car on New Year's Eve (car)
+
+```screen
+# That was whose. Now ask __@ti1* when__
+[left 38]
+image car-showroom 1:1 w=480
+[right]
+big @h1 Paul Hornung, a football player
+list plain
+- @h2 __@h2b December 31, 1961__: // he plays in a championship game
+- @h4 That afternoon, he hears // that he has __@h4b won a car__
+- @h3 The car is at a dealership in New York, // and it is __@h3b=yellow* closed__
+--- @yr
+# Was it income __@ti2 for 1961__, or for 1962?
+timeline 0..10 pad=30
+- @yr year gray 0..5 1961
+- @yr year gray 5..10 1962
+- @y1 3.9 ^ w=420 December 31 ;; He hears that he won
+- @y2 6.6 ^ w=360 January 3 ;; He gets the car
+text @y5 He argued for __@y5b* 1961__
+--- @tc
+# The Tax Court said __@y3b* 1962__
+[left 38]
+image gavel 1:1 w=480
+[right]
+big @y4 It asks who has control
+list plain
+- @y4 "__@y4b=line unfettered control by the recipient__"
+- @y6 On December 31, __@y6b=yellow* he had none__
+- @y7 So __@y7b $3,331.04__, the car's value, // was income for 1962
+small Hornung v. Commissioner, U.S. Tax Court, 1967
+```
+
+So far, the question was whose. Now ask [ti1] when. [h1] Paul Hornung was a football star. [h2] On [h2b] December 31, 1961, he scored 19 points in a championship game. [h4] That afternoon, a magazine told him that he'd also [h4b] won a car. [h3] But he was in Wisconsin. The car was at a dealership in New York, and it was [h3b] closed. [yr] So was it income [ti2] for 1961? [y1] He won it in December, [y2] and he got it in January. [y5] He argued for [y5b] 1961. [tc] The Tax Court said [y3b] 1962. [y4] What counts, it said, is whether he had [y4b] control over when to take it. [y6] On New Year's Eve, [y6b] he didn't, no matter how much he wanted that car. [y7] So the car's value, [y7b] $3,331.04, was income for 1962.
+
+## When? Once she could have it (ready)
+
+```screen
+# When? Most people use __@ti1 the cash method__
+buckets h=200
+- @o1 ![painter] When she does the work
+  - @o1 It __@o1b=yellow does not matter__
+- @o2 ![cash] When she gets the money
+  - @o2 It is __@o2b* income then__
+text @o3 Paid in December for a wall in January? // It is __@o3b December's__
+--- @cr
+# But she cannot __@ti2=yellow leave it there__ to save tax
+[left 38]
+image held-check 1:1 w=480
+[right]
+big @p0 It is __@p0b* constructive receipt__
+list numbers
+- @p1 It is __@p1b set aside__ for her
+- @p2 She could __@p2b take it__ at any time
+- @p3 Nothing real __@p3b stands in the way__
+--- @wt
+# A $3,000 check waits __@ti3 for two days__
+timeline 0..10 pad=30
+- @wt year gray 0..5 2026
+- @wt year gray 5..10 2027
+- @q1 3.8 ^ w=420 December 31 ;; It is ready for her
+- @q2 6.6 ^ w=360 January 2 ;; She picks it up
+text @q3 She could have had it, so it is __@q3b* income for 2026__
+```
+
+Most people use [ti1] the cash method. [o1] The day that Ella paints a wall [o1b] doesn't matter. [o2] It's income [o2b] when she gets paid. [o3] So if a client pays her in December for a wall in January, it's [o3b] December's income. [cr] That makes people want to wait. If there's a check for you on New Year's Eve, why not [ti2] leave it there? [p0] Because of a rule called [p0b] constructive receipt. It counts as yours before you pick it up, if three things are true. [p1] It's been [p1b] set aside for you, or put in your account. [p2] You could [p2b] take it whenever you want. [p3] And nothing real [p3b] stands in the way. [wt] Here's Ella's. A client has a check for $3,000 [ti3] waiting for her. [q1] It's ready on December 31, and she knows it. [q2] She picks it up on January 2. [q3] She could have had it, so it's [q3b] income for 2026.
+
+## When? Try it on New Year's Eve (eve)
+
+```screen
+# When? A check comes __@ti1 after her bank has closed__
+[left 38]
+image mailbox 1:1 w=480
+[right]
+big @v0 December 31, 2026
+list plain
+- @v1 She cannot deposit it __@v1b until January__
+- @v2 But she already __@v2b* has it__
+- @v3 So it is income __@v3b* for 2026__
+--- @two
+# These two are __@ti2 for 2026__, too
+cards h=230
+- @v4 ![bank] $2,000 of interest ;; The bank adds it on December 31, // and __@v4b she leaves it there__
+- @v5 ![envelope] A check that is ready ;; __@v5b She asks the client__ // to hold it until January
+--- @bo
+# But a bonus for March __@ti3 is not__
+timeline 0..10 pad=30
+- @bo year gray 0..5 2026
+- @bo year gray 5..10 2027
+- @v6 3.4 ^ w=460 December ;; A client agrees to $5,000
+- @v7 7.6 ^ w=360 March ;; It is paid
+text @v8 She cannot get it any sooner, // so it is __@v8b=yellow* income for 2027__
+--- @df
+# So who made her __@ti4 wait__?
+buckets h=200
+- @g1 ![calendar] She chose to wait
+  - @g1 It is __@g1b* still this year's__
+- @g2 ![closed-office] She had no choice
+  - @g2 It is __@g2b* next year's__
+```
+
+Now try that test [ti1] on a few more. [v0] It's December 31, and a check comes in the mail, but her bank has closed. [v1] She can't deposit it [v1b] until January. [v2] But she [v2b] has it, [v3] so it's income [v3b] for 2026. [two] The next two are [ti2] for 2026 as well. [v4] That same day, the bank adds $2,000 of interest to her savings, and [v4b] she leaves it there. It's in her account, so it counts. [v5] And what if a client has her check ready, and [v5b] she asks them to hold it until January? That counts, too, because she could've had it. [bo] But here's one that [ti3] doesn't. [v6] In December, a client agrees to pay her a $5,000 bonus, [v7] and it'll be paid in March. [v8] She can't get it any sooner, so it's [v8b] income for 2027. [df] When you're not sure, ask who made her [ti4] wait. [g1] If she chose to, it's [g1b] still this year's income. [g2] If she had no choice, like that football player, it's [g2b] next year's.
+
+## When a refund is income (back)
+
+```screen
+# In 2027, __@ti1 $1,500 comes back__ from her state
+[left 38]
+image check 1:1 w=480
+[right]
+big @x0 It is state tax // that she paid for 2026
+text @x9 Is it income? Ask if deducting it // __@x9b* helped her last year__
+--- @xs
+# It depends on __@ti4 her 2026 return__
+table What she did for 2026 | Income in 2027
+- @x1 Took the standard deduction | __@x1b $0__
+- @x2 Itemized, and got $900 more than that | __@x2b $900__
+- @x3 Itemized, and got $4,000 more than that | __@x3b $1,500__
+text @u3 This is __@u3b* the tax benefit rule__
+--- @tb
+# It is income __@ti2* only as far as it helped__
+columns h=330 $ bare lines=2
+- @u1 gray The refund // __@u1b=black $1,500__ | 1500
+- @u2 green What itemizing added // __@u2b $900__ | 900
+text @u4 Use __@u4b* the smaller one__
+--- @sl
+# Tax over the cap __@ti3=yellow never helped__
+eq @z1 $44,000 paid - $40,400 deducted | @z2 = ((@z2b=black $3,600))
+stack @z3 max=5000 Then a $5,000 refund comes
+- @z4 gray 3600 __@z4b=black $3,600__ ;; Never deducted: not income
+- @z5 green 1400 __@z5b* $1,400__ ;; Income, at most
+```
+
+Sometimes, money comes back a year later. [ti1] In 2027, Ella gets $1,500 from her state. [x0] It's a refund of tax that she paid for 2026. [x9] So is it income? Ask whether deducting it [x9b] helped her last year. [xs] Look at [ti4] her 2026 return. [x1] If she took the standard deduction, she never deducted the state tax, so [x1b] none of it's income. [x2] If she itemized, and that was $900 better than the standard deduction, [x2b] $900 is income. [x3] And if it was $4,000 better, [x3b] all $1,500 is. [u3] That's called [u3b] the tax benefit rule. [tb] It's income [ti2] only as far as it helped. [u1] So compare the refund, [u1b] $1,500, [u2] with what itemizing added, [u2b] $900, [u4] and use [u4b] the smaller one. [sl] There's one more step if somebody was over [ti3] the cap on state and local taxes. [z1] Say that a couple paid $44,000, but the cap let them deduct only $40,400. [z2] So [z2b] $3,600 never helped. [z3] Then they get $5,000 back. [z4] The first [z4b] $3,600 isn't income, [z5] and at most, [z5b] $1,400 is.
+
+## Ella's whole year (year)
+
+```screen
+# First, ask __@ti1 whose__ each one is
+table Ella's year | Whose?
+- @a1 Her fees, the check, the interest, and the bonus | __@a1b Hers__
+- @a2 The $8,000 that her brother got | __@a2b* Hers__
+- @a6 The dividend on the shares that he got | __@a6b=yellow* Her brother's__
+--- @thn
+# Then ask __@ti3 when__, for what is hers
+table | Which year? | For 2026
+- @a7 What her clients paid her | 2026 | $77,000
+- @a8 What her brother got | 2026 | 8,000
+- @a3 The check that waited | __@a3b 2026__ | 3,000
+- @a4 Interest on December 31 | __@a4b 2026__ | 2,000
+- @a5 The bonus due in March | __@a5b=yellow 2027__ | 0
+- (total) @a9 Her income | | ((@a9b $90,000))
+--- @ms
+# What if she had __@ti2 gone by the money__?
+bridge h=430 $
+- @j1 (start) What clients // paid her | 77000
+- @j2 Paid to // her brother | +8000
+- @j3 The check, and // the interest | +5000
+- @j4 (total) Her income // for 2026 | ((@j4b 90000))
+text @j5 Ask __@j2b* whose__, and you find $8,000. Ask __@j3b* when__, and you find $5,000
+```
+
+Let's put Ella's year together, one question at a time. First, [ti1] whose is it? [a1] Her fees, the check, the interest, and the bonus are all [a1b] hers. [a2] So is the $8,000 that went to her brother, [a2b] because she earned it. [a6] But the dividend is [a6b] her brother's, because he owns the shares. Take that one off her list. [thn] Then, for what's left, [ti3] when is it? [a7] Her clients paid her $77,000, [a8] and they paid her brother $8,000. That's all 2026. [a3] The check that waited is [a3b] 2026, [a4] and so is [a4b] the interest. [a5] But the bonus is [a5b] 2027. [a9] So her income for 2026 is [a9b] $90,000. [ms] What if she'd only [ti2] gone by the money that she'd been handed? [j1] That's $77,000. [j2] She'd miss the $8,000, [j3] and $5,000 more, [j4] and never get to [j4b] $90,000. [j5] The first is a question of [j2b] whose. The second is a question of [j3b] when.
+
+## Six things to keep (recap)
+
+```screen
+# Ask whose, and then ask when
 recap
-- @r1 Pay for work | @r1b Whoever did the work
-- @r2 Interest, dividends, or rent | @r2b Whoever owns the property
-- @r3 Pay, in nine states | @r3b Half to each spouse
-- @r4 Which year? | @r4b When she could have had it
-- @r5 A state tax refund | @r5b Income, if the deduction helped
+- @l1 :paintbrush: Whose? Pay | __@i1* The person who earns it__
+- @l2 :tree-deciduous: Whose? Property | __@i2* The owner__
+- @l3 :map: Whose? Nine states | __@i3* Half each__, on separate returns
+- @l4 :calendar: When? | __@i4* The year when you could have it__
+- @l5 :clock: When? You cannot get it yet | __@i5=yellow* Not yet income__
+- @l6 :undo-2: A refund | __@i6* As far as the deduction helped__
 ```
 
-So ask two questions. First, whose income is it? [r1] If it's for work, [r1b] it's whoever did the work. [r2] If it comes from property, [r2b] it's whoever owns the property. [r3] In nine states, [r3b] a married couple splits what they earn. [r4] Then, which year? [r4b] It's the year when she could've had it. [r5] And if she gets back some state tax, [r5b] it's income only as far as the deduction helped her.
-
-## Your turn (question)
-
-Now you try one from the book. Mona wants some of her income to be taxed to her son. She has four ideas, and only one of them works. For each one, ask who has the tree. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one of them gives away the tree
-[left 46]
-table Mona gives up | She keeps
-- @a A fee | Her work
-- @b Interest | Her account
-- @c One dividend | Her stock
-- (hl@ok) @d Her stock | Nothing
-[right]
-answers
-- @ok Giving her son shares of stock...
-- @x1 Directing a client to pay her son... ;; She earned it
-- @x2 Directing her bank to pay her son... ;; It is still her account
-- @x3 Giving her son the right to a dividend... ;; It is still her stock
-```
-
-[a] In the first one, a client pays her son. But Mona did the work, [x1] so it's her income. [b] In the second, the bank sends him the interest. It's still her account, [x2] so it's her interest. [c] The third one sounds better, because she's giving him a right to something. But it's a dividend that's already been declared, on stock that she's keeping. [x3] That's just fruit. [d] In the last one, she gives him the shares themselves, before there's any dividend. [ok] Now he has the tree, so what grows on it is his.
+So keep the two questions apart. Whose is it? [l1] For pay, it's [i1] the person who earns it. [l2] For interest and dividends, it's [i2] the owner. [l3] And in nine states, a couple's pay is [i3] half each, if they file two returns. [l4] Then, when? It's [i4] the year when you could have it, even if you don't pick it up. [l5] If you can't get it yet, it's [i5] not income yet. [l6] And a refund of tax is income only [i6] as far as the deduction helped you.
 
 ## Where to go next (outro)
 
-So look for the tree, and then look at the calendar. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, the calendar matters even more. Someone dies in the middle of the year, and we'll work out which income goes on that last return, and who's taxed on the rest. [date] See you there.
+Don't look at who got the check, or at the date on it. Ask whose it is, and then ask when they could have had it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation. [next] In the next video, somebody dies partway through a year. We'll see which income goes on their last return, and which goes to somebody else. [date] See you there.

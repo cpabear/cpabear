@@ -1,240 +1,320 @@
 ---
 number: 4.4
 title: Bankruptcy: // which chapter, what is kept, // what is discharged
-subtitle: What Hugo keeps, and what he still owes
+subtitle: What you keep, and what you still owe
 bear: shooting-star
+voice: Rob
+spoken: shine
 ---
 
-## Two checks in the mail (hook)
+## When the debts can't be paid (hook)
 
 ```screen
-[left 46]
-image food-truck 4:3 ;; Hugo, a bear in a chef's apron, pulls down the shutter of his food truck at dusk, with a thick stack of envelopes under one arm
+# __@ti1* Bankruptcy__ is for debts that nobody can pay
+[left 38]
+image bills 1:1 w=480
 [right]
-# He gets to keep only one of these
-table After he files, on March 1 | Amount
-- @w April 3, a paycheck | $2,800
-- @i May 20, an inheritance | $15,000
-```
-
-Hugo had a food truck, and it failed. He owes $75,000, and he can't pay it, so on March 1, he files for bankruptcy. Then his luck turns. [w] In April, he gets a paycheck from his new job. [i] And in May, his aunt dies, and leaves him $15,000. Both of them came after he filed. But one of them is his to keep, and the other one goes to the people he owes. Which is which? [title] In this video, you'll see what bankruptcy takes, what it leaves alone, and which debts are still there when it's over.
-
-## Who starts it? (start)
-
-```screen
-# Hugo can file, or his creditors can
-table | Voluntary | Involuntary
-- @a Who files | Hugo | @b His creditors
-- @a2 Under chapter | 7, 11, or 13 | @b2 7 or 11
-- @a3 It takes | Credit counseling first | @b3 Debts not paid when due
---- @n
-# How many creditors does it take?
-table Creditors in all | Must join | Owed, together
-- @n1 12 or more | 3 | @m $21,050
-- @n2 Fewer than 12 | 1 | @m $21,050
-note @stay Then most collection stops ;; Child support and criminal cases go on
-```
-
-[a] Hugo filed for himself, so it's a voluntary case, [a2] and he had his pick of chapters. He didn't have to prove that he owes more than he owns. [a3] He only had to get credit counseling first. [b] But his creditors could have done it to him. That's an involuntary case. [b2] It works only under Chapters 7 and 11, [b3] and generally only if he isn't paying his debts as they come due. They can't do it to a farmer, or to a nonprofit corporation. [n] How many of them does it take? [n1] If he has 12 or more creditors, 3 have to join. [n2] If he has fewer, one is enough. [m] Either way, they have to be owed $21,050 together, and only the unsecured part counts. [stay] As soon as anybody files, the calls and the lawsuits have to stop. It's called the automatic stay.
-
-## Three chapters (chapters)
-
-```screen
-# Each chapter pays people from somewhere else
-buckets
-- @c7 :gavel: Chapter 7 ;; From what you own
-  - @c7a A trustee sells it
-  - @c7b People and businesses
-- @c11 :factory: Chapter 11 ;; From a new plan
-  - @c11a The business keeps running
-  - @c11b Mostly businesses
-- @c13 :calendar-days: Chapter 13 ;; From what you earn
-  - @c13a A plan of 3 to 5 years
-  - @c13b People with regular income
-```
-
-Which chapter? Ask where the money comes from. [c7] In Chapter 7, it comes from what you own. [c7a] A trustee collects it, sells it, and pays the creditors. [c7b] It's for people, and for businesses. [c11] In Chapter 11, the business keeps running, [c11a] usually with the same people in charge. They're called the debtor in possession. They propose a plan, and the court has to confirm it. [c11b] It's used mostly by businesses. [c13] And in Chapter 13, the money comes from what you earn. [c13a] You keep your property, and you pay over 3 to 5 years. [c13b] That's only for people, and only with regular income.
-
-## Can Hugo use Chapter 7? (means)
-
-```screen
-# High earners have to pass a means test
-flow
-- @f1 Is his income above the state median? | No > @f1b Chapter 7 is open to him
-- @f2 Could he repay a meaningful part? | Yes > @f2b He is steered to Chapter 13
-- @f2b (end) Chapter 7 is open to him
-```
-
-Hugo wants Chapter 7, so that he can start over. Most of his debts are consumer debts, so there's a test, called the means test. [f1] Is his income above the median for his state? [f1b] It isn't, so he's in. [f2] If it were, the next question would be if he could afford to pay back a meaningful part of his debts. [f2b] Somebody who can is presumed to be abusing Chapter 7, and usually ends up in Chapter 13.
-
-## What goes in the estate (estate)
-
-```screen
-# The line is the day that he files
-timeline -75..230 pad=20
-- @f 0 March 1 ;; Hugo files
-- @w 33 ^ April 3 ;; Paycheck
-- @i 80 ^ May 20 ;; Inheritance
-- @e 180 August 28
-- @own span gray -75..0 In the estate
-- @win span green 0..180 180 days: only three things come in
 list plain
-- @t1 An ==@t1+0.5 inheritance==
-- @t2 A divorce settlement
-- @t3 Life insurance, paid to him
+- @h1 Some of what you own __@h1b* is sold__
+- @h2 Some of it __@h2b* you keep__
+- @h3 And most debts that are left // __@h3b* go away__
+--- @yr
+# There were __@ti2 about 621,000 cases__ in a year
+stack max=100 Every 100 cases
+- @c7 green 63 __@c7b* Chapter 7__ ;; Property is sold
+- @c13 gray 35 __@c13b* Chapter 13__ ;; People pay over time
+- @c11 (hatch) 2
+text @c11 About 2 were under __@c11b* Chapter 11__, mostly businesses
+small U.S. Courts, Table F-2, year ended September 30, 2026
 ```
 
-Now, what does the trustee get? [f] Everything goes by the day he filed. [own] What Hugo owned on that day goes into a pool, called the bankruptcy estate. What he gets later is his. That's how you make a fresh start. [w] So the April paycheck is Hugo's. He did that work after he filed. But [win] three things still come in, for 180 days. [t1] An inheritance, [t2] property from a divorce, [t3] and life insurance that's paid to him. [i] His aunt died on May 20, and that's well inside the 180 days. [e] They run out on August 28. So the $15,000 goes to the trustee. And what counts is the day she died, because that's when he was entitled to it. It doesn't matter when the check comes.
+[ti1] Bankruptcy is for somebody who can't pay what they owe. In the most common kind, [h1] some of what they own is [h1b] sold, and the money goes to the people they owe. [h2] Some of it [h2b] they keep. [h3] And most of the debts that are left [h3b] go away. [yr] In the year up to September 2026, there were [ti2] about 621,000 cases in the United States. [c7] Out of every 100, about 63 were under [c7b] Chapter 7, where property is sold. [c13] About 35 were under [c13b] Chapter 13, where people pay over time. [c11] And about 2 were under [c11b] Chapter 11. Most of those were businesses. [title] In this video, [starting] Kay can't pay, and files for bankruptcy. We'll see [chapters] which chapter she can use, [estate after] what she keeps, and [debts] which debts go away. Then [promise] she wants to pay one of them anyway. And at the end, [hide] she hides something, and we'll see what that can cost her.
 
-## The pot (pot)
+## Kay files, and the calls stop (starting)
 
 ```screen
-# So the trustee has $27,000 to give out
-stack @pot max=27000 From Hugo to the trustee
-- @p1 gray 9000 $9,000 ;; His boat
-- @p2 gray 3000 $3,000 ;; Savings
-- @p3 green 15000 $15,000 ;; The inheritance
-table Hugo keeps | Because
-- @k1 His furniture and kitchen tools | They are exempt
-- @k2 His paychecks | He earned them after he filed
+# Kay __@ti1=yellow broke a leg__, and could not work
+[left 40]
+image kay-cast 1:1 w=520 | @ka Kay
+[right]
+list plain
+- @k1 She is __@k1b a mountain guide__
+- @k2 For months, she had __@k2b=yellow no pay__
+- @k3 She owes __@k3b* $75,000__, // and a car loan on top of that
+--- @vol
+# Who can __@ti2 start the case__?
+table | Voluntary | Involuntary
+- @v1 Who files? | @v1 __@v1b* Kay__ | @i1 __@i1b* The people she owes__
+- @v2 Which chapter? | @v2 7, 11, or 13 | @i2 __@i2b=yellow 7 or 11 only__
+- @v3 What does it take? | @v3 __@v3b Credit counseling__ first | @i3 She __@i3b=yellow is not paying__ her debts
+note @i4 Nobody can do it to __@i4b a farmer__ or a nonprofit corporation
+--- @cnt
+# How many creditors __@ti3 does it take__?
+buckets h=170
+- @n1 ![team] 12 creditors, or more
+  - @n1+0.4 __@n1b* 3 of them__ have to join
+- @n2 ![boss] Fewer than 12
+  - @n2+0.4 __@n2b* One__ is enough
+big @n3 Together, they are owed at least __@n3b $21,050__
+text @n4 Only __@n4b the unsecured part__ counts // (cases filed on or after April 1, 2025)
+--- @stay
+# On March 1, __@ti4 the calls stop__
+[left 38]
+image shield 1:1 w=460
+[right]
+big @s0 This is __@s0b* the automatic stay__
+list
+- (x@s1) @s1 __@s1b Lawsuits__ and calls
+- (x@s2) @s2 Taking her pay, or __@s2b her car__
+- (v@s3) @s3 __@s3b=yellow A criminal case__ goes on
+- (v@s4) @s4 So does collecting __@s4b=yellow child support__
 ```
 
-So here's the pot. [p1] Hugo had a boat, worth $9,000, [p2] and $3,000 in the bank. [p3] Add the inheritance, [pot] and the trustee has $27,000 for his creditors. [k1] But the trustee can't take everything. An individual gets to keep exempt property. That's things like household goods, and the tools of a trade. So Hugo keeps his furniture and his knives. [k2] And he keeps his paychecks.
+[ka] Kay is [k1] [k1b] a mountain guide. Last fall, she [ti1] broke a leg, [k2] and for months, she had [k2b] no pay. [k3] Now she owes [k3b] $75,000, and that's without her car loan. [vol] So who can [ti2] start the case? [v1] [v1b] Kay can. That's a voluntary case, [v2] and she can file under any of the three chapters. She doesn't even have to owe more than she owns. [v3] But first, she has to get [v3b] credit counseling. [i1] Or [i1b] the people she owes can file against her. That's involuntary. [i2] It works [i2b] only under Chapters 7 and 11, [i3] and generally only if she [i3b] isn't paying her debts as they come due. [i4] Nobody can do that to [i4b] a farmer, or to a nonprofit corporation. [cnt] And how many creditors [ti3] does it take? [n1] If she has 12 or more, [n1b] 3 of them have to join. [n2] If she has fewer, [n2b] one is enough. [n3] Together, they have to be owed at least [n3b] $21,050, a figure that changes every three years, [n4] and only [n4b] the unsecured part counts. [stay] Kay files for herself, on March 1, and [ti4] the calls stop. [s0] That's called [s0b] the automatic stay. [s1] [s1b] Lawsuits have to stop. [s2] Nobody can take her pay, or [s2b] her car, unless the court allows it. [s3] But [s3b] a criminal case would go on, [s4] and so would collecting [s4b] child support.
 
-## What if it were Chapter 13? (thirteen)
+## Three ways to pay (chapters)
 
 ```screen
-# In Chapter 13, it turns around
+# In 2025, Canoo filed under __@ti1* Chapter 7__
+[left 40]
+image electric-van 1:1 w=500
+[right]
+big @a1 It made __@a1b electric vans__
+list plain
+- @a2 In Chapter 7, __@a2b* a trustee__ takes over
+- @a3 "The assets of the Debtors // __@a3b=line will be liquidated and claims paid__ ..."
+small Canoo Inc., Form 8-K, January 17, 2025
+--- @del
+# In 2005, Delta filed under __@ti2* Chapter 11__
+logo delta
+[left 40]
+image plane 1:1 w=490
+[right]
+list plain
+- @d1 It __@d1b* kept flying__
+- @d2 The same people usually stay in charge: // __@d2b* the debtor in possession__
+- @d3 They write a plan, // and __@d3b a court has to confirm it__
+- @d4 Delta's old shareholders __@d4b=yellow got nothing__
+small Delta Air Lines, Form 10-K for 2007
+--- @thr
+# __@ti3* Chapter 13__ is only for people
+[left 38]
+image pay-stubs 1:1 w=480
+[right]
+list ticks
+- @t1 With __@t1b* a regular income__
+- @t2 And debts __@t2b under a limit__
+- @t3 They keep __@t3b what they own__
+- @t4 And pay from what they earn, // over __@t4b* 3 to 5 years__
+--- @mt
+# Can Kay use Chapter 7? Take __@ti4* the means test__
+fork
+- @q1 Are her debts mostly __@q1b consumer debts__? | No > No test
+- @q2 (no) Is her income above __@q2b the state's median__? | @q3 No > __@q3b* She can use Chapter 7__
+- @q4 Can she pay back __@q4b a meaningful part__? | No > She can use Chapter 7
+- @q5 (end) Usually, it is Chapter 13
+```
+
+Now, which chapter? [a1] Canoo made [a1b] electric vans, and in January 2025, it filed under [ti1] Chapter 7. [a2] That means that [a2b] a trustee takes over, and sells what there is. [a3] Canoo said that its assets [a3b] "will be liquidated and claims paid." For a company, that's the end. [del] Delta, the airline, filed under [ti2] Chapter 11, in 2005, [d1] and it [d1b] kept flying. [d2] In Chapter 11, the same people usually stay in charge. They're called [d2b] the debtor in possession. [d3] They write a plan, and [d3b] a court has to confirm it. [d4] Under Delta's plan, the people it owed got shares in the new Delta, and the old shareholders [d4b] got nothing. [thr] And [ti3] Chapter 13 is only for people. [t1] They need [t1b] a regular income, [t2] and debts [t2b] under a limit. [t3] They keep [t3b] what they own, [t4] and pay their creditors over [t4b] 3 to 5 years. [mt] Kay would like to use Chapter 7. Can she? There's [ti4] a means test. [q1] First, are her debts mostly [q1b] consumer debts? They are. A lot of it is credit cards and medical bills. [q2] Next, is her income above [q2b] the state's median? After all those months with no pay, [q3] it isn't, so [q3b] she can use Chapter 7. [q4] If it were, the last question would be whether she can pay back [q4b] a meaningful part. [q5] And if she can, it's usually Chapter 13.
+
+## What goes into the pot (estate)
+
+```screen
+# It all goes into __@ti1* the bankruptcy estate__
+[left 38]
+image estate 1:1 w=480
+[right]
+list plain
+- @e1 Everything she owns // on __@e1b the day she files__
+- @e2 Anything the trustee // can __@e2b get back from somebody else__
+- @e3 Then she takes out // what is __@e3b* exempt__
+--- @cut
+# What does Kay __@ti2 get to keep__?
+cards h=230
+- @k1 ![living-room] Furniture ;; __@k1b* Exempt__
+- @k2 ![camp-gear] Work gear ;; __@k2b* Exempt__
+- @s1 ![snowmobile] Snowmobile ;; Sold: __@s1b=yellow $9,000__
+- @s2 ![piggybank] Savings ;; Taken: __@s2b=yellow $3,000__
+text @hm If she owned a home, __@hmb part of its value__ could be exempt, too
+```
+
+When Kay files, everything goes into [ti1] the bankruptcy estate. [e1] That's what she owns on [e1b] the day she files, [e2] and anything the trustee can [e2b] get back from somebody else. [e3] Then she can take some of it back out, because it's [e3b] exempt. [cut] So what does she [ti2] get to keep? [k1] Her furniture is [k1b] exempt. [k2] So are the tents and ropes that she needs [k2b] for work. [hm] If she owned a home, [hmb] part of its value could be exempt, too. [s1] But she also has a snowmobile. It isn't exempt, so the trustee sells it for [s1b] $9,000. [s2] And from her savings, the trustee takes [s2b] $3,000.
+
+## Money that comes later (after)
+
+```screen
+# Two payments come __@ti1 after she files__
+timeline pad=0 -12..196
+- @f0 0 w=260 __@f0b March 1__ ;; Kay files
+- @f1 33 w=300 __@f1b April 3__ ;; A paycheck: $2,800
+- @f2 80 w=340 __@f2b May 20__ ;; An inheritance: $15,000
+- @f5 180 w=260 __@f5b August 28__ ;; Day 180
+- @f5 span green 0..180 180 days
+note @f3 The paycheck is __@f3b* hers__ ;; @f4 The inheritance __@f4b=yellow goes into the estate__
+--- @three
+# For 180 days, __@ti2 three things__ still come in
+cards h=200
+- @g1 ![will] __@g1b* Inheritance__
+- @g2 ![wedding] __@g2b* Divorce property__
+- @g3 ![insurance] __@g3b* Life insurance__
+list
+- (x@g4) @g4 __@g4b=yellow A gift__
+- (x@g5) @g5 Pay for work that she does __@g5b=yellow after she files__
+--- @pot
+# So how much is __@ti3 in the pot__?
+bridge h=430 $
+- @p1 (start) Snowmobile | ((@p1b 9,000))
+- @p2 Savings | ((@p2b +3,000))
+- @p3 Inheritance | ((@p3b +15,000))
+- @p4 (total) For the creditors | ((@p4b 27,000))
+--- @c13
+# Chapter 13 __@ti4 turns it around__
+[left 34]
+image pay-stubs 1:1 w=430
+[right]
 table | Chapter 7 | Chapter 13
-- @r1 His boat | @r1a Sold | @r1b! He keeps it
-- @r2 His paychecks after filing | @r2a His | @r2b! In the estate
+- @j1 The snowmobile | Sold | @j1b __@j1c* She keeps it__
+- @j2 Later paychecks | Hers | @j2b __@j2c=yellow In the estate__
 ```
 
-Now change the chapter. In Chapter 13, what happens to the boat, and the paychecks? [r1] The boat [r1a] was sold in Chapter 7. [r1b] Here, he keeps it. [r2] The paychecks [r2a] were his. [r2b] Here, they're in the estate, because that's what pays for the plan. The exam likes this one, so find the chapter before you answer.
+[f0] Kay filed on [f0b] March 1. Then two payments come [ti1] after she files. [f1] On April 3, she's back at work, and she gets [f1b] a paycheck for $2,800. [f2] On May 20, her uncle dies, and [f2b] leaves her $15,000. [f3] The paycheck is [f3b] hers. [f4] But the inheritance [f4b] goes into the estate. [f5] For 180 days, up to [f5b] August 28, [three] [ti2] three things still come in. [g1] [g1b] An inheritance, [g2] [g2b] property from a divorce, [g3] and [g3b] life insurance that's paid to her. [g4] [g4b] A gift doesn't come in, [g5] and neither does pay for work that she does [g5b] after she files. [pot] So how much is [ti3] in the pot? [p1] The snowmobile brings [p1b] $9,000. [p2] Add [p2b] $3,000 of savings, [p3] and [p3b] $15,000 from her uncle. [p4] That's [p4b] $27,000 for the people she owes. [c13] Under Chapter 13, it [ti4] turns around. [j1] She'd [j1b] [j1c] keep the snowmobile, [j2] but her later paychecks would [j2b] [j2c] go into the estate, because that's what pays for the plan.
 
-## Try three (try)
+## Which debts go away (debts)
 
 ```screen
-# Who gets each of these?
-[left 62]
-table tight Ava files under Chapter 7 | June 1
-- @d1 A gift from her parents | July 4
-- @d2 Life insurance from her uncle | September 1
-- @d3 Property from her divorce | January 20
+# At the end, she gets __@ti1* a discharge__
+table Kay's debts | Amount | Go away?
+- @x1 Credit cards | $30,000 | @x1b __@x1c* Yes__
+- @x2 Medical bills | 12,000 | @x2b __@x2c* Yes__
+- @x3 Student loan | 18,000 | @x3b __@x3c=yellow No__
+- @x4 Child support | 4,000 | @x4b __@x4c=yellow No__
+- @x5 Income taxes | 11,000 | @x5b __@x5c=black Some of them__
+--- @tax
+# A recent tax stays, and __@ti2 an old one goes__
+timeline pad=0 -3..54
+- @u1 3.5 w=300 __@u1b April 2022__ ;; A return was due: $5,000
+- @u0 14 w=260 March 2023
+- @u2 27.5 w=300 __@u2b April 2024__ ;; A return was due: $6,000
+- @u00 50 w=260 March 2026 ;; Kay files
+- @u0 span green 14..50 __@u0b 3 years before she files__
+list
+- (v@u3) @u3 Due before that: it can __@u3b* go away__
+- (x@u4) @u4 Due since then: it __@u4b=yellow stays__
+- (x@u5) @u5 No return, or a false one: __@u5b=yellow it stays__, however old
+--- @sum
+# So __@ti3 $47,000__ can go away
+stack max=75000 __@z0 Her debts: $75,000__
+- @z1 green 47000 ((@z1b $47,000)) ;; Can be wiped out
+- @z2 gray 28000 ((@z2b=black $28,000)) ;; Student loan, support, // and the recent tax
+list plain
+- @z3 The $27,000 in the pot __@z3b pays some of her debts__
+- @z4 What is left of the $28,000, __@z4b=yellow she still owes__
+--- @srs
+# When a debt is gone, __@ti6 nobody can collect it__
+logo sears
+[left 38]
+image phonecall 1:1 w=480
 [right]
-countdown
---- @ans
-# Is it one of the three, and is it in time?
-timeline 0..260 pad=60
-- @a0 0 June 1
-- @a1 33 ^ July 4
-- @a2 92 ^ September 1
-- @a4 180 November 28
-- @a3 233 ^ January 20
-- @a5 span green 0..180 180 days
-table | One of the three? | In time? | Who gets it
-- @a1 The gift | No | - | Ava
-- @a2 The life insurance | Yes | Yes | The trustee
-- @a3 The divorce property | Yes | No | Ava
-```
-
-Your turn. Ava files under Chapter 7 on June 1. [d1] On July 4, her parents give her $5,000. [d2] On September 1, her uncle dies, and she's the one named on his life insurance. [d3] And on January 20, a court awards her some property in her divorce. Who gets each one, Ava or the trustee? [stop] Stop the video here, and work it out. [pause 8] [ans] Start from June 1, [a0] and ask two things. Is it one of the three, [a5] and is it in time? [a1] A gift isn't one of the three, so it's hers. [a2] Life insurance is, and it came on day 92, so the trustee gets it. [a4] The 180 days end on November 28. [a3] The divorce came after that, so she keeps the property.
-
-## What gets wiped out (discharge)
-
-```screen
-# Some debts are gone, and some follow him home
-stack @all max=75000 Hugo owed $75,000
-- @gone green 47000 $47,000 ;; Discharged
-- @left gray 28000 $28,000 ;; Not discharged
-[left 50]
-table tight Wiped out | He owed
-- @g1 Credit cards | $30,000
-- @g2 Medical bills | 12,000
-- @g3 Old income tax | 5,000
+list plain
+- @b1 Some customers' debts // __@b1b had been wiped out__
+- @b2 It __@b2b=yellow went on collecting__
+- @b3 It agreed to pay a fine: // __@b3b* $60 million__
+small CBS News, February 9, 1999
+--- @oth
+# Four more debts __@ti4=yellow do not go away__
+cards h=280
+- @o1 ![cash] __@o1b=yellow Fraud__ ;; Got by a lie
+- @o2 ![splashed-car] __@o2b=yellow Harm__ ;; On purpose
+- @o3 ![statehouse] __@o3b=yellow Fines__ ;; To the state
+- @o4 ![envelope] __@o4b=yellow Unlisted__ ;; Left off her list
+--- @co
+# A company __@ti5=yellow does not get a discharge__
+[left 38]
+image closed-office 1:1 w=470
 [right]
-table tight Not wiped out | He owed
-- @l1 Student loan | $18,000
-- @l3 Child support | 4,000
-- @l2 Recent income tax | 6,000
+big @o5 In Chapter 7, // only __@o5b* people__ get one
+list plain
+- @o6 The company's property is sold, // and __@o6b it goes out of business__
+- @o7 The rest is not paid, // unless __@o7b=yellow somebody else signed for it__
 ```
 
-[all] The pot won't cover $75,000. So what about the rest? At the end, Hugo gets a discharge, and he no longer owes most of his old debts. [gone] [g1] The credit cards [g2] and the medical bills are the easy ones. Whatever's left on those is wiped out. [g3] So is some old tax. [left] But with some debts, whatever's left comes out the other side with him. [l1] Student loans usually do, unless paying them would be an undue hardship. [l3] Child support and alimony always do. [l2] And tax can go either way.
+What about the $75,000 that she owes? At the end of the case, Kay gets [ti1] a discharge, and most of her debts go away. [x1] Her credit cards [x1b] [x1c] do, [x2] and so [x2b] [x2c] do her medical bills. [x3] Her student loan [x3b] [x3c] doesn't, unless paying it would be an undue hardship. [x4] Child support [x4b] [x4c] doesn't. [x5] And there are [x5b] [x5c] income taxes, from two different years. [tax] For taxes, [u00] go back [u0] [u0b] 3 years from the day she files. [u1] One of her returns was due in [u1b] April 2022, and she filed it on time. [u3] That's before the 3 years, so [ti2] [u3b] that tax can go away. [u2] The other one was due in [u2b] April 2024. [u4] That's recent, so it [u4b] stays. [u5] And if she never filed a return, or filed a false one, [u5b] the tax stays, however old it is. [sum] So out of [z0] $75,000, [ti3] [z1] about two thirds, [z1b] $47,000, can be wiped out. [z2] The other [z2b] $28,000 can't. [z3] The $27,000 in the pot [z3b] pays some of her debts, [z4] and whatever is left of that $28,000, [z4b] she still owes. [srs] And when a debt is gone, it's gone: [ti6] nobody can try to collect it. [b1] Some of Sears's credit card customers had [b1b] their debts wiped out in bankruptcy, [b2] and Sears [b2b] went on collecting. [b3] In 1999, the news was that it had agreed to pay a fine of [b3b] $60 million. [oth] Four more kinds of debt [ti4] don't go away. [o1] [o1b] Money she got by fraud, [o2] [o2b] harm that she did on purpose, [o3] [o3b] fines, [o4] and debts that she [o4b] left off her list. [co] And what about a company, like Canoo? [o5] In Chapter 7, only [o5b] people get a discharge, so [ti5] a company doesn't. [o6] Its property is sold, and [o6b] it goes out of business. [o7] The rest of its debts just aren't paid, unless [o7b] somebody else signed for them.
 
-## Which taxes survive (tax)
+## One debt she wants to pay (promise)
 
 ```screen
-# For income tax, count back three years
-timeline -6..0 pad=170
-- @t1 -4.9 Five years ago ;; Return filed on time
-- @t2 -0.9 Last April ;; Return filed on time
-- @file 0 ^ March 1
-- @t3 span gray -6..-3 Discharged
-- @t4 span green -3..0 Still owed
-table The return was due | Filed? | The tax is
-- @t2 Last April | On time | Still owed
-- @t1 Five years ago | On time | Discharged
-- @s2 Five years ago | Never | ==@s2+0.5 Still owed==
---- @more
-# Three more that survive
-table What he owes | Such as
-- @s1 Debts from wrongdoing | Fraud, or hurting somebody on purpose
-- @s4 Fines and penalties | A fine from the city
-- @s3 Debts he never listed | A loan from a friend
+# Kay wants to __@ti1 keep her car__
+[left 38]
+image kay-car 1:1 w=500
+[right]
+big @c0 She still owes __@c0b* $8,000__ on it
+list plain
+- @c1 After the discharge, // the lender could __@c1b=yellow take it__
+- @c2 So she signs // __@c2b* a reaffirmation agreement__
+- @c3 Now she owes the $8,000 // __@c3b=yellow as if she had never filed__
+--- @rul
+# It counts only with __@ti2 three things__
+list numbers
+- @r1 She signs it __@r1b* before the discharge__
+- @r2 It is __@r2b* filed with the court__
+- @r3 __@r3b* A lawyer__ says that she understands it, // and that it is not an undue hardship
+note @r4 No lawyer? Then for most consumer debts, __@r4b a judge has to approve it__
+--- @chg
+# And she can __@ti3 change her mind__
+timeline 0..70 pad=60
+- @m1 5 w=300 __@m1b May 1__ ;; Filed with the court
+- @m2 45 w=300 __@m2b June 10__ ;; The discharge
+- @m4 65 w=300 __@m4b* June 30__ ;; Her last day
+- @m3 span green 5..65 __@m3b 60 days__
+text @m5 Until the discharge, or 60 days after it is filed, // __@m5b* whichever is later__
 ```
 
-[file] Go to the day he filed, and count back three years. [t4] If the return was due inside those three years, the tax survives. [t2] One of Hugo's was due last April, so that one survives. [t3] If it was due before that, [t1] and he filed on time, it's gone. That's the $5,000 from five years ago. [s2] But if he never filed the return, or filed a false one, he owes that tax however old it is. [more] And a few other debts survive. [s1] Money he got by fraud, or owes for hurting somebody on purpose. [s4] Fines that he owes to a government. [s3] And a debt that he left off his list.
+There's one debt that Kay doesn't want to lose, because she wants to [ti1] keep her car. [c0] She still owes [c0b] $8,000 on it. [c1] If the discharge takes that debt away, the lender could still [c1b] take the car. [c2] So she signs [c2b] a reaffirmation agreement. [c3] Now she owes the $8,000 [c3b] as if she had never filed. [rul] That's a big promise, so it counts only with [ti2] three things. [r1] She has to sign it [r1b] before the discharge. [r2] It has to be [r2b] filed with the court. [r3] And [r3b] a lawyer has to say that she understands it, and that it isn't an undue hardship. [r4] If she has no lawyer, then for most consumer debts, [r4b] a judge has to approve it. [chg] And she can still [ti3] change her mind. [m1] Say that it's filed on [m1b] May 1, [m2] and the discharge comes on [m2b] June 10. [m5] She has until the discharge, [m3] or [m3b] 60 days after it was filed, [m5b] whichever is later. [m4] So her last day is [m4b] June 30.
 
-## No discharge at all (denied)
+## What hiding something can cost (hide)
 
 ```screen
-# A discharge is not for everybody
-table Who | Discharge in Chapter 7?
-- @d1 A corporation or a partnership | @d1b No, only individuals
-- @d2 Someone who hid property | @d2 A court can deny it
-- @d3 Someone who had one in the past 8 years | @d3 No, not yet
-note @re To keep a car, he can ==@re2 reaffirm== the loan ;; Before the discharge, and filed with the court
+# Kay __@ti1=yellow hides the snowmobile__
+[left 46]
+image hidden-snowmobile 3:2 w=640
+[right]
+stack @w1 max=47000 What she tries to save
+- @w1 gray 9000 __@w1b $9,000__
+stack @w2 max=47000 What she can lose
+- @w2 green 47000 __@w2b $47,000__ ;; The debts that // would have gone away
+text @w3 She can lose __@w3b=yellow the whole discharge__
+--- @gr
+# Other things can __@ti2=yellow cost her the discharge__
+cards h=230
+- @y1 ![gift] __@y1b Giving things away__ ;; To keep them from // the people she owes
+- @y2 ![search] __@y2b No explanation__ ;; For something // that is missing
+- @y3 ![calendar] __@y3b Too soon__ ;; A Chapter 7 discharge // in the last 8 years
+--- @egt
+# The 8 years run __@ti3 from filing to filing__
+timeline -1..10 pad=40
+- @t1 0 w=320 __@t1b March 2026__ ;; She files this case
+- @t2 8 w=320 __@t2b March 2034__ ;; She can file for // a new discharge
+- @t2 span gray 0..8 __@t3=yellow No second Chapter 7 discharge__
+text @t4 It does not start on __@t4b=yellow the day of the discharge__
 ```
 
-And some don't get a discharge at all. [d1] In Chapter 7, a corporation [d1b] never does. It's sold off, and it closes. [d2] A person who hid property can lose the whole discharge, [d3] and somebody who had a Chapter 7 discharge in the past 8 years can't get another one yet. [re] It can also go the other way. Say that Hugo has a car loan, and he wants to keep paying it, so that he can keep the car. He can agree to owe it again, [re2] in a reaffirmation agreement. He has to make it before the discharge. And he can change his mind until the discharge, or until 60 days after it's filed with the court, whichever is later.
+Now go back to the snowmobile. Say that Kay [ti1] hides it in the woods, and tells the trustee that it's gone. [w1] She's trying to save [w1b] $9,000. [w2] But the debts that would have gone away were [w2b] $47,000. [w3] And she can lose [w3b] the whole discharge, not only a part of it. [gr] A few other things can [ti2] cost her the discharge, too. [y1] [y1b] Giving property away, to keep it from the people she owes. [y2] Having [y2b] no explanation for something that's missing. [y3] Or coming back [y3b] too soon. [egt] After a Chapter 7 discharge, there's no second one for 8 years, and that runs [ti3] from filing to filing. [t1] Kay filed this case in [t1b] March 2026. [t2] So for [t3] another Chapter 7 discharge, she can't file until [t2b] March 2034. [t4] The 8 years don't start on [t4b] the day of the discharge.
 
-## All of it on one screen (recap)
+## The whole thing on one screen (recap)
 
 ```screen
-# Chapter, then property, then debts
+# What does she keep, and __@ti1 what does she still owe__?
 recap
-- @r1 Chapter 7, 11, or 13 | @r1b What you own, a plan, what you earn
-- @r2 In the estate | @r2b What he had on the day he filed
-- @r3 And for 180 days | @r3b Inheritance, divorce, life insurance
-- @r4 Still owed after | @r4b Family, school, recent tax, wrongdoing
+- @r1 :user: Who starts it | You, or __@r1b* the people you owe__
+- @r2 :tag: Chapter 7 | __@r2b* Sells__ what you own
+- @r3 :plane: Chapter 11 | The business __@r3b* keeps running__
+- @r4 :calendar-days: Chapter 13 | Pays from __@r4b* what you earn__
+- @r5 :mail: It comes within 180 days | __@r5b* Three things__ go in
+- @r6 :receipt: These debts stay | __@r6b* Support, student loans, recent taxes__
 ```
 
-So take it in order. [r1] First, which chapter? [r1b] That tells you where the money comes from. [r2] Then, what's in the estate? [r2b] In Chapter 7, it's what the debtor had on the day of filing. [r3] And for 180 days after that, [r3b] three more things can come in. [r4] Then, which debts are still there at the end? [r4b] Family, school, recent tax, and wrongdoing.
-
-## One from the book (question)
-
-Here's one from the book. Ava gets her Chapter 7 discharge, and you have four of her debts. Three of them are still there. Find the one that's gone. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The older tax is the one that goes
-[left 42]
-table The debt | After
-- @a Child support | Still owed
-- @b Injury, on purpose | Still owed
-- @c Tax, 4 years | ==@c2 Gone==
-- @d Tax, 18 months | Still owed
-[right]
-answers
-- @x1 Child support that was 6 months...
-- @x2 A judgment for injuries...
-- @ok Income tax on a return she filed on time, due 4...
-- @x3 Income tax on a return she filed on time, due 18...
-```
-
-[a] Child support is out right away. [x1] It never goes, whether it's 6 months late or 6 years. [b] The judgment sounds like any other debt, but look at the word "deliberately." [x2] She did it on purpose, so she still owes it. That leaves two taxes, and the only difference is the date. [d] One return was due 18 months before she filed. [x3] That's inside the three years, so the tax survives. [c] The other one was due 4 years before, and she filed it on time. [ok] So it's outside the three years, [c2] and it's gone.
+So in every case, ask what she keeps, and [ti1] what she still owes. [r1] A case can be started by you, or by [r1b] the people you owe. [r2] Chapter 7 [r2b] sells what you own. [r3] In Chapter 11, the business [r3b] keeps running. [r4] Chapter 13 pays from [r4b] what you earn. [r5] For 180 days, [r5b] three things still come in: an inheritance, a divorce settlement, and life insurance. [r6] And [r6b] support, most student loans, and recent taxes are still there when it's over.
 
 ## Where to go next (outro)
 
-So the day of filing splits everything in two. Just watch for what sneaks across the line. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you check a letter to somebody like Hugo. [next] In the next video, a whole company goes under, and we'll hand out its last $126,850, one creditor at a time. [date] See you there.
+So Kay starts again with her tents, her car, and a lot less to pay. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a letter to somebody who's just been through this. [next] In the next video, a whole company goes under. We'll hand out its last $126,850, one creditor at a time. [date] See you there.
