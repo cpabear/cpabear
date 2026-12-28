@@ -45,6 +45,7 @@ def one(name):
     run = subprocess.run([sys.executable, "narrate.py", f"{sec}/{folder}", "--draft"], cwd=V, capture_output=True, text=True); out = run.stdout + run.stderr
     lines = [l for l in out.splitlines() if re.match(r"\s*(problem|note)", l)] or ([] if run.returncode == 0 else out.splitlines()[-6:])
     fix += [l.strip() for l in lines if not l.strip().startswith("note")]
+    if run.returncode and all(l.strip().startswith("note") for l in lines): fix += [l.strip() for l in out.splitlines()[-6:] if l.strip()] # the build stopped with no message of its own, so the sheets are old
     look += [l.strip() for l in lines if l.strip().startswith("note") and "no picture yet" not in l]
     for c, what in BAD.items():
         for m in re.finditer(re.escape(c), text): fix.append(f"{what} at line {text[:m.start()].count(chr(10)) + 1}")
