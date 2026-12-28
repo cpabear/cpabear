@@ -121,7 +121,7 @@ cpabear/
 │   ├── bar/                  # The BAR series, laid out the same way
 │   ├── isc/                  # The ISC series, laid out the same way
 │   ├── tcp/                  # The TCP series, laid out the same way
-│   ├── kit/                  # What every video shares: its look, motion, fonts, pictures, and opening music, and the pen that marks what the voice is on
+│   ├── kit/                  # What every video shares: its look, motion, fonts, pictures, and opening music. The code that draws what is on the slides is in packages/core/src/drawing
 │   ├── pictures/             # The 3D pictures that every video may use, and pictures.json, which says what each shows
 │   ├── music/                # Full tracks of music, kept for the videos to use later (see its README)
 │   └── logos/                # The logos of the real companies that the videos talk about, which belong to those companies (see its README)
@@ -146,6 +146,7 @@ cpabear/
 packages/core/src/
 ├── account/protocol.ts       # What the account and admin pages and the Worker send each other, and account/videos.ts for the videos' review page
 ├── ask-ai/                   # Ask AI: what the panel and the Worker send each other (protocol.ts), the suggested questions (presets.ts, memory-aids.ts), which sections it reads (reading.ts), and saved answers (saved.ts)
+├── drawing/                  # Tables, charts, diagrams, and the pen's marks, drawn from a few lines of text, for the videos' slides and the book (see Drawings, below)
 ├── flashcards/               # A card's address, the study view's, and the shapes of the cards the build writes (types.ts)
 ├── practice/session.ts       # A practice session, as its address holds it
 ├── simulation/               # Task-based simulations: their types, number format, markup, responses and grading, and how they read as text
@@ -164,6 +165,10 @@ packages/core/src/
 - **No React, browser, Worker, or Node.js APIs.** Its type check gives it the language alone (`packages/core/tsconfig.json`), so `document` or `process` there fails `npm run typecheck`. `globals.d.ts` declares the few globals that browsers, the Worker, and Expo all have.
 - **No build step.** The package's `exports` point at its TypeScript, which each bundler compiles with its own code. It has no `index.ts`, so nothing loads more than it imports.
 - **What goes there.** Move a module in when a second part of the project needs it, not before. Components, stylesheets, and anything about the window stay in `src/`.
+- **Drawings.** `drawing/` turns a block of text, such as `stack max=2000 Price` with its items, into HTML and SVG as strings. `videos/build.mjs` draws every slide with it. `videos/README.md` says how to write each block, and `videos/kit/kit.css` has the styles that they need.
+  - **Finding your way.** `blocks.ts` lists every block by name. `page.ts` is what a drawing needs from whoever wants it: a `Page`, which finds the icons, pictures, and logos, takes the messages, and, in a video, has a `Clock`. With no clock, a drawing accepts its cues and ignores them: it shows everything at once and writes no `data-t`. `strokes.ts` keeps the pen's marks: one on words carries `data-stroke`, and the page measures the words and calls `ink`.
+  - **Imports end in `.ts`.** `node videos/build.mjs` runs these files as they are, by leaving out their types (Node.js 22.18 or later). So a file there imports another by its full name (`"./cues.ts"`), and uses no TypeScript that has to be turned into code, such as an `enum`. A type check that reads them needs `allowImportingTsExtensions`.
+  - **A change there changes the videos.** Merging one renders every video again (`fingerprint` in `videos/tools/chapters.py`), so build a few of them first and look at their sheets.
 
 ### The site
 

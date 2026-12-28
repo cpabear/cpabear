@@ -2,7 +2,8 @@
   // Type checking for the code the site, the Worker, and the apps share (npm
   // run typecheck). It has the language's own types and nothing else, so code
   // that needs a browser, the Worker's runtime, or Node.js fails here.
-  // src/globals.d.ts declares the few globals that all of them have.
+  // src/globals.d.ts declares the few globals that all of them have. Imports
+  // may end in .ts, as those in src/drawing do, which Node also runs as it is.
   "compilerOptions": {
     "target": "es2023",
     "module": "esnext",
@@ -11,6 +12,7 @@
     "types": [],
     "strict": true,
     "noEmit": true,
+    "allowImportingTsExtensions": true,
     "skipLibCheck": true,
     "isolatedModules": true,
     "verbatimModuleSyntax": true

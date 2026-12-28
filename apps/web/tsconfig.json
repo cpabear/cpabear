@@ -5,6 +5,9 @@
     // TypeScript 7 removed `baseUrl`, which @docusaurus/tsconfig still sets.
     // Unset it and resolve the `@site` alias relative to this file instead.
     "baseUrl": null,
+    // packages/core/src/drawing imports its files by their full names, so that
+    // Node can run them as they are.
+    "allowImportingTsExtensions": true,
     "paths": {
       "@site/*": ["./*"]
     }

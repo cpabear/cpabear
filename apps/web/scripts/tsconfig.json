@@ -10,6 +10,9 @@
     "types": ["node", "@cloudflare/workers-types"],
     "strict": true,
     "noEmit": true,
+    // packages/core/src/drawing imports its files by their full names, so that
+    // Node can run them as they are.
+    "allowImportingTsExtensions": true,
     "skipLibCheck": true,
     "isolatedModules": true,
     "verbatimModuleSyntax": true

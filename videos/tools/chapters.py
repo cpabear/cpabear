@@ -19,6 +19,7 @@ from pathlib import Path
 import soundfile as sf
 import numpy as np
 VIDEOS = Path(__file__).resolve().parent.parent; REPO = VIDEOS.parent; OUT = VIDEOS / "build/chapters"
+DRAWINGS = "packages/core/src/drawing"  # the code that draws what is on the slides, which the book shares
 sys.path[:0] = [str(VIDEOS), str(VIDEOS / "tools")]
 import narrate, voices
 NARRATION = Path(os.environ.get("NARRATION") or REPO.parent / "narration")
@@ -84,11 +85,16 @@ def pictured(script):
     return {name.split()[0] for found in re.findall(r"!\[([^\]]+)\]|^(?:\s*- )?image (?:@\S+ )?([\w-]+)|\b(?:name|picture)=\"([\w-]+)\"|\bcut=([\w-]+)", script, re.M) for name in found if name}
 
 
+def tracked():
+    """Git's hash of each file that a video may be made from, by its path."""
+    return {line.split("\t")[1]: line.split()[2] for line in read("git", "-C", REPO, "ls-tree", "-r", "HEAD", "videos", DRAWINGS, "apps/web/static/img").splitlines()}
+
+
 def fingerprint(chapter, blobs, asked):
-    """A hash of everything a chapter's video is made from: the scripts, captions, pictures, and logos, the words' recordings, the questions, and the kit.
+    """A hash of everything a chapter's video is made from: the scripts, captions, pictures, and logos, the words' recordings, the questions, the kit, and the drawings.
     narrate.py is left out, since what it decides, the times, shows in the captions it writes."""
     section, parts = chapter["section"], [JOINED, chapter["next"] and [chapter["next"]["number"], chapter["next"]["title"]]]
-    parts += [blobs[p] for p in sorted(blobs) if p.startswith("videos/kit/") or p in ("videos/build.mjs", "videos/render.mjs")]
+    parts += [blobs[p] for p in sorted(blobs) if p.startswith("videos/kit/") or p in ("videos/build.mjs", "videos/render.mjs") or (p.startswith(f"{DRAWINGS}/") and not p.endswith(".test.ts"))]
     for v in chapter["videos"]:
         folder = f"videos/{section}/{v['folder']}"; script = (REPO / folder / "script.md").read_text()
         meta = dict(re.findall(r"^(\w+): *(.*)$", script.split("---\n")[1], re.M))
@@ -149,7 +155,7 @@ def tell(name, value):
 
 def plan(names, force):
     recorded = set(read("git", "-C", NARRATION, "ls-tree", "-r", "--name-only", "HEAD").splitlines())
-    blobs = {line.split("\t")[1]: line.split()[2] for line in read("git", "-C", REPO, "ls-tree", "-r", "HEAD", "videos", "apps/web/static/img").splitlines()}
+    blobs = tracked()
     asked, todo, waiting, have = questions(), [], [], {}
     for c in chosen(names):
         if missing := unvoiced(c, recorded): waiting.append((c, missing)); continue
