@@ -74,6 +74,10 @@ export default function PickerPage({
           section={section.id}
           title={`${code} flashcards`}
           lead="The key ideas of every chapter, all free: a term or a short question on the front and its answer on the back. Study the whole section, a few chapters, or just one."
+          quickStart={{
+            to: studyUrl(section.id, seed),
+            detail: `All ${plural(total, "card")}, shuffled`,
+          }}
         />
         <SectionTabs
           current={section.id}
