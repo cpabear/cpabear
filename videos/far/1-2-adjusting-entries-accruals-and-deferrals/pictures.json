@@ -1,21 +1,5 @@
 {
-  "season-pass": {
-    "shape": "square",
-    "bears": ["panda", "brown"],
-    "shows": "The small wooden ticket window of a movie theater, with a green and white striped awning over it. A giant panda in a green vest and a gray bow tie leans out of the window and hands one plain green card to a brown bear in a gray sweater, who stands in front of it, side on, and takes the card with one paw. The whole window and both bears fit inside the picture with empty space around them. No sign and no words."
-  },
-  "popcorn-shift": {
-    "shape": "square",
-    "bears": ["panda"],
-    "shows": "A giant panda in a green vest and a gray bow tie sweeps up spilled popcorn with a wooden broom, in front of one short row of three gray movie theater seats. A gray and white striped popcorn bucket lies on its side on the floor. No words."
-  },
-  "forgotten-tool": {
-    "shape": "square",
-    "shows": "A big charcoal movie projector with two round film reels stands forgotten under a gray dust sheet that covers half of it, in a corner between two low white walls, with a small gray cobweb between the projector and the wall. No words."
-  },
-  "refile": {
-    "shape": "square",
-    "bears": ["panda"],
-    "shows": "A giant panda in a green vest and a gray bow tie stands at a gray filing cabinet with two open drawers. It takes one white sheet of paper out of the upper drawer with one paw and is about to put it into the lower drawer, where there is a gap between green folders. No words and no labels."
-  }
+  "season-pass": {"shape": "square", "bears": ["panda", "brown"], "shows": "The small wooden ticket window of a movie theater, with a green and white striped awning over it. A giant panda in a green vest and a gray bow tie leans out of the window and hands one plain green card to a brown bear in a gray sweater, who stands in front of it, side on, and takes the card with one paw. The whole window and both bears fit inside the picture with empty space around them. No sign and no words."},
+  "popcorn-shift": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a green vest and a gray bow tie sweeps up spilled popcorn with a wooden broom, in front of one short row of three gray movie theater seats. A gray and white striped popcorn bucket lies on its side on the floor. No words."},
+  "forgotten-tool": {"shape": "square", "shows": "A big charcoal movie projector with two round film reels stands forgotten under a gray dust sheet that covers half of it, in a corner between two low white walls, with a small gray cobweb between the projector and the wall. No words."}
 }

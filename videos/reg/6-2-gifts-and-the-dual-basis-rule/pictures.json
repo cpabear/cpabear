@@ -1,5 +1,4 @@
 {
-  "exercise-bike": {"shape": "square", "shows": "One plain indoor exercise bike, charcoal with a green seat and green handlebars, standing on a small gray tile, with a folded white towel and a green water bottle on the floor beside it. No screen, no logos, and no words."},
   "spouse-gift": {"shape": "square", "heads": [[0.815, 0.085]], "bears": ["brown", "panda"], "shows": "A small round kitchen table with two cups of tea on it. On the left sits a brown bear in a green sweater, who slides one large white stock certificate with a green border across the table to a giant panda in a gray sweater, who sits on the right and reaches out for it."},
   "spouse-sale": {"shape": "square", "bears": ["brown", "panda"], "shows": "The same small round kitchen table. On the left, a brown bear in a green sweater holds out one large white stock certificate with a green border. On the right, a giant panda in a gray sweater holds out a neat bundle of green banknotes to pay for it. Each reaches for what the other holds."}
 }

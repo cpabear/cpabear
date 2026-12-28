@@ -1,5 +1,4 @@
 {
   "speaker-shop": {"shape": "square", "bears": ["panda"], "shows": "A tiny electronics shop, open at the front like a stage set, on a small tile. Behind a low wooden counter stands a giant panda in a green apron with its chin on one paw, looking at a wide wall shelf that is full of identical plain gray speakers, each with one round black cone. No customers, no price tags, no logos, and no words."},
-  "headphones": {"shape": "square", "shows": "One pair of large over-ear headphones, charcoal with green ear cushions, hanging on a simple wooden headphone stand on a small gray tile. No logo and no words."},
   "balloon-room": {"shape": "square", "shows": "A small empty room, cut open at the front and at one side like a doll's house, with a thick flat gray ceiling, plain white back walls, and a thick green floor. One round green balloon with a short white string floats in the air exactly halfway between the ceiling and the floor, with clear space above and below it. The whole room fits inside the picture with empty space around it. No furniture, no bears, no numbers, and no words."}
 }

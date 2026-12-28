@@ -1,5 +1,4 @@
 {
   "vera": {"shape": "square", "heads": [[0.6, 0.02]], "bears": ["polar"], "shows": "An old polar bear with small round glasses and a green cardigan sits on a round stool at a small brown upright piano, seen from the side, with its paws on the keys and one sheet of plain gray lines on the music stand."},
-  "amos": {"shape": "square", "heads": [[0.6, 0.03]], "bears": ["panda"], "shows": "An old giant panda in a gray flat cap and a green vest sits on a wooden park bench and feeds two small gray pigeons from a white paper bag."},
   "annuity-desk": {"shape": "square", "bears": ["polar", "brown"], "shows": "An old polar bear with small round glasses and a green cardigan sits at a small wooden desk and pushes a tall stack of green banknotes across it. On the other side, a brown bear in a gray suit hands over one white paper with plain gray lines and a round green seal."}
 }
