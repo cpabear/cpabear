@@ -13,13 +13,13 @@ years: as recorded
 ```screen
 # The tax law puts workers in __@ti1 two groups__
 cards h=320
-- @emp ![mia] __@emp+0.2 Employee__ ;; The business // __@h1 controls how__ the work is done
-- @con ![owen] __@con+0.2 Independent contractor__ ;; __@h0 Runs a business__, // and promises __@h2 a result__
+- @emp ![mia] __@emp+0.2 Employee__ ;; The business // __@h1* controls how__ the work is done
+- @con ![owen] __@con+0.2 Independent contractor__ ;; __@h0 Runs a business__, // and promises __@h2* a result__
 --- @matters
 # It matters because of __@ti2 the payroll taxes__
 table What the business does | Employee | Contractor
-- @held Withholds tax from the pay | @held __@held+0.3 Yes__ | @nei __@nei+0.3=yellow No__
-- @adds Adds some tax of its own | @adds __@adds+0.3 Yes__ | @nei __@nei+0.3=yellow No__
+- @held Withholds tax from the pay | @held __@held+0.3* Yes__ | @nei __@nei+0.3=yellow No__
+- @adds Adds some tax of its own | @adds __@adds+0.3* Yes__ | @nei __@nei+0.3=yellow No__
 --- @uber
 # One word matters a lot to __@ti3 Uber__
 logo uber
@@ -91,7 +91,7 @@ svg h=626
 <g data-at="fut" data-fx="sweep"><bar x="602" y="486" width="26" height="52" class="green" /></g><g data-at="fut+0.4"><text x="602" y="582">The first $7,000</text></g>
 --- @frate
 # FUTA is usually 0.6%
-table On __@s5 the first $7,000__ of a worker's wages | Rate
+table On __@s5* the first $7,000__ of a worker's wages | Rate
 - @frate The federal rate | ((@six=black 6.0%))
 - @crd Less __@crd+0.4 a credit for state unemployment tax__ | (5.4%)
 - (total) @fur What Grizzly pays | ((@s6 0.6%))
@@ -125,7 +125,7 @@ table Grizzly pays | On wages of | Tax
 - @w2 Medicare, __@p14 1.45%__ | ((@w2a 220,000)) | 3,190
 - @w3 FUTA, 0.6% | 7,000 | ((@w3a 42))
 - (total) @w4 Grizzly's tax | | ((@w4a $14,671))
-note @w5 The __@w5a=yellow extra 0.9%__ is not here ;; It is $180, on __@l20 the last $20,000__, and __@w6 it comes out of the CEO's own pay__.
+note @w5 The __@w5a=yellow* extra 0.9%__ is not here ;; It is $180, on __@l20 the last $20,000__, and __@w6 it comes out of the CEO's own pay__.
 ```
 
 Now try bigger numbers, where [ti1] the limits matter. [pay] Grizzly's CEO earns [p220] $220,000 in 2026. [much] How much payroll tax does Grizzly pay on that one salary? [w0] Take the taxes one at a time. [w1] Social Security stops at the limit, so it's [p62] 6.2% of [w1a] $184,500. [w2] Medicare doesn't stop, so it's [p14] 1.45% of all [w2a] $220,000. [w3] And FUTA is the same [w3a] $42. [w4] That's [w4a] $14,671. [w5] The mistake here is to add [w5a] the 0.9%. [l20] The wages did pass $200,000, but that part is the CEO's, and [w6] it comes out of the paycheck.
@@ -140,7 +140,7 @@ doc Agreement ;; Grizzly Inc. and Mia
 - @doc Pay | $30 an hour
 - @doc Status | __@lab=line Contractor__
 [right]
-cap @real What __@g0 really happens__
+cap @real What __@g0* really happens__
 list
 - @f1 She works __@g1 9 to 5__, // in Grizzly's studio
 - @f2 Grizzly __@g2 taught her how__ // to light a tent
@@ -170,7 +170,7 @@ image van 4:3 w=520
 [right]
 big @drv About __@n23 2,300 full-time drivers__ // in California, 2000 to 2007
 list plain
-- @call They were __@call+0.4 called contractors__
+- @call They were __@call+0.4* called contractors__
 - @agr And on paper, nobody could set // __@d8 their hours__, or their route
 --- @s1
 # But FedEx controlled how they worked
@@ -193,7 +193,7 @@ logo fedex
 [left 38]
 image gavel 1:1 w=470
 [right]
-big @hold2 In 2014: __@hold2+0.6 employees__
+big @hold2 In 2014: __@hold2+0.6* employees__
 list plain
 - @cal It used __@cal+0.4 California's test__, // not the IRS's
 - @same But both ask who can control // __@same2 how the work is done__
@@ -223,16 +223,16 @@ list plain
 --- @be
 # The same pictures, but a different job
 table The evidence | Mia | Owen
-- @be __@bhc Behavioral control__ | @be1 __@i7 Shown how__ to do it | @be2 __@i8 Decides how__ to do it
-- @fi __@fnc Financial control__ | @fi1 Paid __@i1 by the hour__ | @fi2 Paid __@i2 a flat fee__, // and buys __@ocl his own cameras__
-- @re __@rls The relationship__ | @re1 __@i3 No end date__ | @re2 __@i4 One project__, // and __@otc other clients__
+- @be __@bhc* Behavioral control__ | @be1 __@i7 Shown how__ to do it | @be2 __@i8 Decides how__ to do it
+- @fi __@fnc* Financial control__ | @fi1 Paid __@i1 by the hour__ | @fi2 Paid __@i2 a flat fee__, // and buys __@ocl his own cameras__
+- @re __@rls* The relationship__ | @re1 __@i3 No end date__ | @re2 __@i4 One project__, // and __@otc other clients__
 - @so __@so=arrow So Grizzly has__ | @so An employee | @so __@so+0.3 A contractor__
 --- @red
 # Now __@ti2 change one fact__
 big @i0 "__@i0=line A red tent, by a lake, by June 1__"
 buckets h=170
 - @i5 ![redtent] What Grizzly gets
-  - @i5 That is __@i5+0.3 only the result__
+  - @i5 That is __@i5+0.3* only the result__
 - @i6 ![owen] How Owen gets there
   - @i6 That is __@i6+0.3 still up to him__
 text @ss8 Not sure which one somebody is? __@irs Ask the IRS__, on __@form Form SS-8__.
@@ -257,7 +257,7 @@ list plain
 logo microsoft
 buckets h=230
 - @m3 ![audit] __@m3+0.2 The IRS audit__
-  - @emp4 Many of them were __@c2c employees__
+  - @emp4 Many of them were __@c2c* employees__
   - @wh So Microsoft should // have __@wht withheld tax__
 - @m4 ![courthouse] __@m4+0.9 The court, in 1997__
   - @ben Then what about // __@ebf the employee benefits__?
@@ -282,14 +282,14 @@ image gavel 1:1 w=470
 [right]
 big @cong Congress __@ald already decided__
 list plain
-- @first The first group: // __@first+0.8 statutory employees__
+- @first The first group: // __@first+0.8* statutory employees__
 - @four There are __@four+0.3 four kinds__
 --- @a1
 # Statutory employees: the test does not matter
 cards h=230
 - @a1 ![insurance] __@lia Life insurance // agent__ ;; Full time
 - @a2 ![salesperson] __@tsp Traveling // salesperson__ ;; Full time, with // orders from // businesses
-- @a3 ![driver] __@a3+0.2 Delivery driver__ ;; Food, laundry, or drinks __@mlk=yellow other than milk__
+- @a3 ![driver] __@a3+0.2 Delivery driver__ ;; Food, laundry, or drinks __@mlk=yellow* other than milk__
 - @a4 ![home] __@whm Home worker__ ;; Your materials, made __@l6 your way__
 --- @own
 # Four jobs, and one set of rules
@@ -299,7 +299,7 @@ buckets h=200
   - @keep And __@keep+0.2 keeps doing it__
   - @mon With __@mon+0.2 little of their own money__ in it, // apart from a car or a truck
 - @a5 ![boss] The business
-  - @a5 Handles __@a6 FICA__, both halves
+  - @a5 Handles __@a6* FICA__, both halves
   - @l1 Withholds __@l1=yellow no income tax__
 --- @box
 # Part employee, part contractor
@@ -317,8 +317,8 @@ cards h=320
 image contract 1:1 w=460
 [right]
 list numbers
-- @l2 Pay __@l2+0.2 by the sale__, not by the hour
-- @l3 A __@l3+0.2 written__ __@cdm contract__ that says // __@l4 not an employee__
+- @l2 Pay __@l2+0.2* by the sale__, not by the hour
+- @l3 A __@l3+0.2* written__ __@cdm contract__ that says // __@l4* not an employee__
 text @self Then they are __@self+0.6 self-employed__, // __@tr even if the business trains them__
 ```
 
@@ -332,11 +332,11 @@ buckets h=210
 - @e ![mia] For Mia, an employee
   - @e1 Withhold __@t1 income tax and FICA__
   - @e2 Pay __@t2 its share of FICA__, and FUTA
-  - @e3 Give her a __@t3 Form W-2__
+  - @e3 Give her a __@t3* Form W-2__
 - @c ![owen] For Owen, a contractor
   - @c1 Withhold __@t4 nothing__
   - @c2 Pay __@t5 no payroll tax__
-  - @c3 Report it on __@t6 Form 1099-NEC__, // from __@lim $2,000__ up, not __@old=yellow $600__
+  - @c3 Report it on __@t6* Form 1099-NEC__, // from __@lim* $2,000__ up, not __@old=yellow $600__
 --- @w
 # What if Grizzly __@w+0.6 treats Mia like Owen__?
 [left 38]
@@ -356,12 +356,12 @@ That decides [ti1] what Grizzly has to do. [e] For Mia, [e1] it withholds [t1] i
 ```screen
 # Who pays what?
 recap
-- @r1 FICA, 7.65% each | __@r1+0.3 Both sides__
-- @r2 The 0.9%, over $200,000 | Only the __@r2+0.4 employee__
-- @r3 FUTA, on the first $7,000 | Only the __@r3+0.4 employer__
-- @r4 Self-employment tax, 15.3% | Only the __@r4+0.4 contractor__
-- @r5 Employee or contractor? | Who __@z5 controls how__ the work is done
-- @r6 Decided by law | __@r6+0.4 Four are employees__ for FICA, and two never are
+- @r1 :users: FICA, 7.65% each | __@r1+0.3* Both sides__
+- @r2 :circle-plus: The 0.9%, over $200,000 | Only the __@r2+0.4* employee__
+- @r3 :umbrella: FUTA, on the first $7,000 | Only the __@r3+0.4* employer__
+- @r4 :wallet: Self-employment tax, 15.3% | Only the __@r4+0.4* contractor__
+- @r5 :scale: Employee or contractor? | Who __@z5* controls how__ // the work is done
+- @r6 :landmark: Decided by law | __@r6+0.4 Four are employees__ for FICA, and two never are
 ```
 
 Here's the whole thing. [r1] Both sides pay FICA. [r2] Only the employee pays the extra 0.9%, [r3] and only the employer pays FUTA. [r4] A contractor pays self-employment tax, and the business pays nothing. [r5] And to know which one you've got, don't read the label. Ask who [z5] controls how the work is done. [r6] And for six kinds of work, the law has already answered.

@@ -220,7 +220,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `fork` | The same lines as a path that goes down, with a branch for each no. It has room for longer questions, or a fact under each (`;;`), and for four of them. `(no)` in front of a question says that the case leaves there, so nothing past it lights up, and a red line runs from that question to where the no leads. Green is for yes. AUD 12.3, scene `lift`, is the model |
 | `flow` | Questions in order: `- @a Is it probable? ;; note \| No > Disclose it`, and a third part names the way on when it is not Yes or No. Last, `- @b (end) Record it` |
 | `tree` | `- @a Investments`, with branches indented two spaces a level |
-| `recap` | Numbered lines with results: `- @a Expense \| @a Carrying value × market rate` |
+| `recap` | Numbered lines with results: `- @a :receipt: Expense \| @a Carrying value × market rate`. An icon in front of a line gets a column of its own, and either every line has one or none does. The first column is as wide as its words, so a result stands close to its line |
 | `answers` | The question's choices, one line each in any order: `- @a $82,125 ;; why it is right or what it missed`. A long choice can end in `...`. Each keeps its letter in a pale circle, and the right one turns green at its cue. Letters are for the eye: the voice names a choice by its amount or wording |
 | `countdown` | "Stop the video", with the watch that counts down, for a problem told in a few facts of our own. The second line is "Work it out" unless the block gives another (`countdown Come back when you're done`). The narration needs `[stop]` and `[pause 8]`, as in `question` |
 | `image name 4:3 ;; What it shows` | A picture. Until `name.webp` (or `.png`, `.jpg`, `.svg`) is in the video's folder, a dashed frame keeps its place and says what goes there. `4:3` is the shape and `w=900` the width. In `buckets`, `  - image name 2:1 ;; ...` puts one over a column's heading |
@@ -248,7 +248,8 @@ A pen marks what the voice is on, as it says it, so a viewer knows where to look
 - **One meaning each,** in every video, so a viewer learns them without being told. Never pick a style for variety.
 - They work in any text, in a table's cells, and on the amounts of `columns` and `bridge`. In an `svg`, a text takes `ring="cue"` for a figure, `hl="cue"` for words, or `line="cue"` for a line under it.
 - A highlight may go over two lines, with ` // ` where they part: `__@tsp Traveling // salesperson__`. The other marks take one line.
-- One mark shows at a time: each goes when the next one on the board is drawn, one in the title included, and the last one stays. A circle with an arrow from it stays with its arrow.
+- A mark goes when the next one on the board is drawn, one in the title included, and the last one stays. A circle with an arrow from it stays with its arrow.
+- **A key term keeps its mark.** A star after the cue, `__@doubt* Substantial doubt__` or `__@trap=yellow* no income tax__`, keeps the mark for as long as its slide shows, while the voice goes on to the rest. An underline always stays.
 - A circle needs room on every side: use it on a figure that stands alone in its cell or over its column. In the middle of a sentence, or with a second line close under it, use the highlight. In a `statement`, whose rows stand close, highlight the row's name. For an arrow from words to a logo, circle their whole line, so that it cuts through no word: `- @apart ((@apart+0.4 A separate company now))`, then `- @kv __@kv=from {kenvue}__` (FAR 2.3, Johnson & Johnson).
 
 On a `chart`, the pen also writes notes, each at its cue and out of sight until then (`!`):

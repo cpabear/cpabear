@@ -20,7 +20,7 @@ image handover 1:1 w=500
 big Discontinued operation
 list plain
 - @what A part of the company that it has __@b1 sold__, // or is __@b2 about to sell__
-- @where Its results __@out leave the regular numbers__, // and get __@m0 a section of their own__
+- @where Its results __@out leave the regular numbers__, // and get __@m0* a section of their own__
 - @keep So you can see what the company // __@b3 is keeping__
 --- @jnj
 # Johnson & Johnson __@ti2 let go of a business__
@@ -63,8 +63,8 @@ image register 1:1 w=460
 [right]
 big @comp From the rest of the company, // you can clearly tell
 list plain
-- @opr __@opr Its operations__
-- @cfl And __@cfl its cash flows__
+- @opr __@opr* Its operations__
+- @cfl And __@cfl* its cash flows__
 --- @q2
 # Three questions decide what gets split off
 stairs
@@ -83,7 +83,7 @@ cards h=240
 stairs
 - @q1 Is it a component // of the company? | @q1+1.2 No > Continuing
 - @q2 Is selling it // a strategic shift? | @q2+1.2 No > Continuing
-- @q3 __@q3y By year-end__, sold // or __@q3c held for sale__? | @q3+1.2 No > Continuing, and a note
+- @q3 __@q3y* By year-end__, sold // or __@q3c held for sale__? | @q3+1.2 No > Continuing, and a note
 - @fn (end) Discontinued // operations
 --- @six
 # Held for sale: __@ti3 all six tests__ must be met
@@ -135,7 +135,7 @@ image supermarket 1:1 w=460
 big @asd Asda, its __@brit British supermarkets__
 list plain
 - @nine9 Sold in 2021, for __@g4 more than $9 billion__
-- @wm2 __@wm3=yellow No line__ for discontinued operations
+- @wm2 __@wm3=yellow* No line__ for discontinued operations
 - @loss A loss of __@l5 $5.5 billion__, in with // its __@oth other gains and losses__
 --- @size
 # A big chain, next to __@ti4 a giant__
@@ -183,7 +183,7 @@ svg h=430
 [right]
 list
 - (v@own+0.4) @own __@c1 A component__: __@osc its own__ // sales and costs
-- (x@o1) @few __@o1+0.3=yellow No strategic shift__: this // __@alt happens all the time__
+- (x@o1) @few __@o1+0.3=yellow* No strategic shift__: this // __@alt happens all the time__
 big @e1b ((@e1b+0.75 Continuing operations))
 --- @e2
 # Koala sells its __@ti3 head office__
@@ -191,7 +191,7 @@ big @e1b ((@e1b+0.75 Continuing operations))
 image office 1:1 w=460
 [right]
 list
-- (x@o2) @c2 __@o2=yellow Not a component__: __@ass an asset__, // with no sales of its own
+- (x@o2) @c2 __@o2=yellow* Not a component__: __@ass an asset__, // with no sales of its own
 big @e2b ((@e2b+0.1 Continuing operations))
 --- @e3
 # Koala __@ti4 sells all 60 cafes__
@@ -201,7 +201,7 @@ svg h=430
 [right]
 list
 - (v@c3) @c3 __@c3+0.3 A component__
-- (v@o3) @o3 A strategic shift: // __@o3+0.1 a whole line of business__
+- (v@o3) @o3 A strategic shift: // __@o3+0.1* a whole line of business__
 big @e3b ((@e3b+0.75 [g:Discontinued operations]))
 ```
 
@@ -220,8 +220,8 @@ timeline 0..7.5
 - @iss 6.5 __@a4 March 15__ ;; Statements are issued
 - @late 5.35 ^ w=460 __@a2=yellow February 10__ ;; What if it had been here?
 buckets
-- @oct __@last Met by year-end__ ;; Year 2 statements: __@dis discontinued__
-- @aft __@aft+0.1 Met after year-end__ ;; @late2 Year 2 statements: __@a5 continuing__, and __@a6 a note about the plan__
+- @oct __@last Met by year-end__ ;; Year 2 statements: __@dis* discontinued__
+- @aft __@aft+0.1 Met after year-end__ ;; @late2 Year 2 statements: __@a5* continuing__, and __@a6 a note about the plan__
 ```
 
 The third question has a trap in it, so look at the dates. [oct] Koala's cafes met the held-for-sale tests on [a1] October 1. [ye] That's before [a3] year-end, so they're [dis] discontinued operations in the Year 2 statements, even though they haven't been sold yet. [iss] Those statements come out on [a4] March 15. [late] Now, what if the cafes had met the tests on [a2] February 10? That's [aft] after year-end, but before the statements are issued. [late2] Then for Year 2, nothing gets split off. The cafes stay in [a5] continuing operations, and [a6] a note describes the plan to sell them. What counts is how things stood [last] on the last day of the year.
@@ -240,7 +240,7 @@ text @care __@care+0.4 Three costs need care__: depreciation, interest, and the 
 blocks 12 ;; January | December
 - @nine green 9
 eq @calc __@c48 $48,000__ a year × __@a1 9/12__ | @calc2 = ((@a2 **$36,000**))
-text @int Interest on what the cafes owe __@a3=yellow does not stop__
+text @int Interest on what the cafes owe __@a3=yellow* does not stop__
 --- @table
 strip done 2 @tot -$60,000
 # The cafes lost $60,000 before tax
@@ -257,7 +257,7 @@ image office 1:1 w=460
 [right]
 big @charge Charged to the cafes: __@h25 $25,000__
 list plain
-- @left __@left+0.3=yellow Leave it out__
+- @left __@left+0.3=yellow* Leave it out__
 - @same Selling the cafes will not make // the head office __@chp any cheaper__
 - @stay So that cost __@stay+0.4 stays with the tea__
 ```
@@ -269,7 +269,7 @@ The discontinued part [pc] has [ti1] two pieces. The first is [pc1] what the caf
 ```screen
 strip 3
 # __@ti1 The write-down__ has one rule
-text @low Held for sale? Carry it at the __@low+0.3 lower__ of two numbers.
+text @low Held for sale? Carry it at the __@low+0.3* lower__ of two numbers.
 cards h=270
 - @ca ![ledger] __@ca+0.4 Carrying amount__ ;; What the books say
 - @fs ![offer] __@fs+0.4 Fair value less costs to sell__ ;; What a sale would leave Koala with
@@ -306,7 +306,7 @@ table Koala's cafes | Before tax | __@r25 Tax at 25%__ | __@nt Net of tax__
 stack max=100000 Tax on what the tea earned, $400,000
 - @why gray 100000 $100,000 ;; Its own tax, at 25%
 stack max=100000
-- @mix green 65000 $65,000 ;; With the cafes mixed in, __@mix2=yellow it looks like 16%__
+- @mix green 65000 $65,000 ;; With the cafes mixed in, __@mix2=yellow* it looks like 16%__
 - @save (hatch) 35000 $35,000 ;; __@save+0.3 The cafes' savings__
 text @why2 So each piece carries __@why2+0.8 its own tax__
 ```
@@ -321,8 +321,8 @@ strip done 4 @s4 -$105,000
 statement Koala Inc. ;; The bottom of the income statement | Year 2 | __@yr1+0.1 Year 1__
 - @s1 __@tm Income before income taxes__ | $400,000 | @yr1 $360,000
 - Income tax expense | (100,000) | @yr1 (90,000)
-- @s2 (total) __@tea=arrow Income__ from __@ico continuing operations__ | ((@i1 300,000)) | @yr1 ((@i3=black 270,000))
-- @s3 (label) __@sec Discontinued operations__, net of tax | |
+- @s2 (total) __@tea=arrow Income__ from __@ico* continuing operations__ | ((@i1 300,000)) | @yr1 ((@i3=black 270,000))
+- @s3 (label) __@sec* Discontinued operations__, net of tax | |
 - @s4 > __@s4+0.3 Loss from operations__ | (45,000) | @yr1b ((@i5=black (30,000)))
 - @s5 > __@s5+0.3 Impairment loss__ | (60,000) |
 - @s6 (double) Net income | ((@c1a $195,000)) | @yr1b $240,000
@@ -372,11 +372,11 @@ buckets h=150
 - @bs ![assets] Assets
   - Cash, receivables, and inventory
   - Property and equipment
-  - @as __@as+0.4 Assets held for sale__
+  - @as __@as+0.4* Assets held for sale__
 - @bs ![bills] Liabilities
   - Accounts payable
   - Notes payable
-  - @li __@li+0.4 Liabilities held for sale__
+  - @li __@li+0.4* Liabilities held for sale__
 text @both Two lines, and __@both+0.4=yellow never one net amount__
 --- @ge1
 # __@ti2 General Electric__, before and after __@ti3 Vernova left__
@@ -413,7 +413,7 @@ chart h=520 x=0..10 y=560000..760000:40000 $ xt="1 December 31, 8 March 31"
 --- @kept
 # Can the value go back up?
 cards h=260
-- @kept ![office] __@kept+0.1 An asset you are keeping__ ;; __@nev=yellow Never written back up__
+- @kept ![office] __@kept+0.1 An asset you are keeping__ ;; __@nev=yellow* Never written back up__
 - @hfs ![marked] __@hfs+0.3 An asset held for sale__ ;; __@hfs2 A gain__, in discontinued operations
 --- @back
 # A recovery can only __@und undo the loss__
@@ -436,12 +436,12 @@ One more thing can happen before a sale. [low] Say that Koala still has the cafe
 ```screen
 # Discontinued operations, in order
 recap
-- @r1 Qualify | @r1b __@z1 A component__ and __@z2 a strategic shift__
-- @r2 The year's results | @r2b __@z3 No depreciation__ once held for sale
-- @r3 Head office costs | @r3b __@r3b+0.3 Stay__ in continuing operations
-- @r4 Write-down, or __@gl gain or loss__ | @r4b Fair value __@z4 less costs to sell__
-- @r5 Present | @r5b __@z5 Below the rest__, and __@z6 net of tax__
-- @r6 Earlier years | @r6b Split __@r6b+0.3 the same way__
+- @r1 :list-checks: Qualify | @r1b __@z1 A component__ and __@z2* a strategic shift__
+- @r2 :chart-column: The year's results | @r2b __@z3* No depreciation__ // once held for sale
+- @r3 :building-2: Head office costs | @r3b __@r3b+0.3* Stay__ in continuing operations
+- @r4 :trending-down: Write-down, or __@gl gain or loss__ | @r4b Fair value __@z4* less costs to sell__
+- @r5 :table-2: Present | @r5b __@z5 Below the rest__, and __@z6* net of tax__
+- @r6 :history: Earlier years | @r6b Split __@r6b+0.3 the same way__
 ```
 
 Here it is on one screen. [r1] To qualify, [r1b] it has to be [z1] a component, and selling it has to be [z2] a strategic shift, all by year-end. [r2] Take the year's results, [r2b] and [z3] stop depreciation on the day it's held for sale. [r3] Head office costs [r3b] stay behind. [r4] If it hasn't been sold, write it down [r4b] to fair value [z4] less costs to sell. If it has, use [gl] the gain or loss on the sale. [r5] Then present both pieces [r5b] [z5] below continuing operations, [z6] net of tax. [r6] And split the earlier years [r6b] the same way. The next time you see a company's profit jump, look for this section first.

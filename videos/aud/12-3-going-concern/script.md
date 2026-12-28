@@ -18,8 +18,8 @@ image opening 1:1 w=480
 [right]
 big Going concern
 list plain
-- @what A company that can // __@b1 stay in business__
-- @pays And __@b2 pay its debts__ // as they come due
+- @what A company that can // __@b1* stay in business__
+- @pays And __@b2* pay its debts__ // as they come due
 --- @assume
 # Its financial statements __@ti1 assume it__
 [left 38]
@@ -115,7 +115,7 @@ timeline -1.6..15.8 pad=0
 - @stop span gray 2.5..12 As far as management looked
 - @go span green row=2 2.5..14.5 As far as we ask it to look
 list plain
-- @us We ask, but __@us+0.4 we do not do it__ for management
+- @us We ask, but __@us+0.4* we do not do it__ for management
 - @no If it says no, we may __@lck lack evidence__: __@qual a qualified opinion, or a disclaimer__
 ```
 
@@ -144,7 +144,7 @@ cards h=130
 - ![loan] The loan
 - ![strike] The strike
 - ![truck] The brand
-big @oneq Is it __@prob probable__ that Koala cannot __@cpy pay what it owes__, // when it is due, in __@nyr the next year__?
+big @oneq Is it __@prob* probable__ that Koala cannot __@cpy* pay what it owes__, // when it is due, in __@nyr* the next year__?
 text @sd If it is, there is __@sd+0.8 substantial doubt__
 ```
 
@@ -182,13 +182,13 @@ So we draw it. [beg] Koala has [beg2] $900,000 on March 15, [l1] and it loses [r
 image plan 1:1 w=460
 [right]
 list numbers
-- @pt1 It will probably __@pt1+0.8 happen__
+- @pt1 It will probably __@pt1+0.8* happen__
 - @pt2 It will probably __@pt2+0.8 be enough__ // to get through the year
 --- @p0
 # Koala's management has __@ti2 three plans__
 cards h=220
-- @p1 ![bank] __@xl Extend the loan__ ;; The bank is __@y1 thinking it over__ ;; @a1 __@y6=yellow It does not count__
-- @p2 ![sale] __@sst Sell a store__ ;; __@fyr For sale a year__, and __@y2 no offers__ ;; @a2 __@y7=yellow It does not count__
+- @p1 ![bank] __@xl Extend the loan__ ;; The bank is __@y1 thinking it over__ ;; @a1 __@y6=yellow* It does not count__
+- @p2 ![sale] __@sst Sell a store__ ;; __@fyr For sale a year__, and __@y2 no offers__ ;; @a2 __@y7=yellow* It does not count__
 - @p3 ![owner] __@opi The owner pays in__ ;; A signed letter for __@y8 $400,000__ ;; @a3 __@a3 It counts__
 --- @done
 # Does __@ti3 the owner's promise__ pass?
@@ -252,7 +252,7 @@ logo kodak
 big @kq "...__@z2=line not solely within Kodak's control__..."
 small @kq From Kodak's second-quarter results, August 11, 2025
 list plain
-- @np So the plan was __@np+0.8=yellow not probable__ under U.S. GAAP
+- @np So the plan was __@np+0.8=yellow* not probable__ under U.S. GAAP
 - @k1 Kodak had to report __@z3 substantial doubt__
 - @bel Management believed in it, and it __@sdc=yellow still did not count__
 --- @k4
@@ -293,7 +293,7 @@ doc Substantial Doubt About the Company's Ability to Continue as a Going Concern
 - @d2 ...__@words=line substantial doubt__ exists about the
 - @d2+0.2 Company's ability to continue as a
 - @d2+0.4 __@words2=line going concern__...
-- @d3 Our opinion is __@v3 not modified__
+- @d3 Our opinion is __@v3* not modified__
 - @d3+0.2 with respect to this matter.
 [right]
 note @clean __@rgt The opinion is clean__ ;; This is a __@v5 separate section__
@@ -305,8 +305,8 @@ buckets h=190
   - "Substantial doubt"
   - "Going concern"
 - @soft ![vague] It never says
-  - @soft "It __@soft+0.2=yellow may be__ unable to continue"
-  - @iff "__@iff=yellow If__ it does not find a lender"
+  - @soft "It __@soft+0.2=yellow* may be__ unable to continue"
+  - @iff "__@iff=yellow* If__ it does not find a lender"
 text @pub For __@pbc a public company__, this comes __@rao right after an opinion__ that is __@v6 just as clean__
 ```
 
@@ -317,13 +317,13 @@ Then comes the auditor's report. Say that [ti1] the doubt is still there. [clean
 ```screen
 # __@ti1 Other endings__, and other reports
 table What we conclude | Our report
-- @e2 Doubt, and __@j2 the note does not say so__ | __@u2 Qualified or adverse__
-- @e3 The plans __@j3 take the doubt away__ | Unmodified, and __@u3=yellow no section__
+- @e2 Doubt, and __@j2 the note does not say so__ | __@u2* Qualified or adverse__
+- @e3 The plans __@j3 take the doubt away__ | Unmodified, and __@u3=yellow* no section__
 - @e4 It __@j4 cannot stay in business__, // but __@act its statements say it can__ | __@u4 Adverse__
 --- @e5
 # No evidence, or no more doubt
 table What we conclude | Our report
-- @e5 We cannot get __@j5 enough evidence__ | __@u5 Qualified, or a disclaimer__
+- @e5 We cannot get __@j5 enough evidence__ | __@u5* Qualified, or a disclaimer__
 - @e6 Last year's doubt __@j6 is gone__ | Last year's section is __@u6=yellow not repeated__
 --- @liq
 # When a company is about to __@ti2 close for good__
@@ -342,12 +342,12 @@ That was one ending. There are [ti1] others, and the exam likes them. [e2] If th
 ```screen
 # From the signs to the report
 recap
-- @r1 The signs | Weigh them __@z1 together__
-- @r2 The period | __@z2 A year__ from the date they are available, // or, for a public company, __@bs2 the balance sheet__
-- @r3 The doubt | It __@z3 probably__ cannot pay its debts
-- @r4 The plans | __@z4 Likely to happen__, and __@z5 enough__
-- @r5 The notes | The cause and the plans, __@z6 either way__
-- @r6 The report | __@z7 A clean opinion__, and __@z8 one more section__
+- @r1 :triangle-alert: The signs | Weigh them __@z1* together__
+- @r2 :calendar-range: The period | __@z2* A year__ from the date they are available, // or, for a public company, __@bs2 the balance sheet__
+- @r3 :circle-question-mark: The doubt | It __@z3* probably__ cannot pay its debts
+- @r4 :clipboard-list: The plans | __@z4* Likely to happen__, and __@z5* enough__
+- @r5 :notebook-text: The notes | The cause and the plans, __@z6* either way__
+- @r6 :file-check: The report | __@z7* A clean opinion__, and __@z8 one more section__
 ```
 
 So, for a company like Koala. [r1] Weigh the signs [z1] together. [r2] Look [z2] one year ahead from the day that the statements are available. For a public company, the auditor's year starts at [bs2] the balance sheet. [r3] There's substantial doubt if it's [z3] probable that the company can't pay its debts as they come due. [r4] A plan only counts if it's [z4] likely to happen, and [z5] likely to be enough. [r5] The notes explain the cause and the plans, [z6] either way. [r6] And if the doubt is still there, and the notes say so, the opinion [z7] stays clean, with [z8] one more section.

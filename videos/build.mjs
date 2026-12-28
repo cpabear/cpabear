@@ -53,7 +53,7 @@ const seconds = (cue, offset = 0) => {
   cued.add((time + Number(offset)).toFixed(3));
   return time + Number(offset);
 };
-const CUE = /^@([a-z]\w*)([+-][\d.]+)?(?:=([a-z]+))?(!)?\s*/i;
+const CUE = /^@([a-z]\w*)([+-][\d.]+)?(?:=([a-z]+))?(!)?(\*)?\s*/i;
 /** A slide stays a moment into the next one's time and then goes quickly, as the next words begin. The next one's
     heading comes 0.35 seconds into that time, so the two never show at once. */
 const GONE = 0.2;
@@ -65,7 +65,7 @@ const takeCue = (text) => {
   if (!m) return [null, text];
   const time = seconds(m[1], m[2]);
   if (m[4]) kept.add(time.toFixed(3));
-  return [time, text.slice(m[0].length), m[3]];
+  return [time, text.slice(m[0].length), m[3], Boolean(m[5])];
 };
 const COLORS = "green|gray|dark"; // green is for what the board is about, and the rest is neutral
 /** Takes a cue, flags such as (total) or (hl@cue), and a color off an item. */
@@ -157,6 +157,7 @@ const UNDER = { softbank: 0.39 };
       __@cue=line words__   a green underline: words quoted exactly
       __@cue=arrow words__  an arrow at the row: the line to look at, such as a total
       __@cue=from {logo}__  an arrow from the circle before it to this: who or what the circled words are about
+    A mark goes as the next one comes. One with a star, __@cue* words__, stays for as long as the slide does, and so does every underline.
     Its place is kept here, and it is drawn there once the board has its size (see kit/pen.mjs). With "svg", it is for a drawing. */
 const PENS = { circle: "circle", black: "circle", highlight: "highlight", yellow: "highlight", line: "underline", arrow: "pointer", from: "link" };
 const strokes = [];
@@ -174,10 +175,10 @@ const inline = (text, time = null) => {
     return tag === "mark" ? `<mark><i${fx(when, "grow", 0.45)}></i><span>${rest}</span></mark>` : `<span class="struck">${rest}<i${fx(when, "grow", 0.4)}></i></span>`;
   };
   const drawn = (shape) => (_, body, after = "") => { // a highlighter runs a little past its words, so it takes in a comma or a question mark that follows them rather than cut into it
-    const [t, rest, style] = takeCue(body), whole = PENS[style ?? shape] === "highlight";
+    const [t, rest, style, stay] = takeCue(body), whole = PENS[style ?? shape] === "highlight";
     const lines = rest.split(" // "), when = t ?? (time ?? boardStart + 0.35) + 0.5; // words on two lines: a stroke for each, one after the other
     if (lines.length > 1 && !whole) fail(`${scene.id}: only a highlight can go over two lines: ${rest}`);
-    return `${lines.map((line, i) => `<span class="penned">${stroke(style ?? shape, when + i * 0.35, { goesOn: i > 0 })}${line}${whole && i === lines.length - 1 ? after : ""}</span>`).join("<br />")}${whole ? "" : after}`;
+    return `${lines.map((line, i) => `<span class="penned">${stroke(style ?? shape, when + i * 0.35, { goesOn: i > 0, stay: stay || style === "line" })}${line}${whole && i === lines.length - 1 ? after : ""}</span>`).join("<br />")}${whole ? "" : after}`;
   };
   return escape(text)
     .replace(/==(.+?)==/g, mark("mark"))
@@ -234,7 +235,7 @@ const table = (args, items, start, kind) => {
   let heads = args.trim(); // one with no | heads the first column alone
   if (kind === "st") [caption, heads] = args.includes("|") ? [args.slice(0, args.indexOf("|")).trim(), args.slice(args.indexOf("|"))] : [args, ""];
   // A column of amounts lines up on the right, and any other on the left.
-  const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?(%?\)|[%x]|[FU])?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?(=[a-z]+)?!?|\*\*|==|~~|__|\(\(|\)\)|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
+  const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?(%?\)|[%x]|[FU])?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?(=[a-z]+)?!?\*?|\*\*|==|~~|__|\(\(|\)\)|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
   const onRight = Array.from({ length: Math.max(...items.map((i) => cells(i.rest).length)) }, (_, c) => {
     const own = items.map((i) => (cells(i.rest)[c] ?? "").trim()).filter(Boolean);
     return c > 0 && (kind === "st" || (own.length > 0 && own.filter(amount).length * 2 >= own.length));
@@ -374,10 +375,12 @@ const BLOCKS = {
   },
   recap: (args, items, t) => {
     const wide = items.every((item) => cells(item.rest).length < 2);
-    return `<div class="rows recap${wide ? " wide" : ""}">${items.map((item, n) => {
-      const [label, result] = cells(item.rest);
+    const icons = items.map((item) => /^:([a-z][a-z0-9-]+):\s*/.exec(item.rest)), iconed = icons.some(Boolean); // an icon in front of each line, in a column of its own
+    if (iconed && !icons.every(Boolean)) fail(`${scene.id}: give every line of the recap an icon, or none`);
+    return `<div class="rows recap${wide ? " wide" : ""}${iconed ? " iconed" : ""}">${items.map((item, n) => {
+      const [label, result] = cells(item.rest.slice(icons[n]?.[0].length ?? 0));
       const [time, rest] = takeCue(result ?? "");
-      return `<div${fx(item.time ?? t + n * 0.12)}><span class="n">${n + 1}</span><span>${pair(label, { bold: false })}</span>${wide ? "" : `<span class="res"${time === null && item.time !== null ? "" : fx(time ?? t + 0.4 + n * 0.12, "left")}>${inline(rest, time)}</span>`}</div>`;
+      return `<div${fx(item.time ?? t + n * 0.12)}><span class="n">${n + 1}</span>${icons[n] ? icon(icons[n][1]) : ""}<span>${pair(label, { bold: false })}</span>${wide ? "" : `<span class="res"${time === null && item.time !== null ? "" : fx(time ?? t + 0.4 + n * 0.12, "left")}>${inline(rest, time)}</span>`}</div>`;
     }).join("")}</div>`;
   },
   cards: (args, items, t) => {
@@ -847,7 +850,7 @@ const BLOCKS = {
     // <arrow x="150" y="26" width="1418" class="green" data-at="fwd" text="Tracing goes forward" />, a band shaped like an
     // arrow, which grows from its start to its tip at its cue. way="back" points it to the left, and x is its left end.
     // size="44" sets the size of its words, and what follows ;; in them is in regular weight.
-    const marked = raw.replace(/<text\b([^>]*?) (ring|hl|line)="([a-z]\w*)([+-][\d.]+)?(?:=([a-z]+))?"/gi, (_, attrs, how, cue, offset, style) => `${stroke(style ?? { ring: "circle", hl: "highlight", line: "line" }[how], seconds(cue, offset), { svg: true })}<text${attrs}`);
+    const marked = raw.replace(/<text\b([^>]*?) (ring|hl|line)="([a-z]\w*)([+-][\d.]+)?(?:=([a-z]+))?(\*)?"/gi, (_, attrs, how, cue, offset, style, stay) => `${stroke(style ?? { ring: "circle", hl: "highlight", line: "line" }[how], seconds(cue, offset), { svg: true, stay: Boolean(stay) || how === "line" })}<text${attrs}`);
     const drawn = marked.replace(/<(bar|column)\b([^>]*?)\/>/g, (_, tag, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
       const [x, y, w, tall, color] = [+a.x, +a.y, +a.width, +(a.height ?? TALL), a.class ?? "gray"];
