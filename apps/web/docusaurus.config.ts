@@ -10,6 +10,7 @@ import practicePages from "./plugins/practice-pages";
 import flashcards from "./plugins/flashcards";
 import bearGallery from "./plugins/bear-gallery";
 import illustrationStyles from "./plugins/illustration-styles";
+import drawings from "./plugins/drawings";
 import remarkDrawings from "./plugins/remark-drawings";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
@@ -133,6 +134,7 @@ const config: Config = {
           rehypePlugins: [rehypeKatex, rehypeSectionCodes],
         },
         pages: {
+          remarkPlugins: [remarkDrawings],
           rehypePlugins: [rehypeSectionCodes],
         },
         blog: false,
@@ -248,6 +250,9 @@ const config: Config = {
     // /flashcards, /flashcards/<section>, and /flashcards/study (see
     // "Flashcards" in AGENTS.md).
     flashcards,
+    // The look and the pictures of the chapters' drawings, which the videos
+    // share.
+    drawings,
     // /dev/bears: the illustrations in brand/bears, for browsing while working
     // on the book.
     bearGallery,

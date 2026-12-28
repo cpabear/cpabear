@@ -30,7 +30,7 @@ export const stack: Block = (page, args, items, t, width) => {
     const path = Array.from({ length: Math.max(last - from, 1) }, (_, i) => `M${x(from + i) - x(from) + THIN / 2} 0V${TALL}`).join("");
     lines.push(`<svg class="lines ${p.flags.hatch ? "hatch" : (p.color ?? "gray")}" style="left:${px(x(from))}" width="${x(Math.max(last - 1, from)) - x(from) + THIN}" height="${TALL}"${fx(times[n], "sweep")}><path d="${path}" /></svg>`);
     const over = x(from) + Math.max(...p.body.split(/;;|\/\//).map(wideOf)) > width; // a label with no room to its right ends where the bar does
-    if (p.body) labels.push(`<div class="${over ? "at-end" : ""}" style="margin-left:${px(over ? 0 : x(from))}"${fx(after(times[n], 0.35), "fade")}>${pair(page, p.body)}</div>`);
+    if (p.body) labels.push(`<div class="for-${p.flags.hatch ? "hatch" : (p.color ?? "gray")}${over ? " at-end" : ""}" style="margin-left:${px(over ? 0 : x(from))}"${fx(after(times[n], 0.35), "fade")}>${pair(page, p.body)}</div>`);
   });
   for (const mark of marks) {
     const [, value, words] = /^([\d.]+)\s*(.*)$/.exec(mark.rest)!;

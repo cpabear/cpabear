@@ -15,7 +15,8 @@ export const inline = (page: Page, text: string, time: number | null = null): st
     return tag === "mark" ? `<mark><i${fx(when, "grow", 0.45)}></i><span>${rest}</span></mark>` : `<span class="struck">${rest}<i${fx(when, "grow", 0.4)}></i></span>`;
   };
   const drawn = (shape: string) => (_: string, body: string, after = "") => { // a highlighter runs a little past its words, so it takes in a comma or a question mark that follows them rather than cut into it
-    const [t, rest, style, stay] = takeCue(page, body), whole = PENS[style ?? shape] === "highlight";
+    const bare = /^=([a-z]+)\s+/.exec(body); // a style with no cue, as a page with no voice writes it: __=yellow words__
+    const [t, rest, style = bare?.[1], stay] = takeCue(page, bare ? body.slice(bare[0].length) : body), whole = PENS[style ?? shape] === "highlight";
     const lines = rest.split(" // "), when = t ?? (time ?? start + 0.35) + 0.5; // words on two lines: a stroke for each, one after the other
     if (lines.length > 1 && !whole) page.fail(`${page.id}: only a highlight can go over two lines: ${rest}`);
     return `${lines.map((line, i) => `<span class="penned">${stroke(page, style ?? shape, when + i * 0.35, { goesOn: i > 0, stay: stay || style === "line" })}${line}${whole && i === lines.length - 1 ? after : ""}</span>`).join("<br />")}${whole ? "" : after}`;

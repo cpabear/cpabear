@@ -16,20 +16,28 @@
 // the blocks. What follows "| phone:" is drawn in place of a block on a narrow
 // screen. A line [left 46], with the share of the width it takes, and a line
 // [right] set two parts side by side, which stand one under the other on a
-// phone.
+// phone. Where that is not enough, a line [phone] opens a drawing of its own
+// for a phone. "slide: reg/6.2/tacking" names the video's slide that shows the
+// same (videos/tools/for_the_book.py writes the fence from it), so that
+// whoever changes one can find the other, and so that the drawing can have the
+// pictures that belong to that video alone.
+//
+// The look and the pictures are the videos' own (see drawings.ts).
 //
 // Each drawing is drawn twice, once for a wide column and once for a narrow
 // one, and src/components/Drawing shows the one that fits. The build fails on
 // a drawing with no title or text, or one that cannot be drawn.
 
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 
 import { BLOCKS } from "@cpabear/core/drawing/blocks";
 import { itemOf } from "@cpabear/core/drawing/cues";
-import type { Page } from "@cpabear/core/drawing/page";
+import type { Page, Picture } from "@cpabear/core/drawing/page";
 import { insideOf, webpShape } from "@cpabear/core/drawing/sources";
+import { wideOf } from "@cpabear/core/drawing/sizes";
 import { still } from "@cpabear/core/drawing/still";
+import { ink } from "@cpabear/core/drawing/strokes";
 
 type Node = {
   type: string;
@@ -51,8 +59,27 @@ const PHONE = 820;
 /** The room between two parts that stand side by side. */
 const BETWEEN = 120;
 
-/** The pictures that chapters may use, each a copy of the videos' own. */
-const PICTURES = path.join(__dirname, "../static/img/drawings");
+/** The videos, whose pictures the chapters share: those in pictures/, and
+ *  those that belong to one video, for a drawing that is one of its slides. */
+export const VIDEOS = path.join(__dirname, "../../../videos");
+/** Where the site serves the pictures, each at its path in videos/. */
+export const PICTURES_URL = "/img/drawings";
+
+type Known = Record<string, Picture["about"]>;
+const known = new Map<string, Known>();
+/** A picture's place in videos/, and what pictures.json beside it says of it. */
+function pictureOf(name: string, slide: string): { at: string; about: Picture["about"] } | null {
+  const [section, number] = slide.split("/");
+  const own = number && readdirSync(path.join(VIDEOS, section)).find((dir) => dir.startsWith(`${number.replace(".", "-")}-`));
+  for (const dir of [...(own ? [`${section}/${own}`] : []), "pictures"]) {
+    if (!existsSync(path.join(VIDEOS, dir, `${name}.webp`))) continue;
+    const list = path.join(VIDEOS, dir, "pictures.json");
+    if (!known.has(dir)) known.set(dir, existsSync(list) ? JSON.parse(readFileSync(list, "utf8")) : {});
+    return { at: `${dir}/${name}.webp`, about: known.get(dir)![name] };
+  }
+  return null;
+}
+
 const ICONS = path.join(
   path.dirname(require.resolve("lucide-react/package.json")),
   "dist/esm/icons",
@@ -77,18 +104,76 @@ export type DrawingParts = {
 type Block = { head: string; lines: string[] };
 type Part = { share: number; blocks: Block[] };
 
+/** How wide an svg block says it is: "svg w=900 h=400". */
+const widthOf = (args: string): number => Number(/(?:^| )w=(\d+)/.exec(args)?.[1] ?? 0);
+
+/** How far the box of a mark's svg reaches past the words, on every side. */
+const PAST = 48;
+/**
+ * Draws the pen's marks on words. A slide is laid out first, and then the pen
+ * goes around the words where they are. Here nobody knows that until a reader
+ * opens the page, so each mark is drawn around about as much room as its words
+ * take, and stretches to them.
+ */
+const marked = (html: string, page: Page, problems: string[]): string => {
+  const drawnFor = (style: string, n: string, words: string, box: { x: number; y: number; w: number; h: number }) => {
+    const paths = ink(page.strokes[Number(n)], { box, words });
+    if (!paths || /pointer|link/.test(style)) {
+      problems.push(`a chapter has no pen for "${style}"`);
+    }
+    return paths ?? "";
+  };
+  const plainOf = (words: string) => words.replace(/<[^>]+>|&\w+;/g, "x");
+  return html
+    // Words in a drawing of their own, which says where they start
+    .replace(
+      /<g class="ink ([a-z ]+)" data-stroke="(\d+)"><\/g>(<text\b([^>]*)>((?:(?!<\/text>).)*))/gs,
+      (_, style: string, n: string, text: string, attrs: string, words: string) => {
+        const number = (name: string, or: number) => Number(new RegExp(`\\b${name}="([-\\d.]+)`).exec(attrs)?.[1] ?? or);
+        const size = number("font-size", 36);
+        const w = (wideOf(plainOf(words)) * size) / 36;
+        const anchor = /text-anchor="(\w+)"/.exec(attrs)?.[1];
+        const x = number("x", 0) - (anchor === "middle" ? w / 2 : anchor === "end" ? w : 0);
+        const box = { x, y: number("y", 0) - size * 0.98, w, h: size * 1.28 };
+        return `<g class="ink ${style}">${drawnFor(style, n, plainOf(words), box)}</g>${text}`;
+      },
+    )
+    .replace(
+    /<svg class="ink ([a-z ]+)" data-stroke="(\d+)"><\/svg>((?:(?!<\/span>).)*)/g,
+    (_, style: string, n: string, words: string) => {
+      const plain = plainOf(words);
+      const [w, h] = [Math.max(wideOf(plain), 20), 36 * 1.35];
+      const paths = drawnFor(style, n, plain, { x: 0, y: 0, w, h });
+      const size = `calc(100% + ${2 * PAST}px)`;
+      return `<svg class="ink ${style}" viewBox="${-PAST} ${-PAST} ${+(w + 2 * PAST).toFixed(1)} ${+(h + 2 * PAST).toFixed(1)}" preserveAspectRatio="none" style="left:-${PAST}px;top:-${PAST}px;width:${size};height:${size}">${paths}</svg>${words}`;
+    },
+  );
+};
+
+/** How a block with no "| phone:" is drawn on a phone: a timeline runs down
+ *  the page, and questions stand on a line, whose steps would be too narrow. */
+const forPhone = (head: string): string =>
+  head
+    .replace(/^timeline\b/, "timeline upright")
+    .replace(/^(stairs|fork)\b/, "fork branch=190");
+
 /** Reads the lines of a `drawing` fence, and draws it for both widths. */
 export function drawingOf(source: string, id: string): DrawingParts {
   const problems: string[] = [];
   let title = "";
   let text = "";
-  const parts: Part[] = [{ share: 100, blocks: [] }];
+  let slide = "";
+  const shared: Part[] = [{ share: 100, blocks: [] }];
+  let own: Part[] | undefined; // a phone's own drawing
   for (const line of source.split("\n")) {
+    const parts = own ?? shared;
     const part = parts[parts.length - 1];
     const block = part.blocks[part.blocks.length - 1];
     const side = /^\[(left|right)(?: (\d+))?\]$/.exec(line.trim());
     if (line.startsWith("# ")) title = line.slice(2).trim();
     else if (line.startsWith("text:")) text = line.slice(5).trim();
+    else if (line.startsWith("slide:")) slide = line.slice(6).trim();
+    else if (line.trim() === "[phone]") own = [{ share: 100, blocks: [] }];
     else if (side) {
       if (side[1] === "left") part.share = Number(side[2] ?? 50);
       else parts.push({ share: 100 - part.share, blocks: [] });
@@ -102,18 +187,20 @@ export function drawingOf(source: string, id: string): DrawingParts {
   if (!text) problems.push('no "text:" line that says what it shows');
 
   const draw = (width: number, phone: boolean): string => {
+    const parts = (phone && own) || shared;
     const page: Page = {
       id: `${id}-${phone ? "phone" : "wide"}`,
       fail: (message) => void problems.push(message),
       note: (message) => void problems.push(message),
       icon: iconOf,
       picture: (name) => {
-        const file = path.join(PICTURES, `${name}.webp`);
-        if (!existsSync(file)) {
-          problems.push(`no picture static/img/drawings/${name}.webp`);
-          return { src: null, shape: 1 };
+        const found = pictureOf(name, slide);
+        if (!found) {
+          problems.push(`no picture "${name}" in videos/pictures or in the folder of the video that "slide:" names`);
+          return { src: null, shape: 1, about: {} };
         }
-        return { src: `/img/drawings/${name}.webp`, shape: webpShape(readFileSync(file)) };
+        const shape = webpShape(readFileSync(path.join(VIDEOS, found.at)));
+        return { src: `${PICTURES_URL}/${found.at}`, shape, about: found.about };
       },
       logo: () => null,
       strokes: [],
@@ -123,8 +210,11 @@ export function drawingOf(source: string, id: string): DrawingParts {
       const own = phone ? width : Math.round((room * share) / 100);
       const inside = blocks.map(({ head, lines }) => {
         const [wide, narrow] = head.split(/\s+\|\s+phone:\s*/);
-        const spec = phone && narrow ? narrow : wide;
+        const spec = phone ? (narrow ?? forPhone(wide)) : wide;
         const [kind, args] = /^(\w+)\s*(.*)$/.exec(spec)?.slice(1) ?? ["", ""];
+        if (phone && kind === "svg" && widthOf(args) > width) {
+          problems.push(`an svg ${widthOf(args)} wide is too small to read on a phone: give the phone a drawing of its own after a line [phone], at most ${PHONE} wide`);
+        }
         const block = BLOCKS[kind];
         if (!block) {
           problems.push(`there is no block "${kind}"`);
@@ -142,17 +232,7 @@ export function drawingOf(source: string, id: string): DrawingParts {
       });
       return `<div class="part" style="width:${own}px">${inside.join("")}</div>`;
     });
-    // A mark on words is a style of theirs here, with no pen to draw it.
-    const html = drawn.join("").replace(
-      /<span class="penned"><svg class="ink ([a-z ]+)"[^>]*><\/svg>/g,
-      (_, style: string) => {
-        if (!/^(highlight|underline)/.test(style)) {
-          problems.push(`a chapter has no pen for "${style}"`);
-        }
-        return `<span class="penned ${style}">`;
-      },
-    );
-    return still(html);
+    return still(marked(drawn.join(""), page, problems));
   };
   const [wide, phone] = [draw(WIDE, false), draw(PHONE, true)];
   if (problems.length) throw new Error([...new Set(problems)].join("; "));

@@ -9,13 +9,13 @@ The video series that teaches the textbook, section by section: FAR first, then 
 | `far/plan.md` (and the others) | The plan of each section's series: what every video covers, and what stays in the text |
 | `WRITING.md` | The brief for writing a script, and for checking one |
 | `PROGRESS.md` | Which videos still need the voice, what it takes, and how to do it |
-| `tools/` | `check.py` builds a draft and lists what to fix in it, `listen.py` transcribes the narration and lists where it differs from the script, `sim.mjs` opens a simulation to take its picture, `voices.py` saves the recordings to `cpabear/narration` and brings them back, and `chapters.py` joins a chapter's videos into one and publishes it |
+| `tools/` | `check.py` builds a draft and lists what to fix in it, `listen.py` transcribes the narration and lists where it differs from the script, `sim.mjs` opens a simulation to take its picture, `voices.py` saves the recordings to `cpabear/narration` and brings them back, `chapters.py` joins a chapter's videos into one and publishes it, and `for_the_book.py` turns a slide into a figure for a chapter (see Drawings in [AGENTS.md](../AGENTS.md)) |
 | `PRONUNCIATION.md` | How names and acronyms are said (AUD, REG, SOC 2), for any voice. Read it before voicing anything |
 | `narrate.py` | Voices a script, times it, and writes the captions |
 | `align.py` | Finds when each word is said, for a voice that comes without times (ISC's) |
-| `build.mjs` | Lays the screens out to the narration's times, checks them, and writes a [HyperFrames](https://hyperframes.heygen.com/) composition. The drawings themselves, from a table to the pen's circle, are in [`packages/core/src/drawing`](../packages/core/src/drawing), so that the book can draw the same ones |
+| `build.mjs` | Lays the screens out to the narration's times, checks them, and writes a [HyperFrames](https://hyperframes.heygen.com/) composition. The drawings themselves, from a table to the pen's circle, are in [`packages/core/src/drawing`](../packages/core/src/drawing), and so is how they look, so that the book can show the same ones |
 | `render.mjs` | Renders the composition to an MP4 |
-| `kit/` | What every video shares: its look (`kit.css`, in the colors and typefaces of [DESIGN.md](../DESIGN.md)), its motion (`kit.js`), fonts, and pictures |
+| `kit/` | What every video shares: its look (`kit.css`, in the colors and typefaces of [DESIGN.md](../DESIGN.md), which takes the look of the drawings from `packages/core/src/drawing/drawing.css`), its motion (`kit.js`), fonts, and pictures |
 | `music/` | Full tracks of music for the videos, one of which opens them (see its [README](music/README.md)) |
 | `pictures/` | The 3D pictures that every video may use (see [Pictures](#pictures)). A video's own are in its folder |
 | `logos/` | The logos of the real companies that the videos talk about, which belong to those companies (see its [README](logos/README.md)) |

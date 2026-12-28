@@ -134,7 +134,7 @@ For example: `style X fill:#b4efbf,stroke:#333`.
 
 #### Drawings in chapters
 
-The charts and diagrams of `drawing` fences have the colors of the videos' slides on a light page and these on a dark one. The code that draws them writes a color as a name with its light value (`packages/core/src/drawing/still.ts`), and `src/components/Drawing/drawing.css` gives the name its dark value.
+The charts and diagrams of `drawing` fences have the colors of the videos' slides on a light page and these on a dark one. The blocks and their stylesheet have the light values, `packages/core/src/drawing/still.ts` gives each its name, and `src/components/Drawing/drawing.css` gives the name its dark value.
 
 | Use | Light | Dark |
 |---|---|---|
@@ -237,7 +237,7 @@ A few rules of use go with the numbers:
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - `src/components/PatternBand/styles.module.css`: the pattern band palettes.
 - `src/components/Home/shared.tsx` (`usePalette`): the link and right accents and the line color in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
-- `packages/core/src/drawing/colors.ts` and `src/components/Drawing/drawing.css`: the colors of the drawings in chapters.
+- `packages/core/src/drawing` (`colors.ts` and `drawing.css`) and `src/components/Drawing/drawing.css`: the colors of the drawings in chapters.
 - `worker/email.ts`: the light-mode link color, for the link in sign-in email.
 - `src/pages/brand/index.tsx`: the main colors in both modes, which the brand guidelines (`/brand`) show side by side and copy. Its stylesheet repeats the page and text colors for the light and dark panels, and the link accent for the clear space lines.
 - `apps/mobile/src/theme.ts`: the colors and typefaces of the mobile app, where CSS variables do not reach. Its right and wrong rows are the fills mixed as on the site, worked out ahead of time. The app's splash screen and Android icon repeat the page colors in `apps/mobile/app.json`.

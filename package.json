@@ -19,6 +19,7 @@
     "test": "npm test --workspaces --if-present --",
     "write-heading-ids": "npm run write-heading-ids -w @cpabear/web --",
     "check-questions": "npm run check-questions -w @cpabear/web --",
+    "check-drawings": "npm run check-drawings -w @cpabear/web --",
     "write-question-ids": "npm run write-question-ids -w @cpabear/web --",
     "write-ask-ai-answers": "npm run write-ask-ai-answers -w @cpabear/web --"
   },

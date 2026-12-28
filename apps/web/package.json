@@ -13,6 +13,7 @@
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids . docs practice --syntax mdx-comment",
     "check-questions": "node --no-warnings scripts/check-questions.mjs",
+    "check-drawings": "jiti scripts/check-drawings.ts",
     "write-question-ids": "node --no-warnings scripts/write-question-ids.mjs",
     "write-ask-ai-answers": "jiti scripts/write-ask-ai-answers.ts",
     "test": "vitest run",

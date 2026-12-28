@@ -13,8 +13,10 @@
     }
   },
 
-  // The Worker has its own settings, in worker/tsconfig.json, and so does
-  // the scripts, one of which runs the Worker's code, in
-  // scripts/tsconfig.json.
+  // The Worker has its own settings, in worker/tsconfig.json, and so do the
+  // scripts, one of which runs the Worker's code, in scripts/tsconfig.json.
+  // check-drawings.ts is here, since a part of it runs in a browser.
+  "include": ["**/*"],
+  "files": ["scripts/check-drawings.ts"],
   "exclude": [".docusaurus", "build", "worker", "scripts"]
 }

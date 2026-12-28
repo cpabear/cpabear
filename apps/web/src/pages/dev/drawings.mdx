@@ -1,0 +1,250 @@
+---
+title: Drawings
+description: Every kind of drawing that a chapter can have, in the look of the videos' slides, for checking them while working on the book.
+wrapperClassName: drawings-page
+hide_table_of_contents: true
+---
+
+<head>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+
+<div className="markdown" data-pagefind-ignore="">
+
+# Drawings
+
+Every kind of drawing that a chapter can have, each from a slide of a REG video. [AGENTS.md](https://github.com/cpabear/cpabear/blob/main/AGENTS.md) says how to write one, under Drawings.
+
+## Pictures over columns
+
+```drawing
+# It has to be substantially identical
+text: Three things that Nell could buy. The same stock is a wash sale. So is an option to buy it. A competitor's stock is not.
+slide: reg/6.4/count
+cards h=220
+- ![shares] The same stock ;; A wash sale
+- ![contract] An option to buy it ;; A wash sale
+- ![share-price] A competitor's stock ;; Not a wash sale
+```
+
+```drawing
+# There are two ways to get no limit
+text: Two ways to get no limit on the IRS's time. A false return, on purpose, is fraud. With no return at all, the clock never starts.
+slide: reg/1.6/forever
+buckets h=200
+- ![torn-contract] __A false return__, on purpose
+  - That is fraud, not a mistake
+- ![filing-pile] __No return at all__
+  - The clock never starts
+```
+
+## A picture beside words
+
+```drawing
+# Nell wants a loss before the year ends
+text: Nell paid $9,000 for 100 shares of Koala Inc. two years ago. She sells them on December 15 for $5,000, a loss of $4,000.
+slide: reg/6.4/window
+[left 40]
+image nell-sells 1:1 w=520 | Nell
+[right]
+big 100 shares of Koala Inc.
+list plain
+- She paid $9,000 two years ago
+- She sells on December 15, for $5,000
+- That is __a $4,000 loss__
+```
+
+## Bars in parts
+
+```drawing
+# The loss moves into the new shares
+text: A bar in two parts. The basis of Nell's new shares is the $5,400 she paid on January 5 and the $4,000 loss that has to wait, or $9,400.
+slide: reg/6.4/carry
+stack max=9400 The basis of Nell's new shares
+- gray 5400 $5,400 ;; What she paid on January 5
+- green 4000 $4,000 ;; The loss that has to wait
+eq $5,400 + $4,000 | = $9,400
+text A higher basis means a smaller gain later
+```
+
+## Column charts
+
+```drawing
+# How much counts depends on who eats, and why
+text: How much of three meals counts. Lunch with a client, 50%. A holiday party for all employees, 100%. Lunch at work for the employer's convenience, 0%, starting in 2026.
+slide: reg/10.3/costs/3
+columns h=400 max=100
+- gray Lunch with // a client | 50%
+- green Holiday party // for all employees | 100%
+- gray Lunch at work, for the // employer's convenience | 0%
+small The 0% for meals at work starts in 2026
+```
+
+```drawing
+# Half of the tax comes off her income
+text: From net profit of $40,000, less $2,826 for half of the self-employment tax and $4,000 for health insurance, to adjusted gross income of $33,174.
+slide: reg/10.3/half
+bridge h=380 $
+- (start) Net profit | 40000
+- Half of the tax | -2826
+- Health insurance | -4000
+- (total) Adjusted gross income | 33174
+small If it is the only income on her return
+```
+
+## Timelines
+
+```drawing
+# The law looks at 30 days before and after
+text: A timeline from November 15 to January 14. Nell sells on December 15 and buys on January 5, inside the 30 days before and after the sale.
+slide: reg/6.4/window/3
+timeline 0..60 pad=120
+- 30 December 15 ;; She sells
+- 51 January 5 ;; She buys
+- 0 November 15
+- 60 January 14
+- span green 0..60 Buy in here, and it is a wash sale
+text The new year does not stop it
+```
+
+```drawing
+# Her two years come along, too
+text: A timeline. Nell buys in December 2024, sells in December 2026, and sells the new shares in June 2027. The two years of the old shares count toward the new ones.
+slide: reg/6.4/carry/2
+timeline 0..30 pad=120
+- 0 December 2024 ;; She buys
+- 24 w=300 December 2026 ;; She sells
+- 30 June 2027 ;; She sells for good
+- span green 0..24 The old shares: 2 years
+- span green 24.7..30 The new
+text The new shares are __long-term__ from the first day
+```
+
+## Line charts
+
+```drawing
+# By 2030, the gap is closed
+text: Two lines over five years. The return deducts $100,000 in 2026. The books deduct $20,000 a year. The gap is $80,000 at the end of 2026, and closes by the end of 2030.
+slide: reg/11.1/closes/2
+chart h=560 x=0..5 y=0..150000:50000 $ xt="0 Start, 1 2026, 2 2027, 3 2028, 4 2029, 5 2030" right=60
+- line dark 0,0 1,100000 5,100000 at=1.6,133000 to=2.6 ;; Deducted on the return so far
+- line green 0,0 5,100000 at=2.75,26000 to=2.2 ;; Deducted on the books so far
+- span 1,24000 1,96000 dx=0 anchor=start ;; $80,000
+- ring 5,100000
+[phone]
+chart h=560 x=0..5 y=0..150000:50000 $ xt="1 2026, 3 2028, 5 2030" right=30
+- line dark 0,0 1,100000 5,100000 at=2,133000 to=2.4 ;; On the return
+- line green 0,0 5,100000 at=3.3,22000 to=3 ;; On the books
+- span 1,24000 1,96000 dx=0 anchor=start ;; $80,000
+```
+
+## Decisions
+
+```drawing
+# Is it more than a year too late?
+text: Two questions. Did the return leave income out? If not, 3 years. Was it more than 25%? If not, 3 years. If both are yes, 6 years.
+slide: reg/1.6/six/2
+stairs
+- Did it leave // income out? | No > 3 years
+- Was it more // than 25%? | No > 3 years
+- (end) 6 years
+```
+
+```drawing
+# Ask these two questions, in this order
+text: Two questions, in order. Will both sides count it, sooner or later? If not, the difference is permanent. Will they count it in different years? If not, there is no difference. If both are yes, it is temporary.
+slide: reg/11.1/ask
+fork
+- Will both sides count it, // __sooner or later__? | No > Permanent
+- Will they count it // __in different years__? | No > No difference
+- (end) Temporary
+```
+
+## Papers, accounts, and tables
+
+```drawing
+# $50,000 of it came from a lawsuit
+text: A note with Kodiak Corp.'s return says that $50,000 came from a lawsuit and why it was left out, so the IRS could see it.
+slide: reg/1.6/told
+[left 46]
+doc A note with the return ;; Kodiak Corp., 2026
+- What we got | $50,000
+- What it was for | A lawsuit
+- Included? | No, and why
+[right]
+big The IRS __could see it__
+list plain
+- So it does not count as left out
+```
+
+```drawing
+# The books estimate, and the return does not
+text: A T account of Grizzly Inc.'s allowance: $60,000 at the start, plus expense of $90,000, less $50,000 written off, leaves $100,000. The return takes only the $50,000 that went bad.
+slide: reg/11.7/bad
+[left 60]
+tacct Grizzly Inc.'s allowance
+- right Start | 60,000
+- right Expense | 90,000
+- left Written off | 50,000
+- right (total) End | 100,000
+[right]
+list plain
+- The books guess who will not pay
+- The return only takes // what __went bad this year__
+```
+
+```drawing
+# In June, she sells them for $10,000
+text: In June, Nell sells the new shares for $10,000, a gain of $600 over her basis of $9,400.
+slide: reg/6.4/carry/3
+[left 40]
+image suitcase-shares 1:1 w=500
+[right]
+table On her tax returns | Gain
+- December | $0
+- June: $10,000 - $9,400 | 600
+- (total) In all | $600
+```
+
+## Blocks and trees
+
+```drawing
+# Research in another country is different
+text: Foreign research is spread over 15 years on the return. The books expense it at once, so the difference is temporary.
+slide: reg/11.1/ask/3
+blocks 15 ;; First year | Year 15
+- green 15
+text On the return, foreign research is spread over __15 years__
+text The books expense it at once, so the difference is temporary
+```
+
+```drawing
+# Now the profit goes two ways
+text: The net profit on Schedule C goes to Form 1040, for the income tax, and to Schedule SE, for the self-employment tax.
+slide: reg/10.3/profit/2
+tree
+- Schedule C ;; Net profit of $40,000
+  - __Form 1040__ ;; For the income tax
+  - __Schedule SE__ ;; For the self-employment tax
+```
+
+## Drawings of their own
+
+```drawing
+# Whose pay has this limit?
+text: The $1 million limit is for each of five people at a publicly held corporation: the chief executive officer, the chief financial officer, and the three other officers who are paid the most.
+slide: reg/11.7/pay/2
+svg h=290
+<g><icon name="user" x="120" y="14" size="104" /><text x="120" y="176" text-anchor="middle">CEO</text><text class="ax" x="120" y="226" text-anchor="middle">Chief executive</text><text class="ax" x="120" y="268" text-anchor="middle">officer</text></g>
+<g><icon name="user" x="480" y="14" size="104" /><text x="480" y="176" text-anchor="middle">CFO</text><text class="ax" x="480" y="226" text-anchor="middle">Chief financial</text><text class="ax" x="480" y="268" text-anchor="middle">officer</text></g>
+<g><icon name="user" x="850" y="14" size="104" /><icon name="user" x="980" y="14" size="104" /><icon name="user" x="1110" y="14" size="104" /><text x="980" y="176" text-anchor="middle">Three more officers</text><text class="ax" x="980" y="226" text-anchor="middle">The ones who are</text><text class="ax" x="980" y="268" text-anchor="middle">paid the most</text></g>
+text Only at a __publicly held corporation__, and $1 million for each of them
+[phone]
+cards
+- :user: CEO ;; Chief executive officer
+- :user: CFO ;; Chief financial officer
+- :users: Three more officers ;; The ones who are paid the most
+text Only at a __publicly held corporation__, and $1 million for each of them
+```
+
+</div>

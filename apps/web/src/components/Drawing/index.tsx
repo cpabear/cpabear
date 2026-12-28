@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 
+import "@cpabear/core/drawing/drawing.css";
 import "./drawing.css";
 
 type Props = {

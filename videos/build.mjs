@@ -427,7 +427,7 @@ ${sectionsHTML.join("\n")}
   </body>
 </html>
 `;
-copyFileSync(join(HERE, "kit/kit.css"), join(out, "kit.css"));
+writeFileSync(join(out, "kit.css"), readFileSync(join(HERE, "kit/kit.css"), "utf8").replace('@import "drawing.css";', () => readFileSync(join(HERE, "../packages/core/src/drawing/drawing.css"), "utf8")));
 copyFileSync(join(HERE, "kit/kit.js"), join(out, "kit.js"));
 if (/[\u2014\u2013\u2192\u2190\u2026\u2212\u2018\u2019\u201c\u201d\u2022\u00a0]/.test(source)) fail("script.md has a character that AGENTS.md rules out");
 for (const m of html.matchAll(/>([^<>]*@[a-z]\w*[^<>]*)</gi)) fail(`a cue was not read here: "${m[1].trim()}"`);

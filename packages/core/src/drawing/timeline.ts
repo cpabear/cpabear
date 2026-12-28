@@ -1,16 +1,61 @@
 /** The timeline: events on a line, periods as bands over it, and years in its place. */
 import type { Block } from "./blocks.ts";
 import { band, BODY, type Color, COLORS, EDGE, PALE } from "./colors.ts";
-import { step } from "./cues.ts";
+import { type Item, step } from "./cues.ts";
 import { inline, pair } from "./inline.ts";
-import { timesOf } from "./page.ts";
+import { type Page, timesOf } from "./page.ts";
 import { LINE, linesIn, scaleOf, wideOf } from "./sizes.ts";
 import { options, px } from "./text.ts";
+
+interface Placed {
+  kind: "year" | "event" | "span";
+  row: number;
+  color: Color;
+  from: number;
+  to: number;
+  words: string;
+}
+
+/** A timeline that runs down the page, for a narrow one: "timeline upright 0..24", with the same lines as any other. Each event
+    and each period has its words at the right of the line, one under another in the order they come, so no two can meet. */
+const upright = (page: Page, items: Item[]): string => {
+  const ROW = LINE + 4, APART = 30, WIDE = 34; // the lines of its words, the room between two events, and how wide a period's band is
+  const read = items.flatMap((item): Placed[] => {
+    const m = new RegExp(`^(span|year)\\s+(?:row=(\\d+)\\s+)?(?:(${COLORS})\\s+)?(-?[\\d.]+)\\.\\.(-?[\\d.]+)\\s*(.*)$`).exec(item.rest.replace(/^(span|year) (.*?) ?(row=\d+)/, "$1 $3 $2"));
+    if (m) return [{ kind: m[1] as Placed["kind"], row: Number(m[2] ?? 1), color: (m[3] ?? "gray") as Color, from: +m[4], to: +m[5], words: m[6] }];
+    const e = /^(-?[\d.]+)\s*\^?\s*(.*)$/.exec(item.rest);
+    return e ? [{ kind: "event", row: 0, color: "gray", from: +e[1], to: +e[1], words: options(e[2])[1] }] : (page.fail(`${page.id}: a timeline event should start with its position: ${item.rest}`), []);
+  });
+  const rows = Math.max(0, ...read.map((r) => r.row)), line = rows * (WIDE + 14) + 22, left = line + 52;
+  // At one time, an event comes before the period that it opens, and a year before both.
+  const order = { year: 0, event: 1, span: 2 }, sorted = [...read].sort((a, b) => a.from - b.from || order[a.kind] - order[b.kind]);
+  let y = 0;
+  const placed = sorted.map((r) => { const at = y, tall = r.words ? Math.max(1, r.words.split(/ ;; /).reduce((n, part) => n + linesIn(part, 820 - left), 0)) * ROW : 0; y += tall + (r.words ? APART : 0); return { ...r, at, mid: at + ROW / 2 }; });
+  const tall = y - APART, events = placed.filter((r) => r.kind === "event");
+  /** Where a time is: at its event, or between the two around it, by how far it is from one to the other. */
+  const where = (v: number, end: boolean): number => {
+    const own = events.find((e) => e.from === v);
+    if (own) return own.mid;
+    const before = placed.filter((r) => r.from <= v).at(-1), after = events.find((e) => e.from > v);
+    if (!before) return 0;
+    const from = before.from === v ? before.at : before.mid + ROW * 0.6;
+    return after ? (before.from === v && !end ? from : from + ((after.mid - from) * (v - before.from)) / (after.from - before.from)) : end ? tall : from;
+  };
+  const bar = (color: Color, x: number, wide: number, a: number, b: number, edge = true): string => `<div style="left:${px(x)};width:${px(wide)};top:${px(a)};height:${px(Math.max(b - a, 20))};background:${edge ? `linear-gradient(${EDGE[color]}, ${EDGE[color]}) top / 100% ${EDGE.size}px no-repeat, ` : ""}linear-gradient(to bottom, ${BODY[color]}, ${PALE[color]})"></div>`;
+  const years = placed.filter((r) => r.kind === "year");
+  return `<div class="tl" style="height:${px(tall)};width:820px">`
+    + (years.length ? years.map((r, i) => bar(r.color, line - 20, 44, r.at, years[i + 1] ? years[i + 1].at - 6 : tall)).join("") : `<div class="axis" style="left:${px(line)};right:auto;width:4px;top:0;height:${px(tall)}"></div>`)
+    + placed.filter((r) => r.kind === "span").map((r) => bar(r.color, (r.row - 1) * (WIDE + 14), WIDE, where(r.from, false), where(r.to, true))).join("")
+    + events.map((r) => `<div class="tick" style="left:${px(years.length ? line - 20 : line - 13)};width:${years.length ? 44 : 30}px;top:${px(r.mid - 2)};height:4px"></div>`).join("")
+    + placed.filter((r) => r.words).map((r) => `<div class="ev" style="left:${px(left)};width:${px(820 - left)};top:${px(r.at)}">${pair(page, r.words, { bold: r.kind === "event" })}</div>`).join("")
+    + `</div>`;
+};
 
 const DRIFT = 340; // the width of the light that passes along a period, as in the videos' kit.css
 export const timeline: Block = (page, args, items, t, width) => {
   // timeline 0..24, then: - @a 0 Day one ;; Contract signed, - @b span green 3..9 Service, and - @c year gray 0..12 Year 1,
   // which puts a band for the year in place of the line, with its name where it starts
+  if (/^upright\b/.test(args)) return upright(page, items);
   const { fx, hide, moves } = timesOf(page), [o, words] = options(args);
   const { low, high } = scaleOf(words.split(/\s/)[0]);
   const pad = Number(o.pad ?? 130);

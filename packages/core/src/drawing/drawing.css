@@ -1,0 +1,189 @@
+/* How a drawing's blocks look: words, columns, tables, papers, bars, charts,
+   timelines, decisions, and pictures. The videos and the book share it.
+
+   It is written for a slide, in its pixels, with the colors of a light page.
+   videos/build.mjs puts it into kit.css as it is. For the book, still.ts
+   turns each length into a share of the column and gives each color a name,
+   which a dark page changes (see bookStyles there, and the Drawing component
+   of the site). So a length here is in px or em, and a color is written as a
+   hex value that still.ts knows, or is one of the names that kit.css and the
+   site's drawing.css both set, such as --text and --quiet. What only a slide
+   needs stays in kit.css. */
+
+/* Words */
+.sub { color: var(--quiet); font-weight: 400; }
+.icon { width: 1.2em; height: 1.2em; vertical-align: -0.22em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.g { color: var(--green-text); font-weight: 500; } .q { color: var(--quiet); font-weight: 400; } .unit { color: #9aa0a8; font-weight: 400; }
+.c-green { background: var(--tint); } .c-gray { background: #e4e7eb; } .c-dark { background: #c3c8ce; }
+mark { position: relative; display: inline-block; background: none; color: inherit; }
+mark > i { position: absolute; inset: 0.04em -0.12em; border-radius: 0.14em; background: var(--tint); transform-origin: left center; }
+mark > span { position: relative; }
+.struck { position: relative; display: inline-block; }
+.struck > i { position: absolute; left: -0.12em; right: -0.12em; top: 52%; height: 0.1em; border-radius: 1em; background: var(--quiet); transform-origin: left center; }
+
+/* Statements and notes */
+.big { font-weight: 600; line-height: 1.25; text-wrap: balance; } /* the size of the other text; alone on a board, it is the title */
+.big .sub { display: block; margin-top: 0.4em; }
+.eq { line-height: 1.25; }
+.eq > span { display: inline-block; margin-right: 0.28em; } .eq > span:has(.struck) { margin-right: 0.62em; } /* so that two struck numbers do not look like one */
+.eq .sub { display: block; }
+.note > b { display: block; }
+
+/* Lists */
+.list { --mk: 0.909em; display: flex; flex-direction: column; gap: 0.8em; } /* --mk: a check's or an x's circle, a quarter taller than a capital letter (40px beside 44px text) and centered on it */
+.list.tight { gap: 0.5em; }
+.li { display: flex; gap: 0.7em; align-items: flex-start; }
+.li > div { flex: 1; min-width: 0; }
+.li .sub { display: block; }
+.mk { position: absolute; left: 0; top: calc(0.655em - var(--mk) / 2); width: var(--mk); height: var(--mk); padding: calc(var(--mk) * 0.18); border-radius: 50%; background: var(--green); fill: none; stroke: #ffffff; stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+.mk.x { background: #8d949e; } .mk.w { background: var(--text); }
+.spot { position: relative; flex: none; width: var(--mk); height: 1.25em; }
+/* Numbered lines and the recap: a table of a number, a line, and what goes with it */
+.rows { display: grid; grid-template-columns: max-content 1fr; width: 100%; } .rows.three { grid-template-columns: max-content fit-content(64%) 1fr; }
+.rows > div { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; column-gap: 1em; align-items: baseline; padding: 0.5em 0; border-bottom: 1px solid var(--line); }
+.rows.tight > div { padding: 0.35em 0; } .rows > div:first-child { padding-top: 0; } .rows > div:last-child { padding-bottom: 0; border-bottom: 0; } .rows.three .q { padding-left: 1em; }
+.rows .n { color: var(--quiet); } .rows .sub { display: block; }
+/* The pen: a circle around words or a line under them (see pen.ts in packages/core/src/drawing), behind the words it marks */
+.penned { position: relative; display: inline-block; white-space: nowrap; isolation: isolate; } .ink { fill: none; stroke: var(--green); stroke-linecap: round; } svg.ink { position: absolute; left: 0; top: 0; z-index: -1; width: 1px; height: 1px; overflow: visible; }
+.ink.highlight { fill: var(--marker); stroke: none; } .ink.yellow { fill: #fffb7c; } .ink.black { stroke: var(--text); }
+.dot { flex: none; width: 0.3em; height: 0.3em; margin: 0.53em 0.1em 0 0.1em; border-radius: 50%; background: var(--text); } .list:has(.mk) .dot { margin-left: calc((var(--mk) - 0.3em) / 2); margin-right: calc((var(--mk) - 0.3em) / 2); }
+
+/* Columns of text: cards and buckets */
+.cards { display: flex; gap: 2.2em; align-items: flex-start; }
+.card { flex: 1; min-width: 0; }
+.card .top > .icon { display: block; width: 2.2em; height: 2.2em; margin-bottom: 0.5em; stroke-width: 1.4; }
+.card b, .card .sub { display: block; }
+/* Pictures over the columns stand on one line, however tall each one is */
+.cards.pictures { gap: var(--gap, 2.6em); } .top > .pic { display: grid; width: 100%; height: var(--tall); padding-top: calc(var(--tall) * var(--less, 0)); margin-bottom: 1.15em; object-fit: contain; object-position: left bottom; }
+.cards.pictures:not(.cuts):has(> .card:nth-child(3)) { --gap: 3.6em; } .cards.pictures:not(.cuts):has(> .card:nth-child(4)) { --gap: 2.6em; } /* three or more: more room between them, and less at the right */
+.pic { display: inline-block; height: 2em; vertical-align: middle; } .pic.empty { place-items: center; min-width: 2em; background: var(--track); color: var(--quiet); }
+.cards.pictures.beside { display: grid; grid-template-columns: repeat(3, fit-content(520px)); gap: 108px 132px; } .beside .card { display: flex; gap: 20px; align-items: center; } .beside .card > .top { flex: none; width: calc(var(--tall) * 0.88); } .beside .card .top > .pic { margin-bottom: 0; } /* five or six: two rows, each picture close to the words at its right, and far from the next */
+.cards.cuts { gap: 0; } .cuts .card { flex: none; } .cuts .card .pic { width: var(--wide); } /* a company that split: scissors cut each business off, in the middle of the room between two */
+.cut-off { position: relative; flex: none; align-self: stretch; width: 260px; } .dashes { position: absolute; left: 129px; top: 70px; bottom: 6px; width: 3px; overflow: hidden; } .dashes svg { display: block; } .dashes path { stroke: var(--ahead); stroke-width: 2.5; stroke-dasharray: 14 12; } .dashes.on path { stroke: var(--road); }
+.rides { position: absolute; inset: 0; display: flex; justify-content: center; align-items: flex-start; } .rides .pic { position: relative; width: auto; height: 62px; } .rides::before { content: ""; position: absolute; top: -8px; left: calc(50% - 26px); width: 52px; height: 78px; background: #ffffff; } /* so the line stops short of the scissors on both sides, wherever they are */
+.joined .card { text-align: center; } .joined .card .icon { margin-left: auto; margin-right: auto; }
+.joint { flex: none; align-self: center; line-height: 1; }
+.joined { gap: 1.2em; }
+.buckets { display: grid; gap: 3em; }
+.bucket + .bucket::before { content: ""; position: absolute; left: -1.5em; top: 0; bottom: 0; width: 2px; background: var(--line); } /* a thin line between two columns */
+.bucket { position: relative; display: flex; flex-direction: column; gap: 0.8em; }
+.bucket .sub { display: block; } .bucket > .top > .pic { margin-bottom: 0.35em; } /* a picture over each column, close to the name under it */
+.blocks { display: flex; gap: 8px; }
+.blocks > div { position: relative; flex: 1; height: 1.8em; overflow: hidden; }
+.blocks > div i { position: absolute; inset: 0; transform-origin: left center; }
+.blabels { display: flex; justify-content: space-between; margin-top: 0.65em; }
+
+/* Tables, journals, T-accounts, statements */
+/* Rules sit on the cells: a collapsed table paints them itself, so they would not fade with their row. */
+table { border-collapse: separate; border-spacing: 0; width: auto; min-width: 66%; max-width: 100%; } .jr table { max-width: 1300px; } .jr table { width: 100%; }
+table.fit { min-width: 0; width: auto; }
+th, td { padding: 0.5em calc(var(--gap, 1.4em) / 2); text-align: right; vertical-align: top; } /* build.mjs sets a wider gap where the page has room for it */
+table.tight th, table.tight td { padding-top: 0.3em; padding-bottom: 0.3em; }
+th { line-height: 1.2; vertical-align: bottom; }
+th:first-child, td:first-child { padding-left: 0; text-align: left; } th:last-child, td:last-child { padding-right: 0; }
+th.l, td.l { text-align: left; }
+td:not(:first-child), .te > span:last-child, svg.line .ax { font-variant-numeric: tabular-nums; } td:is(.l, .w), svg.line .ax.w { font-variant-numeric: normal; } /* equal-width figures would widen the hyphen in "long-term" */
+svg.line .unlit .ax { font-variant-numeric: normal; } /* as wide as the words that take their place */
+.te > span:last-child { white-space: nowrap; }
+thead th { border-bottom: 2px solid var(--text); }
+tbody tr { position: relative; }
+tbody td { border-bottom: 1px solid var(--line); } tbody tr:last-child td { border-bottom: 0; } /* none under the last row */
+tr.total td, tr.double td { font-weight: 600; border-top: 2px solid var(--text); } tr.double td, tbody tr.double.last td { border-bottom: 6px double var(--text); }
+tr:has(+ tr.total) td, tr:has(+ tr.double) td { border-bottom: 0; }
+tr.label td { font-weight: 500; } tr.quiet td { color: var(--quiet); }
+/* A row that lights up: a marker under its words, clear of the table's lines. --low is how far the marker's foot sits above the bottom of the letters' box, which puts it 0.06em under the baseline in either typeface. */
+.lit { --low: 0.18em; margin: 0 -0.14em; padding: 0 0.14em; background: linear-gradient(0deg, transparent var(--low), var(--marker) var(--low) calc(var(--low) + 0.41em), transparent 0) no-repeat left; }
+.doc .lit { --low: 0.275em; } .query .lit { --low: 0.24em; }
+td .sub { display: block; }
+.cap { margin-bottom: 0.5em; font-weight: 500; }
+.cap:has(+ .list), .cap:has(+ .rows) { margin-bottom: -0.2em; } .cap:has(+ .tb0), .cap:has(+ .big) { margin-bottom: -0.6em; } /* a heading sits close to its own list, table, or amount; a table's first row has space of its own */
+.cap .sub { display: inline; margin-left: 0.5em; }
+.jr tr.cr td:first-child { padding-left: 1.6em; } .jr th { width: 4.8em; } .jr th:first-child { width: auto; }
+.jr thead th { font-weight: 400; color: var(--quiet); } .jr thead th:first-child { font-weight: 600; color: var(--text); }
+.st { width: 100%; max-width: 1300px; } .st .cap { line-height: 1.3; } .st .cap .sub { display: block; margin: 0; }
+.st tbody td, .st tbody tr.last td { border: 0; padding-top: 0.12em; padding-bottom: 0.12em; line-height: 1.3; }
+.st td + td > span { display: inline-block; min-width: 4.4em; } .st tr.total td + td > span:not(:empty) { border-top: 2px solid var(--text); } .st tr.double td + td > span:not(:empty) { border-top: 2px solid var(--text); border-bottom: 6px double var(--text); }
+.ta { display: grid; grid-template-columns: 1fr 1fr; align-content: start; }
+.ta .cap { grid-column: 1 / 3; margin: 0; padding-bottom: 0.4em; text-align: center; border-bottom: 3px solid var(--text); }
+.ta .side { padding: 0.5em 0.9em 0.3em 0; } .ta .side + .side { padding: 0.5em 0 0.3em 0.9em; border-left: 3px solid var(--text); }
+.ta .te { position: relative; display: flex; justify-content: space-between; gap: 0.6em; padding: 0.25em 0; }
+.ta .te > span:first-child { color: var(--quiet); } .ta .te.total { margin-top: 0.3em; padding-top: 0.4em; border-top: 2px solid var(--text); font-weight: 600; } .ta .te.total > span:first-child { color: inherit; }
+.recap { grid-template-columns: max-content fit-content(50%) 1fr; } .recap.wide { grid-template-columns: max-content 1fr; } .recap .res { padding-left: 1.6em; } /* the lines take the width their words need, so what goes with each stands close enough to read across */
+.recap.iconed { grid-template-columns: max-content max-content fit-content(50%) 1fr; } .recap.iconed.wide { grid-template-columns: max-content max-content 1fr; } .recap .icon { width: 0.78em; height: 0.78em; stroke-width: 1.8; align-self: start; margin-top: calc(0.655em - 0.39em); } /* a little shorter than a capital, and level with it */
+.recap .num { width: 0.909em; height: 0.909em; align-self: start; margin: calc(0.655em - 0.4545em) 0 0; } .recap .num em { font-size: 0.553em; } .recap .num em:not(.on) { color: #7b828b; } /* a small circle, which turns black as the voice comes to its line */
+.recap b { font-weight: inherit; } /* the two columns are enough to tell a step from its result */
+
+/* A paper document, the one thing with an outline, for when the lesson is what a document says */
+/* A query, a log, or a rule: its lines alone, in one color, at the size of a label */
+.query { font-family: "JetBrains Mono", monospace; font-variant-ligatures: none; letter-spacing: 0; } .query > div:not(.cap) { width: max-content; font-size: 0.82em; line-height: 1.6; white-space: pre; } .query .cap { font-family: Inter, sans-serif; }
+.doc { position: relative; z-index: 0; padding: 1.1em 1.3em; border-radius: 8px; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); font-family: "Source Serif 4", serif; background: #ffffff; }
+.doc h3 { font-size: 1em; } .doc h3 + .sub, .doc h3:last-of-type { margin-bottom: 0.5em; } .doc h3:has(+ .sub) { margin-bottom: 0; }
+.doc .dl { position: relative; display: flex; justify-content: space-between; gap: 1em; padding: 0.25em 0; } .doc .dl.total { border-top: 2px solid var(--text); font-weight: 600; } .doc .dl.label { font-weight: 500; }
+
+/* Charts */
+.stk .bar { position: relative; height: 76px; margin-top: 0.45em; } .stk .bar:first-child { margin-top: 0; }
+.lines { position: absolute; top: 0; overflow: visible; } .lines path { stroke: #a7adb5; stroke-width: 6; fill: none; } .lines.green path { stroke: var(--green); } .lines.dark path { stroke: var(--text); }
+.lines.hatch path { stroke: #c3c8ce; stroke-dasharray: 7 7.5; } /* what is missing */
+.stk .at { position: absolute; top: -14px; bottom: -14px; border-left: 5px dashed var(--text); } .stk .at b { position: absolute; bottom: 100%; margin-bottom: 0.15em; left: 0; transform: translateX(-50%); white-space: nowrap; line-height: 1.25; }
+.stk .under { display: grid; margin-top: 0.4em; line-height: 1.25; white-space: nowrap; } .stk .under > div { grid-area: 1 / 1; justify-self: start; } .stk .under > .at-end { justify-self: end; text-align: right; }
+.stk .under b, .stk .under .sub { display: block; }
+.plot { position: relative; }
+.plot > * { position: absolute; }
+.plot .base { left: 0; right: 0; height: 3px; background: var(--text); }
+.plot .colbar { transform-origin: center bottom; }
+.plot .val { text-align: center; line-height: 1.2; font-weight: 500; white-space: nowrap; }
+.plot .lab { text-align: center; line-height: 1.2; }
+.legend { display: flex; gap: 1.6em; } .legend span { display: flex; align-items: center; gap: 0.4em; } .legend i { width: 0.8em; height: 0.8em; }
+sup { font-size: 0.65em; line-height: 0; }
+svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; } svg.line text:where(:not([fill])) { fill: var(--text); } svg.line .ax { fill: var(--quiet); } svg.line .clear { stroke: #ffffff; stroke-width: 12px; stroke-linejoin: round; paint-order: stroke; } svg.line .sm { font-size: 0.9em; } svg.line .gr { stroke: var(--line); stroke-width: 2; } :where(svg.line path.gr:not([fill])) { fill: none; }
+.tl { position: relative; }
+.tl > * { position: absolute; }
+.tl .axis { left: 0; right: 0; height: 4px; border-radius: 2px; background: var(--text); transform-origin: left center; }
+.tl .tick { width: 4px; border-radius: 2px; background: var(--text); }
+.tl .ahead { background: var(--ahead); } /* the stretch, and the ticks, that the voice has not reached */
+.tl .ev { font-size: calc(32em / 36); line-height: 1.25; } .tl .ev b, .tl .ev .sub { display: block; }
+.tl .span { display: flex; align-items: center; box-sizing: border-box; transform-origin: left center; font-weight: 500; white-space: nowrap; }
+.tl .span::before, .tl .span::after { content: ""; flex: 1 1 0; } .tl .span::before { max-width: 26px; } /* a narrow band centers its label */
+.tl .span > span { flex: none; position: relative; }
+.tl .year { padding-left: 24px; font-size: calc(32em / 36); } .tl .year::before { content: none; } /* a year in place of the line, with its name where it starts */
+
+/* Decisions: text and lines, with no boxes. Stairs go down a step for each yes, and a fork is a line with a branch for each no. */
+.stairs, .fork { position: relative; } .stairs > *, .fork > * { position: absolute; } .stairs { line-height: 45px; } .fork { line-height: 57px; }
+.shut { fill: none; stroke: var(--red); stroke-linecap: round; } /* the sign on what is closed, in a grid of small pictures */
+.stairs .q-is .sub, .fork .q-is .sub, .fork .out .sub, .stairs .no .sub { display: block; }
+.num { position: relative; display: block; width: 52px; height: 52px; margin-bottom: 10px; } .stop-at, .stop-at .num { width: 62px; height: 62px; margin: 0; }
+.num em, .stop-at em { position: absolute; inset: 0; border-radius: 50%; display: grid; place-items: center; background: var(--track); color: #a7adb5; font-size: 28px; font-weight: 500; font-style: normal; letter-spacing: 0; line-height: 1; } .stop-at em { font-size: 30px; }
+.num em.on { background: var(--text); color: #fff; } .stop-at em.end { background: var(--green); color: #fff; } .stop-at .icon { width: 36px; height: 36px; stroke-width: 2.6; }
+.stairs .noted { left: 0; top: 0; overflow: visible; } .noted text { fill: var(--text); font-weight: 500; } .stairs .no, .fork .out, .fork .way, .turn { color: var(--quiet); } .turn { font-weight: 500; }
+.yes { width: 100px; z-index: 1; display: grid; place-items: center; color: var(--quiet); } .yes svg { overflow: visible; } .way.on-line { left: 0.5px; z-index: 2; } .way svg { display: block; overflow: visible; } .yes text, .way text { text-anchor: middle; fill: currentColor; stroke: #fff; stroke-width: 16px; stroke-linejoin: round; paint-order: stroke; } .yes path, .branch path { fill: none; stroke: var(--ahead); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.yes.on { color: var(--green); } .yes.on path { stroke: var(--green); } .fork .goes { color: var(--text); } .fork .on-line.goes { color: var(--green); } .yes.on.not, .fork .on-line.goes.not { color: var(--text); } /* green is for "yes" */
+.thread { left: 28px; width: 7px; background: var(--ahead); transform-origin: center top; } .thread.lit-on { background: var(--green); }
+.thread { z-index: 1; } .stop-at { z-index: 2; } .branch { left: 31.5px; overflow: visible; } .branch.on path { stroke: #8d949e; } .branch.taken { z-index: 1; } .branch.taken path { stroke: var(--red); stroke-width: 7; } .branch.taken path:first-child { stroke-dasharray: 1000; opacity: 0; } .fork .way.goes:not(.on-line) { color: var(--red); background: #fff; } .fork .ask { left: 100px; }
+.flow { display: flex; flex-direction: column; padding-top: 0.6em; } /* room under the heading for the first "Yes", which stands above its arrow */
+.gate { position: relative; display: grid; grid-template-columns: 1fr var(--wire, 200px) 0.8fr; align-items: center; gap: 0.8em; }
+.gate .qbox b, .gate .out b, .gend b { display: block; } .gate .sub, .gend .sub { display: block; }
+.gate .qbox, .gate .out, .gend { line-height: 1.3; }
+.gate .wire { position: relative; height: 3px; background: var(--text); } .gate .wire span { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; line-height: 1.2; white-space: nowrap; }
+.gate .wire::after, .down::after { content: ""; position: absolute; border: solid var(--text); border-width: 0 3px 3px 0; width: 16px; height: 16px; }
+.gate .wire::after { right: 0; top: -7px; transform: rotate(-45deg); }
+.down { position: relative; width: 3px; height: 1.9em; margin: 0.75em 0 0.8em 1.6em; background: var(--text); } .down::after { left: -7px; bottom: 1px; transform: rotate(45deg); } .down span { position: absolute; left: 40px; top: 50%; transform: translateY(-54%); line-height: 1.2; }
+.tree { display: flex; justify-content: center; }
+.tn { display: flex; flex-direction: column; align-items: center; }
+.tn > .tb { padding: 0 0.3em; text-align: center; line-height: 1.3; } .tn > .tb b, .tn > .tb .sub { display: block; }
+.tk { position: relative; display: flex; gap: 1em; align-items: flex-start; padding-top: 2.1em; }
+.tk > .tn { position: relative; }
+.tk > .tn > .wv { position: absolute; left: 50%; top: -1em; width: 3px; height: 0.75em; margin-left: -1.5px; background: #8d949e; }
+.tk > .tn > .wh { position: absolute; top: -1em; height: 3px; background: #8d949e; left: -0.5em; right: -0.5em; } .tk > .stem + .tn > .wh { left: 50%; } .tk > .tn:last-child > .wh { right: 50%; } .tk > .stem + .tn:last-child > .wh { display: none; }
+.tk > .stem { position: absolute; left: 50%; top: 0.3em; width: 3px; height: 0.8em; margin-left: -1.5px; background: #8d949e; }
+
+
+/* A picture, and the marked place that waits for one */
+.picture { flex: none; } .picture:has(> .noted) { position: relative; } .picture > .noted { position: absolute; left: 0; top: 0; overflow: visible; filter: drop-shadow(0 0 2px #ffffff) drop-shadow(0 0 2px #ffffff) drop-shadow(0 0 2px #ffffff); /* so that a name and its arrow show over a roof too */ } /* the size of the words beside it, in a picture drawn at 92% */ .picture img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.picture.empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5em; padding: 0 1.2em; border: 3px dashed #a7adb5; border-radius: 14px; font-size: 30px; text-align: center; } .picture.empty .icon { width: 1.8em; height: 1.8em; stroke-width: 1.4; color: var(--quiet); }
+.art { align-self: center; display: block; }
+.eq .q { margin-left: 1.2em; } .eq .penned:has(.circle) { margin: 0 0.5em; }
+.plot, .legend, .tl, svg.line, .stk .under, .stk .at, .blocks + *, .wire span, .down span, .label, .stairs, .fork .way { font-size: calc(36px * max(var(--k, 1), 0.89)); }
+
+/* An arrow-shaped band: pale at its start, full at its tip (see flow in kit.js) */
+stop.arrow.ahead { stop-color: #e4e7eb; }
+stop.arrow.green { stop-color: #b4f3c2; } stop.arrow.gray { stop-color: #d3d8dd; }

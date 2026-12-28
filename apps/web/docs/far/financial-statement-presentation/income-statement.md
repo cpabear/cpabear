@@ -316,7 +316,8 @@ A disposal of a **component** of an entity (operations and cash flows that can b
 ```drawing
 # Is it a discontinued operation?
 text: Three questions, in order. Is it a component of the company? If not, its results stay in continuing operations. Is disposing of it a strategic shift? If not, they stay in continuing operations. By year-end, has it been sold or classified as held for sale? If not, they stay in continuing operations. With three yes answers, it is a discontinued operation.
-stairs | phone: fork branch=190
+slide: far/2.3/qualify/7
+stairs
 - Is it a component // of the company? | No > Continuing operations
 - Is the disposal // a strategic shift? | No > Continuing operations
 - By year-end, sold // or held for sale? | No > Continuing operations
@@ -328,6 +329,7 @@ The size of the disposal is judged against the whole company. Koala Inc. sells t
 ```drawing
 # Two disposals by Koala Inc., which has 60 cafes
 text: The same 60 cafes, twice. In the first picture, 3 of them are closed, and their results stay in continuing operations, because Koala still runs cafes. In the second, all 60 are sold, and their results go to discontinued operations, because Koala leaves a whole line of business.
+slide: far/2.3/koala
 [left 50]
 cap It closes 3 of them
 svg h=332
@@ -366,6 +368,7 @@ Panda Industries' year ends on December 31, and its Year 2 statements are issued
 ```drawing
 # The criteria are met after year-end, but before the statements are issued
 text: A timeline. On December 31, Year 2, the division is held and used. On February 10, Year 3, it meets the held-for-sale criteria. On March 1, Year 3, the Year 2 statements are issued. The Year 2 statements report the division in continuing operations, with a note. The Year 3 statements report it in discontinued operations, for both years.
+slide: far/2.3/date
 timeline -60..82 pad=0
 - year gray -60..0 Year 2
 - year green 0..82 Year 3
@@ -438,6 +441,7 @@ Because of the limit, a component can never be written up above its carrying amo
 ```drawing
 # Carrying amount of the consulting division, in thousands
 text: A line chart. The carrying amount starts at $800,000, drops by the $150,000 loss to $650,000 when the division is classified as held for sale, and rises by the $60,000 gain to $710,000 later. A dashed line at $800,000 marks the most it can go back to.
+slide: far/2.3/recover/3
 chart h=560 x=0..13 y=500..900:100 $ right=20 xt="2 Before, 8.5 Held for sale"
 - hline gray 800 at=5.6,825 ;; Never above $800
 - line green 0,800 4,800 4,650 9,650 9,710 13,710
