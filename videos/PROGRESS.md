@@ -4,6 +4,8 @@ As of December 29, 2026. All 563 scripts are written and checked. What is left i
 
 **Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts, all 112 FAR scripts, and all 100 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 309 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
+**The series is to grow by 246 lessons,** and none of them is written yet. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
+
 **FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
 In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts. AUD 1.4 and 1.5, on assertions, are new, and what was 1.4 is 1.6 now.
